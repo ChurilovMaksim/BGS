@@ -1108,3 +1108,18 @@ import Bgs.OneBitSecularSlopeFinite
 import Bgs.OperationalExcessFinite
 import Bgs.PositionPermutationShadowFinite
 import Bgs.SparsePositionRelationFinite
+
+import Bgs.CayleySignedTransportFinite
+import Bgs.ClarkBulkAndVolumeFinite
+import Bgs.DiluteRecordTVFinite
+import Bgs.HaloRecordCompensationFinite
+import Bgs.LiteralNativeColorReturnFinite
+import Bgs.MovingOffsetKernelSaturationFinite
+import Bgs.NativeAllDegreeMovingLinePoissonFinite
+import Bgs.NativeDiscardedRotationPartitionFinite
+import Bgs.NativeMovingLinePoissonFinite
+import Bgs.NativeNegativeForceHitProcessFinite
+import Bgs.NyquistInverseCostFinite
+import Bgs.PolynomialSlopePoissonFinite
+import Bgs.SineColorFredholmCalibrationFinite
+import Bgs.SyndeticOccupationSeparatedFinite

@@ -1,0 +1,105 @@
+{
+  "schema": "scoped-cold-replays-v1",
+  "claim": "BGS-TRACE-2095",
+  "result": "PASS",
+  "reviewer": "neumann_handoff_union",
+  "source_hashes": {
+    "mathematics/fixed-map/nyquist_inverse_cost_crowding_and_clock_stability.md": "e33f9a5987847c406382b85c26fedc48864afe543e8a0220aee5709dcc735f13"
+  },
+  "replays": [
+    {
+      "id": "2095",
+      "source": "computations/verification/verify_operational_excess_and_nyquist_stability.py",
+      "sha256": "acadd1ce5b1887c6e76d1e348114e3389ffcbb13bc64e61396a9936c94f82418",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "0b32fd3c24d2364bb5f2f1c003bf43c5010cd55a62bb643b22c8818870dc194c",
+          "output_bytes": 821
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 2.37,
+      "stdout": "{\"checks\": {\"actual_critical_schur_positive\": 5792, \"aggregated_factorial_bin_cost\": 63, \"all_fixed_subsets_full_spark_excess_rank\": 5792, \"all_k_exempt_labels_mandatory_full_spark\": 3174, \"exact_local_zero_filter\": 3174, \"gap_deficit_absolute_budget\": 21, \"gap_deficit_quadratic_budget\": 21, \"individual_factorial_bin_budget\": 702, \"least_energy_of_residual_filter\": 3174, \"rare_collision_large_cost_not_an_energy_lower_bound\": 2, \"regular_clock_zero_native_tent\": 4, \"shrinking_true_clock_perturbations\": 4, \"small_gap_reciprocal_charge\": 32, \"small_window_not_global_rank_negative_control\": 45, \"squared_high_bin_ui_budget\": 63, \"true_cardinal_distance\": 234, \"true_high_occupancy_activated\": 3}, \"pass\": true, \"scope\": \"finite kernels and true-frequency diagnostics only; no native or Paley-Wiener asymptotic proof\"}\n"
+    },
+    {
+      "id": "2095",
+      "source": "formalization/Bgs/NyquistInverseCostFinite.lean",
+      "sha256": "771eda976a3965d60770642db453d1ece04d7fc7544ef3f2644c6749a35a1e82",
+      "local_module_sha256": {},
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "'BGS.NyquistInverseCostFinite.high_bin_squares' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NyquistInverseCostFinite.high_bins_pay' depends on axioms: [propext, Quot.sound]\n'BGS.NyquistInverseCostFinite.gap_count' depends on axioms: [propext, Quot.sound]\n'BGS.NyquistInverseCostFinite.charge_sum' depends on axioms: [propext, Quot.sound]\n",
+      "seconds": 0.77,
+      "finite_scope": "Standalone registered finite lemmas, pinned Lean 4.33.1 with warnings as errors; the entire analytic statement is not a Lean theorem."
+    },
+    {
+      "id": "2095",
+      "source": "computations/verification/verify_nyquist_occupancy_inverse_audit.py",
+      "sha256": "d49a9ed6059ec8e8bfb4478d5a336feed26f777b913f5ce2f8188d7e1cf26620",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "46df26009e76f9c267552306b25417091aacea1a7fece2c03d3cbd7784fbbdb7",
+          "output_bytes": 263
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "46df26009e76f9c267552306b25417091aacea1a7fece2c03d3cbd7784fbbdb7",
+          "output_bytes": 263
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "46df26009e76f9c267552306b25417091aacea1a7fece2c03d3cbd7784fbbdb7",
+          "output_bytes": 263
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "46df26009e76f9c267552306b25417091aacea1a7fece2c03d3cbd7784fbbdb7",
+          "output_bytes": 263
+        }
+      ],
+      "seconds": 6.22,
+      "stdout": "{\"high_precision_shifted_bin_budgets\": 120, \"jittered_clock_boundary_countercontrols\": 4, \"max_truncation_error\": 0.00021694661728055564, \"occupancies_above_nine\": 12, \"smallest_observed_cost_excess\": 6.77151628785628e-08, \"tent_fourier_periodization_cases\": 20}\n"
+    }
+  ]
+}

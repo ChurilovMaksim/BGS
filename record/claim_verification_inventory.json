@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "016c01248d587ee24149d6602db7c62443f50e59",
+  "source_blob_sha": "aaf89effaf3171bece3833adfd8a9f270a576645",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -79590,6 +79590,353 @@
         "evidence": 5,
         "verifiers": 2,
         "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261228"
+    },
+    {
+      "id": "BGS-TRACE-2089",
+      "title": "Syndetic native primitive phase compensation and conditional microscopic-halo cancellation",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "boundary": "The syndetic compensation theorem treats its specified primitive calendar, and the halo compensation treats its explicitly revealed records. Neither deletes arbitrary complete force fibres.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_3/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/independent_syndetic_occupation_phase_compensation_review.md",
+        "evidence/research/neumann_20261228_frontier_wave_3/halo_conditional_force_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_3/source_specific_gate_bindings.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/2089_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_syndetic_occupation_separated.py",
+        "computations/verification/verify_native_local_swap_phase_finite.py",
+        "computations/verification/verify_native_dilute_record_tv.py",
+        "computations/verification/verify_independent_dilute_records_and_cusps.py",
+        "computations/verification/verify_halo_full_record_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SyndeticOccupationSeparatedFinite.lean",
+        "formalization/Bgs/HaloRecordCompensationFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 5,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261228"
+    },
+    {
+      "id": "BGS-TRACE-2090",
+      "title": "Complete dilute native discrepancy records, moving offset libraries and whole-force-fibre saturation",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "boundary": "The exact total-variation bounds and full-fibre saturation use the stated dilute budgets, moving offset libraries and lift/reading hypotheses; they do not dispose of a generic dense residual.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_3/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/independent_complete_dilute_record_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_3/independent_moving_tubes_and_full_fibre_saturation.md",
+        "evidence/research/neumann_20261228_frontier_wave_3/source_specific_gate_bindings.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/2090_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_dilute_record_tv.py",
+        "computations/verification/verify_independent_dilute_records_and_cusps.py",
+        "computations/verification/verify_moving_offset_library_fibres.py",
+        "computations/verification/verify_independent_moving_tubes_and_saturation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/DiluteRecordTVFinite.lean",
+        "formalization/Bgs/MovingOffsetKernelSaturationFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 4,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261228"
+    },
+    {
+      "id": "BGS-TRACE-2091",
+      "title": "All-divisor discarded primitive rotation partition and signed microscopic force-hit intensity",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "boundary": "Signed results concern the discarded primitive sector and its far microscopic marks. The complete profile test has the stated logarithmic defect condition; no inference on the clean residual or the full native BGS law follows.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_3/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/independent_discarded_rotation_partition_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_3/review-negative-force-hit-process.md",
+        "evidence/research/neumann_20261228_frontier_wave_3/source_specific_gate_bindings.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/2091_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_discarded_rotation_partition_finite.py",
+        "computations/verification/verify_discarded_rotation_partition_independent.py",
+        "computations/verification/verify_native_negative_force_hits_finite.py",
+        "computations/verification/verify_negative_force_hit_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeDiscardedRotationPartitionFinite.lean",
+        "formalization/Bgs/NativeNegativeForceHitProcessFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 4,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261228"
+    },
+    {
+      "id": "BGS-TRACE-2092",
+      "title": "Finite native secular-slope return separates from the sine reference, with signed transport through level 32",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "boundary": "For the stated lag the native two-point bit return exceeds 0.4995 at levels 5 through 31 and 0.413 at level 32, against a sine upper bound below 0.290. Separately, the signed-transport Wasserstein bound is below 0.000039 at levels 1 through 31 and below 0.043 at level 32. No claim is made at level 33 or in the infinite-tower limit.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_3/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/review-finite-native-binary-slope-sine.md",
+        "evidence/research/neumann_20261228_frontier_wave_3/literal_native_binary_slope_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_3/review-native-signed-cayley-flow-transport.md",
+        "evidence/research/neumann_20261228_frontier_wave_3/native_cayley_spectral_flow_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_3/source_specific_gate_bindings.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/2092_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_literal_native_binary_slope_return.py",
+        "computations/verification/verify_finite_native_binary_slope_independent.py",
+        "computations/verification/verify_native_cayley_signed_transport.py",
+        "computations/verification/verify_cayley_spectral_flow_transport_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/LiteralNativeColorReturnFinite.lean",
+        "formalization/Bgs/CayleySignedTransportFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 9,
+        "verifiers": 4,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261228"
+    },
+    {
+      "id": "BGS-TRACE-2093",
+      "title": "Computable reference targets for rational sine color intersections",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "boundary": "Reference sine-process color intersections become computable with the stated cutoff and resolution errors. This is not a native convergence theorem, an independent color law, or a full point process identification.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_3/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/sine_color_fredholm_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_3/source_specific_gate_bindings.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/2093_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_sine_color_fredholm_calibration.py",
+        "computations/verification/verify_sine_bit_fredholm_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SineColorFredholmCalibrationFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261228"
+    },
+    {
+      "id": "BGS-TRACE-2094",
+      "title": "Native peak-curvature bulk balance, sharp logarithmic scale and ordinary Clark transition volume",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "boundary": "The native curvature result uses the proved logarithmic trace prefix and applies to macroscopic blocks at that resolution; the ordinary two-boundary volume is a separate finite inverse result. Neither implies microscopic universality.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_3/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/ordinary_clark_companions_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_3/source_specific_gate_bindings.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/2094_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_peak_curvature_bulk.py",
+        "computations/verification/verify_clark_companions_independent.py",
+        "computations/verification/verify_clark_transition_volume.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ClarkBulkAndVolumeFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 3,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261228"
+    },
+    {
+      "id": "BGS-TRACE-2095",
+      "title": "Nyquist inverse cost controls factorial crowding and quantitatively detects the clock",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "boundary": "These deterministic implications concern distinct nodes, strictly positive weights, and the specified bounded or asymptotically minimal inverse cost. No upper bound on this cost for the literal fixed native tower is asserted.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_3/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/nyquist_inverse_cost_crowding_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_3/source_specific_gate_bindings.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/2095_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_operational_excess_and_nyquist_stability.py",
+        "computations/verification/verify_nyquist_occupancy_inverse_audit.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NyquistInverseCostFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261228"
+    },
+    {
+      "id": "BGS-TRACE-2096",
+      "title": "Native all-date moving-line Poisson laws: every fixed tensor degree, with a polynomial slope library at degree one",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "boundary": "The observable is a positive closed-history process, not the unmarked eigenangle law. The fixed-degree assertion uses finite direction menus. Polynomial slope growth with the stated clock and space marks is established at degree one only.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_3/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/moving_line_poisson_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_3/independent_all_degree_poisson_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_3/independent_polynomial_slope_space_time_poisson_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_3/source_specific_gate_bindings.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/2096_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_3/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_polynomial_slope_poisson_independent.py",
+        "computations/verification/verify_independent_polynomial_slope_space_time_poisson_standalone.py",
+        "computations/verification/verify_native_heisenberg_moving_line_poisson.py",
+        "computations/verification/verify_native_all_degree_heisenberg_moving_line_poisson.py",
+        "computations/verification/verify_independent_all_degree_poisson.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PolynomialSlopePoissonFinite.lean",
+        "formalization/Bgs/NativeMovingLinePoissonFinite.lean",
+        "formalization/Bgs/NativeAllDegreeMovingLinePoissonFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 8,
+        "verifiers": 5,
+        "formalization": 3
       },
       "methods": [
         "analytic_proof",

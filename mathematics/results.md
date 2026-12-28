@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+Eight scope-specific results connect true native signed force statistics, bounded finite spectral-flow readouts, computable sine color targets, curvature and inverse-cost bounds, and positive closed-history moving-line Poisson laws. The finite n=32 native bit separation and the positive marked closed-history limits are not an asymptotic result about the unmarked eigenangles. The original BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
 Nine scoped claims add native force Plancherel/window laws, primitive density and exchange compensation, coupled gauges, sparse and nonlinear position calendars, precise critical-clock excess, a peak-curvature involution and one-bit spectral readout. Native claims concern precisely their stated observables; comparison spectra, randomized marks and reference laws do not select the original unmarked process. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
 
 Seven reviewed claims add physical cyclic force-code subtotals, closed-history sparse-date equidistribution, even inverse secular geometry, peak-curvature/Clark coordinates, a common-mark perturbation metric, sparse nonnative three-regime programming, and native two-shore local-coherence rigidity. Native claims concern precisely their stated observables; comparison spectra, randomized marks and reference laws do not select the original unmarked process. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
@@ -1257,7 +1259,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2025 registered claims: 1954 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2033 registered claims: 1962 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1424,7 +1426,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1915 claims)
+### TRACE family (1923 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3343,5 +3345,13 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2086` | **PROVED** | Positive Paley–Wiener excess forces robust failure of typical critical-clock spectral isolation |
 | `BGS-TRACE-2087` | **PROVED** | The intrinsic weighted gap peaks are a reversible microscopic observable |
 | `BGS-TRACE-2088` | **PROVED** | One bit of the absolute secular slope is reversible, even at microscopic scale |
+| `BGS-TRACE-2089` | **PROVED** | Syndetic native primitive phase compensation and conditional microscopic-halo cancellation |
+| `BGS-TRACE-2090` | **PROVED** | Complete dilute native discrepancy records, moving offset libraries and whole-force-fibre saturation |
+| `BGS-TRACE-2091` | **PROVED** | All-divisor discarded primitive rotation partition and signed microscopic force-hit intensity |
+| `BGS-TRACE-2092` | **PROVED** | Finite native secular-slope return separates from the sine reference, with signed transport through level 32 |
+| `BGS-TRACE-2093` | **PROVED** | Computable reference targets for rational sine color intersections |
+| `BGS-TRACE-2094` | **PROVED** | Native peak-curvature bulk balance, sharp logarithmic scale and ordinary Clark transition volume |
+| `BGS-TRACE-2095` | **PROVED** | Nyquist inverse cost controls factorial crowding and quantitatively detects the clock |
+| `BGS-TRACE-2096` | **PROVED** | Native all-date moving-line Poisson laws: every fixed tensor degree, with a polynomial slope library at degree one |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

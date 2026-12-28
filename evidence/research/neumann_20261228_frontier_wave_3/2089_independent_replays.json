@@ -1,0 +1,247 @@
+{
+  "schema": "scoped-cold-replays-v1",
+  "claim": "BGS-TRACE-2089",
+  "result": "PASS",
+  "reviewer": "neumann_handoff_union",
+  "source_hashes": {
+    "mathematics/fixed-map/native-syndetic-occupation-separated-primitive-phase-compensation.md": "b07187312a8fb4eb96bb969e8493e68f0cf81b16bbad0bd364395a8643d8135f",
+    "mathematics/fixed-map/native-microscopic-halo-conditional-force-cancellation.md": "c40d774bfd366474d096153a1418a61b4a874eb72820ffc58c1e00a07ef04c39"
+  },
+  "replays": [
+    {
+      "id": "2089",
+      "source": "computations/verification/verify_syndetic_occupation_separated.py",
+      "sha256": "8e9ad8b8fee004787b1780274b44abe6448924f79c9f4ca0c93125df10bb2b62",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "e12225e488761065c8e75fbcc1b14ad8655caa7ce3ecc95d0c489e73ff805523",
+          "output_bytes": 388
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "e12225e488761065c8e75fbcc1b14ad8655caa7ce3ecc95d0c489e73ff805523",
+          "output_bytes": 388
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "e12225e488761065c8e75fbcc1b14ad8655caa7ce3ecc95d0c489e73ff805523",
+          "output_bytes": 388
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "e12225e488761065c8e75fbcc1b14ad8655caa7ce3ecc95d0c489e73ff805523",
+          "output_bytes": 388
+        }
+      ],
+      "seconds": 2.5,
+      "stdout": "PASS 280 integral full-calendar syndetic/no-wrap/primitive/histogram/deck counterexample fixtures at literal cutoff and odd modulus 41^70; 6086 exact integer circular-angle endpoint guards; 65520 perturbation graph/seam edge-cover checks; 89 independently sampled nonflat-unitary anchor orthogonality and positive angular moments. These verify finite mechanisms, not a native asymptotic.\n"
+    },
+    {
+      "id": "2089",
+      "source": "formalization/Bgs/SyndeticOccupationSeparatedFinite.lean",
+      "sha256": "0ba628a5b5e2113df82707d31a375721a4f467e7b9092208271889f02f1a214f",
+      "local_module_sha256": {},
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "",
+      "seconds": 2.29,
+      "finite_scope": "Standalone registered finite lemmas, pinned Lean 4.33.1 with warnings as errors; the entire analytic statement is not a Lean theorem."
+    },
+    {
+      "id": "2089",
+      "source": "computations/verification/verify_native_local_swap_phase_finite.py",
+      "sha256": "5aa696dc6458b90ee087efe197e491843d5e840f44b2f040a8f8f28404f9a56b",
+      "local_module_sha256": {
+        "computations/verification/verify_native_cyclic_force_codes_finite.py": "6d7fb9627e925faa6c8db4b572e7ec66f60e6f71f3095ca9433b0610c89b755c"
+      },
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "34d79c70be2ca0bb186d7759799aeccde2f932dc1fe0ee40dea4bface132592d",
+          "output_bytes": 1111
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 0.71,
+      "stdout": "{\"checks\": {\"actual_41_adic_clean_force_and_integer_total\": 260, \"compulsory_exchange_zero_untouched_link_bound\": 4064, \"conjugation_equivariant_local_classification\": 1036, \"every_proper_period_rejected\": 2105, \"exact_anchor_phase_pigeonhole_plus_sector_margins\": 4096, \"exact_pointwise_matched_angle_and_positive_real_part\": 244, \"exact_unitary_normalization\": 4, \"exact_unrestricted_one_anchor_orthogonality\": 16, \"flat_multiple_pair_factorization\": 12, \"flat_signed_swap_loss_and_matched_gain\": 4, \"literal_deck_including_cyclic_seam\": 260, \"many_disjoint_occupation_coordinates\": 260, \"native_syndetic_unique_long_zero_run\": 260, \"nonempty_package_subtraction_exact\": 4, \"once_counted_true_coordinate_pairs\": 41256, \"oriented_raw_path_sum_equals_full_true_bridge_contraction\": 12, \"robust_macroscopic_unequal_anchor_lower_bound\": 260, \"true_link_expansion_total_bound\": 4, \"true_local_sums_matched_nonnegative_unrestricted_real\": 194, \"true_positive_bridge_comparison\": 4}, \"scope\": \"finite true path sums for synthetic unitaries and 41-adic profile guards; not a native spectral limit\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "id": "2089",
+      "source": "computations/verification/verify_native_dilute_record_tv.py",
+      "sha256": "e7e78d2bc3134c9adc2e12c324855457daa5ca9576f70882f92f8421ea881a74",
+      "local_module_sha256": {
+        "computations/verification/verify_sparse_position_relation.py": "538b506712e36f2f1bec9850a3d009129f9bf520b14506a711ff5836543ddbf8"
+      },
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "9cf482f96b09be97157290428c7c00a1aa8556558f38c929dab51313f4a15058",
+          "output_bytes": 400
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "9cf482f96b09be97157290428c7c00a1aa8556558f38c929dab51313f4a15058",
+          "output_bytes": 400
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "9cf482f96b09be97157290428c7c00a1aa8556558f38c929dab51313f4a15058",
+          "output_bytes": 400
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "9cf482f96b09be97157290428c7c00a1aa8556558f38c929dab51313f4a15058",
+          "output_bytes": 400
+        }
+      ],
+      "seconds": 2.23,
+      "stdout": "PASS 19 genuine nonflat direct full-word support inventories (192178 raw physical-form pairs, 12330 grouped joint records) vs transferred counting variation including cyclic length-1,2,3,>=4 gaps; 6960 deterministic integral buffer/time exposure checks; 54 literal N=3 fixed-tau conditional halo inequalities at 165 digits. Counterexample coverage is finite and does not infer a spectral asymptotic.\n"
+    },
+    {
+      "id": "2089",
+      "source": "formalization/Bgs/HaloRecordCompensationFinite.lean",
+      "sha256": "e818e03e476a24325d982ea72ca18e5c93e3411eb7407e816b8961583b4264a2",
+      "local_module_sha256": {},
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "",
+      "seconds": 1.88,
+      "finite_scope": "Standalone registered finite lemmas, pinned Lean 4.33.1 with warnings as errors; the entire analytic statement is not a Lean theorem."
+    },
+    {
+      "id": "2089",
+      "source": "computations/verification/verify_independent_dilute_records_and_cusps.py",
+      "sha256": "db80ec4ebbfaf436a8e0c2bd9e6f0f16c0a9666953a0fa1b7d1238f55bc5537b",
+      "local_module_sha256": {
+        "computations/verification/verify_native_cyclic_force_codes_finite.py": "6d7fb9627e925faa6c8db4b572e7ec66f60e6f71f3095ca9433b0610c89b755c"
+      },
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "bc034fc31254f1cc694881bd8cfce99051a17afaf9470352870ec962a3f8de1d",
+          "output_bytes": 655
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 0.58,
+      "stdout": "{\"checks\": {\"actual_weyl_tight_frame_marginal_point_cap\": 12, \"all_record_counting_tv_equals_positive_gap_product\": 30, \"exact_full_signed_record_joint_changed_pairs_and_common_labels\": 4414, \"flat_gap_interior_cancellation\": 6, \"full_visibility_can_destroy_hidden_zero\": 6, \"one_sided_test_does_not_squeeze_both_endpoints\": 9, \"positive_static_disk_probability_no_hidden_conditioning\": 12, \"true_cusp_between_linear_and_quadratic\": 27, \"two_sided_linear_fast_component_bound\": 729}, \"scope\": \"complete record factorization for exact synthetic unitaries; separate finite native-frame/cusp analogues, not a proof of asymptotic dynamics\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "id": "2089",
+      "source": "computations/verification/verify_halo_full_record_independent.py",
+      "sha256": "d98ef2831af3a3e33a9b1a40c68b19adc8e9acc9916f2a8a66e088448e8ed4db",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "2b91e729fca4ca327da198ff1e0985e7db811fa0efd72510f0fa410af9ec2d12",
+          "output_bytes": 644
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "2b91e729fca4ca327da198ff1e0985e7db811fa0efd72510f0fa410af9ec2d12",
+          "output_bytes": 644
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "2b91e729fca4ca327da198ff1e0985e7db811fa0efd72510f0fa410af9ec2d12",
+          "output_bytes": 644
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "2b91e729fca4ca327da198ff1e0985e7db811fa0efd72510f0fa410af9ec2d12",
+          "output_bytes": 644
+        }
+      ],
+      "seconds": 1.28,
+      "stdout": "{\"checks\": {\"bounded_local_entries\": 297, \"brute_all_shared_halo_raw_paths\": 81, \"exact_one_N_reallocation_per_center\": 48, \"fixed_every_exterior_two_sided_dark_ratio\": 240, \"microscopic_complex_min_vs_TV_after_coarsening\": 12, \"seam_identity_total_true_stochastic_cycle\": 48, \"strictly_complex_projected_positive_sector_negative_control\": 1, \"true_absolute_identity_plus_swap_block\": 48, \"two_changed_centers_with_touching_fixed_boundary\": 960, \"unchanged_center_gets_no_strict_gain\": 57}, \"max_exposed_imaginary_plus\": 0.04008513953777275, \"scope\": \"independent finite conditional mathematical checks, not a numerically inferred asymptotic\"}\n"
+    }
+  ]
+}
