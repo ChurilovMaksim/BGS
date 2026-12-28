@@ -1,0 +1,296 @@
+[
+  {
+    "id": "BGS-TRACE-1760",
+    "title": "Actual two-ended compatible pin locking, central-word reduction and complete-channel sample-count obstruction",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+    "source": "mathematics/fixed-map/native-compatible-pin-locking-and-frame-obstruction.md",
+    "dependencies": [
+      "BGS-TRACE-522",
+      "BGS-TRACE-504",
+      "BGS-TRACE-568",
+      "BGS-TRACE-571",
+      "BGS-TRACE-1710",
+      "BGS-TRACE-1722"
+    ],
+    "dependency_scope": "Independent mathematical review of precisely scoped analytic proof; finite replay and Lean kernels check only stated constituent identities and arithmetic. Actual-native and nonnative comparisons are separately identified; no BGS conclusion.",
+    "evidence": [
+      "evidence/research/neumann_actual_pin_barriers_20261227/README.md",
+      "evidence/research/neumann_actual_pin_barriers_20261227/audit-pin-analytic-exceptional-dense.md"
+    ],
+    "verifiers": [
+      "computations/verification/verify_neumann_pin_locking_and_surgery_independent.py"
+    ],
+    "boundary": "Any actual affine closing deck and common reference at distance \u03ba \u03bb^(-m/2) on the x-cover: exact periodic difference yields O(|\u03b2|(1+log\u03ba)) pin locking and O(|\u03b2|\u03ba \u03bb^(-b)) outer-word replacement; positive balanced degree r local mixture stays \u22651\u2212Cr|\u03b2|(1+log\u03ba) from Haar in operator norm. The general nonnegative frame-potential bound N^(2r)\u03a3p_i\u00b2\u2212r! enforces effective sample count and \u03ba\u2273N^r for strong local comparison. At fixed r on weak polynomial \u03b2 and polynomial \u03ba this obstructs complete-channel mixing at every clock, without recurrence. The separate finite-band real-analytic interpolation comparator is NONNATIVE, has no uniform analytic strip and is coordinated with TRACE-1761; no literal pin law.",
+    "state": "proved",
+    "external_dependencies": [],
+    "formalization": [
+      "formalization/Bgs/PinLockingFinite.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  {
+    "id": "BGS-TRACE-1761",
+    "title": "Deck-covariant nearby analytic surgery defeats pinned Sine2 and canonical plateau inference from absolute conditional channels",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+    "source": "mathematics/fixed-map/native-nearby-analytic-pinned-surgery.md",
+    "dependencies": [
+      "BGS-TRACE-504",
+      "BGS-TRACE-522",
+      "BGS-TRACE-567",
+      "BGS-TRACE-796",
+      "BGS-TRACE-1525",
+      "BGS-TRACE-1710",
+      "BGS-TRACE-1712",
+      "BGS-TRACE-1722",
+      "BGS-TRACE-1751",
+      "BGS-TRACE-1760"
+    ],
+    "dependency_scope": "Independent mathematical review of precisely scoped analytic proof; finite replay and Lean kernels check only stated constituent identities and arithmetic. Actual-native and nonnative comparisons are separately identified; no BGS conclusion.",
+    "evidence": [
+      "evidence/research/neumann_actual_pin_barriers_20261227/README.md",
+      "evidence/research/neumann_actual_pin_barriers_20261227/audit-pin-analytic-exceptional-dense.md"
+    ],
+    "verifiers": [
+      "computations/verification/verify_neumann_nearby_surgery.py",
+      "computations/verification/verify_neumann_conditional_pin_transfer.py",
+      "computations/verification/verify_neumann_pin_locking_and_surgery_independent.py"
+    ],
+    "boundary": "NONNATIVE additional N-dependent pulse on the actual literal starting cocycle: exact Weyl covariance, fixed physical-twist-strip N^(\u22121+o(1)) difference and every-deck subexponential-window absolute op-norm degree-r error O(r/L+r log(N/w)/N), L\u2192\u221e and L=o(log N), at m comparable to N. Rounding modified pin to M=\u230a3N/2\u230b roots forces canonical liminf V#\u226516>8/3 and weak Sine2 failure; growing root order N/s with s\u2192\u221e, s=o(L), product condition r s (L^(-1)+log(N/w)/N)\u21920 permits canonical divergence and weak vacuum. Distinct corroborating finite-band bounded-real-axis analytic comparison retains complete unnormalized conditional trace norms exponentially well but lacks uniform strip, and yields bare pin; dyadic exact fibre-law identity already TRACE-1740 and not registered again. Neither comparison is the original fixed score; absolute channels do not control relative entry or unnormalized high trace moments.",
+    "state": "proved",
+    "external_dependencies": [],
+    "formalization": [
+      "formalization/Bgs/NearbySurgeryFinite.lean",
+      "formalization/Bgs/NearbySurgerySpikeFinite.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  {
+    "id": "BGS-TRACE-1762",
+    "title": "Actual unmeasured marginal escape and macroscopic Weyl bandwidth of commuting pin surgery",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+    "source": "mathematics/fixed-map/native-unmeasured-marginal-escape-and-surgery-bandwidth.md",
+    "dependencies": [
+      "BGS-TRACE-522",
+      "BGS-TRACE-1551",
+      "BGS-TRACE-1700",
+      "BGS-TRACE-1703",
+      "BGS-TRACE-1761"
+    ],
+    "dependency_scope": "Independent mathematical review of precisely scoped analytic proof; finite replay and Lean kernels check only stated constituent identities and arithmetic. Actual-native and nonnative comparisons are separately identified; no BGS conclusion.",
+    "evidence": [
+      "evidence/research/neumann_actual_pin_barriers_20261227/README.md",
+      "evidence/research/neumann_actual_pin_barriers_20261227/audit-projective-marginal-alt.md"
+    ],
+    "verifiers": [
+      "computations/verification/verify_neumann_marginal_escape.py"
+    ],
+    "boundary": "Literal fixed \u03c4, N=41^n, actual traceless Ad U and arbitrary narrow ordinary Weyl-ball-supported masks commuting with scalar. Measured contraction at m~(log N)^2 implies sum of genuine unmeasured outside-mask marginal masses \u22651/3; static mask gives squared outside mass \u2265c/log\u00b2N on every traceless eigenoperator and analogous arc radius O(log^(-3)N). Exact deck covariance then forces a commuting Hermitian pin generator to have high x-Fourier Wiener/HS tail \u2265c/log N times its traceless pin norm. A genuinely fixed/o(N) x-degree covariant commuting pulse has scalar pin; no coherent union or microscopic pair-count/pinned law. This actual-native corollary distinguishes the nonnative surgery of TRACE-1761.",
+    "state": "proved",
+    "external_dependencies": [],
+    "formalization": [
+      "formalization/Bgs/MarginalEscapeFinite.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  {
+    "id": "BGS-TRACE-1763",
+    "title": "Exact arbitrary narrow-mask residual gauges and missing coherent winding signs in native all-twist singular data",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+    "source": "mathematics/fixed-map/native-arbitrary-mask-twist-gauge.md",
+    "dependencies": [
+      "BGS-TRACE-522",
+      "BGS-TRACE-1613",
+      "BGS-TRACE-1700",
+      "BGS-TRACE-1701",
+      "BGS-TRACE-1702",
+      "BGS-TRACE-1703",
+      "BGS-TRACE-1740"
+    ],
+    "dependency_scope": "Independent mathematical review of precisely scoped analytic proof; finite replay and Lean kernels check only stated constituent identities and arithmetic. Actual-native and nonnative comparisons are separately identified; no BGS conclusion.",
+    "evidence": [
+      "evidence/research/neumann_actual_pin_barriers_20261227/README.md",
+      "evidence/research/neumann_actual_pin_barriers_20261227/audit-arbitrary-mask-dense.md"
+    ],
+    "verifiers": [
+      "computations/verification/verify_neumann_arbitrary_mask_twist_gauge.py",
+      "computations/verification/verify_neumann_arbitrary_mask_twist_gauge_independent.py"
+    ],
+    "boundary": "Literal \u03c4 and arbitrary ordinary narrow coordinate Weyl masks, all real translated twist characteristics: one unique common raw center residual per feasible Taylor-cut edge, exact endpoint diagonal and scalar gauge telescope; all cut singular values coincide and true singular values differ only by 2m \u03b5_N(1+\u03b5_N)^m. Closed R-fixed half translations attach exact integer winding parity, and whole cut trace difference is \u22122 times coherently signed odd-winding subtotal, with full uncut trace error \u22642N\u00b2m \u03b5_N(1+\u03b5_N)^m. Not arbitrary subspaces, no quantitative lower signed gap or equality of infinite-precision uncut singular spectra; no pin universality or nonuniversality limit.",
+    "state": "proved",
+    "external_dependencies": [],
+    "formalization": [
+      "formalization/Bgs/ArbitraryMaskTwistGaugeFinite.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  {
+    "id": "BGS-TRACE-1764",
+    "title": "Effective literal native signed-charge phase separation and arbitrary relative-profile finite-clock Cesaro floor",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+    "source": "mathematics/fixed-map/native-effective-profile-clock-floor.md",
+    "dependencies": [
+      "BGS-FM-011",
+      "BGS-TRACE-826",
+      "BGS-TRACE-1005",
+      "BGS-TRACE-1740",
+      "BGS-TRACE-1744",
+      "BGS-TRACE-1745"
+    ],
+    "dependency_scope": "Independent mathematical review of precisely scoped analytic proof; finite replay and Lean kernels check only stated constituent identities and arithmetic. Actual-native and nonnative comparisons are separately identified; no BGS conclusion.",
+    "evidence": [
+      "evidence/research/neumann_actual_pin_barriers_20261227/README.md",
+      "evidence/research/neumann_actual_pin_barriers_20261227/audit-native-effective-profile-arithmetic.md"
+    ],
+    "verifiers": [
+      "computations/verification/verify_neumann_native_effective_profile.py"
+    ],
+    "boundary": "At literal \u03c4 and native certificate scope N=41^n, every nonconstant signed integer charge profile with \u2113\u00b9\u2264R and any nonoriginal combined Galois/dyadic alternative: explicit symmetric integer polynomial coefficient-field/degree/height bound plus pinned Roy effective Lindemann-Weierstrass Theorem 1.1 gives phase gap \u2265exp(\u2212B_{N,R}), with the audited differing-profile extension to arbitrary alternate profiles of bounded charge. Uniform finite-clock character Cesaro bound 2/(B \u03b4), effective but only triple-exponential sufficient clock for fixed R. No useful Heisenberg decay or microscopic spacing. Full mathematical proof not formalized.",
+    "state": "proved",
+    "external_dependencies": [
+      "EXT-ROY-2016"
+    ],
+    "formalization": [
+      "formalization/Bgs/NativeEffectiveProfileArithmetic.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  {
+    "id": "BGS-TRACE-1765",
+    "title": "Actual native projective bounded-charge Heisenberg time Gram and uniform dephasing obstruction",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+    "source": "mathematics/fixed-map/native-projective-character-heisenberg-rank-obstruction.md",
+    "dependencies": [
+      "BGS-TRACE-1005",
+      "BGS-TRACE-1745",
+      "BGS-TRACE-1764"
+    ],
+    "dependency_scope": "Independent mathematical review of precisely scoped analytic proof; finite replay and Lean kernels check only stated constituent identities and arithmetic. Actual-native and nonnative comparisons are separately identified; no BGS conclusion.",
+    "evidence": [
+      "evidence/research/neumann_actual_pin_barriers_20261227/README.md",
+      "evidence/research/neumann_actual_pin_barriers_20261227/audit-native-effective-profile-arithmetic.md"
+    ],
+    "verifiers": [
+      "computations/verification/verify_neumann_projective_clock_rank.py"
+    ],
+    "boundary": "Literal fixed \u03c4, actual native eigenvalues with exact projective independence, all square-free k-products distinct for 1\u2264k<N. D=binom(N,k) points force a nonzero zero-sum charge of \u2113\u00b9\u22642k with phase distance \u22642\u03c0/D; uniform over clock starts, discrepancy sup over these characters \u22651\u2212\u03c0\u00b2(B\u00b2\u22121)/(6D\u00b2). Time-snapshot PSD Gram diagonal one rank\u2264B gives Tr G\u00b2\u2265D\u00b2/B and ||G\u2212I||op\u2265D/B\u22121. For fixed k\u22652, B=O(N), uniform character decay impossible and Gram operator distance diverges; no lower bound for a particular scalar trace filter or canonical metric. Distinct from TRACE-1760 twist-sampling count.",
+    "state": "proved",
+    "external_dependencies": [],
+    "formalization": [
+      "formalization/Bgs/ProjectiveCharacterClockFinite.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  {
+    "id": "BGS-TRACE-1770",
+    "title": "Exact calibrated fixed-support one-step native inverse and dimension-uniform finite-feature physical-time metric",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+    "source": "mathematics/fixed-map/native-one-step-calibrated-inverse.md",
+    "dependencies": [
+      "BGS-TRACE-522",
+      "BGS-TRACE-826",
+      "BGS-TRACE-1609",
+      "BGS-TRACE-1740"
+    ],
+    "dependency_scope": "Independent mathematical review of exact scoped inverse, transport, or winding proof. Finite replays and Lean verify only listed constituent finite identities. Actual-native, general deterministic, and NONNATIVE comparators are distinguished; no literal BGS conclusion.",
+    "evidence": [
+      "evidence/research/neumann_native_inverse_coherent_winding_20261227/README.md",
+      "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-one-step-calibrated-inverse.md",
+      "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-native-one-step-calibrated-inverse-alt.md",
+      "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-native-fixed-physical-calibrated-inverse-alt.md",
+      "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-final-inverse-winding-exterior.md",
+      "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-linear-inverse-refinements-exterior.md"
+    ],
+    "verifiers": [
+      "computations/verification/verify_neumann_one_step_inverse.py",
+      "computations/verification/verify_neumann_fixed_physical_inverse.py",
+      "computations/verification/verify_neumann_separated_one_step_linear.py"
+    ],
+    "boundary": "Exact first four complete balanced one-step h=0 moments determine centered fixed-support algebraic scores modulo four half-shifts at any nonzero algebraic beta=N tau. Two nonzero parity calibration coefficients select actual pin. Quantitative four-atom Hausdorff in full adjoint norm O(eps^(1/4)); at fixed small physical tau (including literal 10^-80) exact scaled Weyl probe metric controls coefficient l2 even for unbounded N tau. Full-adjoint canonical square-root/absolute precision o(N^-6)/o(N^-8), local weak transfer o(N^-4); dimension-independent 4s real scalar feature tensor contractions of degrees <=4 give score inversion only, canonical o(N^-10)/o(N^-12), local weak o(N^-8). Neither input follows from existing long-time conditional estimates, and no comparator with known literal pin statistics supplied. Separated actual four reference atoms (only two nonzero independent calibrated parity blocks required) improve to linear error in eps via a=sigma0/72, 35000 a^-6 eps once 32(147 eps)^(1/4)<=a/4. Full-adjoint canonical root/add and W1 precisions o(N^-3/2), o(N^-2), o(N^-1); projected feature precisions o(N^-5/2), o(N^-3), o(N^-2).",
+    "state": "proved",
+    "external_dependencies": [
+      "EXT-POPESCU-2023"
+    ],
+    "formalization": [
+      "formalization/Bgs/NativeFixedPhysicalCouplingInverseFinite.lean",
+      "formalization/Bgs/NativeSeparatedOneStepLinearFinite.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  {
+    "id": "BGS-TRACE-1771",
+    "title": "Exact rare prime-clock orbit and integer tomography inverse of the four physical projective pin spectra",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+    "source": "mathematics/fixed-map/native-prime-clock-projective-pin-extraction.md",
+    "dependencies": [
+      "BGS-TRACE-522",
+      "BGS-TRACE-1005",
+      "BGS-TRACE-1609",
+      "BGS-TRACE-1740",
+      "BGS-TRACE-1770"
+    ],
+    "dependency_scope": "Independent mathematical review of exact scoped inverse, transport, or winding proof. Finite replays and Lean verify only listed constituent finite identities. Actual-native, general deterministic, and NONNATIVE comparators are distinguished; no literal BGS conclusion.",
+    "evidence": [
+      "evidence/research/neumann_native_inverse_coherent_winding_20261227/README.md",
+      "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-prime-clock-projective-dense.md"
+    ],
+    "verifiers": [
+      "computations/verification/verify_neumann_prime_clock_projective.py"
+    ],
+    "boundary": "Exact h=0 physical spectral-class law at primes p>5: orbit multiplicities modulo p reveal four fixed half-character powered spectra despite arbitrary primitive collisions. Nonresonant intensity separation matches lanes; integer tomography from 2^(k-1)>N\u00b3 distinct prime clocks determines unordered projective spectra, with optional two-clock simple-lane rigidity. Qualitative PNT gives O(log N) clocks in fixed positive-width proportional band eventually. Requires exact atom identification and counts (rounding accuracy <1/(2 Delta_p)), not conditional Haar moments, or approximate spectral measures; unmarked data leave four-lane permutation, no scalar pinned limit.",
+    "state": "proved",
+    "external_dependencies": [
+      "EXT-POPESCU-2023",
+      "EXT-ZAGIER-1997"
+    ],
+    "formalization": [
+      "formalization/Bgs/PrimeOrbitGibbsTransportFinite.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  {
+    "id": "BGS-TRACE-1772",
+    "title": "Exact marked symbolic prime-orbit Frobenius recovery of individual native pin intensities",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+    "source": "mathematics/fixed-map/native-symbolic-prime-orbit-frobenius.md",
+    "dependencies": [
+      "BGS-TRACE-522",
+      "BGS-TRACE-1609",
+      "BGS-TRACE-1740",
+      "BGS-TRACE-1770",
+      "BGS-TRACE-1771"
+    ],
+    "dependency_scope": "Independent mathematical review of exact scoped inverse, transport, or winding proof. Finite replays and Lean verify only listed constituent finite identities. Actual-native, general deterministic, and NONNATIVE comparators are distinguished; no literal BGS conclusion.",
+    "evidence": [
+      "evidence/research/neumann_native_inverse_coherent_winding_20261227/README.md",
+      "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-symbolic-prime-orbit-frobenius-alt.md"
+    ],
+    "verifiers": [
+      "computations/verification/verify_neumann_symbolic_prime_frobenius.py"
+    ],
+    "boundary": "Same-support two-parameter symbolic deformation makes p-adic spectral projectors integral at all rational compatible points for good primes p>N; formal characteristic-zero frequency labels retained under coefficient reduction. Primitive orbit mod-p cancellation, matrix trace Frobenius and four Walsh marks recover each half-pinned trace intensity modulo p, with labels. At fixed N infinitely many exact marked symbolic clock data determine characteristic-zero coefficients of finite targets and permit analytic undeformation to actual literal tau. Counterexamples rule out unproved plain numerical projector integrality/divided-power reduction. Not a finite practical CRT bound, numerical Heisenberg reconstruction, or Gibbs/pinned limit.",
+    "state": "proved",
+    "external_dependencies": [],
+    "formalization": [
+      "formalization/Bgs/PrimeOrbitGibbsTransportFinite.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  }
+]

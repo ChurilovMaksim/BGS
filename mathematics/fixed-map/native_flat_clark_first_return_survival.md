@@ -63,7 +63,7 @@ For \(1\le a\le N\), on \(|x|\le N/2\), \(P_{N,a}(x)\le C a/(a^2+x^2)\), \(\|P'_
  e_*(e^{-a/N})\le \epsilon_N(R)+CR/a,\quad
  \epsilon_N(R)\le e_*(e^{-a/N})+C\frac aR(1+\log(R/a))\quad(1\le a\le R<N/2).            \tag{4}
 \]
-For the first compare \(P*X_N\) to \(P*B_R*X_N\): normalized L1 difference is at most \(\|P-P*B_R\|_1\le CR/a\), since \(X_N\) has mass N and the translation cost is controlled by \(P'\). Convolution of \(B_R*X_N-1\) is an L1 contraction. The second follows by first smoothing the box with P: \(\|B_R-B_R*P\|_1\le\int P(x)\min(2,2|x|/R)dx\), bounded by the stated Cauchy-tail integral. Same constants for all N large enough; parameters are fixed before the N limit.
+The first inequality holds separately for every $1\le a\le N$ and $1\le R<N/2$; the restriction $a\le R$ applies only to the second. For the first compare \(P*X_N\) to \(P*B_R*X_N\): normalized L1 difference is at most \(\|P-P*B_R\|_1\le CR/a\), since \(X_N\) has mass N and the translation cost is controlled by \(P'\). Convolution of \(B_R*X_N-1\) is an L1 contraction. The second follows by first smoothing the box with P: \(\|B_R-B_R*P\|_1\le\int P(x)\min(2,2|x|/R)dx\), bounded by the stated Cauchy-tail integral. Same constants for all N large enough; parameters are fixed before the N limit.
 
 Equations (1) and (4) prove equivalence of the following three targets in their stated orders:
 \[

@@ -1,0 +1,35 @@
+$ lean --version
+exit = 0
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+$ lean NativeDenseSphereFinite.lean
+exit = 0
+'NativeDenseSphere.nonemptyClock' depends on axioms: [propext]
+'NativeDenseSphere.forcedResidual' depends on axioms: [propext, Quot.sound]
+'NativeDenseSphere.exceptionBudget' does not depend on any axioms
+'NativeDenseSphere.denseNegative' does not depend on any axioms
+
+$ python3 check_native_dense_sphere_and_fejer.py
+exit = 0
+{"exact_cyclic_fourth_moment_identities": 200, "exact_degree_fourier_fejer_witnesses": 1783, "exact_nonempty_cutoffs": 53258, "exact_relative_exceptions": 6300, "exact_sphere_Cauchy_tests": 2100, "native_asymptotic_simulated": false, "regular_clock_strict_prefix_counterexamples": 96, "status": "pass"}
+
+$ python3 -O check_native_dense_sphere_and_fejer.py
+exit = 1
+Traceback (most recent call last):
+  File "check_native_dense_sphere_and_fejer.py", line 3, in <module>
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+
+$ python3 -OO check_native_dense_sphere_and_fejer.py
+exit = 1
+Traceback (most recent call last):
+  File "check_native_dense_sphere_and_fejer.py", line 3, in <module>
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+
+$ PYTHONOPTIMIZE=1 python3 check_native_dense_sphere_and_fejer.py
+exit = 1
+Traceback (most recent call last):
+  File "check_native_dense_sphere_and_fejer.py", line 3, in <module>
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.

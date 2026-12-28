@@ -1,0 +1,785 @@
+{
+  "BGS-TRACE-1809": {
+    "claim": {
+      "id": "BGS-TRACE-1809",
+      "title": "Actual dyadic torsion-cycle phase gaps, spectator uniformity and sharper independent subset-clock intersection pairing",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-dyadic-sublattice-spectator-clock-intersection.md",
+      "dependencies": [
+        "BGS-TRACE-1293",
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1297",
+        "BGS-TRACE-1298",
+        "BGS-TRACE-1551",
+        "BGS-TRACE-1613",
+        "BGS-TRACE-1700",
+        "BGS-TRACE-1703",
+        "BGS-TRACE-1804"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "evidence": [
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/README.md",
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-dyadic-sublattice-spectator-clock-intersection-arithmetic.md",
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-dyadic-sublattice-spectator-clock-intersection-deck.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_dyadic_sublattice_intersection.py"
+      ],
+      "boundary": "Literal tau, N=41^n, any fixed M=2^s with M tau\u226410^-8. Positive sublattice Fej\u00e9r norm localization to S_M, exact cut images in disjoint destination torsion balls, true Q piece cycle, weighted first exit phased markers, finite cyclic DFT of both positive moduli, primitive nonzero-trace elimination of nonzero dyadic phases. Phase-uniform c_M/log N extends to arbitrary finite spectator unitary by spectral decomposition. Given supplied s fixed local subset-clock approximate eigenconditions with intersection exactly one opposite-sign pair, TRACE1298 extraction + spectator yields scalar distance O(log N*(primitive collective defects + supplied clock defects + N^-\u03b2)), no common frame or independent Q_A condition. Degree2 selected pair clock and total clock excludes complementary candidate at c/log. Does not infer a subset clock from arbitrary near-total cluster, no arbitrary growing M or near-total gap/pin law.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeDyadicClockIntersectionFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    "contract_sha256": "9586701aa30eb4941a2b3ea76b4c1a5cb28834d4fce93c72c3bf1056851c7d58",
+    "files": {
+      "mathematics/fixed-map/native-dyadic-sublattice-spectator-clock-intersection.md": "60920e5ee5c360c6138a9b2ab1cbc11e9cac4148d1431b93649409350d58e771",
+      "computations/verification/verify_neumann_dyadic_sublattice_intersection.py": "d63c5154f3366aa3b72889e253cd00504e465a0c7a574575ad8f227d99089c9d",
+      "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/README.md": "96f7983113af0152c10052014b5cc37978aeac7f8079cf6ab8a781de0b78e22b",
+      "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-dyadic-sublattice-spectator-clock-intersection-arithmetic.md": "874f8470572e0048bfdb1007a38bc2a457e856e22e030fdf84c9d642bb31b25e",
+      "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-dyadic-sublattice-spectator-clock-intersection-deck.md": "384f71472274eea4573209d0db574f3755a879e08e9872b3e6a063884b747743",
+      "formalization/Bgs/NativeDyadicClockIntersectionFinite.lean": "59cda28d67e0135dc19b1f786d8224931879801571372a82749e73167ada6515"
+    },
+    "dependency_sources": {
+      "BGS-TRACE-1293": {
+        "source": "mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md",
+        "sha256": "f19528a4651d3dd0bb391a62da48edc7c2aa9eb1a10ec67eeef62c930bf1d581"
+      },
+      "BGS-TRACE-1296": {
+        "source": "mathematics/fixed-map/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity.md",
+        "sha256": "ddec053e1ef75d3bd79e9baf94024b67cc945a9cb0b9f86b5946dcecd8e7b9c1"
+      },
+      "BGS-TRACE-1297": {
+        "source": "mathematics/fixed-map/native_holonomy_subcritical_multiplicativity_and_critical_curvature.md",
+        "sha256": "533631ed85ce6a2fa07563ff4d5a025de32e19109c0fa73fb0eb29fe37e181b3"
+      },
+      "BGS-TRACE-1298": {
+        "source": "mathematics/fixed-map/native_all_fixed_degree_stationary_gap_and_independent_pair_clock_rigidity.md",
+        "sha256": "3f53eb4eb6812d67161d877c0df865b3c28acd81225930cb8d3e0193d012a925"
+      },
+      "BGS-TRACE-1551": {
+        "source": "mathematics/fixed-map/native_sharp_one_copy_joint_holonomy_gap_and_bridge_coercivity.md",
+        "sha256": "4150295aac97d87ffdf74b678f1ef20f1ca4f9eaac979f17dda6246924df76b7"
+      },
+      "BGS-TRACE-1613": {
+        "source": "mathematics/fixed-map/native_literal_heisenberg_uniform_deck_conditional_energy.md",
+        "sha256": "b9ecc0f81b7c027da68cc682d8b462efb9d989d64104d81a42081f8f5ac03713"
+      },
+      "BGS-TRACE-1700": {
+        "source": "mathematics/fixed-map/native_real_moving_aperture_excursion_loss.md",
+        "sha256": "5ae4de6b0142b9b4a7e38fafcf884f8f4d3357fa9f832f15c56f8429c5f7e5f5"
+      },
+      "BGS-TRACE-1703": {
+        "source": "mathematics/fixed-map/native_arbitrary_moving_weyl_tube_traceless_escape.md",
+        "sha256": "47523f7ac8859fb7dda51878d57e155d8d55cf346c8e8643470f367c34859350"
+      },
+      "BGS-TRACE-1804": {
+        "source": "mathematics/fixed-map/native-even-winding-commutator-anchor-gap.md",
+        "sha256": "a902d3c7a14de2f4ec002cd8e819300472d094b0e73e2d0b9979fa8af4a32bfa"
+      }
+    }
+  },
+  "BGS-TRACE-1810": {
+    "claim": {
+      "id": "BGS-TRACE-1810",
+      "title": "Exact finite-log sine-window independent pair-clock coherence cost and leading classical nonpair obstruction",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-pair-clock-window-commutator-cost.md",
+      "dependencies": [
+        "BGS-TRACE-1293",
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1297",
+        "BGS-TRACE-1298",
+        "BGS-TRACE-1551",
+        "BGS-TRACE-1613",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1809"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "evidence": [
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/README.md",
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-pair-clock-window-dense.md",
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-pair-clock-window-commutator-cost-arithmetic.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_pair_clock_window.py"
+      ],
+      "boundary": "Actual fixed tau, degree two, any true opposite-sign pair A. Exact sine-taper Fourier phase windows J, integrated unit norm and \u03bc_J=4sin\u00b2(\u03c0/2(J+1)) pair residual, homogeneous actual s=1 intersection pairing estimate. Integrated collective projection defect cost exact \u03a3_l,j a_j\u00b2||((R^A_{B^-jl})*R_l^A\u2212I)X||\u00b2 from covariance, no growing-l symbol approximation. Necessarily \u2265c/log\u00b2N at J=C logN for complementary common near-modes with global defects o(1/log), using projected one-copy scalar/traceless gap; no upper proved. Actual leading classical TRACE1293 nonpaired joining \u03ba has no fixed half-torsion pair difference by marginal ergodicity/translation Fourier exclusion, sine-square averaged independent pair character cost positive in classical ordered limit. Not arbitrary quantum near-charge gap, no quantum realization asserted by this source, no product-of-probabilities claim or pinned law.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativePairClockWindowFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    "contract_sha256": "b03f45b358538e628ea2e160ee349eee3138fbdf90a1c5f02fd598a41661b2ef",
+    "files": {
+      "mathematics/fixed-map/native-pair-clock-window-commutator-cost.md": "0128d3c4718e0245aa35f3b121f0c12969e98adb3c7e4909a7d71498a1f28148",
+      "computations/verification/verify_neumann_pair_clock_window.py": "f6156cf2d54b152efd64dba5e7f6a1fd86263b2691a52f942464e041c9ab427d",
+      "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/README.md": "96f7983113af0152c10052014b5cc37978aeac7f8079cf6ab8a781de0b78e22b",
+      "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-pair-clock-window-dense.md": "f3526f5a5f4d03b2fedb561f5af8fdeebef8779882220363eb1f65dde9567d4a",
+      "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-pair-clock-window-commutator-cost-arithmetic.md": "6fb2371aa8e114d063381a18a0cdeb9776c943cef41a1067f237675c73ea91e5",
+      "formalization/Bgs/NativePairClockWindowFinite.lean": "da62d2b44e4e8a8ebce1e4f0d7bd53273fe4814bc7c8a64b60fe3d28018953f3"
+    },
+    "dependency_sources": {
+      "BGS-TRACE-1293": {
+        "source": "mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md",
+        "sha256": "f19528a4651d3dd0bb391a62da48edc7c2aa9eb1a10ec67eeef62c930bf1d581"
+      },
+      "BGS-TRACE-1296": {
+        "source": "mathematics/fixed-map/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity.md",
+        "sha256": "ddec053e1ef75d3bd79e9baf94024b67cc945a9cb0b9f86b5946dcecd8e7b9c1"
+      },
+      "BGS-TRACE-1297": {
+        "source": "mathematics/fixed-map/native_holonomy_subcritical_multiplicativity_and_critical_curvature.md",
+        "sha256": "533631ed85ce6a2fa07563ff4d5a025de32e19109c0fa73fb0eb29fe37e181b3"
+      },
+      "BGS-TRACE-1298": {
+        "source": "mathematics/fixed-map/native_all_fixed_degree_stationary_gap_and_independent_pair_clock_rigidity.md",
+        "sha256": "3f53eb4eb6812d67161d877c0df865b3c28acd81225930cb8d3e0193d012a925"
+      },
+      "BGS-TRACE-1551": {
+        "source": "mathematics/fixed-map/native_sharp_one_copy_joint_holonomy_gap_and_bridge_coercivity.md",
+        "sha256": "4150295aac97d87ffdf74b678f1ef20f1ca4f9eaac979f17dda6246924df76b7"
+      },
+      "BGS-TRACE-1613": {
+        "source": "mathematics/fixed-map/native_literal_heisenberg_uniform_deck_conditional_energy.md",
+        "sha256": "b9ecc0f81b7c027da68cc682d8b462efb9d989d64104d81a42081f8f5ac03713"
+      },
+      "BGS-TRACE-1804": {
+        "source": "mathematics/fixed-map/native-even-winding-commutator-anchor-gap.md",
+        "sha256": "a902d3c7a14de2f4ec002cd8e819300472d094b0e73e2d0b9979fa8af4a32bfa"
+      },
+      "BGS-TRACE-1809": {
+        "source": "mathematics/fixed-map/native-dyadic-sublattice-spectator-clock-intersection.md",
+        "sha256": "60920e5ee5c360c6138a9b2ab1cbc11e9cac4148d1431b93649409350d58e771"
+      }
+    }
+  },
+  "BGS-TRACE-1811": {
+    "claim": {
+      "id": "BGS-TRACE-1811",
+      "title": "Actual phase-uniform projective one-copy anchor gap and product-tensor exclusion",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-projective-anchor-and-product-tensor-gap.md",
+      "dependencies": [
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1297",
+        "BGS-TRACE-1551",
+        "BGS-TRACE-1613"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "evidence": [
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/README.md",
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-projective-anchor-and-product-tensor-gap-arithmetic.md",
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-projective-anchor-and-product-tensor-gap-gibbs.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_native_projective_anchor_product.py",
+        "computations/verification/verify_neumann_native_projective_anchor_product_independent.py"
+      ],
+      "boundary": "Literal physical tau=10^-80, N=41^n, actual ordinary fixed-holonomy Q,R_(7,0),R_(0,1). On traceless one-copy HS, independent arbitrary scalar phases \u03b6,\u03b11,\u03b12 have uniform summed residual \u2265c/log N. Exact covariance and finite fixed-word multiplication force the phases near four sign characters; positive left/right matrix moduli and nonzero normalized native traces exclude every nontrivial sign. For fixed r, normalized pure product operator tensors have distance to scalar tensor line O_r(log N times actual collective clock-and-anchor residual), hence Haar-complementary product tensors exhibit logarithmic joint gap. Near-product variant includes explicit norm perturbation error. No arbitrary entangled near-charge, collective all-sector or pin conclusion; fixed strength constants only.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeProjectiveAnchorFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    "contract_sha256": "98b0869d7feb240818d5b08d07f845d76cee104e9b267f29a9bc7066bc251de4",
+    "files": {
+      "mathematics/fixed-map/native-projective-anchor-and-product-tensor-gap.md": "1705907134d194b5e1ed1fcda480de33613f92850de8012be7345b9af1a000be",
+      "computations/verification/verify_neumann_native_projective_anchor_product.py": "3d07d355ad5d7415d6c33e54c34bd50e93b5e853403f47aa7fcab50135dda647",
+      "computations/verification/verify_neumann_native_projective_anchor_product_independent.py": "b7d03512cda27ff8d15166602f974bdf1980f1ca23d17f64fc6b497c9d860a6e",
+      "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/README.md": "96f7983113af0152c10052014b5cc37978aeac7f8079cf6ab8a781de0b78e22b",
+      "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-projective-anchor-and-product-tensor-gap-arithmetic.md": "6efa372d196cc0a76acf03b5b41e34f686ce8a95a6131d692601732961511869",
+      "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-projective-anchor-and-product-tensor-gap-gibbs.md": "e86d64b863abe8ce1cc3e69cfbeba1cdb9a7ffaa7bf9d7b7c55bb1d52c40d244",
+      "formalization/Bgs/NativeProjectiveAnchorFinite.lean": "51db355ec10622806c5a32c2bf89e08535524f88d6d41444384fc11e03cfd349"
+    },
+    "dependency_sources": {
+      "BGS-TRACE-1296": {
+        "source": "mathematics/fixed-map/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity.md",
+        "sha256": "ddec053e1ef75d3bd79e9baf94024b67cc945a9cb0b9f86b5946dcecd8e7b9c1"
+      },
+      "BGS-TRACE-1297": {
+        "source": "mathematics/fixed-map/native_holonomy_subcritical_multiplicativity_and_critical_curvature.md",
+        "sha256": "533631ed85ce6a2fa07563ff4d5a025de32e19109c0fa73fb0eb29fe37e181b3"
+      },
+      "BGS-TRACE-1551": {
+        "source": "mathematics/fixed-map/native_sharp_one_copy_joint_holonomy_gap_and_bridge_coercivity.md",
+        "sha256": "4150295aac97d87ffdf74b678f1ef20f1ca4f9eaac979f17dda6246924df76b7"
+      },
+      "BGS-TRACE-1613": {
+        "source": "mathematics/fixed-map/native_literal_heisenberg_uniform_deck_conditional_energy.md",
+        "sha256": "b9ecc0f81b7c027da68cc682d8b462efb9d989d64104d81a42081f8f5ac03713"
+      }
+    }
+  },
+  "BGS-TRACE-1812": {
+    "claim": {
+      "id": "BGS-TRACE-1812",
+      "title": "Actual quantum realization of atomless nonpair joining with full diffuse near-zero Floquet charge law",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-quantum-nonpair-joining-near-charge-realization.md",
+      "dependencies": [
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1259",
+        "BGS-TRACE-1293",
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1317",
+        "BGS-TRACE-1442",
+        "BGS-TRACE-1603",
+        "BGS-TRACE-1810"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "evidence": [
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/README.md",
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-quantum-nonpair-joining-near-charge-realization-alt.md",
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-quantum-nonpair-joining-deck.md",
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-realized-nonpair-polynomial-schmidt-companion-alt.md",
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-realized-nonpair-polynomial-schmidt-neumann.md",
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-realized-nonpair-uniform-window-cost-alt.md",
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-realized-nonpair-uniform-window-cost-exterior.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_native_quantum_nonpair_joining.py",
+        "computations/verification/verify_neumann_native_realized_nonpair_polynomial_schmidt_companion.py",
+        "computations/verification/verify_neumann_native_realized_nonpair_uniform_window_cost.py"
+      ],
+      "boundary": "Literal physical tau=10^-80, N=41^n, actual ordinary two-copy Q=Ad(U_N\u2297U_N) and true holonomies R_l. Exact auxiliary unitaries V_N on H_N\u2297H_N realize every invariant self-joining of product physical area with equal conjugacy total as a normalized vector X_N=vec(V_N)/N satisfying qualitative common-clock and all fixed-winding defects\u21920, exact same-sign pair densities I/N\u00b2 and one-leg I/N. For distinguished actual atomless relatively-independent conditional same-sum joining of TRACE1293, every noncommon independent integer endpoint shift sends its Husimi limit off original total-zero support by conditional atomlessness and finite torus fibers. Exact product Egorov plus PSD coherent cutoff separation implies full Floquet eigenangle coordinate distribution Haar on theta1+theta2\u2212theta3\u2212theta4=0. All repeated labels and shrinking individual pair matchings mass\u21920; project/normalize into actual four-distinct NONZERO charge common phase window width w_N\u21920 preserving all limits and exact orthogonality to full stationary eigenspace. Separate physical true broad P0 complementary normalized projection also retains all qualitative limits and near-clock residual; not simultaneous exact spectral-and-mask intersection. Product TRACE1442 tower proof has no stage-rate; no o(log^-C N) defects, no full N-dependent polynomial frame or polylog contraction conclusion. V_N auxiliary, not literal powers or spectral functions, no pinned BGS law. Separate exact uniform growing-window companion: positive pair-window coherence cost on actual diffuse qualitative nonpair near-modes for ANY J_N\u2192\u221e, via fixed-k clock shift and true pair conjugation, also separately projected charge/broad modes; no residual-rate or polylog gap inference.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeQuantumNonpairJoiningFinite.lean",
+        "formalization/Bgs/NonpairPolynomialSchmidtFinite.lean",
+        "formalization/Bgs/NativeUniformPairWindowFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    "contract_sha256": "ef7bbf818ef1a160436696a1fbed611aae1575e354fde71b4514577970c5bde6",
+    "files": {
+      "mathematics/fixed-map/native-quantum-nonpair-joining-near-charge-realization.md": "1ea87af1389112a8cbffca14ac3a03ea67f1dae90ed77023d4d4784cf539124a",
+      "mathematics/fixed-map/native-realized-nonpair-polynomial-schmidt-companion.md": "f4a693d881a15909814f32544745b0fb0d5e0a61b8be8bc9081aba2d4d025c47",
+      "mathematics/fixed-map/native-realized-nonpair-uniform-window-cost-obstruction.md": "0222452117cae9bdd40f8572996abd1982eeebf9a2f92cf78f82641147cb2cb0",
+      "computations/verification/verify_neumann_native_quantum_nonpair_joining.py": "f6d6c4c49b7f5c65952a2b15eacef591bcfabca35fc4d24226c636ffb6dfab6a",
+      "computations/verification/verify_neumann_native_realized_nonpair_polynomial_schmidt_companion.py": "922b1a02e81e50b82458268311410978f28d70457346a8b74157e928813a2c52",
+      "computations/verification/verify_neumann_native_realized_nonpair_uniform_window_cost.py": "b1cd51183ee0d48914ef03f42cb5b97728150d45f6c875adbedc4a84e7292e5a",
+      "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/README.md": "96f7983113af0152c10052014b5cc37978aeac7f8079cf6ab8a781de0b78e22b",
+      "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-quantum-nonpair-joining-near-charge-realization-alt.md": "87c7ea226b13ff13585fc51ae7391aea748c50224dce4e08a842eb05105f5d1a",
+      "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-quantum-nonpair-joining-deck.md": "c2a3894e8e691b6c2ebe77bc623f17b11e9dd2371c4801aa97e7db5e2ad77a45",
+      "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-realized-nonpair-polynomial-schmidt-companion-alt.md": "bf5fdc8c23793abdd24711af96b25b5280b8959ef8536eb551b7358ca7a22616",
+      "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-realized-nonpair-polynomial-schmidt-neumann.md": "bc9f44ae9ecbbfeeec21010c2cf4d0f0a7db540120af869c28278535034a2eeb",
+      "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-realized-nonpair-uniform-window-cost-alt.md": "740cd1673fb14dd89fc60c74e749c11e36691ae0da3f512233e3d1c7ebb4841c",
+      "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-realized-nonpair-uniform-window-cost-exterior.md": "c2afb20b5ac2adc5393b90fb56571308912754567febc7de051a60787f2d89dc",
+      "formalization/Bgs/NativeQuantumNonpairJoiningFinite.lean": "c2bfe6e39b097aaacdae4b8f5b8234f91e208ddc793395d4448b13f9221f70b8",
+      "formalization/Bgs/NonpairPolynomialSchmidtFinite.lean": "45dab5510a1d111f01c99ea47b9413bf539c5696a4a1d4f38ed0862da337ddea",
+      "formalization/Bgs/NativeUniformPairWindowFinite.lean": "8ab38964cddf64e5b9f21ab46e46031a27e5a4a0f0f65ad2a94e7b8fe3a75235"
+    },
+    "dependency_sources": {
+      "BGS-TRACE-1005": {
+        "source": "mathematics/fixed-map/native_projective_phase_independence.md",
+        "sha256": "bd2ddbae6da70c65db1963b0e94b0e99eeac995d9a1704747c917a1af0e5bc73"
+      },
+      "BGS-TRACE-1259": {
+        "source": "mathematics/fixed-map/native_low_total_tensor_logarithmic_singular_obstruction.md",
+        "sha256": "83b8ffad040bf9d49f95f64b245f7e8cf216f1e89153d43831062c1cf68a373c"
+      },
+      "BGS-TRACE-1293": {
+        "source": "mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md",
+        "sha256": "f19528a4651d3dd0bb391a62da48edc7c2aa9eb1a10ec67eeef62c930bf1d581"
+      },
+      "BGS-TRACE-1296": {
+        "source": "mathematics/fixed-map/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity.md",
+        "sha256": "ddec053e1ef75d3bd79e9baf94024b67cc945a9cb0b9f86b5946dcecd8e7b9c1"
+      },
+      "BGS-TRACE-1317": {
+        "source": "mathematics/fixed-map/native_complete_one_copy_broad_green_mixing_and_canonical_second_trace_renewal.md",
+        "sha256": "93ce3b00024aa552aa806c1720566657f7f7035c9bb3d80c4644bd5a103fa712"
+      },
+      "BGS-TRACE-1442": {
+        "source": "mathematics/fixed-map/native_hard_avoiding_joinings_unitary_realization.md",
+        "sha256": "56e92567607296a186b6e0cd28dd9026469fddb70bf143a0a24e31ad3b5438ca"
+      },
+      "BGS-TRACE-1603": {
+        "source": "mathematics/fixed-map/native_hard_green_word_singular_sandwich.md",
+        "sha256": "88696368fa843dd518c466bb158b373e71899882158fc95f0be5baa510b6dd30"
+      },
+      "BGS-TRACE-1810": {
+        "source": "mathematics/fixed-map/native-pair-clock-window-commutator-cost.md",
+        "sha256": "0128d3c4718e0245aa35f3b121f0c12969e98adb3c7e4909a7d71498a1f28148"
+      }
+    }
+  },
+  "BGS-TRACE-1813": {
+    "claim": {
+      "id": "BGS-TRACE-1813",
+      "title": "Actual bounded operator-Schmidt-rank collective joint gap by finite character-cycle stabilization",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-bounded-schmidt-collective-joint-gap.md",
+      "dependencies": [
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1297",
+        "BGS-TRACE-1426",
+        "BGS-TRACE-1551",
+        "BGS-TRACE-1613",
+        "BGS-TRACE-1703",
+        "BGS-TRACE-1806"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "evidence": [
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/README.md",
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-bounded-schmidt-collective-joint-gap-arithmetic.md",
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-bounded-schmidt-periodic-cycle-gibbs.md",
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-bounded-schmidt-sharp-logarithmic-companion-arithmetic.md",
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-bounded-schmidt-sharp-logarithmic-deck.md",
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-sharp-log-and-quantitative-schmidt-neumann.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_native_bounded_schmidt_collective_gap.py",
+        "computations/verification/verify_neumann_native_bounded_schmidt_quadratic_compression.py"
+      ],
+      "boundary": "Literal physical tau=10^-80, N=41^n, actual ordinary two-copy balanced clock/anchor action. For fixed operator Schmidt bound K and true unit Haar-complementary vector, summed joint residual at arbitrary unit clock phase and fixed unphased anchors is at least c_K/log^4 N by reduced square-root spectral cut, finite-dimensional approximate commuting character stabilization, exact periodic torsion model and actual true moving Weyl aperture escape. Separate exact periodic-cycle companion strengthens to c_K/log^2 N by exactly periodic left/right positive moduli, phase-uniform native one-copy gap and primitive nonzero normalized trace test, without moving-tube telescope. Constants depend on fixed K. Does not imply rank restriction or a full gap for arbitrary entangled near-charge clusters. No all-deck or pinned BGS inference. Stronger separately audited quadratic compression companion yields sharp c_D/log N uniform fixed-dimensional traceless subspace leakage and actual fixed-r joint defect for bounded one-factor rank and positive traceless weight, including all single-factor bounded-rank Haar-complementary vectors. Optimal order in rank-at-most-D sense by rank-one examples, no growing full gap.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeBoundedSchmidtFinite.lean",
+        "formalization/Bgs/NativeQuadraticCompressionFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    "contract_sha256": "b943762d2d9895bf2bdb9a3594e59f93e12df25b08ede1a4b5d8ef6e493c56e1",
+    "files": {
+      "mathematics/fixed-map/native-bounded-schmidt-collective-joint-gap.md": "741e6df0d979d8b49f88cccb33f71a7a4e5665ca73cb69db17f2703bfb6a3a9d",
+      "mathematics/fixed-map/native-bounded-schmidt-periodic-cycle-companion.md": "7ad1b163a09ce998b3fbce34f0c7c1609069a33e1f28875a220fd2f1bc6dac4f",
+      "mathematics/fixed-map/native-bounded-schmidt-sharp-logarithmic-companion.md": "de12fe328252bf659afc1f12314acafd3716c93c3cb9f1dd4c5fc0c4b909733b",
+      "computations/verification/verify_neumann_native_bounded_schmidt_collective_gap.py": "2831c618ac050c6b85cf9358e8700bf0a8d621f186962144d220c41120262616",
+      "computations/verification/verify_neumann_native_bounded_schmidt_quadratic_compression.py": "22f16ea9b1904cc5a56ac71b8658226c389237cbe9b175fb653caaad7e96102b",
+      "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/README.md": "96f7983113af0152c10052014b5cc37978aeac7f8079cf6ab8a781de0b78e22b",
+      "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-bounded-schmidt-collective-joint-gap-arithmetic.md": "d64e38dd6125199ec11eac1f5173ea30486aaf4be8790b85762c1cd0a38fc3cb",
+      "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-bounded-schmidt-periodic-cycle-gibbs.md": "1e3da2bf95799d2041e9f61f369e853351caaef581c9920f87e7b573430f8b65",
+      "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-bounded-schmidt-sharp-logarithmic-companion-arithmetic.md": "7d9595a571054b31cc4a87c12772cc2659e2c90315d4f2c2e348c95ed4ce34e9",
+      "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-bounded-schmidt-sharp-logarithmic-deck.md": "6f07b5f6e481c586e315d750d8b1ea913e28a13916a3b00511ca4d1a4e31adb0",
+      "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-sharp-log-and-quantitative-schmidt-neumann.md": "4479b268cf21407fb98197bc68d3b33409d232ec5d06895599f4926376dc7acc",
+      "formalization/Bgs/NativeBoundedSchmidtFinite.lean": "2dad7540760c21893b33ac264f3ba8e4184106fce989b8faf876cbeb9ab688bf",
+      "formalization/Bgs/NativeQuadraticCompressionFinite.lean": "9703f8e11bbbf260ccbf20d41503ffc1dd2e4c6f5a0349c69dd0150e8354f6b8"
+    },
+    "dependency_sources": {
+      "BGS-TRACE-1296": {
+        "source": "mathematics/fixed-map/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity.md",
+        "sha256": "ddec053e1ef75d3bd79e9baf94024b67cc945a9cb0b9f86b5946dcecd8e7b9c1"
+      },
+      "BGS-TRACE-1297": {
+        "source": "mathematics/fixed-map/native_holonomy_subcritical_multiplicativity_and_critical_curvature.md",
+        "sha256": "533631ed85ce6a2fa07563ff4d5a025de32e19109c0fa73fb0eb29fe37e181b3"
+      },
+      "BGS-TRACE-1426": {
+        "source": "mathematics/fixed-map/native_logarithmic_coherent_translation_track_exclusion_and_displacement_entropy.md",
+        "sha256": "122c27813bd1ac567f042fcca7c3c19bbf552002058e5c5a1834f6b2cfef14de"
+      },
+      "BGS-TRACE-1551": {
+        "source": "mathematics/fixed-map/native_sharp_one_copy_joint_holonomy_gap_and_bridge_coercivity.md",
+        "sha256": "4150295aac97d87ffdf74b678f1ef20f1ca4f9eaac979f17dda6246924df76b7"
+      },
+      "BGS-TRACE-1613": {
+        "source": "mathematics/fixed-map/native_literal_heisenberg_uniform_deck_conditional_energy.md",
+        "sha256": "b9ecc0f81b7c027da68cc682d8b462efb9d989d64104d81a42081f8f5ac03713"
+      },
+      "BGS-TRACE-1703": {
+        "source": "mathematics/fixed-map/native_arbitrary_moving_weyl_tube_traceless_escape.md",
+        "sha256": "47523f7ac8859fb7dda51878d57e155d8d55cf346c8e8643470f367c34859350"
+      },
+      "BGS-TRACE-1806": {
+        "source": "mathematics/fixed-map/native-broad-survivor-marginals-and-moving-gap-reduction.md",
+        "sha256": "b1e4a20d8e1418683af8fb31f25cdaca6ce3817e235385a8576d49e09fbf2b55"
+      }
+    }
+  },
+  "BGS-TRACE-1814": {
+    "claim": {
+      "id": "BGS-TRACE-1814",
+      "title": "Actual inverse-power near-mode operator-Schmidt delocalization with explicit growing-rank stability",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-quantitative-schmidt-delocalization-inverse-power.md",
+      "dependencies": [
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1297",
+        "BGS-TRACE-1302",
+        "BGS-TRACE-1551",
+        "BGS-TRACE-1613",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1809",
+        "BGS-TRACE-1813"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "evidence": [
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/README.md",
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-quantitative-schmidt-delocalization-deck.md",
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-quantitative-schmidt-delocalization-inverse-power-arithmetic.md",
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-quadratic-shadowed-schmidt-delocalization-deck.md",
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-quadratic-shadowed-schmidt-delocalization-neumann.md",
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-bounded-schmidt-quadratic-quantitative-dense.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_native_quantitative_schmidt_delocalization.py",
+        "computations/verification/verify_neumann_native_quadratic_shadowed_schmidt.py"
+      ],
+      "boundary": "Literal physical tau, N=41^n, actual traceless one-copy Q and primitive holonomies tensored by arbitrary finite spectator unitaries; summed joint defect D, sigma=op norm of reduced square root, K=ceil(4/sigma^2). Uniform explicit K^{3/2}D+N^{-gamma} >= c K^{-7} lambda^{-10K}/log^2 N by finite character polar/Hall stabilization, exact periodic-cycle rounding, and both moduli trace test. For D=O(N^{-a}) largest reduced eigenvalue <=C_a/log N. On true complementary balanced two-copy vectors remove scalar factor sectors using one-copy gap, then for either opposite-sign pairing or side Schmidt operator density entropy >=loglog N-O_a(1), exact rank at least c_a log N. No arbitrary entangled near-cluster monitored gap, no rate of qualitative nonpair realization, no pin BGS. Separate exact companion improves fixed subspace leakage to \u03b7+N^{-\u03ba/2}\u2265c K^{-3}\u03bb^{-3K}/log N for every nonzero traceless subspace dim\u2264K, uniform constants; \u03b7\u2265c\u2032 K^{-3}\u03bb^{-3K}/logN for K\u2264\u03balogN/(12log\u03bb). Arbitrary finite spectator effective cutoff K=ceil(4/||sqrt\u03c1||_op\u00b2) yields K^{3/2}D+N^{-\u03ba/2}\u2265same lower bound; true finite rank K\u2080 leakage c K\u2080^{-9/2}\u03bb^{-3K\u2080}/logN in its range, fixed positive traceless weight included by normalized projection. Quadratic compression internal error, Hall matching, uniform periodic hyperbolic pseudo-orbit Green inverse and favorable cycle date averaged positive moduli; no growing physical holonomy words. D=o(log^-1 N) forces maximal Schmidt weight\u21920 for substantial traceless factor, inverse-power D forces O(1/logN) with entropy floor. Does not preclude diffuse high-rank genuine modes or yield arbitrary higher-copy joint/monitored gap or pin.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeQuantitativeSchmidtFinite.lean",
+        "formalization/Bgs/NativeQuadraticShadowSchmidtFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    "contract_sha256": "95d6d2375368f5be37c57ccb05e9a2a2d07a33157187d326d97cf192328c6ab4",
+    "files": {
+      "mathematics/fixed-map/native-quantitative-schmidt-delocalization-inverse-power.md": "05ac3747b00d49f56c73e842cd46e23565b8f9363345f49f9aeb8789105550a4",
+      "mathematics/fixed-map/native-quadratic-shadowed-schmidt-delocalization.md": "688404e7959c7c4945b504eb293db8b71fd8ca5620438970432b17d0dce8f186",
+      "computations/verification/verify_neumann_native_quantitative_schmidt_delocalization.py": "96a32294e84bd3ac2260898fc7cce1eb03eba4350b6d8cdf4f6879cd4993d190",
+      "computations/verification/verify_neumann_native_quadratic_shadowed_schmidt.py": "9773de480aa394fc9a3becdd5b20eeab876134d67d3924dbba5a4888d09c3838",
+      "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/README.md": "96f7983113af0152c10052014b5cc37978aeac7f8079cf6ab8a781de0b78e22b",
+      "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-quantitative-schmidt-delocalization-deck.md": "a6cc46535eb8ca1bc482221fdac2c12ecd0ad32e2bf30aec2467a63d023ea085",
+      "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-quantitative-schmidt-delocalization-inverse-power-arithmetic.md": "37c555ec420a7d1c2e01a016fa79c33fda31fd34ec8d679fdedef33dafda4d4b",
+      "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-quadratic-shadowed-schmidt-delocalization-deck.md": "cf6c9fe412c73620dbcb6d78d7d9ff51b4b020b8b5a6e1b16d673e14c6671707",
+      "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-quadratic-shadowed-schmidt-delocalization-neumann.md": "d35713b578c71a8ddfe78774fa7550628ec848aa1fc09b711d2d1228d2e3b56e",
+      "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-bounded-schmidt-quadratic-quantitative-dense.md": "fcff2a05b57d7aa042869c3414228c3c62b513405ff65f320efb89cc62014bc4",
+      "formalization/Bgs/NativeQuantitativeSchmidtFinite.lean": "faa7afe14e4df5b40451509f6f4167b837d4b4a2bfb1b6badb4c246c4678223c",
+      "formalization/Bgs/NativeQuadraticShadowSchmidtFinite.lean": "ff722447820ae814753a34429f84ea7f7df76fde546b079ab12b3955bdccaa20"
+    },
+    "dependency_sources": {
+      "BGS-TRACE-1296": {
+        "source": "mathematics/fixed-map/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity.md",
+        "sha256": "ddec053e1ef75d3bd79e9baf94024b67cc945a9cb0b9f86b5946dcecd8e7b9c1"
+      },
+      "BGS-TRACE-1297": {
+        "source": "mathematics/fixed-map/native_holonomy_subcritical_multiplicativity_and_critical_curvature.md",
+        "sha256": "533631ed85ce6a2fa07563ff4d5a025de32e19109c0fa73fb0eb29fe37e181b3"
+      },
+      "BGS-TRACE-1302": {
+        "source": "mathematics/fixed-map/native_arbitrary_common_charge_operator_schmidt_delocalization.md",
+        "sha256": "3398f7501a2511c55889f7365c6d266649f5e4528c2333cfb55da6319fad9fd2"
+      },
+      "BGS-TRACE-1551": {
+        "source": "mathematics/fixed-map/native_sharp_one_copy_joint_holonomy_gap_and_bridge_coercivity.md",
+        "sha256": "4150295aac97d87ffdf74b678f1ef20f1ca4f9eaac979f17dda6246924df76b7"
+      },
+      "BGS-TRACE-1613": {
+        "source": "mathematics/fixed-map/native_literal_heisenberg_uniform_deck_conditional_energy.md",
+        "sha256": "b9ecc0f81b7c027da68cc682d8b462efb9d989d64104d81a42081f8f5ac03713"
+      },
+      "BGS-TRACE-1806": {
+        "source": "mathematics/fixed-map/native-broad-survivor-marginals-and-moving-gap-reduction.md",
+        "sha256": "b1e4a20d8e1418683af8fb31f25cdaca6ce3817e235385a8576d49e09fbf2b55"
+      },
+      "BGS-TRACE-1809": {
+        "source": "mathematics/fixed-map/native-dyadic-sublattice-spectator-clock-intersection.md",
+        "sha256": "60920e5ee5c360c6138a9b2ab1cbc11e9cac4148d1431b93649409350d58e771"
+      },
+      "BGS-TRACE-1813": {
+        "source": "mathematics/fixed-map/native-bounded-schmidt-collective-joint-gap.md",
+        "sha256": "741e6df0d979d8b49f88cccb33f71a7a4e5665ca73cb69db17f2703bfb6a3a9d"
+      }
+    }
+  },
+  "BGS-TRACE-1815": {
+    "claim": {
+      "id": "BGS-TRACE-1815",
+      "title": "Exact scalar-compatible deck covariance, actual generic-clock trace-phase equidistribution, angular twirl and charged representation HS comparison at fixed physical strength",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-compatible-exact-scalar-deck-symmetry-revised.md",
+      "dependencies": [
+        "BGS-TRACE-496",
+        "BGS-TRACE-502",
+        "BGS-TRACE-522",
+        "BGS-TRACE-1097",
+        "BGS-TRACE-1330",
+        "BGS-TRACE-1613",
+        "BGS-TRACE-1745",
+        "BGS-TRACE-1808"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "evidence": [
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/README.md",
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-scalar-deck-symmetry-angular-twirl-neumann.md",
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-scalar-deck-symmetry-angular-twirl-deck.md",
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-compatible-charged-hilbert-schmidt-neumann.md",
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-compatible-charged-hilbert-schmidt-deck.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_native_compatible_scalar_deck_symmetry.py",
+        "computations/verification/verify_neumann_native_compatible_angular_twirl.py",
+        "computations/verification/verify_neumann_native_compatible_charged_hilbert_schmidt.py"
+      ],
+      "boundary": "Actual chosen ordinary integer-Weyl matrix return B_m(x)W_Jh, all real beta including literal N*tau. Exact scalar translation covariance and canonical-even parity sign, R^m mod41 order5 plus lift. Individual stabilizer K_m gives cyclic scalar order 41^(s_m\u2212v(h))_+; conditional phase of nonzero trace invariant/relative against scalar-conjugation invariant events. Same coset projective spectrum laws; generic 5\u2224m one coset, exact equal projective spectrum laws across all h, but no selected pin. Uniform deck marking charge-k test bound O(p^(2v_p(k)) log\u00b2N/N) canonical, without logs even, all m. Generic scalar independent of starting x_0 and even-gauge W1 O(n/N); canonical weak circle convergence; LW nonzero trace every generic fibre at nonzero algebraic beta. Actual one-copy tightness uses TRACE1613 fixed Heisenberg band/clock corridor; no uniform integrability/radial law. Companion every bounded conjugation-invariant angular-Lipschitz test with constant L: actual uniform deck law vs independent scalar Haar twirl O(L log2N/sqrtN) canonical and O(L/sqrtN) even via weighted p-adic harmonics and squared-Fejer positive kernel. No arbitrary x-dependent phase gauge, pinned law, Haar gaps, BGS, total variation against continuous matrix law, or radial/projective Haar conclusion. Additional all-m/all-strength uniform marked deck ordinary homogeneous scalar-charge k nonzero representation moment: optional bounded scalar/conjugation-invariant G, normalized Hilbert--Schmidt expectation norm\u2264C||G||\u221e p^(2v_p(k)) log\u00b2N/N canonical, without logs even, exact orthogonal Weyl-conjugate character projection and square-root coset gain. Normalized Schatten-r interpolation r\u22652, defining representation ordinary op bound O(log\u00b2N/sqrtN) fixed charge\u00b11. Generic m p\u2224k even exact HS factor1/N. No ordinary full op norm for arbitrary growing reps or balanced moment control.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeScalarDeckSymmetryFinite.lean",
+        "formalization/Bgs/NativeChargedCosetFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    "contract_sha256": "373346239dccfdcce817fa4fe1bdc412a98e3d6825f7a319c1505819df3c120f",
+    "files": {
+      "mathematics/fixed-map/native-compatible-exact-scalar-deck-symmetry-revised.md": "e9e8c320e4d73fc94a115d46ecdabb665c60a00f1392db69a4d38801c04414a3",
+      "mathematics/fixed-map/native-compatible-angular-twirl-uniform-companion.md": "a8c9f90bff92db11aadba0a58f864d0fd741621b7b2e567ef582e889eada7ccf",
+      "mathematics/fixed-map/native-compatible-charged-hilbert-schmidt-companion.md": "271117af57c0dac46323673643f2a73c1ad43f074633ef14a3668ce13b4fbcb0",
+      "computations/verification/verify_neumann_native_compatible_scalar_deck_symmetry.py": "f5c8ee29387083f9992709bf31beded8ef14e1f81aa5b8586bb2856d7f908351",
+      "computations/verification/verify_neumann_native_compatible_angular_twirl.py": "3d2950adcc7519df56fbea8970e73e894ada7cd5d724e9ddadebaf5d6af69399",
+      "computations/verification/verify_neumann_native_compatible_charged_hilbert_schmidt.py": "794b938822c4cb226785dc9b05398806bcd5b9d4361417adb6eaf9577217c6eb",
+      "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/README.md": "6aad9c84fcb63224beb7a14e78982e557050a9a0f1a403191e1d9dfa26c6f645",
+      "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-scalar-deck-symmetry-angular-twirl-neumann.md": "a9388c0da5118f0c3d4a6e50074c19dfd027667ebb2a0699212271ad00188e66",
+      "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-scalar-deck-symmetry-angular-twirl-deck.md": "ccff4eadd06db8e12c68df2a2102b3a81152a4a7537144288db70f1286936d4b",
+      "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-compatible-charged-hilbert-schmidt-neumann.md": "f80139a8062e9d70a284e817af112b7b9793a2a90feb89f5cff0e3a25f5974d2",
+      "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-compatible-charged-hilbert-schmidt-deck.md": "18b825866f9242d854aca23bcf228930bfd67576f700afa8b993558c6046278a",
+      "formalization/Bgs/NativeScalarDeckSymmetryFinite.lean": "059367918d343e19ec74f85c5a5804d31ed188f1ed3afd0891bfd3b7ff8db5f7",
+      "formalization/Bgs/NativeChargedCosetFinite.lean": "6936f5012ff0f704339e349d2c0ef1d62e157e84682cfd75f9ff1a4889ad4bd1"
+    },
+    "dependency_sources": {
+      "BGS-TRACE-496": {
+        "source": "mathematics/fixed-map/physical_native_weyl_null_deck_class.md",
+        "sha256": "d76d628a281a9e37fd17e31a778b9f229041ca0aaa73c15984607e35ba289611"
+      },
+      "BGS-TRACE-502": {
+        "source": "mathematics/fixed-map/physical_native_bloch_near_grid_energy.md",
+        "sha256": "1e382f618d53c5cd3f6558dfa3b65e9315e44885c4bc7d12736830bd0355c058"
+      },
+      "BGS-TRACE-522": {
+        "source": "mathematics/fixed-map/physical_native_bloch_higher_moment_floor.md",
+        "sha256": "79657dd751df89e677ab50cfb65b5903399752d538f6db67ff94edd9cb5b5e52"
+      },
+      "BGS-TRACE-1097": {
+        "source": "mathematics/fixed-map/algebraic_power_characteristic_rigidity.md",
+        "sha256": "2455c803a5ec386af5505a4d138b97c5ab3ff3ce362424d6d5305e04e6ae0b45"
+      },
+      "BGS-TRACE-1330": {
+        "source": "mathematics/fixed-map/native_bare_prime_power_noise_threshold_and_same_tower_response_obstruction.md",
+        "sha256": "fb05401779909cceeb15939b3d4e2f645237d526a87b4c3b8b8cffab6725bb1f"
+      },
+      "BGS-TRACE-1613": {
+        "source": "mathematics/fixed-map/native_literal_heisenberg_uniform_deck_conditional_energy.md",
+        "sha256": "b9ecc0f81b7c027da68cc682d8b462efb9d989d64104d81a42081f8f5ac03713"
+      },
+      "BGS-TRACE-1745": {
+        "source": "mathematics/fixed-map/native-complete-relative-phase-independence.md",
+        "sha256": "f1efbdf3e1e78357b3078fff598b13d0ec6a38a2e68e3055df7d1725248ccc54"
+      },
+      "BGS-TRACE-1808": {
+        "source": "mathematics/fixed-map/native-unbalanced-harmonic-chosen-gauge-complex-law.md",
+        "sha256": "b984c595539f66e2f82791356038185fe0bd6a34be9527dea7afc509c518b7fa"
+      }
+    }
+  },
+  "BGS-TRACE-1816": {
+    "claim": {
+      "id": "BGS-TRACE-1816",
+      "title": "Actual nonpair equal-holonomy relation fails local stable and unstable line porosity, including specified paired-shift quotients",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-nonpair-leaf-line-porosity-obstruction.md",
+      "dependencies": [
+        "BGS-TRACE-1259",
+        "BGS-TRACE-1286",
+        "BGS-TRACE-1293",
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1317",
+        "BGS-TRACE-1603",
+        "BGS-TRACE-1812"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "evidence": [
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/README.md",
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-nonpair-leaf-line-porosity-neumann.md",
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-nonpair-leaf-line-porosity-exterior.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_native_nonpair_leaf_line_porosity.py"
+      ],
+      "boundary": "Literal physical native Anosov F, hF=Lh, actual equal signed conjugacy sum S, four-distinct point. Actual smooth local stable or unstable arcs mapped by h^-1 of two opposite signed same-shore displacements; monotone arclength-sum reparam gives nonconstant Lipschitz rectifiable curve within arbitrarily small nonpair neighborhoods. Tangent segment uniformly o(r) distance at every small r defeats every fixed all-lines porosity constant. Specified linear paired-shift quotient kernel meets moving outgoing plane trivially, so survives either quotient. Entire S slices/projections containing curve and finite relaxed holonomy/broad-aperture classical survivor supersets only; no claim about state-dependent supports, all nonlinear/directional reductions, any actual Fourier gap failure or quantum mode. Cohen 2025 Theorem1.1 and \u00a71.2, Dyatlov\u2013J\u00e9z\u00e9quel and Jin\u2013Zhang\u2013Zhang primary sources comparison only, not invoked to prove obstruction.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeNonpairLeafPorosityFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    "contract_sha256": "9fb80802c9d6afaf876c262d83685e6f05094412f6edc28ce9b19cc4c21c1b98",
+    "files": {
+      "mathematics/fixed-map/native-nonpair-leaf-line-porosity-obstruction.md": "b28c598ce36e9400969e0aa2fe2d13e8320e301cdb8b08fb48dbbc92cc203b33",
+      "computations/verification/verify_neumann_native_nonpair_leaf_line_porosity.py": "295eff35a0350c37492c59ba8570671da28b10f82bbab06a559c4c4dc4041ee8",
+      "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/README.md": "6aad9c84fcb63224beb7a14e78982e557050a9a0f1a403191e1d9dfa26c6f645",
+      "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-nonpair-leaf-line-porosity-neumann.md": "464be33db86dc8694aeea1f39d4b70dfc6de5565bd8e11da28e298da31dbef72",
+      "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-nonpair-leaf-line-porosity-exterior.md": "3876090da3c47e0fedbd01c148cea4a786f75264071530aea09ee5072d8048d6",
+      "formalization/Bgs/NativeNonpairLeafPorosityFinite.lean": "d3bebc1928dde879e301cafdb03ebe5437d13b3a3320c419e7f725ece8e748dd"
+    },
+    "dependency_sources": {
+      "BGS-TRACE-1259": {
+        "source": "mathematics/fixed-map/native_low_total_tensor_logarithmic_singular_obstruction.md",
+        "sha256": "83b8ffad040bf9d49f95f64b245f7e8cf216f1e89153d43831062c1cf68a373c"
+      },
+      "BGS-TRACE-1286": {
+        "source": "mathematics/fixed-map/native_broad_green_nonpair_period4_micro_avoiding_pseudospectrum.md",
+        "sha256": "c5f33d5d15231e91383c458d668253c55094cc8eb1374fbc52702763ba018eb2"
+      },
+      "BGS-TRACE-1293": {
+        "source": "mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md",
+        "sha256": "f19528a4651d3dd0bb391a62da48edc7c2aa9eb1a10ec67eeef62c930bf1d581"
+      },
+      "BGS-TRACE-1296": {
+        "source": "mathematics/fixed-map/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity.md",
+        "sha256": "ddec053e1ef75d3bd79e9baf94024b67cc945a9cb0b9f86b5946dcecd8e7b9c1"
+      },
+      "BGS-TRACE-1317": {
+        "source": "mathematics/fixed-map/native_complete_one_copy_broad_green_mixing_and_canonical_second_trace_renewal.md",
+        "sha256": "93ce3b00024aa552aa806c1720566657f7f7035c9bb3d80c4644bd5a103fa712"
+      },
+      "BGS-TRACE-1603": {
+        "source": "mathematics/fixed-map/native_hard_green_word_singular_sandwich.md",
+        "sha256": "88696368fa843dd518c466bb158b373e71899882158fc95f0be5baa510b6dd30"
+      },
+      "BGS-TRACE-1812": {
+        "source": "mathematics/fixed-map/native-quantum-nonpair-joining-near-charge-realization.md",
+        "sha256": "1ea87af1389112a8cbffca14ac3a03ea67f1dae90ed77023d4d4784cf539124a"
+      }
+    }
+  },
+  "BGS-TRACE-1817": {
+    "claim": {
+      "id": "BGS-TRACE-1817",
+      "title": "Actual logarithmic nonpair broad quasimodes and high-dimensional near-lossless singular sector with polynomial winding and Schmidt spread",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-logarithmic-nonpair-packet-filter-high-rank-quasimodes-final.md",
+      "dependencies": [
+        "BGS-TRACE-847",
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1259",
+        "BGS-TRACE-1286",
+        "BGS-TRACE-1293",
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1306",
+        "BGS-TRACE-1317",
+        "BGS-TRACE-1603",
+        "BGS-TRACE-1812",
+        "BGS-TRACE-958",
+        "BGS-TRACE-1307"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "evidence": [
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/README.md",
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-logarithmic-nonpair-packet-filter-final-alt.md",
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-logarithmic-nonpair-packet-filter-final-deck.md",
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-logarithmic-nonpair-packet-filter-final-neumann.md",
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-logarithmic-nonpair-packet-filter-alt.md",
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-logarithmic-packet-filter-uniform-phase-and-purity-deck.md",
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-uniform-phase-purity-and-bilateral-entropy-neumann.md",
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-bilateral-conditional-entropy-gibbs.md",
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-bilateral-conditional-entropy-nearcubic-monitor-rank-alt.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_native_logarithmic_nonpair_packet_filter.py",
+        "computations/verification/verify_neumann_native_logarithmic_nonpair_gaussian_independent.py",
+        "computations/verification/verify_neumann_native_logarithmic_packet_filter_companions.py"
+      ],
+      "boundary": "Literal physical tau=10^-80, N=41^n, actual ordinary two-copy Q=Ad(U_N\u2297U_N) and true holonomies R_l. Quantitative finite packet localization at physical radius N^-1/100 for signed dates \u22644 c logN via actual C^8 Weyl Egorov/Duhamel and AW comparison, explicit bi-H\u00f6lder self-return cap C \u03bb^|m| r^(2\u03b1\u00b2), coherent product packet covariance of actual atomless same-sum \u03bd with op\u2264N^-2, sine common phase 1 filter H=floor(c logN), proper Gaussian selection. Actual P(I\u2212\u03a0) complementary unit X has true common and broad residual O(1/logN), subcritical polynomial |l|\u221e\u2264N^a winding inverse-power defects (not full design), all individual one-leg trace-flatness, diffuse nonpair Husimi \u03bd, full additive hyperplane Haar angle law plus noncommon independent date coefficients power-small through fixed c logN and pair arc cap O(1/logN); no microscopic phase law. Both opposite pair Schmidt rank \u2265c N/log\u00b2N and entropy liminf/logN\u22651, no exact same-sign quantum pair flatness of Gaussian pure sample. Actual uniform all-date physical exterior covariance power-small, free/monitored telescope gives norm\u21921 through full 2H. Positive compressed form H\u00b2 clock + N^\u03b7 sum growing-winding full residual squares + N^\u03b7 L_m yields true linear complementary subspace rank\u2265N\u00b2/(2H) on which every vector common defect O(1/logN), growing winding square sum inverse-power and near-unit true broad survival at 2H; true singular values, not eigenvalues. No assertion diffuse measures all subspace vectors, no exact simultaneous four-distinct near-charge/hard-mask projection preserving rate, no superlogarithmic survival, no arbitrary collective gap, no pinned BGS law. TRACE1286 earlier localized log upper credited; new diffuse/high-rank/singular-sector combination.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeLogarithmicNonpairPacketFilterFinite.lean",
+        "formalization/Bgs/NativeLogarithmicPacketFilterCompanionsFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    "contract_sha256": "870e94066aa3c63046ad19f6a81617a67861771f905fd57ff06cc23754a124ed",
+    "files": {
+      "mathematics/fixed-map/native-logarithmic-nonpair-packet-filter-high-rank-quasimodes-final.md": "55fb38e859e05b056e25b6b1883cd0bccca60f8d78b66b0ab34e2bd664cbc966",
+      "mathematics/fixed-map/native-bilateral-conditional-entropy-nearcubic-monitor-rank.md": "5100b74b8b056cc3bdac6ec89379f898b8bc145637d15a00ab18b857bbb35577",
+      "mathematics/fixed-map/native-logarithmic-packet-filter-uniform-phase-and-purity-companion.md": "2c5456b8a363eb2a53fc6602c8111b389a3d6d1a07ee8b7c479a3a30c6bf0a87",
+      "computations/verification/verify_neumann_native_logarithmic_nonpair_packet_filter.py": "b2ce9fe8b00f759f6bf7c65ed7f13dec096efbf5d0891430847525ef10240cf5",
+      "computations/verification/verify_neumann_native_logarithmic_nonpair_gaussian_independent.py": "aebb3062edbf6cddd6f0fe68cace65bc12f19db64d240c6b2780cebfb3443298",
+      "computations/verification/verify_neumann_native_logarithmic_packet_filter_companions.py": "835a7a22742338a9ad1bfc10febe8b23a9badef9a543cc18a4dc777fbdc9e1ba",
+      "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/README.md": "6aad9c84fcb63224beb7a14e78982e557050a9a0f1a403191e1d9dfa26c6f645",
+      "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-logarithmic-nonpair-packet-filter-final-alt.md": "52a4cb2814c4bff6034fabe0468c65aecf1d6748f8e8662e50856e0f1f2766b3",
+      "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-logarithmic-nonpair-packet-filter-final-deck.md": "9cda9af0d6dd8fa34af6c9a8d2ec6acf75a24b4f284fe21c3bdc715ff37f01b8",
+      "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-logarithmic-nonpair-packet-filter-final-neumann.md": "7e81edc2576e6092259beeedc9739a2eabca79e341ab582cd977db58be65b767",
+      "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-logarithmic-nonpair-packet-filter-alt.md": "9b5e5456f8fe7294fdec847cb021770181dbf62ee85e588f8efdcb56a1bb7a82",
+      "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-logarithmic-packet-filter-uniform-phase-and-purity-deck.md": "ccda630aee651fde74d3a54ee2a8a873ae5295a58c0332e4798e60d32f9a1919",
+      "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-uniform-phase-purity-and-bilateral-entropy-neumann.md": "c969d10a875850f3158d6124c9730e15041d25e11899bf1c848f692ab254771d",
+      "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-bilateral-conditional-entropy-gibbs.md": "7bacc0b71ee576175a271e48bd721ab97d2bc7ab548174388368e072813f62df",
+      "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-bilateral-conditional-entropy-nearcubic-monitor-rank-alt.md": "d1f12e80385f0c77f5e1f3eb4ecf189b623d865d18e9321a42f2d9f08832b5c3",
+      "formalization/Bgs/NativeLogarithmicNonpairPacketFilterFinite.lean": "d17c19917bbf554f2fce7ee2b3eab44e2c530ef1771a9bea3a7f2f072faf7eca",
+      "formalization/Bgs/NativeLogarithmicPacketFilterCompanionsFinite.lean": "011c165f8ee524405e875bf3357b312edae06bf9592ab3ba5c6a38c6575dd37b"
+    },
+    "dependency_sources": {
+      "BGS-TRACE-847": {
+        "source": "mathematics/fixed-map/physical_native_uncorrected_orbit_spectral_response.md",
+        "sha256": "bc5dcf844b9737fee636af5e69a1cacba33aa6cd057f5d9a88deb21e5136a074"
+      },
+      "BGS-TRACE-1005": {
+        "source": "mathematics/fixed-map/native_projective_phase_independence.md",
+        "sha256": "bd2ddbae6da70c65db1963b0e94b0e99eeac995d9a1704747c917a1af0e5bc73"
+      },
+      "BGS-TRACE-1259": {
+        "source": "mathematics/fixed-map/native_low_total_tensor_logarithmic_singular_obstruction.md",
+        "sha256": "83b8ffad040bf9d49f95f64b245f7e8cf216f1e89153d43831062c1cf68a373c"
+      },
+      "BGS-TRACE-1286": {
+        "source": "mathematics/fixed-map/native_broad_green_nonpair_period4_micro_avoiding_pseudospectrum.md",
+        "sha256": "c5f33d5d15231e91383c458d668253c55094cc8eb1374fbc52702763ba018eb2"
+      },
+      "BGS-TRACE-1293": {
+        "source": "mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md",
+        "sha256": "f19528a4651d3dd0bb391a62da48edc7c2aa9eb1a10ec67eeef62c930bf1d581"
+      },
+      "BGS-TRACE-1296": {
+        "source": "mathematics/fixed-map/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity.md",
+        "sha256": "ddec053e1ef75d3bd79e9baf94024b67cc945a9cb0b9f86b5946dcecd8e7b9c1"
+      },
+      "BGS-TRACE-1306": {
+        "source": "mathematics/fixed-map/native_quantitative_logarithmic_spectral_support_delocalization.md",
+        "sha256": "1281c0b76b3182ccc11bc41de5ab9a17e2ac3a0537cdea1d2728a4fd97d7d3dd"
+      },
+      "BGS-TRACE-1317": {
+        "source": "mathematics/fixed-map/native_complete_one_copy_broad_green_mixing_and_canonical_second_trace_renewal.md",
+        "sha256": "93ce3b00024aa552aa806c1720566657f7f7035c9bb3d80c4644bd5a103fa712"
+      },
+      "BGS-TRACE-1603": {
+        "source": "mathematics/fixed-map/native_hard_green_word_singular_sandwich.md",
+        "sha256": "88696368fa843dd518c466bb158b373e71899882158fc95f0be5baa510b6dd30"
+      },
+      "BGS-TRACE-1812": {
+        "source": "mathematics/fixed-map/native-quantum-nonpair-joining-near-charge-realization.md",
+        "sha256": "1ea87af1389112a8cbffca14ac3a03ea67f1dae90ed77023d4d4784cf539124a"
+      },
+      "BGS-TRACE-958": {
+        "source": "mathematics/fixed-map/physical_native_center_frame_gluing.md",
+        "sha256": "afb77bdf8a8effb1c6a05fa78474ab9bbeebd1067b9f2e57681f121cca553fed"
+      },
+      "BGS-TRACE-1307": {
+        "source": "mathematics/fixed-map/native_signed_additive_collision_pressure_and_subcubic_aperture_rank.md",
+        "sha256": "cf445532e31d4162870368c927ec525a514a2732bb5761e71e481023f8477d42"
+      }
+    }
+  }
+}

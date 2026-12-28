@@ -1,0 +1,704 @@
+{
+  "schema": "BGS-checkpoint-recovery-packet-v1",
+  "repository": "ChurilovMaksim/BGS",
+  "source_ref": "ba19276defaa1093ffb058aea023e4ba9e35f4fb",
+  "source_tree": "3f05cf24e6793c47ace364c4a51dfb41602ab76b",
+  "nominal_unpublished_commit": "4b740db6",
+  "nominal_unpublished_tree": "6b0d9e3d",
+  "scope": "67 checkpoint files copied byte-exact from recorded remote commit, not reconstruction of unavailable local registered rows/commit; no promotion or merge approval. ID assignment 1864-69 is provisional. 1870–72 explicitly reserved. Prior reviews and raw mechanical receipts are historical until exact current checks. No registration of 1873–75 from this packet.",
+  "claims": {
+    "1864": {
+      "title": "matched W1 critical prefix transport",
+      "id_status": "provisional; exact original local row not recovered",
+      "p": [
+        "third-wave/coherence/matched_wasserstein_critical_prefix_transport.md",
+        "third-wave/coherence/CriticalPrefixTransportFinite.lean",
+        "third-wave/coherence/check_critical_prefix_transport.py",
+        "third-wave/independent-analytic-review.md",
+        "third-wave/follow-up/pinned/pinned-staircase-w6-final-evidence.md"
+      ]
+    },
+    "1865": {
+      "title": "centered winding variance S2 critical interpolation",
+      "id_status": "provisional; exact original local row not recovered",
+      "p": [
+        "third-wave/coherence/winding_variance_critical_harmonic_interpolation.md",
+        "third-wave/follow-up/coherence/WindingVarianceFinite.lean",
+        "third-wave/follow-up/coherence/check_winding_variance_interpolation.py",
+        "third-wave/follow-up/coherence/winding_variance_finite_and_lean_receipt.txt",
+        "third-wave/independent-analytic-review.md",
+        "third-wave/follow-up/pinned/pinned-staircase-w6-final-evidence.md"
+      ]
+    },
+    "1866": {
+      "title": "conditional bandlimited winding highpass",
+      "id_status": "provisional; exact original local row not recovered",
+      "p": [
+        "third-wave/follow-up/root/native_bandlimited_winding_highpass.md",
+        "third-wave/follow-up/root/BandlimitedWindingFinite.lean",
+        "third-wave/follow-up/root/check_bandlimited_winding_highpass.py",
+        "third-wave/follow-up/root/bandlimited_winding_receipt.txt",
+        "third-wave/final-append/root/highpass_winding_literature_context.md",
+        "third-wave/final-append/spectral/audit_bandlimited_winding_highpass.md",
+        "third-wave/final-append/independent-analytic-review.md"
+      ]
+    },
+    "1867": {
+      "title": "literal counting staircase transport: final version",
+      "id_status": "provisional; exact original local row not recovered",
+      "p": [
+        "third-wave/follow-up/pinned/literal-counting-staircase-transport.md",
+        "third-wave/follow-up/pinned/CountingStaircaseGuard.lean",
+        "third-wave/follow-up/pinned/replay_counting_staircase.py",
+        "third-wave/follow-up/pinned/counting-staircase-replay.txt",
+        "third-wave/follow-up/pinned/pinned-staircase-w6-final-evidence.md",
+        "third-wave/follow-up/independent-analytic-review.md"
+      ],
+      "notes": "Earlier staircase draft 16995c3 retained as historical, do not use instead of final 40b93f6234. Lean receipt named in evidence map absent from remote."
+    },
+    "1868": {
+      "title": "literal primitive-ground W6 log and matched moments",
+      "id_status": "provisional; exact original local row not recovered",
+      "p": [
+        "third-wave/follow-up/pinned/literal-primitive-log-and-clark-transfer.md",
+        "third-wave/follow-up/pinned/PrimitiveLogMatchedGuard.lean",
+        "third-wave/follow-up/pinned/replay_primitive_log_clark.py",
+        "third-wave/follow-up/pinned/pinned-staircase-w6-final-evidence.md",
+        "third-wave/follow-up/independent-analytic-review.md"
+      ],
+      "notes": "Exact preserved W6 proof SHA 2d460d0cc..., different from local 4172c5d933... recorded by pinned evidence map. Earlier independent analytical PASS was on 0f647e8f... (current underlying mathematics reportedly same; re-audit exact preserved bytes). Missing local receipts primitive-log-clark-{lean,replay}.txt; replay source and Lean source match manifest."
+    },
+    "1869": {
+      "title": "regularized Clark mean criterion",
+      "id_status": "provisional; exact original local row not recovered",
+      "p": [
+        "third-wave/follow-up/audit/native_regularized_clark_mean_transfer.md",
+        "third-wave/follow-up/independent-analytic-review.md",
+        "third-wave/follow-up/pinned/pinned-staircase-w6-final-evidence.md"
+      ],
+      "notes": "Only independent analytical review; no distinct Clark finite or Lean artifacts frozen. W6 finite controls have overlapping rank-one formulas but do not formally cover full Clark criterion. Promote only after explicit finite/Lean support."
+    },
+    "1870": {
+      "title": "native exact topological entropy and clustered winding cancellation",
+      "id_status": "explicit future TRACE1870 in fourth-wave/MANIFEST.json",
+      "p": [
+        "fourth-wave/native_topological_entropy_clustered_winding_cancellation.md",
+        "fourth-wave/NativeTopologicalClusterFinite.lean",
+        "fourth-wave/check_native_topological_cluster_entropy.py",
+        "fourth-wave/native_topological_cluster_entropy_finite_and_lean_receipt.txt",
+        "fourth-wave/audit_topological_entropy_clustered_winding.md"
+      ]
+    },
+    "1871": {
+      "title": "native clean p23 separated contraction, exact symbol and dyadic inverse",
+      "id_status": "explicit future TRACE1871; p23 strongest version supersedes p21 primary",
+      "p": [
+        "fourth-wave/follow-up/pinned/native_clean_twenty_three_exact_symbol_dyadic_contraction.md",
+        "fourth-wave/follow-up/pinned/CleanTwentyThreeFinite.lean",
+        "fourth-wave/follow-up/pinned/replay_clean_high_power.py",
+        "fourth-wave/follow-up/pinned/clean-high-power-replay.txt",
+        "fourth-wave/follow-up/pinned/clean-twenty-three-lean.txt",
+        "fourth-wave/follow-up/audit/audit_clean_p23_exact_symbol_and_dyadic_reverse.md",
+        "fourth-wave/native_clean_twenty_one_type_separated_schur.md",
+        "fourth-wave/native_clean_seven_power_contraction.md",
+        "fourth-wave/native_clean_type_sensitive_schur_alternate.md",
+        "fourth-wave/NativeCleanHighPowerFinite.lean",
+        "fourth-wave/check_native_clean_high_power.py",
+        "fourth-wave/native-clean-high-power-receipt.txt",
+        "fourth-wave/follow-up/audit/NativeCleanTwentyOneFinite.lean",
+        "fourth-wave/follow-up/audit/check_native_clean_twenty_one.py",
+        "fourth-wave/follow-up/audit/native-clean-p21-replay.txt",
+        "fourth-wave/follow-up/audit/native-clean-p21-lean.txt",
+        "fourth-wave/follow-up/coherence/audit_clean_p21_type_separated_steps.md"
+      ],
+      "notes": "p7, p20, p21 supporting alternatives in same claim, not additional registry IDs."
+    },
+    "1872": {
+      "title": "whole geometric primitive pair excision and stronger multi-arc quotient entropy",
+      "id_status": "explicit future TRACE1872",
+      "p": [
+        "fourth-wave/native_whole_geometric_primitive_pair_cluster_excision.md",
+        "fourth-wave/follow-up/coherence/native_relative_alignment_multi_arc_quotient_entropy.md",
+        "fourth-wave/follow-up/coherence/WholeGeometricPairsFinite.lean",
+        "fourth-wave/follow-up/coherence/MultiArcQuotientFinite.lean",
+        "fourth-wave/follow-up/coherence/check_whole_geometric_cluster_pairs.py",
+        "fourth-wave/follow-up/coherence/check_multi_arc_quotient_entropy.py",
+        "fourth-wave/follow-up/coherence/whole_geometric_cluster_pairs_finite_and_lean_receipt.txt",
+        "fourth-wave/follow-up/coherence/multi_arc_quotient_finite_and_lean_receipt.txt",
+        "fourth-wave/follow-up/audit/audit_whole_geometric_primitive_pair_cluster_excision.md",
+        "fourth-wave/follow-up/audit/audit_relative_alignment_multi_arc_quotient_entropy.md"
+      ]
+    }
+  },
+  "preserve_unregistered": {
+    "p": [
+      "fourth-wave/native_overlapping_weyl_routing_and_entangling_clifford_gap.md",
+      "third-wave/final-append/fourth-research/hard_monitor_universal_moment_profile_critical_edge.md",
+      "third-wave/final-append/independent-analytic-review.md"
+    ],
+    "notes": "Pending future TRACE1873 known; exact 1874–75 mapping and their later peer/mechanical artifacts absent. Preserve both exact sources, do not register 1873–75 from this packet."
+  },
+  "additional_provenance": [
+    "third-wave/manifest.json",
+    "third-wave/follow-up/manifest.json",
+    "third-wave/final-append/manifest.json",
+    "fourth-wave/MANIFEST.json",
+    "fourth-wave/follow-up/MANIFEST.json",
+    "fourth-wave/README.md",
+    "fourth-wave/follow-up/README.md",
+    "third-wave/pinned/literal-counting-staircase-transport.md"
+  ],
+  "all_files": {
+    "third-wave/coherence/matched_wasserstein_critical_prefix_transport.md": {
+      "sha256": "ae7b30be5b7f8edde46d5c93f4c7f119c26e0b1ce4e34b359137add210e38f5e",
+      "bytes": 12309,
+      "git_blob": "6fbd80e687dc33ce30087d116cda3babadf0844e",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/third-wave/coherence/matched_wasserstein_critical_prefix_transport.md",
+      "preserved_path": "originals/third-wave/coherence/matched_wasserstein_critical_prefix_transport.md"
+    },
+    "third-wave/coherence/CriticalPrefixTransportFinite.lean": {
+      "sha256": "1de7c39f2725f791013068d0dca140c30a3ab3c45f14df02ac3ac812f6acbd26",
+      "bytes": 1288,
+      "git_blob": "401d6705671a318ec74ab0e4afae94a3df6a82e1",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/third-wave/coherence/CriticalPrefixTransportFinite.lean",
+      "preserved_path": "originals/third-wave/coherence/CriticalPrefixTransportFinite.lean"
+    },
+    "third-wave/coherence/check_critical_prefix_transport.py": {
+      "sha256": "36f4d0b0aee48a525cc1fd71c4cc81530d304de2894a33877d1a9592f86874aa",
+      "bytes": 3674,
+      "git_blob": "86a42d1e71f8012018d5f3bc73db5c2edb6bd305",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/third-wave/coherence/check_critical_prefix_transport.py",
+      "preserved_path": "originals/third-wave/coherence/check_critical_prefix_transport.py"
+    },
+    "third-wave/independent-analytic-review.md": {
+      "sha256": "4057880cf2ce62b837cc38d6c49ffbb54809588a85e88cdaa7285f195b7e5429",
+      "bytes": 5578,
+      "git_blob": "5b58239a6165cb3d9f04b8ad587c9bd4c5ea8d3d",
+      "manifest_digest_present": false,
+      "original_path": "record/checkpoints/grothendieck-20261227/third-wave/independent-analytic-review.md",
+      "preserved_path": "originals/third-wave/independent-analytic-review.md"
+    },
+    "third-wave/follow-up/pinned/pinned-staircase-w6-final-evidence.md": {
+      "sha256": "f02b685d6747b242986308e515290bf0dfebb4c1241e50d95a8c88e0737b9d1b",
+      "bytes": 6565,
+      "git_blob": "4a1c0cc9cee2399245d14c736b91dc11caa4bf40",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/third-wave/follow-up/pinned/pinned-staircase-w6-final-evidence.md",
+      "preserved_path": "originals/third-wave/follow-up/pinned/pinned-staircase-w6-final-evidence.md"
+    },
+    "third-wave/coherence/winding_variance_critical_harmonic_interpolation.md": {
+      "sha256": "9346cf1967351d19f7d69b377f90e7dffaf73f9dbd39a5ebecaab3d817abc945",
+      "bytes": 10143,
+      "git_blob": "718a8c50ff1e95b5ac74f1fa950e848b1b22d245",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/third-wave/coherence/winding_variance_critical_harmonic_interpolation.md",
+      "preserved_path": "originals/third-wave/coherence/winding_variance_critical_harmonic_interpolation.md"
+    },
+    "third-wave/follow-up/coherence/WindingVarianceFinite.lean": {
+      "sha256": "e9c15f03d0a9d3113988187e9d7cae9d3c654ed4a09b2a3ec7bd8a7421e381ec",
+      "bytes": 1191,
+      "git_blob": "04f52c6915017476ecba5d5e30cf5749e8713737",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/third-wave/follow-up/coherence/WindingVarianceFinite.lean",
+      "preserved_path": "originals/third-wave/follow-up/coherence/WindingVarianceFinite.lean"
+    },
+    "third-wave/follow-up/coherence/check_winding_variance_interpolation.py": {
+      "sha256": "c2ddda0ccfe47eb3b7ad02c0cd63bb47c4dbe4f33eac49b3b1108b2d5b38b5fc",
+      "bytes": 2500,
+      "git_blob": "1f8f6c47fc649ae349339c836e59b168e0eb5ebb",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/third-wave/follow-up/coherence/check_winding_variance_interpolation.py",
+      "preserved_path": "originals/third-wave/follow-up/coherence/check_winding_variance_interpolation.py"
+    },
+    "third-wave/follow-up/coherence/winding_variance_finite_and_lean_receipt.txt": {
+      "sha256": "763d263ddfa49feb4cc76824c6f1f2a280b9bf7e8bcc88827554ffbdcdd16f95",
+      "bytes": 2137,
+      "git_blob": "47ccf357a021aeaeacc9e602da6071517d30fc88",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/third-wave/follow-up/coherence/winding_variance_finite_and_lean_receipt.txt",
+      "preserved_path": "originals/third-wave/follow-up/coherence/winding_variance_finite_and_lean_receipt.txt"
+    },
+    "third-wave/follow-up/root/native_bandlimited_winding_highpass.md": {
+      "sha256": "5484f0c78fd1b003226c774302dcda80ccedd146f9483ea0aac6b94fce851c62",
+      "bytes": 6864,
+      "git_blob": "5368262a50ac231a1437c17c07752b4890c516ee",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/third-wave/follow-up/root/native_bandlimited_winding_highpass.md",
+      "preserved_path": "originals/third-wave/follow-up/root/native_bandlimited_winding_highpass.md"
+    },
+    "third-wave/follow-up/root/BandlimitedWindingFinite.lean": {
+      "sha256": "c3a80faa1b7167beba653435f74c419de8fd6ff690eb695e7e912b34243c7968",
+      "bytes": 2361,
+      "git_blob": "c020ed0134fb5f07ad1ab249f1489ff7c8950d35",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/third-wave/follow-up/root/BandlimitedWindingFinite.lean",
+      "preserved_path": "originals/third-wave/follow-up/root/BandlimitedWindingFinite.lean"
+    },
+    "third-wave/follow-up/root/check_bandlimited_winding_highpass.py": {
+      "sha256": "25e74547b9ed12947be47be0a86677142c46f6c0d7c9e4c1541bf7d5e9bf60e2",
+      "bytes": 3659,
+      "git_blob": "4d0f785dda8a0fef539133cd15ec69425649a8a2",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/third-wave/follow-up/root/check_bandlimited_winding_highpass.py",
+      "preserved_path": "originals/third-wave/follow-up/root/check_bandlimited_winding_highpass.py"
+    },
+    "third-wave/follow-up/root/bandlimited_winding_receipt.txt": {
+      "sha256": "296aafd74dc80e0272e8db12b34e987bc72ff2ce5832d67b4ebe9fdb64b89fd1",
+      "bytes": 898,
+      "git_blob": "fb4d0d87378fa5605ffbf4546e14275e73caa2df",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/third-wave/follow-up/root/bandlimited_winding_receipt.txt",
+      "preserved_path": "originals/third-wave/follow-up/root/bandlimited_winding_receipt.txt"
+    },
+    "third-wave/final-append/root/highpass_winding_literature_context.md": {
+      "sha256": "f240083a1df49dc512149fa86265c46ee5d9ac3c0f758ade19e6381ca489f30d",
+      "bytes": 1792,
+      "git_blob": "76a1cca69256b4c8b80a84bb5b4b6553b6fb4284",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/third-wave/final-append/root/highpass_winding_literature_context.md",
+      "preserved_path": "originals/third-wave/final-append/root/highpass_winding_literature_context.md"
+    },
+    "third-wave/final-append/spectral/audit_bandlimited_winding_highpass.md": {
+      "sha256": "6ce8a5c5e211b96ea6e600fdc591455a967ec708d3aedc1b9f55d88b2966d98e",
+      "bytes": 3529,
+      "git_blob": "b2f221453c2eba6b4b43319f47832cac0a7eab1d",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/third-wave/final-append/spectral/audit_bandlimited_winding_highpass.md",
+      "preserved_path": "originals/third-wave/final-append/spectral/audit_bandlimited_winding_highpass.md"
+    },
+    "third-wave/final-append/independent-analytic-review.md": {
+      "sha256": "860a61f09b2e8ae5bed1ed4b4d5097aefadba1abe5b5b81df3814949f678ebeb",
+      "bytes": 4617,
+      "git_blob": "fce8299f18d84bf0f12408ff78ecc10413c9a441",
+      "manifest_digest_present": false,
+      "original_path": "record/checkpoints/grothendieck-20261227/third-wave/final-append/independent-analytic-review.md",
+      "preserved_path": "originals/third-wave/final-append/independent-analytic-review.md"
+    },
+    "third-wave/follow-up/pinned/literal-counting-staircase-transport.md": {
+      "sha256": "9533a631ef15895b78aa5acd7ea0a5efbea404877cddd582c4ef8ab9d52ebe15",
+      "bytes": 21464,
+      "git_blob": "40b93f623467945d62724600dd292ad85f458bb2",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/third-wave/follow-up/pinned/literal-counting-staircase-transport.md",
+      "preserved_path": "originals/third-wave/follow-up/pinned/literal-counting-staircase-transport.md"
+    },
+    "third-wave/follow-up/pinned/CountingStaircaseGuard.lean": {
+      "sha256": "37dd06e7dc57dd142c964ae948881ff4a490647973213e75f27c1986aa309f85",
+      "bytes": 1707,
+      "git_blob": "0f33087126d607accfb35f2a4cc4fea8b61d32db",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/third-wave/follow-up/pinned/CountingStaircaseGuard.lean",
+      "preserved_path": "originals/third-wave/follow-up/pinned/CountingStaircaseGuard.lean"
+    },
+    "third-wave/follow-up/pinned/replay_counting_staircase.py": {
+      "sha256": "a2969a65435c09aa26cc8db384cf35c3c8f43f0198eaa2ea24aa5254f5c844e6",
+      "bytes": 4998,
+      "git_blob": "44c163431141ff635b47a7c9cef5037a837c0643",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/third-wave/follow-up/pinned/replay_counting_staircase.py",
+      "preserved_path": "originals/third-wave/follow-up/pinned/replay_counting_staircase.py"
+    },
+    "third-wave/follow-up/pinned/counting-staircase-replay.txt": {
+      "sha256": "224924ca20b25da42601ff8ad31d4c1a6423d94dd2e4e188187f2dd3b019b256",
+      "bytes": 421,
+      "git_blob": "0e0a205b8d9a820bcd1e500bbff35f6fd5673e6c",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/third-wave/follow-up/pinned/counting-staircase-replay.txt",
+      "preserved_path": "originals/third-wave/follow-up/pinned/counting-staircase-replay.txt"
+    },
+    "third-wave/follow-up/independent-analytic-review.md": {
+      "sha256": "e5afa8e95dcdaa7b7684289dd5ff0a5cb6647413d6f1b7200d88a9f1409be9de",
+      "bytes": 7827,
+      "git_blob": "b2e197db8c6aebd10a524470108be5037cdfa7a4",
+      "manifest_digest_present": false,
+      "original_path": "record/checkpoints/grothendieck-20261227/third-wave/follow-up/independent-analytic-review.md",
+      "preserved_path": "originals/third-wave/follow-up/independent-analytic-review.md"
+    },
+    "third-wave/follow-up/pinned/literal-primitive-log-and-clark-transfer.md": {
+      "sha256": "2d460d0cc638f9702ae8632a4135cf40f3948ff1f3de10a39940f4fdbbd9a52e",
+      "bytes": 20708,
+      "git_blob": "9c46c8e87b26c9239b060897c05b484a663a5ca3",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/third-wave/follow-up/pinned/literal-primitive-log-and-clark-transfer.md",
+      "preserved_path": "originals/third-wave/follow-up/pinned/literal-primitive-log-and-clark-transfer.md"
+    },
+    "third-wave/follow-up/pinned/PrimitiveLogMatchedGuard.lean": {
+      "sha256": "53628f2b960fc0f194e77f6133a674561b38a48b5b598d97a7831809ddca5a6c",
+      "bytes": 1796,
+      "git_blob": "23a854a45a0692911ae26162fdbcf3ee195aadb0",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/third-wave/follow-up/pinned/PrimitiveLogMatchedGuard.lean",
+      "preserved_path": "originals/third-wave/follow-up/pinned/PrimitiveLogMatchedGuard.lean"
+    },
+    "third-wave/follow-up/pinned/replay_primitive_log_clark.py": {
+      "sha256": "8c6cad3494376c8b5647043babf7f6366498533e9d9f25d590ec255908cf973f",
+      "bytes": 3349,
+      "git_blob": "73548a074df55c2b17aab527217553d21fdf4489",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/third-wave/follow-up/pinned/replay_primitive_log_clark.py",
+      "preserved_path": "originals/third-wave/follow-up/pinned/replay_primitive_log_clark.py"
+    },
+    "third-wave/follow-up/audit/native_regularized_clark_mean_transfer.md": {
+      "sha256": "37a88f3d67f5008005cc5d59380a933d61ebeec8ac322d60becf110724d73e6e",
+      "bytes": 12501,
+      "git_blob": "4157ec5dddc97fbe2fbae378e2f86e6f5edcf7b6",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/third-wave/follow-up/audit/native_regularized_clark_mean_transfer.md",
+      "preserved_path": "originals/third-wave/follow-up/audit/native_regularized_clark_mean_transfer.md"
+    },
+    "fourth-wave/native_topological_entropy_clustered_winding_cancellation.md": {
+      "sha256": "c2ff2ceb9cce551e4d2d891ad322237ad58cf07bbbfc2e02825c758a63668fc2",
+      "bytes": 17578,
+      "git_blob": "e41c5a511b1ee1929882ebbdebeeb0bb0e0a285b",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/native_topological_entropy_clustered_winding_cancellation.md",
+      "preserved_path": "originals/fourth-wave/native_topological_entropy_clustered_winding_cancellation.md"
+    },
+    "fourth-wave/NativeTopologicalClusterFinite.lean": {
+      "sha256": "7a6ff8572f02e563c8e71b1e53dd3df4c1a4d5cb0a85908fc9bdd9a6cda6f265",
+      "bytes": 1775,
+      "git_blob": "64ec08c1528651f910d1d038d497d80a80dc9254",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/NativeTopologicalClusterFinite.lean",
+      "preserved_path": "originals/fourth-wave/NativeTopologicalClusterFinite.lean"
+    },
+    "fourth-wave/check_native_topological_cluster_entropy.py": {
+      "sha256": "a0a47057323f60eeb12e157ab656be269bee192b579bd45d403ee4b103365363",
+      "bytes": 4779,
+      "git_blob": "7626220965d5ec9cb4854ec294e8ff05f93001f0",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/check_native_topological_cluster_entropy.py",
+      "preserved_path": "originals/fourth-wave/check_native_topological_cluster_entropy.py"
+    },
+    "fourth-wave/native_topological_cluster_entropy_finite_and_lean_receipt.txt": {
+      "sha256": "ffb15d1dca67d9956a9b5f5d1605b2effc46674e897b395c6c799c6e11b8458a",
+      "bytes": 1603,
+      "git_blob": "c696f7db6a74de85bb7a111dea2959e3364341e6",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/native_topological_cluster_entropy_finite_and_lean_receipt.txt",
+      "preserved_path": "originals/fourth-wave/native_topological_cluster_entropy_finite_and_lean_receipt.txt"
+    },
+    "fourth-wave/audit_topological_entropy_clustered_winding.md": {
+      "sha256": "160fc7a1b04467ece04b428a513971d3aec8c4866d57060a8104e0db427b946a",
+      "bytes": 4768,
+      "git_blob": "68f4e198095c2e84064a74f855af963203b66932",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/audit_topological_entropy_clustered_winding.md",
+      "preserved_path": "originals/fourth-wave/audit_topological_entropy_clustered_winding.md"
+    },
+    "fourth-wave/follow-up/pinned/native_clean_twenty_three_exact_symbol_dyadic_contraction.md": {
+      "sha256": "d175fdd2c5b6932e11d506a3ad7b8f3903e06d01506be3117dd4e36a81e3fa00",
+      "bytes": 11536,
+      "git_blob": "5c40b49af6db2b735e722b6a36c53dbada45a947",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/follow-up/pinned/native_clean_twenty_three_exact_symbol_dyadic_contraction.md",
+      "preserved_path": "originals/fourth-wave/follow-up/pinned/native_clean_twenty_three_exact_symbol_dyadic_contraction.md"
+    },
+    "fourth-wave/follow-up/pinned/CleanTwentyThreeFinite.lean": {
+      "sha256": "78d2cbe68e13bd7124edfb3c811e6049d0e81d4ceb86e29364d5dc1c17cc0f32",
+      "bytes": 3796,
+      "git_blob": "2d85bc54c185042decd3fc2a0b9a9f8599efbbf7",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/follow-up/pinned/CleanTwentyThreeFinite.lean",
+      "preserved_path": "originals/fourth-wave/follow-up/pinned/CleanTwentyThreeFinite.lean"
+    },
+    "fourth-wave/follow-up/pinned/replay_clean_high_power.py": {
+      "sha256": "4a08357408950dafcc04f430da03c72de9b08045e2f825cf8aa3126a9b67927e",
+      "bytes": 4771,
+      "git_blob": "53d4fc2714e13e0a3ac8a11d467219f18e717a0c",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/follow-up/pinned/replay_clean_high_power.py",
+      "preserved_path": "originals/fourth-wave/follow-up/pinned/replay_clean_high_power.py"
+    },
+    "fourth-wave/follow-up/pinned/clean-high-power-replay.txt": {
+      "sha256": "9b48940891dc8daed171110a880a9c59922eafb76c647bc3513f97489930de15",
+      "bytes": 252,
+      "git_blob": "31682e5e13c4e4c101724fd630a113b8f126fb18",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/follow-up/pinned/clean-high-power-replay.txt",
+      "preserved_path": "originals/fourth-wave/follow-up/pinned/clean-high-power-replay.txt"
+    },
+    "fourth-wave/follow-up/pinned/clean-twenty-three-lean.txt": {
+      "sha256": "c3c6c7bef53cee893b1183f8a21baabbe531dd983aa743555afef47e1ce542ab",
+      "bytes": 695,
+      "git_blob": "c473f2d220b3f176c6c1979621b96b12ac4e151f",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/follow-up/pinned/clean-twenty-three-lean.txt",
+      "preserved_path": "originals/fourth-wave/follow-up/pinned/clean-twenty-three-lean.txt"
+    },
+    "fourth-wave/follow-up/audit/audit_clean_p23_exact_symbol_and_dyadic_reverse.md": {
+      "sha256": "a8595a573e87c7b013cd7b341fb2e3cccb4e4578b91945f2fcf8481cc30c28aa",
+      "bytes": 4915,
+      "git_blob": "f83c137b286abbccdc0528f63cf2e938fad6dc43",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/follow-up/audit/audit_clean_p23_exact_symbol_and_dyadic_reverse.md",
+      "preserved_path": "originals/fourth-wave/follow-up/audit/audit_clean_p23_exact_symbol_and_dyadic_reverse.md"
+    },
+    "fourth-wave/native_clean_twenty_one_type_separated_schur.md": {
+      "sha256": "c5528e3e52c70f17c98531a3eafa20354425c193b46abcf5ca45f8206f27370a",
+      "bytes": 9299,
+      "git_blob": "e77ed67e9e447dd7944a2e3dc9cad83a1b8f9dde",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/native_clean_twenty_one_type_separated_schur.md",
+      "preserved_path": "originals/fourth-wave/native_clean_twenty_one_type_separated_schur.md"
+    },
+    "fourth-wave/native_clean_seven_power_contraction.md": {
+      "sha256": "d0cba51eb5f12490e1bc3f6177b05c041b0c54ee429ba86238b475823de7cd45",
+      "bytes": 9973,
+      "git_blob": "636ed03d3ede7dd1f4588fdf6a3a7665258ea5c8",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/native_clean_seven_power_contraction.md",
+      "preserved_path": "originals/fourth-wave/native_clean_seven_power_contraction.md"
+    },
+    "fourth-wave/native_clean_type_sensitive_schur_alternate.md": {
+      "sha256": "3ab3906a10eea1d0737930eb8a02c6855539b1ba1be13ebb4f33d260303aff40",
+      "bytes": 4238,
+      "git_blob": "bcb7959a03a24dfc95a5f99110f37a6b3b6e9ac9",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/native_clean_type_sensitive_schur_alternate.md",
+      "preserved_path": "originals/fourth-wave/native_clean_type_sensitive_schur_alternate.md"
+    },
+    "fourth-wave/NativeCleanHighPowerFinite.lean": {
+      "sha256": "0f371633e205c5ed175b8d1e0d68276bd0cd09e2a7465c379e609c35017089a1",
+      "bytes": 1310,
+      "git_blob": "0ec13409e610c45dffe5ac4acfea12e4b1194e92",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/NativeCleanHighPowerFinite.lean",
+      "preserved_path": "originals/fourth-wave/NativeCleanHighPowerFinite.lean"
+    },
+    "fourth-wave/check_native_clean_high_power.py": {
+      "sha256": "ee23e8765eb23b0226d68f6e20c9cf2a9093324d8b540ad01e2aac7969368362",
+      "bytes": 4771,
+      "git_blob": "11863eeb5e4b3bfc4cb7bef506cfe88e8b3c6275",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/check_native_clean_high_power.py",
+      "preserved_path": "originals/fourth-wave/check_native_clean_high_power.py"
+    },
+    "fourth-wave/native-clean-high-power-receipt.txt": {
+      "sha256": "affb4de06b5ba4e249663a7b3d71afa7ac6871e205632dba554413e6af7b7306",
+      "bytes": 1220,
+      "git_blob": "34828207d13cd67d4a9ff8c6b56fe87a735256b6",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/native-clean-high-power-receipt.txt",
+      "preserved_path": "originals/fourth-wave/native-clean-high-power-receipt.txt"
+    },
+    "fourth-wave/follow-up/audit/NativeCleanTwentyOneFinite.lean": {
+      "sha256": "acbc10138433e6305b9a66664e73d487a40fa386b32505ab73036109e3b8b6c1",
+      "bytes": 1908,
+      "git_blob": "bf2d39f1204e08a4c0a40b99929004725c9e796c",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/follow-up/audit/NativeCleanTwentyOneFinite.lean",
+      "preserved_path": "originals/fourth-wave/follow-up/audit/NativeCleanTwentyOneFinite.lean"
+    },
+    "fourth-wave/follow-up/audit/check_native_clean_twenty_one.py": {
+      "sha256": "727c7fdcf52a0c563d7f2fda312cd495cedee46ac27a4f5301e2a5b7ec18f820",
+      "bytes": 2927,
+      "git_blob": "52c49a7262809ae206af6711b29ba3695829517e",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/follow-up/audit/check_native_clean_twenty_one.py",
+      "preserved_path": "originals/fourth-wave/follow-up/audit/check_native_clean_twenty_one.py"
+    },
+    "fourth-wave/follow-up/audit/native-clean-p21-replay.txt": {
+      "sha256": "31d729784d948ab12616a557f8d99a12d9519d09bf99808ef1ad61183e506687",
+      "bytes": 269,
+      "git_blob": "87fd47722983189b3ea50009174a9032094cee87",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/follow-up/audit/native-clean-p21-replay.txt",
+      "preserved_path": "originals/fourth-wave/follow-up/audit/native-clean-p21-replay.txt"
+    },
+    "fourth-wave/follow-up/audit/native-clean-p21-lean.txt": {
+      "sha256": "d0d0f981406fbc2113936ea362ec6fa58b709c7c54087fa89779075b3f47d21a",
+      "bytes": 1286,
+      "git_blob": "03a1e49ccd2cc1e2c97da1efe6a8fa374e499060",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/follow-up/audit/native-clean-p21-lean.txt",
+      "preserved_path": "originals/fourth-wave/follow-up/audit/native-clean-p21-lean.txt"
+    },
+    "fourth-wave/follow-up/coherence/audit_clean_p21_type_separated_steps.md": {
+      "sha256": "b8a7bfb5970bf504e8e9e77622997eb0d45102ecbf49d124c37cecb6e857acff",
+      "bytes": 2503,
+      "git_blob": "a57671b6bbfb57ba5d58a3004b0fca861a9000c7",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/follow-up/coherence/audit_clean_p21_type_separated_steps.md",
+      "preserved_path": "originals/fourth-wave/follow-up/coherence/audit_clean_p21_type_separated_steps.md"
+    },
+    "fourth-wave/native_whole_geometric_primitive_pair_cluster_excision.md": {
+      "sha256": "fbf1fd15869f2c6ec4b2addc381ffbf6a7b14eec6573dd34358b73735e401246",
+      "bytes": 10931,
+      "git_blob": "fe5fc5476e76f391c36efa7e826c9457fe4b7495",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/native_whole_geometric_primitive_pair_cluster_excision.md",
+      "preserved_path": "originals/fourth-wave/native_whole_geometric_primitive_pair_cluster_excision.md"
+    },
+    "fourth-wave/follow-up/coherence/native_relative_alignment_multi_arc_quotient_entropy.md": {
+      "sha256": "1adb9c919defc60a8b818a5142f56cab40bf55986e559deff613493a1bda38c9",
+      "bytes": 6442,
+      "git_blob": "db8ec750ee2fadc3e32918de3b2fc3dcc0aef37f",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/follow-up/coherence/native_relative_alignment_multi_arc_quotient_entropy.md",
+      "preserved_path": "originals/fourth-wave/follow-up/coherence/native_relative_alignment_multi_arc_quotient_entropy.md"
+    },
+    "fourth-wave/follow-up/coherence/WholeGeometricPairsFinite.lean": {
+      "sha256": "484502efc3ccfc9607b3258d925cf47564ddecb052f640480b770d2cc7ab01cc",
+      "bytes": 1618,
+      "git_blob": "4432c31aa9e16e28c0d7bad30669c75896347036",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/follow-up/coherence/WholeGeometricPairsFinite.lean",
+      "preserved_path": "originals/fourth-wave/follow-up/coherence/WholeGeometricPairsFinite.lean"
+    },
+    "fourth-wave/follow-up/coherence/MultiArcQuotientFinite.lean": {
+      "sha256": "22af4f239cbda6c34c2ed7a7268bcee063c724c4e1d7221479d8429a01e772a0",
+      "bytes": 1376,
+      "git_blob": "70f30d62c20764b79d537c0bb6ee464338eee4e2",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/follow-up/coherence/MultiArcQuotientFinite.lean",
+      "preserved_path": "originals/fourth-wave/follow-up/coherence/MultiArcQuotientFinite.lean"
+    },
+    "fourth-wave/follow-up/coherence/check_whole_geometric_cluster_pairs.py": {
+      "sha256": "e92ccd102acb98d5180d42be4c6389593109c160542a5289fd389019649117b7",
+      "bytes": 5393,
+      "git_blob": "09729ae1117ebcc8d274f3481521b269c38ffa9b",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/follow-up/coherence/check_whole_geometric_cluster_pairs.py",
+      "preserved_path": "originals/fourth-wave/follow-up/coherence/check_whole_geometric_cluster_pairs.py"
+    },
+    "fourth-wave/follow-up/coherence/check_multi_arc_quotient_entropy.py": {
+      "sha256": "ca90a3e0cc640080e75b845f3c219620fdbd853a0f7fa9d745e1b3625e66518f",
+      "bytes": 4214,
+      "git_blob": "8de7656274fa059225cb6e35850743517e89d616",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/follow-up/coherence/check_multi_arc_quotient_entropy.py",
+      "preserved_path": "originals/fourth-wave/follow-up/coherence/check_multi_arc_quotient_entropy.py"
+    },
+    "fourth-wave/follow-up/coherence/whole_geometric_cluster_pairs_finite_and_lean_receipt.txt": {
+      "sha256": "0e0c8737225a13e018bf40a67241b969ac0099bc9631177b21ee7802839175f7",
+      "bytes": 1569,
+      "git_blob": "848f7763b27928ca07adbc922d3f713c38d60c39",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/follow-up/coherence/whole_geometric_cluster_pairs_finite_and_lean_receipt.txt",
+      "preserved_path": "originals/fourth-wave/follow-up/coherence/whole_geometric_cluster_pairs_finite_and_lean_receipt.txt"
+    },
+    "fourth-wave/follow-up/coherence/multi_arc_quotient_finite_and_lean_receipt.txt": {
+      "sha256": "a0caf4ada6e2c1be6af412393b1c2620eb9bb4ecde793bad72a72841046277b4",
+      "bytes": 1334,
+      "git_blob": "fcdb12a44a1f69847a783842de4a482504cc51e1",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/follow-up/coherence/multi_arc_quotient_finite_and_lean_receipt.txt",
+      "preserved_path": "originals/fourth-wave/follow-up/coherence/multi_arc_quotient_finite_and_lean_receipt.txt"
+    },
+    "fourth-wave/follow-up/audit/audit_whole_geometric_primitive_pair_cluster_excision.md": {
+      "sha256": "b5affa6917d07beced8efc3d5b3f91489af46c1967ed31d4861dc7d610e42172",
+      "bytes": 4625,
+      "git_blob": "3e45ce69db59d209e750596545b26998fa9165a9",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/follow-up/audit/audit_whole_geometric_primitive_pair_cluster_excision.md",
+      "preserved_path": "originals/fourth-wave/follow-up/audit/audit_whole_geometric_primitive_pair_cluster_excision.md"
+    },
+    "fourth-wave/follow-up/audit/audit_relative_alignment_multi_arc_quotient_entropy.md": {
+      "sha256": "fd80ff5a6c74c1c76521a0130831c4dd52d15e0718b92481c4713b13af80c4df",
+      "bytes": 3202,
+      "git_blob": "5dc3b961b3778da5b6eb98d5798f46ad13f61730",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/follow-up/audit/audit_relative_alignment_multi_arc_quotient_entropy.md",
+      "preserved_path": "originals/fourth-wave/follow-up/audit/audit_relative_alignment_multi_arc_quotient_entropy.md"
+    },
+    "fourth-wave/native_overlapping_weyl_routing_and_entangling_clifford_gap.md": {
+      "sha256": "4331ca41afd8d3c9ca9604a50ca6423783d782aa1f29d2af6294a200df49d6f3",
+      "bytes": 14489,
+      "git_blob": "88f3a7ca012699483f13a9236473f5b062ca7a5a",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/native_overlapping_weyl_routing_and_entangling_clifford_gap.md",
+      "preserved_path": "originals/fourth-wave/native_overlapping_weyl_routing_and_entangling_clifford_gap.md"
+    },
+    "third-wave/final-append/fourth-research/hard_monitor_universal_moment_profile_critical_edge.md": {
+      "sha256": "1cce3459a40915bbd6dc343ab16cb0b786dd4ec0960a5b564bd6d8a07a7e1239",
+      "bytes": 10442,
+      "git_blob": "6b8cbe61decfbf1106d26c5dfd3bf68a5326d844",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/third-wave/final-append/fourth-research/hard_monitor_universal_moment_profile_critical_edge.md",
+      "preserved_path": "originals/third-wave/final-append/fourth-research/hard_monitor_universal_moment_profile_critical_edge.md"
+    },
+    "third-wave/manifest.json": {
+      "sha256": "506b136b377f507001acf7b405700d0b8b25ce2bdd0374d4c06abd037d6d6725",
+      "bytes": 10840,
+      "git_blob": "03e69053ff6cc7e5f126c3cb56c576c003fd0581",
+      "manifest_digest_present": false,
+      "original_path": "record/checkpoints/grothendieck-20261227/third-wave/manifest.json",
+      "preserved_path": "originals/third-wave/manifest.json"
+    },
+    "third-wave/follow-up/manifest.json": {
+      "sha256": "1ec879a5388a6ccbb296a67def5b7153c849df0690c035bd8d2104a152b21b80",
+      "bytes": 19023,
+      "git_blob": "981a232979f3c8646cea71275bd4f79f4e5525ef",
+      "manifest_digest_present": false,
+      "original_path": "record/checkpoints/grothendieck-20261227/third-wave/follow-up/manifest.json",
+      "preserved_path": "originals/third-wave/follow-up/manifest.json"
+    },
+    "third-wave/final-append/manifest.json": {
+      "sha256": "224ead1a1aeec5b8cc484d2bb38b8bd452fbc4d77179c4ddefa3e59d78ec8f71",
+      "bytes": 5139,
+      "git_blob": "5328cafd47bda1f5c281c7605257a8f420b56470",
+      "manifest_digest_present": false,
+      "original_path": "record/checkpoints/grothendieck-20261227/third-wave/final-append/manifest.json",
+      "preserved_path": "originals/third-wave/final-append/manifest.json"
+    },
+    "fourth-wave/MANIFEST.json": {
+      "sha256": "4c25adaf6b1795e8355d7410db54597c90f98fee6534a7277d5dedf1f0c61995",
+      "bytes": 4301,
+      "git_blob": "a0b3b9f7809808c7d8b27268947ff8bdc8b08f4a",
+      "manifest_digest_present": false,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/MANIFEST.json",
+      "preserved_path": "originals/fourth-wave/MANIFEST.json"
+    },
+    "fourth-wave/follow-up/MANIFEST.json": {
+      "sha256": "7a55dab097e3e0620c36345d34e670302d6f6f51f6a237f004bf42e44995aaaf",
+      "bytes": 8621,
+      "git_blob": "02b4f93660610d5c3f0acf74687b254d695480cf",
+      "manifest_digest_present": false,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/follow-up/MANIFEST.json",
+      "preserved_path": "originals/fourth-wave/follow-up/MANIFEST.json"
+    },
+    "fourth-wave/README.md": {
+      "sha256": "f2e933a46f23436cb96e407fb713c0a1f8d47ab5f0dfbed75e4cee6216475cea",
+      "bytes": 511,
+      "git_blob": "f04e65a853fc29efceb1e24fc51625d3dedd5ea3",
+      "manifest_digest_present": false,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/README.md",
+      "preserved_path": "originals/fourth-wave/README.md"
+    },
+    "fourth-wave/follow-up/README.md": {
+      "sha256": "3df54bdc457001bf41aa7793bbda503cf0dc2991a42b73f219a855e359937bbb",
+      "bytes": 2369,
+      "git_blob": "af4114e27d0728d5d16f4846487b3d20b40ce8a6",
+      "manifest_digest_present": false,
+      "original_path": "record/checkpoints/grothendieck-20261227/fourth-wave/follow-up/README.md",
+      "preserved_path": "originals/fourth-wave/follow-up/README.md"
+    },
+    "third-wave/pinned/literal-counting-staircase-transport.md": {
+      "sha256": "cfb9cee49c950134cbf026c5e7a40e4d8cdb7b3478e06fea068621582b136a40",
+      "bytes": 13717,
+      "git_blob": "16995c3cb9b06d5de6fc8bd3a638cf16348b9593",
+      "manifest_digest_present": true,
+      "original_path": "record/checkpoints/grothendieck-20261227/third-wave/pinned/literal-counting-staircase-transport.md",
+      "preserved_path": "originals/third-wave/pinned/literal-counting-staircase-transport.md"
+    }
+  },
+  "verification": {
+    "git_blob_matches_local_tree": 67,
+    "sha256_matches_manifest_when_present": 57,
+    "source_sha256_computed": 67,
+    "mechanical_replay_pending": true
+  },
+  "missing_artifacts": [
+    "exact local 4b740db6 commit/tree and 1864–69 row JSON",
+    "counting-staircase-lean.txt (historical receipt hash only)",
+    "primitive-log-clark-replay.txt (historical receipt hash only)",
+    "primitive-log-clark-lean.txt (historical receipt hash only)",
+    "distinct Clark finite/Lean guards",
+    "exact 1874–75 IDs and late peer/mechanical artifacts"
+  ],
+  "notes": "Use current actual remote/latest local main preservation strategy. All paths in claim p are relative to originals/. First p is primary source, following files companions/evidence; manifest claims are mapping hints not a registry."
+}

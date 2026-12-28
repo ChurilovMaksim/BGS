@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "f650a2f35dbc3741b7a632c0de9765b54d251552fa60a2be227494c856f04966",
+  "registry_sha256": "3a88d8a4482acb2275b842a8eda0322c8a75ce23873abe6e2a1fa2dda5d18225",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -8434,13 +8434,16 @@
       "evidence": [
         "evidence/executions/20261021/spectral-final/receipt.json",
         "record/audits/legacy_batch9_20261227/trace111116.md",
-        "evidence/executions/20261227/legacy_batch9/replay_legacy_trace111116.txt"
+        "evidence/executions/20261227/legacy_batch9/replay_legacy_trace111116.txt",
+        "record/audits/legacy_batch109_20261228/trace111-lean-draft.md"
       ],
       "verifiers": [
         "computations/verification/weighted_trace_hessian_checks.py",
         "computations/verification/replay_legacy_trace111116.py"
       ],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/Trace111WeightedCurvature.lean"
+      ],
       "registered_boundary": "Original parameter curve at t=0 and shrinking times on odd Pell dimensions; all weighted times and cross terms included. S_N(tau), H_diag and BGS remain open. Independent 2026-12-27 review: Independent Pell weighted curvature and repeated-time Hessian, t=0 and shrinking Pell interval only; explicit fixed-map model source.",
       "closure_condition": null
     },
@@ -8479,13 +8482,16 @@
       "evidence": [
         "evidence/executions/20261022/trace-closure/receipt.json",
         "record/audits/legacy_batch9_20261227/trace111116.md",
-        "evidence/executions/20261227/legacy_batch9/replay_legacy_trace111116.txt"
+        "evidence/executions/20261227/legacy_batch9/replay_legacy_trace111116.txt",
+        "record/audits/legacy_batch109_20261228/trace112-lean-draft.md"
       ],
       "verifiers": [
         "computations/verification/trace_closure_checks.py",
         "computations/verification/replay_legacy_trace111116.py"
       ],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/Trace112WeightedTransfer.lean"
+      ],
       "registered_boundary": "Density discrepancy <= epsilon_R m theta^(m-1) <= 8e-53 for every positive classical iterate of the actual fixed map. Quantum normalized trace <= C exp(Km) N^(-1/5), useful on a short logarithmic window; global spectral matching O(1/log N), not a microscopic law. Independent 2026-12-27 review: Independent uniform displacement density and short logarithmic quantum comparison; finite Pell modular kernel controls.",
       "closure_condition": null
     },
@@ -10851,7 +10857,9 @@
         "evidence/executions/20261227/legacy_batch12/replay_legacy_trace170176.txt",
         "record/audits/legacy_batch96_20261227/trace173-fresh.md",
         "evidence/executions/20261227/legacy_batch96/trace173/README.md",
-        "evidence/executions/20261227/legacy_batch96/receipt_replay.txt"
+        "evidence/executions/20261227/legacy_batch96/receipt_replay.txt",
+        "record/audits/legacy_batch109_20261228/trace173-complete.md",
+        "evidence/executions/20261228/legacy_batch109/trace173-complete/checkpoint_redecision.log"
       ],
       "verifiers": [
         "computations/verification/lineB/phase4/certify3.py",
@@ -10872,7 +10880,7 @@
       "formalization": [
         "formalization/Bgs/LineBPhase4.lean"
       ],
-      "registered_boundary": "For every eta in [1, 81.57406988] (93 closed intervals I with shared endpoints) and every odd m >= 5: 1 - m sigma^2 eta^2/2 <= chi_m(eta) and |chi_m(eta)| <= C'_I rho'_I^{m-1} with the directed-rounding constants of the second-reader run (computations/verification/lineB/second_reader/logs/b1/b1_summary.json): rho'_I in [0.90000, 0.99982], C'_I <= 1.43e+07. The authors' sharper table (rho_I in [0.853, 0.99986], C_I <= 3.64e6; IEEE float with a-priori bound SAFE = 1 + 1e-9, libm exp/log <= 4 ulp) is a float certificate only and is not part of the proved statement. The upper bound is < 1 only for m >= m+(eta) (directed-rounding constants: about 1.2e+05 at eta = 1, 1e2-1e3 for most eta >= 15, at most 1.2e+05); it says nothing at m <= 13 nor, for eta <= 10, at the NSW-prime m of BGS-TRACE-168. eta in (81.6, 100] is not certified. Hypotheses of the directed-rounding proof: IEEE-754 binary64 round-to-nearest (outward rounding by nextafter; sparse mat-vec by the a-priori bound for nonnegative sums), python-flint/arb enclosures, and libm exp accurate to relative 1e-6 in the dropped-coefficient mass (a term <= 1e-29). Fresh 2026-12-27 certificate review partial; raw per-interval printed constants require conservative padding (rho+1e−7, C×1.000001) or outward serialization. Global rounded envelope within padded maxima under documented arithmetic assumptions; independent full Arb rerun outstanding. Independent 2026-12-27 review: Partial fresh archival certification audit: 372 stored subcases and exact 2232 ball envelopes, safe padded global maxima; no fresh complete Arb run, raw serialized numbers not literal outward bounds; explicit arithmetic assumptions and distinct threshold for 2mχ. Fresh audit supplement: Fresh directed-rounding Arb checks of both archived extreme intervals and hardened max-rho check; all strict padded bounds survive. Entire 93-interval fresh run remains outstanding; no full CA/Lean promotion.",
+      "registered_boundary": "For every eta in [1, 81.57406988] (93 closed intervals I with shared endpoints) and every odd m >= 5: 1 - m sigma^2 eta^2/2 <= chi_m(eta) and |chi_m(eta)| <= C'_I rho'_I^{m-1} with the directed-rounding constants of the second-reader run (computations/verification/lineB/second_reader/logs/b1/b1_summary.json): rho'_I in [0.90000, 0.99982], C'_I <= 1.43e+07. The authors' sharper table (rho_I in [0.853, 0.99986], C_I <= 3.64e6; IEEE float with a-priori bound SAFE = 1 + 1e-9, libm exp/log <= 4 ulp) is a float certificate only and is not part of the proved statement. The upper bound is < 1 only for m >= m+(eta) (directed-rounding constants: about 1.2e+05 at eta = 1, 1e2-1e3 for most eta >= 15, at most 1.2e+05); it says nothing at m <= 13 nor, for eta <= 10, at the NSW-prime m of BGS-TRACE-168. eta in (81.6, 100] is not certified. Hypotheses of the directed-rounding proof: IEEE-754 binary64 round-to-nearest (outward rounding by nextafter; sparse mat-vec by the a-priori bound for nonnegative sums), python-flint/arb enclosures, and libm exp accurate to relative 1e-6 in the dropped-coefficient mass (a term <= 1e-29). Fresh 2026-12-27 certificate review partial; raw per-interval printed constants require conservative padding (rho+1e−7, C×1.000001) or outward serialization. Global rounded envelope within padded maxima under documented arithmetic assumptions; independent full Arb rerun outstanding. Independent 2026-12-27 review: Partial fresh archival certification audit: 372 stored subcases and exact 2232 ball envelopes, safe padded global maxima; no fresh complete Arb run, raw serialized numbers not literal outward bounds; explicit arithmetic assumptions and distinct threshold for 2mχ. Fresh audit supplement: Fresh directed-rounding Arb checks of both archived extreme intervals and hardened max-rho check; all strict padded bounds survive. Entire 93-interval fresh run remains outstanding; no full CA/Lean promotion. Update 2026-12-28: the formerly outstanding full fresh computer-assisted run is completed; all 93 intervals and 372 subcases pass exact independent redecision, rho <= 0.9998197909970698 and C <= 14296316.75616885. Original conservative certified bounds and declared arithmetic premises retained. No full analytic Lean or literal BGS closure.",
       "closure_condition": null
     },
     {
@@ -68219,7 +68227,9 @@
         "EXT-GABRIELLI-2004"
       ],
       "evidence": [
-        "evidence/research/native_bridge_dpp_rigidity/README.md"
+        "evidence/research/native_bridge_dpp_rigidity/README.md",
+        "record/audits/legacy_batch107_20261228/trace15531561.md",
+        "evidence/executions/20261228/legacy_batch107/trace1553-1561/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_bridge_dpp_finite.py"
@@ -68286,7 +68296,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_bridge_dlr_void/README.md"
+        "evidence/research/native_bridge_dlr_void/README.md",
+        "record/audits/legacy_batch107_20261228/trace15531561.md",
+        "evidence/executions/20261228/legacy_batch107/trace1553-1561/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_bridge_dlr_void_finite.py"
@@ -68367,7 +68379,9 @@
         "EXT-LEBLE-SERFATY-2017"
       ],
       "evidence": [
-        "evidence/research/native_bridge_dlr_void/README.md"
+        "evidence/research/native_bridge_dlr_void/README.md",
+        "record/audits/legacy_batch107_20261228/trace15531561.md",
+        "evidence/executions/20261228/legacy_batch107/trace1553-1561/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_bridge_dlr_void_finite.py"
@@ -68428,7 +68442,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_bridge_dlr_void/README.md"
+        "evidence/research/native_bridge_dlr_void/README.md",
+        "record/audits/legacy_batch107_20261228/trace15531561.md",
+        "evidence/executions/20261228/legacy_batch107/trace1553-1561/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_bridge_dlr_void_finite.py"
@@ -68475,7 +68491,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_bridge_dlr_void/README.md"
+        "evidence/research/native_bridge_dlr_void/README.md",
+        "record/audits/legacy_batch107_20261228/trace15531561.md",
+        "evidence/executions/20261228/legacy_batch107/trace1553-1561/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_bridge_dlr_void_finite.py"
@@ -68531,7 +68549,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_bridge_dlr_void/README.md"
+        "evidence/research/native_bridge_dlr_void/README.md",
+        "record/audits/legacy_batch107_20261228/trace15531561.md",
+        "evidence/executions/20261228/legacy_batch107/trace1553-1561/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_bridge_dlr_void_finite.py"
@@ -68577,7 +68597,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_two_color_log_budget/README.md"
+        "evidence/research/native_two_color_log_budget/README.md",
+        "record/audits/legacy_batch107_20261228/trace15531561.md",
+        "evidence/executions/20261228/legacy_batch107/trace1553-1561/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_two_color_log_budget_finite.py"
@@ -68619,7 +68641,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_two_color_log_budget/README.md"
+        "evidence/research/native_two_color_log_budget/README.md",
+        "record/audits/legacy_batch107_20261228/trace15531561.md",
+        "evidence/executions/20261228/legacy_batch107/trace1553-1561/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_two_color_log_budget_finite.py"
@@ -68665,7 +68689,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_two_color_log_budget/README.md"
+        "evidence/research/native_two_color_log_budget/README.md",
+        "record/audits/legacy_batch107_20261228/trace15531561.md",
+        "evidence/executions/20261228/legacy_batch107/trace1553-1561/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_two_color_log_budget_finite.py"
@@ -68710,7 +68736,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_two_color_log_budget/README.md"
+        "evidence/research/native_two_color_log_budget/README.md",
+        "record/audits/legacy_batch107_20261228/trace15621570.md",
+        "evidence/executions/20261228/legacy_batch107/trace1562-1570/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_two_color_log_budget_finite.py"
@@ -68812,7 +68840,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_log_energy_short_bridge_port_flow/README.md"
+        "evidence/research/native_log_energy_short_bridge_port_flow/README.md",
+        "record/audits/legacy_batch107_20261228/trace15621570.md",
+        "evidence/executions/20261228/legacy_batch107/trace1562-1570/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_log_energy_short_bridge_port_flow_finite.py"
@@ -68851,7 +68881,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_log_energy_short_bridge_port_flow/README.md"
+        "evidence/research/native_log_energy_short_bridge_port_flow/README.md",
+        "record/audits/legacy_batch107_20261228/trace15621570.md",
+        "evidence/executions/20261228/legacy_batch107/trace1562-1570/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_log_energy_short_bridge_port_flow_finite.py"
@@ -68896,7 +68928,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_log_energy_short_bridge_port_flow/README.md"
+        "evidence/research/native_log_energy_short_bridge_port_flow/README.md",
+        "record/audits/legacy_batch107_20261228/trace15621570.md",
+        "evidence/executions/20261228/legacy_batch107/trace1562-1570/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_log_energy_short_bridge_port_flow_finite.py"
@@ -68935,7 +68969,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_log_energy_short_bridge_port_flow/README.md"
+        "evidence/research/native_log_energy_short_bridge_port_flow/README.md",
+        "record/audits/legacy_batch107_20261228/trace15621570.md",
+        "evidence/executions/20261228/legacy_batch107/trace1562-1570/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_log_energy_short_bridge_port_flow_finite.py"
@@ -68977,7 +69013,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_log_energy_short_bridge_port_flow/README.md"
+        "evidence/research/native_log_energy_short_bridge_port_flow/README.md",
+        "record/audits/legacy_batch107_20261228/trace15621570.md",
+        "evidence/executions/20261228/legacy_batch107/trace1562-1570/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_log_energy_short_bridge_port_flow_finite.py"
@@ -69018,7 +69056,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_log_energy_short_bridge_port_flow/README.md"
+        "evidence/research/native_log_energy_short_bridge_port_flow/README.md",
+        "record/audits/legacy_batch107_20261228/trace15621570.md",
+        "evidence/executions/20261228/legacy_batch107/trace1562-1570/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_log_energy_short_bridge_port_flow_finite.py"
@@ -69057,7 +69097,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md"
+        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md",
+        "record/audits/legacy_batch107_20261228/trace15621570.md",
+        "evidence/executions/20261228/legacy_batch107/trace1562-1570/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_robust_abel_dlr_phase_finite.py"
@@ -69095,7 +69137,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md"
+        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md",
+        "record/audits/legacy_batch107_20261228/trace15621570.md",
+        "evidence/executions/20261228/legacy_batch107/trace1562-1570/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_robust_abel_dlr_phase_finite.py"
@@ -69154,7 +69198,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md"
+        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md",
+        "record/audits/legacy_batch107_20261228/trace15711575.md",
+        "evidence/executions/20261228/legacy_batch107/trace1571-1575/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_robust_abel_dlr_phase_finite.py"
@@ -69232,7 +69278,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md"
+        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md",
+        "record/audits/legacy_batch107_20261228/trace15711575.md",
+        "evidence/executions/20261228/legacy_batch107/trace1571-1575/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_robust_abel_dlr_phase_finite.py"
@@ -69277,7 +69325,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md"
+        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md",
+        "record/audits/legacy_batch107_20261228/trace15711575.md",
+        "evidence/executions/20261228/legacy_batch107/trace1571-1575/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_robust_abel_dlr_phase_finite.py"
@@ -69315,7 +69365,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md"
+        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md",
+        "record/audits/legacy_batch107_20261228/trace15711575.md",
+        "evidence/executions/20261228/legacy_batch107/trace1571-1575/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_robust_abel_dlr_phase_finite.py"
@@ -69352,7 +69404,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md"
+        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md",
+        "record/audits/legacy_batch107_20261228/trace15711575.md",
+        "evidence/executions/20261228/legacy_batch107/trace1571-1575/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_robust_abel_dlr_phase_finite.py"
@@ -69414,7 +69468,9 @@
         "EXT-COTLAR-COMEZ-2006"
       ],
       "evidence": [
-        "evidence/research/dlr_density_mixture_weak_transfer/README.md"
+        "evidence/research/dlr_density_mixture_weak_transfer/README.md",
+        "record/audits/legacy_batch107_20261228/trace15761584.md",
+        "evidence/executions/20261228/legacy_batch107/trace1576-1584/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_dlr_density_mixture_finite.py"
@@ -69454,7 +69510,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/dlr_density_mixture_weak_transfer/README.md"
+        "evidence/research/dlr_density_mixture_weak_transfer/README.md",
+        "record/audits/legacy_batch107_20261228/trace15761584.md",
+        "evidence/executions/20261228/legacy_batch107/trace1576-1584/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_dlr_density_mixture_finite.py"
@@ -69489,11 +69547,14 @@
         "BGS-TRACE-651",
         "BGS-TRACE-1558",
         "BGS-TRACE-1569",
-        "BGS-TRACE-1576"
+        "BGS-TRACE-1576",
+        "BGS-FM-008"
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_bridge_clock_finite/README.md"
+        "evidence/research/native_bridge_clock_finite/README.md",
+        "record/audits/legacy_batch107_20261228/trace15761584.md",
+        "evidence/executions/20261228/legacy_batch107/trace1576-1584/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_bridge_clock_finite.py"
@@ -69524,13 +69585,16 @@
         "BGS-TRACE-1249",
         "BGS-TRACE-1290",
         "BGS-TRACE-1522",
-        "BGS-TRACE-1565"
+        "BGS-TRACE-1565",
+        "BGS-TRACE-1303"
       ],
       "external_dependencies": [
         "EXT-SIEMASZKO-WOJTKOWSKI-2011"
       ],
       "evidence": [
-        "evidence/research/native_bridge_clock_finite/README.md"
+        "evidence/research/native_bridge_clock_finite/README.md",
+        "record/audits/legacy_batch107_20261228/trace15761584.md",
+        "evidence/executions/20261228/legacy_batch107/trace1576-1584/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_bridge_clock_finite.py"
@@ -69565,7 +69629,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_bridge_clock_finite/README.md"
+        "evidence/research/native_bridge_clock_finite/README.md",
+        "record/audits/legacy_batch107_20261228/trace15761584.md",
+        "evidence/executions/20261228/legacy_batch107/trace1576-1584/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_bridge_clock_finite.py"
@@ -69605,7 +69671,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_bridge_clock_finite/README.md"
+        "evidence/research/native_bridge_clock_finite/README.md",
+        "record/audits/legacy_batch107_20261228/trace15761584.md",
+        "evidence/executions/20261228/legacy_batch107/trace1576-1584/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_bridge_clock_finite.py"
@@ -69637,11 +69705,17 @@
         "BGS-TRACE-1134",
         "BGS-TRACE-1491",
         "BGS-TRACE-1572",
-        "BGS-TRACE-1581"
+        "BGS-TRACE-1581",
+        "BGS-TRACE-651",
+        "BGS-TRACE-1496",
+        "BGS-TRACE-1482",
+        "BGS-TRACE-1571"
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_bridge_clock_finite/README.md"
+        "evidence/research/native_bridge_clock_finite/README.md",
+        "record/audits/legacy_batch107_20261228/trace15761584.md",
+        "evidence/executions/20261228/legacy_batch107/trace1576-1584/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_bridge_clock_finite.py"
@@ -69678,7 +69752,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_bridge_clock_finite/README.md"
+        "evidence/research/native_bridge_clock_finite/README.md",
+        "record/audits/legacy_batch107_20261228/trace15761584.md",
+        "evidence/executions/20261228/legacy_batch107/trace1576-1584/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_bridge_clock_finite.py"
@@ -69731,7 +69807,9 @@
         "EXT-COTLAR-COMEZ-2006"
       ],
       "evidence": [
-        "evidence/research/circular_density_and_dense_native/README.md"
+        "evidence/research/circular_density_and_dense_native/README.md",
+        "record/audits/legacy_batch107_20261228/trace15761584.md",
+        "evidence/executions/20261228/legacy_batch107/trace1576-1584/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_circular_density_dense_finite.py"
@@ -69767,7 +69845,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/circular_density_and_dense_native/README.md"
+        "evidence/research/circular_density_and_dense_native/README.md",
+        "record/audits/legacy_batch107_20261228/trace15851593.md",
+        "evidence/executions/20261228/legacy_batch107/trace1585-1593/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_circular_density_dense_finite.py"
@@ -69806,7 +69886,9 @@
         "EXT-KUIJLAARS-MINA-DIAZ-2019"
       ],
       "evidence": [
-        "evidence/research/circular_density_and_dense_native/README.md"
+        "evidence/research/circular_density_and_dense_native/README.md",
+        "record/audits/legacy_batch107_20261228/trace15851593.md",
+        "evidence/executions/20261228/legacy_batch107/trace1585-1593/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_circular_density_dense_finite.py",
@@ -69856,11 +69938,14 @@
       "editorial_locator": null,
       "dependencies": [
         "BGS-TRACE-1586",
-        "BGS-TRACE-1555"
+        "BGS-TRACE-1555",
+        "BGS-TRACE-651"
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/circular_density_and_dense_native/README.md"
+        "evidence/research/circular_density_and_dense_native/README.md",
+        "record/audits/legacy_batch107_20261228/trace15851593.md",
+        "evidence/executions/20261228/legacy_batch107/trace1585-1593/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_circular_density_dense_finite.py",
@@ -69896,11 +69981,15 @@
         "BGS-TRACE-1134",
         "BGS-TRACE-1128",
         "BGS-TRACE-1572",
-        "BGS-TRACE-1582"
+        "BGS-TRACE-1582",
+        "BGS-TRACE-651",
+        "BGS-TRACE-765"
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/circular_density_and_dense_native/README.md"
+        "evidence/research/circular_density_and_dense_native/README.md",
+        "record/audits/legacy_batch107_20261228/trace15851593.md",
+        "evidence/executions/20261228/legacy_batch107/trace1585-1593/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_circular_density_dense_finite.py"
@@ -69936,11 +70025,15 @@
         "BGS-TRACE-1227",
         "BGS-TRACE-1237",
         "BGS-TRACE-1583",
-        "BGS-TRACE-1588"
+        "BGS-TRACE-1588",
+        "BGS-TRACE-1215",
+        "BGS-TRACE-651"
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/circular_density_and_dense_native/README.md"
+        "evidence/research/circular_density_and_dense_native/README.md",
+        "record/audits/legacy_batch107_20261228/trace15851593.md",
+        "evidence/executions/20261228/legacy_batch107/trace1585-1593/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_circular_density_dense_finite.py"
@@ -69978,7 +70071,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/circular_density_and_dense_native/README.md"
+        "evidence/research/circular_density_and_dense_native/README.md",
+        "record/audits/legacy_batch107_20261228/trace15851593.md",
+        "evidence/executions/20261228/legacy_batch107/trace1585-1593/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_circular_density_dense_finite.py"
@@ -70016,7 +70111,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/complete_circular_green_phase/README.md"
+        "evidence/research/complete_circular_green_phase/README.md",
+        "record/audits/legacy_batch107_20261228/trace15851593.md",
+        "evidence/executions/20261228/legacy_batch107/trace1585-1593/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_circular_green_phase_finite.py"
@@ -70052,7 +70149,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/complete_circular_green_phase/README.md"
+        "evidence/research/complete_circular_green_phase/README.md",
+        "record/audits/legacy_batch107_20261228/trace15851593.md",
+        "evidence/executions/20261228/legacy_batch107/trace1585-1593/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_circular_green_phase_finite.py"
@@ -70090,7 +70189,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/complete_circular_green_phase/README.md"
+        "evidence/research/complete_circular_green_phase/README.md",
+        "record/audits/legacy_batch107_20261228/trace15851593.md",
+        "evidence/executions/20261228/legacy_batch107/trace1585-1593/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_circular_green_phase_finite.py",
@@ -70129,7 +70230,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/complete_circular_green_phase/README.md"
+        "evidence/research/complete_circular_green_phase/README.md",
+        "record/audits/legacy_batch108_20261228/trace15941602.md",
+        "evidence/executions/20261228/legacy_batch108/trace1594-1602/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_circular_green_phase_finite.py"
@@ -70167,7 +70270,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/complete_circular_green_phase/README.md"
+        "evidence/research/complete_circular_green_phase/README.md",
+        "record/audits/legacy_batch108_20261228/trace15941602.md",
+        "evidence/executions/20261228/legacy_batch108/trace1594-1602/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_circular_green_phase_finite.py",
@@ -70206,7 +70311,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/complete_circular_green_phase/README.md"
+        "evidence/research/complete_circular_green_phase/README.md",
+        "record/audits/legacy_batch108_20261228/trace15941602.md",
+        "evidence/executions/20261228/legacy_batch108/trace1594-1602/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_circular_green_phase_finite.py"
@@ -70244,7 +70351,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/complete_circular_green_phase/README.md"
+        "evidence/research/complete_circular_green_phase/README.md",
+        "record/audits/legacy_batch108_20261228/trace15941602.md",
+        "evidence/executions/20261228/legacy_batch108/trace1594-1602/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_circular_green_phase_finite.py",
@@ -70281,7 +70390,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace15941602.md",
+        "evidence/executions/20261228/legacy_batch108/trace1594-1602/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_circular_green_phase_stability.py"
@@ -70320,11 +70431,17 @@
         "BGS-TRACE-651",
         "BGS-TRACE-1062",
         "BGS-TRACE-1563",
-        "BGS-TRACE-1576"
+        "BGS-TRACE-1576",
+        "BGS-FM-008",
+        "BGS-TRACE-1115",
+        "BGS-TRACE-1073",
+        "BGS-TRACE-114"
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace15941602.md",
+        "evidence/executions/20261228/legacy_batch108/trace1594-1602/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_green_optimal_lie.py",
@@ -70380,7 +70497,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace15941602.md",
+        "evidence/executions/20261228/legacy_batch108/trace1594-1602/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_n33_cartan_upper_palm.py"
@@ -70415,11 +70534,14 @@
         "BGS-TRACE-1599",
         "BGS-TRACE-1600",
         "BGS-TRACE-1584",
-        "BGS-TRACE-651"
+        "BGS-TRACE-651",
+        "BGS-TRACE-1060"
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace15941602.md",
+        "evidence/executions/20261228/legacy_batch108/trace1594-1602/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_n33_cartan_upper_palm.py",
@@ -70458,7 +70580,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace15941602.md",
+        "evidence/executions/20261228/legacy_batch108/trace1594-1602/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_green_optimal_lie.py"
@@ -70599,7 +70723,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace16031611.md",
+        "evidence/executions/20261228/legacy_batch108/trace1603-1611/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_green_optimal_lie.py",
@@ -70638,7 +70764,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace16031611.md",
+        "evidence/executions/20261228/legacy_batch108/trace1603-1611/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_green_optimal_lie.py"
@@ -70675,7 +70803,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace16031611.md",
+        "evidence/executions/20261228/legacy_batch108/trace1603-1611/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_green_optimal_lie.py",
@@ -70710,11 +70840,15 @@
       "dependencies": [
         "BGS-TRACE-1603",
         "BGS-TRACE-1604",
-        "BGS-TRACE-536"
+        "BGS-TRACE-536",
+        "BGS-TRACE-525",
+        "BGS-TRACE-541"
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace16031611.md",
+        "evidence/executions/20261228/legacy_batch108/trace1603-1611/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_moving_deck_first_exit.py"
@@ -70751,7 +70885,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace16031611.md",
+        "evidence/executions/20261228/legacy_batch108/trace1603-1611/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_green_optimal_lie.py"
@@ -70790,7 +70926,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace16031611.md",
+        "evidence/executions/20261228/legacy_batch108/trace1603-1611/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_green_optimal_lie.py"
@@ -70872,11 +71010,14 @@
       "dependencies": [
         "BGS-TRACE-522",
         "BGS-TRACE-1256",
-        "BGS-TRACE-813"
+        "BGS-TRACE-813",
+        "BGS-TRACE-540"
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace16031611.md",
+        "evidence/executions/20261228/legacy_batch108/trace1603-1611/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_coherent_magnetic_deck.py"
@@ -70910,11 +71051,14 @@
       "dependencies": [
         "BGS-TRACE-1609",
         "BGS-TRACE-536",
-        "BGS-TRACE-1426"
+        "BGS-TRACE-1426",
+        "BGS-TRACE-540"
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace16031611.md",
+        "evidence/executions/20261228/legacy_batch108/trace1603-1611/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_magnetic_scalar_strict_decay.py"
@@ -70948,11 +71092,15 @@
       "dependencies": [
         "BGS-TRACE-1606",
         "BGS-TRACE-1604",
-        "BGS-TRACE-1605"
+        "BGS-TRACE-1605",
+        "BGS-TRACE-540",
+        "BGS-TRACE-541"
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace16031611.md",
+        "evidence/executions/20261228/legacy_batch108/trace1603-1611/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_neutral_one_step_axis.py"
@@ -70992,7 +71140,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace16121613.md",
+        "evidence/executions/20261228/legacy_batch108/trace1612-1613/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_green_optimal_lie.py",
@@ -71122,7 +71272,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace16121613.md",
+        "evidence/executions/20261228/legacy_batch108/trace1612-1613/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_moving_deck_first_exit.py",
@@ -71166,7 +71318,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/neumann_moving_shadow_20261227/README.md"
+        "evidence/research/neumann_moving_shadow_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17001720.md",
+        "evidence/executions/20261228/legacy_batch108/trace1700-1720/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_affine_reindex_exact.py",
@@ -71230,7 +71384,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/neumann_moving_shadow_20261227/README.md"
+        "evidence/research/neumann_moving_shadow_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17001720.md",
+        "evidence/executions/20261228/legacy_batch108/trace1700-1720/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_shadow_track_union.py"
@@ -71273,7 +71429,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/neumann_moving_shadow_20261227/README.md"
+        "evidence/research/neumann_moving_shadow_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17001720.md",
+        "evidence/executions/20261228/legacy_batch108/trace1700-1720/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_rational_shadow_extension.py",
@@ -71322,7 +71480,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/neumann_moving_shadow_20261227/README.md"
+        "evidence/research/neumann_moving_shadow_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17001720.md",
+        "evidence/executions/20261228/legacy_batch108/trace1700-1720/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_arbitrary_weyl_tube.py"
@@ -71361,7 +71521,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/neumann_haar_gibbs_recovery_20261227/README.md"
+        "evidence/research/neumann_haar_gibbs_recovery_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17001720.md",
+        "evidence/executions/20261228/legacy_batch108/trace1700-1720/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_haar_finite_34_41.py"
@@ -71395,7 +71557,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/neumann_haar_gibbs_recovery_20261227/README.md"
+        "evidence/research/neumann_haar_gibbs_recovery_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17001720.md",
+        "evidence/executions/20261228/legacy_batch108/trace1700-1720/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_haar_finite_34_41.py"
@@ -71428,7 +71592,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/neumann_haar_gibbs_recovery_20261227/README.md"
+        "evidence/research/neumann_haar_gibbs_recovery_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17001720.md",
+        "evidence/executions/20261228/legacy_batch108/trace1700-1720/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_haar_finite_34_41.py",
@@ -71467,7 +71633,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/neumann_haar_gibbs_recovery_20261227/README.md"
+        "evidence/research/neumann_haar_gibbs_recovery_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17001720.md",
+        "evidence/executions/20261228/legacy_batch108/trace1700-1720/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_gibbs_first33.py",
@@ -71505,7 +71673,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/neumann_sharp_haar_20261227/README.md"
+        "evidence/research/neumann_sharp_haar_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17001720.md",
+        "evidence/executions/20261228/legacy_batch108/trace1700-1720/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_haar_finite_42_44.py",
@@ -71541,7 +71711,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/neumann_sharp_haar_20261227/README.md"
+        "evidence/research/neumann_sharp_haar_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17211734.md",
+        "evidence/executions/20261228/legacy_batch108/trace1721-1734/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_triangular_haar.py",
@@ -71577,7 +71749,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/neumann_sharp_haar_20261227/README.md"
+        "evidence/research/neumann_sharp_haar_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17211734.md",
+        "evidence/executions/20261228/legacy_batch108/trace1721-1734/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_sharp_haar_threshold.py",
@@ -71630,7 +71804,9 @@
         "EXT-NISSIM-2026-WEINGARTEN"
       ],
       "evidence": [
-        "evidence/research/neumann_critical_growing_20261227/README.md"
+        "evidence/research/neumann_critical_growing_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17211734.md",
+        "evidence/executions/20261228/legacy_batch108/trace1721-1734/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_growing_genus.py"
@@ -71667,7 +71843,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/neumann_critical_growing_20261227/README.md"
+        "evidence/research/neumann_critical_growing_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17211734.md",
+        "evidence/executions/20261228/legacy_batch108/trace1721-1734/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_critical_rankone.py",
@@ -71703,7 +71881,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/neumann_critical_growing_20261227/README.md"
+        "evidence/research/neumann_critical_growing_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17211734.md",
+        "evidence/executions/20261228/legacy_batch108/trace1721-1734/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_critical_two_copy.py",
@@ -71735,11 +71915,14 @@
         "BGS-TRACE-1710",
         "BGS-TRACE-1712",
         "BGS-TRACE-1731",
-        "BGS-TRACE-1732"
+        "BGS-TRACE-1732",
+        "BGS-TRACE-1609"
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/neumann_critical_growing_20261227/README.md"
+        "evidence/research/neumann_critical_growing_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17211734.md",
+        "evidence/executions/20261228/legacy_batch108/trace1721-1734/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_critical_two_copy_independent.py",
@@ -71775,7 +71958,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/neumann_critical_growing_20261227/README.md"
+        "evidence/research/neumann_critical_growing_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17211734.md",
+        "evidence/executions/20261228/legacy_batch108/trace1721-1734/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_critical_rankone.py",
@@ -71820,7 +72005,9 @@
         "EXT-POPESCU-2023"
       ],
       "evidence": [
-        "evidence/research/neumann_native_rigidity_20261227/README.md"
+        "evidence/research/neumann_native_rigidity_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17401753.md",
+        "evidence/executions/20261228/legacy_batch108/trace1740-1753/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_half_character_deck.py",
@@ -71858,7 +72045,9 @@
         "EXT-POPESCU-2023"
       ],
       "evidence": [
-        "evidence/research/neumann_native_rigidity_20261227/README.md"
+        "evidence/research/neumann_native_rigidity_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17401753.md",
+        "evidence/executions/20261228/legacy_batch108/trace1740-1753/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_half_character_deck.py",
@@ -71898,7 +72087,9 @@
         "EXT-POPESCU-2023"
       ],
       "evidence": [
-        "evidence/research/neumann_native_rigidity_20261227/README.md"
+        "evidence/research/neumann_native_rigidity_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17401753.md",
+        "evidence/executions/20261228/legacy_batch108/trace1740-1753/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_ordered_gap_wall.py",
@@ -71936,7 +72127,9 @@
         "EXT-POPESCU-2023"
       ],
       "evidence": [
-        "evidence/research/neumann_native_rigidity_20261227/README.md"
+        "evidence/research/neumann_native_rigidity_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17401753.md",
+        "evidence/executions/20261228/legacy_batch108/trace1740-1753/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_full_symmetric_wall.py",
@@ -71974,7 +72167,9 @@
         "EXT-POPESCU-2023"
       ],
       "evidence": [
-        "evidence/research/neumann_native_rigidity_20261227/README.md"
+        "evidence/research/neumann_native_rigidity_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17401753.md",
+        "evidence/executions/20261228/legacy_batch108/trace1740-1753/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_profile_rigidity_independent.py"
@@ -72018,7 +72213,9 @@
         "EXT-POPESCU-2023"
       ],
       "evidence": [
-        "evidence/research/neumann_native_rigidity_20261227/README.md"
+        "evidence/research/neumann_native_rigidity_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17401753.md",
+        "evidence/executions/20261228/legacy_batch108/trace1740-1753/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_profile_rigidity_independent.py"
@@ -72049,11 +72246,14 @@
       "dependencies": [
         "BGS-TRACE-1731",
         "BGS-TRACE-1732",
-        "BGS-TRACE-1733"
+        "BGS-TRACE-1733",
+        "BGS-TRACE-1609"
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/neumann_strong_heisenberg_genus_20261227/README.md"
+        "evidence/research/neumann_strong_heisenberg_genus_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17401753.md",
+        "evidence/executions/20261228/legacy_batch108/trace1740-1753/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_growing_degree_gap.py",
@@ -72094,7 +72294,9 @@
         "EXT-NISSIM-2026-WEINGARTEN"
       ],
       "evidence": [
-        "evidence/research/neumann_strong_heisenberg_genus_20261227/README.md"
+        "evidence/research/neumann_strong_heisenberg_genus_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17401753.md",
+        "evidence/executions/20261228/legacy_batch108/trace1740-1753/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_heisenberg_strong_genus.py",
@@ -72130,7 +72332,9 @@
         "EXT-NISSIM-2026-WEINGARTEN"
       ],
       "evidence": [
-        "evidence/research/neumann_strong_heisenberg_genus_20261227/README.md"
+        "evidence/research/neumann_strong_heisenberg_genus_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17401753.md",
+        "evidence/executions/20261228/legacy_batch108/trace1740-1753/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_adjacent_genus.py",
@@ -72167,7 +72371,9 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/neumann_strong_heisenberg_genus_20261227/README.md"
+        "evidence/research/neumann_strong_heisenberg_genus_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17401753.md",
+        "evidence/executions/20261228/legacy_batch108/trace1740-1753/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_adaptive_genus_independent.py",
@@ -72214,7 +72420,9 @@
       "external_dependencies": [],
       "evidence": [
         "evidence/research/neumann_actual_pin_barriers_20261227/README.md",
-        "evidence/research/neumann_actual_pin_barriers_20261227/audit-pin-analytic-exceptional-dense.md"
+        "evidence/research/neumann_actual_pin_barriers_20261227/audit-pin-analytic-exceptional-dense.md",
+        "record/audits/legacy_batch108_20261228/trace17601772.md",
+        "evidence/executions/20261228/legacy_batch108/trace1760-1772/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_pin_locking_and_surgery_independent.py"
@@ -72272,7 +72480,11 @@
       "external_dependencies": [],
       "evidence": [
         "evidence/research/neumann_actual_pin_barriers_20261227/README.md",
-        "evidence/research/neumann_actual_pin_barriers_20261227/audit-pin-analytic-exceptional-dense.md"
+        "evidence/research/neumann_actual_pin_barriers_20261227/audit-pin-analytic-exceptional-dense.md",
+        "record/audits/legacy_batch108_20261228/trace17601772.md",
+        "evidence/executions/20261228/legacy_batch108/trace1760-1772/independent_exact.log",
+        "mathematics/fixed-map/native-nearby-surgery-canonical-spike.md",
+        "mathematics/fixed-map/conditional-pin-transfer-obstructions.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_nearby_surgery.py",
@@ -72312,7 +72524,9 @@
       "external_dependencies": [],
       "evidence": [
         "evidence/research/neumann_actual_pin_barriers_20261227/README.md",
-        "evidence/research/neumann_actual_pin_barriers_20261227/audit-projective-marginal-alt.md"
+        "evidence/research/neumann_actual_pin_barriers_20261227/audit-projective-marginal-alt.md",
+        "record/audits/legacy_batch108_20261228/trace17601772.md",
+        "evidence/executions/20261228/legacy_batch108/trace1760-1772/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_marginal_escape.py"
@@ -72351,7 +72565,9 @@
       "external_dependencies": [],
       "evidence": [
         "evidence/research/neumann_actual_pin_barriers_20261227/README.md",
-        "evidence/research/neumann_actual_pin_barriers_20261227/audit-arbitrary-mask-dense.md"
+        "evidence/research/neumann_actual_pin_barriers_20261227/audit-arbitrary-mask-dense.md",
+        "record/audits/legacy_batch108_20261228/trace17601772.md",
+        "evidence/executions/20261228/legacy_batch108/trace1760-1772/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_arbitrary_mask_twist_gauge.py",
@@ -72400,7 +72616,10 @@
       ],
       "evidence": [
         "evidence/research/neumann_actual_pin_barriers_20261227/README.md",
-        "evidence/research/neumann_actual_pin_barriers_20261227/audit-native-effective-profile-arithmetic.md"
+        "evidence/research/neumann_actual_pin_barriers_20261227/audit-native-effective-profile-arithmetic.md",
+        "record/audits/legacy_batch108_20261228/trace17601772.md",
+        "evidence/executions/20261228/legacy_batch108/trace1760-1772/independent_exact.log",
+        "mathematics/fixed-map/native-effective-arbitrary-cross-profile-extension.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_effective_profile.py"
@@ -72435,7 +72654,9 @@
       "external_dependencies": [],
       "evidence": [
         "evidence/research/neumann_actual_pin_barriers_20261227/README.md",
-        "evidence/research/neumann_actual_pin_barriers_20261227/audit-native-effective-profile-arithmetic.md"
+        "evidence/research/neumann_actual_pin_barriers_20261227/audit-native-effective-profile-arithmetic.md",
+        "record/audits/legacy_batch108_20261228/trace17601772.md",
+        "evidence/executions/20261228/legacy_batch108/trace1760-1772/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_projective_clock_rank.py"
@@ -72489,7 +72710,12 @@
         "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-native-one-step-calibrated-inverse-alt.md",
         "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-native-fixed-physical-calibrated-inverse-alt.md",
         "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-final-inverse-winding-exterior.md",
-        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-linear-inverse-refinements-exterior.md"
+        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-linear-inverse-refinements-exterior.md",
+        "record/audits/legacy_batch108_20261228/trace17601772.md",
+        "evidence/executions/20261228/legacy_batch108/trace1760-1772/independent_exact.log",
+        "mathematics/fixed-map/native-separated-one-step-linear-inverse.md",
+        "mathematics/fixed-map/native-fixed-physical-coupling-calibrated-inverse.md",
+        "mathematics/fixed-map/native-finite-feature-calibrated-inverse.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_one_step_inverse.py",
@@ -72532,7 +72758,9 @@
       ],
       "evidence": [
         "evidence/research/neumann_native_inverse_coherent_winding_20261227/README.md",
-        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-prime-clock-projective-dense.md"
+        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-prime-clock-projective-dense.md",
+        "record/audits/legacy_batch108_20261228/trace17601772.md",
+        "evidence/executions/20261228/legacy_batch108/trace1760-1772/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_prime_clock_projective.py"
@@ -72569,7 +72797,9 @@
       "external_dependencies": [],
       "evidence": [
         "evidence/research/neumann_native_inverse_coherent_winding_20261227/README.md",
-        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-symbolic-prime-orbit-frobenius-alt.md"
+        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-symbolic-prime-orbit-frobenius-alt.md",
+        "record/audits/legacy_batch108_20261228/trace17601772.md",
+        "evidence/executions/20261228/legacy_batch108/trace1760-1772/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_symbolic_prime_frobenius.py"
@@ -72606,7 +72836,9 @@
       "evidence": [
         "evidence/research/neumann_native_inverse_coherent_winding_20261227/README.md",
         "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-circular-gibbs-transport-dense.md",
-        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-final-inverse-winding-exterior.md"
+        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-final-inverse-winding-exterior.md",
+        "record/audits/legacy_batch108_20261228/trace17731781.md",
+        "evidence/executions/20261228/legacy_batch108/trace1773-1781/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_circular_gibbs_transport.py"
@@ -72648,7 +72880,10 @@
       "external_dependencies": [],
       "evidence": [
         "evidence/research/neumann_native_inverse_coherent_winding_20261227/README.md",
-        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-final-inverse-winding-exterior.md"
+        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-final-inverse-winding-exterior.md",
+        "record/audits/legacy_batch108_20261228/trace17731781.md",
+        "evidence/executions/20261228/legacy_batch108/trace1773-1781/independent_exact.log",
+        "mathematics/fixed-map/native-arbitrary-word-block-signed-union.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_arbitrary_calendar_tubes.py",
@@ -72694,7 +72929,10 @@
       "evidence": [
         "evidence/research/neumann_native_inverse_coherent_winding_20261227/README.md",
         "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-unshadowed-odd-winding-dense.md",
-        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-final-inverse-winding-exterior.md"
+        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-final-inverse-winding-exterior.md",
+        "record/audits/legacy_batch108_20261228/trace17731781.md",
+        "evidence/executions/20261228/legacy_batch108/trace1773-1781/independent_exact.log",
+        "mathematics/fixed-map/native-anchored-arbitrary-word-and-blank-operator-extension.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_unshadowed_odd_winding.py",
@@ -72744,7 +72982,10 @@
       "external_dependencies": [],
       "evidence": [
         "evidence/research/neumann_native_inverse_coherent_winding_20261227/README.md",
-        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-final-inverse-winding-exterior.md"
+        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-final-inverse-winding-exterior.md",
+        "record/audits/legacy_batch108_20261228/trace17731781.md",
+        "evidence/executions/20261228/legacy_batch108/trace1773-1781/independent_exact.log",
+        "mathematics/fixed-map/native-spectral-power-comparator.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_arbitrary_word_winding.py",
@@ -72790,7 +73031,10 @@
       "evidence": [
         "evidence/research/neumann_native_inverse_coherent_winding_20261227/README.md",
         "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-native-three-moment-linear-inverse.md",
-        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-linear-inverse-refinements-exterior.md"
+        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-linear-inverse-refinements-exterior.md",
+        "record/audits/legacy_batch108_20261228/trace17731781.md",
+        "evidence/executions/20261228/legacy_batch108/trace1773-1781/independent_exact.log",
+        "mathematics/fixed-map/native-three-moment-full-adjoint-inverse.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_three_moment_linear.py",
@@ -72837,7 +73081,10 @@
         "evidence/research/neumann_native_inverse_followup_20261227/README.md",
         "evidence/research/neumann_native_inverse_followup_20261227/audit-native-two-moment-cubic-inverse.md",
         "evidence/research/neumann_native_inverse_followup_20261227/audit-native-single-moment-exact-inverse.md",
-        "evidence/research/neumann_native_inverse_followup_20261227/audit-two-single-moment-gibbs.md"
+        "evidence/research/neumann_native_inverse_followup_20261227/audit-two-single-moment-gibbs.md",
+        "record/audits/legacy_batch108_20261228/trace17731781.md",
+        "evidence/executions/20261228/legacy_batch108/trace1773-1781/independent_exact.log",
+        "mathematics/fixed-map/native-single-moment-exact-inverse.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_two_moment_cubic.py",
@@ -72872,7 +73119,9 @@
       "external_dependencies": [],
       "evidence": [
         "evidence/research/neumann_native_inverse_followup_20261227/README.md",
-        "evidence/research/neumann_native_inverse_followup_20261227/audit-symbolic-prime-finite-budget-alt.md"
+        "evidence/research/neumann_native_inverse_followup_20261227/audit-symbolic-prime-finite-budget-alt.md",
+        "record/audits/legacy_batch108_20261228/trace17731781.md",
+        "evidence/executions/20261228/legacy_batch108/trace1773-1781/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_symbolic_prime_finite_budget.py"
@@ -72911,7 +73160,9 @@
       "evidence": [
         "evidence/research/neumann_native_inverse_followup_20261227/README.md",
         "evidence/research/neumann_native_inverse_followup_20261227/audit-native-single-moment-metric-inverse.md",
-        "evidence/research/neumann_native_inverse_followup_20261227/audit-native-single-moment-metric-gibbs.md"
+        "evidence/research/neumann_native_inverse_followup_20261227/audit-native-single-moment-metric-gibbs.md",
+        "record/audits/legacy_batch108_20261228/trace17731781.md",
+        "evidence/executions/20261228/legacy_batch108/trace1773-1781/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_singleton_metric.py"
@@ -72951,7 +73202,9 @@
         "evidence/research/neumann_native_inverse_followup_20261227/README.md",
         "evidence/research/neumann_native_inverse_followup_20261227/audit-elementary-abelian-deck-circuit-inverse.md",
         "evidence/research/neumann_native_inverse_followup_20261227/audit-elementary-abelian-deck-circuit-inverse-gibbs.md",
-        "evidence/research/neumann_native_inverse_followup_20261227/elementary-abelian-deck-source-attribution.md"
+        "evidence/research/neumann_native_inverse_followup_20261227/elementary-abelian-deck-source-attribution.md",
+        "record/audits/legacy_batch108_20261228/trace17731781.md",
+        "evidence/executions/20261228/legacy_batch108/trace1773-1781/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_elementary_abelian_deck_circuit.py",
@@ -72991,7 +73244,9 @@
         "evidence/research/neumann_harmonic_signed_followup_20261227/README.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-commutator-adaptive-corridor-deck.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-commutator-adaptive-gibbs.md",
-        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-kinetic-commutator-dense.md"
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-kinetic-commutator-dense.md",
+        "record/audits/legacy_batch108_20261228/trace17821790.md",
+        "evidence/executions/20261228/legacy_batch108/trace1782-1790/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_heisenberg_collective_commutator.py",
@@ -73030,7 +73285,9 @@
       "evidence": [
         "evidence/research/neumann_harmonic_signed_followup_20261227/README.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-kinetic-degree-corridor-deck.md",
-        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-kinetic-commutator-dense.md"
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-kinetic-commutator-dense.md",
+        "record/audits/legacy_batch108_20261228/trace17821790.md",
+        "evidence/executions/20261228/legacy_batch108/trace1782-1790/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_heisenberg_harmonic_kinetic.py"
@@ -73066,7 +73323,9 @@
       "evidence": [
         "evidence/research/neumann_harmonic_signed_followup_20261227/README.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-first-clock-half-character-gibbs.md",
-        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-first-clock-half-character-exterior.md"
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-first-clock-half-character-exterior.md",
+        "record/audits/legacy_batch108_20261228/trace17821790.md",
+        "evidence/executions/20261228/legacy_batch108/trace1782-1790/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_first_clock_half_character.py"
@@ -73118,7 +73377,10 @@
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-signed-gap-poisson-localization-deck.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-weighted-scalar-parity-relative-gap-exterior.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-weighted-scalar-parity-revised-dense.md",
-        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-final-typography-gauge-companions-exterior.md"
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-final-typography-gauge-companions-exterior.md",
+        "record/audits/legacy_batch108_20261228/trace17821790.md",
+        "evidence/executions/20261228/legacy_batch108/trace1782-1790/independent_exact.log",
+        "mathematics/fixed-map/weighted-scalar-parity-relative-gap-phase.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_signed_gap_poisson_localization.py",
@@ -73159,7 +73421,10 @@
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-fixed-laplace-generic-rate-neumann.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-fixed-laplace-rate-obstruction-exterior.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-fixed-laplace-transcription-neumann.md",
-        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-final-typography-gauge-companions-exterior.md"
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-final-typography-gauge-companions-exterior.md",
+        "record/audits/legacy_batch108_20261228/trace17821790.md",
+        "evidence/executions/20261228/legacy_batch108/trace1782-1790/independent_exact.log",
+        "mathematics/fixed-map/fixed-laplace-rate-obstruction-extensions.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_fixed_laplace_rate_obstruction.py",
@@ -73205,7 +73470,10 @@
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-commutator-gauge-neumann.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-commutator-gauge-gibbs.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-commutator-gauge-corridor-deck.md",
-        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-gauge-simple-equivalence-exterior.md"
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-gauge-simple-equivalence-exterior.md",
+        "record/audits/legacy_batch108_20261228/trace17821790.md",
+        "evidence/executions/20261228/legacy_batch108/trace1782-1790/independent_exact.log",
+        "mathematics/fixed-map/native-harmonic-gauge-simple-corridor-equivalence.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_heisenberg_harmonic_gauge.py"
@@ -73247,7 +73515,10 @@
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-relative-trace-shallow-dense.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-relative-trace-moderate-deviations-deck.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-final-typography-gauge-companions-exterior.md",
-        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-commutator-gauge-corridor-deck.md"
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-commutator-gauge-corridor-deck.md",
+        "record/audits/legacy_batch108_20261228/trace17821790.md",
+        "evidence/executions/20261228/legacy_batch108/trace1782-1790/independent_exact.log",
+        "mathematics/fixed-map/heisenberg-gauge-relative-trace-one-sixth-companion.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_heisenberg_relative_trace.py"
@@ -73292,7 +73563,10 @@
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-relative-trace-shallow-dense.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-harmonic-shallow-entry-gibbs.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-gauge-simple-equivalence-exterior.md",
-        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-commutator-gauge-corridor-deck.md"
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-commutator-gauge-corridor-deck.md",
+        "record/audits/legacy_batch108_20261228/trace17821790.md",
+        "evidence/executions/20261228/legacy_batch108/trace1782-1790/independent_exact.log",
+        "mathematics/fixed-map/native-gauge-shallow-entry-genus-companion.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_shallow_entry_genus.py"
@@ -73336,7 +73610,10 @@
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-harmonic-laguerre-gram-small-ball-deck.md",
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-harmonic-laguerre-gram-arithmetic.md",
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-laguerre-gauss-radau-sharpness-gibbs.md",
-        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-laguerre-radau-wasserstein-dense.md"
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-laguerre-radau-wasserstein-dense.md",
+        "record/audits/legacy_batch108_20261228/trace17821790.md",
+        "evidence/executions/20261228/legacy_batch108/trace1782-1790/independent_exact.log",
+        "mathematics/fixed-map/laguerre-gauss-radau-moment-sharpness.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_harmonic_laguerre.py",
@@ -73381,7 +73658,10 @@
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-harmonic-relative-cdf-trace-law-deck.md",
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-harmonic-relative-cdf-trace-law-arithmetic.md",
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-harmonic-relative-cdf-wasserstein-deck.md",
-        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-laguerre-radau-wasserstein-dense.md"
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-laguerre-radau-wasserstein-dense.md",
+        "record/audits/legacy_batch108_20261228/trace17911799.md",
+        "evidence/executions/20261228/legacy_batch108/trace1791-1799/independent_exact.log",
+        "mathematics/fixed-map/native-harmonic-relative-cdf-wasserstein-companion.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_harmonic_relative_cdf.py",
@@ -73428,7 +73708,9 @@
       "evidence": [
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/README.md",
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-all-clock-weyl-escape-neumann.md",
-        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-laguerre-weyl-dense.md"
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-laguerre-weyl-dense.md",
+        "record/audits/legacy_batch108_20261228/trace17911799.md",
+        "evidence/executions/20261228/legacy_batch108/trace1791-1799/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_all_clock_weyl_escape.py",
@@ -73468,7 +73750,9 @@
       "evidence": [
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/README.md",
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-joint-p-galois-neumann.md",
-        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-joint-all-p-q-field-distinction-arithmetic.md"
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-joint-all-p-q-field-distinction-arithmetic.md",
+        "record/audits/legacy_batch108_20261228/trace17911799.md",
+        "evidence/executions/20261228/legacy_batch108/trace1791-1799/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_joint_alternatives.py",
@@ -73509,7 +73793,9 @@
       "evidence": [
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/README.md",
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-joint-all-p-q-field-distinction-arithmetic.md",
-        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-joint-all-qhalf-field-distinction-deck.md"
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-joint-all-qhalf-field-distinction-deck.md",
+        "record/audits/legacy_batch108_20261228/trace17911799.md",
+        "evidence/executions/20261228/legacy_batch108/trace1791-1799/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_joint_alternatives.py",
@@ -73518,7 +73804,7 @@
       "formalization": [
         "formalization/Bgs/NativeQHalfResidueFinite.lean"
       ],
-      "registered_boundary": "Actual position half-character and combined Galois/momentum signs at every N=41^n. True open Jacobi, simple F41 base residues, derivative −2η mod η², Tate gluing with all native normalized gaps below e, selected degree4/5 pair has no rationally parallel native difference and no third rational-collinear alternative; real toric scale simple alternative-only local pair branch, verified extremal 5-adic minors. Original S_N field distinct from every q-half splitting field (degree≤N!), implying original projective torus independent of complete all 4φ(N)−1 alternatives' joint late closure. Does not assert all q-half factors are mutually independent, full q-half S_N, uniform finite-clock onset, or actual pin law.",
+      "registered_boundary": "Actual position half-character and combined Galois/momentum signs at every N=41^n. True open Jacobi, simple roots of the residue polynomial over F41 in its algebraic closure, derivative −2η mod η², Tate gluing with all native normalized gaps below e, selected degree4/5 pair has no rationally parallel native difference and no third rational-collinear alternative; real toric scale simple alternative-only local pair branch, verified extremal 5-adic minors. Original S_N field distinct from every q-half splitting field (degree≤N!), implying original projective torus independent of complete all 4φ(N)−1 alternatives' joint late closure. Does not assert all q-half factors are mutually independent, full q-half S_N, uniform finite-clock onset, or actual pin law.",
       "closure_condition": null
     },
     {
@@ -73549,7 +73835,10 @@
       "external_dependencies": [],
       "evidence": [
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/README.md",
-        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-joint-late-extremes-estimator-arithmetic.md"
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-joint-late-extremes-estimator-arithmetic.md",
+        "record/audits/legacy_batch108_20261228/trace17911799.md",
+        "evidence/executions/20261228/legacy_batch108/trace1791-1799/independent_exact.log",
+        "mathematics/fixed-map/native-joint-late-nonlinear-readout-obstruction.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_joint_late_extremes.py"
@@ -73601,7 +73890,9 @@
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-conditioned-moment-entropy-neumann.md",
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-conditioned-moment-entropy-pin-envelope-deck.md",
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/schensted-linear-haar-moment-source-attribution.md",
-        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-schensted-primary-leaf-exterior.md"
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-schensted-primary-leaf-exterior.md",
+        "record/audits/legacy_batch108_20261228/trace17911799.md",
+        "evidence/executions/20261228/legacy_batch108/trace1791-1799/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_conditioned_moment_entropy.py"
@@ -73643,7 +73934,10 @@
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/README.md",
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-complete-channel-absolute-pin-neumann.md",
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-complete-channel-absolute-pin-deck.md",
-        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-weighted-complete-pin-method-deck.md"
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-weighted-complete-pin-method-deck.md",
+        "record/audits/legacy_batch108_20261228/trace17911799.md",
+        "evidence/executions/20261228/legacy_batch108/trace1791-1799/independent_exact.log",
+        "mathematics/fixed-map/native-weighted-complete-pin-method-obstruction.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_complete_channel_absolute_pin.py",
@@ -73679,7 +73973,9 @@
       "evidence": [
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/README.md",
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-fixed-physical-cover-dense.md",
-        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-fixed-physical-arithmetic-cover-deck.md"
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-fixed-physical-arithmetic-cover-deck.md",
+        "record/audits/legacy_batch108_20261228/trace17911799.md",
+        "evidence/executions/20261228/legacy_batch108/trace1791-1799/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_fixed_physical_arithmetic_cover.py",
@@ -73716,7 +74012,9 @@
       "evidence": [
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/README.md",
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-second-clock-protected-parity-gibbs.md",
-        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-second-clock-protected-parity-exterior.md"
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-second-clock-protected-parity-exterior.md",
+        "record/audits/legacy_batch108_20261228/trace17911799.md",
+        "evidence/executions/20261228/legacy_batch108/trace1791-1799/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_second_clock_protected_parity.py"
@@ -73757,7 +74055,9 @@
       "evidence": [
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/README.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-large-beta-layer-cake-neumann.md",
-        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-large-beta-layer-cake-escape-deck.md"
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-large-beta-layer-cake-escape-deck.md",
+        "record/audits/legacy_batch108_20261228/trace18001808.md",
+        "evidence/executions/20261228/legacy_batch108/trace1800-1808/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_large_beta_layer_cake.py"
@@ -73796,7 +74096,9 @@
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/README.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-monitor-exact-logarithmic-leakage-alt.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-monitor-exact-logarithmic-leakage-deck.md",
-        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-monitor-exact-logarithmic-leakage-neumann.md"
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-monitor-exact-logarithmic-leakage-neumann.md",
+        "record/audits/legacy_batch108_20261228/trace18001808.md",
+        "evidence/executions/20261228/legacy_batch108/trace1800-1808/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_broad_monitor_exact_logarithmic_leakage.py"
@@ -73837,7 +74139,9 @@
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/README.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-all-permutation-neumann.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-repeated-arithmetic.md",
-        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-all-permutation-genus-deck.md"
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-all-permutation-genus-deck.md",
+        "record/audits/legacy_batch108_20261228/trace18001808.md",
+        "evidence/executions/20261228/legacy_batch108/trace1800-1808/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_harmonic_schur_all_permutation.py",
@@ -73875,7 +74179,9 @@
       "evidence": [
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/README.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-repeated-arithmetic.md",
-        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-repeated-diagram-deck.md"
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-repeated-diagram-deck.md",
+        "record/audits/legacy_batch108_20261228/trace18001808.md",
+        "evidence/executions/20261228/legacy_batch108/trace1800-1808/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_harmonic_schur_repeated.py",
@@ -73933,7 +74239,11 @@
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-even-winding-commutator-anchor-neumann.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-two-primitive-stationary-collective-gap-deck.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-two-primitive-stationary-pure-charge-neumann.md",
-        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-pure-charge-two-primitive-gap-deck.md"
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-pure-charge-two-primitive-gap-deck.md",
+        "record/audits/legacy_batch108_20261228/trace18001808.md",
+        "evidence/executions/20261228/legacy_batch108/trace1800-1808/independent_exact.log",
+        "mathematics/fixed-map/native-two-primitive-stationary-collective-gap.md",
+        "mathematics/fixed-map/native-pure-charge-two-primitive-gap.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_even_stationary_charge.py"
@@ -73980,7 +74290,10 @@
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-joint-matrix-entry-cdf-arithmetic.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-joint-matrix-entry-cdf-neumann.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-projective-complex-entry-clt-arithmetic.md",
-        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-joint-cdf-unbalanced-dense.md"
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-joint-cdf-unbalanced-dense.md",
+        "record/audits/legacy_batch108_20261228/trace18001808.md",
+        "evidence/executions/20261228/legacy_batch108/trace1800-1808/independent_exact.log",
+        "mathematics/fixed-map/native-harmonic-projective-complex-entry-clt.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_harmonic_joint_matrix_entry_cdf.py",
@@ -74024,7 +74337,9 @@
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/README.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-survivor-marginals-arithmetic.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-survivor-marginals-and-moving-gap-reduction-alt.md",
-        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-survivor-marginals-moving-neumann.md"
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-survivor-marginals-moving-neumann.md",
+        "record/audits/legacy_batch108_20261228/trace18001808.md",
+        "evidence/executions/20261228/legacy_batch108/trace1800-1808/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_broad_survivor_moving_reduction.py",
@@ -74061,7 +74376,9 @@
       "evidence": [
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/README.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-holonomy-centered-eigenbasis-spreading-deck.md",
-        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-holonomy-centered-spreading-neumann.md"
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-holonomy-centered-spreading-neumann.md",
+        "record/audits/legacy_batch108_20261228/trace18001808.md",
+        "evidence/executions/20261228/legacy_batch108/trace1800-1808/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_even_stationary_charge.py"
@@ -74106,7 +74423,9 @@
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-unbalanced-harmonic-chosen-gauge-neumann.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-unbalanced-harmonic-chosen-gauge-complex-law-arithmetic.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-joint-cdf-unbalanced-dense.md",
-        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-unbalanced-harmonic-chosen-gauge-exterior.md"
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-unbalanced-harmonic-chosen-gauge-exterior.md",
+        "record/audits/legacy_batch108_20261228/trace18001808.md",
+        "evidence/executions/20261228/legacy_batch108/trace1800-1808/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_unbalanced_harmonic_chosen_gauge.py",
@@ -74143,13 +74462,16 @@
         "BGS-TRACE-1613",
         "BGS-TRACE-1700",
         "BGS-TRACE-1703",
-        "BGS-TRACE-1804"
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1317"
       ],
       "external_dependencies": [],
       "evidence": [
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/README.md",
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-dyadic-sublattice-spectator-clock-intersection-arithmetic.md",
-        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-dyadic-sublattice-spectator-clock-intersection-deck.md"
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-dyadic-sublattice-spectator-clock-intersection-deck.md",
+        "record/audits/legacy_batch109_20261228/trace18091817.md",
+        "evidence/executions/20261228/legacy_batch109/trace1809-1817/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_dyadic_sublattice_intersection.py"
@@ -74184,13 +74506,16 @@
         "BGS-TRACE-1551",
         "BGS-TRACE-1613",
         "BGS-TRACE-1804",
-        "BGS-TRACE-1809"
+        "BGS-TRACE-1809",
+        "BGS-TRACE-1426"
       ],
       "external_dependencies": [],
       "evidence": [
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/README.md",
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-pair-clock-window-dense.md",
-        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-pair-clock-window-commutator-cost-arithmetic.md"
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-pair-clock-window-commutator-cost-arithmetic.md",
+        "record/audits/legacy_batch109_20261228/trace18091817.md",
+        "evidence/executions/20261228/legacy_batch109/trace1809-1817/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_pair_clock_window.py"
@@ -74239,7 +74564,9 @@
       "evidence": [
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/README.md",
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-projective-anchor-and-product-tensor-gap-arithmetic.md",
-        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-projective-anchor-and-product-tensor-gap-gibbs.md"
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-projective-anchor-and-product-tensor-gap-gibbs.md",
+        "record/audits/legacy_batch109_20261228/trace18091817.md",
+        "evidence/executions/20261228/legacy_batch109/trace1809-1817/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_projective_anchor_product.py",
@@ -74337,7 +74664,11 @@
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-realized-nonpair-polynomial-schmidt-companion-alt.md",
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-realized-nonpair-polynomial-schmidt-neumann.md",
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-realized-nonpair-uniform-window-cost-alt.md",
-        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-realized-nonpair-uniform-window-cost-exterior.md"
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-realized-nonpair-uniform-window-cost-exterior.md",
+        "record/audits/legacy_batch109_20261228/trace18091817.md",
+        "evidence/executions/20261228/legacy_batch109/trace1809-1817/logs/independent.log",
+        "mathematics/fixed-map/native-realized-nonpair-uniform-window-cost-obstruction.md",
+        "mathematics/fixed-map/native-realized-nonpair-polynomial-schmidt-companion.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_quantum_nonpair_joining.py",
@@ -74412,7 +74743,11 @@
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-bounded-schmidt-periodic-cycle-gibbs.md",
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-bounded-schmidt-sharp-logarithmic-companion-arithmetic.md",
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-bounded-schmidt-sharp-logarithmic-deck.md",
-        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-sharp-log-and-quantitative-schmidt-neumann.md"
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-sharp-log-and-quantitative-schmidt-neumann.md",
+        "record/audits/legacy_batch109_20261228/trace18091817.md",
+        "evidence/executions/20261228/legacy_batch109/trace1809-1817/logs/independent.log",
+        "mathematics/fixed-map/native-bounded-schmidt-sharp-logarithmic-companion.md",
+        "mathematics/fixed-map/native-bounded-schmidt-periodic-cycle-companion.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_bounded_schmidt_collective_gap.py",
@@ -74466,7 +74801,10 @@
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-quantitative-schmidt-delocalization-inverse-power-arithmetic.md",
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-quadratic-shadowed-schmidt-delocalization-deck.md",
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-quadratic-shadowed-schmidt-delocalization-neumann.md",
-        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-bounded-schmidt-quadratic-quantitative-dense.md"
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-bounded-schmidt-quadratic-quantitative-dense.md",
+        "record/audits/legacy_batch109_20261228/trace18091817.md",
+        "evidence/executions/20261228/legacy_batch109/trace1809-1817/logs/independent.log",
+        "mathematics/fixed-map/native-quadratic-shadowed-schmidt-delocalization.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_quantitative_schmidt_delocalization.py",
@@ -74521,7 +74859,11 @@
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-scalar-deck-symmetry-angular-twirl-neumann.md",
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-scalar-deck-symmetry-angular-twirl-deck.md",
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-compatible-charged-hilbert-schmidt-neumann.md",
-        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-compatible-charged-hilbert-schmidt-deck.md"
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-compatible-charged-hilbert-schmidt-deck.md",
+        "record/audits/legacy_batch109_20261228/trace18091817.md",
+        "evidence/executions/20261228/legacy_batch109/trace1809-1817/logs/independent.log",
+        "mathematics/fixed-map/native-compatible-charged-hilbert-schmidt-companion.md",
+        "mathematics/fixed-map/native-compatible-angular-twirl-uniform-companion.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_compatible_scalar_deck_symmetry.py",
@@ -74564,7 +74906,9 @@
       "evidence": [
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/README.md",
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-nonpair-leaf-line-porosity-neumann.md",
-        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-nonpair-leaf-line-porosity-exterior.md"
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-nonpair-leaf-line-porosity-exterior.md",
+        "record/audits/legacy_batch109_20261228/trace18091817.md",
+        "evidence/executions/20261228/legacy_batch109/trace1809-1817/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_nonpair_leaf_line_porosity.py"
@@ -74623,7 +74967,11 @@
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-logarithmic-packet-filter-uniform-phase-and-purity-deck.md",
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-uniform-phase-purity-and-bilateral-entropy-neumann.md",
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-bilateral-conditional-entropy-gibbs.md",
-        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-bilateral-conditional-entropy-nearcubic-monitor-rank-alt.md"
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-bilateral-conditional-entropy-nearcubic-monitor-rank-alt.md",
+        "record/audits/legacy_batch109_20261228/trace18091817.md",
+        "evidence/executions/20261228/legacy_batch109/trace1809-1817/logs/independent.log",
+        "mathematics/fixed-map/native-logarithmic-packet-filter-uniform-phase-and-purity-companion.md",
+        "mathematics/fixed-map/native-bilateral-conditional-entropy-nearcubic-monitor-rank.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_logarithmic_nonpair_packet_filter.py",
@@ -74676,7 +75024,10 @@
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-haar-sum-graph-near-cubic-monitor-singular-rank-neumann.md",
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-haar-sum-graph-near-cubic-monitor-singular-rank-deck.md",
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-physical-free-graph-exact-cubic-monitor-rank-neumann.md",
-        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-haar-sum-and-physical-free-monitor-rank-arithmetic.md"
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-haar-sum-and-physical-free-monitor-rank-arithmetic.md",
+        "record/audits/legacy_batch108_20261228/trace18181826.md",
+        "evidence/executions/20261228/legacy_batch108/trace1818-1826/independent_exact.log",
+        "mathematics/fixed-map/native-physical-free-graph-exact-cubic-monitor-rank-companion.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_sum_graph_monitor_rank.py"
@@ -74723,7 +75074,10 @@
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-gibbs-homoclinic-conditional-frostman-deck.md",
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-gibbs-homoclinic-conditional-net-companion-arithmetic.md",
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-gibbs-homoclinic-conditional-net-dense.md",
-        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-gibbs-homoclinic-conditional-net-neumann.md"
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-gibbs-homoclinic-conditional-net-neumann.md",
+        "record/audits/legacy_batch108_20261228/trace18181826.md",
+        "evidence/executions/20261228/legacy_batch108/trace1818-1826/independent_exact.log",
+        "mathematics/fixed-map/native-gibbs-homoclinic-conditional-net-companion.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_gibbs_homoclinic_conditional_frostman.py",
@@ -74787,7 +75141,10 @@
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-hard-monitor-logarithmic-pressure-rank-law-neumann.md",
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-hard-monitor-logarithmic-pressure-rank-law-dense.md",
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-hard-monitor-supercritical-collision-pressure-lower-alt.md",
-        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-hard-monitor-supercritical-collision-pressure-lower-neumann.md"
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-hard-monitor-supercritical-collision-pressure-lower-neumann.md",
+        "record/audits/legacy_batch108_20261228/trace18181826.md",
+        "evidence/executions/20261228/legacy_batch108/trace1818-1826/independent_exact.log",
+        "mathematics/fixed-map/native-hard-monitor-supercritical-collision-pressure-lower.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_hard_monitor_logarithmic_pressure_rank.py",
@@ -74828,7 +75185,9 @@
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/README.md",
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-gibbs-integral-affine-factor-conditional-regularity-neumann.md",
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-gibbs-integral-affine-factor-conditional-regularity-dense.md",
-        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/gibbs-integral-affine-factor-conditional-regularity-finite-receipt.md"
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/gibbs-integral-affine-factor-conditional-regularity-finite-receipt.md",
+        "record/audits/legacy_batch108_20261228/trace18181826.md",
+        "evidence/executions/20261228/legacy_batch108/trace1818-1826/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_gibbs_integral_affine_factor_conditional_regularity.py"
@@ -74866,7 +75225,9 @@
       "evidence": [
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/README.md",
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/audit-native-shadowed-schmidt-Pell-separation-arithmetic.md",
-        "evidence/research/grothendieck_hard_monitor_pressure_20261227/audit-native-shadowed-schmidt-Pell-separation-neumann.md"
+        "evidence/research/grothendieck_hard_monitor_pressure_20261227/audit-native-shadowed-schmidt-Pell-separation-neumann.md",
+        "record/audits/legacy_batch108_20261228/trace18181826.md",
+        "evidence/executions/20261228/legacy_batch108/trace1818-1826/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_shadowed_schmidt_pell_separation.py"
@@ -74906,7 +75267,9 @@
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-four-source-review.md",
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-capped-pressure-audit.md",
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-capped-plateau-spectral-review.md",
-        "evidence/research/grothendieck_hard_monitor_pressure_20261227/capped-finite-verification.md"
+        "evidence/research/grothendieck_hard_monitor_pressure_20261227/capped-finite-verification.md",
+        "record/audits/legacy_batch108_20261228/trace18181826.md",
+        "evidence/executions/20261228/legacy_batch108/trace1818-1826/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_capped_pressure_rank.py"
@@ -74943,7 +75306,9 @@
       "evidence": [
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/README.md",
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-four-source-review.md",
-        "evidence/research/grothendieck_hard_monitor_pressure_20261227/radial-finite-and-lean-receipt.txt"
+        "evidence/research/grothendieck_hard_monitor_pressure_20261227/radial-finite-and-lean-receipt.txt",
+        "record/audits/legacy_batch108_20261228/trace18181826.md",
+        "evidence/executions/20261228/legacy_batch108/trace1818-1826/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_hard_monitor_radial_bulk.py"
@@ -74990,7 +75355,9 @@
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/README.md",
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-four-source-review.md",
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-smooth-stopped-audit.md",
-        "evidence/research/grothendieck_hard_monitor_pressure_20261227/plateau-finite-verification.md"
+        "evidence/research/grothendieck_hard_monitor_pressure_20261227/plateau-finite-verification.md",
+        "record/audits/legacy_batch108_20261228/trace18181826.md",
+        "evidence/executions/20261228/legacy_batch108/trace1818-1826/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_polynomial_singular_plateau.py"
@@ -75032,7 +75399,9 @@
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-four-source-review.md",
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-capped-plateau-spectral-review.md",
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-smooth-stopped-audit.md",
-        "evidence/research/grothendieck_hard_monitor_pressure_20261227/plateau-finite-verification.md"
+        "evidence/research/grothendieck_hard_monitor_pressure_20261227/plateau-finite-verification.md",
+        "record/audits/legacy_batch108_20261228/trace18181826.md",
+        "evidence/executions/20261228/legacy_batch108/trace1818-1826/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_polynomial_singular_plateau.py"
@@ -75072,7 +75441,9 @@
       "evidence": [
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/README.md",
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-dual-port-peer.md",
-        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/dual-port-carrier-replay.json"
+        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/dual-port-carrier-replay.json",
+        "record/audits/legacy_batch108_20261228/trace18271835.md",
+        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/dual_port_carrier_replay.py"
@@ -75110,7 +75481,9 @@
       "evidence": [
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/README.md",
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-dual-port-peer.md",
-        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/optional-dual-port-transport-speeds-replay.json"
+        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/optional-dual-port-transport-speeds-replay.json",
+        "record/audits/legacy_batch108_20261228/trace18271835.md",
+        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/optional_dual_port_transport_speeds_replay.py",
@@ -75165,7 +75538,9 @@
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/README.md",
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-pinned-analytic-comparator.md",
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/pinned-compatible-finite-replay.txt",
-        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/pinned-compatible-lean-replay.txt"
+        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/pinned-compatible-lean-replay.txt",
+        "record/audits/legacy_batch108_20261228/trace18271835.md",
+        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_pinned_compatible_surgery.py"
@@ -75204,7 +75579,9 @@
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/README.md",
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-three-frozen-candidates.md",
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/jordan_finite_and_lean_receipt.txt",
-        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-jordan-independent-arithmetic-reader.md"
+        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-jordan-independent-arithmetic-reader.md",
+        "record/audits/legacy_batch108_20261228/trace18271835.md",
+        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_hard_monitor_jordan_mixture.py"
@@ -75248,7 +75625,10 @@
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-three-frozen-candidates.md",
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-recentered-clock-independent-corollary.md",
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/recentered-finite-replay.txt",
-        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/recentered-lean-replay.txt"
+        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/recentered-lean-replay.txt",
+        "record/audits/legacy_batch108_20261228/trace18271835.md",
+        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log",
+        "mathematics/fixed-map/recentered-native-corollaries.md"
       ],
       "verifiers": [
         "computations/verification/verify_native_recentered_marked_interpolation.py"
@@ -75290,7 +75670,9 @@
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/README.md",
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/audit_strict_subcubic_inverse_log_squared.md",
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/strict_subcubic_finite_verification.md",
-        "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/independent-four-claim-logic-review.md"
+        "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/independent-four-claim-logic-review.md",
+        "record/audits/legacy_batch108_20261228/trace18271835.md",
+        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_strict_subcubic_inverse_log_squared.py"
@@ -75339,7 +75721,10 @@
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/audit_time_tapered_strict_subcubic_singular_rank.md",
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/time_tapered_finite_verification.md",
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/independent-four-claim-logic-review.md",
-        "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/parry_word_finite_verification.md"
+        "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/parry_word_finite_verification.md",
+        "record/audits/legacy_batch108_20261228/trace18271835.md",
+        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log",
+        "mathematics/fixed-map/parry-word-time-tapered-strict-subcubic-corollary.md"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_time_tapered_singular_rank.py",
@@ -75393,7 +75778,9 @@
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/interior_polynomial_finite_and_lean_receipt.txt",
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/independent_interior_and_unit_edge_audit.md",
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/independent-shift-controls.txt",
-        "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/independent-four-claim-logic-review.md"
+        "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/independent-four-claim-logic-review.md",
+        "record/audits/legacy_batch108_20261228/trace18271835.md",
+        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_hard_monitor_interior_polynomial.py",
@@ -75441,7 +75828,9 @@
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/audit_unit_edge_log_resolution.md",
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/independent_interior_and_unit_edge_audit.md",
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/independent-shift-controls.txt",
-        "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/independent-four-claim-logic-review.md"
+        "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/independent-four-claim-logic-review.md",
+        "record/audits/legacy_batch108_20261228/trace18271835.md",
+        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_hard_monitor_unit_edge.py",
@@ -75480,7 +75869,9 @@
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/README.md",
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/colored_edge_finite_and_lean_receipt.txt",
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/audit_colored_two_sided_jordan_clock.md",
-        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/prior_work_jordan_clock.md"
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/prior_work_jordan_clock.md",
+        "record/audits/legacy_batch109_20261228/trace18361844.md",
+        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_hard_monitor_colored_edge.py"
@@ -75517,7 +75908,9 @@
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/README.md",
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/robin_clock_finite_and_lean_receipt.txt",
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/audit_colored_two_sided_jordan_clock.md",
-        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/prior_work_jordan_clock.md"
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/prior_work_jordan_clock.md",
+        "record/audits/legacy_batch109_20261228/trace18361844.md",
+        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_hard_monitor_robin_clock.py"
@@ -75555,7 +75948,9 @@
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/exterior_clock_finite_and_lean_receipt.txt",
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/audit_colored_two_sided_jordan_clock.md",
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/audit_exterior_floor.md",
-        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/prior_work_jordan_clock.md"
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/prior_work_jordan_clock.md",
+        "record/audits/legacy_batch109_20261228/trace18361844.md",
+        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_hard_monitor_exterior_clock.py"
@@ -75597,7 +75992,9 @@
       "evidence": [
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/README.md",
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/numerical-range_finite_verification.md",
-        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/audit_quadrature_scalar_compressions.md"
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/audit_quadrature_scalar_compressions.md",
+        "record/audits/legacy_batch109_20261228/trace18361844.md",
+        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_numerical_range_scalar_compressions.py"
@@ -75631,7 +76028,9 @@
       "evidence": [
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/README.md",
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/matricial-ball_finite_verification.md",
-        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/audit_exact_matricial_ball.md"
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/audit_exact_matricial_ball.md",
+        "record/audits/legacy_batch109_20261228/trace18361844.md",
+        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_exact_matricial_ball_universality.py"
@@ -75669,7 +76068,9 @@
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit-static-occupancy-stationary-sparse-holonomy.md",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/exterior-occupancy-replay.txt",
-        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/exterior-occupancy-lean.txt"
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/exterior-occupancy-lean.txt",
+        "record/audits/legacy_batch109_20261228/trace18361844.md",
+        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_static_exterior_occupancy.py"
@@ -75701,14 +76102,17 @@
         "BGS-TRACE-1548",
         "BGS-TRACE-1351",
         "BGS-TRACE-1388",
-        "BGS-FM-008"
+        "BGS-FM-008",
+        "BGS-TRACE-1363"
       ],
       "external_dependencies": [],
       "evidence": [
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit-static-occupancy-stationary-sparse-holonomy.md",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/exterior-occupancy-replay.txt",
-        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/exterior-occupancy-lean.txt"
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/exterior-occupancy-lean.txt",
+        "record/audits/legacy_batch109_20261228/trace18361844.md",
+        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_static_exterior_occupancy.py"
@@ -75764,7 +76168,11 @@
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/exterior-occupancy-lean.txt",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/holonomy-finite-replay.txt",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/holonomy-lean-replay.txt",
-        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/holonomy-provenance.md"
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/holonomy-provenance.md",
+        "record/audits/legacy_batch109_20261228/trace18361844.md",
+        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log",
+        "mathematics/fixed-map/recentered-single-ray-occupancy.md",
+        "mathematics/fixed-map/recentered-holonomy-symbol-and-qe.md"
       ],
       "verifiers": [
         "computations/verification/verify_native_static_exterior_occupancy.py",
@@ -75806,7 +76214,9 @@
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit-static-occupancy-stationary-sparse-holonomy.md",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit_pinned_prefix_energy.md",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/subheisenberg-replay.txt",
-        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/exterior-occupancy-lean.txt"
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/exterior-occupancy-lean.txt",
+        "record/audits/legacy_batch109_20261228/trace18361844.md",
+        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_subheisenberg_energy.py"
@@ -75847,7 +76257,9 @@
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit_pinned_subgaussian_prefix.md",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/endpoint-prefix-replay.txt",
-        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/endpoint-prefix-lean.txt"
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/endpoint-prefix-lean.txt",
+        "record/audits/legacy_batch109_20261228/trace18451853.md",
+        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_endpoint_prefix.py"
@@ -75882,7 +76294,9 @@
       "evidence": [
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit_prefix_radial_cauchy_schur.md",
-        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/prefix_abel_radial_finite_and_lean_receipt.txt"
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/prefix_abel_radial_finite_and_lean_receipt.txt",
+        "record/audits/legacy_batch109_20261228/trace18451853.md",
+        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_prefix_abel_radial_extremizers.py"
@@ -75921,7 +76335,9 @@
       "evidence": [
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit_prefix_radial_cauchy_schur.md",
-        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/prefix_abel_radial_finite_and_lean_receipt.txt"
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/prefix_abel_radial_finite_and_lean_receipt.txt",
+        "record/audits/legacy_batch109_20261228/trace18451853.md",
+        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_prefix_abel_radial_extremizers.py"
@@ -75959,7 +76375,9 @@
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit-finite-native-prefix.md",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/endpoint-prefix-replay.txt",
-        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/endpoint-prefix-lean.txt"
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/endpoint-prefix-lean.txt",
+        "record/audits/legacy_batch109_20261228/trace18451853.md",
+        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_endpoint_prefix.py"
@@ -76006,7 +76424,9 @@
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/monomial_native_finite_verification.md",
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/prior_credit_and_elementary_monomial_facts.md",
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_pressure_1849_1852.md",
-        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md"
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md",
+        "record/audits/legacy_batch109_20261228/trace18451853.md",
+        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_monomial_native_polarization.py"
@@ -76048,7 +76468,9 @@
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/overlapping_pair_twirl_verification.md",
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/prior_credit_and_elementary_monomial_facts.md",
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_pressure_1849_1852.md",
-        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md"
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md",
+        "record/audits/legacy_batch109_20261228/trace18451853.md",
+        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_overlapping_pair_twirl.py"
@@ -76093,7 +76515,9 @@
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/moving_monomial_collision_verification.md",
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/prior_credit_and_elementary_monomial_facts.md",
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_pressure_1849_1852.md",
-        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md"
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md",
+        "record/audits/legacy_batch109_20261228/trace18451853.md",
+        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_moving_monomial_collision.py"
@@ -76135,7 +76559,9 @@
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/all_phase_commuting_products_verification.md",
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/prior_credit_and_elementary_monomial_facts.md",
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_pressure_1849_1852.md",
-        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md"
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md",
+        "record/audits/legacy_batch109_20261228/trace18451853.md",
+        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_all_phase_commuting_products.py"
@@ -76182,7 +76608,10 @@
         "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/orbit_packed_logarithmic_verification.md",
         "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/audit_logarithmic_orbit_packed_product_quasimodes.md",
         "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/audit_native_logarithmic_orbit_packing_checkpoint.md",
-        "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/audit_product_scale_and_disjoint_physical_colors.md"
+        "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/audit_product_scale_and_disjoint_physical_colors.md",
+        "record/audits/legacy_batch109_20261228/trace18451853.md",
+        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log",
+        "mathematics/fixed-map/orbit_packed_sharp_pure_product_scale.md"
       ],
       "verifiers": [
         "computations/verification/verify_native_logarithmic_orbit_packing.py"
@@ -76232,7 +76661,10 @@
         "evidence/research/grothendieck_superlinear_mesoscopic_product_sieve_20261227/superlinear_mesoscopic_verification.md",
         "evidence/research/grothendieck_superlinear_mesoscopic_product_sieve_20261227/audit_superlinear_winding_mesoscopic_all_phase_sieve.md",
         "evidence/research/grothendieck_superlinear_mesoscopic_product_sieve_20261227/audit_product_scale_and_disjoint_physical_colors.md",
-        "evidence/research/grothendieck_superlinear_mesoscopic_product_sieve_20261227/audit_superlinear_sieve_and_product_sector.md"
+        "evidence/research/grothendieck_superlinear_mesoscopic_product_sieve_20261227/audit_superlinear_sieve_and_product_sector.md",
+        "record/audits/legacy_batch109_20261228/trace18541862.md",
+        "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log",
+        "mathematics/fixed-map/sharp_product_sector_orthogonal_physical_cells.md"
       ],
       "verifiers": [
         "computations/verification/verify_native_superlinear_mesoscopic_sieve.py"
@@ -76268,7 +76700,9 @@
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/README.md",
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/simultaneous-power_finite_verification.md",
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/audit_simultaneous_power_compressions.md",
-        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/prior_work_exact_power_compressions.md"
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/prior_work_exact_power_compressions.md",
+        "record/audits/legacy_batch109_20261228/trace18541862.md",
+        "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_simultaneous_power_compressions.py"
@@ -76316,7 +76750,10 @@
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/true_defect_registers_verification.md",
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/audit_true_native_defect_registers.md",
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/prior_work_exact_power_compressions.md",
-        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/operator_factorization_prior_and_finite_fixedpoint.md"
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/operator_factorization_prior_and_finite_fixedpoint.md",
+        "record/audits/legacy_batch109_20261228/trace18541862.md",
+        "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log",
+        "mathematics/fixed-map/hard-monitor-true-defect-registers.md"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_hard_monitor_exact_power_moments.py",
@@ -76355,7 +76792,9 @@
       "evidence": [
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/README.md",
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/harmonic_mixed_words_verification.md",
-        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/audit_harmonic_mixed_words.md"
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/audit_harmonic_mixed_words.md",
+        "record/audits/legacy_batch109_20261228/trace18541862.md",
+        "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_hard_monitor_harmonic_mixed_words.py"
@@ -76395,7 +76834,9 @@
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/README.md",
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/toeplitz_body_minimax_verification.md",
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/audit_toeplitz_body_sharp_minimax.md",
-        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/operator_factorization_prior_and_finite_fixedpoint.md"
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/operator_factorization_prior_and_finite_fixedpoint.md",
+        "record/audits/legacy_batch109_20261228/trace18541862.md",
+        "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_hard_monitor_toeplitz_body_minimax.py"
@@ -76435,7 +76876,9 @@
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/all_horizon_moment_resolution_verification.md",
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/operator_factorization_prior_and_finite_fixedpoint.md",
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/audit_all_horizon_pinned_independent.md",
-        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/audit_all_horizon_moment_resolution.md"
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/audit_all_horizon_moment_resolution.md",
+        "record/audits/legacy_batch109_20261228/trace18541862.md",
+        "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_all_horizon_moment_resolution.py"
@@ -76475,7 +76918,10 @@
       "evidence": [
         "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/README.md",
         "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/audit_late_native_scalar_carry_and_primitive_log.md",
-        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/native_arithmetic_conditioning_finite_and_lean_receipt.txt"
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/native_arithmetic_conditioning_finite_and_lean_receipt.txt",
+        "record/audits/legacy_batch109_20261228/trace18541862.md",
+        "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log",
+        "mathematics/fixed-map/native_growing_relation_width_and_carry_suppression.md"
       ],
       "verifiers": [
         "computations/verification/verify_native_arithmetic_conditioning.py"
@@ -76511,7 +76957,9 @@
       "evidence": [
         "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/README.md",
         "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/audit_late_native_scalar_carry_and_primitive_log.md",
-        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/native_mixed_and_signed_carry_finite_and_lean_receipt.txt"
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/native_mixed_and_signed_carry_finite_and_lean_receipt.txt",
+        "record/audits/legacy_batch109_20261228/trace18541862.md",
+        "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_mixed_and_signed_carry.py"
@@ -76556,7 +77004,10 @@
         "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/audit_late_native_scalar_carry_and_primitive_log.md",
         "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/audit_full_prefix_sparse_dense_survival.md",
         "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/native_mixed_and_signed_carry_finite_and_lean_receipt.txt",
-        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/native_dense_sphere_finite_and_lean_receipt.txt"
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/native_dense_sphere_finite_and_lean_receipt.txt",
+        "record/audits/legacy_batch109_20261228/trace18541862.md",
+        "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log",
+        "mathematics/fixed-map/native_full_prefix_sparse_and_dense_sphere_cancellation.md"
       ],
       "verifiers": [
         "computations/verification/verify_native_mixed_and_signed_carry.py",
@@ -76605,7 +77056,10 @@
         "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/clustered-carry-lean.txt",
         "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/clustered-full-prefix-replay.txt",
         "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/clustered-full-prefix-lean.txt",
-        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/audit_clustered_carry_full_prefix_corollary.md"
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/audit_clustered_carry_full_prefix_corollary.md",
+        "record/audits/legacy_batch109_20261228/trace18631872.md",
+        "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log",
+        "mathematics/fixed-map/clustered_carry_full_prefix_corollary.md"
       ],
       "verifiers": [
         "computations/verification/verify_native_positive_density_clustered_carry.py",
@@ -76645,7 +77099,9 @@
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_replays/MANIFEST.json",
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/independent-analytic-review.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/follow-up/pinned/pinned-staircase-w6-final-evidence.md",
-        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch109_20261228/trace18631872.md",
+        "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/check_critical_prefix_transport.py"
@@ -76684,7 +77140,9 @@
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/follow-up/coherence/winding_variance_finite_and_lean_receipt.txt",
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/independent-analytic-review.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/follow-up/pinned/pinned-staircase-w6-final-evidence.md",
-        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch109_20261228/trace18631872.md",
+        "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/check_winding_variance_interpolation.py"
@@ -76725,7 +77183,9 @@
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/final-append/root/highpass_winding_literature_context.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/final-append/spectral/audit_bandlimited_winding_highpass.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/final-append/independent-analytic-review.md",
-        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch109_20261228/trace18631872.md",
+        "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/check_bandlimited_winding_highpass.py"
@@ -76771,7 +77231,9 @@
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/follow-up/pinned/counting-staircase-replay.txt",
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/follow-up/pinned/pinned-staircase-w6-final-evidence.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/follow-up/independent-analytic-review.md",
-        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch109_20261228/trace18631872.md",
+        "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/replay_counting_staircase.py"
@@ -76819,7 +77281,9 @@
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/follow-up/pinned/pinned-staircase-w6-final-evidence.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/follow-up/independent-analytic-review.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/audit_recovered_w6_and_clark.md",
-        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch109_20261228/trace18631872.md",
+        "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/replay_primitive_log_clark.py"
@@ -76862,7 +77326,9 @@
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/follow-up/pinned/pinned-staircase-w6-final-evidence.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/audit_recovered_w6_and_clark.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/fresh-supplements/1869/MANIFEST.json",
-        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch109_20261228/trace18631872.md",
+        "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/check_regularized_clark_transfer.py"
@@ -76902,7 +77368,9 @@
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_replays/MANIFEST.json",
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/native_topological_cluster_entropy_finite_and_lean_receipt.txt",
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/audit_topological_entropy_clustered_winding.md",
-        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch109_20261228/trace18631872.md",
+        "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/check_native_topological_cluster_entropy.py"
@@ -76957,7 +77425,12 @@
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/follow-up/audit/native-clean-p21-replay.txt",
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/follow-up/audit/native-clean-p21-lean.txt",
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/follow-up/coherence/audit_clean_p21_type_separated_steps.md",
-        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch109_20261228/trace18631872.md",
+        "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log",
+        "mathematics/fixed-map/native_clean_type_sensitive_schur_alternate.md",
+        "mathematics/fixed-map/native_clean_twenty_one_type_separated_schur.md",
+        "mathematics/fixed-map/native_clean_seven_power_contraction.md"
       ],
       "verifiers": [
         "computations/verification/replay_clean_high_power.py",
@@ -77007,7 +77480,10 @@
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/follow-up/coherence/multi_arc_quotient_finite_and_lean_receipt.txt",
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/follow-up/audit/audit_whole_geometric_primitive_pair_cluster_excision.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/follow-up/audit/audit_relative_alignment_multi_arc_quotient_entropy.md",
-        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch109_20261228/trace18631872.md",
+        "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log",
+        "mathematics/fixed-map/native_relative_alignment_multi_arc_quotient_entropy.md"
       ],
       "verifiers": [
         "computations/verification/check_whole_geometric_cluster_pairs.py",
@@ -77043,7 +77519,10 @@
       "dependencies": [
         "BGS-TRACE-1870",
         "BGS-TRACE-1871",
-        "BGS-TRACE-1872"
+        "BGS-TRACE-1872",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1312"
       ],
       "external_dependencies": [],
       "evidence": [
@@ -77052,7 +77531,9 @@
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/folded_rank_replay_stdout.json",
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/folded_rank_lean_stdout.txt",
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/folded_rank_pressure_adversarial_stdout.json",
-        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch109_20261228/trace18761880.md",
+        "evidence/executions/20261228/legacy_batch109/trace1876-1880/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/check_folded_support_rank_entropy.py"
@@ -77110,7 +77591,12 @@
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/general/independent_spectral_audit.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/spectral/replay.txt",
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/spectral/positive_replay.txt",
-        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch109_20261228/trace18761880.md",
+        "evidence/executions/20261228/legacy_batch109/trace1876-1880/logs/independent.log",
+        "mathematics/fixed-map/positive_canonical_pin.md",
+        "mathematics/fixed-map/haar_port_appendix.md",
+        "mathematics/fixed-map/annealed_pair_bridge.md"
       ],
       "verifiers": [
         "computations/verification/rank_one_pin_control.py",
@@ -77171,7 +77657,11 @@
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/independent_entropy_costed_toral_character_smoothing.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/coherent/audit_native_rational_subtorus_envelope.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/independent_native_rational_subtorus_envelope.md",
-        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch109_20261228/trace18761880.md",
+        "evidence/executions/20261228/legacy_batch109/trace1876-1880/logs/independent.log",
+        "mathematics/fixed-map/native_rational_subtorus_envelope.md",
+        "mathematics/fixed-map/entropy_costed_toral_character_smoothing.md"
       ],
       "verifiers": [
         "computations/verification/verify_native_product_centralizer.py"
@@ -77214,7 +77704,9 @@
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/coherent/lean_4_33_1_receipt.txt",
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/coherent/numerical_receipt.txt",
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/holonomy/audit_actual_w6_factorial_lattice.md",
-        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch109_20261228/trace18761880.md",
+        "evidence/executions/20261228/legacy_batch109/trace1876-1880/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_actual_w6_factorial_lattice.py",
@@ -77274,7 +77766,10 @@
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/general/replay.txt",
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/general/lean-replay.txt",
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/general/profile-replay.txt",
-        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch109_20261228/trace18761880.md",
+        "evidence/executions/20261228/legacy_batch109/trace1876-1880/logs/independent.log",
+        "mathematics/fixed-map/information_rigidity_count_profile.md"
       ],
       "verifiers": [
         "computations/verification/verify_information_rigidity.py"

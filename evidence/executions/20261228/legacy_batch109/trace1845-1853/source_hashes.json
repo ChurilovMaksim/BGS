@@ -1,0 +1,573 @@
+{
+  "BGS-TRACE-1845": {
+    "claim": {
+      "id": "BGS-TRACE-1845",
+      "title": "Actual fixed-ray exponential diagonal tail and weak pre-Heisenberg harmonic-prefix criterion for positive marked transfer",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/recentered-endpoint-subgaussian-prefix-transfer.md",
+      "dependencies": [
+        "BGS-TRACE-1843",
+        "BGS-TRACE-1844",
+        "BGS-TRACE-1846",
+        "BGS-TRACE-369",
+        "BGS-TRACE-374",
+        "BGS-TRACE-393",
+        "BGS-TRACE-1296"
+      ],
+      "dependency_scope": "Exact mathematical source reviewed within its stated assumptions. Finite/numerical and Lean gates cover constituent finite identities only. No full BGS result or unmonitored pinned law; final branch checks remain separate.",
+      "evidence": [
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit_pinned_subgaussian_prefix.md",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/endpoint-prefix-replay.txt",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/endpoint-prefix-lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_endpoint_prefix.py"
+      ],
+      "boundary": "Literal fixed j and parity p: exp(c log N |diagonal error|\u00b2) averaged over actual eigenbasis bounded using two finite logarithmic cutoffs, positive frame and Gibbs pressure; conditional root-energy error O(sqrt((1+P_N/N)/logN)), weak P_N=o(NlogN) suffices and is not UI. Prior TRACE915 row-load and TRACE1042 smooth subprincipal UI credited; no actual weak-prefix estimate, signed band limit, independent rays, nor growing-label tail. Separate 1848 finite calibration only, not part of this theorem.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/ActualEndpointPrefixGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    "contract_sha256": "b629d76f9b6155d34d67f4d115e28480c68db799fd8ef744bf2549d38e0705c5",
+    "files": {
+      "mathematics/fixed-map/recentered-endpoint-subgaussian-prefix-transfer.md": "b1733d4a413990eb915e041bdf4983f7a9128f2110ca5aff843dcefc646a1cb9",
+      "computations/verification/verify_native_endpoint_prefix.py": "c908e5590bb92a3ce93cc48a7ec7e05a6e65ad7da7169564aa5abaa9eaa08933",
+      "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md": "c38dffbb384d91285464df4b8dcc2b0175c13df415ccc58fd6a9618aa3df073a",
+      "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit_pinned_subgaussian_prefix.md": "4df57b45f4d63f3b50bf7619a089d8ebf3a9ad14aad6f3cee231d9f29c07779e",
+      "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/endpoint-prefix-replay.txt": "7b4e35e5e0810ca70f7e16b8489a523cf8d973e24bfb9b7633409b850bf20600",
+      "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/endpoint-prefix-lean.txt": "7252f613172655630396e4ad274d84be47a252510e764edc1faeab9f9f30b176",
+      "formalization/Bgs/ActualEndpointPrefixGuard.lean": "fc3da8f58a989e49a617afd647b58675510c403b43923930f3bcff35671a528c"
+    },
+    "dependency_sources": {
+      "BGS-TRACE-1843": {
+        "source": "mathematics/fixed-map/sparse-eigenweights-ui-minimax.md",
+        "sha256": "afff54400a7c9cf00a4c057429deb41727a577fffb7a47190ed76ca3f938a1b7"
+      },
+      "BGS-TRACE-1844": {
+        "source": "mathematics/fixed-map/sub-heisenberg-overcrowding-and-regularized-logdet.md",
+        "sha256": "5b32b093da46edfc637e5479e1fcba442901e4e19219821e875dc34ed59e63fa"
+      },
+      "BGS-TRACE-1846": {
+        "source": "mathematics/fixed-map/subheisenberg_prefix_radial_energy_equivalence.md",
+        "sha256": "ec46449340a7dfd05d7fe84b069f00bee30e603d3c867c3e3b53ad7a1fc242e9"
+      },
+      "BGS-TRACE-369": {
+        "source": "mathematics/fixed-map/primitive_edge_normalization.md",
+        "sha256": "5523b097bd5a70de14169e9f3d4b4785c7eb336ad9f0a2f3c71cc4f316aadf3e"
+      },
+      "BGS-TRACE-374": {
+        "source": "mathematics/fixed-map/marked_sparse_heisenberg_quantum_rate.md",
+        "sha256": "d2496ad1bdff267992de8cc52dde56583f563dd9feca1bc3b0bcd81aa12aa641"
+      },
+      "BGS-TRACE-393": {
+        "source": "mathematics/fixed-map/physical_edge_operator_thermodynamics.md",
+        "sha256": "ad96a83401961a6af660a2dc59a944a982fca81232e0da875e0dc0ad12c9db50"
+      },
+      "BGS-TRACE-1296": {
+        "source": "mathematics/fixed-map/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity.md",
+        "sha256": "ddec053e1ef75d3bd79e9baf94024b67cc945a9cb0b9f86b5946dcecd8e7b9c1"
+      }
+    }
+  },
+  "BGS-TRACE-1846": {
+    "claim": {
+      "id": "BGS-TRACE-1846",
+      "title": "Sharp deterministic Abel energy equivalence at fixed fractional Heisenberg cutoff and necessary-sufficient native interior determinant",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/subheisenberg_prefix_radial_energy_equivalence.md",
+      "dependencies": [
+        "BGS-TRACE-1548",
+        "BGS-TRACE-1844"
+      ],
+      "dependency_scope": "Exact mathematical source reviewed within its stated assumptions. Finite/numerical and Lean gates cover constituent finite identities only. No full BGS result or unmonitored pinned law; final branch checks remain separate.",
+      "evidence": [
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit_prefix_radial_cauchy_schur.md",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/prefix_abel_radial_finite_and_lean_receipt.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_prefix_abel_radial_extremizers.py"
+      ],
+      "boundary": "For arbitrary spectra including multiplicities, E_theta comparable to N+P_K at fixed K/N>0; every K\u2264N bound with log(1+N/K) \u00d7 (N\u00b2/K+P_K) sharp even for simple vanishing-prefix comparators. At real native carrier W antiunitarily conjugation symmetric, determinant positive and relative O(1/logN) against universal order-N floor. Native bounded prefix criterion necessary/sufficient for radial determinant size, sufficient not necessary for UI; missing upper remains.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/PrefixAbelEnergyFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    "contract_sha256": "d4c03f7b0e218dabbf3d984f8483ee3cc05cb6dde87a65b59108ca3f140793f8",
+    "files": {
+      "mathematics/fixed-map/subheisenberg_prefix_radial_energy_equivalence.md": "ec46449340a7dfd05d7fe84b069f00bee30e603d3c867c3e3b53ad7a1fc242e9",
+      "computations/verification/verify_prefix_abel_radial_extremizers.py": "ff6d7a19b95df3095e8c8a94e15421a1f1ca17eaa593e80766f54411ac91535f",
+      "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md": "c38dffbb384d91285464df4b8dcc2b0175c13df415ccc58fd6a9618aa3df073a",
+      "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit_prefix_radial_cauchy_schur.md": "c82abb663e5740b6e0dd5326e12e7619a91c14a7e40f2c2569e3150ed98c1b0d",
+      "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/prefix_abel_radial_finite_and_lean_receipt.txt": "2412438460af5adc86478e977b4c4e1d5356b1ae69fdf146acf5ddaedd79f8fd",
+      "formalization/Bgs/PrefixAbelEnergyFinite.lean": "a78ae46dfee5f6e63146d931110f64b83d747ce5a5013840e436084115c0cc57"
+    },
+    "dependency_sources": {
+      "BGS-TRACE-1548": {
+        "source": "mathematics/fixed-map/native_quantitative_static_exterior_all_scales.md",
+        "sha256": "65659fb1b44cd3d911e8fab36ec77c24ae33537c00497814be9001f6af59c3d8"
+      },
+      "BGS-TRACE-1844": {
+        "source": "mathematics/fixed-map/sub-heisenberg-overcrowding-and-regularized-logdet.md",
+        "sha256": "5b32b093da46edfc637e5479e1fcba442901e4e19219821e875dc34ed59e63fa"
+      }
+    }
+  },
+  "BGS-TRACE-1847": {
+    "claim": {
+      "id": "BGS-TRACE-1847",
+      "title": "Sharp all-radius Abel extremizers by a Cauchy determinant and Schwarz prefixes",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/cauchy_schur_exact_radial_extremizers.md",
+      "dependencies": [
+        "BGS-TRACE-1846",
+        "BGS-TRACE-1548"
+      ],
+      "dependency_scope": "Exact mathematical source reviewed within its stated assumptions. Finite/numerical and Lean gates cover constituent finite identities only. No full BGS result or unmonitored pinned law; final branch checks remain separate.",
+      "evidence": [
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit_prefix_radial_cauchy_schur.md",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/prefix_abel_radial_finite_and_lean_receipt.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_prefix_abel_radial_extremizers.py"
+      ],
+      "boundary": "Exact weighted support q lower energy E\u2265L_q, and finite vanishing-prefix upper E\u2264L_K, equality even one radius iff equally weighted regular clock. Additional L_q\u2265L_N only for q\u2264N, automatic integer multiplicity (not arbitrary positive real masses). Simple comparison supremum when divisibility, strict inequality when nondivision without uniform gap. Classical Cohn-Kumar universal optimality credited background only; self-contained Cauchy/Schur proof. Native universal radial lower floor, not actual missing upper or BGS. Ordinary integer-weight N-point lower floor and regular-clock equality already follow by integrating TRACE-007 and TRACE-1138; TRACE-1219 explicitly credits those antecedents. The added scope is the weighted q-atom version, self-contained finite Cauchy proof, exact zero-prefix upper extremizer/equality and simplicity/divisibility analysis, with native static transfer as in TRACE-1548.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/PrefixAbelEnergyFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    "contract_sha256": "bec54b68bbbda4d7db4cbc66243b2c336ced4bd0cddaea61ca86c2bf013cf6ea",
+    "files": {
+      "mathematics/fixed-map/cauchy_schur_exact_radial_extremizers.md": "8cdbd8c5aab3a8d62613331aa1f6a84ce6da8246c11ba3d3a13a5c6e8a55e9ef",
+      "computations/verification/verify_prefix_abel_radial_extremizers.py": "ff6d7a19b95df3095e8c8a94e15421a1f1ca17eaa593e80766f54411ac91535f",
+      "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md": "c38dffbb384d91285464df4b8dcc2b0175c13df415ccc58fd6a9618aa3df073a",
+      "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit_prefix_radial_cauchy_schur.md": "c82abb663e5740b6e0dd5326e12e7619a91c14a7e40f2c2569e3150ed98c1b0d",
+      "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/prefix_abel_radial_finite_and_lean_receipt.txt": "2412438460af5adc86478e977b4c4e1d5356b1ae69fdf146acf5ddaedd79f8fd",
+      "formalization/Bgs/PrefixAbelEnergyFinite.lean": "a78ae46dfee5f6e63146d931110f64b83d747ce5a5013840e436084115c0cc57"
+    },
+    "dependency_sources": {
+      "BGS-TRACE-1846": {
+        "source": "mathematics/fixed-map/subheisenberg_prefix_radial_energy_equivalence.md",
+        "sha256": "ec46449340a7dfd05d7fe84b069f00bee30e603d3c867c3e3b53ad7a1fc242e9"
+      },
+      "BGS-TRACE-1548": {
+        "source": "mathematics/fixed-map/native_quantitative_static_exterior_all_scales.md",
+        "sha256": "65659fb1b44cd3d911e8fab36ec77c24ae33537c00497814be9001f6af59c3d8"
+      }
+    }
+  },
+  "BGS-TRACE-1848": {
+    "claim": {
+      "id": "BGS-TRACE-1848",
+      "title": "Exact bare energy, certified literal finite prefix through level 25 and sharp nonnative weak-prefix obstruction",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/literal-finite-prefix-and-sharp-comparator-defect.md",
+      "dependencies": [
+        "BGS-TRACE-1458",
+        "BGS-TRACE-522",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1844"
+      ],
+      "dependency_scope": "Exact mathematical source reviewed within its stated assumptions. Finite/numerical and Lean gates cover constituent finite identities only. No full BGS result or unmonitored pinned law; final branch checks remain separate.",
+      "evidence": [
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit-finite-native-prefix.md",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/endpoint-prefix-replay.txt",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/endpoint-prefix-lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_endpoint_prefix.py"
+      ],
+      "boundary": "Literal n<=24: 12.2<P/N<14.1; n=25 bound <264 from exact bare multiplicities and intrinsic unwrapped phase transport, fixed coupling only finite scope, not extrapolated. Exact bare \u03c4=0 full tower harmonic/radial constants; separately the same determinant-prefix-compatible nonnative 1829 surgery has P_N/(NlogN)\u2192b/2. No native weak-prefix proof; finite n=33 different transport context TRACE1600 only.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/ActualEndpointPrefixGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    "contract_sha256": "9ed859cb9fb01df45889a9d2db36cd7b1176fbd5c2a943028111584d0774cf1c",
+    "files": {
+      "mathematics/fixed-map/literal-finite-prefix-and-sharp-comparator-defect.md": "081b0a5717828cbcadd2a566942a9a8880588726a15743ed717237efabcfebc6",
+      "computations/verification/verify_native_endpoint_prefix.py": "c908e5590bb92a3ce93cc48a7ec7e05a6e65ad7da7169564aa5abaa9eaa08933",
+      "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md": "c38dffbb384d91285464df4b8dcc2b0175c13df415ccc58fd6a9618aa3df073a",
+      "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit-finite-native-prefix.md": "9a0ba8882f759cc429d856e0c83ee204c387fe6a22c7ce96f47bc5b9b488e6d1",
+      "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/endpoint-prefix-replay.txt": "7b4e35e5e0810ca70f7e16b8489a523cf8d973e24bfb9b7633409b850bf20600",
+      "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/endpoint-prefix-lean.txt": "7252f613172655630396e4ad274d84be47a252510e764edc1faeab9f9f30b176",
+      "formalization/Bgs/ActualEndpointPrefixGuard.lean": "fc3da8f58a989e49a617afd647b58675510c403b43923930f3bcff35671a528c"
+    },
+    "dependency_sources": {
+      "BGS-TRACE-1458": {
+        "source": "mathematics/fixed-map/native_joint_kick_bare_phase_stripe_uncertainty.md",
+        "sha256": "8f60e0c5e9cf95e01687bc4685b9bc634eb78a78963ade96a6bb5004f5628220"
+      },
+      "BGS-TRACE-522": {
+        "source": "mathematics/fixed-map/physical_native_bloch_higher_moment_floor.md",
+        "sha256": "79657dd751df89e677ab50cfb65b5903399752d538f6db67ff94edd9cb5b5e52"
+      },
+      "BGS-TRACE-1829": {
+        "source": "mathematics/fixed-map/pinned-compatible-surgery.md",
+        "sha256": "21fbb4b2e54df32214efea55db6721ffb0e59f8e6cdc84684ba588e7a4a0e477"
+      },
+      "BGS-TRACE-1844": {
+        "source": "mathematics/fixed-map/sub-heisenberg-overcrowding-and-regularized-logdet.md",
+        "sha256": "5b32b093da46edfc637e5479e1fcba442901e4e19219821e875dc34ed59e63fa"
+      }
+    }
+  },
+  "BGS-TRACE-1849": {
+    "claim": {
+      "id": "BGS-TRACE-1849",
+      "title": "Genuine unitary-moment top-mode obstruction and fixed primitive-polarization native holonomy gap",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/monomial_obstruction_native_polarization_gap.md",
+      "dependencies": [
+        "BGS-TRACE-433",
+        "BGS-TRACE-1307",
+        "BGS-TRACE-1312",
+        "BGS-TRACE-1318"
+      ],
+      "dependency_scope": "Exact mathematical source reviewed within its stated assumptions. Finite/numerical and Lean gates cover constituent finite identities only. No full BGS result or unmonitored pinned law; final branch checks remain separate.",
+      "evidence": [
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/README.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/monomial_native_finite_verification.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/prior_credit_and_elementary_monomial_facts.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_pressure_1849_1852.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_monomial_native_polarization.py"
+      ],
+      "boundary": "A genuine monomial/Haar ensemble has an exact one-copy Haar moment, a rank-three two-copy moment with a unique, highly delocalized, slow complementary mode and no Heisenberg decay. It is not the native map. The actual two winding tests exclude every integral primitive polarization template of size at most N^beta, beta<1, with no arbitrary-basis, full-spectrum, or unmonitored implication. Historical TRACE1290 already noted the equal-index obstruction in isolation.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/MonomialNativePolarizationFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    "contract_sha256": "28b1b04886780304e6f7875542162ee78e9fea2ae81460af15fa310579b6dfef",
+    "files": {
+      "mathematics/fixed-map/monomial_obstruction_native_polarization_gap.md": "083c0277ae36caa9a5b4dd0d01cf1fa370a44b11f46bccbaa78f359946b4ee2f",
+      "computations/verification/verify_monomial_native_polarization.py": "70e4630dc01f05e88860f5c1cd0b3a4cddb7179c67356e5895108a133311fa28",
+      "evidence/research/grothendieck_moving_polarization_coherence_20261227/README.md": "4ec3d1c40f99384f6e959ebb2ba33fe2dc5a4145978c3dd911bc145d533303fd",
+      "evidence/research/grothendieck_moving_polarization_coherence_20261227/monomial_native_finite_verification.md": "9d9d192453cb450a12b281681abf5c5bfdac815ef5641f147c5ee0593d404449",
+      "evidence/research/grothendieck_moving_polarization_coherence_20261227/prior_credit_and_elementary_monomial_facts.md": "dcf4c4e396bdcea6d33c4e2a6f5e08668462136ac63d51013b7b3b737d9b5a49",
+      "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_pressure_1849_1852.md": "ce22080562109ce2cbac4be9f62a794aaab71ecfbc0464bbdaf105cc88893f67",
+      "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md": "bce82470886551d008085d75470d42db8316208b1d175ce88b89c0ec4a57e3e8",
+      "formalization/Bgs/MonomialNativePolarizationFinite.lean": "432f11024df6b4f0b481230ec4e274249e1ca3e35aaf649bba338140ee14da56"
+    },
+    "dependency_sources": {
+      "BGS-TRACE-433": {
+        "source": "mathematics/fixed-map/physical_native_coordinate_single_state_bridge.md",
+        "sha256": "493ec7fe99c72b12b20892a7de07b46e9a73925daa6f45640ed61a398cb71199"
+      },
+      "BGS-TRACE-1307": {
+        "source": "mathematics/fixed-map/native_signed_additive_collision_pressure_and_subcubic_aperture_rank.md",
+        "sha256": "cf445532e31d4162870368c927ec525a514a2732bb5761e71e481023f8477d42"
+      },
+      "BGS-TRACE-1312": {
+        "source": "mathematics/fixed-map/native_graph_conditioned_lyapunov_and_arbitrary_moment_packet_localization.md",
+        "sha256": "a420c71f05c8332852f6fc8a493d3188666420fdb0cf1ab4c7b6f98571c80713"
+      },
+      "BGS-TRACE-1318": {
+        "source": "mathematics/fixed-map/native_strict_subcubic_actual_hard_green_density_uniformization.md",
+        "sha256": "216e4f4fa192906a1f316739291bd7e1f40c9b8c0a90ff8a39eec98fe6ce393c"
+      }
+    }
+  },
+  "BGS-TRACE-1850": {
+    "claim": {
+      "id": "BGS-TRACE-1850",
+      "title": "Quantitative native coherence obstruction for two intersecting pair translations and partial matching of dephasing-soft edges",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_overlapping_pair_twirl_coherence_witness.md",
+      "dependencies": [
+        "BGS-TRACE-1260",
+        "BGS-TRACE-1318",
+        "BGS-TRACE-1812"
+      ],
+      "dependency_scope": "Exact mathematical source reviewed within its stated assumptions. Finite/numerical and Lean gates cover constituent finite identities only. No full BGS result or unmonitored pinned law; final branch checks remain separate.",
+      "evidence": [
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/README.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/overlapping_pair_twirl_verification.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/prior_credit_and_elementary_monomial_facts.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_pressure_1849_1852.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_overlapping_pair_twirl.py"
+      ],
+      "boundary": "For any four-leg density and any two nontrivial finite physical displacement subgroups, the sum of two true fixed-winding deficits, one-leg loss and the two overlapping pair-twirl trace losses is at least (tau/3000)^2/24 eventually. Soft edges form a matching; all finite stabilizer collision templates, even noncyclic, and incoherent sectors are excluded from jointly vanishing tests. Actual TRACE1812 complementary qualitative modes obstruct a dephasing bridge; no fixed-rate gap follows.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/OverlappingPairTwirlFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    "contract_sha256": "9278be8b284e710e79b947465a95d62c5a738f029cc377bfa8a0b8308a26ffc7",
+    "files": {
+      "mathematics/fixed-map/native_overlapping_pair_twirl_coherence_witness.md": "d793ceca16b81111a2fb62c243acad4488a2283264c44431a53d2e6d8e44279b",
+      "computations/verification/verify_native_overlapping_pair_twirl.py": "d88cdf7400c171a7336336e5c6f88f15c9a69293f239864766b93edac3410e21",
+      "evidence/research/grothendieck_moving_polarization_coherence_20261227/README.md": "4ec3d1c40f99384f6e959ebb2ba33fe2dc5a4145978c3dd911bc145d533303fd",
+      "evidence/research/grothendieck_moving_polarization_coherence_20261227/overlapping_pair_twirl_verification.md": "adbe10dc20c611a8b1a889ac9de33f88b36163e07c97a5e151ab66c38c41f6fa",
+      "evidence/research/grothendieck_moving_polarization_coherence_20261227/prior_credit_and_elementary_monomial_facts.md": "dcf4c4e396bdcea6d33c4e2a6f5e08668462136ac63d51013b7b3b737d9b5a49",
+      "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_pressure_1849_1852.md": "ce22080562109ce2cbac4be9f62a794aaab71ecfbc0464bbdaf105cc88893f67",
+      "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md": "bce82470886551d008085d75470d42db8316208b1d175ce88b89c0ec4a57e3e8",
+      "formalization/Bgs/OverlappingPairTwirlFinite.lean": "182dca619341f17d19db56b397ff0aad7eb5174c90e2bae76cd9f466690098d2"
+    },
+    "dependency_sources": {
+      "BGS-TRACE-1260": {
+        "source": "mathematics/fixed-map/native_relative_tensor_translation_rigidity_and_low_total_macro_escape.md",
+        "sha256": "f6a07bf789a653511c6b21458fed7784354194aaafcb3f20a40c30c47471f7cc"
+      },
+      "BGS-TRACE-1318": {
+        "source": "mathematics/fixed-map/native_strict_subcubic_actual_hard_green_density_uniformization.md",
+        "sha256": "216e4f4fa192906a1f316739291bd7e1f40c9b8c0a90ff8a39eec98fe6ce393c"
+      },
+      "BGS-TRACE-1812": {
+        "source": "mathematics/fixed-map/native-quantum-nonpair-joining-near-charge-realization.md",
+        "sha256": "1ea87af1389112a8cbffca14ac3a03ea67f1dae90ed77023d4d4784cf539124a"
+      }
+    }
+  },
+  "BGS-TRACE-1851": {
+    "claim": {
+      "id": "BGS-TRACE-1851",
+      "title": "Actual moving monomial bases, all-fixed-degree Haar-subtracted collision quasimodes and a large column subspace",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_moving_monomial_collision_quasimodes.md",
+      "dependencies": [
+        "BGS-TRACE-1293",
+        "BGS-TRACE-1442",
+        "BGS-TRACE-1603",
+        "BGS-TRACE-1812",
+        "BGS-TRACE-1849",
+        "BGS-TRACE-1850"
+      ],
+      "dependency_scope": "Exact mathematical source reviewed within its stated assumptions. Finite/numerical and Lean gates cover constituent finite identities only. No full BGS result or unmonitored pinned law; final branch checks remain separate.",
+      "evidence": [
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/README.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/moving_monomial_collision_verification.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/prior_credit_and_elementary_monomial_facts.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_pressure_1849_1852.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_moving_monomial_collision.py"
+      ],
+      "boundary": "A single moving one-body basis gives genuine tracial monomial dynamics and diagonal sampling for every fixed continuous observable. Its Haar-subtracted collision template is a qualitative quasimode and in degree two nearly lies in the true broad range; fixed-degree Haar weight N/binom(N+k-1,k). The column-phase family gives nearly linear multiplicity with no explicit decay clock. No four-distinct or same-sign Haar law for the collision template and no monitored eigenvalue asserted.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/MovingMonomialCollisionFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    "contract_sha256": "f1274a3a78f2553ed1f14eb8dde706ac0df86fafdcd5d8f04dae2c209eb624a4",
+    "files": {
+      "mathematics/fixed-map/native_moving_monomial_collision_quasimodes.md": "24a9d1514f01369fdfe1f7cc448852c62ff177d2b0d244757101b3cb662db90e",
+      "computations/verification/verify_native_moving_monomial_collision.py": "3bb3a6cf412a393618a6c0cfb800f504561092b187e28847943be9505c582507",
+      "evidence/research/grothendieck_moving_polarization_coherence_20261227/README.md": "4ec3d1c40f99384f6e959ebb2ba33fe2dc5a4145978c3dd911bc145d533303fd",
+      "evidence/research/grothendieck_moving_polarization_coherence_20261227/moving_monomial_collision_verification.md": "84bdb1c4901c77769bb4855b0599535dcfd3de0d00f0fdc7f22fc4d5fb69ae5a",
+      "evidence/research/grothendieck_moving_polarization_coherence_20261227/prior_credit_and_elementary_monomial_facts.md": "dcf4c4e396bdcea6d33c4e2a6f5e08668462136ac63d51013b7b3b737d9b5a49",
+      "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_pressure_1849_1852.md": "ce22080562109ce2cbac4be9f62a794aaab71ecfbc0464bbdaf105cc88893f67",
+      "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md": "bce82470886551d008085d75470d42db8316208b1d175ce88b89c0ec4a57e3e8",
+      "formalization/Bgs/MovingMonomialCollisionFinite.lean": "8cc2ad6ef10d3a9789eafe7a7a849540e60ba928257927d7b816e2e572ec0b27"
+    },
+    "dependency_sources": {
+      "BGS-TRACE-1293": {
+        "source": "mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md",
+        "sha256": "f19528a4651d3dd0bb391a62da48edc7c2aa9eb1a10ec67eeef62c930bf1d581"
+      },
+      "BGS-TRACE-1442": {
+        "source": "mathematics/fixed-map/native_hard_avoiding_joinings_unitary_realization.md",
+        "sha256": "56e92567607296a186b6e0cd28dd9026469fddb70bf143a0a24e31ad3b5438ca"
+      },
+      "BGS-TRACE-1603": {
+        "source": "mathematics/fixed-map/native_hard_green_word_singular_sandwich.md",
+        "sha256": "88696368fa843dd518c466bb158b373e71899882158fc95f0be5baa510b6dd30"
+      },
+      "BGS-TRACE-1812": {
+        "source": "mathematics/fixed-map/native-quantum-nonpair-joining-near-charge-realization.md",
+        "sha256": "1ea87af1389112a8cbffca14ac3a03ea67f1dae90ed77023d4d4784cf539124a"
+      },
+      "BGS-TRACE-1849": {
+        "source": "mathematics/fixed-map/monomial_obstruction_native_polarization_gap.md",
+        "sha256": "083c0277ae36caa9a5b4dd0d01cf1fa370a44b11f46bccbaa78f359946b4ee2f"
+      },
+      "BGS-TRACE-1850": {
+        "source": "mathematics/fixed-map/native_overlapping_pair_twirl_coherence_witness.md",
+        "sha256": "d793ceca16b81111a2fb62c243acad4488a2283264c44431a53d2e6d8e44279b"
+      }
+    }
+  },
+  "BGS-TRACE-1852": {
+    "claim": {
+      "id": "BGS-TRACE-1852",
+      "title": "All-phase commuting product quasimodes with exact flat complete same-sign marginals and almost quadratic hard-complementary capacity",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_all_phase_commuting_product_quasimodes.md",
+      "dependencies": [
+        "BGS-TRACE-1851",
+        "BGS-TRACE-1812",
+        "BGS-TRACE-1603"
+      ],
+      "dependency_scope": "Exact mathematical source reviewed within its stated assumptions. Finite/numerical and Lean gates cover constituent finite identities only. No full BGS result or unmonitored pinned law; final branch checks remain separate.",
+      "evidence": [
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/README.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/all_phase_commuting_products_verification.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/prior_credit_and_elementary_monomial_facts.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_pressure_1849_1852.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_all_phase_commuting_products.py"
+      ],
+      "boundary": "At divisible Rokhlin height h tending to infinity arbitrarily slowly, every sampled phase has exactly N^k/h-N^(k-1) orthogonal actual unitary products with exact universal Haar orthogonality and exact flat complete same-sign marginals. They approximate any moving phase and have direct-pair independent area Husimi law. In degree two a positive spectral cutoff transfers almost N^2/b(N) true hard-complementary directions for every prescribed b(N) tending to infinity. Only o(1) defects; projected arbitrary superpositions need not stay products or flat, and no algebraic eigenvalues follow.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/AllPhaseCommutingProductsFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    "contract_sha256": "daf1c52382fd1f8a377b763a64f14c361b03894f22aa405ef8ecfc7059ffd56b",
+    "files": {
+      "mathematics/fixed-map/native_all_phase_commuting_product_quasimodes.md": "497800b097cd0c070567f0a3bb258eca2eacc4fa39853611278c2e1f1ef38933",
+      "computations/verification/verify_native_all_phase_commuting_products.py": "40ba1867df5bbf7aaad1e596784b9f4577dd10acc39d4be50a92fefd6136d7f3",
+      "evidence/research/grothendieck_moving_polarization_coherence_20261227/README.md": "4ec3d1c40f99384f6e959ebb2ba33fe2dc5a4145978c3dd911bc145d533303fd",
+      "evidence/research/grothendieck_moving_polarization_coherence_20261227/all_phase_commuting_products_verification.md": "44f6ee3e21931c825cceb4e2a689727b3abcfd5aedbacad5c519500e4922cfa6",
+      "evidence/research/grothendieck_moving_polarization_coherence_20261227/prior_credit_and_elementary_monomial_facts.md": "dcf4c4e396bdcea6d33c4e2a6f5e08668462136ac63d51013b7b3b737d9b5a49",
+      "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_pressure_1849_1852.md": "ce22080562109ce2cbac4be9f62a794aaab71ecfbc0464bbdaf105cc88893f67",
+      "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md": "bce82470886551d008085d75470d42db8316208b1d175ce88b89c0ec4a57e3e8",
+      "formalization/Bgs/AllPhaseCommutingProductsFinite.lean": "9a3de47a4bd4349275782cab45cbca0733a50511ad31621e29d663615e9d166d"
+    },
+    "dependency_sources": {
+      "BGS-TRACE-1851": {
+        "source": "mathematics/fixed-map/native_moving_monomial_collision_quasimodes.md",
+        "sha256": "24a9d1514f01369fdfe1f7cc448852c62ff177d2b0d244757101b3cb662db90e"
+      },
+      "BGS-TRACE-1812": {
+        "source": "mathematics/fixed-map/native-quantum-nonpair-joining-near-charge-realization.md",
+        "sha256": "1ea87af1389112a8cbffca14ac3a03ea67f1dae90ed77023d4d4784cf539124a"
+      },
+      "BGS-TRACE-1603": {
+        "source": "mathematics/fixed-map/native_hard_green_word_singular_sandwich.md",
+        "sha256": "88696368fa843dd518c466bb158b373e71899882158fc95f0be5baa510b6dd30"
+      }
+    }
+  },
+  "BGS-TRACE-1853": {
+    "claim": {
+      "id": "BGS-TRACE-1853",
+      "title": "Sharp native all-phase logarithmic one-body and pure-product quasimode scale with almost maximal diagonal-product capacity",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_all_phase_logarithmic_orbit_packed_product_quasimodes.md",
+      "dependencies": [
+        "BGS-TRACE-1274",
+        "BGS-TRACE-1290",
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1312",
+        "BGS-TRACE-1522",
+        "BGS-TRACE-1551",
+        "BGS-TRACE-1603",
+        "BGS-TRACE-1811"
+      ],
+      "dependency_scope": "Exact mathematical source reviewed within its stated assumptions. Finite/numerical and Lean gates cover constituent finite identities only. No full BGS result or unmonitored pinned law; final branch checks remain separate.",
+      "evidence": [
+        "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/README.md",
+        "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/orbit_packed_logarithmic_verification.md",
+        "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/audit_logarithmic_orbit_packed_product_quasimodes.md",
+        "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/audit_native_logarithmic_orbit_packing_checkpoint.md",
+        "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/audit_product_scale_and_disjoint_physical_colors.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_logarithmic_orbit_packing.py"
+      ],
+      "boundary": "For fixed k, every phase, epsilon>0 and winding exponent alpha below b_tau minus one half, an at least N^(k-epsilon)-dimensional Haar-complementary space has a basis of k traceless products, whole-space temporal residual O(1/log N), and polynomially small uniform winding defect. The sharp matching lower at each phase is known on individual products, not arbitrary superpositions. True broad-aperture transfer only for k=2, with no eigenvalue count, flat or unitary factors, unrestricted two-copy lower or unmonitored law.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/OrbitPackedProductQuasimodesFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    "contract_sha256": "bb51caa1bb4e440bbfbe8e65e0a879651334651002f2b44e656f603c3705386a",
+    "files": {
+      "mathematics/fixed-map/native_all_phase_logarithmic_orbit_packed_product_quasimodes.md": "7b0431e4e46243baa38c3f9e624b06c1eb5750762dd138dec034d8a3ff41ccc2",
+      "mathematics/fixed-map/orbit_packed_sharp_pure_product_scale.md": "70367d38961709f3f1552756fe45092266ce11c704af45d99d1b07e58aa3aa66",
+      "computations/verification/verify_native_logarithmic_orbit_packing.py": "b19a95d8083da29676e7c2364682c6d70d2aedcc6fc18e086a3145f536b2ca07",
+      "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/README.md": "8dea034fdab647c1e500d05ad6ac09321c8e4bb8151dc98a5162b81127087b5b",
+      "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/orbit_packed_logarithmic_verification.md": "1747a0e5ce573482245c09f2083e5a1c4b2f32262614b748584bab43ca76725f",
+      "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/audit_logarithmic_orbit_packed_product_quasimodes.md": "f3765d428517d685f57a8d905a7761d7783a67dbbf6495bb4c30ac9929cb652b",
+      "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/audit_native_logarithmic_orbit_packing_checkpoint.md": "4057880cf2ce62b837cc38d6c49ffbb54809588a85e88cdaa7285f195b7e5429",
+      "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/audit_product_scale_and_disjoint_physical_colors.md": "c97fca9c4aeb930e9227d4ad80c59861aa1bc57a13849f31fe9e74415ccbc720",
+      "formalization/Bgs/OrbitPackedProductQuasimodesFinite.lean": "bec60cb9ebe3e08c4be27f961b17a36ee55a07db06ec6a70777e7b8362868399"
+    },
+    "dependency_sources": {
+      "BGS-TRACE-1274": {
+        "source": "mathematics/fixed-map/native_complete_green_nearunit_count_trapped_tube_egorov.md",
+        "sha256": "d74eb89b7cce7e30f68035ce171509c43e442d5d4cb3748fb7a8e7a631064ef2"
+      },
+      "BGS-TRACE-1290": {
+        "source": "mathematics/fixed-map/native_uniform_near_peripheral_holonomy_bounds_and_obstructions.md",
+        "sha256": "02ab96b101e432393373c0fd42b49faaa153877e418bb789b3508c0812906a9c"
+      },
+      "BGS-TRACE-1296": {
+        "source": "mathematics/fixed-map/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity.md",
+        "sha256": "ddec053e1ef75d3bd79e9baf94024b67cc945a9cb0b9f86b5946dcecd8e7b9c1"
+      },
+      "BGS-TRACE-1312": {
+        "source": "mathematics/fixed-map/native_graph_conditioned_lyapunov_and_arbitrary_moment_packet_localization.md",
+        "sha256": "a420c71f05c8332852f6fc8a493d3188666420fdb0cf1ab4c7b6f98571c80713"
+      },
+      "BGS-TRACE-1522": {
+        "source": "mathematics/fixed-map/native_full_bloch_holonomy_group_prime_power_monodromy.md",
+        "sha256": "788dbd6bbe9370b7d6058b9ba7574cb4f9bd7414d9b7d49ad93a140dbfd2e275"
+      },
+      "BGS-TRACE-1551": {
+        "source": "mathematics/fixed-map/native_sharp_one_copy_joint_holonomy_gap_and_bridge_coercivity.md",
+        "sha256": "4150295aac97d87ffdf74b678f1ef20f1ca4f9eaac979f17dda6246924df76b7"
+      },
+      "BGS-TRACE-1603": {
+        "source": "mathematics/fixed-map/native_hard_green_word_singular_sandwich.md",
+        "sha256": "88696368fa843dd518c466bb158b373e71899882158fc95f0be5baa510b6dd30"
+      },
+      "BGS-TRACE-1811": {
+        "source": "mathematics/fixed-map/native-projective-anchor-and-product-tensor-gap.md",
+        "sha256": "1705907134d194b5e1ed1fcda480de33613f92850de8012be7345b9af1a000be"
+      }
+    }
+  }
+}

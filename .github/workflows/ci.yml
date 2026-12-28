@@ -45,7 +45,10 @@ jobs:
   computation:
     needs: [scientific-registry, repository-structure]
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    # The complete verifier/replay suite has grown substantially. The outer
+    # job budget allows all checks to finish on slower runners; per-verifier
+    # timeouts, command list and failure conditions are unchanged.
+    timeout-minutes: 150
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'

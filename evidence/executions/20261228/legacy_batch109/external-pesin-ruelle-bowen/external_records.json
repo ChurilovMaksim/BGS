@@ -1,0 +1,125 @@
+[
+  {
+    "id": "EXT-PESIN-1977",
+    "authors": [
+      "Yakov B. Pesin"
+    ],
+    "title": "Characteristic Lyapunov exponents and smooth ergodic theory",
+    "identifier": "Russian Mathematical Surveys 32:4 (1977), 55-114; https://www.mathnet.ru/php/getFT.phtml?jrnid=rm&paperid=3219&what=fullteng",
+    "pinned_version": "1977 English translation, Math-Net full PDF",
+    "locator": "Theorem 5.1, printed p. 81, PDF p. 26",
+    "checked_on": "2026-09-23",
+    "mapping": "Smooth normalized area invariant under analytic G_kappa has entropy equal to its positive Lyapunov exponent, the integral of log unstable expansion; together with the Ruelle inequality this identifies P(-phi)=0.",
+    "project_sources": [
+      "mathematics/fixed-map/nonlinear_bracket_pressure.md",
+      "record/nonlinear_pressure_review_20260923.md"
+    ],
+    "metadata_audit": "evidence/source_metadata/registry_metadata_20261020.json#EXT-PESIN-1977"
+  },
+  {
+    "id": "EXT-RUELLE-1978",
+    "authors": [
+      "David Ruelle"
+    ],
+    "title": "An inequality for the entropy of differentiable maps",
+    "identifier": "Boletim da Sociedade Brasileira de Matematica 9 (1978), 83-87; https://www.ihes.fr/~ruelle/PUBLICATIONS/%5B51%5D.pdf",
+    "pinned_version": "Author-hosted scan of 1978 publication",
+    "locator": "Theorem 2, printed pp. 84-85, PDF pp. 2-3",
+    "checked_on": "2026-09-23",
+    "mapping": "For every invariant probability on the smooth area-preserving Anosov two-torus, entropy is at most the integral of the one-dimensional unstable potential; hence P(-phi)<=0. Entropy upper bound for every invariant measure of the actual smooth area-preserving Anosov map; combined with verified Mane1981+1983errata and Gibbs uniqueness to identify pressure-zero area, not a quantum trace theorem.",
+    "project_sources": [
+      "mathematics/fixed-map/nonlinear_bracket_pressure.md",
+      "record/nonlinear_pressure_review_20260923.md",
+      "mathematics/fixed-map/weighted_periodic_equidistribution.md",
+      "record/weighted_periodic_review.md"
+    ],
+    "metadata_audit": "evidence/source_metadata/registry_metadata_20261020.json#EXT-RUELLE-1978"
+  },
+  {
+    "id": "EXT-PP-1990",
+    "authors": [
+      "William Parry",
+      "Mark Pollicott"
+    ],
+    "title": "Zeta functions and the periodic orbit structure of hyperbolic dynamics",
+    "identifier": "Asterisque 187-188 (1990); https://smf.emath.fr/system/files/filepdf/AST_1990__187-188__1_0.pdf",
+    "pinned_version": "Published 1990 SMF PDF",
+    "locator": "Appendix III Markov partitions, Theorem 2.2 (PDF p. 25), Proposition 3.2 and Theorem 3.5 (pp. 41, 46), Propositions 4.7, 4.11, 4.12 (pp. 61, 65-66); Proposition 2.4 and proof (printed pp.29-31 / PDF pp.33-35), Theorem 2.2(ii) (printed p.21 / PDF p.25), Appendix III.3 (printed pp.227-230 / PDF pp.231-234)",
+    "checked_on": "2026-09-23",
+    "mapping": "Markov coding and Gibbs cylinder estimates yield the weighted two-endpoint pressure exponent; uniqueness and mixing identify equilibrium measures, strict convexity from nonconstant periodic unstable multipliers gives P(phi)>2h_top, analyticity and Hessian identify the perturbative variance. Endpoint comparison and kick coefficient are derived in the project rather than quoted as standalone external theorems. Additional FM-018 use: product-H\u00f6lder-norm exponential correlation bound from Proposition 2.4, pulled back through the H\u00f6lder Markov coding; FM-001 supplies mixing Anosov dynamics and FM-006 supplies the normalized-area Gibbs identification. Sobolev embedding yields O11. The quantum Egorov and singular-gap steps are derived in the project. The supporting principal-WKB polar comparison reuses the FM-018 logarithmic Egorov/mixing input for the prior RMS spectral-transport theorem; its new independent review covers the smooth-symbol/polar bridge only and does not re-audit this external mixing leaf. Norm-uniform weighted periodic transfer: Proposition1.2 printed14\u201316, Lemma5.3/Corollary5.3.1 printed78\u201380, proof of Theorem5.5(ii) printed81\u201384, Proposition4.10 printed59\u201360, AppendixIII.3 printed227\u2013230 and III.9\u2013III.11 printed239\u2013240. Complex-potential ball and Cauchy differentiation plus direct geometric boundary removal apply to N-dependent half-Holder tests; fixed points counted once, no primitive-orbit normalization. TRACE021 inherits FM018 O11 only for actual normalized-area mixing, alongside fixed-observable one-step Egorov; this excludes peripheral eigenvalues of fixed-offset compact Koopman compressions. No new independent audit of inherited FM001/FM006 or their external leaves.",
+    "project_sources": [
+      "mathematics/fixed-map/nonlinear_bracket_pressure.md",
+      "record/nonlinear_pressure_review_20260923.md",
+      "mathematics/fixed-map/frozen_operator_transfer_coercivity.md",
+      "literature/frozen_operator_transfer_sources_20261006.md",
+      "mathematics/fixed-map/polar_wkb_quantization_stability.md",
+      "mathematics/fixed-map/weighted_periodic_equidistribution.md",
+      "mathematics/fixed-map/selected_weighted_coefficient.md",
+      "record/weighted_periodic_review.md",
+      "mathematics/fixed-map/all_coordinate_translation.md",
+      "mathematics/fixed-map/hamming_low_switch_residual.md"
+    ],
+    "additional_checks": [
+      {
+        "checked_on": "2026-10-06",
+        "locator": "Proposition 2.4 and its complete proof; Theorem 2.2(ii); Appendix III.3",
+        "scope": "New FM-018 classical mixing leaf only; the earlier 2026-09-23 pressure audit remains historical and its date is preserved.",
+        "record": "literature/frozen_operator_transfer_sources_20261006.md"
+      }
+    ],
+    "metadata_audit": "evidence/source_metadata/registry_metadata_20261020.json#EXT-PP-1990"
+  },
+  {
+    "id": "EXT-MANE-1981",
+    "authors": [
+      "Ricardo Ma\u00f1\u00e9"
+    ],
+    "title": "A proof of Pesin's formula, with mandatory 1983 errata",
+    "identifier": "ETDS1(1981),95\u2013102, DOI10.1017/S0143385700001188; Errata ETDS3(1983),159\u2013160, DOI10.1017/S0143385700001863",
+    "pinned_version": "Published Cambridge 1981 PDF together with complete published1983errata",
+    "locator": "1981 printedp95 equation(2); mandatory1983errata printedpp159\u2013160, all three items",
+    "checked_on": "2026-10-06",
+    "mapping": "For actual smooth area-preserving Anosov G on the compact boundaryless torus, normalized area is absolutely continuous and invariant; smooth DG is Holder. The entropy formula gives h_area(G)=integral log JuG, without ergodicity. With Ruelle and mixing Gibbs uniqueness this identifies the pressure-zero area measure used for norm-uniform weighted periodic EQ. Errata correct intermediate estimates and add no hypothesis to equation(2).",
+    "project_sources": [
+      "mathematics/fixed-map/weighted_periodic_equidistribution.md",
+      "mathematics/fixed-map/selected_weighted_coefficient.md",
+      "literature/smooth_area_entropy_supplement_20261006.md",
+      "record/weighted_periodic_review.md"
+    ],
+    "metadata_audit": "evidence/source_metadata/registry_metadata_20261020.json#EXT-MANE-1981"
+  },
+  {
+    "id": "EXT-BOWEN-1970",
+    "authors": [
+      "Rufus Bowen"
+    ],
+    "title": "Markov Partitions for Axiom A Diffeomorphisms",
+    "identifier": "DOI:10.2307/2373370; American Journal of Mathematics 92 (1970), 725\u2013747",
+    "pinned_version": "Published 1970 article (identity located; full text not freshly reviewed)",
+    "locator": "Markov partition symbolic coding: bounded-to-one conclusion; precise original theorem locator not verified",
+    "checked_on": "2026-12-27",
+    "mapping": "The actual compact transitive Anosov system admits finite Markov coding; the uniform bound on code fibre cardinality is used in the periodic lift/descent step of TRACE406. Primary theorem applicability remains partially reviewed, separate from the Kalinin Livsic input.",
+    "project_sources": [
+      "mathematics/fixed-map/physical_edge_local_limit_and_skew.md",
+      "record/audits/metadata_cache_refresh_20261227_legacy20/report.md"
+    ],
+    "metadata_audit": "evidence/source_metadata/registry_metadata_20261227_legacy20.json#EXT-BOWEN-1970"
+  },
+  {
+    "id": "EXT-ADLER-1996",
+    "authors": [
+      "Roy L. Adler"
+    ],
+    "title": "Symbolic Dynamics and Markov Partitions",
+    "identifier": "arXiv:math/9607214",
+    "pinned_version": "arXiv:math/9607214v1, 2 July 1996",
+    "locator": "Definition 4.6(iv), Theorem 6.5, Lemmas 6.7\u20136.9 (printed pp.24\u201326); Theorem 8.4 (p.41)",
+    "checked_on": "2026-12-27",
+    "mapping": "Primary proof of a uniformly bounded Markov fibre, and positive-matrix two-dimensional toral Markov generator. The explicit fixed bare matrix yields a primitive edge shift; the structural conjugacy transports the fibre bound to the physical map. Only the periodic-lift premise of TRACE406 is imported.",
+    "project_sources": [
+      "mathematics/fixed-map/physical_edge_local_limit_and_skew.md",
+      "record/audits/legacy_batch79_20261227/trace406-primary-coding.md"
+    ],
+    "metadata_audit": "evidence/source_metadata/registry_metadata_20261227_legacy79.json#EXT-ADLER-1996"
+  }
+]

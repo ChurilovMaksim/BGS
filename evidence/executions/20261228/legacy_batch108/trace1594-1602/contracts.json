@@ -1,0 +1,250 @@
+[
+  {
+    "id": "BGS-TRACE-1594",
+    "title": "Universal nonnative exact native trace-prefix matching for every Green phase",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+    "source": "mathematics/fixed-map/nonnative_universal_green_phase_exact_native_prefix.md",
+    "dependencies": [
+      "BGS-TRACE-1593",
+      "BGS-TRACE-1591",
+      "BGS-TRACE-651"
+    ],
+    "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+    "evidence": [
+      "evidence/research/complete_circular_green_phase/README.md"
+    ],
+    "verifiers": [
+      "computations/verification/verify_circular_green_phase_finite.py"
+    ],
+    "boundary": "Every Green-admissible phase can also satisfy the exact actual logarithmic complex trace prefix, determinant and eigenbasis, with O(1/log N) operator perturbation. No count moment preservation claimed for arbitrary phases, no long native dynamics matched.",
+    "state": "proved",
+    "external_dependencies": [],
+    "formalization": [
+      "formalization/Bgs/CircularGreenPhaseFinite.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  {
+    "id": "BGS-TRACE-1595",
+    "title": "Single void, neighbor-gap and positive Harnack defect selection",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+    "source": "mathematics/fixed-map/circular_beta2_one_void_neighbor_harnack_selection.md",
+    "dependencies": [
+      "BGS-TRACE-1584",
+      "BGS-TRACE-1585",
+      "BGS-TRACE-1591"
+    ],
+    "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+    "evidence": [
+      "evidence/research/complete_circular_green_phase/README.md"
+    ],
+    "verifiers": [
+      "computations/verification/verify_circular_green_phase_finite.py",
+      "computations/verification/verify_circular_green_phase_stability.py"
+    ],
+    "boundary": "One fixed void upper comparison selects pure sine under line mixture; sharp near-gap criteria and weaker circular neighbor-gap little-o quadratic threshold, plus quantitative Harnack defect and necessary critical integrated tail. Actual native selection tests unproved.",
+    "state": "proved",
+    "external_dependencies": [],
+    "formalization": [
+      "formalization/Bgs/CircularGreenPhaseFinite.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  {
+    "id": "BGS-TRACE-1596",
+    "title": "Critical logarithmic Orlicz and weak tail selection of unit Sine law",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+    "source": "mathematics/fixed-map/circular_beta2_critical_orlicz_selection.md",
+    "dependencies": [
+      "BGS-TRACE-1584",
+      "BGS-TRACE-1595",
+      "BGS-TRACE-1592"
+    ],
+    "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+    "evidence": [
+      "evidence/research/complete_circular_green_phase/README.md"
+    ],
+    "verifiers": [
+      "computations/verification/verify_circular_green_phase_finite.py"
+    ],
+    "boundary": "Critical logarithmic Orlicz and general weighted integrated-tail criteria select pure sine under circular C and full intensity; sharpness in log scale via nonnative conductor. No native Orlicz bound.",
+    "state": "proved",
+    "external_dependencies": [],
+    "formalization": [
+      "formalization/Bgs/CircularGreenPhaseFinite.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  {
+    "id": "BGS-TRACE-1597",
+    "title": "Log-convolution phase criterion, sharp log-density stability and fixed-window TV",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+    "source": "mathematics/fixed-map/circular_beta2_log_convolution_phase_stability.md",
+    "dependencies": [
+      "BGS-TRACE-1593",
+      "BGS-TRACE-1594",
+      "BGS-TRACE-1595"
+    ],
+    "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+    "evidence": [
+      "evidence/research/complete_circular_green_phase/README.md"
+    ],
+    "verifiers": [
+      "computations/verification/verify_circular_green_phase_finite.py",
+      "computations/verification/verify_circular_green_phase_stability.py"
+    ],
+    "boundary": "Exact log-density convolution and positive-definite criterion equivalent to Green; optimal log variance constant \u03c0\u00b2/6 times vacuum, fixed-window TV comparable to vacuum/void excess, explicit full-intensity admissible Levy semigroup. Abstract phase law only; actual physical residual open.",
+    "state": "proved",
+    "external_dependencies": [],
+    "formalization": [
+      "formalization/Bgs/CircularGreenPhaseFinite.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  {
+    "id": "BGS-TRACE-1598",
+    "title": "Complete rational Hankel hierarchy for abstract Green phase admissibility",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+    "source": "mathematics/fixed-map/circular_beta2_green_phase_hankel_hierarchy.md",
+    "dependencies": [
+      "BGS-TRACE-1597"
+    ],
+    "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+    "evidence": [
+      "evidence/research/native_green_observability_and_delay/README.md"
+    ],
+    "verifiers": [
+      "computations/verification/verify_circular_green_phase_stability.py"
+    ],
+    "boundary": "All rational finite Hankel positivity tests characterize the abstract Green class, with rational reference moments, sharpened drift-variance budget and a finite higher-order witness. Full completeness is analytic; positive-measure Hankel algebra formally verified.",
+    "state": "proved",
+    "external_dependencies": [],
+    "formalization": [
+      "formalization/Bgs/GreenHankelCertificate.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  {
+    "id": "BGS-TRACE-1599",
+    "title": "Native flat Clark first-return density equivalence and physical-coordinate monitor transfer",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+    "source": "mathematics/fixed-map/native_flat_clark_first_return_survival.md",
+    "dependencies": [
+      "BGS-TRACE-651",
+      "BGS-TRACE-1062",
+      "BGS-TRACE-1563",
+      "BGS-TRACE-1576"
+    ],
+    "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+    "evidence": [
+      "evidence/research/native_green_observability_and_delay/README.md"
+    ],
+    "verifiers": [
+      "computations/verification/verify_native_green_optimal_lie.py",
+      "computations/verification/verify_native_dark_escape_krylov.py"
+    ],
+    "boundary": "Exact finite log-free Herglotz/Clark probability equivalence for mesoscopic density, positive physical-coordinate monitor and seed transfer at arbitrary horizons; actual unconditional log-clock bound only. No native scaled early return bound.",
+    "state": "proved",
+    "external_dependencies": [],
+    "formalization": [
+      "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  {
+    "id": "BGS-TRACE-1600",
+    "title": "Literal N=41^33 Cartan transport and upper Palm tails",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+    "source": "mathematics/fixed-map/native_n33_cartan_transport_upper_palm_tails.md",
+    "dependencies": [
+      "BGS-TRACE-813",
+      "BGS-TRACE-825",
+      "BGS-TRACE-834",
+      "BGS-TRACE-1131"
+    ],
+    "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+    "evidence": [
+      "evidence/research/native_green_observability_and_delay/README.md"
+    ],
+    "verifiers": [
+      "computations/verification/verify_native_n33_cartan_upper_palm.py"
+    ],
+    "boundary": "True finite N=41^33 upper void and Palm second-moment transport using independent J100 common-seam matching; no extrapolation in n.",
+    "state": "proved",
+    "external_dependencies": [],
+    "formalization": [
+      "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  {
+    "id": "BGS-TRACE-1601",
+    "title": "Native rank-one phase delay and true time-Krylov vacuum noncollapse",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+    "source": "mathematics/fixed-map/native_rank_one_delay_krylov_vacuum_criterion.md",
+    "dependencies": [
+      "BGS-TRACE-1599",
+      "BGS-TRACE-1600",
+      "BGS-TRACE-1584",
+      "BGS-TRACE-651"
+    ],
+    "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+    "evidence": [
+      "evidence/research/native_green_observability_and_delay/README.md"
+    ],
+    "verifiers": [
+      "computations/verification/verify_native_n33_cartan_upper_palm.py",
+      "computations/verification/verify_native_dark_escape_krylov.py"
+    ],
+    "boundary": "Exact V noncollapse equivalences for physical Haar probe and temporal Gram, finite native layer and one-level estimates; actual infinite-tower condition remains open.",
+    "state": "proved",
+    "external_dependencies": [],
+    "formalization": [
+      "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  {
+    "id": "BGS-TRACE-1602",
+    "title": "Physical growing weak-bond surgery for circular Gibbs and void stability",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+    "source": "mathematics/fixed-map/native_weak_bond_void_resampling_stability.md",
+    "dependencies": [
+      "BGS-TRACE-755",
+      "BGS-TRACE-1601",
+      "BGS-TRACE-1584"
+    ],
+    "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+    "evidence": [
+      "evidence/research/native_green_observability_and_delay/README.md"
+    ],
+    "verifiers": [
+      "computations/verification/verify_native_green_optimal_lie.py"
+    ],
+    "boundary": "Physical Jacobi weak-bond growing surgery preserves bounded circular resampling and V in stated transport scales; no inferred native Gibbs invariance or absence of vacuum.",
+    "state": "proved",
+    "external_dependencies": [],
+    "formalization": [
+      "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  }
+]

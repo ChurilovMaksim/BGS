@@ -1,0 +1,884 @@
+[
+  {
+    "id": "BGS-FM-006",
+    "title": "Nonlinear bracket pressure growth and frozen-map linear-normalization boundary",
+    "state": "proved",
+    "ledger_status": "PROJECT PROOF + CHECKED PRIMARY EXTERNAL INPUTS + EXACT RATIONAL REGRESSION + AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "source": "mathematics/fixed-map/nonlinear_bracket_pressure.md",
+    "dependencies": [
+      "BGS-FM-001"
+    ],
+    "external_dependencies": [
+      "EXT-PESIN-1977",
+      "EXT-RUELLE-1978",
+      "EXT-PP-1990"
+    ],
+    "evidence": [
+      "archive/evidence/20260923/nonlinear_pressure_variance.json",
+      "record/audits/legacy_batch2_20261227/fm005007.md",
+      "evidence/executions/20261227/legacy_batch2/verify_legacy_fm005007.txt"
+    ],
+    "verifiers": [
+      "computations/verification/nonlinear_pressure_variance.py",
+      "computations/verification/verify_legacy_fm005007.py"
+    ],
+    "formalization": [
+      "formalization/Bgs/Fm005007Algebra.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "boundary": "Classical Anosov bracket norms for the exact nonlinear map and a perturbative coefficient; no effective remainder at fixed tau, nonlinear Riesz lower theorem, quantum joint traces, BGS law or external referee/priority determination. Independent 2026-12-27 review: Independent pressure/Gibbs estimate and dual form audit, Parry\u2013Pollicott primary locator rechecked; proof uses disjoint symbolic coding and periodic lifts. Exact Hessian/variance and Lean cone/form arithmetic only, Evertse primary source not freshly recovered."
+  },
+  {
+    "id": "BGS-FLOW-007",
+    "title": "Clock-to-Sine local limit for quadratic noise and obstruction to generic noise removal",
+    "state": "proved",
+    "ledger_status": "PROJECT PROOF + AUTHOR CHECK + FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "source": "mathematics/fixed-map/quadratic_noise_clock_limit.md",
+    "dependencies": [
+      "BGS-FLOW-004",
+      "BGS-FLOW-005"
+    ],
+    "external_dependencies": [
+      "EXT-FORRESTER-1996"
+    ],
+    "evidence": [
+      "archive/evidence/20260929/quadratic_noise_dynamics.json",
+      "archive/evidence/20260929/quadratic_noise_manifest.json",
+      "archive/evidence/20260929/quadratic_noise_clock.json",
+      "record/audits/legacy_batch3_20261227/flow005008.md",
+      "evidence/executions/20261227/legacy_batch3/replay_legacy_flow005008.txt"
+    ],
+    "verifiers": [
+      "computations/verification/quadratic_noise_dynamics.py",
+      "computations/verification/quadratic_noise_clock.py",
+      "computations/verification/replay_legacy_flow005008.py"
+    ],
+    "formalization": [],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "boundary": "Odd-dimensional clock start; phase-averaged weak local law at t->0, Nt->infinity. Dyson clock kernel is established prior work. No original-map universality or unbounded correlation-moment transfer. Independent 2026-12-27 review: Independent clock-to-Sine2 circular Dyson relaxation and exact kernel/alias normalization; Forrester primary formula rechecked. Not a frozen-map law."
+  },
+  {
+    "id": "BGS-FLOW-018",
+    "title": "Exact clock covariance, sharp signed pair relaxation and all-order critical noise law",
+    "state": "proved",
+    "ledger_status": "PROJECT PROOF + PRIOR CLOCK KERNEL + INDEPENDENT INTERNAL CHECK OF NEW IMPLICATIONS + FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "source": "mathematics/fixed-map/clock_structure_and_noise_scale.md",
+    "dependencies": [
+      "BGS-FLOW-007",
+      "BGS-FLOW-015",
+      "BGS-FLOW-016",
+      "BGS-FLOW-017",
+      "BGS-TRACE-007"
+    ],
+    "external_dependencies": [
+      "EXT-FORRESTER-1996",
+      "EXT-KT-2009"
+    ],
+    "boundary": "Odd-N Brownian clock start. Exact Fourier second moment, equal positive/negative mesh masses, uniform signed pair CUE bound 8/(Nt)^2 for Nt>=1; sharp joint leading measure delta_1+delta_-1-2delta_0 when Nt->infty,t->0. All fixed critical factorial/moment limits, synchronous ordered-lift matching robustness and small-noise clock preservation iff Nt->0. Original uncentered-chain annealed critical corollary retains 1/N<=t->0,t^2 log N->0 and one superpolynomial step sequence; no critical quenched or sub-1/N chain theorem. Exact noisy-clock Abel sign and coefficient, no time monotonicity. No actual frozen-map clock matching, actual signed-defect estimate, full BGS or priority certificate. Independent 2026-12-27 review: Independent exact odd-clock circular Brownian covariance and signed pair/critical noise law, 52 exact mesh mass identities; stochastic clock scope only.",
+    "evidence": [
+      "archive/evidence/executions/20261005/critical-noise/manifest.json",
+      "archive/evidence/executions/20261005/critical-noise/checks.json",
+      "archive/record/critical_noise_review_20261005.md",
+      "record/audits/legacy_batch3_20261227/flow017021.md",
+      "evidence/executions/20261227/legacy_batch3/replay_legacy_flow017021.txt"
+    ],
+    "verifiers": [
+      "computations/verification/clock_structure_and_heat_projection.py",
+      "computations/verification/replay_legacy_flow017021.py"
+    ],
+    "formalization": [],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  {
+    "id": "BGS-FM-018",
+    "title": "Actual Weyl-frequency coercivity, regularized singular gap and exact common-noise two-copy invariant space",
+    "state": "proved",
+    "ledger_status": "PROJECT PROOF + CHECKED EXTERNAL CLASSICAL MIXING + INHERITED FM-001/FM-006 + INDEPENDENT INTERNAL REVIEW + EXACT FINITE AND WOLFRAM CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "source": "mathematics/fixed-map/frozen_operator_transfer_coercivity.md",
+    "dependencies": [
+      "BGS-FM-001",
+      "BGS-FM-006"
+    ],
+    "external_dependencies": [
+      "EXT-PP-1990"
+    ],
+    "evidence": [
+      "archive/record/frozen_operator_transfer_review_20261006.md",
+      "archive/evidence/20261006/frozen_operator_transfer_contract.json",
+      "evidence/executions/20261006/operator-transfer/manifest.json",
+      "evidence/executions/20261006/operator-transfer/checks.json",
+      "archive/evidence/20261006/frozen_operator_transfer_wolfram.json",
+      "record/audits/legacy_batch3_20261227/fm014018.md",
+      "evidence/executions/20261227/legacy_batch3/replay_legacy_fm014018.txt"
+    ],
+    "verifiers": [
+      "computations/verification/frozen_operator_transfer_coercivity.py",
+      "computations/verification/frozen_operator_transfer_checks.wl",
+      "computations/verification/replay_legacy_fm014018.py"
+    ],
+    "formalization": [],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "boundary": "Unchanged actual odd-N map and fixed tau=10^-80. Whole growing Weyl-band twisted averages at T=floor(c log N), R=floor(N^gamma), complete traceless adjoint arcs, commutant frequency energy >=6R^2 and all-u singular gap min(1/(128T^2),(1-exp(-16uR^2))/8); constants/startup noneffective. Exact two-pair Gaussian realization gives massive quadratic block at microscopic source for u=N^-alpha, 0<alpha<1+2gamma. Fresh-step channel trace is not fixed-ensemble spectral ramp; equal mean adjoint channels need not determine nonlinear functionals or fourth spectral moments. Exact common-noise higher-copy channel retains noncommuting pair factors; at k=2 its entire peripheral sector is precisely identity/swap for each finite odd N>=3 and u>0, including composite N. No uniform reduced two-copy rate or full nonlinear integral control. Original signed Heisenberg statistic, higher factorial cancellation, deterministic noise removal, TRACE-005 and BGS remain OPEN. No world priority, external referee or analytic Lean certificate. Independent 2026-12-27 review: Independent O1\u2013O29 operator and holonomy bounds including primary Parry\u2013Pollicott proof review, 176800 exact modular Lie labels (programme-specific finite cases); no balanced tensor gap or fixed BGS limit."
+  },
+  {
+    "id": "BGS-TRACE-019",
+    "title": "Full-weight selected homoclinic coefficient and cyclic-family bound",
+    "state": "proved",
+    "ledger_status": "PROJECT PROOF + SEPARATE W/Q/EQ REVIEWS + INDEPENDENT INTERFACE AUDIT + EXACT FINITE CONTROLS; EXTERNAL CLASSICAL INPUTS EXPLICIT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "source": "mathematics/fixed-map/selected_weighted_coefficient.md",
+    "dependencies": [
+      "BGS-FM-001",
+      "BGS-TRACE-017",
+      "BGS-TRACE-018"
+    ],
+    "external_dependencies": [
+      "EXT-PP-1990",
+      "EXT-RUELLE-1978",
+      "EXT-MANE-1981"
+    ],
+    "proof_dependencies": [
+      "mathematics/fixed-map/physical_homoclinic_weights.md",
+      "mathematics/fixed-map/quantum_homoclinic_first_loop.md",
+      "mathematics/fixed-map/weighted_periodic_equidistribution.md",
+      "mathematics/fixed-map/exact_homoclinic_potential.md",
+      "mathematics/fixed-map/stationary_cyclic_residual.md"
+    ],
+    "evidence": [
+      "archive/record/selected_weighted_interface_review.md",
+      "archive/record/physical_homoclinic_weights_review.md",
+      "archive/record/quantum_homoclinic_first_loop_review.md",
+      "record/weighted_periodic_review.md",
+      "archive/record/weighted_support_promotion_mapping.json",
+      "archive/evidence/weighted_support_20261006/promotion_receipt.json",
+      "archive/record/stationary_cyclic_residual_review.md",
+      "record/audits/legacy_batch5_20261227/trace017023.md",
+      "evidence/executions/20261227/legacy_batch5/replay_legacy_trace017023.txt",
+      "record/audits/legacy_batch5_20261227/trace017019-closure.md",
+      "evidence/executions/20261227/legacy_batch5/trace017019-closure.txt"
+    ],
+    "verifiers": [
+      "computations/verification/weighted_periodic_support.py",
+      "computations/verification/exact_homoclinic.py",
+      "computations/verification/replay_legacy_trace017023.py"
+    ],
+    "formalization": [],
+    "manuscript": [
+      "manuscript/unified_sections/selected_weighted_coefficient.tex",
+      "manuscript/unified_sections/exact_homoclinic_potential.tex"
+    ],
+    "boundary": "Odd N, literal tau=10^-80, any fixed finite J>=0, fixed positive band a0<=m/N<=b0<=2: selected full-weight fixed-J V coefficient is O(N^-1/2). Its once-counted cyclic/negative family has at most2m members and contributes O(N^-1/2) at originalN^-2 compact-time normalization. U transfer is aggregate only, fixedJ>=2. No intrinsic orbitwise U observable. Complete complement, torsion/plateau mechanism, higher orders, TRACE-005 and BGS remain open. Supporting stationary-label decomposition removes disjoint cyclic and selected homoclinic ordered pairs exactly once; only unremoved torsion portions remain. Prior FM-021 position-path ramp is separately credited, with no family-identification claim. Independent 2026-12-27 review: Selected weighted coefficient, Q/locality/periodic transfer and W graph-transform numerical budgets independently rechecked, including physical leaf/implicit errors and H1\u2013H10, PP/Ruelle/Ma\u00f1\u00e9 primary/errata; not a full signed return theorem.",
+    "dependency_scope": "W physical area/half-density, Q paired quantum factor and positive mass, EQ norm-uniform changing test, summed absolute contour tails and cyclic bookkeeping are separately scoped. H1\u2013H10 are supporting exact stationary/homoclinic structure with inherited Fourier-method attribution; no multiplicative-gauge consequence."
+  },
+  {
+    "id": "BGS-TRACE-241",
+    "title": "Line K Lemma W1 (Weil bound over the orbit subgroup): for q prime, H = <l> subset F_q^* of order r and A, B in F_q not both 0, |sum_{h in H} e((Ah + B/h)/q)| <= 2 sqrt q (<= sqrt q if AB = 0); degeneracy criterion",
+    "source": "mathematics/fixed-map/lineK_harg_removal.md",
+    "dependencies": [
+      "BGS-TRACE-230"
+    ],
+    "boundary": "Scope: m = 3p, q != 7 prime, q | h_m, r = r(q) = ord_q(lambda) in {p, 3p} (BGS-TRACE-230), q == +-1 mod 8, sigma, sigmabar: O/q -> F_q, l = sigma(lambda), sigmabar(lambda) = l^-1, H = <l> of order r. [P-cite] For A, B in F_q not both 0: |sum_{h in H} e((Ah + B h^-1)/q)| <= 2 sqrt q, and <= sqrt q if AB = 0 (characters of F_q^* trivial on H detect H; each inner sum is a twisted Kloosterman sum bounded by 2 sqrt q (Weil, EXT-WEIL-1948) or, for AB = 0, a Gauss sum of modulus sqrt q (chi != 1) or -1 (chi = 1), giving ((e-1) sqrt q + 1)/e <= sqrt q, e = (q-1)/r). Application: for beta != 0 and gamma in O, sum_{i<r} e(Tr(gamma beta lambda^i)/q) is this sum with (A, B) = (sigma(gamma beta), sigmabar(gamma beta)); it is degenerate iff gamma beta == 0 mod q: for a unit beta iff gamma in qO (|N(gamma)| >= q^2), for isotropic beta in qbar minus 0 iff gamma in q (|N(gamma)| >= q). Conductor 7q: split i mod 3 (lambda has order 3 mod 7), <= 6 sqrt q with the same degeneracy condition at q. [N] instance check w1_weil_check.py (20 pairs (p, q), exhaustive over A, B; max ratio 1.19 binomial, 0.59 linear). Independent 2026-12-27 review: Imported Weil estimate and correct normalization; scope split prime.",
+    "state": "proved",
+    "ledger_status": "PAPER PROOF MODULO THE WEIL BOUND FOR TWISTED KLOOSTERMAN SUMS AND GAUSS SUMS (EXT-WEIL-1948; HYPOTHESES CHECKED BY THE AUTHOR AND THE REFEREE, PROOF OF THE CITED THEOREM NOT RE-VERIFIED) + FLOAT INSTANCE CHECK (w1_weil_check.py, REFEREE CONFIRMED) + INDEPENDENT REFEREE AUDIT (computations/verification/lineK/referee/REPORT.md; first round ACCEPT AFTER FIXES, DELTA READY TO INTEGRATE (K2 after W-F1, W-F2), DELTA2 READY (K2 after W-F7, applied at integration); fixes applied); INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "external_dependencies": [
+      "EXT-WEIL-1948"
+    ],
+    "evidence": [
+      "evidence/executions/20261031/lineK/receipt.json",
+      "record/audits/legacy_batch17_20261227/trace241247.md",
+      "evidence/executions/20261227/legacy_batch17/replay_legacy_trace241247_op_rational.txt"
+    ],
+    "verifiers": [
+      "computations/verification/lineK/K2/code/w1_weil_check.py",
+      "computations/verification/replay_legacy_trace241247_op_rational.py"
+    ],
+    "formalization": [],
+    "manuscript": []
+  },
+  {
+    "id": "BGS-TRACE-393",
+    "title": "Gaussian spectrum and global Gibbs deviations of the literal Hermitian edge operator",
+    "state": "proved",
+    "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT AND FINITE NUMERICAL REPLAY; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "source": "mathematics/fixed-map/physical_edge_operator_thermodynamics.md",
+    "dependencies": [
+      "BGS-TRACE-369",
+      "BGS-TRACE-374"
+    ],
+    "external_dependencies": [
+      "EXT-PP-1990",
+      "EXT-COELHO-PARRY-1990"
+    ],
+    "evidence": [
+      "evidence/executions/20261210/physical-edge-thermodynamics/README.md",
+      "record/audits/legacy_batch19_20261227/trace389395.md",
+      "evidence/executions/20261227/legacy_batch19/replay_legacy_trace389395_replay.txt"
+    ],
+    "verifiers": [
+      "computations/verification/replay_edge_tight_frame.py",
+      "computations/verification/replay_legacy_trace389395_replay.py"
+    ],
+    "formalization": [],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "boundary": "The original finite odd-dimensional family at fixed tau=10^-80. Empirical eigenvalues of the self-adjoint observable Birkhoff operator at logarithmic clock, not the unitary eigenphase law. Power-accurate coherent probability coupling and global real pressure comparison; scalar Gaussian with Berry\u2013Esseen, full and moderate deviations, eigenbasis diagonal upper bounds only, protected spectral extremes. The finite actual matrices do not certify an asymptotic; the 215-digit eigensolves are not interval arithmetic. Independent 2026-12-27 review: Observable spectrum at logarithmic scale, external thermodynamic inputs scoped."
+  },
+  {
+    "id": "BGS-TRACE-394",
+    "title": "Joint nondegenerate Gaussian, deviations, and rotation-set support for both physical edge quadratures",
+    "state": "proved",
+    "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT AND FINITE NUMERICAL REPLAY; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "source": "mathematics/fixed-map/physical_edge_joint_law.md",
+    "dependencies": [
+      "BGS-TRACE-393"
+    ],
+    "external_dependencies": [
+      "EXT-PP-1990",
+      "EXT-KACHKOVSKIY-SAFAROV-2015"
+    ],
+    "evidence": [
+      "evidence/executions/20261210/physical-edge-thermodynamics/README.md",
+      "record/audits/legacy_batch19_20261227/trace389395.md",
+      "evidence/executions/20261227/legacy_batch19/replay_legacy_trace389395_replay.txt"
+    ],
+    "verifiers": [
+      "computations/verification/replay_edge_joint_periodic_witness.py",
+      "computations/verification/replay_legacy_trace389395_replay.py"
+    ],
+    "formalization": [
+      "formalization/Bgs/EdgePressurePeriodicGuard.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "boundary": "The original two edge quadratures at fixed tau=10^-80, with power-accurate commuting approximants to their logarithmic Birkhoff operators, not a simultaneous diagonalization of the original propagator. Nondegenerate two-dimensional Gaussian, global and moderate deviation laws and Hausdorff convergence of joint support to the classical rotation set. Strict periodic separation via exact arithmetic; Lean covers that deterministic sign kernel only. No fixed-strength phase limit or signed Heisenberg-time cancellation. Independent 2026-12-27 review: Independent joint edge law using inherited estimates, not eigenphase law."
+  },
+  {
+    "state": "proved",
+    "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "id": "BGS-TRACE-592",
+    "title": "Exact shared original primitive shadows and a signed one-short-link kernel",
+    "source": "mathematics/fixed-map/physical_native_short_loop_overlap_and_signed_kernel.md",
+    "dependencies": [
+      "BGS-FM-001",
+      "BGS-FM-006"
+    ],
+    "external_dependencies": [
+      "EXT-PP-1990"
+    ],
+    "evidence": [
+      "evidence/executions/20261212/native-short-loop/README.md",
+      "record/audits/legacy_batch33_20261227/trace592598.md",
+      "evidence/executions/20261227/legacy_batch33/replay_legacy_trace592598_independent_guards.txt"
+    ],
+    "verifiers": [
+      "computations/verification/replay_native_short_loop_overlap.py",
+      "computations/verification/replay_legacy_trace592598_independent_guards.py"
+    ],
+    "formalization": [],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "boundary": "Original fixed coupling, a prescribed marked interleaved reconnection at Heisenberg clocks, with the three stated long arcs. Exact double/triple shadow equality when the two short strips track; the signed excess depends on the window. No unrestricted once-counting, net form factor or Sine2 law. Independent 2026-12-27 review: Shared primitive shadows and signed one-short-link kernel; marked schedules only."
+  },
+  {
+    "state": "proved",
+    "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "id": "BGS-TRACE-593",
+    "title": "Uniform physical fourth-power probability for two encounters",
+    "source": "mathematics/fixed-map/physical_native_two_encounter_gibbs_bound.md",
+    "dependencies": [
+      "BGS-FM-001",
+      "BGS-FM-006"
+    ],
+    "external_dependencies": [
+      "EXT-PP-1990"
+    ],
+    "evidence": [
+      "evidence/executions/20261212/native-two-short-links/README.md",
+      "record/audits/legacy_batch33_20261227/trace592598.md",
+      "evidence/executions/20261227/legacy_batch33/replay_legacy_trace592598_independent_guards.txt"
+    ],
+    "verifiers": [
+      "computations/verification/replay_native_gibbs_stopping_control.py",
+      "computations/verification/replay_legacy_trace592598_independent_guards.py"
+    ],
+    "formalization": [],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "boundary": "Two independent area starting points of the stated pinched classical map, for all unequal integer lags, and equal lag outside the genuine close pass. No quantum or signed assertion. Independent 2026-12-27 review: Physical independent-point two-encounter bound, including unequal overlapping lags and strict stopping count."
+  },
+  {
+    "state": "proved",
+    "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "id": "BGS-TRACE-594",
+    "title": "Absolute Heisenberg bound for two short physical interleaved links",
+    "source": "mathematics/fixed-map/physical_native_two_short_links_absolute_bound.md",
+    "dependencies": [
+      "BGS-TRACE-593",
+      "BGS-TRACE-592"
+    ],
+    "external_dependencies": [
+      "EXT-PP-1990"
+    ],
+    "evidence": [
+      "evidence/executions/20261212/native-two-short-links/README.md",
+      "record/audits/legacy_batch33_20261227/trace592598.md",
+      "evidence/executions/20261227/legacy_batch33/replay_legacy_trace592598_independent_guards.txt"
+    ],
+    "verifiers": [
+      "computations/verification/replay_native_cyclic_marked_blocks.py",
+      "computations/verification/replay_legacy_trace592598_independent_guards.py"
+    ],
+    "formalization": [],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "boundary": "Original fixed map and two short links with separated exterior gaps. Absolute O(N) per fixed lag pair and O(N log^2 N) over the logarithmic range at fixed microscopic width. For distinct orbits the equal-lag synchronous close pass is automatically absent; otherwise it is excluded. No signed form factor or Sine2 law. Independent 2026-12-27 review: Absolute Heisenberg bound per prescribed short-link schedule; relative Gibbs weights and nontrivial target exclusion."
+  },
+  {
+    "state": "proved",
+    "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "id": "BGS-TRACE-623",
+    "title": "Transverse pair density, asynchronous Poisson marks, and the Weibull encounter radius",
+    "source": "mathematics/fixed-map/physical_native_transverse_pair_zoom_weibull.md",
+    "dependencies": [
+      "BGS-TRACE-614",
+      "BGS-TRACE-617",
+      "BGS-TRACE-619",
+      "BGS-TRACE-620"
+    ],
+    "external_dependencies": [
+      "EXT-PP-1990",
+      "EXT-POPESCU-2023"
+    ],
+    "evidence": [
+      "evidence/executions/20261212/native-transverse-pair-zoom-weibull/README.md",
+      "record/audits/legacy_batch35_20261227/trace620626.md",
+      "evidence/executions/20261227/legacy_batch35/replay_legacy_trace620626_replay.txt"
+    ],
+    "verifiers": [
+      "computations/verification/replay_native_transverse_pair_zoom_weibull.py",
+      "computations/verification/replay_native_transverse_pair_pressure_constants.py",
+      "computations/verification/replay_legacy_trace620626_replay.py"
+    ],
+    "formalization": [],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "boundary": "Actual original map in the normalized absolute rooted pair law. A nonlattice pair zoom gives the limiting transverse density and a positive fixed constant for the asynchronous Weibull minimum and independent Poisson starts by mark length. A separate sparse matching profile is included. No raw signed sum, microscopic quantum-gap law, or universality claim. Independent 2026-12-27 review: Transverse pair density and critical Weibull via asynchronous marked Poisson clusters.",
+    "proof_dependencies": [
+      "mathematics/fixed-map/physical_native_asynchronous_poisson_clusters.md"
+    ]
+  },
+  {
+    "id": "BGS-TRACE-848",
+    "title": "Signed linearization and resonance compensation for the physical orbit phase",
+    "state": "proved",
+    "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC COMPARISON WITH INDEPENDENT INTERNAL AUDIT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "source": "mathematics/fixed-map/physical_native_feedback_linear_and_raw_resonance.md",
+    "dependencies": [
+      "BGS-TRACE-115",
+      "BGS-TRACE-410",
+      "BGS-TRACE-416",
+      "BGS-TRACE-625",
+      "BGS-TRACE-765",
+      "BGS-TRACE-779",
+      "BGS-TRACE-802",
+      "BGS-TRACE-827",
+      "BGS-TRACE-828",
+      "BGS-TRACE-847"
+    ],
+    "external_dependencies": [
+      "EXT-PP-1990"
+    ],
+    "evidence": [
+      "evidence/research/native_signed_feedback_raw_resonance/README.md",
+      "record/audits/legacy_batch53_20261227/trace844850.md",
+      "evidence/executions/20261227/legacy_batch53/replay_legacy_trace844850_replay.txt"
+    ],
+    "verifiers": [
+      "computations/verification/replay_bgs_native_signed_feedback_exact.py",
+      "computations/verification/replay_legacy_trace844850_replay.py"
+    ],
+    "formalization": [],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "boundary": "At fixed coupling on the original quantized map, the exact graph energy has bounded-parameter signed linearization with remainder O(N/(log N)^2), and the same bound on its second derivative. The genuine feedback responds with exponentially large opposite signs on suitably thin raw action-difference arcs near zero and one half, where the conditional centered mark obeys a nondegenerate Gaussian law. The unmasked first derivative, additive removal and the limit 8/3 remain open. Independent 2026-12-27 review: Actual signed linearization/Hessian and resonance compensation; signed variation unresolved."
+  },
+  {
+    "id": "BGS-TRACE-1268",
+    "title": "Positive Gibbs-measure trapped-center moving monitored logarithmic escape and classical weighted recurrence",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "source": "mathematics/fixed-map/native_positive_trapped_measure_moving_monitored_gate_fclt.md",
+    "dependencies": [
+      "BGS-TRACE-1259",
+      "BGS-TRACE-1261",
+      "BGS-TRACE-1265"
+    ],
+    "dependency_scope": "Independent audits of four-dimensional functional CLT, fixed-corner nondegenerate covariance, uniform moving exact spectral distance projectors, uncertainty and Bessel packing, and primary Melbourne\u2013Nicol and Parry\u2013Pollicott theorem hypotheses passed (Literature, Pell).",
+    "evidence": [
+      "evidence/research/native_positive_trapped_measure_moving_monitored_gate_fclt/README.md",
+      "record/audits/legacy_batch80_20261227/trace12641270.md",
+      "evidence/executions/20261227/legacy_batch80/replay_legacy_trace12641270_check.txt"
+    ],
+    "verifiers": [
+      "computations/verification/replay_legacy_trace12641270_check.py"
+    ],
+    "boundary": "Actual Haar-induced and symmetric half-pressure Gibbs trapped-center sets have positive measure at least 1/4\u2212\u03b5, each with a separate moving monitored quantum gate of norm \u2264sqrt(1\u2212c/log\u00b3N); union rank polynomial and classical Gibbs avoidance decays exp(\u2212cm/log N). No coherent-union quantum contraction or distribution assumption on arbitrary states. Independent 2026-12-27 review: Positive Gibbs trapped-center monitored escape and weighted recurrence, exact scope.",
+    "state": "proved",
+    "external_dependencies": [
+      "EXT-MELBOURNE-NICOL-2009-VECTOR-ASIP",
+      "EXT-PP-1990"
+    ],
+    "formalization": [],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  {
+    "id": "BGS-TRACE-1410",
+    "title": "Weak Gaussian whole-spectrum angular matching and polynomial radial concentration",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "source": "mathematics/fixed-map/native_weak_gaussian_bulk_spectral_matching_radial_large_deviation_count.md",
+    "dependencies": [
+      "BGS-TRACE-393",
+      "BGS-TRACE-1268",
+      "BGS-TRACE-1382",
+      "BGS-TRACE-1399",
+      "BGS-TRACE-1405",
+      "BGS-TRACE-1409"
+    ],
+    "dependency_scope": "Independent reciprocal PASS of exact logarithmic Egorov and positive coherent-frame convex rank cap with product Gibbs pressure/exponential deviations, finite cohomological similarity O(s\u00b2L), near-unitary logdet Schur departure and self-contained normal spectral matching, actual invariant Schur subspace Gram determinant and projection trace-distance telescope. Existing reviewed Gibbs and mixing hypotheses retained.",
+    "evidence": [
+      "evidence/research/native_weak_gaussian_bulk_spectral_matching_radial_large_deviation_count/README.md",
+      "record/audits/legacy_batch87_20261227/trace14041410.md",
+      "evidence/executions/20261227/legacy_batch87/replay_legacy_trace14041410_replay.txt"
+    ],
+    "verifiers": [
+      "computations/verification/replay_legacy_trace14041410_replay.py"
+    ],
+    "boundary": "For actual weak physical Gaussian operator T_s=e^{-s(ad A)^2}Q, s log N\u21920, deterministic logarithmic cohomological averaging and near-unitary spectral matching yield full algebraic eigenvalue matched RMS error O(s/sqrt(log N)+s\u00b2 log N) after common radial rescaling by exp(s mu), mu=2var(g). Every fixed relative radial deviation has count O(N^{2\u2212delta}) by actual doubled Gibbs large deviations and invariant-subspace Gram determinant, and angular RMS is o(1/N) at s=gamma_N/N with gamma_N=o(sqrt(log N)). These are global population estimates on N\u00b2 eigenvalues and do not control the microscopic count near zero, zero-noise transfer, or original canonical statistic. Independent 2026-12-27 review: Weak Gaussian whole-spectrum angular matching and radial population RMS, no local count.",
+    "state": "proved",
+    "external_dependencies": [
+      "EXT-PP-1990",
+      "EXT-BRESSAUD-LIVERANI-2002-MIXING"
+    ],
+    "formalization": [],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  {
+    "id": "BGS-TRACE-1414",
+    "title": "Critical weak-noise localized trace transfer on balanced actual Floquet pair relations",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "source": "mathematics/fixed-map/native_critical_weak_noise_localized_trace_transfer_balanced_pairs.md",
+    "dependencies": [
+      "BGS-TRACE-1356",
+      "BGS-TRACE-1386",
+      "BGS-TRACE-1399",
+      "BGS-TRACE-1405",
+      "BGS-TRACE-1409",
+      "BGS-TRACE-1410",
+      "BGS-FM-008"
+    ],
+    "dependency_scope": "Independent reciprocal PASS of good-row spectral-arc escape, variation of constants, geometric reference damping and all-clock telescoping, rank-N stationary and balanced-relation trace transfer. Localized conclusion does not bound the full spectral statistic.",
+    "evidence": [
+      "evidence/research/native_critical_weak_noise_localized_trace_transfer_balanced_pairs/README.md",
+      "record/audits/legacy_batch87_20261227/trace14111417.md",
+      "evidence/executions/20261227/legacy_batch87/replay_legacy_trace14111417_replay.txt"
+    ],
+    "verifiers": [
+      "computations/verification/replay_legacy_trace14111417_replay.py"
+    ],
+    "boundary": "Density-one good actual Floquet rows yield rank-N stationary and balanced pair-relation critical Gaussian transfer with relative Hilbert-Schmidt and trace error o(rank); this includes actual cyclic adjacent-angle matching. At any s log N\u21920 the uncompensated comparison holds for all clocks. The bad-label degree and complete unmarked microscopic pair measure remain uncontrolled; no compensated all-clock statement is made. Independent 2026-12-27 review: Critical weak-noise transfer on rank-N balanced actual pair relations and good rows; no full unmarked pair measure.",
+    "state": "proved",
+    "external_dependencies": [
+      "EXT-PP-1990",
+      "EXT-BRESSAUD-LIVERANI-2002-MIXING"
+    ],
+    "formalization": [],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  {
+    "id": "BGS-TRACE-1483",
+    "title": "Conjugacy-digit near-sharp pressure-zero dephasing and joint marks on near-complete source windows",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "source": "mathematics/fixed-map/native_conjugacy_digit_near_sharp_pressure_dephasing.md",
+    "dependencies": [
+      "BGS-FM-001",
+      "BGS-TRACE-765",
+      "BGS-TRACE-1132",
+      "BGS-TRACE-1133",
+      "BGS-TRACE-1137",
+      "BGS-TRACE-1141",
+      "BGS-TRACE-1148",
+      "BGS-TRACE-1478",
+      "BGS-TRACE-1482"
+    ],
+    "dependency_scope": "Independent audit PASS of real auxiliary exact renorm compactness, small Weyl displacement near-isometry, bounded integer digit rounding and cyclic Green periodization, global Holder conjugacy, Fourier/Jackson shell estimate, all-mode analytic multiplier and actual charge bound c/ell, explicit lattice packing and geometric r<=m/15 extension, uniform relative phase and additive Erd\u0151s\u2013Tur\u00e1n discrepancy, arbitrary joint cell-mask smoothing/Parseval with strict margins. Primary finite discrepancy theorem reviewed; finite cyclic convolution, rational-vector and weighted probability steps only are linked to Lean.",
+    "evidence": [
+      "evidence/research/native_conjugacy_digit_near_sharp_pressure_dephasing/README.md",
+      "record/audits/legacy_batch90_20261227/trace14811487.md",
+      "evidence/executions/20261227/legacy_batch90/replay_legacy_trace14811487_replay.txt"
+    ],
+    "verifiers": [
+      "computations/verification/replay_legacy_trace14811487_replay.py"
+    ],
+    "boundary": "For the literal source map with periods comparable to N, real packet renormalization and bounded hyperbolic conjugacy digits give near-sharp pressure-zero charged action decay rate gamma=(log lambda)/2-0.01; common conjugacy Holder exponent beta=0.98. Corrected charges 1<=|q|<=N and principal charges in the stated exponential prefactor corridor are controlled. Explicit corrected primitive library extends to all odd auxiliary periods r<=m/15 with full signed deletion costing o(1) from physical canonical energy and exponential unsigned mass. Exponentially fine structural rectangles have relative charged phase decay; arbitrary joint bounded hard marks of fixed source windows, including one contiguous 98% window, have exponentially small signed pressure-zero average under strict stated exponent margins. This is not a full chronology, zero-charge or unmarked half-density trace estimate. Independent 2026-12-27 review: Conjugacy-digit near-sharp dephasing and joint near-complete source windows; retained charge conditions.",
+    "state": "proved",
+    "external_dependencies": [
+      "EXT-ERDOS-TURAN-1948-DISCREPANCY",
+      "EXT-PP-1990"
+    ],
+    "formalization": [
+      "formalization/Bgs/NativePeriodicConvolutionL1.lean",
+      "formalization/Bgs/NativeCatLatticeIndependence.lean",
+      "formalization/Bgs/AnalyticLabelPartition.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  {
+    "id": "BGS-TRACE-1484",
+    "title": "Local seam factorization and cancellation of growing unbalanced partner families",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "source": "mathematics/fixed-map/native_growing_multiblock_unbalanced_pair_factorization.md",
+    "dependencies": [
+      "BGS-TRACE-765",
+      "BGS-TRACE-599",
+      "BGS-TRACE-768",
+      "BGS-TRACE-1141",
+      "BGS-TRACE-1148",
+      "BGS-TRACE-1478",
+      "BGS-TRACE-1479"
+    ],
+    "dependency_scope": "Independent audit PASS exact isolated bracket and seam phase reference, uniform joint Holder defects of log unstable/feedback and straight physical connector comparison, residual relative O(Nm exp(-c d_min)) with positive C^k cost, unique C primitive and cross-duration/cut no-slide proof, conditional independent set, exact root and schedule counts, unsigned lower. Partial Lean finite product summation and matched common phase factorization only.",
+    "evidence": [
+      "evidence/research/native_growing_multiblock_unbalanced_pair_factorization/README.md",
+      "record/audits/legacy_batch90_20261227/trace14811487.md",
+      "evidence/executions/20261227/legacy_batch90/replay_legacy_trace14811487_replay.txt"
+    ],
+    "verifiers": [
+      "computations/verification/replay_legacy_trace14811487_replay.py"
+    ],
+    "boundary": "For genuine corrected primitive ordered pairs built from k distinct doubled source blocks on each shore and one macroscopic-in-block shared loop, k<=N^(1/3), d approximately N/k, exact local seam phase, amplitude and feedback factorization permits independent charged-block integration conditional on neighboring roots. The entire once-counted selected signed contribution is O(exp(-c N^(2/3))), with factorized main term exp(-cN) and subexponential geometric/bad-source error. Growing k proportional to log N yields unsigned selected subtotal at least c N^(3/2)/log\u00b2N. This is an actual corrected selected ordered-pair sector, not deletion of arbitrary target interactions or the full unmarked sum. Independent 2026-12-27 review: Local seam factorization and growing unbalanced partner deletion, selected signed class.",
+    "state": "proved",
+    "external_dependencies": [
+      "EXT-PP-1990"
+    ],
+    "formalization": [
+      "formalization/Bgs/NativeConditionalProductSums.lean",
+      "formalization/Bgs/NativeMatchedLoopFactorization.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  {
+    "id": "BGS-TRACE-1485",
+    "title": "Balanced primitive permutation pairs with no long self-tracks and full seam telescope for variable lengths",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "source": "mathematics/fixed-map/native_balanced_noselftrack_permutations_full_seam_telescope.md",
+    "dependencies": [
+      "BGS-TRACE-599",
+      "BGS-TRACE-765",
+      "BGS-TRACE-772",
+      "BGS-TRACE-1141",
+      "BGS-TRACE-1482",
+      "BGS-TRACE-1484"
+    ],
+    "dependency_scope": "Independent PASS of two-axis fixed color boxes and exact .90 delta threshold run recovery, primitive even-clock geometry, label/cyclic multiplicities, connector sign and nonzero conditional derivative, uniform weighted periodic law and entropy. Independent PASS of exact U_f/S_f endpoint-tail telescope for arbitrary Holder f, bounded joint-mark regularity and exact imaginary feedback, all stable coordinates factor, variable lengths and recovered cuts, signed entropy/unsigned lower. Partial Lean permutation reindexing seam telescope and finite product sums. No assertion global balance of all pairs.",
+    "evidence": [
+      "evidence/research/native_balanced_noselftrack_permutations_full_seam_telescope/README.md",
+      "record/audits/legacy_batch90_20261227/trace14811487.md",
+      "evidence/executions/20261227/legacy_batch90/replay_legacy_trace14811487_replay.txt"
+    ],
+    "verifiers": [
+      "computations/verification/replay_legacy_trace14811487_replay.py"
+    ],
+    "boundary": "For growing balanced partner cycles of distinct primitive source blocks used once on each shore with different successor/predecessor geometry, exact maximal threshold runs recover cuts and exclude long within-target self-tracks. The full corrected seam endpoint potential telescopes for every Holder defect, giving conditional stable-coordinate factorization of amplitude and exact feedback as well as action phase. Variable source lengths in windows |d_i-floor(m/k)|<=N^eta, eta<beta/2, k proportional to log N, retain primitive targets including even clocks, exact once counting, and yield signed selected canonical contribution O(exp(-c log\u00b2N)) despite unsigned lower exp(c\u2032 log\u00b2N). This addresses a genuinely no-repeat partner sector; free length compositions, shared adjacency, near-stationary seam geometry and arbitrary generic pairs remain open. Independent 2026-12-27 review: Balanced primitive permutation pairs no long self-tracks and variable-length seam telescope.",
+    "state": "proved",
+    "external_dependencies": [
+      "EXT-PP-1990"
+    ],
+    "formalization": [
+      "formalization/Bgs/BalancedSeamTelescope.lean",
+      "formalization/Bgs/NativeConditionalProductSums.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  {
+    "id": "BGS-TRACE-1486",
+    "title": "Local kernel-cycle cancellation beyond all free-duration entropy of balanced partner pairs",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "source": "mathematics/fixed-map/native_balanced_kernel_all_free_durations.md",
+    "dependencies": [
+      "BGS-TRACE-599",
+      "BGS-TRACE-765",
+      "BGS-TRACE-1141",
+      "BGS-TRACE-1484",
+      "BGS-TRACE-1485",
+      "BGS-TRACE-772"
+    ],
+    "dependency_scope": "Independent audit PASS of tangent-ratio amplitude, exact cancellation of area Jacobians, C^(.75) positive mixed density, rough/smooth decomposition, hard endpoint expansion and opposite-vertex second integration, including parallel-edge two-variable cycles. Exact schedule counting independently verified; finite power/graph arithmetic replay in default and optimized Python. Partial Lean finite entropy and exponent inequalities, not kernel estimates.",
+    "evidence": [
+      "evidence/research/native_balanced_kernel_all_free_durations/README.md",
+      "record/audits/legacy_batch90_20261227/trace14811487.md",
+      "evidence/executions/20261227/legacy_batch90/replay_legacy_trace14811487_replay.txt"
+    ],
+    "verifiers": [
+      "computations/verification/replay_native_balanced_area_entropy.py",
+      "computations/verification/replay_legacy_trace14811487_replay.py"
+    ],
+    "boundary": "For the literal corrected map and separated common-source balanced partners with independent u/s colors, every allowed integer duration composition of m and no common successor edge, k=3 to N^(1/3), d_i>=ceil(N^(2/3)/4), is included. Exact physical kernel amplitude and feedback, hard interval endpoint expansion, a second nonstationary boundary integration and alternating cycle Schatten estimates give C^k N^(-(1+.001)k) for each local integral. Exact binomial times factorial count pays N-per-root entropy. The complete selected signed subtotal is o(1), the growing k>=log N subunion is exponentially small in log\u00b2N, and unsigned mass is at least exp(c N^(1/3) log N). This is a true selected corrected ordered pair family, not the generic complement. Independent 2026-12-27 review: Local kernel-cycle cancellation beyond free-duration entropy for selected balanced partners, registered exact guards.",
+    "state": "proved",
+    "external_dependencies": [
+      "EXT-PP-1990"
+    ],
+    "formalization": [
+      "formalization/Bgs/FreeDurationEntropy.lean",
+      "formalization/Bgs/WeightedConvolutionGuard.lean",
+      "formalization/Bgs/BalancedSeamTelescope.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  {
+    "id": "BGS-TRACE-1487",
+    "title": "Intrinsic anisotropic balanced cancellation at every polynomial symplectic area",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "source": "mathematics/fixed-map/native_balanced_mesoscopic_symplectic_area_deletion.md",
+    "dependencies": [
+      "BGS-TRACE-599",
+      "BGS-TRACE-765",
+      "BGS-TRACE-1485",
+      "BGS-TRACE-1486",
+      "BGS-TRACE-772",
+      "BGS-TRACE-1141"
+    ],
+    "dependency_scope": "Independent double PASS of intrinsic chart same-leaf transitions, exact rational threshold margins, physical shadowing and source good-run recovery, disjoint center uniqueness, uniform hard kernel rescaling, schedule entropy and parity-cycle factorial lower bound. Independent PASS of flat critical compact-area conditional integration, strict canonical ratio and uniform small/compact/large split. Partial Lean finite scale normalization and rational margins; exact finite regression only for the margins and combinatorics.",
+    "evidence": [
+      "evidence/research/native_balanced_mesoscopic_symplectic_area_deletion/README.md",
+      "record/audits/legacy_batch90_20261227/trace14811487.md",
+      "evidence/executions/20261227/legacy_batch90/replay_legacy_trace14811487_replay.txt"
+    ],
+    "verifiers": [
+      "computations/verification/replay_native_balanced_area_entropy.py",
+      "computations/verification/replay_legacy_trace14811487_replay.py"
+    ],
+    "boundary": "For arbitrary polynomially bounded stable and unstable root scales a_N,b_N in the stated intrinsic chart and common disjoint center families, exact threshold runs recover roots and cuts independent of aspect ratio. With M=N a_N b_N to infinity and log N<=k<=N^(1/3), rescaled hard kernel times physical volume pays duration entropy, leaving superpolynomially small signed union and unsigned mass at least k^(-C)(cM)^k at one center. At M tending to zero the same growing-k family is absolutely negligible. For compact M the normalized density is asymptotically flat, exact separate conditional Fourier integrations give .0068/N per root and exact schedule ratio 119/400; hence the full selected common-scale union has signed O(N^(-1/5)) uniformly over arbitrary polynomial scales, without M convergence. Overlapping centers, different scales in one union, small k and arbitrary partner geometries remain open. Independent 2026-12-27 review: Intrinsic polynomial symplectic area balanced cancellation, disjoint common centers and k\u2265logN.",
+    "state": "proved",
+    "external_dependencies": [
+      "EXT-PP-1990"
+    ],
+    "formalization": [
+      "formalization/Bgs/FreeDurationEntropy.lean",
+      "formalization/Bgs/WeightedConvolutionGuard.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  {
+    "id": "BGS-TRACE-1504",
+    "title": "Relative positive translated root law for arbitrary marked interior products with endpoint logarithmic gaps",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "source": "mathematics/fixed-map/native_relative_translated_root_interior_positive_law.md",
+    "dependencies": [
+      "BGS-TRACE-594",
+      "BGS-TRACE-1099",
+      "BGS-TRACE-1496",
+      "BGS-TRACE-1501",
+      "BGS-TRACE-1503"
+    ],
+    "dependency_scope": "Independent PASS exact cyclic seam Green derivative and relative density sup/Lip bounds, long single padded interior word multiplicative approximation, length-uniform endpoint word mixing, relative Fourier/Jackson smoothing and polynomial endpoint gaps. Does not infer signed half-density or generic quartet interference.",
+    "evidence": [
+      "evidence/research/native_relative_translated_root_interior_positive_law/README.md",
+      "record/audits/legacy_batch93_20261227/trace15021508.md",
+      "evidence/executions/20261227/legacy_batch93/replay_legacy_trace15021508_replay.txt"
+    ],
+    "verifiers": [
+      "computations/verification/replay_legacy_trace15021508_replay.py"
+    ],
+    "boundary": "For actual translated closure fibres and any positive interior product of up to m date marks with polynomial log-Lipschitz constants, all mark dates in [J,m-J], J at least C log N, translated marked pushforward density is uniformly its exact Haar mean times 1+O(N^-A), for any fixed chosen A after increasing gap constant. No mutual internal separation is needed. Cyclic branch derivative and relative normalized density bounds avoid dividing by exponentially small word mass; one padded interior word and endpoint relative mixing control Fourier modes. This is a true positive relative baseline, not a signed four-distinct closure. Independent 2026-12-27 review: Relative positive translated-root law for marked interior products with endpoint log gaps, thermodynamic input.",
+    "state": "proved",
+    "external_dependencies": [
+      "EXT-PP-1990"
+    ],
+    "formalization": [
+      "formalization/Bgs/NativeConditionalProductSums.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  {
+    "id": "BGS-TRACE-1505",
+    "title": "Ratio-free unit raw coverage for all long-track relative cycle lengths",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "source": "mathematics/fixed-map/native_ratio_free_all_cycle_raw_coverage.md",
+    "dependencies": [
+      "BGS-TRACE-599",
+      "BGS-TRACE-765",
+      "BGS-TRACE-773",
+      "BGS-TRACE-794",
+      "BGS-TRACE-1494",
+      "BGS-TRACE-1499",
+      "BGS-TRACE-1502",
+      "BGS-TRACE-1483",
+      "BGS-TRACE-1501"
+    ],
+    "dependency_scope": "Double independent PASS ratio-free anchor minimum pure unstable variable, uniform fixed-radius amplification for dominant edges, tiny A/v precision/tie collars, integer ceiling phase row, exact slot unit inclusion. Double PASS maximum radial extension, pairwise edgewise covariance avoids q\u00b2\u03b4 accumulation, correct small/large q split and independent center entropy. Partial finite entropy/threshold arithmetic only.",
+    "evidence": [
+      "evidence/research/native_ratio_free_all_cycle_raw_coverage/README.md",
+      "record/audits/legacy_batch93_20261227/trace15021508.md",
+      "evidence/executions/20261227/legacy_batch93/replay_legacy_trace15021508_replay.txt"
+    ],
+    "verifiers": [
+      "computations/verification/replay_legacy_trace15021508_replay.py"
+    ],
+    "boundary": "A true single-source long-track weighted envelope with exact integer phase areas has vanishing signed subtotal and unit coverage of all specified buffered raw K/sqrt(N)-close relinkings for every reduced relative cycle length 2<=q<=k<=N^(1/3), with no lower bound on unstable gap ratios. Pure-unstable bare-conjugacy minimum gap selects the omitted anchor invariantly; maximum retained radial gap exit replaces summed perimeter so actual chart span is O(q delta)=o(1), with exact duplicate shift recovery by pairwise covariance. Tiny rows use normalized natural fractional caps and geometric entropy; large rows use ceiling integer periods and signed mixed-density gain, with short-cycle at least two retained large edges and long-cycle entropy absorbing independent center count. The raw subset alone need not cancel, nor is arbitrary non-close geometry or full V covered. Independent 2026-12-27 review: Ratio-free unit raw coverage for every long-track relative cycle type, no complete signed cancellation.",
+    "state": "proved",
+    "external_dependencies": [
+      "EXT-PP-1990"
+    ],
+    "formalization": [
+      "formalization/Bgs/MaxRadialStationaryFinite.lean",
+      "formalization/Bgs/AllCoordinatePeriodFinite.lean",
+      "formalization/Bgs/FreeDurationEntropy.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  {
+    "id": "BGS-TRACE-1507",
+    "title": "Core-word marker uniqueness and signed symbolic transfer for logarithmic long-track relinking",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "source": "mathematics/fixed-map/native_core_good_logarithmic_track_matching.md",
+    "dependencies": [
+      "BGS-TRACE-594",
+      "BGS-TRACE-765",
+      "BGS-TRACE-1494",
+      "BGS-TRACE-1501",
+      "BGS-TRACE-1502",
+      "BGS-TRACE-1505"
+    ],
+    "dependency_scope": "Independent PASS padded cut/core gaps and conservative marker predicate, bidirectional unique correspondence via marker overlap and exclusion length, cyclic order/offset/slide compatibility, primitive output, positive core grouping in exact symbolic signed residual expansion and logarithmic gap budget. Physical finite-shadow summable local expansion is outstanding.",
+    "evidence": [
+      "evidence/research/native_core_good_logarithmic_track_matching/README.md",
+      "record/audits/legacy_batch93_20261227/trace15021508.md",
+      "evidence/executions/20261227/legacy_batch93/replay_legacy_trace15021508_replay.txt"
+    ],
+    "verifiers": [
+      "computations/verification/replay_legacy_trace15021508_replay.py"
+    ],
+    "boundary": "For relinking tracks of a single actual primitive source with minimum durations sufficiently large C log N, a conservative marker-goodness condition on the interior core words only replaces global forbidden self-track tests. Long marker intersections force unique mutual track correspondence and equal cycle-wise cut slides, giving primitive/distinct and once-counted geometry under the stipulated local exit conditions. All core words form one arbitrary positive group separated from cut words by logarithmic gaps, so local signed cyclic Gibbs residual expansion retains untouched cycle cancellation and gives the exact cylindrical symbolic signed estimate. Physical finite-shadow errors and continuous observable/cutoff corrections at logarithmic track durations are not controlled by this result, and no physical o(1) short-track sum or full residual is inferred. Independent 2026-12-27 review: Core-word marker uniqueness and signed symbolic transfer; abstract symbolic only.",
+    "state": "proved",
+    "external_dependencies": [
+      "EXT-PP-1990"
+    ],
+    "formalization": [
+      "formalization/Bgs/MixedCycleEntropy.lean",
+      "formalization/Bgs/NativeConditionalProductSums.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  {
+    "id": "BGS-TRACE-1508",
+    "title": "Signed physical cancellation for logarithmic primitive transposition tracks",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "source": "mathematics/fixed-map/native_log_track_transposition_local_analytic_gibbs_cancellation.md",
+    "dependencies": [
+      "BGS-TRACE-765",
+      "BGS-TRACE-1494",
+      "BGS-TRACE-1505",
+      "BGS-TRACE-1507",
+      "BGS-TRACE-1501",
+      "BGS-TRACE-1496",
+      "BGS-TRACE-599"
+    ],
+    "dependency_scope": "Dual independent analytic PASS on actual local Green and holonomy localization, mixed Cauchy differences and padded-word compatibility, exact radial flux, primitive marker multiplicity, signed mixed Gibbs residual and unsigned lower bound; finite Lean duration/entropy steps only.",
+    "evidence": [
+      "evidence/research/native_log_track_transposition_local_analytic_gibbs_cancellation/README.md",
+      "record/audits/legacy_batch93_20261227/trace15021508.md",
+      "evidence/executions/20261227/legacy_batch93/replay_legacy_trace15021508_replay.txt"
+    ],
+    "verifiers": [
+      "computations/verification/replay_legacy_trace15021508_replay.py"
+    ],
+    "boundary": "For actual primitive distinct source and target orbits linked by reduced relative transpositions, minimum track length only C log N permits k of order N/log N cuts. Smooth invariant radial and exact integer-area pulses give a bounded once-counted true pair weight with signed canonical subtotal O(N^-c)=o(1) even when unsigned mass grows at least exp(c N loglogN/logN). Exact physical finite-shadow coefficients are localized by the analytic short-track ribbon connection and local Green expansion, mixed cylinder differences absorb clipped corrections while preserving signed cancellation of untouched groups. This extends symbolic marker matching to actual physical orbits and does not control nontransposition cycles, all hard raw subsets or the full canonical energy. Independent 2026-12-27 review: Genuine finite-shadow corrected physical transposition track cancellation under smooth masks, not arbitrary cycles.",
+    "state": "proved",
+    "external_dependencies": [
+      "EXT-PP-1990"
+    ],
+    "formalization": [
+      "formalization/Bgs/MixedFejerStochasticFinite.lean",
+      "formalization/Bgs/MixedCycleEntropy.lean",
+      "formalization/Bgs/NativeConditionalProductSums.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  {
+    "id": "BGS-TRACE-1878",
+    "title": "Native continuous product factors, nonlinear graph exclusion and entropy smoothing",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+    "source": "mathematics/fixed-map/native_product_continuous_centralizer_and_mixed_graph_exclusion.md",
+    "dependencies": [
+      "BGS-TRACE-1293",
+      "BGS-TRACE-1296",
+      "BGS-TRACE-1307",
+      "BGS-TRACE-1812",
+      "BGS-TRACE-1850"
+    ],
+    "dependency_scope": "Exact mathematical statements at their declared hypotheses; finite and Lean kernels check only constituent identities. Recovered 1864\u20131869 IDs are provisional mapping, not resurrection of unavailable local commit. Pending antecedents of a companion are not silently assumed as proved.",
+    "evidence": [
+      "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/coherent/audit_native_product_centralizer.md",
+      "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/independent_entropy_costed_toral_character_smoothing.md",
+      "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/coherent/audit_native_rational_subtorus_envelope.md",
+      "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/independent_native_rational_subtorus_envelope.md",
+      "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+    ],
+    "verifiers": [
+      "computations/verification/verify_native_product_centralizer.py"
+    ],
+    "boundary": "Actual native product area-preserving continuous intertwining factors of every fixed nonzero iterate are site injections and true integer time powers; mixed approximate graph power-scale exclusion with stated complexity, entropy smoothing and fixed-degree Fourier effects. Uses exact native maximal Fourier orbit and complex coefficient; no full tensor gap or pinned limit.",
+    "state": "proved",
+    "external_dependencies": [
+      "EXT-PP-1990",
+      "EXT-WALTERS-1975-BERNOULLI"
+    ],
+    "formalization": [
+      "formalization/Bgs/NativeProductCentralizerFinite.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "proof_dependencies": [
+      "mathematics/fixed-map/entropy_costed_toral_character_smoothing.md",
+      "mathematics/fixed-map/native_rational_subtorus_envelope.md"
+    ]
+  }
+]

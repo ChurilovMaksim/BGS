@@ -6,7 +6,7 @@
 [![Scientific verification](https://github.com/ChurilovMaksim/BGS/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ChurilovMaksim/BGS/actions/workflows/ci.yml)
 [![Manuscript](https://img.shields.io/badge/research-manuscript-blue)](manuscript/README.md)
 
-[Русский](README.ru.md) · [Research manuscript](manuscript/README.md) · [Standalone monograph](manuscript/monograph/BGS_standalone_edition.pdf) · [Results](RESULTS.md) · [Claim registry](record/claim_registry.md) · [Open problems](mathematics/open_questions.md) · [Corpus atlas](docs/corpus_atlas.md)
+[Русский](README.ru.md) · [Research manuscript](manuscript/README.md) · [Standalone monograph](manuscript/monograph/BGS_standalone_edition.pdf) · [Results](RESULTS.md) · [Claim registry](record/claim_registry.md) · [Open problems](mathematics/open_questions.md) · [Corpus atlas](docs/corpus_atlas.md) · [Independent audit](record/audits/legacy_historical_audit_20261228.md)
 
 ## What the conjecture asks
 

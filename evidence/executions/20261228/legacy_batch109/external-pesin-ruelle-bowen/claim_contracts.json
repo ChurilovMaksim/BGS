@@ -1,0 +1,118 @@
+[
+  {
+    "id": "BGS-FM-006",
+    "title": "Nonlinear bracket pressure growth and frozen-map linear-normalization boundary",
+    "state": "proved",
+    "ledger_status": "PROJECT PROOF + CHECKED PRIMARY EXTERNAL INPUTS + EXACT RATIONAL REGRESSION + AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "source": "mathematics/fixed-map/nonlinear_bracket_pressure.md",
+    "dependencies": [
+      "BGS-FM-001"
+    ],
+    "external_dependencies": [
+      "EXT-PESIN-1977",
+      "EXT-RUELLE-1978",
+      "EXT-PP-1990"
+    ],
+    "evidence": [
+      "archive/evidence/20260923/nonlinear_pressure_variance.json",
+      "record/audits/legacy_batch2_20261227/fm005007.md",
+      "evidence/executions/20261227/legacy_batch2/verify_legacy_fm005007.txt"
+    ],
+    "verifiers": [
+      "computations/verification/nonlinear_pressure_variance.py",
+      "computations/verification/verify_legacy_fm005007.py"
+    ],
+    "formalization": [
+      "formalization/Bgs/Fm005007Algebra.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "boundary": "Classical Anosov bracket norms for the exact nonlinear map and a perturbative coefficient; no effective remainder at fixed tau, nonlinear Riesz lower theorem, quantum joint traces, BGS law or external referee/priority determination. Independent 2026-12-27 review: Independent pressure/Gibbs estimate and dual form audit, Parry\u2013Pollicott primary locator rechecked; proof uses disjoint symbolic coding and periodic lifts. Exact Hessian/variance and Lean cone/form arithmetic only, Evertse primary source not freshly recovered."
+  },
+  {
+    "id": "BGS-TRACE-019",
+    "title": "Full-weight selected homoclinic coefficient and cyclic-family bound",
+    "state": "proved",
+    "ledger_status": "PROJECT PROOF + SEPARATE W/Q/EQ REVIEWS + INDEPENDENT INTERFACE AUDIT + EXACT FINITE CONTROLS; EXTERNAL CLASSICAL INPUTS EXPLICIT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "source": "mathematics/fixed-map/selected_weighted_coefficient.md",
+    "dependencies": [
+      "BGS-FM-001",
+      "BGS-TRACE-017",
+      "BGS-TRACE-018"
+    ],
+    "external_dependencies": [
+      "EXT-PP-1990",
+      "EXT-RUELLE-1978",
+      "EXT-MANE-1981"
+    ],
+    "proof_dependencies": [
+      "mathematics/fixed-map/physical_homoclinic_weights.md",
+      "mathematics/fixed-map/quantum_homoclinic_first_loop.md",
+      "mathematics/fixed-map/weighted_periodic_equidistribution.md",
+      "mathematics/fixed-map/exact_homoclinic_potential.md",
+      "mathematics/fixed-map/stationary_cyclic_residual.md"
+    ],
+    "evidence": [
+      "archive/record/selected_weighted_interface_review.md",
+      "archive/record/physical_homoclinic_weights_review.md",
+      "archive/record/quantum_homoclinic_first_loop_review.md",
+      "record/weighted_periodic_review.md",
+      "archive/record/weighted_support_promotion_mapping.json",
+      "archive/evidence/weighted_support_20261006/promotion_receipt.json",
+      "archive/record/stationary_cyclic_residual_review.md",
+      "record/audits/legacy_batch5_20261227/trace017023.md",
+      "evidence/executions/20261227/legacy_batch5/replay_legacy_trace017023.txt",
+      "record/audits/legacy_batch5_20261227/trace017019-closure.md",
+      "evidence/executions/20261227/legacy_batch5/trace017019-closure.txt"
+    ],
+    "verifiers": [
+      "computations/verification/weighted_periodic_support.py",
+      "computations/verification/exact_homoclinic.py",
+      "computations/verification/replay_legacy_trace017023.py"
+    ],
+    "formalization": [],
+    "manuscript": [
+      "manuscript/unified_sections/selected_weighted_coefficient.tex",
+      "manuscript/unified_sections/exact_homoclinic_potential.tex"
+    ],
+    "boundary": "Odd N, literal tau=10^-80, any fixed finite J>=0, fixed positive band a0<=m/N<=b0<=2: selected full-weight fixed-J V coefficient is O(N^-1/2). Its once-counted cyclic/negative family has at most2m members and contributes O(N^-1/2) at originalN^-2 compact-time normalization. U transfer is aggregate only, fixedJ>=2. No intrinsic orbitwise U observable. Complete complement, torsion/plateau mechanism, higher orders, TRACE-005 and BGS remain open. Supporting stationary-label decomposition removes disjoint cyclic and selected homoclinic ordered pairs exactly once; only unremoved torsion portions remain. Prior FM-021 position-path ramp is separately credited, with no family-identification claim. Independent 2026-12-27 review: Selected weighted coefficient, Q/locality/periodic transfer and W graph-transform numerical budgets independently rechecked, including physical leaf/implicit errors and H1\u2013H10, PP/Ruelle/Ma\u00f1\u00e9 primary/errata; not a full signed return theorem.",
+    "dependency_scope": "W physical area/half-density, Q paired quantum factor and positive mass, EQ norm-uniform changing test, summed absolute contour tails and cyclic bookkeeping are separately scoped. H1\u2013H10 are supporting exact stationary/homoclinic structure with inherited Fourier-method attribution; no multiplicative-gauge consequence."
+  },
+  {
+    "id": "BGS-TRACE-406",
+    "title": "Physical nonlattice local observation limits and certified imaginary-edge skewness",
+    "state": "proved",
+    "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE REPLAY AND KERNEL CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "source": "mathematics/fixed-map/physical_edge_local_limit_and_skew.md",
+    "dependencies": [
+      "BGS-TRACE-394",
+      "BGS-TRACE-395",
+      "BGS-TRACE-398",
+      "BGS-TRACE-399"
+    ],
+    "external_dependencies": [
+      "EXT-KALININ-2011",
+      "EXT-BOWEN-1970",
+      "EXT-ADLER-1996"
+    ],
+    "evidence": [
+      "evidence/executions/20261210/physical-edge-local-limit/README.md",
+      "record/audits/legacy_batch20_20261227/trace403409.md",
+      "evidence/executions/20261227/legacy_batch20/replay_legacy_trace403409_replay.txt",
+      "record/audits/legacy_batch79_20261227/trace406-primary-coding.md"
+    ],
+    "verifiers": [
+      "computations/verification/replay_edge_local_limit_skew.py",
+      "computations/verification/replay_legacy_trace403409_replay.py"
+    ],
+    "formalization": [
+      "formalization/Bgs/EdgeSkewCoefficient.lean",
+      "formalization/Bgs/LegacyMarkovFibreCardinality.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "boundary": "Original odd-dimensional unitary at tau=10^-80. Nonlattice scalar and joint fixed-width uniform local limits for logarithmic observation-operator sums; scalar sequential phase-conditioned extension on wide arcs. No shrinking energy boxes, compression LLT or phase spacing limit. The normalized sine has certified nonzero third cumulant and first skewness moment, not a joint Edgeworth expansion. Lean checks finite Fourier and rational winding/Cauchy guards only. Independent 2026-12-27 review: The independently reviewed Adler Markov-generator theorem and no-diamond fibre bound close the prior source premise on the literal structurally conjugate cat. Fixed-width local limit and scalar skewness only; no microscopic phase law."
+  }
+]

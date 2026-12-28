@@ -1,0 +1,4 @@
+# Supplemental primary external theorem review
+Six reviewed source applications: Pesin, Ruelle, historical Bowen via verified Adler alternative, Parry–Pollicott, Forrester and Weil with supplemental Conrad twisted bound. See exact separate receipts and source locators. No implied independent reproof of transitively reachable claims or unreviewed external applications. Prior cache preserved.
+
+The old sealed historical claim and external registry rows remain byte-identical to their reviewed predecessor. Updated precise page locators, application dispositions and source links are recorded in supplemental verification cache/receipts, not a silent replacement of immutable historical contracts. FORMAL-001 current status disclosure is in the latest independent review receipt without altering its old dated claim record.

@@ -1,0 +1,205 @@
+[
+  {
+    "id": "BGS-FM-008",
+    "state": "proved",
+    "source": "mathematics/fixed-map/frozen_algebraic_spectral_simplicity.md",
+    "sha256": "326a42c03a0a9f11b59e4b92c0fcc2d30fcf8c7dfbb3f597878f50c944db5640",
+    "boundary": "Odd N not divisible by 7 and nonzero real algebraic coupling only. Every eigenvalue ratio is transcendental but there is no quantitative gap, mixed trace estimate, or claim at 7-divisible dimensions. Independent finite-control coverage: estimates for odd N<502; balance checks only for (N, r) scopes (3, r<4), (5, r<6), (9, r<10), (15, r<16), (25, r<6), (75, r<4), (125, r<4); dimension-rank cases (3, 5, 9, 15, 25, 35, 45). The model cross-factorization branch of fm008_independent.py is guarded by if n % 7 and is silently skipped at N=49, the sole 7-divisible test dimension. Independent 2026-12-27 review: Independent p-adic valuation, extremal minors and Lindemann\u2013Weierstrass application; finite selected valuation checks and Lean balance/valuation arithmetic only, not full transcendence or minor theorem."
+  },
+  {
+    "id": "BGS-TRACE-1060",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_weak_rail_cut_poisson_square_stability.md",
+    "sha256": "02bf11f8d935a929ebf056c6403cc8c97e70860851eaece8b21d8923ecd68b79",
+    "boundary": "The actual fixed-tau map and the map with incident weak bonds removed near its quadratic rails have microscopic Poisson-density L2 distance O_a(tau R^3/sqrt(N log N)+tau^2 R^5/N^1.5). For R up to N^(1/6) this tends to zero, transferring square-tail UI equivalence without proving UI; for fixed R the full weighted nonnegative band energy difference is O(tau/log N). Exact finite-rank Schur return moment and fixed-return-order high-band bounds do not control the whole exterior. Regional cut phase conjugation is spectrally trivial. Independent 2026-12-27 review: Poisson L\u00b2/UI equivalence conditional; fixed R stability, larger R energy needs extra boundedness; no historical verifier."
+  },
+  {
+    "id": "BGS-TRACE-1062",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_krylov_rank_one_opening_energy_equivalence.md",
+    "sha256": "61a0a1d0c1fec2e4b82d6ff18e02756cc315d2a2d202d8abe2b03a7ec7a8e812",
+    "boundary": "For the actual native map, a rank-r coordinate opening and its rank-rk Krylov exterior (k proportional to log N) have microscopic positive resonance densities at fixed a differing uniformly by O_a(r k^2 epsilon+rk/N)=o(1), under native short moment bounds. Exact noncommuting accretive resolvent block factoring and deep companion block prove absolute o(1) complete smooth weighted-band and Poisson-square energy differences without assuming bounded energies; unnormalized harmonic microscopic arc difference is also o(1). On actual U, r<=N^(1/4-delta) is allowed with k adjusted; for weak-rail cut r<=C N^(1/6). Fixed-r closed/open full Schur correction is only O(r), not o(1), and actual exterior angular concentration is open. Independent 2026-12-27 review: Complete microscopic band and harmonic-mass equivalence of open/Krylov energy o(1), closed/open only O(r)."
+  },
+  {
+    "id": "BGS-TRACE-1064",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_41_tower_character_scattering_obstruction.md",
+    "sha256": "055faf971c16421a8c93da71f5ae85f4667dc63667eaf077a968c01114f7501d",
+    "boundary": "For literal N=41^n, exact periodic Weyl characters give the d^2 tower blocks at d=41^j. Fixed d has individual asymptotic uniform scattering and normalized squared HS oldform intertwining distance >=2-2/d+o(1); growing d<=N^(1/42-eta) has retention <=40000 tau^2+o(1). The original complete-deck theorem gives true-diagonal aggregate retention d^-2+O_tau(N^-1/21) uniformly to d<=sqrt N, and individual absolute error O_tau(d^2 N^-1/21), hence relative uniformity for d<=N^(1/84-eta). Deepest tower strongly sector-localized eigenvectors number O_tau(N^20/21). No phase nonconcentration nor Markov iteration follows. Independent 2026-12-27 review: Growing-depth tower residual-coset averaging distinct from true diagonal, no historical verifier."
+  },
+  {
+    "id": "BGS-TRACE-1073",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_schur_bulk_survival_ward.md",
+    "sha256": "008d6856d88b46c5a1e06b1ef0e9dec279e9618f6d6e895e560e69c30b1a86a1",
+    "boundary": "For actual closed W and rank-one or logarithmic native Krylov opening A, exact Ward identity splits positive resonance density into bulk (1\u2212rho\u00b2)||R||HS\u00b2/N and boundary rho\u00b2||CR||HS\u00b2/N. Entire boundary flux pointwise O_a(defect rank) at rho=e^-a/N via exact unitary colligation. Fixed-rank native bulk square UI/boundedness equivalent to same closed W and absolute smooth weighted energy discrepancy O(1), also for coherent all-position average. Fourier coefficients are exact Abel means of long survival correlations; unpropagated position defect family near-tight but aperture-dependent propagated series remains uncontrolled. Bare rotating aperture geometry/trapping comparator insufficient and not actual map. Independent 2026-12-27 review: Full boundary Ward flux bounded, bulk unknown; smooth same-W energy comparison needs stated bound, not weak cut alone; no historical verifier."
+  },
+  {
+    "id": "BGS-TRACE-1115",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_two_site_full_cyclicity_no_pure_color.md",
+    "sha256": "802775d9f21d4b92e83917d5422ec264c197bfe4c8158826a4bc85fbfd291661",
+    "boundary": "For odd N>=3 with gcd(N,35)=1 and any nonzero real algebraic t, either first two physical sites of the original Jacobi path after the true zero bond has full N-rank observability and reachability for every N distinct signed integer clocks of U_N(t). At the literal tower no actual eigenstate can be exactly a single position residue or fixed-depth commuting Weyl color (where defined), and complementary openings containing either site have all resonance eigenvalues strictly inside the unit disk. Exact finite statement only; no uniform lower mass, effective determinant, resonance width, Pell return or BGS. Independent 2026-12-27 review: Exact two adjacent native site cyclicity in arbitrary integer clocks under gcd(N,35)=1, finite p-adic flag determinant; no historical verifier."
+  },
+  {
+    "id": "BGS-TRACE-1131",
+    "state": "proved",
+    "source": "mathematics/fixed-map/actual_n33_long_void_and_strong_green.md",
+    "sha256": "b3baad8ead5ab4b72d7744710c6048fd38c63af85719e77020b0244346534520",
+    "boundary": "Finite N=41^33 from existing full demodulated q_T>.96415. H_N(2)>.5788 and H_N(6.5)>.03 against CUE/Sine2 mean <.000010648; original radial G_N(9/5)>1.566 and G_N(5)>1.135. Not a new native run, no finite asymptotic matching constants, no infinite sequence or canonical V_N. Independent 2026-12-27 review: Selected primitive packets with inherited real/vertical transfer; registered verifier PASS."
+  },
+  {
+    "id": "BGS-TRACE-114",
+    "state": "proved",
+    "source": "mathematics/fixed-map/balanced_rounding_research_20261027.md",
+    "sha256": "09510c682d9092aa7ef1280950298eb93400775c3d4106e4afa65d4ce55cfc00",
+    "boundary": "General auxiliary family: gamma<1/2, gamma+1/2<alpha<1; absolute o(1) trace errors through N^gamma, operator error O(N^-alpha), same eigenbasis and empty weak local limit. Not the exact kicked family, sharp Egorov preservation or a BGS counterexample. Independent 2026-12-27 review: Independent balanced rounding interpolation, exact finite constraints and empty weak local process; auxiliary construction, optional TRACE113 application only."
+  },
+  {
+    "id": "BGS-TRACE-1322",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_uniform_broad_trace_delay_and_static_microscopic_pencil.md",
+    "sha256": "c5a1e2379cfcd2640ba51139f0e7dc2c2a781c49ef756461cb964683dbbe1a49",
+    "boundary": "True broad nonscalar compression has uniform algebraic spectral radius gap and logarithmic physical norm mixing, absolutely summable complete signed trace powers O(tau)+o(1), almost constant inside determinant on a disk extending beyond the unit circle. True exterior determinant delay is uniformly d+O(tau)+o(1). A static Hermitian quadratic pencil reproduces complete microscopic gap-angle counts with O(log^3 N/N^3) endpoint slack and no count loss, and all compact Lipschitz local tests with o(1) normalized error. Improved signed high-inside occupancy deletion O(m/(log N loglog N)) outside dates. Static outside density and canonical sum remain open. Independent 2026-12-27 review: Actual broad algebraic gap/determinant delay/local angular pencil, independently verified and not based on enhanced rank-one collar."
+  },
+  {
+    "id": "BGS-TRACE-1563",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_discriminant_clark_krylov_log_energy.md",
+    "sha256": "c900ded23e87435517d39f26e2026f2de9b9d6e7690ddd18cb97f68300f88954",
+    "boundary": "Exact cyclic rank-one resultant, coordinate and flat Floquet seed all-clock logarithmic energy transfer after logarithmic Krylov deletion; absolute negative Gram residual normalization plus o(1), no presumed bounded energy. Entropy-free flat spectral seed has critical-point opening, not coordinate geometry. Exact finite native n=33 lower deficit D/N>10.1 from TRACE832; no assertion of asymptotic upper bound."
+  },
+  {
+    "id": "BGS-TRACE-1573",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_unitary_virial_rank_pressure.md",
+    "sha256": "77597b3873011c85603bdf1d8b1d5f5a54199b4bafa207b71373db8de4b0d083",
+    "boundary": "For literal dimensionless wide common-coupling interval, exact eigenphase acceleration and positive collision cusp yield averaged generator-weighted microscopic cyclic-rank-excess pressure o(N) with explicit logarithmic rate. No unweighted microscopic count, pin transport, or O(1) bound."
+  },
+  {
+    "id": "BGS-TRACE-1576",
+    "state": "proved",
+    "source": "mathematics/fixed-map/stationary_beta2_dlr_density_mixture_and_weak_transfer.md",
+    "sha256": "e13a3f476ea000696e290fdf8e042e5c10deaa85abd5d98beab1a098a4e2f6a8",
+    "boundary": "Literature-based general consequence: finite-intensity stationary canonical beta=2 DLR laws are mixtures of scaled Sine2 at their invariant densities, using KMD deterministic conditional OPE universality and Cotlar ergodic Hilbert transform. For deterministic periodic spectra, line residual alone yields such mixtures; circular residual plus fixed-then-large-window L1 density one yields pure Sine2 without log-Abel or full discriminant assumptions. No actual native residual/density estimate and no priority over prior beta=2 uniqueness claimed."
+  },
+  {
+    "id": "BGS-TRACE-1584",
+    "state": "proved",
+    "source": "mathematics/fixed-map/circular_beta2_residual_vacuum_tilt_selection.md",
+    "sha256": "f250e9b3cfe3c9b1f0c79e91932fae7474c9f14843cc266ad1016746a8cafd71",
+    "boundary": "General circular bounded DLR residual C alone gives a stationary scaled Sine2 mixture via retained electric tilt, exclusion on positive material, and analytic shielding. No-vacuum or bounded microscopic square selects pure Sine2, not canonical unbounded statistic. Actual native C and selection hypothesis open."
+  },
+  {
+    "id": "BGS-TRACE-1585",
+    "state": "proved",
+    "source": "mathematics/fixed-map/circular_beta2_jensen_green_density_domination.md",
+    "sha256": "893cf7149861ed7a91500e8bf3af0977432d2e98958aa7e84f014268cad5357b",
+    "boundary": "Exact Green-potential domination constrains positive-density law under circular residual; in particular no atoms at positive density other than one and quantitative log concentration. Does not claim sufficient conditions for realization or prove native C."
+  },
+  {
+    "id": "BGS-TRACE-1586",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_growing_exterior_sine_resampling.md",
+    "sha256": "e12979f057a1e89dc49b3c75f3605bcfdd2d3e4444872816fb827fdcd5897424",
+    "boundary": "Actual true exterior/count mesoscopic circular beta-two reference with R_N grows faster than N/log N with R_N/N tending to zero has uniform central Sine2 and independent separated local windows by rigorous triangular-array KMD comparison. The actual unresampled law or growing residual not proved."
+  },
+  {
+    "id": "BGS-TRACE-1591",
+    "state": "proved",
+    "source": "mathematics/fixed-map/nonnative_hard_arc_circular_dlr_sharpness_exact_prefix.md",
+    "sha256": "c3013f83183a59f2060ec17ae2d5031756a2b59757d08447476894950979e75c",
+    "boundary": "Constructs simple nonnative deterministic spectra satisfying circular (C), unit limiting intensity, all strictly subquadratic count moments, and actual exact short trace prefix/determinant/eigenbasis, yet nonpure mixture. No literal dynamics or BGS counterexample."
+  },
+  {
+    "id": "BGS-TRACE-1592",
+    "state": "proved",
+    "source": "mathematics/fixed-map/nonnative_reflectionless_arc_independent_cells.md",
+    "sha256": "180d2d128ce5133df1e8f79f5472048ad7000d9a9d1cc8fe4a2ac118afe5e14f",
+    "boundary": "Separate independent-cell nonnative construction realizing reflectionless conductor density with real circular residual, unit mean and bounded count moments below two. Not the literal map."
+  },
+  {
+    "id": "BGS-TRACE-1593",
+    "state": "proved",
+    "source": "mathematics/fixed-map/circular_beta2_complete_green_phase_realization.md",
+    "sha256": "3b56b10fdb7da6ca3ded699c1d2a3260327333625cb3f872d535e9c0e53989bc",
+    "boundary": "Necessary and sufficient Green-potential domination for ALL abstract deterministic circular residual weak phases, via a self-contained centered analytic-disc approximation and transformed finite CUE plus deterministic selection. Converse nonnative; actual C open."
+  },
+  {
+    "id": "BGS-TRACE-1594",
+    "state": "proved",
+    "source": "mathematics/fixed-map/nonnative_universal_green_phase_exact_native_prefix.md",
+    "sha256": "e0935f99010f9f3f1e90efe217dc675f69af334a018172e54f0fbe90ca36ec3b",
+    "boundary": "Every Green-admissible phase can also satisfy the exact actual logarithmic complex trace prefix, determinant and eigenbasis, with O(1/log N) operator perturbation. No count moment preservation claimed for arbitrary phases, no long native dynamics matched."
+  },
+  {
+    "id": "BGS-TRACE-1595",
+    "state": "proved",
+    "source": "mathematics/fixed-map/circular_beta2_one_void_neighbor_harnack_selection.md",
+    "sha256": "6b28b439dede7dee2f6d4a7bcc9fe7b279d965aa780db397ea9e3c0b31ef3e36",
+    "boundary": "One fixed void upper comparison selects pure sine under line mixture; sharp near-gap criteria and weaker circular neighbor-gap little-o quadratic threshold, plus quantitative Harnack defect and necessary critical integrated tail. Actual native selection tests unproved."
+  },
+  {
+    "id": "BGS-TRACE-1597",
+    "state": "proved",
+    "source": "mathematics/fixed-map/circular_beta2_log_convolution_phase_stability.md",
+    "sha256": "76e1f674bbd63d80f75b6f03c7302b68e6a54af69f408e72fa4b1beeccc82344",
+    "boundary": "Exact log-density convolution and positive-definite criterion equivalent to Green; optimal log variance constant \u03c0\u00b2/6 times vacuum, fixed-window TV comparable to vacuum/void excess, explicit full-intensity admissible Levy semigroup. Abstract phase law only; actual physical residual open."
+  },
+  {
+    "id": "BGS-TRACE-1599",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_flat_clark_first_return_survival.md",
+    "sha256": "7b57b2b17bc55edbf609ffeca9b1b1d0ed44378d6dab0fd37451c67fe1cb14a4",
+    "boundary": "Exact finite log-free Herglotz/Clark probability equivalence for mesoscopic density, positive physical-coordinate monitor and seed transfer at arbitrary horizons; actual unconditional log-clock bound only. No native scaled early return bound."
+  },
+  {
+    "id": "BGS-TRACE-1600",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_n33_cartan_transport_upper_palm_tails.md",
+    "sha256": "d234fd2569d6e9528f340d777bc4b7e1278e055afe0d4c5228cb4528e2b93944",
+    "boundary": "True finite N=41^33 upper void and Palm second-moment transport using independent J100 common-seam matching; no extrapolation in n."
+  },
+  {
+    "id": "BGS-TRACE-1601",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_rank_one_delay_krylov_vacuum_criterion.md",
+    "sha256": "3ea181a306403250a18fb8ac0ddc5dc5962e8e4bf925a072428722ac27224402",
+    "boundary": "Exact V noncollapse equivalences for physical Haar probe and temporal Gram, finite native layer and one-level estimates; actual infinite-tower condition remains open."
+  },
+  {
+    "id": "BGS-TRACE-651",
+    "state": "proved",
+    "source": "mathematics/fixed-map/physical_native_raw_leclerc_pressure_prefix.md",
+    "sha256": "7ab2df10f0fb48c62e6a7b3bccc62af8a444598e3d1eebdec68851538e7d8947",
+    "boundary": "Original, zero-boundary-phase unitary for fixed literal coupling and odd dimensions. Powers of the dimension are saved in the complete trace beyond the absolute-pressure logarithmic prefix, non-effectively. This improves the coefficient, not the order, in the all-start Heisenberg-band bound; it does not yield pointwise Heisenberg-scale power or Sine\u2082. Independent 2026-12-27 review: Logarithmic raw pressure prefix via primary Leclerc estimate and actual periodic Gaussian data."
+  },
+  {
+    "id": "BGS-TRACE-755",
+    "state": "proved",
+    "source": "mathematics/fixed-map/physical_native_pinned_return_channels.md",
+    "sha256": "ea3735e77b11fb26138c2b2246fcc839482c5969a364f71cbe9c5ba2d6a902fe",
+    "boundary": "On the original pinned zero-character map, power-sized weak Jacobi layers preserve square roots of full canonical energy, root-free high-visit and short-gap exclusions transfer finite limits, and coherent short first-return ports of consecutive intervals can be reduced to sublinear dimension with additive arbitrary-power band error. Long returns and the actual CUE or Sine2 comparison remain unevaluated. Independent 2026-12-27 review: Weak Jacobi layers and short return channels of actual map with exact plane comb."
+  },
+  {
+    "id": "BGS-TRACE-813",
+    "state": "proved",
+    "source": "mathematics/fixed-map/physical_native_41_n33_full_M_orbit_local_trace.md",
+    "sha256": "50d0a38eef20c79bbb4f068a57f53c7cb4bcb18457648a27c7f8c02bf2f5ab8f",
+    "boundary": "For the original fixed-strength zero-character map at N=41^33, explicit static Hermitian bare-M grid comparators approximate every normalized trace power for integer 0<=m<=14T at the stated scalar phase. At the primary cutoff 3e30, the corrected Stark model has trace error below 0.00087 and transfers unfolded fixed-index gap laws in W1 and common-origin interval count laws in total variation, both below 0.000255. A fixed-seam iterated gauge with retained corrections gives bandwidth 1e9 with trace error below 0.00191, or bandwidth 3e6 with error below 0.01668. These statements compare finite literal operators; no comparator spectrum or full form factor is evaluated, and no asymptotic point-process conclusion follows. Independent 2026-12-27 review: Finite static Stark and unfolded gap-transport comparison at registered 41-adic windows."
+  },
+  {
+    "id": "BGS-TRACE-825",
+    "state": "proved",
+    "source": "mathematics/fixed-map/physical_native_41_n33_full_first_period_two_energy_gauges.md",
+    "sha256": "2bf2bc6fa153f9b5672c295a0df1132f9f531baa5a003c1408c74200b1ebb35b",
+    "boundary": "For the full original zero-character fixed map at N=41^33, s=N10^-80, T=5N/41, and bare scalar M^T=omega I, the phase-unwound normalized first-period trace obeys 1-Re(conj(omega) tr_N U^T)<.0751, with exact finite replay upper .07498357860996548. The result uses two exact static energy gauges and all states of the original physical operator. It does not bound any later rare trace, give a form-factor comparison with CUE, or establish a fixed-strength limit. Independent 2026-12-27 review: Literal full first rare-period return N=41^33, antecedent hard-band source essential."
+  },
+  {
+    "id": "BGS-TRACE-834",
+    "state": "proved",
+    "source": "mathematics/fixed-map/physical_native_41_n33_full_four_clock_form_factor.md",
+    "sha256": "c562503b7173a537869f330a36872e0998a04eb0fdd41067a8967e6ded700ec4",
+    "boundary": "For the original fixed-strength zero-character map at N=41^33, the complete canonical weighted form factor is strictly above 3668326628445241703/1278400500000000000 > 8/3. Four physical demodulated real-trace floors suffice by nonnegativity; a separate finite CUE tail bound is below 4e-51. No new dimension, fixed-strength asymptotic comparison, Sine2 law, or full Lean formalization is established. An independent geometric verification at the same dimension certifies the weaker bound V_N>2.6715 without the special-clock floors; its replays do not certify the stronger constant. Independent 2026-12-27 review: Full physical four-clock separation at literal N=41^33; supplementary audit rederived wide\u2192short, common diagonal and short-transfer annexes, alternate finite geometric proof, all 45 archive invocations successful."
+  }
+]
