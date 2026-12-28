@@ -44,17 +44,19 @@ Thus the entire actual arrays, not just their marginal norms or individual entri
 **Quantitative contradiction to Heisenberg tightness from this entire joint information.** For any fixed $1/2<\alpha<1$ and $0<\beta<(2\alpha-1)/3$, there are two nonnative comparison families $V_N^{\rm high},V_N^{\rm low}$, in the *same actual eigenbasis* as $U_N$, with the exact native determinant, simple eigenphases and no nonzero balanced integral angle relation, such that simultaneously
 $$
  \begin{split}
- \|V_N^{\rm high}-U_N\|&=O(N^{-\alpha}),&
+ \|V_N^{\rm high}-U_N\|&=O(N^{-\alpha}),\\
  \|V_N^{\rm low}-U_N\|&=O(\log N/N),\\
- \sup_{1\le m\le N^\beta}|\operatorname{Tr}(V_N^{\rm high})^m-\operatorname{Tr}U_N^m|&=o(1),&
- \sup_{1\le m\le N^\beta}|\operatorname{Tr}(V_N^{\rm low})^m-\operatorname{Tr}U_N^m|&=o(1).
+ \sup_{1\le m\le N^\beta}|\operatorname{Tr}[(V_N^{\rm high})^m]-\operatorname{Tr}U_N^m|&=o(1),\\
+ \sup_{1\le m\le N^\beta}|\operatorname{Tr}[(V_N^{\rm low})^m]-\operatorname{Tr}U_N^m|&=o(1).
  \end{split}                                                       \tag{5}
 $$
 Each family has all the joint marked convergence (3)--(4) with the actual native word, uniformly at positive Heisenberg clocks, and hence with each other by triangle inequality. Nevertheless for the original weight $w(t)=16(1-4|t-3/2|)_+^2$,
 $$
- \boxed{\quad \mathcal V_N(V_N^{\rm high})\ge c_\alpha N^{1-\alpha}\to\infty,
- \qquad \mathcal V_N(V_N^{\rm low})\longrightarrow 8/3,\quad}
- \qquad \mathcal V_N(B)=N^{-2}\sum_{m\ge1}w(m/N)|\operatorname{Tr}B^m|^2.       \tag{6}
+ \begin{split}
+ \boxed{\quad \mathcal V_N(V_N^{\rm high})\ge c_\alpha N^{1-\alpha}\to\infty,\quad
+ \mathcal V_N(V_N^{\rm low})\longrightarrow 8/3.\quad}\\
+ \mathcal V_N(B)=N^{-2}\sum_{m\ge1}w(m/N)|\operatorname{Tr}B^m|^2.
+ \end{split}       \tag{6}
 $$
 The comparison does not assert that the true pin satisfies either limit. The prefix control is additive $o(1)$, **not exact equality** of the prefix or of any action identity. It preserves bounds on the actual short pressure prefix with fixed positive slack. The result uses the same eigenvectors, genuine finite unitaries, exact character decomposition and complete native-vs-comparator history coefficient arrays. It excludes proving even boundedness of the deterministic signed canonical residue solely from the fixed-degree robust gaps, all fixed common-mark moments, counting $\ell^2$ convergence of the complete histories, eigenvectors, and this short-clock accuracy.
 
@@ -97,7 +99,7 @@ For the first expression in (3), expand $(\operatorname{Tr}Y_U-\operatorname{Tr}
 
 Write the exact native spectral resolution $U_N=S_N\operatorname{diag}(e^{i\theta_1},\ldots,e^{i\theta_N})S_N^*$. Let $T=\lfloor N^\alpha\rfloor$ and $M=\lfloor N^\beta\rfloor$. For each eigenangle in a real lift select one of its neighboring $2\pi/T$ lattice points, $\theta_i+\delta_i$, using probabilities linear in the two distances so that $\mathbb E\delta_i=0$. If it is already a lattice point, take $\delta_i=0$. Choices are independent over eigenangles; $|\delta_i|\le 2\pi/T$. The unitary $U^{\delta}$ in the same basis satisfies the exact clock recurrence $(U^{\delta})^T=I_N$ and $\|U^{\delta}-U_N\|\le2\pi/T$.
 
-For $p_m=\operatorname{Tr}U_N^m$, let $X_m=\operatorname{Tr}(U^{\delta})^m-p_m=\sum_i e^{im\theta_i}(e^{im\delta_i}-1)$. Taylor's scalar bound for real $x$, $|e^{ix}-1-ix|\le x^2/2$, and the centered independent deviations give
+For $p_m=\operatorname{Tr}U_N^m$, let $X_m=\operatorname{Tr}[(U^{\delta})^m]-p_m=\sum_i e^{im\theta_i}(e^{im\delta_i}-1)$. Taylor's scalar bound for real $x$, $|e^{ix}-1-ix|\le x^2/2$, and the centered independent deviations give
 $$
  |\mathbb E X_m|\le C N m^2/T^2,\qquad
  \mathbb E|X_m-\mathbb E X_m|^2\le C N m^2/T^2 .                       \tag{11}
@@ -111,7 +113,7 @@ Both right sides tend to zero: $1+3\beta-2\alpha<0$, $2+5\beta-4\alpha<0$ (since
 
 Next add arbitrary individually small angle offsets $\eta_i$ with $\max_i|\eta_i|\le N^{-3}$, chosen to avoid the countable collection of hyperplanes specifying a nonzero balanced integral angle relation modulo $2\pi$. This is possible in any nonempty open box because each condition with a nonzero integer vector is a proper affine hyperplane of Lebesgue measure zero; simple spectrum is included in these exclusions. Finally subtract from every total perturbation $\delta_i+\eta_i$ its mean, obtaining angles $\theta_i+\delta_i+\eta_i-\overline{\delta+\eta}$. This preserves the exact original determinant and leaves balanced relations unaffected. The added tiny offsets change each prefix trace by at most $NmN^{-3}\le M/N^2=o(1)$; the common rephasing changes it by at most $m|\sum_i(\delta_i+\eta_i)|=o(1)$ uniformly to $M$, by the elementary bound on the magnitude of an N-dimensional trace. Thus the resulting $V_N^{\rm high}$ meets (5), and its centered logarithm in (1) is exactly the diagonal perturbation in the actual basis, of norm $O(1/T)$.
 
-At **every** multiple $m=jT$ in the interior canonical band $11/8\le m/N\le13/8$, all original rounded phases to their m-th powers are one, while the perturbations $m\eta_i$ have magnitude $O(N^{-2})$. The common rephasing only rotates the trace. Therefore uniformly over those clocks $|\operatorname{Tr}(V_N^{\rm high})^m|\ge N(1-O(N^{-2}))$. Here $w(m/N)\ge4$. Since $T=o(N)$, the band contains at least $cN/T$ multiples for large N. Its nonnegative contribution alone proves the divergent lower bound in (6). In contrast to earlier Planck rounding (TRACE-1946), this super-Planck but $o(N^{-1/2})$ perturbation yields divergence, not just a finite lower bound exceeding $8/3$; unbiased adjacent rounding is what simultaneously retains the much longer short trace prefix in (5).
+At **every** multiple $m=jT$ in the interior canonical band $11/8\le m/N\le13/8$, all original rounded phases to their m-th powers are one, while the perturbations $m\eta_i$ have magnitude $O(N^{-2})$. The common rephasing only rotates the trace. Therefore uniformly over those clocks $|\operatorname{Tr}[(V_N^{\rm high})^m]|\ge N(1-O(N^{-2}))$. Here $w(m/N)\ge4$. Since $T=o(N)$, the band contains at least $cN/T$ multiples for large N. Its nonnegative contribution alone proves the divergent lower bound in (6). In contrast to earlier Planck rounding (TRACE-1946), this super-Planck but $o(N^{-1/2})$ perturbation yields divergence, not just a finite lower bound exceeding $8/3$; unbiased adjacent rounding is what simultaneously retains the much longer short trace prefix in (5).
 
 ## 3. A low-energy comparator with the same precision and joint history arrays
 
@@ -119,7 +121,7 @@ Use the Gaussian jitter comparison method of TRACE-1347, with independent center
 
 For completeness the canonical concentration in TRACE-1347 follows directly here. Independence gives
 $$
- \mathbb E|\operatorname{Tr}(U^{\delta})^m|^2
+ \mathbb E|\operatorname{Tr}[(U^{\delta})^m]|^2
    =N+e^{-v_N m^2}(|p_m|^2-N).
 $$
 Uniformly on the original band $m\asymp N$ the multiplier is $O(N^{-A})$ for arbitrarily large fixed A by choosing C large. Thus the expected weighted statistic tends to $\int w=8/3$. For variance, subtract the deterministic diagonal term from the scalar square, expand the centered offdiagonal summands $e^{im(\theta_i-\theta_j+\delta_i-\delta_j)}$ ($i\ne j$), and use pairs of summands at clocks m,n conjugated in the covariance. Disjoint ordered index pairs give covariance zero. Pairs with exactly one shared index have two independent unique Gaussian variables with coefficient magnitudes m,n; each product expectation has modulus at most $e^{-v_N(m^2+n^2)/2}$ and the expectation-product term is no larger. There are $O(N^3)$ such index choices, $O(N^2)$ clock pairs, and the normalization is $N^{-4}$, so their total is $o(1)$ for C large. Identical and reversed ordered index pairs (at most $2N^2$ choices) have product expectation bounded by $e^{-v_N(m-n)^2}$ and negligible expectation-product terms. Using
