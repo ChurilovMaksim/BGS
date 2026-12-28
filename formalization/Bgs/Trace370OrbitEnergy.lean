@@ -15,11 +15,7 @@ equal to the complex squared modulus of its total coefficient. -/
 theorem finite_orbit_energy {ι : Type*} (s : Finset ι) (c : ι → ℂ) :
     (∑ i ∈ s, ∑ j ∈ s, c i * (star (c j))) =
       (∑ i ∈ s, c i) * star (∑ j ∈ s, c j) := by
-  rw [map_sum (starRingEnd ℂ)]
-  rw [Finset.sum_mul]
-  apply Finset.sum_congr rfl
-  intro i hi
-  rw [Finset.mul_sum]
+  simp only [star_sum, Finset.sum_mul, Finset.mul_sum]
 
 /-- The product of signed dual eigen-coordinates is invariant.
 Negative expanding eigenvalues are allowed. -/
@@ -38,13 +34,13 @@ theorem prefix_difference (c : ℕ → ℂ) (n : ℕ) :
 
 /-- Coefficients of the edge response split into two tails, with exactly
 the early-inclusive / late-exclusive cumulative coefficient signs. -/
-theorem edge_split (su un prefix suffix : ℂ) :
-    su * prefix - un * suffix =
-      su * (prefix + suffix) - (su + un) * suffix := by ring
+theorem edge_split (su un early suffix : ℂ) :
+    su * early - un * suffix =
+      su * (early + suffix) - (su + un) * suffix := by ring
 
-theorem edge_split_negative (su un prefix suffix : ℂ) :
-    su * prefix - un * suffix =
-      -un * (prefix + suffix) + (su + un) * prefix := by ring
+theorem edge_split_negative (su un early suffix : ℂ) :
+    su * early - un * suffix =
+      -un * (early + suffix) + (su + un) * early := by ring
 
 /-- The critical weighted tail is constant plus two powers of the inverse
 expansion scale, expressed using scalar Gram entries U,V,W. This is an

@@ -54,7 +54,7 @@ theorem diag_cross_bound (Q F : Matrix n n ℂ) (hF : F*Fᴴ=1) (i : n) :
       intro j hj
       nlinarith [sq_nonneg (‖(Q*F) i j‖-‖Q i j‖)]
     _ = (rowEnergy (Q*F) i+rowEnergy Q i)/2 := by
-      simp only [rowEnergy, Finset.sum_div, Finset.sum_add_distrib]
+      simp only [rowEnergy, ← Finset.sum_div, Finset.sum_add_distrib]
     _ = _ := by rw [rowEnergy_right_mul Q F hF i]; ring
 
 /-- The exact finite matrix ingredient in (16):
@@ -152,7 +152,7 @@ theorem swap_average (s : Finset ι) (f : ι → ι → V) :
         rw [hh, one_smul]
     _ = (1/2 : ℂ) • ((∑ i ∈ s, ∑ j ∈ s, f i j)+
       (∑ i ∈ s, ∑ j ∈ s, f j i)) := by rw [hswap]
-    _ = _ := by simp only [Finset.sum_add_distrib, Finset.smul_sum]
+    _ = _ := by simp only [← Finset.sum_add_distrib, Finset.smul_sum]
 
 /-- Exact disappearance of the odd (sine) part when paired coefficients
 and output operator are symmetric, and the scalar sine coefficient
@@ -248,7 +248,8 @@ theorem tail_second_moment (s : Finset ι) (w l : ι → ℝ)
         simpa only [mul_comm (w i) (R^2)] using hRw
       _ = _ := by ring
   · rw [if_neg ht]
-    positivity
+    exact mul_nonneg (div_nonneg (by norm_num) (sq_nonneg R))
+      (mul_nonneg (sq_nonneg (l i)) (hw i))
 
 end AliasTail
 
