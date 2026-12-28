@@ -583,6 +583,15 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'verify_native_hellinger_cycles_and_pooled_decoding',
     'verify_w6_ultrarare_relative',
     'verify_whole_winding_tuple',
+    # Reviewed TRACE2168--2172 standalone verifiers.
+    'verify_all_time_charge_occupancy',
+    'verify_joint_tower_power_laws',
+    'verify_multiclock_signed_laguerre',
+    'verify_multiclock_signed_variation',
+    'verify_multiplet_extreme_shapes',
+    'verify_native_all_order_turning_cone',
+    'verify_w6_excursion_pressure',
+    'verify_w6_signed_central_profiles',
 })
 
 

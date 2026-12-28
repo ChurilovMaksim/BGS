@@ -65828,6 +65828,215 @@
         "mathematics/fixed-map/native_zero_twist_matrix_marked_crossed_product_windows.md"
       ],
       "boundary": "Arbitrary matrix-valued contractions and growing word length within explicit logarithmic net/partial clock corridor, true signed partial trace and actual spectral window, not Heisenberg or arbitrary clocks."
+    },
+    {
+      "id": "BGS-TRACE-2168",
+      "title": "True all-order signed Laguerre matching symbol, turning cone and diffusive central profiles",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2168.md",
+      "dependencies": [
+        "BGS-TRACE-632",
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-2159",
+        "BGS-TRACE-2160"
+      ],
+      "dependency_scope": "Uses the actual fixed-alphabet signed matching strata, the finite positive alignment and true primitive weight normalization from TRACE632/1227/1249/2159/2160. The whole Laguerre approximation and its turning threshold concern signed cardinality layers after the indicated normalization. The central approximation supplies separate standing-wave, moving-node and diverging-parameter regimes. The branch or sign of a very small coefficient is asserted only where the explicit error permits it.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_2168_2172_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2168_2172_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2168_2172_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2168_2172_20261229/audits/2168/audit_subexponential_signed_laguerre_turning_cone.md",
+        "evidence/research/grothendieck_2168_2172_20261229/audits/2168/audit_ce000c73_all_order_turning_cone.md",
+        "evidence/research/grothendieck_2168_2172_20261229/audits/2168/audit_be41f53c_signed_central_profiles.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_all_order_turning_cone.py",
+        "computations/verification/verify_w6_signed_central_profiles.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAllOrderTurningConeFinite.lean",
+        "formalization/Bgs/NativeW6SignedCentralProfilesFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/turning_pressure_tower_occupancy_2168_2172.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_all_order_signed_matching_symbol_and_true_laguerre_turning_cone.md",
+        "mathematics/fixed-map/native_signed_w6_strata_central_gaussian_and_moving_node_profiles.md"
+      ],
+      "boundary": "All original clocks and log r=o(m), per-binomial absolute error, first negative q/x→1/4 conditional x→∞, both-sign law, x=o(r) central Gaussian for diverging x and bounded-x standing waves incl nodes; no first-order pair statistic."
+    },
+    {
+      "id": "BGS-TRACE-2169",
+      "title": "True multiclock signed Laguerre coefficient and complete sign-tagged variation product law",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2169.md",
+      "dependencies": [
+        "BGS-TRACE-632",
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-2159",
+        "BGS-TRACE-2160",
+        "BGS-TRACE-2168"
+      ],
+      "dependency_scope": "Applies the single-clock true signed matching symbol and turning-sector controls TRACE2159/2160/2168 repeatedly on one short block of distinct clocks. Ground weights and primitive corrections come from TRACE632/1227/1249. The extra cross-clock matching counts are bounded before comparing the signed coefficient arrays. The product law is a normalized variation on strata, not independence of the physical eigenvalue processes.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_2168_2172_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2168_2172_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2168_2172_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2168_2172_20261229/audits/2169/audit_04401997_joint_multiclock_signed_symbol.md",
+        "evidence/research/grothendieck_2168_2172_20261229/audits/2169/audit_d7573030_multiclock_variation_product.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_multiclock_signed_laguerre.py",
+        "computations/verification/verify_multiclock_signed_variation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMulticlockSignedLaguerreFinite.lean",
+        "formalization/Bgs/NativeMulticlockSignedVariationFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/turning_pressure_tower_occupancy_2168_2172.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_multiclock_signed_laguerre_factorization.md",
+        "mathematics/fixed-map/native_multiclock_signed_variation_product_law.md"
+      ],
+      "boundary": "All distinct actual clocks in one logarithmic consecutive block and k log(2+R)=o(N), extra cross-clock shared counts exponentially suppressed at product binomial scale, complete signed-strata variation product in TV; no independence of actual trace magnitudes or eigenangles."
+    },
+    {
+      "id": "BGS-TRACE-2170",
+      "title": "General hyperbolic toral cold excursion pressure and transverse response",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2170.md",
+      "dependencies": [
+        "BGS-TRACE-1221",
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-2156",
+        "BGS-TRACE-2162",
+        "BGS-TRACE-2163"
+      ],
+      "dependency_scope": "Uses the normalized periodic-weight inputs and finite excursion analysis in TRACE1221/1227/1249/2156/2162/2163. Ruelle (1976), generalized zeta Theorem 1 and its pressure corollary, give the fixed mixing basic-set determinant and pressure; local uniformity follows from the proof’s contour, not a uniform gap at all temperatures. The equilibrium derivative is Parry–Pollicott (1990), Proposition 4.10, printed p.60 (PDF 65); the earlier EXT-PP-1990 contract is unchanged. The extensive ground gas, cold selection and transverse response are derived locally and concern positive pressure rather than a signed spectral pair.",
+      "external_dependencies": [
+        "EXT-RUELLE-1976-GENERALIZED-ZETA",
+        "EXT-PP-1990-PRESSURE-DERIVATIVE"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_2168_2172_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2168_2172_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2168_2172_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2168_2172_20261229/audits/2170/audit_hyperbolic_excursion_pressure.md",
+        "evidence/research/grothendieck_2168_2172_20261229/audits/2170/audit_2834eef9_cf8362ef_rare_and_extensive_pressure.md",
+        "evidence/research/grothendieck_2168_2172_20261229/audits/2170/source_contract_ruelle_1976_zeta_basic_sets.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_w6_excursion_pressure.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeW6ExcursionPressureFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/turning_pressure_tower_occupancy_2168_2172.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_hyperbolic_toral_excursion_pressure_and_transverse_response.md"
+      ],
+      "boundary": "Any fixed-dimensional hyperbolic toral automorphism and Hölder Gibbs potential, normalized moduli incl native true W6; low-temperature pressure and uniform finite-volume correction, actual transverse response and compound-Poisson log moment at extensive activity, no signed spectral theorem."
+    },
+    {
+      "id": "BGS-TRACE-2171",
+      "title": "One shared compatible twist and independent complete projective CUE tower, inherited power laws and extreme multiplet shapes",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2171.md",
+      "dependencies": [
+        "BGS-TRACE-009",
+        "BGS-TRACE-530",
+        "BGS-TRACE-537",
+        "BGS-TRACE-567",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-2132",
+        "BGS-TRACE-2157",
+        "BGS-TRACE-2164",
+        "BGS-TRACE-2165",
+        "BGS-TRACE-1290"
+      ],
+      "dependency_scope": "Uses the actual common-base cocycle, physical gauges and winding clocks (TRACE009/530/537/567/1249/1290), tuple escape TRACE2132, earlier compatible limits TRACE2157/2164 and the whole-array coupling TRACE2165. Quantitative real elimination is confined to the established EXT-BPR-QE stabilizer step. Rains (2003), Theorem 1.3, governs the CUE powers; passing from a chosen inherited grid to the marginal fresh grid without the inherited condition is not asserted. TRACE1229–1234,1474,1475,2045 are comparisons to distinct experiments, not inputs to a joint zero-twist conclusion.",
+      "external_dependencies": [
+        "EXT-BPR-QE",
+        "EXT-RAINS-2003"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_2168_2172_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2168_2172_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2168_2172_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2168_2172_20261229/exact-path-rebind.md",
+        "evidence/research/grothendieck_2168_2172_20261229/audits/2171/audit_joint_tower_single_twist_fad43f2b.md",
+        "evidence/research/grothendieck_2168_2172_20261229/audits/2171/audit_0931de62_inherited_vs_fresh_return_grids.md",
+        "evidence/research/grothendieck_2168_2172_20261229/audits/2171/audit_joint_multiscale_poisson_multiplet_32ddddd4.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_joint_tower_power_laws.py",
+        "computations/verification/verify_multiplet_extreme_shapes.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/JointTowerPowerLawsFinite.lean",
+        "formalization/Bgs/MultipletExtremeShapesFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/turning_pressure_tower_occupancy_2168_2172.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_single_twist_all_level_independent_whole_cue_spectra.md",
+        "mathematics/fixed-map/native_inherited_return_grids_sine_superposition_and_poisson_power_laws.md",
+        "mathematics/fixed-map/native_single_twist_all_multiplet_extreme_poisson_shapes.md"
+      ],
+      "boundary": "True common compatible twist and same return clock for all distinct sufficiently large 41-adic levels through M, projective entire spectral-array coupling, inherited versus fresh grids and full-shape jointly marked extreme Poisson for fixed multiplet orders. No individual pin or Heisenberg claim; origins separate only when necessary."
+    },
+    {
+      "id": "BGS-TRACE-2172",
+      "title": "Actual zero-twist arbitrarily-late charge occupancy and non-resetting hidden-clock conditional entropy",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2172.md",
+      "dependencies": [
+        "BGS-TRACE-1308",
+        "BGS-TRACE-2154",
+        "BGS-TRACE-2166",
+        "BGS-TRACE-2167"
+      ],
+      "dependency_scope": "Uses zero-twist transport TRACE1308, actual late charge windows TRACE2154 and adaptive/matrix histories TRACE2166/2167. Yeadon’s maximal ergodic bound as stated by Junge–Xu, Lemma 1.2, applies twice to positive tracial contractions and yields an anchored common projection. König–Renner–Schaffner, Theorem 1 and Lemma 4, identify the finite classical-quantum guessing probability and its semidefinite dual. Independent fresh hidden increments and a unital evolving protocol are prerequisites; no pointwise late-time or shared-clock assertion follows.",
+      "external_dependencies": [
+        "EXT-JUNGE-XU-2007",
+        "EXT-KRS-2009"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_2168_2172_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2168_2172_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2168_2172_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2168_2172_20261229/audits/2172/audit_all_time_charge_occupancy.md",
+        "evidence/research/grothendieck_2168_2172_20261229/audits/2172/source_contract_occupancy_ergodic_minentropy.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_all_time_charge_occupancy.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAllTimeChargeOccupancyFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/turning_pressure_tower_occupancy_2168_2172.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_zero_twist_all_time_charge_occupancy.md"
+      ],
+      "boundary": "True U_N or covered permutation sector, arbitrary late offset temporal mean with tracial source, single maximal anchored near-full projection; arbitrary many fresh hidden-time increments in unital evolving protocol and arbitrary spectator reference, not pointwise late-time or shared-clock assertion."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

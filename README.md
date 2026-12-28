@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2104 registered claims; latest TRACE: BGS-TRACE-2167.**
-Proved at stated scope: 2033; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2109 registered claims; latest TRACE: BGS-TRACE-2172.**
+Proved at stated scope: 2038; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2172](mathematics/fixed-map/registration_trace_2172.md) | Actual zero-twist arbitrarily-late charge occupancy and non-resetting hidden-clock conditional entropy | proved |
+| [BGS-TRACE-2171](mathematics/fixed-map/registration_trace_2171.md) | One shared compatible twist and independent complete projective CUE tower, inherited power laws and extreme multiplet shapes | proved |
+| [BGS-TRACE-2170](mathematics/fixed-map/registration_trace_2170.md) | General hyperbolic toral cold excursion pressure and transverse response | proved |
+| [BGS-TRACE-2169](mathematics/fixed-map/registration_trace_2169.md) | True multiclock signed Laguerre coefficient and complete sign-tagged variation product law | proved |
+| [BGS-TRACE-2168](mathematics/fixed-map/registration_trace_2168.md) | True all-order signed Laguerre matching symbol, turning cone and diffusive central profiles | proved |
 | [BGS-TRACE-2167](mathematics/fixed-map/registration_trace_2167.md) | True zero-twist signed matrix-marked words and shrinking Floquet crossed-product trace factorization | proved |
 | [BGS-TRACE-2166](mathematics/fixed-map/registration_trace_2166.md) | Actual adaptive zero-twist classical charge histories and fixed-instrument spectral-window KS entropy rate | proved |
 | [BGS-TRACE-2165](mathematics/fixed-map/registration_trace_2165.md) | All harmonic physical winding refinement and chronological transfer; true whole-spectrum CUE coupling | proved |
@@ -139,11 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2159](mathematics/fixed-map/registration_trace_2159.md) | Actual growing all-order geometric permutation matching and unconditional negative unmatched saturation | proved |
 | [BGS-TRACE-2158](mathematics/fixed-map/registration_trace_2158.md) | Chronological block-switching actual joint slab absorption and exact geometric coincidences | proved |
 | [BGS-TRACE-2157](mathematics/fixed-map/registration_trace_2157.md) | Explicit compatible-return Sine2 at a very late quantitative stabilizer-rounding clock | proved |
-| [BGS-TRACE-2156](mathematics/fixed-map/registration_trace_2156.md) | Exact homoclinic activation threshold for absolute W6 synchronization | proved |
-| [BGS-TRACE-2155](mathematics/fixed-map/registration_trace_2155.md) | Actual coherent charge Schmidt budget, flat Fourier masks and all-superposition pieces | proved |
-| [BGS-TRACE-2154](mathematics/fixed-map/registration_trace_2154.md) | Uniform actual charge filaments, true zero-twist spectral windows and permutation-sector spectator transfer | proved |
-| [BGS-TRACE-2153](mathematics/fixed-map/registration_trace_2153.md) | Independent winding decoding strong converse and actual Heisenberg compatible-code readout | proved |
-| [BGS-TRACE-2152](mathematics/fixed-map/registration_trace_2152.md) | Extensive all-copy entropy for arbitrarily correlated true winding and soft local ensembles | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

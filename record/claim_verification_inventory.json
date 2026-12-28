@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "0a619c8ad4769581924299d1fd862036ffb43e71",
+  "source_blob_sha": "4b945297d171e14b645fb78fbd1fa6b948c4894c",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -82916,6 +82916,206 @@
       ],
       "receipt_counts": {
         "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2168",
+      "title": "True all-order signed Laguerre matching symbol, turning cone and diffusive central profiles",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "All original clocks and log r=o(m), per-binomial absolute error, first negative q/x→1/4 conditional x→∞, both-sign law, x=o(r) central Gaussian for diverging x and bounded-x standing waves incl nodes; no first-order pair statistic.",
+      "evidence": [
+        "evidence/research/grothendieck_2168_2172_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2168_2172_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2168_2172_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2168_2172_20261229/audits/2168/audit_subexponential_signed_laguerre_turning_cone.md",
+        "evidence/research/grothendieck_2168_2172_20261229/audits/2168/audit_ce000c73_all_order_turning_cone.md",
+        "evidence/research/grothendieck_2168_2172_20261229/audits/2168/audit_be41f53c_signed_central_profiles.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_all_order_turning_cone.py",
+        "computations/verification/verify_w6_signed_central_profiles.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAllOrderTurningConeFinite.lean",
+        "formalization/Bgs/NativeW6SignedCentralProfilesFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2169",
+      "title": "True multiclock signed Laguerre coefficient and complete sign-tagged variation product law",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "All distinct actual clocks in one logarithmic consecutive block and k log(2+R)=o(N), extra cross-clock shared counts exponentially suppressed at product binomial scale, complete signed-strata variation product in TV; no independence of actual trace magnitudes or eigenangles.",
+      "evidence": [
+        "evidence/research/grothendieck_2168_2172_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2168_2172_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2168_2172_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2168_2172_20261229/audits/2169/audit_04401997_joint_multiclock_signed_symbol.md",
+        "evidence/research/grothendieck_2168_2172_20261229/audits/2169/audit_d7573030_multiclock_variation_product.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_multiclock_signed_laguerre.py",
+        "computations/verification/verify_multiclock_signed_variation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMulticlockSignedLaguerreFinite.lean",
+        "formalization/Bgs/NativeMulticlockSignedVariationFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2170",
+      "title": "General hyperbolic toral cold excursion pressure and transverse response",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Any fixed-dimensional hyperbolic toral automorphism and Hölder Gibbs potential, normalized moduli incl native true W6; low-temperature pressure and uniform finite-volume correction, actual transverse response and compound-Poisson log moment at extensive activity, no signed spectral theorem.",
+      "evidence": [
+        "evidence/research/grothendieck_2168_2172_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2168_2172_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2168_2172_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2168_2172_20261229/audits/2170/audit_hyperbolic_excursion_pressure.md",
+        "evidence/research/grothendieck_2168_2172_20261229/audits/2170/audit_2834eef9_cf8362ef_rare_and_extensive_pressure.md",
+        "evidence/research/grothendieck_2168_2172_20261229/audits/2170/source_contract_ruelle_1976_zeta_basic_sets.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_w6_excursion_pressure.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeW6ExcursionPressureFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2171",
+      "title": "One shared compatible twist and independent complete projective CUE tower, inherited power laws and extreme multiplet shapes",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "True common compatible twist and same return clock for all distinct sufficiently large 41-adic levels through M, projective entire spectral-array coupling, inherited versus fresh grids and full-shape jointly marked extreme Poisson for fixed multiplet orders. No individual pin or Heisenberg claim; origins separate only when necessary.",
+      "evidence": [
+        "evidence/research/grothendieck_2168_2172_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2168_2172_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2168_2172_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2168_2172_20261229/exact-path-rebind.md",
+        "evidence/research/grothendieck_2168_2172_20261229/audits/2171/audit_joint_tower_single_twist_fad43f2b.md",
+        "evidence/research/grothendieck_2168_2172_20261229/audits/2171/audit_0931de62_inherited_vs_fresh_return_grids.md",
+        "evidence/research/grothendieck_2168_2172_20261229/audits/2171/audit_joint_multiscale_poisson_multiplet_32ddddd4.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_joint_tower_power_laws.py",
+        "computations/verification/verify_multiplet_extreme_shapes.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/JointTowerPowerLawsFinite.lean",
+        "formalization/Bgs/MultipletExtremeShapesFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2172",
+      "title": "Actual zero-twist arbitrarily-late charge occupancy and non-resetting hidden-clock conditional entropy",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "True U_N or covered permutation sector, arbitrary late offset temporal mean with tracial source, single maximal anchored near-full projection; arbitrary many fresh hidden-time increments in unital evolving protocol and arbitrary spectator reference, not pointwise late-time or shared-clock assertion.",
+      "evidence": [
+        "evidence/research/grothendieck_2168_2172_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2168_2172_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2168_2172_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2168_2172_20261229/audits/2172/audit_all_time_charge_occupancy.md",
+        "evidence/research/grothendieck_2168_2172_20261229/audits/2172/source_contract_occupancy_ergodic_minentropy.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_all_time_charge_occupancy.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAllTimeChargeOccupancyFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
         "verifiers": 1,
         "formalization": 1
       },

@@ -1,5 +1,7 @@
 # BGS research brief
 
+Five scoped results: true signed turning and central laws, joint multiclock variation, hyperbolic positive cold pressure, one compatible-twist spectral tower with extreme shapes, and actual late zero-twist occupancy with hidden-clock conditional entropy. None closes fixed-operator BGS/Sine₂.
+
 Five scoped results: ultra-dilute and pooled positive W6 matching, compatible rectangular and whole-tuple spectral laws, a quantitative all-harmonic compatible coupling, adaptive zero-twist records with an entropy rate, and matrix-marked histories. Fixed-operator microscopic BGS/Sine₂ is not inferred.
 
 Five scoped results: chronological common-slab switching, geometric permutation matching, signed Laguerre strata and their density-one entropy, fixed-graph homoclinic min-cut, and an aligned positive-pair Poisson limit. Neither the signed pair residual nor the original BGS/Sine₂ limit is evaluated.

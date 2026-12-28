@@ -174,6 +174,8 @@ SWITCHING_TEX = "manuscript/unified_sections/switching_matching_activation_2158_
 SWITCHING_RANGE = frozenset(range(2158, 2163))
 RARE_HISTORY_TEX = "manuscript/unified_sections/rare_matching_harmonic_histories_2163_2167.tex"
 RARE_HISTORY_RANGE = frozenset(range(2163, 2168))
+TURNING_PRESSURE_TEX = "manuscript/unified_sections/turning_pressure_tower_occupancy_2168_2172.tex"
+TURNING_PRESSURE_RANGE = frozenset(range(2168, 2173))
 
 
 def winding_w6_anchors(root: Path, previous: str = FRONTIER_TEX, chapter: str = WINDING_W6_TEX) -> set[int]:
@@ -201,6 +203,7 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
     activation_numbers = None
     switching_numbers = None
     history_numbers = None
+    turning_numbers = None
     for cid, row in claims.items():
         if not cid.startswith("BGS-TRACE-") or row["state"] != "proved":
             continue
@@ -262,6 +265,14 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
                     history_numbers = winding_w6_anchors(ROOT, previous, chapter)
             if RARE_HISTORY_TEX not in row["manuscript"] or i not in history_numbers:
                 fail(f"{cid}: reviewed rare matching and spectral histories chapter lacks its own inline manuscript anchor")
+            continue
+        if i in TURNING_PRESSURE_RANGE:
+            if turning_numbers is None:
+                chain = (FRONTIER_TEX, WINDING_W6_TEX, ITINERARY_W6_TEX, CURVATURE_W6_TEX, CHARGE_ENTROPY_TEX, CHARGE_ACTIVATION_TEX, SWITCHING_TEX, RARE_HISTORY_TEX, TURNING_PRESSURE_TEX)
+                for previous, chapter in zip(chain, chain[1:]):
+                    turning_numbers = winding_w6_anchors(ROOT, previous, chapter)
+            if TURNING_PRESSURE_TEX not in row["manuscript"] or i not in turning_numbers:
+                fail(f"{cid}: reviewed turning, pressure, tower and occupancy chapter lacks its own inline manuscript anchor")
             continue
         if i >= FRONTIER_START and (FRONTIER_TEX not in row["manuscript"] or i not in numbers):
             fail(f"{cid}: proved recent frontier claim lacks an inline manuscript anchor")

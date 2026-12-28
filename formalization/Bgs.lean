@@ -1236,3 +1236,12 @@ import Bgs.WholeWindingTupleFinite
 import Bgs.AllHarmonicWholeSpectrumFinite
 import Bgs.NativeAdaptiveChargeHistoryFinite
 import Bgs.NativeMatrixMarkedWindowsFinite
+
+import Bgs.NativeAllOrderTurningConeFinite
+import Bgs.NativeW6SignedCentralProfilesFinite
+import Bgs.NativeMulticlockSignedLaguerreFinite
+import Bgs.NativeMulticlockSignedVariationFinite
+import Bgs.NativeW6ExcursionPressureFinite
+import Bgs.JointTowerPowerLawsFinite
+import Bgs.MultipletExtremeShapesFinite
+import Bgs.NativeAllTimeChargeOccupancyFinite
