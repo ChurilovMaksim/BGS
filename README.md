@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2025 registered claims; latest TRACE: BGS-TRACE-2088.**
-Proved at stated scope: 1954; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2033 registered claims; latest TRACE: BGS-TRACE-2096.**
+Proved at stated scope: 1962; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,14 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2096](mathematics/fixed-map/registration_trace_2096.md) | Native all-date moving-line Poisson laws: every fixed tensor degree, with a polynomial slope library at degree one | proved |
+| [BGS-TRACE-2095](mathematics/fixed-map/registration_trace_2095.md) | Nyquist inverse cost controls factorial crowding and quantitatively detects the clock | proved |
+| [BGS-TRACE-2094](mathematics/fixed-map/registration_trace_2094.md) | Native peak-curvature bulk balance, sharp logarithmic scale and ordinary Clark transition volume | proved |
+| [BGS-TRACE-2093](mathematics/fixed-map/registration_trace_2093.md) | Computable reference targets for rational sine color intersections | proved |
+| [BGS-TRACE-2092](mathematics/fixed-map/registration_trace_2092.md) | Finite native secular-slope return separates from the sine reference, with signed transport through level 32 | proved |
+| [BGS-TRACE-2091](mathematics/fixed-map/registration_trace_2091.md) | All-divisor discarded primitive rotation partition and signed microscopic force-hit intensity | proved |
+| [BGS-TRACE-2090](mathematics/fixed-map/registration_trace_2090.md) | Complete dilute native discrepancy records, moving offset libraries and whole-force-fibre saturation | proved |
+| [BGS-TRACE-2089](mathematics/fixed-map/registration_trace_2089.md) | Syndetic native primitive phase compensation and conditional microscopic-halo cancellation | proved |
 | [BGS-TRACE-2088](mathematics/fixed-map/registration_trace_2088.md) | One bit of the absolute secular slope is reversible, even at microscopic scale | proved |
 | [BGS-TRACE-2087](mathematics/fixed-map/registration_trace_2087.md) | The intrinsic weighted gap peaks are a reversible microscopic observable | proved |
 | [BGS-TRACE-2086](mathematics/fixed-map/registration_trace_2086.md) | Positive Paley–Wiener excess forces robust failure of typical critical-clock spectral isolation | proved |
@@ -136,14 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2083](mathematics/fixed-map/registration_trace_2083.md) | Exponentially opposed local exchange sectors inside surviving primitive native position forces | proved |
 | [BGS-TRACE-2082](mathematics/fixed-map/registration_trace_2082.md) | Independent intensity limits for multiplexed native probes driven by one common closed gauge | proved |
 | [BGS-TRACE-2081](mathematics/fixed-map/registration_trace_2081.md) | Diverging physical primitive coherent subtotals on density-one clocks with negligible Plancherel energy | proved |
-| [BGS-TRACE-2080](mathematics/fixed-map/registration_trace_2080.md) | Microscopic whiteness of the integrated physical force under its native nonzero Plancherel law | proved |
-| [BGS-TRACE-2079](mathematics/fixed-map/registration_trace_2079.md) | Two-shore local coherence rigidity: a full native macroscopic law and constant coherent gap for perforated apertures | proved |
-| [BGS-TRACE-2078](mathematics/fixed-map/registration_trace_2078.md) | Sparse inverse-secular programming at three temperatures with the entire Heisenberg band preserved | proved |
-| [BGS-TRACE-2077](mathematics/fixed-map/registration_trace_2077.md) | Native common-mark critical perturbation law and the exact gauge-quotient metric | proved |
-| [BGS-TRACE-2076](mathematics/fixed-map/registration_trace_2076.md) | The full peak-curvature inverse problem and two ordinary Clark weight lists | proved |
-| [BGS-TRACE-2075](mathematics/fixed-map/registration_trace_2075.md) | The missing coordinate for ordered even-dimensional reciprocal secular amplitudes | proved |
-| [BGS-TRACE-2074](mathematics/fixed-map/registration_trace_2074.md) | Sharp microscopic joint equidistribution of sparse dates in genuine closed exact-character histories | proved |
-| [BGS-TRACE-2073](mathematics/fixed-map/registration_trace_2073.md) | Cyclic physical force codes: a stabilizer law for the primitive signed mass that escapes square-energy detection | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

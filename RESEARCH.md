@@ -1,5 +1,7 @@
 # BGS research brief
 
+Eight scope-specific results connect true native signed force statistics, bounded finite spectral-flow readouts, computable sine color targets, curvature and inverse-cost bounds, and positive closed-history moving-line Poisson laws. The finite n=32 native bit separation and the positive marked closed-history limits are not an asymptotic result about the unmarked eigenangles. The original BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
 Nine scoped claims add native force Plancherel/window laws, primitive density and exchange compensation, coupled gauges, sparse and nonlinear position calendars, precise critical-clock excess, a peak-curvature involution and one-bit spectral readout. Native claims concern precisely their stated observables; comparison spectra, randomized marks and reference laws do not select the original unmarked process. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
 
 Seven reviewed claims add physical cyclic force-code subtotals, closed-history sparse-date equidistribution, even inverse secular geometry, peak-curvature/Clark coordinates, a common-mark perturbation metric, sparse nonnative three-regime programming, and native two-shore local-coherence rigidity. Native claims concern precisely their stated observables; comparison spectra, randomized marks and reference laws do not select the original unmarked process. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.

@@ -1,0 +1,204 @@
+{
+  "schema": "scoped-cold-replays-v1",
+  "claim": "BGS-TRACE-2091",
+  "result": "PASS",
+  "reviewer": "neumann_handoff_union",
+  "source_hashes": {
+    "mathematics/fixed-map/native_all_divisor_discarded_primitive_rotation_partition.md": "54a4796cf77bb81aff6e15b7d6f1f85fae2915386da09d102a846e91da92acbf",
+    "mathematics/fixed-map/native_negative_force_hit_process_and_microscopic_rotation_intensity.md": "c69162ae4ece6430d582fedc8aa45ae15ca834787cb63bed4d2c822dee5ace29"
+  },
+  "replays": [
+    {
+      "id": "2091",
+      "source": "computations/verification/verify_native_discarded_rotation_partition_finite.py",
+      "sha256": "5a74b1ae7294cff6d911ff930636622c16d0931baa7ce324cab3440389c2b479",
+      "local_module_sha256": {
+        "computations/verification/verify_native_cyclic_force_codes_finite.py": "6d7fb9627e925faa6c8db4b572e7ec66f60e6f71f3095ca9433b0610c89b755c"
+      },
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "7310c42e07a0149ed127cf9bd32686785634689ce6b9b91654d5d5424dfa0fdc",
+          "output_bytes": 1025
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 2.14,
+      "stdout": "{\"checks\": {\"actual_ngreedy_disjoint_pivots\": 1072, \"all_shifts_same_gcd_full_image_and_constant_fibres\": 47, \"composite_pivot_need_not_be_unit\": 5504, \"exact_fold_cardinality_general_odd_moduli\": 22, \"exact_primitive_discarded_rotation_split_with_mobius_and_once_count\": 123, \"lifted_literal_tower_five_target_necessary\": 2000, \"literal_five_fold_both_native_row_syndromes\": 1681, \"literal_five_fold_complete_41_image\": 1, \"native_fifth_cayley_matrix\": 1, \"primitive_force_removes_all_stabilizer_overcounts\": 5, \"pure_local_ring_full_tower_exponent_saturation\": 533, \"pure_local_ring_two_independent_resolved_exponents\": 4615, \"reject_total_zero_only_41_mask\": 1, \"true_positive_position_loop_from_unitary\": 1, \"true_rotation_force_distribution_commutes_all_folds\": 42, \"uniform_nonzero_primitive_stencil_with_all_coincidences\": 28497, \"unrestricted_integer_smith_invariants_5_by_minors\": 1}, \"scope\": \"finite arithmetic and actual synthetic-unity position contractions, not the native asymptotic bounds\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "id": "2091",
+      "source": "formalization/Bgs/NativeDiscardedRotationPartitionFinite.lean",
+      "sha256": "9605cd2f7adfd1be15d97912caac80c6908569e9db2fe225aede4e2b31347a0b",
+      "local_module_sha256": {},
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "",
+      "seconds": 0.72,
+      "finite_scope": "Standalone registered finite lemmas, pinned Lean 4.33.1 with warnings as errors; the entire analytic statement is not a Lean theorem."
+    },
+    {
+      "id": "2091",
+      "source": "computations/verification/verify_discarded_rotation_partition_independent.py",
+      "sha256": "ddf462370c3f0ff5cb8b06176c58c9cf95219da35bc470619039ecae6436f169",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "64071061f17f010078e875b474fa0792f964a763eaa62aca910ffdf95c0f245f",
+          "output_bytes": 307
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 1.41,
+      "stdout": "{\n  \"actual_finite_fold_identity_tests\": 20934,\n  \"disjoint_multilayer_pivot_sets\": 7736,\n  \"excluded_imprimitive_records\": 2718,\n  \"finite_strata_tests\": 98,\n  \"nontrivial_kernel_cases\": 5,\n  \"positive_loop_targets_resummed_independently\": 367,\n  \"recurrence_kernel_start_pairs\": 439,\n  \"status\": \"PASS\"\n}\n"
+    },
+    {
+      "id": "2091",
+      "source": "computations/verification/verify_native_negative_force_hits_finite.py",
+      "sha256": "ac500b3a8c8cd64f65ff8ddadc4473d857d0e1d7fa5078db337a703531293040",
+      "local_module_sha256": {
+        "computations/verification/verify_native_cyclic_force_codes_finite.py": "6d7fb9627e925faa6c8db4b572e7ec66f60e6f71f3095ca9433b0610c89b755c"
+      },
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "ed3c063eb4631ac4f958c3fb13bab6f606c7a3f1e83b3d692a8791b9cbde5267",
+          "output_bytes": 1080
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 1.76,
+      "stdout": "{\"checks\": {\"actual_two_independent_stationary_triple_force_law\": 1, \"all_fixed_order_good_shifts_are_full_rank_even_at_overlaps\": 5119, \"arbitrary_signed_full_record_l1_intersection_budget\": 40, \"arbitrary_signed_time_coloured_record_exact_inversion\": 8712, \"bounded_minor_support_and_coefficient\": 2426, \"every_stencil_row_dependence_is_a_complete_shift_cycle\": 5544, \"explicit_half_order_shift_paired_resonance\": 729, \"finite_fourier_operator_tail_estimate\": 4, \"full_date_signed_janossy_bonferroni_control\": 9152, \"nonunit_composite_pivot_system_joint_bound\": 9, \"normalizing_full_positive_rotation_before_signed_transfer\": 15, \"positive_micro_curvature_fourier_square\": 3, \"reject_automatic_exact_uniform_microscopic_model\": 4, \"smooth_stochastic_grid_kernel\": 4, \"true_rotated_word_force_difference_of_curvatures\": 17739, \"true_smooth_grid_curvature_density_including_nonuniform_harmonic\": 4}, \"scope\": \"finite actual synthetic-unitary hit and signed inversion, exact stencil dependencies, separate smooth test kernel; not a native asymptotic simulation\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "id": "2091",
+      "source": "formalization/Bgs/NativeNegativeForceHitProcessFinite.lean",
+      "sha256": "40533d16d969ffc5e0d045f3ecf962adbca524442fa52b748039f389535f8c64",
+      "local_module_sha256": {},
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "",
+      "seconds": 0.54,
+      "finite_scope": "Standalone registered finite lemmas, pinned Lean 4.33.1 with warnings as errors; the entire analytic statement is not a Lean theorem."
+    },
+    {
+      "id": "2091",
+      "source": "computations/verification/verify_negative_force_hit_independent.py",
+      "sha256": "ffd188d799b7ce6e2b6a97f27502d2af73c42807d7cf246d8e1de0807cf82ea8",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "12d8d5a1be384b479d4ded35c2f8aed0d9307382b5960bf3981acba77b0468b5",
+          "output_bytes": 217
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "12d8d5a1be384b479d4ded35c2f8aed0d9307382b5960bf3981acba77b0468b5",
+          "output_bytes": 217
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "12d8d5a1be384b479d4ded35c2f8aed0d9307382b5960bf3981acba77b0468b5",
+          "output_bytes": 217
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "12d8d5a1be384b479d4ded35c2f8aed0d9307382b5960bf3981acba77b0468b5",
+          "output_bytes": 217
+        }
+      ],
+      "seconds": 1.23,
+      "stdout": "PASS 2452 exact-rational nonzero stencil ranks including periodic/overlapping near dates, 64 direct flat cyclic-word color intersections with composite-minor fallback, exact global Bonferroni counting multiplicities.\n"
+    }
+  ]
+}
