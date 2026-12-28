@@ -1,0 +1,84 @@
+{
+  "basis": "All original unmodified physical 41-tower; randomization applies only to actual measurement labels; none of these claims alone evaluates the unweighted canonical band.",
+  "kind": "reviewed-principal-native-positive-frame-inputs",
+  "sources": [
+    {
+      "context_only": [
+        "BGS-TRACE-2027"
+      ],
+      "external_leaves": [],
+      "files": [
+        {
+          "path": "inverse/physical_positive_weyl_frame_full_pin_and_critical_bias.md",
+          "sha256": "892b74f2e4f5dafd2c23979fd3acd605d5e241f090d34ddc37458ee3044dfa0f"
+        },
+        {
+          "path": "inverse/verify_positive_weyl_full_pin_frame.py",
+          "sha256": "af84d1685c37b44cb74cfaaeb3df85ffcd64ba396e16c7e3c7f99911d8adc205"
+        },
+        {
+          "path": "inverse/PositiveWeylPinFrameFinite.lean",
+          "sha256": "74b3173b4cde8260b22de629ca24ea0b841279552a03ef413499903a88ebfb4f"
+        },
+        {
+          "path": "audit/review-positive-weyl-frame-full-pin.md",
+          "sha256": "3863f8e5459792d5ebf4fe87720990256befe589797662b3da23adad76c95393"
+        },
+        {
+          "path": "audit/verify_positive_weyl_frame_independent.py",
+          "sha256": "49bb2d1f5107e9fc4e4628914fd870c01c7e2458cc0c96cb3ac5e807f9f12c43"
+        },
+        {
+          "path": "audit/positive-weyl-frame-independent.txt",
+          "sha256": "2a618f854b588c3c6fedf289d86de17e5d21f6d6f9b457cec1b4ff6899ce8ca2"
+        }
+      ],
+      "premises": [
+        "BGS-TRACE-1064",
+        "BGS-TRACE-1121"
+      ],
+      "scope": "Every mask upper-bounds V_N, expectation excess relative to true V_N calibrated 8/3 at even critical rank, absolute o(1) positive near-Planck readout at supercritical size. Not V_N value.",
+      "title": "Positive near-Planck Weyl capture of the whole pinned trace and calibrated 8/3 excess"
+    },
+    {
+      "context_only": [
+        "BGS-FM-008 (literal simplicity; formulas and estimates do not require it)"
+      ],
+      "external_leaves": [],
+      "files": [
+        {
+          "path": "inverse/physical_critical_frame_full_spectral_diagonal_and_escaping_pair_measure.md",
+          "sha256": "597bfc0825d4c004f69877d6cb4f7239b4bb17ea3b25e59e75671d3870ddafa7"
+        },
+        {
+          "path": "inverse/verify_critical_frame_spectral_measure.py",
+          "sha256": "7c29fb6a0a9518a44dcff59f2ae9e445511d3b5db17c1e6bfdd09e69dc02c35f"
+        },
+        {
+          "path": "inverse/CriticalWeylSpectralDiagonalFinite.lean",
+          "sha256": "4dc5dafd70688d152dfbac93040e90861bd923f5f1df7c8332e4c04934b8056d"
+        },
+        {
+          "path": "audit/review-critical-frame-spectral-diagonal-escape.md",
+          "sha256": "6e16a673d6fe7583af7566c2647244ced71fe17faac5479656860af515e623d5"
+        },
+        {
+          "path": "audit/verify_critical_frame_spectral_measure_independent.py",
+          "sha256": "588b5bfd540dffe92e1f48a052b1311e48151172b01d83f4aa84746904b697ba"
+        },
+        {
+          "path": "audit/critical-frame-spectral-independent.txt",
+          "sha256": "d6ed0b49720466b260fd5228bc7bbac88b4180804dd5bfd15f765270d1fee6a7"
+        }
+      ],
+      "premises": [
+        "previous positive frame in this packet",
+        "BGS-TRACE-1121",
+        "BGS-TRACE-1064"
+      ],
+      "replay_companion_imports": "Place verify_positive_weyl_full_pin_frame.py from the previous source alongside verify_critical_frame_spectral_measure.py under its original module name.",
+      "scope": "Actual i=j critical measured 16/3, odd parity constants 112 and 112/41, exact signed pair-measure difference and O(1/log N) correction discrepancy. Not the full measured 16/3 or signed native value.",
+      "title": "Full critical spectral diagonal and positive escaping pair correction"
+    }
+  ]
+}
