@@ -1,5 +1,7 @@
 # BGS research brief
 
+Four scoped developments constrain correlated signed W6 itineraries and the chronological packet cocycle. The sparse geometric and arithmetic cancellations do not imply the remaining physical signed value or Sine₂ convergence.
+
 Six scoped results on winding-measurement dispersion, signed W6 logarithmic-arc and coloured-histogram localization, and a separate nonnative countermodel. The unmarked physical signed correction and fixed-map BGS/Sine₂ convergence remain open.
 
 The complete signed W6 pair statistic is localized to buffered true mutual encounters, not evaluated. Separate fixed-shore exponential cancellation and all-proper-projective-group winding escape have different scopes. BGS-TRACE-005 and BGS-BGS-001 remain open.

@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2077 registered claims; latest TRACE: BGS-TRACE-2140.**
-Proved at stated scope: 2006; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2081 registered claims; latest TRACE: BGS-TRACE-2144.**
+Proved at stated scope: 2010; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,10 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2144](mathematics/fixed-map/registration_trace_2144.md) | All-shore sparse geometric networks and exact charge-resolved double forests | proved |
+| [BGS-TRACE-2143](mathematics/fixed-map/registration_trace_2143.md) | Complete literal W6 ordered logarithmic-block defect calendars | proved |
+| [BGS-TRACE-2142](mathematics/fixed-map/registration_trace_2142.md) | Exact absorption or transparent rank-N packet dichotomy for arbitrary compact finite-alphabet subshifts | proved |
+| [BGS-TRACE-2141](mathematics/fixed-map/registration_trace_2141.md) | Moderate absorption and full Plancherel escape of correlated actual W6 itineraries, including distinct geometric pairs | proved |
 | [BGS-TRACE-2140](mathematics/fixed-map/registration_trace_2140.md) | Scale-free size-biased outcome-volume dispersion and giant-tail crossover | proved |
 | [BGS-TRACE-2139](mathematics/fixed-map/registration_trace_2139.md) | Hard geometric and positive empirical occupation colors in complete literal W6 imbalance histograms | proved |
 | [BGS-TRACE-2138](mathematics/fixed-map/registration_trace_2138.md) | Nonnative quantitative proper-group escape with Heisenberg-lived complementary balanced modes | proved |
@@ -140,10 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2131](mathematics/fixed-map/registration_trace_2131.md) | Global long-leaf almost-parallel sections from a near-extremal native broad holonomy comparison | proved |
 | [BGS-TRACE-2130](mathematics/fixed-map/registration_trace_2130.md) | Analytically marked complete signed deletion of low-hit long singleton shores in the literal W6 germ | proved |
 | [BGS-TRACE-2129](mathematics/fixed-map/registration_trace_2129.md) | Native two-anchor Bott obstruction to arbitrary tensor factors and amplified singular-rank escape | proved |
-| [BGS-TRACE-2128](mathematics/fixed-map/registration_trace_2128.md) | High-rank balanced invariants in nonnative product-Haar and ordinary-Weyl countermodels | proved |
-| [BGS-TRACE-2127](mathematics/fixed-map/registration_trace_2127.md) | Signed two-positive return dephasing on actual compatible winding codes at one or two clocks | proved |
-| [BGS-TRACE-2126](mathematics/fixed-map/registration_trace_2126.md) | Phase-uniform two-positive holonomy contraction and polynomial-rank balanced expansion at the literal coupling | proved |
-| [BGS-TRACE-2125](mathematics/fixed-map/registration_trace_2125.md) | Near-critical first-moment holonomy designs for an open class of small band-limited hyperbolic torus perturbations | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "c67851da821c7f32350c5480ded95060b71350fb",
+  "source_blob_sha": "2c3af61452ef75e7a41d0a6267e6374ae31b3073",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -81862,6 +81862,165 @@
         "evidence": 4,
         "verifiers": 1,
         "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2141",
+      "title": "Moderate absorption and full Plancherel escape of correlated actual W6 itineraries, including distinct geometric pairs",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Original fixed map; complex chronological symbols, all deck characters; sparse graph over complete words, hard buffered class and its separately controlled same-geometric pair mass; no actual −4/3 value. Proper repeats and genuine deck characters are retained; quantitative sparsity and overlap assumptions are essential.",
+      "evidence": [
+        "evidence/research/grothendieck_2141_2144_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2141_2144_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2141_2144_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2141_2144_20261229/audits/2141/audit_moderate_and_transparent_w6.md",
+        "evidence/research/grothendieck_2141_2144_20261229/audits/2141/audit_a62f643f_distinct_orbit_escape.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_moderate_plancherel.py",
+        "computations/verification/verify_moderate_transparent_independent.py",
+        "computations/verification/verify_distinct_itinerary_escape.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeModerateItineraryFinite.lean",
+        "formalization/Bgs/NativeSparseItineraryDistinctFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 3,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2142",
+      "title": "Exact absorption or transparent rank-N packet dichotomy for arbitrary compact finite-alphabet subshifts",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Actual corrected and physical guiding cocycles, fixed symbol library; syndetic absorption gives rate, transparent trajectories carry exact invariant rank-N near-unitary and contracted complement; no trace lower or sign. The transparent branch supplies a moving invariant rank-N packet subspace, not a fixed global quantum eigenspace.",
+      "evidence": [
+        "evidence/research/grothendieck_2141_2144_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2141_2144_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2141_2144_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2141_2144_20261229/audits/2142/audit_fb1e_syndetic_transparent_split.md",
+        "evidence/research/grothendieck_2141_2144_20261229/audits/2142/audit_moderate_and_transparent_w6.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_subshift_transparent_split.py",
+        "computations/verification/verify_subshift_split_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSubshiftTransparentSplitFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2143",
+      "title": "Complete literal W6 ordered logarithmic-block defect calendars",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Ordered patterns on actual primitive imbalance histogram, repeats and common multiplicities retained; only o(N) defective clock sites outside actual recurrent intervals; no −4/3 evaluation. Exact positive refinements allow ordered good/bad calendars; large total defect is suppressed after the indicated full histogram summation.",
+      "evidence": [
+        "evidence/research/grothendieck_2141_2144_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2141_2144_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2141_2144_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2141_2144_20261229/audits/2143/audit_19fff8ff_ordered_log_calendars.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_w6_ordered_defect_calendar.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeW6OrderedDefectCalendarFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2144",
+      "title": "All-shore sparse geometric networks and exact charge-resolved double forests",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Complete signed all-order actual root tuple sums; no isolated word-network vertices; arbitrary quotient order and exact geometric and arithmetic equivalence patterns with all repeats; independent full-deck character mechanism. Not eigenvalue factorial-moment law. The underlying word relation has no isolated free shore; ranks and degree obey the explicit estimates in the three notes. Distinct geometric and radical patterns use their actual quotients, not independent random phases.",
+      "evidence": [
+        "evidence/research/grothendieck_2141_2144_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2141_2144_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2141_2144_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2141_2144_20261229/audits/2144/audit_19cca01a_and_43b70a63_multishore.md",
+        "evidence/research/grothendieck_2141_2144_20261229/audits/2144/audit_deck_charge_double_forest.md",
+        "evidence/research/grothendieck_2141_2144_20261229/audits/2144/audit_de5f_joint_double_forest.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_all_order_sparse_forest.py",
+        "computations/verification/verify_native_charge_double_forest.py",
+        "computations/verification/verify_joint_charge_network_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSparseForestAllOrderFinite.lean",
+        "formalization/Bgs/NativeChargeDoubleForestFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 3,
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",

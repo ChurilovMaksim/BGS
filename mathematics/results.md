@@ -1279,7 +1279,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2077 registered claims: 2006 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2081 registered claims: 2010 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1446,7 +1446,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1967 claims)
+### TRACE family (1971 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3417,5 +3417,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2138` | **PROVED** | Nonnative quantitative proper-group escape with Heisenberg-lived complementary balanced modes |
 | `BGS-TRACE-2139` | **PROVED** | Hard geometric and positive empirical occupation colors in complete literal W6 imbalance histograms |
 | `BGS-TRACE-2140` | **PROVED** | Scale-free size-biased outcome-volume dispersion and giant-tail crossover |
+| `BGS-TRACE-2141` | **PROVED** | Moderate absorption and full Plancherel escape of correlated actual W6 itineraries, including distinct geometric pairs |
+| `BGS-TRACE-2142` | **PROVED** | Exact absorption or transparent rank-N packet dichotomy for arbitrary compact finite-alphabet subshifts |
+| `BGS-TRACE-2143` | **PROVED** | Complete literal W6 ordered logarithmic-block defect calendars |
+| `BGS-TRACE-2144` | **PROVED** | All-shore sparse geometric networks and exact charge-resolved double forests |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
