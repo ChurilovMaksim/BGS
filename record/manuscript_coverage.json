@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "04faa60961e9f303023303fcecf142e1dd3957dc31bbc886ae7e18ca7d60ca10",
+  "registry_sha256": "4d189cba61b77d6bf56ee5514bb6458168c8be3288dbd06cd835dcfd2f58f3b4",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -64,6 +64,7 @@
     "manuscript/unified_sections/spectral_resolution.tex",
     "manuscript/unified_sections/fixed_map_frontier.tex",
     "manuscript/unified_sections/winding_w6_2135_2140.tex",
+    "manuscript/unified_sections/w6_itinerary_networks_2141_2144.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -131,15 +132,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2077,
-    "claim_sources": 1836,
-    "claims_with_prose_locator": 1936,
+    "claims": 2081,
+    "claim_sources": 1840,
+    "claims_with_prose_locator": 1940,
     "claims_with_primary_source_breadcrumb": 743,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 2072,
+    "claims_with_either_locator": 2076,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2578,
-    "topic_paths_without_direct_registered_claim": 753
+    "maintained_topic_paths": 2589,
+    "topic_paths_without_direct_registered_claim": 760
   },
   "claims": [
     {
@@ -27808,6 +27809,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 125963
+        },
+        {
+          "tex": "unified_sections/w6_itinerary_networks_2141_2144.tex",
+          "line": 93
         },
         {
           "tex": "unified_sections/editorial_fixed_map_late.tex",
@@ -58413,6 +58418,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 32790
+        },
+        {
+          "tex": "unified_sections/w6_itinerary_networks_2141_2144.tex",
+          "line": 10
         }
       ],
       "primary_source_locators": [
@@ -67474,6 +67483,10 @@
         {
           "tex": "unified_sections/winding_w6_2135_2140.tex",
           "line": 206
+        },
+        {
+          "tex": "unified_sections/w6_itinerary_networks_2141_2144.tex",
+          "line": 160
         }
       ],
       "primary_source_locators": [
@@ -93203,6 +93216,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 136669
+        },
+        {
+          "tex": "unified_sections/w6_itinerary_networks_2141_2144.tex",
+          "line": 243
         }
       ],
       "primary_source_locators": [],
@@ -93916,6 +93933,10 @@
         {
           "tex": "unified_sections/winding_w6_2135_2140.tex",
           "line": 202
+        },
+        {
+          "tex": "unified_sections/w6_itinerary_networks_2141_2144.tex",
+          "line": 48
         }
       ],
       "primary_source_locators": [],
@@ -94417,6 +94438,214 @@
         "formalization/Bgs/NativeOutcomeVolumeDispersionFinite.lean"
       ],
       "registered_boundary": "General one-copy HS contraction theorem for arbitrary POVMs; native unconditional scale-free floor plus same-exponent generic balance. No full balanced gap. The comparison uses size-biased marginal volumes and does not by itself control balanced equal-rank routing.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2141",
+      "state": "proved",
+      "title": "Moderate absorption and full Plancherel escape of correlated actual W6 itineraries, including distinct geometric pairs",
+      "source": "mathematics/fixed-map/registration_trace_2141.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/w6_itinerary_networks_2141_2144.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/w6_itinerary_networks_2141_2144.tex",
+          "line": 7
+        },
+        {
+          "tex": "unified_sections/w6_itinerary_networks_2141_2144.tex",
+          "line": 99
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-765",
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1430",
+        "BGS-TRACE-1431",
+        "BGS-TRACE-1521",
+        "BGS-TRACE-1958",
+        "BGS-TRACE-2130",
+        "BGS-TRACE-2133",
+        "BGS-TRACE-2137"
+      ],
+      "external_dependencies": [
+        "EXT-DJN-2022"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_2141_2144_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2141_2144_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2141_2144_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2141_2144_20261229/audits/2141/audit_moderate_and_transparent_w6.md",
+        "evidence/research/grothendieck_2141_2144_20261229/audits/2141/audit_a62f643f_distinct_orbit_escape.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_moderate_plancherel.py",
+        "computations/verification/verify_moderate_transparent_independent.py",
+        "computations/verification/verify_distinct_itinerary_escape.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeModerateItineraryFinite.lean",
+        "formalization/Bgs/NativeSparseItineraryDistinctFinite.lean"
+      ],
+      "registered_boundary": "Original fixed map; complex chronological symbols, all deck characters; sparse graph over complete words, hard buffered class and its separately controlled same-geometric pair mass; no actual −4/3 value. Proper repeats and genuine deck characters are retained; quantitative sparsity and overlap assumptions are essential.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2142",
+      "state": "proved",
+      "title": "Exact absorption or transparent rank-N packet dichotomy for arbitrary compact finite-alphabet subshifts",
+      "source": "mathematics/fixed-map/registration_trace_2142.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/w6_itinerary_networks_2141_2144.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/w6_itinerary_networks_2141_2144.tex",
+          "line": 157
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-765",
+        "BGS-TRACE-1430",
+        "BGS-TRACE-1431",
+        "BGS-TRACE-1521",
+        "BGS-TRACE-2130",
+        "BGS-TRACE-2133",
+        "BGS-TRACE-2137",
+        "BGS-TRACE-2141"
+      ],
+      "external_dependencies": [
+        "EXT-DJN-2022"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_2141_2144_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2141_2144_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2141_2144_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2141_2144_20261229/audits/2142/audit_fb1e_syndetic_transparent_split.md",
+        "evidence/research/grothendieck_2141_2144_20261229/audits/2142/audit_moderate_and_transparent_w6.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_subshift_transparent_split.py",
+        "computations/verification/verify_subshift_split_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSubshiftTransparentSplitFinite.lean"
+      ],
+      "registered_boundary": "Actual corrected and physical guiding cocycles, fixed symbol library; syndetic absorption gives rate, transparent trajectories carry exact invariant rank-N near-unitary and contracted complement; no trace lower or sign. The transparent branch supplies a moving invariant rank-N packet subspace, not a fixed global quantum eigenspace.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2143",
+      "state": "proved",
+      "title": "Complete literal W6 ordered logarithmic-block defect calendars",
+      "source": "mathematics/fixed-map/registration_trace_2143.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/w6_itinerary_networks_2141_2144.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/w6_itinerary_networks_2141_2144.tex",
+          "line": 238
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1210",
+        "BGS-TRACE-1212",
+        "BGS-TRACE-1217",
+        "BGS-TRACE-1221",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1430",
+        "BGS-TRACE-1431",
+        "BGS-TRACE-1521",
+        "BGS-TRACE-2115",
+        "BGS-TRACE-2130",
+        "BGS-TRACE-2133",
+        "BGS-TRACE-2137",
+        "BGS-TRACE-2139"
+      ],
+      "external_dependencies": [
+        "EXT-DJN-2022"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_2141_2144_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2141_2144_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2141_2144_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2141_2144_20261229/audits/2143/audit_19fff8ff_ordered_log_calendars.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_w6_ordered_defect_calendar.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeW6OrderedDefectCalendarFinite.lean"
+      ],
+      "registered_boundary": "Ordered patterns on actual primitive imbalance histogram, repeats and common multiplicities retained; only o(N) defective clock sites outside actual recurrent intervals; no −4/3 evaluation. Exact positive refinements allow ordered good/bad calendars; large total defect is suppressed after the indicated full histogram summation.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2144",
+      "state": "proved",
+      "title": "All-shore sparse geometric networks and exact charge-resolved double forests",
+      "source": "mathematics/fixed-map/registration_trace_2144.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/w6_itinerary_networks_2141_2144.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/w6_itinerary_networks_2141_2144.tex",
+          "line": 337
+        },
+        {
+          "tex": "unified_sections/w6_itinerary_networks_2141_2144.tex",
+          "line": 373
+        },
+        {
+          "tex": "unified_sections/w6_itinerary_networks_2141_2144.tex",
+          "line": 430
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-765",
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1521",
+        "BGS-TRACE-1958",
+        "BGS-TRACE-2130",
+        "BGS-TRACE-2137",
+        "BGS-TRACE-2141",
+        "BGS-TRACE-2142"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_2141_2144_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2141_2144_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2141_2144_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2141_2144_20261229/audits/2144/audit_19cca01a_and_43b70a63_multishore.md",
+        "evidence/research/grothendieck_2141_2144_20261229/audits/2144/audit_deck_charge_double_forest.md",
+        "evidence/research/grothendieck_2141_2144_20261229/audits/2144/audit_de5f_joint_double_forest.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_all_order_sparse_forest.py",
+        "computations/verification/verify_native_charge_double_forest.py",
+        "computations/verification/verify_joint_charge_network_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSparseForestAllOrderFinite.lean",
+        "formalization/Bgs/NativeChargeDoubleForestFinite.lean"
+      ],
+      "registered_boundary": "Complete signed all-order actual root tuple sums; no isolated word-network vertices; arbitrary quotient order and exact geometric and arithmetic equivalence patterns with all repeats; independent full-deck character mechanism. Not eigenvalue factorial-moment law. The underlying word relation has no isolated free shore; ranks and degree obey the explicit estimates in the three notes. Distinct geometric and radical patterns use their actual quotients, not independent random phases.",
       "closure_condition": null
     }
   ],
@@ -99368,6 +99597,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_all_order_distinct_geometric_sparse_networks.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_all_phase_commuting_product_quasimodes.md",
       "topics": [
         "fixed-map"
@@ -99402,6 +99638,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1025"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_all_shore_sparse_forest_itinerary_deletion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_all_start_position_mobius_sieve.md",
@@ -100489,6 +100732,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_correlated_sparse_itinerary_distinct_orbit_escape.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_coupled_autocorrelation_superplanck_obstruction.md",
       "topics": [
         "fixed-map"
@@ -101189,6 +101439,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1296"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_exact_subshift_absorption_or_transparent_packet_splitting.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_exact_total_character_quantum_uniform_log_gap.md",
@@ -102079,6 +102336,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_full_w6_log_block_defect_calendar.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_full_weak_mark_radial_area_and_angular_rms_subattenuation.md",
       "topics": [
         "fixed-map"
@@ -102837,6 +103101,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_joint_charge_itinerary_double_forest_and_all_radical_patterns.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_joint_energy_poisson_bracket_separation_and_quantum_norm_excision.md",
       "topics": [
         "fixed-map"
@@ -103443,6 +103714,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-2052"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_moderate_absorption_word_plancherel_and_correlated_w6_itinerary_escape.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_modular_dephasing_short_bridge_separation.md",
@@ -114228,6 +114506,42 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2140"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2141.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2141"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2142.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2142"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2143.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2143"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2144.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2144"
       ]
     },
     {

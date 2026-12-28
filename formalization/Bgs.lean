@@ -1194,3 +1194,10 @@ import Bgs.NativeLogArcPalmFinite
 import Bgs.UniversalEscapeHeisenbergCountermodelFinite
 import Bgs.NativeHardColouredOccupationWedgeFinite
 import Bgs.NativeOutcomeVolumeDispersionFinite
+
+import Bgs.NativeModerateItineraryFinite
+import Bgs.NativeSparseItineraryDistinctFinite
+import Bgs.NativeSubshiftTransparentSplitFinite
+import Bgs.NativeW6OrderedDefectCalendarFinite
+import Bgs.NativeSparseForestAllOrderFinite
+import Bgs.NativeChargeDoubleForestFinite

@@ -538,6 +538,14 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'verify_palm_logarc_independent',
     'verify_povm_linear_risk_independent',
     'verify_ragged_independent',
+    # Reviewed TRACE2141--2144 standalone checks.
+    'verify_all_order_sparse_forest',
+    'verify_distinct_itinerary_escape',
+    'verify_moderate_transparent_independent',
+    'verify_native_charge_double_forest',
+    'verify_native_subshift_transparent_split',
+    'verify_subshift_split_independent',
+    'verify_joint_charge_network_independent',
 })
 
 
