@@ -1,0 +1,53 @@
+{
+  "schema": "reviewed scientific freeze; registration and remote checks are separate",
+  "scientific_source": {
+    "path": "spectral/native_two_shore_extensive_singleton_w6_wedge_deletion.md",
+    "sha256": "6d5c690b86d012baa29532dd0759e95ca44e9933fb779c0f0fdc9da287a5e1b2"
+  },
+  "author_numeric": {
+    "path": "spectral/verify_extensive_singleton_w6_wedges.py",
+    "sha256": "55ea403c065e559f7ab6844906fb19f3226febb2c8d0cd5b70a96f43c5a6c6d0"
+  },
+  "author_output": {
+    "path": "spectral/extensive_singleton_wedges_author.log",
+    "sha256": "fe6759bcd0dee3277e681a27e606a66dd74339eb091b1b20c49fbb5581616ac9"
+  },
+  "author_optimization": "normal PASS, -O, -OO, PYTHONOPTIMIZE=1,2 all fail closed on canonical guard",
+  "scoped_lean": {
+    "path": "spectral/NativeTwoShoreExtensiveSingletonFinite.lean",
+    "sha256": "9361d2d32e32034b0160595622d48e7fe3bc7bde0e393fcc5810d85ffe72f6ff"
+  },
+  "lean_output": {
+    "path": "spectral/extensive_singleton_wedges_lean.log",
+    "sha256": "52ee0277fe2913e6e7a12c54ffa7464a4eac5ca830cc9bc35cb91ebbd7208606"
+  },
+  "lean_scope": "arbitrary finite multiplicity-list two-shore support and thresholds, unphased mixed-square logarithm, low-shell/large-wedge implications only; analytic inequalities in independent proofs",
+  "independent_math": [
+    {
+      "path": "audit/review-two-shore-extensive-singleton-wedge.md",
+      "sha256": "c555cbadd3ffa3ec9855f7980e5fe4249c97f0278eef6d2810da04e1e288c6e3"
+    },
+    {
+      "path": "coherent/independent_extensive_singleton_w6_wedge_audit.md",
+      "sha256": "b2229d034f03e91533f3b6798b2e29c8c60f6536b107d62396406a6769e2fc00"
+    }
+  ],
+  "independent_numeric": {
+    "path": "audit/verify_two_shore_histogram_wedge_independent.py",
+    "sha256": "04e8a43d9c17772e1f4ef2f2d20c27a4474e6b861d08ab12e5a71193dc566b75"
+  },
+  "independent_output": {
+    "path": "audit/two-shore-histogram-wedge-independent.txt",
+    "sha256": "3e0b4a3edb730f91a09749a7b6e6a65f4f0c0fe7987784ab703cf5327fb11500"
+  },
+  "claim_direct": [
+    "BGS-TRACE-1210 exact W6 marked triangular response",
+    "BGS-TRACE-1212 exact signed two-wedge clock with margin cancellations",
+    "BGS-TRACE-1217 genuine primitive norms, W17 signed quadratic period sums and histogram-factor construction",
+    "BGS-TRACE-1221 exact matched analytic factor construction with finite-period factors unlogged",
+    "BGS-TRACE-1249 exact scalar-pressure zero"
+  ],
+  "new_external_leaves": [],
+  "scope": "For p<=BN total absolute (after primitive identities at each exact signed period/excess histogram) all coefficients of renormalized E_H with p-min(h_plus,h_minus)>=W_N exponentially small; W_N=O(N loglogN/log N); h counts genuine signed singles with d>(2-epsilon)log_lambda N. For each canonical clock each shore needs >=N/4-W_N; arbitrary common repetitions allowed. No evaluation of the surviving extensive singleton interaction or the original BGS/Sine2 law.",
+  "source_format": "portable conventional TeX math embedded in Markdown, not flat Unicode"
+}
