@@ -67,6 +67,9 @@ and [scientific review](record/spectral_research/spectral_final_integration.md).
 ## Current consistency checks
 
 Run the scientific-registry, repository and bibliographic metadata audits first.
+For a fail-closed local replay of all read-only commands in the two relevant
+CI jobs, run `python computations/maintenance/registry_preflight.py --output-dir /tmp/bgs-preflight-NEW` with a fresh output directory. It compares its fixed command plan with the checked-in workflow before executing, writes per-command logs and hashes, and stops on failure. This does not replace the independently hosted computation, Lean and manuscript gates.
+For a new external theorem ID, also record the explicit scoped admission in the reviewed external epoch and run `python -m unittest computations.maintenance.tests.test_external_epoch_preservation` before opening the frozen PR. Do not silently extend the admitted-ID set or change sealed contracts.
 Also run render_claim_registry.py --check, render_errata.py --check and
 render_research_views.py --check from computations/maintenance/.
 The verification inventory is a separate historical risk/provenance surface.
@@ -75,7 +78,7 @@ For reviewed existing claim edits that only preserve state and append receipt
 links, run the same tool with `--reviewed-id BGS-TRACE-...` for each changed
 claim. It validates the exact previous Git blob, requires the full changed-ID
 set (including dependency changes), and updates only inventory metadata and
-the mechanical Lean-link tag; it does not adjudicate theorem validity or risk.
+the mechanical Lean-link tag; it does not adjudicate theorem validity or risk. The new exact local Git blob is stored so consecutive reviewed edits before a commit remain reproducible; no ref or index is moved.
 New/removed IDs, state/evidence-tier changes, removed links and registry-policy
 changes require explicit manual classification instead. Review the diff and
 run all consistency and proof gates before integration.

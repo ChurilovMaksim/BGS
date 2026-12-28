@@ -1,0 +1,141 @@
+{
+  "scope": "offline registry and structure CI commands only; worktree status is not a content fingerprint or proof; no full CI or merge claim",
+  "head": "24193b64444cbc00b583eea53013caf132a9cad8",
+  "status_sha256_before": "f3f51c0f24b6385e37e480c602827b73ad4b76bcd8b552849c76d9a0d3a5a413",
+  "workflow_sha256": "e3b0b452eaddb9b74b1266489622589535229bd12e6ca41227e5145d40b31367",
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "planned_steps": 13,
+  "commands": [
+    {
+      "args": [
+        "computations/verification/scientific_registry_audit.py"
+      ],
+      "source_sha256": "52eaa344cb0b0d9f7d9fa5af2ae96076627a2877fa059ef3267049aba5a4fa40",
+      "exit": 0,
+      "log": "scientific_registry_audit.log",
+      "log_sha256": "f5134612b47f2e38be7da1bc5b0f01cda92de97950bd77fdc05c5648b1f121ef"
+    },
+    {
+      "args": [
+        "computations/verification/bibliographic_metadata_audit.py",
+        "--self-test"
+      ],
+      "source_sha256": "7cd22357f3c24b3302ffff7fe421b09e6e317a237e042e9a65c5fb2524730881",
+      "exit": 0,
+      "log": "bibliographic_metadata_audit.log",
+      "log_sha256": "7b93f31e220bcf10ad5586b622a9cd5bb273ef8de2d63bf48ca6caca37f78255"
+    },
+    {
+      "args": [
+        "computations/maintenance/render_bibliography.py",
+        "--check"
+      ],
+      "source_sha256": "354f9dd0b224f69b6a99e70e6675b98c389f23d5134af72e737a04047f0752f0",
+      "exit": 0,
+      "log": "render_bibliography.log",
+      "log_sha256": "ea588207ecb962b9313dfaaeb55bbf2b12d7a3439a73d8891c798b7e64fbaeed"
+    },
+    {
+      "args": [
+        "computations/maintenance/render_claim_registry.py",
+        "--check"
+      ],
+      "source_sha256": "f3c6c02e4a50730e20ddabe31267eda4226735689abbc12020eb9aa7ffbac783",
+      "exit": 0,
+      "log": "render_claim_registry.log",
+      "log_sha256": "ca57b079e313b85e314f167b8b2784cc10aadcdf7ec672b35a78d9065ad3dc5a"
+    },
+    {
+      "args": [
+        "computations/maintenance/render_errata.py",
+        "--check"
+      ],
+      "source_sha256": "3f3d5c593f797576befeedb943867315e681d2bcf2f29b1d16e11e0f98159498",
+      "exit": 0,
+      "log": "render_errata.log",
+      "log_sha256": "4c0cee0495ac114569d0dc29c4b2d2ffec590d0b532696fa296de85e50e96efc"
+    },
+    {
+      "args": [
+        "computations/maintenance/render_research_views.py",
+        "--check"
+      ],
+      "source_sha256": "20b9f95773e7972e283e8358d7448254eba433a71c09a34a6200f36965a4042c",
+      "exit": 0,
+      "log": "render_research_views.log",
+      "log_sha256": "77d8f3f326c3a4c06c05f9e6a853324a9dc2cdf600821ce85a2ab0f3638e6683"
+    },
+    {
+      "args": [
+        "computations/maintenance/render_status.py",
+        "--check"
+      ],
+      "source_sha256": "20d29e8f41083b4eaa0f47d4596623920f9b07a5fb84e4c2afa8bc7a97f87bb3",
+      "exit": 0,
+      "log": "render_status.log",
+      "log_sha256": "c13d82bc335c4b8ca33961a4e133fd64824209af734e8257b816d8e74bce78b0"
+    },
+    {
+      "args": [
+        "computations/maintenance/render_results.py",
+        "--check"
+      ],
+      "source_sha256": "beca4d10552d69da70bf241936058ccad7022823dd44f5f10ad0d2841010e062",
+      "exit": 0,
+      "log": "render_results.log",
+      "log_sha256": "a91233605418c179587c5f70dd78809b14cc1585911359a16e9be8fc834ad7dc"
+    },
+    {
+      "args": [
+        "computations/maintenance/render_appendix_a.py",
+        "--check"
+      ],
+      "source_sha256": "8beb6679dd6e4196fe3b92aede620ef2a49f1ec744a577d3a4ff5fde06469166",
+      "exit": 0,
+      "log": "render_appendix_a.log",
+      "log_sha256": "4ce73b828e9d4f920320281eb177240ed42317a4dceb16adfe5c45147ba23599"
+    },
+    {
+      "args": [
+        "computations/maintenance/render_manuscript_scope.py",
+        "--check"
+      ],
+      "source_sha256": "90d5bf539f7c3e9d82d17f5c4afec5e8b732a0c76deb4fb909d07c72e639eba0",
+      "exit": 0,
+      "log": "render_manuscript_scope.log",
+      "log_sha256": "fe18a4ffe89ac88b44190997b211278890dacc41f0e167e16cbbcacc0640918b"
+    },
+    {
+      "args": [
+        "computations/maintenance/frozen_packets.py",
+        "--check"
+      ],
+      "source_sha256": "f2fffc826b23f4c2c5fb717298200faa71f08b9b36acf19910cbbb829ae98979",
+      "exit": 0,
+      "log": "frozen_packets.log",
+      "log_sha256": "523b8ca7883c579fb76a765f0a22490e38e05d7d5cf4ae76d1bc7265741347b3"
+    },
+    {
+      "args": [
+        "computations/verification/repository_audit.py"
+      ],
+      "source_sha256": "1bc86e4cac165940003a4581f334f5a904bc03ff899155694827d692025a08c5",
+      "exit": 0,
+      "log": "repository_audit.log",
+      "log_sha256": "197d1403b25a79462793357cd5700c87217b146eb72d193c7bf74f810018461c"
+    },
+    {
+      "args": [
+        "computations/verification/text_control_audit.py"
+      ],
+      "source_sha256": "e403f19901a94608360a95fe336c3edd4ea827f7e77281c26db574a655df5a34",
+      "exit": 0,
+      "log": "text_control_audit.log",
+      "log_sha256": "1a42505db00fd87b236024ac4a4552838336183bf3a8474b65c43ce47017b0d0"
+    }
+  ],
+  "status_sha256_after": "f3f51c0f24b6385e37e480c602827b73ad4b76bcd8b552849c76d9a0d3a5a413",
+  "command_sources_unchanged": true,
+  "workflow_unchanged": true,
+  "status": "PASS"
+}

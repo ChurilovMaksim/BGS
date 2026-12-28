@@ -110,9 +110,12 @@ trace difference. For each whole-time or isolated-block trace,
 the difference of the two defects has rank at most twice this.
 Terminal perturbation uses the UNREDUCED absolute number and first
 moment of the physical clock coefficients, not the smaller
-period-five bare reductions. These yield transfer corrections
-≤2.721·10^-69 (rational transverse) and <5·10^-65
-(smooth clipped terminals). The common sign of the physical
+period-five bare reductions. The independently reconstructed generic telescoping bound gives
+transfer corrections <1.021·10^-67 (rational transverse) and
+<1.227·10^-65 (smooth clipped terminals). The sharper rational
+radius 2.721·10^-69 recorded historically is not re-established by
+this generic estimate; all original printed intervals and signs
+hold with the conservative radius. The common sign of the physical
 phase-conjugation symmetry makes the scalar real; the intervals
 already certify its real part without requiring that symmetry.
 
@@ -183,3 +186,50 @@ telescoping bounds (far below one) preserves the strict negative
 sign at literal coupling. This removes arbitrary upper clipping
 in one finite forward diagnostic only. It is not a sign theorem
 for the full BGS remainder or for asymptotically many sizes.
+
+
+## Independent directed finite tightening (28 December 2026)
+
+The [complete directed replay](../../record/audits/editorial_review_cycle34_20261228/trace992/README.md)
+constructs all 25 uniform-origin 81-by-81 bare blocks from exact
+translation-character projection and modular chirps, independently
+of the older fixed-point matrix arithmetic. At directed precisions
+256 and 512 bits, the 40 chronological inverse coefficients, their
+true inverse recurrence, 40 cross-block positions and 5300
+ungrouped trace chains are checked, using the opposite short-arm
+association before contraction. This gives the same table with
+overlapping directed entries. The literal transfer uses the generic
+unreduced clock mass and moment bound above.
+
+For the clipped cubic profile, integrate on [1,2] using outward
+interval cells and exact monotonicity of 1−χ. The tail on [2,∞) is
+evaluated by two integrations by parts and the directed entire Si
+series. For the actual forward-only aperture, use the same sharp
+step mixture but sum the geometric mod-five series *under* the
+vertical-ray integral; its denominator is uniformly greater than
+0.15 in modulus and the decaying exponential gives an integrable
+dominating function. With ω=2π/L and w=exp(iωv−ωy), the corrections
+are the real parts of the integrals of
+w^a(1−w^d)/[(v+iy)^3(1−w^5)] against dy dμ(v).
+Positive exact Stieltjes cell masses and directed interval integrands
+control the entire rectangle [1,2]×[0,6]; the tail y≥6 is
+bounded by 2 exp(−6ωa)/(0.15ωa).
+The full-line residue weights and the cutoff correction produce
+the two actual forward contrast vectors, each of zero sum.
+Direct full-table contraction and the adjusted-diagonal contraction
+agree within the directed enclosures. With original unreduced
+all-integer and forward absolute mass and first moment retained,
+the literal forward transfer correction is <3.652·10^-40.
+
+The resulting literal real intervals, raw before N^-4, are:
+
+| Terminal | Certified interval |
+|---|---:|
+| Rational clipped transverse | [8.987799601633851570, 8.987799601633851571] |
+| Cubic clipped transverse | [1120.118138935955, 1120.204841753309] |
+| Cubic clipped full q-product | [−2240.755537583131, −2240.650924943723] |
+| Cubic forward-only full q-product, no upper cutoff | [−1939.295681919343, −1848.364338006263] |
+
+The older broad intervals and strict forward sign remain valid. No
+claim is made about an infinite-dimensional sequence, the full
+unmarked statistic, or the native BGS limit.

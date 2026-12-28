@@ -133,6 +133,15 @@ class InventoryReconciliationTests(unittest.TestCase):
             self.assertEqual(ip.stat().st_mode & 0o777,0o644)
             q=subprocess.run(command+["--check"],capture_output=True,text=True)
             self.assertEqual(q.returncode,0,q.stdout+q.stderr)
+            # A second reviewed edit, without staging or committing, must
+            # recover the newly saved blob and retain the prior row.
+            self.new["claims"][0]["boundary"]="second finite bound"
+            (root/"record/claims.json").write_bytes(encode(self.new))
+            q=subprocess.run(command+["--reviewed-id","BGS-TRACE-001"],capture_output=True,text=True)
+            self.assertEqual(q.returncode,0,q.stdout+q.stderr)
+            self.assertEqual(json.loads(ip.read_text())["claims"][0]["boundary"],"second finite bound")
+            q=subprocess.run(command+["--check"],capture_output=True,text=True)
+            self.assertEqual(q.returncode,0,q.stdout+q.stderr)
     def test_no_evidence_flag_promotion(self):
         self.inv["claims"][1]["methods"]=["lean_formalization"]
         with self.assertRaisesRegex(ValueError,"proof tags"):

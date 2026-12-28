@@ -844,3 +844,5 @@ import Bgs.DirectionalCompression
 import Bgs.StaticExterior
 
 import Bgs.PrefixCauchy
+
+import Bgs.CharacterCutoff

@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "f0e9dc53c243fc78bbc056a5c3dc5c7a76a8388b",
+  "source_blob_sha": "10480577bfe0bb47f030322cce8eea3ea2905c9a",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -41853,8 +41853,8 @@
       "id": "BGS-TRACE-992",
       "title": "Finite signed long-cut certificates for the literal N=41 map",
       "state": "proved",
-      "ledger_status": "PROVED FINITE SIGNED LONG-CUT ENCLOSURES AT LITERAL COUPLING; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
-      "boundary": "For N=41, h=40, block length 8, and cut at lag 4, the selected rational transverse diagnostic is positive at literal tau. Clipped cubic transverse and full q-product have opposite signs, and the forward base aperture m>=41 with no upper clip has negative full q-product. These concern the specified finite long cut, not the full unmarked observable, a sign theorem for all long returns, or an asymptotic conclusion. Independent 2026-12-27 review: Finite literal N=41 signed long-cut certificates; higher-precision exact fixed-point replay reproduces the narrower claimed transverse interval; strict signs preserved.",
+      "ledger_status": "PROVED FINITE SIGNED LONG-CUT ENCLOSURES AT LITERAL COUPLING; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27); FRESH DIRECTED COMPRESSED TABLE, CUBIC AND FORWARD TAIL RECERTIFICATION (2026-12-28)",
+      "boundary": "For N=41, h=40, block length 8, and cut at lag 4, the selected rational transverse diagnostic is positive at literal tau. Clipped cubic transverse and full q-product have opposite signs, and the forward base aperture m>=41 with no upper clip has negative full q-product. These concern the specified finite long cut, not the full unmarked observable, a sign theorem for all long returns, or an asymptotic conclusion. Independent 2026-12-27 review: Finite literal N=41 signed long-cut certificates; higher-precision exact fixed-point replay reproduces the narrower claimed transverse interval; strict signs preserved. Fresh independent directed 25-block compressed bare table and chronological inverse, clipped and actual forward-only interval quadrature give rational transverse [8.987799601633851570,8.987799601633851571], clipped transverse [1120.118138935955,1120.204841753309], clipped full-q [-2240.755537583131,-2240.650924943723], forward-only full-q [-1939.295681919343,-1848.364338006263], including conservative independently valid literal transfer. Historical smaller rational transfer radius not re-established; all earlier strict intervals/signs survive. Same finite selected N41 cut only.",
       "evidence": [
         "evidence/research/native_finite_long_cut_certificates/README.md",
         "evidence/research/native_finite_long_cut_certificates/expected.jsonl",
@@ -41863,7 +41863,10 @@
         "record/audits/legacy_batch68_20261227/trace992-tight-precision.md",
         "evidence/executions/20261227/legacy_batch68/992_tighter.log.txt",
         "evidence/executions/20261227/legacy_batch68/992_narrow_guard.log.txt",
-        "evidence/executions/20261227/legacy_batch68/replay_legacy_trace992_tight_precision.txt"
+        "evidence/executions/20261227/legacy_batch68/replay_legacy_trace992_tight_precision.txt",
+        "record/audits/editorial_review_cycle34_20261228/trace992/README.md",
+        "record/audits/editorial_review_cycle34_20261228/trace992/portable-replay.tar.gz",
+        "record/audits/editorial_review_cycle34_20261228/trace992/root-normal.json"
       ],
       "verifiers": [
         "computations/verification/replay_native_finite_long_cut_certificates.py",
@@ -41872,7 +41875,7 @@
       ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 8,
+        "evidence": 11,
         "verifiers": 3,
         "formalization": 0
       },
@@ -70351,7 +70354,7 @@
       "id": "BGS-TRACE-1849",
       "title": "Genuine unitary-moment top-mode obstruction and fixed primitive-polarization native holonomy gap",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28); FRESH INDEPENDENT SCOPED MATHEMATICAL AND FINITE AUDIT (2026-12-28)",
       "boundary": "A genuine monomial/Haar ensemble has an exact one-copy Haar moment, a rank-three two-copy moment with a unique, highly delocalized, slow complementary mode and no Heisenberg decay. It is not the native map. The actual two winding tests exclude every integral primitive polarization template of size at most N^beta, beta<1, with no arbitrary-basis, full-spectrum, or unmonitored implication. Historical TRACE1290 already noted the equal-index obstruction in isolation.",
       "evidence": [
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/README.md",
@@ -70360,7 +70363,9 @@
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_pressure_1849_1852.md",
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md",
         "record/audits/legacy_batch109_20261228/trace18451853.md",
-        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log"
+        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log",
+        "record/audits/editorial_review_cycle34_20261228/fm1849_1852/RECEIPT.md",
+        "record/audits/editorial_review_cycle34_20261228/fm1849_1852/root-normal.log"
       ],
       "verifiers": [
         "computations/verification/verify_monomial_native_polarization.py"
@@ -70369,7 +70374,7 @@
         "formalization/Bgs/MonomialNativePolarizationFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 7,
+        "evidence": 9,
         "verifiers": 1,
         "formalization": 1
       },
@@ -70393,7 +70398,7 @@
       "id": "BGS-TRACE-1850",
       "title": "Quantitative native coherence obstruction for two intersecting pair translations and partial matching of dephasing-soft edges",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28); FRESH INDEPENDENT SCOPED MATHEMATICAL AND FINITE AUDIT (2026-12-28)",
       "boundary": "For any four-leg density and any two nontrivial finite physical displacement subgroups, the sum of two true fixed-winding deficits, one-leg loss and the two overlapping pair-twirl trace losses is at least (tau/3000)^2/24 eventually. Soft edges form a matching; all finite stabilizer collision templates, even noncyclic, and incoherent sectors are excluded from jointly vanishing tests. Actual TRACE1812 complementary qualitative modes obstruct a dephasing bridge; no fixed-rate gap follows.",
       "evidence": [
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/README.md",
@@ -70402,7 +70407,9 @@
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_pressure_1849_1852.md",
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md",
         "record/audits/legacy_batch109_20261228/trace18451853.md",
-        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log"
+        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log",
+        "record/audits/editorial_review_cycle34_20261228/fm1849_1852/RECEIPT.md",
+        "record/audits/editorial_review_cycle34_20261228/fm1849_1852/root-normal.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_overlapping_pair_twirl.py"
@@ -70411,7 +70418,7 @@
         "formalization/Bgs/OverlappingPairTwirlFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 7,
+        "evidence": 9,
         "verifiers": 1,
         "formalization": 1
       },
@@ -70435,7 +70442,7 @@
       "id": "BGS-TRACE-1851",
       "title": "Actual moving monomial bases, all-fixed-degree Haar-subtracted collision quasimodes and a large column subspace",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28); FRESH INDEPENDENT SCOPED MATHEMATICAL AND FINITE AUDIT (2026-12-28); NAMED FINITE HILBERT-SPACE LEAN CONSTITUENTS (2026-12-28)",
       "boundary": "A single moving one-body basis gives genuine tracial monomial dynamics and diagonal sampling for every fixed continuous observable. Its Haar-subtracted collision template is a qualitative quasimode and in degree two nearly lies in the true broad range; fixed-degree Haar weight N/binom(N+k-1,k). The column-phase family gives nearly linear multiplicity with no explicit decay clock. No four-distinct or same-sign Haar law for the collision template and no monitored eigenvalue asserted.",
       "evidence": [
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/README.md",
@@ -70444,18 +70451,24 @@
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_pressure_1849_1852.md",
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md",
         "record/audits/legacy_batch109_20261228/trace18451853.md",
-        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log"
+        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log",
+        "record/audits/editorial_review_cycle34_20261228/fm1849_1852/RECEIPT.md",
+        "record/audits/editorial_review_cycle34_20261228/fm1849_1852/root-normal.log",
+        "record/audits/editorial_review_cycle34_20261228/lean1851_1852/character-cutoff-review.md",
+        "record/audits/editorial_review_cycle34_20261228/lean1851_1852/character-cutoff-receipt.json",
+        "record/audits/editorial_review_cycle34_20261228/lean1851_1852/named_constituents.json"
       ],
       "verifiers": [
         "computations/verification/verify_native_moving_monomial_collision.py"
       ],
       "formalization": [
-        "formalization/Bgs/MovingMonomialCollisionFinite.lean"
+        "formalization/Bgs/MovingMonomialCollisionFinite.lean",
+        "formalization/Bgs/CharacterCutoff.lean"
       ],
       "receipt_counts": {
-        "evidence": 7,
+        "evidence": 12,
         "verifiers": 1,
-        "formalization": 1
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",
@@ -70477,7 +70490,7 @@
       "id": "BGS-TRACE-1852",
       "title": "All-phase commuting product quasimodes with exact flat complete same-sign marginals and almost quadratic hard-complementary capacity",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28); FRESH INDEPENDENT SCOPED MATHEMATICAL AND FINITE AUDIT (2026-12-28); NAMED FINITE HILBERT-SPACE LEAN CONSTITUENTS (2026-12-28)",
       "boundary": "At divisible Rokhlin height h tending to infinity arbitrarily slowly, every sampled phase has exactly N^k/h-N^(k-1) orthogonal actual unitary products with exact universal Haar orthogonality and exact flat complete same-sign marginals. They approximate any moving phase and have direct-pair independent area Husimi law. In degree two a positive spectral cutoff transfers almost N^2/b(N) true hard-complementary directions for every prescribed b(N) tending to infinity. Only o(1) defects; projected arbitrary superpositions need not stay products or flat, and no algebraic eigenvalues follow.",
       "evidence": [
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/README.md",
@@ -70486,18 +70499,24 @@
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_pressure_1849_1852.md",
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md",
         "record/audits/legacy_batch109_20261228/trace18451853.md",
-        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log"
+        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log",
+        "record/audits/editorial_review_cycle34_20261228/fm1849_1852/RECEIPT.md",
+        "record/audits/editorial_review_cycle34_20261228/fm1849_1852/root-normal.log",
+        "record/audits/editorial_review_cycle34_20261228/lean1851_1852/character-cutoff-review.md",
+        "record/audits/editorial_review_cycle34_20261228/lean1851_1852/character-cutoff-receipt.json",
+        "record/audits/editorial_review_cycle34_20261228/lean1851_1852/named_constituents.json"
       ],
       "verifiers": [
         "computations/verification/verify_native_all_phase_commuting_products.py"
       ],
       "formalization": [
-        "formalization/Bgs/AllPhaseCommutingProductsFinite.lean"
+        "formalization/Bgs/AllPhaseCommutingProductsFinite.lean",
+        "formalization/Bgs/CharacterCutoff.lean"
       ],
       "receipt_counts": {
-        "evidence": 7,
+        "evidence": 12,
         "verifiers": 1,
-        "formalization": 1
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",

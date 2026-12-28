@@ -149,6 +149,13 @@ def main() -> int:
             print("claim-inventory: no changes")
             return 0
         encoded=(json.dumps(out,ensure_ascii=False,indent=2)+"\n").encode()
+        # Persist the new immutable local blob anchor so a second reviewed
+        # edit before the next commit can resolve it. No branch or index move.
+        new_blob=subprocess.check_output(
+            ["git","-C",str(root),"hash-object","-w","--stdin"],input=new,
+            stderr=subprocess.PIPE).decode().strip()
+        if new_blob!=out["source_blob_sha"]:
+            raise ValueError("could not save the exact new registry anchor")
         # Check for observed concurrent edits before an atomic replacement.
         with tempfile.NamedTemporaryFile(dir=ip.parent,prefix=".inventory-",delete=False) as f:
             tmp=Path(f.name);f.write(encoded)
@@ -161,7 +168,7 @@ def main() -> int:
             tmp.unlink(missing_ok=True)
         print(f"claim-inventory: reconciled {len(changed)} explicitly reviewed rows; risk/proof tags preserved")
         return 0
-    except (OSError,ValueError,TypeError,KeyError) as e:
+    except (OSError,ValueError,TypeError,KeyError,subprocess.CalledProcessError) as e:
         print("claim-inventory: FAIL:",e)
         return 1
 

@@ -1,7 +1,7 @@
 {
   "schema": "bgs-manuscript-artifact-history-v1",
   "scope": "Historical exact PDF byte parts. Each immutable Git commit is reachable from the verified published editorial branch baseline. Historical source and artifact bytes remain in Git. Only redundant old active-tree copies may be removed; current snapshot remains separate. These are typesetting receipts, not proof certifications.",
-  "verified_public_branch_baseline": "338d975d10d1cc4db1eef25feea21375fea876f5",
+  "verified_public_branch_baseline": "f9c98661de416cd24430c3972df10cc164c26047",
   "snapshots": [
     {
       "label": "Reconciled historical audit",
@@ -762,6 +762,32 @@
           "path": "manuscript/artifacts/20261228_editorial_cycle32/BGS_unified.pdf.part03",
           "bytes": 188997,
           "sha256": "d7af7e05f9a8c771242cbdcb25fd19e68a3b701d82f86f555a9d243347a1d0dc"
+        }
+      ]
+    },
+    {
+      "label": "2026-12-28 editorial cycle 33 (verified PDF, normalized receipt)",
+      "commit": "f9c98661de416cd24430c3972df10cc164c26047",
+      "tree": "03d72b581410b1a1eaafc571c041bca73edf58ba",
+      "snapshot_receipt_sha256": "4a00bdfa3c12b46518a7a42c06deb8ceac4579f374cf91e4b84256c14cec7e6a",
+      "page_count": 3226,
+      "pdf_bytes": 19196090,
+      "pdf_sha256": "e6821c064f174914be661b533d4064dd2bbc047ce5ab2d1c5b669a3f01628e8b",
+      "parts": [
+        {
+          "path": "manuscript/artifacts/20261228_editorial_cycle33/BGS_unified.pdf.part01",
+          "bytes": 9500000,
+          "sha256": "34dc46f2c125f9cfddda3236e475a5d9c85df4d59e5e029c876a188029d0323c"
+        },
+        {
+          "path": "manuscript/artifacts/20261228_editorial_cycle33/BGS_unified.pdf.part02",
+          "bytes": 9500000,
+          "sha256": "c94248d5c8d3ab9a8fb36bfcca8185fdb2855a65bd5ee899ca899d87bc38ff57"
+        },
+        {
+          "path": "manuscript/artifacts/20261228_editorial_cycle33/BGS_unified.pdf.part03",
+          "bytes": 196090,
+          "sha256": "66c541ae3f0b0bf4ef0702240049475c4e937736368209c0942c64c9a4f782c8"
         }
       ]
     }
