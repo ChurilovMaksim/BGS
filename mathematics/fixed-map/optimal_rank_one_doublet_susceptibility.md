@@ -135,12 +135,12 @@ maximum matching bonus \(\sum(1-t h)_+\) on the path through consecutive
 points wholly inside \([0,L)\), where edge length \(h\) is their distance.
 Then for each \(t\ge0\), and each fixed \(0<\sigma<1\),
 \[
- \begin{split}
+ \begin{aligned}
  P_N(t)&\longrightarrow P_\nu(t)
    =\lim_{L\to\infty} L^{-1}\mathbb E_\nu B_{L,t},\\
  D_N(\sigma)&\longrightarrow D_\nu(\sigma)
-   =\inf_{t\ge0}\{t\sigma+P_\nu(t)\}.                            \tag{5}
- \end{split}
+   =\inf_{t\ge0}\{t\sigma+P_\nu(t)\}.
+ \end{aligned}\tag{5}
 \]
 No ergodicity, second-moment convergence, or uniform small-budget rate
 is required. This is a functional of the entire local law, not just its

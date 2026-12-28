@@ -111475,12 +111475,12 @@ Apply verbatim the pole-inclusive half-open count identity of the preceding dept
 \textbf{Dependencies and verification boundary.} Exact split depth decomposition and Cayley cut/pole/arrival readout of the preceding depth-resolved theorem; normalized summed L\ensuremath{{}^1} from the preceding weak Cayley theorem; improved primitive cubic character mass from its cubic stationary phase companion; canonical summable pair estimate TRACE1977/1984 and exact arithmetic cluster law companion. The new ingredient is the sparse-depth nearest-tooth rank deletion at each cut plus the positive maximum/mean moment bound. No external theorem beyond those maintained results and finite Hermitian inertia rank/HS inequalities already proved. Independent analytic review, finite combinatorial/numerical and Lean constituent checks separate. Literal BGS remains open.
 \endgroup
 
-% Dirac proof source SHA256: 94730a9a792e1aa89e0fd328dc4ea77e68d4d484748a7075e4743db07ee91867
+% Dirac proof source SHA256: 3c915688410a35551c0ffe0714288884b0c2c826d9bac3d1adba81ca67fb295b
 \begingroup
 \setlength{\emergencystretch}{6em}
 \section{Stable classical observation gap for a sufficiently large fixed
 residual
-alphabet}\label{stable-classical-observation-gap-for-a-sufficiently-large-fixed-residual-alphabet}
+alphabet}\label{dirac-2005a-stable-classical-observation-gap-for-a-sufficiently-large-fixed-residual-alphabet}
 
 \textbf{Registry:} BGS-TRACE-2005. Analytic proof and scoped finite
 kernels below are distinct; integrate only on independently verified
@@ -111495,33 +111495,34 @@ closes the first, not the second, input in
 small fixed alphabet. Relative to the Hilbert wave at commit
 7378be3b9390f25f0136b165200f6b8442cef28c.
 
-\subsection{1. Statement}\label{statement}
+\subsection{1. Statement}\label{dirac-2005a-statement}
 
 Let \(M=\mathbb T^2\) be the native area torus in its unimodular adapted
-coordinates, with normalized area. Let G\_j\^{}t, j=0,1,2, be the actual
-period-one Hamiltonian observation actions of
+coordinates, with normalized area. Let \(G_j^t,\ j=0,1,2\), be the
+actual period-one Hamiltonian observation actions of
 \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_collective_total_hop_classical_gap_quantum_delocalization.md}{TRACE-1917
 §1}:
 \(G_0^t=T_{v_0}^t,\ G_1^t=K_1T_w^tK_1^{-1},\ G_2^t=K_1K_2T_{w_2}^tK_2^{-1}K_1^{-1}\),
 with \(v_0=(0,1)\), \(w=(-4,3)\), \(w_2=(-24,17)\). At the preceding low
-coset parameters ξ=(ξ\_0,ξ\_1) in {[}0,1/K{]}\^{}2 retain the actual
-conjugated maps G\_\{j,ξ\}\^{}t from TRACE-2001, not the zero-coset
+coset parameters \(\xi=(\xi_0,\xi_1)\in[0,1/K]^2\) retain the actual
+conjugated maps \(G_{j,\xi}^t\) from TRACE-2001, not the zero-coset
 maps. Equivalently, the finite-subgroup generator and its powers have
 the previously specified smooth kick/translation formulas with the
 preceding low-coset unitary translations inserted in their chronological
-positions. The only parameter property needed is: if K\_i→∞, allowed
-ξ\_i→0 and m\_i/K\_i→t mod 1, then
-G\_\{j,\xi\_i\}\textsuperscript{\{m\_i/K\_i\}→G\_j}t in C\^{}∞, together
-with the inverses. This follows by composition and inversion of the
-fixed finite number of smooth diffeomorphisms and translations on the
-compact torus, with times and baseline parameters in compact sets. No
-growing product or derivative over m\_i iterations is used. Write
-π(F)f=f∘F, and write U(F) for the corresponding diagonal pullback
-f∘(F×F) on L²(M²).
+positions. The only parameter property needed is: if \(K_i\to\infty\),
+allowed \(\xi_i\to0\) and \(m_i/K_i\to t\pmod1\), then
+\(G_{j,\xi_i}^{m_i/K_i}\to G_j^t\) in \(C^\infty\), together with the
+inverses. This follows by composition and inversion of the fixed finite
+number of smooth diffeomorphisms and translations on the compact torus,
+with times and baseline parameters in compact sets. No growing product
+or derivative over \(m_i\) iterations is used. Write
+\(\pi(F)f=f\circ F\), and write U(F) for the corresponding diagonal
+pullback \(f\circ(F\times F)\) on \(L^2(M^2)\).
 
-There exist K\_0\textless∞ and γ\textgreater0, depending on the literal
-map, such that for every allowed odd K≥K\_0 (in particular every fixed
-such K independently of the subsequent N→∞) and every allowed ξ, \[
+There exist \(K_0<\infty\) and \(\gamma>0\), depending on the literal
+map, such that for every allowed odd \(K\ge K_0\) (in particular every
+fixed such K independently of the subsequent \(N\to\infty\)) and every
+allowed \(\xi\), \[
  T^{(2)}_{K,\xi}=\frac13\sum_{j=0}^2\frac1K\sum_{m=0}^{K-1}
        U(G_{j,\xi}^{m/K}),\qquad
  \bigl\|T^{(2)}_{K,\xi}|_{\mathbf{1}^{\perp}}\bigr\|_{2\to2}\le1-\gamma .                  \tag{1}
@@ -111529,24 +111530,25 @@ such K independently of the subsequent N→∞) and every allowed ξ, \[
 projection. The gap applies to \textbf{all} square-integrable centered
 superpositions; it is not diagonal coefficient decay or a finite-label
 cutoff. In fact (1) gives a stable, uniformly twisted gap: for
-H\_0=L²(M)⊖C, any Hilbert spectator E, any three unitary representations
-σ\_j of Z/K on E, and any three characters c\_j mod K, the positive
-operator \[
+\(H_0=L^2(M)\ominus\mathbb C\), any Hilbert spectator E, any three
+unitary representations \(\sigma_j\) of \(\mathbb Z/K\) on E, and any
+three characters \(c_j\bmod K\), the positive operator \[
  \frac1{3K}\sum_{j,m}e_K(-c_jm)\,
           \pi(G_{j,\xi}^{m/K})|_{H_0}\otimes\sigma_j(m)
-\] has norm ≤1−γ/2. No compatibility among the three spectator
-representations or their characters is needed beyond the cyclic law for
-each j. The centered factor may be observed with a common reversed
-orientation, or m↦−m independently per subgroup, since the
-\emph{unweighted} diagonal pair average is unchanged. For zero cosets
-the result applies also to multiplication m↦b m, b a fixed nonzero
-integer, after replacing each cyclic subgroup by its image of order
-K/gcd(K,b), provided this order is at least K\_0. This last assertion
-concerns the classical observer, not harmonic control of a quantum echo.
+\] has norm \(\le1-\gamma/2\). No compatibility among the three
+spectator representations or their characters is needed beyond the
+cyclic law for each j. The centered factor may be observed with a common
+reversed orientation, or \(m\mapsto -m\) independently per subgroup,
+since the \emph{unweighted} diagonal pair average is unchanged. For zero
+cosets the result applies also to multiplication \(m\mapsto bm\), b a
+fixed nonzero integer, after replacing each cyclic subgroup by its image
+of order \(K/\gcd(K,b)\), provided this order is at least \(K_0\). This
+last assertion concerns the classical observer, not harmonic control of
+a quantum echo.
 
 \subsection{2. Context: aliasing survives, but it does not produce
 almost invariant
-vectors}\label{context-aliasing-survives-but-it-does-not-produce-almost-invariant-vectors}
+vectors}\label{dirac-2005a-context-aliasing-survives-but-it-does-not-produce-almost-invariant-vectors}
 
 TRACE-2001 proves the discrete observer at fixed K need not approximate
 its continuous analogue in operator norm; some individual high-resonant
@@ -111554,85 +111556,89 @@ character even has excess at least 1/3 at zero twist. We do not make
 that comparison. Instead, test the weak limits of putative bad vectors
 and their high-frequency \textbf{directions} separately.
 
-Suppose (1) fails in the stated uniform sense. There are K\_i→∞, allowed
-ξ\_i and unit centered f\_i∈L²(M²) with ⟨f\_i,T\_i f\_i⟩→1. For the
-individual cyclic averages P\_\{j,i\}, positivity and idempotence give
+Suppose (1) fails in the stated uniform sense. There are
+\(K_i\to\infty\), allowed \(\xi_i\) and unit centered
+\(f_i\in L^2(M^2)\) with \(\langle f_i,T_i f_i\rangle\to1\). For the
+individual cyclic averages \(P_{j,i}\), positivity and idempotence give
 \[
- \sum_j\|(I-P_{j,i})f_i\|^2=3(1-\langle f_i,T_i f_i\rangle)\to0,
- \quad
+ \begin{aligned}\sum_j\|(I-P_{j,i})f_i\|^2&=3(1-\langle f_i,T_i f_i\rangle)\to0,
+ \\
  \sup_m\|U(G_{j,\xi_i}^{m/K_i})f_i-f_i\|
- \le 2\|(I-P_{j,i})f_i\|.                                             \tag{2}
-\] Thus every \emph{power} moves f\_i by o(1), with no multiplication of
-the error by m. On a subsequence take f\_i⇀f.~For each fixed t round t
-to the nearest grid time, and test (2) against a fixed smooth function.
-The \emph{adjoints on that test} converge in L² by C\^{}∞ convergence of
-the inverse maps. Hence U(G\_j\^{}t)f=f for every j,t (one may first use
+ &\le2\|(I-P_{j,i})f_i\|.\end{aligned}\tag{2}
+\] Thus every \emph{power} moves \(f_i\) by \(o(1)\), with no
+multiplication of the error by m. On a subsequence take
+\(f_i\rightharpoonup f\). For each fixed t round t to the nearest grid
+time, and test (2) against a fixed smooth function. The \emph{adjoints
+on that test} converge in \(L^2\) by \(C^\infty\) convergence of the
+inverse maps. Hence \(U(G_j^t)f=f\) for every \(j,t\) (one may first use
 rational t and strong continuity). By the actual continuous pair
 ergodicity of
 \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_collective_total_hop_classical_gap_quantum_delocalization.md}{TRACE-1917
-§3, (7)}, f is constant. Since f is centered, f=0.
+§3, (7)}, f is constant. Since f is centered, \(f=0\).
 
 \subsection{3. Uniform order-zero covariance for smoothly convergent
-maps}\label{uniform-order-zero-covariance-for-smoothly-convergent-maps}
+maps}\label{dirac-2005a-uniform-order-zero-covariance-for-smoothly-convergent-maps}
 
 We state the compactness detail because comparing the two Koopman
-operators in L² operator norm is NOT valid. On T\^{}d, d=4 here, for a
-smooth a(x,ω) on the unit cosphere use A\_a
-e\_k=a(x,k/\textbar k\textbar)e\_k for k≠0 and any bounded choice at
-zero. Fourier expansion in x gives boundedness by the sum of the suprema
-of its base Fourier coefficients. A\_a A\_b−A\_\{ab\} and
-A\_a\^{}*−A\_\{bar a\} are compact: for finite base Fourier sums use
+operators in \(L^2\) operator norm is NOT valid. On
+\(\mathbb T^d,\ d=4\) here, for a smooth \(a(x,\omega)\) on the unit
+cosphere use \(A_a e_k=a(x,k/|k|)e_k\) for \(k\ne0\) and any bounded
+choice at zero. Fourier expansion in x gives boundedness by the sum of
+the suprema of its base Fourier coefficients. \(A_a A_b-A_{ab}\) and
+\(A_a^*-A_{\overline a}\) are compact: for finite base Fourier sums use
 that changing k by any fixed offset changes a smooth direction
-multiplier by o(1) as \textbar k\textbar→∞; then approximate the symbols
+multiplier by \(o(1)\) as \(|k|\to\infty\); then approximate the symbols
 by absolutely summable smooth base Fourier expansions. For the weak-null
 unit sequence, diagonal extraction gives \[
        \langle f_i,A_a f_i\rangle\longrightarrow\int_{S^*M^2} a\,d\nu.
-\] Indeed the limit on smooth tests is positive: for a real a≥0 use the
-square root of a+ε, the product/adjoint rules, and ε↓0. Positivity on
-smooth symbols extends the functional with sup norm bound and total mass
-1. This is the direct argument of TRACE-1398, first proof, in four
-rather than two torus variables.
+\] Indeed the limit on smooth tests is positive: for a real \(a\ge0\)
+use the square root of \(a+\varepsilon\), the product/adjoint rules, and
+\(\varepsilon\downarrow0\). Positivity on smooth symbols extends the
+functional with sup norm bound and total mass 1. This is the direct
+argument of TRACE-1398, first proof, in four rather than two torus
+variables.
 
-For any smooth volume-preserving S, set Λ\_S(x,ω)=(Sx,
-DS(x)\textsuperscript{\{-T\}ω/\textbar DS(x)}\{-T\}ω\textbar). The
+For any smooth volume-preserving S, set
+\(\Lambda_S(x,\omega)=(Sx,DS(x)^{-T}\omega/|DS(x)^{-T}\omega|)\). The
 fixed-map formula of
 \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_classical_microlocal_subcritical_quantum_commutator_spectral_uncertainty.md\#eq:fixed-direction-egorov-modulo-compact}{TRACE-1398,
-eq. (fixed-direction-egorov-modulo-compact)}, is \[
+fixed-direction covariance formula}, is \[
  U(S)^{-1} A_a U(S)=A_{a\circ\Lambda_S^{-1}}+R(S,a)                    \tag{3}
 \] (here U(S) acts on the configuration torus in question). Importantly
-(3) applies in expectations to S\_i→S in C\^{}∞, with
-S\_i\textsuperscript{\{-1\}→S}\{-1\}: the symbols
-a∘Λ\_\{S\_i\}\^{}\{−1\} converge in C\^{}∞, so their operators converge
-in norm. The remainders give ⟨f\_i,R(S\_i,a)f\_i⟩→0. To check the
+(3) applies in expectations to \(S_i\to S\) in \(C^\infty\), with
+\(S_i^{-1}\to S^{-1}\): the symbols \(a\circ\Lambda_{S_i}^{-1}\)
+converge in \(C^\infty\), so their operators converge in norm. The
+remainders give \(\langle f_i,R(S_i,a)f_i\rangle\to0\). To check the
 uniform claim, use the local-kernel proof of TRACE-1398. In fixed
-diagonal charts the matrices B\_i(x,y)=∫₀¹ DS\_i\^{}\{-1\}(y+t(x−y))dt
-are uniformly invertible near the diagonal, with their inverses bounded
-in every fixed derivative order. After the frequency change
-η=B\_i(x,y)\^{}Tξ, subtract the diagonal principal amplitude; its factor
-y−x can be integrated by parts in η and leaves an amplitude of order −1
-with seminorms uniform in i. The separated kernels are uniformly smooth
-by the same integration by parts off the diagonal. Truncating at
-\textbar η\textbar≤R leaves uniformly smooth bounded kernels, a
-collectively compact family for fixed R. The remaining operator norms
-are ≤C\_a/R: Fourier-transform both chart base variables and use the
-uniform majorant
-C\_\{a,L\}(1+R)\textsuperscript{\{-1\}(1+\textbar k−η\textbar+\textbar η−k'\textbar)}\{-L\},
-L\textgreater2d+2, and Schur's test. Thus R(S\_i,a) sends the L² unit
-ball into a set precompact uniformly in i; along the weak-null f\_i its
-quadratic forms tend to zero. This also follows from the uniform H¹
-bound of order −1 remainders and Rellich compactness. No comparison
-S\_i−S multiplied by an input frequency is involved.
+diagonal charts the matrices
+\(B_i(x,y)=\int_0^1 DS_i^{-1}(y+t(x-y))\,dt\) are uniformly invertible
+near the diagonal, with their inverses bounded in every fixed derivative
+order. After the frequency change \(\eta=B_i(x,y)^T\xi\), subtract the
+diagonal principal amplitude; its factor \(y-x\) can be integrated by
+parts in \(\eta\) and leaves an amplitude of order \(-1\) with seminorms
+uniform in i. The separated kernels are uniformly smooth by the same
+integration by parts off the diagonal. Truncating at \(|\eta|\le R\)
+leaves uniformly smooth bounded kernels, a collectively compact family
+for fixed R. The remaining operator norms are \(\le C_a/R\):
+Fourier-transform both chart base variables and use the uniform majorant
+\(C_{a,L}(1+R)^{-1}(1+|k-\eta|+|\eta-k'|)^{-L}\), \(L>2d+2\), and
+Schur's test. Thus \(R(S_i,a)\) sends the \(L^2\) unit ball into a set
+precompact uniformly in i; along the weak-null \(f_i\) its quadratic
+forms tend to zero. This also follows from the uniform \(H^1\) bound of
+order \(-1\) remainders and Rellich compactness. No comparison \(S_i-S\)
+multiplied by an input frequency is involved.
 
 For any fixed finite word W in the limiting subgroups, and also its
 inverse, round each letter as in (2), keeping the actual low coset
-parameters at every approximating power. This produces W\_i→W and
-W\_i\textsuperscript{\{-1\}→W}\{-1\} in C\^{}∞. Moreover
-U(W\_i)f\_i−f\_i→0 by the fixed word length triangle inequality. Taking
-S\_i=W\_i×W\_i in (3) proves that ν is invariant under Λ\_\{W×W\}. There
-are only finitely many words needed in the following step.
+parameters at every approximating power. This produces \(W_i\to W\) and
+\(W_i^{-1}\to W^{-1}\) in \(C^\infty\). Moreover \(U(W_i)f_i-f_i\to0\)
+by the fixed word length triangle inequality. Taking
+\(S_i=W_i\times W_i\) in (3) proves that \(\nu\) is invariant under
+\(\Lambda_{W\times W}\). There are only finitely many words needed in
+the following step.
 
 \subsection{4. Inverse-paired log stretch excludes the defect
-measure}\label{inverse-paired-log-stretch-excludes-the-defect-measure}
+measure}\label{dirac-2005a-inverse-paired-log-stretch-excludes-the-defect-measure}
 
 \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_collective_total_hop_logarithmic_distance_drift.md}{TRACE-1931
 §1, (2)} constructs a finite family of actual continuous-group words
@@ -111643,66 +111649,67 @@ legitimate, and does not assume the initially reported choices were
 symmetric: for each ideal shear choose the same approximate Hamiltonian
 vector field at positive and negative times. Its two time maps are exact
 inverses and, by the explicit signed-time estimates there, each is
-within 10\^{}\{-11\} of the respective ideal in C¹. Its positive-time
-flow is a C² limit of finite actual words. The inverses of those same
-words converge to its negative-time flow in C¹, by continuity of
-inversion on C¹ diffeomorphisms of a compact manifold. Choose one
-sufficiently accurate approximating word and its exact inverse for each
-positive/negative pair, obtaining C¹ error below 10\^{}\{-10\} for both
-signs. The ideal average exceeds 10\^{}\{-6\}/32; the change of any
-single log stretch is below 10\^{}\{-9\}, since the ideal singular
-values are at least 1/1.001. Thus for a symmetric list W=W\^{}\{-1\},
-counted with multiplicity, and some g\textgreater0, \[
+within \(10^{-11}\) of the respective ideal in \(C^1\). Its
+positive-time flow is a \(C^2\) limit of finite actual words. The
+inverses of those same words converge to its negative-time flow in
+\(C^1\), by continuity of inversion on \(C^1\) diffeomorphisms of a
+compact manifold. Choose one sufficiently accurate approximating word
+and its exact inverse for each positive/negative pair, obtaining \(C^1\)
+error below \(10^{-10}\) for both signs. The ideal average exceeds
+\(10^{-6}/32\); the change of any single log stretch is below
+\(10^{-9}\), since the ideal singular values are at least 1/1.001. Thus
+for a symmetric list \(\mathcal W=\mathcal W^{-1}\), counted with
+multiplicity, and some \(g>0\), \[
     |\mathcal W|^{-1}\sum_{F\in\mathcal W}\log|DF(z)v|\ge g
                     \quad (z\in M,\ |v|=1).                              \tag{4}
 \] Each physical map is area-preserving and orientation-preserving. In
-the adapted Euclidean metric, for a determinant-one 2×2 matrix A,
-A\^{}\{-T\}=J A J\^{}\{-1\} with J the quarter turn. Hence the identical
-(4) holds with DF\^{}\{-T\} in place of DF. To lift to M², write a unit
-cotangent vector as (u,v), s=\textbar u\textbar²,
-1−s=\textbar v\textbar². With zero terms omitted, concavity of log gives
-for each F \[
+the adapted Euclidean metric, for a determinant-one \(2\times2\) matrix
+A, \(A^{-T}=J A J^{-1}\) with J the quarter turn. Hence the identical
+(4) holds with \(DF^{-T}\) in place of DF. To lift to \(M^2\), write a
+unit cotangent vector as (u,v), \(s=|u|^2\), \(1-s=|v|^2\). With zero
+terms omitted, concavity of log gives for each F \[
  \log|(DF(x)^{-T}u,DF(y)^{-T}v)|
  \ge s\log \frac{|DF(x)^{-T}u|}{|u|}
        +(1-s)\log \frac{|DF(y)^{-T}v|}{|v|}.                              \tag{5}
-\] Average (5) over F and use (4). The lift has average log stretch ≥g
-at \textbf{every} phase point and every direction, including the
-coincidence diagonal and the coordinate-covector axes. No assertion
+\] Average (5) over F and use (4). The lift has average log stretch
+\(\ge g\) at \textbf{every} phase point and every direction, including
+the coincidence diagonal and the coordinate-covector axes. No assertion
 about a Hausdorff dimension of any measure is used.
 
-For S=F×F put h\_S(x,ω)=log\textbar DS(x)\^{}\{-T\}ω\textbar. The chain
-rule gives the pointwise identity
-h\_\{S\^{}\{-1\}\}(Λ\_S(x,ω))=−h\_S(x,ω). Since ν is invariant under
-Λ\_S, the integrals of these two functions for S and its inverse sum to
-zero. Symmetry of the list thus yields \[
+For \(S=F\times F\) put \(h_S(x,\omega)=\log|DS(x)^{-T}\omega|\). The
+chain rule gives the pointwise identity
+\(h_{S^{-1}}(\Lambda_S(x,\omega))=-h_S(x,\omega)\). Since \(\nu\) is
+invariant under \(\Lambda_S\), the integrals of these two functions for
+S and its inverse sum to zero. Symmetry of the list thus yields \[
  0=\frac1{|\mathcal W|}\sum_{F\in\mathcal W}\int h_{F\times F}\,d\nu
     \ge g\,\nu(S^*M^2)=g,
 \] a contradiction. This proves (1). Crucially, failure for every
-large-K cutoff with any positive gap would provide a sequence of K\_i→∞
-with gap→0. Thus the contradiction proves a \textbf{single} γ and K₀
-covering every fixed K≥K₀. It does not evaluate these constants or
-validate K=41 in particular.
+large-K cutoff with any positive gap would provide a sequence of
+\(K_i\to\infty\) with \(\mathrm{gap}\to0\). Thus the contradiction
+proves a \textbf{single} \(\gamma\) and \(K_0\) covering every fixed
+\(K\ge K_0\). It does not evaluate these constants or validate \(K=41\)
+in particular.
 
 \subsection{5. Spectators and affine
-twists}\label{spectators-and-affine-twists}
+twists}\label{dirac-2005a-spectators-and-affine-twists}
 
-For a unit vector in H₀⊗E, let \(B:\bar E\to H_0\) be its
-Hilbert--Schmidt realization and V=(BB*)\^{}\{1/2\}. Then
-\textbar\textbar V\textbar\textbar\_\{HS\}=1. Under a subgroup element
-with any affine phase and spectator action,
-\(B'=e_K(-c_jm)\pi(g)B\overline{\sigma_j(m)}^*\); its left positive
-modulus is π(g)Vπ(g)\^{}*. By the selfadjoint Hilbert--Schmidt dilation
-inequality
+For a unit vector in \(H_0\otimes E\), let \(B:\bar E\to H_0\) be its
+Hilbert--Schmidt realization and \(V=(BB^*)^{1/2}\). Then
+\(\|V\|_{\rm HS}=1\). Under a subgroup element with any affine phase and
+spectator action, \(B'=e_K(-c_jm)\pi(g)B\overline{\sigma_j(m)}^*\); its
+left positive modulus is \(\pi(g)V\pi(g)^*\). By the selfadjoint
+Hilbert--Schmidt dilation inequality
 \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_collective_all_fixed_order_logarithmic_gap_and_balanced_design.md}{TRACE-1932
 §1, (4)--(6)}, \[
  \|V-\pi(g)V\pi(g)^*\|_{HS}^2\le2\|B-B'\|_{HS}^2.
-\] Average using (1) on H₀⊗bar H₀. This gives the asserted γ/2 gap for
-the positive twisted average. In particular every nonconstant block of a
-diagonal r-fold physical pullback has a centered factor. On the scalar
-line of the same-action all-physical r-fold average, the eigenvalue is
-exactly the number of zero c\_j divided by three; it is ≤2/3 when any
-residue is nonzero. This is a statement about L² functions, not all
-singular invariant probabilities.
+\] Average using (1) on \(H_0\otimes\overline{H_0}\). This gives the
+asserted \(\gamma/2\) gap for the positive twisted average. In
+particular every nonconstant block of a diagonal r-fold physical
+pullback has a centered factor. On the scalar line of the same-action
+all-physical r-fold average, the eigenvalue is exactly the number of
+zero \(c_j\) divided by three; it is \(\le2/3\) when any residue is
+nonzero. This is a statement about \(L^2\) functions, not all singular
+invariant probabilities.
 
 The
 \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_finite_alphabet_low_weyl_consequence.md}{balanced
@@ -111717,7 +111724,7 @@ near-survivors. The second input of TRACE-2001 §4 (quantum
 pairing/charge support, including suitable conditional near-coincidence
 control) remains independent. No full fixed-alphabet quantum norm gap,
 complete finite-alphabet design, fixed-word deconditioning, or unmarked
-fixed-map BGS claim is made. Fixed K below K₀ is not covered.
+fixed-map BGS claim is made. Fixed K below \(K_0\) is not covered.
 
 \textbf{Prior mechanisms and attribution.} This is an application to the
 native discrete subgroups, not a priority claim for coexpansion or
@@ -111727,23 +111734,23 @@ diffeomorphisms}, GAFA,
 \href{https://doi.org/10.1007/s00039-026-00755-z}{DOI
 10.1007/s00039-026-00755-z},
 \href{https://arxiv.org/abs/2503.06855}{arXiv:2503.06855}, §2.2 (symbol
-transformation), Theorems 7.1, 7.6 (essential L² gap and perturbative
-control). We use the elementary in-project calculus and give the
-varying-word proof explicitly rather than assuming that a random
-generator law or all its iterates meets an external coexpansion theorem.
-Internal dependencies are TRACE-1398, 1917, 1931, 1932, 1939 and the
-actual subgroup definitions/scope of TRACE-2001. Finite tests
+transformation), Theorems 7.1, 7.6 (essential \(L^2\) gap and
+perturbative control). We use the elementary in-project calculus and
+give the varying-word proof explicitly rather than assuming that a
+random generator law or all its iterates meets an external coexpansion
+theorem. Internal dependencies are TRACE-1398, 1917, 1931, 1932, 1939
+and the actual subgroup definitions/scope of TRACE-2001. Finite tests
 accompanying this result verify only the explicitly stated algebraic and
 normalization kernels, not compactness, the full analytic theorem or its
 input hypotheses.
 \endgroup
 
-% Dirac proof source SHA256: d6380d49fecfb51ac13fb6554af0e0fca33c0d36e1d87044a8bb681e7085ad79
+% Dirac proof source SHA256: d34f970d00d3fc7b17300cacde7cc95dbd7a45c2759ce74f596e05426a310d4d
 \begingroup
 \setlength{\emergencystretch}{6em}
 \section{Balanced quantum low-Weyl corollary of native discrete
 classical
-gap}\label{balanced-quantum-low-weyl-corollary-of-native-discrete-classical-gap}
+gap}\label{dirac-2005b-balanced-quantum-low-weyl-corollary-of-native-discrete-classical-gap}
 
 \textbf{Scope.} Separate audit of a corollary, not a full fixed-alphabet
 quantum norm gap. This note uses only the native balanced
@@ -111752,42 +111759,43 @@ finite-alphabet problem of TRACE-2001 §4, the
 classical pair gap}, and the already established Weyl comparison for the
 literal model.
 
-Fix r and 0\textless α\textless2/3, odd K\textbar N with K≥K₀, and use
+Fix r and \(0<\alpha<2/3\), odd \(K\mid N\) with \(K\ge K_0\), and use
 the three actual balanced affine subgroup projectors, including
 permitted preceding low residues in their conjugations. Let X be a unit
 input at the first phase with its true two-step squared norm loss L, and
 when all phases are zero assume X is orthogonal to the physical
-permutation span. For each permutation R\_π, with Q\_M the projection in
-normalized Hilbert--Schmidt Weyl space to the centered-representative
-labelled cube of radius M=⌊N\^{}α⌋, \[
+permutation span. For each permutation \(R_\pi\), with \(Q_M\) the
+projection in normalized Hilbert--Schmidt Weyl space to the
+centered-representative labelled cube of radius
+\(M=\lfloor N^\alpha\rfloor\), \[
      \|Q_M(XR_\pi)\|_{HS}\le C_{r,\alpha}\bigl(\log N\sqrt L+N^{-\eta_{r,\alpha}}\bigr). \tag{LW}
-\] This covers the case of arbitrarily fixed permitted K≥K₀. For
-details, denote the actual affine quantum subgroup observer by T\_q and
-its actual \textbf{finite-grid} classical counterpart by T\_c.~Use
-TRACE-1932 §2 and TRACE-1939 §3 for ordinary signed sine/Duhamel and
+\] This covers the case of arbitrarily fixed permitted \(K\ge K_0\). For
+details, denote the actual affine quantum subgroup observer by \(T_q\)
+and its actual \textbf{finite-grid} classical counterpart by \(T_c\).
+Use TRACE-1932 §2 and TRACE-1939 §3 for ordinary signed sine/Duhamel and
 finite Weyl alias bounds. The powers are fixed kick-conjugated exact
 translations, with uniformly bounded smooth factors and scalar character
 weights of norm one. At every mesh point use the same true chronological
 coset-adjusted classical map; no Riemann-sum comparison or estimate
-increasing with K is made. For any fixed integer a\textgreater r the
-one-step error on f is bounded by \[
+increasing with K is made. For any fixed integer \(a>r\) the one-step
+error on f is bounded by \[
      C_{r,a}N^{-2}(\|f\|_{H^3}+N^{-a}\|f\|_{H^{a+3}}).
-\] On a unit L² input f with frequencies ≤M, telescope n=⌊b log N⌋
-steps. Uniform smooth composition controls the finitely many required
-Sobolev norms of T\_c\^{}j f by B\^{}n C M\^{}t at derivative order t.
-The summed error is ≤C n B\^{}n N\textsuperscript{\{-2\}M³(1+(M/N)}a),
-and the last quantization has alias cost C B\textsuperscript{n(M/N)}a.
-The classical low-input norm is ≤q\^{}n with q=max(2/3,1−γ/2) for the
-applicable subspace. Choose b so b log B\textless min(2−3α,a(1−α))/2.
-All three contributions decay polynomially. For c≡0 use centered test
-functions after deleting the scalar component, which pairs to zero with
-every XR\_π by the hypothesis. For other c no centering is required. The
-true two-step loss controls all three full-power projective defects by
-2√(2L), independently of m, by the projection triangle estimate in
-TRACE-1939 §1 (3). Thus \textbar\textbar X−T\_q\^{}n
-X\textbar\textbar≤2n√(2L), also for XR\_π since right permutations
-commute with each collective observation. Testing against all low Weyl
-vectors gives (6).
+\] On a unit \(L^2\) input f with frequencies \(\le M\), telescope
+\(n=\lfloor b\log N\rfloor\) steps. Uniform smooth composition controls
+the finitely many required Sobolev norms of \(T_c^j f\) by \(C B^n M^t\)
+at derivative order t. The summed error is
+\(\le C n B^n N^{-2}M^3(1+(M/N)^a)\), and the last quantization has
+alias cost \(CB^n(M/N)^a\). The classical low-input norm is \(\le q^n\)
+with \(q=\max(2/3,1-\gamma/2)\) for the applicable subspace. Choose b so
+\(b\log B<\min(2-3\alpha,a(1-\alpha))/2\). All three contributions decay
+polynomially. For \(c\equiv0\) use centered test functions after
+deleting the scalar component, which pairs to zero with every \(XR_\pi\)
+by the hypothesis. For other c no centering is required. The true
+two-step loss controls all three full-power projective defects by
+\(2\sqrt{2L}\), independently of m, by the projection triangle estimate
+in TRACE-1939 §1 (3). Thus \(\|X-T_q^nX\|\le2n\sqrt{2L}\), also for
+\(XR_\pi\) since right permutations commute with each collective
+observation. Testing against all low Weyl vectors gives (LW).
 
 \textbf{Limit.} There is no estimate on the total complementary
 high-Weyl mass. In particular near-survivors need not have been shown to
@@ -111799,7 +111807,7 @@ unmarked BGS.
 \begingroup
 \setlength{\emergencystretch}{6em}
 \section{One short native closed echo reads the full moving local pair
-profile}\label{one-short-native-closed-echo-reads-the-full-moving-local-pair-profile}
+profile}\label{dirac-2006-one-short-native-closed-echo-reads-the-full-moving-local-pair-profile}
 
 \textbf{Registry:} BGS-TRACE-2006. Candidate result pending independent
 audit and integrated-head checking; not a proof of the BGS law. This
@@ -111807,7 +111815,7 @@ text is prepared against the research stack ending at TRACE-2004.
 Exact-head independent audit/integration is required. No claim of
 priority for classical Haar moment or maximal inequalities is made.
 
-\subsection{Statement}\label{statement}
+\subsection{Statement}\label{dirac-2006-statement}
 
 Let \(U=U_N\) be the original literal zero-characteristic propagator,
 \(N=41^n\), \(\tau=10^{-80}\). Write \(U v_i=e^{i\theta_i}v_i\) in any
@@ -111864,7 +111872,7 @@ depending on \(V_N\). Moreover \(D_N(Y)-V_N\to0\) almost surely on the
 boundedness of \(V_N\) is inferred.
 
 \subsection{1. Quantitative native twirl on a subpower closed
-bridge}\label{quantitative-native-twirl-on-a-subpower-closed-bridge}
+bridge}\label{dirac-2006-quantitative-native-twirl-on-a-subpower-closed-bridge}
 
 Use only weight one and balanced degree \(j\) in TRACE-2003, for each
 fixed \(1\le j\le p\). Its exact affine three-projection gap on the full
@@ -111902,7 +111910,7 @@ fixed polynomially bounded coefficients. This is stronger than
 \textbf{only} knowing the scalar Gaussian law of \(\operatorname{Tr}Y\).
 
 \subsection{2. A self-contained Haar increment
-estimate}\label{a-self-contained-haar-increment-estimate}
+estimate}\label{dirac-2006-a-self-contained-haar-increment-estimate}
 
 For a deterministic subset \(A\subset\{1,\ldots,N\}^2\) of size \(s\),
 put \(H_A(Y)=\sum_{(i,j)\in A}|Y_{ij}|^2\), \(Z_A=H_A-s/N\). For Haar
@@ -111933,7 +111941,7 @@ absorbing the error in the first term for \(s\ge1\). This estimate uses
 Haar invariance for the comparator only, not for the actual word.
 
 \subsection{3. Uniform control of translations, scales and
-endpoints}\label{uniform-control-of-translations-scales-and-endpoints}
+endpoints}\label{dirac-2006-uniform-control-of-translations-scales-and-endpoints}
 
 From the short-time native Fejér bound in TRACE-1914 §3, any arc of
 length \(C/L\) contains \(\le C' N/L\) of the native eigenangles,
@@ -111974,7 +111982,7 @@ masks; it does not permit choosing an arbitrary entrywise subset
 \emph{after} observing \(Y\).
 
 \subsection{4. Canonical and positive
-statistics}\label{canonical-and-positive-statistics}
+statistics}\label{dirac-2006-canonical-and-positive-statistics}
 
 Let \(f_N(t)=N^{-1}\sum_m w(m/N)\cos(mt)\). Then
 \(D_N=\int f_N\,d\widehat\eta_N\) and \(V_N=\int f_N\,d\eta_N\) by (1).
@@ -112025,7 +112033,7 @@ at most \(CN\), to obtain the claimed absolute mean-square bound
 microscopic-count/positive-Abel cap is required.
 
 \subsection{Boundaries and adverse
-controls}\label{boundaries-and-adverse-controls}
+controls}\label{dirac-2006-boundaries-and-adverse-controls}
 
 \begin{itemize}
 \tightlist
@@ -112077,7 +112085,7 @@ adverse controls, never the asymptotic native twirl or BGS itself.
 \begingroup
 \setlength{\emergencystretch}{6em}
 \section{Local loss of phase information for native signed offset
-records}\label{local-loss-of-phase-information-for-native-signed-offset-records}
+records}\label{dirac-2007-local-loss-of-phase-information-for-native-signed-offset-records}
 
 \textbf{Candidate registry ID:} BGS-TRACE-2007. This note uses the
 analytic gaps of TRACE-1964/2002, not their finite test cases. Its new
@@ -112087,7 +112095,7 @@ Core theorem proof below; independent checks must be reported
 separately.
 
 \subsection{1. Literal chronology and the observed
-relation}\label{literal-chronology-and-the-observed-relation}
+relation}\label{dirac-2007-literal-chronology-and-the-observed-relation}
 
 Use the unchanged fixed map, coupling and zero characteristic,
 \(N=41^n\), and the physical traceless space
@@ -112135,7 +112143,7 @@ essential for the variation conclusion.
 
 \subsection{2. A contraction inside the gap controls arbitrary outside
 word
-matrices}\label{a-contraction-inside-the-gap-controls-arbitrary-outside-word-matrices}
+matrices}\label{dirac-2007-a-contraction-inside-the-gap-controls-arbitrary-outside-word-matrices}
 
 Put \(V=Q\otimes Q\) and
 \(R_\alpha=\sum_{x-y=\alpha\pmod M}P_x\otimes P_y\) on \(H\otimes H\).
@@ -112233,7 +112241,7 @@ the blind comparison entirely. In particular it does not determine
 law.
 
 \subsection{3. Loss of raw phase quadrature despite full-variation norm
-one}\label{loss-of-raw-phase-quadrature-despite-full-variation-norm-one}
+one}\label{dirac-2007-loss-of-raw-phase-quadrature-despite-full-variation-norm-one}
 
 There is a second, explicitly measure-level phenomenon on one arc,
 distinct from the one-copy folded observable above. Use the same
@@ -112327,13 +112335,13 @@ accompanying test and Lean kernel, not formalization of the native
 analytic hypotheses or the asymptotic argument.
 \endgroup
 
-% Dirac proof source SHA256: 555e1611729776b2e39c7c6dd2984f681efd39cd920cfa3e407bfdfe33946476
+% Dirac proof source SHA256: f9ca3ba10a98da4d9867d92e3818a2c79782fbb3c754f4ea64cd0b173dc90943
 \begingroup
 \setlength{\emergencystretch}{6em}
 \section{BGS-TRACE-2008: optimal rank-one eigenphase
-doublets}\label{bgs-trace-2008-optimal-rank-one-eigenphase-doublets}
+doublets}\label{dirac-2008-bgs-trace-2008-optimal-rank-one-eigenphase-doublets}
 
-\subsection{Scope and observable}\label{scope-and-observable}
+\subsection{Scope and observable}\label{dirac-2008-scope-and-observable}
 
 Let \(U\) be any \(N\ge3\) dimensional unitary with \textbf{simple}
 eigenvalues \(e^{2\pi i\theta_1},\ldots,e^{2\pi i\theta_N}\) in circular
@@ -112348,7 +112356,7 @@ complete native spectrum and eigenspaces. Budget is in turns, not
 radians or trace norm.
 
 \subsubsection{1. Exact spectral variational principle and sharp
-minimax}\label{exact-spectral-variational-principle-and-sharp-minimax}
+minimax}\label{dirac-2008-exact-spectral-variational-principle-and-sharp-minimax}
 
 On the gap cycle, a matching \(M\subset\{1,\ldots,N\}\) is a set of
 indices with no two cyclically consecutive. Then \[
@@ -112422,7 +112430,7 @@ identity is \(I+(a-1)P_e\) by the unitary spectral theorem, and
 \(|a-1|=2|\sin(\pi s)|\). This proves the norm formulation.
 
 \subsubsection{2. Convex matching cost and full limiting response
-curve}\label{convex-matching-cost-and-full-limiting-response-curve}
+curve}\label{dirac-2008-convex-matching-cost-and-full-limiting-response-curve}
 
 Put \(K=\lfloor N/2\rfloor\) and let \(m_N(k)\) be the smallest total
 unfolded length among matchings with \(k\) edges, \(0\le k\le K\). Then
@@ -112460,12 +112468,12 @@ the maximum matching bonus \(\sum(1-t h)_+\) on the path through
 consecutive points wholly inside \([0,L)\), where edge length \(h\) is
 their distance. Then for each \(t\ge0\), and each fixed \(0<\sigma<1\),
 \[
- \begin{split}
+ \begin{aligned}
  P_N(t)&\longrightarrow P_\nu(t)
    =\lim_{L\to\infty} L^{-1}\mathbb E_\nu B_{L,t},\\
  D_N(\sigma)&\longrightarrow D_\nu(\sigma)
-   =\inf_{t\ge0}\{t\sigma+P_\nu(t)\}.                            \tag{5}
- \end{split}
+   =\inf_{t\ge0}\{t\sigma+P_\nu(t)\}.
+ \end{aligned}\tag{5}
 \] No ergodicity, second-moment convergence, or uniform small-budget
 rate is required. This is a functional of the entire local law, not just
 its two-point intensity.
@@ -112498,7 +112506,7 @@ compact \(t\)-sets. In (4), it suffices to minimize over
 rounding costs less than \(N^{-1}\). This proves (5).
 
 \subsubsection{3. Sine-kernel susceptibility through two
-orders}\label{sine-kernel-susceptibility-through-two-orders}
+orders}\label{dirac-2008-sine-kernel-susceptibility-through-two-orders}
 
 For the intensity-one unitary sine process, write \[
  a=\pi^2/9,\quad b=-2\pi^4/225,\quad
@@ -112518,8 +112526,10 @@ edge whose predecessor is long gives a matching, with cardinality
 \(N(F_N-H_N)\) and cost at most \(NC_N\). Conversely count any
 affordable matching by bounding the edge bonus by all positive bonuses.
 For \(x>0\), these elementary estimates give \[
- C_N(x)\le\sigma\ \Longrightarrow\ D_N(\sigma)\ge F_N(x)-H_N(x),
- \qquad D_N(\sigma)\le \sigma/x+F_N(x)-C_N(x)/x.                \tag{7}
+ \begin{gathered}
+ C_N(x)\le\sigma\ \Longrightarrow\ D_N(\sigma)\ge F_N(x)-H_N(x),\\
+ D_N(\sigma)\le \sigma/x+F_N(x)-C_N(x)/x.
+ \end{gathered}\tag{7}
 \] At fixed \(x\), these scores are expectations of local rooted sums
 over the roots in \([0,1)\) after common translation; the short-edge and
 adjacent short-edge tests inspect only \([-x,1+2x]\). The same adjacent
@@ -112551,8 +112561,10 @@ from the defining Campbell averages at intensity one. Since
 \(0\le\mathbb E^0 Z_x-\mathbb P^0(Z_x\ge1)
  \le\mathbb E^0\binom{Z_x}{2}\) and \(H(x)\le\mathbb P^0(Z_{2x}\ge2)\),
 we obtain \[
- F(x)=a x^3+b x^5+O(x^6),\quad H(x)=O(x^6),\quad
- C(x)=A x^4+E x^6+O(x^7),\quad A=3a/4,\ E=5b/6.             \tag{8}
+ \begin{gathered}
+ F(x)=a x^3+b x^5+O(x^6),\quad H(x)=O(x^6),\\
+ C(x)=A x^4+E x^6+O(x^7),\quad A=3a/4,\ E=5b/6.
+ \end{gathered}\tag{8}
 \] In the upper bound of (7) take \(x=y\), so \(\sigma=Ay^4\). The
 result is \(a y^3+(b-E)y^5+O(y^6)\). For the lower bound choose
 \(x=y+v y^3-Jy^4\), where \(v=-E/(4A)\) and \(J>0\) is a sufficiently
@@ -112572,7 +112584,7 @@ limit. Neither comparison is a replacement model for the native
 spectrum.
 
 \subsubsection{4. Consequence and boundary of the
-obstruction}\label{consequence-and-boundary-of-the-obstruction}
+obstruction}\label{dirac-2008-consequence-and-boundary-of-the-obstruction}
 
 For \textbf{every} simple input spectrum and every fixed \(\sigma>0\),
 (2) produces perturbed sequences with positive density of exact
@@ -112613,7 +112625,7 @@ finite-time words exactly equal and it does not control unnormalized
 traces or the full native principal symbol.
 
 \subsubsection{Classical input and scope of
-verification}\label{classical-input-and-scope-of-verification}
+verification}\label{dirac-2008-classical-input-and-scope-of-verification}
 
 The determinant/interlacing/residue identities are classical, not a
 priority claim: P. J. Forrester and E. M. Rains, \emph{Jacobians and
@@ -112630,18 +112642,18 @@ covers only the finite bonus inequality and executable small matching
 controls.
 \endgroup
 
-% Dirac proof source SHA256: c59ac41594555aff1ccd76813586d12bef33f3a03942f0e72d1874379fc3e3ef
+% Dirac proof source SHA256: 12ae40fbbfedfffd83f7850b42c9fd8aeaf5332d138645c4190c09c7be417bd3
 \begingroup
 \setlength{\emergencystretch}{6em}
 \section{Fixed-gap fourth moment of native spectral blocks and
 square-root transfer of the arithmetic pair
-law}\label{fixed-gap-fourth-moment-of-native-spectral-blocks-and-square-root-transfer-of-the-arithmetic-pair-law}
+law}\label{dirac-2009-fixed-gap-fourth-moment-of-native-spectral-blocks-and-square-root-transfer-of-the-arithmetic-pair-law}
 
 \textbf{Proposed claim:} BGS-TRACE-2009. Analytic proof candidate,
 independent review and mandatory verification at the integrated SHA
 required.
 
-\subsection{Statement}\label{statement}
+\subsection{Statement}\label{dirac-2009-statement}
 
 Let \(p=41,\ N=p^n,\ T=5p^{n-1},\ a_*=N/T=41/5\). Use the same native
 zero-characteristic bare \(M_N\) and its exact split position basis as
@@ -112689,7 +112701,7 @@ The canonical conclusion is for a varying coupling corridor; it does not
 include literal fixed nonzero \(\tau\), or decide fixed-map BGS.
 
 \subsection{1. Tooth characters move
-together}\label{tooth-characters-move-together}
+together}\label{dirac-2009-tooth-characters-move-together}
 
 Use \(E_r\) for the depth-\(r\) split position annulus, \(P_l\) for a
 bare tooth, and \(P_{l,r}=P_l E_r\). Set
@@ -112742,7 +112754,7 @@ normalization is \(1/\sqrt{T_rT_0}\) with \(T_r=5p^{m-1}\). In
 particular its absolute square is always \(\le C_p p^{-r}\).
 
 \subsection{2. Refined elementary stationary-phase
-bound}\label{refined-elementary-stationary-phase-bound}
+bound}\label{dirac-2009-refined-elementary-stationary-phase-bound}
 
 Recall the Taylor/Gauss-sum proof in the
 \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_cubic_stationary_phase_sharper_cayley_factorial_corridor.md}{cubic
@@ -112800,7 +112812,7 @@ These cases imply (5). They do not assume simple roots in the caustic
 case.
 
 \subsection{3. Fourth powers at a fixed spectral
-difference}\label{fourth-powers-at-a-fixed-spectral-difference}
+difference}\label{dirac-2009-fourth-powers-at-a-fixed-spectral-difference}
 
 Let \(h=\min(r,v_p(ab-\kappa d))\) and \(e=\min(h,v_p(v))\). This \(e\)
 is precisely the coefficient content valuation in (4), including
@@ -112858,7 +112870,7 @@ independently of \(a,b\). This proves (2) for (1) with no maximum over a
 growing support inside the fourth moment.
 
 \subsection{4. Inertia, counts, and spectral
-statistics}\label{inertia-counts-and-spectral-statistics}
+statistics}\label{dirac-2009-inertia-counts-and-spectral-statistics}
 
 Fix \(0<\epsilon<\min(1,a_*/8)\). At either family of cuts
 \(\theta_j^\pm=\theta_j\pm2\pi\epsilon/N\) take the nonnegative weight
@@ -112945,7 +112957,7 @@ good-good change \(O(\epsilon)\), bad-good and bad-bad vanish by
 justify this step.
 
 \subsection{5. A genuine restriction on the broader
-statement}\label{a-genuine-restriction-on-the-broader-statement}
+statement}\label{dirac-2009-a-genuine-restriction-on-the-broader-statement}
 
 Dropping all unit-label control is false even with bounded Wiener mass.
 Let \(A_N=\mathbf1_{p\mid x}\), diagonal in the split picture. It is the
@@ -112962,7 +112974,7 @@ interval around \(\sigma\), away from \(0\) and all multiples of
 contribution: for each such pair its origin integral is a fixed positive
 number divided by \(N\). This counterexample does not claim that every
 nonunit kick fails. In (1), the transferred bare process itself has no
-off-tooth gaps in \((0,a_*)\), unlike the Sine₂ pair process, whose
+off-tooth gaps in \((0,a_*)\), unlike the Sine\(_2\) pair process, whose
 density is positive on each compact interval in that open set. The bare
 global constant and its strict separation from \(8/3\) are those already
 calculated for this native tower; they were not postulated from pair
