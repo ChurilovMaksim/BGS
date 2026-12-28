@@ -1,7 +1,7 @@
 {
   "schema": "bgs-manuscript-artifact-history-v1",
   "scope": "Historical exact PDF byte parts. Each immutable Git commit is reachable from the verified published editorial branch baseline. Historical source and artifact bytes remain in Git. Only redundant old active-tree copies may be removed; current snapshot remains separate. These are typesetting receipts, not proof certifications.",
-  "verified_public_branch_baseline": "47035c43f70862bf280f7f3a7c0b776f3b8a012a",
+  "verified_public_branch_baseline": "b45bedd9f5c9da95173ebce711b46840fcdaa937",
   "snapshots": [
     {
       "label": "Reconciled historical audit",
@@ -153,6 +153,27 @@
           "path": "manuscript/artifacts/20261228_editorial_cycle8/BGS_unified.pdf.part02",
           "bytes": 9468685,
           "sha256": "fff3320196bb2736f0fe520cfe92b239668462b7d9196d89f0875ee4e5e4ad53"
+        }
+      ]
+    },
+    {
+      "label": "Editorial cycle 9",
+      "commit": "b45bedd9f5c9da95173ebce711b46840fcdaa937",
+      "tree": "d5f3bce4d8f66d3af13db9feef25e0bb05051ff1",
+      "snapshot_receipt_sha256": "ea80d53b185260555990728c52f9dc00a567182001123e3d7e929e8cc741a4ee",
+      "page_count": 3215,
+      "pdf_bytes": 18979797,
+      "pdf_sha256": "1f97037ebb5ed78ad473729bb8f56697429a8c72b5faa23446516487d9a479c2",
+      "parts": [
+        {
+          "path": "manuscript/artifacts/20261228_editorial_cycle9/BGS_unified.pdf.part01",
+          "bytes": 9500000,
+          "sha256": "f875d0916fae20e4702c132f0539b953657b3eb8e8d80b47e3e4f4e2422bd65e"
+        },
+        {
+          "path": "manuscript/artifacts/20261228_editorial_cycle9/BGS_unified.pdf.part02",
+          "bytes": 9479797,
+          "sha256": "c03b64bf7de4325e80e5ae974b9a210407c9d33cae45e894dde62faa9b6f2445"
         }
       ]
     }

@@ -10,6 +10,8 @@ theorem weight_mass_second_class (n q : Rat) (h : n=4*q+3) (hn : n≠0) :
       = 8*n/3+64/(3*n)+8/n^2 := by grind
 
 theorem permutation_phase_span_constant :
-    (2 : Rat)*(1/4)=1/2 ∧ (12 : Rat)*4^2=192 := by native_decide
+    (2 : Rat)*(1/4)=1/2 ∧ (12 : Rat)*4^2=192 := by decide +kernel
 
 end Bgs.NativePlateauLogInverseGuard
+
+#print axioms Bgs.NativePlateauLogInverseGuard.permutation_phase_span_constant

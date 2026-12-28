@@ -92,7 +92,7 @@ Actual Lean 4.33.1 compilation of 18 finite supporting theorems in
 [TRACE745/746](Bgs/NativeQuadraticQuarticGuard.lean),
 [TRACE747](Bgs/NativeOrderedCoarsePacketGuard.lean),
 [TRACE748](Bgs/NativeBareComplementTransportGuard.lean),
-[TRACE749](Bgs/NativeMarkedLogFrameGuard.lean), and
+[TRACE749](Bgs/NativeMarkedLogFrameGuard.lean),
 [TRACE757](Bgs/NativePinnedFineAnchoredGuard.lean),
 [TRACE665](Bgs/NativeMultisetSectorGuard.lean) and
 [TRACE667](Bgs/NativeGinibreMatchingGuard.lean) removes their generated
@@ -100,6 +100,27 @@ native axioms: twelve now require no axioms; six exact rational proofs use
 only ordinary axioms. The [source-bound receipts](../record/audits/editorial_review_cycle9_20261228/lean_gate/)
 record the unchanged propositions and actual compiler output. They certify
 finite constituents, not the whole analytic claims or the unmarked limit.
+
+The [tenth-cycle exact compiler batch](../record/audits/editorial_review_cycle10_20261228/lean_gate/kernel-guard-batch-receipt.json)
+strengthens 69 additional named finite supporting theorems across 21 modules,
+including normalized band, relative plateau, clock and packet guards, without
+changing their propositions. Actual pinned compiler replay passed for each
+file; 15 statements are axiom-free and 54 use only the ordinary foundational
+axioms. The computationally heavier unsuccessful candidate and hash-sealed
+SevenPrimary file remain unchanged. Current source-level native invocation
+counts are reported in [RESULTS](../RESULTS.md). This is an advance in finite
+formal proof trust, not a proof of the analytic Heisenberg or BGS limit.
+
+The additional [TRACE599 finite contraction](../record/audits/editorial_review_cycle10_20261228/lean_gate/intrinsic-cell-kernel-receipt.json)
+was also compiled independently on the pinned Mathlib environment, using
+only ordinary axioms. The current lexical tally is 40 native-decision
+invocations in 11 modules, down from 110 at the beginning of this cycle;
+22 are in the deliberately hash-sealed SevenPrimary source. The [TRACE747
+lag proof draft](../record/audits/editorial_review_cycle10_20261228/lean_gate/ordered_coarse_draft/ordered-coarse-lag-note.md)
+contains compiled finite constituents, not the still-unconverted original
+isolatedModes theorem. The strict source-warning draft continues to pass
+the 706-file exact cycle-start source census, not a full-library compiler
+audit.
 
 For example, `NativeGreenSurvivalFinite.lean` contains six named elementary
 identities: integral cat-map inversion, squared-loss telescoping, loss

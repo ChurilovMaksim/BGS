@@ -2,7 +2,7 @@
 
 **Companion to BGS-TRACE-1804.** True all fixed degree exact zero-charge complement, two primitive loops only; collective root energy + overlap graph + weighted interchange/Casimir, includes repeated and swap sectors; no near-cluster claim.
 
-**Actual fixed physical coupling, every fixed balanced degree.** Let \(U_0\) be the literal pinned matrix at \(N=41^n\), \(\tau=10^{-80}\). Let \(W_i=W_{e_i}(0)\) be the two actual primitive holonomies, and put \(\rho_r(W)=\operatorname{Ad}(W^{\otimes r})\), \(Q_r=\rho_r(U_0)\), \(E_0=\ker(Q_r-I)\). Let \(\mathcal P_{N,r}\) be the exact full unitary invariant space, the span of place permutations when \(N\ge r\). Use ordinary Hilbert--Schmidt normalization. Then for fixed \(r\ge1\), all sufficiently large N and every \(X\in E_0\),
+**Actual fixed physical coupling, every fixed balanced degree.** Let \(U_0\) be the literal pinned matrix at \(N=41^n\), \(\tau=10^{-80}\). Let \(W_i=W_{e_i}(0)\) be the two actual primitive holonomies, and put \(\rho_r(W)=\operatorname{Ad}(W^{\otimes r})\), \(Q_r=\rho_r(U_0)\), \(E_0=\ker(Q_r-I)\). Let \(\mathcal P_{N,r}\) be the exact full unitary invariant space, the span of place permutations when \(N\ge r\). Use ordinary Hilbert--Schmidt normalization. Then for fixed \(r\ge1\), all sufficiently large \(N\) and every \(X\in E_0\),
 \[
  \boxed{\quad
    \sum_{i=1}^{2}\|\rho_r(W_i)X-X\|
@@ -29,9 +29,9 @@ The graph is connected by (2). Moreover its total offdiagonal mass has a fixed p
                                      \sum_{a,b}|(W_i)_{ab}|^4
                       \ge c_*N .                          \tag{3}
 \]
-One may use the previously proved primitive W-e1 nonmonomiality estimate TRACE1290 (its equation (14): normalized IPR ≤1−1/16), with the other unitary IPR at most N. Alternatively the sharper exact IPR limit in native-holonomy-centered-eigenbasis-spreading.md gives (3) since both \(e_i\ne0\) and their true principal Fourier means have modulus strictly less than one. Thus (3) is not inferred merely from the small logarithmic spectral gap in (2).
+Indeed, TRACE1290, equation (14), bounds the normalized inverse participation ratio of \(W_{e_1}\) by \(1-1/16\); the other unitary has unnormalized inverse participation ratio at most \(N\). Thus (3) holds with \(c_*=1/32\). Alternatively the sharper exact IPR limit in native-holonomy-centered-eigenbasis-spreading.md gives (3) since both \(e_i\ne0\) and their true principal Fourier means have modulus strictly less than one. Thus (3) is not inferred merely from the small logarithmic spectral gap in (2).
 
-The actual projective phase independence TRACE1005 implies \(E_0\) is precisely the zero diagonal-torus weight space at every fixed degree: each basis matrix unit has charge equal to outgoing minus incoming label multiplicities, and its Floquet eigenvalue is the corresponding product of native eigenvalues. Distinct nonconstant charge has phase not one. Consequently \(X\in E_0\) commutes with all \(D^{\otimes r}\) for diagonal unitary \(D\), including arbitrary diagonal signs, and with \(J_r(P_a)\), where \(P_a=|e_a\rangle\langle e_a|\) and \(J_r(H)=\sum_{j=1}^r H^{[j]}\).
+The actual projective phase independence TRACE1005 implies \(E_0\) is precisely the zero diagonal-torus weight space at every fixed degree: each basis matrix unit has charge equal to outgoing minus incoming label multiplicities, and its Floquet eigenvalue is the corresponding product of native eigenvalues. Every nonzero balanced integral charge has phase different from \(1\). Consequently \(X\in E_0\) commutes with all \(D^{\otimes r}\) for diagonal unitary \(D\), including arbitrary diagonal signs, and with \(J_r(P_a)\), where \(P_a=|e_a\rangle\langle e_a|\) and \(J_r(H)=\sum_{j=1}^r H^{[j]}\).
 
 Put \(D_{ab}Z=[J_r(E_{ab}),Z]\) and define the weighted collective form
 \[

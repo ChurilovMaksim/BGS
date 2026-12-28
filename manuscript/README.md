@@ -13,12 +13,12 @@ The full current PDF is stored as verified exact byte parts because the Git conn
 
 Reconstruct the identical PDF with `python computations/maintenance/manuscript_pdf_parts.py --output BGS_unified_current.pdf` from the repository root.
 
-- [BGS_unified.pdf.part01](artifacts/20261228_editorial_cycle9/BGS_unified.pdf.part01) — 9500000 bytes.
-- [BGS_unified.pdf.part02](artifacts/20261228_editorial_cycle9/BGS_unified.pdf.part02) — 9479797 bytes.
+- [BGS_unified.pdf.part01](artifacts/20261228_editorial_cycle10/BGS_unified.pdf.part01) — 9500000 bytes.
+- [BGS_unified.pdf.part02](artifacts/20261228_editorial_cycle10/BGS_unified.pdf.part02) — 9481898 bytes.
 
 **3215 pages**; verified typesetting build on 2026-12-28 with pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian).
 
-SHA-256: `1f97037ebb5ed78ad473729bb8f56697429a8c72b5faa23446516487d9a479c2`.
+SHA-256: `8119e9afed47e7f54d3c30f0f3aeea125b291bd1680178d4cdeed951c6c448fe`.
 
 The recorded TeX input hashes match the checked-in source.
 
@@ -59,6 +59,7 @@ python computations/maintenance/manuscript_pdf_parts.py --check-history
 | Editorial cycle 6 | 3213 | [GitHub: 5a5f00d2be](https://github.com/ChurilovMaksim/BGS/blob/5a5f00d2be7b18657c29c823f2ba27ffdbf480cb/manuscript/current_snapshot.json) |
 | Editorial cycle 7 | 3213 | [GitHub: 8032e4f091](https://github.com/ChurilovMaksim/BGS/blob/8032e4f0914327e899f6d11f877c5002f508258b/manuscript/current_snapshot.json) |
 | Editorial cycle 8 | 3214 | [GitHub: 47035c43f7](https://github.com/ChurilovMaksim/BGS/blob/47035c43f70862bf280f7f3a7c0b776f3b8a012a/manuscript/current_snapshot.json) |
+| Editorial cycle 9 | 3215 | [GitHub: b45bedd9f5](https://github.com/ChurilovMaksim/BGS/blob/b45bedd9f5c9da95173ebce711b46840fcdaa937/manuscript/current_snapshot.json) |
 
 For maintainers: fast-forward the archive branch to the verified published
 commit holding the old current PDF, then fetch it and run

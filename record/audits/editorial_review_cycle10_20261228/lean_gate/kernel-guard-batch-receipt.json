@@ -1,0 +1,1299 @@
+{
+  "baseline": "5bbecddfb512a07dfd8d392eca971bd70d043a2b",
+  "tree": "d5f3bce4d8f66d3af13db9feef25e0bb05051ff1",
+  "compiler": "Lean 4.33.1, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release",
+  "patch_sha256": "f6206135090f3539cffe3252455eedaedb561627dee40ee31c564a269938b1dd",
+  "file_count": 21,
+  "named_proofs": 69,
+  "axiom_counts": {
+    "none": 15,
+    "ordinary": 54
+  },
+  "files": [
+    {
+      "path": "formalization/Bgs/NativeBandDeficitGuard.lean",
+      "old_sha256": "f6d3312b26622f12944be9eed9ae5a7b40fd50de19a5ffa882db215a5c018d2d",
+      "new_sha256": "d7fd23ba4a9bd8cd329c6b3fe0438db87b0123b01c94f142fff09aca49c4ae4c",
+      "compiler_command": "lean -t 0 candidates/NativeBandDeficitGuard.lean",
+      "compiler_exit": 0,
+      "log_path": "logs/NativeBandDeficitGuard.log",
+      "log_sha256": "947a9bce1463e873aaa01adeaf42782b25e95dd841a0b1ff09bcfe7c54353e42",
+      "declarations": [
+        {
+          "name": "Bgs.NativeBandDeficitGuard.bare_bound_at_first_certified_dimension",
+          "statement": "theorem bare_bound_at_first_certified_dimension :\n    (32 : Rat)/49 + 14496/16807 + 199/441 + 8/343 + 16/343^2 < 2 ",
+          "statement_sha256": "64de463fb1c5c32edc4b9cec99a67f9a3f9fd84f40b2e7a4d7f24270cb5db83d",
+          "original_source_line": 5,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeBandDeficitGuard.clipped_threshold_arithmetic",
+          "statement": "theorem clipped_threshold_arithmetic :\n    (2 : Rat) < (17/12)^2 ∧ (17 : Rat)/12 + 7/300 < 3/2 ∧\n      (8 : Rat)/3 - 9/4 = 5/12 ",
+          "statement_sha256": "841f3d63eba146ce63bc0aa8fcd030efa2dcb3e83933ab0487ae9a35102873b5",
+          "original_source_line": 9,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeBandDeficitGuard.last_certified_exponent",
+          "statement": "theorem last_certified_exponent :\n    (7 : Nat)^36 ≤ 10^31 ∧ 10^31 < 7^37 ",
+          "statement_sha256": "acd7cfb59247489e87a5c957fe8905db8d09ed1148361f9112b893ffbec4bb86",
+          "original_source_line": 12,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": []
+        },
+        {
+          "name": "Bgs.NativeBandDeficitGuard.finite_chronological_cutoff",
+          "statement": "theorem finite_chronological_cutoff :\n    (7 : Rat)^92 / 10^80 < 57/10000 ∧\n      (24 : Rat)*(57/10000) + 47*(57/10000)^2 < 1/6 ",
+          "statement_sha256": "cfd79aed291895fea437c459067e41c78ad974a691dba77cb1582a39e03e10b8",
+          "original_source_line": 20,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeBandDeficitGuard.finite_bare_three_shell_bound",
+          "statement": "theorem finite_bare_three_shell_bound :\n    (32 : Rat)/49 + 14496/16807 + 30809888/282475249 +\n      16*(7/(6*294)+1/115248) + 8/343 + 16/343^2 < 16/9 ",
+          "statement_sha256": "483201c588d935db11b3cb32925ee87a03f5e1005b16267a9eb9a481a506d285",
+          "original_source_line": 24,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "linked_claims": [
+        {
+          "id": "BGS-TRACE-672",
+          "title": "A strict plateau deficit in the physical 7-power tower",
+          "source": "mathematics/fixed-map/physical_native_plateau_deficit_7power.md",
+          "source_sha256": "746344ec3ca6067b1bb4bbb15024053619134192611898140c9caa3a05307df9",
+          "claim_entry_sha256": "ebfa0c002410604afd401fda3c119b730f718588300b04616927e8e09e7b9648",
+          "boundary": "For the literal fixed-strength map at N=7^n, 3≤n≤54, the complete squared-tent plateau form factor is <1.643, and at n=55 it is <5/3; the finite CUE gap is >1 throughout these 53 dimensions. The earlier bounded-observable and Lean receipts retain their original scope. No infinite-subsequence, site-killed, or fixed-coupling asymptotic comparison is established by this extension. Independent 2026-12-27 review: Finite physical 7-power tower plateau deficit; correct loose 10^31 telescope denominator sqrt(100000), not sqrt(1000). Final stronger certificate unchanged. Supplemental exact rational guard and Lean arithmetic source pending compilation; underlying analytical result is not fully formalized."
+        }
+      ],
+      "scope": "exact finite arithmetic/combinatorial constituents only; no assertion of formalized analytic linked claims or canonical fixed-map limit"
+    },
+    {
+      "path": "formalization/Bgs/NativeRelativePlateauGuard.lean",
+      "old_sha256": "64886d085f036777274bed920f87847c7cc5ce85321e734cb2b169f29da7baeb",
+      "new_sha256": "7f5730aa8ef4bc00852036cf447a9a70bf8b9324fb73326c3d722bd976abf03c",
+      "compiler_command": "lean -t 0 candidates/NativeRelativePlateauGuard.lean",
+      "compiler_exit": 0,
+      "log_path": "logs/NativeRelativePlateauGuard.log",
+      "log_sha256": "eebdbf8735c26e0185f0da3486833d31516ce41cbcfcbb71f0d11a4c4edfbbed",
+      "declarations": [
+        {
+          "name": "Bgs.NativeRelativePlateauGuard.relative_finite_lower",
+          "statement": "theorem relative_finite_lower :\n    (2 : Rat)/7 + (186-152)/2401 - 1/36 - 1/686 = 23393/86436 ",
+          "statement_sha256": "99cb63b7f23bb1dfeaf0c8f42da3ce43d6cf168ee4d6dcde36efa4956c529ba1",
+          "original_source_line": 5,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeRelativePlateauGuard.finite_sign_threshold",
+          "statement": "theorem finite_sign_threshold :\n    let r : Rat := 1/8000\n    let epsilon := 24*r+47*r^2\n    (7 : Rat)^90 / 10^80 < r ∧\n      23393/86436 - epsilon*(4+epsilon) > 129/500 ∧\n      (129 : Rat)/500 > 1/4+2/343 ",
+          "statement_sha256": "bd25f25468474a8785abe864eb30d217713992312d88d1a1b8d84f9e9ca3bfe1",
+          "original_source_line": 12,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeRelativePlateauGuard.absolute_baseline",
+          "statement": "theorem absolute_baseline :\n    (1 : Rat)/4 - 1/48 = 11/48 ",
+          "statement_sha256": "4f52bcf431f44273133488fb944417917dfb61f97fcf0bad0adfedc44397ad65",
+          "original_source_line": 15,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeRelativePlateauGuard.finite_edge_excess",
+          "statement": "theorem finite_edge_excess :\n    (129 : Rat)/500-1/4+1/6-2/(3*343^2)-1/(2*343^3)-9/64 > 1/30 ",
+          "statement_sha256": "67631589d4689b32347ebd687646d68e355044e1fbf372b214e87e13dd361bfc",
+          "original_source_line": 21,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeRelativePlateauGuard.explicit_clip_tail",
+          "statement": "theorem explicit_clip_tail :\n    (804 : Nat) <= 3*343 ∧\n      (16 : Rat)/(9*400)+32/(9*343^2)<1/192 ",
+          "statement_sha256": "165445957dbb50cd422129128d14c3502a623c6b262fc4cf1e6174b0f1b3bc39",
+          "original_source_line": 24,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeRelativePlateauGuard.center_threshold",
+          "statement": "theorem center_threshold :\n    (100 : Rat)/2401 + 101/7056 + 1/(4*343) + 1/343^2 <\n      (6/25)^2 ∧ ((6 : Rat)/25+7/100)^2 < 1/10 ∧\n      (1 : Rat)/10 < 1/8-2/343^2 ",
+          "statement_sha256": "85a8ada5700736d89f8e0539b1a0bcb8c12fc25c0c8de5ef070667e71b4afc17",
+          "original_source_line": 31,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeRelativePlateauGuard.side_threshold",
+          "statement": "theorem side_threshold :\n    (99 : Rat)^2/100^2 > 49/50 ∧ (2 : Rat)/35+1/343<1/10 ",
+          "statement_sha256": "5218f5f1627cbae0cc7b7aa8699891a843799d40e5c0807f8485395df756f74e",
+          "original_source_line": 33,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeRelativePlateauGuard.chronological_threshold",
+          "statement": "theorem chronological_threshold :\n    let r : Rat := 57/10000\n    (7 : Rat)^92/10^80 < r ∧ 12*r+(70/3)*r^2 < 7/100 ",
+          "statement_sha256": "32edf93a390c84e04ffef4b208d9b77339779ca75ce4e9e4985d3f0e186fc5fc",
+          "original_source_line": 36,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "linked_claims": [
+        {
+          "id": "BGS-TRACE-673",
+          "title": "Relative plateau excess and a bounded weak-law obstruction",
+          "source": "mathematics/fixed-map/physical_native_relative_plateau_excess.md",
+          "source_sha256": "78d219cf6e2ed2655e922fda1b57379b3a06a6c9944f88a6a5b85367eaa100c4",
+          "claim_entry_sha256": "b11840c4159f9b2abccaaabe090b5cec6807154e486321f2f7e516c88eba8b1f",
+          "boundary": "For any fixed positive tent width and shift, a strictly larger translated excess than at zero yields a bounded local obstruction to weak Sine₂, without prelimit second-moment control; under the weak law, one matched low-frequency tent suffices for the full pair law. At literal fixed strength the 43 sizes N=7^3 through 7^45 exhibit opposite CUE signs on the same plateau for the tent and its square. No infinite physical comparison is established. Separate disjoint plateau windows show opposite signs at all 44 sizes through N=7^46. Independent 2026-12-27 review: Relative finite plateau excess and weak-law obstruction with stated averaging."
+        }
+      ],
+      "scope": "exact finite arithmetic/combinatorial constituents only; no assertion of formalized analytic linked claims or canonical fixed-map limit"
+    },
+    {
+      "path": "formalization/Bgs/NativeSevenProtectedTurn.lean",
+      "old_sha256": "83dc3265d5336c0465698d442a99f0e85a750995436afa886215e03b64e65135",
+      "new_sha256": "f1d41328182697ae321c707560093a6ce4c772efbe3034ed1763ae766a974194",
+      "compiler_command": "lean -t 0 candidates/NativeSevenProtectedTurn.lean",
+      "compiler_exit": 0,
+      "log_path": "logs/NativeSevenProtectedTurn.log",
+      "log_sha256": "04348859ab0e7922b22e9fbd143321e32beb0e8ffeeef539504d3a0c3d3a0d7a",
+      "declarations": [
+        {
+          "name": "Bgs.NativeSevenTwirlCurvatureGuard.curvature_arithmetic",
+          "statement": "theorem curvature_arithmetic :\n    (9 : Rat)/49 *(79596181/12000000) = 238788543/196000000 ",
+          "statement_sha256": "bbc8a1fd0b2cff043bcbf52b28209b0ed85ee079c4475c3d20ba7c7ba78b90c3",
+          "original_source_line": 4,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeSevenTwirlCurvatureGuard.dominant_class_arithmetic",
+          "statement": "theorem dominant_class_arithmetic :\n    (2 : Rat)*(7/3)*7*(9/20)^2 = 1323/200 ∧\n      (79596181 : Rat)/12000000 - 1323/200 = 216181/12000000 ",
+          "statement_sha256": "fa0a0f81d34a6d0dbe23a7a4471b4abdf98a08afaf35ac97596c73f4d0f912c9",
+          "original_source_line": 7,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeSevenPrimitiveTwirlGuard.dominant_budget",
+          "statement": "theorem dominant_budget :\n    ((2 : Rat)*9/20)^2*(7^3/3^2) = 3087/100 ∧\n      (18 : Rat)/49*(3087/100)/2 = 567/100 ∧\n      (1323 : Rat)/200-567/100 = 189/200 ",
+          "statement_sha256": "b9fe2129d4565254c53bf1a396a79e0c43f3e04d3c97ec7fd8475997d8f4574d",
+          "original_source_line": 13,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeSevenPrimitiveTwirlGuard.decomposition_weights",
+          "statement": "theorem decomposition_weights :\n    (18 : Rat)/49+30/49+1/49=1 ∧\n      (36 : Rat)/49/2+6/49+6/49=30/49 ",
+          "statement_sha256": "9bc61501841c3c7fa7f5d831289e8faa8757cb8b4cde2b028baa50ddc90a4152",
+          "original_source_line": 16,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeSevenPrimitiveTwirlGuard.linearized_dephasing",
+          "statement": "theorem linearized_dephasing :\n    (4 : Rat)*(216181/12000000)/(3087/100) < (51/1000)^2 ∧\n      (1 : Rat)-27/98+51/1000<39/50 ",
+          "statement_sha256": "f2108fc450ac6601a09864df51aa0a6d5b54699867f5c2e5b941771665a2a07b",
+          "original_source_line": 22,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeSevenFullTwirlKernelGuard.discriminants_not_zero_mod_49",
+          "statement": "theorem discriminants_not_zero_mod_49 :\n    admissible.all (fun c => squaredLabels.all fun q2 => (2*q2+80*c)%49 != 0) = true ",
+          "statement_sha256": "5b3ece41525c2350b6d88404b348aee0bdd23ce9ffac8481331846f5fddc56e7",
+          "original_source_line": 28,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": []
+        },
+        {
+          "name": "Bgs.NativeSevenFullTwirlKernelGuard.finite_fejer_threshold",
+          "statement": "theorem finite_fejer_threshold :\n    (29*(24 : Rat)/343-1)/28=353/9604 ∧\n      (353 : Rat)/9604>1/28 ",
+          "statement_sha256": "f64148f2464ac77e958b717c8066cc525afce7b0ee4736ae961a5f04d64b71f8",
+          "original_source_line": 31,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeSevenProtectedSecondOrderGuard.finite_curvature_margin",
+          "statement": "theorem finite_curvature_margin :\n    (2401 : Rat)^2*1029/2*(270416/10^6) > 10^8+1 ∧\n    (2401 : Rat)^2*1029/2*(270417/10^6) < 10^9-1 ",
+          "statement_sha256": "d38a03f316176060c49a37f1e91855231baba5bb59e7e42a13fbfe96186bfbe1",
+          "original_source_line": 36,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeSevenProtectedSecondOrderGuard.finite_taylor_norm_ceiling",
+          "statement": "theorem finite_taylor_norm_ceiling :\n    (2 : Nat)*2401*1029 < 5*10^6 ",
+          "statement_sha256": "f612cb153e5c9fbc37cd7836b4c9c82d0d6c93ff4444c89e1ba6df28c851121d",
+          "original_source_line": 38,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": []
+        }
+      ],
+      "linked_claims": [
+        {
+          "id": "BGS-TRACE-674",
+          "title": "A protected sector of the linearized 7-power turn and its chronological splitting",
+          "source": "mathematics/fixed-map/physical_native_7power_protected_turn.md",
+          "source_sha256": "eb55ce918b68234acf93e845fa961cb16e7ef8737762c8f5a50c861159658e65",
+          "claim_entry_sha256": "2d54268878d126cdb565007d0a66aea075e2a8eef11f8fce9daa21b9114c390a",
+          "boundary": "On the literal 7-power tower N≥7^4 the first turn average of the full kick has an exact kernel of rank at least 24N/343, so its exponential is non-Haar at any coupling; the dominant average also has an explicit split-torus grid law. For N=2401 one protected primitive phase block is lifted by the ordered second cumulant, verified by outward intervals and an analytic cubic tail at the literal coupling. This does not settle the ordered physical law at unbounded N. Independent 2026-12-27 review: Protected sector and chronological splitting of linearized tower; companion twirl inputs, no fixed-pin final sign."
+        }
+      ],
+      "scope": "exact finite arithmetic/combinatorial constituents only; no assertion of formalized analytic linked claims or canonical fixed-map limit"
+    },
+    {
+      "path": "formalization/Bgs/NativeSevenCotangentSignsGuard.lean",
+      "old_sha256": "fb321b8135e66b769acfe17040385127df38fafd190dc990d4a8514e978b40b3",
+      "new_sha256": "169f21080742440142dcbf95e471d579ab11b122e7411153865ffff276b16935",
+      "compiler_command": "lean -t 0 candidates/NativeSevenCotangentSignsGuard.lean",
+      "compiler_exit": 0,
+      "log_path": "logs/NativeSevenCotangentSignsGuard.log",
+      "log_sha256": "b6e1daa52a32f908acc41af687614edc4a9c958a855e8a5da11a1b0a54bbcca6",
+      "declarations": [
+        {
+          "name": "Bgs.NativeSevenCotangentSignsGuard.protected_scaling_residues",
+          "statement": "theorem protected_scaling_residues :\n    ([25,32,39,46] : List Nat).map (fun c => (2*c)%49) =\n      [1,15,29,43] ",
+          "statement_sha256": "8aa5d40c8cafe207e4078be4699daa5fbd749813e9b2fa45762a80c829a192e2",
+          "original_source_line": 6,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": []
+        },
+        {
+          "name": "Bgs.NativeSevenCotangentSignsGuard.interval_budget",
+          "statement": "theorem interval_budget :\n    ((-35 : Rat)+604-39-181)/4000 = 349/4000 ∧\n    ((-34 : Rat)+605-37-178)/4000 = 356/4000 ",
+          "statement_sha256": "7e659403cb99de983a1894d4a17a9c261a2a6e91624c0f8b970d4e025b49a6de",
+          "original_source_line": 10,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeSevenCotangentSignsGuard.signed_average_enclosure",
+          "statement": "theorem signed_average_enclosure :\n    (87 : Rat)/1000 < 349/4000 ∧ (356 : Rat)/4000 < 90/1000 ",
+          "statement_sha256": "bd0b9b5767cd838b893ba2f4f99cb15c2d3caf69af14f301b4b6f52178c0e745",
+          "original_source_line": 13,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeSevenCotangentSignsGuard.depth_geometric_normalization",
+          "statement": "theorem depth_geometric_normalization :\n    ((2 : Rat)*7/6)/49 = 1/21 ",
+          "statement_sha256": "feee23e5686bfca4f700ff4101d6274b91bc264204bbe03224492e8546c305d7",
+          "original_source_line": 16,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeSevenCotangentSignsGuard.protected_variance_lower",
+          "statement": "theorem protected_variance_lower :\n    (2*(63 : Rat)^2+77^2)/(16*100^2) > 85/1000 ∧\n      (85 : Rat)/1000*(9/49)/4>1/260 ",
+          "statement_sha256": "967db43662e183e453489d1129f9e4f60ae2f7bb1290f62f02a94792d039cf69",
+          "original_source_line": 22,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeSevenCotangentSignsGuard.projected_dephasing_slack",
+          "statement": "theorem projected_dephasing_slack :\n    ((3 : Rat)/14)^2*(2*(63 : Rat)^2+77^2)/(16*100^2) > 1/260 ∧\n      (1 : Rat)/260 > 1/300 ",
+          "statement_sha256": "cdd31f7e15668813d85227c1bc4556cc6dcb87e03e909c75a252ae2ab62f07ab",
+          "original_source_line": 28,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeSevenCotangentSignsGuard.protected_trace_linear_margin",
+          "statement": "theorem protected_trace_linear_margin :\n    (6 : Rat)/343*(3/5) > 1/100 ",
+          "statement_sha256": "ee22f6a758151b3eb26dcdfdc3b38ecc6abdbb390480302ee6890d4e6f00bb18",
+          "original_source_line": 33,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeSevenCotangentSignsGuard.return_normalized_square_factor",
+          "statement": "theorem return_normalized_square_factor :\n    ((2 : Rat)*7/3)^2 = 196/9 ",
+          "statement_sha256": "108a391d32b69f4a9e59d0fcb9c0cfa1e60fa1564cc9ccbe1218e6f3143d9b1f",
+          "original_source_line": 35,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "linked_claims": [
+        {
+          "id": "BGS-TRACE-675",
+          "title": "Conditional signs of the full second chronological coefficient",
+          "source": "mathematics/fixed-map/physical_native_7power_full_cotangent_conditional.md",
+          "source_sha256": "4db3ac31d2955e588ea86f3f5e83574eeb7d8c9c3d7806a866a9df0c7bd1d3d4",
+          "claim_entry_sha256": "94722c00737999cf0541d3f6a12593ef6cb67e9ca5f48e35286fc31754dd9474",
+          "boundary": "For protected character residue classes on the literal 7-power tower, the full chronological second Taylor coefficient has an explicit, bounded finite-alphabet conditional mean up to a decaying tail, including nonunit channels. Three classes have negative conditional means and one positive, for sufficiently large dimensions. No claim concerns individual signs, higher orders, or the actual fixed nonzero coupling asymptotic. A uniform lower bound on the quartic Taylor dephasing coefficient holds for the corresponding physical protected multiplet; the remainder is not uniform in dimension. Under an explicit shrinking-coupling condition, the actual projected ordered return loses at least kappa_N^4/300 coherence versus its exactly protected linear average. At every nonzero algebraic strength the actual projected traces are pairwise distinct and coherence strictly less than one for sufficiently large sizes, with no uniform separation. The global second-chronology Hilbert–Schmidt estimate transfers a rank release of order at least N/(n+1) to the actual return at every nonzero algebraic strength on all sufficiently large tower sizes, giving an exact multiplicity mismatch versus the averaged return but no microscopic closeness estimate. Independent 2026-12-27 review: Conditional second chronological coefficient signs with true cotangent and global trace-norm inputs, not unconditional limit."
+        }
+      ],
+      "scope": "exact finite arithmetic/combinatorial constituents only; no assertion of formalized analytic linked claims or canonical fixed-map limit"
+    },
+    {
+      "path": "formalization/Bgs/NativePlateauTransportGuard.lean",
+      "old_sha256": "28550a0d3bcac0f746b74bf9f9d8929d12ff9a68c0c83dd1b8297596ebcdcbd5",
+      "new_sha256": "9f1a544c8cbbc3f5b7eda74bd6798af70689f169b5396c601ffaf5d408f018d5",
+      "compiler_command": "lean -t 0 candidates/NativePlateauTransportGuard.lean",
+      "compiler_exit": 0,
+      "log_path": "logs/NativePlateauTransportGuard.log",
+      "log_sha256": "de1069bb4100edc03adb0f84d1610e8f0effae6f28b608776ce47384d1dc4263",
+      "declarations": [
+        {
+          "name": "Bgs.NativePlateauTransportGuard.coupling_endpoint_arithmetic",
+          "statement": "theorem coupling_endpoint_arithmetic :\n    (171 : Rat)^2 / 10000 * (3/7) * (7 : Rat)^183 / (10 : Rat)^160 < a^2 ∧\n    ((51893 : Rat)/1000)^2 * (24*62/49) * (7 : Rat)^366 / (10 : Rat)^320 < z^2 ",
+          "statement_sha256": "2d0839336ef42fd25be76cc67e64cc55ef413aef0ee03e1229dcec9d320e4e0e",
+          "original_source_line": 13,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativePlateauTransportGuard.prefix_tail_constants",
+          "statement": "theorem prefix_tail_constants :\n    a*a+26*a*z+(11/2)*z*z < d2 ∧ d2 < ((975 : Rat)/100000)^2 ∧\n    (((51 : Rat)/100)*a*a+(41/100)*26*a*z+(35/100)*(11/2)*z*z)/(3/2) < b ∧\n    b + (a*a/2)*122 + a*a/4 + 52*a*z + (11/2)*z*z < r ",
+          "statement_sha256": "e152e2ca28eb1e10eff59980d7252040e4eec3d828e2992cb3762bf08c91c0fa",
+          "original_source_line": 19,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativePlateauTransportGuard.signed_transport_total",
+          "statement": "theorem signed_transport_total :\n    (187432 : Rat)/114095 + 8/(3*343) < 1651/1000 ∧\n    (4 : Rat)*354*b+(224/9)*r < 51/1000 ∧\n    (2 : Rat)*(118/10)*3*(975/100000)/4 < 173/1000 ∧\n    (376 : Rat)/100*((49/2)*12*d2+4*123/(7 : Rat)^6) < 121/1000 ∧\n    ((1651 : Rat)+51+173+121)/1000 < 2 ",
+          "statement_sha256": "128ef1eb8754cbc43085c941495ea496bd392a8db6b87eddbd1245ca20de650d",
+          "original_source_line": 27,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "linked_claims": [
+        {
+          "id": "BGS-TRACE-712",
+          "title": "Exact signed spectral-overlap transport on the full physical plateau",
+          "source": "mathematics/fixed-map/physical_native_plateau_signed_transport.md",
+          "source_sha256": "4be9f343111911a663b0594e1285d1bc0a2cca370e5ee253be59f58f99a6916b",
+          "claim_entry_sha256": "490d8491577ff0a793ea05effe81fe850fbc38c615df4ff6079e25a441566a08",
+          "boundary": "The unmodified zero-boundary physical map at fixed tau=10^-80 has canonical strict-plateau second moment below 2 for all 59 finite seven-power dimensions 3<=n<=61. Bistochastic overlap transport and the exact signed periodic kernel give a two-sided limit 187432/114095 when the coupling instead varies with |tau_N| N^(3/2) sqrt(log N)->0. No fixed nonzero coupling subsequence or limiting Sine2 claim is made. Independent 2026-12-27 review: Signed spectral-overlap transport across full plateau; tower inputs with stated scope."
+        }
+      ],
+      "scope": "exact finite arithmetic/combinatorial constituents only; no assertion of formalized analytic linked claims or canonical fixed-map limit"
+    },
+    {
+      "path": "formalization/Bgs/NativeFarClockScaleGuard.lean",
+      "old_sha256": "5a732df57dbf02eee25093ea6ab65e15ad83743bf565f6595c1233b2b64031c9",
+      "new_sha256": "c42cb9e11792e236ded76f4be5cc9681a57fe9e8d18684aad190a7b52615df37",
+      "compiler_command": "lean -t 0 candidates/NativeFarClockScaleGuard.lean",
+      "compiler_exit": 0,
+      "log_path": "logs/NativeFarClockScaleGuard.log",
+      "log_sha256": "edc6e0b6d2916d779b002877f19c60093632f96b6880cb577b5ae55cb77cb245",
+      "declarations": [
+        {
+          "name": "Bgs.NativeFarClockScaleGuard.geometric_power_margin",
+          "statement": "theorem geometric_power_margin : (241 : Rat)/320 < 1 ∧ (12 : Rat)/32 < 3/4 ",
+          "statement_sha256": "a007d9b1c2046636d91308edc19db8dee00307230d077e323d7826fb812bf947",
+          "original_source_line": 9,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeFarClockScaleGuard.shrinking_carrier_exponents",
+          "statement": "theorem shrinking_carrier_exponents :\n    (-13 : Rat)/4+8/4 < -1+2/4 ∧\n    (-2 : Rat)+4/4 < -2/4 ∧\n    4*((-1 : Rat)/8)+2/8 = -1/4 ∧\n    3*((1 : Rat)/4)-1 = -1/4 ",
+          "statement_sha256": "d360781165407b442fb5ab1eb4c78a9a959021c27da4b27bb6be36738303c6e6",
+          "original_source_line": 21,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "linked_claims": [
+        {
+          "id": "BGS-TRACE-714",
+          "title": "Exact holonomy covariance and logarithmically separated signed plateau tests",
+          "source": "mathematics/fixed-map/physical_native_plateau_far_log_clocks.md",
+          "source_sha256": "2ef66bb81613b39063d1153a70b28a2ca2e8afc995f961d9fb5616be71a530db",
+          "claim_entry_sha256": "b8d363bcb5208e6cd1c92ba5bff10c5b4f329dd75539e13e351b229347b0b396",
+          "boundary": "For the unmodified fixed-strength physical map, exact holonomy covariance in the integer Weyl algebra gives positive smooth midpoint masks separated by at least N^(-1/8)/4 from all prescribed lags up to a constant times log N, at any fixed area loss. Joint lag growth of order sqrt(log N) and area tending to one requires the entire signed gap under the CUE band hypothesis. No scalar limit or claim for all Heisenberg lags is made. Independent 2026-12-27 review: Exact holonomy covariance and logarithmically separated tests."
+        },
+        {
+          "id": "BGS-TRACE-715",
+          "title": "A fixed pair of separated physical windows with an all-dimension signed identity",
+          "source": "mathematics/fixed-map/physical_native_plateau_two_windows.md",
+          "source_sha256": "7509c23b9dbc0eca07282e7360a17473b3e1d5762364b724bd597189276f895f",
+          "claim_entry_sha256": "89a056f7b1c55d5255e178fc21705030275e0f8512eb48330f231346962cbcf2",
+          "boundary": "A measurable marker tower with smooth compactly separated levels constructs one fixed nonnegative product window in any fixed lag range. Its normalized real signed complement equals the physical V_N minus 8 gamma and a nonnegative marked energy up to O(1/log N), hence under CUE has the negative limsup along the complete odd dimension sequence, not merely a subsequential choice of windows. The scalar fixed-coupling plateau is unresolved. Independent 2026-12-27 review: Two fixed separated physical windows all-dimension signed identity."
+        },
+        {
+          "id": "BGS-TRACE-716",
+          "title": "Two-sided scalar transfer to an almost-full separated physical mask",
+          "source": "mathematics/fixed-map/physical_native_plateau_far_transfer.md",
+          "source_sha256": "a0cd89b69f858968aee7d4ca14c86bfca18cdd5e08dc81cc311afecb7dcf8836",
+          "claim_entry_sha256": "c8f8911f6d3361a25bc468d54bf9933e56805fa5c7740449596fe88f70393408",
+          "boundary": "For the literal original map, a shrinking exceptional periodic bump has negligible exact marked clock energy. With the stated logarithmic geometry budget the true far smooth mask divided by its area equals V_N minus 8 gamma up to O((log N)^(-1/4)), without assuming bounded band energy, a sign, or a limiting law. The mask is separated on the indicated scales; no unweighted hard-cut or evaluation of the scalar is asserted. Independent 2026-12-27 review: Two-sided scalar transfer to almost-full separated mask, no unrestricted remainder conclusion."
+        }
+      ],
+      "scope": "exact finite arithmetic/combinatorial constituents only; no assertion of formalized analytic linked claims or canonical fixed-map limit"
+    },
+    {
+      "path": "formalization/Bgs/NativeOpenSpectrumGuard.lean",
+      "old_sha256": "a6dcd4fbe00b7988062cba81dcd1641ab7e9bc9496ecb14353e02904ec3a349e",
+      "new_sha256": "b09f7b6c8fcc68005f3fec49bca2657866c3320dbec27ad2b5821de554789669",
+      "compiler_command": "lean -t 0 candidates/NativeOpenSpectrumGuard.lean",
+      "compiler_exit": 0,
+      "log_path": "logs/NativeOpenSpectrumGuard.log",
+      "log_sha256": "f478d950b1baf2439ceaf9b8b7d2b0ce083dc5e7058a41daef74f5d17a7b26c0",
+      "declarations": [
+        {
+          "name": "Bgs.NativeOpenSpectrumGuard.determinant_radius_margin",
+          "statement": "theorem determinant_radius_margin :\n    (1 : Rat)/4 < 1/2 ∧ (149 : Rat) < 150 ∧ (150 : Rat) < 160 ",
+          "statement_sha256": "64d41f0ee3df481b21937b7daf0cbd0ec54253d782d2bf24f886b81c2f18b6b3",
+          "original_source_line": 15,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "linked_claims": [
+        {
+          "id": "BGS-TRACE-719",
+          "title": "Microscopic open critical-root energy controls the closed strict plateau",
+          "source": "mathematics/fixed-map/physical_native_plateau_open_derivative.md",
+          "source_sha256": "9d2aab2bcde568ee1e28435fb8d74aa64bb8817f5bd92a3f7c338c3b1b39a138",
+          "claim_entry_sha256": "7de9745ac268b4ce65bad330d326a5abbcf0ec2221fdf85129d65053f321927a",
+          "boundary": "For every finite unitary, including the original physical one, a Schur-transform shift estimate bounds the canonical strict plateau by Abel-regularized trace power of the equal-weight rank-one compression on radius exp(-c/N), without simplicity or gap assumptions. A small single plateau does not imply small open budget. No actual asymptotic estimate of the open budget is given. Independent 2026-12-27 review: Microscopic open critical-root energy sufficient control of strict plateau under stated root conditions."
+        },
+        {
+          "id": "BGS-TRACE-720",
+          "title": "Sharp unit-count modulus and open critical-budget characterization of a clock",
+          "source": "mathematics/fixed-map/physical_native_plateau_open_clock_sieve.md",
+          "source_sha256": "d864c6e855348e7348caa11800ee61fac37e7b534ec3f84bf36486a95db45174",
+          "claim_entry_sha256": "17fbc2405d9f70a6216003819e5da147e22a04ef637c20a76a4c1e1046f3a17c",
+          "boundary": "For general finite unitary spectra, vanishing Abel critical-root budget at one fixed microscopic radius is equivalent to vanishing stationary unit-count variance and to the random-origin unit lattice with uniform integrability of local count squares. The finite upper modulus has a sharp square-root exponent and the finite reverse bound is linear. No convergence is proved for the literal fixed map. Independent 2026-12-27 review: Sharp unit-count modulus and open critical-budget characterization, repeated-point exact controls."
+        },
+        {
+          "id": "BGS-TRACE-721",
+          "title": "Exact determinant and coarse annulus of the literal critical roots",
+          "source": "mathematics/fixed-map/physical_native_plateau_open_annulus.md",
+          "source_sha256": "4156c6cd130529789a451c4458edc00a0a768a4112c5075a7fd6fc622239c3de",
+          "claim_entry_sha256": "174afa06fda3efd4745baf42416ea1de6baa39477dc6a59f027f8e34696c9ae2",
+          "boundary": "For the literal original fixed-strength map along odd dimensions, the open critical roots avoid a fixed disk, have bounded count in the stated intermediate inner disk, total logarithmic depth log N minus log of the physical first trace modulus, and weak empirical Haar law. Coarse annulus and short traces do not determine the microscopic Abel budget or the actual strict plateau. Simple odd-dimensional comparisons can match its exact determinant and all logarithmic closed and open powers through any k with a^k=o(N), yet have opposite canonical plateau behavior; no matching beyond that actual horizon is claimed. Independent 2026-12-27 review: Exact determinant and coarse annulus for literal critical roots, not complete microscopic law."
+        }
+      ],
+      "scope": "exact finite arithmetic/combinatorial constituents only; no assertion of formalized analytic linked claims or canonical fixed-map limit"
+    },
+    {
+      "path": "formalization/Bgs/NativeLiteralShellCalibrationGuard.lean",
+      "old_sha256": "303e958a529f7b2732d86068f9575df2617140e997b9af3c1fac3221a6a666de",
+      "new_sha256": "c79471ff50edbdfca74351a271a810c0ccc92116f6fcc95f3ccb5aa3caa09720",
+      "compiler_command": "lean -t 0 candidates/NativeLiteralShellCalibrationGuard.lean",
+      "compiler_exit": 0,
+      "log_path": "logs/NativeLiteralShellCalibrationGuard.log",
+      "log_sha256": "0e88afc8ee5e28641d043ce5fe1783e9488e83bae0121193f6dd0611c74a686f",
+      "declarations": [
+        {
+          "name": "Bgs.NativeLiteralShellCalibrationGuard.power_finite_lower",
+          "statement": "theorem power_finite_lower :\n    (21 : Rat)/50*amin^2>137/1000 ∧ (108 : Rat)*amin^2>1 ",
+          "statement_sha256": "2c4608ef0ddecd118f0548959a7e839e76a9dfbffd8197ce7decb9e3153b07f2",
+          "original_source_line": 8,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeLiteralShellCalibrationGuard.finite_shell_populations",
+          "statement": "theorem finite_shell_populations :\n    amin>(254 : Rat)/1000+(1-(254 : Rat)/1000)*(17/40) ∧\n    amin>(556 : Rat)/1000+(1-(556 : Rat)/1000)*(17/40)^4 ∧\n    amin>(57138 : Rat)/100000+(1-(57138 : Rat)/100000)*(17/40)^32 ",
+          "statement_sha256": "a0f5d01fd9c68b51d967d1e9bea7600f088767d49f64cd19f18a887a8e429d2d",
+          "original_source_line": 14,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "linked_claims": [
+        {
+          "id": "BGS-TRACE-724",
+          "title": "The positive open criteria miss every certified literal seven-power deficit",
+          "source": "mathematics/fixed-map/physical_native_literal_shell_calibration.md",
+          "source_sha256": "cc2590ed0076c65b0a2d9930a5c21b38814874b262b83ea186fd6f830a329d76",
+          "claim_entry_sha256": "31aa641f416d1eec3b93f32369d22fae3b2edd902791e06a0fede1c26f64cae9",
+          "boundary": "In all 59 finite original fixed-strength zero-boundary dimensions 7^n, 3<=n<=61, V_N<2 while E_N(1)>0.137 and chi_N>0.57138; the sufficient open-energy threshold fails for every c>0. The comparison-free lower bounds use the physical bare-period trace, rank-one deletion and exact inequalities. Neither positive sufficient test explains these finite deficits; there is no inference outside the finite range. Independent 2026-12-27 review: Positive open criteria fail to certify known finite literal seven-power deficits, not absence of signed deficit."
+        }
+      ],
+      "scope": "exact finite arithmetic/combinatorial constituents only; no assertion of formalized analytic linked claims or canonical fixed-map limit"
+    },
+    {
+      "path": "formalization/Bgs/NativeOrderedAverageGapGuard.lean",
+      "old_sha256": "6853377308cbe84106f3fe89de0cab0c08cc7ef04a55612074d4c803a3b79db5",
+      "new_sha256": "764a61f58f0403139901af4a8890c172d64666b2916bbc8f9b2438458117af72",
+      "compiler_command": "lean -t 0 candidates/NativeOrderedAverageGapGuard.lean",
+      "compiler_exit": 0,
+      "log_path": "logs/NativeOrderedAverageGapGuard.log",
+      "log_sha256": "0be6599eab76b7cd3afc2239571bbd7559516eb47348c10ff32e2dcd125f0c37",
+      "declarations": [
+        {
+          "name": "Bgs.NativeOrderedAverageGapGuard.relative_mass",
+          "statement": "theorem relative_mass : q = 3/13 ",
+          "statement_sha256": "c9a825e1dbd3014b84599374b7ed34314fc3b31854a41a1ef8db137536f4e57e",
+          "original_source_line": 15,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeOrderedAverageGapGuard.hs_gap_arithmetic",
+          "statement": "theorem hs_gap_arithmetic :\n    let (b13, s13) := hsSeries q 13\n    let tail := b13^2 * q^28 / (1 - q^2)\n    ((20799 : Rat)/100000)^2 < 2*(a+b-a*(s13+tail)) ",
+          "statement_sha256": "1e19776292e32bd17286f5cbd74768dbea1fbb44f85c4798159a14c69a280f92",
+          "original_source_line": 19,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "linked_claims": [
+        {
+          "id": "BGS-TRACE-677",
+          "title": "Fixed-strength ordered-versus-averaged unitary norm separation",
+          "source": "mathematics/fixed-map/physical_native_7power_ordered_average_gap.md",
+          "source_sha256": "0e037b5e98e8e9d5563958dfc4eb68ffce882165f16c754a50dc9d5117d70190",
+          "claim_entry_sha256": "2034589430d327de443c5cfda801e721af324548a5a97138ccc9a336388a0940",
+          "boundary": "At the literal fixed coupling on the 7-power tower, the full turn-averaged exponential stays at normalized Hilbert--Schmidt distance >0.20799 and operator norm distance >0.92838 from every physical commuting unitary, including the actual turn, up to arbitrary phase. This extends to all nonzero powers in any prescribed polynomial range. It does not settle the ordered physical spectral law or spacing. Independent 2026-12-27 review: Ordered versus averaged norm separation, not full scalar law."
+        }
+      ],
+      "scope": "exact finite arithmetic/combinatorial constituents only; no assertion of formalized analytic linked claims or canonical fixed-map limit"
+    },
+    {
+      "path": "formalization/Bgs/NativeProtectedLiftDensityGuard.lean",
+      "old_sha256": "1f65efecb5df0b73d3a4ea8d1c3f49e973accd57d252d5f7dbc78bc477a79850",
+      "new_sha256": "f1ab404f7c643ad462ee19a10d4e8340898605ea2990e70dc43d1d77a0dfd30d",
+      "compiler_command": "lean -t 0 candidates/NativeProtectedLiftDensityGuard.lean",
+      "compiler_exit": 0,
+      "log_path": "logs/NativeProtectedLiftDensityGuard.log",
+      "log_sha256": "715c8024c09504ccf8aca7ac43c10f2f3737facc69033b13c316c46a99dfbd5e",
+      "declarations": [
+        {
+          "name": "Bgs.NativeProtectedLiftDensityGuard.square_fraction_fixed_point",
+          "statement": "theorem square_fraction_fixed_point :\n    (7 : Rat)/16 = 3/7 + (7/16)/49 ",
+          "statement_sha256": "2fa69dc4daa012212e215033380679eecb484c4e3d3c4eb7b15571d4c4b3a50d",
+          "original_source_line": 4,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeProtectedLiftDensityGuard.protected_fraction",
+          "statement": "theorem protected_fraction :\n    1 - (3 : Rat)/7 * (7/16) = 13/16 ",
+          "statement_sha256": "9e83d1692240328625de1006fa6ec2ea7ad1273b4f7f92886ccf0fb9742580d4",
+          "original_source_line": 6,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeProtectedLiftDensityGuard.protected_rank_fraction",
+          "statement": "theorem protected_rank_fraction :\n    (6 : Rat)/49 * (13/16) = 39/392 ",
+          "statement_sha256": "de89b9916d4c8df5af384a5d6f54f026b99ec3f391b85755818ca3ff6507a1f1",
+          "original_source_line": 8,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeProtectedLiftDensityGuard.first_finite_fraction",
+          "statement": "theorem first_finite_fraction :\n    (6 : Rat)/49 * (1-3/7) = 24/343 ",
+          "statement_sha256": "35a1be28822c989b124bf672293b3ef805e26640116ea2a6c03aab26c9b4b94f",
+          "original_source_line": 10,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeProtectedLiftDensityGuard.separated_bad_residues",
+          "statement": "theorem separated_bad_residues :\n    ((2*1^2+80*11 : Nat)%49 == 0) &&\n    ((2*8^2+80*18 : Nat)%49 == 0) &&\n    ((2*6^2+80*4 : Nat)%49 == 0) ",
+          "statement_sha256": "c2f0174fd3e2148e631cccf04fabd7dcf0d4cdb24a3dc278046ba4076d10287c",
+          "original_source_line": 14,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": []
+        }
+      ],
+      "linked_claims": [
+        {
+          "id": "BGS-TRACE-676",
+          "title": "Full-symbol averaged phase law in the protected seven-power residue",
+          "source": "mathematics/fixed-map/physical_native_7power_protected_fold.md",
+          "source_sha256": "0a54e309022aab26adbac82285c6dedcaa7950676ffa2b6a4ecd3dd0ba92141b",
+          "claim_entry_sha256": "3241a8a0902e8b78ed562c6fa8dcf44a649d57cafaae303bca1129b009528ea4",
+          "boundary": "On the c=4 mod 7 primitive residue sector, the full-symbol averaged return at fixed nonzero coupling contributes phase measure (39/392) times the unit atom plus (9/392) times Haar as a subprobability of all states. A finite abelian Weyl readout is exact for each truncated protected projection at the actual return; cancellation of the unweighted physical traces is not asserted. Independent 2026-12-27 review: Full symbol averaged protected 7-power residue only; exact finite coercivity."
+        }
+      ],
+      "scope": "exact finite arithmetic/combinatorial constituents only; no assertion of formalized analytic linked claims or canonical fixed-map limit"
+    },
+    {
+      "path": "formalization/Bgs/NativeCriticalShellGuard.lean",
+      "old_sha256": "0502ae0d7160a0a08761322279c6a4a7cac1828914bc2d853093d5f6e3919a7e",
+      "new_sha256": "36198b84a23dee67c8991d54eacd4ca5728b61d4589b5c2db9a9d4ee02b1843b",
+      "compiler_command": "lean -t 0 candidates/NativeCriticalShellGuard.lean",
+      "compiler_exit": 0,
+      "log_path": "logs/NativeCriticalShellGuard.log",
+      "log_sha256": "f3b77601daa6b01a68cdf4324f9e92d239cef8b7fad000e0d397d2e816e7a756",
+      "declarations": [
+        {
+          "name": "Bgs.NativeCriticalShellGuard.shallow_rational_bounds",
+          "statement": "theorem shallow_rational_bounds :\n    (10 : Rat)/(4096-10) < 1/400 ∧\n    (55 : Rat)/10 + (1+42/10)/(7/5)<10 ∧\n    (2 : Rat)+200*(400/399)^2<204 ∧\n    180*((1 : Rat)/200+204/21000)=927/350 ∧\n    (927 : Rat)/350 < 8/3 ",
+          "statement_sha256": "f05297abe156e037ec87197496bead503083b1aec11b1ffa399a4ae4fc0122b7",
+          "original_source_line": 12,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeCriticalShellGuard.log_two_cutoff_taylor",
+          "statement": "theorem log_two_cutoff_taylor :\n    (1 : Rat)+7/10+(7/10)^2/2+(7/10)^3/6+(7/10)^4/24>2 ",
+          "statement_sha256": "d8a800250a36e88d9f4e712529f8991b8dee18cf06a13b07ba77fbd7a5cc86c1",
+          "original_source_line": 15,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "linked_claims": [
+        {
+          "id": "BGS-TRACE-723",
+          "title": "Fixed outer critical shell sufficient for a strict plateau deficit",
+          "source": "mathematics/fixed-map/physical_native_plateau_shallow_critical.md",
+          "source_sha256": "67a03892cfd19934f913019923701df877dfe4f9af177e68541321f802c90a46",
+          "claim_entry_sha256": "92b04ed30144231ff8cec1ba26aa575953a75e32911d81375cd69b7fcf213af4",
+          "boundary": "For every unitary of dimension at least 128, chi_N is the mean square angular unit-bin count of characteristic critical roots within 64/N of the unit circle, with boundary multiplicities. The stationary unit-count defect is at most 1/200+204 chi_N, so chi_N<=1/21000 forces the canonical full band V_N<=927/350<8/3. No bound of this size is established for the literal fixed map; the estimate gives a sufficient target only. Independent 2026-12-27 review: Fixed outer critical shell sufficient criterion for strict plateau deficit, not proved for all N."
+        }
+      ],
+      "scope": "exact finite arithmetic/combinatorial constituents only; no assertion of formalized analytic linked claims or canonical fixed-map limit"
+    },
+    {
+      "path": "formalization/Bgs/NativeComovingPlateauGuard.lean",
+      "old_sha256": "1d9a9747bb9972967347ed38e616df77018a0e8efdb7e769a4dea2ab03e374a0",
+      "new_sha256": "b4a0dec51d1d3b4b02705ecc886667ce32c3e359c82a0e85e1efa3296e0c5357",
+      "compiler_command": "lean -t 0 candidates/NativeComovingPlateauGuard.lean",
+      "compiler_exit": 0,
+      "log_path": "logs/NativeComovingPlateauGuard.log",
+      "log_sha256": "2879e7a8872163e00bb8791f0e915202c3bff7af038de84dd0be70e62abe07ee",
+      "declarations": [
+        {
+          "name": "Bgs.NativeComovingPlateauGuard.target_mix_examples",
+          "statement": "theorem target_mix_examples :\n    ((2 : Rat)/100)*(8/3)+(98/100)*(2*(8/3)/100) < 1/5 ∧\n    ((98 : Rat)/100)*100*(8/3)>200 ",
+          "statement_sha256": "32f55f37326dc9af0333ca2d1287b3b446ca69b9c91d7260e584a7de11bd6dcd",
+          "original_source_line": 15,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "linked_claims": [
+        {
+          "id": "BGS-TRACE-722",
+          "title": "Arbitrary closed plateau limits in commuting comparisons one mean spacing away",
+          "source": "mathematics/fixed-map/physical_native_plateau_comoving_blocks.md",
+          "source_sha256": "3102ee7903cf867836270de1e27a19ffbfd7dbd378bd2a7694bf6f2fff310454",
+          "claim_entry_sha256": "743784e57ff25d115368b1dc1d853af06380acb6f12f416b4f878b391d5f108e",
+          "boundary": "For the literal fixed-strength odd-dimensional map, comparison unitaries diagonal in any chosen physical eigenbasis with exact determinant and initial closed and open powers through k with a^(2k)=o(N) can have any prescribed fixed positive strict plateau limit while differing by O(1/N) normalized Hilbert--Schmidt and O(log N/N) in operator norm. A zero limit is possible with any slowly growing extra Hilbert--Schmidt factor. An optional spectral fibre perturbation makes the comparison simple with no algebraic nonconstant monomials. This is a same-basis comparison obstruction, not a result on the actual unmarked limit or the equality of commutants. Independent 2026-12-27 review: Commuting comparator spectra one mean spacing apart with arbitrary closed limits, not native map."
+        }
+      ],
+      "scope": "exact finite arithmetic/combinatorial constituents only; no assertion of formalized analytic linked claims or canonical fixed-map limit"
+    },
+    {
+      "path": "formalization/Bgs/NativeGridPartnerMargins.lean",
+      "old_sha256": "dff028590bf3e05ad8233190aa8b177f3fedaf2eb034bd4b07d3fb9eebfc8be1",
+      "new_sha256": "728ccd5cacc7e928e196a641ecc4c671ab46d626b2de736ff107d5ffdd89ea66",
+      "compiler_command": "lean -t 0 candidates/NativeGridPartnerMargins.lean",
+      "compiler_exit": 0,
+      "log_path": "logs/NativeGridPartnerMargins.log",
+      "log_sha256": "e309f1834fd5f56f48f4dee1a84d7a52a719d8eb423f852a189ec5b9740f6049",
+      "declarations": [
+        {
+          "name": "Bgs.NativeGridPartnerMargins.prime_period_active_fraction",
+          "statement": "theorem prime_period_active_fraction :\n    (1 : Rat)/3 < 1/2 ",
+          "statement_sha256": "700c7337c99054fb6e8f599e537f6a6d7d9f4fe9ab9c4688f3eb78ac75ed3055",
+          "original_source_line": 4,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeGridPartnerMargins.crt_middle_gain",
+          "statement": "theorem crt_middle_gain :\n    (1 : Rat)/250 - 1/1000 = 3/1000 ",
+          "statement_sha256": "76708826a34615e65147a0379271f37951840a7d83fbcb4455de362170918145",
+          "original_source_line": 6,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeGridPartnerMargins.stable_graph_contraction_margin",
+          "statement": "theorem stable_graph_contraction_margin :\n    (7 : Rat)/25 < 1 ",
+          "statement_sha256": "437046416a0bb863878fed061cfd2bcf33994f23a5a515db5f28d433a9caa643",
+          "original_source_line": 8,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeGridPartnerMargins.reverse_complex_phase_component",
+          "statement": "theorem reverse_complex_phase_component :\n    (1 : Rat)/3 * ((3/1000 : Rat)^2 + (4/1000 : Rat)^2) > (1/1000 : Rat)^2 ",
+          "statement_sha256": "bf02dcb98df8954616d72a616b409547af3532a6b146c4ed49cd3dfd58bb3b72",
+          "original_source_line": 10,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "linked_claims": [
+        {
+          "id": "BGS-TRACE-680",
+          "title": "Exponential physical removal for long relinked grid tracks",
+          "source": "mathematics/fixed-map/physical_native_relinked_grid_partner_damping.md",
+          "source_sha256": "3ee25d2a4eedd618a10692f79225781d8429aaa2ec9753418f3ce68dd429a8f2",
+          "claim_entry_sha256": "db2f0d14c7be1f283eb80559680a85017b337d0c8cdf2ab78dafc18d093230ae",
+          "boundary": "At fixed literal strength, exact nonzero finite-prime-support grid shifts, and soft long signed block exchanges tracking piecewise offsets of that support, carry exponentially small absolute rooted-pair mass. The soft result allows sparse arbitrary defects and even offsets chosen separately for each pair; block lengths are at least exp(A (log N)^(2/3)). This is a true physical selected-sector estimate, not the full trace. Independent 2026-12-27 review: Physical relinked grid removal with verified Ford primary mean-value hypotheses."
+        }
+      ],
+      "scope": "exact finite arithmetic/combinatorial constituents only; no assertion of formalized analytic linked claims or canonical fixed-map limit"
+    },
+    {
+      "path": "formalization/Bgs/NativeTwoGeneratorGapGuard.lean",
+      "old_sha256": "fbc7f778fdb9f51e529d7e23099c5715072c9b50e27db4da4c5fbeee4156ef49",
+      "new_sha256": "1d840b0748cb0da42a37eecddd17960524525e31ff408228c05dd021d130c5b9",
+      "compiler_command": "lean -t 0 candidates/NativeTwoGeneratorGapGuard.lean",
+      "compiler_exit": 0,
+      "log_path": "logs/NativeTwoGeneratorGapGuard.log",
+      "log_sha256": "4d6267a1851f5320d311f7ad9bd1f30a0c5c293be0dd85921fe75f81e3a85fd7",
+      "declarations": [
+        {
+          "name": "Bgs.NativeTwoGeneratorGapGuard.detector_norm",
+          "statement": "theorem detector_norm :\n    (156 : Int)^2 - 2*187^2 = -2*151^2 ",
+          "statement_sha256": "37ae2980f7bcda1c66e78a916d72c68f5b3a0694b57f4aad9828cf863cfe93ae",
+          "original_source_line": 4,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": []
+        },
+        {
+          "name": "Bgs.NativeTwoGeneratorGapGuard.detector_inverse_twist_first",
+          "statement": "theorem detector_inverse_twist_first :\n    3*(156 : Int)-4*187=95*156-151*100 ",
+          "statement_sha256": "8d3522c55fd26716283e0a06c77dd359ce54d316b967bfe637ac7fe9713f882c",
+          "original_source_line": 6,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": []
+        },
+        {
+          "name": "Bgs.NativeTwoGeneratorGapGuard.detector_inverse_twist_second",
+          "statement": "theorem detector_inverse_twist_second :\n    -2*(156 : Int)+3*187=95*187-151*116 ",
+          "statement_sha256": "de3827e1ad1b025712844776c261bf384aef91e997aeda7b959ab915c49a005d",
+          "original_source_line": 8,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": []
+        },
+        {
+          "name": "Bgs.NativeTwoGeneratorGapGuard.rational_grid_denominator",
+          "statement": "theorem rational_grid_denominator :\n    4*((156 : Int)*(-873)-(-187)*1216)=16*151^2 ",
+          "statement_sha256": "933093d94993d49ea794822e11231b9ea2955b6e6c3d363b6d6ef6b28ab102ab",
+          "original_source_line": 10,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": []
+        },
+        {
+          "name": "Bgs.NativeTwoGeneratorGapGuard.phase_separation_nominal",
+          "statement": "theorem phase_separation_nominal :\n    4/(151 : Rat) > 2/100 ",
+          "statement_sha256": "0d5d08015cc640071e1974f750f0f84a07f33a16e1d2fb438d050aea03a8ffba",
+          "original_source_line": 12,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Bgs.NativeTwoGeneratorGapGuard.effective_residual_squares",
+          "statement": "theorem effective_residual_squares :\n    ((1 : Rat)/10^10)^2=1/10^20 ",
+          "statement_sha256": "20c5e9da5d1d04d9405daa061d8f494d2071fcc6fbe4efedca74f623d12a495e",
+          "original_source_line": 14,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "linked_claims": [
+        {
+          "id": "BGS-TRACE-682",
+          "title": "Explicit adjoint gap with sharp logarithmic weak-kick crossover",
+          "source": "mathematics/fixed-map/physical_native_two_generator_gap.md",
+          "source_sha256": "dbaffb32686f2aaf68209b783af0c372f8d283e6e4804a554d7ae100ea203e29",
+          "claim_entry_sha256": "f47ff82478d082424848a2969280de52c6ddd7c6358428379e78fb688216f706",
+          "boundary": "At the literal kick one explicit split-orbit Weyl detector and the actual map have a dimension-uniform joint adjoint gap on all traceless Hilbert--Schmidt unit matrices, uniformly in both eigenphases. At small real coupling the explicit lower bound is proportional to tau squared. Jointly as a=|tau|+1/N tends to zero, including zero kick, the optimized gap is comparable to log(1/a)^(-2) for this detector. The generic finite-band criterion separates the intervention channel from the unweighted physical spectral problem. Independent 2026-12-27 review: Adjoint gap and logarithmic weak kick crossover, prescribed parameter regime."
+        }
+      ],
+      "scope": "exact finite arithmetic/combinatorial constituents only; no assertion of formalized analytic linked claims or canonical fixed-map limit"
+    },
+    {
+      "path": "formalization/Bgs/NativeSplitOrbitEchoGuard.lean",
+      "old_sha256": "8384ef9c86dd81c6ed69274778a982a9debd1f32da6a801749bdcd8d9406b0cd",
+      "new_sha256": "1def0a52fbd9a9658e8f4b93b58afa08297a7eae48831a2b83800a5917c2d71e",
+      "compiler_command": "lean -t 0 candidates/NativeSplitOrbitEchoGuard.lean",
+      "compiler_exit": 0,
+      "log_path": "logs/NativeSplitOrbitEchoGuard.log",
+      "log_sha256": "5ec780e55837b59f2f5b900b7901caad0800c074f0db66632005c35f5fea6382",
+      "declarations": [
+        {
+          "name": "Bgs.NativeSplitOrbitEchoGuard.split_step_mod_seven",
+          "statement": "theorem split_step_mod_seven :\n    ((3 + 2 * 10 : Nat)^3 % 49) = 15 ",
+          "statement_sha256": "4b1b6eadb9395ac2554979728b1b305d3e7a92690a003465ce5838594e75f7aa",
+          "original_source_line": 5,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": []
+        },
+        {
+          "name": "Bgs.NativeSplitOrbitEchoGuard.opposite_tame_roots",
+          "statement": "theorem opposite_tame_roots :\n    ((7 - 1 : Nat)^2 % 7) = 1 ∧ (∀ x : Fin 7, (x.val^2 % 7) ≠ 6) ",
+          "statement_sha256": "208d43b05f35c6c6999c0bbf519c98e5b20666f58c8ddfa66107b647bd5c4089",
+          "original_source_line": 7,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": []
+        },
+        {
+          "name": "Bgs.NativeSplitOrbitEchoGuard.mean_value_gain_margin",
+          "statement": "theorem mean_value_gain_margin :\n    (1 : Rat)/250 - 1/1000 = 3/1000 ",
+          "statement_sha256": "e1549d74f86511ddcef69369b1b105a0c60d2034622aafe225de7396adf7563a",
+          "original_source_line": 9,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "linked_claims": [
+        {
+          "id": "BGS-TRACE-678",
+          "title": "Sparse deterministic split-orbit readout of physical return peaks",
+          "source": "mathematics/fixed-map/physical_native_sparse_split_orbit_echo.md",
+          "source_sha256": "31807712c8be2cfbeb09bb9c581992687734b2a78e5b9d56276fbcf98509bf88",
+          "claim_entry_sha256": "78d00e536b11a602d27066a265ca6febf45b798d438af52db55b8e2a19bb8c00",
+          "boundary": "For the actual fixed map on the 7-power tower, mean squared discrepancy between Weyl echoes on every sufficiently long single split unit-pair orbit segment and the squared normalized unmarked trace tends to zero, uniformly in the clock. The elementary segment bound is subpolynomial; the explicit Vinogradov estimate allows log length divided by n^(2/3) tending to infinity. An explicit thinner equal-weight multiset uses O(n^76) carriers. This is macroscopic readout, not echo decay or CUE-scale precision. Independent 2026-12-27 review: Deterministic sparse split-orbit readout; exact carrier/filter controls."
+        }
+      ],
+      "scope": "exact finite arithmetic/combinatorial constituents only; no assertion of formalized analytic linked claims or canonical fixed-map limit"
+    },
+    {
+      "path": "formalization/Bgs/NativeAdjacentCoherentGuard.lean",
+      "old_sha256": "7d3c8a70382d6c67a6b53b67e63d73293687a28aee0e9ffccc4319dc548f0543",
+      "new_sha256": "672c27a5d19164fda37e920e39848a9d026031a1272b72ebdb9ba182f93fccba",
+      "compiler_command": "lean -t 0 candidates/NativeAdjacentCoherentGuard.lean",
+      "compiler_exit": 0,
+      "log_path": "logs/NativeAdjacentCoherentGuard.log",
+      "log_sha256": "e4dca71aa4efe2e15db0111ce9b15b699e2d3bba7a9725d794a39e5708e294eb",
+      "declarations": [
+        {
+          "name": "Bgs.NativeAdjacentCoherentGuard.catOrderSeed",
+          "statement": "theorem catOrderSeed :\n    powMat 3 2 = ⟨2,0,0,2⟩ ∧ powMat 3 4 = ident ∧\n    powMat 9 4 = ⟨1,3,6,1⟩ ",
+          "statement_sha256": "cc84b358746d540f3e6f0c7e15ea34306953dd231046448a2d24ea957d016cca",
+          "original_source_line": 36,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": []
+        },
+        {
+          "name": "Bgs.NativeAdjacentCoherentGuard.firstLinearPair",
+          "statement": "theorem firstLinearPair :\n    let n : Nat := 81\n    let k : Nat := 121\n    let l : Nat := 95\n    let A := subI (powMat n (k-1))\n    n < l ∧ l < k ∧ k < 2*n ∧\n      det (subI (powMat 3 k)) % 3 ≠ 0 ∧\n      det (subI (powMat 3 l)) % 3 ≠ 0 ∧\n      det (subI (powMat 3 (l-1))) % 3 ≠ 0 ∧\n      allDiv A 9 ∧ det (divMat A 9) % 3 ≠ 0 ",
+          "statement_sha256": "2bb4ea580ba42b28be0a7804772d2e92458c18becef8e6dfb13fe9d172c6228e",
+          "original_source_line": 47,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": []
+        },
+        {
+          "name": "Bgs.NativeAdjacentCoherentGuard.secondLinearPair",
+          "statement": "theorem secondLinearPair :\n    let n : Nat := 729\n    let k : Nat := 1009\n    let l : Nat := 935\n    let A := subI (powMat n (k-1))\n    n < l ∧ l < k ∧ k < 2*n ∧\n      det (subI (powMat 3 k)) % 3 ≠ 0 ∧\n      det (subI (powMat 3 l)) % 3 ≠ 0 ∧\n      det (subI (powMat 3 (l-1))) % 3 ≠ 0 ∧\n      allDiv A 27 ∧ det (divMat A 27) % 3 ≠ 0 ",
+          "statement_sha256": "a21ea84c7fb4f4819b9b0fac2ad7a9ea9777d62f93aba8e27c54c75aa10eda5e",
+          "original_source_line": 58,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": []
+        }
+      ],
+      "linked_claims": [
+        {
+          "id": "BGS-TRACE-671",
+          "title": "Stable adjacent-clock trace recovery and a phase-blind Weyl obstruction",
+          "source": "mathematics/fixed-map/physical_native_adjacent_coherent_phase_gate.md",
+          "source_sha256": "2ea28178e4002a70790995a82ae29c8f6533d759aadedf835863a5f6d8362cc8",
+          "claim_entry_sha256": "813d5f2409635a018f2e2067345897faa185138c73904100f9b9a1ab62b61bda",
+          "boundary": "For the original fixed map an adjacent centered field recovers the raw trace with O(N^-1) normalized amplitude error; the one-step Weyl weights permit arbitrary o(N)-label excision. For the separate bare cat, identical labeled Weyl magnitudes at two strict Heisenberg clocks can yield predecessor squared traces N and 1 on prime-power towers. No full kicked form-factor or Sine₂ law is asserted. Independent 2026-12-27 review: Adjacent-clock recovery with coherent reconstruction, phase-blind obstruction and fixed observation scope."
+        }
+      ],
+      "scope": "exact finite arithmetic/combinatorial constituents only; no assertion of formalized analytic linked claims or canonical fixed-map limit"
+    },
+    {
+      "path": "formalization/Bgs/NativeFarPlateauGuard.lean",
+      "old_sha256": "0cdd29b977298add86ab63dcb4206b01e913b08022f71da4cb44c8af410ae46f",
+      "new_sha256": "11bb64c50b50812e7a2810be8d1b86165f7161dc93b6f6c5973b1ca8c4e731ce",
+      "compiler_command": "lean -t 0 candidates/NativeFarPlateauGuard.lean",
+      "compiler_exit": 0,
+      "log_path": "logs/NativeFarPlateauGuard.log",
+      "log_sha256": "c0060797dfab4ae87da8c741a09d6e507053c967653c7978dbb55e282bbb7e2e",
+      "declarations": [
+        {
+          "name": "Bgs.NativeFarPlateauGuard.literal_required_gap",
+          "statement": "theorem literal_required_gap :\n    8*((1 : Rat)/2-1/(10 : Rat)^50)-(8 : Rat)/3 =\n      (4 : Rat)/3-8/(10 : Rat)^50 ∧\n    0 < (4 : Rat)/3-8/(10 : Rat)^50 ",
+          "statement_sha256": "30c4cad368f130ba76f2fde98492780cb5b35f55af5121c9c5b8c37cd546765e",
+          "original_source_line": 19,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "linked_claims": [
+        {
+          "id": "BGS-TRACE-713",
+          "title": "A necessary nonlocal signed contribution for the actual strict plateau",
+          "source": "mathematics/fixed-map/physical_native_plateau_far_windows.md",
+          "source_sha256": "4e38bf05a2aff3aeba5cff783fe5e0e6d150264a87674bf347c05c29ee0cb2b2",
+          "claim_entry_sha256": "d091019f328222630a8891217dfca4b5343111b12e4aab1e80b20b1627ef5eea",
+          "boundary": "At literal fixed strength and zero boundary, for each fixed lag range the true complementary pair functional on a nonnegative near-unit-area smooth mask separated from all of its encounter graphs equals its mean times V_N minus 8 gamma and a nonnegative physical marked energy, up to O(1/log N). A finite nonnegative product decomposition provides separated windows. Negative liminf for one fixed pair and near-full negative mask aggregate follow if V_N tends to 8/3; the inequality alone does not determine V_N or control lags growing with N. Independent 2026-12-27 review: Necessary nonlocal signed contribution for strict plateau, no sign of complete statistic."
+        }
+      ],
+      "scope": "exact finite arithmetic/combinatorial constituents only; no assertion of formalized analytic linked claims or canonical fixed-map limit"
+    },
+    {
+      "path": "formalization/Bgs/NativePlateauLogInverseGuard.lean",
+      "old_sha256": "4863e5d32784718a513446f4c43722abb8e92ec85fc5cec38e9a5119b7909ce0",
+      "new_sha256": "224da0963984d80c5eb22f10cc2cef5ba81f6dcce6afac2521474b7cfabb9485",
+      "compiler_command": "lean -t 0 candidates/NativePlateauLogInverseGuard.lean",
+      "compiler_exit": 0,
+      "log_path": "logs/NativePlateauLogInverseGuard.log",
+      "log_sha256": "da65df4723e0a62343b93bbbdaf8b455b08fea03f0653a227351b22d875d36f8",
+      "declarations": [
+        {
+          "name": "Bgs.NativePlateauLogInverseGuard.permutation_phase_span_constant",
+          "statement": "theorem permutation_phase_span_constant :\n    (2 : Rat)*(1/4)=1/2 ∧ (12 : Rat)*4^2=192 ",
+          "statement_sha256": "0981597e99fc0d9101e0838924ead2a98111fcc8ed4200411eaae54c4b02daf8",
+          "original_source_line": 13,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "linked_claims": [
+        {
+          "id": "BGS-TRACE-725",
+          "title": "Inverse peaks and intensity loss at the logarithmic ceiling of the literal plateau",
+          "source": "mathematics/fixed-map/physical_native_plateau_log_inverse.md",
+          "source_sha256": "e7d76eade352f46b9f9dcaff01b4002d6c351c4e0e385888cdeaebda8f8962f6",
+          "claim_entry_sha256": "6fef2f7a08e68004b62cc113fe768ad6b5fbbfc3f510b63caa8e4b9a85b76176",
+          "boundary": "For the literal original family an unmarked plateau of positive order N/log N forces many large traces at differences in every specified polynomial-size sub-Heisenberg clock set. Along a local weak point-process limit the same normalized energy requires a quantitative loss of intensity, without any moment uniform integrability hypothesis. The exact smooth far-mask sum shares this ceiling implication, but no estimate of the order-one residual or its limit is proved. Independent 2026-12-27 review: Inverse logarithmic ceiling peak and intensity loss only, not actual limiting value."
+        }
+      ],
+      "scope": "exact finite arithmetic/combinatorial constituents only; no assertion of formalized analytic linked claims or canonical fixed-map limit"
+    },
+    {
+      "path": "formalization/Bgs/MidpointHolonomyGuard.lean",
+      "old_sha256": "860e724ac49051f179e59ee50b619cb564f9e26902077039530264f36b0882de",
+      "new_sha256": "8026ca8ca844bda6496ab9cb7bbf8988c5a58b039cc1bc446ba8cba6d61adbc0",
+      "compiler_command": "lean -t 0 candidates/MidpointHolonomyGuard.lean",
+      "compiler_exit": 0,
+      "log_path": "logs/MidpointHolonomyGuard.log",
+      "log_sha256": "a9ebea48053513011340f63df2ef56837f128ea03613a897535c47923dc5e130",
+      "declarations": [
+        {
+          "name": "Bgs.MidpointHolonomyGuard.normalized_hs_margins",
+          "statement": "theorem normalized_hs_margins :\n    (-2 : Rat)+(66/100)*(3*(1001/1000)-1) < -67/100 ∧\n    (-1 : Rat)+(33/100)*((17/8)*(1001/1000)-1)+(66/100)*((1001/1000)-1)\n        < -62/100 ∧\n    (2:Rat)*(33/100)>3/5 ",
+          "statement_sha256": "8c17629b7c4b819dd339882c87e460ed25db4a2d79d30685178042d7f9668313",
+          "original_source_line": 13,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "linked_claims": [
+        {
+          "id": "BGS-TRACE-709",
+          "title": "Full physical midpoint characters are exact clock-independent insertions",
+          "source": "mathematics/fixed-map/physical_native_midpoint_holonomy.md",
+          "source_sha256": "a7de4bed2ac973ac81d60cdb7def74aa8a98aa6a46bf98c7db91cc3027d76c3d",
+          "claim_entry_sha256": "611f4240db316f1b6686e1193db78838a1880b938b1d9c899651ee6b4ee2aefd",
+          "boundary": "Every fixed physical geometric midpoint Fourier mode on the full unfiltered exact pair expansion equals a zero-boundary physical trace square with a clock-independent unitary insertion, up to exponential error. This uses a single exact compatible lift, no boundary average and no degree-zero substitution. The insertion exactly transforms under Ad_U by the integral toral action and has N^-3/5 normalized Hilbert--Schmidt error from the center-projected symbol given by the inverse structural conjugacy. Square-root band comparison is unconditional; squared-energy convergence requires boundedness of at least one band. No full plateau is asserted. Independent 2026-12-27 review: Full midpoint characters exact insertion, quantitative error from companion symbol."
+        },
+        {
+          "id": "BGS-TRACE-710",
+          "title": "True complementary midpoint matrix is a physical Gram minus one explicit direction",
+          "source": "mathematics/fixed-map/physical_native_midpoint_holonomy_complement.md",
+          "source_sha256": "600cd2c0a2f1236fa719e82162aa5cb652748d202a97e85e367ac5c12bf85c4e",
+          "claim_entry_sha256": "583cce0badfdf335a3c04deccd7b5c24c96ecfb6487eacb7459148672a762ca5",
+          "boundary": "For every fixed finite list of bare endpoint midpoint characters, the actual true-complementary signed matrix equals the positive Gram of clock-independent marked traces of the fixed physical map minus one explicit 8γ rank-one direction from the means of inverse-conjugacy characters, with power-small error. This uses all physical flight orders, actual pair exclusions without an ensemble and an exact all-fibre scalar. The translated profile is nonuniform for the literal symbol, as the first harmonic mean is nonzero. No bound or limit for the unmarked Gram direction and no full plateau are claimed. Independent 2026-12-27 review: Complementary midpoint Gram minus one explicit direction, marked rank-one negative not unmarked sum."
+        }
+      ],
+      "scope": "exact finite arithmetic/combinatorial constituents only; no assertion of formalized analytic linked claims or canonical fixed-map limit"
+    },
+    {
+      "path": "formalization/Bgs/SplitLineFejerGuard.lean",
+      "old_sha256": "ebf6b73e879f0c4d352ba1555ae147927aa289f9d86f3d23fd4d3316e944d386",
+      "new_sha256": "babf5b42696d3953072af9645a077e05c62955c8fe3c8ba5bbe6f3b03d647669",
+      "compiler_command": "lean -t 0 candidates/SplitLineFejerGuardSimp.lean",
+      "compiler_exit": 0,
+      "log_path": "logs/SplitLineFejerGuardSimp.log",
+      "log_sha256": "7f2bcece588da5e5677e00b0198f96a863999894fe6dc417a253ce979745a289",
+      "declarations": [
+        {
+          "name": "Bgs.SplitLineFejerGuard.tame_real_character",
+          "statement": "theorem tame_real_character :\n    ([1,2,4,6,5,3] : List Nat).mergeSort = [1,2,3,4,5,6] ",
+          "statement_sha256": "19d44a9c31e1767d062f29a288b709c059cf9dd76c25dceb5529694ee6dac8c3",
+          "original_source_line": 8,
+          "new_tactic": "simp [List.mergeSort]",
+          "actual_axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "linked_claims": [
+        {
+          "id": "BGS-TRACE-684",
+          "title": "Deterministic split-line Fejer representation of the signed Heisenberg band",
+          "source": "mathematics/fixed-map/physical_native_split_line_fejer_bridge.md",
+          "source_sha256": "a3a8c7e1fd1bf4ff862e5325c808c7eeea4cc15b0ded6f9d8b0186b79a3b5185",
+          "claim_entry_sha256": "4deb971c4faa547b106c4bdd8cf74f7c30dead11b30a418570271d3ceb64d64c",
+          "boundary": "At literal fixed coupling on the seven-power tower, a common deterministic spatial center and a split-line short-lag Fejer test on distinct untracked primitive pairs recover the original weighted trace-band comparison up to o(1) total error. The same-orbit term is m/N^2; the CUE plateau correction is +(m-N)_+/N^2, so the canonical weighted remaining signed target is -4/3. No estimate attaining this target or microscopic law is claimed. Independent 2026-12-27 review: Deterministic split-line Fejer representation, exact positive matrix identities."
+        }
+      ],
+      "scope": "exact finite arithmetic/combinatorial constituents only; no assertion of formalized analytic linked claims or canonical fixed-map limit"
+    },
+    {
+      "path": "formalization/Bgs/NativeBareComplementTransportGuard.lean",
+      "old_sha256": "dfd0a6745361127fc289d08e93d8306ae44ebb7a1a6177c26cab699cf3e2ac4b",
+      "new_sha256": "a0bf3e03571e1e24129df4f1e23cc0232051017abe031226297aba40bd102f34",
+      "compiler_command": "lean -t 0 candidates/NativeBareComplementTransportGuard.lean",
+      "compiler_exit": 0,
+      "log_path": "logs/NativeBareComplementTransportGuard.log",
+      "log_sha256": "a7b1af7f4d1de0e88dfb155b36fc149fb5d8329667e0bced379e6c3d5fa4fd22",
+      "declarations": [
+        {
+          "name": "Bgs.NativeBareComplementTransportGuard.firstFourRankTables",
+          "statement": "theorem firstFourRankTables :\n    ((List.range 4).map (fun h => h+1)).all rankGuard = true ",
+          "statement_sha256": "2053fe52fd4f329adfa586a6e2d01561152e129b9b99ef565aeddb5e1bcdfc88",
+          "original_source_line": 24,
+          "new_tactic": "decide +kernel",
+          "actual_axioms": []
+        }
+      ],
+      "linked_claims": [
+        {
+          "id": "BGS-TRACE-748",
+          "title": "Vanishing matched bare-block sectors of the fully kicked primitive complement",
+          "source": "mathematics/fixed-map/physical_native_bare_complement_transport.md",
+          "source_sha256": "fa3591d534051a8a93c4a37efcd468d9f043d77d7884f4a612a3e6929564d3f5",
+          "claim_entry_sha256": "454f53e7e2bcbf9faf7a84caef150aa27c6c003caaa806922faf26e110dd5137",
+          "boundary": "On the original fixed-strength seven-power tower, Heisenberg-scale matching transfer and same-bare-eigenphase weighted trace energy vanish. Bounded-degree bare-label marks vanish in the exact signed distinct-primitive complement, even with varying exterior clocks. At the 44 finite dimensions n=3,...,46 the distinct-bare-phase interference is below -9/2, but its asymptotic liminf is nonnegative. No control of the dense contribution or a full CUE/Sine2 comparison. Lean certifies finite arithmetic only. Independent 2026-12-27 review: Matched bare-block sectors vanish in selected kicked primitive complement."
+        }
+      ],
+      "scope": "exact finite arithmetic/combinatorial constituents only; no assertion of formalized analytic linked claims or canonical fixed-map limit"
+    }
+  ],
+  "failed_attempts": [
+    {
+      "file": "SplitLineFejerGuard",
+      "candidate": "decide +kernel",
+      "rc": 1,
+      "log_sha256": "6a961cff7d8df9575cdfbc4d4b6b2b0073fe423862f7cf4df7f28477cec8843f",
+      "disposition": "excluded failed tactic; replacement simp [List.mergeSort] separately compiled"
+    },
+    {
+      "file": "NativeOrderedCoarsePacketGuard",
+      "candidate": "decide +kernel",
+      "rc": 137,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "disposition": "excluded; original source unchanged"
+    }
+  ]
+}

@@ -1,0 +1,708 @@
+{
+  "counts": {
+    "none": 15,
+    "ordinary": 54
+  },
+  "files": 21,
+  "declarations": [
+    {
+      "file": "formalization/Bgs/NativeBandDeficitGuard.lean",
+      "name": "Bgs.NativeBandDeficitGuard.bare_bound_at_first_certified_dimension",
+      "statement_sha256": "64de463fb1c5c32edc4b9cec99a67f9a3f9fd84f40b2e7a4d7f24270cb5db83d",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "947a9bce1463e873aaa01adeaf42782b25e95dd841a0b1ff09bcfe7c54353e42"
+    },
+    {
+      "file": "formalization/Bgs/NativeBandDeficitGuard.lean",
+      "name": "Bgs.NativeBandDeficitGuard.clipped_threshold_arithmetic",
+      "statement_sha256": "841f3d63eba146ce63bc0aa8fcd030efa2dcb3e83933ab0487ae9a35102873b5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "947a9bce1463e873aaa01adeaf42782b25e95dd841a0b1ff09bcfe7c54353e42"
+    },
+    {
+      "file": "formalization/Bgs/NativeBandDeficitGuard.lean",
+      "name": "Bgs.NativeBandDeficitGuard.last_certified_exponent",
+      "statement_sha256": "acd7cfb59247489e87a5c957fe8905db8d09ed1148361f9112b893ffbec4bb86",
+      "axioms": [],
+      "actual_log_sha256": "947a9bce1463e873aaa01adeaf42782b25e95dd841a0b1ff09bcfe7c54353e42"
+    },
+    {
+      "file": "formalization/Bgs/NativeBandDeficitGuard.lean",
+      "name": "Bgs.NativeBandDeficitGuard.finite_chronological_cutoff",
+      "statement_sha256": "cfd79aed291895fea437c459067e41c78ad974a691dba77cb1582a39e03e10b8",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "947a9bce1463e873aaa01adeaf42782b25e95dd841a0b1ff09bcfe7c54353e42"
+    },
+    {
+      "file": "formalization/Bgs/NativeBandDeficitGuard.lean",
+      "name": "Bgs.NativeBandDeficitGuard.finite_bare_three_shell_bound",
+      "statement_sha256": "483201c588d935db11b3cb32925ee87a03f5e1005b16267a9eb9a481a506d285",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "947a9bce1463e873aaa01adeaf42782b25e95dd841a0b1ff09bcfe7c54353e42"
+    },
+    {
+      "file": "formalization/Bgs/NativeRelativePlateauGuard.lean",
+      "name": "Bgs.NativeRelativePlateauGuard.relative_finite_lower",
+      "statement_sha256": "99cb63b7f23bb1dfeaf0c8f42da3ce43d6cf168ee4d6dcde36efa4956c529ba1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "eebdbf8735c26e0185f0da3486833d31516ce41cbcfcbb71f0d11a4c4edfbbed"
+    },
+    {
+      "file": "formalization/Bgs/NativeRelativePlateauGuard.lean",
+      "name": "Bgs.NativeRelativePlateauGuard.finite_sign_threshold",
+      "statement_sha256": "bd25f25468474a8785abe864eb30d217713992312d88d1a1b8d84f9e9ca3bfe1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "eebdbf8735c26e0185f0da3486833d31516ce41cbcfcbb71f0d11a4c4edfbbed"
+    },
+    {
+      "file": "formalization/Bgs/NativeRelativePlateauGuard.lean",
+      "name": "Bgs.NativeRelativePlateauGuard.absolute_baseline",
+      "statement_sha256": "4f52bcf431f44273133488fb944417917dfb61f97fcf0bad0adfedc44397ad65",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "eebdbf8735c26e0185f0da3486833d31516ce41cbcfcbb71f0d11a4c4edfbbed"
+    },
+    {
+      "file": "formalization/Bgs/NativeRelativePlateauGuard.lean",
+      "name": "Bgs.NativeRelativePlateauGuard.finite_edge_excess",
+      "statement_sha256": "67631589d4689b32347ebd687646d68e355044e1fbf372b214e87e13dd361bfc",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "eebdbf8735c26e0185f0da3486833d31516ce41cbcfcbb71f0d11a4c4edfbbed"
+    },
+    {
+      "file": "formalization/Bgs/NativeRelativePlateauGuard.lean",
+      "name": "Bgs.NativeRelativePlateauGuard.explicit_clip_tail",
+      "statement_sha256": "165445957dbb50cd422129128d14c3502a623c6b262fc4cf1e6174b0f1b3bc39",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "eebdbf8735c26e0185f0da3486833d31516ce41cbcfcbb71f0d11a4c4edfbbed"
+    },
+    {
+      "file": "formalization/Bgs/NativeRelativePlateauGuard.lean",
+      "name": "Bgs.NativeRelativePlateauGuard.center_threshold",
+      "statement_sha256": "85a8ada5700736d89f8e0539b1a0bcb8c12fc25c0c8de5ef070667e71b4afc17",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "eebdbf8735c26e0185f0da3486833d31516ce41cbcfcbb71f0d11a4c4edfbbed"
+    },
+    {
+      "file": "formalization/Bgs/NativeRelativePlateauGuard.lean",
+      "name": "Bgs.NativeRelativePlateauGuard.side_threshold",
+      "statement_sha256": "5218f5f1627cbae0cc7b7aa8699891a843799d40e5c0807f8485395df756f74e",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "eebdbf8735c26e0185f0da3486833d31516ce41cbcfcbb71f0d11a4c4edfbbed"
+    },
+    {
+      "file": "formalization/Bgs/NativeRelativePlateauGuard.lean",
+      "name": "Bgs.NativeRelativePlateauGuard.chronological_threshold",
+      "statement_sha256": "32edf93a390c84e04ffef4b208d9b77339779ca75ce4e9e4985d3f0e186fc5fc",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "eebdbf8735c26e0185f0da3486833d31516ce41cbcfcbb71f0d11a4c4edfbbed"
+    },
+    {
+      "file": "formalization/Bgs/NativeSevenProtectedTurn.lean",
+      "name": "Bgs.NativeSevenTwirlCurvatureGuard.curvature_arithmetic",
+      "statement_sha256": "bbc8a1fd0b2cff043bcbf52b28209b0ed85ee079c4475c3d20ba7c7ba78b90c3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "04348859ab0e7922b22e9fbd143321e32beb0e8ffeeef539504d3a0c3d3a0d7a"
+    },
+    {
+      "file": "formalization/Bgs/NativeSevenProtectedTurn.lean",
+      "name": "Bgs.NativeSevenTwirlCurvatureGuard.dominant_class_arithmetic",
+      "statement_sha256": "fa0a0f81d34a6d0dbe23a7a4471b4abdf98a08afaf35ac97596c73f4d0f912c9",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "04348859ab0e7922b22e9fbd143321e32beb0e8ffeeef539504d3a0c3d3a0d7a"
+    },
+    {
+      "file": "formalization/Bgs/NativeSevenProtectedTurn.lean",
+      "name": "Bgs.NativeSevenPrimitiveTwirlGuard.dominant_budget",
+      "statement_sha256": "b9fe2129d4565254c53bf1a396a79e0c43f3e04d3c97ec7fd8475997d8f4574d",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "04348859ab0e7922b22e9fbd143321e32beb0e8ffeeef539504d3a0c3d3a0d7a"
+    },
+    {
+      "file": "formalization/Bgs/NativeSevenProtectedTurn.lean",
+      "name": "Bgs.NativeSevenPrimitiveTwirlGuard.decomposition_weights",
+      "statement_sha256": "9bc61501841c3c7fa7f5d831289e8faa8757cb8b4cde2b028baa50ddc90a4152",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "04348859ab0e7922b22e9fbd143321e32beb0e8ffeeef539504d3a0c3d3a0d7a"
+    },
+    {
+      "file": "formalization/Bgs/NativeSevenProtectedTurn.lean",
+      "name": "Bgs.NativeSevenPrimitiveTwirlGuard.linearized_dephasing",
+      "statement_sha256": "f2108fc450ac6601a09864df51aa0a6d5b54699867f5c2e5b941771665a2a07b",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "04348859ab0e7922b22e9fbd143321e32beb0e8ffeeef539504d3a0c3d3a0d7a"
+    },
+    {
+      "file": "formalization/Bgs/NativeSevenProtectedTurn.lean",
+      "name": "Bgs.NativeSevenFullTwirlKernelGuard.discriminants_not_zero_mod_49",
+      "statement_sha256": "5b3ece41525c2350b6d88404b348aee0bdd23ce9ffac8481331846f5fddc56e7",
+      "axioms": [],
+      "actual_log_sha256": "04348859ab0e7922b22e9fbd143321e32beb0e8ffeeef539504d3a0c3d3a0d7a"
+    },
+    {
+      "file": "formalization/Bgs/NativeSevenProtectedTurn.lean",
+      "name": "Bgs.NativeSevenFullTwirlKernelGuard.finite_fejer_threshold",
+      "statement_sha256": "f64148f2464ac77e958b717c8066cc525afce7b0ee4736ae961a5f04d64b71f8",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "04348859ab0e7922b22e9fbd143321e32beb0e8ffeeef539504d3a0c3d3a0d7a"
+    },
+    {
+      "file": "formalization/Bgs/NativeSevenProtectedTurn.lean",
+      "name": "Bgs.NativeSevenProtectedSecondOrderGuard.finite_curvature_margin",
+      "statement_sha256": "d38a03f316176060c49a37f1e91855231baba5bb59e7e42a13fbfe96186bfbe1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "04348859ab0e7922b22e9fbd143321e32beb0e8ffeeef539504d3a0c3d3a0d7a"
+    },
+    {
+      "file": "formalization/Bgs/NativeSevenProtectedTurn.lean",
+      "name": "Bgs.NativeSevenProtectedSecondOrderGuard.finite_taylor_norm_ceiling",
+      "statement_sha256": "f612cb153e5c9fbc37cd7836b4c9c82d0d6c93ff4444c89e1ba6df28c851121d",
+      "axioms": [],
+      "actual_log_sha256": "04348859ab0e7922b22e9fbd143321e32beb0e8ffeeef539504d3a0c3d3a0d7a"
+    },
+    {
+      "file": "formalization/Bgs/NativeSevenCotangentSignsGuard.lean",
+      "name": "Bgs.NativeSevenCotangentSignsGuard.protected_scaling_residues",
+      "statement_sha256": "8aa5d40c8cafe207e4078be4699daa5fbd749813e9b2fa45762a80c829a192e2",
+      "axioms": [],
+      "actual_log_sha256": "b6e1daa52a32f908acc41af687614edc4a9c958a855e8a5da11a1b0a54bbcca6"
+    },
+    {
+      "file": "formalization/Bgs/NativeSevenCotangentSignsGuard.lean",
+      "name": "Bgs.NativeSevenCotangentSignsGuard.interval_budget",
+      "statement_sha256": "7e659403cb99de983a1894d4a17a9c261a2a6e91624c0f8b970d4e025b49a6de",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "b6e1daa52a32f908acc41af687614edc4a9c958a855e8a5da11a1b0a54bbcca6"
+    },
+    {
+      "file": "formalization/Bgs/NativeSevenCotangentSignsGuard.lean",
+      "name": "Bgs.NativeSevenCotangentSignsGuard.signed_average_enclosure",
+      "statement_sha256": "bd0b9b5767cd838b893ba2f4f99cb15c2d3caf69af14f301b4b6f52178c0e745",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "b6e1daa52a32f908acc41af687614edc4a9c958a855e8a5da11a1b0a54bbcca6"
+    },
+    {
+      "file": "formalization/Bgs/NativeSevenCotangentSignsGuard.lean",
+      "name": "Bgs.NativeSevenCotangentSignsGuard.depth_geometric_normalization",
+      "statement_sha256": "feee23e5686bfca4f700ff4101d6274b91bc264204bbe03224492e8546c305d7",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "b6e1daa52a32f908acc41af687614edc4a9c958a855e8a5da11a1b0a54bbcca6"
+    },
+    {
+      "file": "formalization/Bgs/NativeSevenCotangentSignsGuard.lean",
+      "name": "Bgs.NativeSevenCotangentSignsGuard.protected_variance_lower",
+      "statement_sha256": "967db43662e183e453489d1129f9e4f60ae2f7bb1290f62f02a94792d039cf69",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "b6e1daa52a32f908acc41af687614edc4a9c958a855e8a5da11a1b0a54bbcca6"
+    },
+    {
+      "file": "formalization/Bgs/NativeSevenCotangentSignsGuard.lean",
+      "name": "Bgs.NativeSevenCotangentSignsGuard.projected_dephasing_slack",
+      "statement_sha256": "cdd31f7e15668813d85227c1bc4556cc6dcb87e03e909c75a252ae2ab62f07ab",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "b6e1daa52a32f908acc41af687614edc4a9c958a855e8a5da11a1b0a54bbcca6"
+    },
+    {
+      "file": "formalization/Bgs/NativeSevenCotangentSignsGuard.lean",
+      "name": "Bgs.NativeSevenCotangentSignsGuard.protected_trace_linear_margin",
+      "statement_sha256": "ee22f6a758151b3eb26dcdfdc3b38ecc6abdbb390480302ee6890d4e6f00bb18",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "b6e1daa52a32f908acc41af687614edc4a9c958a855e8a5da11a1b0a54bbcca6"
+    },
+    {
+      "file": "formalization/Bgs/NativeSevenCotangentSignsGuard.lean",
+      "name": "Bgs.NativeSevenCotangentSignsGuard.return_normalized_square_factor",
+      "statement_sha256": "108a391d32b69f4a9e59d0fcb9c0cfa1e60fa1564cc9ccbe1218e6f3143d9b1f",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "b6e1daa52a32f908acc41af687614edc4a9c958a855e8a5da11a1b0a54bbcca6"
+    },
+    {
+      "file": "formalization/Bgs/NativePlateauTransportGuard.lean",
+      "name": "Bgs.NativePlateauTransportGuard.coupling_endpoint_arithmetic",
+      "statement_sha256": "2d0839336ef42fd25be76cc67e64cc55ef413aef0ee03e1229dcec9d320e4e0e",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "de1069bb4100edc03adb0f84d1610e8f0effae6f28b608776ce47384d1dc4263"
+    },
+    {
+      "file": "formalization/Bgs/NativePlateauTransportGuard.lean",
+      "name": "Bgs.NativePlateauTransportGuard.prefix_tail_constants",
+      "statement_sha256": "e152e2ca28eb1e10eff59980d7252040e4eec3d828e2992cb3762bf08c91c0fa",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "de1069bb4100edc03adb0f84d1610e8f0effae6f28b608776ce47384d1dc4263"
+    },
+    {
+      "file": "formalization/Bgs/NativePlateauTransportGuard.lean",
+      "name": "Bgs.NativePlateauTransportGuard.signed_transport_total",
+      "statement_sha256": "128ef1eb8754cbc43085c941495ea496bd392a8db6b87eddbd1245ca20de650d",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "de1069bb4100edc03adb0f84d1610e8f0effae6f28b608776ce47384d1dc4263"
+    },
+    {
+      "file": "formalization/Bgs/NativeFarClockScaleGuard.lean",
+      "name": "Bgs.NativeFarClockScaleGuard.geometric_power_margin",
+      "statement_sha256": "a007d9b1c2046636d91308edc19db8dee00307230d077e323d7826fb812bf947",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "edc6e0b6d2916d779b002877f19c60093632f96b6880cb577b5ae55cb77cb245"
+    },
+    {
+      "file": "formalization/Bgs/NativeFarClockScaleGuard.lean",
+      "name": "Bgs.NativeFarClockScaleGuard.shrinking_carrier_exponents",
+      "statement_sha256": "d360781165407b442fb5ab1eb4c78a9a959021c27da4b27bb6be36738303c6e6",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "edc6e0b6d2916d779b002877f19c60093632f96b6880cb577b5ae55cb77cb245"
+    },
+    {
+      "file": "formalization/Bgs/NativeOpenSpectrumGuard.lean",
+      "name": "Bgs.NativeOpenSpectrumGuard.determinant_radius_margin",
+      "statement_sha256": "64d41f0ee3df481b21937b7daf0cbd0ec54253d782d2bf24f886b81c2f18b6b3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "f478d950b1baf2439ceaf9b8b7d2b0ce083dc5e7058a41daef74f5d17a7b26c0"
+    },
+    {
+      "file": "formalization/Bgs/NativeLiteralShellCalibrationGuard.lean",
+      "name": "Bgs.NativeLiteralShellCalibrationGuard.power_finite_lower",
+      "statement_sha256": "2c4608ef0ddecd118f0548959a7e839e76a9dfbffd8197ce7decb9e3153b07f2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "0e88afc8ee5e28641d043ce5fe1783e9488e83bae0121193f6dd0611c74a686f"
+    },
+    {
+      "file": "formalization/Bgs/NativeLiteralShellCalibrationGuard.lean",
+      "name": "Bgs.NativeLiteralShellCalibrationGuard.finite_shell_populations",
+      "statement_sha256": "a0f5d01fd9c68b51d967d1e9bea7600f088767d49f64cd19f18a887a8e429d2d",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "0e88afc8ee5e28641d043ce5fe1783e9488e83bae0121193f6dd0611c74a686f"
+    },
+    {
+      "file": "formalization/Bgs/NativeOrderedAverageGapGuard.lean",
+      "name": "Bgs.NativeOrderedAverageGapGuard.relative_mass",
+      "statement_sha256": "c9a825e1dbd3014b84599374b7ed34314fc3b31854a41a1ef8db137536f4e57e",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "0be6599eab76b7cd3afc2239571bbd7559516eb47348c10ff32e2dcd125f0c37"
+    },
+    {
+      "file": "formalization/Bgs/NativeOrderedAverageGapGuard.lean",
+      "name": "Bgs.NativeOrderedAverageGapGuard.hs_gap_arithmetic",
+      "statement_sha256": "1e19776292e32bd17286f5cbd74768dbea1fbb44f85c4798159a14c69a280f92",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "0be6599eab76b7cd3afc2239571bbd7559516eb47348c10ff32e2dcd125f0c37"
+    },
+    {
+      "file": "formalization/Bgs/NativeProtectedLiftDensityGuard.lean",
+      "name": "Bgs.NativeProtectedLiftDensityGuard.square_fraction_fixed_point",
+      "statement_sha256": "2fa69dc4daa012212e215033380679eecb484c4e3d3c4eb7b15571d4c4b3a50d",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "715c8024c09504ccf8aca7ac43c10f2f3737facc69033b13c316c46a99dfbd5e"
+    },
+    {
+      "file": "formalization/Bgs/NativeProtectedLiftDensityGuard.lean",
+      "name": "Bgs.NativeProtectedLiftDensityGuard.protected_fraction",
+      "statement_sha256": "9e83d1692240328625de1006fa6ec2ea7ad1273b4f7f92886ccf0fb9742580d4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "715c8024c09504ccf8aca7ac43c10f2f3737facc69033b13c316c46a99dfbd5e"
+    },
+    {
+      "file": "formalization/Bgs/NativeProtectedLiftDensityGuard.lean",
+      "name": "Bgs.NativeProtectedLiftDensityGuard.protected_rank_fraction",
+      "statement_sha256": "de89b9916d4c8df5af384a5d6f54f026b99ec3f391b85755818ca3ff6507a1f1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "715c8024c09504ccf8aca7ac43c10f2f3737facc69033b13c316c46a99dfbd5e"
+    },
+    {
+      "file": "formalization/Bgs/NativeProtectedLiftDensityGuard.lean",
+      "name": "Bgs.NativeProtectedLiftDensityGuard.first_finite_fraction",
+      "statement_sha256": "35a1be28822c989b124bf672293b3ef805e26640116ea2a6c03aab26c9b4b94f",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "715c8024c09504ccf8aca7ac43c10f2f3737facc69033b13c316c46a99dfbd5e"
+    },
+    {
+      "file": "formalization/Bgs/NativeProtectedLiftDensityGuard.lean",
+      "name": "Bgs.NativeProtectedLiftDensityGuard.separated_bad_residues",
+      "statement_sha256": "c2f0174fd3e2148e631cccf04fabd7dcf0d4cdb24a3dc278046ba4076d10287c",
+      "axioms": [],
+      "actual_log_sha256": "715c8024c09504ccf8aca7ac43c10f2f3737facc69033b13c316c46a99dfbd5e"
+    },
+    {
+      "file": "formalization/Bgs/NativeCriticalShellGuard.lean",
+      "name": "Bgs.NativeCriticalShellGuard.shallow_rational_bounds",
+      "statement_sha256": "f05297abe156e037ec87197496bead503083b1aec11b1ffa399a4ae4fc0122b7",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "f3b77601daa6b01a68cdf4324f9e92d239cef8b7fad000e0d397d2e816e7a756"
+    },
+    {
+      "file": "formalization/Bgs/NativeCriticalShellGuard.lean",
+      "name": "Bgs.NativeCriticalShellGuard.log_two_cutoff_taylor",
+      "statement_sha256": "d8a800250a36e88d9f4e712529f8991b8dee18cf06a13b07ba77fbd7a5cc86c1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "f3b77601daa6b01a68cdf4324f9e92d239cef8b7fad000e0d397d2e816e7a756"
+    },
+    {
+      "file": "formalization/Bgs/NativeComovingPlateauGuard.lean",
+      "name": "Bgs.NativeComovingPlateauGuard.target_mix_examples",
+      "statement_sha256": "32f55f37326dc9af0333ca2d1287b3b446ca69b9c91d7260e584a7de11bd6dcd",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "2879e7a8872163e00bb8791f0e915202c3bff7af038de84dd0be70e62abe07ee"
+    },
+    {
+      "file": "formalization/Bgs/NativeGridPartnerMargins.lean",
+      "name": "Bgs.NativeGridPartnerMargins.prime_period_active_fraction",
+      "statement_sha256": "700c7337c99054fb6e8f599e537f6a6d7d9f4fe9ab9c4688f3eb78ac75ed3055",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "e309f1834fd5f56f48f4dee1a84d7a52a719d8eb423f852a189ec5b9740f6049"
+    },
+    {
+      "file": "formalization/Bgs/NativeGridPartnerMargins.lean",
+      "name": "Bgs.NativeGridPartnerMargins.crt_middle_gain",
+      "statement_sha256": "76708826a34615e65147a0379271f37951840a7d83fbcb4455de362170918145",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "e309f1834fd5f56f48f4dee1a84d7a52a719d8eb423f852a189ec5b9740f6049"
+    },
+    {
+      "file": "formalization/Bgs/NativeGridPartnerMargins.lean",
+      "name": "Bgs.NativeGridPartnerMargins.stable_graph_contraction_margin",
+      "statement_sha256": "437046416a0bb863878fed061cfd2bcf33994f23a5a515db5f28d433a9caa643",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "e309f1834fd5f56f48f4dee1a84d7a52a719d8eb423f852a189ec5b9740f6049"
+    },
+    {
+      "file": "formalization/Bgs/NativeGridPartnerMargins.lean",
+      "name": "Bgs.NativeGridPartnerMargins.reverse_complex_phase_component",
+      "statement_sha256": "bf02dcb98df8954616d72a616b409547af3532a6b146c4ed49cd3dfd58bb3b72",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "e309f1834fd5f56f48f4dee1a84d7a52a719d8eb423f852a189ec5b9740f6049"
+    },
+    {
+      "file": "formalization/Bgs/NativeTwoGeneratorGapGuard.lean",
+      "name": "Bgs.NativeTwoGeneratorGapGuard.detector_norm",
+      "statement_sha256": "37ae2980f7bcda1c66e78a916d72c68f5b3a0694b57f4aad9828cf863cfe93ae",
+      "axioms": [],
+      "actual_log_sha256": "4d6267a1851f5320d311f7ad9bd1f30a0c5c293be0dd85921fe75f81e3a85fd7"
+    },
+    {
+      "file": "formalization/Bgs/NativeTwoGeneratorGapGuard.lean",
+      "name": "Bgs.NativeTwoGeneratorGapGuard.detector_inverse_twist_first",
+      "statement_sha256": "8d3522c55fd26716283e0a06c77dd359ce54d316b967bfe637ac7fe9713f882c",
+      "axioms": [],
+      "actual_log_sha256": "4d6267a1851f5320d311f7ad9bd1f30a0c5c293be0dd85921fe75f81e3a85fd7"
+    },
+    {
+      "file": "formalization/Bgs/NativeTwoGeneratorGapGuard.lean",
+      "name": "Bgs.NativeTwoGeneratorGapGuard.detector_inverse_twist_second",
+      "statement_sha256": "de3827e1ad1b025712844776c261bf384aef91e997aeda7b959ab915c49a005d",
+      "axioms": [],
+      "actual_log_sha256": "4d6267a1851f5320d311f7ad9bd1f30a0c5c293be0dd85921fe75f81e3a85fd7"
+    },
+    {
+      "file": "formalization/Bgs/NativeTwoGeneratorGapGuard.lean",
+      "name": "Bgs.NativeTwoGeneratorGapGuard.rational_grid_denominator",
+      "statement_sha256": "933093d94993d49ea794822e11231b9ea2955b6e6c3d363b6d6ef6b28ab102ab",
+      "axioms": [],
+      "actual_log_sha256": "4d6267a1851f5320d311f7ad9bd1f30a0c5c293be0dd85921fe75f81e3a85fd7"
+    },
+    {
+      "file": "formalization/Bgs/NativeTwoGeneratorGapGuard.lean",
+      "name": "Bgs.NativeTwoGeneratorGapGuard.phase_separation_nominal",
+      "statement_sha256": "0d5d08015cc640071e1974f750f0f84a07f33a16e1d2fb438d050aea03a8ffba",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "4d6267a1851f5320d311f7ad9bd1f30a0c5c293be0dd85921fe75f81e3a85fd7"
+    },
+    {
+      "file": "formalization/Bgs/NativeTwoGeneratorGapGuard.lean",
+      "name": "Bgs.NativeTwoGeneratorGapGuard.effective_residual_squares",
+      "statement_sha256": "20c5e9da5d1d04d9405daa061d8f494d2071fcc6fbe4efedca74f623d12a495e",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "4d6267a1851f5320d311f7ad9bd1f30a0c5c293be0dd85921fe75f81e3a85fd7"
+    },
+    {
+      "file": "formalization/Bgs/NativeSplitOrbitEchoGuard.lean",
+      "name": "Bgs.NativeSplitOrbitEchoGuard.split_step_mod_seven",
+      "statement_sha256": "4b1b6eadb9395ac2554979728b1b305d3e7a92690a003465ce5838594e75f7aa",
+      "axioms": [],
+      "actual_log_sha256": "5ec780e55837b59f2f5b900b7901caad0800c074f0db66632005c35f5fea6382"
+    },
+    {
+      "file": "formalization/Bgs/NativeSplitOrbitEchoGuard.lean",
+      "name": "Bgs.NativeSplitOrbitEchoGuard.opposite_tame_roots",
+      "statement_sha256": "208d43b05f35c6c6999c0bbf519c98e5b20666f58c8ddfa66107b647bd5c4089",
+      "axioms": [],
+      "actual_log_sha256": "5ec780e55837b59f2f5b900b7901caad0800c074f0db66632005c35f5fea6382"
+    },
+    {
+      "file": "formalization/Bgs/NativeSplitOrbitEchoGuard.lean",
+      "name": "Bgs.NativeSplitOrbitEchoGuard.mean_value_gain_margin",
+      "statement_sha256": "e1549d74f86511ddcef69369b1b105a0c60d2034622aafe225de7396adf7563a",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "5ec780e55837b59f2f5b900b7901caad0800c074f0db66632005c35f5fea6382"
+    },
+    {
+      "file": "formalization/Bgs/NativeAdjacentCoherentGuard.lean",
+      "name": "Bgs.NativeAdjacentCoherentGuard.catOrderSeed",
+      "statement_sha256": "cc84b358746d540f3e6f0c7e15ea34306953dd231046448a2d24ea957d016cca",
+      "axioms": [],
+      "actual_log_sha256": "e4dca71aa4efe2e15db0111ce9b15b699e2d3bba7a9725d794a39e5708e294eb"
+    },
+    {
+      "file": "formalization/Bgs/NativeAdjacentCoherentGuard.lean",
+      "name": "Bgs.NativeAdjacentCoherentGuard.firstLinearPair",
+      "statement_sha256": "2bb4ea580ba42b28be0a7804772d2e92458c18becef8e6dfb13fe9d172c6228e",
+      "axioms": [],
+      "actual_log_sha256": "e4dca71aa4efe2e15db0111ce9b15b699e2d3bba7a9725d794a39e5708e294eb"
+    },
+    {
+      "file": "formalization/Bgs/NativeAdjacentCoherentGuard.lean",
+      "name": "Bgs.NativeAdjacentCoherentGuard.secondLinearPair",
+      "statement_sha256": "a21ea84c7fb4f4819b9b0fac2ad7a9ea9777d62f93aba8e27c54c75aa10eda5e",
+      "axioms": [],
+      "actual_log_sha256": "e4dca71aa4efe2e15db0111ce9b15b699e2d3bba7a9725d794a39e5708e294eb"
+    },
+    {
+      "file": "formalization/Bgs/NativeFarPlateauGuard.lean",
+      "name": "Bgs.NativeFarPlateauGuard.literal_required_gap",
+      "statement_sha256": "30c4cad368f130ba76f2fde98492780cb5b35f55af5121c9c5b8c37cd546765e",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "c0060797dfab4ae87da8c741a09d6e507053c967653c7978dbb55e282bbb7e2e"
+    },
+    {
+      "file": "formalization/Bgs/NativePlateauLogInverseGuard.lean",
+      "name": "Bgs.NativePlateauLogInverseGuard.permutation_phase_span_constant",
+      "statement_sha256": "0981597e99fc0d9101e0838924ead2a98111fcc8ed4200411eaae54c4b02daf8",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "da65df4723e0a62343b93bbbdaf8b455b08fea03f0653a227351b22d875d36f8"
+    },
+    {
+      "file": "formalization/Bgs/MidpointHolonomyGuard.lean",
+      "name": "Bgs.MidpointHolonomyGuard.normalized_hs_margins",
+      "statement_sha256": "8c17629b7c4b819dd339882c87e460ed25db4a2d79d30685178042d7f9668313",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "a9ebea48053513011340f63df2ef56837f128ea03613a897535c47923dc5e130"
+    },
+    {
+      "file": "formalization/Bgs/SplitLineFejerGuard.lean",
+      "name": "Bgs.SplitLineFejerGuard.tame_real_character",
+      "statement_sha256": "19d44a9c31e1767d062f29a288b709c059cf9dd76c25dceb5529694ee6dac8c3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "actual_log_sha256": "7f2bcece588da5e5677e00b0198f96a863999894fe6dc417a253ce979745a289"
+    },
+    {
+      "file": "formalization/Bgs/NativeBareComplementTransportGuard.lean",
+      "name": "Bgs.NativeBareComplementTransportGuard.firstFourRankTables",
+      "statement_sha256": "2053fe52fd4f329adfa586a6e2d01561152e129b9b99ef565aeddb5e1bcdfc88",
+      "axioms": [],
+      "actual_log_sha256": "a7b1af7f4d1de0e88dfb155b36fc149fb5d8329667e0bced379e6c3d5fa4fd22"
+    }
+  ],
+  "scope": "Independent exact patched source replay with pinned compiler at trust level zero; finite theorem proof axioms, not analytic claim closure."
+}

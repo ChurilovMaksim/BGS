@@ -1,0 +1,32 @@
+EdgeFunctionalCalculusArithmetic	1
+'Bgs.EdgeFunctionalCalculusArithmetic.native_full_phase' depends on axioms: [propext]
+'Bgs.EdgeFunctionalCalculusArithmetic.scaled_exterior' depends on axioms: [propext, sorryAx]
+'Bgs.EdgeFunctionalCalculusArithmetic.inverse_residual_certificate' depends on axioms: [sorryAx,
+ inverse_residual_certificate]
+'Bgs.EdgeFunctionalCalculusArithmetic.determinant_guards' depends on axioms: [sorryAx, determinant_guards]
+EdgeMixedVariance	1
+  | ⋯, ⋯ => ⋯
+  | ⋯, ⋯ => ⋯
+  | ⋯, ⋯ => ⋯
+'Bgs.EdgeMixedVariance.finite_native_sum' depends on axioms: [propext, sorryAx, Quot.sound]
+'Bgs.EdgeMixedVariance.final_integer_sign' does not depend on any axioms
+FibonacciRatioSmall	1
+'Bgs.FibonacciRatioSmall.bounded_energy' depends on axioms: [sorryAx]
+'Bgs.FibonacciRatioSmall.bounded_high_collisions_are_local' depends on axioms: [sorryAx]
+'Bgs.FibonacciRatioSmall.difference_one_multiplicity' depends on axioms: [difference_one_multiplicity]
+'Bgs.FibonacciRatioSmall.difference_two_multiplicity' depends on axioms: [difference_two_multiplicity]
+'Bgs.FibonacciRatioSmall.difference_four_multiplicity' depends on axioms: [difference_four_multiplicity]
+PellCoboundary	124
+FourCutKernel	1
+sorry
+candidates/FourCutKernel.lean:111:8: error: (kernel) excessive memory consumption detected
+candidates/FourCutKernel.lean:112:8: error: (kernel) excessive memory consumption detected
+'Bgs.FourCutKernel.pair_m4_excluded' depends on axioms: [propext, pair_m4_excluded]
+'Bgs.FourCutKernel.triple_m4_excluded' depends on axioms: [propext, triple_m4_excluded]
+MagneticTraceSmall	124
+CayleyEnergy	1
+'Bgs.CayleyEnergy.k13_exceptional_pair_count' depends on axioms: [k13_exceptional_pair_count]
+'Bgs.CayleyEnergy.k13_exceptional_has_excess' depends on axioms: [k13_exceptional_has_excess]
+'Bgs.CayleyEnergy.k23_generator' depends on axioms: [k23_generator]
+'Bgs.CayleyEnergy.k23_pair_count' depends on axioms: [k23_pair_count]
+'Bgs.CayleyEnergy.k23_forced_baseline' depends on axioms: [k23_forced_baseline]

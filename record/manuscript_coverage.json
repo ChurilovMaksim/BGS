@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "6e2018df862648cc3574be95d57f335a4ccf6085551c81b91c7c3d207e9fee42",
+  "registry_sha256": "f5bf49b8ab98b6c4cd7482a15feaff4c39e2af43a938ae4efa5bc6fd80884800",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -133,7 +133,7 @@
     "claims": 1817,
     "claim_sources": 1576,
     "claims_with_prose_locator": 1672,
-    "claims_with_primary_source_breadcrumb": 721,
+    "claims_with_primary_source_breadcrumb": 723,
     "claims_with_editorial_locator": 51,
     "claims_with_either_locator": 1812,
     "claims_without_either_locator": 5,
@@ -74339,7 +74339,12 @@
           "line": 99258
         }
       ],
-      "primary_source_locators": [],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 99215
+        }
+      ],
       "editorial_locator": null,
       "dependencies": [
         "BGS-TRACE-522",
@@ -74489,7 +74494,12 @@
           "line": 99570
         }
       ],
-      "primary_source_locators": [],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 99220
+        }
+      ],
       "editorial_locator": null,
       "dependencies": [
         "BGS-TRACE-1293",

@@ -10,6 +10,8 @@ theorem normalized_hs_margins :
     (-2 : Rat)+(66/100)*(3*(1001/1000)-1) < -67/100 ∧
     (-1 : Rat)+(33/100)*((17/8)*(1001/1000)-1)+(66/100)*((1001/1000)-1)
         < -62/100 ∧
-    (2:Rat)*(33/100)>3/5 := by native_decide
+    (2:Rat)*(33/100)>3/5 := by decide +kernel
 
 end Bgs.MidpointHolonomyGuard
+
+#print axioms Bgs.MidpointHolonomyGuard.normalized_hs_margins

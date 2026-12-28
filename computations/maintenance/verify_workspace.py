@@ -199,6 +199,27 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'verify_neumann_growing_critical_degree',
     'verify_neumann_heisenberg_strong_genus',
     'verify_prefix_abel_radial_extremizers',
+    # Fourth bounded review tranche (independent normal and optimized controls).
+    'replay_native_all_power_weyl_axes',
+    'replay_prime_aggregate',
+    'verify_grothendieck_hard_monitor_exact_power_moments',
+    'verify_native_clustered_full_prefix',
+    'verify_native_dense_sphere_and_fejer',
+    'verify_native_magnetic_scalar_strict_decay',
+    'verify_native_positive_density_clustered_carry',
+    'verify_neumann_complete_channel_absolute_pin',
+    'verify_neumann_conditioned_moment_entropy',
+    'verify_neumann_first_clock_half_character',
+    'verify_neumann_large_beta_layer_cake',
+    'verify_neumann_marginal_escape',
+    'verify_neumann_native_bounded_schmidt_collective_gap',
+    'verify_neumann_native_bounded_schmidt_quadratic_compression',
+    'verify_neumann_native_broad_monitor_exact_logarithmic_leakage',
+    'verify_neumann_native_compatible_charged_hilbert_schmidt',
+    'verify_neumann_native_gibbs_homoclinic_conditional_net',
+    'verify_neumann_native_projective_anchor_product',
+    'verify_neumann_native_projective_anchor_product_independent',
+    'verify_neumann_pair_clock_window',
 })
 
 

@@ -16,6 +16,8 @@ theorem positive_rectangle_expansion (rho x y : Rat) :
 theorem literal_required_gap :
     8*((1 : Rat)/2-1/(10 : Rat)^50)-(8 : Rat)/3 =
       (4 : Rat)/3-8/(10 : Rat)^50 ∧
-    0 < (4 : Rat)/3-8/(10 : Rat)^50 := by native_decide
+    0 < (4 : Rat)/3-8/(10 : Rat)^50 := by decide +kernel
 
 end Bgs.NativeFarPlateauGuard
+
+#print axioms Bgs.NativeFarPlateauGuard.literal_required_gap
