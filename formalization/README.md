@@ -134,6 +134,8 @@ The cycle-28 [SchurAnnulus.lean](Bgs/SchurAnnulus.lean) adds 28 named finite com
 
 The cycle-29 [TaperedRank.lean](Bgs/TaperedRank.lean) adds 26 named finite Hilbert-space theorems for TRACE-1833. Its actual complex finite-dimensional contraction theorem propagates an inclusive one-block singular count to a time-uniform rank cutoff and discarded singular sum via Gram spectral decomposition, minmax, restriction interlacing and normDet volume; no abstract exterior norm axiom is used. Physical dynamical count and Parry asymptotics remain separate premises. The cycle-29 source graph has 730 reachable project files including the root and all 22 frozen native-evaluation sites unchanged. Full hosted project CI remains required.
 
+The cycle-30 [ShiftedResolution.lean](Bgs/ShiftedResolution.lean) adds 35 named finite Hilbert-space theorems linked to TRACE-1834/1835: strict interior upper count, exact mixed-boundary constant and finite defect observation at the unit edge, and shared Bessel-frame covariance rank extraction. The native pressure, physical approximants, and frame/survival caps remain hypotheses of this finite layer, rather than formalized asymptotics. The reviewed source graph now has 731 reachable files including its root, with the same 22 frozen SevenPrimary lexical sites and no nonfrozen native evaluation. Exact module/import and portable replay passed; full hosted project CI remains separate.
+
 The historical source census contained 128 `native_decide` invocations in
 38 files; these have a native-evaluation trust boundary distinct from
 ordinary kernel-reduced proofs. The current [generated tally](../RESULTS.md)

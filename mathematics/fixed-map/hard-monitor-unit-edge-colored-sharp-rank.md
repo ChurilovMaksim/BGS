@@ -2,7 +2,7 @@
 
 **Registry:** BGS-TRACE-1836. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate; mandatory exact-head checks remain pending.
 
-**Independent sharpening of the finite unit-edge theorem.** In the same literal native setting write \(d=N^4\), \(D=PQP\), \(c=(\log\lambda)D_2/2\). There is \(b_*>0\) such that, for every fixed \(b>b_*\), uniformly over \(|z|=1\) and all sufficiently large tower levels,
+**Theorem.** In the same literal native setting write \(d=N^4\), \(D=PQP\), \(c=(\log\lambda)D_2/2\). There is \(b_*>0\) such that, for every fixed \(b>b_*\), uniformly over \(|z|=1\) and all sufficiently large tower levels,
 \[
  \#\{j:\sigma_j(D-zI)\le b/\log N\}
                  \asymp_{b,\tau} N^{\,4-\pi c/(2b)}.              \tag{1}
@@ -21,14 +21,14 @@ All choices are fixed before the tower limit.
 
 For each of the **fixed finite lags** \(1\le m<M\), remove starts that satisfy \(d(F_4^m x,x)\le C_Mw\). The unweighted grid loss is \(O_M(w^8)=o(e^{-cT})\), since the zeros of \(F_4^m-\mathrm{id}\) are finite and nondegenerate in the smooth eight-dimensional product as in the interior-polynomial proof; rounding costs merely \(O_M(N^{-1})=o(w)\). Choose the finite \(C_M\) larger than the cube and finite-lag Lipschitz margins below. If \(M=1\) no exclusion is needed.
 
-Partition the product torus into congruent coordinate cubes of side \(\lceil1/w\rceil^{-1}\in[w/2,w]\), in fixed periodic coordinates. Make a finite undirected graph of the cubes containing a remaining start. Connect a pair (also testing for a self-loop) when for some \(1\le m<M\) one cube lies at set distance at most \(2w\) from the image of the other under \(F_4^m\). Every cube has at most \(D_M\) neighbors uniformly in \(N\): the image of a cube has diameter \(O_M(w)\) and an \(O_M(w)\) ball meets only \(O_M(1)\) of the grid cubes. The same incoming bound follows from the uniform Lipschitz constants of these finitely many inverse maps. Periodic boundary crossings cause only a fixed metric factor. A self-loop at an occupied cube would imply \(d(F_4^m x,x)\le(2+C_{\rm cube}(1+\operatorname{Lip}F_4^m))w\) for any selected \(x\) in the cube, contradicting the preceding exclusion. Take a proper greedy coloring with at most \(D_M+1\) colors and retain the color with largest total number of starts. Its set \(\mathcal S\) has fraction \(\ge c_1e^{-cT}\) and
+Partition the product torus into congruent coordinate cubes of side \(\lceil1/w\rceil^{-1}\in[w/2,w]\), in fixed periodic coordinates. Make a finite undirected graph of the cubes containing a remaining start. Connect a pair (also testing for a self-loop) when for some \(1\le m<M\) one cube lies at set distance at most \(2w\) from the image of the other under \(F_4^m\). Every cube has at most \(D_M\) neighbors uniformly in \(N\): the image of a cube has diameter \(O_M(w)\) and an \(O_M(w)\) ball meets only \(O_M(1)\) of the grid cubes. The same incoming bound follows from the uniform Lipschitz constants of these finitely many inverse maps. Periodic boundary crossings cause only a fixed metric factor. A self-loop at an occupied cube would imply \(d(F_4^m x,x)\le(2+C_{\rm cube}(1+\operatorname{Lip}F_4^m))w\) for any selected \(x\) in the cube, contradicting the preceding exclusion. The graph is loop-free after the exclusion. A greedy coloring uses at most \(D_M+1\) colors. Weight each occupied cube by the number of retained grid centers in it and retain a color of largest total weight (not simply the largest number of cubes). Its set \(\mathcal S\) has fraction \(\ge c_1e^{-cT}\) and
 \[
        d(F_4^m x,x')\ge w,\qquad x,x'\in\mathcal S,\quad 1\le m<M .
 \tag{2}
 \]
 This covers starts in the same cube as well as different cubes; no continuum regularity of an arbitrary measurable coloring is assumed.
 
-For every **longer lag \(M\le m\le T+1\)** the same separation holds for a different deterministic reason. With the designated exit \(q_x\), the integer \(q_x-m\) belongs to \([0,T]\). At that many further steps the center \(F_4^m x\) is at its outer exit, while \(x'\) is still strictly interior. Lipschitz continuity of the signed ordinary total together with the uniform physical separation implies
+For every **longer lag \(M\le m\le T+1\)** the same separation holds for a different deterministic reason. With the designated exit \(q_x\), the integer \(q_x-m\) belongs to \([0,T]\). At that many further steps the center \(F_4^m x\) is at its outer exit, while \(x'\) is still strictly interior. The total coordinates at those two dates differ by at least a fixed \(\delta>0\). By the Lipschitz bound for the total and the iterate, their distance is at most \(C\Lambda^{q_x-m} d(F_4^m x,x')\). Since \(q_x-m\le T\), this implies
 \[
                   d(F_4^m x,x')\ge c_2\Lambda^{-T}\ge w
 \tag{3}
@@ -49,7 +49,7 @@ Fix \(0\le p<T,\ 0\le j<T+M,\ j\ne p\), interchanging the two early terms when n
  d(F_4^j x,F_4^p x')\ge C^{-1}\Lambda^{-p}d(F_4^{j-p}x,x')
        \ge C^{-1}\Lambda^{-T}w\gg N^{-\nu_*}.                       \tag{5}
 \]
-For \(j<p\) both indices are early and the reversed argument applies. The hard paths before date \(T\) are freely propagated up to arbitrary fixed inverse powers uniformly on these strictly interior starts. At a late date \(j\ge T\), \(D^j=PK^jP+O_A(N^{-A})\) for the actual smooth ambient \(K=BQ\), with the true initial \(P\) almost fixing \(\Gamma_x\); the early test \(Q^p\Gamma_{x'}\) is also strictly interior and sees its terminal \(P\) as identity up to the same precision. Hence (5) and the high-order cap estimates give
+For \(j<p\) both indices are early and the reversed argument applies. The hard paths before date \(T\) are freely propagated up to arbitrary fixed inverse powers uniformly on these strictly interior starts. At a late date \(T\le j<T+M\), \(D^j=PK^jP+O_A(N^{-A})\) for the actual smooth ambient \(K=BQ\), with the true initial \(P\) almost fixing \(\Gamma_x\); the early test \(Q^p\Gamma_{x'}\) is also strictly interior and sees its terminal \(P\) as identity up to the same precision. Hence (5) and the high-order cap estimates give
 \[
           |\langle D^p\Gamma_{x'},D^j\Gamma_x\rangle|
                        \le C N^{-B}.
@@ -57,7 +57,7 @@ For \(j<p\) both indices are early and the reversed argument applies. The hard p
 \]
 A zero index denotes the actual identity. We nowhere assume that a late vector itself is unaffected by intermediate sharp cuts.
 
-The matrix of \(V^*(D^p)^*D^jV\) has entries bounded by \(\omega C N^{-B}\), so its operator norm is at most its Hilbert--Schmidt norm \(v C N^{-B}\le d C N^{-B}\). With (4) this implies **for every \(\xi\in\mathcal E\)**,
+The matrix of \(V^*(D^p)^*D^jV\) has \(|\mathcal S|^2\) entries bounded by \(\omega C N^{-B}\). Thus its operator norm is at most its Hilbert--Schmidt norm, which is bounded by \(\omega |\mathcal S| C N^{-B}=v C N^{-B}\le d C N^{-B}\). With (4) this implies **for every \(\xi\in\mathcal E\)**,
 \[
       |\langle D^p\xi,D^j\xi\rangle|
         \le C\vartheta^{-1}dN^{-B}\|\xi\|^2
@@ -81,4 +81,4 @@ As before all late coefficients cancel in \((D-zI)L_{T,z}\xi\), apart from the t
 \]
 for some fixed \(b_2>0\), uniformly in \(|z|=1\). On \(T\asymp\log N\), dividing (9) by (8) yields a Rayleigh quotient bounded by \(s_T^2+O_M(T^{-4})\): the relative denominator loss is \(O(T^{-2})\) and \(s_T^2=O(T^{-2})\). Moreover (8) makes \(L_{T,z}\) injective on \(\mathcal E\). Choose \(x=b/\log N\) and the slightly longer lower clock \(T=\pi/(2x)+O(1)\) from the preceding proof, with \(x-s_T\ge c_3T^{-2}\). Then \(x^2-s_T^2\ge c_4T^{-3}\), larger than the Rayleigh error. The entire image \(L_{T,z}\mathcal E\) has squared shifted loss quotient \(\le x^2\), so min--max gives at least \(\dim\mathcal E\ge c d e^{-cT}\) singular values \(\le x\). This removes the prior trace–rank loss.
 
-The preceding exact unitary-defect observation upper bound at the slightly shorter even clock is unchanged: at most \(C d e^{-cT}\) singular values lie below this threshold. For \(b>\pi/(2a)\), both clocks are in the new fixed shorter corridor eventually and their exponential weights are comparable to \(N^{-\pi c/(2b)}\), proving (1). The exterior zero block and removal of the fixed rank-two permutation block have the same harmless effects as in the preceding result. No uniform assertion is made for arbitrarily small \(b\), a radius or threshold depending on its own phase, or the bare uncompressed quantum map.
+The preceding exact unitary-defect observation upper bound at the slightly shorter even clock is unchanged: its singular floor on a subspace of codimension at most the approximation rank is strictly above the chosen threshold, so at most \(C d e^{-cT}\) singular values lie at or below it. For \(b>\pi/(2a)\), both clocks are in the new fixed shorter corridor eventually and their exponential weights are comparable to \(N^{-\pi c/(2b)}\), proving (1). The exterior zero block and removal of the fixed rank-two permutation block have the same harmless effects as in the preceding result. No uniform assertion is made for arbitrarily small \(b\), a radius or threshold depending on its own phase, or the bare uncompressed quantum map.

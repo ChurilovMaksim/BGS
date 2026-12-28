@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "2173cb24a6a105999070298265dab0fa9bf32307",
+  "source_blob_sha": "230616c3f925964e8fd61023051bba6d7b907af2",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -17870,7 +17870,7 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 4,
+        "evidence": 5,
         "verifiers": 6,
         "formalization": 1
       },
@@ -17878,7 +17878,8 @@
         "evidence/executions/20261101/lineNgas/v5_integration/receipt.json",
         "record/audits/legacy_batch19_20261227/trace326332.md",
         "evidence/executions/20261227/legacy_batch19/replay_legacy_trace326332_shell_exact.txt",
-        "record/audits/editorial_review_cycle29_20261228/trace331/review.md"
+        "record/audits/editorial_review_cycle29_20261228/trace331/review.md",
+        "record/audits/editorial_review_cycle30_20261228/trace331/review.md"
       ],
       "verifiers": [
         "evidence/executions/20261101/lineNgas/N20/code/shell_law.py",
@@ -17892,7 +17893,7 @@
         "formalization/Bgs/LineN20TailArith.lean"
       ],
       "ledger_status": "PROVED [CA-fp] (CORE FUNCTIONAL, FINITE SHELLS j <= 14) + LEAN ARITHMETIC (Bgs.LineN20Tail) + INDEPENDENT REFEREE AUDIT (evidence/executions/20261101/lineNgas/referee/lineN20/REPORT.md; N20 READY AFTER FIXES 1-7, APPLIED IN REPORT_N20_v2) + INDEPENDENT REFEREE AUDIT (evidence/executions/20261101/lineNgas/referee/lineN22/REPORT.md; FINAL PASS ON THEOREM_DRAFT_v5: GO AFTER EDITS E1-E12; E1-E8 APPLIED IN THE REPO COPY, E9-E12 APPLIED IN THE REGISTRY); INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
-      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v5 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [CA-fp] core functional only (c3_mid radii, IEEE standard model + libm <= 1 ulp; exponent factors in arb); the H4 conversion was not run on these shells (N20 v2 section 3.1, referee lineN20 fix 3). By Prop. F (BGS-TRACE-329) the finite shells are not evidence for the tail j > 14 (H1, BGS-TRACE-336). Margin 0.082/4.36e-4 > 188 (Lean Bgs.LineN20Tail.shell_margin). Independent 2026-12-27 review: Independent complete 20434 class enumeration and scalar shell sums; inherited core boxes not freshly reconstructed. Cycle29 complete fresh actual j=13 4304 eligible core pairs and 8608 windows, independent CA-fp plus directed Arb scalar redecision; C(.2726)<1.746670835e-5 and invariant core pole <1.746675319e-5; C(.28)<1.328271836e-5 and invariant <1.328275246e-5. Complete actual shells through 13 meet both original 4.36e-4 and j>=8 5.9e-5 caps. j14 8487 matrix pairs not freshly rebuilt in this cycle; archived scalar exact redecision C(.2726)<1.290496884e-5, integer census and all digit windows freshly verified. No tail j>14, H4, historical raw identity or native result.",
+      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v5 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [CA-fp] core functional only (c3_mid radii, IEEE standard model + libm <= 1 ulp; exponent factors in arb); the H4 conversion was not run on these shells (N20 v2 section 3.1, referee lineN20 fix 3). By Prop. F (BGS-TRACE-329) the finite shells are not evidence for the tail j > 14 (H1, BGS-TRACE-336). Margin 0.082/4.36e-4 > 188 (Lean Bgs.LineN20Tail.shell_margin). Independent 2026-12-27 review: Independent complete 20434 class enumeration and scalar shell sums; inherited core boxes not freshly reconstructed. Cycle29 complete fresh actual j=13 4304 eligible core pairs and 8608 windows, independent CA-fp plus directed Arb scalar redecision; C(.2726)<1.746670835e-5 and invariant core pole <1.746675319e-5; C(.28)<1.328271836e-5 and invariant <1.328275246e-5. Complete actual shells through 13 meet both original 4.36e-4 and j>=8 5.9e-5 caps. j14 8487 matrix pairs not freshly rebuilt in this cycle; archived scalar exact redecision C(.2726)<1.290496884e-5, integer census and all digit windows freshly verified. No tail j>14, H4, historical raw identity or native result. Cycle30 all 8487 j14 eligible pairs now freshly computed, 16974 windows; combined all 17251 eligible j<=14 fresh CA-fp. Independent Fraction and Arb aggregation gives C(.2726)<1.290496885e-5 (invariant true core pole<1.290502846e-5), C(.28)<9.609147234e-6 (invariant<9.609191617e-6). Maximum all finite C(.2726) j5<4.350724184e-4 (invariant<4.350724282e-4); sharper max j>=8 j10<5.876449967e-5 (invariant<5.876452846e-5). Original both finite caps therefore freshly confirmed. Separate conditional historical-vector bridge at j14 gives only <8.816649427e-5, not recertification of sharper old-coordinate cap; original historical certificate retained, no old raw bytes recovered, H4/tail/native scope unchanged.",
       "spof": "single_verifier_implementation_only",
       "spof_detail": "Independent complete 20434 class enumeration and scalar shell sums; inherited core boxes not freshly reconstructed.",
       "other_weaknesses": [],
@@ -69656,7 +69657,7 @@
       "title": "Two-sided polynomial-resolution pseudospectral count at fixed interior radius for the literal hard monitor",
       "state": "proved",
       "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
-      "boundary": "For each fixed 0<r<1 there exists s*(r)>0, and for fixed 0<s<s*(r) the number of singular values of D-zI <=N^-s is comparable to N^(4-s c/|log r|), c=(log lambda)D2/2, uniformly over phases |z|=r on the genuine fixed-coupling tower. Uses a fixed aperture, two-sided short-clock survivor bounds, separated actual packets and a positive covariance rank extraction. No exact prefactor, r=0 or r=1 endpoint, N-dependent radius, algebraic resonance count or unmonitored result. Cycle29 independent actual finite-resolution proof review and combined 7,792 exact rational controls with TRACE1835; explicit uniform all-even-clock rank approximant, short-clock forward/backward physical frame accounting, adjoint minmax and noncommuting positive covariance rank extraction. No inference from weak Jordan limits or native spectral promotion.",
+      "boundary": "For each fixed 0<r<1 there exists s*(r)>0, and for fixed 0<s<s*(r) the number of singular values of D-zI <=N^-s is comparable to N^(4-s c/|log r|), c=(log lambda)D2/2, uniformly over phases |z|=r on the genuine fixed-coupling tower. Uses a fixed aperture, two-sided short-clock survivor bounds, separated actual packets and a positive covariance rank extraction. No exact prefactor, r=0 or r=1 endpoint, N-dependent radius, algebraic resonance count or unmonitored result. Cycle29 independent actual finite-resolution proof review and combined 7,792 exact rational controls with TRACE1835; explicit uniform all-even-clock rank approximant, short-clock forward/backward physical frame accounting, adjoint minmax and noncommuting positive covariance rank extraction. No inference from weak Jordan limits or native spectral promotion. Cycle30 named Lean finite complex Hilbert-space shifted-resolution layer: actual contraction and low-rank power approximation imply strict interior inclusive small singular count via direct left geometric polynomial and Gram minmax, and actual Bessel subframe plus bounded transformation gives finite covariance lower count. Physical survivor/frame input remains analytic; no native full BGS result.",
       "evidence": [
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/README.md",
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/interior_polynomial_finite_and_lean_receipt.txt",
@@ -69665,19 +69666,21 @@
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/independent-four-claim-logic-review.md",
         "record/audits/legacy_batch108_20261228/trace18271835.md",
         "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log",
-        "record/audits/editorial_review_cycle29_20261228/trace1834_1835/RECEIPT.md"
+        "record/audits/editorial_review_cycle29_20261228/trace1834_1835/RECEIPT.md",
+        "record/audits/editorial_review_cycle30_20261228/lean1834_1835/shifted-resolution-receipt.json"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_hard_monitor_interior_polynomial.py",
         "computations/verification/verify_grothendieck_independent_shifted_pseudospectral_controls.py"
       ],
       "formalization": [
-        "formalization/Bgs/HardMonitorInteriorResolutionFinite.lean"
+        "formalization/Bgs/HardMonitorInteriorResolutionFinite.lean",
+        "formalization/Bgs/ShiftedResolution.lean"
       ],
       "receipt_counts": {
-        "evidence": 8,
+        "evidence": 9,
         "verifiers": 2,
-        "formalization": 1
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",
@@ -69701,7 +69704,7 @@
       "title": "Unit-circle logarithmic-resolution pseudospectral exponent for the actual hard monitor",
       "state": "proved",
       "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
-      "boundary": "For every fixed b>b0 and all phases |z|=1 the count of singular values of D-zI <= b/log N has upper bound C_b N^(4-pi c/(2b)) and lower bound c_b N^(4-pi c/(2b))/(log N)^2, with c=(log lambda)D2/2. This is a matching logarithmic exponent, NOT constant-factor matching or removal of the logarithmic lower loss. The defect observation map, mixed Dirichlet-Neumann constant and actual short-time separation are required. No claim for all b, a specified resonant eigenvalue, all radii uniformly, unmonitored cancellation, or effective b0. Cycle29 independent actual finite-resolution proof review and combined 7,792 exact rational controls with TRACE1834; clarified strict/inclusive threshold margin, mixed-boundary exact unit edge and terminal plateau, fixed packet margin inside prior frame scope. Original logarithmic lower loss retained; no matching constant or native promotion.",
+      "boundary": "For every fixed b>b0 and all phases |z|=1 the count of singular values of D-zI <= b/log N has upper bound C_b N^(4-pi c/(2b)) and lower bound c_b N^(4-pi c/(2b))/(log N)^2, with c=(log lambda)D2/2. This is a matching logarithmic exponent, NOT constant-factor matching or removal of the logarithmic lower loss. The defect observation map, mixed Dirichlet-Neumann constant and actual short-time separation are required. No claim for all b, a specified resonant eigenvalue, all radii uniformly, unmonitored cancellation, or effective b0. Cycle29 independent actual finite-resolution proof review and combined 7,792 exact rational controls with TRACE1834; clarified strict/inclusive threshold margin, mixed-boundary exact unit edge and terminal plateau, fixed packet margin inside prior frame scope. Original logarithmic lower loss retained; no matching constant or native promotion. Cycle30 named Lean actual finite complex defect-observation and unit-phase count layer: Gram spectral defect construction, energy telescoping, sharp mixed Poincare scalar/vector coercivity, terminal correction and minmax establish the conditional unit-edge finite count, with common Bessel/covariance extraction lower layer. Physical rank/frame caps remain hypotheses; no logarithmic lower-loss removal/native conclusion.",
       "evidence": [
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/README.md",
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/unit_edge_finite_and_lean_receipt.txt",
@@ -69711,19 +69714,21 @@
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/independent-four-claim-logic-review.md",
         "record/audits/legacy_batch108_20261228/trace18271835.md",
         "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log",
-        "record/audits/editorial_review_cycle29_20261228/trace1834_1835/RECEIPT.md"
+        "record/audits/editorial_review_cycle29_20261228/trace1834_1835/RECEIPT.md",
+        "record/audits/editorial_review_cycle30_20261228/lean1834_1835/shifted-resolution-receipt.json"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_hard_monitor_unit_edge.py",
         "computations/verification/verify_grothendieck_independent_shifted_pseudospectral_controls.py"
       ],
       "formalization": [
-        "formalization/Bgs/HardMonitorUnitEdgeFinite.lean"
+        "formalization/Bgs/HardMonitorUnitEdgeFinite.lean",
+        "formalization/Bgs/ShiftedResolution.lean"
       ],
       "receipt_counts": {
-        "evidence": 9,
+        "evidence": 10,
         "verifiers": 2,
-        "formalization": 1
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",
@@ -69747,14 +69752,15 @@
       "title": "Sharp unit-circle shifted singular count without logarithmic prefactor loss by coloring native histories",
       "state": "proved",
       "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
-      "boundary": "Actual hard monitored four-endpoint operator at fixed coupling. For every fixed sufficiently large b, uniformly over |z|=1, the count of singular values of D-zI at most b/log N is comparable by constants to N^(4-pi*c/(2b)), c=(log lambda)D2/2. Bounded-degree phase-space coloring removes the log-squared lower prefactor from TRACE1835. No limiting prefactor, complex eigenvalue lower bound, or unmonitored form-factor law.",
+      "boundary": "Actual hard monitored four-endpoint operator at fixed coupling. For every fixed sufficiently large b, uniformly over |z|=1, the count of singular values of D-zI at most b/log N is comparable by constants to N^(4-pi*c/(2b)), c=(log lambda)D2/2. Bounded-degree phase-space coloring removes the log-squared lower prefactor from TRACE1835. No limiting prefactor, complex eigenvalue lower bound, or unmonitored form-factor law. Cycle30 independent full scoped proof review with shared 8577 exact controls: explicit full-start pairwise coloring incl long exit direction, exact cube weighting and simultaneous quadratic form bound. No native pinned transfer or status promotion.",
       "evidence": [
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/README.md",
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/colored_edge_finite_and_lean_receipt.txt",
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/audit_colored_two_sided_jordan_clock.md",
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/prior_work_jordan_clock.md",
         "record/audits/legacy_batch109_20261228/trace18361844.md",
-        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log"
+        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log",
+        "record/audits/editorial_review_cycle30_20261228/trace1836_1838/RECEIPT.md"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_hard_monitor_colored_edge.py"
@@ -69763,7 +69769,7 @@
         "formalization/Bgs/HardMonitorColoredEdgeFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 6,
+        "evidence": 7,
         "verifiers": 1,
         "formalization": 1
       },
@@ -69788,14 +69794,15 @@
       "title": "Phase-uniform interior Jordan-clock count and oscillatory, critical and evanescent Robin crossover",
       "state": "proved",
       "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
-      "boundary": "Uniformly on each fixed r0<=|z|<=1, r0>0, and a sufficiently short logarithmic clock T, the actual shifted singular count at the least singular value of the length-T Jordan shift minus |z|I is comparable to N^4 exp(-cT). For |z|=exp(-alpha/log N), alpha>=0, threshold b/log N with fixed b>0, and strict interior calibrated time t(alpha,b)<a, the count is comparable to N^(4-c*t(alpha,b)); oscillatory, critical and evanescent branches are stated in the proof. Not a Jordan normal form, a uniform result near zero, or an algebraic resonance count.",
+      "boundary": "Uniformly on each fixed r0<=|z|<=1, r0>0, and a sufficiently short logarithmic clock T, the actual shifted singular count at the least singular value of the length-T Jordan shift minus |z|I is comparable to N^4 exp(-cT). For |z|=exp(-alpha/log N), alpha>=0, threshold b/log N with fixed b>0, and strict interior calibrated time t(alpha,b)<a, the count is comparable to N^(4-c*t(alpha,b)); oscillatory, critical and evanescent branches are stated in the proof. Not a Jordan normal form, a uniform result near zero, or an algebraic resonance count. Cycle30 independent full scoped proof review, shared 8577 exact controls; explicit inclusive count and strict minmax margin, final Jacobi determinant/Schur pivot equality clarity and uniform interior Robin clock. No unmonitored law.",
       "evidence": [
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/README.md",
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/robin_clock_finite_and_lean_receipt.txt",
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/audit_colored_two_sided_jordan_clock.md",
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/prior_work_jordan_clock.md",
         "record/audits/legacy_batch109_20261228/trace18361844.md",
-        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log"
+        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log",
+        "record/audits/editorial_review_cycle30_20261228/trace1836_1838/RECEIPT.md"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_hard_monitor_robin_clock.py"
@@ -69804,7 +69811,7 @@
         "formalization/Bgs/HardMonitorRobinClockFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 6,
+        "evidence": 7,
         "verifiers": 1,
         "formalization": 1
       },
@@ -69830,7 +69837,7 @@
       "title": "Full compact annular Jordan clock and exterior resolvent-floor counting transition",
       "state": "proved",
       "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
-      "boundary": "Same calibrated two-sided shifted singular count on each fixed compact annulus 0<r0<=|z|<=r1 through and beyond the unit circle, in a short log clock. At fixed r>1 the window r-1+b/(log N)^2 gives N^(4-pi*c*sqrt(r/(2*(r-1)*b))) up to constants when its calibrated time is strictly within the corridor. With |z|=exp(-alpha/log N)>1 and fixed alpha<0, b>|alpha| uses the quadrant-II atan2 clock, while 0<b<=|alpha| gives zero at b/log N. The contraction floor can have equality; no general spectral exclusion at the exact floor, no eigenvalue count or unmonitored result.",
+      "boundary": "Same calibrated two-sided shifted singular count on each fixed compact annulus 0<r0<=|z|<=r1 through and beyond the unit circle, in a short log clock. At fixed r>1 the window r-1+b/(log N)^2 gives N^(4-pi*c*sqrt(r/(2*(r-1)*b))) up to constants when its calibrated time is strictly within the corridor. With |z|=exp(-alpha/log N)>1 and fixed alpha<0, b>|alpha| uses the quadrant-II atan2 clock, while 0<b<=|alpha| gives zero at b/log N. The contraction floor can have equality; no general spectral exclusion at the exact floor, no eigenvalue count or unmonitored result. Cycle30 independent full scoped proof review, shared 8577 exact controls incl strict exterior-floor identity and reducing mode characterization; uniform exterior inverse-clock padding and strict thresholds retained, no generic exclusion of exact reducing eigenmodes or native law.",
       "evidence": [
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/README.md",
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/exterior_clock_finite_and_lean_receipt.txt",
@@ -69838,7 +69845,8 @@
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/audit_exterior_floor.md",
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/prior_work_jordan_clock.md",
         "record/audits/legacy_batch109_20261228/trace18361844.md",
-        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log"
+        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log",
+        "record/audits/editorial_review_cycle30_20261228/trace1836_1838/RECEIPT.md"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_hard_monitor_exterior_clock.py"
@@ -69847,7 +69855,7 @@
         "formalization/Bgs/HardMonitorExteriorClockFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 7,
+        "evidence": 8,
         "verifiers": 1,
         "formalization": 1
       },

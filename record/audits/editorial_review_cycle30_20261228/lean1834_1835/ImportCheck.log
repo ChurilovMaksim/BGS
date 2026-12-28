@@ -1,0 +1,144 @@
+Bgs.ShiftedResolution.gram_expansion.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F] [FiniteDimensional ℂ F]
+  (T : E →ₗ[ℂ] F) (x : E) : ‖T x‖ ^ 2 = ∑ i, T.singularValues ↑i ^ 2 * ‖inner ℂ ((⋯.eigenvectorBasis ⋯) i) x‖ ^ 2
+'Bgs.ShiftedResolution.gram_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.lowCount_le_rank.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F] [FiniteDimensional ℂ F]
+  (A : E →ₗ[ℂ] F) (R : E →ₗ[ℂ] E) (x b : ℝ) (hx : 0 ≤ x) (hxb : x < b) (hker : ∀ v ∈ R.ker, b * ‖v‖ ≤ ‖A v‖) :
+  {i | A.singularValues ↑i ≤ x}.card ≤ Module.finrank ℂ ↥R.range
+'Bgs.ShiftedResolution.lowCount_le_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.approximate_left_inverse_count.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (A B R Err : E →ₗ[ℂ] E) (M e x b : ℝ) (hM : 0 < M) (_he : 0 ≤ e) (hx : 0 ≤ x) (hxb : x < b)
+  (hgap : M * b ≤ 1 - e) (hB : ∀ (v : E), ‖B v‖ ≤ M * ‖v‖) (hErr : ∀ (v : E), ‖Err v‖ ≤ e * ‖v‖)
+  (hEq : B ∘ₗ A = LinearMap.id - R + Err) : {i | A.singularValues ↑i ≤ x}.card ≤ Module.finrank ℂ ↥R.range
+'Bgs.ShiftedResolution.approximate_left_inverse_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.shiftedSum_eq_sum.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (D : E →ₗ[ℂ] E) (z : ℂ) (t : ℕ) :
+  Bgs.ShiftedResolution.shiftedSum D z t = ∑ j ∈ Finset.range t, z ^ (t - 1 - j) • D ^ j
+'Bgs.ShiftedResolution.shiftedSum_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.shiftedSum_mul.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E] (D : E →ₗ[ℂ] E)
+  (z : ℂ) (t : ℕ) : Bgs.ShiftedResolution.shiftedSum D z t * (D - z • 1) = D ^ t - z ^ t • 1
+'Bgs.ShiftedResolution.shiftedSum_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.shiftedSum_norm.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (D : E →ₗ[ℂ] E) (z : ℂ) (t : ℕ) (r : ℝ) (hr : ‖z‖ = r) (hr1 : r < 1) (hc : ∀ (n : ℕ) (v : E), ‖(D ^ n) v‖ ≤ ‖v‖)
+  (v : E) : ‖(Bgs.ShiftedResolution.shiftedSum D z t) v‖ ≤ (1 - r)⁻¹ * ‖v‖
+'Bgs.ShiftedResolution.shiftedSum_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.contraction_powers.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (D : E →ₗ[ℂ] E) (hc : ∀ (v : E), ‖D v‖ ≤ ‖v‖) (n : ℕ) (v : E) : ‖(D ^ n) v‖ ≤ ‖v‖
+'Bgs.ShiftedResolution.contraction_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.interior_count.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (D J : E →ₗ[ℂ] E) (z : ℂ) (t : ℕ) (r e x : ℝ) (hr : ‖z‖ = r) (hr1 : r < 1) (hx : 0 ≤ x)
+  (hgap : x < (1 - r) * (r ^ t - e)) (hD : ∀ (v : E), ‖D v‖ ≤ ‖v‖) (hJ : ∀ (v : E), ‖(D ^ t - J) v‖ ≤ e * ‖v‖) :
+  {i | (D - z • 1).singularValues ↑i ≤ x}.card ≤ Module.finrank ℂ ↥J.range
+'Bgs.ShiftedResolution.interior_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.singularValue_basis_norm.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F] [FiniteDimensional ℂ F]
+  (T : E →ₗ[ℂ] F) (i : Fin (Module.finrank ℂ E)) : T.singularValues ↑i = ‖T ((⋯.eigenvectorBasis ⋯) i)‖
+'Bgs.ShiftedResolution.singularValue_basis_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.contraction_singularValues.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F] [FiniteDimensional ℂ F]
+  (T : E →ₗ[ℂ] F) (hc : ∀ (x : E), ‖T x‖ ≤ ‖x‖) (i : ℕ) : T.singularValues i ≤ 1
+'Bgs.ShiftedResolution.contraction_singularValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.shifted_polynomial.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (D : E →ₗ[ℂ] E) (z : ℂ) (c : ℕ → ℂ) (t : ℕ) :
+  (∑ j ∈ Finset.range t, c j • D ^ j) * (D - z • 1) =
+    ∑ j ∈ Finset.range t, (Bgs.ShiftedResolution.previousCoeff c j - z * c j) • D ^ j +
+      Bgs.ShiftedResolution.previousCoeff c t • D ^ t
+'Bgs.ShiftedResolution.shifted_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.continued_coeff_cancel (z : ℂ) (u : ℕ → ℝ) (j : ℕ) (hz : z ≠ 0) (h : u (j + 1) = u j) :
+  Bgs.ShiftedResolution.previousCoeff (fun i => z⁻¹ ^ i * ↑(u i)) (j + 1) - z * (z⁻¹ ^ (j + 1) * ↑(u (j + 1))) = 0
+'Bgs.ShiftedResolution.continued_coeff_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.mixed_energy_identity (u : ℕ → ℝ) (T : ℕ) (lam : ℝ) (h0 : u 0 = 0) (hT : u (T + 1) = u T)
+  (hrec : ∀ j < T, 2 * u (j + 1) - u j - u (j + 2) = lam * u (j + 1)) :
+  ∑ j ∈ Finset.range T, (u (j + 1) - u j) ^ 2 = lam * ∑ j ∈ Finset.range T, u (j + 1) ^ 2
+'Bgs.ShiftedResolution.mixed_energy_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.mixedAngle_mul (T : ℕ) : (2 * ↑T + 1) * Bgs.ShiftedResolution.mixedAngle T = Real.pi
+'Bgs.ShiftedResolution.mixedAngle_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.mixedSine_zero (T : ℕ) : Bgs.ShiftedResolution.mixedSine T 0 = 0
+'Bgs.ShiftedResolution.mixedSine_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.mixedSine_neumann (T : ℕ) :
+  Bgs.ShiftedResolution.mixedSine T (T + 1) = Bgs.ShiftedResolution.mixedSine T T
+'Bgs.ShiftedResolution.mixedSine_neumann' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.mixedSine_recurrence (T j : ℕ) :
+  2 * Bgs.ShiftedResolution.mixedSine T (j + 1) - Bgs.ShiftedResolution.mixedSine T j -
+      Bgs.ShiftedResolution.mixedSine T (j + 2) =
+    (2 * Real.sin (Bgs.ShiftedResolution.mixedAngle T / 2)) ^ 2 * Bgs.ShiftedResolution.mixedSine T (j + 1)
+'Bgs.ShiftedResolution.mixedSine_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.mixedSine_energy (T : ℕ) :
+  ∑ j ∈ Finset.range T, (Bgs.ShiftedResolution.mixedSine T (j + 1) - Bgs.ShiftedResolution.mixedSine T j) ^ 2 =
+    (2 * Real.sin (Bgs.ShiftedResolution.mixedAngle T / 2)) ^ 2 *
+      ∑ j ∈ Finset.range T, Bgs.ShiftedResolution.mixedSine T (j + 1) ^ 2
+'Bgs.ShiftedResolution.mixedSine_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.mixedSine_normSq (T : ℕ) (hT : 0 < T) :
+  ∑ j ∈ Finset.range T, Bgs.ShiftedResolution.mixedSine T (j + 1) ^ 2 = (2 * ↑T + 1) / 4
+'Bgs.ShiftedResolution.mixedSine_normSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.weighted_edge (u v : ℕ → ℝ) (j : ℕ) (hu0 : u 0 = 0) (hv0 : v 0 = 0) (hup : 0 < u (j + 1))
+  (huj : j ≠ 0 → 0 < u j) :
+  (1 - u j / u (j + 1)) * v (j + 1) ^ 2 + (1 - u (j + 1) / u j) * v j ^ 2 ≤ (v (j + 1) - v j) ^ 2
+'Bgs.ShiftedResolution.weighted_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.mixed_poincare_ground_state (u v : ℕ → ℝ) (T : ℕ) (lam : ℝ) (hu0 : u 0 = 0) (hv0 : v 0 = 0)
+  (huT : u (T + 1) = u T) (hu : ∀ (j : ℕ), 0 < j → j ≤ T → 0 < u j)
+  (hrec : ∀ j < T, 2 * u (j + 1) - u j - u (j + 2) = lam * u (j + 1)) :
+  lam * ∑ j ∈ Finset.range T, v (j + 1) ^ 2 ≤ ∑ j ∈ Finset.range T, (v (j + 1) - v j) ^ 2
+'Bgs.ShiftedResolution.mixed_poincare_ground_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.mixedSine_pos (T j : ℕ) (hj : 0 < j) (hjt : j ≤ T) : 0 < Bgs.ShiftedResolution.mixedSine T j
+'Bgs.ShiftedResolution.mixedSine_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.mixed_poincare (v : ℕ → ℝ) (T : ℕ) (hv0 : v 0 = 0) :
+  (2 * Real.sin (Bgs.ShiftedResolution.mixedAngle T / 2)) ^ 2 * ∑ j ∈ Finset.range T, v (j + 1) ^ 2 ≤
+    ∑ j ∈ Finset.range T, (v (j + 1) - v j) ^ 2
+'Bgs.ShiftedResolution.mixed_poincare' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.mixed_poincare_backward (v : ℕ → ℝ) (T : ℕ) (hvT : v T = 0) :
+  (2 * Real.sin (Bgs.ShiftedResolution.mixedAngle T / 2)) ^ 2 * ∑ j ∈ Finset.range T, v j ^ 2 ≤
+    ∑ j ∈ Finset.range T, (v (j + 1) - v j) ^ 2
+'Bgs.ShiftedResolution.mixed_poincare_backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.mixedSine_threshold_nonneg (T : ℕ) : 0 ≤ 2 * Real.sin (Bgs.ShiftedResolution.mixedAngle T / 2)
+'Bgs.ShiftedResolution.mixedSine_threshold_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.mixed_clock_coercive.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (v : ℕ → E) (z : ℂ) (T : ℕ) (hz : ‖z‖ = 1) (hvT : v T = 0) :
+  (2 * Real.sin (Bgs.ShiftedResolution.mixedAngle T / 2)) ^ 2 * ∑ j ∈ Finset.range T, ‖v j‖ ^ 2 ≤
+    ∑ j ∈ Finset.range T, ‖v (j + 1) - z • v j‖ ^ 2
+'Bgs.ShiftedResolution.mixed_clock_coercive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.defect_observation_energy.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (D F0 : E →ₗ[ℂ] E) (T : ℕ) (v : E) (hF : ∀ (x : E), ‖F0 x‖ ^ 2 = ‖x‖ ^ 2 - ‖D x‖ ^ 2) :
+  ∑ j ∈ Finset.range T, ‖F0 ((D ^ j) v)‖ ^ 2 = ‖v‖ ^ 2 - ‖(D ^ T) v‖ ^ 2
+'Bgs.ShiftedResolution.defect_observation_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.defect_observation_intertwine.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (D F0 : E →ₗ[ℂ] E) (z : ℂ) (v : E) (j : ℕ) : F0 ((D ^ j) ((D - z • 1) v)) = F0 ((D ^ (j + 1)) v) - z • F0 ((D ^ j) v)
+'Bgs.ShiftedResolution.defect_observation_intertwine' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.exists_defect.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (D : E →ₗ[ℂ] E) (hc : ∀ (v : E), ‖D v‖ ≤ ‖v‖) :
+  ∃ F0, ∀ (x : E), ‖F0 x‖ ^ 2 = ‖x‖ ^ 2 - ‖D x‖ ^ 2
+'Bgs.ShiftedResolution.exists_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.unit_observation_sq.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (D F0 : E →ₗ[ℂ] E) (z : ℂ) (t : ℕ) (v : E) (hz : ‖z‖ = 1) (hF : ∀ (x : E), ‖F0 x‖ ^ 2 = ‖x‖ ^ 2 - ‖D x‖ ^ 2) :
+  (2 * Real.sin (Bgs.ShiftedResolution.mixedAngle (t + 1) / 2)) ^ 2 * (‖v‖ ^ 2 - ‖(D ^ (t + 1)) v‖ ^ 2) ≤
+    (‖(D - z • 1) v‖ + ‖(D ^ (t + 1)) v‖) ^ 2
+'Bgs.ShiftedResolution.unit_observation_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.unit_edge_count.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (D J : E →ₗ[ℂ] E) (z : ℂ) (t : ℕ) (e x : ℝ) (hz : ‖z‖ = 1) (he : 0 ≤ e) (he1 : e ≤ 1)
+  (hx : 0 ≤ x) (hgap : x < 2 * Real.sin (Bgs.ShiftedResolution.mixedAngle (t + 1) / 2) * √(1 - e ^ 2) - e)
+  (hD : ∀ (v : E), ‖D v‖ ≤ ‖v‖) (hJ : ∀ (v : E), ‖(D ^ (t + 1) - J) v‖ ≤ e * ‖v‖) :
+  {i | (D - z • 1).singularValues ↑i ≤ x}.card ≤ Module.finrank ℂ ↥J.range
+'Bgs.ShiftedResolution.unit_edge_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.weighted_low_count.{u_1} {ι : Type u_1} [Fintype ι] (s w : ι → ℝ) (x C : ℝ) (hx : 0 < x)
+  (_hs : ∀ (i : ι), 0 ≤ s i) (hw : ∀ (i : ι), 0 ≤ w i) (hcap : ∀ (i : ι), w i ≤ C) :
+  ∑ i, w i - (∑ i, s i ^ 2 * w i) / x ^ 2 ≤ C * ↑{i | s i ≤ x}.card
+'Bgs.ShiftedResolution.weighted_low_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.finite_frame_count.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F] [FiniteDimensional ℂ F]
+  {ι : Type u_3} [Fintype ι] (A : E →ₗ[ℂ] F) (v : ι → E) (p : ι → ℝ) (x C : ℝ) (hx : 0 < x) (hp : ∀ (i : ι), 0 ≤ p i)
+  (hcap : ∀ (j : Fin (Module.finrank ℂ E)), ∑ i, p i * ‖inner ℂ ((⋯.eigenvectorBasis ⋯) j) (v i)‖ ^ 2 ≤ C) :
+  ∑ i, p i * ‖v i‖ ^ 2 - (∑ i, p i * ‖A (v i)‖ ^ 2) / x ^ 2 ≤ C * ↑{j | A.singularValues ↑j ≤ x}.card
+'Bgs.ShiftedResolution.finite_frame_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.adjoint_norm_bound.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (L : E →ₗ[ℂ] E) (M : ℝ) (_hM : 0 ≤ M) (hL : ∀ (x : E), ‖L x‖ ≤ M * ‖x‖) (x : E) :
+  ‖(LinearMap.adjoint L) x‖ ≤ M * ‖x‖
+'Bgs.ShiftedResolution.adjoint_norm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ShiftedResolution.frame_count_from_bessel.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F] [FiniteDimensional ℂ F]
+  {ι : Type u_3} [Fintype ι] (A : E →ₗ[ℂ] F) (L : E →ₗ[ℂ] E) (g : ι → E) (p : ι → ℝ) (x M : ℝ) (hx : 0 < x) (hM : 0 ≤ M)
+  (hp : ∀ (i : ι), 0 ≤ p i) (hB : ∀ (y : E), ∑ i, p i * ‖inner ℂ y (g i)‖ ^ 2 ≤ ‖y‖ ^ 2)
+  (hL : ∀ (y : E), ‖L y‖ ≤ M * ‖y‖) :
+  ∑ i, p i * ‖L (g i)‖ ^ 2 - (∑ i, p i * ‖A (L (g i))‖ ^ 2) / x ^ 2 ≤ M ^ 2 * ↑{j | A.singularValues ↑j ≤ x}.card
+'Bgs.ShiftedResolution.frame_count_from_bessel' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0

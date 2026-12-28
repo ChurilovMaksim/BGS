@@ -1,7 +1,7 @@
 {
   "schema": "bgs-manuscript-artifact-history-v1",
   "scope": "Historical exact PDF byte parts. Each immutable Git commit is reachable from the verified published editorial branch baseline. Historical source and artifact bytes remain in Git. Only redundant old active-tree copies may be removed; current snapshot remains separate. These are typesetting receipts, not proof certifications.",
-  "verified_public_branch_baseline": "0f5b10d5b647842560ced6008cf5e4923a091b0c",
+  "verified_public_branch_baseline": "fec945c087e7a8505f6aad92badfc5dc80da214b",
   "snapshots": [
     {
       "label": "Reconciled historical audit",
@@ -658,6 +658,32 @@
           "path": "manuscript/artifacts/20261228_editorial_cycle28/BGS_unified.pdf.part03",
           "bytes": 169746,
           "sha256": "468e1036c890ce0a87b42dfe92576aea43e5eb54e4f75b968c049c05765d6bb6"
+        }
+      ]
+    },
+    {
+      "label": "2026-12-28 editorial cycle 29 (verified PDF)",
+      "commit": "fec945c087e7a8505f6aad92badfc5dc80da214b",
+      "tree": "24b0f77362f48cc4ec9636e5667d9abfe3a07fe9",
+      "snapshot_receipt_sha256": "604bfbe2596c84594c63558e74c334734ba9388aae442466bd65bc8a9367a6e4",
+      "page_count": 3223,
+      "pdf_bytes": 19174227,
+      "pdf_sha256": "9e30acf144b682619bed2a8527a49fd3a385c54fea1d428e42f1f0fb7068f07e",
+      "parts": [
+        {
+          "path": "manuscript/artifacts/20261228_editorial_cycle29/BGS_unified.pdf.part01",
+          "bytes": 9500000,
+          "sha256": "6821cfdad5d3302c063f1882b6764ac41d7c89c139a17078c6d33600acfcb772"
+        },
+        {
+          "path": "manuscript/artifacts/20261228_editorial_cycle29/BGS_unified.pdf.part02",
+          "bytes": 9500000,
+          "sha256": "43e7f845d0a042788d718b5cff9bdc876850e6945f39487c1c92de93286c6993"
+        },
+        {
+          "path": "manuscript/artifacts/20261228_editorial_cycle29/BGS_unified.pdf.part03",
+          "bytes": 174227,
+          "sha256": "18034bfeb748b06ebbb9d8a8fc064fd87b0ba33dc1cb5ac50b71b6bf91bed84f"
         }
       ]
     }

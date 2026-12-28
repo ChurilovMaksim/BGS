@@ -748,6 +748,7 @@ import Bgs.HardMonitorJordanMixtureFinite
 import Bgs.JordanRunMixture
 import Bgs.SchurAnnulus
 import Bgs.TaperedRank
+import Bgs.ShiftedResolution
 import Bgs.PinnedCompatibleInterpolation
 import Bgs.RecenteredMarkedInterpolation
 
