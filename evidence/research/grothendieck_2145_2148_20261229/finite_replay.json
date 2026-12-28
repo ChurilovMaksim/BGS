@@ -1,0 +1,386 @@
+{
+  "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "scope": "Independent fresh canonical-source invocations in separate empty directories. These are finite constituent checks, not proofs of asymptotic statements.",
+  "runs": [
+    {
+      "claim": "2145",
+      "source": "computations/verification/verify_coupled_slab_fup_bell.py",
+      "sha256": "350943b3722346c98874dae9893374857ccfb531112b1fe61fec5727e6862704",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"actual_bell_and_coupled_slab_guiding\": [[41, 1e-80, 82, 0.0, 0.2871274], [41, 0.001, 82, 0.0, 0.2871274], [61, 1e-80, 122, 0.0, 0.2871274], [61, 0.001, 122, 0.0, 0.2871274]], \"hard_nonproduct_cyclic_controls\": [5460, 4878, 5, 6], \"proof_sha256\": \"cf52fd9b504827cc83beec6d32460113ba8296e06c7885ccd4377d88a1b81a29\", \"scope\": \"exact finite identities, proper repeated model orbits, actual physical guiding at finite N only; not a proof of FUP or the residual limit\", \"status\": \"PASS\", \"tensor_polarization_complete_connected_nonzero_second\": [480, 468, 462], \"vertical_correction_controls\": [50, 50]}\n"
+    },
+    {
+      "claim": "2145",
+      "source": "computations/verification/verify_coupled_slab_fup_bell.py",
+      "sha256": "350943b3722346c98874dae9893374857ccfb531112b1fe61fec5727e6862704",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2145",
+      "source": "computations/verification/verify_coupled_slab_fup_bell.py",
+      "sha256": "350943b3722346c98874dae9893374857ccfb531112b1fe61fec5727e6862704",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2145",
+      "source": "computations/verification/verify_coupled_slab_fup_bell.py",
+      "sha256": "350943b3722346c98874dae9893374857ccfb531112b1fe61fec5727e6862704",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2145",
+      "source": "computations/verification/verify_coupled_slab_independent.py",
+      "sha256": "507429e3d156c29117834f6e99bbc2e0bddb9ac63b124b149106099f6b16fe00",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"Bell_coordinate_cases\": 15150, \"negative_controls\": 1, \"scope\": \"finite arithmetic, not actual analytic FUP\", \"signed_slice_expansions\": 360, \"status\": \"PASS\"}\n"
+    },
+    {
+      "claim": "2145",
+      "source": "computations/verification/verify_coupled_slab_independent.py",
+      "sha256": "507429e3d156c29117834f6e99bbc2e0bddb9ac63b124b149106099f6b16fe00",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_coupled_slab_independent.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('optimized Python prohibited')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "claim": "2145",
+      "source": "computations/verification/verify_coupled_slab_independent.py",
+      "sha256": "507429e3d156c29117834f6e99bbc2e0bddb9ac63b124b149106099f6b16fe00",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_coupled_slab_independent.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('optimized Python prohibited')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "claim": "2145",
+      "source": "computations/verification/verify_coupled_slab_independent.py",
+      "sha256": "507429e3d156c29117834f6e99bbc2e0bddb9ac63b124b149106099f6b16fe00",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_coupled_slab_independent.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('optimized Python prohibited')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "claim": "2145",
+      "source": "formalization/Bgs/NativeCoupledSlabBellFinite.lean",
+      "sha256": "a23a0909c35a98e34ef00bf5cf3d06750ee318a65b1c70b6eae779be24120352",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": "'Bgs.NativeCoupledSlabBellFinite.unitMul' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCoupledSlabBellFinite.mulZero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCoupledSlabBellFinite.arbitraryUnitaryBellFixed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCoupledSlabBellFinite.exactFixedPowers' depends on axioms: [propext]\n'Bgs.NativeCoupledSlabBellFinite.signedVerticalInclusion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCoupledSlabBellFinite.scalarOutside' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCoupledSlabBellFinite.oneSidedVerticalSlice' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCoupledSlabBellFinite.correctedTelescope' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeCoupledSlabBellFinite.verticalRateTariffs' does not depend on any axioms\n"
+    },
+    {
+      "claim": "2146",
+      "source": "computations/verification/verify_native_covariant_curvature_rectangles.py",
+      "sha256": "044d0e2018b4e85cd8d935299dace5b401c4942ff50f5c84741862719b8240f7",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\n  \"covariance\": {\n    \"covariance_error_upper_bound\": 1e-11,\n    \"mean_commutator_tests\": 96\n  },\n  \"geometry\": {\n    \"noncentral_controls\": 889,\n    \"relative_rectangles\": 480,\n    \"verified_error_bound\": 1e-12\n  },\n  \"scope\": \"finite same-leaf signed connection algebra and projective/adjoint norms; toy smooth ODE Stokes and nonlinear commutator covariance; no native curvature coercivity\",\n  \"source_sha256\": \"b4b0e3b93bbeb9d508931bb1bbc973069a0056581c6d229d6b69b94bdb8faf41\",\n  \"status\": \"PASS\",\n  \"stokes\": {\n    \"nonzero_curvature_controls\": 75,\n    \"quadrature_slack\": 0.0003,\n    \"smooth_ODE_rectangles\": 80\n  }\n}\n"
+    },
+    {
+      "claim": "2146",
+      "source": "computations/verification/verify_native_covariant_curvature_rectangles.py",
+      "sha256": "044d0e2018b4e85cd8d935299dace5b401c4942ff50f5c84741862719b8240f7",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2146",
+      "source": "computations/verification/verify_native_covariant_curvature_rectangles.py",
+      "sha256": "044d0e2018b4e85cd8d935299dace5b401c4942ff50f5c84741862719b8240f7",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2146",
+      "source": "computations/verification/verify_native_covariant_curvature_rectangles.py",
+      "sha256": "044d0e2018b4e85cd8d935299dace5b401c4942ff50f5c84741862719b8240f7",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2146",
+      "source": "computations/verification/verify_native_floquet_covariant_windows.py",
+      "sha256": "9712a2c06ce710c62e993b28a14748969d99d452c9e0d5c2045d70699cf76e9b",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\n  \"native_covariance\": {\n    \"max_error\": 1.6447742189791252e-15,\n    \"relative_covariances\": 168\n  },\n  \"pushforwards\": 2646,\n  \"rough_rectangle\": [\n    {\n      \"n\": 128,\n      \"scaled_fiber_norm\": 1.3601237359115659,\n      \"weak_magnitude\": 0.14061997128985124,\n      \"weak_rectangle_error\": 0.00019369468012309874\n    },\n    {\n      \"n\": 256,\n      \"scaled_fiber_norm\": 1.3388782103781882,\n      \"weak_magnitude\": 0.14064186243645257,\n      \"weak_rectangle_error\": 4.368292196634094e-05\n    },\n    {\n      \"n\": 512,\n      \"scaled_fiber_norm\": 1.328700939500456,\n      \"weak_magnitude\": 0.14064558154690945,\n      \"weak_rectangle_error\": 9.185258696211194e-06\n    }\n  ],\n  \"scope\": \"finite exact kernel pushforward, true relative native chart covariance stress, sinc/dilation finite guards, rough noncommuting connection weak rectangle (toy, not native curvature lower bound)\",\n  \"source_sha256\": \"e9a4ea260edfc160faf51954c6a690922e801aa21c04c9c43b571a3bb9d04338\",\n  \"spectral\": {\n    \"dilation_tests\": 700,\n    \"max_dilation_excess\": 0.0,\n    \"max_integral_error\": 8.948912011419452e-08,\n    \"sinc_checks\": 60\n  },\n  \"status\": \"PASS\"\n}\n"
+    },
+    {
+      "claim": "2146",
+      "source": "computations/verification/verify_native_floquet_covariant_windows.py",
+      "sha256": "9712a2c06ce710c62e993b28a14748969d99d452c9e0d5c2045d70699cf76e9b",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2146",
+      "source": "computations/verification/verify_native_floquet_covariant_windows.py",
+      "sha256": "9712a2c06ce710c62e993b28a14748969d99d452c9e0d5c2045d70699cf76e9b",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2146",
+      "source": "computations/verification/verify_native_floquet_covariant_windows.py",
+      "sha256": "9712a2c06ce710c62e993b28a14748969d99d452c9e0d5c2045d70699cf76e9b",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2146",
+      "source": "computations/verification/verify_native_floquet_windows_independent.py",
+      "sha256": "591bbdf4b74a0b5219fdfd32dcbe4614c08af013305840c815c2e18d46b94c6a",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "PASS exact dual mode dilation 300 sinc spectral windows 140 conditional square lift margins 1323 noncommuting weak rectangles 48 positive convolution log-Lipschitz guards 7\nFinite identity and norm guards, not a native curvature lower bound or full common-generator gap.\n"
+    },
+    {
+      "claim": "2146",
+      "source": "computations/verification/verify_native_floquet_windows_independent.py",
+      "sha256": "591bbdf4b74a0b5219fdfd32dcbe4614c08af013305840c815c2e18d46b94c6a",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_floquet_windows_independent.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2146",
+      "source": "computations/verification/verify_native_floquet_windows_independent.py",
+      "sha256": "591bbdf4b74a0b5219fdfd32dcbe4614c08af013305840c815c2e18d46b94c6a",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_floquet_windows_independent.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2146",
+      "source": "computations/verification/verify_native_floquet_windows_independent.py",
+      "sha256": "591bbdf4b74a0b5219fdfd32dcbe4614c08af013305840c815c2e18d46b94c6a",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_floquet_windows_independent.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2146",
+      "source": "formalization/Bgs/NativeCovariantCurvatureRectanglesFinite.lean",
+      "sha256": "61fd3783714bd48dccd3e331e7892f991f99b99d79526539136e848a8510a299",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": ""
+    },
+    {
+      "claim": "2146",
+      "source": "formalization/Bgs/NativeFloquetCovariantWindowsFinite.lean",
+      "sha256": "a5e572ef525fc7c4dc0f5a4a1ac44d795f2b3c84f50026a4835b3e1b1d6032bb",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": ""
+    },
+    {
+      "claim": "2147",
+      "source": "computations/verification/verify_curvature_nonmeasure_brownian.py",
+      "sha256": "fb7ba37badac9fb7891952aa0c510d7ec0779a82429e122ff67862410e2710a1",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\n  \"brownian_sha256\": \"ba5c830ccc0efb5f4dad7ab94355f025014fe92b3a0e63a3a08202cda6276dcf\",\n  \"claims\": \"finite algebraic and comparator witnesses only; not a computation of actual sigma_N, FCLT, nonmeasure, or Sine2\",\n  \"counts\": {\n    \"balanced_ternary_dissociation\": 384,\n    \"chi_second_fourth_model\": 24,\n    \"cohomology_wrong_sign_negative\": 1,\n    \"complex_character_fourth_moment\": 576,\n    \"dyadic_polar_partition\": 42,\n    \"exact_invariant_curvature_coordinate\": 11,\n    \"finite_modular_alias_negative\": 1,\n    \"forward_centering_is_false_negative\": 1,\n    \"generation_recovers_unit_polar\": 7,\n    \"hyperbolic_integer_inverse\": 528,\n    \"log_annulus_brownian_covariance\": 1681,\n    \"model_gaussian_log_cutoff_l1_coefficient_error\": 172,\n    \"net_signed_bound_not_variation_negative\": 7,\n    \"parabolic_repeated_frequency_negative\": 1,\n    \"polar_good_cell_variation\": 508,\n    \"real_character_fourth_moment\": 576,\n    \"skew_cocycle_composition\": 539,\n    \"skew_conditional_reverse_centering\": 4092,\n    \"stationary_martingale_covariance\": 10,\n    \"two_disjoint_innovation_sides\": 820,\n    \"two_drift_cohomology_orientation\": 11,\n    \"two_sided_exact_endpoint_identity\": 198\n  },\n  \"gaussian_fourier_cutoff_max\": 1.751638449,\n  \"mod41_first_return\": 5,\n  \"nonmeasure_sha256\": \"1f0706bad12ae1be729b0eb96654b5bd0158d6b0b59da00ca5c8a2a7119a9a26\"\n}\n"
+    },
+    {
+      "claim": "2147",
+      "source": "computations/verification/verify_curvature_nonmeasure_brownian.py",
+      "sha256": "fb7ba37badac9fb7891952aa0c510d7ec0779a82429e122ff67862410e2710a1",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_curvature_nonmeasure_brownian.py\", line 5, in <module>\n    raise RuntimeError(\"fail closed: run without -O\")\nRuntimeError: fail closed: run without -O\n"
+    },
+    {
+      "claim": "2147",
+      "source": "computations/verification/verify_curvature_nonmeasure_brownian.py",
+      "sha256": "fb7ba37badac9fb7891952aa0c510d7ec0779a82429e122ff67862410e2710a1",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_curvature_nonmeasure_brownian.py\", line 5, in <module>\n    raise RuntimeError(\"fail closed: run without -O\")\nRuntimeError: fail closed: run without -O\n"
+    },
+    {
+      "claim": "2147",
+      "source": "computations/verification/verify_curvature_nonmeasure_brownian.py",
+      "sha256": "fb7ba37badac9fb7891952aa0c510d7ec0779a82429e122ff67862410e2710a1",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_curvature_nonmeasure_brownian.py\", line 5, in <module>\n    raise RuntimeError(\"fail closed: run without -O\")\nRuntimeError: fail closed: run without -O\n"
+    },
+    {
+      "claim": "2147",
+      "source": "computations/verification/verify_stable_effective_curvature.py",
+      "sha256": "1996827e296cf8e5dd36679cb661db0f987076feacb082b11ae195a171bea5f1",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\n  \"counts\": {\n    \"Casimir_scalar_line_removed_trace\": 8,\n    \"Jensen_exact_covariance_energy\": 60,\n    \"actual_two_ends_asymptotic_invariance\": 2992,\n    \"bilateral_Green_Kubo_and_covariance_dual\": 11,\n    \"dimension_free_fourth_block_control\": 18,\n    \"energy_trace_variance_from_scalar_base\": 18,\n    \"invariant_weight_stationarity\": 11,\n    \"martingale_Pd_zero\": 33,\n    \"normalized_Casimir_on_every_matrix_unit\": 400,\n    \"positive_mass_from_fourth_moment\": 18,\n    \"residual_horizon_Cauchy\": 70,\n    \"same_space_recovery_after_initial_word\": 40,\n    \"two_direction_central_loss_window\": 35,\n    \"zero_variance_coboundary_negative\": 11\n  },\n  \"scope\": \"finite kernels and explicit comparators only, not a numerical evaluation of actual sigma_N or effective asymptotic constants\",\n  \"sources\": [\n    \"c49034de7367db24dcff2bd0774ccce7f373dfa5886ca78d063441ea9bda534b\",\n    \"d8951978f5d8c7dcd4244ad1d28d4c5985cbc1e825bbea317217744f45716914\"\n  ]\n}\n"
+    },
+    {
+      "claim": "2147",
+      "source": "computations/verification/verify_stable_effective_curvature.py",
+      "sha256": "1996827e296cf8e5dd36679cb661db0f987076feacb082b11ae195a171bea5f1",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_stable_effective_curvature.py\", line 4, in <module>\n    if not __debug__: raise RuntimeError(\"fail closed: run without -O\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: fail closed: run without -O\n"
+    },
+    {
+      "claim": "2147",
+      "source": "computations/verification/verify_stable_effective_curvature.py",
+      "sha256": "1996827e296cf8e5dd36679cb661db0f987076feacb082b11ae195a171bea5f1",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_stable_effective_curvature.py\", line 4, in <module>\n    if not __debug__: raise RuntimeError(\"fail closed: run without -O\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: fail closed: run without -O\n"
+    },
+    {
+      "claim": "2147",
+      "source": "computations/verification/verify_stable_effective_curvature.py",
+      "sha256": "1996827e296cf8e5dd36679cb661db0f987076feacb082b11ae195a171bea5f1",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_stable_effective_curvature.py\", line 4, in <module>\n    if not __debug__: raise RuntimeError(\"fail closed: run without -O\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: fail closed: run without -O\n"
+    },
+    {
+      "claim": "2147",
+      "source": "formalization/Bgs/NativeCurvatureBrownianFinite.lean",
+      "sha256": "8aa198ec553d6b6a90eda13c4dd570e1010e80ea784d9cd27d21528e685e3df0",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": ""
+    },
+    {
+      "claim": "2147",
+      "source": "formalization/Bgs/NativeStableEffectiveCurvatureFinite.lean",
+      "sha256": "02bfb2a36ad311bd4ac60b6aca66f7d86499722933d16cf846bf3f49892b5309",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": ""
+    },
+    {
+      "claim": "2148",
+      "source": "computations/verification/verify_stable_effective_curvature.py",
+      "sha256": "1996827e296cf8e5dd36679cb661db0f987076feacb082b11ae195a171bea5f1",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\n  \"counts\": {\n    \"Casimir_scalar_line_removed_trace\": 8,\n    \"Jensen_exact_covariance_energy\": 60,\n    \"actual_two_ends_asymptotic_invariance\": 2992,\n    \"bilateral_Green_Kubo_and_covariance_dual\": 11,\n    \"dimension_free_fourth_block_control\": 18,\n    \"energy_trace_variance_from_scalar_base\": 18,\n    \"invariant_weight_stationarity\": 11,\n    \"martingale_Pd_zero\": 33,\n    \"normalized_Casimir_on_every_matrix_unit\": 400,\n    \"positive_mass_from_fourth_moment\": 18,\n    \"residual_horizon_Cauchy\": 70,\n    \"same_space_recovery_after_initial_word\": 40,\n    \"two_direction_central_loss_window\": 35,\n    \"zero_variance_coboundary_negative\": 11\n  },\n  \"scope\": \"finite kernels and explicit comparators only, not a numerical evaluation of actual sigma_N or effective asymptotic constants\",\n  \"sources\": [\n    \"c49034de7367db24dcff2bd0774ccce7f373dfa5886ca78d063441ea9bda534b\",\n    \"d8951978f5d8c7dcd4244ad1d28d4c5985cbc1e825bbea317217744f45716914\"\n  ]\n}\n"
+    },
+    {
+      "claim": "2148",
+      "source": "computations/verification/verify_stable_effective_curvature.py",
+      "sha256": "1996827e296cf8e5dd36679cb661db0f987076feacb082b11ae195a171bea5f1",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_stable_effective_curvature.py\", line 4, in <module>\n    if not __debug__: raise RuntimeError(\"fail closed: run without -O\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: fail closed: run without -O\n"
+    },
+    {
+      "claim": "2148",
+      "source": "computations/verification/verify_stable_effective_curvature.py",
+      "sha256": "1996827e296cf8e5dd36679cb661db0f987076feacb082b11ae195a171bea5f1",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_stable_effective_curvature.py\", line 4, in <module>\n    if not __debug__: raise RuntimeError(\"fail closed: run without -O\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: fail closed: run without -O\n"
+    },
+    {
+      "claim": "2148",
+      "source": "computations/verification/verify_stable_effective_curvature.py",
+      "sha256": "1996827e296cf8e5dd36679cb661db0f987076feacb082b11ae195a171bea5f1",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_stable_effective_curvature.py\", line 4, in <module>\n    if not __debug__: raise RuntimeError(\"fail closed: run without -O\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: fail closed: run without -O\n"
+    },
+    {
+      "claim": "2148",
+      "source": "computations/verification/verify_actual_literal_twist_derivatives.py",
+      "sha256": "f7c84e322a2934bb9883a64cfbbea40bd5ad0d2a3d7da6c6a299887b4a0c66d4",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\n  \"N\": 41,\n  \"literal_raw_tridiagonal_max_error\": 4.3882447044513335e-15,\n  \"raw_entries_checked\": 1681,\n  \"tau\": \"10^-80\",\n  \"native_modes\": 32,\n  \"ordinary_half_translation_negative_max_abs\": 0.01527177319803219,\n  \"normalized_generator_derivative_HS_relative_replay_error\": 5.334790413797545e-16,\n  \"sum_j_squared_g2\": \"3196569/160000\",\n  \"sum_b_squared_g2\": \"9/80000\",\n  \"mixed_moment\": \"0\",\n  \"l1_coefficient_majorant\": \"593/500\",\n  \"Duhamel_relative_error_bound_scaled_true_kick_first_derivative\": \"<1e-77\",\n  \"scope\": \"genuine finite literal translated kick and twist generators; does not numerically estimate the asymptotic variance or test the radial CLT\"\n}\n"
+    },
+    {
+      "claim": "2148",
+      "source": "computations/verification/verify_actual_literal_twist_derivatives.py",
+      "sha256": "f7c84e322a2934bb9883a64cfbbea40bd5ad0d2a3d7da6c6a299887b4a0c66d4",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_actual_literal_twist_derivatives.py\", line 6, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2148",
+      "source": "computations/verification/verify_actual_literal_twist_derivatives.py",
+      "sha256": "f7c84e322a2934bb9883a64cfbbea40bd5ad0d2a3d7da6c6a299887b4a0c66d4",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_actual_literal_twist_derivatives.py\", line 6, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2148",
+      "source": "computations/verification/verify_actual_literal_twist_derivatives.py",
+      "sha256": "f7c84e322a2934bb9883a64cfbbea40bd5ad0d2a3d7da6c6a299887b4a0c66d4",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_actual_literal_twist_derivatives.py\", line 6, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2148",
+      "source": "formalization/Bgs/NativeStableEffectiveCurvatureFinite.lean",
+      "sha256": "02bfb2a36ad311bd4ac60b6aca66f7d86499722933d16cf846bf3f49892b5309",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": ""
+    }
+  ],
+  "row_invocations": 42,
+  "distinct_source_modes": 37
+}

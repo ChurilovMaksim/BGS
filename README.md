@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2081 registered claims; latest TRACE: BGS-TRACE-2144.**
-Proved at stated scope: 2010; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2085 registered claims; latest TRACE: BGS-TRACE-2148.**
+Proved at stated scope: 2014; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,10 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2148](mathematics/fixed-map/registration_trace_2148.md) | Actual polylogarithmic one-adjoint future transfer mixing and effective curvature fluctuation mass | proved |
+| [BGS-TRACE-2147](mathematics/fixed-map/registration_trace_2147.md) | Non-Radon curvature, intrinsic Brownian log-resolution law and stable local Casimir energy | proved |
+| [BGS-TRACE-2146](mathematics/fixed-map/registration_trace_2146.md) | Recovered actual long-leaf Floquet covariant spectral windows and quantitative contractible curvature | proved |
+| [BGS-TRACE-2145](mathematics/fixed-map/registration_trace_2145.md) | Nonseparable two-body actual W6 slab FUP and exact Bell obstruction | proved |
 | [BGS-TRACE-2144](mathematics/fixed-map/registration_trace_2144.md) | All-shore sparse geometric networks and exact charge-resolved double forests | proved |
 | [BGS-TRACE-2143](mathematics/fixed-map/registration_trace_2143.md) | Complete literal W6 ordered logarithmic-block defect calendars | proved |
 | [BGS-TRACE-2142](mathematics/fixed-map/registration_trace_2142.md) | Exact absorption or transparent rank-N packet dichotomy for arbitrary compact finite-alphabet subshifts | proved |
@@ -140,10 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2135](mathematics/fixed-map/registration_trace_2135.md) | Inverse-polylogarithmic entropy production for arbitrary ragged projective routing | proved |
 | [BGS-TRACE-2134](mathematics/fixed-map/registration_trace_2134.md) | Buffered mutual-encounter localization of the complete literal signed W6 pair sum | proved |
 | [BGS-TRACE-2133](mathematics/fixed-map/registration_trace_2133.md) | Exponential cancellation of a fixed hard locally maximal shore in the literal signed W6 sum | proved |
-| [BGS-TRACE-2132](mathematics/fixed-map/registration_trace_2132.md) | Quantitative escape of the native winding ensemble from all proper closed projective subgroups | proved |
-| [BGS-TRACE-2131](mathematics/fixed-map/registration_trace_2131.md) | Global long-leaf almost-parallel sections from a near-extremal native broad holonomy comparison | proved |
-| [BGS-TRACE-2130](mathematics/fixed-map/registration_trace_2130.md) | Analytically marked complete signed deletion of low-hit long singleton shores in the literal W6 germ | proved |
-| [BGS-TRACE-2129](mathematics/fixed-map/registration_trace_2129.md) | Native two-anchor Bott obstruction to arbitrary tensor factors and amplified singular-rank escape | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

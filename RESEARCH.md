@@ -1,5 +1,7 @@
 # BGS research brief
 
+A genuine coupled W6 slab estimate and three scoped physical curvature results. Proper-projection, representation and order-of-limits restrictions remain essential; neither the open signed residual nor full BGS/Sine₂ convergence is evaluated.
+
 Four scoped developments constrain correlated signed W6 itineraries and the chronological packet cocycle. The sparse geometric and arithmetic cancellations do not imply the remaining physical signed value or Sine₂ convergence.
 
 Six scoped results on winding-measurement dispersion, signed W6 logarithmic-arc and coloured-histogram localization, and a separate nonnative countermodel. The unmarked physical signed correction and fixed-map BGS/Sine₂ convergence remain open.

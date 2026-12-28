@@ -546,6 +546,12 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'verify_native_subshift_transparent_split',
     'verify_subshift_split_independent',
     'verify_joint_charge_network_independent',
+    # Reviewed TRACE2145--2148 standalone checks.
+    'verify_actual_literal_twist_derivatives',
+    'verify_coupled_slab_independent',
+    'verify_curvature_nonmeasure_brownian',
+    'verify_native_floquet_windows_independent',
+    'verify_stable_effective_curvature',
 })
 
 

@@ -164,6 +164,8 @@ WINDING_W6_TEX = "manuscript/unified_sections/winding_w6_2135_2140.tex"
 WINDING_W6_RANGE = frozenset(range(2135, 2141))
 ITINERARY_W6_TEX = "manuscript/unified_sections/w6_itinerary_networks_2141_2144.tex"
 ITINERARY_W6_RANGE = frozenset(range(2141, 2145))
+CURVATURE_W6_TEX = "manuscript/unified_sections/coupled_w6_curvature_2145_2148.tex"
+CURVATURE_W6_RANGE = frozenset(range(2145, 2149))
 
 
 def winding_w6_anchors(root: Path, previous: str = FRONTIER_TEX, chapter: str = WINDING_W6_TEX) -> set[int]:
@@ -186,6 +188,7 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
     numbers = inline_trace_numbers((ROOT / FRONTIER_TEX).read_text(encoding="utf-8"))
     winding_numbers = None
     itinerary_numbers = None
+    curvature_numbers = None
     for cid, row in claims.items():
         if not cid.startswith("BGS-TRACE-") or row["state"] != "proved":
             continue
@@ -204,6 +207,16 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
                 itinerary_numbers = winding_w6_anchors(ROOT, WINDING_W6_TEX, ITINERARY_W6_TEX)
             if ITINERARY_W6_TEX not in row["manuscript"] or i not in itinerary_numbers:
                 fail(f"{cid}: reviewed W6 itinerary chapter lacks its own inline manuscript anchor")
+            continue
+        if i in CURVATURE_W6_RANGE:
+            if curvature_numbers is None:
+                if winding_numbers is None:
+                    winding_numbers = winding_w6_anchors(ROOT)
+                if itinerary_numbers is None:
+                    itinerary_numbers = winding_w6_anchors(ROOT, WINDING_W6_TEX, ITINERARY_W6_TEX)
+                curvature_numbers = winding_w6_anchors(ROOT, ITINERARY_W6_TEX, CURVATURE_W6_TEX)
+            if CURVATURE_W6_TEX not in row["manuscript"] or i not in curvature_numbers:
+                fail(f"{cid}: reviewed coupled slab and curvature chapter lacks its own inline manuscript anchor")
             continue
         if i >= FRONTIER_START and (FRONTIER_TEX not in row["manuscript"] or i not in numbers):
             fail(f"{cid}: proved recent frontier claim lacks an inline manuscript anchor")

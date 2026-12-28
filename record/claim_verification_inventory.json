@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "2c3af61452ef75e7a41d0a6267e6374ae31b3073",
+  "source_blob_sha": "3231802491bb2cf3481e74fbdd2ebb93b572c21c",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -82021,6 +82021,167 @@
         "evidence": 6,
         "verifiers": 3,
         "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2145",
+      "title": "Nonseparable two-body actual W6 slab FUP and exact Bell obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Common first-leg slab at bounded gaps; general joint analytic symbols on M×M; hard locally maximal invariant sets with one proper projection, full literal signed and distinct/radical sectors. Bell counterexample to arbitrary product holes; no full-projection deletion. The Bell obstruction is a legitimate counterexample to the proposed abstract unrestricted joint-hole inference only.",
+      "evidence": [
+        "evidence/research/grothendieck_2145_2148_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2145_2148_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2145_2148_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2145_2148_20261229/audits/2145/audit_cf52fd9b_coupled_slab_fup.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_coupled_slab_fup_bell.py",
+        "computations/verification/verify_coupled_slab_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCoupledSlabBellFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2146",
+      "title": "Recovered actual long-leaf Floquet covariant spectral windows and quantitative contractible curvature",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Prior exact Neumann stage25 sources; actual generators, same-section spectral filtering, genuine noncentral rectangles and curvature distribution lower in one-adjoint. No full balanced gap or BGS. The rectangular mass and spectral-window estimates are on the projective one-adjoint system and do not give a four-leg gap.",
+      "evidence": [
+        "evidence/research/grothendieck_2145_2148_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2145_2148_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2145_2148_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2145_2148_20261229/audits/2146/independent_long_leaf_floquet_and_covariant_windows_audit.md",
+        "evidence/research/grothendieck_2145_2148_20261229/audits/2146/independent_native_floquet_covariant_windows_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_covariant_curvature_rectangles.py",
+        "computations/verification/verify_native_floquet_covariant_windows.py",
+        "computations/verification/verify_native_floquet_windows_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCovariantCurvatureRectanglesFinite.lean",
+        "formalization/Bgs/NativeFloquetCovariantWindowsFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 3,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2147",
+      "title": "Non-Radon curvature, intrinsic Brownian log-resolution law and stable local Casimir energy",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Actual fixed-N native stable/unstable adjoint curvature, all nontrivial balanced representations; √log growth, Gaussian/Brownian and local direction nonmeasure, exact intrinsic Casimir. No uniform large-N full gap. Dimension is fixed before sending the smoothing aperture to zero; uniform large-N or every balanced-degree estimates are not inferred.",
+      "evidence": [
+        "evidence/research/grothendieck_2145_2148_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2145_2148_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2145_2148_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2145_2148_20261229/exact-path-rebind.md",
+        "evidence/research/grothendieck_2145_2148_20261229/audits/2147/audit_1f0706ba_native_curvature_nonmeasure.md",
+        "evidence/research/grothendieck_2145_2148_20261229/audits/2147/audit_ba5c830c_brownian_log_curvature.md",
+        "evidence/research/grothendieck_2145_2148_20261229/audits/2147/audit_brownian_curvature.md",
+        "evidence/research/grothendieck_2145_2148_20261229/audits/2147/audit_c49034de_d8951978_curvature_and_holonomy.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_curvature_nonmeasure_brownian.py",
+        "computations/verification/verify_stable_effective_curvature.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCurvatureBrownianFinite.lean",
+        "formalization/Bgs/NativeStableEffectiveCurvatureFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 8,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2148",
+      "title": "Actual polylogarithmic one-adjoint future transfer mixing and effective curvature fluctuation mass",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Unconditional uniform log²-time true Hölder one-adjoint mixing; v_N≥c/(R²L³), explicit ultrafine radial growth threshold R²L⁸; conditional for higher representations, no universal spectral gap. The physical adjoint result is unconditional at its specified polylogarithmic clock. The stated higher-representation version requires its own spectral input.",
+      "evidence": [
+        "evidence/research/grothendieck_2145_2148_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2145_2148_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2145_2148_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2145_2148_20261229/exact-path-rebind.md",
+        "evidence/research/grothendieck_2145_2148_20261229/audits/2148/audit_c49034de_d8951978_curvature_and_holonomy.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_stable_effective_curvature.py",
+        "computations/verification/verify_actual_literal_twist_derivatives.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeStableEffectiveCurvatureFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 1
       },
       "methods": [
         "analytic_proof",

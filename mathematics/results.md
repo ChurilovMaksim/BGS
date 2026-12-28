@@ -1279,7 +1279,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2081 registered claims: 2010 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2085 registered claims: 2014 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1446,7 +1446,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1971 claims)
+### TRACE family (1975 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3421,5 +3421,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2142` | **PROVED** | Exact absorption or transparent rank-N packet dichotomy for arbitrary compact finite-alphabet subshifts |
 | `BGS-TRACE-2143` | **PROVED** | Complete literal W6 ordered logarithmic-block defect calendars |
 | `BGS-TRACE-2144` | **PROVED** | All-shore sparse geometric networks and exact charge-resolved double forests |
+| `BGS-TRACE-2145` | **PROVED** | Nonseparable two-body actual W6 slab FUP and exact Bell obstruction |
+| `BGS-TRACE-2146` | **PROVED** | Recovered actual long-leaf Floquet covariant spectral windows and quantitative contractible curvature |
+| `BGS-TRACE-2147` | **PROVED** | Non-Radon curvature, intrinsic Brownian log-resolution law and stable local Casimir energy |
+| `BGS-TRACE-2148` | **PROVED** | Actual polylogarithmic one-adjoint future transfer mixing and effective curvature fluctuation mass |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
