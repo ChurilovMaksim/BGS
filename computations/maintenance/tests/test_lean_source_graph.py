@@ -65,6 +65,49 @@ class LeanSourceGraphTests(unittest.TestCase):
             with self.assertRaisesRegex(SystemExit, "missing or out-of-tree"):
                 registry.active_lean_paths(root)
 
+    def test_symlinked_imports_fail_closed_for_all_consumers(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            base = self.make_tree(root)
+            target = base / "Bgs/Second.lean"
+            target.unlink()
+            internal = base / "Bgs/Internal.lean"
+            external = root / "Outside.lean"
+            for other in (internal, external):
+                other.write_text("import Mathlib\n")
+                target.symlink_to(other)
+                message = r"^missing or out-of-tree active Lean import: Bgs\.Second$"
+                with self.assertRaisesRegex(source.LeanSourceError, message):
+                    source.active_lean_paths(root)
+                with self.assertRaisesRegex(SystemExit, r"^scientific-registry-audit: " + message[1:]):
+                    registry.active_lean_paths(root)
+                with patch.object(repository, "ROOT", root):
+                    with self.assertRaisesRegex(RuntimeError, message):
+                        repository.check_lean_coverage()
+                with self.assertRaisesRegex(source.LeanSourceError, message):
+                    render_results.lean_stats(root)
+                target.unlink()
+
+    def test_top_level_formalization_symlink_fails_closed(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            top = Path(tmp)
+            root = top / "repo"
+            root.mkdir()
+            external = top / "outside"
+            external.mkdir()
+            (external / "Bgs.lean").write_text("import Mathlib\n")
+            (root / "formalization").symlink_to(external, target_is_directory=True)
+            message = r"^missing or symlinked formalization source directory$"
+            with self.assertRaisesRegex(source.LeanSourceError, message):
+                source.active_lean_paths(root)
+            with self.assertRaisesRegex(SystemExit, r"^scientific-registry-audit: " + message[1:]):
+                registry.active_lean_paths(root)
+            with patch.object(repository, "ROOT", root):
+                with self.assertRaisesRegex(RuntimeError, message):
+                    repository.check_lean_coverage()
+            with self.assertRaisesRegex(source.LeanSourceError, message):
+                render_results.lean_stats(root)
+
     def test_explicit_admissions_and_comments(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

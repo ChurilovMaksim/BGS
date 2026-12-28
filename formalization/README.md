@@ -86,6 +86,11 @@ replaces another native evaluation by the exact linear-form bijection and produc
 level count modulo 199. All six propositions remain unchanged; the orbit count
 still has its disclosed native trust boundary.
 
+The [cycle-nineteen torus orbit-count proof](../record/audits/editorial_review_cycle19_20261228/lean_gate/torus-orbit-count-kernel-receipt.json)
+completes the exact finite nonzero-level orbit partition in the original code.
+All six TorusLevelSets propositions now have only ordinary kernel axioms
+or are axiom-free; the remaining native-evaluation sites are in other modules.
+
 The historical source census contained 128 `native_decide` invocations in
 38 files; these have a native-evaluation trust boundary distinct from
 ordinary kernel-reduced proofs. The current [generated tally](../RESULTS.md)

@@ -114,7 +114,9 @@ def local_imports(text: str) -> set[str]:
 
 
 def active_lean_paths(root: Path) -> set[Path]:
-    base = (root / "formalization").resolve()
+    base = root.resolve() / "formalization"
+    if base.resolve() != base or not base.is_dir():
+        raise LeanSourceError("missing or symlinked formalization source directory")
     seen: set[str] = set()
     stack: set[str] = set()
     paths: set[Path] = set()

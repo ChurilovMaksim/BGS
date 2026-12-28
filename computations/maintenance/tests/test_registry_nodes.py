@@ -138,7 +138,8 @@ class RegistryNodesTests(unittest.TestCase):
                     audit.check_lean_coverage()
                 (nested / 'Orphan.lean').unlink()
                 (nested / 'Example.lean').unlink()
-                with self.assertRaisesRegex(RuntimeError, 'missing active Lean import'):
+                with self.assertRaisesRegex(RuntimeError,
+                        r'^missing or out-of-tree active Lean import: Bgs\.Mathlib\.Example$'):
                     audit.check_lean_coverage()
 
 if __name__ == '__main__':
