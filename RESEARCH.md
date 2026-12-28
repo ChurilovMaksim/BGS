@@ -1,5 +1,7 @@
 # BGS research brief
 
+Uniform ordinary winding boxes of the actual physical holonomies give a bounded-test covariance estimate and a full traceless Hilbert–Schmidt channel gap. A reusable logarithmic library of true loops yields independent products reconstructing the full signed canonical sum by a shared-pulse echo without evaluating it. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
 The native spectral-gap statistic has an unavoidable two-sign contribution on a hypothetical plateau and a stable short-clock majorant obstruction. Separately, the full compatible trace energy is asymptotically uniform on near-critical localized twist rectangles. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
 
 Three results give genuine high-moment savings and tilted tails across all compatible boundary characters, and quantitative actual Heisenberg-clock mixing for a growing low-digit physical quantum channel. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.

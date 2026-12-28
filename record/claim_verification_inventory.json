@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "77880b318620c006d77c198d78634a7226b032b6",
+  "source_blob_sha": "4dbfa2ba6c605318cc6a5c47fe3fcd75df3b1d81",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -81008,6 +81008,92 @@
       ],
       "formalization": [
         "formalization/Bgs/NativeAdaptiveRelativeBlochApertureFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 3,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261228"
+    },
+    {
+      "id": "BGS-TRACE-2121",
+      "title": "Deterministic bounded-matrix depolarization in near-critical ordinary winding boxes of the native holonomies",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "boundary": "Uniform counting in the entire winding square of radius R=floor(b_N N^K), K=1+10^(−62), for b_N→∞ of at most polynomial growth, gives asymptotically isotropic ordinary trace covariances for all bounded physical matrix tests. Its conjugation channel tends to the scalar depolarizer from operator norm to normalized trace norm. At fixed positive inflation the fraction of true windings almost commuting with both elementary Weyls is at most C(s+1/N)². No diamond norm, Hilbert–Schmidt Gram norm, single-twist trace, or microscopic BGS limit follows.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_9/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_9/reviews/inverse/near_critical_holonomy_box_depolarizing_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_9/reviews/primitive/independent_near_critical_holonomy_box_depolarization_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_9/reviews/spectral/independent_near_critical_holonomy_depolarization_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_9/source_specific_gate_bindings.json",
+        "evidence/research/neumann_20261228_frontier_wave_9/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_9/2121_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_9/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_near_critical_ordinary_holonomy_box_depolarization.py",
+        "computations/verification/verify_uniform_holonomy_box_dual_twirl_independent.py",
+        "computations/verification/verify_independent_near_critical_holonomy_box.py",
+        "computations/verification/verify_near_critical_holonomy_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeNearCriticalHolonomyBoxDepolarizationFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 8,
+        "verifiers": 4,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261228"
+    },
+    {
+      "id": "BGS-TRACE-2122",
+      "title": "Hilbert–Schmidt mixing and a logarithmic library of true near-critical winding loops",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "boundary": "The ordinary winding conjugation channel contracts the entire traceless Hilbert–Schmidt space. A reusable O(log N) library of distinct true windings yields, with high probability, a contraction by 1/2. Independent products from a successful library approximate a complete first-moment unitary design and reconstruct the full physical signed clock sum by a shared-pulse echo with polynomially small error. They do not determine its value or give a tensor 2-design, a single-loop law, or the unmarked BGS limit.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_9/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_9/reviews/inverse/holonomy_hs_gap_sparse_library_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_9/reviews/spectral/independent_near_critical_holonomy_hs_gap_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_9/source_specific_gate_bindings.json",
+        "evidence/research/neumann_20261228_frontier_wave_9/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_9/2122_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_9/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_near_critical_holonomy_hs_gap_and_log_library.py",
+        "computations/verification/verify_holonomy_hs_gap_and_sparse_library_independent.py",
+        "computations/verification/verify_hs_expander_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeHolonomyHSGapLogLibraryFinite.lean"
       ],
       "receipt_counts": {
         "evidence": 7,

@@ -1,5 +1,12 @@
 # Claim ledger
 
+## 2026-12-28: Near-critical ordinary winding covariance and Hilbert–Schmidt expansion of actual holonomies (TRACE2121–2122)
+
+- **BGS-TRACE-2121 (proved in the stated scope):** [Deterministic bounded-matrix depolarization in near-critical ordinary winding boxes of the native holonomies](../mathematics/fixed-map/registration_trace_2121.md). Uniform counting in the entire winding square of radius R=floor(b_N N^K), K=1+10^(−62), for b_N→∞ of at most polynomial growth, gives asymptotically isotropic ordinary trace covariances for all bounded physical matrix tests. Its conjugation channel tends to the scalar depolarizer from operator norm to normalized trace norm. At fixed positive inflation the fraction of true windings almost commuting with both elementary Weyls is at most C(s+1/N)². No diamond norm, Hilbert–Schmidt Gram norm, single-twist trace, or microscopic BGS limit follows.
+- **BGS-TRACE-2122 (proved in the stated scope):** [Hilbert–Schmidt mixing and a logarithmic library of true near-critical winding loops](../mathematics/fixed-map/registration_trace_2122.md). The ordinary winding conjugation channel contracts the entire traceless Hilbert–Schmidt space. A reusable O(log N) library of distinct true windings yields, with high probability, a contraction by 1/2. Independent products from a successful library approximate a complete first-moment unitary design and reconstruct the full physical signed clock sum by a shared-pulse echo with polynomially small error. They do not determine its value or give a tensor 2-design, a single-loop law, or the unmarked BGS limit.
+
+The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
 ## 2026-12-28: Signed spectral-gap variation and near-critical compatible scalar energy (TRACE2119–2120)
 
 - **BGS-TRACE-2119 (proved in the stated scope):** [Signed variation of the native eigenphase statistic and the cost of stable short-clock majorization](../mathematics/fixed-map/registration_trace_2119.md). For every physical circle spectrum the variation has a lower certificate T_N≥8. On any subsequence with the still-unproved plateau V_N→8/3, both off-label sign magnitudes are at least 8/3−o(1). A real L-Lipschitz majorant required only on the off-label gaps costs at least cN/(1+L)−C; L=o(N) cannot give a bounded one-sided certificate. The even two-crystal comparison concerns sharpness, not the native sequence.

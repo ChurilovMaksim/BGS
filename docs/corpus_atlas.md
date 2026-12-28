@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2527 maintained proof notes; 10 topic views; 2057 core claim IDs.**
+**2531 maintained proof notes; 10 topic views; 2059 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1986 |
+| proved | 1988 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2325 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2329 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -1060,6 +1060,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Alternating pure inverse-rail words at exact depth nine](../mathematics/fixed-map/native_n34_sixth_parallel_pure7_depth9.md) | `BGS-TRACE-1014` (proved) |
 | [The nonalternating pure inverse pair at exact depth nine](../mathematics/fixed-map/native_n34_sixth_parallel_pure7_depth9_nonalternating.md) | Consult proof and full ledger |
 | [Near-balanced local Weyl covariance and a polynomial tight holonomy frame](../mathematics/fixed-map/native_near_balanced_local_weyl_covariance_and_polynomial_holonomy_frame.md) | `BGS-TRACE-1255` (proved) |
+| [A dimension-free Hilbert–Schmidt mixing bound and a logarithmic library of true near-critical winding loops](../mathematics/fixed-map/native_near_critical_holonomy_hilbert_schmidt_gap_and_logarithmic_library.md) | Consult proof and full ledger |
+| [Deterministic near-critical depolarization in the full ordinary winding box of the native holonomies](../mathematics/fixed-map/native_near_critical_ordinary_holonomy_box_depolarization.md) | Consult proof and full ledger |
 | [Actual near-critical unstable tilt: signed trace bound and the remaining unitary threshold](../mathematics/fixed-map/native_nearcritical_unstable_tilt_signed_trace.md) | `BGS-TRACE-1135` (proved) |
 | [A microscopic all-date Poisson law inside genuine negative nonrotation interference of the unmarked map](../mathematics/fixed-map/native_negative_force_hit_process_and_microscopic_rotation_intensity.md) | Consult proof and full ledger |
 | [Exponential positive mass and forced negative compensation in the same growing true transposition mask](../mathematics/fixed-map/native_nested_transposition_exponential_signed_compensation.md) | `BGS-TRACE-1498` (proved) |
@@ -2275,6 +2277,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2118: Complete physical digit-channel mixing, all-coset Weyl energy and a polynomial HS register](../mathematics/fixed-map/registration_trace_2118.md) | `BGS-TRACE-2118` (proved) |
 | [BGS-TRACE-2119: Signed variation of the native eigenphase statistic and the cost of stable short-clock majorization](../mathematics/fixed-map/registration_trace_2119.md) | `BGS-TRACE-2119` (proved) |
 | [BGS-TRACE-2120: The true compatible scalar energy is equidistributed on near-critical balanced Bloch rectangles](../mathematics/fixed-map/registration_trace_2120.md) | `BGS-TRACE-2120` (proved) |
+| [BGS-TRACE-2121: Deterministic bounded-matrix depolarization in near-critical ordinary winding boxes of the native holonomies](../mathematics/fixed-map/registration_trace_2121.md) | `BGS-TRACE-2121` (proved) |
+| [BGS-TRACE-2122: Hilbert–Schmidt mixing and a logarithmic library of true near-critical winding loops](../mathematics/fixed-map/registration_trace_2122.md) | `BGS-TRACE-2122` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |

@@ -1160,3 +1160,6 @@ import Bgs.PolynomialDigitNeutralSieveFinite
 
 import Bgs.NativeAdaptiveRelativeBlochApertureFinite
 import Bgs.NativeCanonicalSignedGapBarrierFinite
+
+import Bgs.NativeHolonomyHSGapLogLibraryFinite
+import Bgs.NativeNearCriticalHolonomyBoxDepolarizationFinite
