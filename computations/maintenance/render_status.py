@@ -278,13 +278,30 @@ def render_manuscript_readme(path: Path) -> str:
     receipt = load(receipt_path)
     def digest(p: Path) -> str:
         return hashlib.sha256(p.read_bytes()).hexdigest()
-    pdf_hash = digest(pdf)
+    chunked = receipt.get("artifact_storage") == "exact_byte_parts_v1"
+    if chunked:
+        # Transport limit: the current PDF is deposited as exact byte parts;
+        # verify every part and the aggregate artifact, never the older direct PDF.
+        try:
+            from .manuscript_pdf_parts import verify_parts
+        except ImportError:
+            from manuscript_pdf_parts import verify_parts
+        try:
+            pdf_hash, pdf_bytes = verify_parts(ROOT, receipt)
+        except (ValueError, OSError, TypeError) as exc:
+            raise SystemExit(f"invalid chunked manuscript artifact: {exc}") from exc
+    else:
+        pdf_hash, pdf_bytes = digest(pdf), pdf.stat().st_size
     matched = (receipt.get("status") == "PASS" and receipt.get("sources_unchanged") is True
                and receipt.get("forbidden_warnings") == []
                and receipt.get("pdf_sha256") == pdf_hash
-               and receipt.get("pdf_bytes") == pdf.stat().st_size
+               and receipt.get("pdf_bytes") == pdf_bytes
                and type(receipt.get("page_count")) is int and receipt["page_count"] > 0)
-    lines = [MANUSCRIPT_BEGIN, "", "## Checked-in PDF", ""]
+    lines = [MANUSCRIPT_BEGIN, "", "## Checked-in PDF artifact", ""]
+    if chunked:
+        lines += ["The full current PDF is stored as verified exact byte parts because the Git connector has a request-size limit. The direct `BGS_unified.pdf` is the previous historical snapshot, not this build.", "", "Reconstruct the identical PDF with `python computations/maintenance/manuscript_pdf_parts.py --output BGS_unified_current.pdf` from the repository root.", ""]
+        lines += [f"- [{Path(part['path']).name}]({Path(part['path']).relative_to('manuscript').as_posix()}) — {part['bytes']} bytes." for part in receipt['pdf_parts']]
+        lines.append("")
     if matched:
         lines += [f"**{receipt['page_count']} pages**; verified typesetting build on "
                   f"{receipt['started_utc'][:10]} with {receipt['engine']}.", "",

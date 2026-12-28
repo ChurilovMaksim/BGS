@@ -502,3 +502,7 @@ Domokos (2017), [arXiv:1602.06597v1](https://arxiv.org/abs/1602.06597v1), doi:10
 ## Finite longest decreasing subsequence counting for linear-degree Haar moments
 
 C. Schensted (1961), *Longest Increasing and Decreasing Subsequences*, Canadian Journal of Mathematics 13, 179–191, doi:10.4153/CJM-1961-015-3; [primary publisher PDF](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0008414X00013146). Part I Lemma 3 (p.182) and Theorems 2–3 (pp.188–189) directly supply the finite distinct-permutation/tableau shape and LDS count for the reviewed TRACE1796 linear-degree Haar factorial comparison. No asymptotic longest-subsequence result is imported; see [scoped primary-source review](schensted-linear-haar-moment-source-attribution.md).
+
+### Conditional cluster expansion
+
+Daniel Ueltschi, *Cluster expansions and correlation functions*, Moscow Mathematical Journal 4 (2004), 511–522, [arXiv:math-ph/0304003v3](https://arxiv.org/abs/math-ph/0304003v3), Theorem 1 and equations (3), (4). The [primary-source application review](ueltschi_2004_cluster_expansion_sources_20261227.md) specifies the conditional model boundary.

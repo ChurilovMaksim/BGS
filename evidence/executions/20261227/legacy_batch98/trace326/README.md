@@ -1,0 +1,3 @@
+# Fully reproduced invariant true-functional audit
+
+The full fresh coordinate-witness run is detailed in [complete_audit.md](complete_audit.md). [Portable reproduction](portable/REPRODUCE.md), [archived results digest](complete_artifacts.sha256), [portable package digest](portable/PACKAGE.sha256). All 3660 raw jobs, exact input bridge, full adapted-norm table, full tail and final Arb assembly recorded. Same mathematical invariant true-functional under the stated CA-fp and standing N8, N6, Line F assumptions; regenerated coordinates are not historical binary-array identity. TRACE307 stored-coordinate core remains partial.

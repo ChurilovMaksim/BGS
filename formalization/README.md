@@ -939,3 +939,20 @@ Exact-head compilation is required.
 ### Native Green observability finite algebra and complete Hankel positivity (TRACE-1598–1613)
 
 [GreenHankelCertificate.lean](Bgs/GreenHankelCertificate.lean) formalizes all-degree Hankel positivity for positive defect measures with existing moments plus exact rational witnesses. [NativeGreenSurvivalFinite.lean](Bgs/NativeGreenSurvivalFinite.lean) proves finite Green-cat inverse, norm-loss, and tooth-gap scalar identities. Analytic observability, physical limit estimates, and Hankel completeness are separate.
+
+### TRACE-307 scalar stability
+`Bgs.Trace307ScalarStability` contains generic complex quotient stability,
+disk product/cube and pair discrepancy bounds, plus rational slack. These
+are analytic scalar constituents only; the raw CA-fp chains, spectral
+projection estimates, historical input identity, and full true functional
+are outside this module. Local Lean was unavailable when the module was
+prepared; only a successful exact-source CI build establishes its
+compilation status.
+
+### TRACE-223/225 generic Neumann and dyadic norm certificates
+`Bgs.Trace223NeumannDyadic` states generic normed-ring addition-chain,
+noncommutative product error, geometric block inverse and perturbative
+resolvent estimates under explicit norm and supplied inverse premises.
+It does not formalize the matrix entry Arb arithmetic, BLAS implementation,
+inverse existence, spectral contour homotopy, or Line J sign table.
+Local Lean was unavailable; exact-head compilation is pending.

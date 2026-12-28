@@ -121,7 +121,7 @@ The total perturbation in the count/disc certificates is pertT ≈ 2.37e−10, d
 
 | class (sector, +2 / −2) | count certificate | disc certificate (r = 1e−7) |
 |---|---|---|
-| 2:1 (s4 / s0) | exactly 3 eigenvalues in \|z\| > 0.8 | \|μ₂:₁\| ∈ [1.2835950326, 1.2835952327] |
+| 2:1 (s4 / s0) | exactly 3 eigenvalues in \|z\| > 0.8 | \|μ₂:₁\| ∈ [1.2835950326, 1.28359524] |
 | 0:1 (s0 / s4) | 3 in \|z\| > 0.9 | \|μ₀:₁\| ≤ 1.2624308 |
 | 1:3 (s6 / s2) | 3 in \|z\| > 1.0 | \|μ₁:₃\| ≤ 1.2837144 |
 
@@ -142,8 +142,8 @@ Proof: the closed arc of length θ_up ≥ θ around 0 (respectively π) cannot b
 * [L] `window_step` is the real-line core.
 * [L] `window_N` gives N = 6 and ⌈(2π − θ_up)/θ⌉ ≤ 5 for the constants below.
 
-**Theorem J (BGS-TRACE-225) [CA].** Let m ≡ 3 (mod 6) and j = m mod 168. Let θ = 168·arg ξ₂:₁ mod 2π ∈ [1.1306771143, 1.13105411834] (from
-both discs), so N = 6 and cos(θ_up/2) ≥ 0.8443062873.
+**Theorem J (BGS-TRACE-225) [CA].** Let m ≡ 3 (mod 6) and j = m mod 168. Let θ = 168·arg ξ₂:₁ mod 2π ∈ [1.130677114, 1.131054119] (from
+both discs), so N = 6 and cos(θ_up/2) ≥ 0.8443062870.
 
 For m ≥ M0(j), with cross₊ + cross₋ = 2c_m²Re(B₂:₁ξ^m) + 2c_m²Re(B₀:₁ξ₀:₁^m) + Err(m) (the 1:3 term vanishes exactly), we have
 c_win|B₂:₁||ξ|^m > |B₀:₁||ξ₀:₁|^m + |Err|/(2c_m²). Err rigorously bounds all of the following:
@@ -431,3 +431,13 @@ Integration polish, after the final verdict, is applied in the packet copy of `J
   * EXT-DAVENPORT-1980.
 
   The standard Lidskii theorem and Weyl inequality for trace-class operators are used as in Line F and are not separately registered.
+
+### Fresh independent full spectral and table re-certification (27 December 2026)
+
+Fresh full scoped CA-fp plus Arb certificate of all 134 original actual Line J spectral records: 122 rest (58 V radius <=1.247, 64 E radius .45), all six dominant counts exactly 3, all six 1e-7 discs exactly 1. Largest common rest F<3.446e-5; count F<1.164e-6; disc F<.198. Actual rebuilt 16 families, original exact parameters, fresh actual radii; no historical byte-identity claim. Both 2:1 lower >=1.2835950326 upper <=1.28359524, 0:1 upper <=1.2624308, 1:3 upper <=1.2837144. Inherited TRACE198, standing classical IEEE non-Strassen CA-fp and operator assumptions unchanged.
+
+Fresh actual 2:1 disc with inherited TRACE198 mu* disc yields conservative angle interval [1.130677114,1.131054119] and cosine lower .8443062870; six samples still suffice. Slight outward rounding of the old lower endpoint in the source; does not change window size or any certified TRACE225 table threshold.
+
+All 122 individual rest radii independently freshly tightened/redecided from actual regenerated powers and radii, all 16 trace norms directly regenerated equal to historical displayed values, original six top count/disc certificates reproduced. Exact rational reassembly passes all 28 M0 and all 28 M1 printed threshold inequalities unchanged, with conservative phase margin .8443062870. Remains a frozen d7 subsequence statement under original inputs and CA-fp; other levels O_m and frozen R′ not controlled.
+
+[Complete independent report](../../record/audits/legacy_batch99_20261227/trace223225-complete.md); [134-record and 16-builder provenance](../../evidence/executions/20261227/legacy_batch99/spectrum-progress/trace223_full_manifest.json).

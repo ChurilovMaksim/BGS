@@ -1,0 +1,3 @@
+# TRACE-173: 65/93 fresh adjacent intervals
+
+The original adjacent-interval run has independently completed indices 0 through 64, four strict cases per interval (260/372), then paused cleanly before 65 for exclusive spectral V6 replay. The maximum fresh certified scalar bounds remain rho <0.999820 and C <1.43e7. The deposited [portable checkpoint](../../../evidence/executions/20261227/legacy_batch104/trace173-checkpoint65/REPRODUCE.md) includes complete rows, digests, exact scalar redecision, driver and original logs. Replaying stored decisions is not the independent fresh calculation of the remaining 28 adjacent intervals. Historical TRACE173 remains partial. No unrestricted physical spectral conclusion is inferred.

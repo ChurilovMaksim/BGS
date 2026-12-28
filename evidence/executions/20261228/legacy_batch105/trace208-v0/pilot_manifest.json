@@ -1,0 +1,58 @@
+{
+  "pilot_code_sha256": "1b3ce9463359f697b548bdbd4c7bf1054cbbd27b302cb7c1592589d54248b740",
+  "stream_builder_code_sha256": null,
+  "transformed_builder_sha256": null,
+  "loader_sha256": "5afd3fde6ea628ada398cb593edb784e6c50c1a0b982f68a6a46d7a46de527e2",
+  "execution_log_sha256": {
+    "certificate.log": "e40d3964ec2c422ebd9ce33d76daa1242f869f5111575441be26027e3b6b9daf"
+  },
+  "proof_code_sha256": {
+    "rest_anchors.py": "f3effcff641c7a54fceaefd5630419923f1e00eba36ce9472b05712e25abdd33",
+    "rest_dyadic.py": "3307e2b9aa1a7774f026edd475966544278b29ecfefbf2a0f3a404d95acfc2e8",
+    "dom_anchored.py": "a0a697e53b42e564442a19684af265fafe532d0ee407e7c676fbe29935567881"
+  },
+  "builder_source_sha256": {
+    "cert49_build.py": "2b5d693fe60da8f56e5e5e78dcf9a08bbbd84dd649212055831971b7bb363610",
+    "ghat_arb.py": "09b4e8ac1bbd58f23b95adde761302bd75c5211822dd003321acb1d99a1649c5",
+    "lawlib.py": "73b49942dd94d625f54e5d0a0739c05da375579c5a397bf6638af6857be0bc9e"
+  },
+  "actual_inputs_sha256": {
+    ".json": "1e99217d0ce293c6fc214313066066c026efc4217a7c83bcaa0046c08696b9d7",
+    "_b0_mid.npy": "ee7f094edbb63d6d64c397361a1d12cacb15fcb9731b3b0f9a48bc2449f332c0",
+    "_b0_rad.npy": "30185a212a4e4dadd4a4357505a3a78204ff4bd92dcb7ec43d6eff0bf3b958da"
+  },
+  "pre_certificate_input_hashes_sha256": "8250e0a0c34d15eda38917d0508d928968d2466869b63a8cd881c9efbd77f9d4",
+  "builder_argv": [
+    "/workspace/scratch/c12a6acdc42e/v208-v0-pilot/source/load_builder.py",
+    "V",
+    "-1",
+    "2",
+    "0.85",
+    "30",
+    "3.5",
+    "150",
+    "40",
+    "0",
+    "/tmp/legacy-recheck208/prodV",
+    "128",
+    "24"
+  ],
+  "certificate_argv": [
+    "/tmp/legacy-spectrum-fast/portable208-domv2/dom_anchored.py",
+    "/tmp/legacy-recheck208/prodV",
+    "0",
+    "1.5",
+    ".05",
+    "1,2,3,4,5,6,7,8,9,10,11,12,16,32",
+    "/workspace/scratch/c12a6acdc42e/v208-v0-pilot/V0_fresh.json"
+  ],
+  "result_sha256": "d2ebe73d82f69c873d3aafcdd57b744758a5e92a8eeae48872827d1f335d5bf9",
+  "resource_guard": {
+    "threads": 2,
+    "stream_builder": false,
+    "min_available_mib": 4096.0,
+    "max_child_rss_mib": 1400.0,
+    "max_builder_rss_mib": null,
+    "timeout": 1200.0
+  }
+}

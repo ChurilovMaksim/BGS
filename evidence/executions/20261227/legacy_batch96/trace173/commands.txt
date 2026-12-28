@@ -1,0 +1,7 @@
+python -m pip install --target /tmp/legacy-recheck173/deps python-flint==0.8.0
+# Copy original core.py, t9_cert.py, and b1_intervals.json as described in audit.md; retain core.original.py with exact CK extraction in core.py.
+cd /tmp/legacy-recheck173
+PYTHONPATH=deps OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python run_subset.py 0 11
+PYTHONPATH=deps OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python run_hardened.py 0
+python check_fresh.py
+python -O check_fresh.py # expected exit 1
