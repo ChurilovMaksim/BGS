@@ -49189,7 +49189,7 @@
     {
       "id": "BGS-TRACE-1594",
       "title": "Universal nonnative exact native trace-prefix matching for every Green phase",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/nonnative_universal_green_phase_exact_native_prefix.md",
       "dependencies": [
         "BGS-TRACE-1593",
@@ -49198,7 +49198,9 @@
       ],
       "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
       "evidence": [
-        "evidence/research/complete_circular_green_phase/README.md"
+        "evidence/research/complete_circular_green_phase/README.md",
+        "record/audits/legacy_batch108_20261228/trace15941602.md",
+        "evidence/executions/20261228/legacy_batch108/trace1594-1602/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_circular_green_phase_finite.py"
@@ -49216,7 +49218,7 @@
     {
       "id": "BGS-TRACE-1595",
       "title": "Single void, neighbor-gap and positive Harnack defect selection",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/circular_beta2_one_void_neighbor_harnack_selection.md",
       "dependencies": [
         "BGS-TRACE-1584",
@@ -49225,7 +49227,9 @@
       ],
       "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
       "evidence": [
-        "evidence/research/complete_circular_green_phase/README.md"
+        "evidence/research/complete_circular_green_phase/README.md",
+        "record/audits/legacy_batch108_20261228/trace15941602.md",
+        "evidence/executions/20261228/legacy_batch108/trace1594-1602/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_circular_green_phase_finite.py",
@@ -49244,7 +49248,7 @@
     {
       "id": "BGS-TRACE-1596",
       "title": "Critical logarithmic Orlicz and weak tail selection of unit Sine law",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/circular_beta2_critical_orlicz_selection.md",
       "dependencies": [
         "BGS-TRACE-1584",
@@ -49253,7 +49257,9 @@
       ],
       "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
       "evidence": [
-        "evidence/research/complete_circular_green_phase/README.md"
+        "evidence/research/complete_circular_green_phase/README.md",
+        "record/audits/legacy_batch108_20261228/trace15941602.md",
+        "evidence/executions/20261228/legacy_batch108/trace1594-1602/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_circular_green_phase_finite.py"
@@ -49271,7 +49277,7 @@
     {
       "id": "BGS-TRACE-1597",
       "title": "Log-convolution phase criterion, sharp log-density stability and fixed-window TV",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/circular_beta2_log_convolution_phase_stability.md",
       "dependencies": [
         "BGS-TRACE-1593",
@@ -49280,7 +49286,9 @@
       ],
       "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
       "evidence": [
-        "evidence/research/complete_circular_green_phase/README.md"
+        "evidence/research/complete_circular_green_phase/README.md",
+        "record/audits/legacy_batch108_20261228/trace15941602.md",
+        "evidence/executions/20261228/legacy_batch108/trace1594-1602/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_circular_green_phase_finite.py",
@@ -49299,14 +49307,16 @@
     {
       "id": "BGS-TRACE-1598",
       "title": "Complete rational Hankel hierarchy for abstract Green phase admissibility",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/circular_beta2_green_phase_hankel_hierarchy.md",
       "dependencies": [
         "BGS-TRACE-1597"
       ],
       "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace15941602.md",
+        "evidence/executions/20261228/legacy_batch108/trace1594-1602/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_circular_green_phase_stability.py"
@@ -49324,17 +49334,23 @@
     {
       "id": "BGS-TRACE-1599",
       "title": "Native flat Clark first-return density equivalence and physical-coordinate monitor transfer",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native_flat_clark_first_return_survival.md",
       "dependencies": [
         "BGS-TRACE-651",
         "BGS-TRACE-1062",
         "BGS-TRACE-1563",
-        "BGS-TRACE-1576"
+        "BGS-TRACE-1576",
+        "BGS-FM-008",
+        "BGS-TRACE-1115",
+        "BGS-TRACE-1073",
+        "BGS-TRACE-114"
       ],
-      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels. Independent historical audit explicitly records already-used proof sources: BGS-FM-008, BGS-TRACE-1115, BGS-TRACE-1073, BGS-TRACE-114.",
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace15941602.md",
+        "evidence/executions/20261228/legacy_batch108/trace1594-1602/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_green_optimal_lie.py",
@@ -49353,7 +49369,7 @@
     {
       "id": "BGS-TRACE-1600",
       "title": "Literal N=41^33 Cartan transport and upper Palm tails",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native_n33_cartan_transport_upper_palm_tails.md",
       "dependencies": [
         "BGS-TRACE-813",
@@ -49363,7 +49379,9 @@
       ],
       "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace15941602.md",
+        "evidence/executions/20261228/legacy_batch108/trace1594-1602/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_n33_cartan_upper_palm.py"
@@ -49381,17 +49399,20 @@
     {
       "id": "BGS-TRACE-1601",
       "title": "Native rank-one phase delay and true time-Krylov vacuum noncollapse",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native_rank_one_delay_krylov_vacuum_criterion.md",
       "dependencies": [
         "BGS-TRACE-1599",
         "BGS-TRACE-1600",
         "BGS-TRACE-1584",
-        "BGS-TRACE-651"
+        "BGS-TRACE-651",
+        "BGS-TRACE-1060"
       ],
-      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels. Independent historical audit explicitly records already-used proof sources: BGS-TRACE-1060.",
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace15941602.md",
+        "evidence/executions/20261228/legacy_batch108/trace1594-1602/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_n33_cartan_upper_palm.py",
@@ -49410,7 +49431,7 @@
     {
       "id": "BGS-TRACE-1602",
       "title": "Physical growing weak-bond surgery for circular Gibbs and void stability",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native_weak_bond_void_resampling_stability.md",
       "dependencies": [
         "BGS-TRACE-755",
@@ -49419,7 +49440,9 @@
       ],
       "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace15941602.md",
+        "evidence/executions/20261228/legacy_batch108/trace1594-1602/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_green_optimal_lie.py"
@@ -49437,7 +49460,7 @@
     {
       "id": "BGS-TRACE-1603",
       "title": "Native hard-Green all-singular-value sandwich for true future words",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native_hard_green_word_singular_sandwich.md",
       "dependencies": [
         "BGS-TRACE-522",
@@ -49449,7 +49472,9 @@
       ],
       "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace16031611.md",
+        "evidence/executions/20261228/legacy_batch108/trace1603-1611/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_green_optimal_lie.py",
@@ -49468,7 +49493,7 @@
     {
       "id": "BGS-TRACE-1604",
       "title": "Explicit nine-summand polylog arithmetic Lie frame and neutral graph coercivity",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native_polylog_short_clock_lie_frame.md",
       "dependencies": [
         "BGS-TRACE-1603",
@@ -49477,7 +49502,9 @@
       ],
       "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace16031611.md",
+        "evidence/executions/20261228/legacy_batch108/trace1603-1611/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_green_optimal_lie.py"
@@ -49495,7 +49522,7 @@
     {
       "id": "BGS-TRACE-1605",
       "title": "Optimal-cardinality logarithmic digit Lie frame and simultaneous all-degree gap",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native_all_degree_logarithmic_digit_lie_frame.md",
       "dependencies": [
         "BGS-TRACE-1604",
@@ -49503,7 +49530,9 @@
       ],
       "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace16031611.md",
+        "evidence/executions/20261228/legacy_batch108/trace1603-1611/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_green_optimal_lie.py",
@@ -49522,16 +49551,20 @@
     {
       "id": "BGS-TRACE-1606",
       "title": "Actual logarithmic-clock exclusion of every exact lossless high survivor",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native_actual_log_clock_no_lossless_high_survivor.md",
       "dependencies": [
         "BGS-TRACE-1603",
         "BGS-TRACE-1604",
-        "BGS-TRACE-536"
+        "BGS-TRACE-536",
+        "BGS-TRACE-525",
+        "BGS-TRACE-541"
       ],
-      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels. Independent historical audit explicitly records already-used proof sources: BGS-TRACE-525, BGS-TRACE-541.",
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace16031611.md",
+        "evidence/executions/20261228/legacy_batch108/trace1603-1611/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_moving_deck_first_exit.py"
@@ -49549,7 +49582,7 @@
     {
       "id": "BGS-TRACE-1607",
       "title": "Actual exact one-step lossless high multiplicity for broad apertures",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native_actual_one_step_lossless_high_multiplicity.md",
       "dependencies": [
         "BGS-TRACE-1606",
@@ -49557,7 +49590,9 @@
       ],
       "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace16031611.md",
+        "evidence/executions/20261228/legacy_batch108/trace1603-1611/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_green_optimal_lie.py"
@@ -49575,7 +49610,7 @@
     {
       "id": "BGS-TRACE-1608",
       "title": "Actual near-double-Ehrenfest stretched-exponential high singular rank",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native_actual_double_ehrenfest_high_singular_rank.md",
       "dependencies": [
         "BGS-TRACE-1603",
@@ -49585,7 +49620,9 @@
       ],
       "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace16031611.md",
+        "evidence/executions/20261228/legacy_batch108/trace1603-1611/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_green_optimal_lie.py"
@@ -49603,16 +49640,19 @@
     {
       "id": "BGS-TRACE-1609",
       "title": "Actual coherent magnetic deck factor and finite resonant floor",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native_coherent_magnetic_deck_factor_finite_floor.md",
       "dependencies": [
         "BGS-TRACE-522",
         "BGS-TRACE-1256",
-        "BGS-TRACE-813"
+        "BGS-TRACE-813",
+        "BGS-TRACE-540"
       ],
-      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels. Independent historical audit explicitly records already-used proof sources: BGS-TRACE-540.",
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace16031611.md",
+        "evidence/executions/20261228/legacy_batch108/trace1603-1611/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_coherent_magnetic_deck.py"
@@ -49630,16 +49670,19 @@
     {
       "id": "BGS-TRACE-1610",
       "title": "Strict literal scalar magnetic decay and uniform compact mesoscopic escape",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native_magnetic_scalar_strict_mesoscopic_decay.md",
       "dependencies": [
         "BGS-TRACE-1609",
         "BGS-TRACE-536",
-        "BGS-TRACE-1426"
+        "BGS-TRACE-1426",
+        "BGS-TRACE-540"
       ],
-      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels. Independent historical audit explicitly records already-used proof sources: BGS-TRACE-540.",
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace16031611.md",
+        "evidence/executions/20261228/legacy_batch108/trace1603-1611/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_magnetic_scalar_strict_decay.py"
@@ -49657,16 +49700,20 @@
     {
       "id": "BGS-TRACE-1611",
       "title": "Sharp finite native neutral one-step deficit and primary-axis observations",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native_actual_neutral_one_step_sharp_literal_band.md",
       "dependencies": [
         "BGS-TRACE-1606",
         "BGS-TRACE-1604",
-        "BGS-TRACE-1605"
+        "BGS-TRACE-1605",
+        "BGS-TRACE-540",
+        "BGS-TRACE-541"
       ],
-      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels. Independent historical audit explicitly records already-used proof sources: BGS-TRACE-540, BGS-TRACE-541.",
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace16031611.md",
+        "evidence/executions/20261228/legacy_batch108/trace1603-1611/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_neutral_one_step_axis.py"
@@ -49684,7 +49731,7 @@
     {
       "id": "BGS-TRACE-1612",
       "title": "Positive physical dark-cluster monitored escape and short-Palm selection",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native_dark_cluster_escape_short_palm_selection.md",
       "dependencies": [
         "BGS-TRACE-1584",
@@ -49695,7 +49742,9 @@
       ],
       "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace16121613.md",
+        "evidence/executions/20261228/legacy_batch108/trace1612-1613/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_green_optimal_lie.py",
@@ -49714,7 +49763,7 @@
     {
       "id": "BGS-TRACE-1613",
       "title": "Uniform true Heisenberg conditional energy at every individual native deck",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native_literal_heisenberg_uniform_deck_conditional_energy.md",
       "dependencies": [
         "BGS-TRACE-1317",
@@ -49726,7 +49775,9 @@
       ],
       "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
       "evidence": [
-        "evidence/research/native_green_observability_and_delay/README.md"
+        "evidence/research/native_green_observability_and_delay/README.md",
+        "record/audits/legacy_batch108_20261228/trace16121613.md",
+        "evidence/executions/20261228/legacy_batch108/trace1612-1613/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_moving_deck_first_exit.py",
@@ -49745,7 +49796,7 @@
     {
       "id": "BGS-TRACE-1700",
       "title": "Geometrically weighted first exit and uniform real-center traceless Weyl-aperture decay",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native_real_moving_aperture_excursion_loss.md",
       "dependencies": [
         "BGS-TRACE-1317",
@@ -49755,7 +49806,9 @@
       ],
       "dependency_scope": "Independent internal analytical review and exact or numerical finite controls; imported native estimates at the precise predecessor head. Lean certifies finite algebra and combinatorics only; not the long-clock analytical result.",
       "evidence": [
-        "evidence/research/neumann_moving_shadow_20261227/README.md"
+        "evidence/research/neumann_moving_shadow_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17001720.md",
+        "evidence/executions/20261228/legacy_batch108/trace1700-1720/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_affine_reindex_exact.py",
@@ -49774,7 +49827,7 @@
     {
       "id": "BGS-TRACE-1701",
       "title": "Full signed cyclic nonzero congruence-shadow-track deletion in the literal pinned winding return",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native_signed_cyclic_torsion_shadow_track_union.md",
       "dependencies": [
         "BGS-TRACE-1254",
@@ -49784,7 +49837,9 @@
       ],
       "dependency_scope": "Independent internal analytical review and exact or numerical finite controls; imported native estimates at the precise predecessor head. Lean certifies finite algebra and combinatorics only; not the long-clock analytical result.",
       "evidence": [
-        "evidence/research/neumann_moving_shadow_20261227/README.md"
+        "evidence/research/neumann_moving_shadow_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17001720.md",
+        "evidence/executions/20261228/legacy_batch108/trace1700-1720/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_shadow_track_union.py"
@@ -49802,7 +49857,7 @@
     {
       "id": "BGS-TRACE-1702",
       "title": "Literal signed rational-conductor shadow union and dense-sector subtraction",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native_rational_conductor_shadow_signed_dense_sector.md",
       "dependencies": [
         "BGS-TRACE-1254",
@@ -49812,7 +49867,9 @@
       ],
       "dependency_scope": "Independent internal analytical audit of precise predecessor inputs and alternative exact or numerical finite controls. No theorem-level Lean claim; exact-head mandatory checks remain pending.",
       "evidence": [
-        "evidence/research/neumann_moving_shadow_20261227/README.md"
+        "evidence/research/neumann_moving_shadow_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17001720.md",
+        "evidence/executions/20261228/legacy_batch108/trace1700-1720/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_rational_shadow_extension.py",
@@ -49831,7 +49888,7 @@
     {
       "id": "BGS-TRACE-1703",
       "title": "Arbitrary narrow moving Weyl masks and uniform literal traceless escape",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native_arbitrary_moving_weyl_tube_traceless_escape.md",
       "dependencies": [
         "BGS-TRACE-522",
@@ -49842,7 +49899,9 @@
       ],
       "dependency_scope": "Independent internal analytical audit of precise predecessor inputs and alternative exact or numerical finite controls. No theorem-level Lean claim; exact-head mandatory checks remain pending.",
       "evidence": [
-        "evidence/research/neumann_moving_shadow_20261227/README.md"
+        "evidence/research/neumann_moving_shadow_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17001720.md",
+        "evidence/executions/20261228/legacy_batch108/trace1700-1720/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_arbitrary_weyl_tube.py"
@@ -49860,7 +49919,7 @@
     {
       "id": "BGS-TRACE-1710",
       "title": "Uniform complete same-return conditional Haar-2 at weak dimensionless kick and Heisenberg clocks",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/F6_conditional_haar2_weak_complete.md",
       "dependencies": [
         "BGS-TRACE-522",
@@ -49874,7 +49933,9 @@
       ],
       "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
       "evidence": [
-        "evidence/research/neumann_haar_gibbs_recovery_20261227/README.md"
+        "evidence/research/neumann_haar_gibbs_recovery_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17001720.md",
+        "evidence/executions/20261228/legacy_batch108/trace1700-1720/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_haar_finite_34_41.py"
@@ -49892,7 +49953,7 @@
     {
       "id": "BGS-TRACE-1711",
       "title": "Full-cover explicit relative Schur residual bounds for conditional Haar-2",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/F7_haar2_finite_schur_budget.md",
       "dependencies": [
         "BGS-TRACE-525",
@@ -49901,7 +49962,9 @@
       ],
       "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
       "evidence": [
-        "evidence/research/neumann_haar_gibbs_recovery_20261227/README.md"
+        "evidence/research/neumann_haar_gibbs_recovery_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17001720.md",
+        "evidence/executions/20261228/legacy_batch108/trace1700-1720/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_haar_finite_34_41.py"
@@ -49919,7 +49982,7 @@
     {
       "id": "BGS-TRACE-1712",
       "title": "Complete literal conditional Haar-2 at every compatible deck for tower levels 34–41",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/F8_haar2_finite34_41.md",
       "dependencies": [
         "BGS-TRACE-1710",
@@ -49927,7 +49990,9 @@
       ],
       "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
       "evidence": [
-        "evidence/research/neumann_haar_gibbs_recovery_20261227/README.md"
+        "evidence/research/neumann_haar_gibbs_recovery_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17001720.md",
+        "evidence/executions/20261228/legacy_batch108/trace1700-1720/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_haar_finite_34_41.py",
@@ -49947,7 +50012,7 @@
     {
       "id": "BGS-TRACE-1713",
       "title": "One common full circular Gibbs Laplace witness on the first 33 native levels",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/recovery-gibbs-ready.md",
       "dependencies": [
         "BGS-TRACE-807",
@@ -49959,7 +50024,9 @@
       ],
       "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
       "evidence": [
-        "evidence/research/neumann_haar_gibbs_recovery_20261227/README.md"
+        "evidence/research/neumann_haar_gibbs_recovery_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17001720.md",
+        "evidence/executions/20261228/legacy_batch108/trace1700-1720/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_gibbs_first33.py",
@@ -49978,7 +50045,7 @@
     {
       "id": "BGS-TRACE-1720",
       "title": "Uniform complete Haar-2 at fixed small dimensionless kick on all odd moduli; finite literal n42–44",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/F10_weak_uniform_and_finite42_44.md",
       "dependencies": [
         "BGS-TRACE-525",
@@ -49990,7 +50057,9 @@
       ],
       "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
       "evidence": [
-        "evidence/research/neumann_sharp_haar_20261227/README.md"
+        "evidence/research/neumann_sharp_haar_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17001720.md",
+        "evidence/executions/20261228/legacy_batch108/trace1700-1720/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_haar_finite_42_44.py",
@@ -50010,7 +50079,7 @@
     {
       "id": "BGS-TRACE-1721",
       "title": "Diffusive-length triangular four-leg observability and dimension-free whole-deck Haar-2 decay",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/triangular-weak-haar-corridor.md",
       "dependencies": [
         "BGS-TRACE-1710",
@@ -50019,7 +50088,9 @@
       ],
       "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
       "evidence": [
-        "evidence/research/neumann_sharp_haar_20261227/README.md"
+        "evidence/research/neumann_sharp_haar_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17211734.md",
+        "evidence/executions/20261228/legacy_batch108/trace1721-1734/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_triangular_haar.py",
@@ -50038,7 +50109,7 @@
     {
       "id": "BGS-TRACE-1722",
       "title": "Sharp necessary and sufficient conditional Haar-2 Heisenberg threshold and weak/strong norm separation",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/sharp-weak-haar-threshold.md",
       "dependencies": [
         "BGS-TRACE-1609",
@@ -50048,7 +50119,9 @@
       ],
       "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
       "evidence": [
-        "evidence/research/neumann_sharp_haar_20261227/README.md"
+        "evidence/research/neumann_sharp_haar_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17211734.md",
+        "evidence/executions/20261228/legacy_batch108/trace1721-1734/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_sharp_haar_threshold.py",
@@ -50067,7 +50140,7 @@
     {
       "id": "BGS-TRACE-1730",
       "title": "Actual same-deck growing-degree weak-kick moments and polynomial-clock relative growing-genus Weingarten transfer",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/growing-genus-polynomial-resolvent.md",
       "dependencies": [
         "BGS-TRACE-522",
@@ -50080,7 +50153,9 @@
       ],
       "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
       "evidence": [
-        "evidence/research/neumann_critical_growing_20261227/README.md"
+        "evidence/research/neumann_critical_growing_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17211734.md",
+        "evidence/executions/20261228/legacy_batch108/trace1721-1734/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_growing_genus.py"
@@ -50100,7 +50175,7 @@
     {
       "id": "BGS-TRACE-1731",
       "title": "Exact noncommuting homogenized critical effective full conditional channel",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/critical-window-effective-channel.md",
       "dependencies": [
         "BGS-TRACE-522",
@@ -50112,7 +50187,9 @@
       ],
       "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
       "evidence": [
-        "evidence/research/neumann_critical_growing_20261227/README.md"
+        "evidence/research/neumann_critical_growing_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17211734.md",
+        "evidence/executions/20261228/legacy_batch108/trace1721-1734/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_critical_rankone.py",
@@ -50131,7 +50208,7 @@
     {
       "id": "BGS-TRACE-1732",
       "title": "Exact native critical Heisenberg full two-copy Haar operator-norm profile",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/critical-two-copy-norm-profile.md",
       "dependencies": [
         "BGS-TRACE-1609",
@@ -50141,7 +50218,9 @@
       ],
       "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
       "evidence": [
-        "evidence/research/neumann_critical_growing_20261227/README.md"
+        "evidence/research/neumann_critical_growing_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17211734.md",
+        "evidence/executions/20261228/legacy_batch108/trace1721-1734/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_critical_two_copy.py",
@@ -50160,17 +50239,20 @@
     {
       "id": "BGS-TRACE-1733",
       "title": "Actual critical Heisenberg effective law for growing balanced degree",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/growing-degree-critical-effective-law.md",
       "dependencies": [
         "BGS-TRACE-1710",
         "BGS-TRACE-1712",
         "BGS-TRACE-1731",
-        "BGS-TRACE-1732"
+        "BGS-TRACE-1732",
+        "BGS-TRACE-1609"
       ],
-      "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
+      "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem. Independent historical audit explicitly records already-used proof sources: BGS-TRACE-1609.",
       "evidence": [
-        "evidence/research/neumann_critical_growing_20261227/README.md"
+        "evidence/research/neumann_critical_growing_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17211734.md",
+        "evidence/executions/20261228/legacy_batch108/trace1721-1734/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_critical_two_copy_independent.py",
@@ -50190,7 +50272,7 @@
     {
       "id": "BGS-TRACE-1734",
       "title": "Uniform critical normalized complex trace concentration on the actual compatible fibre",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/critical-normalized-trace-concentration.md",
       "dependencies": [
         "BGS-TRACE-1609",
@@ -50199,7 +50281,9 @@
       ],
       "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
       "evidence": [
-        "evidence/research/neumann_critical_growing_20261227/README.md"
+        "evidence/research/neumann_critical_growing_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17211734.md",
+        "evidence/executions/20261228/legacy_batch108/trace1721-1734/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_critical_rankone.py",
@@ -50219,7 +50303,7 @@
     {
       "id": "BGS-TRACE-1740",
       "title": "Native half-character exact full conditional-law nonidentifiability and algebraic canonical separation",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/half-character-deck-rigidity.md",
       "dependencies": [
         "BGS-TRACE-522",
@@ -50231,7 +50315,9 @@
       ],
       "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
       "evidence": [
-        "evidence/research/neumann_native_rigidity_20261227/README.md"
+        "evidence/research/neumann_native_rigidity_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17401753.md",
+        "evidence/executions/20261228/legacy_batch108/trace1740-1753/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_half_character_deck.py",
@@ -50252,7 +50338,7 @@
     {
       "id": "BGS-TRACE-1741",
       "title": "Native projective secular rigidity from a single algebraically scaled common root",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/single-root-projective-rigidity.md",
       "dependencies": [
         "BGS-TRACE-826",
@@ -50262,7 +50348,9 @@
       ],
       "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
       "evidence": [
-        "evidence/research/neumann_native_rigidity_20261227/README.md"
+        "evidence/research/neumann_native_rigidity_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17401753.md",
+        "evidence/executions/20261228/legacy_batch108/trace1740-1753/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_half_character_deck.py",
@@ -50283,7 +50371,7 @@
     {
       "id": "BGS-TRACE-1742",
       "title": "Native ordered-gap two-transitivity, irreducibility and projective inverse rigidity",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/ordered-gap-projective-rigidity.md",
       "dependencies": [
         "BGS-TRACE-826",
@@ -50295,7 +50383,9 @@
       ],
       "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
       "evidence": [
-        "evidence/research/neumann_native_rigidity_20261227/README.md"
+        "evidence/research/neumann_native_rigidity_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17401753.md",
+        "evidence/executions/20261228/legacy_batch108/trace1740-1753/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_ordered_gap_wall.py",
@@ -50316,7 +50406,7 @@
     {
       "id": "BGS-TRACE-1743",
       "title": "Full symmetric native secular monodromy from an isolated 41-adic actual wall",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-full-symmetric-wall.md",
       "dependencies": [
         "BGS-TRACE-826",
@@ -50326,7 +50416,9 @@
       ],
       "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
       "evidence": [
-        "evidence/research/neumann_native_rigidity_20261227/README.md"
+        "evidence/research/neumann_native_rigidity_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17401753.md",
+        "evidence/executions/20261228/legacy_batch108/trace1740-1753/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_full_symmetric_wall.py",
@@ -50347,7 +50439,7 @@
     {
       "id": "BGS-TRACE-1744",
       "title": "Arbitrary same signed charge-profile inverse spectral rigidity",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-same-profile-rigidity.md",
       "dependencies": [
         "BGS-TRACE-1005",
@@ -50357,7 +50449,9 @@
       ],
       "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
       "evidence": [
-        "evidence/research/neumann_native_rigidity_20261227/README.md"
+        "evidence/research/neumann_native_rigidity_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17401753.md",
+        "evidence/executions/20261228/legacy_batch108/trace1740-1753/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_profile_rigidity_independent.py"
@@ -50378,7 +50472,7 @@
     {
       "id": "BGS-TRACE-1745",
       "title": "Complete relative projective phase nonrelation to each combined Galois/half-character alternative",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-complete-relative-phase-independence.md",
       "dependencies": [
         "BGS-TRACE-1005",
@@ -50390,7 +50484,9 @@
       ],
       "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
       "evidence": [
-        "evidence/research/neumann_native_rigidity_20261227/README.md"
+        "evidence/research/neumann_native_rigidity_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17401753.md",
+        "evidence/executions/20261228/legacy_batch108/trace1740-1753/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_profile_rigidity_independent.py"
@@ -50411,16 +50507,19 @@
     {
       "id": "BGS-TRACE-1750",
       "title": "Sharp growing balanced-degree homogenized gap via Bell monogamy and self-contained Casimir",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/growing-degree-sharp-haar-gap.md",
       "dependencies": [
         "BGS-TRACE-1731",
         "BGS-TRACE-1732",
-        "BGS-TRACE-1733"
+        "BGS-TRACE-1733",
+        "BGS-TRACE-1609"
       ],
-      "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
+      "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem. Independent historical audit explicitly records already-used proof sources: BGS-TRACE-1609.",
       "evidence": [
-        "evidence/research/neumann_strong_heisenberg_genus_20261227/README.md"
+        "evidence/research/neumann_strong_heisenberg_genus_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17401753.md",
+        "evidence/executions/20261228/legacy_batch108/trace1740-1753/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_growing_degree_gap.py",
@@ -50439,7 +50538,7 @@
     {
       "id": "BGS-TRACE-1751",
       "title": "Exponentially accurate complete raw growing-degree Haar and relative growing-genus at native Heisenberg clock",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/heisenberg-strong-growing-genus.md",
       "dependencies": [
         "BGS-TRACE-1710",
@@ -50452,7 +50551,9 @@
       ],
       "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
       "evidence": [
-        "evidence/research/neumann_strong_heisenberg_genus_20261227/README.md"
+        "evidence/research/neumann_strong_heisenberg_genus_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17401753.md",
+        "evidence/executions/20261228/legacy_batch108/trace1740-1753/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_heisenberg_strong_genus.py",
@@ -50473,7 +50574,7 @@
     {
       "id": "BGS-TRACE-1752",
       "title": "Positive adjacent-genus Haar recurrence and individual growing genus relative recovery",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/adjacent-genus-individual-recovery.md",
       "dependencies": [
         "BGS-TRACE-1730",
@@ -50481,7 +50582,9 @@
       ],
       "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
       "evidence": [
-        "evidence/research/neumann_strong_heisenberg_genus_20261227/README.md"
+        "evidence/research/neumann_strong_heisenberg_genus_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17401753.md",
+        "evidence/executions/20261228/legacy_batch108/trace1740-1753/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_adjacent_genus.py",
@@ -50502,7 +50605,7 @@
     {
       "id": "BGS-TRACE-1753",
       "title": "Adaptive kinetic block enlarges actual strong Heisenberg Haar and growing-genus window",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/heisenberg-adaptive-kinetic-block.md",
       "dependencies": [
         "BGS-TRACE-1712",
@@ -50513,7 +50616,9 @@
       ],
       "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
       "evidence": [
-        "evidence/research/neumann_strong_heisenberg_genus_20261227/README.md"
+        "evidence/research/neumann_strong_heisenberg_genus_20261227/README.md",
+        "record/audits/legacy_batch108_20261228/trace17401753.md",
+        "evidence/executions/20261228/legacy_batch108/trace1740-1753/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_adaptive_genus_independent.py",
@@ -50532,7 +50637,7 @@
     {
       "id": "BGS-TRACE-1760",
       "title": "Actual two-ended compatible pin locking, central-word reduction and complete-channel sample-count obstruction",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-compatible-pin-locking-and-frame-obstruction.md",
       "dependencies": [
         "BGS-TRACE-522",
@@ -50545,7 +50650,9 @@
       "dependency_scope": "Independent mathematical review of precisely scoped analytic proof; finite replay and Lean kernels check only stated constituent identities and arithmetic. Actual-native and nonnative comparisons are separately identified; no BGS conclusion.",
       "evidence": [
         "evidence/research/neumann_actual_pin_barriers_20261227/README.md",
-        "evidence/research/neumann_actual_pin_barriers_20261227/audit-pin-analytic-exceptional-dense.md"
+        "evidence/research/neumann_actual_pin_barriers_20261227/audit-pin-analytic-exceptional-dense.md",
+        "record/audits/legacy_batch108_20261228/trace17601772.md",
+        "evidence/executions/20261228/legacy_batch108/trace1760-1772/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_pin_locking_and_surgery_independent.py"
@@ -50563,7 +50670,7 @@
     {
       "id": "BGS-TRACE-1761",
       "title": "Deck-covariant nearby analytic surgery defeats pinned Sine2 and canonical plateau inference from absolute conditional channels",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-nearby-analytic-pinned-surgery.md",
       "dependencies": [
         "BGS-TRACE-504",
@@ -50577,10 +50684,14 @@
         "BGS-TRACE-1751",
         "BGS-TRACE-1760"
       ],
-      "dependency_scope": "Independent mathematical review of precisely scoped analytic proof; finite replay and Lean kernels check only stated constituent identities and arithmetic. Actual-native and nonnative comparisons are separately identified; no BGS conclusion.",
+      "dependency_scope": "Independent mathematical review of precisely scoped analytic proof; finite replay and Lean kernels check only stated constituent identities and arithmetic. Actual-native and nonnative comparisons are separately identified; no BGS conclusion. Independent review includes these exact separate companion proofs: mathematics/fixed-map/native-nearby-surgery-canonical-spike.md, mathematics/fixed-map/conditional-pin-transfer-obstructions.md.",
       "evidence": [
         "evidence/research/neumann_actual_pin_barriers_20261227/README.md",
-        "evidence/research/neumann_actual_pin_barriers_20261227/audit-pin-analytic-exceptional-dense.md"
+        "evidence/research/neumann_actual_pin_barriers_20261227/audit-pin-analytic-exceptional-dense.md",
+        "record/audits/legacy_batch108_20261228/trace17601772.md",
+        "evidence/executions/20261228/legacy_batch108/trace1760-1772/independent_exact.log",
+        "mathematics/fixed-map/native-nearby-surgery-canonical-spike.md",
+        "mathematics/fixed-map/conditional-pin-transfer-obstructions.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_nearby_surgery.py",
@@ -50601,7 +50712,7 @@
     {
       "id": "BGS-TRACE-1762",
       "title": "Actual unmeasured marginal escape and macroscopic Weyl bandwidth of commuting pin surgery",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-unmeasured-marginal-escape-and-surgery-bandwidth.md",
       "dependencies": [
         "BGS-TRACE-522",
@@ -50613,7 +50724,9 @@
       "dependency_scope": "Independent mathematical review of precisely scoped analytic proof; finite replay and Lean kernels check only stated constituent identities and arithmetic. Actual-native and nonnative comparisons are separately identified; no BGS conclusion.",
       "evidence": [
         "evidence/research/neumann_actual_pin_barriers_20261227/README.md",
-        "evidence/research/neumann_actual_pin_barriers_20261227/audit-projective-marginal-alt.md"
+        "evidence/research/neumann_actual_pin_barriers_20261227/audit-projective-marginal-alt.md",
+        "record/audits/legacy_batch108_20261228/trace17601772.md",
+        "evidence/executions/20261228/legacy_batch108/trace1760-1772/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_marginal_escape.py"
@@ -50631,7 +50744,7 @@
     {
       "id": "BGS-TRACE-1763",
       "title": "Exact arbitrary narrow-mask residual gauges and missing coherent winding signs in native all-twist singular data",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-arbitrary-mask-twist-gauge.md",
       "dependencies": [
         "BGS-TRACE-522",
@@ -50645,7 +50758,9 @@
       "dependency_scope": "Independent mathematical review of precisely scoped analytic proof; finite replay and Lean kernels check only stated constituent identities and arithmetic. Actual-native and nonnative comparisons are separately identified; no BGS conclusion.",
       "evidence": [
         "evidence/research/neumann_actual_pin_barriers_20261227/README.md",
-        "evidence/research/neumann_actual_pin_barriers_20261227/audit-arbitrary-mask-dense.md"
+        "evidence/research/neumann_actual_pin_barriers_20261227/audit-arbitrary-mask-dense.md",
+        "record/audits/legacy_batch108_20261228/trace17601772.md",
+        "evidence/executions/20261228/legacy_batch108/trace1760-1772/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_arbitrary_mask_twist_gauge.py",
@@ -50664,7 +50779,7 @@
     {
       "id": "BGS-TRACE-1764",
       "title": "Effective literal native signed-charge phase separation and arbitrary relative-profile finite-clock Cesaro floor",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-effective-profile-clock-floor.md",
       "dependencies": [
         "BGS-FM-011",
@@ -50674,10 +50789,13 @@
         "BGS-TRACE-1744",
         "BGS-TRACE-1745"
       ],
-      "dependency_scope": "Independent mathematical review of precisely scoped analytic proof; finite replay and Lean kernels check only stated constituent identities and arithmetic. Actual-native and nonnative comparisons are separately identified; no BGS conclusion.",
+      "dependency_scope": "Independent mathematical review of precisely scoped analytic proof; finite replay and Lean kernels check only stated constituent identities and arithmetic. Actual-native and nonnative comparisons are separately identified; no BGS conclusion. Independent review includes these exact separate companion proofs: mathematics/fixed-map/native-effective-arbitrary-cross-profile-extension.md.",
       "evidence": [
         "evidence/research/neumann_actual_pin_barriers_20261227/README.md",
-        "evidence/research/neumann_actual_pin_barriers_20261227/audit-native-effective-profile-arithmetic.md"
+        "evidence/research/neumann_actual_pin_barriers_20261227/audit-native-effective-profile-arithmetic.md",
+        "record/audits/legacy_batch108_20261228/trace17601772.md",
+        "evidence/executions/20261228/legacy_batch108/trace1760-1772/independent_exact.log",
+        "mathematics/fixed-map/native-effective-arbitrary-cross-profile-extension.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_effective_profile.py"
@@ -50697,7 +50815,7 @@
     {
       "id": "BGS-TRACE-1765",
       "title": "Actual native projective bounded-charge Heisenberg time Gram and uniform dephasing obstruction",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-projective-character-heisenberg-rank-obstruction.md",
       "dependencies": [
         "BGS-TRACE-1005",
@@ -50707,7 +50825,9 @@
       "dependency_scope": "Independent mathematical review of precisely scoped analytic proof; finite replay and Lean kernels check only stated constituent identities and arithmetic. Actual-native and nonnative comparisons are separately identified; no BGS conclusion.",
       "evidence": [
         "evidence/research/neumann_actual_pin_barriers_20261227/README.md",
-        "evidence/research/neumann_actual_pin_barriers_20261227/audit-native-effective-profile-arithmetic.md"
+        "evidence/research/neumann_actual_pin_barriers_20261227/audit-native-effective-profile-arithmetic.md",
+        "record/audits/legacy_batch108_20261228/trace17601772.md",
+        "evidence/executions/20261228/legacy_batch108/trace1760-1772/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_projective_clock_rank.py"
@@ -50725,7 +50845,7 @@
     {
       "id": "BGS-TRACE-1770",
       "title": "Exact calibrated fixed-support one-step native inverse and dimension-uniform finite-feature physical-time metric",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-one-step-calibrated-inverse.md",
       "dependencies": [
         "BGS-TRACE-522",
@@ -50733,14 +50853,19 @@
         "BGS-TRACE-1609",
         "BGS-TRACE-1740"
       ],
-      "dependency_scope": "Independent mathematical review of exact scoped inverse, transport, or winding proof. Finite replays and Lean verify only listed constituent finite identities. Actual-native, general deterministic, and NONNATIVE comparators are distinguished; no literal BGS conclusion.",
+      "dependency_scope": "Independent mathematical review of exact scoped inverse, transport, or winding proof. Finite replays and Lean verify only listed constituent finite identities. Actual-native, general deterministic, and NONNATIVE comparators are distinguished; no literal BGS conclusion. Independent review includes these exact separate companion proofs: mathematics/fixed-map/native-separated-one-step-linear-inverse.md, mathematics/fixed-map/native-fixed-physical-coupling-calibrated-inverse.md, mathematics/fixed-map/native-finite-feature-calibrated-inverse.md.",
       "evidence": [
         "evidence/research/neumann_native_inverse_coherent_winding_20261227/README.md",
         "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-one-step-calibrated-inverse.md",
         "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-native-one-step-calibrated-inverse-alt.md",
         "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-native-fixed-physical-calibrated-inverse-alt.md",
         "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-final-inverse-winding-exterior.md",
-        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-linear-inverse-refinements-exterior.md"
+        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-linear-inverse-refinements-exterior.md",
+        "record/audits/legacy_batch108_20261228/trace17601772.md",
+        "evidence/executions/20261228/legacy_batch108/trace1760-1772/independent_exact.log",
+        "mathematics/fixed-map/native-separated-one-step-linear-inverse.md",
+        "mathematics/fixed-map/native-fixed-physical-coupling-calibrated-inverse.md",
+        "mathematics/fixed-map/native-finite-feature-calibrated-inverse.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_one_step_inverse.py",
@@ -50763,7 +50888,7 @@
     {
       "id": "BGS-TRACE-1771",
       "title": "Exact rare prime-clock orbit and integer tomography inverse of the four physical projective pin spectra",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-prime-clock-projective-pin-extraction.md",
       "dependencies": [
         "BGS-TRACE-522",
@@ -50775,7 +50900,9 @@
       "dependency_scope": "Independent mathematical review of exact scoped inverse, transport, or winding proof. Finite replays and Lean verify only listed constituent finite identities. Actual-native, general deterministic, and NONNATIVE comparators are distinguished; no literal BGS conclusion.",
       "evidence": [
         "evidence/research/neumann_native_inverse_coherent_winding_20261227/README.md",
-        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-prime-clock-projective-dense.md"
+        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-prime-clock-projective-dense.md",
+        "record/audits/legacy_batch108_20261228/trace17601772.md",
+        "evidence/executions/20261228/legacy_batch108/trace1760-1772/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_prime_clock_projective.py"
@@ -50796,7 +50923,7 @@
     {
       "id": "BGS-TRACE-1772",
       "title": "Exact marked symbolic prime-orbit Frobenius recovery of individual native pin intensities",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-symbolic-prime-orbit-frobenius.md",
       "dependencies": [
         "BGS-TRACE-522",
@@ -50808,7 +50935,9 @@
       "dependency_scope": "Independent mathematical review of exact scoped inverse, transport, or winding proof. Finite replays and Lean verify only listed constituent finite identities. Actual-native, general deterministic, and NONNATIVE comparators are distinguished; no literal BGS conclusion.",
       "evidence": [
         "evidence/research/neumann_native_inverse_coherent_winding_20261227/README.md",
-        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-symbolic-prime-orbit-frobenius-alt.md"
+        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-symbolic-prime-orbit-frobenius-alt.md",
+        "record/audits/legacy_batch108_20261228/trace17601772.md",
+        "evidence/executions/20261228/legacy_batch108/trace1760-1772/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_symbolic_prime_frobenius.py"
@@ -50826,7 +50955,7 @@
     {
       "id": "BGS-TRACE-1773",
       "title": "Deterministic full circular Gibbs heat-bath residual stability for every fixed positive Dyson beta",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/circular-gibbs-microscopic-transport-stability.md",
       "dependencies": [
         "BGS-TRACE-1571",
@@ -50838,7 +50967,9 @@
       "evidence": [
         "evidence/research/neumann_native_inverse_coherent_winding_20261227/README.md",
         "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-circular-gibbs-transport-dense.md",
-        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-final-inverse-winding-exterior.md"
+        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-final-inverse-winding-exterior.md",
+        "record/audits/legacy_batch108_20261228/trace17731781.md",
+        "evidence/executions/20261228/legacy_batch108/trace1773-1781/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_circular_gibbs_transport.py"
@@ -50856,7 +50987,7 @@
     {
       "id": "BGS-TRACE-1774",
       "title": "Actual fixed-coupling signed real-calendar convex tube and disjoint-block winding library deletion",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-arbitrary-calendar-convex-tube-winding.md",
       "dependencies": [
         "BGS-TRACE-1254",
@@ -50866,10 +50997,13 @@
         "BGS-TRACE-1703",
         "BGS-TRACE-1763"
       ],
-      "dependency_scope": "Independent mathematical review of exact scoped inverse, transport, or winding proof. Finite replays and Lean verify only listed constituent finite identities. Actual-native, general deterministic, and NONNATIVE comparators are distinguished; no literal BGS conclusion.",
+      "dependency_scope": "Independent mathematical review of exact scoped inverse, transport, or winding proof. Finite replays and Lean verify only listed constituent finite identities. Actual-native, general deterministic, and NONNATIVE comparators are distinguished; no literal BGS conclusion. Independent review includes these exact separate companion proofs: mathematics/fixed-map/native-arbitrary-word-block-signed-union.md.",
       "evidence": [
         "evidence/research/neumann_native_inverse_coherent_winding_20261227/README.md",
-        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-final-inverse-winding-exterior.md"
+        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-final-inverse-winding-exterior.md",
+        "record/audits/legacy_batch108_20261228/trace17731781.md",
+        "evidence/executions/20261228/legacy_batch108/trace1773-1781/independent_exact.log",
+        "mathematics/fixed-map/native-arbitrary-word-block-signed-union.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_arbitrary_calendar_tubes.py",
@@ -50889,7 +51023,7 @@
     {
       "id": "BGS-TRACE-1775",
       "title": "Actual anchored odd Fourier operator obstruction after rational, arbitrary-word and old-blank coherent deletion",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-unshadowed-odd-winding-operator-obstruction.md",
       "dependencies": [
         "BGS-TRACE-1254",
@@ -50900,11 +51034,14 @@
         "BGS-TRACE-1763",
         "BGS-TRACE-1774"
       ],
-      "dependency_scope": "Independent mathematical review of exact scoped inverse, transport, or winding proof. Finite replays and Lean verify only listed constituent finite identities. Actual-native, general deterministic, and NONNATIVE comparators are distinguished; no literal BGS conclusion.",
+      "dependency_scope": "Independent mathematical review of exact scoped inverse, transport, or winding proof. Finite replays and Lean verify only listed constituent finite identities. Actual-native, general deterministic, and NONNATIVE comparators are distinguished; no literal BGS conclusion. Independent review includes these exact separate companion proofs: mathematics/fixed-map/native-anchored-arbitrary-word-and-blank-operator-extension.md.",
       "evidence": [
         "evidence/research/neumann_native_inverse_coherent_winding_20261227/README.md",
         "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-unshadowed-odd-winding-dense.md",
-        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-final-inverse-winding-exterior.md"
+        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-final-inverse-winding-exterior.md",
+        "record/audits/legacy_batch108_20261228/trace17731781.md",
+        "evidence/executions/20261228/legacy_batch108/trace1773-1781/independent_exact.log",
+        "mathematics/fixed-map/native-anchored-arbitrary-word-and-blank-operator-extension.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_unshadowed_odd_winding.py",
@@ -50924,7 +51061,7 @@
     {
       "id": "BGS-TRACE-1776",
       "title": "Optimal finite deleted Fourier comparator and common-native spectral-field power obstruction (both nonnative)",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/optimal-deleted-winding-large-sieve-obstruction.md",
       "dependencies": [
         "BGS-TRACE-504",
@@ -50940,10 +51077,13 @@
         "BGS-TRACE-1774",
         "BGS-TRACE-1775"
       ],
-      "dependency_scope": "Independent mathematical review of exact scoped inverse, transport, or winding proof. Finite replays and Lean verify only listed constituent finite identities. Actual-native, general deterministic, and NONNATIVE comparators are distinguished; no literal BGS conclusion.",
+      "dependency_scope": "Independent mathematical review of exact scoped inverse, transport, or winding proof. Finite replays and Lean verify only listed constituent finite identities. Actual-native, general deterministic, and NONNATIVE comparators are distinguished; no literal BGS conclusion. Independent review includes these exact separate companion proofs: mathematics/fixed-map/native-spectral-power-comparator.md.",
       "evidence": [
         "evidence/research/neumann_native_inverse_coherent_winding_20261227/README.md",
-        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-final-inverse-winding-exterior.md"
+        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-final-inverse-winding-exterior.md",
+        "record/audits/legacy_batch108_20261228/trace17731781.md",
+        "evidence/executions/20261228/legacy_batch108/trace1773-1781/independent_exact.log",
+        "mathematics/fixed-map/native-spectral-power-comparator.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_arbitrary_word_winding.py",
@@ -50963,7 +51103,7 @@
     {
       "id": "BGS-TRACE-1777",
       "title": "Exact three-moment native parity orbit inverse and linear full-adjoint affine matching",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-three-moment-linear-inverse.md",
       "dependencies": [
         "BGS-TRACE-522",
@@ -50972,11 +51112,14 @@
         "BGS-TRACE-1740",
         "BGS-TRACE-1770"
       ],
-      "dependency_scope": "Independent mathematical review of exact scoped inverse, transport, or winding proof. Finite replays and Lean verify only listed constituent finite identities. Actual-native, general deterministic, and NONNATIVE comparators are distinguished; no literal BGS conclusion.",
+      "dependency_scope": "Independent mathematical review of exact scoped inverse, transport, or winding proof. Finite replays and Lean verify only listed constituent finite identities. Actual-native, general deterministic, and NONNATIVE comparators are distinguished; no literal BGS conclusion. Independent review includes these exact separate companion proofs: mathematics/fixed-map/native-three-moment-full-adjoint-inverse.md.",
       "evidence": [
         "evidence/research/neumann_native_inverse_coherent_winding_20261227/README.md",
         "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-native-three-moment-linear-inverse.md",
-        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-linear-inverse-refinements-exterior.md"
+        "evidence/research/neumann_native_inverse_coherent_winding_20261227/audit-linear-inverse-refinements-exterior.md",
+        "record/audits/legacy_batch108_20261228/trace17731781.md",
+        "evidence/executions/20261228/legacy_batch108/trace1773-1781/independent_exact.log",
+        "mathematics/fixed-map/native-three-moment-full-adjoint-inverse.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_three_moment_linear.py",
@@ -50997,7 +51140,7 @@
     {
       "id": "BGS-TRACE-1778",
       "title": "Native two-moment fixed-physical linear inverse and exact single-moment algebraic projective identification",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-two-moment-cubic-inverse.md",
       "dependencies": [
         "BGS-TRACE-522",
@@ -51007,12 +51150,15 @@
         "BGS-TRACE-1770",
         "BGS-TRACE-1777"
       ],
-      "dependency_scope": "Independent mathematical review of exact scoped inverse or symbolic prime coefficient uniqueness proof. Finite replays and Lean verify only listed constituent finite identities and numerical gates; no literal BGS conclusion.",
+      "dependency_scope": "Independent mathematical review of exact scoped inverse or symbolic prime coefficient uniqueness proof. Finite replays and Lean verify only listed constituent finite identities and numerical gates; no literal BGS conclusion. Independent review includes these exact separate companion proofs: mathematics/fixed-map/native-single-moment-exact-inverse.md.",
       "evidence": [
         "evidence/research/neumann_native_inverse_followup_20261227/README.md",
         "evidence/research/neumann_native_inverse_followup_20261227/audit-native-two-moment-cubic-inverse.md",
         "evidence/research/neumann_native_inverse_followup_20261227/audit-native-single-moment-exact-inverse.md",
-        "evidence/research/neumann_native_inverse_followup_20261227/audit-two-single-moment-gibbs.md"
+        "evidence/research/neumann_native_inverse_followup_20261227/audit-two-single-moment-gibbs.md",
+        "record/audits/legacy_batch108_20261228/trace17731781.md",
+        "evidence/executions/20261228/legacy_batch108/trace1773-1781/independent_exact.log",
+        "mathematics/fixed-map/native-single-moment-exact-inverse.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_two_moment_cubic.py",
@@ -51034,7 +51180,7 @@
     {
       "id": "BGS-TRACE-1779",
       "title": "Finite symbolic prime Frobenius coefficient uniqueness budget and all-Gauss-place improvement",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-symbolic-prime-finite-budget.md",
       "dependencies": [
         "BGS-TRACE-1772"
@@ -51042,7 +51188,9 @@
       "dependency_scope": "Independent mathematical review of exact scoped inverse or symbolic prime coefficient uniqueness proof. Finite replays and Lean verify only listed constituent finite identities and numerical gates; no literal BGS conclusion.",
       "evidence": [
         "evidence/research/neumann_native_inverse_followup_20261227/README.md",
-        "evidence/research/neumann_native_inverse_followup_20261227/audit-symbolic-prime-finite-budget-alt.md"
+        "evidence/research/neumann_native_inverse_followup_20261227/audit-symbolic-prime-finite-budget-alt.md",
+        "record/audits/legacy_batch108_20261228/trace17731781.md",
+        "evidence/executions/20261228/legacy_batch108/trace1773-1781/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_symbolic_prime_finite_budget.py"
@@ -51060,7 +51208,7 @@
     {
       "id": "BGS-TRACE-1780",
       "title": "Native single complete first one-step adjoint moment linear metric inverse at literal physical coupling",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-single-moment-metric-inverse.md",
       "dependencies": [
         "BGS-TRACE-826",
@@ -51074,7 +51222,9 @@
       "evidence": [
         "evidence/research/neumann_native_inverse_followup_20261227/README.md",
         "evidence/research/neumann_native_inverse_followup_20261227/audit-native-single-moment-metric-inverse.md",
-        "evidence/research/neumann_native_inverse_followup_20261227/audit-native-single-moment-metric-gibbs.md"
+        "evidence/research/neumann_native_inverse_followup_20261227/audit-native-single-moment-metric-gibbs.md",
+        "record/audits/legacy_batch108_20261228/trace17731781.md",
+        "evidence/executions/20261228/legacy_batch108/trace1773-1781/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_singleton_metric.py"
@@ -51092,7 +51242,7 @@
     {
       "id": "BGS-TRACE-1781",
       "title": "Exact binary relation orbit fibres, anchored linear metric criterion and uniform physical quantum response inverse for elementary abelian deck signs",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/elementary-abelian-deck-circuit-inverse.md",
       "dependencies": [
         "BGS-TRACE-522",
@@ -51105,7 +51255,9 @@
         "evidence/research/neumann_native_inverse_followup_20261227/README.md",
         "evidence/research/neumann_native_inverse_followup_20261227/audit-elementary-abelian-deck-circuit-inverse.md",
         "evidence/research/neumann_native_inverse_followup_20261227/audit-elementary-abelian-deck-circuit-inverse-gibbs.md",
-        "evidence/research/neumann_native_inverse_followup_20261227/elementary-abelian-deck-source-attribution.md"
+        "evidence/research/neumann_native_inverse_followup_20261227/elementary-abelian-deck-source-attribution.md",
+        "record/audits/legacy_batch108_20261228/trace17731781.md",
+        "evidence/executions/20261228/legacy_batch108/trace1773-1781/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_elementary_abelian_deck_circuit.py",
@@ -51127,7 +51279,7 @@
     {
       "id": "BGS-TRACE-1782",
       "title": "Collective-commutator real block splitting enlarges actual compatible Heisenberg degree and genus corridor",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/heisenberg-commutator-adaptive-corridor.md",
       "dependencies": [
         "BGS-TRACE-1750",
@@ -51140,7 +51292,9 @@
         "evidence/research/neumann_harmonic_signed_followup_20261227/README.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-commutator-adaptive-corridor-deck.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-commutator-adaptive-gibbs.md",
-        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-kinetic-commutator-dense.md"
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-kinetic-commutator-dense.md",
+        "record/audits/legacy_batch108_20261228/trace17821790.md",
+        "evidence/executions/20261228/legacy_batch108/trace1782-1790/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_heisenberg_collective_commutator.py",
@@ -51159,7 +51313,7 @@
     {
       "id": "BGS-TRACE-1783",
       "title": "Exact harmonic Bell reduction and degree-proportional native kinetic gap give stronger compatible moment/genus corridor",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/heisenberg-harmonic-kinetic-degree-corridor.md",
       "dependencies": [
         "BGS-TRACE-1750",
@@ -51172,7 +51326,9 @@
       "evidence": [
         "evidence/research/neumann_harmonic_signed_followup_20261227/README.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-kinetic-degree-corridor-deck.md",
-        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-kinetic-commutator-dense.md"
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-kinetic-commutator-dense.md",
+        "record/audits/legacy_batch108_20261228/trace17821790.md",
+        "evidence/executions/20261228/legacy_batch108/trace1782-1790/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_heisenberg_harmonic_kinetic.py"
@@ -51190,7 +51346,7 @@
     {
       "id": "BGS-TRACE-1784",
       "title": "Actual fixed first-clock arithmetic energy separation and projective unfolded Wasserstein gap among half-character pins",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-first-clock-half-character-microscopic-separation.md",
       "dependencies": [
         "BGS-TRACE-510",
@@ -51201,7 +51357,9 @@
       "evidence": [
         "evidence/research/neumann_harmonic_signed_followup_20261227/README.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-first-clock-half-character-gibbs.md",
-        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-first-clock-half-character-exterior.md"
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-first-clock-half-character-exterior.md",
+        "record/audits/legacy_batch108_20261228/trace17821790.md",
+        "evidence/executions/20261228/legacy_batch108/trace1782-1790/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_first_clock_half_character.py"
@@ -51219,7 +51377,7 @@
     {
       "id": "BGS-TRACE-1785",
       "title": "Exact signed relative determinant-phase boundary primitive and localized weighted scalar parity target for actual half pins",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-signed-gap-poisson-localization.md",
       "dependencies": [
         "BGS-TRACE-522",
@@ -51236,13 +51394,16 @@
         "BGS-TRACE-1774",
         "BGS-TRACE-1775"
       ],
-      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution. Independent review includes these exact separate companion proofs: mathematics/fixed-map/weighted-scalar-parity-relative-gap-phase.md.",
       "evidence": [
         "evidence/research/neumann_harmonic_signed_followup_20261227/README.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-signed-gap-poisson-localization-deck.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-weighted-scalar-parity-relative-gap-exterior.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-weighted-scalar-parity-revised-dense.md",
-        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-final-typography-gauge-companions-exterior.md"
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-final-typography-gauge-companions-exterior.md",
+        "record/audits/legacy_batch108_20261228/trace17821790.md",
+        "evidence/executions/20261228/legacy_batch108/trace1782-1790/independent_exact.log",
+        "mathematics/fixed-map/weighted-scalar-parity-relative-gap-phase.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_signed_gap_poisson_localization.py",
@@ -51261,18 +51422,21 @@
     {
       "id": "BGS-TRACE-1786",
       "title": "Baire-generic fixed Laplace rate obstruction, weak diffuse reference and regularity-sensitive smooth extension",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/fixed-laplace-generic-rate-obstruction.md",
       "dependencies": [
         "BGS-TRACE-1587"
       ],
-      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution. Independent review includes these exact separate companion proofs: mathematics/fixed-map/fixed-laplace-rate-obstruction-extensions.md.",
       "evidence": [
         "evidence/research/neumann_harmonic_signed_followup_20261227/README.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-fixed-laplace-generic-rate-neumann.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-fixed-laplace-rate-obstruction-exterior.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-fixed-laplace-transcription-neumann.md",
-        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-final-typography-gauge-companions-exterior.md"
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-final-typography-gauge-companions-exterior.md",
+        "record/audits/legacy_batch108_20261228/trace17821790.md",
+        "evidence/executions/20261228/legacy_batch108/trace1782-1790/independent_exact.log",
+        "mathematics/fixed-map/fixed-laplace-rate-obstruction-extensions.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_fixed_laplace_rate_obstruction.py",
@@ -51291,7 +51455,7 @@
     {
       "id": "BGS-TRACE-1787",
       "title": "Cumulative arithmetic pair-discrepancy collective gauge improves actual harmonic Heisenberg corridor",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/heisenberg-harmonic-commutator-gauge-corridor.md",
       "dependencies": [
         "BGS-TRACE-1750",
@@ -51301,13 +51465,16 @@
         "BGS-TRACE-1782",
         "BGS-TRACE-1783"
       ],
-      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution. Independent review includes these exact separate companion proofs: mathematics/fixed-map/native-harmonic-gauge-simple-corridor-equivalence.md.",
       "evidence": [
         "evidence/research/neumann_harmonic_signed_followup_20261227/README.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-commutator-gauge-neumann.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-commutator-gauge-gibbs.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-commutator-gauge-corridor-deck.md",
-        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-gauge-simple-equivalence-exterior.md"
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-gauge-simple-equivalence-exterior.md",
+        "record/audits/legacy_batch108_20261228/trace17821790.md",
+        "evidence/executions/20261228/legacy_batch108/trace1782-1790/independent_exact.log",
+        "mathematics/fixed-map/native-harmonic-gauge-simple-corridor-equivalence.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_heisenberg_harmonic_gauge.py"
@@ -51325,20 +51492,23 @@
     {
       "id": "BGS-TRACE-1788",
       "title": "Harmonic partial Bell multiplicity trace-norm refinement, relative factorial trace moments and moderate deviations",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/heisenberg-harmonic-relative-trace-moderate-deviations.md",
       "dependencies": [
         "BGS-TRACE-1783",
         "BGS-TRACE-1787"
       ],
-      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution. Independent review includes these exact separate companion proofs: mathematics/fixed-map/heisenberg-gauge-relative-trace-one-sixth-companion.md.",
       "evidence": [
         "evidence/research/neumann_harmonic_signed_followup_20261227/README.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-relative-trace-neumann.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-relative-trace-shallow-dense.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-relative-trace-moderate-deviations-deck.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-final-typography-gauge-companions-exterior.md",
-        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-commutator-gauge-corridor-deck.md"
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-commutator-gauge-corridor-deck.md",
+        "record/audits/legacy_batch108_20261228/trace17821790.md",
+        "evidence/executions/20261228/legacy_batch108/trace1782-1790/independent_exact.log",
+        "mathematics/fixed-map/heisenberg-gauge-relative-trace-one-sixth-companion.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_heisenberg_relative_trace.py"
@@ -51357,7 +51527,7 @@
     {
       "id": "BGS-TRACE-1789",
       "title": "Bell insertion degree filtration gives dimension-sharp relative native shallow permutation entries and genus recovery",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-harmonic-shallow-entry-genus-corridor.md",
       "dependencies": [
         "BGS-TRACE-1750",
@@ -51365,14 +51535,17 @@
         "BGS-TRACE-1783",
         "BGS-TRACE-1787"
       ],
-      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution. Independent review includes these exact separate companion proofs: mathematics/fixed-map/native-gauge-shallow-entry-genus-companion.md.",
       "evidence": [
         "evidence/research/neumann_harmonic_signed_followup_20261227/README.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-harmonic-shallow-entry-neumann.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-relative-trace-shallow-dense.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-harmonic-shallow-entry-gibbs.md",
         "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-gauge-simple-equivalence-exterior.md",
-        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-commutator-gauge-corridor-deck.md"
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-commutator-gauge-corridor-deck.md",
+        "record/audits/legacy_batch108_20261228/trace17821790.md",
+        "evidence/executions/20261228/legacy_batch108/trace1782-1790/independent_exact.log",
+        "mathematics/fixed-map/native-gauge-shallow-entry-genus-companion.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_shallow_entry_genus.py"
@@ -51390,7 +51563,7 @@
     {
       "id": "BGS-TRACE-1790",
       "title": "Stable harmonic Laguerre characters, relative polynomial-square Gram, and scale-sensitive compatible trace small-ball",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-harmonic-laguerre-gram-small-ball.md",
       "dependencies": [
         "BGS-TRACE-1750",
@@ -51398,14 +51571,17 @@
         "BGS-TRACE-1787",
         "BGS-TRACE-1788"
       ],
-      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution. Independent review includes these exact separate companion proofs: mathematics/fixed-map/laguerre-gauss-radau-moment-sharpness.md.",
       "evidence": [
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/README.md",
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-harmonic-laguerre-gram-neumann.md",
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-harmonic-laguerre-gram-small-ball-deck.md",
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-harmonic-laguerre-gram-arithmetic.md",
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-laguerre-gauss-radau-sharpness-gibbs.md",
-        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-laguerre-radau-wasserstein-dense.md"
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-laguerre-radau-wasserstein-dense.md",
+        "record/audits/legacy_batch108_20261228/trace17821790.md",
+        "evidence/executions/20261228/legacy_batch108/trace1782-1790/independent_exact.log",
+        "mathematics/fixed-map/laguerre-gauss-radau-moment-sharpness.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_harmonic_laguerre.py",
@@ -51425,21 +51601,24 @@
     {
       "id": "BGS-TRACE-1791",
       "title": "Positive kernel polynomial brackets give quantitative compatible trace CDF and relative small-ball law",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-harmonic-relative-cdf-trace-law.md",
       "dependencies": [
         "BGS-TRACE-1787",
         "BGS-TRACE-1788",
         "BGS-TRACE-1790"
       ],
-      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution. Independent review includes these exact separate companion proofs: mathematics/fixed-map/native-harmonic-relative-cdf-wasserstein-companion.md.",
       "evidence": [
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/README.md",
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-harmonic-relative-cdf-neumann.md",
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-harmonic-relative-cdf-trace-law-deck.md",
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-harmonic-relative-cdf-trace-law-arithmetic.md",
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-harmonic-relative-cdf-wasserstein-deck.md",
-        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-laguerre-radau-wasserstein-dense.md"
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-laguerre-radau-wasserstein-dense.md",
+        "record/audits/legacy_batch108_20261228/trace17911799.md",
+        "evidence/executions/20261228/legacy_batch108/trace1791-1799/independent_exact.log",
+        "mathematics/fixed-map/native-harmonic-relative-cdf-wasserstein-companion.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_harmonic_relative_cdf.py",
@@ -51458,7 +51637,7 @@
     {
       "id": "BGS-TRACE-1792",
       "title": "Sharp algebraic-time Weyl-algebra normalizers and literal all-clock algebraic escape with primitive dephased Weyl intensity",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-all-clock-weyl-algebraic-escape.md",
       "dependencies": [
         "BGS-TRACE-826",
@@ -51469,7 +51648,9 @@
       "evidence": [
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/README.md",
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-all-clock-weyl-escape-neumann.md",
-        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-laguerre-weyl-dense.md"
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-laguerre-weyl-dense.md",
+        "record/audits/legacy_batch108_20261228/trace17911799.md",
+        "evidence/executions/20261228/legacy_batch108/trace1791-1799/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_all_clock_weyl_escape.py",
@@ -51490,7 +51671,7 @@
     {
       "id": "BGS-TRACE-1793",
       "title": "Simultaneous native p-half and all cyclotomic projective relative phase laws by distinct secular splitting fields",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-joint-all-p-galois-phase-independence.md",
       "dependencies": [
         "BGS-TRACE-826",
@@ -51502,7 +51683,9 @@
       "evidence": [
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/README.md",
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-joint-p-galois-neumann.md",
-        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-joint-all-p-q-field-distinction-arithmetic.md"
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-joint-all-p-q-field-distinction-arithmetic.md",
+        "record/audits/legacy_batch108_20261228/trace17911799.md",
+        "evidence/executions/20261228/legacy_batch108/trace1791-1799/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_joint_alternatives.py",
@@ -51523,7 +51706,7 @@
     {
       "id": "BGS-TRACE-1794",
       "title": "Actual q-half Jacobi residue tower gives alternate-only secular branch and full original-relative joint phase independence",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-joint-all-qhalf-field-distinction.md",
       "dependencies": [
         "BGS-TRACE-826",
@@ -51536,13 +51719,15 @@
       "evidence": [
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/README.md",
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-joint-all-p-q-field-distinction-arithmetic.md",
-        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-joint-all-qhalf-field-distinction-deck.md"
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-joint-all-qhalf-field-distinction-deck.md",
+        "record/audits/legacy_batch108_20261228/trace17911799.md",
+        "evidence/executions/20261228/legacy_batch108/trace1791-1799/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_joint_alternatives.py",
         "computations/verification/verify_neumann_native_joint_alternatives_independent.py"
       ],
-      "boundary": "Actual position half-character and combined Galois/momentum signs at every N=41^n. True open Jacobi, simple F41 base residues, derivative −2η mod η², Tate gluing with all native normalized gaps below e, selected degree4/5 pair has no rationally parallel native difference and no third rational-collinear alternative; real toric scale simple alternative-only local pair branch, verified extremal 5-adic minors. Original S_N field distinct from every q-half splitting field (degree≤N!), implying original projective torus independent of complete all 4φ(N)−1 alternatives' joint late closure. Does not assert all q-half factors are mutually independent, full q-half S_N, uniform finite-clock onset, or actual pin law.",
+      "boundary": "Actual position half-character and combined Galois/momentum signs at every N=41^n. True open Jacobi, simple roots of the residue polynomial over F41 in its algebraic closure, derivative −2η mod η², Tate gluing with all native normalized gaps below e, selected degree4/5 pair has no rationally parallel native difference and no third rational-collinear alternative; real toric scale simple alternative-only local pair branch, verified extremal 5-adic minors. Original S_N field distinct from every q-half splitting field (degree≤N!), implying original projective torus independent of complete all 4φ(N)−1 alternatives' joint late closure. Does not assert all q-half factors are mutually independent, full q-half S_N, uniform finite-clock onset, or actual pin law.",
       "state": "proved",
       "external_dependencies": [
         "EXT-POPESCU-2023"
@@ -51557,17 +51742,20 @@
     {
       "id": "BGS-TRACE-1795",
       "title": "Ordered late native alternative extremes, canonical ensemble concentration and nonlinear original-intensity estimator obstruction",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-joint-late-alternative-extremes.md",
       "dependencies": [
         "BGS-TRACE-1793",
         "BGS-TRACE-1794",
         "BGS-TRACE-1740"
       ],
-      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution. Independent review includes these exact separate companion proofs: mathematics/fixed-map/native-joint-late-nonlinear-readout-obstruction.md.",
       "evidence": [
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/README.md",
-        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-joint-late-extremes-estimator-arithmetic.md"
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-joint-late-extremes-estimator-arithmetic.md",
+        "record/audits/legacy_batch108_20261228/trace17911799.md",
+        "evidence/executions/20261228/legacy_batch108/trace1791-1799/independent_exact.log",
+        "mathematics/fixed-map/native-joint-late-nonlinear-readout-obstruction.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_joint_late_extremes.py"
@@ -51585,7 +51773,7 @@
     {
       "id": "BGS-TRACE-1796",
       "title": "Sharp entropy-scale conditional scalar Haar moment pin envelope and all-orders positive-moment sensitivity barrier",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-conditioned-moment-entropy-pin-envelope.md",
       "dependencies": [
         "BGS-TRACE-522",
@@ -51598,7 +51786,9 @@
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-conditioned-moment-entropy-neumann.md",
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-conditioned-moment-entropy-pin-envelope-deck.md",
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/schensted-linear-haar-moment-source-attribution.md",
-        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-schensted-primary-leaf-exterior.md"
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-schensted-primary-leaf-exterior.md",
+        "record/audits/legacy_batch108_20261228/trace17911799.md",
+        "evidence/executions/20261228/legacy_batch108/trace1791-1799/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_conditioned_moment_entropy.py"
@@ -51618,7 +51808,7 @@
     {
       "id": "BGS-TRACE-1797",
       "title": "Exact complete-channel trace-norm no-pin-gain for uniform and positively marked native compatible averages",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-complete-channel-absolute-pin-information-barrier.md",
       "dependencies": [
         "BGS-TRACE-522",
@@ -51626,12 +51816,15 @@
         "BGS-TRACE-1760",
         "BGS-TRACE-1796"
       ],
-      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution. Independent review includes these exact separate companion proofs: mathematics/fixed-map/native-weighted-complete-pin-method-obstruction.md.",
       "evidence": [
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/README.md",
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-complete-channel-absolute-pin-neumann.md",
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-complete-channel-absolute-pin-deck.md",
-        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-weighted-complete-pin-method-deck.md"
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-weighted-complete-pin-method-deck.md",
+        "record/audits/legacy_batch108_20261228/trace17911799.md",
+        "evidence/executions/20261228/legacy_batch108/trace1791-1799/independent_exact.log",
+        "mathematics/fixed-map/native-weighted-complete-pin-method-obstruction.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_complete_channel_absolute_pin.py",
@@ -51650,7 +51843,7 @@
     {
       "id": "BGS-TRACE-1798",
       "title": "Fixed physical hidden arithmetic-cover spectral obstructions with trivial commuting affine centralizer",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/fixed-physical-arithmetic-cover-obstruction.md",
       "dependencies": [
         "BGS-TRACE-120",
@@ -51660,7 +51853,9 @@
       "evidence": [
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/README.md",
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-fixed-physical-cover-dense.md",
-        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-fixed-physical-arithmetic-cover-deck.md"
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-fixed-physical-arithmetic-cover-deck.md",
+        "record/audits/legacy_batch108_20261228/trace17911799.md",
+        "evidence/executions/20261228/legacy_batch108/trace1791-1799/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_fixed_physical_arithmetic_cover.py",
@@ -51679,7 +51874,7 @@
     {
       "id": "BGS-TRACE-1799",
       "title": "Actual fixed physical second-clock coherent Walsh parity projection and dimension-tower oscillation",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-second-clock-protected-parity-oscillation.md",
       "dependencies": [
         "BGS-TRACE-487",
@@ -51690,7 +51885,9 @@
       "evidence": [
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/README.md",
         "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-second-clock-protected-parity-gibbs.md",
-        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-second-clock-protected-parity-exterior.md"
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-second-clock-protected-parity-exterior.md",
+        "record/audits/legacy_batch108_20261228/trace17911799.md",
+        "evidence/executions/20261228/legacy_batch108/trace1791-1799/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_second_clock_protected_parity.py"
@@ -51708,7 +51905,7 @@
     {
       "id": "BGS-TRACE-1800",
       "title": "Actual fixed-physical large-strength layer-cake Fourier escape and direct complete conditioned Haar gap transfer",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-large-beta-layer-cake-escape.md",
       "dependencies": [
         "BGS-TRACE-522",
@@ -51724,7 +51921,9 @@
       "evidence": [
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/README.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-large-beta-layer-cake-neumann.md",
-        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-large-beta-layer-cake-escape-deck.md"
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-large-beta-layer-cake-escape-deck.md",
+        "record/audits/legacy_batch108_20261228/trace18001808.md",
+        "evidence/executions/20261228/legacy_batch108/trace1800-1808/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_large_beta_layer_cake.py"
@@ -51742,7 +51941,7 @@
     {
       "id": "BGS-TRACE-1801",
       "title": "Literal all-offset coherent broad total-label monitored strict logarithmic leakage at every nonzero algebraic strength",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-broad-monitor-exact-logarithmic-leakage.md",
       "dependencies": [
         "BGS-TRACE-1792",
@@ -51754,7 +51953,9 @@
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/README.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-monitor-exact-logarithmic-leakage-alt.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-monitor-exact-logarithmic-leakage-deck.md",
-        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-monitor-exact-logarithmic-leakage-neumann.md"
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-monitor-exact-logarithmic-leakage-neumann.md",
+        "record/audits/legacy_batch108_20261228/trace18001808.md",
+        "evidence/executions/20261228/legacy_batch108/trace1800-1808/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_broad_monitor_exact_logarithmic_leakage.py"
@@ -51774,7 +51975,7 @@
     {
       "id": "BGS-TRACE-1802",
       "title": "Harmonic Schur convolution gives actual all-permutation relative Heisenberg entries and individual genus recovery below degree exponent 1/6",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-harmonic-schur-all-permutation-genus.md",
       "dependencies": [
         "BGS-TRACE-1730",
@@ -51790,7 +51991,9 @@
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/README.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-all-permutation-neumann.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-repeated-arithmetic.md",
-        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-all-permutation-genus-deck.md"
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-all-permutation-genus-deck.md",
+        "record/audits/legacy_batch108_20261228/trace18001808.md",
+        "evidence/executions/20261228/legacy_batch108/trace1800-1808/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_harmonic_schur_all_permutation.py",
@@ -51809,7 +52012,7 @@
     {
       "id": "BGS-TRACE-1803",
       "title": "Repeated-index Schur transfer, absolute signed diagram control, positive mixed coordinate factorial moments and joint logarithmic tails",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-harmonic-schur-repeated-diagram-companion.md",
       "dependencies": [
         "BGS-TRACE-1752",
@@ -51821,7 +52024,9 @@
       "evidence": [
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/README.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-repeated-arithmetic.md",
-        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-repeated-diagram-deck.md"
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-repeated-diagram-deck.md",
+        "record/audits/legacy_batch108_20261228/trace18001808.md",
+        "evidence/executions/20261228/legacy_batch108/trace1800-1808/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_harmonic_schur_repeated.py",
@@ -51840,7 +52045,7 @@
     {
       "id": "BGS-TRACE-1804",
       "title": "Sharp actual even-winding commutator-anchor gap and two-primitive coercivity on every exact native Floquet eigenspace",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-even-winding-commutator-anchor-gap.md",
       "dependencies": [
         "BGS-TRACE-522",
@@ -51855,14 +52060,18 @@
         "BGS-TRACE-1700",
         "BGS-TRACE-1703"
       ],
-      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution. Independent review includes these exact separate companion proofs: mathematics/fixed-map/native-two-primitive-stationary-collective-gap.md, mathematics/fixed-map/native-pure-charge-two-primitive-gap.md.",
       "evidence": [
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/README.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-even-winding-commutator-anchor-deck.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-even-winding-commutator-anchor-neumann.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-two-primitive-stationary-collective-gap-deck.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-two-primitive-stationary-pure-charge-neumann.md",
-        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-pure-charge-two-primitive-gap-deck.md"
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-pure-charge-two-primitive-gap-deck.md",
+        "record/audits/legacy_batch108_20261228/trace18001808.md",
+        "evidence/executions/20261228/legacy_batch108/trace1800-1808/independent_exact.log",
+        "mathematics/fixed-map/native-two-primitive-stationary-collective-gap.md",
+        "mathematics/fixed-map/native-pure-charge-two-primitive-gap.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_even_stationary_charge.py"
@@ -51883,7 +52092,7 @@
     {
       "id": "BGS-TRACE-1805",
       "title": "Quantitative joint native compatible matrix-entry rectangle law and fixed-cell projective complex Gaussian convergence",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-harmonic-joint-matrix-entry-cdf.md",
       "dependencies": [
         "BGS-TRACE-1750",
@@ -51894,13 +52103,16 @@
         "BGS-TRACE-1802",
         "BGS-TRACE-1803"
       ],
-      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution. Independent review includes these exact separate companion proofs: mathematics/fixed-map/native-harmonic-projective-complex-entry-clt.md.",
       "evidence": [
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/README.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-joint-matrix-entry-cdf-arithmetic.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-joint-matrix-entry-cdf-neumann.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-projective-complex-entry-clt-arithmetic.md",
-        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-joint-cdf-unbalanced-dense.md"
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-joint-cdf-unbalanced-dense.md",
+        "record/audits/legacy_batch108_20261228/trace18001808.md",
+        "evidence/executions/20261228/legacy_batch108/trace1800-1808/independent_exact.log",
+        "mathematics/fixed-map/native-harmonic-projective-complex-entry-clt.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_harmonic_joint_matrix_entry_cdf.py",
@@ -51920,7 +52132,7 @@
     {
       "id": "BGS-TRACE-1806",
       "title": "Actual broad monitored tensor survivor marginal flatness and conditional reduction of all moving two-copy gaps to zero center",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-broad-survivor-marginals-and-moving-gap-reduction.md",
       "dependencies": [
         "BGS-TRACE-1293",
@@ -51937,7 +52149,9 @@
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/README.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-survivor-marginals-arithmetic.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-survivor-marginals-and-moving-gap-reduction-alt.md",
-        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-survivor-marginals-moving-neumann.md"
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-survivor-marginals-moving-neumann.md",
+        "record/audits/legacy_batch108_20261228/trace18001808.md",
+        "evidence/executions/20261228/legacy_batch108/trace1800-1808/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_broad_survivor_moving_reduction.py",
@@ -51956,7 +52170,7 @@
     {
       "id": "BGS-TRACE-1807",
       "title": "Centered actual fixed-winding eigenbasis spreading, sharp inverse participation and coherent distinct-pair exchange suppression",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-holonomy-centered-eigenbasis-spreading.md",
       "dependencies": [
         "BGS-TRACE-1293",
@@ -51967,7 +52181,9 @@
       "evidence": [
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/README.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-holonomy-centered-eigenbasis-spreading-deck.md",
-        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-holonomy-centered-spreading-neumann.md"
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-holonomy-centered-spreading-neumann.md",
+        "record/audits/legacy_batch108_20261228/trace18001808.md",
+        "evidence/executions/20261228/legacy_batch108/trace1800-1808/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_even_stationary_charge.py"
@@ -51985,7 +52201,7 @@
     {
       "id": "BGS-TRACE-1808",
       "title": "Scalar-safe full-cover unequal-slot harmonic compatible channels and chosen matrix gauge raw complex Gaussian trace and fixed-entry laws",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-unbalanced-harmonic-chosen-gauge-complex-law.md",
       "dependencies": [
         "BGS-TRACE-502",
@@ -52005,7 +52221,9 @@
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-unbalanced-harmonic-chosen-gauge-neumann.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-unbalanced-harmonic-chosen-gauge-complex-law-arithmetic.md",
         "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-joint-cdf-unbalanced-dense.md",
-        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-unbalanced-harmonic-chosen-gauge-exterior.md"
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-unbalanced-harmonic-chosen-gauge-exterior.md",
+        "record/audits/legacy_batch108_20261228/trace18001808.md",
+        "evidence/executions/20261228/legacy_batch108/trace1800-1808/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_unbalanced_harmonic_chosen_gauge.py",
@@ -52364,7 +52582,7 @@
     {
       "id": "BGS-TRACE-1818",
       "title": "Actual near-cubic and exact cubic logarithmic complementary monitored singular-rank bounds from invariant SUM-graph packet covariance",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-haar-sum-graph-near-cubic-monitor-singular-rank.md",
       "dependencies": [
         "BGS-TRACE-1259",
@@ -52379,13 +52597,16 @@
         "BGS-TRACE-1812",
         "BGS-TRACE-1817"
       ],
-      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution. Independent review includes these exact separate companion proofs: mathematics/fixed-map/native-physical-free-graph-exact-cubic-monitor-rank-companion.md.",
       "evidence": [
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/README.md",
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-haar-sum-graph-near-cubic-monitor-singular-rank-neumann.md",
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-haar-sum-graph-near-cubic-monitor-singular-rank-deck.md",
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-physical-free-graph-exact-cubic-monitor-rank-neumann.md",
-        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-haar-sum-and-physical-free-monitor-rank-arithmetic.md"
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-haar-sum-and-physical-free-monitor-rank-arithmetic.md",
+        "record/audits/legacy_batch108_20261228/trace18181826.md",
+        "evidence/executions/20261228/legacy_batch108/trace1818-1826/independent_exact.log",
+        "mathematics/fixed-map/native-physical-free-graph-exact-cubic-monitor-rank-companion.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_sum_graph_monitor_rank.py"
@@ -52403,7 +52624,7 @@
     {
       "id": "BGS-TRACE-1819",
       "title": "Uniform two-sided near-volume conditional ball bounds via homoclinic Gibbs translations and untrimmed native near-cubic coherent covariance",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-gibbs-homoclinic-conditional-frostman.md",
       "dependencies": [
         "BGS-TRACE-1293",
@@ -52412,7 +52633,7 @@
         "BGS-TRACE-1817",
         "BGS-TRACE-1818"
       ],
-      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution. Independent review includes these exact separate companion proofs: mathematics/fixed-map/native-gibbs-homoclinic-conditional-net-companion.md.",
       "evidence": [
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/README.md",
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/native-gibbs-homoclinic-conditional-frostman-literature-note.md",
@@ -52421,7 +52642,10 @@
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-gibbs-homoclinic-conditional-frostman-deck.md",
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-gibbs-homoclinic-conditional-net-companion-arithmetic.md",
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-gibbs-homoclinic-conditional-net-dense.md",
-        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-gibbs-homoclinic-conditional-net-neumann.md"
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-gibbs-homoclinic-conditional-net-neumann.md",
+        "record/audits/legacy_batch108_20261228/trace18181826.md",
+        "evidence/executions/20261228/legacy_batch108/trace1818-1826/independent_exact.log",
+        "mathematics/fixed-map/native-gibbs-homoclinic-conditional-net-companion.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_gibbs_homoclinic_conditional_frostman.py",
@@ -52441,7 +52665,7 @@
     {
       "id": "BGS-TRACE-1820",
       "title": "Sharp actual near-unit singular-rank pressure law for complementary hard broad monitor at centered sub-Ehrenfest logarithmic clocks",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-hard-monitor-logarithmic-pressure-rank-law.md",
       "dependencies": [
         "BGS-TRACE-1259",
@@ -52456,13 +52680,16 @@
         "BGS-TRACE-1817",
         "BGS-TRACE-1818"
       ],
-      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution. Independent review includes these exact separate companion proofs: mathematics/fixed-map/native-hard-monitor-supercritical-collision-pressure-lower.md.",
       "evidence": [
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/README.md",
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-hard-monitor-logarithmic-pressure-rank-law-neumann.md",
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-hard-monitor-logarithmic-pressure-rank-law-dense.md",
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-hard-monitor-supercritical-collision-pressure-lower-alt.md",
-        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-hard-monitor-supercritical-collision-pressure-lower-neumann.md"
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-hard-monitor-supercritical-collision-pressure-lower-neumann.md",
+        "record/audits/legacy_batch108_20261228/trace18181826.md",
+        "evidence/executions/20261228/legacy_batch108/trace1818-1826/independent_exact.log",
+        "mathematics/fixed-map/native-hard-monitor-supercritical-collision-pressure-lower.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_hard_monitor_logarithmic_pressure_rank.py",
@@ -52482,7 +52709,7 @@
     {
       "id": "BGS-TRACE-1821",
       "title": "Rank-sensitive two-sided conditional Gibbs regularity for arbitrary integral affine factors and projected coherent covariances",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/gibbs-integral-affine-factor-conditional-regularity-revised.md",
       "dependencies": [
         "BGS-TRACE-958",
@@ -52496,7 +52723,9 @@
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/README.md",
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-gibbs-integral-affine-factor-conditional-regularity-neumann.md",
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-gibbs-integral-affine-factor-conditional-regularity-dense.md",
-        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/gibbs-integral-affine-factor-conditional-regularity-finite-receipt.md"
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/gibbs-integral-affine-factor-conditional-regularity-finite-receipt.md",
+        "record/audits/legacy_batch108_20261228/trace18181826.md",
+        "evidence/executions/20261228/legacy_batch108/trace1818-1826/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_gibbs_integral_affine_factor_conditional_regularity.py"
@@ -52514,7 +52743,7 @@
     {
       "id": "BGS-TRACE-1822",
       "title": "Actual effective operator-Schmidt delocalization with sharp exponential assigned Pell-cycle spacing",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/native-shadowed-schmidt-Pell-separation-refinement.md",
       "dependencies": [
         "BGS-TRACE-1814",
@@ -52527,7 +52756,9 @@
       "evidence": [
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/README.md",
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/audit-native-shadowed-schmidt-Pell-separation-arithmetic.md",
-        "evidence/research/grothendieck_hard_monitor_pressure_20261227/audit-native-shadowed-schmidt-Pell-separation-neumann.md"
+        "evidence/research/grothendieck_hard_monitor_pressure_20261227/audit-native-shadowed-schmidt-Pell-separation-neumann.md",
+        "record/audits/legacy_batch108_20261228/trace18181826.md",
+        "evidence/executions/20261228/legacy_batch108/trace1818-1826/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_shadowed_schmidt_pell_separation.py"
@@ -52545,7 +52776,7 @@
     {
       "id": "BGS-TRACE-1823",
       "title": "Capped expansion clocks and a super-half-Ehrenfest pressure law for near-unit singular ranks of the actual hard monitor",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/hard-monitor-capped-pressure-rank.md",
       "dependencies": [
         "BGS-TRACE-1307",
@@ -52560,7 +52791,9 @@
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-four-source-review.md",
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-capped-pressure-audit.md",
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-capped-plateau-spectral-review.md",
-        "evidence/research/grothendieck_hard_monitor_pressure_20261227/capped-finite-verification.md"
+        "evidence/research/grothendieck_hard_monitor_pressure_20261227/capped-finite-verification.md",
+        "record/audits/legacy_batch108_20261228/trace18181826.md",
+        "evidence/executions/20261228/legacy_batch108/trace1818-1826/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_capped_pressure_rank.py"
@@ -52578,7 +52811,7 @@
     {
       "id": "BGS-TRACE-1824",
       "title": "Algebraic radial bulk collapse, fixed-time Bernoulli singular law and nonnormality of the literal hard Green monitor",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/hard-monitor-radial-bulk.md",
       "dependencies": [
         "BGS-TRACE-1307",
@@ -52590,7 +52823,9 @@
       "evidence": [
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/README.md",
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-four-source-review.md",
-        "evidence/research/grothendieck_hard_monitor_pressure_20261227/radial-finite-and-lean-receipt.txt"
+        "evidence/research/grothendieck_hard_monitor_pressure_20261227/radial-finite-and-lean-receipt.txt",
+        "record/audits/legacy_batch108_20261228/trace18181826.md",
+        "evidence/executions/20261228/legacy_batch108/trace1818-1826/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_hard_monitor_radial_bulk.py"
@@ -52608,7 +52843,7 @@
     {
       "id": "BGS-TRACE-1825",
       "title": "Simultaneous all-order rank approximation and a stopped fractal Weyl upper bound for the actual hard monitor",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/hard-monitor-smooth-stopped-fractal-weyl.md",
       "dependencies": [
         "BGS-TRACE-1307",
@@ -52622,7 +52857,9 @@
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/README.md",
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-four-source-review.md",
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-smooth-stopped-audit.md",
-        "evidence/research/grothendieck_hard_monitor_pressure_20261227/plateau-finite-verification.md"
+        "evidence/research/grothendieck_hard_monitor_pressure_20261227/plateau-finite-verification.md",
+        "record/audits/legacy_batch108_20261228/trace18181826.md",
+        "evidence/executions/20261228/legacy_batch108/trace1818-1826/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_polynomial_singular_plateau.py"
@@ -52640,7 +52877,7 @@
     {
       "id": "BGS-TRACE-1826",
       "title": "Complete positive polynomial singular plateau and Renyi pressure slope for the hard monitored map",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/hard-monitor-polynomial-singular-plateau-entropy.md",
       "dependencies": [
         "BGS-TRACE-1307",
@@ -52657,7 +52894,9 @@
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-four-source-review.md",
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-capped-plateau-spectral-review.md",
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-smooth-stopped-audit.md",
-        "evidence/research/grothendieck_hard_monitor_pressure_20261227/plateau-finite-verification.md"
+        "evidence/research/grothendieck_hard_monitor_pressure_20261227/plateau-finite-verification.md",
+        "record/audits/legacy_batch108_20261228/trace18181826.md",
+        "evidence/executions/20261228/legacy_batch108/trace1818-1826/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_polynomial_singular_plateau.py"
@@ -52675,7 +52914,7 @@
     {
       "id": "BGS-TRACE-1827",
       "title": "Exact dual-port hard-count reciprocity, Haar-carrier transfer and sharp adjoint pinned obstruction",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/dual-port-carrier-hard-counts.md",
       "dependencies": [
         "BGS-TRACE-1351",
@@ -52686,7 +52925,9 @@
       "evidence": [
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/README.md",
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-dual-port-peer.md",
-        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/dual-port-carrier-replay.json"
+        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/dual-port-carrier-replay.json",
+        "record/audits/legacy_batch108_20261228/trace18271835.md",
+        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/dual_port_carrier_replay.py"
@@ -52704,7 +52945,7 @@
     {
       "id": "BGS-TRACE-1828",
       "title": "Exact local Lipschitz transport cost and pinned inverse-speed overlap sum rule",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/optional-dual-port-transport-speeds.md",
       "dependencies": [
         "BGS-TRACE-1827",
@@ -52717,7 +52958,9 @@
       "evidence": [
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/README.md",
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-dual-port-peer.md",
-        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/optional-dual-port-transport-speeds-replay.json"
+        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/optional-dual-port-transport-speeds-replay.json",
+        "record/audits/legacy_batch108_20261228/trace18271835.md",
+        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/optional_dual_port_transport_speeds_replay.py",
@@ -52736,7 +52979,7 @@
     {
       "id": "BGS-TRACE-1829",
       "title": "Exact compatible-grid analytic comparison with prescribed pin levels and stable regularity-controlled one-step reconstruction",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/pinned-compatible-surgery.md",
       "dependencies": [
         "BGS-TRACE-113",
@@ -52751,7 +52994,9 @@
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/README.md",
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-pinned-analytic-comparator.md",
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/pinned-compatible-finite-replay.txt",
-        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/pinned-compatible-lean-replay.txt"
+        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/pinned-compatible-lean-replay.txt",
+        "record/audits/legacy_batch108_20261228/trace18271835.md",
+        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_pinned_compatible_surgery.py"
@@ -52771,7 +53016,7 @@
     {
       "id": "BGS-TRACE-1830",
       "title": "Actual complete fixed-word tracial law, Jordan run mixture and collision-pressure shifted singular tails",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/hard_monitor_jordan_mixture_shifted_singular_law.md",
       "dependencies": [
         "BGS-TRACE-1259",
@@ -52785,7 +53030,9 @@
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/README.md",
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-three-frozen-candidates.md",
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/jordan_finite_and_lean_receipt.txt",
-        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-jordan-independent-arithmetic-reader.md"
+        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-jordan-independent-arithmetic-reader.md",
+        "record/audits/legacy_batch108_20261228/trace18271835.md",
+        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_hard_monitor_jordan_mixture.py"
@@ -52803,7 +53050,7 @@
     {
       "id": "BGS-TRACE-1831",
       "title": "Actual stable logarithmic nonzero-twist interpolation of native Heisenberg marked returns",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/recentered-native-marked-return-interpolation.md",
       "dependencies": [
         "BGS-TRACE-522",
@@ -52812,13 +53059,16 @@
         "BGS-TRACE-1613",
         "BGS-TRACE-1792"
       ],
-      "dependency_scope": "Exact mathematical source reviewed within its stated assumptions. Finite/numerical and Lean gates cover constituent finite identities only. No full BGS result or unmonitored pinned law; final branch checks remain separate.",
+      "dependency_scope": "Exact mathematical source reviewed within its stated assumptions. Finite/numerical and Lean gates cover constituent finite identities only. No full BGS result or unmonitored pinned law; final branch checks remain separate. Independent review includes these exact separate companion proofs: mathematics/fixed-map/recentered-native-corollaries.md.",
       "evidence": [
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/README.md",
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-three-frozen-candidates.md",
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-recentered-clock-independent-corollary.md",
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/recentered-finite-replay.txt",
-        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/recentered-lean-replay.txt"
+        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/recentered-lean-replay.txt",
+        "record/audits/legacy_batch108_20261228/trace18271835.md",
+        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log",
+        "mathematics/fixed-map/recentered-native-corollaries.md"
       ],
       "verifiers": [
         "computations/verification/verify_native_recentered_marked_interpolation.py"
@@ -52836,7 +53086,7 @@
     {
       "id": "BGS-TRACE-1832",
       "title": "Strictly subcubic algebraic count in an inverse-log-squared annulus of the actual hard Green monitor",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/hard-monitor-strict-subcubic-inverse-log-squared.md",
       "dependencies": [
         "BGS-TRACE-1307",
@@ -52853,7 +53103,9 @@
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/README.md",
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/audit_strict_subcubic_inverse_log_squared.md",
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/strict_subcubic_finite_verification.md",
-        "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/independent-four-claim-logic-review.md"
+        "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/independent-four-claim-logic-review.md",
+        "record/audits/legacy_batch108_20261228/trace18271835.md",
+        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_strict_subcubic_inverse_log_squared.py"
@@ -52871,7 +53123,7 @@
     {
       "id": "BGS-TRACE-1833",
       "title": "Strictly subcubic singular-rank approximation after a squared-logarithmic time, with a Parry-word transfer application",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/hard-monitor-time-tapered-strict-subcubic-singular-rank.md",
       "dependencies": [
         "BGS-TRACE-1307",
@@ -52885,13 +53137,16 @@
         "BGS-TRACE-1823",
         "BGS-TRACE-1832"
       ],
-      "dependency_scope": "Exact mathematical source reviewed within its stated assumptions. Finite/numerical and Lean gates cover constituent finite identities only. No full BGS result or unmonitored pinned law; final branch checks remain separate.",
+      "dependency_scope": "Exact mathematical source reviewed within its stated assumptions. Finite/numerical and Lean gates cover constituent finite identities only. No full BGS result or unmonitored pinned law; final branch checks remain separate. Independent review includes these exact separate companion proofs: mathematics/fixed-map/parry-word-time-tapered-strict-subcubic-corollary.md.",
       "evidence": [
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/README.md",
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/audit_time_tapered_strict_subcubic_singular_rank.md",
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/time_tapered_finite_verification.md",
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/independent-four-claim-logic-review.md",
-        "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/parry_word_finite_verification.md"
+        "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/parry_word_finite_verification.md",
+        "record/audits/legacy_batch108_20261228/trace18271835.md",
+        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log",
+        "mathematics/fixed-map/parry-word-time-tapered-strict-subcubic-corollary.md"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_time_tapered_singular_rank.py",
@@ -52911,7 +53166,7 @@
     {
       "id": "BGS-TRACE-1834",
       "title": "Two-sided polynomial-resolution pseudospectral count at fixed interior radius for the literal hard monitor",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/hard-monitor-interior-polynomial-pseudospectral-count.md",
       "dependencies": [
         "BGS-TRACE-1259",
@@ -52926,7 +53181,9 @@
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/interior_polynomial_finite_and_lean_receipt.txt",
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/independent_interior_and_unit_edge_audit.md",
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/independent-shift-controls.txt",
-        "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/independent-four-claim-logic-review.md"
+        "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/independent-four-claim-logic-review.md",
+        "record/audits/legacy_batch108_20261228/trace18271835.md",
+        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_hard_monitor_interior_polynomial.py",
@@ -52945,7 +53202,7 @@
     {
       "id": "BGS-TRACE-1835",
       "title": "Unit-circle logarithmic-resolution pseudospectral exponent for the actual hard monitor",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "source": "mathematics/fixed-map/hard-monitor-unit-edge-logarithmic-resolution.md",
       "dependencies": [
         "BGS-TRACE-1259",
@@ -52963,7 +53220,9 @@
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/audit_unit_edge_log_resolution.md",
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/independent_interior_and_unit_edge_audit.md",
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/independent-shift-controls.txt",
-        "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/independent-four-claim-logic-review.md"
+        "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/independent-four-claim-logic-review.md",
+        "record/audits/legacy_batch108_20261228/trace18271835.md",
+        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_hard_monitor_unit_edge.py",

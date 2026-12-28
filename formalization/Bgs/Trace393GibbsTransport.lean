@@ -45,8 +45,9 @@ theorem exp_tangent (s b x : ℝ) :
     congr 1
     ring
   rw [hExp] at h
-  -- The tangent lemma is insensitive to whether its first sum is 1+t or t+1.
-  convert h using 1 <;> ring
+  calc
+    _ = Real.exp (s*b) * (s*(x-b) + 1) := by ring
+    _ ≤ Real.exp (s*x) := by simpa only [add_comm] using h
 
 /-- Exact Jensen transport for a nonnegative finite overlap matrix with
 given row/column masses. For a spectral or coherent overlap these are

@@ -1,0 +1,6 @@
+/tmp/root-main1782-1790/verify_neumann_fixed_laplace_smooth_independent.py:50: DeprecationWarning: `trapz` is deprecated. Use `trapezoid` instead, or one of the numerical integration functions in `scipy.integrate`.
+  Lpsi=np.trapz(abs(dp),xx); Lf=np.trapz(abs(dp*(1.5+.2*xx)+.2*pp),xx); c=1.3
+PASS: 4 quantitative simultaneous-box tests, imposed lower frequency
+PASS: 25,000 normalized central difference Taylor and domination controls
+PASS: exact common-origin rational phase and periodic integration-by-parts bound, 5 harmonics
+PASS: 4 diffuse-jitter smooth-Lipschitz comparison tests; limits and Baire theorem not numerically proved
