@@ -122,7 +122,8 @@ theorem weight_integral : ∫ t in (5/4 : ℝ)..(7/4 : ℝ), weight t = 8/3 := b
           (16 * (4*t - 5)^2) t := by
       intro t _
       have h := (((((hasDerivAt_id' t).const_mul (4 : ℝ)).sub_const 5).pow 3).const_mul (4/3 : ℝ))
-      convert h using 1 <;> ring
+      convert! h using 1 <;>
+        (try funext x) <;> (try dsimp [id]) <;> (try norm_num) <;> ring
     rw [intervalIntegral.integral_eq_sub_of_hasDerivAt hd
       (by apply Continuous.intervalIntegrable; fun_prop)]
     norm_num
@@ -139,7 +140,8 @@ theorem weight_integral : ∫ t in (5/4 : ℝ)..(7/4 : ℝ), weight t = 8/3 := b
           (16 * (7 - 4*t)^2) t := by
       intro t _
       have h := (((((hasDerivAt_id' t).const_mul (4 : ℝ)).const_sub 7).pow 3).const_mul (-(4/3 : ℝ)))
-      convert h using 1 <;> ring
+      convert! h using 1 <;>
+        (try funext x) <;> (try dsimp [id]) <;> (try norm_num) <;> ring
     rw [intervalIntegral.integral_eq_sub_of_hasDerivAt hd
       (by apply Continuous.intervalIntegrable; fun_prop)]
     norm_num
