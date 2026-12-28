@@ -1221,3 +1221,5 @@ Local Lean was unavailable; exact-head compilation is pending.
 [Trace111WeightedCurvature](Bgs/Trace111WeightedCurvature.lean) is a reviewed constituent formalization draft for TRACE111; exact-head compilation pending, no full analytic result claimed.
 
 [Trace112WeightedTransfer](Bgs/Trace112WeightedTransfer.lean) is a reviewed constituent formalization draft for TRACE112; exact-head compilation pending, no full analytic result claimed.
+
+The cycle-31 [DirectionalCompression.lean](Bgs/DirectionalCompression.lean) adds 49 named exact finite complex Hilbert-space constituents linked to TRACE-1839/1840: sharp two-Dirichlet coercivity and observation, directional upper count, exact rank-k perturbation stability and frame-compression geometry. The compiled and independently imported module, exact finite controls and portable replay passed. Native dynamical count, disk existence, unitary dilation universality, erasure sufficiency and full BGS are not claimed as formalized. Full hosted project CI remains required.

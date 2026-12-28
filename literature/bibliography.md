@@ -506,3 +506,7 @@ C. Schensted (1961), *Longest Increasing and Decreasing Subsequences*, Canadian 
 ### Conditional cluster expansion
 
 Daniel Ueltschi, *Cluster expansions and correlation functions*, Moscow Mathematical Journal 4 (2004), 511–522, [arXiv:math-ph/0304003v3](https://arxiv.org/abs/math-ph/0304003v3), Theorem 1 and equations (3), (4). The [primary-source application review](ueltschi_2004_cluster_expansion_sources_20261227.md) specifies the conditional model boundary.
+
+### Higher-rank numerical range
+
+- C.-K. Li and N.-S. Sze, *Canonical forms, higher rank numerical ranges, totally isotropic subspaces, and matrix equations*, [arXiv:0706.1536v2](https://arxiv.org/abs/0706.1536v2), Theorems 2.2, 3.1. [Scoped application](li_sze_2008_higher_rank_numerical_range_sources_20261228.md).

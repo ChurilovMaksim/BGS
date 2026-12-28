@@ -1792,7 +1792,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-1836](../mathematics/fixed-map/hard-monitor-unit-edge-colored-sharp-rank.md) | proved | `BGS-TRACE-1307`, `BGS-TRACE-1825`, `BGS-TRACE-1834`, `BGS-TRACE-1835` | None registered | 8 |
 | [BGS-TRACE-1837](../mathematics/fixed-map/hard-monitor-uniform-jordan-clock-robin-crossover.md) | proved | `BGS-TRACE-1834`, `BGS-TRACE-1835`, `BGS-TRACE-1836` | None registered | 1 |
 | [BGS-TRACE-1838](../mathematics/fixed-map/hard-monitor-two-sided-clock-exterior-floor.md) | proved | `BGS-TRACE-1835`, `BGS-TRACE-1836`, `BGS-TRACE-1837` | None registered | 0 |
-| [BGS-TRACE-1839](../mathematics/fixed-map/hard-monitor-numerical-range-scalar-compressions.md) | proved | `BGS-TRACE-1307`, `BGS-TRACE-1603`, `BGS-TRACE-1825`, `BGS-TRACE-1834`, `BGS-TRACE-1836` | None registered | 3 |
+| [BGS-TRACE-1839](../mathematics/fixed-map/hard-monitor-numerical-range-scalar-compressions.md) | proved | `BGS-TRACE-1307`, `BGS-TRACE-1603`, `BGS-TRACE-1825`, `BGS-TRACE-1834`, `BGS-TRACE-1836` | `EXT-LI-SZE-2008-NUMERICAL-RANGE` | 3 |
 | [BGS-TRACE-1840](../mathematics/fixed-map/hard-monitor-exact-matricial-ball-universality.md) | proved | `BGS-TRACE-1839` | None registered | 0 |
 | [BGS-TRACE-1841](../mathematics/fixed-map/native-static-exterior-occupancy-trace-norm.md) | proved | `BGS-TRACE-1351`, `BGS-TRACE-1363`, `BGS-TRACE-1380`, `BGS-TRACE-1548` | None registered | 3 |
 | [BGS-TRACE-1842](../mathematics/fixed-map/static-stationary-one-body-incidence.md) | proved | `BGS-FM-008`, `BGS-TRACE-1351`, `BGS-TRACE-1363`, `BGS-TRACE-1388`, `BGS-TRACE-1548`, `BGS-TRACE-1841` | None registered | 0 |

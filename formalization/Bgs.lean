@@ -838,3 +838,5 @@ import Bgs.Trace393GibbsTransport
 import Bgs.Trace111WeightedCurvature
 
 import Bgs.Trace112WeightedTransfer
+
+import Bgs.DirectionalCompression

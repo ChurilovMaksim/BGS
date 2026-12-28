@@ -1,0 +1,7 @@
+# Editorial cycle 31 (28 December 2026)
+
+TRACE363 two independently implemented full exact integer power replays (108,322,868,012 dot terms), all four archived diagonals byte-identical; exact actual residual Schur induction now gives normalized finite literal return modulus >1.819334e-5. No infinite subsequence result or new complete Lean proof. TRACE1839/1840 second independent review and 3798 exact finite checks; independent primary Li–Sze refinement gives exact scalar rank after arbitrary deletion and additive rank perturbation, not a matrix-ball optimum or native dynamic result. 49 named actual finite Hilbert-space Lean constituents verified via pinned toolchain and downstream import; 5895 exact numerical/finite controls plus three negative/diagnostic controls. All native approximants, long-time dynamical assumptions and full BGS remain separate.
+
+The complete portable Lean source/patch/import test and replay script are contained in lean1839_1840/portable-source-and-evidence.tar.gz. Extract into a fresh directory and use replay_cycle31.py against its exact archived baseline.
+
+Three-pass 3225-page build PASS, SHA-256 f02d8e7a0907e691c9a4cad6f60dfacd9665cc27a06247d9ea7596f1731b0ccc. Rendered affected pp.2557, 2559–2563 and 2716 visually inspected. Exact historical artifact archived before part deletion. Latest eight archived receipts are generated from the exact complete index; new and existing navigation controls passed in normal and optimized Python with explicit maintenance module path.

@@ -13404,7 +13404,7 @@
       "id": "BGS-TRACE-363",
       "title": "Finite Pell h209 transfer and bounded-local and Abel witnesses",
       "state": "proved",
-      "ledger_status": "PROVED WITHIN SCOPE (2026-12-26). Finite Pell transfer, exact regenerated inputs, guarded integer powers and four matching diagonals.; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "ledger_status": "PROVED WITHIN SCOPE (2026-12-26). Finite Pell transfer, exact regenerated inputs, guarded integer powers and four matching diagonals.; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27); TWO FULL FRESH EXACT INTEGER POWER REPLAYS AND DIRECTED RESIDUAL REDECISION (2026-12-28)",
       "source": "mathematics/fixed-map/archive_continuation/pell/README.md",
       "dependencies": [
         "BGS-FM-001",
@@ -13419,7 +13419,10 @@
         "evidence/executions/20261226/historical/power.log",
         "evidence/executions/20261226/historical/power-guard.patch",
         "record/audits/legacy_batch19_20261227/trace361367.md",
-        "evidence/executions/20261227/legacy_batch19/replay_legacy_trace361367_replay.txt"
+        "evidence/executions/20261227/legacy_batch19/replay_legacy_trace361367_replay.txt",
+        "record/audits/editorial_review_cycle31_20261228/trace363/review.md",
+        "record/audits/editorial_review_cycle31_20261228/trace363/portable-replay.tar.gz",
+        "record/audits/editorial_review_cycle31_20261228/trace363/package-sha.log"
       ],
       "verifiers": [
         "computations/verification/bgs_f_november/research/verify.py",
@@ -13434,7 +13437,7 @@
       "manuscript": [
         "manuscript/unified_sections/november_fixed_map_continuation.tex"
       ],
-      "boundary": "Literal coupling at h209 only. The normalized modulus at m=209 exceeds 1.8173e-5. The Abel excess exceeds 3.29e-10, the triangular local excess 8.83e-6 and normalized signed interference 3.30e-10. No band-two assertion at this dimension or infinite subsequence follows. Independent 2026-12-27 review: Exact regenerated h209 edge and loss margin; dense powering inherited not fresh."
+      "boundary": "Literal coupling at h209 only. Two full independent exact integer power implementations reproduce all four historical diagonals. Exact measured rounding/pruning residual Schur bounds strengthen the normalized modulus at m=209 to >1.819334e-5, Abel excess >3.30747620355e-10, triangular local excess >8.84666999e-6 and normalized signed interference >3.30997620355e-10. No band-two assertion at this dimension or infinite subsequence follows; no asymptotic or new analytic Lean proof."
     },
     {
       "id": "BGS-TRACE-364",
@@ -53535,7 +53538,7 @@
     {
       "id": "BGS-TRACE-1839",
       "title": "Sharp directional Hermitian edge, deletion-resistant numerical range and exact scalar compressions",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28); SECOND INDEPENDENT SCOPED FINITE AUDIT (2026-12-28); NAMED FINITE HILBERT-SPACE LEAN CONSTITUENTS (2026-12-28)",
       "source": "mathematics/fixed-map/hard-monitor-numerical-range-scalar-compressions.md",
       "dependencies": [
         "BGS-TRACE-1307",
@@ -53550,16 +53553,25 @@
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/numerical-range_finite_verification.md",
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/audit_quadrature_scalar_compressions.md",
         "record/audits/legacy_batch109_20261228/trace18361844.md",
-        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log"
+        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log",
+        "record/audits/editorial_review_cycle31_20261228/fm1839_1840/RECEIPT.md",
+        "record/audits/editorial_review_cycle31_20261228/fm1839_1840/root-normal.log",
+        "literature/li_sze_2008_higher_rank_numerical_range_sources_20261228.md",
+        "record/audits/editorial_review_cycle31_20261228/lean1839_1840/directional-compression-review.md",
+        "record/audits/editorial_review_cycle31_20261228/lean1839_1840/directional-compression-receipt.json",
+        "record/audits/editorial_review_cycle31_20261228/lean1839_1840/named_constituents.json"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_numerical_range_scalar_compressions.py"
       ],
-      "boundary": "For every phase zeta, the count of real eigenvalues of Re(conj(zeta)D) at least cos(pi/(T+1)) is comparable to N^4 exp(-cT) in the short-clock corridor. At y=1-b/(log N)^2 and pi/sqrt(2b)<a it is comparable to N^(4-pi*c/sqrt(2b)). After arbitrary subspace deletions of sufficiently small comparable size the full closed disk of radius y persists in the numerical range; every boundary point has exact maximal scalar-compression rank of that order. Compression means SDS=wS, not an invariant space, and the counted eigenvalues belong to the Hermitian part, not to D.",
+      "boundary": "For every phase zeta, the count of real eigenvalues of Re(conj(zeta)D) at least cos(pi/(T+1)) is comparable to N^4 exp(-cT) in the short-clock corridor. At y=1-b/(log N)^2 and pi/sqrt(2b)<a it is comparable to N^(4-pi*c/sqrt(2b)). After arbitrary subspace deletions of sufficiently small comparable size the full closed disk of radius y persists in the numerical range; every boundary point has exact maximal scalar-compression rank of that order. Compression means SDS=wS, not an invariant space, and the counted eigenvalues belong to the Hermitian part, not to D. The optional classical Li–Sze refinement gives exact worst scalar rank max(K-g-p,0) under codimension g deletion and rank p arbitrary perturbation, over all disk targets. The original elementary order bounds remain independent; no common projector or matrix-ball optimum follows.",
       "state": "proved",
-      "external_dependencies": [],
+      "external_dependencies": [
+        "EXT-LI-SZE-2008-NUMERICAL-RANGE"
+      ],
       "formalization": [
-        "formalization/Bgs/HardMonitorNumericalRangeFinite.lean"
+        "formalization/Bgs/HardMonitorNumericalRangeFinite.lean",
+        "formalization/Bgs/DirectionalCompression.lean"
       ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
@@ -53568,7 +53580,7 @@
     {
       "id": "BGS-TRACE-1840",
       "title": "Full spatial matrix-ball universality and optimal directional finite-rank resilience of the monitored compression",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28); SECOND INDEPENDENT SCOPED FINITE AUDIT (2026-12-28); NAMED FINITE HILBERT-SPACE LEAN CONSTITUENTS (2026-12-28)",
       "source": "mathematics/fixed-map/hard-monitor-exact-matricial-ball-universality.md",
       "dependencies": [
         "BGS-TRACE-1839"
@@ -53579,7 +53591,12 @@
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/matricial-ball_finite_verification.md",
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/audit_exact_matricial_ball.md",
         "record/audits/legacy_batch109_20261228/trace18361844.md",
-        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log"
+        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log",
+        "record/audits/editorial_review_cycle31_20261228/fm1839_1840/RECEIPT.md",
+        "record/audits/editorial_review_cycle31_20261228/fm1839_1840/root-normal.log",
+        "record/audits/editorial_review_cycle31_20261228/lean1839_1840/directional-compression-review.md",
+        "record/audits/editorial_review_cycle31_20261228/lean1839_1840/directional-compression-receipt.json",
+        "record/audits/editorial_review_cycle31_20261228/lean1839_1840/named_constituents.json"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_exact_matricial_ball_universality.py"
@@ -53588,7 +53605,8 @@
       "state": "proved",
       "external_dependencies": [],
       "formalization": [
-        "formalization/Bgs/HardMonitorMatricialBallFinite.lean"
+        "formalization/Bgs/HardMonitorMatricialBallFinite.lean",
+        "formalization/Bgs/DirectionalCompression.lean"
       ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
