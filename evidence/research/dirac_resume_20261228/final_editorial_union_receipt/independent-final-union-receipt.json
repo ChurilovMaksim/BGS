@@ -1,0 +1,129 @@
+{
+  "schema": "bgs-editorial-research-independent-final-union-receipt-v1",
+  "final_exact_tree": "8eb24a5914e172ca6328a0fba6634ee9f0c1d5b8",
+  "parents_in_order": [
+    "9c7c54a43b251887029d496f8463efc62351fb90",
+    "cbfd9dc6168cd1dc6482b63865b4ef65c28b34fd"
+  ],
+  "research_tree": "e4394972d7976a11df28513f452b0b75265eb230",
+  "research_receipt_local_commit": "3ab21136400b039e5aa6f641d582063870252222",
+  "common_base": "07345afd1d4d5aaf0ce7027748ce959f77780819",
+  "verified_utc": "2026-12-28T10:01:49.018096+00:00",
+  "protected_paths": {
+    "exact_main_edit_deltas_in_place_except_live_snapshot": 537,
+    "exact_research_edit_deltas_in_place_except_live_snapshot": 2316,
+    "both_parent_live_snapshots_archived_exact": true,
+    "intentional_obsolete_pdf_deletions": [
+      "manuscript/artifacts/20261228_editorial/BGS_unified.pdf.part01",
+      "manuscript/artifacts/20261228_editorial/BGS_unified.pdf.part02",
+      "manuscript/artifacts/20261228_reconciled/BGS_unified.pdf.part01",
+      "manuscript/artifacts/20261228_reconciled/BGS_unified.pdf.part02"
+    ]
+  },
+  "counts": {
+    "claims": 1997,
+    "status": {
+      "open": 42,
+      "proved": 1926,
+      "conditional": 24,
+      "verification-pending": 4,
+      "refuted": 1
+    },
+    "sources": 139,
+    "main_files": 28678,
+    "research_files": 31167,
+    "result_files": 31732,
+    "intentional_main_pdf_deletions": [
+      "manuscript/artifacts/20261228_editorial/BGS_unified.pdf.part01",
+      "manuscript/artifacts/20261228_editorial/BGS_unified.pdf.part02",
+      "manuscript/artifacts/20261228_reconciled/BGS_unified.pdf.part01",
+      "manuscript/artifacts/20261228_reconciled/BGS_unified.pdf.part02"
+    ]
+  },
+  "scoped_verdict": "PASS",
+  "focused_unittest_modules": 16,
+  "focused_unittest_tests": 69,
+  "metadata_mutation_cases": 1253,
+  "historical_freshness_adversarial_cases": 9,
+  "frozen_packet_dirs": 39,
+  "frozen_packet_files": 368,
+  "manuscript_graph_labels": 4724,
+  "manuscript_graph_references": 1812,
+  "metadata_cache_sha256": "22e5f0775f871d04e5214567641b1e5decf130c3b8d1d5c39d74c88b5a68aa55",
+  "upload_plan_stats": {
+    "modified": 38,
+    "reuse_remote_paths": 3070,
+    "novel_paths": 22,
+    "added": 3054,
+    "distinct_novel_blobs": 22,
+    "distinct_novel_bytes": 36660524,
+    "remote_subtrees_in_compact_plan": 7,
+    "full_elements": 3092,
+    "compact_elements": 862,
+    "direct_tree_objects_to_create": 19,
+    "direct_api_elements_total": 134,
+    "parallel_layers": 4,
+    "maximum_direct_elements_in_one_call": 31
+  },
+  "number_new_git_objects": 41,
+  "evidence": {
+    "union-receipt.json": {
+      "sha256": "8123b59e118ecff869c31534bc61b6ba0195920273ed595a838b100697675281",
+      "local_artifact_name": "union-receipt.json"
+    },
+    "union-scoped-gates.log": {
+      "sha256": "98865f4fcc463de32a70578825f12f76762d7ea9b64c850c3e78ab3b4a9485be",
+      "local_artifact_name": "union-scoped-gates.log"
+    },
+    "reviewed-coverage.json": {
+      "sha256": "c5c991c9eb341d17691c8e538da93340cee64ff29d81722c320b34df5b7d1f29",
+      "local_artifact_name": "reviewed-coverage.json"
+    },
+    "union-freshness-mutation.log": {
+      "sha256": "10d524485b6f555613f3d71357629a04a26dd22c4046bf6f0065b69ed381c596",
+      "local_artifact_name": "union-freshness-mutation.log"
+    },
+    "union-strict-transport.log": {
+      "sha256": "d7b46e086dd09ec84b3c068f02258ccb64e0f7476455ef63e943ae421f843d14",
+      "local_artifact_name": "union-strict-transport.log"
+    },
+    "union-new-objects.pack": {
+      "sha256": "f0a079dff2c0f5f5aa88e83db1b7b52bd09bdf9354e2bf813a3ce59f12ad8ffd",
+      "local_artifact_name": "union-new-objects.pack"
+    },
+    "union-novel-git-objects.txt": {
+      "sha256": "ee89006dd33332de006a49a84b9ee7208fd026a3a67b90d8dde12ada3defdf06",
+      "local_artifact_name": "union-novel-git-objects.txt"
+    },
+    "remote-upload-plan.json": {
+      "sha256": "d63ffd88f1b4500038b6ae607f2f7aa052554582bfc7b95037f262632e0aafca",
+      "local_artifact_name": "remote-upload-plan.json"
+    },
+    "novel-blob-manifest.json": {
+      "sha256": "62ae7524bce21ce346b72809c7c77d760ca88166c4675beb495467e82febb47f",
+      "local_artifact_name": "novel-blob-manifest.json"
+    },
+    "compact-child-first-recipe.json": {
+      "sha256": "84ee6f9749ad0791cb340fc673fc140d49f2049ac687d18d58b058c305fc9f89",
+      "local_artifact_name": "compact-child-first-recipe.json"
+    },
+    "final-remote-heads-recheck.tsv": {
+      "sha256": "917a323ef3bcfdfafa3f22142f987b8455c6895128e21bfa3f3a751a8f0c463e",
+      "local_artifact_name": "final-remote-heads-recheck.tsv"
+    },
+    "approved-formal-source-hashes.json": {
+      "sha256": "79bcc28fc4b51e0371c9cc3d2de723a19d68d555941d47a70f28750c7947702f",
+      "local_artifact_name": "approved-formal-source-hashes.json"
+    }
+  },
+  "not_inferred": [
+    "full integrated CI on actual PR head and current main base",
+    "complete Lean/Lake build of this combined tree",
+    "complete PDF/manuscript build or new publication",
+    "independent external mathematical refereeing",
+    "authorization or action to merge"
+  ],
+  "original_receipt_sha256": "d35ace1e9dec8130d64f6282c96a774481b83b110d35200cae5fe563cade49b6",
+  "verified_remote_commit": "ffe750ea45f3621fabc4cb3af6bef314fde43698",
+  "publication_note": "Local scoped checks; public receipt omits private working paths. All 22 novel blobs and 19 tree objects returned the exact computed SHA. Full hosted CI not asserted."
+}
