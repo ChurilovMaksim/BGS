@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "7c3ffa02252d39c87a656414e80c593661bbed39f0635cfdcc062b085fcb379d",
+  "registry_sha256": "a23e1d8e946d1500fdf3d35a7b02e8f14a8248727a97a5cd22944b2bb878e8c4",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -69,6 +69,7 @@
     "manuscript/unified_sections/charge_blocks_entropy_2149_2153.tex",
     "manuscript/unified_sections/charge_schmidt_activation_compatible_2154_2157.tex",
     "manuscript/unified_sections/switching_matching_activation_2158_2162.tex",
+    "manuscript/unified_sections/rare_matching_harmonic_histories_2163_2167.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -136,15 +137,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2099,
-    "claim_sources": 1858,
-    "claims_with_prose_locator": 1958,
+    "claims": 2104,
+    "claim_sources": 1863,
+    "claims_with_prose_locator": 1963,
     "claims_with_primary_source_breadcrumb": 743,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 2094,
+    "claims_with_either_locator": 2099,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2640,
-    "topic_paths_without_direct_registered_claim": 793
+    "maintained_topic_paths": 2654,
+    "topic_paths_without_direct_registered_claim": 802
   },
   "claims": [
     {
@@ -95506,6 +95507,233 @@
       ],
       "registered_boundary": "One aligned positive W6 root pair, true physical Hölder potential, logarithmic/loglog Laplace activity center and Poisson time circle, subsequential types, no signed moment law.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2163",
+      "state": "proved",
+      "title": "Actual ultra-rare relative homoclinic gas and whole permutation Hellinger decoding with pooled critical Poisson",
+      "source": "mathematics/fixed-map/registration_trace_2163.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/rare_matching_harmonic_histories_2163_2167.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/rare_matching_harmonic_histories_2163_2167.tex",
+          "line": 7
+        },
+        {
+          "tex": "unified_sections/rare_matching_harmonic_histories_2163_2167.tex",
+          "line": 41
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-2156",
+        "BGS-TRACE-2159",
+        "BGS-TRACE-2162"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_2163_2167_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2163_2167_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2163_2167_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2163_2167_20261229/audits/2163/audit_2834eef9_cf8362ef_rare_and_extensive_pressure.md",
+        "evidence/research/grothendieck_2163_2167_20261229/audits/2163/audit_418971f2_matching_cycle_hellinger.md",
+        "evidence/research/grothendieck_2163_2167_20261229/audits/2163/audit_pooled_matching_cycle_decoding.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_w6_ultrarare_relative.py",
+        "computations/verification/verify_native_hellinger_cycles_and_pooled_decoding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeW6UltraRareRelativeFinite.lean",
+        "formalization/Bgs/NativeMatchingHellingerCyclesFinite.lean"
+      ],
+      "registered_boundary": "Relative dilute positive one-pair mass o(1/r), true once-counted positive soft matching, deterministic MAP permutations and lags TV-close to iid latent aligned pair comparison at log r=o(m); pooled marked critical law, not signed pair statistic.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2164",
+      "state": "proved",
+      "title": "Explicit compatible-return rectangle Sine2 and whole winding tuple double-exponential clock",
+      "source": "mathematics/fixed-map/registration_trace_2164.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/rare_matching_harmonic_histories_2163_2167.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/rare_matching_harmonic_histories_2163_2167.tex",
+          "line": 110
+        },
+        {
+          "tex": "unified_sections/rare_matching_harmonic_histories_2163_2167.tex",
+          "line": 155
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-530",
+        "BGS-TRACE-537",
+        "BGS-TRACE-567",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1257",
+        "BGS-TRACE-1290",
+        "BGS-TRACE-2132",
+        "BGS-TRACE-2148",
+        "BGS-TRACE-2157"
+      ],
+      "external_dependencies": [
+        "EXT-BPR-QE"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_2163_2167_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2163_2167_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2163_2167_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2163_2167_20261229/exact-path-rebind.md",
+        "evidence/research/grothendieck_2163_2167_20261229/audits/2164/audit_double_exponential_compatible_rectangles.md",
+        "evidence/research/grothendieck_2163_2167_20261229/audits/2164/audit_5176d703_e03ef005_rectangles_and_tuple_escape.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_whole_winding_tuple.py",
+        "computations/verification/verify_explicit_compatible_rectangles.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/WholeWindingTupleFinite.lean",
+        "formalization/Bgs/ExplicitCompatibleRectanglesFinite.lean"
+      ],
+      "registered_boundary": "Genuine rooted compatible Bloch ensemble arbitrary moving rectangles, whole winding tuple QE with true determinant Gram complement; exceptional true pin same clock may collapse. Not original one-step/Heisenberg.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2165",
+      "state": "proved",
+      "title": "All harmonic physical winding refinement and chronological transfer; true whole-spectrum CUE coupling",
+      "source": "mathematics/fixed-map/registration_trace_2165.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/rare_matching_harmonic_histories_2163_2167.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/rare_matching_harmonic_histories_2163_2167.tex",
+          "line": 220
+        },
+        {
+          "tex": "unified_sections/rare_matching_harmonic_histories_2163_2167.tex",
+          "line": 278
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2132",
+        "BGS-TRACE-2148",
+        "BGS-TRACE-2157",
+        "BGS-TRACE-2164"
+      ],
+      "external_dependencies": [
+        "EXT-ZHU-2004-BIRKHOFF"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_2163_2167_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2163_2167_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2163_2167_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2163_2167_20261229/exact-path-rebind.md",
+        "evidence/research/grothendieck_2163_2167_20261229/audits/2165/audit_all_harmonic_whole_spectrum.md",
+        "evidence/research/grothendieck_2163_2167_20261229/audits/2165/audit_all_harmonic_and_whole_spectrum.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_all_harmonic_whole_spectrum.py",
+        "computations/verification/check_independent_projective_kernel_refinement.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/AllHarmonicWholeSpectrumFinite.lean"
+      ],
+      "registered_boundary": "Dimension-controlled polylog degree gap and normalized class tests, whole compatible spectra coupling after smoothing at double-exponentially late clocks, not unsmoothed TV or actual fixed pin.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2166",
+      "state": "proved",
+      "title": "Actual adaptive zero-twist classical charge histories and fixed-instrument spectral-window KS entropy rate",
+      "source": "mathematics/fixed-map/registration_trace_2166.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/rare_matching_harmonic_histories_2163_2167.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/rare_matching_harmonic_histories_2163_2167.tex",
+          "line": 324
+        },
+        {
+          "tex": "unified_sections/rare_matching_harmonic_histories_2163_2167.tex",
+          "line": 349
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1076",
+        "BGS-TRACE-1308",
+        "BGS-TRACE-2154"
+      ],
+      "external_dependencies": [
+        "EXT-AUDENAERT-2007"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_2163_2167_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2163_2167_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2163_2167_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2163_2167_20261229/audits/2166/audit_matrix_marked_windows_and_classical_entropy_rate.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_adaptive_charge_histories.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAdaptiveChargeHistoryFinite.lean"
+      ],
+      "registered_boundary": "True Lüders coherent record, arbitrary bounded events and adaptive query schedule inside logarithmic corridor, one continuous classical area trajectory, shrinking spectral windows |I|logN→∞, both Shannon/von Neumann increments; not arbitrary Kraus or fine eigenstate entropy.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2167",
+      "state": "proved",
+      "title": "True zero-twist signed matrix-marked words and shrinking Floquet crossed-product trace factorization",
+      "source": "mathematics/fixed-map/registration_trace_2167.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/rare_matching_harmonic_histories_2163_2167.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/rare_matching_harmonic_histories_2163_2167.tex",
+          "line": 381
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1308",
+        "BGS-TRACE-2154",
+        "BGS-TRACE-2166"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_2163_2167_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2163_2167_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2163_2167_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2163_2167_20261229/audits/2167/audit_matrix_marked_windows_and_classical_entropy_rate.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_matrix_marked_windows.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMatrixMarkedWindowsFinite.lean"
+      ],
+      "registered_boundary": "Arbitrary matrix-valued contractions and growing word length within explicit logarithmic net/partial clock corridor, true signed partial trace and actual spectral window, not Heisenberg or arbitrary clocks.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -100450,6 +100678,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_all_harmonic_polylog_winding_and_chronological_transfer.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_all_level_projective_independence_late_haar_plateau.md",
       "topics": [
         "fixed-map"
@@ -102469,6 +102704,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1394"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_explicit_shrinking_rectangles_with_same_clock_collapsed_pin.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_explicit_stretched_log_alphabet_filtered_growing_echo_design.md",
@@ -106980,6 +107222,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_true_matching_cycle_hellinger_decoding_and_pooled_poisson_gumbel.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_true_no_common_near_rotation.md",
       "topics": [
         "fixed-map"
@@ -107448,6 +107697,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_w6_ultrarare_relative_marked_homoclinic_gas.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_w6_unmatched_macroscopic_degree_localization.md",
       "topics": [
         "fixed-map"
@@ -107545,6 +107801,20 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_whole_spectrum_cue_coupling_stretched_resolution.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_whole_winding_tuple_double_exponential_compatible_sine2.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_wide_eigenword_entropy.md",
       "topics": [
         "fixed-map"
@@ -107640,7 +107910,28 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_zero_twist_adaptive_classical_charge_histories.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_zero_twist_all_permutation_sectors_and_spectator.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_zero_twist_matrix_marked_crossed_product_windows.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_zero_twist_spectral_window_classical_entropy_rate.md",
       "topics": [
         "fixed-map"
       ],
@@ -115794,6 +116085,51 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2162"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2163.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2163"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2164.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2164"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2165.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2165"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2166.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2166"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2167.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2167"
       ]
     },
     {

@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2099 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2162.**
-Доказано в заявленном объёме: 2028; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2104 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2167.**
+Доказано в заявленном объёме: 2033; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2167](mathematics/fixed-map/registration_trace_2167.md) | True zero-twist signed matrix-marked words and shrinking Floquet crossed-product trace factorization | proved |
+| [BGS-TRACE-2166](mathematics/fixed-map/registration_trace_2166.md) | Actual adaptive zero-twist classical charge histories and fixed-instrument spectral-window KS entropy rate | proved |
+| [BGS-TRACE-2165](mathematics/fixed-map/registration_trace_2165.md) | All harmonic physical winding refinement and chronological transfer; true whole-spectrum CUE coupling | proved |
+| [BGS-TRACE-2164](mathematics/fixed-map/registration_trace_2164.md) | Explicit compatible-return rectangle Sine2 and whole winding tuple double-exponential clock | proved |
+| [BGS-TRACE-2163](mathematics/fixed-map/registration_trace_2163.md) | Actual ultra-rare relative homoclinic gas and whole permutation Hellinger decoding with pooled critical Poisson | proved |
 | [BGS-TRACE-2162](mathematics/fixed-map/registration_trace_2162.md) | Actual critical homoclinic gas: finite gapped ground shapes and centered marked Poisson limit | proved |
 | [BGS-TRACE-2161](mathematics/fixed-map/registration_trace_2161.md) | Actual fixed synchronization network activation barrier equals weighted min-cut times homoclinic energy | proved |
 | [BGS-TRACE-2160](mathematics/fixed-map/registration_trace_2160.md) | Actual signed all-multiplicity orbit strata have a universal Laguerre normal form and density-one both-sign entropy law | proved |
@@ -139,11 +144,6 @@ $$
 | [BGS-TRACE-2154](mathematics/fixed-map/registration_trace_2154.md) | Uniform actual charge filaments, true zero-twist spectral windows and permutation-sector spectator transfer | proved |
 | [BGS-TRACE-2153](mathematics/fixed-map/registration_trace_2153.md) | Independent winding decoding strong converse and actual Heisenberg compatible-code readout | proved |
 | [BGS-TRACE-2152](mathematics/fixed-map/registration_trace_2152.md) | Extensive all-copy entropy for arbitrarily correlated true winding and soft local ensembles | proved |
-| [BGS-TRACE-2151](mathematics/fixed-map/registration_trace_2151.md) | Actual entangled charge one-leg readout and arbitrary fixed-detector postmeasurement uncertainty | proved |
-| [BGS-TRACE-2150](mathematics/fixed-map/registration_trace_2150.md) | Recovered actual high-rank structural charge blocks and true logarithmic-clock transport | proved |
-| [BGS-TRACE-2149](mathematics/fixed-map/registration_trace_2149.md) | All fixed and slowly growing shore W6 common-slab reachable flags and exclusion | proved |
-| [BGS-TRACE-2148](mathematics/fixed-map/registration_trace_2148.md) | Actual polylogarithmic one-adjoint future transfer mixing and effective curvature fluctuation mass | proved |
-| [BGS-TRACE-2147](mathematics/fixed-map/registration_trace_2147.md) | Non-Radon curvature, intrinsic Brownian log-resolution law and stable local Casimir energy | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
