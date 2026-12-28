@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+28 December twentythird wave: actual depth-resolved cubic stationary phase factorial corridor, arbitrary fixed integer-weight polynomial affine gap, explicit stretched-log filtered growing echo. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December twentysecond wave: general paired common-flow Egorov, native subpoly alphabet, bare weak Cayley stability, optimal linear iid phase transport, all-polynomial mixed signed and raw congruence monitor deletion. Native full signed target remains open; see exact scope in claims registry.
 
 
@@ -1209,7 +1212,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1912 registered claims: 1841 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1915 registered claims: 1844 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1376,7 +1379,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1802 claims)
+### TRACE family (1805 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3182,5 +3185,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1995` | **PROVED** | Actual independent generator-phase optimal linear factorial and canonical conditional transport rate |
 | `BGS-TRACE-1996` | **PROVED** | Actual full polynomial arithmetic subgroup signed mixed affine gap for independent sign classes |
 | `BGS-TRACE-1997` | **PROVED** | Actual arithmetic signed incidence staggered raw congruence calendar deletion |
+| `BGS-TRACE-1998` | **PROVED** | Actual depth-resolved Cayley factorial and canonical window sharpened by uniform cubic p-adic stationary phase |
+| `BGS-TRACE-1999` | **PROVED** | Actual arbitrary fixed integer-weight polynomial arithmetic affine gap via exact harmonic kernel isolation |
+| `BGS-TRACE-2000` | **PROVED** | Actual explicit stretched-log residual arithmetic alphabet via filtered growing quantum echo |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "5d5026b552326794b3df55ac609ff9d04c92b2ff",
+  "source_blob_sha": "c5b8eeb4b5ecf76e8152c540bf0ae43d0e7f24ae",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -74297,6 +74297,123 @@
       ],
       "formalization": [
         "formalization/Bgs/ArithmeticSignedIncidenceRawCongruenceFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1998",
+      "title": "Actual depth-resolved Cayley factorial and canonical window sharpened by uniform cubic p-adic stationary phase",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Actual 41-adic depth-specific generator gap HS mass and character block bounds, exact Cayley pole Schur multiplicities and summed inertia defects, source/arrival bad-bin L^k control. Elementary uniform p-adic cubic stationary-phase via exact log conductor/content reduction, local quadratic Gauss and discriminant root counts sharpens actual vanishing-coupling canonical u=o(N^5/12/log N) and all fixed local factorial orders simultaneously u≤N^{1/4+o(1)}, separate kth margins; no fixed literal tau or growing k.",
+      "evidence": [
+        "evidence/research/hilbert_twentythird_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twentythird_wave_20261228/originals/twentythird-packet/spectral/native_bare_depth_resolved_cayley_factorial_canonical_lean_replay.txt",
+        "evidence/research/hilbert_twentythird_wave_20261228/originals/twentythird-packet/spectral/native_bare_depth_resolved_cayley_factorial_canonical_replay.txt",
+        "evidence/research/hilbert_twentythird_wave_20261228/originals/twentythird-packet/spectral/native_cubic_stationary_phase_sharper_cayley_factorial_lean_replay.txt",
+        "evidence/research/hilbert_twentythird_wave_20261228/originals/twentythird-packet/spectral/native_cubic_stationary_phase_sharper_cayley_factorial_replay.txt",
+        "evidence/research/hilbert_twentythird_wave_20261228/originals/twentythird-packet/general/independent_depth_resolved_cayley_factorial_canonical_audit.md",
+        "evidence/research/hilbert_twentythird_wave_20261228/originals/twentythird-packet/holonomy/audit_native_bare_depth_resolved_cayley_factorial_canonical_window.md",
+        "evidence/research/hilbert_twentythird_wave_20261228/originals/twentythird-packet/root/independent_cubic_stationary_phase_audit_summary.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_native_bare_depth_resolved_cayley_factorial_canonical_window.py",
+        "computations/verification/check_native_cubic_stationary_phase_sharper_cayley_factorial_corridor.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBareDepthResolvedCayleyFinite.lean",
+        "formalization/Bgs/NativeCubicStationaryPhaseCayleyFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 8,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1999",
+      "title": "Actual arbitrary fixed integer-weight polynomial arithmetic affine gap via exact harmonic kernel isolation",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Actual arbitrary FIXED nonzero integer weights across tapes, polynomial arithmetic moduli h≤N^β every fixed β<1: exact primitive effective-harmonic projection and group differences kill larger absolute-weight blocks without amplifying target errors, distinct-weight pair transitivity/Haar, descending independent positive shear word design. Weighted iterated echo charge per exact-weight class, stable low cube, same-weight paired residual and squeezed frame, log² complementary gap and strict unbalanced/non-image conditions, exact nonunit gcd rank. No unrestricted raw pin or growing-weight claim.",
+      "evidence": [
+        "evidence/research/hilbert_twentythird_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twentythird_wave_20261228/originals/twentythird-packet/carry/weighted-lean-replay.txt",
+        "evidence/research/hilbert_twentythird_wave_20261228/originals/twentythird-packet/carry/weighted-replay.txt",
+        "evidence/research/hilbert_twentythird_wave_20261228/originals/twentythird-packet/holonomy/audit_native_arbitrary_integer_weight_polynomial_affine_gap_harmonic_kernel_isolation.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_native_arbitrary_integer_weight_polynomial_affine_gap.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ArbitraryIntegerWeightAffineFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2000",
+      "title": "Actual explicit stretched-log residual arithmetic alphabet via filtered growing quantum echo",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Explicit actual 41-adic residual alphabet K=41^{ceil((log N)^γ/log 41)} for every fixed γ∈(1/2,1), growing iterated exact quantum echo with analytic-strip quantified remainder and integer cosine conjugation Fourier filtering to a fixed nonconstant native stripe, K^{2+o(1)} word length. Quantitative actual balanced/unbalanced subpower gap 1−K^-10, Heisenberg conditional marked/gauge Gaussian with stated sparse affine constraint budget. No fixed alphabet or deterministic high-word deconditioning.",
+      "evidence": [
+        "evidence/research/hilbert_twentythird_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twentythird_wave_20261228/originals/twentythird-packet/general/explicit_stretched_log_alphabet_lean_replay.txt",
+        "evidence/research/hilbert_twentythird_wave_20261228/originals/twentythird-packet/general/explicit_stretched_log_alphabet_replay.txt",
+        "evidence/research/hilbert_twentythird_wave_20261228/originals/twentythird-packet/carry/independent_explicit_stretched_log_alphabet_filtered_echo_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_explicit_stretched_log_alphabet_filtered_growing_echo_design.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeExplicitStretchedLogAlphabetFilteredGrowingEchoFinite.lean"
       ],
       "receipt_counts": {
         "evidence": 4,
