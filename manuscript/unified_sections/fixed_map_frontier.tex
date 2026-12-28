@@ -118275,3 +118275,1359 @@ scope is not a formalization of the native analytic gaps or the
 asymptotic assertion.
 \endgroup
 \endgroup
+
+% Dirac proof source SHA256: c24675e0be43d1e0435ab9a60ea1fb9019ea7b0e733a29ef6760ec035cb73bbb
+\begingroup
+\setlength{\emergencystretch}{6em}
+\textbf{Registry: BGS-TRACE-2023}
+% Full maintained proof source SHA256: d08a79c4306fe6fb202b22708cec0c2fd948efee1c447d11a5acc58e35bde19c
+\begingroup
+\setlength{\emergencystretch}{5em}
+\section{Two exact finite-alphabet observations generate the full native
+special unitary
+group}\label{dirac-BGS-TRACE-2023-0-native_fixed_alphabet_two_observer_density-two-exact-finite-alphabet-observations-generate-the-full-native-special-unitary-group}
+
+\textbf{Scope.} This is a fixed-dimension topological density theorem at
+the \emph{literal algebraic coupling}, uniform in its statement over
+every indicated dimension and offset. It completely identifies the exact
+lossless subspace, even at a fixed alphabet of 11 or 41; it is
+\textbf{not a dimension-uniform bound on almost-lossless vectors}. No
+ensemble is used to prove density.
+
+\subsection{1. Statement}\label{dirac-BGS-TRACE-2023-0-native_fixed_alphabet_two_observer_density-statement}
+
+Let \(N\) be odd, \(K\mid N\) odd, \(K\ge 11\), \(h=N/K\). Use the
+actual raw modular Weyl convention, \(Z=T_N(0,1)\), the literal
+Hermitian kick \(A_N\) and metaplectic \(M_N\) of
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/fixed_model_symmetry_theorem.md}{FM-001
+\S{}1}. Write \(U(s)=e^{isA_N}M_N\), for real \(s\), and allow \emph{any}
+integer preceding low offset \(b\), including each prescribed native
+one. Define the first two chronological generators in the initial frame:
+\[
+       D=Z^h,\qquad E_s=(U(s)Z^b)^*Z^h(U(s)Z^b).
+\] These are exactly the generators underlying the first two projections
+in
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_fixed_residual_alphabet_discrete_group_barriers_and_conditional_gap_criterion.md}{TRACE-2001}
+and
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_polynomial_index_arithmetic_subgroup_affine_monitor_design.md}{the
+subgroup chronology \S{}1, (1)--(3)}; no zero-coset replacement or
+third-time generator is made. For \textbf{every} nonzero real algebraic
+\(s\), in particular \(s=N10^{-80}\), \[
+                  \overline{\langle D,E_s\rangle}=SU(N).                 \tag{1}
+\] Both generators have order K. Their determinants are one:
+\(\det Z=e_N(N(N-1)/2)=1\) since N is odd, and conjugation does not
+change it.
+
+For all finite \(p,q\ge0\), write
+\(R=U^{\otimes p}\otimes\bar U^{\otimes q}\) for the corresponding
+representation and \(\mathcal I=\mathrm{Fix}\,R(SU(N))\). The common
+affine eigenspace of the actual first two generators in R is
+\(\mathcal I\) for both zero residues, and zero otherwise. The same
+holds for all three native observations, with all three residues zero,
+respectively at least one nonzero. Thus at \emph{each} stated dimension
+the two-projection product already has norm strictly below one on the
+invariant complement for any residues. For \(p=q=r\), the invariant
+space in the usual endomorphism realization is the place-permutation
+span (dependencies allowed when r\textgreater N). For
+\(p-q\not\equiv 0\bmod N\), it is zero by the center test. One must not
+discard determinant-tensor invariants when the nonzero charge is a
+multiple of N.
+
+\subsection{2. First jet of a genuine scalar
+relator}\label{dirac-BGS-TRACE-2023-0-native_fixed_alphabet_two_observer_density-first-jet-of-a-genuine-scalar-relator}
+
+Use raw labels \(l=(a,d)\), \(T_lT_k=e_N(\omega(l,k)/2)T_{l+k}\),
+\(\omega(l,k)=a k_2-d k_1\); half is the modular inverse. By exact
+native bare covariance, \(M_N^*T_lM_N=T_{S^{-1}l}\), up to an irrelevant
+character if rephased, where
+\(S^{-1}=\left(\begin{smallmatrix}3&-4\\-2&3\end{smallmatrix}\right)\).
+Put \(v=(0,1)\), \(w=S^{-1}v=(-4,3)\), \(P=M_N Z^b\), \(B=P^*DP\), and
+\(H=P^*A_NP\). Then \(D=T_{hv}\), B is a scalar times \(T_{hw}\), and
+exactly \[
+       E_s=e^{-isH}B e^{isH}.
+\] In particular \(DBD^{-1}B^{-1}=\zeta I\) for an N-th root of unity;
+this includes the commuting case. The smooth group word
+\(C_s=D E_s D^{-1}E_s^{-1}\) has the expansion \[
+ \zeta^{-1}C_s= I+isJ+O_N(s^2),\qquad
+ J=(\mathrm{Ad}_D-I)(\mathrm{Ad}_B-I)H .                       \tag{2}
+\] Indeed \(E'_0 B^{-1}=i(\mathrm{Ad}_B H-H)\). Taking the right
+logarithmic derivative of the commutator at zero gives the stated
+difference because its value there is scalar. For every fixed \(u,v'\),
+conjugating \(C_s\) by \(D^u E_s^{v'}\) preserves its scalar value at
+zero and conjugates its first derivative by \(D^uB^{v'}\): the
+derivatives of the conjugator cancel on the scalar. All these are
+genuine words in the two group generators. In particular no fractional
+powers, kick controls external to the group, or passage to a continuous
+observation subgroup at fixed K is involved.
+
+Conjugation by D and B multiplies a transformed raw label
+\(k=S^{-1}(a,d)\) by the two characters \[
+ e_K(\omega(v,k))=e_K(-3a+4d),\qquad
+ e_K(\omega(w,k))=e_K(-a).                                       \tag{3}
+\] The low offset multiplies Fourier coefficients of H by nonzero unit
+scalars only. All native raw coefficients have \(a=0,\pm1\). At nonzero
+\(a\) their second index is \(d\in\{0,\pm1,\pm6,\pm7,\pm8\}\), since the
+momentum term is \(r(q)\cos(2\pi p-\alpha)/100\) and \[
+  r(q)=(1-\cos 14\pi q)(1+\cos 2\pi q).
+\] In particular each of \((1,0),(1,1)\) and their negatives has a
+nonzero raw coefficient: \(r_0=1,r_{\pm1}=1/2\). On the ordinary
+convention the multiplying sign \((-1)^{ad}\) does not change that
+assertion. The second difference factor of J in (2) kills \(a=0\). At
+the chosen two positive labels the two residue pairs in (3) are
+\((-3,-1),(1,-1)\); at their negatives the signs reverse. Neither factor
+is zero modulo K. Moreover (3) determines \((a,d)\bmod K\), since 4 is
+invertible modulo odd K. Each target is isolated among the native
+nonzero-a labels: \(a\in\{-1,1\}\) is determined exactly, and for
+\(d_*\in\{0,1,-1\}\), \(|d-d_*|\le9<K\). This also rules out wrap
+collisions at N, since K divides N. The claim does \emph{not} presume
+every pair of labels in the full support is distinguished.
+
+The adjoints \(\mathrm{Ad}_D,\mathrm{Ad}_B\) commute even when D and B
+commute only projectively. Filtering \(J\) in its two characters by the
+finite sums of \(\mathrm{Ad}_{D^uB^{v'}}J\) for \(0\le u,v'<K\), with
+the corresponding conjugate Fourier weights, therefore isolates
+separately \[
+         T_x,\quad T_{-x},\quad T_y,\quad T_{-y},
+\qquad x=S^{-1}(1,0),\quad y=S^{-1}(1,1),                         \tag{4}
+\] up to nonzero constants. This is a \textbf{complex linear span of
+tangent directions at zero}, not an assertion that individual finite
+group elements at the literal kick are those Weyls.
+
+The four matrices in (4) generate \(\mathfrak{sl}_N(\mathbb C)\) as a
+complex Lie algebra. Indeed \(\omega(x,y)=1\). For raw modular Weyls a
+bracket is a nonzero scalar times the sum-label Weyl whenever the
+determinant of the input labels is not zero modulo N; it need not be a
+unit modulo N. Repeated bracketing with \(T_x\) gives all \(T_{jx+y}\).
+For any \(j\not\equiv0\), successive brackets with \(T_y\) give all
+\(T_{jx+ly}\), since the tested determinant is always \(\pm j\). For
+\(l\ne0\), the bracket of \(T_{x+ly}\) with \(T_{-x}\) yields
+\(T_{ly}\). These are all the \(N^2-1\) nonidentity Weyls in a
+unimodular basis; they form a complex basis of traceless matrices by
+trace orthogonality. This proof includes nonprime and nonsquarefree N.
+
+\subsection{3. Specialization of fixed tensor vectors and arithmetic
+rank
+transfer}\label{dirac-BGS-TRACE-2023-0-native_fixed_alphabet_two_observer_density-specialization-of-fixed-tensor-vectors-and-arithmetic-rank-transfer}
+
+Fix N,K,b,p,q for this paragraph; all limits here are in \textbf{fixed
+finite dimension}. The space \(\mathcal I\) is fixed by \(R(D),R(E_s)\)
+for every real s. Suppose for nonzero \(s_i\to0\) a further common
+invariant exists. Subtract its component in \(\mathcal I\) and take unit
+common invariants \(z_i\in\mathcal I^\perp\); after passing to a
+subsequence \(z_i\to z\) of norm one. The commutator fixes each \(z_i\),
+so at the limit \(\zeta^{p-q}=1\), or there is already a contradiction.
+When this scalar is one, apply each conjugated commutator to \(z_i\),
+subtract identity, divide by \(s_i\), and pass to the limit. The
+resulting equation is \[
+       dR(i\,\mathrm{Ad}_{D^uB^{v'}}J)z=0 \qquad (0\le u,v'<K).
+\] This division applies to the \textbf{operator} difference from the
+identity, not to \(z_i-z\); no rate of convergence of the vectors or
+perturbative eigenbasis is required. The infinitesimal action of the
+\emph{real} compact Lie algebra extends complex-linearly and preserves
+brackets (on conjugate factors this is the usual dual action). By (4)
+and the Lie generation just proved, the whole complexified
+\(\mathfrak{sl}_N\) annihilates z. In particular \(\mathfrak{su}(N)\)
+kills it, and exponentiating gives \(z\in\mathcal I\). This contradicts
+\(z\in\mathcal I^\perp\). Consequently for every sufficiently small
+punctured real s the common kernel is exactly \(\mathcal I\); this
+neighborhood is not claimed to be uniform in any parameter.
+
+Consider the stacked linear map \[
+              z\longmapsto ((R(D)-I)z,(R(E_s)-I)z).
+\] By the preceding paragraph it has a minor of size
+\(N^{p+q}-\dim\mathcal I\) nonzero for at least one real s (the
+zero-size case is vacuous). Every entry of this minor and its
+determinant are finite sums of \(c e^{is\lambda}\) with algebraic c and
+real algebraic \(\lambda\). Indeed the physical \(A_N\) is Hermitian
+algebraic-entry, including \(e^{\pm i\alpha}=-3/5\pm4i/5\); for its
+distinct eigenvalues, Lagrange interpolation gives algebraic spectral
+projectors without any simplicity input. All other matrix factors are
+algebraic. Taking matrix adjoints and conjugate tensor factors along the
+real axis reverses frequency and conjugates algebraic coefficients;
+finite products merely add frequencies. Group equal frequencies. Since
+the minor is not identically zero, Lindemann--Weierstrass (the exact
+input of
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/frozen_algebraic_spectral_simplicity.md\#4-fixed-algebraic-times-and-spectral-consequences}{FM-008
+\S{}4}, EXT-POPESCU-2023 Theorem 3.2) makes its value nonzero at
+\emph{every} nonzero real algebraic s. The rank is at least the
+displayed size and cannot be larger since \(\mathcal I\) is always in
+the kernel. Thus the group at the actual s has exactly the same fixed
+tensors as \(SU(N)\) in \textbf{every} bidegree.
+
+For clarity this implies (1), not just irreducibility. The normalized
+Haar integrals on the closed generated subgroup and on \(SU(N)\) are the
+same in these representations: the integral of each representation is
+the orthogonal projection onto its fixed space. Every monomial in
+entries and their conjugates is a matrix coefficient of some such
+representation. Their linear span is a unital self-adjoint algebra
+separating points on the compact group, hence uniformly dense in its
+continuous functions by Stone--Weierstrass. A proper closed subgroup
+cannot have the same integrated continuous functions as full Haar (use
+the distance to the subgroup and a nonempty open set on which it is
+positive). This proves (1).
+
+A common affine eigenvector spans an invariant line under the dense
+group, hence under \(SU(N)\). The induced one-dimensional representation
+is trivial: the derived Lie algebra of \(\mathfrak{su}(N)\) is itself
+and the group is connected. So the affine and tensor conclusions in \S{}1
+follow. A vector loses no norm under consecutive orthogonal projections
+precisely when it belongs to both ranges (to all ranges for three in the
+initial frame). Compactness gives strict contraction on
+\(\mathcal I^\perp\) at each fixed N, all offsets and phases (finitely
+many mod N and K). No rate follows from this compactness or from the
+transcendence argument.
+
+\subsection{4. Boundaries and
+attribution}\label{dirac-BGS-TRACE-2023-0-native_fixed_alphabet_two_observer_density-boundaries-and-attribution}
+
+\begin{itemize}
+\tightlist
+\item
+  At zero kick and \(K^2\mid N\), D and B commute. Their simultaneous
+  one-body phase spaces all have dimension \(N/K^2\): expand the two
+  character projectors, use Weyl trace zero except at zero label, and
+  use that \(uv+v'w=0\bmod K\) forces \(u=v'=0\bmod K\) since
+  \(\omega(v,w)=4\) is a unit. Thus a genuine lossless non-invariant
+  line exists there; taking a sequence of nonzero algebraic s tending to
+  zero at this \emph{fixed} dimension gives singular values tending to
+  one by continuity. A lower gap uniform in phase is false. This example
+  does not address a rate along the prescribed sequence \(s=N10^{-80}\).
+\item
+  The density here uses only \textbf{two} exact finite-order
+  observations, even at a fixed residual alphabet, on the pinned
+  physical fibre. The previously proved full Bloch holonomy density
+  (TRACE-1522) uses varying base loops, and the
+  \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_equal_offset_pair_peripheral_exclusion.md}{equal-offset
+  companion of TRACE-1893, \S{}\S{}1--3} uses all chronological conjugates of
+  the primitive observation at the tower.
+  \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_actual_log_clock_no_lossless_high_survivor.md}{TRACE-1606}
+  treats a different broad aperture at a logarithmic clock, sharing the
+  idea of transferring rank by algebraic exponential-polynomial
+  nonvanishing. The bulk estimates TRACE-2010/2015 neither imply this
+  exact classification nor follow from it quantitatively. No general
+  novelty or priority claim about compact-group density methods is made.
+\item
+  Absolute exclusion of near-unit singular values \textbf{uniformly as N
+  grows} remains open in the fixed-alphabet regime. The argument does
+  not bound how long one must observe to see mixing as a function of N,
+  decondition a fixed mark history, control the pinned signed scalar
+  moment, or establish BGS.
+\end{itemize}
+\endgroup
+\endgroup
+
+% Dirac proof source SHA256: 68758129f9b5812e563fc215645296a89eb1df20487d0a0850ce255e0c0f944e
+\begingroup
+\setlength{\emergencystretch}{6em}
+\textbf{Registry: BGS-TRACE-2023}
+% Full maintained proof source SHA256: 68758129f9b5812e563fc215645296a89eb1df20487d0a0850ce255e0c0f944e
+\begingroup
+\setlength{\emergencystretch}{5em}
+\section{A common fixed alphabet gives joint product Haar across
+distinct physical dimensions at late marked word
+length}\label{dirac-BGS-TRACE-2023-1-native_shared_alphabet_cross_dimension_haar-a-common-fixed-alphabet-gives-joint-product-haar-across-distinct-physical-dimensions-at-late-marked-word-length}
+
+\textbf{Companion.} Let \(N_1,\ldots,N_s\) be any \emph{fixed} finite
+list of pairwise distinct odd dimensions, each divisible by the same
+\(K\ge11\), \(h_i=N_i/K\). The powers of 41 with common \(K=41\) are
+included. Use all the original pinned one-body matrices
+\(U_i=e^{it_i A_{N_i}}M_{N_i}\) at arbitrary nonzero real algebraic
+\(t_i\), in particular the literal \(t_i=N_i10^{-80}\). At date \(j\)
+use the \textbf{same single} \(u_j\in\mathbb Z/K\) at all dimensions,
+and permit arbitrary deterministic per-dimension low offsets
+\(b_{i,j}\). Put \[
+  Y_i=(Z_i^{b_{i,d-1}+h_i u_{d-1}}U_i)\cdots
+           (Z_i^{b_{i,0}+h_i u_0}U_i).
+\] Choose any \(\eta_i\in\mathbb S^1\) such that
+\(\eta_i^{N_i}=\det U_i\). If the common symbols are uniform given a
+prescribed value of any surjective linear map
+\((\mathbb Z/K)^d\longrightarrow(\mathbb Z/K)^k\), with \(k=o(d)\), then
+\[
+                (\eta_i^{-d}Y_i)_{i=1}^{s}
+      \ \Rightarrow\ \bigotimes_{i=1}^{s}\mathrm{Haar}_{SU(N_i)}
+                       \qquad(d\to\infty).                          \tag{1}
+\] Uniformity is over the low offsets, constraints and target values at
+these \textbf{fixed dimensions}. The determinant phase is indispensable
+if general bidegrees are tested. The words are driven by shared marks,
+not independently marked across levels. No comparison for the
+deterministic unmarked word or uniform rate in the levels is asserted.
+
+\textbf{Density of a synchronous pair.} In \(G=\prod_i SU(N_i)\), let
+\(D=(Z_i^{h_i})_i\), let \(W=(\eta_i^{-1}U_i Z_i^{b_i})_i\), and
+\(\widetilde D=W^{-1}DW\), for any fixed tuple of actual offsets. The
+group generated by \(D,\widetilde D\) projects densely onto each factor
+by the
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_fixed_alphabet_two_observer_density.md}{two-observer
+density theorem}. The closed generated group \(H\) is the \textbf{full
+product}. Here are the details to exclude a diagonal correlation. By the
+closed-subgroup theorem for a compact matrix group, \(H\) is a compact
+Lie group with finitely many components. Its identity component projects
+onto each factor: its image is a closed connected subgroup of finite
+index in the connected factor. Hence its Lie algebra projects
+surjectively onto each of the pairwise nonisomorphic real simple
+algebras \(\mathfrak{su}(N_i)\); the dimensions \(N_i^2-1\) are
+distinct. Induct on the factors. By induction the projection onto the
+first \(s-1\) is their full direct sum. The kernel of that projection is
+an ideal in the final simple factor, since the projection onto the final
+factor is surjective. A nonzero kernel thus gives the entire product. A
+zero kernel instead makes the final coordinate a surjective Lie
+homomorphism from the earlier direct sum. The images of its simple
+summands are ideals of the final algebra; at least one must map onto it,
+necessarily isomorphically by simplicity, contrary to dimensions. This
+proves the Lie algebra is the full sum, hence \(H=G\) by connectedness.
+The closed-group facts and the elementary simplicity proof are the ones
+used in the
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_equal_offset_pair_peripheral_exclusion.md}{equal-offset
+paired transfer, \S{}\S{}2--3}. Exact density fails in general for
+\emph{repeated} identical dimensions with identical data and common
+marks: the group is diagonal, not the product.
+
+\textbf{Projection and conditioning argument.} Test any fixed tensor
+product \(\mathcal R=\bigotimes_i R_{p_i,q_i}\) of the native tensor
+representations, write \(P_{\rm H}\) for its full-product Haar
+projector, and let
+\(Q_c=K^{-1}\sum_{a=0}^{K-1}e_K(-ca)\mathcal R(D^a)\). In the initial
+frame each unitary bridge between two adjacent observations is exactly
+\(W\) as above; the deterministic leftmost \(Z_i^{b_{i,d-1}}\) and the
+rightmost \(U_i\) only introduce unitary endpoint factors after
+normalization. If the restriction of \(Q_{c'}\mathcal R(W) Q_c\) to
+\(P_{\rm H}^\perp\) had norm one, compactness would give a joint affine
+eigenline for \(\mathcal R(D),\mathcal R(\widetilde D)\) on that
+complement. The dense product group fixes this line by a continuous
+character. Every such character is trivial, as the Lie algebra is
+perfect and the group connected. This contradicts membership in the
+complement. All parameters \(b_i\bmod N_i,c,c'\bmod K\) vary over finite
+sets. Thus all adjacent two-observation blocks have a common bound
+\(\rho<1\) on this complement; it can depend on all dimensions, phases,
+alphabet and test degree. Each \(Q_c\) and normalized product-factor
+unitary reduces the Haar projector, acting on its range by
+\(\mathbf1_{\{c=0\}}\) and identity, respectively.
+
+For completeness let the constraint be \(\Lambda u=y\). Dividing the
+character expansion of its indicator by the exact probability \(K^{-k}\)
+gives a plain sum over the \(K^k\) characters of the target group, with
+coefficients of modulus one. Each term after independently integrating
+all \(u_j\) is a product of the above \(Q_c\)'s with true deterministic
+bridges between them; the sign convention only reverses all character
+labels. Surjectivity makes the zero character the unique all-zero
+calendar. Thus the conditional \(\mathcal R\)-moment of the normalized
+tuple equals \(P_{\rm H}\) on its range, and on the complement has norm
+at most \[
+                              K^k \rho^{\lfloor d/2\rfloor}.
+\] Indeed pair the first and second projections, the third and fourth,
+and so forth, leaving unitary bridges or a single contraction unpaired.
+At \(k=o(d)\) this bound tends to zero for each fixed test degree. All
+entry/conjugate monomials of all matrices are matrix coefficients of
+these tensor products, and polynomial approximation by
+Stone--Weierstrass on the compact product yields (1). There is no new
+transcendence or source assumption beyond the exact two-observer
+classification and the elementary compact-group and Fourier facts just
+identified. Word length tends to infinity \textbf{after} the dimensions
+are fixed.
+\endgroup
+\endgroup
+
+% Dirac proof source SHA256: a7d9f7b914620e7ca73b90fbf5af7c1b93c73790e9ea50db7bb5ff152a3870b1
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section{BGS-TRACE-2024: all fixed words through the shrinking-to-fixed coupling jet hierarchy}
+\label{dirac-BGS-TRACE-2024-0-bgs-trace-2024:coupling-jet-hierarchy}
+
+Let \(N\) tend to infinity through odd dimensions, in particular on \(N=41^n\). Use the actual centered ordinary-half symbol \(g\), zero characteristic, bare cat \(M_N\), and
+\[
+ K_N(t)=e^{iNt A_N},\qquad A_N=\operatorname{Op}_N(g),\qquad
+ U_N(t)=K_N(t)M_N .
+\]
+There is no sampling of origin, kick or dimension. A word \(w\) in the two unitary generators \(q,m\) is fixed before \(N\) varies. Evaluate it at \(q=K_N(t),\,m=M_N\), obtaining \(W_N(w,t)\), and let \(f\) be any fixed smooth torus observable. We classify its marked normalized trace against \(\operatorname{Op}_N(f)\) as \(t=t_N\to0\). Subsequences apply if a signed critical parameter has no limit.
+
+\begin{theorem}
+If the total \(m\)-exponent is nonzero, the marked trace tends to zero for every shrinking sequence. The empty reduced word gives the identity exactly. To every nonempty reduced word of zero total \(m\)-exponent there correspond an integer \(1\le d=d(w)\le b\), where \(b\) is its number of kick-power blocks, and an explicitly defined nonconstant, real analytic, mean-zero Hamiltonian \(h_w\). If \(N t_N^d\to s\) is finite, then
+\[
+ \big\| W_N(w,t_N)-\operatorname{Op}_N(e^{is h_w})\big\|\to0,
+ \qquad
+ \operatorname{tr}_N\big(\operatorname{Op}_N(f) W_N(w,t_N)\big)
+ \to\int_{\mathbb T^2} f\,e^{is h_w}\,dz .
+\]
+For \(s=0\) this is norm convergence to the identity without scalar rephasing. If \(N |t_N|^d\to\infty\), the marked trace tends to zero.
+
+For \(|t_N|\to0\) with \(\log(1/|t_N|)=o(\log N)\), the entire fixed-word moment law equals the free Haar law, exactly as at literal fixed \(\tau=10^{-80}\) by TRACE-993. At \(|t_N|=N^{-\alpha+o(1)}\), where \(\alpha>0\) and \(1/\alpha\notin\mathbb Z\), the limiting law is the regular trace of the classical \(k\)-jet group defined below, \(k=\lfloor1/\alpha\rfloor\). For \(k=0\) it is the infinite cyclic group; for \(k=1\) it is the wreath product \(\mathbb Z\wr\mathbb Z\). The latter law holds throughout \(N|t_N|\to\infty,\ Nt_N^2\to0\). For \(k\ge1\) the lamp kernel has nilpotency class exactly \(k\), and the quotient by this kernel is infinite cyclic. Every critical degree \(d\ge1\) occurs for an explicit native commutator word with a nonconstant critical profile. No positive power-decaying coupling has the same all-word law as the literal fixed coupling.
+\end{theorem}
+
+\paragraph{Exact centered word generator.}
+Use the signed classical convention of TRACE-106, equations (4)--(11): conjugation by \(K_N(t)\) on \(\operatorname{Op}_N(a)\) gives \(\operatorname{Op}_N(T_ta)+O_a(|t|N^{-2})\); its infinitesimal pullback is the signed Poisson derivation \(L_g\) of \(iN[A_N,\operatorname{Op}_N(a)]\). Denote the exact cat pullback by \(T_m\). The cat has odd diagonals and even off-diagonals, so ordinary integer Weyls respect its covariance with their own midpoint phases. Collecting cat powers to the right in the word gives, with \(r\) its total cat exponent,
+\[
+ W_N=V_N M_N^r,\qquad
+ V_N=\prod_{j=1}^b e^{iN k_j t A_{h_j,N}},\qquad
+ A_{h,N}=\operatorname{Ad}(M_N^h) A_N=\operatorname{Op}_N(g_h),
+ \quad g_h=T_m^h g .
+\]
+The exponents \(k_j\ne0\) are the signed kick powers; \(h_j\) is the cat exponent to their left. The product stays in left-to-right chronological order. Each \(g_h\) is centered and has fixed finite Fourier support. Write \(V_{<j}\) for the quantum prefix and \(T_{<j}\) for its classical pullback, using automorphism composition order. The exact Hermitian logarithmic generator and its symbol are
+\[
+ B_N(t)=V'_N(t)V_N(t)^*/(iN)
+       =\sum_j k_j\,\operatorname{Ad}(V_{<j})A_{h_j,N},
+ \qquad b_t=\sum_j k_j T_{<j}g_{h_j}.
+\]
+Successive applications of TRACE-106 (11), also to signed times and cat-conjugate symbols, yield
+\[
+ \|B_N(t)-\operatorname{Op}_N(b_t)\|\le C_w |t|N^{-2}.
+\]
+Each local Duhamel error is \(O(|k_jt|N^{-2})\) for the finitely many transported symbols with bounded fixed derivatives, and unitary conjugations are isometries. Likewise
+\(\operatorname{Ad}(V_N(t))\operatorname{Op}_N(a)=\operatorname{Op}_N(T(t)a)+O_{w,a}(|t|N^{-2})\)
+for fixed smooth \(a\), where \(T=T_{\mathrm{full}}\); including the final bare factor costs no error on its fixed transformed test. This proof uses neither uncontrolled BCH truncation nor a symbolic expansion at growing word length.
+
+The real \(b_t\) is analytic near \(t=0\) in both point and parameter by the finite analytic flows. Its area mean is exactly zero by symplectic invariance and centering. Classical product differentiation gives \(\partial_t T(t)=L_{b_t}T(t)\): the derivative times the inverse is the sum of the conjugate letter derivations, and \(T_{<j} L_{g_{h_j}} T_{<j}^{-1}=L_{T_{<j}g_{h_j}}\). This fixes the critical scalar phase without choosing a primitive.
+
+For a nonidentity, zero-cat word the classical product cannot have \(T(t)-I\) vanishing through order \(b\). All letters fix the origin, at which its derivative is a product of \(b\) shears \(I+k_j c t L_{h_j}\) in consistent state or inverse-pullback convention. Here \(c=(9803/125)\pi\) up to orientation, and \(L_h\) conjugates the rank-one nilpotent \(E=e_2e_1^T\) by \(S^h\) or its inverse: this is the exact native Hessian witness of TRACE-993. Each entry is polynomial of degree at most \(b\); the polynomial matrix is not identically \(I\) by specializing at literal \(\tau\), where TRACE-993 proves derivative faithfulness. Equivalently, cyclic reduction gives the top trace coefficient as the product of nonzero kick powers and nonzero \((S^a)_{12}\) for adjacent distinct indices, with a nonzero shear for a single kick power. This excludes an infinitely flat or scalar-only word.
+
+Let \(d-1\) be the index of the first nonzero Taylor coefficient of \(b_t\) at zero and set \(h_w=(\partial_t^{d-1}b_t)|_{t=0}/d!\). If the coefficients through \(b-1\) vanished, the differential identity would give \(T(t)-I=O(t^{b+1})\) in \(C^1\) on smooth coordinates, contradicting the polynomial witness. Thus \(1\le d\le b\). Since its mean is zero, \(h_w\) cannot be nonzero constant. The same identity gives in fixed smooth norms
+\[
+ b_t=d t^{d-1}h_w+O(|t|^d),\qquad
+ (T(t)a-a)/t^d\longrightarrow L_{h_w}a .
+\]
+Thus \(d\) is the order of contact of the entire classical word map with the identity; its linearization at the origin need not always detect the first jet. The coefficients can also be constructed as finite Poisson expressions in the trigonometric letters.
+
+\paragraph{Critical and divergent parameters.}
+For \(r=0\), unitary Duhamel and the generator estimate give
+\[
+ \left\|V_N(t)-e^{iN t^d\operatorname{Op}_N(h_w)}\right\|
+       \le C_w\big(N|t|^{d+1}+t^2/N\big).
+\]
+Indeed smooth Taylor error passes to quantization in operator norm by summable Fourier seminorms, and \(\int_0^{|t|}N(sN^{-2})\,ds=O(t^2/N)\). Hence no lower-order quantum scalar survives, even for signed \(t\). If \(Nt^d\to s\), exponential continuity and bounded-parameter Weyl functional calculus prove the first conclusion: compare \(\operatorname{Op}_N(e^{iv h_w})\) to \(e^{iv\operatorname{Op}_N(h_w)}\) by Duhamel and TRACE-106 (6) on a bounded \(v\)-interval. The trace limit follows by the fixed-symbol product law and Fourier orthogonality.
+
+For \(N|t|^d\to\infty\), put \(\mu_N(u)=\operatorname{tr}_N(\operatorname{Op}_N(u)V_N(t))\). Each subsequential weak limit on smooth tests is an area density of \(L^2\)-norm at most one by normalized Hilbert--Schmidt Cauchy, fixed-symbol Parseval and diagonal extraction on trigonometric polynomials, followed by smooth approximation. For fixed smooth \(u,a\), Egorov and trace cyclicity give
+\[
+ \left|\mu_N\left(u(a-T(t)a)/t^d\right)\right|
+ \le C_{u,a,w}\,(N^{-1}+|t|N^{-2})/|t|^d .
+\]
+Multiply the intertwining identity for \(V_N\operatorname{Op}_N(a)\) by \(\operatorname{Op}_N(u)\), commute the two fixed quantizations at cost \(O(N^{-1})\) in the cyclic trace, and use the smooth product estimate; the derivatives of transported symbols remain bounded. After division the difference quotient converges in smooth norms. Thus the limiting density is annihilated by \(L_{h_w}a\) for every coordinate character \(a\), and is supported on the critical set of \(h_w\). Since \(h_w\) is nonconstant real analytic, one analytic partial derivative is not identically zero, and this set has area zero by the analytic zero-set argument of TRACE-993. The only possible density is zero. This uses \(N|t|^d\to\infty\), not \(Nt^{2d}\to\infty\). For \(r\ne0\), use the same fixed-test argument without division for \(W_N\); its limiting classical map is \(S^r\) in consistent orientation and has only finitely many fixed points. This proves the assertion independently of how rapidly \(t\to0\).
+
+\paragraph{The limiting groups and every critical degree.}
+Let \(G_{k+1}\) be the kernel in the free group \(F(q,m)\) of the classical word representation through parameter jet \(k\): zero cat exponent and agreement with the identity through Taylor order \(k\) in \(t\). These jets vary over the whole torus, not just at one spatial point. Composition and inversion preserve equality of such jets. In consistent pullback order the representation is a homomorphism, and \(G_{k+1}\) consists exactly of the identity and the zero-cat words with \(d>k\). Put \(J_k=F/G_{k+1}\). The lamp kernel of \(J_k\to\mathbb Z\) is nilpotent of class at most \(k\): for identity-at-zero pullbacks \(I+O(t^a),I+O(t^b)\) on smooth power series, the two ordered products differ by \(O(t^{a+b})\); after composing inverses, the commutator starts in order at least \(a+b\). The shift \(m\) splits the cyclic quotient. At the stated noncritical polynomial scales the kernel words tend to \(I\) in norm, every other fixed word has trace tending to zero, proving the regular group-trace statement. At subpolynomial decay every finite \(d\) resolves.
+
+For \(k=1\) write \(n_h=\sum_{j:h_j=h}k_j\). The first signed generator is \(b_0=\sum_h n_h g_h\). There is no nonzero finite translate relation: choose the infinite cat orbit of a nonzero Fourier coefficient of the nonconstant \(g\). No nonzero integer frequency is periodic under the hyperbolic matrix. On this orbit the finite coefficient list is a nonzero Laurent polynomial; convolution by the \(n_h\) is multiplication by a Laurent polynomial, possibly with variable inverted. The ring has no zero divisors. Thus \(b_0=0\) exactly when all \(n_h=0\). The map \(w\mapsto((n_h)_h,r)\) obeys the multiplication rule of finitely supported integer lamps with the shift by the current \(r\). It is onto since \(m\)-translates of \(q\) generate every lamp. This identifies \(J_1\) with \((\bigoplus_{\mathbb Z}\mathbb Z)\rtimes\mathbb Z\), and proves the wider stated \(N|t|\to\infty,\ Nt^2\to0\) law.
+
+Write \(p=mqm^{-1}\) here solely as a group letter. Set \(C_1=q\); for \(j\) even let \(C_j=[p,C_{j-1}]\), for odd \(j\ge3\) let \(C_j=[q,C_{j-1}]\), with group bracket \(aba^{-1}b^{-1}\). These words have identity jet through \(j-1\) by the commutator estimate. Their pointwise linearizations use the leading shears \(cE,cB\) for \(q,p\) with \(B=SES^{-1}\) or \(S^{-1}ES\). In either case \(E^2=B^2=0,\ EBE=\kappa E,\ \kappa=\operatorname{Tr}(EB)=-16\ne0\) since the squared off-diagonal entry is \(16\). Hence for the matrix Lie bracket \(XY-YX\),
+\[
+ [E,[B,E]]=2\kappa E,\qquad [B,E]\ne0 .
+\]
+A matrix commutator of two near-identity factors of orders \(a,b\) has coefficient \([A,B]\) in order \(a+b\), up to a sign on reversal. Thus the leading coefficient is a nonzero multiple of \(E\) in every odd order and of \([B,E]\) in every even order. Consequently \(d(C_j)=j\) for all \(j\): the jet quotients are genuinely distinct, and the nilpotency class of the lamp kernel in \(J_k\) is exactly \(k\) for \(k\ge1\). For \(f=1\) the critical characteristic function has value one at zero, second derivative \(-\int h_w^2<0\), and modulus strictly smaller than one at every nonzero \(s\), since a nonconstant continuous function on the connected torus cannot take values in one translated discrete lattice. It is not asserted nonvanishing at every \(s\ne0\).
+
+\paragraph{Boundary and verification.}
+Fixed algebraic coupling freeness is prior (TRACE-993), not inferred from extrapolating a shrinking-coupling bound. The new conclusion is the full fixed-word coupling hierarchy, its critical Fourier profiles and sharp successive group laws. Finite tests of matrix jets, lamp arithmetic and small literal matrices and formal constituent matrix identities do not establish the analytic asymptotics. This fixed-word result gives neither growing-word comparison nor the signed factorial law at Heisenberg time. In particular it does not extend the near-bare factorial corridors of TRACE-2009, TRACE-2016 and TRACE-2020 to the fixed-pin microscopic law.
+\endgroup
+
+% Dirac proof source SHA256: 86f8cc9aba9731373acfa9c3b0a238d4f9efe5d2e1c2bb59976c69201df9da1f
+\begingroup
+\setlength{\emergencystretch}{6em}
+\textbf{Registry: BGS-TRACE-2025}
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section{One prepared finite aperture: reversible marked sine transport
+at a single moving unitary boundary
+condition}\label{dirac-BGS-TRACE-2025-0-dirac-marked-clark-one-prepared-finite-aperture-reversible-marked-sine-transport-at-a-single-moving-unitary-boundary-condition}
+
+\textbf{Statement.} Fix an aperture dimension \(r\ge1\) independent of
+\(N\). For any deterministic \(N\)-dimensional unitary \(U\), isometry
+\(E:\mathbb C^r\to\mathbb C^N\), and \(B\in U(r)\), let \[
+ D_E(B)=I+E(B-I)E^*,\quad V_B=D_E(B)U,\qquad
+ \mathcal M_B^X=\sum_{a,k}N E^*\Pi_a(V_B)E\,\delta_{x_a(V_B)-X+kN}.
+\tag{1}
+\] Here \(e^{2\pi i x_a/N}\) runs over the \textbf{distinct}
+eigenvalues, \(\Pi_a\) is the corresponding whole eigenspace projection,
+\(k\in\mathbb Z\), and \(X\) is a single uniform common origin on the
+length-\(N\) circle. The unweighted process \(\Xi_B^X\) counts
+multiplicities. Both \(B\) and \(E\) are independent of this origin;
+they need not be spectrally independent in the deterministic theorem.
+The sum of the matrix masses in one period is exactly \(NI_r\).
+Convergence of positive Hermitian matrix measures means joint vague
+convergence in distribution (all matrix entries).
+
+Write \(\mathcal W_r\) for the intensity-one unitary sine process with
+an independent mark \(g_jg_j^*\) at each point, \(g_j\) an iid standard
+circular complex Gaussian column of length \(r\), normalized by
+\(\mathbb E g_jg_j^*=I_r\). The marks are \textbf{rank one}, not \(r\)
+independent point processes; for \(r=1\) they are mean-one exponentials.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  For arbitrary sequences \(U_N,E_N\), if
+  \(\mathcal M_{I}^X\Rightarrow\mathcal W_r\), then
+  \(\mathcal M_{B_N}^X\Rightarrow\mathcal W_r\) and
+  \(\Xi_{B_N}^X\Rightarrow\mathrm{Sine}_2\) for \textbf{every} sequence
+  \(B_N\in U(r)\). Conversely marked convergence at any one such
+  sequence implies marked convergence at \(I\) and the same conclusions
+  for every sequence. In particular marginal convergence is uniform in
+  \(B\) in any metric for weak convergence. The same \(E_N\) collects
+  the outgoing masses; they are not redrawn after the rotation.
+\item
+  On the literal \(41^n\) tower prepare \(E_N=Y_N V_N^0\) from a
+  prescribed isometry \(V_N^0\) by \textbf{one} exactly closed native
+  pulse of length \(N^{o(1)}\) as in TRACE-2011, reused for all ports,
+  rotations and origins. With probability one over the frozen pulse
+  sequence (arbitrary coupling across dimensions), the original pinned
+  common-origin weak sine law holds \textbf{if and only if} (1) at a
+  single prescribed, even moving, boundary matrix converges to
+  \(\mathcal W_r\). This is equivalent to uniform marked convergence
+  over the entire fixed \(U(r)\). Once the pulses are frozen the
+  assertion is pathwise for all \(B_N\), including choices depending on
+  the frozen data but not \(X\).
+\end{enumerate}
+
+The forward change from one pin to all boundaries is for a
+\textbf{marked} limit; unweighted weak convergence at one pin and an
+arbitrary fixed port cannot be substituted. TRACE-2008/2013 give the
+spectrally adaptive countermechanism. TRACE-1877/1886 go from a suitable
+\emph{annealed unmarked} limit to a deterministic pin. Here no boundary
+averaging or separately assumed mesoscopic number variance,
+sub-Heisenberg uniform estimate, minimum gap, finite-\(N\) cyclicity, or
+eigenvector bound is needed. The unchanged unmarked native spectrum in
+part 2 is the passive spectrum of \(U_N=e^{iN\tau A_N}M_N\) at the given
+pin, \(\tau=10^{-80}\); the auxiliary aperture does not assert such a
+boundary change is the native Hamiltonian kick.
+
+\subsection{1. The nonlocal imaginary tail really is
+controlled}\label{dirac-BGS-TRACE-2025-0-dirac-marked-clark-the-nonlocal-imaginary-tail-really-is-controlled}
+
+Write \(z=e^{2\pi i(X+t)/N}e^{-2\pi h/N}\), \(h>0\). The matrix Herglotz
+and Schur transforms for the input are \[
+ H=2G-I_r,\qquad G=E^*(I-zU^*)^{-1}E,\qquad S=I_r-G^{-1}.
+\] At \((t,h)\) the Hermitian real and imaginary parts of \(H\)
+integrate the following period-\(N\) kernels against the matrix masses
+in (1), \textbf{one period only}: \[
+ P_{N,h}(x)=\frac{\sinh(2\pi h/N)}{N[\cosh(2\pi h/N)-\cos(2\pi x/N)]},
+ \qquad Q_{N,h}(x)=\frac{\sin(2\pi x/N)}{N[\cosh(2\pi h/N)-\cos(2\pi x/N)]},
+\tag{2}
+\] with \(x=t-(x_a-X)\). The real kernel has period integral one. Its
+line limit is \(P_h(x)=h/[\pi(h^2+x^2)]\); the imaginary limit is
+\(Q_h(x)=x/[\pi(h^2+x^2)]\). The kernel \(Q_h\) is not absolutely
+integrable on the line. In particular mere local convergence does
+\textbf{not} justify directly substituting it as a test.
+
+Here is an elementary normalized circle estimate. Let \(m\) be a
+positive probability on the unit circle, let \(p_u,q_u\) be the real and
+imaginary circle Herglotz kernels at radius \(0<u<1\), and take uniform
+angle \(T\). Then \[
+ \Pr_T\{|q_u*m(T)|>b\}\le(8/b)\|p_u*m-1\|_{L^1(dT/2\pi)},\qquad b>0.
+\tag{3}
+\] To prove it set \(f=p_u*m-1=f_+-f_-\). For either positive density
+let \(L\) be its analytic Herglotz integral and \(d=L(0)\ge0\). The real
+part of \(L/(b+L)\) is nonnegative, and if \(|\Im L|>b\) it is at least
+\(1/4\), since its numerator after rationalization is \(|L|^2+b\Re L\)
+and \(|b+L|^2\le4|L|^2\) there. Its circular mean at each interior
+radius equals \(d/(b+d)\). Apply the resulting \(4d/b\) estimate to each
+sign with threshold \(b/2\). At radius \(v<1\) the imaginary part of the
+difference is exactly \(q_{uv}*m\), by the geometric Fourier series, the
+constant having vanishing conjugate. As \(v\uparrow1\) this difference
+converges uniformly, proving (3).
+
+For a fixed unit vector \(q\in\mathbb C^r\), the scalar mark measure
+\(\sigma=q^*\mathcal M_I^Xq\) has exact first intensity one for every
+frozen frame. Under the marked input hypothesis its local limit is
+exponential-marked sine. For each fixed \(R>0\), \[
+ \lim_{N\to\infty}\mathbb E_X|P_{N,R}*\sigma(t)-1|
+     =\mathbb E|P_R*\sigma_\infty(t)-1|\le (\pi R)^{-1/2}.
+\tag{4}
+\] Indeed \(P_{N,R}\) has a tail bounded by \(C_R/(1+x^2)\) for shortest
+distance \(|x|\le N/2\) and all sufficiently large \(N\). Local vague
+convergence plus the first intensity bound therefore gives convergence
+in distribution of the smoothed variables. They are nonnegative of mean
+one, including the limit: use
+\(\mathbb E|Z-1|=2(1-\mathbb E\min(Z,1))\). In the limit the conditional
+variance from the marks is \(\int P_R^2\); the unmarked sine sum has
+variance at most \(\int P_R^2\), from its two-point density
+\(1-[\sin(\pi(x-y))/(\pi(x-y))]^2\) and positivity of \(P_R\). Since
+\(\int P_R^2=1/(2\pi R)\), (4) follows. The argument works unchanged
+with additional randomness independent of the uniform origin, averaging
+it only after the finite circle bounds.
+
+Equations (3)--(4) imply \(Q_{N,R}*\sigma(t)\) vanishes in probability
+as \(R\to\infty\) \textbf{after} \(N\to\infty\). Apply this to the
+coordinate vectors and their normalized real/imaginary pairwise sums to
+obtain the matrix conclusion by polarization, for every fixed finite
+list of endpoints. No logarithmic summation of a \(1/x\) tail is
+permitted here.
+
+For fixed \(R>h>0\), \(P_{N,h}+i(Q_{N,h}-Q_{N,R})\) has an integrable
+tail uniformly for large \(N\). In fact subtracting the two fractions in
+(2) gives \(O_R(|x|^{-3})\) for the imaginary difference at
+\(1\le |x|\le N/2\): \(|\sin(2\pi x/N)|\le2\pi|x|/N\), both denominators
+before their \(N\) factors are at least \(c x^2/N^2\), and the
+difference of the hyperbolic cosines is \(O_R(N^{-2})\). Both kernels
+converge uniformly on compact sets to their line counterparts. The first
+trace intensity \(r\) bounds the expected matrix-norm tail by \(r\)
+times the scalar tail integral. Thus the joint laws of these subtracted
+fields for finitely many \((t,h)\) are determined in the limit solely by
+the local marked law. As \(R\to\infty\), (3)--(4) make the probability
+error of deleting the residual imaginary fields arbitrarily small.
+Precisely, the bounded-Lipschitz distance between the field-vector laws
+for any two input sequences with local limit \(\mathcal W_r\) tends to
+zero: compare both to the common truncated limit for fixed \(R\), then
+send \(R\to\infty\). These laws are tight by the same approximation. At
+each endpoint every subsequential field limit has positive
+\textbf{definite} real part: the real limit is the positive Poisson
+integral of \(\mathcal W_r\), and \(r\) of its Gaussian columns at
+distinct sine points span almost surely. There are infinitely many sine
+points almost surely; this follows, for instance, since the count on
+\([0,L]\) has mean \(L\) and variance at most \(L\), and Chebyshev on
+dyadic \(L\) is summable.
+
+\subsection{2. Matrix covariance, comparison and
+reversal}\label{dirac-BGS-TRACE-2025-0-dirac-marked-clark-matrix-covariance-comparison-and-reversal}
+
+Let \(G_B=E^*(I-z V_B^*)^{-1}E\). The resolvent identity gives
+\(G_B=G+(G-I)(B^*-I)G_B\) and hence \[
+                 G_B^{-1}=I-S B^*,\qquad
+                 H_B=2(I-SB^*)^{-1}-I.                       \tag{5}
+\] The \textbf{order matters} when \(r>1\). Both compressed resolvents
+have real part \(>I/2\) for interior \(z\). For any limiting \(H\) with
+positive definite real part, the transform \(S=(H-I)(H+I)^{-1}\) is
+strictly contractive, because \[
+ I-S^*S=(H+I)^{-*}\,[2(H+H^*)]\,(H+I)^{-1}>0.
+\] Consequently (5) is jointly continuous there in \(H,B\). For
+arbitrary \(B_N\) pass to a subsequence where \(B_N\to B\); for two
+input families with local law \(\mathcal W_r\) the outgoing Poisson
+field vectors have the same subsequential laws by §1 and (5). This
+comparison requires neither conditional independence of outgoing weights
+and angles at finite \(N\), nor a uniform lower bound on the smaller
+eigenvalues of the real parts.
+
+For calibration only, take \(U\) Haar in \(U(N)\) and \(E\) an
+independent Haar orthonormal frame. The finite CUE eigenangle kernel in
+unfolded coordinates, up to harmless gauge, is
+\(\sin(\pi(x-y))/(N\sin(\pi(x-y)/N))\) relative to Lebesgue measure. Its
+diagonal is one and its local determinants converge to the sine
+determinants; each is bounded by one (positive Gram plus Hadamard). The
+compact-support Laplace expansion is dominated termwise by \(b^k/k!\)
+for a support of length \(b\), giving the unweighted sine limit. The CUE
+determinant density is the usual reference in the
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/trace-bridge/heisenberg_trace_support.md}{project's
+finite CUE derivation}, not a claim about the pinned matrix.
+
+Conditionally on the eigenbasis, the Haar frame rows are independent
+Gaussian rows followed by the common Gram normalization: for standard
+independent columns \(g_i\in\mathbb C^r\) the scaled weights have the
+distribution \[
+      A_N^{-1/2}g_i g_i^* A_N^{-1/2},\qquad A_N=N^{-1}\sum_i g_i g_i^*.
+\tag{6}
+\] Indeed the Gaussian array after column orthonormalization has
+left-invariant distribution on the space of frames. Here \(A_N\to I\) in
+probability since \(r\) is fixed. Before normalization the
+positive-matrix test \(H_0(x)\succeq0\) gives the conditional Laplace
+factor \(\prod_i\det(I+H_0(x_i-X))^{-1}\), which converges in
+expectation by the just established unweighted sine limit. The common
+normalization has negligible effect on compact tests in probability: the
+unnormalized total trace in the support is tight by its mean \(r b\),
+and \(A_N^{-1/2}\to I\) in probability. Hence the input marked limit is
+\(\mathcal W_r\). Conditional on \(E\), \(D_E(B_N)U\) is again Haar for
+each \textbf{deterministic} \(B_N\), so the output of this comparator
+has exactly the same marked law, converging to \(\mathcal W_r\). In
+applying the comparator to deterministic sequences the comparison matrix
+\(B_N\) is simply the prescribed matrix of that sequence. For quenched
+claims first fix the realization of the native frames, then compare to
+fresh independent Haar data using that now deterministic sequence of
+\(B_N\).
+
+It follows that any candidate output marked subsequential limit has the
+same joint positive Poisson integrals at all positive rational heights
+and rational endpoints as \(\mathcal W_r\). For clarity, output
+tightness follows from its exact first trace intensity \(r\) and the
+positive matrix bound by trace; comparison of each smoothed field to the
+field of a subsequential vague limit uses the integrable real-kernel
+tails in (2). The fields determine that limit: for each positive
+rational \(h\) the line convolution is almost surely continuous in the
+center since the first intensity bound gives
+\(\int(1+x^2)^{-1}d\operatorname{tr}\mathcal M<\infty\) almost surely.
+Continuous fields are determined by rational endpoints in distribution.
+Their integrals against compact continuous tests recover the unsmoothed
+integrals as \(h\downarrow0\): the expected error is at most
+\(r\|P_h*f-f\|_1\to0\) for a scalar test and each unit projection, using
+stationarity and its first-intensity upper bound, and then polarization.
+This gives marked convergence along the original full sequence, by
+compactness of \(U(r)\) and the subsequence criterion.
+
+Every unweighted output law is tight by its exact unit intensity. In any
+joint subsequential limit \((\xi,\mathcal M)\), the support-point
+measure of \(\mathcal M\) is dominated by \(\xi\): on an open interval
+relatively compact inside a gap of \(\xi\), vague convergence of locally
+integer point counts excludes all prelimit labels eventually. Thus no
+matrix mass can appear there (use a joint almost-sure convergent
+realization or the equivalent closed-support argument on rational
+intervals). The support of \(\mathcal W_r\) is a simple sine
+configuration of intensity one, since its Gaussian marks are nonzero.
+The mean of \(\xi\) is at most Lebesgue, by truncation of compact
+nonnegative test integrals in the prelimit. The domination is therefore
+equality almost surely, ruling out hidden extra atoms or repeated
+labels; \(\Xi_{B_N}^X\Rightarrow\mathrm{Sine}_2\). Finally inverse
+rotation with \(B_N^*\) and the same \(E_N\) recovers \(U_N\) exactly
+and proves the marked converse. Uniformity follows by selecting a
+violating sequence if it were false.
+
+\subsection{\texorpdfstring{3. One physical pulse prepares all \(r\)
+columns, almost
+surely}{3. One physical pulse prepares all r columns, almost surely}}\label{dirac-BGS-TRACE-2025-0-dirac-marked-clark-one-physical-pulse-prepares-all-r-columns-almost-surely}
+
+Use the concrete short closed pulse in
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_short_closed_pulse_full_weak_spectral_law.md}{TRACE-2011,
+§§1--3}: \(1/2<\gamma<1, K=41^{\lceil(\log N)^\gamma/\log41\rceil}\),
+length \(\lceil K^{10}(\log N)^2\rceil\), exactly closed high-mark
+history. Its all-fixed-degree balanced moment operator differs from Haar
+by \(O_{m,A}(N^{-A})\) for each fixed \(m,A\). In a fixed eigenbasis of
+the deterministic passive input, resolve each label (also at
+multiplicities) and let \(M_i\) be its individual rank-at-most-one
+matrix mark. Every degree-\(m\) entry monomial in the \(M_i\) is \(N^m\)
+times a matrix coefficient of the balanced moment tensor, between
+product unit vectors. This compares its expectation to Haar
+superpolynomially accurately, uniformly over labels and repetitions,
+without growing-degree assumptions.
+
+The Haar expectations of those monomials differ by \(O_{r,m}(N^{-1/2})\)
+from the expectations of the independent \(g_i g_i^*\) monomials,
+uniformly in labels. Indeed (6) has
+\(\mathbb E\|A_N-I\|_{\rm HS}^2=r^2/N\). On \(\|A_N-I\|\le1/2\),
+\(\|A_N^{-1/2}-I\|\le C\|A_N-I\|\); telescoping the finitely many
+factors and applying Cauchy--Schwarz to a fixed polynomial of Gaussian
+row norms proves the bound there. The complement has probability
+\(O_r(1/N)\); both the normalized and unnormalized monomials have
+bounded second moments uniformly in \(N\), by Hölder. For normalized
+entries this follows from the single Haar column moments
+\(\mathbb E |\sqrt N(Yv)_i|^{2k}\le k!\) in TRACE-2011 (3). No
+independence of (6)'s common normalizer is used.
+
+To detail the quenched step, fix a compact continuous PSD test
+\(H_0(x)\), supported in an interval \(J\) of length \(b\), and a
+label-count cutoff \(K_0\). For each translated window use
+\(T(X)=\sum_i\operatorname{tr}(H_0(x_i-X)M_i)\) if the count is at most
+\(K_0\), and zero otherwise. For any fixed integer \(m\ge1\), compare
+the random \(\mathbb E_X T(X)^m\) to its deterministic
+origin-and-Gaussian mean with raw independent Gaussian marks and the
+same cutoff. Their mean-square difference is
+\(O_{m,r,K_0,H_0,b}(N^{-1/2})\): expand both the one-origin moment and
+its two-origin square into boundedly many entry monomials; disjoint
+translated windows use disjoint Gaussian rows so their independent
+expectations factor. The probability of overlapping windows is at most
+\(2b/N\), and their joint expectations are bounded by the fixed moment
+bounds even with shared labels. This is the matrix-entry extension of
+the variance argument of TRACE-2011; it does not approximate all \(N\)
+marks in joint total variation.
+
+Since \(N=41^n\), the errors are summable. Chebyshev and Borel--Cantelli
+give almost-sure moment matching for each of the countably many
+\(m,K_0\) and a dense countable family of compact PSD tests. The cutoff
+nonnegative comparison scalar is dominated in moments by \(\|H_0\|\)
+times a sum of \(rK_0\) independent mean-one exponentials (the Gaussian
+squared norms). Thus its subsequential limiting moments determine its
+law by a moment-generating function near zero; tightness and convergence
+of each moment on subsequences follow by the next-moment bounds. The
+quenched and comparator cutoff Laplace integrals have vanishing
+difference. Removing the cutoff costs at most \(b/K_0\) on each side by
+exact unweighted first intensity. The comparator Laplace integral is the
+unweighted Laplace integral at \(\log\det(I+H_0(x))\). In particular if
+the unweighted common-origin laws tend to sine, the quenched input
+marked laws tend to \(\mathcal W_r\). Compact-test approximation uses
+the exact frozen first trace intensity \(r\); PSD matrix Laplace
+functionals determine all joint matrix-measure integrals by taking
+finite sums of nonnegative scalar tests times vector projections and
+using polarization. No independence across \(n\) is required. Conversely
+the marked law at any moving boundary recovers the original unweighted
+law by §2. This proves part 2.
+
+\textbf{Priority and boundary.} Circular interlacing transitions and
+sine-beta bead invariance are prior work: Najnudel and Virág, \emph{The
+bead process for beta ensembles}, Probability Theory and Related Fields
+\textbf{179} (2021), 589--647,
+\href{https://doi.org/10.1007/s00440-021-01034-8}{DOI}, §§6--7, Theorems
+12--13 (finite circular beta chain, stationary sine-beta limit). We do
+not claim a new sine process, a new Haar invariance or a new general
+perturbation formula. The argument above is for \textbf{arbitrary
+deterministic periodic input arrays} with the stated weak marked limit
+under a common spatial origin, matrix data from one fixed physical pulse
+and one finite aperture, and gives a converse at a single moving matrix.
+It needs no prelimit interval variance estimates or separate
+centering/conditioning of a principal-value transform. It gives no
+unconditional sine law for the literal fixed map, no quantitative
+convergence rate or growing-rank estimate, and no convergence of
+unbounded canonical or factorial observables; in particular it does not
+evaluate the signed scalar \(V_N\). Finite and Lean kernels test only
+their explicitly described algebra, not the analytic or asymptotic
+theorem.
+
+\endgroup
+\endgroup
+
+% Dirac proof source SHA256: 2853017ae2ad99384a79cb071c39e38ef1f005c83850ba4856f3947b0b72bd88
+\begingroup
+\setlength{\emergencystretch}{6em}
+\textbf{Registry: BGS-TRACE-2025}
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section{Bounded rank transports the entire pair excess, including the
+canonical
+scalar}\label{dirac-BGS-TRACE-2025-1-dirac-pair-excess-bounded-rank-transports-the-entire-pair-excess-including-the-canonical-scalar}
+
+\textbf{Companion to TRACE-2025.} Let \(U_N,V_N\) be unitaries of the
+same dimension, with \(\operatorname{rank}(V_N-U_N)\le r\). Count all
+labels with their multiplicities on the length-\(N\) unfolded circle;
+denote their period measures by \(\mu_U,\mu_V\) (one period, mass \(N\)
+each). For every complex \(k\in W^{1,1}(\mathbb R)\) take its continuous
+representative, periodize it as \(k_N(x)=\sum_{j\in\mathbb Z}k(x+jN)\),
+and define the full pair readout including the diagonal by \[
+   \Gamma_U(k)=\frac1N\int\!\!\int k_N(x-y)\,d\mu_U(x)d\mu_U(y).
+\] All results here also apply to the factorial pair readout, since its
+removed diagonal \(k_N(0)\) is identical for the two spectra.
+
+\begin{itemize}
+\item
+  \textbf{Unconditional absolute bound:}
+  \(|\Gamma_V(k)-\Gamma_U(k)|\le r\|k'\|_1\) at every dimension. It does
+  not involve the size of either pair energy. The order \(r\) cannot be
+  reduced in general even for simple spectra and the project's precise
+  scalar.
+\item
+  \textbf{Common-limit cancellation:} If \(r\) stays fixed and both
+  spectra converge weakly under their uniform origin to the
+  \textbf{same} stationary point-process law of intensity exactly one,
+  then \(\Gamma_V(k)-\Gamma_U(k)\to0\) for every such \(k\). No
+  second-moment bound or uniform integrability of local count squares,
+  even in the limiting process, is required. This is convergence of a
+  signed difference against each fixed regular kernel, \textbf{not}
+  total-variation convergence of pair measures or an estimate against
+  arbitrary discontinuous or \(N\)-dependent tests.
+\item
+  \textbf{Literal consequence:} In the setting of TRACE-2025, if the
+  original pinned unmarked weak sine law holds, then uniformly over all
+  moving fixed-aperture rotations \(B\in U(r)\), \[
+            V_N(D_E(B)U_N)-V_N(U_N)\longrightarrow0 .
+  \] Thus the simultaneous assertion of pinned weak Sine\(_2\) and the
+  scalar limit \(8/3\) is equivalent, for one almost surely frozen
+  physical aperture, to independently Gaussian-matrix-marked sine and
+  the same scalar limit at \textbf{one moving boundary} \(B_N\). This is
+  an absolute \(o(1)\) difference, even if neither scalar is bounded
+  when only the weak law is assumed. The common value \(8/3\) is not
+  deduced from weak convergence. No growing-rank uniform \(o(1)\) is
+  asserted.
+\end{itemize}
+
+\subsection{Proof of the unconditional
+bound}\label{dirac-BGS-TRACE-2025-1-dirac-pair-excess-proof-of-the-unconditional-bound}
+
+Write \(V U^*\) as a product of at most \(r\) rank-one phase rotations:
+it is unitary and diagonalizable, and the number of its eigenvalues
+different from \(1\), with multiplicity, is
+\(\operatorname{rank}(V-U)\). For each factor the number of eigenangles
+in a half-open circular interval changes by at most one. For clarity
+decompose relative to the port into its cyclic subspace, where the
+active poles are simple with positive residues, and its orthogonal
+complement, on which the operation leaves the spectrum untouched. For a
+nonidentity phase \(e^{2\pi i s}\) with \(0<s<1\), the active new points
+satisfy the cotangent equation
+\(\sum_j w_j\cot(\pi(t-\theta_j))=\cot(\pi s)\) in turns, with exactly
+one solution in each cyclic open gap by strict decrease and the pole
+limits. This also handles a single active pole with one full-turn gap.
+The difference of the two active counting staircases is a step function
+taking two neighboring integer values, giving the interval discrepancy
+at most one, including endpoints with the same half-open convention.
+Static multiplicities add identically. Telescoping the factors gives
+discrepancy at most \(r\) for \textbf{every} arc, as in
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_rank_budget_transport.md}{TRACE-1884 §1}. In particular the
+periodic primitive of \(d\mu_V-d\mu_U\) has oscillation at most \(r\),
+since the difference of its values at any two cuts is a directed
+half-open interval discrepancy. Subtract the midpoint of its range to
+bound its absolute value by \(r/2\); this centering does not change its
+distributional derivative.
+
+For \(f\in W^{1,1}(\mathbb R)\) write
+\(A_U^f(X)=\int f_N(X-y)d\mu_U(y)\). The periodization is absolutely
+convergent and continuous (the sum of unit-bin suprema is at most
+\(\|f\|_1+\|f'\|_1\)), its derivative exists in \(L^1\) with period
+integral of the absolute derivative at most \(\|f'\|_1\). Periodic
+integration by parts against the centered primitive gives \[
+             \sup_X|A_V^f(X)-A_U^f(X)|\le(r/2)\|f'\|_1 .
+\tag{7}
+\] Replace \(k\) by its even part without changing either ordered-pair
+readout or increasing \(\|k'\|_1\). By symmetry their difference is
+\(N^{-1}\int (A_V^k-A_U^k)\,d(\mu_V+\mu_U)\). This proves the
+unconditional bound, with no background regularity condition on either
+array.
+
+\subsection{Why first-moment convergence suffices for a difference of
+quadratic
+tests}\label{dirac-BGS-TRACE-2025-1-dirac-pair-excess-why-first-moment-convergence-suffices-for-a-difference-of-quadratic-tests}
+
+For \(f,g\in W^{1,1}\) and \(\widetilde g(x)=\overline{g(-x)}\),
+circular convolution or direct period integration gives
+\(\mathbb E_X[A_U^f(X)\overline{A_U^g(X)}]=\Gamma_U(f*\widetilde g)\)
+(the ordered difference measure is symmetric). Use the \textbf{same
+origin} in comparing the two matrices. If both unweighted weak laws tend
+to the common limit of intensity one, each finite vector of \(A_U^f\),
+and separately of \(A_V^f\), converges in law to the same vector of
+corresponding linear statistics. Compactly supported continuous
+truncations follow by vague convergence; the errors in mean are bounded
+by the omitted scalar \(L^1\) tails by exact first intensity, including
+at the limit. The nonnegative analogous linear statistics of \(|f|\)
+also converge in distribution and have mean exactly \(\|f\|_1\) before
+and after the limit. Hence they are uniformly integrable. This
+first-moment saturation is why convergence to a process of lower
+intensity would not do.
+
+Using (7), the absolute difference of the two complex products is
+bounded by \[
+      (r/2)\big(\|f'\|_1 |A_V^g|+\|g'\|_1 |A_U^f|\big).
+\tag{8}
+\] The right side is uniformly integrable at fixed \(r\). Extract a
+joint subsequential limit of both finite field vectors by tightness;
+their two marginal laws agree. In the limit each real part of the
+product difference is integrable by (8), as is its imaginary
+counterpart. Its mean is zero even if the separate products are not
+integrable: clip the same real observable from each marginal to
+\([-M,M]\). Their clipped means agree; the difference is bounded by the
+absolute difference of the incoming real observables, so dominated
+convergence applies to the difference as \(M\to\infty\). Do likewise for
+the imaginary part. By continuity of the product and uniform
+integrability of its \textbf{difference}, the finite means of the
+differences tend to zero along this subsequence, hence along the full
+sequence. This proves cancellation for \(k=f*\widetilde g\). For any
+\(k\in W^{1,1}\) use \(f=k\) and a smooth, real, even compactly
+supported unit-mass approximate identity \(g_\epsilon\). Then
+\(\|(k-k*g_\epsilon)'\|_1\to0\). Apply the unconditional bound to the
+remainder and send \(\epsilon\downarrow0\) after \(N\to\infty\).
+
+\subsection{Exact canonical normalization and its sharp-order
+countertest}\label{dirac-BGS-TRACE-2025-1-dirac-pair-excess-exact-canonical-normalization-and-its-sharp-order-countertest}
+
+With \(\widehat f(t)=\int f(x)e^{-2\pi i t x}\,dx\), let \[
+ \psi(x)=e^{3\pi i x}
+      \left(\frac{\sin(\pi x/4)}{\pi x/4}\right)^2,\qquad
+ \widehat\psi(t)=4(1-4|t-3/2|)_+=\sqrt{w(t)} .
+\] Indeed the unmodulated transform is the convolution of
+\(4\mathbf1_{[-1/8,1/8]}\) with itself, and modulation translates
+frequency by \(3/2\). Both \(\psi\) and \(\psi'\) are
+\(O((1+|x|)^{-2})\) and \(\|\psi\|_1=4\). Thus
+\(k=\psi*\widetilde\psi\in W^{1,1}\),
+\(\|k'\|_1\le\|\psi'\|_1\|\psi\|_1\) and \(\widehat k=w\). The
+coefficients of the periodic filter give exactly \[
+ \Gamma_U(k)=\mathbb E_X|A_U^\psi(X)|^2
+  =N^{-2}\sum_{m\in\mathbb Z} |\widehat\psi(m/N)|^2
+        |\operatorname{Tr}U^m|^2=V_N(U),
+\] since \(w\) is supported at positive frequency. This is the
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/weak_sine2_fixed_grid_energy_defect.md}{TRACE-1004 filter
+identity}; its absolute cross-spectrum cancellation is the new
+conclusion. TRACE-2025 gives the identical weak sine marginals needed to
+apply (8) to \(U_N\) and each \(D_E(B_N)U_N\), of rank discrepancy at
+most \(r\). Sequence selection gives uniformity. For the converse at a
+single boundary, the marked implication first yields the weak sine law
+at all boundaries, and then the same absolute scalar difference applies
+in reverse.
+
+Finally take any \(1\le r_N=o(N)\), \(U=I\) and \(V\) diagonal with
+\(r_N\) entries \(-1\) and the rest \(1\). Exactly \[
+  V_N(U)-V_N(V)
+   =4r_N(1-r_N/N)\,\frac1N\sum_{m\ {\rm odd}}w(m/N)
+   =(16/3+o(1))r_N ,
+\] since the last normalized sum tends to \(\tfrac12\int w=4/3\). For
+simple examples replace \(I\) by the diagonal \(e^{2\pi i j/N^4}\) for
+\(1\le j\le N\) and keep the same sign factor. Both spectra are now
+simple for all sufficiently large \(N\) and the rank difference is
+unchanged. For \(m\) in the support, the change in each trace relative
+to its two-sign reference is at most
+\(2\pi m\sum_{j=1}^N j/N^4=O(N^{-1})\). As each trace is at most \(N\),
+each scalar changes by \(O(N^{-1})\). These arrays lose intensity at the
+weak origin limit; they demonstrate the scale of the unconditional
+estimate, not a counterexample to its common-unit-intensity improvement
+and not a model for the native spectrum.
+
+\textbf{Verification scope.} The finite control checks count oscillation
+with inactive multiplicities and branch cuts, exact rational canonical
+two-sign energies and the sharp limiting coefficient, and tests why
+individual quadratic uniform integrability need not follow from a
+well-behaved difference. Lean covers only its specified finite rational
+identities; neither check establishes the asymptotic native weak law.
+
+\endgroup
+\endgroup
+
+% Dirac proof source SHA256: caae032bb01d48947d8d2792bbc67ace5c281660e6e8fd45d83ab779299e76a1
+\begingroup
+\setlength{\emergencystretch}{6em}
+\textbf{Registry: BGS-TRACE-2026}
+% TRACE-2026 complete proof source SHA-256: f0f9de45e6f47c72f230400310e132cd4972e1ad9067c9c07ca8c0abd33ec96f
+\begingroup
+\setlength{\emergencystretch}{5em}
+\section{Stable recovery of the microscopic common-origin law below Heisenberg time by block inertia}\label{dirac-BGS-TRACE-2026-0-bgs-trace-2026:stable-recovery-of-the-microscopic-common-origin-law-below-heisenberg-time-by-block-inertia}
+
+\textbf{Scope.} On the exact native tower, a single frozen short closed pulse prepares a prescribed growing block of orthonormal states. Only its full \textbf{cross}-return matrices at subsequent positive unmarked clocks up to a sublinear cutoff are read. From these finitely many matrices one constructs one positive periodic measure whose \emph{origin-only} local law tracks the original unweighted spectrum, with a polynomial coupling error uniform over every predetermined passive unitary, including all multiplicities. This does not evaluate that law. The probe rank and clock exponents obey a strict time--rank tradeoff. Single-state fixed-degree prefix probes in \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_fixed_threshold_spectral_thinning_and_inverse_obstructions.md}{TRACE-2018} do not provide these cross data.
+
+\subsection{1. Statement}\label{dirac-BGS-TRACE-2026-0-bgs-trace-2026:statement}
+
+Let \(N=41^n\), \(0<\alpha,\beta<1\), \(g=\alpha+\beta-1>0\), \(r=\lfloor N^\alpha\rfloor\), \(M=\lfloor N^\beta\rfloor\), and \(\delta=g/8\). At each dimension fix an arbitrary deterministic unitary \(U_N\) with eigenvalues \(e^{2\pi i x_i/N}\) on the length-\(N\) circle, counted with multiplicity, and a deterministic input isometry \(E:\mathbb C^r\to\mathbb C^N\). In particular \(U_N\) may be the literal zero-characteristic, fixed-\(\tau=10^{-80}\) unmarked map; no eigenbasis property or trace estimate is required. Use one draw \(Y\) of the native exactly closed pulse of \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_short_closed_pulse_full_weak_spectral_law.md}{TRACE-2011, §1}: for fixed \(1/2<\gamma<1\), \(K=41^{\lceil(\log N)^\gamma/\log41\rceil}\), independent high marks conditioned on exact native closure, and length \(\lceil K^{10}(\log N)^2\rceil=N^{o(1)}\). Take \(V=YE\). Inputs to the readout are just \[
+              G_m=V^*U_N^mV,\qquad 0\le m\le M,\qquad G_{-m}=G_m^*.
+\] There are \(r^2\) channel pairs per clock, \textbf{not} a single scalar probe; no clock larger than \(M\) is supplied. Allow approximate data \(\widetilde G_m\) satisfying \(\max_m\|\widetilde G_m-G_m\|_{\rm op}\le r N^{-5}\), with the negative coefficients extended by adjoints and zeroth block Hermitized. This is a sufficient absolute precision, not an optimal noise threshold.
+
+The explicit construction below gives one nonnegative periodic measure \(\widehat\mu_N\) from these data. Write \(\xi_N=\sum_{i,k}\delta_{x_i+kN}\), \(\mu^X(B)=\mu(X+B)\), and let \(X\) be the sole common uniform origin, after freezing the pulse. For a fixed bounded interval \(J\), use the local bounded-Lipschitz discrepancy \[
+ d_J(\mu,\nu)=\sup_{\operatorname{supp}f\subset J,\ \|f\|_\infty,\,\operatorname{Lip}(f)\le1}
+                         |\langle\mu-\nu,f\rangle|.
+\] On one pulse event of probability \(1-O_A(N^{-A})\) for every fixed \(A\), for all permitted data errors, \[
+       E_X\min\{1,d_J(\widehat\mu_N^X,\xi_N^X)\}\le C_J N^{-\delta}.       \tag{1}
+\] The good event does not depend on \(J\); constants and starting dimension can depend on fixed exponents and \(J\), not on the deterministic passive spectrum or input isometry. Under any cross-dimension coupling, almost surely (1) holds eventually on the tower, for all fixed compact intervals. Thus \textbf{the original local laws converge weakly to a specified law (in particular Sine-two) if and only if the translated reconstructed measures do}, including on subsequences. The same data recover the \emph{integer counts} of any fixed finite list of microscopic intervals exactly outside an origin fraction \(O(N^{-\delta})\), using their own filters below, not by rounding integrals of \(\widehat\mu_N\). The equivalence does not assert local TV convergence of continuous measures to atomic ones, a global atomwise matching, canonical unbounded pair-moment convergence, or any result at the critical equality \(\alpha+\beta=1\).
+
+\subsection{2. Simultaneous near-isometry of the pulse on all moderately occupied local clusters}\label{dirac-BGS-TRACE-2026-0-bgs-trace-2026:simultaneous-near-isometry-of-the-pulse-on-all-moderately-occupied-local-clusters}
+
+Let \(a=1-\beta\), \(D=N^{a+\delta}\), \(Q=\lfloor N^{a+2\delta}\rfloor\); then \(D=o(N)\) and \(Q=o(r)\). Fix a deterministic eigenbasis of \(U_N\) and use these coordinates for rows of \(V\). Set \(W=(N/r)^{1/2}V\). For every circular center \(y\), let \(I_y=\{i:|x_i-y|_{N}\le D\}\), with \(|\cdot|_{N}\) the shortest unfolded circular distance. Except on a pulse event of probability \(O_A(N^{-A})\), simultaneously for \textbf{all} \(y\) with \(|I_y|\le Q\), \[
+      \|W_{I_y}W_{I_y}^*-I_{|I_y|}\|_{\rm op}\le 1/2.                    \tag{2}
+\] Only \(4N+1\) different sets need be considered: membership changes at the at most \(2N\) endpoints or on their complementary intervals, also with ties. The empty set is harmless.
+
+Here is a proof uniform in each fixed deterministic set \(I\) of size \(1\le q\le Q\). For Haar \(Y\) and a fixed unit vector on those \(q\) coordinates, its quadratic form under \(W_IW_I^*\) has the distribution \((S_r/r)/(S_N/N)\), where \(S_j\) is the sum of the first \(j\) independent unit exponentials (normalize a complex Gaussian column). The dependence of the two sums is immaterial. The elementary Chernoff bound \(\Pr(|S_j/j-1|>u)\le 2e^{-c j u^2}\), \(0<u<1/2\), follows from \(Ee^{tS_j}=(1-t)^{-j}\) using \(t=\pm u/2\) and the quadratic bound for \(-\log(1-t)-t\). Thus the ratio differs from one by more than \(t\le 1/2\) with probability at most \(4e^{-c'rt^2}\) (control each sum at \(t/4\)). Cover the real \(2q\)-dimensional unit sphere by a \(1/4\)-net of at most \(9^{2q}\) points, by the disjoint radius-\(1/8\) ball volume bound on a maximal separated set. For Hermitian \(B=W_IW_I^*-I_q\), the quadratic-form error incurred by approximating a norm-maximizing unit vector is at most \(2(1/4)\|B\|\). Hence \[
+        \Pr_{\rm Haar}(\|B\|>2t)\le 4\cdot9^{2q}e^{-c'rt^2}.
+\] Take \(t=N^{-\delta}\). Since \(r t^2/Q\asymp N^{g-4\delta}\to\infty\), this probability is smaller than every inverse polynomial. Deterministically \(\|B\|\le 1+N/r\); for each fixed integer \(k\ge1\), \[
+     E_{\rm Haar}\operatorname{Tr} B^{2k}\le q(2t)^{2k}+O_{k,A}(N^{-A}).
+\] Replace Haar by the true closed pulse here, \textbf{not} in the net tail probability. From TRACE-2011 §1 the native degree-\(j\) balanced tensor differs in operator norm from the Haar one by \(O_{j,L}(N^{-L})\) at each fixed \(j,L\). Every entry of \(B\) is a sum of \(r\) products of one such matrix element and its conjugate, in deterministic row/input bases, with factor \(N/r\), minus a Kronecker delta. Expansion at degree \(2k\) has total absolute coefficient size at most \(q^{2k}(1+N)^{2k}\), a polynomial for fixed \(k\). Thus the trace-moment estimate transfers with arbitrarily small polynomial error. Since \(\operatorname{Tr}B^{2k}\ge\|B\|^{2k}\), fixed \(k\) sufficiently large depending on \(A,\delta\), followed by the finite union bound, proves (2). No exponentially large union is taken under the finite native pulse and no growing-degree tensor estimate is assumed.
+
+\subsection{3. A signed band-limited filter measures the interior inertia}\label{dirac-BGS-TRACE-2026-0-bgs-trace-2026:a-signed-band-limited-filter-measures-the-interior-inertia}
+
+Choose a fixed integer \(s\ge2\) so large that \[
+         1-\alpha+2a-(2s-2)\delta<-2.
+\] Let \(l=1+\lfloor (M-1)/s\rfloor\) and \[
+ \begin{aligned}K(z)&=\left|l^{-1}\sum_{j=0}^{l-1}e^{2\pi i jz/N}\right|^{2s},\\
+ F_d(z)&=N^2\,[\cos(2\pi z/N)-\cos(2\pi d/N)]K(z).\end{aligned}
+\] The Laurent polynomial \(F_d(z)=\sum_{|m|\le M} c_m e^{2\pi i mz/N}\) has degree at most \(s(l-1)+1\le M\), real, even values and \(\sum|c_m|\le2N^2\): the normalized squared geometric sum has nonnegative Fourier coefficients summing to one, as does its \(s\)-th power. Define the Hermitian matrix and count \[
+ H_{y,d}= (N/r)\sum_{|m|\le M} c_m e^{-2\pi i m y/N}\widetilde G_m,
+ \qquad h_{y,d}=\#\{\lambda(H_{y,d})>N^{-1}\}.                        \tag{3}
+\] With exact input it is \(H^0=W^*\operatorname{diag}(F_d(x_i-y))W\); in general \(\|H-H^0\|\le 2N^{-2}\). Take for the reconstructed measure \(\ell=N^{-\delta},\ d=\ell/2,\ \eta=N^{-2\delta}\). The argument also allows any fixed positive \(d\) in place of \(\ell/2\), using the same \(\eta\). With \(n_y(t)=\#\{i: |x_i-y|_N<t\}\), for every large \(N\), \[
+ \begin{aligned}h_{y,d}&\le n_y(d)\quad(\text{all }y),\\
+   n_y(d-\eta)&\le h_{y,d}\quad(\text{all }y\text{ satisfying (2) with } |I_y|\le Q). \end{aligned}\tag{4}
+\] For the upper bound, \(F_d\le0\) outside the target arc and the exact compression is nonpositive on the kernel of its at most \(n_y(d)\) positive rows. The tiny input error cannot lift any additional eigenvalue above \(N^{-1}\).
+
+For the lower bound write \(H^0=H_{\rm loc}+H_{\rm far}\) according to \(I_y\). Uniformly for \(|z|_N>D\), \(K(z)\le (C_s N^a/|z|_N)^{2s}\) by the geometric-sum formula, \(l\asymp N^\beta\), and \(\sin(\pi |z|_N/N)\ge2|z|_N/N\). Also \(N^2|\cos(2\pi z/N)-\cos(2\pi d/N)|\le C(|z|_N+d)^2\). Using \(\|W\|^2=N/r\) therefore gives \[
+      \|H_{\rm far}\|\le C_s N^{1-\alpha+2a-(2s-2)\delta}=O_s(N^{-2}).
+\] Inside \(|z|_N<d-\eta\), \(K(z)\ge1/2\) eventually: all \(l\) phases deviate by \(O(l d/N)=o(1)\) at the fixed power \(s\). The cosine difference is \(2\sin(\pi(d+|z|_N)/N)\sin(\pi(d-|z|_N)/N)\), so \(F_d(z)\ge c d\eta\). By (2), \(L=W_{I_y}^*(W_{I_y}W_{I_y}^*)^{-1}\) is a right inverse with norm at most \(\sqrt2\). Apply \(L\) to the coordinate subspace supported on those interior labels. For \(v=L u\) in its image, \[
+          v^*H_{\rm loc}v\ge c d\eta\,\|u\|^2\ge (c d\eta/2)\|v\|^2 .
+\] This subspace has dimension \(n_y(d-\eta)\). Since \(d\eta\gg N^{-1}\) (in the shrinking case \(3\delta<1\)), tail and measurement errors leave its quotient strictly above the threshold. The min--max principle proves the lower bound, including arbitrary degeneracies. Without the positive detection threshold spurious positives due to tiny errors on a nullspace are not excluded.
+
+\subsection{4. A single reconstructed period and a quantitative common-origin comparison}\label{dirac-BGS-TRACE-2026-0-bgs-trace-2026:a-single-reconstructed-period-and-a-quantitative-common-origin-comparison}
+
+On the entire circle put \(d\widehat\mu_N(y)=h_{y,\ell/2}\,dy/\ell\), and extend periodically. Eigenvalues of a continuous Hermitian trigonometric polynomial are continuous, so this is a well-defined Borel density. No grid registration or further random draw is needed. By the upper bound in (4), it is dominated as a measure by the box-smoothed true spectrum \(d\bar\xi(y)=n_y(\ell/2)dy/\ell\). In particular its total mass in one period is at most \(N\), and its common-origin local laws are tight.
+
+Choose \(R\) with \(J\subset[-R,R]\). The fraction of origins having more than \(Q\) original labels within distance \(D+R\) is at most \(2(D+R)/Q=O_R(N^{-\delta})\) by exact common-origin first intensity one. All \(y\in X+J\) at the remaining origins satisfy (4) on the good pulse event. There the local mass deficit \((\bar\xi-\widehat\mu_N)(X+J)\) is bounded by the integral of \([n_y(d)-n_y(d-\eta)]/\ell\) over that interval. Averaged over \emph{all} origins this nonnegative majorant has mean \(2|J|\eta/\ell\), again by first intensity. The error of box smoothing on any Lipschitz tester in (1) is bounded by \(\ell\,\xi_N^X(J+[-1,1])\), whose origin mean is \(O_J(\ell)\). Truncation at one on exceptional origins proves (1), with cost \(O_J(N^{-\delta}+\eta/\ell+\ell)\). For each fixed-width interval with \(d>0\), the endpoint strips hit a label on at most an \(O(\eta)\) fraction of origins. Then (4) gives exact count outside the same \(O(N^{-\delta})\) exceptional fraction, and a finite union handles any fixed finite list. First Borel--Cantelli on \(N=41^n\), together with (1) on an exhaustion of compact intervals, gives the claimed almost-sure common-origin coupling in vague topology. Tightness uses only each measure's first intensity bound. This transfer need not close an \emph{unbounded} signed pair statistic because the first-intensity truncation deliberately discards potentially dense rare origins.
+
+\subsubsection{Subpower-clock consequence without a growing-order design assumption}\label{dirac-BGS-TRACE-2026-0-bgs-trace-2026:subpower-clock-consequence-without-a-growing-order-design-assumption}
+
+There even exist dimension schedules, independent of the passive unitary and prescribed input frame, with \(M_N\to\infty\), \(M_N=N^{o(1)}\), \(r_N/N\to0\), and \(M_Nr_N=N^{1+o(1)}\), for which the same single-pulse, origin-only local-law recovery holds almost surely. For example, on stage \(j\ge2\) take \(\beta_j=1/j\), \(\alpha_j=1-1/(2j)\), so \(r_N\asymp N/\sqrt{M_N}\). Choose deterministic increasing stage start dimensions \(N_j\) on the tower so that for \textbf{every} subsequent dimension at these fixed exponents the failure bound from (2) is at most \(N^{-2}\), the deterministic error (1) on \([-j,j]\) is at most \(1/j\), and \(N^{1/j}\ge j^2\). Such uniform starts exist by the proved estimates, independently of spectra. Use stage \(j\) on \([N_j,N_{j+1})\), with its own fixed filter power. Then \(j(N)\to\infty\), the stated scalings hold and Borel--Cantelli applies. This is an existence/diagonal schedule, \textbf{not} a prescribed logarithmic cutoff or a uniform theorem for arbitrary varying exponents. The pulse itself continues to require only its established fixed-degree balances.
+
+\subsection{5. A deterministic time--channel obstruction and prior scope}\label{dirac-BGS-TRACE-2026-0-bgs-trace-2026:a-deterministic-timechannel-obstruction-and-prior-scope}
+
+Choose \(N=rL=41^n\) with both factors tending to infinity through powers of 41. On \(r\) blocks of size \(L\), cyclically shift each block with one wrap phase \(e^{2\pi i b_j/r}\), and observe the first coordinate in each block. The phases produce unfolded simple spectra \(r k+b_j\), \(0\le k<L,\ 0\le j<r\), if \(b_j\) are distinct modulo \(r\). Both choices \(b_j=j\) and \(b_j=j/2\) have the identical \textbf{entire} block record \(G_0=I_r\), \(G_m=0\) at \(0<|m|<L\), for the same isometry. But the first unit-interval common-origin void probability is zero; the second is \((r-1)/(2r)\), contributed by one gap of length \((r+1)/2\) per period \(r\). Unitary conjugation realizes this ambiguity for any \emph{given} deterministic input isometry. Thus no unconditional all-unitary all-fixed-probe inversion exists even at \(M=N/r-1\). This adversary can depend on the probe: it is \textbf{not} an impossibility theorem at or below the critical product for a separately fixed passive unitary and independent random native pulse.
+
+Multichannel harmonic inversion below Heisenberg time is not a new idea: compare Main, Weibert, Mandelshtam and Wunner, \emph{Phys. Rev.~E} \textbf{60} (1999), 1639--1642, \href{https://doi.org/10.1103/PhysRevE.60.1639}{doi:10.1103/PhysRevE.60.1639}; filtered stochastic interval counts also have established precedents, e.g.~Di Napoli, Polizzi and Saad, \emph{Numer. Linear Algebra Appl.} \textbf{23} (2016), 674--692, \href{https://doi.org/10.1002/nla.2048}{doi:10.1002/nla.2048}. These are context, not inputs to the proof. The result here supplies a uniform point-process coupling, including clustered spectra, an explicit robust signed-inertia filter and a finite-support native ensemble with just fixed-degree moment inputs. Neither historical priority of those general ideas nor a solution of deterministic BGS is claimed. In particular zeros in sub-Heisenberg \emph{scalar power traces} cannot be substituted for comparison of the matrix-valued nonlinear inertia statistics.
+\endgroup
+\endgroup
+
+% Dirac proof source SHA256: b0fee1745390835da3b77b4227d0f84370ebebf69359b94f301cd15b92012322
+\begingroup
+\setlength{\emergencystretch}{6em}
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section{Sparse structural packets recover the full pinned signed scalar
+and all fixed factorial
+orders}\label{dirac-BGS-TRACE-2027-0-bgs-trace-2027-sparse-structural-packets-recover-the-full-pinned-signed-scalar-and-all-fixed-factorial-orders}
+
+\textbf{BGS-TRACE-2027.} At the literal kick and pin, the complete
+primitive off-diagonal canonical statistic can be read, up to additive
+\(o(1)\), in \textbf{every translated packet} of one growing,
+bounded-overlap partition of the structural displacement group. Each
+packet sees only a vanishing fraction of the displacements. There is
+also a product-group version for the entire signed,
+finite-Haar-subtracted factorial criterion, including exact zero block
+clocks. The common value is \emph{not evaluated} here. The carrier
+sampling law does not use any action phase; success concerns the
+prescribed deterministic amplitudes, not all conceivable amplitude
+arrays at once. The carrier is not a new random parameter of the map.
+
+\subsection{1. A rank-two Fourier estimate for a sparse partition of
+unity}\label{dirac-BGS-TRACE-2027-0-bgs-trace-2027-a-rank-two-fourier-estimate-for-a-sparse-partition-of-unity}
+
+Write \(e(t)=\exp(2\pi i t)\). At a positive clock \(m\), let
+\(G_m=\ker(L^m-I:\mathbb T^2\to\mathbb T^2)\), \(L=S^{-1}\), and
+\(|G_m|=|\det(L^m-I)|\asymp(3+2\sqrt2)^m\). All characters are
+restrictions of integer covectors since
+\(G_m=(L^m-I)^{-1}\mathbb Z^2/\mathbb Z^2\); the annihilator is
+\((L^m-I)^T\mathbb Z^2\). In particular \(|G_m[d]|\le d^2\) by inclusion
+in the \(d\)-torsion of the two-torus. One uniform integer covector
+modulo a common multiple of the exponents of all groups used at this
+\(N\) restricts to a uniform character at \emph{each} clock. This
+follows by surjectivity of restriction and equal finite fibers. No
+independence across clocks is required.
+
+For integer \(L_0\ge 2s\) set \(h=1/L_0\). On the circle take the
+\(s\)-fold convolution \(J_h\) of the normalized, centered length-\(h\)
+box, with \textbf{even} fixed \(s\ge r\), and on the \(r\)-torus put
+\(K_h(z)=\prod_i J_h(z_i)\), \(q=L_0^r\). Here \(L_0\) is the inverse
+width, not the cat \(L\). The nonnegative bump has integral one, maximum
+at most \(q\), and support in \(|z_i|_{\mathbb T}\le sh/2\) for each
+coordinate. Its Fourier coefficients are \[
+ c_h(k)=\prod_{i=1}^r\operatorname{sinc}(\pi h k_i)^s\ge0,\qquad c_h(0)=1,\quad \operatorname{sinc}(u)=\sin(u)/u .
+\] Use value one at zero. Fourier orthogonality and \(c_h(L_0 n)=0\) for
+every nonzero vector \(n\) show that the \(q\) grid translates
+\(\omega_a(z)=K_h(z-a)/q\), \(a\in(h\mathbb Z/\mathbb Z)^r\), sum to
+\textbf{one}; at most \((s+1)^r\) are nonzero at any point. The
+normalization \(1/q\) is essential for interpreting total variation
+across all cells.
+
+For \(k\ne0\) let \(d(k)=\gcd(|k_1|,\ldots,|k_r|)>0\), ignoring zero
+coordinates. If \(r>t+1\), then \[
+           \sum_{k\ne0} c_h(k)d(k)^t\le C_{r,s,t}q.                 \tag{1}
+\] Indeed \(d(k)^t\le\sum_{a\mid k_i\ \forall i}a^t\) for \(t\ge0\).
+Write \(B_a=\sum_{j\in\mathbb Z}\min(1,(ha|j|)^{-s})\) with the zero
+summand one. For \(ha\le1\) integral comparison gives \(B_a\le C/(ha)\);
+for \(ha>1\), \(B_a-1\le C(ha)^{-s}\). Thus \(B_a^r-1\le C(ha)^{-r}\) in
+both ranges. Summing \(a^t(B_a^r-1)\) proves (1); all sums converge
+absolutely.
+
+If \(\Xi=(\xi_1,\ldots,\xi_r)\) consists of independent such covectors,
+then the random character \(\xi(k)=\sum_i k_i\xi_i\) is uniform on
+\(d(k)\widehat G_m\): the linear map is a homomorphism, and Bézout gives
+this exact image. For any complex \(f\) on \(G_m\), using the
+unnormalized transform \(F(\chi)=\sum_x f(x)\chi(x)\), \[
+       \mathbb E|F(\xi(k))|^2
+       \le |G_m[d(k)]|\sum_x |f(x)|^2
+       \le d(k)^2\sum_x |f(x)|^2 .                                     \tag{2}
+\] Indeed Parseval over the full dual bounds the sum over its subgroup,
+whose index is \(|G_m[d(k)]|\) by finite character orthogonality.
+Equivalently the subgroup average is exactly the sum of squared
+\(f\)-sums over cosets of \(G_m[d(k)]\). This handles composite orders
+and all aliased characters, including the trivial character. It is not
+permissible to replace the linear combination by a uniform full
+character for nonprimitive \(k\).
+
+\subsection{2. Complete off-diagonal compensation on a single common
+carrier}\label{dirac-BGS-TRACE-2027-0-bgs-trace-2027-complete-off-diagonal-compensation-on-a-single-common-carrier}
+
+Here use \(r=s=4\), \(N=41^n\), Heisenberg band supporting the canonical
+square tent \(w\). Use the genuine \textbf{exact} W6 rooted coefficient
+on \(G_m\), with its winding and feedback phase, not a phase-averaged
+model. Let \(f_m\) be that coefficient restricted to least-period-\(m\)
+roots, zero elsewhere. We use the
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_equal_clock_complete_displacement_joint_phase_law.md}{complete
+primitive displacement input}, §1, and the
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_primitive_diagonal_displacement_fourier_profile.md}{exact
+primitive diagonal}, §1: \(B_m=\sum|f_m|^2=1+O(e^{-cm})\) in this band,
+\(Z_m=\sum|f_m|=e^{Pm}(1+O(N^{-1}))\), \(P>0\), and the root phase is
+invariant under cyclic rerooting. The unmasked same-orbit sum is
+\(mB_m\), since every primitive root has exactly \(m\) reroots with the
+same coefficient. The discarded improper roots have absolute mass
+\(O(1)\) per canonical clock. The
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/trace-bridge/microscopic_unitary_stability_20261027.md}{unmarked
+energy bound}, TRACE-115/116, is \(V_N=O(N/\log N)\). Cauchy--Schwarz in
+the band gives \[
+ N^{-2}\sum_m w(m/N)|\textstyle\sum_x f_m(x)|^2
+      =V_N+O((\log N)^{-1/2}),\qquad
+ N^{-2}\sum_m w(m/N)m B_m=4+o(1).                                      \tag{3}
+\] The second constant is \(\int t w(t)dt=4\), not the Haar plateau
+\(8/3\). A common unit phase in an exact trace convention cancels in
+(3).
+
+For a mask \(M=1\), \(M=1_{[x]=[y]}\), or \(M=1_{[x]\ne[y]}\) on
+primitive pairs define the actual signed subtotal \[
+ A_{m,M}(b)=\sum_{x,y} f_m(x)\overline{f_m(y)}M(x,y)
+                K_h(\Xi(x-y)-b),\qquad
+ A_{m,M}^0=\sum_{x,y}f_m(x)\overline{f_m(y)}M(x,y).
+\] Here \(\Xi v=(\xi_i\cdot v)_{i=1}^4\) in circle coordinates, and
+\(b\) is \emph{any continuous center}. Use one \(\Xi\) across the entire
+band. Then \[
+ \mathbb E_\Xi\left[N^{-2}\sum_m |w(m/N)|
+     \max_M\sup_b|A_{m,M}(b)-A_{m,M}^0|\right]\le C q/N.                \tag{4}
+\] For \(M=1\) each nonzero Fourier coefficient of the signed
+displacement array is the nonnegative \(|F_m(\xi(k))|^2\). For the
+same-orbit mask it is the nonnegative \(\sum_O|F_{m,O}(\xi(k))|^2\)
+using \(f_{m,O}=f_m1_O\). Summing (2) over the disjoint orbits still
+costs only \(d(k)^2 B_m\), not \(mB_m\). Fourier expansion at any shift,
+the triangle inequality and (1) with \(t=2\) bound the \emph{per-clock}
+expected supremum error for both masks by \(CqB_m\). Subtract them for
+distinct orbits. This proves (4), with absolute values before the clock
+sum, but \textbf{after} the coherent rooted sum at each clock. It
+neither takes absolute values over individual root pairs nor assumes
+they are independent.
+
+Consequently any bounded extra temporal weight and even a different
+carrier-dependent center at every clock are allowed. For the grid packet
+masses \(a_{m,j}=A_{m,M}(j)/q\), one has \(\sum_j a_{m,j}=A_{m,M}^0\)
+exactly and \[
+ \sum_j |a_{m,j}-A_{m,M}^0/q|
+     \le \sup_b |A_{m,M}(b)-A_{m,M}^0|.
+\] Thus (4) controls variation jointly across clocks and \textbf{all}
+packet bins, and arbitrary bounded readouts of those two indices. Any
+one chosen packet, after multiplication by \(q\), reads the full
+primitive signed remainder \(V_N-4+o(1)\) if the bound in (4) is
+\(o(1)\). Any two chosen packet centers have signed difference \(o(1)\)
+under that same normalization, \emph{without} assuming a limit of
+\(V_N\). Off-diagonal phases really are the original phases. No hard cut
+is claimed for arbitrary subsets of the support and no claim that a
+whole geometric pair is marked independently of its two rootings.
+
+These tubes genuinely have small volume, not just small Fourier tails.
+For the normalized unweighted \textbf{pair} array put \(f=1/|G_m|\) on
+\(G_m\); then \(A^0=1\) and its squared mass input in (2) is
+\(1/|G_m|\). For the normalized absolute primitive pair array put
+\(f=|f_m|/Z_m\); here it is \(B_m/Z_m^2\). For either array the expected
+per-clock supremum error of the smooth density is \(O(qe^{-cm})\). Apply
+this also at width \(2h\) (no partition of unity needed there). Markov
+and a union bound, costing only \(O(N)\) clocks, give an exponentially
+small exceptional probability for simultaneous upper and positive lower
+density bounds at every center and clock, since \(q\) is polynomial. The
+narrower density is bounded by \(q\) and supported in the stated box,
+and the broader spline is bounded below by \(c q\) on that box by
+positivity throughout the interior of its support (for \(N\) large so no
+wrapping issue). Thus every translated support box contains a fraction
+between \(c/q\) and \(C/q\) of all structural displacements by counting,
+and of the complete absolute primitive pair mass. The latter is
+exponentially large before division by \(Z_m^2\). This does \textbf{not}
+make the signed error for a sharp indicator small.
+
+\subsection{3. All fixed factorial orders, including collision
+strata}\label{dirac-BGS-TRACE-2027-0-bgs-trace-2027-all-fixed-factorial-orders-including-collision-strata}
+
+Fix order \(k\ge2\) and any constant \(H>0\). Take the exact finite
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/trace-bridge/trace_to_local_statistics_bridge.md}{factorial
+Fourier/partition identity}, (4)--(7),(10), with
+\(\mathbf m\in\mathbb Z^k, \sum m_i=0, |m_i|\le HN\). For each partition
+\(\pi\) order its blocks canonically (say by their minima), put
+\(n_B=\sum_{i\in B}m_i\), and denote the ordinary block product by
+\(P_{\pi,\mathbf m}=\prod_B\operatorname{Tr}U_N^{n_B}\). Write
+\(z=\#\{B:n_B=0\}\) and \(u=|\pi|-z\).
+
+Use \(r=k+2\) and the smallest even \(s\ge r\). Give every \textbf{block
+position} an independent \(r\)-tuple of integer covectors \(\Xi_B\); the
+same positional list may be reused across all clocks and partitions. In
+particular two distinct positions carry independent maps even when their
+clocks are equal or opposite. For \(n_B\ne0\) let \(f_B\) be the
+complete exact W6 coefficient for the positive trace at \(|n_B|\),
+conjugated when \(n_B<0\), restoring any common trace-convention phase,
+so \(\sum f_B=\operatorname{Tr}U_N^{n_B}\). Use \textbf{all} roots here,
+not the primitive truncation in §2. Their squared mass is bounded by
+\(C_{k,H}\) for \(1\le |n_B|\le kHN\): the
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/physical_primitive_diagonal_phase_modulus_joint_20261208.md}{exact
+Gaussian scalar and modulus estimates}, §1 (1)--(3), bound its squared
+modulus above by \(C\exp(C|n_B|/N^2)\Lambda_{|n_B|}^{-1}\), where
+\(\Lambda_j\) is the periodic unstable multiplier. This upper bound uses
+the uniform modulus ratio \(1+O(N^{-2})\) \emph{per step} and bounded
+transverse factor, not the band-only \(1+O(1/N)\) expansion at short
+clocks. Formula (T) of
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/weighted_periodic_equidistribution.md}{periodic
+equidistribution} at the constant test bounds the sum of inverse
+unstable multipliers uniformly:
+\(|\det(I-DF^j)|=\Lambda_j(1-\Lambda_j^{-1})^2\) for the oriented
+hyperbolic map. This proof includes all small positive clocks after
+increasing the constant. It applies for large odd \(N\) without the
+primary tower restriction.
+
+When \(u>0\), define the packet of this term by \[
+ P_{\pi,\mathbf m}(b)=N^z\sum_{(x_B)_{n_B\ne0}}
+       \prod_{n_B\ne0} f_B(x_B)\;
+       K_h\!\left(\sum_{n_B\ne0}\Xi_B x_B-b\right).                   \tag{5}
+\] When \(u=0\) leave the term \(P_{\pi,\mathbf m}=N^z\) \textbf{exactly
+unchanged} for all \(b\); it contains no root variable. This is a joint
+tube on the product of the actual structural root groups, not a
+restriction to equal roots between different trace factors.
+
+Except for the constant Fourier mode, (5) factors into products of
+\emph{independently probed} Fourier coefficients. Thus (2), scalar
+Cauchy--Schwarz and independence between block positions give for mode
+\(v\ne0\) \[
+ \mathbb E \Big|\prod_{n_B\ne0} F_B(\xi_B(v))\Big|
+       \le C_{k,H}d(v)^u .
+\] No such factorization of expectations would follow just by reusing
+the \emph{same} carrier on repeated clocks. Bounds (1) and \(r>u+1\)
+imply
+\(\mathbb E\sup_b|P_{\pi,\mathbf m}(b)-P_{\pi,\mathbf m}|\le C_{k,H} qN^z\).
+
+For each fixed \(\pi\) and fixed set of precisely \(z\) zero blocks,
+when \(u>0\) the \(z\) zero block equations and the global zero-sum
+equation are linearly independent. Indeed pivot one distinct coordinate
+in each zero block and one in a remaining block; the pivot variables are
+uniquely determined by the others. Therefore there are at most
+\(C_{k,H}N^{k-1-z}\) such tuples. Impossible patterns (e.g.~\(u=1\))
+contribute zero. No independence of all the zero constraints is assumed
+in the separate \(u=0\) case. Summing over the fixed finite number of
+partitions and subsets proves \[
+ \boxed{
+ \mathbb E N^{-k}\sum_{\mathbf m}\sum_{\pi}
+      |\mu(\pi)|\,\sup_b|P_{\pi,\mathbf m}(b)-P_{\pi,\mathbf m}|
+       \le C_{k,H} q/N .}                                             \tag{6}
+\] This is an absolute \textbf{approximation error} to the old signed
+trace products, not absolute comparison of those products to CUE. It is
+compatible with TRACE-010. It holds simultaneously for any bounded
+arrays multiplying the summands, including choices made after the
+carrier (times the supremum bound), and arbitrary individual packet
+centers. In particular insert the prescribed test weights
+\((k!)^{-1}\prod_i\widehat b(m_i/N)\) and the signed Möbius coefficients
+of
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/record/remaining_breakthrough_task_20261021.md}{the
+exact open criterion}, §3. Only the deterministic spectral statistic is
+being reconstructed. Subtract the \textbf{same exact finite Haar
+reference} \(e_k(T_{N,b})\) on both sides; no Haar-side packet or Haar
+comparison is being proved.
+
+For macroscopic nonzero clock tuples having at least one
+\(|n_B|\ge cN\), these joint support boxes also have unweighted
+pair-product volume comparable to \(1/q\), simultaneously over their
+centers and all such \(O(N^{k-1})\) tuples with overwhelming
+probability. In fact for the normalized counting array the nonconstant
+Fourier term is the product of annihilator indicators. Bounding by just
+the indicator on that one large group gives \(Cq/|G_{|n_B|}|\) for the
+expected density error by (1),(2) with \(t=2\); use the two-width
+argument of §2. For small clocks we claim the error in (6), not a
+uniform volume fraction for groups too small to fill these boxes.
+
+\subsection{4. A single fixed choice and the boundary of the
+result}\label{dirac-BGS-TRACE-2027-0-bgs-trace-2027-a-single-fixed-choice-and-the-boundary-of-the-result}
+
+Choose \(L_0=\lfloor N^{(1-\epsilon)/r}\rfloor\), any fixed
+\(0<\epsilon<1\). Bounds (4),(6) have expectation
+\(O_{k,H}(N^{-\epsilon})\). Consequently some deterministic realization
+has the stated additive \(o(1)\) reconstruction, also satisfying the
+high-probability volume statements. Equivalently use independent Haar
+profinite integer coordinate vectors and restrict them at each clock's
+exponent; the finite restrictions have exactly the finite laws above
+(successive compatible uniform lifts suffice to construct them). On
+\(N=41^n\), Markov at threshold \(N^{-\epsilon/2}\) and summability show
+that almost every \emph{single compatible profinite carrier array} works
+eventually for each fixed order, bandwidth and the pair conclusion (use
+countably many integer bandwidths). No independence in \(N\) is needed.
+Per finite \(N\) all these carriers are represented by ordinary integer
+covectors on the finitely many groups tested; for fixed order and
+bandwidth, using the product of their determinants as modulus takes only
+\(O_{k,H}(N^2)\) bits per coordinate. Per-\(N\) existence applies to all
+odd \(N\); an almost-sure claim over all odd \(N\) is not inferred from
+that summability argument.
+
+The \(q/N\) cost in (4) is sharp \textbf{in mean on the actual
+same-orbit and full primitive arrays at the zero center}, when \(L_0\)
+grows. For both masks all extra Fourier intensities there are
+nonnegative for each carrier. Put \(J=\lfloor L_0/4\rfloor\). Among
+integer vectors in \(\{1,\ldots,J\}^4\), at least
+\((1-\sum_{d\ge2}d^{-4})J^4\ge J^4/2\) have gcd one: nonprimitive
+vectors lie in the union of the fourfold multiples of some \(d\ge2\),
+and the displayed series is bounded by the integral tail plus its first
+summand. All these coefficients \(c_h(k)\) exceed a positive absolute
+constant by the sinc bound on \([0,\pi/4]\). Each such \(k\) samples the
+\emph{entire} dual uniformly, so the exact expected intensity on either
+array is \(B_m\), by Parseval classwise or globally. The expected
+positive excess at this center is therefore at least \(c q B_m\) per
+clock. Its canonical band energy is at least \(c' q/N\), because \(B_m\)
+tends uniformly to one and \(w\) is positive on a fixed interior
+interval. This lower bound does not concern the difference of the two
+arrays (the primitive-frequency mean cancels there), exclude an
+exceptional better carrier, or give a one-sided bound away from zero. A
+bad deterministic carrier can fail completely: four zero covectors yield
+the same coordinate zero at every displacement, making every disjoint
+packet empty. The small-volume and transfer conclusions are not
+statements about a prescribed low-frequency direction, Euclidean
+closeness in physical phase space, a sharp box indicator, or arbitrary
+marks inside the selected packet. Bounded-overlap weights are used, not
+necessarily unions of whole unrooted orbits. There is no computational
+claim of efficient evaluation over exponentially many roots. The
+original signed \(-4/3\) limit for the distinct primitive contribution,
+the factorial discrepancy, and BGS remain open: the theorem localizes
+the \emph{unknown pinned value itself}, not merely the already-small
+part of a discarded subfamily.
+\endgroup
+\endgroup

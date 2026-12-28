@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+28 December Dirac fifth wave: Exact native two-observer finite-alphabet SU(N) density and shared-alphabet joint Haar at fixed distinct dimensions; All fixed words through the shrinking-to-fixed coupling jet hierarchy; Reversible marked sine transport and signed pair-excess stability at a single moving finite-aperture boundary; Sub-Heisenberg block inertia recovers arbitrary microscopic common-origin weak law; Sparse structural packets recover the full pinned signed scalar and all fixed factorial orders. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
 28 December Dirac fourth wave: Maximal zero-prefix spectral calibration: four canonical clocks and stable hard spacing obstruction; Heterogeneous sparse failure-location variation for actual reversible-register signed patches. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
 
 28 December Dirac third wave: Three-direction sparse caustic ranks transfer the native third factorial law up to the square-root exponent; Power cancellation from one short closed native random window under arbitrary deterministic completion; Fixed-resolution one-state spectral thinning, identifying weak criterion and sharp inverse obstructions; Reversible-register signed deletion for distributed short successes in literal folded chronology; Parabolic congruence incidence reaches the square-root Cayley window through sixth factorial order. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
@@ -1223,7 +1225,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1959 registered claims: 1888 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1964 registered claims: 1893 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1390,7 +1392,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1849 claims)
+### TRACE family (1854 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3243,5 +3245,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2020` | **PROVED** | Parabolic congruence incidence reaches the square-root Cayley window through sixth factorial order |
 | `BGS-TRACE-2021` | **PROVED** | Maximal zero-prefix spectral calibration: four canonical clocks and stable hard spacing obstruction |
 | `BGS-TRACE-2022` | **PROVED** | Heterogeneous sparse failure-location variation for actual reversible-register signed patches |
+| `BGS-TRACE-2023` | **PROVED** | Exact native two-observer finite-alphabet SU(N) density and shared-alphabet joint Haar at fixed distinct dimensions |
+| `BGS-TRACE-2024` | **PROVED** | All fixed words through the shrinking-to-fixed coupling jet hierarchy |
+| `BGS-TRACE-2025` | **PROVED** | Reversible marked sine transport and signed pair-excess stability at a single moving finite-aperture boundary |
+| `BGS-TRACE-2026` | **PROVED** | Sub-Heisenberg block inertia recovers arbitrary microscopic common-origin weak law |
+| `BGS-TRACE-2027` | **PROVED** | Sparse structural packets recover the full pinned signed scalar and all fixed factorial orders |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

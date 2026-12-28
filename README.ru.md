@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1959 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2022.**
-Доказано в заявленном объёме: 1888; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**1964 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2027.**
+Доказано в заявленном объёме: 1893; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2027](mathematics/fixed-map/native_sparse_structural_packet_full_signed_factorial_transfer.md) | Sparse structural packets recover the full pinned signed scalar and all fixed factorial orders | proved |
+| [BGS-TRACE-2026](mathematics/fixed-map/native_subheisenberg_block_inertia_local_law.md) | Sub-Heisenberg block inertia recovers arbitrary microscopic common-origin weak law | proved |
+| [BGS-TRACE-2025](mathematics/fixed-map/native_marked_sine_fixed_aperture_clark_transport.md) | Reversible marked sine transport and signed pair-excess stability at a single moving finite-aperture boundary | proved |
+| [BGS-TRACE-2024](mathematics/fixed-map/native_jet_filtration_coupling_word_phase_diagram.md) | All fixed words through the shrinking-to-fixed coupling jet hierarchy | proved |
+| [BGS-TRACE-2023](mathematics/fixed-map/native_fixed_alphabet_two_observer_density.md) | Exact native two-observer finite-alphabet SU(N) density and shared-alphabet joint Haar at fixed distinct dimensions | proved |
 | [BGS-TRACE-2022](mathematics/fixed-map/native_reversible_memory_sparse_failure_locations.md) | Heterogeneous sparse failure-location variation for actual reversible-register signed patches | proved |
 | [BGS-TRACE-2021](mathematics/fixed-map/maximal_zero_prefix_four_clock_calibration_and_gap_obstruction.md) | Maximal zero-prefix spectral calibration: four canonical clocks and stable hard spacing obstruction | proved |
 | [BGS-TRACE-2020](mathematics/fixed-map/native_parabola_sixth_rank_moment_cayley_window.md) | Parabolic congruence incidence reaches the square-root Cayley window through sixth factorial order | proved |
@@ -139,11 +144,6 @@ $$
 | [BGS-TRACE-2014](mathematics/fixed-map/optimal_positive_rank_multiplicity_susceptibility.md) | Optimal positive-rank susceptibility at every fixed spectral multiplicity | proved |
 | [BGS-TRACE-2013](mathematics/fixed-map/fixed_phase_doublet_susceptibility.md) | Exact predetermined phase doublet susceptibility and cyclic-port phase-mean obstruction | proved |
 | [BGS-TRACE-2012](mathematics/fixed-map/native_blind_interval_pointwise_relative.md) | Uniform relative raw phase loss, Poisson rare-offset fields and full occupation census | proved |
-| [BGS-TRACE-2011](mathematics/fixed-map/native_short_closed_pulse_full_weak_spectral_law.md) | One short closed native pulse recovers the full common-origin weak point-process law almost surely | proved |
-| [BGS-TRACE-2010](mathematics/fixed-map/native_fixed_alphabet_quantum_regular_bulk_law.md) | Fixed-alphabet actual quantum observation bulk gap and regular-representation spectral laws | proved |
-| [BGS-TRACE-2009](mathematics/fixed-map/native_fixed_gap_fourth_moment_square_root_cayley_pair_window.md) | Native fixed-gap fourth-moment arithmetic reaches the square-root Cayley pair window | proved |
-| [BGS-TRACE-2008](mathematics/fixed-map/optimal_rank_one_doublet_susceptibility.md) | Optimal rank-one spectral doublet susceptibility and sharp Sine-two Palm scaling | proved |
-| [BGS-TRACE-2007](mathematics/fixed-map/native_blind_interval_signed_raw_graph_phase_loss.md) | Native unread-interval signed raw graph deletion and near-complete record phase blindness | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

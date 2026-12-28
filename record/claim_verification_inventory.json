@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "9220054d1f485d9de4cdc0114ce9f294bae8ada9",
+  "source_blob_sha": "d97e59523883f771a03d5df65307a0a2a7bbd5cd",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -76278,6 +76278,207 @@
         "partial_lean_finite_steps_only"
       ],
       "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_FOURTH_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2023",
+      "title": "Exact native two-observer finite-alphabet SU(N) density and shared-alphabet joint Haar at fixed distinct dimensions",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "At every odd N and odd divisor K>=11, any preceding low offset and nonzero real algebraic kick parameter, the first two actual order-K observers generate dense SU(N), exact lossless tensor subspace is the invariant space for zero residues and zero otherwise. For any fixed list of distinct dimensions with common K, same symbol stream conditioned on o(d) surjective affine constraints gives product Haar at late d. No dimension-uniform spectral gap, fixed-pin deconditioning or BGS.",
+      "evidence": [
+        "evidence/research/dirac_fifth_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_fifth_wave_20261228/bgs-trace-2023-independent-review.md",
+        "evidence/research/dirac_fifth_wave_20261228/bgs-trace-2023-python-replay.txt",
+        "evidence/research/dirac_fifth_wave_20261228/bgs-trace-2023-lean-replay.txt",
+        "evidence/research/dirac_fifth_wave_20261228/bgs-trace-2023-verify_two_observer_independent_numeric-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_two_observer_density.py",
+        "computations/verification/verify_two_observer_independent_numeric.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTwoObserverDensityFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_FIFTH_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2024",
+      "title": "All fixed words through the shrinking-to-fixed coupling jet hierarchy",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "For any fixed native word with zero cat exponent, finite first Hamiltonian jet d and critical marked integral at Nt^d finite, normalized trace vanishes at N|t|^d divergent, including every shrinking subpower coupling. Nonzero cat exponent marked trace vanishes. Polynomial windows give regular k-jet group trace, first lamp group Z wr Z, kernel nilpotency class k; all critical orders occur. No growing word-length, Heisenberg-time or microscopic fixed-pin BGS conclusion.",
+      "evidence": [
+        "evidence/research/dirac_fifth_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_fifth_wave_20261228/bgs-trace-2024-independent-review.md",
+        "evidence/research/dirac_fifth_wave_20261228/bgs-trace-2024-python-replay.txt",
+        "evidence/research/dirac_fifth_wave_20261228/bgs-trace-2024-lean-replay.txt",
+        "evidence/research/dirac_fifth_wave_20261228/bgs-trace-2024-independent_jet_witness-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_coupling_word_jets.py",
+        "computations/verification/independent_jet_witness.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCouplingJetFiltrationFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_FIFTH_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2025",
+      "title": "Reversible marked sine transport and signed pair-excess stability at a single moving finite-aperture boundary",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "At fixed aperture rank, arbitrary deterministic arrays with common-origin matrix-marked Sine2 law retain that law at every moving unitary boundary, with invertible same-port transport and unweighted Sine2 from intensity saturation. On literal tower one frozen closed native pulse prepares aperture; single moving marked boundary is equivalent to pinned weak Sine2. Every rank-r difference has absolute pair-excess drift <=r times W1,1 derivative norm; fixed rank and same weak intensity-one law gives o(1) even without separate pair UI. Simultaneous weak and canonical V=8/3 criterion transfers both ways; sharp O(r) comparator. Neither actual premise established.",
+      "evidence": [
+        "evidence/research/dirac_fifth_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_fifth_wave_20261228/bgs-trace-2025-independent-review.md",
+        "evidence/research/dirac_fifth_wave_20261228/bgs-trace-2025-python-replay.txt",
+        "evidence/research/dirac_fifth_wave_20261228/bgs-trace-2025-lean-replay.txt",
+        "evidence/research/dirac_fifth_wave_20261228/bgs-trace-2025-BoundedRankPairExcessFinite-lean-replay.txt",
+        "evidence/research/dirac_fifth_wave_20261228/bgs-trace-2025-verify_spectral_flow_audit-replay.txt",
+        "evidence/research/dirac_fifth_wave_20261228/bgs-trace-2025-verify_bounded_rank_pair_excess-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_marked_aperture_clark_transport.py",
+        "computations/verification/verify_spectral_flow_audit.py",
+        "computations/verification/verify_bounded_rank_pair_excess.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/MarkedApertureClarkFinite.lean",
+        "formalization/Bgs/BoundedRankPairExcessFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 3,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_FIFTH_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2026",
+      "title": "Sub-Heisenberg block inertia recovers arbitrary microscopic common-origin weak law",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "One physical closed pulse, r=N^alpha orthonormal inputs, M=N^beta sub-Heisenberg, alpha+beta>1, block cross returns recover arbitrary predetermined spectrum common-origin weak law including multiplicities, with polynomial truncated local BL error, exact interval counts except small origin set, robustness to stated polynomial measurement errors. Universal existential subpower clock schedule with rM=N^{1+o(1)}, r=o(N). Exact deterministic rM<N comparable-grid obstruction for fixed aperture, not independent random pulse. No BGS evaluation or unbounded pair statistics.",
+      "evidence": [
+        "evidence/research/dirac_fifth_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_fifth_wave_20261228/bgs-trace-2026-independent-review.md",
+        "evidence/research/dirac_fifth_wave_20261228/bgs-trace-2026-python-replay.txt",
+        "evidence/research/dirac_fifth_wave_20261228/bgs-trace-2026-lean-replay.txt",
+        "evidence/research/dirac_fifth_wave_20261228/bgs-trace-2026-audit_subheisenberg_inertia_independent-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_subheisenberg_block_inertia.py",
+        "computations/verification/audit_subheisenberg_inertia_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSubheisenbergBlockInertiaFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_FIFTH_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2027",
+      "title": "Sparse structural packets recover the full pinned signed scalar and all fixed factorial orders",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "At literal fixed coupling and pin, one compatible profinite structural carrier yields additive o(1) full primitive signed canonical remainder in every translated smooth packet of support-volume order 1/q, q=N^(1-epsilon), and entire fixed factorial signed trace statistic with independent block-position carriers, including zero clock strata. Applies per-N all odd dimensions for fixed-order transfer; almost surely on geometric 41 tower. No evaluation of common unknown value, no fixed low-frequency geometric sector, sharp indicator, efficient summation or BGS.",
+      "evidence": [
+        "evidence/research/dirac_fifth_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_fifth_wave_20261228/bgs-trace-2027-independent-review.md",
+        "evidence/research/dirac_fifth_wave_20261228/bgs-trace-2027-python-replay.txt",
+        "evidence/research/dirac_fifth_wave_20261228/bgs-trace-2027-lean-replay.txt",
+        "evidence/research/dirac_fifth_wave_20261228/bgs-trace-2027-verify_structural_packet_independent-replay.txt",
+        "evidence/research/dirac_fifth_wave_20261228/bgs-trace-2027-verify_packet_audit-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_sparse_structural_packet_full_signed_factorial_transfer.py",
+        "computations/verification/verify_structural_packet_independent.py",
+        "computations/verification/verify_packet_audit.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/StructuralPacketSignedFactorialFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 3,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_FIFTH_REVIEW"
     }
   ],
   "recovery_upgrade": {

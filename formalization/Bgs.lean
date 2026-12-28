@@ -1021,3 +1021,9 @@ import Bgs.NativeParabolaSixthRankFinite
 import Bgs.MaximalZeroPrefixFourClockFinite
 import Bgs.ReversibleMemorySparseFailureFinite
 import Bgs.Trace1970FejerPrefixCorrectionFinite
+import Bgs.NativeTwoObserverDensityFinite
+import Bgs.NativeCouplingJetFiltrationFinite
+import Bgs.MarkedApertureClarkFinite
+import Bgs.BoundedRankPairExcessFinite
+import Bgs.NativeSubheisenbergBlockInertiaFinite
+import Bgs.StructuralPacketSignedFactorialFinite
