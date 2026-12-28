@@ -1,5 +1,8 @@
 # BGS research brief
 
+28 December twentyfourth wave: fixed-K discrete obstructions and individual Fourier elimination, explicit signed raw congruence monitors, joint weighted Gaussian bridge design and the depth-rank all-fixed-order factorial corridor. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December twentythird wave: actual depth-resolved cubic stationary phase factorial corridor, arbitrary fixed integer-weight polynomial affine gap, explicit stretched-log filtered growing echo. Native full signed target remains open; see exact scope in claims registry.
 
 
