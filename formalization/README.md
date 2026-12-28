@@ -32,12 +32,22 @@ failed on scoped documentation comments and the order of addition in a
 trace equality. The [repair receipt](../record/audits/editorial_review_cycle12_20261228/lean_gate/trace-partition-kernel-fix-receipt.json)
 preserves all thirteen theorem statements. Five exact prerequisite modules
 and both partition-enumeration propositions compiled locally with the
-pinned toolchain; the complete repaired bridge still requires the
-mandatory hosted compilation gate.
+pinned toolchain. The complete repaired source subsequently passed the
+[exact hosted #609 job](https://github.com/ChurilovMaksim/BGS/actions/runs/52253682733/job/161590971903)
+at head `d6d34a4e57c311d5c9509fe6bd56be735fce5906`; all 9,412 Lake jobs
+completed, and the eight public theorem prints contain only the ordinary
+three axioms. The [source-bound receipt](../record/audits/editorial_review_cycle13_20261228/lean_gate/ci609_repaired_pass.json)
+does not discharge the explicit trace-list equality assumption.
 
 A lexical scan of the reachable source found no active `sorry` or
 `admit` tokens. The 19 intentionally excluded draft files contain 203
 uncommented `sorry` occurrences and are not part of the build.
+At the later exact source snapshot `d6d34a4e57c311d5c9509fe6bd56be735fce5906`, the [actual Lean header-parser comparison](../record/audits/editorial_review_cycle13_20261228/lean_graph/review.md)
+identified 706 reachable source modules (705 leaves plus root) and 817
+direct local import edges. Twenty public-import edges omitted by the
+old static scanners are now retained; the reachable module set did not
+change. This checks source reachability, not compiled theorem validity.
+
 The historical source census contained 128 `native_decide` invocations in
 38 files; these have a native-evaluation trust boundary distinct from
 ordinary kernel-reduced proofs. The current [generated tally](../RESULTS.md)

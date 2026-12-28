@@ -1,0 +1,49 @@
+{
+  "baseline": "156c73bf763a9ef860e2a88f467b617194b23b19",
+  "tree": "4f647279871de1d3636fafba8ab8de44445178ec",
+  "exact_file_sha256": "ce77d210576061ec0364afc11a4614adfaefa944d55caadad1ea5b3be64564cf",
+  "diagnostic_source_sha256": "a27c3e762c8bef75b94e841e32e2e06bb69803d15a0205dab0d011b118a84d6d",
+  "log_sha256": "e63ae563cefe39b8ec2f843d7825e9220dbc35b5905d280420ae5042213331c2",
+  "actual_compiler_exit": 0,
+  "compiler_command": "lean -M 3000 -j 1 -o DUNarrowOnly.olean DUNarrowOnly.lean",
+  "import_scope": "exact source-built TraceStatement dependency with explicit Mathlib.Tactic.Ring and Mathlib.Tactic.NormNum, not full Mathlib or TraceMobius import; diagnostic only",
+  "proof_block_byte_identical": true,
+  "actual_declarations": {
+    "partitions_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "partitions_three": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "block_single": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "block_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "block_triple": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DU_two_expand": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DU_three_expand": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "seven exact theorem proof blocks compiled, no full original module/CI promotion; no errors/warnings"
+}

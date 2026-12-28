@@ -99805,7 +99805,7 @@ The same coordinate-phase spectator argument applies across any fixed balanced d
 % Historical integration metadata: mandatory exact-head checks remain pending.
 \textbf{Registry:} BGS-TRACE-1810. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate.
 
-\textbf{Necessary inequality, not a higher-copy gap.} At literal fixed physical \(\tau\), \(N=41^n\), work on the true four-leg balanced degree-two tensor Hilbert space, with the two primitive collective holonomies \(R_l\), \(l=e_1,e_2\), and the actual total clock \(Q_{\rm all}\). Fix an ordered opposite-sign pair A (one outgoing and one incoming); \(Q_A,R_l^A\) act on precisely that pair. Let \(P_A\) be its normalized identity-line projection tensored with spectator identity. This uses the new independent-subset-clock pair estimate in native-dyadic-sublattice-spectator-clock-intersection.md with \(s=1\). We neither assume that an arbitrary common-phase cluster has an independent pair clock nor infer small projected collective defects from the common phase.
+\textbf{Necessary inequality, not a higher-copy gap.} At literal fixed physical \(\tau\), \(N=41^n\), work on the true four-leg balanced degree-two tensor Hilbert space, with the two primitive collective holonomies \(R_l\), \(l=e_1,e_2\), and the actual total clock \(Q_{\rm all}\). Fix an ordered opposite-sign pair \(A\) (one outgoing and one incoming); \(Q_A,R_l^A\) act on precisely that pair. Let \(P_A\) be its normalized identity-line projection tensored with spectator identity. This uses the new independent-subset-clock pair estimate in \BgsSource{mathematics/fixed-map/native-dyadic-sublattice-spectator-clock-intersection.md}{the dyadic spectator-clock intersection theorem} with \(s=1\). We neither assume that an arbitrary common-phase cluster has an independent pair clock nor infer small projected collective defects from the common phase.
 
 For \(J\ge1\) set the exact sine taper \[a_j=\sqrt{2/(J+1)}\sin(\pi(j+1)/(J+1)),\quad
  0\le j<J,\quad a_{-1}=a_J=0,\quad\sum_j a_j^2=1 .\] Define \(\mu_J=4\sin^2(\pi/(2(J+1)))\). For any unit vector X and the actual primitive collective defects \(e_l(X)=\|(R_l-I)X\|\), write \[\mathcal C_{A,J}(X)
@@ -99823,23 +99823,23 @@ For \(\theta\) on the unit circle with uniform angular probability, define the p
  \quad
  \int\|(Q_A-e^{i\theta})Y_\theta\|^2\,d\theta/(2\pi)=\mu_J .\] For the second identity reindex the two sums. The coefficient at time j is \((a_j-a_{j+1})Q_A^{j+1}X\), with endpoints \(j=-1,J-1\); Parseval gives \(\sum_{j=-1}^{J-1}|a_j-a_{j+1}|^2\). The sine vector and its exact path Dirichlet second-difference eigenvalue give precisely \(\mu_J\). Thus pair phase localization is controlled in an integrated squared sense without imposing an independent pair eigencondition on X.
 
-Since P\_A commutes with Q\_A, the same integrated norm equality gives \[\int\|(I-P_A)Y_\theta\|^2\,d\theta/(2\pi)=\|(I-P_A)X\|^2 .\] Apply the homogeneous new one-subset-clock opposite-sign pair estimate (dyadic companion, \(M=2\), formula (7)) to each \(Y_\theta\) at pair clock phase \(e^{i\theta}\). Its fixed residual error is proportional to \(\|Y_\theta\|\). Square using Cauchy--Schwarz and integrate. The collective defect on \(Y_\theta\) is exactly \[(R_l-I)Y_\theta
+Since \(P_A\) commutes with \(Q_A\), the same integrated norm equality gives \[\int\|(I-P_A)Y_\theta\|^2\,d\theta/(2\pi)=\|(I-P_A)X\|^2 .\] Apply the homogeneous new one-subset-clock opposite-sign pair estimate (dyadic companion, \(M=2\), formula (7)) to each \(Y_\theta\) at pair clock phase \(e^{i\theta}\). Its fixed residual error is proportional to \(\|Y_\theta\|\). Square using Cauchy--Schwarz and integrate. The collective defect on \(Y_\theta\) is exactly \[(R_l-I)Y_\theta
  =F_\theta(Q_A)(R_l-I)X+[R_l,F_\theta(Q_A)]X .\] The first term's integrated square is exactly \(e_l(X)^2\); the second term is \textbf{not} known small. Parseval yields the precise cost \[\int\|[R_l,F_\theta(Q_A)]X\|^2\,d\theta/(2\pi)
               =\sum_{j=0}^{J-1}a_j^2\|[Q_A^j,R_l]X\|^2 .\] By true covariance on the selected pair, \(Q_A^{-j}R_lQ_A^j=R_l^{A^c}R_{B^{-j}l}^A\), while \(R_l=R_l^{A^c}R_l^A\), with the spectator factor unitary and commuting with the pair. Multiplying the commutator by \(Q_A^{-j}\) and then removing the spectator and pair unitary factors therefore gives \[\|[Q_A^j,R_l]X\|
                =\|((R_{B^{-j}l}^A)^*R_l^A-I)X\|.\] This holds at every integer j; no multiplicativity approximation involving the growing winding \(B^{-j}l\) is used. Combining the exact integrated relations with the squared subset-clock estimate proves (1).
 
 \subsection{2. On the true complementary common-clock near-modes}\label{bgs-1810-on-the-true-complementary-common-clock-near-modes}
 
-Suppose \(X\perp\mathcal P_{N,2}\), the two place-permutation vectors, and that \(r_{\rm all}=\|(Q_{\rm all}-z)X\|\) and \(e_{e_i}(X)\) are \(o(1/\log N)\) along a sequence. Then \(\|P_A X\|=o(1)\). Indeed the normalized pair identity is fixed by all actual conjugations. We may write \(P_A X=\mathbf1_A\otimes B\) with B traceless on the remaining adjoint pair: its scalar component vanishes by orthogonality of X to the corresponding permutation vector. The total-clock and collective primitive defects project to the one-copy defects of B. The actual phase-uniform one-copy anchor gap TRACE1551 applies, using the fixed generation of \((7,0),(0,1)\) from \(e_1,e_2\) by true subcritical multiplicativity. Its finite-word inverse-power error is homogeneous in \(\|B\|\) and is absorbed. Hence \[\|P_A X\|\le C\log N\,(r_{\rm all}+e_{e_1}(X)+e_{e_2}(X)).\] Choose \(J=\lceil C_0\log N\rceil\) with a sufficiently large fixed \(C_0\) in (1). Then \(\mu_J\log^2N\) is as small as desired. Formula (1) now implies \[\boxed{\quad \mathcal C_{A,J}(X)\ \ge\
-                         c/(\log N)^2 \quad}               \tag{2}\] eventually, for each chosen opposite-sign pairing A. Its constants do not depend on the common phase z or any individual spectral spacing. The same conclusion holds quantitatively at sufficiently small \(O(1/\log N)\) common and primitive defect thresholds. Thus any proposed strengthening that partitions a common near-charge vector into short independent pair-phase windows must control this exact total \textbf{coherence cost}, rather than assuming projected anchor defects small. To obtain a contradiction for the high sector it would suffice to prove an actual upper \(o((\log N)^{-2})\) for the cost on such common near-modes (or a sufficiently smaller constant/shape-dependent upper); (1) by itself supplies no such upper.
+Suppose \(X\perp\mathcal P_{N,2}\), the two place-permutation vectors, and that \(r_{\rm all}=\|(Q_{\rm all}-z)X\|\) and \(e_{e_i}(X)\) are \(o(1/\log N)\) along a sequence. Then \(\|P_A X\|=o(1)\). Indeed the normalized pair identity is fixed by all actual conjugations. We may write \(P_A X=\mathbf1_A\otimes B\) with \(B\) traceless on the remaining adjoint pair: its scalar component vanishes by orthogonality of X to the corresponding permutation vector. The total-clock and collective primitive defects project to the one-copy defects of B. The actual phase-uniform one-copy anchor gap TRACE1551 applies, using the fixed generation of \((7,0),(0,1)\) from \(e_1,e_2\) by true subcritical multiplicativity. Its finite-word inverse-power error is homogeneous in \(\|B\|\) and is absorbed. Hence \[\|P_A X\|\le C\log N\,(r_{\rm all}+e_{e_1}(X)+e_{e_2}(X)).\] Choose \(J=\lceil C_0\log N\rceil\) with a sufficiently large fixed \(C_0\) in (1). Then \(\mu_J\log^2N\) is as small as desired. Formula (1) now implies \[\boxed{\quad \mathcal C_{A,J}(X)\ \ge\
+                         c/(\log N)^2 \quad}               \tag{2}\] eventually, for each chosen opposite-sign pairing A. Its constants do not depend on the common phase \(z\) or any individual spectral spacing. The same conclusion holds quantitatively at sufficiently small \(O(1/\log N)\) common and primitive defect thresholds. Thus any proposed strengthening that partitions a common near-charge vector into short independent pair-phase windows must control this exact total \textbf{coherence cost}, rather than assuming projected anchor defects small. To obtain a contradiction for the high sector it would suffice to prove an actual upper \(o((\log N)^{-2})\) for the cost on such common near-modes (or a sufficiently smaller constant/shape-dependent upper); (1) by itself supplies no such upper.
 
 \subsection{3. Leading classical constraints do not force vanishing pair cost}\label{bgs-1810-leading-classical-constraints-do-not-force-vanishing-pair-cost}
 
 There is a useful exact classical check of the nature of the missing estimate. Use the genuine nonpaired invariant joining of TRACE1293, pushed into conjugacy coordinates of the literal F. Its four marginals are the actual invariant measure \(\mu=h_*m_{\rm area}\), the signed conjugacy totals agree, and all four endpoints are distinct almost surely. It is not a family of claimed quantum modes. For the chosen opposite-sign pair A let \(v\) be its h-coordinate difference, and let \(\sigma\) be the resulting law. Invariance of the joining gives \(L_*\sigma=\sigma\).
 
-We claim \(\sigma(\operatorname{Fix}L)=0\), where \(\operatorname{Fix}L=\{0,1/2\}^2\) exactly. The atom v=0 is absent by distinctness. If a nonzero fixed half-torsion s had positive mass, restrict and normalize the joining to that event; it is invariant. Both selected endpoint marginals of this component are invariant under L and absolutely continuous with respect to the original \(\mu\), since the event has positive original mass. The actual physical area law is mixing and h is a conjugacy, hence \(\mu\) is ergodic; each restricted marginal must therefore equal \(\mu\). The condition \(v=s\) now forces \(\mu\) invariant under translation by s. The actual nonzero Fourier means at both primitive e1,e2 (TRACE1613 §2, source TRACE1426) exclude every nonzero half-torsion s. This proves the claim.
+We claim \(\sigma(\operatorname{Fix}L)=0\), where \(\operatorname{Fix}L=\{0,1/2\}^2\) exactly. The atom v=0 is absent by distinctness. If a nonzero fixed half-torsion \(s\) had positive mass, restrict and normalize the joining to that event; it is invariant. Both selected endpoint marginals of this component are invariant under L and absolutely continuous with respect to the original \(\mu\), since the event has positive original mass. The actual physical area law is mixing and h is a conjugacy, hence \(\mu\) is ergodic; each restricted marginal must therefore equal \(\mu\). The condition \(v=s\) now forces \(\mu\) invariant under translation by \(s\). The actual nonzero Fourier means at both primitive \(e_1,e_2\) (TRACE1613 §2, source TRACE1426) exclude every nonzero half-torsion s. This proves the claim.
 
-The classical analogues of the true pair product-defect energies, for a fixed j, are \[I_{j,l}=\int |e((l-B^{-j}l)\cdot v)-1|^2\,d\sigma(v)
+The classical analogues of the true pair product-defect energies, for a fixed \(j\), are \[I_{j,l}=\int |e((l-B^{-j}l)\cdot v)-1|^2\,d\sigma(v)
        =2-2\Re\int e(l\cdot v)\overline{e(l\cdot L^j v)}\,d\sigma(v).\] The relation \(B^{-j}=(L^T)^j\) fixes this Fourier orientation. Write \(f_l(v)=e(l\cdot v)\) and let \(P_{\rm inv}\) be the orthogonal projection in \(L^2(\sigma)\) onto L-invariant functions. By the elementary unitary mean ergodic theorem the Cesàro mean of the correlation tends to \(\|P_{\rm inv}f_l\|^2\). The same holds for the weighted mean with the sine-square weights \(a_j^2\): their sum is one, maximum \(O(1/J)\), and successive differences \(O(1/J^2)\); finite Abel summation applied to the correlation partial sums after subtracting their Cesàro limit gives the claim (the contribution of finitely many first terms tends to zero and the remaining partial sums are o(j)). Consequently \[\lim_{J\to\infty}\sum_{l=e_1,e_2}\sum_{j=0}^{J-1}a_j^2 I_{j,l}
          =\sum_l 2(1-\|P_{\rm inv}f_l\|^2)>0 .\] If both nonnegative terms vanished then both primitive characters would belong to the invariant subspace (they have norm one). Their invariance forces \(Lv=v\bmod\mathbb Z^2\) \(\sigma\)-almost surely, contradicting the absence of fixed torsion just proved. This shows that the leading \emph{actual} classical common-clock/holonomy/flat-marginal constraints are compatible with positive, not small, pair phase-window commutator cost. It is not a statement that these classical measures are attained by quantum near-modes, nor does the fixed-j scalar-symbol calculus justify taking the quantum growing-log J limit through this formula. It isolates why an upper on (2), if true for quantum candidates, must exploit structure beyond those leading classical constraints.
 
@@ -99853,99 +99853,87 @@ No uniform direct higher-copy broad monitored gap, Heisenberg-time Haar or pinne
 % Historical integration metadata: mandatory exact-head checks remain pending.
 \textbf{Registry:} BGS-TRACE-1811. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate.
 
-\textbf{Candidate scoped analytic lemma.} Literal fixed physical tau=10\^{}-80, N=41\^{}n, true zero-characteristic U\_0 and true fixed integer winding holonomies W\_l(0). Use ordinary one-copy HS space K=End(C\^{}N), Q=Ad U\_0, R\_l=Ad W\_l. The arbitrary-phase lower bound below strengthens TRACE1551 by permitting \textbf{independent scalar phases on both fixed anchors}, not merely the Floquet phase. As a consequence, a collective tensor which is a product of one-copy operator vectors has a logarithmic joint gap from the Haar line whenever it is Haar complementary. No corresponding result for arbitrary entangled near-charge clusters or coherent broad high-sector half-gap is proved. This is separate from the conditional 1806 reduction.
+\textbf{Scoped analytic lemma.} Literal fixed physical \(\tau=10^{-80}\), \(N=41^n\), true zero-characteristic \(U_0\) and true fixed integer winding holonomies \(W_l(0)\). Use the one-copy ordinary Hilbert--Schmidt space \(K=\operatorname{End}(\mathbb C^N)\), \(Q=\operatorname{Ad} U_0\), \(R_l=\operatorname{Ad} W_l\). The arbitrary-phase lower bound below strengthens TRACE1551 by permitting \textbf{independent scalar phases on both fixed anchors}, not merely the Floquet phase. As a consequence, a collective tensor which is a product of one-copy operator vectors has a logarithmic joint gap from the Haar-invariant subspace whenever it is Haar complementary. No corresponding result for arbitrary entangled near-charge clusters or coherent broad high-sector half-gap is proved. This is separate from the conditional TRACE1806 reduction.
 
 \subsection{1. Projective one-copy anchor gap}\label{bgs-1811-projective-one-copy-anchor-gap}
 
-Put l\_1=(7,0), l\_2=(0,1), B={[}{[}3,2{]},{[}4,3{]}{]} in the actual native covariance convention R\_\{Bl\}=Q R\_l Q\^{}-1. For all sufficiently large N there exists c\textgreater0 independent of arbitrary unit phases \ensuremath{\zeta},\ensuremath{\alpha}\_1,\ensuremath{\alpha}\_2 such that for every traceless A,
+Put \(l_1=(7,0)\), \(l_2=(0,1)\), \(B=\begin{pmatrix}3&2\\4&3\end{pmatrix}\) in the actual native covariance convention \(R_{Bl}=Q R_l Q^{-1}\). For all sufficiently large \(N\) there exists \(c>0\), independent of arbitrary unit phases \(\zeta,\alpha_1,\alpha_2\), such that for every traceless \(A\),
+\[
+ \|(Q-\zeta)A\|+\sum_{i=1}^2\|(R_{l_i}-\alpha_i)A\|
+ \ge \frac{c}{\log N}\|A\|. \tag{1}
+\]
+Normalize \(\|A\|=1\) and denote the left side by \(d\). We use only exact indexed covariance, fixed-winding loop multiplication/inverse estimates from TRACE1297/1296, the unphased-anchor gap TRACE1551 and the actual nonzero traces for these two anchors in TRACE1296. Fixed-winding operator errors throughout are \(O(N^{-\kappa})\), \(\kappa>0\) fixed after the finite collection of windings is chosen. No growing winding approximation or moving physical strength is assumed.
 
-\begin{verbatim}
-||(Q-zeta)A|| + sum_{i=1}^2 ||(R_{l_i}-alpha_i)A|| >= (c/log N)||A||.   (1)
-\end{verbatim}
+If \(R_l A\approx\alpha A\), then \(R_{Bl}A\approx\alpha A\) with error at most the previous error plus \(2\|(Q-\zeta)A\|\), by the exact identity
+\[
+ \begin{aligned}
+ (R_{Bl}-\alpha)A={}&Q R_l(Q^{-1}A-\bar\zeta A)
+ +\bar\zeta Q(R_l-\alpha)A\\
+ &+\bar\zeta\alpha(Q-\zeta)A.
+ \end{aligned}
+\]
+A unitary inverse has corresponding conjugate phase with the same vector defect. A finite ordered product of unitary factors each approximately acting as a scalar on \(A\) has scalar product phase with error at most the sum of vector defects, by telescoping exactly; fixed-winding comparison identifies the adjoint holonomy of the sum of labels up to \(O(N^{-\kappa})\). The three labels \(l_1,l_2,Bl_2=(2,3)\) generate the lattice via \(e_1=l_1-3Bl_2+9l_2\). Thus writing \(a=\alpha_1\alpha_2^6\), \(b=\alpha_2\), we obtain
+\[
+ \|(R_{e_1}-a)A\|+\|(R_{e_2}-b)A\|\le C(d+N^{-\kappa}).
+\]
+Covariance also gives \(Be_1=(3,4)\) phase approximately \(a\) and \(Be_2=(2,3)\) phase approximately \(b\); multiplication of these fixed coordinate loops gives respectively \(a^3b^4\) and \(a^2b^3\). Because \(\|A\|=1\), comparing the two approximations to each actual loop proves
+\[
+ |a^2b^4-1|+|a^2b^2-1|\le C(d+N^{-\kappa}).
+\]
+All phases have unit modulus, so \(|b^2-1|\le C(d+N^{-\kappa})\) by their difference, then \(|a^2-1|\) likewise. Since for any unit phase \(z\),
+\(\min(|z-1|,|z+1|)\le |z^2-1|/\sqrt2\)
+(the larger factor is at least \(\sqrt2\)), choose \(\sigma_a,\sigma_b\in\{-1,1\}\) so \(a,b\) are within \(C(d+N^{-\kappa})\) of these signs. Original \(\alpha_1=ab^{-6}\) is likewise close to \(\sigma_a\), \(\alpha_2=b\) close to \(\sigma_b\). This exact finite arithmetic is the reason arbitrary anchor phases do not produce a continuum of near-invariants. If \(d\) exceeds a fixed small constant the desired estimate already holds. Otherwise proceed with signs well separated; inverse-power errors eventually negligible.
 
-Normalize \textbar\textbar A\textbar\textbar=1 and denote the left side by d.~We use only exact indexed covariance, fixed-winding loop multiplication/inverse estimates from TRACE1297/1296, unphased-anchor gap TRACE1551 and the actual nonzero traces for these two anchors in TRACE1296. Fixed-winding operator errors throughout are O(N\^{}-\ensuremath{\kappa}), \ensuremath{\kappa}\textgreater0 fixed after the finite collection of windings is chosen. No growing winding approximation or moving physical strength assumed.
+If both signs are \(+1\), the unphased anchor defects on \(A\) are at most \(C(d+N^{-\kappa})\), and TRACE1551 directly yields \(d\ge c/\log N\) eventually. If at least one sign is \(-1\), use both moduli \(B_+=|A|\) and \(B_-=|A^*|\). The finite dilation argument (TRACE1613) gives
+\(\sum_{\pm}\big\|\,|X^{(\pm)}|-|Y^{(\pm)}|\,\big\|_{\rm HS}^2\le2\|X-Y\|_{\rm HS}^2\),
+where \(X^{(+)}=X\), \(X^{(-)}=X^*\), and similarly for \(Y\). Absolute value commutes with unitary conjugation and ignores scalar unit phase. Hence \(B_\pm\) have unphased defects for \(Q,R_l\) bounded by \(\sqrt2 d\) (independent of original phases). Project off the scalar line (which commutes with all tests) and apply TRACE1551 at phase \(1\):
+\[
+ \|(I-P_{\rm sc})B_\pm\|\le C\log N\,d .
+\]
+Each modulus is positive of Hilbert--Schmidt norm one, so its distance to \(I/\sqrt N\) is at most \(\sqrt2\) times its traceless norm by scalar Pythagoras: if \(s=\operatorname{Tr}B/\sqrt N\in[0,1]\), then \(\|B-I/\sqrt N\|^2=2(1-s)\le2(1-s^2)\). Schatten H\"older then gives ordinary trace norms
+\[
+ \|A^*A-I/N\|_1+\|AA^*-I/N\|_1\le C\log N\,d .
+\]
+For an anchor whose sign is \(-1\), its original phase \(\alpha\) has \(|1-\alpha|\ge1\) for sufficiently small \(d\) and large \(N\). Let \(W\) be that actual holonomy. Its normalized trace \(|\operatorname{Tr} W|/N\ge b_*>0\) for large \(N\) by the explicit native nonzero anchor mean. The exact cyclic trace identity
+\[
+ \operatorname{Tr}(WAA^*)-\alpha\operatorname{Tr}(WA^*A)
+ =\operatorname{Tr}((WA-\alpha AW)A^*)
+\]
+bounds the right side by \(\|(\operatorname{Ad}W-\alpha)A\|\le d\). Replacing both positive factors on the left by \(I/N\) costs at most \(C\log N\,d\), since \(W\) is unitary. Therefore \(|1-\alpha|b_*\le d+C\log N\,d\) and \(d\ge c/\log N\), finishing (1). If both signs are negative, use either. The fixed constants may depend severely on the tiny literal nonzero trace mean; no uniformity as physical \(\tau\to0\) is claimed.
 
-If R\_l A\ensuremath{\approx}\ensuremath{\alpha} A, then R\_\{Bl\} A\ensuremath{\approx}\ensuremath{\alpha} A with error at most previous error +2\textbar\textbar(Q\ensuremath{-}\ensuremath{\zeta})A\textbar\textbar{} by the exact identity
-
-\begin{verbatim}
-(R_{Bl}-alpha)A = Q R_l (Q^-1 A-barzeta A)
-                + barzeta Q (R_l-alpha)A + barzeta alpha (Q-zeta)A.
-\end{verbatim}
-
-A unitary inverse has corresponding conjugate phase with same vector defect. A finite ordered product of unitary factors each approximately acting as a scalar on A has scalar product phase with error at most sum of vector defects, by telescoping exactly; fixed-winding comparison identifies the adjoint holonomy of the sum of labels up to O(N\^{}-\ensuremath{\kappa}). The three labels l1,l2,B l2=(2,3) generate the lattice via e1=l1\ensuremath{-}3 B l2+9l2. Thus writing a=\ensuremath{\alpha}\_1 \ensuremath{\alpha}\_2\^{}6, b=\ensuremath{\alpha}\_2, we obtain
-
-\begin{verbatim}
-||(R_{e1}-a)A||+||(R_{e2}-b)A|| <= C(d+N^-kappa).
-\end{verbatim}
-
-Covariance also gives B e1=(3,4) phase approximately a and B e2=(2,3) phase approximately b; multiplication of these fixed coordinate loops gives respectively a\ensuremath{{}^3}b\ensuremath{{}^4} and a\ensuremath{{}^2}b\ensuremath{{}^3}. Because \textbar\textbar A\textbar\textbar=1, comparing the two approximations to each actual loop proves
-
-\begin{verbatim}
-|a^2b^4-1| + |a^2b^2-1| <= C(d+N^-kappa).
-\end{verbatim}
-
-All phases unit modulus, so \textbar b\ensuremath{{}^2}\ensuremath{-}1\textbar\ensuremath{\le}C(d+N\^{}-\ensuremath{\kappa}) by their difference, then \textbar a\ensuremath{{}^2}\ensuremath{-}1\textbar{} likewise. Since for any unit phase z, min(\textbar z\ensuremath{-}1\textbar,\textbar z+1\textbar)\ensuremath{\le}\textbar z\ensuremath{{}^2}\ensuremath{-}1\textbar/\ensuremath{\surd}2 (the larger factor is at least sqrt2), choose \ensuremath{\sigma}\_a,\ensuremath{\sigma}\_b\ensuremath{\in}\{\ensuremath{-}1,1\} so a,b are within C(d+N\^{}-\ensuremath{\kappa}) of these signs. Original \ensuremath{\alpha}\_1=a b\^{}-6 is likewise close to \ensuremath{\sigma}\_a, \ensuremath{\alpha}\_2=b close to \ensuremath{\sigma}\_b. This exact finite arithmetic is the reason arbitrary anchor phases do not produce a continuum of near-invariants. If d exceeds a fixed small constant the desired estimate already holds. Otherwise proceed with signs well separated; inverse-power errors eventually negligible.
-
-If both signs +1, the unphased anchor defects on A are at most C(d+N\^{}-\ensuremath{\kappa}), and TRACE1551 directly yields d\ensuremath{\ge}c/log N eventually. If at least one sign is \ensuremath{-}1, use both moduli B\_+=\textbar A\textbar{} and B\_\ensuremath{-}=\textbar A*\textbar. The finite dilation argument (TRACE1613) gives \ensuremath{\sum}\ensuremath{\pm}\textbar\textbar{} \textbar X\^{}\{(\ensuremath{\pm})\}\textbar\ensuremath{-}\textbar Y\^{}\{(\ensuremath{\pm})\}\textbar{} \textbar\textbar\_HS\ensuremath{{}^2}\ensuremath{\le}2\textbar\textbar X\ensuremath{-}Y\textbar\textbar\_HS\ensuremath{{}^2}, where X\^{}\{(+)\}=X, X\^{}\{(\ensuremath{-})\}=X*. Absolute value commutes with unitary conjugation and ignores scalar unit phase. Hence B\_\ensuremath{\pm} have unphased defects for Q,R\_l bounded by \ensuremath{\surd}2 d (independent of original phases). Project off scalar line (commutes all tests) and apply TRACE1551 at phase1:
-
-\begin{verbatim}
-||(I-P_sc)B_+/-||<=C log N * d.
-\end{verbatim}
-
-Each modulus positive of HS norm1, so distance to I/\ensuremath{\surd}N at most \ensuremath{\surd}2 times traceless norm by scalar Pythagoras: if s=Tr B/\ensuremath{\surd}N\ensuremath{\in}{[}0,1{]}, then \textbar\textbar B\ensuremath{-}I/\ensuremath{\surd}N\textbar\textbar\ensuremath{{}^2}=2(1\ensuremath{-}s)\ensuremath{\le}2(1\ensuremath{-}s\ensuremath{{}^2}). Schatten Hölder then gives ordinary trace norms
-
-\begin{verbatim}
-||A*A-I/N||_1 + ||AA*-I/N||_1 <=C log N * d.
-\end{verbatim}
-
-For an anchor whose sign is \ensuremath{-}1, its original phase \ensuremath{\alpha} has \textbar1\ensuremath{-}\ensuremath{\alpha}\textbar\ensuremath{\ge}1 for sufficiently small d and large N. Let W be that actual holonomy. Its normalized trace \textbar Tr W\textbar/N\ensuremath{\ge}b\_*\textgreater0 for large N by the explicit native nonzero anchor mean. Exact cyclic trace identity
-
-\begin{verbatim}
-Tr(W AA*)-alpha Tr(W A*A)=Tr((WA-alpha A W)A*)
-\end{verbatim}
-
-bounds the right side by \textbar\textbar(Ad W\ensuremath{-}\ensuremath{\alpha})A\textbar\textbar\ensuremath{\le}d.~Replacing both positive factors on the left by I/N costs at most C log N d, since W unitary. Therefore \textbar1\ensuremath{-}\ensuremath{\alpha}\textbar b\_*\ensuremath{\le}d+C log N d and d\ensuremath{\ge}c/log N, finishing (1). Even if both signs negative use either. The fixed constants may depend severely on the tiny literal nonzero trace mean; no uniformity in physical tau\ensuremath{\to}0.
-
-For an arbitrary A (not necessarily traceless), orthogonal scalar projection commutes every tested unitary and hence every phased residual too. Apply (1) to P\_sc\^{}\ensuremath{\perp} A after rescaling, obtaining
-
-\begin{verbatim}
-||P_sc^perp A||<=C log N [||(Q-zeta)A||+sum_i||(R_l_i-alpha_i)A||].          (2)
-\end{verbatim}
-
+For an arbitrary \(A\) (not necessarily traceless), orthogonal scalar projection commutes with every tested unitary and hence every phased residual too. Apply (1) to \(P_{\rm sc}^\perp A\) after rescaling, obtaining
+\[
+ \|P_{\rm sc}^\perp A\|\le C\log N
+ \left[\|(Q-\zeta)A\|+\sum_{i=1}^2\|(R_{l_i}-\alpha_i)A\|\right]. \tag{2}
+\]
 No approximate phase assumption on the scalar component is needed.
 
 \subsection{2. Consequence for product tensors across one-copy operator factors}\label{bgs-1811-consequence-for-product-tensors-across-one-copy-operator-factors}
 
-Fix r\ensuremath{\ge}2, let actual balanced collective space K\^{}\{\ensuremath{\otimes}r\}, Q\_r=Q\^{}\{\ensuremath{\otimes}r\}, R\_l\^{}\{(r)\}=R\_l\^{}\{\ensuremath{\otimes}r\}, Haar invariant projection \ensuremath{\Pi}\_r onto place permutations (N\ensuremath{\ge}r). For any product unit vector X=A\_1\ensuremath{\otimes}\ensuremath{\cdot}\ensuremath{\cdot}\ensuremath{\cdot}\ensuremath{\otimes}A\_r with each ordinary one-copy HS norm one and arbitrary unit \ensuremath{\zeta}, put
-
-\begin{verbatim}
-D=||(Q_r-zeta)X||+sum_{i=1}^2||(R_l_i^{(r)}-I)X||.
-\end{verbatim}
-
-For any single tested unitary S on K, if \textbar\textbar S\^{}\{\ensuremath{\otimes}r\}X\ensuremath{-}\ensuremath{\xi} X\textbar\textbar=e, exact product inner product implies
-
-\begin{verbatim}
-Re(barxi prod_j <A_j,S A_j>)=1-e^2/2.
-\end{verbatim}
-
-When e\ensuremath{{}^2}\ensuremath{\le}2 each factor modulus is \ensuremath{\ge}1\ensuremath{-}e\ensuremath{{}^2}/2 since all other moduli\ensuremath{\le}1. Choose its phase \ensuremath{\theta}\_j=arg \textless A\_j,S A\_j\textgreater{} (any phase if zero), then \textbar\textbar S A\_j\ensuremath{-}\ensuremath{\theta}\_jA\_j\textbar\textbar\ensuremath{{}^2}=2\ensuremath{-}2\textbar\textless A\_j,S A\_j\textgreater\textbar\ensuremath{\le}e\ensuremath{{}^2}. For e\ensuremath{{}^2}\textgreater2 the optimal phase always gives squared distance\ensuremath{\le}2\ensuremath{\le}e\ensuremath{{}^2}, same conclusion. Apply separately for Q and the two anchors to every factor, with no phase additivity assumption across tests. By (2), \textbar\textbar P\_sc\^{}\ensuremath{\perp} A\_j\textbar\textbar\ensuremath{\le}C log N D uniformly j. Let I\_1=I/\ensuremath{\surd}N. The product scalar line \ensuremath{\mathbb C} I\_1\^{}\{\ensuremath{\otimes}r\} is contained in \ensuremath{\Pi}\_r, and
-
-\begin{verbatim}
-||(I-P_{I_1^{tensorr}})X||^2=1-prod_{j=1}^r |<I_1,A_j>|^2
-                     <=sum_j ||P_sc^perp A_j||^2 .
-\end{verbatim}
-
+Fix \(r\ge2\), let the actual balanced collective space be \(K^{\otimes r}\), \(Q_r=Q^{\otimes r}\), \(R_l^{(r)}=R_l^{\otimes r}\), and let \(\Pi_r\) be the Haar-invariant orthogonal projection onto the place-permutation span (\(N\ge r\)). For any product unit vector \(X=A_1\otimes\cdots\otimes A_r\) with each ordinary one-copy Hilbert--Schmidt norm one and arbitrary unit \(\zeta\), put
+\[
+ D=\|(Q_r-\zeta)X\|+\sum_{i=1}^2\|(R_{l_i}^{(r)}-I)X\|.
+\]
+For any single tested unitary \(S\) on \(K\), if \(\|S^{\otimes r}X-\xi X\|=e\), where \(|\xi|=1\), the exact product inner product implies
+\[
+ \Re\left(\bar\xi\prod_j\langle A_j,SA_j\rangle\right)=1-e^2/2 .
+\]
+When \(e^2\le2\) each factor modulus is at least \(1-e^2/2\) since all other moduli are at most one. Choose its unit scalar phase \(\theta_j=\langle A_j,SA_j\rangle/|\langle A_j,SA_j\rangle|\) when nonzero (assuming the inner product is linear in its second argument), and any unit scalar if zero. Then \(\|SA_j-\theta_j A_j\|^2=2-2|\langle A_j,SA_j\rangle|\le e^2\). For \(e^2>2\) the optimal phase always gives squared distance at most \(2\le e^2\), the same conclusion. Apply separately for \(Q\) and the two anchors to every factor, with no phase additivity assumption across tests. By (2), \(\|P_{\rm sc}^\perp A_j\|\le C\log N\,D\) uniformly in \(j\). Let \(I_1=I/\sqrt N\). The product scalar line \(\mathbb C I_1^{\otimes r}\) is contained in the range of \(\Pi_r\), and
+\[
+ \|(I-P_{I_1^{\otimes r}})X\|^2
+ =1-\prod_{j=1}^r|\langle I_1,A_j\rangle|^2
+ \le\sum_j\|P_{\rm sc}^\perp A_j\|^2 .
+\]
 Consequently
-
-\begin{verbatim}
-||(I-Pi_r)X|| <= Csqrtr log N * D.                                (3)
-\end{verbatim}
-
-Thus any exact product unit vector complementary to the Haar invariants has collective joint defect \ensuremath{\ge}c\_r/log N, independently of its individual phases or one-leg marginals. If product only approximately (distance \ensuremath{\varepsilon} from a normalized product), triangle and unitary operator norms yield the analogous lower bound on D+O\_r(\ensuremath{\varepsilon}). In particular a complementary product-like vector with \ensuremath{\varepsilon}=o(1/log N) cannot have total joint defect o(1/log N). This is not a gap on sums of product vectors: coherent interference of different factors can preserve collective invariants and entangled nonpair candidates, and no operator Schmidt-rank assumption on actual broad survivors has been justified.
+\[
+ \|(I-\Pi_r)X\|\le C\sqrt r\,\log N\,D. \tag{3}
+\]
+Thus any exact product unit vector complementary to the Haar invariants has collective joint defect at least \(c_r/\log N\), independently of its individual phases or one-leg marginals. If the vector is only approximately a product (distance \(\varepsilon\) from a normalized product), triangle and unitary operator norms yield the analogous lower bound on \(D+O_r(\varepsilon)\) for a complementary vector. In particular a complementary product-like vector with \(\varepsilon=o(1/\log N)\) cannot have total joint defect \(o(1/\log N)\). This is not a gap on sums of product vectors: coherent interference of different factors can preserve collective invariants and entangled nonpair candidates, and no operator Schmidt-rank assumption on actual broad survivors has been justified.
 
 \subsection{3. Boundaries}\label{bgs-1811-boundaries}
 
-Uses actual native fixed-index covariance/multiplication and nonzero trace means; for a bare commuting/monomial Weyl comparison the informative phase trace test can fail. The new one-copy estimate allows arbitrary anchor phases without altering pin matrix, and its product corollary excludes only exact or sufficiently close product tensor vectors. An exact spectral near-charge cluster may have arbitrary entanglement across the K factors; neither this estimate nor the exact pure-charge gap supplies uniform full near-charge or monitored high-sector coercivity. No pinned spectral claim or conditional Haar law inferred.
+Uses actual native fixed-index covariance/multiplication and nonzero trace means; for a bare commuting/monomial Weyl comparison the informative phase trace test can fail. The new one-copy estimate allows arbitrary anchor phases without altering the pin matrix, and its product corollary excludes only exact or sufficiently close product tensor vectors. An exact spectral near-charge cluster may have arbitrary entanglement across the \(K\) factors; neither this estimate nor the exact pure-charge gap supplies uniform full near-charge or monitored high-sector coercivity. No pinned spectral claim or conditional Haar law is inferred.
+
 \endgroup
 
 \begingroup
@@ -99955,185 +99943,202 @@ Uses actual native fixed-index covariance/multiplication and nonzero trace means
 % Historical integration metadata: mandatory exact-head checks remain pending.
 \textbf{Registry:} BGS-TRACE-1812. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate.
 
-\textbf{Candidate new theorem for independent review.} Fixed physical literal map, tau=10\^{}-80, N=41\^{}n, actual ordinary zero-twist propagator U\_N and physical integer holonomies W\_l(0). Combine the actual atomless same-sum classical joining of TRACE1293 with a product-space extension of the unitary realization mechanism in TRACE1442. The new conclusions concern genuine vectors in the actual balanced two-copy representation, not an abstract family of matrix generators or only a classical joining. In particular every qualitative common-clock/fixed-holonomy constraint can hold on an actual four-distinct near-zero charge sequence whose one-leg and same-sign marginals are asymptotically exactly flat and whose full Floquet angle distribution is Haar on the additive zero hyperplane. This is a \textbf{qualitative obstruction}, not a counterexample to a polylogarithmic collective gap: the construction supplies no convergence rate and does not control the dimension-growing common polynomial frame. It yields no fixed literal BGS or Heisenberg-time spectral law.
+\textbf{Scoped realization theorem.} Fixed physical literal map, \(\tau=10^{-80}\), \(N=41^n\), actual ordinary zero-twist propagator \(U_N\) and physical integer holonomies \(W_l(0)\). Combine the actual atomless same-sum classical joining of TRACE1293 with a product-space extension of the unitary realization mechanism in TRACE1442. The new conclusions concern genuine vectors in the actual balanced two-copy representation, not an abstract family of matrix generators or only a classical joining. In particular every qualitative common-clock/fixed-holonomy constraint can hold on an actual four-distinct near-zero charge sequence whose one-leg and same-sign marginals are asymptotically exactly flat and whose full Floquet angle distribution is Haar on the additive zero hyperplane. This is a \textbf{qualitative obstruction}, not a counterexample to a polylogarithmic collective gap: the construction supplies no convergence rate and does not control the dimension-growing common polynomial frame. It yields no fixed literal BGS or Heisenberg-time spectral law.
 
 \subsection{1. Statement}\label{bgs-1812-statement}
 
-Let H\_N=C\^{}N, K\_N=H\_N\ensuremath{\otimes}H\_N, d\_N=N\ensuremath{{}^2}, T\_N=U\_N\ensuremath{\otimes}U\_N, and identify End(K\_N) with K\_N\ensuremath{\otimes}overline K\_N via vectorization, with normalized matrix norm d\_N\^{}\{-1/2\}\textbar\textbar\ensuremath{\cdot}\textbar\textbar\_HS. Write Q\_2=Ad(T\_N) and R\_l=Ad(W\_l(0)\ensuremath{\otimes}W\_l(0)). The physical classical F preserves normalized area m and is mixing; write hF=Lh for its native near-identity structural conjugacy and L the actual hyperbolic integral matrix. Let mu=h\_*m. Denote the actual four-arm nonpair joining from TRACE1293 by
+Let \(H_N=\mathbb C^N\), \(K_N=H_N\otimes H_N\), \(d_N=N^2\), \(T_N=U_N\otimes U_N\), and identify \(\operatorname{End}(K_N)\) with \(K_N\otimes\overline{K_N}\) via vectorization, with normalized matrix norm \(d_N^{-1/2}\|\cdot\|_{\rm HS}\). Write \(Q_2=\operatorname{Ad}(T_N)\) and \(R_l=\operatorname{Ad}(W_l(0)\otimes W_l(0))\). The physical classical map \(F\) preserves normalized area \(m\) and is mixing; write \(hF=Lh\) for its native near-identity structural conjugacy and \(L\) the actual hyperbolic integral matrix. Let \(\mu=h_*m\). Denote the actual four-arm nonpair joining from TRACE1293 by
 
-\begin{verbatim}
-nu_h = int kappa_ttensorkappa_t dsigma(t),
-sigma=(x+y)_*(mutensormu),
-mutensormu = int kappa_t dsigma(t),
-kappa_t supported on x+y=t mod Z^2.                       (1)
-\end{verbatim}
+\[
+ \begin{aligned}
+ \nu_h&=\int\kappa_t\otimes\kappa_t\,d\sigma(t),\qquad
+ \sigma=(x+y)_*(\mu\otimes\mu),\\
+ \mu\otimes\mu&=\int \kappa_t\,d\sigma(t),\qquad
+ \operatorname{supp}\kappa_t\subset\{x+y=t\pmod{\mathbb Z^2}\}.
+\end{aligned}\tag{1}
+\]
 
-Its physical pushback nu=(h\^{}-1)\^{}\{\ensuremath{\times}4\}\_* nu\_h is invariant under F\^{}\{\ensuremath{\times}4\}, with both same-sign pair marginals m\ensuremath{\otimes}m, equal signed conjugacy sum, and all four endpoints distinct almost surely. TRACE1293 proves kappa\_t atomless for almost every t, using entropy of the source strictly exceeding that of the additive factor (the actual area entropy bound \ensuremath{\ge}log 5, so 2 h\_mu(L)\textgreater log lambda).
+Its physical pushback \(\nu=(h^{-1})^{\times4}_*\nu_h\) is invariant under \(F^{\times4}\), with both same-sign pair marginals \(m\otimes m\), equal signed conjugacy sum, and all four endpoints distinct almost surely. TRACE1293 proves \(\kappa_t\) atomless for \(\sigma\)-almost every \(t\), using entropy of the source strictly exceeding that of the additive factor (the actual area entropy bound \(\ge\log 5\), so \(2h_\mu(L)>\log\lambda\)).
 
-There exist \textbf{exact unitaries} V\_N on K\_N, not required to be powers or spectral functions of T\_N, such that (write X\_N for normalized vectorization of V\_N)
+There exist \textbf{exact unitaries} \(V_N\) on \(K_N\), not required to be powers or spectral functions of \(T_N\), such that (write \(X_N=d_N^{-1/2}\operatorname{vec}V_N\))
 
-\begin{verbatim}
-||(Q_2-I)X_N||->0,     ||(R_l-I)X_N||->0 for every fixed l,      (2)
-Husimi(X_N) => nu.
-\end{verbatim}
+\[
+ \begin{gathered}
+ \|(Q_2-I)X_N\|\to0,\qquad \|(R_l-I)X_N\|\to0
+ \quad\text{for every fixed }l,\\
+ \operatorname{Husimi}(X_N)\Rightarrow\nu .
+\end{gathered}\tag{2}
+\]
 
-The outgoing two-leg and incoming two-leg reduced densities of X\_N each equal I/d\_N exactly; each individual leg equals I/N exactly. In the actual Floquet eigenbasis of U\_N, write the squared coefficients of X\_N as a probability on angle tuples (\ensuremath{\theta}\_i,\ensuremath{\theta}\_j,\ensuremath{\theta}\_k,\ensuremath{\theta}\_l)\ensuremath{\in}(R/2\ensuremath{\pi}Z)\^{}4. This probability converges weakly to the normalized Haar measure of the three-dimensional torus
+The outgoing two-leg and incoming two-leg reduced densities of \(X_N\) each equal \(I/d_N\) exactly; each individual leg equals \(I/N\) exactly. In the actual Floquet eigenbasis of \(U_N\), write the squared coefficients of \(X_N\) as a probability on angle tuples \((\theta_i,\theta_j,\theta_k,\theta_l)\in(\mathbb R/2\pi\mathbb Z)^4\). This probability converges weakly to the normalized Haar measure of the three-dimensional torus
 
-\begin{verbatim}
-A = {(a,b,c,d): a+b-c-d=0 mod 2pi}.                         (3)
-\end{verbatim}
+\[
+ A=\{(a,b,c,d):a+b-c-d=0\pmod{2\pi}\}.\tag{3}
+\]
 
-In particular the mass of either near-pair matching at \textbf{any} individual gap width \ensuremath{\varepsilon}\_N\ensuremath{\to}0 tends to zero, and similarly the mass of any repeated eigenlabel among the four positions. For a suitable sequence w\_N\ensuremath{\to}0, the mass on four-distinct-label nonzero charges with signed angle sum of circular chord distance \ensuremath{\le}w\_N from 1 tends to one. Projecting and renormalizing into exactly this actual near-zero common charge sector gives unit vectors Y\_N with
+In particular the mass of either near-pair matching at \textbf{any} individual gap width \(\varepsilon_N\to0\) tends to zero, and similarly the mass of any repeated eigenlabel among the four positions. For a suitable sequence \(w_N\to0\), the mass on four-distinct-label nonzero charges for which \(|e^{i(\theta_i+\theta_j-\theta_k-\theta_l)}-1|\le w_N\) tends to one. Projecting and renormalizing into exactly this actual near-zero common charge sector gives unit vectors \(Y_N\) with
 
-\begin{verbatim}
-||X_N-Y_N||->0,   ||(Q_2-I)Y_N||<=w_N,
-||(R_l-I)Y_N||->0 for every fixed l,
-Y_N perp ker(Q_2-I),    Husimi(Y_N) => nu,                   (4)
-\end{verbatim}
+\[
+ \begin{gathered}
+ \|X_N-Y_N\|\to0,\qquad \|(Q_2-I)Y_N\|\le w_N,\\
+ \|(R_l-I)Y_N\|\to0\quad\text{for every fixed }l,\\
+ Y_N\perp\ker(Q_2-I),\qquad \operatorname{Husimi}(Y_N)\Rightarrow\nu .
+\end{gathered}\tag{4}
+\]
 
-whose individual and same-sign pair marginals tend to the flat densities in trace norm. In particular the entire true exact stationary eigenspace, not just the two Haar/permutation lines, asymptotically captures zero mass of X\_N.
+whose individual and same-sign pair marginals tend to the flat densities in trace norm. In particular the entire true exact stationary eigenspace, not just the two Haar/permutation lines, asymptotically captures zero mass of \(X_N\).
 
-There is also a separate genuinely broad physical compression version: let P be the actual zero-centered degree-two broad total-label mask of TRACE1603 (adapted radius 2048 tau N), and let \ensuremath{\Pi} be the Haar projection onto span\{I,Swap\}. Then
+There is also a separate genuinely broad physical compression version: let \(P\) be the actual zero-centered degree-two broad total-label mask of TRACE1603 (adapted radius \(2048\tau N\)), and let \(\Pi\) be the Haar projection onto \(\operatorname{span}\{I,\mathrm{Swap}\}\). Then
 
-\begin{verbatim}
-||(I-P)X_N||->0,   ||Pi X_N||->0.
-\end{verbatim}
+\[
+ \|(I-P)X_N\|\to0,\qquad \|\Pi X_N\|\to0.
+\]
 
-The normalized P(I-\ensuremath{\Pi})X\_N converges in vector norm difference to X\_N, and is a complementary unit vector Z\_N in ran P with \textbar\textbar(P Q\_2 P-I)Z\_N\textbar\textbar\ensuremath{\to}0, Husimi limit nu, angle distribution (3), and vanishing fixed holonomy defects. No quantitative growth schedule for the finite stages or rate on the above errors is provided; in particular this does not assert losses small enough to prevent a polylogarithmic monitored half-contraction. The near-charge version (4) and hard-mask version are two separate projections, not an exact joint spectral-and-mask intersection.
+The normalized \(P(I-\Pi)X_N\) converges in vector norm difference to \(X_N\), and is a complementary unit vector \(Z_N\in\operatorname{ran}P\) with \(\|(PQ_2P-I)Z_N\|\to0\), Husimi limit \(\nu\), angle distribution (3), and vanishing fixed holonomy defects. No quantitative growth schedule for the finite stages or rate on the above errors is provided; in particular this does not assert losses small enough to prevent a polylogarithmic monitored half-contraction. The near-charge version (4) and hard-mask version are two separate projections, not an exact joint spectral-and-mask intersection.
 
-More generally, without the special diffuse angle conclusion (3), the set of all weak product coherent limits of exact unitaries on K\_N satisfying (2) is precisely the set of all invariant self-joinings of m\ensuremath{\otimes}m for F\ensuremath{\times}F supported on the equal conjugacy-sum relation. It is the particular atomless conditional independence in (1) that gives the strong full angle law (3).
+More generally, without the special diffuse angle conclusion (3), the set of all weak product coherent limits of exact unitaries on \(K_N\) satisfying (2) is precisely the set of all invariant self-joinings of \(m\otimes m\) for \(F\times F\) supported on the equal conjugacy-sum relation. It is the particular atomless conditional independence in (1) that gives the strong full angle law (3).
 
 \subsection{2. Verify the unitary realization interface on the genuine product space}\label{bgs-1812-verify-the-unitary-realization-interface-on-the-genuine-product-space}
 
-We give detailed extension of TRACE1442 to prevent any illegitimate use of a one-copy theorem on a different quantization. Put M=(T\ensuremath{{}^2})\^{}2, G=F\ensuremath{\times}F, m\_M=m\ensuremath{\otimes}m. The dynamical map G is invertible, preserves m\_M, and is mixing because F is mixing (check on products of test functions, then density of finite sums of products). It has a fixed signed Lipschitz bound, and m\_M is nonatomic and regular. Thus the finite compact tower construction of TRACE1442 applies in M without any rank-dependent stage choice.
+We give the detailed extension of TRACE1442 to prevent any illegitimate use of a one-copy theorem on a different quantization. Put \(M=(\mathbb T^2)^2\), \(G=F\times F\), \(m_M=m\otimes m\). The dynamical map \(G\) is invertible, preserves \(m_M\), and is mixing because \(F\) is mixing (check on products of test functions, then density of finite sums of products). It has a fixed signed Lipschitz bound, and \(m_M\) is nonatomic and regular. Thus the finite compact tower construction of TRACE1442 applies in \(M\) without any rank-dependent stage choice.
 
-Use the actual product Gaussian coherent vectors \ensuremath{\Psi}\_x=\ensuremath{\psi}\_\{x\_1\}\ensuremath{\otimes}\ensuremath{\psi}\_\{x\_2\} indexed by the N\^{}-1 mesh in M, with d\_N\ensuremath{{}^2}=N\^{}4 mesh points and \ensuremath{\sum}\_x \textbar \ensuremath{\Psi}\_x\textgreater\textless \ensuremath{\Psi}\_x\textbar=d\_N I. The positive unital product anti-Wick quantization is
+Use the actual product Gaussian coherent vectors \(\Psi_x=\psi_{x_1}\otimes\psi_{x_2}\) indexed by the \(N^{-1}\) mesh in \(M\), with \(d_N^2=N^4\) mesh points and \(\sum_x|\Psi_x\rangle\langle\Psi_x|=d_N I\). The positive unital product anti-Wick quantization is
 
-\begin{verbatim}
-A_N(f)=d_N^{-1} sum_x f(x)|Psi_x><Psi_x|.
-\end{verbatim}
+\[
+ A_N(f)=d_N^{-1}\sum_x f(x)|\Psi_x\rangle\langle\Psi_x|.
+\]
 
-It is an operator-norm contraction on scalar multipliers. For a unitary V on K\_N its coherent matrix law, source x and target y, is
+It is an operator-norm contraction on scalar multipliers. For a unitary \(V\) on \(K_N\) its coherent matrix law, source \(x\) and target \(y\), is
 
-\begin{verbatim}
-mu_{V,N}(x,y)=d_N^{-3}|<Psi_y,V Psi_x>|^2;
-int f(x)g(y)dmu_{V,N}=tr_{d_N}(A_N(g)V A_N(f)V*).           (5)
-\end{verbatim}
+\[
+ \begin{aligned}
+ \mu_{V,N}(x,y)&=d_N^{-3}|\langle\Psi_y,V\Psi_x\rangle|^2,\\
+ \int f(x)g(y)\,d\mu_{V,N}&=\operatorname{tr}_{d_N}(A_N(g)V A_N(f)V^*).
+\end{aligned}\tag{5}
+\]
 
-Each marginal is exactly the uniform product mesh probability, by the coherent resolution and V unitary. This law is the four-endpoint Husimi law of d\_N\^{}-1/2 vec V, up to ordering of incoming then outgoing coordinates: incoming vectors are conjugates of \ensuremath{\Psi}\_x, so vectorized coefficient equals \textless \ensuremath{\Psi}\_y,V \ensuremath{\Psi}\_x\textgreater/sqrt(d\_N) with no gauge phase. We use nu in this ordering as needed, and (1) is symmetric between the two shores.
+Each marginal is exactly the uniform product mesh probability, by the coherent resolution and V unitary. This law is the four-endpoint Husimi law of \(d_N^{-1/2}\operatorname{vec}V\), up to ordering of incoming then outgoing coordinates: incoming vectors are conjugates of \(\Psi_x\), so the vectorized coefficient equals \(\langle\Psi_y,V\Psi_x\rangle/\sqrt{d_N}\) with no gauge phase. We use nu in this ordering as needed, and (1) is symmetric between the two shores.
 
-For fixed smooth f on M, A\_N(f) is norm-close to ordinary product Weyl quantization; for each fixed j, T\_N\^{}\{*j\}A\_N(f)T\_N\^{}j-A\_N(f\ensuremath{\circ}G\^{}j)\ensuremath{\to}0 in operator norm in the state orientation of F (or all signs reversed consistently). For a finite sum of separated smooth products f=f\_1(z\_1)f\_2(z\_2), this follows exactly by tensoring the actual one-copy properties and fixed unitary telescoping. For any fixed smooth f on M approximate by finite Fourier sums in the absolutely summable ordinary product Fourier norm; positivity/contractivity of anti-Wick and unitarity allow uniform approximation before and after conjugation (the composed symbol approximation is in sup norm). Thus the same fixed-time Egorov conclusion holds for all fixed smooth f, and also continuous f by uniform smooth approximation. Likewise, for every fixed positive smooth \ensuremath{\chi} on M and fixed integer p\ensuremath{\ge}1,
+For fixed smooth \(f\) on \(M\), \(A_N(f)\) is norm-close to ordinary product Weyl quantization; for each fixed \(j\), \(T_N^{*j}A_N(f)T_N^j-A_N(f\circ G^j)\to0\) in operator norm in the state orientation of \(F\) (or all signs reversed consistently). For a finite sum of separated smooth products \(f=f_1(z_1)f_2(z_2)\), this follows exactly by tensoring the actual one-copy properties and fixed unitary telescoping. For any fixed smooth \(f\) on \(M\) approximate by finite Fourier sums in the absolutely summable ordinary product Fourier norm; positivity/contractivity of anti-Wick and unitarity allow uniform approximation before and after conjugation (the composed symbol approximation is in sup norm). Thus the same fixed-time Egorov conclusion holds for all fixed smooth \(f\), and also continuous \(f\) by uniform smooth approximation. Likewise, for every fixed positive smooth \(\chi\) on \(M\) and fixed integer \(p\ge1\),
 
-\begin{verbatim}
-tr_{d_N}(A_N(chi)^p) -> int chi^p dm_M.                         (6)
-\end{verbatim}
+\[
+ \operatorname{tr}_{d_N}(A_N(\chi)^p)\to\int\chi^p\,dm_M.\tag{6}
+\]
 
-For finite product Fourier sums the product Weyl trace rule follows from the one-copy finite Weyl multiplication phase tending to 1 and exact normalized trace zero except summed labels zero modulo N in each leg (fixed frequency sums eventually equal zero as integer labels); telescope normalized products, then approximate in norm to prove (6). The dimension d\_N=N\ensuremath{{}^2} causes no additional losses in these normalized traces. This checks every quantization input of the TRACE1442 proof; no growing-time Egorov need or replacement of physical U\_N by an artificial product map occurs. T\_N is literally the operator on the two outgoing legs.
+For finite product Fourier sums the product Weyl trace rule follows from the one-copy finite Weyl multiplication phase tending to one and exact normalized trace zero except summed labels zero modulo \(N\) in each leg (fixed frequency sums eventually equal zero as integer labels); telescope normalized products, then approximate in norm to prove (6). The dimension \(d_N=N^2\) causes no additional losses in these normalized traces. This checks every quantization input of the TRACE1442 proof; no growing-time Egorov estimate or replacement of physical \(U_N\) by an artificial product map occurs. \(T_N\) is literally the operator on the two outgoing legs.
 
 \subsection{3. Product unitary realization, finite stages (no rate)}\label{bgs-1812-product-unitary-realization-finite-stages-no-rate}
 
-For clarity we record the finite-stage mechanism with d=d\_N. Let J be any G\ensuremath{\times}G-invariant self-joining of m\_M. Fix height H\ensuremath{\ge}2, small losses epsilon,eta\textgreater0 and diameter \ensuremath{\delta}\textgreater0, all independent of N at this stage. There are finitely many pairwise disjoint compact cells B\_\{a,i\}=G\^{}i B\_a, 0\ensuremath{\le}i\textless H, b\_a=m\_M(B\_a)\textgreater0, whose union T has area \textgreater1\ensuremath{-}epsilon, each of diameter \textless \ensuremath{\delta}/4, with \ensuremath{\sum}\_a b\_a\ensuremath{\le}1/H. Indeed choose positive-area set A of measure \textless epsilon/(2H); ergodicity and recurrence give disjoint first-return towers covering almost everywhere. Cut each into H-level blocks, omit \textless H m\_M(A) measure, remove null overlaps of the finitely many resulting combined levels, partition the combined base at mesh \ensuremath{\delta}/(4\ensuremath{\Lambda}\^{}H) for a signed Lipschitz bound \ensuremath{\Lambda}, and choose compact positive-area pieces losing \textless epsilon/(2H) base mass. Their finitely many images are disjoint compact cells of stated diameters. Choose smooth masks \ensuremath{\chi}\_a=1 on B\_a and masks a\_\{a,i\} supported in pairwise disjoint \ensuremath{\delta}-diameter neighborhoods of cells, with a\_\{a,i\}\ensuremath{\circ}G\^{}i\ensuremath{\ge}\ensuremath{\chi}\_a; compact separation and choosing \ensuremath{\chi}\_a support sufficiently small ensure all simultaneously.
+For clarity we record the finite-stage mechanism with \(d=d_N\). Let \(J\) be any \(G\times G\)-invariant self-joining of \(m_M\). Fix height \(H\ge2\), small losses \(\epsilon,\eta>0\) and diameter \(\delta>0\), all independent of \(N\) at this stage. There are finitely many pairwise disjoint compact cells \(B_{a,i}=G^iB_a\), \(0\le i<H\), \(b_a=m_M(B_a)>0\), whose union \(T\) has area \(>1-\epsilon\), each of diameter \(<\delta/4\), with \(\sum_a b_a\le1/H\). Indeed choose a positive-area set \(A\) of measure \(<\epsilon/(2H)\); ergodicity and recurrence give disjoint first-return towers covering almost everywhere. Cut each into \(H\)-level blocks, omit \(<H m_M(A)\) measure, remove null overlaps of the finitely many resulting combined levels, partition the combined base at mesh \(\delta/(4\Lambda^H)\) for a signed Lipschitz bound \(\Lambda\), and choose compact positive-area pieces losing \(<\epsilon/(2H)\) base mass. Their finitely many images are disjoint compact cells of stated diameters. Choose smooth masks \(\chi_a=1\) on \(B_a\) and masks \(a_{a,i}\) supported in pairwise disjoint \(\delta\)-diameter neighborhoods of cells, with \(a_{a,i}\circ G^i\ge\chi_a\); compact separation and choosing the support of \(\chi_a\) sufficiently small ensure all simultaneously.
 
-The positive contractions A\_N(\ensuremath{\chi}\_a) have high spectral subspaces E\_\{a,N\} of ranks floor((1\ensuremath{-}eta/2)d b\_a) on which every vector has expectation 1\ensuremath{-}o(1) in that mask, uniformly unit vectors. Proof from (6): for fixed \ensuremath{\gamma}\textgreater0, fraction below 1\ensuremath{-}\ensuremath{\gamma} contributes at most (1\ensuremath{-}\ensuremath{\gamma})\^{}p to tr A\^{}p; choose fixed p sufficiently large to make this power small compared with eta b\_a, then take N large; finally a diagonal choice of \ensuremath{\gamma}\ensuremath{\to}0 gives ranks and expectation. All stages keep p fixed as N\ensuremath{\to}\ensuremath{\infty} and do not claim quantitative rates. Fixed-time product Egorov and mask dominance give uniform expectation 1\ensuremath{-}o(1) in a\_\{a,i\} on T\_N\^{}i E\_\{a,N\}. For different cells their two positive effects sum \ensuremath{\le}I, so Cauchy--Schwarz applied to a mask and its complement bounds all inter-cell inner products by o(1) uniformly; this is an operator-norm Gram block bound. The finite direct sum synthesis of these spaces thus has Gram I+o\_op(1) by block Schur. Its polar normalization yields exactly orthogonal isometric labelled embeddings T\_\{a,i\}:E\_\{a,N\}\ensuremath{\to}K\_N satisfying
+The positive contractions \(A_N(\chi_a)\) have high spectral subspaces \(E_{a,N}\) of ranks \(\lfloor(1-\eta/2)d b_a\rfloor\) on which every vector has expectation \(1-o(1)\) in that mask, uniformly over unit vectors. Proof from (6): for fixed \(\gamma>0\), fraction below \(1-\gamma\) contributes at most \((1-\gamma)^p\) to \(\operatorname{tr}_d(A_N(\chi_a)^p)\); choose fixed \(p\) sufficiently large to make this power small compared with \(\eta b_a\), then take \(N\) large; finally a diagonal choice of \(\gamma\to0\) gives ranks and expectation. All stages keep \(p\) fixed as \(N\to\infty\) and do not claim quantitative rates. Fixed-time product Egorov and mask dominance give uniform expectation \(1-o(1)\) in \(a_{a,i}\) on \(T_N^i E_{a,N}\). For different cells their two positive effects sum to at most \(I\), so Cauchy--Schwarz applied to a mask and its complement bounds all inter-cell inner products by \(o(1)\) uniformly; this is an operator-norm Gram block bound. The finite direct sum synthesis of these spaces thus has Gram \(I+o_{\rm op}(1)\) by block Schur. Its polar normalization yields exactly orthogonal isometric labelled embeddings \(T_{a,i}:E_{a,N}\to K_N\) satisfying
 
-\begin{verbatim}
-||T_{a,i}-T_N^i|_{E_{a,N}}||=o(1),
-||T_N T_{a,i}-T_{a,i+1}||=o(1) for i<H-1.               (7)
-\end{verbatim}
+\[
+ \begin{aligned}
+ \|T_{a,i}-T_N^i|_{E_{a,N}}\|&=o(1),\\
+ \|T_NT_{a,i}-T_{a,i+1}\|&=o(1)\quad\text{for }i<H-1 .
+\end{aligned}\tag{7}
+\]
 
 All mask localization statements persist. No rank multiplier enters these op-norm comparisons.
 
-For each offset integer d0 between \ensuremath{-}H+1 and H\ensuremath{-}1 put I\_\{d0\}=\{i:0\ensuremath{\le}i,i+d0\textless H\}, J\_\{d0\}=I\_\{d0\}+d0. Invariance makes J(B\_\{a,i\}\ensuremath{\times}B\_\{b,i+d0\}) a constant w\_\{ab,d0\} independent of i\ensuremath{\in}I\_\{d0\}. Both marginal conditions imply for each source and target cell the sum of route weights through it is at most that cell's mass b\_a or b\_b. Allocate integer rank floor((1\ensuremath{-}eta)d w\_\{ab,d0\}) to each route. For each fixed a, its source route intervals I\_\{d0\} with these multiplicities can be assigned distinct basis colors on overlaps using at most dim E\_\{a,N\} colors, by ordering interval starting dates and assigning any unused color until that interval ends; maximum concurrent demand is the cell load just bounded. Independently color target intervals in each b. Map chosen source colors to chosen target colors bijectively along full route, using T\_\{a,i\} and T\_\{b,i+d0\}; exact orthogonality ensures this is a partial isometry with no conflicting images or domains. Complete arbitrarily to an exact unitary V\_N on K\_N. The assigned rank fraction tends to (1\ensuremath{-}eta) J(T\ensuremath{\times}T)\ensuremath{\ge}(1\ensuremath{-}eta)(1\ensuremath{-}2epsilon); rounding is harmless, finite many routes. At all nonterminal assigned vectors the two products T\_N V\_N and V\_N T\_N go to the same next route vector up to o(1) uniformly by (7). Terminal vectors have source or target level H\ensuremath{-}1; by distinctness their total number \ensuremath{\le}2d \ensuremath{\sum} b\_a\ensuremath{\le}2d/H. Unassigned and terminal vector errors bounded by 2; summing squared errors in complete orthonormal basis proves
+For each offset integer \(d_0\) between \(-H+1\) and \(H-1\) put \(I_{d_0}=\{i:0\le i,i+d_0<H\}\), \(J_{d_0}=I_{d_0}+d_0\). Invariance makes \(J(B_{a,i}\times B_{b,i+d_0})\) a constant \(w_{ab,d_0}\) independent of \(i\in I_{d_0}\). Both marginal conditions imply for each source and target cell the sum of route weights through it is at most that cell's mass \(b_a\) or \(b_b\). Allocate integer rank \(\lfloor(1-\eta)d w_{ab,d_0}\rfloor\) to each route. For each fixed \(a\), its source route intervals \(I_{d_0}\) with these multiplicities can be assigned distinct basis colors on overlaps using at most \(\dim E_{a,N}\) colors, by ordering interval starting dates and assigning any unused color until that interval ends; maximum concurrent demand is the cell load just bounded. Independently color target intervals in each \(b\). Map chosen source colors to chosen target colors bijectively along full route, using \(T_{a,i}\) and \(T_{b,i+d_0}\); exact orthogonality ensures this is a partial isometry with no conflicting images or domains. Complete arbitrarily to an exact unitary \(V_N\) on \(K_N\). The assigned rank fraction tends to \((1-\eta)J(T\times T)\ge(1-\eta)(1-2\epsilon)\); rounding is harmless, finitely many routes. At all nonterminal assigned vectors the two products \(T_NV_N\) and \(V_NT_N\) go to the same next route vector up to \(o(1)\) uniformly by (7). Terminal vectors have source or target level \(H-1\); by distinctness their total number is at most \(2d\sum b_a\le2d/H\). Unassigned and terminal vector errors bounded by two; summing squared errors in complete orthonormal basis proves
 
-\begin{verbatim}
-limsup_N ||[T_N,V_N]||_{2,d}^2<=4(eta+2epsilon+2/H).        (8)
-\end{verbatim}
+\[
+ \limsup_N\|[T_N,V_N]\|_{2,d}^2\le4(\eta+2\epsilon+2/H).\tag{8}
+\]
 
-For continuous f,g on M, coherent localization bounds the norm difference of A\_N(f) applied to any localized basis vector from f(x\_\{a,i\}) times that vector by its modulus of continuity on \ensuremath{\delta} plus o(1): write A\_N=C\_N* M\_f C\_N using coherent analysis isometry and the positive mask estimate. In (5) all assigned basis vector contributions are thus corresponding f(x\_\{a,i\})g(x\_\{b,i+d0\}) up to the two continuity moduli and o(1); trace of unassigned vectors costs bounded test norms times their fraction. Route counting above and cell diameters show stage error from \ensuremath{\int} f(x)g(y)dJ is bounded by these two continuity moduli plus O(eta+epsilon)\textbar\textbar f\textbar\textbar\ensuremath{\infty}\textbar\textbar g\textbar\textbar\ensuremath{\infty}. Enumerate a countable dense family of continuous product tests, then choose H\ensuremath{\to}\ensuremath{\infty}, eta,epsilon,\ensuremath{\delta}\ensuremath{\to}0 in successive stages and N sufficiently large in each stage, preserving exact unitaries throughout. This gives on the whole tower a sequence with \ensuremath{\mu}\_\{V\_N,N\}\ensuremath{\Rightarrow}J and \textbar\textbar{[}T\_N,V\_N{]}\textbar\textbar\_\{2,d\}\ensuremath{\to}0. All thresholds of N are qualitative; cannot estimate them uniformly as H varies. This is the TRACE1442 scheme on product space, not an appeal to a stronger quantum ergodicity theorem.
+For continuous \(f,g\) on \(M\), coherent localization bounds the norm difference of \(A_N(f)\) applied to any localized basis vector from \(f(x_{a,i})\) times that vector by its modulus of continuity on \(\delta\) plus \(o(1)\): write \(A_N=C_N^*M_fC_N\) using the coherent analysis isometry and the positive mask estimate. In (5) all assigned basis vector contributions are thus corresponding \(f(x_{a,i})g(x_{b,i+d_0})\) up to the two continuity moduli and \(o(1)\); trace of unassigned vectors costs bounded test norms times their fraction. Route counting above and cell diameters show stage error from \(\int f(x)g(y)\,dJ\) is bounded by these two continuity moduli plus \(O(\eta+\epsilon)\|f\|_\infty\|g\|_\infty\). Enumerate a countable dense family of continuous product tests, then choose \(H\to\infty\), \(\eta,\epsilon,\delta\to0\) in successive stages and \(N\) sufficiently large in each stage, preserving exact unitaries throughout. This gives on the whole tower a sequence with \(\mu_{V_N,N}\Rightarrow J\) and \(\|[T_N,V_N]\|_{2,d}\to0\). All thresholds of \(N\) are qualitative; cannot estimate them uniformly as \(H\) varies. This is the TRACE1442 scheme on product space, not an appeal to a stronger quantum ergodicity theorem.
 
-Conversely, an asymptotically commuting exact unitary sequence on K\_N has every coherent limit an invariant self-joining: marginals exact by (5); replacing V by T\_N V T\_N* changes a bounded product-test trace by at most 2\textbar\textbar f\textbar\textbar\ensuremath{\infty}\textbar\textbar g\textbar\textbar\ensuremath{\infty} \textbar\textbar{[}T\_N,V\_N{]}\textbar\textbar\_\{2,d\}, and Egorov identifies the new test with simultaneous shifted symbols. Products dense. Thus the characterization from TRACE1442 extends to product space, prior to imposing holonomies.
+Conversely, an asymptotically commuting exact unitary sequence on \(K_N\) has every coherent limit an invariant self-joining: marginals exact by (5); replacing \(V\) by \(T_NVT_N^*\) changes a bounded product-test trace by at most \(2\|f\|_\infty\|g\|_\infty\|[T_N,V_N]\|_{2,d}\), and Egorov identifies the new test with simultaneous shifted symbols. Products are dense. Thus the characterization from TRACE1442 extends to product space, prior to imposing holonomies.
 
 \subsection{4. Fixed holonomies and exact same-sign marginals}\label{bgs-1812-fixed-holonomies-and-exact-same-sign-marginals}
 
-Apply §3 to the actual nonpair J=nu from (1), with physical coordinates on M. The vector X\_N of d\_N\^{}-1/2 vec V\_N is unit. Its two same-sign reduced densities are exactly V\_N V\_N*/d\_N=I/d\_N and conjugate V\_N* V\_N/d\_N=I/d\_N in respective coordinate bases, so further single-leg reductions are I/N. The first equation (2) is precisely normalized commutator (8).
+Apply §3 to the actual nonpair \(J=\nu\) from (1), with physical coordinates on \(M\). The vector \(X_N=d_N^{-1/2}\operatorname{vec} V_N\) is unit. Its two same-sign reduced densities are exactly \(V_NV_N^*/d_N=I/d_N\) and the conjugate of \(V_N^*V_N/d_N=I/d_N\) in respective coordinate bases, so further single-leg reductions are \(I/N\). The first equation (2) is precisely the normalized commutator (8).
 
-For fixed l, TRACE1293 proves W\_l(0) has continuous character principal symbol a\_l(z)=e(l\ensuremath{\cdot}h(z)), in the explicit fixed-l norm comparison to smooth truncations (or actual fixed-l anti-Wick comparison). Therefore the vector expectation of R\_l equals, up to o(1), the Husimi integral of
+For fixed \(l\), TRACE1293 proves \(W_l(0)\) has continuous character principal symbol \(a_l(z)=e(l\cdot h(z))\), in the explicit fixed-\(l\) norm comparison to smooth truncations (or actual fixed-\(l\) anti-Wick comparison). Therefore the vector expectation of \(R_l\) equals, up to \(o(1)\), the Husimi integral of
 
-\begin{verbatim}
-a_l(z_1) a_l(z_2) overline(a_l(z'_1) a_l(z'_2)).           (9)
-\end{verbatim}
+\[
+ a_l(z_1)a_l(z_2)\overline{a_l(z'_1)a_l(z'_2)}.\tag{9}
+\]
 
-Indeed multiply four anti-Wick factors on separate endpoints by tensor telescope, using complex conjugate quantizations on incoming legs. The integral tends to one by equal sum in (1). For unit X\_N and unitary R\_l the exact squared residual is 2\ensuremath{-}2 Re\textless X\_N,R\_l X\_N\textgreater; hence (2) for every fixed l. Conversely if an arbitrary exact V\_N on K\_N has the first and both primitive integer winding defects tending to zero, limiting Husimi measure is invariant and same-sign marginals m\_M, and the two character deficits from (9) force equal conjugacy sum almost surely. Thus precisely the invariant product-area self-joinings supported on the sum relation are realizable, in this \textbf{qualitative fixed-winding} sense. Nothing is said about polynomially growing windings or the RMS of the full N-dependent common frame.
+Indeed multiply four anti-Wick factors on separate endpoints by tensor telescope, using complex conjugate quantizations on incoming legs. The integral tends to one by equal sum in (1). For unit \(X_N\) and unitary \(R_l\) the exact squared residual is \(2-2\Re\langle X_N,R_l X_N\rangle\); hence (2) for every fixed \(l\). Conversely if an arbitrary exact \(V_N\) on \(K_N\) has the first and both primitive integer winding defects tending to zero, limiting Husimi measure is invariant and same-sign marginals \(m_M\), and the two character deficits from (9) force equal conjugacy sum almost surely. Thus precisely the invariant product-area self-joinings supported on the sum relation are realizable, in this \textbf{qualitative fixed-winding} sense. Nothing is said about polynomially growing windings or the RMS of the full \(N\)-dependent common frame.
 
 \subsection{5. All independent endpoint clock shifts distinguish the true nonpair joining}\label{bgs-1812-all-independent-endpoint-clock-shifts-distinguish-the-true-nonpair-joining}
 
-This section is the new stronger constraint, not part of TRACE1442. For integer dates a\_1,a\_2,b\_1,b\_2, let F\_\{a,b\} shift each physical outgoing endpoint by F\^{}\{a\_i\} and incoming by F\^{}\{b\_i\}; quantum analog
+This section is the new stronger constraint, not part of TRACE1442. For integer dates \(a_1,a_2,b_1,b_2\), let \(F_{a,b}\) shift each physical outgoing endpoint by \(F^{a_i}\) and incoming by \(F^{b_i}\); quantum analog
 
 \[S_{a,b}=U_N^{a_1}\otimes U_N^{a_2}\otimes\overline{U_N^{b_1}}\otimes\overline{U_N^{b_2}}.\]
 
-Fixed-time actual product Egorov implies Husimi(S\_\{a,b\} X\_N)\ensuremath{\Rightarrow}(F\_\{a,b\})\_* nu. This uses complex conjugate single-factor Egorov on incoming legs, with the same physical time direction; the Fourier spectral phase on that leg has negative sign. Signed times are fixed when taking N\ensuremath{\to}\ensuremath{\infty}.
+Fixed-time actual product Egorov implies \(\operatorname{Husimi}(S_{a,b}X_N)\Rightarrow(F_{a,b})_*\nu\). This uses complex conjugate single-factor Egorov on incoming legs, with the same physical time direction; the Fourier spectral phase on that leg has negative sign. Signed times are fixed when taking \(N\to\infty\).
 
-Let E be the physical closed equal conjugacy-sum relation, nu(E)=1. In native linear coordinates condition on t, first independent draw (x\_1,x\_2)\textasciitilde \ensuremath{\kappa}\_t and second (y\_1,y\_2)\textasciitilde \ensuremath{\kappa}\_t. Then x\_2=t\ensuremath{-}x\_1 and y\_2=t\ensuremath{-}y\_1. Each of x\_1 and y\_1 under this conditioning is atomless: the first-coordinate projection on the fibre x+y=t is a bijection with continuous inverse. Conditional independence gives atomless law of x\_1 after fixing t,y\_1, and vice versa. The signed total after the shifts is
+Let \(E\) be the physical closed equal conjugacy-sum relation, \(\nu(E)=1\). In native linear coordinates condition on \(t\), first independent draw \((x_1,x_2)\sim\kappa_t\) and second \((y_1,y_2)\sim\kappa_t\). Then \(x_2=t-x_1\) and \(y_2=t-y_1\). Each of \(x_1\) and \(y_1\) under this conditioning is atomless: the first-coordinate projection on the fibre \(x+y=t\) is a bijection with continuous inverse. Conditional independence gives atomless law of \(x_1\) after fixing \(t,y_1\), and vice versa. The signed total after the shifts is
 
-\begin{verbatim}
-(L^{a_1}-L^{a_2})x_1 - (L^{b_1}-L^{b_2})y_1
-                       + (L^{a_2}-L^{b_2})t.            (10)
-\end{verbatim}
+\[
+ (L^{a_1}-L^{a_2})x_1-(L^{b_1}-L^{b_2})y_1
+ +(L^{a_2}-L^{b_2})t.\tag{10}
+\]
 
-If a\_1\ensuremath{\ne}a\_2, then L\^{}\{a\_1\}\ensuremath{-}L\^{}\{a\_2\} is an integral matrix with nonzero real determinant, because L is hyperbolic and neither eigenvalue raised to a nonzero power equals one. Therefore the map on the 2-torus is a finite covering, and equation (10)=0 has only finitely many possible x\_1 for fixed t,y\_1; conditional atomlessness gives zero probability. If b\_1\ensuremath{\ne}b\_2 the identical argument conditions on t,x\_1. If a\_1=a\_2=a, b\_1=b\_2=b but a\ensuremath{\ne}b, the equation is (L\^{}a\ensuremath{-}L\^{}b)t=0, again finite many t. The probability \ensuremath{\sigma} is atomless because \ensuremath{\sigma}=mu*mu and mu atomless: for any t, \ensuremath{\sigma}(\{t\})=\ensuremath{\int} mu(\{t\ensuremath{-}x\})dmu(x)=0. Thus for every integer date tuple not all equal,
+If \(a_1\ne a_2\), then \(L^{a_1}-L^{a_2}\) is an integral matrix with nonzero real determinant, because \(L\) is hyperbolic and neither eigenvalue raised to a nonzero power equals one. Therefore the map on the two-torus is a finite covering, and equation (10) equal to zero has only finitely many possible \(x_1\) for fixed \(t,y_1\); conditional atomlessness gives zero probability. If \(b_1\ne b_2\) the identical argument conditions on \(t,x_1\). If \(a_1=a_2=a\), \(b_1=b_2=b\) but \(a\ne b\), the equation is \((L^a-L^b)t=0\), again finitely many \(t\). The probability \(\sigma\) is atomless because \(\sigma=\mu*\mu\) and \(\mu\) atomless: for any \(t\), \(\sigma(\{t\})=\int\mu(\{t-x\})\,d\mu(x)=0\). Thus for every integer date tuple not all equal,
 
-\begin{verbatim}
-(F_{a,b})_*nu(E)=0,              nu(E)=1.                 (11)
-\end{verbatim}
+\[
+ (F_{a,b})_*\nu(E)=0,\qquad \nu(E)=1.\tag{11}
+\]
 
-This is exact mutually singular measure separation from \ensuremath{\nu} on the chosen closed E. The case all equal is \ensuremath{\nu}-invariance.
+This is exact mutually singular measure separation from \(\nu\) on the chosen closed \(E\). The case all equal is \(\nu\)-invariance.
 
-It implies vanishing quantum overlap, and does not presume quantum orthogonality from classical distance. For a continuous positive cutoff 0\ensuremath{\le}f\ensuremath{\le}1 on four endpoints, equal one on E and supported in arbitrarily small neighborhood of E, let B\_N be its full product anti-Wick positive contraction. For unit X,Y use
+It implies vanishing quantum overlap, and does not presume quantum orthogonality from classical distance. For a continuous positive cutoff \(0\le f\le1\) on four endpoints, equal one on \(E\) and supported in an arbitrarily small neighborhood of \(E\), let \(B_N\) be its full product anti-Wick positive contraction. For unit \(X,Y\) use
 
-\begin{verbatim}
-|<X,Y>| <= sqrt(<X,B_N X><Y,B_N Y>)
-         + sqrt(<X,(I-B_N)X><Y,(I-B_N)Y>) .             (12)
-\end{verbatim}
+\[
+ \begin{aligned}
+ |\langle X,Y\rangle|\le{}&
+ \sqrt{\langle X,B_NX\rangle\langle Y,B_NY\rangle}\\
+ &+\sqrt{\langle X,(I-B_N)X\rangle\langle Y,(I-B_N)Y\rangle}.
+\end{aligned}\tag{12}
+\]
 
-This is Cauchy--Schwarz after inserting B\_N and I\ensuremath{-}B\_N. With Y=S\_\{a,b\}X\_N, the second factor term tends zero because \ensuremath{\nu}(f)=1; the first has limsup at most sqrt((F\_\{a,b\})\_*\ensuremath{\nu}(f)). By (11) shrinking the fixed neighborhood after N\ensuremath{\to}\ensuremath{\infty} gives zero. Consequently
+This is Cauchy--Schwarz after inserting \(B_N\) and \(I-B_N\). With \(Y=S_{a,b}X_N\), the second factor term tends to zero because \(\nu(f)=1\); the first has limsup at most \(\sqrt{(F_{a,b})_*\nu(f)}\). By (11) shrinking the fixed neighborhood after \(N\to\infty\) gives zero. Consequently
 
-\begin{verbatim}
-<X_N,S_{a,b}X_N> -> 0 if the dates are not all equal.      (13)
-\end{verbatim}
+\[
+ \langle X_N,S_{a,b}X_N\rangle\to0
+ \quad\text{if the dates are not all equal}.\tag{13}
+\]
 
-If all equal j, S\_\{a,b\}=Q\_2\^{}j in vectorized convention, and the signed fixed-j unitary telescope with (2) implies \textless X\_N,S\_\{a,b\}X\_N\textgreater\ensuremath{\to}1. These conclusions hold for every fixed integer tuple, without taking time windows growing in N and without assuming eigenangle spacing or spectral simplicity for the overlap limit.
+If all equal \(j\), \(S_{a,b}=Q_2^j\) in vectorized convention, and the signed fixed-\(j\) unitary telescope with (2) implies \(\langle X_N,S_{a,b}X_N\rangle\to1\). These conclusions hold for every fixed integer tuple, without taking time windows growing in \(N\) and without assuming eigenangle spacing or spectral simplicity for the overlap limit.
 
 \subsection{6. Full diffuse spectral-angle law and genuine near-charge localization}\label{bgs-1812-full-diffuse-spectral-angle-law-and-genuine-near-charge-localization}
 
-Expand X\_N in the actual product Floquet eigenbasis, with \ensuremath{\theta}\_i angles in R/2\ensuremath{\pi}Z and nonnegative squared coefficients summing to one. The Fourier coefficients of its probability measure on four angle coordinates are exactly (13) with incoming clock signs negative. The compact torus probability Haar(A) has the same coefficients: parameterize A by arbitrary independent Haar \ensuremath{\theta}\_1,\ensuremath{\theta}\_2,\ensuremath{\theta}\_3 and \ensuremath{\theta}\_4=\ensuremath{\theta}\_1+\ensuremath{\theta}\_2\ensuremath{-}\ensuremath{\theta}\_3, giving only coefficient 1 when a\_1=a\_2=b\_1=b\_2, and zero otherwise. Finite trigonometric polynomials are dense in continuous torus functions, so the Fourier coefficient limit proves (3). In particular all lower-dimensional coordinate coincidence sets have zero Haar(A) mass (e.g.~\ensuremath{\theta}\_1\ensuremath{-}\ensuremath{\theta}\_2 and \ensuremath{\theta}\_1\ensuremath{-}\ensuremath{\theta}\_3 are nontrivial continuous characters on the full A torus, with Haar pushforward Haar circle). For any \ensuremath{\varepsilon}\_N\ensuremath{\to}0 the probability of at least one pair of angles equal within \ensuremath{\varepsilon}\_N tends to zero: for each fixed \ensuremath{\varepsilon}\textgreater0 it is eventually bounded by mass of the closed fixed \ensuremath{\varepsilon}-neighborhood, with limsup bounded by Haar(A) of that neighborhood; then let \ensuremath{\varepsilon}\ensuremath{\to}0. This includes every repeated eigenlabel, both ordered/crossed near-pair matchings, and the whole exact stationary sector by TRACE1005's actual balanced projective phase independence (zero charge iff equal outgoing/incoming label multisets).
+Expand \(X_N\) in the actual product Floquet eigenbasis, with \(\theta_i\) angles in \(\mathbb R/2\pi\mathbb Z\) and nonnegative squared coefficients summing to one. The Fourier coefficients of its probability measure on four angle coordinates are exactly (13) with incoming clock signs negative. The compact torus probability \(\operatorname{Haar}(A)\) has the same coefficients: parameterize \(A\) by arbitrary independent Haar \(\theta_1,\theta_2,\theta_3\) and \(\theta_4=\theta_1+\theta_2-\theta_3\), giving only coefficient one when \(a_1=a_2=b_1=b_2\), and zero otherwise. Finite trigonometric polynomials are dense in continuous torus functions, so the Fourier coefficient limit proves (3). In particular all lower-dimensional coordinate coincidence sets have zero \(\operatorname{Haar}(A)\) mass (e.g. \(\theta_1-\theta_2\) and \(\theta_1-\theta_3\) are nontrivial continuous characters on the full \(A\) torus, with Haar pushforward Haar circle). For any \(\varepsilon_N\to0\) the probability of at least one pair of angles equal within \(\varepsilon_N\) tends to zero: for each fixed \(\varepsilon>0\) it is eventually bounded by mass of the closed fixed \(\varepsilon\)-neighborhood, with limsup bounded by \(\operatorname{Haar}(A)\) of that neighborhood; then let \(\varepsilon\to0\). This includes every repeated eigenlabel, both ordered/crossed near-pair matchings, and the whole exact stationary sector by TRACE1005's actual balanced projective phase independence (zero charge iff equal outgoing/incoming label multisets).
 
-Write residual r\_N=\textbar\textbar(Q\_2-I)X\_N\textbar\textbar\ensuremath{\to}0. Choose w\_N=sqrt(r\_N)+1/log(2N), eventually w\_N\ensuremath{\to}0, so exterior squared coefficient mass outside \textbar exp(i(\ensuremath{\theta}\_i+\ensuremath{\theta}\_j\ensuremath{-}\ensuremath{\theta}\_k\ensuremath{-}\ensuremath{\theta}\_l))\ensuremath{-}1\textbar\ensuremath{\le}w\_N is at most r\_N\ensuremath{{}^2}/w\_N\ensuremath{{}^2}\ensuremath{\to}0 by spectral theorem. Intersect this window with four-distinct labels; its complement mass is still o(1) by above. Every such balanced charge q=e\_i+e\_j\ensuremath{-}e\_k\ensuremath{-}e\_l is nonzero and by TRACE1005 has exact nonidentity phase, although inside the shrinking window. The corresponding diagonal spectral-coordinate projection of X\_N has norm\ensuremath{\to}1. Normalize to obtain Y\_N with \textbar\textbar Y\_N\ensuremath{-}X\_N\textbar\textbar\ensuremath{\to}0, hence (4); fixed-unitary defects change by at most twice this difference. Positive Husimi tests and angle probability tests change by at most twice their uniform norm times difference, so retain both limits. Reduced densities change in trace norm at most twice vector norm distance by pure-state trace norm inequality and partial trace contraction. Orthogonality to exact stationary holds already for each N after the projection. Thus this truly realizes a diffuse arbitrary near-common-charge state, not just a classical nonpair measure or a construction with uncontrolled fixed holonomies.
+Write residual \(r_N=\|(Q_2-I)X_N\|\to0\). Choose \(w_N=\sqrt{r_N}+1/\log(2N)\), eventually \(w_N\to0\), so exterior squared coefficient mass outside \(|\exp(i(\theta_i+\theta_j-\theta_k-\theta_l))-1|\le w_N\) is at most \(r_N^2/w_N^2\to0\) by spectral theorem. Intersect this window with four-distinct labels; its complement mass is still \(o(1)\) by above. Every such balanced charge \(q=e_i+e_j-e_k-e_l\) is nonzero and by TRACE1005 has exact nonidentity phase, although inside the shrinking window. The corresponding diagonal spectral-coordinate projection of \(X_N\) has norm tending to one. Normalize to obtain \(Y_N\) with \(\|Y_N-X_N\|\to0\), hence (4); fixed-unitary defects change by at most twice this difference. Positive Husimi tests and angle probability tests change by at most twice their uniform norm times difference, so retain both limits. Reduced densities change in trace norm at most twice vector norm distance by pure-state trace norm inequality and partial trace contraction. Orthogonality to exact stationary holds already for each \(N\) after the projection. Thus this truly realizes a diffuse near-common-charge state, not just a classical nonpair measure or a construction with uncontrolled fixed holonomies.
 
-In particular \textbar\textbar \ensuremath{\Pi} X\_N\textbar\textbar\ensuremath{\to}0 since \ensuremath{\Pi}\ensuremath{\le}projection onto exact Q\_2-stationary. This follows from full angle law, so avoids any ambiguous signed cancellation of trace overlaps with I and Swap. The angle-law strengthening also contrasts earlier TRACE1299's existence of flat marginal near-charge matching vectors without fixed-holonomy control. Here all fixed holonomy defects and same-sign product-marginal structure hold, and no small spectral transversal can carry a nonvanishing proportion of Y\_N's one-leg mass.
+In particular \(\|\Pi X_N\|\to0\) since \(\Pi\) is dominated by the projection onto exact \(Q_2\)-stationary vectors. This follows from the full angle law, so avoids any ambiguous signed cancellation of trace overlaps with \(I\) and \(\mathrm{Swap}\). The angle-law strengthening also contrasts earlier TRACE1299's existence of flat marginal near-charge matching vectors without fixed-holonomy control. Here all fixed holonomy defects and same-sign product-marginal structure hold, and no spectral transversal of vanishing relative rank can carry a nonvanishing proportion of \(Y_N\)'s one-leg mass.
 
 \subsection{7. Genuine zero-centered broad compression (separate projection)}\label{bgs-1812-genuine-zero-centered-broad-compression-separate-projection}
 
-The actual physical conjugacy is uniformly near identity in the fixed adapted eigenframe (inverse conjugacy displacement \ensuremath{\le}26 tau, equivalently h\ensuremath{-}id bound in its image variables; see TRACE1259/1286 and the original ordinary-to-nonlinear cutoff margin in TRACE1317). Thus the equal conjugacy-sum support of \ensuremath{\nu} implies the ordinary signed four-endpoint total, converted by the fixed physical coordinate rotation to the ordinary Weyl-label eigenframe divided by N, lies in a fixed strictly smaller aperture inside the actual G of TRACE1603 (radius 2048 tau). This is the same fixed buffer of TRACE1317; summing four near-identity displacements incurs at most four times the bound under fixed coordinate conversion, well within that buffer. Choose a strictly positive margin between this support and the boundary of G. By positive Husimi convergence X\_N puts mass 1\ensuremath{-}o(1) on an open ordinary total aperture with this fixed separation.
+The actual physical conjugacy is uniformly near identity in the fixed adapted eigenframe (inverse conjugacy displacement \(\le26\tau\), equivalently the \(h-\mathrm{id}\) bound in its image variables; see TRACE1259/1286 and the original ordinary-to-nonlinear cutoff margin in TRACE1317). Thus the equal conjugacy-sum support of \(\nu\) implies the ordinary signed four-endpoint total, converted by the fixed physical coordinate rotation to the ordinary Weyl-label eigenframe divided by \(N\), lies in a fixed strictly smaller aperture inside the actual \(G\) of TRACE1603 (radius \(2048\tau\)). This is the same fixed buffer of TRACE1317; summing four near-identity displacements gives \(<104\tau\) in the physical adapted norm of TRACE1259 (8). The fixed symplectic rotation maps it to \(|k|_*=\max(|k_1|,|k_2|/\sqrt2)\) for scaled Weyl labels, and the TRACE1603 aperture norm \(\max(|k_1+k_2/\sqrt2|,|k_1-k_2/\sqrt2|)\le2|k|_*\) gives \(<208\tau\), well inside the radius \(2048\tau\). Choose a strictly positive margin between this support and the boundary of \(G\). By positive Husimi convergence \(X_N\) puts mass \(1-o(1)\) on an open ordinary total aperture with this fixed separation.
 
-To transfer to true finite total labels, expand its actual vector in orthonormal paired Weyls D\_\{v\_1\}\ensuremath{\otimes}D\_\{v\_2\}, coefficients a\_\{v\_1,v\_2\}. The exact coherent covariance of the actual Gaussian frame, summed over the independent simultaneous translations of both endpoints of each pair, annihilates all cross terms unless both v labels match. Thus ordinary pair differences d\_1,d\_2 have positive marginal
+To transfer to true finite total labels, expand its actual vector in orthonormal paired Weyls \(D_{v_1}\otimes D_{v_2}\), coefficients \(a_{v_1,v_2}\). The exact coherent covariance of the actual Gaussian frame, summed over the independent simultaneous translations of both endpoints of each pair, annihilates all cross terms unless both \(v\) labels match. Thus ordinary pair differences \(d_1,d_2\) have positive marginal
 
-\begin{verbatim}
-sum_{v_1,v_2}|a_{v_1,v_2}|^2 pi_{d_1-v_1}pi_{d_2-v_2},
-pi_b=N^{-1}|<psi_0,D_bpsi_0>|^2,   sum_b pi_b=1.                 (14)
-\end{verbatim}
+\[
+ \begin{gathered}
+ \sum_{v_1,v_2}|a_{v_1,v_2}|^2\pi_{d_1-v_1}\pi_{d_2-v_2},\\
+ \pi_b=N^{-1}|\langle\psi_0,D_b\psi_0\rangle|^2,\qquad\sum_b\pi_b=1 .
+\end{gathered}\tag{14}
+\]
 
-This is the actual single-pair coherent marginal identity of TRACE1296 iterated twice with independent translations, valid also for entangled coefficients. Exact Weyl covariance multiplies each label by its own finite character in each simultaneous translate, so independent orthogonality removes exactly both labels. The ambiguity probability \ensuremath{\pi} has centered squared moment O(N); cyclic triangle and Cauchy--Schwarz give O(N) for the combined two ambiguities. If v\_1+v\_2 outside actual G, ordinary total d\_1+d\_2 could fall in the strictly smaller aperture only if the combined ambiguity has cyclic displacement \ensuremath{\ge}c tau N. Chebyshev gives probability O(tau\^{}-2/N)=o(1). Since actual Husimi exterior mass tends to zero, (14) implies the squared mass \textbar\textbar(I\ensuremath{-}P)X\_N\textbar\textbar\ensuremath{{}^2}\ensuremath{\to}0. No fractional label shift, or independent assumption on v\_1,v\_2, is used. Both I and Swap have true total label zero, so \ensuremath{\Pi} commutes P. Thus P(I\ensuremath{-}\ensuremath{\Pi})X\_N has norm\ensuremath{\to}1, and after normalization Z\_N satisfies \textbar\textbar Z\_N\ensuremath{-}X\_N\textbar\textbar\ensuremath{\to}0. True P Q\_2 P quasimode residual bounded by \textbar\textbar(Q\_2\ensuremath{-}I)Z\_N\textbar\textbar\ensuremath{\to}0 (PZ\_N=Z\_N). All stated limits persist. This argument separately supplies an actual broad coherent complementary quasimode with diffuse spectral-angle law and exact-asymptotic flat marginals, not a simultaneous spectral and hard-mask eigenvector.
+This is the actual single-pair coherent marginal identity of TRACE1296 iterated twice with independent translations, valid also for entangled coefficients. Exact Weyl covariance multiplies each label by its own finite character in each simultaneous translate, so independent orthogonality removes exactly both labels. The ambiguity probability \(\pi\) has centered squared moment \(O(N)\); cyclic triangle and Cauchy--Schwarz give \(O(N)\) for the combined two ambiguities. If \(v_1+v_2\) is outside the actual \(G\), ordinary total \(d_1+d_2\) could fall in the strictly smaller aperture only if the combined ambiguity has cyclic displacement \(\ge c\tau N\). Chebyshev gives probability \(O(\tau^{-2}/N)=o(1)\). Since actual Husimi exterior mass tends to zero, (14) implies the squared mass \(\|(I-P)X_N\|^2\to0\). No fractional label shift, or independent assumption on \(v_1,v_2\), is used. Both \(I\) and \(\mathrm{Swap}\) have true total label zero, so \(\Pi\) commutes with \(P\). Thus \(P(I-\Pi)X_N\) has norm tending to one, and after normalization \(Z_N\) satisfies \(\|Z_N-X_N\|\to0\). True \(PQ_2P\) quasimode residual bounded by \(\|(Q_2-I)Z_N\|\to0\) (\(PZ_N=Z_N\)). All stated limits persist. This argument separately supplies an actual broad coherent complementary quasimode with diffuse spectral-angle law and asymptotically flat marginals, not a simultaneous spectral and hard-mask eigenvector.
 
 \subsection{8. Scope, relation to previous results, and finite controls}\label{bgs-1812-scope-relation-to-previous-results-and-finite-controls}
 
 \begin{itemize}
 \tightlist
 \item
-  TRACE1293 established the atomless actual joining obeying all leading symbol constraints, but explicitly no quantum sequence realizing it; TRACE1442 realized invariant one-copy area joinings by auxiliary unitaries with qualitative commutator, but not the product equal-sum construction or the full four-angle law. §§2--4 verify the general product extension with actual tensor quantization; §§5--6 add the independent-clock absolute spectral discrimination using atomless conditional fibres. TRACE1299's near-zero charge matching examples with one-leg flatness lacked fixed holonomy control. TRACE1286's actual nonpair localized period-four logarithmic pseudospectra remain stronger in quantitative O(1/log N) rate, but have no such full product-area diffuse joining/spectral phase law. No priority claimed for TRACE1442 tower mechanism, classical disintegration, Fourier character uniqueness, or fixed product Egorov. The new combination is realization in genuine actual two-copy space plus complete independent-clock phase law and near-charge projection.
+  TRACE1293 established the atomless actual joining obeying all leading symbol constraints, but explicitly no quantum sequence realizing it; TRACE1442 realized invariant one-copy area joinings by auxiliary unitaries with qualitative commutator, but not the product equal-sum construction or the full four-angle law. §§2--4 verify the general product extension with actual tensor quantization; §§5--6 add the independent-clock absolute spectral discrimination using atomless conditional fibres. TRACE1299's near-zero charge matching examples with one-leg flatness lacked fixed holonomy control. TRACE1286's actual nonpair localized period-four logarithmic pseudospectra remain stronger in quantitative \(O(1/\log N)\) rate, but have no such full product-area diffuse joining/spectral phase law. No priority claimed for TRACE1442 tower mechanism, classical disintegration, Fourier character uniqueness, or fixed product Egorov. The new combination is realization in genuine actual two-copy space plus complete independent-clock phase law and near-charge projection.
 \item
-  Qualitative defects in (2),(4) and broad residual have no uniform rate, even after diagonal choices. We do not assert o((log N)\^{}-C) defects for any fixed C, a small error for dimension-growing full polynomial frame, or a contradiction to any polylogarithmic broad monitored half-gap. The exact strict finite algebraic leakage theorem (candidate TRACE1801) is fully consistent. The chosen V\_N is an auxiliary unitary in K\_N, not literal powers of U\_N or T\_N, and not a spectral observable of the fixed pin. The result gives no canonical energy or Sine2 law. It specifically rules out arguments using only qualitative common clock, all fixed holonomies, one-leg or same-sign product marginals, and actual common near-charge concentration to force individual pairing or Haar-proximity.
+  Qualitative defects in (2),(4) and broad residual have no uniform rate, even after diagonal choices. We do not assert \(o((\log N)^{-C})\) defects for any fixed \(C\), a small error for dimension-growing full polynomial frame, or a contradiction to any polylogarithmic broad monitored half-gap. The exact strict finite algebraic leakage theorem (TRACE1801) is fully consistent. The chosen \(V_N\) is an auxiliary unitary in \(K_N\), not literal powers of \(U_N\) or \(T_N\), and not a spectral observable of the fixed pin. The result gives no canonical energy or Sine2 law. It specifically rules out arguments using only qualitative common clock, all fixed holonomies, one-leg or same-sign product marginals, and actual common near-charge concentration to force individual pairing or Haar-proximity.
 \item
-  Finite arithmetic controls should verify the coefficient formula (10) and all nonzero determinant cases for actual L, Fourier annihilator of A, exact product coherent/vectorized density normalization and marginal, and finite interval-coloring/rank mechanism in product realization. These are narrow finite guards, not Lean proof of entire semiclassical realization or limit.
+  Finite arithmetic controls should verify the coefficient formula (10) and all nonzero determinant cases for actual \(L\), Fourier annihilator of \(A\), exact product coherent/vectorized density normalization and marginal, and finite interval-coloring/rank mechanism in product realization. These are narrow finite guards, not Lean proof of entire semiclassical realization or limit.
 \end{itemize}
 \endgroup
 

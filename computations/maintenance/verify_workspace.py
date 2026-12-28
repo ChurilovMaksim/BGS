@@ -262,6 +262,27 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'replay_native_physical_two_windows',
     'replay_native_planck_deck_window_geometry',
     'replay_native_rank3_terminal_ttstar_exact',
+    # Seventh bounded review tranche (exact cusp geometry and finite clock controls).
+    'native_mixed_fold_cusp_interval_exact',
+    'native_two_kick_cusp_exact',
+    'replay_edge_clock_capacity',
+    'replay_edge_copy_clock',
+    'replay_histogram_independent',
+    'replay_native_41_flat_full_residue_zak',
+    'replay_native_41_full_prefix_slope_census',
+    'replay_native_41_n33_central_second_drift',
+    'replay_native_41_n33_two_energy_signed_cutoff',
+    'replay_native_identified_path_twist',
+    'replay_native_mirror_pair_quartic_alias',
+    'replay_native_physical_far_log_clocks',
+    'replay_native_reversal_crossover_exact',
+    'replay_rotation_residual',
+    'replay_sharp_force_geometry',
+    'verify_neumann_haar_finite_42_44',
+    'verify_neumann_native_harmonic_projective_complex_entry',
+    'verify_neumann_spectral_power_comparator',
+    'verify_neumann_symbolic_prime_finite_budget',
+    'verify_neumann_two_moment_cubic',
 })
 
 

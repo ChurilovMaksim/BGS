@@ -1,0 +1,34 @@
+{
+  "baseline": "156c73bf763a9ef860e2a88f467b617194b23b19",
+  "tree": "4f647279871de1d3636fafba8ab8de44445178ec",
+  "exact_file_sha256": "ce77d210576061ec0364afc11a4614adfaefa944d55caadad1ea5b3be64564cf",
+  "diagnostic_source_sha256": "adaa53bde5e295509265fb8d1e3944eda15190974ea8df1fb7bc7b2d8cfc0781",
+  "log_sha256": "94d41a1c7491c5b352b7c7f4c5cfb2763ecbe9c17e878ea54cf15a2c31f47b89",
+  "actual_compiler_exit": 0,
+  "compiler_command": "lean -M 3000 -j 1 -o DistinctPublicOnly.olean DistinctPublicOnly.lean",
+  "import_scope": "diagnostic module/public import mode using exact source-built TraceMobius dependency; not same non-module import/header as production",
+  "proof_block_byte_identical": true,
+  "actual_declarations": {
+    "distinct_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "distinct_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "distinct_two_expand": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "distinct_three_expand": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "four exact theorem proof blocks compiled, no full original module/CI promotion; one linter warning on unchanged <;> ring, no errors"
+}

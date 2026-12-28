@@ -20,6 +20,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+from lean_source_graph import active_lean_paths, active_lean_text, require_all_project_modules
 OUT = 'RESULTS.md'
 STATES = ('proved', 'verification-pending', 'conditional', 'open', 'refuted')
 STATE_TEXT = {
@@ -36,13 +37,12 @@ def cell(text: str) -> str:
 
 
 def lean_stats(root: Path) -> dict:
-    files = sorted((root / 'formalization' / 'Bgs').rglob('*.lean'))
+    paths = active_lean_paths(root)
+    require_all_project_modules(root, paths)
+    files = sorted(paths - {(root / "formalization" / "Bgs.lean").resolve()})
     uses = {}
     for f in files:
-        s = f.read_text(encoding='utf-8')
-        s = re.sub(r'/-.*?-/', '', s, flags=re.S)
-        s = re.sub(r'--[^\n]*', '', s)
-        s = re.sub(r'"[^"\n]*"', '', s)
+        s = active_lean_text(f.read_text(encoding="utf-8"))
         n = len(re.findall(r'\bnative_decide\b', s))
         if n:
             uses[f.relative_to(root / 'formalization').as_posix()] = n
