@@ -1,0 +1,5 @@
+# BGS-TRACE-2028 scoped independent mathematical review
+
+Independent SHA aebcb6d014381e46ab2e6c624fbc290e3bf003fe73b7d0fe8f3875696dde1e4a and companion 92867214cac5f1f919c18b22bce8d3e93af3c3959b5d1efea82a7b7189d20952 PASS: oriented Schur order, free height-group mountain normal form, Ward ladder denominator, moving cut bounded clipping/rank, inertia/quantile and all-bases QE diagonal kernel. Nielsen free generator K=UM*. Independent dense n=61,127,193 Cauchy/Haar comparisons across near-pole cuts give cross F R G R* 0.131303..0.135229 vs 2/15, wrong same-side formula zero, Ward 2e-12. Causal proof one-sided Fourier a,T analyticity radius>1, ordered lamp positions force reverse-height equality and free identity, radial uK accretivity and bounded resolvent pole tail rank, upper-only s|d| does not require analytic symbol. 8000 ordered-word tests, exactly 40 neutral all identity, dropped order adversary, 735 radial checks. Author 25 exact mountains, 15876 causal words, 42 threshold cases, dense residual ~3e-15, Lean narrow Ward and height recovery.
+
+Analytic review is scope-limited and separate from finite controls, integrated branch CI, and external peer review.

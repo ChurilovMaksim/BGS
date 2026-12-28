@@ -1,0 +1,228 @@
+Command: python -B computations/verification/verify_independent_rotated_moments_terminal_entropy.py
+Source SHA256: fdb3e719039d4f2684773bd6aa321ef93f841feb907e0a3c0ad853ab79a99ef4
+Python: 3.12.16
+Exit: 0
+{
+  "CUE_finite_sanity_not_a_proof": [
+    {
+      "N": 3,
+      "mean_squared_terminal": 0.4991720942756189,
+      "samples": 400
+    },
+    {
+      "N": 5,
+      "mean_squared_terminal": 0.5017578368115649,
+      "samples": 400
+    },
+    {
+      "N": 7,
+      "mean_squared_terminal": 0.501589627693004,
+      "samples": 400
+    }
+  ],
+  "clock_uniform_exceptions": 4,
+  "clustered_support_bounded_entropy": [
+    {
+      "H": 0.6931471805599605,
+      "N": 31,
+      "top2_mass": 0.9999999999999998
+    },
+    {
+      "H": 0.6931471805604358,
+      "N": 101,
+      "top2_mass": 0.9999999999999865
+    },
+    {
+      "H": 0.6931471805720103,
+      "N": 301,
+      "top2_mass": 0.9999999999996525
+    }
+  ],
+  "entropy_analytic_inequality_checks": [
+    {
+      "H": 4.605170185988091,
+      "N": 100,
+      "case": "uniform",
+      "entropy_barycenter_abs": 2.6428967137063888e-17,
+      "normal_barycenter_abs": 2.9567527096352707e-17
+    },
+    {
+      "H": 2.99070710562724,
+      "N": 100,
+      "case": "half-heavy",
+      "entropy_barycenter_abs": 0.10695302469813249,
+      "normal_barycenter_abs": 0.49494949494949486
+    },
+    {
+      "H": 3.6807777450583643,
+      "N": 100,
+      "case": "harmonic",
+      "entropy_barycenter_abs": 0.42679270270427416,
+      "normal_barycenter_abs": 0.5937072859853895
+    },
+    {
+      "H": 1.9894002570952698,
+      "N": 100,
+      "case": "skew-heavy",
+      "entropy_barycenter_abs": 0.11666805203503004,
+      "normal_barycenter_abs": 0.6969696969696968
+    },
+    {
+      "H": 7.600902459542064,
+      "N": 2000,
+      "case": "uniform",
+      "entropy_barycenter_abs": 3.34771722354785e-17,
+      "normal_barycenter_abs": 1.4393708097848575e-17
+    },
+    {
+      "H": 4.493348347810143,
+      "N": 2000,
+      "case": "half-heavy",
+      "entropy_barycenter_abs": 0.0766686975998212,
+      "normal_barycenter_abs": 0.4997498749374685
+    },
+    {
+      "H": 5.624927011617108,
+      "N": 2000,
+      "case": "harmonic",
+      "entropy_barycenter_abs": 0.5824814982361581,
+      "normal_barycenter_abs": 0.7229939408547298
+    },
+    {
+      "H": 2.8909850024050194,
+      "N": 2000,
+      "case": "skew-heavy",
+      "entropy_barycenter_abs": 0.08590537260526071,
+      "normal_barycenter_abs": 0.6998499249624816
+    },
+    {
+      "H": 9.903487552536118,
+      "N": 20000,
+      "case": "uniform",
+      "entropy_barycenter_abs": 1.5884375623857418e-17,
+      "normal_barycenter_abs": 2.7372601043944886e-17
+    },
+    {
+      "H": 5.6448659562029775,
+      "N": 20000,
+      "case": "half-heavy",
+      "entropy_barycenter_abs": 0.06134931548458381,
+      "normal_barycenter_abs": 0.4999749987499372
+    },
+    {
+      "H": 7.021633801303037,
+      "N": 20000,
+      "case": "harmonic",
+      "entropy_barycenter_abs": 0.654959880116926,
+      "normal_barycenter_abs": 0.7792506821041135
+    },
+    {
+      "H": 3.5818955674407427,
+      "N": 20000,
+      "case": "skew-heavy",
+      "entropy_barycenter_abs": 0.06965748625917519,
+      "normal_barycenter_abs": 0.6999849992499628
+    }
+  ],
+  "entropy_finite_monte_carlo_diagnostics": [
+    {
+      "N": 100,
+      "case": "uniform",
+      "median_barycenter_error": 0.29494575323015954,
+      "median_sum_over_H": 1.1763962321883683,
+      "tail_hits_of_64": 12
+    },
+    {
+      "N": 100,
+      "case": "half-heavy",
+      "median_barycenter_error": 0.3525418587115394,
+      "median_sum_over_H": 1.4465266488974207,
+      "tail_hits_of_64": 19
+    },
+    {
+      "N": 100,
+      "case": "harmonic",
+      "median_barycenter_error": 0.2914435117229267,
+      "median_sum_over_H": 1.2986941204141054,
+      "tail_hits_of_64": 16
+    },
+    {
+      "N": 100,
+      "case": "skew-heavy",
+      "median_barycenter_error": 0.357641624330747,
+      "median_sum_over_H": 1.4782899250842538,
+      "tail_hits_of_64": 25
+    },
+    {
+      "N": 2000,
+      "case": "uniform",
+      "median_barycenter_error": 0.1983873171809073,
+      "median_sum_over_H": 1.1994260977291562,
+      "tail_hits_of_64": 9
+    },
+    {
+      "N": 2000,
+      "case": "half-heavy",
+      "median_barycenter_error": 0.28955532707644693,
+      "median_sum_over_H": 1.4190623984263901,
+      "tail_hits_of_64": 20
+    },
+    {
+      "N": 2000,
+      "case": "harmonic",
+      "median_barycenter_error": 0.15989172139761135,
+      "median_sum_over_H": 1.2715546982624426,
+      "tail_hits_of_64": 14
+    },
+    {
+      "N": 2000,
+      "case": "skew-heavy",
+      "median_barycenter_error": 0.3948221733648023,
+      "median_sum_over_H": 1.793791506766581,
+      "tail_hits_of_64": 25
+    },
+    {
+      "N": 20000,
+      "case": "uniform",
+      "median_barycenter_error": 0.13400557784567468,
+      "median_sum_over_H": 0.9999747857310457,
+      "tail_hits_of_64": 1
+    },
+    {
+      "N": 20000,
+      "case": "half-heavy",
+      "median_barycenter_error": 0.21006310260235356,
+      "median_sum_over_H": 1.208238000525987,
+      "tail_hits_of_64": 16
+    },
+    {
+      "N": 20000,
+      "case": "harmonic",
+      "median_barycenter_error": 0.15814577290352064,
+      "median_sum_over_H": 1.292044935044576,
+      "tail_hits_of_64": 8
+    },
+    {
+      "N": 20000,
+      "case": "skew-heavy",
+      "median_barycenter_error": 0.3413776776395796,
+      "median_sum_over_H": 1.4317283106274015,
+      "tail_hits_of_64": 16
+    }
+  ],
+  "max_complex_formula_error": 9.561624591670593e-15,
+  "max_norm_ratio_error": 3.0042635046356736e-13,
+  "max_threshold_residual": 6.079001751144359e-15,
+  "nonregular_interlaced_positive_exceptions": 4,
+  "rotation_covariance_checks": 420,
+  "status": "PASS",
+  "strictly_positive_lower_prefix_ambiguities": 108,
+  "successful_rotation_candidates": 372,
+  "terminal_formula_checks": 420,
+  "trig_union_rank_checks": 45,
+  "upper_threshold_full_polynomial_candidate_checks": 108
+}
+
+
+Optimized -O refused: exit 1
+Optimized -OO refused: exit 1

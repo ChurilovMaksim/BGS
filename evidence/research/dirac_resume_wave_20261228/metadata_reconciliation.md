@@ -1,0 +1,3 @@
+# Dirac resumed-wave graph refresh
+
+Prior immutable cache evidence/source_metadata/registry_metadata_20261228_historical_merge_07345afd_f0766b30.json. Existing 139 external identities, accepted fields and source observations preserved unchanged. Direct and transitive claim-dependency closure recomputed; existing scope contracts retained. TRACE2041 uses the registered EXT-POPESCU-2023 Theorem 3.2 at its exact existing algebraic pin interface; TRACE2042 uses EXT-ZS-2000 §V equations 16–17 and the same exact finite Haar truncation density as TRACE981. Contextual priority references in the individual article do not create new load-bearing external obligations.

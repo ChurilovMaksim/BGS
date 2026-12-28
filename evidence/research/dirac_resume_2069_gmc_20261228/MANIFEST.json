@@ -1,0 +1,108 @@
+{
+  "schema": "bgs-dirac-scoped-packet-v1",
+  "base_commit": "393faa947a129ca399855155ffd18c64ee1cfbbf",
+  "date": "2026-12-28",
+  "claim_ids": [
+    "BGS-TRACE-2069",
+    "BGS-TRACE-2070"
+  ],
+  "scope": "New mathematical notes + scoped independent analytic/finite kernel checks, full BGS and full integrated CI separately",
+  "files": [
+    {
+      "path": "computations/verification/verify_2069_fundamental_finite.py",
+      "sha256": "c082e4e26e04b0c42cc87d7e09632e32c88f2eb40aea22cff1f4c3789935769f"
+    },
+    {
+      "path": "computations/verification/verify_2069_independent_quantum.py",
+      "sha256": "7bbdfdcb22e6a3b2fb862f60a94564ff4029ad8e4aab3ed691e1c5bbdad62e76"
+    },
+    {
+      "path": "computations/verification/verify_2070_fundamental_gamma.py",
+      "sha256": "4221c12ee949ec9f97dc3782e79f1811a5e45f935d674629b9b0bdbd655995c0"
+    },
+    {
+      "path": "computations/verification/verify_2070_independent_quantum.py",
+      "sha256": "bb686e18a953995f7a14229494c2cea354a6fbf6415142dce42575c01cff3e74"
+    },
+    {
+      "path": "computations/verification/verify_2070_pure_atomic_independent_quantum.py",
+      "sha256": "dc11783510b900f7a06a175f4d9e57848b4bd104c68a3d82a210303265a40b18"
+    },
+    {
+      "path": "computations/verification/verify_inverse_exponential_diffuse_rigidity_finite.py",
+      "sha256": "e95c1011306d2c40105c24466bc66a75459f5b3e8882e638de0a3e6fada6476c"
+    },
+    {
+      "path": "computations/verification/verify_reciprocal_gamma_rigidity_finite.py",
+      "sha256": "f38d722f9f671bd171dbf6e450de150eb3b8a3fc582bcb9025a72281bed0c32c"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2069_gmc_20261228/README.md",
+      "sha256": "3460e54e34df39e11dd6fad0a5e625cf0732a92b990d24c3482ea30674802b13"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2069-independent-review.md",
+      "sha256": "0affa01bc1e56de14f50c9653558f28e5b2c8e944bc06bc01896d9bf7e69a6f4"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2069-lean-replay.txt",
+      "sha256": "bb129b15c2bd9d4abf3f2b167f115cac67ec445b80ce9c4e5f15544f9c47cac9"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2069-python-replay.txt",
+      "sha256": "0e44b7a92e8ee720b65795107bc31b92abcba5a091a401a4db04755b7bcfa999"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2069-verify_2069_fundamental_finite-replay.txt",
+      "sha256": "150fc614fb8c9060acc42aba0bd5bde8a979a6b87630c39c7ac1578931f7ff25"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2069-verify_2069_independent_quantum-replay.txt",
+      "sha256": "05f79e0b532fefdf093d0a5ae7008ef9b9e175684ec22c6a1770d433c22d7270"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2070-independent-review.md",
+      "sha256": "a82110348b833658fae6bfe09a1a4b8a8a0082010ade81d522ca1cc6df5f8ac2"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2070-lean-replay.txt",
+      "sha256": "51b1a96184d9e582ed83ac37c993b58f8aeb6f9d9688d295ca89212ce9a65a14"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2070-python-replay.txt",
+      "sha256": "48a36ac3c90b3854c64d56d80fdbcdbc9822e12067a7e30a4e95161175f3fdbb"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2070-verify_2070_fundamental_gamma-replay.txt",
+      "sha256": "e1a405947b6514f6ac535c50ab15d30242441528cf5bcac132653de36b5728cf"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2070-verify_2070_independent_quantum-replay.txt",
+      "sha256": "e3f8a3356e5052f72126c8d8a994d1b958963f417911b92c5aa5ccc4b254f017"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2070-verify_2070_pure_atomic_independent_quantum-replay.txt",
+      "sha256": "5a7ebda240c4b3572c28a50be041166c1c58e287fe8ed685f83aaf77a446c6bf"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2069_gmc_20261228/metadata_reconciliation.md",
+      "sha256": "9e590ecff6a61b56aaf71c0db82010ae78e9ed3a6373cf5e83d844a615ebb8ad"
+    },
+    {
+      "path": "formalization/Bgs/InverseExponentialDiffuseRigidityFinite.lean",
+      "sha256": "5dfdbbeebdb4f2e8bf03c1c62d3b17c16a467c8e7a26ad49cbdbd93c67582b61"
+    },
+    {
+      "path": "formalization/Bgs/ReciprocalGammaRigidityFinite.lean",
+      "sha256": "7282c1db4c176a85554b48f6a15f78d8fdef3fe0e2367cfa54aca3d055d2506f"
+    },
+    {
+      "path": "mathematics/fixed-map/deterministic_inverse_exponential_diffuse_rotation_orbit_gap.md",
+      "sha256": "5428d244f365474e778031575585e35704ad0d348ac1a5ebcd69d0b21f273f16"
+    },
+    {
+      "path": "mathematics/fixed-map/deterministic_reciprocal_gamma_diffuse_rigidity_all_shapes.md",
+      "sha256": "3aa82386bbb1821cd0919e3a133d33e0425f50a6c15e6144180ce748d3ed57bc"
+    }
+  ]
+}

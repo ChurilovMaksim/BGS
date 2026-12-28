@@ -1,0 +1,12 @@
+Command: python -B computations/verification/verify_native_complete_clean_force_signed_cancellation.py
+Source SHA256: 02f2e63559e1012cf216308cb286ccfe7594d5ed8c3c93a2940fa5a304d5b7f2
+Python: 3.13.5
+Exit: 0
+PASS force fibre counts=5, exact Fourier/marked word tests=1305, partial Parseval=16, cyclic gauge recurrences=1305
+PASS native fixed-history local Ward with arbitrary other-force Fourier tests=65, nonzero selected bin=65, maximum wrong-bin magnitude=4.23e-16
+PASS exact cyclic translated-kick word intensity checks=30, integer deck source/alias checks=600, nonzero deck negative controls=380, wrapped histories=600
+PASS wrap-free local source controls=100
+
+
+Optimized -O refused: exit 1
+Optimized -OO refused: exit 1

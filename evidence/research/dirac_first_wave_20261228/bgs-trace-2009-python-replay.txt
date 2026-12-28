@@ -1,0 +1,13 @@
+Command: python -B computations/verification/verify_native_fixed_gap_fourth_moment.py
+Source SHA256: 0283cb9abf1eca0ac732e21df63649f7e4a5a3de18085393a9454a48568eb944
+Python: 3.12.16
+Exit: 0
+PASS exact content branches 110382; affine residue layers 80
+PASS numerical projection/Parseval p=41 n=1: max_d N*sum(m^2)/(n+1) by depth 253.26169544, 0.82000000
+PASS numerical projection/Parseval p=41 n=2: max_d N*sum(m^2)/(n+1) by depth 363.09600000, 21.33333333, 0.01333333
+PASS exact depth-projector counterexample pair density >= 320/1681
+Scope: finite controls only; no large-N or fixed-strength claim.
+
+
+Optimized -O refused: exit 1
+Optimized -OO refused: exit 1

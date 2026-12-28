@@ -1,0 +1,10 @@
+Command: lean formalization/Bgs/NativeFullVectorClosureFinite.lean
+Toolchain: Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Source SHA256: d737da67d93de0eee7e0631c3327dfbfd081ba8a440f8a9fc9070f5ab763f687
+Exit: 0; standalone finite module only (not lake build)
+formalization/Bgs/NativeFullVectorClosureFinite.lean:7:48: warning: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

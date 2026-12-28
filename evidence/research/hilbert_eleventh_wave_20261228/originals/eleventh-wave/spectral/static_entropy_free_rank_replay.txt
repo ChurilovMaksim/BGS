@@ -1,0 +1,24 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'Bgs.NativeStaticEntropyFreeRankFinite.squareTriangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeStaticEntropyFreeRankFinite.defectTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeStaticEntropyFreeRankFinite.singularDefectBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeStaticEntropyFreeRankFinite.exactSurvivorDim' depends on axioms: [propext, Quot.sound]
+'Bgs.NativeStaticEntropyFreeRankFinite.bitComplement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeStaticEntropyFreeRankFinite.boolExistence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeStaticEntropyFreeRankFinite.positiveDifferenceStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Bgs.NativeStaticEntropyFreeRankFinite.windowCaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean exit=0
+finite birth/death rank/HS cases: 21 ; trace-defect bound ratio: 0.9567888089919049 ; exact all-distinct intersection counts: 12
+complete exact relink/higher bit products via hidden calendars: 16 ; one-copy folded bit and log-window inclusion-exclusion: 8
+Python exit=0
+Traceback (most recent call last):
+  File "/workspace/shared/hilbert/eleventh-wave/spectral/check_static_entropy_free_and_rank.py", line 2, in <module>
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+Python -O correctly rejected
+cbd180305d177a28aded5ba3e800586e877d0d4a1ed7ab052601afcf55cb61cd  native_static_all_distinct_birth_death_rank_obstruction.md
+e8d9fe47f28b885c095afe7784fa0e8928e9aefd50c45c4cbc977d3adcffb72b  native_static_entropy_free_relink_bit_union.md
+6b3aa0e198e9b649569d38b4145920b07cdd4ac55112dbf722f033b3710a8b96  NativeStaticEntropyFreeRankFinite.lean
+663d0e104616555a16d6df27a8eff025e6cb707a4e608f60fbb7591b4250d566  check_static_entropy_free_and_rank.py

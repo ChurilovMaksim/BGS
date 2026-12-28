@@ -1,0 +1,23 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'Bgs.NativeStaticOneEndpointMacroblockFinite.oneSignMerge' depends on axioms: [propext, Quot.sound]
+'Bgs.NativeStaticOneEndpointMacroblockFinite.twoSignMerge' depends on axioms: [propext, Quot.sound]
+'Bgs.NativeStaticOneEndpointMacroblockFinite.largeClassBound' depends on axioms: [propext, Quot.sound]
+'Bgs.NativeStaticOneEndpointMacroblockFinite.paidThreshold' depends on axioms: [propext, Quot.sound]
+'Bgs.NativeStaticOneEndpointMacroblockFinite.pairedInternalSteps' depends on axioms: [propext, Quot.sound]
+'Bgs.NativeStaticOneEndpointMacroblockFinite.sliceSumCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeStaticOneEndpointMacroblockFinite.projectionMargin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Lean exit=0
+one-endpoint slice, full-instrument completeness, free-leg graph comparison and time-varying folds: (50, 12, 80, 12)
+exact mixed-sign repeat statistic coarsening/threshold checks: 155724
+actual-form raw distinct endpoint IE, fixed/free relation subsets and unequal seams: 3
+Python exit=0
+Traceback (most recent call last):
+  File "/workspace/shared/hilbert/twelfth-wave/spectral/check_static_one_endpoint_macroblock.py", line 2, in <module>
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+Python -O correctly rejected
+c3368a7a156dff703f0b6bbfea8f1cb319f431bea05b1d820c21524c0654cb88  native_static_one_endpoint_macroblock_gap.md
+567111d68f1f82d2e66b2087429bd2a472d6c9f174363ef41d801a17383ce4a2  NativeStaticOneEndpointMacroblockFinite.lean
+97da14ebc13efb34e6daa3c291eb249b5214fa6e3391f9229bc2b2c94307427e  check_static_one_endpoint_macroblock.py

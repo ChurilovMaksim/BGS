@@ -1,0 +1,133 @@
+{
+  "schema": "bgs-dirac-scoped-packet-v1",
+  "base_commit": "2593bb0980d2484eace4f4c997e6f069d5ef839f",
+  "date": "2026-12-28",
+  "claim_ids": [
+    "BGS-TRACE-2049",
+    "BGS-TRACE-2050",
+    "BGS-TRACE-2051"
+  ],
+  "scope": "New mathematical notes + scoped independent analytic/finite kernel checks, full BGS and full integrated CI separately",
+  "files": [
+    {
+      "path": "computations/verification/verify_2045_full_secular_independent.py",
+      "sha256": "322805dbffa6acb679edfecd5e20ce0b0437603ab22bef6726e92b7c098971bd"
+    },
+    {
+      "path": "computations/verification/verify_2049_independent_scaled_assembly.py",
+      "sha256": "0eaaf77c08e641b40125572c3c783c2ba7441b77fcf2ce515ae6e728bfbd14f8"
+    },
+    {
+      "path": "computations/verification/verify_all_tower_joint_full_secular_disjointness.py",
+      "sha256": "4944531c623c75f51467b7e918a98b6c7d1b13525903f569b85132b1f72c9b49"
+    },
+    {
+      "path": "computations/verification/verify_native_quantum_exact_character_complement_gap.py",
+      "sha256": "d40d0fb600718703b12b684055048e2c04adc0b7a3510b0995dfeabd9621957f"
+    },
+    {
+      "path": "computations/verification/verify_order_zero_sublinear_chord.py",
+      "sha256": "50ca5cddd332b177cb738196dda5df1a15153a20a654f455f552465840c76944"
+    },
+    {
+      "path": "computations/verification/verify_unavoidable_distinct_charge_near_resonances.py",
+      "sha256": "c958b537406475f8003e44fe9cc1163400e8c294497f5579a381262280c84dfa"
+    },
+    {
+      "path": "evidence/research/dirac_resume_final_wave_20261228/README.md",
+      "sha256": "8e2f0a3c0b5b808f7937438e61d4efd20a6358dd3d326e502ed316171146fa27"
+    },
+    {
+      "path": "evidence/research/dirac_resume_final_wave_20261228/bgs-trace-2049-NativeOrderZeroSublinearChordFinite-lean-replay.txt",
+      "sha256": "63358a32518c903f39d80b0e8f3b95e537c1a968b06b22aec7634edda45b7252"
+    },
+    {
+      "path": "evidence/research/dirac_resume_final_wave_20261228/bgs-trace-2049-independent-review.md",
+      "sha256": "51ea3cb2879f78be007d95b6bc7118d3e10a996530567f8c112371b6c99a0b8f"
+    },
+    {
+      "path": "evidence/research/dirac_resume_final_wave_20261228/bgs-trace-2049-lean-replay.txt",
+      "sha256": "da1a0ddbc036602cb19b6121ff1ccf53b10389884ace62091219b6915dab89a6"
+    },
+    {
+      "path": "evidence/research/dirac_resume_final_wave_20261228/bgs-trace-2049-python-replay.txt",
+      "sha256": "18081ed6e85e0762b57f6b3bf34db7d71ca235590a466f045e2dab1b74f243bf"
+    },
+    {
+      "path": "evidence/research/dirac_resume_final_wave_20261228/bgs-trace-2049-verify_2049_independent_scaled_assembly-replay.txt",
+      "sha256": "d0edd8570998a3119883a0c4ac18440e9cb5cc5dcb8bdbae3b6940fbc636b4cb"
+    },
+    {
+      "path": "evidence/research/dirac_resume_final_wave_20261228/bgs-trace-2049-verify_order_zero_sublinear_chord-replay.txt",
+      "sha256": "18fa0c134aa452b6d8a3c4675bfb1bbf0886f453ec61bec2d518a6577c10a90f"
+    },
+    {
+      "path": "evidence/research/dirac_resume_final_wave_20261228/bgs-trace-2050-independent-review.md",
+      "sha256": "57deda46959641be31c7e6313154c7cc4cbe3e731bf1d81ea65821e81f36faaa"
+    },
+    {
+      "path": "evidence/research/dirac_resume_final_wave_20261228/bgs-trace-2050-lean-replay.txt",
+      "sha256": "3d60080bcc7253ff17b2c382e03f5ac508db346fe499a87b28b3d01994310f43"
+    },
+    {
+      "path": "evidence/research/dirac_resume_final_wave_20261228/bgs-trace-2050-python-replay.txt",
+      "sha256": "66c9006db9e652780ac268a7dc84e22c0b1489597d4b1c370c57f30d32988c54"
+    },
+    {
+      "path": "evidence/research/dirac_resume_final_wave_20261228/bgs-trace-2050-verify_2045_full_secular_independent-replay.txt",
+      "sha256": "6bfac50e065d6b87557bde37d6e685342c2a5c63342f49b5905b4327ed7437c3"
+    },
+    {
+      "path": "evidence/research/dirac_resume_final_wave_20261228/bgs-trace-2051-independent-review.md",
+      "sha256": "dafadaab431756717a21220198643b0325fc54f519c193518a128ec941803c13"
+    },
+    {
+      "path": "evidence/research/dirac_resume_final_wave_20261228/bgs-trace-2051-lean-replay.txt",
+      "sha256": "56cc4e1d0564d065fc59c59fd572e57db5487e7207a0f2ee84add56dca802621"
+    },
+    {
+      "path": "evidence/research/dirac_resume_final_wave_20261228/bgs-trace-2051-python-replay.txt",
+      "sha256": "8c651496837c6ab21a628aa023c0793ca146d13f21a2835cd9a8e93c11548a82"
+    },
+    {
+      "path": "evidence/research/dirac_resume_final_wave_20261228/metadata_reconciliation.md",
+      "sha256": "d60785cb6801c7bd9983345c54e35dfab032c3bfaffa7f81e774d2790da08fb1"
+    },
+    {
+      "path": "formalization/Bgs/AllTowerFullSecularFinite.lean",
+      "sha256": "14b53fa4312643567ce3b71db0a2c569c7af338d5d11dd1bedc0d7e8905dd458"
+    },
+    {
+      "path": "formalization/Bgs/NativeOrderZeroSublinearChordFinite.lean",
+      "sha256": "32af5c744765bae1b74bb370b0861876a82ef5897b097f70c978486f2ad8a6ed"
+    },
+    {
+      "path": "formalization/Bgs/NativeQuantumExactCharacterGapFinite.lean",
+      "sha256": "9d31c107c42d0366c62d42a2825a7aa7c7762bc856e9792820b018c719f2e0bf"
+    },
+    {
+      "path": "formalization/Bgs/UnavoidableDistinctChargeFinite.lean",
+      "sha256": "6989918505646c5732a4f757824399004670732f85b468ad86493ee68f60b02e"
+    },
+    {
+      "path": "mathematics/fixed-map/native_all_degree_quantum_exact_character_permutation_complement_gap.md",
+      "sha256": "78297952a586a91b83af4b2396ee0b602fd9dce56a67ad062415b10047bf663c"
+    },
+    {
+      "path": "mathematics/fixed-map/native_all_tower_joint_full_secular_disjointness.md",
+      "sha256": "cc9ed4093805f23bb32ee9a49b4e2291a01cfe98d5503306feba2079dd2df04c"
+    },
+    {
+      "path": "mathematics/fixed-map/native_order_zero_sublinear_chord_angular_egorov.md",
+      "sha256": "986f146db790dc4f9ca7905381d7b689758bc8a79b64c22c8b68ba5386742e03"
+    },
+    {
+      "path": "mathematics/fixed-map/native_unavoidable_distinct_charge_heisenberg_near_resonances.md",
+      "sha256": "14bc85a2ebfa34b0c2eb582eb0842ad28e254f4bc0b3cbb3ee20760ae6aae6d3"
+    },
+    {
+      "path": "mathematics/fixed-map/trace2045_predecessor_correction_and_arbitrary_algebraic_profiles.md",
+      "sha256": "5814edff580ad327a9e832dac114bffab791931da59c1697a5c63126622bf97c"
+    }
+  ]
+}
