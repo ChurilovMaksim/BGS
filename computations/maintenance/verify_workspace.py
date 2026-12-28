@@ -523,6 +523,15 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'verify_neumann_native_harmonic_laguerre',
     'verify_neumann_native_harmonic_laguerre_independent',
     'verify_neumann_native_shallow_entry_genus',
+    # SHA-reviewed TRACE-2132--2134 top-level checks (no main sentinel).
+    'verify_buffered_encounter_independent',
+    'verify_direct_block_discount_independent',
+    'verify_hard_horseshoe_w6_independent',
+    'verify_native_connected_group_bott_independent',
+    'verify_native_connected_normalizer',
+    'verify_native_direct_damped_fup_hard_shore',
+    'verify_native_universal_projective_escape',
+    'verify_universal_projective_group_escape_independent',
 })
 
 

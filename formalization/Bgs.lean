@@ -1180,3 +1180,10 @@ import Bgs.NativeGeometricCodeTwoPositiveFinite
 import Bgs.NativeBottTensorFluxRankFinite
 import Bgs.NativeBroadLongLeafSectionFinite
 import Bgs.NativeW6AnalyticLowHitFinite
+
+import Bgs.NativeConnectedNormalizerFluxFinite
+import Bgs.NativeUniversalProjectiveEscapeFinite
+import Bgs.NativeW6FixedTrajectoryOpenFinite
+import Bgs.NativeHardIsolatingPlateauFinite
+import Bgs.NativeDirectDampedHardShoreFinite
+import Bgs.NativeBufferedEncounterFinite

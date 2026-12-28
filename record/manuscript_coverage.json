@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "4b119924f9a64c1fcfcf923dd23f173f1a977cf2051dd53814a6ebf70ef7e4cd",
+  "registry_sha256": "29c80d23cb42e12615067ecf8eb548cc0cb83568cbdae6d4a138043dd5b6c369",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,15 +130,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2068,
-    "claim_sources": 1827,
-    "claims_with_prose_locator": 1927,
+    "claims": 2071,
+    "claim_sources": 1830,
+    "claims_with_prose_locator": 1930,
     "claims_with_primary_source_breadcrumb": 743,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 2063,
+    "claims_with_either_locator": 2066,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2556,
-    "topic_paths_without_direct_registered_claim": 740
+    "maintained_topic_paths": 2565,
+    "topic_paths_without_direct_registered_claim": 746
   },
   "claims": [
     {
@@ -93980,6 +93980,170 @@
       ],
       "registered_boundary": "For any fixed balanced tensor action, an actual near-extremal comparison on the square of integer windings yields a common continuous whole-bundle section almost parallel in mean square on both real leaves up to supermacroscopic lengths. The rank-projection and projective-input versions give measurable roundings independent of dimension and rank. These are implications of a near-extremal input, not a classification of sections, a bound on all balanced high-rank modes, or a canonical BGS value.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2132",
+      "state": "proved",
+      "title": "Quantitative escape of the native winding ensemble from all proper closed projective subgroups",
+      "source": "mathematics/fixed-map/registration_trace_2132.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 138403
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 138465
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1253",
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1297",
+        "BGS-TRACE-1308",
+        "BGS-TRACE-1878",
+        "BGS-TRACE-2121",
+        "BGS-TRACE-2122",
+        "BGS-TRACE-2124",
+        "BGS-TRACE-2129"
+      ],
+      "external_dependencies": [
+        "EXT-ETINGOF-2026-COMPACT",
+        "EXT-MILNE-2018-REDUCTIVE"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/finite_replay.json",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/canonical_render.json",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/primitive/independent_native_connected_group_normalizer_escape_audit.md",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/primitive/independent_connected_normalizer_markup_rebind.md",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/spectral/independent_native_connected_group_normalizer_audit.md",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/audit/review-universal-proper-projective-subgroup-escape.md",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/spectral/independent_universal_projective_group_escape_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_connected_normalizer.py",
+        "computations/verification/verify_native_universal_projective_escape.py",
+        "computations/verification/verify_universal_subgroup_escape_independent.py",
+        "computations/verification/verify_native_connected_group_bott_independent.py",
+        "computations/verification/verify_universal_projective_group_escape_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeConnectedNormalizerFluxFinite.lean",
+        "formalization/Bgs/NativeUniversalProjectiveEscapeFinite.lean"
+      ],
+      "registered_boundary": "On the native 41-power tower, every translated complete winding square of radius floor(b N^(1+10^-62)) has mean squared operator-norm distance at least an inverse power of log N from every proper closed projective subgroup, with freely moving base, input and output charts common across the square. Reducible or primitive groups have a constant bound; the slower bound covers unrestricted imprimitive block size. This is not a normalized Hilbert--Schmidt gap, a bound for one specified winding, or a zero-twist pair law.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2133",
+      "state": "proved",
+      "title": "Exponential cancellation of a fixed hard locally maximal shore in the literal signed W6 sum",
+      "source": "mathematics/fixed-map/registration_trace_2133.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 138549
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 138623
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 138729
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-765",
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1270",
+        "BGS-TRACE-1425",
+        "BGS-TRACE-1430",
+        "BGS-TRACE-1431",
+        "BGS-TRACE-1521",
+        "BGS-TRACE-2130"
+      ],
+      "external_dependencies": [
+        "EXT-DJN-2022"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/finite_replay.json",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/canonical_render.json",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/primitive/independent_w6_fixed_trajectory_logarithmic_open_shore_audit.md",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/audit/review-w6-fixed-trajectory-logarithmic-single-shore.md",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/primitive/independent_exact_hard_locally_maximal_w6_shore_deletion_audit.md",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/spectral/independent_hard_horseshoe_w6_signed_deletion_audit.md",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/new/audit_f794_direct_damped.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_w6_fixed_trajectory_open_shore.py",
+        "computations/verification/verify_native_hard_locally_maximal_w6_deletion.py",
+        "computations/verification/verify_hard_horseshoe_w6_independent.py",
+        "computations/verification/verify_native_direct_damped_fup_hard_shore.py",
+        "computations/verification/verify_direct_block_discount_independent.py",
+        "computations/verification/verify_direct_damped_f794_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeW6FixedTrajectoryOpenFinite.lean",
+        "formalization/Bgs/NativeHardIsolatingPlateauFinite.lean",
+        "formalization/Bgs/NativeDirectDampedHardShoreFinite.lean"
+      ],
+      "registered_boundary": "For the literal fixed-coupling odd-dimensional map and each fixed proper compact locally maximal invariant set, the signed W6 sum over its full-period roots, including repeats and any deck character, is exponentially small in the clock up to a polynomial dimension prefactor for clocks from 1 to BN. On a positive proportional corridor the full contribution with either shore in that set is exponentially small. The bounds are not uniform over moving holes, do not delete arbitrary two-orbit relations, and do not evaluate the unmarked pair correction.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2134",
+      "state": "proved",
+      "title": "Buffered mutual-encounter localization of the complete literal signed W6 pair sum",
+      "source": "mathematics/fixed-map/registration_trace_2134.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 138851
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-765",
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1521",
+        "BGS-TRACE-2130",
+        "BGS-TRACE-2133"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/finite_replay.json",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/canonical_render.json",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/new/audit_fc1_buffered_encounter.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_full_w6_buffered_mutual_encounter.py",
+        "computations/verification/verify_buffered_encounter_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBufferedEncounterFinite.lean"
+      ],
+      "registered_boundary": "For every fixed sufficiently small physical radius delta on a positive proportional clock corridor, the entire literal signed W6 ordered pair sum equals, up to N^2 exp(-c_delta m/log^3 N), its symmetric buffered mutual-encounter part. The weight is one for minimum all-relative-date distance at most delta/100, zero for distance at least delta, unspecified in the transition; proper repeats and independent shore characters are allowed. A diagonal shrinking radius has no prescribed rate. The rerooted unmarked Palm witness has a reciprocal multiplicity, not a bounded-cost or sharp-indicator conclusion. The signed near-encounter interaction itself remains open.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -100003,6 +100167,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_connected_group_and_full_irreducible_normalizer_escape.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_contrast_smallball_void.md",
       "topics": [
         "fixed-map"
@@ -100676,6 +100847,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1335"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_exact_hard_locally_maximal_horseshoe_w6_signed_deletion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_exact_homoclinic_translation_quasi_invariance_and_coherent_graph_cap.md",
@@ -101613,6 +101791,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_full_w6_buffered_mutual_encounter_signed_localization.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_full_weak_mark_radial_area_and_angular_rms_subattenuation.md",
       "topics": [
         "fixed-map"
@@ -102052,6 +102237,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_hard_open_hole_direct_damped_fup_and_exponential_w6_deletion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_hard_pilot_and_bare_center_blocks.md",
       "topics": [
         "fixed-map"
@@ -102326,6 +102518,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_invariant_pair_decomposition_charge_variance.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_inverse_polylogarithmic_escape_from_every_proper_closed_projective_subgroup.md",
       "topics": [
         "fixed-map"
       ],
@@ -105559,6 +105758,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1221"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_w6_fixed_trajectory_logarithmic_open_shore_deletion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_w6_projected_matched_full_canonical_plateau.md",
@@ -113625,6 +113831,33 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2131"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2132.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2132"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2133.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2133"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2134.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2134"
       ]
     },
     {

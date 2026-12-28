@@ -158,7 +158,8 @@ def check_external_epoch(root, epoch):
              'EXT-TIKHOMIROV-2018-COVARIANCE',
              'EXT-CHHAIBI-NAJNUDEL-2026-CIRCULAR-GMC',
              'EXT-BERTACCO-2023-SUBCRITICAL-GMC',
-             'EXT-BUFETOV-2019-EXCESS', 'EXT-BOURGADE-SODIN-ZEITOUNI-2026-EXCESS'}
+             'EXT-BUFETOV-2019-EXCESS', 'EXT-BOURGADE-SODIN-ZEITOUNI-2026-EXCESS',
+             'EXT-ETINGOF-2026-COMPACT', 'EXT-MILNE-2018-REDUCTIVE'}
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')
@@ -173,6 +174,11 @@ def check_external_epoch(root, epoch):
         rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
         raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
         require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted Paley-Wiener contract differs: '+key)
+    # These are reviewed full mathematical contracts, not merely whitelisted IDs.
+    for key, wanted in {'EXT-ETINGOF-2026-COMPACT': 'f21af452b085a7991000610eead2ed1068cd0e27f98fc923488d8e57eeb518f1', 'EXT-MILNE-2018-REDUCTIVE': '0abab813d65663215f978ce1ac34380b3da05c1baa12a460c7c90e16250dc503'}.items():
+        rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
+        raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+        require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted compact-group contract differs: '+key)
     amended={}
     for row in external_amendments(root):
         require(isinstance(row,dict) and

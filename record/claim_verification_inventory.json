@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "77855cf1a365c2a9afe0f829ce2c3fc5e58408a2",
+  "source_blob_sha": "0ca357d5ca5dce1116d7a49f0acd05e15568195c",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -81516,6 +81516,138 @@
         "partial_lean_finite_steps_only"
       ],
       "risk_reassessment": "SCOPED_REVIEW_20261228"
+    },
+    {
+      "id": "BGS-TRACE-2132",
+      "title": "Quantitative escape of the native winding ensemble from all proper closed projective subgroups",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "On the native 41-power tower, every translated complete winding square of radius floor(b N^(1+10^-62)) has mean squared operator-norm distance at least an inverse power of log N from every proper closed projective subgroup, with freely moving base, input and output charts common across the square. Reducible or primitive groups have a constant bound; the slower bound covers unrestricted imprimitive block size. This is not a normalized Hilbert--Schmidt gap, a bound for one specified winding, or a zero-twist pair law.",
+      "evidence": [
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/finite_replay.json",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/canonical_render.json",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/primitive/independent_native_connected_group_normalizer_escape_audit.md",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/primitive/independent_connected_normalizer_markup_rebind.md",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/spectral/independent_native_connected_group_normalizer_audit.md",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/audit/review-universal-proper-projective-subgroup-escape.md",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/spectral/independent_universal_projective_group_escape_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_connected_normalizer.py",
+        "computations/verification/verify_native_universal_projective_escape.py",
+        "computations/verification/verify_universal_subgroup_escape_independent.py",
+        "computations/verification/verify_native_connected_group_bott_independent.py",
+        "computations/verification/verify_universal_projective_group_escape_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeConnectedNormalizerFluxFinite.lean",
+        "formalization/Bgs/NativeUniversalProjectiveEscapeFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 8,
+        "verifiers": 5,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2133",
+      "title": "Exponential cancellation of a fixed hard locally maximal shore in the literal signed W6 sum",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the literal fixed-coupling odd-dimensional map and each fixed proper compact locally maximal invariant set, the signed W6 sum over its full-period roots, including repeats and any deck character, is exponentially small in the clock up to a polynomial dimension prefactor for clocks from 1 to BN. On a positive proportional corridor the full contribution with either shore in that set is exponentially small. The bounds are not uniform over moving holes, do not delete arbitrary two-orbit relations, and do not evaluate the unmarked pair correction.",
+      "evidence": [
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/finite_replay.json",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/canonical_render.json",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/primitive/independent_w6_fixed_trajectory_logarithmic_open_shore_audit.md",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/audit/review-w6-fixed-trajectory-logarithmic-single-shore.md",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/primitive/independent_exact_hard_locally_maximal_w6_shore_deletion_audit.md",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/spectral/independent_hard_horseshoe_w6_signed_deletion_audit.md",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/new/audit_f794_direct_damped.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_w6_fixed_trajectory_open_shore.py",
+        "computations/verification/verify_native_hard_locally_maximal_w6_deletion.py",
+        "computations/verification/verify_hard_horseshoe_w6_independent.py",
+        "computations/verification/verify_native_direct_damped_fup_hard_shore.py",
+        "computations/verification/verify_direct_block_discount_independent.py",
+        "computations/verification/verify_direct_damped_f794_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeW6FixedTrajectoryOpenFinite.lean",
+        "formalization/Bgs/NativeHardIsolatingPlateauFinite.lean",
+        "formalization/Bgs/NativeDirectDampedHardShoreFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 8,
+        "verifiers": 6,
+        "formalization": 3
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2134",
+      "title": "Buffered mutual-encounter localization of the complete literal signed W6 pair sum",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For every fixed sufficiently small physical radius delta on a positive proportional clock corridor, the entire literal signed W6 ordered pair sum equals, up to N^2 exp(-c_delta m/log^3 N), its symmetric buffered mutual-encounter part. The weight is one for minimum all-relative-date distance at most delta/100, zero for distance at least delta, unspecified in the transition; proper repeats and independent shore characters are allowed. A diagonal shrinking radius has no prescribed rate. The rerooted unmarked Palm witness has a reciprocal multiplicity, not a bounded-cost or sharp-indicator conclusion. The signed near-encounter interaction itself remains open.",
+      "evidence": [
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/finite_replay.json",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/canonical_render.json",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/new/audit_fc1_buffered_encounter.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_full_w6_buffered_mutual_encounter.py",
+        "computations/verification/verify_buffered_encounter_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBufferedEncounterFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
     }
   ],
   "recovery_upgrade": {

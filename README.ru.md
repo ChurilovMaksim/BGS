@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2068 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2131.**
-Доказано в заявленном объёме: 1997; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2071 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2134.**
+Доказано в заявленном объёме: 2000; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,9 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2134](mathematics/fixed-map/registration_trace_2134.md) | Buffered mutual-encounter localization of the complete literal signed W6 pair sum | proved |
+| [BGS-TRACE-2133](mathematics/fixed-map/registration_trace_2133.md) | Exponential cancellation of a fixed hard locally maximal shore in the literal signed W6 sum | proved |
+| [BGS-TRACE-2132](mathematics/fixed-map/registration_trace_2132.md) | Quantitative escape of the native winding ensemble from all proper closed projective subgroups | proved |
 | [BGS-TRACE-2131](mathematics/fixed-map/registration_trace_2131.md) | Global long-leaf almost-parallel sections from a near-extremal native broad holonomy comparison | proved |
 | [BGS-TRACE-2130](mathematics/fixed-map/registration_trace_2130.md) | Analytically marked complete signed deletion of low-hit long singleton shores in the literal W6 germ | proved |
 | [BGS-TRACE-2129](mathematics/fixed-map/registration_trace_2129.md) | Native two-anchor Bott obstruction to arbitrary tensor factors and amplified singular-rank escape | proved |
@@ -141,9 +144,6 @@ $$
 | [BGS-TRACE-2121](mathematics/fixed-map/registration_trace_2121.md) | Deterministic bounded-matrix depolarization in near-critical ordinary winding boxes of the native holonomies | proved |
 | [BGS-TRACE-2120](mathematics/fixed-map/registration_trace_2120.md) | The true compatible scalar energy is equidistributed on near-critical balanced Bloch rectangles | proved |
 | [BGS-TRACE-2119](mathematics/fixed-map/registration_trace_2119.md) | Signed variation of the native eigenphase statistic and the cost of stable short-clock majorization | proved |
-| [BGS-TRACE-2118](mathematics/fixed-map/registration_trace_2118.md) | Complete physical digit-channel mixing, all-coset Weyl energy and a polynomial HS register | proved |
-| [BGS-TRACE-2117](mathematics/fixed-map/registration_trace_2117.md) | A growing-order scalar moment ratio and tilted extreme tails for complete compatible returns | proved |
-| [BGS-TRACE-2116](mathematics/fixed-map/registration_trace_2116.md) | Power savings for the full compatible fourth and higher scalar moments at every Heisenberg clock | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

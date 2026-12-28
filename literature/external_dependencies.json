@@ -1,6 +1,6 @@
 {
   "schema": "bgs-external-dependencies-v1",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "dependencies": [
     {
       "id": "EXT-BAB-2013",
@@ -2878,6 +2878,44 @@
       "source_url": "https://arxiv.org/abs/2611.12602v1",
       "checked_on": "2026-12-28",
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261228_neumann_20261228_frontier_wave_2.json#EXT-BOURGADE-SODIN-ZEITOUNI-2026-EXCESS"
+    },
+    {
+      "id": "EXT-ETINGOF-2026-COMPACT",
+      "authors": [
+        "Pavel Etingof"
+      ],
+      "title": "Lie groups and Lie algebras",
+      "identifier": "arXiv:2201.09397v7",
+      "pinned_version": "Author manuscript v7, 14 December 2026",
+      "locator": "Corollary 25.11 (p.128); Theorem 43.4 (p.219); Corollaries 43.5 and 43.6 (p.220); Lemma 44.1 (p.225).",
+      "checked_on": "2026-12-29",
+      "mapping": "The uniqueness of the highest weight line, central quotients of products of compact simple groups, and conjugacy of Cartan/positive root data apply to the connected semisimple normalizer. No group approximation bound is imported.",
+      "project_sources": [
+        "mathematics/fixed-map/native_connected_group_and_full_irreducible_normalizer_escape.md",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_grothendieck_2132_2134.json#EXT-ETINGOF-2026-COMPACT",
+      "dependency_role": "classical compact group structure, not a native spectral estimate",
+      "source_url": "https://arxiv.org/pdf/2201.09397v7"
+    },
+    {
+      "id": "EXT-MILNE-2018-REDUCTIVE",
+      "authors": [
+        "James S. Milne"
+      ],
+      "title": "Reductive Groups",
+      "identifier": "Author-hosted Reductive Groups, v2.00",
+      "pinned_version": "10 March 2018, v2.00",
+      "locator": "Section 21.10, p.114: center table of simply connected split almost-simple groups by root datum.",
+      "checked_on": "2026-12-29",
+      "mapping": "In characteristic zero the center character group of the simply connected simple root datum is the weight lattice modulo the root lattice; the table supplies the possible orders, not any quantum-mechanical conclusion. Transfer to the compact form uses Etingof §43.1.",
+      "project_sources": [
+        "mathematics/fixed-map/native_connected_group_and_full_irreducible_normalizer_escape.md",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_grothendieck_2132_2134.json#EXT-MILNE-2018-REDUCTIVE",
+      "dependency_role": "classical compact group structure, not a native spectral estimate",
+      "source_url": "https://www.jmilne.org/math/CourseNotes/RG.pdf"
     }
   ]
 }

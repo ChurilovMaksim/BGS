@@ -1,6 +1,6 @@
 {
   "schema": "bgs-claims-v1",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "status_authority": "record/claims.json",
   "id_policy": {
     "format": "BGS-<AREA>-<serial>",
@@ -64346,6 +64346,149 @@
       "proof_dependencies": [
         "mathematics/fixed-map/native_broad_holonomy_long_leaf_parallel_sections.md"
       ]
+    },
+    {
+      "id": "BGS-TRACE-2132",
+      "title": "Quantitative escape of the native winding ensemble from all proper closed projective subgroups",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2132.md",
+      "dependencies": [
+        "BGS-TRACE-1253",
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1297",
+        "BGS-TRACE-1308",
+        "BGS-TRACE-1878",
+        "BGS-TRACE-2121",
+        "BGS-TRACE-2122",
+        "BGS-TRACE-2124",
+        "BGS-TRACE-2129"
+      ],
+      "dependency_scope": "The connected-normalizer proof uses the native two-anchor flux of TRACE2129, true leaf transport and the all-base translated box estimate from TRACE1253/2121/2122/2124. The universal argument uses the Gibbs character controls of TRACE1296/1297/1878 and the ordered positive-frame moments of TRACE1308. Etingof and Milne supply the classical connected compact group and center classification only; the finite near-scalar observation is proved directly (historical context: Jordan via Breuillard).",
+      "external_dependencies": [
+        "EXT-ETINGOF-2026-COMPACT",
+        "EXT-MILNE-2018-REDUCTIVE"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/finite_replay.json",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/canonical_render.json",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/primitive/independent_native_connected_group_normalizer_escape_audit.md",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/primitive/independent_connected_normalizer_markup_rebind.md",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/spectral/independent_native_connected_group_normalizer_audit.md",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/audit/review-universal-proper-projective-subgroup-escape.md",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/spectral/independent_universal_projective_group_escape_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_connected_normalizer.py",
+        "computations/verification/verify_native_universal_projective_escape.py",
+        "computations/verification/verify_universal_subgroup_escape_independent.py",
+        "computations/verification/verify_native_connected_group_bott_independent.py",
+        "computations/verification/verify_universal_projective_group_escape_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeConnectedNormalizerFluxFinite.lean",
+        "formalization/Bgs/NativeUniversalProjectiveEscapeFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_connected_group_and_full_irreducible_normalizer_escape.md",
+        "mathematics/fixed-map/native_inverse_polylogarithmic_escape_from_every_proper_closed_projective_subgroup.md"
+      ],
+      "boundary": "On the native 41-power tower, every translated complete winding square of radius floor(b N^(1+10^-62)) has mean squared operator-norm distance at least an inverse power of log N from every proper closed projective subgroup, with freely moving base, input and output charts common across the square. Reducible or primitive groups have a constant bound; the slower bound covers unrestricted imprimitive block size. This is not a normalized Hilbert--Schmidt gap, a bound for one specified winding, or a zero-twist pair law."
+    },
+    {
+      "id": "BGS-TRACE-2133",
+      "title": "Exponential cancellation of a fixed hard locally maximal shore in the literal signed W6 sum",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2133.md",
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-765",
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1270",
+        "BGS-TRACE-1425",
+        "BGS-TRACE-1430",
+        "BGS-TRACE-1431",
+        "BGS-TRACE-1521",
+        "BGS-TRACE-2130"
+      ],
+      "dependency_scope": "TRACE625/765/1227 supply the literal roots, phase transfer and absolute error budget. TRACE1270/1430/1431 give the stopped moving-chart propagation and reconstruction; TRACE1425 and EXT-DJN-2022 provide the one-dimensional scale-overlap FUP; TRACE1521/2130 give the corrected chronological return and exact W6 ratio. The three same-row sources develop fixed-trajectory observation, hard isolation by a heat-majority plateau, then a direct damped two-sided block bound.",
+      "external_dependencies": [
+        "EXT-DJN-2022"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/finite_replay.json",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/canonical_render.json",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/primitive/independent_w6_fixed_trajectory_logarithmic_open_shore_audit.md",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/audit/review-w6-fixed-trajectory-logarithmic-single-shore.md",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/primitive/independent_exact_hard_locally_maximal_w6_shore_deletion_audit.md",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/spectral/independent_hard_horseshoe_w6_signed_deletion_audit.md",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/new/audit_f794_direct_damped.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_w6_fixed_trajectory_open_shore.py",
+        "computations/verification/verify_native_hard_locally_maximal_w6_deletion.py",
+        "computations/verification/verify_hard_horseshoe_w6_independent.py",
+        "computations/verification/verify_native_direct_damped_fup_hard_shore.py",
+        "computations/verification/verify_direct_block_discount_independent.py",
+        "computations/verification/verify_direct_damped_f794_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeW6FixedTrajectoryOpenFinite.lean",
+        "formalization/Bgs/NativeHardIsolatingPlateauFinite.lean",
+        "formalization/Bgs/NativeDirectDampedHardShoreFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_w6_fixed_trajectory_logarithmic_open_shore_deletion.md",
+        "mathematics/fixed-map/native_exact_hard_locally_maximal_horseshoe_w6_signed_deletion.md",
+        "mathematics/fixed-map/native_hard_open_hole_direct_damped_fup_and_exponential_w6_deletion.md"
+      ],
+      "boundary": "For the literal fixed-coupling odd-dimensional map and each fixed proper compact locally maximal invariant set, the signed W6 sum over its full-period roots, including repeats and any deck character, is exponentially small in the clock up to a polynomial dimension prefactor for clocks from 1 to BN. On a positive proportional corridor the full contribution with either shore in that set is exponentially small. The bounds are not uniform over moving holes, do not delete arbitrary two-orbit relations, and do not evaluate the unmarked pair correction."
+    },
+    {
+      "id": "BGS-TRACE-2134",
+      "title": "Buffered mutual-encounter localization of the complete literal signed W6 pair sum",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2134.md",
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-765",
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1521",
+        "BGS-TRACE-2130",
+        "BGS-TRACE-2133"
+      ],
+      "dependency_scope": "Uses only the fixed-hole analytic family and corrected transfer from the hard-observability proof in TRACE2133, not its stronger direct exponential theorem, plus absolute W6 mass, arbitrary deck phases and the exact marked W6 conversion from TRACE625/765/1227/1521/2130. Inclusion-exclusion is over a finite library after fixing the physical resolution.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/finite_replay.json",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/canonical_render.json",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/reviews/new/audit_fc1_buffered_encounter.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_full_w6_buffered_mutual_encounter.py",
+        "computations/verification/verify_buffered_encounter_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBufferedEncounterFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_full_w6_buffered_mutual_encounter_signed_localization.md"
+      ],
+      "boundary": "For every fixed sufficiently small physical radius delta on a positive proportional clock corridor, the entire literal signed W6 ordered pair sum equals, up to N^2 exp(-c_delta m/log^3 N), its symmetric buffered mutual-encounter part. The weight is one for minimum all-relative-date distance at most delta/100, zero for distance at least delta, unspecified in the transition; proper repeats and independent shore characters are allowed. A diagonal shrinking radius has no prescribed rate. The rerooted unmarked Palm witness has a reciprocal multiplicity, not a bounded-cost or sharp-indicator conclusion. The signed near-encounter interaction itself remains open."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

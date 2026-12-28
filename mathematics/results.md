@@ -1279,7 +1279,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2068 registered claims: 1997 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2071 registered claims: 2000 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1446,7 +1446,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1958 claims)
+### TRACE family (1961 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3408,5 +3408,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2129` | **PROVED** | Native two-anchor Bott obstruction to arbitrary tensor factors and amplified singular-rank escape |
 | `BGS-TRACE-2130` | **PROVED** | Analytically marked complete signed deletion of low-hit long singleton shores in the literal W6 germ |
 | `BGS-TRACE-2131` | **PROVED** | Global long-leaf almost-parallel sections from a near-extremal native broad holonomy comparison |
+| `BGS-TRACE-2132` | **PROVED** | Quantitative escape of the native winding ensemble from all proper closed projective subgroups |
+| `BGS-TRACE-2133` | **PROVED** | Exponential cancellation of a fixed hard locally maximal shore in the literal signed W6 sum |
+| `BGS-TRACE-2134` | **PROVED** | Buffered mutual-encounter localization of the complete literal signed W6 pair sum |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
