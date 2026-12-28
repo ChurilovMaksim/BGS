@@ -18,6 +18,13 @@ class CuratedLegacyLight(unittest.TestCase):
         p = self.run_list()
         self.assertEqual(p.returncode, 0, p.stderr)
         self.assertEqual(json.loads(p.stdout)['replays'], json.loads(MANIFEST.read_text())['replays'])
+        remaining = RUNNER.with_name('curated_legacy_remaining.json')
+        q = self.run_list(remaining)
+        self.assertEqual(q.returncode, 0, q.stderr)
+        self.assertEqual(json.loads(q.stdout)['replays'], json.loads(remaining.read_text())['replays'])
+        left = {x['file'] for x in json.loads(p.stdout)['replays']}
+        right = {x['file'] for x in json.loads(q.stdout)['replays']}
+        self.assertEqual((len(left), len(right), len(left & right)), (25, 23, 0))
 
     def test_fail_closed(self):
         edits = [('missing_replay', lambda x:x['replays'].pop()),

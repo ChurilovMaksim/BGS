@@ -103,6 +103,9 @@ def coverage(root):
             "reviewed_registered_states":dict(proportions),"review_verdict_counts":dict(verdicts),
             "complete_scoped_proof_reviews":sum(v for k,v in verdicts.items() if k.startswith("PASS")),
             "partial_proof_reviews":sum(v for k,v in verdicts.items() if k.startswith("PARTIAL")),
+            "partial_review_claims":{cid:{"verdict":row["independent_analytic_review"], "receipt":row["receipt"]}
+                                     for cid,row in sorted(reviewed.items())
+                                     if row.get("independent_analytic_review", "").startswith("PARTIAL")},
             "status_only_reviews":sum(v for k,v in verdicts.items() if k.startswith("STATUS_ONLY")),
             "batches":batches,
             "changed_state_requires_review":changed_state,

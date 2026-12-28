@@ -351,7 +351,14 @@ def main() -> None:
             # v1's historical exact-reference replay remains runnable
             # manually, but cannot be a cross-CPU scientific release gate.
             cmd=[sys.executable,str(p.with_name('wave2_portable_replay.py')),'--check-sources']
-        if p.stem=='pell_floquet_regression':
+        if p.stem=='run_curated_legacy_light':
+            # This newly added opt-in replay lane has a separate pinned Flint
+            # environment. Default CI validates its exact manifest selection;
+            # the unit suite checks both manifests and fail-closed mutations.
+            # Full optional runs are archived separately, not silently launched
+            # under the ordinary requirements or substituted for other gates.
+            cmd+=['--list']
+        elif p.stem=='pell_floquet_regression':
             cmd+=['--cpp',str(args.build/'pell_pair_orthogonality')]
         elif p.stem in {'actual_algebra_check', 'actual_factor_check', 'actual_field_check', 'actual_casoratian_check'}:
             cmd+=['--output',str(args.logs/'actual_commutant')]

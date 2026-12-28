@@ -14,9 +14,12 @@ The new [canonical band statement](Bgs/NativeCanonicalBandStatement.lean)
 defines the literal target along the tower $N=41^n$ using `TraceStatement.UN`.
 It is an **open proposition**, separate from the historical smooth test and
 the all-order trace comparison. Auxiliary proofs of the exact scalar CUE
-plateau normalization and tent integral are included for review; this new
-module requires its own successful exact-head Lean compilation. The previous
-job below does not certify this new source.
+plateau normalization and tent integral passed the [exact #603 Lean job](https://github.com/ChurilovMaksim/BGS/actions/runs/52232330477/job/161523011796).
+The [source-bound compiler receipt](../record/audits/editorial_review_cycle6_20261228/lean_ci_603/receipt.json)
+records seven named theorem prints, each with the standard three axioms. The
+canonical limit itself remains an open proposition; the supplied CUE expectation
+identity is not derived by this module. This job does not certify subsequent
+new modules or all other CI checks.
 
 A second proposed [partition trace bridge](Bgs/TracePartitionBridge.lean)
 connects the actual `TraceStatement.DU` to the existing injective-index
@@ -48,6 +51,16 @@ checks 60 named link occurrences against the exact historical compiler output,
 distinguishing individual axiom disclosures from built declarations without
 such disclosures and from statement-only definitions. FM-021 is explicitly a
 statement-only module, not a fully proved registry link.
+
+The [TRACE307 window-stability proof draft](Bgs/Trace307WindowStability.lean)
+derives numerator, overlap and quotient error bounds from independently
+phase-aligned row and column witnesses and explicit operator norm bounds;
+it also bounds the normalization power correction for complex factors whose
+modulus may exceed one. It is included for required exact-head compilation,
+not described as already built. The [scope and historical declaration review](../record/audits/editorial_review_cycle6_20261228/lean_window/review.md)
+records independent rational controls and exact old #602 disclosures. This
+does not reconstruct missing historical vectors or prove the full H2/H4
+certificate.
 
 For example, `NativeGreenSurvivalFinite.lean` contains six named elementary
 identities: integral cat-map inversion, squared-loss telescoping, loss

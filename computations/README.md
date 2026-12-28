@@ -13,6 +13,30 @@ from the repository root. Generated results belong under `build/` or a
 specified temporary output directory; committed historical evidence is not
 an output target for a replay.
 
+## Bounded historical proof-evidence replays
+
+Two optional, pinned selections cover the 36 previously omitted bounded
+historical scripts plus 12 linked additional scripts. They are separate
+from the mandatory full verifier suite and do not rerun dense raw producers.
+For an isolated Python environment install the optional dependencies, then
+inspect each exact selection before executing it:
+
+```sh
+python -m pip install -r requirements-legacy-light.txt
+python computations/verification/run_curated_legacy_light.py --list
+python computations/verification/run_curated_legacy_light.py
+python computations/verification/run_curated_legacy_light.py --manifest computations/verification/curated_legacy_remaining.json --list
+python computations/verification/run_curated_legacy_light.py --manifest computations/verification/curated_legacy_remaining.json
+```
+
+The manifests pin exact receipt and script hashes; no unmatched explicit
+selector is silently ignored. The wrapper rejects optimized Python and pins
+the SymPy Python arithmetic backend while preserving explicit Flint/Arb
+calculations. The [first lane](../record/audits/editorial_review_cycle5_20261228/replay_lane/review.md)
+and [remaining lane](../record/audits/editorial_review_cycle6_20261228/replay_remaining/review.md)
+record the actual successful run scopes. Finite replays, archival scalar
+redecisions, and full independently proved analytical results are different.
+
 ## Languages and scientific roles
 
 | Surface | Role |

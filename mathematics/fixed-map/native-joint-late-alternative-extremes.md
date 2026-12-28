@@ -2,9 +2,9 @@
 
 **Registry:** BGS-TRACE-1795. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate; mandatory exact-head checks remain pending.
 
-**Conditional only on the exact joint p-half secular field theorem in `native-joint-all-p-galois-phase-independence.md` passing independent review.** This is an ordered late-then-N result, not a physical Heisenberg-time limit and not an ensemble substitution into the original problem. It gives simultaneous statistics for the actual 2φ(N) Galois/momentum-half alternatives, without assuming independent clocks or regular individual eigenvalue gaps.
+**Uses the exact mutual projective Haar theorem for the p-half/Galois family (TRACE1793).** Its full joint conclusion, not just relative independence of one distinguished factor, is required. This is an ordered late-then-N result, not a physical Heisenberg-time limit and not an ensemble substitution into the original problem. It gives simultaneous statistics for the actual 2φ(N) Galois/momentum-half matrices, including the original, without assuming independent clocks or regular individual eigenvalue gaps.
 
-At each fixed N=41^n, choose the actual p-half/Galois family J_N=2φ(N)=80N/41, at common literal dimensionless s=N10^-80. Let U_j be the concrete matrices in the companion theorem. If all their projective tori are mutually independent in the exact late law as proved there, averaging the common integer clock M by Cesàro M→∞ gives the product of their projective Haar tori. For every j define
+At each fixed N=41^n, choose the actual p-half/Galois family J_N=2φ(N)=80N/41, at common literal dimensionless s=N10^-80. Let U_j, j=1,…,J_N, be the concrete matrices in the companion theorem, with the original U_0 among these reindexed members. Their projective tori are mutually independent in the exact late law proved there: for fixed N, Cesàro averaging over the common integer clock 0≤M<T as T→∞ gives the product of their projective Haar tori. For every j define
 
     X_{j,N}(M)=N^{-1}|Tr U_j^M|².
 
@@ -72,7 +72,7 @@ In the same ordered late law,
 
 Indeed the centered summands are iid for each N, variance 1−1/N, and uniform third absolute moments follow from E X_N³≤6 and the inequality |x−1|³≤4(x³+1) for x≥0. Taylor expand the characteristic function at frequency u/√[J_N(1−1/N)] to second order with a uniform cubic remainder O_u(J_N^{-3/2}); the J_N power tends to exp(−u²/2). The standard characteristic-function continuity theorem proves (8) without any onsets. In particular the normalized average fluctuates at scale N^{-1/2}; no fixed-start implication is made.
 
-For the actual square-tent w(m/N) used in BGS, put W_N=Σ_m w(m/N), μ_N=W_N/N→8/3, and define the genuine translated canonical statistic of each actual alternative
+For the actual square-tent w(m/N) used in BGS, put W_N=Σ_m w(m/N), μ_N=W_N/N→8/3, and define the genuine translated canonical statistic of each actual family member
 
     V_{j,N}(M)=N^{-2}Σ_m w(m/N)|Tr U_j^{M+m}|².
 
@@ -89,7 +89,7 @@ Independence across j and Chernoff, with t=ε/16 for 0<ε≤1 (or the cap1/4 for
     P_late(|J_N^{-1}Σ_j V_{j,N}−μ_N| > ε μ_N)
        ≤ 2 exp(−J_N ε²/32),          0<ε≤1.                  (10)
 
-Check constants: −tε+8t²=−ε²/32. This is actual finite-level **late** ensemble concentration across the 2φ(N) jointly independent genuine Galois/momentum-half alternatives. It is not a random substitute for the prescribed original start: no late finite-time onset is known, and averaging these other actual matrices cannot be used to replace or pin U_0. In particular (10) tends exponentially to zero in N for fixed ε under the explicitly ordered late law; for ε_N tending to zero with ε_N²N→∞ it gives convergence in late probability. It does not imply each individual alternative's canonical energy tends to 8/3 at M=0, or even that its late marginal variance vanishes without separate spectral crowding.
+Check constants: −tε+8t²=−ε²/32. This is actual finite-level **late** ensemble concentration across the 2φ(N) jointly independent genuine Galois/momentum-half matrices, including the original. It is not a random substitute for the prescribed original start: no late finite-time onset is known, and averaging the family cannot be used to replace or pin U_0. In particular (10) tends exponentially to zero in N for fixed ε under the explicitly ordered late law; for ε_N tending to zero with ε_N²N→∞ it gives convergence in late probability. It does not imply each individual matrix's canonical energy tends to 8/3 at M=0, or even that its late marginal variance vanishes without separate spectral crowding.
 
 One may also bound the late probability of the canonical extremes directly from (9), e.g. P(max_j Y_j>A log J_N)≤2J_N^{1−A/2} using E e^{Y/2}≤2; this is only an upper envelope, not a sharp Gumbel claim for V_j. The sharp law (1) concerns single-clock normalized intensities where the iid planar-circle law is exact.
 

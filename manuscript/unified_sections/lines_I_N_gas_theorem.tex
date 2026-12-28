@@ -293,7 +293,7 @@ The isotropic sum at \(q=h_p\) is coded by a polymer gas. The level-\(h_p\) sum 
 \begin{lemma}[Coding lemma, BGS-TRACE-309, proved]
 \(X_{\mathrm{coded}}=2[(1+\Lambda)^pe^{p\Delta}-1]-(\text{dense part})\), and \(\lvert1+X_{\mathrm{gas}}\rvert\ge2(1+\operatorname{Re}\Lambda)^pe^{-p\delta}-1\) given the model form.
 \end{lemma}
-Table~\ref{tab:lines-I-N-constants} lists the certified constants that enter the theorem. All rows are registered as proved.
+Table~\ref{tab:lines-I-N-constants} lists the constants that enter the theorem at their stated certificate scopes. All rows are registered as proved. The historical H2 coordinate-specific bound retains its recorded projection-residual and nonzero-overlap premises; the independently recovered invariant core and the fresh true-functional H4 proof are distinct certificates. Neither supplies the missing historical vector identity.
 \begin{table}[ht]
 \centering\small
 \caption{Certified inputs of the gas bound (registry state: proved).}
@@ -302,7 +302,7 @@ Table~\ref{tab:lines-I-N-constants} lists the certified constants that enter the
 \toprule
 Claim & Statement & Label\\
 \midrule
-BGS-TRACE-310 & \(\operatorname{Re}\Lambda_{\mathrm{lo}}\ge6.238\cdot10^{-4}\); \(\operatorname{Re}\Lambda'_{\mathrm{lo}}=6.234\cdot10^{-4}\) after charges & [CA]\\
+BGS-TRACE-310 & \(\operatorname{Re}\Lambda_{\mathrm{lo}}\ge6.238\cdot10^{-4}\); \(\operatorname{Re}\Lambda'_{\mathrm{lo}}\ge6.23397\cdot10^{-4}\) after charges & [CA]\\
 BGS-TRACE-307 & H2 met: \(\delta^{\mathrm{core}}_{\mathrm{int}}\le5.14476\cdot10^{-7}\) & [CA-fp]\\
 BGS-TRACE-326 & H4 met: \(\delta_{\mathrm{true}}\le5.0313\cdot10^{-6}\) for all \(G\) & [P]+[CA-fp]\\
 BGS-TRACE-335 & Lemma C: \(\delta_{\mathrm{true}}(G\le15)\le2.2102\cdot10^{-6}\) & [P]+[CA-fp]\\
@@ -311,7 +311,7 @@ BGS-TRACE-328 & Lemma Q: \(K_0<56.78\), \(\mathrm{Rem}<1.591\cdot10^{-3}\) & [P]
 BGS-TRACE-308 & \(\bar\rho\le0.28\), eigen-solver-free residual certificate & [CA-fp]\\
 BGS-TRACE-311 & adapted norm; \(N_H\le1+1.01\cdot10^{-12}+4260t^2\) for \(\lvert t\rvert\le1/256\) & [CA]+[P]\\
 BGS-TRACE-323 & step-norm table for \(\lvert t\rvert>1/256\), maximum \(2.91656\) & [CA-fp]\\
-BGS-TRACE-321 & \(A_{\mathrm{bad}}\) finite part \(j\le12\): \(2.031569\cdot10^{-6}\) at \(g_0=4\) & [CA-fp]\\
+BGS-TRACE-321 & \(A_{\mathrm{bad}}\) finite part \(j\le12\): \(\le2.031570\cdot10^{-6}\) at \(g_0=4\) & [CA-fp]\\
 BGS-TRACE-312 & exact carry reduction: \(\lvert e\rvert\le15\) (sharp 14), 633 pair states & [P]\\
 BGS-TRACE-330 & Lemma J: joint collisions are \(\varepsilon\)-adic, \(\lvert e\rvert\le51\), 6145 pair states & [P]\\
 BGS-TRACE-331 & Line N20 Theorem A: the H1 shell law for \(j\le14\), core functional, \(C_{\mathrm{cert}}(j)\le4.36\cdot10^{-4}\) & [CA-fp]\\
@@ -326,7 +326,11 @@ Two results close routes. Prop.~F (BGS-TRACE-329, proved) shows that the unrestr
 \label{sec:lines-I-N-main}
 Let \(p\) be prime, \(m=3p\), and put
 \[
-B_p:=\frac{n}{h_p}\Bigl[\bigl(2(1+\operatorname{Re}\Lambda'_{\mathrm{lo}})^pe^{-p(\delta+A^{\mathrm{KP}}_{\mathrm{bad}})}-1-\lvert X_{\mathrm{tail}}\rvert-\lvert X_{\mathrm{cross}}\rvert-\lvert Y\rvert-e^{-0.28p}\bigr)^2-1\Bigr]-I_p-\varepsilon_{16}-\varepsilon_{\mathrm{fl}}-\varepsilon_{\mathrm{other}},
+\begin{aligned}
+L_p&:=2(1+\operatorname{Re}\Lambda'_{\mathrm{lo}})^pe^{-p(\delta+A^{\mathrm{KP}}_{\mathrm{bad}})}-1\\
+&\qquad-\lvert X_{\mathrm{tail}}\rvert-\lvert X_{\mathrm{cross}}\rvert-\lvert Y\rvert-e^{-0.28p},\\
+B_p&:=\frac{n}{h_p}\bigl[\max\{0,L_p\}^{2}-1\bigr]-I_p-\varepsilon_{16}-\varepsilon_{\mathrm{fl}}-\varepsilon_{\mathrm{other}}.
+\end{aligned}
 \]
 with \(\delta=\delta_{\mathrm{true}}\le5.0313\cdot10^{-6}\) (BGS-TRACE-326), \(A^{\mathrm{KP}}_{\mathrm{bad}}=S_0(a)\) the Kotecký--Preiss weighted bad-cluster activity of Prop.~K, which depends on the constant \(C\) of H1, and \(I_p=\sigma(K_p)/K_p-1\), bounded by Robin's inequality.
 \begin{theorem}[Theorem R\(\sharp\)-mod v5, BGS-TRACE-325, conditional]
@@ -335,9 +339,9 @@ Assume the inputs H0, H1 and H5--H8 of Table~\ref{tab:lines-I-N-inputs} at \(p\)
 \[
 \frac{W'_{3p}}{m}\ge-4+\frac1m\sum_{\rho=(\pm2,8)}S_\rho B_p,\qquad S_\rho\ge c\,1.13287^m .
 \]
-Consequently, if \(B_p\ge\kappa>0\) for infinitely many primes \(p\ge p_{\mathrm{thr}}\), then \(W'_{3p}/m\to\infty\) and frozen \(R'\) is false along \(m=3p\).
+Consequently, if \(B_p\ge\kappa>0\) for an infinite subsequence of eligible primes \(p\ge p_{\mathrm{thr}}\) satisfying all the stated inputs, then \(W'_{3p}/m\to\infty\) along that subsequence and frozen \(R'\) is false there.
 \end{theorem}
-The label is [P mod inputs H0, H1, H5--H8]. The step that puts \(A^{\mathrm{KP}}_{\mathrm{bad}}\) in the exponent (\(\lvert\ln\Xi_{\mathrm{bad}}\rvert\le pS_0(a)\), the anchored Kotecký--Preiss corollary of Ueltschi 2004, Thm.~1, with background-renormalised activities) is [P-sketch]; referee lineN22 judged it correct and necessary. The theorem supersedes v4 (BGS-TRACE-299), whose \(B_p\) charged \(\delta\) alone. It uses BGS-TRACE-206 only for the frozen definition. \textbf{It is a reduction, not a refutation: frozen \(R'\) is not refuted.}
+The positive part is essential: a signed reverse-triangle lower bound \(\lvert1+X+Y\rvert\ge L_p\) implies \(\lvert1+X+Y\rvert\ge\max\{0,L_p\}\), but cannot be squared directly when \(L_p<0\). The label is [P mod inputs H0, H1, H5--H8]. The step that puts \(A^{\mathrm{KP}}_{\mathrm{bad}}\) in the exponent (\(\lvert\ln\Xi_{\mathrm{bad}}\rvert\le pS_0(a)\), the anchored Kotecký--Preiss corollary of Ueltschi 2004, Thm.~1, with background-renormalised activities) is [P-sketch]; referee lineN22 judged it correct and necessary. The theorem supersedes v4 (BGS-TRACE-299), whose \(B_p\) charged \(\delta\) alone. It uses BGS-TRACE-206 only for the frozen definition. \textbf{It is a reduction, not a refutation: frozen \(R'\) is not refuted.}
 
 \paragraph{Fresh coordinate-invariant certification of the true functional.}
 The true window scalar is independent of the approximate normalization

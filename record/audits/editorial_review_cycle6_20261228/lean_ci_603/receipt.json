@@ -1,0 +1,81 @@
+{
+  "schema": "bgs-exact-canonical-band-lean-receipt-v1",
+  "workflow_run": 52232330477,
+  "job_id": 161523011796,
+  "job_url": "https://github.com/ChurilovMaksim/BGS/actions/runs/52232330477/job/161523011796",
+  "head": "8a21a97c7353f1ec744088d571591d27605222c2",
+  "tested_merge": "b8d890955c6620c1530296638d506b54ab7fb6f7",
+  "tree": "b072b7441784c8262bc2859b36fedb8374f716fe",
+  "log_sha256": "ed1c88567120b071ccc2d102a029e8b26602b3d55c0987a497011318f7adc148",
+  "log_bytes": 764888,
+  "lake_jobs": 9410,
+  "built_project_modules": 704,
+  "source_sha256": {
+    "formalization/Bgs/NativeCanonicalBandStatement.lean": "3426b7967b024f17565b5fde7c4a50709d301cd573c93508f5aa4f9a2af0e3e1"
+  },
+  "module_build": [
+    {
+      "line": 3093,
+      "raw": "2026-12-28T05:45:14.0493009Z ⚠ [9226/9410] Built Bgs.NativeCanonicalBandStatement (27s)"
+    }
+  ],
+  "individual_axiom_disclosures": {
+    "weight_zero_left": [
+      {
+        "line": 3130,
+        "raw": "2026-12-28T05:45:14.0656299Z info: Bgs/NativeCanonicalBandStatement.lean:151:0: 'Bgs.NativeCanonicalBandStatement.weight_zero_left' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    ],
+    "weight_zero_right": [
+      {
+        "line": 3131,
+        "raw": "2026-12-28T05:45:14.0664103Z info: Bgs/NativeCanonicalBandStatement.lean:152:0: 'Bgs.NativeCanonicalBandStatement.weight_zero_right' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    ],
+    "cueBand_eq_weight_sum": [
+      {
+        "line": 3132,
+        "raw": "2026-12-28T05:45:14.0668626Z info: Bgs/NativeCanonicalBandStatement.lean:153:0: 'Bgs.NativeCanonicalBandStatement.cueBand_eq_weight_sum' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    ],
+    "weight_continuous": [
+      {
+        "line": 3133,
+        "raw": "2026-12-28T05:45:14.0670578Z info: Bgs/NativeCanonicalBandStatement.lean:154:0: 'Bgs.NativeCanonicalBandStatement.weight_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    ],
+    "weight_left": [
+      {
+        "line": 3134,
+        "raw": "2026-12-28T05:45:14.0674551Z info: Bgs/NativeCanonicalBandStatement.lean:155:0: 'Bgs.NativeCanonicalBandStatement.weight_left' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    ],
+    "weight_right": [
+      {
+        "line": 3135,
+        "raw": "2026-12-28T05:45:14.0683055Z info: Bgs/NativeCanonicalBandStatement.lean:156:0: 'Bgs.NativeCanonicalBandStatement.weight_right' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    ],
+    "weight_integral": [
+      {
+        "line": 3136,
+        "raw": "2026-12-28T05:45:14.0695536Z info: Bgs/NativeCanonicalBandStatement.lean:157:0: 'Bgs.NativeCanonicalBandStatement.weight_integral' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      }
+    ]
+  },
+  "module_linter_warnings": [
+    "2026-12-28T05:45:14.0515419Z warning: Bgs/NativeCanonicalBandStatement.lean:81:32: this tactic is never executed",
+    "2026-12-28T05:45:14.0537727Z warning: Bgs/NativeCanonicalBandStatement.lean:81:32: Unused tactic linter: `ring` does nothing",
+    "2026-12-28T05:45:14.0546853Z warning: Bgs/NativeCanonicalBandStatement.lean:125:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice",
+    "2026-12-28T05:45:14.0561362Z warning: Bgs/NativeCanonicalBandStatement.lean:126:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice",
+    "2026-12-28T05:45:14.0567620Z warning: Bgs/NativeCanonicalBandStatement.lean:126:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice",
+    "2026-12-28T05:45:14.0575851Z warning: Bgs/NativeCanonicalBandStatement.lean:126:63: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice",
+    "2026-12-28T05:45:14.0586300Z warning: Bgs/NativeCanonicalBandStatement.lean:143:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice",
+    "2026-12-28T05:45:14.0598328Z warning: Bgs/NativeCanonicalBandStatement.lean:144:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice",
+    "2026-12-28T05:45:14.0607347Z warning: Bgs/NativeCanonicalBandStatement.lean:144:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice",
+    "2026-12-28T05:45:14.0621211Z warning: Bgs/NativeCanonicalBandStatement.lean:144:63: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice",
+    "2026-12-28T05:45:14.0632538Z warning: Bgs/NativeCanonicalBandStatement.lean:126:8: Unused tactic linter: `(try funext x)` does nothing",
+    "2026-12-28T05:45:14.0645033Z warning: Bgs/NativeCanonicalBandStatement.lean:144:8: Unused tactic linter: `(try funext x)` does nothing"
+  ],
+  "scope": "Tested exact successful Lean job; seven auxiliary scalar weight/plateau/continuity/integral theorem names. canonicalTarget is open Prop; CUE expectation is supplied, not proved, and no full BGS result or newer module certified. Other CI checks remain separate."
+}

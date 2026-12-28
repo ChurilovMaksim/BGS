@@ -1,0 +1,148 @@
+{
+  "schema": "bgs-reviewed-partial-audit-dependency-v1",
+  "scope": "Explicit direct registry dependencies on claims with a partial historical independent audit, independently of the registry proof state. This ledger distinguishes fresh replacements, conditional implications, supplied arithmetic inputs and archived finite evidence; it does not certify unresolved raw inputs or promote proof status. New or changed edges or partial verdicts require scoped review.",
+  "partial_review_claims": {
+    "BGS-TRACE-1866": {
+      "verdict": "PARTIAL_NATIVE_HIGH_TAIL_PREMISE_UNPROVED",
+      "receipt": "record/audits/legacy_batch109_20261228/review_receipt.json"
+    },
+    "BGS-TRACE-307": {
+      "verdict": "PARTIAL_PROOF_AUDIT",
+      "receipt": "record/audits/legacy_batch99_20261227/review_receipt.json"
+    }
+  },
+  "edges": [
+    {
+      "claim": "BGS-TRACE-299",
+      "dependency": "BGS-TRACE-307",
+      "consumer_state": "conditional",
+      "dependency_state": "proved",
+      "classification": "conditional_historical_premise",
+      "scope": "R#-mod v4 is conditional on H0–H8 and the corrected positive-part full margin on the same infinite prime subsequence. H2 historically uses the CA-fp core bound with archival coordinate premise; neither regenerated invariant core nor arithmetic margin establishes every H, a refutation, or the literal original-map BGS limit.",
+      "reviews": [
+        "record/audits/editorial_review_cycle6_20261228/partial_dependency_review.md",
+        "record/audits/legacy_batch102_20261227/trace307-archival-status.md",
+        "record/audits/legacy_batch18_20261227/trace297303.md"
+      ]
+    },
+    {
+      "claim": "BGS-TRACE-301",
+      "dependency": "BGS-TRACE-307",
+      "consumer_state": "open",
+      "dependency_state": "proved",
+      "classification": "open_inherited_premise",
+      "scope": "The finite KP input uses C3 radii; the H1 tail j>12 and renormalized-activity/normalization/sketch premises remain unresolved. It stays open even when archived scalar sums pass; no complete KP/native theorem is inferred.",
+      "reviews": [
+        "record/audits/editorial_review_cycle6_20261228/partial_dependency_review.md",
+        "record/audits/legacy_batch102_20261227/trace307-archival-status.md",
+        "record/audits/legacy_batch18_20261227/trace297303.md"
+      ]
+    },
+    {
+      "claim": "BGS-TRACE-302",
+      "dependency": "BGS-TRACE-307",
+      "consumer_state": "proved",
+      "dependency_state": "proved",
+      "classification": "independent_fresh_replacement",
+      "scope": "H4 uses N21 two-sided true conversion and Lemma D^T, including the second-order projection term; fresh TRACE326/335 use equivalent exact operator and verified coordinates. It does not require byte identity of the old H2 vectors. Standing P+CA-fp inputs and bounds remain explicit.",
+      "reviews": [
+        "record/audits/editorial_review_cycle6_20261228/partial_dependency_review.md",
+        "record/audits/legacy_batch102_20261227/trace307-archival-status.md",
+        "record/audits/legacy_batch18_20261227/trace297303.md",
+        "record/audits/legacy_batch98_20261227/trace03110335-complete.md"
+      ]
+    },
+    {
+      "claim": "BGS-TRACE-318",
+      "dependency": "BGS-TRACE-307",
+      "consumer_state": "proved",
+      "dependency_state": "proved",
+      "classification": "arithmetic_input_only",
+      "scope": "Gas/Robin threshold is an implication for supplied delta <=5.14476e-7 (and separately 2.470e-6) under zero-tail/zero-additive idealization, n/h_p=1. The input is not established by the arithmetic calculation, and the proof is not invalidated by missing archived vectors.",
+      "reviews": [
+        "record/audits/editorial_review_cycle6_20261228/partial_dependency_review.md",
+        "record/audits/legacy_batch102_20261227/trace307-archival-status.md",
+        "record/audits/legacy_batch18_20261227/trace318325.md"
+      ]
+    },
+    {
+      "claim": "BGS-TRACE-321",
+      "dependency": "BGS-TRACE-307",
+      "consumer_state": "proved",
+      "dependency_state": "proved",
+      "classification": "archived_finite_evidence_only",
+      "scope": "5109 archived activity rows and upward shell sums were checked; 173 short rows comprise 96 distinct classes. The C3 radii themselves were not freshly rebuilt from all previous anchor vectors. Use outward rounded caps and identify this as archived [CA-fp] finite evidence, not true H4, tail or fresh full raw proof.",
+      "reviews": [
+        "record/audits/editorial_review_cycle6_20261228/partial_dependency_review.md",
+        "record/audits/legacy_batch102_20261227/trace307-archival-status.md",
+        "record/audits/legacy_batch18_20261227/trace318325.md"
+      ]
+    },
+    {
+      "claim": "BGS-TRACE-322",
+      "dependency": "BGS-TRACE-307",
+      "consumer_state": "proved",
+      "dependency_state": "proved",
+      "classification": "independent_fresh_replacement",
+      "scope": "The obsolete one-sided vector-chain estimate is not used as a proof; the stronger N21 TRACE335 two-sided bound 2.2102e-6 < 2.470e-6 supplies a scoped replacement with correct second-order term. No historical vector-byte identity claimed.",
+      "reviews": [
+        "record/audits/editorial_review_cycle6_20261228/partial_dependency_review.md",
+        "record/audits/legacy_batch102_20261227/trace307-archival-status.md",
+        "record/audits/legacy_batch18_20261227/trace318325.md",
+        "record/audits/legacy_batch98_20261227/trace03110335-complete.md"
+      ]
+    },
+    {
+      "claim": "BGS-TRACE-325",
+      "dependency": "BGS-TRACE-307",
+      "consumer_state": "conditional",
+      "dependency_state": "proved",
+      "classification": "conditional_historical_premise",
+      "scope": "R#-mod v5 remains conditional on H0, H1, H5–H8, correct background normalization and positive full B_p on the same infinite prime subsequence. Its H2 reference remains historical CA-fp; independent H4 replacement does not discharge those assumptions or raw archive gap.",
+      "reviews": [
+        "record/audits/editorial_review_cycle6_20261228/partial_dependency_review.md",
+        "record/audits/legacy_batch102_20261227/trace307-archival-status.md",
+        "record/audits/legacy_batch18_20261227/trace318325.md"
+      ]
+    },
+    {
+      "claim": "BGS-TRACE-326",
+      "dependency": "BGS-TRACE-307",
+      "consumer_state": "proved",
+      "dependency_state": "proved",
+      "classification": "independent_fresh_replacement",
+      "scope": "Full true-functional all-G bound was freshly evaluated with exact operator/verified equivalent coordinate witnesses (3660 jobs, 7320 windows) and full tail; historical H2 raw witness identity is not a premise. The exact mathematical CA-fp input model remains necessary.",
+      "reviews": [
+        "record/audits/editorial_review_cycle6_20261228/partial_dependency_review.md",
+        "record/audits/legacy_batch102_20261227/trace307-archival-status.md",
+        "record/audits/legacy_batch98_20261227/trace03110335-complete.md"
+      ]
+    },
+    {
+      "claim": "BGS-TRACE-331",
+      "dependency": "BGS-TRACE-307",
+      "consumer_state": "proved",
+      "dependency_state": "proved",
+      "classification": "archived_finite_evidence_only",
+      "scope": "Exact 20434 class/carry enumeration and rational stored scalar aggregation passed. Inherited C3 boxes were not freshly regenerated and H4 was not run per shell. This is finite j<=14 core only; it gives no H1 tail j>14.",
+      "reviews": [
+        "record/audits/editorial_review_cycle6_20261228/partial_dependency_review.md",
+        "record/audits/legacy_batch102_20261227/trace307-archival-status.md",
+        "record/audits/legacy_batch19_20261227/trace326332.md"
+      ]
+    },
+    {
+      "claim": "BGS-TRACE-335",
+      "dependency": "BGS-TRACE-307",
+      "consumer_state": "proved",
+      "dependency_state": "proved",
+      "classification": "independent_fresh_replacement",
+      "scope": "Fresh two-sided true-vector conversion with equivalent verified witnesses, both projection errors and second-order term covers 1560+2100 jobs. Does not rely on identity of historical H2 coordinates; it remains a certified P+CA-fp finite bound, not a native spectral-statistics result.",
+      "reviews": [
+        "record/audits/editorial_review_cycle6_20261228/partial_dependency_review.md",
+        "record/audits/legacy_batch102_20261227/trace307-archival-status.md",
+        "record/audits/legacy_batch98_20261227/trace03110335-complete.md"
+      ]
+    }
+  ]
+}

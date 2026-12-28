@@ -350,6 +350,44 @@ def audit_nonproved_dependency_edges(claims: dict[str, dict]) -> None:
         changed = sorted(k for k in observed.keys() & reviewed.keys() if observed[k] != reviewed[k])
         fail(f"nonproved dependency edges need scoped review: missing={missing}, stale={stale}, changed={changed}")
 
+def audit_partial_review_dependency_edges(claims: dict[str, dict], partial: dict[str, dict]) -> None:
+    """Keep archived partial-audit dependencies distinct from registry proof state.
+
+    An explicitly classified edge is still not an independent mathematical proof.
+    Even a currently open/conditional consumer must not silently lose its scope.
+    """
+    data = load(ROOT / "record/reviewed_partial_audit_dependencies.json")
+    if data.get("schema") != "bgs-reviewed-partial-audit-dependency-v1" or not data.get("scope"):
+        fail("partial-audit dependency review schema/scope invalid")
+    if data.get("partial_review_claims") != partial:
+        fail("partial-audit claim census changed; review its dependencies explicitly")
+    observed = {(row["id"], dep): (row["state"], claims[dep]["state"])
+                for row in claims.values() for dep in row.get("dependencies", [])
+                if dep in partial}
+    reviewed = {}
+    allowed = {"conditional_historical_premise", "open_inherited_premise",
+               "independent_fresh_replacement", "arithmetic_input_only",
+               "archived_finite_evidence_only"}
+    for row in data.get("edges", []):
+        edge = (row.get("claim"), row.get("dependency"))
+        if edge in reviewed:
+            fail(f"duplicate partial-audit dependency review: {edge}")
+        if row.get("classification") not in allowed or not isinstance(row.get("scope"), str) or not row["scope"].strip():
+            fail(f"missing explicit partial-audit dependency classification/scope: {edge}")
+        reviews = row.get("reviews")
+        if not isinstance(reviews, list) or not reviews or any(not isinstance(rel, str) for rel in reviews):
+            fail(f"missing partial-audit dependency review sources: {edge}")
+        for rel in reviews:
+            require_path(rel)
+            if not (ROOT / rel).is_file():
+                fail(f"partial-audit dependency review source is not a file: {rel}")
+        reviewed[edge] = (row.get("consumer_state"), row.get("dependency_state"))
+    if reviewed != observed:
+        missing = sorted(observed.keys() - reviewed.keys())
+        stale = sorted(reviewed.keys() - observed.keys())
+        changed = sorted(k for k in observed.keys() & reviewed.keys() if observed[k] != reviewed[k])
+        fail(f"partial-audit dependency edges need scoped review: missing={missing}, stale={stale}, changed={changed}")
+
 def audit_papers(claims_by_id: dict[str, dict], claim_ids: set[str], external_ids: set[str]) -> None:
     if not PAPERS.is_dir():
         fail("papers/ is missing")
@@ -595,6 +633,7 @@ def main() -> int:
     issues = reviewed_snapshot_issues(legacy)
     if any(issues.values()):
         fail("historical audited claim source/contract drift: " + json.dumps(issues, ensure_ascii=False))
+    audit_partial_review_dependency_edges(claims, legacy["partial_review_claims"])
     print(
         f"scientific-registry-audit: OK "
         f"({len(claim_ids)} claims, {len(external_ids)} external dependencies)"

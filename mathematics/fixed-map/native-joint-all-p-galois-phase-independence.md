@@ -6,7 +6,7 @@
 
 Take N=41^n, n≥1, the native zero-character centered kick A, bare M and physical pin U(s)=exp(isA)M. For g∈(Z/N)^× apply the genuine cyclotomic substitution ζ_N↦ζ_N^g (fixing i) to the algebraic scores and bare as in TRACE1745, and optionally the momentum half-character shift a=(0,1/2), whose carrier sign is (−1)^ℓ (ℓ hop). Write U_j(s) for the actual family of 2φ(N) distinct combined members, including the original U_0. Use a joint algebraic phase torus with all actual kick frequencies, rational basis and denominators cleared, and base field K=Qbar(X_1,…,X_r). Let L_j be their secular splitting fields. The original L_0 has S_N group (TRACE1743, full symmetric wall); each alternative has S_N as well by the same literal wall argument with the conjugated kick, and the momentum-half case checked below where needed.
 
-**Theorem.** For every nonzero real algebraic s_0 and every finite selection of distinct other members (excluding U_0), if an integer charge vector u_0 on the original eigenvalues is nonconstant, the product over all selected matrices
+**Theorem.** For every nonzero real algebraic s_0 and every finite selection of distinct other members (excluding U_0), if an integer charge vector u_0 on the original eigenvalues is nonconstant, the product over the original and the selected other members (so j includes 0)
 
     Π_j Π_i λ_{j,i}(s_0)^{u_{j,i}}
 

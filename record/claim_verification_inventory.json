@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "a245f4c3f423c292f01f08d3bbc814eb423248f1",
+  "source_blob_sha": "8e105d6ce1c1266b71f5400bfcabe39df0d0be22",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -17385,7 +17385,7 @@
     },
     {
       "id": "BGS-TRACE-321",
-      "title": "Line N15 [CA-fp]: A_bad finite part j <= 12 = 2.031569e-6 at g0 = 4 (c3 radii) and short types sum |w| = 9.970e-7 (173 rows incl. alpha = 4)",
+      "title": "Line N15 [CA-fp]: finite part A_bad for j <= 12 bounded by 2.031570e-6 at g0 = 4 (c3 radii); distinct short-type sum |w| <= 9.971e-7 (96 classes among 173 rows incl. alpha = 4)",
       "state": "proved",
       "methods": [
         "computer_certificate",
@@ -17415,7 +17415,7 @@
       ],
       "formalization": [],
       "ledger_status": "COMPUTER-ASSISTED [CA-fp] + INDEPENDENT REFEREE AUDIT (computations/verification/lineN14/referee/REPORT.md; N13b/N14b READY AFTER MINOR FIXES; N14 READY AFTER F14.1, CLOSED BY lineN15) + INDEPENDENT REFEREE AUDIT (computations/verification/lineN16/referee/REPORT.md; FINAL PASS: N16 READY AFTER MINOR FIXES N16-1..4; N18b READY AFTER R1 (robin() FIX, N19b); THEOREM_DRAFT_v3 GO ONCE EDITS E1-E7 ARE MADE, APPLIED IN THEOREM_DRAFT_v4); INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
-      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v3 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [CA-fp] (N15 a_cert3.py; N14). Referee: lineN14 spot check; c3-radii method lineN15 section 1a; lineN16 section 1e re-ran 10 classes across j = 0..12 bit-identical, absw_up >= absw_float in all 5109 rows, core total j <= 12 = 2.0315690546e-6. Independent 2026-12-27 review: All activity rows and shell sums correct with upward caps; archived records not full anchor rebuild.",
+      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v3 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [CA-fp] (N15 a_cert3.py; N14). Referee: lineN14 spot check; c3-radii method lineN15 section 1a; lineN16 section 1e re-ran 10 classes across j = 0..12 bit-identical, absw_up >= absw_float in all 5109 rows, core total from archived bounds is approximately 2.0315690546338033e-6, strictly below 2.031570e-6. The stored distinct short-class upper sum is 9.970370979372785e-7, strictly below 9.971e-7; 173 genuine rows represent 96 distinct classes. The original shorter decimals are rounded displays, not strict upper bounds. Independent 2026-12-27 review: All activity rows and shell sums correct with upward caps; archived records not full anchor rebuild.",
       "spof": "single_verifier_implementation_only",
       "spof_detail": "All activity rows and shell sums correct with upward caps; archived records not full anchor rebuild.",
       "other_weaknesses": [],

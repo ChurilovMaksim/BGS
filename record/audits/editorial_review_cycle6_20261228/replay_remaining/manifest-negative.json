@@ -1,0 +1,22 @@
+[
+  {
+    "case": "omitted_script",
+    "exit": 1,
+    "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/c12a6acdc42e/cycle6-snapshot/computations/verification/run_curated_legacy_light.py\", line 61, in <module>\n    raise SystemExit(main())\n                     ^^^^^^\n  File \"/workspace/scratch/c12a6acdc42e/cycle6-snapshot/computations/verification/run_curated_legacy_light.py\", line 44, in main\n    raise ValueError('Replay selection or code hashes changed: review the explicit allowlist before executing')\nValueError: Replay selection or code hashes changed: review the explicit allowlist before executing\n"
+  },
+  {
+    "case": "wrong_receipt_digest",
+    "exit": 1,
+    "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/c12a6acdc42e/cycle6-snapshot/computations/verification/run_curated_legacy_light.py\", line 61, in <module>\n    raise SystemExit(main())\n                     ^^^^^^\n  File \"/workspace/scratch/c12a6acdc42e/cycle6-snapshot/computations/verification/run_curated_legacy_light.py\", line 34, in main\n    raise ValueError(f'Historical receipt changed: {name}')\nValueError: Historical receipt changed: record/audits/legacy_batch108_20261228/review_receipt.json\n"
+  },
+  {
+    "case": "wrong_code_digest",
+    "exit": 1,
+    "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/c12a6acdc42e/cycle6-snapshot/computations/verification/run_curated_legacy_light.py\", line 61, in <module>\n    raise SystemExit(main())\n                     ^^^^^^\n  File \"/workspace/scratch/c12a6acdc42e/cycle6-snapshot/computations/verification/run_curated_legacy_light.py\", line 44, in main\n    raise ValueError('Replay selection or code hashes changed: review the explicit allowlist before executing')\nValueError: Replay selection or code hashes changed: review the explicit allowlist before executing\n"
+  },
+  {
+    "case": "unknown_explicit_claim",
+    "exit": 1,
+    "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/c12a6acdc42e/cycle6-snapshot/computations/verification/run_curated_legacy_light.py\", line 61, in <module>\n    raise SystemExit(main())\n                     ^^^^^^\n  File \"/workspace/scratch/c12a6acdc42e/cycle6-snapshot/computations/verification/run_curated_legacy_light.py\", line 41, in main\n    selected = subprocess.run(argv+['--list'], cwd=ROOT, env=env, check=True, capture_output=True, text=True)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python', '/workspace/scratch/c12a6acdc42e/cycle6-snapshot/computations/verification/legacy_receipt_replay.py', '--timeout', '120', '--claim', 'BGS-TRACE-1526', '--claim', 'BGS-TRACE-1533', '--claim', 'BGS-TRACE-1539', '--claim', 'BGS-TRACE-1542', '--claim', 'BGS-TRACE-1594', '--claim', 'BGS-TRACE-1603', '--claim', 'BGS-TRACE-1612', '--claim', 'BGS-TRACE-1700', '--claim', 'BGS-TRACE-1721', '--claim', 'BGS-TRACE-1740', '--claim', 'BGS-TRACE-1760', '--claim', 'BGS-TRACE-1773', '--claim', 'BGS-TRACE-1782', '--claim', 'BGS-TRACE-1791', '--claim', 'BGS-TRACE-1800', '--claim', 'BGS-TRACE-1809', '--claim', 'BGS-TRACE-1818', '--claim', 'BGS-TRACE-1827', '--claim', 'BGS-TRACE-1836', '--claim', 'BGS-TRACE-1845', '--claim', 'BGS-TRACE-1854', '--claim', 'BGS-TRACE-1863', '--claim', 'BGS-TRACE-1876', '--claim', 'BGS-TRACE-NOT-A-REAL-ID', '--list']' returned non-zero exit status 2.\n"
+  }
+]
