@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1982 registered claims; latest TRACE: BGS-TRACE-2045.**
-Proved at stated scope: 1911; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**1997 registered claims; latest TRACE: BGS-TRACE-2060.**
+Proved at stated scope: 1926; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
-| [BGS-TRACE-2045](mathematics/fixed-map/native_all_tower_joint_projective_charge_independence.md) | Joint full-tower projective spectral charge independence across arbitrary distinct tower dimensions | proved |
-| [BGS-TRACE-2044](mathematics/fixed-map/native_unitarity_consistent_phase_completion_obstruction.md) | Exact unitarity-consistent phase completion obstruction with literal logarithmic prefix, determinant and physical sidebands | proved |
-| [BGS-TRACE-2043](mathematics/fixed-map/native_fixed_alphabet_adjacent_offset_quantum_gap.md) | Actual adjacent-offset augmented finite-alphabet quantum gap and microscopic obstruction for the original triple | proved |
-| [BGS-TRACE-2042](mathematics/fixed-map/native_pressure_disk_open_resonance_universality.md) | Unconditional determinantal law of genuine prepared open resonances inside a pressure disk, enhanced by the native longer trace prefix | proved |
-| [BGS-TRACE-2041](mathematics/fixed-map/native_broad_difference_phase_circulation_escape.md) | Exact logarithmic mixed-sign broad difference escape for every moving center by native phase circulation | proved |
-| [BGS-TRACE-2040](mathematics/fixed-map/native_all_degree_translation_group_rigidity.md) | Actual all-order translation-conjugacy Hamiltonian generation, partition classification and exact-character quantum macroloss | proved |
-| [BGS-TRACE-2039](mathematics/fixed-map/native_short_record_polynomial_degree.md) | Optimal universal polynomial degree for canonical energy estimation from short physical cross-return records | proved |
-| [BGS-TRACE-2038](mathematics/fixed-map/native_prepared_open_resonance_all_moment_anticrowding.md) | Unconditional all-moment anticrowding of actual prepared fixed-rank open resonances in positive Planck width strips | proved |
-| [BGS-TRACE-2037](mathematics/fixed-map/native_seven_letter_third_observer_restoration.md) | Seven-letter identity component and third-observer restoration; general odd resonant Jacobi block theorem | proved |
-| [BGS-TRACE-2036](mathematics/fixed-map/native_reversible_one_port_complex_resonance_law.md) | A single true one-port complex resonance process is an equivalent reversible criterion for the marked sine law | proved |
-| [BGS-TRACE-2035](mathematics/fixed-map/native_short_clock_phase_krylov_spectral_recovery.md) | Stable all-spectrum block Krylov recovery from logarithmic or sub-Ehrenfest clocks using physical phases or independent native closed probes | proved |
-| [BGS-TRACE-2034](mathematics/fixed-map/native_critical_jet_induced_symbol_strong_limit.md) | Critical coupling jets: induced strong operator limits with phase-space observables | proved |
-| [BGS-TRACE-2033](mathematics/fixed-map/native_polylog_cross_block_all_spectrum_recovery.md) | Unconditional polylogarithmic-clock recovery of the complete actual spectrum from independent physical probe states | proved |
-| [BGS-TRACE-2032](mathematics/fixed-map/native_amenable_jet_strong_norm_limit.md) | Strong operator norm and spectral limits on every noncritical amenable coupling jet window | proved |
-| [BGS-TRACE-2031](mathematics/fixed-map/native_prepared_opening_energy_calibration.md) | True prepared open compression carries the entire anomalous pair energy: fixed apertures and Poisson depth doubling | proved |
-| [BGS-TRACE-2030](mathematics/fixed-map/native_block_global_factorial_crowding_alternative.md) | Sub-Heisenberg block data give a global factorial-crowding or all-spectrum recovery alternative | proved |
+| [BGS-TRACE-2060](mathematics/fixed-map/native_full_vector_closed_history_logarithmic_design.md) | Logarithmic-clock balanced design for exact native closed full-vector Weyl histories and multiple gauge anchors | proved |
+| [BGS-TRACE-2059](mathematics/fixed-map/native_fixed_integer_weight_one_axis_gap_candidate.md) | Uniform native one-axis quantum exact-character gap for arbitrary fixed nonzero integer weights | proved |
+| [BGS-TRACE-2058](mathematics/fixed-map/native_mixed_one_axis_character_gap_candidate.md) | Actual mixed-tape-sign one-axis constant quantum gap via literal second-jet phase splitting | proved |
+| [BGS-TRACE-2057](mathematics/fixed-map/native_full_character_history_signed_autocorrelation.md) | Actual complete signed history autocorrelations and exponential absolute mass cancellation on Heisenberg windows | proved |
+| [BGS-TRACE-2056](mathematics/fixed-map/native_adjacent_offset_constant_gap_and_quadratic_log_pulse.md) | Constant actual augmented residual-alphabet quantum gap and quadratic-logarithmic exact closed pulse, with weighted polynomial three-observer upgrade | proved |
+| [BGS-TRACE-2055](mathematics/fixed-map/general_symplectic_torus_exact_character_gap.md) | General symplectic torus exact-character quantum gap criterion in arbitrary fixed dimension with explicit Fourier anchor families | proved |
+| [BGS-TRACE-2054](mathematics/fixed-map/native_bounded_cardinality_coherent_character_macro_pairing.md) | Bounded-cardinality coherent character unions: all-degree macroscopic pairing support and arbitrarily many exact unit rescue directions | proved |
+| [BGS-TRACE-2053](mathematics/fixed-map/native_one_axis_quantum_character_uniform_gap_and_logarithmic_bridge.md) | Uniform actual one-axis exact-character quantum gap and scalar logarithmic closed-history design | proved |
+| [BGS-TRACE-2052](mathematics/fixed-map/native_mixed_tape_exact_character_uniform_quantum_gap.md) | Constant actual mixed-tape-sign exact-character gap by independent shore Hamiltonian groups | proved |
+| [BGS-TRACE-2051](mathematics/fixed-map/native_unavoidable_distinct_charge_heisenberg_near_resonances.md) | Unavoidable all-distinct nonstationary charge crowds and absolute Heisenberg-window obstruction | proved |
+| [BGS-TRACE-2050](mathematics/fixed-map/native_all_tower_joint_full_secular_disjointness.md) | Full direct product of secular symmetric groups and collective splitting-field disjointness for arbitrary algebraic coupling profiles | proved |
+| [BGS-TRACE-2049](mathematics/fixed-map/native_all_degree_quantum_exact_character_permutation_complement_gap.md) | Uniform positive one-step native exact-character quantum gap on the full permutation complement by sublinear chord angular transport | proved |
+| [BGS-TRACE-2048](mathematics/fixed-map/native_exact_total_character_quantum_uniform_log_gap.md) | Uniform one-step actual balanced quantum exact-total-character logarithmic gap on the full permutation complement | proved |
+| [BGS-TRACE-2047](mathematics/fixed-map/native_classical_all_degree_total_character_uniform_gap.md) | Uniform classical all-order total-character gap for the two actual translation groups by blow-up and compact averaging | proved |
+| [BGS-TRACE-2046](mathematics/fixed-map/native_adjacent_binary_polylog_closed_mark_design.md) | True exact-closure native polylogarithmic balanced quantum design using adjacent binary marks | proved |
+| [BGS-TRACE-2045](mathematics/fixed-map/native_all_tower_joint_projective_charge_independence.md) | Exact joint mixed charge-degree orbit formula and an alternative all-level projective independence proof | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

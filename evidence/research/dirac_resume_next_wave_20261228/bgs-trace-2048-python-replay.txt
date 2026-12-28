@@ -1,0 +1,14 @@
+Command: python -B computations/verification/verify_native_exact_total_character_gap.py
+Source SHA256: 20961243785d59aaf61bb89deb5d921eea59771b0c04396a6fd948e5c2fafa1b
+Python: 3.13.5
+Exit: 0
+PASS 33735 exact root-of-unity one-dimensional grid alias cases, both-axis wrapped polynomial checks.
+PASS N=5: exact r=2 raw transfer, zero-block physical permutation span, complement norm=0.99931313, sampled nonzero block norm<=0.72205270.
+PASS N=9: exact r=2 raw transfer, zero-block physical permutation span, complement norm=0.99975470, sampled nonzero block norm<=0.63801456.
+PASS N=11: exact r=2 raw transfer, zero-block physical permutation span, complement norm=0.99994421, sampled nonzero block norm<=0.54659220.
+PASS coherent broad block counterexample; no inference to wide-aperture norm.
+Scope: finite kernels and moderate native strength only, not a proof of BGS.
+
+
+Optimized -O refused: exit 1
+Optimized -OO refused: exit 1

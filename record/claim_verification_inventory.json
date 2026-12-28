@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "e266762b72988704d79e7fdea44ee897d5a71bbd",
+  "source_blob_sha": "5d4d7a3104004f394d26fdcdf61995b970a9155e",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -77836,16 +77836,17 @@
     },
     {
       "id": "BGS-TRACE-2045",
-      "title": "Joint full-tower projective spectral charge independence across arbitrary distinct tower dimensions",
+      "title": "Exact joint mixed charge-degree orbit formula and an alternative all-level projective independence proof",
       "state": "proved",
       "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
-      "boundary": "On every finite bundle of distinct tower dimensions, all joint algebraic spectral charge relations are blockwise constant, no lacunarity or degree restriction. Joint alternating-factor isolation and exact mixed-degree orbit count with sign-subgroup factor; full product for blocks with repeat entries. Late fixed-dimensional common-clock projective Haar only; no uniform onset, canonical limit, or BGS.",
+      "boundary": "On every finite bundle of distinct tower dimensions at fixed pin, isolate alternating factors and compute exact mixed charge degree with projected sign-subgroup factor (full product for blocks with repeat entries). The all-level spectral charge nonrelations and late product Haar are prior TRACE1474; TRACE1475 extends to common 41-adic fractional valuation classes. No claim of novelty of those conclusions, no uniform onset, canonical limit, or BGS.",
       "evidence": [
         "evidence/research/dirac_resume_wave_20261228/MANIFEST.json",
         "evidence/research/dirac_resume_wave_20261228/bgs-trace-2045-independent-review.md",
         "evidence/research/dirac_resume_wave_20261228/bgs-trace-2045-python-replay.txt",
         "evidence/research/dirac_resume_wave_20261228/bgs-trace-2045-lean-replay.txt",
-        "evidence/research/dirac_resume_wave_20261228/bgs-trace-2045-independent_2045_orbit_check-replay.txt"
+        "evidence/research/dirac_resume_wave_20261228/bgs-trace-2045-independent_2045_orbit_check-replay.txt",
+        "record/audits/20261228_trace2045_priority_correction/README.md"
       ],
       "verifiers": [
         "computations/verification/verify_all_tower_joint_projective_charge_independence.py",
@@ -77855,8 +77856,593 @@
         "formalization/Bgs/AllTowerJointChargeFinite.lean"
       ],
       "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2046",
+      "title": "True exact-closure native polylogarithmic balanced quantum design using adjacent binary marks",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "At each fixed prescribed degree and sufficiently large fixed K, the actual adjacent binary-augmented native high mark chronology has c_r/log² N balanced complement contraction; exact full mod N closure via binary recurrence Fourier. With K_N dividing N and diverging arbitrarily slowly and d=ceil(log^4 N), fixed all-degree balanced design errors superpolynomial and true conditioned pulse trace moments Gaussian. Fixed K need not serve all degrees at once. Actual U unchanged but preparation random; no fixed-pin microscopic law.",
+      "evidence": [
+        "evidence/research/dirac_resume_next_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_next_wave_20261228/bgs-trace-2046-independent-review.md",
+        "evidence/research/dirac_resume_next_wave_20261228/bgs-trace-2046-python-replay.txt",
+        "evidence/research/dirac_resume_next_wave_20261228/bgs-trace-2046-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_binary_closed_design.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBinaryClosureFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2047",
+      "title": "Uniform classical all-order total-character gap for the two actual translation groups by blow-up and compact averaging",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Actual two diagonal translation averaging groups on any fixed finite configuration space: uniform strict classical mean-zero contraction for arbitrary moving source and target total characters. Derived finite-word group spans all Hamiltonian flows; angular collision blow-up excludes boundary mass, compact local averaging excludes noncolliding weak-null mass. Abstract smooth symplectic criterion; no quantum high-frequency transfer asserted.",
+      "evidence": [
+        "evidence/research/dirac_resume_next_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_next_wave_20261228/bgs-trace-2047-independent-review.md",
+        "evidence/research/dirac_resume_next_wave_20261228/bgs-trace-2047-python-replay.txt",
+        "evidence/research/dirac_resume_next_wave_20261228/bgs-trace-2047-lean-replay.txt",
+        "evidence/research/dirac_resume_next_wave_20261228/bgs-trace-2047-verify_2047_independent_angular_lift-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_classical_total_character_gap.py",
+        "computations/verification/verify_2047_independent_angular_lift.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeClassicalTotalCharacterGapFinite.lean"
+      ],
+      "receipt_counts": {
         "evidence": 5,
         "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2048",
+      "title": "Uniform one-step actual balanced quantum exact-total-character logarithmic gap on the full permutation complement",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "At every fixed balanced degree, all exact total-character input and output blocks of the actual one free step have uniform deficit at least c_r/log² N on permutation complement, even centers arbitrarily close to zero. Centered character alias control and scaled capped-log argument; exact block calendars contract without augmented observations. Not a coherent union or broad-band quantum gap, no canonical signed evaluation.",
+      "evidence": [
+        "evidence/research/dirac_resume_next_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_next_wave_20261228/bgs-trace-2048-independent-review.md",
+        "evidence/research/dirac_resume_next_wave_20261228/bgs-trace-2048-python-replay.txt",
+        "evidence/research/dirac_resume_next_wave_20261228/bgs-trace-2048-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_exact_total_character_gap.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeExactTotalCharacterGapFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2049",
+      "title": "Uniform positive one-step native exact-character quantum gap on the full permutation complement by sublinear chord angular transport",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "For all odd N tending to infinity and every fixed balanced degree, all actual one-step exact total-character blocks have uniform positive norm deficit on permutation complement, including zero and arbitrarily shrinking centers. Exact reduced opposite-sign pair density, bounded-label trace-class limit, uniform scaled sine Egorov across full sublinear chord scales, dyadic slow cutoff angular invariance and exact pair stripping. No explicit constant/rate, broad/coherent union gap, signed canonical evaluation or BGS.",
+      "evidence": [
+        "evidence/research/dirac_resume_final_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_final_wave_20261228/bgs-trace-2049-independent-review.md",
+        "evidence/research/dirac_resume_final_wave_20261228/bgs-trace-2049-python-replay.txt",
+        "evidence/research/dirac_resume_final_wave_20261228/bgs-trace-2049-lean-replay.txt",
+        "evidence/research/dirac_resume_final_wave_20261228/bgs-trace-2049-NativeOrderZeroSublinearChordFinite-lean-replay.txt",
+        "evidence/research/dirac_resume_final_wave_20261228/bgs-trace-2049-verify_2049_independent_scaled_assembly-replay.txt",
+        "evidence/research/dirac_resume_final_wave_20261228/bgs-trace-2049-verify_order_zero_sublinear_chord-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_quantum_exact_character_complement_gap.py",
+        "computations/verification/verify_2049_independent_scaled_assembly.py",
+        "computations/verification/verify_order_zero_sublinear_chord.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeQuantumExactCharacterGapFinite.lean",
+        "formalization/Bgs/NativeOrderZeroSublinearChordFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 3,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2050",
+      "title": "Full direct product of secular symmetric groups and collective splitting-field disjointness for arbitrary algebraic coupling profiles",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "For any finite bundle of distinct tower dimensions at independently chosen nonzero real algebraic coupling, full joint secular Galois group equals product S_N over common exponential base field; collective splitting-fields linearly disjoint, exact mixed charge degree product of all multinomials. Private-wall count avoids every lower pair hyperplane; pure transposition, separated lower secular scales. Prior all-level independence at literal pin and common valuation class explicitly credited TRACE1474/75; no unrestricted scalar aggregate algebraic independence or clock-window rate.",
+      "evidence": [
+        "evidence/research/dirac_resume_final_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_final_wave_20261228/bgs-trace-2050-independent-review.md",
+        "evidence/research/dirac_resume_final_wave_20261228/bgs-trace-2050-python-replay.txt",
+        "evidence/research/dirac_resume_final_wave_20261228/bgs-trace-2050-lean-replay.txt",
+        "evidence/research/dirac_resume_final_wave_20261228/bgs-trace-2050-verify_2045_full_secular_independent-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_all_tower_joint_full_secular_disjointness.py",
+        "computations/verification/verify_2045_full_secular_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/AllTowerFullSecularFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2051",
+      "title": "Unavoidable all-distinct nonstationary charge crowds and absolute Heisenberg-window obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Every circular N-label spectrum and fixed k>=2 has at least c N^{2k-1} ordered all-distinct balanced near-charge tuples at scale a/N; exponent universally sharp. Literal algebraic spectra yield genuinely nonstationary tensor rank and normalization N^-k absolute late-character error at least c N^{k-1} on every nonnegative normalized width-AN translated clock window. At positive original band near-class signed real contribution positive, boundedness forces signed cancellation far. No k=1 or actual signed canonical evaluation.",
+      "evidence": [
+        "evidence/research/dirac_resume_final_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_final_wave_20261228/bgs-trace-2051-independent-review.md",
+        "evidence/research/dirac_resume_final_wave_20261228/bgs-trace-2051-python-replay.txt",
+        "evidence/research/dirac_resume_final_wave_20261228/bgs-trace-2051-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_unavoidable_distinct_charge_near_resonances.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/UnavoidableDistinctChargeFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2052",
+      "title": "Constant actual mixed-tape-sign exact-character gap by independent shore Hamiltonian groups",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "For fixed numbers of positive and negative tapes, simultaneous opposite 2D translation characters and the same actual native free step have uniform constant gap away from sign-preserving permutations for every exact source/target character. Three-mode actual complex phase mismatch isolates the two independent Hamiltonian groups, followed by same-shore scalar stripping. Exponential exact calendar leakage; no coherent broad difference sum or pinned signed limit.",
+      "evidence": [
+        "evidence/research/dirac_resume_fourth_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_fourth_wave_20261228/bgs-trace-2052-independent-review.md",
+        "evidence/research/dirac_resume_fourth_wave_20261228/bgs-trace-2052-python-replay.txt",
+        "evidence/research/dirac_resume_fourth_wave_20261228/bgs-trace-2052-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_mixed_tape_exact_character_gap.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMixedTapeCharacterGapFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2053",
+      "title": "Uniform actual one-axis exact-character quantum gap and scalar logarithmic closed-history design",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Every fixed balanced degree with either physical axis: uniform positive deficit for genuine one-axis exact-character input/output blocks on permutation complement. Group averaged shear straightening and literal Fourier unimodular anchors; arbitrary reduced mixed-state sublinear chord rigidity. Uniform scalar native mark exact full modular closure with prescribed anchors: logarithmic time for any fixed inverse-polynomial moment precision and superpoly when d/log N diverges. No coherent aggregation or unmarked BGS.",
+      "evidence": [
+        "evidence/research/dirac_resume_fourth_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_fourth_wave_20261228/bgs-trace-2053-independent-review.md",
+        "evidence/research/dirac_resume_fourth_wave_20261228/bgs-trace-2053-python-replay.txt",
+        "evidence/research/dirac_resume_fourth_wave_20261228/bgs-trace-2053-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_one_axis_gap_and_closed_bridge.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeOneAxisGapCalendarFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2054",
+      "title": "Bounded-cardinality coherent character unions: all-degree macroscopic pairing support and arbitrarily many exact unit rescue directions",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Coherent input/output unions of any fixed number of exact characters, arbitrary bandwidth diameter: almost-lossless Husimi support on balanced pairing via finite translation difference spectra, macro gap if every input or every output center separated from zero. In contrast actual centered generator powers and bare conjugation give arbitrarily many exact unit singular directions in fixed finite character unions on permutation complement, any coupling, one step. No long-word coherent unit counterexample or quantitative full broad gap.",
+      "evidence": [
+        "evidence/research/dirac_resume_fourth_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_fourth_wave_20261228/bgs-trace-2054-independent-review.md",
+        "evidence/research/dirac_resume_fourth_wave_20261228/bgs-trace-2054-python-replay.txt",
+        "evidence/research/dirac_resume_fourth_wave_20261228/bgs-trace-2054-lean-replay.txt",
+        "evidence/research/dirac_resume_fourth_wave_20261228/bgs-trace-2054-verify_coherent_unit_rescue-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_bounded_cardinality_macro_pairing.py",
+        "computations/verification/verify_coherent_unit_rescue.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBoundedCardinalityMacroFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2055",
+      "title": "General symplectic torus exact-character quantum gap criterion in arbitrary fixed dimension with explicit Fourier anchor families",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "For standard quantized symplectic tori of any fixed dimension and finite products of fixed finite-Fourier Hamiltonian kicks and exactly covariant metaplectics, smooth Hamiltonian generation of translations and F-conjugates implies uniform quantum exact-character block gap outside permutation sector for every fixed degree. Explicit sufficient small fixed nonzero kick Fourier anchors q_i,p_i,q1+q_i; independent-plane spectator true unit-character counterexample outside condition. No uniformity growing dimension/degree or coherent broad sum, no spectral BGS.",
+      "evidence": [
+        "evidence/research/dirac_resume_fourth_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_fourth_wave_20261228/bgs-trace-2055-independent-review.md",
+        "evidence/research/dirac_resume_fourth_wave_20261228/bgs-trace-2055-python-replay.txt",
+        "evidence/research/dirac_resume_fourth_wave_20261228/bgs-trace-2055-lean-replay.txt",
+        "evidence/research/dirac_resume_fourth_wave_20261228/bgs-trace-2055-verify_2055_independent_highdim_bridge-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_general_symplectic_torus_exact_character_gap.py",
+        "computations/verification/verify_2055_independent_highdim_bridge.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/GeneralSymplecticTorusGapFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2056",
+      "title": "Constant actual augmented residual-alphabet quantum gap and quadratic-logarithmic exact closed pulse, with weighted polynomial three-observer upgrade",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Uniform constant four-observer gap at each fixed degree for every sufficiently large allowed fixed K, arbitrary affine residues and offsets. Angular arbitrary-density rigidity with exact pair stripping replaces log-distance rate. Genuine binary-mark exact modulus-N closure at C log² N with relative normalization o(1) and superpolynomial fixed-degree balanced moment error when K_N diverges arbitrarily slowly. Separate original polynomial residual three-observer constant gap for fixed arbitrary integer weights under TRACE1999 hypotheses. No plain fixed-K triple, subpolynomial echo or passive BGS.",
+      "evidence": [
+        "evidence/research/dirac_resume_last_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_last_wave_20261228/bgs-trace-2056-independent-review.md",
+        "evidence/research/dirac_resume_last_wave_20261228/bgs-trace-2056-python-replay.txt",
+        "evidence/research/dirac_resume_last_wave_20261228/bgs-trace-2056-lean-replay.txt",
+        "evidence/research/dirac_resume_last_wave_20261228/bgs-trace-2056-verify_2056_independent-replay.txt",
+        "evidence/research/dirac_resume_last_wave_20261228/bgs-trace-2056-verify_weighted_constant_gap_companion-replay.txt",
+        "evidence/research/dirac_resume_last_wave_20261228/bgs-trace-2056-verify_weighted_2056_independent-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_augmented_constant_gap_mixed_density.py",
+        "computations/verification/verify_2056_independent.py",
+        "computations/verification/verify_weighted_constant_gap_companion.py",
+        "computations/verification/verify_weighted_2056_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAugmentedConstantGapFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 4,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2057",
+      "title": "Actual complete signed history autocorrelations and exponential absolute mass cancellation on Heisenberg windows",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Exact actual full-character history tensor autocorrelation for every deterministic moving offset calendar, exponential selected library suppression and true proper-period mixed seam. Parseval proves constant offdiagonal squared mass with exponentially large absolute mass; complete signed sum cancels relative to that mass exponentially. Original one-body scalar path autocorrelation exactly sums to |Tr U^m|²; canonical signed residue differs from V_N by 8/(3N)+o(1/N), exponential relative cancellation on the true canonical band. Broad necessary recurrence library still exponentially too large. No absolute aggregate value, no −4/3 root-sector or 8/3 evaluation, no BGS.",
+      "evidence": [
+        "evidence/research/dirac_resume_last_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_last_wave_20261228/bgs-trace-2057-independent-review.md",
+        "evidence/research/dirac_resume_last_wave_20261228/bgs-trace-2057-python-replay.txt",
+        "evidence/research/dirac_resume_last_wave_20261228/bgs-trace-2057-lean-replay.txt",
+        "evidence/research/dirac_resume_last_wave_20261228/bgs-trace-2057-verify_2057_independent_quantum-replay.txt",
+        "evidence/research/dirac_resume_last_wave_20261228/bgs-trace-2057-verify_2057_fundamental_exact_paths-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_signed_history_autocorrelation.py",
+        "computations/verification/verify_2057_independent_quantum.py",
+        "computations/verification/verify_2057_fundamental_exact_paths.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFullHistorySignedAutocorrelationFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 3,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2058",
+      "title": "Actual mixed-tape-sign one-axis constant quantum gap via literal second-jet phase splitting",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Both native physical axes: true mixed tape sign scalar character blocks have uniform positive gap on sign-preserving permutation complement, all fixed balanced tape counts, arbitrary exact centers, unrestricted coherent transverse labels. Common classical shear; first-jet phase triangle for one axis and explicit literal second-jet nonalignment for the other. Exact scalar calendars contract; no coherent union of scalar chars, signed canonical evaluation or BGS.",
+      "evidence": [
+        "evidence/research/dirac_resume_last_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_last_wave_20261228/bgs-trace-2058-independent-review.md",
+        "evidence/research/dirac_resume_last_wave_20261228/bgs-trace-2058-python-replay.txt",
+        "evidence/research/dirac_resume_last_wave_20261228/bgs-trace-2058-lean-replay.txt",
+        "evidence/research/dirac_resume_last_wave_20261228/bgs-trace-2058-independent_2058_phase_check-replay.txt",
+        "evidence/research/dirac_resume_last_wave_20261228/bgs-trace-2058-verify_2058_independent-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_mixed_one_axis_character_gap.py",
+        "computations/verification/independent_2058_phase_check.py",
+        "computations/verification/verify_2058_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMixedOneAxisGapFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 3,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2059",
+      "title": "Uniform native one-axis quantum exact-character gap for arbitrary fixed nonzero integer weights",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Actual single-axis exact weighted total-character blocks for every fixed finite list of nonzero integers have uniform positive deficit outside within-exact-weight permutation invariants. Common shear weighted translations, primitive frequency extraction and increasing absolute weight divisibility isolate independent Hamiltonian flows; nearest torsion times work even for nonunits. No arbitrary growing weights, broad union or full BGS.",
+      "evidence": [
+        "evidence/research/dirac_resume_last_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_last_wave_20261228/bgs-trace-2059-independent-review.md",
+        "evidence/research/dirac_resume_last_wave_20261228/bgs-trace-2059-python-replay.txt",
+        "evidence/research/dirac_resume_last_wave_20261228/bgs-trace-2059-lean-replay.txt",
+        "evidence/research/dirac_resume_last_wave_20261228/bgs-trace-2059-verify_2059_independent-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_fixed_weight_one_axis_gap.py",
+        "computations/verification/verify_2059_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFixedWeightOneAxisGapFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2060",
+      "title": "Logarithmic-clock balanced design for exact native closed full-vector Weyl histories and multiple gauge anchors",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Actual two-component uniform Weyl marks and exact full vector gauge anchors: probability N^-2r by last mark per interval, conditioned fixed-degree tensor norm error ≤N^{2r}θ^{d−1}; any prescribed polynomial accuracy in O(logN) clocks for fixed r, and superpoly when d/logN→∞. Marks randomized; no one-axis or passive BGS inference.",
+      "evidence": [
+        "evidence/research/dirac_resume_last_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_last_wave_20261228/bgs-trace-2060-independent-review.md",
+        "evidence/research/dirac_resume_last_wave_20261228/bgs-trace-2060-python-replay.txt",
+        "evidence/research/dirac_resume_last_wave_20261228/bgs-trace-2060-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_full_vector_closed_history_design.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFullVectorClosureFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
         "formalization": 1
       },
       "methods": [
