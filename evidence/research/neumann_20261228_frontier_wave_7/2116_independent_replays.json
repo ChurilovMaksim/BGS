@@ -1,0 +1,205 @@
+{
+  "claim": "BGS-TRACE-2116",
+  "result": "PASS",
+  "reviewer": "handoff_independent_integration",
+  "scope": "At every clock m comparable to N the complete average over compatible boundary characters saves a fixed positive power in every fixed scalar moment of order 2r, r>1, compared with N^(2r−2). This does not give a bounded fourth moment, Haar statistics, or the trace on the single zero-character fibre.",
+  "math_proofs": [
+    {
+      "path": "mathematics/fixed-map/native_full_compatible_scalar_moment_power_saving.md",
+      "sha256": "8b385907b77fa3b7547cabfed97341004cb2ee78c9918078e0352277d975f989"
+    }
+  ],
+  "replays": [
+    {
+      "source": "computations/verification/verify_full_compatible_scalar_moment_power_saving_release.py",
+      "sha256": "c693fc7a39ef8287e946573bb44bfd990e5bda9022dfd0b2f5282b4086e09890",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\"checks\": {\"actual_ordered_return_in_same_fibre\": 68, \"all_actual_frame_amplitudes_at_most_one\": 68, \"common_gauge_four_image_bare_unitarity\": 68, \"complex_Gram_packing_bound\": 548, \"correct_dual_character_neighbour_remains_compatible\": 272, \"cutoff_enforces_local_energy_for_realized_profiles\": 58, \"emitted_zero_frequency_equals_true_scalar\": 68, \"exact_compatible_group_size\": 5, \"exact_positive_RN_density_mass\": 64, \"exact_signed_index_double_count_even_when_twist_map_noninjective\": 4, \"exact_telescope_for_isolated_pulses\": 64, \"exact_two_sided_homoclinic_tail_inactive\": 7568, \"explicit_bound_on_discarded_literal_exponential_tail\": 68, \"explicit_uniform_generator_op_cap\": 68, \"fixed_bounded_digit_alphabet\": 181632, \"genuine_interfibre_native_kick_Hermitian\": 68, \"geometric_boundary_cell_interaction\": 1024, \"literal_nonzero_kick_resolved_well_above_working_roundoff\": 1, \"maximal_packing_covers_by_large_differences\": 548, \"native_scalar_unitarity_cap\": 3, \"negative_control_deduplicating_aliases_invalid\": 4, \"nonzero_jump_requires_active_phase_date\": 30106, \"normalized_positive_bandlimited_graph_cutoff_small_cost\": 1, \"quadratic_field_integral_jump\": 181632, \"release_manifest_source_sha_marker\": 1, \"subset_average_quasi_invariance\": 8, \"translated_physical_grid_tight_positive_frame\": 68, \"true_sign_RN_character_translation\": 64, \"two_sided_digit_word_injective\": 7568}, \"exact_distinct_jump_words\": 7568, \"finite_scalar_moments_not_the_asymptotic\": {\"(41, 1)\": [1.0, 1.0, 1.0], \"(5, 2)\": [1.0, 1.0000000000000002, 1.0000000000000004], \"(9, 2)\": [1.0, 1.0000000000000002, 1.0000000000000004]}, \"individual_active_dates\": 61300, \"maximum_nonzero_digits\": 6, \"physical_literal_kick_resolved\": 68, \"scope\": \"Literal common-gauge finite returns and exact quadratic digits; non-native weighted Gibbs/pulse and packing fixtures are only algebraic controls, not physical asymptotic or canonical BGS evidence.\", \"source_sha256\": \"8b385907b77fa3b7547cabfed97341004cb2ee78c9918078e0352277d975f989\"}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "5f4e431a2cfec359769289c2f31f28eadd9fc9324d97890bd58160143094964c",
+          "output_bytes": 2009
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_independent_full_compatible_scalar_moments.py",
+      "sha256": "0ebe9ffe6156cc1697dd5f571a82498af9a129aee3ae5cd8a21b6bb28f476acf",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\n  \"checks\": {\n    \"all_dependent_pulse_denominator_and_supports\": 152,\n    \"all_large_neighbor_indices_covered\": 2712,\n    \"all_true_signed_cutoff_coefficients_parseval\": 6,\n    \"arbitrary_center_energy_emission\": 678,\n    \"complex_cutoff_reconstruction_no_phase_drop\": 678,\n    \"complex_gram_packing_bound_and_cover\": 2712,\n    \"finite_two_sided_jump_word_injective\": 728,\n    \"genuine_quadratic_irrational_jump_integrality\": 18928,\n    \"inactive_dates_have_zero_jumps\": 15132,\n    \"one_global_phase_field_actual_neighborhood\": 678,\n    \"phase_aligned_gram_direct\": 2712,\n    \"phase_free_replacement_is_not_exact\": 6,\n    \"translation_double_count_before_global_cap\": 24,\n    \"true_spreading_and_packing_joint\": 12,\n    \"untouched_pulse_factors_are_exact\": 152\n  },\n  \"scope\": \"Finite dependent pulses, exact Fourier model and native hyperbolic jumps; not fixed-coupling high moment asymptotics\"\n}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "e9460dd2ea2ef916f3cec228d14115ef7c5cbdd65923b8ab3a51447abbcbcc64",
+          "output_bytes": 901
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_large_spectrum_and_noninjective_packing_independent.py",
+      "sha256": "cab4d8867e2652aed0915813a9f82556d1014806334e6e21064ef7adb14256f1",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "PASS: independent exact-integer centered jump words 1521 ; Gibbs weighted finite pulse products 15 ; noninjective finite label Gram packing/double-count fixtures 30 ; scientific scope finite, not fixed pin\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "4ad59bcc790ea6e00b8741bc0710574ab3d061336985f8c9b9ca52bae4fcdb41",
+          "output_bytes": 206
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_compatible_scalar_moment_power_independent.py",
+      "sha256": "5dade4ca4a4a718335c3f085509bf78385b4c17d02a4cdcd0c35684d3bca3571",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "PASS independent homoclinic jump injectivity/inactive tests (1368, 39672, 29736) ; bit-local polymers and tail checks (30, 360) ; weighted profile Gram packings 30\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "9efa15f75f204a4f974a0ba73f08d41f5d25334c38705a5689a9788c510eca40",
+          "output_bytes": 164
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "9efa15f75f204a4f974a0ba73f08d41f5d25334c38705a5689a9788c510eca40",
+          "output_bytes": 164
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "9efa15f75f204a4f974a0ba73f08d41f5d25334c38705a5689a9788c510eca40",
+          "output_bytes": 164
+        },
+        {
+          "mode": "env-1",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "9efa15f75f204a4f974a0ba73f08d41f5d25334c38705a5689a9788c510eca40",
+          "output_bytes": 164
+        },
+        {
+          "mode": "env-2",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "9efa15f75f204a4f974a0ba73f08d41f5d25334c38705a5689a9788c510eca40",
+          "output_bytes": 164
+        }
+      ]
+    },
+    {
+      "source": "formalization/Bgs/NativeCompatibleScalarMomentPowerFinite.lean",
+      "sha256": "9293e800d24e6e1da3b9b2a4eeb3518e0a11c022d66f062954983f6739485cbb",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "kernel": "PASS",
+      "scope": "Finite declarations only, not the underlying asymptotic or analytical argument.",
+      "olean_bytes": 237104,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

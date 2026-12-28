@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "eb87ea3baadadc836955444a3386c2846ec8e6fb382bb22132bb8616aa76eee4",
+  "registry_sha256": "5f754fbb3d10f0e9134c9879c6dc1725c4af2daef2179a6ba0b0312db6563593",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,15 +130,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2052,
-    "claim_sources": 1811,
-    "claims_with_prose_locator": 1911,
+    "claims": 2055,
+    "claim_sources": 1814,
+    "claims_with_prose_locator": 1914,
     "claims_with_primary_source_breadcrumb": 743,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 2047,
+    "claims_with_either_locator": 2050,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2516,
-    "topic_paths_without_direct_registered_claim": 716
+    "maintained_topic_paths": 2523,
+    "topic_paths_without_direct_registered_claim": 720
   },
   "claims": [
     {
@@ -93224,6 +93224,148 @@
       ],
       "registered_boundary": "After primitive identities are aggregated by their full signed period/excess histogram, the large two-shore deficit has exponentially small total coefficient mass. Each shore of the surviving canonical band requires extensive long singly-unmatched time. Common repetitions and the extensive-singleton interference are not evaluated; no pointwise or Sine2 law is inferred.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2116",
+      "state": "proved",
+      "title": "Power savings for the full compatible fourth and higher scalar moments at every Heisenberg clock",
+      "source": "mathematics/fixed-map/registration_trace_2116.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 136768
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1253",
+        "BGS-TRACE-1297",
+        "BGS-TRACE-1303",
+        "BGS-TRACE-1308",
+        "BGS-TRACE-1429"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_7/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_7/reviews/primitive/independent_complete_compatible_scalar_moment_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_7/reviews/inverse/full_compatible_scalar_power_saving_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_7/reviews/audit/review-compatible-scalar-moment-power-saving.md",
+        "evidence/research/neumann_20261228_frontier_wave_7/source_specific_gate_bindings.json",
+        "evidence/research/neumann_20261228_frontier_wave_7/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_7/2116_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_7/canonical_append_layout.json",
+        "evidence/research/neumann_20261228_frontier_wave_7/release_qa/independent_scalar_checker_rebinding.json",
+        "evidence/research/neumann_20261228_frontier_wave_7/release_qa/author_scalar_checker_rebinding.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_full_compatible_scalar_moment_power_saving_release.py",
+        "computations/verification/verify_independent_full_compatible_scalar_moments.py",
+        "computations/verification/verify_large_spectrum_and_noninjective_packing_independent.py",
+        "computations/verification/verify_compatible_scalar_moment_power_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCompatibleScalarMomentPowerFinite.lean"
+      ],
+      "registered_boundary": "At every clock m comparable to N the complete average over compatible boundary characters saves a fixed positive power in every fixed scalar moment of order 2r, r>1, compared with N^(2r−2). This does not give a bounded fourth moment, Haar statistics, or the trace on the single zero-character fibre.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2117",
+      "state": "proved",
+      "title": "A growing-order scalar moment ratio and tilted extreme tails for complete compatible returns",
+      "source": "mathematics/fixed-map/registration_trace_2117.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 136851
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2116",
+        "BGS-TRACE-1297",
+        "BGS-TRACE-1221",
+        "BGS-TRACE-1303"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_7/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_7/reviews/inverse/relative_scalar_moment_ladder_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_7/reviews/primitive/independent_growing_compatible_scalar_ladder_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_7/source_specific_gate_bindings.json",
+        "evidence/research/neumann_20261228_frontier_wave_7/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_7/2117_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_7/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_growing_scalar_moment_ladder.py",
+        "computations/verification/verify_relative_scalar_ladder_independent.py",
+        "computations/verification/verify_independent_growing_compatible_scalar_ladder.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGrowingScalarMomentLadderFinite.lean"
+      ],
+      "registered_boundary": "For true uniform compatible twists, at every admitted clock the successive normalized scalar moment ratio is at most exp(−c exp(−Ds) log N) uniformly over 1≤s≤c*log log N. This is a relative growing-order bound including the stated tilted tails, not Haar moments or the value of the individual untwisted return.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2118",
+      "state": "proved",
+      "title": "Complete physical digit-channel mixing, all-coset Weyl energy and a polynomial HS register",
+      "source": "mathematics/fixed-map/registration_trace_2118.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 136919
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 136970
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1506",
+        "BGS-TRACE-1535",
+        "BGS-TRACE-1509",
+        "BGS-TRACE-2113",
+        "BGS-TRACE-2114"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_7/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_7/reviews/primitive/independent_single_clock_digit_channel_and_polynomial_register_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_7/reviews/handoff/independent-digit-channel-scope-review.md",
+        "evidence/research/neumann_20261228_frontier_wave_7/source_specific_gate_bindings.json",
+        "evidence/research/neumann_20261228_frontier_wave_7/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_7/2118_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_7/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_physical_low_digit_channel_and_cosets_strict.py",
+        "computations/verification/verify_independent_heisenberg_low_digit_channel.py",
+        "computations/verification/verify_polynomial_digit_time_sieve.py",
+        "computations/verification/verify_independent_rank_free_operator_sieve.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/LowDigitHeisenbergTransportFinite.lean",
+        "formalization/Bgs/PolynomialDigitNeutralSieveFinite.lean"
+      ],
+      "registered_boundary": "With the higher digits maximally mixed, the true reduced channel mixes at typical Heisenberg clocks. The polynomial register size is for the mean-square estimate with input fixed before averaging (and for the smooth Hilbert–Schmidt mean), not a polynomial-dimensional diamond bound. Individual-clock diamond convergence follows for K³=o(log N); the smooth mean allows K=o(log N). No unweighted scalar limit follows.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -100516,6 +100658,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_full_compatible_scalar_moment_power_saving.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_full_critical_coherent_pairing_union_trace_two.md",
       "topics": [
         "fixed-map"
@@ -101074,6 +101223,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_growing_relation_width_and_carry_suppression.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_growing_scalar_moment_ladder_and_tilted_extremes.md",
       "topics": [
         "fixed-map"
       ],
@@ -105967,6 +106123,13 @@
     },
     {
       "source": "mathematics/fixed-map/physical_half_clock_signed_collision_20261208.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/physical_heisenberg_low_digit_quantum_channel_and_all_coset_mixing.md",
       "topics": [
         "fixed-map"
       ],
@@ -111434,6 +111597,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/physical_polynomial_digit_channel_by_neutral_cone_large_sieve.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/physical_positive_weyl_frame_full_pin_and_critical_bias.md",
       "topics": [
         "fixed-map"
@@ -112557,6 +112727,33 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2115"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2116.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2116"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2117.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2117"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2118.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2118"
       ]
     },
     {

@@ -1,0 +1,41 @@
+{
+  "source_sha256": "8b385907b77fa3b7547cabfed97341004cb2ee78c9918078e0352277d975f989",
+  "release_sha256": "c693fc7a39ef8287e946573bb44bfd990e5bda9022dfd0b2f5282b4086e09890",
+  "original_scientific_python_body_sha256": "ba84757ae5d6f3eba4b7d7cd00eef3ae8003f53799a34da7cc9e9a36716ab4c2",
+  "all_original_numerical_values_and_counterexample_counts_equal": true,
+  "absent_in_isolated_fixture_then_exact_canonical_path_both_run_to_identical_output": true,
+  "incorrect_canonical_source_rejected_before_math": true,
+  "cases": [
+    {
+      "mode": "normal",
+      "stdout_sha256": "5f4e431a2cfec359769289c2f31f28eadd9fc9324d97890bd58160143094964c",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "mode": "-O",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit": 1,
+      "status": "EARLY_REFUSAL"
+    },
+    {
+      "mode": "-OO",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit": 1,
+      "status": "EARLY_REFUSAL"
+    },
+    {
+      "mode": "env-1",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit": 1,
+      "status": "EARLY_REFUSAL"
+    },
+    {
+      "mode": "env-2",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit": 1,
+      "status": "EARLY_REFUSAL"
+    }
+  ],
+  "scope": "Technical release relocation only. No scientific inference added."
+}

@@ -136758,3 +136758,261 @@ The exact monomial response for \(R\) in TRACE1210 §6 is at most \(O_B(N^2)\) o
 \textbf{Residual boundary.} After removing (2), genuinely macroscopic surviving degrees have \(p=h_++o(N)=h_-+o(N)\) and these are long, single excesses. The common matched \(R\) was handled exactly and may still carry other clock time. At \(p\simeq h_\pm\) neither of the fixed-contour gains \(e^{-\eta(p-h_\pm)}\) is effective. In particular (7) is a unitary \(N/d\) bound and is not the CUE-sized phase-interference estimate on those remaining extensive singletons. No value for the surviving signed pin or for its local spectral law is inferred.
 
 \endgroup
+% Complete frozen direct physical-source notes; membership in the registered claim is scoped in its signed evidence.
+\clearpage
+\begingroup
+\setlength{\emergencystretch}{5em}\sloppy
+\noindent These proofs give scalar power savings over all compatible boundary characters and mixing estimates for a projected physical digit channel. They do not give a single-character trace value, or a full unmarked BGS limit.\par
+
+% BGS-TRACE-2116 source SHA256: 8b385907b77fa3b7547cabfed97341004cb2ee78c9918078e0352277d975f989
+\noindent\textbf{BGS-TRACE-2116.} \BgsSource{mathematics/fixed-map/native_full_compatible_scalar_moment_power_saving.md}{Maintained source.}\par
+\subsection{A power saving in the complete compatible scalar fourth and higher moments of the literal kicked cat}
+
+Fix the actual map \(F=C_\tau L,\ L=\left(\begin{smallmatrix}3&-4\\-2&3\end{smallmatrix}\right)\), \(\tau=10^{-80}\), \(N=41^n\), \(\lambda=3+2\sqrt2,\ H=\log\lambda,\ B=L^{-T}\). Let \(X_m=\operatorname{Fix}(B^m:\mathbb T^2\to\mathbb T^2)\), with uniform counting probability. Use the actual ordered Bloch return \(V_\xi=V_\xi^{(m)}:E_\xi\to E_\xi\) in the physical common one-step gauge, \(p_\xi=\operatorname{Tr}V_\xi,\ y_\xi=p_\xi/N\). There is no new mark in the observable.
+
+\textbf{Theorem.} For any fixed \(0<a<b<\infty\), there exist \(c_0,\sigma>0,C<\infty\) such that uniformly at every integer \(aN\le m\le bN\), for all sufficiently large \(n\), \[
+ N^2\mathbb P_{\xi\in X_m}\{|p_\xi|\ge N^{1-\sigma}\}\le C N^{-c_0}.                 \tag{1}
+\] In particular, at every such clock and every fixed real \(r>1\), the actual full compatible scalar moment satisfies \[
+ |X_m|^{-1}\sum_{\xi\in X_m}|p_\xi|^{2r}
+       \le C_r N^{\,2r-2-\min(c_0,(2r-2)\sigma)}.                                 \tag{2}
+\] At \(r=2\) this saves a fixed (potentially extremely small) power over the immediate \(O(N^2)\) consequence of the exact full second moment and unitarity. No independent fibre phases, truncated winding sums, Weyl-averaged observable, clock average, varying coupling or generic cocycle enter (1)--(2). This does \textbf{not} give Haar moments, a bounded fourth moment, a pointwise estimate at zero twist, or the canonical BGS/Sine2 limit.
+
+\subsubsection{1. Simultaneous emission profiles of actual neighbouring traces}
+
+Let \(hF=Lh,\ \nu=h_*{\rm area}\) in the actual structural coordinates. This is the Hölder Gibbs probability for the fixed geometric potential \(\psi\) on the bare cat, pressure zero, with \(h_\nu(L)=-\int\psi\,d\nu=\chi<H\). The strict inequality here is essential and is not an assumption of genericity: TRACE1297 uses the distinct actual fixed-point unstable multipliers and strict geometric pressure convexity. TRACE1303 supplies the fixed-potential Chernoff argument. The conjugacy is Hölder with some exponent \(\zeta>0\) (indeed 0.98 by TRACE1483). Write \(e(t)=\exp(2\pi i t)\), \(Q_R=[-R,R]^2\cap\mathbb Z^2\), and \(|\cdot|=|\cdot|_\infty\) in lattice boxes.
+
+Let \(u_m(l)=-(B^m-I)^{-1}l\bmod\mathbb Z^2\in X_m\), an additive map. By the actual finite Bloch loop identity TRACE1253 (6), \[
+ |p_{\xi+u_m(l)}-\operatorname{Tr}(W_l(\xi)V_\xi)|
+ \le CN(\tau |l|+|l|^2/N)\lambda^{-m/2}.                                          \tag{3}
+\] TRACE1308 (uniform all-twist theorem) compares \(W_l(\xi)\), in normalized Hilbert--Schmidt norm with absolute error \(O(N^{-\gamma})\), to the actual discrete anti-Wick operator of \(e(l\cdot h)\) times the common scalar \(\exp(i c_\tau l_ul_s/N)\), uniformly up to a fixed supercritical power exceeding \(N^{1/2}\). The normalized trace against \(V_\xi\) loses no dimension factor since \(\|V_\xi\|_{2,N}=1\).
+
+In the exact translated positive Gaussian frame write \(b_z=\langle\psi_z^\xi,V_\xi\psi_z^\xi\rangle\) with the convention that this equals the trace of \(V_\xi\) times the rank-one projector. The \(N^2\) shifted grid cells each have area \(N^{-2}\); on the \(h\)-image of the cell at \(z\) put \(f_\xi=b_z\). Hence \(|f_\xi|\le1\), and \(F_\xi(l)=\int e(l\cdot x) f_\xi(x)\,d\nu(x)\) satisfies \(F_\xi(0)=y_\xi\) exactly by the frame resolution \(N^{-1}\sum_zP_z^\xi=I\). Replacing the cell character by its center in \(F_\xi(l)\) costs \(C|l|N^{-\zeta}\); no regularity of \(b_z\) is used. Combining this with (3), the common quadratic scalar, and normalized anti-Wick trace gives, uniformly in all \(\xi\) and \(|l|\le4R\), \[
+ |y_{\xi+u_m(l)}-F_\xi(l)|\le C\big[N^{-\gamma}+R^2/N+R N^{-\zeta}
+                         +(\tau R+R^2/N)\lambda^{-m/2}\big]=:\epsilon_N .             \tag{4}
+\] Take \(R=\lfloor N^\kappa\rfloor\) with fixed \(0<\kappa<\min(1/10,\gamma/10,\zeta/10)\); then \(R^3\epsilon_N=o(1)\). TRACE1249 (1),(3),(4) gives the independent exact full-grid energy \[
+ \mathbb E_\xi|y_\xi|^2=N^{-2}(1+O(e^{-c m})).                                    \tag{5}
+\]
+
+\subsubsection{2. A sparse large Fourier spectrum for the native Gibbs law}
+
+Write \(P_s\) for the real stable eigenprojection of \(L\) and \(a_i=-P_s e_i\bmod\mathbb Z^2,\ i=1,2\). These satisfy \(d(L^u a_i,0)\le C\lambda^{-|u|}\) (use the unstable lift \(P_u e_i\) for negative dates). For any homoclinic \(v\), TRACE1429 (*) gives the exact density \[
+ (T_v)_*\nu=R_v\nu,\quad
+ \log R_v(x)=\sum_{u\in\mathbb Z}[\psi(L^u x-L^u v)-\psi(L^u x)],\qquad \int R_v\,d\nu=1.    \tag{6}
+\] Only its homoclinic, absolutely convergent part is used.
+
+For \(k\in\mathbb Z^2\setminus\{0\}\) put \(w_t=-(L^T)^t P_s^T k\bmod\mathbb Z^2\); the stable projection commutes with the cat. These points satisfy \(w_{t+1}=L^T w_t\), \(d(w_t,0)\le C|k|\lambda^{-|t|}\). The map \(k\mapsto w_0\) is injective: if \(P_s^T k\) is integral then that integral point on the stable irrational eigenline is zero, and now the unstable irrational eigenline contains \(k\). Choose \(0<\delta<1/(10(1+\|L^T\|_\infty))\). At each active date \(t\), defined by \(\|w_t\|_{\mathbb T^2,\infty}\ge\delta\), choose \(i\) with \(\|k\cdot L^t a_i\|_{\mathbb R/\mathbb Z}\ge\delta\).
+
+\textbf{Separated-pulse bound.} There are a fixed integer \(\ell\) and \(q_1<1\) such that any \(K\) active dates spaced by at least \(\ell\) imply \(|\widehat\nu(k)|\le q_1^K\); here \(\widehat\nu(k)=\int e(k\cdot x)\,d\nu(x)\). This need not imply decay along every frequency ray. To prove it, write the negatives of the selected dates in increasing order \(j_1<\cdots<j_K\), \(v_h=L^{-j_h} a_{i(h)}\), and \(v_\omega=\sum_h\omega_h v_h\) for bits \(\omega_h\in\{0,1\}\). By (6), \[
+ \widehat\nu(k)=\int e(k\cdot x)\,2^{-K}\sum_\omega e(-k\cdot v_\omega)R_{v_\omega}(x)\,d\nu(x). \tag{7}
+\] This identity does not require distinct subset sums.
+
+For fixed \(x\) assign every integer \(u\) to its nearest center \(j_h\), with a deterministic tie convention. In cell \(h\), telescope the summands of \(\log R_{v_\omega}(x)\) by successively allowing the pulse indices \(h'\) with \(|h'-h|\le r\), starting with \(r=0\). The resulting single-bit potential \(S_h(\omega_h)\) has \(\|S_h\|_\infty\le C\sum_{s\in\mathbb Z}\lambda^{-\alpha|s|}\), \(\alpha>0\) a Hölder exponent of \(\psi\). Each increment \(S_{h,r}\) for \(r\ge1\) depends only on the interval \(I_{h,r}=\{h':|h'-h|\le r\}\), and \[
+ \|S_{h,r}\|_\infty\le C e^{-b\ell(r-1/2)},\qquad |I_{h,r}|\le2r+1.                 \tag{8}
+\] Indeed each of the at most two newly included pulses has its center on one side of the entire cell at distance at least \((r-\tfrac12)\ell-1\); summing its Hölder geometric tail over all dates of the cell costs (8), independent of the number or spread of those dates. This includes the two infinite end cells. Telescoping stops by radius \(K\); zero increments may be left in the product. Thus \(\log R_{v_\omega}=\sum_hS_h+\sum_{h,r\ge1} S_{h,r}\) exactly.
+
+Under the normalized independent weights \(e^{S_h(0)},e^{S_h(1)}\) both single-bit probabilities are uniformly bounded below. Hence \(|\mathbb E e(-k\cdot v_h\omega_h)|\le q<1\), uniformly by the active phase margin. In the product expansion \(\prod(1+(e^{S_{h,r}}-1))\), a selected collection can remove single-bit cancellation only on its union of supporting intervals. All untouched bits still give \(q\). Taking absolute values for selected factors and dividing by the positive denominator (bounded below by \(e^{-\sum\|S_{h,r}\|_\infty}\) under the product law), we obtain \[
+ {|\sum_\omega e(-k\cdot v_\omega)R_{v_\omega}(x)|\over \sum_\omega R_{v_\omega}(x)}
+ \le q^K \exp\!\Big(\sum_{h,r}\|S_{h,r}\|_\infty\Big)
+       \prod_{h,r}\big[1+q^{-(2r+1)}(e^{\|S_{h,r}\|_\infty}-1)\big].                \tag{9}
+\] The two logarithmic correction costs divided by \(K\) tend uniformly to zero as \(\ell\to\infty\), by the geometric series (8). Fix \(\ell\) sufficiently large that the right side is at most \(q_1^K\) for some \(q_1<1\). Integration uses \(\int 2^{-K}\sum R_{v_\omega}=1\) and proves the separated-pulse bound.
+
+For \(|k|\le 4R\), all active dates lie within \([-C\log(2R),C\log(2R)]\). For the centered lift \(z_t\) of \(w_t\), the jumps \(d_t=L^T z_t-z_{t+1}\) belong to a fixed finite set of integer vectors. An inactive \(t\) has \(\|L^Tz_t\|_\infty<1/2\), hence \(d_t=0\). All dates are integers, so greedy spacing selects at least a fixed \(1/(2\ell+1)\) fraction of active dates. Consequently \(|\widehat\nu(k)|>\eta\) implies at most \(C(1+\log(1/\eta))\) nonzero jumps. A jump word determines the full centered two-sided orbit: two bounded solutions of the same inhomogeneous recurrence have bounded homogeneous difference, zero by hyperbolicity. The preceding injectivity recovers \(k\). Counting words therefore gives \[
+ \#\{k\in Q_{4R}:|\widehat\nu(k)|>\eta\}
+ \le 1+\sum_{j\le C(1+\log(1/\eta))}{\lceil C'\log(2R)\rceil\choose j}D^j,          \tag{10}
+\] with a fixed finite alphabet bound \(D\) and impossible sizes omitted. In particular for fixed sufficiently small \(\theta>0,\ s=R^{-\theta},\ \eta=s^2/8\), (10) is at most \(C_\theta R^{e(\theta)}\) for some \(e(\theta)\to0\) as \(\theta\downarrow0\): apply \(\binom n j\le(en/j)^j\), with \(j/n=O(\theta)\) as \(R\to\infty\). This allows the actual nondecaying low-complexity dynamical orbits, rather than assuming a false pointwise Fourier decay law.
+
+\subsubsection{3. A band-limited cutoff of small Lebesgue cost and high Gibbs mass}
+
+Fix \(\chi<h'<H\). On a fixed sufficiently fine Markov coding for \(L\), the Gibbs lower bound and geometric potential Chernoff estimate give, outside probability \(C e^{-cj}\), that the centered length-\((2j+1)\) cylinder of a sampled coding point has Gibbs weight \(\ge C^{-1}\exp[-(2j+1)h']\). Indeed \(-\int\psi=\chi\), and the usual fixed-potential bound on the moment generating function is \(C\exp[n(P((1-t)\psi)-P(\psi))]\) for \(-S_n\psi\); \(P((1-t)\psi)=t\chi+O(t^2)\) for small \(t>0\). Bounded distortion supplies the uniform Gibbs cylinder lower constant. Centering the dates uses invariance, and the coding measure pushes forward to \(\nu\). At most \(C e^{2jh'}\) disjoint symbolic cylinders have that lower weight. Each geometric image has diameter \(C\lambda^{-j}\): differences of the two bare tracks in the small Markov rectangles have consistent centered lifts for \(-j,\ldots,j\), and the two ends bound the unstable and stable components at date zero. This argument does not count ambiguous boundary codes as distinct physical masses.
+
+For \(j=\lfloor\log R/(2H)\rfloor\), their union \(E_R\) is covered by \(CR^{h'/H}\) balls of radius \(CR^{-1/2}\), and \(\nu(E_R)\ge1-CR^{-d_1}\) for some \(d_1>0\). Enlarge this union by a fixed positive multiple of \(R^{-1/2}\); its torus Lebesgue area is \(O(R^{-d})\), \(d=1-h'/H>0\). Convolve its indicator with the normalized nonnegative product Fejér kernel of degree \(R\) in each variable. The kernel mass outside a cube of radius \(cR^{-1/2}\) is \(O(R^{-1/2})\) by the one-dimensional squared-sine formula and a union bound. The resulting polynomial \(g_R=\sum_{l\in Q_R}c_l e(l\cdot x)\) obeys \[
+ 0\le g_R\le1,\qquad \int(1-g_R)d\nu\le C R^{-d_2},\qquad
+ \sum_{l\in Q_R}|c_l|^2=\int|g_R|^2\,dx\le C R^{-d}                               \tag{11}
+\] with some \(d_2>0\). No regularity of the singular density relative to Lebesgue is assumed.
+
+\subsubsection{4. Energy spreading, multiplicity packing and double counting}
+
+Let \(E=\{\xi:|y_\xi|\ge s\}\). Integrating \(g_R f_\xi\) against \(\nu\), then using (4) and \(\sum|c_l|\le (2R+1)(\sum|c_l|^2)^{1/2}\), gives at every \(\xi\in E\) \[
+ \left|\sum_l c_l y_{\xi+u_m(l)}\right|
+   \ge s-C R^{-d_2}-C R\epsilon_N\ge s/2
+\] provided \(\theta<\min(d_2,1)/2\) and \(N\) is sufficiently large. By (11) and Cauchy, \[
+ \sum_{l\in Q_R}|y_{\xi+u_m(l)}|^2\ \ge c\,s^2 R^d.                                \tag{12}
+\]
+
+At an arbitrary center \(\xi'\), let \(A_{\xi'}=\{l\in Q_R:|y_{\xi'+u_m(l)}|\ge s\}\). For every such label \(|F_{\xi'}(l)|\ge s/2\). In \(A_{\xi'}\) choose a maximal packing of labels with all pair differences satisfying \(|\widehat\nu(l-l')|\le s^2/8\). Align the scalar coefficients \(F_{\xi'}(l)\) by modulus-one phases. Since \(\|f_{\xi'}\|_{L^2(\nu)}\le1\), the Gram expansion in \(L^2(\nu)\) gives, with \(J\) packed labels, \[
+ (sJ/2)^2\le J+J(J-1)s^2/8,\qquad J\le 8/s^2.
+\] Every label belongs to some packed label plus zero or a large difference (10), so \[
+ \sup_{\xi'}\# A_{\xi'}\le C_\theta s^{-2}R^{e(\theta)} .                           \tag{13}
+\] The count is of indices, not distinct twists: no injectivity at finite period is required. Sum (12) over \(E\) with normalized counting measure. Translating each summand, using the symmetry of \(Q_R\) and (13), bounds it by \(\mathbb E|y|^2\,\sup_{\xi'}\# A_{\xi'}\). By (5), \[
+ N^2\mathbb P(E)\le C_\theta s^{-4} R^{e(\theta)-d}.
+\] Fix a small \(\theta>0\) also satisfying \(4\theta+e(\theta)<d/2\). Then \(N^2\mathbb P(E)\le C R^{-d/2}\). To state (1) without rounding, take any \(0<\sigma<\kappa\theta\), for example \(\kappa\theta/2\); \(N^{-\sigma}\ge R^{-\theta}\) eventually. Take \(c_0=\kappa d/2\). On \(|y|<N^{-\sigma}\), \(|y|^{2r}\le N^{-(2r-2)\sigma}|y|^2\); on the complement use (1) and unitarity. Multiplication by \(N^{2r}\) proves (2). The native strict pressure gap enters only through positive exponents; no practically visible lower size or spectral universality is asserted.
+
+% BGS-TRACE-2117 source SHA256: 6b7deb736fbfab4d76f80b5233e3958d24164cadbf52b807dd8ef6ee18394097
+\noindent\textbf{BGS-TRACE-2117.} \BgsSource{mathematics/fixed-map/native_growing_scalar_moment_ladder_and_tilted_extremes.md}{Maintained source.}\par
+\subsection{A growing-order, relative scalar moment ladder for every physical compatible return}
+
+Keep the genuine \(X_m,V_\xi,y_\xi=N^{-1}\operatorname{Tr}V_\xi,\nu,L,\lambda\) of \emph{A power saving in the complete compatible scalar fourth and higher moments of the literal kicked cat} (source SHA256 8b385907b77fa3b7547cabfed97341004cb2ee78c9918078e0352277d975f989). Here \(N=41^n,\tau=10^{-80}\), \(aN\le m\le bN\), with \(0<a<b<\infty\) fixed, and \(\mathbb E\) is uniform on the full group of genuine compatible twists at this single clock. All constants are for the fixed physical map and corridor. Set \[
+  M_s=\mathbb E |y_\xi|^{2s},\qquad A_s=\mathbb E|\operatorname{Tr}V_\xi|^{2s}=N^{2s}M_s .
+\] They are positive by the exact second moment. There is no Weyl mark or clock average in these observables.
+
+\textbf{Theorem.} There are fixed \(c_*,c,D>0\) such that for every sufficiently large \(N\), at every admitted \(m\), simultaneously for all real \(1\le s\le c_*\log\log N\), \[
+ {A_{s+1}\over N^2 A_s}={M_{s+1}\over M_s}
+     \le \exp[-c e^{-D s}\log N].                                                    \tag{1}
+\] Moreover under the genuine \(2s\)-power tilt \(d\mathbb P_s=|y|^{2s}d\mathbb P/M_s\), \[
+ \mathbb P_s\{|y_\xi|\ge \exp[-c e^{-Ds}\log N]\}
+      \le \exp[-c e^{-Ds}\log N].                                                     \tag{2}
+\] The right sides can be bounded by \(\exp[-c'(\log N)^{3/4}]\) on a possibly shorter fixed positive multiple of \(\log\log N\). For integer orders the proof gives the stronger unweighted tail bound divided by \(M_s\) in (12). In particular there is a power saving in \emph{each adjacent} fixed-order moment ratio, also a genuine increasing-order ratio gain, not just one absolute fourth-moment saving reused at all orders. Iterating (1) multiplies the successive gains. No order comparable to \(N/\log N\), CUE moments, individual zero twist, or single-character BGS assertion follows.
+
+\subsubsection{1. Emission of the product and convolution law}
+
+From the preceding theorem (4),(10), take the same \(R=\lfloor N^\kappa\rfloor\), with uniform error \(R^3\epsilon_N=o(1)\). The actual whole field around any \(\xi\) has approximation \(y_{\xi+u_m(l)}=F_\xi(l)+O(\epsilon_N)\), \(|l|_\infty\le4R\), where \(F_\xi(l)=\int e(l\cdot x) f_\xi(x)\,d\nu(x)\), \(|f_\xi|\le 1\) and \(F_\xi(0)=y_\xi\). For integers \(r\ge1\) let \(\mu_r=\nu^{*r}\) on the structural torus. The sum map from \(r\) independent structural coordinates pushes \(f_\xi(x_1)\cdots f_\xi(x_r)\,\nu^{\otimes r}\) to \(f_{\xi,r}\mu_r\) with \(|f_{\xi,r}|\le1\) by domination. Consequently \(F_\xi(l)^r=\int e(l\cdot x)f_{\xi,r}(x)d\mu_r(x)\). This is an analytical representation of the power of the \emph{same} true scalar, not independent quantum returns. Both normalized original factors have modulus at most one, so \[
+ |y_{\xi+u_m(l)}^r-F_\xi(l)^r|\le r\epsilon_N .                                     \tag{3}
+\] Also \(\widehat\mu_r(k)=\widehat\nu(k)^r\) exactly. TRACE1297 provides a fixed \(k_*\ne0\) and \(z=\int e(k_*\cdot x)d\nu(x)\) with \(0<|z|<1\): strict fixed-map entropy gap rules out Haar, and full support rules out unit modulus. Write \(b_0=-\log|z|>0\), \(a_r=|z|^r\).
+
+\subsubsection{2. A quantitatively singular cutoff for every convolution power in the range}
+
+The point that \(\mu_r\) need not itself have a known Gibbs presentation is important. We construct its cutoff on its original \(r\)-fold product and compare with ordinary Haar on one structural torus. We use only the two fixed Gibbs laws on the single mixing Markov code for \(L\): the geometric law pushing to \(\nu\), and the maximal-entropy law pushing to Haar. The rank-one normalized Hölder transfer bounds and bounded cylinder distortion for these fixed potentials are the inputs proved/used in TRACE1221 §1, TRACE1303 and the fixed Markov coding there. Constants in what follows are for these two single-coordinate laws, \textbf{not} dimension-dependent transfer gaps for product potentials.
+
+Here is the required relative separation estimate. For either coding law \(\rho\), any finite block event \(E\) of length \(h\) and future event \(F\) starting \(g\) symbols after its end, \[
+ \rho(E\cap \sigma^{-(h+g)}F)\le (1+C\vartheta^g)\rho(E)\rho(F),\qquad 0<\vartheta<1. \tag{4}
+\] Indeed for a normalized one-sided Hölder transfer \(\mathcal R\), \(\|\mathcal R^h1_E\|_{\rm Höl}\le C\rho(E)\), with constant independent of \(h\). For one cylinder the single allowed predecessor word contributes its potential exponential times the first-symbol admission indicator. Its supremum is at most \(C\rho(E)\) by the Gibbs bound; the variation on common tail prefixes divided by that same bound decays geometrically in the prefix length, by summing the Hölder variations of the \(h\)-step potential backwards from the seam. The first-symbol indicator costs only a constant at the zero-prefix scale. For a union of cylinders sum the bounds. The normalized rank-one gap applied for \(g\) more steps gives a sup error at most \(C\vartheta^g\rho(E)\) about the mean \(\rho(E)\). Integration over \(F\) proves (4), also for finite disjoint blocks of the two-sided stationary law by shifting the initial date. Iteration compares a specified string of \(J\) length-\(h\) blocks with independent block marginals, in upper density, by \((1+C\vartheta^g)^{J-1}\): an intersection of earlier blocks and free gaps is still a union of cylinders on their full span. Thus for \(r\) independent copies any joint block-table event has probability at most \(\exp(Cr\vartheta^g J)\) times its probability under independent columns of blocks (within each column use the ordinary \(r\)-fold marginal). This follows first for individual cylinder assignments and then by summing; it does not assume that the event factors.
+
+Put \(T=\lfloor\log R/(6\log\lambda)\rfloor\). Choose \(u=\lceil C_1(1+r)\rceil,\ g=\lceil C_2(1+r)\rceil\), with fixed large constants. A centered length-\((2u+1)\) cylinder has geometric diameter \(\le C\lambda^{-u}\) by the two-sided linear estimate in the preceding source §3. Choose one representative in each cylinder. The value of \(e(k_*\cdot(x_1+\cdots+x_r))\) changes by at most \(C r\lambda^{-u}\le a_r/64\) under this replacement, and the same is true for the one-coordinate Haar test. Choose \(C_2\) large enough for \(C r\vartheta^g\le c_1 a_r^2\), with \(c_1>0\) small as needed below. Sample at dates \(t_j=j(2u+1+g)\) in \([0,T]\), starting at zero; their count \(J\ge c\log R/(1+r)\) for \(r=O(\log\log N)\). For the underlying torus point define \[
+ Y_r(x)=J^{-1}\sum_j\Re\{(\bar z/|z|)^r e(k_*\cdot L^{t_j}x)\}.                      \tag{5}
+\] Its mean is \(a_r\) under \(\mu_r\) by invariance and independence in the sum map, and zero under Haar. After the cylinder approximation these means and every sampled value incur at most \(a_r/64\). Under independent sampled columns the centered bounded real variables obey the elementary Hoeffding tail \(2e^{-c_2 a_r^2J}\) at threshold \(a_r/6\) (bounded-variable exponential Markov). Applying (4) and taking \(c_1<c_2/2\) gives, with fixed \(d>0\), \[
+ \mu_r\{Y_r<3a_r/4\}+\operatorname{Leb}\{Y_r\ge a_r/2\}
+       \le C e^{-q_r},\qquad q_r=d\,e^{-2b_0r}{\log R\over1+r}.                     \tag{6}
+\] The Haar part uses (4) for just one coordinate. This gives a quantitative non-Haar witness under convolution at all admitted orders; no uniform singularity claim for arbitrarily many convolutions is assumed.
+
+Let \(g_r\) be the convolution on the torus of \(1_{\{Y_r\ge a_r/2\}}\) with the normalized nonnegative product Fejér kernel of degree \(R\). Since \({\rm Lip}(Y_r)\le C\lambda^T\le CR^{1/6}\), a cube of radius \(cR^{-1/2}\) around a point with \(Y_r\ge3a_r/4\) lies inside the retained set for all \(r\le c_*\log\log N\) and sufficiently large \(N\). The lost kernel mass is \(O(R^{-1/2})\); \(0\le g_r\le1\). Writing \(g_r=\sum_{l\in Q_R}c_l e(l\cdot x)\) yields \[
+ \int (1-g_r)d\mu_r\le C(e^{-q_r}+R^{-1/2}),\qquad
+ \sum_l |c_l|^2\le C e^{-q_r},\qquad \sum_l|c_l|\le CR .                              \tag{7}
+\] Here the small norm uses the Haar measure of the retained set and \(g_r\le1\), not a Fourier concentration property of a nonexistent density \(d\mu_r/dx\).
+
+\subsubsection{3. Uniform control of large differences}
+
+The fixed-law conclusion (10) of 8b385907, from exact homoclinic quasi-invariance TRACE1429 and sparse jump coding, implies for \(1\le t\le \varepsilon_0\log R\) (some fixed small \(\varepsilon_0\)) \[
+ \log\!\big(1+\#\{l\in Q_{4R}:|\widehat\nu(l)|>e^{-2t}/8\}\big)
+  \le C_3(t+1)\big[1+\log(\log R/(t+1))\big] .                                      \tag{8}
+\] For \(R\) large this is direct from at most \(C(t+1)\) marked positions in \(C'\log R\) and a fixed alphabet; choose \(\varepsilon_0\) small so the binomial bound increases through that range. The fixed additive constants are absorbed by \(t+1\).
+
+Choose \(D=2b_0+6\) (increasing it harmless), and fixed \(\eta>0\) sufficiently small; set \(t_r=\eta e^{-Dr}\log R\). For integers \(1\le r\le 2c_*\log\log N\), choose \(c_*>0\) so small that \(t_r\gg(\log N)^{3/4}\) and \(t_r\le\varepsilon_0\log R\). The following inequalities hold simultaneously, after decreasing \(\eta\) and then enlarging the uniform \(N\) threshold: \[
+ 4rt_r+C_3(t_r+1)[1+\log(\log R/(t_r+1))]+10t_r + O(1)\le q_r/2,\qquad
+ rt_r\le \tfrac14\log R .                                                           \tag{9}
+\] Indeed \(t_r+1\le2t_r\) and \(\log(\log R/t_r)=Dr+\log(1/\eta)\); after division by \(q_r\) the costs are bounded by a fixed constant times \(\eta(1+\log(1/\eta))(1+r)^2 e^{-(D-2b_0)r}\), uniformly. Both \(q_r\) and \(t_r\) diverge uniformly. The use of a sparse \emph{large spectrum} instead of a uniform Fourier-decay assertion is what permits the increasing-order range.
+
+\subsubsection{4. Packing the true traces under a high-moment tilt}
+
+Let \(E_r=\{\xi:|y_\xi|\ge e^{-t_r}\}\). At such a point the value of the emission at zero has magnitude at least \(e^{-rt_r}\). Equation (7) permits its replacement by the cutoff integral against \(f_{\xi,r}\); (3) and \(\sum|c_l|\le CR\) permit the replacement of all its Fourier components by the actual shifted \(r\)-powers. The error is \(C(e^{-q_r}+R^{-1/2}+rR\epsilon_N)\le e^{-rt_r}/2\) by (9) and \(R^3\epsilon_N=o(1)\). Cauchy therefore gives \[
+ \sum_{l\in Q_R}|y_{\xi+u_m(l)}|^{2r}\ge c\,\exp(q_r-2rt_r)\qquad(\xi\in E_r).        \tag{10}
+\] At any other center pack the labels whose shifted points belong to \(E_r\), with pairwise \(|\widehat{\mu_r}(l-l')|\le e^{-2rt_r}/8\). Their \(f_{\xi,r}\)-Fourier magnitudes exceed \(e^{-rt_r}/2\) by (3). The same Gram inequality as 8b385907 §4 bounds packed cardinality by \(8e^{2rt_r}\). Every other label differs from a packed label by zero or a label with \(|\widehat\nu|>e^{-2t_r}/8^{1/r}\), contained in the set of (8). Thus the number of admitted indices about any center, including repetitions of a twist, is at most \[
+ C \exp\{2rt_r+C_3(t_r+1)[1+\log(\log R/(t_r+1))]\}.                                \tag{11}
+\] Summing (10) over \(E_r\), translating in the genuine finite group and using (11) gives the strong no-normalization-loss conclusion \[
+ \mathbb P(E_r)\le e^{-q_r/2}M_r .                                                    \tag{12}
+\] The constants are absorbed by (9). In particular the \(r\)-tilted probability of \(E_r\) obeys the same exponential bound since \(|y|\le1\). On the complementary set \(|y|^{2r+2}\le e^{-2t_r}|y|^{2r}\). Thus \(M_{r+1}/M_r\le e^{-2t_r}+e^{-q_r/2}\le e^{-t_r}\) throughout the growing integer range.
+
+For real \(s\) take \(r=\lceil s\rceil\). For \(X=|y|^2\in[0,1]\), both \(M_{s+1}/M_s=\mathbb E_s X\) and \(\mathbb P_s(X\ge v)\) at a fixed threshold \(v\) are nondecreasing in \(s\): after reweighting, \(X^{r-s}\) has nonnegative covariance with either increasing test, by integrating the product of their same-sign increments over two independent copies. Hence the integer bounds apply at the weaker threshold \(\exp(-t_r)\); \(t_r\ge c e^{-Ds}\log N\) with a fixed \(c>0\). This proves (1),(2) on the stated interval, including the floor/ceiling buffer.
+
+\textbf{Limit of the result.} The indicator in (2) is tested under the true high-moment tilt, not just the unweighted grid, and the denominators are actual preceding moments. Even iterating (1), the quantitative saving supplied per rung is summable as a function of its order; this is not a factorial moment asymptotic and gives no bound on a prescribed point in an exponentially large compatible group. The discriminating mean \(a_r=|z|^r\) explains why (6) does not survive to orders comparable to the single-character interpolation scale. The full fixed-\(\tau\) unmarked canonical statistic remains unresolved.
+
+% BGS-TRACE-2118 source SHA256: fa8f118d38f33252f55c356018a0b91e5c1c12220c035038fbf9060ef3f84ef6
+\noindent\textbf{BGS-TRACE-2118.} \BgsSource{mathematics/fixed-map/physical_heisenberg_low_digit_quantum_channel_and_all_coset_mixing.md}{Maintained source.}\par
+\subsection{The literal Heisenberg propagator depolarizes a growing physical digit subsystem}
+
+Let \(p=41\), \(N=p^n\), \(U=e^{iN10^{-80}A_N}M_N\) be the original zero-characteristic unitary, \(Q=\mathrm{Ad}\,U\), \(\tau_N=\mathrm{Tr}/N\), and \(\Gamma=(\mathbb Z/N)^2\). The fixed dynamics are never randomized. Let \(D\asymp N\) be integer. Write \(\mathbb E_m\) for an empirical average of \textbf{the actual integer clocks} on a translated \(D\)-length interval. It may be the uniform average there, or any nonnegative weights of total one bounded by \(C/D\) there. The bounds are uniform over its position. The original, unshifted canonical squared-tent band with its weights normalized to sum one is included. An \(L^2_m\) rate describes how many actual clocks in that same band can be exceptional; it is not an ensemble of perturbed dynamics.
+
+\subsubsection{1. Complete signed transport on physical quantum registers}
+
+For \(K=p^j\mid N\), split the actual position \(x=d+Ky\), \(0\le d<K,\ 0\le y<N/K\). The input on the \textbf{low digit quantum register} is arbitrary, including coherences and entanglement with an external reference. Put the unobserved higher digits in their maximally mixed state. Propagate with \(U^m\), trace out the higher digits, and denote the resulting completely positive trace-preserving \(K\)-dimensional channel by \[
+  \Phi_m(X)=\mathrm{Tr}_{y}[U^m (X\otimes I_{N/K}/(N/K)) U^{-m}].
+\] Write \(\mathcal D_K(X)=\tau_K(X) I_K\). Then \[
+   \left(\mathbb E_m\|\Phi_m-\mathcal D_K\|_\diamond^2\right)^{1/2}
+       \le C K^{5/2}/\sqrt{\log N}.                                      \tag{1}
+\] For \(K^5=o(\log N)\) the \textbf{full reduced quantum channel} tends to depolarizing at density-one clocks under the specified empirical law, in diamond norm (uniformly over entangled inputs). For the smooth canonical clock average itself the stronger \emph{mean-channel} result is \[
+   \|\mathbb E_m\Phi_m-\mathcal D_K\|_\diamond \le C K^{5/2}/\log N .      \tag{2}
+\] Here (2) uses the normalized sampled squared tent, or nonnegative normalized translates/dilates of a fixed compact continuous piecewise \(C^2\) window with derivative of bounded variation and nonzero integral at width comparable to \(D\); it is \textbf{not} asserted for arbitrary jagged weights. It allows \(K^{5/2}=o(\log N)\). Independent fixed changes of the physical Weyl-Clifford frames on the input and output are allowed, even depending on dimension, chosen before the clock. In particular the assertions are not restricted to classical outcomes in the position basis. Taking a maximum over all Clifford frames \emph{after} observing a single clock is not assumed in (1).
+
+\textbf{True row input and signed polarization.} TRACE1506, equation (all-label-log-spectral-row), gives for each nonzero ordinary Weyl \(W_s\) and its probability \(\mu_s=\langle W_s,E_Q(\cdot)W_s\rangle_{\mathrm{HS},N}\) the uniform bound \(C/\log N\) for every angular arc of length \(\le c/\log N\). Define the generally complex paired spectral measure \(\sigma_{ba}=\langle W_b,E_Q(\cdot)W_a\rangle\). Cauchy--Schwarz on partitions gives \(|\sigma_{ba}|(J)\le(\mu_b(J)\mu_a(J))^{1/2}\) for any Borel set \(J\), hence its total variation is at most one. For nonzero \(a,b\), its variation on every arc of length \(1/D\) is at most \(C/\log N\). The true signed coefficient is \(c_{ba}(m)=\tau_N(W_b^*U^m W_a U^{-m})=\int e^{im\theta}\,d\sigma_{ba}(\theta)\). The scalar vector is an exactly reducing eigenvector, so entries involving just one zero label vanish, \(c_{00}=1\).
+
+Two elementary circle estimates, uniform in \(a,b\ne0\), are \[
+   \mathbb E_m|c_{ba}(m)|^2\le C/\log N,\qquad
+   |\mathbb E_m c_{ba}(m)|\le C/\log N\quad\text{for the smooth weights in (2)}. \tag{3}
+\] To see the first even at arbitrarily translated starts, majorize the interval by a constant times a \textbf{shifted} triangular time window of width \(3D\) normalized by \(D\). Positivity is used only on \(|c_{ba}(m)|^2\). Its spectral integral kernel is the normalized Fejér kernel times a unimodular phase from the start, dominated by \(C/(1+D^2\operatorname{dist}(\theta-\phi,2\pi\mathbb Z)^2)\). Integrate first in \(\theta\) against \(|\sigma_{ba}|\) using inverse-square summation of successive \(1/D\) arcs from \(\phi\), and then in \(\phi\) against a measure of mass at most one. This is the polarized and translated variant of the diagonal estimate used in TRACE1535. For (2), a normalized sampled smooth window has second differences of \(\ell^1\) norm \(O(D^{-2})\): integrate the bounded variation measure of its first derivative against interval averages and include the normalization. Its total \(\ell^1\) is one, so two differences bound the absolute Fourier kernel by the same \(C/(1+D^2\operatorname{dist}(\theta,2\pi\mathbb Z)^2)\). One integration against \(|\sigma_{ba}|\) proves the second estimate. Arbitrary modulation in clock time shifts the spectral center and leaves the latter bound unchanged.
+
+\textbf{Growing quantum register, not \(K^2\) independent classical tests.} Regard the physical copy \(\mathcal A_K=M_K\otimes I\) in normalized HS space. Its elementary matrix \(E_{db}\otimes I=P_d T^{b-d}\) where \(T\psi(x)=\psi(x+1)\), and \(P_d\) is the position filter \(x\equiv d\bmod K\). There is no carry ambiguity: only output positions \(d+Ky\) survive and their chosen input is exactly \(b+Ky\). The filter is a linear combination of the \(K\) characters \(Z^{lN/K}\), \(0\le l<K\), \(Z\psi(x)=e^{2\pi ix/N}\psi(x)\). Hence the \emph{entire} algebra sits in the span of at most \((2K-1)K\) ordinary Weyls with labels \((t,lN/K)\), \(|t|<K\). The traceless algebra sits in the span with the single zero label removed by HS orthogonality. Using projections onto spans, instead of summing bounds for each digit matrix, avoids a growing Fourier-norm loss. Independent Clifford changes merely permute the two corresponding label lists and change phases.
+
+Take normalized HS orthonormal traceless bases in the input and output algebras. Let \(G_m\) be the matrix of the compressed conjugation \(Q^m\) between them. The scalar component is exactly the depolarizing channel; trace preservation and unitality give zero off-scalar blocks. Thus \(G_m\) is the nonzero block of the superoperator \(\Phi_m-\mathcal D_K\) (using ordinary HS bases on both sides gives the same matrix). For both the individual operator and its smooth clock mean, its squared Frobenius norm is no larger than the sum of the squared entries in the two enlarged ordinary-Weyl lists. This follows twice by orthogonal projection contraction in HS norm and holds without independence among entries. By (3), \[
+ \mathbb E_m\|G_m\|_{\rm F}^2\le C K^4/\log N,\qquad
+ \|\mathbb E_m G_m\|_{\rm F}\le C K^2/\log N                             \tag{4}
+\] in the corresponding two cases.
+
+For clarity, any linear map \(\Delta:M_K\to M_K\) obeys \(\|\Delta\|_\diamond\le \sqrt K\,\|\Delta\|_{\mathrm{superop,F}}\). Indeed its unnormalized Choi matrix \(J=\sum_{ab}E_{ab}\otimes\Delta(E_{ab})\) has \(\|J\|_2=\|\Delta\|_{\mathrm{superop,F}}\) by entries. A trace-norm unit input on any ancilla tensored with \(M_K\) is a convex combination (by singular value decomposition with nonnegative weights) of \(|x\rangle\langle y|\) for unit bipartite \(x,y\). Write \(x=(A\otimes I)\sum_i|ii\rangle,\ y=(B\otimes I)\sum_i|ii\rangle\), where \(A,B\) map \(\mathbb C^K\) to the ancilla, \(\|A\|_2=\|B\|_2=1\). The output is \((A\otimes I)J(B^*\otimes I)\), with trace norm at most \(\|A\|_{\rm op}\|J\|_2\|B^*\otimes I\|_2\le\sqrt K\|J\|_2\). Applying this to (4) proves (1),(2). No estimate of the full \(N\)-dimensional channel in diamond norm is asserted.
+
+\subsubsection{2. Simultaneous all-subgroup mixing of the genuine Weyl energy}
+
+The positive distribution \(P_m(s)=|\tau_N(W_s^*U^m)|^2\) has mass one; its ordinary symplectic characters are the true \(c_{aa}(m)\), up to a harmless global Fourier sign (TRACE1535). It is not a distribution on perturbed gates. For every subgroup \(H\le\Gamma\), every coset \(t+H\), the smooth weights of (2) thus give \[
+ |\mathbb E_m P_m(t+H)-|H|/N^2|\le C/\log N,                             \tag{5}
+\] uniformly even for affine sets of density bounded away from zero or vanishing arbitrarily slowly. Indeed the coset indicator has coefficient \(1/[\Gamma:H]\) times unit phases on its annihilator and zero elsewhere. In particular the true primitive-displacement fraction at the original clocks is \(1-p^{-2}+O(1/\log N)\), while the fraction of labels of depth exactly \(d<n\) is \((1-p^{-2})p^{-2d}+O(1/\log N)\); each fixed \(d\) has a determined positive limit. In the exact positive frame 892b74f2, (5) gives for \textbf{all} its \(Q_0=p^k<N/2\), with \(w\) the unnormalized canonical squared tent and \(V_N=\sum_m w_m P_m(0)\), \[
+ \frac{Q_0^2}{N}\mathbb E_B[T_B-V_N]=
+ \frac{\sum_m w_m}{N}\left(1-\frac{Q_0^2}{N^2}+O(1/\log N)\right).
+\] Here the excluded set is the complete torsion subgroup of size \(Q_0^2\); orientation averaging concerns measuring the single fixed dynamics. At \(Q_0=N/p\) the previously negligible density correction is \(1/p^2\), not zero. Neither side gives \(V_N\) by itself.
+
+There is also a genuine one-clock statement. Simultaneously for all affine subgroups, \textbf{including those selected after seeing the propagator at that clock}, \[
+ \left(\mathbb E_m\sup_{H,t}|P_m(t+H)-|H|/N^2|^2\right)^{1/2}
+       \le C(\log N)^{-1/4}.                                              \tag{6}
+\] For \(L=p^\ell\), let \(p_m^{(L)}\) be the ordinary reduction of \(P_m\) onto the \(L^2\) residues mod \(L\). Quotient Parseval and the first estimate in (3) give \(\mathbb E_m\sum_x|p_m^{(L)}(x)-L^{-2}|^2\le C/\log N\), hence the rms total-variation distance from uniform is \(\le CL/\sqrt{\log N}\). Every subgroup of index \(\le L\) contains \(L\Gamma\), and thus its cosets are events of this single reduction. When \([\Gamma:H]>L\), the finite abelian \(p\)-group \(\Gamma/H\) has a quotient of order exactly \(L\) (successively use its cyclic factors); thus \(H\) is contained in an index-\(L\) subgroup. Its coset mass is at most \(L^{-1}\) plus that same total variation; its uniform density is also at most \(L^{-1}\). The supremum in (6) is therefore bounded pointwise by the single total variation plus \(L^{-1}\). Choose the \(p\)-power \(L\) comparable to \((\log N)^{1/4}\). This is an additive discrepancy; it does not identify a \(1/N^2\) relative single-cell probability.
+
+A coordinate-free weak consequence for the actual commuting energy data is joint real-torus and \(p\)-adic equidistribution in empirical probability. At each finite depth \(d\), map \(s\) to \((s/N\bmod1,\ s\bmod p^d)\). Every nontrivial fixed character of that product lifts to a nonzero label for all sufficiently large \(n\), so (3) makes the second moment of its \(P_m\)-integral tend to zero. Finite trigonometric approximation of continuous functions gives convergence to Haar product. Equivalently use any embeddings of the finite residues into \(\mathbb Z_p^2\) that preserve the low digits; cylinder approximation gives the joint \(\mathbb T^2\times\mathbb Z_p^2\) weak limit in probability. This statement concerns the commuting \textbf{displacement labels}, not simultaneous measurements of incompatible physical position/momentum observables.
+
+\textbf{Boundaries.} The higher digits have actually been traced out in (1), and the \(K\)-digit input is coupled only to a maximally mixed higher-digit environment, not arbitrary preparation on the entire Hilbert space. Generic true-unitary reduced channels need not depolarize (the identity leaves the register intact). Finite readouts or averages over unphysical kicks were not substituted. The canonical scalar involves the single point \(s=0\) at the much finer scale \(\mathbb E_mP_m(0)\sim 1/N\), which (1)--(6) do not resolve. No conclusion on the full \(8/3\) plateau or weak Sine-2 follows.
+
+% BGS-TRACE-2118 source SHA256: 31ac09511d1a2636145b3509877808c6c323a4699160aa65e02b32d85b150147
+\noindent\textbf{BGS-TRACE-2118.} \BgsSource{mathematics/fixed-map/physical_polynomial_digit_channel_by_neutral_cone_large_sieve.md}{Maintained source.}\par
+\subsection{The true Heisenberg channel mixes a polynomial-dimensional physical digit register}
+
+Use the original fixed physical \(U_N\), \(N=41^n\), the base-41 position split \(x=d+Ky\) and actual reduced channel \(\Phi_m\) of the preceding \emph{literal digit subsystem} theorem (fa8f118d). This is an additional conclusion for the actual register in its native coordinate axes; it does not assert invariance under arbitrary moving input/output metaplectic encodings. Let \(K=41^j\mid N\). For some fixed \(\delta>0\) the following holds uniformly for \textbf{all} \(K\le N^\delta\), including polynomially growing quantum registers, and any translated clock band of length \(D\asymp N\). Write \(\|\cdot\|_2\) for the Hilbert--Schmidt norm (normalizing it by ambient dimension gives identical induced norms). For every empirical clock law bounded by \(C/D\) there, \[
+ \sup_{X\ne0}\ \frac{\mathbb E_m\|(\Phi_m-\mathcal D_K)X\|_2^2}{\|X\|_2^2}
+       \le \frac C{\log N}.                                                   \tag{1}
+\] The same bound holds with an arbitrary untouched reference tensored on both channels and with general joint operators \(X\). Smooth normalized averages as in fa8f118d (in particular the original canonical squared tent) satisfy \[
+  \|\mathbb E_m\Phi_m-\mathcal D_K\|_{2\to2}\le C/\log N.                     \tag{2}
+\] For the genuine \emph{single-clock} register channels the sharper diamond estimates are \[
+ \left(\mathbb E_m\|\Phi_m-\mathcal D_K\|_\diamond^2\right)^{1/2}
+       \le C K^{3/2}/\sqrt{\log N},\qquad
+ \|\mathbb E_m\Phi_m-\mathcal D_K\|_\diamond\le C K/\log N                    \tag{3}
+\] with smooth weights only in the second assertion. Thus the actual channel tends to depolarizing completely at typical individual clocks for \(K^3=o(\log N)\), and its actual smooth mean completely depolarizes for \(K=o(\log N)\). It is the Hilbert--Schmidt input/output conclusions (1)--(2), not the growing diamond conclusions, that reach polynomial register dimension. In (1) the input can be chosen adversarially with knowledge of the entire clock band but not in response to each clock before taking the stated supremum.
+
+\subsubsection{Physical splitting and a dimension-free arc estimate}
+
+Write \(\mathcal Q=\operatorname{Ad} U_N\) and \(E(J)\) for its spectral projection on the angular arc \(J\). Embed the traceless digit algebra by \(X\mapsto X\otimes I_{N/K}\) into normalized physical HS space, with image projection \(P\). As in fa8f118d the image lies in a sparse Weyl coordinate list: in the \((k,c)\) convention for the conic estimate (position character \(k\), spatial shift \(c\)), it is the union of \[
+ S_0=\{(0,c):0<|c|<K\},\qquad
+ S_1=\{(lN/K,c):1\le l<K,\ |c|<K\}
+\] with labels centered modulo \(N\). The scalar is absent. This is obtained from the exact no-carry matrix units of that physical algebra; neither a different ensemble of Weyl perturbations nor classical coarse graining is being substituted.
+
+Fix the sufficiently small exponent \(\kappa_*>0\) in TRACE1509 with its mixed logarithmic high-Weyl power \(\gamma>0\). Choose \(\delta<\min(1/100,\gamma/8,(1-\kappa_*)/2)\). Every \(S_1\) label has centered \(|k|\ge N/K\ge N^{1-\delta}\); its entire list has at most \(2K^2=o(N^{\gamma/2})\) elements. The arbitrary sparse high-subspace arc estimate of TRACE1509 gives \[
+ \|P_{S_1}E(J)P_{S_1}\|\le C/\log N,\qquad |J|\le c_1/\log N,
+\] uniformly over all such arcs. Equivalently, on the full \(S_1\) block the nonzero-lag Schur row bound is \(2K^2 C N^{-\gamma}\) through \(c\log N\), by the mixed high row estimate, so positive Fejér gives the same conclusion.
+
+The entire remaining \emph{line}, rather than a ball of radius \(K\), is crucial. On each \(s=(0,c)\in S_0\), the stable and unstable coordinates \(u=k+c/\sqrt2\) and \(v=k-c/\sqrt2\) have equal absolute value. Therefore the polynomially conditioned conic weight \(b\) in b102752b is \textbf{identically one on the whole line}. Use that result's signed estimate \(\|b P' \mathcal Q P'' b^{-1}\|\le1/4\) for arbitrary two submasks of \(0<M\le N/100\). To justify the insertion of these masks, choose \(R=N^{1/50}\) and increasing balls of radii \(8^jR\) through \(H=\lfloor c\log N\rfloor\), shrinking \(c>0\) to keep even the last ball in \(M\le N/100\). The actual one-edge truncation error and telescoping estimate (21969cae (3), b102752b before (2)) are superpolynomial for this \emph{fixed} initial exponent; no limit order involving a moving exponent is invoked. Both ends are projected down to \(S_0\) and all intermediate diagonal \(b\) factors cancel. The unweighted telescoping error is added \textbf{outside} the conic expression. This proves \[
+ \|P_{S_0}\mathcal Q^{h}P_{S_0}\|\le 4^{-|h|}+O_A(N^{-A}),
+              \qquad 1\le |h|\le H.                                         \tag{4}
+\] The endpoint factor \((1+R)^{48}\) for general returning endpoints is absent on this exact line, and negative lags follow by adjunction. Fejér's positive arc majorant at any center now gives \(\|P_{S_0}E(J)P_{S_0}\|\le C/\log N\): its angular kernel \(|H^{-1}\sum_{h=0}^{H-1}e^{ih\theta}|^2\) is bounded below on \(|\theta|\le c/H\), has coefficient mass per lag at most \(1/H\), and the nonzero-lag norms in (4) have bounded sum. Finally, \[
+ \sup_{|J|\le c_1/\log N}\|P E(J)P\|
+     \le \sup_J\big(\|E(J)P_{S_0}E(J)\|+\|E(J)P_{S_1}E(J)\|\big)
+     \le C/\log N=:\omega_N.                                                \tag{5}
+\] Here reciprocal orthogonal projection sandwiches have the same norm; no off-block entry counting or phase positivity is needed.
+
+\subsubsection{Operator-valued time averaging without a rank cost}
+
+We give the finite large-sieve argument, since entrywise Cauchy alone would forfeit the polynomial-dimensional assertion. For any orthogonal projection \(P\) with \(\sup_{|J|\le 1/D}\|P E(J)P\|\le\omega\), and any unitary \(\mathcal Q\) with spectral resolution \(E\), one has \[
+ \left\|\frac1D\sum_{m=M}^{M+D-1}\mathcal Q^{-m}P\mathcal Q^m\right\|
+             \le C\omega .                                                  \tag{6}
+\] A common clock translation is unitary conjugation, so begin at zero. In dual synthesis form it suffices to show \(\|\sum_{m=0}^{D-1}\mathcal Q^{-m}v_m\|^2\le C D\omega\sum_m\|v_m\|^2\) for \(v_m\in\operatorname{ran}P\). Put \(F(t)=\sum_m e^{-imt}v_m\). In finite dimension its left hand side is \(\sum_\lambda\|E_\lambda F(\theta_\lambda)\|^2\). For normalized Haar measure on the angle circle take the de la Vallée-Poussin kernel \(k=2F_{2D}-F_D\), where \(F_d(t)=d^{-1}|\sum_{j=0}^{d-1}e^{ijt}|^2\). Its Fourier coefficients are precisely one for \(|h|\le D\); hence \(k*F=F\), \(\int|k|\le3\), and \(|k(t)|\le CD/(1+D^2\operatorname{dist}(t,2\pi\mathbb Z)^2)\). Vector Cauchy--Schwarz gives \[
+ \|E_\lambda F(\theta_\lambda)\|^2
+  \le 3\int |k(\theta_\lambda-t)|\|E_\lambda F(t)\|^2\,dt/(2\pi).
+\] For each \(t\), insert \(P\) on both sides of \(\sum_\lambda |k(\theta_\lambda-t)|E_\lambda\). Partition into \(1/D\) arcs by distance from \(t\); positivity gives operator norm at most \(CD\omega\sum_{j\ge0}(1+j^2)^{-1}\). Ordinary Parseval on the vector polynomial finishes (6), without assuming operator measures commute or losing \(\operatorname{rank}P\). Dominating empirical weights by \(C/D\) preserves the positive statement. Embedded traceless inputs and the reduced HS projection have precisely the normalized physical norms here; the scalar blocks cancel. Equations (5),(6) prove (1). With an arbitrary reference expand \(X\) in reference HS matrix units, apply (1) to each physical block and sum the squares. This does not upgrade the assertion to arbitrary unobserved higher-digit environment states.
+
+For (2), any pair of unit physical HS vectors \(x,y\) in \(\operatorname{ran}P\) has complex spectral measure \(\langle x,E(\cdot)y\rangle\) of total variation at most \(\omega_N\) on every \(1/D\) arc by partition Cauchy--Schwarz and (5). Integrating the smooth clock kernel \(O((1+D^2\operatorname{dist}(\theta,2\pi\mathbb Z)^2)^{-1})\) as in fa8f118d gives the bound uniformly over the unit vectors; take their supremum. For the individual-clock part of (3) sum (1) over a normalized HS basis of \(K^2-1\) traceless inputs and apply the finite inequality \(\|\Delta\|_\diamond\le\sqrt K\,\|\Delta\|_{\mathrm{superop,F}}\) proved there. For the mean use \(\|\Delta\|_\diamond\le K\|\Delta\|_{2\to2}\): a rank-one trace-norm unit input \(|x\rangle\langle y|\) with an arbitrary ancilla has left and right Schmidt supports of dimension \(\le K\) in that ancilla. After acting only on the register its output has rank at most \(K^2\), hence trace norm at most \(K\) times its HS norm. The HS operator bound is unchanged by tensoring identity. Singular value decomposition handles general inputs.
+
+\textbf{What remains unresolved.} A single-clock polynomial register's complete diamond convergence is not inferred by interchanging supremum and averaging. Even (2) is a coarse physical channel in the stated normalized-HS norm, not the full physical unitary at \(K=N\). In particular the unweighted global scalar \(V_N\), its signed off-diagonal residual and weak Sine-2 remain unevaluated.
+
+\endgroup

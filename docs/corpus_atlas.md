@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2516 maintained proof notes; 10 topic views; 2052 core claim IDs.**
+**2523 maintained proof notes; 10 topic views; 2055 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1981 |
+| proved | 1984 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2314 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2321 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -858,6 +858,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Full canonical rank-aperture stability and native all-innovation pure-high reduction](../mathematics/fixed-map/native_full_canonical_rank_aperture_pure_high_reduction.md) | `BGS-TRACE-1211` (proved) |
 | [Exact signed autocorrelation of complete character histories, and unavoidable dense coherent cancellation](../mathematics/fixed-map/native_full_character_history_signed_autocorrelation.md) | `BGS-TRACE-2057` (proved) |
 | [Actual full-chart net-deck marking and complete sparse nonlinear jump deletion](../mathematics/fixed-map/native_full_chart_net_deck_and_sparse_nonlinear_jump_signed_deletion.md) | `BGS-TRACE-1331` (proved) |
+| [A power saving in the complete compatible scalar fourth and higher moments of the literal kicked cat](../mathematics/fixed-map/native_full_compatible_scalar_moment_power_saving.md) | Consult proof and full ledger |
 | [Full critical coherent hard pairing union has monitored trace two](../mathematics/fixed-map/native_full_critical_coherent_pairing_union_trace_two.md) | `BGS-TRACE-1277` (proved) |
 | [Full near-diagonal tensor monitor contracts at logarithmic times: exact torus hyperbolic dispersion and entropy counting](../mathematics/fixed-map/native_full_diagonal_monitored_pressure_contraction.md) | `BGS-TRACE-1266` (proved) |
 | [Full-frequency diagonal Poisson susceptibility comparison and mesoscopic classical density](../mathematics/fixed-map/native_full_frequency_poisson_susceptibility_unmarked_diagonal_bridge.md) | `BGS-TRACE-1376` (proved) |
@@ -922,6 +923,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Local seam factorization and cancellation of growing unbalanced partner families](../mathematics/fixed-map/native_growing_multiblock_unbalanced_pair_factorization.md) | `BGS-TRACE-1484` (proved) |
 | [Native growing-rank comb flatness at the four-ninths threshold](../mathematics/fixed-map/native_growing_rank_comb_flatness_four_ninths.md) | `BGS-TRACE-1120` (proved) |
 | [Growing arithmetic relation width with full-period lags in the true winding sum](../mathematics/fixed-map/native_growing_relation_width_and_carry_suppression.md) | Consult proof and full ledger |
+| [A growing-order, relative scalar moment ladder for every physical compatible return](../mathematics/fixed-map/native_growing_scalar_moment_ladder_and_tilted_extremes.md) | Consult proof and full ledger |
 | [Growing library of actual short primitive loop insertions: deletion of the entire shoreline](../mathematics/fixed-map/native_growing_short_primitive_insertion_library_shore.md) | `BGS-TRACE-1141` (proved) |
 | [Single-source invariant-area deletion for growing long tracks of every relative cycle type](../mathematics/fixed-map/native_growing_transposition_long_track_invariant_area_deletion.md) | `BGS-TRACE-1494` (proved) |
 | [Actual half-density pair population: entropy cost of covering generic W6 pairs by affine template libraries](../mathematics/fixed-map/native_half_density_pair_template_entropy_coverage.md) | Consult proof and full ledger |
@@ -1491,6 +1493,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Arbitrarily long physical winding packets: uniform half-density Fourier decay](../mathematics/fixed-map/physical_guard_free_compact_packet_20261202.md) | Consult proof and full ledger |
 | [Direct finite cutoff: over 70% of the binary transitions stay in a half circle](../mathematics/fixed-map/physical_half_circle_binary_transition_certificate.md) | `BGS-TRACE-539` (proved) |
 | [All-independent-root long-shadow interference beyond half a clock, and a literal obstruction at half](../mathematics/fixed-map/physical_half_clock_signed_collision_20261208.md) | Consult proof and full ledger |
+| [The literal Heisenberg propagator depolarizes a growing physical digit subsystem](../mathematics/fixed-map/physical_heisenberg_low_digit_quantum_channel_and_all_coset_mixing.md) | Consult proof and full ledger |
 | [Physical homoclinic phase and the actual leading-weight dictionary](../mathematics/fixed-map/physical_homoclinic_weights.md) | Consult proof and full ledger |
 | [An exponentially large physical horizontal interclass family with negligible signed contribution](../mathematics/fixed-map/physical_horizontal_guarded_exponential_interclass_2026-12-04.md) | Consult proof and full ledger |
 | [Hard kick-energy restrictions for the actual quantum map](../mathematics/fixed-map/physical_kick_energy_jump_tube.md) | Consult proof and full ledger |
@@ -2128,6 +2131,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A fixed physical kicked cat: typical Breit–Wigner eigenstate profiles and a spectral-projector transition kernel](../mathematics/fixed-map/physical_parametric_eigenstate_line_shape.md) | `BGS-TRACE-425` (proved) |
 | [A uniform mesoscopic joint and individual local density law for the literal parametric spectrum](../mathematics/fixed-map/physical_parametric_local_density.md) | `BGS-TRACE-426` (proved) |
 | [The exact antipodal Pell phase average and its short-box obstruction](../mathematics/fixed-map/physical_pell_antipodal_folded_phase_and_short_box_obstruction_20261209.md) | Consult proof and full ledger |
+| [The true Heisenberg channel mixes a polynomial-dimensional physical digit register](../mathematics/fixed-map/physical_polynomial_digit_channel_by_neutral_cone_large_sieve.md) | Consult proof and full ledger |
 | [Positive near-Planck Weyl capture of the whole pinned trace and the actual critical 8/3 excess](../mathematics/fixed-map/physical_positive_weyl_frame_full_pin_and_critical_bias.md) | Consult proof and full ledger |
 | [Haar phase and Gaussian log-modulus for the primitive diagonal orbit measure](../mathematics/fixed-map/physical_primitive_diagonal_phase_modulus_joint_20261208.md) | Consult proof and full ledger |
 | [The literal two-coupling echo at arbitrarily late clocks: shifted energy and a coherent-return deficit](../mathematics/fixed-map/physical_relative_echo_late_blocks.md) | `BGS-TRACE-427` (proved) |
@@ -2264,6 +2268,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2113: Positive Weyl readouts of the full pin, critical bias and the spectral diagonal](../mathematics/fixed-map/registration_trace_2113.md) | `BGS-TRACE-2113` (proved) |
 | [BGS-TRACE-2114: Unbiased subcritical Weyl readout and a polynomially conditioned conic endpoint](../mathematics/fixed-map/registration_trace_2114.md) | `BGS-TRACE-2114` (proved) |
 | [BGS-TRACE-2115: Extensive long singly-unmatched time on both shores of the literal W6 residual](../mathematics/fixed-map/registration_trace_2115.md) | `BGS-TRACE-2115` (proved) |
+| [BGS-TRACE-2116: Power savings for the full compatible fourth and higher scalar moments at every Heisenberg clock](../mathematics/fixed-map/registration_trace_2116.md) | `BGS-TRACE-2116` (proved) |
+| [BGS-TRACE-2117: A growing-order scalar moment ratio and tilted extreme tails for complete compatible returns](../mathematics/fixed-map/registration_trace_2117.md) | `BGS-TRACE-2117` (proved) |
+| [BGS-TRACE-2118: Complete physical digit-channel mixing, all-coset Weyl energy and a polynomial HS register](../mathematics/fixed-map/registration_trace_2118.md) | `BGS-TRACE-2118` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |
