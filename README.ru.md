@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2253 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2316.**
-Доказано в заявленном объёме: 2182; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2258 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2321.**
+Доказано в заявленном объёме: 2187; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2321](mathematics/fixed-map/registration_trace_2321.md) | Actual full Abel/log energy and entire Schur partition TV transfer under smooth run deletion | proved |
+| [BGS-TRACE-2320](mathematics/fixed-map/registration_trace_2320.md) | Exact multicolor smooth run automaton Fredholm factorization and whole Planck-disk determinant deletion | proved |
+| [BGS-TRACE-2319](mathematics/fixed-map/registration_trace_2319.md) | Global cyclic categorical low-entropy itinerary union suppression with overlap control | proved |
+| [BGS-TRACE-2318](mathematics/fixed-map/registration_trace_2318.md) | Actual signed anchored low-entropy arbitrary smooth itinerary language deletion | proved |
+| [BGS-TRACE-2317](mathematics/fixed-map/registration_trace_2317.md) | Uniform actual moving-aperture chronological nuclear decay along arbitrary local itinerary words | proved |
 | [BGS-TRACE-2316](mathematics/fixed-map/registration_trace_2316.md) | Actual cyclic soft union of all smooth long-run marks has arbitrary signed suppression | proved |
 | [BGS-TRACE-2315](mathematics/fixed-map/registration_trace_2315.md) | Arbitrary signed suppression of fixed smooth chronological runs with unchanged actual TRACE765 graph weights | proved |
 | [BGS-TRACE-2314](mathematics/fixed-map/registration_trace_2314.md) | Actual corrected multiplicative chronological marked transfer and signed Heisenberg graph suppression | proved |
@@ -139,11 +144,6 @@ $$
 | [BGS-TRACE-2308](mathematics/fixed-map/registration_trace_2308.md) | Exact balanced rational-character representation of the global lower secular channel and sharp Haar L2 scales | proved |
 | [BGS-TRACE-2307](mathematics/fixed-map/registration_trace_2307.md) | Bounded true critical chronological quantum aperture trace norm via analytic mixed-endpoint transport | proved |
 | [BGS-TRACE-2306](mathematics/fixed-map/registration_trace_2306.md) | Native reciprocal Schur radial energy and negligible logarithmic terminal collar | proved |
-| [BGS-TRACE-2305](mathematics/fixed-map/registration_trace_2305.md) | Exact global anti-reciprocal secular polynomial and directional Gram deficit with universal conditioning obstruction | proved |
-| [BGS-TRACE-2304](mathematics/fixed-map/registration_trace_2304.md) | Exact nonnative determinant completion obstruction preserving protected physical insertion families | proved |
-| [BGS-TRACE-2303](mathematics/fixed-map/registration_trace_2303.md) | True chronological quantum aperture norm bound and critical classical mark obstruction | proved |
-| [BGS-TRACE-2302](mathematics/fixed-map/registration_trace_2302.md) | Exact native critical fixed-point run Poisson retention and lattice-sensitive signed Gram normalization | proved |
-| [BGS-TRACE-2301](mathematics/fixed-map/registration_trace_2301.md) | Exact operator-uniform Heisenberg dephasing void equivalence and nuclear assignment/Hessian response | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
