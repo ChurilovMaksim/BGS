@@ -1,0 +1,61 @@
+{
+  "2217": {
+    "title": "All-order multiplicative nonresonance modulo determinant of the actual native Floquet spectrum at every nonzero algebraic coupling",
+    "scope": "N=41^n, any real nonzero algebraic t, any integer exponent vector not constant: the product of the actual eigenvalues is transcendental. Constant vectors are determinant powers and algebraic on the tower. Applies in particular to every distinct equal-degree multiset pair at every degree. No quantitative separation in N/order, and no implication of deterministic Sine₂. The abstract algebraic generator/minor statement is conditional on its explicit hypotheses.",
+    "proofs": [
+      {
+        "path": "root_polynomial/allorder/native_all_order_multiplicative_nonresonance_via_adjacent_minor_defect.md",
+        "sha256": "5ea7c7a5d0505de51bfebe3eeeea0307ebaaf7aa91cc2a1afc3ce211b9b72abe"
+      }
+    ],
+    "audits": [
+      {
+        "path": "spectral/review_allorder/independent_all_order_adjacent_minor_audit.md",
+        "sha256": "b828ad4679aa81b4ad94b6ca4c8b344b0405071d8f4859cd87c2d8773d76a404"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "root_polynomial/allorder/verify_native_all_order_nonresonance.py",
+        "sha256": "a92cab4ede8811ccb342177ca77c9a079471f77d565d17cc4f839df1bbb5eebb"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "root_polynomial/allorder/NativeAllOrderNonresonanceFinite.lean",
+        "sha256": "25706a9b5608408fddbad6d1c2fc143e0803bd7792c16c7ff97ac16fa3a61f86"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "root_polynomial/allorder/allorder-python.json",
+        "sha256": "13fe12cd5e2a1a41b886203f3e076f7c8c686898268825a928eb31135154ea75"
+      },
+      {
+        "path": "root_polynomial/allorder/allorder-lean.log",
+        "sha256": "e8967c420d1bc713c056c75a972b39ccf7f36f007c827decda4fa86edb7f2df1"
+      },
+      {
+        "path": "spectral/review_allorder/independent-finite.log",
+        "sha256": "03c5a6e7b48b1fb63e78ee9ef7e21d994274c23c8353d83534d39c76bdc14618"
+      }
+    ],
+    "dependencies": [
+      "BGS-FM-001",
+      "BGS-FM-008",
+      "BGS-TRACE-1387",
+      "BGS-TRACE-2209"
+    ],
+    "externals": [
+      "EXT-POPESCU-2023"
+    ],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "spectral/review_allorder/independent_adjacent_minor_nonresonance.py",
+        "sha256": "6602799f011a769b74070f9d24afe7c24d5ea4923eb35e0b74db78e64a0e30b7"
+      }
+    ]
+  }
+}

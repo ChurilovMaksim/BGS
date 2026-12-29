@@ -1,0 +1,51 @@
+{
+  "base": "a0f05ee0a01074e33dc34d7ada15da2688ce4e9c",
+  "frozen_manifest_sha256": "9cbd9293bb88c17482009dfb5fe66df99df05cecb6a061f00d7dd4ca7bff00a7",
+  "original_assets_checked": 95,
+  "canonical_differences": [
+    [
+      "2206",
+      "verifiers",
+      [
+        "--- \n",
+        "+++ \n",
+        "@@ -5,2 +5,4 @@\n",
+        " \"\"\"",
+        "+if not __debug__:",
+        "+    raise RuntimeError('optimized Python prohibited')",
+        " import argparse"
+      ]
+    ]
+  ],
+  "equation_locators": [
+    "E15",
+    "E19"
+  ],
+  "global_lean_import_reuse": {
+    "import Bgs.NativePoissonSymmetricSquareFinite": 1,
+    "import Bgs.NativePhaseSecondToAllOrdersFinite": 1,
+    "import Bgs.NativePinMarkAndRevivalFinite": 3,
+    "import Bgs.NativeCleanSparseFilteredEchoFinite": 1,
+    "import Bgs.OptimalPortSpectralSurgeryFinite": 1,
+    "import Bgs.W6BesselOccupancyFinite": 1,
+    "import Bgs.W6JointPrivatePrimitiveFinite": 1,
+    "import Bgs.NativeExactNearFullTimeRegisterFinite": 1
+  },
+  "external_primary_byte_hash_and_counts": {
+    "E15": "\\displaystyle J_{\\nu}\\left(z\\right) \\displaystyle=\\frac{(\\tfrac{1}{2}z)^{\\nu}}{\\Gamma\\left(\\nu+1\\right)}\\prod_{k=1%\n}^{\\infty}\\left(1-\\frac{z^{2}}{{j_{\\nu,k}}^{2}}\\right),",
+    "E19": "j_{\\nu,m},y_{\\nu,m}\\sim a-\\frac{\\mu-1}{8a}-\\frac{4(\\mu-1)(7\\mu-31)}{3(8a)^{3}}%\n-\\frac{32(\\mu-1)(83\\mu^{2}-982\\mu+3779)}{15(8a)^{5}}-\\frac{64(\\mu-1)(6949\\mu^{%\n3}-1\\;53855\\mu^{2}+15\\;85743\\mu-62\\;77237)}{105(8a)^{7}}-\\dotsb,",
+    "EXT-DLMF-BESSEL-ZEROS-PRODUCT": "6ab76cdda0c9f4210df00afa72146b3b8e4d875bc79e459e3e70f83a79f8c411"
+  },
+  "preserved_claims": 2137,
+  "current_claims": 2145,
+  "preserved_external_contracts": 166,
+  "total_contracts": 167,
+  "old_external_metadata_count": 166,
+  "new_external_metadata_count": 167,
+  "added_direct_and_transitive_impact_count": [
+    3,
+    429
+  ],
+  "eight_dependency_closure_size": 924,
+  "scope": "local exact working tree preflight, not CI or strict PDF"
+}

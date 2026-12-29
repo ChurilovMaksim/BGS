@@ -1,0 +1,76 @@
+wave2 0 ed_prior_claims": 93,
+  "wrapper_links": 36,
+  "replay_tasks": 8,
+  "bounded_domains": 6,
+  "private_XML_extracts": 0,
+  "unavailable_Ward_archive_replayed": false,
+  "scope": "Mapping, bytes, status and links; not proof audit or aggregate suite."
+}
+
+bibliographic 0 and_referee_checked_application': 4, 'verification_pending_in_project': 1, 'scoped_application_checked': 66, 'verified_application_via_registered_alternative': 2}
+NON-CLAIM: metadata agreement and locator hits do not establish theorem applicability.
+
+scientific_registry 0 scientific-registry-audit: OK (2145 claims, 168 external dependencies)
+
+results 0 results-render: OK
+
+registry 0 claim-registry-render: OK
+
+research 0 Research navigation views synchronized
+
+repository 0 _julia
+PASS check_archive_contract
+PASS check_manuscript_surface
+PASS check_workflows
+PASS check_maintenance_surface
+PASS check_cpp_coverage
+PASS check_lean_coverage
+PASS check_bilingual_readmes
+PASS check_active_markdown_links
+PASS repository_audit
+
+asset_test 0 ...
+----------------------------------------------------------------------
+Ran 3 tests in 0.551s
+
+OK
+
+text_control 0 Maintained-text C0/UTF-8 audit passed (binary/evidence/archive/papers excluded).
+
+inventory 0 claim-inventory: current metadata, no proof inference
+
+canonical 1 e/research/hilbert_2201_2208_20261229/replay_canonical_render.py", line 147, in <module>
+    assert json.loads((E/'canonical_render.json').read_text())==expected
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+appendix 0 appendix-a: OK
+
+stage11 0 ...
+----------------------------------------------------------------------
+Ran 3 tests in 4.317s
+
+OK
+
+references 0 {
+  "root": "manuscript/BGS_unified.tex",
+  "input_files": 138,
+  "visited_files": 139,
+  "cited_keys": 82,
+  "bibliography_keys": 115,
+  "labels": 4800,
+  "references": 1825,
+  "unresolved_labels": [],
+  "duplicate_labels": [],
+  "errors": []
+}
+
+scope 0 manuscript-scope: OK (2145 claims)
+
+status 0 status-render: OK
+
+Traceback (most recent call last):
+  File "/workspace/shared/hilbert/dec29/handoff/reconcile/run_gates.py", line 13, in <module>
+    (H/'gate_status.json').write_text(json.dumps(out,indent=2)+'\n');assert all(rc==0 for n,rc in out)
+                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

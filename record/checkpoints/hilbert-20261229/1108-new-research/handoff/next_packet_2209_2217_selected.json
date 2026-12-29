@@ -1,0 +1,629 @@
+{
+  "2209": {
+    "title": "Every Schur character is nonzero at every power of the native algebraic pin; exact register defect obstruction",
+    "scope": "All odd N not divisible by seven, every nonzero real algebraic coupling, every nonzero integer power, every Laurent Schur signature. An exact native P-level time register leaves codimension at least P−1 (axiswise for joint rectangles); no quantitative uniform lower bound for characters.",
+    "proofs": [
+      {
+        "path": "root_polynomial/secular/native_all_secular_schur_nonvanishing_and_exact_register_defect.md",
+        "sha256": "4308f388509885b1bd91c44cc65fd3d9df99d1689bc2ca2aeadd6f0163ad4bb4"
+      }
+    ],
+    "audits": [
+      {
+        "path": "spectral/review_schur/independent-native-schur-secular-register-audit.md",
+        "sha256": "15bcb4aaef6da26d88480ed53b669b7657ad83ceb6793552f1c07972d7856dfb"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "root_polynomial/secular/verify_native_secular_register_defect.py",
+        "sha256": "6810bbcd78891c8a22f7820ff2d225a32cdc94291af5ece74efc83e32bbb54ae"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "root_polynomial/secular/NativeSecularRegisterDefectFinite.lean",
+        "sha256": "f1dc96d27470d2b570bdc689f972c83ad328a3d0df26481e82a09a66b8391ee6"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "root_polynomial/secular/secular-python.log",
+        "sha256": "73394b93cbc1182f42d00ca57f741f9e13c7736469d449daac3d72d0799ff136"
+      },
+      {
+        "path": "root_polynomial/secular/secular-lean.log",
+        "sha256": "ea4f6d8ab3931589d61c0422dc69771c9cc53a52b75da5c3197d95d01cc0c404"
+      },
+      {
+        "path": "spectral/review_schur/independent-signed-schur.log",
+        "sha256": "fdae421c99b58f03b8ee0cff2ce6d64348c4c42bce8b5c12f97c5a5896d5b7d1"
+      }
+    ],
+    "dependencies": [
+      "BGS-FM-008",
+      "BGS-TRACE-1387",
+      "BGS-TRACE-2208"
+    ],
+    "externals": [
+      "EXT-POPESCU-2023"
+    ],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "spectral/review_schur/independent_schur_register_finite.py",
+        "sha256": "eb2ce85f761b37fea0c54304512045f19186797d98a7563f5075627afcda8076"
+      }
+    ]
+  },
+  "2210": {
+    "title": "One clock-independent short native pulse exactly reconstructs the full unmarked adjoint channel; sharp signed costs and positive zero-path price",
+    "scope": "Fixed 41-marked pulse with stated superpolynomial all-fixed-degree balanced moment estimates; simultaneous one-adjoint channel at every deterministic target, one short prefix for all long pin clocks, fixed 1<p≤∞ cost spectrum and extremizer profiles. Literal zero-path positive price under specified open/closed label law. No native covariance evaluation or unrestricted high-copy sharp cost. The two independent treatments of the full adjoint cap are one result, not multiple claims.",
+    "proofs": [
+      {
+        "path": "geometry/transfer/native_exact_short_pulse_signed_pin_transfer_and_sharp_channel_cost.md",
+        "sha256": "8a23c4f0a4dc6d25f690840da10d17c80ec436e7eeac709aedaa1ccfe32bbc18"
+      },
+      {
+        "path": "geometry/transfer/native_complete_signed_cost_spectrum_and_positive_zero_path.md",
+        "sha256": "23370695db0b17b1232d37d793fcf1af4334e53a4d8ac185daa473ee006f0631"
+      },
+      {
+        "path": "fundamental/optimal_signed_reconstruction_of_the_full_native_unitary_channel.md",
+        "sha256": "db738b4aad7ded8ec595b00798271eea98d0c07c9e27d501add07e0cb02f3a6b"
+      }
+    ],
+    "audits": [
+      {
+        "path": "fundamental/audits/independent_short_pulse_full_channel_8a23c4f0.md",
+        "sha256": "9b97bb0adb32bb679dac0f20645ba60d25e22d8b93bb32af0692b5d0623df56f"
+      },
+      {
+        "path": "fundamental/audits/independent_one_adjoint_lp_cost_spectrum_review.md",
+        "sha256": "f8f0c512b07e3ad7e1366607d4e1082b068b16a33feda2bbc5386bffae952e87"
+      },
+      {
+        "path": "geometry/review_fullchannel/independent_quartic_channel_minimax.md",
+        "sha256": "bf186e5197fddd36da0ddf71c0393c60d1ba332bfecf48d7aff8baa7938f7b99"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "geometry/transfer/verify_native_signed_prefix_frame.py",
+        "sha256": "76ea49155f57d8a1f125ad1640eaf460a0570a2cc2b7436408b48c02e269e980"
+      },
+      {
+        "path": "fundamental/verify_optimal_signed_channel.py",
+        "sha256": "a4fafcaa3233bbf5244a309d1c68cf0b43c1fff3a015b3d3d5f9664d90db45c3"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "geometry/transfer/NativeSignedPrefixFrameFinite.lean",
+        "sha256": "04391330d382965dd6ea798d8bcaa56153e6af22c696f6477ea05967ef5c26e0"
+      },
+      {
+        "path": "fundamental/OptimalSignedChannelFinite.lean",
+        "sha256": "68d06b80ce06434db14673830f1d6748405c483e0744db7e96e74068e13c2af3"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "geometry/transfer/transfer-finite.json",
+        "sha256": "f3157d2a84bd211a3d69ae819060276b75bef8c73d880b427a76e5041391e5fb"
+      },
+      {
+        "path": "geometry/transfer/transfer-lean.log",
+        "sha256": "713bdc5d45e80b714dae2709af953820fde51980aee44a4a203d54d33139acfc"
+      },
+      {
+        "path": "fundamental/optimal_signed_channel_controls.json",
+        "sha256": "25d6a65fac4bb799144d7272d089b751d30c5d013dc539524de59170050168cc"
+      },
+      {
+        "path": "fundamental/OptimalSignedChannelFinite.axioms.txt",
+        "sha256": "3a087149dc0b98fa2d122ec61a7b6fec8245a886ce83dcde73645efbf3441c88"
+      },
+      {
+        "path": "fundamental/audits/independent_short_prefix_transfer.json",
+        "sha256": "ca3aa1aa481202480d7d8d8defd126210a47b4c0b8127187d4a032cf672f96fb"
+      },
+      {
+        "path": "geometry/review_fullchannel/independent-finite.json",
+        "sha256": "e8babb066c372286d1dd89b9a765156389937021d71073c512b95f995da11090"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-1967",
+      "BGS-TRACE-2011",
+      "BGS-TRACE-2201",
+      "BGS-TRACE-2202",
+      "BGS-TRACE-2203"
+    ],
+    "externals": [
+      "EXT-MECKES-MECKES-2013-UNITARY-CONCENTRATION",
+      "EXT-COLLINS-SNIADY-2004-UNITARY-WG"
+    ],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "fundamental/audits/independent_short_prefix_transfer.py",
+        "sha256": "2aae089745a6b8f7d6286523a26e0994b370f1d9eb2af1c16eb8e522650c056f"
+      },
+      {
+        "path": "geometry/review_fullchannel/verify_fourth_order_tensor_contractions.py",
+        "sha256": "a13db1ca2c20666ceb113dc7652191b01765f7dace2415f9a4e940f3acdecfd0"
+      }
+    ]
+  },
+  "2211": {
+    "title": "Exact optimal fixed-port spectral surgery for up to four packets of arbitrary multiplicities, with true native levels through 41^48",
+    "scope": "Uniform independent angles in a chord-gap/128 cube, all unselected eigenvectors unchanged. Upper rank m1+m2 for at most four separated packets; matching lower when packets are sufficiently narrow, including ≤4 distinct eigenvalues with arbitrary multiplicities. Actual tower calibration for 1≤n≤48, no beyond-range failure asserted.",
+    "proofs": [
+      {
+        "path": "fundamental/optimal_four_packet_surgery_at_native_tower_levels.md",
+        "sha256": "836f99c3aec8bf3e8149fe3111fdfe53be0e1669ceba5e2bd56e66e34f7b0b34"
+      }
+    ],
+    "audits": [
+      {
+        "path": "root_audits/four/independent_four_packet_review.md",
+        "sha256": "7ecda0171c4ea46cf33ead630ae3e43d0f7c082284946b8e5fb595cbf08f76a9"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "fundamental/verify_optimal_four_packet_surgery.py",
+        "sha256": "8c1a7679e53549f1892b65f46c0d01af33f68fbb3646ab5b04f79795dfbd740e"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "fundamental/OptimalFourPacketSurgeryFinite.lean",
+        "sha256": "d4009cd5a43d5743b2ea07896da6bb5c539c2720a471c0d0c4085df634cc732b"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "fundamental/optimal_four_packet_controls.json",
+        "sha256": "58b1af3eaa2b8de0bad80ef0c92daea540a661ab3c12e0ff64a990cd30764ab9"
+      },
+      {
+        "path": "fundamental/OptimalFourPacketSurgeryFinite.axioms.txt",
+        "sha256": "e4b40bcf9dc6bc53867c560f9f246a53afbf5d067dc8d2dbeda1b7a00ab86fbf"
+      },
+      {
+        "path": "root_audits/four/independent_four_packet_controls.json",
+        "sha256": "26dd5333f9847e58b50de0466639ff5a95c389fe3ad332fad9a547189d4f05ca"
+      },
+      {
+        "path": "root_audits/four/author_four_replay.log",
+        "sha256": "58b1af3eaa2b8de0bad80ef0c92daea540a661ab3c12e0ff64a990cd30764ab9"
+      },
+      {
+        "path": "root_audits/four/author_four_lean.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-1458",
+      "BGS-TRACE-1884",
+      "BGS-TRACE-2206"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "root_audits/four/independent_four_packet_controls.py",
+        "sha256": "87441a8f895fb5471d73a00390305e5b2246ed02249c9090861fffae635be3de"
+      }
+    ]
+  },
+  "2212": {
+    "title": "Sharp scalar conditioning cost for the actual marked trace and the distinct positive Haar exponential threshold",
+    "scope": "Uniform in deterministic exterior unitaries and eligible open/closed native Heisenberg pulses. Every diverging signed scalar cap has sharp median constant log 2, yielding threshold N/log 2 for the canonical target. Positive polynomial caps on the actual pulse fail; sharp positive log-cap asymptotic only for genuinely Haar, log L→∞ and o(N²). No pin evaluation.",
+    "proofs": [
+      {
+        "path": "fundamental/optimal_signed_pulse_and_positive_haar_conditioning.md",
+        "sha256": "f144f7545641801eeabfcf47ae7f53401413d0b2c5b5960d867cb40c561a0291"
+      }
+    ],
+    "audits": [
+      {
+        "path": "handoff/scalar29/independent_scalar_caps_review.md",
+        "sha256": "c7485bfad20b76d77570d5c177c810a34654d75edd42155bda3eb31e99b80515"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "fundamental/verify_optimal_pulse_conditioning.py",
+        "sha256": "88b3fc5acc5f4f4fba458328cef688961ea535995a2332b87628c68c7066dbaa"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "fundamental/OptimalPulseConditioningFinite.lean",
+        "sha256": "76ab7effca7595e0b6abdc553eb083216325f4408ba1430317469cda0ffd9a41"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "fundamental/optimal_pulse_controls.json",
+        "sha256": "d9c42492b980d7502a361d0308bcd0a6db7de4d0dfb85019743ae015a324951d"
+      },
+      {
+        "path": "fundamental/OptimalPulseConditioningFinite.axioms.txt",
+        "sha256": "427d347266ecce3cdfd8df618a512544b96e5592dc67b42e4bb5a02201872d84"
+      },
+      {
+        "path": "handoff/scalar29/independent_scalar_receipt.json",
+        "sha256": "6691f81a0d560e77592637d5f3dc916782a8d8aade2a5692f08fe0ce69f1375a"
+      },
+      {
+        "path": "handoff/scalar29/author_scalar_replay.json",
+        "sha256": "d9c42492b980d7502a361d0308bcd0a6db7de4d0dfb85019743ae015a324951d"
+      },
+      {
+        "path": "handoff/scalar29/author_pinned_lean.log",
+        "sha256": "63f3e16bf0258e2cc0ab3010eb1830723df9bb85097b7b72b0137b9be25a78e9"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-1967",
+      "BGS-TRACE-2201",
+      "BGS-TRACE-2203"
+    ],
+    "externals": [
+      "EXT-RAINS-1998-UNITARY-TRACE-LIS"
+    ],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "handoff/scalar29/independent_scalar_caps.py",
+        "sha256": "79cde6914eed3e65e79b223f6d5b0e6c41fadbb1f204d4b429120f3e4acb7675"
+      }
+    ]
+  },
+  "2213": {
+    "title": "Uniform all-order Edgeworth expansion for the true hard-matching Bessel saddle with sharp dense and sparse first coefficients",
+    "scope": "For every positive physical occupancy array and arbitrary diverging integer r, conditional centering exactly at the tilted integer mean. Uniform all finite orders; exact variance and skew/kurtosis corrections, true sparse/dense constants and signed saturation inheritance. Not a signed raw pin or a universality theorem.",
+    "proofs": [
+      {
+        "path": "handoff/bessel29/native_hard_bessel_all_order_uniform_edgeworth.md",
+        "sha256": "e8f4bdf5ad5d9d12a891c2c2cd9ddcb95fb7cf2d769f68a83842adf0c6d892e6"
+      }
+    ],
+    "audits": [
+      {
+        "path": "signed/handoff29_bessel_edgeworth_independent_signed_review.md",
+        "sha256": "b8c7ffb744308a912d204cb723040e75ce85bb2546eddacfc1ef0700bd37d18c"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "handoff/bessel29/verify_native_bessel_edgeworth.py",
+        "sha256": "ee349ac698a4daff0fa2ad70687e829571dec921bd0876df26b850dfa23db7f0"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "handoff/bessel29/NativeBesselEdgeworthFinite.lean",
+        "sha256": "58bc1c5315d2ba12e500d0630cdff87643b8e02f5809cd972c49f8683639185e"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "handoff/bessel29/edge-finite.json",
+        "sha256": "82b89c07c0580335d9855f4773cc5739d36c814468935b12ec0ef7d7bcda3462"
+      },
+      {
+        "path": "handoff/bessel29/edge-lean.log",
+        "sha256": "0d56eda0b87d607003ad7697fac261132e34cb2bb763899f6ca906e7b834c9c9"
+      },
+      {
+        "path": "signed/edgeworth-independent.json",
+        "sha256": "c658a8bac90cc7e89942b75b6153c8b762f3e61d699bcc6a4a5308123811cc1d"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2207"
+    ],
+    "externals": [
+      "EXT-DLMF-BESSEL-ZEROS-PRODUCT"
+    ],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "signed/audit_bessel_saddle_edgeworth.py",
+        "sha256": "915fefe6fb6db115715a8509818602b984ec9e024e5b4658bdcae1f1b2affb45"
+      }
+    ]
+  },
+  "2214": {
+    "title": "Critical pressure-scale dimension-compatible actions can prescribe every native band; Dini local actions have a sharp primitive-window rigidity dichotomy",
+    "scope": "One reassignment of orbit actions over the native 41 tower with bounded protected digits, not equality of unrestricted determinant/divisor; O(exp(−Pd)) shifts are achievable while smaller uniform scale is rigid. For one Dini local addition to the fixed map the genuine least-period phase support over all diverging-length windows is a finite rational rotation or fills the circle. Signed weights and general dimension-varying local changes not covered.",
+    "proofs": [
+      {
+        "path": "signed/native_sharp_critical_dimension_compatible_action_rephasing.md",
+        "sha256": "09ad8f05e03c98cbe8f75f471a898e500c498b1291d4172824e0a1f2c921d3ce"
+      },
+      {
+        "path": "signed/native_dini_action_rotation_dichotomy_on_every_long_primitive_window.md",
+        "sha256": "2dda49d6476793ee0303d9282835276aefccfd6d3cd1ef342c9ed5d4d28e61ee"
+      }
+    ],
+    "audits": [
+      {
+        "path": "handoff/rotation29/independent_critical_digits_and_dini_window_review.md",
+        "sha256": "2556bcb222789c500ac238cff2bf69e94c6cc41951c82383315fded65d46614a"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "signed/verify_critical_digits_and_dini_rotation.py",
+        "sha256": "47df68182913532ed7b7f58a2596f7d59344d3057bb6082aae61502a085b9be4"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "signed/W6CriticalDigitsDiniPhaseFinite.lean",
+        "sha256": "f678a16d183af275964620e45ac2f3e63c85b69357a8f4e517d6803fafa2e9c4"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "signed/digits-dini-python.json",
+        "sha256": "6ba9698f0e2a9ff8d5225f83dddfeee83a3164f9f263c0af453883fc24277fdf"
+      },
+      {
+        "path": "signed/digits-dini-lean.log",
+        "sha256": "1e0c4fe4948f35effb6e861841e6b19b7a078ecff9485c1f6cbc1c1ae0d95b91"
+      },
+      {
+        "path": "handoff/rotation29/dini-digits-independent.json",
+        "sha256": "97c79288fc75a8e3e149222a4d70440ccd9f449627a78b4753f1b355faa95961"
+      },
+      {
+        "path": "handoff/rotation29/critical-author.json",
+        "sha256": "6ba9698f0e2a9ff8d5225f83dddfeee83a3164f9f263c0af453883fc24277fdf"
+      },
+      {
+        "path": "handoff/rotation29/critical-lean.log",
+        "sha256": "1e0c4fe4948f35effb6e861841e6b19b7a078ecff9485c1f6cbc1c1ae0d95b91"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-625",
+      "BGS-TRACE-632",
+      "BGS-TRACE-1219",
+      "BGS-TRACE-1232",
+      "BGS-TRACE-1962"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "handoff/rotation29/audit_dini_and_digits_independent.py",
+        "sha256": "0e948e6c54c974f6f19e909adccf82548cbe03c8e9a3a9c53736d02ded9cad1e"
+      }
+    ]
+  },
+  "2215": {
+    "title": "Universal Brownian memory spectral band for every measurable mask, explicit interval spectral type and its sharp high-order erasure cutoff",
+    "scope": "Exact compression on limiting Gaussian white-noise circle. All measurable masks of measure s have centered spectral band [0,s]; interval maximal positive type given by explicit broken-stick law with a single possible atom. Growing chaos order yields exponential/Gamma and compound-Poisson transition in this limiting operator, not joint physical j(N) or unrestricted signed interference.",
+    "proofs": [
+      {
+        "path": "fundamental/partial_memory_universal_band_and_broken_stick_spectral_type.md",
+        "sha256": "e9fd047a25bf7ffef24d768dd2261b88a899148319e9a19c84db1b3ff7fd5643"
+      },
+      {
+        "path": "handoff/shape29/native_interval_memory_high_chaos_erasure_cutoff.md",
+        "sha256": "dcf8682edafd227d10ba7480c8bb179f50d5cc146b644b6f017c32e43c2382c0"
+      }
+    ],
+    "audits": [
+      {
+        "path": "handoff/shape29/independent_universal_mask_broken_stick_review.md",
+        "sha256": "eacc0fc2a177694b5383e590bab9aef2ec7b931553bbc0d8827b33de46012da8"
+      },
+      {
+        "path": "fundamental/audits/independent_erasure_cutoff_review.md",
+        "sha256": "58a41274920e8eae3c6672d7484cd261bd139f685dedfef0d7df3997f6a78ad1"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "fundamental/verify_broken_stick_spectral_type.py",
+        "sha256": "115611eda273f79689cc7398d1a435efe27d801f5e062a3c29d7db2628cfb61d"
+      },
+      {
+        "path": "handoff/shape29/verify_native_interval_erasure_cutoff.py",
+        "sha256": "1e3d8fb7557893de4d194c5b593bf4a8d5e016c01f086984c462f31561991bfe"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "fundamental/MemorySpectralTypeFinite.lean",
+        "sha256": "60c6d16f439339172a31ca3336b467f9a1f9b8e6a2e13ccea4f8bb44b2073d7b"
+      },
+      {
+        "path": "handoff/shape29/NativeIntervalCutoffFinite.lean",
+        "sha256": "f86d1fa6675df49d88bf69b846e81e05ec792cbd4418f7bc0681ba9a892a489f"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "fundamental/broken_stick_finite_receipt.txt",
+        "sha256": "6c6ab1d83699ebdc14dce5439b1734ca313aecc28bba73835576f38d3fef7074"
+      },
+      {
+        "path": "fundamental/broken_stick_lean_axioms.txt",
+        "sha256": "70add0194e65eede5b62f8d56b8e405877c0d33ea76198ac7a7667076289ec01"
+      },
+      {
+        "path": "handoff/shape29/type-independent.json",
+        "sha256": "ab8ad7c730d658e740a7e31e06001c384b12e7546a9c1aa10fa7f7e402c6a8e5"
+      },
+      {
+        "path": "handoff/shape29/type-author.json",
+        "sha256": "6c6ab1d83699ebdc14dce5439b1734ca313aecc28bba73835576f38d3fef7074"
+      },
+      {
+        "path": "handoff/shape29/type-lean.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "handoff/shape29/cutoff-finite.json",
+        "sha256": "665dc6f7ffb291d810daed545bb5d82107a417e28f4d649d604b453aefade0cc"
+      },
+      {
+        "path": "handoff/shape29/cutoff-lean.log",
+        "sha256": "30a9fc96212ae1775846c82fa88573a78cd792f15bcd136c2a6f1e710512f9cc"
+      },
+      {
+        "path": "fundamental/audits/independent_erasure_cutoff.json",
+        "sha256": "6d14a31d81b8f2512e11fa757b76b48412921b1299443b099b8ceee105719321"
+      },
+      {
+        "path": "fundamental/audits/erasure_author_lean.log",
+        "sha256": "30a9fc96212ae1775846c82fa88573a78cd792f15bcd136c2a6f1e710512f9cc"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2195",
+      "BGS-TRACE-2196"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "handoff/shape29/verify_interval_type_independent.py",
+        "sha256": "680fee77e7e17ecc1a1a62b5f743ef82290dc93edc0058d2e30c01385be99fbf"
+      },
+      {
+        "path": "fundamental/audits/independent_erasure_cutoff.py",
+        "sha256": "c62d9c96060ac4439e42d6d2c2b9955ec6dd8b2a69dde17d46707e4351f58d3e"
+      }
+    ]
+  },
+  "2216": {
+    "title": "One immutable genuine orbit address simultaneously paves true signed W6 across all dimensions, clocks and address depths",
+    "scope": "Single deterministic phase-aware address on each physical orbit, all relevant odd dimensions and Heisenberg clocks, normalized depth j≤cN. Genuine prefix subtotals and all-order selected profiles, not phase-blind, not the unrestricted signed remainder. Additional bounded sensors give discrepancy in ordinal units; native exponentially small bound only with stated Z or Z² scaling.",
+    "proofs": [
+      {
+        "path": "signed/native_one_address_all_dimensions_nested_orbit_paving.md",
+        "sha256": "c4315e55ee6d8050e3992bd46cc3c8e339eba842b39a95f7b2ddac4a3dbedce6"
+      }
+    ],
+    "audits": [
+      {
+        "path": "spectral/review_immutable/independent_all_dimensions_immutable_address_audit.md",
+        "sha256": "8f010619f00b8c376a84ae0fad8ef621137d29e3c83c5f0140cd36a73f4070af"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "signed/verify_immutable_ordinal_address.py",
+        "sha256": "3d61e649a28f2459c8296d1b66c46ad873f650097d587cf902af436671ddb988"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "signed/W6ImmutableAddressFinite.lean",
+        "sha256": "f4c38ac90f3d05b921457630083fc7960c85a153bd7213c4826cc49624859b84"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "signed/address-python.json",
+        "sha256": "7354db30571c7c03f1cb8acdede2a739697aac31ed2f73af2bf22ea1fb34a40c"
+      },
+      {
+        "path": "signed/address-lean.log",
+        "sha256": "d05facf354738f9893b2ee7e3cfbbaaa72df56631805530531cd277f3f9b3451"
+      },
+      {
+        "path": "spectral/review_immutable/independent-finite.log",
+        "sha256": "fb3395794c244a86fa13a2d0be36ae08d7e2d129ed05fb3338d6a1803485d5b3"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2186"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "spectral/review_immutable/independent_immutable_address_finite.py",
+        "sha256": "6c9087a69a4d42e262697537982e6f0d80a619f352be1bc1cc7b528cf25cafcd"
+      }
+    ]
+  },
+  "2217": {
+    "title": "All-order multiplicative nonresonance modulo determinant of the actual native Floquet spectrum at every nonzero algebraic coupling",
+    "scope": "N=41^n, any real nonzero algebraic t, any integer exponent vector not constant: the product of the actual eigenvalues is transcendental. Constant vectors are determinant powers and algebraic on the tower. Applies in particular to every distinct equal-degree multiset pair at every degree. No quantitative separation in N/order, and no implication of deterministic Sine₂. The abstract algebraic generator/minor statement is conditional on its explicit hypotheses.",
+    "proofs": [
+      {
+        "path": "root_polynomial/allorder/native_all_order_multiplicative_nonresonance_via_adjacent_minor_defect.md",
+        "sha256": "5ea7c7a5d0505de51bfebe3eeeea0307ebaaf7aa91cc2a1afc3ce211b9b72abe"
+      }
+    ],
+    "audits": [
+      {
+        "path": "spectral/review_allorder/independent_all_order_adjacent_minor_audit.md",
+        "sha256": "b828ad4679aa81b4ad94b6ca4c8b344b0405071d8f4859cd87c2d8773d76a404"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "root_polynomial/allorder/verify_native_all_order_nonresonance.py",
+        "sha256": "a92cab4ede8811ccb342177ca77c9a079471f77d565d17cc4f839df1bbb5eebb"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "root_polynomial/allorder/NativeAllOrderNonresonanceFinite.lean",
+        "sha256": "25706a9b5608408fddbad6d1c2fc143e0803bd7792c16c7ff97ac16fa3a61f86"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "root_polynomial/allorder/allorder-python.json",
+        "sha256": "13fe12cd5e2a1a41b886203f3e076f7c8c686898268825a928eb31135154ea75"
+      },
+      {
+        "path": "root_polynomial/allorder/allorder-lean.log",
+        "sha256": "e8967c420d1bc713c056c75a972b39ccf7f36f007c827decda4fa86edb7f2df1"
+      },
+      {
+        "path": "spectral/review_allorder/independent-finite.log",
+        "sha256": "03c5a6e7b48b1fb63e78ee9ef7e21d994274c23c8353d83534d39c76bdc14618"
+      }
+    ],
+    "dependencies": [
+      "BGS-FM-001",
+      "BGS-FM-008",
+      "BGS-TRACE-1387",
+      "BGS-TRACE-2209"
+    ],
+    "externals": [
+      "EXT-POPESCU-2023"
+    ],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "spectral/review_allorder/independent_adjacent_minor_nonresonance.py",
+        "sha256": "6602799f011a769b74070f9d24afe7c24d5ea4923eb35e0b74db78e64a0e30b7"
+      }
+    ]
+  }
+}
