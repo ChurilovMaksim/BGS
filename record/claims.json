@@ -67871,6 +67871,294 @@
         "mathematics/fixed-map/native_all_order_multiplicative_nonresonance_via_adjacent_minor_defect.md"
       ],
       "boundary": "N=41^n, any real nonzero algebraic t, any integer exponent vector not constant: the product of the actual eigenvalues is transcendental. Constant vectors are determinant powers and algebraic on the tower. Applies in particular to every distinct equal-degree multiset pair at every degree. No quantitative separation in N/order, and no implication of deterministic Sine₂. The abstract algebraic generator/minor statement is conditional on its explicit hypotheses."
+    },
+    {
+      "id": "BGS-TRACE-2218",
+      "title": "Every deterministic native forward word has almost maximal Weyl spreading and every short monodromy has an exact time register",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2218.md",
+      "dependencies": [
+        "BGS-FM-013",
+        "BGS-TRACE-1932",
+        "BGS-TRACE-2043",
+        "BGS-TRACE-2189",
+        "BGS-TRACE-2208"
+      ],
+      "dependency_scope": "All odd N, every history of positive forward dates with arbitrary deterministic Weyl translations; uniform single-coefficient bound up to c log N, near-maximal participation at m=o(log N), exact/approximate registers for each prescribed period p=o(log N). No inverse echoes or direct long Heisenberg unmarked trace control. Uses the explicitly listed prior scoped results; see the independent full-source audits. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_2218_2225_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2218_2225_20261229/finite_replay.json",
+        "evidence/research/hilbert_2218_2225_20261229/canonical_render.json",
+        "evidence/research/hilbert_2218_2225_20261229/audits/2218/independent_forward_word_weyl_delocalization.md",
+        "evidence/research/hilbert_2218_2225_20261229/independent_controls/2218/verify_native_forward_observability.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_forward_weyl_spreading.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeForwardCubicPacketAndCapacityFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_deterministic_forward_word_weyl_delocalization_and_period_register.md"
+      ],
+      "boundary": "All odd N, every history of positive forward dates with arbitrary deterministic Weyl translations; uniform single-coefficient bound up to c log N, near-maximal participation at m=o(log N), exact/approximate registers for each prescribed period p=o(log N). No inverse echoes or direct long Heisenberg unmarked trace control."
+    },
+    {
+      "id": "BGS-TRACE-2219",
+      "title": "Exact-period vector rotation support of a fixed Dini local action fills its connected moving subtorus",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2219.md",
+      "dependencies": [
+        "BGS-TRACE-2214"
+      ],
+      "dependency_scope": "For one finite-dimensional real Dini observable on the given hyperbolic torus map, normalized genuine least-m action supports converge at each individual m to the connected subtorus whose integer annihilator consists of real continuous coboundaries. Qualitative support, not pressure, rates, increasing frequencies, or a signed local law. Uses the explicitly listed prior scoped results; see the independent full-source audits. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_2218_2225_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2218_2225_20261229/finite_replay.json",
+        "evidence/research/hilbert_2218_2225_20261229/canonical_render.json",
+        "evidence/research/hilbert_2218_2225_20261229/audits/2219/handoff29_exact_period_vector_rotation_independent_signed_review.md",
+        "evidence/research/hilbert_2218_2225_20261229/independent_controls/2219/audit_vector_exact_period_green.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_exact_period_vector_rotation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeExactPeriodRotationFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_exact_period_vector_action_rotation_subtorus.md"
+      ],
+      "boundary": "For one finite-dimensional real Dini observable on the given hyperbolic torus map, normalized genuine least-m action supports converge at each individual m to the connected subtorus whose integer annihilator consists of real continuous coboundaries. Qualitative support, not pressure, rates, increasing frequencies, or a signed local law."
+    },
+    {
+      "id": "BGS-TRACE-2220",
+      "title": "Exact optimal fixed-order balanced signed channels, one real trace-intensity extremizer and all fixed-p costs",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2220.md",
+      "dependencies": [
+        "BGS-TRACE-2201",
+        "BGS-TRACE-2210"
+      ],
+      "dependency_scope": "Every fixed tensor conjugation order s, every fixed 1<p≤∞; actual open/eligible exactly closed pulse or any law having the indicated balanced superpolynomial moments. Uniform targets, full s-copy channel; asymptotic N^(2s) coefficient equals inverse minimum monic Exp(1) Lr norm and extremizers approach a single trace-intensity profile. Not a growing s result or nonbalanced-channel conclusion. Uses the explicitly listed prior scoped results; see the independent full-source audits. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [
+        "EXT-MECKES-MECKES-2013-UNITARY-CONCENTRATION",
+        "EXT-DIACONIS-SHAHSHAHANI-1994-UNITARY-TRACE"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2218_2225_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2218_2225_20261229/finite_replay.json",
+        "evidence/research/hilbert_2218_2225_20261229/canonical_render.json",
+        "evidence/research/hilbert_2218_2225_20261229/audits/2220/independent_all_copy_signed_channels.md",
+        "evidence/research/hilbert_2218_2225_20261229/independent_controls/2220/verify_balanced_harmonic_casimir.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_optimal_all_copy_channels.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/OptimalAllCopyChannelFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/optimal_all_copy_signed_channels_via_one_exponential_polynomial.md"
+      ],
+      "boundary": "Every fixed tensor conjugation order s, every fixed 1<p≤∞; actual open/eligible exactly closed pulse or any law having the indicated balanced superpolynomial moments. Uniform targets, full s-copy channel; asymptotic N^(2s) coefficient equals inverse minimum monic Exp(1) Lr norm and extremizers approach a single trace-intensity profile. Not a growing s result or nonbalanced-channel conclusion."
+    },
+    {
+      "id": "BGS-TRACE-2221",
+      "title": "Simultaneous phase-sensitive reconstruction of the entire mixed tensor ball by one native prefix and sharp Hermite costs",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2221.md",
+      "dependencies": [
+        "BGS-TRACE-2201",
+        "BGS-TRACE-2210"
+      ],
+      "dependency_scope": "Every fixed total-degree ball, including unequal bidegrees, arbitrary deterministic targets and genuine marked laws with all fixed mixed moment discrepancies superpolynomial. One complex-phase-preserving native short prefix; Gaussian real-trace extremizer differs from balanced radial family. No arbitrary growing tensor degree or positive realization. Uses the explicitly listed prior scoped results; see the independent full-source audits. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [
+        "EXT-MECKES-MECKES-2013-UNITARY-CONCENTRATION",
+        "EXT-DIACONIS-SHAHSHAHANI-1994-UNITARY-TRACE"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2218_2225_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2218_2225_20261229/finite_replay.json",
+        "evidence/research/hilbert_2218_2225_20261229/canonical_render.json",
+        "evidence/research/hilbert_2218_2225_20261229/audits/2221/independent_all_mixed_gaussian_hermite_review.md",
+        "evidence/research/hilbert_2218_2225_20261229/independent_controls/2221/independent_mixed_hermite.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_all_charge_hermite_prefix.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCoherentMixedPrefixFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_all_charge_coherent_signed_prefix_and_gaussian_hermite_cost.md"
+      ],
+      "boundary": "Every fixed total-degree ball, including unequal bidegrees, arbitrary deterministic targets and genuine marked laws with all fixed mixed moment discrepancies superpolynomial. One complex-phase-preserving native short prefix; Gaussian real-trace extremizer differs from balanced radial family. No arbitrary growing tensor degree or positive realization."
+    },
+    {
+      "id": "BGS-TRACE-2222",
+      "title": "Sharp signed cost for arbitrary sparse tensor charge dictionaries with explicit Wick square cost and a high-chaos moment barrier",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2222.md",
+      "dependencies": [
+        "BGS-TRACE-2220",
+        "BGS-TRACE-2221"
+      ],
+      "dependency_scope": "An arbitrary fixed conjugation-symmetric mixed tensor family on laws with corresponding full fixed mixed moment estimates. Sharp normalized cost comes from the actual contraction-downset polynomial space, not an artificially completed degree ball; L² coefficient only sums present maximal bidegrees. Explicit moment-only counterexample is not an obstruction for an independently stronger native law. Uses the explicitly listed prior scoped results; see the independent full-source audits. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [
+        "EXT-MECKES-MECKES-2013-UNITARY-CONCENTRATION",
+        "EXT-DIACONIS-SHAHSHAHANI-1994-UNITARY-TRACE"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2218_2225_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2218_2225_20261229/finite_replay.json",
+        "evidence/research/hilbert_2218_2225_20261229/canonical_render.json",
+        "evidence/research/hilbert_2218_2225_20261229/audits/2222/independent_sparse_charge_and_wick.md",
+        "evidence/research/hilbert_2218_2225_20261229/independent_controls/2222/verify_sparse_dictionary_dual.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_sparse_dictionary_angular_gamma.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/OptimalSparseChargeFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/optimal_sparse_charge_dictionaries_and_angular_gamma_cost.md",
+        "mathematics/fixed-map/sparse_dictionary_wick_cost_and_moment_barrier.md"
+      ],
+      "boundary": "An arbitrary fixed conjugation-symmetric mixed tensor family on laws with corresponding full fixed mixed moment estimates. Sharp normalized cost comes from the actual contraction-downset polynomial space, not an artificially completed degree ball; L² coefficient only sums present maximal bidegrees. Explicit moment-only counterexample is not an obstruction for an independently stronger native law."
+    },
+    {
+      "id": "BGS-TRACE-2223",
+      "title": "Single-clock high-harmonic local action support and full true primitive pressure in each sufficiently resolved arc",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2223.md",
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-632",
+        "BGS-TRACE-802",
+        "BGS-TRACE-1962",
+        "BGS-TRACE-2214"
+      ],
+      "dependency_scope": "Fixed real Hölder local action on native map. For a function not cohomologous to a constant every genuine least-m support at frequencies |K|≥K0, log(2+|K|)=o(m), is a net with explicit mesh; full positive pressure under displayed quantitative width hypotheses for counting, absolute W6 and squared positive W6 laws, not native complex phase cancellation. For constant cohomology the full-pressure-in-every-arc statement is inapplicable. Uses the explicitly listed prior scoped results; see the independent full-source audits. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_2218_2225_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2218_2225_20261229/finite_replay.json",
+        "evidence/research/hilbert_2218_2225_20261229/canonical_render.json",
+        "evidence/research/hilbert_2218_2225_20261229/audits/2223/independent_primitive_pressure_and_binary_steering_review.md",
+        "evidence/research/hilbert_2218_2225_20261229/independent_controls/2223/independent_primitive_steering_controls.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_w6_resolved_local_action.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6ResolvedLocalActionFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_single_clock_resolved_local_action_and_full_primitive_pressure.md"
+      ],
+      "boundary": "Fixed real Hölder local action on native map. For a function not cohomologous to a constant every genuine least-m support at frequencies |K|≥K0, log(2+|K|)=o(m), is a net with explicit mesh; full positive pressure under displayed quantitative width hypotheses for counting, absolute W6 and squared positive W6 laws, not native complex phase cancellation. For constant cohomology the full-pressure-in-every-arc statement is inapplicable."
+    },
+    {
+      "id": "BGS-TRACE-2224",
+      "title": "Binary homoclinic steering of quantitative genuine vector pressure down to stretched-exponential resolution",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2224.md",
+      "dependencies": [
+        "BGS-TRACE-2219",
+        "BGS-TRACE-2223"
+      ],
+      "dependency_scope": "Any fixed finite-dimensional Hölder vector. Rational active space: every ball exp(−o(sqrt m)) has full positive pressure at K~m, with uniform quantitative cost; arbitrary irrational active space has the explicitly covering-radius-dependent bound, without Diophantine assumption. Actual signed coefficient is not replaced by selected positive local weights. Uses the explicitly listed prior scoped results; see the independent full-source audits. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [
+        "EXT-BROUWER-CLOSED-BALL"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2218_2225_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2218_2225_20261229/finite_replay.json",
+        "evidence/research/hilbert_2218_2225_20261229/canonical_render.json",
+        "evidence/research/hilbert_2218_2225_20261229/audits/2224/independent_primitive_pressure_and_binary_steering_review.md",
+        "evidence/research/hilbert_2218_2225_20261229/independent_controls/2224/independent_primitive_steering_controls.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_w6_binary_vector_steering.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6BinaryVectorSteeringFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_binary_vector_homoclinic_steering_stretched_exponential_pressure.md"
+      ],
+      "boundary": "Any fixed finite-dimensional Hölder vector. Rational active space: every ball exp(−o(sqrt m)) has full positive pressure at K~m, with uniform quantitative cost; arbitrary irrational active space has the explicitly covering-radius-dependent bound, without Diophantine assumption. Actual signed coefficient is not replaced by selected positive local weights."
+    },
+    {
+      "id": "BGS-TRACE-2225",
+      "title": "True primitive W6 arguments and wrapped log moduli occupy all resolved joint boxes with full pressure and genuine negative signed sectors",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2225.md",
+      "dependencies": [
+        "BGS-FM-006",
+        "BGS-TRACE-625",
+        "BGS-TRACE-1962",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1250",
+        "BGS-TRACE-2223",
+        "BGS-TRACE-2224"
+      ],
+      "dependency_scope": "Every large odd N, N<m<2N, integer angular harmonic s≠0 and real radial frequency |K|≥K0 under the stated logarithmic cost, counting/absolute/squared true root mass. At s=1 and K=N there are separately prescribed radial shores with actual opposite-angle negative cross sums and canonical exponential rate 7P/2. This does not evaluate the complete order-one signed residual. Uses the explicitly listed prior scoped results; see the independent full-source audits. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [
+        "EXT-BROUWER-CLOSED-BALL"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2218_2225_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2218_2225_20261229/finite_replay.json",
+        "evidence/research/hilbert_2218_2225_20261229/canonical_render.json",
+        "evidence/research/hilbert_2218_2225_20261229/audits/2225/independent_actual_w6_spiral_review.md",
+        "evidence/research/hilbert_2218_2225_20261229/independent_controls/2225/verify_native_spiral_independent.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_w6_actual_spiral_pair.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6ActualSpiralFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_actual_w6_argument_wrapped_modulus_pressure_and_signed_spiral_sectors.md"
+      ],
+      "boundary": "Every large odd N, N<m<2N, integer angular harmonic s≠0 and real radial frequency |K|≥K0 under the stated logarithmic cost, counting/absolute/squared true root mass. At s=1 and K=N there are separately prescribed radial shores with actual opposite-angle negative cross sums and canonical exponential rate 7P/2. This does not evaluate the complete order-one signed residual."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

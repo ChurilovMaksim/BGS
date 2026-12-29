@@ -160,7 +160,7 @@ def check_external_epoch(root, epoch):
              'EXT-BERTACCO-2023-SUBCRITICAL-GMC',
              'EXT-BUFETOV-2019-EXCESS', 'EXT-BOURGADE-SODIN-ZEITOUNI-2026-EXCESS',
              'EXT-ETINGOF-2026-COMPACT', 'EXT-MILNE-2018-REDUCTIVE', 'EXT-BECKER-MOSHEIFF-2018-PERMUTATIONS', 'EXT-CP-2014', 'EXT-HLW-2006', 'EXT-BPR-QE', 'EXT-ZHU-2004-BIRKHOFF', 'EXT-AUDENAERT-2007', 'EXT-RUELLE-1976-GENERALIZED-ZETA', 'EXT-PP-1990-PRESSURE-DERIVATIVE', 'EXT-JUNGE-XU-2007', 'EXT-KRS-2009', 'EXT-DEWITT-DOLGOPYAT-ZHANG-2026', 'EXT-PEMANTLE-PERES-2014-DPP-CONCENTRATION', 'EXT-HOLCOMB-VALKO-2015-OVERCROWDING', 'EXT-KATO-ANALYTIC-EIGENBRANCHES', 'EXT-GREEN-TAO-2012-WEYL', 'EXT-CHUNG-2020-STATIONARY-SURFACE', 'EXT-FORRESTER-WARNAAR-2008-SELBERG', 'EXT-BRASCAMP-LIEB-1976-VARIANCE', 'EXT-BOBKOV-LEDOUX-2000-CONVEX-VARIANCE', 'EXT-RAVICHANDRAN-SRIVASTAVA-2019-MULTIPAVING', 'EXT-PP-1990-STATIONARY-CLT', 'EXT-DLMF-BESSEL-ZEROS-PRODUCT',
-             'EXT-LI-SZE-2008-NUMERICAL-RANGE', 'EXT-MECKES-MECKES-2013-UNITARY-CONCENTRATION', 'EXT-RAINS-1998-UNITARY-TRACE-LIS'}
+             'EXT-LI-SZE-2008-NUMERICAL-RANGE', 'EXT-MECKES-MECKES-2013-UNITARY-CONCENTRATION', 'EXT-RAINS-1998-UNITARY-TRACE-LIS', 'EXT-DIACONIS-SHAHSHAHANI-1994-UNITARY-TRACE', 'EXT-BROUWER-CLOSED-BALL'}
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')
@@ -228,6 +228,11 @@ def check_external_epoch(root, epoch):
     require(hashlib.sha256(json.dumps(li_sze,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')).hexdigest()=='8bc9687fb7d247e4c9654eedc94500b5ec5a5e9011cca83451aece00b41cddc5','reviewed Li-Sze contract differs')
     # Independently reviewed 29 December analytic source contracts.
     for key,wanted in {'EXT-MECKES-MECKES-2013-UNITARY-CONCENTRATION': 'cabf7aeca4a16147d629c25535635c9e4d48ca649a38cb48be3a5ecb679a4d29', 'EXT-RAINS-1998-UNITARY-TRACE-LIS': 'fb0c7018ccf8adbd76b5d8d80cd9c18f8209c4c7e020d1f918664b71e7bf780c'}.items():
+        rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
+        raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+        require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted Hilbert analytic contract differs: '+key)
+    # Independently reviewed 29 December analytic source contracts.
+    for key,wanted in {'EXT-DIACONIS-SHAHSHAHANI-1994-UNITARY-TRACE': '3957dbb5acb9325c484b80279338c91f7a1c0b2a9f792931476c9106a6466a23', 'EXT-BROUWER-CLOSED-BALL': '61a8242b8ceb4ca8b6f55706eefb3d2b00f700506331fd16ed868a5329e5ee58'}.items():
         rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
         raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
         require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted Hilbert analytic contract differs: '+key)

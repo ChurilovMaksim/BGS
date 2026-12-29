@@ -3413,6 +3413,47 @@
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2209_2217.json#EXT-RAINS-1998-UNITARY-TRACE-LIS",
       "dependency_role": "Exact Haar trace moment count via permutation LIS; tilted estimates derived in project proof.",
       "source_url": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v5i1r12/pdf"
+    },
+    {
+      "id": "EXT-DIACONIS-SHAHSHAHANI-1994-UNITARY-TRACE",
+      "authors": [
+        "Persi Diaconis",
+        "Mehrdad Shahshahani"
+      ],
+      "title": "On the eigenvalues of random matrices",
+      "identifier": "doi:10.1017/S0021900200106989",
+      "pinned_version": "J. Appl. Probab. 31A (1994), 49–62 publisher PDF",
+      "locator": "J. Appl. Probab. 31A (1994), 49–62, §2 Theorem 1 (printed p.51, publisher PDF p.3), Theorem 2 (printed p.52, publisher PDF p.4), the stable fixed-degree unitary joint trace moments. For mirrors with an extra JSTOR cover the PDF page indices shift by one.",
+      "checked_on": "2026-12-29",
+      "mapping": "Fixed power-sum products for a genuinely Haar matrix: stable moment convergence to independent normalized circular Gaussian trace powers. No uniformity for increasing degree and no claim of native Haar independence.",
+      "project_sources": [
+        "mathematics/fixed-map/optimal_all_copy_signed_channels_via_one_exponential_polynomial.md",
+        "evidence/research/hilbert_2218_2225_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2218_2225.json#EXT-DIACONIS-SHAHSHAHANI-1994-UNITARY-TRACE",
+      "dependency_role": "Fixed-order unitary trace products at genuine Haar; not mixed native independence.",
+      "source_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/EC5E11265679F60B726244B1DF9B35A4/S0021900200106989a.pdf/on_the_eigenvalues_of_random_matrices.pdf"
+    },
+    {
+      "id": "EXT-BROUWER-CLOSED-BALL",
+      "authors": [
+        "John Harrison",
+        "Robert Himmelmann",
+        "LCP (as credited in the theory source)"
+      ],
+      "title": "Brouwer fixed-point theorem (closed Euclidean ball)",
+      "identifier": "Isabelle/HOL HOL-Analysis.Brouwer_Fixpoint.brouwer_ball",
+      "pinned_version": "Official Isabelle reference checked 2026-12-29",
+      "locator": "Isabelle/HOL theory HOL-Analysis.Brouwer_Fixpoint, lemma brouwer_ball: radius strictly positive, finite-dimensional real Euclidean space, continuous self-map of its closed ball. The zero-radius triviality is not needed.",
+      "checked_on": "2026-12-29",
+      "mapping": "Finite-dimensional topological steering: t maps to A^{-1}(z−D(t)), a continuous self-map of an explicitly controlled ball. No differentiability or native pressure conclusion from the theorem itself; Isabelle reference is not part of project Lean replays.",
+      "project_sources": [
+        "mathematics/fixed-map/native_binary_vector_homoclinic_steering_stretched_exponential_pressure.md",
+        "evidence/research/hilbert_2218_2225_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2218_2225.json#EXT-BROUWER-CLOSED-BALL",
+      "dependency_role": "Continuous self-map of finite positive-radius Euclidean ball has a fixed point; native winding and pressure derived by project proof.",
+      "source_url": "https://isabelle.in.tum.de/library/HOL/HOL-Analysis/Brouwer_Fixpoint.html"
     }
   ]
 }

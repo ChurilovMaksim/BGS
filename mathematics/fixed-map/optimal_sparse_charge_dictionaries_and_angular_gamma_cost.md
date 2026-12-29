@@ -1,0 +1,51 @@
+# Sharp signed reproduction for sparse charge prescriptions; an angular–Gamma law on a single nonzero charge
+
+Let ℬ be any FIXED finite subset of nonnegative tensor bidegrees (p,q), closed under interchange, containing (0,0), with h=max_(ℬ)(p+q)>0. It is not assumed to be the entire total-degree ball, or a balanced family. Require a *single* real mean-one weight to have E[w R_(p,q)(Y)]=R_(p,q)(V) for every member, where R_(p,q)(Y)=Y^⊗p⊗Ȳ^⊗q. Assume the distribution of the genuine pulse on U(N) has superpolynomial fixed moment errors for **the mixed degrees needed in the proof**, for instance all fixed (p,q) from the genuine fixed-41 high-mark and fair-bit pulse. A balanced-only or phase-forgotten design does not suffice in general: multiplication of a law by a common scalar phase makes no change to balanced moments. V may be any deterministic unitary, including the same physical short prefix substituted into many longer clocks.
+
+Introduce the downset S={ (p−j,q−j):(p,q)∈ℬ, 0≤j≤min(p,q) }. Its closure is by simultaneous deletion of a positive-negative pair, NOT by deletion of a single charge. On a complex scalar z take the finite-dimensional **real-valued** polynomial space A_S spanned over ℝ by real and imaginary parts of z^a z̄^b for (a,b)∈S. Equivalently use coefficients with conjugate symmetry in the unique expansion. Let ℒ(P) be the coefficient of t^h in the ordinary one-variable polynomial P(t,t) on the real axis (that is P(z,z̄) evaluated at real z=t). This is nonzero as a functional since a top-degree member exists. If G is a circular complex normal with E|G|²=1 and r=p₀/(p₀−1), 1<p₀≤∞ fixed, define
+
+    m(S,r)=min { ||P(G,Ḡ)||_r : P∈A_S, ℒ(P)=1 }.
+
+Then m(S,r)>0, and the sharp optimal signed cost for the prescribed matrix tests is
+
+    min ||w||_(L^{p₀}(μ)) = [m(S,r)^(-1)+o(1)] N^h,                    (1)
+
+uniformly over V and the eligible pulse laws. The same holds for complex weights under these conjugation-closed constraints by taking real parts on their underlying real coefficient space. For any minimizing Q (no uniqueness claim for arbitrary multivariate r=1), a feasible witness is
+
+    w = N^h g(Tr(V*Y)) + b(Y),
+    g(z)=sign Q(z) |Q(z)|^(r−1) / m(S,r)^r,       ||b||∞=o(N^h).         (2)
+
+The sign convention at the zero set is immaterial. The lead witness often depends on **both** angle and magnitude of the complex trace. A cap constant for the *full* collection p+q≤h cannot simply be assigned to these smaller charge families. The balanced s-copy exponential-polynomial theorem and the full mixed-degree real-Gaussian theorem are compatible special families, not restated as distinct claims here.
+
+## Proof of the general sparse dictionary
+
+Existence and positivity of the variational minimum follow by equivalence of norms on a finite-dimensional polynomial space; the real Gaussian density is everywhere positive on ℝ². Since the zero set of any nonzero real polynomial on this plane has Gaussian measure zero (e.g. use one-dimensional coefficients and Fubini), the L¹ functional is differentiable at every feasible Q in polynomial directions, as is the r-th power functional when r>1. Variation in ker ℒ and normalization at Q give the complete signature
+
+    E[g(G)P(G,Ḡ)]=ℒ(P)      for every P∈A_S,      ||g(G)||_{p₀}=1/m(S,r).   (3)
+
+For p₀=∞ this is a bounded real sign test. Polynomial coordinate and coefficient comparisons below can use real and imaginary parts separately.
+
+Every monomial of A_S lifted to powers of Tr(V*Y) belongs to the required coefficient span: lower bidegrees in S embed by multiplying by the unitary constant N⁻¹Σ|Y_ij|² as many times as needed; left translation acts within each tensor coefficient space. Consequently E[w Q(Tr(V*Y))]=Q(N)=N^h+O(N^(h−1)); the noncentral mixed fixed moments imply that Tr(V*Y) converges uniformly to G with bounded moments of every fixed size (the joint limits of its real and imaginary parts are determinate). Thus ||Q(Tr(V*Y))||_r→m(S,r), giving (1)'s lower bound.
+
+For the matching upper, take Haar-L² normalized real coefficient features F of all prescribed tensors combined, retaining multiplicity copies only once. Their number is O_ℬ(N^(2h)), their actual covariance is I+O_ℬ(N^−∞) by the normalized irreducible unit-coefficient expansion. On EACH mixed tensor of total degree ≤h the Casimir is at most h²N: sum the h infinitesimal factor insertions, apply Cauchy, and ΣX_a*X_a=NI in either sign. Applying the Meckes–Meckes log-Sobolev heat argument in §2 of the all-copy theorem simultaneously to their sum gives ||f||_(L⁴,Haar)≤C_h||f||_(L²,Haar); all these fourth moments transfer to μ by polynomial-size expansions. Hence ||f||_(L¹,μ)≥c_ℬ||f||_(L²,Haar). As before any Euclidean error e in F-coordinates is EXACTLY correctable by b∈L∞(μ) of norm O_ℬ(||e||₂), and L² sign approximations push forward to feature-vector norm with factor 1+o(1).
+
+Haar-left-translate V to I, then conjugation-average any unit coefficient test; its value at I and pairing with g(Tr Y) are preserved, its L² norm does not increase. On diagonalizing Y, symmetric distinct-label Laurent inclusion–exclusion gives a fixed finite sum of monomials ∏T_k^{a_k}T̄_k^{b_k}, T_k=Tr Y^k, with (Σk a_k,Σk b_k)∈S. Here merging conflicting positive and negative exponents always removes the same total on both sides; a zero cycle gives only the scalar N. The coefficients in the distinct-monomial basis are uniformly bounded by stable Haar Gram positivity from the Diaconis–Shahshahani limit of independent G_k, variance k. At I every power trace is N, so the normalized evaluation N^(−h) survives exactly for pure first-trace monomials of total h, with value one each; all others are O(N⁻¹).
+
+For the limiting Gaussian trace vector, condition any such monomial on G₁=G. If any higher k has unmatched positive/negative counts, the conditional mean vanishes. Otherwise the higher Gaussian radial moments are scalar factors, and the first-trace monomial left after their removal lies in A_S: both weighted budgets went down by the same amount. If a higher k actually occurred, its remaining first-trace degree is <h. Thus (3) evaluates the conditional monomial to one precisely for the surviving pure first-trace terms and zero otherwise. This also handles tests with purely imaginary coefficients: at I the imaginary part of a pure power monomial is zero, and conjugate symmetry in (3) gives the same answer. The finite monomial space and fixed-moment UI therefore give a uniform o(1) feature-vector error between E_H[g(Tr(V*Y))F(Y)] and N^(−h)F(V).
+
+Finally g has fixed polynomial growth and zero-set discontinuities at most on a Gaussian-null algebraic curve. Polynomials in z,z̄ are dense in L² of the two-dimensional Gaussian, by Hermite basis or the analytic Gaussian Laplace-transform uniqueness argument. For one fixed L² approximating polynomial P, the mixed-design comparison transfers the entire E[PF] vector (dimension and coefficients have only polynomial cost). Approximation errors in actual/Haar L² converge to their Gaussian value by UI and the null boundary. Let the error go to zero after N→∞ and apply the bounded correction to N^h times the resulting o(1) vector. This proves (2),(1). For p₀∈(1,∞), every asymptotically minimizing real sequence approaches g(Tr(V*Y)) after division by N^h in L^{p₀} by the same norming-vector uniform convexity argument as for the all-copy theorem. At p₀=∞ near-optimality forces convergence to the stated sign profile in each fixed finite L^a by excluding a shrinking collar of Q=0. One need not assume μ is a class measure or has a smooth density.
+
+## A single nonzero charge and its conjugate: explicit weighted approximation problem
+
+Take ℬ={(p,q),(q,p),(0,0)} with p>q≥0 and d=p−q≥1. Put G=√X e^(iθ), X∼Exp(1), θ uniform independent. Define
+
+    J_(q,d,r) = min_(P real monic, deg P=q)
+                        ( ∫₀∞ |P(x)|^r x^(dr/2)e^(−x) dx )^(1/r),
+    C_r = ( (1/(2π))∫₀^{2π} |cos θ|^r dθ )^(1/r).
+
+The sparse-family denominator is **exactly** m(S,r)=C_r J_(q,d,r); the order is h=p+q. To verify, a real polynomial in the sparse space is
+ c+Re[z^d P(|z|²)], with P complex degree ≤q, ℒ=Re(P_q). Averaging P(z) with P(z̄) preserves ℒ and contracts the L^r norm by reflection symmetry, so P may be taken real. The change θ↦θ+π/d changes the sign of the nonconstant part; averaging the two absolute r-th powers shows the best constant c can be taken zero (or use evenness/convexity of the shift norm). Thus ℒ(P)=1 just asks P to be monic. Angular and radial integrals factor exactly; C_r is independent of the integer d≠0. The sign for r=1 changes not only at its q positive radial roots but also at the 2d nodal rays; a magnitude-only witness has identically zero coupling to a nonzero charge under true Haar. The weighted monic minimizer is unique and has q simple positive roots by the usual sign-changing-root argument, strict convexity at r>1 and equality of signs plus monicity at r=1.
+
+For p₀=2, orthogonality with x^d e^(−x) gives J_(q,d,2)²=q!(q+d)!=p!q! by the monic associated Laguerre Rodrigues formula (q integrations by parts); C₂=1/√2. Hence min||w||₂∼sqrt(2/(p!q!)) N^(p+q). For p₀=∞ and q=0, J_(0,d,1)=Γ(1+d/2), C₁=2/π, giving cost [π/(2Γ(1+d/2))] N^d. In particular a single fundamental unitary matrix plus normalization and conjugate costs √π N, whereas the holomorphic second power alone plus its conjugate costs (π/2)N². At q=1,r=1, the unique radial root is the median of a Gamma(shape=d/2+1,rate=1) law, not the median of the unweighted exponential measure. For d=1 the root solves erf(√a)−(2/√π)√a e^(−a)=1/2. Such charge-mismatched products are directly relevant when fixed Fourier test frequencies sum to zero but the number of positive and negative factors do not coincide. The constructed signed weights are not thereby identified with any native winding weights.
+
+**Inputs.** Genuine all-mixed fixed-41 design when unbalanced charges occur; the degree-uniform-in-dimension heat-subspace proof in the all-copy source; [Meckes–Meckes, Appendix Thm. 15](https://arxiv.org/abs/1210.2681); [Diaconis–Shahshahani, §2 Thms. 1–2](https://doi.org/10.1017/S0021900200106989). No degree-growth extrapolation is needed, and no claim that unmarked eigenphases are Sine₂ is made.

@@ -1279,7 +1279,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2154 registered claims: 2083 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2162 registered claims: 2091 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1446,7 +1446,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2044 claims)
+### TRACE family (2052 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3494,5 +3494,13 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2215` | **PROVED** | Universal Brownian memory spectral band for every measurable mask, explicit interval spectral type and its sharp high-order erasure cutoff |
 | `BGS-TRACE-2216` | **PROVED** | One immutable genuine orbit address simultaneously paves true signed W6 across all dimensions, clocks and address depths |
 | `BGS-TRACE-2217` | **PROVED** | All-order multiplicative nonresonance modulo determinant of the actual native Floquet spectrum at every nonzero algebraic coupling |
+| `BGS-TRACE-2218` | **PROVED** | Every deterministic native forward word has almost maximal Weyl spreading and every short monodromy has an exact time register |
+| `BGS-TRACE-2219` | **PROVED** | Exact-period vector rotation support of a fixed Dini local action fills its connected moving subtorus |
+| `BGS-TRACE-2220` | **PROVED** | Exact optimal fixed-order balanced signed channels, one real trace-intensity extremizer and all fixed-p costs |
+| `BGS-TRACE-2221` | **PROVED** | Simultaneous phase-sensitive reconstruction of the entire mixed tensor ball by one native prefix and sharp Hermite costs |
+| `BGS-TRACE-2222` | **PROVED** | Sharp signed cost for arbitrary sparse tensor charge dictionaries with explicit Wick square cost and a high-chaos moment barrier |
+| `BGS-TRACE-2223` | **PROVED** | Single-clock high-harmonic local action support and full true primitive pressure in each sufficiently resolved arc |
+| `BGS-TRACE-2224` | **PROVED** | Binary homoclinic steering of quantitative genuine vector pressure down to stretched-exponential resolution |
+| `BGS-TRACE-2225` | **PROVED** | True primitive W6 arguments and wrapped log moduli occupy all resolved joint boxes with full pressure and genuine negative signed sectors |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

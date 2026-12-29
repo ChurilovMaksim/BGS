@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "a03c42b03a0eedce8fd504fcb2da4d069993c6f0da5b80f9cb8da13b772dd800",
+  "registry_sha256": "d0a55bc16ebcc6c7ce9cf2ef3a1eadb6c282d3388a3392543389f0236c6d4656",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -77,6 +77,7 @@
     "manuscript/unified_sections/weighted_poly_brownian_mesoscopic_cleanpair_pressure_2193_2200.tex",
     "manuscript/unified_sections/fixed_alphabet_native_pin_hard_bessel_register_2201_2208.tex",
     "manuscript/unified_sections/schur_signed_channel_packet_surgery_all_order_pin_2209_2217.tex",
+    "manuscript/unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -144,15 +145,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2154,
-    "claim_sources": 1913,
-    "claims_with_prose_locator": 2013,
+    "claims": 2162,
+    "claim_sources": 1921,
+    "claims_with_prose_locator": 2021,
     "claims_with_primary_source_breadcrumb": 745,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 2149,
+    "claims_with_either_locator": 2157,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2777,
-    "topic_paths_without_direct_registered_claim": 875
+    "maintained_topic_paths": 2794,
+    "topic_paths_without_direct_registered_claim": 884
   },
   "claims": [
     {
@@ -2725,6 +2726,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 132506
+        },
+        {
+          "tex": "unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex",
+          "line": 13
         }
       ],
       "primary_source_locators": [],
@@ -98175,6 +98180,329 @@
       ],
       "registered_boundary": "N=41^n, any real nonzero algebraic t, any integer exponent vector not constant: the product of the actual eigenvalues is transcendental. Constant vectors are determinant powers and algebraic on the tower. Applies in particular to every distinct equal-degree multiset pair at every degree. No quantitative separation in N/order, and no implication of deterministic Sine₂. The abstract algebraic generator/minor statement is conditional on its explicit hypotheses.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2218",
+      "state": "proved",
+      "title": "Every deterministic native forward word has almost maximal Weyl spreading and every short monodromy has an exact time register",
+      "source": "mathematics/fixed-map/registration_trace_2218.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex",
+          "line": 7
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-013",
+        "BGS-TRACE-1932",
+        "BGS-TRACE-2043",
+        "BGS-TRACE-2189",
+        "BGS-TRACE-2208"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_2218_2225_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2218_2225_20261229/finite_replay.json",
+        "evidence/research/hilbert_2218_2225_20261229/canonical_render.json",
+        "evidence/research/hilbert_2218_2225_20261229/audits/2218/independent_forward_word_weyl_delocalization.md",
+        "evidence/research/hilbert_2218_2225_20261229/independent_controls/2218/verify_native_forward_observability.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_forward_weyl_spreading.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeForwardCubicPacketAndCapacityFinite.lean"
+      ],
+      "registered_boundary": "All odd N, every history of positive forward dates with arbitrary deterministic Weyl translations; uniform single-coefficient bound up to c log N, near-maximal participation at m=o(log N), exact/approximate registers for each prescribed period p=o(log N). No inverse echoes or direct long Heisenberg unmarked trace control.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2219",
+      "state": "proved",
+      "title": "Exact-period vector rotation support of a fixed Dini local action fills its connected moving subtorus",
+      "source": "mathematics/fixed-map/registration_trace_2219.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex",
+          "line": 76
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2214"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_2218_2225_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2218_2225_20261229/finite_replay.json",
+        "evidence/research/hilbert_2218_2225_20261229/canonical_render.json",
+        "evidence/research/hilbert_2218_2225_20261229/audits/2219/handoff29_exact_period_vector_rotation_independent_signed_review.md",
+        "evidence/research/hilbert_2218_2225_20261229/independent_controls/2219/audit_vector_exact_period_green.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_exact_period_vector_rotation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeExactPeriodRotationFinite.lean"
+      ],
+      "registered_boundary": "For one finite-dimensional real Dini observable on the given hyperbolic torus map, normalized genuine least-m action supports converge at each individual m to the connected subtorus whose integer annihilator consists of real continuous coboundaries. Qualitative support, not pressure, rates, increasing frequencies, or a signed local law.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2220",
+      "state": "proved",
+      "title": "Exact optimal fixed-order balanced signed channels, one real trace-intensity extremizer and all fixed-p costs",
+      "source": "mathematics/fixed-map/registration_trace_2220.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex",
+          "line": 111
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2201",
+        "BGS-TRACE-2210"
+      ],
+      "external_dependencies": [
+        "EXT-MECKES-MECKES-2013-UNITARY-CONCENTRATION",
+        "EXT-DIACONIS-SHAHSHAHANI-1994-UNITARY-TRACE"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2218_2225_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2218_2225_20261229/finite_replay.json",
+        "evidence/research/hilbert_2218_2225_20261229/canonical_render.json",
+        "evidence/research/hilbert_2218_2225_20261229/audits/2220/independent_all_copy_signed_channels.md",
+        "evidence/research/hilbert_2218_2225_20261229/independent_controls/2220/verify_balanced_harmonic_casimir.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_optimal_all_copy_channels.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/OptimalAllCopyChannelFinite.lean"
+      ],
+      "registered_boundary": "Every fixed tensor conjugation order s, every fixed 1<p≤∞; actual open/eligible exactly closed pulse or any law having the indicated balanced superpolynomial moments. Uniform targets, full s-copy channel; asymptotic N^(2s) coefficient equals inverse minimum monic Exp(1) Lr norm and extremizers approach a single trace-intensity profile. Not a growing s result or nonbalanced-channel conclusion.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2221",
+      "state": "proved",
+      "title": "Simultaneous phase-sensitive reconstruction of the entire mixed tensor ball by one native prefix and sharp Hermite costs",
+      "source": "mathematics/fixed-map/registration_trace_2221.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex",
+          "line": 205
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2201",
+        "BGS-TRACE-2210"
+      ],
+      "external_dependencies": [
+        "EXT-MECKES-MECKES-2013-UNITARY-CONCENTRATION",
+        "EXT-DIACONIS-SHAHSHAHANI-1994-UNITARY-TRACE"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2218_2225_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2218_2225_20261229/finite_replay.json",
+        "evidence/research/hilbert_2218_2225_20261229/canonical_render.json",
+        "evidence/research/hilbert_2218_2225_20261229/audits/2221/independent_all_mixed_gaussian_hermite_review.md",
+        "evidence/research/hilbert_2218_2225_20261229/independent_controls/2221/independent_mixed_hermite.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_all_charge_hermite_prefix.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCoherentMixedPrefixFinite.lean"
+      ],
+      "registered_boundary": "Every fixed total-degree ball, including unequal bidegrees, arbitrary deterministic targets and genuine marked laws with all fixed mixed moment discrepancies superpolynomial. One complex-phase-preserving native short prefix; Gaussian real-trace extremizer differs from balanced radial family. No arbitrary growing tensor degree or positive realization.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2222",
+      "state": "proved",
+      "title": "Sharp signed cost for arbitrary sparse tensor charge dictionaries with explicit Wick square cost and a high-chaos moment barrier",
+      "source": "mathematics/fixed-map/registration_trace_2222.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex",
+          "line": 288
+        },
+        {
+          "tex": "unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex",
+          "line": 352
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2220",
+        "BGS-TRACE-2221"
+      ],
+      "external_dependencies": [
+        "EXT-MECKES-MECKES-2013-UNITARY-CONCENTRATION",
+        "EXT-DIACONIS-SHAHSHAHANI-1994-UNITARY-TRACE"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2218_2225_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2218_2225_20261229/finite_replay.json",
+        "evidence/research/hilbert_2218_2225_20261229/canonical_render.json",
+        "evidence/research/hilbert_2218_2225_20261229/audits/2222/independent_sparse_charge_and_wick.md",
+        "evidence/research/hilbert_2218_2225_20261229/independent_controls/2222/verify_sparse_dictionary_dual.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_sparse_dictionary_angular_gamma.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/OptimalSparseChargeFinite.lean"
+      ],
+      "registered_boundary": "An arbitrary fixed conjugation-symmetric mixed tensor family on laws with corresponding full fixed mixed moment estimates. Sharp normalized cost comes from the actual contraction-downset polynomial space, not an artificially completed degree ball; L² coefficient only sums present maximal bidegrees. Explicit moment-only counterexample is not an obstruction for an independently stronger native law.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2223",
+      "state": "proved",
+      "title": "Single-clock high-harmonic local action support and full true primitive pressure in each sufficiently resolved arc",
+      "source": "mathematics/fixed-map/registration_trace_2223.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex",
+          "line": 367
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-632",
+        "BGS-TRACE-802",
+        "BGS-TRACE-1962",
+        "BGS-TRACE-2214"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_2218_2225_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2218_2225_20261229/finite_replay.json",
+        "evidence/research/hilbert_2218_2225_20261229/canonical_render.json",
+        "evidence/research/hilbert_2218_2225_20261229/audits/2223/independent_primitive_pressure_and_binary_steering_review.md",
+        "evidence/research/hilbert_2218_2225_20261229/independent_controls/2223/independent_primitive_steering_controls.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_w6_resolved_local_action.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6ResolvedLocalActionFinite.lean"
+      ],
+      "registered_boundary": "Fixed real Hölder local action on native map. For a function not cohomologous to a constant every genuine least-m support at frequencies |K|≥K0, log(2+|K|)=o(m), is a net with explicit mesh; full positive pressure under displayed quantitative width hypotheses for counting, absolute W6 and squared positive W6 laws, not native complex phase cancellation. For constant cohomology the full-pressure-in-every-arc statement is inapplicable.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2224",
+      "state": "proved",
+      "title": "Binary homoclinic steering of quantitative genuine vector pressure down to stretched-exponential resolution",
+      "source": "mathematics/fixed-map/registration_trace_2224.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex",
+          "line": 430
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2219",
+        "BGS-TRACE-2223"
+      ],
+      "external_dependencies": [
+        "EXT-BROUWER-CLOSED-BALL"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2218_2225_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2218_2225_20261229/finite_replay.json",
+        "evidence/research/hilbert_2218_2225_20261229/canonical_render.json",
+        "evidence/research/hilbert_2218_2225_20261229/audits/2224/independent_primitive_pressure_and_binary_steering_review.md",
+        "evidence/research/hilbert_2218_2225_20261229/independent_controls/2224/independent_primitive_steering_controls.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_w6_binary_vector_steering.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6BinaryVectorSteeringFinite.lean"
+      ],
+      "registered_boundary": "Any fixed finite-dimensional Hölder vector. Rational active space: every ball exp(−o(sqrt m)) has full positive pressure at K~m, with uniform quantitative cost; arbitrary irrational active space has the explicitly covering-radius-dependent bound, without Diophantine assumption. Actual signed coefficient is not replaced by selected positive local weights.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2225",
+      "state": "proved",
+      "title": "True primitive W6 arguments and wrapped log moduli occupy all resolved joint boxes with full pressure and genuine negative signed sectors",
+      "source": "mathematics/fixed-map/registration_trace_2225.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex",
+          "line": 467
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-006",
+        "BGS-TRACE-625",
+        "BGS-TRACE-1962",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1250",
+        "BGS-TRACE-2223",
+        "BGS-TRACE-2224"
+      ],
+      "external_dependencies": [
+        "EXT-BROUWER-CLOSED-BALL"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2218_2225_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2218_2225_20261229/finite_replay.json",
+        "evidence/research/hilbert_2218_2225_20261229/canonical_render.json",
+        "evidence/research/hilbert_2218_2225_20261229/audits/2225/independent_actual_w6_spiral_review.md",
+        "evidence/research/hilbert_2218_2225_20261229/independent_controls/2225/verify_native_spiral_independent.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_w6_actual_spiral_pair.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6ActualSpiralFinite.lean"
+      ],
+      "registered_boundary": "Every large odd N, N<m<2N, integer angular harmonic s≠0 and real radial frequency |K|≥K0 under the stated logarithmic cost, counting/absolute/squared true root mass. At s=1 and K=N there are separately prescribed radial shores with actual opposite-angle negative cross sums and canonical exponential rate 7P/2. This does not evaluate the complete order-one signed residual.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -102898,6 +103226,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_actual_w6_argument_wrapped_modulus_pressure_and_signed_spiral_sectors.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_actual_weyl_alias_and_word_marker_readout_obstructions.md",
       "topics": [
         "fixed-map"
@@ -103009,6 +103344,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1536"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_all_charge_coherent_signed_prefix_and_gaussian_hermite_cost.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_all_clock_growing_order_staggered_dense_column_union.md",
@@ -103684,6 +104026,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1973"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_binary_vector_homoclinic_steering_stretched_exponential_pressure.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_binomial_observation_pressure_zero_near_extensive_primitive_library.md",
@@ -104795,6 +105144,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_deterministic_forward_word_weyl_delocalization_and_period_register.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_different_clock_scalar_far_residual_contour_deletion.md",
       "topics": [
         "fixed-map"
@@ -105169,6 +105525,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1408"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_exact_period_vector_action_rotation_subtorus.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_exact_pressure_prefix_zero_canonical_comparator.md",
@@ -109405,6 +109768,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_single_clock_resolved_local_action_and_full_primitive_pressure.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_single_twist_all_level_independent_whole_cue_spectra.md",
       "topics": [
         "fixed-map"
@@ -111113,6 +111483,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/optimal_all_copy_signed_channels_via_one_exponential_polynomial.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/optimal_bounded_trace_revival_witness.md",
       "topics": [
         "fixed-map"
@@ -111178,6 +111555,13 @@
     },
     {
       "source": "mathematics/fixed-map/optimal_signed_reconstruction_of_the_full_native_unitary_channel.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/optimal_sparse_charge_dictionaries_and_angular_gamma_cost.md",
       "topics": [
         "fixed-map"
       ],
@@ -119535,6 +119919,78 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/registration_trace_2218.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2218"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2219.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2219"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2220.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2220"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2221.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2221"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2222.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2222"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2223.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2223"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2224.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2224"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2225.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2225"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md",
       "topics": [
         "fixed-map"
@@ -119857,6 +120313,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1843"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/sparse_dictionary_wick_cost_and_moment_barrier.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/sparse_edits_partial_matching_theorem.md",
