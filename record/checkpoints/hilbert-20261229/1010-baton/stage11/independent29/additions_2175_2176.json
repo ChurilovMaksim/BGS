@@ -1,0 +1,153 @@
+{
+  "2175": {
+    "title": "Arbitrary-clock cone-relative native signed variation and collective high-order cancellation in short physical clock blocks",
+    "scope": "Arbitrary distinct Heisenberg-band clocks, k log(2+R)=o(N): complete signed-sector variation/sign tag close to diagonal Laguerre product; short logarithmic clock block only: exponential exact residual-to-variation bound once R reaches (1/2+δ)N²/m_min. No independence of trace magnitudes, no fixed-order pin. Global floor uses only separately proved scalar frozen lemma of TRACE2178 (acyclic).",
+    "proofs": [
+      {
+        "path": "root/native_arbitrary_clock_signed_variation_cone_factorization.md",
+        "sha256": "1306edefc74ed8b18f13a01df16edcfa9967654074795e8b23857833f666d045"
+      },
+      {
+        "path": "root/native_arbitrary_clock_signed_variation_global_polynomial_floor.md",
+        "sha256": "cb2627ed5325fe5871697a9f1784985af75f16e31bb0eb3603002e95256db8e8"
+      },
+      {
+        "path": "root/native_multiclock_collective_signed_cancellation_threshold.md",
+        "sha256": "08b815afe9470c7bbf96bbfd8b5cc92da9a62eef12a0e61dbddaddaabb87cbce"
+      }
+    ],
+    "audits": [
+      {
+        "path": "native/audit_08b815af_collective_true_cancellation.md",
+        "sha256": "69d330989bbf898be7ec995076b500f476a851477d707fdada6f815898005e43"
+      },
+      {
+        "path": "independent29/independent_2175_scientific_audit.md",
+        "sha256": "09539e9491a138d419c6249ddcd26a9dd4fb46e406425903693889ba3cb390e8"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "root/verify_arbitrary_clock_cone_variation.py",
+        "sha256": "ada89d6b8e3d563bdba99db5e9b6899c805dd966e0fe65f9027846a1e3ca4b11"
+      },
+      {
+        "path": "root/verify_multiclock_collective_threshold.py",
+        "sha256": "63433a6825746998283f1714c89ac14ba877009d8e632e794c819aec964149d9"
+      },
+      {
+        "path": "independent29/verify_native_weighted_adjacent_floor.py",
+        "sha256": "6ce26eb74cc353c61ce771a4e4be5bbf525418b4c4447338ca57f0c44d831af2"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "root/NativeArbitraryClockConeVariationFinite.lean",
+        "sha256": "485be0c7175df3b343ed479fe8aa8774264740b04c7f692784688152ef6f5711"
+      },
+      {
+        "path": "root/NativeMulticlockCollectiveThresholdFinite.lean",
+        "sha256": "5a182c4bdd917edc7fc47e30bdffe4a28c0e649996c4aa0f2d52d5cff3b78a61"
+      },
+      {
+        "path": "independent29/NativeLaguerreCDFinite.lean",
+        "sha256": "20ff3843e778b3e2f28494230ad9bd02a0a1437e75bca285d71d2ffcb936efe5"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "root/arbitrary_clock_cone_finite.log",
+        "sha256": "0ca75181cc2bddecbf7f04df90bac1d9ae8afa44a6d0a339f90faf5034fe6fba"
+      },
+      {
+        "path": "root/arbitrary_clock_cone_lean.log",
+        "sha256": "4f53d501bd7189756d0211d300a62f41c88820947467f7385ed13425c8386031"
+      },
+      {
+        "path": "root/collective_threshold_finite.log",
+        "sha256": "a604944861985874f7956630316aae2fd4f58d20efb47829184ef376acda8f54"
+      },
+      {
+        "path": "root/collective_threshold_lean.log",
+        "sha256": "f53ed088259be69a96daa94a8cd69999b639d2b6e8389f05e067a978ece006e0"
+      },
+      {
+        "path": "independent29/cone-extra-finite.json",
+        "sha256": "7e5a6a919b272edaa9e235f6987422421183098404e864bbc50261e2c0a6d5f4"
+      },
+      {
+        "path": "independent29/NativeLaguerreCDFinite.axioms.txt",
+        "sha256": "bf6ff1d3820adee0112553a7f53c11709af21ef06d58dc8e7f2344913f96ec30"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-632",
+      "BGS-TRACE-2160",
+      "BGS-TRACE-2168",
+      "BGS-TRACE-2169",
+      "BGS-TRACE-2174",
+      "BGS-TRACE-2178"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true
+  },
+  "2176": {
+    "title": "True signed thermal displacement freezing and exact decoded matching against arbitrary displacement tests",
+    "scope": "Nonnegative Hölder displacement sensors (or exact closed-pair coboundary). Uniform signed counting variation on the full displacement vector; warm sufficient regime 2KΔ≥log log(2N)+B0, strong K≥κ log(2N), hard-normalized matching with r exp(−KΔ) small and log(1+r)=o(m); positive critical gas need not be signed. No general center test or unmasked −4/3.",
+    "proofs": [
+      {
+        "path": "carry/native_true_signed_thermal_displacement_freezing.md",
+        "sha256": "ba9b97eaaf3dc5853cb1279e969f6ff7f0a229edcf9f64dc49a66bce9f13f4a4"
+      }
+    ],
+    "audits": [
+      {
+        "path": "native/audit_ba9b97ea_thermal_signed_freezing.md",
+        "sha256": "77aab58df472dcd928595a32dcecf5f406e0f24fc03803acb039776ac057853a"
+      },
+      {
+        "path": "root/audit_signed_thermal_displacement_freezing.md",
+        "sha256": "25374e8c8b8c21d08220f49807b740cf503fed2c468c10b91db58b80311ade6d"
+      },
+      {
+        "path": "independent29/independent_2176_scientific_audit.md",
+        "sha256": "c278f38ca2060fc7548b91bd3a6a9ee5fe3a118973a9425c717c4782f24a69cd"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "independent29/verify_native_signed_thermal_displacement.py",
+        "sha256": "6a89f3df00f7725938a156cbae1a61ab13b2ad39bf1b9097de48d15d8effc0d7"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "independent29/NativeSignedThermalDisplacementFinite.lean",
+        "sha256": "000a94f95d97b62214f7af18e2dbdf8e1487033ef633c0afece3a6fdeeeeaff3"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "independent29/thermal-finite.json",
+        "sha256": "f5dcd6c584ccfc17af763b9debb34984f9d35f4707676381076daea9f1271e7e"
+      },
+      {
+        "path": "independent29/NativeSignedThermalDisplacementFinite.axioms.txt",
+        "sha256": "bc7dbfe875625a624007e77528531e88bfa6165c4529af27436257e3620f29a1"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-652",
+      "BGS-TRACE-1862",
+      "BGS-TRACE-2156",
+      "BGS-TRACE-2159",
+      "BGS-TRACE-2162",
+      "BGS-TRACE-2163",
+      "BGS-TRACE-2170"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true
+  }
+}
