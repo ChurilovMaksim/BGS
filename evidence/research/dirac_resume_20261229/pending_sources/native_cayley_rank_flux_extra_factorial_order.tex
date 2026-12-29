@@ -1,0 +1,45 @@
+\subsection{One extra factorial order from signed Cayley flux: seven native arithmetic orders}
+Let $N=41^n$, $D=41/5$, and use the native zero-characteristic bare multiset $Y$ on the unfolded circle of circumference $N$: eight lattice tracks of spacing $\Delta_r=D41^r$ at each $r=0,\ldots,n-1$, plus one singleton in the actual common phase convention. For any other $N$-label multiset $X$ let $\xi$ be an integer-valued periodic signed primitive of the unnormalized count-measure difference $X-Y$. Its additive integer circulation is global; in the spectral application it is fixed by the signed Cayley inertia difference.
+
+For every fixed real $s\ge1$, if $N^{-1}\int_0^N|\xi|^s\to0$, there is a single cyclic-order-preserving matching with vanishing unfolded mean $s$th displacement. For any matching with that vanishing moment, the target common-origin process converges to the bare arithmetic cluster process and its bounded-window counts raised to the full endpoint power $s+1$ are uniformly integrable. In particular every compact Lipschitz or hard coordinate-rectangle ordered-distinct-label factorial test through order $\lfloor s+1\rfloor$ transfers. The full compact pair law and the canonical squared tent follow. This endpoint is optimal even for a single uniform source lattice. Unlike the capped endpoint of TRACE1980, the actual split source here has unbounded maximal cell occupancy; high finite source moments alone cannot ensure the endpoint in that general theorem.
+
+\paragraph{Native consequence.}
+For the actual $U_N(t)=e^{iNtA_N}M_N$, put $u=N^2|t|$. The layered pair theorem covers order two on $u\le b_N$, where $b_N=o(\sqrt N/\log(2N))$. For the \emph{third} factorial law the following larger-than-previous corridor is sufficient:
+\[ b_N=o\bigl(\sqrt N/(\log(2N))^{7/4}\bigr). \]
+It applies even to the variable-support Hermitian unit-label split Weyl arrays of uniformly bounded Wiener norm in TRACE2009. The older third-order result TRACE2016 had bounded support and log power seven. For the actual native kick and the bounded-support unit-Weyl class of TRACE2016/2020, the fourth factorial laws transfer on $b_N=o(\sqrt N/(\log(2N))^7)$. All the first \emph{seven} fixed factorial orders transfer uniformly on every window $u=O(N^{1/2-\eta})$, $\eta>0$; TRACE2020 had six. For each fixed $k\ge8$ its rank estimates give the expanded $k$th window with exponent $(3k+13)/(9k+5)-\eta$. These assertions use only the single uniform observation origin, not random coupling or dimension. None asserts transfer at $u\asymp\sqrt N$, for growing order, at the literal nonzero fixed coupling on the infinite tower, or for full quantum BGS.
+
+\paragraph{Ordered lifted transport.}
+Extend both sorted lists periodically to the full line. Offset the index of the target list so its last index $C(x)$ to the left of a nonevent cut and the corresponding last source index $A(x)$ satisfy $C(x)-A(x)=\xi(x)$, possible because all jumps agree and the ambiguity is one global integer. Match equal indices. At any such cut just one orientation crosses: its passing indices are $C+1,\ldots,A$ if $A\ge C$ and $A+1,\ldots,C$ otherwise. Write $m=|\xi(x)|$. For any passing origin $y_i$, the open interval between $x$ and $y_i$ contains at most $m$ source labels by monotone indexing, including endpoint ties. The eight full tracks put at least $8(L/D-1)$ source labels in any open interval of length $L$. Hence every passing source is within $D(1+m/8)$, even on a segment traversing the circle more than once. Integrate $s$ times the source distance raised to $s-1$ along each segment. Summing the crossing layers in any fundamental period gives
+\[
+ N^{-1}\sum_{i=1}^{N}|x_i-y_i|^s
+ \le s(9D/8)^{s-1} N^{-1}\int_0^N|\xi(x)|^s\,dx .
+\]
+Here no segment crosses when $m=0$, and $1+m/8\le9m/8$ for integers $m\ge1$. The sum before estimation is exactly the integral of each lifted segment length to power $s$ by periodicity; the geodesic projected costs can only decrease. This requires neither separate choices of matching per measurement nor an estimate on unsigned homotopy crossings.
+
+\paragraph{Endpoint packing of sparse tracks.}
+Cut the circle into $\lfloor N/4\rfloor$ equal cells of length $h\in[4,4.1]$. Write $W_{s,t}=N^{-1}\sum_{i\in t}\delta_i^s$ for actual matched shortest displacement on track $t$, and $W_s$ for the total, including the singleton. If $q$ labels of a track of spacing $\Delta\ge2h$ arrive in one cell, their increasing displacements satisfy $\delta_j\ge(j-1)\Delta/4$ for $j\ge2$: their first $j$ source points fit into the enlarged cell of length $h+2\delta_j$, which has at most $1+(h+2\delta_j)/\Delta$ labels, including full wrapping. Thus $a_c=(q-1)_+$ obeys
+\[
+ a_c^{s+1}\le (s+1)4^s\Delta^{-s}\sum_{i\ {\rm entering}\ c}\delta_i^s,
+\]
+since $\sum_{j=1}^{q-1}j^s\ge(q-1)^{s+1}/(s+1)$. Choose $R\le n$; in each target cell retain one label from each nonempty shallow track at $r<R$. There are at most $8R$ such base labels per cell. For the remaining count vector $e$ and the cell norm normalized by $N^{-1/(s+1)}$,
+\[
+ \|e\|_{s+1,N}\le ((s+1)4^sW_s)^{1/(s+1)}
+ +8(5/41)^{1/(s+1)}\frac{41^{-R/(s+1)}}{1-41^{-1/(s+1)}}
+ +N^{-1/(s+1)}.
+\]
+Sum the track excess norms by H\"older: the bound on $\sum(W_{s,t}/\Delta_t^s)^{1/(s+1)}$ is $(\sum W_{s,t})^{1/(s+1)}(\sum1/\Delta_t)^{s/(s+1)}$, with reciprocal sum at most one. Every deeper track's remaining single representatives have normalized norm at most $\Delta_t^{-1/(s+1)}$; add the geometric series and the singleton.
+
+The mean first displacement tends to zero by H\"older. For compact smooth $f$, the common-origin mean absolute discrepancy of test counts is at most $\|f'\|_1$ times this mean; these tests determine weak process convergence, with intensity supplying tightness. A fixed observation interval meets at most $K$ consecutive cells. Its count $Q$ is the sum of at most $8RK$ base labels and a remainder with mean $(s+1)$st power at most $C_{K,s}\|e\|_{s+1,N}^{s+1}$ by Minkowski and $h\le4.1$. On $Q>16RK$, $Q$ is at most twice the remainder. Take $N\to\infty$ then $R\to\infty$ to obtain endpoint uniform integrability. This passes every fixed compact factorial test to the weak limit, including anchored hard rectangles since each fixed coordinate endpoint is missed almost surely by stationarity and finite intensity. Sums count distinct labels even at coincident points. The canonical pair test has the uniformly summable Fourier tail as in the layered pair theorem.
+
+For sharpness at integer $k>s+1$, collapse $q=\lfloor N^{1/k}\rfloor$ consecutive unit-lattice labels into one original site. The monotone displacement cost and the $s$th signed flux moment are both $O(q^{s+1}/N)=o(1)$: the primitive is supported on length $O(q)$ and bounded by $q$. But on an interval of length $1/2$ the original $k$th factorial count vanishes, and the modified mean is at least $q(q-1)\cdots(q-k+1)/(2N)\to1/2$. Hence the one-order gain cannot generally be iterated.
+
+\paragraph{From the actual two cut families to the full signed primitive.}
+For original cut angle $\theta$, the bare projectors $P_j$ and bare angles $\theta_j$ give $D(\theta)=\sum_j\tan((\theta-\theta_j)/2)P_j$; put $K=\tan(NtA_N/2)$. Away from bare poles use
+\[
+ \xi(\theta)=-[n_-(D(\theta)-K)-n_-(D(\theta))].
+\]
+The exact pole-inclusive half-open identity TRACE1998, Section~4, (12), proves this is a single periodic primitive of $X-Y$. An actual eigenangle exactly at an antipode is included: the two bare pole-rank corrections cancel. Its absolute values at unfolded offsets $\pm\epsilon$ from each tooth are exactly the cut defects $D_j^\pm$ in TRACE2009/2016/2020. A global scalar rotation is immaterial, and the additive integer is not reset at seams.
+
+Suppose that, for each sufficiently small fixed $\epsilon>0$, the normalized sum of $(D_j^+)^s+(D_j^-)^s$ tends uniformly to zero. On the gap from the right cut of tooth $j$ to the left cut of tooth $j+1$, the primitive is nondecreasing since it has no bare downward jump there. Its absolute value is at most $D_j^++D_{j+1}^-$, with the half-open endpoint convention. Within the central width-$2\epsilon$ strip the sole possible downward jump is at most its bare rank $d_j$, so $|\xi|\le d_j+D_j^-+D_j^+$. All $N^{-1}\sum_jd_j^s$ are bounded at each fixed $s$: use the normalized $\ell^s$ triangle inequality in $d_j=8\sum_{r<n}{\bf1}_{41^r\mid j}+{\bf1}_{j=0}$ and the convergent $\sum41^{-r/s}$. Hence $\limsup_N N^{-1}\int|\xi|^s\le C_s\epsilon$. Sending $\epsilon\downarrow0$ after taking the uniform limit needs no local estimates with $N$-dependent cutoff.
+
+For $s=2$ use TRACE2009 (9), for $s=3$ TRACE2016, Section~3, (7), and for $s=6$ TRACE2020, Section~4, (9). For fixed $s\ge7$ its subsequent interpolation gives the cut moment on the power $(3s+16)/(9s+14)-\eta$; setting $s=k-1$ proves the displayed improvement. Lower orders follow by uniform integrability. The new one-order gain uses ordered signed flow and sparse arithmetic source layers; it is not a new character-sum or incidence estimate.

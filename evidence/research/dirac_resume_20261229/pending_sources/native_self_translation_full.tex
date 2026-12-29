@@ -1,0 +1,189 @@
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+\newcommand{\DrcSelfDisplay}[2]{\par\begingroup\smallskip\noindent\makebox[\linewidth][c]{\sbox0{\(\displaystyle #1\)}\ifdim\wd0>.90\linewidth\resizebox{.90\linewidth}{!}{\usebox0}\else\usebox0\fi\hspace{.5em}#2}\par\smallskip\endgroup}
+% Source native_self_translation_transport_void_diagnostic.md SHA256 3f6bfe3f3b50353f67225e8b35bf5a938358625c21e666cc8dc3d133f952204c
+\noindent\BgsSource{mathematics/fixed-map/native_self_translation_transport_void_diagnostic.md}{Proof source.}\par
+\subsection{Exact self-translation transport equals a local void
+diagnostic, and a crystal exclusion criterion for the actual
+pin}
+
+Let \(x_1,\ldots,x_N\) be any actual unfolded circular eigenphase list
+(multiplicities allowed) on the length-\(N\) circle,
+\(\mu=N^{-1}\sum_j\delta_{x_j}\), and \(\tau_s\) denote a common
+translation by \(s\) unfolded units. Denote by \(W_{1,N}\) the
+Wasserstein cost for the geodesic distance on this circle, with
+normalized probability marginals. Let \(Q_s(x)\) be the total number of
+periodized labels in the interval \((x-s,x]\), for \(0\le s\le N\). Then
+the following exact observable uses only the actual unmarked spectrum:
+\DrcSelfDisplay{\boxed{\quad W_{1,N}(\mu,(\tau_s)_*\mu)
+ =\inf_{c\in\mathbb R}\frac1N\int_0^N |Q_s(x)-c|\,dx .\quad}       }{(1)}
+In particular at the \textbf{one mean-spacing translation},
+\DrcSelfDisplay{\boxed{\quad W_{1,N}(\mu,(\tau_1)_*\mu)
+ =\min\{1,\ 2\Pr_{X\,\mathrm{uniform}}[Q_1(X)=0]\}.\quad}          }{(2)}
+This is the actual minimal unlabelled self-matching cost, not a
+phase-optimized comparison between two freely rotated \emph{different}
+spectra. It is also an exact count diagnostic for the literal fixed
+\(U_N\), without a count moment premise.
+
+Indeed in periodic distributions the derivative of \(Q_s(x)\) is
+\(\sum_j(\delta_{x_j}-\delta_{x_j+s})\). The circle
+Kantorovich--Rubinstein formula (or finite transport duality and
+approximation of distance-Lipschitz functions) therefore gives the cost
+as the supremum of \(-N^{-1}\int f'(x) Q_s(x)dx\) over real periodic
+1-Lipschitz functions \(f\). Their derivatives have modulus at most one
+with mean zero. Conversely any such mean-zero essentially bounded
+function is a derivative of a periodic Lipschitz primitive. Subtract an
+arbitrary constant from \(Q_s\) to get the upper bound in (1). For a
+minimizing median \(c\) of the count law, take the negative sign of
+\(Q_s-c\) as the derivative, and choose a value in \([-1,1]\) on the
+equality set to ensure derivative mean zero. A median makes that
+possible, proving equality. Equivalently finite equal-weight couplings
+on the labels have extreme permutation matrices, so (1) is the infimum
+over actual label matchings even with multiplicities.
+
+At \(s=1\) the count is a nonnegative integer with exact mean one by the
+common uniform origin, so \(\Pr(Q_1\ge2)\le1/2\). Consequently a median
+may be taken to be 0 if \(\Pr(Q_1=0)\ge1/2\), and otherwise 1. The cost
+at median 0 is its mean 1; at median 1 it is
+\(\mathbb E|Q_1-1|=2\Pr(Q_1=0)\) (use the exact mean and note that
+negative deviations from one arise only at zero). This proves (2),
+including ties. No uniform integrability of higher count moments is
+used. More generally for \(0\le s\le1\),
+\(W_{1,N}(\mu,(\tau_s)_*\mu)=\min\{s,s-1+2\Pr(Q_s=0)\}\) by the same
+reasoning since \(\mathbb E Q_s=s\).
+
+\textbf{Actual half-frame implication and precise missing input.} Use
+the self-consistent unmarked half-frame residual \(E_N\) and measured
+\(D_N\) of TRACE2254. Suppose along a subsequence \(D_N\to d\in(0,1)\),
+\(E_N\to0\). Its proved weak common-origin law is the uniform translate
+of \(2\mathbb Z\cup(a+2\mathbb Z)\) with
+\(a=\arccos(2d-1)/\pi\in(0,1)\). For that law a unit interval is empty
+exactly when its origin is in the spare part of length \(1-a\) of the
+longer gap in a period of length two; hence its void probability is
+\((1-a)/2\). Weak convergence suffices for convergence of this void
+event because a stationary finite-intensity process puts a point on any
+fixed endpoint with probability zero. Therefore (2) forces the
+quantitative necessary condition
+\DrcSelfDisplay{W_{1,N}(\mu_N,(\tau_1)_*\mu_N)\longrightarrow 1-a>0.               }{(3)}
+In fact (3) follows from the crystal weak limit alone, without the
+stronger uncensored pair convergence. This gives another scalar test
+from the \textbf{original unweighted spectral array}, and exactly
+identifies which extra self-identification would disprove crystalline
+rigidity. If any genuine native argument yields a matching of the
+original spectrum to its own translate by one mean spacing with average
+centered unfolded error tending to zero, then the left-hand side of (3)
+tends to zero, excluding \(E_N\to0\) at every strictly positive interior
+\(d\). More generally a separately proved limit of the left side
+different from \(1-a\) excludes that particular crystal parameter.
+Neither comparison is currently established for the literal fixed pin.
+
+The integer winding/periodic-character equivalence theorem does not by
+itself provide this additional statement: it gives translations by a
+signed integer between \textbf{two different uncorrected quantizations}
+of cohomologous principal phases, not between a spectrum and its own
+translation, unless some extra genuine isospectral identification of
+those particular matrices with the correct common scalar has been
+established. Exact conjugacy of equal principal characters around a
+closed composition has the consistent integer cocycle and does not
+manufacture such an odd self-shift. The preceding joint nonnative
+crystal comparator illustrates that even the measured spectral
+equivalence outputs and short-time coherent dispersion alone are
+compatible with (3), and cannot supply self-translation cost zero.
+Conversely a positive value in (3) is not in itself Sine-two: many
+noncrystalline point processes have positive void probabilities. No
+native value of the metric, the residual or the canonical scalar is
+claimed.
+
+% Source native_integer_self_translation_weak_periodicity_criterion.md SHA256 916f8ac2b3c9ea0ca5eeeef59d4709b333ba79cc48a01074c1c8ae7aa0a02626
+\noindent\BgsSource{mathematics/fixed-map/native_integer_self_translation_weak_periodicity_criterion.md}{Proof source.}\par
+\subsection{Weak microscopic periodicity is equivalent to one vanishing
+integer self-translation
+transport}
+
+A direct companion to the exact circular self-translation/count identity
+\nolinkurl{native_self_translation_transport_void_diagnostic.md}
+(source SHA
+\texttt{3f6bfe3f3b50353f67225e8b35bf5a938358625c21e666cc8dc3d133f952204c}).
+Let \(\mu_N\) be any \(N\)-label unfolded circular spectrum of
+circumference \(N\), with multiplicities permitted, and \(X_N\) its
+one-common-origin periodized local point field. All spectra may be
+literal native ones. Fix an integer \(p\ge1\) independent of dimension
+and write \(T_{p,N}=W_{1,N}(\mu_N,(\tau_p)_*\mu_N)\) for the circular
+self-translation transport. Then the following are equivalent:
+
+\begin{itemize}
+\tightlist
+\item
+  \(T_{p,N}\to0\);
+\item
+  every weak subsequential limit of \(X_N\) is supported on period-\(p\)
+  counting measures with \textbf{exactly \(p\) labels per period}.
+\end{itemize}
+
+These statements impose neither uncensored factorial convergence nor a
+second-moment bound. In particular \(p=1\) characterizes the uniformly
+shifted unit clock as the weak limit, and \(p=2\) characterizes weak
+limits that are mixtures of uniformly shifted two-label period-two
+crystals (doublets allowed). An actual positive lower bound for
+\(T_{2,N}\) along a subsequence rules out every pure crystalline
+half-frame limit there, regardless of its parameter. No such lower bound
+on the literal map is established.
+
+Proof. The normalized self-translation identity is
+\(T_{p,N}=\inf_{c\in\mathbb R}\mathbb E|Q_p(X)-c|\), where \(Q_p\)
+counts labels in the interval of length \(p\) at the uniform origin. Its
+exact mean is \(p\). For a minimizing median \(c_N\),
+\(|p-c_N|\le\mathbb E|Q_p-c_N|=T_{p,N}\). Hence
+\DrcSelfDisplay{T_{p,N}\le\mathbb E|Q_p-p|\le 2T_{p,N}.}{} If \(T_{p,N}\to0\),
+length-\(p\) local counts converge to \(p\) in \(L^1\); by stationarity
+any fixed compact window is covered by finitely many such intervals,
+giving uniform integrability of its first count. Weak local tightness
+holds in any event by exact intensity one and Markov. Consequently every
+weak subsequential limit is stationary and has intensity one;
+finite-intensity stationarity already ensures no atom at any fixed
+deterministic endpoint almost surely. By vague convergence its count on
+every interval of length \(p\) at a fixed origin has law identically
+\(p\). Intersect over the countable rational origin positions. Almost
+surely the locally finite counting measure has count \(p\) on every such
+interval, and hence at all continuity positions of the sliding count
+(using left/right continuity for a fixed choice of endpoints). In
+distributions the derivative of this sliding count is the original
+counting measure minus its translate by \(p\). The count is a.e.
+constant, so the measure equals its translate by \(p\). Each period
+contains exactly \(p\) labels, as claimed.
+
+Conversely suppose every weak subsequential limit has this periodicity
+and per-period count. Any such stationary limit has no mass at fixed
+interval endpoints and its count on length \(p\) is exactly \(p\).
+Tightness therefore implies \(Q_p\to p\) in probability along the whole
+sequence. No higher moment convergence is needed: by exact mean \(p\),
+\(\mathbb E|Q_p-p|=2\mathbb E(p-Q_p)_+\) and the latter is bounded by
+\(2p\) and tends to zero by bounded convergence in probability. The
+displayed metric comparison completes the proof. Classification for one
+label or two labels per period is immediate from the configuration
+itself; stationarity gives the uniform origin conditional on its
+internal pattern. For two labels the unordered shorter gap \(A\) lies in
+\([0,1]\) (zero permits a doublet); the one-spacing void/transport
+identity in the preceding paper then yields along that weak limit
+\(T_{1,N}\to \mathbb E(1-A)\), because the probability of a vacant
+interval of length one conditional on \(A\) is \((1-A)/2\). The full
+half-frame pair rigidity would require more than this first-moment
+transport output.
+
+Two useful general facts follow from the same exact identity. For
+noninteger \(s\in[0,N]\), a median of the integer window count can be
+chosen integer, so
+\DrcSelfDisplay{W_{1,N}(\mu_N,(\tau_s)_*\mu_N)\ge\operatorname{dist}(s,\mathbb Z)}{}
+by Jensen's inequality and exact mean \(s\). This is sharp on the
+regular unit clock spectrum, whose length-\(s\) count takes the two
+nearest integers with their linear-interpolation probabilities. Also
+\(T_{-p,N}=T_{p,N}\) and \(T_{p+q,N}\le T_{p,N}+T_{q,N}\) by translation
+invariance and triangle inequality. If self-translation costs for two
+positive integers tend to zero, the cost for their gcd tends to zero by
+a fixed Euclidean algorithm; in particular two coprime such costs
+characterize the weak unit clock. These are exact spectral tests, not an
+asserted native isospectral gauge relation or quantitative
+Heisenberg-time phase statement. The actual unmarked local law remains
+unresolved.
+
+
+\endgroup
