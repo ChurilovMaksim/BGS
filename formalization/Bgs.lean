@@ -1442,3 +1442,5 @@ import Bgs.IntegerBraggPredictorFinite
 import Bgs.GapProfileExtractionFinite
 import Bgs.GapDiscriminantBudgetFinite
 import Bgs.SecondClockCrossoverFinite
+import Bgs.NativeSingleVoidCardinalityTwoFinite
+import Bgs.NativeSignedPairMomentFinite

@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2224 registered claims; latest TRACE: BGS-TRACE-2287.**
-Proved at stated scope: 2153; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2225 registered claims; latest TRACE: BGS-TRACE-2288.**
+Proved at stated scope: 2154; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,7 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2288](mathematics/fixed-map/registration_trace_2288.md) | Actual single-void cardinality-two pair readout and quantitative physical signed pair moment stability | proved |
 | [BGS-TRACE-2287](mathematics/fixed-map/registration_trace_2287.md) | Explicit individual second-clock crossover and certified fixed-coupling transport separation near the 41^51 level | proved |
 | [BGS-TRACE-2286](mathematics/fixed-map/registration_trace_2286.md) | Sharp logarithmic discriminant cost for positive off-integer bands at vanishing physical unit void | proved |
 | [BGS-TRACE-2285](mathematics/fixed-map/registration_trace_2285.md) | Sharp unit-void energy ceiling, microscopic saturation cluster and complete off-integer form-factor profiles | proved |
@@ -143,7 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2275](mathematics/fixed-map/registration_trace_2275.md) | Physical all-Weyl ordered path microscopic operator stability, shrinking radial corridor and sharp trace-norm Cayley transfer | proved |
 | [BGS-TRACE-2274](mathematics/fixed-map/registration_trace_2274.md) | Regulator-free literal parity curvature determines pair correlations and finite spectrum, with sharp variation obstruction | proved |
 | [BGS-TRACE-2273](mathematics/fixed-map/registration_trace_2273.md) | Finite torus periodic character classification and physical half-Bloch microscopic transport separation | proved |
-| [BGS-TRACE-2272](mathematics/fixed-map/registration_trace_2272.md) | Native microscopic spectral subspace quantum ergodicity and logarithmic two-generator spectral stability; physical coherent-scale Bott exclusion and microscopic resolvent stability | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

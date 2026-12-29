@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "882b718c634f30813ad4db071620042ead733e55a43c998d6a7f04778519c9ad",
+  "registry_sha256": "2c134d02ad6c064188e56ea8235677c26c917e4b749f4e6110154c7fcd3c176d",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -89,6 +89,7 @@
     "manuscript/unified_sections/dirac_parity_curvature_weyl_radial_effective_prime_2274_2278.tex",
     "manuscript/unified_sections/dirac_quadratic_abel_void_path_parity_2279_2283.tex",
     "manuscript/unified_sections/grothendieck_void_profile_bragg_crossover_2284_2287.tex",
+    "manuscript/unified_sections/dirac_single_void_signed_moment_2288.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -156,15 +157,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2224,
-    "claim_sources": 1983,
-    "claims_with_prose_locator": 2084,
+    "claims": 2225,
+    "claim_sources": 1984,
+    "claims_with_prose_locator": 2085,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 56,
-    "claims_with_either_locator": 2224,
+    "claims_with_either_locator": 2225,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 2988,
-    "topic_paths_without_direct_registered_claim": 1016
+    "maintained_topic_paths": 2991,
+    "topic_paths_without_direct_registered_claim": 1018
   },
   "claims": [
     {
@@ -103094,6 +103095,52 @@
       ],
       "registered_boundary": "For odd N a 16-periodic Weyl multiplier yields an explicit polynomial error for the genuine ordinary two-return trace at s=Nτ. At the literal kick τ=10^(-80) the nine individual levels 41^49 through 41^57 satisfy the stated rigorous modulus intervals; at 41^51 the rotational unfolded transport from the bare spectrum exceeds 0.108, and exceeds 0.103 in the stated odd residue-class band. Not an asymptotic fixed-coupling Heisenberg-band law; earlier qualitative crossovers are credited.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2288",
+      "state": "proved",
+      "title": "Actual single-void cardinality-two pair readout and quantitative physical signed pair moment stability",
+      "source": "mathematics/fixed-map/registration_trace_2288.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_single_void_signed_moment_2288.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_single_void_signed_moment_2288.tex",
+          "line": 3
+        },
+        {
+          "tex": "unified_sections/dirac_single_void_signed_moment_2288.tex",
+          "line": 63
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2269",
+        "BGS-TRACE-2275",
+        "BGS-TRACE-2279",
+        "BGS-TRACE-2280"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2284_2288_20261229/MANIFEST.json",
+        "evidence/research/dirac_2284_2288_20261229/finite_replay.json",
+        "evidence/research/dirac_2284_2288_20261229/README.md",
+        "evidence/research/dirac_2284_2288_20261229/audits/2288/independent_single_void_pair_readout_audit.md",
+        "evidence/research/dirac_2284_2288_20261229/audits/2288/independent_all_weyl_pair_moment_and_bragg_audit.md",
+        "evidence/research/dirac_2284_2288_20261229/audits/2288/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_single_void_cardinality_two.py",
+        "computations/verification/verify_native_signed_pair_moment_stability.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSingleVoidCardinalityTwoFinite.lean",
+        "formalization/Bgs/NativeSignedPairMomentFinite.lean"
+      ],
+      "registered_boundary": "For actual all-lap Euler product at a=e^-N^4, one full void coefficient D_2,0 and explicit Gaussian prefactor give uniform absolute variance reconstruction over L∈[N^-6,N/2], neutral diagonal 4 and exact original canonical signed complement; unlike theta-differentiated marker, only the void channel sampled, no higher-rank sectors. Actual arbitrary physical all-Weyl ordered path transfers signed tested curvature, unsigned local pair and canonical energy under the stated true moment/UI conditions, with explicit logarithmic rate; unconditional native cap gives weaker relative stability. Moment conditions not established at fixed pin; signed J₂ limit remains open.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -108321,6 +108368,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_all_weyl_path_microscopic_operator_stability.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_all_weyl_signed_pair_moment_stability.md",
       "topics": [
         "fixed-map"
       ],
@@ -115046,6 +115100,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_single_twist_ordinary_haar_with_locked_determinants.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_single_void_cardinality_two_pair_readout.md",
       "topics": [
         "fixed-map"
       ],
@@ -126040,6 +126101,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2287"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2288.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2288"
       ]
     },
     {

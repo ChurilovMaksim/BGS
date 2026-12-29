@@ -1,5 +1,9 @@
 # Theorem families and their limits
 
+## 2026-12-29: recovered actual single-void signed pair readout
+
+- **BGS-TRACE-2288 (proved):** [Actual single-void cardinality-two pair readout and quantitative physical signed pair moment stability](../mathematics/fixed-map/registration_trace_2288.md). For actual all-lap Euler product at a=e^-N^4, one full void coefficient D_2,0 and explicit Gaussian prefactor give uniform absolute variance reconstruction over L∈[N^-6,N/2], neutral diagonal 4 and exact original canonical signed complement; unlike theta-differentiated marker, only the void channel sampled, no higher-rank sectors. Actual arbitrary physical all-Weyl ordered path transfers signed tested curvature, unsigned local pair and canonical energy under the stated true moment/UI conditions, with explicit logarithmic rate; unconditional native cap gives weaker relative stability. Moment conditions not established at fixed pin; signed J₂ limit remains open.
+
 ## 2026-12-29: physical void and form-factor profiles, discriminant cost, and the second clock
 
 - **BGS-TRACE-2284 (proved):** [Integer-carrier Bragg prediction and critical complex alias reconstruction from the physical unit void](../mathematics/fixed-map/registration_trace_2284.md). For any circular spectrum the true unit void controls the mean-square error of a bounded degree-(2k−2) predictor of U^(qN), forcing order-one total power in a shrinking normalized band on each integer carrier if H tends to zero. At bounded NH, fixed low traces and determinant determine all critical Bragg offset profiles strongly in ℓ². For the actual tower the distinct-orbit contribution would have to survive in that band; pressure and rank bounds alone do not control it. No actual upper bound on the Bragg mass, or lower limit of H, is shown.
@@ -1370,7 +1374,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2224 registered claims: 2153 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2225 registered claims: 2154 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1537,7 +1541,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2114 claims)
+### TRACE family (2115 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3655,5 +3659,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2285` | **PROVED** | Sharp unit-void energy ceiling, microscopic saturation cluster and complete off-integer form-factor profiles |
 | `BGS-TRACE-2286` | **PROVED** | Sharp logarithmic discriminant cost for positive off-integer bands at vanishing physical unit void |
 | `BGS-TRACE-2287` | **PROVED** | Explicit individual second-clock crossover and certified fixed-coupling transport separation near the 41^51 level |
+| `BGS-TRACE-2288` | **PROVED** | Actual single-void cardinality-two pair readout and quantitative physical signed pair moment stability |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

@@ -1,5 +1,7 @@
 # BGS research brief
 
+Recovered Dirac TRACE2288: Actual single-void cardinality-two pair readout and quantitative physical signed pair moment stability. Fixed-pin Sine₂ and the canonical signed limit remain open.
+
 Sharp unit-void spectral profiles at and away from integer carriers, their logarithmic discriminant cost, and rigorous second-clock separation at the literal kick. Fixed-pin Sine₂ and the unmasked canonical limit remain open.
 
 29 December Dirac resumed wave: Quadratic charged-primitive curvature isolates the actual full signed post-Heisenberg complement at moderate radial scale; Exact parity–Abel rank-tail uniform-integrability criterion and full signed recovery of unbounded count-square tails; Actual rational-window count lattice and quantitative unit-void separation for the fixed unmarked pin; True fixed-coupling spectral transport path length and positive unfolded endpoint barrier; Global parity BV and whole-spectrum sharp rank-sparse instability at exact native prefix. These are scoped theorems; no proof of full fixed-map Sine₂ or canonical V_N limit.

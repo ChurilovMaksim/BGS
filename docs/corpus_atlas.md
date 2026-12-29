@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2988 maintained proof notes; 10 topic views; 2224 core claim IDs.**
+**2991 maintained proof notes; 10 topic views; 2225 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2153 |
+| proved | 2154 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2786 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2789 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -627,6 +627,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Native all-unitary squeezed coherent rate balance and moderate aspect budget](../mathematics/fixed-map/native_all_unitary_squeezed_coherent_rate_balance.md) | `BGS-TRACE-1434` (proved) |
 | [All transverse shifts in the seven fixed carrier windows of eight vertical rails](../mathematics/fixed-map/native_all_vertical_carrier_windows_c4_reduction.md) | `BGS-TRACE-1031` (proved) |
 | [Actual all-Weyl ordered gauge paths preserve microscopic physical spectral effects](../mathematics/fixed-map/native_all_weyl_path_microscopic_operator_stability.md) | Consult proof and full ledger |
+| [Actual all-Weyl signed pair-curvature stability at quantitative local moment scales](../mathematics/fixed-map/native_all_weyl_signed_pair_moment_stability.md) | Consult proof and full ledger |
 | [Small radial approach to the unit circle under actual all-Weyl ordered gauges](../mathematics/fixed-map/native_all_weyl_small_radial_corridor.md) | Consult proof and full ledger |
 | [Ordinary trace-norm stability of full microscopic radial resolvents on all-Weyl ordered paths](../mathematics/fixed-map/native_all_weyl_trace_resolvent_radial_stability.md) | Consult proof and full ledger |
 | [Full-winding continuum stationary roots of the literal torus return](../mathematics/fixed-map/native_all_winding_poisson_stationary_roots_and_cyclic_diagonal.md) | Consult proof and full ledger |
@@ -1434,6 +1435,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [One common compatible twist, independent whole CUE spectra across the entire moving 41-adic tower](../mathematics/fixed-map/native_single_twist_all_level_independent_whole_cue_spectra.md) | Consult proof and full ledger |
 | [Poisson limits of simultaneous rare multiplet shapes across an actual, single-twist Floquet tower](../mathematics/fixed-map/native_single_twist_all_multiplet_extreme_poisson_shapes.md) | Consult proof and full ledger |
 | [Ordinary whole spectra at one common literal return: Haar with precisely one shared determinant](../mathematics/fixed-map/native_single_twist_ordinary_haar_with_locked_determinants.md) | Consult proof and full ledger |
+| [A single full void Euler coefficient at cardinality two recovers the actual complete pair discrepancy](../mathematics/fixed-map/native_single_void_cardinality_two_pair_readout.md) | Consult proof and full ledger |
 | [A fixed-alphabet all-orders bootstrap from the second quantum design and one small genuine phase](../mathematics/fixed-map/native_small_commutator_second_moment_to_all_orders.md) | Consult proof and full ledger |
 | [Static port dimension, not traversal length: a native obstruction to angular randomization](../mathematics/fixed-map/native_small_port_algebraic_phase_capacity.md) | Consult proof and full ledger |
 | [Smooth coboundary normal forms and enlarged physical spectral matching corridors](../mathematics/fixed-map/native_smooth_coboundary_normal_form_parameter_corridors.md) | `BGS-TRACE-1481` (proved) |
@@ -2731,6 +2733,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2285: Sharp unit-void energy ceiling, microscopic saturation cluster and complete off-integer form-factor profiles](../mathematics/fixed-map/registration_trace_2285.md) | `BGS-TRACE-2285` (proved) |
 | [BGS-TRACE-2286: Sharp logarithmic discriminant cost for positive off-integer bands at vanishing physical unit void](../mathematics/fixed-map/registration_trace_2286.md) | `BGS-TRACE-2286` (proved) |
 | [BGS-TRACE-2287: Explicit individual second-clock crossover and certified fixed-coupling transport separation near the 41^51 level](../mathematics/fixed-map/registration_trace_2287.md) | `BGS-TRACE-2287` (proved) |
+| [BGS-TRACE-2288: Actual single-void cardinality-two pair readout and quantitative physical signed pair moment stability](../mathematics/fixed-map/registration_trace_2288.md) | `BGS-TRACE-2288` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |

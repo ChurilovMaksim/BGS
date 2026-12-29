@@ -1,5 +1,9 @@
 # Claim ledger
 
+## 2026-12-29: recovered actual single-void signed pair readout
+
+- **BGS-TRACE-2288 (proved):** [Actual single-void cardinality-two pair readout and quantitative physical signed pair moment stability](../mathematics/fixed-map/registration_trace_2288.md). For actual all-lap Euler product at a=e^-N^4, one full void coefficient D_2,0 and explicit Gaussian prefactor give uniform absolute variance reconstruction over L∈[N^-6,N/2], neutral diagonal 4 and exact original canonical signed complement; unlike theta-differentiated marker, only the void channel sampled, no higher-rank sectors. Actual arbitrary physical all-Weyl ordered path transfers signed tested curvature, unsigned local pair and canonical energy under the stated true moment/UI conditions, with explicit logarithmic rate; unconditional native cap gives weaker relative stability. Moment conditions not established at fixed pin; signed J₂ limit remains open.
+
 ## 2026-12-29: physical void and form-factor profiles, discriminant cost, and the second clock
 
 - **BGS-TRACE-2284 (proved):** [Integer-carrier Bragg prediction and critical complex alias reconstruction from the physical unit void](../mathematics/fixed-map/registration_trace_2284.md). For any circular spectrum the true unit void controls the mean-square error of a bounded degree-(2k−2) predictor of U^(qN), forcing order-one total power in a shrinking normalized band on each integer carrier if H tends to zero. At bounded NH, fixed low traces and determinant determine all critical Bragg offset profiles strongly in ℓ². For the actual tower the distinct-orbit contribution would have to survive in that band; pressure and rank bounds alone do not control it. No actual upper bound on the Bragg mass, or lower limit of H, is shown.

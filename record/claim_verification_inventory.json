@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "5e413092e105daa3af7b2fa39d8d4c0e12260eb0",
+  "source_blob_sha": "cc7d43c1094199fe9cd0dd14e67a8700310ed25c",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -88974,6 +88974,47 @@
         "evidence": 6,
         "verifiers": 1,
         "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2288",
+      "title": "Actual single-void cardinality-two pair readout and quantitative physical signed pair moment stability",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For actual all-lap Euler product at a=e^-N^4, one full void coefficient D_2,0 and explicit Gaussian prefactor give uniform absolute variance reconstruction over L∈[N^-6,N/2], neutral diagonal 4 and exact original canonical signed complement; unlike theta-differentiated marker, only the void channel sampled, no higher-rank sectors. Actual arbitrary physical all-Weyl ordered path transfers signed tested curvature, unsigned local pair and canonical energy under the stated true moment/UI conditions, with explicit logarithmic rate; unconditional native cap gives weaker relative stability. Moment conditions not established at fixed pin; signed J₂ limit remains open.",
+      "evidence": [
+        "evidence/research/dirac_2284_2288_20261229/MANIFEST.json",
+        "evidence/research/dirac_2284_2288_20261229/finite_replay.json",
+        "evidence/research/dirac_2284_2288_20261229/README.md",
+        "evidence/research/dirac_2284_2288_20261229/audits/2288/independent_single_void_pair_readout_audit.md",
+        "evidence/research/dirac_2284_2288_20261229/audits/2288/independent_all_weyl_pair_moment_and_bragg_audit.md",
+        "evidence/research/dirac_2284_2288_20261229/audits/2288/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_single_void_cardinality_two.py",
+        "computations/verification/verify_native_signed_pair_moment_stability.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSingleVoidCardinalityTwoFinite.lean",
+        "formalization/Bgs/NativeSignedPairMomentFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",
