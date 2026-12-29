@@ -1,0 +1,356 @@
+{
+  "schema": "hilbert-scoped-exact-rerun-v1",
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "rows": [
+    {
+      "source": "verify_independent_balanced_fejer.py",
+      "sha256": "82a3d1b4151c2981995a8476df5386b85980b2ce8ff215b91ab7dcc21227d1d1",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\"direct_nondiagonal_tensor_sewings\": 150, \"fejer\": 72, \"abel\": 27}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_independent_balanced_fejer.py",
+      "sha256": "82a3d1b4151c2981995a8476df5386b85980b2ce8ff215b91ab7dcc21227d1d1",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/shared/hilbert/dec30/handoff/integrate/computations/verification/verify_independent_balanced_fejer.py\", line 3, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_independent_balanced_fejer.py",
+      "sha256": "82a3d1b4151c2981995a8476df5386b85980b2ce8ff215b91ab7dcc21227d1d1",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/shared/hilbert/dec30/handoff/integrate/computations/verification/verify_independent_balanced_fejer.py\", line 3, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_independent_balanced_fejer.py",
+      "sha256": "82a3d1b4151c2981995a8476df5386b85980b2ce8ff215b91ab7dcc21227d1d1",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/shared/hilbert/dec30/handoff/integrate/computations/verification/verify_independent_balanced_fejer.py\", line 3, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_all_shared_polylog_tracks_combined_periodic_certificate_deletion.py",
+      "sha256": "00b546d8cbaa87958d962d507725d47987ceb1f648d324c160c80c35d8d9c65b",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"combined_fixed_label_partial_bijection_checks\": 60,\n  \"global_local_union_logic_checks\": 13,\n  \"low_period_coverage_checks\": 130,\n  \"periodic_start_spacing_checks\": 130,\n  \"scope\": \"finite categorical logic only\",\n  \"strong_fine_wilf_checks\": 58\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_native_all_shared_polylog_tracks_combined_periodic_certificate_deletion.py",
+      "sha256": "00b546d8cbaa87958d962d507725d47987ceb1f648d324c160c80c35d8d9c65b",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/shared/hilbert/dec30/handoff/integrate/computations/verification/verify_native_all_shared_polylog_tracks_combined_periodic_certificate_deletion.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_all_shared_polylog_tracks_combined_periodic_certificate_deletion.py",
+      "sha256": "00b546d8cbaa87958d962d507725d47987ceb1f648d324c160c80c35d8d9c65b",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/shared/hilbert/dec30/handoff/integrate/computations/verification/verify_native_all_shared_polylog_tracks_combined_periodic_certificate_deletion.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_all_shared_polylog_tracks_combined_periodic_certificate_deletion.py",
+      "sha256": "00b546d8cbaa87958d962d507725d47987ceb1f648d324c160c80c35d8d9c65b",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/shared/hilbert/dec30/handoff/integrate/computations/verification/verify_native_all_shared_polylog_tracks_combined_periodic_certificate_deletion.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_balanced_multi_anchor_scalar_sewing_fejer.py",
+      "sha256": "919d5325aa11f268fb9090891b7fa50f7d21738171426cdcccaa87418ed2ad7d",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "PASS 105 hook calendar sums; 120 sewn Gaussian constraints; 152 Fejer sums; 9000 Abel coefficient counts\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_native_balanced_multi_anchor_scalar_sewing_fejer.py",
+      "sha256": "919d5325aa11f268fb9090891b7fa50f7d21738171426cdcccaa87418ed2ad7d",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/shared/hilbert/dec30/handoff/integrate/computations/verification/verify_native_balanced_multi_anchor_scalar_sewing_fejer.py\", line 2, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_balanced_multi_anchor_scalar_sewing_fejer.py",
+      "sha256": "919d5325aa11f268fb9090891b7fa50f7d21738171426cdcccaa87418ed2ad7d",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/shared/hilbert/dec30/handoff/integrate/computations/verification/verify_native_balanced_multi_anchor_scalar_sewing_fejer.py\", line 2, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_balanced_multi_anchor_scalar_sewing_fejer.py",
+      "sha256": "919d5325aa11f268fb9090891b7fa50f7d21738171426cdcccaa87418ed2ad7d",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/shared/hilbert/dec30/handoff/integrate/computations/verification/verify_native_balanced_multi_anchor_scalar_sewing_fejer.py\", line 2, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_dyadic_path_coloring_near_log_shared_track_certificate.py",
+      "sha256": "62e1446aafd223da8a61b1d9e4d67922f9263dc79574b11d6e21cb9ce5d41643",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\"coverage\": 96412, \"locality\": 10, \"period_exception\": 130, \"rotation\": 2016, \"stage\": 4104}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_native_dyadic_path_coloring_near_log_shared_track_certificate.py",
+      "sha256": "62e1446aafd223da8a61b1d9e4d67922f9263dc79574b11d6e21cb9ce5d41643",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/shared/hilbert/dec30/handoff/integrate/computations/verification/verify_native_dyadic_path_coloring_near_log_shared_track_certificate.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_dyadic_path_coloring_near_log_shared_track_certificate.py",
+      "sha256": "62e1446aafd223da8a61b1d9e4d67922f9263dc79574b11d6e21cb9ce5d41643",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/shared/hilbert/dec30/handoff/integrate/computations/verification/verify_native_dyadic_path_coloring_near_log_shared_track_certificate.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_dyadic_path_coloring_near_log_shared_track_certificate.py",
+      "sha256": "62e1446aafd223da8a61b1d9e4d67922f9263dc79574b11d6e21cb9ce5d41643",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/shared/hilbert/dec30/handoff/integrate/computations/verification/verify_native_dyadic_path_coloring_near_log_shared_track_certificate.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_growing_disjoint_relative_alignment_intersections.py",
+      "sha256": "559436b50a38e1d1467ca8a179d99a477e029fd906c8d9d81c6e7b384514f77f",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\"cross_frame_bounds\": 80, \"cyclic_sewings\": 140, \"growing_budget_cases\": 20000, \"square_partition_products\": 30, \"status\": \"PASS\"}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_native_growing_disjoint_relative_alignment_intersections.py",
+      "sha256": "559436b50a38e1d1467ca8a179d99a477e029fd906c8d9d81c6e7b384514f77f",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/shared/hilbert/dec30/handoff/integrate/computations/verification/verify_native_growing_disjoint_relative_alignment_intersections.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_growing_disjoint_relative_alignment_intersections.py",
+      "sha256": "559436b50a38e1d1467ca8a179d99a477e029fd906c8d9d81c6e7b384514f77f",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/shared/hilbert/dec30/handoff/integrate/computations/verification/verify_native_growing_disjoint_relative_alignment_intersections.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_growing_disjoint_relative_alignment_intersections.py",
+      "sha256": "559436b50a38e1d1467ca8a179d99a477e029fd906c8d9d81c6e7b384514f77f",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/shared/hilbert/dec30/handoff/integrate/computations/verification/verify_native_growing_disjoint_relative_alignment_intersections.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_lossless_actual_lifted_kraus_choi_frame_bound.py",
+      "sha256": "80aa60a5134687d8cf17c028600d6b65847f97d385cf6b87761750766bcc8e04",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\"positive_block_controls\": 8100, \"rank_one_choi_reshuffles\": 140, \"status\": \"PASS\"}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_native_lossless_actual_lifted_kraus_choi_frame_bound.py",
+      "sha256": "80aa60a5134687d8cf17c028600d6b65847f97d385cf6b87761750766bcc8e04",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/shared/hilbert/dec30/handoff/integrate/computations/verification/verify_native_lossless_actual_lifted_kraus_choi_frame_bound.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_lossless_actual_lifted_kraus_choi_frame_bound.py",
+      "sha256": "80aa60a5134687d8cf17c028600d6b65847f97d385cf6b87761750766bcc8e04",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/shared/hilbert/dec30/handoff/integrate/computations/verification/verify_native_lossless_actual_lifted_kraus_choi_frame_bound.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_lossless_actual_lifted_kraus_choi_frame_bound.py",
+      "sha256": "80aa60a5134687d8cf17c028600d6b65847f97d385cf6b87761750766bcc8e04",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/shared/hilbert/dec30/handoff/integrate/computations/verification/verify_native_lossless_actual_lifted_kraus_choi_frame_bound.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "NativeAllSharedPolylogTracksCombinedPeriodicCertificateDeletionFinite.lean",
+      "sha256": "2b012cb8cf376fbb177abb6327bf66405eb533fe2a6744d2e938eb9b5b90fe2b",
+      "kind": "compiled",
+      "exit": 0,
+      "stdout": "'Bgs.NativeAllSharedPolylogTracksCombinedPeriodicCertificateDeletionFinite.predecessorInsideEarlier' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeAllSharedPolylogTracksCombinedPeriodicCertificateDeletionFinite.combinedCoreBudget' depends on axioms: [propext,\n Quot.sound]\n"
+    },
+    {
+      "source": "NativeAllSharedPolylogTracksCombinedPeriodicCertificateDeletionFinite.lean",
+      "sha256": "2b012cb8cf376fbb177abb6327bf66405eb533fe2a6744d2e938eb9b5b90fe2b",
+      "kind": "axiom_check_on_exact_source_plus_prints",
+      "declarations": [
+        "Bgs.NativeAllSharedPolylogTracksCombinedPeriodicCertificateDeletionFinite.predecessorInsideEarlier",
+        "Bgs.NativeAllSharedPolylogTracksCombinedPeriodicCertificateDeletionFinite.combinedCoreBudget",
+        "Bgs.NativeAllSharedPolylogTracksCombinedPeriodicCertificateDeletionFinite.overlapLength"
+      ],
+      "exit": 0,
+      "stdout": "'Bgs.NativeAllSharedPolylogTracksCombinedPeriodicCertificateDeletionFinite.predecessorInsideEarlier' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeAllSharedPolylogTracksCombinedPeriodicCertificateDeletionFinite.combinedCoreBudget' depends on axioms: [propext,\n Quot.sound]\n'Bgs.NativeAllSharedPolylogTracksCombinedPeriodicCertificateDeletionFinite.predecessorInsideEarlier' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeAllSharedPolylogTracksCombinedPeriodicCertificateDeletionFinite.combinedCoreBudget' depends on axioms: [propext,\n Quot.sound]\n'Bgs.NativeAllSharedPolylogTracksCombinedPeriodicCertificateDeletionFinite.overlapLength' depends on axioms: [propext,\n Quot.sound]\n"
+    },
+    {
+      "source": "NativeBalancedMultiAnchorScalarSewingFejerFinite.lean",
+      "sha256": "59adeb91f17a658be9ff11894ad2f1d1784d97984dd167fbc0ed8036455d68ac",
+      "kind": "compiled",
+      "exit": 0,
+      "stdout": ""
+    },
+    {
+      "source": "NativeBalancedMultiAnchorScalarSewingFejerFinite.lean",
+      "sha256": "59adeb91f17a658be9ff11894ad2f1d1784d97984dd167fbc0ed8036455d68ac",
+      "kind": "axiom_check_on_exact_source_plus_prints",
+      "declarations": [
+        "NativeBalancedMultiAnchorScalarSewingFejer.difference_index",
+        "NativeBalancedMultiAnchorScalarSewingFejer.anchor_length",
+        "NativeBalancedMultiAnchorScalarSewingFejer.exact_abel_coefficient",
+        "NativeBalancedMultiAnchorScalarSewingFejer.diagonal_fejer_lower"
+      ],
+      "exit": 0,
+      "stdout": "'NativeBalancedMultiAnchorScalarSewingFejer.difference_index' depends on axioms: [propext, Classical.choice, Quot.sound]\n'NativeBalancedMultiAnchorScalarSewingFejer.anchor_length' depends on axioms: [propext, Quot.sound]\n'NativeBalancedMultiAnchorScalarSewingFejer.exact_abel_coefficient' depends on axioms: [propext, Quot.sound]\n'NativeBalancedMultiAnchorScalarSewingFejer.diagonal_fejer_lower' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "source": "NativeGrowingDisjointRelativeAlignmentIntersectionsFinite.lean",
+      "sha256": "01126a77fef007054a80c42f2d4eba6076a577687f89540e5c3a2456b71f8c81",
+      "kind": "compiled",
+      "exit": 0,
+      "stdout": ""
+    },
+    {
+      "source": "NativeGrowingDisjointRelativeAlignmentIntersectionsFinite.lean",
+      "sha256": "01126a77fef007054a80c42f2d4eba6076a577687f89540e5c3a2456b71f8c81",
+      "kind": "axiom_check_on_exact_source_plus_prints",
+      "declarations": [
+        "NativeGrowingDisjointRelativeAlignmentIntersectionsFinite.growingBudget",
+        "NativeGrowingDisjointRelativeAlignmentIntersectionsFinite.twoFoldSquarePartition",
+        "NativeGrowingDisjointRelativeAlignmentIntersectionsFinite.fullBlocksPlusResidual"
+      ],
+      "exit": 0,
+      "stdout": "'NativeGrowingDisjointRelativeAlignmentIntersectionsFinite.growingBudget' depends on axioms: [propext, Quot.sound]\n'NativeGrowingDisjointRelativeAlignmentIntersectionsFinite.twoFoldSquarePartition' does not depend on any axioms\n'NativeGrowingDisjointRelativeAlignmentIntersectionsFinite.fullBlocksPlusResidual' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+    },
+    {
+      "source": "NativeRecoveredChoiBlockAbsorptionFinite.lean",
+      "sha256": "59d30cacb0fe508846709a4029e0e7e0864c3a62ccc5982f550c0147fcd723c6",
+      "kind": "compiled",
+      "exit": 0,
+      "stdout": ""
+    },
+    {
+      "source": "NativeRecoveredChoiBlockAbsorptionFinite.lean",
+      "sha256": "59d30cacb0fe508846709a4029e0e7e0864c3a62ccc5982f550c0147fcd723c6",
+      "kind": "axiom_check_on_exact_source_plus_prints",
+      "declarations": [
+        "NativeRecoveredChoiBlockAbsorptionFinite.absorb_inner",
+        "NativeRecoveredChoiBlockAbsorptionFinite.absorb_outer",
+        "NativeRecoveredChoiBlockAbsorptionFinite.positive_cross_budget"
+      ],
+      "exit": 0,
+      "stdout": "'NativeRecoveredChoiBlockAbsorptionFinite.absorb_inner' depends on axioms: [propext, Quot.sound]\n'NativeRecoveredChoiBlockAbsorptionFinite.absorb_outer' depends on axioms: [propext, Quot.sound]\n'NativeRecoveredChoiBlockAbsorptionFinite.positive_cross_budget' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "source": "NativeRecoveredDyadicMarkerBudgetFinite.lean",
+      "sha256": "97c80bb7601637a2f17d04b292a9f082005c8db29a962f01eaa92b9977b163fc",
+      "kind": "compiled",
+      "exit": 0,
+      "stdout": ""
+    },
+    {
+      "source": "NativeRecoveredDyadicMarkerBudgetFinite.lean",
+      "sha256": "97c80bb7601637a2f17d04b292a9f082005c8db29a962f01eaa92b9977b163fc",
+      "kind": "axiom_check_on_exact_source_plus_prints",
+      "declarations": [
+        "NativeRecoveredDyadicMarkerBudgetFinite.skip_neighbor",
+        "NativeRecoveredDyadicMarkerBudgetFinite.immediate_pair_bit",
+        "NativeRecoveredDyadicMarkerBudgetFinite.exact_reach",
+        "NativeRecoveredDyadicMarkerBudgetFinite.capped_last_stage"
+      ],
+      "exit": 0,
+      "stdout": "'NativeRecoveredDyadicMarkerBudgetFinite.skip_neighbor' depends on axioms: [propext, Quot.sound]\n'NativeRecoveredDyadicMarkerBudgetFinite.immediate_pair_bit' does not depend on any axioms\n'NativeRecoveredDyadicMarkerBudgetFinite.exact_reach' depends on axioms: [propext, Quot.sound]\n'NativeRecoveredDyadicMarkerBudgetFinite.capped_last_stage' depends on axioms: [propext, Quot.sound]\n"
+    }
+  ]
+}

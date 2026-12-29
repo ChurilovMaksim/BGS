@@ -1,0 +1,3 @@
+# Independent recovery and integration of Dirac’s last checkpoint
+
+Five proof bundles after #677, combined into three scoped registrations (2343–2345). The original checkpoint is preserved byte for byte with Git-blob and SHA-256 bindings. Two finite Lean files cited by predecessor audits were not found in that checkpoint: the distinctly named recovery files are new, narrower constituents. Do not equate reported old receipts with those new bytes. The local execution inventory records exactly what was run. No claim is made for the full unmeasured BGS law; hosted checks and GitHub approvals on current head/base remain separate.

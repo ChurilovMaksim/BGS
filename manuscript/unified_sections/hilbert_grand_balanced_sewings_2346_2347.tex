@@ -1,0 +1,104 @@
+% Exact reviewed scientific sources and independently authored finite controls.
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+\noindent\textbf{BGS-TRACE-2346.} \BgsSource{mathematics/fixed-map/native_grand_cyclic_sewing_determinant_genus_expansion.md}{Proof source.}\par
+\subsection{Actual all-order balanced physical sewing and its normalized grand series}
+Apply the physical geometric-adjacency monitor of TRACE2335 and the preceding balanced-scalar formula. On the literal fixed-coupling tower let
+\[
+ Q=U_N\otimes\overline U_N,\quad M=\sum_{a\sim b} A_a\otimes\bar A_b,
+ \quad H=(MQ)^r,\quad \Pi=|I/\sqrt N\rangle\langle I/\sqrt N|.
+\]
+For each fixed $B$ one may take $r=\lceil C_B(\log N)^5\rceil$ so that $e=\|H-\Pi\|_{\rm op}=O_B(N^{-B})$ by TRACE2335, Sections~1--2. Indeed the soft traceless block decays as $\exp[-c r/(\log N)^4]$; the error between the true and truncated contractions is superpolynomial times $r$. Since the doubled physical dimension is $N^2$, put $\delta=\|H-\Pi\|_1\le N^2e$.
+
+For $k$ disjoint length-$r$ blocks on each shore, let $\sigma,\tau$ be their two cyclic successors and $g_i,h_i$ the respective outgoing gaps. The physical marked trace $C=\operatorname{Tr}(H^{\otimes k}W)$ closes the individual wires with the two gap unitaries and permutations. Thus $\|W\|_{\rm op}=1$. Let $p_d=\operatorname{Tr}U^d$, including $p_0=N$. Exactly scalar contraction gives
+\[
+ C^0=N^{-k}\prod_{c\in\mathrm{cyc}(\sigma^{-1}\tau)}
+                 p_{\sum_{i\in c}(g_i-h_i)} .
+\]
+In an eigenbasis of $U$, the normalized Bell projector identifies its two input indices and its two output indices. The two shore gluings leave one free eigenvalue index per displayed cycle. For every $k$, simultaneously,
+\[
+ |C-C^0|\le (1+\delta)^k-1.
+\]
+To prove this, expand each $H=\Pi+(H-\Pi)$ and retain the nonempty subsets of replaced slots. Nuclear norms multiply on tensor products, and the unchanged block has nuclear norm exactly one. Summing the resulting binomial bounds gives the assertion; the same reasoning works for any contraction $W$. Therefore all $k\le N^A$ and arbitrary polynomial-total-variation calendar averages have arbitrary inverse-power error after choosing $B$ sufficiently large. The abstract bound can be attained: for $H=\operatorname{diag}(1,\epsilon,\ldots,\epsilon)$, $\Pi=\operatorname{diag}(1,0,\ldots,0)$ and unrestricted $W=I$, equality holds. This is not a physical single-cycle counterexample.
+
+\paragraph{Grand-canonical series.}
+For $0\le\rho,\eta<1$, $|x|\le\rho$, $|y|\le\eta$, average over the $(k-1)!$ second cyclic successors and normalize the two independent geometric gap laws:
+\[
+ S_k=\frac{[(1-\rho)(1-\eta)]^k}{(k-1)!}
+       \sum_{\tau\text{ a }k\text{-cycle}}\sum_{g,h\ge0}
+       x^{\sum_i g_i}y^{\sum_i h_i} C_{\sigma,\tau}(g,h).
+\]
+The fixed $kr$ monitored dates are not charged a fugacity. These are marked, ordered calendars, not a union or a random perturbation of $U$. The absolute weights sum to at most one. For the actual eigenvalues $z_j$ define
+\[
+ v_j=\frac{(1-\rho)(1-\eta)}{(1-xz_j)(1-y\bar z_j)},\quad
+ V=\operatorname{diag}(v_j),\quad m_d=N^{-1}\operatorname{Tr}V^d .
+\]
+Then $|v_j|\le1$. For fixed $A,D$ choose the block constant as above. Uniformly for $|t|\le1-N^{-A}$ and all the indicated fugacities,
+\[
+ \sum_{k\ge1}t^{k-1}S_k=
+ \frac{d}{dt}\int_0^1\frac{\det(I+t uV/N)}
+                           {\det(I-t(1-u)V/N)}\,du+O_{A,D}(N^{-D}).
+\]
+The physical series is absolutely convergent there. With $s=|t|$, the geometric sum of the above error bounds is
+$\delta/[(1-s)(1-s(1+\delta))]$ when $s(1+\delta)<1$; increasing $B$ proves the claimed uniformity. On $\rho=\eta$, $x=\rho e^{i\theta}$, $y=\rho e^{-i\theta}$, Fourier averaging over the auxiliary $\theta$ extracts equal clock lengths without averaging $U$. At zero fugacity use $0^0=1$.
+
+\paragraph{The classical scalar algebra and its physical use.}
+Summing the independent gaps around a cycle gives $\operatorname{Tr}V^{|c|}$. TRACE1023, Section~1, already proves the abstract class-sum and beta/hook determinant mechanism, including reflection parity; here it is applied to a different physical series with a controlled infinite order sum. Frobenius' class-sum formula, or the calculation in the preceding section, gives exactly
+\[
+ S_k^0=N^{-k}\sum_{b=0}^{k-1}
+      \frac{s_{(k-b,1^b)}(v)}{\binom{k-1}{b}}.
+\]
+Indeed only hooks have nonzero character on the long cycle; that character is squared and the class average is divided by the hook degree. Put $H_0(X)=\prod(1-Xv_j)^{-1}$ and $E_0(Y)=\prod(1+Yv_j)$. Then
+\[
+ H_0(X)E_0(Y)-1=(X+Y)\sum_{a\ge1,\,b\ge0}
+                        s_{(a,1^b)}(v)X^{a-1}Y^b .
+\]
+For a coefficient proof, pair a weak row of length $a$ and a strictly increasing list of length $b$. If the row starts strictly before the list, place the list below the first row box to give shape $(a,1^b)$. Otherwise prepend the list's first element to the row and place the rest below it, giving $(a+1,1^{b-1})$. Both maps are weight-preserving and invert by reading the hook; empty rows or lists supply the boundary coefficients. Set $X=t(1-u)/N$, $Y=tu/N$. Since $1/\binom{k-1}{b}=k\int_0^1 u^b(1-u)^{k-1-b}\,du$, differentiation gives exactly the scalar determinant formula, coefficient by coefficient. Its Taylor series is analytic for $|t|<N$; the physical replacement is claimed only on the smaller specified domain.
+
+\paragraph{Uniform even expansion.}
+Freeze the finite-$N$ moments $m_d$ in the following coefficient definition:
+\[
+ P_j(t)=[h^j]\int_0^1\exp\!\left(
+ \sum_{d\ge2}\frac{h^{d-1}t^d m_d}{d}
+       [(1-u)^d+(-1)^{d-1}u^d]\right)du .
+\]
+At $h=1/N$ this is the determinant logarithm after removing the term $t m_1$. For $|h|\le1/5$, $|t|\le2$, $|m_d|\le1$ bounds the exponent by a geometric majorant independently of $N$. The integrand and its integral are uniformly analytic on smaller polydisks. Reflecting $u\mapsto1-u$ is precisely $h\mapsto-h$, so all odd integrated coefficients vanish. Cauchy bounds in both variables, including after differentiation in $t$, show that for every fixed $G\ge0$ the physical grand sum is
+\[
+ \frac{d}{dt}\left(e^{tm_1}\sum_{g=0}^{G}N^{-2g}P_{2g}(t)\right)
+       +O_{A,G}(N^{-2G-2}).
+\]
+Here $P_0=1$ and
+$P_2=t^3m_3/6+t^4m_2^2/24$, since the two required elementary integrals are $\int_0^1[(1-u)^3+u^3]du=1/2$ and $\int_0^1(1-2u)^2du=1/3$. Even genus here is a designation for the powers $N^{-2g}$, not a topological assertion about the unmeasured orbit sum. At all-zero fugacities $m_d=1$ and the leading response is $e^t$ regardless of eigenvalue statistics. For other fugacities the physical spectrum still occurs in $v$. Neither uncontrolled signed weights, overlapping dates, the infinite-dimensional uncorrected lift, nor unmeasured BGS follow from this result.
+\noindent\textbf{BGS-TRACE-2347.} \BgsSource{mathematics/fixed-map/native_balanced_square_root_cyclic_sewing.md}{Proof source.}\par
+\subsection{Relative loop domination and the square-root transition in the physical block count}
+The scalar count is classical, and the crossover function is already present in TRACE089 for the distinct factorially weighted equal-directed-edge sector. TRACE093 gives the flat Gaussian continuation there, and TRACE614 uses the classical Hultman long-cycle census for an orbit assignment. The new statement concerns a uniform \emph{relative} approximation of actual disjoint monitored blocks with balanced labeled gaps at a prescribed Heisenberg clock.
+
+Use $C,C^0,H,\Pi,\sigma,\tau,k,p$ and $r$ from the preceding section, let $e=\|H-\Pi\|_{\rm op}$ and write $c=\#\mathrm{cyc}(\sigma^{-1}\tau)$. For every $k$, all gap lengths and all two cyclic successors,
+\[
+ |C-C^0|\le N^{c-k}\{(1+N^3 e)^k-1\}.
+\]
+This is an absolute error relative to a universal loop envelope: it is not relative to $|C^0|$ at arbitrary gaps. In an eigenbasis of $U$ denote the two output labels at block $i$ by $b_i,d_i$. Gluing the diagonal gap propagators, whose entries have modulus one on the diagonal, identifies its two inputs with $b_{\sigma^{-1}(i)},d_{\tau^{-1}(i)}$. Expand $H=\Pi+E$. Each unchanged Bell block imposes $b_i=d_i$ and $b_{\sigma^{-1}(i)}=d_{\tau^{-1}(i)}$, and contributes $1/N$. The undirected multigraph of these equalities on $2k$ labels initially has $c$ components: following alternating edges from $b_j$ returns to $b_{\tau^{-1}\sigma(j)}$. Inversion preserves cycle count, including when a component has parallel edges. A defective block removes two equalities and has an unconstrained matrix entry of modulus at most $e$. Each removed edge increases the number of components by at most one. Hence for $q$ specified defects there are at most $N^{c+2q}$ labelings, while exactly $k-q$ factors $1/N$ remain. Sum the resulting majorant $N^{c-k}(N^3e)^q$ over all nonempty subsets. Positivity or normality of $H$ is unnecessary.
+
+Now require $g_i=h_i$ for each labeled gap. Then $C^0=N^{c-k}$ is positive for every $\tau$. The same gap vector may be prescribed for all $\tau$; it can also depend on $\tau$ if it remains balanced. The \emph{unnormalized} sum $T_{k,N}=\sum_{\tau}C_{\sigma,\tau}$ over all $(k-1)!$ cyclic successors satisfies
+\[
+ \begin{split}
+ |T_{k,N}-A_{k,N}|&\le A_{k,N}\{(1+N^3 e)^k-1\},\\
+ A_{k,N}&=\frac{(k-1)!}{N^k}
+  \left[\binom{N+k}{k+1}-\binom{N}{k+1}\right].
+ \end{split}
+\]
+Here $\binom{N}{k+1}=0$ if $k\ge N$. To evaluate the scalar sum, the coefficient of degree $d\ge1$ in a single factor $(1+tuv/N)/(1-t(1-u)v/N)$ is $(v/N)^d(1-u)^{d-1}$. On multiplication, integration and differentiation, the normalized coefficient is
+\[
+ \frac{k}{N^k}\sum_{|\gamma|=k}
+           \frac{v^\gamma}{k-|\operatorname{supp}\gamma|+1}.
+\]
+At $v_j=1$, the number with $\ell$ occupied indices is
+$\binom N\ell\binom{k-1}{\ell-1}$. Multiplication of the second factor by $k/(k-\ell+1)$ gives $\binom k{\ell-1}$. Vandermonde's identity now yields the displayed binomial difference, since the $\ell=k+1$ term was excluded. Restore $(k-1)!$ to undo the cyclic-order average. This calculation recovers the classical product-of-long-cycles polynomial (Zagier, Application~3; Stanley, \emph{Two enumerative results on cycles of permutations}, Section~3, Corollary~3.4), not a new enumeration.
+
+For any $k\le N^A$, choosing $r=\lceil C_{A,D}(\log N)^5\rceil$ makes the relative error in the actual summed observable $O(N^{-D})$. If $k/\sqrt N\to s>0$, then
+\[
+                  T_{k,N}\longrightarrow\frac{\sinh(s^2/2)}{s^2/2}.
+\]
+Indeed $A_{k,N}$ is $N/[k(k+1)]$ times the difference of $\prod_{j=1}^k(1+j/N)$ and $\prod_{j=1}^k(1-j/N)$. Their logarithms, for bounded $k/\sqrt N$, are $\pm k(k+1)/(2N)+O(k^3/N^2)$. At $k/\sqrt N\to0$, put $S=\sum j/N$; the difference is $2S$ plus nonnegative odd-degree terms bounded by $2\sum_{d\ge3}S^d/d!=O(S^3)$. This gives the continuous value one. For larger polynomial $k$, only relative accuracy is asserted if the scalar grows.
+
+For any prescribed $m\asymp N$ and $k\sim s\sqrt N$, one may choose common nonnegative gaps summing to $m-kr$, which is eventually nonnegative. Reordering the blocks on the second shore changes its dates but not the total clock length. This is a labeled, anchored, multiply counted sum, not a union of events. Gap balance has erased all eigenangle dependence from every scalar cycle. The result is not the fixed-phase BGS statistic and does not settle the unmeasured signed remainder.
+\endgroup

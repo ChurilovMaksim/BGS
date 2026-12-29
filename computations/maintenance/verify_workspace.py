@@ -253,6 +253,17 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_independent_balanced_square_root',
+    'verify_independent_grand_calendar_det',
+    'verify_native_balanced_grand_cyclic_sewing',
+
+    'verify_native_lossless_actual_lifted_kraus_choi_frame_bound',
+    'verify_native_growing_disjoint_relative_alignment_intersections',
+    'verify_native_all_shared_polylog_tracks_combined_periodic_certificate_deletion',
+    'verify_native_dyadic_path_coloring_near_log_shared_track_certificate',
+    'verify_native_balanced_multi_anchor_scalar_sewing_fejer',
+    'verify_independent_balanced_fejer',
+
     'verify_native_measured_gap_analytic_class_and_bare_unmeasured_barrier',
     'verify_native_weak_measurement_uniform_block_loss_and_eigenbasis_dirichlet_gap',
     'verify_native_lossless_synchronized_corrected_pair_stationary_mass',

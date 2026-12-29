@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "e5c952377f4d2bf82f24c77ff3f469fc11643fe7d3026f440894cab3f5e17b49",
+  "registry_sha256": "053cf346e30ddc5d5d4c2562bce40250f8a6a657f9c3a26ca1950f363c5c8d5d",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -101,6 +101,8 @@
     "manuscript/unified_sections/dirac_half_expansion_repeated_full_language_pair_2322_2326.tex",
     "manuscript/unified_sections/dirac_aligned_graded_far_lossless_gap_2329_2334.tex",
     "manuscript/unified_sections/dirac_scalar_survival_unbalanced_overlap_2336_2339.tex",
+    "manuscript/unified_sections/hilbert_recovered_dirac_balanced_sewing_2343_2345.tex",
+    "manuscript/unified_sections/hilbert_grand_balanced_sewings_2346_2347.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -168,15 +170,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2279,
-    "claim_sources": 2038,
-    "claims_with_prose_locator": 2139,
+    "claims": 2284,
+    "claim_sources": 2043,
+    "claims_with_prose_locator": 2144,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 56,
-    "claims_with_either_locator": 2279,
+    "claims_with_either_locator": 2284,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3120,
-    "topic_paths_without_direct_registered_claim": 1093
+    "maintained_topic_paths": 3132,
+    "topic_paths_without_direct_registered_claim": 1100
   },
   "claims": [
     {
@@ -34540,6 +34542,18 @@
         {
           "tex": "unified_sections/dirac_scalar_survival_unbalanced_overlap_2336_2339.tex",
           "line": 1291
+        },
+        {
+          "tex": "unified_sections/hilbert_recovered_dirac_balanced_sewing_2343_2345.tex",
+          "line": 210
+        },
+        {
+          "tex": "unified_sections/hilbert_recovered_dirac_balanced_sewing_2343_2345.tex",
+          "line": 565
+        },
+        {
+          "tex": "unified_sections/hilbert_recovered_dirac_balanced_sewing_2343_2345.tex",
+          "line": 626
         },
         {
           "tex": "unified_sections/editorial_fixed_map_late.tex",
@@ -105812,6 +105826,210 @@
       ],
       "registered_boundary": "For actual explicit TRACE765 corrected weights, arbitrary Gevrey categorical local certificate words of longer logarithmic or polylogarithmic support with deterministic marker center spacing R sufficiently large logarithmic admit exact all-relative-alignment pair deletion, even when certificate supports overlap. Group IE by calendars and common word-type partitions; compatible label assignments give partial bijections between marked calendars, and collective cluster Cauchy controls full alphabet counts, while disjoint R-cores absorb calendar/type entropy. Fixed-field deterministic sparse local ID marker construction ensures common polylog track with eligible interior ID contains shared certificate; low-period exceptions are explicit and not yet combined. Safe one-side graph correction and distinct-geometric pair suppression, no unrestricted common track or whole J2.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2343",
+      "state": "proved",
+      "title": "Full lifted Choi frame and growing-order disjoint relative-alignment intersections",
+      "source": "mathematics/fixed-map/registration_trace_2343.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_recovered_dirac_balanced_sewing_2343_2345.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_recovered_dirac_balanced_sewing_2343_2345.tex",
+          "line": 3
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2337",
+        "BGS-TRACE-2339",
+        "BGS-TRACE-2338",
+        "BGS-TRACE-2328"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/MANIFEST.json",
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/finite_replay.json",
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/README.md",
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/provenance_scope_and_priority.md",
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/audits/2343/independent_lossless_actual_lifted_kraus_choi_frame_bound_audit.md",
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/audits/2343/independent_growing_disjoint_relative_alignment_intersections_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_lossless_actual_lifted_kraus_choi_frame_bound.py",
+        "computations/verification/verify_native_growing_disjoint_relative_alignment_intersections.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeRecoveredChoiBlockAbsorptionFinite.lean",
+        "formalization/Bgs/NativeGrowingDisjointRelativeAlignmentIntersectionsFinite.lean"
+      ],
+      "registered_boundary": "For the actual square-partition lifted family the full word Choi frame has operator norm O(1/N) from sufficiently large logarithmic blocks through 2N. The collective growing-star bound on the same second orbit controls the sum over every disjoint family of at least two relative windows with arbitrary inverse-power suppression. This does not control overlapping families, the total union, or the unmeasured form factor.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2344",
+      "state": "proved",
+      "title": "Combined periodic and sparse-certificate signed deletion covers all shared near-logarithmic categorical tracks",
+      "source": "mathematics/fixed-map/registration_trace_2344.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_recovered_dirac_balanced_sewing_2343_2345.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_recovered_dirac_balanced_sewing_2343_2345.tex",
+          "line": 562
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2342",
+        "BGS-TRACE-2330",
+        "BGS-TRACE-2327",
+        "BGS-TRACE-2319",
+        "BGS-TRACE-2322"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/MANIFEST.json",
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/finite_replay.json",
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/README.md",
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/provenance_scope_and_priority.md",
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/audits/2344/independent_all_shared_polylog_tracks_combined_periodic_certificate_deletion_audit.md",
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/audits/2344/independent_dyadic_path_coloring_near_log_shared_track_certificate_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_all_shared_polylog_tracks_combined_periodic_certificate_deletion.py",
+        "computations/verification/verify_native_dyadic_path_coloring_near_log_shared_track_certificate.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAllSharedPolylogTracksCombinedPeriodicCertificateDeletionFinite.lean",
+        "formalization/Bgs/NativeRecoveredDyadicMarkerBudgetFinite.lean"
+      ],
+      "registered_boundary": "For the actual literal corrected TRACE765 weights at comparable Heisenberg clocks, a specified smooth combined selector covers every sufficiently long shared plateau categorical track, with duration O(log N (1+log-star log N)). Its total signed contribution, including after distinct-geometric restriction, is O(N^(-A)) with constants chosen for A. This is coverage by a larger combined event, not arbitrary signed monotonicity, the isolated sharp shared-track event, or a pure C log N threshold. Generic coherent interference remains.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2345",
+      "state": "proved",
+      "title": "Balanced physical multi-anchor sewing, extensive Fejer offshifts and full Abel-energy identity",
+      "source": "mathematics/fixed-map/registration_trace_2345.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_recovered_dirac_balanced_sewing_2343_2345.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_recovered_dirac_balanced_sewing_2343_2345.tex",
+          "line": 824
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2335",
+        "BGS-TRACE-1023"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/MANIFEST.json",
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/finite_replay.json",
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/README.md",
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/provenance_scope_and_priority.md",
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/audits/2345/independent_balanced_multi_anchor_fejer.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_balanced_multi_anchor_scalar_sewing_fejer.py",
+        "computations/verification/verify_independent_balanced_fejer.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBalancedMultiAnchorScalarSewingFejerFinite.lean"
+      ],
+      "registered_boundary": "On disjoint physical geometric-adjacency blocks, every fixed-order signed orbit pairing reduces with arbitrary-power accuracy to the cycle product of actual trace powers. At two anchors the full offshift subtotal has an extensive Fejer lower bound at clocks above N; its Abel sum recovers the complete actual Abel energy without bounding it. The fixed-order cyclic calendar sum has positive hook coefficients on the same-clock auxiliary contour. This is not an unmeasured signed remainder, a union of overlapping windows, or the corresponding infinite-dimensional lifted aggregate.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2346",
+      "state": "proved",
+      "title": "Uniform all-order physical balanced-calendar determinant and controlled even expansion",
+      "source": "mathematics/fixed-map/registration_trace_2346.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_grand_balanced_sewings_2346_2347.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_grand_balanced_sewings_2346_2347.tex",
+          "line": 3
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2345",
+        "BGS-TRACE-2335",
+        "BGS-TRACE-1023"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_grand_balanced_2346_2347_20261230/MANIFEST.json",
+        "evidence/research/hilbert_grand_balanced_2346_2347_20261230/finite_replay.json",
+        "evidence/research/hilbert_grand_balanced_2346_2347_20261230/README.md",
+        "evidence/research/hilbert_grand_balanced_2346_2347_20261230/provenance_scope_and_priority.md",
+        "evidence/research/hilbert_grand_balanced_2346_2347_20261230/audits/independent_grand_cyclic_sewing_determinant_genus_expansion.md",
+        "evidence/research/hilbert_grand_balanced_2346_2347_20261230/audits/independent_grand_calendar_finite.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_balanced_grand_cyclic_sewing.py",
+        "computations/verification/verify_independent_grand_calendar_det.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBalancedCyclicLoopAccountingFinite.lean"
+      ],
+      "registered_boundary": "For genuine physical geometric-adjacency blocks, trace-ideal tensor control gives an arbitrary-power approximation simultaneously for every polynomial number of disjoint slots. After normalized geometric gap and cyclic-successor averaging, the full grand series is absolutely convergent at polynomial distance from the unit circle, with explicit beta/hook determinant and uniform even inverse-dimension expansion to arbitrary fixed order. The abstract determinant and reflection parity are already in TRACE1023, here the uniform physical approximation and computed low-degree coefficients are justified. No unnormalized overlap union or unmeasured BGS assertion.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2347",
+      "state": "proved",
+      "title": "Relative Bell-loop control and a square-root block-count crossover at prescribed Heisenberg clocks",
+      "source": "mathematics/fixed-map/registration_trace_2347.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_grand_balanced_sewings_2346_2347.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_grand_balanced_sewings_2346_2347.tex",
+          "line": 71
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2346",
+        "BGS-TRACE-2345",
+        "BGS-TRACE-614",
+        "BGS-TRACE-089"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_grand_balanced_2346_2347_20261230/MANIFEST.json",
+        "evidence/research/hilbert_grand_balanced_2346_2347_20261230/finite_replay.json",
+        "evidence/research/hilbert_grand_balanced_2346_2347_20261230/README.md",
+        "evidence/research/hilbert_grand_balanced_2346_2347_20261230/provenance_scope_and_priority.md",
+        "evidence/research/hilbert_grand_balanced_2346_2347_20261230/audits/independent_balanced_square_root_cyclic_sewing.md",
+        "evidence/research/hilbert_grand_balanced_2346_2347_20261230/audits/independent_square_root_finite.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_balanced_grand_cyclic_sewing.py",
+        "computations/verification/verify_independent_balanced_square_root.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBalancedCyclicParityProductFinite.lean"
+      ],
+      "registered_boundary": "Uniformly for every polynomial k, cutting at most two equality edges per defective Bell block provides a physical error relative to the universal positive cycle envelope. With coordinatewise balanced outgoing gaps this is a relative approximation to each scalar trace, even after the unnormalized sum over all cyclic successors. The exact Hultman polynomial then gives the hyperbolic-sinc transition for k of square-root order; total duration remains any prescribed comparable Heisenberg clock. The function is already known for a different equal-edge sector in TRACE089 and the classical census in TRACE614. No assertion for unbalanced relative errors, overlaps, or unmeasured universality.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -110973,6 +111191,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_all_shared_polylog_tracks_combined_periodic_certificate_deletion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_all_shore_sparse_forest_itinerary_deletion.md",
       "topics": [
         "fixed-map"
@@ -111352,6 +111577,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_balanced_multi_anchor_scalar_sewing_fejer.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_balanced_noselftrack_permutations_full_seam_telescope.md",
       "topics": [
         "fixed-map"
@@ -111368,6 +111600,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1903"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_balanced_square_root_cyclic_sewing.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_band_flat_character_sharpness.md",
@@ -112841,6 +113080,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1253"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_dyadic_path_coloring_near_log_shared_track_certificate.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_dynamical_joining_transport_gap.md",
@@ -114554,6 +114800,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_grand_cyclic_sewing_determinant_genus_expansion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_graph_conditioned_lyapunov_and_arbitrary_moment_packet_localization.md",
       "topics": [
         "fixed-map"
@@ -114615,6 +114868,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1203"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_growing_disjoint_relative_alignment_intersections.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_growing_exterior_sine_resampling.md",
@@ -115660,6 +115920,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1353"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_lossless_actual_lifted_kraus_choi_frame_bound.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_lossless_collision_approximate_entanglement_breaking_log_time.md",
@@ -129792,6 +130059,51 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2342"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2343.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2343"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2344.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2344"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2345.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2345"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2346.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2346"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2347.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2347"
       ]
     },
     {

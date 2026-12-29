@@ -1,0 +1,173 @@
+{
+  "schema": "hilbert-scoped-exact-rerun-v1",
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "rows": [
+    {
+      "source": "verify_independent_balanced_square_root.py",
+      "sha256": "1111128b1d27c40fbd0fa57f70d93659825146ca4041ac6c28b760ccddea26b8",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"result\": \"PASS\",\n  \"exact_defect_subset_contractions\": 8802,\n  \"complete_nonnormal_calendar_tests\": 432,\n  \"direct_unnormalized_class_sums\": 45,\n  \"high_precision_transition_products\": 20,\n  \"zero_scalar_nonzero_calendar_examples\": 38,\n  \"max_observed_error_ratio\": 0.005511531048\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_independent_balanced_square_root.py",
+      "sha256": "1111128b1d27c40fbd0fa57f70d93659825146ca4041ac6c28b760ccddea26b8",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "REFUSED: assertions disabled\n"
+    },
+    {
+      "source": "verify_independent_balanced_square_root.py",
+      "sha256": "1111128b1d27c40fbd0fa57f70d93659825146ca4041ac6c28b760ccddea26b8",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "REFUSED: assertions disabled\n"
+    },
+    {
+      "source": "verify_independent_balanced_square_root.py",
+      "sha256": "1111128b1d27c40fbd0fa57f70d93659825146ca4041ac6c28b760ccddea26b8",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "REFUSED: assertions disabled\n"
+    },
+    {
+      "source": "verify_independent_grand_calendar_det.py",
+      "sha256": "f3f02fead6f6cb5a90a822ea4e70a42fdf2be1f8d983e032910a23780555868b",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"result\": \"PASS\",\n  \"full_cycle_successors\": 5914,\n  \"independent_rational_determinant_comparisons\": 32,\n  \"explicit_Bell_gap_gluings\": 68,\n  \"parity_coefficients\": 56,\n  \"sharp_tensor_instances\": 48\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_independent_grand_calendar_det.py",
+      "sha256": "f3f02fead6f6cb5a90a822ea4e70a42fdf2be1f8d983e032910a23780555868b",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "REFUSED: assertions disabled\n"
+    },
+    {
+      "source": "verify_independent_grand_calendar_det.py",
+      "sha256": "f3f02fead6f6cb5a90a822ea4e70a42fdf2be1f8d983e032910a23780555868b",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "REFUSED: assertions disabled\n"
+    },
+    {
+      "source": "verify_independent_grand_calendar_det.py",
+      "sha256": "f3f02fead6f6cb5a90a822ea4e70a42fdf2be1f8d983e032910a23780555868b",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "REFUSED: assertions disabled\n"
+    },
+    {
+      "source": "verify_native_balanced_grand_cyclic_sewing.py",
+      "sha256": "77f08d983902f13f1b55a70ba49ad8a748b00fe688a53be6aa03bf08be20c89f",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\"edge_cuts\": 65566, \"exact_rational_nonnormal_sewings\": 36, \"leading_genus_coefficients\": 30, \"relative_cyclic_successors\": 5914, \"signed_occupancy_coefficients\": 280, \"unnormalized_binomial_exact\": 56}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_native_balanced_grand_cyclic_sewing.py",
+      "sha256": "77f08d983902f13f1b55a70ba49ad8a748b00fe688a53be6aa03bf08be20c89f",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/shared/hilbert/dec30/handoff/integrate/computations/verification/verify_native_balanced_grand_cyclic_sewing.py\", line 3, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_balanced_grand_cyclic_sewing.py",
+      "sha256": "77f08d983902f13f1b55a70ba49ad8a748b00fe688a53be6aa03bf08be20c89f",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/shared/hilbert/dec30/handoff/integrate/computations/verification/verify_native_balanced_grand_cyclic_sewing.py\", line 3, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_balanced_grand_cyclic_sewing.py",
+      "sha256": "77f08d983902f13f1b55a70ba49ad8a748b00fe688a53be6aa03bf08be20c89f",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/shared/hilbert/dec30/handoff/integrate/computations/verification/verify_native_balanced_grand_cyclic_sewing.py\", line 3, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "NativeBalancedCyclicLoopAccountingFinite.lean",
+      "sha256": "7596023ea652fd9dfe1623367c6a87a9874fc97490320b077a5bc701c1da542f",
+      "kind": "compiled",
+      "exit": 0,
+      "stdout": ""
+    },
+    {
+      "source": "NativeBalancedCyclicLoopAccountingFinite.lean",
+      "sha256": "7596023ea652fd9dfe1623367c6a87a9874fc97490320b077a5bc701c1da542f",
+      "kind": "axiom_check_on_exact_source_plus_prints",
+      "declarations": [
+        "NativeBalancedCyclicLoopAccountingFinite.iterate_component_cut",
+        "NativeBalancedCyclicLoopAccountingFinite.cut_label_count",
+        "NativeBalancedCyclicLoopAccountingFinite.counted_occupation_degree",
+        "NativeBalancedCyclicLoopAccountingFinite.slot_power_telescoping",
+        "NativeBalancedCyclicLoopAccountingFinite.parity_truncation"
+      ],
+      "exit": 0,
+      "stdout": "'NativeBalancedCyclicLoopAccountingFinite.iterate_component_cut' depends on axioms: [propext, Quot.sound]\n'NativeBalancedCyclicLoopAccountingFinite.cut_label_count' depends on axioms: [propext, Quot.sound]\n'NativeBalancedCyclicLoopAccountingFinite.counted_occupation_degree' depends on axioms: [propext, Quot.sound]\n'NativeBalancedCyclicLoopAccountingFinite.slot_power_telescoping' depends on axioms: [propext, Quot.sound]\n'NativeBalancedCyclicLoopAccountingFinite.parity_truncation' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "source": "NativeBalancedCyclicParityProductFinite.lean",
+      "sha256": "7c705dc7b6f0e450f0870d874b1c3df06dc150f450269fa6caeb830d00ac8ebe",
+      "kind": "compiled",
+      "exit": 0,
+      "stdout": ""
+    },
+    {
+      "source": "NativeBalancedCyclicParityProductFinite.lean",
+      "sha256": "7c705dc7b6f0e450f0870d874b1c3df06dc150f450269fa6caeb830d00ac8ebe",
+      "kind": "axiom_check_on_exact_source_plus_prints",
+      "declarations": [
+        "NativeBalancedCyclicParityProductFinite.plusProjection",
+        "NativeBalancedCyclicParityProductFinite.minusProjection",
+        "NativeBalancedCyclicParityProductFinite.oddProjection"
+      ],
+      "exit": 0,
+      "stdout": "'NativeBalancedCyclicParityProductFinite.plusProjection' depends on axioms: [propext, Quot.sound]\n'NativeBalancedCyclicParityProductFinite.minusProjection' depends on axioms: [propext, Quot.sound]\n'NativeBalancedCyclicParityProductFinite.oddProjection' depends on axioms: [propext, Quot.sound]\n"
+    }
+  ]
+}

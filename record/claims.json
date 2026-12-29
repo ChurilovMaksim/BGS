@@ -1,6 +1,6 @@
 {
   "schema": "bgs-claims-v1",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "status_authority": "record/claims.json",
   "id_policy": {
     "format": "BGS-<AREA>-<serial>",
@@ -74610,6 +74610,192 @@
         "mathematics/fixed-map/native_sparse_local_certificate_all_alignment_pair_deletion.md"
       ],
       "boundary": "For actual explicit TRACE765 corrected weights, arbitrary Gevrey categorical local certificate words of longer logarithmic or polylogarithmic support with deterministic marker center spacing R sufficiently large logarithmic admit exact all-relative-alignment pair deletion, even when certificate supports overlap. Group IE by calendars and common word-type partitions; compatible label assignments give partial bijections between marked calendars, and collective cluster Cauchy controls full alphabet counts, while disjoint R-cores absorb calendar/type entropy. Fixed-field deterministic sparse local ID marker construction ensures common polylog track with eligible interior ID contains shared certificate; low-period exceptions are explicit and not yet combined. Safe one-side graph correction and distinct-geometric pair suppression, no unrestricted common track or whole J2."
+    },
+    {
+      "id": "BGS-TRACE-2343",
+      "title": "Full lifted Choi frame and growing-order disjoint relative-alignment intersections",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2343.md",
+      "dependencies": [
+        "BGS-TRACE-2337",
+        "BGS-TRACE-2339",
+        "BGS-TRACE-2338",
+        "BGS-TRACE-2328"
+      ],
+      "dependency_scope": "For the actual square-partition lifted family the full word Choi frame has operator norm O(1/N) from sufficiently large logarithmic blocks through 2N. The collective growing-star bound on the same second orbit controls the sum over every disjoint family of at least two relative windows with arbitrary inverse-power suppression. This does not control overlapping families, the total union, or the unmeasured form factor. Finite and analytic obligations remain distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/MANIFEST.json",
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/finite_replay.json",
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/README.md",
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/provenance_scope_and_priority.md",
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/audits/2343/independent_lossless_actual_lifted_kraus_choi_frame_bound_audit.md",
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/audits/2343/independent_growing_disjoint_relative_alignment_intersections_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_lossless_actual_lifted_kraus_choi_frame_bound.py",
+        "computations/verification/verify_native_growing_disjoint_relative_alignment_intersections.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeRecoveredChoiBlockAbsorptionFinite.lean",
+        "formalization/Bgs/NativeGrowingDisjointRelativeAlignmentIntersectionsFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_recovered_dirac_balanced_sewing_2343_2345.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_lossless_actual_lifted_kraus_choi_frame_bound.md",
+        "mathematics/fixed-map/native_growing_disjoint_relative_alignment_intersections.md"
+      ],
+      "boundary": "For the actual square-partition lifted family the full word Choi frame has operator norm O(1/N) from sufficiently large logarithmic blocks through 2N. The collective growing-star bound on the same second orbit controls the sum over every disjoint family of at least two relative windows with arbitrary inverse-power suppression. This does not control overlapping families, the total union, or the unmeasured form factor."
+    },
+    {
+      "id": "BGS-TRACE-2344",
+      "title": "Combined periodic and sparse-certificate signed deletion covers all shared near-logarithmic categorical tracks",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2344.md",
+      "dependencies": [
+        "BGS-TRACE-2342",
+        "BGS-TRACE-2330",
+        "BGS-TRACE-2327",
+        "BGS-TRACE-2319",
+        "BGS-TRACE-2322"
+      ],
+      "dependency_scope": "For the actual literal corrected TRACE765 weights at comparable Heisenberg clocks, a specified smooth combined selector covers every sufficiently long shared plateau categorical track, with duration O(log N (1+log-star log N)). Its total signed contribution, including after distinct-geometric restriction, is O(N^(-A)) with constants chosen for A. This is coverage by a larger combined event, not arbitrary signed monotonicity, the isolated sharp shared-track event, or a pure C log N threshold. Generic coherent interference remains. Finite and analytic obligations remain distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/MANIFEST.json",
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/finite_replay.json",
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/README.md",
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/provenance_scope_and_priority.md",
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/audits/2344/independent_all_shared_polylog_tracks_combined_periodic_certificate_deletion_audit.md",
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/audits/2344/independent_dyadic_path_coloring_near_log_shared_track_certificate_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_all_shared_polylog_tracks_combined_periodic_certificate_deletion.py",
+        "computations/verification/verify_native_dyadic_path_coloring_near_log_shared_track_certificate.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAllSharedPolylogTracksCombinedPeriodicCertificateDeletionFinite.lean",
+        "formalization/Bgs/NativeRecoveredDyadicMarkerBudgetFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_recovered_dirac_balanced_sewing_2343_2345.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_all_shared_polylog_tracks_combined_periodic_certificate_deletion.md",
+        "mathematics/fixed-map/native_dyadic_path_coloring_near_log_shared_track_certificate.md"
+      ],
+      "boundary": "For the actual literal corrected TRACE765 weights at comparable Heisenberg clocks, a specified smooth combined selector covers every sufficiently long shared plateau categorical track, with duration O(log N (1+log-star log N)). Its total signed contribution, including after distinct-geometric restriction, is O(N^(-A)) with constants chosen for A. This is coverage by a larger combined event, not arbitrary signed monotonicity, the isolated sharp shared-track event, or a pure C log N threshold. Generic coherent interference remains."
+    },
+    {
+      "id": "BGS-TRACE-2345",
+      "title": "Balanced physical multi-anchor sewing, extensive Fejer offshifts and full Abel-energy identity",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2345.md",
+      "dependencies": [
+        "BGS-TRACE-2335",
+        "BGS-TRACE-1023"
+      ],
+      "dependency_scope": "On disjoint physical geometric-adjacency blocks, every fixed-order signed orbit pairing reduces with arbitrary-power accuracy to the cycle product of actual trace powers. At two anchors the full offshift subtotal has an extensive Fejer lower bound at clocks above N; its Abel sum recovers the complete actual Abel energy without bounding it. The fixed-order cyclic calendar sum has positive hook coefficients on the same-clock auxiliary contour. This is not an unmeasured signed remainder, a union of overlapping windows, or the corresponding infinite-dimensional lifted aggregate. Finite and analytic obligations remain distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/MANIFEST.json",
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/finite_replay.json",
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/README.md",
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/provenance_scope_and_priority.md",
+        "evidence/research/hilbert_recovered_dirac_2343_2345_20261230/audits/2345/independent_balanced_multi_anchor_fejer.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_balanced_multi_anchor_scalar_sewing_fejer.py",
+        "computations/verification/verify_independent_balanced_fejer.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBalancedMultiAnchorScalarSewingFejerFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_recovered_dirac_balanced_sewing_2343_2345.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_balanced_multi_anchor_scalar_sewing_fejer.md"
+      ],
+      "boundary": "On disjoint physical geometric-adjacency blocks, every fixed-order signed orbit pairing reduces with arbitrary-power accuracy to the cycle product of actual trace powers. At two anchors the full offshift subtotal has an extensive Fejer lower bound at clocks above N; its Abel sum recovers the complete actual Abel energy without bounding it. The fixed-order cyclic calendar sum has positive hook coefficients on the same-clock auxiliary contour. This is not an unmeasured signed remainder, a union of overlapping windows, or the corresponding infinite-dimensional lifted aggregate."
+    },
+    {
+      "id": "BGS-TRACE-2346",
+      "title": "Uniform all-order physical balanced-calendar determinant and controlled even expansion",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2346.md",
+      "dependencies": [
+        "BGS-TRACE-2345",
+        "BGS-TRACE-2335",
+        "BGS-TRACE-1023"
+      ],
+      "dependency_scope": "For genuine physical geometric-adjacency blocks, trace-ideal tensor control gives an arbitrary-power approximation simultaneously for every polynomial number of disjoint slots. After normalized geometric gap and cyclic-successor averaging, the full grand series is absolutely convergent at polynomial distance from the unit circle, with explicit beta/hook determinant and uniform even inverse-dimension expansion to arbitrary fixed order. The abstract determinant and reflection parity are already in TRACE1023, here the uniform physical approximation and computed low-degree coefficients are justified. No unnormalized overlap union or unmeasured BGS assertion.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_grand_balanced_2346_2347_20261230/MANIFEST.json",
+        "evidence/research/hilbert_grand_balanced_2346_2347_20261230/finite_replay.json",
+        "evidence/research/hilbert_grand_balanced_2346_2347_20261230/README.md",
+        "evidence/research/hilbert_grand_balanced_2346_2347_20261230/provenance_scope_and_priority.md",
+        "evidence/research/hilbert_grand_balanced_2346_2347_20261230/audits/independent_grand_cyclic_sewing_determinant_genus_expansion.md",
+        "evidence/research/hilbert_grand_balanced_2346_2347_20261230/audits/independent_grand_calendar_finite.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_balanced_grand_cyclic_sewing.py",
+        "computations/verification/verify_independent_grand_calendar_det.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBalancedCyclicLoopAccountingFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_grand_balanced_sewings_2346_2347.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_grand_cyclic_sewing_determinant_genus_expansion.md"
+      ],
+      "boundary": "For genuine physical geometric-adjacency blocks, trace-ideal tensor control gives an arbitrary-power approximation simultaneously for every polynomial number of disjoint slots. After normalized geometric gap and cyclic-successor averaging, the full grand series is absolutely convergent at polynomial distance from the unit circle, with explicit beta/hook determinant and uniform even inverse-dimension expansion to arbitrary fixed order. The abstract determinant and reflection parity are already in TRACE1023, here the uniform physical approximation and computed low-degree coefficients are justified. No unnormalized overlap union or unmeasured BGS assertion."
+    },
+    {
+      "id": "BGS-TRACE-2347",
+      "title": "Relative Bell-loop control and a square-root block-count crossover at prescribed Heisenberg clocks",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2347.md",
+      "dependencies": [
+        "BGS-TRACE-2346",
+        "BGS-TRACE-2345",
+        "BGS-TRACE-614",
+        "BGS-TRACE-089"
+      ],
+      "dependency_scope": "Uniformly for every polynomial k, cutting at most two equality edges per defective Bell block provides a physical error relative to the universal positive cycle envelope. With coordinatewise balanced outgoing gaps this is a relative approximation to each scalar trace, even after the unnormalized sum over all cyclic successors. The exact Hultman polynomial then gives the hyperbolic-sinc transition for k of square-root order; total duration remains any prescribed comparable Heisenberg clock. The function is already known for a different equal-edge sector in TRACE089 and the classical census in TRACE614. No assertion for unbalanced relative errors, overlaps, or unmeasured universality.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_grand_balanced_2346_2347_20261230/MANIFEST.json",
+        "evidence/research/hilbert_grand_balanced_2346_2347_20261230/finite_replay.json",
+        "evidence/research/hilbert_grand_balanced_2346_2347_20261230/README.md",
+        "evidence/research/hilbert_grand_balanced_2346_2347_20261230/provenance_scope_and_priority.md",
+        "evidence/research/hilbert_grand_balanced_2346_2347_20261230/audits/independent_balanced_square_root_cyclic_sewing.md",
+        "evidence/research/hilbert_grand_balanced_2346_2347_20261230/audits/independent_square_root_finite.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_balanced_grand_cyclic_sewing.py",
+        "computations/verification/verify_independent_balanced_square_root.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBalancedCyclicParityProductFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_grand_balanced_sewings_2346_2347.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_balanced_square_root_cyclic_sewing.md"
+      ],
+      "boundary": "Uniformly for every polynomial k, cutting at most two equality edges per defective Bell block provides a physical error relative to the universal positive cycle envelope. With coordinatewise balanced outgoing gaps this is a relative approximation to each scalar trace, even after the unnormalized sum over all cyclic successors. The exact Hultman polynomial then gives the hyperbolic-sinc transition for k of square-root order; total duration remains any prescribed comparable Heisenberg clock. The function is already known for a different equal-edge sector in TRACE089 and the classical census in TRACE614. No assertion for unbalanced relative errors, overlaps, or unmeasured universality."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

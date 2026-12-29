@@ -1,5 +1,11 @@
 # BGS research brief
 
+30 December: actual disjoint physical Bell monitors admit uniform order control, a convergent normalized grand series and a relative square-root block-count law at fixed Heisenberg clocks. Historical determinant and crossover results are credited; no unmeasured local law follows.
+
+
+30 December (Yekaterinburg): recovered TRACE2343–2345 after the last Dirac integration. The full lifted word-frame bound controls all disjoint relative intersections; the combined selector deals with near-logarithmic shared plateau tracks; balanced physical sewings have an explicit Fejér/Abel law. These are three different monitored objects. Neither the unmeasured coherent remainder nor the fixed-pin BGS law is evaluated.
+
+
 29 December resumed: General analytic measured-channel gap scope, exact coherent defect identity and weak-measurement Dirichlet consequence; Actual unchanged explicit lossless synchronized pair scalar calibration at logarithmic duration; Actual weighted triple adjacency sewing and disjoint two-shift pair intersection suppression; Actual unbalanced bipartite collision channels and overlapping shifted pair constraints by Choi dimension imbalance. The actual full fixed-pin BGS law remains open.
 
 29 December resumed: Global all-cyclic aligned synchronized pair automaton with exact doubled Planck determinant; Actual all-relative-alignment full marker-language distinct pair signed deletion with one occurrence each; Exact graded Fredholm determinants and paired finite automata for explicit corrected orbit weights; Actual full partition sparse near-Hamming pair deletion and necessary far-label Abel interference; Actual lossless normalized collision channel approximates entanglement breaking at logarithmic time; Actual lossless measured collision channel uniformly depolarizes at logarithmic time in diamond and traceless HS norm. The actual full fixed-pin BGS law remains open.

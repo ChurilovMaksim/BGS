@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2279 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2342.**
-Доказано в заявленном объёме: 2208; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2284 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2347.**
+Доказано в заявленном объёме: 2213; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2347](mathematics/fixed-map/registration_trace_2347.md) | Relative Bell-loop control and a square-root block-count crossover at prescribed Heisenberg clocks | proved |
+| [BGS-TRACE-2346](mathematics/fixed-map/registration_trace_2346.md) | Uniform all-order physical balanced-calendar determinant and controlled even expansion | proved |
+| [BGS-TRACE-2345](mathematics/fixed-map/registration_trace_2345.md) | Balanced physical multi-anchor sewing, extensive Fejer offshifts and full Abel-energy identity | proved |
+| [BGS-TRACE-2344](mathematics/fixed-map/registration_trace_2344.md) | Combined periodic and sparse-certificate signed deletion covers all shared near-logarithmic categorical tracks | proved |
+| [BGS-TRACE-2343](mathematics/fixed-map/registration_trace_2343.md) | Full lifted Choi frame and growing-order disjoint relative-alignment intersections | proved |
 | [BGS-TRACE-2342](mathematics/fixed-map/registration_trace_2342.md) | Sparse local certificate all-relative alignment pair union with arbitrary certificate overlaps | proved |
 | [BGS-TRACE-2341](mathematics/fixed-map/registration_trace_2341.md) | Actual one-anchored full-other-cyclic common trajectory language signed union deletion | proved |
 | [BGS-TRACE-2340](mathematics/fixed-map/registration_trace_2340.md) | Uniform actual old lifted arbitrary moving-word renewal and half-expansion stability | proved |
@@ -139,11 +144,6 @@ $$
 | [BGS-TRACE-2334](mathematics/fixed-map/registration_trace_2334.md) | Actual lossless measured collision channel uniformly depolarizes at logarithmic time in diamond and traceless HS norm | proved |
 | [BGS-TRACE-2333](mathematics/fixed-map/registration_trace_2333.md) | Actual lossless normalized collision channel approximates entanglement breaking at logarithmic time | proved |
 | [BGS-TRACE-2332](mathematics/fixed-map/registration_trace_2332.md) | Actual full partition sparse near-Hamming pair deletion and necessary far-label Abel interference | proved |
-| [BGS-TRACE-2331](mathematics/fixed-map/registration_trace_2331.md) | Exact graded Fredholm determinants and paired finite automata for explicit corrected orbit weights | proved |
-| [BGS-TRACE-2330](mathematics/fixed-map/registration_trace_2330.md) | Actual all-relative-alignment full marker-language distinct pair signed deletion with one occurrence each | proved |
-| [BGS-TRACE-2329](mathematics/fixed-map/registration_trace_2329.md) | Global all-cyclic aligned synchronized pair automaton with exact doubled Planck determinant | proved |
-| [BGS-TRACE-2328](mathematics/fixed-map/registration_trace_2328.md) | Exact graded transfer trace for simplified explicit corrected weights | proved |
-| [BGS-TRACE-2327](mathematics/fixed-map/registration_trace_2327.md) | Actual unchanged explicit TRACE765 full-language synchronized distinct-geometric pair deletion | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
