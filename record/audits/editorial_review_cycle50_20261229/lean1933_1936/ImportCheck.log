@@ -1,0 +1,100 @@
+Bgs.MarkedCalendarSeamConstituents.nontrivial_character_sum (z : ℂ) (N : ℕ) (h : z ^ N = 1) (hn : z ≠ 1) :
+  ∑ k ∈ Finset.range N, z ^ k = 0
+'Bgs.MarkedCalendarSeamConstituents.nontrivial_character_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MarkedCalendarSeamConstituents.trivial_character_sum (N : ℕ) : ∑ _k ∈ Finset.range N, 1 = ↑N
+'Bgs.MarkedCalendarSeamConstituents.trivial_character_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MarkedCalendarSeamConstituents.independent_factor_product.{u_1, u_2, u_3} {R : Type u_1} {I : Type u_2}
+  {J : Type u_3} [Semiring R] [Fintype I] [Fintype J] (A : I → R) (B : J → R) :
+  ∑ i, ∑ j, A i * B j = (∑ i, A i) * ∑ j, B j
+'Bgs.MarkedCalendarSeamConstituents.independent_factor_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.MarkedCalendarSeamConstituents.exact_chronological_sum.{u_1} {R : Type u_1} [Semiring R] (ls : List (List R)) :
+  (Bgs.MarkedCalendarSeamConstituents.chronologicalChoices ls).sum = (List.map List.sum ls).prod
+'Bgs.MarkedCalendarSeamConstituents.exact_chronological_sum' depends on axioms: [propext]
+Bgs.MarkedCalendarSeamConstituents.trace_entry_conjugation.{u_1} {I : Type u_1} [Fintype I] (A : Matrix I I ℂ) :
+  (A.map star).trace = star A.trace
+'Bgs.MarkedCalendarSeamConstituents.trace_entry_conjugation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MarkedCalendarSeamConstituents.mixed_tensor_trace.{u_1, u_2} {I : Type u_1} {J : Type u_2} [Fintype I] [Fintype J]
+  (A : Matrix I I ℂ) (B : Matrix J J ℂ) :
+  (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A (B.map star)).trace = A.trace * star B.trace
+'Bgs.MarkedCalendarSeamConstituents.mixed_tensor_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MarkedCalendarSeamConstituents.raw_signed_square_trace.{u_1} {I : Type u_1} [Fintype I] (A : Matrix I I ℂ) :
+  (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A A).trace = A.trace ^ 2
+'Bgs.MarkedCalendarSeamConstituents.raw_signed_square_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MarkedCalendarSeamConstituents.raw_positive_square_trace.{u_1} {I : Type u_1} [Fintype I] (A : Matrix I I ℂ) :
+  (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A (A.map star)).trace = ↑(‖A.trace‖ ^ 2)
+'Bgs.MarkedCalendarSeamConstituents.raw_positive_square_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.MarkedCalendarSeamConstituents.cross_energy_reversal.{u_1} {I : Type u_1} [Fintype I] (σ : Equiv.Perm I) (z : I → ℂ)
+  (h : ∀ (i : I), z (σ i) = star (z i)) : ∑ i, (z i).re * (z i).im = 0
+'Bgs.MarkedCalendarSeamConstituents.cross_energy_reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MarkedCalendarSeamConstituents.real_imag_mass.{u_1} {I : Type u_1} [Fintype I] (z : I → ℂ) :
+  ∑ i, ‖z i‖ ^ 2 = ∑ i, (z i).re ^ 2 + ∑ i, (z i).im ^ 2
+'Bgs.MarkedCalendarSeamConstituents.real_imag_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MarkedCalendarSeamConstituents.signed_real_mass.{u_1} {I : Type u_1} [Fintype I] (z : I → ℂ) :
+  ∑ i, (z i ^ 2).re = ∑ i, (z i).re ^ 2 - ∑ i, (z i).im ^ 2
+'Bgs.MarkedCalendarSeamConstituents.signed_real_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MarkedCalendarSeamConstituents.separate_real_imag_mass.{u_1} {I : Type u_1} [Fintype I] (z : I → ℂ) (M S : ℝ)
+  (hm : ∑ i, ‖z i‖ ^ 2 = M) (hs : ∑ i, (z i ^ 2).re = S) :
+  ∑ i, (z i).re ^ 2 = (M + S) / 2 ∧ ∑ i, (z i).im ^ 2 = (M - S) / 2
+'Bgs.MarkedCalendarSeamConstituents.separate_real_imag_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MarkedCalendarSeamConstituents.complete_record_remove.{u_1} {I : Type u_1} [Fintype I] [DecidableEq I] (z : I → ℂ)
+  (w : I) : ∑ i ∈ Finset.univ.erase w, z i ^ 2 = ∑ i, z i ^ 2 - z w ^ 2
+'Bgs.MarkedCalendarSeamConstituents.complete_record_remove' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MarkedCalendarSeamConstituents.complete_positive_record_remove.{u_1} {I : Type u_1} [Fintype I] [DecidableEq I]
+  (z : I → ℂ) (w : I) : ∑ i ∈ Finset.univ.erase w, ‖z i‖ ^ 2 = ∑ i, ‖z i‖ ^ 2 - ‖z w‖ ^ 2
+'Bgs.MarkedCalendarSeamConstituents.complete_positive_record_remove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.MarkedCalendarSeamConstituents.max_mass_times_budget.{u_1} {I : Type u_1} [Fintype I] (z : I → ℂ) (M : ℝ)
+  (h : ∀ (i : I), ‖z i‖ ≤ M) : ∑ i, ‖z i‖ ^ 2 ≤ M * ∑ i, ‖z i‖
+'Bgs.MarkedCalendarSeamConstituents.max_mass_times_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MarkedCalendarSeamConstituents.signed_pushforward_l1.{u_1, u_2, u_3} {I : Type u_1} {J : Type u_2} {R : Type u_3}
+  [Fintype I] [Fintype J] [NormedAddCommGroup R] [DecidableEq J] (p : I → J) (a : I → R) :
+  ∑ j, ‖∑ i, if p i = j then a i else 0‖ ≤ ∑ i, ‖a i‖
+'Bgs.MarkedCalendarSeamConstituents.signed_pushforward_l1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MarkedCalendarSeamConstituents.signed_convolution_l1.{u_1, u_2, u_3, u_4} {I : Type u_1} {J : Type u_2}
+  {K : Type u_3} {R : Type u_4} [Fintype I] [Fintype J] [NormedRing R] [Fintype K] [DecidableEq K] (p : I × J → K)
+  (a : I → R) (b : J → R) : ∑ k, ‖∑ x, if p x = k then a x.1 * b x.2 else 0‖ ≤ (∑ i, ‖a i‖) * ∑ j, ‖b j‖
+'Bgs.MarkedCalendarSeamConstituents.signed_convolution_l1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MarkedCalendarSeamConstituents.product_difference_budget.{u_1} {R : Type u_1} [NormedRing R] (A B C D : R) :
+  ‖A * B - C * D‖ ≤ ‖A - C‖ * ‖B‖ + ‖C‖ * ‖B - D‖
+'Bgs.MarkedCalendarSeamConstituents.product_difference_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.MarkedCalendarSeamConstituents.chronological_product_difference.{u_1} {R : Type u_1} [NormedRing R] [NormOneClass R]
+  (xs : List (R × R)) (ha : ∀ x ∈ xs, ‖x.1‖ ≤ 1) (hb : ∀ x ∈ xs, ‖x.2‖ ≤ 1) :
+  ‖(List.map Prod.fst xs).prod - (List.map Prod.snd xs).prod‖ ≤ (List.map (fun x => ‖x.1 - x.2‖) xs).sum
+'Bgs.MarkedCalendarSeamConstituents.chronological_product_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.MarkedCalendarSeamConstituents.signed_normalization_error (a b : ℂ) (t : ℝ) (ht : 0 < t) (E : ℝ)
+  (h : ‖a - ↑t * b‖ ≤ E) : ‖a / ↑t - b‖ ≤ E / t
+'Bgs.MarkedCalendarSeamConstituents.signed_normalization_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.MarkedCalendarSeamConstituents.rectangular_fold_trace.{u_1, u_2} {I : Type u_1} {J : Type u_2} [Fintype I]
+  [Fintype J] (Jmap : Matrix I J ℂ) (M : Matrix J J ℂ) (V : Matrix I I ℂ) (Jstar : Matrix J I ℂ) :
+  (V * Jmap * M * Jstar).trace = (M * Jstar * V * Jmap).trace
+'Bgs.MarkedCalendarSeamConstituents.rectangular_fold_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MarkedCalendarSeamConstituents.boundary_mark_cyclic.{u_1} {I : Type u_1} [Fintype I] (K F Q : Matrix I I ℂ) :
+  (K * Q * F).trace = (F * K * Q).trace
+'Bgs.MarkedCalendarSeamConstituents.boundary_mark_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MarkedCalendarSeamConstituents.unitary_seam_hs_identity.{u_1} {I : Type u_1} [Fintype I] (U : ℤ → Matrix I I ℂ)
+  (hm : ∀ (a b : ℤ), U (a + b) = U a * U b) (hc : ∀ (a : ℤ), U (-a) = (U a).conjTranspose) (a b : ℤ) :
+  (U a * (U b).conjTranspose).trace = (U (a - b)).trace
+'Bgs.MarkedCalendarSeamConstituents.unitary_seam_hs_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MarkedCalendarSeamConstituents.rank_add_bound.{u_1} {I : Type u_1} [Fintype I] (A B : Matrix I I ℂ) :
+  (A + B).rank ≤ A.rank + B.rank
+'Bgs.MarkedCalendarSeamConstituents.rank_add_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MarkedCalendarSeamConstituents.noncommutative_power_difference_step.{u_1} {R : Type u_1} [Ring R] (A B : R)
+  (n : ℕ) : A ^ (n + 1) - B ^ (n + 1) = (A ^ n - B ^ n) * A + B ^ n * (A - B)
+'Bgs.MarkedCalendarSeamConstituents.noncommutative_power_difference_step' depends on axioms: [propext]
+Bgs.MarkedCalendarSeamConstituents.actual_rank_power_difference.{u_1} {I : Type u_1} [Fintype I] [DecidableEq I]
+  (A B : Matrix I I ℂ) (n : ℕ) : (A ^ n - B ^ n).rank ≤ n * (A - B).rank
+'Bgs.MarkedCalendarSeamConstituents.actual_rank_power_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_EXIT=0

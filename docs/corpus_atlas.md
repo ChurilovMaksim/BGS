@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2505 maintained proof notes; 10 topic views; 2046 core claim IDs.**
+**2508 maintained proof notes; 10 topic views; 2046 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2303 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2306 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -397,6 +397,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Line K: H_arg removed (S⁺ infinite unconditionally), the light-cone identity, large levels by positivity, and the Weil range — towards an unconditional refutation of frozen R′](../mathematics/fixed-map/lineK_harg_removal.md) | `BGS-TRACE-234` (proved); `BGS-TRACE-235` (proved); `BGS-TRACE-236` (proved); `BGS-TRACE-237` (proved); `BGS-TRACE-238` (proved); `BGS-TRACE-239` (open); `BGS-TRACE-240` (conditional); `BGS-TRACE-241` (proved); `BGS-TRACE-242` (proved); `BGS-TRACE-243` (proved); `BGS-TRACE-244` (proved); `BGS-TRACE-245` (proved); `BGS-TRACE-246` (proved); `BGS-TRACE-247` (open) |
 | [Line L + L2 + L3: the operator input OP certified without cancellation, Theorem W and K2′ without OP, and the open range c_W p² < q < L_m](../mathematics/fixed-map/lineL_op_open_range.md) | `BGS-TRACE-248` (proved); `BGS-TRACE-249` (proved); `BGS-TRACE-250` (proved); `BGS-TRACE-251` (proved); `BGS-TRACE-252` (proved); `BGS-TRACE-253` (proved); `BGS-TRACE-254` (proved); `BGS-TRACE-255` (proved); `BGS-TRACE-256` (open); `BGS-TRACE-257` (proved); `BGS-TRACE-258` (proved); `BGS-TRACE-259` (proved); `BGS-TRACE-260` (proved); `BGS-TRACE-261` (proved); `BGS-TRACE-262` (proved); `BGS-TRACE-263` (proved); `BGS-TRACE-264` (proved); `BGS-TRACE-265` (proved); `BGS-TRACE-266` (proved); `BGS-TRACE-267` (proved); `BGS-TRACE-268` (proved) |
 | [Lines M and N: conductor structure along m = 3p, the explicit range beyond Weil, and scarred conductors](../mathematics/fixed-map/lineMN_conductor_structure.md) | `BGS-TRACE-269` (proved); `BGS-TRACE-270` (proved); `BGS-TRACE-271` (proved); `BGS-TRACE-272` (proved); `BGS-TRACE-273` (proved); `BGS-TRACE-274` (open); `BGS-TRACE-275` (proved); `BGS-TRACE-276` (open); `BGS-TRACE-277` (proved); `BGS-TRACE-278` (proved); `BGS-TRACE-279` (proved); `BGS-TRACE-280` (proved); `BGS-TRACE-281` (proved); `BGS-TRACE-282` (open); `BGS-TRACE-283` (proved); `BGS-TRACE-284` (proved); `BGS-TRACE-285` (proved) |
+| [Fresh core interaction enclosure and correction of the twist-digit error](../mathematics/fixed-map/lineN15_fresh_twist_error_correction.md) | Consult proof and full ledger |
 | [Full fresh N21 numerical audit and coordinate-witness bridge: TRACE326/327/335, with TRACE311/323](../mathematics/fixed-map/lineN21_fresh_coordinate_invariance_certificate.md) | Consult proof and full ledger |
 | [Lines N2–N4: the inherited level c = h_p as a periodic-orbit / pressure problem, certified Λ, and the isotropic obstruction](../mathematics/fixed-map/lineN2N4_inherited_level.md) | `BGS-TRACE-286` (proved); `BGS-TRACE-287` (open); `BGS-TRACE-288` (proved); `BGS-TRACE-289` (proved); `BGS-TRACE-290` (proved); `BGS-TRACE-291` (proved); `BGS-TRACE-292` (proved); `BGS-TRACE-293` (proved); `BGS-TRACE-294` (proved); `BGS-TRACE-295` (proved); `BGS-TRACE-296` (proved); `BGS-TRACE-297` (proved); `BGS-TRACE-298` (open) |
 | [Lines N5–N19b: the polymer-gas route to frozen R′ along m = 3p — a conditional reduction (Theorem R♯-mod v4 = v3 after lineN16 edits E1–E7)](../mathematics/fixed-map/lineN5N18_gas_conditional.md) | `BGS-TRACE-299` (conditional); `BGS-TRACE-300` (open); `BGS-TRACE-301` (open); `BGS-TRACE-302` (proved); `BGS-TRACE-303` (open); `BGS-TRACE-304` (open); `BGS-TRACE-305` (open); `BGS-TRACE-306` (open); `BGS-TRACE-307` (proved); `BGS-TRACE-308` (proved); `BGS-TRACE-309` (proved); `BGS-TRACE-310` (proved); `BGS-TRACE-311` (proved); `BGS-TRACE-312` (proved); `BGS-TRACE-313` (proved); `BGS-TRACE-314` (proved); `BGS-TRACE-315` (proved); `BGS-TRACE-316` (proved); `BGS-TRACE-317` (proved); `BGS-TRACE-318` (proved); `BGS-TRACE-319` (proved); `BGS-TRACE-320` (verification-pending); `BGS-TRACE-321` (proved); `BGS-TRACE-322` (proved); `BGS-TRACE-323` (proved); `BGS-TRACE-324` (verification-pending); `BGS-TRACE-325` (conditional); `BGS-TRACE-326` (proved); `BGS-TRACE-327` (proved); `BGS-TRACE-328` (proved); `BGS-TRACE-329` (proved); `BGS-TRACE-330` (proved); `BGS-TRACE-331` (proved); `BGS-TRACE-332` (conditional); `BGS-TRACE-333` (conditional); `BGS-TRACE-335` (proved); `BGS-TRACE-336` (open) |
@@ -819,6 +820,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A finite signed long-return diagnostic for the 41-dimensional map (BGS-TRACE-992)](../mathematics/fixed-map/native_finite_long_cut_certificates.md) | `BGS-TRACE-992` (proved) |
 | [Finite microscopic phase counts and a positive nonlinear band for the fixed map](../mathematics/fixed-map/native_finite_microscopic_count_and_selected_near_through32.md) | `BGS-TRACE-1013` (proved) |
 | [Actual finite nonlinear positive word subtotal at the fixed micro radius 2000/N](../mathematics/fixed-map/native_finite_microscopic_positive_A2000_appendix.md) | Consult proof and full ledger |
+| [Audited mixed-moment refinement of the complete finite native raw upper](../mathematics/fixed-map/native_finite_raw_mixed_upper_through32.md) | Consult proof and full ledger |
+| [An improved complete finite raw upper using the occupied bare comb](../mathematics/fixed-map/native_finite_raw_occupied_upper_through32.md) | Consult proof and full ledger |
 | [Complete finite unmarked raw trace-energy enclosure at the literal coupling](../mathematics/fixed-map/native_finite_raw_two_sided_through32.md) | Consult proof and full ledger |
 | [Native finite scalar erasure sign through level 29: proof and exact replay](../mathematics/fixed-map/native_finite_scalar_erasure_flux_through29.md) | `BGS-TRACE-980` (proved) |
 | [Refined finite native angular transport, positional mass and microscopic returns](../mathematics/fixed-map/native_finite_transport_refinement_through32.md) | Consult proof and full ledger |
@@ -961,7 +964,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform actual incoherent energy characteristic and microscopic Gaussian local limit](../mathematics/fixed-map/native_incoherent_closed_path_gaussian_and_microscopic_energy_local_limit.md) | `BGS-TRACE-1364` (proved) |
 | [Actual incoherent uniform occupation Poisson law and exponential occupation mismatch](../mathematics/fixed-map/native_incoherent_closed_path_uniform_Poisson_occupation_and_exponential_mismatch.md) | `BGS-TRACE-1370` (proved) |
 | [All fixed transport moments in the actual independent generator-phase logarithmic window](../mathematics/fixed-map/native_independent_generator_phase_all_order_log_transport.md) | `BGS-TRACE-1987` (proved) |
-| [Conditional linear factorial and signed canonical stability at the full native iid phase logarithmic window](../mathematics/fixed-map/native_independent_generator_phase_optimal_linear_factorial_rate.md) | `BGS-TRACE-1995` (proved) |
+| [Conditional linear factorial and signed canonical stability at the full native independent-phase logarithmic window](../mathematics/fixed-map/native_independent_generator_phase_optimal_linear_factorial_rate.md) | `BGS-TRACE-1995` (proved) |
 | [Exact rational-inner coherent return law for the independent-phase comparison](../mathematics/fixed-map/native_independent_phase_coherent_rational_inner_first_return.md) | `BGS-TRACE-1355` (proved) |
 | [Independent phase equal-occupation factorial estimate in the actual kick basis](../mathematics/fixed-map/native_independent_phase_equal_occupation_factorial_spectral_bound.md) | `BGS-TRACE-1349` (proved) |
 | [Integral chord determinant and dense once-counted fixed-system signed cancellation](../mathematics/fixed-map/native_integer_chord_determinant_dense_fixed_system_compensation.md) | `BGS-TRACE-1396` (proved) |

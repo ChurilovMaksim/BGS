@@ -1,0 +1,69 @@
+import Bgs.CombPhaseDysonConstituents
+#check Bgs.CombPhaseDysonConstituents.static_exterior_factor
+#print axioms Bgs.CombPhaseDysonConstituents.static_exterior_factor
+#check Bgs.CombPhaseDysonConstituents.static_exterior_rank
+#print axioms Bgs.CombPhaseDysonConstituents.static_exterior_rank
+#check Bgs.CombPhaseDysonConstituents.static_phase_scattering
+#print axioms Bgs.CombPhaseDysonConstituents.static_phase_scattering
+#check Bgs.CombPhaseDysonConstituents.stationary_elimination
+#print axioms Bgs.CombPhaseDysonConstituents.stationary_elimination
+#check Bgs.CombPhaseDysonConstituents.nested_cycle_sum
+#print axioms Bgs.CombPhaseDysonConstituents.nested_cycle_sum
+#check Bgs.CombPhaseDysonConstituents.nested_comb_recurrence
+#print axioms Bgs.CombPhaseDysonConstituents.nested_comb_recurrence
+#check Bgs.CombPhaseDysonConstituents.bare_comb_stationary
+#print axioms Bgs.CombPhaseDysonConstituents.bare_comb_stationary
+#check Bgs.CombPhaseDysonConstituents.rebase_involution
+#print axioms Bgs.CombPhaseDysonConstituents.rebase_involution
+#check Bgs.CombPhaseDysonConstituents.complete_displacement_transform
+#print axioms Bgs.CombPhaseDysonConstituents.complete_displacement_transform
+#check Bgs.CombPhaseDysonConstituents.adaptive_mask_variation
+#print axioms Bgs.CombPhaseDysonConstituents.adaptive_mask_variation
+#check Bgs.CombPhaseDysonConstituents.shifted_phase_harmonic
+#print axioms Bgs.CombPhaseDysonConstituents.shifted_phase_harmonic
+#check Bgs.CombPhaseDysonConstituents.signed_bin_coupling
+#print axioms Bgs.CombPhaseDysonConstituents.signed_bin_coupling
+#check Bgs.CombPhaseDysonConstituents.collision_exclusion_bound
+#print axioms Bgs.CombPhaseDysonConstituents.collision_exclusion_bound
+#check Bgs.CombPhaseDysonConstituents.localized_mask_counting
+#print axioms Bgs.CombPhaseDysonConstituents.localized_mask_counting
+#check Bgs.CombPhaseDysonConstituents.conditional_amplitude_mass
+#print axioms Bgs.CombPhaseDysonConstituents.conditional_amplitude_mass
+#check Bgs.CombPhaseDysonConstituents.intensity_gram_entry
+#print axioms Bgs.CombPhaseDysonConstituents.intensity_gram_entry
+#check Bgs.CombPhaseDysonConstituents.intensity_gram_symmetric
+#print axioms Bgs.CombPhaseDysonConstituents.intensity_gram_symmetric
+#check Bgs.CombPhaseDysonConstituents.intensity_gram_row
+#print axioms Bgs.CombPhaseDysonConstituents.intensity_gram_row
+#check Bgs.CombPhaseDysonConstituents.intensity_gram_quadratic
+#print axioms Bgs.CombPhaseDysonConstituents.intensity_gram_quadratic
+#check Bgs.CombPhaseDysonConstituents.centered_gram_covariance
+#print axioms Bgs.CombPhaseDysonConstituents.centered_gram_covariance
+#check Bgs.CombPhaseDysonConstituents.reference_gram_derivative
+#print axioms Bgs.CombPhaseDysonConstituents.reference_gram_derivative
+#check Bgs.CombPhaseDysonConstituents.weighted_pair_antisymmetry
+#print axioms Bgs.CombPhaseDysonConstituents.weighted_pair_antisymmetry
+#check Bgs.CombPhaseDysonConstituents.centered_gram_psd
+#print axioms Bgs.CombPhaseDysonConstituents.centered_gram_psd
+#check Bgs.CombPhaseDysonConstituents.weighted_dyson_error
+#print axioms Bgs.CombPhaseDysonConstituents.weighted_dyson_error
+#check Bgs.CombPhaseDysonConstituents.intensity_score_budget
+#print axioms Bgs.CombPhaseDysonConstituents.intensity_score_budget
+#check Bgs.CombPhaseDysonConstituents.sign_preserved_charge
+#print axioms Bgs.CombPhaseDysonConstituents.sign_preserved_charge
+#check Bgs.CombPhaseDysonConstituents.mixed_charge_split
+#print axioms Bgs.CombPhaseDysonConstituents.mixed_charge_split
+#check Bgs.CombPhaseDysonConstituents.signed_zsmul_twice
+#print axioms Bgs.CombPhaseDysonConstituents.signed_zsmul_twice
+#check Bgs.CombPhaseDysonConstituents.affine_fixed_action
+#print axioms Bgs.CombPhaseDysonConstituents.affine_fixed_action
+#check Bgs.CombPhaseDysonConstituents.sign_group_permutation_count
+#print axioms Bgs.CombPhaseDysonConstituents.sign_group_permutation_count
+#check Bgs.CombPhaseDysonConstituents.singleton_sign_fixed
+#print axioms Bgs.CombPhaseDysonConstituents.singleton_sign_fixed
+#check Bgs.CombPhaseDysonConstituents.isolated_plus_bracket
+#print axioms Bgs.CombPhaseDysonConstituents.isolated_plus_bracket
+#check Bgs.CombPhaseDysonConstituents.isolated_nested_bracket
+#print axioms Bgs.CombPhaseDysonConstituents.isolated_nested_bracket
+#check Bgs.CombPhaseDysonConstituents.nested_stripe_determinant
+#print axioms Bgs.CombPhaseDysonConstituents.nested_stripe_determinant

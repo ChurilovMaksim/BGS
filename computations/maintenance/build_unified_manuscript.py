@@ -136,15 +136,20 @@ def main()->None:
     record['edition_date'] = edition.date().isoformat()
     env=dict(os.environ,SOURCE_DATE_EPOCH=str(int(edition.timestamp())),FORCE_SOURCE_DATE='1',TZ='UTC')
     if kind=='pdflatex':
-        runs=[([engine,'-interaction=nonstopmode','-halt-on-error',f'-output-directory={out}','BGS_unified.tex'],90)
+        runs=[([engine,'-interaction=nonstopmode','-halt-on-error',f'-output-directory={out}','BGS_unified.tex'],240)
               for _ in range(3)]
     else:
         runs=[([engine,'-X','compile','--keep-logs','--keep-intermediates',
                 '--outdir',str(out),'BGS_unified.tex'],1800)]
     for number,(command,timeout) in enumerate(runs,1):
         log=out/f'pass-{number}.log'
-        with log.open('w') as stream:
-            result=subprocess.run(command,cwd=MANUSCRIPT,env=env,stdout=stream,stderr=subprocess.STDOUT,timeout=timeout)
+        try:
+            with log.open('w') as stream:
+                result=subprocess.run(command,cwd=MANUSCRIPT,env=env,stdout=stream,stderr=subprocess.STDOUT,timeout=timeout)
+        except subprocess.TimeoutExpired:
+            record['passes'].append({'command':command,'returncode':None,'timeout_seconds':timeout,'log':log.name,'sha256':digest(log)})
+            record['status']='FAIL';(out/'build_manifest.json').write_text(json.dumps(record,indent=2)+'\n')
+            raise SystemExit(f'LaTeX pass {number} timed out after {timeout}s; see {log}')
         record['passes'].append({'command':command,'returncode':result.returncode,'log':log.name,'sha256':digest(log)})
         if result.returncode:
             record['status']='FAIL';(out/'build_manifest.json').write_text(json.dumps(record,indent=2)+'\n')

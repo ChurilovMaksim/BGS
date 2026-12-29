@@ -3,7 +3,7 @@
 **Companion to BGS-TRACE-1898.** Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-Prospective fifth-wave companion to the shifted-incidence and fused primitive-orbit network theorems. This is a genuine extension to fixed-complexity additive constraints with several date-shifted summands per position, not an assumption of independent phases. The fundamental extra tool is a largest-gap compression of the time support of a fused pair row on its actual periodic-root group.
+This is a genuine extension to fixed-complexity additive constraints with several date-shifted summands per position, not an assumption of independent phases. The fundamental extra tool is a largest-gap compression of the time support of a fused pair row on its actual periodic-root group.
 
 Retain the literal two-dimensional hyperbolic matrix \(L\), the actual W6 primitive roots at independently chosen macroscopic clocks \(m_j\in[a_0N,b_0N]\), and the precise pressure inputs of TRACE1897 (actual full character cap \(O(N)\) for primitive amplitudes and conjugates, root \(L^2=O(1)\), pointwise modulus \(O(e^{-(H-\kappa)m_j/2})\)). Here \(H=\log(3+2\sqrt2)\), \(\kappa=3\cdot10^{10}\tau\), and all constants are for fixed network size and compact clock band.
 

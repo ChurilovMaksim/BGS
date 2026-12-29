@@ -1,6 +1,6 @@
 # A jet filtration gives the complete shrinking-coupling fixed-word phase diagram
 
-**Registry:** BGS-TRACE-2024. Scoped mathematical and finite verification; integrated exact-head checks remain required.
+**Registry:** BGS-TRACE-2024. The analytic proof and finite constituent verification are distinct.
 
 ## Native theorem and its scope
 
@@ -19,7 +19,7 @@ A group trace here means the limit of tr_N w, not an actual group action on the 
 
 Use the signed classical convention defined by
 Ad(K_N(t))Op_N(a)=Op_N(T_t a)+O_a(|t|N^-2)
-for bounded small t; T_t is the Hamiltonian pullback for the ordinary-half symbol of TRACE-106, equations (4)–(11). Thus its infinitesimal derivation is the signed Poisson derivation L_g fixed by the scaled commutator iN[Op_N(g),Op_N(a)]. The exact metaplectic covariance of M_N for this cat is compatible with ordinary integer Weyls (the off-diagonal entries are even and diagonals odd); use the corresponding pullback T_m. All means below are normalized torus area.
+for bounded small t; T_t is the Hamiltonian pullback for the ordinary-half symbol of TRACE-106, equations (4)–(11). Thus its infinitesimal derivation is the signed Poisson derivation L_g fixed by the scaled commutator iN[Op_N(g),Op_N(a)]. The exact metaplectic covariance of M_N for this cat (odd trace/algebraic rigidity proof (5.1), (10.1)--(10.2)) is compatible with ordinary integer Weyls (the off-diagonal entries are even and diagonals odd); use the corresponding pullback T_m. All means below are normalized torus area.
 
 Collect m-powers to the right in w. If their total is r, write
 W_N=V_N M_N^r,     V_N=∏_{j=1}^b exp(iN k_j t A_{h_j,N}),

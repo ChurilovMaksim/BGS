@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle43/independent.py", line 93, in <module>
+    if m%d==0 and wt==wt[:d]*(m//d):ck(sum(v!=(0,0) for v in wt)==(m//d)*sum(v!=(0,0) for v in wt[:d])*(2 if fl=='--bad-fold' else 1),'support folding')
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle43/independent.py", line 10, in ck
+    if not b:raise ArithmeticError(s)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: support folding

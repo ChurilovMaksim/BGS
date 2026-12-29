@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle55/negative.py", line 22, in <module>
+    w=[1,2]; check(sum(w)==sum((i+1)*v for i,v in enumerate(w)))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle55/negative.py", line 5, in check
+    if not v:raise ArithmeticError('false scope: '+sys.argv[1])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: false scope: unweighted_block_price

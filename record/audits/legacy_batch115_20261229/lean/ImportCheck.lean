@@ -1,0 +1,17 @@
+import OrderedKrausWireFinite
+import NativePairPeripheralFinite
+import NativeBareActionResolutionFinite
+#print axioms Bgs.NativeBareActionResolutionFinite.reciprocalCorrection
+#print axioms Bgs.NativeBareActionResolutionFinite.fejerWeightBudget
+#print axioms Bgs.NativeBareActionResolutionFinite.oppositeSoftBinCompensation
+#print axioms Bgs.NativePairPeripheralFinite.bare_diagonal_ratio_numerator
+#print axioms Bgs.NativePairPeripheralFinite.reflection_center_zero
+#print axioms Bgs.NativePairPeripheralFinite.odd_vertical_frequency_not_even
+#print axioms Bgs.NativePairPeripheralFinite.odd_physical_coefficient_witness
+#print axioms Bgs.OrderedKrausWireFinite.merge_excess_monotone
+#print axioms Bgs.OrderedKrausWireFinite.merge_two_head_classes
+#print axioms Bgs.OrderedKrausWireFinite.gate_products_mono
+#print axioms Bgs.OrderedKrausWireFinite.triplet_middle_count
+#print axioms Bgs.OrderedKrausWireFinite.odd_invariant_ratio_cleared
+#print axioms Bgs.OrderedKrausWireFinite.sign_path_square
+#print axioms Bgs.OrderedKrausWireFinite.weighted_singleton_not_automatic

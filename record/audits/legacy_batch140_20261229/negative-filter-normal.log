@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle48/independent.py", line 21, in <module>
+    req(P[0][0]*E[0][1]==E[0][0]*P[0][1],'bad_filter_commutation')
+  File "/workspace/shared/bgs-editor-fm-cycle48/independent.py", line 10, in req
+    if not v:raise ArithmeticError(k)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: bad_filter_commutation

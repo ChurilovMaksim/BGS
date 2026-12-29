@@ -1,0 +1,150 @@
+--- a/manuscript/unified_sections/fixed_map_frontier.tex
++++ b/manuscript/unified_sections/fixed_map_frontier.tex
+@@ -126380,5 +126380,5 @@
+ \label{dirac-BGS-TRACE-2045-0-sec:native-all-tower-joint-projective-charge-independence}
+ 
+-Registry: BGS-TRACE-2045 (provisional). Scope. The exact native zero-character propagator \(U_N=\exp(i\tau N A_N)M_N\), \(\tau=10^{-80}\), at every \(N=41^n\), \(n\ge1\). This removes the dimension separation requirement for simultaneous \emph{multiplicative} phase relations, not for polynomial relations of symmetric energies. It uses the actual full symmetric monodromy of TRACE-1743 and the single-dimension projective charge theorem TRACE-1005. No late power, Galois substitution, random probe or twist is substituted for the fixed-pin, unpowered BGS problem.
++Scope. An alternative proof of the earlier all-level projective independence theorem (TRACE-1474), with an exact mixed charge-degree formula. The exact native zero-character propagator \(U_N=\exp(i\tau N A_N)M_N\), \(\tau=10^{-80}\), at every \(N=41^n\), \(n\ge1\). The earlier theorem already removed the dimension separation requirement for simultaneous \emph{multiplicative} phase relations, not for polynomial relations of symmetric energies. It uses the actual full symmetric monodromy of TRACE-1743 and the single-dimension projective charge theorem TRACE-1005. No late power, Galois substitution, random probe or twist is substituted for the fixed-pin, unpowered BGS problem.
+ 
+ \subsection{Theorem}
+@@ -126405,5 +126405,5 @@
+ For \(J=\varnothing\) the ratio is one. Thus in particular for bounded-support charges in all sufficiently large tower dimensions, the exact degree is the \emph{full product} of the single-level multinomial orbit sizes. For general charges we do not claim independent sign extensions or that \(G\) itself is the full direct product.
+ 
+-\subsection{1. Independent alternating subgroups in the joint secular field}
++\subsection{Independent alternating subgroups in the joint secular field}
+ 
+ Use TRACE-1743, Theorem and its joint-torus provision, with a single basis for all the scaled \(N_da_{d,a}\), and evaluate at \(s=\tau\), which is a nonzero real algebraic scalar. Rational multiplication by \(N_d\) changes neither frequency parallelism nor the permitted finite étale enlargement; more formally, regard the generators as \(N_dA_{N_d}\), and apply the one-level theorem at scalar \(s_0=N_d\tau\) with the joint unscaled basis \((b_l/N_d)\). This basis includes all frequencies of \(A_{N_d}\) and all auxiliary scaled frequency sets divided by \(N_d\), and its exponentials at \(s_0\) generate exactly \(K\). The geometric/physical specialization in that theorem applies to each member over this common field, not just over unrelated small one-body fields. Each single splitting field \(L_d/K\) has Galois group \(S_{N_d}\); the compositum is finite Galois and restriction surjects to every individual group. Distinct eigenvalues at the actual evaluation are known from FM-008. We identify the groups with their faithful actions on these labeled roots.
+@@ -126413,5 +126413,5 @@
+ For completeness any subdirect subgroup of finitely many pairwise nonisomorphic finite nonabelian simple groups \(T_d\) is their full product. Induct on the number, projecting onto the first \(j-1\) (full by induction). The kernel embeds as a normal subgroup of \(T_j\) since the last projection is onto, and is either all or trivial. In the first case, any choice of the first coordinates can be corrected to any last coordinate. In the second the subgroup is the graph of a surjective homomorphism \(\prod_{d<j}T_d\to T_j\). The image of each input factor is normal in \(T_j\), hence trivial or all, and at least one must be all. A nontrivial homomorphism between simple groups is injective, so such a surjection would identify two nonisomorphic groups. This is impossible. Applying the argument to \(D\) proves \(D=\prod \operatorname{Alt}(N_d)\). Taking factorwise permutation sign gives (2). In particular there are automorphisms in \(G\) acting as any prescribed single 3-cycle in one dimension while fixing all the roots in the other dimensions.
+ 
+-\subsection{2. Applying isolated 3-cycles at the physical coupling}
++\subsection{Applying isolated 3-cycles at the physical coupling}
+ 
+ Suppose the left-hand product in (1) is algebraic; it thus lies in the constant field \(\overline{\mathbb Q}\subset K\). For any \(d\) apply one isolated 3-cycle \(\sigma\) to its equality. Divide by the original equality, which is legal since unitary eigenvalues are nonzero. All factors outside \(d\) cancel, leaving
+@@ -126425,5 +126425,5 @@
+ For (3), the full \(S_{N_d}\) orbit of pattern \(u_d\) has size \(D_d\). If its entries are not all distinct its stabilizer contains an odd transposition of two equal coordinates, so the alternating-group orbit has the same size, with any given attainable image accessible by both parities. If its entries are all distinct the stabilizer is trivial, and its orbit splits into two alternating-group orbits of equal size \(D_d/2\), distinguished by permutation sign. Thus on the full product of pattern orbits, \(\prod_d \operatorname{Alt}(N_d)\) has \(2^{|J|}\) equal-sized orbits, indexed by those signs on \(J\). The additional cosets of \(G\) join exactly the sign orbits in one translate of \(\operatorname{pr}_J H\), because \(G\) contains the whole even kernel. The charge stabilizer and product equality correspond exactly by the preceding paragraph. In a finite Galois splitting field the degree of an element over \(K\) is the size of its Galois orbit, proving (3).
+ 
+-\subsection{3. Simultaneous common-clock consequence and the explicit limit of the method}
++\subsection{Simultaneous common-clock consequence and the explicit limit of the method}
+ 
+ Let \(P_d=\mathbb T^{N_d}/\mathbb T\) be the labeled phase torus modulo common scalar phase. Consider the single native common-clock trajectory \(\big([\lambda_d^m]\big)_{d=1}^j\) in \(\prod_dP_d\) for positive integers \(m\). A character is represented by integer vectors \(u_d\) with \(\sum_a u_{d,a}=0\) in every dimension. Its value at clock \(m\) is \(\chi^m\) with \(\chi=\prod_{d,a}\lambda_{d,a}^{u_{d,a}}\). By (1), any nonzero character has \(\chi\ne1\); indeed \(\chi\) is transcendental. The uniform translated Cesàro averages of \(\chi^m\) over \(m\in\{M+1,\ldots,M+R\}\) have modulus at most \(2/(R|1-\chi|)\). Trigonometric polynomial approximation on each fixed finite-dimensional torus proves convergence to product Haar uniformly in the integer start \(M\), as \(R\to\infty\) at those fixed dimensions. Cylinder functions imply the corresponding fixed-start weak Cesàro convergence on the countable product of projective tori over the entire 41 tower.
+@@ -126447,5 +126447,5 @@
+ mark}\label{dirac-BGS-TRACE-2046-0-native_adjacent_binary_polylog_closed_mark_design-polylogarithmic-exact-native-closed-pulse-designs-using-an-adjacent-binary-mark}
+ 
+-\textbf{Companion to TRACE-2043 / TRACE-2046 candidate.} The added
++\textbf{Scope.} The added
+ observation in the adjacent-offset gap can be realized by one
+ independent binary low-offset choice per mark in the true native
+@@ -126460,5 +126460,5 @@
+ deterministic mark path or removal of that bit is asserted.
+ 
+-\subsection{1. Statement}\label{dirac-BGS-TRACE-2046-0-native_adjacent_binary_polylog_closed_mark_design-statement}
++\subsection{Statement}\label{dirac-BGS-TRACE-2046-0-native_adjacent_binary_polylog_closed_mark_design-statement}
+ 
+ Preserve the literal zero-characteristic \(U_N=e^{iN10^{-80}A_N}M_N\),
+@@ -126516,5 +126516,5 @@
+ cocycle need not disappear after removing it.
+ 
+-\subsection{2. A contraction for a genuine three-mark
++\subsection{A contraction for a genuine three-mark
+ block}\label{dirac-BGS-TRACE-2046-0-native_adjacent_binary_polylog_closed_mark_design-a-contraction-for-a-genuine-three-mark-block}
+ 
+@@ -126573,5 +126573,5 @@
+ averaging all low cosets.
+ 
+-\subsection{3. Full modular closure has nearly uniform
++\subsection{Full modular closure has nearly uniform
+ probability}\label{dirac-BGS-TRACE-2046-0-native_adjacent_binary_polylog_closed_mark_design-full-modular-closure-has-nearly-uniform-probability}
+ 
+@@ -126622,5 +126622,5 @@
+ distribution assumption or exponential-length order of the modular cat.
+ 
+-\subsection{4. Exact conditional tensor comparison and the new length
++\subsection{Exact conditional tensor comparison and the new length
+ scale}\label{dirac-BGS-TRACE-2046-0-native_adjacent_binary_polylog_closed_mark_design-exact-conditional-tensor-comparison-and-the-new-length-scale}
+ 
+@@ -126631,5 +126631,5 @@
+  e_K\!\left(\ell\cdot C^{d-1-j}v_0\,u_j\right)\,
+  e_N\!\left(\ell\cdot C^{d-1-j}v_0\,\epsilon_j\right).
+-\] These are exactly the admissible constant, high-character and low-bit
++\] The high projector index is the negative of the displayed character coefficient. These are exactly the admissible constant, high-character and low-bit
+ weights from \S{}2. On the invariant complement the product contraction
+ thus applies to every Fourier term, with zero dependence on the
+@@ -126697,5 +126697,5 @@
+ This is a \textbf{classical} operator theorem about two genuine translation subgroups and one fixed nonlinear step, not a randomization of the pinned quantum operator and not a uniform-in-\(N\) tensor quantum gap. Its proof identifies and excludes all possible classical concentration near collision strata by retaining their relative angular directions. The missing quantum problem includes the collision neighborhoods at and below the semiclassical resolution. No BGS microscopic limit or Heisenberg-time trace is asserted.
+ 
+-\subsection{1. Abstract angular-lift criterion: hypotheses and approximate characters}\label{dirac-BGS-TRACE-2047-0-bgs-trace-2047:abstract-angular-lift-criterion-hypotheses-and-approximate-characters}
++\subsection{Abstract angular-lift criterion: hypotheses and approximate characters}\label{dirac-BGS-TRACE-2047-0-bgs-trace-2047:abstract-angular-lift-criterion-hypotheses-and-approximate-characters}
+ 
+ The following proof works more generally on a compact connected symplectic manifold \((M,\omega)\) of dimension \(2s\ge2\), with normalized symplectic volume, and smooth compact connected Lie subgroups \(K_1,\ldots,K_v\) of symplectic diffeomorphisms. Here \(G=\langle K_1,\ldots,K_v\rangle\) is the group of actual finite words. Let \(\mathcal D\) be the C-infinity-closed real linear span of the differences \(g_*Y-Y\), \(g\in G\), with \(Y\) any infinitesimal field of one of these compact groups. Assume \(\mathcal D\) contains all smooth Hamiltonian vector fields. Under this explicit sufficient hypothesis there is, for each fixed diagonal degree \(d\), \textbf{no} sequence of unit mean-zero L² functions almost transforming by one-dimensional unitary characters for \emph{each} of the compact subgroups, uniformly over its group elements. The characters may vary arbitrarily with the members of the sequence. We prove this criterion, then verify its hypothesis on the literal map using only two actual Fourier anchors. No historical priority for general spectral-gap criteria for random diffeomorphisms is claimed.
+@@ -126711,5 +126711,5 @@
+ \] have bounded word length independent of \(t\) and \(n\). No uniform convergence of pullbacks of \(f_n\) under spatial approximation of a diffeomorphism is assumed. The distinction between fixed actual paths (3) and their limiting flows is important below.
+ 
+-\subsection{2. The derived tangent span and Hamiltonian closure, including the actual Fourier anchors}\label{dirac-BGS-TRACE-2047-0-bgs-trace-2047:the-derived-tangent-span-and-hamiltonian-closure-including-the-actual-fourier-anchors}
++\subsection{The derived tangent span and Hamiltonian closure, including the actual Fourier anchors}\label{dirac-BGS-TRACE-2047-0-bgs-trace-2047:the-derived-tangent-span-and-hamiltonian-closure-including-the-actual-fourier-anchors}
+ 
+ Every tangent field in (3) belongs to the Lie algebra of the smooth closure of \(G'\): the compositions \(c_{g,Y}(t/j)^j\) converge in C-infinity to its time-t flow, by the first-order Taylor expansion with \(O(j^{-2})\) local remainder and the ordinary fixed-time flow approximation estimate at each derivative order. The space of fields whose whole flow is in this closure is real-linear, closed under Lie brackets and smooth limits by the elementary addition/commutator splitting formulas in \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_all_degree_translation_group_rigidity.md}{the native translation-group rigidity proof}. Hence \(\mathcal D\) is contained in that space and the closure contains every Hamiltonian flow under the abstract hypothesis.
+@@ -126722,5 +126722,5 @@
+ \] Thus the transverse complex Fourier coefficient of \(Y_j\) at the unit frequency \(e_j\) is nonzero at the literal coupling. For \(g=T_t\), the generator difference \((T_t)_*Y_j-Y_j\) lies in \(\mathcal D\). Integrating it against real sine/cosine weights at \(e_j\) is a smooth limit of real Riemann sums and annihilates the constant-in-\(t\) subtracted term. Therefore \(\mathcal D\) includes both real Hamiltonian modes at each unsigned unit frequency. Complexify and use \([Jk e(k\cdot z),J\ell e(\ell\cdot z)]\) at nonparallel \(k,\ell\): the coefficient of mode \(k+\ell\) is a nonzero scalar multiple of \(J(k+\ell)\) since it contains \(\det(k,\ell)\ne0\). Starting with \(\pm e_1,\pm e_2\), generate \((m,\pm1)\) by horizontal steps, then all \((m,n)\), \(m,n\ne0\), by vertical steps, and the two axes by removing a transverse unit component. Fourier approximation in every derivative gives all smooth real Hamiltonian vector fields. Thus the abstract hypothesis holds. Bare linear conjugation preserves Hamiltonian fields, product area, constants and the character lattice. This proof actually supplies the derived-group hypothesis, not merely density of \(G\) itself, needed for arbitrary varying characters.
+ 
+-\subsection{3. No invariant boundary probability on the angular blow-up of a pair collision}\label{dirac-BGS-TRACE-2047-0-bgs-trace-2047:no-invariant-boundary-probability-on-the-angular-blow-up-of-a-pair-collision}
++\subsection{No invariant boundary probability on the angular blow-up of a pair collision}\label{dirac-BGS-TRACE-2047-0-bgs-trace-2047:no-invariant-boundary-probability-on-the-angular-blow-up-of-a-pair-collision}
+ 
+ Write \(X=M^d\), \(\mu_0\) its normalized product volume. For each distinct pair \(i,j\), let \(B_{ij}\) be the real oriented blow-up of \(D_{ij}=\{z_i=z_j\}\) in \(X\): replace the collision by its normal direction sphere. One explicit local chart near this diagonal, using a local manifold coordinate \(x\), writes \(z_j-z_i=r u\) with \(r\ge0\), \(|u|=1\), and keeps the remaining endpoint coordinates. These collar charts glued to the unchanged complement give a compact space with continuous projection \(\pi_{ij}:B_{ij}\to X\), an isomorphism off \(D_{ij}\) and with boundary over that diagonal. Different choices of smooth metric merely reparametrize directions. Each diagonal smooth diffeomorphism lifts continuously: at the boundary it sends the centers to their images and the direction to \(Dg(x)u/|Dg(x)u|\) in local coordinates. Indeed the divided coordinate difference is \(\int_0^1 Dg(x+sru)u\,ds\); near the boundary the derivative is uniformly invertible. This also proves uniform convergence of the lifted maps when the original diffeomorphisms converge smoothly to a diffeomorphism (use finitely many compact collar charts and the unchanged compact complement). It applies to arbitrary collision patterns of other endpoints: only one pair is blown up at a time.
+@@ -126741,5 +126741,5 @@
+ Now take any subsequence of \(|f_n|^2\mu_0\) converging weakly to \(\mu\) on \(X\). For each pair, a further subsequence of the lifts has limit \(\nu\) as above, whose continuous projection is \(\mu\). Hence \(\mu(D_{ij})=\nu(\pi_{ij}^{-1}(D_{ij}))=0\). There are finitely many pairs, so \(\mu\) gives zero mass to \textbf{all} collision diagonals. It is also invariant under all smooth Hamiltonian flows, by the same exact-word and smooth-closure argument on the compact base. The elementary distinct-configuration invariant-density classification in \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_all_degree_translation_group_rigidity.md}{the native translation-group theorem} applies verbatim in Darboux coordinates on \(M\): independent local translations force constant density, and the ordered distinct-point configuration manifold is connected in dimension at least two (move one point at a time via paths avoiding finitely many occupied positions). Thus \(\mu=\mu_0\). We only need one convergent subsequence; equivalently every subsequential weak limit is the same. This step genuinely controls concentration of the \textbf{original vectors' squared densities} and not merely weak invariance on the compactification without normal directions.
+ 
+-\subsection{4. Local averaging from actual finite paths removes all residual L² oscillation}\label{dirac-BGS-TRACE-2047-0-bgs-trace-2047:local-averaging-from-actual-finite-paths-removes-all-residual-luxb2-oscillation}
++\subsection{Local averaging from actual finite paths removes all residual L² oscillation}\label{dirac-BGS-TRACE-2047-0-bgs-trace-2047:local-averaging-from-actual-finite-paths-removes-all-residual-luxb2-oscillation}
+ 
+ The weak L² limit of the mean-zero \(f_n\), after a subsequence, is zero. Indeed any weak limit is invariant under each \(g\in G'\) by the norm approximations. The Koopman representation is strongly continuous under smooth convergence of volume-preserving maps: approximate a fixed L² vector by continuous functions and use isometry plus uniform convergence. The limit is therefore invariant under all Hamiltonian flows. Every invariant measurable event of positive product volume, with its normalized restricted volume, is an invariant probability on the distinct-point stratum and so equals \(\mu_0\) by the preceding classification. Thus the only invariant L² functions are constants (use level sets of their real and imaginary parts), and the retained zero mean forces the weak limit to vanish.
+@@ -126756,5 +126756,5 @@
+ \] This is the needed smoothing step using \textbf{exact finite words}, not limits of spatial control approximations acting on arbitrary oscillatory vectors. Compactness of \(K\) and \(f_n\rightharpoonup0\) force \(\|\chi f_n\|_2\to0\), whereas §3 gives \(\|\chi f_n\|_2^2\to\int |\chi|^2d\mu_0>0\). This contradiction proves the abstract criterion and hence (1). When \(d=1\) there are no pair diagonals to blow up; §3 simply gives invariant product area by local translations, and the same smoothing argument works. The constants can depend on fixed \(d\) and \(F\); the sequential contradiction in (2) proves uniformity in all frequencies without furnishing a computable rate.
+ 
+-\subsection{5. Consequences and the quantum boundary}\label{dirac-BGS-TRACE-2047-0-bgs-trace-2047:consequences-and-the-quantum-boundary}
++\subsection{Consequences and the quantum boundary}\label{dirac-BGS-TRACE-2047-0-bgs-trace-2047:consequences-and-the-quantum-boundary}
+ 
+ For the two classical compact averages \(P=P_0\) and \(Q=R(F)^{-1}P R(F)\), (1) gives a strict bound on \(PQP=(P R(F)P)^*(P R(F)P)\) on mean-zero vectors. Equivalently their two families have a positive combined averaged squared loss there; the lazy average \((P+Q)/2\) also has a spectral gap (otherwise its almost-norm-preserving unit vectors would be almost invariant under both groups, contradicting the criterion at trivial character). The same compactness criterion gives such a gap for any fixed positive convex combination of the compact-group averages in the abstract setting. This is an averaged \textbf{classical} mixing statement; the actual deterministic Koopman operator remains an isometry and no exponential mixing of arbitrary L² vectors under its unaveraged powers is claimed.
+@@ -126779,5 +126779,5 @@
+ character}\label{dirac-BGS-TRACE-2048-0-native_exact_total_character_quantum_uniform_log_gap-a-uniform-one-step-quantum-norm-gap-for-every-exact-total-weyl-character}
+ 
+-\textbf{TRACE-2048 candidate.} For the original pinned native quantum
++\textbf{Scope.} For the original pinned native quantum
+ map, a single actual nonlinear step between \textbf{any two exact
+ two-dimensional total Weyl characters} has a uniform logarithmic norm
+@@ -126788,5 +126788,5 @@
+ fixed-map spectral point process.
+ 
+-\subsection{1. Statement}\label{dirac-BGS-TRACE-2048-0-native_exact_total_character_quantum_uniform_log_gap-statement}
++\subsection{Statement}\label{dirac-BGS-TRACE-2048-0-native_exact_total_character_quantum_uniform_log_gap-statement}
+ 
+ Fix \(r\ge1\). On the \(r\)-factor physical operator space, identified
+@@ -126830,5 +126830,5 @@
+ of the unrestricted sum of their amplitudes.
+ 
+-\subsection{2. A classical twisted positive average and its exact finite
++\subsection{A classical twisted positive average and its exact finite
+ Weyl
+ comparison}\label{dirac-BGS-TRACE-2048-0-native_exact_total_character_quantum_uniform_log_gap-a-classical-twisted-positive-average-and-its-exact-finite-weyl-comparison}
+@@ -126959,5 +126959,5 @@
+ a bound for one selected Weyl label.
+ 
+-\subsection{3. Actual physical endpoint support of a bad
++\subsection{Actual physical endpoint support of a bad
+ sequence}\label{dirac-BGS-TRACE-2048-0-native_exact_total_character_quantum_uniform_log_gap-actual-physical-endpoint-support-of-a-bad-sequence}
+ 
+@@ -127003,5 +127003,5 @@
+ and does not posit a common quantum shear control.
+ 
+-\subsection{4. The compensated logarithmic drift removes the
++\subsection{The compensated logarithmic drift removes the
+ Planck-scale pairing
+ neighborhoods}\label{dirac-BGS-TRACE-2048-0-native_exact_total_character_quantum_uniform_log_gap-the-compensated-logarithmic-drift-removes-the-planck-scale-pairing-neighborhoods}
+@@ -127024,6 +127024,5 @@
+ \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_collective_all_fixed_order_logarithmic_gap_and_balanced_design.md}{TRACE-1932,
+ the pairing drift argument} and
+-\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_polynomial_index_arithmetic_subgroup_affine_monitor_design.md}{the
+-polynomial native pairing proof, \S{}\S{}3--4}, \[
++\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_polynomial_index_arithmetic_subgroup_affine_monitor_design.md}{TRACE-1979, the polynomial native pairing proof, \S{}\S{}3--4}, \[
+  a_{\pi,\delta}=f_\delta(R_\pi),\qquad
+           f_\delta(R)=-\int_\delta^{r_0}\chi(R/s)\,ds/s,

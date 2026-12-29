@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle39/independent.py", line 154, in <module>
+    B,D,U=points(m);A={x:word(x,D,m) for x in sorted(U)}
+          ^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle39/independent.py", line 138, in points
+    if len(U)>D:raise ArithmeticError('wrong determinant modulus')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: wrong determinant modulus

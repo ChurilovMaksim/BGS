@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle61/negative.py", line 7, in <module>
+    if m=='flag_nonconstant':ck((1,0,1)==(0,1,1))
+                             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle61/negative.py", line 5, in ck
+    if not v:raise ArithmeticError('adverse mutant rejected: '+sys.argv[1])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: adverse mutant rejected: flag_nonconstant

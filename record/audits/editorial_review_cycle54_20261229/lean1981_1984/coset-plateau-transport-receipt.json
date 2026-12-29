@@ -1,0 +1,337 @@
+{
+  "baseline": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "tree": "0224b03e0be658419f014e82a280ef29c4c21b38",
+  "new_path": "formalization/Bgs/CosetPlateauTransportConstituents.lean",
+  "new_sha256": "96da30b395d28fdac3664600a1be5cc3d34463d6f7e1b352694ef7b87ed84c64",
+  "new_bytes": 17334,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "4827215af4eed2651e933b3a4253cbfab95fec5226ac94a50aa611bb12465fc3",
+  "required_root_import": "import Bgs.CosetPlateauTransportConstituents",
+  "additional_baseline_sources": {
+    "formalization/Bgs/NativeBroadDifferencePlateauWienerFinite.lean": "d0b7004bb3d5decbbc62a44273f2d542db3f5cb282abd2ce56b82fc95cb72b36",
+    "formalization/Bgs/NativeMultitimePlateauWienerTensorDualFinite.lean": "bde878b93c973a93cdc50625f5e29b3a1e3c0badd8ac0967358479ab61bb2ff3",
+    "formalization/Bgs/SharpLinearFactorialCanonicalTransportFinite.lean": "e1a5a6cda59c9b91cf80d6bdd00d7d6875b26f648ecbe899ed03d5f2aa58a189",
+    "formalization/Bgs/StableSubgroupSpectatorCosetGaugeFinite.lean": "417dbe8e17ea5e0f59e5c58bc10abfecde4b3ebedd0ce2ec1fe398c9bdc19091",
+    "formalization/Bgs/SubsquareRootSubgroupBridgeFinite.lean": "9754d294b340f3e1e86ce7871b2ac9c2c2577c0a608650ab8790860045700b9e",
+    "mathematics/fixed-map/native_multitime_plateau_wiener_tensor_dual_barrier.md": "33f07db0b50f8dc93e220148ce10e38bfcdc21bddd3be13157f6d9bfdf0f0c2b",
+    "mathematics/fixed-map/native_stable_subsquare_root_spectator_and_exact_cocycle_coset_endpoint.md": "2fe026ced6f1a13cd4b28e4419f03eea794cbd73748e4f8a1764804f3d06e28e"
+  },
+  "claim_entries": {
+    "BGS-TRACE-1981": "671cdb167658649276dc6036187003113fbfa29bace703f44685dd3e11d7a5a6",
+    "BGS-TRACE-1982": "57d110c288c1a5301829b88db2cad13fae486e44fb676834a61aa5a2fde326d6",
+    "BGS-TRACE-1983": "659e8010cf5cd69a64ea73a4b69e5d1699837062fd480e868985d070cae160bd",
+    "BGS-TRACE-1984": "408d90454ccfcc77a2d9565af707ed7ad4ce76087843b36dd8a457413e2d7bc2"
+  },
+  "math_sources": {
+    "mathematics/fixed-map/native_subsquare_root_arithmetic_subgroup_endpoint_corollary.md": "47acedb73c75c0a9db322288f18acb6c33f847468b9e0a05117547034bd992e8",
+    "mathematics/fixed-map/native_stable_polynomial_subgroup_spectator_and_coset_gauge_phase_conditioning.md": "9f50561df92e8ebf9b26b483d6809323450052c5ba6b12e274f433749dcc8659",
+    "mathematics/fixed-map/native_stable_subsquare_root_spectator_and_exact_cocycle_coset_endpoint.md": "2fe026ced6f1a13cd4b28e4419f03eea794cbd73748e4f8a1764804f3d06e28e",
+    "mathematics/fixed-map/native_broad_difference_plateau_wiener_cost_barrier.md": "a3fd973ee24593df8a733d8b6c582fcb45d24d32a244a3c2d91752f0240473d0",
+    "mathematics/fixed-map/native_multitime_plateau_wiener_tensor_dual_barrier.md": "33f07db0b50f8dc93e220148ce10e38bfcdc21bddd3be13157f6d9bfdf0f0c2b",
+    "mathematics/fixed-map/sharp_linear_factorial_and_canonical_transport_rates.md": "a7fb0f838ceff623ef75a786d3ea2e67ff2ad69ad5d30879ab6e466e6b0b9fdb"
+  },
+  "reviewed_current_sources": {
+    "mathematics/fixed-map/native_subsquare_root_arithmetic_subgroup_endpoint_corollary.md": "47acedb73c75c0a9db322288f18acb6c33f847468b9e0a05117547034bd992e8",
+    "mathematics/fixed-map/native_stable_polynomial_subgroup_spectator_and_coset_gauge_phase_conditioning.md": "9f50561df92e8ebf9b26b483d6809323450052c5ba6b12e274f433749dcc8659",
+    "mathematics/fixed-map/native_stable_subsquare_root_spectator_and_exact_cocycle_coset_endpoint.md": "2fe026ced6f1a13cd4b28e4419f03eea794cbd73748e4f8a1764804f3d06e28e",
+    "mathematics/fixed-map/native_broad_difference_plateau_wiener_cost_barrier.md": "a3fd973ee24593df8a733d8b6c582fcb45d24d32a244a3c2d91752f0240473d0",
+    "mathematics/fixed-map/native_multitime_plateau_wiener_tensor_dual_barrier.md": "33f07db0b50f8dc93e220148ce10e38bfcdc21bddd3be13157f6d9bfdf0f0c2b",
+    "mathematics/fixed-map/sharp_linear_factorial_and_canonical_transport_rates.md": "d579fb6cd8186fbdda53b25f6014ae2272f947c4d14aba4055051dab91c45580"
+  },
+  "allowed_pending_source_baselines": {
+    "mathematics/fixed-map/sharp_linear_factorial_and_canonical_transport_rates.md": "a7fb0f838ceff623ef75a786d3ea2e67ff2ad69ad5d30879ab6e466e6b0b9fdb"
+  },
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.Analysis.Complex.Basic": {
+      "source_path": "Mathlib/Analysis/Complex/Basic.lean",
+      "source_sha256": "a3bcb36c68213d371e7a48bc84c2b70b6595fdf7de424fe1f84b98c95e2f39db"
+    },
+    "Mathlib.Analysis.Real.Sqrt": {
+      "source_path": "Mathlib/Analysis/Real/Sqrt.lean",
+      "source_sha256": "d6055b85eb3279133dd76eead0e1306032314c2c42c99b431b07e6aad654da86"
+    },
+    "Mathlib.Algebra.BigOperators.Ring.Finset": {
+      "source_path": "Mathlib/Algebra/BigOperators/Ring/Finset.lean",
+      "source_sha256": "472cd5000412d8ec35c8b9ee919b2aeedbf0a830033a55009aad436595923809"
+    },
+    "Mathlib.Data.Fintype.BigOperators": {
+      "source_path": "Mathlib/Data/Fintype/BigOperators.lean",
+      "source_sha256": "bfa35992c02f47d7c78a5425ea3c4eecba0ad54de1b5752db565b37de11148c0"
+    },
+    "Mathlib.Data.Fintype.Perm": {
+      "source_path": "Mathlib/Data/Fintype/Perm.lean",
+      "source_sha256": "e8756bd3968e86cfcd80327198dbd8ef239ec320ade1db544663b0b09cdfe611"
+    },
+    "Mathlib.Data.Nat.Choose.Sum": {
+      "source_path": "Mathlib/Data/Nat/Choose/Sum.lean",
+      "source_sha256": "c7ce3caf261d7993044a2bfd52761152f9c24fe1066989e0c910af58a50c305d"
+    },
+    "Mathlib.Data.ZMod.Basic": {
+      "source_path": "Mathlib/Data/ZMod/Basic.lean",
+      "source_sha256": "c910cf5089e3f961c495763c0a6c9609bcb8033f500faa1e7e4f0666f7eb5f99"
+    }
+  },
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "baseline_project_config": {
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "theorem_statement_sha256": {
+    "high_gauge_recurrence": "99916cf4eeca07763b3323ab881dd9826a859f00d10da13b99e62ae0a8c42c8a",
+    "high_modular_division": "2efcf2af9ff4759273b5fb3cd7815ecfdab77be28231efc05fba8cbe7316c95c",
+    "arithmetic_interval_span": "cbaa9536f76cc90c56e29ffb9138e708d0771c77419ae637b4d2daa3b6d9d7df",
+    "rectangular_sample_count": "104f894cef89db37f0fb94c16c2d38a6b4318ab14aa53c5b31bb979553678daf",
+    "coset_chain_expansion": "70de8f9c969bac59c84769ee41e4d6e8b897d13ce351aa026cef47baeba4cb8d",
+    "coset_polynomial_support": "d505c5885c030343c28b3c2f84e062da7e49e5fbfa55a20e3b378a9ed5676066",
+    "independent_linear_harmonic": "f0d08f39f995356a402300e590a1e0206282bb7306214dcc03e6d683e9e7b5d3",
+    "independent_harmonic_zero": "35e0503ab3a954e03fc3bbf99c2da887724821506387f5e7d74d3bed855a3420",
+    "unit_phase_defect": "14e7a2ff7a1eead545631f57c2c59be341fcd78abed4d9a7093b10537125e3d5",
+    "weighted_phase_defect": "5ccc70d270cbf0ede1bc0e761bb0f5c8ed76edfc0e313a0e9a54200c81252a8b",
+    "plateau_single_defect": "79edab7f1ba1c983b1d522192668715e1c51ddd5aa4accae378a0e3c12ddf3f5",
+    "unit_product_defect": "7adf6b5f2abdb0eab509be27d25842a840ad19fc26976c418d74377b719126ac",
+    "universal_inner_dual": "9673290c1c81c7925856b0a3ee4a1d2c860dc4d732065a02d186f55d00407e4d",
+    "correlated_universal_dual_eval": "b6309df6882b1c912d0d6e1b510a30bf18bcea7ab069b50c9dcb055054537f72",
+    "weighted_plateau_step": "aa5e31c44244553b2c0a9153015fb34ff2004fae908bc73a70087e549bf3a487",
+    "weighted_fourier_recovery": "5e8ba479e8e8edaf0f0dbd21e6b649710874000e8de116f70a9323a7ca5143e3",
+    "finite_unit_product_defect": "e3847726aca65c2568e8edfe8f2f0442d9176084294302cfa500d347dcd3124f",
+    "finite_wiener_plateau": "0688783bbee17f57eaa22b5739ecf8c9e54ac4c9a177533587226777819a9a1f",
+    "correlated_dual_bound": "724e614f7b82e6d62de9f62bd847e885e57e0e39b62b3ee77cb1ff3571db5511",
+    "mixed_monomial_bound": "8b16326c982845f1feb009f3a5d4caa72e18aaa854590137fc3c5d635b643bd1",
+    "cluster_linear_change": "b1c76da1b382989893d7d7a3f3865b978cbea80e4ae13d8e37044bc4ab0e396e",
+    "tent_two_neighbor_sum": "161ac614591457a9ad5fc2a111af6fa6cbbec4c0e3dbc3217fcfb64117993544"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.CosetPlateauTransportConstituents.high_gauge_recurrence": [
+      "propext"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.high_modular_division": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.arithmetic_interval_span": [
+      "propext"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.rectangular_sample_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.coset_chain_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.coset_polynomial_support": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.independent_linear_harmonic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.independent_harmonic_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.unit_phase_defect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.weighted_phase_defect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.plateau_single_defect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.unit_product_defect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.universal_inner_dual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.correlated_universal_dual_eval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.weighted_plateau_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.weighted_fourier_recovery": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.finite_unit_product_defect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.finite_wiener_plateau": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.correlated_dual_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.mixed_monomial_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.cluster_linear_change": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.tent_two_neighbor_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "import_axioms": {
+    "Bgs.CosetPlateauTransportConstituents.high_gauge_recurrence": [
+      "propext"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.high_modular_division": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.arithmetic_interval_span": [
+      "propext"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.rectangular_sample_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.coset_chain_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.coset_polynomial_support": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.independent_linear_harmonic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.independent_harmonic_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.unit_phase_defect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.weighted_phase_defect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.plateau_single_defect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.unit_product_defect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.universal_inner_dual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.correlated_universal_dual_eval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.weighted_plateau_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.weighted_fourier_recovery": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.finite_unit_product_defect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.finite_wiener_plateau": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.correlated_dual_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.mixed_monomial_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.cluster_linear_change": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CosetPlateauTransportConstituents.tent_two_neighbor_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "fresh_post_reset": true,
+  "artifact_sha256": {
+    "coset-plateau-transport.patch": "8480bd92cdb85bf0cd4cb5bc01ab54587bdf8a769957647451133842cc58cdbf",
+    "Module.log": "d43d3730466d681d9f2c1244f641e87a14753d19f023db15fb997edbf3854d70",
+    "ImportCheck.lean": "97fc9f86990fdaf133dee8e803d41828f133b335f2ddc94e5c2e2321186b564f",
+    "ImportCheck.log": "3654071c055c7da694b8c693800ffec8984fc17b86f8371f0f8a01635edb6642",
+    "named_constituents.json": "a47c251aa2bbe3540680b0bf260f02e27e930a2ba829f94496f61536ae346078",
+    "independent_coset_plateau_transport.py": "119807f43e8daf53525c07e0ec13a6be9cada763b35a47332076064152998e9a",
+    "independent.log": "241036f01e755edaf934f81def90fb8829a1db9b50b8dd1d85f5da291e3a198b",
+    "independent-O.log": "241036f01e755edaf934f81def90fb8829a1db9b50b8dd1d85f5da291e3a198b",
+    "coset-plateau-transport-review.md": "be39ffd08df881d50c84916aa9f127601bbe6b1fbaf01e5978d389cddbf8269e",
+    "replay_cycle62.py": "fd7da01f474fd2f82a9b22d30c17e717ebe9a6396a785679d8df10a688ea9e1c",
+    "review-provenance.json": "a2e19a978ffdac1b7855ba61457f7d2caaff732989036b4a1acac42fe1679a17",
+    "companion-reviewed-scope.json": "621b396fd885b4001591f7b2268bf9f52640541112605e943b9180353564422e",
+    "companion-reviewed-source.patch": "b1f4bfb727ca156aeaf535fbc58641500fcd1d6c8d423cf05c255a6a465d6d50"
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "baseline": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "tree": "0224b03e0be658419f014e82a280ef29c4c21b38",
+  "new_path": "formalization/Bgs/AntiperiodicEchoMomentConstituents.lean",
+  "new_sha256": "5aa14f14c2869fb074b2099b5b0266174d4a572272b8344f86896494fa001791",
+  "new_bytes": 13977,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "4827215af4eed2651e933b3a4253cbfab95fec5226ac94a50aa611bb12465fc3",
+  "required_root_import": "import Bgs.AntiperiodicEchoMomentConstituents",
+  "additional_baseline_sources": {
+    "formalization/Bgs/CriticalSubgroupEchoFinite.lean": "ad8392a11ae230bede5719f68be5bb2a353fac484a8c709716d9c757b91a70cc",
+    "formalization/Bgs/NativeAntiperiodicDisplacementTotalSeamFinite.lean": "6f6eb1697e68d0918c5be4b34ece8fde01e69465f3a6eab21174b8ad1002dc2f",
+    "formalization/Bgs/NativeIndependentGeneratorPhaseAllOrderLogTransportFinite.lean": "da4da71c16640c97f6d826ef7c2959396798fa038cfa18a530bfa6e99fc065a5",
+    "formalization/Bgs/PolynomialSpacingIteratedEchoFinite.lean": "812b1f8ae23ee770d2f64bfa8deb325268775b8c56a6aea185947a1958a511c3"
+  },
+  "claim_entries": {
+    "BGS-TRACE-1985": "fd22d5be874b1dd7539e655f172adc1ad0d125662bd7fa4e6bb1c47c31faee5e",
+    "BGS-TRACE-1986": "1c181755d058be3f9f8d69d1733472681b9a3e59243fa95802b2392e81e42047",
+    "BGS-TRACE-1987": "faa97bf3402c63ea9ecc5cf5bc42c81ac35eaf43ee3e8595a138e30c7002624b",
+    "BGS-TRACE-1988": "22729753b8fb2824c865d5a040c45d7a6460bd23d1b43cf012eda53de5723d70"
+  },
+  "math_sources": {
+    "mathematics/fixed-map/native_antiperiodic_displacement_total_seam_and_exact_nonvanishing.md": "0414f98a7db671ce46edf11bce98c5e97b8adb73561a3e26d0982f1e0d568ac2",
+    "mathematics/fixed-map/native_critical_arithmetic_subgroup_unbalanced_gap_quantum_echo.md": "d7303ca7ce68fa110f45fa7c69df21b4c33ccc147b86301e80fad3be7ce1b3b1",
+    "mathematics/fixed-map/native_independent_generator_phase_all_order_log_transport.md": "94539a4ab185b8d7db0a9a2e69ff154ae40b6f633ef8c8092614f652fb412c99",
+    "mathematics/fixed-map/native_polynomial_spacing_unbalanced_affine_gap_iterated_quantum_echo.md": "348634528bb2a2d99484d053846aa41c4c5b9c67ff02a6e73a543d1c9279b79c"
+  },
+  "reviewed_current_sources": {
+    "mathematics/fixed-map/native_independent_generator_phase_all_order_log_transport.md": "94539a4ab185b8d7db0a9a2e69ff154ae40b6f633ef8c8092614f652fb412c99",
+    "mathematics/fixed-map/native_polynomial_spacing_unbalanced_affine_gap_iterated_quantum_echo.md": "348634528bb2a2d99484d053846aa41c4c5b9c67ff02a6e73a543d1c9279b79c",
+    "mathematics/fixed-map/native_antiperiodic_displacement_total_seam_and_exact_nonvanishing.md": "0414f98a7db671ce46edf11bce98c5e97b8adb73561a3e26d0982f1e0d568ac2",
+    "mathematics/fixed-map/native_critical_arithmetic_subgroup_unbalanced_gap_quantum_echo.md": "24fb4532e2d948d5a998c1d22cfac62b22b3b7c7809d419f4e60f82eb0529fd5"
+  },
+  "allowed_pending_source_baselines": {
+    "mathematics/fixed-map/native_critical_arithmetic_subgroup_unbalanced_gap_quantum_echo.md": "d7303ca7ce68fa110f45fa7c69df21b4c33ccc147b86301e80fad3be7ce1b3b1"
+  },
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.Analysis.Complex.Basic": {
+      "source_path": "Mathlib/Analysis/Complex/Basic.lean",
+      "source_sha256": "a3bcb36c68213d371e7a48bc84c2b70b6595fdf7de424fe1f84b98c95e2f39db"
+    },
+    "Mathlib.Algebra.BigOperators.Ring.Finset": {
+      "source_path": "Mathlib/Algebra/BigOperators/Ring/Finset.lean",
+      "source_sha256": "472cd5000412d8ec35c8b9ee919b2aeedbf0a830033a55009aad436595923809"
+    },
+    "Mathlib.Data.Fintype.BigOperators": {
+      "source_path": "Mathlib/Data/Fintype/BigOperators.lean",
+      "source_sha256": "bfa35992c02f47d7c78a5425ea3c4eecba0ad54de1b5752db565b37de11148c0"
+    },
+    "Mathlib.LinearAlgebra.Matrix.Trace": {
+      "source_path": "Mathlib/LinearAlgebra/Matrix/Trace.lean",
+      "source_sha256": "8053b04dc1c67b3a7d14262acc43b574e521940085e031726947f3c2241b7a73"
+    },
+    "Mathlib.Data.Nat.Choose.Sum": {
+      "source_path": "Mathlib/Data/Nat/Choose/Sum.lean",
+      "source_sha256": "c7ce3caf261d7993044a2bfd52761152f9c24fe1066989e0c910af58a50c305d"
+    },
+    "Mathlib.Analysis.Real.Sqrt": {
+      "source_path": "Mathlib/Analysis/Real/Sqrt.lean",
+      "source_sha256": "d6055b85eb3279133dd76eead0e1306032314c2c42c99b431b07e6aad654da86"
+    },
+    "Mathlib.Algebra.Order.Floor.Ring": {
+      "source_path": "Mathlib/Algebra/Order/Floor/Ring.lean",
+      "source_sha256": "d46979d7e9a446825f04b9b8ee080d303812c01083406ed9e76a296454a5387f"
+    }
+  },
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "baseline_project_config": {
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "theorem_statement_sha256": {
+    "antiperiodic_intersection": "63f3bd69d8ac9f8d9091d32eba2cfbd4c7e905ff39f19ce370f0e5dabad4a702",
+    "pair_sum_recurrence": "a69bcc0d8492184f744e69f72ba06e057e2090d9e61503c28bbe25d321b234a7",
+    "winding_range_equivalence": "7cb03396604e3cf2ae947ed0e7923dfbadb1237691ba025f9cb14163a80ecd9c",
+    "chirp_gauss_square": "313f39fbb0fb25cd12d9ce017d5250e1a30eb47ab4b35d269b4420539cb0b7c2",
+    "chirp_radical_bound": "516f6d151a7c61b28326cdb8c5474d6c201f0b00a172b695585616ffbf7c9abf",
+    "two_pedestal_signed_trace": "e8de2b164480744e9f4274f85100028a2093f473a0beacbdf726fd42b5c04aeb",
+    "first_echo_factor": "6250c787c99a813a4c3a3b5a13c64352f7933b166068d6cf29043db6d1e91f40",
+    "quotient_right_generator": "4f846e2ae5169d1e0c7206370224d7659549ac01554f562dbae135b712a86204",
+    "accessible_right_generator": "c5b6db291d45131a927202127450a07ca00993cdfbf341e0bb26f99f9194a287",
+    "relative_scalar_cancel": "283d0c2d9ea3bee7adddd3f8f4576ef5e0cedb221ab8be7fcc599920833803fd",
+    "matrix_second_moment": "2ed608abf1cc16d3509e5702ebf77434af35f51d42bf6389984541c966be90ed",
+    "power_insertion_sum": "97c10aafb2e0710c106cf111e1951f4e314d2066037939917f6c5166bececdd0",
+    "cyclic_trace_insert": "60f417097b78c1f12c783a9ca1aaefc930ae6f55bab8bc0a5d2b4df6f6223b61",
+    "symmetric_fourth_insertion": "bd921c91ea6c55c3bed925f92c62efeb3824ac0c53bbd0179533ea820c98421b",
+    "fourth_insertion_defect": "fceb9ed97e0ee5d0ff85cbbf88012b441f751c8d2baf3a6634743f16cde53c31",
+    "centered_scalar_budget": "58d7dfd2dbdde36e285ec9fb85d277980b9e2ace24d5a8365bfc782323c9ff33",
+    "weyl_cocycle": "354cfa3ea6570683096475f67018336d99f0e7a1ee2b2f88301af19ce0a28d11",
+    "weyl_adjoint": "94a3c4d23b561f9f66dfdec38aac11a724bd5314cd52daed3dc7c1e51ed6fdf3",
+    "iterated_scalar_difference": "909401297438449fc7fd245d80517080ef62579842bdd60bc18ecf89f1a89a6a",
+    "distinct_shift_product": "dc79508ae755a9b172b2d38ae24815d0d3da5433da4c8108182dd2d729114836",
+    "stripe_all_orders_nonzero": "3e8484514a75ce9ce5f5c7fb7b3ea7b58b5633abb9990cf9cb72c49cf99d2df8",
+    "discrete_echo_calibration": "4f4fb6831d5236eedce5bcd539a24ceaa6ae38b57fb0676b65f2b6f9b0e64fc3"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.AntiperiodicEchoMomentConstituents.antiperiodic_intersection": [
+      "propext"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.pair_sum_recurrence": [
+      "propext"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.winding_range_equivalence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.chirp_gauss_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.chirp_radical_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.two_pedestal_signed_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.first_echo_factor": [
+      "propext"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.quotient_right_generator": [
+      "propext"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.accessible_right_generator": [
+      "propext"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.relative_scalar_cancel": [
+      "propext"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.matrix_second_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.power_insertion_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.cyclic_trace_insert": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.symmetric_fourth_insertion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.fourth_insertion_defect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.centered_scalar_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.weyl_cocycle": [
+      "propext"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.weyl_adjoint": [
+      "propext"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.iterated_scalar_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.distinct_shift_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.stripe_all_orders_nonzero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.discrete_echo_calibration": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "import_axioms": {
+    "Bgs.AntiperiodicEchoMomentConstituents.antiperiodic_intersection": [
+      "propext"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.pair_sum_recurrence": [
+      "propext"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.winding_range_equivalence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.chirp_gauss_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.chirp_radical_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.two_pedestal_signed_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.first_echo_factor": [
+      "propext"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.quotient_right_generator": [
+      "propext"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.accessible_right_generator": [
+      "propext"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.relative_scalar_cancel": [
+      "propext"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.matrix_second_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.power_insertion_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.cyclic_trace_insert": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.symmetric_fourth_insertion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.fourth_insertion_defect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.centered_scalar_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.weyl_cocycle": [
+      "propext"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.weyl_adjoint": [
+      "propext"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.iterated_scalar_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.distinct_shift_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.stripe_all_orders_nonzero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AntiperiodicEchoMomentConstituents.discrete_echo_calibration": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "fresh_post_reset": true,
+  "artifact_sha256": {
+    "antiperiodic-echo-moment.patch": "441048639f0da20f33284102e72359ce8d84e594e9ba3e6e5414000177207a22",
+    "Module.log": "ab657869132a845fb6f00bc580e73d8a96de4a4eca1c2441e85c82e3d56130ac",
+    "ImportCheck.lean": "fa01443931f5bc17756737e1558e5a638eb5e1a6a1028a6eb02364ef595091ca",
+    "ImportCheck.log": "e5ecf8fd47299efa848a34812dc0e16e16ea0a07625502d1a94bdd0721a3ce56",
+    "named_constituents.json": "dd54e916b157bb86133a62783307097ed6323c91a29c07ac6f0cc1afc4f9ad0d",
+    "independent_antiperiodic_echo_moment.py": "e1fde477107bf6c94813c3a9b5a45de415477adecdb4067277029788a365d390",
+    "independent.log": "8c99dccf4ec99feeceb8fc39b2520b2e0cffd5e495383f377a843eb19a4b7168",
+    "independent-O.log": "8c99dccf4ec99feeceb8fc39b2520b2e0cffd5e495383f377a843eb19a4b7168",
+    "antiperiodic-echo-moment-review.md": "788a3d667d1949ef3fbe93e11c3334bd940d38879a67a876b95785f1d6b5799a",
+    "replay_cycle63.py": "9a40b0b8490c6b962b5073e980e694868bb9bceda1da887f1ff1cc363caeb6dd",
+    "review-provenance.json": "188195ae8e516075c7d65f1490711ceb87ece52e547d8c830bc8cc5035e36fdd",
+    "companion-reviewed-scope.json": "0fce696f27463067d5a9a6c9dede81796988f2972084e6ff398c253fdc368618",
+    "companion-reviewed-source.patch": "4ff40e7f8872b07df8c6483c04969cfe686443ce21ce251df1341e7e64d0b59d"
+  }
+}

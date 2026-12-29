@@ -3,7 +3,7 @@
 **Companion to BGS-TRACE-1901.** Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-This strengthens the actual raw two-basis network deletion and the selected four-slot zero-sum theorem. The critical size \(s=4r\) (and \(s=4r+1\)) can now be included in a monomial coefficient class, **without** using the signed zero-sum equation on the clocks. The key is to condition on all the other clock components, not just on a single common subgroup. This gives a gain even in the previous critical case where the raw two-basis estimate alone only bounded the normalized total.
+This strengthens the actual raw two-basis network deletion and the selected four-slot zero-sum theorem. The critical size \(s=4r\) (and \(s=4r+1\)) can now be included in a monomial coefficient class, **without** using the signed zero-sum equation on the clocks. The key is to condition on the complete character restrictions of all other clock components, not just on a single common subgroup. This gives a gain even in the previous critical case where the raw two-basis estimate alone only bounded the normalized total.
 
 ## 1. Inputs and statement
 

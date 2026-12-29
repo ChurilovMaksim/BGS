@@ -3,7 +3,7 @@
 **Companion to BGS-TRACE-1899.** Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-**Sharp scope control for the dated-network theorem.** This is an explicit comparison root array on the literal bare toral period groups, not a phase modification claimed to realize the native kicked map. It satisfies all the pointwise modulus, counting energy and full-character sup caps used in the raw network estimate, including the primitive version with additive absolute constant, yet violates a putative all-clock deletion based on *only* subexponential nonzero basis determinants.
+**Counterexample to an input-only subexponential determinant condition.** This is an explicit comparison root array on the literal bare toral period groups, not a phase modification claimed to realize the native kicked map. It satisfies all the pointwise modulus, counting energy and full-character sup caps used in the raw network estimate, including the primitive version with additive absolute constant, yet violates a putative all-clock deletion based on *only* subexponential nonzero basis determinants.
 
 Keep \(L,H,G_m,D_m\) as in the actual dated network theorem. For \(N\to\infty\) along the literal odd tower, define
 \[

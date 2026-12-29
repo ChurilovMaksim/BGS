@@ -1,0 +1,9 @@
+# Finite constituent extension TRACE1989–1992
+
+25 named finite declarations. Exact immutable baseline claim/source entries and all five revised maintained source/companion targets reconstructed from FM52 sealed source patches; observed current cycle53 source bytes match the reviewed targets. Provenance only, not a proposed reapplication.
+- TRACE1989: actual ordinary Weyl cleared pair transpose phase and integer coordinate shifts, center/relative Fourier label transform, parallel carrier cancellation. No plane Weyl norm, squeezed AW frame, pairing chart drift or h=o(N^{3/5})/o(N^{2/3}) native gap proved.
+- TRACE1990: exact paired residual operator split, cubic and all odd-power center factor, actual scalar paired sine remainder identity with transpose sign. No scaled Fourier derivative/integration estimate, actual all-polynomial balanced gap or affine/bridge law proved.
+- TRACE1991: exact fixed-vector geometric action and intersection torsion, affine fibre card via explicit kernel translation, full arbitrary finite k-block winding image iff, actual cyclic centralizer cardinality/pedestal under supplied transitive cycle, even-41-power bare integer separation. No native broad seam representation, p-adic unit-factor identification, algebraic nonattainment or selected interference asymptotic.
+- TRACE1992: actual finite joint p-adic divisibility compatibility/count, correlated double-tail geometric max recurrence and closed denominator-cleared second moment, distinct-label pair multiplicity split. No infinite Haar digit process convergence, all-order transport, or fixed-coupling result.
+
+Independent exact arithmetic controls include actual full cyclic centralizer enumeration and nonindependent tooth joint divisibility counts. Normal and optimized Python identical. No main edit; no full native claim.

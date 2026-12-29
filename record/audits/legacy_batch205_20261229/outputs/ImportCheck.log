@@ -1,0 +1,47 @@
+BGS.NativeAllDegreeMovingLinePoissonFinite.coincidentPairsLeaveOne {α : Type} (f : α → Int) (xs : List α) (a b : α) :
+  BGS.NativeAllDegreeMovingLinePoissonFinite.signedReadout f (List.map (fun x => (x, x)) xs ++ [(a, b)]) = f a - f b
+'BGS.NativeAllDegreeMovingLinePoissonFinite.coincidentPairsLeaveOne' depends on axioms: [propext]
+BGS.NativeAllDegreeMovingLinePoissonFinite.onePairObstruction {α S : Type} (f : α → Int) (xs : List α) (a b : S → α)
+  (u v : S) (h : f (a u) - f (b u) ≠ f (a v) - f (b v)) :
+  ¬∃ c,
+      ∀ (t : S),
+        BGS.NativeAllDegreeMovingLinePoissonFinite.signedReadout f (List.map (fun x => (x, x)) xs ++ [(a t, b t)]) = c
+'BGS.NativeAllDegreeMovingLinePoissonFinite.onePairObstruction' depends on axioms: [propext]
+BGS.NativeAllDegreeMovingLinePoissonFinite.commonSectorValue (weights : List Nat) (k : Nat) :
+  BGS.NativeAllDegreeMovingLinePoissonFinite.mixture (List.map (fun w => (w, k)) weights) = weights.sum * k
+'BGS.NativeAllDegreeMovingLinePoissonFinite.commonSectorValue' depends on axioms: [propext]
+BGS.NativeMovingLinePoissonFinite.nonconstantImage {α : Type} (f : α → α) (inject : ∀ (a b : α), f a = f b → a = b)
+  (a b : α) (h : a ≠ b) : f a ≠ f b
+'BGS.NativeMovingLinePoissonFinite.nonconstantImage' does not depend on any axioms
+BGS.NativeMovingLinePoissonFinite.nonzeroCoefficientDetectsShift (s phase : Int) (snonzero : s ≠ 0)
+  (h : s * (phase - 1) = 0) : phase = 1
+'BGS.NativeMovingLinePoissonFinite.nonzeroCoefficientDetectsShift' depends on axioms: [propext, Quot.sound]
+BGS.NativeMovingLinePoissonFinite.extraHitsChargePairs (k : Nat) : k - 1 ≤ k * (k - 1)
+'BGS.NativeMovingLinePoissonFinite.extraHitsChargePairs' depends on axioms: [propext, Quot.sound]
+BGS.NativeMovingLinePoissonFinite.blockExcessBound (ks : List Nat) :
+  BGS.NativeMovingLinePoissonFinite.excess ks ≤ BGS.NativeMovingLinePoissonFinite.pairs ks
+'BGS.NativeMovingLinePoissonFinite.blockExcessBound' depends on axioms: [propext, Quot.sound]
+BGS.NyquistInverseCostFinite.high_bin_squares (n : Nat) (h : 10 ≤ n) : n * n ≤ 4 * ((n - 5) * (n - 5))
+'BGS.NyquistInverseCostFinite.high_bin_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+BGS.NyquistInverseCostFinite.high_bins_pay (s low high r : Nat) (hs : s = low + high) (hl : low ≤ 9 * (r + 1))
+  (hw : 20 * (r + 1) < s) : s ≤ 2 * high
+'BGS.NyquistInverseCostFinite.high_bins_pay' depends on axioms: [propext, Quot.sound]
+BGS.NyquistInverseCostFinite.gap_count (n short long : Nat) (hn : 10 ≤ n) (h : n - 1 = short + long) (hl : long ≤ 4) :
+  n - 5 ≤ short
+'BGS.NyquistInverseCostFinite.gap_count' depends on axioms: [propext, Quot.sound]
+BGS.NyquistInverseCostFinite.charge_sum (xs : List (Nat × Nat)) (h : ∀ (p : Nat × Nat), p ∈ xs → p.fst ≤ p.snd) :
+  (List.map Prod.fst xs).sum ≤ (List.map Prod.snd xs).sum
+'BGS.NyquistInverseCostFinite.charge_sum' depends on axioms: [propext, Quot.sound]
+BGS.PolynomialSlopePoissonFinite.axes_pair_x_diag (n x y i j : Int) (hx : x = n * i) (hxy : x + y = n * j) :
+  y = n * (j - i)
+'BGS.PolynomialSlopePoissonFinite.axes_pair_x_diag' depends on axioms: [propext, Quot.sound]
+BGS.PolynomialSlopePoissonFinite.axes_pair_y_diag (n x y i j : Int) (hy : y = n * i) (hxy : x + y = n * j) :
+  x = n * (j - i)
+'BGS.PolynomialSlopePoissonFinite.axes_pair_y_diag' depends on axioms: [propext, Quot.sound]
+BGS.PolynomialSlopePoissonFinite.coordinate_period (n a b : Nat) (h : n ≤ a * b) : n ≤ max a b * max a b
+'BGS.PolynomialSlopePoissonFinite.coordinate_period' depends on axioms: [propext]
+BGS.PolynomialSlopePoissonFinite.no_short_alias (d n : Nat) (h : d < n) (ha : d % n = 0) : d = 0
+'BGS.PolynomialSlopePoissonFinite.no_short_alias' depends on axioms: [propext]
+BGS.PolynomialSlopePoissonFinite.pairCover (hits a b g : Nat) (h : hits ≤ a * b) (ha : a ≤ g) (hb : b ≤ g) :
+  hits ≤ g * g
+'BGS.PolynomialSlopePoissonFinite.pairCover' does not depend on any axioms

@@ -1,0 +1,71 @@
+diff --git a/mathematics/fixed-map/native_equal_offset_all_power_critical_cutoff.md b/mathematics/fixed-map/native_equal_offset_all_power_critical_cutoff.md
+index 5cc664c4b..2aa8520f3 100644
+--- a/mathematics/fixed-map/native_equal_offset_all_power_critical_cutoff.md
++++ b/mathematics/fixed-map/native_equal_offset_all_power_critical_cutoff.md
+@@ -3,13 +3,13 @@
+ **Companion to BGS-TRACE-1909.** Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
+ 
+ 
+-**Separate endpoint refinement of the independently audited all-power semiclassical norm-gap theorem, not a change to that proof.** Retain its exact literal native equal-offset two-traceless compression \(A=P V P\), and its already proved estimates (5), (10)--(13). In particular \(c_{\rm cl}>0\) denotes the fixed classical all-power Poincaré constant, \(C\) the fixed comparison constant in (10), and \(C_*\) the fixed primitive-defect tail constant in (12). The constants are independent of \(N,K\) and of the matrix vector.
++**Critical endpoint refinement of the all-power semiclassical norm-gap theorem.** Retain its exact literal native equal-offset two-traceless compression \(A=P V P\), and its already proved estimates (5), (10)--(13). In particular \(c_{\rm cl}>0\) denotes the fixed classical all-power Poincaré constant, \(C\) the fixed comparison constant in (10), and \(C_*\) the fixed primitive-defect tail constant in (12). The constants are independent of \(N,K\) and of the matrix vector.
+ 
+ **Corollary.** For a map-dependent fixed constant \(c_0>0\), for all sufficiently large odd \(N\),
+ \[
+                         \boxed{\quad\|A^2\|\le1-c_0 N^{-2/3}.\quad}        \tag{1}
+ \]
+-Hence the true norm powers at clocks \(m\asymp N\) decay at least as \(\exp(-c_1 N^{1/3})\). No other monitor sectors or full pin conclusion is asserted.
++Hence the true norm powers at clocks \(m\asymp N\) decay at least as \(\exp(-c_1 N^{1/3})\), where \(c_1>0\) also depends on the fixed positive lower clock ratio. No other monitor sectors or full pin conclusion is asserted.
+ 
+ **Proof.** Replace \(c_{\rm cl}\) by \(\min(c_{\rm cl},1)\) if needed. Choose a fixed number \(0<\epsilon<1\) sufficiently small that \(C\epsilon^3\le c_{\rm cl}/16\), and a fixed \(\lambda>0\) sufficiently small that
+ \[
+
+diff --git a/mathematics/fixed-map/native_equal_offset_all_power_semiclassical_gap.md b/mathematics/fixed-map/native_equal_offset_all_power_semiclassical_gap.md
+index c27252fe7..5571a6938 100644
+--- a/mathematics/fixed-map/native_equal_offset_all_power_semiclassical_gap.md
++++ b/mathematics/fixed-map/native_equal_offset_all_power_semiclassical_gap.md
+@@ -3,7 +3,7 @@
+ **Registry:** BGS-TRACE-1909. Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
+ 
+ 
+-**Separate prospective seventh-wave improvement.** Use the exact literal native odd-dimensional \(U_N=\exp(iN\tau A_N)M_N\), \(\tau=10^{-80}\), equal-coordinate-offset projector \(P=\Pi_{\rm eq}\), \(V=\operatorname{Ad}(U_N\otimes U_N)\), chronological matrices \(D_j=(U_N\otimes U_N)^j D_0(U_N\otimes U_N)^{-j}\), and compression \(A=P V P\) on the equal-offset two-traceless range. All notation and physical Weyl signs are those of the previous native \(N^{-22}\), \(N^{-6}\), \(N^{-4}\), and direct backward \(N^{-2}\) norm-gap proofs. In particular use the **already established primitive defect reconstruction** of the direct backward stripe proof: for \(X\) commuting exactly with \(D_0\),
++**Heisenberg-relevant native norm-gap theorem.** Use the exact literal native odd-dimensional \(U_N=\exp(iN\tau A_N)M_N\), \(\tau=10^{-80}\), equal-coordinate-offset projector \(P=\Pi_{\rm eq}\), \(V=\operatorname{Ad}(U_N\otimes U_N)\), chronological matrices \(D_j=(U_N\otimes U_N)^j D_0(U_N\otimes U_N)^{-j}\), and compression \(A=P V P\) on the equal-offset two-traceless range. All notation and physical Weyl signs are those of the previous native \(N^{-22}\), \(N^{-6}\), \(N^{-4}\), and direct backward \(N^{-2}\) norm-gap proofs. In particular use the **already established primitive defect reconstruction** of the direct backward stripe proof: for \(X\) commuting exactly with \(D_0\),
+ \[
+  M_X:=\max_{\text{four primitive one-shore }W_i}\|[X,W_i]\|_{\rm HS}
+        \le 2\cdot10^{91}
+@@ -15,7 +15,7 @@ The following proof uses more information than (R), namely the uniform commutato
+ \[
+                \boxed{\quad \|A^2\|\le 1-\tfrac12 N^{-p}.\quad}              \tag{1}
+ \]
+-In particular choosing \(p=3/4\) gives \(\|A^m\|\le\exp(-\tfrac12 N^{-3/4}\lfloor m/2\rfloor)\). Thus on this actual equal-offset two-traceless sector, at clocks \(m\asymp N\) all polynomial dimension prefactors times the norm bound decay, unlike the previous \(N^{-2}\) gap. This theorem concerns this one compression sector, **not** the complete total-Weyl or multiset monitor, the entire pinned form factor, or the full BGS result.
++In particular choosing \(p=3/4\) gives \(\|A^m\|\le\exp(-\tfrac12 N^{-3/4}\lfloor m/2\rfloor)\). Thus on this actual equal-offset two-traceless sector, at clocks \(m\asymp N\) all polynomial dimension prefactors times the norm bound decay, unlike the previous \(N^{-2}\) gap. The separately proved [critical-cutoff refinement](native_equal_offset_all_power_critical_cutoff.md) reaches the exponent \(2/3\) with a fixed map-dependent positive constant, not the prefactor \(1/2\) of (1). This theorem concerns this one compression sector, **not** the complete total-Weyl or multiset monitor, the entire pinned form factor, or the full BGS result.
+ 
+ ## 1. Exact classical observation groups
+ 
+
+diff --git a/mathematics/fixed-map/native_equal_offset_pair_periodic_heisenberg_deletion.md b/mathematics/fixed-map/native_equal_offset_pair_periodic_heisenberg_deletion.md
+index 3f7043807..44212255c 100644
+--- a/mathematics/fixed-map/native_equal_offset_pair_periodic_heisenberg_deletion.md
++++ b/mathematics/fixed-map/native_equal_offset_pair_periodic_heisenberg_deletion.md
+@@ -18,7 +18,7 @@ For \(m=2d\), denote by \(Z_{2d,N}^{\rm pair}\) the signed raw trace restricted
+      |Z_{2d,N}^{\rm pair,\ne0}|=O(N^3 e^{-c_a N^{1/3}}).
+  \quad}                                                                    \tag{1}
+ \]
+-In particular the entire nonzero repeated-half marker vanishes in the pinned macroscopic band after the standard \(N^{-2}\) weighted sum. This is an actual signed Heisenberg-scale consequence, unlike a fixed-\(N\) peripheral exclusion.
++In particular the entire nonzero repeated-half marker vanishes in the pinned macroscopic band after the standard \(N^{-2}\) weighted sum. This is an actual signed Heisenberg-scale consequence for a prescribed repeated-half marker, not merely a fixed-\(N\) peripheral exclusion.
+ 
+ **Proof.** For a length-\(d\) word \(w=(c_0,\ldots,c_{d-1})\), write \(B_w=P_{c_{d-1}}Q\cdots P_{c_0}Q\) on \(\mathcal K\). The exact folded identity of TRACE1893(8) is
+ \[
+
+diff --git a/mathematics/fixed-map/native_equal_offset_repeated_subrecord_free_seams.md b/mathematics/fixed-map/native_equal_offset_repeated_subrecord_free_seams.md
+index 190a9b0ec..db4e37360 100644
+--- a/mathematics/fixed-map/native_equal_offset_repeated_subrecord_free_seams.md
++++ b/mathematics/fixed-map/native_equal_offset_repeated_subrecord_free_seams.md
+@@ -21,7 +21,7 @@ The seam factor is unitary; there is no assertion it commutes with \(R\) or \(P\
+        (N^3-2N+1)\|A^{d-1}\|
+        \le (N^3-2N+1)\exp(-c_0 N^{-2/3}\lfloor(d-1)/2\rfloor),             \tag{1}
+ \]
+-where the actual critical norm gap gives fixed \(c_0>0\). This estimate is independent of the seam lengths.
++where the actual critical norm gap gives fixed \(c_0>0\). This estimate is independent of the lengths of the two unmarked seams, with no restriction on their offset records.
+ 
+ The full raw signed marker adds one scalar contribution, exactly from the original identically zero full offset record. To *exclude an identically zero repeated subrecord itself*, with the seams still free, subtract its actual marked contribution, which equals one scalar plus the centered trace
+ \[

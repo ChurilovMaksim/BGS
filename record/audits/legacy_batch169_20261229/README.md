@@ -1,0 +1,2 @@
+# Portable TRACE2009–2010 review
+Run python independent.py and python -O independent.py; outputs equal. Run the two exact registered verifiers from repository root (normal PASS and optimized rejection). Compile each lean/*Finite.lean using Lean 4.33.1 then LEAN_PATH="$PWD" lean ImportCheck.lean to inspect named axiom status. sha256sum -c SHA256SUMS validates package. Optional 2009_registry_heading_cleanup.patch corrects draft heading to reviewed-scope registry style, git apply --check passed; no theorem change. Root recomputes final integrated snapshots. No repository edits.

@@ -1,0 +1,42 @@
+import Bgs.ExactSecularCubicPacketFinite
+import Bgs.ForceDescriptionPeriodTubesFinite
+import Bgs.NearPeriodScaleFinite
+import Bgs.OddPeakCrystalFinite
+#check BGS.ExactSecularCubicPacketFinite.only_third_packet
+#print axioms BGS.ExactSecularCubicPacketFinite.only_third_packet
+#check BGS.ExactSecularCubicPacketFinite.third_packet_fits
+#print axioms BGS.ExactSecularCubicPacketFinite.third_packet_fits
+#check BGS.ExactSecularCubicPacketFinite.empty_prefix
+#print axioms BGS.ExactSecularCubicPacketFinite.empty_prefix
+#check BGS.ExactSecularCubicPacketFinite.calibrated_gap_witness
+#print axioms BGS.ExactSecularCubicPacketFinite.calibrated_gap_witness
+#check BGS.ExactSecularCubicPacketFinite.cubic_target
+#print axioms BGS.ExactSecularCubicPacketFinite.cubic_target
+#check BGS.ExactSecularCubicPacketFinite.odd_harmonic_has_integral_slot
+#print axioms BGS.ExactSecularCubicPacketFinite.odd_harmonic_has_integral_slot
+#check Bgs.ForceDescriptionPeriodTubes.firstMaskExists
+#print axioms Bgs.ForceDescriptionPeriodTubes.firstMaskExists
+#check Bgs.ForceDescriptionPeriodTubes.sparseRecurrenceCosets
+#print axioms Bgs.ForceDescriptionPeriodTubes.sparseRecurrenceCosets
+#check Bgs.ForceDescriptionPeriodTubes.boxInterior
+#print axioms Bgs.ForceDescriptionPeriodTubes.boxInterior
+#check Bgs.ForceDescriptionPeriodTubes.unionCounting
+#print axioms Bgs.ForceDescriptionPeriodTubes.unionCounting
+#check Bgs.NearPeriodScale.refineTileCount
+#print axioms Bgs.NearPeriodScale.refineTileCount
+#check Bgs.NearPeriodScale.coverWeight
+#print axioms Bgs.NearPeriodScale.coverWeight
+#check Bgs.NearPeriodScale.cancelledSetsNotUnion
+#print axioms Bgs.NearPeriodScale.cancelledSetsNotUnion
+#check BGS.OddPeakCrystalFinite.no_midpoint_odd
+#print axioms BGS.OddPeakCrystalFinite.no_midpoint_odd
+#check BGS.OddPeakCrystalFinite.middle_signed_slots
+#print axioms BGS.OddPeakCrystalFinite.middle_signed_slots
+#check BGS.OddPeakCrystalFinite.centered_even_kernel
+#print axioms BGS.OddPeakCrystalFinite.centered_even_kernel
+#check BGS.OddPeakCrystalFinite.alternating_endpoints
+#print axioms BGS.OddPeakCrystalFinite.alternating_endpoints
+#check BGS.OddPeakCrystalFinite.cosine_half_energy
+#print axioms BGS.OddPeakCrystalFinite.cosine_half_energy
+#check BGS.OddPeakCrystalFinite.matched_energy_brackets
+#print axioms BGS.OddPeakCrystalFinite.matched_energy_brackets

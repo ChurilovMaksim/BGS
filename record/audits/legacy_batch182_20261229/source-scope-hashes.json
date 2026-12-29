@@ -1,0 +1,200 @@
+{
+  "active_head": "54acc7e2783d7a66122d09b878277270140bc0be",
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "claims": {
+    "BGS-TRACE-2035": {
+      "active_sha256": "5c74a77a237b3483f274c818b8810603d3b7b01024bc5c6fe3e95be2a6e97f90",
+      "base_sha256": "5c74a77a237b3483f274c818b8810603d3b7b01024bc5c6fe3e95be2a6e97f90",
+      "formalization": {
+        "formalization/Bgs/NativeClosedPulseKrylovCovarianceFinite.lean": {
+          "active_sha256": "970cda8299521932b48e9457504dc6ac912cff08939ed15d2dd0bd1228fec561",
+          "base_sha256": "970cda8299521932b48e9457504dc6ac912cff08939ed15d2dd0bd1228fec561"
+        },
+        "formalization/Bgs/NativeShortClockPhaseKrylovFinite.lean": {
+          "active_sha256": "b4d6e56296636e26b4180c93f29b2084ea4c707034d1f22e8936f475b0f6413c",
+          "base_sha256": "b4d6e56296636e26b4180c93f29b2084ea4c707034d1f22e8936f475b0f6413c"
+        }
+      },
+      "source": "mathematics/fixed-map/native_short_clock_phase_krylov_spectral_recovery.md",
+      "verifiers": {
+        "computations/verification/audit_native_krylov_covariance_independent.py": {
+          "active_sha256": "44062163f7508b7f8eff8699f77353a95f9563109295de8c7bcf4197d05078ed",
+          "base_sha256": "44062163f7508b7f8eff8699f77353a95f9563109295de8c7bcf4197d05078ed"
+        },
+        "computations/verification/verify_krylov_audit.py": {
+          "active_sha256": "73cd9e5cd324d4be64f04c3eacced4bc0d912b8d7e8fe97ff1149a5c1b429355",
+          "base_sha256": "73cd9e5cd324d4be64f04c3eacced4bc0d912b8d7e8fe97ff1149a5c1b429355"
+        },
+        "computations/verification/verify_native_closed_pulse_krylov_covariance.py": {
+          "active_sha256": "63137c027fb22539168930864bff7a236c3f699f36c851fc807a346462633bbf",
+          "base_sha256": "63137c027fb22539168930864bff7a236c3f699f36c851fc807a346462633bbf"
+        },
+        "computations/verification/verify_native_short_clock_phase_krylov.py": {
+          "active_sha256": "c82d69dcafc0fade1e477fcf7df46b8739c72987a1404ce76480f34132d4bd73",
+          "base_sha256": "c82d69dcafc0fade1e477fcf7df46b8739c72987a1404ce76480f34132d4bd73"
+        }
+      }
+    },
+    "BGS-TRACE-2036": {
+      "active_sha256": "ed83f0777891ed77886554c9901485860dc60e9642793f041cc05f2bde2ce904",
+      "base_sha256": "ed83f0777891ed77886554c9901485860dc60e9642793f041cc05f2bde2ce904",
+      "formalization": {
+        "formalization/Bgs/ReversibleOnePortResonanceFinite.lean": {
+          "active_sha256": "36adb3912180d027d12c3980ad433c7fa4bbb0651b011db77e3d0693493fb3d7",
+          "base_sha256": "36adb3912180d027d12c3980ad433c7fa4bbb0651b011db77e3d0693493fb3d7"
+        }
+      },
+      "source": "mathematics/fixed-map/native_reversible_one_port_complex_resonance_law.md",
+      "verifiers": {
+        "computations/verification/audit_2036_resonances_independent.py": {
+          "active_sha256": "7999d9bb130254f412c418ab6bc1dad505575ec71fcd7115959626ab654bd133",
+          "base_sha256": "7999d9bb130254f412c418ab6bc1dad505575ec71fcd7115959626ab654bd133"
+        },
+        "computations/verification/verify_reversible_one_port_complex_resonance_law.py": {
+          "active_sha256": "d3b858ddd444107451a73eeb7330eac2b8d93e2b6cf0e8f224adddfcaa919ce0",
+          "base_sha256": "d3b858ddd444107451a73eeb7330eac2b8d93e2b6cf0e8f224adddfcaa919ce0"
+        }
+      }
+    }
+  },
+  "dependency_closure": {
+    "BGS-TRACE-2035": {
+      "ancestor_count": 820,
+      "nonproved": []
+    },
+    "BGS-TRACE-2036": {
+      "ancestor_count": 829,
+      "nonproved": []
+    }
+  },
+  "direct_antecedents": {
+    "BGS-TRACE-2035": {
+      "BGS-TRACE-1914": {
+        "active_sha256": "183d190fe58b8dfa7d589e3db086902bacfe8d56939ae1bd4c8a55a44aef2c17",
+        "base_sha256": "183d190fe58b8dfa7d589e3db086902bacfe8d56939ae1bd4c8a55a44aef2c17",
+        "source": "mathematics/fixed-map/native_two_probe_positive_variance.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2011": {
+        "active_sha256": "5d42d4f058397e80376d0da89e99df523a2301076055b44801d1a130a8853c51",
+        "base_sha256": "5d42d4f058397e80376d0da89e99df523a2301076055b44801d1a130a8853c51",
+        "source": "mathematics/fixed-map/native_short_closed_pulse_full_weak_spectral_law.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2026": {
+        "active_sha256": "caae032bb01d48947d8d2792bbc67ace5c281660e6e8fd45d83ab779299e76a1",
+        "base_sha256": "caae032bb01d48947d8d2792bbc67ace5c281660e6e8fd45d83ab779299e76a1",
+        "source": "mathematics/fixed-map/native_subheisenberg_block_inertia_local_law.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2033": {
+        "active_sha256": "bd29a1e4b0e5dbe685d70a42f32006d6047ff65db690dd3521f325de8a13aad0",
+        "base_sha256": "bd29a1e4b0e5dbe685d70a42f32006d6047ff65db690dd3521f325de8a13aad0",
+        "source": "mathematics/fixed-map/native_polylog_cross_block_all_spectrum_recovery.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-433": {
+        "active_sha256": "493ec7fe99c72b12b20892a7de07b46e9a73925daa6f45640ed61a398cb71199",
+        "base_sha256": "493ec7fe99c72b12b20892a7de07b46e9a73925daa6f45640ed61a398cb71199",
+        "source": "mathematics/fixed-map/physical_native_coordinate_single_state_bridge.md",
+        "state": "proved"
+      }
+    },
+    "BGS-TRACE-2036": {
+      "BGS-TRACE-2011": {
+        "active_sha256": "5d42d4f058397e80376d0da89e99df523a2301076055b44801d1a130a8853c51",
+        "base_sha256": "5d42d4f058397e80376d0da89e99df523a2301076055b44801d1a130a8853c51",
+        "source": "mathematics/fixed-map/native_short_closed_pulse_full_weak_spectral_law.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2025": {
+        "active_sha256": "86f8cc9aba9731373acfa9c3b0a238d4f9efe5d2e1c2bb59976c69201df9da1f",
+        "base_sha256": "86f8cc9aba9731373acfa9c3b0a238d4f9efe5d2e1c2bb59976c69201df9da1f",
+        "source": "mathematics/fixed-map/native_marked_sine_fixed_aperture_clark_transport.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2031": {
+        "active_sha256": "9a0e577417fa51f612a88b84f11f9f35b75f56a343418e44f49a215f96062093",
+        "base_sha256": "9a0e577417fa51f612a88b84f11f9f35b75f56a343418e44f49a215f96062093",
+        "source": "mathematics/fixed-map/native_prepared_opening_energy_calibration.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-981": {
+        "active_sha256": "6d5dfab4ad3b17da63b4f61af7f4ac41e28548c435705184e548f020b8652b3b",
+        "base_sha256": "6d5dfab4ad3b17da63b4f61af7f4ac41e28548c435705184e548f020b8652b3b",
+        "source": "mathematics/fixed-map/native_coordinate_erasure_doubling.md",
+        "state": "proved"
+      }
+    }
+  },
+  "external_primary_rows": {
+    "BGS-TRACE-2035": {
+      "EXT-TIKHOMIROV-2018-COVARIANCE": {
+        "active_row_sha256": "79c7ef63d64f768faf2a7178010d4663acefa02d658f10eb51d8d33674c1a6c2",
+        "base_row_sha256": "79c7ef63d64f768faf2a7178010d4663acefa02d658f10eb51d8d33674c1a6c2",
+        "locator": "Author arXiv:1606.03557v1, printed p. 3, Corollary 2, p>4 isotropic centered real vector, sample number at least twice dimension; probability at least 1−1/n.",
+        "registry": "literature/external_dependencies.json",
+        "source_url": "https://arxiv.org/abs/1606.03557v1"
+      }
+    },
+    "BGS-TRACE-2036": {
+      "EXT-ZS-2000": {
+        "active_row_sha256": "adc39d06e2fbd652bf85ec680f65c0153b75b55b1daf00a4ff98e411758501cb",
+        "base_row_sha256": "adc39d06e2fbd652bf85ec680f65c0153b75b55b1daf00a4ff98e411758501cb",
+        "locator": "Section V, equations (16)–(17), preprint pp. 6–7; monomial norms immediately after (17)",
+        "registry": "literature/external_dependencies.json",
+        "source_url": "https://arxiv.org/abs/chao-dyn/9910032v3"
+      }
+    }
+  },
+  "proof_files": {
+    "BGS-TRACE-2035": {
+      "mathematics/fixed-map/native_closed_pulse_krylov_upper_covariance.md": {
+        "active_sha256": "c631b2c85b40997e552c1943df837697f92ef858ae6cc3a83daa106b2b33bc5d",
+        "base_sha256": "c631b2c85b40997e552c1943df837697f92ef858ae6cc3a83daa106b2b33bc5d"
+      },
+      "mathematics/fixed-map/native_polylog_cross_block_all_spectrum_recovery.md": {
+        "active_sha256": "bd29a1e4b0e5dbe685d70a42f32006d6047ff65db690dd3521f325de8a13aad0",
+        "base_sha256": "bd29a1e4b0e5dbe685d70a42f32006d6047ff65db690dd3521f325de8a13aad0"
+      },
+      "mathematics/fixed-map/native_short_closed_pulse_full_weak_spectral_law.md": {
+        "active_sha256": "5d42d4f058397e80376d0da89e99df523a2301076055b44801d1a130a8853c51",
+        "base_sha256": "5d42d4f058397e80376d0da89e99df523a2301076055b44801d1a130a8853c51"
+      },
+      "mathematics/fixed-map/native_subheisenberg_block_inertia_local_law.md": {
+        "active_sha256": "caae032bb01d48947d8d2792bbc67ace5c281660e6e8fd45d83ab779299e76a1",
+        "base_sha256": "caae032bb01d48947d8d2792bbc67ace5c281660e6e8fd45d83ab779299e76a1"
+      },
+      "mathematics/fixed-map/native_two_probe_positive_variance.md": {
+        "active_sha256": "183d190fe58b8dfa7d589e3db086902bacfe8d56939ae1bd4c8a55a44aef2c17",
+        "base_sha256": "183d190fe58b8dfa7d589e3db086902bacfe8d56939ae1bd4c8a55a44aef2c17"
+      },
+      "mathematics/fixed-map/physical_native_coordinate_single_state_bridge.md": {
+        "active_sha256": "493ec7fe99c72b12b20892a7de07b46e9a73925daa6f45640ed61a398cb71199",
+        "base_sha256": "493ec7fe99c72b12b20892a7de07b46e9a73925daa6f45640ed61a398cb71199"
+      }
+    },
+    "BGS-TRACE-2036": {
+      "mathematics/fixed-map/native_coordinate_erasure_doubling.md": {
+        "active_sha256": "6d5dfab4ad3b17da63b4f61af7f4ac41e28548c435705184e548f020b8652b3b",
+        "base_sha256": "6d5dfab4ad3b17da63b4f61af7f4ac41e28548c435705184e548f020b8652b3b"
+      },
+      "mathematics/fixed-map/native_marked_sine_fixed_aperture_clark_transport.md": {
+        "active_sha256": "86f8cc9aba9731373acfa9c3b0a238d4f9efe5d2e1c2bb59976c69201df9da1f",
+        "base_sha256": "86f8cc9aba9731373acfa9c3b0a238d4f9efe5d2e1c2bb59976c69201df9da1f"
+      },
+      "mathematics/fixed-map/native_prepared_opening_energy_calibration.md": {
+        "active_sha256": "9a0e577417fa51f612a88b84f11f9f35b75f56a343418e44f49a215f96062093",
+        "base_sha256": "9a0e577417fa51f612a88b84f11f9f35b75f56a343418e44f49a215f96062093"
+      },
+      "mathematics/fixed-map/native_short_closed_pulse_full_weak_spectral_law.md": {
+        "active_sha256": "5d42d4f058397e80376d0da89e99df523a2301076055b44801d1a130a8853c51",
+        "base_sha256": "5d42d4f058397e80376d0da89e99df523a2301076055b44801d1a130a8853c51"
+      },
+      "mathematics/fixed-map/resonance_width_marginal_counterexample.md": {
+        "active_sha256": "ab95e5e83066adfe70e4ab613c00c2dc129709ad8da57dc0ce5fe96c877f5c92",
+        "base_sha256": "ab95e5e83066adfe70e4ab613c00c2dc129709ad8da57dc0ce5fe96c877f5c92"
+      }
+    }
+  }
+}

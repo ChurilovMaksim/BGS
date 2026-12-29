@@ -19,7 +19,7 @@ For diagonal phase amplitude \(\epsilon_N=b_N/N\), the single-old-arc residual p
               b_N\beta_N+b_N^2/R_N+
                            b_N\sqrt{r_N/N}\ \longrightarrow0 . \tag{1}
 \]
-The rank term is for independent centered bounded diagonal phases (or their norm-controlled exceptional component); for phases entirely inside H_N it is absent. This is an upper-bound criterion from that proof, not a necessary stability condition for all maps and phase experiments.
+The rank term is for independent centered bounded diagonal phases (or their norm-controlled exceptional component); when the centered phase generator lies entirely in \(\operatorname{ran}H_N\), it is absent. This is an upper-bound criterion from that proof, not a necessary stability condition for all maps and phase experiments.
 
 There is an unavoidable lower bound on **this uniform-in-center** arc overlap. For any unit vector x in the nonzero range of H_N and Haar \(\zeta\) on the circle, the unitary spectral theorem gives
 \[
@@ -49,7 +49,7 @@ with C fixed. For any unit vector x fixed by a perturbed adjoint satisfying \(\|
 \[
                      \|H_N x\|\le C_K'\sqrt{\epsilon_N}.
 \]
-Thus even this idealized multiscale estimate substituted into the same actual velocity integration yields centered RMS displacement \(O(\epsilon_N^{3/2})\) for generator phases entirely in H_N. It proves \(o(1/N)\) average angular motion when \(\epsilon_N=o(N^{-2/3})\). This estimate is an improved *sufficient* scale, not a statement that phase stability at larger amplitudes is impossible. In particular it does not reach generic-charge dephasing at phase amplitude \(N^{-1/2}\). TRACE1447 does not currently establish (3).
+Thus even this idealized multiscale estimate substituted into the same actual velocity integration yields centered RMS displacement \(O(\epsilon_N^{3/2})\) when the centered phase generator lies entirely in \(\operatorname{ran}H_N\). It proves \(o(1/N)\) average angular motion when \(\epsilon_N=o(N^{-2/3})\). This estimate is an improved *sufficient* scale, not a statement that phase stability at larger amplitudes is impossible. In particular it does not reach generic-charge dephasing at phase amplitude \(N^{-1/2}\). TRACE1447 does not currently establish (3).
 
 ## 3. Covariance criterion for critical random generator phases
 

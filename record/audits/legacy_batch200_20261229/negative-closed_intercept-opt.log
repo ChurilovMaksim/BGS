@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle63/negative.py", line 17, in <module>
+    ck(sum(a*b for a,b in zip(h,(0,1,0,0)))%N==0)
+  File "/workspace/shared/bgs-editor-fm-cycle63/negative.py", line 5, in ck
+    if not v:raise ArithmeticError('adverse mutant rejected: '+sys.argv[1])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: adverse mutant rejected: closed_intercept

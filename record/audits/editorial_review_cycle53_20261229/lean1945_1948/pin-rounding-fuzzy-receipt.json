@@ -1,0 +1,361 @@
+{
+  "baseline": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "tree": "0224b03e0be658419f014e82a280ef29c4c21b38",
+  "new_path": "formalization/Bgs/PinRoundingFuzzyConstituents.lean",
+  "new_sha256": "67de55d18079819d3edbd171ba4f20707c93565635e6fbd6d09279f8ba304b2f",
+  "new_bytes": 17985,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "4827215af4eed2651e933b3a4253cbfab95fec5226ac94a50aa611bb12465fc3",
+  "required_root_import": "import Bgs.PinRoundingFuzzyConstituents",
+  "additional_baseline_sources": {
+    "formalization/Bgs/ConditionedPinObstructionFinite.lean": "7d79588dc64092345b625ff4eaae0a1a9b18d3ca840df7dd870607a594797cb8",
+    "formalization/Bgs/MarkedPinInformationObstructionFinite.lean": "72a2996f9ae697f867014d9a0e2750584db84910cf8d78b04d182bd4545ece9c",
+    "formalization/Bgs/NativeFuzzyAffineMonitorFinite.lean": "e6c1eeb8619812aef26ec8bcce25109f7b94ce0d7b23229df394eece15070bfd",
+    "formalization/Bgs/NativePlanckSpectralRoundingBarrierFinite.lean": "a4ce613860ba4324dda32ea06c33f2cfa6c47e13158a4d63570b72aa06680607"
+  },
+  "claim_entries": {
+    "BGS-TRACE-1945": "fe0d31908b675c42e0691d1092ac0ce4f1162424ebca8832b5b9018cdb16c474",
+    "BGS-TRACE-1946": "165abbd3b524476cb40100f0d25082bc8109ae6ae96634221754f672f90af7f6",
+    "BGS-TRACE-1947": "7881ce77f0cfe8fe472c674f91838e504f2ce7bb08d4d92ae1a999353dfffe22",
+    "BGS-TRACE-1948": "42f1b7ef1dc0dd8ad1f08013454d26aa99424e7a72f389b3a5d6bc8c27fa5c72"
+  },
+  "math_sources": {
+    "mathematics/fixed-map/marked_gaussian_raw_mass_sign_distinct_pin_information_obstruction.md": "1aa4e20d7469155c96fd13ccf835801887332dc0184d0a172ba63825affc24af",
+    "mathematics/fixed-map/native_planck_spectral_rounding_robust_marked_design_barrier.md": "822d98eea1ce8c85f42b0926bb2f6e4ffeebaf9f454ed1b2bbe3cdff6e22d6d7",
+    "mathematics/fixed-map/conditioned_mark_pin_obstruction_companion.md": "53cc41ec8be5f7a4099188eb3c50e92597f7eef563b15814db577b4e5f3b0538",
+    "mathematics/fixed-map/native_fuzzy_affine_monitor_signed_defect_polynomial.md": "8379ff242dcdda5df91107e6597f94063ce83e3d268c0ccb9a07cd12c96653c0"
+  },
+  "reviewed_current_sources": {
+    "mathematics/fixed-map/marked_gaussian_raw_mass_sign_distinct_pin_information_obstruction.md": "1aa4e20d7469155c96fd13ccf835801887332dc0184d0a172ba63825affc24af",
+    "mathematics/fixed-map/native_planck_spectral_rounding_robust_marked_design_barrier.md": "822d98eea1ce8c85f42b0926bb2f6e4ffeebaf9f454ed1b2bbe3cdff6e22d6d7",
+    "mathematics/fixed-map/conditioned_mark_pin_obstruction_companion.md": "43f51faf5f144917b8fc5f2e73c2866db779611eb46bee53d019fb4bb61a1b9e",
+    "mathematics/fixed-map/native_fuzzy_affine_monitor_signed_defect_polynomial.md": "804b9c7d03ae6ed4c7ba61e3997680c5e015dd7ae9a1afdb978fac21c8a9b8be"
+  },
+  "allowed_pending_source_baselines": {
+    "mathematics/fixed-map/conditioned_mark_pin_obstruction_companion.md": "53cc41ec8be5f7a4099188eb3c50e92597f7eef563b15814db577b4e5f3b0538",
+    "mathematics/fixed-map/native_fuzzy_affine_monitor_signed_defect_polynomial.md": "8379ff242dcdda5df91107e6597f94063ce83e3d268c0ccb9a07cd12c96653c0"
+  },
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.LinearAlgebra.Matrix.Trace": {
+      "source_path": "Mathlib/LinearAlgebra/Matrix/Trace.lean",
+      "source_sha256": "8053b04dc1c67b3a7d14262acc43b574e521940085e031726947f3c2241b7a73"
+    },
+    "Mathlib.LinearAlgebra.Matrix.Kronecker": {
+      "source_path": "Mathlib/LinearAlgebra/Matrix/Kronecker.lean",
+      "source_sha256": "2b246b20d1348c0e4343932599e7eb6b8c9288d9bf4c7b1111a318fc389ade02"
+    },
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic": {
+      "source_path": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+      "source_sha256": "00f647ae54ddeef8ccb4bb194aa104bc92ae548714e80ec6de37e07cb7d7dd02"
+    },
+    "Mathlib.Algebra.Order.Round": {
+      "source_path": "Mathlib/Algebra/Order/Round.lean",
+      "source_sha256": "cfe49867d055da30fc91df6f7983d2013310616b9bdf0db382b7b06cdebf04b6"
+    },
+    "Mathlib.Analysis.Normed.Group.Basic": {
+      "source_path": "Mathlib/Analysis/Normed/Group/Basic.lean",
+      "source_sha256": "85d307e042cb03073a2e9160c52adbfcef85c921d2f9b17584b13597d8a5c7bc"
+    },
+    "Mathlib.Analysis.SpecialFunctions.Exp": {
+      "source_path": "Mathlib/Analysis/SpecialFunctions/Exp.lean",
+      "source_sha256": "df9c7572f9816cccc1a7f8f6b03c2e11200654c18251fc7869c69ae63c20b9a6"
+    },
+    "Mathlib.Algebra.BigOperators.Ring.Finset": {
+      "source_path": "Mathlib/Algebra/BigOperators/Ring/Finset.lean",
+      "source_sha256": "472cd5000412d8ec35c8b9ee919b2aeedbf0a830033a55009aad436595923809"
+    },
+    "Mathlib.Data.Complex.Basic": {
+      "source_path": "Mathlib/Data/Complex/Basic.lean",
+      "source_sha256": "e279bd6369e83ebf6716e17a8f38c81c812020753472cac5e7ae2a501790b760"
+    },
+    "Mathlib.Analysis.InnerProductSpace.Basic": {
+      "source_path": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
+      "source_sha256": "344aa5e0b104223d327bb1f13db092b4d320017c8f82b7ba9846b5f517222468"
+    }
+  },
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "baseline_project_config": {
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "theorem_statement_sha256": {
+    "single_point_weighted_delta": "34bcd873c31a0b0f5b92a97b3e7e36d18faf83d3e6758cdf7028025ed5c819d0",
+    "zero_mark_fourier_shift": "d24eeba0bd185cbe6ea724487b6f112b7150c0818ed7c28a0ef0f31b289504ba",
+    "swap_preserves_distribution": "34e9135ed9c6c270d4109612d7d61559db9e73ac901cc902b6639b1c2f86a0ad",
+    "swap_fourier_shift": "cee8f87f29ba67e49b62ed81757db30fe703f5c3f9189945c96684d68c2127d1",
+    "constant_shift_mass": "78329b6d3e20096b0e232353d6a57faeb5da2b6728f25bbcf752e90f528d4cc0",
+    "scalar_point_moment_bound": "595662f88fc5b6bd5d54b23a57efaac865eae7c26a1ee6472d93b1dfb30faa9d",
+    "rounded_root": "8bbdcea832c09ca8face191e4ee8b48fbdd554d349742e3b6a320bb81b77f289",
+    "rounded_root_norm": "2ef907b9039ea8ae0ada16a1f68896b7dd00c29e708a0f10f0b1c75d4c8c7cb2",
+    "spectral_grid_power": "c2a08603a6a123a16564754382e2d00236571f1f411ce307b70cb3874dba0b6f",
+    "spectral_grid_unitary": "8f90a61c0fa3dee94ec8c04d0e23d55ca6e810bc24da163c4fe27f95b52c6c2b",
+    "spectral_grid_resonance": "9a89fba145ff6b17edcac058624029ba7b6c1ae01c7442be9f6295892f3026dc",
+    "nonnegative_resonance_lower": "4db1680db2a16c98ff5f9b67c125e6007badcc0b4355b88f8208120c01c1a9c0",
+    "rounded_lattice_forbidden": "c3455ca50adb3f7058c66c2f87a0e6b422936746ce02ab3bcdc6a451b1d44d57",
+    "nearest_grid_angle": "8ff46129b04312cfd2c9e007ccdf42adb465de4a8ef420ed7cf77c49c7f513e1",
+    "sparse_pin_product": "b539ada43a0abfb49716dea6f17fdf46667fea877bbdd7eef520c75788e079e4",
+    "conditioned_pin_cap": "5aaf8f4d4f91b2b03f77d1ef9a4444aaeec6cf2af6c3a715a9c125354b8ca073",
+    "commuting_filter_resolution": "672caf43d5a381752f7e1317b43d2bc9d9158375cc1dd16a2f1c50440f3c44b4",
+    "invariant_soft_factor": "2d466976e206c0ad0901c5586b6d726b50153cb898255d2a3c03cabe964fd4e9",
+    "invariant_calendar_monomial": "a620a11d9fb7dac8d003a59952a5baabb00908e5284716d9b57778efe5cd5f9a",
+    "invariant_trace_split": "71bfb3b9380cdaad7b48547865e90b8b052b45cf3e6f084179c9d14cc3519b4c",
+    "gram_projector_idempotent": "b68ea2fea4bd5d3fed433b2c7b64d3ce827bc107ea8b12b01195519f40015b92",
+    "gram_trace_coefficient": "a8309e858d2d323e351f3438cd3b430c890a760dfaf3ccd2a88f224f92c37712",
+    "orthogonal_soft_loss": "ad9bf32bd3a838c1c6749d5927cbd0d34d3cf4a2a2aca9aa9aaa330241fe38ae",
+    "orthogonal_hard_soft_distance": "f80fc73d68819977c4a95707855ff8a4014eb9a8b4d7889bbbef75e8941c2009"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.PinRoundingFuzzyConstituents.single_point_weighted_delta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.zero_mark_fourier_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.swap_preserves_distribution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.swap_fourier_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.constant_shift_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.scalar_point_moment_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.rounded_root": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.rounded_root_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.spectral_grid_power": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.spectral_grid_unitary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.spectral_grid_resonance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.nonnegative_resonance_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.rounded_lattice_forbidden": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.nearest_grid_angle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.sparse_pin_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.conditioned_pin_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.commuting_filter_resolution": [
+      "propext"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.invariant_soft_factor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.invariant_calendar_monomial": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.invariant_trace_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.gram_projector_idempotent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.gram_trace_coefficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.orthogonal_soft_loss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.orthogonal_hard_soft_distance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "import_axioms": {
+    "Bgs.PinRoundingFuzzyConstituents.single_point_weighted_delta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.zero_mark_fourier_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.swap_preserves_distribution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.swap_fourier_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.constant_shift_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.scalar_point_moment_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.rounded_root": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.rounded_root_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.spectral_grid_power": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.spectral_grid_unitary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.spectral_grid_resonance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.nonnegative_resonance_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.rounded_lattice_forbidden": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.nearest_grid_angle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.sparse_pin_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.conditioned_pin_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.commuting_filter_resolution": [
+      "propext"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.invariant_soft_factor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.invariant_calendar_monomial": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.invariant_trace_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.gram_projector_idempotent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.gram_trace_coefficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.orthogonal_soft_loss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PinRoundingFuzzyConstituents.orthogonal_hard_soft_distance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "fresh_post_reset": true,
+  "artifact_sha256": {
+    "pin-rounding-fuzzy.patch": "fa171b887ae330e669da72362683dc99503a6a9cbffe838db0d9c89b8a9c21d7",
+    "Module.log": "b85ecdd8b5315958f4ea93f7b6a281d7ca9cfec72a7c89c902ba8fbcf252e160",
+    "ImportCheck.lean": "3a8ac27a79b036f229a613a4a0fc7577581d44c157165e7226c24b0dd48852de",
+    "ImportCheck.log": "50ec2c5487c564a2554ed5e3c4fce8626133f05f9cbc637d4a4583773a62dce7",
+    "named_constituents.json": "2f0499ada11caa12643e84f3782a2299026ca36b3ee3e5add503a95472a21cbf",
+    "independent_pin_rounding_fuzzy.py": "a6be8cfca413dbc8298fcdc3bc2ebd37dba5f4bad35808edae194a9fd001faf5",
+    "independent.log": "a20e34947b915d23dfae0a85d8bb70b32af1653dfa871ac90ac1d089980a39bc",
+    "independent-O.log": "a20e34947b915d23dfae0a85d8bb70b32af1653dfa871ac90ac1d089980a39bc",
+    "pin-rounding-fuzzy-review.md": "68535a3c4a68a8ec2dc417175732b691f0a17f5f32847ea9a5a561df3ea77ce4",
+    "replay_cycle53.py": "effb3d2f5fd838920ff3ee3afff7eadf746404c0f985611f56261de105f106c1",
+    "review-provenance.json": "ce1135d9c1567b8bb385812fa0a75cb6975670c91693cc5427146bd5ca6fa389",
+    "companion-reviewed-scope.json": "b454125e6bd2f5b778ff87abb7293faf5fcc0105f55ae62c9c1c317ebb0141ca",
+    "companion-reviewed-source.patch": "1868c74e9246857234a33771f0581891ad8f4adde41063cc06d4cc2833469438"
+  }
+}

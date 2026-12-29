@@ -21,7 +21,7 @@ The seam factor is unitary; there is no assertion it commutes with \(R\) or \(P\
        (N^3-2N+1)\|A^{d-1}\|
        \le (N^3-2N+1)\exp(-c_0 N^{-2/3}\lfloor(d-1)/2\rfloor),             \tag{1}
 \]
-where the actual critical norm gap gives fixed \(c_0>0\). This estimate is independent of the seam lengths.
+where the actual critical norm gap gives fixed \(c_0>0\). This estimate is independent of the lengths of the two unmarked seams, with no restriction on their offset records.
 
 The full raw signed marker adds one scalar contribution, exactly from the original identically zero full offset record. To *exclude an identically zero repeated subrecord itself*, with the seams still free, subtract its actual marked contribution, which equals one scalar plus the centered trace
 \[

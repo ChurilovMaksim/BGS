@@ -30,4 +30,4 @@ The fixed factors contribute 1+35·1_{5|m} to each trace. For the degree-five br
 \]
 uniformly in a. Each square root separately is ≤4√20<18, hence the difference of V is <10^{-72}, uniform in a and after Haar averaging. The stated intervals strictly enclose the certified bare intervals with this extra error. The proof does not set the kick to zero in the physical model.
 
-Replay: python3 literal_N41_clark.py, standard library only. Native model source: record/remaining_breakthrough_task_20261021.md, §1; positivity readout: the companion (C3). No determinant normalization ambiguity or phase choice for the physical zero port is used.
+Replay from the repository root: `python3 computations/verification/literal_N41_clark.py` (standard library only). Native model source: record/remaining_breakthrough_task_20261021.md, §1; positivity readout: the companion (C3). No determinant normalization ambiguity or phase choice for the physical zero port is used.

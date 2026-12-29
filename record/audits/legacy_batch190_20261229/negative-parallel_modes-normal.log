@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle60/negative.py", line 6, in <module>
+    if m=='parallel_modes':ck(1*0-0*2!=0)
+                           ^^^^^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle60/negative.py", line 4, in ck
+    if not v:raise ArithmeticError('adverse mutant rejected: '+sys.argv[1])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: adverse mutant rejected: parallel_modes

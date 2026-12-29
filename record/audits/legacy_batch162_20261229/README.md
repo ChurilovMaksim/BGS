@@ -1,0 +1,2 @@
+# Portable TRACE1993–1994 review
+Run python independent.py and python -O independent.py and compare outputs. Registered verifiers listed in source-scope-hashes.json run at exact repository root, normal pass, optimized reject. Compile each lean/*Finite.lean with Lean 4.33.1, then LEAN_PATH="$PWD" lean ImportCheck.lean. Validate contents with sha256sum -c SHA256SUMS. Root recomputes final integrated source snapshots; no repo edits.

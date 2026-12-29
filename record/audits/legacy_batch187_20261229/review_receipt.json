@@ -1,0 +1,34 @@
+{
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "claims": [
+    {
+      "audit": "record/audits/legacy_batch187_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch187_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-2049",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_additional_constituents": [
+        "formalization/Bgs/NativeOrderZeroSublinearChordFinite.lean"
+      ],
+      "lean_constituent": "formalization/Bgs/NativeQuantumExactCharacterGapFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 11 named declarations across both claims; standard axioms or none)",
+      "registered_state": "proved",
+      "scope": "For all odd N tending to infinity and every fixed balanced degree, all actual one-step exact total-character blocks have uniform positive norm deficit on permutation complement, including zero and arbitrarily shrinking centers. Exact reduced opposite-sign pair density, bounded-label trace-class limit, uniform scaled sine Egorov across full sublinear chord scales, dyadic slow cutoff angular invariance and exact pair stripping. No explicit constant/rate, broad/coherent union gap, signed canonical evaluation or BGS."
+    },
+    {
+      "audit": "record/audits/legacy_batch187_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch187_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-2050",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_additional_constituents": [],
+      "lean_constituent": "formalization/Bgs/AllTowerFullSecularFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 11 named declarations across both claims; standard axioms or none)",
+      "registered_state": "proved",
+      "scope": "For any finite bundle of distinct tower dimensions at independently chosen nonzero real algebraic coupling, full joint secular Galois group equals product S_N over common exponential base field; collective splitting-fields linearly disjoint, exact mixed charge degree product of all multinomials. Private-wall count avoids every lower pair hyperplane; pure transposition, separated lower secular scales. Prior all-level independence at literal pin and common valuation class explicitly credited TRACE1474/75; no unrestricted scalar aggregate algebraic independence or clock-window rate."
+    }
+  ],
+  "date": "2026-12-29",
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "scope": "Independent scoped analytic/finite/Lean constituent review, TRACE2049–2050; no literal pin closure"
+}

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-v0-trace307-revisit-20261229/digit_additive_check.py", line 68, in <module>
+    ck(legal,('relative+additive input bound',r['k'],side,j,d))
+  File "/workspace/shared/bgs-editor-v0-trace307-revisit-20261229/digit_additive_check.py", line 10, in ck
+    if not x:raise ArithmeticError(msg)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: ('relative+additive input bound', 832, 'A', 0, 1.1619419898433293e-12)
+code:1

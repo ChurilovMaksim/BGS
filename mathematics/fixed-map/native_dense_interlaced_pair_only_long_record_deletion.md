@@ -1,6 +1,6 @@
 # Dense interlaced pair-only record deletion at every macroscopic clock
 
-**Companion candidate to TRACE-2063; resolves the paired-record regime left by TRACE-1893 (3)–(7) for sufficiently long block records.** Keep exactly the actual native one-body signed offset histories and scalar one-axis projectors of the primary statement. Fix a positive band \(aN\le m\le bN\) and \(0<\epsilon\le1\). Split the original chronological clock, with no change of origin, as \(m=kd+r_0\), \(k=\lfloor m/d\rfloor\), \(0\le r_0<d\), \(2\le k\). Take an arbitrary deterministic block length
+**Companion to TRACE-2063; resolves the paired-record regime left by TRACE-1893 (3)–(7) for sufficiently long block records.** Keep exactly the actual native one-body signed offset histories and scalar one-axis projectors of the primary statement. Fix a positive band \(aN\le m\le bN\) and \(0<\epsilon\le1\). Split the original chronological clock, with no change of origin, as \(m=kd+r_0\), \(k=\lfloor m/d\rfloor\), \(0\le r_0<d\), \(2\le k\). Take an arbitrary deterministic block length
 \[
                   C_\epsilon\log(2N)\le d\le m/2 .
 \]

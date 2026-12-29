@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle41/independent.py", line 86, in <module>
+    ck(cov(b0,k)==plus(cov(b,k),(delta/D*(2 if flag=='--bad-pin' else 1),Q(0))),'constant correlation surgery')
+  File "/workspace/shared/bgs-editor-fm-cycle41/independent.py", line 11, in ck
+    if not b: raise ArithmeticError(label)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: constant correlation surgery

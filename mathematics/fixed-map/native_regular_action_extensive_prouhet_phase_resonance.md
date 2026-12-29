@@ -1,8 +1,8 @@
 # Exponentially many extensively unequal native occupation profiles with arbitrarily small genuine action-phase differences
 
-**Registry:** BGS-TRACE-2065. Scoped mathematical and finite verification; integrated exact-head checks remain required.
+**Registry:** BGS-TRACE-2065. The analytic proof and finite constituent verification are distinct.
 
-**Provisional TRACE2065.** Let $N=41^n$, $U_N=e^{iN\tau A_N}M_N$ be the original passive unitary, $\tau=10^{-80}$, and write $a_i$ for the exact eigenvalues of its generator $A_N$. In an exact generator eigenbasis write $M'_{ij}$ for the actual metaplectic matrix, $P_{ij}=|M'_{ij}|^2$, and give a rooted cyclic word $\mathbf i=(i_1,\ldots,i_m)$, $i_{m+1}=i_1$, its exact stripped amplitude $W_{\mathbf i}=\prod_{t=1}^m M'_{i_t i_{t+1}}$, occupation vector $C_i(\mathbf i)$ and energy $E(C)=\sum_i C_i a_i$. Thus the physical scalar trace is exactly
+**Scope.** Let $N=41^n$, $U_N=e^{iN\tau A_N}M_N$ be the original passive unitary, $\tau=10^{-80}$, and write $a_i$ for the exact eigenvalues of its generator $A_N$. In an exact generator eigenbasis write $M'_{ij}$ for the actual metaplectic matrix, $P_{ij}=|M'_{ij}|^2$, and give a rooted cyclic word $\mathbf i=(i_1,\ldots,i_m)$, $i_{m+1}=i_1$, its exact stripped amplitude $W_{\mathbf i}=\prod_{t=1}^m M'_{i_t i_{t+1}}$, occupation vector $C_i(\mathbf i)$ and energy $E(C)=\sum_i C_i a_i$. Thus the physical scalar trace is exactly
 \[
  \operatorname{Tr}U_N^m=\sum_{\mathbf i}W_{\mathbf i}e^{iN\tau E(C(\mathbf i))}.
 \]
@@ -44,7 +44,7 @@ The integration points lie between the first and last points of the block. Appli
 \]
 There are no exact energy collisions with the source in this construction, even when individual chosen labels' arithmetic branch positions are unknown. This is the real action-lattice effect, not a p-adic approximation or a statistical averaging of the physical coupling. For every fixed $r$ the interval and constants are allowed to depend on $r$; no claim is made for growing $r$.
 
-## 3. Strong-law number of available blocks in the actual cyclic path law
+## 3. Exponential concentration of available blocks in the actual cyclic path law
 
 Partition the consecutive action sites contained in $J$ into disjoint consecutive blocks of length $d$, omitting fewer than $d$ sites at the end. There are $L_N\asymp_r N$ blocks. On each, let $q^-$ be the zero-one occupancy pattern equal to one at negative signs of $q$ and zero at positive signs; let $q^+$ be the complementary pattern. A block is eligible at a source if its actual occupation vector there is exactly $q^-$. Disjoint action blocks consist of distinct actual generator labels by §1.
 

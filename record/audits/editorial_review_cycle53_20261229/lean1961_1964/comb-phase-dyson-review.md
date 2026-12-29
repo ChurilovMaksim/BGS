@@ -1,0 +1,10 @@
+# Finite constituent proof extension, TRACE1961–1964
+
+The 34 named declarations extend the existing finite formalization, and have independently matched exact source hashes. They are **constituents only**, not full formalizations of the four native claims.
+
+- TRACE1961: actual Schur-centered rectangular factorization and rank, invertible stationary elimination and exterior phase scattering; finite nested-grid count recurrence and exact denominator-cleared stationary normalization. No finite-rank spectral comparison limit or actual native asymptotic nonvanishing is certified.
+- TRACE1962: arbitrary fixed finite shores, explicit inverse character law, complete displacement Fourier transform; invertible retained-root rebase, mask/collision/weighted-bin/localized counting and conditional normalization finite bounds. No hard-grid principal-phase limit, pressure asymptotic or native adaptive signed TV convergence is certified.
+- TRACE1963: finite intensity Gram, normalization/covariance/PSD, zero-row derivative cancellation, antisymmetric weighted drift, finite weighted discrepancy and score inequalities. No phase Brownian stochastic differential equation, time evolution, density regularity or convergence is proved here.
+- TRACE1964: exact sign-charge invariance/split, independent sign-group factorial count, singleton fixed endpoint, character action on supplied fixed vectors, direct-product ring nested brackets and Fourier stripe determinant. No identification of native invariant span, continuum calendar spectral gap, or entire mixed affine collective theorem is claimed.
+
+Independent controls use exact integer/rational matrix arithmetic, exact Gaussian integer Fourier sums, signed permutation enumeration and hostile altered identities, normal and optimized Python byte-identical. They are tested examples, not substitutes for Lean proofs or analytic source review. The pinned module and its separate import compile without warnings, with only the ordinary axioms named in the receipt. No change to main, registry promotion, or literal BGS closure.

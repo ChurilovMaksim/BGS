@@ -1,0 +1,9 @@
+# Finite constituent extension TRACE1985–1988
+
+22 named finite declarations, exact baseline/source hashes pinned to root/V0 sealed receipts. TRACE1986 updated critical spectator clarification is reconstructed from exact cycle53 worktree delta, independently reviewed as antecedent by root53. That diff is provenance-only, not a proposed reapplication.
+- TRACE1985: exact sum-monitor winding equivalence, two-torsion intersection, full finite unit chirp Gauss-square expansion and radical bound under supplied orthogonality/cardinality, exact two-pedestal signed seam trace. No native chirp polarization identification, primitive removal asymptotic or algebraic nonattainment theorem.
+- TRACE1986: actual noncommutative first echo factorization and quotient generator (Leibniz algebra under supplied inverses/covariance), central scalar cancellation. No Egorov, right-generator differentiability, critical native gap or arbitrary spectator analytic estimate.
+- TRACE1987: noncommuting matrix second moment with supplied covariance, exact polynomial insertion sum, cyclic trace, fourth-order eigenbasis weighted square inequality/defect, scalar centering budget. No all-order Gaussian integration by parts or Schatten estimates, eigenangle matching, native transport law or unconditional source moment cap.
+- TRACE1988: exact correctly ordered accessible reversed echo three-factor Leibniz algebra, determinant Weyl cocycle and star orientation, arbitrary distinct successive scalar Fourier shifts, nonzero stripe all orders, exact integer ceil calibration. No smooth rotation-algebra propagation or uniform supercritical native gap.
+
+Exact independent rational noncommuting matrix and cyclotomic chirp controls, normal and optimized Python identical. No fixed-pin or full native asymptotic formalization. No main edits.

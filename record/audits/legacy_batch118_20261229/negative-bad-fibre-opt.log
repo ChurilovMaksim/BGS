@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle43/independent.py", line 52, in <module>
+    ck(rhs==(ex*(2 if fl=='--bad-fibre' else 1),Q(0)),'exact conditional correlation energy')
+  File "/workspace/shared/bgs-editor-fm-cycle43/independent.py", line 10, in ck
+    if not b:raise ArithmeticError(s)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: exact conditional correlation energy

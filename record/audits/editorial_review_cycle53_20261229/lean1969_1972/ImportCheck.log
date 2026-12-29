@@ -1,0 +1,149 @@
+Bgs.AffinityOverlapCyclicFoldConstituents.translated_root_average.{u_1} {I : Type u_1} [Fintype I] (p : Equiv.Perm I)
+  (f : I → ℝ) : ∑ i, f (p i) = ∑ i, f i
+'Bgs.AffinityOverlapCyclicFoldConstituents.translated_root_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.AffinityOverlapCyclicFoldConstituents.orbit_log_sum.{u_1} {I : Type u_1} [Fintype I] (p : ℕ → Equiv.Perm I)
+  (f : I → ℝ) (m : ℕ) : ∑ i, ∑ j ∈ Finset.range m, f ((p j) i) = ↑m * ∑ i, f i
+'Bgs.AffinityOverlapCyclicFoldConstituents.orbit_log_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.AffinityOverlapCyclicFoldConstituents.weighted_exceptional_count.{u_1} {I : Type u_1} [Fintype I] [DecidableEq I]
+  (W E : I → ℝ) (w t q B : ℝ) (hw : 0 ≤ w) (ht : 0 < t) (hW : ∀ (i : I), w ≤ W i)
+  (h : ∑ i, W i ^ 2 * max (E i - q) 0 ^ 2 ≤ B) : ↑{i | q + t < E i}.card * w ^ 2 * t ^ 2 ≤ B
+'Bgs.AffinityOverlapCyclicFoldConstituents.weighted_exceptional_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.AffinityOverlapCyclicFoldConstituents.arbitrary_library_budget.{u_1} {I : Type u_1} (S : Finset I) (W E : I → ℝ)
+  (w q : ℝ) (hw : 0 ≤ w) (hW : ∀ i ∈ S, w ≤ W i) :
+  w ^ 2 * (∑ i ∈ S, max (E i - q) 0) ^ 2 ≤ ↑S.card * ∑ i ∈ S, W i ^ 2 * max (E i - q) 0 ^ 2
+'Bgs.AffinityOverlapCyclicFoldConstituents.arbitrary_library_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.AffinityOverlapCyclicFoldConstituents.weighted_library_cauchy.{u_1} {I : Type u_1} (S : Finset I) (W E : I → ℝ)
+  (q : ℝ) : (∑ i ∈ S, W i * max (E i - q) 0) ^ 2 ≤ ↑S.card * ∑ i ∈ S, W i ^ 2 * max (E i - q) 0 ^ 2
+'Bgs.AffinityOverlapCyclicFoldConstituents.weighted_library_cauchy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.AffinityOverlapCyclicFoldConstituents.annihilator_quadratic_scale (a b x y : ℤ) (h : a * a - 2 * b * b = 1) :
+  2 * ((a - 1) * x + b * y) ^ 2 - (2 * b * x + (a - 1) * y) ^ 2 = (2 - 2 * a) * (2 * x * x - y * y)
+'Bgs.AffinityOverlapCyclicFoldConstituents.annihilator_quadratic_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.AffinityOverlapCyclicFoldConstituents.pell_power_multiply (a b c d : ℤ) (h : a * a - 2 * b * b = 1)
+  (h' : c * c - 2 * d * d = 1) : (a * c + 2 * b * d) ^ 2 - 2 * (a * d + b * c) ^ 2 = 1
+'Bgs.AffinityOverlapCyclicFoldConstituents.pell_power_multiply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.AffinityOverlapCyclicFoldConstituents.quadratic_frequency_floor (x y D q : ℤ) (hD : 0 ≤ D) (hq : q ≠ 0)
+  (h : 2 * x * x - y * y = -D * q) : D ≤ 2 * (x * x + y * y)
+'Bgs.AffinityOverlapCyclicFoldConstituents.quadratic_frequency_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.AffinityOverlapCyclicFoldConstituents.overlap_fourier.{u_1, u_2} {I : Type u_1} {A : Type u_2} [Fintype I]
+  [Fintype A] (p : I → A → ℝ) (z : A → ℂ) :
+  ∑ a, ∑ b, (∑ i, ↑(p i a) * ↑(p i b)) * (z a * star (z b)) = ∑ i, (∑ a, ↑(p i a) * z a) * star (∑ b, ↑(p i b) * z b)
+'Bgs.AffinityOverlapCyclicFoldConstituents.overlap_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.AffinityOverlapCyclicFoldConstituents.overlap_total_mass.{u_1, u_2} {I : Type u_1} {A : Type u_2} [Fintype I]
+  [Fintype A] (p : I → A → ℝ) (h : ∀ (i : I), ∑ a, p i a = 1) : ∑ a, ∑ b, ∑ i, p i a * p i b = ↑(Fintype.card I)
+'Bgs.AffinityOverlapCyclicFoldConstituents.overlap_total_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.AffinityOverlapCyclicFoldConstituents.diagonal_return_trace_bound.{u_1} {I : Type u_1} [Fintype I] (a : I → ℂ) :
+  ‖∑ i, a i‖ ^ 2 ≤ ↑(Fintype.card I) * ∑ i, ‖a i‖ ^ 2
+'Bgs.AffinityOverlapCyclicFoldConstituents.diagonal_return_trace_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.AffinityOverlapCyclicFoldConstituents.translated_positive_return.{u_1} {I : Type u_1} (s : Finset I) (w T c : I → ℝ)
+  (hw : ∀ i ∈ s, 0 ≤ w i) (hT : ∀ i ∈ s, 0 ≤ T i) (hc : ∀ i ∈ s, c i ≤ 1) :
+  ∑ i ∈ s, w i * T i * c i ≤ ∑ i ∈ s, w i * T i
+'Bgs.AffinityOverlapCyclicFoldConstituents.translated_positive_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.AffinityOverlapCyclicFoldConstituents.fejer_middle_block.{u_1} {I : Type u_1} (s t : Finset I) (w T : I → ℝ)
+  (hst : s ⊆ t) (hw : ∀ i ∈ t, 0 ≤ w i) (hT : ∀ i ∈ t, 0 ≤ T i) (hhalf : ∀ i ∈ s, 1 / 2 ≤ w i) (B : ℝ)
+  (hB : ∑ i ∈ t, w i * T i ≤ B) : ∑ i ∈ s, T i ≤ 2 * B
+'Bgs.AffinityOverlapCyclicFoldConstituents.fejer_middle_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.AffinityOverlapCyclicFoldConstituents.cluster_weighted_floor.{u_1, u_2, u_3} {I : Type u_1} {A : Type u_2}
+  [Fintype I] [Fintype A] {J : Type u_3} [Fintype J] [DecidableEq J] (cluster : A → J) (p : I → A → ℝ)
+  (h : ∀ (i : I), ∑ a, p i a = 1) :
+  ↑(Fintype.card I) ≤ ↑(Fintype.card J) * ∑ i, ∑ j, (∑ a with cluster a = j, p i a) ^ 2
+'Bgs.AffinityOverlapCyclicFoldConstituents.cluster_weighted_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.AffinityOverlapCyclicFoldConstituents.weighted_row_containment.{u_1, u_2, u_3} {I : Type u_1} {J : Type u_2}
+  [Fintype I] [Fintype J] {R : Type u_3} [CommRing R] (A : J → I → R) (b l : J → R) (ε x : I → R)
+  (hA : ∀ (j : J), ∑ i, A j i * x i = b j) (hl : ∀ (i : I), ∑ j, l j * A j i = ε i) : ∑ i, ε i * x i = ∑ j, l j * b j
+'Bgs.AffinityOverlapCyclicFoldConstituents.weighted_row_containment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.AffinityOverlapCyclicFoldConstituents.atom_constant_zero.{u_1, u_2, u_3} {I : Type u_1} {J : Type u_2} [Fintype I]
+  [Fintype J] {R : Type u_3} [CommRing R] [DecidableEq J] (a : I → J) (w : J → R) (x : I → R)
+  (h : ∀ (j : J), ∑ i with a i = j, x i = 0) : ∑ i, w (a i) * x i = 0
+'Bgs.AffinityOverlapCyclicFoldConstituents.atom_constant_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.AffinityOverlapCyclicFoldConstituents.low_layer_radial_cauchy.{u_1} {I : Type u_1} (s : Finset I) (c r : I → ℝ)
+  (ρ : ℝ) (hρ : 0 ≤ ρ) (hr : ∀ i ∈ s, ρ ≤ r i) (hc : ∀ i ∈ s, 0 ≤ c i) :
+  ρ ^ 2 * (∑ i ∈ s, c i) ^ 2 ≤ ↑s.card * ∑ i ∈ s, (r i * c i) ^ 2
+'Bgs.AffinityOverlapCyclicFoldConstituents.low_layer_radial_cauchy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.AffinityOverlapCyclicFoldConstituents.finite_polynomial_parseval.{u_1, u_2} {I : Type u_1} {J : Type u_2}
+  [Fintype I] [Fintype J] [DecidableEq I] (c : I → ℂ) (χ : J → I → ℂ)
+  (h : ∀ (i k : I), ∑ j, χ j i * star (χ j k) = if i = k then ↑(Fintype.card J) else 0) :
+  ∑ j, (∑ i, c i * χ j i) * star (∑ i, c i * χ j i) = ↑(Fintype.card J) * ∑ i, c i * star (c i)
+'Bgs.AffinityOverlapCyclicFoldConstituents.finite_polynomial_parseval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.AffinityOverlapCyclicFoldConstituents.affine_evolution_split.{u_1} {A : Type u_1} [AddCommGroup A] (T : A →+ A)
+  (w : ℕ → A) (q K : A) (n : ℕ) :
+  Bgs.AffinityOverlapCyclicFoldConstituents.evolve T w q K n =
+    Bgs.AffinityOverlapCyclicFoldConstituents.evolve T (fun x => 0) 0 K n +
+        Bgs.AffinityOverlapCyclicFoldConstituents.evolve T w 0 0 n -
+      Bgs.AffinityOverlapCyclicFoldConstituents.evolve T (fun x => q) 0 0 n
+'Bgs.AffinityOverlapCyclicFoldConstituents.affine_evolution_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.AffinityOverlapCyclicFoldConstituents.geometric_input_add.{u_1} {A : Type u_1} [AddCommGroup A] (T : A →+ A)
+  (q r : A) (n : ℕ) :
+  Bgs.AffinityOverlapCyclicFoldConstituents.evolve T (fun x => q + r) 0 0 n =
+    Bgs.AffinityOverlapCyclicFoldConstituents.evolve T (fun x => q) 0 0 n +
+      Bgs.AffinityOverlapCyclicFoldConstituents.evolve T (fun x => r) 0 0 n
+'Bgs.AffinityOverlapCyclicFoldConstituents.geometric_input_add' depends on axioms: [propext]
+Bgs.AffinityOverlapCyclicFoldConstituents.geometric_input_neg.{u_1} {A : Type u_1} [AddCommGroup A] (T : A →+ A) (q : A)
+  (n : ℕ) :
+  Bgs.AffinityOverlapCyclicFoldConstituents.evolve T (fun x => -q) 0 0 n =
+    -Bgs.AffinityOverlapCyclicFoldConstituents.evolve T (fun x => q) 0 0 n
+'Bgs.AffinityOverlapCyclicFoldConstituents.geometric_input_neg' depends on axioms: [propext]
+Bgs.AffinityOverlapCyclicFoldConstituents.geometric_power_difference.{u_1} {A : Type u_1} [AddCommGroup A] (T : A →+ A)
+  (K : A) (n : ℕ) :
+  Bgs.AffinityOverlapCyclicFoldConstituents.evolve T (fun x => 0) 0 K n - K =
+    Bgs.AffinityOverlapCyclicFoldConstituents.evolve T (fun x => T K - K) 0 0 n
+'Bgs.AffinityOverlapCyclicFoldConstituents.geometric_power_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.AffinityOverlapCyclicFoldConstituents.cyclic_fold_iff.{u_1} {A : Type u_1} [AddCommGroup A] (T : A →+ A) (w : ℕ → A)
+  (n : ℕ) :
+  (∃ q,
+      Bgs.AffinityOverlapCyclicFoldConstituents.evolve T w 0 0 n =
+        Bgs.AffinityOverlapCyclicFoldConstituents.evolve T (fun x => q) 0 0 n) ↔
+    ∃ q K, Bgs.AffinityOverlapCyclicFoldConstituents.evolve T w q K n = K
+'Bgs.AffinityOverlapCyclicFoldConstituents.cyclic_fold_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.AffinityOverlapCyclicFoldConstituents.seam_offset_difference.{u_1} {A : Type u_1} [AddCommGroup A] (a b c d : A)
+  (h : b - a = d - c) : b - d = a - c
+'Bgs.AffinityOverlapCyclicFoldConstituents.seam_offset_difference' depends on axioms: [propext]
+Bgs.AffinityOverlapCyclicFoldConstituents.transported_difference.{u_1} {A : Type u_1} [AddCommGroup A] (T : A →+ A)
+  (u v a b r : A) (h : v - u = r) : T v + b - (T u + a) = T r + (b - a)
+'Bgs.AffinityOverlapCyclicFoldConstituents.transported_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.AffinityOverlapCyclicFoldConstituents.cyclic_difference_sum.{u_1, u_2} {A : Type u_1} [AddCommGroup A]
+  {I : Type u_2} [Fintype I] (p : Equiv.Perm I) (K : I → A) : ∑ i, (K (p i) - K i) = 0
+'Bgs.AffinityOverlapCyclicFoldConstituents.cyclic_difference_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.AffinityOverlapCyclicFoldConstituents.center_transport.{u_1} {A : Type u_1} [AddCommGroup A] (T : A →+ A)
+  (d₁ d₂ n₁ n₂ r : A) : T d₂ + n₂ - (T d₁ + n₁) - (T r + n₂ - n₁) = T (d₂ - d₁ - r)
+'Bgs.AffinityOverlapCyclicFoldConstituents.center_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0

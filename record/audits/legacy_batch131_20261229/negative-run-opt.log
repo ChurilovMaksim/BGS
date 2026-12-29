@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle46/independent.py", line 42, in <module>
+    bits=(1,1,1,1);req(countstart(bits,3)==1,'bad_all_ones_start')
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle46/independent.py", line 10, in req
+    if not x:raise ArithmeticError(k)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: bad_all_ones_start

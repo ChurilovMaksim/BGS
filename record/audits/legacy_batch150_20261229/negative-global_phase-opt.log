@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle50/negative.py", line 17, in <module>
+    z=(1,-1); ck(sum(abs(x) for x in z)==0)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle50/negative.py", line 5, in ck
+    if not cond:raise ArithmeticError(sys.argv[1]+' rejected')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: global_phase rejected

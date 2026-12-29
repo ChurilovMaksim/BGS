@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle58/negative.py", line 10, in <module>
+    L=h=7;ell=L//gcd(L,h*h);demand(L*ell**2==L**3)
+                            ^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle58/negative.py", line 6, in demand
+    if not q:raise ArithmeticError('counterexample to '+sys.argv[1])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: counterexample to wrong_block_component

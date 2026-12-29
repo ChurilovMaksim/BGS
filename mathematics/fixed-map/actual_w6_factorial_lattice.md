@@ -3,7 +3,7 @@
 **Registry:** BGS-TRACE-1879. Independent scoped mathematical review and finite controls are separate. Mandatory integrated-head checks remain required.
 
 
-**Proposed claim TRACE-1879.** Keep the literal map, the zero character, the prescribed coupling and the tower of sufficiently large \(N=41^n\). One common origin \(x\) on the circle of unfolded circumference \(N\) has measure \(dx/N\). Distinct labels below are **geometric primitive orbits**, not roots, eigenvalues, time slots, or independent random phases. The full physical W6 orbit traces, including all their repetitions, occur in every factor. Nothing here determines the values of the off-lattice count characteristic function, a fourth-moment upper bound, the pinned form factor, or the Sine₂ law.
+**Exact factorial product and lattice law.** Keep the literal map, the zero character, the prescribed coupling and the tower of sufficiently large \(N=41^n\). One common origin \(x\) on the circle of unfolded circumference \(N\) has measure \(dx/N\). Distinct labels below are **geometric primitive orbits**, not roots, eigenvalues, time slots, or independent random phases. The full physical W6 orbit traces, including all their repetitions, occur in every factor. Nothing here determines the values of the general off-lattice fixed-window count characteristic function, a fourth-moment upper bound, the pinned form factor, or the Sine₂ law.
 
 Let \(I_j\) be a finite list of circular intervals of lengths \(L_j\le N\), with arbitrary locations, including overlaps or repeated endpoints. Let \(C_j(x)=\sum_\ell1_{I_j}(u_\ell-x)\) be the actual sharp count, where \(p_m=\operatorname{Tr}U_N^m=\sum_\ell e^{2\pi i m u_\ell/N}\). Write \(C_{j,a}\) for its smoothing with the two-radius multiplier \(h_m=2e^{-am/N}-e^{-2am/N}\) and put \(X_j=C_{j,a}-L_j\). Define
 \[
@@ -22,7 +22,7 @@ Fix \(a>0\), without *any* relation between \(a\) and \(N\). Put \(L(t)=\sum_j|t
  \exp\{t\cdot X(x)-\tfrac12t^{\mathsf T}\Sigma t+R_N(t,x)\},
  \qquad |R_N|\le C\eta_N(t). \tag{1}
 \]
-The covariance and remainder in (1) use the actual W6 sector throughout, not a conditionally matched auxiliary operator. The error is logarithmic/relative, not an absolute error for the exponentially large unnormalized product.
+The reference Gram form and remainder in (1) arise from the actual W6 terms, not a conditionally matched auxiliary operator. The reference form is not the covariance of physical counts. The error is logarithmic/relative, not an absolute error for the exponentially large unnormalized product.
 
 For real \(u\) put \(\mathcal Q(u,x)=e^{-u^{\mathsf T}\Sigma u/2}\mathcal F_{N,a}(iu,x)\). If \(v=2\pi k,\ k\in\mathbb Z^s\), and both \(L(u)\) and \(L(u+v)\) are at most \(cN\), then for \(0<a\le N\)
 \[
@@ -70,7 +70,7 @@ For an individual interval indicator, away from its endpoints \(E_j\), its convo
 \[
  \|e^{iv\cdot(C_a-C)}-1\|_1\le C a\sum_j\min(|v_j|,|v_j|^{1/3}).
 \]
-When \(v=2\pi k\), \(e^{iv\cdot C}=1\) identically modulo null endpoint choices; hence \(e^{iv\cdot X}\) differs from the deterministic phase in (2) by precisely the preceding bound. From (1) the quotient of the two \(\mathcal Q\)'s is \(e^{iv\cdot X+R(i(u+v))-R(iu)}\). The separate bound \(|e^z-1|\le e^{|z|}-1\) proves (2). Note the **minus** sign on the length and the **minus** Wick normalization in \(\mathcal Q\). A noninteger frequency cannot in general be evaluated, even for an arbitrary finite sharp spectrum: for half-integer \(k\) the parity of the count can vary on positive-measure sets.
+When \(v=2\pi k\), \(e^{iv\cdot C}=1\) identically modulo null endpoint choices; hence \(e^{iv\cdot X}\) differs from the deterministic phase in (2) by precisely the preceding bound. From (1) the quotient of the two \(\mathcal Q\)'s is \(e^{iv\cdot X+R(i(u+v))-R(iu)}\). The separate bound \(|e^z-1|\le e^{|z|}-1\) proves (2). Note the **minus** sign on the length and the **minus** Wick normalization in \(\mathcal Q\). A noninteger frequency in a fixed window cannot in general be evaluated solely from count quantization: for half-integer \(k\) the parity of the count can vary on positive-measure sets.
 
 ## 4. Optional moving-endpoint covariance
 

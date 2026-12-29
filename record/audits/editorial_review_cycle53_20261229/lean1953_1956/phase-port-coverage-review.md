@@ -1,0 +1,11 @@
+# TRACE1953–1956 finite phase, port, Hamming and coverage constituents
+
+TRACE1953 and exact DLR/charge companion: actual finite RMS transport Cauchy, complete generator visit-charge count/linear pairing/complex phase multiplication, scalar shift cancellation, diagonal covariance weighted quadratic, low-charge squared budget and actual common-sample integer count-vector mismatch probability bound. No eigenbranch transport theorem, native diffusion/local limit, Gibbs DLR residual vanishing or full spectral stability is encoded.
+
+TRACE1954: actual finite matrix rank-port phase is unitary, its trace and trace-square intensity follow exactly; actual fixed scalar/traceless sector product, coordinate port matrix-unit phase multiplier and zero-mean averaging, exact rank N coordinate projection and rank cap around arbitrary factors, and retained nonnegative clock inequality. The conjugation-invariant Haar-average channel decomposition and Heisenberg asymptotics are separate analytic inputs, not formalized here.
+
+TRACE1955: actual finite alternating matching subset cancellation, additive-group opposite-pair total defect and exact pointwise paired/singleton factorization, Hamming count splitting along disjoint date sets. No projected invariant Gram estimate, Cauchy coefficient convergence, signed complete raw limit or arbitrary extra mask estimate.
+
+TRACE1956 and half-density coverage companion: actual finite template-library union cap without assumed disjointness, weighted typical target mass with atypical mass counted exactly once, integration over arbitrary source probability, bad-cell fibre cardinality from injective coding and unique -I template for each pair. No native Gibbs pressure, AEP or signed complement estimate.
+
+Independent exact tests use signed records, Gaussian-integer phase products, rational centered independent moments, finite matrix phase ports, subset uniform coordinate phase averages, exact Hamming counts and true weighted union probability computations. Four explicit negative controls test unbalanced records, correlated phases, nonunit phases and overlap. The mathematical source primaries and both direct proof companions are byte-identical to sealed root and V0 review scopes and to current union. No repository edits.

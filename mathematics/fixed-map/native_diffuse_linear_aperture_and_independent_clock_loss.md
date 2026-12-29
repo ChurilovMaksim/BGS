@@ -3,7 +3,7 @@
 **Companion to BGS-TRACE-1882.** Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-**Prospective second-wave companion to TRACE1882.** Retain the literal native map and \(\mu=h_*m\), \(H_0=\log(3+2\sqrt2)\), \(\Delta=\operatorname{osc}\psi\) for the actual Gibbs potential from TRACE1819. Put \(\eta=4\Delta/H_0<10^{-68}\) at \(\tau=10^{-80}\). Let \(\Xi_{k,r}\) be the canonical relatively independent equal-sum joining defined in the preceding relative-weak-mixing proof, where \(k,r\ge2\) are fixed finite integers. All constants may depend on the fixed native map, but the fibre exponent loss \(\eta\) does not grow with \(k\) or \(r\).
+Retain the literal native map and \(\mu=h_*m\), \(H_0=\log(3+2\sqrt2)\), \(\Delta=\operatorname{osc}\psi\) for the actual Gibbs potential from TRACE1819. Put \(\eta=4\Delta/H_0<10^{-68}\) at \(\tau=10^{-80}\). Let \(\Xi_{k,r}\) be the canonical relatively independent equal-sum joining defined in the preceding relative-weak-mixing proof, where \(k,r\ge2\) are fixed finite integers. All constants may depend on the fixed native map, but the fibre exponent loss \(\eta\) does not grow with \(k\) or \(r\).
 
 ## 1. Uniform small-ball readouts of every nontrivial scalar observation
 

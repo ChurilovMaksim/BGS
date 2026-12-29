@@ -1,0 +1,246 @@
+{
+  "active_head": "54acc7e2783d7a66122d09b878277270140bc0be",
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "claims": {
+    "BGS-TRACE-2027": {
+      "active_sha256": "b0fee1745390835da3b77b4227d0f84370ebebf69359b94f301cd15b92012322",
+      "base_sha256": "b0fee1745390835da3b77b4227d0f84370ebebf69359b94f301cd15b92012322",
+      "formalization": {
+        "formalization/Bgs/StructuralPacketSignedFactorialFinite.lean": {
+          "active_sha256": "5106eab179b53da14f9a16f11b1f5c9b2f5f69720dc0c6305145170818f21268",
+          "base_sha256": "5106eab179b53da14f9a16f11b1f5c9b2f5f69720dc0c6305145170818f21268"
+        }
+      },
+      "source": "mathematics/fixed-map/native_sparse_structural_packet_full_signed_factorial_transfer.md",
+      "verifiers": {
+        "computations/verification/verify_packet_audit.py": {
+          "active_sha256": "638a735a7ffafb81ac345e96813e5124bf31dab79327e7c812ac52252d77d91b",
+          "base_sha256": "638a735a7ffafb81ac345e96813e5124bf31dab79327e7c812ac52252d77d91b"
+        },
+        "computations/verification/verify_sparse_structural_packet_full_signed_factorial_transfer.py": {
+          "active_sha256": "2089e20e8f9e358b76c797d1fc26e70534eed47d8decc3a0c0f2f23ded999b67",
+          "base_sha256": "2089e20e8f9e358b76c797d1fc26e70534eed47d8decc3a0c0f2f23ded999b67"
+        },
+        "computations/verification/verify_structural_packet_independent.py": {
+          "active_sha256": "81007730126e956b48c557d4806ce23a9ca5b97e8c20cfead250b387a75bd8fa",
+          "base_sha256": "81007730126e956b48c557d4806ce23a9ca5b97e8c20cfead250b387a75bd8fa"
+        }
+      }
+    },
+    "BGS-TRACE-2028": {
+      "active_sha256": "2da9653fbad980bd71afa278e366987edadf2972441d04d8eca4d5077853e9ab",
+      "base_sha256": "2da9653fbad980bd71afa278e366987edadf2972441d04d8eca4d5077853e9ab",
+      "formalization": {
+        "formalization/Bgs/NativeCayleyMarkedResolventFinite.lean": {
+          "active_sha256": "6aec6e20c2fcf75c82f599f083cfbbb399f3b834a0c2f2f0f08e871c897e26d3",
+          "base_sha256": "6aec6e20c2fcf75c82f599f083cfbbb399f3b834a0c2f2f0f08e871c897e26d3"
+        }
+      },
+      "source": "mathematics/fixed-map/native_fixed_cayley_marked_resolvents_and_pencil_ergodicity.md",
+      "verifiers": {
+        "computations/verification/cayley_causal_word_audit.py": {
+          "active_sha256": "8a9a5b58c640ddc2cdae1b86b0fbb80a67135d9c520e6325076ce9f350a0259a",
+          "base_sha256": "8a9a5b58c640ddc2cdae1b86b0fbb80a67135d9c520e6325076ce9f350a0259a"
+        },
+        "computations/verification/cayley_pencil_independent_countercheck.py": {
+          "active_sha256": "8f7bea3d653b8e4fe3e6729fd1192ece461188cc862efc937d0c87097038ffd2",
+          "base_sha256": "8f7bea3d653b8e4fe3e6729fd1192ece461188cc862efc937d0c87097038ffd2"
+        },
+        "computations/verification/verify_native_cayley_marked_resolvents.py": {
+          "active_sha256": "5f62abfd72bbceddaee5bb84969e8acd5f30c930df42e7c68d43bdc3671cc8c8",
+          "base_sha256": "5f62abfd72bbceddaee5bb84969e8acd5f30c930df42e7c68d43bdc3671cc8c8"
+        }
+      }
+    }
+  },
+  "dependency_closure": {
+    "BGS-TRACE-2027": {
+      "ancestor_count": 790,
+      "nonproved": []
+    },
+    "BGS-TRACE-2028": {
+      "ancestor_count": 834,
+      "nonproved": []
+    }
+  },
+  "direct_antecedents": {
+    "BGS-TRACE-2027": {
+      "BGS-TRACE-001": {
+        "active_sha256": "b626a00b6c7bcbeaea4f714838f26d2dd543853ad3f99c65074264c135d191fb",
+        "base_sha256": "b626a00b6c7bcbeaea4f714838f26d2dd543853ad3f99c65074264c135d191fb",
+        "source": "mathematics/trace-bridge/trace_to_local_statistics_bridge.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-002": {
+        "active_sha256": "b626a00b6c7bcbeaea4f714838f26d2dd543853ad3f99c65074264c135d191fb",
+        "base_sha256": "b626a00b6c7bcbeaea4f714838f26d2dd543853ad3f99c65074264c135d191fb",
+        "source": "mathematics/trace-bridge/trace_to_local_statistics_bridge.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-003": {
+        "active_sha256": "b626a00b6c7bcbeaea4f714838f26d2dd543853ad3f99c65074264c135d191fb",
+        "base_sha256": "b626a00b6c7bcbeaea4f714838f26d2dd543853ad3f99c65074264c135d191fb",
+        "source": "mathematics/trace-bridge/trace_to_local_statistics_bridge.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1132": {
+        "active_sha256": "79c2a7bb1af363cda6ac1b90a6d2968bdb54678adabf165a1b0fd14305d41fe3",
+        "base_sha256": "79c2a7bb1af363cda6ac1b90a6d2968bdb54678adabf165a1b0fd14305d41fe3",
+        "source": "mathematics/fixed-map/native_pressure_zero_action_dephasing_and_primitive_determinant.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-115": {
+        "active_sha256": "488c8ce151c4bbd76a7eab2c37dc1e9e477329f8c76ebf1b5cb8addcc1dc6861",
+        "base_sha256": "488c8ce151c4bbd76a7eab2c37dc1e9e477329f8c76ebf1b5cb8addcc1dc6861",
+        "source": "mathematics/trace-bridge/microscopic_unitary_stability_20261027.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-116": {
+        "active_sha256": "488c8ce151c4bbd76a7eab2c37dc1e9e477329f8c76ebf1b5cb8addcc1dc6861",
+        "base_sha256": "488c8ce151c4bbd76a7eab2c37dc1e9e477329f8c76ebf1b5cb8addcc1dc6861",
+        "source": "mathematics/trace-bridge/microscopic_unitary_stability_20261027.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1249": {
+        "active_sha256": "c39fd18d33c8f76f8a95fe570a56a329e1ada907193feaace8a1323a2b3633b4",
+        "base_sha256": "c39fd18d33c8f76f8a95fe570a56a329e1ada907193feaace8a1323a2b3633b4",
+        "source": "mathematics/fixed-map/native_exact_quantum_modulus_pressure_zero_bloch_transfer.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1921": {
+        "active_sha256": "2b1abbeed9d6bf24c03fab5addc7ba18ebb63a2ad1c5eca1d4cb5b5eb50037bd",
+        "base_sha256": "2b1abbeed9d6bf24c03fab5addc7ba18ebb63a2ad1c5eca1d4cb5b5eb50037bd",
+        "source": "mathematics/fixed-map/native_half_density_winding_reciprocal_barrier.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1950": {
+        "active_sha256": "2258a78ffee786d64891838bfc16772f82f18e89225e1426419668134b93bd1b",
+        "base_sha256": "2258a78ffee786d64891838bfc16772f82f18e89225e1426419668134b93bd1b",
+        "source": "mathematics/fixed-map/native_primitive_reroot_displacement_entropy_threshold.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1962": {
+        "active_sha256": "ff08e1f77ddda4bee07018c7cee6938d1e4d09ff424659cdb9393703c0ef815f",
+        "base_sha256": "ff08e1f77ddda4bee07018c7cee6938d1e4d09ff424659cdb9393703c0ef815f",
+        "source": "mathematics/fixed-map/native_equal_clock_complete_displacement_joint_phase_law.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-625": {
+        "active_sha256": "3f4db4cf19de5fc71ff00a200c10d21d38e432540e50ddf5df50afb1441ec34f",
+        "base_sha256": "3f4db4cf19de5fc71ff00a200c10d21d38e432540e50ddf5df50afb1441ec34f",
+        "source": "mathematics/fixed-map/physical_native_exact_wiener_sector_harmonics.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-768": {
+        "active_sha256": "aae9ab12f1b6b3ea63cabed4aff5d2d0e9487083b420e3428452ec3c1a65b289",
+        "base_sha256": "aae9ab12f1b6b3ea63cabed4aff5d2d0e9487083b420e3428452ec3c1a65b289",
+        "source": "mathematics/fixed-map/physical_native_negative_ap_relinked_primitive_family.md",
+        "state": "proved"
+      }
+    },
+    "BGS-TRACE-2028": {
+      "BGS-TRACE-106": {
+        "active_sha256": "55966033979227dbad73a89c64951d2383ae23db50fd6ee933f41a969d9c522d",
+        "base_sha256": "55966033979227dbad73a89c64951d2383ae23db50fd6ee933f41a969d9c522d",
+        "source": "mathematics/fixed-map/physical_kick_trace_decay.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1994": {
+        "active_sha256": "d1a9b6ef94a63ccb404e570a3b36f940f70c1819662d03a4180c9fcafcb02081",
+        "base_sha256": "d1a9b6ef94a63ccb404e570a3b36f940f70c1819662d03a4180c9fcafcb02081",
+        "source": "mathematics/fixed-map/native_bare_summed_cayley_cut_weak_cluster_stability.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2024": {
+        "active_sha256": "a7d9f7b914620e7ca73b90fbf5af7c1b93c73790e9ea50db7bb5ff152a3870b1",
+        "base_sha256": "a7d9f7b914620e7ca73b90fbf5af7c1b93c73790e9ea50db7bb5ff152a3870b1",
+        "source": "mathematics/fixed-map/native_jet_filtration_coupling_word_phase_diagram.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-993": {
+        "active_sha256": "1796a9268f513a3b3ea17083117d559816f3cdccb59a763692bea3f47671c5c7",
+        "base_sha256": "1796a9268f513a3b3ea17083117d559816f3cdccb59a763692bea3f47671c5c7",
+        "source": "mathematics/fixed-map/native_fixed_word_free_haar.md",
+        "state": "proved"
+      }
+    }
+  },
+  "proof_files": {
+    "BGS-TRACE-2027": {
+      "mathematics/fixed-map/native_equal_clock_complete_displacement_joint_phase_law.md": {
+        "active_sha256": "ff08e1f77ddda4bee07018c7cee6938d1e4d09ff424659cdb9393703c0ef815f",
+        "base_sha256": "ff08e1f77ddda4bee07018c7cee6938d1e4d09ff424659cdb9393703c0ef815f"
+      },
+      "mathematics/fixed-map/native_exact_quantum_modulus_pressure_zero_bloch_transfer.md": {
+        "active_sha256": "c39fd18d33c8f76f8a95fe570a56a329e1ada907193feaace8a1323a2b3633b4",
+        "base_sha256": "c39fd18d33c8f76f8a95fe570a56a329e1ada907193feaace8a1323a2b3633b4"
+      },
+      "mathematics/fixed-map/native_half_density_winding_reciprocal_barrier.md": {
+        "active_sha256": "2b1abbeed9d6bf24c03fab5addc7ba18ebb63a2ad1c5eca1d4cb5b5eb50037bd",
+        "base_sha256": "2b1abbeed9d6bf24c03fab5addc7ba18ebb63a2ad1c5eca1d4cb5b5eb50037bd"
+      },
+      "mathematics/fixed-map/native_pressure_zero_action_dephasing_and_primitive_determinant.md": {
+        "active_sha256": "79c2a7bb1af363cda6ac1b90a6d2968bdb54678adabf165a1b0fd14305d41fe3",
+        "base_sha256": "79c2a7bb1af363cda6ac1b90a6d2968bdb54678adabf165a1b0fd14305d41fe3"
+      },
+      "mathematics/fixed-map/native_primitive_diagonal_displacement_fourier_profile.md": {
+        "active_sha256": "16ab52a1e1546860a3c856c86228bcfa1ab856b9ce4dd3d8779345529e8f0ba0",
+        "base_sha256": "16ab52a1e1546860a3c856c86228bcfa1ab856b9ce4dd3d8779345529e8f0ba0"
+      },
+      "mathematics/fixed-map/native_primitive_reroot_displacement_entropy_threshold.md": {
+        "active_sha256": "2258a78ffee786d64891838bfc16772f82f18e89225e1426419668134b93bd1b",
+        "base_sha256": "2258a78ffee786d64891838bfc16772f82f18e89225e1426419668134b93bd1b"
+      },
+      "mathematics/fixed-map/physical_native_exact_wiener_sector_harmonics.md": {
+        "active_sha256": "3f4db4cf19de5fc71ff00a200c10d21d38e432540e50ddf5df50afb1441ec34f",
+        "base_sha256": "3f4db4cf19de5fc71ff00a200c10d21d38e432540e50ddf5df50afb1441ec34f"
+      },
+      "mathematics/fixed-map/physical_native_negative_ap_relinked_primitive_family.md": {
+        "active_sha256": "aae9ab12f1b6b3ea63cabed4aff5d2d0e9487083b420e3428452ec3c1a65b289",
+        "base_sha256": "aae9ab12f1b6b3ea63cabed4aff5d2d0e9487083b420e3428452ec3c1a65b289"
+      },
+      "mathematics/fixed-map/physical_primitive_diagonal_phase_modulus_joint_20261208.md": {
+        "active_sha256": "7310988e622304dd985a4b3a34e87a22a69143586b23a72f7424ba53b84c23c8",
+        "base_sha256": "7310988e622304dd985a4b3a34e87a22a69143586b23a72f7424ba53b84c23c8"
+      },
+      "mathematics/fixed-map/weighted_periodic_equidistribution.md": {
+        "active_sha256": "fcd2a0e67ef02b74faf31d8712c89a81f13269eea6779c44ff06b7976475ed60",
+        "base_sha256": "fcd2a0e67ef02b74faf31d8712c89a81f13269eea6779c44ff06b7976475ed60"
+      },
+      "mathematics/trace-bridge/microscopic_unitary_stability_20261027.md": {
+        "active_sha256": "488c8ce151c4bbd76a7eab2c37dc1e9e477329f8c76ebf1b5cb8addcc1dc6861",
+        "base_sha256": "488c8ce151c4bbd76a7eab2c37dc1e9e477329f8c76ebf1b5cb8addcc1dc6861"
+      },
+      "mathematics/trace-bridge/trace_to_local_statistics_bridge.md": {
+        "active_sha256": "b626a00b6c7bcbeaea4f714838f26d2dd543853ad3f99c65074264c135d191fb",
+        "base_sha256": "b626a00b6c7bcbeaea4f714838f26d2dd543853ad3f99c65074264c135d191fb"
+      },
+      "record/remaining_breakthrough_task_20261021.md": {
+        "active_sha256": "51c0e22073ce5696465b9eeb67ab8439d55915eaf6202f4853934a12baeed5dd",
+        "base_sha256": "51c0e22073ce5696465b9eeb67ab8439d55915eaf6202f4853934a12baeed5dd"
+      }
+    },
+    "BGS-TRACE-2028": {
+      "mathematics/fixed-map/native_bare_summed_cayley_cut_weak_cluster_stability.md": {
+        "active_sha256": "d1a9b6ef94a63ccb404e570a3b36f940f70c1819662d03a4180c9fcafcb02081",
+        "base_sha256": "d1a9b6ef94a63ccb404e570a3b36f940f70c1819662d03a4180c9fcafcb02081"
+      },
+      "mathematics/fixed-map/native_causal_cayley_bridge_across_coupling_jets.md": {
+        "active_sha256": "92867214cac5f1f919c18b22bce8d3e93af3c3959b5d1efea82a7b7189d20952",
+        "base_sha256": "92867214cac5f1f919c18b22bce8d3e93af3c3959b5d1efea82a7b7189d20952"
+      },
+      "mathematics/fixed-map/native_fixed_word_free_haar.md": {
+        "active_sha256": "1796a9268f513a3b3ea17083117d559816f3cdccb59a763692bea3f47671c5c7",
+        "base_sha256": "1796a9268f513a3b3ea17083117d559816f3cdccb59a763692bea3f47671c5c7"
+      },
+      "mathematics/fixed-map/native_jet_filtration_coupling_word_phase_diagram.md": {
+        "active_sha256": "a7d9f7b914620e7ca73b90fbf5af7c1b93c73790e9ea50db7bb5ff152a3870b1",
+        "base_sha256": "a7d9f7b914620e7ca73b90fbf5af7c1b93c73790e9ea50db7bb5ff152a3870b1"
+      },
+      "mathematics/fixed-map/physical_kick_trace_decay.md": {
+        "active_sha256": "55966033979227dbad73a89c64951d2383ae23db50fd6ee933f41a969d9c522d",
+        "base_sha256": "55966033979227dbad73a89c64951d2383ae23db50fd6ee933f41a969d9c522d"
+      }
+    }
+  }
+}

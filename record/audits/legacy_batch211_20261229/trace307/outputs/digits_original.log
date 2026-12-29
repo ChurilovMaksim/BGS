@@ -1,0 +1,124 @@
+{
+  "precision": 34,
+  "counts": {
+    "windows": 3120,
+    "positions": 143722,
+    "wrapped": 2,
+    "small": 110779,
+    "large": 32887,
+    "exact_zero_nonzero_float": 29
+  },
+  "max_zero_noise": 3.1554436208840472e-30,
+  "wrong_relative_count": 56,
+  "first_wrong_relative": [
+    [
+      830,
+      "A",
+      0,
+      [
+        -12667263848,
+        8957108166
+      ],
+      3.947182327610104e-11
+    ],
+    [
+      831,
+      "A",
+      0,
+      [
+        -73830224208,
+        52205852194
+      ],
+      6.772294210990832e-12
+    ],
+    [
+      832,
+      "A",
+      0,
+      [
+        -430314081400,
+        304278004998
+      ],
+      1.1619419898433293e-12
+    ],
+    [
+      843,
+      "A",
+      0,
+      [
+        12667263848,
+        -8957108166
+      ],
+      -3.947182327610104e-11
+    ],
+    [
+      844,
+      "A",
+      0,
+      [
+        73830224208,
+        -52205852194
+      ],
+      -6.772294210990832e-12
+    ],
+    [
+      845,
+      "A",
+      0,
+      [
+        430314081400,
+        -304278004998
+      ],
+      -1.1619419898433293e-12
+    ],
+    [
+      857,
+      "A",
+      0,
+      [
+        -30581480180,
+        21624372014
+      ],
+      -1.6349764532555002e-11
+    ],
+    [
+      858,
+      "A",
+      0,
+      [
+        -178241928596,
+        126036076402
+      ],
+      -2.805176110573131e-12
+    ],
+    [
+      859,
+      "A",
+      0,
+      [
+        -1038870091396,
+        734592086398
+      ],
+      -4.81292130884818e-13
+    ],
+    [
+      871,
+      "A",
+      0,
+      [
+        30581480180,
+        -21624372014
+      ],
+      1.6349764532555002e-11
+    ]
+  ],
+  "scope": "original dps34 exact integer quadratic ring validation; a nonzero reported zero must use unused KAP slack, not relative error"
+}
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-v0-trace307-revisit-20261229/digit_original_check.py", line 74, in <module>
+    ck(not wrong,'original dps34 relative twist guard failed')
+  File "/workspace/shared/bgs-editor-v0-trace307-revisit-20261229/digit_original_check.py", line 10, in ck
+    if not x:raise ArithmeticError(msg)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: original dps34 relative twist guard failed
+code:1

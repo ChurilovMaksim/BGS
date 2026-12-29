@@ -1,0 +1,48 @@
+import Bgs.NativeCoupledAutocorrelationSuperplanckFinite
+import Bgs.NativeFullPadicTraceFinite
+import Bgs.NativeMicroscopicCompletionsFinite
+import Bgs.NativePadicCyclicTraceFinite
+#check Bgs.NativeCoupledAutocorrelationSuperplanckFinite.neighborMean
+#print axioms Bgs.NativeCoupledAutocorrelationSuperplanckFinite.neighborMean
+#check Bgs.NativeCoupledAutocorrelationSuperplanckFinite.neighborSecond
+#print axioms Bgs.NativeCoupledAutocorrelationSuperplanckFinite.neighborSecond
+#check Bgs.NativeCoupledAutocorrelationSuperplanckFinite.balancedCentering
+#print axioms Bgs.NativeCoupledAutocorrelationSuperplanckFinite.balancedCentering
+#check Bgs.NativeCoupledAutocorrelationSuperplanckFinite.schurQuadratic
+#print axioms Bgs.NativeCoupledAutocorrelationSuperplanckFinite.schurQuadratic
+#check Bgs.NativeFullPadicTraceFinite.affineTraceNecessary
+#print axioms Bgs.NativeFullPadicTraceFinite.affineTraceNecessary
+#check Bgs.NativeFullPadicTraceFinite.affineTraceCoset
+#print axioms Bgs.NativeFullPadicTraceFinite.affineTraceCoset
+#check Bgs.NativeFullPadicTraceFinite.phaseCoset
+#print axioms Bgs.NativeFullPadicTraceFinite.phaseCoset
+#check Bgs.NativeFullPadicTraceFinite.productCongruence
+#print axioms Bgs.NativeFullPadicTraceFinite.productCongruence
+#check Bgs.NativeFullPadicTraceFinite.linearCongruence
+#print axioms Bgs.NativeFullPadicTraceFinite.linearCongruence
+#check Bgs.NativeFullPadicTraceFinite.positiveValuationBudget
+#print axioms Bgs.NativeFullPadicTraceFinite.positiveValuationBudget
+#check Bgs.NativeFullPadicTraceFinite.quadraticValuationBudget
+#print axioms Bgs.NativeFullPadicTraceFinite.quadraticValuationBudget
+#check Bgs.NativeFullPadicTraceFinite.secondOrderValuation
+#print axioms Bgs.NativeFullPadicTraceFinite.secondOrderValuation
+#check Bgs.NativeFullPadicTraceFinite.rationalScaleNumerator
+#print axioms Bgs.NativeFullPadicTraceFinite.rationalScaleNumerator
+#check Bgs.NativeMicroscopicCompletionsFinite.prefix_exponents
+#print axioms Bgs.NativeMicroscopicCompletionsFinite.prefix_exponents
+#check Bgs.NativeMicroscopicCompletionsFinite.centered_sum
+#print axioms Bgs.NativeMicroscopicCompletionsFinite.centered_sum
+#check Bgs.NativeMicroscopicCompletionsFinite.mean_zero
+#print axioms Bgs.NativeMicroscopicCompletionsFinite.mean_zero
+#check Bgs.NativeMicroscopicCompletionsFinite.derivative_budget
+#print axioms Bgs.NativeMicroscopicCompletionsFinite.derivative_budget
+#check Bgs.NativeMicroscopicCompletionsFinite.fitting_budget
+#print axioms Bgs.NativeMicroscopicCompletionsFinite.fitting_budget
+#check Bgs.NativePadicCyclicTraceFinite.repeatedWeight
+#print axioms Bgs.NativePadicCyclicTraceFinite.repeatedWeight
+#check Bgs.NativePadicCyclicTraceFinite.orbitValuation
+#print axioms Bgs.NativePadicCyclicTraceFinite.orbitValuation
+#check Bgs.NativePadicCyclicTraceFinite.cyclicLinearBudget
+#print axioms Bgs.NativePadicCyclicTraceFinite.cyclicLinearBudget
+#check Bgs.NativePadicCyclicTraceFinite.cyclicQuadraticBudget
+#print axioms Bgs.NativePadicCyclicTraceFinite.cyclicQuadraticBudget

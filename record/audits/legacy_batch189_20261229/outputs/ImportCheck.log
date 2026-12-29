@@ -1,0 +1,29 @@
+Bgs.NativeBoundedCardinalityMacroFinite.sumConst (A : List Int) (n : Nat) : (List.map (fun x => n) A).sum = A.length * n
+'Bgs.NativeBoundedCardinalityMacroFinite.sumConst' depends on axioms: [propext]
+Bgs.NativeBoundedCardinalityMacroFinite.diffListLength (A : List Int) :
+  (Bgs.NativeBoundedCardinalityMacroFinite.diffList A).length = A.length * A.length
+'Bgs.NativeBoundedCardinalityMacroFinite.diffListLength' depends on axioms: [propext, Quot.sound]
+Bgs.NativeBoundedCardinalityMacroFinite.cancelBase (a b center : Int) : a + center - (b + center) = a - b
+'Bgs.NativeBoundedCardinalityMacroFinite.cancelBase' depends on axioms: [propext, Quot.sound]
+Bgs.NativeBoundedCardinalityMacroFinite.differenceBound (A : List Int) (J : Nat) (h : A.length ≤ J) :
+  (Bgs.NativeBoundedCardinalityMacroFinite.diffList A).length ≤ J * J
+'Bgs.NativeBoundedCardinalityMacroFinite.differenceBound' depends on axioms: [propext, Quot.sound]
+Bgs.NativeBoundedCardinalityMacroFinite.powerBox (m a b x y : Int) (ha : -m ≤ a ∧ a ≤ m) (hb : -9 * m ≤ b ∧ b ≤ 9 * m)
+  (hx : -1 ≤ x ∧ x ≤ 1) (hy : -9 ≤ y ∧ y ≤ 9) :
+  -(m + 1) ≤ a + x ∧ a + x ≤ m + 1 ∧ -9 * (m + 1) ≤ b + y ∧ b + y ≤ 9 * (m + 1)
+'Bgs.NativeBoundedCardinalityMacroFinite.powerBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeOneAxisGapCalendarFinite.horizontal_anchor_det : 3 * -1 - -4 * 1 = 1
+'Bgs.NativeOneAxisGapCalendarFinite.horizontal_anchor_det' does not depend on any axioms
+Bgs.NativeOneAxisGapCalendarFinite.vertical_anchor_det : -2 * -1 - 3 * 1 = -1
+'Bgs.NativeOneAxisGapCalendarFinite.vertical_anchor_det' does not depend on any axioms
+Bgs.NativeOneAxisGapCalendarFinite.straighten (a b uprime v : Rat) (h : b * uprime = v - a) : a + b * uprime = v
+'Bgs.NativeOneAxisGapCalendarFinite.straighten' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeOneAxisGapCalendarFinite.twice_injective (N h x z : Int) (hN : N = 2 * h + 1) (hx : 2 * x = N * z) :
+  ∃ q, x = N * q
+'Bgs.NativeOneAxisGapCalendarFinite.twice_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeOneAxisGapCalendarFinite.four_injective (N h x z : Int) (hN : N = 2 * h + 1) (hx : 4 * x = N * z) :
+  ∃ q, x = N * q
+'Bgs.NativeOneAxisGapCalendarFinite.four_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeOneAxisGapCalendarFinite.final_scalar_pair (N h x y z u : Int) (ho : N = 2 * h + 1) (hx : 2 * x = N * z)
+  (hy : 3 * x + y = N * u) : ∃ a b, x = N * a ∧ y = N * b
+'Bgs.NativeOneAxisGapCalendarFinite.final_scalar_pair' depends on axioms: [propext, Classical.choice, Quot.sound]

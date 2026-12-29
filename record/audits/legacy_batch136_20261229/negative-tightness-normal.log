@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle47/independent.py", line 29, in <module>
+    N=101;shift=50;R=20; req(sum(abs((i+shift)%N-i)>R for i in range(N))==0,'bad_macroscopic_shift')
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle47/independent.py", line 10, in req
+    if not v:raise ArithmeticError(k)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: bad_macroscopic_shift

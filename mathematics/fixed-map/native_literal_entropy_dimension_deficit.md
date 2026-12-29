@@ -3,7 +3,7 @@
 **Companion to BGS-TRACE-1889.** Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-Separate numerical-analytic corollary, conditional on the independently audited relative-K and exact-dimension arguments. Retain the notation \(H=\log(3+2\sqrt2)\), \(\chi=h_\mu(L)\), \(\delta=H-\chi\), \(s_2=h_{\mu*\mu}(L)\), \(\delta_2=H-s_2\). The actual [collision-pressure result TRACE1307](native_signed_additive_collision_pressure_and_subcubic_aperture_rank.md) proves \(D_2^{\rm coll}=-2\mathcal P_2/H\le2s_2/H\) by its Shannon/Rényi and two-sided Bowen estimate. It also proves \(0<\mathcal P_2+H<10^{-245}\). Thus
+Numerical-analytic corollary using the independently audited relative-K and exact-dimension arguments. Retain the notation \(H=\log(3+2\sqrt2)\), \(\chi=h_\mu(L)\), \(\delta=H-\chi\), \(s_2=h_{\mu*\mu}(L)\), \(\delta_2=H-s_2\). The actual [collision-pressure result TRACE1307](native_signed_additive_collision_pressure_and_subcubic_aperture_rank.md) proves \(D_2^{\rm coll}=-2\mathcal P_2/H\le2s_2/H\) by its Shannon/Rényi and two-sided Bowen estimate. It also proves \(0<\mathcal P_2+H<10^{-245}\). Thus
 \[
   0<\delta_2<10^{-245}.
 \]

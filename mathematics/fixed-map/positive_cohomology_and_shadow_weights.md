@@ -3,7 +3,7 @@
 **Companion to BGS-TRACE-1892.** Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-**Companion to the uniform block-cost lemma and prospective local Gibbs shadow-packing theorem.** Retain exactly the hypotheses of that lemma: a mixing positive-entropy hyperbolic toral automorphism \(A\), a real Hölder potential \(\phi\) and \(P_A(-\phi)=0\). Its proof gives \(a=\min_{\nu\ {\rm invariant}}\int\phi\,d\nu>0\), and a finite integer \(t\ge1\) for which \(t^{-1}S_t\phi(x)\ge a/2\) everywhere. The following explicit cohomology identity means that no proof of the original positive-potential packing theorem needs to be changed at all.
+**Positive cohomology companion to the uniform block-cost and shadow-packing theorems.** Retain exactly the hypotheses of that lemma: a mixing positive-entropy hyperbolic toral automorphism \(A\), a real Hölder potential \(\phi\) and \(P_A(-\phi)=0\). Its proof gives \(a=\min_{\nu\ {\rm invariant}}\int\phi\,d\nu>0\), and a finite integer \(t\ge1\) for which \(t^{-1}S_t\phi(x)\ge a/2\) everywhere. The following explicit cohomology identity means that no proof of the original positive-potential packing theorem needs to be changed at all.
 
 Set
 \[

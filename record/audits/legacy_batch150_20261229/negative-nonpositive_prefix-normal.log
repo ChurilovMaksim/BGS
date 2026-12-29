@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle50/negative.py", line 23, in <module>
+    mu={-1:1};ck(sum(m*s for s,m in mu.items())>=0)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle50/negative.py", line 5, in ck
+    if not cond:raise ArithmeticError(sys.argv[1]+' rejected')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: nonpositive_prefix rejected

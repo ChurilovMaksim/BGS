@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle59/negative.py", line 15, in <module>
+    demand((2+3*1+1)%9==(0+3*1)%9)
+  File "/workspace/shared/bgs-editor-fm-cycle59/negative.py", line 6, in demand
+    if not v:raise ArithmeticError('adverse mutant rejected: '+sys.argv[1])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: adverse mutant rejected: omit_seam

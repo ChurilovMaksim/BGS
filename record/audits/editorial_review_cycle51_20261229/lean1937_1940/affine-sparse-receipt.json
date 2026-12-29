@@ -1,0 +1,245 @@
+{
+  "baseline": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "tree": "0224b03e0be658419f014e82a280ef29c4c21b38",
+  "new_path": "formalization/Bgs/AffineSparseConstituents.lean",
+  "new_sha256": "432e36a259eb42c3a5015312a21514355e313d721846aa4f20ce7c7a2f5318ab",
+  "new_bytes": 9344,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "4827215af4eed2651e933b3a4253cbfab95fec5226ac94a50aa611bb12465fc3",
+  "required_root_import": "import Bgs.AffineSparseConstituents",
+  "additional_baseline_sources": {
+    "formalization/Bgs/NativeUniformAffineCollectiveCalendarFinite.lean": "3fd8bfa0b6e3553908fbbaf75dda9cab48a4d1e9150c846ca0c8d0d233d1d0c7",
+    "formalization/Bgs/RawSignDistinctMacroblockFinite.lean": "98e7e4ac03dac96efb4b8b962b91ab8bd57b33d3eb82e601030fe3ce933a7c73",
+    "formalization/Bgs/SparseMinorizedCollectiveDesignFinite.lean": "703e2a7b90fa8af1f7f542447f926c4f9a9543afbee6a04b21fafaa21fdf5602",
+    "formalization/Bgs/StaticCharacterResolventLocalizationFinite.lean": "4efa54b37ad2922396f075a552150fdc6979f95e2dadb09ee4a0cfb8b31a1917"
+  },
+  "claim_entries": {
+    "BGS-TRACE-1937": "a4cf32324c1ceabcaef7e7a1f01b9cf7274d5b4652b4eac47f289194d52117f4",
+    "BGS-TRACE-1938": "58f297d2c08e3310b9cc573145cff9f43dd25f1a1966889f3f8b5df98db7ade7",
+    "BGS-TRACE-1939": "0ed4e0bc86b2506dc186c2c38a93bb7223af3fe67e9929f6a4f83ae826abdf09",
+    "BGS-TRACE-1940": "412bf09f847af03e4fd786681c86aa99ad6ddddb5fa97ae53ea62852f7d0a518"
+  },
+  "math_sources": {
+    "mathematics/fixed-map/static_all_distinct_character_collision_resolvent_localization.md": "5a1f6a2cb5cedee04d868a40fc81cf1ab74ffcdc609743283633449336e5a6fe",
+    "mathematics/fixed-map/native_raw_sign_distinct_macroblock_reduction.md": "1d223a51009f0d5b61a55a49d8be2a07a85f4af2557ca12fdcbce7a7ceffaf75",
+    "mathematics/fixed-map/native_uniform_affine_collective_calendar_and_linearly_conditioned_design.md": "8e961ab527bb91518a078d4316354bd16d67272aa0936c4f61eb7f24cb02874e",
+    "mathematics/fixed-map/native_sparse_minorized_collective_design.md": "f272efc6379e8dc08ac7da7f74b72bd9a7303d7916914a69dcc47c0b99f3946d"
+  },
+  "reviewed_current_sources": {
+    "mathematics/fixed-map/static_all_distinct_character_collision_resolvent_localization.md": "5a1f6a2cb5cedee04d868a40fc81cf1ab74ffcdc609743283633449336e5a6fe",
+    "mathematics/fixed-map/native_raw_sign_distinct_macroblock_reduction.md": "1d223a51009f0d5b61a55a49d8be2a07a85f4af2557ca12fdcbce7a7ceffaf75",
+    "mathematics/fixed-map/native_uniform_affine_collective_calendar_and_linearly_conditioned_design.md": "92dfb1d832938b7811b9cb45bf44f3afe27040fc4e5b483265dcd316af464199",
+    "mathematics/fixed-map/native_sparse_minorized_collective_design.md": "9819a1b61c0c696410f386791303dc63f2d3fa4b3f8cce817aae6524c2d0b651"
+  },
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.LinearAlgebra.Matrix.SchurComplement": {
+      "source_path": "Mathlib/LinearAlgebra/Matrix/SchurComplement.lean",
+      "source_sha256": "a064102c025395540240d0ca8df41b42fba25f4a874e0817ff9e3c58c1b9e43d"
+    },
+    "Mathlib.Data.Complex.Basic": {
+      "source_path": "Mathlib/Data/Complex/Basic.lean",
+      "source_sha256": "e279bd6369e83ebf6716e17a8f38c81c812020753472cac5e7ae2a501790b760"
+    },
+    "Mathlib.Algebra.BigOperators.Ring.Finset": {
+      "source_path": "Mathlib/Algebra/BigOperators/Ring/Finset.lean",
+      "source_sha256": "472cd5000412d8ec35c8b9ee919b2aeedbf0a830033a55009aad436595923809"
+    },
+    "Mathlib.Data.ZMod.Basic": {
+      "source_path": "Mathlib/Data/ZMod/Basic.lean",
+      "source_sha256": "c910cf5089e3f961c495763c0a6c9609bcb8033f500faa1e7e4f0666f7eb5f99"
+    },
+    "Mathlib.Analysis.Normed.Group.Basic": {
+      "source_path": "Mathlib/Analysis/Normed/Group/Basic.lean",
+      "source_sha256": "85d307e042cb03073a2e9160c52adbfcef85c921d2f9b17584b13597d8a5c7bc"
+    },
+    "Mathlib.Analysis.SpecialFunctions.Exp": {
+      "source_path": "Mathlib/Analysis/SpecialFunctions/Exp.lean",
+      "source_sha256": "df9c7572f9816cccc1a7f8f6b03c2e11200654c18251fc7869c69ae63c20b9a6"
+    }
+  },
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "baseline_project_config": {
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "theorem_statement_sha256": {
+    "collision_jacobi": "77f1b67f3f86041dae24bc12b30926b1b744b57c5eba09cd8bdd7d937e8e06a5",
+    "collision_block_inverse": "a251d38e90d08c11d1efeff5c7b268c0d21ca0db274f0719397c3f32ce71c1f4",
+    "subtract_common_character_term": "c22b30bc0800f3f99d479d4347dec8447be0e40a81ba845f2114263198ae01f9",
+    "signed_compose": "68513b8349e0738aa2159475f6e4e8d3794242f21654515774410cde1e248cac",
+    "signed_path": "046c3c5abeca835016789a8946ab5990cf62f1366507f3d42986257961c7ee9a",
+    "negative_closed_path": "762bc8758b70db077396bf51885471d31bf87fa90c850e9a53d3ed1759d44884",
+    "signed_equivalence_transitive": "d68d375178cea1c8c2e498dacb72a1be65d6917e2da298794e3ab655a6cbf19c",
+    "fibre_fourier_sum": "88537a3a31e3af58b97205f7c407b3c3ec4038acb652c6ce0ebd664fec20db67",
+    "surjective_dual_detect": "ab5c2b7d91bd1ce6dd39b6b612c710f09a760f80ee1316adef0b559312de2091",
+    "equal_fibre_card": "81227bb4590b75ae3ceac2ff2c120c1281b0fa6b0901f68d6e27f1b4481b3d50",
+    "soft_twirl_identity": "0a9a58eedc7df87b7fcce3781612ebe36f54c24e42eb73ace12c05f871a0abf6",
+    "soft_squared_loss": "c791e4af5e61fd14feeb124e20da10e0662278f8c3178efb01208b1b732884e1",
+    "soft_norm_gap": "aeeccb349aaa0e7b788d4741ba2674737a4310e5bc90550b35b72930203998cf",
+    "bernoulli_exp_budget": "73083423f10f23561c80e8ee86450d926a399b3dc6da9eb23985787439f4a612",
+    "bernoulli_product_budget": "1dbe35fa184b6fe5d30c81b2b904d9e7ad56d869091d4de608fa1e431105f031",
+    "conditioned_complex_error": "e061c3bf77c639989364a5d95c554a625335c62f9c3efcedf5fbd379be558e53"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.AffineSparseConstituents.collision_jacobi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffineSparseConstituents.collision_block_inverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffineSparseConstituents.subtract_common_character_term": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffineSparseConstituents.signed_compose": [
+      "propext"
+    ],
+    "Bgs.AffineSparseConstituents.signed_path": [
+      "propext"
+    ],
+    "Bgs.AffineSparseConstituents.negative_closed_path": [
+      "propext"
+    ],
+    "Bgs.AffineSparseConstituents.signed_equivalence_transitive": [
+      "propext"
+    ],
+    "Bgs.AffineSparseConstituents.fibre_fourier_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffineSparseConstituents.surjective_dual_detect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffineSparseConstituents.equal_fibre_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffineSparseConstituents.soft_twirl_identity": [
+      "propext"
+    ],
+    "Bgs.AffineSparseConstituents.soft_squared_loss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffineSparseConstituents.soft_norm_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffineSparseConstituents.bernoulli_exp_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffineSparseConstituents.bernoulli_product_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffineSparseConstituents.conditioned_complex_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "import_axioms": {
+    "Bgs.AffineSparseConstituents.collision_jacobi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffineSparseConstituents.collision_block_inverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffineSparseConstituents.subtract_common_character_term": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffineSparseConstituents.signed_compose": [
+      "propext"
+    ],
+    "Bgs.AffineSparseConstituents.signed_path": [
+      "propext"
+    ],
+    "Bgs.AffineSparseConstituents.negative_closed_path": [
+      "propext"
+    ],
+    "Bgs.AffineSparseConstituents.signed_equivalence_transitive": [
+      "propext"
+    ],
+    "Bgs.AffineSparseConstituents.fibre_fourier_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffineSparseConstituents.surjective_dual_detect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffineSparseConstituents.equal_fibre_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffineSparseConstituents.soft_twirl_identity": [
+      "propext"
+    ],
+    "Bgs.AffineSparseConstituents.soft_squared_loss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffineSparseConstituents.soft_norm_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffineSparseConstituents.bernoulli_exp_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffineSparseConstituents.bernoulli_product_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffineSparseConstituents.conditioned_complex_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "fresh_post_reset": true,
+  "artifact_sha256": {
+    "affine-sparse.patch": "77f949487dfd4d5b5b60e02d6213be0e0e73794f9aae6e28b4a6b874bda15d9a",
+    "Module.log": "d4ac8580dfbff14e29d65b72eff371d910a8beb20d508544bd206533eae962f2",
+    "ImportCheck.lean": "4d9a48eee6626cbe3f417fdb56568db631790429330f70bb1d4cd8c13391fb19",
+    "ImportCheck.log": "2bfc69185afc41d736e53330b8837ea7e8463142fc2f6fd35ad2e4ab80555bf2",
+    "named_constituents.json": "d1deb82c9e542523ba053e51d825e7c226e24ebc09ab0e3394e0f0969dc4c143",
+    "independent_affine_sparse.py": "a225ac750feaf59601782fd53905e385c4873b024b6970e1397f042fbd08c52a",
+    "independent.log": "8f36404607b636746dc6e367266414613e082f59b18f1ec045f13b881195928d",
+    "independent-O.log": "8f36404607b636746dc6e367266414613e082f59b18f1ec045f13b881195928d",
+    "affine-sparse-review.md": "1ca3e6e7dada92c0fc11e1a89c146588a96fbdbb831bbc448f1c99dfd42364f0",
+    "replay_cycle51.py": "e9c13fdc8e35f48137e06665974eb1a67a975f6148b89baa1c6a2b1a73df3a9f",
+    "review-provenance.json": "f7be983a084f79b7fd258f4568565b01485a03fd4f443228da337624ad924e3a",
+    "companion-reviewed-scope.json": "16af0e06bc1a3d6b3fb53d6652562f540304ee65ef817b3f593ea36b37ed197a",
+    "companion-reviewed-source.patch": "8a7c44cbd8f369535e2a337fc465a72a0b5dade23d8857f9e69198de995144d1"
+  }
+}

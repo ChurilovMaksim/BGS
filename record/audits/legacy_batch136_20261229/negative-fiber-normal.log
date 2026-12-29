@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle47/independent.py", line 17, in <module>
+    req(F(1,10)*F(1,5)>=F(1,5),'bad_uniform_fiber')
+  File "/workspace/shared/bgs-editor-fm-cycle47/independent.py", line 10, in req
+    if not v:raise ArithmeticError(k)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: bad_uniform_fiber

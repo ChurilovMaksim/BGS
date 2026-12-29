@@ -1,0 +1,26 @@
+import Bgs.NativeForcePlancherelBiasFinite
+import Bgs.NativeTwoShoreLocalCoherenceFinite
+#check Bgs.NativeForcePlancherelBiasFinite.propagatePair
+#print axioms Bgs.NativeForcePlancherelBiasFinite.propagatePair
+#check Bgs.NativeForcePlancherelBiasFinite.cycleZero
+#print axioms Bgs.NativeForcePlancherelBiasFinite.cycleZero
+#check Bgs.NativeForcePlancherelBiasFinite.wt_append
+#print axioms Bgs.NativeForcePlancherelBiasFinite.wt_append
+#check Bgs.NativeForcePlancherelBiasFinite.wt_repeat
+#print axioms Bgs.NativeForcePlancherelBiasFinite.wt_repeat
+#check Bgs.NativeForcePlancherelBiasFinite.allInteriorWeights
+#print axioms Bgs.NativeForcePlancherelBiasFinite.allInteriorWeights
+#check Bgs.NativeForcePlancherelBiasFinite.fourModNine
+#print axioms Bgs.NativeForcePlancherelBiasFinite.fourModNine
+#check Bgs.NativeForcePlancherelBiasFinite.fourEvenCollision
+#print axioms Bgs.NativeForcePlancherelBiasFinite.fourEvenCollision
+#check Bgs.NativeForcePlancherelBiasFinite.fourJointSlots
+#print axioms Bgs.NativeForcePlancherelBiasFinite.fourJointSlots
+#check BGS.NativeTwoShoreLocalCoherenceFinite.partialTraceGrade
+#print axioms BGS.NativeTwoShoreLocalCoherenceFinite.partialTraceGrade
+#check BGS.NativeTwoShoreLocalCoherenceFinite.noGradedOverlap
+#print axioms BGS.NativeTwoShoreLocalCoherenceFinite.noGradedOverlap
+#check BGS.NativeTwoShoreLocalCoherenceFinite.collarDichotomy
+#print axioms BGS.NativeTwoShoreLocalCoherenceFinite.collarDichotomy
+#check BGS.NativeTwoShoreLocalCoherenceFinite.pathCover
+#print axioms BGS.NativeTwoShoreLocalCoherenceFinite.pathCover

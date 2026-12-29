@@ -1,0 +1,621 @@
+{
+  "baseline": "a0aaeef504b186244062de381b6e85271d707827",
+  "tree": "39a6d4b309ea4beed531f378debdb9f1a517d855",
+  "new_path": "formalization/Bgs/WindingClarkConstituents.lean",
+  "new_sha256": "095f5c970f131e29d4ffba4bd3ab50bfb006db4d35e7d4eedb16d89e1908f656",
+  "new_bytes": 41936,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "01e0bba79d6418ac986e42e3a08b83dfaa609ddb6e3abe4e06112e99dc97a940",
+  "required_root_import": "import Bgs.WindingClarkConstituents",
+  "additional_baseline_sources": {
+    "formalization/Bgs/BandlimitedWindingFinite.lean": "c3a80faa1b7167beba653435f74c419de8fd6ff690eb695e7e912b34243c7968",
+    "formalization/Bgs/CountingStaircaseGuard.lean": "37dd06e7dc57dd142c964ae948881ff4a490647973213e75f27c1986aa309f85",
+    "formalization/Bgs/PrimitiveLogMatchedGuard.lean": "53628f2b960fc0f194e77f6133a674561b38a48b5b598d97a7831809ddca5a6c",
+    "formalization/Bgs/WindingVarianceFinite.lean": "e9c15f03d0a9d3113988187e9d7cae9d3c654ed4a09b2a3ec7bd8a7421e381ec"
+  },
+  "claim_entries": {
+    "BGS-TRACE-1865": "d39a2624966b4b15bd699c682f8f43418c2b5cea502006c6617e4f95b2096d49",
+    "BGS-TRACE-1866": "685c6946efb37c5f040d0a89040f93bf4fdf024ef63e030c6602e4dc3f535c29",
+    "BGS-TRACE-1867": "ff337be87773c54c34166b9edc65c1929e7a8d730bf8f0913a8a2506981b8d93",
+    "BGS-TRACE-1868": "b107cc4f30a0ad9790fa20477b81867b8710d226e302c10cb8db723b6adfd192"
+  },
+  "math_sources": {
+    "mathematics/fixed-map/winding_variance_critical_harmonic_interpolation.md": "1e8d3fb6a20de5cbf67f080ea6653c107bbb1521da84457d84c56826c8448789",
+    "mathematics/fixed-map/native_bandlimited_winding_highpass.md": "370c8be22eec8a7ba37af49644b9d6c86f3c1a739383bf6a21538df13a8b9b2a",
+    "mathematics/fixed-map/literal-counting-staircase-transport.md": "2f3bf5cb559e06d18b11b7076c36de525d99b74a38145402109a5c50e00cd435",
+    "mathematics/fixed-map/literal-primitive-log-and-clark-transfer.md": "18a4bdf8e837103b2cb1ef2d6994a1ae1ee1271976ffc5dbf02a57ea42313dfd"
+  },
+  "cycle38_reviewed_sources": {
+    "mathematics/fixed-map/winding_variance_critical_harmonic_interpolation.md": "af0b292e816a0b914aa000a7d6bb9b04b874a827dd6b0c6eb44b6c31937bd481",
+    "mathematics/fixed-map/native_bandlimited_winding_highpass.md": "2a77c55f328fde24e11296403d36798feee7752805e03021c35596d679ecaf93",
+    "mathematics/fixed-map/literal-counting-staircase-transport.md": "13a030ee71013b77ad4c26292c0d9e8829dad498ef0616e31836663cd3f52225",
+    "mathematics/fixed-map/literal-primitive-log-and-clark-transfer.md": "54c0e79d3135a3bfd02c490725caedfd06b42dddd1b74b2483209b48da001185"
+  },
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.Analysis.InnerProductSpace.SingularValues": {
+      "source_path": "Mathlib/Analysis/InnerProductSpace/SingularValues.lean",
+      "source_sha256": "ce8193fcd5d226845a71f66b8ca7ad385358916a6e0e688745410ac412ed5c81"
+    },
+    "Mathlib.Analysis.MeanInequalities": {
+      "source_path": "Mathlib/Analysis/MeanInequalities.lean",
+      "source_sha256": "aea57be3b9fba6441497656bbdf98633ab43b41ccbc6a45bde71c5d3e1e9fcdc"
+    },
+    "Mathlib.Tactic.Linarith": {
+      "source_path": "Mathlib/Tactic/Linarith.lean",
+      "source_sha256": "0581fd9f80f34d728ad628e7c1fb5a93d36cb9cb48d469fbc797869e83ebe0a6"
+    },
+    "Mathlib.Tactic.Ring": {
+      "source_path": "Mathlib/Tactic/Ring.lean",
+      "source_sha256": "d3ef5c49ebbd1108ce3f935e5ad95485e143abf02f28c027dba4bb6f3be8196e"
+    },
+    "Mathlib.Tactic.FieldSimp": {
+      "source_path": "Mathlib/Tactic/FieldSimp.lean",
+      "source_sha256": "924a11d74ca2851409f1d78284affbd60c21c9d54ac5bb4fb4676f17cbecb679"
+    }
+  },
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "baseline_project_config": {
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "theorem_statement_sha256": {
+    "cyclic_telescope": "d9c6c98c3ffa49e1d406e130efc5b32e96e2f7abc86469aa0e77f2e7751a9177",
+    "staircase_graph_primitive": "6c73beeec862466a575b70bc8d0adc7d8651f34871f193bcace156a67a1cbea0",
+    "staircase_actual_segments": "6500c4c436b87fce27c011422a4e8096891a44848cb9dcbe1037b1ef323de3df",
+    "staircase_actual_graph": "f45cb91272137770cb89910168f8b19fe1d935f99eb2330af140de6dcc7f0705",
+    "midpoint_sum": "2b935dcea5697fbfc98ca1993b7f4891c59db93f4fe332922d708630af29aaf6",
+    "centeredOffset_sum": "94aa7815787e882bdc0ca6f4f42152151ce2cbb77722c7e4156a8e0b38d371ca",
+    "jump_second": "92f3dd73659e58a07ea360afc82391e6e6b6cef9ad3e7d01ff3fff5c1514a491",
+    "jump_first": "2743bca7f7afbf26d66c192cb258f7787a89d959ed67a6cf584583b8d8ec017d",
+    "staircase_centered_first": "58996a15bb3f87fc395fb2be09c5d7e8a8ecfe09d408dab337637213161f252f",
+    "staircase_centered_second": "46016dc40b5bb7305659397a2c61c98dc266b493fbc9bd34b161a6cf8a445956",
+    "centered_clock_rigidity": "9262baae6eacf1e76115e7f06eaf132e3b7a1e980ee8a1a4647152139c7df608",
+    "log_tangent": "ccc294189763a2a39016e80b69493ab0d69f3c87a02c2c262838d01188e878b4",
+    "rms_first": "9576dba69287e29400a0fc043fd1b49531f8195746eedd3bc40fdbaead5843a1",
+    "finite_winding_interpolation": "ef7847a79acb3d35496efbd6ab3f584cfac281d93b8123d4edc3fb84f985e948",
+    "inverse_clock_moment": "cff2636f2c3d3a8e43d1e9c37632f05df005c105738e6a5668cb9cf322c4b72e",
+    "positive_bandlimited_density": "ae3e169f7a42805bffd6b6c65328d71b0c1593c8f6ec9a983b69a747245e32c2",
+    "inverse_branch_mean": "9699bd23cce992725c5839f819bb26c49871d437b198949cabe86f24d67ba37d",
+    "inverse_branch_product": "661b66c07d56b8a671567c6fe392d9ea14214e19a7d0c1fe4848d5a91d02bf68",
+    "covariance_primitive": "28745dd490bdcc0e749a1e1e58c4e12a29e9850a754c7e1fc2570bcc9e851623",
+    "reverse_lag_sum": "87675c1eac4791440363bdc54208b68847a5a6b1784baaa0395fcfc2dc52f6f1",
+    "toeplitz_covariance_sum": "609ba12fc4ec7fcc29de2f1ec81cb560e2a2dc12c642b4f4b70a8da0dc4c5cff",
+    "tail_two_legs": "e36a028ba42b994bf8a033737558cfc40df29187f56bb8c2d2326cdbacee24e7",
+    "tail_excess": "787cc06ecf8bceeb54b67d70747408b5329970b4474f9d7c7fb6c09dc4d156d2",
+    "finite_flux_center": "1e928f5e71b37121c8067c4bac8d9a4257b892044f333957d326c24532653a8c",
+    "finite_flux_tail": "0e0fb4cf57f4347d99c68d8c3398ab0eb5a2c53669b2fb184ac9112c80233803",
+    "fourth_real_part": "311d305509c28f272413eaa4f4fa49242a77d12e98f5d327da405101239f2a89",
+    "fourth_moment_comparison": "1114a01fcfdd2d1deb3886e61251ae2c6f3dc938ab637f01cc6d65bc6a9aa18b",
+    "clark_resolvent_re": "b9593b6f8e131f8f44987d5065cc3e15fa0f316a8530ca6a2be7dd96f65c5890",
+    "clark_halfplane": "ec2c7ab9c3e898b30bdec48365995a7768239788e41dd9cf3b713e42239f6bcb",
+    "weighted_clark_halfplane": "f4da2a1267f6fbfc76ed322d8f662aef5499465f55573419518250db37dde745",
+    "geometric_cap": "974b34c642eaf81db56d7c02c23142a9d80779fb2b68e222c4787808cd027c5d",
+    "power_reverse": "610ebe1dd9e217681efebd722174eedfc419a2530db7c65c4d3974d2dcaf3863",
+    "repeat_uniform_cap": "438062761247800ce647aa39f6ace2c0b416dab64aaf5f11305ce9960471b775",
+    "repeat_exponential_cap": "81afebb185910840a3f855fea7023bb9f767c0ab25596fdf3ffb6592eda44380",
+    "harmonic_convolution": "c16bb38db768db4844f41b4601da4df0953590dfdf4aecf944bf5f2e0323a848",
+    "pair_variance_identity": "a07882eb8f8c2ecee9a446c05b60b619c09e1d23e37ad51bd1c834d421daacaf",
+    "ordered_cluster_pair": "d170033c20e1201d30cf5596154a413db58a710e4c75c0c206a673f64b9467d6",
+    "finite_character_zero": "72bc08c6e2efc7e4abb9204681f0eefcc6c2d1ad4cc37950cd3f72aa008ce0f9",
+    "finite_projection_recovery": "29deaa231735e2afee7441b84a88bbd3ace5933c0a31673ee80d6cb1d6d4d483",
+    "clark_log_floor": "c5fb344412b8a21ef8a0bb5d3ed466b3c7cd64f9d8f90f59f98c37a22029e70e",
+    "phase_normsq_invariant": "ca47729e423c090e89c2ac982b3ded8c528b7e7ae2776172cd35855e827636ea",
+    "finite_matched_fourth": "de1226d5426a6fa380a34aef184893749da87b92d1be7e4f20df251dcceb384a",
+    "matched_phase_products": "3b8246df3e696445f380fa09d29d67fe15f5c9a81b86cd2ca1a1a5e5bca43cc7",
+    "clock_square_expansion": "fe633efbd1db2c463821ae366bb2eba454ab506bae22febee3c1ada7cf6dac49",
+    "bare_covariance_variance": "6bfc2e1f62f525d2b08f065b38eb82bc6b5d9559e77f4e36ea8cddf3c36169bf",
+    "digitCoeff_short": "9c51ff57ae4e1224e5a925226072eb529adf460fc6e81b1695a3454e7a872a0b",
+    "digitCoeff_long": "dd1dd5e9f51df7b38ae7859e79c0914bb88ee936697c0af872d94d1555fcba75",
+    "digit_short_square_budget": "59e25c066095cf6ad790360009e18f39a32def1b3fcaeba3ef6bef66669d6fea",
+    "digit_tail_square_budget": "46ce21f7f9878cc247b101a78c924c20fddc9f968fc6ffa4713f6066349ec44c"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.WindingClarkConstituents.cyclic_telescope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.staircase_graph_primitive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.staircase_actual_segments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.staircase_actual_graph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.midpoint_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.centeredOffset_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.jump_second": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.jump_first": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.staircase_centered_first": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.staircase_centered_second": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.centered_clock_rigidity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.log_tangent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.rms_first": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.finite_winding_interpolation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.inverse_clock_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.positive_bandlimited_density": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.inverse_branch_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.inverse_branch_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.covariance_primitive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.reverse_lag_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.toeplitz_covariance_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.tail_two_legs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.tail_excess": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.finite_flux_center": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.finite_flux_tail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.fourth_real_part": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.fourth_moment_comparison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.clark_resolvent_re": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.clark_halfplane": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.weighted_clark_halfplane": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.geometric_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.power_reverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.repeat_uniform_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.repeat_exponential_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.harmonic_convolution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.pair_variance_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.ordered_cluster_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.finite_character_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.finite_projection_recovery": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.clark_log_floor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.phase_normsq_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.finite_matched_fourth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.matched_phase_products": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.clock_square_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.bare_covariance_variance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.digitCoeff_short": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.digitCoeff_long": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.digit_short_square_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.digit_tail_square_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "import_axioms": {
+    "Bgs.WindingClarkConstituents.cyclic_telescope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.staircase_graph_primitive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.staircase_actual_segments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.staircase_actual_graph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.midpoint_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.centeredOffset_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.jump_second": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.jump_first": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.staircase_centered_first": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.staircase_centered_second": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.centered_clock_rigidity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.log_tangent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.rms_first": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.finite_winding_interpolation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.inverse_clock_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.positive_bandlimited_density": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.inverse_branch_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.inverse_branch_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.covariance_primitive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.reverse_lag_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.toeplitz_covariance_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.tail_two_legs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.tail_excess": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.finite_flux_center": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.finite_flux_tail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.fourth_real_part": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.fourth_moment_comparison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.clark_resolvent_re": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.clark_halfplane": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.weighted_clark_halfplane": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.geometric_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.power_reverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.repeat_uniform_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.repeat_exponential_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.harmonic_convolution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.pair_variance_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.ordered_cluster_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.finite_character_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.finite_projection_recovery": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.clark_log_floor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.phase_normsq_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.finite_matched_fourth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.matched_phase_products": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.clock_square_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.bare_covariance_variance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.digitCoeff_short": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.digitCoeff_long": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.digit_short_square_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WindingClarkConstituents.digit_tail_square_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "fresh_post_reset": true,
+  "artifact_sha256": {
+    "winding-clark.patch": "a757b6262eaeaaa5eebdf8517ddee152bfd828bb4135a6ff74a36d02d111a8ab",
+    "Module.log": "8c80b1007a33f6ccfc5ed64b49b8cc0ec703d0460d9a326934b9722591b5af62",
+    "ImportCheck.lean": "08ef59f099322abd2b0a6a89461a44d4cef012f6be68f66794408d356c82d17f",
+    "ImportCheck.log": "baf876cf2e0b71936e3c04754e8a4035c6fe7f78ea22250da3e956ea912a7070",
+    "named_constituents.json": "3aeb9182c5b89b26ed388a61bed3154541bdd5893e5d37b07abc9fe939c947ba",
+    "independent_winding_clark.py": "722d2a4db1bf7786dfb711839909d117b781b87e8a8b292ff2051933d4cecfc3",
+    "independent.log": "7e9aa08d4eaae801b4b0f9d1f2f87fa0b2fcdbe09a21a7c6dd7d332f69af10fa",
+    "independent-O.log": "7e9aa08d4eaae801b4b0f9d1f2f87fa0b2fcdbe09a21a7c6dd7d332f69af10fa",
+    "winding-clark-review.md": "58877f1be78b9f4287c3759ba02feb5db7a78ac72084afee1382f6156b166580",
+    "replay_cycle40.py": "1bac5c7aa8f12d8daef76ba6411dc6bdcd20d9ae507251d51402072dec5f25ce"
+  }
+}

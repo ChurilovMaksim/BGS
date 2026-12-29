@@ -1,0 +1,25 @@
+import AllTowerFullSecularFinite
+import NativeOrderZeroSublinearChordFinite
+import NativeQuantumExactCharacterGapFinite
+#check Bgs.NativeAllTowerFullSecular.privateRemains
+#print axioms Bgs.NativeAllTowerFullSecular.privateRemains
+#check Bgs.NativeAllTowerFullSecular.lowerPairsStrict
+#print axioms Bgs.NativeAllTowerFullSecular.lowerPairsStrict
+#check Bgs.NativeOrderZeroSublinearChordFinite.commutatorDifference
+#print axioms Bgs.NativeOrderZeroSublinearChordFinite.commutatorDifference
+#check Bgs.NativeOrderZeroSublinearChordFinite.squareDifference
+#print axioms Bgs.NativeOrderZeroSublinearChordFinite.squareDifference
+#check Bgs.NativeOrderZeroSublinearChordFinite.shiftedProduct
+#print axioms Bgs.NativeOrderZeroSublinearChordFinite.shiftedProduct
+#check Bgs.NativeQuantumExactCharacterGapFinite.ordinary_wrap
+#print axioms Bgs.NativeQuantumExactCharacterGapFinite.ordinary_wrap
+#check Bgs.NativeQuantumExactCharacterGapFinite.ordinary_product
+#print axioms Bgs.NativeQuantumExactCharacterGapFinite.ordinary_product
+#check Bgs.NativeQuantumExactCharacterGapFinite.geomHalf_bound
+#print axioms Bgs.NativeQuantumExactCharacterGapFinite.geomHalf_bound
+#check Bgs.NativeQuantumExactCharacterGapFinite.geomQuarter_bound
+#print axioms Bgs.NativeQuantumExactCharacterGapFinite.geomQuarter_bound
+#check Bgs.NativeQuantumExactCharacterGapFinite.partition_cancel
+#print axioms Bgs.NativeQuantumExactCharacterGapFinite.partition_cancel
+#check Bgs.NativeQuantumExactCharacterGapFinite.projected_loss
+#print axioms Bgs.NativeQuantumExactCharacterGapFinite.projected_loss

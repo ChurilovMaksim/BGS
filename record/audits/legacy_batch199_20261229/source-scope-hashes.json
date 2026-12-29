@@ -1,0 +1,156 @@
+{
+  "active_head": "54acc7e2783d7a66122d09b878277270140bc0be",
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "claims": {
+    "BGS-TRACE-2079": {
+      "active_sha256": "15045b39b4936df0b36e9fa62b47a3f76166e8f75ddec4875dc3b636158ed9bd",
+      "base_sha256": "15045b39b4936df0b36e9fa62b47a3f76166e8f75ddec4875dc3b636158ed9bd",
+      "formalization": {
+        "formalization/Bgs/NativeTwoShoreLocalCoherenceFinite.lean": {
+          "active_sha256": "fbb9903a97c1f36f64854f2f780eb86920163b55ab0130a46a8bc06aaecec6f7",
+          "base_sha256": "fbb9903a97c1f36f64854f2f780eb86920163b55ab0130a46a8bc06aaecec6f7"
+        }
+      },
+      "source": "mathematics/fixed-map/registration_trace_2079.md",
+      "verifiers": {
+        "computations/verification/verify_native_two_shore_local_coherence.py": {
+          "active_sha256": "14d0b704fbb39b1bd0f3662b08ff8c4e16629b264609a74bb764b6a68a4f5f0e",
+          "base_sha256": "14d0b704fbb39b1bd0f3662b08ff8c4e16629b264609a74bb764b6a68a4f5f0e"
+        },
+        "computations/verification/verify_two_shore_independent.py": {
+          "active_sha256": "4849664e29d655499ec7c391629da892d638462484d33ffb642a9161000e5f1e",
+          "base_sha256": "4849664e29d655499ec7c391629da892d638462484d33ffb642a9161000e5f1e"
+        }
+      }
+    },
+    "BGS-TRACE-2080": {
+      "active_sha256": "1acb1a890ee49ba43e21bb1c1e4d61491b9de745311193d3a4bb22821d0ea8b6",
+      "base_sha256": "1acb1a890ee49ba43e21bb1c1e4d61491b9de745311193d3a4bb22821d0ea8b6",
+      "formalization": {
+        "formalization/Bgs/NativeForcePlancherelBiasFinite.lean": {
+          "active_sha256": "473e03642dadd2df9ae4f3c26db7a1b280486af701ca0468808c99d2c72a6c17",
+          "base_sha256": "473e03642dadd2df9ae4f3c26db7a1b280486af701ca0468808c99d2c72a6c17"
+        }
+      },
+      "source": "mathematics/fixed-map/registration_trace_2080.md",
+      "verifiers": {
+        "computations/verification/verify_force_plancherel_bias_independent.py": {
+          "active_sha256": "d8f876337a69571fe1dbeeed487fbb5277379793b86af164297df2807fc42e72",
+          "base_sha256": "d8f876337a69571fe1dbeeed487fbb5277379793b86af164297df2807fc42e72"
+        },
+        "computations/verification/verify_native_force_bias_and_window_finite.py": {
+          "active_sha256": "2713724966faa7716adf6a9c0db292d2b43c4442b8484b2d80eba2c3f42053e1",
+          "base_sha256": "2713724966faa7716adf6a9c0db292d2b43c4442b8484b2d80eba2c3f42053e1"
+        }
+      }
+    }
+  },
+  "dependency_closure": {
+    "BGS-TRACE-2079": {
+      "ancestor_count": 817,
+      "nonproved": []
+    },
+    "BGS-TRACE-2080": {
+      "ancestor_count": 875,
+      "nonproved": []
+    }
+  },
+  "direct_antecedents": {
+    "BGS-TRACE-2079": {
+      "BGS-TRACE-1287": {
+        "active_sha256": "a878a9ff4c04d9c04bd7f5e26f93a5a946bab9c9a3a23b18a5fb49dc7ad0f9ac",
+        "base_sha256": "a878a9ff4c04d9c04bd7f5e26f93a5a946bab9c9a3a23b18a5fb49dc7ad0f9ac",
+        "source": "mathematics/fixed-map/native_translated_outer_total_band_uniform_escape.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2040": {
+        "active_sha256": "61f9705fea08a6e8cde211f44fb13daf6095bc5b2e07e1266cbd1704248f9f22",
+        "base_sha256": "61f9705fea08a6e8cde211f44fb13daf6095bc5b2e07e1266cbd1704248f9f22",
+        "source": "mathematics/fixed-map/native_all_degree_translation_group_rigidity.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2047": {
+        "active_sha256": "bb3ebf658875ee569a55f943e8e4dc30e3bacdc49d59e123b1d74c766f4fde9c",
+        "base_sha256": "bb3ebf658875ee569a55f943e8e4dc30e3bacdc49d59e123b1d74c766f4fde9c",
+        "source": "mathematics/fixed-map/native_classical_all_degree_total_character_uniform_gap.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2049": {
+        "active_sha256": "78297952a586a91b83af4b2396ee0b602fd9dce56a67ad062415b10047bf663c",
+        "base_sha256": "78297952a586a91b83af4b2396ee0b602fd9dce56a67ad062415b10047bf663c",
+        "source": "mathematics/fixed-map/native_all_degree_quantum_exact_character_permutation_complement_gap.md",
+        "state": "proved"
+      }
+    },
+    "BGS-TRACE-2080": {
+      "BGS-TRACE-2053": {
+        "active_sha256": "ef4f9167b9514ba55362b5400d61d50d52faa74f5162fa73de234bc36b63202c",
+        "base_sha256": "ef4f9167b9514ba55362b5400d61d50d52faa74f5162fa73de234bc36b63202c",
+        "source": "mathematics/fixed-map/native_one_axis_quantum_character_uniform_gap_and_logarithmic_bridge.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2064": {
+        "active_sha256": "eeab552faae619c92b17bda5f618a503b6b413d508d7698487e6267e33ccbb9a",
+        "base_sha256": "eeab552faae619c92b17bda5f618a503b6b413d508d7698487e6267e33ccbb9a",
+        "source": "mathematics/fixed-map/native_complete_clean_force_signed_cancellation.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2073": {
+        "active_sha256": "d049d6fcc4238d1573bfc566f747759e4ac02d03ca06fe65d515bb66f90c4bf7",
+        "base_sha256": "d049d6fcc4238d1573bfc566f747759e4ac02d03ca06fe65d515bb66f90c4bf7",
+        "source": "mathematics/fixed-map/registration_trace_2073.md",
+        "state": "proved"
+      }
+    }
+  },
+  "proof_dependencies": {
+    "BGS-TRACE-2079": {
+      "mathematics/fixed-map/native_all_degree_quantum_exact_character_permutation_complement_gap.md": {
+        "active_sha256": "78297952a586a91b83af4b2396ee0b602fd9dce56a67ad062415b10047bf663c",
+        "base_sha256": "78297952a586a91b83af4b2396ee0b602fd9dce56a67ad062415b10047bf663c"
+      },
+      "mathematics/fixed-map/native_all_degree_translation_group_rigidity.md": {
+        "active_sha256": "61f9705fea08a6e8cde211f44fb13daf6095bc5b2e07e1266cbd1704248f9f22",
+        "base_sha256": "61f9705fea08a6e8cde211f44fb13daf6095bc5b2e07e1266cbd1704248f9f22"
+      },
+      "mathematics/fixed-map/native_classical_all_degree_total_character_uniform_gap.md": {
+        "active_sha256": "bb3ebf658875ee569a55f943e8e4dc30e3bacdc49d59e123b1d74c766f4fde9c",
+        "base_sha256": "bb3ebf658875ee569a55f943e8e4dc30e3bacdc49d59e123b1d74c766f4fde9c"
+      },
+      "mathematics/fixed-map/native_order_zero_sublinear_chord_angular_egorov.md": {
+        "active_sha256": "986f146db790dc4f9ca7905381d7b689758bc8a79b64c22c8b68ba5386742e03",
+        "base_sha256": "986f146db790dc4f9ca7905381d7b689758bc8a79b64c22c8b68ba5386742e03"
+      },
+      "mathematics/fixed-map/native_translated_outer_total_band_uniform_escape.md": {
+        "active_sha256": "a878a9ff4c04d9c04bd7f5e26f93a5a946bab9c9a3a23b18a5fb49dc7ad0f9ac",
+        "base_sha256": "a878a9ff4c04d9c04bd7f5e26f93a5a946bab9c9a3a23b18a5fb49dc7ad0f9ac"
+      },
+      "mathematics/fixed-map/native_two_shore_local_character_coherence_rigidity.md": {
+        "active_sha256": "333472fad619639b6109d85c5453b0cc151edcdba0272842f36a13945d817c1e",
+        "base_sha256": "333472fad619639b6109d85c5453b0cc151edcdba0272842f36a13945d817c1e"
+      }
+    },
+    "BGS-TRACE-2080": {
+      "mathematics/fixed-map/native_complete_clean_force_signed_cancellation.md": {
+        "active_sha256": "eeab552faae619c92b17bda5f618a503b6b413d508d7698487e6267e33ccbb9a",
+        "base_sha256": "eeab552faae619c92b17bda5f618a503b6b413d508d7698487e6267e33ccbb9a"
+      },
+      "mathematics/fixed-map/native_cyclic_force_codes_primitive_coherence.md": {
+        "active_sha256": "767f32f589ff0fe776650f87dbb66f1b16146c51deaacf3f8e043e1a131beb26",
+        "base_sha256": "767f32f589ff0fe776650f87dbb66f1b16146c51deaacf3f8e043e1a131beb26"
+      },
+      "mathematics/fixed-map/native_force_plancherel_dual_bias_and_window_law.md": {
+        "active_sha256": "fd5b4cc11355be17011d828e50554deac8bc7312917fbc4692df5db175c65bfb",
+        "base_sha256": "fd5b4cc11355be17011d828e50554deac8bc7312917fbc4692df5db175c65bfb"
+      },
+      "mathematics/fixed-map/native_one_axis_quantum_character_uniform_gap_and_logarithmic_bridge.md": {
+        "active_sha256": "ef4f9167b9514ba55362b5400d61d50d52faa74f5162fa73de234bc36b63202c",
+        "base_sha256": "ef4f9167b9514ba55362b5400d61d50d52faa74f5162fa73de234bc36b63202c"
+      },
+      "mathematics/fixed-map/registration_trace_2073.md": {
+        "active_sha256": "d049d6fcc4238d1573bfc566f747759e4ac02d03ca06fe65d515bb66f90c4bf7",
+        "base_sha256": "d049d6fcc4238d1573bfc566f747759e4ac02d03ca06fe65d515bb66f90c4bf7"
+      }
+    }
+  }
+}

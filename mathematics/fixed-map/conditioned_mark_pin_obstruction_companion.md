@@ -3,7 +3,7 @@
 **Registry:** BGS-TRACE-1947. Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-Companion to the reviewed synthetic marked-pin information obstruction (SHA `49ab9a99e23b2895d404c7f37f89756d561160ea1bb7f5b5dc91a4bb8e7e3ee4`). This extends only its **scalar marked trace data** scope to the additional uniformly affine-conditioned and sparse-affine-conditioned moment theorems. It is not a physical realization, not an operator-valued representation or design identity for the synthetic comparator, and not a statement that the literal map fails BGS.
+Companion to the reviewed synthetic marked-pin information obstruction TRACE1945 (original archival SHA-256 `49ab9a99e23b2895d404c7f37f89756d561160ea1bb7f5b5dc91a4bb8e7e3ee4`, not the integrated source digest). This extends only its **scalar marked trace data** scope to the additional uniformly affine-conditioned and sparse-affine-conditioned moment theorems. It is not a physical realization, not an operator-valued representation or design identity for the synthetic comparator, and not a statement that the literal map fails BGS.
 
 At actual clock m∼N, on \(G=(\mathbb Z/N)^m\), keep the actual complex marked trace function \(\mathcal Z(b)\) and its synthetic overwrite \(\widetilde{\mathcal Z}\) only at the all-zero mark b=0 to any designated intensity \(a_{N,m}\in[0,N^2]\) as in the preceding note. Then both functions are bounded by N in modulus. For any fixed nonnegative p,q, write \(g_{p,q}(b)=\mathcal Z(b)^p\overline{\mathcal Z(b)}^q\) and its analogous synthetic \(\tilde g\). Their difference is exactly a function supported at b=0, of magnitude at most \(2N^{p+q}\). Therefore for **any** mark probability measure ν on this carrier and any unit-modulus character χ,
 \[
@@ -19,7 +19,7 @@ In fact the perturbation at this one point times χ(0)=1 is exact. This trivial 
   \Pr(b=0)=\prod_j\mu_j(0)\le\prod_j(1-(1-1/N)\epsilon_j)
            \le \exp[-(1-1/N)M].                            \tag{2}
 \]
-This is independent of every background ν_j. For any conditioning event F of positive probability p_F, the conditional pin probability is zero if b=0 is not in F, and otherwise at most \(p_F^{-1}\exp[-(1-1/N)M]\). This holds equally for arbitrary (including nonsurjective) affine targets, or events in the latent uniform-selector experiment: use the unconditional pin bound and the simple conditional probability quotient. In the actual sparse-affine theorem the sufficient conditions are \(S/(\log N)^3\to\infty\) and \(-\log p_F=o(S/(\log N)^2)\) for its permitted affine/event constraints. Equations (1)–(2) then bound the synthetic fixed-order scalar moment changes by
+This is independent of every background ν_j. For any conditioning event F of positive probability p_F, the conditional pin probability is zero if F excludes b=0, and in all cases at most \(p_F^{-1}\exp[-(1-1/N)M]\). This holds equally for arbitrary (including nonsurjective) affine targets, or events in the latent uniform-selector experiment: use the unconditional pin bound and the simple conditional probability quotient. In the actual sparse-affine theorem the sufficient conditions are \(S/(\log N)^3\to\infty\) and \(-\log p_F=o(S/(\log N)^2)\) for its permitted affine/event constraints. Equations (1)–(2) then bound the synthetic fixed-order scalar moment changes by
 \[
           2N^{p+q}p_F^{-1}e^{-(1-1/N)M}
                        \le e^{-c S}                         \tag{3}

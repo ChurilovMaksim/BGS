@@ -1,0 +1,381 @@
+{
+  "baseline": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "tree": "0224b03e0be658419f014e82a280ef29c4c21b38",
+  "new_path": "formalization/Bgs/StaticMaskPoleConstituents.lean",
+  "new_sha256": "b6b8cdcb8d5d55eebe5b2b676571b27694d5e4eb2d5293356b9bf28eed2d6504",
+  "new_bytes": 12319,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "4827215af4eed2651e933b3a4253cbfab95fec5226ac94a50aa611bb12465fc3",
+  "required_root_import": "import Bgs.StaticMaskPoleConstituents",
+  "additional_baseline_sources": {
+    "formalization/Bgs/EveryBalancedStaticCalendarFinite.lean": "fa7158554a119c148243e383b563312892a2dbab757662fc5713b9601e06bb85",
+    "formalization/Bgs/NativeStaticEntropyFreeRankFinite.lean": "6b3aa0e198e9b649569d38b4145920b07cdd4ac55112dbf722f033b3710a8b96",
+    "formalization/Bgs/NativeStaticSingletonTransferFinite.lean": "1e6d599de83c0c8aa2192e2dad31baa3511cc7f0408c0659475ec234724cfe92",
+    "formalization/Bgs/StaticTransposeWickPoissonFinite.lean": "45a125ec96f73587cef962066203d9af53d9208a9004c7d86dfcaa807f7a3327",
+    "mathematics/fixed-map/native_static_all_distinct_birth_death_rank_obstruction.md": "152a9df5f2fe37b8ef5c524f8c288904067596a35728b0444df264beb5cfda9a"
+  },
+  "claim_entries": {
+    "BGS-TRACE-1925": "b1c1abb221bf2e8b0029e46613dc480a54838fd1917a9e5ebae015795d024cd4",
+    "BGS-TRACE-1926": "aadf774478b713069b897bfb20cf473e3c1b4f895e3417bc5a4085aec33a6442",
+    "BGS-TRACE-1927": "cb18f6bcf4c95c1daa57d371b5a03579701b1fefa5f541f0a669fa22717d9ee5",
+    "BGS-TRACE-1928": "cfe6858ea60306e2b5d1f3c4c87473b9c4e096123e344ec097c90ac55e0a7fac"
+  },
+  "math_sources": {
+    "mathematics/fixed-map/native_static_singleton_partition_transfer_and_soft_switch_obstruction.md": "e2e86832b33579ee2d8a1a924119da55a1bb7056caedff27167361d12ec0f172",
+    "mathematics/fixed-map/native_static_entropy_free_relink_bit_union.md": "b8dd6d56c136f0302f84cefdd3ff5a2b6c97f7bd44fc6a92a5ba6c7db92df89c",
+    "mathematics/fixed-map/native_static_transpose_wick_poisson_calendar.md": "07d240b04d8700532cf5df19681166aba34c38f1ff96aeb026a1450b9c2081ed",
+    "mathematics/fixed-map/native_every_balanced_static_calendar_survival.md": "52c5e538a18b640f98880953a97c5ea8f19e3ea8c41e0d46e961ea9a1384575a"
+  },
+  "reviewed_current_sources": {
+    "mathematics/fixed-map/native_static_all_distinct_birth_death_rank_obstruction.md": "152a9df5f2fe37b8ef5c524f8c288904067596a35728b0444df264beb5cfda9a",
+    "mathematics/fixed-map/native_static_entropy_free_relink_bit_union.md": "b8dd6d56c136f0302f84cefdd3ff5a2b6c97f7bd44fc6a92a5ba6c7db92df89c",
+    "mathematics/fixed-map/native_static_singleton_partition_transfer_and_soft_switch_obstruction.md": "e2e86832b33579ee2d8a1a924119da55a1bb7056caedff27167361d12ec0f172",
+    "mathematics/fixed-map/native_static_transpose_wick_poisson_calendar.md": "07d240b04d8700532cf5df19681166aba34c38f1ff96aeb026a1450b9c2081ed",
+    "mathematics/fixed-map/native_unconditional_static_scattering_signed_positive_transfer.md": "82a8db6e6252d6738970ef35fdf998db30166c528078744ee85d27129ddbc472",
+    "mathematics/fixed-map/native_static_exterior_unistochastic_mixing.md": "22a3cc481111363b8ba2d5fd349768cfcc863ab12ebd38ca15ee2a56c488ee60",
+    "mathematics/fixed-map/native_every_balanced_static_calendar_survival.md": "52c5e538a18b640f98880953a97c5ea8f19e3ea8c41e0d46e961ea9a1384575a",
+    "mathematics/fixed-map/native_static_nonsingleton_partition_calendar_gap.md": "55b3b8205e180b4d82ea9bfb111a96f5d8bdf9d459de840ab706263a404df484",
+    "mathematics/fixed-map/native_uniform_kick_basis_markov_singular_gap_normalized_commutators.md": "f91feb04593321bdf9638a952cf3559dcc61c99eadf8939b8b4e4ac201471181",
+    "mathematics/fixed-map/native_uniform_polynomial_kick_eigenbasis_overlap_critical_rails.md": "f3d93179bc1a0593dee409f3da0a3cfa3ae8ceeb359e42fa5464d57654939ee7"
+  },
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.Analysis.InnerProductSpace.SingularValues": {
+      "source_path": "Mathlib/Analysis/InnerProductSpace/SingularValues.lean",
+      "source_sha256": "ce8193fcd5d226845a71f66b8ca7ad385358916a6e0e688745410ac412ed5c81"
+    },
+    "Mathlib.Analysis.MeanInequalities": {
+      "source_path": "Mathlib/Analysis/MeanInequalities.lean",
+      "source_sha256": "aea57be3b9fba6441497656bbdf98633ab43b41ccbc6a45bde71c5d3e1e9fcdc"
+    },
+    "Mathlib.Tactic.Linarith": {
+      "source_path": "Mathlib/Tactic/Linarith.lean",
+      "source_sha256": "0581fd9f80f34d728ad628e7c1fb5a93d36cb9cb48d469fbc797869e83ebe0a6"
+    },
+    "Mathlib.Tactic.Ring": {
+      "source_path": "Mathlib/Tactic/Ring.lean",
+      "source_sha256": "d3ef5c49ebbd1108ce3f935e5ad95485e143abf02f28c027dba4bb6f3be8196e"
+    },
+    "Mathlib.Algebra.BigOperators.Ring.Finset": {
+      "source_path": "Mathlib/Algebra/BigOperators/Ring/Finset.lean",
+      "source_sha256": "472cd5000412d8ec35c8b9ee919b2aeedbf0a830033a55009aad436595923809"
+    },
+    "Mathlib.LinearAlgebra.Matrix.Block": {
+      "source_path": "Mathlib/LinearAlgebra/Matrix/Block.lean",
+      "source_sha256": "67732b3a0aecc12968edfc5333d5da4d723f8888541427a6d833f57301599ae3"
+    }
+  },
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "baseline_project_config": {
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "theorem_statement_sha256": {
+    "endpoint_column_slice": "dd0410c2a81b9fd69793dbf898ff88df765183321534409e9e15fae77a593826",
+    "endpoint_slice_energy": "2c90567b292036c03e6156656a206985094672e7c44a6933f280e8061f14a67a",
+    "orthogonal_fibre_loss": "5c7a6a53cef4670d4d05bda8d60d3a85bd42989453653443219ad78100b0d124",
+    "slice_resolvent_bound": "aa30e882f4b51fdc517b0f9b9aac639f2704631ef46581463d8ec9e1a5acce71",
+    "orthogonal_energy": "39249b1accb88d01225d1060d250f80ab9e2b457971ebbe194a4c06ff7311b6a",
+    "orthogonal_slice_transfer": "a3e0c8dff6b00e613b492b29f8b66b25d4981cacb9f901d0b635c455debb6f6d",
+    "entry_mask_resolution": "219f33a530362737e1a380cdf033ba8597c11274bff5a0ca8aaf8d9ee0d57ee2",
+    "partition_mask_multiplication": "4df6bf890e658a68abb163f19ebd0951020f102b41113f930a627e64d05dc6ef",
+    "bitWeight_nonneg": "6d88e6cbe8dc51e69dec3029a1a7eb129dab3fce8c11326b6f03b7e521368698",
+    "bitProduct_bound": "f4834750693adf1ea77e45e38a2320fb891988a87fa621b0a047fee5728740b2",
+    "bitWeight_count": "f23b328fa054b9c39b7b4d2c982133399a07799b44554525de115bf22574ab5d",
+    "complementary_window_excess": "3404a8429d7e1a4bdad9d087e0d6ad73b74c03090693e66c2d1cf27c7b39916f",
+    "destination_mark_trace": "e5c952b148c83988a435cb43fef4e7befae4661fc2fda54aed852a5ee2d59b45",
+    "adjacent_mark_trace": "0b144c5223dee34d61657735c2cdebe54fec4500e7e90dcf4afce6935fc36a91",
+    "exact_transpose_weight": "1267bcce1fbc9268cb68a91027b4c550bce4a450f03491cbc105fa540bf49ee0",
+    "rare_indicator_weight": "6f81cd32f42da1776d526220a859c79a4023a4a9979c44e8f951288b4e78e8dd",
+    "adjacent_rare_union": "bb6b09fa72222c4659a48c98c4dc61f8e368ac6b008b2261e0e8a6c50fe297d9",
+    "unit_vector_real_loss": "015ed4f2b050abe8887008a282bba7d14171a6cf10f7f34fd6e89a69d68808ce",
+    "inverse_difference_identity": "ee699e848f826d0f11f73d613970874d7f6e2526764133310d130073a719b969",
+    "coupled_inverse_difference": "fec2364869eee70f84c449e529c1c5d762779ae3fa17767137033f918d6edad5",
+    "pole_shift_exact": "9b446409c92a112d501944df7d965c1a1f602baf56071d3721b43211d5953022",
+    "pole_shift_bound": "3bf3c3352b7ea28104cfd1a73a84aa489027eafd712ad301fa7b6715dcbb2dff",
+    "complete_bit_expansion": "0646ab30d7f120a57fcd4ee5a4889bdf5983da4c5610f6400996af239674552d",
+    "two_rare_marks": "7a1e618386f0afc23c3bfc332d806caeac5322edbad9b493b1d05dc54e98c740",
+    "marked_scalar_two_type": "32baf545b9abaee7aad7242b82a86c1c0f4be58fb0ed2816e3221d1ba09f4a82",
+    "actual_unit_vector_loss": "1a0e2e1034d277ef93edc48ffe5030eb9b987deddcfe4960858e12461a37282e",
+    "near_one_power": "63c00c7c8b60e29ee8687e0d91d3dc9c5629ce3e7dc6a88cd4ce790da8db0a77"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.StaticMaskPoleConstituents.endpoint_column_slice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.endpoint_slice_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.orthogonal_fibre_loss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.slice_resolvent_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.orthogonal_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.orthogonal_slice_transfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.entry_mask_resolution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.partition_mask_multiplication": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.bitWeight_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.bitProduct_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.bitWeight_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.complementary_window_excess": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.destination_mark_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.adjacent_mark_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.exact_transpose_weight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.rare_indicator_weight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.adjacent_rare_union": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.unit_vector_real_loss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.inverse_difference_identity": [],
+    "Bgs.StaticMaskPoleConstituents.coupled_inverse_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.pole_shift_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.pole_shift_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.complete_bit_expansion": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.two_rare_marks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.marked_scalar_two_type": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.actual_unit_vector_loss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.near_one_power": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "import_axioms": {
+    "Bgs.StaticMaskPoleConstituents.endpoint_column_slice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.endpoint_slice_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.orthogonal_fibre_loss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.slice_resolvent_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.orthogonal_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.orthogonal_slice_transfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.entry_mask_resolution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.partition_mask_multiplication": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.bitWeight_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.bitProduct_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.bitWeight_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.complementary_window_excess": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.destination_mark_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.adjacent_mark_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.exact_transpose_weight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.rare_indicator_weight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.adjacent_rare_union": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.unit_vector_real_loss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.inverse_difference_identity": [],
+    "Bgs.StaticMaskPoleConstituents.coupled_inverse_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.pole_shift_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.pole_shift_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.complete_bit_expansion": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.two_rare_marks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.marked_scalar_two_type": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.actual_unit_vector_loss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticMaskPoleConstituents.near_one_power": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "fresh_post_reset": true,
+  "artifact_sha256": {
+    "static-mask-pole.patch": "27cdaa78499fea4363483b0ea3c8ad66780c48dc4860aa943906f5183ed82073",
+    "Module.log": "8f6c2cb50a221f75b6f541de70f4bdfa6de6b5e82ccc917c77b40f349263d2cd",
+    "ImportCheck.lean": "feb3ee2f0b6c02a6c42552d62b26c33ecbebef56970dbc41f2159d77eeb32f6e",
+    "ImportCheck.log": "0478a6882e66105c2795eca013dc8491ff118f28c1ea16a652bf6e7ab6862299",
+    "named_constituents.json": "cb9af75e0d81a42ad6ccf80f8516208d14b1fe87f5e99f26488f22cd600a7da5",
+    "independent_static_mask_pole.py": "3ef4adea690a6f71d2288e4455f49e8f85db11e232f42587877a37a1ae00c919",
+    "independent.log": "620dd0bee25a5257038a7f7452b67ae65275df13bf0efad912a25a4c3904fcf2",
+    "independent-O.log": "620dd0bee25a5257038a7f7452b67ae65275df13bf0efad912a25a4c3904fcf2",
+    "static-mask-pole-review.md": "c853cca0f481ff5e0b5fcf47de7004f358ea27a0db60698e2c2eb8aceb490e6c",
+    "replay_cycle48.py": "147c63c73ef4d45d6f21081f5a68be03dbc02c9e298fbe56e8560248f194ea25",
+    "review-provenance.json": "02072e65a08f6b26750b855549ad1d657d148804d88d385dbfc3616b3ef893c1"
+  }
+}

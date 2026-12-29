@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle43/independent.py", line 38, in <module>
+    ck(len(full)==len(A) and len(restricted)*len(IKA)==len(A)*(2 if fl=='--bad-index' else 1),'quotient exact image index')
+  File "/workspace/shared/bgs-editor-fm-cycle43/independent.py", line 10, in ck
+    if not b:raise ArithmeticError(s)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: quotient exact image index

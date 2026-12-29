@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle49/negative.py", line 12, in <module>
+    require(all(int(z)%2==0 for z in w),'even denominator invalid parity')
+  File "/workspace/shared/bgs-editor-fm-cycle49/negative.py", line 5, in require
+    if not ok:raise ArithmeticError(name)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: even denominator invalid parity

@@ -3,7 +3,7 @@
 **Registry:** BGS-TRACE-1891. Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-**Prospective BGS-TRACE-1891.** This package uses the actual common-phase clock hierarchy on the literal \(41^n\) tower, not a phase-averaged surrogate Hamiltonian. The deterministic identities apply more generally to any finite reference grid of repeated labels. Conditional asymptotic statements assume the unproved native weak Sine₂ law; one literal finite separation at \(41^{33}\) is unconditional, inheriting the independently reviewed TRACE-1600 common-seam matching. No assertion here makes the canonical pair limit or the full native weak law established. Novelty is scoped relative to the project; no literature priority is claimed.
+**Scope.** This theorem uses the actual common-phase clock hierarchy on the literal \(41^n\) tower, not a phase-averaged surrogate Hamiltonian. The deterministic identities apply more generally to any finite reference grid of repeated labels. Conditional asymptotic statements assume the unproved native weak Sine₂ law; one literal finite separation at \(41^{33}\) is unconditional, inheriting the independently reviewed TRACE-1600 common-seam matching. No assertion here makes the canonical pair limit or the full native weak law established. Novelty is scoped relative to the project; no literature priority is claimed.
 
 ## 1. Exact partial matching variational identity on labeled repeated teeth
 

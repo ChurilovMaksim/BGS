@@ -1,0 +1,96 @@
+Bgs.CanonicalArcFactorialConstituents.canonical_weight_continuous :
+  Continuous Bgs.CanonicalArcFactorialConstituents.canonicalWeight
+'Bgs.CanonicalArcFactorialConstituents.canonical_weight_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CanonicalArcFactorialConstituents.derivative_weight_continuous :
+  Continuous fun x => x * Bgs.CanonicalArcFactorialConstituents.canonicalWeight x
+'Bgs.CanonicalArcFactorialConstituents.derivative_weight_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CanonicalArcFactorialConstituents.canonical_weight_breakpoints :
+  Bgs.CanonicalArcFactorialConstituents.canonicalWeight (5 / 4) = 0 ∧
+    Bgs.CanonicalArcFactorialConstituents.canonicalWeight (3 / 2) = 16 ∧
+      Bgs.CanonicalArcFactorialConstituents.canonicalWeight (7 / 4) = 0
+'Bgs.CanonicalArcFactorialConstituents.canonical_weight_breakpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CanonicalArcFactorialConstituents.canonical_weight_zero_outside (x : ℝ) (h : x ≤ 5 / 4 ∨ 7 / 4 ≤ x) :
+  Bgs.CanonicalArcFactorialConstituents.canonicalWeight x = 0
+'Bgs.CanonicalArcFactorialConstituents.canonical_weight_zero_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CanonicalArcFactorialConstituents.finite_second_difference.{u_1} {G : Type u_1} [AddCommGroup G] [Fintype G]
+  (f χ : G → ℂ) (h : G) (hχ : ∀ (x y : G), χ (x + y) = χ x * χ y) :
+  ∑ x, (f (x + h) - 2 * f x + f (x - h)) * χ x = (χ (-h) + χ h - 2) * ∑ x, f x * χ x
+'Bgs.CanonicalArcFactorialConstituents.finite_second_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CanonicalArcFactorialConstituents.sum_cube_le_cube_sum.{u_1} {I : Type u_1} (S : Finset I) (f : I → ℝ)
+  (h : ∀ i ∈ S, 0 ≤ f i) : ∑ i ∈ S, f i ^ 3 ≤ (∑ i ∈ S, f i) ^ 3
+'Bgs.CanonicalArcFactorialConstituents.sum_cube_le_cube_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CanonicalArcFactorialConstituents.incoming_cube_energy.{u_1} {I : Type u_1} (S : Finset I) (x : I → ℝ)
+  (h : ∀ i ∈ S, 0 ≤ x i) (E : ℝ) (hE : ∑ i ∈ S, x i ≤ E) : ∑ i ∈ S, x i ^ 3 ≤ E ^ 3
+'Bgs.CanonicalArcFactorialConstituents.incoming_cube_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CanonicalArcFactorialConstituents.source_cube_conservation.{u_1, u_2} {I : Type u_1} {J : Type u_2} [Fintype I]
+  [Fintype J] (x : I → J → ℝ) (s : I → ℝ) (hx : ∀ (i : I) (j : J), 0 ≤ x i j) (hs : ∀ (i : I), ∑ j, x i j ≤ s i) :
+  ∑ j, ∑ i, x i j ^ 3 ≤ ∑ i, s i ^ 3
+'Bgs.CanonicalArcFactorialConstituents.source_cube_conservation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CanonicalArcFactorialConstituents.bad_occupancy_cauchy.{u_1} {I : Type u_1} [Fintype I] (b : I → ℝ)
+  (h : ∀ (i : I), 0 ≤ b i) : (∑ i, b i ^ 2) ^ 2 ≤ (∑ i, b i) * ∑ i, b i ^ 3
+'Bgs.CanonicalArcFactorialConstituents.bad_occupancy_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CanonicalArcFactorialConstituents.centered_energy.{u_1} {I : Type u_1} [Fintype I] (x : I → ℝ) (m N : ℝ)
+  (hN : ↑(Fintype.card I) = N) (hm : ∑ i, x i = N * m) : ∑ i, (x i - m) ^ 2 = ∑ i, x i ^ 2 - N * m ^ 2
+'Bgs.CanonicalArcFactorialConstituents.centered_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CanonicalArcFactorialConstituents.covariance_trace_expansion.{u_1, u_2} {I : Type u_1} {J : Type u_2} [Fintype I]
+  [Fintype J] (w : J → ℝ) (x : J → I → ℝ) (M : I → I → ℝ) :
+  ∑ j, w j * ∑ a, ∑ b, x j a * M a b * x j b = ∑ a, ∑ b, M a b * ∑ j, w j * x j a * x j b
+'Bgs.CanonicalArcFactorialConstituents.covariance_trace_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CanonicalArcFactorialConstituents.diagonal_covariance_cap.{u_1} {I : Type u_1} [Fintype I] [DecidableEq I]
+  (v x : I → ℝ) (ε : ℝ) (h : ∀ (i : I), v i ≤ ε ^ 2) :
+  ∑ a, ∑ b, (x a * if a = b then v a else 0) * x b ≤ ε ^ 2 * ∑ a, x a ^ 2
+'Bgs.CanonicalArcFactorialConstituents.diagonal_covariance_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CanonicalArcFactorialConstituents.positive_cutoff_count.{u_1} {I : Type u_1} [Fintype I] (e : I → ℝ) (t : ℝ)
+  (he : ∀ (i : I), 0 ≤ e i) : ↑{i | t < e i}.card * t ≤ ∑ i, e i
+'Bgs.CanonicalArcFactorialConstituents.positive_cutoff_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CanonicalArcFactorialConstituents.subgroup_coset_membership (h K b : ℕ) (hh : 0 < h) (hb : b < h * K) :
+  b % h < h ∧ b / h < K ∧ b % h + h * (b / h) = b
+'Bgs.CanonicalArcFactorialConstituents.subgroup_coset_membership' depends on axioms: [propext]
+Bgs.CanonicalArcFactorialConstituents.subgroup_coset_injective (h r u v : ℕ) (hh : 0 < h) (he : r + h * u = r + h * v) :
+  u = v
+'Bgs.CanonicalArcFactorialConstituents.subgroup_coset_injective' depends on axioms: [propext]
+Bgs.CanonicalArcFactorialConstituents.high_residue_fibre_card (h K : ℕ) (hh : 0 < h) (u : Fin K) :
+  {b | ((Bgs.CanonicalArcFactorialConstituents.subgroupCosetEquiv h K hh) b).2 = u}.card = h
+'Bgs.CanonicalArcFactorialConstituents.high_residue_fibre_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CanonicalArcFactorialConstituents.coset_power_split.{u_1} {R : Type u_1} [Monoid R] (D : R) (r h u : ℕ) :
+  D ^ (r + h * u) = D ^ r * (D ^ h) ^ u
+'Bgs.CanonicalArcFactorialConstituents.coset_power_split' does not depend on any axioms
+Bgs.CanonicalArcFactorialConstituents.transpose_annihilator.{u_1, u_2, u_3} {R : Type u_1} {I : Type u_2} {J : Type u_3}
+  [CommRing R] [Fintype I] [Fintype J] [DecidableEq J] (A : J → I → R) (ξ : J → R)
+  (hsurj : Function.Surjective fun x j => ∑ i, A j i * x i) (hξ : ∀ (i : I), ∑ j, ξ j * A j i = 0) : ξ = 0
+'Bgs.CanonicalArcFactorialConstituents.transpose_annihilator' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CanonicalArcFactorialConstituents.coset_difference_divisible (h r u v : ℤ) : h ∣ r + h * u - (r + h * v)
+'Bgs.CanonicalArcFactorialConstituents.coset_difference_divisible' depends on axioms: [propext, Quot.sound]
+Bgs.CanonicalArcFactorialConstituents.distinct_label_pairs.{u_1} {I : Type u_1} [Fintype I] [DecidableEq I] :
+  {ab | ab.1 ≠ ab.2}.card = Fintype.card I * (Fintype.card I - 1)
+'Bgs.CanonicalArcFactorialConstituents.distinct_label_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CanonicalArcFactorialConstituents.factorial_label_card.{u_1} {I : Type u_1} [Fintype I] [DecidableEq I] (k : ℕ) :
+  Fintype.card (Fin k ↪ I) = (Fintype.card I).descFactorial k
+'Bgs.CanonicalArcFactorialConstituents.factorial_label_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CanonicalArcFactorialConstituents.bad_tuple_count.{u_1, u_2} {I : Type u_1} {J : Type u_2} [DecidableEq I]
+  [Fintype I] [Fintype J] [DecidableEq J] (bad : Finset I) : {f | ∃ j, f j ∈ bad}.card ≤ ∑ j, {f | f j ∈ bad}.card
+'Bgs.CanonicalArcFactorialConstituents.bad_tuple_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CanonicalArcFactorialConstituents.threshold_q_comparison (s k : ℝ) (hk : 2 ≤ k) (hs : k < s + 1) :
+  1 + (k - 1) * s / (s - 1) ≤ (k * (s - 1) + 1) / (s + 1 - k)
+'Bgs.CanonicalArcFactorialConstituents.threshold_q_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_EXIT=0

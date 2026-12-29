@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle51/negative.py", line 27, in <module>
+    K=9; ck(len({3*u%K for u in range(K)})==K)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle51/negative.py", line 5, in ck
+    if not x:raise ArithmeticError(sys.argv[1]+' rejected')
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: non_surjective rejected

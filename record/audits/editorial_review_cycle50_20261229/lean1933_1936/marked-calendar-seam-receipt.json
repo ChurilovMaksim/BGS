@@ -1,0 +1,385 @@
+{
+  "baseline": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "tree": "0224b03e0be658419f014e82a280ef29c4c21b38",
+  "new_path": "formalization/Bgs/MarkedCalendarSeamConstituents.lean",
+  "new_sha256": "c67b6eef0fd246109f8eec19678d070f0407b8e449defbdebc847b1c3c7691e0",
+  "new_bytes": 11446,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "4827215af4eed2651e933b3a4253cbfab95fec5226ac94a50aa611bb12465fc3",
+  "required_root_import": "import Bgs.MarkedCalendarSeamConstituents",
+  "additional_baseline_sources": {
+    "formalization/Bgs/NativeCollectiveFixedOrderUnbalancedDesignFinite.lean": "7a9bd4c59c1237f8d2af8165e12d90efbc7556879e88625137c63fa186c955d7",
+    "formalization/Bgs/NativeRawOffsetRecordMassFinite.lean": "78030a261c9dbc32b50d801ae9008254b3faccf1d6d1ef4d5cde2f78bb100900",
+    "formalization/Bgs/OneCopyBalancedBlockBoundaryFinite.lean": "2ed5de48d448db235713f4249289dc973bffea9e3fb40997ba1cb8e4c38d6a31",
+    "formalization/Bgs/SignedBalancedCollisionCalendarTVFinite.lean": "466c6e99e9e3cdf93c93b44d4db47777fd92f19210349c0e779792b1061f2939"
+  },
+  "claim_entries": {
+    "BGS-TRACE-1933": "ef8bc08960fa0a7f8142a0f096ec8621c69d29ab219be6cebc4550cdce38944c",
+    "BGS-TRACE-1934": "2883489ed9c70fc4769069162293847ee206b80621bc2a10f2417274ba6c10eb",
+    "BGS-TRACE-1935": "1b964138a2d129a4289ee1a2f670282d62f03ce3f3f8ca4feab658de7d75bca0",
+    "BGS-TRACE-1936": "8c8106811e460658bc89d6d8d7b18a57cd047d0295c95fca900535ddaade2dfa"
+  },
+  "math_sources": {
+    "mathematics/fixed-map/native_unbalanced_collective_hop_gap_marked_gaussian.md": "6a7c5443ed07858ce2aa21150bbdb5e1045f20aa0718b524d9b193125eedbaa9",
+    "mathematics/fixed-map/native_raw_offset_record_positive_signed_mass_law.md": "583e8d1e6283ffd6ecc7a3775f50b683c2277ce3e1911eda4a52b71eb0685b61",
+    "mathematics/fixed-map/native_signed_balanced_collision_calendar_total_variation.md": "c134536a27be2286ab49bb3036f42740ff51b4f29b3085f9a41db260c7037cd0",
+    "mathematics/fixed-map/native_one_copy_balanced_block_calendar_boundary.md": "26f613ed69aaf1361e5e56879fdc26fdc92b13e5e72cd056d095222d70bb80fa"
+  },
+  "reviewed_current_sources": {
+    "mathematics/fixed-map/native_raw_offset_record_positive_signed_mass_law.md": "583e8d1e6283ffd6ecc7a3775f50b683c2277ce3e1911eda4a52b71eb0685b61",
+    "mathematics/fixed-map/native_unbalanced_collective_hop_gap_marked_gaussian.md": "6a7c5443ed07858ce2aa21150bbdb5e1045f20aa0718b524d9b193125eedbaa9",
+    "mathematics/fixed-map/native_signed_balanced_collision_calendar_total_variation.md": "c134536a27be2286ab49bb3036f42740ff51b4f29b3085f9a41db260c7037cd0",
+    "mathematics/fixed-map/native_every_balanced_static_calendar_survival.md": "52c5e538a18b640f98880953a97c5ea8f19e3ea8c41e0d46e961ea9a1384575a",
+    "mathematics/fixed-map/native_one_copy_balanced_block_calendar_boundary.md": "26f613ed69aaf1361e5e56879fdc26fdc92b13e5e72cd056d095222d70bb80fa",
+    "mathematics/fixed-map/native_static_nonsingleton_partition_calendar_gap.md": "55b3b8205e180b4d82ea9bfb111a96f5d8bdf9d459de840ab706263a404df484",
+    "mathematics/fixed-map/physical_native_exact_wiener_sector_harmonics.md": "3f4db4cf19de5fc71ff00a200c10d21d38e432540e50ddf5df50afb1441ec34f",
+    "mathematics/fixed-map/native_equal_offset_all_power_critical_cutoff.md": "22ba783892b2d9185c70d81df07e5966c736ae16ccbfe2f3cc2e8c08adf43e3e",
+    "mathematics/fixed-map/native_collective_total_hop_semiclassical_pair_support.md": "487c352032288e6c3f848de79d9d1e268ef557240b73517ad9bd9c14dd701ffa",
+    "mathematics/fixed-map/native_invariant_pair_decomposition_charge_variance.md": "5b3211fbee2b4175d4dbc0e076fb3741b47744b9abcf4cf443edf010bf90077c"
+  },
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.Analysis.InnerProductSpace.SingularValues": {
+      "source_path": "Mathlib/Analysis/InnerProductSpace/SingularValues.lean",
+      "source_sha256": "ce8193fcd5d226845a71f66b8ca7ad385358916a6e0e688745410ac412ed5c81"
+    },
+    "Mathlib.Analysis.MeanInequalities": {
+      "source_path": "Mathlib/Analysis/MeanInequalities.lean",
+      "source_sha256": "aea57be3b9fba6441497656bbdf98633ab43b41ccbc6a45bde71c5d3e1e9fcdc"
+    },
+    "Mathlib.Algebra.Ring.GeomSum": {
+      "source_path": "Mathlib/Algebra/Ring/GeomSum.lean",
+      "source_sha256": "fa716192e3640a250181738b02d8be769b66d6dfb72fd955942cb158138134b4"
+    },
+    "Mathlib.LinearAlgebra.Matrix.Kronecker": {
+      "source_path": "Mathlib/LinearAlgebra/Matrix/Kronecker.lean",
+      "source_sha256": "2b246b20d1348c0e4343932599e7eb6b8c9288d9bf4c7b1111a318fc389ade02"
+    },
+    "Mathlib.LinearAlgebra.Matrix.Rank": {
+      "source_path": "Mathlib/LinearAlgebra/Matrix/Rank.lean",
+      "source_sha256": "67b4fa7bee02c1806f29562718bfb34c0e1f40af5ec6a91ef91cc33610657491"
+    },
+    "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas": {
+      "source_path": "Mathlib/LinearAlgebra/FiniteDimensional/Lemmas.lean",
+      "source_sha256": "2b383a91a6e4566f630b2c682506d4305a0098d9d085387e9e3bdb1d3126f129"
+    },
+    "Mathlib.Tactic.Linarith": {
+      "source_path": "Mathlib/Tactic/Linarith.lean",
+      "source_sha256": "0581fd9f80f34d728ad628e7c1fb5a93d36cb9cb48d469fbc797869e83ebe0a6"
+    },
+    "Mathlib.Tactic.Ring": {
+      "source_path": "Mathlib/Tactic/Ring.lean",
+      "source_sha256": "d3ef5c49ebbd1108ce3f935e5ad95485e143abf02f28c027dba4bb6f3be8196e"
+    },
+    "Mathlib.Tactic.Abel": {
+      "source_path": "Mathlib/Tactic/Abel.lean",
+      "source_sha256": "75a42a93fc22df8e64645db5b0da881baf5374ddd55b940aa78ddb3f0899ee8d"
+    }
+  },
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "baseline_project_config": {
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "theorem_statement_sha256": {
+    "nontrivial_character_sum": "543a9d11b33590431dafa65577219a489181e4d7d1fae6eecbc25534ef2f50b6",
+    "trivial_character_sum": "0d329f573557178cd78c522c2a775ac6f14f85c7b19d0136c53083ac415eac57",
+    "independent_factor_product": "d184f22be2d8f6663bdba2df64304f9fc162aa4a26ca048cbb8a16aa06ec3977",
+    "exact_chronological_sum": "64ea05ef490480c78e863d32b6885264b01d7c28fe3d46067c73be9bfa9ddb43",
+    "trace_entry_conjugation": "9e332d080a64be7b0c70bc5f9f455b18f5c377b7061d5ad58392cde14e41cde4",
+    "mixed_tensor_trace": "614c082d12223f81c1fd262299bbd82619a3a41c7da8ea2bff12bad813f71fe2",
+    "raw_signed_square_trace": "afa8657e1eb043adfd4517d1ceeee6308158efd35ec535f93b5a3661b520875c",
+    "raw_positive_square_trace": "f7a30a4194f7218efcb6f1ff1f31fb0386c905bf493986b57bad9c78911db4b6",
+    "cross_energy_reversal": "8a4c5533b31e4314463306bcad0c68bc8f1713f4adf5122391f63092e62ee915",
+    "real_imag_mass": "fd8098e2bf165204731e39ff3f2be0eba959fd8e5ee6a101550753555f674fdc",
+    "signed_real_mass": "26ae5e72e4855f1d75a2c075f01970839aeda63e695a9378d8a7701aea39ab21",
+    "separate_real_imag_mass": "fd520cca8c7072f48641f6f10fd26937bda3d5c95a4201b8f9d789d131735d60",
+    "complete_record_remove": "10495fb144a0a23ac1a316025365083fa6f84c9939d9d19021d8200626feab95",
+    "complete_positive_record_remove": "836ae99c601d58e07a2a81e43e0ae2723ec4100508a3284e31ff2475d987883b",
+    "max_mass_times_budget": "3e8215268c811a0da3be58d47fef17e95223046f81f98544343541c4962befc8",
+    "signed_pushforward_l1": "711e9c006dd8bfac8c8aaba4a3aa47e80bcd3e27f15afd254a7861c7403536ab",
+    "signed_convolution_l1": "f208b8a839cac6529c0b8d3e93afa76d91f85c8cd2a7bc4fcd17b336918362ec",
+    "product_difference_budget": "fcb9bf8db44e1a7f86d1e38c73045562aea015f16d85553a6db851382a2eb87a",
+    "chronological_product_difference": "ce8ffea7772438327060e407f00ee745d770b7a0b1dbe62044b02c56ede26b70",
+    "signed_normalization_error": "dd8f2180cff1b69ee5d5e260cbd8b432b530ad360707c3d70489661d1fe6e04b",
+    "rectangular_fold_trace": "2fce7f3022dd84067982c00b0c73010fd08cd0e49df7bf459242e1b21c1bc4f0",
+    "boundary_mark_cyclic": "2191e8ad0f7b710f9fd0d21e1f1fcb9c98e0cc16dae06782c5c3675acdd2e958",
+    "unitary_seam_hs_identity": "ff78816a5c7ade90d61906846246d045700be5e7e928938a7bfd9912427b6b38",
+    "rank_add_bound": "34d55c1738c9f93c27b9d7e251432651f85c4b044877ddf3152ba2fec397d956",
+    "noncommutative_power_difference_step": "a1aac05aa01d9869ca0b9544aef26c7c460d6158fc4de3769a31027d663cceac",
+    "actual_rank_power_difference": "eb518a60c94ece69d0f17c48724988d53203e287b8360047e6c226e8d25c751d"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.MarkedCalendarSeamConstituents.nontrivial_character_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.trivial_character_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.independent_factor_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.exact_chronological_sum": [
+      "propext"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.trace_entry_conjugation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.mixed_tensor_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.raw_signed_square_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.raw_positive_square_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.cross_energy_reversal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.real_imag_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.signed_real_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.separate_real_imag_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.complete_record_remove": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.complete_positive_record_remove": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.max_mass_times_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.signed_pushforward_l1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.signed_convolution_l1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.product_difference_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.chronological_product_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.signed_normalization_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.rectangular_fold_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.boundary_mark_cyclic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.unitary_seam_hs_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.rank_add_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.noncommutative_power_difference_step": [
+      "propext"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.actual_rank_power_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "import_axioms": {
+    "Bgs.MarkedCalendarSeamConstituents.nontrivial_character_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.trivial_character_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.independent_factor_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.exact_chronological_sum": [
+      "propext"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.trace_entry_conjugation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.mixed_tensor_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.raw_signed_square_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.raw_positive_square_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.cross_energy_reversal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.real_imag_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.signed_real_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.separate_real_imag_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.complete_record_remove": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.complete_positive_record_remove": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.max_mass_times_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.signed_pushforward_l1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.signed_convolution_l1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.product_difference_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.chronological_product_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.signed_normalization_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.rectangular_fold_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.boundary_mark_cyclic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.unitary_seam_hs_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.rank_add_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.noncommutative_power_difference_step": [
+      "propext"
+    ],
+    "Bgs.MarkedCalendarSeamConstituents.actual_rank_power_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "fresh_post_reset": true,
+  "artifact_sha256": {
+    "marked-calendar-seam.patch": "280110a6cbc411700db9823220efe69ee3a92e72a9f55130e383d0f6f2b6a834",
+    "Module.log": "a5d8f31bf91b3e6527dc5080359cdbc2561277570a79390e88d80f3bea6b9ee2",
+    "ImportCheck.lean": "b92a70ea40e2fa332a7a7035d2eef452b70592b985bc0ea309855550696736d5",
+    "ImportCheck.log": "d96e05ec6b9524e58946a294a9d5fe555f45265615622327be9418dff1ef0819",
+    "named_constituents.json": "691b4f6f3b56978c1e396864f3291fbb27c9da214cd9a10bb1f91e5fc3e5f273",
+    "independent_marked_calendar_seam.py": "c61a36ab6b7a2dc1e3af85de8083666e8b3e5d508828a6fa6c9dd76edd3e7dec",
+    "independent.log": "a7d9c67eaf0fe7945f77c2e675a7a9943f9746b11de4594c35cea39393ef9510",
+    "independent-O.log": "a7d9c67eaf0fe7945f77c2e675a7a9943f9746b11de4594c35cea39393ef9510",
+    "marked-calendar-seam-review.md": "adb4ccab94496eba586c5ed21e57e5f33b2299b18e9ce64ce22189b7c71d31fb",
+    "replay_cycle50.py": "921879ca64cec5425ac7432144f0b077337640017cfbffe4f53483e026630627",
+    "review-provenance.json": "1fce82126917c1b1480ef289d69fdf7977382fd6fdd26785d8a1269a73719bc1",
+    "companion-reviewed-scope.json": "9adfa8bad54065b030b750b9d2a18123baa29c1fd41f87cba141551819801deb",
+    "companion-reviewed-source.patch": "84439e88a96fc0dea42cffa3d36f877057f5cc3d2745ba85196f2a52fa237928"
+  }
+}

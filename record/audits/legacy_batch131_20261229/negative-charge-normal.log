@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle46/independent.py", line 38, in <module>
+    req(sum(n*n for n in (1,-1))==sum((1-1)**2 for _ in [0]),'bad_ignore_coincidence')
+  File "/workspace/shared/bgs-editor-fm-cycle46/independent.py", line 10, in req
+    if not x:raise ArithmeticError(k)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: bad_ignore_coincidence

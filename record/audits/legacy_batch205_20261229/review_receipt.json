@@ -1,0 +1,30 @@
+{
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "claims": [
+    {
+      "audit": "record/audits/legacy_batch205_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch205_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-2095",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_constituent": "formalization/Bgs/NyquistInverseCostFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 16 named declarations across both claims; standard axioms)",
+      "registered_state": "proved",
+      "scope": "Distinct circular nodes, positive weights: deterministic factorial crowding bound from finite inverse cost; near-minimal H quantitatively gives weak clock and fixed canonical energy distance O(E^1/6). No actual native bound or sufficiency of divergence."
+    },
+    {
+      "audit": "record/audits/legacy_batch205_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch205_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-2096",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_constituent": "formalization/Bgs/PolynomialSlopePoissonFinite.lean; formalization/Bgs/NativeMovingLinePoissonFinite.lean; formalization/Bgs/NativeAllDegreeMovingLinePoissonFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 16 named declarations across both claims; standard axioms)",
+      "registered_state": "proved",
+      "scope": "Actual positive squared closed history all-date moving-line Poisson laws at fixed degrees finite menus; polynomial normal height and arbitrarily marked subsets degree one only. No unmarked eigenangle or signed canonical result."
+    }
+  ],
+  "date": "2026-12-29",
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "scope": "Independent scoped analytic/finite/Lean constituent review TRACE2095–2096; no literal pin closure"
+}

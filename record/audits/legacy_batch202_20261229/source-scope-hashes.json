@@ -1,0 +1,126 @@
+{
+  "active_head": "54acc7e2783d7a66122d09b878277270140bc0be",
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "claims": {
+    "BGS-TRACE-2087": {
+      "active_sha256": "0874e7abacef6715ee25360c843fe0de7bd444516385931874b64bfd9e3e7c00",
+      "base_sha256": "0874e7abacef6715ee25360c843fe0de7bd444516385931874b64bfd9e3e7c00",
+      "formalization": {
+        "formalization/Bgs/IntrinsicPeakCurvatureFinite.lean": {
+          "active_sha256": "66bdc9db58c2157f2f153a45e5d5024d0e1f23b3c47c3c2743351149c289a78a",
+          "base_sha256": "66bdc9db58c2157f2f153a45e5d5024d0e1f23b3c47c3c2743351149c289a78a"
+        }
+      },
+      "source": "mathematics/fixed-map/registration_trace_2087.md",
+      "verifiers": {
+        "computations/verification/verify_intrinsic_peak_curvature_involution.py": {
+          "active_sha256": "97a02291eda61f6625ac81a8c96d4fd8005f428aca3167c6c15e2af1b6128505",
+          "base_sha256": "97a02291eda61f6625ac81a8c96d4fd8005f428aca3167c6c15e2af1b6128505"
+        },
+        "computations/verification/verify_intrinsic_peak_involution_independent.py": {
+          "active_sha256": "c695932d7a140875de5b485357c40ce711e386c53eb631d1abe678053bc6b4a5",
+          "base_sha256": "c695932d7a140875de5b485357c40ce711e386c53eb631d1abe678053bc6b4a5"
+        }
+      }
+    },
+    "BGS-TRACE-2088": {
+      "active_sha256": "ff7e668d75eb27e8248d9abae1b65d6d927147b6340b9fbc080467260f77dd21",
+      "base_sha256": "ff7e668d75eb27e8248d9abae1b65d6d927147b6340b9fbc080467260f77dd21",
+      "formalization": {
+        "formalization/Bgs/OneBitSecularSlopeFinite.lean": {
+          "active_sha256": "2772050edd9abc3ade3a915148f427d39e785174525cc3724c0ab0a4405f6d81",
+          "base_sha256": "2772050edd9abc3ade3a915148f427d39e785174525cc3724c0ab0a4405f6d81"
+        }
+      },
+      "source": "mathematics/fixed-map/registration_trace_2088.md",
+      "verifiers": {
+        "computations/verification/verify_one_bit_native_absolute_slope.py": {
+          "active_sha256": "fee98237ae4581b9ea7a86eceb9615f18d9a8af9c3ced33f8cde12816e425d46",
+          "base_sha256": "fee98237ae4581b9ea7a86eceb9615f18d9a8af9c3ced33f8cde12816e425d46"
+        },
+        "computations/verification/verify_one_bit_slope_independent.py": {
+          "active_sha256": "1ab6874970cc3082412f6149ce2cddbf7e20f57dfb5da176df6383bf5b5fb1f0",
+          "base_sha256": "1ab6874970cc3082412f6149ce2cddbf7e20f57dfb5da176df6383bf5b5fb1f0"
+        }
+      }
+    }
+  },
+  "dependency_closure": {
+    "BGS-TRACE-2087": {
+      "ancestor_count": 828,
+      "nonproved": []
+    },
+    "BGS-TRACE-2088": {
+      "ancestor_count": 829,
+      "nonproved": []
+    }
+  },
+  "direct_antecedents": {
+    "BGS-TRACE-2087": {
+      "BGS-FM-008": {
+        "active_sha256": "326a42c03a0a9f11b59e4b92c0fcc2d30fcf8c7dfbb3f597878f50c944db5640",
+        "base_sha256": "326a42c03a0a9f11b59e4b92c0fcc2d30fcf8c7dfbb3f597878f50c944db5640",
+        "source": "mathematics/fixed-map/frozen_algebraic_spectral_simplicity.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2025": {
+        "active_sha256": "86f8cc9aba9731373acfa9c3b0a238d4f9efe5d2e1c2bb59976c69201df9da1f",
+        "base_sha256": "86f8cc9aba9731373acfa9c3b0a238d4f9efe5d2e1c2bb59976c69201df9da1f",
+        "source": "mathematics/fixed-map/native_marked_sine_fixed_aperture_clark_transport.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2076": {
+        "active_sha256": "fc8cfbe42bd01db044743ffccc5f1abe6f834fd59d1b915b0674e74435b37cf9",
+        "base_sha256": "fc8cfbe42bd01db044743ffccc5f1abe6f834fd59d1b915b0674e74435b37cf9",
+        "source": "mathematics/fixed-map/registration_trace_2076.md",
+        "state": "proved"
+      }
+    },
+    "BGS-TRACE-2088": {
+      "BGS-TRACE-2087": {
+        "active_sha256": "0874e7abacef6715ee25360c843fe0de7bd444516385931874b64bfd9e3e7c00",
+        "base_sha256": "0874e7abacef6715ee25360c843fe0de7bd444516385931874b64bfd9e3e7c00",
+        "source": "mathematics/fixed-map/registration_trace_2087.md",
+        "state": "proved"
+      }
+    }
+  },
+  "proof_dependencies": {
+    "BGS-TRACE-2087": {
+      "mathematics/fixed-map/frozen_algebraic_spectral_simplicity.md": {
+        "active_sha256": "326a42c03a0a9f11b59e4b92c0fcc2d30fcf8c7dfbb3f597878f50c944db5640",
+        "base_sha256": "326a42c03a0a9f11b59e4b92c0fcc2d30fcf8c7dfbb3f597878f50c944db5640"
+      },
+      "mathematics/fixed-map/intrinsic_sine_peak_curvature_involution_and_entropy.md": {
+        "active_sha256": "ab98dcc0bcd91acb503e1204822b0f61b56526c79d5cd10cfd811b8edf5119dd",
+        "base_sha256": "ab98dcc0bcd91acb503e1204822b0f61b56526c79d5cd10cfd811b8edf5119dd"
+      },
+      "mathematics/fixed-map/native_marked_sine_fixed_aperture_clark_transport.md": {
+        "active_sha256": "86f8cc9aba9731373acfa9c3b0a238d4f9efe5d2e1c2bb59976c69201df9da1f",
+        "base_sha256": "86f8cc9aba9731373acfa9c3b0a238d4f9efe5d2e1c2bb59976c69201df9da1f"
+      },
+      "mathematics/fixed-map/registration_trace_2076.md": {
+        "active_sha256": "fc8cfbe42bd01db044743ffccc5f1abe6f834fd59d1b915b0674e74435b37cf9",
+        "base_sha256": "fc8cfbe42bd01db044743ffccc5f1abe6f834fd59d1b915b0674e74435b37cf9"
+      },
+      "mathematics/fixed-map/secular_peak_curvature_and_two_clark_weight_inverse.md": {
+        "active_sha256": "9c571272cd6d8057740a7f56cae8cc17f84a5dd214e7c6ae7950f9d6c2e80f01",
+        "base_sha256": "9c571272cd6d8057740a7f56cae8cc17f84a5dd214e7c6ae7950f9d6c2e80f01"
+      }
+    },
+    "BGS-TRACE-2088": {
+      "mathematics/fixed-map/intrinsic_sine_peak_curvature_involution_and_entropy.md": {
+        "active_sha256": "ab98dcc0bcd91acb503e1204822b0f61b56526c79d5cd10cfd811b8edf5119dd",
+        "base_sha256": "ab98dcc0bcd91acb503e1204822b0f61b56526c79d5cd10cfd811b8edf5119dd"
+      },
+      "mathematics/fixed-map/one_bit_native_absolute_secular_slope_tomography.md": {
+        "active_sha256": "980ac01548b714864e6e2070dc0d7b4428074f273789a1952ae51419f488805c",
+        "base_sha256": "980ac01548b714864e6e2070dc0d7b4428074f273789a1952ae51419f488805c"
+      },
+      "mathematics/fixed-map/registration_trace_2087.md": {
+        "active_sha256": "0874e7abacef6715ee25360c843fe0de7bd444516385931874b64bfd9e3e7c00",
+        "base_sha256": "0874e7abacef6715ee25360c843fe0de7bd444516385931874b64bfd9e3e7c00"
+      }
+    }
+  }
+}

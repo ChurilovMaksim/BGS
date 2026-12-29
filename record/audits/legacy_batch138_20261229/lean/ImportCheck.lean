@@ -1,0 +1,15 @@
+import RawCollectiveColumnZeroFinite
+import NativeActivityDephasingFinite
+#print axioms Bgs.RawCollectiveColumnZeroFinite.variableNestedLoss
+#print axioms Bgs.RawCollectiveColumnZeroFinite.productCap
+#print axioms Bgs.RawCollectiveColumnZeroFinite.oddSelfOpposite
+#print axioms Bgs.RawCollectiveColumnZeroFinite.oddDoubleInject
+#print axioms Bgs.RawCollectiveColumnZeroFinite.complementMass
+#print axioms Bgs.RawCollectiveColumnZeroFinite.cyclePower
+#print axioms Bgs.RawCollectiveColumnZeroFinite.oppositePairSum
+#print axioms Bgs.RawCollectiveColumnZeroFinite.sparseCounterexampleCoefficient
+#print axioms Bgs.RawCollectiveColumnZeroFinite.canonicalBudget
+#print axioms Bgs.NativeActivityDephasingFinite.soft_margin
+#print axioms Bgs.NativeActivityDephasingFinite.attenuation_margin
+#print axioms Bgs.NativeActivityDephasingFinite.active_sign
+#print axioms Bgs.NativeActivityDephasingFinite.cauchy_margin

@@ -1,0 +1,29 @@
+import NativeClosedPulseKrylovCovarianceFinite
+import NativeShortClockPhaseKrylovFinite
+import ReversibleOnePortResonanceFinite
+#check Bgs.NativeClosedPulseKrylovCovarianceFinite.centralFactor
+#print axioms Bgs.NativeClosedPulseKrylovCovarianceFinite.centralFactor
+#check Bgs.NativeClosedPulseKrylovCovarianceFinite.fourthUpperCertificate
+#print axioms Bgs.NativeClosedPulseKrylovCovarianceFinite.fourthUpperCertificate
+#check Bgs.NativeClosedPulseKrylovCovarianceFinite.realPair
+#print axioms Bgs.NativeClosedPulseKrylovCovarianceFinite.realPair
+#check Bgs.NativeClosedPulseKrylovCovarianceFinite.unionNumerator
+#print axioms Bgs.NativeClosedPulseKrylovCovarianceFinite.unionNumerator
+#check Bgs.NativeShortClockPhaseKrylovFinite.window_cap
+#print axioms Bgs.NativeShortClockPhaseKrylovFinite.window_cap
+#check Bgs.NativeShortClockPhaseKrylovFinite.shift_cutoff
+#print axioms Bgs.NativeShortClockPhaseKrylovFinite.shift_cutoff
+#check Bgs.NativeShortClockPhaseKrylovFinite.shell_margin
+#print axioms Bgs.NativeShortClockPhaseKrylovFinite.shell_margin
+#check Bgs.NativeShortClockPhaseKrylovFinite.gram_floor
+#print axioms Bgs.NativeShortClockPhaseKrylovFinite.gram_floor
+#check Bgs.ReversibleOnePortResonanceFinite.rankOneCofactors
+#print axioms Bgs.ReversibleOnePortResonanceFinite.rankOneCofactors
+#check Bgs.ReversibleOnePortResonanceFinite.boundaryNorm
+#print axioms Bgs.ReversibleOnePortResonanceFinite.boundaryNorm
+#check Bgs.ReversibleOnePortResonanceFinite.nonnegativeSpeedNumerator
+#print axioms Bgs.ReversibleOnePortResonanceFinite.nonnegativeSpeedNumerator
+#check Bgs.ReversibleOnePortResonanceFinite.constantOnOrbit
+#print axioms Bgs.ReversibleOnePortResonanceFinite.constantOnOrbit
+#check Bgs.ReversibleOnePortResonanceFinite.transitiveInvariant
+#print axioms Bgs.ReversibleOnePortResonanceFinite.transitiveInvariant

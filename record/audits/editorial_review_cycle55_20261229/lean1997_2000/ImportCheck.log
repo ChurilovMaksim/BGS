@@ -1,0 +1,110 @@
+Bgs.CongruenceCubicWeightedEchoConstituents.congruenceLiftCard (K h : ℕ) (a : Fin K) :
+  Fintype.card { x // ↑x % K = ↑a } = h
+'Bgs.CongruenceCubicWeightedEchoConstituents.congruenceLiftCard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CongruenceCubicWeightedEchoConstituents.calendarLiftCard (K h d : ℕ) (a : Fin d → Fin K) :
+  Fintype.card ((t : Fin d) → { x // ↑x % K = ↑(a t) }) = h ^ d
+'Bgs.CongruenceCubicWeightedEchoConstituents.calendarLiftCard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CongruenceCubicWeightedEchoConstituents.exactSignPairRow.{u_1} {R : Type u_1} [AddCommGroup R] (x y : R) :
+  x + y = 0 ↔ x = -y
+'Bgs.CongruenceCubicWeightedEchoConstituents.exactSignPairRow' depends on axioms: [propext]
+Bgs.CongruenceCubicWeightedEchoConstituents.exactDifferenceRow.{u_1} {R : Type u_1} [AddCommGroup R] (x y : R) :
+  x - y = 0 ↔ x = y
+'Bgs.CongruenceCubicWeightedEchoConstituents.exactDifferenceRow' depends on axioms: [propext]
+Bgs.CongruenceCubicWeightedEchoConstituents.softConflict.{u_1} {R : Type u_1} [Ring R] (F E z : R) (h : F * E = 0) :
+  F * (E + z * (1 - E)) = F * z * (1 - E)
+'Bgs.CongruenceCubicWeightedEchoConstituents.softConflict' does not depend on any axioms
+Bgs.CongruenceCubicWeightedEchoConstituents.witnessLossBound (a b c : ℚ) :
+  (a + b) ^ 2 + (a + 2 * b + c) ^ 2 ≤ 8 * (a ^ 2 + b ^ 2 + c ^ 2)
+'Bgs.CongruenceCubicWeightedEchoConstituents.witnessLossBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CongruenceCubicWeightedEchoConstituents.cubicTaylor (a b c d x t : ℤ) :
+  a * (x + t) ^ 3 + b * (x + t) ^ 2 + c * (x + t) + d =
+    a * x ^ 3 + b * x ^ 2 + c * x + d + (3 * a * x ^ 2 + 2 * b * x + c) * t + (3 * a * x + b) * t ^ 2 + a * t ^ 3
+'Bgs.CongruenceCubicWeightedEchoConstituents.cubicTaylor' depends on axioms: [propext]
+Bgs.CongruenceCubicWeightedEchoConstituents.cubicTaylorCongruent (a b c d x t p : ℤ) (h M : ℕ) (hm : M ≤ 3 * h) :
+  p ^ M ∣
+    a * (x + p ^ h * t) ^ 3 + b * (x + p ^ h * t) ^ 2 + c * (x + p ^ h * t) + d -
+      (a * x ^ 3 + b * x ^ 2 + c * x + d + (3 * a * x ^ 2 + 2 * b * x + c) * (p ^ h * t) +
+        (3 * a * x + b) * (p ^ h * t) ^ 2)
+'Bgs.CongruenceCubicWeightedEchoConstituents.cubicTaylorCongruent' depends on axioms: [propext]
+Bgs.CongruenceCubicWeightedEchoConstituents.gaussTranslation (a q x s : ℤ) :
+  a * (x + s) ^ 2 + q * (x + s) - (a * x ^ 2 + q * x) = s * (2 * a * x + a * s + q)
+'Bgs.CongruenceCubicWeightedEchoConstituents.gaussTranslation' depends on axioms: [propext]
+Bgs.CongruenceCubicWeightedEchoConstituents.gaussDifferenceSum (a q x y : ℤ) :
+  a * x ^ 2 + q * x - (a * y ^ 2 + q * y) = (x - y) * (a * (x + y) + q)
+'Bgs.CongruenceCubicWeightedEchoConstituents.gaussDifferenceSum' depends on axioms: [propext, Quot.sound]
+Bgs.CongruenceCubicWeightedEchoConstituents.completeSquareUnit.{u_1} {R : Type u_1} [CommRing R] (a q x r : R)
+  (h : 2 * a * r = q) : a * x ^ 2 + q * x = a * (x + r) ^ 2 - a * r ^ 2
+'Bgs.CongruenceCubicWeightedEchoConstituents.completeSquareUnit' depends on axioms: [propext]
+Bgs.CongruenceCubicWeightedEchoConstituents.derivativeDiscriminant (a b c x : ℤ) :
+  (2 * a * x + b) ^ 2 - 4 * a * (a * x ^ 2 + b * x + c) = b ^ 2 - 4 * a * c
+'Bgs.CongruenceCubicWeightedEchoConstituents.derivativeDiscriminant' depends on axioms: [propext]
+Bgs.CongruenceCubicWeightedEchoConstituents.lowDepthCubicMargin (k n r : ℚ) (hk : 4 ≤ k) (hr : 2 * r ≤ n) :
+  -2 * n * (k - 1) + r * (k - 4) ≤ -3 * n * k / 2
+'Bgs.CongruenceCubicWeightedEchoConstituents.lowDepthCubicMargin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CongruenceCubicWeightedEchoConstituents.highDepthCubicMargin (k n r : ℚ) (hk : 0 ≤ k) (hr : n ≤ 2 * r) :
+  -k * r ≤ -k * n / 2
+'Bgs.CongruenceCubicWeightedEchoConstituents.highDepthCubicMargin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CongruenceCubicWeightedEchoConstituents.primitiveNormalizedProduct.{u_1, u_2} {R : Type u_1} [Field R]
+  {I : Type u_2} (s : Finset I) (f : I → R) (x : R) (h : ∀ i ∈ s, f i ≠ 0) : (∏ i ∈ s, f i) * x / ∏ i ∈ s, f i = x
+'Bgs.CongruenceCubicWeightedEchoConstituents.primitiveNormalizedProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CongruenceCubicWeightedEchoConstituents.largerBlockKilled.{u_1, u_2} {R : Type u_1} [Field R] {I : Type u_2}
+  [DecidableEq I] (s : Finset I) (f : I → R) (i : I) (hi : i ∈ s) (h : f i = 0) : ∏ j ∈ s, f j = 0
+'Bgs.CongruenceCubicWeightedEchoConstituents.largerBlockKilled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CongruenceCubicWeightedEchoConstituents.weightEchoPower.{u_1} {R : Type u_1} [Field R] (a η δ : R) (j : ℕ) :
+  a * η * (a ^ j * δ) = a ^ (j + 1) * (η * δ)
+'Bgs.CongruenceCubicWeightedEchoConstituents.weightEchoPower' depends on axioms: [propext, Quot.sound]
+Bgs.CongruenceCubicWeightedEchoConstituents.nonunitImageNecessary (K a b x y c g u v w : ℤ) (hK : K = g * u)
+  (ha : a = g * v) (hb : b = g * w) (hc : ∃ q, a * x + b * y - c = K * q) : g ∣ c
+'Bgs.CongruenceCubicWeightedEchoConstituents.nonunitImageNecessary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CongruenceCubicWeightedEchoConstituents.bezoutImageWitness (K a b g u v w c t : ℤ) (hg : a * u + b * v + K * w = g)
+  (hc : c = g * t) : a * (u * t) + b * (v * t) - c = K * (-w * t)
+'Bgs.CongruenceCubicWeightedEchoConstituents.bezoutImageWitness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CongruenceCubicWeightedEchoConstituents.finiteRootOrthogonality.{u_1} {R : Type u_1} [Field R] (z : R) (K : ℕ)
+  (h : z ^ K = 1) (hn : z ≠ 1) : ∑ l ∈ Finset.range K, z ^ l = 0
+'Bgs.CongruenceCubicWeightedEchoConstituents.finiteRootOrthogonality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CongruenceCubicWeightedEchoConstituents.finiteTrivialRoot.{u_1} {R : Type u_1} [Field R] (K : ℕ) :
+  ∑ l ∈ Finset.range K, 1 ^ l = ↑K
+'Bgs.CongruenceCubicWeightedEchoConstituents.finiteTrivialRoot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CongruenceCubicWeightedEchoConstituents.cosineFilterSplit.{u_1} {R : Type u_1} [Field R] (x y : R) (K : ℕ) :
+  ∑ l ∈ Finset.range K, (x ^ l + y ^ l) = ∑ l ∈ Finset.range K, x ^ l + ∑ l ∈ Finset.range K, y ^ l
+'Bgs.CongruenceCubicWeightedEchoConstituents.cosineFilterSplit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CongruenceCubicWeightedEchoConstituents.cosineFilterSelect.{u_1} {R : Type u_1} [Field R] (x y : R) (K : ℕ)
+  (hx : x = 1) (hy : y ^ K = 1) (hyn : y ≠ 1) : ∑ l ∈ Finset.range K, (x ^ l + y ^ l) = ↑K
+'Bgs.CongruenceCubicWeightedEchoConstituents.cosineFilterSelect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CongruenceCubicWeightedEchoConstituents.cosineFilterReject.{u_1} {R : Type u_1} [Field R] (x y : R) (K : ℕ)
+  (hx : x ^ K = 1) (hxn : x ≠ 1) (hy : y ^ K = 1) (hyn : y ≠ 1) : ∑ l ∈ Finset.range K, (x ^ l + y ^ l) = 0
+'Bgs.CongruenceCubicWeightedEchoConstituents.cosineFilterReject' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CongruenceCubicWeightedEchoConstituents.repeatedWordClosed (l : ℕ → ℕ) (h : ∀ (j : ℕ), l (j + 1) = 2 * l j + 2)
+  (j : ℕ) : l j + 2 = 2 ^ j * (l 0 + 2)
+'Bgs.CongruenceCubicWeightedEchoConstituents.repeatedWordClosed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_EXIT=0

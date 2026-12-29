@@ -1,0 +1,20 @@
+import NativeUnitaryPhaseCompletionFinite
+import NativeAdjacentOffsetGapFinite
+#check Bgs.NativeUnitaryPhaseCompletionFinite.frequency_range
+#print axioms Bgs.NativeUnitaryPhaseCompletionFinite.frequency_range
+#check Bgs.NativeUnitaryPhaseCompletionFinite.prefix_ball
+#print axioms Bgs.NativeUnitaryPhaseCompletionFinite.prefix_ball
+#check Bgs.NativeUnitaryPhaseCompletionFinite.phase_ball
+#print axioms Bgs.NativeUnitaryPhaseCompletionFinite.phase_ball
+#check Bgs.NativeUnitaryPhaseCompletionFinite.gap_positive
+#print axioms Bgs.NativeUnitaryPhaseCompletionFinite.gap_positive
+#check Bgs.NativeUnitaryPhaseCompletionFinite.motif_excess
+#print axioms Bgs.NativeUnitaryPhaseCompletionFinite.motif_excess
+#check Bgs.NativeAdjacentOffsetGapFinite.conjugatePower
+#print axioms Bgs.NativeAdjacentOffsetGapFinite.conjugatePower
+#check Bgs.NativeAdjacentOffsetGapFinite.affineCancel
+#print axioms Bgs.NativeAdjacentOffsetGapFinite.affineCancel
+#check Bgs.NativeAdjacentOffsetGapFinite.adjacentSquared
+#print axioms Bgs.NativeAdjacentOffsetGapFinite.adjacentSquared
+#check Bgs.NativeAdjacentOffsetGapFinite.lossBudget
+#print axioms Bgs.NativeAdjacentOffsetGapFinite.lossBudget

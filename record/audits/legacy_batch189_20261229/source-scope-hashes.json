@@ -1,0 +1,220 @@
+{
+  "active_head": "54acc7e2783d7a66122d09b878277270140bc0be",
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "claims": {
+    "BGS-TRACE-2053": {
+      "active_sha256": "ef4f9167b9514ba55362b5400d61d50d52faa74f5162fa73de234bc36b63202c",
+      "base_sha256": "ef4f9167b9514ba55362b5400d61d50d52faa74f5162fa73de234bc36b63202c",
+      "formalization": {
+        "formalization/Bgs/NativeOneAxisGapCalendarFinite.lean": {
+          "active_sha256": "36b8a3378780a187929b5d0d465d6d9315c4f88cf48562f73eb0792e66bdc518",
+          "base_sha256": "36b8a3378780a187929b5d0d465d6d9315c4f88cf48562f73eb0792e66bdc518"
+        }
+      },
+      "source": "mathematics/fixed-map/native_one_axis_quantum_character_uniform_gap_and_logarithmic_bridge.md",
+      "verifiers": {
+        "computations/verification/verify_native_one_axis_gap_and_closed_bridge.py": {
+          "active_sha256": "8436213a16e912c2b0cb1593917d2ded8d2d054119a53f8e45b7e5933d680acc",
+          "base_sha256": "8436213a16e912c2b0cb1593917d2ded8d2d054119a53f8e45b7e5933d680acc"
+        }
+      }
+    },
+    "BGS-TRACE-2054": {
+      "active_sha256": "8a23b6f12c164607a28973fef16651581577e6847cfe741c32753c4696524273",
+      "base_sha256": "8a23b6f12c164607a28973fef16651581577e6847cfe741c32753c4696524273",
+      "formalization": {
+        "formalization/Bgs/NativeBoundedCardinalityMacroFinite.lean": {
+          "active_sha256": "31454548f415b9d2bd697811508000027ebbfe24f583b34a3796df3a437ee247",
+          "base_sha256": "31454548f415b9d2bd697811508000027ebbfe24f583b34a3796df3a437ee247"
+        }
+      },
+      "source": "mathematics/fixed-map/native_bounded_cardinality_coherent_character_macro_pairing.md",
+      "verifiers": {
+        "computations/verification/verify_bounded_cardinality_macro_pairing.py": {
+          "active_sha256": "f92ea3bc0c4ed34fe42e843c79e18c239c795f12619137d4f3e813b95315ba98",
+          "base_sha256": "f92ea3bc0c4ed34fe42e843c79e18c239c795f12619137d4f3e813b95315ba98"
+        },
+        "computations/verification/verify_coherent_unit_rescue.py": {
+          "active_sha256": "0d032b909031db148589c352ef86555667a14d21e4785db69dd7aeecc1cfbd58",
+          "base_sha256": "0d032b909031db148589c352ef86555667a14d21e4785db69dd7aeecc1cfbd58"
+        }
+      }
+    }
+  },
+  "dependency_closure": {
+    "BGS-TRACE-2053": {
+      "ancestor_count": 825,
+      "nonproved": []
+    },
+    "BGS-TRACE-2054": {
+      "ancestor_count": 817,
+      "nonproved": []
+    }
+  },
+  "direct_antecedents": {
+    "BGS-TRACE-2053": {
+      "BGS-TRACE-1177": {
+        "active_sha256": "b94761f75fb5a53f6155a3ebb847de057ce2cd45c56aaa75974b5935dca93fa3",
+        "base_sha256": "b94761f75fb5a53f6155a3ebb847de057ce2cd45c56aaa75974b5935dca93fa3",
+        "source": "mathematics/fixed-map/native_all_fixed_powers_every_chord_regularity.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1287": {
+        "active_sha256": "a878a9ff4c04d9c04bd7f5e26f93a5a946bab9c9a3a23b18a5fb49dc7ad0f9ac",
+        "base_sha256": "a878a9ff4c04d9c04bd7f5e26f93a5a946bab9c9a3a23b18a5fb49dc7ad0f9ac",
+        "source": "mathematics/fixed-map/native_translated_outer_total_band_uniform_escape.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1931": {
+        "active_sha256": "4af3ee302a63c6d3dbe16f1857c42294cc16ba4baeeafec4604e61f8a078b182",
+        "base_sha256": "3ef26e4811e385808368d530266466dc6ea20002a7716efca5584917592af905",
+        "source": "mathematics/fixed-map/native_collective_total_hop_logarithmic_distance_drift.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1932": {
+        "active_sha256": "610691ec83dc98bb2270a8c1d9a812ca9500813f998af49e342116ae17bb0af5",
+        "base_sha256": "1fb6265aad05967f75b906badbd6d79e4a376d93c87ca5596a3fc7a284f0e1e7",
+        "source": "mathematics/fixed-map/native_collective_all_fixed_order_logarithmic_gap_and_balanced_design.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1967": {
+        "active_sha256": "8c0fa313c79b598f2032e4c90af5080934d01c47f37a96105bc40a4414fdd7df",
+        "base_sha256": "8c0fa313c79b598f2032e4c90af5080934d01c47f37a96105bc40a4414fdd7df",
+        "source": "mathematics/fixed-map/native_closed_weyl_gauge_translated_kick_bridge.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2003": {
+        "active_sha256": "4abf82a9617cde3fe655922c165a4166c40240c40ff7a04269f630a2dffd60fd",
+        "base_sha256": "4abf82a9617cde3fe655922c165a4166c40240c40ff7a04269f630a2dffd60fd",
+        "source": "mathematics/fixed-map/native_weighted_stretched_log_filtered_echo_and_joint_scaled_bridge_design.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2040": {
+        "active_sha256": "61f9705fea08a6e8cde211f44fb13daf6095bc5b2e07e1266cbd1704248f9f22",
+        "base_sha256": "61f9705fea08a6e8cde211f44fb13daf6095bc5b2e07e1266cbd1704248f9f22",
+        "source": "mathematics/fixed-map/native_all_degree_translation_group_rigidity.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2046": {
+        "active_sha256": "f5bb9820a4bb9a4532f8e45447147765832681879ecbc145a8dc6d861fcf1e4a",
+        "base_sha256": "f5bb9820a4bb9a4532f8e45447147765832681879ecbc145a8dc6d861fcf1e4a",
+        "source": "mathematics/fixed-map/native_adjacent_binary_polylog_closed_mark_design.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2047": {
+        "active_sha256": "bb3ebf658875ee569a55f943e8e4dc30e3bacdc49d59e123b1d74c766f4fde9c",
+        "base_sha256": "bb3ebf658875ee569a55f943e8e4dc30e3bacdc49d59e123b1d74c766f4fde9c",
+        "source": "mathematics/fixed-map/native_classical_all_degree_total_character_uniform_gap.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2049": {
+        "active_sha256": "78297952a586a91b83af4b2396ee0b602fd9dce56a67ad062415b10047bf663c",
+        "base_sha256": "78297952a586a91b83af4b2396ee0b602fd9dce56a67ad062415b10047bf663c",
+        "source": "mathematics/fixed-map/native_all_degree_quantum_exact_character_permutation_complement_gap.md",
+        "state": "proved"
+      }
+    },
+    "BGS-TRACE-2054": {
+      "BGS-FM-001": {
+        "active_sha256": "2a1997cddef8099eeadc4195f192cbaa5ba72ff6a773513a10274321f7c8eb50",
+        "base_sha256": "2a1997cddef8099eeadc4195f192cbaa5ba72ff6a773513a10274321f7c8eb50",
+        "source": "mathematics/fixed-map/fixed_model_symmetry_theorem.md",
+        "state": "proved"
+      },
+      "BGS-FM-005": {
+        "active_sha256": "71539822752e0b88026650d23dc1285c4dd48a7c040c272fc1d6e19e2b1d9b84",
+        "base_sha256": "71539822752e0b88026650d23dc1285c4dd48a7c040c272fc1d6e19e2b1d9b84",
+        "source": "mathematics/fixed-map/frozen_kick_rank_boundary.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2040": {
+        "active_sha256": "61f9705fea08a6e8cde211f44fb13daf6095bc5b2e07e1266cbd1704248f9f22",
+        "base_sha256": "61f9705fea08a6e8cde211f44fb13daf6095bc5b2e07e1266cbd1704248f9f22",
+        "source": "mathematics/fixed-map/native_all_degree_translation_group_rigidity.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2048": {
+        "active_sha256": "9d5a30451f9de9ec36319e4d3b90fb3d7ee917c4b1498f9837ec7db2374bd4ee",
+        "base_sha256": "9d5a30451f9de9ec36319e4d3b90fb3d7ee917c4b1498f9837ec7db2374bd4ee",
+        "source": "mathematics/fixed-map/native_exact_total_character_quantum_uniform_log_gap.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2049": {
+        "active_sha256": "78297952a586a91b83af4b2396ee0b602fd9dce56a67ad062415b10047bf663c",
+        "base_sha256": "78297952a586a91b83af4b2396ee0b602fd9dce56a67ad062415b10047bf663c",
+        "source": "mathematics/fixed-map/native_all_degree_quantum_exact_character_permutation_complement_gap.md",
+        "state": "proved"
+      }
+    }
+  },
+  "proof_files": {
+    "BGS-TRACE-2053": {
+      "mathematics/fixed-map/native_adjacent_binary_polylog_closed_mark_design.md": {
+        "active_sha256": "f5bb9820a4bb9a4532f8e45447147765832681879ecbc145a8dc6d861fcf1e4a",
+        "base_sha256": "f5bb9820a4bb9a4532f8e45447147765832681879ecbc145a8dc6d861fcf1e4a"
+      },
+      "mathematics/fixed-map/native_all_degree_quantum_exact_character_permutation_complement_gap.md": {
+        "active_sha256": "78297952a586a91b83af4b2396ee0b602fd9dce56a67ad062415b10047bf663c",
+        "base_sha256": "78297952a586a91b83af4b2396ee0b602fd9dce56a67ad062415b10047bf663c"
+      },
+      "mathematics/fixed-map/native_all_degree_translation_group_rigidity.md": {
+        "active_sha256": "61f9705fea08a6e8cde211f44fb13daf6095bc5b2e07e1266cbd1704248f9f22",
+        "base_sha256": "61f9705fea08a6e8cde211f44fb13daf6095bc5b2e07e1266cbd1704248f9f22"
+      },
+      "mathematics/fixed-map/native_all_fixed_powers_every_chord_regularity.md": {
+        "active_sha256": "b94761f75fb5a53f6155a3ebb847de057ce2cd45c56aaa75974b5935dca93fa3",
+        "base_sha256": "b94761f75fb5a53f6155a3ebb847de057ce2cd45c56aaa75974b5935dca93fa3"
+      },
+      "mathematics/fixed-map/native_classical_all_degree_total_character_uniform_gap.md": {
+        "active_sha256": "bb3ebf658875ee569a55f943e8e4dc30e3bacdc49d59e123b1d74c766f4fde9c",
+        "base_sha256": "bb3ebf658875ee569a55f943e8e4dc30e3bacdc49d59e123b1d74c766f4fde9c"
+      },
+      "mathematics/fixed-map/native_closed_weyl_gauge_translated_kick_bridge.md": {
+        "active_sha256": "8c0fa313c79b598f2032e4c90af5080934d01c47f37a96105bc40a4414fdd7df",
+        "base_sha256": "8c0fa313c79b598f2032e4c90af5080934d01c47f37a96105bc40a4414fdd7df"
+      },
+      "mathematics/fixed-map/native_collective_all_fixed_order_logarithmic_gap_and_balanced_design.md": {
+        "active_sha256": "610691ec83dc98bb2270a8c1d9a812ca9500813f998af49e342116ae17bb0af5",
+        "base_sha256": "1fb6265aad05967f75b906badbd6d79e4a376d93c87ca5596a3fc7a284f0e1e7"
+      },
+      "mathematics/fixed-map/native_collective_total_hop_logarithmic_distance_drift.md": {
+        "active_sha256": "4af3ee302a63c6d3dbe16f1857c42294cc16ba4baeeafec4604e61f8a078b182",
+        "base_sha256": "3ef26e4811e385808368d530266466dc6ea20002a7716efca5584917592af905"
+      },
+      "mathematics/fixed-map/native_order_zero_sublinear_chord_angular_egorov.md": {
+        "active_sha256": "986f146db790dc4f9ca7905381d7b689758bc8a79b64c22c8b68ba5386742e03",
+        "base_sha256": "986f146db790dc4f9ca7905381d7b689758bc8a79b64c22c8b68ba5386742e03"
+      },
+      "mathematics/fixed-map/native_translated_outer_total_band_uniform_escape.md": {
+        "active_sha256": "a878a9ff4c04d9c04bd7f5e26f93a5a946bab9c9a3a23b18a5fb49dc7ad0f9ac",
+        "base_sha256": "a878a9ff4c04d9c04bd7f5e26f93a5a946bab9c9a3a23b18a5fb49dc7ad0f9ac"
+      },
+      "mathematics/fixed-map/native_weighted_stretched_log_filtered_echo_and_joint_scaled_bridge_design.md": {
+        "active_sha256": "4abf82a9617cde3fe655922c165a4166c40240c40ff7a04269f630a2dffd60fd",
+        "base_sha256": "4abf82a9617cde3fe655922c165a4166c40240c40ff7a04269f630a2dffd60fd"
+      }
+    },
+    "BGS-TRACE-2054": {
+      "mathematics/fixed-map/fixed_model_symmetry_theorem.md": {
+        "active_sha256": "2a1997cddef8099eeadc4195f192cbaa5ba72ff6a773513a10274321f7c8eb50",
+        "base_sha256": "2a1997cddef8099eeadc4195f192cbaa5ba72ff6a773513a10274321f7c8eb50"
+      },
+      "mathematics/fixed-map/frozen_kick_rank_boundary.md": {
+        "active_sha256": "71539822752e0b88026650d23dc1285c4dd48a7c040c272fc1d6e19e2b1d9b84",
+        "base_sha256": "71539822752e0b88026650d23dc1285c4dd48a7c040c272fc1d6e19e2b1d9b84"
+      },
+      "mathematics/fixed-map/native_all_degree_quantum_exact_character_permutation_complement_gap.md": {
+        "active_sha256": "78297952a586a91b83af4b2396ee0b602fd9dce56a67ad062415b10047bf663c",
+        "base_sha256": "78297952a586a91b83af4b2396ee0b602fd9dce56a67ad062415b10047bf663c"
+      },
+      "mathematics/fixed-map/native_all_degree_translation_group_rigidity.md": {
+        "active_sha256": "61f9705fea08a6e8cde211f44fb13daf6095bc5b2e07e1266cbd1704248f9f22",
+        "base_sha256": "61f9705fea08a6e8cde211f44fb13daf6095bc5b2e07e1266cbd1704248f9f22"
+      },
+      "mathematics/fixed-map/native_exact_total_character_quantum_uniform_log_gap.md": {
+        "active_sha256": "9d5a30451f9de9ec36319e4d3b90fb3d7ee917c4b1498f9837ec7db2374bd4ee",
+        "base_sha256": "9d5a30451f9de9ec36319e4d3b90fb3d7ee917c4b1498f9837ec7db2374bd4ee"
+      }
+    }
+  }
+}

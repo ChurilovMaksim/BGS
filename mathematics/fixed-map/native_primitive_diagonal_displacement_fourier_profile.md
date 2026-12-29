@@ -3,7 +3,7 @@
 **Companion to BGS-TRACE-1950.** Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-**Companion to the actual primitive reroot displacement entropy threshold.** Keep N,m,L, exact W6 rooted coefficients β, primitive labels P_m, probability ν_m=|β|²/Z_m, actual structural area equilibrium μ on the bare torus, and exact same-geometric-primitive opposite-sign displacement mass \(\mathcal D_m(a)\) of all nonzero cyclic lags as in the preceding theorem. Add the exact zero-lag mass: let
+Keep N,m,L, exact W6 rooted coefficients β, primitive labels P_m, probability ν_m=|β|²/Z_m, actual structural area equilibrium μ on the bare torus, and exact same-geometric-primitive opposite-sign displacement mass \(\mathcal D_m(a)\) of all nonzero cyclic lags as in the preceding theorem. Add the exact zero-lag mass: let
 \[
         D_m(a)=Z_m 1_{a=0}+\mathcal D_m(a),\quad
         Z_m=\sum_{x\in P_m}|\beta(x)|^2=1+O(e^{-cm}),

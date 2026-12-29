@@ -1,0 +1,30 @@
+{
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "claims": [
+    {
+      "audit": "record/audits/legacy_batch196_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch196_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-2071",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_constituent": "formalization/Bgs/InverseSecularAlternatingFinite.lean; formalization/Bgs/PositiveEdgeLocalizationFinite.lean; formalization/Bgs/ReversibleReciprocalTransportFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 27 named declarations across both claims; standard axioms)",
+      "registered_state": "proved",
+      "scope": "Strict odd consecutive block positivity, adjacent edges, sharp entropy/power bounds, cardinal & clock insertion nonnative comparator, true positive-edge exponential localization and reversible p-weighted tightness conditional on bounded entropy. No unweighted gap or literal map entropy/canonical law."
+    },
+    {
+      "audit": "record/audits/legacy_batch196_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch196_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-2072",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_constituent": "formalization/Bgs/OddSecularInverseCoordinatesFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 27 named declarations across both claims; standard axioms)",
+      "registered_state": "proved",
+      "scope": "Complete ordered odd finite source amplitude inverse up to common rotation via proper analytic local inverse; exact Jacobians/volume, reference iid hyperbolic-secant bridge, clock tangent only uniformly conditioned. No law of native coordinate vector or literal BGS."
+    }
+  ],
+  "date": "2026-12-29",
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "scope": "Independent scoped analytic/finite/Lean constituent review TRACE2071–2072; no literal pin closure"
+}

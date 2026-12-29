@@ -1,0 +1,30 @@
+{
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "claims": [
+    {
+      "audit": "record/audits/legacy_batch192_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch192_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-2061",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_constituent": "formalization/Bgs/NativeCoupledAutocorrelationSuperplanckFinite.lean; formalization/Bgs/NativeMicroscopicCompletionsFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 22 named declarations across both claims; standard axioms)",
+      "registered_state": "proved",
+      "scope": "Centered near-native mixed common-mark quadratic drift, full signed history counting ell² stability and pointwise calendar bounds; nonnative determinant-matched exact logarithmic prefix completions with additive longer prefix and incompatible canonical limits (8/3, liminf≥16, divergence). No literal unmarked transfer."
+    },
+    {
+      "audit": "record/audits/legacy_batch192_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch192_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-2062",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_constituent": "formalization/Bgs/NativeFullPadicTraceFinite.lean; formalization/Bgs/NativePadicCyclicTraceFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 22 named declarations across both claims; standard axioms)",
+      "registered_state": "proved",
+      "scope": "Native all integer clocks normalized split p-adic trace ideal, divided-power coefficients and cyclic composition orbit valuation refinement, local convergence and determinant congruences. Same-support shrinking or dense algebraic comparison information obstruction at arbitrary prescribed finite 41-adic precision; no archimedean asymptotic."
+    }
+  ],
+  "date": "2026-12-29",
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "scope": "Independent scoped analytic/finite/Lean constituent review TRACE2061–2062; no literal pin closure"
+}

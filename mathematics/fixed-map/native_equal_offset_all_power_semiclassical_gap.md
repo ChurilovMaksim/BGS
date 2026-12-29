@@ -3,7 +3,7 @@
 **Registry:** BGS-TRACE-1909. Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-**Separate prospective seventh-wave improvement.** Use the exact literal native odd-dimensional \(U_N=\exp(iN\tau A_N)M_N\), \(\tau=10^{-80}\), equal-coordinate-offset projector \(P=\Pi_{\rm eq}\), \(V=\operatorname{Ad}(U_N\otimes U_N)\), chronological matrices \(D_j=(U_N\otimes U_N)^j D_0(U_N\otimes U_N)^{-j}\), and compression \(A=P V P\) on the equal-offset two-traceless range. All notation and physical Weyl signs are those of the previous native \(N^{-22}\), \(N^{-6}\), \(N^{-4}\), and direct backward \(N^{-2}\) norm-gap proofs. In particular use the **already established primitive defect reconstruction** of the direct backward stripe proof: for \(X\) commuting exactly with \(D_0\),
+**Heisenberg-relevant native norm-gap theorem.** Use the exact literal native odd-dimensional \(U_N=\exp(iN\tau A_N)M_N\), \(\tau=10^{-80}\), equal-coordinate-offset projector \(P=\Pi_{\rm eq}\), \(V=\operatorname{Ad}(U_N\otimes U_N)\), chronological matrices \(D_j=(U_N\otimes U_N)^j D_0(U_N\otimes U_N)^{-j}\), and compression \(A=P V P\) on the equal-offset two-traceless range. All notation and physical Weyl signs are those of the previous native \(N^{-22}\), \(N^{-6}\), \(N^{-4}\), and direct backward \(N^{-2}\) norm-gap proofs. In particular use the **already established primitive defect reconstruction** of the direct backward stripe proof: for \(X\) commuting exactly with \(D_0\),
 \[
  M_X:=\max_{\text{four primitive one-shore }W_i}\|[X,W_i]\|_{\rm HS}
        \le 2\cdot10^{91}
@@ -15,7 +15,7 @@ The following proof uses more information than (R), namely the uniform commutato
 \[
                \boxed{\quad \|A^2\|\le 1-\tfrac12 N^{-p}.\quad}              \tag{1}
 \]
-In particular choosing \(p=3/4\) gives \(\|A^m\|\le\exp(-\tfrac12 N^{-3/4}\lfloor m/2\rfloor)\). Thus on this actual equal-offset two-traceless sector, at clocks \(m\asymp N\) all polynomial dimension prefactors times the norm bound decay, unlike the previous \(N^{-2}\) gap. This theorem concerns this one compression sector, **not** the complete total-Weyl or multiset monitor, the entire pinned form factor, or the full BGS result.
+In particular choosing \(p=3/4\) gives \(\|A^m\|\le\exp(-\tfrac12 N^{-3/4}\lfloor m/2\rfloor)\). Thus on this actual equal-offset two-traceless sector, at clocks \(m\asymp N\) all polynomial dimension prefactors times the norm bound decay, unlike the previous \(N^{-2}\) gap. The separately proved [critical-cutoff refinement](native_equal_offset_all_power_critical_cutoff.md) reaches the exponent \(2/3\) with a fixed map-dependent positive constant, not the prefactor \(1/2\) of (1). This theorem concerns this one compression sector, **not** the complete total-Weyl or multiset monitor, the entire pinned form factor, or the full BGS result.
 
 ## 1. Exact classical observation groups
 

@@ -1,0 +1,338 @@
+{
+  "baseline": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "tree": "0224b03e0be658419f014e82a280ef29c4c21b38",
+  "new_path": "formalization/Bgs/SparseGraphActivityConstituents.lean",
+  "new_sha256": "4d194da49f3d65435ff935faf2cc276018e532a9fc5087f40ef5d3b25bfff993",
+  "new_bytes": 16082,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "4827215af4eed2651e933b3a4253cbfab95fec5226ac94a50aa611bb12465fc3",
+  "required_root_import": "import Bgs.SparseGraphActivityConstituents",
+  "additional_baseline_sources": {
+    "formalization/Bgs/NativeActivityDephasingFinite.lean": "07c9f7b8c7aa6293ca0b75aaf90358f3b9372346aba4e586b3f1663b0321e927",
+    "formalization/Bgs/NativeStaticOneEndpointMacroblockFinite.lean": "567111d68f1f82d2e66b2087429bd2a472d6c9f174363ef41d801a17383ce4a2",
+    "formalization/Bgs/RawCollectiveColumnZeroFinite.lean": "06328ec09ed872414a6ad8ca08d162ee83b3978a73a9e42c1b4a8f936dcacfa6",
+    "formalization/Bgs/SparseAffineConditionedCollectiveDesignFinite.lean": "71bc6e973f138c2005899358ef439ed68970419eb0d27ba780491dbd0684e77c"
+  },
+  "claim_entries": {
+    "BGS-TRACE-1941": "14bce0ddcfbf146562fd1001461bbe0155fdb1b28e2d9b7b48c21d710eae6697",
+    "BGS-TRACE-1942": "e7cb55eddb7198e80a3d633088b7be9bd20283ed5e497ca0ae2d5d39d8fe84f5",
+    "BGS-TRACE-1943": "859ff24695b422002c3148c73360be0768001c9a0bc1af584349237ec7692245",
+    "BGS-TRACE-1944": "0dfda90fddcbf3e0a89494fe2f984a6f08c4d6f36548e83c679fab0435c098ad"
+  },
+  "math_sources": {
+    "mathematics/fixed-map/native_sparse_affine_conditioned_collective_design.md": "805679dd0c2b1e1454ba8ccab02dfae07feb1ff13f7db2ae8379fd0c44b55cc4",
+    "mathematics/fixed-map/native_static_one_endpoint_macroblock_gap.md": "42f57b4a51bbfbae2722cf2268368e7caf1bf238d397d964173538578a25cd88",
+    "mathematics/fixed-map/native_raw_collective_column_zero_reduction.md": "af32a4e56e9d7ca56c0a63ef48a7f516776d53b9c05e0651f3cc0b973da2bdc1",
+    "mathematics/fixed-map/native_sign_distinct_activity_dephasing_polynomial.md": "866f64e8e448d3d30476a47f8d8f5238b1e5441130e974d93cf43181b016272a"
+  },
+  "reviewed_current_sources": {
+    "mathematics/fixed-map/native_raw_collective_column_zero_reduction.md": "af32a4e56e9d7ca56c0a63ef48a7f516776d53b9c05e0651f3cc0b973da2bdc1",
+    "mathematics/fixed-map/native_sign_distinct_activity_dephasing_polynomial.md": "866f64e8e448d3d30476a47f8d8f5238b1e5441130e974d93cf43181b016272a",
+    "mathematics/fixed-map/native_sparse_affine_conditioned_collective_design.md": "368054cea80d9619d586eaf3a0794904c73f45bf9536c3bc73be53f89a1c3c78",
+    "mathematics/fixed-map/native_static_one_endpoint_macroblock_gap.md": "0f61af5909440ba8c26fd814c72ad550f80fc4beed08ecb625149da997129f60"
+  },
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.LinearAlgebra.Matrix.Kronecker": {
+      "source_path": "Mathlib/LinearAlgebra/Matrix/Kronecker.lean",
+      "source_sha256": "2b246b20d1348c0e4343932599e7eb6b8c9288d9bf4c7b1111a318fc389ade02"
+    },
+    "Mathlib.Algebra.BigOperators.Ring.Finset": {
+      "source_path": "Mathlib/Algebra/BigOperators/Ring/Finset.lean",
+      "source_sha256": "472cd5000412d8ec35c8b9ee919b2aeedbf0a830033a55009aad436595923809"
+    },
+    "Mathlib.Data.ZMod.Basic": {
+      "source_path": "Mathlib/Data/ZMod/Basic.lean",
+      "source_sha256": "c910cf5089e3f961c495763c0a6c9609bcb8033f500faa1e7e4f0666f7eb5f99"
+    },
+    "Mathlib.Analysis.Normed.Group.Basic": {
+      "source_path": "Mathlib/Analysis/Normed/Group/Basic.lean",
+      "source_sha256": "85d307e042cb03073a2e9160c52adbfcef85c921d2f9b17584b13597d8a5c7bc"
+    },
+    "Mathlib.Analysis.SpecialFunctions.Exp": {
+      "source_path": "Mathlib/Analysis/SpecialFunctions/Exp.lean",
+      "source_sha256": "df9c7572f9816cccc1a7f8f6b03c2e11200654c18251fc7869c69ae63c20b9a6"
+    },
+    "Mathlib.Data.Complex.Basic": {
+      "source_path": "Mathlib/Data/Complex/Basic.lean",
+      "source_sha256": "e279bd6369e83ebf6716e17a8f38c81c812020753472cac5e7ae2a501790b760"
+    }
+  },
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "baseline_project_config": {
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "theorem_statement_sha256": {
+    "weighted_fibre_probability": "3cdd0a314a1b6f2115fa689a52f63c4ef55b1899e521ec34bf2f0201e44fb6be",
+    "background_probability": "70b45b920ef7430d921c813ce4766bd2e5ceca583c054f2026f16d1f4566e8c8",
+    "normalized_fourier_budget": "58dc41ad0db771b0b1360311fd9b93a9780ebbbbd87b62628e60d200019cd4c9",
+    "weighted_dual_product": "20afbf1623e9ab9a258a1c6aa7270e663dc0a9f07bddca7932bfd27f4ad238ed",
+    "relative_fourier_error": "f2a4febc639e7ecbd77c2a264b1bb78cb2ae09462e0c41fbedf49134313b965f",
+    "endpointEmbed_injective": "1b9e1d67b5974f7cb7d1733d33ffd071c32b3c4905c4846ffb364694e848472f",
+    "endpoint_graph_factorization": "dc7c9714988e95bebf7f0bbdb0336ba56840027ea783a9212e9f2a82d7714c35",
+    "endpoint_masked_factorization": "bb69ad2654718a593c4fc821985834e6c0e09e3803979f00b22f0a861e5251e6",
+    "relative_endpoint": "a99a43cffb43515d6325048fa5071528386b4f05f6ae190d1eb8c79bf4fed2e9",
+    "free_leg_squared_mass": "548dccf637e03bb73cae0f4d751893b80f981ecefa82331c6a3cc9c9c00694e0",
+    "event_complement_product": "8f5bc7e0cb5f0d0cc5b99fe974ac9c08874c2694b68157b5acac2b5b270c3f20",
+    "augmented_signed_ie": "6d45ac9ec10cd00575de4efe1b616110ef19e29ca34b3e1324e034dceba8110b",
+    "permutation_offset_sum": "c72bbc07dbb9a69586d417960c0796e43eaf8bf80bfd82db03cb86e9cc7d7421",
+    "offset_unit_coefficient": "cbcb55f25cb11a83a5a1662817e578b5ba9c782f5e93b530e32ecc5fbf5919a0",
+    "offset_linear_form": "11c898a4b59de4a0da49ca1a67d4f319935cbf43ad7c69c08d2404b1e816c179",
+    "unit_affine_completion": "06475681a7753edbb6d21ebe3343245ea2ebc5b5ea633694dee2d0b9231ce1c5",
+    "offset_unit_mod_odd": "5022878c43813a569dfd2526f27ba2364caba7bd08626dddc3cc00c00334f6dc",
+    "activity_power": "38e087c5ef80de3549bd06aed292cc10fd39662f2c3a98fd29512c4e379dabd2",
+    "zero_activity_coeff": "9ec86416527ffb7f242622ad4a9c44e6bc4bda5bda54f53d31cda6fd105e2a92",
+    "activity_coeff_above_degree": "3b8606576e626237aec1b20b5741014f52f7eee4b014e41fc5a45f155810954a",
+    "active_nonzero_subtraction": "46cfff4a0b612037e94508be8ec62f3d7175b799c315aa2186c86e1a5b8a14a7",
+    "active_complex_attenuation": "5300c480101ddd5dcd7cdcea3c4267434f4edad678b87c3ec3714081b32791ff",
+    "activity_coeff_sum": "7185162f8be1a7c2b427631015e7a56761a86e9a84fccb7a3347cf801413644e",
+    "activity_coeff_scale": "9fb905164e39ab5bdbf0a47b6768e2912f1151e541469749686df81cd93b243e",
+    "activity_polynomial_eval": "d7a1b05ce600e94f9c94bfb1058abcb5715446e7017208c6fcae664c9ae4a44b"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.SparseGraphActivityConstituents.weighted_fibre_probability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.background_probability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.normalized_fourier_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.weighted_dual_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.relative_fourier_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.endpointEmbed_injective": [
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.endpoint_graph_factorization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.endpoint_masked_factorization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.relative_endpoint": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.free_leg_squared_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.event_complement_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.augmented_signed_ie": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.permutation_offset_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.offset_unit_coefficient": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.offset_linear_form": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.unit_affine_completion": [
+      "propext"
+    ],
+    "Bgs.SparseGraphActivityConstituents.offset_unit_mod_odd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.activity_power": [
+      "propext"
+    ],
+    "Bgs.SparseGraphActivityConstituents.zero_activity_coeff": [
+      "propext"
+    ],
+    "Bgs.SparseGraphActivityConstituents.activity_coeff_above_degree": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.active_nonzero_subtraction": [
+      "propext"
+    ],
+    "Bgs.SparseGraphActivityConstituents.active_complex_attenuation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.activity_coeff_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.activity_coeff_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.activity_polynomial_eval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "import_axioms": {
+    "Bgs.SparseGraphActivityConstituents.weighted_fibre_probability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.background_probability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.normalized_fourier_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.weighted_dual_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.relative_fourier_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.endpointEmbed_injective": [
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.endpoint_graph_factorization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.endpoint_masked_factorization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.relative_endpoint": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.free_leg_squared_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.event_complement_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.augmented_signed_ie": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.permutation_offset_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.offset_unit_coefficient": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.offset_linear_form": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.unit_affine_completion": [
+      "propext"
+    ],
+    "Bgs.SparseGraphActivityConstituents.offset_unit_mod_odd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.activity_power": [
+      "propext"
+    ],
+    "Bgs.SparseGraphActivityConstituents.zero_activity_coeff": [
+      "propext"
+    ],
+    "Bgs.SparseGraphActivityConstituents.activity_coeff_above_degree": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.active_nonzero_subtraction": [
+      "propext"
+    ],
+    "Bgs.SparseGraphActivityConstituents.active_complex_attenuation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.activity_coeff_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.activity_coeff_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.SparseGraphActivityConstituents.activity_polynomial_eval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "fresh_post_reset": true,
+  "artifact_sha256": {
+    "sparse-graph-activity.patch": "cf4defb1da47fbd2c910ffb5203d5876b50a0fdaaeebabbae925b14fd6fefa57",
+    "Module.log": "63aa638b497187b8b7da10543c808249b8c79549d138e34737eebc1b5c4a0f22",
+    "ImportCheck.lean": "b20daa4d95afb9f50f6c3e6f65758b9dd2c1a4ac5db2685127c209006b178504",
+    "ImportCheck.log": "e20dd139b61907c28c8f620aa3302f29faeb0d653366c6322f5212e1b3d790ed",
+    "named_constituents.json": "450eeae393d51a8b67b76d488af718eceeeaf0fc9ccd90b1e1dbf9b06b419c4e",
+    "independent_sparse_graph_activity.py": "df48890d3cad92ff36a50ffb34dd7f70721cede685b75944bca3200b83bce1dd",
+    "independent.log": "64522cd5047d96801a7d9c8f322e6ea046369a13f03c72cd6ed1f6b43ea04c1c",
+    "independent-O.log": "64522cd5047d96801a7d9c8f322e6ea046369a13f03c72cd6ed1f6b43ea04c1c",
+    "sparse-graph-activity-review.md": "12cf7d0785151970a5ce25a5187e6c258521d668724fca923f7dfa9b917c1817",
+    "replay_cycle52.py": "f910432732b0c3e9b2f997a4904774e7c92377bbdf3698df6e6573fea86ceefe",
+    "review-provenance.json": "a2b255e62373858761e7d62270adcf9aae8a54f849b621cab829ffb59518c398",
+    "companion-reviewed-scope.json": "3f7b25c125f1e9cb012c885daf036bf8a2da07bb60585356851d10f90efd6427",
+    "companion-reviewed-source.patch": "87feca10627c99872e233b5b2ef0ba9a1a0b5e5d9d59b1a3271a6b7d7d898ab0"
+  }
+}

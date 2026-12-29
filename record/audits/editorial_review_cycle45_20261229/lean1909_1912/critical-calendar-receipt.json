@@ -1,0 +1,357 @@
+{
+  "baseline": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "tree": "0224b03e0be658419f014e82a280ef29c4c21b38",
+  "new_path": "formalization/Bgs/CriticalCalendarConstituents.lean",
+  "new_sha256": "bcdb8b73ef241aa1a25622ca061524845ff9ba8b8a6a1801ba0e99988de6d417",
+  "new_bytes": 15616,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "4827215af4eed2651e933b3a4253cbfab95fec5226ac94a50aa611bb12465fc3",
+  "required_root_import": "import Bgs.CriticalCalendarConstituents",
+  "additional_baseline_sources": {
+    "formalization/Bgs/GenericWindingInformationFinite.lean": "3e280747a407fa5328952af3a48db1b187c6875b4ea9ddd2b7bb00e4128633e1",
+    "formalization/Bgs/MacroblockPairWireFinite.lean": "5f50fe11606be6b24ef89f8cc6b2acf05bb9fece915b3174904b2e8967864642",
+    "formalization/Bgs/NativeEqualOffsetAllPowerSemiclassicalGapFinite.lean": "c667c94e5ca761de0d745fdaa191bae24da854f8df5e43970000401c039abe6a",
+    "formalization/Bgs/NativeEqualOffsetPairPeriodicHeisenbergFinite.lean": "178c2347af7ff33902d08281e5428995a46bc85cdf4fbe6d362921d05a3a73d0",
+    "formalization/Bgs/PhaseRobustDifferenceFinite.lean": "83745d36352bc4bf2202743602bbd96aac1b6a9c4a0f4908182d2bfd362f1b53",
+    "formalization/Bgs/TorusCovarianceFinite.lean": "c01f2238a573cee994468074eb597a7c470e114f25ab1ffc82eb3201760455e0",
+    "mathematics/fixed-map/native_equal_offset_all_power_critical_cutoff.md": "a803b382d753136371e99774680040171f9edb15c249bd04753664599443d360",
+    "mathematics/fixed-map/native_equal_offset_pair_periodic_heisenberg_deletion.md": "23649569cace85b7a93b772bf47bbda86a1d618adda0480dc4cce0c4079313c0",
+    "mathematics/fixed-map/native_equal_offset_repeated_subrecord_free_seams.md": "9b6ac626145c9756df9622cc4028e8ad59a26cdc0d5ed199555ff455fabeb57e",
+    "mathematics/fixed-map/native_winding_intensity_torus_covariance.md": "86c0428aa84c06ba25726ebdf24c3ba54c9602500094b83db2b72df65d04323e"
+  },
+  "claim_entries": {
+    "BGS-TRACE-1909": "80269ac734e9c32b4effdb50ab4a2d09c965f9cf39098cf8eb420a7df77af1de",
+    "BGS-TRACE-1910": "df32bd61c638f782551bc29c8e057758debfb839596e252bf6ff834e051ed86a",
+    "BGS-TRACE-1911": "db2c61399576a826b4cc623dda169b099d891ea57f3378f332b2ca90dff21256",
+    "BGS-TRACE-1912": "d1a92325d45349bf0dfd69bf09ae20369d0d7d6020429c69b7501a1360562ca6"
+  },
+  "math_sources": {
+    "mathematics/fixed-map/native_equal_offset_all_power_semiclassical_gap.md": "dafb2253e559dea3710e3f254e327595d82693d27908c1026fca42bd8344fc17",
+    "mathematics/fixed-map/native_generic_clock_winding_information.md": "09c773e77bda372153625779f1e76d86c2543e3b0a5bb89cc6d55a902c132da7",
+    "mathematics/fixed-map/actual_macroblock_pair_wire_heisenberg_deletion.md": "6408aae6221a9388030d3bdb700d540068d61d4c271d121f6dd038eaadfbd364",
+    "mathematics/fixed-map/phase_robust_arbitrary_difference_calendar_gap.md": "530183693c63522d5c6317c82e8b7b8964c36128171732619c3995617e719772"
+  },
+  "reviewed_current_sources": {
+    "mathematics/fixed-map/native_equal_offset_all_power_semiclassical_gap.md": "dafb2253e559dea3710e3f254e327595d82693d27908c1026fca42bd8344fc17",
+    "mathematics/fixed-map/native_equal_offset_all_power_critical_cutoff.md": "a803b382d753136371e99774680040171f9edb15c249bd04753664599443d360",
+    "mathematics/fixed-map/native_equal_offset_pair_periodic_heisenberg_deletion.md": "23649569cace85b7a93b772bf47bbda86a1d618adda0480dc4cce0c4079313c0",
+    "mathematics/fixed-map/native_equal_offset_repeated_subrecord_free_seams.md": "9b6ac626145c9756df9622cc4028e8ad59a26cdc0d5ed199555ff455fabeb57e",
+    "mathematics/fixed-map/native_generic_clock_winding_information.md": "09c773e77bda372153625779f1e76d86c2543e3b0a5bb89cc6d55a902c132da7",
+    "mathematics/fixed-map/native_winding_intensity_torus_covariance.md": "86c0428aa84c06ba25726ebdf24c3ba54c9602500094b83db2b72df65d04323e",
+    "mathematics/fixed-map/actual_macroblock_pair_wire_heisenberg_deletion.md": "6408aae6221a9388030d3bdb700d540068d61d4c271d121f6dd038eaadfbd364",
+    "mathematics/fixed-map/phase_robust_arbitrary_difference_calendar_gap.md": "530183693c63522d5c6317c82e8b7b8964c36128171732619c3995617e719772"
+  },
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.Analysis.InnerProductSpace.SingularValues": {
+      "source_path": "Mathlib/Analysis/InnerProductSpace/SingularValues.lean",
+      "source_sha256": "ce8193fcd5d226845a71f66b8ca7ad385358916a6e0e688745410ac412ed5c81"
+    },
+    "Mathlib.Analysis.MeanInequalities": {
+      "source_path": "Mathlib/Analysis/MeanInequalities.lean",
+      "source_sha256": "aea57be3b9fba6441497656bbdf98633ab43b41ccbc6a45bde71c5d3e1e9fcdc"
+    },
+    "Mathlib.Tactic.Linarith": {
+      "source_path": "Mathlib/Tactic/Linarith.lean",
+      "source_sha256": "0581fd9f80f34d728ad628e7c1fb5a93d36cb9cb48d469fbc797869e83ebe0a6"
+    },
+    "Mathlib.Tactic.Ring": {
+      "source_path": "Mathlib/Tactic/Ring.lean",
+      "source_sha256": "d3ef5c49ebbd1108ce3f935e5ad95485e143abf02f28c027dba4bb6f3be8196e"
+    },
+    "Mathlib.Tactic.FieldSimp": {
+      "source_path": "Mathlib/Tactic/FieldSimp.lean",
+      "source_sha256": "924a11d74ca2851409f1d78284affbd60c21c9d54ac5bb4fb4676f17cbecb679"
+    },
+    "Mathlib.Algebra.BigOperators.Ring.Finset": {
+      "source_path": "Mathlib/Algebra/BigOperators/Ring/Finset.lean",
+      "source_sha256": "472cd5000412d8ec35c8b9ee919b2aeedbf0a830033a55009aad436595923809"
+    }
+  },
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "baseline_project_config": {
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "theorem_statement_sha256": {
+    "criticalTailBound": "b595262a4ca7340fb1b64faa083401b773c1dc914beb8266fe30dd5455da3033",
+    "cutoffLowNorm": "bfb55415e39209380ebbdc321027c2b67c12c7aee6759bf68051afce1f1e8903",
+    "criticalCutoffContradiction": "ae2ce29209c0b3f215b744c57278eb298fa5ff32c53a9cc3a83f256d6a49074d",
+    "criticalEgorovTerms": "b652aa7a0dd7a50c4b40a636797003409e162696f1131331974360cf81d343db",
+    "finiteContractionPowers": "9d9a5f1a873a52d4d0e7939648420c012e782e2da81623aa6af153cca1996cf4",
+    "eigenPowerComparison": "dbc3e1fd0984dd7d232c4e058dfda293dd4b966703bc4a8663b329c20b1763c9",
+    "shiftedCovariance": "3291e495b0517399c890f47233342237ac6e83d040327306dcd34a92e6164dee",
+    "shiftedCovarianceNormalized": "483a533dad66efdb9aca75158f1c41181c1d0d1059276ed73dff15a6cf7db52c",
+    "finiteDecoderMass": "d484fd0c28c4826aa8474c8c44c5227b02a44c63c0493a66bf6a868e41f93f82",
+    "finiteIntensityTestBound": "498255deb7353eddea8fc11d1ab1bd7e1e07cdeed2d0a296e219ae874133bc56",
+    "movingCalendarEven": "5feb759a99bbb3fd4183d96d59d458a7c851847113704b6a24d3f039a1b6f46b",
+    "movingCalendarBound": "c17d401733f8b3d8cafe6d8843cca9a2aaf7184ef337f536261adaecbca0492b",
+    "arbitraryProjectionPairBudget": "a2a440d38f8a1ffca86171500dde26a6bafd7c9746558277e8369fd9a37c03eb",
+    "chronologicalExpansion": "c3c82b2a489f71af245b7c6d0a3eb16c9ac00e3d8d57b5bb1a61ea0842896d41",
+    "twoClassMergedDistinct": "0bd4b13f7050b1499db99512bbc2a499398b40fd353f37eefa1db4ec82b2ef1c",
+    "partitionBoundTransfer": "dd3858878e31d0571a452d337fc3b61cb6868ed19a1799f7377fd86c71e7ed0a",
+    "twistedRatioErrorIdentity": "7db85cab0a1598fdf3d8af9fa32b81078672b71c4bd121516e151067c2c3b10b",
+    "twistedInverseErrorIdentity": "bfb16e7caaf6b87871abb6386cae22356964850862fec30d63dd81900a9e7202",
+    "twistedRatioErrorBound": "e0d1485c3f40961a6bf990c18f264542aa13a5895174348773fa1f90dd7646bc",
+    "wirePathProduct": "4b7b483fbb09251a3abbd3296873b18e2b8c50d3bd62b4735c3598b3b1925dac",
+    "closedWireTrace": "63894baca7d085b95d030145226938ea05e9b0e5ef827f532b92c6defb26348d",
+    "finiteWireNormBudget": "bed05f5b55e61ec12fbb1aa008be2be2634de8393bec1f5aab522564984e34b0",
+    "coarseningExponentialBudget": "c336708be596205c429c5e4d6463fb00a1ed4cef87077c6c0143b0ffa19281e6",
+    "pairGapExponential": "2643e4baccd2302a738c5b415337ce52f82aca32e484eac24e299feee1530682",
+    "movingCalendarExponential": "c58b78cff1d24063a4ea183bec387a1e922e28b60ee6fd6c260645198a406964"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.CriticalCalendarConstituents.criticalTailBound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.cutoffLowNorm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.criticalCutoffContradiction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.criticalEgorovTerms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.finiteContractionPowers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.eigenPowerComparison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.shiftedCovariance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.shiftedCovarianceNormalized": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.finiteDecoderMass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.finiteIntensityTestBound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.movingCalendarEven": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.movingCalendarBound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.arbitraryProjectionPairBudget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.chronologicalExpansion": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.twoClassMergedDistinct": [
+      "propext"
+    ],
+    "Bgs.CriticalCalendarConstituents.partitionBoundTransfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.twistedRatioErrorIdentity": [
+      "propext"
+    ],
+    "Bgs.CriticalCalendarConstituents.twistedInverseErrorIdentity": [
+      "propext"
+    ],
+    "Bgs.CriticalCalendarConstituents.twistedRatioErrorBound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.wirePathProduct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.closedWireTrace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.finiteWireNormBudget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.coarseningExponentialBudget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.pairGapExponential": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.movingCalendarExponential": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "import_axioms": {
+    "Bgs.CriticalCalendarConstituents.criticalTailBound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.cutoffLowNorm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.criticalCutoffContradiction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.criticalEgorovTerms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.finiteContractionPowers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.eigenPowerComparison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.shiftedCovariance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.shiftedCovarianceNormalized": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.finiteDecoderMass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.finiteIntensityTestBound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.movingCalendarEven": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.movingCalendarBound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.arbitraryProjectionPairBudget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.chronologicalExpansion": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.twoClassMergedDistinct": [
+      "propext"
+    ],
+    "Bgs.CriticalCalendarConstituents.partitionBoundTransfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.twistedRatioErrorIdentity": [
+      "propext"
+    ],
+    "Bgs.CriticalCalendarConstituents.twistedInverseErrorIdentity": [
+      "propext"
+    ],
+    "Bgs.CriticalCalendarConstituents.twistedRatioErrorBound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.wirePathProduct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.closedWireTrace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.finiteWireNormBudget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.coarseningExponentialBudget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.pairGapExponential": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CriticalCalendarConstituents.movingCalendarExponential": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "fresh_post_reset": true,
+  "artifact_sha256": {
+    "critical-calendar.patch": "facf2e13d5a0889e7d17c0390fdec477801bed18d85d94466e64b403b3f73714",
+    "Module.log": "83d692bd6be41f6099e17ebcd4b72329c7899309b9a1ddb071f5e84b62d4f346",
+    "ImportCheck.lean": "b397033f14a29d28c2f183059767ef88f5e2dc62c565888d6ba06373588c74f0",
+    "ImportCheck.log": "cd099bfd4f8e20c1a30630e7ef5d24de947ffb3aff0009d0c37fd79573fc54b9",
+    "named_constituents.json": "d46cdc470298c446ff9231ca6ed20b91141db9a01798c78f4ed23ba701f4fc89",
+    "independent_critical_calendar.py": "776b67acaf05d53a3591e5235b7065e7aa54317fcde55c50501319046b74383f",
+    "independent.log": "ff49a6aec6318229693f6b6bbb0afab908bca346f5bdb8cf883434b0e9b18e2a",
+    "independent-O.log": "ff49a6aec6318229693f6b6bbb0afab908bca346f5bdb8cf883434b0e9b18e2a",
+    "critical-calendar-review.md": "48d6c3c475f8b4d3b4ad7ef02128fcfc0e5ade35d95ea8f844e3ccd20a4aa53a",
+    "replay_cycle45.py": "07205fd2f815655ef5bbfda770fd91e1b56bc52740cf35d459b4128560bab986"
+  }
+}

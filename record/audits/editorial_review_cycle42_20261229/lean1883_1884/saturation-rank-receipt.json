@@ -1,0 +1,419 @@
+{
+  "baseline": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "tree": "0224b03e0be658419f014e82a280ef29c4c21b38",
+  "new_path": "formalization/Bgs/SaturationRankConstituents.lean",
+  "new_sha256": "fe467c30dbc12e0be3f12d3f0a960a832dd57d5e89b424a286b1902247d4aa89",
+  "new_bytes": 17111,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "4827215af4eed2651e933b3a4253cbfab95fec5226ac94a50aa611bb12465fc3",
+  "required_root_import": "import Bgs.SaturationRankConstituents",
+  "additional_baseline_sources": {
+    "formalization/Bgs/NativeRankBudgetFinite.lean": "f5669abea479a98d118fa3c4759604224deafb230e9ea23ae79779eb262d5e20",
+    "formalization/Bgs/ResonantBareCountFinite.lean": "d2c128e3c6967fbfd02bfb77e3e8910ca73c4861c1c29ab88a8122ed5a855dc8",
+    "formalization/Bgs/W6ClusterExtremalFinite.lean": "5e32a8858b34b9d26941095144e8a4e1f26c3dd82a834cc2b1a9595819275236",
+    "mathematics/fixed-map/actual_w6_large_counting_fields.md": "04d178c596624476e761d666a504f146b8b81c8563548dd8a9adc636cfddf805",
+    "mathematics/fixed-map/actual_w6_saturation_front.md": "899c7474aa40b7e1ea1c0da0b1595b82de801edcdae91eff758f43afa4cb6053",
+    "mathematics/fixed-map/filtered_vs_count_ui.md": "061cc55446c6d773574d9fa8b2717eb6b5b7c8a4b7b5d04a9583800017240cd1",
+    "mathematics/fixed-map/literal_N41_clark.md": "4cd4d747664db61ccfad7bc9f97cced34b87b80dac7b63b0d2834f7ee6ae3d47",
+    "mathematics/fixed-map/noncyclic_all_odd.md": "a37a4e421d04a17f36091125d77fe33081cc422ba37653bac1a7f24a0dab5784",
+    "mathematics/fixed-map/single_exterior_field.md": "51c7961707489743207e18cf52037fbcb5bce603d6a52ad707806bb4e2c1eefe"
+  },
+  "claim_entries": {
+    "BGS-TRACE-1883": "b1ac41dc42e8982d8887f24af4747a3376ef19777ee51ac485c4de82e8550673",
+    "BGS-TRACE-1884": "62ea16382521afb8e9fc6eff1d74c31d9c5cdc9e0eebe8dca0381a405b24e225"
+  },
+  "math_sources": {
+    "mathematics/fixed-map/w6_saturation_extremal_information_barrier.md": "4bc9f4f4027abc2be35d15ef05cba6fa2af87be4c714984ba92af12b93380ab2",
+    "mathematics/fixed-map/native_rank_budget_transport.md": "d2ddcc096d6612eafcc688d1183756697c84ec294f77b671bea0365626d422e5"
+  },
+  "reviewed_current_sources": {
+    "mathematics/fixed-map/w6_saturation_extremal_information_barrier.md": "4bc9f4f4027abc2be35d15ef05cba6fa2af87be4c714984ba92af12b93380ab2",
+    "mathematics/fixed-map/actual_w6_large_counting_fields.md": "04d178c596624476e761d666a504f146b8b81c8563548dd8a9adc636cfddf805",
+    "mathematics/fixed-map/actual_w6_saturation_front.md": "899c7474aa40b7e1ea1c0da0b1595b82de801edcdae91eff758f43afa4cb6053",
+    "mathematics/fixed-map/native_rank_budget_transport.md": "d2ddcc096d6612eafcc688d1183756697c84ec294f77b671bea0365626d422e5",
+    "mathematics/fixed-map/single_exterior_field.md": "51c7961707489743207e18cf52037fbcb5bce603d6a52ad707806bb4e2c1eefe",
+    "mathematics/fixed-map/noncyclic_all_odd.md": "a37a4e421d04a17f36091125d77fe33081cc422ba37653bac1a7f24a0dab5784",
+    "mathematics/fixed-map/literal_N41_clark.md": "4cd4d747664db61ccfad7bc9f97cced34b87b80dac7b63b0d2834f7ee6ae3d47",
+    "mathematics/fixed-map/filtered_vs_count_ui.md": "061cc55446c6d773574d9fa8b2717eb6b5b7c8a4b7b5d04a9583800017240cd1"
+  },
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic": {
+      "source_path": "Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
+      "source_sha256": "1f36a9802233e878953d809b16e020beaf0ace5afd4c8279d47b52af6ee186bf"
+    },
+    "Mathlib.Analysis.Convex.SpecificFunctions.Basic": {
+      "source_path": "Mathlib/Analysis/Convex/SpecificFunctions/Basic.lean",
+      "source_sha256": "e79c5a4a582d71e9e21968dc2fc23aa2be280de780ffdedd1d50ba23cffc9c32"
+    },
+    "Mathlib.Analysis.InnerProductSpace.SingularValues": {
+      "source_path": "Mathlib/Analysis/InnerProductSpace/SingularValues.lean",
+      "source_sha256": "ce8193fcd5d226845a71f66b8ca7ad385358916a6e0e688745410ac412ed5c81"
+    },
+    "Mathlib.Analysis.MeanInequalities": {
+      "source_path": "Mathlib/Analysis/MeanInequalities.lean",
+      "source_sha256": "aea57be3b9fba6441497656bbdf98633ab43b41ccbc6a45bde71c5d3e1e9fcdc"
+    },
+    "Mathlib.Tactic.Linarith": {
+      "source_path": "Mathlib/Tactic/Linarith.lean",
+      "source_sha256": "0581fd9f80f34d728ad628e7c1fb5a93d36cb9cb48d469fbc797869e83ebe0a6"
+    },
+    "Mathlib.Tactic.Ring": {
+      "source_path": "Mathlib/Tactic/Ring.lean",
+      "source_sha256": "d3ef5c49ebbd1108ce3f935e5ad95485e143abf02f28c027dba4bb6f3be8196e"
+    },
+    "Mathlib.Tactic.FieldSimp": {
+      "source_path": "Mathlib/Tactic/FieldSimp.lean",
+      "source_sha256": "924a11d74ca2851409f1d78284affbd60c21c9d54ac5bb4fb4676f17cbecb679"
+    },
+    "Mathlib.Data.ZMod.Basic": {
+      "source_path": "Mathlib/Data/ZMod/Basic.lean",
+      "source_sha256": "c910cf5089e3f961c495763c0a6c9609bcb8033f500faa1e7e4f0666f7eb5f99"
+    }
+  },
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "baseline_project_config": {
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "theorem_statement_sha256": {
+    "logBounds": "fc497ff92db00227c7d18f17785fa21becebaaae74d247a6f4362821abc68c2e",
+    "logEnergyLoss": "f3449c0f5732228096abc4a7ffc4c9dd049d071c0ebbf55acdac74d154ae1132",
+    "logEnergyNonnegative": "57435b122edeeb09f46b89a8e9e73dbed1756e68dcf2048a706d36f93b0f6dad",
+    "finiteHighTail": "a244070df8a4eeb004d9a9b662fed23f14ce1faad0ba381b368f3ef8d7fa6beb",
+    "finiteTailSandwich": "6164ac4a7b1545bb36ca05040dc79e7423771e1fce74a3f5ccdfdfea7d47d967",
+    "blockTransfer": "38ee208d252161549b5055ce1fbd09048f06f4158835065ca56ef4b3046ee06b",
+    "finiteMatchedCountBudget": "5fc3634ecd0ad84dc8c9f7532fb3a39e26895e482dafb80a023e8f7ac646b433",
+    "toothBadBudget": "e2570f2c47df49cc8a133be276ea34e46f4486facca3c4a112cf37a2cbfade2f",
+    "rankBudgetGoodTeeth": "09121ad871eca0c57dd4c70b7c3fad2275e90f3d2a4544a4f7dbcbf4d103286d",
+    "tailCutoffStability": "e71bb79b13c320323571240aaf086e467e13bfd86b6e189b4150dd051429a9f7",
+    "N41Row1": "4f41e0c93ec2ee1586ca4d07dbf5ffceb8189403cf1b9b7dbea35a5300d12bc2",
+    "N41Row2": "5ff8d91d3d33078e348f9a142d9a34cfad0de78c8c76fd7b349ee63608b90876",
+    "N41Row3": "b4df154ea87bebc1a5ec82fd31405ab323dea33ec9dc475cae969ed9fb09a54c",
+    "N41Row4": "401366bb2867bf7ca07880507f4019b2eb0d2c238694934b6f7561ad66ee3edf",
+    "countComparison": "4ea8d0790673a0f91f9278607e3db0f121fa9d2d2edb4ce7ee645825d7f26a16",
+    "logRatioStrict": "fbc0456b0af0c026d469bd61a7916b894cba80137fd2366d2c9b9b0069e777ef",
+    "logResponseStrict": "1e60c23da3aba9144c67b4414a70af777684d3373f2d3906f9aab37cbc903010",
+    "finiteResponseStrict": "8361c8e172316b074e4d4b785efec5f52ef947ff79950f30e958a8e7516c619c",
+    "finiteKernelDiagonal": "53c6e25a5070e51befe454fa74efb1e2ce38de945a71592396a3ac98955201da",
+    "finiteFejerDiagonalLower": "5dfffc392b8939b2944576a40b6de9f07a49d2275f80a2dab99012bc9f20627a",
+    "finiteSymmetricKernelBudget": "3a3341ce7fecc7467a5a3ac9903a304eb2547760802b0660bf6e25b93f0cdbc2",
+    "imaginaryFactorNormSq": "58906bee41903f86f8c6d36a85d830058b1c21489bd7f93eb6ee0b9b3d86d314",
+    "finiteProductModulus": "565a99d84e710e76e3b855c8f637f4e5c018b8ead8e025b0e635c46cefec77ed",
+    "finiteProductNonzero": "6e0fc779db667afd3516517f946621fa8363986b7b2d54fdbc3ce02db6a92880",
+    "finiteProductLogModulus": "d02aecd9eb984bd38a9fc2cad7fab81aef1a05b6cceea5c47bef87b115ed9606",
+    "finiteLowTail": "b94f0591d54ee3f8d4e9e587d5dd447aa2052e9cfbed98b6d766beb869587a2d",
+    "N41TraceSignPowers": "494f8395c46c8eb70e6cf0405c55f053530f40d090afc12bb7a06fd35bd176c9",
+    "finiteTau41Guard": "29216be15a516b05f5c51f2f11b39bed3a6d29bd7f06b2f0710e837d2f295323",
+    "exteriorTailPoint": "0902444d191b794381bc8f1694d5d7599d743d0320760e204220fabdee7c1ccd",
+    "exteriorTailBudget": "a66ce07074f590e86da49d4387f7f63f02eb5f6e6576852cd566b71b9e7d5351"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.SaturationRankConstituents.logBounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.logEnergyLoss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.logEnergyNonnegative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.finiteHighTail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.finiteTailSandwich": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.blockTransfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.finiteMatchedCountBudget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.toothBadBudget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.rankBudgetGoodTeeth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.tailCutoffStability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.N41Row1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.N41Row2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.N41Row3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.N41Row4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.countComparison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.logRatioStrict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.logResponseStrict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.finiteResponseStrict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.finiteKernelDiagonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.finiteFejerDiagonalLower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.finiteSymmetricKernelBudget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.imaginaryFactorNormSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.finiteProductModulus": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.finiteProductNonzero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.finiteProductLogModulus": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.finiteLowTail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.N41TraceSignPowers": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.finiteTau41Guard": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.exteriorTailPoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.exteriorTailBudget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "import_axioms": {
+    "Bgs.SaturationRankConstituents.logBounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.logEnergyLoss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.logEnergyNonnegative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.finiteHighTail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.finiteTailSandwich": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.blockTransfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.finiteMatchedCountBudget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.toothBadBudget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.rankBudgetGoodTeeth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.tailCutoffStability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.N41Row1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.N41Row2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.N41Row3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.N41Row4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.countComparison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.logRatioStrict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.logResponseStrict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.finiteResponseStrict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.finiteKernelDiagonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.finiteFejerDiagonalLower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.finiteSymmetricKernelBudget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.imaginaryFactorNormSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.finiteProductModulus": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.finiteProductNonzero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.finiteProductLogModulus": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.finiteLowTail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.N41TraceSignPowers": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.finiteTau41Guard": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.exteriorTailPoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SaturationRankConstituents.exteriorTailBudget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "fresh_post_reset": true,
+  "artifact_sha256": {
+    "saturation-rank.patch": "746ed3b17a9ca1ef6f668886a1d5083f2a5712bf6ccd36f7e608d3efd26b26f5",
+    "Module.log": "66b557187f3a832ca87ff8daf9749b16255c4a4362674b074820c08494b40c44",
+    "ImportCheck.lean": "b127e956bfcead03ace201332d1f383ee5b221d5bf0921e553118db13f41181f",
+    "ImportCheck.log": "91d64135b4d0cd6a233ca311ae965756e9735e17cc438149556d94ba3bdbdb23",
+    "named_constituents.json": "7dfecf6402dbb6f722f3eadafcde7b62012639cbaa47d7fdf8484aaaeddd20d2",
+    "independent_saturation_rank.py": "dced0c46693e28377869a8addd2fe56363510466288ea30329be5bf5998a1be4",
+    "independent.log": "13ddcf7772b639bdf678d7c27f99c277450b9871e2bcc5bae1f4a9c69136a49b",
+    "independent-O.log": "13ddcf7772b639bdf678d7c27f99c277450b9871e2bcc5bae1f4a9c69136a49b",
+    "saturation-rank-review.md": "cf0c27880f6886f23b3f7c89a0b9cfea56b54426950422ff8e35be3935260d8a",
+    "replay_cycle42.py": "a94ed0ef5eaa17b5fba65c69583ea6e5c26b9f0530d50c67933c3a1d3f54987b"
+  }
+}

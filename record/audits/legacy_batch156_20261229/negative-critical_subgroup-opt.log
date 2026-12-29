@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle51/negative.py", line 30, in <module>
+    beta=F(1,2); ck(F(1,2)<1-beta)
+                 ^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle51/negative.py", line 5, in ck
+    if not x:raise ArithmeticError(sys.argv[1]+' rejected')
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: critical_subgroup rejected

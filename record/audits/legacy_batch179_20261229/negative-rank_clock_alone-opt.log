@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle57/negative.py", line 22, in <module>
+    a,b=F(3,5),F(3,5);g=a+b-1;demand(g>0 and 2*g-b>0)
+                              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle57/negative.py", line 4, in demand
+    if not q:raise ArithmeticError('false scope '+sys.argv[1])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: false scope rank_clock_alone

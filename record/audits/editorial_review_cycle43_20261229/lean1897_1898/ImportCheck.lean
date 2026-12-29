@@ -1,0 +1,57 @@
+import Bgs.GraphFusionConstituents
+#check Bgs.GraphFusionConstituents.productSumExact
+#print axioms Bgs.GraphFusionConstituents.productSumExact
+#check Bgs.GraphFusionConstituents.basisSumExact
+#print axioms Bgs.GraphFusionConstituents.basisSumExact
+#check Bgs.GraphFusionConstituents.basisNormalizedL2
+#print axioms Bgs.GraphFusionConstituents.basisNormalizedL2
+#check Bgs.GraphFusionConstituents.finiteTwoBasisRaw
+#print axioms Bgs.GraphFusionConstituents.finiteTwoBasisRaw
+#check Bgs.GraphFusionConstituents.finitePairedNormalization
+#print axioms Bgs.GraphFusionConstituents.finitePairedNormalization
+#check Bgs.GraphFusionConstituents.commonStarNormalization
+#print axioms Bgs.GraphFusionConstituents.commonStarNormalization
+#check Bgs.GraphFusionConstituents.indexInflation
+#print axioms Bgs.GraphFusionConstituents.indexInflation
+#check Bgs.GraphFusionConstituents.finiteFusedMass
+#print axioms Bgs.GraphFusionConstituents.finiteFusedMass
+#check Bgs.GraphFusionConstituents.fusedPairSquaredNorm
+#print axioms Bgs.GraphFusionConstituents.fusedPairSquaredNorm
+#check Bgs.GraphFusionConstituents.exactPatternInversion
+#print axioms Bgs.GraphFusionConstituents.exactPatternInversion
+#check Bgs.GraphFusionConstituents.sparseEigenvalueUpper
+#print axioms Bgs.GraphFusionConstituents.sparseEigenvalueUpper
+#check Bgs.GraphFusionConstituents.sparseStableEigenvalueUpper
+#print axioms Bgs.GraphFusionConstituents.sparseStableEigenvalueUpper
+#check Bgs.GraphFusionConstituents.sparseDeterminantUpper
+#print axioms Bgs.GraphFusionConstituents.sparseDeterminantUpper
+#check Bgs.GraphFusionConstituents.periodicMultiple
+#print axioms Bgs.GraphFusionConstituents.periodicMultiple
+#check Bgs.GraphFusionConstituents.periodicModulo
+#print axioms Bgs.GraphFusionConstituents.periodicModulo
+#check Bgs.GraphFusionConstituents.gcdFixedPoint
+#print axioms Bgs.GraphFusionConstituents.gcdFixedPoint
+#check Bgs.GraphFusionConstituents.fixedPolynomialCompression
+#print axioms Bgs.GraphFusionConstituents.fixedPolynomialCompression
+#check Bgs.GraphFusionConstituents.fusedFiberL2
+#print axioms Bgs.GraphFusionConstituents.fusedFiberL2
+#check Bgs.GraphFusionConstituents.normalizedTwoBasis
+#print axioms Bgs.GraphFusionConstituents.normalizedTwoBasis
+#check Bgs.GraphFusionConstituents.chargedAutomorphismNetwork
+#print axioms Bgs.GraphFusionConstituents.chargedAutomorphismNetwork
+#check Bgs.GraphFusionConstituents.primitiveFusedAbsoluteMass
+#print axioms Bgs.GraphFusionConstituents.primitiveFusedAbsoluteMass
+#check Bgs.GraphFusionConstituents.commonStarAllOrders
+#print axioms Bgs.GraphFusionConstituents.commonStarAllOrders
+#check Bgs.GraphFusionConstituents.periodicNeg
+#print axioms Bgs.GraphFusionConstituents.periodicNeg
+#check Bgs.GraphFusionConstituents.periodicIntMultiple
+#print axioms Bgs.GraphFusionConstituents.periodicIntMultiple
+#check Bgs.GraphFusionConstituents.periodicIntModulo
+#print axioms Bgs.GraphFusionConstituents.periodicIntModulo
+#check Bgs.GraphFusionConstituents.fixedLaurentCompression
+#print axioms Bgs.GraphFusionConstituents.fixedLaurentCompression
+#check Bgs.GraphFusionConstituents.allDistinctIndicatorExpansion
+#print axioms Bgs.GraphFusionConstituents.allDistinctIndicatorExpansion
+#check Bgs.GraphFusionConstituents.positiveShiftDeterminantBound
+#print axioms Bgs.GraphFusionConstituents.positiveShiftDeterminantBound

@@ -1,0 +1,338 @@
+{
+  "baseline": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "tree": "0224b03e0be658419f014e82a280ef29c4c21b38",
+  "new_path": "formalization/Bgs/CanonicalArcFactorialConstituents.lean",
+  "new_sha256": "3411479a39f594b9c2d4c7822ba67b1565f7415de89cabedcc83f4be324f2b1a",
+  "new_bytes": 15032,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "4827215af4eed2651e933b3a4253cbfab95fec5226ac94a50aa611bb12465fc3",
+  "required_root_import": "import Bgs.CanonicalArcFactorialConstituents",
+  "additional_baseline_sources": {
+    "formalization/Bgs/ArithmeticSubgroupAffineMonitorFinite.lean": "aa361f9382caeec6eb12bc493037b7453b3d254b6da6acf12b6edbaac4f068f5",
+    "formalization/Bgs/NativeQuantitativeGeneratorPhaseWeakTransferFinite.lean": "fea22ef0ac6cf19a9e3d9bbe2907dfc52df5d78e02c00415a79b3b6c229f0c8a",
+    "formalization/Bgs/NativeRmsCanonicalTransferFinite.lean": "d57ab8ea6256f31be538aa1b2ea1ec32eca5d795b192b422d1cec7a5cc1f029b",
+    "formalization/Bgs/SharpLocalFactorialTransportHierarchyFinite.lean": "fc99063acade262782cdb3e7f58c7e04a91d2b7c6da29f180a87efa64eb09341"
+  },
+  "claim_entries": {
+    "BGS-TRACE-1977": "15b76fceab28c81ccbc74d617f7c444b031e474dc88b184cf7d0fa29f42dcde3",
+    "BGS-TRACE-1978": "87619e9bf26729c53f0e1f6c65de275b6a53473d80a5e216cffedec19a3d0e57",
+    "BGS-TRACE-1979": "466b72f3acd0b0f270a26b09e8c082b04a0309195a35d8a329264cf73a715ccc",
+    "BGS-TRACE-1980": "86ea32d8c1640334cb6561ec6a2ff51cfabe0dde2d89506f4fba709db476e5da"
+  },
+  "math_sources": {
+    "mathematics/fixed-map/native_rms_canonical_transfer_and_bare_cubic_window.md": "43a21b6a6914eb1b9ebd991c858a74f57d2b775b524858ff939295370cb77f02",
+    "mathematics/fixed-map/native_quantitative_logarithmic_generator_phase_weak_transfer.md": "af8f2c18f6af0c654b51da64b095175e554640070e9041283d72e97cf55bd308",
+    "mathematics/fixed-map/native_polynomial_index_arithmetic_subgroup_affine_monitor_design.md": "86b173d49bd6e847f9422e4e737cc16c88ddd19ff0758fbb3a0818998d38ee2f",
+    "mathematics/fixed-map/sharp_local_factorial_moment_transport_hierarchy.md": "39bb7d3c2a320cb973a1ba0da838a5c2881772d0bd0a3cd9f0782e36f606e4e5"
+  },
+  "reviewed_current_sources": {
+    "mathematics/fixed-map/native_rms_canonical_transfer_and_bare_cubic_window.md": "d2f9e662a28206d61e2d4a0ddbb1f90f0b812ca8f322574003622e91881ed511",
+    "mathematics/fixed-map/native_quantitative_logarithmic_generator_phase_weak_transfer.md": "740a61d1e53baa920d6f6b9206aa63e1a06f5df7d1f43b1c839c4676ed9de984",
+    "mathematics/fixed-map/native_polynomial_index_arithmetic_subgroup_affine_monitor_design.md": "7ab6424b22941a5df171d6ae6373f7e051966b7ad8e68d3c9461e9226ff090dc",
+    "mathematics/fixed-map/sharp_local_factorial_moment_transport_hierarchy.md": "c4b0add401384a6e905b66bd085f004ad428c1f8c42abc8410accb087e7a0f97"
+  },
+  "allowed_pending_source_baselines": {
+    "mathematics/fixed-map/native_rms_canonical_transfer_and_bare_cubic_window.md": "43a21b6a6914eb1b9ebd991c858a74f57d2b775b524858ff939295370cb77f02",
+    "mathematics/fixed-map/native_quantitative_logarithmic_generator_phase_weak_transfer.md": "af8f2c18f6af0c654b51da64b095175e554640070e9041283d72e97cf55bd308",
+    "mathematics/fixed-map/native_polynomial_index_arithmetic_subgroup_affine_monitor_design.md": "86b173d49bd6e847f9422e4e737cc16c88ddd19ff0758fbb3a0818998d38ee2f",
+    "mathematics/fixed-map/sharp_local_factorial_moment_transport_hierarchy.md": "39bb7d3c2a320cb973a1ba0da838a5c2881772d0bd0a3cd9f0782e36f606e4e5"
+  },
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.Analysis.Complex.Basic": {
+      "source_path": "Mathlib/Analysis/Complex/Basic.lean",
+      "source_sha256": "a3bcb36c68213d371e7a48bc84c2b70b6595fdf7de424fe1f84b98c95e2f39db"
+    },
+    "Mathlib.Analysis.Real.Sqrt": {
+      "source_path": "Mathlib/Analysis/Real/Sqrt.lean",
+      "source_sha256": "d6055b85eb3279133dd76eead0e1306032314c2c42c99b431b07e6aad654da86"
+    },
+    "Mathlib.Algebra.BigOperators.Ring.Finset": {
+      "source_path": "Mathlib/Algebra/BigOperators/Ring/Finset.lean",
+      "source_sha256": "472cd5000412d8ec35c8b9ee919b2aeedbf0a830033a55009aad436595923809"
+    },
+    "Mathlib.Data.Fintype.BigOperators": {
+      "source_path": "Mathlib/Data/Fintype/BigOperators.lean",
+      "source_sha256": "bfa35992c02f47d7c78a5425ea3c4eecba0ad54de1b5752db565b37de11148c0"
+    },
+    "Mathlib.Data.Fintype.Perm": {
+      "source_path": "Mathlib/Data/Fintype/Perm.lean",
+      "source_sha256": "e8756bd3968e86cfcd80327198dbd8ef239ec320ade1db544663b0b09cdfe611"
+    },
+    "Mathlib.Data.Fintype.CardEmbedding": {
+      "source_path": "Mathlib/Data/Fintype/CardEmbedding.lean",
+      "source_sha256": "c80a43cc580276d27c987976ee393659992710aab844c84dcc9a91af4cdf0a3c"
+    },
+    "Mathlib.LinearAlgebra.Matrix.Trace": {
+      "source_path": "Mathlib/LinearAlgebra/Matrix/Trace.lean",
+      "source_sha256": "8053b04dc1c67b3a7d14262acc43b574e521940085e031726947f3c2241b7a73"
+    },
+    "Mathlib.Topology.Instances.Real.Lemmas": {
+      "source_path": "Mathlib/Topology/Instances/Real/Lemmas.lean",
+      "source_sha256": "f36816a654a9a6c3c07d4197ca61b9b00bda9971984a02cbe176c96728e17027"
+    }
+  },
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "baseline_project_config": {
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "theorem_statement_sha256": {
+    "canonical_weight_continuous": "ef215a8c20697663ba3f306efe1fc4c6f094ec74de732fedc069ff3bef5b5a87",
+    "derivative_weight_continuous": "84f710a52fd006394fdb5ca7ad31da80d3b49caa2d58070dd723375a7de0bab0",
+    "canonical_weight_breakpoints": "27e14387d9a0bd95a462ced5de5fbfb10cdf5f312f9e8c54c6fc5b58aebc7154",
+    "canonical_weight_zero_outside": "d951f28ebc12cd872befb4cf891044dd987a2858d7c9b283c4c86f6eda31e7e2",
+    "finite_second_difference": "1230788ba3a4f477a92a11b3f5d028262a7d91e007b88eb256bf68d4b2e0e91a",
+    "sum_cube_le_cube_sum": "ead8be30250316d971ae6eb277404cdef20761203f02ee0042eac63212f29db3",
+    "incoming_cube_energy": "abbad37d8c921d7fba7a216323e85349e355a2d9aefc98dcb5d188c1edca9d3c",
+    "source_cube_conservation": "08afc7f27f73d3c44ce76d24d6652cec26a9b56e7dde1011a4c7a5c37e378300",
+    "bad_occupancy_cauchy": "5f7e4e0139b761b868f9a423b45caf15ba6efdc8c09df68b319ed1f48e9aeaec",
+    "centered_energy": "34b7969df1cd86242d5efb274aec31f5277f64a9be903e1d3b91ffbfbc84b717",
+    "covariance_trace_expansion": "9e2f628dc68c40dcd1964f807417a4b449878609fb7223282153f05f6ca7d7f7",
+    "diagonal_covariance_cap": "08ebc16b2969f55a8829047d4491269876633c1f0a3637e46125882f14dca528",
+    "positive_cutoff_count": "18d678e075241e4a7073e775f38acc52717a0de80b611d83804ac8c095678869",
+    "subgroup_coset_membership": "3bbfe57cbc4aa263a4634b59064b6375e944cba1d8275da5709efabd03938c2a",
+    "subgroup_coset_injective": "778f627b09720e3a19e053f040dd9bb9b2e7729596bf9322ddcd9be5a022dc02",
+    "high_residue_fibre_card": "d3f6b9e0a8a0c130f20d4a7649f4d92bd568d3f946156bc8424743c4a79d1572",
+    "coset_power_split": "4861b729456a92f33df3b6d122b9823629b1cc284717bc41948d02606e576167",
+    "transpose_annihilator": "2a6a758d6f0bed0707bb44714661076e14ed3371c323ef1c1b6024fa9cdd6072",
+    "coset_difference_divisible": "e6598c96bad6ef75305c3eb166fbceea697e149933030e36cf3a8ef3230b7f81",
+    "distinct_label_pairs": "f8b74bba580ffec7a1cb9cf865229e548d3520b2ee3fca12756aa29fc0c4dd74",
+    "factorial_label_card": "34702b08d5b55438c1cb72f877a6b2c500abe241b178792ad5f1e1b92034226e",
+    "bad_tuple_count": "bb3d388c41ce82ae6641c0b16b7fd3522da136fc482e8f6a99c5e728dafdbd7f",
+    "threshold_q_comparison": "a5f92572c415d3b4f70c59b97a5d91727a0af844c53f3eedf23940f677e116f4"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.CanonicalArcFactorialConstituents.canonical_weight_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.derivative_weight_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.canonical_weight_breakpoints": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.canonical_weight_zero_outside": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.finite_second_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.sum_cube_le_cube_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.incoming_cube_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.source_cube_conservation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.bad_occupancy_cauchy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.centered_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.covariance_trace_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.diagonal_covariance_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.positive_cutoff_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.subgroup_coset_membership": [
+      "propext"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.subgroup_coset_injective": [
+      "propext"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.high_residue_fibre_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.coset_power_split": [],
+    "Bgs.CanonicalArcFactorialConstituents.transpose_annihilator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.coset_difference_divisible": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.distinct_label_pairs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.factorial_label_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.bad_tuple_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.threshold_q_comparison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "import_axioms": {
+    "Bgs.CanonicalArcFactorialConstituents.canonical_weight_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.derivative_weight_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.canonical_weight_breakpoints": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.canonical_weight_zero_outside": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.finite_second_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.sum_cube_le_cube_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.incoming_cube_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.source_cube_conservation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.bad_occupancy_cauchy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.centered_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.covariance_trace_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.diagonal_covariance_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.positive_cutoff_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.subgroup_coset_membership": [
+      "propext"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.subgroup_coset_injective": [
+      "propext"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.high_residue_fibre_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.coset_power_split": [],
+    "Bgs.CanonicalArcFactorialConstituents.transpose_annihilator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.coset_difference_divisible": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.distinct_label_pairs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.factorial_label_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.bad_tuple_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CanonicalArcFactorialConstituents.threshold_q_comparison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "fresh_post_reset": true,
+  "artifact_sha256": {
+    "canonical-arc-factorial.patch": "ae3397ecea05d6fa2f63fa59623c91c807ed4d5e64b1f322f7b77c479cbb5748",
+    "Module.log": "bf4d3db50baf24ecc092002ad0502f425ff99e9d29653c6664469d1986a46414",
+    "ImportCheck.lean": "f6612e9870a2854d49059dc914f893e4f95d7e5849d677db6ebb0622f8b84a0c",
+    "ImportCheck.log": "ebbd44479685985a2882b8da5740dff493e170a8c1f38e5a814dca8572c44a7b",
+    "named_constituents.json": "b1fc180b1b0db6c31fb5c6fcd29c957247aa7a44744bee6425f30f8088869ee3",
+    "independent_canonical_arc_factorial.py": "da8e71d7f0fc8cf363c02a65523fafa8d7e7e9d73da4642245c481b394d5001c",
+    "independent.log": "9c6cf0492241251c440b4b0db48ed9d042e4bdfe3934949c97a31ecbfc72a587",
+    "independent-O.log": "9c6cf0492241251c440b4b0db48ed9d042e4bdfe3934949c97a31ecbfc72a587",
+    "canonical-arc-factorial-review.md": "92142e0d1d0e546baa90f66a37a2ee03b14ba116191210807845125dd9c44f43",
+    "replay_cycle61.py": "de25d050c8ddc57e4e333b915d189c80a56ad1b4bf3ff3c23c0eb4f29c8d6d2d",
+    "review-provenance.json": "d82a25a76ec655c9294fa0cd3affec5675567a0cb9f476a7ea97be3d14c85740",
+    "companion-reviewed-scope.json": "54a8d6ffc3688e6f65ceeb2e753a5064300de4882b13dfd3e86f42a197756089",
+    "companion-reviewed-source.patch": "9c90c1d79629630647bdeb14269177f6111c8ff64db8324b24e086d5a52b82cb"
+  }
+}

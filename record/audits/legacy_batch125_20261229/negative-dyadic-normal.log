@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle45/independent.py", line 113, in <module>
+    require(sum(F(1,4**j)*j*j for j in range(20))<=F(1,4),'bad_dyadic_constant')
+  File "/workspace/shared/bgs-editor-fm-cycle45/independent.py", line 10, in require
+    if not ok: raise ArithmeticError(label)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: bad_dyadic_constant

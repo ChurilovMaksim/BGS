@@ -3,7 +3,7 @@
 **Companion to BGS-TRACE-1885.** Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-With the notation and hypotheses of the fixed-mesh binary-coding theorem, let \(d_H(u,v)=L^{-1}\#\{j:u_j\ne v_j\}\) and \(W_{1,H}\) denote 1-Wasserstein for this *normalized Hamming cost*. Let \(L_N\to\infty\), \(h=h(a)\). If \(r=\limsup_N(\log N)/L_N<h\), then
+With the notation and hypotheses of the fixed-mesh binary-coding theorem in TRACE1880, let \(d_H(u,v)=L^{-1}\#\{j:u_j\ne v_j\}\) and \(W_{1,H}\) denote 1-Wasserstein for this *normalized Hamming cost*. Let \(L_N\to\infty\), \(h=h(a)\). If \(r=\limsup_N(\log N)/L_N<h\), then
 \[
  \liminf_N W_{1,H}(P^b_{N,a,L_N},Q^b_{a,L_N})
  \ \ge\ H_{\rm Ber}^{-1}(h-r),

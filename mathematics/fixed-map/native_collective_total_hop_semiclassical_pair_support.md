@@ -3,7 +3,7 @@
 **Companion to BGS-TRACE-1929.** Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-**Prospective tenth-wave new structural theorem.** Retain the actual literal native two-copy adjoint \(V=\operatorname{Ad}(U_N\otimes U_N)\), \(\tau=10^{-80}\), the exact collective total-hop coordinate projection \(P_+=\sum_cP_c\otimes P_{-c}\), the real collective all-power groups and the classical two-point \(L^2\) gap of the independently reviewed ninth-wave collective theorem. Let \(A_+=P_+VP_+\), \(D_j^+=(U_N\otimes U_N)^j(Z\otimes Z)(U_N\otimes U_N)^{-j}\), \(Z=W_{(0,1)}\). The prior theorem's two-chart quantum delocalization treated the two-copy Hilbert--Schmidt Weyl coefficient charts. Here we analyze a different, four-endpoint physical semiclassical measure of the same actual operator vectors, including their high-high sector.
+Retain the actual literal native two-copy adjoint \(V=\operatorname{Ad}(U_N\otimes U_N)\), \(\tau=10^{-80}\), the exact collective total-hop coordinate projection \(P_+=\sum_cP_c\otimes P_{-c}\), the real collective all-power groups and the classical two-point \(L^2\) gap of the independently reviewed ninth-wave collective theorem. Let \(A_+=P_+VP_+\), \(D_j^+=(U_N\otimes U_N)^j(Z\otimes Z)(U_N\otimes U_N)^{-j}\), \(Z=W_{(0,1)}\). The prior theorem's two-chart quantum delocalization treated the two-copy Hilbert--Schmidt Weyl coefficient charts. Here we analyze a different, four-endpoint physical semiclassical measure of the same actual operator vectors, including their high-high sector.
 
 **Theorem.** For any sequence of sufficiently large odd dimensions and unit \(X_N\in\operatorname{ran}P_+\) with squared two-step loss
 \[

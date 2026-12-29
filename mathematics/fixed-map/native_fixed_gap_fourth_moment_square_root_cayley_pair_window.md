@@ -1,6 +1,6 @@
 # Fixed-gap fourth moment of native spectral blocks and square-root transfer of the arithmetic pair law
 
-**Proposed claim:** BGS-TRACE-2009. Analytic proof candidate, independent review and mandatory verification at the integrated SHA required.
+**Registry:** BGS-TRACE-2009. Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 ## Statement
 

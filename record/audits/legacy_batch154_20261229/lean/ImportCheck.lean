@@ -1,0 +1,13 @@
+import StableActualAffineBareSpectatorFinite
+import UniformGaugeCocyclePhaseConditioningFinite
+#print axioms Bgs.StableActualAffineBareSpectatorFinite.recenteredLift
+#print axioms Bgs.StableActualAffineBareSpectatorFinite.liftGrid
+#print axioms Bgs.StableActualAffineBareSpectatorFinite.blockBudget
+#print axioms Bgs.StableActualAffineBareSpectatorFinite.phaseDifference
+#print axioms Bgs.StableActualAffineBareSpectatorFinite.tripleBudget
+#print axioms Bgs.UniformGaugeCocyclePhaseConditioningFinite.markRecurrence
+#print axioms Bgs.UniformGaugeCocyclePhaseConditioningFinite.anchorPair
+#print axioms Bgs.UniformGaugeCocyclePhaseConditioningFinite.localCocycle
+#print axioms Bgs.UniformGaugeCocyclePhaseConditioningFinite.oddProperIndex
+#print axioms Bgs.UniformGaugeCocyclePhaseConditioningFinite.pairRemoval
+#print axioms Bgs.UniformGaugeCocyclePhaseConditioningFinite.phaseFiberBudget

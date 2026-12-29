@@ -1,0 +1,426 @@
+{
+  "baseline": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "tree": "0224b03e0be658419f014e82a280ef29c4c21b38",
+  "new_path": "formalization/Bgs/CollectiveScalarConstituents.lean",
+  "new_sha256": "7b610ec8805e80472de8e08ebd0c4aaf0e86c2b4417db43a6418b28ea9384359",
+  "new_bytes": 17741,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "4827215af4eed2651e933b3a4253cbfab95fec5226ac94a50aa611bb12465fc3",
+  "required_root_import": "import Bgs.CollectiveScalarConstituents",
+  "additional_baseline_sources": {
+    "formalization/Bgs/GrowingCarrierPhaseFinite.lean": "78f54e42c902bc50bd7694096057f5fe677cebdc0c04b0a08d7fbcb9286220e7",
+    "formalization/Bgs/MultishoreMonitorCoarseFinite.lean": "d8fcb6918ef32d71182529278541f7f728322cd3e465900b3b006f3adc79fe17",
+    "formalization/Bgs/NativeCollectiveTotalHopDelocalizationFinite.lean": "d765cd71de8d57bbed4f26ba588f29ae6165fe9928eee5c8ba79fcf99c6aecc6",
+    "formalization/Bgs/NativeStaticExteriorSameLabelFinite.lean": "06c1b3bf308346416ecc6416aef65a7e8ef581b22e045ce29c2726e476f897f6",
+    "formalization/Bgs/VaryingWeightSparseCalendarFinite.lean": "20bcdee20500675b825b45c3859a9fd1bd2e81adc22dc65f272a675e6e0ed6d3",
+    "mathematics/fixed-map/varying_weight_sparse_observation_calendar_companion.md": "4796ebccbb6edf510bd63aec9b01e540157d4a0b0a9e722d7102f2a26bb367c5"
+  },
+  "claim_entries": {
+    "BGS-TRACE-1917": "3d12fa342e829284e4da332e8475975ad17d255737036795c3162253e4cc7253",
+    "BGS-TRACE-1918": "1236eb46f7d9a4d85b4b6f0fe7fe0839c4efe27e384ec513c0c882c5cef5c7bb",
+    "BGS-TRACE-1919": "83e2afa4844770229b9bc6c68b68c67caa141192978347128b16a6e9464f06bb",
+    "BGS-TRACE-1920": "9651a85fd591bd49d580206854b8d3b979254a6abab39907259fe83a265cbc49"
+  },
+  "math_sources": {
+    "mathematics/fixed-map/native_collective_total_hop_classical_gap_quantum_delocalization.md": "677303aabeaf9f2952bb0d952cabb2f125fbf22ae36c13659c8bdb37121b72f3",
+    "mathematics/fixed-map/native_static_exterior_same_label_pair_gap.md": "2b9db1065d3a79b5c6b35fbcd2028436823a08728f19c85b04e8193b651ab47f",
+    "mathematics/fixed-map/separated_weight_multishore_monitor_and_coarse_obstruction.md": "96a634c161a1c93ed5dcb8f186d20cae20722016fd111df9e9bd631f15f67da7",
+    "mathematics/fixed-map/native_growing_carrier_quotient_phase_law.md": "5a7825c2a64d3bf0fec8901094b135a4b15d5146d4de0178c31167e911a6259f"
+  },
+  "reviewed_current_sources": {
+    "mathematics/fixed-map/native_collective_total_hop_classical_gap_quantum_delocalization.md": "677303aabeaf9f2952bb0d952cabb2f125fbf22ae36c13659c8bdb37121b72f3",
+    "mathematics/fixed-map/native_static_exterior_same_label_pair_gap.md": "2b9db1065d3a79b5c6b35fbcd2028436823a08728f19c85b04e8193b651ab47f",
+    "mathematics/fixed-map/separated_weight_multishore_monitor_and_coarse_obstruction.md": "96a634c161a1c93ed5dcb8f186d20cae20722016fd111df9e9bd631f15f67da7",
+    "mathematics/fixed-map/varying_weight_sparse_observation_calendar_companion.md": "4796ebccbb6edf510bd63aec9b01e540157d4a0b0a9e722d7102f2a26bb367c5",
+    "mathematics/fixed-map/native_growing_carrier_quotient_phase_law.md": "5a7825c2a64d3bf0fec8901094b135a4b15d5146d4de0178c31167e911a6259f"
+  },
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.Analysis.InnerProductSpace.SingularValues": {
+      "source_path": "Mathlib/Analysis/InnerProductSpace/SingularValues.lean",
+      "source_sha256": "ce8193fcd5d226845a71f66b8ca7ad385358916a6e0e688745410ac412ed5c81"
+    },
+    "Mathlib.Analysis.MeanInequalities": {
+      "source_path": "Mathlib/Analysis/MeanInequalities.lean",
+      "source_sha256": "aea57be3b9fba6441497656bbdf98633ab43b41ccbc6a45bde71c5d3e1e9fcdc"
+    },
+    "Mathlib.Tactic.Linarith": {
+      "source_path": "Mathlib/Tactic/Linarith.lean",
+      "source_sha256": "0581fd9f80f34d728ad628e7c1fb5a93d36cb9cb48d469fbc797869e83ebe0a6"
+    },
+    "Mathlib.Tactic.Ring": {
+      "source_path": "Mathlib/Tactic/Ring.lean",
+      "source_sha256": "d3ef5c49ebbd1108ce3f935e5ad95485e143abf02f28c027dba4bb6f3be8196e"
+    },
+    "Mathlib.Tactic.FieldSimp": {
+      "source_path": "Mathlib/Tactic/FieldSimp.lean",
+      "source_sha256": "924a11d74ca2851409f1d78284affbd60c21c9d54ac5bb4fb4676f17cbecb679"
+    },
+    "Mathlib.LinearAlgebra.Matrix.Block": {
+      "source_path": "Mathlib/LinearAlgebra/Matrix/Block.lean",
+      "source_sha256": "67732b3a0aecc12968edfc5333d5da4d723f8888541427a6d833f57301599ae3"
+    },
+    "Mathlib.GroupTheory.Index": {
+      "source_path": "Mathlib/GroupTheory/Index.lean",
+      "source_sha256": "13e9e7c4892b39faaeb35aa203e9c006c9c88f1f0739126329fd4b5ee170cdda"
+    },
+    "Mathlib.Algebra.BigOperators.Ring.Finset": {
+      "source_path": "Mathlib/Algebra/BigOperators/Ring/Finset.lean",
+      "source_sha256": "472cd5000412d8ec35c8b9ee919b2aeedbf0a830033a55009aad436595923809"
+    }
+  },
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "baseline_project_config": {
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "theorem_statement_sha256": {
+    "collectiveChargeLinear": "2609a039b5fe40aa66df5c97202c92dbdaf3be229dd8d9e3ca00086e5c755316",
+    "initialLaterAnchor": "78cf05d0c99576c0dd2a0be74b2b4bf6288d86f852dce32e4b64c2a983058263",
+    "singleShoreStripe": "9b381fddc75d2b2a9880669e985509b3b707a82324b8986acb583c4153d92993",
+    "integerNoAlias": "e59706d7ef0ffd99aa243c0fe4cdea0b68f7dee29e742445803e99a80480a2df",
+    "separatedMagnitude": "a9ab42a4d871c259f4a5abb92251d527de849d5a2ef8728cb87cb98999a7c341",
+    "geometricWeightSeparation": "ebe8fa4422adc72740e221843b4d9f2bebd31f03cea373aabf7c10c38b97861d",
+    "scalarBlockMultiply": "bfdcfa1c3bd1831a815731ba30de5779e8c7d8c79200efbc4f8596eb03894238",
+    "scalarBlockTrace": "7179582ddd1f2ac125b1e0e6c7334c248c1f45bf0fa4d5bae1296ccb54c36fc7",
+    "scalarBlockOne": "aa8dad99b0c570ada1131ba5b43f8ce2fc9154745d89537af11c93683ede311f",
+    "scalarBlockWord": "5ba3981cf4c03d721a02eb2382b83c8e6fe211039e6f3d8f17c6ed0df23cb635",
+    "scalarRestoredCyclicTrace": "29aa6c53ec484db6c06c06514338eb37a8f7a17a8cd261115d165ed6061d5718",
+    "scalarScoreRestoration": "0bb210ecbaa03a4f41211408106f33f32365215928d50724fcd656e9755b2e71",
+    "allScalarExcluded": "ce82da7effad22f534685d4b3f4a4964ebeec125e000f06b80310249cae0f6a5",
+    "collectiveChordTriangle": "3eeea1057f10573633ffbfcb18ef23d6eab09e3166e31328b0109523e76de784",
+    "twoCollectiveChords": "3d5c3a27a84a406718e99ed6cff15a0e8222bf15df3acfa496f868de5cc79651",
+    "weightedSpanAbsorb": "fe2874f3b1aae7774733da38c2ca225b6b0f4c2cf402ff8653c5fcbca7f4273b",
+    "finiteAverageNearSurvivor": "950fe2bbea028640d75a65b41bd3ccd0075c0775217446484e47214ac17a143c",
+    "squareEntryL1": "1707e6f1b66938e0bb0b49e33371b5efd3bba9dc9ebb66978eeaf8e4058f056f",
+    "complexSquareStochasticDominates": "9e94a009f80cb3f9ec3acf49abc5eae89300a4f7502db5aa6abbe377b32020ae",
+    "affineOutsidePreimage": "fa7d5360d185a0a3efe30a297f06c76254b2f0892c7dd56f2ba55294fb9f8fd3",
+    "originalOutsideUnderQuotient": "63444846acf5f17a7f6963b705a0c6afa986bb84dd0be87d4f403260c6014cce",
+    "finiteAffineProductBound": "3c16595548173f745d2f08874d30a39ef88dae8a0572152740818fdf469d8725",
+    "conditionalTowerBound": "125822f9318d093f45d30c0cc5dd5c9c2da3db8ea4e6fbb1c4e5d2176ebf678d",
+    "phaseTransportPoint": "e7255c14a677fe5a82ccd9954157829f8f64d63fed520a21982cb6c5b6d13dae",
+    "phaseTransportL2": "a8b97c7125d1ec914ecd34e35c1d0388083f60d37c9c892ee490fa2c3b151264",
+    "productBoundedTelescoping": "ba455195102196afd305e79509096271bef339af4771da82f5ed1b2c4fb68399",
+    "schurSquareBound": "df5a73bb12309442716f3865865000aa1241e7775d6c2d26e2d731408fa0fd99",
+    "coarseLossFromTwoTails": "1c5ae4100f713e211cd90058a19b2fdf649e9fb02fe742df3f2e96cc4c23b02f",
+    "cyclicColorConstant": "4ce2e5407af4f175f4a6bd4041faa9be1c901d2f70871636c8514b88683313a3",
+    "allDistinctScoreNoScalar": "20d7d72c8f2ab77adf11bdcba105f3f53727e39d3f394b8a87b67a1013746375"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.CollectiveScalarConstituents.collectiveChargeLinear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.initialLaterAnchor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.singleShoreStripe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.integerNoAlias": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.separatedMagnitude": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.geometricWeightSeparation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.scalarBlockMultiply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.scalarBlockTrace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.scalarBlockOne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.scalarBlockWord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.scalarRestoredCyclicTrace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.scalarScoreRestoration": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.allScalarExcluded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.collectiveChordTriangle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.twoCollectiveChords": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.weightedSpanAbsorb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.finiteAverageNearSurvivor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.squareEntryL1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.complexSquareStochasticDominates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.affineOutsidePreimage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.originalOutsideUnderQuotient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.finiteAffineProductBound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.conditionalTowerBound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.phaseTransportPoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.phaseTransportL2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.productBoundedTelescoping": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.schurSquareBound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.coarseLossFromTwoTails": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.cyclicColorConstant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.allDistinctScoreNoScalar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "import_axioms": {
+    "Bgs.CollectiveScalarConstituents.collectiveChargeLinear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.initialLaterAnchor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.singleShoreStripe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.integerNoAlias": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.separatedMagnitude": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.geometricWeightSeparation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.scalarBlockMultiply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.scalarBlockTrace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.scalarBlockOne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.scalarBlockWord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.scalarRestoredCyclicTrace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.scalarScoreRestoration": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.allScalarExcluded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.collectiveChordTriangle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.twoCollectiveChords": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.weightedSpanAbsorb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.finiteAverageNearSurvivor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.squareEntryL1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.complexSquareStochasticDominates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.affineOutsidePreimage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.originalOutsideUnderQuotient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.finiteAffineProductBound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.conditionalTowerBound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.phaseTransportPoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.phaseTransportL2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.productBoundedTelescoping": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.schurSquareBound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.coarseLossFromTwoTails": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.cyclicColorConstant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveScalarConstituents.allDistinctScoreNoScalar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "fresh_post_reset": true,
+  "fm_reviewed_scope_sha256": "c900130f41c4ade36a2fc0251852c740eef1374d7ca713f00a97e3846f07ae28",
+  "artifact_sha256": {
+    "collective-scalar.patch": "9279927f366911025a239529c7805aeda85aafc44506b31922539ed9ba4c7a8b",
+    "Module.log": "383f06cb400d5a1c7023c60f8d65b27614b93d88ce6eedc4d9456f8b1e22dbe8",
+    "ImportCheck.lean": "345125fd9a02d9b870590b98bdff17d51137cf7ed1f79570b8e5459972e0fbbe",
+    "ImportCheck.log": "d6dbe0178ccb3603a19957581ffd8c10c0e66a7c3081a76708b8593367445270",
+    "named_constituents.json": "73db94cecc639864bbfc05012b4b51de1af5a2f94a32ef9c8bb2f35f3cd7a025",
+    "independent_collective_scalar.py": "ad0c02ed90f081ba0a70f248525184e5264064e201db061887eeb6383bfaa023",
+    "independent.log": "e012ff4c7aad64988c41e59e18f555b052b49d1ea50aabfef0f28212627b7313",
+    "independent-O.log": "e012ff4c7aad64988c41e59e18f555b052b49d1ea50aabfef0f28212627b7313",
+    "collective-scalar-review.md": "08062b5ec47d83aa51b48f54fee15cc80dff808c7b0b6262cae04e27ad231c33",
+    "replay_cycle46.py": "7d08c87a23bc96f9aea0f8d5a86c75105e772e48b1f2eaf5a0ee7cc6da72d677",
+    "fm-reviewed-source.patch": "85f06e34e2f93a00463294728406e27c8b57e52a1e98f3a002a715c2522a292f",
+    "fm-reviewed-scope.json": "c900130f41c4ade36a2fc0251852c740eef1374d7ca713f00a97e3846f07ae28"
+  }
+}

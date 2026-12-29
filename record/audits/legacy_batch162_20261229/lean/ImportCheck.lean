@@ -1,0 +1,15 @@
+import GeneralPairedCommonFlowFinite
+import NativeBareSummedCayleyCutWeakClusterFinite
+#print axioms Bgs.GeneralPairedCommonFlowFinite.selfAlternating
+#print axioms Bgs.GeneralPairedCommonFlowFinite.invariantShift
+#print axioms Bgs.GeneralPairedCommonFlowFinite.invariantShiftTwo
+#print axioms Bgs.GeneralPairedCommonFlowFinite.incomingSigns
+#print axioms Bgs.GeneralPairedCommonFlowFinite.diagonalDivisor
+#print axioms Bgs.GeneralPairedCommonFlowFinite.diagonalCeiling
+#print axioms Bgs.NativeBareSummedCayleyCutWeakClusterFinite.halfOpenCutCount
+#print axioms Bgs.NativeBareSummedCayleyCutWeakClusterFinite.cayleyBracket
+#print axioms Bgs.NativeBareSummedCayleyCutWeakClusterFinite.twoCutDifference
+#print axioms Bgs.NativeBareSummedCayleyCutWeakClusterFinite.mainScale
+#print axioms Bgs.NativeBareSummedCayleyCutWeakClusterFinite.cubicCorrectionScale
+#print axioms Bgs.NativeBareSummedCayleyCutWeakClusterFinite.threeCyclicConvolution
+#print axioms Bgs.NativeBareSummedCayleyCutWeakClusterFinite.normalization
