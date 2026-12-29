@@ -1295,3 +1295,14 @@ import Bgs.CharacterCutoff
 import Bgs.NativeDefectClock
 import Bgs.HarmonicObservation
 import Bgs.CarryTransportConstituents
+import Bgs.MemorySpectralTypeFinite
+import Bgs.NativeAllOrderNonresonanceFinite
+import Bgs.NativeBesselEdgeworthFinite
+import Bgs.NativeIntervalCutoffFinite
+import Bgs.NativeSecularRegisterDefectFinite
+import Bgs.NativeSignedPrefixFrameFinite
+import Bgs.OptimalFourPacketSurgeryFinite
+import Bgs.OptimalPulseConditioningFinite
+import Bgs.OptimalSignedChannelFinite
+import Bgs.W6CriticalDigitsDiniPhaseFinite
+import Bgs.W6ImmutableAddressFinite

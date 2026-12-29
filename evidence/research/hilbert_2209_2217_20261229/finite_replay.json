@@ -1,0 +1,335 @@
+{
+  "scope": "Fresh assertions-on finite controls, mandatory optimized-mode refusal, and Std/Lean-only formal kernels; Mathlib modules separately checked when cache usable, exact predecessor receipts preserved. No asymptotic proof from finite controls.",
+  "runs": [
+    {
+      "path": "computations/verification/verify_broken_stick_spectral_type.py",
+      "sha256": "115611eda273f79689cc7398d1a435efe27d801f5e062a3c29d7db2628cfb61d",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 3.476,
+      "stdout": "{\"Hermite_first_moments\": 616, \"density_integrals\": 616, \"exact_density_evaluations\": 6160, \"irregular_grid_masks\": 558, \"lower_band_checks\": 574, \"status\": \"PASS\"}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_critical_digits_and_dini_rotation.py",
+      "sha256": "47df68182913532ed7b7f58a2596f7d59344d3057bb6082aae61502a085b9be4",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 0.953,
+      "stdout": "{\n  \"common-last-digits-clear\": 10928,\n  \"cube-boundary-preserved\": 942,\n  \"exact-cube-kernel\": 942,\n  \"exact-every-level-protected-cutoff\": 19906,\n  \"exact-finite-rotation-sharp-gap\": 24,\n  \"exact-real-coboundary-rotation\": 32,\n  \"infinite-bands-disjoint\": 59,\n  \"late-irrational-consecutive-window-net\": 3,\n  \"native-toral-excursion-genuine-primitive\": 32,\n  \"native-winding-no-fixed-vector\": 1521,\n  \"proper-period-coset-cannot-fit-excursion-marker\": 3963,\n  \"round-two-last-binary-digits\": 124,\n  \"same-complex-target-after-extremizing\": 124,\n  \"single-excursion-asymptotic-common-real-offset\": 4,\n  \"thin-noninterval-canonical-negative\": 1\n}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_immutable_ordinal_address.py",
+      "sha256": "3d61e649a28f2459c8296d1b66c46ad873f650097d587cf902af436671ddb988",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 4.812,
+      "stdout": "{\n  \"at-least-one-frozen\": 610,\n  \"column-sparsity-for-all-contexts\": 6,\n  \"endpoint-stays-inside-cube\": 610,\n  \"every-ordinal-prefix-and-address-depth\": 43020,\n  \"exact-weighted-nonzero-null-direction\": 610,\n  \"one-dimension-independent-nested-address\": 24,\n  \"one-step-all-rank-intervals\": 57330,\n  \"strict-large-row-incidence\": 700,\n  \"unprescribed-order-counterexample\": 3\n}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_native_all_order_nonresonance.py",
+      "sha256": "a92cab4ede8811ccb342177ca77c9a079471f77d565d17cc4f839df1bbb5eebb",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 1.096,
+      "stdout": "{\"crossed_minor_controls\": 336, \"unique_runner_up\": 336, \"signed_exponent_controls\": 16651, \"occupation_arrays\": 16, \"equal_leading_nonuniform_vector\": [2, -5, 3], \"status\": \"PASS\"}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_native_bessel_edgeworth.py",
+      "sha256": "ee349ac698a4daff0fa2ad70687e829571dec921bd0876df26b850dfa23db7f0",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 0.211,
+      "stdout": "{\n  \"Gaussian_monomial_first_correction\": 30,\n  \"centered_Bernoulli_conjugate_cumulants\": 252,\n  \"exact_lattice_binomial_all_orders_to_four\": 50,\n  \"strict_Riccati_crossing_algebra\": 199\n}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_native_interval_erasure_cutoff.py",
+      "sha256": "1e3d8fb7557893de4d194c5b593bf4a8d5e016c01f086984c462f31561991bfe",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 0.335,
+      "stdout": "{\n  \"exact_every_eligible_discrete_translation_vs_all_gap_excesses\": 12009,\n  \"factorial_exceedance_with_joint_endpoints_to_compound_Poisson\": 144,\n  \"positive_shape_and_absolute_sample_first_moment\": 3496,\n  \"tight_threshold_lipschitz_by_exceeding_count_not_j\": 368\n}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_native_secular_register_defect.py",
+      "sha256": "6810bbcd78891c8a22f7820ff2d225a32cdc94291af5ece74efc83e32bbb54ae",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 0.7,
+      "stdout": "{\"counts\": {\"exact_dominance_transfer\": 360, \"exact_identity_scale\": 250, \"exact_residual_Newton_coefficients\": 720, \"exact_residual_trace_budget\": 720, \"forced_secular_zero_short_defect\": 360, \"integral_Newton\": 4320, \"negative_P_boundary\": 10, \"sharp_nonzero_all_coefficients_comparator\": 180, \"strict_alternant_leading_permutation\": 43350, \"summation_by_parts_strict\": 360}, \"scope\": \"exact finite alternants, integer matrix powers and characteristic coefficients\", \"status\": \"PASS\"}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_native_signed_prefix_frame.py",
+      "sha256": "76ea49155f57d8a1f125ad1640eaf460a0570a2cc2b7436408b48c02e269e980",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 1.361,
+      "stdout": "{\"exact_noncentral_full_channel_coordinates\": 870, \"full_lp_primal_dual_profiles\": 9, \"minimum_l2_nullspace_controls\": 87, \"simultaneous_passive_tails\": 870, \"status\": \"PASS\", \"true_closed_zero_word_probability_prices\": 33}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_optimal_four_packet_surgery.py",
+      "sha256": "19796ffee70e3bdcbf0427202ce416c6d54b02251a8088b3ecf6a674c60b04b4",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 2.328,
+      "stdout": "{\"assembled_degenerate_spectator_inversions\": 5, \"exact_layer_rank_profiles\": 8855, \"exact_trine_tetra_sign_vertices\": 24, \"exact_two_packet_oriented_sweeps\": 140, \"literal_tower_levels\": 48, \"max_numerical_phase_error\": \"4.959e-14\", \"status\": \"PASS\", \"true_nonlinear_packet_edge_inversions\": 300}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_optimal_pulse_conditioning.py",
+      "sha256": "74c59f8a048badc118b44b63047642ae0ae3dd7ef33eb38f32b519d873fcae45",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 5.682,
+      "stdout": "{\"continuous_quantile_dual_checks\": 10, \"enumerated_permutations\": 409114, \"exact_both_cap_comparisons\": 520, \"exact_permutation_Haar_moments_and_tail_bounds\": 90, \"feasible_exact_LP_vertices\": 12554, \"positive_Haar_determinant_tilt_tests\": 9, \"status\": \"PASS\"}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_optimal_signed_channel.py",
+      "sha256": "5c11165abef90b837b3462da8ab6e30f93714d027d5f785fbdd553b2af984e7b",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 1.411,
+      "stdout": "{\"exact_rational_feature_constraints\": 120, \"exact_rational_noncentral_channel_targets\": 12, \"fixed_loop_annihilations\": 1485, \"fourth_Weingarten_reserves\": 4, \"independent_full_minimax_LPs\": 12, \"loop_free_HS_contractions\": 243, \"noncentral_threshold_without_correction_countertest\": 1, \"status\": \"PASS\"}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_broken_stick_spectral_type.py",
+      "sha256": "115611eda273f79689cc7398d1a435efe27d801f5e062a3c29d7db2628cfb61d",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.029,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-main-sixth/computations/verification/verify_broken_stick_spectral_type.py\", line 3, in <module>\n    if not __debug__:raise RuntimeError('optimized Python prohibited')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "path": "computations/verification/verify_critical_digits_and_dini_rotation.py",
+      "sha256": "47df68182913532ed7b7f58a2596f7d59344d3057bb6082aae61502a085b9be4",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.024,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-main-sixth/computations/verification/verify_critical_digits_and_dini_rotation.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('optimized Python unsupported')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python unsupported\n"
+    },
+    {
+      "path": "computations/verification/verify_immutable_ordinal_address.py",
+      "sha256": "3d61e649a28f2459c8296d1b66c46ad873f650097d587cf902af436671ddb988",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.033,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-main-sixth/computations/verification/verify_immutable_ordinal_address.py\", line 3, in <module>\n    if not __debug__:raise RuntimeError('optimized Python unsupported')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python unsupported\n"
+    },
+    {
+      "path": "computations/verification/verify_native_all_order_nonresonance.py",
+      "sha256": "a92cab4ede8811ccb342177ca77c9a079471f77d565d17cc4f839df1bbb5eebb",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.023,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-main-sixth/computations/verification/verify_native_all_order_nonresonance.py\", line 2, in <module>\n    if not __debug__: raise RuntimeError('optimized Python prohibited')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "path": "computations/verification/verify_native_bessel_edgeworth.py",
+      "sha256": "ee349ac698a4daff0fa2ad70687e829571dec921bd0876df26b850dfa23db7f0",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.021,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-main-sixth/computations/verification/verify_native_bessel_edgeworth.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('optimized Python prohibited')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "path": "computations/verification/verify_native_interval_erasure_cutoff.py",
+      "sha256": "1e3d8fb7557893de4d194c5b593bf4a8d5e016c01f086984c462f31561991bfe",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.022,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-main-sixth/computations/verification/verify_native_interval_erasure_cutoff.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('optimized Python prohibited')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "path": "computations/verification/verify_native_secular_register_defect.py",
+      "sha256": "6810bbcd78891c8a22f7820ff2d225a32cdc94291af5ece74efc83e32bbb54ae",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.024,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-main-sixth/computations/verification/verify_native_secular_register_defect.py\", line 5, in <module>\n    if not __debug__:raise RuntimeError('optimized Python prohibited')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "path": "computations/verification/verify_native_signed_prefix_frame.py",
+      "sha256": "76ea49155f57d8a1f125ad1640eaf460a0570a2cc2b7436408b48c02e269e980",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.024,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-main-sixth/computations/verification/verify_native_signed_prefix_frame.py\", line 3, in <module>\n    if not __debug__:raise RuntimeError('run without optimization')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: run without optimization\n"
+    },
+    {
+      "path": "computations/verification/verify_optimal_four_packet_surgery.py",
+      "sha256": "19796ffee70e3bdcbf0427202ce416c6d54b02251a8088b3ecf6a674c60b04b4",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.024,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-main-sixth/computations/verification/verify_optimal_four_packet_surgery.py\", line 4, in <module>\n    raise RuntimeError('optimized Python prohibited')\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "path": "computations/verification/verify_optimal_pulse_conditioning.py",
+      "sha256": "74c59f8a048badc118b44b63047642ae0ae3dd7ef33eb38f32b519d873fcae45",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.061,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-main-sixth/computations/verification/verify_optimal_pulse_conditioning.py\", line 4, in <module>\n    raise RuntimeError('optimized Python prohibited')\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "path": "computations/verification/verify_optimal_signed_channel.py",
+      "sha256": "5c11165abef90b837b3462da8ab6e30f93714d027d5f785fbdd553b2af984e7b",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.029,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-main-sixth/computations/verification/verify_optimal_signed_channel.py\", line 4, in <module>\n    raise RuntimeError('optimized Python prohibited')\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "path": "formalization/Bgs/MemorySpectralTypeFinite.lean",
+      "sha256": "60c6d16f439339172a31ca3336b467f9a1f9b8e6a2e13ccea4f8bb44b2073d7b",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 3.331,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/NativeAllOrderNonresonanceFinite.lean",
+      "sha256": "25706a9b5608408fddbad6d1c2fc143e0803bd7792c16c7ff97ac16fa3a61f86",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 1.204,
+      "stdout": "'Bgs.NativeAllOrderNonresonanceFinite.adjacent_factor_exponent' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeAllOrderNonresonanceFinite.nonuniform_active' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeAllOrderNonresonanceFinite.lowest_gap_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeAllOrderNonresonanceFinite.signed_correction_nonzero' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeAllOrderNonresonanceFinite.equal_leading_counterexample' does not depend on any axioms\n",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/NativeBesselEdgeworthFinite.lean",
+      "sha256": "58bc1c5315d2ba12e500d0630cdff87643b8e02f5809cd972c49f8683639185e",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 4.074,
+      "stdout": "'Bgs.NativeBesselEdgeworthFinite.barrierSlack' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeBesselEdgeworthFinite.denseFirst' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeBesselEdgeworthFinite.hermiteParityLift' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/NativeIntervalCutoffFinite.lean",
+      "sha256": "f86d1fa6675df49d88bf69b846e81e05ec792cbd4418f7bc0681ba9a892a489f",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 3.694,
+      "stdout": "'Bgs.NativeIntervalCutoffFinite.wrappingGap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeIntervalCutoffFinite.movingThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/NativeSecularRegisterDefectFinite.lean",
+      "sha256": "f1dc96d27470d2b570bdc689f972c83ad328a3d0df26481e82a09a66b8391ee6",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 1.49,
+      "stdout": "'Bgs.NativeSecularRegisterDefectFinite.strict_swap' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeSecularRegisterDefectFinite.strict_swap_identity' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeSecularRegisterDefectFinite.forced_coefficient_index' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSecularRegisterDefectFinite.defect_rank_bound' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeSecularRegisterDefectFinite.joint_defect' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/NativeSignedPrefixFrameFinite.lean",
+      "sha256": "04391330d382965dd6ea798d8bcaa56153e6af22c696f6477ea05967ef5c26e0",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 1.448,
+      "stdout": "'Bgs.NativeSignedPrefixFrameFinite.gramFirst' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSignedPrefixFrameFinite.gramSecond' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSignedPrefixFrameFinite.pythagoras' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSignedPrefixFrameFinite.nondestructivePrefix' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSignedPrefixFrameFinite.dualFullTrace' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeSignedPrefixFrameFinite.octahedralSignNorm' does not depend on any axioms\n'Bgs.NativeSignedPrefixFrameFinite.positivePrice' depends on axioms: [propext]\n'Bgs.NativeSignedPrefixFrameFinite.strictKernelOffset' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeSignedPrefixFrameFinite.sparseOneBodyDegree' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/OptimalFourPacketSurgeryFinite.lean",
+      "sha256": "d4009cd5a43d5743b2ea07896da6bb5c539c2720a471c0d0c4085df634cc732b",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 3.638,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/OptimalPulseConditioningFinite.lean",
+      "sha256": "76ab7effca7595e0b6abdc553eb083216325f4408ba1430317469cda0ffd9a41",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 4.357,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/OptimalSignedChannelFinite.lean",
+      "sha256": "68d06b80ce06434db14673830f1d6748405c483e0744db7e96e74068e13c2af3",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 4.982,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/W6CriticalDigitsDiniPhaseFinite.lean",
+      "sha256": "f678a16d183af275964620e45ac2f3e63c85b69357a8f4e517d6803fafa2e9c4",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 1.699,
+      "stdout": "'Bgs.W6CriticalDigitsDiniPhase.protectedDigit' depends on axioms: [propext]\n'Bgs.W6CriticalDigitsDiniPhase.disjointCanonical' depends on axioms: [propext, Quot.sound]\n'Bgs.W6CriticalDigitsDiniPhase.markerEscapes' depends on axioms: [propext, Quot.sound]\n'Bgs.W6CriticalDigitsDiniPhase.windingFixed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.W6CriticalDigitsDiniPhase.telescoping' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/W6ImmutableAddressFinite.lean",
+      "sha256": "f4c38ac90f3d05b921457630083fc7960c85a153bd7213c4826cc49624859b84",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 3.884,
+      "stdout": "'Bgs.W6ImmutableAddress.fewerProtectedRows' depends on axioms: [propext, Quot.sound]\n'Bgs.W6ImmutableAddress.dyadicBudget' depends on axioms: [propext, Quot.sound]\n'Bgs.W6ImmutableAddress.prefixAccum' depends on axioms: [propext, Quot.sound]\n'Bgs.W6ImmutableAddress.fieldBudget' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    }
+  ]
+}

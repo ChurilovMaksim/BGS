@@ -640,6 +640,18 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'verify_native_small_phase_all_order_bootstrap',
     'verify_optimal_fixed_port_surgery',
     'verify_w6_bessel_birthday',
+    # Prior independently reviewed stage11 finite verifiers.
+    'verify_broken_stick_spectral_type',
+    'verify_critical_digits_and_dini_rotation',
+    'verify_immutable_ordinal_address',
+    'verify_native_all_order_nonresonance',
+    'verify_native_bessel_edgeworth',
+    'verify_native_interval_erasure_cutoff',
+    'verify_native_secular_register_defect',
+    'verify_native_signed_prefix_frame',
+    'verify_optimal_four_packet_surgery',
+    'verify_optimal_pulse_conditioning',
+    'verify_optimal_signed_channel',
 })
 
 

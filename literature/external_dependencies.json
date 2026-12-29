@@ -3374,6 +3374,45 @@
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2201_2208.json#EXT-DLMF-BESSEL-ZEROS-PRODUCT",
       "dependency_role": "Order-zero Bessel infinite product and fixed-order zero asymptotic only; no local limit theorem or ensemble substitution.",
       "source_url": "https://dlmf.nist.gov/10.21"
+    },
+    {
+      "id": "EXT-MECKES-MECKES-2013-UNITARY-CONCENTRATION",
+      "authors": [
+        "Elizabeth S. Meckes",
+        "Mark W. Meckes"
+      ],
+      "title": "Spectral measures of powers of random matrices",
+      "identifier": "arXiv:1210.2681",
+      "pinned_version": "2013 arXiv PDF checked 2026-12-29",
+      "locator": "Appendix, Theorem 15 (printed/PDF p.11), Corollary 17 (printed/PDF p.13), arXiv:1210.2681. Hilbert–Schmidt product metric, Haar U(N), one-sided concentration about expectation; applied on a single group to both signs.",
+      "checked_on": "2026-12-29",
+      "mapping": "2210: dimension-uniform concentration for Lipschitz f at Haar, after exact HS scaling. Different paper/application from EXT-MECKES-2019-HAAR-CONCENTRATION, not genuine-pulse concentration.",
+      "project_sources": [
+        "mathematics/fixed-map/native_exact_short_pulse_signed_pin_transfer_and_sharp_channel_cost.md",
+        "evidence/research/hilbert_2209_2217_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2209_2217.json#EXT-MECKES-MECKES-2013-UNITARY-CONCENTRATION",
+      "dependency_role": "Haar U(N) Hilbert–Schmidt Lipschitz concentration only; not a native-pulse concentration theorem.",
+      "source_url": "https://arxiv.org/pdf/1210.2681"
+    },
+    {
+      "id": "EXT-RAINS-1998-UNITARY-TRACE-LIS",
+      "authors": [
+        "Eric M. Rains"
+      ],
+      "title": "Increasing subsequences and the classical groups",
+      "identifier": "doi:10.37236/1350",
+      "pinned_version": "Electronic Journal of Combinatorics 5(1), R12, 1998",
+      "locator": "Section 1, Theorem 1.1 at printed p.2, PDF p.2. EJC 5(1), R12 (1998). Raw 2k-th absolute trace moment at Haar U(N) equals the number of length-k permutations with longest increasing subsequence at most N.",
+      "checked_on": "2026-12-29",
+      "mapping": "2212: exact Haar trace/LIS count; Poissonized tilt, moderate deviations, and positive threshold follow internally. Different paper from EXT-RAINS-2003; existing Schensted/Schur-Weyl proof provides corroboration, not another required leaf.",
+      "project_sources": [
+        "mathematics/fixed-map/optimal_signed_pulse_and_positive_haar_conditioning.md",
+        "evidence/research/hilbert_2209_2217_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2209_2217.json#EXT-RAINS-1998-UNITARY-TRACE-LIS",
+      "dependency_role": "Exact Haar trace moment count via permutation LIS; tilted estimates derived in project proof.",
+      "source_url": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v5i1r12/pdf"
     }
   ]
 }

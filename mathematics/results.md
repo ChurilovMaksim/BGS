@@ -1279,7 +1279,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2145 registered claims: 2074 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2154 registered claims: 2083 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1446,7 +1446,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2035 claims)
+### TRACE family (2044 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3485,5 +3485,14 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2206` | **PROVED** | The exact minimal fixed port for independent local displacement of k distinct eigenangles has rank ceil(sqrt(k)) |
 | `BGS-TRACE-2207` | **PROVED** | Unrestricted native hard-matching Bessel saddle, Renyi birthday and conditioned occupancies; global unfiltered negative saturation through every clock |
 | `BGS-TRACE-2208` | **PROVED** | The unchanged native Heisenberg-stride propagator has an asymptotically full exact time register |
+| `BGS-TRACE-2209` | **PROVED** | Every Schur character is nonzero at every power of the native algebraic pin; exact register defect obstruction |
+| `BGS-TRACE-2210` | **PROVED** | One clock-independent short native pulse exactly reconstructs the full unmarked adjoint channel; sharp signed costs and positive zero-path price |
+| `BGS-TRACE-2211` | **PROVED** | Exact optimal fixed-port spectral surgery for up to four packets of arbitrary multiplicities, with true native levels through 41^48 |
+| `BGS-TRACE-2212` | **PROVED** | Sharp scalar conditioning cost for the actual marked trace and the distinct positive Haar exponential threshold |
+| `BGS-TRACE-2213` | **PROVED** | Uniform all-order Edgeworth expansion for the true hard-matching Bessel saddle with sharp dense and sparse first coefficients |
+| `BGS-TRACE-2214` | **PROVED** | Critical pressure-scale dimension-compatible actions can prescribe every native band; Dini local actions have a sharp primitive-window rigidity dichotomy |
+| `BGS-TRACE-2215` | **PROVED** | Universal Brownian memory spectral band for every measurable mask, explicit interval spectral type and its sharp high-order erasure cutoff |
+| `BGS-TRACE-2216` | **PROVED** | One immutable genuine orbit address simultaneously paves true signed W6 across all dimensions, clocks and address depths |
+| `BGS-TRACE-2217` | **PROVED** | All-order multiplicative nonresonance modulo determinant of the actual native Floquet spectrum at every nonzero algebraic coupling |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

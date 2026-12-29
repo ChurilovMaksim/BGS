@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "4a1e9bed78d57f789d275db6f1cee1cdf9e5eafe",
+  "source_blob_sha": "40fae6b95db1fa4f243f2e9c8ac3952055fabd5f",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -84666,6 +84666,357 @@
       ],
       "formalization": [
         "formalization/Bgs/NativeExactNearFullTimeRegisterFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2209",
+      "title": "Every Schur character is nonzero at every power of the native algebraic pin; exact register defect obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "All odd N not divisible by seven, every nonzero real algebraic coupling, every nonzero integer power, every Laurent Schur signature. An exact native P-level time register leaves codimension at least P−1 (axiswise for joint rectangles); no quantitative uniform lower bound for characters.",
+      "evidence": [
+        "evidence/research/hilbert_2209_2217_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2209_2217_20261229/finite_replay.json",
+        "evidence/research/hilbert_2209_2217_20261229/canonical_render.json",
+        "evidence/research/hilbert_2209_2217_20261229/audits/2209/independent-native-schur-secular-register-audit.md",
+        "evidence/research/hilbert_2209_2217_20261229/independent_controls/2209/independent_schur_register_finite.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_secular_register_defect.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSecularRegisterDefectFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2210",
+      "title": "One clock-independent short native pulse exactly reconstructs the full unmarked adjoint channel; sharp signed costs and positive zero-path price",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Fixed 41-marked pulse with stated superpolynomial all-fixed-degree balanced moment estimates; simultaneous one-adjoint channel at every deterministic target, one short prefix for all long pin clocks, fixed 1<p≤∞ cost spectrum and extremizer profiles. Literal zero-path positive price under specified open/closed label law. No native covariance evaluation or unrestricted high-copy sharp cost. The two independent treatments of the full adjoint cap are one result, not multiple claims.",
+      "evidence": [
+        "evidence/research/hilbert_2209_2217_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2209_2217_20261229/finite_replay.json",
+        "evidence/research/hilbert_2209_2217_20261229/canonical_render.json",
+        "evidence/research/hilbert_2209_2217_20261229/audits/2210/independent_short_pulse_full_channel_8a23c4f0.md",
+        "evidence/research/hilbert_2209_2217_20261229/audits/2210/independent_one_adjoint_lp_cost_spectrum_review.md",
+        "evidence/research/hilbert_2209_2217_20261229/audits/2210/independent_quartic_channel_minimax.md",
+        "evidence/research/hilbert_2209_2217_20261229/independent_controls/2210/independent_short_prefix_transfer.py",
+        "evidence/research/hilbert_2209_2217_20261229/independent_controls/2210/verify_fourth_order_tensor_contractions.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_signed_prefix_frame.py",
+        "computations/verification/verify_optimal_signed_channel.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSignedPrefixFrameFinite.lean",
+        "formalization/Bgs/OptimalSignedChannelFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 8,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2211",
+      "title": "Exact optimal fixed-port spectral surgery for up to four packets of arbitrary multiplicities, with true native levels through 41^48",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Uniform independent angles in a chord-gap/128 cube, all unselected eigenvectors unchanged. Upper rank m1+m2 for at most four separated packets; matching lower when packets are sufficiently narrow, including ≤4 distinct eigenvalues with arbitrary multiplicities. Actual tower calibration for 1≤n≤48, no beyond-range failure asserted.",
+      "evidence": [
+        "evidence/research/hilbert_2209_2217_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2209_2217_20261229/finite_replay.json",
+        "evidence/research/hilbert_2209_2217_20261229/canonical_render.json",
+        "evidence/research/hilbert_2209_2217_20261229/audits/2211/independent_four_packet_review.md",
+        "evidence/research/hilbert_2209_2217_20261229/independent_controls/2211/independent_four_packet_controls.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_optimal_four_packet_surgery.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/OptimalFourPacketSurgeryFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2212",
+      "title": "Sharp scalar conditioning cost for the actual marked trace and the distinct positive Haar exponential threshold",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Uniform in deterministic exterior unitaries and eligible open/closed native Heisenberg pulses. Every diverging signed scalar cap has sharp median constant log 2, yielding threshold N/log 2 for the canonical target. Positive polynomial caps on the actual pulse fail; sharp positive log-cap asymptotic only for genuinely Haar, log L→∞ and o(N²). No pin evaluation.",
+      "evidence": [
+        "evidence/research/hilbert_2209_2217_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2209_2217_20261229/finite_replay.json",
+        "evidence/research/hilbert_2209_2217_20261229/canonical_render.json",
+        "evidence/research/hilbert_2209_2217_20261229/audits/2212/independent_scalar_caps_review.md",
+        "evidence/research/hilbert_2209_2217_20261229/independent_controls/2212/independent_scalar_caps.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_optimal_pulse_conditioning.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/OptimalPulseConditioningFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2213",
+      "title": "Uniform all-order Edgeworth expansion for the true hard-matching Bessel saddle with sharp dense and sparse first coefficients",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For every positive physical occupancy array and arbitrary diverging integer r, conditional centering exactly at the tilted integer mean. Uniform all finite orders; exact variance and skew/kurtosis corrections, true sparse/dense constants and signed saturation inheritance. Not a signed raw pin or a universality theorem.",
+      "evidence": [
+        "evidence/research/hilbert_2209_2217_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2209_2217_20261229/finite_replay.json",
+        "evidence/research/hilbert_2209_2217_20261229/canonical_render.json",
+        "evidence/research/hilbert_2209_2217_20261229/audits/2213/handoff29_bessel_edgeworth_independent_signed_review.md",
+        "evidence/research/hilbert_2209_2217_20261229/independent_controls/2213/audit_bessel_saddle_edgeworth.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_bessel_edgeworth.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBesselEdgeworthFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2214",
+      "title": "Critical pressure-scale dimension-compatible actions can prescribe every native band; Dini local actions have a sharp primitive-window rigidity dichotomy",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "One reassignment of orbit actions over the native 41 tower with bounded protected digits, not equality of unrestricted determinant/divisor; O(exp(−Pd)) shifts are achievable while smaller uniform scale is rigid. For one Dini local addition to the fixed map the genuine least-period phase support over all diverging-length windows is a finite rational rotation or fills the circle. Signed weights and general dimension-varying local changes not covered.",
+      "evidence": [
+        "evidence/research/hilbert_2209_2217_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2209_2217_20261229/finite_replay.json",
+        "evidence/research/hilbert_2209_2217_20261229/canonical_render.json",
+        "evidence/research/hilbert_2209_2217_20261229/audits/2214/independent_critical_digits_and_dini_window_review.md",
+        "evidence/research/hilbert_2209_2217_20261229/independent_controls/2214/audit_dini_and_digits_independent.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_critical_digits_and_dini_rotation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6CriticalDigitsDiniPhaseFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2215",
+      "title": "Universal Brownian memory spectral band for every measurable mask, explicit interval spectral type and its sharp high-order erasure cutoff",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Exact compression on limiting Gaussian white-noise circle. All measurable masks of measure s have centered spectral band [0,s]; interval maximal positive type given by explicit broken-stick law with a single possible atom. Growing chaos order yields exponential/Gamma and compound-Poisson transition in this limiting operator, not joint physical j(N) or unrestricted signed interference.",
+      "evidence": [
+        "evidence/research/hilbert_2209_2217_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2209_2217_20261229/finite_replay.json",
+        "evidence/research/hilbert_2209_2217_20261229/canonical_render.json",
+        "evidence/research/hilbert_2209_2217_20261229/audits/2215/independent_universal_mask_broken_stick_review.md",
+        "evidence/research/hilbert_2209_2217_20261229/audits/2215/independent_erasure_cutoff_review.md",
+        "evidence/research/hilbert_2209_2217_20261229/independent_controls/2215/verify_interval_type_independent.py",
+        "evidence/research/hilbert_2209_2217_20261229/independent_controls/2215/independent_erasure_cutoff.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_broken_stick_spectral_type.py",
+        "computations/verification/verify_native_interval_erasure_cutoff.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/MemorySpectralTypeFinite.lean",
+        "formalization/Bgs/NativeIntervalCutoffFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2216",
+      "title": "One immutable genuine orbit address simultaneously paves true signed W6 across all dimensions, clocks and address depths",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Single deterministic phase-aware address on each physical orbit, all relevant odd dimensions and Heisenberg clocks, normalized depth j≤cN. Genuine prefix subtotals and all-order selected profiles, not phase-blind, not the unrestricted signed remainder. Additional bounded sensors give discrepancy in ordinal units; native exponentially small bound only with stated Z or Z² scaling.",
+      "evidence": [
+        "evidence/research/hilbert_2209_2217_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2209_2217_20261229/finite_replay.json",
+        "evidence/research/hilbert_2209_2217_20261229/canonical_render.json",
+        "evidence/research/hilbert_2209_2217_20261229/audits/2216/independent_all_dimensions_immutable_address_audit.md",
+        "evidence/research/hilbert_2209_2217_20261229/independent_controls/2216/independent_immutable_address_finite.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_immutable_ordinal_address.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6ImmutableAddressFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2217",
+      "title": "All-order multiplicative nonresonance modulo determinant of the actual native Floquet spectrum at every nonzero algebraic coupling",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "N=41^n, any real nonzero algebraic t, any integer exponent vector not constant: the product of the actual eigenvalues is transcendental. Constant vectors are determinant powers and algebraic on the tower. Applies in particular to every distinct equal-degree multiset pair at every degree. No quantitative separation in N/order, and no implication of deterministic Sine₂. The abstract algebraic generator/minor statement is conditional on its explicit hypotheses.",
+      "evidence": [
+        "evidence/research/hilbert_2209_2217_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2209_2217_20261229/finite_replay.json",
+        "evidence/research/hilbert_2209_2217_20261229/canonical_render.json",
+        "evidence/research/hilbert_2209_2217_20261229/audits/2217/independent_all_order_adjacent_minor_audit.md",
+        "evidence/research/hilbert_2209_2217_20261229/independent_controls/2217/independent_adjacent_minor_nonresonance.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_all_order_nonresonance.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAllOrderNonresonanceFinite.lean"
       ],
       "receipt_counts": {
         "evidence": 5,

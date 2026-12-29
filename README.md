@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2145 registered claims; latest TRACE: BGS-TRACE-2208.**
-Proved at stated scope: 2074; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2154 registered claims; latest TRACE: BGS-TRACE-2217.**
+Proved at stated scope: 2083; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,15 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2217](mathematics/fixed-map/registration_trace_2217.md) | All-order multiplicative nonresonance modulo determinant of the actual native Floquet spectrum at every nonzero algebraic coupling | proved |
+| [BGS-TRACE-2216](mathematics/fixed-map/registration_trace_2216.md) | One immutable genuine orbit address simultaneously paves true signed W6 across all dimensions, clocks and address depths | proved |
+| [BGS-TRACE-2215](mathematics/fixed-map/registration_trace_2215.md) | Universal Brownian memory spectral band for every measurable mask, explicit interval spectral type and its sharp high-order erasure cutoff | proved |
+| [BGS-TRACE-2214](mathematics/fixed-map/registration_trace_2214.md) | Critical pressure-scale dimension-compatible actions can prescribe every native band; Dini local actions have a sharp primitive-window rigidity dichotomy | proved |
+| [BGS-TRACE-2213](mathematics/fixed-map/registration_trace_2213.md) | Uniform all-order Edgeworth expansion for the true hard-matching Bessel saddle with sharp dense and sparse first coefficients | proved |
+| [BGS-TRACE-2212](mathematics/fixed-map/registration_trace_2212.md) | Sharp scalar conditioning cost for the actual marked trace and the distinct positive Haar exponential threshold | proved |
+| [BGS-TRACE-2211](mathematics/fixed-map/registration_trace_2211.md) | Exact optimal fixed-port spectral surgery for up to four packets of arbitrary multiplicities, with true native levels through 41^48 | proved |
+| [BGS-TRACE-2210](mathematics/fixed-map/registration_trace_2210.md) | One clock-independent short native pulse exactly reconstructs the full unmarked adjoint channel; sharp signed costs and positive zero-path price | proved |
+| [BGS-TRACE-2209](mathematics/fixed-map/registration_trace_2209.md) | Every Schur character is nonzero at every power of the native algebraic pin; exact register defect obstruction | proved |
 | [BGS-TRACE-2208](mathematics/fixed-map/registration_trace_2208.md) | The unchanged native Heisenberg-stride propagator has an asymptotically full exact time register | proved |
 | [BGS-TRACE-2207](mathematics/fixed-map/registration_trace_2207.md) | Unrestricted native hard-matching Bessel saddle, Renyi birthday and conditioned occupancies; global unfiltered negative saturation through every clock | proved |
 | [BGS-TRACE-2206](mathematics/fixed-map/registration_trace_2206.md) | The exact minimal fixed port for independent local displacement of k distinct eigenangles has rank ceil(sqrt(k)) | proved |
@@ -135,15 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2204](mathematics/fixed-map/registration_trace_2204.md) | One native revival trace intensity detects sparse marked defects and their admissible closed positive mixtures | proved |
 | [BGS-TRACE-2203](mathematics/fixed-map/registration_trace_2203.md) | Exact closure fibres, true-root calendar capacity and the positive cost of extracting native W6 pulse statistics | proved |
 | [BGS-TRACE-2202](mathematics/fixed-map/registration_trace_2202.md) | No nonterminal Weyl mark can be erased from the actual native matrix word at any clock | proved |
-| [BGS-TRACE-2201](mathematics/fixed-map/registration_trace_2201.md) | An adjacent native Poisson probe embeds symmetric pairs and upgrades the quantum gap to every fixed degree at a fixed alphabet | proved |
-| [BGS-TRACE-2200](mathematics/fixed-map/registration_trace_2200.md) | Local physical trace pressure forces full-band unfiltered signed cancellation with an explicit cubic high-clock edge | proved |
-| [BGS-TRACE-2199](mathematics/fixed-map/registration_trace_2199.md) | The two original observers alone classify continuous off-diagonal pair measures and expand every fixed quantum order above a square-root alphabet | proved |
-| [BGS-TRACE-2198](mathematics/fixed-map/registration_trace_2198.md) | Algebraic port-parameter dimension obstructs native local Sine approximation independently of traversal length | proved |
-| [BGS-TRACE-2197](mathematics/fixed-map/registration_trace_2197.md) | All-beta fused-charge screening is relatively uniform up to the sharp mesoscopic square-root boundary | proved |
-| [BGS-TRACE-2196](mathematics/fixed-map/registration_trace_2196.md) | Partial native Brownian memory has a sharp compression norm, exact interval-chaos bands and a unique maximizing first-chaos line | proved |
-| [BGS-TRACE-2195](mathematics/fixed-map/registration_trace_2195.md) | The full physical squared-W6 rooted path has a cyclic Brownian orbit law and an exact invariant self-interference projection | proved |
-| [BGS-TRACE-2194](mathematics/fixed-map/registration_trace_2194.md) | Simultaneous coherent native generator packets and exact multi-time isometries at jointly polynomial clocks | proved |
-| [BGS-TRACE-2193](mathematics/fixed-map/registration_trace_2193.md) | Polynomial-clock native diagonal transport admits a simultaneous two-sided operator bulk for bounded scalar and noncommuting clock weights | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
