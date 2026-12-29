@@ -159,7 +159,7 @@ def check_external_epoch(root, epoch):
              'EXT-CHHAIBI-NAJNUDEL-2026-CIRCULAR-GMC',
              'EXT-BERTACCO-2023-SUBCRITICAL-GMC',
              'EXT-BUFETOV-2019-EXCESS', 'EXT-BOURGADE-SODIN-ZEITOUNI-2026-EXCESS',
-             'EXT-ETINGOF-2026-COMPACT', 'EXT-MILNE-2018-REDUCTIVE', 'EXT-BECKER-MOSHEIFF-2018-PERMUTATIONS', 'EXT-CP-2014', 'EXT-HLW-2006', 'EXT-BPR-QE', 'EXT-ZHU-2004-BIRKHOFF', 'EXT-AUDENAERT-2007', 'EXT-RUELLE-1976-GENERALIZED-ZETA', 'EXT-PP-1990-PRESSURE-DERIVATIVE', 'EXT-JUNGE-XU-2007', 'EXT-KRS-2009'}
+             'EXT-ETINGOF-2026-COMPACT', 'EXT-MILNE-2018-REDUCTIVE', 'EXT-BECKER-MOSHEIFF-2018-PERMUTATIONS', 'EXT-CP-2014', 'EXT-HLW-2006', 'EXT-BPR-QE', 'EXT-ZHU-2004-BIRKHOFF', 'EXT-AUDENAERT-2007', 'EXT-RUELLE-1976-GENERALIZED-ZETA', 'EXT-PP-1990-PRESSURE-DERIVATIVE', 'EXT-JUNGE-XU-2007', 'EXT-KRS-2009', 'EXT-DEWITT-DOLGOPYAT-ZHANG-2026', 'EXT-PEMANTLE-PERES-2014-DPP-CONCENTRATION', 'EXT-HOLCOMB-VALKO-2015-OVERCROWDING', 'EXT-KATO-ANALYTIC-EIGENBRANCHES', 'EXT-GREEN-TAO-2012-WEYL'}
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')
@@ -203,6 +203,11 @@ def check_external_epoch(root, epoch):
         rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
         raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
         require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted pressure or occupancy contract differs: '+key)
+    # Independently reviewed 29 December analytic source contracts.
+    for key,wanted in {'EXT-DEWITT-DOLGOPYAT-ZHANG-2026': '8b9eadbbbe5c07c00a75b67080840ad002a5c7aba27b0fe1dc078903c8cb975d', 'EXT-PEMANTLE-PERES-2014-DPP-CONCENTRATION': '390b804b884b8cf395e0a8939703fef0c3cc11e21ee426a390ef7f6ba89b7028', 'EXT-HOLCOMB-VALKO-2015-OVERCROWDING': '1e5f7280ca0c4b1d62ec3a7c60b9de209507f8dbc5dabfa33f56e0941fbc5c14', 'EXT-KATO-ANALYTIC-EIGENBRANCHES': '65195c14b04a937942b5dfd38a30f9b02bf9f05274f9434b522412007200b403', 'EXT-GREEN-TAO-2012-WEYL': '82c5b67bd2e6df7f070b1b43c780b3a949bbdce3dcf0f2f7b2ed9c9997b95ba0'}.items():
+        rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
+        raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+        require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted Hilbert analytic contract differs: '+key)
     amended={}
     for row in external_amendments(root):
         require(isinstance(row,dict) and

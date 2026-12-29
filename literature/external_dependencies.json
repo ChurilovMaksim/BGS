@@ -3117,6 +3117,106 @@
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_grothendieck_2168_2172.json#EXT-KRS-2009",
       "dependency_role": "Classical-quantum min-entropy guessing and finite SDP only.",
       "source_url": "https://arxiv.org/pdf/0807.1338v2"
+    },
+    {
+      "id": "EXT-DEWITT-DOLGOPYAT-ZHANG-2026",
+      "authors": [
+        "Jonathan DeWitt",
+        "Dmitry Dolgopyat",
+        "Zhiyuan Zhang"
+      ],
+      "title": "Ergodicity of (co)expanding on average random dynamical systems",
+      "identifier": "arXiv:2605.21199v1",
+      "pinned_version": "arXiv v1, 20 May 2026; versioned author PDF",
+      "locator": "Definition 1.1 equations (1.1)–(1.2) and Theorem 1.2, v1, section 1.",
+      "checked_on": "2026-12-29",
+      "mapping": "2180 only: stationary surface ergodicity for the explicit smooth compactly supported volume-preserving random walk including its truncated returns. No quantum theorem imported.",
+      "project_sources": [
+        "mathematics/fixed-map/native_two_discrete_observers_explicit_small_alphabet_surface_stable_gap.md",
+        "evidence/research/hilbert_2179_2184_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2179_2184.json#EXT-DEWITT-DOLGOPYAT-ZHANG-2026",
+      "dependency_role": "Compactly supported uniformly expanding volume-preserving random surface action; Theorem 1.2 applied to the synchronous finite-return kernel only. No quantum or BGS result imported.",
+      "source_url": "https://arxiv.org/pdf/2605.21199v1"
+    },
+    {
+      "id": "EXT-PEMANTLE-PERES-2014-DPP-CONCENTRATION",
+      "authors": [
+        "Robin Pemantle",
+        "Yuval Peres"
+      ],
+      "title": "Concentration of Lipschitz functionals of determinantal and other strong Rayleigh measures",
+      "identifier": "DOI:10.1017/S0963548313000345; arXiv:1108.0687v3",
+      "pinned_version": "Combinatorics, Probability & Computing 23 (2014), 140–160; author arXiv v3",
+      "locator": "Theorem 3.5, v3 PDF p.9.",
+      "checked_on": "2026-12-29",
+      "mapping": "2182, concentration of the single CUE histogram TV, under a rescaled counting-measure Lipschitz bound.",
+      "project_sources": [
+        "mathematics/fixed-map/one_spectrum_overcrowding_quantization_and_trace_length_law.md",
+        "evidence/research/hilbert_2179_2184_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2179_2184.json#EXT-PEMANTLE-PERES-2014-DPP-CONCENTRATION",
+      "dependency_role": "Continuous determinantal finite-measure concentration for CUE histogram TV after Lipschitz rescaling; no assertion of native CUE.",
+      "source_url": "https://arxiv.org/pdf/1108.0687v3"
+    },
+    {
+      "id": "EXT-HOLCOMB-VALKO-2015-OVERCROWDING",
+      "authors": [
+        "Diane Holcomb",
+        "Benedek Valkó"
+      ],
+      "title": "Overcrowding asymptotics for the Sine_beta process",
+      "identifier": "arXiv:1506.07117v1; final DOI:10.1214/16-AIHP752",
+      "pinned_version": "arXiv v1, June 2015 (version used), final Ann. IHP 53 (2017)",
+      "locator": "Theorem 1; arXiv:1506.07117v1, fixed interval, beta=2.",
+      "checked_on": "2026-12-29",
+      "mapping": "2182, leading k² log k scale only; subleading b dependence is a separate project input TRACE1885.",
+      "project_sources": [
+        "mathematics/fixed-map/one_spectrum_overcrowding_quantization_and_trace_length_law.md",
+        "evidence/research/hilbert_2179_2184_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2179_2184.json#EXT-HOLCOMB-VALKO-2015-OVERCROWDING",
+      "dependency_role": "Fixed-window leading count tail for Sine-beta (beta=2 for the result), not the sharpened count constant or native pin.",
+      "source_url": "https://arxiv.org/pdf/1506.07117v1"
+    },
+    {
+      "id": "EXT-KATO-ANALYTIC-EIGENBRANCHES",
+      "authors": [
+        "Tosio Kato"
+      ],
+      "title": "Perturbation Theory for Linear Operators",
+      "identifier": "DOI:10.1007/978-3-642-66282-9; ISBN 3-540-58661-X",
+      "pinned_version": "Classics in Mathematics, 1995 reprint of 1980 edition",
+      "locator": "Chapter II §6, Theorem 6.1 (symmetric/Hermitian analytic finite-dimensional family, after a local Hermitian logarithm); see also II §1, Theorem 1.10.",
+      "checked_on": "2026-12-29",
+      "mapping": "2182, local analytic angular branches and diagonalization; not required under the stated optional eigenvalue variation hypothesis (12).",
+      "project_sources": [
+        "mathematics/fixed-map/one_spectrum_overcrowding_quantization_and_trace_length_law.md",
+        "evidence/research/hilbert_2179_2184_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2179_2184.json#EXT-KATO-ANALYTIC-EIGENBRANCHES",
+      "dependency_role": "Finite-dimensional one-parameter Hermitian analytic perturbation: local eigenangle branches and diagonalization. Pure variation formulation does not require this import.",
+      "source_url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kato1.pdf"
+    },
+    {
+      "id": "EXT-GREEN-TAO-2012-WEYL",
+      "authors": [
+        "Ben Green",
+        "Terence Tao"
+      ],
+      "title": "The quantitative behaviour of polynomial orbits on nilmanifolds",
+      "identifier": "DOI:10.4007/annals.2012.175.2.2; arXiv:0709.3562",
+      "pinned_version": "Annals of Mathematics 175 (2012), 465–540, published PDF",
+      "locator": "Lemma 4.4, printed pp.488–489, PDF pp.24–25.",
+      "checked_on": "2026-12-29",
+      "mapping": "2184 only: one-parameter Weyl inverse bound for the standard monomial leading coefficient, **not** the multiparameter theorem.",
+      "project_sources": [
+        "mathematics/fixed-map/native_polynomial_clock_joint_spectral_torus_exact_wandering.md",
+        "evidence/research/hilbert_2179_2184_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2179_2184.json#EXT-GREEN-TAO-2012-WEYL",
+      "dependency_role": "One-parameter inverse Weyl leading standard monomial coefficient estimate, Lemma 4.4. No multiparameter result and no physical spectral claim imported.",
+      "source_url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v175-n2-p02-p.pdf"
     }
   ]
 }

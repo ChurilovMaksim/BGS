@@ -1,5 +1,17 @@
 # Claim ledger
 
+## 2026-12-29: negative index, discrete observer gap, nonlinear clock records and optimal spectral resolution
+
+- **BGS-TRACE-2179 (proved):** [Full signed W6 interference: sharp classical memory threshold and macroscopic negative index](../mathematics/fixed-map/registration_trace_2179.md). Actual odd N in 5N/4≤m≤7N/4: o(m)-memory PSD lower bound and finite macroscopic-memory negative subspaces. Positive full-root diagonal and rank-one dark complement only; no common per-clock test, no pinned compensation.
+- **BGS-TRACE-2180 (proved):** [Two actual discrete observers at every odd alphabet K≥9: uniform surface pair and spectator gap](../mathematics/fixed-map/registration_trace_2180.md). Native smooth surface, two actual observers at every odd K≥9. Classical two-copy stable gap and restricted balanced low-Weyl quantum exclusion, not a dimension-uniform full quantum gap or deterministic BGS.
+- **BGS-TRACE-2181 (proved):** [Almost-logarithmic generator-row angular histograms and exact wandering at Heisenberg-size or later stride](../mathematics/fixed-map/registration_trace_2181.md). Actual N=41^n, any generator eigenbasis, density-one clocks and rows, folded rather than local spectrum; one nearby vector with an exactly orthogonal finite stride register. Neither individual every-clock nor full pin.
+- **BGS-TRACE-2182 (proved):** [Sharp quenched resolution of one deterministic spectrum and trace-length cost of beating it](../mathematics/fixed-map/registration_trace_2182.md). Fixed interval and bounded sorted configuration W_p metric. Universal deterministic impossibility bound, sharp CUE/synthetic comparator and trace-length-constrained paths; second-order Sine estimate from TRACE1885. No matching upper for prescribed physical map or its prescribed scans.
+- **BGS-TRACE-2183 (proved):** [Two-sided arbitrary-clock cancellation action with moving physical threshold](../mathematics/fixed-map/registration_trace_2183.md). Actual arbitrary distinct N<m_i<2N, k log(2+R)=o(N): log(V/J)=Σr_i ψ(x_i/r_i)+O(Σlog(1+r_i)) for positive traces; exact zero case. Σx_i versus R yields moving threshold on short Gram-bounded clock intervals only. No independence or canonical limit.
+- **BGS-TRACE-2184 (proved):** [Polynomial-clock joint spectral torus equidistribution and exact simultaneous wandering](../mathematics/fixed-map/registration_trace_2184.md). Unconditional native domain N=41^n precisely, any generator eigenbasis; other unitary sequences conditional on uniformly bounded logarithmic positive return prefix, L→∞. Almost every row/clock, independent polynomial schedules modulo constants and sublinear growth of their leading coefficients. One positive joint reweight gives exact orthogonal register. Not local spacing.
+
+Original BGS remains open.
+
+
 ## 2026-12-29: recovered charge towers, signed Airy edge, compatible determinants and radical removal
 
 - **BGS-TRACE-2173 (proved):** [Exact actual zero-twist charge wandering codes and spectral-band time-frequency tensor towers](../mathematics/fixed-map/registration_trace_2173.md). True original fixed V_N, each fine native charge inclusion repaired at full rank with exact moments, separate true spectral-band capacity and simultaneous exact band/time/logical isometry for shrinking wT→∞, near-saturated true charge overlap. Distinct repaired cells not asserted mutually orthogonal; no microscopic pinned law.

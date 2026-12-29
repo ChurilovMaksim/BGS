@@ -1256,3 +1256,9 @@ import Bgs.NativeArbitraryClockConeVariationFinite
 import Bgs.NativeLaguerreCDFinite
 import Bgs.NativeMulticlockCollectiveThresholdFinite
 import Bgs.NativeSignedThermalDisplacementFinite
+import Bgs.NativeCancellationActionFinite
+import Bgs.NativeHeisenbergStrideGeneratorFinite
+import Bgs.NativePolynomialClockJointSpectralFinite
+import Bgs.OneSpectrumResolutionFinite
+import Bgs.TwoDiscreteObserverSteeringFinite
+import Bgs.W6NegativeIndexHardRodFinite

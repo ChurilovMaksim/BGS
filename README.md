@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2115 registered claims; latest TRACE: BGS-TRACE-2178.**
-Proved at stated scope: 2044; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2121 registered claims; latest TRACE: BGS-TRACE-2184.**
+Proved at stated scope: 2050; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,12 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2184](mathematics/fixed-map/registration_trace_2184.md) | Polynomial-clock joint spectral torus equidistribution and exact simultaneous wandering | proved |
+| [BGS-TRACE-2183](mathematics/fixed-map/registration_trace_2183.md) | Two-sided arbitrary-clock cancellation action with moving physical threshold | proved |
+| [BGS-TRACE-2182](mathematics/fixed-map/registration_trace_2182.md) | Sharp quenched resolution of one deterministic spectrum and trace-length cost of beating it | proved |
+| [BGS-TRACE-2181](mathematics/fixed-map/registration_trace_2181.md) | Almost-logarithmic generator-row angular histograms and exact wandering at Heisenberg-size or later stride | proved |
+| [BGS-TRACE-2180](mathematics/fixed-map/registration_trace_2180.md) | Two actual discrete observers at every odd alphabet K≥9: uniform surface pair and spectator gap | proved |
+| [BGS-TRACE-2179](mathematics/fixed-map/registration_trace_2179.md) | Full signed W6 interference: sharp classical memory threshold and macroscopic negative index | proved |
 | [BGS-TRACE-2178](mathematics/fixed-map/registration_trace_2178.md) | All-odd true complete arithmetic-radical deletion preserves signed multiplicity variation and rare turning signs | proved |
 | [BGS-TRACE-2177](mathematics/fixed-map/registration_trace_2177.md) | One actual twist ordinary joint Haar spectrum with locked determinants and absolute-origin microscopic statistics | proved |
 | [BGS-TRACE-2176](mathematics/fixed-map/registration_trace_2176.md) | True signed thermal displacement freezing and exact decoded matching against arbitrary displacement tests | proved |
@@ -138,12 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2171](mathematics/fixed-map/registration_trace_2171.md) | One shared compatible twist and independent complete projective CUE tower, inherited power laws and extreme multiplet shapes | proved |
 | [BGS-TRACE-2170](mathematics/fixed-map/registration_trace_2170.md) | General hyperbolic toral cold excursion pressure and transverse response | proved |
 | [BGS-TRACE-2169](mathematics/fixed-map/registration_trace_2169.md) | True multiclock signed Laguerre coefficient and complete sign-tagged variation product law | proved |
-| [BGS-TRACE-2168](mathematics/fixed-map/registration_trace_2168.md) | True all-order signed Laguerre matching symbol, turning cone and diffusive central profiles | proved |
-| [BGS-TRACE-2167](mathematics/fixed-map/registration_trace_2167.md) | True zero-twist signed matrix-marked words and shrinking Floquet crossed-product trace factorization | proved |
-| [BGS-TRACE-2166](mathematics/fixed-map/registration_trace_2166.md) | Actual adaptive zero-twist classical charge histories and fixed-instrument spectral-window KS entropy rate | proved |
-| [BGS-TRACE-2165](mathematics/fixed-map/registration_trace_2165.md) | All harmonic physical winding refinement and chronological transfer; true whole-spectrum CUE coupling | proved |
-| [BGS-TRACE-2164](mathematics/fixed-map/registration_trace_2164.md) | Explicit compatible-return rectangle Sine2 and whole winding tuple double-exponential clock | proved |
-| [BGS-TRACE-2163](mathematics/fixed-map/registration_trace_2163.md) | Actual ultra-rare relative homoclinic gas and whole permutation Hellinger decoding with pooled critical Poisson | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

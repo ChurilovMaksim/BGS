@@ -605,6 +605,13 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'verify_multiclock_collective_threshold',
     'verify_native_signed_thermal_displacement',
     'verify_native_weighted_adjacent_floor',
+    # Prior independently reviewed stage11 finite verifiers.
+    'verify_native_cancellation_action',
+    'verify_native_heisenberg_stride_generator_towers',
+    'verify_native_polynomial_clock_joint_spectral_torus',
+    'verify_one_spectrum_resolution',
+    'verify_two_discrete_observers_explicit_small_alphabet_surface_stable_gap',
+    'verify_w6_signed_memory_hard_rods',
 })
 
 

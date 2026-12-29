@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "8640071cab5cd5683ca3bd958d27738538ab247a",
+  "source_blob_sha": "7277d9e9a39948fae9bb7564869c6fe4f852f232",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -83356,6 +83356,236 @@
       ],
       "formalization": [
         "formalization/Bgs/NativeRadicalFreeSignedSymbolFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2179",
+      "title": "Full signed W6 interference: sharp classical memory threshold and macroscopic negative index",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Actual odd N in 5N/4≤m≤7N/4: o(m)-memory PSD lower bound and finite macroscopic-memory negative subspaces. Positive full-root diagonal and rank-one dark complement only; no common per-clock test, no pinned compensation.",
+      "evidence": [
+        "evidence/research/hilbert_2179_2184_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2179_2184_20261229/finite_replay.json",
+        "evidence/research/hilbert_2179_2184_20261229/canonical_render.json",
+        "evidence/research/hilbert_2179_2184_20261229/audits/2179/independent_signed_negative_index_audit.md",
+        "evidence/research/hilbert_2179_2184_20261229/independent_controls/2179/verify_periodic_relative_memory.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_w6_signed_memory_hard_rods.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6NegativeIndexHardRodFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2180",
+      "title": "Two actual discrete observers at every odd alphabet K≥9: uniform surface pair and spectator gap",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Native smooth surface, two actual observers at every odd K≥9. Classical two-copy stable gap and restricted balanced low-Weyl quantum exclusion, not a dimension-uniform full quantum gap or deterministic BGS.",
+      "evidence": [
+        "evidence/research/hilbert_2179_2184_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2179_2184_20261229/finite_replay.json",
+        "evidence/research/hilbert_2179_2184_20261229/canonical_render.json",
+        "evidence/research/hilbert_2179_2184_20261229/audits/2180/independent-mathematical-review.md",
+        "evidence/research/hilbert_2179_2184_20261229/independent_controls/2180/check_geometry_independent.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_two_discrete_observers_explicit_small_alphabet_surface_stable_gap.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/TwoDiscreteObserverSteeringFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2181",
+      "title": "Almost-logarithmic generator-row angular histograms and exact wandering at Heisenberg-size or later stride",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Actual N=41^n, any generator eigenbasis, density-one clocks and rows, folded rather than local spectrum; one nearby vector with an exactly orthogonal finite stride register. Neither individual every-clock nor full pin.",
+      "evidence": [
+        "evidence/research/hilbert_2179_2184_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2179_2184_20261229/finite_replay.json",
+        "evidence/research/hilbert_2179_2184_20261229/canonical_render.json",
+        "evidence/research/hilbert_2179_2184_20261229/audits/2181/independent_spectral_stride_audit.md",
+        "evidence/research/hilbert_2179_2184_20261229/independent_controls/2181/verify_independent_offset_and_complex_wandering.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_heisenberg_stride_generator_towers.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeHeisenbergStrideGeneratorFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2182",
+      "title": "Sharp quenched resolution of one deterministic spectrum and trace-length cost of beating it",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Fixed interval and bounded sorted configuration W_p metric. Universal deterministic impossibility bound, sharp CUE/synthetic comparator and trace-length-constrained paths; second-order Sine estimate from TRACE1885. No matching upper for prescribed physical map or its prescribed scans.",
+      "evidence": [
+        "evidence/research/hilbert_2179_2184_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2179_2184_20261229/finite_replay.json",
+        "evidence/research/hilbert_2179_2184_20261229/canonical_render.json",
+        "evidence/research/hilbert_2179_2184_20261229/audits/2182/independent_quantization_audit.md",
+        "evidence/research/hilbert_2179_2184_20261229/audits/2182/fundamental29_independent_signed_review.md",
+        "evidence/research/hilbert_2179_2184_20261229/independent_controls/2182/audit_fundamental29.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_one_spectrum_resolution.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/OneSpectrumResolutionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2183",
+      "title": "Two-sided arbitrary-clock cancellation action with moving physical threshold",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Actual arbitrary distinct N<m_i<2N, k log(2+R)=o(N): log(V/J)=Σr_i ψ(x_i/r_i)+O(Σlog(1+r_i)) for positive traces; exact zero case. Σx_i versus R yields moving threshold on short Gram-bounded clock intervals only. No independence or canonical limit.",
+      "evidence": [
+        "evidence/research/hilbert_2179_2184_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2179_2184_20261229/finite_replay.json",
+        "evidence/research/hilbert_2179_2184_20261229/canonical_render.json",
+        "evidence/research/hilbert_2179_2184_20261229/audits/2183/independent_action_55913d00.md",
+        "evidence/research/hilbert_2179_2184_20261229/independent_controls/2183/audit_action_independent.py",
+        "evidence/research/hilbert_2179_2184_20261229/independent_controls/2183/NativeCancellationAuditTmp.lean"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_cancellation_action.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCancellationActionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2184",
+      "title": "Polynomial-clock joint spectral torus equidistribution and exact simultaneous wandering",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Unconditional native domain N=41^n precisely, any generator eigenbasis; other unitary sequences conditional on uniformly bounded logarithmic positive return prefix, L→∞. Almost every row/clock, independent polynomial schedules modulo constants and sublinear growth of their leading coefficients. One positive joint reweight gives exact orthogonal register. Not local spacing.",
+      "evidence": [
+        "evidence/research/hilbert_2179_2184_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2179_2184_20261229/finite_replay.json",
+        "evidence/research/hilbert_2179_2184_20261229/canonical_render.json",
+        "evidence/research/hilbert_2179_2184_20261229/audits/2184/independent_polynomial_clock_joint_audit.md",
+        "evidence/research/hilbert_2179_2184_20261229/independent_controls/2184/verify_complex_joint_clock.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_polynomial_clock_joint_spectral_torus.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePolynomialClockJointSpectralFinite.lean"
       ],
       "receipt_counts": {
         "evidence": 5,
