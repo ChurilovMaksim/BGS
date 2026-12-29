@@ -1,0 +1,19 @@
+--- a/manuscript/BGS_unified.tex
++++ b/manuscript/BGS_unified.tex
+@@ -213,9 +213,16 @@
+ \input{unified_sections/editorial_earlier_parallel.tex}
+ \input{unified_sections/editorial_fixed_map_early.tex}
+ \input{unified_sections/editorial_fixed_map_late.tex}
++\clearpage
++\phantomsection\addcontentsline{toc}{section}{Appendix A: Claim index}
+ \input{appendix_a_claim_index.tex}
++\clearpage
+ \input{appendix_c_scope_concordance.tex}
++\clearpage
++\phantomsection\addcontentsline{toc}{section}{Supplement: verbatim listings}
+ \input{supplement_verbatim.tex}
++\clearpage
++\phantomsection\addcontentsline{toc}{section}{References}
+ \input{unified_bibliography.tex}
+ \end{document}
+ 

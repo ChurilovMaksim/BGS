@@ -1,7 +1,7 @@
 {
   "schema": "bgs-manuscript-artifact-history-v1",
   "scope": "Historical exact PDF byte parts. Each immutable Git commit is reachable from the verified published editorial branch baseline. Historical source and artifact bytes remain in Git. Only redundant old active-tree copies may be removed; current snapshot remains separate. These are typesetting receipts, not proof certifications.",
-  "verified_public_branch_baseline": "590575ecdeb52aafad86fd4716ac4d6e09195197",
+  "verified_public_branch_baseline": "9f1ed786f198cc247496252ec7a7293d5bcc2cd5",
   "snapshots": [
     {
       "label": "Reconciled historical audit",
@@ -996,6 +996,32 @@
           "path": "manuscript/artifacts/20261229_editorial_cycle53/BGS_unified.pdf.part03",
           "bytes": 6940563,
           "sha256": "d18c0ed5cd27052ee8c2e93102043225bdb2f7cb872f5294884047105c035c09"
+        }
+      ]
+    },
+    {
+      "label": "2026-12-29 cycle54 complete scoped review (4395 pages)",
+      "commit": "9f1ed786f198cc247496252ec7a7293d5bcc2cd5",
+      "tree": "5fe545b224e19d53e5d54e8a9247ab5c3e67952f",
+      "snapshot_receipt_sha256": "9a246f845ca80116bbbd6797174d3e818c4c10a20a715f156a26e7c3eb532e8b",
+      "page_count": 4395,
+      "pdf_bytes": 25943365,
+      "pdf_sha256": "e8f386b4cf71b42fe5992f4879a5b321f7aa3542b6e7b2347f9909917e6a2a17",
+      "parts": [
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle54_complete_review/BGS_unified.pdf.part01",
+          "bytes": 9500000,
+          "sha256": "469a1d257a862a7c35d009c82051b4a3434cf95748c0ca1c6ed41e80473579d4"
+        },
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle54_complete_review/BGS_unified.pdf.part02",
+          "bytes": 9500000,
+          "sha256": "12efffd7fd4eb3a6edb20b3e08b5d4a6ef7817ddc59faf6d5a601e8d9191b60d"
+        },
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle54_complete_review/BGS_unified.pdf.part03",
+          "bytes": 6943365,
+          "sha256": "ca13566757ef380ae4f01bb23c3239ec4b07cac5af493b42ac6650e5d4e85e55"
         }
       ]
     }

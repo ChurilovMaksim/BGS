@@ -1,0 +1,341 @@
+{
+  "baseline": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "tree": "0224b03e0be658419f014e82a280ef29c4c21b38",
+  "new_path": "formalization/Bgs/CongruenceCubicWeightedEchoConstituents.lean",
+  "new_sha256": "0e4d05afb2aeb91aed003293ce953a75a84af4931d8640178940bbefdf4a25a3",
+  "new_bytes": 8135,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "4827215af4eed2651e933b3a4253cbfab95fec5226ac94a50aa611bb12465fc3",
+  "required_root_import": "import Bgs.CongruenceCubicWeightedEchoConstituents",
+  "additional_baseline_sources": {
+    "formalization/Bgs/ArbitraryIntegerWeightAffineFinite.lean": "9fd5b44f6f10f2d622231046e5bb437e2a678d88122267e4878cd893619c61da",
+    "formalization/Bgs/ArithmeticSignedIncidenceRawCongruenceFinite.lean": "39c5f805db96f946d8151b4607750b540f29896d31a9a0eacebb949a20497201",
+    "formalization/Bgs/NativeBareDepthResolvedCayleyFinite.lean": "f7df5dd66241407cebfb570e4e4f24b06917bafc7af4d165b7ccdd5e699ef110",
+    "formalization/Bgs/NativeCubicStationaryPhaseCayleyFinite.lean": "dd98ae208d302fcc1fe87ecd2f1f7855253542ddc818dc74c1d49c1a792d538f",
+    "formalization/Bgs/NativeExplicitStretchedLogAlphabetFilteredGrowingEchoFinite.lean": "f7f8993ddafe842514b9b12006748ff225934d1d4b46ad21a5562535efafdf76",
+    "mathematics/fixed-map/native_cubic_stationary_phase_sharper_cayley_factorial_corridor.md": "2dc0243a190de445df52e6d8aab5a8f654b7ffae37107d7727789f03b5a9172a"
+  },
+  "claim_entries": {
+    "BGS-TRACE-1997": "3613627898182eb7c0af9acdfcff725c5f7d8b58a121d8e18876771cf1e94533",
+    "BGS-TRACE-1998": "7a915e396e11d1e95e977130811f1cc7452883eed5f2dbe0e98b34d5fd412b0f",
+    "BGS-TRACE-1999": "78d8ef99e6e54f4a20d4643158823b84ed4f57493ebbfaade61b88078247d670",
+    "BGS-TRACE-2000": "311656e4c680d037a4c4eecf78dc7b1420eb81fa723fd6ebe00b256e335f1e5f"
+  },
+  "math_sources": {
+    "mathematics/fixed-map/native_arithmetic_signed_incidence_staggered_raw_congruence_calendar_deletion.md": "0df01719992d760361e66fa5c6e61633212738968d2356f19ebb51047d9735d9",
+    "mathematics/fixed-map/native_bare_depth_resolved_cayley_factorial_canonical_window.md": "e8995c2f9ae3b9e79f52d0786de8e00c89ec6d6e5cca4665042e29f78669701c",
+    "mathematics/fixed-map/native_cubic_stationary_phase_sharper_cayley_factorial_corridor.md": "2dc0243a190de445df52e6d8aab5a8f654b7ffae37107d7727789f03b5a9172a",
+    "mathematics/fixed-map/native_arbitrary_integer_weight_polynomial_affine_gap_harmonic_kernel_isolation.md": "7f725fead97037e27f7cdce5c39403333ba3e5c2e97d81c363d184621d57bfb5",
+    "mathematics/fixed-map/native_explicit_stretched_log_alphabet_filtered_growing_echo_design.md": "247675099efc9d98ad662380b17a4794e971f43641b61ebbadb2c812766baaea"
+  },
+  "reviewed_current_sources": {
+    "mathematics/fixed-map/native_arbitrary_integer_weight_polynomial_affine_gap_harmonic_kernel_isolation.md": "7f725fead97037e27f7cdce5c39403333ba3e5c2e97d81c363d184621d57bfb5",
+    "mathematics/fixed-map/native_explicit_stretched_log_alphabet_filtered_growing_echo_design.md": "247675099efc9d98ad662380b17a4794e971f43641b61ebbadb2c812766baaea",
+    "mathematics/fixed-map/native_arithmetic_signed_incidence_staggered_raw_congruence_calendar_deletion.md": "df18be139a106be650da43cf60a92995ea8112aaf9869627b8081f25adb2e3f5",
+    "mathematics/fixed-map/native_bare_depth_resolved_cayley_factorial_canonical_window.md": "40512e47031bb4a08e60d551bee2dbdb0039848a15111c86b783e7bf3f956ab8",
+    "mathematics/fixed-map/native_cubic_stationary_phase_sharper_cayley_factorial_corridor.md": "19887ecb4b63aef26d05ed6843e79ed8ad303f0b84c40ee9e54f0c2025601ee2"
+  },
+  "allowed_pending_source_baselines": {
+    "mathematics/fixed-map/native_arithmetic_signed_incidence_staggered_raw_congruence_calendar_deletion.md": "0df01719992d760361e66fa5c6e61633212738968d2356f19ebb51047d9735d9",
+    "mathematics/fixed-map/native_bare_depth_resolved_cayley_factorial_canonical_window.md": "e8995c2f9ae3b9e79f52d0786de8e00c89ec6d6e5cca4665042e29f78669701c",
+    "mathematics/fixed-map/native_cubic_stationary_phase_sharper_cayley_factorial_corridor.md": "2dc0243a190de445df52e6d8aab5a8f654b7ffae37107d7727789f03b5a9172a"
+  },
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.Algebra.BigOperators.Ring.Finset": {
+      "source_path": "Mathlib/Algebra/BigOperators/Ring/Finset.lean",
+      "source_sha256": "472cd5000412d8ec35c8b9ee919b2aeedbf0a830033a55009aad436595923809"
+    },
+    "Mathlib.Data.Fintype.BigOperators": {
+      "source_path": "Mathlib/Data/Fintype/BigOperators.lean",
+      "source_sha256": "bfa35992c02f47d7c78a5425ea3c4eecba0ad54de1b5752db565b37de11148c0"
+    },
+    "Mathlib.Data.ZMod.Basic": {
+      "source_path": "Mathlib/Data/ZMod/Basic.lean",
+      "source_sha256": "c910cf5089e3f961c495763c0a6c9609bcb8033f500faa1e7e4f0666f7eb5f99"
+    },
+    "Mathlib.Algebra.Ring.GeomSum": {
+      "source_path": "Mathlib/Algebra/Ring/GeomSum.lean",
+      "source_sha256": "fa716192e3640a250181738b02d8be769b66d6dfb72fd955942cb158138134b4"
+    },
+    "Mathlib.Analysis.Complex.Basic": {
+      "source_path": "Mathlib/Analysis/Complex/Basic.lean",
+      "source_sha256": "a3bcb36c68213d371e7a48bc84c2b70b6595fdf7de424fe1f84b98c95e2f39db"
+    },
+    "Mathlib.Tactic.Linarith": {
+      "source_path": "Mathlib/Tactic/Linarith.lean",
+      "source_sha256": "0581fd9f80f34d728ad628e7c1fb5a93d36cb9cb48d469fbc797869e83ebe0a6"
+    },
+    "Mathlib.Tactic.Ring": {
+      "source_path": "Mathlib/Tactic/Ring.lean",
+      "source_sha256": "d3ef5c49ebbd1108ce3f935e5ad95485e143abf02f28c027dba4bb6f3be8196e"
+    },
+    "Mathlib.Tactic.LinearCombination": {
+      "source_path": "Mathlib/Tactic/LinearCombination.lean",
+      "source_sha256": "a59009a15dc914d2774e01cfb1afcbf6490e9e1015587f2ab89c22a2778f2e6d"
+    }
+  },
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "baseline_project_config": {
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "theorem_statement_sha256": {
+    "congruenceLiftCard": "c15e7c1eaeae89ce2db1c058d8729e3342fb5d58a133777113aeee36228ae31f",
+    "calendarLiftCard": "2e5c318529f8beef957489535d94ce9094d98843dc216ba0905055cac242bc2b",
+    "exactSignPairRow": "1cbfc7e322085887677d8d7b818667ed4781086b3a3bfc868dc99f19a9c8a675",
+    "exactDifferenceRow": "ad97be51ccd54696482538352de6cd47becca8870695419abae8fb52fd3df110",
+    "softConflict": "1885288da219a85a330e75455ad59ad4ca5b60b3672f4ee918cd110ca4fb183f",
+    "witnessLossBound": "0eba8babfa6f8acb9350b0a285dfc1924a01d41fb4ecfad4a90177336b5bbe73",
+    "cubicTaylor": "602c8b149f8c866ae1843af9cdf50f7066906aac4ce69fd2215b7cb6cf2404e8",
+    "cubicTaylorCongruent": "9f986e9fe36d5cbfde88552c452d6dcd3acd0a96554e40d87183b007d6db05dd",
+    "gaussTranslation": "f5c74925044e43ae3fb595dd9c0c5b10dbaf011e3aa7029c69a7ba6c7f8747fc",
+    "gaussDifferenceSum": "251b7ea177ab3cc71e7dfcd4dad696276b6bad7fe9281f783844d0b029761281",
+    "completeSquareUnit": "b16e0fb56dda5d8031a2d8f61ed5429d77211a4c55f4c08a4efcd6e9d8e386a3",
+    "derivativeDiscriminant": "8c5a5d36c212bf7ebed6ba294bf01970229ddce24b989dc201b3e2f1c18f03c7",
+    "lowDepthCubicMargin": "521960b0b368ef813266a6a3069c4e908278e113336e90385b283a38ce51778d",
+    "highDepthCubicMargin": "6df32c1efd1f854f6ace5919114ee10a2cda4a7d4c725ba596160e9ddeddd2f0",
+    "primitiveNormalizedProduct": "87e5ccf9aa07635bfb85fe4b4d1184a9ad2d8dbf6af17e78d4c511eb10a0bb7c",
+    "largerBlockKilled": "8b11ec5418615ff67d27f642813b9dd4f96ad25125e2c9fc95af4b82fb8a9359",
+    "weightEchoPower": "af57ca122cf12e148ecddcf3dda1ce76d3f91748b039892b618173375b28785b",
+    "nonunitImageNecessary": "269995be280257b4be56252f28cf075a825269ee3fd997edad5c5982f0b8459f",
+    "bezoutImageWitness": "1c3316586e97a6916df425a2dfc171cb5afe66acc327218dc37ceffc90ad7175",
+    "finiteRootOrthogonality": "04c8e7e534b1809e7e8021629c8340a31a8b14bd07fb39865c986f74cd578b2d",
+    "finiteTrivialRoot": "93877f9072aab00d5149372a470a46b7532fa2926c6205bfb502f5000772b82f",
+    "cosineFilterSplit": "b6171b2952625c770d76449969fcb26746f0bcb8850521e1984ed4f66f7d9bfb",
+    "cosineFilterSelect": "ec993fe518f8b65fca635fed70aa9856ee646da93be9a40bb4f5897c4249d7be",
+    "cosineFilterReject": "955feb6ddb157ca59dff42dcd574157ff96b3b91ac9a7c49cc2966db84061fbe",
+    "repeatedWordClosed": "bd08b2319c0508c0afddbc7226790d7392c7b7aa0cda210bf70ec3766097f780"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.CongruenceCubicWeightedEchoConstituents.congruenceLiftCard": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.calendarLiftCard": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.exactSignPairRow": [
+      "propext"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.exactDifferenceRow": [
+      "propext"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.softConflict": [],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.witnessLossBound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.cubicTaylor": [
+      "propext"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.cubicTaylorCongruent": [
+      "propext"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.gaussTranslation": [
+      "propext"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.gaussDifferenceSum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.completeSquareUnit": [
+      "propext"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.derivativeDiscriminant": [
+      "propext"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.lowDepthCubicMargin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.highDepthCubicMargin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.primitiveNormalizedProduct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.largerBlockKilled": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.weightEchoPower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.nonunitImageNecessary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.bezoutImageWitness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.finiteRootOrthogonality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.finiteTrivialRoot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.cosineFilterSplit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.cosineFilterSelect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.cosineFilterReject": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.repeatedWordClosed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "import_axioms": {
+    "Bgs.CongruenceCubicWeightedEchoConstituents.congruenceLiftCard": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.calendarLiftCard": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.exactSignPairRow": [
+      "propext"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.exactDifferenceRow": [
+      "propext"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.softConflict": [],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.witnessLossBound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.cubicTaylor": [
+      "propext"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.cubicTaylorCongruent": [
+      "propext"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.gaussTranslation": [
+      "propext"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.gaussDifferenceSum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.completeSquareUnit": [
+      "propext"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.derivativeDiscriminant": [
+      "propext"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.lowDepthCubicMargin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.highDepthCubicMargin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.primitiveNormalizedProduct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.largerBlockKilled": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.weightEchoPower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.nonunitImageNecessary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.bezoutImageWitness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.finiteRootOrthogonality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.finiteTrivialRoot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.cosineFilterSplit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.cosineFilterSelect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.cosineFilterReject": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CongruenceCubicWeightedEchoConstituents.repeatedWordClosed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "fresh_post_reset": true,
+  "artifact_sha256": {
+    "congruence-cubic-weighted-echo.patch": "d7898f8e4a1a0252cdf1a416daad74552486a14b6ad7999d0625ca35e967174b",
+    "Module.log": "b516e168a476db1752d6ad22db20f5ab7080e0e3537d56121d1da6da1e87287b",
+    "ImportCheck.lean": "317c143db85831d0b99a51c55ef7e550c5df51b2add980825e40caa20edfd10d",
+    "ImportCheck.log": "b796264a24f257cb5f8fabd806db1b331cd6650877405f532ad62a768371e8aa",
+    "named_constituents.json": "57c6da7eb06f1329037bd57d732255a2ad04cba253c2bc04c3c9f260af34e837",
+    "independent_congruence_cubic_weighted_echo.py": "d625efeeda566f66bc7cfb651de786b168cfe52387fcf28396ed42426a6564a8",
+    "independent.log": "a2db92bbeaf4615cad4fee0c9c6f885987dfb84905bd0a046c6180c1bafbce95",
+    "independent-O.log": "a2db92bbeaf4615cad4fee0c9c6f885987dfb84905bd0a046c6180c1bafbce95",
+    "congruence-cubic-weighted-echo-review.md": "0282608aa08e24902ba96074a15aca86dd9976929dcb7e88c45f3cf47a87895b",
+    "replay_cycle66.py": "04c464bd3cf6d6d77514dcd2c06d1c45c9fda8c013d697d23bfa8cd51add099b",
+    "review-provenance.json": "bd240ce31e9636b8fb1511b3dd38fe6a9341a4b5c09de525738b1cd3a2fc2b2c",
+    "companion-reviewed-scope.json": "8bdf80bc109426886c160e520ddcf195a788fe959ad9a4deceab373e3ff3054f",
+    "companion-reviewed-source.patch": "74ab1f2960cf0d8919ae7cdd2940fd8770326228fc393d908e355fb67f2145c7"
+  }
+}

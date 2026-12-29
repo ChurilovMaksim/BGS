@@ -1187,3 +1187,5 @@ import Bgs.CosetPlateauTransportConstituents
 import Bgs.AntiperiodicEchoMomentConstituents
 import Bgs.PairedCyclotomicClusterConstituents
 import Bgs.CommonFlowCutTransportConstituents
+import Bgs.Trace307FreshSlackFinite
+import Bgs.CongruenceCubicWeightedEchoConstituents

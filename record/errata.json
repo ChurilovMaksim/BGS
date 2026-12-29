@@ -1,6 +1,6 @@
 {
   "schema": "bgs-errata-v1",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "status_authority": "record/retractions.md",
   "entries": [
     {
@@ -1022,6 +1022,13 @@
       "disposition": "For the positive overlap measure with nonnegative Fourier returns, a single O(N) prefix up to any fixed positive bN already implies the uniform weighted microscopic cap and full normalized Abel bound via the Fejér kernel. No separate tail assumption is needed; late blocks are uniformly O(N).",
       "downstream": "Actual prefix bound remains open. No change to existing registered state, finite Lean scope, native pinned scalar or BGS.",
       "authority": "record/audits/dirac_trace1970_prefix_fejer_correction_20261228.md"
+    },
+    {
+      "id": "ERR-144",
+      "title": "TRACE307 finite twist-digit rounding correction",
+      "disposition": "The original dps34 pure relative twist error fails 56 nonzero tested positions; a relative plus 1e-23 additive bound modulo one is exact for all 143722 reproduced positions. Existing KAP slack covers the extra phase allowance. Fresh direct CA-fp replay and outward scalar assembly strictly recover the registered core cap.",
+      "downstream": "No H4 or full-Arb dense-chain claim, original raw historical input identity remains partial, no registered state promotion.",
+      "authority": "mathematics/fixed-map/lineN15_fresh_twist_error_correction.md"
     }
   ]
 }

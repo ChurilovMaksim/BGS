@@ -11712,7 +11712,7 @@
         "BGS-TRACE-309",
         "BGS-TRACE-311"
       ],
-      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v3 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [CA-fp] IEEE binary64 with derived a-priori rounding bounds (standard model + libm <= 1 ulp): kappa_der < 5.879e-14, KAP = 1e-13 + 2u (Lean Bgs.LineN15.epsc_bound, kapd_bound, kap_slack); coded upper 5.144750e-7 <= 5.14476e-7 (dint_round). Referee arb confirmation 5.1447502e-7 (lineN15 section 1b). Superseded: c2_mid radii and 5.14415e-7 / 5.14416e-7. The Lemma D core tail G > 15 <= 1.56e-8 is [P+N] and not part of this claim. This is the CORE functional; the true functional is H4 (BGS-TRACE-302). Independent 2026-12-27 review: Independent exact postprocess of 1350 boxes, raw chain input vectors absent; partial fresh full replay. Fresh audit supplement: Fresh exact scalar postprocessing on 1560 archived rows and 1350 pairs and 20 raw consistency samples. Regenerated defining arrays differ in SHA, hence no complete fresh archive equivalence. Fresh complete 1560-row/1350-pair equivalent Galerkin quotient upper <5.144360242190855e-7 and exact invariant Galerkin pole/projector <5.144360243251696e-7. Independent robust upper <5.144585653938547e-7 for old unit witnesses with both projection residuals <=1e-9 and overlap >.153 at old s, under historical scalar residual receipts and standing CA-fp; proves the old cap <5.14476e-7 conditionally on those recorded premises. Old original raw arrays remain missing; historical output values not freshly independently recomputed, so old archive reproduction stays PARTIAL. Distinct from true H4. No dependent claim promoted. The scalar constituent Lean module covers generic complex disk inequalities and rational slack; all seven printed lemmas compiled on exact PR #560 head using only standard Lean axioms. The original absent numerical inputs are not formalized or recovered. Additional independent exact Fraction scalar redecision of all 1350 pair interactions and streamed directed mantissa ceilings on 29,893,050 stored fresh-array binary64 components recertify these same fresh/invariant and conditional old-class caps, weighted norm <57.223946332385; no BLAS norm rounding claim, no historical raw recovery. The original archive replay remains PARTIAL.",
+      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v3 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [CA-fp] IEEE binary64 with derived a-priori rounding bounds (standard model + libm <= 1 ulp): kappa_der < 5.879e-14, KAP = 1e-13 + 2u (Lean Bgs.LineN15.epsc_bound, kapd_bound, kap_slack); coded upper 5.144750e-7 <= 5.14476e-7 (dint_round). Referee arb confirmation 5.1447502e-7 (lineN15 section 1b). Superseded: c2_mid radii and 5.14415e-7 / 5.14416e-7. The Lemma D core tail G > 15 <= 1.56e-8 is [P+N] and not part of this claim. This is the CORE functional; the true functional is H4 (BGS-TRACE-302). Independent 2026-12-27 review: Independent exact postprocess of 1350 boxes, raw chain input vectors absent; partial fresh full replay. Fresh audit supplement: Fresh exact scalar postprocessing on 1560 archived rows and 1350 pairs and 20 raw consistency samples. Regenerated defining arrays differ in SHA, hence no complete fresh archive equivalence. Fresh complete 1560-row/1350-pair equivalent Galerkin quotient upper <5.144360242190855e-7 and exact invariant Galerkin pole/projector <5.144360243251696e-7. Independent robust upper <5.144585653938547e-7 for old unit witnesses with both projection residuals <=1e-9 and overlap >.153 at old s, under historical scalar residual receipts and standing CA-fp; proves the old cap <5.14476e-7 conditionally on those recorded premises. Old original raw arrays remain missing; historical output values not freshly independently recomputed, so old archive reproduction stays PARTIAL. Distinct from true H4. No dependent claim promoted. The scalar constituent Lean module covers generic complex disk inequalities and rational slack; all seven printed lemmas compiled on exact PR #560 head using only standard Lean axioms. The original absent numerical inputs are not formalized or recovered. Additional independent exact Fraction scalar redecision of all 1350 pair interactions and streamed directed mantissa ceilings on 29,893,050 stored fresh-array binary64 components recertify these same fresh/invariant and conditional old-class caps, weighted norm <57.223946332385; no BLAS norm rounding claim, no historical raw recovery. The original archive replay remains PARTIAL. Additional 2026-12-29 independent fresh direct CA-fp reconstruction: all 1560 jobs/3120 windows and outward Arb scalar assembly of 1350 interactions give core upper <5.144750211235220e-7, below the recorded cap. The original dps34 pure relative twist bound fails 56 nonzero positions; exact finite correction adds 1e-23 modulo one in all 143722 positions, with extra phase error <1.9e-21 absorbed in existing KAP slack. Full dense-chain Arb and original raw historical byte identity not asserted. Conditional old-class tolerance now passes at E=1.7e-9, while E=1.8e-9 does not certify the cap. Historical recovery remains PARTIAL.",
       "state": "proved",
       "ledger_status": "COMPUTER-ASSISTED [CA-fp] (IEEE STANDARD MODEL + LIBM <= 1 ULP; REFEREE ARB REPLAY) + LEAN ARITHMETIC (Bgs.LineN15) + INDEPENDENT REFEREE AUDIT (computations/verification/lineN15/referee/REPORT.md; N15 READY AFTER MINOR FIXES, F14.1 CLOSED; N17b READY AFTER FIXES B1-B3, APPLIED IN REPORT_N17b_v2 (N18b; REFEREED IN lineN16: READY AFTER R1, APPLIED IN N19b)); PARTIAL FRESH CA REVIEW; FRESH TARGETED CERTIFICATE SUPPLEMENT (2026-12-27); FRESH COMPLETE EQUIVALENT CORE AND ROBUST OLD-WITNESS BRIDGE (HISTORICAL SCALAR PREMISES; NO RAW ARCHIVE IDENTITY); EXACT-HEAD CONSTITUENT LEAN BUILD VERIFIED",
       "external_dependencies": [],
@@ -11728,7 +11728,12 @@
         "evidence/executions/20261227/legacy_batch99/trace307/MANIFEST.sha256",
         "evidence/executions/20261227/legacy_batch99/trace307/replay.log",
         "evidence/executions/20261227/legacy_batch103/lean-recent-compiled/axioms.log",
-        "record/audits/editorial_review_cycle21_20261228/independent_trace307/review.md"
+        "record/audits/editorial_review_cycle21_20261228/independent_trace307/review.md",
+        "record/audits/legacy_batch211_20261229/trace307/review.md",
+        "record/audits/legacy_batch211_20261229/trace307/REPRODUCE.md",
+        "record/audits/legacy_batch211_20261229/trace307/outputs/direct_assembly.json",
+        "record/audits/legacy_batch211_20261229/trace307/outputs/fresh_slack_lean.log",
+        "record/audits/legacy_batch211_20261229/review_receipt.json"
       ],
       "verifiers": [
         "computations/verification/lineN15/code/c3_mid.py",
@@ -11737,9 +11742,13 @@
       ],
       "formalization": [
         "formalization/Bgs/LineN15Arith.lean",
-        "formalization/Bgs/Trace307ScalarStability.lean"
+        "formalization/Bgs/Trace307ScalarStability.lean",
+        "formalization/Bgs/Trace307FreshSlackFinite.lean"
       ],
-      "manuscript": []
+      "manuscript": [],
+      "proof_dependencies": [
+        "mathematics/fixed-map/lineN15_fresh_twist_error_correction.md"
+      ]
     },
     {
       "id": "BGS-TRACE-308",
@@ -54681,12 +54690,16 @@
         "record/audits/editorial_review_cycle38_20261229/fm1865_1868/RECEIPT.md",
         "record/audits/editorial_review_cycle38_20261229/fm1865_1868/root-normal.log",
         "record/audits/editorial_review_cycle40_20261229/lean1865_1868/winding-clark-receipt.json",
-        "record/audits/editorial_review_cycle40_20261229/lean1865_1868/named_constituents.json"
+        "record/audits/editorial_review_cycle40_20261229/lean1865_1868/named_constituents.json",
+        "record/audits/legacy_batch211_20261229/trace1866/RECEIPT.md",
+        "record/audits/legacy_batch211_20261229/trace1866/independent.normal.log",
+        "record/audits/legacy_batch211_20261229/trace1866/source-hashes.json",
+        "record/audits/legacy_batch211_20261229/review_receipt.json"
       ],
       "verifiers": [
         "computations/verification/check_bandlimited_winding_highpass.py"
       ],
-      "boundary": "For uniformly bounded positive f of mass N, prefix/Abel normalized square-root discrepancy relative density energies bounded by C(1+√Ψ(T_f)). Exact low-mode projection if 2∑_{m≤K}|p_m|≤(1−c)N gives tail-only T_K=∑_{m>K}|p_m|²/m². Native TRACE113 supplies logarithmic low-mode cap, not high-tail bound. Conditional sufficient weak-prefix criterion, no native limit. Recovered source provenance: provisional stable-ID mapping; exact original local row not recovered. Independent finite actual fixed-coupling tail enclosure: N=41^n, K=n, 1≤n≤16, entire infinite time sum T_K(U_N)<111n+2 and finite low-mode positivity c=1/2 by exact bare periods and rigorous perturbation. Error grows with N^3 tau; no infinite-tower or asymptotic high-tail premise proved.",
+      "boundary": "For uniformly bounded positive f of mass N, prefix/Abel normalized square-root discrepancy relative density energies bounded by C(1+√Ψ(T_f)). Exact low-mode projection if 2∑_{m≤K}|p_m|≤(1−c)N gives tail-only T_K=∑_{m>K}|p_m|²/m². Native TRACE113 supplies logarithmic low-mode cap, not high-tail bound. Conditional sufficient weak-prefix criterion, no native limit. Recovered source provenance: provisional stable-ID mapping; exact original local row not recovered. Independent finite actual fixed-coupling tail enclosure: N=41^n, K=n, 1≤n≤16, entire infinite time sum T_K(U_N)<111n+2 and finite low-mode positivity c=1/2 by exact bare periods and rigorous perturbation. Error grows with N^3 tau; no infinite-tower or asymptotic high-tail premise proved. Independent hostile audit: TRACE113 all-time exponential bound and low-mode positivity alone do not imply native high tail; simple half-cell periodic nonnative spectra satisfy that cap yet T_K grows as N²/log² N, and independently reviewed TRACE1867 exact-native-prefix comparator supplies the same obstructing lower bound beyond its actual logarithmic cutoff. No registered downstream consumer. Keep state verification-pending: no asymptotic native upper or falsification established.",
       "state": "verification-pending",
       "external_dependencies": [],
       "formalization": [
@@ -60615,7 +60628,10 @@
         "evidence/research/hilbert_twentysecond_wave_20261228/originals/twentysecond-packet/root/independent_signed_mixed_and_raw_congruence_review.md",
         "record/audits/legacy_batch163_20261229/RECEIPT.md",
         "record/audits/legacy_batch163_20261229/review_receipt.json",
-        "record/audits/legacy_batch163_20261229/independent.normal.log"
+        "record/audits/legacy_batch163_20261229/independent.normal.log",
+        "record/audits/editorial_review_cycle55_20261229/lean1997_2000/congruence-cubic-weighted-echo-receipt.json",
+        "record/audits/editorial_review_cycle55_20261229/lean1997_2000/named_constituents.json",
+        "record/audits/editorial_review_cycle55_20261229/lean1997_2000/ImportCheck.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_arithmetic_signed_incidence_staggered_raw_congruence_calendar_deletion.py"
@@ -60624,7 +60640,8 @@
       "state": "proved",
       "external_dependencies": [],
       "formalization": [
-        "formalization/Bgs/ArithmeticSignedIncidenceRawCongruenceFinite.lean"
+        "formalization/Bgs/ArithmeticSignedIncidenceRawCongruenceFinite.lean",
+        "formalization/Bgs/CongruenceCubicWeightedEchoConstituents.lean"
       ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
@@ -60658,7 +60675,10 @@
         "evidence/research/hilbert_twentythird_wave_20261228/originals/twentythird-packet/root/independent_cubic_stationary_phase_audit_summary.md",
         "record/audits/legacy_batch163_20261229/RECEIPT.md",
         "record/audits/legacy_batch163_20261229/review_receipt.json",
-        "record/audits/legacy_batch163_20261229/independent.normal.log"
+        "record/audits/legacy_batch163_20261229/independent.normal.log",
+        "record/audits/editorial_review_cycle55_20261229/lean1997_2000/congruence-cubic-weighted-echo-receipt.json",
+        "record/audits/editorial_review_cycle55_20261229/lean1997_2000/named_constituents.json",
+        "record/audits/editorial_review_cycle55_20261229/lean1997_2000/ImportCheck.log"
       ],
       "verifiers": [
         "computations/verification/check_native_bare_depth_resolved_cayley_factorial_canonical_window.py",
@@ -60669,7 +60689,8 @@
       "external_dependencies": [],
       "formalization": [
         "formalization/Bgs/NativeBareDepthResolvedCayleyFinite.lean",
-        "formalization/Bgs/NativeCubicStationaryPhaseCayleyFinite.lean"
+        "formalization/Bgs/NativeCubicStationaryPhaseCayleyFinite.lean",
+        "formalization/Bgs/CongruenceCubicWeightedEchoConstituents.lean"
       ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
@@ -60706,7 +60727,10 @@
         "record/audits/legacy_batch165_20261229/review.md",
         "record/audits/legacy_batch165_20261229/review_receipt.json",
         "record/audits/legacy_batch165_20261229/outputs/independent.log",
-        "record/audits/legacy_batch165_20261229/outputs/ImportCheck.log"
+        "record/audits/legacy_batch165_20261229/outputs/ImportCheck.log",
+        "record/audits/editorial_review_cycle55_20261229/lean1997_2000/congruence-cubic-weighted-echo-receipt.json",
+        "record/audits/editorial_review_cycle55_20261229/lean1997_2000/named_constituents.json",
+        "record/audits/editorial_review_cycle55_20261229/lean1997_2000/ImportCheck.log"
       ],
       "verifiers": [
         "computations/verification/check_native_arbitrary_integer_weight_polynomial_affine_gap.py"
@@ -60715,7 +60739,8 @@
       "state": "proved",
       "external_dependencies": [],
       "formalization": [
-        "formalization/Bgs/ArbitraryIntegerWeightAffineFinite.lean"
+        "formalization/Bgs/ArbitraryIntegerWeightAffineFinite.lean",
+        "formalization/Bgs/CongruenceCubicWeightedEchoConstituents.lean"
       ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
@@ -60759,7 +60784,10 @@
         "record/audits/legacy_batch165_20261229/review.md",
         "record/audits/legacy_batch165_20261229/review_receipt.json",
         "record/audits/legacy_batch165_20261229/outputs/independent.log",
-        "record/audits/legacy_batch165_20261229/outputs/ImportCheck.log"
+        "record/audits/legacy_batch165_20261229/outputs/ImportCheck.log",
+        "record/audits/editorial_review_cycle55_20261229/lean1997_2000/congruence-cubic-weighted-echo-receipt.json",
+        "record/audits/editorial_review_cycle55_20261229/lean1997_2000/named_constituents.json",
+        "record/audits/editorial_review_cycle55_20261229/lean1997_2000/ImportCheck.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_explicit_stretched_log_alphabet_filtered_growing_echo_design.py"
@@ -60768,7 +60796,8 @@
       "state": "proved",
       "external_dependencies": [],
       "formalization": [
-        "formalization/Bgs/NativeExplicitStretchedLogAlphabetFilteredGrowingEchoFinite.lean"
+        "formalization/Bgs/NativeExplicitStretchedLogAlphabetFilteredGrowingEchoFinite.lean",
+        "formalization/Bgs/CongruenceCubicWeightedEchoConstituents.lean"
       ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
