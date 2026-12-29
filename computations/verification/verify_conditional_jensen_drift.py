@@ -1,4 +1,6 @@
 """Finite conditional-Jensen witness and harmonic-representer checks only."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import sys
 if sys.flags.optimize:
     raise SystemExit("optimization prohibited")

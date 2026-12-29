@@ -1,4 +1,6 @@
 """Finite two-pole spectra, discrete harmonic quadratures, and the Green witness (exact)."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import sys
 if not __debug__:
     raise SystemExit("REFUSED: optimization disables exact audit assertions")

@@ -1,5 +1,7 @@
 """Independent finite exact offset/Mobius and cyclotomic center sums.
 No claim of a physical fixed-map V evaluation."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import sys
 if sys.flags.optimize:
     raise SystemExit("optimization prohibited")

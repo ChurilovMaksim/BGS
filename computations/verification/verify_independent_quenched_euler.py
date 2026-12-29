@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Independent rooted-cofactor, reciprocal determinant, cyclic two-shore matrix and near-gap controls."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 if not __debug__: raise SystemExit('REFUSED: assertions disabled')
 from itertools import product,combinations,permutations
 from collections import Counter,defaultdict

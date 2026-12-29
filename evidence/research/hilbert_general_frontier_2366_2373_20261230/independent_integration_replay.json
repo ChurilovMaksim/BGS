@@ -5,7 +5,7 @@
   "rows": [
     {
       "source": "independent_logclock_sharp_budget.py",
-      "sha256": "918415b42d1ce0a01bd86c25f2e1ba08d0ac21d2325b2c6b5c3997101fe9b9fd",
+      "sha256": "a6e375364fbd47b364d5a4c73a1ca4c6043dcab3a575471c9aec071995c33e51",
       "kind": "normal",
       "flag": "",
       "extra_environment": {},
@@ -15,27 +15,27 @@
     },
     {
       "source": "independent_logclock_sharp_budget.py",
-      "sha256": "918415b42d1ce0a01bd86c25f2e1ba08d0ac21d2325b2c6b5c3997101fe9b9fd",
+      "sha256": "a6e375364fbd47b364d5a4c73a1ca4c6043dcab3a575471c9aec071995c33e51",
       "kind": "guard",
       "flag": "-O",
       "extra_environment": {},
       "exit": 1,
       "stdout": "",
-      "stderr": "refusing disabled assertions\n"
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_logclock_sharp_budget.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
     },
     {
       "source": "independent_logclock_sharp_budget.py",
-      "sha256": "918415b42d1ce0a01bd86c25f2e1ba08d0ac21d2325b2c6b5c3997101fe9b9fd",
+      "sha256": "a6e375364fbd47b364d5a4c73a1ca4c6043dcab3a575471c9aec071995c33e51",
       "kind": "guard",
       "flag": "-OO",
       "extra_environment": {},
       "exit": 1,
       "stdout": "",
-      "stderr": "refusing disabled assertions\n"
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_logclock_sharp_budget.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
     },
     {
       "source": "independent_logclock_sharp_budget.py",
-      "sha256": "918415b42d1ce0a01bd86c25f2e1ba08d0ac21d2325b2c6b5c3997101fe9b9fd",
+      "sha256": "a6e375364fbd47b364d5a4c73a1ca4c6043dcab3a575471c9aec071995c33e51",
       "kind": "guard",
       "flag": "",
       "extra_environment": {
@@ -43,7 +43,7 @@
       },
       "exit": 1,
       "stdout": "",
-      "stderr": "refusing disabled assertions\n"
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_logclock_sharp_budget.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
     },
     {
       "source": "independent_off_axis_sideband.py",
@@ -173,7 +173,7 @@
     },
     {
       "source": "verify_conditional_jensen_drift.py",
-      "sha256": "86312d1bd22eab2e450251ea2a1c06543779f6b3d728e18ee073f75092e84b3e",
+      "sha256": "2451413900648ea18a4a981389a4ef0f2abd29e0aa36af733bb682f9034ce213",
       "kind": "normal",
       "flag": "",
       "extra_environment": {},
@@ -183,27 +183,27 @@
     },
     {
       "source": "verify_conditional_jensen_drift.py",
-      "sha256": "86312d1bd22eab2e450251ea2a1c06543779f6b3d728e18ee073f75092e84b3e",
+      "sha256": "2451413900648ea18a4a981389a4ef0f2abd29e0aa36af733bb682f9034ce213",
       "kind": "guard",
       "flag": "-O",
       "extra_environment": {},
       "exit": 1,
       "stdout": "",
-      "stderr": "optimization prohibited\n"
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_conditional_jensen_drift.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
     },
     {
       "source": "verify_conditional_jensen_drift.py",
-      "sha256": "86312d1bd22eab2e450251ea2a1c06543779f6b3d728e18ee073f75092e84b3e",
+      "sha256": "2451413900648ea18a4a981389a4ef0f2abd29e0aa36af733bb682f9034ce213",
       "kind": "guard",
       "flag": "-OO",
       "extra_environment": {},
       "exit": 1,
       "stdout": "",
-      "stderr": "optimization prohibited\n"
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_conditional_jensen_drift.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
     },
     {
       "source": "verify_conditional_jensen_drift.py",
-      "sha256": "86312d1bd22eab2e450251ea2a1c06543779f6b3d728e18ee073f75092e84b3e",
+      "sha256": "2451413900648ea18a4a981389a4ef0f2abd29e0aa36af733bb682f9034ce213",
       "kind": "guard",
       "flag": "",
       "extra_environment": {
@@ -211,11 +211,11 @@
       },
       "exit": 1,
       "stdout": "",
-      "stderr": "optimization prohibited\n"
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_conditional_jensen_drift.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
     },
     {
       "source": "verify_independent_all_modular_offset_unlocked.py",
-      "sha256": "60bb0202fb98a3ac94a1932f9b0e1568cda9f9934ef62521fe54cce341f0858a",
+      "sha256": "a04dc85d4fba7ac6c62e03954963006a263632b94a328a27d0b5b06874aedbcc",
       "kind": "normal",
       "flag": "",
       "extra_environment": {},
@@ -225,27 +225,27 @@
     },
     {
       "source": "verify_independent_all_modular_offset_unlocked.py",
-      "sha256": "60bb0202fb98a3ac94a1932f9b0e1568cda9f9934ef62521fe54cce341f0858a",
+      "sha256": "a04dc85d4fba7ac6c62e03954963006a263632b94a328a27d0b5b06874aedbcc",
       "kind": "guard",
       "flag": "-O",
       "extra_environment": {},
       "exit": 1,
       "stdout": "",
-      "stderr": "optimization prohibited\n"
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_all_modular_offset_unlocked.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
     },
     {
       "source": "verify_independent_all_modular_offset_unlocked.py",
-      "sha256": "60bb0202fb98a3ac94a1932f9b0e1568cda9f9934ef62521fe54cce341f0858a",
+      "sha256": "a04dc85d4fba7ac6c62e03954963006a263632b94a328a27d0b5b06874aedbcc",
       "kind": "guard",
       "flag": "-OO",
       "extra_environment": {},
       "exit": 1,
       "stdout": "",
-      "stderr": "optimization prohibited\n"
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_all_modular_offset_unlocked.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
     },
     {
       "source": "verify_independent_all_modular_offset_unlocked.py",
-      "sha256": "60bb0202fb98a3ac94a1932f9b0e1568cda9f9934ef62521fe54cce341f0858a",
+      "sha256": "a04dc85d4fba7ac6c62e03954963006a263632b94a328a27d0b5b06874aedbcc",
       "kind": "guard",
       "flag": "",
       "extra_environment": {
@@ -253,11 +253,11 @@
       },
       "exit": 1,
       "stdout": "",
-      "stderr": "optimization prohibited\n"
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_all_modular_offset_unlocked.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
     },
     {
       "source": "verify_independent_conditional_jensen.py",
-      "sha256": "b46873d7eae4426b6c9b7e140c4c827a7abcab73533397b85e20de42f55ae820",
+      "sha256": "e13cf893adce2f8f55dc046a8f402460ecda36e2b3865f5306ff97313f715f67",
       "kind": "normal",
       "flag": "",
       "extra_environment": {},
@@ -267,27 +267,27 @@
     },
     {
       "source": "verify_independent_conditional_jensen.py",
-      "sha256": "b46873d7eae4426b6c9b7e140c4c827a7abcab73533397b85e20de42f55ae820",
+      "sha256": "e13cf893adce2f8f55dc046a8f402460ecda36e2b3865f5306ff97313f715f67",
       "kind": "guard",
       "flag": "-O",
       "extra_environment": {},
       "exit": 1,
       "stdout": "",
-      "stderr": "REFUSED: optimization disables exact audit assertions\n"
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_conditional_jensen.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
     },
     {
       "source": "verify_independent_conditional_jensen.py",
-      "sha256": "b46873d7eae4426b6c9b7e140c4c827a7abcab73533397b85e20de42f55ae820",
+      "sha256": "e13cf893adce2f8f55dc046a8f402460ecda36e2b3865f5306ff97313f715f67",
       "kind": "guard",
       "flag": "-OO",
       "extra_environment": {},
       "exit": 1,
       "stdout": "",
-      "stderr": "REFUSED: optimization disables exact audit assertions\n"
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_conditional_jensen.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
     },
     {
       "source": "verify_independent_conditional_jensen.py",
-      "sha256": "b46873d7eae4426b6c9b7e140c4c827a7abcab73533397b85e20de42f55ae820",
+      "sha256": "e13cf893adce2f8f55dc046a8f402460ecda36e2b3865f5306ff97313f715f67",
       "kind": "guard",
       "flag": "",
       "extra_environment": {
@@ -295,7 +295,7 @@
       },
       "exit": 1,
       "stdout": "",
-      "stderr": "REFUSED: optimization disables exact audit assertions\n"
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_conditional_jensen.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
     },
     {
       "source": "verify_independent_exact_prefix_tagged_universality.py",
@@ -341,7 +341,7 @@
     },
     {
       "source": "verify_independent_exact_prefix_universality.py",
-      "sha256": "188675aaef225d411d6f2913766d7367718ff29ef9333cc68922c9cde2821975",
+      "sha256": "f740c0e05d70d7f16200c79e07dcfc3fe4a041de564d6580fcebe7c1d3f69c12",
       "kind": "normal",
       "flag": "",
       "extra_environment": {},
@@ -351,27 +351,27 @@
     },
     {
       "source": "verify_independent_exact_prefix_universality.py",
-      "sha256": "188675aaef225d411d6f2913766d7367718ff29ef9333cc68922c9cde2821975",
+      "sha256": "f740c0e05d70d7f16200c79e07dcfc3fe4a041de564d6580fcebe7c1d3f69c12",
       "kind": "guard",
       "flag": "-O",
       "extra_environment": {},
       "exit": 1,
       "stdout": "",
-      "stderr": "refusing disabled assertions\n"
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_exact_prefix_universality.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
     },
     {
       "source": "verify_independent_exact_prefix_universality.py",
-      "sha256": "188675aaef225d411d6f2913766d7367718ff29ef9333cc68922c9cde2821975",
+      "sha256": "f740c0e05d70d7f16200c79e07dcfc3fe4a041de564d6580fcebe7c1d3f69c12",
       "kind": "guard",
       "flag": "-OO",
       "extra_environment": {},
       "exit": 1,
       "stdout": "",
-      "stderr": "refusing disabled assertions\n"
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_exact_prefix_universality.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
     },
     {
       "source": "verify_independent_exact_prefix_universality.py",
-      "sha256": "188675aaef225d411d6f2913766d7367718ff29ef9333cc68922c9cde2821975",
+      "sha256": "f740c0e05d70d7f16200c79e07dcfc3fe4a041de564d6580fcebe7c1d3f69c12",
       "kind": "guard",
       "flag": "",
       "extra_environment": {
@@ -379,7 +379,7 @@
       },
       "exit": 1,
       "stdout": "",
-      "stderr": "refusing disabled assertions\n"
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_exact_prefix_universality.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
     },
     {
       "source": "verify_independent_single_calendar_oracle.py",
@@ -425,7 +425,7 @@
     },
     {
       "source": "verify_independent_sparse_all_clock_comparability.py",
-      "sha256": "b718c8e41aae5963e42578ba968907381080fc0a17204b017cf3080ca502e88a",
+      "sha256": "0eb23fabf33be36a9aa20460fc944189d61b0119cf2b4c4cdc3adcc8aa39a912",
       "kind": "normal",
       "flag": "",
       "extra_environment": {},
@@ -435,27 +435,27 @@
     },
     {
       "source": "verify_independent_sparse_all_clock_comparability.py",
-      "sha256": "b718c8e41aae5963e42578ba968907381080fc0a17204b017cf3080ca502e88a",
+      "sha256": "0eb23fabf33be36a9aa20460fc944189d61b0119cf2b4c4cdc3adcc8aa39a912",
       "kind": "guard",
       "flag": "-O",
       "extra_environment": {},
       "exit": 1,
       "stdout": "",
-      "stderr": "optimization prohibited\n"
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_sparse_all_clock_comparability.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
     },
     {
       "source": "verify_independent_sparse_all_clock_comparability.py",
-      "sha256": "b718c8e41aae5963e42578ba968907381080fc0a17204b017cf3080ca502e88a",
+      "sha256": "0eb23fabf33be36a9aa20460fc944189d61b0119cf2b4c4cdc3adcc8aa39a912",
       "kind": "guard",
       "flag": "-OO",
       "extra_environment": {},
       "exit": 1,
       "stdout": "",
-      "stderr": "optimization prohibited\n"
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_sparse_all_clock_comparability.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
     },
     {
       "source": "verify_independent_sparse_all_clock_comparability.py",
-      "sha256": "b718c8e41aae5963e42578ba968907381080fc0a17204b017cf3080ca502e88a",
+      "sha256": "0eb23fabf33be36a9aa20460fc944189d61b0119cf2b4c4cdc3adcc8aa39a912",
       "kind": "guard",
       "flag": "",
       "extra_environment": {
@@ -463,7 +463,7 @@
       },
       "exit": 1,
       "stdout": "",
-      "stderr": "optimization prohibited\n"
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_sparse_all_clock_comparability.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
     },
     {
       "source": "verify_independent_static_hidden_sideband.py",
@@ -509,7 +509,7 @@
     },
     {
       "source": "verify_native_all_modular_offset_obstruction.py",
-      "sha256": "4e172f0a4088ba91c7bc5b6e5c02f597595f723aad430578e44e494cbdaffa3d",
+      "sha256": "533dee60be008243c9fb50f1645a48d773b5325b431ca20651e6757e53ce8e65",
       "kind": "normal",
       "flag": "",
       "extra_environment": {},
@@ -519,27 +519,27 @@
     },
     {
       "source": "verify_native_all_modular_offset_obstruction.py",
-      "sha256": "4e172f0a4088ba91c7bc5b6e5c02f597595f723aad430578e44e494cbdaffa3d",
+      "sha256": "533dee60be008243c9fb50f1645a48d773b5325b431ca20651e6757e53ce8e65",
       "kind": "guard",
       "flag": "-O",
       "extra_environment": {},
       "exit": 1,
       "stdout": "",
-      "stderr": "REFUSED: assertions disabled\n"
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_all_modular_offset_obstruction.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
     },
     {
       "source": "verify_native_all_modular_offset_obstruction.py",
-      "sha256": "4e172f0a4088ba91c7bc5b6e5c02f597595f723aad430578e44e494cbdaffa3d",
+      "sha256": "533dee60be008243c9fb50f1645a48d773b5325b431ca20651e6757e53ce8e65",
       "kind": "guard",
       "flag": "-OO",
       "extra_environment": {},
       "exit": 1,
       "stdout": "",
-      "stderr": "REFUSED: assertions disabled\n"
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_all_modular_offset_obstruction.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
     },
     {
       "source": "verify_native_all_modular_offset_obstruction.py",
-      "sha256": "4e172f0a4088ba91c7bc5b6e5c02f597595f723aad430578e44e494cbdaffa3d",
+      "sha256": "533dee60be008243c9fb50f1645a48d773b5325b431ca20651e6757e53ce8e65",
       "kind": "guard",
       "flag": "",
       "extra_environment": {
@@ -547,11 +547,11 @@
       },
       "exit": 1,
       "stdout": "",
-      "stderr": "REFUSED: assertions disabled\n"
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_all_modular_offset_obstruction.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
     },
     {
       "source": "verify_native_canonical_logclock_obstruction.py",
-      "sha256": "ed9f3577dadc77b0767e932a2a723008e1595c9f263289abce669d0168efa0d5",
+      "sha256": "8914d86f18f967f1109a368c577ec6f17886609f7ca85a342119a78a2d936b9e",
       "kind": "normal",
       "flag": "",
       "extra_environment": {},
@@ -561,27 +561,27 @@
     },
     {
       "source": "verify_native_canonical_logclock_obstruction.py",
-      "sha256": "ed9f3577dadc77b0767e932a2a723008e1595c9f263289abce669d0168efa0d5",
+      "sha256": "8914d86f18f967f1109a368c577ec6f17886609f7ca85a342119a78a2d936b9e",
       "kind": "guard",
       "flag": "-O",
       "extra_environment": {},
       "exit": 1,
       "stdout": "",
-      "stderr": "refusing disabled assertions\n"
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_canonical_logclock_obstruction.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
     },
     {
       "source": "verify_native_canonical_logclock_obstruction.py",
-      "sha256": "ed9f3577dadc77b0767e932a2a723008e1595c9f263289abce669d0168efa0d5",
+      "sha256": "8914d86f18f967f1109a368c577ec6f17886609f7ca85a342119a78a2d936b9e",
       "kind": "guard",
       "flag": "-OO",
       "extra_environment": {},
       "exit": 1,
       "stdout": "",
-      "stderr": "refusing disabled assertions\n"
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_canonical_logclock_obstruction.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
     },
     {
       "source": "verify_native_canonical_logclock_obstruction.py",
-      "sha256": "ed9f3577dadc77b0767e932a2a723008e1595c9f263289abce669d0168efa0d5",
+      "sha256": "8914d86f18f967f1109a368c577ec6f17886609f7ca85a342119a78a2d936b9e",
       "kind": "guard",
       "flag": "",
       "extra_environment": {
@@ -589,7 +589,7 @@
       },
       "exit": 1,
       "stdout": "",
-      "stderr": "refusing disabled assertions\n"
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_canonical_logclock_obstruction.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
     },
     {
       "source": "verify_native_exact_prefix_tagged_universality.py",
@@ -635,7 +635,7 @@
     },
     {
       "source": "verify_native_single_calendar_oracle.py",
-      "sha256": "802a399f15d228fd04319f9e6918e74da013401c01039edddaf1ab02c295494a",
+      "sha256": "d5cb7dedd8cf575e3cf38f6d597cec18bc17a4374909918e6561987c3ee9b16c",
       "kind": "normal",
       "flag": "",
       "extra_environment": {},
@@ -645,27 +645,27 @@
     },
     {
       "source": "verify_native_single_calendar_oracle.py",
-      "sha256": "802a399f15d228fd04319f9e6918e74da013401c01039edddaf1ab02c295494a",
+      "sha256": "d5cb7dedd8cf575e3cf38f6d597cec18bc17a4374909918e6561987c3ee9b16c",
       "kind": "guard",
       "flag": "-O",
       "extra_environment": {},
       "exit": 1,
       "stdout": "",
-      "stderr": "REFUSED: assertions disabled\n"
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_single_calendar_oracle.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
     },
     {
       "source": "verify_native_single_calendar_oracle.py",
-      "sha256": "802a399f15d228fd04319f9e6918e74da013401c01039edddaf1ab02c295494a",
+      "sha256": "d5cb7dedd8cf575e3cf38f6d597cec18bc17a4374909918e6561987c3ee9b16c",
       "kind": "guard",
       "flag": "-OO",
       "extra_environment": {},
       "exit": 1,
       "stdout": "",
-      "stderr": "REFUSED: assertions disabled\n"
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_single_calendar_oracle.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
     },
     {
       "source": "verify_native_single_calendar_oracle.py",
-      "sha256": "802a399f15d228fd04319f9e6918e74da013401c01039edddaf1ab02c295494a",
+      "sha256": "d5cb7dedd8cf575e3cf38f6d597cec18bc17a4374909918e6561987c3ee9b16c",
       "kind": "guard",
       "flag": "",
       "extra_environment": {
@@ -673,11 +673,11 @@
       },
       "exit": 1,
       "stdout": "",
-      "stderr": "REFUSED: assertions disabled\n"
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_single_calendar_oracle.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
     },
     {
       "source": "verify_native_sparse_all_clock_comparability.py",
-      "sha256": "e5c0be0b6b467e935c749f9e70c1fbc1a39f14677a2b5d5bcfa3accbecf4621f",
+      "sha256": "524ab50eaf271d5fb25641f274966f3cb10c8f4d47a68797446d3b8310421091",
       "kind": "normal",
       "flag": "",
       "extra_environment": {},
@@ -687,27 +687,27 @@
     },
     {
       "source": "verify_native_sparse_all_clock_comparability.py",
-      "sha256": "e5c0be0b6b467e935c749f9e70c1fbc1a39f14677a2b5d5bcfa3accbecf4621f",
+      "sha256": "524ab50eaf271d5fb25641f274966f3cb10c8f4d47a68797446d3b8310421091",
       "kind": "guard",
       "flag": "-O",
       "extra_environment": {},
       "exit": 1,
       "stdout": "",
-      "stderr": "refusing disabled assertions\n"
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_sparse_all_clock_comparability.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
     },
     {
       "source": "verify_native_sparse_all_clock_comparability.py",
-      "sha256": "e5c0be0b6b467e935c749f9e70c1fbc1a39f14677a2b5d5bcfa3accbecf4621f",
+      "sha256": "524ab50eaf271d5fb25641f274966f3cb10c8f4d47a68797446d3b8310421091",
       "kind": "guard",
       "flag": "-OO",
       "extra_environment": {},
       "exit": 1,
       "stdout": "",
-      "stderr": "refusing disabled assertions\n"
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_sparse_all_clock_comparability.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
     },
     {
       "source": "verify_native_sparse_all_clock_comparability.py",
-      "sha256": "e5c0be0b6b467e935c749f9e70c1fbc1a39f14677a2b5d5bcfa3accbecf4621f",
+      "sha256": "524ab50eaf271d5fb25641f274966f3cb10c8f4d47a68797446d3b8310421091",
       "kind": "guard",
       "flag": "",
       "extra_environment": {
@@ -715,7 +715,7 @@
       },
       "exit": 1,
       "stdout": "",
-      "stderr": "refusing disabled assertions\n"
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_sparse_all_clock_comparability.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
     },
     {
       "source": "verify_native_static_hidden_sideband.py",

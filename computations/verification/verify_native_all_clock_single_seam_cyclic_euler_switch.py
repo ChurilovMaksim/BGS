@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Independent finite tests for distinguished-seam multiplicity, endpoint contraction, ambiguity."""
 if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+if not __debug__:
     raise SystemExit("REFUSED: assertions disabled")
 from itertools import product, permutations, combinations
 from collections import Counter, defaultdict

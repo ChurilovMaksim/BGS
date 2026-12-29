@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Independent exact indicator/group tests and direct complex path sums; numerical cases not native limits."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 if not __debug__: raise SystemExit("REFUSED: assertions disabled")
 from collections import Counter,defaultdict
 from itertools import product

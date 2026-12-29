@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Exact prefix-free sparse surgery, all-origin and all-date controls; no claim about asymptotic native energy."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import sys
 if sys.flags.optimize:raise SystemExit('refusing disabled assertions')
 import math,itertools,collections,json

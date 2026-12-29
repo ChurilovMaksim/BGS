@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Exact Gaussian-rational Ward/curvature checks, noncommuting finite comparisons, literal U41.
 Refuses stripped assertions. Numerics are finite controls, not proofs of asymptotic separation."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import sys
 if sys.flags.optimize: raise SystemExit("refusing disabled assertions")
 import json, math

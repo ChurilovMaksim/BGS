@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Independent matrix/time-domain checks; does not import the author's verifier."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import sys
 if sys.flags.optimize: raise SystemExit("refusing disabled assertions")
 from fractions import Fraction as Q

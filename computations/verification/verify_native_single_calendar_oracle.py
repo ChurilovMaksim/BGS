@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Finite exact check of the signed oracle, including full partition transition and a nonzero biased input."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 if not __debug__: raise SystemExit('REFUSED: assertions disabled')
 from collections import Counter,defaultdict
 from itertools import permutations,combinations,product

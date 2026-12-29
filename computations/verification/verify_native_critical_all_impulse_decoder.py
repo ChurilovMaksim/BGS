@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Exact finite partition-valued mixing, open allocation/clock checks, adverse analytic multipliers."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 if not __debug__:raise SystemExit("REFUSED: assertions disabled")
 from itertools import permutations, product, combinations
 from collections import Counter,defaultdict

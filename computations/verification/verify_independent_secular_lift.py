@@ -3,6 +3,8 @@ Use Cauchy Cayley moments, exact positive real rational locations on disk bounda
 periodic product via the sine pair formula, and explicit nonergodic harmonic identity.
 No simulated score means (they do not exist)."""
 if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+if not __debug__:
     raise RuntimeError("Run without -O/-OO")
 import cmath as cm,math as ma,itertools,random,json
 from fractions import Fraction as F

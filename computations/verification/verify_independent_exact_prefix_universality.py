@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Independent full nonlinear prefix corrections, determinant and protected comb placements."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import sys
 if sys.flags.optimize:raise SystemExit('refusing disabled assertions')
 import math,itertools,collections,json

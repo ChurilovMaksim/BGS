@@ -1,0 +1,151 @@
+{
+  "schema": "historical-exact-versus-maintained-assertion-guard-v2",
+  "policy_source": "computations/maintenance/assertion_policy.py",
+  "inserted_prologue": "if not __debug__:\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\n",
+  "entries": {
+    "computations/verification/verify_independent_absolute_canonical_strain.py": {
+      "original": "evidence/research/hilbert_physical_fusion_2356_2365_20261230/original_verifiers/verify_independent_absolute_canonical_strain.py",
+      "original_sha256": "7619711d30385775e6d74b1321f5075ee74acb685ef32160e7fe35dde0dd2720",
+      "maintained_sha256": "255f35b13932f2e62df1cffecab55b4e0bdae18f33898d8ca46aa1413aab6081",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 82,
+      "unchanged_prefix_sha256": "92e436bcaa77bf422540d97e3c4f4c7929063fc91ed389e2f90e2eacfce44380",
+      "unchanged_suffix_sha256": "1f381316dadc33648774441b48318ff573f050cf2b34b81894ce5cad1e669e71",
+      "claims": [
+        "BGS-TRACE-2360"
+      ]
+    },
+    "computations/verification/verify_independent_all_order_partition_conditioning.py": {
+      "original": "evidence/research/hilbert_physical_fusion_2356_2365_20261230/original_verifiers/verify_independent_all_order_partition_conditioning.py",
+      "original_sha256": "652e206a7b7c94991ac24ea7426b7bbd6ce1f094b3f5b70b90791597e6546256",
+      "maintained_sha256": "ccb4f5246eaa47ab87a91293183f2e6bec9ebdfbfe6789ebf1b527af69307970",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 123,
+      "unchanged_prefix_sha256": "ace75df81a0b4593c7f22e060307c13001287d76dfccab9325d5c7fc9972b07d",
+      "unchanged_suffix_sha256": "ed579bb5eafc27ff51776e4ecc28d0c5eae040bdd3e80a0fc0ddb5acda2ab670",
+      "claims": [
+        "BGS-TRACE-2363"
+      ]
+    },
+    "computations/verification/verify_independent_factorial_tester.py": {
+      "original": "evidence/research/hilbert_physical_fusion_2356_2365_20261230/original_verifiers/verify_independent_factorial_tester.py",
+      "original_sha256": "a278f58a1063392380f70c8a7a27576c9a9b43c54af446238ee6661be3180faa",
+      "maintained_sha256": "44f1830c4cb0047ad5095614ad506e2e9bc831393e37400d319e0ccde3bc348b",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 111,
+      "unchanged_prefix_sha256": "52176207d83a121ad7978950fbd2ff5f3a95412bc2d37c11b5b962a058e5df59",
+      "unchanged_suffix_sha256": "a48db4c43903f126e3fd0c4310456c7f009dd144a1190dcde9adea7243123df9",
+      "claims": [
+        "BGS-TRACE-2365"
+      ]
+    },
+    "computations/verification/verify_independent_hard_bare_register.py": {
+      "original": "evidence/research/hilbert_physical_fusion_2356_2365_20261230/original_verifiers/verify_independent_hard_bare_register.py",
+      "original_sha256": "57d5d51e68b7e102392c27aa3e4ca8d0228f2eb39198716411205cd62849828c",
+      "maintained_sha256": "e50ff12f1bfb8cf9d24d0623402698cb4034e49f2fc5b85ef7732625d5e2af98",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 125,
+      "unchanged_prefix_sha256": "bb52117e53142624169d251f1bd8e122a42f32afdfd7365861c0deb80c3b1d0b",
+      "unchanged_suffix_sha256": "a3fa415fd050939cd9560a09e5e7848e3f2bf0cf8d145a1feb890fb05e98d98d",
+      "claims": [
+        "BGS-TRACE-2359"
+      ]
+    },
+    "computations/verification/verify_independent_quenched_euler.py": {
+      "original": "evidence/research/hilbert_physical_fusion_2356_2365_20261230/original_verifiers/verify_independent_quenched_euler.py",
+      "original_sha256": "13ae416fa61d94a2193bd6099a6f25920f567b4f700f18a815e99f03ae2ff9c7",
+      "maintained_sha256": "c27588962716ddaf1f54c9e17ff9588866c6570f7b4fb68e35904a4750870945",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 129,
+      "unchanged_prefix_sha256": "4325411f9d72dda89c80dc5ce6569761251f1e741d2a4c14abea6cf2e311c1de",
+      "unchanged_suffix_sha256": "6715a894e62f83b80c7ba713011caadf45cb0f13c76405e89282ce713826e503",
+      "claims": [
+        "BGS-TRACE-2361"
+      ]
+    },
+    "computations/verification/verify_independent_two_impulse_separation.py": {
+      "original": "evidence/research/hilbert_physical_fusion_2356_2365_20261230/original_verifiers/verify_independent_two_impulse_separation.py",
+      "original_sha256": "1a802f9f044ce26102428ae886d8a34f0b24323e770d01dab33995316f4ba34a",
+      "maintained_sha256": "741dab388e9c1654174328b536a53b0627bec1d9b0bfe41951b9eefb4f1d9497",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 126,
+      "unchanged_prefix_sha256": "eace5ef65a941ed4401c2b1704c01a6fcca4cc3fb1c0937cac6b608769d5a3bf",
+      "unchanged_suffix_sha256": "28d001f8fe5028d0a0cc3fdeb7ea6dcb47c58695e4aca985ca31e70068364e54",
+      "claims": [
+        "BGS-TRACE-2362"
+      ]
+    },
+    "computations/verification/verify_native_all_predictor_histograms.py": {
+      "original": "evidence/research/hilbert_physical_fusion_2356_2365_20261230/original_verifiers/verify_native_all_predictor_histograms.py",
+      "original_sha256": "fbd5454231d9ee13ed5664b69fbc3851ea3eed08dfce3b397666a6a71fd4da46",
+      "maintained_sha256": "1b6c11732a25a75b28094b45c9e1517ae7ffb1b42188985be0f7d406ae8713f9",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 131,
+      "unchanged_prefix_sha256": "15e72cc42302f75ad3e4c97337a08e0de10fe8a2f734aa4125c5c9563bc636a3",
+      "unchanged_suffix_sha256": "c49a5432a2c6f9c8b93d3d7bc7c0fb7f59eeb2d9fe54d9c5941b5c6c87d095a9",
+      "claims": [
+        "BGS-TRACE-2364"
+      ]
+    },
+    "computations/verification/verify_native_critical_all_impulse_decoder.py": {
+      "original": "evidence/research/hilbert_physical_fusion_2356_2365_20261230/original_verifiers/verify_native_critical_all_impulse_decoder.py",
+      "original_sha256": "dd54364a287055a5c9d03f5b169aba844bc651d430ee4d4d8d134e56132d99c9",
+      "maintained_sha256": "5cd28a4f8c72ac08d52203d17ca55d7ce2e217d2bb419a40bcdb627c5b73d16d",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 127,
+      "unchanged_prefix_sha256": "4c4d5286383dede379ebe7ca82613264534b3b26da07b618c207b2b4648e7ec3",
+      "unchanged_suffix_sha256": "1ed9594228400f799301018c3a5b73b2f28eed14990db1839e8344f4ba01a241",
+      "claims": [
+        "BGS-TRACE-2363"
+      ]
+    },
+    "computations/verification/verify_native_heisenberg_charge_collision.py": {
+      "original": "evidence/research/hilbert_physical_fusion_2356_2365_20261230/original_verifiers/verify_native_heisenberg_charge_collision.py",
+      "original_sha256": "636bf0c0560dec059588d0b88647c1a11c68d8ad85ac2fa324b12a62946f0dfb",
+      "maintained_sha256": "d5f16fe5a157a51b18d946159aee8324132c29f024afe7fb599a178a374e5a1b",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 186,
+      "unchanged_prefix_sha256": "df5ec930dabd407a32b0d98c54b762dc2fc7b4eb9ffee3782be4cdcce3cd1e67",
+      "unchanged_suffix_sha256": "b7e602d24ae26c75ec24fa7577023be128a20cb069ff473789faf80fa739825a",
+      "claims": [
+        "BGS-TRACE-2358"
+      ]
+    },
+    "computations/verification/verify_native_quenched_euler_entropy.py": {
+      "original": "evidence/research/hilbert_physical_fusion_2356_2365_20261230/original_verifiers/verify_native_quenched_euler_entropy.py",
+      "original_sha256": "f5c6a1ad53bf51cab757fada8288b03317d579e9f3af559a57479954f6b8f0ba",
+      "maintained_sha256": "6bb230d8af42c1e002bf0f4a51f9f2755c2c3a9c8d6e590244c4fe98fb066dcb",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 127,
+      "unchanged_prefix_sha256": "82ac7a75239866f16e6a9212cf43320749559b6034efc44de49625457fbcb03b",
+      "unchanged_suffix_sha256": "bebc442a8625ad44a88d915aa9039f3b2cfcc5b81613a351ab33120ceba3bded",
+      "claims": [
+        "BGS-TRACE-2361"
+      ]
+    },
+    "computations/verification/verify_native_scalar_jet_projective_inverse.py": {
+      "original": "evidence/research/hilbert_physical_fusion_2356_2365_20261230/original_verifiers/verify_native_scalar_jet_projective_inverse.py",
+      "original_sha256": "935e2835ae9c78d0f36831593fa1cd087027611deb490314859075b91181f039",
+      "maintained_sha256": "e31c7ae08c7f60b1bf789590229e6da927a8223b0de9937a3b8eebee2be00747",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 218,
+      "unchanged_prefix_sha256": "20fa8d9f3cbb6ebf5594bf81a5660467ac70307054a57972176affa3e8f9f000",
+      "unchanged_suffix_sha256": "df77bc6043a8e8c6cc5380361bf6b36e1f7f2e0ebbcc8b1e88947068720e8ad0",
+      "claims": [
+        "BGS-TRACE-2356"
+      ]
+    },
+    "computations/verification/verify_native_separation_resolved_two_impulse.py": {
+      "original": "evidence/research/hilbert_physical_fusion_2356_2365_20261230/original_verifiers/verify_native_separation_resolved_two_impulse.py",
+      "original_sha256": "a6eea863a16b6cc3f91efc533d5bdf629143d43a9e324dca2e98443a8866bd72",
+      "maintained_sha256": "26631465e0ed53bcc016288e38160628e11e5af71e6c2a3c420024a362a28639",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 123,
+      "unchanged_prefix_sha256": "292265b710d16737858d5a78db31900c8d53e9c557dc446cda931b27236997ad",
+      "unchanged_suffix_sha256": "324ab30fb11f28c73ecd8defeb63392c60cb37b79e0cb9613f978153eab891c8",
+      "claims": [
+        "BGS-TRACE-2362"
+      ]
+    }
+  }
+}

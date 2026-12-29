@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Exact long-cycle oracle, marked root-of-unity physical scalar, and critical product controls."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 if not __debug__: raise SystemExit('REFUSED: assertions disabled')
 from itertools import permutations
 from collections import Counter,defaultdict

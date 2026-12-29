@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Finite controls for both sharp countermodels, physical N=41 and the genuine Bessel bound."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import sys
 if sys.flags.optimize:raise SystemExit("refusing disabled assertions")
 import itertools,math,json

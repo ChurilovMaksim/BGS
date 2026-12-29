@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Independent process tests with coherent memory and exact finite phase quadrature."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import sys
 if sys.flags.optimize: raise SystemExit('refusing disabled assertions')
 from collections import Counter
