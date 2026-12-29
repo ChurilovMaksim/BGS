@@ -1,0 +1,32 @@
+\subsection{Relative loop domination and the square-root transition in the physical block count}
+The scalar count is classical, and the crossover function is already present in TRACE089 for the distinct factorially weighted equal-directed-edge sector. TRACE093 gives the flat Gaussian continuation there, and TRACE614 uses the classical Hultman long-cycle census for an orbit assignment. The new statement concerns a uniform \emph{relative} approximation of actual disjoint monitored blocks with balanced labeled gaps at a prescribed Heisenberg clock.
+
+Use $C,C^0,H,\Pi,\sigma,\tau,k,p$ and $r$ from the preceding section, let $e=\|H-\Pi\|_{\rm op}$ and write $c=\#\mathrm{cyc}(\sigma^{-1}\tau)$. For every $k$, all gap lengths and all two cyclic successors,
+\[
+ |C-C^0|\le N^{c-k}\{(1+N^3 e)^k-1\}.
+\]
+This is an absolute error relative to a universal loop envelope: it is not relative to $|C^0|$ at arbitrary gaps. In an eigenbasis of $U$ denote the two output labels at block $i$ by $b_i,d_i$. Gluing the diagonal gap propagators, whose entries have modulus one on the diagonal, identifies its two inputs with $b_{\sigma^{-1}(i)},d_{\tau^{-1}(i)}$. Expand $H=\Pi+E$. Each unchanged Bell block imposes $b_i=d_i$ and $b_{\sigma^{-1}(i)}=d_{\tau^{-1}(i)}$, and contributes $1/N$. The undirected multigraph of these equalities on $2k$ labels initially has $c$ components: following alternating edges from $b_j$ returns to $b_{\tau^{-1}\sigma(j)}$. Inversion preserves cycle count, including when a component has parallel edges. A defective block removes two equalities and has an unconstrained matrix entry of modulus at most $e$. Each removed edge increases the number of components by at most one. Hence for $q$ specified defects there are at most $N^{c+2q}$ labelings, while exactly $k-q$ factors $1/N$ remain. Sum the resulting majorant $N^{c-k}(N^3e)^q$ over all nonempty subsets. Positivity or normality of $H$ is unnecessary.
+
+Now require $g_i=h_i$ for each labeled gap. Then $C^0=N^{c-k}$ is positive for every $\tau$. The same gap vector may be prescribed for all $\tau$; it can also depend on $\tau$ if it remains balanced. The \emph{unnormalized} sum $T_{k,N}=\sum_{\tau}C_{\sigma,\tau}$ over all $(k-1)!$ cyclic successors satisfies
+\[
+ \begin{split}
+ |T_{k,N}-A_{k,N}|&\le A_{k,N}\{(1+N^3 e)^k-1\},\\
+ A_{k,N}&=\frac{(k-1)!}{N^k}
+  \left[\binom{N+k}{k+1}-\binom{N}{k+1}\right].
+ \end{split}
+\]
+Here $\binom{N}{k+1}=0$ if $k\ge N$. To evaluate the scalar sum, the coefficient of degree $d\ge1$ in a single factor $(1+tuv/N)/(1-t(1-u)v/N)$ is $(v/N)^d(1-u)^{d-1}$. On multiplication, integration and differentiation, the normalized coefficient is
+\[
+ \frac{k}{N^k}\sum_{|\gamma|=k}
+           \frac{v^\gamma}{k-|\operatorname{supp}\gamma|+1}.
+\]
+At $v_j=1$, the number with $\ell$ occupied indices is
+$\binom N\ell\binom{k-1}{\ell-1}$. Multiplication of the second factor by $k/(k-\ell+1)$ gives $\binom k{\ell-1}$. Vandermonde's identity now yields the displayed binomial difference, since the $\ell=k+1$ term was excluded. Restore $(k-1)!$ to undo the cyclic-order average. This calculation recovers the classical product-of-long-cycles polynomial (Zagier, Application~3; Stanley, \emph{Two enumerative results on cycles of permutations}, Section~3, Corollary~3.4), not a new enumeration.
+
+For any $k\le N^A$, choosing $r=\lceil C_{A,D}(\log N)^5\rceil$ makes the relative error in the actual summed observable $O(N^{-D})$. If $k/\sqrt N\to s>0$, then
+\[
+                  T_{k,N}\longrightarrow\frac{\sinh(s^2/2)}{s^2/2}.
+\]
+Indeed $A_{k,N}$ is $N/[k(k+1)]$ times the difference of $\prod_{j=1}^k(1+j/N)$ and $\prod_{j=1}^k(1-j/N)$. Their logarithms, for bounded $k/\sqrt N$, are $\pm k(k+1)/(2N)+O(k^3/N^2)$. At $k/\sqrt N\to0$, put $S=\sum j/N$; the difference is $2S$ plus nonnegative odd-degree terms bounded by $2\sum_{d\ge3}S^d/d!=O(S^3)$. This gives the continuous value one. For larger polynomial $k$, only relative accuracy is asserted if the scalar grows.
+
+For any prescribed $m\asymp N$ and $k\sim s\sqrt N$, one may choose common nonnegative gaps summing to $m-kr$, which is eventually nonnegative. Reordering the blocks on the second shore changes its dates but not the total clock length. This is a labeled, anchored, multiply counted sum, not a union of events. Gap balance has erased all eigenangle dependence from every scalar cycle. The result is not the fixed-phase BGS statistic and does not settle the unmeasured signed remainder.
