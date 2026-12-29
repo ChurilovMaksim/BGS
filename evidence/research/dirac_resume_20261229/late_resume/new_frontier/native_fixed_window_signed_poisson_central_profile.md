@@ -23,6 +23,16 @@ In particular the right side is \(O_L(1/\log(2N))\) uniformly. After unweighted 
  \le C_L/N.
  \tag{2}
 \]
+The stronger single-coefficient estimates, uniformly in every \(h\ge0\), are
+\[
+ \mathbb E_x|B_{2h}-p_h\varepsilon\cos\pi L|
+ +\mathbb E_x|B_{2h+1}+ip_h\varepsilon\sin\pi L|
+ \le C_L/N^2 .
+ \tag{2a}
+\]
+For \(h\) with \(|h-S|\le A\sqrt S\), \(A\) fixed, Stirling's formula yields
+\(\sqrt S p_h=(2\pi)^{-1/2}\exp(-(h-S)^2/(2S))+o_A(1)\) uniformly. Hence the actual parity-resolved coefficients have an individual Gaussian local limit on this central band, in \(L^1(dx/N)\) after multiplication by \(\sqrt S\). In particular if \(0<L<1/2\), the exact intensity implies \(\mathbb E\varepsilon\ge1-2L>0\). For all individual \(h\) in this band, eventually \(\operatorname{Re}\mathbb E B_{2h}>c_{L,A}/N\) and \(\operatorname{Im}\mathbb E B_{2h+1}<-c_{L,A}/N\), for some \(c_{L,A}>0\). These are actual evaluated signs and lower bounds for the complete individual charged cardinalities, without sign selection.
+
 For every sequence of bounded complex tests \(F_N(x,j)\), the absolute error of integrating their product against the signed coefficient sequence versus the explicit profile in (2) is at most \((C_L/N)\sup|F_N|\). The tests may depend on the actual count and all actual spectral data at the same origin. This is a joint signed identity, not merely a weak centered shell concentration.
 
 Thus the entire signed cardinality structure in the true fixed window has a universal central fluctuation profile, not just localization within a fixed relative error of \(2S\): \(2H\) and \(2H+1\), \(H\) Poisson of mean \(S\), have fluctuations of size \(2\sqrt S\), and their weights are the genuine sharp parity with explicit deterministic even/odd phases. The profile admits arbitrary cardinality masks and origin-dependent masks. It does not evaluate the unknown unmarked parity expectation \(P_N(L)\), count law, or canonical \(V_N\).
@@ -87,9 +97,12 @@ Average (1) with \(\mathbb E|\Phi|\le2\pi L\). The original positive two-radius 
  \cos\{\pi(C-L)\}=\varepsilon\cos(\pi L),\qquad
  \sin\{\pi(C-L)\}=-\varepsilon\sin(\pi L).
 \]
-This proves (2) and the bounded-test assertion by the triangle inequality. These bounds do not require any assumptions on convergence of the actual sharp parity or count moments.
+This proves (2) and the bounded-test assertion by the triangle inequality.
+
+For the individual coefficient estimate, use the same pointwise Gaussian bounds (5), now in normalized circle \(L^1\). They give
+\(\|Ph\|_1\le C_K(1+|u|)/S\) and \(\|P e^{izu}\|_1\le C_K/\sqrt S\). Every single Fourier coefficient is bounded by the \(L^1\) norm, so the additive error from \(Ph\) is at most \(C_K(1+|u|)/S\), and that from \(P e^{izu}(e^{\mathcal R}-1)\) is at most \(C_L\log^2(2N)/(N^2\sqrt S)\) by the unit-circle supremum bound on the remainder. Averaging uses \(\mathbb E|u|\le2\pi L\), and sharpening costs at most \(C_La_N p_h\le C_La_N\), giving (2a). For the central band Stirling's factorial asymptotic and the Taylor expansion of \(\log(h/S)\) give the stated Poisson local limit uniformly for fixed \(A\). Since \(\varepsilon=1\) on the void event, \(\mathbb E\varepsilon\ge1-2\mathbb P(C\ge1)\ge1-2L\). Both \(\sin\pi L\) and \(\cos\pi L\) are positive on \(0<L<1/2\), yielding the strict individual signs and lower bounds after the \(O_L(N^{-2})\) error. These bounds do not require any assumptions on convergence of the actual sharp parity or count moments.
 
 ## Exact scope and prior distinction
 
-The earlier native parity theorem provides the analytic generating function (3), parity selection and exponential deletion outside a relative shell. Here the new analytic inequality (4) upgrades it to absolute full coefficient control, including the central fluctuation scale, even for arbitrarily varying signed masks of cardinality and joint origin-dependent tests. The proof uses the same fixed-window literal native map and same regulator; no random-phase approximation. This is not a canonical Heisenberg-band result: the bounded phase factors still contain the original fixed-window unmarked parity, and \(S\) derives from damping at \(a_N=e^{-N^2}\). No BGS completion is claimed.
+The earlier native parity theorem provides the analytic generating function (3), parity selection and exponential deletion outside a relative shell. The subsequent counting-cardinality tomography theorem, `native_full_euler_counting_cardinality_tomography_and_negative_gap_shell.md` Section 1 equation (9), already proves all fixed centered Wiener moments and hence central-scale tightness by weighted Parseval and Cauchy--Schwarz. Here the refinement is the explicit parity-resolved Poisson comparison in absolute full coefficient norm, including the central fluctuation scale, even for arbitrarily varying signed masks of cardinality and joint origin-dependent tests; the analytic argument uses the two vanishing endpoints to obtain the extra factor of inverse square-root width. The proof uses the same fixed-window literal native map and same regulator; no random-phase approximation. This is not a canonical Heisenberg-band result: the bounded phase factors still contain the original fixed-window unmarked parity, and \(S\) derives from damping at \(a_N=e^{-N^2}\). No BGS completion is claimed.
 
