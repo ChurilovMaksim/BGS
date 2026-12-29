@@ -1,5 +1,8 @@
 # BGS research brief
 
+29 December Hilbert second resumed wave: Sharp itinerary resolution for the true once-counted hard-matched W6 sector; One ordinal orbit coloring gives exponentially sparse negative interference at every subexponential order; Two-observer self-copy rigidity for the actual semiclassical density and surface area limit; All-beta fused-charge screening: uniform many-point density, sharp overcrowding, flat Jacobi conditioning and empty halo; Folded spectral discrepancy, near-maximal global stride registers and exact deterministic subcapacity; Coherent generator-coordinate packets at physical Heisenberg stride: protected bin readout and exact wandering; Actual three adjacent probes have a uniform first-order quantum-expander gap with the scalar line separated; Whole-band true multi-clock signed variation, weighted cross-share cost and explicit exponential-order field budget. These are precisely scoped results, not the full fixed physical spectrum law.
+
+
 29 December Hilbert resumed wave: Full signed W6 interference: sharp classical memory threshold and macroscopic negative index; Two actual discrete observers at every odd alphabet K≥9: uniform surface pair and spectator gap; Almost-logarithmic generator-row angular histograms and exact wandering at Heisenberg-size or later stride; Sharp quenched resolution of one deterministic spectrum and trace-length cost of beating it; Two-sided arbitrary-clock cancellation action with moving physical threshold; Polynomial-clock joint spectral torus equidistribution and exact simultaneous wandering. These are precisely scoped results, not the full fixed physical spectrum law.
 
 

@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "b3936514b099a8a011b5ad5c37686625f75ae1ffc7ec91229c92dfd15f8f68bb",
+  "registry_sha256": "3beb5ce6beee07aedc86857ddff7c583ab1f953ee0adf994dfe890cc85e51ac1",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -73,6 +73,7 @@
     "manuscript/unified_sections/turning_pressure_tower_occupancy_2168_2172.tex",
     "manuscript/unified_sections/charge_airy_radical_towers_2173_2178.tex",
     "manuscript/unified_sections/negative_index_gap_quantization_polynomial_2179_2184.tex",
+    "manuscript/unified_sections/hard_match_ordinal_que_beta_joint_variation_2185_2192.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -140,15 +141,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2121,
-    "claim_sources": 1880,
-    "claims_with_prose_locator": 1980,
+    "claims": 2129,
+    "claim_sources": 1888,
+    "claims_with_prose_locator": 1988,
     "claims_with_primary_source_breadcrumb": 743,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 2116,
+    "claims_with_either_locator": 2124,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2698,
-    "topic_paths_without_direct_registered_claim": 829
+    "maintained_topic_paths": 2715,
+    "topic_paths_without_direct_registered_claim": 838
   },
   "claims": [
     {
@@ -61004,6 +61005,10 @@
         {
           "tex": "unified_sections/negative_index_gap_quantization_polynomial_2179_2184.tex",
           "line": 187
+        },
+        {
+          "tex": "unified_sections/hard_match_ordinal_que_beta_joint_variation_2185_2192.tex",
+          "line": 269
         }
       ],
       "primary_source_locators": [
@@ -96571,6 +96576,320 @@
       ],
       "registered_boundary": "Unconditional native domain N=41^n precisely, any generator eigenbasis; other unitary sequences conditional on uniformly bounded logarithmic positive return prefix, L→∞. Almost every row/clock, independent polynomial schedules modulo constants and sublinear growth of their leading coefficients. One positive joint reweight gives exact orthogonal register. Not local spacing.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2185",
+      "state": "proved",
+      "title": "Sharp itinerary resolution for the true once-counted hard-matched W6 sector",
+      "source": "mathematics/fixed-map/registration_trace_2185.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hard_match_ordinal_que_beta_joint_variation_2185_2192.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hard_match_ordinal_que_beta_joint_variation_2185_2192.tex",
+          "line": 7
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2159",
+        "BGS-TRACE-2179"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_2185_2192_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2185_2192_20261229/finite_replay.json",
+        "evidence/research/hilbert_2185_2192_20261229/canonical_render.json",
+        "evidence/research/hilbert_2185_2192_20261229/audits/2185/independent_hard_matched_threshold_audit.md",
+        "evidence/research/hilbert_2185_2192_20261229/independent_controls/2185/verify_hard_matching_once.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_w6_signed_memory_hard_rods.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6NegativeIndexHardRodFinite.lean"
+      ],
+      "registered_boundary": "Actual odd clocks band: sharp TV for hidden random pair matching, distinct birthday threshold on one pair-energy orbit, fixed or growing numbers under stated hypotheses; not full signed tuple law or eigenphase statistics.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2186",
+      "state": "proved",
+      "title": "One ordinal orbit coloring gives exponentially sparse negative interference at every subexponential order",
+      "source": "mathematics/fixed-map/registration_trace_2186.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hard_match_ordinal_que_beta_joint_variation_2185_2192.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hard_match_ordinal_que_beta_joint_variation_2185_2192.tex",
+          "line": 50
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2159"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_2185_2192_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2185_2192_20261229/finite_replay.json",
+        "evidence/research/hilbert_2185_2192_20261229/canonical_render.json",
+        "evidence/research/hilbert_2185_2192_20261229/audits/2186/independent_ordinal_coloring_review.md",
+        "evidence/research/hilbert_2185_2192_20261229/independent_controls/2186/verify_independent_ordinal_profiles.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_w6_ordinal_profile_paving.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6OrdinalOrbitPavingFinite.lean"
+      ],
+      "registered_boundary": "Actual all odd N, all distinct Heisenberg-band clocks, one deterministic phase-aware coloring per dimension shared by clocks; negative distinct-geometric compensation for every color profile, including BV phase arc control. No global proof for an unweighted fixed pin.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2187",
+      "state": "proved",
+      "title": "Two-observer self-copy rigidity for the actual semiclassical density and surface area limit",
+      "source": "mathematics/fixed-map/registration_trace_2187.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hard_match_ordinal_que_beta_joint_variation_2185_2192.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hard_match_ordinal_que_beta_joint_variation_2185_2192.tex",
+          "line": 112
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1932",
+        "BGS-TRACE-2049",
+        "BGS-TRACE-2056",
+        "BGS-TRACE-2180"
+      ],
+      "external_dependencies": [
+        "EXT-CHUNG-2020-STATIONARY-SURFACE"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2185_2192_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2185_2192_20261229/finite_replay.json",
+        "evidence/research/hilbert_2185_2192_20261229/canonical_render.json",
+        "evidence/research/hilbert_2185_2192_20261229/audits/2187/geometry29_que_independent_signed_review.md",
+        "evidence/research/hilbert_2185_2192_20261229/independent_controls/2187/audit_que_selfcopy_chung.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_selfcopy_anti_scarring.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSurfaceSelfcopyFinite.lean"
+      ],
+      "registered_boundary": "Native smooth surfaces and actual two-observer high-frequency self-copy mechanism: excludes finite stationary atoms in the specified one-body density by the product/self-copy argument, identifies the remaining space-area law via Chung; not a full spectral-level unmarked Sine law or arbitrary entangled-copy extension.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2188",
+      "state": "proved",
+      "title": "All-beta fused-charge screening: uniform many-point density, sharp overcrowding, flat Jacobi conditioning and empty halo",
+      "source": "mathematics/fixed-map/registration_trace_2188.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hard_match_ordinal_que_beta_joint_variation_2185_2192.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hard_match_ordinal_que_beta_joint_variation_2185_2192.tex",
+          "line": 169
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2182"
+      ],
+      "external_dependencies": [
+        "EXT-FORRESTER-WARNAAR-2008-SELBERG",
+        "EXT-BRASCAMP-LIEB-1976-VARIANCE",
+        "EXT-BOBKOV-LEDOUX-2000-CONVEX-VARIANCE",
+        "EXT-VV-2017"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2185_2192_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2185_2192_20261229/finite_replay.json",
+        "evidence/research/hilbert_2185_2192_20261229/canonical_render.json",
+        "evidence/research/hilbert_2185_2192_20261229/audits/2188/independent_all_beta_fused_audit.md",
+        "evidence/research/hilbert_2185_2192_20261229/independent_controls/2188/verify_fused_ward_constant_terms.py",
+        "evidence/research/hilbert_2185_2192_20261229/independent_controls/2188/AllBetaWardAuditTmp.lean"
+      ],
+      "verifiers": [
+        "computations/verification/verify_all_beta_fused_screening.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/AllBetaFusedScreeningFinite.lean"
+      ],
+      "registered_boundary": "All fixed β>0, 0<b≤b0 fixed upper bound, all finite n≥k and unit-intensity infinite Sine_beta, exact constants, finite correction, k→∞. Tagged optimal one-spectrum resolution is a comparison consequence only; no physical BGS assumption.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2189",
+      "state": "proved",
+      "title": "Folded spectral discrepancy, near-maximal global stride registers and exact deterministic subcapacity",
+      "source": "mathematics/fixed-map/registration_trace_2189.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hard_match_ordinal_que_beta_joint_variation_2185_2192.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hard_match_ordinal_que_beta_joint_variation_2185_2192.tex",
+          "line": 266
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1380",
+        "BGS-TRACE-2181"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_2185_2192_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2185_2192_20261229/finite_replay.json",
+        "evidence/research/hilbert_2185_2192_20261229/canonical_render.json",
+        "evidence/research/hilbert_2185_2192_20261229/audits/2189/independent_folded_capacity_review.md",
+        "evidence/research/hilbert_2185_2192_20261229/independent_controls/2189/independent_capacity_controls.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_true_stride_quantile_capacity.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeStrideGlobalCapacity.lean"
+      ],
+      "registered_boundary": "Actual N=41^n, almost every stride in arbitrary late contiguous windows, tracial folded angular discrepancy and simultaneous global clock synthesis, approximate at near-full packing and exact at the stated restricted height/capacity. No local spacing or literal every-stride conclusion.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2190",
+      "state": "proved",
+      "title": "Coherent generator-coordinate packets at physical Heisenberg stride: protected bin readout and exact wandering",
+      "source": "mathematics/fixed-map/registration_trace_2190.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hard_match_ordinal_que_beta_joint_variation_2185_2192.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hard_match_ordinal_que_beta_joint_variation_2185_2192.tex",
+          "line": 320
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2181"
+      ],
+      "external_dependencies": [
+        "EXT-RAVICHANDRAN-SRIVASTAVA-2019-MULTIPAVING"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2185_2192_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2185_2192_20261229/finite_replay.json",
+        "evidence/research/hilbert_2185_2192_20261229/canonical_render.json",
+        "evidence/research/hilbert_2185_2192_20261229/audits/2190/independent_packet_45a08ae8.md",
+        "evidence/research/hilbert_2185_2192_20261229/independent_controls/2190/audit_packet_paving.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_coherent_generator_packet_paving.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCoherentStridePacketFinite.lean"
+      ],
+      "registered_boundary": "For N=41^n and density-one strides at the stated scales, the coordinate packets cover 1−o(1) of basis rows and each supports simultaneous readout including an entangled reference and corrected exact wandering. Not a global coherent basis or claim about arbitrary superpositions across packets.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2191",
+      "state": "proved",
+      "title": "Actual three adjacent probes have a uniform first-order quantum-expander gap with the scalar line separated",
+      "source": "mathematics/fixed-map/registration_trace_2191.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hard_match_ordinal_que_beta_joint_variation_2185_2192.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hard_match_ordinal_que_beta_joint_variation_2185_2192.tex",
+          "line": 393
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1932",
+        "BGS-TRACE-2043",
+        "BGS-TRACE-2046",
+        "BGS-TRACE-2049",
+        "BGS-TRACE-2180"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_2185_2192_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2185_2192_20261229/finite_replay.json",
+        "evidence/research/hilbert_2185_2192_20261229/canonical_render.json",
+        "evidence/research/hilbert_2185_2192_20261229/audits/2191/independent-adjacent-quantum-review.md",
+        "evidence/research/hilbert_2185_2192_20261229/independent_controls/2191/check_adjacent_probe_independent.py",
+        "evidence/research/hilbert_2185_2192_20261229/independent_controls/2191/finite_native_projection_control.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_three_channel_quantum_expander.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeExplicitAdjacentQuantumExpanderFinite.lean"
+      ],
+      "registered_boundary": "Three specified actual channels, allowed odd K≥9 and compatible odd N, exact adjacent probes, unconditional first-order quantum norm gap in the specified charge sectors (traceless for all-zero, identity line explicit otherwise). Restricted finite K=N bare test is not a fixed-coupling asymptotic. No deterministic spectral BGS.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2192",
+      "state": "proved",
+      "title": "Whole-band true multi-clock signed variation, weighted cross-share cost and explicit exponential-order field budget",
+      "source": "mathematics/fixed-map/registration_trace_2192.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hard_match_ordinal_que_beta_joint_variation_2185_2192.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hard_match_ordinal_que_beta_joint_variation_2185_2192.tex",
+          "line": 475
+        },
+        {
+          "tex": "unified_sections/hard_match_ordinal_que_beta_joint_variation_2185_2192.tex",
+          "line": 538
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2159",
+        "BGS-TRACE-2169"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_2185_2192_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2185_2192_20261229/finite_replay.json",
+        "evidence/research/hilbert_2185_2192_20261229/canonical_render.json",
+        "evidence/research/hilbert_2185_2192_20261229/audits/2192/independent_whole_band_variation_audit.md",
+        "evidence/research/hilbert_2185_2192_20261229/audits/2192/independent_exponential_field_budget_audit.md",
+        "evidence/research/hilbert_2185_2192_20261229/independent_controls/2192/verify_deletion_coefficients.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_whole_band_signed_field.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6WholeBandDeletionFinite.lean"
+      ],
+      "registered_boundary": "All distinct N<m_i<2N allowed simultaneously. The complete signed-strata profile, arbitrary tilt and per-extra-share exponential suppression extend through subexponential R and the stated explicit positive exponential per-clock order/field budget. Local hard-match bound at wider rate applies only to its own extreme stratum. Does not determine physical trace intensities or canonical pin.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -97051,6 +97370,13 @@
     },
     {
       "source": "mathematics/fixed-map/aligned_logarithmic_arc_cancellation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/all_beta_fused_charge_screening_and_overcrowding.md",
       "topics": [
         "fixed-map"
       ],
@@ -103610,6 +103936,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_explicit_three_channel_adjacent_quantum_expander.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_explicit_triple_log_compatible_sine2_via_stabilizer_rounding_corrected.md",
       "topics": [
         "fixed-map"
@@ -104895,6 +105228,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_hard_matched_w6_name_detection_hard_rod_threshold.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_hard_open_hole_direct_damped_fup_and_exponential_w6_deletion.md",
       "topics": [
         "fixed-map"
@@ -104943,6 +105283,20 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1003"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_heisenberg_stride_coherent_generator_packet_paving.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_heisenberg_stride_folded_discrepancy_and_global_capacity.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_heisenberg_stride_generator_spectral_histogram_and_wandering.md",
@@ -106200,6 +106554,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_order_zero_sublinear_chord_angular_egorov.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_ordinal_orbit_coloring_all_order_signed_saturation.md",
       "topics": [
         "fixed-map"
       ],
@@ -108288,6 +108649,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_two_observer_density_selfcopy_quantum_unique_equation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_two_port_transversality_and_slow_flow.md",
       "topics": [
         "fixed-map"
@@ -108790,6 +109158,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_whole_band_exponential_orders_and_field_budget.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_whole_geometric_primitive_pair_cluster_excision.md",
       "topics": [
         "fixed-map"
@@ -108797,6 +109172,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1872"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_whole_heisenberg_multiclock_signed_variation_and_cross_share_cost.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_whole_spectrum_cue_coupling_stretched_resolution.md",
@@ -117309,6 +117691,78 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2184"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2185.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2185"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2186.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2186"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2187.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2187"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2188.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2188"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2189.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2189"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2190.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2190"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2191.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2191"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2192.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2192"
       ]
     },
     {
