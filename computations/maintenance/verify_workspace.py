@@ -253,6 +253,8 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    # Dirac TRACE2264–2268 reviewed standalone finite controls.
+    'verify_native_subplanck_symbol_bott_exclusion',
     # Dirac TRACE2248 exact standalone replays, independently checked 2026-12-29.
     'verify_native_sharp_nyquist_fold',
     'verify_native_nyquist_inverse_rigidity',

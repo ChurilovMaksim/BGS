@@ -1,5 +1,15 @@
 # Theorem families and their limits
 
+## 2026-12-29: Exact self-translation topology, sparse signed closure, controlled inverse, unprobed short trace and literal finite diagnostics
+
+- **BGS-TRACE-2264 (proved):** [Exact circular spectral self-translation, periodic local limits and native topological roughness of almost-commuting order shifts; sub-Planck index exclusion and second-order spectral rigidity](../mathematics/fixed-map/registration_trace_2264.md). Every finite unitary spectrum: exact circular KR self-translation via median count discrepancy, period-p weak-limit characterization, true nuclear-norm scalar-commutator equivalence and exact Bott index under vanishing centered residual. Literal native sorted p-order shift already has Bott p unconditionally, with rough Weyl mass escape including every subpolynomial band and no fixed-symbol norm approximation. Exact-native-prefix comparison spectra can share qualitative Egorov, same basis and C*-quotient while differing microscopically. This does not exclude actual rough index or prove Sine₂; only centered trace-norm residual matters. Stronger exact-prefix and determinant simple near-doublet comparisons can be O(1/N) away in operator norm in the actual eigenbasis, retaining O(N^-1) fixed-smooth Egorov and the genuine derivative-sensitive upper marked dispersion, yet fail weak Sine₂. The universal stable scale is o(1/N); no more accurate native Egorov or literal operator equality is preserved. For N-dependent symbols with derivative scale N^delta for any fixed delta<1/2, genuine near-invariance implies zero Bott index; arbitrary rough matrices are excluded from this hypothesis. Matching actual two-generator Egorov at O(N^-2) normalized HS is sufficient for equality of weak microscopic spectral laws, without a shared eigenbasis. This identifies a strong stability scale but does not construct an actual Sine comparator.
+- **BGS-TRACE-2265 (proved):** [Sharp sparse full signed Euler retuning under exact finite spectral closure and atomic weighted cost](../mathematics/fixed-map/registration_trace_2265.md). Nonnative phase-retuning control constructions on true primitive weight arrays: for any feasible exact finite unitary target, complete all-clock Euler polynomial closure can coexist with phase changes confined to the stated exponentially small relative support in every physical Heisenberg clock; sharp weighted chordal price, repeats included, and all-clock infimum equals spectral atom multiplicity cost. This is a sharp information obstruction for coarse signed phase data despite exact finite closure, not permissible changes of the literal physical dynamics or an estimate of actual V_N.
+- **BGS-TRACE-2266 (proved):** [Calibrated controlled periodic-character identification and exact one-clock quantum-only operator tomography](../mathematics/fixed-map/registration_trace_2266.md). Fixed-clock controlled ordinary mixed spectral Hessians of actual smooth circle principal phases over common F determine exactly their periodic-character class, modulo constant for independently rephased boxes and with the stated calibration. Separately exact first-clock full finite Weyl pulse data and trace identify every odd-dimensional unitary; compressed twist average gives stable reconstruction at small normalized trace, sharp exceptional even ambiguity and stability scale. Access includes labeled quantum controls, not one unprobed spectrum; no physical local law is proved.
+- **BGS-TRACE-2267 (proved):** [Actual unprobed short-clock trace signal and sharp Heisenberg instability despite complete controlled short-data agreement](../mathematics/fixed-map/registration_trace_2267.md). Literal nonzero fixed map at fixed clock m=1 in odd dimensions: exact nondegenerate short-trace oscillatory signal, arithmetic progression arcsine law and quantitative 41-tower oscillation without digit normality, calibrated inverse recovery at fixed small positive branch. Separately nonnative comparison arrays match exact native complex logarithmic prefix, determinant and weak local class, and all controlled short observations to vanishing errors even at mean-spacing RMS, while their complete canonical scalar differs by order one due to sparse rare clusters. Not an asymptotic evaluation of the actual Heisenberg scalar. The tower-only exact one-step intensity sequence uniquely identifies the tiny positive kick parameter using a Chebyshev recurrence without digit density; this is calibrated inverse recovery, not a local law.
+- **BGS-TRACE-2268 (proved):** [Actual finite parity and uncensored pair deficit through 41^33 and higher-order layered Cayley transport](../mathematics/fixed-map/registration_trace_2268.md). Actual fixed literal 41 tower finite parity witness through n=32, including bounded half-unit local parity separated from Sine. Actual complete positive compact pair notch through n=33 with strict negative gap from finite Haar and Sine comparison. Separately genuine varying-coupling weak corridor: signed rank flux controls higher-order layered occupancy and extends complete factorial transfer to seventh order near square-root clock and explicit higher-order exponents. Finite fixed-pin observations and varying-coupling theorem not an infinite fixed nonzero result.
+
+Independent reviews: [evidence/research/dirac_2264_2268_20261229](../evidence/research/dirac_2264_2268_20261229/README.md).
+
 ## 2026-12-29: Planck radial orbit winding, controlled spectral tomography, comparison obstruction, parity and layered native transport
 
 - **BGS-TRACE-2259 (proved):** [Genuine Planck radial winding Haar law and all polynomial measurements of true W6 intensity](../mathematics/fixed-map/registration_trace_2259.md). Actual odd native N<m<2N: joint physical argument and N log|beta| modulo one with relative microscopic angular/radial cells, polynomial-transfer gap, shrinking true local/LD windows and conditional free Brownian path. At squared true coefficient intensity every fixed polynomial band and complete polynomial-size circular experiment has superpolynomial TV approximation by identical tests on one Haar point, preserving all deterministic aliases; at true half-density q=1 only the explicit bounded oscillation-dependent power range is claimed. No exponentially precise unfiltered signed cancellation or native quantum spectrum law.
@@ -1320,7 +1330,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2200 registered claims: 2129 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2205 registered claims: 2134 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1487,7 +1497,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2090 claims)
+### TRACE family (2095 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3581,5 +3591,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2261` | **PROVED** | Nonnative crystalline spectrum matching exact native short complex traces, nonresonance, all marked coherent dispersion and periodic-character spectral observations |
 | `BGS-TRACE-2262` | **PROVED** | Radial reciprocal logarithmic escape and antiperiodic secular parity Fourier necessity for weak unmarked Sine₂ |
 | `BGS-TRACE-2263` | **PROVED** | Layered transport controls complete uncensored pair law and literal native half-frame predictor obstruction through dimension 41^31 |
+| `BGS-TRACE-2264` | **PROVED** | Exact circular spectral self-translation, periodic local limits and native topological roughness of almost-commuting order shifts; sub-Planck index exclusion and second-order spectral rigidity |
+| `BGS-TRACE-2265` | **PROVED** | Sharp sparse full signed Euler retuning under exact finite spectral closure and atomic weighted cost |
+| `BGS-TRACE-2266` | **PROVED** | Calibrated controlled periodic-character identification and exact one-clock quantum-only operator tomography |
+| `BGS-TRACE-2267` | **PROVED** | Actual unprobed short-clock trace signal and sharp Heisenberg instability despite complete controlled short-data agreement |
+| `BGS-TRACE-2268` | **PROVED** | Actual finite parity and uncensored pair deficit through 41^33 and higher-order layered Cayley transport |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

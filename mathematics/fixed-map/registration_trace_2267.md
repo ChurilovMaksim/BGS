@@ -1,0 +1,13 @@
+# BGS-TRACE-2267: Actual unprobed short-clock trace signal and sharp Heisenberg instability despite complete controlled short-data agreement
+
+Literal nonzero fixed map at fixed clock m=1 in odd dimensions: exact nondegenerate short-trace oscillatory signal, arithmetic progression arcsine law and quantitative 41-tower oscillation without digit normality, calibrated inverse recovery at fixed small positive branch. Separately nonnative comparison arrays match exact native complex logarithmic prefix, determinant and weak local class, and all controlled short observations to vanishing errors even at mean-spacing RMS, while their complete canonical scalar differs by order one due to sparse rare clusters. Not an asymptotic evaluation of the actual Heisenberg scalar. The tower-only exact one-step intensity sequence uniquely identifies the tiny positive kick parameter using a Chebyshev recurrence without digit density; this is calibrated inverse recovery, not a local law.
+
+## Proof and dependencies
+
+Literal nonzero fixed map at fixed clock m=1 in odd dimensions: exact nondegenerate short-trace oscillatory signal, arithmetic progression arcsine law and quantitative 41-tower oscillation without digit normality, calibrated inverse recovery at fixed small positive branch. Separately nonnative comparison arrays match exact native complex logarithmic prefix, determinant and weak local class, and all controlled short observations to vanishing errors even at mean-spacing RMS, while their complete canonical scalar differs by order one due to sparse rare clusters. Not an asymptotic evaluation of the actual Heisenberg scalar. The tower-only exact one-step intensity sequence uniquely identifies the tiny positive kick parameter using a Chebyshev recurrence without digit density; this is calibrated inverse recovery, not a local law. The linked complete sources and independent reviews establish the stated scope. Finite Lean kernels and numerical controls are not a formalization of the full analytic chain.
+
+- [native_unprobed_one_step_arcsine_and_41_tower_oscillation.md](native_unprobed_one_step_arcsine_and_41_tower_oscillation.md) (SHA256 6b8f6df27490b8d87c07141a363266bda16ff5e4a68748822c69433cea926835)
+- [native_prefix_complete_controlled_short_data_heisenberg_instability.md](native_prefix_complete_controlled_short_data_heisenberg_instability.md) (SHA256 0ae433a2484cd891890a44360ed930f867f667b5f969aaed65e2b19a32a20ea4)
+- [native_41_tower_unprobed_chebyshev_parameter_identification.md](native_41_tower_unprobed_chebyshev_parameter_identification.md) (SHA256 69456191349314eed688c450240abfa690a87d59fed8af28c315a1dc3f469104)
+
+Independent audits and finite controls are linked in the registry. The fixed-strength BGS conjecture remains open.

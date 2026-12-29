@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2200 registered claims; latest TRACE: BGS-TRACE-2263.**
-Proved at stated scope: 2129; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2205 registered claims; latest TRACE: BGS-TRACE-2268.**
+Proved at stated scope: 2134; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2268](mathematics/fixed-map/registration_trace_2268.md) | Actual finite parity and uncensored pair deficit through 41^33 and higher-order layered Cayley transport | proved |
+| [BGS-TRACE-2267](mathematics/fixed-map/registration_trace_2267.md) | Actual unprobed short-clock trace signal and sharp Heisenberg instability despite complete controlled short-data agreement | proved |
+| [BGS-TRACE-2266](mathematics/fixed-map/registration_trace_2266.md) | Calibrated controlled periodic-character identification and exact one-clock quantum-only operator tomography | proved |
+| [BGS-TRACE-2265](mathematics/fixed-map/registration_trace_2265.md) | Sharp sparse full signed Euler retuning under exact finite spectral closure and atomic weighted cost | proved |
+| [BGS-TRACE-2264](mathematics/fixed-map/registration_trace_2264.md) | Exact circular spectral self-translation, periodic local limits and native topological roughness of almost-commuting order shifts; sub-Planck index exclusion and second-order spectral rigidity | proved |
 | [BGS-TRACE-2263](mathematics/fixed-map/registration_trace_2263.md) | Layered transport controls complete uncensored pair law and literal native half-frame predictor obstruction through dimension 41^31 | proved |
 | [BGS-TRACE-2262](mathematics/fixed-map/registration_trace_2262.md) | Radial reciprocal logarithmic escape and antiperiodic secular parity Fourier necessity for weak unmarked Sine₂ | proved |
 | [BGS-TRACE-2261](mathematics/fixed-map/registration_trace_2261.md) | Nonnative crystalline spectrum matching exact native short complex traces, nonresonance, all marked coherent dispersion and periodic-character spectral observations | proved |
@@ -139,11 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2255](mathematics/fixed-map/registration_trace_2255.md) | True native W6 superlinear angular and polynomial radial joint laws and the functional winding transition | proved |
 | [BGS-TRACE-2254](mathematics/fixed-map/registration_trace_2254.md) | Full unmarked microscopic crystal rigidity from sharp Nyquist extremality and one self-consistent half-frame residual | proved |
 | [BGS-TRACE-2253](mathematics/fixed-map/registration_trace_2253.md) | Multipole reciprocal CUE boundary classification, sharp typical scale and necessary energy divergence for any weak Sine₂ spectrum | proved |
-| [BGS-TRACE-2252](mathematics/fixed-map/registration_trace_2252.md) | True native W6 multivariate sharp local large deviations, microcanonical Brownian bridge and polynomial radial resolution | proved |
-| [BGS-TRACE-2251](mathematics/fixed-map/registration_trace_2251.md) | Gaussian ordered spectral transport over the complete infinite-dimensional smooth perturbation ball of the literal spectrum | proved |
-| [BGS-TRACE-2250](mathematics/fixed-map/registration_trace_2250.md) | Absolute entropy-scar excision from the genuine canonical and factorial tests; common-origin local weak law stability | proved |
-| [BGS-TRACE-2249](mathematics/fixed-map/registration_trace_2249.md) | Uniform forward hyperbolic coherent dispersion and all-order one-sided Planck graph deletion in the actual spectrum | proved |
-| [BGS-TRACE-2248](mathematics/fixed-map/registration_trace_2248.md) | Sharp linear and nonlinear Nyquist frontiers and inverse rigidity for the complete unmarked canonical trace | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
