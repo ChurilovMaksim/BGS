@@ -68466,6 +68466,299 @@
         "mathematics/fixed-map/global_band_square_root_tooth_countermodel.md"
       ],
       "boundary": "Original native dimension tower satisfies M_N=o(N) unconditionally; one actual balanced-design word produces the prescribed probe across the full band. Gaussian iff both normalized linear-site and quadratic operator tests vanish. Limit classes specified as containment, not attainability of every list; M_N=o(sqrt N) sufficient. An equidistributed positive-tight passive square-root tooth with V_N→0 has non-Gaussian quadratic fluctuations, not a native counterexample."
+    },
+    {
+      "id": "BGS-TRACE-2235",
+      "title": "Full classical level-two orbit-measure deviations persist after microscopic phase and true-modulus selection of genuine native W6 coefficients",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2235.md",
+      "dependencies": [
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1250",
+        "BGS-TRACE-2223",
+        "BGS-TRACE-2224",
+        "BGS-TRACE-2225"
+      ],
+      "dependency_scope": "True least-period roots of each eligible N<m<2N, fixed Hölder Gibbs tilt and fixed real modulus power. For moving microscopic argument/radial boxes at steering cost B=o(m), full speed-m empirical-measure LDP for fixed macrostate neighborhoods, including invariant nonergodic and periodic targets. Signed two-shore rate only in the iterated neighborhood limit. No unfiltered signed residual or functional path MDP. Uses the explicitly listed prior scoped results; see the independent full-source audits. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [
+        "EXT-BOWEN-1975-GIBBS-ANOSOV"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2235_2242_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2235_2242_20261229/finite_replay.json",
+        "evidence/research/hilbert_2235_2242_20261229/canonical_render.json",
+        "evidence/research/hilbert_2235_2242_20261229/audits/2235/independent_true_level_two_ldp_review.md",
+        "evidence/research/hilbert_2235_2242_20261229/independent_controls/2235/verify_conditional_ldp_independent.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_true_w6_level_two_conditioning.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6TrueOrbitLevelTwoFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_true_w6_spiral_conditioned_level_two_orbit_large_deviations.md"
+      ],
+      "boundary": "True least-period roots of each eligible N<m<2N, fixed Hölder Gibbs tilt and fixed real modulus power. For moving microscopic argument/radial boxes at steering cost B=o(m), full speed-m empirical-measure LDP for fixed macrostate neighborhoods, including invariant nonergodic and periodic targets. Signed two-shore rate only in the iterated neighborhood limit. No unfiltered signed residual or functional path MDP."
+    },
+    {
+      "id": "BGS-TRACE-2236",
+      "title": "Exact full spark of the native eigenvalue array on every finite integer clock set and every spectral subset",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2236.md",
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-1115",
+        "BGS-TRACE-1387",
+        "BGS-TRACE-2209",
+        "BGS-TRACE-2217"
+      ],
+      "dependency_scope": "At every nonzero real algebraic time on odd N with 7 not dividing N, all q-by-q minors on distinct true eigenlabels and distinct integer clocks are nonzero. Thus exact noiseless uniqueness and zero-count uncertainty for arbitrary sparse coefficients on this finite native spectrum; no quantitative condition number, arbitrary algebraic spectrum, or stability under perturbation. Uses the explicitly listed prior scoped results; see the independent full-source audits. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2235_2242_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2235_2242_20261229/finite_replay.json",
+        "evidence/research/hilbert_2235_2242_20261229/canonical_render.json",
+        "evidence/research/hilbert_2235_2242_20261229/audits/2236/independent_all_integer_clock_full_spark_review.md",
+        "evidence/research/hilbert_2235_2242_20261229/independent_controls/2236/independent_fullspark_minor_controls.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_full_spark_clock_uncertainty.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFullSparkClockFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_full_spark_sparse_spectral_clock_uncertainty.md"
+      ],
+      "boundary": "At every nonzero real algebraic time on odd N with 7 not dividing N, all q-by-q minors on distinct true eigenlabels and distinct integer clocks are nonzero. Thus exact noiseless uniqueness and zero-count uncertainty for arbitrary sparse coefficients on this finite native spectrum; no quantitative condition number, arbitrary algebraic spectrum, or stability under perturbation."
+    },
+    {
+      "id": "BGS-TRACE-2237",
+      "title": "Dependent integer-polynomial powers of the literal spectrum have a complete local Poisson branch law, with common-origin splitting",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2237.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-2217",
+        "BGS-TRACE-2218",
+        "BGS-TRACE-2226"
+      ],
+      "dependency_scope": "N=41^n, fixed finite polynomial list including dependencies, use a single common long-clock limit at fixed N before N grows. Fixed origins: exactly shared preimages of proportional full polynomials share limiting points, O(1/log N) TV on bounded windows. One independent common Haar origin: all distinct polynomials asymptotically independent, identical ones remain copies. Not local statistics of the original unpowered spectrum. Uses the explicitly listed prior scoped results; see the independent full-source audits. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_2235_2242_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2235_2242_20261229/finite_replay.json",
+        "evidence/research/hilbert_2235_2242_20261229/canonical_render.json",
+        "evidence/research/hilbert_2235_2242_20261229/audits/2237/spectral29_dependent_clock_clusters_independent_signed_review.md",
+        "evidence/research/hilbert_2235_2242_20261229/independent_controls/2237/independent_dependent_clock_clusters.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_dependent_clock_clusters.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeDependentClockClusterFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_dependent_polynomial_clock_poisson_cluster_classification.md"
+      ],
+      "boundary": "N=41^n, fixed finite polynomial list including dependencies, use a single common long-clock limit at fixed N before N grows. Fixed origins: exactly shared preimages of proportional full polynomials share limiting points, O(1/log N) TV on bounded windows. One independent common Haar origin: all distinct polynomials asymptotically independent, identical ones remain copies. Not local statistics of the original unpowered spectrum."
+    },
+    {
+      "id": "BGS-TRACE-2238",
+      "title": "Arbitrary-multiplicity confluent eigenvalue sampling at every nonzero algebraic native pin",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2238.md",
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-1115",
+        "BGS-TRACE-1387",
+        "BGS-TRACE-2236"
+      ],
+      "dependency_scope": "Every odd N with 7 not dividing N, any distinct integer observation dates, nonzero algebraic t, and arbitrary multiplicities summing to q (q may exceed N). Exact invertibility and sharp temporal/spectral zero counts, independent algebraic masks when each group has all its maximal minors nonzero. Separate masks are gated observations. Neither numeric condition numbers nor arbitrary complex spectra are covered. Uses the explicitly listed prior scoped results; see the independent full-source audits. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2235_2242_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2235_2242_20261229/finite_replay.json",
+        "evidence/research/hilbert_2235_2242_20261229/canonical_render.json",
+        "evidence/research/hilbert_2235_2242_20261229/audits/2238/independent_confluent_native_clock_and_unitary_countermodel.md",
+        "evidence/research/hilbert_2235_2242_20261229/independent_controls/2238/verify_actual_confluent_logic_independent.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_confluent_spectral_uncertainty.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeConfluentSpectralClockFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_confluent_spectral_clock_interpolation_and_exact_multiplicity_uncertainty.md"
+      ],
+      "boundary": "Every odd N with 7 not dividing N, any distinct integer observation dates, nonzero algebraic t, and arbitrary multiplicities summing to q (q may exceed N). Exact invertibility and sharp temporal/spectral zero counts, independent algebraic masks when each group has all its maximal minors nonzero. Separate masks are gated observations. Neither numeric condition numbers nor arbitrary complex spectra are covered."
+    },
+    {
+      "id": "BGS-TRACE-2239",
+      "title": "A single microscopic maximal-occupancy criterion for one complete band fluctuation and its two-sided variance scale",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2239.md",
+      "dependencies": [
+        "BGS-TRACE-2229",
+        "BGS-TRACE-2234"
+      ],
+      "dependency_scope": "All native tower dimensions and comparison unitaries with M_N=o(N). A single shared Haar or true fixed balanced-design probe is asymptotically Gaussian iff NM_N/s tends to zero; s² comparable to N² times localized ordered-pair mass plus squared row-field norm. Pure M_N/sqrt(B_N) criterion only under specified additional bound on the physical band mean. No actual limiting value of the diagnostic or mean is claimed. Uses the explicitly listed prior scoped results; see the independent full-source audits. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_2235_2242_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2235_2242_20261229/finite_replay.json",
+        "evidence/research/hilbert_2235_2242_20261229/canonical_render.json",
+        "evidence/research/hilbert_2235_2242_20261229/audits/2239/independent_scalar_occupancy_iff_and_band_mass_review.md",
+        "evidence/research/hilbert_2235_2242_20261229/independent_controls/2239/independent_single_occupancy_mass.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_single_occupancy_calibration.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSingleOccupancyFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_single_occupancy_iff_and_variance_mass_law.md"
+      ],
+      "boundary": "All native tower dimensions and comparison unitaries with M_N=o(N). A single shared Haar or true fixed balanced-design probe is asymptotically Gaussian iff NM_N/s tends to zero; s² comparable to N² times localized ordered-pair mass plus squared row-field norm. Pure M_N/sqrt(B_N) criterion only under specified additional bound on the physical band mean. No actual limiting value of the diagnostic or mean is claimed."
+    },
+    {
+      "id": "BGS-TRACE-2240",
+      "title": "Uniform complex long-trace waveform excludes isolated Dirichlet sites and forces a positive-jump shape for true band-fluctuation limits",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2240.md",
+      "dependencies": [
+        "BGS-TRACE-2234",
+        "BGS-TRACE-2239"
+      ],
+      "dependency_scope": "Positive canonical kernel, M_N=o(N), actual tower covered; uniform complex waveform over all centers O((M_N/N)^(1/4)+N^(-1/10)) in the intrinsic fluctuation normalization. Actual marked laws only weakly compared. Every limiting jump is positive, Gaussian limit iff skew tends to zero; all limit lower tails sub-Gaussian and non-Gaussian right tails have exact exponential slope. Finite growing-threshold tails, positivity of the support and Sine pair law are not asserted. Uses the explicitly listed prior scoped results; see the independent full-source audits. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_2235_2242_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2235_2242_20261229/finite_replay.json",
+        "evidence/research/hilbert_2235_2242_20261229/canonical_render.json",
+        "evidence/research/hilbert_2235_2242_20261229/audits/2240/independent_complex_waveform_and_positive_jump_review.md",
+        "evidence/research/hilbert_2235_2242_20261229/independent_controls/2240/verify_complex_waveform_levy_independent.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_complex_waveform_and_positive_jump.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeWaveformPositiveJumpFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_complex_long_trace_waveform_and_no_site_spikes.md",
+        "mathematics/fixed-map/native_positive_band_fluctuations_skew_and_one_sided_levy_law.md"
+      ],
+      "boundary": "Positive canonical kernel, M_N=o(N), actual tower covered; uniform complex waveform over all centers O((M_N/N)^(1/4)+N^(-1/10)) in the intrinsic fluctuation normalization. Actual marked laws only weakly compared. Every limiting jump is positive, Gaussian limit iff skew tends to zero; all limit lower tails sub-Gaussian and non-Gaussian right tails have exact exponential slope. Finite growing-threshold tails, positivity of the support and Sine pair law are not asserted."
+    },
+    {
+      "id": "BGS-TRACE-2241",
+      "title": "The physical Sine₂ pair measure is equivalent to one Gaussian short-pulse path; uniform Gaussian replacement of the full unitary diagonal",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2241.md",
+      "dependencies": [
+        "BGS-TRACE-437",
+        "BGS-TRACE-1294",
+        "BGS-TRACE-1970",
+        "BGS-TRACE-2201",
+        "BGS-TRACE-2229",
+        "BGS-TRACE-2230"
+      ],
+      "dependency_scope": "The literal tower and any prescribed comparison spectrum under the fixed-order balanced-design pulse. Entire physical unfolded ordered pair measure, diagonals included, has the Sine₂ pair limit iff one shared short-pulse cumulative response has the explicit Gaussian path with independent global slope and finite-range residual. No prior count-tightness for the converse; arbitrary growing Hermitian quadratic tests of the complete diagonal in the stated normalized sense. Not an established native FCLT, a proof of the deterministic two-point law, or a full point-process theorem. Uses the explicitly listed prior scoped results; see the independent full-source audits. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [
+        "EXT-CS-2006"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2235_2242_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2235_2242_20261229/finite_replay.json",
+        "evidence/research/hilbert_2235_2242_20261229/canonical_render.json",
+        "evidence/research/hilbert_2235_2242_20261229/audits/2241/fundamental29_uniform_quadratic_and_sine_pair_path_independent_signed_review.md",
+        "evidence/research/hilbert_2235_2242_20261229/independent_controls/2241/independent_gaussian_quadratic_unitary.py",
+        "evidence/research/hilbert_2235_2242_20261229/independent_controls/2241/independent_sine_pair_gaussian_path.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_diagonal_quadratic_and_sine_path.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeWholeDiagonalSinePathFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/uniform_quadratic_gaussian_replacement_for_all_unitary_diagonal_entries.md",
+        "mathematics/fixed-map/native_sine_pair_law_iff_one_pulse_gaussian_path_with_finite_range_residual.md"
+      ],
+      "boundary": "The literal tower and any prescribed comparison spectrum under the fixed-order balanced-design pulse. Entire physical unfolded ordered pair measure, diagonals included, has the Sine₂ pair limit iff one shared short-pulse cumulative response has the explicit Gaussian path with independent global slope and finite-range residual. No prior count-tightness for the converse; arbitrary growing Hermitian quadratic tests of the complete diagonal in the stated normalized sense. Not an established native FCLT, a proof of the deterministic two-point law, or a full point-process theorem."
+    },
+    {
+      "id": "BGS-TRACE-2242",
+      "title": "Gaussian-action path moderate deviations of actual primitive trajectories inside a microscopic genuine complex W6 cell",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2242.md",
+      "dependencies": [
+        "BGS-FM-006",
+        "BGS-TRACE-2225",
+        "BGS-TRACE-2235"
+      ],
+      "dependency_scope": "For fixed finite real Hölder observables, true odd-dimensional primitive roots in N<m<2N and fixed real positive Gibbs/modulus tilt. With steering cost B=o(a²), a=o(sqrt m), full functional MDP for centered Birkhoff paths in uniform topology, singular covariance allowed. Geometric signed pair action on opposite shores only for iterated cyclic neighborhoods. Not a conditional CLT, not full process BGS. Uses the explicitly listed prior scoped results; see the independent full-source audits. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [
+        "EXT-PP-1990",
+        "EXT-BOWEN-1975-GIBBS-ANOSOV"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2235_2242_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2235_2242_20261229/finite_replay.json",
+        "evidence/research/hilbert_2235_2242_20261229/canonical_render.json",
+        "evidence/research/hilbert_2235_2242_20261229/audits/2242/independent_true_trajectory_moderate_deviations_review.md",
+        "evidence/research/hilbert_2235_2242_20261229/independent_controls/2242/verify_native_path_mdp_independent.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_true_w6_path_moderate.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6TruePathModerateFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_true_w6_conditioned_trajectory_path_moderate_deviations.md"
+      ],
+      "boundary": "For fixed finite real Hölder observables, true odd-dimensional primitive roots in N<m<2N and fixed real positive Gibbs/modulus tilt. With steering cost B=o(a²), a=o(sqrt m), full functional MDP for centered Birkhoff paths in uniform topology, singular covariance allowed. Geometric signed pair action on opposite shores only for iterated cyclic neighborhoods. Not a conditional CLT, not full process BGS."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "2359f46e54a85581d057166724dad6ef4a220f3b8387d036236c87a983e5eab7",
+  "registry_sha256": "e35b392c83a0000dc58a6bcbc3ca832d0a052ea2a06f55fbc7f9e75fd5746092",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -79,6 +79,7 @@
     "manuscript/unified_sections/schur_signed_channel_packet_surgery_all_order_pin_2209_2217.tex",
     "manuscript/unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex",
     "manuscript/unified_sections/late_clock_poisson_jensen_response_fluctuations_2226_2234.tex",
+    "manuscript/unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -146,15 +147,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2171,
-    "claim_sources": 1930,
-    "claims_with_prose_locator": 2030,
+    "claims": 2179,
+    "claim_sources": 1938,
+    "claims_with_prose_locator": 2038,
     "claims_with_primary_source_breadcrumb": 745,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 2166,
+    "claims_with_either_locator": 2174,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2814,
-    "topic_paths_without_direct_registered_claim": 895
+    "maintained_topic_paths": 2832,
+    "topic_paths_without_direct_registered_claim": 905
   },
   "claims": [
     {
@@ -2263,6 +2264,10 @@
         {
           "tex": "unified_sections/late_clock_poisson_jensen_response_fluctuations_2226_2234.tex",
           "line": 399
+        },
+        {
+          "tex": "unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex",
+          "line": 224
         }
       ],
       "primary_source_locators": [],
@@ -2464,6 +2469,22 @@
         {
           "tex": "unified_sections/schur_signed_channel_packet_surgery_all_order_pin_2209_2217.tex",
           "line": 634
+        },
+        {
+          "tex": "unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex",
+          "line": 88
+        },
+        {
+          "tex": "unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex",
+          "line": 92
+        },
+        {
+          "tex": "unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex",
+          "line": 98
+        },
+        {
+          "tex": "unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex",
+          "line": 183
         },
         {
           "tex": "unified_sections/actual_seven_primary_commutant.tex",
@@ -21275,6 +21296,10 @@
         {
           "tex": "unified_sections/late_clock_poisson_jensen_response_fluctuations_2226_2234.tex",
           "line": 395
+        },
+        {
+          "tex": "unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex",
+          "line": 367
         }
       ],
       "primary_source_locators": [
@@ -56875,6 +56900,10 @@
         {
           "tex": "unified_sections/late_clock_poisson_jensen_response_fluctuations_2226_2234.tex",
           "line": 395
+        },
+        {
+          "tex": "unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex",
+          "line": 367
         }
       ],
       "primary_source_locators": [
@@ -98881,6 +98910,337 @@
       ],
       "registered_boundary": "Original native dimension tower satisfies M_N=o(N) unconditionally; one actual balanced-design word produces the prescribed probe across the full band. Gaussian iff both normalized linear-site and quadratic operator tests vanish. Limit classes specified as containment, not attainability of every list; M_N=o(sqrt N) sufficient. An equidistributed positive-tight passive square-root tooth with V_N→0 has non-Gaussian quadratic fluctuations, not a native counterexample.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2235",
+      "state": "proved",
+      "title": "Full classical level-two orbit-measure deviations persist after microscopic phase and true-modulus selection of genuine native W6 coefficients",
+      "source": "mathematics/fixed-map/registration_trace_2235.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex",
+          "line": 7
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1250",
+        "BGS-TRACE-2223",
+        "BGS-TRACE-2224",
+        "BGS-TRACE-2225"
+      ],
+      "external_dependencies": [
+        "EXT-BOWEN-1975-GIBBS-ANOSOV"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2235_2242_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2235_2242_20261229/finite_replay.json",
+        "evidence/research/hilbert_2235_2242_20261229/canonical_render.json",
+        "evidence/research/hilbert_2235_2242_20261229/audits/2235/independent_true_level_two_ldp_review.md",
+        "evidence/research/hilbert_2235_2242_20261229/independent_controls/2235/verify_conditional_ldp_independent.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_true_w6_level_two_conditioning.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6TrueOrbitLevelTwoFinite.lean"
+      ],
+      "registered_boundary": "True least-period roots of each eligible N<m<2N, fixed Hölder Gibbs tilt and fixed real modulus power. For moving microscopic argument/radial boxes at steering cost B=o(m), full speed-m empirical-measure LDP for fixed macrostate neighborhoods, including invariant nonergodic and periodic targets. Signed two-shore rate only in the iterated neighborhood limit. No unfiltered signed residual or functional path MDP.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2236",
+      "state": "proved",
+      "title": "Exact full spark of the native eigenvalue array on every finite integer clock set and every spectral subset",
+      "source": "mathematics/fixed-map/registration_trace_2236.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex",
+          "line": 81
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-1115",
+        "BGS-TRACE-1387",
+        "BGS-TRACE-2209",
+        "BGS-TRACE-2217"
+      ],
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2235_2242_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2235_2242_20261229/finite_replay.json",
+        "evidence/research/hilbert_2235_2242_20261229/canonical_render.json",
+        "evidence/research/hilbert_2235_2242_20261229/audits/2236/independent_all_integer_clock_full_spark_review.md",
+        "evidence/research/hilbert_2235_2242_20261229/independent_controls/2236/independent_fullspark_minor_controls.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_full_spark_clock_uncertainty.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFullSparkClockFinite.lean"
+      ],
+      "registered_boundary": "At every nonzero real algebraic time on odd N with 7 not dividing N, all q-by-q minors on distinct true eigenlabels and distinct integer clocks are nonzero. Thus exact noiseless uniqueness and zero-count uncertainty for arbitrary sparse coefficients on this finite native spectrum; no quantitative condition number, arbitrary algebraic spectrum, or stability under perturbation.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2237",
+      "state": "proved",
+      "title": "Dependent integer-polynomial powers of the literal spectrum have a complete local Poisson branch law, with common-origin splitting",
+      "source": "mathematics/fixed-map/registration_trace_2237.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex",
+          "line": 118
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-2217",
+        "BGS-TRACE-2218",
+        "BGS-TRACE-2226"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_2235_2242_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2235_2242_20261229/finite_replay.json",
+        "evidence/research/hilbert_2235_2242_20261229/canonical_render.json",
+        "evidence/research/hilbert_2235_2242_20261229/audits/2237/spectral29_dependent_clock_clusters_independent_signed_review.md",
+        "evidence/research/hilbert_2235_2242_20261229/independent_controls/2237/independent_dependent_clock_clusters.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_dependent_clock_clusters.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeDependentClockClusterFinite.lean"
+      ],
+      "registered_boundary": "N=41^n, fixed finite polynomial list including dependencies, use a single common long-clock limit at fixed N before N grows. Fixed origins: exactly shared preimages of proportional full polynomials share limiting points, O(1/log N) TV on bounded windows. One independent common Haar origin: all distinct polynomials asymptotically independent, identical ones remain copies. Not local statistics of the original unpowered spectrum.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2238",
+      "state": "proved",
+      "title": "Arbitrary-multiplicity confluent eigenvalue sampling at every nonzero algebraic native pin",
+      "source": "mathematics/fixed-map/registration_trace_2238.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex",
+          "line": 162
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-1115",
+        "BGS-TRACE-1387",
+        "BGS-TRACE-2236"
+      ],
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2235_2242_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2235_2242_20261229/finite_replay.json",
+        "evidence/research/hilbert_2235_2242_20261229/canonical_render.json",
+        "evidence/research/hilbert_2235_2242_20261229/audits/2238/independent_confluent_native_clock_and_unitary_countermodel.md",
+        "evidence/research/hilbert_2235_2242_20261229/independent_controls/2238/verify_actual_confluent_logic_independent.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_confluent_spectral_uncertainty.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeConfluentSpectralClockFinite.lean"
+      ],
+      "registered_boundary": "Every odd N with 7 not dividing N, any distinct integer observation dates, nonzero algebraic t, and arbitrary multiplicities summing to q (q may exceed N). Exact invertibility and sharp temporal/spectral zero counts, independent algebraic masks when each group has all its maximal minors nonzero. Separate masks are gated observations. Neither numeric condition numbers nor arbitrary complex spectra are covered.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2239",
+      "state": "proved",
+      "title": "A single microscopic maximal-occupancy criterion for one complete band fluctuation and its two-sided variance scale",
+      "source": "mathematics/fixed-map/registration_trace_2239.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex",
+          "line": 201
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2229",
+        "BGS-TRACE-2234"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_2235_2242_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2235_2242_20261229/finite_replay.json",
+        "evidence/research/hilbert_2235_2242_20261229/canonical_render.json",
+        "evidence/research/hilbert_2235_2242_20261229/audits/2239/independent_scalar_occupancy_iff_and_band_mass_review.md",
+        "evidence/research/hilbert_2235_2242_20261229/independent_controls/2239/independent_single_occupancy_mass.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_single_occupancy_calibration.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSingleOccupancyFinite.lean"
+      ],
+      "registered_boundary": "All native tower dimensions and comparison unitaries with M_N=o(N). A single shared Haar or true fixed balanced-design probe is asymptotically Gaussian iff NM_N/s tends to zero; s² comparable to N² times localized ordered-pair mass plus squared row-field norm. Pure M_N/sqrt(B_N) criterion only under specified additional bound on the physical band mean. No actual limiting value of the diagnostic or mean is claimed.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2240",
+      "state": "proved",
+      "title": "Uniform complex long-trace waveform excludes isolated Dirichlet sites and forces a positive-jump shape for true band-fluctuation limits",
+      "source": "mathematics/fixed-map/registration_trace_2240.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex",
+          "line": 221
+        },
+        {
+          "tex": "unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex",
+          "line": 262
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2234",
+        "BGS-TRACE-2239"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_2235_2242_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2235_2242_20261229/finite_replay.json",
+        "evidence/research/hilbert_2235_2242_20261229/canonical_render.json",
+        "evidence/research/hilbert_2235_2242_20261229/audits/2240/independent_complex_waveform_and_positive_jump_review.md",
+        "evidence/research/hilbert_2235_2242_20261229/independent_controls/2240/verify_complex_waveform_levy_independent.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_complex_waveform_and_positive_jump.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeWaveformPositiveJumpFinite.lean"
+      ],
+      "registered_boundary": "Positive canonical kernel, M_N=o(N), actual tower covered; uniform complex waveform over all centers O((M_N/N)^(1/4)+N^(-1/10)) in the intrinsic fluctuation normalization. Actual marked laws only weakly compared. Every limiting jump is positive, Gaussian limit iff skew tends to zero; all limit lower tails sub-Gaussian and non-Gaussian right tails have exact exponential slope. Finite growing-threshold tails, positivity of the support and Sine pair law are not asserted.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2241",
+      "state": "proved",
+      "title": "The physical Sine₂ pair measure is equivalent to one Gaussian short-pulse path; uniform Gaussian replacement of the full unitary diagonal",
+      "source": "mathematics/fixed-map/registration_trace_2241.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex",
+          "line": 303
+        },
+        {
+          "tex": "unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex",
+          "line": 344
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-437",
+        "BGS-TRACE-1294",
+        "BGS-TRACE-1970",
+        "BGS-TRACE-2201",
+        "BGS-TRACE-2229",
+        "BGS-TRACE-2230"
+      ],
+      "external_dependencies": [
+        "EXT-CS-2006"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2235_2242_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2235_2242_20261229/finite_replay.json",
+        "evidence/research/hilbert_2235_2242_20261229/canonical_render.json",
+        "evidence/research/hilbert_2235_2242_20261229/audits/2241/fundamental29_uniform_quadratic_and_sine_pair_path_independent_signed_review.md",
+        "evidence/research/hilbert_2235_2242_20261229/independent_controls/2241/independent_gaussian_quadratic_unitary.py",
+        "evidence/research/hilbert_2235_2242_20261229/independent_controls/2241/independent_sine_pair_gaussian_path.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_diagonal_quadratic_and_sine_path.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeWholeDiagonalSinePathFinite.lean"
+      ],
+      "registered_boundary": "The literal tower and any prescribed comparison spectrum under the fixed-order balanced-design pulse. Entire physical unfolded ordered pair measure, diagonals included, has the Sine₂ pair limit iff one shared short-pulse cumulative response has the explicit Gaussian path with independent global slope and finite-range residual. No prior count-tightness for the converse; arbitrary growing Hermitian quadratic tests of the complete diagonal in the stated normalized sense. Not an established native FCLT, a proof of the deterministic two-point law, or a full point-process theorem.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2242",
+      "state": "proved",
+      "title": "Gaussian-action path moderate deviations of actual primitive trajectories inside a microscopic genuine complex W6 cell",
+      "source": "mathematics/fixed-map/registration_trace_2242.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex",
+          "line": 409
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-006",
+        "BGS-TRACE-2225",
+        "BGS-TRACE-2235"
+      ],
+      "external_dependencies": [
+        "EXT-PP-1990",
+        "EXT-BOWEN-1975-GIBBS-ANOSOV"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2235_2242_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2235_2242_20261229/finite_replay.json",
+        "evidence/research/hilbert_2235_2242_20261229/canonical_render.json",
+        "evidence/research/hilbert_2235_2242_20261229/audits/2242/independent_true_trajectory_moderate_deviations_review.md",
+        "evidence/research/hilbert_2235_2242_20261229/independent_controls/2242/verify_native_path_mdp_independent.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_true_w6_path_moderate.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6TruePathModerateFinite.lean"
+      ],
+      "registered_boundary": "For fixed finite real Hölder observables, true odd-dimensional primitive roots in N<m<2N and fixed real positive Gibbs/modulus tilt. With steering cost B=o(a²), a=o(sqrt m), full functional MDP for centered Birkhoff paths in uniform topology, singular covariance allowed. Geometric signed pair action on opposite shores only for iterated cyclic neighborhoods. Not a conditional CLT, not full process BGS.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -105074,6 +105434,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_complex_long_trace_waveform_and_no_site_spikes.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_computable_vertex_recurrence_effective_fixed_lag.md",
       "topics": [
         "fixed-map"
@@ -105117,6 +105484,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1888"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_confluent_spectral_clock_interpolation_and_exact_multiplicity_uncertainty.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_conjugacy_digit_near_sharp_pressure_dephasing.md",
@@ -105498,6 +105872,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1581"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_dependent_polynomial_clock_poisson_cluster_classification.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_dephased_coherent_midpoint_energy_signed_microscopic_local_limit.md",
@@ -106873,6 +107254,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1533"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_full_spark_sparse_spectral_clock_uncertainty.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_full_trace_micro_excursion_memory_truncation.md",
@@ -109155,6 +109543,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_positive_band_fluctuations_skew_and_one_sided_levy_law.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_positive_density_clustered_carry_cancellation.md",
       "topics": [
         "fixed-map"
@@ -110202,7 +110597,21 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_sine_pair_law_iff_one_pulse_gaussian_path_with_finite_range_residual.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_single_clock_resolved_local_action_and_full_primitive_pressure.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_single_occupancy_iff_and_variance_mass_law.md",
       "topics": [
         "fixed-map"
       ],
@@ -110876,6 +111285,20 @@
     },
     {
       "source": "mathematics/fixed-map/native_true_signed_w6_airy_edge_and_first_negative_integer.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_true_w6_conditioned_trajectory_path_moderate_deviations.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_true_w6_spiral_conditioned_level_two_orbit_large_deviations.md",
       "topics": [
         "fixed-map"
       ],
@@ -120520,6 +120943,78 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/registration_trace_2235.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2235"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2236.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2236"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2237.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2237"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2238.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2238"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2239.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2239"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2240.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2240"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2241.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2241"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2242.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2242"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md",
       "topics": [
         "fixed-map"
@@ -121187,6 +121682,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-125"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/uniform_quadratic_gaussian_replacement_for_all_unitary_diagonal_entries.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/uniform_trace_square_transcendence.md",

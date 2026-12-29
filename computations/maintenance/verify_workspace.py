@@ -671,6 +671,15 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'verify_true_modulus_multiplex',
     'verify_uniform_response_process',
     'verify_universal_far_pulse_dictionary',
+    # Prior independently reviewed stage11 finite verifiers.
+    'verify_native_complex_waveform_and_positive_jump',
+    'verify_native_confluent_spectral_uncertainty',
+    'verify_native_dependent_clock_clusters',
+    'verify_native_diagonal_quadratic_and_sine_path',
+    'verify_native_full_spark_clock_uncertainty',
+    'verify_single_occupancy_calibration',
+    'verify_true_w6_level_two_conditioning',
+    'verify_true_w6_path_moderate',
 })
 
 
