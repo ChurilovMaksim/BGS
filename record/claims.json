@@ -72832,6 +72832,189 @@
         "mathematics/fixed-map/native_sparse_physical_circle_cocycle_retuning_rigidity.md"
       ],
       "boundary": "A uniformly subexponential Hölder norm scalar circle cocycle over the same actual F with subexponential weighted changed primitive support at every clock on a proportional band necessarily has exponentially small multipliers on all its band primitives and exponentially small full signed trace change including repeats. At fixed N all-clock sufficiently sparse changes force trivial periodic data. This separates abstract TRACE2265 sparse phase surgery from physical regular action changes; it is not an evaluation of actual signed J₂."
+    },
+    {
+      "id": "BGS-TRACE-2293",
+      "title": "Uniform actual critical half-density pressure saturation in every N-clock window",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2293.md",
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-1237",
+        "BGS-TRACE-1223",
+        "BGS-TRACE-2265",
+        "BGS-TRACE-2292"
+      ],
+      "dependency_scope": "For the literal original physical W6 first angular character, every window of N consecutive clocks starting M≥a0 N contains critical pressure exponent P+O_a(loglog N/log N); exact native logarithmic short-trace bound, backward determinant recurrence and true proper-repeat suppression yield the uniform quantitative result. Uniform stronger absolute angular damping is excluded. No guarantee in half-N canonical band, no polynomial prefactor or actual J₂ evaluation. Finite kernel scope and analytic proof are distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2293_2296_20261229/MANIFEST.json",
+        "evidence/research/dirac_2293_2296_20261229/finite_replay.json",
+        "evidence/research/dirac_2293_2296_20261229/README.md",
+        "evidence/research/dirac_2293_2296_20261229/audits/2293/independent_half_density_character_pressure_saturation_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_half_density_character_pressure_saturation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6HalfDensityCharacterPressureSaturation.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_pressure_poisson_angular_arith_2293_2296.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_half_density_character_critical_pressure_saturation.md"
+      ],
+      "boundary": "For the literal original physical W6 first angular character, every window of N consecutive clocks starting M≥a0 N contains critical pressure exponent P+O_a(loglog N/log N); exact native logarithmic short-trace bound, backward determinant recurrence and true proper-repeat suppression yield the uniform quantitative result. Uniform stronger absolute angular damping is excluded. No guarantee in half-N canonical band, no polynomial prefactor or actual J₂ evaluation."
+    },
+    {
+      "id": "BGS-TRACE-2294",
+      "title": "Actual signed full cardinality Poisson profile and explicit negative adjacent count-channel contribution",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2294.md",
+      "dependencies": [
+        "BGS-TRACE-1129",
+        "BGS-TRACE-2269",
+        "BGS-TRACE-2279",
+        "BGS-TRACE-2288"
+      ],
+      "dependency_scope": "For actual all-lap W6 and sole common origin, ultra-short L=e^-N² at a=L/N yields complete signed even-Poisson coefficient law with exact discrete logarithmic normalization and complex jets; fixed L, a=e^-N² gives full parity-conditioned signed Poisson central profile with uniform coefficient l1 error O(1/log N), integrated O(1/N), individual coefficient O(N^-2), central Gaussian scaling and strict even/odd signs for 0<L<1/2. For one adjacent pair of count-channel cardinalities near rho^2N², recentered wrong-count k=1 at rho=2/3 gives scaled limit −3/4; fixed n=1,L=1/4 gives scaled limsup ≤−3/16. Genuine individual signed sector, not full count probability, parity value or canonical J₂. Finite kernel scope and analytic proof are distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2293_2296_20261229/MANIFEST.json",
+        "evidence/research/dirac_2293_2296_20261229/finite_replay.json",
+        "evidence/research/dirac_2293_2296_20261229/README.md",
+        "evidence/research/dirac_2293_2296_20261229/audits/2294/independent_ultrashort_signed_even_poisson_audit.md",
+        "evidence/research/dirac_2293_2296_20261229/audits/2294/independent_fixed_window_signed_poisson_central_profile_audit.md",
+        "evidence/research/dirac_2293_2296_20261229/audits/2294/independent_single_adjacent_cardinality_pair_negative_channel_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_ultrashort_signed_even_poisson_cardinality.py",
+        "computations/verification/verify_native_fixed_window_signed_poisson_central_profile.py",
+        "computations/verification/verify_native_single_adjacent_cardinality_pair_negative_channel.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeUltrashortSignedEvenPoissonFinite.lean",
+        "formalization/Bgs/NativeFixedWindowSignedPoissonProfileFinite.lean",
+        "formalization/Bgs/NativeSingleAdjacentCardinalityPairFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_pressure_poisson_angular_arith_2293_2296.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_ultrashort_signed_even_poisson_cardinality.md",
+        "mathematics/fixed-map/native_fixed_window_signed_poisson_central_profile.md",
+        "mathematics/fixed-map/native_single_adjacent_cardinality_pair_negative_channel.md"
+      ],
+      "boundary": "For actual all-lap W6 and sole common origin, ultra-short L=e^-N² at a=L/N yields complete signed even-Poisson coefficient law with exact discrete logarithmic normalization and complex jets; fixed L, a=e^-N² gives full parity-conditioned signed Poisson central profile with uniform coefficient l1 error O(1/log N), integrated O(1/N), individual coefficient O(N^-2), central Gaussian scaling and strict even/odd signs for 0<L<1/2. For one adjacent pair of count-channel cardinalities near rho^2N², recentered wrong-count k=1 at rho=2/3 gives scaled limit −3/4; fixed n=1,L=1/4 gives scaled limsup ≤−3/16. Genuine individual signed sector, not full count probability, parity value or canonical J₂."
+    },
+    {
+      "id": "BGS-TRACE-2295",
+      "title": "Complete angular carrier recurrence of the actual adjoint under critical small unit void",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2295.md",
+      "dependencies": [
+        "BGS-TRACE-2284",
+        "BGS-TRACE-2290",
+        "BGS-TRACE-1506"
+      ],
+      "dependency_scope": "For every circular spectrum including actual fixed native operator, at admissible unfolded width R with NH^2 much smaller than R, R much smaller than 1/H, H=o(N^-1/3) forces normalized complete positive low-angle spectral-projector recurrence under Ad U^(qN), with exact rank and an explicit total defect bound. At H=O(N^-1/2) choose R=N^1/4, yielding O(N^-1/4) relative squared defect for fixed q. Provides exact physical Weyl aggregate and positive chronological ratio condition; an actual violation is not established, so no native void lower. Finite kernel scope and analytic proof are distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2293_2296_20261229/MANIFEST.json",
+        "evidence/research/dirac_2293_2296_20261229/finite_replay.json",
+        "evidence/research/dirac_2293_2296_20261229/README.md",
+        "evidence/research/dirac_2293_2296_20261229/audits/2295/independent_complete_angular_carrier_recurrence_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_complete_angular_carrier_recurrence.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCompleteAngularCarrierFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_pressure_poisson_angular_arith_2293_2296.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_complete_angular_carrier_recurrence.md"
+      ],
+      "boundary": "For every circular spectrum including actual fixed native operator, at admissible unfolded width R with NH^2 much smaller than R, R much smaller than 1/H, H=o(N^-1/3) forces normalized complete positive low-angle spectral-projector recurrence under Ad U^(qN), with exact rank and an explicit total defect bound. At H=O(N^-1/2) choose R=N^1/4, yielding O(N^-1/4) relative squared defect for fixed q. Provides exact physical Weyl aggregate and positive chronological ratio condition; an actual violation is not established, so no native void lower."
+    },
+    {
+      "id": "BGS-TRACE-2296",
+      "title": "Effective native arithmetic floors remain compatible with exponentially small nonnative canonical bands",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2296.md",
+      "dependencies": [
+        "BGS-FM-011",
+        "BGS-TRACE-113",
+        "BGS-TRACE-1764",
+        "BGS-TRACE-2276"
+      ],
+      "dependency_scope": "Nonnative simple circular comparisons match exact original short prefix and determinant, preserve the same registered growing-degree two-reading effective polynomial floors and every native-only integer-charge floor across caps simultaneously, yet have exponentially small full off-integer canonical energy. Uses tightened degree within original Roy/FM011 budget, root avoidance along tiny affine secular coefficient segment, exact real self-inverse symmetry and unit-circle root stability. No cross-alternative floor, no statement about actual native V or limit. Finite kernel scope and analytic proof are distinct.",
+      "external_dependencies": [
+        "EXT-ROY-2016"
+      ],
+      "evidence": [
+        "evidence/research/dirac_2293_2296_20261229/MANIFEST.json",
+        "evidence/research/dirac_2293_2296_20261229/finite_replay.json",
+        "evidence/research/dirac_2293_2296_20261229/README.md",
+        "evidence/research/dirac_2293_2296_20261229/audits/2296/independent_effective_arithmetic_floor_extremizer_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_effective_arithmetic_floor_compatibility.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/EffectiveArithmeticFloorCompatibility.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_pressure_poisson_angular_arith_2293_2296.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_effective_arithmetic_floor_compatible_exponential_band_extremizers.md"
+      ],
+      "boundary": "Nonnative simple circular comparisons match exact original short prefix and determinant, preserve the same registered growing-degree two-reading effective polynomial floors and every native-only integer-charge floor across caps simultaneously, yet have exponentially small full off-integer canonical energy. Uses tightened degree within original Roy/FM011 budget, root avoidance along tiny affine secular coefficient segment, exact real self-inverse symmetry and unit-circle root stability. No cross-alternative floor, no statement about actual native V or limit."
+    },
+    {
+      "id": "BGS-TRACE-2297",
+      "title": "Actual critical logarithmic one-copy fixed-point insertion gives a coherent adjacent-clock sector",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2297.md",
+      "dependencies": [
+        "BGS-TRACE-594",
+        "BGS-TRACE-599",
+        "BGS-TRACE-629",
+        "BGS-TRACE-765",
+        "BGS-TRACE-1137",
+        "BGS-TRACE-1221",
+        "BGS-TRACE-2292"
+      ],
+      "dependency_scope": "For actual native fixed point p and the unchanged literal map, insert r=ceil(log N/log lambda_p)+fixed b actual fixed-point dates into good true primitive source points and one extra date in the adjacent clock. Geometric injectivity, primitive status, fixed-aperture pressure-zero weight and calibrated W6 rectangle action difference yield a strictly positive order-one rotated selected full adjacent-clock subtotal throughout the proportional canonical band. This is a genuine cross-clock distinct-primitive sector, not a bound for omitted cross-clock pairs or complete same-clock J2. Analytic proof and finite Lean boundary distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2293_2296_20261229/MANIFEST.json",
+        "evidence/research/dirac_2293_2296_20261229/finite_replay.json",
+        "evidence/research/dirac_2293_2296_20261229/README.md",
+        "evidence/research/dirac_2293_2296_20261229/audits/2297/independent_critical_log_insertion_adjacent_clock_coherent_sector_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_critical_log_insertion_adjacent_clock_coherent_sector.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCriticalLogInsertionAdjacentClockFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_pressure_poisson_angular_arith_2293_2296.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_critical_log_insertion_adjacent_clock_coherent_sector.md"
+      ],
+      "boundary": "For actual native fixed point p and the unchanged literal map, insert r=ceil(log N/log lambda_p)+fixed b actual fixed-point dates into good true primitive source points and one extra date in the adjacent clock. Geometric injectivity, primitive status, fixed-aperture pressure-zero weight and calibrated W6 rectangle action difference yield a strictly positive order-one rotated selected full adjacent-clock subtotal throughout the proportional canonical band. This is a genuine cross-clock distinct-primitive sector, not a bound for omitted cross-clock pairs or complete same-clock J2."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

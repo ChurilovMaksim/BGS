@@ -1,5 +1,9 @@
 # BGS research brief
 
+29 December: Actual critical logarithmic one-copy fixed-point insertion gives a coherent adjacent-clock sector. Actual full signed complement remains open.
+
+29 December resumed: Uniform actual critical half-density pressure saturation in every N-clock window; Actual signed full cardinality Poisson profile and explicit negative adjacent count-channel contribution; Complete angular carrier recurrence of the actual adjoint under critical small unit void; Effective native arithmetic floors remain compatible with exponentially small nonnative canonical bands. The actual full fixed-pin BGS law remains open.
+
 29 December resumed: Radial logarithmic unit-void energy cost, complete off-integer profile barrier and exact clipped rank geometry; Quantitative multicarrier Bragg convolution and phase coherence at critical unit void; Sharp square-root charged-cardinality threshold for unweighted void jets and exact geometric moment ambiguity; Sparse physical Hölder scalar cocycle retuning rigidity for exact all-lap W6 traces. The actual full fixed-pin BGS law remains open.
 
 Recovered Dirac TRACE2288: Actual single-void cardinality-two pair readout and quantitative physical signed pair moment stability. Fixed-pin Sine₂ and the canonical signed limit remain open.

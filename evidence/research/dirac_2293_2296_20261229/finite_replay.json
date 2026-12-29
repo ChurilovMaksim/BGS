@@ -1,0 +1,1027 @@
+{
+  "scope": "Finite algebra and adversarial controls; exact Lean 4.33.1 kernels. Full analytic arguments are separate.",
+  "rows": [
+    {
+      "kind": "finite",
+      "source": "verify_half_density_character_pressure_saturation.py",
+      "sha256": "337cb097ec52c74a60c1bbb42abca76b4105a0d1c5547151639c887af03d4b45",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_half_density_character_pressure_saturation.py"
+      ],
+      "exit": 0,
+      "stdout": "{\"clock_window_checks\": 10797, \"exact_gaussian_rational_cases\": 210, \"reciprocal_coefficient_bounds\": 3252, \"repeated_spectrum_cases\": 91, \"reverse_convolution_identities\": 3252, \"zero_numerator_tail\": 2412}\n",
+      "stderr": "",
+      "seconds": 1.295
+    },
+    {
+      "kind": "guard",
+      "source": "verify_half_density_character_pressure_saturation.py",
+      "sha256": "337cb097ec52c74a60c1bbb42abca76b4105a0d1c5547151639c887af03d4b45",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-O",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_half_density_character_pressure_saturation.py"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_half_density_character_pressure_saturation.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.031
+    },
+    {
+      "kind": "guard",
+      "source": "verify_half_density_character_pressure_saturation.py",
+      "sha256": "337cb097ec52c74a60c1bbb42abca76b4105a0d1c5547151639c887af03d4b45",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-O",
+        "-c",
+        "import runpy;runpy.run_path('/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_half_density_character_pressure_saturation.py',run_name=\"not_main\")"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_half_density_character_pressure_saturation.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.12
+    },
+    {
+      "kind": "guard",
+      "source": "verify_half_density_character_pressure_saturation.py",
+      "sha256": "337cb097ec52c74a60c1bbb42abca76b4105a0d1c5547151639c887af03d4b45",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-OO",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_half_density_character_pressure_saturation.py"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_half_density_character_pressure_saturation.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.037
+    },
+    {
+      "kind": "guard",
+      "source": "verify_half_density_character_pressure_saturation.py",
+      "sha256": "337cb097ec52c74a60c1bbb42abca76b4105a0d1c5547151639c887af03d4b45",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-OO",
+        "-c",
+        "import runpy;runpy.run_path('/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_half_density_character_pressure_saturation.py',run_name=\"not_main\")"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_half_density_character_pressure_saturation.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.126
+    },
+    {
+      "kind": "guard",
+      "source": "verify_half_density_character_pressure_saturation.py",
+      "sha256": "337cb097ec52c74a60c1bbb42abca76b4105a0d1c5547151639c887af03d4b45",
+      "argv": [
+        "env",
+        "PYTHONOPTIMIZE=1",
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_half_density_character_pressure_saturation.py"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_half_density_character_pressure_saturation.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.026
+    },
+    {
+      "kind": "guard",
+      "source": "verify_half_density_character_pressure_saturation.py",
+      "sha256": "337cb097ec52c74a60c1bbb42abca76b4105a0d1c5547151639c887af03d4b45",
+      "argv": [
+        "env",
+        "PYTHONOPTIMIZE=1",
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-c",
+        "import runpy;runpy.run_path('/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_half_density_character_pressure_saturation.py',run_name=\"not_main\")"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_half_density_character_pressure_saturation.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.135
+    },
+    {
+      "kind": "guard",
+      "source": "verify_half_density_character_pressure_saturation.py",
+      "sha256": "337cb097ec52c74a60c1bbb42abca76b4105a0d1c5547151639c887af03d4b45",
+      "argv": [
+        "env",
+        "PYTHONOPTIMIZE=2",
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_half_density_character_pressure_saturation.py"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_half_density_character_pressure_saturation.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.025
+    },
+    {
+      "kind": "guard",
+      "source": "verify_half_density_character_pressure_saturation.py",
+      "sha256": "337cb097ec52c74a60c1bbb42abca76b4105a0d1c5547151639c887af03d4b45",
+      "argv": [
+        "env",
+        "PYTHONOPTIMIZE=2",
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-c",
+        "import runpy;runpy.run_path('/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_half_density_character_pressure_saturation.py',run_name=\"not_main\")"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_half_density_character_pressure_saturation.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.142
+    },
+    {
+      "kind": "lean",
+      "source": "W6HalfDensityCharacterPressureSaturation.lean",
+      "sha256": "f52503145281e5fb6c29d4498a7e6fc1d04a28dccaed483ea1b40082c1817998",
+      "argv": [
+        "/workspace/shared/dirac_resume/lean4331/bin/lean",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/formalization/Bgs/W6HalfDensityCharacterPressureSaturation.lean"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": "",
+      "seconds": 2.786
+    },
+    {
+      "kind": "finite",
+      "source": "verify_native_ultrashort_signed_even_poisson_cardinality.py",
+      "sha256": "71ce17e289773c0d71676c267f76ce19ca4a2afdb885e6beaabbbb8644243b81",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_ultrashort_signed_even_poisson_cardinality.py"
+      ],
+      "exit": 0,
+      "stdout": "{\n  \"exact_coefficient_checks\": 2559,\n  \"stable_extreme_discrete_log_fixtures\": [\n    {\n      \"N\": 41,\n      \"abs_asymptotic_error\": \"1.50684737517e-5\"\n    },\n    {\n      \"N\": 1681,\n      \"abs_asymptotic_error\": \"8.96406164465e-9\"\n    },\n    {\n      \"N\": 68921,\n      \"abs_asymptotic_error\": \"5.33257684997e-12\"\n    },\n    {\n      \"N\": 2825761,\n      \"abs_asymptotic_error\": \"3.17226463414e-15\"\n    }\n  ],\n  \"scope\": \"finite algebra and discrete normalization only\"\n}\n",
+      "stderr": "",
+      "seconds": 0.077
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_ultrashort_signed_even_poisson_cardinality.py",
+      "sha256": "71ce17e289773c0d71676c267f76ce19ca4a2afdb885e6beaabbbb8644243b81",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-O",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_ultrashort_signed_even_poisson_cardinality.py"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_ultrashort_signed_even_poisson_cardinality.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.031
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_ultrashort_signed_even_poisson_cardinality.py",
+      "sha256": "71ce17e289773c0d71676c267f76ce19ca4a2afdb885e6beaabbbb8644243b81",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-O",
+        "-c",
+        "import runpy;runpy.run_path('/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_ultrashort_signed_even_poisson_cardinality.py',run_name=\"not_main\")"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_ultrashort_signed_even_poisson_cardinality.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.115
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_ultrashort_signed_even_poisson_cardinality.py",
+      "sha256": "71ce17e289773c0d71676c267f76ce19ca4a2afdb885e6beaabbbb8644243b81",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-OO",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_ultrashort_signed_even_poisson_cardinality.py"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_ultrashort_signed_even_poisson_cardinality.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.05
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_ultrashort_signed_even_poisson_cardinality.py",
+      "sha256": "71ce17e289773c0d71676c267f76ce19ca4a2afdb885e6beaabbbb8644243b81",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-OO",
+        "-c",
+        "import runpy;runpy.run_path('/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_ultrashort_signed_even_poisson_cardinality.py',run_name=\"not_main\")"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_ultrashort_signed_even_poisson_cardinality.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.113
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_ultrashort_signed_even_poisson_cardinality.py",
+      "sha256": "71ce17e289773c0d71676c267f76ce19ca4a2afdb885e6beaabbbb8644243b81",
+      "argv": [
+        "env",
+        "PYTHONOPTIMIZE=1",
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_ultrashort_signed_even_poisson_cardinality.py"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_ultrashort_signed_even_poisson_cardinality.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.023
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_ultrashort_signed_even_poisson_cardinality.py",
+      "sha256": "71ce17e289773c0d71676c267f76ce19ca4a2afdb885e6beaabbbb8644243b81",
+      "argv": [
+        "env",
+        "PYTHONOPTIMIZE=1",
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-c",
+        "import runpy;runpy.run_path('/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_ultrashort_signed_even_poisson_cardinality.py',run_name=\"not_main\")"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_ultrashort_signed_even_poisson_cardinality.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.156
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_ultrashort_signed_even_poisson_cardinality.py",
+      "sha256": "71ce17e289773c0d71676c267f76ce19ca4a2afdb885e6beaabbbb8644243b81",
+      "argv": [
+        "env",
+        "PYTHONOPTIMIZE=2",
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_ultrashort_signed_even_poisson_cardinality.py"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_ultrashort_signed_even_poisson_cardinality.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.029
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_ultrashort_signed_even_poisson_cardinality.py",
+      "sha256": "71ce17e289773c0d71676c267f76ce19ca4a2afdb885e6beaabbbb8644243b81",
+      "argv": [
+        "env",
+        "PYTHONOPTIMIZE=2",
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-c",
+        "import runpy;runpy.run_path('/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_ultrashort_signed_even_poisson_cardinality.py',run_name=\"not_main\")"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_ultrashort_signed_even_poisson_cardinality.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.124
+    },
+    {
+      "kind": "finite",
+      "source": "verify_native_fixed_window_signed_poisson_central_profile.py",
+      "sha256": "948416883037b9b2f305ddf720d6a941e8bb5bd3a539fb1821ff81b57a4d7810",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_fixed_window_signed_poisson_central_profile.py"
+      ],
+      "exit": 0,
+      "stdout": "{\n  \"case_count\": 56,\n  \"max_scaled_l1\": 0.7677715126523548,\n  \"max_scaled_l2\": 0.28323341591221096,\n  \"max_scaled_centered_derivative_l2\": 0.5829372321589187,\n  \"max_scaled_max_coefficient\": 0.17365710228188957,\n  \"scope\": \"finite FFT controls for analytic lemma only\"\n}\n",
+      "stderr": "",
+      "seconds": 1.377
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_fixed_window_signed_poisson_central_profile.py",
+      "sha256": "948416883037b9b2f305ddf720d6a941e8bb5bd3a539fb1821ff81b57a4d7810",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-O",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_fixed_window_signed_poisson_central_profile.py"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_fixed_window_signed_poisson_central_profile.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.067
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_fixed_window_signed_poisson_central_profile.py",
+      "sha256": "948416883037b9b2f305ddf720d6a941e8bb5bd3a539fb1821ff81b57a4d7810",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-O",
+        "-c",
+        "import runpy;runpy.run_path('/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_fixed_window_signed_poisson_central_profile.py',run_name=\"not_main\")"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_fixed_window_signed_poisson_central_profile.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.256
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_fixed_window_signed_poisson_central_profile.py",
+      "sha256": "948416883037b9b2f305ddf720d6a941e8bb5bd3a539fb1821ff81b57a4d7810",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-OO",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_fixed_window_signed_poisson_central_profile.py"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_fixed_window_signed_poisson_central_profile.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.023
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_fixed_window_signed_poisson_central_profile.py",
+      "sha256": "948416883037b9b2f305ddf720d6a941e8bb5bd3a539fb1821ff81b57a4d7810",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-OO",
+        "-c",
+        "import runpy;runpy.run_path('/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_fixed_window_signed_poisson_central_profile.py',run_name=\"not_main\")"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_fixed_window_signed_poisson_central_profile.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.224
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_fixed_window_signed_poisson_central_profile.py",
+      "sha256": "948416883037b9b2f305ddf720d6a941e8bb5bd3a539fb1821ff81b57a4d7810",
+      "argv": [
+        "env",
+        "PYTHONOPTIMIZE=1",
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_fixed_window_signed_poisson_central_profile.py"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_fixed_window_signed_poisson_central_profile.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.058
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_fixed_window_signed_poisson_central_profile.py",
+      "sha256": "948416883037b9b2f305ddf720d6a941e8bb5bd3a539fb1821ff81b57a4d7810",
+      "argv": [
+        "env",
+        "PYTHONOPTIMIZE=1",
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-c",
+        "import runpy;runpy.run_path('/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_fixed_window_signed_poisson_central_profile.py',run_name=\"not_main\")"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_fixed_window_signed_poisson_central_profile.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.332
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_fixed_window_signed_poisson_central_profile.py",
+      "sha256": "948416883037b9b2f305ddf720d6a941e8bb5bd3a539fb1821ff81b57a4d7810",
+      "argv": [
+        "env",
+        "PYTHONOPTIMIZE=2",
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_fixed_window_signed_poisson_central_profile.py"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_fixed_window_signed_poisson_central_profile.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.053
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_fixed_window_signed_poisson_central_profile.py",
+      "sha256": "948416883037b9b2f305ddf720d6a941e8bb5bd3a539fb1821ff81b57a4d7810",
+      "argv": [
+        "env",
+        "PYTHONOPTIMIZE=2",
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-c",
+        "import runpy;runpy.run_path('/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_fixed_window_signed_poisson_central_profile.py',run_name=\"not_main\")"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_fixed_window_signed_poisson_central_profile.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.353
+    },
+    {
+      "kind": "finite",
+      "source": "verify_native_single_adjacent_cardinality_pair_negative_channel.py",
+      "sha256": "34cd13d06590c69ca0d1e42efafd339982ee3d60240f8f8f634ca4d14935884f",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_single_adjacent_cardinality_pair_negative_channel.py"
+      ],
+      "exit": 0,
+      "stdout": "{\n  \"case_count\": 40,\n  \"max_error_N1681\": 1.2219671031266088e-05,\n  \"moment16_coefficients\": {\n    \"1\": 1,\n    \"2\": 32751,\n    \"3\": 6879678,\n    \"4\": 134779645,\n    \"5\": 510880370,\n    \"6\": 466876410,\n    \"7\": 94594500,\n    \"8\": 2027025\n  },\n  \"scope\": \"finite gamma and centered-moment controls only\"\n}\n",
+      "stderr": "",
+      "seconds": 0.936
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_single_adjacent_cardinality_pair_negative_channel.py",
+      "sha256": "34cd13d06590c69ca0d1e42efafd339982ee3d60240f8f8f634ca4d14935884f",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-O",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_single_adjacent_cardinality_pair_negative_channel.py"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_single_adjacent_cardinality_pair_negative_channel.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.073
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_single_adjacent_cardinality_pair_negative_channel.py",
+      "sha256": "34cd13d06590c69ca0d1e42efafd339982ee3d60240f8f8f634ca4d14935884f",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-O",
+        "-c",
+        "import runpy;runpy.run_path('/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_single_adjacent_cardinality_pair_negative_channel.py',run_name=\"not_main\")"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_single_adjacent_cardinality_pair_negative_channel.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.514
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_single_adjacent_cardinality_pair_negative_channel.py",
+      "sha256": "34cd13d06590c69ca0d1e42efafd339982ee3d60240f8f8f634ca4d14935884f",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-OO",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_single_adjacent_cardinality_pair_negative_channel.py"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_single_adjacent_cardinality_pair_negative_channel.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.077
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_single_adjacent_cardinality_pair_negative_channel.py",
+      "sha256": "34cd13d06590c69ca0d1e42efafd339982ee3d60240f8f8f634ca4d14935884f",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-OO",
+        "-c",
+        "import runpy;runpy.run_path('/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_single_adjacent_cardinality_pair_negative_channel.py',run_name=\"not_main\")"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_single_adjacent_cardinality_pair_negative_channel.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.34
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_single_adjacent_cardinality_pair_negative_channel.py",
+      "sha256": "34cd13d06590c69ca0d1e42efafd339982ee3d60240f8f8f634ca4d14935884f",
+      "argv": [
+        "env",
+        "PYTHONOPTIMIZE=1",
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_single_adjacent_cardinality_pair_negative_channel.py"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_single_adjacent_cardinality_pair_negative_channel.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.022
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_single_adjacent_cardinality_pair_negative_channel.py",
+      "sha256": "34cd13d06590c69ca0d1e42efafd339982ee3d60240f8f8f634ca4d14935884f",
+      "argv": [
+        "env",
+        "PYTHONOPTIMIZE=1",
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-c",
+        "import runpy;runpy.run_path('/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_single_adjacent_cardinality_pair_negative_channel.py',run_name=\"not_main\")"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_single_adjacent_cardinality_pair_negative_channel.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.123
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_single_adjacent_cardinality_pair_negative_channel.py",
+      "sha256": "34cd13d06590c69ca0d1e42efafd339982ee3d60240f8f8f634ca4d14935884f",
+      "argv": [
+        "env",
+        "PYTHONOPTIMIZE=2",
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_single_adjacent_cardinality_pair_negative_channel.py"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_single_adjacent_cardinality_pair_negative_channel.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.021
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_single_adjacent_cardinality_pair_negative_channel.py",
+      "sha256": "34cd13d06590c69ca0d1e42efafd339982ee3d60240f8f8f634ca4d14935884f",
+      "argv": [
+        "env",
+        "PYTHONOPTIMIZE=2",
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-c",
+        "import runpy;runpy.run_path('/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_single_adjacent_cardinality_pair_negative_channel.py',run_name=\"not_main\")"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_single_adjacent_cardinality_pair_negative_channel.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.11
+    },
+    {
+      "kind": "lean",
+      "source": "NativeUltrashortSignedEvenPoissonFinite.lean",
+      "sha256": "5e2d183da84314d417d62ddb5d5fb842f90344d19a8aa49dbc9f82b55a3ecbb2",
+      "argv": [
+        "/workspace/shared/dirac_resume/lean4331/bin/lean",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/formalization/Bgs/NativeUltrashortSignedEvenPoissonFinite.lean"
+      ],
+      "exit": 0,
+      "stdout": "'Bgs.NativeUltrashortSignedEvenPoissonFinite.quadraticCancellation' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeUltrashortSignedEvenPoissonFinite.quarticCancellation' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeUltrashortSignedEvenPoissonFinite.evenSupportBound' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "seconds": 1.305
+    },
+    {
+      "kind": "lean",
+      "source": "NativeFixedWindowSignedPoissonProfileFinite.lean",
+      "sha256": "b744c1df362562bc6ae6ffeebfcfa74961d46a318c6609aac3cc2b1bceb1e3ba",
+      "argv": [
+        "/workspace/shared/dirac_resume/lean4331/bin/lean",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/formalization/Bgs/NativeFixedWindowSignedPoissonProfileFinite.lean"
+      ],
+      "exit": 0,
+      "stdout": "'Bgs.NativeFixedWindowSignedPoissonProfileFinite.evenOddDisjoint' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedWindowSignedPoissonProfileFinite.centeredProduct' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedWindowSignedPoissonProfileFinite.parityDemodulation' depends on axioms: [propext]\n",
+      "stderr": "",
+      "seconds": 1.384
+    },
+    {
+      "kind": "lean",
+      "source": "NativeSingleAdjacentCardinalityPairFinite.lean",
+      "sha256": "80088a60326de70e0c0c772442501948a129cec4485d561e684c3b9711756a90",
+      "argv": [
+        "/workspace/shared/dirac_resume/lean4331/bin/lean",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/formalization/Bgs/NativeSingleAdjacentCardinalityPairFinite.lean"
+      ],
+      "exit": 0,
+      "stdout": "'Bgs.NativeSingleAdjacentCardinalityPairFinite.moment16PowerBound' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeSingleAdjacentCardinalityPairFinite.recenteredExample' does not depend on any axioms\n'Bgs.NativeSingleAdjacentCardinalityPairFinite.fixedChannelExample' does not depend on any axioms\n",
+      "stderr": "",
+      "seconds": 1.171
+    },
+    {
+      "kind": "finite",
+      "source": "verify_native_complete_angular_carrier_recurrence.py",
+      "sha256": "3ec0b3eb8aa415d02a3972780f3ff62bdd94de4339b39ebcdd50d0a3e7872c1f",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_complete_angular_carrier_recurrence.py"
+      ],
+      "exit": 0,
+      "stdout": "{\"arrays_and_widths\": 608, \"scope\": \"exact rational finite ring geometry; floating point trace/defect identity only\", \"signed_q_recurrences\": 4256}\n",
+      "stderr": "",
+      "seconds": 14.81
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_complete_angular_carrier_recurrence.py",
+      "sha256": "3ec0b3eb8aa415d02a3972780f3ff62bdd94de4339b39ebcdd50d0a3e7872c1f",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-O",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_complete_angular_carrier_recurrence.py"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_complete_angular_carrier_recurrence.py\", line 4, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.027
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_complete_angular_carrier_recurrence.py",
+      "sha256": "3ec0b3eb8aa415d02a3972780f3ff62bdd94de4339b39ebcdd50d0a3e7872c1f",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-O",
+        "-c",
+        "import runpy;runpy.run_path('/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_complete_angular_carrier_recurrence.py',run_name=\"not_main\")"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_complete_angular_carrier_recurrence.py\", line 4, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.128
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_complete_angular_carrier_recurrence.py",
+      "sha256": "3ec0b3eb8aa415d02a3972780f3ff62bdd94de4339b39ebcdd50d0a3e7872c1f",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-OO",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_complete_angular_carrier_recurrence.py"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_complete_angular_carrier_recurrence.py\", line 4, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.023
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_complete_angular_carrier_recurrence.py",
+      "sha256": "3ec0b3eb8aa415d02a3972780f3ff62bdd94de4339b39ebcdd50d0a3e7872c1f",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-OO",
+        "-c",
+        "import runpy;runpy.run_path('/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_complete_angular_carrier_recurrence.py',run_name=\"not_main\")"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_complete_angular_carrier_recurrence.py\", line 4, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.084
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_complete_angular_carrier_recurrence.py",
+      "sha256": "3ec0b3eb8aa415d02a3972780f3ff62bdd94de4339b39ebcdd50d0a3e7872c1f",
+      "argv": [
+        "env",
+        "PYTHONOPTIMIZE=1",
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_complete_angular_carrier_recurrence.py"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_complete_angular_carrier_recurrence.py\", line 4, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.02
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_complete_angular_carrier_recurrence.py",
+      "sha256": "3ec0b3eb8aa415d02a3972780f3ff62bdd94de4339b39ebcdd50d0a3e7872c1f",
+      "argv": [
+        "env",
+        "PYTHONOPTIMIZE=1",
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-c",
+        "import runpy;runpy.run_path('/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_complete_angular_carrier_recurrence.py',run_name=\"not_main\")"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_complete_angular_carrier_recurrence.py\", line 4, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.109
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_complete_angular_carrier_recurrence.py",
+      "sha256": "3ec0b3eb8aa415d02a3972780f3ff62bdd94de4339b39ebcdd50d0a3e7872c1f",
+      "argv": [
+        "env",
+        "PYTHONOPTIMIZE=2",
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_complete_angular_carrier_recurrence.py"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_complete_angular_carrier_recurrence.py\", line 4, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.018
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_complete_angular_carrier_recurrence.py",
+      "sha256": "3ec0b3eb8aa415d02a3972780f3ff62bdd94de4339b39ebcdd50d0a3e7872c1f",
+      "argv": [
+        "env",
+        "PYTHONOPTIMIZE=2",
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-c",
+        "import runpy;runpy.run_path('/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_complete_angular_carrier_recurrence.py',run_name=\"not_main\")"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_complete_angular_carrier_recurrence.py\", line 4, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.083
+    },
+    {
+      "kind": "lean",
+      "source": "NativeCompleteAngularCarrierFinite.lean",
+      "sha256": "70a881088be82d4bb04e5b43b7faa0f7d45dc269477a8a2dee36207f19d8dd71",
+      "argv": [
+        "/workspace/shared/dirac_resume/lean4331/bin/lean",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/formalization/Bgs/NativeCompleteAngularCarrierFinite.lean"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": "",
+      "seconds": 1.417
+    },
+    {
+      "kind": "finite",
+      "source": "verify_effective_arithmetic_floor_compatibility.py",
+      "sha256": "1b2f5d181c347e6c18ab59fb27f570af6622c16c839c3fb24b49a19ae2c6289f",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_effective_arithmetic_floor_compatibility.py"
+      ],
+      "exit": 0,
+      "stdout": "{\"affine_self_inverse_prefix_checks\": 160, \"charge_degree_margins\": 40, \"countable_exclusion_partial_sums\": 100, \"exact_root_factor_ratios\": 6005, \"root_exclusion_cases\": 200, \"signed_profile_orbit_degree_checks\": 1074, \"two_reading_degree_margins\": 15}\n",
+      "stderr": "",
+      "seconds": 0.371
+    },
+    {
+      "kind": "guard",
+      "source": "verify_effective_arithmetic_floor_compatibility.py",
+      "sha256": "1b2f5d181c347e6c18ab59fb27f570af6622c16c839c3fb24b49a19ae2c6289f",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-O",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_effective_arithmetic_floor_compatibility.py"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_effective_arithmetic_floor_compatibility.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.018
+    },
+    {
+      "kind": "guard",
+      "source": "verify_effective_arithmetic_floor_compatibility.py",
+      "sha256": "1b2f5d181c347e6c18ab59fb27f570af6622c16c839c3fb24b49a19ae2c6289f",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-O",
+        "-c",
+        "import runpy;runpy.run_path('/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_effective_arithmetic_floor_compatibility.py',run_name=\"not_main\")"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_effective_arithmetic_floor_compatibility.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.086
+    },
+    {
+      "kind": "guard",
+      "source": "verify_effective_arithmetic_floor_compatibility.py",
+      "sha256": "1b2f5d181c347e6c18ab59fb27f570af6622c16c839c3fb24b49a19ae2c6289f",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-OO",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_effective_arithmetic_floor_compatibility.py"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_effective_arithmetic_floor_compatibility.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.018
+    },
+    {
+      "kind": "guard",
+      "source": "verify_effective_arithmetic_floor_compatibility.py",
+      "sha256": "1b2f5d181c347e6c18ab59fb27f570af6622c16c839c3fb24b49a19ae2c6289f",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-OO",
+        "-c",
+        "import runpy;runpy.run_path('/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_effective_arithmetic_floor_compatibility.py',run_name=\"not_main\")"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_effective_arithmetic_floor_compatibility.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.113
+    },
+    {
+      "kind": "guard",
+      "source": "verify_effective_arithmetic_floor_compatibility.py",
+      "sha256": "1b2f5d181c347e6c18ab59fb27f570af6622c16c839c3fb24b49a19ae2c6289f",
+      "argv": [
+        "env",
+        "PYTHONOPTIMIZE=1",
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_effective_arithmetic_floor_compatibility.py"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_effective_arithmetic_floor_compatibility.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.023
+    },
+    {
+      "kind": "guard",
+      "source": "verify_effective_arithmetic_floor_compatibility.py",
+      "sha256": "1b2f5d181c347e6c18ab59fb27f570af6622c16c839c3fb24b49a19ae2c6289f",
+      "argv": [
+        "env",
+        "PYTHONOPTIMIZE=1",
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-c",
+        "import runpy;runpy.run_path('/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_effective_arithmetic_floor_compatibility.py',run_name=\"not_main\")"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_effective_arithmetic_floor_compatibility.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.11
+    },
+    {
+      "kind": "guard",
+      "source": "verify_effective_arithmetic_floor_compatibility.py",
+      "sha256": "1b2f5d181c347e6c18ab59fb27f570af6622c16c839c3fb24b49a19ae2c6289f",
+      "argv": [
+        "env",
+        "PYTHONOPTIMIZE=2",
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_effective_arithmetic_floor_compatibility.py"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_effective_arithmetic_floor_compatibility.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.023
+    },
+    {
+      "kind": "guard",
+      "source": "verify_effective_arithmetic_floor_compatibility.py",
+      "sha256": "1b2f5d181c347e6c18ab59fb27f570af6622c16c839c3fb24b49a19ae2c6289f",
+      "argv": [
+        "env",
+        "PYTHONOPTIMIZE=2",
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-c",
+        "import runpy;runpy.run_path('/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_effective_arithmetic_floor_compatibility.py',run_name=\"not_main\")"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_effective_arithmetic_floor_compatibility.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.102
+    },
+    {
+      "kind": "lean",
+      "source": "EffectiveArithmeticFloorCompatibility.lean",
+      "sha256": "8b4f6573b2a9d2a759ff4ec6807185c63b9049975a57210f9f765d9f7621d34b",
+      "argv": [
+        "/workspace/shared/dirac_resume/lean4331/bin/lean",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/formalization/Bgs/EffectiveArithmeticFloorCompatibility.lean"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": "",
+      "seconds": 1.09
+    },
+    {
+      "kind": "finite",
+      "source": "verify_native_critical_log_insertion_adjacent_clock_coherent_sector.py",
+      "sha256": "b920f0d6978d8917a3fa055380ae996b369bf015483831c14d16cb6a5df252bc",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_critical_log_insertion_adjacent_clock_coherent_sector.py"
+      ],
+      "exit": 0,
+      "stdout": "{\n  \"symbolic_injection_checks\": 9688,\n  \"exact_rectangle_scale_checks\": 432,\n  \"weighted_clock_normalization\": [\n    {\n      \"N\": 41,\n      \"normalized_clock_weight\": 6.093637819178967\n    },\n    {\n      \"N\": 1681,\n      \"normalized_clock_weight\": 6.019037617073622\n    },\n    {\n      \"N\": 68921,\n      \"normalized_clock_weight\": 6.016724699075989\n    }\n  ],\n  \"scope\": \"finite symbolic/rectangle/integer controls, not physical geometry proof\"\n}\n",
+      "stderr": "",
+      "seconds": 0.151
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_critical_log_insertion_adjacent_clock_coherent_sector.py",
+      "sha256": "b920f0d6978d8917a3fa055380ae996b369bf015483831c14d16cb6a5df252bc",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-O",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_critical_log_insertion_adjacent_clock_coherent_sector.py"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_critical_log_insertion_adjacent_clock_coherent_sector.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.022
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_critical_log_insertion_adjacent_clock_coherent_sector.py",
+      "sha256": "b920f0d6978d8917a3fa055380ae996b369bf015483831c14d16cb6a5df252bc",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-O",
+        "-c",
+        "import runpy;runpy.run_path('/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_critical_log_insertion_adjacent_clock_coherent_sector.py',run_name=\"not_main\")"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_critical_log_insertion_adjacent_clock_coherent_sector.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.103
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_critical_log_insertion_adjacent_clock_coherent_sector.py",
+      "sha256": "b920f0d6978d8917a3fa055380ae996b369bf015483831c14d16cb6a5df252bc",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-OO",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_critical_log_insertion_adjacent_clock_coherent_sector.py"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_critical_log_insertion_adjacent_clock_coherent_sector.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.023
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_critical_log_insertion_adjacent_clock_coherent_sector.py",
+      "sha256": "b920f0d6978d8917a3fa055380ae996b369bf015483831c14d16cb6a5df252bc",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-OO",
+        "-c",
+        "import runpy;runpy.run_path('/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_critical_log_insertion_adjacent_clock_coherent_sector.py',run_name=\"not_main\")"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_critical_log_insertion_adjacent_clock_coherent_sector.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.097
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_critical_log_insertion_adjacent_clock_coherent_sector.py",
+      "sha256": "b920f0d6978d8917a3fa055380ae996b369bf015483831c14d16cb6a5df252bc",
+      "argv": [
+        "env",
+        "PYTHONOPTIMIZE=1",
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_critical_log_insertion_adjacent_clock_coherent_sector.py"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_critical_log_insertion_adjacent_clock_coherent_sector.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.024
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_critical_log_insertion_adjacent_clock_coherent_sector.py",
+      "sha256": "b920f0d6978d8917a3fa055380ae996b369bf015483831c14d16cb6a5df252bc",
+      "argv": [
+        "env",
+        "PYTHONOPTIMIZE=1",
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-c",
+        "import runpy;runpy.run_path('/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_critical_log_insertion_adjacent_clock_coherent_sector.py',run_name=\"not_main\")"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_critical_log_insertion_adjacent_clock_coherent_sector.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.122
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_critical_log_insertion_adjacent_clock_coherent_sector.py",
+      "sha256": "b920f0d6978d8917a3fa055380ae996b369bf015483831c14d16cb6a5df252bc",
+      "argv": [
+        "env",
+        "PYTHONOPTIMIZE=2",
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_critical_log_insertion_adjacent_clock_coherent_sector.py"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_critical_log_insertion_adjacent_clock_coherent_sector.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.021
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_critical_log_insertion_adjacent_clock_coherent_sector.py",
+      "sha256": "b920f0d6978d8917a3fa055380ae996b369bf015483831c14d16cb6a5df252bc",
+      "argv": [
+        "env",
+        "PYTHONOPTIMIZE=2",
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-c",
+        "import runpy;runpy.run_path('/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_critical_log_insertion_adjacent_clock_coherent_sector.py',run_name=\"not_main\")"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/workspace/scratch/2a479c85a6ef/bgs-dirac-union/computations/verification/verify_native_critical_log_insertion_adjacent_clock_coherent_sector.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "seconds": 0.093
+    },
+    {
+      "kind": "lean",
+      "source": "NativeCriticalLogInsertionAdjacentClockFinite.lean",
+      "sha256": "22db90f08a81eb661d813bc8192e84a4d8e66e40a5ca8a020f92444a826b21d3",
+      "argv": [
+        "/workspace/shared/dirac_resume/lean4331/bin/lean",
+        "/workspace/scratch/2a479c85a6ef/bgs-dirac-union/formalization/Bgs/NativeCriticalLogInsertionAdjacentClockFinite.lean"
+      ],
+      "exit": 0,
+      "stdout": "'Bgs.NativeCriticalLogInsertionAdjacentClockFinite.properPeriodSourceLength' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeCriticalLogInsertionAdjacentClockFinite.adjacentRootMultiplicity' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "seconds": 1.053
+    }
+  ]
+}
