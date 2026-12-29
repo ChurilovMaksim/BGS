@@ -1,5 +1,13 @@
 # Theorem families and their limits
 
+## 2026-12-29: Actual moving-aperture language deletion, multicolor Fredholm automaton and full Schur transfer
+
+- **BGS-TRACE-2317 (proved):** [Uniform actual moving-aperture chronological nuclear decay along arbitrary local itinerary words](../mathematics/fixed-map/registration_trace_2317.md). For the literal native map and any fixed finite translated local smooth aperture alphabet, actual noncommuting chronological products along arbitrary moving aperture words satisfy uniform true nuclear estimate O(sqrt(N) 5.5^(-(ell-1)/2)+poly(ell)q_*^(ell-1)+(ell+1)/N^2) at logarithmic lengths. The unique deck transition, moving complex mixed-boundary orbit around real reference, uniformly scaled inverse endpoint derivative, endpoint phase removal and summable differentiated aperture products require no fixed-point plateau. Infeasible support words have vanishing retained WKB terms. This is actual finite quantum operator estimate, not sharp orbit or full BGS.
+- **BGS-TRACE-2318 (proved):** [Actual signed anchored low-entropy arbitrary smooth itinerary language deletion](../mathematics/fixed-map/registration_trace_2318.md). For any fixed finite small Gevrey aperture alphabet, true local support graph and integer deck recentering yield actual uniform first-order WKB Hilbert-Schmidt decay for arbitrary prescribed words on logarithmic windows. Varying uncorrected multiplicative TRACE765 lifted marks retain vacuum first-order parity and exact noncommuting crossings, giving uniform word norm exponential rate every c<log(5.5)/3-log(1.001). Hence all anchored smooth word families of strict entropy below this rate have arbitrary polynomial globally signed deletion for logarithmic duration, using unchanged explicit TRACE765 corrected weight. No full Markov language, implicit W6 or sharp indicator conclusion.
+- **BGS-TRACE-2319 (proved):** [Global cyclic categorical low-entropy itinerary union suppression with overlap control](../mathematics/fixed-map/registration_trace_2319.md). For the actual explicit TRACE765 graph weights and smooth categorical partition probabilities, group exact inclusion-exclusion by fixed label words and connected overlapping windows. A suffix recurrence bounds every non-full cluster coefficient by one and the full cyclic cover by m. Minimal covers yield effective entropy at most twice the language exponent; nearest-neighbor grammar yields the original exponent by strictly overlapping clusters and adjacent separate words. This proves arbitrary polynomial globally signed deletion of the union over all cyclic starts for sufficiently low entropy, not full Markov language, sharp event or BGS. This extends the sharper threshold h<c to any fixed factorial language or subshift of that entropy and arbitrary sublanguages, by fixed-memory near-overlap grouping, compatible weak-overlap trimming and uniform cyclic coefficient bounds.
+- **BGS-TRACE-2320 (proved):** [Exact multicolor smooth run automaton Fredholm factorization and whole Planck-disk determinant deletion](../mathematics/fixed-map/registration_trace_2320.md). For any fixed finite disjoint smooth native aperture families, construct exact finite run-length memory transfer on copies of the actual TRACE765 lifted space. Noncommutative Fredholm Schur/Sylvester factorization gives an exact determinant identity after all-color correction, with nuclear perturbative tail built from actual powers of the marked transfers. On every fixed positive Planck disk, original resolvent O(N) and arbitrary long block suppression give arbitrary inverse polynomial uniform log determinant difference. The true smooth cyclic safe selector and exact original corrected canonical energy transfer follow with controlled Fourier cutoff; no sharp event, implicit W6 or full BGS conclusion.
+- **BGS-TRACE-2321 (proved):** [Actual full Abel/log energy and entire Schur partition TV transfer under smooth run deletion](../mathematics/fixed-map/registration_trace_2321.md). For the actual physical unitary, compare the explicit finite outer band S=U+Delta with norm Delta=O(N^-2), using first-order diagonal trace perturbation, Poisson kernel and actual all-start pressure cap to obtain full weighted logarithmic trace Hilbert distance O(1/log N) squared over all clocks. Combining multicolor Fredholm automaton determinant deletion with exact inner-band subtraction, native low-clock patch and finite true Gevrey cutoff gives actual full positive Abel discrepancy O(1/log N), normalized logarithmic radial energy discrepancy O(1/sqrt(log N)), and total variation O(1/sqrt(log N)) between the entire conditional Schur partition laws by exact Cauchy coherent overlaps. Formal remaining graph specialization not asserted to be finite unitary or rank N. No actual mean bound nor full BGS. A true safe-automaton outer-band approximate intertwiner and Riesz projection yield exactly N exterior eigenvalues radially 1+O(N^-2), remaining spectrum in a fixed inner disk, and conditioned operator similarity to the original corrected band with arbitrary inverse power error. This gives another finite safe outer specialization, not a phase cancellation or global decay gap.
+
 - **BGS-TRACE-2316 (proved):** [Actual cyclic soft union of all smooth long-run marks has arbitrary signed suppression](../mathematics/fixed-map/registration_trace_2316.md). For the actual explicit unchanged TRACE765 corrected weights, define at each rooted periodic orbit independent Bernoulli auxiliary variables with success probabilities equal to the fixed smooth aperture along cyclic dates. The exact soft union of all long consecutive cyclic successes, including the all-success event, has arbitrary inverse-polynomial globally summed signed graph weight for sufficiently long fixed logarithmic run length. Compatible first-start intersections have disjoint blocks and exact operator trace-ideal suppression; their total inclusion-exclusion budget summed before cutoff removal is polynomially small. The complementary soft weight vanishes on every sharp run in the inner plateau and is one on orbits without an outer-support run; transition smoothing is retained and cannot be dropped. Root cyclic invariance exact. No sharp signed run union, implicit W6 or native exact primitive identity, or full BGS result.
 
 ## 2026-12-29: Actual corrected multiplicative signed graph transfer and unchanged smooth TRACE765 run suppression
@@ -1426,7 +1434,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2253 registered claims: 2182 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2258 registered claims: 2187 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1593,7 +1601,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2143 claims)
+### TRACE family (2148 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3740,5 +3748,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2314` | **PROVED** | Actual corrected multiplicative chronological marked transfer and signed Heisenberg graph suppression |
 | `BGS-TRACE-2315` | **PROVED** | Arbitrary signed suppression of fixed smooth chronological runs with unchanged actual TRACE765 graph weights |
 | `BGS-TRACE-2316` | **PROVED** | Actual cyclic soft union of all smooth long-run marks has arbitrary signed suppression |
+| `BGS-TRACE-2317` | **PROVED** | Uniform actual moving-aperture chronological nuclear decay along arbitrary local itinerary words |
+| `BGS-TRACE-2318` | **PROVED** | Actual signed anchored low-entropy arbitrary smooth itinerary language deletion |
+| `BGS-TRACE-2319` | **PROVED** | Global cyclic categorical low-entropy itinerary union suppression with overlap control |
+| `BGS-TRACE-2320` | **PROVED** | Exact multicolor smooth run automaton Fredholm factorization and whole Planck-disk determinant deletion |
+| `BGS-TRACE-2321` | **PROVED** | Actual full Abel/log energy and entire Schur partition TV transfer under smooth run deletion |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

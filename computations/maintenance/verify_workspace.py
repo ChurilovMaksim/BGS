@@ -253,6 +253,11 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_native_uniform_moving_aperture_chronological_nuclear_decay',
+    'verify_native_low_entropy_smooth_itinerary_signed_deletion',
+    'verify_native_cyclic_low_entropy_language_union_signed_deletion',
+    'verify_native_cyclic_factorial_language_entropy_signed_deletion',
+
     'verify_native_corrected_multiplicative_log_run_signed_transfer',
     'verify_native_original_corrected_w6_smooth_log_run_signed_deletion',
     'verify_native_all_cyclic_smooth_run_union_signed_deletion',
