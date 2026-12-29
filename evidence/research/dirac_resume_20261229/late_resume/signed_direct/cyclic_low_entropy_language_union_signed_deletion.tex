@@ -1,0 +1,280 @@
+\subsection{Actual simultaneous all-cyclic-start deletion for low-entropy
+smooth categorical itinerary
+languages}\label{actual-simultaneous-all-cyclic-start-deletion-for-low-entropy-smooth-categorical-itinerary-languages}
+
+Retain the original explicit TRACE-765 corrected weights
+\(\beta_{m,x}(N)\), original fixed native map, zero characteristic, and
+the same finite Gevrey small-box aperture alphabet \(\chi_a\) of the
+actual moving-itinerary deletion theorem. Here choose the apertures to
+form a nonnegative smooth partition of unity, \(\sum_a\chi_a=1\). This
+can be done by the fixed Gevrey cover in that theorem. The actual
+corrected marked operator \(T_a=\mathcal M_a E_N\) is unchanged, and its
+uniform word estimate gives, with \[
+ c_*=\frac13\log(5.5)-\log(1.001)>0.567,\qquad 0<c<c_*,
+\] a fixed constant such that for every word of length \(\ell\ge1\) and
+all sufficiently large \(N\), \[
+ \|T_{a_{\ell-1}}\cdots T_{a_0}\|_*\le C N e^{-c\ell}.          \tag{1}
+\] This follows immediately from the actual full logarithmic-block bound
+and its residual in that theorem: the per-date exponential rate tends to
+\(c_*\) and the loss from the floor of the block count is at most \(N\).
+The one-date nuclear norm is at most \(CN\) uniformly over \(a\), and
+unmarked powers through \(2N\) have norm at most a fixed constant.
+
+Let \(\mathcal L_r\subseteq\mathcal A^r\) be any deterministic pattern
+language (possibly depending on \(N,m,r\)) with cardinality \(M_r\)
+satisfying \(M_r\le C_0e^{h r}\). For each rooted periodic point of
+clock \(m\), introduce independent \emph{categorical labels only as a
+finite polynomial device}, with date-wise probabilities
+\(\chi_a(F^j x)\) at the cyclic dates \(j\in\mathbb Z/m\mathbb Z\). Let
+\(R_{\mathcal L,m,r}(x)\) be the probability that a contiguous
+length-\(r\) cyclic label window, starting at \textbf{any} of the \(m\)
+dates, belongs to \(\mathcal L_r\). This is an exact smooth polynomial
+function of the actual orbit values, not a randomization of the orbit,
+quantum map, pin, spectrum, phase or correction. It lies in \([0,1]\)
+and is cyclically invariant.
+
+\textbf{Theorem.} Suppose \(h<c_*/2\). For every fixed \(A>0\) there is
+\(C_A\) such that at all actual clocks \(5N/4\le m\le7N/4\) and
+\(C_A\log N\le r\le m\), \[
+             \sum_{F^m x=x}\beta_{m,x}(N)R_{\mathcal L,m,r}(x)=O(N^{-A}).       \tag{2}
+\] There is a stronger threshold \(h<c_*\) for nearest-neighbor grammar
+languages: suppose there is a fixed directed graph on \(\mathcal A\)
+such that \(\mathcal L_r\) consists of its permitted length-\(r\) vertex
+words, and the number of its length-\(\ell\) permitted words is at most
+\(C_0e^{h\ell}\) for every \(\ell\ge1\). The same conclusion holds. In
+this case any restriction to a subfamily of the permitted length-\(r\)
+words is also admissible. Neither result evaluates the full language of
+actual symbolic itineraries; the stated entropy thresholds are
+sufficient, not claimed sharp.
+
+As a result, the full original signed corrected trace may be replaced to
+arbitrary inverse polynomial error by the sum with the exact nonnegative
+smooth retain weight \(1-R_{\mathcal L,m,r}\). In particular this
+removes all cyclic starts simultaneously, not just finitely many
+disjoint windows. If at some orbit dates the partition labels are
+deterministic (the corresponding aperture equals one), every orbit whose
+deterministic length-\(r\) label word there belongs to the language is
+fully deleted. No hard-box or sharp-geometry boundary conclusion is
+inferred.
+
+\subsection{1. Exact polynomial expansion and overlapping-window
+coefficient
+cancellation}\label{exact-polynomial-expansion-and-overlapping-window-coefficient-cancellation}
+
+For each start \(j\) let \(E_j\) be the event that the length-\(r\)
+window belongs to \(\mathcal L_r\). The union probability is the finite
+inclusion-exclusion sum over nonempty subsets of starts, with sign
+\((-1)^{k+1}\) for \(k\) events. For a fixed selected set, expand the
+pattern at each start. The intersection probability is zero if any
+overlapping date is assigned two different labels; otherwise it is
+precisely the product of the mark values at the union of the specified
+dates, \textbf{one factor per date}. This follows directly by
+independence of the categorical variables at distinct dates and
+disjointness of different labels at the same date. There is no squaring
+of a mark on overlap. Thus every term is a partially labeled cyclic
+calendar, representing the correct exact chronological operator product
+with one marked or unmarked step per date. This is a polynomial
+identity, and remains valid for complex label parameters with sum one
+after Fourier truncation.
+
+Group selected windows into overlap clusters: two consecutive starts in
+clockwise order belong to the same cluster if the forward gap is
+strictly less than \(r\); break at every gap at least \(r\). If there is
+a break, each cluster covers one cyclic interval of length \(\ell\ge r\)
+and distinct cluster intervals are disjoint, possibly adjacent if the
+separating gap is exactly \(r\). They may be treated linearly after
+cutting at one break. For each fixed interval of length \(\ell\), label
+assignment on its dates, and specified endpoints, the possible start
+positions within it are the increasing finite list \(x_0<\cdots<x_j\) at
+which the whole assigned window is in \(\mathcal L_r\); its first and
+last starts must be exactly the first interval date and the last
+interval date minus \(r-1\). If either endpoint is incompatible, the
+coefficient is zero.
+
+We prove the signed coefficient of connected selected starts covering
+this fixed interval has absolute value at most one. For each allowed
+\(x_i\), let \(b_i\) be the sum of \((-1)^{\#\text{selected starts}}\)
+over chains beginning at \(x_0\), ending at \(x_i\) and with every
+consecutive gap less than \(r\). Set \(b_0=-1\). The exact recurrence is
+\[
+ b_i=-\sum_{\substack{t<i\\x_i-x_t<r}}b_t .
+\] The predecessor set is a contiguous suffix of the earlier list,
+possibly empty. Write \(P_i=\sum_{t=0}^i b_t\), \(P_{-1}=0\). If
+\(k(i)\) is the first index of the suffix (take \(k(i)=i\) when empty),
+then \(P_i=P_{k(i)-1}\). By induction every \(P_i\) is either 0 or -1.
+Hence \(|b_i|\le1\), and the required coefficient is \(b_j\) up to the
+union's common minus sign. This controls arbitrary amounts of overlap
+without an exponential inclusion-exclusion factor.
+
+For multiple clusters with specified intervals and labels, the selected
+start choices are independent in this \emph{combinatorial expansion}:
+their endpoints are fixed and consecutive clusters have start-distance
+at least \(r\) across their break. The coefficient therefore factors
+into the above cluster coefficients, with one common sign. Each absolute
+coefficient is at most one. This remains true when the cluster intervals
+are adjacent; different cluster segmentations of the same final partial
+labeling can be summed separately, which will be an overcount in the
+absolute estimate.
+
+The remaining case is a full cyclic overlap cluster, with no break and
+every cyclic start gap less than \(r\). Its covered calendar is the
+entire circle. Fix the smallest selected start in the ordinary indexing
+\(0,\ldots,m-1\), and use the same increasing compatible-start list from
+this start to the end of the calendar. The internal recurrence above
+still holds (evaluating window membership with cyclic labels). To
+enforce the final wrap gap less than \(r\), sum terminal \(b_i\) over a
+suffix of the compatible-start list. Its absolute value is at most one
+because it is a difference of two cumulative values in \(\{0,-1\}\).
+Summing over the at most \(m\) possible smallest starts bounds the full
+cyclic coefficient by \(m\). If a selected set has exactly one start and
+\(r=m\), its cyclic self-gap is \(m\), so it is in the break case, not
+in this no-break case. The latter is also valid for \(r=m\) and two or
+more distinct starts. No coefficient bound is asserted termwise before
+this exact cancellation.
+
+\subsection{2. Number of possible assigned words on a
+cluster}\label{number-of-possible-assigned-words-on-a-cluster}
+
+Let \(M=M_r>0\) (if \(M=0\), the theorem is immediate). A labeled
+interval of length \(\ell\) generated by one overlap cluster is covered
+by selected length-\(r\) pattern windows. Discard redundant windows
+until an inclusion-minimal cover remains. On a linear interval the first
+and last windows must remain. Every two adjacent consecutive gaps in
+this minimal cover have sum strictly greater than \(r\): otherwise the
+middle window would be covered by the two neighbors, and could be
+removed. Each individual gap is at most \(r\) because the interval is
+covered. For a cover of \(t\) windows, the sum of all gaps is
+\(\ell-r\). Pairing disjoint successive gaps therefore gives
+\(t\le 2\ell/r\): for \(t=2k+1\ge3\), the \(k\) pairs give
+\(\ell-r>k r\); for \(t=2k\ge4\), the first \(k-1\) pairs give
+\(\ell-r>(k-1)r\). The cases \(t=1,2\) give the same weak inequality
+immediately. The minimal cover need not still be a strict overlap
+cluster; cover alone suffices for this count.
+
+For each fixed beginning and interval length, such a cover is specified
+by its number of windows, at most \(r\) possible choices of every
+consecutive gap, and one of the \(M\) patterns at each window.
+Compatibility can only reduce the count. The labels of the interval are
+entirely determined by its chosen covering patterns and their starts.
+Summing over admissible \(t\) bounds the number of labeled words by
+\((2rM)^{2\ell/r}\), using \(\sum_{t=1}^T(rM)^t\le (2rM)^T\) for
+\(T\ge1\). For a full circle choose any inclusion-minimal subcover, now
+with cyclic gaps each at most \(r\). For \(t\ge3\) each neighboring pair
+of gaps has sum greater than \(r\) by the same redundancy test; summing
+all such pairs gives \(2m>t r\). For \(t=1\) the circle can be covered
+only if \(r=m\), and \(t=2\) satisfies \(2r\ge m\) by total covered
+cardinality. Hence the same bound holds for the full cyclic words with
+\(\ell=m\), multiplied by \(m\) choices of a reference start. This is
+why the arbitrary-language entropy cost is at most \[
+       \frac{2\log(2rM)}{r}\le 2h+o(1)                       \tag{3}
+\] uniformly as \(r\ge C_A\log N\to\infty\).
+
+For the nearest-neighbor directed grammar, there is a stronger count: a
+strict overlap cluster is itself a permitted graph word, since every two
+consecutive dates within its interval lie in at least one of the
+overlapping original windows, so every adjacent pair of labels is an
+allowed directed edge. This also covers a circular cluster after cutting
+at a fixed ordinary index: all adjacent edges except possibly the cut
+are still permitted (the edge across the cut need not be imposed for an
+upper bound). If \(r=1\) strict overlaps never occur between distinct
+starts; each linear cluster is a length-one permitted word and no-break
+multi-start clusters are impossible. Thus the label count is simply
+\(C_0e^{h\ell}\), including at the full circle. Adjacent clusters were
+deliberately split above, so no grammar edge across a disjoint adjacency
+is demanded. The entropy cost for this subclass is \(h\), not \(2h\).
+
+\subsection{3. Sum of actual operator traces over arbitrarily many
+clusters}\label{sum-of-actual-operator-traces-over-arbitrarily-many-clusters}
+
+Choose \(c<c_*\) strictly above \(2h\) in the unrestricted case, or
+above \(h\) in the nearest-neighbor case, and choose \(\eta>0\) smaller
+than this gap. Consider an expansion term with \(k\ge1\) specified
+cluster intervals of lengths \(\ell_i\ge r\), with total covered length
+\(L=\sum_i\ell_i\le m\). The exact marked operator word alternates
+chronological cluster products of the \(T_a\) with possibly zero-length
+unmarked powers of \(E_N\). If there is an unmarked date, choose one
+unmarked step to estimate in nuclear norm \(CN\); all unmarked powers
+are bounded. Apply (1) to each marked cluster. If all dates are marked,
+choose one marked step from a cluster to estimate in nuclear norm (also
+\(CN\)), then estimate that shortened cluster by (1), absorbing a fixed
+factor \(e^c\). In either case the absolute trace is at most \[
+                    CN(CN)^k e^{-c L}.                      \tag{4}
+\] The constants per cluster incorporate the uniform fixed adapted-norm
+equivalences and the unmarked powers. No fixed-count marked expansion is
+used, so \(k\) may grow with the dimension. By the counting result and
+the coefficient bound of Section 1, for each specified interval
+collection the sum of absolute contributions is at most
+\(CN(C'N)^k e^{-\eta L}\) for large \(N\). The number of ordered
+collections of \(k\) intervals on the circle is bounded by \(m^{2k}\)
+(their starting dates and lengths, ignoring overlap/ordering
+restrictions). Thus the entire break-case expansion is bounded by \[
+   CN\sum_{k\ge1}(C'N m^2e^{-\eta r})^k.                   \tag{5}
+\] For \(m\asymp N\) and sufficiently large fixed \(C_A\) with
+\(r\ge C_A\log N\), the ratio tends to zero and (5) is \(O(N^{-A})\).
+The contributions with one break and a length-\(m\) interval are
+included in this estimate.
+
+For the full cyclic overlap case, the total number of assignments is at
+most \(m(2rM)^{2m/r}\) in the unrestricted case or \(C_0e^{hm}\) in the
+nearest-neighbor case. The absolute coefficient is at most \(m\). Taking
+one mark in nuclear norm and the remaining \(m-1\) chronological marks
+in operator norm via (1) bounds each such trace by \(CN^2 e^{-cm}\) up
+to a fixed factor. The whole case is therefore exponentially small, at
+most \(CN^2m^2 e^{-\eta m}\) after absorbing the label count. This
+proves an arbitrary inverse polynomial bound for the full exact marked
+\emph{operator} polynomial. It relies on the genuine noncommutative
+chronological transfer estimate, not the erroneous simplification of
+noncommuting products of union factors.
+
+\subsection{4. Original corrected orbit polynomial, Fourier cutoff, and
+retained
+weights}\label{original-corrected-orbit-polynomial-fourier-cutoff-and-retained-weights}
+
+Apply the actual original graph trace formula to each chronological
+operator word. All marks are multiplication by the original torus
+Fourier truncations of the chosen apertures and identity on the same
+contracting fibre; every word has clock \(m\) and the same original
+calibration and periodic scalar. Hence by the exact polynomial identity
+their sum has the original base graph trace factor multiplied by the
+single union polynomial evaluated at the truncated label parameters. The
+sum is finite for fixed \(N,m,r\), even if very large.
+
+This polynomial is uniformly close to the true probability, although the
+truncated values need not be nonnegative. Let \(p_{j,a}=\chi_a(F^j x)\)
+and \(p_{j,a}^{(N)}\) their truncations. The label sum is exactly one at
+each date also after truncation, since all apertures are cut at the same
+Fourier bound and the original sum is one. Express the union polynomial
+as the sum over complete cyclic categorical assignments satisfying the
+event, each weighted by the product of its date-wise parameters. The
+\(\ell^1\) difference between the two full product weights is at most \[
+    m\,|\mathcal A|\,\varepsilon_N(1+|\mathcal A|\varepsilon_N)^{m-1},
+       \quad \varepsilon_N=\max_{j,a}|p_{j,a}^{(N)}-p_{j,a}|
+                                 \le C e^{-c_2 N^{9/5}},
+\] by telescoping the independent product, using \(\sum_a|p_{j,a}|=1\)
+and \(\sum_a|p_{j,a}^{(N)}|\le1+|\mathcal A|\varepsilon_N\). This is a
+finite polynomial argument, not an independence assumption about actual
+orbit phases. The union polynomial discrepancy is bounded by the same
+expression, uniformly over words, languages, roots and starts. In
+particular the entire truncated union polynomial has modulus at most 2
+for large \(N\).
+
+As the exact graph trace is now the common original factor times this
+\emph{whole} polynomial, dropping the extra vertical/geometric factor
+costs only \(O(.54^m)\) in absolute sum, exactly as in the actual
+unchanged smooth run theorem. There is no need to multiply that error by
+the number of IE terms. Replacing the whole truncated union polynomial
+by its true value costs superexponentially small error even after
+multiplying by the exponentially bounded original absolute orbit-weight
+sum, since \(m=O(N)\). This proves (2) for the actual unmodified
+corrected weight.
+
+The new conclusion is a deletion of all cyclic starts of an arbitrary
+low-entropy smooth categorical itinerary family (or the larger finite
+directed grammar class with entropy below \(c_*\)). At a sufficiently
+large \(C_A\), the resulting actual canonical energy changes by additive
+\(o(1)\) via the original positive variance cap and Cauchy--Schwarz.
+This is a genuine simultaneous signed result, but it does not cover the
+full high-entropy itinerary language. It neither claims a separate sharp
+indicator bound nor identifies the implicit W6 graph scalar with the
+explicit TRACE-765 scalar. The high-entropy coherent pair cancellation
+and BGS remain open.
