@@ -1,0 +1,82 @@
+NativeSingleExteriorWindowFrontierFinite.lean:45:2: error: `grind` failed
+case grind
+L : List Obs
+p : Rat
+h : ∀ (a : Obs), a ∈ L → admiss a
+prob : total L = 1
+mean : first L = 2 * p - 1
+t : second L ≤ total L
+h_1 : ¬second L - first L * first L ≤ 4 * p * (1 - p)
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] ∀ (a : Obs), a ∈ L → admiss a
+    [prop] total L = 1
+    [prop] first L = 2 * p - 1
+    [prop] second L ≤ total L
+    [prop] ¬second L - first L * first L ≤ 4 * p * (1 - p)
+  [eqc] True propositions
+    [prop] second L ≤ total L
+    [prop] ∀ (a : Obs), a ∈ L → admiss a
+  [eqc] False propositions
+    [prop] second L - first L * first L ≤ 4 * p * (1 - p)
+  [eqc] Equivalence classes
+    [eqc] {first L, 2 * p - 1}
+    [eqc] {total L, 1}
+  [ematch] E-matching patterns
+    [thm] h: [@Membership.mem `[Obs] `[List Obs] `[List.instMembership] `[L] #1]
+    [thm] h: [admiss #1]
+    [thm] Nat.pow_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+    [thm] Nat.div_pow_of_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+  [linarith] Linarith assignment for `Rat`
+    [assign] p := -1
+    [assign] first L := -1
+    [assign] second L := 0
+    [assign] total L := 1
+    [assign] 「p ^ 2」 := 0
+    [assign] 「first L ^ 2」 := 0
+  [ring] Ring `Rat`
+    [basis] Basis
+      [_] 2 * p + -1 * first L + -1 = 0
+      [_] total L + -1 = 0
+NativeSingleExteriorWindowFrontierFinite.lean:68:45: warning: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Bgs.NativeSingleExteriorWindowFrontierFinite.one_square_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Bgs.NativeSingleExteriorWindowFrontierFinite.second_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeSingleExteriorWindowFrontierFinite.witness_variance_budget' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'Bgs.NativeSingleExteriorWindowFrontierFinite.dual_overlap_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Bgs.NativeSingleExteriorWindowFrontierFinite.endpoint_variance_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Bgs.NativeSingleExteriorWindowFrontierFinite.extremizing_endpoint_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Bgs.NativeSingleExteriorWindowFrontierFinite.sharp_minimum_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Bgs.NativeSingleExteriorWindowFrontierFinite.exact_pareto_derivative_numerator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Bgs.NativeSingleExteriorWindowFrontierFinite.signed_center_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Bgs.NativeSingleExteriorWindowFrontierFinite.two_channel_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Bgs.NativeSingleExteriorWindowFrontierFinite.positive_mean_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Bgs.NativeSingleExteriorWindowFrontierFinite.mean_only_degeneracy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
