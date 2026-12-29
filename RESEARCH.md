@@ -1,5 +1,8 @@
 # BGS research brief
 
+29 December Hilbert continuation (exact prior stage11): Exact actual zero-twist charge wandering codes and spectral-band time-frequency tensor towers; Exact native signed Airy turning edge, full multiplicity phase diagram and opposite sign fluctuations; Arbitrary-clock cone-relative native signed variation and collective high-order cancellation in short physical clock blocks; True signed thermal displacement freezing and exact decoded matching against arbitrary displacement tests; One actual twist ordinary joint Haar spectrum with locked determinants and absolute-origin microscopic statistics; All-odd true complete arithmetic-radical deletion preserves signed multiplicity variation and rare turning signs. These are precisely scoped results, not the full fixed physical spectrum law.
+
+
 Five scoped results: true signed turning and central laws, joint multiclock variation, hyperbolic positive cold pressure, one compatible-twist spectral tower with extreme shapes, and actual late zero-twist occupancy with hidden-clock conditional entropy. None closes fixed-operator BGS/Sine₂.
 
 Five scoped results: ultra-dilute and pooled positive W6 matching, compatible rectangular and whole-tuple spectral laws, a quantitative all-harmonic compatible coupling, adaptive zero-twist records with an entropy rate, and matrix-marked histories. Fixed-operator microscopic BGS/Sine₂ is not inferred.

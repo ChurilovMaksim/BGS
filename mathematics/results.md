@@ -1279,7 +1279,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2109 registered claims: 2038 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2115 registered claims: 2044 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1446,7 +1446,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1999 claims)
+### TRACE family (2005 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3449,5 +3449,11 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2170` | **PROVED** | General hyperbolic toral cold excursion pressure and transverse response |
 | `BGS-TRACE-2171` | **PROVED** | One shared compatible twist and independent complete projective CUE tower, inherited power laws and extreme multiplet shapes |
 | `BGS-TRACE-2172` | **PROVED** | Actual zero-twist arbitrarily-late charge occupancy and non-resetting hidden-clock conditional entropy |
+| `BGS-TRACE-2173` | **PROVED** | Exact actual zero-twist charge wandering codes and spectral-band time-frequency tensor towers |
+| `BGS-TRACE-2174` | **PROVED** | Exact native signed Airy turning edge, full multiplicity phase diagram and opposite sign fluctuations |
+| `BGS-TRACE-2175` | **PROVED** | Arbitrary-clock cone-relative native signed variation and collective high-order cancellation in short physical clock blocks |
+| `BGS-TRACE-2176` | **PROVED** | True signed thermal displacement freezing and exact decoded matching against arbitrary displacement tests |
+| `BGS-TRACE-2177` | **PROVED** | One actual twist ordinary joint Haar spectrum with locked determinants and absolute-origin microscopic statistics |
+| `BGS-TRACE-2178` | **PROVED** | All-odd true complete arithmetic-radical deletion preserves signed multiplicity variation and rare turning signs |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

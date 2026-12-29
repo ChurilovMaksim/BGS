@@ -592,6 +592,19 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'verify_native_all_order_turning_cone',
     'verify_w6_excursion_pressure',
     'verify_w6_signed_central_profiles',
+    # Prior independently reviewed stage11 finite verifiers.
+    'verify_charge_time_frequency_towers',
+    'verify_exact_charge_wandering_codes',
+    'verify_locked_determinant_origin_fields',
+    'verify_native_full_radical_free_signed_symbol',
+    'verify_native_positive_saddle_negative_lattice',
+    'verify_native_signed_multiplicity_phase_diagram',
+    'verify_w6_signed_airy_edge',
+    # Prior independently reviewed stage11 finite verifiers.
+    'verify_arbitrary_clock_cone_variation',
+    'verify_multiclock_collective_threshold',
+    'verify_native_signed_thermal_displacement',
+    'verify_native_weighted_adjacent_floor',
 })
 
 

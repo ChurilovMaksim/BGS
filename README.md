@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2109 registered claims; latest TRACE: BGS-TRACE-2172.**
-Proved at stated scope: 2038; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2115 registered claims; latest TRACE: BGS-TRACE-2178.**
+Proved at stated scope: 2044; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,12 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2178](mathematics/fixed-map/registration_trace_2178.md) | All-odd true complete arithmetic-radical deletion preserves signed multiplicity variation and rare turning signs | proved |
+| [BGS-TRACE-2177](mathematics/fixed-map/registration_trace_2177.md) | One actual twist ordinary joint Haar spectrum with locked determinants and absolute-origin microscopic statistics | proved |
+| [BGS-TRACE-2176](mathematics/fixed-map/registration_trace_2176.md) | True signed thermal displacement freezing and exact decoded matching against arbitrary displacement tests | proved |
+| [BGS-TRACE-2175](mathematics/fixed-map/registration_trace_2175.md) | Arbitrary-clock cone-relative native signed variation and collective high-order cancellation in short physical clock blocks | proved |
+| [BGS-TRACE-2174](mathematics/fixed-map/registration_trace_2174.md) | Exact native signed Airy turning edge, full multiplicity phase diagram and opposite sign fluctuations | proved |
+| [BGS-TRACE-2173](mathematics/fixed-map/registration_trace_2173.md) | Exact actual zero-twist charge wandering codes and spectral-band time-frequency tensor towers | proved |
 | [BGS-TRACE-2172](mathematics/fixed-map/registration_trace_2172.md) | Actual zero-twist arbitrarily-late charge occupancy and non-resetting hidden-clock conditional entropy | proved |
 | [BGS-TRACE-2171](mathematics/fixed-map/registration_trace_2171.md) | One shared compatible twist and independent complete projective CUE tower, inherited power laws and extreme multiplet shapes | proved |
 | [BGS-TRACE-2170](mathematics/fixed-map/registration_trace_2170.md) | General hyperbolic toral cold excursion pressure and transverse response | proved |
@@ -138,12 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2165](mathematics/fixed-map/registration_trace_2165.md) | All harmonic physical winding refinement and chronological transfer; true whole-spectrum CUE coupling | proved |
 | [BGS-TRACE-2164](mathematics/fixed-map/registration_trace_2164.md) | Explicit compatible-return rectangle Sine2 and whole winding tuple double-exponential clock | proved |
 | [BGS-TRACE-2163](mathematics/fixed-map/registration_trace_2163.md) | Actual ultra-rare relative homoclinic gas and whole permutation Hellinger decoding with pooled critical Poisson | proved |
-| [BGS-TRACE-2162](mathematics/fixed-map/registration_trace_2162.md) | Actual critical homoclinic gas: finite gapped ground shapes and centered marked Poisson limit | proved |
-| [BGS-TRACE-2161](mathematics/fixed-map/registration_trace_2161.md) | Actual fixed synchronization network activation barrier equals weighted min-cut times homoclinic energy | proved |
-| [BGS-TRACE-2160](mathematics/fixed-map/registration_trace_2160.md) | Actual signed all-multiplicity orbit strata have a universal Laguerre normal form and density-one both-sign entropy law | proved |
-| [BGS-TRACE-2159](mathematics/fixed-map/registration_trace_2159.md) | Actual growing all-order geometric permutation matching and unconditional negative unmatched saturation | proved |
-| [BGS-TRACE-2158](mathematics/fixed-map/registration_trace_2158.md) | Chronological block-switching actual joint slab absorption and exact geometric coincidences | proved |
-| [BGS-TRACE-2157](mathematics/fixed-map/registration_trace_2157.md) | Explicit compatible-return Sine2 at a very late quantitative stabilizer-rounding clock | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
