@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2243 registered claims; latest TRACE: BGS-TRACE-2306.**
-Proved at stated scope: 2172; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2246 registered claims; latest TRACE: BGS-TRACE-2309.**
+Proved at stated scope: 2175; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,9 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2309](mathematics/fixed-map/registration_trace_2309.md) | Exact native Schur Cauchy Blaschke determinantal partition process and Bernoulli pressure-prefix block | proved |
+| [BGS-TRACE-2308](mathematics/fixed-map/registration_trace_2308.md) | Exact balanced rational-character representation of the global lower secular channel and sharp Haar L2 scales | proved |
+| [BGS-TRACE-2307](mathematics/fixed-map/registration_trace_2307.md) | Bounded true critical chronological quantum aperture trace norm via analytic mixed-endpoint transport | proved |
 | [BGS-TRACE-2306](mathematics/fixed-map/registration_trace_2306.md) | Native reciprocal Schur radial energy and negligible logarithmic terminal collar | proved |
 | [BGS-TRACE-2305](mathematics/fixed-map/registration_trace_2305.md) | Exact global anti-reciprocal secular polynomial and directional Gram deficit with universal conditioning obstruction | proved |
 | [BGS-TRACE-2304](mathematics/fixed-map/registration_trace_2304.md) | Exact nonnative determinant completion obstruction preserving protected physical insertion families | proved |
@@ -141,9 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2296](mathematics/fixed-map/registration_trace_2296.md) | Effective native arithmetic floors remain compatible with exponentially small nonnative canonical bands | proved |
 | [BGS-TRACE-2295](mathematics/fixed-map/registration_trace_2295.md) | Complete angular carrier recurrence of the actual adjoint under critical small unit void | proved |
 | [BGS-TRACE-2294](mathematics/fixed-map/registration_trace_2294.md) | Actual signed full cardinality Poisson profile and explicit negative adjacent count-channel contribution | proved |
-| [BGS-TRACE-2293](mathematics/fixed-map/registration_trace_2293.md) | Uniform actual critical half-density pressure saturation in every N-clock window | proved |
-| [BGS-TRACE-2292](mathematics/fixed-map/registration_trace_2292.md) | Sparse physical Hölder scalar cocycle retuning rigidity for exact all-lap W6 traces | proved |
-| [BGS-TRACE-2291](mathematics/fixed-map/registration_trace_2291.md) | Sharp square-root charged-cardinality threshold for unweighted void jets and exact geometric moment ambiguity | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

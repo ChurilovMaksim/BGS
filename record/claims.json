@@ -73353,6 +73353,120 @@
         "mathematics/fixed-map/native_reciprocal_schur_radial_terminal_collar.md"
       ],
       "boundary": "For the actual literal fixed-pin unitary at Planck radius r=exp(-a/(2N)), the unnormalized reciprocal Bernstein-Szego measure gives exact radial logarithmic energy as the depth-weighted reflection entropy and reciprocal Hardy mass as the unweighted entropy. The terminal reflection is universal clock contribution. Actual pressure-prefix and self-inversive coefficients control the next c log N backward depths uniformly on compact positive a intervals: modulus O(N^-3/4), aggregate unnormalized energy O(N^-1/2 log N). At any fixed backward depth i the leading scaled complex coefficient exactly recovers the conjugated actual p_i with uniform O(N^-1) error. Thus normalized radial energy variation is the universal clock baseline plus a genuinely deep Schur budget. No deep budget, positive tightness or canonical limit is proved."
+    },
+    {
+      "id": "BGS-TRACE-2307",
+      "title": "Bounded true critical chronological quantum aperture trace norm via analytic mixed-endpoint transport",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2307.md",
+      "dependencies": [
+        "BGS-TRACE-2303",
+        "BGS-TRACE-1258",
+        "BGS-TRACE-765"
+      ],
+      "dependency_scope": "For the literal native map and a sufficiently small fixed physical aperture, the exact noncommuting isotropic anti-Wick chronology at r=ceil(log N/log lambda_p)+b has bounded Hilbert-Schmidt norm and, more strongly, bounded unnormalized trace norm. Exact comb sampling and actual local WKB, uniform analytic mixed-boundary orbit with separated endpoint phases, a summable two-dimensional Fourier kernel and first-order transport corrections give o(1) trace-norm remainder. No sharp marked periodic-orbit formula or unmarked root amplification bound; no full canonical law. Exact bare transverse projection and flat polarized critical mark trace-class calculation, and marked-root multiplicity normalization, explain why even a hypothetical exact O(1) marked W6 transfer does not bound unmarked shore energy at order one. Finite kernel scope and analytic proof are distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2307_2309_20261229/MANIFEST.json",
+        "evidence/research/dirac_2307_2309_20261229/finite_replay.json",
+        "evidence/research/dirac_2307_2309_20261229/README.md",
+        "evidence/research/dirac_2307_2309_20261229/audits/2307/independent_critical_chronological_aperture_bounded_hilbert_schmidt_audit.md",
+        "evidence/research/dirac_2307_2309_20261229/audits/2307/independent_critical_chronological_aperture_bounded_trace_norm_audit.md",
+        "evidence/research/dirac_2307_2309_20261229/audits/2307/independent_mark_transfer_polarization_normalization_obstruction_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_critical_chronological_aperture_bounded_hilbert_schmidt.py",
+        "computations/verification/verify_native_critical_chronological_aperture_bounded_trace_norm.py",
+        "computations/verification/verify_mark_transfer_polarization_normalization.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCriticalChronologicalApertureHilbertSchmidtFinite.lean",
+        "formalization/Bgs/NativeCriticalChronologicalApertureTraceNormFinite.lean",
+        "formalization/Bgs/NativeMarkTransferPolarizationNormalizationFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_critical_aperture_characters_schur_partition_2307_2309.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_critical_chronological_aperture_bounded_hilbert_schmidt.md",
+        "mathematics/fixed-map/native_critical_chronological_aperture_bounded_trace_norm.md",
+        "mathematics/fixed-map/native_mark_transfer_polarization_and_root_normalization_obstruction.md"
+      ],
+      "boundary": "For the literal native map and a sufficiently small fixed physical aperture, the exact noncommuting isotropic anti-Wick chronology at r=ceil(log N/log lambda_p)+b has bounded Hilbert-Schmidt norm and, more strongly, bounded unnormalized trace norm. Exact comb sampling and actual local WKB, uniform analytic mixed-boundary orbit with separated endpoint phases, a summable two-dimensional Fourier kernel and first-order transport corrections give o(1) trace-norm remainder. No sharp marked periodic-orbit formula or unmarked root amplification bound; no full canonical law. Exact bare transverse projection and flat polarized critical mark trace-class calculation, and marked-root multiplicity normalization, explain why even a hypothetical exact O(1) marked W6 transfer does not bound unmarked shore energy at order one."
+    },
+    {
+      "id": "BGS-TRACE-2308",
+      "title": "Exact balanced rational-character representation of the global lower secular channel and sharp Haar L2 scales",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2308.md",
+      "dependencies": [
+        "BGS-TRACE-2305",
+        "BGS-TRACE-1231"
+      ],
+      "dependency_scope": "For every finite unitary including the actual native map, each finite lower-channel coefficient c_(p,L) is the alternating sum over r+s=L of distinct balanced rational hook characters in stable length range L<=N-2. A self-contained companion/Vandermonde alternant proof supplies the exact equality, independent of the verified alternate Littlewood-Koike identity. Haar character orthogonality gives exact mean-square coefficient budget asymptotic (119/192)N^3 on the active shell and signed canonical variance asymptotic 2008/(105N), not a probability obstruction from expectation alone. No actual deterministic character cancellation or BGS conclusion. Exact N-dimensional companion two-minor interpolation and telescoping give the same coefficient identity without external specialization; a nonnative replicated clock-cluster has the correct canonical scalar and coarse trace pressure guard but violates the proposed unsigned HS coefficient sufficiency budget, so it is not necessary. Finite kernel scope and analytic proof are distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2307_2309_20261229/MANIFEST.json",
+        "evidence/research/dirac_2307_2309_20261229/finite_replay.json",
+        "evidence/research/dirac_2307_2309_20261229/README.md",
+        "evidence/research/dirac_2307_2309_20261229/audits/2308/independent_lower_secular_channel_exact_rational_characters_and_cue_hs_scale_audit.md",
+        "evidence/research/dirac_2307_2309_20261229/audits/2308/independent_companion_two_minor_lower_channel_hs_barrier_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_lower_secular_rational_character_channel.py",
+        "computations/verification/verify_native_companion_two_minor_lower_channel_hs_barrier.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeLowerSecularRationalCharacterFinite.lean",
+        "formalization/Bgs/NativeCompanionTwoMinorFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_critical_aperture_characters_schur_partition_2307_2309.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_lower_secular_channel_exact_rational_characters_and_cue_hs_scale.md",
+        "mathematics/fixed-map/native_companion_two_minor_lower_channel_hs_barrier.md"
+      ],
+      "boundary": "For every finite unitary including the actual native map, each finite lower-channel coefficient c_(p,L) is the alternating sum over r+s=L of distinct balanced rational hook characters in stable length range L<=N-2. A self-contained companion/Vandermonde alternant proof supplies the exact equality, independent of the verified alternate Littlewood-Koike identity. Haar character orthogonality gives exact mean-square coefficient budget asymptotic (119/192)N^3 on the active shell and signed canonical variance asymptotic 2008/(105N), not a probability obstruction from expectation alone. No actual deterministic character cancellation or BGS conclusion. Exact N-dimensional companion two-minor interpolation and telescoping give the same coefficient identity without external specialization; a nonnative replicated clock-cluster has the correct canonical scalar and coarse trace pressure guard but violates the proposed unsigned HS coefficient sufficiency budget, so it is not necessary."
+    },
+    {
+      "id": "BGS-TRACE-2309",
+      "title": "Exact native Schur Cauchy Blaschke determinantal partition process and Bernoulli pressure-prefix block",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2309.md",
+      "dependencies": [
+        "BGS-TRACE-2306",
+        "BGS-TRACE-2305",
+        "BGS-TRACE-632"
+      ],
+      "dependency_scope": "At any fixed compact positive radial range, exact Schur-Cauchy probability weights for the literal spectrum yield the fixed-rank Blaschke Hardy model-space determinantal process of shifted partition sites. Native pressure-prefix control gives a logarithmic low-site block of asymptotically independent Bernoulli occupation, with every configuration probability relative error uniformly small, and a geometric partition-length deficiency law in total variation. Exact bulk partition-size compound Poisson law and mean identify actual positive Abel energy; no actual mean bound beyond previously established cap or native BGS limit. Actual all-start pressure cap and exact compound Poisson law yield a shared reverse-radius coupling with uniform L2 deviation O(1/log N) for normalized full partition size about its unknown actual deterministic mean, and polynomial exponential concentration at every fixed threshold. No new mean estimate. Finite kernel scope and analytic proof are distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2307_2309_20261229/MANIFEST.json",
+        "evidence/research/dirac_2307_2309_20261229/finite_replay.json",
+        "evidence/research/dirac_2307_2309_20261229/README.md",
+        "evidence/research/dirac_2307_2309_20261229/audits/2309/independent_schur_cauchy_blaschke_partition_occupation_audit.md",
+        "evidence/research/dirac_2307_2309_20261229/audits/2309/independent_schur_partition_size_uniform_concentration_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_schur_cauchy_blaschke_partition_occupation.py",
+        "computations/verification/verify_native_schur_partition_size_uniform_concentration.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSchurCauchyPartitionOccupationFinite.lean",
+        "formalization/Bgs/NativeSchurPartitionSizeConcentrationFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_critical_aperture_characters_schur_partition_2307_2309.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_schur_cauchy_blaschke_partition_occupation.md",
+        "mathematics/fixed-map/native_schur_partition_size_uniform_concentration.md"
+      ],
+      "boundary": "At any fixed compact positive radial range, exact Schur-Cauchy probability weights for the literal spectrum yield the fixed-rank Blaschke Hardy model-space determinantal process of shifted partition sites. Native pressure-prefix control gives a logarithmic low-site block of asymptotically independent Bernoulli occupation, with every configuration probability relative error uniformly small, and a geometric partition-length deficiency law in total variation. Exact bulk partition-size compound Poisson law and mean identify actual positive Abel energy; no actual mean bound beyond previously established cap or native BGS limit. Actual all-start pressure cap and exact compound Poisson law yield a shared reverse-radius coupling with uniform L2 deviation O(1/log N) for normalized full partition size about its unknown actual deterministic mean, and polynomial exponential concentration at every fixed threshold. No new mean estimate."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

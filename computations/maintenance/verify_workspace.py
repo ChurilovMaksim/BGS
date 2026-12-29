@@ -253,6 +253,10 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_mark_transfer_polarization_normalization',
+
+    'verify_lower_secular_rational_character_channel',
+
     'verify_critical_fixed_point_run_poisson_retained_weight',
 
     # Dirac TRACE2299 independently reviewed standalone finite check.
