@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Independent rank-one nonnormal defect contractions with phased gap tests; no imported project code."""
-if not __debug__: raise SystemExit("REFUSED: assertions disabled")
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import itertools,math,json
 import numpy as np
 from collections import Counter

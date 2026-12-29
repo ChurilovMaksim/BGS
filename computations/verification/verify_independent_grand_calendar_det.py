@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Independent permutation-vs-determinant and sharp-operator controls; finite integer/rational."""
 if not __debug__:
-    raise SystemExit("REFUSED: assertions disabled")
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from itertools import permutations, product, combinations
 from math import factorial, comb
 from fractions import Fraction as F
