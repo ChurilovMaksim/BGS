@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "cf452f46e4154c7025754fe52939c6f218a9cb0a",
+  "source_blob_sha": "32d28b859ab191e531a51ef4b7b62289e10cc6d8",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -88625,6 +88625,198 @@
         "evidence": 6,
         "verifiers": 2,
         "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2279",
+      "title": "Quadratic charged-primitive curvature isolates the actual full signed post-Heisenberg complement at moderate radial scale",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For actual full all-lap primitive Euler generating function, differentiating continuous count mark at zero isolates exact cardinalities 0,1,2. The averaged first charged sector second derivative is exactly zero; neutral diagonal is 4 in native full canonical band. With moderate a=theta=N^-3 and exact uniform finite-mark Cauchy bounds across all L, V_N=4+J_2+o(1) from the true full distinct-primitive equal-total-clock contribution, without occupancy moment assumptions. Its uniform finite variance reconstruction gives unsigned pair curvature distributionally. The previously known physical diagonal/off-diagonal decomposition is not novel: new part is tractable complete marker and controlled scalar observability. The actual J_2→−4/3 remains unproved.",
+      "evidence": [
+        "evidence/research/dirac_2279_2283_20261229/MANIFEST.json",
+        "evidence/research/dirac_2279_2283_20261229/finite_replay.json",
+        "evidence/research/dirac_2279_2283_20261229/README.md",
+        "evidence/research/dirac_2279_2283_20261229/audits/2279/independent_quadratic_cardinality_curvature_audit.md",
+        "evidence/research/dirac_2279_2283_20261229/audits/2279/quadratic_cardinality_direct_obstacle_review.md",
+        "evidence/research/dirac_2279_2283_20261229/audits/2279/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_quadratic_cardinality.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeQuadraticCardinalityFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2280",
+      "title": "Exact parity–Abel rank-tail uniform-integrability criterion and full signed recovery of unbounded count-square tails",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Actual literal nonresonant spectra: unsigned pair curvature from absolute native parity curvature, positive rank-Abel curvature from real bounded count generating function; the ordered z↑1 rank-tail mass criterion at any one fixed length is equivalent to uniform integrability of local count squares at every fixed length. Explicit all-rank tail and quantitative weighted count recovery from one genuine void Euler sequence with ell=N^10, uniform O(N^-1) absolute L1 error; small all-Weyl ordered path transfers fixed bounded-z curvature tests, not z endpoint. Weak Sine plus this actual UI would suffice for canonical 8/3, but neither UI nor weak law is proved.",
+      "evidence": [
+        "evidence/research/dirac_2279_2283_20261229/MANIFEST.json",
+        "evidence/research/dirac_2279_2283_20261229/finite_replay.json",
+        "evidence/research/dirac_2279_2283_20261229/README.md",
+        "evidence/research/dirac_2279_2283_20261229/audits/2280/independent_abel_rank_endpoint_review.md",
+        "evidence/research/dirac_2279_2283_20261229/audits/2280/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_parity_abel_rank_tail_ui_criterion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeParityAbelRankTailFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2281",
+      "title": "Actual rational-window count lattice and quantitative unit-void separation for the fixed unmarked pin",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the actual finite literal spectrum on each 41^n, exact stop-loss counts at rational interval lengths have clock-minimum or positive excess with transcendental exponent; one-unit actual void strictly positive and irrational, joint cross-level rational independence from the exact native projective lattice. Exact rank N-gcd(r,N), full finite sorted-gap recovery, and positive convex mixtures. First native harmonic yields liminf N H≥.495, and actual full-band H≥V/(49π² M_1) with true deterministic cap M_1≤C N/logN; these are finite and vanishing-scale lower bounds, not positive liminf H. Nonnative matched-prefix exact comparator shows tiny void remains compatible with qualitative arithmetic. No actual limiting void or V.",
+      "evidence": [
+        "evidence/research/dirac_2279_2283_20261229/MANIFEST.json",
+        "evidence/research/dirac_2279_2283_20261229/finite_replay.json",
+        "evidence/research/dirac_2279_2283_20261229/README.md",
+        "evidence/research/dirac_2279_2283_20261229/audits/2281/independent_window_lattice_and_void_review.md",
+        "evidence/research/dirac_2279_2283_20261229/audits/2281/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_rational_window_count_lattice.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6RationalWindowCountLattice.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2282",
+      "title": "True fixed-coupling spectral transport path length and positive unfolded endpoint barrier",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Actual physical curve on every [a,b]⊂[0,10^-80] has rotation/matching-quotiented unfolded W1 path length ≥N(b-a)/(8π); every sufficiently fine mesh has growing length even using unmarked first trace. At any shrinking coupling sequence s_N→0, true unchanged pin has liminf projective endpoint distance at least (12297/500)τ>0, excluding o(1) whole-spectrum transport continuation from any shrinking regime. At ordinary odd dimensions fixed residue classes use the previously established second trace dimension moments for positive-density order-one endpoint separation, not the lacunary tower. No assertion of differing weak laws, diverging endpoint distance or actual canonical limit.",
+      "evidence": [
+        "evidence/research/dirac_2279_2283_20261229/MANIFEST.json",
+        "evidence/research/dirac_2279_2283_20261229/finite_replay.json",
+        "evidence/research/dirac_2279_2283_20261229/README.md",
+        "evidence/research/dirac_2279_2283_20261229/audits/2282/independent_native_transport_review.md",
+        "evidence/research/dirac_2279_2283_20261229/audits/2282/independent_fixed_coupling_path_length_audit.md",
+        "evidence/research/dirac_2279_2283_20261229/audits/2282/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_fixed_path_length_barrier.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFixedCouplingPathLengthFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2283",
+      "title": "Global parity BV and whole-spectrum sharp rank-sparse instability at exact native prefix",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Nonnative rank-sparse changes to actual eigenpairs, with exact full native pressure-prefix and determinant, retain the global physical parity sign section in normalized BV, all fixed translated parity joint observations, parity correlation on all lengths in W1-infinity and full Fourier power spectrum in total variation with stated weighted/critical controls. Nevertheless curvature variation near any prescribed local separation and full positive canonical V of the comparison can be at least c r²/(Nq), with sharp two-sided energy difference at the stated removed Gram. Generic arithmetic nonvanishings also attainable without assuming native gaps beyond simplicity. Not the literal physical family and no absolute actual V bound.",
+      "evidence": [
+        "evidence/research/dirac_2279_2283_20261229/MANIFEST.json",
+        "evidence/research/dirac_2279_2283_20261229/finite_replay.json",
+        "evidence/research/dirac_2279_2283_20261229/README.md",
+        "evidence/research/dirac_2279_2283_20261229/audits/2283/independent_rank_sparse_global_parity_review.md",
+        "evidence/research/dirac_2279_2283_20261229/audits/2283/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_global_parity_BV_sharp_rank_surgery.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGlobalParityBVRankSurgeryFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
       },
       "methods": [
         "analytic_proof",
