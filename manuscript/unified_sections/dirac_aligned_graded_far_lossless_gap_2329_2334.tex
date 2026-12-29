@@ -1,0 +1,1176 @@
+% Exact reviewed post-reset proof sources.
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+\noindent\textbf{BGS-TRACE-2329.} \BgsSource{mathematics/fixed-map/native_synchronized_aligned_pair_automaton_checkpoint.md}{Proof source.}\par
+\subsection{All-cyclic synchronization in one fixed relative alignment,
+through the actual doubled safe-run Fredholm
+determinant}\label{dirac2329-0-all-cyclic-synchronization-in-one-fixed-relative-alignment-through-the-actual-doubled-safe-run-fredholm-determinant}
+
+Use the unchanged actual corrected TRACE765 operator \(E_N\), actual
+marked operators \(T_a\) of the complete fixed smooth categorical
+partition in the collective word collision theorem, and its actual
+lifted collective column estimate. Work at equal rooted clock \(m\) on
+the two independently rooted copies of the original periodic set. Fix a
+relative time alignment once and for all; cyclically rotate one root to
+call it zero. No union over different relative alignments is being
+taken.
+
+At each aligned date independently conditional on the two periodic
+coordinate sequences, draw their two categorical labels from the
+respective actual smooth probabilities. Let \(R_{m,r}(x,y)\) be the
+probability that the resulting binary equality pattern of the two
+sequences contains \textbf{some cyclic run of at least \(r\) consecutive
+matches}. This is a fixed deterministic event polynomial in the actual
+coordinate sequences, not randomization of the map or weight. The
+complete alphabet is used. There is no distinguished marker, pattern
+entropy budget, or second occurrence requirement.
+
+\textbf{Theorem.} For every \(A>0\), for all \(5N/4\le m\le7N/4\) (the
+canonical corrected graph trace band) and \(C_A\log N\le r\le m\), the
+actual full signed rooted pair sum \[
+  \sum_{F^m x=x,F^m y=y}\beta_{m,x}(N)\overline{\beta_{m,y}(N)}
+                                  R_{m,r}(x,y)=O_A(N^{-A})       \tag{1}
+\] and its distinct-geometric restriction satisfy the same bound.
+Moreover the doubled trace-class safe-run automaton has an actual global
+Planck-disk Fredholm determinant ratio estimate (3) below, for a fixed
+sufficiently long logarithmic \(r=r_N\). This removes the whole union of
+cyclic start dates at one fixed relative alignment, not the union of all
+relative alignments or the full canonical unmatched scalar.
+
+\subsubsection{1. Doubled full alphabet match step and collective
+trace-class
+tails}\label{dirac2329-0-doubled-full-alphabet-match-step-and-collective-trace-class-tails}
+
+On the doubled adapted Hilbert space put \[
+ D=E_N\otimes\overline E_N,\qquad
+ M=\sum_{a\in\mathcal A}T_a\otimes\overline T_a,\qquad F=D-M .
+\] Tensor conjugation is that of the conjugate Hilbert space, and the
+complete cutoff partition implies \(E_N=\sum_a T_a\) exactly. Thus
+\(F=\sum_{a\ne b}T_a\otimes\overline T_b\) is the complementary mismatch
+step. Both are actual bounded trace-class operators. In particular
+\(\|M\|_1+\|F\|_1+\|D\|_1=O(N^2)\), using the fixed finite alphabet and
+the actual one-step trace-norm bounds. Their operator norms are
+\(O(1)\). Also \(\sup_{j\le CN}\|D^j\|=O(1)\) by the original unmarked
+power bound.
+
+Let \(W_{\mathbf a}=T_{a_{s-1}}\cdots T_{a_0}\). Exactly
+\(M^s=\sum_{\mathbf a}W_{\mathbf a}\otimes\overline W_{\mathbf a}\). The
+collective column estimate of the preceding full-entropy theorem,
+denoted \(f_{N,\mathrm{col}}(s)\), gives for \(s\ge1\) \[
+ \begin{split}
+ \|M^s\|
+ &\le\sum_{\mathbf a}\|W_{\mathbf a}\|^2
+ \le\sum_{\mathbf a}\|W_{\mathbf a}\|_{\rm HS}^2\\
+ &=\sum_a\sum_{\mathbf b}\|W_{\mathbf b}T_a\|_{\rm HS}^2
+ \le f_{N,\mathrm{col}}(s-1)^2\sum_a\|T_a\|_{\rm HS}^2
+ \le C_\sigma N^{1+\sigma/\gamma}e^{-2\sigma(s-1)} .
+ \end{split}                                                     \tag{2}
+\] The HS sum of the initial marks is \(O(N)\), since
+\(\|T_a\|_{\rm HS}^2\le\|T_a\|\|T_a\|_1\). The collective inequality is
+applied to each column of the initial mark in an orthonormal basis; the
+sum is finite or converges monotonically in the separable adapted
+Hilbert space. One further trace-class step \(M\) bounds \(\|M^s\|_1\)
+by \(C_\sigma N^{3+\sigma/\gamma}e^{-2\sigma(s-2)}\) for \(s\ge2\). Both
+tails are smaller than any prescribed inverse power for
+\(s\ge C_A\log N\). This sum uses all matched words; multiplying an
+individual bound by the entropy of the language would not give (2).
+
+\subsubsection{2. Global doubled safe-run determinant and Planck-disk
+bound}\label{dirac2329-0-global-doubled-safe-run-determinant-and-planck-disk-bound}
+
+Let \(\mathsf A\) be the exact finite-state one-color safe-run operator
+with neutral state 0 and positive run lengths \(1,\ldots,r-1\); each
+mismatch resets to 0 with operator \(F\), each match increments length
+with \(M\) unless it would reach \(r\), and that last transition is
+forbidden. This is the previously proved one-color automaton, now on the
+genuine doubled adapted space. Its determinant identity is \[
+   \det(I-z\mathsf A)\det(I-zM)
+       =\det(I-zD+z^{r+1}F M^r).
+\] The order of \(F M^r\) is the order in the noncommuting Schur
+elimination, not an assumption that the two operators commute.
+
+For any fixed \(a>0\), the original \(E_N\) outer band is similar with
+fixed condition number to \(U_N+O(N^{-2})\); its complementary band has
+uniform contracting powers with fixed exponential rate. Consequently the
+doubled operator has outer restriction \(E_o\otimes\overline E_o\) of
+dimension \(N^2\), similar with fixed condition number to
+\(U_N\otimes\overline U_N+O(N^{-2})\). The other three tensor sector
+restrictions have uniformly contracting powers, as the possible outer
+factor grows at most \((1+C/N^2)^j\) in norm times a fixed condition
+constant and the inner factor decays geometrically. On
+\(|z|\le e^{-a/N}\), the outer resolvent of the true doubled restriction
+is \(O_a(N)\) by the unitary resolvent bound and a Neumann perturbation
+of size \(O(N^{-2})\); the complementary resolvent is \(O(1)\). Hence
+\(\|(I-zD)^{-1}\|\le C_a N\) throughout the actual Planck disk.
+
+Take \(r=\lceil C_A\log N\rceil\) with sufficiently large fixed \(C_A\).
+The second determinant relative to \(\det(I-zD)\) is \[
+ \det\!\left(I+(I-zD)^{-1}z^{r+1}F M^r\right).
+\] Its perturbation has nuclear norm \(O_A(N^{-A})\) uniformly on the
+disk by (2), after enlarging \(C_A\). Thus it is nonvanishing and has
+the unique analytic logarithm normalized to zero at \(z=0\), bounded by
+the same \(O_A(N^{-A})\). We obtain the actual doubled Planck-disk
+theorem \[
+ \sup_{|z|\le e^{-a/N}}
+ \left|\log\frac{\det(I-z\mathsf A)\det(I-zM)}
+                      {\det(I-zD)}\right|=O_{a,A}(N^{-A}).       \tag{3}
+\] The factors individually have no zeros there: \(D\) by the resolvent
+bound, \(M\) by (2) and the spectral-radius formula, and \(\mathsf A\)
+by the relative identity. This justifies the normalized logarithmic
+branch and its trace-series germ. Cauchy's coefficient bound at
+\(e^{-a/N}\), increasing \(A\) if necessary, gives \[
+ \operatorname{Tr}\mathsf A^m+\operatorname{Tr}M^m
+                     -\operatorname{Tr}D^m=O_A(N^{-A})
+\] uniformly at all \(1\le m\le 2N\). At \(m\ge r\) the all-match
+correction \(\operatorname{Tr}M^m\) is also \(O_A(N^{-A})\) by the
+trace-class tail estimate. For the shorter \(m<r\) this correction is
+necessary, because the safe automaton excludes the constant all-match
+cyclic word at every length.
+
+\subsubsection{3. Exact whole-event graph identity and variable
+duration}\label{dirac2329-0-exact-whole-event-graph-identity-and-variable-duration}
+
+At any pair of aligned rooted periodic paths, the probability of a match
+at date \(j\) is \(p_j=\sum_a\chi_a(F^jx)\chi_a(F^jy)\). Conditional
+draws at separate dates are independent, so the binary equality pattern
+has independent Bernoulli coordinates with these parameters. The exact
+predecessor-failure cyclic-start identity of the earlier all-cyclic
+union theorem applies to these \(p_j\), including the separate all-match
+word. For each compatible start set, the corresponding doubled word
+factors consist of one mismatch step \(F\) followed by \(r\) match steps
+\(M\) for each start, with unmarked gaps of \(D\). Summing trace
+identities on the two factors gives the exact doubled graph amplitude
+\(\mathcal G_{m,x}\overline{\mathcal G_{m,y}}\) times the complete event
+polynomial built from cutoff mark probabilities. Equivalently, the
+complement is exactly the safe automaton trace for \(m\ge r\), because a
+cyclic allowed nonconstant match or mismatch word lifts once to
+compatible run-state histories. Thus (3) already proves the desired
+graph-weight assertion for logarithmic \(r\).
+
+For every longer integer \(r\le m\), the same bound follows directly
+from the compatible-start expansion, using (2) at that duration. With
+\(k\) compatible starts, take one mismatch step in nuclear norm
+\(O(N^2)\), all remaining factors in norm, obtaining
+\(CN^2(C' N^{-B})^k\) for any prescribed \(B\) if \(r\ge C_B\log N\).
+There are at most \(m^k/k!\) such start sets. Summing yields
+\(CN^2(e^{m C'N^{-B}}-1)\), and the all-match term is negligible by (2).
+This handles the full equal-clock union over \emph{cyclic start dates}
+without any low-order truncation. The same proof also gives (3) for such
+longer choices of \(r\), since the determinant tail estimates apply to
+all \(r\) in that range.
+
+Cutoff removal is done only after the whole-event identity, via the
+categorical product total-variation telescope on both sets of \(m\)
+coordinates, whose error is at most \(C m\epsilon_N(1+\epsilon_N)^{2m}\)
+with \(\epsilon_N=O(e^{-cN^{9/5}})\). Multiplication by the double
+exponential unsigned graph amplitude mass is therefore harmless. No use
+of absolute orbit masses with only the exponentially small per-side
+graph correction is made here.
+
+\subsubsection{4. Corrected pair weight: conditional signed comparison,
+and distinct-geometric
+sector}\label{dirac2329-0-corrected-pair-weight-conditional-signed-comparison-and-distinct-geometric-sector}
+
+Let \(\delta_{m,x}=\beta_{m,x}-\mathcal G_{m,x}\). The established
+TRACE765 one-side graph simplification gives
+\(\sum_x|\delta_{m,x}|=O(.54^m)\). To transfer to the simplified
+\emph{pair} polynomial, multiplying this estimate by the other unsigned
+periodic mass would be unjustified. Instead, conditioned on an entire
+categorical sequence of the first orbit, the second orbit's match
+probability at date \(j\) is just \(\chi_{a_j}(F^jy)\), for a
+predetermined sequence \(a_j\) of alphabet labels. The one-side
+all-cyclic run theorem with moving apertures and the original uniform
+long marked-word norm decay applies to \textbf{any} this deterministic
+sequence: the same compatible predecessor failure starts give disjoint
+marked blocks of length \(r\) with prescribed per-date letters, and each
+is uniformly suppressed by the moving chronology bound. The all-match
+correction uses that same prescribed word. The whole one-side polynomial
+is in \([0,1]\), so its graph simplification costs only \(O(.54^m)\) by
+the original one-side argument, and its cutoff error is superpolynomial
+by the product telescope. In particular the conditional signed sum, with
+either \(\beta\) or \(\mathcal G\) weights on the second orbit, is
+\(O_B(N^{-B})\) uniformly over all predetermined sequences for
+arbitrarily fixed \(B\), after choosing the common logarithmic duration
+multiple large enough. This reasoning does not enumerate those
+first-side sequences in an absolute signed bound: they are a genuine
+probability mixture under the first orbit's fixed smooth mark values.
+
+Now expand the difference between the simplified and graph pair sums as
+\[
+ \sum_x\delta_{m,x}\sum_y\overline{\beta_{m,y}} R_{m,r}(x,y)
+ +\sum_y\overline{\delta_{m,y}}\sum_x\mathcal G_{m,x}R_{m,r}(x,y).
+\] The two conditional sums are uniformly bounded by the
+just-established moving one-side result (using symmetry for the second).
+The outer difference weights have exponentially small absolute sum.
+Consequently the actual simplified pair sum is superpolynomially close
+to its actual graph counterpart. This proves (1) without an unchecked
+multiplication of one-sided error by the other unsigned periodic
+amplitude mass.
+
+Finally \(R_{m,r}(x,y)\) is pointwise bounded by the sum over the \(m\)
+potential anchored match intervals of their match probabilities. Cauchy
+in the categorical alphabet bounds each by the product of \(S^{1/2}\)
+along the first orbit interval, and also along the second. The one-side
+exponential positive periodic Gibbs estimate of the preceding anchored
+synchronized theorem therefore applies after summing the \(m\)
+intervals. On same-geometric pairs each rooted point has at most \(m\)
+partners. Applying \(|ab|\le(|a|^2+|b|^2)/2\) with the two one-side
+majorants bounds the entire same-geometric correction by
+\(C m^2(e^{-cr}+e^{-c'm})\), hence arbitrary-power small for
+sufficiently long fixed logarithmic \(r\). Subtracting proves the
+distinct-geometric statement.
+
+The conclusion deletes one complete cyclic aligned synchronization union
+from the literal corrected pair sum. A union across all \(m\) relative
+alignments would impose matching constraints in multiple incompatible
+pair-date graphs; the present automaton tracks only one binary equality
+history and does not evaluate that larger union. Neither the full
+canonical form factor nor the Sine2 law is asserted.
+
+\noindent\textbf{BGS-TRACE-2330.} \BgsSource{mathematics/fixed-map/native_all_alignments_full_marker_language_distinct_pair_deletion.md}{Proof source.}\par
+\subsection{Full marker-language shared itinerary union: arbitrary-power signed deletion across all relative alignments}
+
+Inherit the actual complete collective word collision escape theorem (its one-copy coefficient-zero and actual lifted column bounds), the explicit unmarked TRACE-765 corrected periodic weight, and the categorical marker-code construction of the repeated-pattern theorem. Fix a finite nonnegative Gevrey local categorical partition of unity \(\sum_{a\in\mathcal A}\chi_a=1\), with sufficiently small support diameters; choose one distinguished marker \(M\) with a fixed nonempty open plateau \(W\) on which \(\chi_M=1\). Such partitions can have small overlapping transition strips and plateau-one inner boxes (choose fixed one-dimensional complementary Gevrey transitions and take their products). Their loss symbol \(\sum_a\chi_a^2\) is strictly below one on some nonempty open set, as a connected torus cannot be covered by distinct continuous nontrivial idempotent aperture functions. The actual collective escape theorem applies to this complete partition. Let \(\mathcal P_r\) be \textbf{any} family of distinct length-\(r\) categorical words starting with \(M\) and containing no further \(M\); in particular take the entire marker language, without entropy restriction.
+
+For rooted periodic \(F^m x=x,F^n y=y\), form independent categorical labels on the two cyclic coordinate sequences with the fixed smooth probabilities. The event
+\[
+        R_{m,n,r}(x,y)=\mathbb P(\exists p\in\mathcal P_r:
+                        L_p^{(1)}\ge1,\ L_p^{(2)}\ge1)       \tag{1}
+\]
+means at least one common marker-coded pattern, at arbitrary relative cyclic starts. It is an exact smooth probability polynomial of the physical orbit coordinates, not a randomization of the periodic phases or map. In particular it is invariant under the two separate cyclic root rotations and equals one if a matching marker-coded itinerary occurs in plateau-one boxes of both roots. Let \(\beta_{m,x}=a_{m,x} e^{B_{m,x}/N}/\sqrt{|\det(I-DF^m(x))|}\) be the actual explicit unmarked TRACE-765 corrected weight, with the original feedback unchanged.
+
+\textbf{Theorem.} For every fixed \(A_*>0\) there is a fixed \(C_{A_*}\) such that at integer \(5N/4\le m,n\le7N/4\) and \(C_{A_*}\log N\le r\le\min(m,n)/2\),
+\[
+ \sum_{\substack{F^m x=x,F^n y=y\\\mathcal O(x)\ne\mathcal O(y)}}
+        \beta_{m,x}\overline{\beta_{n,y}}R_{m,n,r}(x,y)
+                                        =O(N^{-A_*}).      \tag{2}
+\]
+The same bound holds before distinct-geometric restriction. Here \(\mathcal O(x)\) denotes its least-period geometric orbit, and rooted repeats retain their original multiplicities. There is no occurrence multiplicity threshold above one on each orbit, no pattern entropy count, and no anchor factor or loss of all-relative-alignment union. Consequently the whole explicit corrected distinct-geometric pair sum permits exact arbitrary-power deletion by this cyclic polynomial, including complete removal of every pair having one common marker-first plateau-one itinerary at any relative starts. The conclusion depends on the marker synchronization and the categorical partition's soft-overlap escape. It does not evaluate arbitrary pairs outside this sector, the isolated sharp indicator, or the full canonical signed complement.
+
+\subsubsection{1. Collective pattern Hilbert--Schmidt weights replace entropy entirely}
+
+Use the actual uncorrected lifted operators \(T_a=\operatorname{Mul}(\chi_{a,N})E_N\) of the collective word theorem, with the Gevrey Fourier cutoff of the actual uncorrected multiplicative construction. All adjoints/norms on the lifted space may be taken in its adapted uniformly equivalent Hilbert norm. For each fixed \(D>0\), the collective theorem gives, after increasing the fixed logarithmic duration multiple,
+\[
+ F_{\rm act}(s)=\left\|\sum_{|w|=s}T_w^*T_w\right\|^{1/2}
+                                  =O(N^{-D})\qquad(s\ge C_D\log N).
+\]
+This is the actual full-library column bound, not a per-word estimate summed over entropy. Since each one-step mark followed by the true original lift is uniformly nuclear with \(\|T_a\|_1\le CN\), its Hilbert--Schmidt norm satisfies the same upper bound. Split a full word at its first step and apply the collective column inequality to the remainder in Hilbert--Schmidt norm:
+\[
+ \sum_{|p|=r}\|T_p\|_{\rm HS}^2
+  =\sum_a\operatorname{Tr}\left[T_a^*\left(\sum_{|w|=r-1}T_w^*T_w\right)T_a\right]
+  \le F_{\rm act}(r-1)^2\sum_a\|T_a\|_{\rm HS}^2
+                                   =O(N^{-D'})             \tag{3}
+\]
+for every prescribed \(D'>0\) by a sufficiently large duration constant. Positivity justifies the trace inequality; all complete word products are Hilbert--Schmidt because the initial step is nuclear and later steps bounded. In particular, if \(d_p=\|T_p\|_{\rm HS}\) for \(p\in\mathcal P_r\), then \(\sum_p d_p^2\) and \(\sup_p d_p\) are smaller than any prescribed inverse power. The operator norm of each block is at most \(d_p\).
+
+\subsubsection{2. Exact all-pattern union and multi-block trace estimate}
+
+For each word type \(p\), let its occurrence indicator be the union over all cyclic starts in either sequence. In one sequence, two starts of any allowed words at cyclic forward distance from 1 to \(r-1\) are incompatible, because the later marker would lie inside the earlier word's nonmarker portion; distinct word types at the same start are impossible. Thus every compatible collection across all word types consists of disjoint length-\(r\) intervals; gap exactly \(r\) is allowed, and the condition includes the circular seam. The intersection probability is exactly the product of those specified date-symbol probabilities. There is no approximation of overlaps.
+
+For each selected pattern type in the two-sequence union, expand the one-side occurrence tail \(1_{\{L_p\ge1\}}=\sum_{j=1}^{L_p}(-1)^{j+1}\binom{L_p}j\) independently on each side. Then expand the union of their pairwise conjunctions over pattern types by finite inclusion-exclusion. Each compatible term has selected nonempty type set \(I\), with occurrence counts \(j_{p,1},j_{p,2}\ge1\), and pairwise disjoint date blocks on each side. Its cutoff expectation factors as the product of the two one-side prescribed mark words. The categorical polynomial identity remains exact with cutoff values by polynomial continuation (one-date probabilities still sum to one since every aperture is cut off on the same Fourier box).
+
+For any such side with \(J\) marked blocks, its actual operator trace modulus is bounded by
+\[
+                         CN\,C^J\prod_{\text{blocks }p} d_p.       \tag{4}
+\]
+Indeed if at least one unmarked date remains, take one actual unmarked \(E_N\) step nuclear, each other unmarked power uniformly bounded by the original conditioned-band comparison at total clocks \(\le2N\), and each block in operator norm \(\le d_p\). If the marked intervals tile the circle, there are at least two blocks because \(r\le m/2\) (respectively \(n/2\)). Take two of them in Hilbert--Schmidt norm and all the others in operator norm; the product is nuclear with trace modulus at most the product of those two HS norms and the remaining norms by the trace ideal/Cauchy--Schwarz inequality for cyclic factors. This preserves \textbf{every} factor \(d_p\), not one fewer in the selected pattern. There is no need to estimate a singled-out pattern in nuclear norm relative to its HS norm. This tiling case is important for genuinely unbounded start counts.
+
+For fixed selected type \(p\), the absolute sum of possible start counts and placements on the two sides, including the attenuation in (4), is bounded by
+\[
+          (e^{Cm d_p}-1)(e^{Cn d_p}-1)\le Cmn d_p^2,
+\]
+using the count \(m^j/j!\) or \(n^j/j!\) and \(\sup_p(m+n)d_p=o(1)\). Incompatible arrangements only decrease this upper bound. Summing over all nonempty type sets and multiplying the two trace prefactors in (4) gives the bound on the entire cutoff tensor trace polynomial
+\[
+        CN^2\left(\exp\{Cmn\sum_{p\in\mathcal P_r}d_p^2\}-1\right)
+                                         =O(N^{-A_*})       \tag{5}
+\]
+by (3), after choosing its fixed duration multiple sufficiently large. This is the decisive collective estimate: it involves the sum of squared pattern norms, not \(|\mathcal P_r|\) times a worst word norm. It evaluates the actual alternating all-relative-alignment union, including exponentially many patterns and arbitrarily high start counts.
+
+\subsubsection{3. Exact common graph factors and safe simplification after conditioning}
+
+For each compatible word-pair term, use the actual uncorrected base-identity graph trace on each copy; the original vertical dynamics and feedback are unchanged, exactly as in the direct Gevrey uncorrected theorem. Thus (5) is precisely the signed paired sum with cutoff event polynomial and the common \textbf{exact} unmarked graph amplitudes \(G_{m,x}\overline{G_{n,y}}\), where
+\[
+ G_{m,x}=\frac{a_{m,x}\sqrt{\Lambda_x}e^{B_{m,x}/N}}
+                     {|\det(I-DF^m(x))|\det(I-D\mathcal R_x^{(m)})}.
+\]
+All graph identities are summed exactly before approximation. Directly multiplying one graph-factor error by the unsigned exponential orbit sum of the other side would be invalid. Instead we use a conditional signed estimate for the actual same polynomial.
+
+Fix any full categorical cyclic word \(u\) of clock \(m\), and let \(\mathcal P(u)\subset\mathcal P_r\) consist of its distinct allowed marker patterns that occur at least once. This library has size at most \(m\), even though the original pattern family can be exponentially large. Conditional on \(u\), the event on the other sequence is simply the union of occurrences of patterns from \(\mathcal P(u)\) at arbitrary cyclic starts. The same disjoint-interval compatibility and one-side estimate (4) yield, by expanding the union over type/starts (or directly over all allowed occurrence events), a bound
+\[
+ CN\left(\exp\{Cn\sum_{p\in\mathcal P(u)}d_p\}-1\right)
+                                   =O(N^{-A_*})             \tag{6}
+\]
+for its signed \textbf{exact graph} sum, uniformly in \(u\). Indeed \(\sum_{p\in\mathcal P(u)}d_p\le m\sup d_p\), smaller than any power by (3). The tiling case in this one-side union is again covered by two HS blocks. By conjugation the analogous conditional statement holds in either clock. For the simplified weights \(\beta\), the same conditional bound follows by the one-side absolute graph-factor error \(\sum_{F^n y=y}|G_{n,y}-\beta_{n,y}|\le C(.54)^n\) and the uniform boundedness of the entire cutoff event polynomial. The latter follows from its formal categorical product measure: each one-date cutoff probability vector has \(\ell^1\) norm at most \(1+C\delta_N\), \(\delta_N\le C e^{-cN^{9/5}}\), hence any complete event polynomial has absolute value at most \((1+C\delta_N)^n\le2\). No sum over incompatible sets is needed for this modulus bound.
+
+For any fixed physical root \(x\), average (6) over its formal full categorical word vector, whose total absolute mass is at most 2. This gives a uniform arbitrarily-small bound on the signed \(y\)-sum conditional on \(x\). Therefore the error on replacing \(G_{m,x}\) by \(\beta_{m,x}\) in the paired polynomial is at most \(\sum_x|G_{m,x}-\beta_{m,x}|\) times that uniform conditional signed bound, hence exponentially small. Replace the other side in the same way, using the simplified one-side conditional bound just established. This proves (5) for both simplified original weights and the cutoff event polynomial. It also avoids needing a new exact graded graph representation; the common-factor conditional argument suffices.
+
+Finally use the formal categorical product vectors over both full cyclic sequences to remove the cutoff. Their one-date \(\ell^1\) differences are at most \(C\delta_N\), so the entire event error is bounded by \(C(m+n)\delta_N(1+C\delta_N)^{m+n}\) by tensor telescoping, independently of the huge pattern family or number of starts. Both unsigned corrected-root sums grow at most exponentially in their clocks, and this superexponential Fourier error is negligible. We have proved the unrestricted rooted pair statement (2) for the actual fixed apertures and the unchanged original TRACE-765 weight, not a branch-specific corrected mark or a separately implicit W6 graph scalar.
+
+\subsubsection{4. Distinct-geometric pairs and scope}
+
+The indicator of any compatible marker-coded occurrence is zero unless the physical orbit has \(r-1\) consecutive dates outside the marker plateau \(W\). Therefore (1) is bounded by the respective one-side marker-avoidance indicators \(H_{m,r}(x),H_{n,r}(y)\), as in the audited shared repeated-marker pair theorem. The actual positive pressure-zero rooted periodic Gibbs estimate there gives
+\[
+          \sum_{F^m x=x}|\beta_{m,x}|^2H_{m,r}(x)
+                                    \le Cm(e^{-cr}+e^{-c'm}).
+\]
+It uses a fixed marker cylinder contained in the open plateau, uniform conditional positive hitting probability in fixed symbolic blocks, and the actual periodic cylinder domination, not an independence assumption for orbit dates. For pairs from one geometric orbit the number of partners of either root is at most \(2N\), even for repeats and different comparable clocks. Ordinary AM--GM bounds their absolute contribution by \(CN^2(e^{-cr}+e^{-c''N})\), made arbitrarily small at the sufficiently large fixed logarithmic duration. This proves the claimed distinct-geometric exclusion.
+
+The event (1) is the union over every relative alignment and all allowed (possibly exponentially many) patterns, with no repeat requirement above one occurrence on each side. Its invariance under the two separate cyclic root rotations retains the exact original unmarked root multiplicities. In particular the canonical pair energy contribution of this smooth sector is \(o(1)\), even with polynomially bounded weights. The marker-first restriction is essential to the simple nonoverlap expansion; it does not yet exclude arbitrary shared symbolic histories without a synchronization marker. Nor does ordinary equality of labels imply phase equality at the pinned quantum scale. This is an evaluated full-language signed pair sector, not a proof of the remaining generic unmatched signed complement, the value \(8/3\), or the full BGS law.
+
+\noindent\textbf{BGS-TRACE-2331.} \BgsSource{mathematics/fixed-map/native_graded_fredholm_determinants_and_paired_automata.md}{Proof source.}\par
+\subsection{Exact graded Fredholm determinants and paired finite automata
+for the original simplified corrected
+weights}\label{dirac2331-0-exact-graded-fredholm-determinants-and-paired-finite-automata-for-the-original-simplified-corrected-weights}
+
+Use the actual exact graded trace theorem for TRACE-765 explicit
+simplified weights \(\beta_{m,x}(N)\), with the original fixed native
+map and unchanged correcting fibre. For a finite sector index
+\(e=(k,\nu)\) write \(\epsilon_e=(-1)^{k+\nu}\), \(E_e=E_{k,\nu}\), and
+\(e_0=(0,0)\). Every sector is nuclear; its nontrivial sectors satisfy
+\(\|E_e\|_*\le .18\), \(\|\mathcal M_a E_e\|_*\le .25\) and nuclear norm
+\(O(N)\). The exact graded identity holds for every finite chronological
+word of original base marks (their finite Fourier realizations), without
+a discarded orbit determinant factor. The following consequences concern
+exact analytic functions and paired finite automata; they do not assert
+that the unexplained entire physical pair sum has random-matrix
+statistics.
+
+\subsection{1. Exact unmarked simplified-orbit
+determinant}\label{dirac2331-0-exact-unmarked-simplified-orbit-determinant}
+
+Set \(P_N(m)=\sum_{F^m x=x}\beta_{m,x}(N)\) for every integer \(m\ge1\).
+The graded theorem gives
+\(P_N(m)=\sum_e\epsilon_e\operatorname{Tr}E_e^m\) exactly. Define near
+\(z=0\) \[
+    \mathcal D_N(z)
+       =\exp\left(-\sum_{m\ge1}\frac{z^m}{m}P_N(m)\right).
+\] All series here converge near zero, since there are finitely many
+bounded nuclear sectors with trace powers bounded geometrically. The
+usual nuclear Fredholm determinant expansion therefore gives the exact
+equality of germs and meromorphic continuation \[
+      \mathcal D_N(z)=\prod_e\det(I-zE_e)^{\epsilon_e}.          \tag{1}
+\] This is the simplified corrected orbit determinant, not an asserted
+determinant of the implicit W6 weights. A quotient sign in (1) means an
+inverse Fredholm determinant; no infinite-dimensional exterior power of
+the packet space is meant. All exterior degrees were the
+finite-dimensional original vertical tangent powers.
+
+Let \(E_{\rm out}\) be the original rank-\(N\) outer annular band of
+\(E_{e_0}\) and \(E_{\rm in}\) its complementary part, with the original
+Riesz splitting of TRACE-765. The band is identified with a finite
+matrix \(V_N=U_N+O(N^{-2})\) by the uniformly conditioned
+identification, and the original inner powers obey
+\(\|E_{\rm in}^j\|\le C .5^j\) for \(j\ge0\), with nuclear norm \(O(N)\)
+for a single step. Splitting the original Fredholm determinant into the
+two invariant sectors yields \[
+   \mathcal D_N(z)=\det(I-zV_N)\,\mathcal H_N(z),\qquad
+   \mathcal H_N(z)=\det(I-zE_{\rm in})
+                     \prod_{e\ne e_0}\det(I-zE_e)^{\epsilon_e}.          \tag{2}
+\] The factor \(\mathcal H_N\) is holomorphic and zero-free on the
+entire disk \(|z|<2\): the spectral radius of the inner sector is at
+most \(.5\) and that of each other sector at most \(.18\). With its
+branch of logarithm normalized to vanish at zero, for every fixed
+\(r<2\) and every fixed derivative order \(j\ge0\), \[
+     \sup_{|z|\le r}|(\log\mathcal H_N)^{(j)}(z)|\le C_{r,j}N .         \tag{3}
+\] Indeed \(|\operatorname{Tr}E_{\rm in}^m|\le CN .5^{m-1}\) by one
+nuclear factor and the bounded powers, and every other sector similarly
+contributes at most \(CN .18^{m-1}\). The finite sum of their
+logarithmic determinant power series and its termwise fixed derivatives
+converge absolutely and uniformly on \(|z|\le r\), with the displayed
+bound. In particular \[
+   P_N(m)=\operatorname{Tr}V_N^m+O(N .5^{m-1})                  \tag{4}
+\] for \textbf{every} \(m\ge1\). The determinant in (2) has exactly
+\(N\) zeros in \(|z|<2\) for all large \(N\), counted with multiplicity:
+every eigenvalue of \(V_N\) lies at distance at most \(\|V_N-U_N\|\)
+from the spectrum of the normal unitary \(U_N\) by the resolvent and
+Neumann criterion, so its modulus is \(1+O(N^{-2})\). Their
+multiplicities are the algebraic multiplicities of the actual finite
+outer band. There is no asserted individual pairing of these zeros with
+the original quantum eigenvalues at sub-spacing precision.
+
+For clarity, (2) does not identify \(\mathcal D_N\) with
+\(\det(I-zU_N)\). On a fixed compact subdisk \(|z|\le r<1\) the finite
+determinant quotient does have log difference \(O_r(N^{-1})\): factor
+\(I-zV_N=(I-zU_N)[I-z(I-zU_N)^{-1}(V_N-U_N)]\) and use the resolvent
+bound and the finite logarithmic series. At radius \(1-a/N\) the same
+elementary estimate is only \(O_a(1)\) in the log, not \(o(1)\). The
+zero-free factor (3) and the conditioned band approximation therefore do
+not by themselves resolve the canonical Planck-scale directional
+discrepancy.
+
+\subsection{2. Exact repeated chronological block
+determinant}\label{dirac2331-0-exact-repeated-chronological-block-determinant}
+
+Fix a block of length \(s\ge1\) of original scalar marks or unmarked
+steps. Let \(W_e\) be the corresponding chronological sector word, with
+the true original base multiplier at every step. Write
+\(M_{x,s}^{(\ell)}\) for the product of those marked values repeated
+\(\ell\) times around the actual clock \(m=\ell s\). The base map and
+correction at that clock are unchanged. Define the simplified
+repeated-pattern orbit sum \[
+        P_{N,W}(\ell)=\sum_{F^{\ell s}x=x}
+                         \beta_{\ell s,x}(N)M_{x,s}^{(\ell)}.
+\] The exact graded trace of \(W_e^\ell\) gives a corresponding exact
+determinant identity \[
+     \exp\left(-\sum_{\ell\ge1}\frac{z^\ell}{\ell}
+                                     P_{N,W}(\ell)\right)
+                =\prod_e\det(I-zW_e)^{\epsilon_e}.              \tag{5}
+\] This holds for every fixed \(N,s\), and every finite repeat even if
+the block contains different moving apertures and unmarked gaps. There
+is no assertion that a nonperiodic arbitrary calendar admits a single
+repeat determinant. The nontrivial sector word satisfies
+\(\|W_e\|_*\le .25^s\) and nuclear norm at most \(CN .25^{s-1}\). Thus
+the product of all nontrivial determinants in (5) is holomorphic and
+zero-free on \(|z|<4^s\). For \(|z|\le r_s\) with
+\(r_s .25^s\le\eta<1\), its normalized log has bound \[
+ \left|\log\prod_{e\ne e_0}\det(I-zW_e)^{\epsilon_e}\right|
+                         \le C_\eta N|z| .25^{s-1}.
+\] This follows by one nuclear factor in every \(W_e^\ell\) and its
+contracting remaining steps, so the bound is uniform over the chosen
+block and over \(s\). It is a useful exact marked analytic identity; the
+ordinary sector determinant still needs the actual marked dynamical
+estimates.
+
+\subsection{3. Exact paired chronological
+automata}\label{dirac2331-0-exact-paired-chronological-automata}
+
+For a fixed \(N\) take any finite state set \(\mathcal S\) (it may grow
+with the intended finite calendar). Let \(\chi_a\) denote the original
+truncated aperture functions; include label \(0\) for the constant
+unmarked multiplier one, and use markers \(\mathcal M_a\) on the forward
+left of the corresponding step as before. Let a matrix of scalar
+functions \(A(x,y)=(A_{ij}(x,y))\) on the pair of physical tori be
+specified by finite linear combinations \[
+        A_{ij}(x,y)=\sum_{a,b}c_{ij;ab}\chi_a(x)\chi_b(y),
+                   \qquad i,j\in\mathcal S.
+\] Here the labels may include additional fixed finite linear
+combinations, such as a failure multiplier expressed as identity minus a
+sum of matched labels. Complex coefficients and arbitrary finite state
+logic are allowed. The convention is that \(j\) is the source automaton
+state and \(i\) is the target state. For each pair of sectors define the
+operator on
+\(\mathbb C^{\mathcal S}\otimes\mathcal H_e\otimes\overline{\mathcal H_f}\)
+by its block entries \[
+ (\mathbb T_{e,f})_{ij}
+      =\sum_{a,b}c_{ij;ab}\,
+          (\mathcal M_a E_e)\otimes
+                  (\overline{\mathcal M_b}\,\overline{E_f}) .
+                                                               \tag{6}
+\] The original real apertures have real Fourier truncations, so the
+conjugate multiplier represents the same scalar value on the second
+physical orbit. More generally the coefficient convention can be chosen
+to incorporate any needed conjugates in \(A\). All blocks are nuclear
+because the tensor product of nuclear operators is nuclear with product
+norm and the state set and sums are finite. The proof uses the standard
+Hilbert tensor of the actual packet spaces, not a surrogate average of
+the two maps.
+
+The trace of \(\mathbb T_{e,f}^m\) expands over all closed state paths
+and all their label choices. At each path the exact graph trace
+factorizes into the two corresponding chronological marked traces. Apply
+the graded identity separately to the two factors, with alternating
+signs \(\epsilon_e\epsilon_f\) and conjugation on the second. Summing
+the finite state trace then gives the exact identity \[
+ \begin{split}
+ \sum_{e,f}\epsilon_e\epsilon_f\operatorname{Tr}\mathbb T_{e,f}^m
+   =\sum_{\substack{F^m x=x\\F^m y=y}}
+       \beta_{m,x}(N)\overline{\beta_{m,y}(N)}
+       \operatorname{tr}_{\mathcal S}
+       \big(A(F^{m-1}x,F^{m-1}y)\cdots A(x,y)\big).
+ \end{split}                                                     \tag{7}
+\] The forward multiplication is initially at output date \(j+1\);
+cyclically relabel each rooted orbit by \(F\) to obtain exactly the
+displayed chronological order. The state-matrix trace is the ordinary
+unnormalized trace. It counts closed state paths, including the actual
+multiplicity of the chosen state realization. It does not silently
+convert a nonperiodic state path language or an automaton with multiple
+accepting states into a single desired probability. If additional
+endpoint projectors or insertions are needed for a particular automaton,
+they are finite state matrices and the same finite trace expansion gives
+their specified path weights; a time-dependent sequence may likewise be
+treated as an ordered product rather than a power.
+
+In particular, defining \(P_{N,A}^{\rm pair}(m)\) to be the right side
+of (7), the exact paired Fredholm determinant of this specified
+automaton is \[
+       \exp\left(-\sum_{m\ge1}\frac{z^m}{m}
+                            P_{N,A}^{\rm pair}(m)\right)
+          =\prod_{e,f}\det(I-z\mathbb T_{e,f})^{\epsilon_e\epsilon_f}
+                                                               \tag{8}
+\] near zero, hence as a meromorphic identity. There is no per-orbit
+determinant simplification in (7) or (8); the original simplified
+weights are exact by the two independent finite graded sums. This is
+especially relevant to pair automata, since multiplying the old one-copy
+absolute determinant error by the other exponential unsigned orbit sum
+would not in general be justified.
+
+Here is a simple useful uniformity statement for the nontrivial sectors.
+For this estimate first expand every additional linear-combination label
+into the elementary original aperture multipliers and the identity; the
+following budgets refer to the resulting coefficients (or one must
+include the actual larger step norms). If the absolute transition
+budgets \[
+     R=\max_i\sum_{j,a,b}|c_{ij;ab}|,\qquad
+     C=\max_j\sum_{i,a,b}|c_{ij;ab}|
+\] are bounded independently of \(N\), the block Schur inequality bounds
+the norm of (6) by \(\sqrt{RC}\) times the largest norm of a single
+labeled pair step. In a sector with \(e\ne e_0\) or \(f\ne e_0\), the
+nontrivial one-side step has norm at most \(.25\) and the ordinary
+one-side step has norm at most \(1+.001\) in its adapted space for large
+\(N\), by the original mark estimates. Thus \[
+                     \|\mathbb T_{e,f}\|\le .26\sqrt{RC}
+                         \quad((e,f)\ne(e_0,e_0)).
+\] The same inequality applies when both are nontrivial, with an even
+smaller factor. The nuclear norm is at most
+\(C' N^2\sum_{i,j,a,b}|c_{ij;ab}|\) by the elementary product trace
+ideal estimate. Consequently whenever \(.26\sqrt{RC}<1\), all these
+nontrivial paired determinants are zero-free at least on
+\(|z|<1/(.26\sqrt{RC})\), with weighted log bounds obtained from their
+powers as in (3). These sufficient budgets are not alleged necessary; in
+more useful synchronized automata one can use the stronger one-side
+row/column norm bounds instead of summing scalar transition budgets. For
+an unrestricted growing-state automaton, (7) and (8) remain exact but
+the stated analytic norm bounds require the explicit budget or a
+separate operator estimate.
+
+The result supplies an exact finite determinant calculus for actual
+simplified corrected trace and pair-automaton words. It can eliminate a
+genuine exponentially large absolute-error obstruction in later orbit
+combinatorics. It supplies no bound on a full ordinary-sector
+high-entropy automaton merely from finite state realizability and no
+claim about Sine-two or the unresolved canonical signed complement.
+
+\noindent\textbf{BGS-TRACE-2332.} \BgsSource{mathematics/fixed-map/native_full_partition_near_hamming_far_abel_interference.md}{Proof source.}\par
+\subsection{Complete physical partition: near-Hamming deletion and necessary far-label Abel interference}\label{dirac2332-0-complete-physical-partition-near-hamming-deletion-and-necessary-far-label-abel-interference}
+
+Keep the literal \(U_N\), \(\tau=10^{-80}\), zero characteristic, \(N=41^n\). Inherit the actual full-language physical synchronized nuclear cap and its degree-three corrected-branch paired trace transfer. We enlarge the permitted synchronization relation to a positive fraction of mismatched labels and obtain an exact, complete far-label complement statement for the full Abel mean. These labels are smooth local physical aperture labels: far Hamming distance does \textbf{not} by itself imply different geometric orbits or a large physical separation. Overlapping apertures can assign different labels to the same orbit.
+
+Choose a fixed finite nonnegative Gevrey partition of unity \(\{\chi_a:a\in\mathcal A\}\) on the physical torus, with all support diameters sufficiently small for the moving-aperture theorem, and with an overlap loss set \(W\) nonempty open on which \(\sum_a\chi_a^2\le1-\epsilon_0\) for fixed \(\epsilon_0>0\). Such a partition can be built by partitioning each circle into sufficiently short intervals and convolving the indicators with a fixed normalized nonnegative compact Gevrey bump of sufficiently small radius, then taking products of the two one-dimensional partitions. Convolution on each circle preserves the exact sum 1, each enlarged interval remains local, and a transition overlap has two values strictly between zero and one; continuity gives the fixed loss on a smaller open set. The Fourier Gevrey bounds follow from the fixed bump. In particular no unresolved normalization of overlapping apertures is needed.
+
+Set \(A_a=\mathcal A_N(\chi_a)\), the actual coherent effects. By the normalized tight coherent frame, \(\sum_a A_a=I_N\) exactly, and \(A_a\ge0\). Thus the hypotheses of the full-language physical collision theorem hold, including its nonempty loss condition. Put \(r=\lceil\log_{5.5}N\rceil+b\) with the fixed offset of that theorem, and for all alphabet words \(w=(a_1,\ldots,a_r)\) put
+\[
+ B_w=A_{a_r}U_N\cdots A_{a_1}U_N,\qquad
+ t_w(m)=\operatorname{Tr}(B_wU_N^{m-r}),\quad m\ge r.
+\]
+We have the exact physical identity \(\sum_w B_w=U_N^r\) by distributing the product \(((\sum_a A_a)U_N)^r\); hence \(\sum_w t_w(m)=p_m=\operatorname{Tr}U_N^m\) at every \(m\ge r\). No independence of marks, orbit averaging or random matrix law is assumed.
+
+\textbf{Theorem.} There are fixed \(\eta>0\), \(\delta>0\) such that uniformly for all integers \(m,n\ge r\),
+\[
+ \left|\sum_{d_H(w,v)\le \eta r} t_w(m)\overline{t_v(n)}\right|
+ \le C N^{1-\delta},                                           \tag{1}
+\]
+where \(d_H\) is ordinary Hamming distance on the rooted length-\(r\) words. At equal clocks this near relation is Hermitian and the aggregate is real, but need not be nonnegative. The estimate holds after absolute summation of the word-pair trace products. More generally the same estimate holds for every deterministic pair relation whose maximum row and column degrees are bounded by \(N^{\delta_0/2}\), where \(\delta_0\) is the positive exponent in the inherited full-language nuclear bound.
+
+Let \(a\in I=[a_0,a_1]\subset(0,\infty)\), \(x=e^{-a/N}\), and define the complete signed far-word Abel sector
+\[
+ \mathcal F_N(a)=N^{-2}\sum_{m\ge r}x^m
+                     \sum_{d_H(w,v)>\eta r}t_w(m)\overline{t_v(m)} .
+\]
+Then uniformly on \(I\),
+\[
+ \boxed{\quad \mathcal F_N(a)=\mu_N(a)+o(1),\qquad
+ \mathcal F_N(a)\ge \frac1{e^a-1}-o(1),\quad
+ \mu_N(a)=N^{-2}\sum_{m\ge1}x^m|p_m|^2.\quad}                   \tag{2}
+\]
+Thus near-synchronous label pairs alone cannot account for the full positive Abel statistic: a complete extensive-label-mismatch signed sector is necessarily positive at the Abel scale. This is neither a CUE plateau nor an evaluation of that remaining sector above its universal floor.
+
+The same near-Hamming relation has a genuine degree-three corrected lifted branch estimate \(O(N^{1-\delta'})\) uniformly at the two proportional clocks of the established paired transfer, with \(\delta'>0\), and its entire near contribution to the canonical weighted energy is \(o(1)\). Because the selected partition has exact sum 1, the full remaining corrected branch pair sum at those clocks is the original corrected unmarked squared trace minus this negligible sector. The slope/vertical mark corrections remain mandatory, not silently identified with the old uncorrected TRACE-765 orbit product.
+
+\subsubsection{1. Physical Hamming/degree estimate without a word count loss}\label{dirac2332-0-physical-hammingdegree-estimate-without-a-word-count-loss}
+
+The inherited nuclear collision theorem, applied to this fixed aperture family and the critical \(r\), gives some fixed \(\delta_0>0\) such that
+\[
+                  \sum_w\|B_w\|_1^2\le C N^{1-\delta_0}.       \tag{3}
+\]
+The bound does not require the clock window: by exact unitarity, \(|t_w(m)|\le\|B_w\|_1\) for every \(m\ge r\). For any relation \(\mathcal R\) of maximum row and column degree \(D\), put \(b_w=\|B_w\|_1\). The arithmetic-geometric inequality \(2b_wb_v\le b_w^2+b_v^2\) gives
+\[
+ \sum_{(w,v)\in\mathcal R}|t_w(m)\overline{t_v(n)}|
+ \le D\sum_w b_w^2\le C D N^{1-\delta_0}.                       \tag{4}
+\]
+For \(A=|\mathcal A|\ge2\) and fixed \(0<\eta<1/2\), the Hamming relation degree is
+\[
+ D_\eta=\sum_{j=0}^{\lfloor\eta r\rfloor}\binom rj(A-1)^j
+ \le (r+1)\exp(r[H(\eta)+\eta\log(A-1)]),
+\]
+where \(H(t)=-t\log t-(1-t)\log(1-t)\). The elementary binomial entropy bound follows by extracting the \(j\)-th term from \((t+(1-t))^r=1\) at \(t=j/r\), and \(H\) is increasing below \(1/2\). Choose \(\eta>0\) so small that
+\([H(\eta)+\eta\log(A-1)]/\log 5.5<\delta_0/4\). Since \(r=(\log N)/\log 5.5+O(1)\), the polynomial logarithmic factor gives \(D_\eta\le N^{\delta_0/2}\) eventually. This proves (1), with \(\delta=\delta_0/2\), as well as (4) for all stated sparse relations. No cancellation between separate word operators is needed for this deletion.
+
+\subsubsection{2. Full Abel complement and forced coherent amplification}\label{dirac2332-0-full-abel-complement-and-forced-coherent-amplification}
+
+Take \(a\in I\). Summing (1) at all equal clocks \(m\ge r\) with \(N^{-2}x^m\), and using \(\sum_{m\ge r}x^m\le C_I N\), proves that the entire near contribution to \(\mu_N(a)\) is \(O_I(N^{-\delta})\). By the exact complete partition identity, the far sector differs from the full Abel mean only by this term and the short-clocks before \(r\). Those clocks are genuinely negligible: TRACE-632 C4 bounds \(|p_m|\le C e^{Pm}\) for \(m<q=\lfloor\log N/P\rfloor\), where \(P=P_F(-\phi/2)\). The actual topological entropy is \(\log\lambda_{\rm bare}\) and the expanding Jacobian is at least 5 in the adapted cone, giving \(P\le\log\lambda_{\rm bare}-\frac12\log5<1<\log5.5\) by the pressure variational formula (or use the maintained half-pressure bounds). Thus \(r<q\) eventually and
+\[
+ N^{-2}\sum_{m<r}x^m|p_m|^2
+       \le C N^{-2}e^{2Pr}
+       =O(N^{-2+2P/\log5.5})=o(1).
+\]
+Finally the universal sharp Abel clock floor TRACE-1138, with its radial parameter \(a/2\) in the conventions here, gives \(\mu_N(a)\ge1/(e^a-1)\) for every unitary. Equation (2) follows.
+
+This also gives an exact relation to the positive logarithmic energy of the actual determinant. If \(E_N(a)=\sum_{m\ge1}e^{-am/N}|p_m|^2/m\), then \(E_N'(a)/N=-\mu_N(a)\). For fixed \(a<b\) in the compact interval,
+\[
+ \frac{E_N(a)-E_N(b)}N=\int_a^b\mathcal F_N(t)\,dt+o(1),\qquad
+ \liminf_N\int_a^b\mathcal F_N(t)\,dt
+       \ge\log\frac{1-e^{-b}}{1-e^{-a}} .
+ \tag{5}
+\]
+Uniformity of (2) justifies integration. Since the expected full positive Schur Cauchy partition size divided by \(N^2\) is exactly \(\mu_N(a)\), (2) also identifies that unknown mean, up to \(o(1)\), with the complete far-label signed Abel sector. The result gives no constant upper bound on this mean.
+
+There is a positive Gram formulation quantifying coherent amplification. Put
+\[
+ G_{wv}(a)=N^{-2}\sum_{m\ge r}x^m\overline{t_w(m)}t_v(m).
+\]
+It is positive semidefinite on the finite word space, since it is a Gram of the actual clock sequences. Equation (3) and unitarity give \(\operatorname{Tr}G(a)\le C_I N^{-\delta_0}\). The distinguished all-ones vector satisfies \(\mathbf1^*G(a)\mathbf1=\mu_N(a)+o(1)\ge c_I>0\) by the exact complete partition identity and the short-clock estimate. Consequently
+\[
+              \frac{\mathbf1^*G(a)\mathbf1}{\operatorname{Tr}G(a)}
+                      \ge c_I' N^{\delta_0}                 \tag{6}
+\]
+for large \(N\), with nonzero denominator. This rules out a uniformly bounded unnormalized coherent-sum versus diagonal ratio for this actual word representation; an argument replacing the complete word sum by incoherent same-word probabilities misses a necessary amplified direction. It does not bound that direction above.
+
+\subsubsection{3. Corrected lifted pair extension to a positive fraction of mismatches}\label{dirac2332-0-corrected-lifted-pair-extension-to-a-positive-fraction-of-mismatches}
+
+Use the original degree-three corrected multiplicative mark construction in its scaled fibre realization \(R=L_0N^{.01}\), \(\varepsilon=\sqrt h R\), \(h=1/N\), Fourier cutoff \(|d|_\infty\le N^{.01}\). Its actual lifts are \(T_a=\mathcal M_{a,N}E_N\), with coefficient polynomials \(\mathcal T_a(\zeta)\); the unmarked lift is denoted \(E_N\) here only in this section (the scalar logarithmic energy above is a different object). Use independent Fourier controls on each copy and bar on polynomial coefficients, not on the complex variable \(\zeta\).
+
+For each date define the SAME and DIFFERENT tensor steps
+\[
+ S_N=\sum_a T_a\otimes\bar T_a,\qquad
+ D_N=\sum_{a\ne b}T_a\otimes\bar T_b .
+\]
+Both are finite sums with bounded coefficient operators and \(O(\varepsilon^4)\) one-step polynomial comparison errors by the same radius-gap estimates as the established synchronized pair theorem. Their degree-zero guiding parts, before the common adjoint unitary factor and the bare double contraction, are the two masks
+\[
+ M_s=\sum_a A_a\otimes\bar A_a,\qquad
+ M_d=\sum_{a\ne b} A_a\otimes\bar A_b=I-M_s .
+\]
+Both are positive contractions on the doubled \emph{Hilbert space}: each summand is positive, their sum is \(I\) by the exact complete coherent partition. We do not need either mask to be a trace-preserving positive map on operators. The actual truncated coefficients differ only superpolynomially from these finite guiding matrices. The uniform degree-zero perturbation from the scaled fibre is \(O(R^{-1})\) plus the same fixed tiny literal kick cost. Thus on a sufficiently small fixed complex coefficient disk, both polynomial steps and actual values have adapted norm at most \(1+\gamma\), \(\gamma=.001\), exactly as in the synchronized pair theorem. Their coefficient-zero comparisons use the guiding positive contraction norm, not the alphabet triangle count.
+
+For each binary mismatch pattern of length \(r\), form the ordered product of these two polynomial steps. Its corrected double-vacuum coefficients through degree three equal the physical guiding word sum for that exact pattern: expand in the fixed common relation (same or different) and independent Fourier label controls, and apply the established one-copy corrected scalar-path vacuum identity separately on the two copies. All positive total degrees through three vanish for each finite word pair, so also for the relation and the two annular outer contour projectors. These are precisely the coefficient identities used in the full synchronized pair source; the label relation does not enter the one-copy correction recursion.
+
+Apply Cauchy on the fixed complex disk and telescope one-step and outer projection errors. The resulting outer operator comparison for one pattern has error at most \(C(1+r)\varepsilon^4(1+\gamma)^r\), before the \(N^2\) outer nuclear factor. Now sum over just the binary patterns with at most \(\eta r\) mismatches. Their number is bounded by \((r+1)e^{rH(\eta)}\). Thus the complete near-relation nuclear comparison error is at most
+\[
+ C(1+r)^2 N^{.04}(1+\gamma)^r e^{rH(\eta)} .
+ \tag{7}
+\]
+Here \(N^2\varepsilon^4=L_0^4N^{.04}\). Decrease the fixed \(\eta\) further if necessary so that
+\(.04+(\log(1+\gamma)+H(\eta))/\log5.5<1/2\); the bound in (4) is unchanged or improved. Then (7) is \(O(N^{1/2+o(1)})=o(N)\) and indeed \(O(N^{1-\delta'})\) for some fixed \(\delta'>0\). The physical near-relation outer operator itself has nuclear norm bounded by the right side of (4), because the tensor trace norm of \(B_w\otimes\overline{B_v}\) is \(\|B_w\|_1\|B_v\|_1\). Combining gives the same inverse-power saving on the actual outer compression.
+
+At \(5N/4\le m,n\le7N/4\), the unmarked returns \(E_N^{m-r}\otimes\bar E_N^{n-r}\) are exactly sector-diagonal in the two original outer/inner decompositions. Their outer norm is uniformly bounded and each other sector has exponentially small nuclear return norm by the inherited scaled band and fixed contour bounds. The near-pattern product sum grows at most polynomially in \(N\), so its inner-sector trace is negligible. Hence the full near-relation paired-lift trace satisfies
+\[
+ \left|\sum_{d_H(w,v)\le\eta r}
+       \operatorname{Tr}(T_w E_N^{m-r})
+       \overline{\operatorname{Tr}(T_v E_N^{n-r})}\right|
+                           \le C N^{1-\delta'}.                \tag{8}
+\]
+All clocks here belong to the inherited proportional corridor. The exact branch trace identity and its simplification apply as in the synchronized source, separately for each copy: the exponentially small one-copy vertical determinant error multiplies the bounded polynomial signed other-copy word trace, not its exponential unsigned orbit count. There are at most \(A^{2r}\) word pairs, a fixed polynomial, so the complete summed simplification error remains exponentially small. Thus (8) holds for the corresponding explicit corrected-branch pair graph sums as well.
+
+Finally the sum of corrected marks is exactly the original unmarked step. Indeed the coherent Fourier coefficients of the complete partition sum to the coefficient 1 at label zero and 0 at all nonzero labels; the common truncation retains zero. The corrected multiplicative Fourier mark at label zero is exactly identity: \(S_0=0\) in the correction recursion, the normalized order-two constant was zero, and the vertical update and scalar reset are therefore both identity. Linearity in these truncated coefficients now gives \(\sum_aT_a=E_N\). Consequently the complete paired-lift sum over all label pairs is the unmarked product \(\operatorname{Tr}E_N^m\overline{\operatorname{Tr}E_N^n}\), exactly. The far complement at equal proportional clocks differs from that full product by (8), and multiplication by the original bounded canonical weights and \(N^{-2}\) summation costs \(O(N^{-\delta'})\). The unchanged TRACE-765 unmarked graph comparison identifies that full corrected canonical statistic with the actual physical one up to \(o(1)\); the scaled fibre coordinates are just a coordinate change for the unmarked operator. This establishes the corrected far-complement reduction, not a value for the canonical statistic.
+
+The corresponding result for the \textbf{old uncorrected} marked orbit weights does not follow by dropping the degree-three correction. Its whole-pair dimension is \(N^2\); a degree-two outer comparison error of order \(h=N^{-1}\) alone already costs \(O(N)\) in nuclear norm even before the number of patterns. A separate direct weighted nuclear defect estimate is needed. The established physical and corrected-branch estimates above use neither that unproved assumption nor a reinterpretation of smooth label mismatch as sharp orbit separation.
+
+\noindent\textbf{BGS-TRACE-2333.} \BgsSource{mathematics/fixed-map/native_lossless_collision_approximate_entanglement_breaking_log_time.md}{Proof source.}\par
+\subsection{Lossless normalized native collision channel becomes approximately entanglement breaking at logarithmic time}
+
+Use the actual fixed-strength finite native unitary \(U_N\), its exact plane/comb propagation, and the uniform moving local-aperture and mixed-boundary graph estimates. The finite alphabet consists of a fixed smooth nonnegative local family \(\chi_a\) with sufficiently small support diameters and \textbf{square partition of unity} \(\sum_a\chi_a^2=1\) on the torus. It may have fixed open plateaux with individual value one. Such a family can be made Gevrey as well: on a sufficiently fine cyclic one-dimensional lattice, use smooth flat transition functions \(\vartheta\) from 0 to \(\pi/2\) in adjacent overlapping intervals, with the two neighbors \(\cos\vartheta,\sin\vartheta\), and constant one on the cores. Products of the two one-dimensional partitions give the required small rectangular supports and exact square sum. Fixed Gevrey flat cutoffs as in the direct smooth-run theorem may be used for \(\vartheta\); analytic composition preserves the fixed Gevrey order by repeated chain rule/Faà di Bruno. The argument below only needs fixed smoothness, not analytic extension of any aperture.
+
+Let \(A_a=\mathcal A_N(\chi_a)\) be the actual coherent effects. By coherent compression Schwarz,
+\[
+        S=\sum_a A_a^2\le I,\qquad S\ge I-Ch.               \tag{1}
+\]
+Indeed a coherent effect is compression of the scalar multiplier by an isometry, so \(A_a^2\le\mathcal A_N(\chi_a^2)\); the lower inequality follows from the fixed-symbol coherent/Weyl comparison and ordinary first-order product bound, since the finite sum of squares is exactly one. Here \(h=N^{-1}\). Adjoin one positive completion \(A_0=(I-S)^{1/2}\), with norm \(O(\sqrt h)\), and define the genuine bistochastic physical channel
+\[
+                 \Phi_N(X)=\sum_{a\text{ including }0}
+                              A_a U_N XU_N^* A_a.          \tag{2}
+\]
+Trace preservation and unitality are exact, since all \(A_a\) are selfadjoint and their squared sum is exactly identity. Thus the scalar stationary direction is preserved without any artificial loss.
+
+\textbf{Theorem.} For a sufficiently large fixed \(C_*>0\), at \(r=\lceil C_*\log N\rceil\) there exists a trace-preserving entanglement-breaking channel \(\Psi_N\) on the same physical \(N\)-dimensional space, built from rank-one approximations of the actual local-word Kraus operators, such that
+\[
+ \|\Phi_N^r-\Psi_N\|_\diamond+\|\Phi_N^r-\Psi_N\|_{\rm HS\to HS}
+                          =O((\log N)/\sqrt N).             \tag{3}
+\]
+Here the diamond norm is the completely bounded trace norm, and Hilbert--Schmidt operator norm is the usual induced norm (normalizing the Hilbert--Schmidt scalar by \(N^{-1/2}\) does not change it). In particular for every fixed \(\varepsilon>0\), the number of singular values of \(\Phi_N^r\) above \(\varepsilon\) is \(O_\varepsilon(N)\), rather than order \(N^2\). The channel remains exactly bistochastic; no positive loss or low-entropy word restriction is used. This does \textbf{not} by itself imply an individual traceless gap: entanglement-breaking channels can preserve classical diagonal information.
+
+\subsubsection{1. Aggregate principal WKB propagation over all local histories}
+
+Initially exclude the small completion symbol 0, and let \(\Phi_{\rm loc}\) denote the sum over the actual local symbols. Put \(B_w=A_{a_r}U_N\cdots A_{a_1}U_N\). Their word stack is the Stinespring column operator \(W_B:v\mapsto(B_w v)_w\). By (1), at each step column norm is at most one, and squared column norm is bounded below by \((1-Ch)I\). Hence \(\|W_B\|\le1\), \(W_B^*W_B\ge(1-Ch)^r I\). Similarly the sum of word output squares is at most identity by subunitality. We use only these exact instrument inequalities and the classical square partition in the principal transport.
+
+For each actual finite momentum beam (after removing the common input unitary if necessary), initialize a separate compact plane WKB amplitude for every initial mark, with principal amplitude \(\chi_a(q,\eta)\) and horizontal phase. At each subsequent date use the exact finite sampling and single-lift propagation of the moving theorem. A parent local wave on its global horizontal graph with amplitude \(a_w(q)\) produces child principal amplitudes, for the next local symbol \(a\), of the form
+\[
+          a_{wa}(Q)=\chi_a(Q,g(Q))\sqrt{\varphi'(Q)}
+                                      a_w(\varphi(Q)),    \tag{4}
+\]
+where \(\varphi\) is the inverse position map and the target lift is uniquely determined when its support is reached. The local copies agree with the torus symbols on the supported graph points. The constant phase of each integer-recentered plane step is unit magnitude. Each inverse derivative satisfies \(|\varphi'|\le\nu<1\) uniformly; all fixed graph and inverse-map derivatives are uniformly bounded. Even a parent with zero amplitude is included as a zero term. At each physical image point the squared local aperture sum is exactly one, so changing variables from \(Q\) to \(q\) in (4), summing all children of each parent and then all histories yields
+\[
+                  \sum_{|w|=i}\|a_w\|_{L^2}^2\le C        \tag{5}
+\]
+with equality of the propagated total once initialized (the initial bounded mass suffices). This concerns the continuous local amplitudes; the finite sampled errors are treated separately below. For a parent support of small diameter the image meets at most one lift of each label, so no child is missing and no image is counted twice for the same label. The actual square partition is periodic, and recentering by an integer changes none of these integrals.
+
+For every fixed integer derivative order \(s\), there is also a uniform aggregate bound \(\sum_{|w|=i}\|a_w\|_{H^s}^2\le C_s\), independent of duration and of the input momentum. To prove it, differentiate (4) \(s\) times in output position. Its highest old derivative term is \(\chi_a\sqrt{\varphi'}(\varphi')^s a_w^{(s)}\circ\varphi\); all other terms use lower derivatives of \(a_w\) with uniformly bounded coefficients. Summed squared integral of the highest terms over the children is at most \(\nu^{2s}\|a_w^{(s)}\|_{L^2}^2\), using again the change of variable and exact square sum. Lower terms sum to at most \(C_s\|a_w\|_{H^{s-1}}^2\), since the alphabet size is fixed, inverse derivative and its inverse are uniformly bounded (the actual forward derivative is bounded above), and derivatives preserve compact supports. Use \(|u+v|^2\le(1+\epsilon)|u|^2+(1+1/\epsilon)|v|^2\), choosing fixed \(\epsilon\) with \((1+\epsilon)\nu^{2s}<1\), then sum over parents. Induction on \(s\) and the contracting recurrence with (5) prove the claimed aggregate Sobolev bound. The initial local amplitudes are uniformly smooth with compact supports in a fixed bounded enlargement of the fundamental domain, and the alphabet is finite, starting the induction. This is a summed derivative estimate, not the product of a per-word bound by the number of words.
+
+Use the true one-step sampled WKB error of the original HS theorem, at first order in the sense of retaining only the principal coefficient. For each parent and child, its normalized finite vector error is at most \(Ch\|a_w\|_{C^M}\) for a fixed sufficiently large derivative order; it includes the actual Weyl/coherent comparison, stationary-phase error, and summable far-deck tails. Sobolev embedding on the fixed bounded-support intervals gives \(\|a_w\|_{C^M}\le C\|a_w\|_{H^{M+1}}\). Therefore the sum of squared new finite errors over all parents and children is at most \(Ch^2\). The total previous error in the stacked finite word vectors is propagated by the actual Stinespring column of norm at most one, not by an uncontrolled sum over children. Start with the actual initial marked momentum beams, whose total principal sampled error is \(O(h)\) by the fixed alphabet comparison. Iterating over \(r-1\) steps gives total stacked error \(O(rh)\) for each orthonormal momentum beam. Summing the squared error over the \(N\) actual finite beams, and writing \(L_w\) for the leading jointly sampled matrix, proves
+\[
+                 \sum_w\|B_w-L_w\|_{\rm HS}^2
+                                    \le C N r^2h^2.         \tag{6}
+\]
+Common final/initial unitary factors are retained on both word matrices, so they do not affect (6). The finite comb lattice remains original at all times. This bound is valid for logarithmic duration and does not lose the number of local words.
+
+\subsubsection{2. One-sided mixed-boundary localization}
+
+Now fix a word with a true support-closure reference path \(x_j^*\); if none exists its leading matrix is identically zero, and set its rank-one approximant to zero. Use the fixed bare eigenframe and the mixed endpoint trajectory \(x_j(Q,\eta)=x_j^*+z_j(Q,\eta)\) from the moving nuclear theorem, with \(n=r-1\). All feasible endpoints lie in one smaller fixed polydisk determined by the tiny supports and the reference; impossible endpoints may still be evaluated there, with at least one zero aperture factor. Adjacent deck choices are unique. In addition to the earlier two-ended estimate, we need one-sided comparisons:
+\[
+ \begin{split}
+ |z_j(Q,\eta)-z_j(Q^*,\eta)|&\le C\theta^{n-j},\\
+ |z_j(Q,\eta)-z_j(Q,\eta^*)|&\le C\theta^j,
+ \end{split}                                                    \tag{7}
+\]
+with \(Q^*=q_n^*,\eta^*=p_0^*\) and fixed \(\theta\in(\lambda_b^{-1},1)\), e.g. \(\theta=1/2\). The same estimates hold for every fixed derivative of the displayed differences on a smaller endpoint polydisk. To verify (7), subtract the two mixed equations in the bare eigenframe. The difference obeys the constant bare diagonal linear equation with a tiny uniformly bounded linear perturbation (integral mean derivative of the small analytic kick difference), and only one of the two physical endpoint conditions is changed. The same explicit forward stable/backward unstable Green sums now bound the forced linear solution in the one-sided norm \(\max_j |z_j|/\theta^{n-j}\), respectively \(\max_j |z_j|/\theta^j\): the endpoint with zero difference simply receives the exponentially small opposite propagated endpoint, by the off-diagonal bare endpoint matrix. The geometric convolutions preserve either weight since \(\lambda_b^{-1}<\theta\); explicitly a right forcing produces \(u_j=O(\theta^{n-j})\), its induced \(s_0\) has size \(O(\theta^n)\), and the forward stable forced sum has the same right weight. The symmetric argument gives the left weight. The tiny linear perturbation is absorbed by the same uniform contraction. The functions are holomorphic, so Cauchy on smaller polydisks gives the derivative assertions, with constants uniform in the itinerary.
+
+The horizontal derivative factors \(H_j=Q_q+Q_p s_j\) along the mixed trajectory, where \(s_j\) is its ordinary projective horizontal slope, obey the same one-sided comparisons (7). Indeed the slope recursions start at zero and the fractional-linear slope update has uniformly contracting derivative in a small complex neighborhood of the real cone, with contraction factor smaller than \(1/2\). The difference forced by the orbit-coordinate difference is Lipschitz uniformly. Convolution of \(\vartheta^{j-i}\), \(\vartheta<\theta\), with either one-sided weight preserves that weight. Thus each analytic \(\log H_j\), choosing its branch real on the real trajectory, has the same one-sided difference and Cauchy derivative estimates. The denominators remain bounded away from zero on the fixed neighborhood. The inverse horizontal Jacobian \(J(Q,\eta)=\partial_Q q_0=\prod_{j=0}^{n-1}H_j^{-1}\) is real positive, comparable to the reciprocally expanding reference scale, and its logarithmic first endpoint derivatives are uniformly bounded by summing the one-sided estimates (or their derivative versions). This uses the actual moving path, not a phase expansion at the bare map.
+
+\subsubsection{3. Rank-one split with an aggregate relative endpoint error}
+
+Write the leading amplitude as \(J(Q,\eta)^{1/2}P(Q,\eta)\), where \(P=\prod_{j=0}^n\chi_{a_j}(x_j(Q,\eta))\). The true mixed phase after removing the pure endpoint phases at \(Q^*,\eta^*\) is \(S_{\rm mix}\), with \(\|S_{\rm mix}\|_{C^1}\le C5.5^{-n}\) by the moving nuclear theorem.
+
+Split dates at \(\lfloor n/2\rfloor\). For each early date replace \(Q\) by \(Q^*\), and at each late date replace \(\eta\) by \(\eta^*\), both in the aperture and in the horizontal derivative factor at that date. Call the resulting product \(\widetilde P\) and reciprocal horizontal Jacobian \(\widetilde J\). By (7) for \(\log H_j\),
+\[
+        |\sqrt{\widetilde J/J}-1|+
+        |\partial_Q\sqrt{\widetilde J/J}|
+                                    \le C\theta^{n/2}.      \tag{8}
+\]
+Indeed take the sum of the logarithmic changes, whose two geometric endpoint tails are bounded by \(C\theta^{n/2}\), then exponentiate; the derivative estimates follow in the same fixed neighborhood. The product \(\sqrt{\widetilde J}\widetilde P\) is exactly separated between the input momentum and output position. Multiplying it by the two pure endpoint phases, the entry normalization \(N^{-1/2}\), and sampling the original finite grids gives a rank-one (or zero) matrix \(R_w\). Use product endpoint cutoffs equal to one on the initial momentum and terminal position support projections and compactly supported inside the smaller polydisk. Both products are zero outside the respective projections because their first and last aperture factors test the unchanged initial momentum and final position; the cutoffs therefore preserve the matrices and ensure smooth extension by zero. All these operations use integer lifts only.
+
+We must estimate the \textbf{aggregate} error of this split, rather than count words. For a real endpoint pair in a word's rectangle put \(a_j=\chi_{a_j}(x_j)\) (the subscript on the right is the label), and \(\widetilde a_j\) its modified value. The nonnegative undifferentiated factors are at most one. From (7), the fixed smooth aperture derivative bounds, and the chain rule,
+\[
+ |\widetilde a_j-a_j|+|\partial_Q(\widetilde a_j-a_j)|
+            \le e_j=C\theta^{\max(j,n-j)},\qquad
+ |\partial_Q a_j|+|\partial_Q\widetilde a_j|
+            \le v_j=C\theta^{n-j}.                        \tag{9}
+\]
+At an early date the modified factor is independent of \(Q\); at a late date use the parameter difference and its derivative from (7). All constants are uniform across the fixed family. Define \(g_{a,j}=\chi_a(x_j)+e_j\). The actual path at a given initial physical phase point is independent of the word labels, so
+\[
+       \sum_a g_{a,j}^2\le1+C e_j,
+          \quad \sum_j e_j=O(\theta^{n/2}),\quad \sum_j v_j=O(1).   \tag{10}
+\]
+The first inequality uses exactly the square partition, not a positive loss. Telescoping the product difference gives the pointwise bound \(\sum_j e_j\prod_{l\ne j}g_{a_l,l}\). Its derivative is bounded by the same type of expression plus \(\sum_{j\ne k}e_jv_k\prod_{l\ne j,k}g_{a_l,l}\), by (9) and the product rule. Apply weighted Cauchy--Schwarz to the sum over omitted dates. For any one or two omitted dates, the sum over \textbf{all} label words of the squared remaining product is at most
+\[
+      |\mathcal A|^2\prod_l(1+C e_l)\le C,                  \tag{11}
+\]
+since the factors along the actual initial path are the same for every word (all reference dependence has been bounded by the universal \(e_j\)). Equations (10),(11) show that the squared error of the product and its derivative, summed over all compatible label words at this physical initial point, is \(O(\theta^n)\). The same argument without the \(e_j\) weights shows that the products themselves and their first output derivatives have bounded summed squares. This proof includes the case where a factor vanishes or the actual mixed trajectory leaves a support; no division by a small aperture value occurs.
+
+To pass from this pointwise word sum to the sampled kernel, remove the two pure endpoint phases for each word by row and column unitary multipliers. Its dephased continuous kernel amplitude error is
+\[
+ J^{1/2}\left[(e^{iS_{\rm mix}/h}-1)P+(P-\widetilde P)
+                    +(1-\sqrt{\widetilde J/J})\widetilde P\right].
+\]
+By (8)--(11), the bounded relative derivative of \(J^{1/2}\), and \(\|e^{iS_{\rm mix}/h}-1\|_{C^1}\le CN5.5^{-n}\) in the long logarithmic regime, after factoring out \(J^{1/2}\) both its value and first output derivative obey summed squared bounds of order
+\[
+                        d_n^2=(\theta^{n/2}+N5.5^{-n})^2.   \tag{12}
+\]
+Cutoff derivatives are uniformly bounded and preserve these estimates. More precisely integrate each word's squared value and derivative at fixed \(\eta\) over its output lift. The change of variable \(Q\mapsto q_0\) satisfies \(dq_0=J\,dQ\). Its initial range is within a fixed small neighborhood of the word reference initial position, so after reduction modulo one it has multiplicity at most one for that word. For a given physical initial point \((q_0,\eta\bmod1)\), every included word has the same actual torus trajectory; deck choices and reference points may vary but (9),(10)'s majorants do not. Thus (11) applies after this change of variable, and summing the integrals over words is at most \(C d_n^2\) for the value and derivative, uniformly in the initial physical momentum. Words with no support path were already assigned zero. Different local representatives of the same initial momentum differ only by integer Weyl choices and do not change this physical-point summation.
+
+For a compact supported position function on a local lift, periodize smoothly and use the elementary sampled Sobolev inequality
+\[
+ N^{-1}\sum_{i=0}^{N-1}|f(i/N)|^2\le C(\|f\|_{L^2}^2+N^{-2}\|f'\|_{L^2}^2),
+\]
+proved by the fundamental theorem of calculus on each adjacent grid cell and Cauchy--Schwarz. This applies to the dephased error (not its large pure phases). Summing over all words and then the original \(N\) momentum columns yields
+\[
+                 \sum_w\|L_w-R_w\|_{\rm HS}^2\le C N d_n^2.  \tag{13}
+\]
+The pure row/column phase removal and common unitary on the input side preserve each word's HS norm and its rank-one form. Choose \(r=\lceil C_*\log N\rceil\) with a large fixed \(C_*\) so that \(d_n=O(N^{-2})\), for example using the displayed geometric exponents. Combining (6),(13) gives the actual whole-family aggregate Kraus approximation
+\[
+                    \left(\sum_w\|B_w-R_w\|_{\rm HS}^2\right)^{1/2}
+                               =O((\log N)/\sqrt N).       \tag{14}
+\]
+This is dimension-free in the number of words, even for the full alphabet and an exponentially sized family on the logarithmic scale. No entropy estimate, classical pressure loss or unproved high-order Ehrenfest Egorov is used here.
+
+\subsubsection{4. Exact trace-preserving rank-one channel and norm comparison}
+
+Let \(W_R\) be the word column associated with the rank-one matrices \(R_w\), and put \(d=\left(\sum_w\|B_w-R_w\|_{\rm HS}^2\right)^{1/2}\). Its column operator difference is at most \(d\). The row difference also is at most \(d\) (the sum of output squares is bounded by the sum of squared HS norms); the original column and row norms are at most one. By (1), \(W_B^*W_B=I+O(rh)\). Consequently \(S_R=W_R^*W_R=I+O(d+rh)\) is invertible for large \(N\). Define \(R'_w=R_w S_R^{-1/2}\); these are still rank one or zero, and \(\sum_w R_w'^*R'_w=I\) exactly. Their column differs from the original by \(O(d+rh)\). Their row difference is also \(O(d+rh)\): for the extra right-normalization term use \(\sum_w R_w(S_R^{-1/2}-I)(S_R^{-1/2}-I)^*R_w^*\le\|S_R^{-1/2}-I\|^2\sum_w R_wR_w^*\), whose row norm is bounded by the approximation to the old row. Thus \(\Psi_N(X)=\sum_wR'_w X R_w'^*\) is an exactly trace-preserving entanglement-breaking map.
+
+For the diamond estimate use the two Stinespring columns: for any ancillary factor and input trace-class matrix, telescope the two isometric/subisometric evolutions before partial trace. The resulting trace norm is bounded by the column difference times the sum of column norms, independently of ancillary dimension. For the Hilbert--Schmidt operator estimate vectorize each CP map, and telescope each term \(B_w\otimes\bar B_w-R'_w\otimes\bar R'_w\). The operator norm of a sum of tensors is bounded by the product of the corresponding row and column norms, factoring it as a block row and column on the intervening word-indexed direct sum. The two difference row/column bounds just obtained give \(O(d+rh)\) in that norm as well. Finally adding the small completion Kraus changes one step by \(O(h)\) in both norms (direct left/right operator norm), and telescoping over \(r\) actual subtrace-preserving or bistochastic contractions gives \(O(rh)\). This proves (3).
+
+Write the trace-preserving EB channel as \(\Psi_N(X)=\sum_i\operatorname{Tr}(E_i X)\rho_i\), with positive POVM effects summing to identity and normalized rank-one outputs. Its Choi matrix has HS norm squared at most
+\[
+            \sum_{i,j}\operatorname{Tr}(E_iE_j)
+                    \operatorname{Tr}(\rho_i\rho_j)\le\operatorname{Tr}I^2=N.
+\]
+Reshuffling indices leaves HS norm unchanged, so the sum of squared singular values of the superoperator is at most \(N\). The Hilbert--Schmidt operator comparison in (3) and the singular-value variational inequality show that the number of singular values of the actual completed channel power exceeding fixed \(\varepsilon\) is at most \(4N/\varepsilon^2\) for sufficiently large \(N\). The scalar stationary contribution of the actual channel is exactly preserved; no strict overlap loss was substituted for it. However an EB channel can preserve a whole classical commutative diagonal algebra, so this estimate is not a traceless spectral gap. To eliminate the remaining classical modes one would need a quantitative identification/mixing estimate for the actual endpoint POVM transition on Planck-scale observables, beyond the rank-one factorization. It is not implied by ordinary fixed-symbol mixing or by this singular-value count alone, and no canonical plateau or complete BGS consequence is asserted.
+
+\noindent\textbf{BGS-TRACE-2334.} \BgsSource{mathematics/fixed-map/native_lossless_collision_uniform_traceless_gap_endpoint_mixing.md}{Proof source.}\par
+\subsection{Lossless normalized native collision channel: logarithmic depolarization and a uniform full traceless gap}
+
+Inherit the actual bistochastic square-partition collision channel \(\Phi_N\) of the lossless approximate-entanglement-breaking theorem: a fixed smooth local square partition \(\sum_a\chi_a^2=1\) (plateaux allowed), actual finite coherent effects \(A_a\), and the additional small positive completion \(A_0=(I-\sum_a A_a^2)^{1/2}\). Thus the channel is exactly unital and trace-preserving, with no imposed loss, and the original finite \(U_N\) is unchanged. Let \(\mathcal D_N(X)=N^{-1}\operatorname{Tr}(X)I\).
+
+\textbf{Theorem.} For sufficiently large fixed \(C_*>0\), at \(r=\lceil C_*\log N\rceil\),
+\[
+ \|\Phi_N^r-\mathcal D_N\|_\diamond=O((\log N)/\sqrt N),
+ \qquad \|\Phi_N^r-\mathcal D_N\|_{\rm HS\to HS}
+                            =O((\log N)/\sqrt N).          \tag{1}
+\]
+Consequently all traceless singular directions are uniformly contracted after this logarithmic block, and
+\[
+ \limsup_N \operatorname{spr}(\Phi_N|_{\operatorname{Tr}=0})
+                       \le e^{-1/(2C_*)}<1.                \tag{2}
+\]
+A larger fixed number of such blocks gives arbitrary inverse polynomial convergence in both norms (with the norm contraction of the actual channel for residual dates). This concerns the full physical \textbf{measured collision channel}, not the spectrum of the unmeasured underlying \(U_N\); no BGS eigenangle or plateau conclusion is inferred from this gap. It strengthens the approximate-entanglement-breaking result: the endpoint transition weights are shown to factor, rather than relying on EB alone.
+
+\subsubsection{1. Boundary prefixes and suffixes independent of the middle of the word}
+
+Choose a boundary length \(L=\lceil C_1\log N\rceil\) to be fixed large below, and a still larger total length \(r>2L\), with \(n=r-1\). Put \(\ell=\lfloor L/2\rfloor\), and use the square partition from the lossless EB proof. A full categorical word \(w\) consists of early prefix \(e\) of length \(L\), middle word, and late suffix \(l\) of length \(L\). For each prefix that has a support-closure path, choose one such reference partial orbit, with the original integer recenterings determined by its boxes; similarly for each suffix. Choices are arbitrary once fixed at each length. Full words with no support-closure path have zero leading amplitude and will be assigned zero scalar below. If a prefix/suffix has no feasible path, its classical product is identically zero; define its canonical vector arbitrarily, with zero weights where needed. All reference first/last endpoints of words sharing that symbol lie in the same tiny lifted box. Taking the support diameter small relative to the fixed complex mixed endpoint radius in the moving nuclear proof ensures that one common smaller endpoint rectangle around the first (respectively last) box projection is contained in the domains of all the relevant full and partial mixed paths. No fractional recentering is used; for every first or last symbol use the same local integer representative.
+
+For a feasible full word with mixed endpoint phase \(S_n(Q,\eta)\), let its pure input phase be \(S_n(Q^*,\eta)\) and pure output phase be \(S_n(Q,\eta^*)\) (subtracting a common constant when multiplying), as in the EB proof. Define canonical input phase for prefix \(e\) by the true mixed phase of its length-\(L\) local path, fixing its terminal position to its chosen reference value, and canonical output phase for suffix \(l\) by its mixed phase with initial momentum fixed to the suffix reference. Denote these by \(\phi_e(\eta)\), \(\psi_l(Q)\).
+
+The full mixed trajectory at fixed \(Q^*\) and initial momentum \(\eta\), and the canonical prefix mixed trajectory with the same initial physical momentum, agree up to a uniformly exponentially small displacement in the first half of their common interval. More explicitly, on the full common prefix interval both follow the same true lifted maps (unique compatible support-box deck recenterings); their local displacements from their respective reference paths are bounded, so the difference at the prefix terminal date has bounded size and their initial momentum difference is exactly zero. Subtract the two actual near-linear analytic equations in the fixed bare eigenframe. The difference obeys the bare forced system with a uniformly tiny linear perturbation (mean derivative), and the mixed endpoint conditions have zero initial momentum and a bounded terminal position difference. The one-sided Green inverse of the lossless EB proof gives, uniformly in the complex common input rectangle,
+\[
+                 |x_j^{w}(Q^*,\eta)-x_j^{e}(\eta)|
+                           \le C\theta^{L-1-j},\quad 0\le j<L.  \tag{3}
+\]
+Here \(\theta=1/2\) is permitted, and both local representatives are compared in exactly the same lifts at their common dates. The equations for their difference can be used on one fixed enlarged complex strip; both actual reference continuations lie within a fixed neighborhood of the common box centers. Cauchy gives the same estimate for every fixed derivative of the difference on a common smaller endpoint domain. The corresponding suffix comparison between the full mixed trajectory at fixed \(\eta^*\) and the canonical suffix trajectory at the same final physical position has the symmetric bound \(C\theta^{j-(r-L)}\) on their common late interval: initial momentum difference bounded, final position difference zero. This uses the same one-sided two-ended inverse, not a global complex inverse-map assumption. In particular at the common early start their initial physical positions differ by \(O(\theta^{L-1})\); at the common late end their terminal physical momenta differ by \(O(\theta^{L-1})\). By the envelope identities \(\partial_\eta S=q_0\), \(\partial_Q S=p_n\), their pure phase differences from the canonical phases, after subtracting constants at fixed points in the common endpoint rectangles, obey
+\[
+      \|S_n(Q^*,\cdot)-\phi_e-\text{constant}\|_{C^1}
+       +\|S_n(\cdot,\eta^*)-\psi_l-\text{constant}\|_{C^1}
+                                       \le C\theta^{L-1}.  \tag{4}
+\]
+No long action differences accumulated along distinct itineraries are assumed small: only their separated endpoint phases modulo constants, which are exactly the quantities controlling the endpoint vectors. The remaining constant is allowed in the word scalar, of modulus one. The mixed full residual phase is still \(O(5.5^{-n})\) in fixed derivative norms. Thus in quantum phase units the additional canonical endpoint phase differences and mixed residual cost at most \(C(N\theta^{L-1}+N5.5^{-n})\) in fixed first derivative norms of their unit exponential factors.
+
+The same comparisons apply to the horizontal derivative factors \(H_j=Q_q+Q_p s_j\) through their projective slopes. On the prefix the initial horizontal slopes both start at zero, and differences forced by (3) decay as \(C\theta^{L-1-j}\) by the contracting Riccati recursion. On the suffix the full word's slope at its beginning need not equal the suffix's starting horizontal slope, but their difference is uniformly bounded in the complex cone. Under the same Riccati contraction \(\vartheta<\theta\), it decays together with the local path differences, so the comparison at date \(j\) in the late block is \(O(\theta^{j-(r-L)})\). These estimates and their first endpoint derivatives apply to the branch of \(\log H_j\) real on the real trajectory, since the horizontal denominator stays separated from zero. The same small differences remain valid when the full trajectory is evaluated at variable \((Q,\eta)\): use its one-sided endpoint localization from the EB proof, with early additional error \(O(\theta^{n-j})\), late additional error \(O(\theta^j)\). In the middle, evaluating the full trajectory and its slopes on its own reference endpoints changes them by \(O(\theta^j+\theta^{n-j})\). All constants are uniform in the arbitrarily chosen partial/full compatible references.
+
+\subsubsection{2. Canonical endpoint vectors and aggregate approximation}
+
+Keep the first \(\ell\) aperture factors in a function of \(\eta\) evaluated on the canonical prefix path, and the last \(\ell\) in a function of \(Q\) evaluated on the canonical suffix path. Split the exact horizontal half-density product, where \(H_j\) is the transition \(j\to j+1\), into the early outgoing factors \(0\le j<\ell\), the late incoming factors \(n-\ell\le j<n\), and the remaining middle factors. The first late incoming transition has the same \(O(\theta^{\ell-1})\) comparison scale as the late aperture factors. Evaluate the early and late factors on those respective canonical paths/slopes and keep the remaining middle factors as real scalar values along the full word's reference. For apertures in the middle, likewise use their full reference scalar values. Include the two canonical pure phases of §1 in the endpoint vectors, with the remaining common unit constant in the full word scalar. Use fixed endpoint cutoffs covering the common support projections and supported in the common smaller domains (the first/last retained aperture itself forces vanishing outside those projections). This gives a deliberately factorized sampled matrix
+\[
+                         R_w^{\rm can}=\alpha_w u_l v_e^*   \tag{5}
+\]
+for each word; all finite-grid input/output representatives are original, and the complex conjugation convention in \(v_e\) is chosen to yield the canonical input phase in the matrix entries. The scalar includes the finite entry normalization \(N^{-1/2}\) and the reference middle mark and half-density factors. The rank-one endpoint vectors depend \textbf{only} on the first or last \(L\) symbols, never the intervening word. They need not be normalized yet; if they vanish the corresponding matrix is zero. Reference comparison (3) ensures that normalization of small endpoint amplitudes is never used in estimating the approximation itself.
+
+We detail the summed relative error rather than estimate each word separately. At early date \(j<\ell\), the change of local aperture value from the true full mixed trajectory to the canonical early one, and its first output-position derivative difference, is bounded by \(e_j=C(\theta^{L-1-j}+\theta^{n-j})\). At late date \(j>n-\ell\), the analogous bound is \(C(\theta^{j-(r-L)}+\theta^j)\). At middle dates, where it is replaced by the reference scalar, the bound is \(C(\theta^j+\theta^{n-j})\). In particular \(\sum_j e_j=O(\theta^{\ell-1})\), with constants uniform in the words. The same bounds apply to the changes in the logarithms of the respective horizontal factors by §1, so their total half-density ratio and its first output derivative differ from identity by \(O(\theta^{\ell-1})\). First output derivatives of the actual or modified aperture factors are bounded by \(v_j=C\theta^{n-j}\) in the retained late block and the full trajectory, zero for the canonical early and middle factors; for late canonical path derivatives use the one-sided estimate with its own final endpoint, which has the identical distance \(n-j\). Thus \(\sum_j v_j=O(1)\). Reference-dependent changes never require division by a vanishing aperture.
+
+At a fixed actual physical initial point along the full mixed trajectory, put \(g_{a,j}=\chi_a(x_j)+e_j\). The exact square partition gives \(\sum_a g_{a,j}^2\le1+C e_j\). Telescope the true product against its changed product, majorizing by \(\sum_j e_j\prod_{i\ne j}g_{a_i,i}\); its derivative is bounded by those terms and \(\sum_{j\ne k}e_jv_k\prod_{i\ne j,k}g_{a_i,i}\). Weighted Cauchy and the full alphabet sum give fixed bounds after any one or two omission dates, since \(\prod_i(1+Ce_i)\) is uniformly bounded. Exactly as in the lossless EB proof, combining with the relative half-density factor and the residual quantum phases (4) gives an aggregate squared error majorant, after dividing out the true half-density, of order
+\[
+        d_{L,n}^2,\qquad d_{L,n}=\theta^{\ell-1}+N\theta^{L-1}+N5.5^{-n}.  \tag{6}
+\]
+Both value and first output derivative have this bound: the pure original/canonical phase comparison is made after removing the canonical row and column phases, whose derivative discrepancy is the small quantity in (4), not the large original phase derivative. Endpoint cutoffs cause only fixed derivative costs. The summation is over all words compatible with the physical initial point, bounded by the unrestricted label sum. The exact reciprocal horizontal Jacobian converts each squared-error endpoint integral to the initial position integral; for each physical initial point and word there is at most one copy, and its actual torus trajectory is independent of the chosen reference. Applying the same sampled Sobolev inequality in the output coordinate, and summing the original input momentum columns, yields
+\[
+                     \sum_w\|L_w-R_w^{\rm can}\|_{\rm HS}^2
+                                       \le CN d_{L,n}^2.    \tag{7}
+\]
+Thus by choosing the fixed \(C_1\) sufficiently large and \(r>2L\), (7) can be made smaller than any prescribed fixed inverse power, e.g. \(N^{-10}\). In contrast the actual-to-leading aggregate WKB error is only \(O(r/\sqrt N)\) in HS stack norm; this is sufficient for the channel comparison, but we will compare the scalar weights in (5) to the \textbf{leading} matrices, not to the actual word norms, to obtain an absolutely small total weight error. This distinction avoids losing a factor \(\sqrt N\).
+
+\subsubsection{3. Exact limiting factorization of the endpoint weights by classical mixing}
+
+Normalize each nonzero endpoint vector in (5) to \(\widehat u_l,\widehat v_e\); choose arbitrary unit vectors for zero endpoint vectors. Let
+\[
+ W_{e,l}=\sum_{w:\,\text{prefix }e,\text{suffix }l}
+                         \|R_w^{\rm can}\|_{\rm HS}^2 .     \tag{8}
+\]
+Then the canonical rank-one channel, with no normalization needed on individual word scalars, is
+\[
+                 \Psi^{\rm can}(X)=\sum_{e,l}W_{e,l}
+                        \langle\widehat v_e,X\widehat v_e\rangle
+                            |\widehat u_l\rangle\langle\widehat u_l|.
+\]
+Weights of zero vectors are zero by definition. We next identify the entire matrix of weights in ordinary absolute \(\ell^1\) over prefix/suffix pairs, not just fixed test functions of the endpoint variables.
+
+The leading normalized matrix values give \(\|L_w\|_{\rm HS}^2=N^{-1}\sum_{i,j}|a_{w,0}(q_i,\eta_j)|^2\). The moving nuclear theorem's joint smooth compact endpoint symbol bounds, without the oscillatory phase, permit normalized double Riemann quadrature to any prescribed inverse power per word by high fixed Fourier order. The total number of full words is at most \(N^{C_*\log|\mathcal A|}\), still a fixed polynomial; choose the quadrature order sufficiently large once to make its total error arbitrarily small. For a feasible word change the endpoint output coordinate to its initial position through the positive horizontal Jacobian. The resulting exact continuous amplitude-square integral is
+\[
+                   N\int_{\mathbb T^2}\prod_{j=0}^{r-1}
+                                         \chi_{a_j}(F^j z)^2\,dz.  \tag{9}
+\]
+For any physical initial point satisfying all support values, the marked local deck transitions are uniquely determined, and its actual mixed endpoint lies in the single word chart; conversely nonzero mixed amplitude gives that same path. Thus change of variables counts the whole physical nonzero product exactly once. Impossible words have zero on both sides. The large-support-free auxiliary endpoint cutoffs preserve all nonzero values as before. In particular summing (9) over all labels yields exactly \(N\), by the square partition. Hence the aggregate squared norms of the leading matrices are \(N+o(1)\). Cauchy--Schwarz and (7) now give total weight error
+\[
+ \sum_w\left|\|R_w^{\rm can}\|_{\rm HS}^2-\|L_w\|_{\rm HS}^2\right|
+ \le\left(\sqrt{\sum_w\|R_w^{\rm can}\|_{\rm HS}^2}
+                 +\sqrt{\sum_w\|L_w\|_{\rm HS}^2}\right)
+                          \left(\sum_w\|R_w^{\rm can}-L_w\|_{\rm HS}^2\right)^{1/2}
+                                     =o(1),                 \tag{10}
+\]
+and smaller than a fixed inverse power if desired. This is why the classical weights are compared to principal WKB matrices with high-accuracy rank split; (6) of the EB theorem alone would not give (10) with the actual word matrices.
+
+For each prefix \(e=(a_0,\ldots,a_{L-1})\), put \(f_e(z)=\prod_{j=0}^{L-1}\chi_{a_j}(F^j z)^2\), and define \(g_l\) analogously from the suffix word, indexed from zero. Summing over the middle labels in (9) uses the \textbf{exact square partition}, yielding
+\[
+     W_{e,l} = N\int f_e(z)g_l(F^{r-L}z)\,dz+\text{errors},
+                    \qquad\sum_{e,l}|\text{errors}|=o(1).   \tag{11}
+\]
+The sum bounds follow from the preceding total quadrature and rank-weight comparison, even if an endpoint vector is zero. The functions \(f_e,g_l\) are smooth with their fixed Hölder norms at most \(C e^{C L}\) uniformly in the word, by the product rule and bounded smooth map derivatives, using \(0\le\chi_a^2\le1\). The actual invariant area has an exponential Hölder correlation bound from its fixed mixing Anosov Markov Gibbs transfer (the maintained actual weighted periodic/mixing framework), so
+\[
+ \left|\int f_e(z)g_l(F^{r-L}z)\,dz - \mu_e\mu_l\right|
+          \le C e^{-c(r-L)}e^{C L},\quad
+             \mu_e=\int f_e,\ \mu_l=\int g_l.             \tag{12}
+\]
+The number of prefix/suffix pairs is at most \(|\mathcal A|^{2L}\). Having fixed \(C_1\) large enough for (7), choose the total duration \(r=C_*\log N\) with \(C_*\) sufficiently large that the right side of (12) times \(N|\mathcal A|^{2L}\) is smaller than any desired fixed inverse power, while \(r>2L\). This is a fixed-symbol classical exponential mixing estimate with explicitly polynomial test-norm cost and a longer fixed logarithmic gap; it is not invoking Planck-scale mixing with a hidden uniform constant. Equations (11),(12) give the full endpoint weight factorization
+\[
+                   \sum_{e,l}|W_{e,l}-N\mu_e\mu_l|=O(N^{-2})  \tag{13}
+\]
+with ample freedom to increase the fixed constants. Notice \(\sum_e\mu_e=\sum_l\mu_l=1\) by the exact square partition. If a canonical endpoint vector is zero, its actual \(W\)-row or column is zero, so (13) also rigorously bounds the total classical mass attached to such arbitrarily assigned unit vectors; no division by a tiny weight or unsupported uniform relative estimate is used.
+
+\subsubsection{4. Replacement channel, exact bistochasticity, and the traceless gap}
+
+Use the aggregate actual principal WKB error of the lossless EB theorem, \(O(r/\sqrt N)\) in HS stack norm, and (7). The actual local-word Kraus operators and the canonical rank-one word matrices thus have both column and row differences of operator norm \(O(r/\sqrt N)\), with uniformly bounded row/column norms. The same explicit Stinespring telescope and tensor row/column Cauchy--Schwarz bounds in that theorem give
+\[
+   \|\Phi_{\rm loc}^r-\Psi^{\rm can}\|_\diamond+
+   \|\Phi_{\rm loc}^r-\Psi^{\rm can}\|_{\rm HS\to HS}
+                                 =O((\log N)/\sqrt N).
+\]
+The small exact bistochastic completion changes its logarithmic power by \(O(rh)\) in both norms. Define
+\[
+       E=N\sum_e\mu_e|\widehat v_e\rangle\langle\widehat v_e|,
+         \quad \rho=\sum_l\mu_l|\widehat u_l\rangle\langle\widehat u_l|,
+         \quad \mathcal T(X)=\operatorname{Tr}(EX)\rho.
+\]
+Here \(E\ge0,\rho\ge0,\operatorname{Tr}E=N,\operatorname{Tr}\rho=1\). The total endpoint-weight error (13) bounds both induced HS and diamond operator norm differences between \(\Psi^{\rm can}\) and \(\mathcal T\): each normalized measurement-and-preparation rank-one map has each of these norms exactly one. Consequently, writing \(\delta_N=O((\log N)/\sqrt N)\), the actual bistochastic \(\Phi_N^r\) is within \(\delta_N\) of this replacement map in both norms.
+
+Exact trace preservation, tested on arbitrary density matrices, gives \(\|E-I\|\le\delta_N\), since \(\operatorname{Tr}\mathcal T(X)=\operatorname{Tr}(EX)\). Exact unitality tested on \(I/N\) gives \(\|\rho-I/N\|_1\le\delta_N\), since \(\mathcal T(I/N)=\rho\). Thus the replacement map is within \(2\delta_N\) in diamond norm of exact depolarization by splitting the functional and output-state differences; this proves the first part of (1). The independent induced HS comparison supplies sharper Hilbert--Schmidt normalization than the trace-norm inequality alone: apply \(\Phi_N^r-\mathcal T\) to \(I/\sqrt N\), and its Hilbert--Schmidt adjoint to the same vector, using exact unitality and trace preservation. Since \(\mathcal T(I/\sqrt N)=\sqrt N\rho\) and \(\mathcal T^*(I/\sqrt N)=E/\sqrt N\),
+\[
+        \|\rho-I/N\|_{\rm HS}\le\delta_N/\sqrt N,
+               \qquad \|E-I\|_{\rm HS}\le\sqrt N\delta_N.
+\]
+For traceless inputs its induced HS norm is therefore at most
+\[
+           \|E-I\|_{\rm HS}\|\rho\|_{\rm HS}
+                  \le \delta_N(1+\delta_N)=O(\delta_N).
+\]
+The actual map preserves trace and identity exactly, hence its difference from \(\mathcal D_N\) vanishes on identity and is controlled on the orthogonal traceless subspace by this estimate plus \(\delta_N\). This proves the second claim of (1) at the same \(O((\log N)/\sqrt N)\) rate, without incorrectly using a dimension-free conversion from diamond to HS norm. Since \(\Phi_N\) commutes with \(\mathcal D_N\) by bistochasticity, repeated logarithmic blocks give arbitrary inverse polynomial power convergence on the entire traceless subspace, and the spectral radius on that subspace is bounded by the \(r\)-th root of the HS norm estimate, proving (2).
+
+The preserved scalar direction and the elimination of exceptional traceless directions are conclusions about the actual normalized measured collision channel. The unmeasured adjoint quantum map retains its invariant spectral-projector algebra and is not equal to this channel. A signed unmarked Heisenberg pair-sum or orbit-complement comparison would require additional work; no conclusion on \(V_N\), full Sine2 or implicit W6 coefficients is asserted.
+
+\noindent\textbf{BGS-TRACE-2335.} \BgsSource{mathematics/fixed-map/native_old_corrected_geometric_adjacency_scalar_pair_survival.md}{Proof source.}\par
+\subsection{Actual geometric-adjacency pair monitor: scalar survival and unchanged corrected distinct-orbit deletion}\label{dirac2335-0-actual-geometric-adjacency-pair-monitor-scalar-survival-and-unchanged-corrected-distinct-orbit-deletion}
+
+Work with the original literal physical map \(F\), \(U_N\), \(\tau=10^{-80}\), zero characteristic, \(N=41^n\), and the unchanged original TRACE-765 explicit corrected nuclear transfer \(E_N\) and its rooted scalar weights
+\[
+  \beta_{m,y}(N)=\frac{a_{m,y}(N)e^{B_{m,y}/N}}{\sqrt{|\det(I-DF^m(y))|}},
+  \qquad F^m y=y .
+\]
+This theorem controls a \textbf{geometric-compatible adjacency relation}, rather than equality of independent smooth aperture labels. Its auxiliary mark does not modify the TRACE-765 feedback or reset any fibre variable.
+
+Choose a fixed finite nonnegative Gevrey partition of unity \(\{\chi_i\}\) on the physical torus, with sufficiently small supports. As in the complete partition theorem, construct it by convolving fine interval partitions with fixed nonnegative normalized compact Gevrey kernels and taking products. Take the support sup diameters much smaller than the fixed ordinary Weyl chord radius \(\rho=1/1000\) in TRACE-1703, and define a symmetric adjacency relation \(i\sim j\) if their closed supports have physical torus sup distance at most a fixed small margin \(d_0>0\). Require that the margin plus twice the support diameter is less than \(\rho/2\), and also sufficiently small for the Bowen estimates in Section 5. All these geometric constants are fixed. In particular all overlapping supports are adjacent. Define the actual soft pair selector
+\[
+ K_r(y,z)=\prod_{\ell=0}^{r-1}
+ \left(\sum_{i\sim j}\chi_i(F^\ell y)\chi_j(F^\ell z)\right),
+ \qquad 0\le K_r\le1,\quad K_r(y,y)=1 .
+ \tag{1}
+\]
+It vanishes unless the two physical trajectories remain within a fixed small neighborhood of one another at the specified aligned dates. The exact equality on \(y=z\) holds despite overlap of the partition, unlike a same-label probability.
+
+\textbf{Theorem.} For any fixed \(0<A<B<\infty\), take
+\[
+                  r=\left\lceil C(\log N)^5\right\rceil
+\]
+with a sufficiently large fixed \(C\). Uniformly over integer \(AN\le m,n\le BN\), write \(p_k=\operatorname{Tr}U_N^k\) for integral \(k\) including \(p_0=N\). Then the unchanged corrected paired graph sum obeys
+\[
+ \boxed{\quad
+ \sum_{F^m y=y,\ F^n z=z}\beta_{m,y}(N)\overline{\beta_{n,z}(N)}\,K_r(y,z)
+ = \frac{p_{m-n}}N+O_{A,B}\!\left(\frac{(\log N)^5}{N}\right).
+ \quad}                                                        \tag{2}
+\]
+At equal clocks the complete signed subtotal with the same selector over \textbf{distinct geometric primitive orbits} (including arbitrary repeats of each actual geometric orbit as usual) is \(O_{A,B}((\log N)^5/N)\). Thus its normalized canonical clock sum is negligible also after the arithmetic sum over all relative rooted shifts. No assertion about a \textbf{union} of relative shifts is made, nor about the complete unmarked \(J_2\), radial bound, or BGS limit.
+
+The mechanism is a physical soft Weyl-chord contraction, followed by a summable inner-excursion Schur complement for the original uncorrected tensor lift. Instead of paying the full \(N^2\) dimension for an order-\(h\) vacuum comparison, that comparison is used at the level of a rank-one spectral contour. This permits \(r\) polylogarithmic beyond the short coefficient expansion.
+
+\subsubsection{1. Physical adjacency monitor: chord localization and scalar persistence}\label{dirac2335-0-physical-adjacency-monitor-chord-localization-and-scalar-persistence}
+
+Put \(A_i=\mathcal A_N(\chi_i)\), the actual coherent effects, so \(A_i\ge0\), \(\sum_i A_i=I\) exactly by the normalized tight frame. On the doubled Hilbert space, identified with ordinary Hilbert--Schmidt matrices by vectorization, set
+\[
+ M=\sum_{i\sim j} A_i\otimes\bar A_j,\qquad
+ Q=U_N\otimes\overline U_N,\qquad
+ I_0=I_N/\sqrt N,\qquad \Pi_{\rm sc}=|I_0\rangle\langle I_0|.
+\]
+Here \(Q\) is the original one-copy adjoint. Since all summands are positive and their full sum is the identity, \(0\le M\le I\).
+
+Let \(P\) be the actual orthogonal projection onto ordinary Weyl labels \(d\) with \(\operatorname{dist}_\infty(Jd/N,0)\le\rho\). The identity mode belongs to \(P\). The fixed-distance Gaussian coherent overlap on the finite torus (the ordinary AW localization used in TRACE-1431 and the direct damped one-body FUP theorem, adjacent/far support paragraph) gives, for fixed separated supports, an arbitrary inverse power bound on coherent overlaps and on the products of the associated effects. More concretely, in the normalized tight-frame integral/sum the two factors have the rank-one products \(|x\rangle\langle x|y\rangle\langle y|\). At any fixed positive distance between their centers \(|\langle x,y\rangle|=O_L(N^{-L})\) for every fixed \(L\), from the periodized Gaussian tail; the polynomial number or total weights of frame entries is harmless by increasing \(L\). The exact ordinary Weyl covariance translates a coherent center by \(Jd/N\). Thus in the ordinary HS unit vector \(W_d/\sqrt N\),
+\[
+ \left\langle W_d/\sqrt N,M W_d/\sqrt N\right\rangle
+   =N^{-1}\sum_{i\sim j}\operatorname{Tr}(W_d^* A_i W_d A_j)
+                          =O_L(N^{-L})\qquad (d\notin P).
+\]
+Indeed, for each adjacent pair every chord of the two supports has sup radius \(<\rho/2\), whereas the translated chord is outside \(\rho\); the separated-support overlap has a uniform positive margin. Summing the at most \(N^2\) positive diagonal terms and using \(M^2\le M\) gives \(\|(I-P)M\|_{\rm HS}^2\le\operatorname{Tr}((I-P)M)\), hence
+\[
+                         \|M-PMP\|=O_L(N^{-L}) .
+ \tag{3}
+\]
+All bounds here and below in operator norm are independent of using unnormalized or normalized HS on the one-copy operator space.
+
+The scalar is almost invariant for a separate, exact partition reason. In vectorized form
+\[
+ M I_0= N^{-1/2}\sum_{i\sim j} A_i A_j
+       = I_0-N^{-1/2}\sum_{i\not\sim j} A_i A_j .
+\]
+Nonadjacent supports have a fixed positive distance \(>d_0\), and the same ordinary coherent product bound gives
+\[
+                         \|M I_0-I_0\|=O_L(N^{-L}) .
+ \tag{4}
+\]
+Define \(P_\perp=(I-\Pi_{\rm sc})P\), \(M_\perp=P_\perp M P_\perp\). From (3)--(4) and selfadjointness of \(M\),
+\[
+ \widetilde M=\Pi_{\rm sc}+M_\perp,\qquad
+ 0\le M_\perp\le P_\perp,\qquad
+             \|M-\widetilde M\|=O_L(N^{-L}).
+ \tag{5}
+\]
+No projection monotonicity of chronological products is being assumed.
+
+\subsubsection{2. Soft traceless power decay from the exact hard Weyl tube theorem}\label{dirac2335-0-soft-traceless-power-decay-from-the-exact-hard-weyl-tube-theorem}
+
+Let \(Q_\perp\) denote the literal adjoint restricted to the traceless space, and put \(V=M_\perp Q_\perp\). TRACE-1703, on the fixed zero-centered Weyl tube and its actual traceless orthogonal mask \(P_\perp\), gives a hard block length \(L_N=\lceil C_1(\log N)^2\rceil\) with
+\[
+                 \|(P_\perp Q_\perp)^{L_N}P_\perp\|\le1/4 .
+\]
+Here and in this paragraph all operators act on actual traceless matrices; the starting vector may be taken in \(P_\perp\).
+
+For such unit initial \(f_0\), write the soft trajectory \(f_j=V^j f_0\), and the hard one \(g_j=(P_\perp Q_\perp)^j f_0\). Since \(0\le M_\perp\le P_\perp\), with \(M_\perp\) supported on that projection, functional calculus on its range gives
+\[
+ (P_\perp-M_\perp)^2\le P_\perp-M_\perp^2\le I-M_\perp^2 .
+\]
+Consequently telescoping the step differences and Cauchy--Schwarz give
+\[
+ \|f_{L_N}-g_{L_N}\|
+ \le\sum_{j=0}^{L_N-1}\|(P_\perp-M_\perp)Q_\perp f_j\|
+ \le\sqrt{L_N(1-\|f_{L_N}\|^2)}.
+\]
+If \(\|f_{L_N}\|\ge3/4\), the left side is at least \(1/2\), so the squared loss is at least \(1/(4L_N)\). Otherwise the same lower loss bound is immediate. One initial soft step projects into \(P_\perp\); multiplying complete blocks and residual contractions yields
+\[
+                      \|V^s\|\le C e^{-c s/(\log N)^4}.    \tag{6}
+\]
+This deliberately conservative estimate uses only the finished hard theorem, not an extrapolation of its proof to a softer monitor.
+
+Since \(\widetilde M Q=\Pi_{\rm sc}\oplus V=:G\), the physical adjacency operator \(M Q\) differs from this block operator by \(O_L(N^{-L})\). Both are contractions. For all \(m,n\ge r\), telescoping \(r\) factors gives the exact physical marked trace law
+\[
+ \operatorname{Tr}\!\left[(MQ)^r
+           (U_N^{m-r}\otimes\overline U_N^{\,n-r})\right]
+       =p_{m-n}/N+O_D(N^{-D})                              \tag{7}
+\]
+when \(r=C_D(\log N)^5+O(1)\), by (6) and sufficiently high powers in (5). Indeed the doubled trace dimension is \(N^2\), the unmarked returns are unitary, and
+\(\langle I_0,(U^{m-r}\otimes\bar U^{n-r})I_0\rangle=p_{m-n}/N\).
+
+\subsubsection{3. Original uncorrected lifted tensor: summable inner excursion reduction}\label{dirac2335-0-original-uncorrected-lifted-tensor-summable-inner-excursion-reduction}
+
+Use the original, \textbf{unscaled and uncorrected-mark} construction of the direct smooth logarithmic-run theorem on TRACE-765: intermediate \(\chi_{i,N}\) are the Gevrey Fourier truncations at \(|d|_\infty\le N^2\), the mark is exact base multiplication \(M_{\chi_{i,N}}\) acting as identity on the fibre, and \(T_i=M_{\chi_{i,N}}E_N\). Here \(\mathcal Q\) below denotes the complementary projector on the doubled \emph{lift}, not the physical adjoint \(Q\) of Section 1. Set the actual nuclear tensor operator
+\[
+ \mathcal S_N=\sum_{i\sim j}T_i\otimes\overline{T_j}.
+\]
+The following finite-order properties are exactly those of the original uncorrected smooth-run proof, applied to this fixed local Gevrey family before any long power, and to its finite tensor sum. We spell out how they yield a long-polylogarithmic spectral conclusion without evaluating an arbitrary-degree growing word.
+
+Write \(h=N^{-1}\), \(\epsilon=\sqrt h\), and \(\mathcal S(\zeta)\) for the degree-one coefficient polynomial of the tensor mark (bar on coefficients only), with \(\|\mathcal S_N-\mathcal S(\epsilon)\|=O(h)\). Let \(\Pi(\zeta)\) be the product of the original unmarked analytic annular projectors and their coefficient conjugates; the actual one is \(\Pi\), and \(\|\Pi-\Pi(\epsilon)\|=O(h)\). Write \(\mathcal Q(\zeta)=I-\Pi(\zeta)\), \(\mathcal Q=I-\Pi\). Use the bare-adapted equivalent norm of the original lift theorem. Its double vacuum complement has bare contraction at most .3. At degree zero the physical guiding matrix is
+\[
+ M^{W}_N Q=\left(\sum_{i\sim j} B_{i,N}\otimes\overline{B_{j,N}}\right)Q,\qquad
+ B_{i,N}=\sum_{|d|_\infty\le N^2}\widehat\chi_i(d)W_d,
+\]
+tensored with the bare double contraction, up to the same fixed extremely small literal kick perturbation. In fact the degree-zero sum factors exactly as the common guiding matrix \(M_N^W\) (tensored with the fibre identity) times the common zero-degree double unmarked step; its tiny bare-comparison error is thus controlled by \(\|M_N^W\|\), not by the number or individual symbol norms of the pairs. The exact finite original AW/Weyl fixed-symbol comparison gives \(B_{i,N}=A_i+O(h)\); hence \(M^{W}_N=M+O(h)\), and its guiding norm is at most \(1+O(h)\). All polynomial coefficients have uniformly bounded norms by the original real Fourier displacement Taylor estimate and the fixed Gevrey moment bounds, for the finitely many labels of this partition. Thus on a sufficiently small fixed complex coefficient disk \(|\zeta|\le\zeta_0\), and for the actual operators,
+\[
+ \|\mathcal S(\zeta)\|,\|\mathcal S_N\|\le1+\gamma,\quad \gamma=.001,\qquad
+ \|\mathcal Q(\zeta)\mathcal S(\zeta)\mathcal Q(\zeta)\|,
+ \|\mathcal Q\mathcal S_N\mathcal Q\|\le q_0<1/2 .
+ \tag{8}
+\]
+The latter is the original bare-complement norm perturbation argument: \(\Pi(\zeta)\) is uniformly close to the bare double vacuum, each \(M^{W}_N\) has guiding norm \(1+O(h)\), and the bare complement has norm .3. No gap for the full marked operator is used.
+
+Use the uniformly conditioned outer identification \(\Phi(\zeta)=C|_{\operatorname{ran}\Pi(\zeta)}\) to the physical doubled space and its inverse \(J(\zeta)=\Pi(\zeta)J[C\Pi(\zeta)J]^{-1}\) with original bare vacuum maps. These maps are analytic in \(\zeta\); the actual ones \(\Phi,J_\Pi\) differ from their values at \(\epsilon\) by \(O(h)\). For every fixed \(k\ge0\) the normalized outer moment
+\[
+ M_k(\zeta)=\Phi(\zeta)\Pi(\zeta)\mathcal S(\zeta)^k
+                     \Pi(\zeta)J(\zeta)
+            =(M^{W}_NQ)^k+O(\zeta^2)
+ \tag{9}
+\]
+holds coefficientwise through degree one. Indeed expand the finite sums of adjacent pairs and the ordinary Fourier labels. The coefficient-zero central guiding vacuum identity is the original TRACE-766 identity on each copy with its outer contours, with the bare transverse factors; the first coefficient is odd under simultaneous transverse parity on the two copies and vanishes. The identification normalization \(C\Pi(\zeta)J=I+O(\zeta^2)\) follows from the same degree-zero and parity identities. This is a fixed-degree identity, not a long-time bound.
+
+Define the primitive inner excursion as a matrix on the fixed physical doubled space:
+\[
+ X_k(\zeta)=
+ \Phi(\zeta)\Pi(\zeta)\mathcal S(\zeta)\mathcal Q(\zeta)
+      (\mathcal Q(\zeta)\mathcal S(\zeta)\mathcal Q(\zeta))^k
+      \mathcal Q(\zeta)\mathcal S(\zeta)\Pi(\zeta)J(\zeta),
+       \quad k\ge0.
+\]
+These functions are analytic and have norm \(\le C q_0^k\) on the fixed disk, by (8). Crucially their constant \textbf{and first-order} coefficients vanish. To see it, use the exact finite formal first-return identity in an auxiliary power series variable \(u\),
+\[
+ \sum_{j\ge0}u^j M_j(\zeta)=
+       \left[I-uM_1(\zeta)-u^2\sum_{k\ge0}u^k X_k(\zeta)\right]^{-1}.
+\]
+This is the outer block of \((I-u\mathcal S)^{-1}\) expanded by the ordinary \(2\times2\) Schur complement; alternatively obtain it by grouping finite products at their first return to \(\Pi\). Reduce coefficientwise modulo \(\zeta^2\). Equation (9) makes the left side the geometric series of \(M_N^W Q\), so every coefficient of the excursion series vanishes modulo \(\zeta^2\). This proves the claimed cancellation for every fixed \(k\) without growing-word estimates. Cauchy's bound on the same fixed disk now gives an all-\(k\) summable estimate \(\|X_k(\epsilon)\|\le C h q_0^k\).
+
+Replacing the polynomial operators and projections by the actual ones costs \(O(h)\) per outside factor. On the inner power, telescope the \(O(h)\) difference between the two inner compressions, each with norm at most a fixed \(q_1<1/2\) (increase \(q_0\) harmlessly); it costs \(C h k q_1^{k-1}\) for \(k\ge1\). Thus the actual identified excursions obey
+\[
+ \|X_k^{\rm act}\|\le C h (k+1)q_1^{\max(k-1,0)},\qquad k\ge0.
+ \tag{10}
+\]
+This summability, not an \(N^2h\) error times a long trace, is the operative gain.
+
+For the complex spectral parameter \(|\zeta_s|\ge .8\) let \(L(\zeta_s)\) be the actual outer Schur complement of \(\zeta_s-\mathcal S_N\) in the original outer decomposition, identified by \(\Phi\). (The subscript distinguishes spectral variable from the earlier expansion variable.) Since \(\|\mathcal Q\mathcal S_N\mathcal Q\|\le q_1\), the inner inverse is bounded, and
+\[
+ L(\zeta_s)=\zeta_s I-M_1^{\rm act}
+             -\sum_{k\ge0}\zeta_s^{-k-1} X_k^{\rm act}.
+\]
+Equation (9) at one step, parity Cauchy, and fixed-symbol Weyl/AW comparison give \(M_1^{\rm act}=MQ+O(h)\). Equations (5),(10) consequently yield
+\[
+           L(\zeta_s)=\zeta_s I-G+O(h),\qquad |\zeta_s|\ge.8 .
+ \tag{11}
+\]
+The error is analytic in that domain and uniform in operator norm; the rank of the physical block is \(N^2\). This is an effective \emph{spectral-parameter} transfer for the old uncorrected marks, not the degree-three branch alteration.
+
+\subsubsection{4. Scalar rank-one selection on the lifted operator and old graph trace}\label{dirac2335-0-scalar-rank-one-selection-on-the-lifted-operator-and-old-graph-trace}
+
+From (6), \(G=\Pi_{\rm sc}\oplus V\) has resolvent on the complementary scalar-free block bounded by \(C(\log N)^4\) for \(|\zeta_s|\ge1-c_2/(\log N)^4\), with sufficiently small fixed \(c_2>0\): sum the exponential power series of \(V\). Put \(\rho_N=1-c_2/(\log N)^4\). On \(|\zeta_s|=\rho_N\) the same bound holds for the full \(G\). On the circle \(|\zeta_s-1|=K h\), the scalar resolvent is at most \(1/(K h)\), the complementary bound is \(C(\log N)^4\), and \(K\) can be taken sufficiently large compared with the norm constant in (11). The \(O(h)\) perturbation in (11) thus admits Neumann inversion on both circles for large \(N\), and also on \(|\zeta_s|=2\).
+
+The trace-class determinant factorization by the inner Schur complement makes the finite determinant of \(L(\zeta_s)\), with inner inverse analytic on \(|\zeta_s|>.8\), count exactly the exterior eigenvalues of \(\mathcal S_N\) with algebraic multiplicity. Indeed \(\det(I-\mathcal S_N/\zeta_s)\) is the product of the nonvanishing inner determinant and \(\det(L(\zeta_s)/\zeta_s)\) there. Homotope the finite effective determinant in (11) to that for \(G\), keeping the two annular boundaries \(|\zeta_s|=\rho_N,2\) and the circle around 1 nonzero by the preceding resolvent estimates. The determinant winding counts then show exactly one eigenvalue \(\lambda_*\) outside \(|\zeta_s|=\rho_N\), and it lies in \(|\lambda_*-1|\le K h\) with algebraic multiplicity one. No exterior spectrum lies beyond 2 since \(\|\mathcal S_N\|\le1+\gamma\).
+
+The full block inverse formula, (8) and the bounded outside factors imply
+\[
+       \sup_{|\zeta_s|=\rho_N}\|(\zeta_s-\mathcal S_N)^{-1}\|
+                    \le C(\log N)^4 .
+\]
+Let \(P_*\) be the Riesz projection of \(\lambda_*\). For this projection use the larger circle \(|\zeta_s-1|=c_2/(4(\log N)^4)\), still outside the inner disk and enclosing only \(\lambda_*\). The full resolvent on it is \(O((\log N)^4)\) by the same reasoning, so \(\|P_*\|\le C\) from its contour length. The outer compression of the full resolvent is exactly \(L(\zeta_s)^{-1}\). The resolvent difference identity and (11) give a difference from \((\zeta_s-G)^{-1}\) of \(O(h(\log N)^8)\) on that larger circle. Integration thus proves
+\[
+   \left\|\Phi\Pi P_*\Pi J_\Pi-\Pi_{\rm sc}\right\|
+             =O(h(\log N)^4).
+ \tag{12}
+\]
+Both matrices have rank at most one, so the trace norm of their difference has the same order. The inner contour power integral gives
+\[
+ \|\mathcal S_N^r(I-P_*)\|\le C(\log N)^4\rho_N^{r+1},
+   \qquad \mathcal S_N^r P_*=\lambda_*^rP_*,\qquad
+ \lambda_*^r=1+O(h r)                                     \tag{13}
+\]
+at the stated \(r=C(\log N)^5+O(1)\).
+
+Let \(\mathcal R=E_N^{m-r}\otimes\bar E_N^{n-r}\). At the proportional clocks of the theorem, \(\|\mathcal R\|\le C\), \(\|\mathcal R\|_1\le CN^2\), by the original outer norm approximation \(S_o=U_N+O(N^{-2})\) in its fixed-conditioned identification and inner fixed-contour decay. Here \(m-r,n-r\) are still proportional to \(N\). The unmarked return is exactly block-diagonal with respect to the four original band sectors, and its non-double-outer trace norm is exponentially small. In the outer sector the return differs from \(U_N^{m-r}\otimes\bar U_N^{n-r}\) by \(O(N^{-1})\) in operator norm, by the elementary power telescope. Therefore (12), the rank-one trace norm bound, and the same physical scalar pairing as in (7) yield
+\[
+                 \operatorname{Tr}(P_*\mathcal R)
+                    =p_{m-n}/N+O(h(\log N)^4).
+\]
+Equations (13) and excessive choice of the fixed duration constant make the remaining trace \(O(N^{-D})\) for any prescribed fixed \(D\); hence
+\[
+ \operatorname{Tr}(\mathcal S_N^r\mathcal R)
+                 =p_{m-n}/N+O(h(\log N)^5).
+ \tag{14}
+\]
+
+Finally the original unchanged base multiplication mark gives the exact paired flat graph trace with independent Fourier branches and original rooted weights on each shore, with the unsimplified vertical determinant and the intermediate \(\chi_{i,N}\). This is the same fixed-\(N\) heat trace argument as the original signed smooth-run theorem, on each copy. Expanding the fixed-length adjacency sequences costs \(\exp(O(r))=\exp(O((\log N)^5))\) word pairs and Fourier-Wiener factors, subexponential in \(N\). To simplify the vertical determinant, take the signed sum on one shore first: its absolute discarded error is \(O(.54^m)\) times at most subexponential factors as in the original theorem. The other shore's signed word trace is at most \(CN C_3^r\) by its bounded one-step operators and nuclear unmarked return, and its own simplified value has the same bound after its own exponential error. Thus one never multiplies a one-shore simplification error by an unsigned exponential orbit count from the other shore. The complete simplification error remains exponentially small. Removing the intermediate cutoff from the pair selector costs uniformly \(C r e^{-cN^{9/5}}(1+C e^{-cN^{9/5}})^r\), because the untruncated one-date selector is between 0 and 1 and the family is fixed; multiplied even by the full absolute double-root sum \(C_4^{m+n}\) it remains superexponential. This proves (2) for the unchanged explicit corrected scalar weights and true smooth selector (1).
+
+\subsubsection{5. Same-geometric different-root shifts are negligible at these aligned durations}\label{dirac2335-0-same-geometric-different-root-shifts-are-negligible-at-these-aligned-durations}
+
+At equal clocks the exactly identical rooted pairs have \(K_r(y,y)=1\) and positive total \[\sum_{F^m y=y}|\beta_{m,y}|^2=1+O(e^{-c m})\] by the pressure-zero periodic equidistribution for area and the original stationary denominator. In fact the feedback is imaginary on the real slice, so the squared magnitude is exactly the classical inverse determinant. We must also control \textbf{different rooted points of the same geometric orbit}, including repeated primitives, before calling the remaining aligned subtotal distinct-geometric.
+
+Write \(d\) for a shift \(1\le d<m\), and consider the weighted positive sum of rooted points satisfying
+\[
+       \operatorname{dist}_\infty(F^\ell y,F^{\ell+d}y)<\delta_*,
+                    \quad 0\le\ell<r,                         \tag{15}
+\]
+where \(\delta_*\) is the fixed maximum adjacency support distance in (1). Its weight is \(|\beta_{m,y}|^2\). We choose all supports and margin small enough for the following fixed Gibbs radii. By exchanging the two roots and cyclically shifting the fixed-point set, reduce to \(d\le m/2\). The product selector is at most this event's indicator. We show a uniform bound \(Ce^{-c r}\) for each shifted weighted sum.
+
+Use the genuine pressure-zero area equilibrium measure with potential \(-\phi\), \(\phi\ge\log5\) in the fixed adapted metric. Its fixed sufficiently small Bowen balls have two-sided Gibbs estimates \(C^{-1}e^{-S_k\phi(x)}\le \operatorname{area}(B_k(x,\epsilon_*))\le C e^{-S_k\phi(x)}\), where \(B_k\) denotes sup-distance closeness for \(k\) successive iterates. Choose a sufficiently small fixed radius \(\epsilon_*\) also below half the expansivity threshold. The \(m\)-Bowen balls around distinct \(m\)-periodic rooted points are disjoint: otherwise the two roots stay close for one entire period, and hence for all times by periodicity, contradicting expansivity. Their masses are comparable to the true positive weights \(1/|\det(I-DF^m)|\). Since \(d+r<m\) eventually here, the event (15) persists with radius \(\delta_*+2\epsilon_*\) on each attached \(m\)-Bowen ball. Thus its positive periodic sum is bounded by a fixed multiple of the corresponding enlarged classical area probability. This uses all roots directly, even repetitions, without identifying periodic coding multiplicities.
+
+For \(d\ge\lfloor r/2\rfloor\), let \(k=\lfloor r/2\rfloor\); the two length-\(k\) comparison blocks at 0 and \(d\) are disjoint. Choose a fixed Markov partition with rectangle diameter \(\kappa\) small relative to the Gibbs radius margin, and its usual Hölder Gibbs coding of area. At a fixed length-\(d\) prefix, the first \(k\) positions determine a reference length-\(k\) orbit within \(\kappa\) of every possible realization at these dates. The matching future block must belong to a Bowen ball around that reference of radius \(\delta_*+2\epsilon_*+\kappa\). Enlarge to the union of length-\(k\) symbolic cylinders whose images intersect this ball; all their images stay in its radius-\(\kappa\) enlargement. For the stationary Gibbs measure on the coding, the uniform conditional bound
+\(\nu([vu])\le C\nu([v])\nu([u])\) for an admissible concatenation follows by multiplying its two Gibbs cylinder weights and using bounded distortion of the potential. Hence conditional on any prefix \(v\), the probability of this union is at most \(C\) times its unconditional mass, itself bounded by the enlarged physical Gibbs Bowen ball. It is at most \(Ce^{-k\log5}\). Summing over the length-\(d\) prefixes gives the same uniform exponential bound in \(r\). No mixing estimate at a growing cylinder norm is used.
+
+For \(1\le d<\lfloor r/2\rfloor\), use the actual structural conjugacy \(H\) to the linear cat \(L\), both \(H\) and its inverse Hölder and the fixed sup perturbation \(\|H-\mathrm{id}\|\le100\tau\). For the enlarged event (15), the two successive linear orbit differences have small centered lifts, with no modular wrap since \(\|L\|_\infty=7\) and the fixed radius was chosen sufficiently small. Hence along the length-\(r\) segment the difference vectors obey the exact linear recursion. Their stable and unstable components, bounded respectively from the initial and final dates, give distance at index \(j\) bounded by
+\[
+ C(\delta_*+2\epsilon_*+200\tau)
+          \big(\lambda^{-j}+\lambda^{-(r-1-j)}\big).
+\]
+In physical coordinates the inverse Hölder conjugacy therefore gives \(\operatorname{dist}(F^j y,F^{j+d}y)\le C_5(e^{-c_5 j}+e^{-c_5(r-1-j)})\). Choose a fixed integer \(L_*\) sufficiently large for the small Bowen-radius margins. Discard \(L_*\) dates at both ends. For every \(0\le j<r-2L_*\), write \(j=ud+v\), \(0\le v<d\), and telescope the successive \(d\)-spaced distances. Their sum over the middle segment is at most \(C_6 e^{-c_5 L_*}\), since even the sum over all middle date indices of the two exponentials has that bound. Thus the middle segment stays uniformly close to repetitions of its first \(d\) dates, and its initial \(d\)-return distance is also this small.
+
+For definiteness the short-cycle closing here follows directly from the same linear conjugacy. If \(z=F^{L_*}y\), choose the centered error of \(LH(z)\) iterated \(d\) times minus \(H(z)\), and the nearest integer vector, to solve \((L^d-I)z_*=k\) for an exact \(d\)-periodic linear point close to \(H(z)\). More explicitly choose a lift \(w=H(z)\), the integer \(k\) nearest \((L^d-I)w\), and \(w_*=(L^d-I)^{-1}k\). The operator norms \(\|L^j(L^d-I)^{-1}\|\), \(0\le j<d\), are uniformly bounded in \(d,j\), by stable and unstable diagonalization. So its first \(d\) dates shadow those of \(w\) uniformly as closely as desired by increasing \(L_*\), using Hölder continuity of \(H\) and \(H^{-1}\). The resulting actual \(d\)-periodic point \(H^{-1}(w_*\bmod1)\) shadows the entire middle segment because that segment is close to repetitions of its first \(d\) dates and the periodic point repeats exactly.
+
+By stationarity, this event is contained, after the fixed \(L_*\)-shift, in the union of small Bowen balls of length \(r-2L_*\) about actual \(d\)-periodic points. Their count is at most \(C\lambda_{\rm bare}^d\), and the Gibbs upper bound per ball is \(C e^{-(r-2L_*)\log5}\). Since \(d<r/2\) and \(\tfrac12\log\lambda_{\rm bare}<\log5\), the total probability is \(Ce^{-c r}\). This proves the claimed bound in both shift ranges, with constants uniform over \(d,m\). It also includes exact short periodic returns, which have exponentially small total weighted mass here.
+
+For any same-geometric pair of distinct rooted points there exists at least one shift \(1\le d<m\) joining them. Their product magnitude equals \(|\beta_{m,y}|^2\) by cyclic invariance of the unmarked weights. Hence the absolute sum of such terms with selector \(K_r\) is at most \(C m e^{-c r}\) by the preceding argument. Repeated geometric orbits are overcounted by this bound, harmlessly; the identical roots were separated above. Subtracting these two same-geometric contributions from (2) at \(m=n\) gives the distinct-geometric aligned signed subtotal \(O((\log N)^5/N)\) at each proportional clock.
+
+For each fixed relative shifted alignment \(K_r(y,F^j z)\), the same distinct-geometric subtotal is equal by cyclic reindexing at equal clocks. Thus the arithmetic sum of the \(m\) shifted selectors costs at most \(C(\log N)^5\) per clock and \(O((\log N)^5/N)=o(1)\) in the normalized canonical clock sum. This is not a union bound on signed root weights: pairs with several compatible relative shifts can be counted several times. No complete unmatched pair value or microscopic limit is inferred.
+
+\endgroup

@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "2a5afcba73a51ac54a2cdf485083d623fa8af674",
+  "source_blob_sha": "079b90d0fc7621b6b8ba5ffc20ecd6bf88215733",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -90546,6 +90546,265 @@
       ],
       "formalization": [
         "formalization/Bgs/NativeExactGradedTraceSimplifiedCorrectedWeightsFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2329",
+      "title": "Global all-cyclic aligned synchronized pair automaton with exact doubled Planck determinant",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For equal physical clocks and a fixed relative alignment, entire smooth categorical equality-run union has arbitrary signed suppression by actual full-language word-column bounds and a doubled memory automaton. Exact Fredholm safe factorization and Planck-disk determinant ratio control the complete aligned union without entropy restriction; conditional signed one-side graph simplification avoids products of unsigned exponential masses, and same-geometry avoidance yields distinct-geometric scope. No unrestricted all-relative union or full BGS.",
+      "evidence": [
+        "evidence/research/dirac_2329_2334_20261229/MANIFEST.json",
+        "evidence/research/dirac_2329_2334_20261229/finite_replay.json",
+        "evidence/research/dirac_2329_2334_20261229/README.md",
+        "evidence/research/dirac_2329_2334_20261229/audits/2329/independent_synchronized_aligned_pair_automaton_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_synchronized_aligned_pair_automaton.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSynchronizedAlignedPairAutomatonFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2330",
+      "title": "Actual all-relative-alignment full marker-language distinct pair signed deletion with one occurrence each",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For fixed plateau-capable Gevrey categorical family and arbitrary marker-first length-r words with no later marker, actual complete word-column decay bounds the sum of squared Hilbert-Schmidt norms of all marked word operators by arbitrary inverse power. Exact compatible nonoverlapping pair union over all pattern types and all relative starts now requires only one common occurrence per side, without entropy or repeated-count threshold. Nuclear/dual-HS factor accounting includes tiled clocks; safe conditional one-side signed graph correction and actual positive marker avoidance remove same geometry at any comparable clocks. Unchanged explicit TRACE765 corrected weight, not arbitrary nonmarker shared track or full J2.",
+      "evidence": [
+        "evidence/research/dirac_2329_2334_20261229/MANIFEST.json",
+        "evidence/research/dirac_2329_2334_20261229/finite_replay.json",
+        "evidence/research/dirac_2329_2334_20261229/README.md",
+        "evidence/research/dirac_2329_2334_20261229/audits/2330/independent_all_alignments_full_marker_language_distinct_pair_deletion_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_all_alignments_full_marker_language_distinct_pair_deletion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAllAlignmentsFullMarkerLanguageDistinctPairDeletionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2331",
+      "title": "Exact graded Fredholm determinants and paired finite automata for explicit corrected orbit weights",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Finite alternating trace sectors of the exact explicit TRACE765 simplified weight give exact meromorphic Fredholm products, with N near-unit outer zeros and zero-free inner/nontrivial factor in a fixed disk. Any finite pair automaton with elementary smooth product labels has exact paired cyclic path trace as a finite graded sum and corresponding alternating Fredholm determinant product; directional row-column budgets are applied to elementary labels or their actual step bounds. No uncontrolled determinant approximation, no implicit W6 or native exact primitive identity, and no spectral universality inferred.",
+      "evidence": [
+        "evidence/research/dirac_2329_2334_20261229/MANIFEST.json",
+        "evidence/research/dirac_2329_2334_20261229/finite_replay.json",
+        "evidence/research/dirac_2329_2334_20261229/README.md",
+        "evidence/research/dirac_2329_2334_20261229/audits/2331/independent_graded_fredholm_determinants_and_paired_automata_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_graded_fredholm_determinants_and_paired_automata.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGradedFredholmDeterminantsPairedAutomataFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2332",
+      "title": "Actual full partition sparse near-Hamming pair deletion and necessary far-label Abel interference",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For a full smooth local partition of unity with open square loss, coherent aperture effects sum exactly to identity, giving exact unmarked physical word sum. Sparse word relations including positive-fraction small Hamming radius have negligible full physical paired Abel contribution by aggregate nuclear cap and bounded-degree Schur test. Low clocks are negligible by actual preserved prefix; universal clock Abel floor forces the entire far-label coherent sum to carry positive order-one actual Abel mass, with a diverging coherence-vs-diagonal Gram ratio. Corrected branch canonical near/far transfer follows binary masks and degree-three Cauchy. Far labels need not be distinct geometric orbits, and no exact full native Abel value or BGS conclusion.",
+      "evidence": [
+        "evidence/research/dirac_2329_2334_20261229/MANIFEST.json",
+        "evidence/research/dirac_2329_2334_20261229/finite_replay.json",
+        "evidence/research/dirac_2329_2334_20261229/README.md",
+        "evidence/research/dirac_2329_2334_20261229/audits/2332/independent_full_partition_near_hamming_far_abel_interference_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_full_partition_near_hamming_far_abel_interference.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFullPartitionNearHammingFarAbelFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2333",
+      "title": "Actual lossless normalized collision channel approximates entanglement breaking at logarithmic time",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For fixed small square-normalized Gevrey partition of unity and exact coherent aperture effects, add the positive completion effect for an exactly bistochastic measured collision channel. On the literal native map uniform aggregate Sobolev transport over the complete word alphabet and two-ended endpoint split yield rank-one Kraus approximation with summed Hilbert-Schmidt error O(log N/sqrt N), without individual word-count loss. Exact normalized entanglement-breaking channel lies within O(log N/sqrt N) in diamond and HS norm; Choi purity at most N gives O(N) fixed-threshold singular directions. This is measured dynamics, not unmeasured BGS.",
+      "evidence": [
+        "evidence/research/dirac_2329_2334_20261229/MANIFEST.json",
+        "evidence/research/dirac_2329_2334_20261229/finite_replay.json",
+        "evidence/research/dirac_2329_2334_20261229/README.md",
+        "evidence/research/dirac_2329_2334_20261229/audits/2333/independent_lossless_collision_approximate_entanglement_breaking_log_time_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_lossless_collision_approximate_entanglement_breaking_log_time.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeLosslessCollisionApproximateEntanglementBreakingLogTimeFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2334",
+      "title": "Actual lossless measured collision channel uniformly depolarizes at logarithmic time in diamond and traceless HS norm",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the exactly bistochastic actual lossless measured collision channel, canonical prefix/suffix endpoint rank-one factors and uniform aggregate leading-symbol quadrature give absolute total weight error o(1) from classical square-partition probabilities. Exponential area mixing in a sufficiently long logarithmic middle gap factorizes prefix/suffix masses, yielding a replacement channel. Bistochastic normalization in diamond and HS gives O(log N/sqrt N) actual full depolarization in both norms, and a fixed spectral radius gap on the whole traceless complement, no exceptional directions. Scalar is exactly fixed; this is a measured-channel theorem for stated analytic class, not an implication for the unmeasured spectrum/BGS.",
+      "evidence": [
+        "evidence/research/dirac_2329_2334_20261229/MANIFEST.json",
+        "evidence/research/dirac_2329_2334_20261229/finite_replay.json",
+        "evidence/research/dirac_2329_2334_20261229/README.md",
+        "evidence/research/dirac_2329_2334_20261229/audits/2334/independent_lossless_collision_uniform_traceless_gap_endpoint_mixing_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_lossless_collision_uniform_traceless_gap_endpoint_mixing.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeLosslessCollisionUniformTracelessGapEndpointMixingFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2335",
+      "title": "Actual old corrected geometric adjacency pair scalar survival and distinct-geometric aligned cancellation",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Use a full tiny-support smooth coherent partition and all support-neighbor labels to make the actual positive paired chord monitor near-scalar invariant and supported in the true soft Weyl chord tube. Actual hard tube escape gives traceless soft monitor decay on polylogarithmic scales; degree-one exact outer parity and summable inner excursion Feshbach transfer isolate one original corrected lifted scalar and bound all remaining spectrum, preserving unchanged explicit TRACE765 graph weights. At fixed r=C log^5 N and comparable Heisenberg m,n the signed aligned adjacent pair sum is p_(m-n)/N+O(log^5 N/N); at equal clocks identical-root pressure-zero mass is 1+o(1), same-geometric different-root shifts negligible by actual overlap/disjoint Gibbs-Bowen estimates, hence distinct-geometric aligned subtotal o(1). Arithmetic sum of relative shifts canonical o(1), not nonlinear union. No unrestricted J2 or implicit W6/actual primitive identity.",
+      "evidence": [
+        "evidence/research/dirac_2329_2334_20261229/MANIFEST.json",
+        "evidence/research/dirac_2329_2334_20261229/finite_replay.json",
+        "evidence/research/dirac_2329_2334_20261229/README.md",
+        "evidence/research/dirac_2329_2334_20261229/audits/2335/independent_old_corrected_geometric_adjacency_scalar_pair_survival_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_old_corrected_geometric_adjacency_scalar_pair_survival.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeOldCorrectedGeometricAdjacencyScalarPairFinite.lean"
       ],
       "receipt_counts": {
         "evidence": 4,

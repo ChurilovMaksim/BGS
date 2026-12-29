@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2265 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2328.**
-Доказано в заявленном объёме: 2194; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2272 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2335.**
+Доказано в заявленном объёме: 2201; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,13 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2335](mathematics/fixed-map/registration_trace_2335.md) | Actual old corrected geometric adjacency pair scalar survival and distinct-geometric aligned cancellation | proved |
+| [BGS-TRACE-2334](mathematics/fixed-map/registration_trace_2334.md) | Actual lossless measured collision channel uniformly depolarizes at logarithmic time in diamond and traceless HS norm | proved |
+| [BGS-TRACE-2333](mathematics/fixed-map/registration_trace_2333.md) | Actual lossless normalized collision channel approximates entanglement breaking at logarithmic time | proved |
+| [BGS-TRACE-2332](mathematics/fixed-map/registration_trace_2332.md) | Actual full partition sparse near-Hamming pair deletion and necessary far-label Abel interference | proved |
+| [BGS-TRACE-2331](mathematics/fixed-map/registration_trace_2331.md) | Exact graded Fredholm determinants and paired finite automata for explicit corrected orbit weights | proved |
+| [BGS-TRACE-2330](mathematics/fixed-map/registration_trace_2330.md) | Actual all-relative-alignment full marker-language distinct pair signed deletion with one occurrence each | proved |
+| [BGS-TRACE-2329](mathematics/fixed-map/registration_trace_2329.md) | Global all-cyclic aligned synchronized pair automaton with exact doubled Planck determinant | proved |
 | [BGS-TRACE-2328](mathematics/fixed-map/registration_trace_2328.md) | Exact graded transfer trace for simplified explicit corrected weights | proved |
 | [BGS-TRACE-2327](mathematics/fixed-map/registration_trace_2327.md) | Actual unchanged explicit TRACE765 full-language synchronized distinct-geometric pair deletion | proved |
 | [BGS-TRACE-2326](mathematics/fixed-map/registration_trace_2326.md) | Actual full-language synchronized corrected-branch paired orbit transfer at canonical scale | proved |
@@ -137,13 +144,6 @@ $$
 | [BGS-TRACE-2322](mathematics/fixed-map/registration_trace_2322.md) | Actual moving itinerary strict half-expansion rate by weighted noncommuting defect convolution | proved |
 | [BGS-TRACE-2321](mathematics/fixed-map/registration_trace_2321.md) | Actual full Abel/log energy and entire Schur partition TV transfer under smooth run deletion | proved |
 | [BGS-TRACE-2320](mathematics/fixed-map/registration_trace_2320.md) | Exact multicolor smooth run automaton Fredholm factorization and whole Planck-disk determinant deletion | proved |
-| [BGS-TRACE-2319](mathematics/fixed-map/registration_trace_2319.md) | Global cyclic categorical low-entropy itinerary union suppression with overlap control | proved |
-| [BGS-TRACE-2318](mathematics/fixed-map/registration_trace_2318.md) | Actual signed anchored low-entropy arbitrary smooth itinerary language deletion | proved |
-| [BGS-TRACE-2317](mathematics/fixed-map/registration_trace_2317.md) | Uniform actual moving-aperture chronological nuclear decay along arbitrary local itinerary words | proved |
-| [BGS-TRACE-2316](mathematics/fixed-map/registration_trace_2316.md) | Actual cyclic soft union of all smooth long-run marks has arbitrary signed suppression | proved |
-| [BGS-TRACE-2315](mathematics/fixed-map/registration_trace_2315.md) | Arbitrary signed suppression of fixed smooth chronological runs with unchanged actual TRACE765 graph weights | proved |
-| [BGS-TRACE-2314](mathematics/fixed-map/registration_trace_2314.md) | Actual corrected multiplicative chronological marked transfer and signed Heisenberg graph suppression | proved |
-| [BGS-TRACE-2313](mathematics/fixed-map/registration_trace_2313.md) | Actual pressure-controlled averaged two-variable complex angular extension of the physical determinant ratio | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
