@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "c253d884341f57f208a81404633ca775cbc869a6",
+  "source_blob_sha": "80ef5b583d2e0b20345eae452c85d5168fb78795",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -91986,6 +91986,332 @@
       ],
       "formalization": [
         "formalization/Bgs/NativeTargetBlindFactorialChargeFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2366",
+      "title": "Hard stationary zero-divisor principal values and exact exponential type of one-origin determinant limits",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Any finite-intensity stationary point measure has the hard symmetric normalization and almost-sure directional growth at the stated nonreal rays. The real centered determinant has finite type pi but, for ergodic microscopic limits, limit type sqrt((pi*rho)^2+D^2) and the explicitly stated Cauchy escape law. Nonergodic assertions are componentwise; no real-axis uniform growth, Cartwright claim or native convergence.",
+      "evidence": [
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/MANIFEST.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/README.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/audits/2366/independent_principal_value_minimal_type_review.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2366/common_origin_principal_value_minimal_type_checks.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2366/common_origin_principal_value_minimal_type_lean.txt",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2366/independent_principal_value_type_controls.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_common_origin_principal_value_minimal_type.py",
+        "computations/verification/independent_principal_value_type_controls.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePrincipalValueMinimalTypeFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2367",
+      "title": "Static native word-velocity normal form and hidden canonical energy activated by the exact off-axis bare pulse",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Fixed-word Planck pulses preserve all literal weak common-origin spectral laws; under the separate count-integrability hypothesis canonical energy is stable. A comparison with the actual bare operator, correct initial local sine law and initial energy demonstrates failure of unconditional off-axis energy stability from these diagnostics. The comparison is not the literal quantization.",
+      "evidence": [
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/MANIFEST.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/README.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/audits/2367/independent_off_axis_sideband.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/audits/2367/independent_static_free_word_hidden_sideband.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2367/native_static_hidden_sideband_checks.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2367/independent_off_axis_sideband.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2367/independent_off_axis_sideband_lean.txt",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2367/independent_static_hidden_sideband_finite.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_static_hidden_sideband.py",
+        "computations/verification/independent_off_axis_sideband.py",
+        "computations/verification/verify_independent_static_hidden_sideband.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeStaticHiddenCanonicalSidebandFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 8,
+        "verifiers": 3,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2368",
+      "title": "True simultaneous signed deletion outside all modular occupation locks and exact ambiguity of the remaining row phase",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Classify jointly every successful modular offset and erase overused predictors on both physical shores with the stated total error. The exact kick difference in the original canonical sum lies outside every tested lock. An explicit flat row-phase pair preserves all tested locked amplitudes but changes the remaining signed center. This does not evaluate the unlocked difference for the native fixed kick.",
+      "evidence": [
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/MANIFEST.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/README.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/audits/2368/independent_all_modular_offset_unlocked.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2368/all_modular_obstruction_finite.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2368/all_modular_obstruction_lean.log",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2368/independent_all_modular_offset_unlocked.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_all_modular_offset_obstruction.py",
+        "computations/verification/verify_independent_all_modular_offset_unlocked.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAllModularOffsetObstructionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2369",
+      "title": "Actual sliding unit budget on the unmarked logarithmic calendar and a sharp full bare-register obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For every late or data-selected window of logarithmic diameter the genuine squared normalized traces obey the simultaneous unit budget; the weighted energy bound has scale N/log N with the stated coefficient. Distinct near-grid comparison mechanisms, including one in a true physical eigenbasis, preserve their separately listed endpoint, collision and resolvent diagnostics while attaining that scale. No pointwise estimate for an individual revival, or evaluation of the native target.",
+      "evidence": [
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/MANIFEST.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/README.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/audits/2369/independent_logclock_sharp_budget_review.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2369/canonical_logclock_obstruction_checks.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2369/canonical_logclock_obstruction_lean.txt",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2369/independent_logclock_sharp_budget.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_canonical_logclock_obstruction.py",
+        "computations/verification/independent_logclock_sharp_budget.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCanonicalLogclockObstructionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2370",
+      "title": "Full tagged local-law universality under the unchanged native logarithmic power prefix and almost maximal band energy",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For each measurable conditional stationary law with conditional intensity at most one, simple comparison spectra in a true eigenbasis reproduce the exact native short powers and determinant and realize the prescribed tagged local law. Even at full mean intensity, divergence may exceed every prescribed o(N/log N) target at the specified scale. These are comparison matrices, not the native limiting law; mean conditional intensity is not a bound on each ergodic component.",
+      "evidence": [
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/MANIFEST.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/README.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/audits/2370/independent_exact_prefix_tagged_universality_spectral.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/audits/2370/independent_exact_prefix_tagged_universality.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2370/native_exact_prefix_tagged_universality_checks.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2370/native_exact_prefix_tagged_universality_lean.txt",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2370/independent_exact_prefix_controls.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2370/independent_exact_prefix_tagged_finite.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_exact_prefix_tagged_universality.py",
+        "computations/verification/verify_independent_exact_prefix_universality.py",
+        "computations/verification/verify_independent_exact_prefix_tagged_universality.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeExactPrefixTaggedUniversalityFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 8,
+        "verifiers": 3,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2371",
+      "title": "Exact unbiased inverse of an unconditional critical sewing readout with at most one calendar query per trial",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Below the pi norm threshold one sampled, bounded terminal calendar response suffices per unbiased trial to estimate a prescribed unconditional aggregate inverse coordinate, with the asymptotically optimal ambient second moment and controlled physical bias. Specified or label-postselected identity calendars can return the noiseless physical coordinate directly in a different access model; no physical variance or oracle cost lower bound is claimed.",
+      "evidence": [
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/MANIFEST.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/README.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/audits/2371/independent_single_calendar_oracle_access_scope.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/audits/2371/independent_single_calendar_oracle.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2371/single_calendar_oracle_finite.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2371/single_calendar_oracle_lean.log",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2371/independent_single_calendar_oracle_finite.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_single_calendar_oracle.py",
+        "computations/verification/verify_independent_single_calendar_oracle.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSingleCalendarOracleFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2372",
+      "title": "Conditional Jensen obstruction on the actual one-origin invariant secular drift beyond all analytic Cauchy projections",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For every deterministic circular spectral sequence with a stationary joint one-origin lift and arbitrary macro limit, the component center and intensity form a conditional Jensen measure at the macro Herglotz boundary value. An explicit compact positive-intensity harmonic representer with no mean intensity loss violates this condition. Necessity and strictness only here, with null sets allowed to depend on each test; no fixed-map limiting-law assertion.",
+      "evidence": [
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/MANIFEST.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/README.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/audits/2372/independent_conditional_jensen.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2372/conditional_jensen_drift_checks.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2372/independent_conditional_jensen_finite.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_conditional_jensen_drift.py",
+        "computations/verification/verify_independent_conditional_jensen.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ConditionalJensenDriftFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2373",
+      "title": "Sharp sparse-label threshold at the unchanged native spectrum, preserving all clocks and complete hard registers",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Changing at most R genuine native eigenlabels yields determinant-preserving simple comparison spectra with energy at least (8/3-o(1))R squared over N, preserving every tagged fixed-window local limit and the stated strong all-clock endpoint and bare-charge diagnostics. The square-root order is sharp, not an optimal constant in the stability inequality; no law or energy of the original spectrum is asserted.",
+      "evidence": [
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/MANIFEST.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/README.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/audits/2373/independent_sparse_all_clock_comparability.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2373/sparse_all_clock_comparability_checks.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2373/sparse_all_clock_comparability_lean.txt",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2373/independent_sparse_all_clock_comparability.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_sparse_all_clock_comparability.py",
+        "computations/verification/verify_independent_sparse_all_clock_comparability.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSparseAllClockComparabilityFinite.lean"
       ],
       "receipt_counts": {
         "evidence": 6,

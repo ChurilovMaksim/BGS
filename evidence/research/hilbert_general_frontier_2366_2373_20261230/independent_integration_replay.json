@@ -1,0 +1,951 @@
+{
+  "schema": "hilbert-scoped-exact-rerun-v1",
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "rows": [
+    {
+      "source": "independent_logclock_sharp_budget.py",
+      "sha256": "918415b42d1ce0a01bd86c25f2e1ba08d0ac21d2325b2c6b5c3997101fe9b9fd",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"counts\": {\n    \"all_start_nonperiodic_positive_clocks\": 36,\n    \"all_visited_simple_peaks\": 46,\n    \"common_nonscalar_matrix_input\": 25,\n    \"complex_nonisotropic_fourfold_pairing\": 124,\n    \"exact_common_eigenvector_coordinates\": 41,\n    \"full_matrix_positive_Gram\": 4,\n    \"individual_split_canonical_powers\": 664,\n    \"positive_grid_integer_multiplicity_Fourier\": 583,\n    \"rational_variation_sandwiches\": 48\n  },\n  \"integral_of_weight\": \"8/3\",\n  \"native41_bare\": \"60072000/2825761\",\n  \"status\": \"PASS\",\n  \"weight_total_variation\": \"32\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "independent_logclock_sharp_budget.py",
+      "sha256": "918415b42d1ce0a01bd86c25f2e1ba08d0ac21d2325b2c6b5c3997101fe9b9fd",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refusing disabled assertions\n"
+    },
+    {
+      "source": "independent_logclock_sharp_budget.py",
+      "sha256": "918415b42d1ce0a01bd86c25f2e1ba08d0ac21d2325b2c6b5c3997101fe9b9fd",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refusing disabled assertions\n"
+    },
+    {
+      "source": "independent_logclock_sharp_budget.py",
+      "sha256": "918415b42d1ce0a01bd86c25f2e1ba08d0ac21d2325b2c6b5c3997101fe9b9fd",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refusing disabled assertions\n"
+    },
+    {
+      "source": "independent_off_axis_sideband.py",
+      "sha256": "7a2b4014114808c3d1c82ecd2af1877141691333015fcae4537bf425d995df60",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\"checks\": {\"a single placement bounds all sampled s, not one per s\": 3, \"complex cross terms common placement Parseval\": 33, \"direct unexpanded Fourier integral, including both sideband edges\": 35, \"exact-prescribed native 41 bare matrix recovered with degeneracies\": 3, \"finite original fixed-control cosine not linear velocity Taylor\": 228, \"full physical-reference pulse equals coherent block rotation, no dropped k modes\": 15, \"literal 41 bare unitary\": 1, \"true CDF midpoint quantiles and symmetric assignment\": 3, \"true complete finite trace splitting at direct band clocks\": 60}, \"scope\": \"finite actual-reference countermodel and sideband checks only\"}\n",
+      "stderr": ""
+    },
+    {
+      "source": "independent_off_axis_sideband.py",
+      "sha256": "7a2b4014114808c3d1c82ecd2af1877141691333015fcae4537bf425d995df60",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses optimized Python\n"
+    },
+    {
+      "source": "independent_off_axis_sideband.py",
+      "sha256": "7a2b4014114808c3d1c82ecd2af1877141691333015fcae4537bf425d995df60",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses optimized Python\n"
+    },
+    {
+      "source": "independent_off_axis_sideband.py",
+      "sha256": "7a2b4014114808c3d1c82ecd2af1877141691333015fcae4537bf425d995df60",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses optimized Python\n"
+    },
+    {
+      "source": "independent_principal_value_type_controls.py",
+      "sha256": "6cdc57e4d1d222120fe2daf629359b94ead7fa34dca02aadfad9b089da4105ea",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\"finite\": {\"asymmetric_gauge_both_orientations\": 54, \"direct_hard_pv_multipole_to_cotangent\": 18, \"full_maximum_modulus_type_complex_gauge\": 54, \"gaussian_ratio_strict_type_event\": 8, \"independent_nonsymmetric_abel_hard_identity\": 54, \"multipole_each_monotone_inverse_branch\": 108, \"near_real_axis_type_not_pointwise_lower\": 432, \"nonergodic_mixture_cannot_replace_components\": 4, \"periodic_correlated_cotangent_exact_cauchy_cdf\": 27}, \"scope\": \"finite independent controls, not existence of an actual native weak law\", \"status\": \"PASS\"}\n",
+      "stderr": ""
+    },
+    {
+      "source": "independent_principal_value_type_controls.py",
+      "sha256": "6cdc57e4d1d222120fe2daf629359b94ead7fa34dca02aadfad9b089da4105ea",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses -O/-OO\n"
+    },
+    {
+      "source": "independent_principal_value_type_controls.py",
+      "sha256": "6cdc57e4d1d222120fe2daf629359b94ead7fa34dca02aadfad9b089da4105ea",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses -O/-OO\n"
+    },
+    {
+      "source": "independent_principal_value_type_controls.py",
+      "sha256": "6cdc57e4d1d222120fe2daf629359b94ead7fa34dca02aadfad9b089da4105ea",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses -O/-OO\n"
+    },
+    {
+      "source": "verify_common_origin_principal_value_minimal_type.py",
+      "sha256": "2bf24205589ff7a63c5c6777fe5c6c8db7d8b9faa0b875f1f81dc135962dc7b9",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\"checks\": {\"asymmetric hard cutoff exact sign and size\": 18, \"bin-to-integer reciprocal correction sharp endpoints\": 472, \"direct deterministic determinant vs exact sine and clump powers\": 57, \"escape-type probability finite positive-origin quantiles\": 27, \"finite Stieltjes integration by parts, repeating shell radius\": 81, \"global type upper including close-to-real rays\": 108, \"hard versus Abel equals rescaled integrable kernel exactly\": 264, \"literal bare Fourier coefficient is a unit at native tower\": 3, \"literal finite symbol no central aliases, extreme determinants persist\": 81, \"mixed-density fixed-real-drift scaling finite to limiting entire sine\": 36, \"off-real limiting growing-radius logarithmic potential\": 4, \"signed odd kernel including endpoints\": 1419, \"two unknown limiting rays resolve drift SIGN and density\": 12}, \"scope\": \"finite deterministic reciprocal, type and native endpoint controls only\"}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_common_origin_principal_value_minimal_type.py",
+      "sha256": "2bf24205589ff7a63c5c6777fe5c6c8db7d8b9faa0b875f1f81dc135962dc7b9",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses optimized Python\n"
+    },
+    {
+      "source": "verify_common_origin_principal_value_minimal_type.py",
+      "sha256": "2bf24205589ff7a63c5c6777fe5c6c8db7d8b9faa0b875f1f81dc135962dc7b9",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses optimized Python\n"
+    },
+    {
+      "source": "verify_common_origin_principal_value_minimal_type.py",
+      "sha256": "2bf24205589ff7a63c5c6777fe5c6c8db7d8b9faa0b875f1f81dc135962dc7b9",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses optimized Python\n"
+    },
+    {
+      "source": "verify_conditional_jensen_drift.py",
+      "sha256": "86312d1bd22eab2e450251ea2a1c06543779f6b3d728e18ee073f75092e84b3e",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\"checks\": {\"direct_disk_moments\": 60, \"direct_holomorphic_mixture\": 24, \"exact_harmonic_moment_cancellation\": 297, \"finite_poisson_majorization\": 108, \"jensen_violation\": 9}, \"scope\": \"finite controls only\"}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_conditional_jensen_drift.py",
+      "sha256": "86312d1bd22eab2e450251ea2a1c06543779f6b3d728e18ee073f75092e84b3e",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "optimization prohibited\n"
+    },
+    {
+      "source": "verify_conditional_jensen_drift.py",
+      "sha256": "86312d1bd22eab2e450251ea2a1c06543779f6b3d728e18ee073f75092e84b3e",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "optimization prohibited\n"
+    },
+    {
+      "source": "verify_conditional_jensen_drift.py",
+      "sha256": "86312d1bd22eab2e450251ea2a1c06543779f6b3d728e18ee073f75092e84b3e",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "optimization prohibited\n"
+    },
+    {
+      "source": "verify_independent_all_modular_offset_unlocked.py",
+      "sha256": "60bb0202fb98a3ac94a1932f9b0e1568cda9f9934ef62521fe54cce341f0858a",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\"checks\": {\"direct_root_words\": 89346, \"exact_signed_center\": 282, \"exact_stabilizer_mobius\": 2380, \"exact_twisted_trace\": 282, \"record_coset\": 640}, \"scope\": \"finite exact controls only\"}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_independent_all_modular_offset_unlocked.py",
+      "sha256": "60bb0202fb98a3ac94a1932f9b0e1568cda9f9934ef62521fe54cce341f0858a",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "optimization prohibited\n"
+    },
+    {
+      "source": "verify_independent_all_modular_offset_unlocked.py",
+      "sha256": "60bb0202fb98a3ac94a1932f9b0e1568cda9f9934ef62521fe54cce341f0858a",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "optimization prohibited\n"
+    },
+    {
+      "source": "verify_independent_all_modular_offset_unlocked.py",
+      "sha256": "60bb0202fb98a3ac94a1932f9b0e1568cda9f9934ef62521fe54cce341f0858a",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "optimization prohibited\n"
+    },
+    {
+      "source": "verify_independent_conditional_jensen.py",
+      "sha256": "b46873d7eae4426b6c9b7e140c4c827a7abcab73533397b85e20de42f55ae820",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"actual_two_pole_poisson_parseval\": 2040,\n  \"exact_forbidden_atom_green_gaps\": 6,\n  \"exact_nonaliased_moments\": 6840,\n  \"limitations\": \"finite families and one explicit forbidden law; no converse, no fixed-map convergence, no hosted review\",\n  \"positive_discrete_harmonic_designs\": 720,\n  \"rational_circle_density_checks\": 1769,\n  \"status\": \"PASS\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_independent_conditional_jensen.py",
+      "sha256": "b46873d7eae4426b6c9b7e140c4c827a7abcab73533397b85e20de42f55ae820",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "REFUSED: optimization disables exact audit assertions\n"
+    },
+    {
+      "source": "verify_independent_conditional_jensen.py",
+      "sha256": "b46873d7eae4426b6c9b7e140c4c827a7abcab73533397b85e20de42f55ae820",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "REFUSED: optimization disables exact audit assertions\n"
+    },
+    {
+      "source": "verify_independent_conditional_jensen.py",
+      "sha256": "b46873d7eae4426b6c9b7e140c4c827a7abcab73533397b85e20de42f55ae820",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "REFUSED: optimization disables exact audit assertions\n"
+    },
+    {
+      "source": "verify_independent_exact_prefix_tagged_universality.py",
+      "sha256": "2f002c51cd6144fe822a11abc44adcd41e55e6cb73dbc85912c5dc5ae8fbba97",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"all_placements_genuine_comb_clock_energies\": 86866,\n  \"hard_cell_allotment_and_window_mask\": 20736,\n  \"nonlinear_full_complex_prefix_and_counterrotation\": 459,\n  \"status\": \"PASS\",\n  \"tagged_Fubini_and_first_UI_upper_splits\": 90\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_independent_exact_prefix_tagged_universality.py",
+      "sha256": "2f002c51cd6144fe822a11abc44adcd41e55e6cb73dbc85912c5dc5ae8fbba97",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses optimization\n"
+    },
+    {
+      "source": "verify_independent_exact_prefix_tagged_universality.py",
+      "sha256": "2f002c51cd6144fe822a11abc44adcd41e55e6cb73dbc85912c5dc5ae8fbba97",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses optimization\n"
+    },
+    {
+      "source": "verify_independent_exact_prefix_tagged_universality.py",
+      "sha256": "2f002c51cd6144fe822a11abc44adcd41e55e6cb73dbc85912c5dc5ae8fbba97",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses optimization\n"
+    },
+    {
+      "source": "verify_independent_exact_prefix_universality.py",
+      "sha256": "188675aaef225d411d6f2913766d7367718ff29ef9333cc68922c9cde2821975",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"conditional_mass_and_hard_cell_controls\": 18,\n  \"counterrotating_reserve_branches\": 37852,\n  \"determinant_levels\": 25,\n  \"exact_reserve_complex_targets\": 145,\n  \"invariant_det_placements\": 330,\n  \"protected_comb_eliminations\": 266,\n  \"real_linear_dft_right_inverse\": 348\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_independent_exact_prefix_universality.py",
+      "sha256": "188675aaef225d411d6f2913766d7367718ff29ef9333cc68922c9cde2821975",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refusing disabled assertions\n"
+    },
+    {
+      "source": "verify_independent_exact_prefix_universality.py",
+      "sha256": "188675aaef225d411d6f2913766d7367718ff29ef9333cc68922c9cde2821975",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refusing disabled assertions\n"
+    },
+    {
+      "source": "verify_independent_exact_prefix_universality.py",
+      "sha256": "188675aaef225d411d6f2913766d7367718ff29ef9333cc68922c9cde2821975",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refusing disabled assertions\n"
+    },
+    {
+      "source": "verify_independent_single_calendar_oracle.py",
+      "sha256": "8a86c2b27bbb561728a292195069077a2ceb0d2a6ad00bdeb773c3b1aded9180",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"full_resolvent_tail_entries\": 3000,\n  \"iid_matching_fiber_enumerations\": 8295,\n  \"individual_rejection_probabilities\": 2619,\n  \"joint_kernel_marginal_and_signed_coordinates\": 750,\n  \"maximum_tested_failure_probability\": \"9/172\",\n  \"maximum_tested_second_moment_ratio\": \"387/722\",\n  \"nonzero_correction_entries\": 201,\n  \"optimized_roulette_and_ambient_lower\": 18,\n  \"reciprocal_coefficients\": 1116,\n  \"scaled_terminal_expectations\": 18,\n  \"status\": \"PASS\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_independent_single_calendar_oracle.py",
+      "sha256": "8a86c2b27bbb561728a292195069077a2ceb0d2a6ad00bdeb773c3b1aded9180",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses optimization\n"
+    },
+    {
+      "source": "verify_independent_single_calendar_oracle.py",
+      "sha256": "8a86c2b27bbb561728a292195069077a2ceb0d2a6ad00bdeb773c3b1aded9180",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses optimization\n"
+    },
+    {
+      "source": "verify_independent_single_calendar_oracle.py",
+      "sha256": "8a86c2b27bbb561728a292195069077a2ceb0d2a6ad00bdeb773c3b1aded9180",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses optimization\n"
+    },
+    {
+      "source": "verify_independent_sparse_all_clock_comparability.py",
+      "sha256": "b718c8e41aae5963e42578ba968907381080fc0a17204b017cf3080ca502e88a",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\"checks\": {\"adversarial_untouched_signal_mean\": 36, \"common_origin_window_union\": 16, \"determinant_and_energy_triangle\": 36, \"uniform_moved_line_bounds\": 216}, \"scope\": \"finite controls only\"}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_independent_sparse_all_clock_comparability.py",
+      "sha256": "b718c8e41aae5963e42578ba968907381080fc0a17204b017cf3080ca502e88a",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "optimization prohibited\n"
+    },
+    {
+      "source": "verify_independent_sparse_all_clock_comparability.py",
+      "sha256": "b718c8e41aae5963e42578ba968907381080fc0a17204b017cf3080ca502e88a",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "optimization prohibited\n"
+    },
+    {
+      "source": "verify_independent_sparse_all_clock_comparability.py",
+      "sha256": "b718c8e41aae5963e42578ba968907381080fc0a17204b017cf3080ca502e88a",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "optimization prohibited\n"
+    },
+    {
+      "source": "verify_independent_static_hidden_sideband.py",
+      "sha256": "e956fa482311ba9dca1aebd4db98452bd56a3c95b781bf78ba6f826005236f5d",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"deterministic_placement_kernel_and_norm\": 806,\n  \"direct_raw_bare_cross_and_self_decompositions\": 1612,\n  \"direct_velocity_palm_kernel_cases\": 60,\n  \"exact_clock_renormalizations\": 4,\n  \"independent_real_line_chirp_integrals\": 60,\n  \"real_line_analytic_tail_bound\": 0.001243398,\n  \"real_line_worst_abs_error\": 0.000299788,\n  \"status\": \"PASS\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_independent_static_hidden_sideband.py",
+      "sha256": "e956fa482311ba9dca1aebd4db98452bd56a3c95b781bf78ba6f826005236f5d",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses optimization\n"
+    },
+    {
+      "source": "verify_independent_static_hidden_sideband.py",
+      "sha256": "e956fa482311ba9dca1aebd4db98452bd56a3c95b781bf78ba6f826005236f5d",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses optimization\n"
+    },
+    {
+      "source": "verify_independent_static_hidden_sideband.py",
+      "sha256": "e956fa482311ba9dca1aebd4db98452bd56a3c95b781bf78ba6f826005236f5d",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses optimization\n"
+    },
+    {
+      "source": "verify_native_all_modular_offset_obstruction.py",
+      "sha256": "4e172f0a4088ba91c7bc5b6e5c02f597595f723aad430578e44e494cbdaffa3d",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"result\": \"PASS\",\n  \"complete_coset_and_Mobius_profiles\": 5949,\n  \"joint_all_divisor_profiles\": 1619,\n  \"genuinely_ambiguous_offset_sets\": 1185,\n  \"native_shape_actual_signed_pair_rephase_checks\": 4096,\n  \"actual_direct_unlocked_equalities\": 8,\n  \"literal_flat_complex_words\": 158177,\n  \"nonzero_and_zero_center_signed_Fourier_residues\": 1541,\n  \"full_canonical_even_odd_mesh_normalizations\": 11\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_native_all_modular_offset_obstruction.py",
+      "sha256": "4e172f0a4088ba91c7bc5b6e5c02f597595f723aad430578e44e494cbdaffa3d",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "REFUSED: assertions disabled\n"
+    },
+    {
+      "source": "verify_native_all_modular_offset_obstruction.py",
+      "sha256": "4e172f0a4088ba91c7bc5b6e5c02f597595f723aad430578e44e494cbdaffa3d",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "REFUSED: assertions disabled\n"
+    },
+    {
+      "source": "verify_native_all_modular_offset_obstruction.py",
+      "sha256": "4e172f0a4088ba91c7bc5b6e5c02f597595f723aad430578e44e494cbdaffa3d",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "REFUSED: assertions disabled\n"
+    },
+    {
+      "source": "verify_native_canonical_logclock_obstruction.py",
+      "sha256": "ed9f3577dadc77b0767e932a2a723008e1595c9f263289abce669d0168efa0d5",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"finite_tests\": {\n    \"charge_cap_from_coherent_entries\": 748,\n    \"compact_cutoff_bias\": 32,\n    \"degenerate_participation\": 34,\n    \"exact_weighted_residue_sums\": 225,\n    \"fourth_pairing_samples\": 992,\n    \"hard_register_all_cells\": 240,\n    \"jackson_exact_alias_pattern\": 7424,\n    \"moving_polynomial_calendars\": 400,\n    \"physical_41_five_date_budgets\": 22,\n    \"physical_rank_profile\": 8615,\n    \"sliding_bessel\": 400\n  },\n  \"literal_41\": {\n    \"bare_five_date_mass\": \"1+4/1681\",\n    \"bare_full_canonical\": \"60072000/2825761\",\n    \"display_decimal\": 21.258698099379245,\n    \"rigorous_abs_error_to_exact_rational_lt\": \"1e-73\"\n  },\n  \"scope\": \"Positive and negative controls; surrogates do not evaluate the actual large-N canonical limit.\",\n  \"sharp_grids\": [\n    {\n      \"K\": 5,\n      \"all_nonreviving_trace_cap\": \"0.0243902\",\n      \"n\": 1,\n      \"scaled_energy\": \"2.59252415846088\"\n    },\n    {\n      \"K\": 11,\n      \"all_nonreviving_trace_cap\": \"0.00114157\",\n      \"n\": 2,\n      \"scaled_energy\": \"2.66663443473398\"\n    },\n    {\n      \"K\": 13,\n      \"all_nonreviving_trace_cap\": \"5.66887e-5\",\n      \"n\": 3,\n      \"scaled_energy\": \"2.66666633660063\"\n    },\n    {\n      \"K\": 19,\n      \"all_nonreviving_trace_cap\": \"3.22095e-8\",\n      \"n\": 5,\n      \"scaled_energy\": \"2.66666666666674\"\n    },\n    {\n      \"K\": 37,\n      \"all_nonreviving_trace_cap\": \"3.05454e-15\",\n      \"n\": 9,\n      \"scaled_energy\": \"2.66666666666667\"\n    },\n    {\n      \"K\": 61,\n      \"all_nonreviving_trace_cap\": \"2.61198e-25\",\n      \"n\": 16,\n      \"scaled_energy\": \"2.66666666666667\"\n    },\n    {\n      \"K\": 89,\n      \"all_nonreviving_trace_cap\": \"1.98949e-36\",\n      \"n\": 23,\n      \"scaled_energy\": \"2.66666666666667\"\n    },\n    {\n      \"K\": 139,\n      \"all_nonreviving_trace_cap\": \"6.9724e-59\",\n      \"n\": 37,\n      \"scaled_energy\": \"2.66666666666667\"\n    },\n    {\n      \"K\": 179,\n      \"all_nonreviving_trace_cap\": \"2.16788e-76\",\n      \"n\": 48,\n      \"scaled_energy\": \"2.66666666666667\"\n    },\n    {\n      \"K\": 239,\n      \"all_nonreviving_trace_cap\": \"5.43344e-103\",\n      \"n\": 64,\n      \"scaled_energy\": \"2.66666666666667\"\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_native_canonical_logclock_obstruction.py",
+      "sha256": "ed9f3577dadc77b0767e932a2a723008e1595c9f263289abce669d0168efa0d5",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refusing disabled assertions\n"
+    },
+    {
+      "source": "verify_native_canonical_logclock_obstruction.py",
+      "sha256": "ed9f3577dadc77b0767e932a2a723008e1595c9f263289abce669d0168efa0d5",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refusing disabled assertions\n"
+    },
+    {
+      "source": "verify_native_canonical_logclock_obstruction.py",
+      "sha256": "ed9f3577dadc77b0767e932a2a723008e1595c9f263289abce669d0168efa0d5",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refusing disabled assertions\n"
+    },
+    {
+      "source": "verify_native_exact_prefix_tagged_universality.py",
+      "sha256": "13d5e9bad793293d5522411fe5837e7a6acbcb402fa5526ea8f78c7aa52a0385",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\"checks\": {\"N=41 all allowed placements retain physical determinant and two true complex traces (1e-88)\": 24, \"exact deletion versus invisible supplementation, all conditional types\": 600, \"exact macro-cell budgets\": 18, \"exact real DFT right inverse aliases including conjugate branch\": 5355, \"finite-group orthogonality on determinant-preserving placements\": 19618, \"first-mass versus quadratic scale identity\": 12, \"independent reserve rotation opposite monotonicity at fixed target\": 3, \"literal det identity no central native symbol and full Gauss unitary\": 1, \"native 41 discrete determinant-preserving high-energy orthogonality avoids annihilation\": 4, \"nonlinear DFT reserve zero total shifts and internally simple order\": 4, \"simple full combined true-prefix spectrum incl tiny-offset groups\": 24, \"true perturbed native trace via nonzero first variation with certified <1e-150 Taylor remainder\": 2, \"whole missing populations seen only through number of sites\": 54}, \"scope\": \"finite checks only; exact theorem proved separately; literal 41 target not bare\"}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_native_exact_prefix_tagged_universality.py",
+      "sha256": "13d5e9bad793293d5522411fe5837e7a6acbcb402fa5526ea8f78c7aa52a0385",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses optimized Python\n"
+    },
+    {
+      "source": "verify_native_exact_prefix_tagged_universality.py",
+      "sha256": "13d5e9bad793293d5522411fe5837e7a6acbcb402fa5526ea8f78c7aa52a0385",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses optimized Python\n"
+    },
+    {
+      "source": "verify_native_exact_prefix_tagged_universality.py",
+      "sha256": "13d5e9bad793293d5522411fe5837e7a6acbcb402fa5526ea8f78c7aa52a0385",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses optimized Python\n"
+    },
+    {
+      "source": "verify_native_single_calendar_oracle.py",
+      "sha256": "802a399f15d228fd04319f9e6918e74da013401c01039edddaf1ab02c295494a",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"checks\": {\n    \"bounded_reweighted_terminal_calendar_cases\": 6660,\n    \"exact_insertion_permutation_probabilities\": 120,\n    \"exact_truncated_neumann_bias_bounds\": 280,\n    \"full_matrix_noncommutative_inverse_identities\": 180,\n    \"outside_finite_roulette_guard\": 2,\n    \"reciprocal_coefficients\": 420,\n    \"rejection_normalizers\": 6,\n    \"second_moment_admissible_parameters\": 4,\n    \"terminal_relative_bias_guards\": 60\n  },\n  \"scope\": \"finite oracle law and variance checks. Counts no cost of evaluating a physical contraction.\",\n  \"status\": \"PASS\",\n  \"variance_control_samples_k_N_failure_absnorm_moment\": [\n    [\n      3,\n      11,\n      0.00819672131147541,\n      1.0166666666666666,\n      2.2219581174016687\n    ],\n    [\n      4,\n      11,\n      0.03835978835978836,\n      1.0862068965517242,\n      3.70637648555452\n    ],\n    [\n      3,\n      41,\n      0.0005945303210463733,\n      1.0011904761904762,\n      2.018399140120985\n    ],\n    [\n      4,\n      41,\n      0.002866745749308027,\n      1.005966587112172,\n      2.076172202036312\n    ]\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_native_single_calendar_oracle.py",
+      "sha256": "802a399f15d228fd04319f9e6918e74da013401c01039edddaf1ab02c295494a",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "REFUSED: assertions disabled\n"
+    },
+    {
+      "source": "verify_native_single_calendar_oracle.py",
+      "sha256": "802a399f15d228fd04319f9e6918e74da013401c01039edddaf1ab02c295494a",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "REFUSED: assertions disabled\n"
+    },
+    {
+      "source": "verify_native_single_calendar_oracle.py",
+      "sha256": "802a399f15d228fd04319f9e6918e74da013401c01039edddaf1ab02c295494a",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "REFUSED: assertions disabled\n"
+    },
+    {
+      "source": "verify_native_sparse_all_clock_comparability.py",
+      "sha256": "e5c0be0b6b467e935c749f9e70c1fbc1a39f14677a2b5d5bcfa3accbecf4621f",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"finite_tests\": {\n    \"adversarial_untouched_traces\": 1530,\n    \"all_clock_and_cubic_anchor\": 2450,\n    \"complete_weighted_common_placements\": 305,\n    \"determinant_charge_avoidance\": 980,\n    \"exact_common_origin_hit_bounds\": 490,\n    \"exact_determinant_and_arc\": 490,\n    \"finite_native_tooth_surgeries\": 4,\n    \"joint_charge_variation\": 20,\n    \"uniform_hard_endpoint_bounds\": 60\n  },\n  \"literal_41_tooth_reference\": [\n    {\n      \"approx_energy\": 21.25869809937924,\n      \"phi_fraction\": 0.0\n    },\n    {\n      \"approx_energy\": 17.63404565560797,\n      \"phi_fraction\": 0.25\n    },\n    {\n      \"approx_energy\": 18.696651486226532,\n      \"phi_fraction\": 0.7\n    },\n    {\n      \"approx_energy\": 20.924921093345027,\n      \"phi_fraction\": 1.0\n    }\n  ],\n  \"scope\": \"Finite tests; displayed N41 energies approximate the determinant-protected comparator, not a computation of its asymptotic limit.\",\n  \"simple_clock_examples\": [\n    {\n      \"R\": 16,\n      \"best_shared_phi_energy\": 2.661634095,\n      \"n\": 257,\n      \"scaled_by_N_over_R2\": 2.672031104,\n      \"unmodified\": 0\n    },\n    {\n      \"R\": 31,\n      \"best_shared_phi_energy\": 2.513042092,\n      \"n\": 1021,\n      \"scaled_by_N_over_R2\": 2.669943783,\n      \"unmodified\": 0\n    },\n    {\n      \"R\": 64,\n      \"best_shared_phi_energy\": 2.665062261,\n      \"n\": 4099,\n      \"scaled_by_N_over_R2\": 2.667014211,\n      \"unmodified\": 0\n    },\n    {\n      \"R\": 128,\n      \"best_shared_phi_energy\": 2.662366264,\n      \"n\": 16411,\n      \"scaled_by_N_over_R2\": 2.666753708,\n      \"unmodified\": 0\n    },\n    {\n      \"R\": 256,\n      \"best_shared_phi_energy\": 2.666647747,\n      \"n\": 65537,\n      \"scaled_by_N_over_R2\": 2.666688437,\n      \"unmodified\": 0\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_native_sparse_all_clock_comparability.py",
+      "sha256": "e5c0be0b6b467e935c749f9e70c1fbc1a39f14677a2b5d5bcfa3accbecf4621f",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refusing disabled assertions\n"
+    },
+    {
+      "source": "verify_native_sparse_all_clock_comparability.py",
+      "sha256": "e5c0be0b6b467e935c749f9e70c1fbc1a39f14677a2b5d5bcfa3accbecf4621f",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refusing disabled assertions\n"
+    },
+    {
+      "source": "verify_native_sparse_all_clock_comparability.py",
+      "sha256": "e5c0be0b6b467e935c749f9e70c1fbc1a39f14677a2b5d5bcfa3accbecf4621f",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refusing disabled assertions\n"
+    },
+    {
+      "source": "verify_native_static_hidden_sideband.py",
+      "sha256": "6fb9a736758335e9764885fe576373d93e2c6741f1ed4ceedba05214cd177744",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\"bulk_planted_quantile_replays\": [[2048, 0.0, 0.00847458, 4.454e-05, 0.0], [2048, 0.37, 0.00779696, 0.23379939, 0.23416015], [8192, 0.0, 0.00385741, 5.77e-06, 0.0], [8192, 0.37, 0.00288529, 0.23407053, 0.23416015], [32768, 0.0, 0.00139242, 5.8e-07, 0.0], [32768, 0.37, 0.00114825, 0.23426037, 0.23416015]], \"finite\": {\"deterministic_heavy_tail_quantile_sideband_uniform_samples\": 18, \"exact_frequency_orthogonality_for_placement\": 189, \"exact_only_negative_first_harmonic_on_band\": 5538, \"exact_reference_bare_multiplicities_and_labels\": 3, \"exact_triangular_transform_from_absolute_frequency\": 1132, \"finite_canonical_response_from_actual_quantile_traces\": 18, \"midpoint_quantiles_even_ordered\": 3, \"one_deterministic_center_simultaneous_parameter_selection\": 27, \"physical_first_order_eigenangle_velocities_including_degeneracy\": 24, \"sorted_reference_substitution_near_uniform\": 3, \"unchanged_exceptional_eigenvectors_and_speed_bound\": 3}, \"scope\": \"finite kernels and explicit comparison sideband; no actual BGS convergence\", \"status\": \"PASS\"}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_native_static_hidden_sideband.py",
+      "sha256": "6fb9a736758335e9764885fe576373d93e2c6741f1ed4ceedba05214cd177744",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses -O/-OO\n"
+    },
+    {
+      "source": "verify_native_static_hidden_sideband.py",
+      "sha256": "6fb9a736758335e9764885fe576373d93e2c6741f1ed4ceedba05214cd177744",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses -O/-OO\n"
+    },
+    {
+      "source": "verify_native_static_hidden_sideband.py",
+      "sha256": "6fb9a736758335e9764885fe576373d93e2c6741f1ed4ceedba05214cd177744",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses -O/-OO\n"
+    },
+    {
+      "source": "ConditionalJensenDriftFinite.lean",
+      "sha256": "bb2e9794a87689688077be08ca548b3367f1bbdd99deff2966a19a60821cb254",
+      "kind": "compiled",
+      "exit": 0,
+      "stdout": "'ConditionalJensenDriftFinite.harmonic_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ConditionalJensenDriftFinite.representative_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ConditionalJensenDriftFinite.nonnegative_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ConditionalJensenDriftFinite.witness_strict' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ConditionalJensenDriftFinite.atom_contribution' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "source": "ConditionalJensenDriftFinite.lean",
+      "sha256": "bb2e9794a87689688077be08ca548b3367f1bbdd99deff2966a19a60821cb254",
+      "kind": "axiom_check_on_exact_source_plus_prints",
+      "declarations": [
+        "ConditionalJensenDriftFinite.harmonic_cancellation",
+        "ConditionalJensenDriftFinite.representative_mass",
+        "ConditionalJensenDriftFinite.nonnegative_boundary",
+        "ConditionalJensenDriftFinite.witness_strict",
+        "ConditionalJensenDriftFinite.atom_contribution"
+      ],
+      "exit": 0,
+      "stdout": "'ConditionalJensenDriftFinite.harmonic_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ConditionalJensenDriftFinite.representative_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ConditionalJensenDriftFinite.nonnegative_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ConditionalJensenDriftFinite.witness_strict' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ConditionalJensenDriftFinite.atom_contribution' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ConditionalJensenDriftFinite.harmonic_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ConditionalJensenDriftFinite.representative_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ConditionalJensenDriftFinite.nonnegative_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ConditionalJensenDriftFinite.witness_strict' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ConditionalJensenDriftFinite.atom_contribution' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "source": "NativeAllModularOffsetObstructionFinite.lean",
+      "sha256": "ab714ad9e6832276709165e4c481971506bda537e2834087c03616aec1c9af82",
+      "kind": "compiled",
+      "exit": 0,
+      "stdout": "'Bgs.NativeAllModularOffsetObstructionFinite.translateIff' does not depend on any axioms\n'Bgs.NativeAllModularOffsetObstructionFinite.commonTranslate' does not depend on any axioms\n'Bgs.NativeAllModularOffsetObstructionFinite.lockedGauge' depends on axioms: [propext]\n"
+    },
+    {
+      "source": "NativeAllModularOffsetObstructionFinite.lean",
+      "sha256": "ab714ad9e6832276709165e4c481971506bda537e2834087c03616aec1c9af82",
+      "kind": "axiom_check_on_exact_source_plus_prints",
+      "declarations": [
+        "Bgs.NativeAllModularOffsetObstructionFinite.translateIff",
+        "Bgs.NativeAllModularOffsetObstructionFinite.commonTranslate",
+        "Bgs.NativeAllModularOffsetObstructionFinite.lockedGauge",
+        "Bgs.NativeAllModularOffsetObstructionFinite.costProduct"
+      ],
+      "exit": 0,
+      "stdout": "'Bgs.NativeAllModularOffsetObstructionFinite.translateIff' does not depend on any axioms\n'Bgs.NativeAllModularOffsetObstructionFinite.commonTranslate' does not depend on any axioms\n'Bgs.NativeAllModularOffsetObstructionFinite.lockedGauge' depends on axioms: [propext]\n'Bgs.NativeAllModularOffsetObstructionFinite.translateIff' does not depend on any axioms\n'Bgs.NativeAllModularOffsetObstructionFinite.commonTranslate' does not depend on any axioms\n'Bgs.NativeAllModularOffsetObstructionFinite.lockedGauge' depends on axioms: [propext]\n'Bgs.NativeAllModularOffsetObstructionFinite.costProduct' does not depend on any axioms\n"
+    },
+    {
+      "source": "NativeCanonicalLogclockObstructionFinite.lean",
+      "sha256": "5986026b74ad50149d332dee004cba6fb219632674fca38099e83a7ca70e34f7",
+      "kind": "compiled",
+      "exit": 0,
+      "stdout": "'Bgs.NativeCanonicalLogclockObstructionFinite.finite_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCanonicalLogclockObstructionFinite.weighted_mass_cap' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCanonicalLogclockObstructionFinite.empirical_cell_l1' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCanonicalLogclockObstructionFinite.alias_no_wrap' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeCanonicalLogclockObstructionFinite.nonnegative_square_cap' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCanonicalLogclockObstructionFinite.collision_sum_bound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCanonicalLogclockObstructionFinite.grid_normalization' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeCanonicalLogclockObstructionFinite.shift_multiple' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeCanonicalLogclockObstructionFinite.short_split_effect' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCanonicalLogclockObstructionFinite.excess_from_spikes' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+    },
+    {
+      "source": "NativeCanonicalLogclockObstructionFinite.lean",
+      "sha256": "5986026b74ad50149d332dee004cba6fb219632674fca38099e83a7ca70e34f7",
+      "kind": "axiom_check_on_exact_source_plus_prints",
+      "declarations": [
+        "Bgs.NativeCanonicalLogclockObstructionFinite.finite_budget",
+        "Bgs.NativeCanonicalLogclockObstructionFinite.weighted_mass_cap",
+        "Bgs.NativeCanonicalLogclockObstructionFinite.empirical_cell_l1",
+        "Bgs.NativeCanonicalLogclockObstructionFinite.alias_no_wrap",
+        "Bgs.NativeCanonicalLogclockObstructionFinite.nonnegative_square_cap",
+        "Bgs.NativeCanonicalLogclockObstructionFinite.collision_sum_bound",
+        "Bgs.NativeCanonicalLogclockObstructionFinite.grid_normalization",
+        "Bgs.NativeCanonicalLogclockObstructionFinite.shift_multiple",
+        "Bgs.NativeCanonicalLogclockObstructionFinite.short_split_effect",
+        "Bgs.NativeCanonicalLogclockObstructionFinite.excess_from_spikes"
+      ],
+      "exit": 0,
+      "stdout": "'Bgs.NativeCanonicalLogclockObstructionFinite.finite_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCanonicalLogclockObstructionFinite.weighted_mass_cap' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCanonicalLogclockObstructionFinite.empirical_cell_l1' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCanonicalLogclockObstructionFinite.alias_no_wrap' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeCanonicalLogclockObstructionFinite.nonnegative_square_cap' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCanonicalLogclockObstructionFinite.collision_sum_bound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCanonicalLogclockObstructionFinite.grid_normalization' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeCanonicalLogclockObstructionFinite.shift_multiple' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeCanonicalLogclockObstructionFinite.short_split_effect' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCanonicalLogclockObstructionFinite.excess_from_spikes' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCanonicalLogclockObstructionFinite.finite_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCanonicalLogclockObstructionFinite.weighted_mass_cap' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCanonicalLogclockObstructionFinite.empirical_cell_l1' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCanonicalLogclockObstructionFinite.alias_no_wrap' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeCanonicalLogclockObstructionFinite.nonnegative_square_cap' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCanonicalLogclockObstructionFinite.collision_sum_bound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCanonicalLogclockObstructionFinite.grid_normalization' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeCanonicalLogclockObstructionFinite.shift_multiple' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeCanonicalLogclockObstructionFinite.short_split_effect' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCanonicalLogclockObstructionFinite.excess_from_spikes' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+    },
+    {
+      "source": "NativeExactPrefixTaggedUniversalityFinite.lean",
+      "sha256": "9f653864eb98e45aa2dbaf7206a9ed7404ea5d6c3cc34b19153bbd083aebcc51",
+      "kind": "compiled",
+      "exit": 0,
+      "stdout": "'Bgs.NativeExactPrefixTaggedUniversality.floor_budget_telescopes' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeExactPrefixTaggedUniversality.hard_fill_or_delete' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeExactPrefixTaggedUniversality.no_sum_alias' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeExactPrefixTaggedUniversality.difference_alias_only_equal' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeExactPrefixTaggedUniversality.high_amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeExactPrefixTaggedUniversality.nonresonant_placement' depends on axioms: [propext]\n'Bgs.NativeExactPrefixTaggedUniversality.cap_uses_only_first_tail' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeExactPrefixTaggedUniversality.circular_shift_preserves_det_exponent' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeExactPrefixTaggedUniversality.real_reserve_zero_preserves_sum' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeExactPrefixTaggedUniversality.band_cross_average' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "source": "NativeExactPrefixTaggedUniversalityFinite.lean",
+      "sha256": "9f653864eb98e45aa2dbaf7206a9ed7404ea5d6c3cc34b19153bbd083aebcc51",
+      "kind": "axiom_check_on_exact_source_plus_prints",
+      "declarations": [
+        "Bgs.NativeExactPrefixTaggedUniversality.floor_budget_telescopes",
+        "Bgs.NativeExactPrefixTaggedUniversality.hard_fill_or_delete",
+        "Bgs.NativeExactPrefixTaggedUniversality.no_sum_alias",
+        "Bgs.NativeExactPrefixTaggedUniversality.difference_alias_only_equal",
+        "Bgs.NativeExactPrefixTaggedUniversality.high_amplitude",
+        "Bgs.NativeExactPrefixTaggedUniversality.nonresonant_placement",
+        "Bgs.NativeExactPrefixTaggedUniversality.cap_uses_only_first_tail",
+        "Bgs.NativeExactPrefixTaggedUniversality.circular_shift_preserves_det_exponent",
+        "Bgs.NativeExactPrefixTaggedUniversality.real_reserve_zero_preserves_sum",
+        "Bgs.NativeExactPrefixTaggedUniversality.band_cross_average"
+      ],
+      "exit": 0,
+      "stdout": "'Bgs.NativeExactPrefixTaggedUniversality.floor_budget_telescopes' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeExactPrefixTaggedUniversality.hard_fill_or_delete' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeExactPrefixTaggedUniversality.no_sum_alias' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeExactPrefixTaggedUniversality.difference_alias_only_equal' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeExactPrefixTaggedUniversality.high_amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeExactPrefixTaggedUniversality.nonresonant_placement' depends on axioms: [propext]\n'Bgs.NativeExactPrefixTaggedUniversality.cap_uses_only_first_tail' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeExactPrefixTaggedUniversality.circular_shift_preserves_det_exponent' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeExactPrefixTaggedUniversality.real_reserve_zero_preserves_sum' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeExactPrefixTaggedUniversality.band_cross_average' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeExactPrefixTaggedUniversality.floor_budget_telescopes' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeExactPrefixTaggedUniversality.hard_fill_or_delete' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeExactPrefixTaggedUniversality.no_sum_alias' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeExactPrefixTaggedUniversality.difference_alias_only_equal' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeExactPrefixTaggedUniversality.high_amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeExactPrefixTaggedUniversality.nonresonant_placement' depends on axioms: [propext]\n'Bgs.NativeExactPrefixTaggedUniversality.cap_uses_only_first_tail' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeExactPrefixTaggedUniversality.circular_shift_preserves_det_exponent' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeExactPrefixTaggedUniversality.real_reserve_zero_preserves_sum' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeExactPrefixTaggedUniversality.band_cross_average' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "source": "NativePrincipalValueMinimalTypeFinite.lean",
+      "sha256": "904c6f86d5468c6e398a4f7ed6718ab92ba5a4c2ed6d586939e262a040e1c48a",
+      "kind": "compiled",
+      "exit": 0,
+      "stdout": "'Bgs.NativePrincipalValueMinimalType.finite_stieltjes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrincipalValueMinimalType.inner_hard_abel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrincipalValueMinimalType.outer_odd_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrincipalValueMinimalType.support_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrincipalValueMinimalType.sq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrincipalValueMinimalType.support_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrincipalValueMinimalType.type_excess_factor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrincipalValueMinimalType.collapsed_type_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrincipalValueMinimalType.two_ray_density' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrincipalValueMinimalType.two_ray_slope' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "source": "NativePrincipalValueMinimalTypeFinite.lean",
+      "sha256": "904c6f86d5468c6e398a4f7ed6718ab92ba5a4c2ed6d586939e262a040e1c48a",
+      "kind": "axiom_check_on_exact_source_plus_prints",
+      "declarations": [
+        "Bgs.NativePrincipalValueMinimalType.finite_stieltjes",
+        "Bgs.NativePrincipalValueMinimalType.inner_hard_abel",
+        "Bgs.NativePrincipalValueMinimalType.outer_odd_numerator",
+        "Bgs.NativePrincipalValueMinimalType.support_square",
+        "Bgs.NativePrincipalValueMinimalType.sq_nonneg",
+        "Bgs.NativePrincipalValueMinimalType.support_upper",
+        "Bgs.NativePrincipalValueMinimalType.type_excess_factor",
+        "Bgs.NativePrincipalValueMinimalType.collapsed_type_square",
+        "Bgs.NativePrincipalValueMinimalType.two_ray_density",
+        "Bgs.NativePrincipalValueMinimalType.two_ray_slope"
+      ],
+      "exit": 0,
+      "stdout": "'Bgs.NativePrincipalValueMinimalType.finite_stieltjes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrincipalValueMinimalType.inner_hard_abel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrincipalValueMinimalType.outer_odd_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrincipalValueMinimalType.support_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrincipalValueMinimalType.sq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrincipalValueMinimalType.support_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrincipalValueMinimalType.type_excess_factor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrincipalValueMinimalType.collapsed_type_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrincipalValueMinimalType.two_ray_density' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrincipalValueMinimalType.two_ray_slope' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrincipalValueMinimalType.finite_stieltjes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrincipalValueMinimalType.inner_hard_abel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrincipalValueMinimalType.outer_odd_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrincipalValueMinimalType.support_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrincipalValueMinimalType.sq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrincipalValueMinimalType.support_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrincipalValueMinimalType.type_excess_factor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrincipalValueMinimalType.collapsed_type_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrincipalValueMinimalType.two_ray_density' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrincipalValueMinimalType.two_ray_slope' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "source": "NativeSingleCalendarOracleFinite.lean",
+      "sha256": "fdb23cf75c158a913ad3a927b6488c3d0e6b464e6c08d0727e28f0b313e4bf3e",
+      "kind": "compiled",
+      "exit": 0,
+      "stdout": ""
+    },
+    {
+      "source": "NativeSingleCalendarOracleFinite.lean",
+      "sha256": "fdb23cf75c158a913ad3a927b6488c3d0e6b464e6c08d0727e28f0b313e4bf3e",
+      "kind": "axiom_check_on_exact_source_plus_prints",
+      "declarations": [
+        "Bgs.NativeSingleCalendarOracleFinite.successiveDiff",
+        "Bgs.NativeSingleCalendarOracleFinite.finiteNeumannResidual"
+      ],
+      "exit": 0,
+      "stdout": "'Bgs.NativeSingleCalendarOracleFinite.successiveDiff' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeSingleCalendarOracleFinite.finiteNeumannResidual' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "source": "NativeSparseAllClockComparabilityFinite.lean",
+      "sha256": "42f220a6373910d97bbaf752c0639a840355e350fc2ceff3e0e48f5d54fef7e9",
+      "kind": "compiled",
+      "exit": 0,
+      "stdout": "'Bgs.NativeSparseAllClockComparabilityFinite.two_pile_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSparseAllClockComparabilityFinite.counterrotating' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSparseAllClockComparabilityFinite.centroid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSparseAllClockComparabilityFinite.cubic_displacement_budget' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSparseAllClockComparabilityFinite.variance_complete_real' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSparseAllClockComparabilityFinite.sector_mass_diff' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSparseAllClockComparabilityFinite.retained_label_charge' does not depend on any axioms\n'Bgs.NativeSparseAllClockComparabilityFinite.zero_sum_plane' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSparseAllClockComparabilityFinite.modal_sqrt_threshold' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSparseAllClockComparabilityFinite.exact_local_tv_union' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+    },
+    {
+      "source": "NativeSparseAllClockComparabilityFinite.lean",
+      "sha256": "42f220a6373910d97bbaf752c0639a840355e350fc2ceff3e0e48f5d54fef7e9",
+      "kind": "axiom_check_on_exact_source_plus_prints",
+      "declarations": [
+        "Bgs.NativeSparseAllClockComparabilityFinite.two_pile_sum",
+        "Bgs.NativeSparseAllClockComparabilityFinite.counterrotating",
+        "Bgs.NativeSparseAllClockComparabilityFinite.centroid",
+        "Bgs.NativeSparseAllClockComparabilityFinite.cubic_displacement_budget",
+        "Bgs.NativeSparseAllClockComparabilityFinite.variance_complete_real",
+        "Bgs.NativeSparseAllClockComparabilityFinite.sector_mass_diff",
+        "Bgs.NativeSparseAllClockComparabilityFinite.retained_label_charge",
+        "Bgs.NativeSparseAllClockComparabilityFinite.zero_sum_plane",
+        "Bgs.NativeSparseAllClockComparabilityFinite.modal_sqrt_threshold",
+        "Bgs.NativeSparseAllClockComparabilityFinite.exact_local_tv_union"
+      ],
+      "exit": 0,
+      "stdout": "'Bgs.NativeSparseAllClockComparabilityFinite.two_pile_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSparseAllClockComparabilityFinite.counterrotating' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSparseAllClockComparabilityFinite.centroid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSparseAllClockComparabilityFinite.cubic_displacement_budget' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSparseAllClockComparabilityFinite.variance_complete_real' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSparseAllClockComparabilityFinite.sector_mass_diff' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSparseAllClockComparabilityFinite.retained_label_charge' does not depend on any axioms\n'Bgs.NativeSparseAllClockComparabilityFinite.zero_sum_plane' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSparseAllClockComparabilityFinite.modal_sqrt_threshold' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSparseAllClockComparabilityFinite.exact_local_tv_union' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSparseAllClockComparabilityFinite.two_pile_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSparseAllClockComparabilityFinite.counterrotating' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSparseAllClockComparabilityFinite.centroid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSparseAllClockComparabilityFinite.cubic_displacement_budget' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSparseAllClockComparabilityFinite.variance_complete_real' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSparseAllClockComparabilityFinite.sector_mass_diff' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSparseAllClockComparabilityFinite.retained_label_charge' does not depend on any axioms\n'Bgs.NativeSparseAllClockComparabilityFinite.zero_sum_plane' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSparseAllClockComparabilityFinite.modal_sqrt_threshold' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSparseAllClockComparabilityFinite.exact_local_tv_union' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+    },
+    {
+      "source": "NativeStaticHiddenCanonicalSidebandFinite.lean",
+      "sha256": "8106148d324efc776cc5393404bb63bf75697220a4a9aebdab8e828aa55362f7",
+      "kind": "compiled",
+      "exit": 0,
+      "stdout": "'Bgs.NativeStaticHiddenCanonicalSidebandFinite.unique_harmonic' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeStaticHiddenCanonicalSidebandFinite.original_fourier_gap' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeStaticHiddenCanonicalSidebandFinite.norm_product' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeStaticHiddenCanonicalSidebandFinite.rotate_invariance' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeStaticHiddenCanonicalSidebandFinite.bulk_exceptional_expansion' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeStaticHiddenCanonicalSidebandFinite.first_bessel_sign' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeStaticHiddenCanonicalSidebandFinite.count_parity' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeStaticHiddenCanonicalSidebandFinite.square_root_population' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeStaticHiddenCanonicalSidebandFinite.two_boundary_tiles' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "source": "NativeStaticHiddenCanonicalSidebandFinite.lean",
+      "sha256": "8106148d324efc776cc5393404bb63bf75697220a4a9aebdab8e828aa55362f7",
+      "kind": "axiom_check_on_exact_source_plus_prints",
+      "declarations": [
+        "Bgs.NativeStaticHiddenCanonicalSidebandFinite.unique_harmonic",
+        "Bgs.NativeStaticHiddenCanonicalSidebandFinite.original_fourier_gap",
+        "Bgs.NativeStaticHiddenCanonicalSidebandFinite.norm_product",
+        "Bgs.NativeStaticHiddenCanonicalSidebandFinite.rotate_invariance",
+        "Bgs.NativeStaticHiddenCanonicalSidebandFinite.bulk_exceptional_expansion",
+        "Bgs.NativeStaticHiddenCanonicalSidebandFinite.first_bessel_sign",
+        "Bgs.NativeStaticHiddenCanonicalSidebandFinite.count_parity",
+        "Bgs.NativeStaticHiddenCanonicalSidebandFinite.square_root_population",
+        "Bgs.NativeStaticHiddenCanonicalSidebandFinite.two_boundary_tiles"
+      ],
+      "exit": 0,
+      "stdout": "'Bgs.NativeStaticHiddenCanonicalSidebandFinite.unique_harmonic' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeStaticHiddenCanonicalSidebandFinite.original_fourier_gap' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeStaticHiddenCanonicalSidebandFinite.norm_product' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeStaticHiddenCanonicalSidebandFinite.rotate_invariance' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeStaticHiddenCanonicalSidebandFinite.bulk_exceptional_expansion' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeStaticHiddenCanonicalSidebandFinite.first_bessel_sign' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeStaticHiddenCanonicalSidebandFinite.count_parity' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeStaticHiddenCanonicalSidebandFinite.square_root_population' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeStaticHiddenCanonicalSidebandFinite.two_boundary_tiles' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeStaticHiddenCanonicalSidebandFinite.unique_harmonic' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeStaticHiddenCanonicalSidebandFinite.original_fourier_gap' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeStaticHiddenCanonicalSidebandFinite.norm_product' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeStaticHiddenCanonicalSidebandFinite.rotate_invariance' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeStaticHiddenCanonicalSidebandFinite.bulk_exceptional_expansion' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeStaticHiddenCanonicalSidebandFinite.first_bessel_sign' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeStaticHiddenCanonicalSidebandFinite.count_parity' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeStaticHiddenCanonicalSidebandFinite.square_root_population' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeStaticHiddenCanonicalSidebandFinite.two_boundary_tiles' depends on axioms: [propext, Quot.sound]\n"
+    }
+  ]
+}
