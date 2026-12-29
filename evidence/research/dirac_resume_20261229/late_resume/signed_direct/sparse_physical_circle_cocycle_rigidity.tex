@@ -1,0 +1,58 @@
+\subsection{Sparse primitive retuning is impossible for a regular physical scalar cocycle}
+Keep the actual fixed map $F$, the literal nonzero coupling, and the full exact W6 primitive monodromies $T_{\gamma,N}$. For a circle-valued H\"older function $w_N$ on the same $F$, put
+\[
+ W_N(x,m)=\prod_{j<m}w_N(F^jx),\qquad
+ \eta_\gamma=W_N(x_\gamma,d_\gamma),\qquad
+ S_m=\sum_{\substack{d_\gamma=m\\\eta_\gamma\ne1}}m|\operatorname{Tr}T_{\gamma,N}|.
+\]
+The scalar phase on an $r$-lap repeat is $\eta_\gamma^r$. This is a regular scalar action change, not a perturbation of $F$ or a claim that arbitrary $w_N$ gives a quantum propagator. Suppose $J=[a,b]\subset(0,\infty)$, $a<b$, and uniformly over integer $m\in JN$ both $S_m\leq \exp(o(N))$ and $1+[w_N]_\alpha=\exp(o(N))$ for a fixed positive H\"older exponent. Then for some $c,c'>0$ and all large $N$,
+\begin{align*}
+ |\eta_\gamma-1|&\leq C d_\gamma e^{-cN}\quad(d_\gamma\leq bN),\\
+ \left|\sum_{d\mid m}\sum_{d_\gamma=d}d(\eta_\gamma^{m/d}-1)
+ \operatorname{Tr}(T_{\gamma,N}^{m/d})\right|&\leq e^{-c'N}\quad(m\in JN).
+\end{align*}
+In particular there is no nonvanishing canonical-value change by such a rephase when $J$ contains the canonical band, even if the comparison is not itself an exact unitary polynomial. This excludes the sparse independent primitive modification mechanism of TRACE2265 for this regular physical class. It does not evaluate native $J_2$ or prove BGS. At a fixed sufficiently large $N$, if the classical half-pressure-weighted fraction of changed primitive multipliers tends to zero through all sufficiently large periods, every primitive multiplier is exactly one. The same holds for W6 changed fractions exponentially small with exponent greater than $2C/N^2$ in the ground-modulus comparison, in particular for TRACE2265's all-clock polynomial absolute support.
+
+\paragraph{Native support and symbolic weights.}
+Write $\psi=-\phi/2$, $P=P_F(\psi)>0$ for the half-density potential and its pressure. TRACE1223 gives $\sum_{F^m x=x}e^{S_m\psi(x)}=e^{Pm}(1+O(q^m))$, proper-repeat classical weight $O(1)$, and for primitive period $m$ the two-sided ground comparison
+\[
+ C^{-1}e^{S_m\psi(x)-Cm/N^2}\leq |\operatorname{Tr}T_{\gamma,N}|\leq Ce^{S_m\psi(x)+Cm/N^2}.
+\]
+The full proper-divisor absolute W6 amplitude is at most $Ce^{Cm/N^2}$. To avoid confusing $S_m$ for the changed mass with a Birkhoff sum, the latter always carries its observable as an argument. Define
+\[
+ \epsilon_{N,m}(\delta)=e^{-Pm}\sum_{F^m x=x}e^{S_m\psi(x)}
+ \mathbf1_{|W_N(x,m)-1|>\delta}.
+\]
+The assumed support bound implies $\epsilon_{N,m}(0)\leq e^{-\eta N}$ uniformly on the band for some $\eta>0$. At fixed $N$, the stated exponentially sparse W6 fraction transfers by the same comparison and the upper bound $C e^{(P+C/N^2)m}$ for the entire primitive mass.
+
+Take a polygonal Markov partition of the bare cat map and push it by the structural conjugacy. The finite stable and unstable sides are contained in individual global stable or unstable leaves. Such a leaf contains at most one periodic point: if two periodic points lie on it, their separation along common multiples of the periods tends to zero and is constant there. Hence the periodic boundary set is finite; stable and unstable boundary invariance implies a periodic point avoiding the boundary at one iterate avoids it throughout. Every other periodic point has a unique period-preserving symbolic code. For its fixed primitive Markov shift write $\pi:\Sigma\to\mathbb T^2$, $f=\psi\circ\pi-P$ (pressure zero), and $w=w_N\circ\pi$. Agreement on centered radius $r$ implies $|w(x)-w(y)|\leq H\theta^r$ with fixed $\theta<1$ and $H\leq C(1+[w_N]_\alpha)$. For each initial symbol $s$ choose a fixed cylinder starting at $s$ and containing a word whose projection at one site avoids the boundary; a fixed connecting word exists by primitivity. Weighted periodic roots in any one of these cylinders have mass $\geq c_0>0$ for all large periods by the marked symbolic pressure estimate of \texttt{weighted\_periodic\_equidistribution.md}, applied to the normalized half-potential. The argument there is symbolic and independent of the particular equilibrium measure. Bounded distortion on common length-$l$ words follows by summing geometric variations in distance from the nearer endpoint.
+
+\paragraph{Two lengths and the insertion ratio.}
+Fix a symbolic periodic motif $p$ of length $k$, starting at $s$, and write $W_p$ for its phase product. For every $n$-periodic rooted word $y$ in the chosen cylinder at $s$, insert $p^r$ and $p^{r+1}$ after $y$ to obtain $x_r=(y p^r)^\infty$ and $x_{r+1}=(y p^{r+1})^\infty$ of lengths $m=n+rk$ and $m+k$. Both maps from $y$ are injective, including geometrically because the codes avoid the boundary. Bounded distortion on the two component words gives
+\[
+ S_m f(x_r)\geq S_n f(y^\infty)+rS_k f(p^\infty)-C_0.
+\]
+Hence the $y$-weight on which either inserted multiplier is $\delta$-away from one is at most
+\[
+ C e^{C_1(r+1)k}(\epsilon_{N,m}(\delta)+\epsilon_{N,m+k}(\delta)),
+ \qquad C_1=1+\|f\|_\infty.
+\]
+If this is below $c_0$, choose a common good $y$. Align its two $y$ blocks; at site $j$ they have centered agreement radius at least $rk+\min(j,n-1-j)$, so their total phase comparison costs $CH\theta^{rk}$. Align the first $\lfloor r/2\rfloor$ copies of $p$ at the left endpoint and the others at the right endpoint, leaving one inserted central copy in the longer word. All matched $p$ positions and the inserted copy relative to $p^\infty$ have agreement radius at least $(\lfloor r/2\rfloor-1)k$. Unit modulus telescoping yields
+\[
+ |W_p-1|\leq 2\delta+CH(1+(r+1)k)\theta^{(\lfloor r/2\rfloor-1)k}.
+\]
+Crucially there is no factor $n$ here. At fixed $N$, hold $r$ fixed, then take $n$ arbitrarily large under the vanishing support fraction, then $r\to\infty$; this gives exact triviality for all symbolic periodic products. For the growing band use $n=\lceil aN\rceil$, $c_2>0$ sufficiently small that $2c_2<b-a$ and $2C_1c_2<\eta/2$, $\kappa=c_2/10$, and $r=\lfloor c_2N/k\rfloor$ for $k\leq\kappa N$. Then both lengths lie in the band, $(r+1)k\leq2c_2N$, and $(\lfloor r/2\rfloor-1)k\geq c_2N/4$. Take $\delta=0$ to obtain exponentially small phase deviation for every symbolic loop of length at most $\kappa N$.
+
+\paragraph{Short loops imply a uniformly accurate gauge.}
+Choose $\ell=\lfloor c_4N\rfloor$ with $8\ell+O(1)\leq\kappa N$ and approximate $w$ by one representative value $w_\ell$ on each centered $(2\ell+1)$-word, with sup error $H\theta^\ell$. The higher-block directed graph has vertices of length $2\ell$, edges of length $2\ell+1$ and diameter at most $D=2\ell+L_0$ by primitivity. Each loop of length $j\leq 2D+1$ codes a true periodic sequence, and its edge product differs from the original multiplier by at most $jH\theta^\ell$. It is therefore exponentially close to one, uniformly. From a root vertex choose outgoing paths $A_v$ and returning paths $B_v$ of length $\leq D$, and let $q(v)$ be the product along $A_v$. For an edge $e:v\to u$ the loops $A_veB_u$ and $A_uB_u$ imply
+\[
+ |w_\ell(e)-q(u)/q(v)|\leq 2e^{-c_5N}.
+\]
+Thus $w$ differs uniformly by $e^{-c_6N}$ from the symbolic coboundary $q\circ\sigma/q$, and every symbolic periodic product of period $d$ differs from one by at most $d e^{-c_6N}$, including long periods. This applies to every geometric primitive outside the finite boundary set. No symbolic gauge descent is needed.
+
+\paragraph{Geometric boundary and full W6 trace.}
+For a finite boundary primitive point $p$ of period $k$, use the structural conjugacy to the bare cat, translate its corresponding periodic point to the origin and use the linear toral iterate $A$ of step $k$. The homoclinic group is dense: stable projections of integer vectors give a dense subgroup of the irrational stable line, whose projection in the torus is dense. Pick a homoclinic excursion with a point projecting to a point outside the Markov boundary. Write an integer vector $b=b_s+b_u$ in its stable and unstable projections and take lifts $h_j=A^jb_s$ for $j\geq0$, $h_j=-A^jb_u$ otherwise. Both decay exponentially in $|j|$ and $Ah_j\equiv h_{j+1}\pmod{\mathbb Z^2}$. For integer $r$ the sums $y_{r,t}=\sum_{l\in\mathbb Z}h_{t+lr}\pmod{\mathbb Z^2}$ converge absolutely and give exact $r$-periodic points of $A$ (the only integer seam discrepancy is from $j=-1$). For $|t|\leq r/2$ they differ from $h_t$ by $O(e^{-c(r-|t|)})$. Conjugate to the actual $F^k$ using its H\"older structural conjugacy; the rate remains exponential. The time-zero point tends to the chosen off-boundary point, so these orbits eventually have period-preserving codes as $F^{kr}$-fixed points (least period unnecessary).
+
+Let $\omega(x)=\prod_{j<k}w_N(F^jx)$, $\omega_p=\omega(p)$. For fixed $w_N$, the ratio of the product on this $r$-periodic orbit to $\omega_p^r$ converges to the absolutely convergent unit-circle homoclinic product $\prod_{t\in\mathbb Z}\omega(h_t^F)/\omega_p$. Comparing consecutive lengths gives $\omega_p=1$ when all off-boundary multipliers are one. In the growing band choose $r=\lfloor c_7N\rfloor$ with $kr,k(r+1)\leq bN$. Compare finite centered homoclinic truncations: both their tail differences and the periodic-versus-homoclinic error are bounded by $C_pH'r e^{-c_pr}$ with $H'\leq C_p(1+[w_N]_\alpha)=e^{o(N)}$. Consecutive periodic products therefore have ratio $\omega_p$ to exponential accuracy; both are already exponentially close to one by the symbolic gauge bound. Taking the minimum rate over the fixed finite boundary set proves the stated all-orbit bound.
+
+For $m\in JN$ the primitive first-lap change is bounded by $S_m m e^{-cN}$, exponentially small. The proper-divisor changes are bounded by $m e^{-cN}Ce^{Cm/N^2}$ because $|\eta^r-1|\leq r|\eta-1|$ and the W6 absolute proper-divisor bound applies. Thus the complete trace difference is exponentially small. Since the native unitary traces are bounded by $N$ and the canonical band has $O(N)$ terms, the squared trace difference divided by $N^2$ is $o(1)$ even for the nonunitary comparison. More quantitatively, the proof still applies for $S_m\leq e^{\sigma N}$ with a sufficiently small fixed $\sigma>0$: choose the bad-weight exponent $\eta=Pa/2$ first (restricting $\sigma<Pa/4$), then all short-loop and boundary rates independently of $\sigma$, then take $\sigma<c/2$. Consequently nonvanishing canonical-value change requires exponential weighted changed support at some proportional clock. TRACE1243's distinct rational-grid homoclinic stabilization requires a dimension-independent $C^2$ real observable and exact arithmetic denominators. The present conclusion instead uses the finite-band sparse-support constraint and a regular scalar circle cocycle, without any rational grid. No claim is made that the actual fixed physical phases are sparsely different from any reference, or that their full signed complement has been estimated.
