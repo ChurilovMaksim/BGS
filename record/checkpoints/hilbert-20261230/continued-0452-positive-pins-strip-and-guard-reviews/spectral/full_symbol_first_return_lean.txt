@@ -1,0 +1,96 @@
+NativeFullSymbolPressureFirstReturnFinite.lean:72:29: error: Tactic `decide` failed for proposition
+  9461727 / 10000000 + 1762747 / 1000000 / 2 - 63 / 40 * (1159 / 1000) >
+      10036371 / 10000000 + 1762749 / 1000000 / 2 - 13 / 8 * (1159 / 1000) ∧
+    10624621 / 10000000 + 1762747 / 1000000 / 2 - 67 / 40 * (1159 / 1000) >
+        10036371 / 10000000 + 1762749 / 1000000 / 2 - 13 / 8 * (1159 / 1000) ∧
+      10035856 / 10000000 + 1762747 / 1000000 / 2 - 13 / 8 * (1159 / 1000) > 0 ∧
+        2 * (10035856 / 10000000 + 1762747 / 1000000 / 2 - 13 / 8 * (1159 / 1000)) >
+            9462182 / 10000000 + 1762749 / 1000000 / 2 - 63 / 40 * (1159 / 1000) ∧
+          2 * (10035856 / 10000000 + 1762747 / 1000000 / 2 - 13 / 8 * (1159 / 1000)) >
+            10625217 / 10000000 + 1762749 / 1000000 / 2 - 67 / 40 * (1159 / 1000)
+because its `Decidable` instance
+  instDecidableAnd
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `instDecidableAnd`, `instDecidableEqBool`, `Bool.decEq`, `Int.decLt`, `Int.decNonneg`, and `Rat.instDecidableLt`, reduction got stuck at the `Decidable` instance
+  match
+    (10036371 / 10000000 + 1762749 / 1000000 / 2 - 13 / 8 * (1159 / 1000)).blt
+      (9461727 / 10000000 + 1762747 / 1000000 / 2 - 63 / 40 * (1159 / 1000)),
+    true with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+NativeFullSymbolPressureFirstReturnFinite.lean:74:29: error: Tactic `decide` failed for proposition
+  9461727 / 10000000 + 1791759 / 1000000 / 2 - 63 / 40 * (1168 / 1000) >
+      10036371 / 10000000 + 1791760 / 1000000 / 2 - 13 / 8 * (1168 / 1000) ∧
+    10624621 / 10000000 + 1791759 / 1000000 / 2 - 67 / 40 * (1168 / 1000) >
+        10036371 / 10000000 + 1791760 / 1000000 / 2 - 13 / 8 * (1168 / 1000) ∧
+      10035856 / 10000000 + 1791759 / 1000000 / 2 - 13 / 8 * (1168 / 1000) > 0 ∧
+        2 * (10035856 / 10000000 + 1791759 / 1000000 / 2 - 13 / 8 * (1168 / 1000)) >
+            9462182 / 10000000 + 1791760 / 1000000 / 2 - 63 / 40 * (1168 / 1000) ∧
+          2 * (10035856 / 10000000 + 1791759 / 1000000 / 2 - 13 / 8 * (1168 / 1000)) >
+            10625217 / 10000000 + 1791760 / 1000000 / 2 - 67 / 40 * (1168 / 1000)
+because its `Decidable` instance
+  instDecidableAnd
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `instDecidableAnd`, `instDecidableEqBool`, `Bool.decEq`, `Int.decLt`, `Int.decNonneg`, and `Rat.instDecidableLt`, reduction got stuck at the `Decidable` instance
+  match
+    (10036371 / 10000000 + 1791760 / 1000000 / 2 - 13 / 8 * (1168 / 1000)).blt
+      (9461727 / 10000000 + 1791759 / 1000000 / 2 - 63 / 40 * (1168 / 1000)),
+    true with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+NativeFullSymbolPressureFirstReturnFinite.lean:76:83: error: Tactic `decide` failed for proposition
+  1 - 2 * (13 / 8 * (1161 / 1000) - 10036371 / 10000000) / (1762749 / 1000000) < -(1 / 1000)
+because its `Decidable` instance
+  (1 - 2 * (13 / 8 * (1161 / 1000) - 10036371 / 10000000) / (1762749 / 1000000)).instDecidableLt (-(1 / 1000))
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `instDecidableEqBool`, `Bool.decEq`, `Int.decLt`, `Int.decNonneg`, and `Rat.instDecidableLt`, reduction got stuck at the `Decidable` instance
+  match (1 - 2 * (13 / 8 * (1161 / 1000) - 10036371 / 10000000) / (1762749 / 1000000)).blt (-(1 / 1000)), true with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+NativeFullSymbolPressureFirstReturnFinite.lean:78:81: error: Tactic `decide` failed for proposition
+  1 - 2 * (13 / 8 * (117 / 100) - 10036371 / 10000000) / (1791760 / 1000000) < -(1 / 1000)
+because its `Decidable` instance
+  (1 - 2 * (13 / 8 * (117 / 100) - 10036371 / 10000000) / (1791760 / 1000000)).instDecidableLt (-(1 / 1000))
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `instDecidableEqBool`, `Bool.decEq`, `Int.decLt`, `Int.decNonneg`, and `Rat.instDecidableLt`, reduction got stuck at the `Decidable` instance
+  match (1 - 2 * (13 / 8 * (117 / 100) - 10036371 / 10000000) / (1791760 / 1000000)).blt (-(1 / 1000)), true with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+NativeFullSymbolPressureFirstReturnFinite.lean:80:75: error: Tactic `decide` failed for proposition
+  1 - 2 * (13 / 8 * (6 / 5) - 10036371 / 10000000) / (1791760 / 1000000) < -(1 / 20)
+because its `Decidable` instance
+  (1 - 2 * (13 / 8 * (6 / 5) - 10036371 / 10000000) / (1791760 / 1000000)).instDecidableLt (-(1 / 20))
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `instDecidableEqBool`, `Bool.decEq`, `Int.decLt`, `Int.decNonneg`, and `Rat.instDecidableLt`, reduction got stuck at the `Decidable` instance
+  match (1 - 2 * (13 / 8 * (6 / 5) - 10036371 / 10000000) / (1791760 / 1000000)).blt (-(1 / 20)), true with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+'Bgs.NativeFullSymbolPressure.exact_recover' depends on axioms: [propext, Quot.sound]
+'Bgs.NativeFullSymbolPressure.exact_forward' depends on axioms: [propext, Quot.sound]
+'Bgs.NativeFullSymbolPressure.direct_zero_relation' depends on axioms: [propext, Quot.sound]
+'Bgs.NativeFullSymbolPressure.exact_closure' depends on axioms: [propext, Quot.sound]
+'Bgs.NativeFullSymbolPressure.upper_signed_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeFullSymbolPressure.lower_signed_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeFullSymbolPressure.derivative_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeFullSymbolPressure.reflected_inner_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeFullSymbolPressure.precise_threeguard' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Bgs.NativeFullSymbolPressure.loose_threeguard' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Bgs.NativeFullSymbolPressure.native_sharp_excision' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Bgs.NativeFullSymbolPressure.native_loose_excision' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Bgs.NativeFullSymbolPressure.stronger_old_excision' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Exact full-symbol Fourier graph: 4445 integer states, 685563 edges.
