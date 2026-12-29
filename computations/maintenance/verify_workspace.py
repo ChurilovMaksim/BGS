@@ -253,6 +253,20 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'independent_bare_register_escape',
+    'independent_macro_disintegration',
+    'independent_tangent_shadow_controls',
+    'verify_common_origin_secular_lift',
+    'verify_independent_all_clock_single_seam',
+    'verify_independent_bare_register',
+    'verify_independent_colored_euler_switch',
+    'verify_independent_secular_lift',
+    'verify_macroscopic_conditional_cauchy_drift',
+    'verify_native_all_clock_single_seam_cyclic_euler_switch',
+    'verify_native_bare_register_maximal_resolvent',
+    'verify_native_cyclic_colored_euler_switch_heat',
+    'verify_native_intensity_tangent_and_unsigned_shadow',
+    'verify_unmeasured_adaptive_bare_register_escape',
     'verify_independent_balanced_square_root',
     'verify_independent_grand_calendar_det',
     'verify_native_balanced_grand_cyclic_sewing',

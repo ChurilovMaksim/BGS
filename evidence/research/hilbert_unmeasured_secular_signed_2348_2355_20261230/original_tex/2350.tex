@@ -1,0 +1,188 @@
+\section{The single distinguished seam: the exact signed Euler profile
+at every Heisenberg
+clock}\label{the-single-distinguished-seam-the-exact-signed-euler-profile-at-every-heisenberg-clock}
+
+Use the actual generator eigenbasis, notation, compact \(s=m/N\) band,
+and fixed \(k\ge2\) of the audited-source candidate
+\texttt{native\_cyclic\_colored\_euler\_switch\_heat\_and\_exact\_signed\_sector.md}.
+This is a separate extension. Set \(m=kH+r\), \(0\le r<k\). For \(r=0\)
+use the old divisible-clock relations unchanged. For \(r>0\) use the
+following specific rooted-color relations and then take the union over
+all cyclic relative target offsets. No divisibility subsequence remains.
+
+Write \(X_u^a=x_{u+aH}\) for \(0\le u<H,\ 0\le a<k\); the \(r\)
+remaining states are \(x_{kH},\ldots,x_{m-1}\). The vertex relation
+\(\mathcal O_0\) requires equality of the column state multisets at
+every \(u\); its remaining states are free on both sides. The edge
+relation \(\mathcal E_0\) requires equality of the directed-edge
+multisets for each interior \(u<H-1\), and at the seam the following
+\emph{path-segment} multiset:
+\[(X_{H-1}^a,X_0^{a+1}),\quad 0\le a<k-1;\qquad
+ (X_{H-1}^{k-1},x_{kH},\ldots,x_{m-1},X_0^0).\] The long segment is a
+single \emph{distinguished} edge with its full ordered interior
+retained, and is never identified with a short edge. Denote the two
+corresponding once-counted unions over rotations of the target by
+\(\mathcal O,\mathcal E\). These definitions on nondivisible clocks are
+new; for example \(\mathcal E_0\) does not simply ignore the \(r\) extra
+physical transitions. In every case \(\mathcal E\subset\mathcal O\), and
+edge matching preserves the product of every entry of the actual
+unitary, including all kick phases.
+
+\textbf{Theorem.} For \emph{all} integers \(m\) in the positive compact
+Heisenberg band, uniformly at the literal coupling,
+\[S(\mathcal E)=\frac{m}k C_k(s)+o(m),\qquad S(\mathcal O)=m+o(m),\qquad
+ S(\mathcal O\setminus\mathcal E)=m[1-C_k(s)/k]+o(m),
+ \quad C_k(s)=\frac{\sinh(ks/2)}{\sinh(s/2)} .\] Thus the full canonical
+contribution is \(\int_{5/4}^{7/4}sw(s)[1-C_k(s)/k]\,ds\), with
+\textbf{no} density factor \(1/k\). For \(k=2\) the integrand is
+\(s w(s)[1-\cosh(s/2)]\); the integral is approximately
+\(-1.18963826924723\). This is an actual once-counted interference
+sector in the state-word expansion, \textbf{not} by itself a
+contribution with the same indexing in the W6 primitive expansion. It
+exists for the bare map in this generator basis too, so it cannot be
+substituted for the full targeted \(-4/3\). TRACE1371's full modular
+multiset result and its special staggered \(k=2\) case are prior. For
+growing \(k\) no within-clock error uniformity is asserted here.
+
+\subsection{1. Incoherent sewing and the root at the long
+segment}\label{incoherent-sewing-and-the-root-at-the-long-segment}
+
+For \(r>0\), after summing the additional \(r\) states in \(|A|^2\), the
+column law has \(P^{\otimes k}\) through the interior and at the seam
+the ordinary \(k\)-cycle permutation of slots, but with a \textbf{single
+\(P^{r+1}\) in place of its \(P\)}. This follows by multiplication of
+the positive stochastic powers along that single unmarked path. In
+particular its normalization is still exactly \(\operatorname{Tr}P^m\).
+A gap of \(h\) column transitions across the seam has independent slot
+transitions of powers \(h,\ldots,h,h+r\) up to the deterministic
+permutation; the other gaps have powers \(h\) on every slot. Hence every
+long gap \(h\ge\ell=C_k\log N\) has all kernel entries
+\(N^{-k}(1+O_k(N^{-3}))\); for every positive short gap each slot has
+maximum arrival probability at most \(p_*\). The Poisson factorial,
+cluster, half-bridge exponential-integrability, and good-event arguments
+of the divisible-clock proof consequently hold without change. A
+half-interval traversing this seam still has an open product law with
+one more fixed \(P^r\) on a slot and one relabeling, both bistochastic
+and satisfying exactly the conditional single-gap bounds just used. The
+auxiliary \(r\) interior states need not be sampled independently of
+their endpoints.
+
+Exclude collisions at both seam endpoints as well as neighboring
+collision columns and multiple collisions in a column; the total
+exceptional event is \(o(1)\). On its complement all transitions at each
+phase are distinct as colored edges. Choices of pairings at collisions
+are the same switches, with first-return permutation \(\sigma\prod T\).
+There is now exactly \textbf{one} admissible root of a single circuit:
+phase zero immediately after traversing its unique distinguished long
+edge. Walking the circuit \(k\) times around the \(H\) phases, this
+choice places that long edge precisely at the last passage through the
+seam; every other start at phase zero puts its internal states at the
+wrong positions. Conversely the original \(m\)-letter target fixes this
+root, the edges and all pairings, since no ordinary parallel edges occur
+and the long one is unique. In particular a folded circuit is expanded
+by its stored ordered interior, not by \(P^{r+1}\) or \(U^{r+1}\) on
+this edge-selected event. With arbitrary exceptional labels,
+distinguishing all edge occurrences still bounds the number of eligible
+targets by \(k(k!)^{J_c}\); the same exponential moment bound removes
+these sources. The fixed-offset contribution, including the actual
+squared source weights, is therefore
+\[S(\mathcal E_0)=C_k(s)/k+o(1),\qquad r>0 .\] The finite
+exponential-sum formula for individual switches survives with this same
+\(1/k\) change. This is the reason not to multiply the divisible-clock
+fixed-offset result by \(m\).
+
+\subsection{2. Vertex-only seam and surviving permutation
+trace}\label{vertex-only-seam-and-surviving-permutation-trace}
+
+In \(S(\mathcal O_0)\), in contrast, the two extra state strings are
+free and coherent, so they sum to factors of \(U^{r+1}\) and its
+conjugate, not stochastic powers. Write \(D\) for the phase-multiset
+projection on \(\mathrm{End}((\mathbb C^N)^{\otimes k})\),
+\(Q=\mathrm{Ad}(U^{\otimes k})\), and \(T=DQD\) on \(\mathrm{ran}D\). By
+TRACE1371 its reducing fixed space is the span \(\mathcal W\) of the
+permutation operators, and the complementary norm is bounded by a fixed
+\(\rho_1<1\). With \(R\) the cyclic slot shift and \(B\) conjugation by
+a unitary consisting of \(R\) and a single-site \(U^r\), the exact trace
+is \(\operatorname{Tr}[(DQ)^H B]\), using the convention that \(D\)
+enforces the receiving column. Indeed along the seam insert \(r\) extra
+one-body unitaries at that slot in addition to the ordinary last step;
+\(Q\) commutes with cyclic slot shifts and these single-site powers.
+Equivalently move the free seam contraction to the end of the trace with
+one boundary \(D\); either convention yields the same
+\(\mathcal W\)-compression. The off-\(\mathcal W\) trace has modulus at
+most \(N^{2k}\rho_1^{H-1}\), since \((DQ)^H=T^{H-1}DQ\), \(DQ\) and its
+adjoint fix \(\mathcal W\), and \(B\) is unitary. There is no assumption
+that \(B\) preserves the span.
+
+Normalize \(W_\pi=N^{-k/2}\operatorname{Perm}(\pi)\). Their Gram has
+entries \(N^{\#\mathrm{cyc}(\pi^{-1}\theta)-k}\), hence equals
+\(I+O_k(1/N)\) in norm for fixed \(k\). The trace of the
+\(\mathcal W\)-compression of \(B\) differs from
+\(\sum_\pi\langle W_\pi,BW_\pi\rangle\) by \(O_k(1/N)\), using this Gram
+inverse and bounded pairings. To compute each diagonal pairing, write
+the boundary unitary as \(R\) times a one-slot \(U^r\) (conjugating by
+\(R\) just relabels the site). Conjugating one permutation by this
+unitary gives the rotated permutation \(R\pi R^{-1}\) times a product of
+one-slot unitaries. If \(R\pi R^{-1}\ne\pi\), the normalized trace
+against \(W_\pi\) is \(O_k(1/N)\): expand the permutation contraction by
+its cycles, each yielding an ordinary trace of a product of unitaries
+with modulus at most \(N\), and there are at most \(k-1\) cycles. If
+they agree, \(\pi\) is one of the \(k\) powers of the full cyclic shift.
+The identity contributes one exactly. Every other such power moves the
+special slot, so the \(U^r\) and \(U^{-r}\) occur at distinct slots
+after removing the permutation and give the product
+\(|\operatorname{Tr}(U^r)/N|^2\). Thus for \(r>0\),
+\[S(\mathcal O_0)=1+(k-1)|\operatorname{Tr}(U^r)/N|^2
+             +O_k(N^{-1}+N^{2k}\rho_1^{H-1})=1+o(1).\] The last equality
+uses the existing actual pressure-prefix trace estimate TRACE632 C4 at a
+\emph{fixed} nonzero \(r<k\), not at the long physical clock. The same
+vanishing holds for the bare cat at each fixed \(r\) (its normalized
+fixed-iterate trace tends to zero); no assertion is made for arbitrary
+common couplings that might lack this bound. For \(k=2,r=1\) this agrees
+to the stated precision with TRACE1371's exact two-vector Gram formula.
+At \(r=0\) all \(k\) powers contribute instead, as in the
+divisible-clock source.
+
+\subsection{3. No hidden multiplicity of
+offsets}\label{no-hidden-multiplicity-of-offsets}
+
+For \(r>0\) there are \(m\) candidate offsets, with no row-period
+symmetry to divide out automatically. At a compatible offset \(d\),
+choose in each source column \(t\) a matching permutation \(\pi_{d,t}\)
+from its \(k\) ordinary positions to the \(k\) target positions of that
+column; repeated labels do not obstruct choosing a witness. This
+bijection maps \(t+iH\) to \(t+\pi_{d,t}(i)H+d\bmod m\) and leaves only
+\(r\) positions on either shore unpaired. At two different offsets
+\(d_1,d_2\) the target image intersection has at least \(m-2r\)
+positions. Each common target induces an equality edge between the two
+source preimages, in a directed graph of in-/out-degree at most one. A
+self-loop at \(t+iH\) requires
+\[H(\pi_{d_1,t}(i)-\pi_{d_2,t}(i))=d_2-d_1\bmod m .\] The order of \(H\)
+modulo \(m\) is \(m/\gcd(H,r)\ge m/r\). Thus for all large \(m\) the
+difference in \([-(k-1),k-1]\) solving this congruence, if any, is a
+single fixed \textbf{nonzero} integer. It cannot be the rowwise
+difference on an entire permutation column because the sum of those
+differences is zero. There are at most \((k-1)H\) loops; at least
+\(H-r\) nontrivial equality edges remain. Each path or cycle of length
+at least two forces at least half the number of nonloop edges to repeat
+earlier source slots. In summing the source squared weight, drop its
+closing stochastic transition and use \(p_*\) at those forced positions
+and stochastic mass one elsewhere, starting at an arbitrary one of \(N\)
+labels. This frozen-witness upper bound is \(Np_*^{(H-r)/2}\). Summing
+at most \(m^2(k!)^{2H}\) choices gives the full ambiguous-source bound.
+The per-offset row and column degree is at most \(N^r(k!)^H\), even with
+unrestricted extra states. The same Cauchy--Schwarz argument as in the
+divisible proof then bounds the entire correction to once-counting by
+\(e^{-c_k m\log N}\). It applies to both the edge and vertex relations,
+regardless of parallel edges or root degeneracies.
+
+Multiply the \(r>0\) fixed-offset values by \(m\), and use the divisible
+result when \(r=0\). There are only \(k\) possible residues, so
+subsequence convergence on each residue and \(s\to s_0\) is uniform on
+every compact positive band. The full ordinary-clock Riemann sum yields
+the displayed integral. In particular the previously omitted residue
+classes are not filled in by pretending that \(k\) divides \(m\); they
+have a different root multiplicity and a different boundary projection.
+The argument does not evaluate the complete complement outside the
+vertex relation, higher-order Sine statistics, or the physical W6
+expansion.

@@ -1,5 +1,17 @@
 # Theorem families and their limits
 
+## 2026-12-30: unmeasured register escape, full-clock negative Euler sector, secular and inverse results
+
+- **BGS-TRACE-2348 (proved at stated scope):** [True unmeasured adaptive bare-register escape over moving polynomial and Heisenberg clocks](../mathematics/fixed-map/registration_trace_2348.md). Literal fixed strength and N=41^n: the entire bare phase-register collision measure of every fixed order k≥2 tends to c_k Haar, as opposed to a bare atom. All adaptive CN cells and bounded-contraction block-trace channels escape on every growing moving window, including physical Heisenberg; canonical diagonal mass o(1) vs bare 112/5. No bound on growing-norm coherent all-label interference or the unrestricted statistic.
+- **BGS-TRACE-2349 (proved at stated scope):** [Exact native colored Euler switch heat profile and extensive negative interference](../mathematics/fixed-map/registration_trace_2349.md). For every fixed k≥2 and true m=kH comparable to N, actual per-column directed-edge equality yields once-counted m sinh(ks/2)/(k sinh(s/2))+o(m); complete vertex-multiset-minus-edge sector is m times one minus the normalized hyperbolic factor. Single-offset Poisson switch heat and exponential UI, explicit divisible-clock integral. Same sector exists at bare strength; not unrestricted W6 cancellation.
+- **BGS-TRACE-2350 (proved at stated scope):** [Distinguished-seam exact signed Euler profile throughout all Heisenberg clocks](../mathematics/fixed-map/registration_trace_2350.md). For arbitrary m=kH+r at fixed k≥2, true stored ordered long segment supplies one root when r>0 and all m offsets. Free coherent vertex-only seam has one asymptotically surviving permutation. Same extensive negative profile across every clock, with no density factor in integral (k=2 approximately −1.18963826924723). Distinct physical state-word sectors need not be additive and do not determine the unrestricted W6 or BGS target.
+- **BGS-TRACE-2351 (proved at stated scope):** [Universal microscopic secular lift and exact independent Cauchy escaped intensity](../mathematics/fixed-map/registration_trace_2351.md). For arbitrary deterministic circular spectra with one uniform origin, ergodic vague limit of intensity rho yields joint convergence of the unchanged normalized entire characteristic polynomial with exactly independent Cauchy drift width pi(1-rho). At full component intensity even without ergodicity no drift survives. Weak Sine2 iff compact-open convergence to CUE stochastic zeta, no variance or count-square UI premise; does not establish physical convergence.
+- **BGS-TRACE-2352 (proved at stated scope):** [Macroscopic disintegration of secular drift and nonergodic lossless obstruction](../mathematics/fixed-map/registration_trace_2352.md). For an arbitrary deterministic limiting macroscopic spectral measure, joint one-origin limits satisfy the conditional Cauchy characteristic identity for invariant drift and component intensity, conditional intensity dominated by macroscopic density, and exact conditional drift at component saturation. An explicit K-fold quantile lift with uniform macro law and mean microscopic intensity one has nonzero drift; mere mean intensity saturation is insufficient. No physical law inferred.
+- **BGS-TRACE-2353 (proved at stated scope):** [Full native unmarked intensity tangent code for arbitrary dates and multilevel algebraic filters](../mathematics/fixed-map/registration_trace_2353.md). At literal 41-power pin all independent projective tangent planes and distinct nonconstant algebraic raw intensity filters of echelon degree have nonvanishing full derivative determinant under the stated rank conditions; includes N−1 arbitrary positive dates and simultaneous multilevel aggregate. Local exact coordinate and finite algebraic field extension, not quantitative conditioning or global competitor uniqueness.
+- **BGS-TRACE-2354 (proved at stated scope):** [Exact two-date unsigned projector-response inverse of the native spectrum](../mathematics/fixed-map/registration_trace_2354.md). At every positive actual date, one trace intensity and O(N) even raw moments of its infinitesimal absolute rank-one Haar response identify the powered physical spectrum against arbitrary competitors modulo rotation/reflection. Two coprime dates, including consecutive Heisenberg dates, remove lifting ambiguity modulo dihedral symmetry. No eigenstate address, no rate, no replacement of the physical fixed map by the probe law.
+- **BGS-TRACE-2355 (proved at stated scope):** [Actual unmeasured one- and two-copy maximal bare spectral register resolvent](../mathematics/fixed-map/registration_trace_2355.md). For true U and Ad U the full centered bare spectral probability-register resolvent tends to zero in Hilbert H^{-s} weak L1 of a single common angular origin, uniformly over cone depths and adaptive H^s probes, s>1/2. Includes exact real boundary and residue variation tail characterization, and explicit bare lower floor; the grouped residue display, not intermediate diagonal energy, is basis independent. No control of the deterministic exceptional angular pin, full V or weak Sine.
+
+
 ## 2026-12-30: uniform physical cyclic sewing and balanced square-root transition
 
 - **BGS-TRACE-2346 (proved at stated scope):** [Uniform all-order physical balanced-calendar determinant and controlled even expansion](../mathematics/fixed-map/registration_trace_2346.md). For genuine physical geometric-adjacency blocks, trace-ideal tensor control gives an arbitrary-power approximation simultaneously for every polynomial number of disjoint slots. After normalized geometric gap and cyclic-successor averaging, the full grand series is absolutely convergent at polynomial distance from the unit circle, with explicit beta/hook determinant and uniform even inverse-dimension expansion to arbitrary fixed order. The abstract determinant and reflection parity are already in TRACE1023, here the uniform physical approximation and computed low-degree coefficients are justified. No unnormalized overlap union or unmeasured BGS assertion.
@@ -1483,7 +1495,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2284 registered claims: 2213 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2292 registered claims: 2221 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1650,7 +1662,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2174 claims)
+### TRACE family (2182 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3828,5 +3840,13 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2345` | **PROVED** | Balanced physical multi-anchor sewing, extensive Fejer offshifts and full Abel-energy identity |
 | `BGS-TRACE-2346` | **PROVED** | Uniform all-order physical balanced-calendar determinant and controlled even expansion |
 | `BGS-TRACE-2347` | **PROVED** | Relative Bell-loop control and a square-root block-count crossover at prescribed Heisenberg clocks |
+| `BGS-TRACE-2348` | **PROVED** | True unmeasured adaptive bare-register escape over moving polynomial and Heisenberg clocks |
+| `BGS-TRACE-2349` | **PROVED** | Exact native colored Euler switch heat profile and extensive negative interference |
+| `BGS-TRACE-2350` | **PROVED** | Distinguished-seam exact signed Euler profile throughout all Heisenberg clocks |
+| `BGS-TRACE-2351` | **PROVED** | Universal microscopic secular lift and exact independent Cauchy escaped intensity |
+| `BGS-TRACE-2352` | **PROVED** | Macroscopic disintegration of secular drift and nonergodic lossless obstruction |
+| `BGS-TRACE-2353` | **PROVED** | Full native unmarked intensity tangent code for arbitrary dates and multilevel algebraic filters |
+| `BGS-TRACE-2354` | **PROVED** | Exact two-date unsigned projector-response inverse of the native spectrum |
+| `BGS-TRACE-2355` | **PROVED** | Actual unmeasured one- and two-copy maximal bare spectral register resolvent |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
