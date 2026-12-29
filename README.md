@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2250 registered claims; latest TRACE: BGS-TRACE-2313.**
-Proved at stated scope: 2179; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2253 registered claims; latest TRACE: BGS-TRACE-2316.**
+Proved at stated scope: 2182; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,9 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2316](mathematics/fixed-map/registration_trace_2316.md) | Actual cyclic soft union of all smooth long-run marks has arbitrary signed suppression | proved |
+| [BGS-TRACE-2315](mathematics/fixed-map/registration_trace_2315.md) | Arbitrary signed suppression of fixed smooth chronological runs with unchanged actual TRACE765 graph weights | proved |
+| [BGS-TRACE-2314](mathematics/fixed-map/registration_trace_2314.md) | Actual corrected multiplicative chronological marked transfer and signed Heisenberg graph suppression | proved |
 | [BGS-TRACE-2313](mathematics/fixed-map/registration_trace_2313.md) | Actual pressure-controlled averaged two-variable complex angular extension of the physical determinant ratio | proved |
 | [BGS-TRACE-2312](mathematics/fixed-map/registration_trace_2312.md) | Exact rational-character Casimir shells and signed cumulative rectangular criterion | proved |
 | [BGS-TRACE-2311](mathematics/fixed-map/registration_trace_2311.md) | Exact actual order-one signed phase-bin Gram of doubled-log native physical insertions | proved |
@@ -141,9 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2303](mathematics/fixed-map/registration_trace_2303.md) | True chronological quantum aperture norm bound and critical classical mark obstruction | proved |
 | [BGS-TRACE-2302](mathematics/fixed-map/registration_trace_2302.md) | Exact native critical fixed-point run Poisson retention and lattice-sensitive signed Gram normalization | proved |
 | [BGS-TRACE-2301](mathematics/fixed-map/registration_trace_2301.md) | Exact operator-uniform Heisenberg dephasing void equivalence and nuclear assignment/Hessian response | proved |
-| [BGS-TRACE-2300](mathematics/fixed-map/registration_trace_2300.md) | Protected p/q balanced native insertion directly yields negative polynomial sectors at the same clock | proved |
-| [BGS-TRACE-2299](mathematics/fixed-map/registration_trace_2299.md) | Actual same-source internal cross-bin compensation for every fixed insertion multiplicity | proved |
-| [BGS-TRACE-2298](mathematics/fixed-map/registration_trace_2298.md) | Mandatory arbitrary fixed-polynomial signed compensation from actual multiple fixed-point insertions | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
