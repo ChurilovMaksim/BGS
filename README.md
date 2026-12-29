@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2190 registered claims; latest TRACE: BGS-TRACE-2253.**
-Proved at stated scope: 2119; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2205 registered claims; latest TRACE: BGS-TRACE-2268.**
+Proved at stated scope: 2134; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2268](mathematics/fixed-map/registration_trace_2268.md) | Actual finite parity and uncensored pair deficit through 41^33 and higher-order layered Cayley transport | proved |
+| [BGS-TRACE-2267](mathematics/fixed-map/registration_trace_2267.md) | Actual unprobed short-clock trace signal and sharp Heisenberg instability despite complete controlled short-data agreement | proved |
+| [BGS-TRACE-2266](mathematics/fixed-map/registration_trace_2266.md) | Calibrated controlled periodic-character identification and exact one-clock quantum-only operator tomography | proved |
+| [BGS-TRACE-2265](mathematics/fixed-map/registration_trace_2265.md) | Sharp sparse full signed Euler retuning under exact finite spectral closure and atomic weighted cost | proved |
+| [BGS-TRACE-2264](mathematics/fixed-map/registration_trace_2264.md) | Exact circular spectral self-translation, periodic local limits and native topological roughness of almost-commuting order shifts; sub-Planck index exclusion and second-order spectral rigidity | proved |
+| [BGS-TRACE-2263](mathematics/fixed-map/registration_trace_2263.md) | Layered transport controls complete uncensored pair law and literal native half-frame predictor obstruction through dimension 41^31 | proved |
+| [BGS-TRACE-2262](mathematics/fixed-map/registration_trace_2262.md) | Radial reciprocal logarithmic escape and antiperiodic secular parity Fourier necessity for weak unmarked Sine₂ | proved |
+| [BGS-TRACE-2261](mathematics/fixed-map/registration_trace_2261.md) | Nonnative crystalline spectrum matching exact native short complex traces, nonresonance, all marked coherent dispersion and periodic-character spectral observations | proved |
+| [BGS-TRACE-2260](mathematics/fixed-map/registration_trace_2260.md) | Controlled ordinary spectral traces recover individual periodic orbit stability and relative action, and directed quantum commutator tomography of the classical map | proved |
+| [BGS-TRACE-2259](mathematics/fixed-map/registration_trace_2259.md) | Genuine Planck radial winding Haar law and all polynomial measurements of true W6 intensity | proved |
+| [BGS-TRACE-2258](mathematics/fixed-map/registration_trace_2258.md) | Weak Sine₂ forces an explicit half-frame spectral-density lower bound and optimal chronological innovation energies | proved |
+| [BGS-TRACE-2257](mathematics/fixed-map/registration_trace_2257.md) | Reciprocal-energy clock stability and period-one cyclic-factor obstruction to every mixing unmarked local limit | proved |
+| [BGS-TRACE-2256](mathematics/fixed-map/registration_trace_2256.md) | Actual periodic-character equivalence of unmarked microscopic smooth quantizations; winding gauge and factorial even-jet determinacy | proved |
+| [BGS-TRACE-2255](mathematics/fixed-map/registration_trace_2255.md) | True native W6 superlinear angular and polynomial radial joint laws and the functional winding transition | proved |
+| [BGS-TRACE-2254](mathematics/fixed-map/registration_trace_2254.md) | Full unmarked microscopic crystal rigidity from sharp Nyquist extremality and one self-consistent half-frame residual | proved |
 | [BGS-TRACE-2253](mathematics/fixed-map/registration_trace_2253.md) | Multipole reciprocal CUE boundary classification, sharp typical scale and necessary energy divergence for any weak Sine₂ spectrum | proved |
-| [BGS-TRACE-2252](mathematics/fixed-map/registration_trace_2252.md) | True native W6 multivariate sharp local large deviations, microcanonical Brownian bridge and polynomial radial resolution | proved |
-| [BGS-TRACE-2251](mathematics/fixed-map/registration_trace_2251.md) | Gaussian ordered spectral transport over the complete infinite-dimensional smooth perturbation ball of the literal spectrum | proved |
-| [BGS-TRACE-2250](mathematics/fixed-map/registration_trace_2250.md) | Absolute entropy-scar excision from the genuine canonical and factorial tests; common-origin local weak law stability | proved |
-| [BGS-TRACE-2249](mathematics/fixed-map/registration_trace_2249.md) | Uniform forward hyperbolic coherent dispersion and all-order one-sided Planck graph deletion in the actual spectrum | proved |
-| [BGS-TRACE-2248](mathematics/fixed-map/registration_trace_2248.md) | Sharp linear and nonlinear Nyquist frontiers and inverse rigidity for the complete unmarked canonical trace | proved |
-| [BGS-TRACE-2247](mathematics/fixed-map/registration_trace_2247.md) | Rank-sensitive mixed quantum entropy and level-two scarcity of exceptional actual quantum states | proved |
-| [BGS-TRACE-2246](mathematics/fixed-map/registration_trace_2246.md) | Sharp radial moderate tails at Planck angular resolution for genuine native W6 coefficients | proved |
-| [BGS-TRACE-2245](mathematics/fixed-map/registration_trace_2245.md) | Exact native algebraic charge-measurement rank, inverse secular pinning and explicit cubic 41-adic rank floor | proved |
-| [BGS-TRACE-2244](mathematics/fixed-map/registration_trace_2244.md) | Brownian microscopes and realized quadratic variation of a single genuine Heisenberg pulse; sharp maximal universal Gaussian slope | proved |
-| [BGS-TRACE-2243](mathematics/fixed-map/registration_trace_2243.md) | Exact reciprocal symmetric-power energy, sharp circular-beta collision tail and CUE boundary Palm collapse | proved |
-| [BGS-TRACE-2242](mathematics/fixed-map/registration_trace_2242.md) | Gaussian-action path moderate deviations of actual primitive trajectories inside a microscopic genuine complex W6 cell | proved |
-| [BGS-TRACE-2241](mathematics/fixed-map/registration_trace_2241.md) | The physical Sine₂ pair measure is equivalent to one Gaussian short-pulse path; uniform Gaussian replacement of the full unitary diagonal | proved |
-| [BGS-TRACE-2240](mathematics/fixed-map/registration_trace_2240.md) | Uniform complex long-trace waveform excludes isolated Dirichlet sites and forces a positive-jump shape for true band-fluctuation limits | proved |
-| [BGS-TRACE-2239](mathematics/fixed-map/registration_trace_2239.md) | A single microscopic maximal-occupancy criterion for one complete band fluctuation and its two-sided variance scale | proved |
-| [BGS-TRACE-2238](mathematics/fixed-map/registration_trace_2238.md) | Arbitrary-multiplicity confluent eigenvalue sampling at every nonzero algebraic native pin | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

@@ -71221,6 +71221,657 @@
         "mathematics/fixed-map/reciprocal_energy_necessary_divergence_for_weak_sine.md"
       ],
       "boundary": "Haar U(N) only: fixed positive integer pole charges and arbitrary deterministic weakly convergent mixtures on the closed polydisk, survival of interior Gaussian analytic mass and boundary mass collapse, exact finite tilted trace moments and typical N^-2 << E_N << N^-1. Separately, for every simple odd deterministic spectrum, weak common-origin Sine₂ entails N²E_N→infinity by a uniform fractional bound on Cauchy-smoothed count discrepancy. No actual native E_N estimate or proof of its convergence."
+    },
+    {
+      "id": "BGS-TRACE-2254",
+      "title": "Full unmarked microscopic crystal rigidity from sharp Nyquist extremality and one self-consistent half-frame residual",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2254.md",
+      "dependencies": [
+        "BGS-TRACE-2241",
+        "BGS-TRACE-2248"
+      ],
+      "dependency_scope": "Every fixed positive d in the sharp nonlinear Nyquist extremal corridor: saturation of one half-integer tent forces the entire uncensored Fourier and pair measures and the weak common-origin law to be the uniformly shifted two-site period-two crystal. More generally one measured self-consistent half-frame residual forces and is equivalent to the full uncensored crystal pair and Fourier laws for every fixed 0<d<1, with no resonant exceptions. Does not assert saturation, residual convergence or a crystal law for the actual nonlinear map. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2254_2258_20261229/MANIFEST.json",
+        "evidence/research/dirac_2254_2258_20261229/finite_replay.json",
+        "evidence/research/dirac_2254_2258_20261229/README.md",
+        "evidence/research/dirac_2254_2258_20261229/audits/2254/independent_nyquist_crystal_inverse_review.md",
+        "evidence/research/dirac_2254_2258_20261229/audits/2254/independent_all_defect_crystal_review.md",
+        "evidence/research/dirac_2254_2258_20261229/audits/2254/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_nyquist_crystal_rigidity.py",
+        "computations/verification/verify_nyquist_one_frame_crystallization.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeNyquistCrystalRigidityFinite.lean",
+        "formalization/Bgs/NativeNyquistSpatialCrystalFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_crystal_w6_character_reciprocal_innovation_2254_2258.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_nyquist_extremizer_full_microscopic_crystal.md",
+        "mathematics/fixed-map/native_nyquist_one_frame_crystallization_all_defects.md"
+      ],
+      "boundary": "Every fixed positive d in the sharp nonlinear Nyquist extremal corridor: saturation of one half-integer tent forces the entire uncensored Fourier and pair measures and the weak common-origin law to be the uniformly shifted two-site period-two crystal. More generally one measured self-consistent half-frame residual forces and is equivalent to the full uncensored crystal pair and Fourier laws for every fixed 0<d<1, with no resonant exceptions. Does not assert saturation, residual convergence or a crystal law for the actual nonlinear map."
+    },
+    {
+      "id": "BGS-TRACE-2255",
+      "title": "True native W6 superlinear angular and polynomial radial joint laws and the functional winding transition",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2255.md",
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-629",
+        "BGS-TRACE-1132",
+        "BGS-TRACE-1521",
+        "BGS-TRACE-2235",
+        "BGS-TRACE-2242",
+        "BGS-TRACE-2246",
+        "BGS-TRACE-2252"
+      ],
+      "dependency_scope": "Actual genuine primitive W6 coefficient for N<m<2N: joint exponentially small mixed angular harmonics out to N^(1+epsilon) and growing real radial frequencies N^epsilon, exact local and relative rare probabilities at shrinking true radial and sub-1/N angular windows, signed opposite-sector products. For the wrapped radial cell, critical winding gives explicit theta mixture of bridges and the supercritical regime free Brownian path even conditionally on both rare cells; distinct unwrapped endpoint gives bridge. Earlier pure angular polynomial harmonics and parity interpolation TRACE629 credited. No subcritical zero-frequency law, no unfiltered signed plateau or local spectrum. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [
+        "EXT-PP-1990",
+        "EXT-BOWEN-1975-GIBBS-ANOSOV",
+        "EXT-KALININ-2011",
+        "EXT-ADLER-1996"
+      ],
+      "evidence": [
+        "evidence/research/dirac_2254_2258_20261229/MANIFEST.json",
+        "evidence/research/dirac_2254_2258_20261229/finite_replay.json",
+        "evidence/research/dirac_2254_2258_20261229/README.md",
+        "evidence/research/dirac_2254_2258_20261229/audits/2255/independent_super_review.md",
+        "evidence/research/dirac_2254_2258_20261229/audits/2255/independent_winding_review.md",
+        "evidence/research/dirac_2254_2258_20261229/audits/2255/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_true_w6_superlinear_angular.py",
+        "computations/verification/verify_true_w6_winding_transition.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6SuperlinearAngularJointFinite.lean",
+        "formalization/Bgs/W6WindingTransitionFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_crystal_w6_character_reciprocal_innovation_2254_2258.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_true_w6_superlinear_angular_polynomial_joint_law.md",
+        "mathematics/fixed-map/native_true_w6_winding_transition_functional_law.md"
+      ],
+      "boundary": "Actual genuine primitive W6 coefficient for N<m<2N: joint exponentially small mixed angular harmonics out to N^(1+epsilon) and growing real radial frequencies N^epsilon, exact local and relative rare probabilities at shrinking true radial and sub-1/N angular windows, signed opposite-sector products. For the wrapped radial cell, critical winding gives explicit theta mixture of bridges and the supercritical regime free Brownian path even conditionally on both rare cells; distinct unwrapped endpoint gives bridge. Earlier pure angular polynomial harmonics and parity interpolation TRACE629 credited. No subcritical zero-frequency law, no unfiltered signed plateau or local spectrum."
+    },
+    {
+      "id": "BGS-TRACE-2256",
+      "title": "Actual periodic-character equivalence of unmarked microscopic smooth quantizations; winding gauge and factorial even-jet determinacy",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2256.md",
+      "dependencies": [
+        "BGS-FM-007",
+        "BGS-TRACE-416",
+        "BGS-TRACE-1481",
+        "BGS-TRACE-1967",
+        "BGS-TRACE-1980",
+        "BGS-TRACE-2251"
+      ],
+      "dependency_scope": "All odd native dimensions: winding gauge with physical ordinary Weyl integer phase, real even-order corrections and quantitative stability of all fixed factorial orders under the stated operator remainder; sharp comparison thresholds are nonnative. Separately two actual uncorrected smooth circle-principal quantizations with equal products over every true classical periodic orbit have the same weak common-origin micro-spectrum up to explicitly computed integer shift, uniform ordered lag transport and conditional equivalence of full all-fixed-order signed factorial criterion under source bounds. Smooth checkerboard area Anosov extension at stated scope. Neither converse nor actual Sine₂ law is asserted. Earlier FM007, TRACE1481,1967,1980 credited. For uncorrected quantizations, successive formal smooth gauge jets are governed by classical periodic residual sums; the actual nonlinear map has an explicit nonzero first subprincipal fixed-point obstruction to second-order smooth operator conjugacy despite equal principal periodic characters. This is not a weak-spectrum inequivalence. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [
+        "EXT-DLW-2007-S1-LIVSIC",
+        "EXT-DLMM-1985-SMOOTH-LIVSIC",
+        "EXT-PP-1990",
+        "EXT-BOWEN-1975-GIBBS-ANOSOV"
+      ],
+      "evidence": [
+        "evidence/research/dirac_2254_2258_20261229/MANIFEST.json",
+        "evidence/research/dirac_2254_2258_20261229/finite_replay.json",
+        "evidence/research/dirac_2254_2258_20261229/README.md",
+        "evidence/research/dirac_2254_2258_20261229/audits/2256/independent_winding_factorial_jet_audit.md",
+        "evidence/research/dirac_2254_2258_20261229/audits/2256/verify_independent_winding_factorial_jets.py",
+        "evidence/research/dirac_2254_2258_20261229/audits/2256/independent_periodic_character_microscopic_equivalence_audit.md",
+        "evidence/research/dirac_2254_2258_20261229/audits/2256/independent_periodic_jet_obstructions_v2_audit.md",
+        "evidence/research/dirac_2254_2258_20261229/audits/2256/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_winding_jet_stability.py",
+        "computations/verification/verify_native_periodic_character_equivalence.py",
+        "computations/verification/verify_native_periodic_jet_obstruction.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeWindingGaugeFinite.lean",
+        "formalization/Bgs/NativePeriodicCharacterEquivalenceFinite.lean",
+        "formalization/Bgs/NativePeriodicJetObstructionFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_crystal_w6_character_reciprocal_innovation_2254_2258.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_winding_subprincipal_gauge_and_factorial_jet_determinacy_v2.md",
+        "mathematics/fixed-map/winding_even_jets_and_sharp_threshold_addendum_v3.md",
+        "mathematics/fixed-map/native_periodic_character_microscopic_equivalence_v2.md",
+        "mathematics/fixed-map/native_periodic_jet_obstructions_and_fixed_point_sharpness_v3.md"
+      ],
+      "boundary": "All odd native dimensions: winding gauge with physical ordinary Weyl integer phase, real even-order corrections and quantitative stability of all fixed factorial orders under the stated operator remainder; sharp comparison thresholds are nonnative. Separately two actual uncorrected smooth circle-principal quantizations with equal products over every true classical periodic orbit have the same weak common-origin micro-spectrum up to explicitly computed integer shift, uniform ordered lag transport and conditional equivalence of full all-fixed-order signed factorial criterion under source bounds. Smooth checkerboard area Anosov extension at stated scope. Neither converse nor actual Sine₂ law is asserted. Earlier FM007, TRACE1481,1967,1980 credited. For uncorrected quantizations, successive formal smooth gauge jets are governed by classical periodic residual sums; the actual nonlinear map has an explicit nonzero first subprincipal fixed-point obstruction to second-order smooth operator conjugacy despite equal principal periodic characters. This is not a weak-spectrum inequivalence."
+    },
+    {
+      "id": "BGS-TRACE-2257",
+      "title": "Reciprocal-energy clock stability and period-one cyclic-factor obstruction to every mixing unmarked local limit",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2257.md",
+      "dependencies": [
+        "BGS-TRACE-2243",
+        "BGS-TRACE-2253"
+      ],
+      "dependency_scope": "Every simple odd deterministic spectrum: asymptotic minimum N²E_N→pi/2 forces weak common-origin translated unit clock and mean absolute local test closeness to determinant-matched clock. On any bounded N²E_N subsequence, every stationary weak limit has unit intensity and a measurable period-one rotation factor via uniform ordinary centered count tightness and AGL; in particular no mixing or weakly mixing local process can arise. No pair moment UI inferred, no actual native reciprocal energy bound or BGS proof. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [
+        "EXT-AGL-2000-CYCLIC-FACTOR"
+      ],
+      "evidence": [
+        "evidence/research/dirac_2254_2258_20261229/MANIFEST.json",
+        "evidence/research/dirac_2254_2258_20261229/finite_replay.json",
+        "evidence/research/dirac_2254_2258_20261229/README.md",
+        "evidence/research/dirac_2254_2258_20261229/audits/2257/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_reciprocal_cyclic_factor_finite.py",
+        "computations/verification/verify_reciprocal_clock_minimum_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ReciprocalClockMinimumFinite.lean",
+        "formalization/Bgs/ReciprocalCyclicFactorFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_crystal_w6_character_reciprocal_innovation_2254_2258.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/reciprocal_near_minimum_forces_weak_clock_optional.md",
+        "mathematics/fixed-map/reciprocal_energy_finite_clock_scale_forces_cyclic_factor.md"
+      ],
+      "boundary": "Every simple odd deterministic spectrum: asymptotic minimum N²E_N→pi/2 forces weak common-origin translated unit clock and mean absolute local test closeness to determinant-matched clock. On any bounded N²E_N subsequence, every stationary weak limit has unit intensity and a measurable period-one rotation factor via uniform ordinary centered count tightness and AGL; in particular no mixing or weakly mixing local process can arise. No pair moment UI inferred, no actual native reciprocal energy bound or BGS proof."
+    },
+    {
+      "id": "BGS-TRACE-2258",
+      "title": "Weak Sine₂ forces an explicit half-frame spectral-density lower bound and optimal chronological innovation energies",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2258.md",
+      "dependencies": [
+        "BGS-TRACE-2241",
+        "BGS-TRACE-2248",
+        "BGS-TRACE-2254"
+      ],
+      "dependency_scope": "For any deterministic simple odd spectra whose one common-origin point-process law converges weakly to Sine₂, with no prior factorial uniform integrability: half-frame spectral measure dominates explicit reference density, all fixed-degree monic predictor innovations have explicit lower bounds, the actual self-consistent quadratic half-frame residual is at least 73/216 in liminf. Equality of one optimized innovation is equivalent to full uncensored pair convergence under the weak premise. No established native weak Sine₂ or value of the actual residual. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [
+        "EXT-SOSH-2000"
+      ],
+      "evidence": [
+        "evidence/research/dirac_2254_2258_20261229/MANIFEST.json",
+        "evidence/research/dirac_2254_2258_20261229/finite_replay.json",
+        "evidence/research/dirac_2254_2258_20261229/README.md",
+        "evidence/research/dirac_2254_2258_20261229/audits/2258/independent_predictor_review.md",
+        "evidence/research/dirac_2254_2258_20261229/audits/2258/verify_independent_predictor.py",
+        "evidence/research/dirac_2254_2258_20261229/audits/2258/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_weak_sine_innovation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeWeakSineInnovationFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_crystal_w6_character_reciprocal_innovation_2254_2258.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_weak_sine_unmarked_half_frame_innovation.md"
+      ],
+      "boundary": "For any deterministic simple odd spectra whose one common-origin point-process law converges weakly to Sine₂, with no prior factorial uniform integrability: half-frame spectral measure dominates explicit reference density, all fixed-degree monic predictor innovations have explicit lower bounds, the actual self-consistent quadratic half-frame residual is at least 73/216 in liminf. Equality of one optimized innovation is equivalent to full uncensored pair convergence under the weak premise. No established native weak Sine₂ or value of the actual residual."
+    },
+    {
+      "id": "BGS-TRACE-2259",
+      "title": "Genuine Planck radial winding Haar law and all polynomial measurements of true W6 intensity",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2259.md",
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-629",
+        "BGS-TRACE-765",
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1256",
+        "BGS-TRACE-2225",
+        "BGS-TRACE-2252",
+        "BGS-TRACE-2255"
+      ],
+      "dependency_scope": "Actual odd native N<m<2N: joint physical argument and N log|beta| modulo one with relative microscopic angular/radial cells, polynomial-transfer gap, shrinking true local/LD windows and conditional free Brownian path. At squared true coefficient intensity every fixed polynomial band and complete polynomial-size circular experiment has superpolynomial TV approximation by identical tests on one Haar point, preserving all deterministic aliases; at true half-density q=1 only the explicit bounded oscillation-dependent power range is claimed. No exponentially precise unfiltered signed cancellation or native quantum spectrum law. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [
+        "EXT-PP-1990",
+        "EXT-BOWEN-1975-GIBBS-ANOSOV"
+      ],
+      "evidence": [
+        "evidence/research/dirac_2259_2263_20261229/MANIFEST.json",
+        "evidence/research/dirac_2259_2263_20261229/finite_replay.json",
+        "evidence/research/dirac_2259_2263_20261229/README.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2259/independent_planck_radial_review.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2259/independent_allpower_review.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2259/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_true_w6_planck_radial_joint.py",
+        "computations/verification/verify_true_w6_all_polynomial_intensity.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6PlanckRadialJointFinite.lean",
+        "formalization/Bgs/W6AllPolynomialIntensityFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_planck_tomography_obstruction_parity_transport_2259_2263.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_true_w6_planck_radial_joint_winding_haar.md",
+        "mathematics/fixed-map/native_true_w6_all_polynomial_intensity_measurements.md"
+      ],
+      "boundary": "Actual odd native N<m<2N: joint physical argument and N log|beta| modulo one with relative microscopic angular/radial cells, polynomial-transfer gap, shrinking true local/LD windows and conditional free Brownian path. At squared true coefficient intensity every fixed polynomial band and complete polynomial-size circular experiment has superpolynomial TV approximation by identical tests on one Haar point, preserving all deterministic aliases; at true half-density q=1 only the explicit bounded oscillation-dependent power range is claimed. No exponentially precise unfiltered signed cancellation or native quantum spectrum law."
+    },
+    {
+      "id": "BGS-TRACE-2260",
+      "title": "Controlled ordinary spectral traces recover individual periodic orbit stability and relative action, and directed quantum commutator tomography of the classical map",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2260.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-017",
+        "BGS-TRACE-1481",
+        "BGS-TRACE-2256"
+      ],
+      "dependency_scope": "Original fixed odd native map and every fixed return clock m: controlled trivial-principal-periodic-product smooth phase probes isolate individual orbit stability in actual trace differences, relative action modulo one from odd dimensions N and 2N+1. Implementable quantum-only four-pulse mixed trace Hessian probes using U,U* and known symbols recover the oriented graph of the classical map via all fixed m and localization. These are controlled indexed families of ordinary spectra, not reconstruction from a lone fixed U, no growing clock, and no BGS evaluation. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2259_2263_20261229/MANIFEST.json",
+        "evidence/research/dirac_2259_2263_20261229/finite_replay.json",
+        "evidence/research/dirac_2259_2263_20261229/README.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2260/independent_trace_action_tomography_review.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2260/independent_trace_tomography_and_relative_action_audit.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2260/independent_directed_tomography_review.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2260/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_isolated_periodic_orbit_trace_tomography.py",
+        "computations/verification/verify_native_relative_periodic_action.py",
+        "computations/verification/verify_native_directed_commutator_hessian.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePeriodicOrbitTomographyFinite.lean",
+        "formalization/Bgs/NativeRelativePeriodicActionFinite.lean",
+        "formalization/Bgs/NativeDirectedCommutatorHessianFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_planck_tomography_obstruction_parity_transport_2259_2263.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_isolated_periodic_orbit_trace_tomography_v3.md",
+        "mathematics/fixed-map/native_full_relative_periodic_action_from_odd_spectra_v2.md",
+        "mathematics/fixed-map/native_directed_map_from_implementable_spectral_commutator_hessians.md"
+      ],
+      "boundary": "Original fixed odd native map and every fixed return clock m: controlled trivial-principal-periodic-product smooth phase probes isolate individual orbit stability in actual trace differences, relative action modulo one from odd dimensions N and 2N+1. Implementable quantum-only four-pulse mixed trace Hessian probes using U,U* and known symbols recover the oriented graph of the classical map via all fixed m and localization. These are controlled indexed families of ordinary spectra, not reconstruction from a lone fixed U, no growing clock, and no BGS evaluation."
+    },
+    {
+      "id": "BGS-TRACE-2261",
+      "title": "Nonnative crystalline spectrum matching exact native short complex traces, nonresonance, all marked coherent dispersion and periodic-character spectral observations",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2261.md",
+      "dependencies": [
+        "BGS-FM-007",
+        "BGS-TRACE-1594",
+        "BGS-TRACE-2218",
+        "BGS-TRACE-2249",
+        "BGS-TRACE-2254",
+        "BGS-TRACE-2256"
+      ],
+      "dependency_scope": "Passive explicitly nonnative simple comparisons on 41-power tower: exact prescribed logarithmic native complex prefix and determinant, all nonconstant-charge multiplicative monomials nonalgebraic, true period-two crystal residual, and deterministically selected Haar-conjugate basis satisfying uniform every forward Weyl history/coherent-center dispersion on the logarithmic corridor. A fixed finite family matches exact source-wise spectral observations and scalar Livsic shifts with common crystal. Does not preserve literal native F, eigenbasis, operator Egorov, Hamiltonian/metaplectic dynamics or actual symbolic conjugacy. Hence an insufficiency result for the specified spectral/dispersion observations, not a counterexample to fixed BGS. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [
+        "EXT-MECKES-MECKES-2013-UNITARY-CONCENTRATION",
+        "EXT-CS-2006"
+      ],
+      "evidence": [
+        "evidence/research/dirac_2259_2263_20261229/MANIFEST.json",
+        "evidence/research/dirac_2259_2263_20261229/finite_replay.json",
+        "evidence/research/dirac_2259_2263_20261229/README.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2261/independent_crystal_prefix_fundamental_review.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2261/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_nonnative_crystal_all_marked_coherent_dispersion.py",
+        "computations/verification/verify_nonnative_joint_crystal_periodic_character_observation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NonnativeCrystalAllMarkedCoherentFinite.lean",
+        "formalization/Bgs/NonnativeJointCrystalPeriodicCharacterFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_planck_tomography_obstruction_parity_transport_2259_2263.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/nonnative_crystal_exact_native_prefix_all_marked_coherent_dispersion.md",
+        "mathematics/fixed-map/nonnative_joint_crystal_periodic_character_observation_obstruction.md"
+      ],
+      "boundary": "Passive explicitly nonnative simple comparisons on 41-power tower: exact prescribed logarithmic native complex prefix and determinant, all nonconstant-charge multiplicative monomials nonalgebraic, true period-two crystal residual, and deterministically selected Haar-conjugate basis satisfying uniform every forward Weyl history/coherent-center dispersion on the logarithmic corridor. A fixed finite family matches exact source-wise spectral observations and scalar Livsic shifts with common crystal. Does not preserve literal native F, eigenbasis, operator Egorov, Hamiltonian/metaplectic dynamics or actual symbolic conjugacy. Hence an insufficiency result for the specified spectral/dispersion observations, not a counterexample to fixed BGS."
+    },
+    {
+      "id": "BGS-TRACE-2262",
+      "title": "Radial reciprocal logarithmic escape and antiperiodic secular parity Fourier necessity for weak unmarked Sine₂",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2262.md",
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-2071",
+        "BGS-TRACE-2243",
+        "BGS-TRACE-2253",
+        "BGS-TRACE-2257"
+      ],
+      "dependency_scope": "Any simple odd deterministic spectrum with weak common-origin Sine₂: for every fixed positive radial scale and Hardy power the logarithmic reciprocal radial mean and reciprocal norm must diverge; arbitrary slow comparison on literal tower, no universal N rate. All antiperiodic unmarked sign harmonics vanish uniformly and fixed low-band mass stays positive, forcing nonconstant normalized positive reciprocal-edge amplitudes. Actual leading physical orbit surrogate sign transfer uses exact registered trace residual and preserves bounded parity observables, not a proved actual harmonic limit. No actual spectrum asymptotic or proof of BGS. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [
+        "EXT-SOSH-2000"
+      ],
+      "evidence": [
+        "evidence/research/dirac_2259_2263_20261229/MANIFEST.json",
+        "evidence/research/dirac_2259_2263_20261229/finite_replay.json",
+        "evidence/research/dirac_2259_2263_20261229/README.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2262/independent_legacy_parity_transfer_review.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2262/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_parity_spectrum_finite.py",
+        "computations/verification/verify_reciprocal_radial_escape_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ParitySpectrumFinite.lean",
+        "formalization/Bgs/ReciprocalRadialEscapeFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_planck_tomography_obstruction_parity_transport_2259_2263.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_reciprocal_radial_log_escape_weak_sine_v2.md",
+        "mathematics/fixed-map/native_unmarked_parity_spectrum_weak_sine_v3.md"
+      ],
+      "boundary": "Any simple odd deterministic spectrum with weak common-origin Sine₂: for every fixed positive radial scale and Hardy power the logarithmic reciprocal radial mean and reciprocal norm must diverge; arbitrary slow comparison on literal tower, no universal N rate. All antiperiodic unmarked sign harmonics vanish uniformly and fixed low-band mass stays positive, forcing nonconstant normalized positive reciprocal-edge amplitudes. Actual leading physical orbit surrogate sign transfer uses exact registered trace residual and preserves bounded parity observables, not a proved actual harmonic limit. No actual spectrum asymptotic or proof of BGS."
+    },
+    {
+      "id": "BGS-TRACE-2263",
+      "title": "Layered transport controls complete uncensored pair law and literal native half-frame predictor obstruction through dimension 41^31",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2263.md",
+      "dependencies": [
+        "BGS-TRACE-672",
+        "BGS-TRACE-786",
+        "BGS-TRACE-807",
+        "BGS-TRACE-2009",
+        "BGS-TRACE-2258"
+      ],
+      "dependency_scope": "Deterministic all-label W1 transport to the bare nested reference lattices implies the full uncensored pair law and local squared-count UI, strengthening the genuine weak kick corridor logarithmic endpoint. At the literal t=10^-80 across all finite 41^n with 1<=n<=31, the true untrimmed order-ten half-frame predictor is strictly below 4/25, and below 2/25 up to n=28, versus weak-Sine necessary asymptotic innovation threshold. No infinite fixed coupling conclusion or BGS disproof. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2259_2263_20261229/MANIFEST.json",
+        "evidence/research/dirac_2259_2263_20261229/finite_replay.json",
+        "evidence/research/dirac_2259_2263_20261229/README.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2263/independent_native28_and31_full_transport_review.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2263/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_first28_half_frame.py",
+        "computations/verification/verify_layered_transport_uncensored_pair.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFirst28UnmarkedHalfFrameFinite.lean",
+        "formalization/Bgs/NativeLayeredTransportUncensoredPairFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_planck_tomography_obstruction_parity_transport_2259_2263.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_first_28_unmarked_ten_half_frame_revives.md",
+        "mathematics/fixed-map/native_layered_transport_uncensored_pair_and_31st_predictor.md"
+      ],
+      "boundary": "Deterministic all-label W1 transport to the bare nested reference lattices implies the full uncensored pair law and local squared-count UI, strengthening the genuine weak kick corridor logarithmic endpoint. At the literal t=10^-80 across all finite 41^n with 1<=n<=31, the true untrimmed order-ten half-frame predictor is strictly below 4/25, and below 2/25 up to n=28, versus weak-Sine necessary asymptotic innovation threshold. No infinite fixed coupling conclusion or BGS disproof."
+    },
+    {
+      "id": "BGS-TRACE-2264",
+      "title": "Exact circular spectral self-translation, periodic local limits and native topological roughness of almost-commuting order shifts; sub-Planck index exclusion and second-order spectral rigidity",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2264.md",
+      "dependencies": [
+        "BGS-FM-016",
+        "BGS-TRACE-2251",
+        "BGS-TRACE-2254",
+        "BGS-TRACE-2256",
+        "BGS-TRACE-2261"
+      ],
+      "dependency_scope": "Every finite unitary spectrum: exact circular KR self-translation via median count discrepancy, period-p weak-limit characterization, true nuclear-norm scalar-commutator equivalence and exact Bott index under vanishing centered residual. Literal native sorted p-order shift already has Bott p unconditionally, with rough Weyl mass escape including every subpolynomial band and no fixed-symbol norm approximation. Exact-native-prefix comparison spectra can share qualitative Egorov, same basis and C*-quotient while differing microscopically. This does not exclude actual rough index or prove Sine₂; only centered trace-norm residual matters. Stronger exact-prefix and determinant simple near-doublet comparisons can be O(1/N) away in operator norm in the actual eigenbasis, retaining O(N^-1) fixed-smooth Egorov and the genuine derivative-sensitive upper marked dispersion, yet fail weak Sine₂. The universal stable scale is o(1/N); no more accurate native Egorov or literal operator equality is preserved. For N-dependent symbols with derivative scale N^delta for any fixed delta<1/2, genuine near-invariance implies zero Bott index; arbitrary rough matrices are excluded from this hypothesis. Matching actual two-generator Egorov at O(N^-2) normalized HS is sufficient for equality of weak microscopic spectral laws, without a shared eigenbasis. This identifies a strong stability scale but does not construct an actual Sine comparator. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2264_2268_20261229/MANIFEST.json",
+        "evidence/research/dirac_2264_2268_20261229/finite_replay.json",
+        "evidence/research/dirac_2264_2268_20261229/README.md",
+        "evidence/research/dirac_2264_2268_20261229/audits/2264/independent_self_translation_fundamental_review.md",
+        "evidence/research/dirac_2264_2268_20261229/audits/2264/independent_transport_cycle_weyl_escape_audit.md",
+        "evidence/research/dirac_2264_2268_20261229/audits/2264/independent_order_shift_subpower_audit.md",
+        "evidence/research/dirac_2264_2268_20261229/audits/2264/independent_planck_doublet_audit.md",
+        "evidence/research/dirac_2264_2268_20261229/audits/2264/independent_subplanck_bott_audit.md",
+        "evidence/research/dirac_2264_2268_20261229/audits/2264/independent_second_order_egorov_audit.md",
+        "evidence/research/dirac_2264_2268_20261229/audits/2264/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_self_translation_transport_void_diagnostic.py",
+        "computations/verification/verify_native_self_translation_bott_rough_near_commutant.py",
+        "computations/verification/verify_native_transport_cycles.py",
+        "computations/verification/verify_native_planck_norm_doublet.py",
+        "computations/verification/verify_native_subpower_lag_bound.py",
+        "computations/verification/verify_native_subplanck_symbol_bott_exclusion.py",
+        "computations/verification/verify_native_second_order_egorov_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSelfTranslationTransportVoidFinite.lean",
+        "formalization/Bgs/NativeSelfTranslationBottRoughFinite.lean",
+        "formalization/Bgs/NativeTransportCycleWeylEscapeFinite.lean",
+        "formalization/Bgs/NativeOrderShiftPlanckNormFinite.lean",
+        "formalization/Bgs/SubplanckSymbolBottFinite.lean",
+        "formalization/Bgs/NativeSecondOrderEgorovFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_topology_sparse_euler_controlled_inverse_native_tests_2264_2268.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_self_translation_transport_void_diagnostic.md",
+        "mathematics/fixed-map/native_integer_self_translation_weak_periodicity_criterion.md",
+        "mathematics/fixed-map/native_self_translation_bott_rough_near_commutant.md",
+        "mathematics/fixed-map/native_transport_cycle_weyl_escape.md",
+        "mathematics/fixed-map/native_order_shift_bott_qualitative_egorov_obstruction.md",
+        "mathematics/fixed-map/native_transport_subpower_weyl_escape.md",
+        "mathematics/fixed-map/native_planck_norm_exact_prefix_doublet_obstruction.md",
+        "mathematics/fixed-map/native_subplanck_symbol_bott_exclusion.md",
+        "mathematics/fixed-map/native_second_order_egorov_weak_spectral_rigidity.md"
+      ],
+      "boundary": "Every finite unitary spectrum: exact circular KR self-translation via median count discrepancy, period-p weak-limit characterization, true nuclear-norm scalar-commutator equivalence and exact Bott index under vanishing centered residual. Literal native sorted p-order shift already has Bott p unconditionally, with rough Weyl mass escape including every subpolynomial band and no fixed-symbol norm approximation. Exact-native-prefix comparison spectra can share qualitative Egorov, same basis and C*-quotient while differing microscopically. This does not exclude actual rough index or prove Sine₂; only centered trace-norm residual matters. Stronger exact-prefix and determinant simple near-doublet comparisons can be O(1/N) away in operator norm in the actual eigenbasis, retaining O(N^-1) fixed-smooth Egorov and the genuine derivative-sensitive upper marked dispersion, yet fail weak Sine₂. The universal stable scale is o(1/N); no more accurate native Egorov or literal operator equality is preserved. For N-dependent symbols with derivative scale N^delta for any fixed delta<1/2, genuine near-invariance implies zero Bott index; arbitrary rough matrices are excluded from this hypothesis. Matching actual two-generator Egorov at O(N^-2) normalized HS is sufficient for equality of weak microscopic spectral laws, without a shared eigenbasis. This identifies a strong stability scale but does not construct an actual Sine comparator."
+    },
+    {
+      "id": "BGS-TRACE-2265",
+      "title": "Sharp sparse full signed Euler retuning under exact finite spectral closure and atomic weighted cost",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2265.md",
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-1223",
+        "BGS-TRACE-1883",
+        "BGS-TRACE-2259"
+      ],
+      "dependency_scope": "Nonnative phase-retuning control constructions on true primitive weight arrays: for any feasible exact finite unitary target, complete all-clock Euler polynomial closure can coexist with phase changes confined to the stated exponentially small relative support in every physical Heisenberg clock; sharp weighted chordal price, repeats included, and all-clock infimum equals spectral atom multiplicity cost. This is a sharp information obstruction for coarse signed phase data despite exact finite closure, not permissible changes of the literal physical dynamics or an estimate of actual V_N. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2264_2268_20261229/MANIFEST.json",
+        "evidence/research/dirac_2264_2268_20261229/finite_replay.json",
+        "evidence/research/dirac_2264_2268_20261229/README.md",
+        "evidence/research/dirac_2264_2268_20261229/audits/2265/independent_final_sparse_euler_review.md",
+        "evidence/research/dirac_2264_2268_20261229/audits/2265/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_full_signed_sparse_euler_retuning.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6SparseEulerAtomicCostFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_topology_sparse_euler_controlled_inverse_native_tests_2264_2268.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_full_signed_sparse_euler_retuning_and_atomic_cost.md"
+      ],
+      "boundary": "Nonnative phase-retuning control constructions on true primitive weight arrays: for any feasible exact finite unitary target, complete all-clock Euler polynomial closure can coexist with phase changes confined to the stated exponentially small relative support in every physical Heisenberg clock; sharp weighted chordal price, repeats included, and all-clock infimum equals spectral atom multiplicity cost. This is a sharp information obstruction for coarse signed phase data despite exact finite closure, not permissible changes of the literal physical dynamics or an estimate of actual V_N."
+    },
+    {
+      "id": "BGS-TRACE-2266",
+      "title": "Calibrated controlled periodic-character identification and exact one-clock quantum-only operator tomography",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2266.md",
+      "dependencies": [
+        "BGS-TRACE-411",
+        "BGS-TRACE-2256",
+        "BGS-TRACE-2260"
+      ],
+      "dependency_scope": "Fixed-clock controlled ordinary mixed spectral Hessians of actual smooth circle principal phases over common F determine exactly their periodic-character class, modulo constant for independently rephased boxes and with the stated calibration. Separately exact first-clock full finite Weyl pulse data and trace identify every odd-dimensional unitary; compressed twist average gives stable reconstruction at small normalized trace, sharp exceptional even ambiguity and stability scale. Access includes labeled quantum controls, not one unprobed spectrum; no physical local law is proved. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [
+        "EXT-DLW-2007-S1-LIVSIC",
+        "EXT-DLMM-1985-SMOOTH-LIVSIC"
+      ],
+      "evidence": [
+        "evidence/research/dirac_2264_2268_20261229/MANIFEST.json",
+        "evidence/research/dirac_2264_2268_20261229/finite_replay.json",
+        "evidence/research/dirac_2264_2268_20261229/README.md",
+        "evidence/research/dirac_2264_2268_20261229/audits/2266/independent_calibrated_periodic_character_review.md",
+        "evidence/research/dirac_2264_2268_20261229/audits/2266/independent_one_clock_heisenberg_audit.md",
+        "evidence/research/dirac_2264_2268_20261229/audits/2266/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_complete_controlled_periodic_character.py",
+        "computations/verification/verify_native_one_clock_quantum_only_operator_tomography.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeControlledPeriodicCharacterFinite.lean",
+        "formalization/Bgs/NativeOneClockOperatorTomographyFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_topology_sparse_euler_controlled_inverse_native_tests_2264_2268.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_complete_periodic_character_from_controlled_complex_spectra.md",
+        "mathematics/fixed-map/native_one_clock_quantum_only_operator_tomography.md"
+      ],
+      "boundary": "Fixed-clock controlled ordinary mixed spectral Hessians of actual smooth circle principal phases over common F determine exactly their periodic-character class, modulo constant for independently rephased boxes and with the stated calibration. Separately exact first-clock full finite Weyl pulse data and trace identify every odd-dimensional unitary; compressed twist average gives stable reconstruction at small normalized trace, sharp exceptional even ambiguity and stability scale. Access includes labeled quantum controls, not one unprobed spectrum; no physical local law is proved."
+    },
+    {
+      "id": "BGS-TRACE-2267",
+      "title": "Actual unprobed short-clock trace signal and sharp Heisenberg instability despite complete controlled short-data agreement",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2267.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-113",
+        "BGS-TRACE-2241",
+        "BGS-TRACE-2260",
+        "BGS-TRACE-2261"
+      ],
+      "dependency_scope": "Literal nonzero fixed map at fixed clock m=1 in odd dimensions: exact nondegenerate short-trace oscillatory signal, arithmetic progression arcsine law and quantitative 41-tower oscillation without digit normality, calibrated inverse recovery at fixed small positive branch. Separately nonnative comparison arrays match exact native complex logarithmic prefix, determinant and weak local class, and all controlled short observations to vanishing errors even at mean-spacing RMS, while their complete canonical scalar differs by order one due to sparse rare clusters. Not an asymptotic evaluation of the actual Heisenberg scalar. The tower-only exact one-step intensity sequence uniquely identifies the tiny positive kick parameter using a Chebyshev recurrence without digit density; this is calibrated inverse recovery, not a local law. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2264_2268_20261229/MANIFEST.json",
+        "evidence/research/dirac_2264_2268_20261229/finite_replay.json",
+        "evidence/research/dirac_2264_2268_20261229/README.md",
+        "evidence/research/dirac_2264_2268_20261229/audits/2267/independent_one_clock_heisenberg_audit.md",
+        "evidence/research/dirac_2264_2268_20261229/audits/2267/independent_one_step_review.md",
+        "evidence/research/dirac_2264_2268_20261229/audits/2267/independent_tower_chebyshev_review.md",
+        "evidence/research/dirac_2264_2268_20261229/audits/2267/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_unprobed_one_step_arcsine.py",
+        "computations/verification/verify_native_controlled_heisenberg_instability.py",
+        "computations/verification/verify_native_41_unprobed_chebyshev_identification.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeUnprobedOneStepArcsineFinite.lean",
+        "formalization/Bgs/NativeControlledHeisenbergInstabilityFinite.lean",
+        "formalization/Bgs/NativeTowerChebyshevIdentificationFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_topology_sparse_euler_controlled_inverse_native_tests_2264_2268.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_unprobed_one_step_arcsine_and_41_tower_oscillation.md",
+        "mathematics/fixed-map/native_prefix_complete_controlled_short_data_heisenberg_instability.md",
+        "mathematics/fixed-map/native_41_tower_unprobed_chebyshev_parameter_identification.md"
+      ],
+      "boundary": "Literal nonzero fixed map at fixed clock m=1 in odd dimensions: exact nondegenerate short-trace oscillatory signal, arithmetic progression arcsine law and quantitative 41-tower oscillation without digit normality, calibrated inverse recovery at fixed small positive branch. Separately nonnative comparison arrays match exact native complex logarithmic prefix, determinant and weak local class, and all controlled short observations to vanishing errors even at mean-spacing RMS, while their complete canonical scalar differs by order one due to sparse rare clusters. Not an asymptotic evaluation of the actual Heisenberg scalar. The tower-only exact one-step intensity sequence uniquely identifies the tiny positive kick parameter using a Chebyshev recurrence without digit density; this is calibrated inverse recovery, not a local law."
+    },
+    {
+      "id": "BGS-TRACE-2268",
+      "title": "Actual finite parity and uncensored pair deficit through 41^33 and higher-order layered Cayley transport",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2268.md",
+      "dependencies": [
+        "BGS-TRACE-786",
+        "BGS-TRACE-807",
+        "BGS-TRACE-825",
+        "BGS-TRACE-1600",
+        "BGS-TRACE-2009",
+        "BGS-TRACE-2020",
+        "BGS-TRACE-2262",
+        "BGS-TRACE-2263"
+      ],
+      "dependency_scope": "Actual fixed literal 41 tower finite parity witness through n=32, including bounded half-unit local parity separated from Sine. Actual complete positive compact pair notch through n=33 with strict negative gap from finite Haar and Sine comparison. Separately genuine varying-coupling weak corridor: signed rank flux controls higher-order layered occupancy and extends complete factorial transfer to seventh order near square-root clock and explicit higher-order exponents. Finite fixed-pin observations and varying-coupling theorem not an infinite fixed nonzero result. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [
+        "EXT-SOSH-2000"
+      ],
+      "evidence": [
+        "evidence/research/dirac_2264_2268_20261229/MANIFEST.json",
+        "evidence/research/dirac_2264_2268_20261229/finite_replay.json",
+        "evidence/research/dirac_2264_2268_20261229/README.md",
+        "evidence/research/dirac_2264_2268_20261229/audits/2268/independent_notch_rankflux_audit.md",
+        "evidence/research/dirac_2264_2268_20261229/audits/2268/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_finite32_parity_transport.py",
+        "computations/verification/verify_native_uncensored_pair_notch.py",
+        "computations/verification/verify_native_cayley_rank_flux_extra_order.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFinite32ParityTransportFinite.lean",
+        "formalization/Bgs/NativeUncensoredPairNotchFinite.lean",
+        "formalization/Bgs/NativeCayleyFluxExtraFactorialOrderFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_topology_sparse_euler_controlled_inverse_native_tests_2264_2268.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_finite_32_parity_bragg_and_bounded_local_witness.md",
+        "mathematics/fixed-map/native_uncensored_pair_notch_and_mesoscopic_counts_through33.md",
+        "mathematics/fixed-map/native_cayley_rank_flux_extra_factorial_order.md"
+      ],
+      "boundary": "Actual fixed literal 41 tower finite parity witness through n=32, including bounded half-unit local parity separated from Sine. Actual complete positive compact pair notch through n=33 with strict negative gap from finite Haar and Sine comparison. Separately genuine varying-coupling weak corridor: signed rank flux controls higher-order layered occupancy and extends complete factorial transfer to seventh order near square-root clock and explicit higher-order exponents. Finite fixed-pin observations and varying-coupling theorem not an infinite fixed nonzero result."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

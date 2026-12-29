@@ -160,7 +160,7 @@ def check_external_epoch(root, epoch):
              'EXT-BERTACCO-2023-SUBCRITICAL-GMC',
              'EXT-BUFETOV-2019-EXCESS', 'EXT-BOURGADE-SODIN-ZEITOUNI-2026-EXCESS',
              'EXT-ETINGOF-2026-COMPACT', 'EXT-MILNE-2018-REDUCTIVE', 'EXT-BECKER-MOSHEIFF-2018-PERMUTATIONS', 'EXT-CP-2014', 'EXT-HLW-2006', 'EXT-BPR-QE', 'EXT-ZHU-2004-BIRKHOFF', 'EXT-AUDENAERT-2007', 'EXT-RUELLE-1976-GENERALIZED-ZETA', 'EXT-PP-1990-PRESSURE-DERIVATIVE', 'EXT-JUNGE-XU-2007', 'EXT-KRS-2009', 'EXT-DEWITT-DOLGOPYAT-ZHANG-2026', 'EXT-PEMANTLE-PERES-2014-DPP-CONCENTRATION', 'EXT-HOLCOMB-VALKO-2015-OVERCROWDING', 'EXT-KATO-ANALYTIC-EIGENBRANCHES', 'EXT-GREEN-TAO-2012-WEYL', 'EXT-CHUNG-2020-STATIONARY-SURFACE', 'EXT-FORRESTER-WARNAAR-2008-SELBERG', 'EXT-BRASCAMP-LIEB-1976-VARIANCE', 'EXT-BOBKOV-LEDOUX-2000-CONVEX-VARIANCE', 'EXT-RAVICHANDRAN-SRIVASTAVA-2019-MULTIPAVING', 'EXT-PP-1990-STATIONARY-CLT', 'EXT-DLMF-BESSEL-ZEROS-PRODUCT',
-             'EXT-LI-SZE-2008-NUMERICAL-RANGE', 'EXT-MECKES-MECKES-2013-UNITARY-CONCENTRATION', 'EXT-RAINS-1998-UNITARY-TRACE-LIS', 'EXT-DIACONIS-SHAHSHAHANI-1994-UNITARY-TRACE', 'EXT-BROUWER-CLOSED-BALL', 'EXT-KONTOYIANNIS-HARREMOES-JOHNSON-2005-POISSON-ENTROPY'}
+             'EXT-LI-SZE-2008-NUMERICAL-RANGE', 'EXT-MECKES-MECKES-2013-UNITARY-CONCENTRATION', 'EXT-RAINS-1998-UNITARY-TRACE-LIS', 'EXT-DIACONIS-SHAHSHAHANI-1994-UNITARY-TRACE', 'EXT-BROUWER-CLOSED-BALL', 'EXT-KONTOYIANNIS-HARREMOES-JOHNSON-2005-POISSON-ENTROPY', 'EXT-AGL-2000-CYCLIC-FACTOR', 'EXT-DLW-2007-S1-LIVSIC', 'EXT-DLMM-1985-SMOOTH-LIVSIC'}
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')
@@ -241,6 +241,11 @@ def check_external_epoch(root, epoch):
         rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
         raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
         require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted Hilbert analytic contract differs: '+key)
+    # Independently reviewed Dirac Livsic and cyclic-factor contracts, 29 December 2026.
+    for key,wanted in {'EXT-AGL-2000-CYCLIC-FACTOR': '9b8c7559a0e4f29727cd76b4859aaf2a1d0143ea9c2b01ee6447f805a8257965', 'EXT-DLW-2007-S1-LIVSIC': 'bfe65c3e7c97e18cd725c34693db59974d63a178c89a1e72ec2b83feb1a15c26', 'EXT-DLMM-1985-SMOOTH-LIVSIC': '431b063d5cf9433a60b917b38e7024aa1b9b24c6dd3da5e5733b382a0d066a6e'}.items():
+        rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
+        raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+        require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted Dirac analytic contract differs: '+key)
     amended={}
     for row in external_amendments(root):
         require(isinstance(row,dict) and

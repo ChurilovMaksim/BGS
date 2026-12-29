@@ -1,0 +1,12 @@
+# BGS-TRACE-2261: Nonnative crystalline spectrum matching exact native short complex traces, nonresonance, all marked coherent dispersion and periodic-character spectral observations
+
+Passive explicitly nonnative simple comparisons on 41-power tower: exact prescribed logarithmic native complex prefix and determinant, all nonconstant-charge multiplicative monomials nonalgebraic, true period-two crystal residual, and deterministically selected Haar-conjugate basis satisfying uniform every forward Weyl history/coherent-center dispersion on the logarithmic corridor. A fixed finite family matches exact source-wise spectral observations and scalar Livsic shifts with common crystal. Does not preserve literal native F, eigenbasis, operator Egorov, Hamiltonian/metaplectic dynamics or actual symbolic conjugacy. Hence an insufficiency result for the specified spectral/dispersion observations, not a counterexample to fixed BGS.
+
+## Proof and dependencies
+
+Passive explicitly nonnative simple comparisons on 41-power tower: exact prescribed logarithmic native complex prefix and determinant, all nonconstant-charge multiplicative monomials nonalgebraic, true period-two crystal residual, and deterministically selected Haar-conjugate basis satisfying uniform every forward Weyl history/coherent-center dispersion on the logarithmic corridor. A fixed finite family matches exact source-wise spectral observations and scalar Livsic shifts with common crystal. Does not preserve literal native F, eigenbasis, operator Egorov, Hamiltonian/metaplectic dynamics or actual symbolic conjugacy. Hence an insufficiency result for the specified spectral/dispersion observations, not a counterexample to fixed BGS. The linked complete sources and independent reviews establish the stated scope. Finite Lean kernels and numerical controls are not a formalization of the full analytic chain.
+
+- [nonnative_crystal_exact_native_prefix_all_marked_coherent_dispersion.md](nonnative_crystal_exact_native_prefix_all_marked_coherent_dispersion.md) (SHA256 acb31e41fc19e9482db27bcfdc1da687f5109a1dbad399b268faae8ce51efe5d)
+- [nonnative_joint_crystal_periodic_character_observation_obstruction.md](nonnative_joint_crystal_periodic_character_observation_obstruction.md) (SHA256 9866c3af6352cbeab7ab31e1caefa54da83ebb10b2321dea1ee3706f2c61c575)
+
+Independent audits and finite controls are linked in the registry. The fixed-strength BGS conjecture remains open.
