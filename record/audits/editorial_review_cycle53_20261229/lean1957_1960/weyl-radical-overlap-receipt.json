@@ -1,0 +1,417 @@
+{
+  "baseline": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "tree": "0224b03e0be658419f014e82a280ef29c4c21b38",
+  "new_path": "formalization/Bgs/WeylRadicalOverlapConstituents.lean",
+  "new_sha256": "724a888e19d3e79462500e99b1410ec133cec65c3845fbc8c8523d1a6cf64e54",
+  "new_bytes": 20417,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "4827215af4eed2651e933b3a4253cbfab95fec5226ac94a50aa611bb12465fc3",
+  "required_root_import": "import Bgs.WeylRadicalOverlapConstituents",
+  "additional_baseline_sources": {
+    "formalization/Bgs/CoarseAffineEhrenfestFinite.lean": "cd74663f7a648c5554af9b37e9451a3674a06dc523e52960f3bd596a975651ae",
+    "formalization/Bgs/NativeDiffusePhaseRateLimitFinite.lean": "dfc7f54596aaf438874e93806a9edcd6de87b692f910b403faf8304668216600",
+    "formalization/Bgs/NativeW6RadicalRetainedCrossFinite.lean": "6863cb8bf3884121a8878a64c22021eb36c09f0c430f88b5303ab98bc4c43cbe",
+    "formalization/Bgs/OverlappingSubsetCollectiveAtomGapFinite.lean": "5b402b5aee37c44d7d30c2033de106e8e933e68cd93c80de29b89640c33dd572"
+  },
+  "claim_entries": {
+    "BGS-TRACE-1957": "fac7bea53d8fbc1e0e18841ed85459ca90c09c429cc8ec0a5c6654d6646241dc",
+    "BGS-TRACE-1958": "eeb5ddaf1d9097f6d0f055647f1b274a3ff9c72fbbcdafc70a235048b509e35d",
+    "BGS-TRACE-1959": "7591fb66defdec443eda66dd06b30f66cb8896304641adab2ce11c2810fe186e",
+    "BGS-TRACE-1960": "618acc2a995a5b604d7482ba3fe690981f4e569565f249d5d623d06579996889"
+  },
+  "math_sources": {
+    "mathematics/fixed-map/native_coarse_affine_ehrenfest_window_obstruction.md": "dce8fae4a7b5ccb5820a67a28a71c866ec8f89d890758a0fa36b231e636ef329",
+    "mathematics/fixed-map/native_w6_arithmetic_radical_and_retained_signed_cross_nonvanishing.md": "e647bf4b52de311c9af33b6eeeb2e0a940c484e074e40c7bfff59054f20fa2f8",
+    "mathematics/fixed-map/native_diffuse_phase_dephasing_rate_limit.md": "20003680c598e15aa01431046bf49f37134f24ba46b7d0a6321dd994a2f2894c",
+    "mathematics/fixed-map/native_overlapping_subset_collective_monitor_atom_gap.md": "f582808ac1c7917f57bf9c453377989f4c5f904cdae784ef9141843080869049"
+  },
+  "reviewed_current_sources": {
+    "mathematics/fixed-map/native_coarse_affine_ehrenfest_window_obstruction.md": "d7c44b5677f63b9107729cb2efbd7a12f35ec7635ddc56c7711b3b76a3fd7181",
+    "mathematics/fixed-map/native_w6_arithmetic_radical_and_retained_signed_cross_nonvanishing.md": "3a090d1c930bae3eaa59b3803cb51b5e05eb9190aca82176c19d2477967c9aaa",
+    "mathematics/fixed-map/native_diffuse_phase_dephasing_rate_limit.md": "ae4b80affaaf108b7382cc3b23b38a36a12ab7254b5fd061de336a55525c9fa3",
+    "mathematics/fixed-map/native_overlapping_subset_collective_monitor_atom_gap.md": "ab56d8812858d97625e93d562f088c83d5ce02b3944a3617abdf256b39d7d98d"
+  },
+  "allowed_pending_source_baselines": {
+    "mathematics/fixed-map/native_coarse_affine_ehrenfest_window_obstruction.md": "dce8fae4a7b5ccb5820a67a28a71c866ec8f89d890758a0fa36b231e636ef329",
+    "mathematics/fixed-map/native_w6_arithmetic_radical_and_retained_signed_cross_nonvanishing.md": "e647bf4b52de311c9af33b6eeeb2e0a940c484e074e40c7bfff59054f20fa2f8",
+    "mathematics/fixed-map/native_diffuse_phase_dephasing_rate_limit.md": "20003680c598e15aa01431046bf49f37134f24ba46b7d0a6321dd994a2f2894c",
+    "mathematics/fixed-map/native_overlapping_subset_collective_monitor_atom_gap.md": "f582808ac1c7917f57bf9c453377989f4c5f904cdae784ef9141843080869049"
+  },
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.LinearAlgebra.Matrix.Trace": {
+      "source_path": "Mathlib/LinearAlgebra/Matrix/Trace.lean",
+      "source_sha256": "8053b04dc1c67b3a7d14262acc43b574e521940085e031726947f3c2241b7a73"
+    },
+    "Mathlib.LinearAlgebra.Matrix.Rank": {
+      "source_path": "Mathlib/LinearAlgebra/Matrix/Rank.lean",
+      "source_sha256": "67b4fa7bee02c1806f29562718bfb34c0e1f40af5ec6a91ef91cc33610657491"
+    },
+    "Mathlib.Analysis.Complex.Basic": {
+      "source_path": "Mathlib/Analysis/Complex/Basic.lean",
+      "source_sha256": "a3bcb36c68213d371e7a48bc84c2b70b6595fdf7de424fe1f84b98c95e2f39db"
+    },
+    "Mathlib.Analysis.Normed.Group.Basic": {
+      "source_path": "Mathlib/Analysis/Normed/Group/Basic.lean",
+      "source_sha256": "85d307e042cb03073a2e9160c52adbfcef85c921d2f9b17584b13597d8a5c7bc"
+    },
+    "Mathlib.Algebra.BigOperators.Ring.Finset": {
+      "source_path": "Mathlib/Algebra/BigOperators/Ring/Finset.lean",
+      "source_sha256": "472cd5000412d8ec35c8b9ee919b2aeedbf0a830033a55009aad436595923809"
+    },
+    "Mathlib.Analysis.SpecialFunctions.Exp": {
+      "source_path": "Mathlib/Analysis/SpecialFunctions/Exp.lean",
+      "source_sha256": "df9c7572f9816cccc1a7f8f6b03c2e11200654c18251fc7869c69ae63c20b9a6"
+    },
+    "Mathlib.Analysis.Real.Sqrt": {
+      "source_path": "Mathlib/Analysis/Real/Sqrt.lean",
+      "source_sha256": "d6055b85eb3279133dd76eead0e1306032314c2c42c99b431b07e6aad654da86"
+    },
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic": {
+      "source_path": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+      "source_sha256": "00f647ae54ddeef8ccb4bb194aa104bc92ae548714e80ec6de37e07cb7d7dd02"
+    },
+    "Mathlib.Data.ZMod.Basic": {
+      "source_path": "Mathlib/Data/ZMod/Basic.lean",
+      "source_sha256": "c910cf5089e3f961c495763c0a6c9609bcb8033f500faa1e7e4f0666f7eb5f99"
+    },
+    "Mathlib.Algebra.Order.BigOperators.Ring.Finset": {
+      "source_path": "Mathlib/Algebra/Order/BigOperators/Ring/Finset.lean",
+      "source_sha256": "c89a7463df5acd6485e64d14b958daaedf6b857aad2808a4ead0570b52220568"
+    }
+  },
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "baseline_project_config": {
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "theorem_statement_sha256": {
+    "weight_commutator_entry": "ad9aecb5e768eaba9799035655f99b27de67d31510e618b20ee83559bcad303e",
+    "skew_weight_energy": "f90cd6538ceb563557b08db4a7cc161128095f2cef310dc595cf097d390e4076",
+    "weighted_tail_energy": "3e8d799a99fb9cdc7e2b3094402970acd0f844c1c87bbeec1e6ef3e8a4580d85",
+    "proper_weyl_seed_trace": "c967c969ad1a47b185e970fc5036d4d6832cd26e7a2f7080ecfd4eadb85aa310",
+    "sequential_survival": "3ad31965d8e8a2b0e317066e2f60eb091672e8f90263c5cb1d328fc493eaab9b",
+    "retained_state_norm": "8b3ebcdf1af3e0552bfa315132af689a904d432e1cad7ed8113dbeb1d471edd5",
+    "finite_schur_squared": "2f8e5f4752c9d1f333ef94bfdfc4371291c129cd095037f4704d56443eff3cdf",
+    "radical_autocorrelation_one": "616ad3b44f27668b64f89782f83f3ac002dfec1973c394909cdfc3eed108eae0",
+    "displacement_autocorrelation_sum": "39d8d1f2b25a5224f80513fb983450e8665992f08904fa02536fa1fe805571bb",
+    "outside_radical_zero": "96fcd9acccfc4a0fb7a163638bd4eb2d6c4c95ca210ed8609a423684e79520ff",
+    "retained_cross_partition": "215bc0765612255ccd969726a0f734cef44c5253d6b121a4ddc4033105e99f64",
+    "evaluation_constant_bridge": "14fde0aa7f78c313fd6dd4b955c7ef43be54d05d5f7901351a25dc6f97bed06c",
+    "even_winding_symplectic": "87cb76f363905fef24d834fddf626eaffd5439d915f1f032aeb4546f91853d1c",
+    "radical_conjugation_exponent": "abc6337432b6ce12eab323c51e00f0cdc8b216c980154b2aaf0f389ab03be867",
+    "evaluation_nonzero_bridge": "ce281bbcd1b4dd8018a1f1bd7c81c295bfc42c3c5995ac3cedd014b8139921b3",
+    "uniform_arc_incidence": "8031de8ee29bde1ca21b60ae530af86b084018f69201dd164bb6ddcbd3a587df",
+    "single_cut_product_ceiling": "99624889834d175485d599e8845d2773786b92574417729afb4b891ef94861b7",
+    "isotropic_pair_energy": "33bc971ee55b631dda9c8314afef9007a404ad5771eaa64b7f4743e41329281f",
+    "distinct_pair_energy": "d7cfc3fc8fd5460a43b79efd562895953f2a75169364a205118fbe3a42aa761e",
+    "centered_synthetic_pair_covariance": "70500b85b7145e941489f31611b63535bef011313829282bc3e9073efd57f4f7",
+    "subset_commutator": "945f664f393d202e2d219ef404d6e9354f15a8c6ab9f3165beab6b0fc2aba116",
+    "subset_difference": "6a4557dc7ee6fac13852d1b2eddab5f6330ebd4f3cddd41768c8519e6e52a91e",
+    "subset_action_mul": "ca5d04d8dd7964ce77058058cebe342b447ccd8cb62249dc24f355f784668da9",
+    "cross_pair_singleton": "74fb4779af75ae0ce35340a4585a6731e8dc200795583c8e83304655fb8eae77",
+    "cross_pair_fixed": "00896d3da90b115b4c0d3f0b2a9d127835672efa9754edd833e854258719d547",
+    "isometry_word_movement": "54f9ae6bdfdfabd325c82ab58c79fbc0b18064383223744547199db580108ccf",
+    "permute_diagonal": "19621cfa279c916916382ed36075e0cbc4b189204556dbf79c05f890c9eec957",
+    "diagonal_shift_commutator": "6b26da7814b2b3d2859ac646490af4ad78e9bf06d82317dc7f6b19e989ef9411",
+    "phase_prefix_ratio": "f4906eeea782ceedafa8377330ae643ff5fd74a201bb57ce380a5c7a6bdd8acd",
+    "phase_prefix_wrap": "dd8599a40ed03094596373530b9911c78b448dee7e4a94a09f00ede3cfb5bde6"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.WeylRadicalOverlapConstituents.weight_commutator_entry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.skew_weight_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.weighted_tail_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.proper_weyl_seed_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.sequential_survival": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.retained_state_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.finite_schur_squared": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.radical_autocorrelation_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.displacement_autocorrelation_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.outside_radical_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.retained_cross_partition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.evaluation_constant_bridge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.even_winding_symplectic": [
+      "propext"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.radical_conjugation_exponent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.evaluation_nonzero_bridge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.uniform_arc_incidence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.single_cut_product_ceiling": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.isotropic_pair_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.distinct_pair_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.centered_synthetic_pair_covariance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.subset_commutator": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.subset_difference": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.subset_action_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.cross_pair_singleton": [],
+    "Bgs.WeylRadicalOverlapConstituents.cross_pair_fixed": [
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.isometry_word_movement": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.permute_diagonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.diagonal_shift_commutator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.phase_prefix_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.phase_prefix_wrap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "import_axioms": {
+    "Bgs.WeylRadicalOverlapConstituents.weight_commutator_entry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.skew_weight_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.weighted_tail_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.proper_weyl_seed_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.sequential_survival": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.retained_state_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.finite_schur_squared": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.radical_autocorrelation_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.displacement_autocorrelation_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.outside_radical_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.retained_cross_partition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.evaluation_constant_bridge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.even_winding_symplectic": [
+      "propext"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.radical_conjugation_exponent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.evaluation_nonzero_bridge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.uniform_arc_incidence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.single_cut_product_ceiling": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.isotropic_pair_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.distinct_pair_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.centered_synthetic_pair_covariance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.subset_commutator": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.subset_difference": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.subset_action_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.cross_pair_singleton": [],
+    "Bgs.WeylRadicalOverlapConstituents.cross_pair_fixed": [
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.isometry_word_movement": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.permute_diagonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.diagonal_shift_commutator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.phase_prefix_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.WeylRadicalOverlapConstituents.phase_prefix_wrap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "fresh_post_reset": true,
+  "artifact_sha256": {
+    "weyl-radical-overlap.patch": "eac433c4236d3619fb6c67f3c68ad946ba0d40c612577bd72b555942e4c1ef50",
+    "Module.log": "0dddae2e52d72323d83bfc6e9a49eb11f38501bc62b14151fa3f357bf83ff3bd",
+    "ImportCheck.lean": "47ecb32291ef20f7debe4743e3b762760888c16b0bc1dd932cacfaf05b9145b8",
+    "ImportCheck.log": "5415bd59dff9c4ee73b8aed6f9fdee9337cddd62b41b40af250d9b8241839a81",
+    "named_constituents.json": "23cd072a672861374f3212ab8d9229319e58ccc8407137baf3ccfab72f22a74f",
+    "independent_weyl_radical_overlap.py": "94ad9ea33430882d5f5284dddf7bc0581bc1fac33c4b6011107220faf4f6b345",
+    "independent.log": "35bd46092b89425122b7e3546e5d3801f8861524e165c390bf771e8e8faed52f",
+    "independent-O.log": "35bd46092b89425122b7e3546e5d3801f8861524e165c390bf771e8e8faed52f",
+    "weyl-radical-overlap-review.md": "b5e012377568964451a98cd7cecdd2fda6b7c808fea284c0bd9c536e9c656841",
+    "replay_cycle56.py": "5a202255f1c885249b6b2d35724a58d2c2212af5458b521cd7aeda68ce55c5ef",
+    "review-provenance.json": "71f5f43d1b242b59bd497501a048e96793256fd08ce9836a83f434fd4eaf5e37",
+    "companion-reviewed-scope.json": "1539f2519cb351a77bd250d5554a4afa45045144f18a3752d0f21cdd78abff3d",
+    "companion-reviewed-source.patch": "9d203331e22d84ce8554ecd54f3ebc3c24797d8834972564fe6c1a9cdc107137"
+  }
+}

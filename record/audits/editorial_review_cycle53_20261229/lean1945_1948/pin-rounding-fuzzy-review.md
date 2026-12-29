@@ -1,0 +1,13 @@
+# TRACE1945–1948: finite scalar, comparator and native-invariant constituents
+
+TRACE1945: actual arbitrary finite scalar overwrite and normalized Fourier coefficient delta, exact swap of mark values preserving every test sum, two-point Fourier difference for a swap, and squared mass of constant perturbations. This synthetic scalar-array algebra supplies no physical unitary realization.
+
+TRACE1946: actual complex root-grid power and unit modulus, genuine finite unitarity after orthonormal basis conjugation, exact matrix power and resonance at the rounded clock, nonnegative single-clock lower bound, exact forbidden lattice interval and nearest angular grid distance π/d. The rounded comparator is not the literal kick-cat map. The proof does not establish operator-norm stability of all native gaps or a Sine₂ theorem; the proposed conditional nonimplication is outside this finite module.
+
+TRACE1947: exact weighted mixed scalar moment single-point support bound (regardless of conditional independence), sparse independent no-mark probability product exponential cap, and arbitrary latent conditional event intersection budget paying the true event probability. This remains synthetic scalar-array information, not an operator-valued marked-design identity.
+
+TRACE1948: commuting same-date filter algebra resolves into the three mutually annihilating idempotent components. Actual complex inner-product-space proofs verify the orthogonal soft squared-loss and hard/soft displacement finite Pythagoras estimates. Exact arbitrary chronological invariant monomial, trace splitting with arbitrary terminal seam, rectangular Gram projector idempotence and its explicit trace coefficient. No claim on the native gap, long-clock coefficient estimate, all-rank invariant construction, Cauchy contour or unmarked full statistic.
+
+Exact independent controls are rational/Gaussian-integer, including varying scalar arrays, finite root-grid matrices under rational orthonormal basis, forbidden lattice and nearest turns, probability and arbitrary conditional event budgets, rotated orthogonal vector losses and actual nontrivial terminal seams. Exp and complex roots at arbitrary order are proven in Lean, not numerically approximated by these controls.
+
+Provenance: TRACE1945–1946 exact root batch137 primary bytes. TRACE1947–1948 exact FM48 sealed source scope and proposed patches, which were editorial clarifications. At sealing, current union may still have the reviewed original bytes; replay accepts only those exact baselines or reconstructed exact reviewed targets. The companion patches are proof provenance, not an instruction to reapply them. No repository edits made.

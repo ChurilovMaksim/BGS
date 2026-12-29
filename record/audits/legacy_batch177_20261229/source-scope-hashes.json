@@ -1,0 +1,146 @@
+{
+  "active_head": "54acc7e2783d7a66122d09b878277270140bc0be",
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "claims": {
+    "BGS-TRACE-2025": {
+      "active_sha256": "86f8cc9aba9731373acfa9c3b0a238d4f9efe5d2e1c2bb59976c69201df9da1f",
+      "base_sha256": "86f8cc9aba9731373acfa9c3b0a238d4f9efe5d2e1c2bb59976c69201df9da1f",
+      "formalization": {
+        "formalization/Bgs/BoundedRankPairExcessFinite.lean": {
+          "active_sha256": "93c893409289246dde31f84e5ad3824d25403848f95873228bb61e2bcb4c47bf",
+          "base_sha256": "93c893409289246dde31f84e5ad3824d25403848f95873228bb61e2bcb4c47bf"
+        },
+        "formalization/Bgs/MarkedApertureClarkFinite.lean": {
+          "active_sha256": "580da029bc53a2578e5c9cacb2e0ac2961ef26b404b1ffcc6b2acf7360bd6605",
+          "base_sha256": "580da029bc53a2578e5c9cacb2e0ac2961ef26b404b1ffcc6b2acf7360bd6605"
+        }
+      },
+      "source": "mathematics/fixed-map/native_marked_sine_fixed_aperture_clark_transport.md",
+      "verifiers": {
+        "computations/verification/verify_bounded_rank_pair_excess.py": {
+          "active_sha256": "e2d2f1954ec3150fe3273573b3add1775afab0416be47503107a503e837ea769",
+          "base_sha256": "e2d2f1954ec3150fe3273573b3add1775afab0416be47503107a503e837ea769"
+        },
+        "computations/verification/verify_marked_aperture_clark_transport.py": {
+          "active_sha256": "6e324f1349ae910b5bd457192b69fd23cc48fefa37a30fb7c333b90903a06da0",
+          "base_sha256": "6e324f1349ae910b5bd457192b69fd23cc48fefa37a30fb7c333b90903a06da0"
+        },
+        "computations/verification/verify_spectral_flow_audit.py": {
+          "active_sha256": "be10edb8dde5318853a9f13e7513f12b7c02b81798651057567a8732fcddaf5e",
+          "base_sha256": "be10edb8dde5318853a9f13e7513f12b7c02b81798651057567a8732fcddaf5e"
+        }
+      }
+    },
+    "BGS-TRACE-2026": {
+      "active_sha256": "caae032bb01d48947d8d2792bbc67ace5c281660e6e8fd45d83ab779299e76a1",
+      "base_sha256": "caae032bb01d48947d8d2792bbc67ace5c281660e6e8fd45d83ab779299e76a1",
+      "formalization": {
+        "formalization/Bgs/NativeSubheisenbergBlockInertiaFinite.lean": {
+          "active_sha256": "76c2b96d9b900c7b5908afdb8de8abf9ed176f687395da88444438ec7a16207b",
+          "base_sha256": "76c2b96d9b900c7b5908afdb8de8abf9ed176f687395da88444438ec7a16207b"
+        }
+      },
+      "source": "mathematics/fixed-map/native_subheisenberg_block_inertia_local_law.md",
+      "verifiers": {
+        "computations/verification/audit_subheisenberg_inertia_independent.py": {
+          "active_sha256": "2e9d64f80c4084a385378771e2a0c9099e2e8472a5ea2392ec5f387c48693329",
+          "base_sha256": "2e9d64f80c4084a385378771e2a0c9099e2e8472a5ea2392ec5f387c48693329"
+        },
+        "computations/verification/verify_native_subheisenberg_block_inertia.py": {
+          "active_sha256": "804d08c1885503eee5e48cd03064a377a4c724a3c530179e975e55257930b6c4",
+          "base_sha256": "804d08c1885503eee5e48cd03064a377a4c724a3c530179e975e55257930b6c4"
+        }
+      }
+    }
+  },
+  "dependency_closure": {
+    "BGS-TRACE-2025": {
+      "ancestor_count": 826,
+      "nonproved": []
+    },
+    "BGS-TRACE-2026": {
+      "ancestor_count": 817,
+      "nonproved": []
+    }
+  },
+  "direct_antecedents": {
+    "BGS-TRACE-2025": {
+      "BGS-TRACE-017": {
+        "active_sha256": "e8077db252da6c85e5bd44e468980981ad158a456c56efaba4fa4f31a90dd5ed",
+        "base_sha256": "e8077db252da6c85e5bd44e468980981ad158a456c56efaba4fa4f31a90dd5ed",
+        "source": "mathematics/fixed-map/factorial_wkb_reduction.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1004": {
+        "active_sha256": "1935d5fd1a4b14ce74964b45f68d35fda75d8b40d5537ca67cb85c275f27fefd",
+        "base_sha256": "1935d5fd1a4b14ce74964b45f68d35fda75d8b40d5537ca67cb85c275f27fefd",
+        "source": "mathematics/fixed-map/weak_sine2_fixed_grid_energy_defect.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1884": {
+        "active_sha256": "807cc3177d3cc2635b678815d13c51c42dd4e5a469519b03892e4a770a85e75d",
+        "base_sha256": "d2ddcc096d6612eafcc688d1183756697c84ec294f77b671bea0365626d422e5",
+        "source": "mathematics/fixed-map/native_rank_budget_transport.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2011": {
+        "active_sha256": "5d42d4f058397e80376d0da89e99df523a2301076055b44801d1a130a8853c51",
+        "base_sha256": "5d42d4f058397e80376d0da89e99df523a2301076055b44801d1a130a8853c51",
+        "source": "mathematics/fixed-map/native_short_closed_pulse_full_weak_spectral_law.md",
+        "state": "proved"
+      }
+    },
+    "BGS-TRACE-2026": {
+      "BGS-TRACE-2011": {
+        "active_sha256": "5d42d4f058397e80376d0da89e99df523a2301076055b44801d1a130a8853c51",
+        "base_sha256": "5d42d4f058397e80376d0da89e99df523a2301076055b44801d1a130a8853c51",
+        "source": "mathematics/fixed-map/native_short_closed_pulse_full_weak_spectral_law.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2018": {
+        "active_sha256": "ee132e883d9a753903933f8a6cad0a8e3e1e913258f786f070138c39b56039bc",
+        "base_sha256": "ee132e883d9a753903933f8a6cad0a8e3e1e913258f786f070138c39b56039bc",
+        "source": "mathematics/fixed-map/native_fixed_threshold_spectral_thinning_and_inverse_obstructions.md",
+        "state": "proved"
+      }
+    }
+  },
+  "proof_files": {
+    "BGS-TRACE-2025": {
+      "mathematics/fixed-map/bounded_rank_pair_excess_transport.md": {
+        "active_sha256": "2853017ae2ad99384a79cb071c39e38ef1f005c83850ba4856f3947b0b72bd88",
+        "base_sha256": "2853017ae2ad99384a79cb071c39e38ef1f005c83850ba4856f3947b0b72bd88"
+      },
+      "mathematics/fixed-map/factorial_wkb_reduction.md": {
+        "active_sha256": "e8077db252da6c85e5bd44e468980981ad158a456c56efaba4fa4f31a90dd5ed",
+        "base_sha256": "e8077db252da6c85e5bd44e468980981ad158a456c56efaba4fa4f31a90dd5ed"
+      },
+      "mathematics/fixed-map/native_rank_budget_transport.md": {
+        "active_sha256": "807cc3177d3cc2635b678815d13c51c42dd4e5a469519b03892e4a770a85e75d",
+        "base_sha256": "d2ddcc096d6612eafcc688d1183756697c84ec294f77b671bea0365626d422e5"
+      },
+      "mathematics/fixed-map/native_short_closed_pulse_full_weak_spectral_law.md": {
+        "active_sha256": "5d42d4f058397e80376d0da89e99df523a2301076055b44801d1a130a8853c51",
+        "base_sha256": "5d42d4f058397e80376d0da89e99df523a2301076055b44801d1a130a8853c51"
+      },
+      "mathematics/fixed-map/weak_sine2_fixed_grid_energy_defect.md": {
+        "active_sha256": "1935d5fd1a4b14ce74964b45f68d35fda75d8b40d5537ca67cb85c275f27fefd",
+        "base_sha256": "1935d5fd1a4b14ce74964b45f68d35fda75d8b40d5537ca67cb85c275f27fefd"
+      },
+      "mathematics/trace-bridge/heisenberg_trace_support.md": {
+        "active_sha256": "a597ae7e94c4ca68e20aae6ab3f55019cb256c4304c37be6a81abcd924f15283",
+        "base_sha256": "a597ae7e94c4ca68e20aae6ab3f55019cb256c4304c37be6a81abcd924f15283"
+      }
+    },
+    "BGS-TRACE-2026": {
+      "mathematics/fixed-map/native_fixed_threshold_spectral_thinning_and_inverse_obstructions.md": {
+        "active_sha256": "ee132e883d9a753903933f8a6cad0a8e3e1e913258f786f070138c39b56039bc",
+        "base_sha256": "ee132e883d9a753903933f8a6cad0a8e3e1e913258f786f070138c39b56039bc"
+      },
+      "mathematics/fixed-map/native_short_closed_pulse_full_weak_spectral_law.md": {
+        "active_sha256": "5d42d4f058397e80376d0da89e99df523a2301076055b44801d1a130a8853c51",
+        "base_sha256": "5d42d4f058397e80376d0da89e99df523a2301076055b44801d1a130a8853c51"
+      }
+    }
+  }
+}

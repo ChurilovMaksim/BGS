@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle54/negative.py", line 30, in <module>
+    demand(all((i+1)%4 not in short for i in short))
+  File "/workspace/shared/bgs-editor-fm-cycle54/negative.py", line 4, in demand
+    if not q: raise ArithmeticError('mutated claim contradicted: '+sys.argv[1])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: mutated claim contradicted: ignore_Palm_overlap

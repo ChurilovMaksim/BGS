@@ -1,0 +1,30 @@
+{
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "claims": [
+    {
+      "audit": "record/audits/legacy_batch175_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch175_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-2021",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_constituent": "formalization/Bgs/MaximalZeroPrefixFourClockFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 17 named declarations across both claims; standard axioms or none)",
+      "registered_state": "proved",
+      "scope": "For every odd N≥9 with maximal zero trace prefix m<d=(N−1)/2, exact four-clock canonical V polynomial, determinant-one calibrated simple passive family with exact V=8/3, hard gap. Entire near-flat class with sum |c_j| for j<d→0 and limsup V<8 has uniform positive gap; finite N≥41, V≤3 and near-flat sum≤10^-9 implies gap>0.09. Thus simultaneous native weak Sine₂ and V→8/3 requires eventually non-negligible early secular coefficient mass. No actual assertion of near-flat condition, no literal fixed-map counterexample or BGS proof."
+    },
+    {
+      "audit": "record/audits/legacy_batch175_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch175_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-2022",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_constituent": "formalization/Bgs/ReversibleMemorySparseFailureFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 17 named declarations across both claims; standard axioms or none)",
+      "registered_state": "proved",
+      "scope": "Heterogeneous disjoint success patches of local losses λ_j and total G yield exponential signed l1 variation of exact low-cost failure-location vectors for L(S)≤G/12, arbitrary tests of retained failure locations and per-mask occupation Fourier-Wiener choice in stated scope. Three-date patch regime with J <= Bδ/[72 log(24/δ)] failures, no long run hypothesis. Neutral memory essential, not arbitrary unmatched complement, no unmarked scalar or BGS."
+    }
+  ],
+  "date": "2026-12-29",
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "scope": "Independent scoped analytic/finite/Lean constituent review, TRACE2021–2022; no literal pin closure"
+}

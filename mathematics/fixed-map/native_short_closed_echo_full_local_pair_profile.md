@@ -1,6 +1,6 @@
 # One short native closed echo reads the full moving local pair profile
 
-**Registry:** BGS-TRACE-2006. Candidate result pending independent audit and integrated-head checking; not a proof of the BGS law. This text is prepared against the research stack ending at TRACE-2004. Exact-head independent audit/integration is required. No claim of priority for classical Haar moment or maximal inequalities is made.
+**Registry:** BGS-TRACE-2006. Scoped readout theorem, not a proof of the BGS law. No claim of priority for classical Haar moment or maximal inequalities is made.
 
 ## Statement
 
@@ -27,7 +27,7 @@ For every fixed even \(p>2\), the absolute moving-interval discrepancy satisfies
         |\widehat\eta_N(I)-\eta_N(I)|\right\|_{L^p}
        \le C_p L^{-1/2+1/p}.                                      \tag{2}
 \]
-Open, closed and half-open arcs are all allowed. The same proof works when the same fixed mask of index pairs is removed from both measures (in particular \(i=j\), if a specified eigenbasis is desired). For the basis-independent factorial gap version subtract the deterministic self mass \(\delta_0\) from both sides; no simple-spectrum premise is necessary. For \(p\ge6\), (2) implies almost-sure **simultaneous** absolute agreement on all these arcs as \(n\to\infty\), under any coupling of the marginal bridge draws across dimensions. It includes Planck and logarithmic-mesoscopic windows, arbitrary centers and diverging true pair masses; no microscopic pair-count tightness is postulated.
+Open, closed and half-open arcs are all allowed. The same proof works when the same fixed mask of index pairs is removed from both measures (in particular \(i=j\), if a specified eigenbasis is desired). For the basis-independent factorial gap version subtract the deterministic self mass \(\delta_0\) from both sides; the target is the nonnegative factorial gap measure, but the estimator so obtained can be signed. This is not the same as deleting the random diagonal entries of a chosen eigenbasis. No simple-spectrum premise is necessary. For \(p\ge6\), (2) implies almost-sure **simultaneous** absolute agreement on all these arcs as \(n\to\infty\), under any coupling of the marginal bridge draws across dimensions. It includes Planck and logarithmic-mesoscopic windows, arbitrary centers and diverging true pair masses; no microscopic pair-count tightness is postulated.
 
 For the literal \(w(t)=16(1-4|t-3/2|)_+^2\), there is also unconditional absolute readout of the canonical form factor from one common pulse:
 \[

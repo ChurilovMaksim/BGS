@@ -1,0 +1,158 @@
+{
+  "active_head": "54acc7e2783d7a66122d09b878277270140bc0be",
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "claims": {
+    "BGS-TRACE-2033": {
+      "active_sha256": "bd29a1e4b0e5dbe685d70a42f32006d6047ff65db690dd3521f325de8a13aad0",
+      "base_sha256": "bd29a1e4b0e5dbe685d70a42f32006d6047ff65db690dd3521f325de8a13aad0",
+      "formalization": {
+        "formalization/Bgs/NativePolylogCrossBlockSpectrumFinite.lean": {
+          "active_sha256": "8ed2ada095666befde2daa625ecd7fe0b5f040e68744ddd73efc48846457c43a",
+          "base_sha256": "8ed2ada095666befde2daa625ecd7fe0b5f040e68744ddd73efc48846457c43a"
+        }
+      },
+      "source": "mathematics/fixed-map/native_polylog_cross_block_all_spectrum_recovery.md",
+      "verifiers": {
+        "computations/verification/audit_2033_polylog_frame_independent.py": {
+          "active_sha256": "40b6680d5ed6730cd77c2afea482bbbb5cb0828ff4a0f8d44620040ad0103af2",
+          "base_sha256": "40b6680d5ed6730cd77c2afea482bbbb5cb0828ff4a0f8d44620040ad0103af2"
+        },
+        "computations/verification/verify_native_polylog_cross_block_spectrum.py": {
+          "active_sha256": "25ed84786a4e10e7f8a075aeb9b20e3965af3b8b38b1cfac1dc7ce59f3b36d0d",
+          "base_sha256": "25ed84786a4e10e7f8a075aeb9b20e3965af3b8b38b1cfac1dc7ce59f3b36d0d"
+        },
+        "computations/verification/verify_polylog_audit.py": {
+          "active_sha256": "5f4e1c67ee50ac78566e079c7843c555dc3918a5b71c254f71b2ba683969d57a",
+          "base_sha256": "5f4e1c67ee50ac78566e079c7843c555dc3918a5b71c254f71b2ba683969d57a"
+        },
+        "computations/verification/verify_polylog_frame_independent_cli.py": {
+          "active_sha256": "2dc6b7460e476951da12a2f693803a0c5442c981233bc0e0752ad6b5a5336b37",
+          "base_sha256": "2dc6b7460e476951da12a2f693803a0c5442c981233bc0e0752ad6b5a5336b37"
+        }
+      }
+    },
+    "BGS-TRACE-2034": {
+      "active_sha256": "88cb1d81392e856b18444195331ebc56615ec2eb5b1e8e37ddbaf687c09f7e77",
+      "base_sha256": "88cb1d81392e856b18444195331ebc56615ec2eb5b1e8e37ddbaf687c09f7e77",
+      "formalization": {
+        "formalization/Bgs/NativeCriticalJetInducedFinite.lean": {
+          "active_sha256": "8ec54927bc5d4c2adec76516599a7aba84551811837f588ca1ec086bcd9310c0",
+          "base_sha256": "8ec54927bc5d4c2adec76516599a7aba84551811837f588ca1ec086bcd9310c0"
+        }
+      },
+      "source": "mathematics/fixed-map/native_critical_jet_induced_symbol_strong_limit.md",
+      "verifiers": {
+        "computations/verification/audit_critical_induced_sections_independent.py": {
+          "active_sha256": "90890ccd174529f0347e48a26ce3a0d21df11ab9598f02fca22ff669d06c614b",
+          "base_sha256": "90890ccd174529f0347e48a26ce3a0d21df11ab9598f02fca22ff669d06c614b"
+        },
+        "computations/verification/verify_native_critical_jet_induced_limit.py": {
+          "active_sha256": "9055a73b1ec48bdfc039ef8856c27547ac265bb7d8b1a5a19020ecacf8b754bd",
+          "base_sha256": "9055a73b1ec48bdfc039ef8856c27547ac265bb7d8b1a5a19020ecacf8b754bd"
+        }
+      }
+    }
+  },
+  "dependency_closure": {
+    "BGS-TRACE-2033": {
+      "ancestor_count": 819,
+      "nonproved": []
+    },
+    "BGS-TRACE-2034": {
+      "ancestor_count": 9,
+      "nonproved": []
+    }
+  },
+  "direct_antecedents": {
+    "BGS-TRACE-2033": {
+      "BGS-TRACE-1914": {
+        "active_sha256": "183d190fe58b8dfa7d589e3db086902bacfe8d56939ae1bd4c8a55a44aef2c17",
+        "base_sha256": "183d190fe58b8dfa7d589e3db086902bacfe8d56939ae1bd4c8a55a44aef2c17",
+        "source": "mathematics/fixed-map/native_two_probe_positive_variance.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2011": {
+        "active_sha256": "5d42d4f058397e80376d0da89e99df523a2301076055b44801d1a130a8853c51",
+        "base_sha256": "5d42d4f058397e80376d0da89e99df523a2301076055b44801d1a130a8853c51",
+        "source": "mathematics/fixed-map/native_short_closed_pulse_full_weak_spectral_law.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2026": {
+        "active_sha256": "caae032bb01d48947d8d2792bbc67ace5c281660e6e8fd45d83ab779299e76a1",
+        "base_sha256": "caae032bb01d48947d8d2792bbc67ace5c281660e6e8fd45d83ab779299e76a1",
+        "source": "mathematics/fixed-map/native_subheisenberg_block_inertia_local_law.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2030": {
+        "active_sha256": "78ad94fda2a31a7a14be678a7f02a72e0970abfd226e292b05a140c13f699142",
+        "base_sha256": "78ad94fda2a31a7a14be678a7f02a72e0970abfd226e292b05a140c13f699142",
+        "source": "mathematics/fixed-map/native_block_global_factorial_crowding_alternative.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-433": {
+        "active_sha256": "493ec7fe99c72b12b20892a7de07b46e9a73925daa6f45640ed61a398cb71199",
+        "base_sha256": "493ec7fe99c72b12b20892a7de07b46e9a73925daa6f45640ed61a398cb71199",
+        "source": "mathematics/fixed-map/physical_native_coordinate_single_state_bridge.md",
+        "state": "proved"
+      }
+    },
+    "BGS-TRACE-2034": {
+      "BGS-TRACE-106": {
+        "active_sha256": "55966033979227dbad73a89c64951d2383ae23db50fd6ee933f41a969d9c522d",
+        "base_sha256": "55966033979227dbad73a89c64951d2383ae23db50fd6ee933f41a969d9c522d",
+        "source": "mathematics/fixed-map/physical_kick_trace_decay.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2024": {
+        "active_sha256": "a7d9f7b914620e7ca73b90fbf5af7c1b93c73790e9ea50db7bb5ff152a3870b1",
+        "base_sha256": "a7d9f7b914620e7ca73b90fbf5af7c1b93c73790e9ea50db7bb5ff152a3870b1",
+        "source": "mathematics/fixed-map/native_jet_filtration_coupling_word_phase_diagram.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2032": {
+        "active_sha256": "238051541753e1ea95dd3f50dc7e99561d8886d2274d3199d9d79e15b9b18ed5",
+        "base_sha256": "238051541753e1ea95dd3f50dc7e99561d8886d2274d3199d9d79e15b9b18ed5",
+        "source": "mathematics/fixed-map/native_amenable_jet_strong_norm_limit.md",
+        "state": "proved"
+      }
+    }
+  },
+  "proof_files": {
+    "BGS-TRACE-2033": {
+      "mathematics/fixed-map/native_block_global_factorial_crowding_alternative.md": {
+        "active_sha256": "78ad94fda2a31a7a14be678a7f02a72e0970abfd226e292b05a140c13f699142",
+        "base_sha256": "78ad94fda2a31a7a14be678a7f02a72e0970abfd226e292b05a140c13f699142"
+      },
+      "mathematics/fixed-map/native_short_closed_pulse_full_weak_spectral_law.md": {
+        "active_sha256": "5d42d4f058397e80376d0da89e99df523a2301076055b44801d1a130a8853c51",
+        "base_sha256": "5d42d4f058397e80376d0da89e99df523a2301076055b44801d1a130a8853c51"
+      },
+      "mathematics/fixed-map/native_subheisenberg_block_inertia_local_law.md": {
+        "active_sha256": "caae032bb01d48947d8d2792bbc67ace5c281660e6e8fd45d83ab779299e76a1",
+        "base_sha256": "caae032bb01d48947d8d2792bbc67ace5c281660e6e8fd45d83ab779299e76a1"
+      },
+      "mathematics/fixed-map/native_two_probe_positive_variance.md": {
+        "active_sha256": "183d190fe58b8dfa7d589e3db086902bacfe8d56939ae1bd4c8a55a44aef2c17",
+        "base_sha256": "183d190fe58b8dfa7d589e3db086902bacfe8d56939ae1bd4c8a55a44aef2c17"
+      },
+      "mathematics/fixed-map/physical_native_coordinate_single_state_bridge.md": {
+        "active_sha256": "493ec7fe99c72b12b20892a7de07b46e9a73925daa6f45640ed61a398cb71199",
+        "base_sha256": "493ec7fe99c72b12b20892a7de07b46e9a73925daa6f45640ed61a398cb71199"
+      }
+    },
+    "BGS-TRACE-2034": {
+      "mathematics/fixed-map/native_amenable_jet_strong_norm_limit.md": {
+        "active_sha256": "238051541753e1ea95dd3f50dc7e99561d8886d2274d3199d9d79e15b9b18ed5",
+        "base_sha256": "238051541753e1ea95dd3f50dc7e99561d8886d2274d3199d9d79e15b9b18ed5"
+      },
+      "mathematics/fixed-map/native_jet_filtration_coupling_word_phase_diagram.md": {
+        "active_sha256": "a7d9f7b914620e7ca73b90fbf5af7c1b93c73790e9ea50db7bb5ff152a3870b1",
+        "base_sha256": "a7d9f7b914620e7ca73b90fbf5af7c1b93c73790e9ea50db7bb5ff152a3870b1"
+      },
+      "mathematics/fixed-map/physical_kick_trace_decay.md": {
+        "active_sha256": "55966033979227dbad73a89c64951d2383ae23db50fd6ee933f41a969d9c522d",
+        "base_sha256": "55966033979227dbad73a89c64951d2383ae23db50fd6ee933f41a969d9c522d"
+      }
+    }
+  }
+}

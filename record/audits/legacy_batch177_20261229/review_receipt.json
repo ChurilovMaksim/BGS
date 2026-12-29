@@ -1,0 +1,34 @@
+{
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "claims": [
+    {
+      "audit": "record/audits/legacy_batch177_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch177_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-2025",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_additional_constituents": [
+        "formalization/Bgs/BoundedRankPairExcessFinite.lean"
+      ],
+      "lean_constituent": "formalization/Bgs/MarkedApertureClarkFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 16 named declarations across both claims; standard axioms or none)",
+      "registered_state": "proved",
+      "scope": "At fixed aperture rank, arbitrary deterministic arrays with common-origin matrix-marked Sine2 law retain that law at every moving unitary boundary, with invertible same-port transport and unweighted Sine2 from intensity saturation. On literal tower one frozen closed native pulse prepares aperture; single moving marked boundary is equivalent to pinned weak Sine2. Every rank-r difference has absolute pair-excess drift <=r times W1,1 derivative norm; fixed rank and same weak intensity-one law gives o(1) even without separate pair UI. Simultaneous weak and canonical V=8/3 criterion transfers both ways; sharp O(r) comparator. Neither actual premise established."
+    },
+    {
+      "audit": "record/audits/legacy_batch177_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch177_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-2026",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_additional_constituents": [],
+      "lean_constituent": "formalization/Bgs/NativeSubheisenbergBlockInertiaFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 16 named declarations across both claims; standard axioms or none)",
+      "registered_state": "proved",
+      "scope": "One physical closed pulse, r=N^alpha orthonormal inputs, M=N^beta sub-Heisenberg, alpha+beta>1, block cross returns recover arbitrary predetermined spectrum common-origin weak law including multiplicities, with polynomial truncated local BL error, exact interval counts except small origin set, robustness to stated polynomial measurement errors. Universal existential subpower clock schedule with rM=N^{1+o(1)}, r=o(N). Exact deterministic rM<N comparable-grid obstruction for fixed aperture, not independent random pulse. No BGS evaluation or unbounded pair statistics."
+    }
+  ],
+  "date": "2026-12-29",
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "scope": "Independent scoped analytic/finite/Lean constituent review, TRACE2025–2026; no literal pin closure"
+}

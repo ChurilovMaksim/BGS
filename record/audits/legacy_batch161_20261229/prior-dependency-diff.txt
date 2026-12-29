@@ -1,0 +1,213 @@
+diff --git a/literature/metadata_audit.json b/literature/metadata_audit.json
+index 4ac67f4e2..dae76b633 100644
+--- a/literature/metadata_audit.json
++++ b/literature/metadata_audit.json
+@@ -1,7 +1,7 @@
+ {
+   "schema": "bgs-metadata-audit-pointer-v1",
+-  "cache": "evidence/source_metadata/registry_metadata_20261228_neumann_20261228_frontier_wave_5.json",
+-  "digest": "evidence/source_metadata/registry_metadata_20261228_neumann_20261228_frontier_wave_5.sha256",
+-  "review": "evidence/research/neumann_20261228_frontier_wave_5/metadata_reconciliation.md",
++  "cache": "evidence/source_metadata/registry_metadata_20261229_editorial_cycle40_final.json",
++  "digest": "evidence/source_metadata/registry_metadata_20261229_editorial_cycle40_final.sha256",
++  "review": "record/audits/editorial_review_union_20261229/bibliographic_union.md",
+   "policy": "Explicit reviewed selection; historical observations are preserved; no automatic cache refresh."
+ }
+
+diff --git a/mathematics/fixed-map/charged_finite_abelian_network_haar.md b/mathematics/fixed-map/charged_finite_abelian_network_haar.md
+index 9348980d0..5c1781da1 100644
+--- a/mathematics/fixed-map/charged_finite_abelian_network_haar.md
++++ b/mathematics/fixed-map/charged_finite_abelian_network_haar.md
+@@ -3,7 +3,7 @@
+ **Companion to BGS-TRACE-1897.** Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
+ 
+ 
+-Prospective companion to the actual equal-sum high-order phase law. This supplies a broader network version, not a hypothesis of independent phases. It applies to arbitrary finite abelian groups and actual positive root amplitudes whenever the stated transform input and positive normalization are available.
++This supplies a broader network version, not a hypothesis of independent phases. It applies to arbitrary finite abelian groups and actual positive root amplitudes whenever the stated transform input and positive normalization are available.
+ 
+ Let \(G\) be finite abelian, \(|G|=D\). Fix \(r\ge1,s\ge2r+1\), an integer \(r\times s\) matrix \(C\), weights \(w_i:G\to[0,\infty)\) with total masses \(Z_i>0\), and phases \(\theta_i:G\to\mathbb R/\mathbb Z\). For \(a\in\mathbb Z^s\), define the unnormalized root transform
+ \[
+
+diff --git a/mathematics/fixed-map/native_collective_all_fixed_order_logarithmic_gap_and_balanced_design.md b/mathematics/fixed-map/native_collective_all_fixed_order_logarithmic_gap_and_balanced_design.md
+index d015e5e12..54972c5f5 100644
+--- a/mathematics/fixed-map/native_collective_all_fixed_order_logarithmic_gap_and_balanced_design.md
++++ b/mathematics/fixed-map/native_collective_all_fixed_order_logarithmic_gap_and_balanced_design.md
+@@ -3,7 +3,7 @@
+ **Registry:** BGS-TRACE-1932. Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
+ 
+ 
+-**General-order strengthening, distinct from the fixed unmarked BGS problem.** Retain the literal actual odd-dimensional native \(U_N=\exp(i\tau N A_N)M_N\), \(\tau=10^{-80}\), physical Weyl phase convention, and exact one-point circle groups \(G_0^s,G_1^s,G_2^s\) of the native collective classical theorem. That theorem proves a strict positive-average L² gap on the two-point diagonal action, and a punctured pair local kernel bound giving unique invariant probability off coincidence. The reviewed four-endpoint stripe/Lie result supplies the finite family of actual one-point group words approximating the sixteen ideal small shears; the reviewed two-copy log-distance proof supplies their strictly positive mean logarithmic chord stretch, the scaled Fourier test method and the discrete coherent moment identities. The all-fixed-order pairing-support theorem has already established exact multiset pairing support of all physical 2r-point limiting measures of true small-loss states. We now prove a genuine all-fixed-order gap for the larger *exact collective total-hop* monitor, not just narrow pairing histories or qualitative semiclassical support.
++Retain the literal actual odd-dimensional native \(U_N=\exp(i\tau N A_N)M_N\), \(\tau=10^{-80}\), physical Weyl phase convention, and exact one-point circle groups \(G_0^s,G_1^s,G_2^s\) of the native collective classical theorem. That theorem proves a strict positive-average L² gap on the two-point diagonal action, and a punctured pair local kernel bound giving unique invariant probability off coincidence. The reviewed four-endpoint stripe/Lie result supplies the finite family of actual one-point group words approximating the sixteen ideal small shears; the reviewed two-copy log-distance proof supplies their strictly positive mean logarithmic chord stretch, the scaled Fourier test method and the discrete coherent moment identities. The all-fixed-order pairing-support theorem has already established exact multiset pairing support of all physical 2r-point limiting measures of true small-loss states. We now prove a genuine all-fixed-order gap for the larger *exact collective total-hop* monitor, not just narrow pairing histories or qualitative semiclassical support.
+ 
+ For fixed integer r≥1, independently of N, use \(\mathcal H_{r,N}=(\mathbb C^N)^{\otimes r}\), normalized Hilbert--Schmidt norm on its operators, \(V_{r,N}=\operatorname{Ad}(U_N^{\otimes r})\), \(Z=W_{(0,1)}\), and the exact projection
+ \[
+@@ -117,7 +117,7 @@ There are only r! charts for fixed r. This is a fixed-order extension of the two
+ 
+ ## 3. Native shear words and capped logs in all physical pairing charts
+ 
+-Use the previously independently reviewed actual sixteen one-point words F_a, finite products of original groups at fixed real parameters chosen only from the literal map. In adapted unimodular coordinates \(w=(-4,3),k_*=(7,-5)\), they are fixed C² approximations of the sixteen ideal shears. Their derivative log stretch average is strictly positive uniformly in base point, tangent direction. More specifically the reviewed two-copy proof derives ideal average ≥s0²/16−3s0⁴>s0²/32 at s0=10^-3, approximation derivative error <10^-10 via the native stripe/Lie fields (including degree-two bracket modes), and obtains positive g and common bi-Lipschitz B≥2 with, for any sufficiently small nonzero chord d, average log length ratio ≥g. The words are fixed and finite, not an N-dependent approximation requiring a uniform long-word derivative bound. Let r_0>0 be a fixed small radius for this property, reducible later. For a list of any r chords at arbitrary base points with combined length \(R=(\sum|d_i|^2)^{1/2}\in(0,r_0]\), the same average log ratio ≥g follows by concavity of log for each word applied to the weighted sum of squared stretch ratios with weights |d_i|²/R², ignoring zero chords, and then averaging. This extends the reviewed two-chord inequality with no dependence on higher interpolation rank.
++Use the previously independently reviewed actual sixteen one-point words F_a, finite products of original groups at fixed real parameters chosen only from the literal map. In adapted unimodular coordinates \(w=(-4,3),k_*=(7,-5)\), they approximate the sixteen ideal shears in \(C^1\), with fixed bounded \(C^2\) norms. Their derivative log stretch average is strictly positive uniformly in base point, tangent direction. More specifically the reviewed two-copy proof derives ideal average ≥s0²/16−3s0⁴>s0²/32 at s0=10^-3, approximation derivative error <10^-10 via the native stripe/Lie fields (including degree-two bracket modes), and obtains positive g and common bi-Lipschitz B≥2 with, for any sufficiently small nonzero chord d, average log length ratio ≥g. The words are fixed and finite, not an N-dependent approximation requiring a uniform long-word derivative bound. Let r_0>0 be a fixed small radius for this property, reducible later. For a list of any r chords at arbitrary base points with combined length \(R=(\sum|d_i|^2)^{1/2}\in(0,r_0]\), the same average log ratio ≥g follows by concavity of log for each word applied to the weighted sum of squared stretch ratios with weights |d_i|²/R², ignoring zero chords, and then averaging. This extends the reviewed two-chord inequality with no dependence on higher interpolation rank.
+ 
+ Identify X with its normalized physical vectorization \(\operatorname{vec}(X)/N^{r/2}\), r outgoing and r incoming legs. On incoming legs use transpose of one-point Weyl symbols so the classical group action is on the *same* phase coordinates (the complex-conjugate physical unitary gives exactly transposed conjugation). For π in S_r let
+ \[
+@@ -179,6 +179,6 @@ by reducing fixed r_0 sufficiently before taking N→∞. All permutation charts
+ 
+ ## 6. Balanced moments and exact positive trace consequence
+ 
+-Since each Z^m is uniform independent at each step, the chronological average of balanced conjugations of Y_{d,N} is exactly \((P_{r,N}V_{r,N})^d\), without a phase replacement of U_N. The factor P V maps the whole operator space to ran P and is a contraction. On permutation span all maps equal identity and on its orthogonal complement they remain there, since adjoints also fix all permutations. Each subsequent step on ran P equals A. Thus (1) gives (2) for d≥1. For a fully Haar-distributed Y, its same balanced average is the orthogonal projection onto the common fixed space of all collective conjugations: invariance of Haar measure gives self-adjointness, idempotency, and range exactly the invariant vectors. Such a common fixed vector is fixed in particular by every Z^m and U_N and hence by P V. By (1) or (2) it lies in permutation span. Conversely each permutation commutes with every Y^⊗r. Hence the Haar average equals exactly \(\Pi_{r,N}\) and has rank r! for N≥r, with no imported representation theorem needed. This is convergence in the actual induced operator norm of the balanced moment, not a claim of full Haar total-variation mixing or unbalanced higher moment convergence.
++Since each Z^m is uniform independent at each step, the chronological average of balanced conjugations of Y_{d,N} is exactly \((P_{r,N}V_{r,N})^d\), without a phase replacement of U_N. The factor P V maps the whole operator space to ran P and is a contraction. On permutation span all maps equal identity and on its orthogonal complement they remain there, since adjoints also fix all permutations. Each subsequent step on ran P equals A. Thus (1) gives (2) for d≥1. For a Haar-distributed unitary Y on \(U(N)\), its balanced average is the orthogonal projection onto the common fixed space of all collective conjugations: invariance of Haar measure gives self-adjointness, idempotency, and range exactly the invariant vectors. Such a common fixed vector is fixed in particular by every Z^m and U_N and hence by P V. By (1) or (2) it lies in permutation span. Conversely each permutation commutes with every Y^⊗r. Hence the Haar average equals exactly \(\Pi_{r,N}\) and has rank r! for N≥r, with no imported representation theorem needed. This is convergence in the actual induced operator norm of the balanced moment, not a claim of full Haar total-variation mixing or unbalanced higher moment convergence.
+ 
+ The trace of \(\operatorname{Ad}(Y^{\otimes r})\) is exactly \(|\operatorname{Tr}Y|^{2r}\), by vectorization. Also P has rank N^{2r−1}: the coordinate basis of r outgoing/r incoming labels diagonalizes conjugation by Z collective and its equality is the single sum-difference linear congruence modulo N, with coefficient ±1 in any solved coordinate. Thus \((PV)^d-\Pi\) has rank at most N^{2r−1} for d≥1, and its trace error is bounded by that rank times the operator norm in (2), giving (3). This is an actual positive trace-moment theorem for the explicitly phase-twirled native product. For r=2 it contains the preceding total-hop positive matching trace; for arbitrary fixed r it provides every balanced moment at a rate uniform in N on the chosen clocks. **Crucially the independently phased chronological products are not the unmarked deterministic product U_N^d.** The broad physical low-total aperture is not this exact congruence either. No replacement of the actual fixed-map target or conclusion about BGS is made.
+
+diff --git a/mathematics/fixed-map/native_collective_all_fixed_order_pair_support.md b/mathematics/fixed-map/native_collective_all_fixed_order_pair_support.md
+index 85e1ed6ef..f50a423a9 100644
+--- a/mathematics/fixed-map/native_collective_all_fixed_order_pair_support.md
++++ b/mathematics/fixed-map/native_collective_all_fixed_order_pair_support.md
+@@ -3,7 +3,7 @@
+ **Registry:** BGS-TRACE-1929. Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
+ 
+ 
+-**General-order strengthening of the four-endpoint collective support theorem.** Retain the actual literal native torus model, \(U_N\), coupling \(\tau=10^{-80}\), physical Weyl phase convention, and exact three one-point conjugated period-one classical flow groups \(G_j^s\), \(j=0,1,2\), from the ninth-wave collective classical theorem. That theorem's *punctured pair* local-kernel domination and its \(L^2\) gap are the only classical ergodic inputs below. In particular no Lie interpolation at arbitrarily many points, high-order rank assumption, or higher-order mixing is used.
++Retain the actual literal native torus model, \(U_N\), coupling \(\tau=10^{-80}\), physical Weyl phase convention, and exact three one-point conjugated period-one classical flow groups \(G_j^s\), \(j=0,1,2\), from the ninth-wave collective classical theorem. That theorem's *punctured pair* local-kernel domination and its \(L^2\) gap are the only classical ergodic inputs below. In particular no Lie interpolation at arbitrarily many points, high-order rank assumption, or higher-order mixing is used.
+ 
+ ## 1. Every invariant distinct-pair probability is product Haar
+ 
+@@ -34,7 +34,7 @@ On an invariant exact equality partition, let \(b_i=\sum_{a\text{ in class }i} n
+ \]
+ where \(G_1^s\) has circle phase \(\theta_1=\ell_w+f_1\), \(w=(-4,3)\), in the native convention. The gradient of this circle phase is a globally defined smooth periodic field. The derivative of the left side in (3) is \(2\pi i\sum_i b_i F(y_i)\), since the phase equals 1 at time zero. If the opposite pullback convention is used, only an overall sign changes.
+ 
+-The literal F is nonconstant: the audited ninth-wave collective theorem's one-shore direct first-jet stripe 7 of the increment f1 has sole native leading frequency \(k_*=(7,-5)\), nonzero coefficient \(a_*=2\pi c_{(1,-1)}\) with modulus greater than .01 in the scaled \((2\pi i/\tau) f_1\). Its normalized C² error is less than \(10^{-20}\) (indeed far smaller, by that theorem's displayed bounds and stripe contraction). In particular the Fourier coefficient of f1 at k* is nonzero. Since \(v_0\cdot J k_*=7\ne0\), the corresponding coefficient of F is nonzero as well. Real smooth nonconstant F has strictly positive variance under Haar. Equation (2) forces every class charge b_i to vanish when t≥2. When t=1 and the total labelled charge is zero the same conclusion is automatic; for arbitrary nonzero total charge, if the one-point invariant law is Haar, (3) also excludes the one-class case. The latter follows independently by marginalizing the known pair uniqueness only for distinct points; we do **not** need or assert it here. We state the charge-rigidity conclusion for zero total labelled charge, which covers all adjoint applications.
++The literal F is nonconstant: the audited ninth-wave collective theorem's one-shore direct first-jet stripe 7 of the increment f1 has sole native leading frequency \(k_*=(7,-5)\), nonzero coefficient \(a_*=2\pi c_{(1,-1)}\) with modulus greater than .01 in the scaled \((2\pi i/\tau) f_1\). Its normalized C² error is less than \(10^{-20}\) (indeed far smaller, by that theorem's displayed bounds and stripe contraction). In particular the Fourier coefficient of f1 at k* is nonzero. Since \(v_0\cdot J k_*=7\ne0\), the corresponding coefficient of F is nonzero as well. Real smooth nonconstant F has strictly positive variance under Haar. Equation (2) forces every class charge b_i to vanish when t≥2. When t=1 and the total labelled charge is zero the same conclusion is automatic. The one-point invariant law is also necessarily Haar: tensor any one-point invariant probability with Haar, obtaining an invariant pair law with zero coincidence mass by nonatomicity of Haar, and apply section 1. Thus (3) excludes the one-class case of nonzero total charge as well. The zero-total-charge conclusion suffices for every adjoint application below; the stronger charge statement is also proved by the covariance identity in the companion.
+ 
+ Thus any invariant finite labelled configuration probability of zero total charge supported on (3) is supported on exact equality partitions whose every class has zero charge. This avoids all dependence of Lie interpolation error on the order of the configuration.
+ 
+
+diff --git a/mathematics/fixed-map/native_collective_total_hop_classical_gap_quantum_delocalization.md b/mathematics/fixed-map/native_collective_total_hop_classical_gap_quantum_delocalization.md
+index 471791bd9..79164c9ab 100644
+--- a/mathematics/fixed-map/native_collective_total_hop_classical_gap_quantum_delocalization.md
++++ b/mathematics/fixed-map/native_collective_total_hop_classical_gap_quantum_delocalization.md
+@@ -3,11 +3,11 @@
+ **Registry:** BGS-TRACE-1917. Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
+ 
+ 
+-**Prospective separate ninth-wave result.** Retain the actual native odd-dimensional \(U_N=\exp(iN\tau A_N)M_N\), \(\tau=10^{-80}\), and its two-copy adjoint \(V=\operatorname{Ad}(U_N\otimes U_N)\). The present monitor is the exact *total* one-dimensional coordinate-offset constraint, different from the earlier opposite-sign equal-offset monitor:
++Retain the actual native odd-dimensional \(U_N=\exp(iN\tau A_N)M_N\), \(\tau=10^{-80}\), and its two-copy adjoint \(V=\operatorname{Ad}(U_N\otimes U_N)\). The present monitor is the exact *total* one-dimensional coordinate-offset constraint, different from the earlier opposite-sign equal-offset monitor:
+ \[
+       P_+=\sum_c P_c\otimes P_{-c},\qquad A_+=P_+VP_+.
+ \]
+-It is the commutant projection of \(D_0^+=Z\otimes Z\), \(Z=W_{(0,1)}\); \(D_j^+=(U_N\otimes U_N)^jD_0^+(U_N\otimes U_N)^{-j}\). It contains the entire exact total-Weyl-zero block and both invariant operators \(I\) and \({\rm Swap}\). In particular this monitor is strictly larger than the exact neutral two-dimensional total-label block of TRACE659. It is also relevant to the positive coherent record statistic: conjugation in the original matrix-unit coordinate basis of one tape sends the one-copy adjoint to its adjoint-conjugate by within-End transpose, and sends \(P_c\) to \(P_{-c}\), so \(\sum_w|\operatorname{Tr}B_w|^2=\operatorname{Tr}[(P_+V)^d]\) for a length-\(d\) record, not the equal-offset signed swap trace of TRACE1893(8). The quantitative result below does not evaluate that full trace.
++It is the commutant projection of \(D_0^+=Z\otimes Z\), \(Z=W_{(0,1)}\); \(D_j^+=(U_N\otimes U_N)^jD_0^+(U_N\otimes U_N)^{-j}\). It contains the entire exact total-Weyl-zero block and both invariant operators \(I\) and \({\rm Swap}\). In particular this monitor is strictly larger than the neutral block of TRACE659, where both components of the total Weyl label vanish (a label constraint, not a two-dimensional vector space). It is also relevant to the positive coherent record statistic: conjugation in the original matrix-unit coordinate basis of one tape sends the one-copy adjoint to its adjoint-conjugate by within-End transpose, and sends \(P_c\) to \(P_{-c}\), so \(\sum_w|\operatorname{Tr}B_w|^2=\operatorname{Tr}[(P_+V)^d]\) for a length-\(d\) record, not the equal-offset signed swap trace of TRACE1893(8). Use the same one-copy space for both tapes in this identity (full End, or its common traceless restriction); in the full space the scalar line contributes its exact zero word. The quantitative result below does not evaluate that full trace.
+ 
+ Use the actual normalized Hilbert--Schmidt norm and centered tensor Weyl cube \(\mathcal C_N=\{-(N-1)/2,\ldots,(N-1)/2\}^4\). Let \(L_{K,N}\) project onto the tensor Weyl labels \(|k|_\infty\le K\). Let \(X\) be a unit vector of \(\operatorname{ran}P_+\) orthogonal to the span of \(I,{\rm Swap}\), and write its actual two-step squared loss \(L=1-\|A_+^2X\|^2\).
+ 
+
+diff --git a/mathematics/fixed-map/native_collective_total_hop_logarithmic_distance_drift.md b/mathematics/fixed-map/native_collective_total_hop_logarithmic_distance_drift.md
+index 878e9ff93..e74dc0e1c 100644
+--- a/mathematics/fixed-map/native_collective_total_hop_logarithmic_distance_drift.md
++++ b/mathematics/fixed-map/native_collective_total_hop_logarithmic_distance_drift.md
+@@ -3,7 +3,7 @@
+ **Registry:** BGS-TRACE-1931. Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
+ 
+ 
+-**Independently reviewed eleventh-wave theorem.** Retain the literal actual map, exact total-hop monitor \(P_+=\sum_cP_c\otimes P_{-c}\), \(A_+=P_+VP_+\), and previous collective two-point \(L^2\) gap, ordinary/right-Swap low-Weyl delocalization, and independently reviewed physical pairing-support theorem. The following argument controls the previously unresolved mesoscopic pairing tubes. No broad total aperture or unmarked static trace is covered.
++Retain the literal actual map, exact total-hop monitor \(P_+=\sum_cP_c\otimes P_{-c}\), \(A_+=P_+VP_+\), and previous collective two-point \(L^2\) gap, ordinary/right-Swap low-Weyl delocalization, and independently reviewed physical pairing-support theorem. The following argument controls the previously unresolved mesoscopic pairing tubes. No broad total aperture or unmarked static trace is covered.
+ 
+ **Theorem.** For a fixed \(c_*>0\) depending on the literal map, for all sufficiently large odd \(N\),
+ \[
+@@ -27,7 +27,7 @@ For each of four unit normals \(n=e_1,e_2,(e_1+e_2)/\sqrt2,(e_1-e_2)/\sqrt2\) in
+ \]
+ This follows from \(\log(1+t)\ge t-t^2\) for \(|t|<1/2\), with \(t=2s^2y^2(1-2x^2)+s^4y^4\), \(|t|\le3s^2\). Averaging the two phases gives mean \(s^2=s_0^2/2\). The four normals are two orthogonal pairs differing by a 45-degree rotation. For one pair, the sum of the coefficients \(y^2(1/2-x^2)\) is \(1/2-2x^2y^2\); for both pairs the sum is \(1/2\), since the two products \(x^2y^2\) add to \(1/4\). Thus the sixteen-map average log derivative stretch is at least \(s_0^2/16-3s_0^4>s_0^2/32\) at every base point and tangent direction.
+ 
+-These ideal shears can be approximated in \(C^2\) by **finite words of the actual one-point groups** of the collective theorem, with derivative error \(<10^{-10}\) in adapted coordinates. Here are the approximation details. The independently reviewed four-endpoint proof gave one-shore Hamiltonian character approximants in the real linear/Lie algebra of the actual transported group fields: base characters at \(w,k_*\) have analytic Fourier errors \(2\cdot10^{-46}\) at radius .05, and the degree-two modes \(w+k_*,w-k_*\) require only one normalized bracket (in particular the more conservative all-degree bound \(3\cdot10^{-23}\) at radius .005 holds). Derivatives through order three of these function errors are bounded by \(3\cdot10^{-23}(6\pi/(e\cdot.005))^3<10^{-13}\). For first derivatives of their Hamiltonian vector fields the bound using only two derivatives is \(<3\cdot10^{-17}\); passing to adapted coordinates costs a fixed factor \(<400\) in \(C^1\). Thus the real/imaginary one-point approximate vector fields for each ideal shear Hamiltonian have first-derivative and value errors \(<10^{-13}\) in adapted coordinates, and fixed bounded higher derivatives. At the stated short times their flows differ from the ideal shear by \(<10^{-11}\) in \(C^1\) by the integral flow and derivative equations (the ideal shear derivative norm is at most \(1+.001\), its field derivatives are bounded by fixed powers of \(2\pi\), and the time is at most \(10^{-3}/(4\pi^2)\)). 
++These ideal shears can be approximated in \(C^1\) by finite words of the actual one-point groups of the collective theorem, with derivative error \(<10^{-10}\) in adapted coordinates. The chosen finite words have fixed bounded \(C^2\) norms, as needed for the finite-difference step. Here are the approximation details. The independently reviewed four-endpoint proof gave one-shore Hamiltonian character approximants in the real linear/Lie algebra of the actual transported group fields: base characters at \(w,k_*\) have analytic Fourier errors \(2\cdot10^{-46}\) at radius .05, and the degree-two modes \(w+k_*,w-k_*\) require only one normalized bracket (in particular the more conservative all-degree bound \(3\cdot10^{-23}\) at radius .005 holds). Derivatives through order three of these function errors are bounded by \(3\cdot10^{-23}(6\pi/(e\cdot.005))^3<10^{-13}\). For first derivatives of their Hamiltonian vector fields the bound using only two derivatives is \(<3\cdot10^{-17}\); passing to adapted coordinates costs a fixed factor \(<400\) in \(C^1\). Thus the real/imaginary one-point approximate vector fields for each ideal shear Hamiltonian have first-derivative and value errors \(<10^{-13}\) in adapted coordinates, and fixed bounded higher derivatives. At the stated short times their flows differ from the ideal shear by \(<10^{-11}\) in \(C^1\) by the integral flow and derivative equations (the ideal shear derivative norm is at most \(1+.001\), its field derivatives are bounded by fixed powers of \(2\pi\), and the time is at most \(10^{-3}/(4\pi^2)\)). 
+ 
+ Finally the finite group word approximation of each approximant's flow may be made as accurate as desired in \(C^2\): the defining integrals of transported fields are first approximated by finite Riemann sums in \(C^k\) for any fixed k (the scaled coefficients are fixed and the fields smooth); a real linear combination's time flow is the limit of finite repeated split flows by Taylor expansion of one step and the product formula. A Lie bracket flow is obtained as a limit of repeated short commutator words: each commutator word of time parameter h has expansion identity plus \(h^2[X,Y]+O_{C^k}(h^3)\) by Taylor and composition, with sign chosen by order; repeat with \(h=\sqrt{|t|/n}\) to approximate time t. In both operations the one-step derivative bounds are \(1+O(|t|/n)\) and Taylor remainders summable, so iteration gives convergence in \(C^2\) by the chain rule/variational equations; smoothness on the compact torus supplies all fixed derivatives used. Inverse times use inverse words. Apply these operations finitely many times (only one Lie bracket is needed for either degree-two shear character). Pick sufficiently accurate approximations once, at fixed \(\tau\); their word lengths and constants are finite and independent of N. Each transported group's flow itself is a conjugation of an original group by the translation \(G_0\), hence an original-group word. This constructs actual sixteen word entries \(F_a\) (use all sixteen, with repetitions allowed), a uniform finite family. Their derivatives approximate the ideal list with error \(<10^{-10}\); since all ideal derivative singular values are near 1, the change in each log stretch is at most \(10^{-9}\). Accordingly there is \(g>0\) with
+ \[
+
+diff --git a/mathematics/fixed-map/native_collective_total_hop_semiclassical_pair_support.md b/mathematics/fixed-map/native_collective_total_hop_semiclassical_pair_support.md
+index 5d2dab067..8e4f95088 100644
+--- a/mathematics/fixed-map/native_collective_total_hop_semiclassical_pair_support.md
++++ b/mathematics/fixed-map/native_collective_total_hop_semiclassical_pair_support.md
+@@ -3,7 +3,7 @@
+ **Companion to BGS-TRACE-1929.** Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
+ 
+ 
+-**Prospective tenth-wave new structural theorem.** Retain the actual literal native two-copy adjoint \(V=\operatorname{Ad}(U_N\otimes U_N)\), \(\tau=10^{-80}\), the exact collective total-hop coordinate projection \(P_+=\sum_cP_c\otimes P_{-c}\), the real collective all-power groups and the classical two-point \(L^2\) gap of the independently reviewed ninth-wave collective theorem. Let \(A_+=P_+VP_+\), \(D_j^+=(U_N\otimes U_N)^j(Z\otimes Z)(U_N\otimes U_N)^{-j}\), \(Z=W_{(0,1)}\). The prior theorem's two-chart quantum delocalization treated the two-copy Hilbert--Schmidt Weyl coefficient charts. Here we analyze a different, four-endpoint physical semiclassical measure of the same actual operator vectors, including their high-high sector.
++Retain the actual literal native two-copy adjoint \(V=\operatorname{Ad}(U_N\otimes U_N)\), \(\tau=10^{-80}\), the exact collective total-hop coordinate projection \(P_+=\sum_cP_c\otimes P_{-c}\), the real collective all-power groups and the classical two-point \(L^2\) gap of the independently reviewed ninth-wave collective theorem. Let \(A_+=P_+VP_+\), \(D_j^+=(U_N\otimes U_N)^j(Z\otimes Z)(U_N\otimes U_N)^{-j}\), \(Z=W_{(0,1)}\). The prior theorem's two-chart quantum delocalization treated the two-copy Hilbert--Schmidt Weyl coefficient charts. Here we analyze a different, four-endpoint physical semiclassical measure of the same actual operator vectors, including their high-high sector.
+ 
+ **Theorem.** For any sequence of sufficiently large odd dimensions and unit \(X_N\in\operatorname{ran}P_+\) with squared two-step loss
+ \[
+
+diff --git a/mathematics/fixed-map/native_equal_offset_all_power_semiclassical_gap.md b/mathematics/fixed-map/native_equal_offset_all_power_semiclassical_gap.md
+index c27252fe7..5571a6938 100644
+--- a/mathematics/fixed-map/native_equal_offset_all_power_semiclassical_gap.md
++++ b/mathematics/fixed-map/native_equal_offset_all_power_semiclassical_gap.md
+@@ -3,7 +3,7 @@
+ **Registry:** BGS-TRACE-1909. Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
+ 
+ 
+-**Separate prospective seventh-wave improvement.** Use the exact literal native odd-dimensional \(U_N=\exp(iN\tau A_N)M_N\), \(\tau=10^{-80}\), equal-coordinate-offset projector \(P=\Pi_{\rm eq}\), \(V=\operatorname{Ad}(U_N\otimes U_N)\), chronological matrices \(D_j=(U_N\otimes U_N)^j D_0(U_N\otimes U_N)^{-j}\), and compression \(A=P V P\) on the equal-offset two-traceless range. All notation and physical Weyl signs are those of the previous native \(N^{-22}\), \(N^{-6}\), \(N^{-4}\), and direct backward \(N^{-2}\) norm-gap proofs. In particular use the **already established primitive defect reconstruction** of the direct backward stripe proof: for \(X\) commuting exactly with \(D_0\),
++**Heisenberg-relevant native norm-gap theorem.** Use the exact literal native odd-dimensional \(U_N=\exp(iN\tau A_N)M_N\), \(\tau=10^{-80}\), equal-coordinate-offset projector \(P=\Pi_{\rm eq}\), \(V=\operatorname{Ad}(U_N\otimes U_N)\), chronological matrices \(D_j=(U_N\otimes U_N)^j D_0(U_N\otimes U_N)^{-j}\), and compression \(A=P V P\) on the equal-offset two-traceless range. All notation and physical Weyl signs are those of the previous native \(N^{-22}\), \(N^{-6}\), \(N^{-4}\), and direct backward \(N^{-2}\) norm-gap proofs. In particular use the **already established primitive defect reconstruction** of the direct backward stripe proof: for \(X\) commuting exactly with \(D_0\),
+ \[
+  M_X:=\max_{\text{four primitive one-shore }W_i}\|[X,W_i]\|_{\rm HS}
+        \le 2\cdot10^{91}
+@@ -15,7 +15,7 @@ The following proof uses more information than (R), namely the uniform commutato
+ \[
+                \boxed{\quad \|A^2\|\le 1-\tfrac12 N^{-p}.\quad}              \tag{1}
+ \]
+-In particular choosing \(p=3/4\) gives \(\|A^m\|\le\exp(-\tfrac12 N^{-3/4}\lfloor m/2\rfloor)\). Thus on this actual equal-offset two-traceless sector, at clocks \(m\asymp N\) all polynomial dimension prefactors times the norm bound decay, unlike the previous \(N^{-2}\) gap. This theorem concerns this one compression sector, **not** the complete total-Weyl or multiset monitor, the entire pinned form factor, or the full BGS result.
++In particular choosing \(p=3/4\) gives \(\|A^m\|\le\exp(-\tfrac12 N^{-3/4}\lfloor m/2\rfloor)\). Thus on this actual equal-offset two-traceless sector, at clocks \(m\asymp N\) all polynomial dimension prefactors times the norm bound decay, unlike the previous \(N^{-2}\) gap. The separately proved [critical-cutoff refinement](native_equal_offset_all_power_critical_cutoff.md) reaches the exponent \(2/3\) with a fixed map-dependent positive constant, not the prefactor \(1/2\) of (1). This theorem concerns this one compression sector, **not** the complete total-Weyl or multiset monitor, the entire pinned form factor, or the full BGS result.
+ 
+ ## 1. Exact classical observation groups
+ 
+
+diff --git a/mathematics/fixed-map/native_invariant_pair_decomposition_charge_variance.md b/mathematics/fixed-map/native_invariant_pair_decomposition_charge_variance.md
+index 2881d2db8..e4bac8e93 100644
+--- a/mathematics/fixed-map/native_invariant_pair_decomposition_charge_variance.md
++++ b/mathematics/fixed-map/native_invariant_pair_decomposition_charge_variance.md
+@@ -3,7 +3,7 @@
+ **Companion to BGS-TRACE-1929.** Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
+ 
+ 
+-**Compact all-order classical companion.** Retain the native collective classical diagonal flow groups on \(M=\mathbb T^2\) and the independently proved distinct-pair invariant probability uniqueness: any invariant probability on \(M^2\) giving zero mass to coincidence equals Haar product \(m\otimes m\). This follows from the actual punctured local kernel smoothing and \(L^2\) gap. No higher-order independence assumption is added.
++Retain the native collective classical diagonal flow groups on \(M=\mathbb T^2\) and the independently proved distinct-pair invariant probability uniqueness: any invariant probability on \(M^2\) giving zero mass to coincidence equals Haar product \(m\otimes m\). This follows from the actual punctured local kernel smoothing and \(L^2\) gap. No higher-order independence assumption is added.
+ 
+ First the only one-point invariant probability is Haar m. Indeed if ν is invariant, ν⊗m is invariant for the diagonal pair action, and it has zero coincidence mass because m is nonatomic: \((\nu\otimes m)\{x=y\}=\int m\{x\}\,d\nu(x)=0\). Pair uniqueness implies ν⊗m=m⊗m, hence ν=m. Now let λ be any invariant pair probability, with coincidence mass a. Its normalized restrictions to coincidence and its complement, whenever their mass is positive, are separately invariant because the two sets are preserved by every flow diffeomorphism. The first is a diagonal lift of the one-point invariant law m; the second is m⊗m by the distinct-pair theorem. Therefore exactly
+ \[
+
+diff --git a/mathematics/fixed-map/native_sparse_minorized_collective_design.md b/mathematics/fixed-map/native_sparse_minorized_collective_design.md
+index 348ec8f75..3a0709107 100644
+--- a/mathematics/fixed-map/native_sparse_minorized_collective_design.md
++++ b/mathematics/fixed-map/native_sparse_minorized_collective_design.md
+@@ -3,7 +3,7 @@
+ **Registry:** BGS-TRACE-1940. Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
+ 
+ 
+-**Actual mixed-moment theorem, thirteenth-wave companion.** Use the precise literal odd-dimensional native \(U_N=\exp(i\tau N A_N)M_N\), \(\tau=10^{-80}\), and actual elementary phase Weyl Z. The balanced all-fixed-order logarithmic gap (handoff, exact source SHA `521dd3c639272bc88105f23838234dab16a042ed190fe9eb662a03766e4d24ff`) and the unbalanced fixed-order uniform gap (holonomy, exact source SHA `a8210660fd98169a4134571303d95aa6f1863b4ce792e510da7c75c88f510c4f`) are the native inputs. Full phase twirling at every clock is not necessary. A vanishing uniform component in each independent marking law gives the same complex Gaussian trace limit, with only slightly more than log³ N expected fully randomized clock choices at Heisenberg length. Arbitrary independent nonuniform background phase distributions, including deterministic phase patterns, are allowed. The unmarked deterministic trace at the literal no-mark pin remains unresolved.
++Use the precise literal odd-dimensional native \(U_N=\exp(i\tau N A_N)M_N\), \(\tau=10^{-80}\), and actual elementary phase Weyl Z. The balanced all-fixed-order logarithmic gap (TRACE1932) and the unbalanced fixed-order uniform gap (TRACE1933) are the native inputs. Their original archival snapshots have SHA-256 `521dd3c639272bc88105f23838234dab16a042ed190fe9eb662a03766e4d24ff` and `a8210660fd98169a4134571303d95aa6f1863b4ce792e510da7c75c88f510c4f`, respectively; these are historical provenance, not hashes of the subsequently integrated primary sources. Full phase twirling at every clock is not necessary. A vanishing uniform component in each independent marking law can give the same complex Gaussian trace limit under the total minorization budget below, with only slightly more than log³ N expected fully randomized clock choices at Heisenberg length. Arbitrary independent nonuniform background phase distributions, including deterministic phase patterns, are allowed. The unmarked deterministic trace at the literal no-mark pin remains unresolved.
+ 
+ ## 1. Exact mixed-tensor channels and input gaps
+ 
+
+diff --git a/mathematics/fixed-map/native_uniform_affine_collective_calendar_and_linearly_conditioned_design.md b/mathematics/fixed-map/native_uniform_affine_collective_calendar_and_linearly_conditioned_design.md
+index c1de29b21..1098f146b 100644
+--- a/mathematics/fixed-map/native_uniform_affine_collective_calendar_and_linearly_conditioned_design.md
++++ b/mathematics/fixed-map/native_uniform_affine_collective_calendar_and_linearly_conditioned_design.md
+@@ -3,7 +3,7 @@
+ **Registry:** BGS-TRACE-1939. Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
+ 
+ 
+-**General-order extension of the reviewed balanced logarithmic collective gap and unbalanced fixed-order gap.** Use the exact literal native odd-dimensional \(U_N\), \(\tau=10^{-80}\), elementary phase \(Z=W_{(0,1)}\), and native classical period-one group triple \(G_j^s\). The earlier exact total-hop theorem handled zero-phase projection. We now allow **every affine residue independently at every observed date**, retaining a uniform two-step gap except the exact permutation invariant directions. This lets one impose an arbitrary growing collection of surjective linear constraints on the independently phase-marked product while preserving all fixed moments. It is not a theorem about fully specified zero marks or the original fixed U_N^d.
++Use the exact literal native odd-dimensional \(U_N\), \(\tau=10^{-80}\), elementary phase \(Z=W_{(0,1)}\), and native classical period-one group triple \(G_j^s\). The earlier exact total-hop theorem handled zero-phase projection. We now allow **every affine residue independently at every observed date**, retaining a uniform two-step gap except the exact permutation invariant directions. This permits growing families of surjective linear constraints within the quantitative degree-independent budget below to preserve every fixed limiting trace moment. It is not a theorem about fully specified zero marks or the original fixed U_N^d.
+ 
+ For fixed nonnegative tensor degrees p,q with p+q≥1 let \(\mathcal K_{p,q,N}=(\mathbb C^N)^{\otimes p}\otimes(\overline{\mathbb C^N})^{\otimes q}\), \(W=R_{p,q}(U_N)=U_N^{\otimes p}\otimes\overline U_N^{\otimes q}\), \(D_0=R_{p,q}(Z)\), with additive character \(e_N(c)=e^{2\pi i c/N}\). For any centered representative \(c\in\mathbb Z/N\mathbb Z\) put
+ \[
+@@ -112,7 +112,7 @@ For a chronological calendar c=(c_0,…,c_{d−1}) form
+ \[
+              M(c)=P_{c_{d-1}}W\cdots P_{c_0}W .                            \tag{14}
+ \]
+-Starting with its first projection, there are d−1 internal edges, and pair adjacent internal edges into \(\lfloor(d-1)/2\rfloor\) triples (adjacent triples may share a boundary date, with an idempotent midpoint projection; the norm product estimate is valid). All factors preserve the permutation complement in the balanced case. Theorem 1 bounds the product on that complement by \(e^{-c_r\lfloor(d-1)/2\rfloor/\log^2N}\), uniformly for *every* residue calendar, regardless of how many nonzero phases or how they are spaced. On permutation span M(c) is identity if every c_j=0, otherwise zero. In the unbalanced case full M(c) norm ≤ρ^floor((d−1)/2). The range of every calendar is contained in the last affine projection, so rank at most N^{p+q−1}; for all-zero balanced calendar the same bound holds for its difference from \(\Pi\). This is a deterministic actual phase-labelled transfer statement, not an absolute sum over calendar weights or an estimate for arbitrary unions of residues per date.
++Starting with its first projection, there are d−1 internal edges, and pair adjacent internal edges into \(\lfloor(d-1)/2\rfloor\) triples (adjacent triples may share a boundary projection, whose duplication is harmless by idempotence; the operator norm product estimate is valid). All factors preserve the permutation complement in the balanced case. Theorem 1 bounds the product on that complement by \(e^{-c_r\lfloor(d-1)/2\rfloor/\log^2N}\), uniformly for *every* residue calendar, regardless of how many nonzero phases or how they are spaced. On permutation span M(c) is identity if every c_j=0, otherwise zero. In the unbalanced case full M(c) norm ≤ρ^floor((d−1)/2). The range of every calendar is contained in the last affine projection, so rank at most N^{p+q−1}; for all-zero balanced calendar the same bound holds for its difference from \(\Pi\). This is a deterministic actual phase-labelled transfer statement, not an absolute sum over calendar weights or an estimate for arbitrary unions of residues per date.
+ 
+ ## 5. Fourier conditioning on any surjective linear family
+ 

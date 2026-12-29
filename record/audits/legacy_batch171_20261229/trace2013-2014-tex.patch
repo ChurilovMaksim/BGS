@@ -1,0 +1,47 @@
+--- a/manuscript/unified_sections/fixed_map_frontier.tex
++++ b/manuscript/unified_sections/fixed_map_frontier.tex
+@@ -119319,7 +119319,8 @@
+ For each remaining block take its occupied index as a start. Its successor
+ does not belong to the support of the intermediate cost:
+-* after a first-index start it is the unoccupied second index of the
++\begin{itemize}
++\item after a first-index start it is the unoccupied second index of the
+ same block;
+-* after a second-index start it either falls in unused space, or is the
++\item after a second-index start it either falls in unused space, or is the
+ first index of the next native matching block. A second-index start
+ comes from \(i<p\); its next block is also of second-index type unless
+@@ -119327,4 +119328,5 @@
+ pivot's cyclic predecessor. A wrap cannot turn the prefix into a
+ first-index block at this step, since \(i<p\le k\).
++\end{itemize}
+ 
+ All remaining starts are distinct, and the successor map is injective.
+@@ -119343,5 +119345,5 @@
+ \(1-s\), and the previous proof gives (2) including its upper bound.
+ 
+-For a finite control, take six unfolded-relative weights
++For a finite control, take six normalized gap weights
+ \((1,9,1,9,1,9)\) divided by 30. At \(s=1/2\) the adjustable-budget
+ maximum is three double sites, but the fixed phase permits only two:
+@@ -119349,5 +119351,5 @@
+ the reverse. Selecting starts on the first and fourth gaps gives
+ \(C_L=C_R=10/30\). Thus the finite equality cannot be claimed without
+-an integrality loss; also the exact fixed-phase curve need not be monotone.
++an integrality loss. The same array has three double sites at \(s=3/30\) but only two at \(s=7/30\) (choose the first and third gaps, giving left/right costs \(2/30,18/30\)); thus even on the first half-turn the exact fixed-phase curve need not be monotone.
+ 
+ \subsection{2. Sharp minimax and full limiting fixed-phase law}\label{dirac-BGS-TRACE-2013-0-sharp-minimax-and-full-limiting-fixed-phase-law}
+@@ -119402,5 +119404,5 @@
+ origin this expectation equals their density, a contradiction.
+ 
+-Choose vectors \(e'_N\) cyclic for the \textbf{native} \(U_N\) with
++Choose vectors \(e'_N\) cyclic for the given simple input unitary \(U_N\) with
+ \(\|e'_N-e_N\|\to0\); every full-support eigenbasis vector is cyclic for
+ a simple unitary, and such vectors are dense in the unit sphere.
+@@ -119500,5 +119502,5 @@
+ \] Every affordable prescribed packing is realized at exactly its price: all \(r\) nonterminal eigenvalues of each selected block move to its terminal eigenvalue and every other eigenvalue stays put. No site can have multiplicity larger than \(d\).
+ 
+-\textbf{Necessity.} Factor \(e^{2\pi iH}\) into at most \(r\) commuting positive rank-one rotations, with angles \(s_\ell\in[0,1)\), adding identities up to \(r\) steps. For one step and increasing input lifts \(a_{j+N}=a_j+1\), there are increasing (nonstrict) output lifts \(b_{j+N}=b_j+1\) satisfying \(a_j\le b_j\le a_{j+1}\) and \(\sum_{j=1}^N(b_j-a_j)=s_\ell\). For simple input this is the closed-gap interlacing in TRACE-2008 §1 (cotangent equation, followed by approximation of zero spectral weights). Repeated input points are allowed here: approximate the input matrix by simple ones with compatible ordered lifts converging to the given lifts, keeping the multiplier fixed. The compact gap intervals, continuity of the characteristic polynomial, and the displacement identity pass to the limit. The case \(s_\ell=0\) is the identity. Apply these inequalities in the \emph{same} doubly infinite indexing at consecutive steps. The final lifts satisfy \[
++\textbf{Necessity.} Factor \(e^{2\pi iH}\) into at most \(r\) commuting positive rank-one rotations, with angles \(s_\ell\in[0,1)\), adding identities up to \(r\) steps. For one step and increasing input lifts \(a_{j+N}=a_j+1\), there are increasing (nonstrict) output lifts \(b_{j+N}=b_j+1\) satisfying \(a_j\le b_j\le a_{j+1}\) and \(\sum_{j=1}^N(b_j-a_j)=s_\ell\). For simple input this is the closed-gap interlacing proved in TRACE-2008 §1 (cotangent equation, followed by approximation of zero spectral weights). That proof of the rank-one interlacing identity applies without change for \(N=2\): there are two cyclic gaps, the cotangent sum is strictly decreasing on each when both weights are positive, and the same compact-limit and determinant arguments apply at zero weights. Repeated input points are allowed here: approximate the input matrix by simple ones with compatible ordered lifts converging to the given lifts, keeping the multiplier fixed. The compact gap intervals, continuity of the characteristic polynomial, and the displacement identity pass to the limit. The case \(s_\ell=0\) is the identity. Apply these inequalities in the \emph{same} doubly infinite indexing at consecutive steps. The final lifts satisfy \[
+    \theta_j\le\eta_j\le\theta_{j+r},\qquad
+    \sum_{j=1}^N(\eta_j-\theta_j)={\rm Tr}\,H .

@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle53/negative.py", line 15, in <module>
+    ck(all(z%N==0 for z in w)==all(z%K==0 for z in w))
+  File "/workspace/shared/bgs-editor-fm-cycle53/negative.py", line 5, in ck
+    if not x:raise ArithmeticError(sys.argv[1]+' rejected')
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: coarse_IE rejected

@@ -1,6 +1,6 @@
 # Local loss of phase information for native signed offset records
 
-**Candidate registry ID:** BGS-TRACE-2007. This note uses the analytic gaps of TRACE-1964/2002, not their finite test cases. Its new assertions are the total-variation (all readouts simultaneously) estimates (5), (9), and the native signed conditional consequence (10). Core theorem proof below; independent checks must be reported separately.
+**Registry:** BGS-TRACE-2007. This note uses the analytic gaps of TRACE-1964/2002, not their finite test cases. Its new assertions are the total-variation (all readouts simultaneously) estimates (5), (9), and the native signed conditional consequence (10). The finite verification addresses constituent identities only.
 
 ## 1. Literal chronology and the observed relation
 
@@ -71,13 +71,13 @@ $$
 $$
 The two marginals in (6) are traces of $T_-^g(B_v\otimes B_v)$ and $T_+^g(B_v\otimes\bar B_v)$ respectively. The $\Omega$ term is precisely $\beta(v)$. In both errors the sum of the testing trace norms is at most $\sum_v\|B_v\|_1^2\le D\sum_v\|B_v\|_2^2=D^2$, which proves (7) with no alphabet, word count or maximum-likelihood factor.
 
-At $g=d$, (7) gives $P_{\rm tot}=\sum_z |Z^\circ(z)|^2=1+O(D^2\epsilon_d)$. The complete signed measure on all $d$ labels, $S_{\rm full}(z)=(Z^\circ(z))^2$, accordingly has counting $\ell^1$ norm near 1. By contrast, after forgetting the consecutive gap,
+At $g=d$, (7) gives $P_{\rm tot}=\sum_z |Z^\circ(z)|^2=1+O(D^2\epsilon_d)$. The complete signed measure on all $d$ labels, $S_{\rm full}(z)=(Z^\circ(z))^2$, has counting $\ell^1$ norm equal to $P_{\rm tot}$, hence tending to 1 whenever $D^2\epsilon_d\to0$. In particular this condition holds on the stated Heisenberg band. By contrast, after forgetting the consecutive gap, if $P_{\rm tot}>0$,
 $$
  \|S\|_{\ell^1}\le D^2\epsilon_g,\qquad
  \|P/P_{\rm tot}-\beta\|_{\ell^1}\le
             (D^2\epsilon_g+D^2\epsilon_d)/P_{\rm tot}.                    \tag{9}
 $$
-This strengthens a small *global signed sum* into a small variation for every adversarial readout test of nearly the whole trajectory. In particular under the probability $\mu(z)=|Z^\circ(z)|^2/P_{\rm tot}$, assigning phase arbitrarily at zero-amplitude labels (which have no mass), one has
+When $D^2\epsilon_g\to0$, the bounds imply $P_{\rm tot}\to1$ (since $g\le d$), and strengthen a small global signed sum into a small variation for every bounded exterior readout test of nearly the whole trajectory. In particular under the probability $\mu(z)=|Z^\circ(z)|^2/P_{\rm tot}$, assigning phase arbitrarily at zero-amplitude labels (which have no mass), one has
 $$
   \mathbb E_\mu\big|\mathbb E_\mu[e^{2i\arg Z^\circ}\mid v]\big|
        =\|S\|_{\ell^1}/P_{\rm tot}\le D^2\epsilon_g/P_{\rm tot}.

@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle55/negative.py", line 28, in <module>
+    check(3*3-1==2)
+  File "/workspace/shared/bgs-editor-fm-cycle55/negative.py", line 5, in check
+    if not v:raise ArithmeticError('false scope: '+sys.argv[1])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: false scope: omit_clustering_repulsion

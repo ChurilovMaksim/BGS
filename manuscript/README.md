@@ -13,13 +13,13 @@ The full current PDF is stored as verified exact byte parts for reproducible art
 
 Reconstruct the identical PDF with `python computations/maintenance/manuscript_pdf_parts.py --output BGS_unified_current.pdf` from the repository root.
 
-- [BGS_unified.pdf.part01](artifacts/20261229_editorial_cycle52_synced/BGS_unified.pdf.part01) — 9500000 bytes.
-- [BGS_unified.pdf.part02](artifacts/20261229_editorial_cycle52_synced/BGS_unified.pdf.part02) — 9500000 bytes.
-- [BGS_unified.pdf.part03](artifacts/20261229_editorial_cycle52_synced/BGS_unified.pdf.part03) — 6936977 bytes.
+- [BGS_unified.pdf.part01](artifacts/20261229_editorial_cycle53/BGS_unified.pdf.part01) — 9500000 bytes.
+- [BGS_unified.pdf.part02](artifacts/20261229_editorial_cycle53/BGS_unified.pdf.part02) — 9500000 bytes.
+- [BGS_unified.pdf.part03](artifacts/20261229_editorial_cycle53/BGS_unified.pdf.part03) — 6940563 bytes.
 
-**4396 pages**; verified typesetting build on 2026-12-29 with pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian).
+**4395 pages**; verified typesetting build on 2026-12-29 with pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian).
 
-SHA-256: `fe132a1184256ff1c5cd2c2e9bd09cf3331fb16ccc505d325a84b583ba6c6aeb`.
+SHA-256: `1d4a584f3b76853f701cceaac40f760b05fbb75f4441971d5d25e7ca75601dff`.
 
 The recorded TeX input hashes match the checked-in source.
 
@@ -53,10 +53,11 @@ python computations/maintenance/manuscript_pdf_parts.py --check-history
 
 <!-- BEGIN GENERATED: manuscript history (render_status.py). Do not edit by hand. -->
 
-Latest 8 of 38 indexed archived snapshots (newest first). See the [complete immutable index](artifact_history.json) for all receipts.
+Latest 8 of 39 indexed archived snapshots (newest first). See the [complete immutable index](artifact_history.json) for all receipts.
 
 | Snapshot | Pages | Exact immutable receipt |
 |---|---:|---|
+| 2026-12-29 editorial cycle52 (4396-page exact snapshot) | 4396 | [GitHub: a1a7604cb3](https://github.com/ChurilovMaksim/BGS/blob/a1a7604cb34291bbe0990b930e72b99a16790234/manuscript/current_snapshot.json) |
 | 2026-12-29 editorial cycle47 (4396-page exact snapshot) | 4396 | [GitHub: b838d11915](https://github.com/ChurilovMaksim/BGS/blob/b838d11915ed6c2d92fc0c8d3d80ee73780fe487/manuscript/current_snapshot.json) |
 | 2026-12-29 editorial cycle44 (4396-page exact snapshot) | 4396 | [GitHub: c478c33869](https://github.com/ChurilovMaksim/BGS/blob/c478c33869898217c8016a149f40542aeae5fe31/manuscript/current_snapshot.json) |
 | 2026-12-29 editorial cycle40 (4395-page exact snapshot) | 4395 | [GitHub: b17ed73e59](https://github.com/ChurilovMaksim/BGS/blob/b17ed73e59ad94c22d696ae3fa6c943e052ac11a/manuscript/current_snapshot.json) |
@@ -64,7 +65,6 @@ Latest 8 of 38 indexed archived snapshots (newest first). See the [complete immu
 | 2026-12-28 recovered editorial cycle 35 | 3228 | [GitHub: 27919b4ea0](https://github.com/ChurilovMaksim/BGS/blob/27919b4ea07c267ea9fa0769f28bd4d755da075c/manuscript/current_snapshot.json) |
 | 2026-12-28 editorial cycle 34 (verified PDF) | 3227 | [GitHub: a0aaeef504](https://github.com/ChurilovMaksim/BGS/blob/a0aaeef504b186244062de381b6e85271d707827/manuscript/current_snapshot.json) |
 | 2026-12-28 editorial cycle 33 (verified PDF, normalized receipt) | 3226 | [GitHub: f9c98661de](https://github.com/ChurilovMaksim/BGS/blob/f9c98661de416cd24430c3972df10cc164c26047/manuscript/current_snapshot.json) |
-| 2026-12-28 editorial cycle 32 (verified PDF) | 3226 | [GitHub: 338d975d10](https://github.com/ChurilovMaksim/BGS/blob/338d975d10d1cc4db1eef25feea21375fea876f5/manuscript/current_snapshot.json) |
 
 <!-- END GENERATED: manuscript history (render_status.py) -->
 

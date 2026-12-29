@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle57/negative.py", line 24, in <module>
+    N=5;mu=N-F(3,4);demand(mu>=N-F(1,2))
+                    ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle57/negative.py", line 4, in demand
+    if not q:raise ArithmeticError('false scope '+sys.argv[1])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: false scope no_mass_deficit_guard

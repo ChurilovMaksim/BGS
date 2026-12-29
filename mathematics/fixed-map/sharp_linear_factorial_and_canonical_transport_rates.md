@@ -50,13 +50,12 @@ No uniform dependence on growing k or growing test supports/frequencies is asser
 
 ## 2. Global canonical pair trace kernel under general L^s transport
 
-Here and below, samples of each weight are taken from its continuous representative. For (g=w) or (g(x)=xw(x)), write (mu_g=D^2 g) for its finite distributional second-derivative measure and (h=N^{-1}). For the continuous representative,
-[
+Here and below, samples of each weight are taken from its continuous representative. For $g=w$ or $g(x)=xw(x)$, write $\mu_g=D^2g$ for its finite distributional second-derivative measure and $h=N^{-1}$. For the continuous representative,
+\[
 g((m+1)h)-2g(mh)+g((m-1)h)
-=int_{mathbb R}(h-|mh-t|)_+,dmu_g(t).
-]
-Since (sum_{minmathbb Z}(h-|mh-t|)_+=h) pointwise, the sum of the absolute sampled second differences is at most (h|mu_g|_{
-m TV}). This justifies the summation by parts; distributional regularity alone does not constrain arbitrary changes of point values on the sampling grid.
+=\int_{\mathbb R}(h-|mh-t|)_+\,d\mu_g(t).
+\]
+Since $\sum_{m\in\mathbb Z}(h-|mh-t|)_+=h$ pointwise, the sum of the absolute sampled second differences is at most $h\|\mu_g\|_{\rm TV}$. This justifies the summation by parts; distributional regularity alone does not constrain arbitrary changes of point values on the sampling grid.
 
 For the circle angles θ_i=2πx_i/N and actual unfolded displacements δ_i (x_i' = x_i+δ_i modulo N), the exact weighted pair scalar, including diagonal terms, is
 \[

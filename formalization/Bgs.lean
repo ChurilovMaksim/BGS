@@ -1174,3 +1174,10 @@ import Bgs.CollectiveChargeGapConstituents
 import Bgs.MarkedCalendarSeamConstituents
 import Bgs.AffineSparseConstituents
 import Bgs.SparseGraphActivityConstituents
+import Bgs.PinRoundingFuzzyConstituents
+import Bgs.RepeatedRerootRigidityConstituents
+import Bgs.PhasePortCoverageConstituents
+import Bgs.WeylRadicalOverlapConstituents
+import Bgs.CombPhaseDysonConstituents
+import Bgs.MonitorGaugeBridgeConstituents
+import Bgs.AffinityOverlapCyclicFoldConstituents

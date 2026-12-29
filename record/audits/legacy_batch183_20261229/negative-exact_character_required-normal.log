@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle58/negative.py", line 37, in <module>
+    a,b=1,-1;demand(a==b)
+             ^^^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle58/negative.py", line 6, in demand
+    if not q:raise ArithmeticError('counterexample to '+sys.argv[1])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: counterexample to exact_character_required

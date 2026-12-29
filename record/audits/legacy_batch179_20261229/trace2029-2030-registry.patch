@@ -1,0 +1,43 @@
+--- a/record/claims.json
++++ b/record/claims.json
+@@ -61067,5 +61067,7 @@
+       "boundary": "Complete two-observer classification for every nontrivial odd K dividing odd N at every nonzero real algebraic kick: dense SU(N) iff K is not 7. At K=7 every real kick is imprimitive, explicit affine survivor families 7^(r-1) and 7^(r-1)-1 in balanced degree r, fixed-r=2 squared distance at least 3/28. K=1 trivial. This concerns two chronological observations, not three or dimension-uniform gap, no BGS implication.",
+       "state": "proved",
+-      "external_dependencies": [],
++      "external_dependencies": [
++        "EXT-POPESCU-2023"
++      ],
+       "formalization": [
+         "formalization/Bgs/NativeSevenLetterImprimitivityFinite.lean",
+@@ -61077,5 +61079,6 @@
+       "proof_dependencies": [
+         "mathematics/fixed-map/native_five_nine_two_observer_density.md",
+-        "mathematics/fixed-map/native_three_letter_cyclotomic_density.md"
++        "mathematics/fixed-map/native_three_letter_cyclotomic_density.md",
++        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md"
+       ]
+     },
+@@ -61088,5 +61091,6 @@
+         "BGS-TRACE-2026",
+         "BGS-TRACE-2011",
+-        "BGS-TRACE-002"
++        "BGS-TRACE-002",
++        "BGS-TRACE-1914"
+       ],
+       "dependency_scope": "Previous fixed-degree actual pulse and block filter/near-isometry; Fejer flag, Holder cell lower bound, falling factorial, quantile fence, explicit regular test and exact finite Haar comparator. No assumed microscopic bound.",
+@@ -61102,5 +61106,5 @@
+         "computations/verification/verify_global_alternative_independent.py"
+       ],
+-      "boundary": "On 41^n one frozen short pulse and any sub-Heisenberg r,M with alpha+beta>1, eventual good-probe event: computable crowding flag either gives polynomial actual divergence of one fixed admissible positive factorial statistic (refuting all-order signed criterion on tower) or reconstructs every label to arbitrary inverse polynomial error, transferring finite canonical/Abel/factorial tests. Third-order choice has subquadratic cross-data, existential subpower clock schedule, near-linear fixed higher-order data option. Equivalent criterion on tower only, not all-odd sufficiency. No actual branch outcome evaluated.",
++      "boundary": "On 41^n one frozen short pulse and sub-Heisenberg r,M at fixed exponents alpha,beta with alpha+beta>1 and a predetermined passive unitary/input frame, eventual good-probe event: failing crowding flag certifies a polynomial excess of one fixed admissible positive factorial statistic (an infinite failing subsequence refutes all-order signed criterion on tower) or reconstructs every label to arbitrary inverse polynomial error, transferring finite canonical/Abel/factorial tests. Third-order choice has subquadratic cross-data, existential subpower clock schedule, near-linear fixed higher-order data option. Equivalent criterion on tower only, not all-odd sufficiency. No actual branch outcome evaluated.",
+       "state": "proved",
+       "external_dependencies": [],
+@@ -61111,5 +61115,7 @@
+         "manuscript/unified_sections/fixed_map_frontier.tex"
+       ],
+-      "proof_dependencies": []
++      "proof_dependencies": [
++        "record/remaining_breakthrough_task_20261021.md"
++      ]
+     },
+     {

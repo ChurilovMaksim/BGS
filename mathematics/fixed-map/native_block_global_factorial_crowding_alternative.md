@@ -16,7 +16,7 @@ It has nonnegative coefficients of sum one, degree at most \(M\), value at least
    \widetilde Z=\max_{y\;{\rm mod}\ N}
          (N/r)\sum_m b_m e^{-2\pi i m y/N}\operatorname{Tr}\widetilde G_m.
 \]
-The maximand is a real trigonometric polynomial. Declare **failure** when \(\widetilde Z>Q/8\), and **pass** otherwise. The same test applies to the actual deterministic fixed-pin, fixed-coupling propagator.
+The maximand is a real trigonometric polynomial. All threshold tests here are exact inequalities on the supplied record; no bit-complexity or finite-precision decision theorem at equality is claimed. Declare **failure** when \(\widetilde Z>Q/8\), and **pass** otherwise. The same test applies to the actual deterministic fixed-pin, fixed-coupling propagator.
 
 Write \(W=(N/r)^{1/2}V\) in a deterministic eigenbasis of the passive unitary, with eigenangle coordinates \(x_i\) on the length-\(N\) circle. With probability \(1-O_A(N^{-A})\) for each fixed \(A\), simultaneously:
 (a) each row has leverage \(1/2\le w_i=\|W_i\|^2\le 3/2\);
@@ -43,7 +43,7 @@ each origin \(X\) in a cell makes every ordered distinct tuple of its \(c_j\) la
 \[
            M_{p,N}(b)-e_p(T_{N,b}) \ge c_{p,b} N^\kappa-O_{p,b}(1).       \tag{2}
 \]
-The exact finite Haar reference is uniformly bounded by \((\int b)^p/p!\), as in that criterion. This is a certificate from the short block data, **not** a claim that failure occurs infinitely often. For \(p=2\), available when \(2\alpha+\beta>2\), \(\sum c_j^2/N\) is bounded above by the actual normalized number of ordered pairs at unfolded distance at most one (including the diagonal). Thus failure also certifies polynomial growth of the true positive Planck mass: the Poisson kernel at \(e^{-s/N}\), \(s>0\) fixed, is bounded below by \(c_sN\) on such pairs.
+The exact finite Haar reference is uniformly bounded by \((\int b)^p/p!\), as in that criterion. This is a certificate from the short block data, **not** a claim that failure occurs infinitely often. For \(p=2\), available when \(2\alpha+\beta>2\), \(\sum_j c_j^2/N\) is bounded above by \(N^{-1}\#\{(i,j):|x_i-x_j|_N\le1\}\), including diagonal labels. Thus failure also certifies polynomial growth of the full normalized positive Planck mass (TRACE-1914 (5)), \(S_N(s)=N^{-2}\sum_{m\in\mathbb Z}e^{-s|m|/N}|\operatorname{Tr}U^m|^2\): the Poisson kernel at \(e^{-s/N}\), \(s>0\) fixed, is bounded below by \(c_sN\) on such pairs. In particular \(S_N(s)\ge c_s\sum_j c_j^2/N\).
 
 ## Passing gives a uniformly matched \(N\)-point spectrum
 

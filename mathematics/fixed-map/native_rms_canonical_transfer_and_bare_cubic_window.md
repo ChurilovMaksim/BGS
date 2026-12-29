@@ -28,13 +28,12 @@ In particular the actual bare non-CUE limit persists uniformly for |t|=o(N^-5/3)
 
 ## 1. Exact kernel bounds and good-good pairs
 
-Here and below, samples of each weight are taken from its continuous representative. For (g=w) or (g(x)=xw(x)), write (mu_g=D^2 g) for its finite distributional second-derivative measure and (h=N^{-1}). For the continuous representative,
-[
+Here and below, samples of each weight are taken from its continuous representative. For $g=w$ or $g(x)=xw(x)$, write $\mu_g=D^2g$ for its finite distributional second-derivative measure and $h=N^{-1}$. For the continuous representative,
+\[
 g((m+1)h)-2g(mh)+g((m-1)h)
-=int_{mathbb R}(h-|mh-t|)_+,dmu_g(t).
-]
-Since (sum_{minmathbb Z}(h-|mh-t|)_+=h) pointwise, the sum of the absolute sampled second differences is at most (h|mu_g|_{
-m TV}). This justifies the summation by parts; distributional regularity alone does not constrain arbitrary changes of point values on the sampling grid.
+=\int_{\mathbb R}(h-|mh-t|)_+\,d\mu_g(t).
+\]
+Since $\sum_{m\in\mathbb Z}(h-|mh-t|)_+=h$ pointwise, the sum of the absolute sampled second differences is at most $h\|\mu_g\|_{\rm TV}$. This justifies the summation by parts; distributional regularity alone does not constrain arbitrary changes of point values on the sampling grid.
 
 Define F_N(φ)=∑_m w(m/N)e^{imφ}; its exact weighted pair score is V_N=N^-2∑_{i,j}F_N(θ_i−θ_j). Twice summation by parts for the sampled compact weight w and the weight xw (triangle convolution of their distributional second derivatives), combined with trivial absolute bounds, yields
 \[

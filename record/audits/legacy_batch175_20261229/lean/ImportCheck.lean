@@ -1,0 +1,36 @@
+import ReversibleMemorySparseFailureFinite
+import MaximalZeroPrefixFourClockFinite
+#check Bgs.ReversibleMemorySparseFailureFinite.selectorExact
+#print axioms Bgs.ReversibleMemorySparseFailureFinite.selectorExact
+#check Bgs.ReversibleMemorySparseFailureFinite.contourSlack
+#print axioms Bgs.ReversibleMemorySparseFailureFinite.contourSlack
+#check Bgs.ReversibleMemorySparseFailureFinite.affineParseval
+#print axioms Bgs.ReversibleMemorySparseFailureFinite.affineParseval
+#check Bgs.ReversibleMemorySparseFailureFinite.finiteTwoPointParseval
+#print axioms Bgs.ReversibleMemorySparseFailureFinite.finiteTwoPointParseval
+#check Bgs.ReversibleMemorySparseFailureFinite.weightedSumScale
+#print axioms Bgs.ReversibleMemorySparseFailureFinite.weightedSumScale
+#check Bgs.ReversibleMemorySparseFailureFinite.subsetPartition
+#print axioms Bgs.ReversibleMemorySparseFailureFinite.subsetPartition
+#check Bgs.ReversibleMemorySparseFailureFinite.weightedSquareScale
+#print axioms Bgs.ReversibleMemorySparseFailureFinite.weightedSquareScale
+#check Bgs.ReversibleMemorySparseFailureFinite.subsetSquaredPartition
+#print axioms Bgs.ReversibleMemorySparseFailureFinite.subsetSquaredPartition
+#check Bgs.ReversibleMemorySparseFailureFinite.lowCostCube
+#print axioms Bgs.ReversibleMemorySparseFailureFinite.lowCostCube
+#check Bgs.MaximalZeroPrefixFourClockFinite.fourClockWindow
+#print axioms Bgs.MaximalZeroPrefixFourClockFinite.fourClockWindow
+#check Bgs.MaximalZeroPrefixFourClockFinite.sevenBoundary
+#print axioms Bgs.MaximalZeroPrefixFourClockFinite.sevenBoundary
+#check Bgs.MaximalZeroPrefixFourClockFinite.innerCubic
+#print axioms Bgs.MaximalZeroPrefixFourClockFinite.innerCubic
+#check Bgs.MaximalZeroPrefixFourClockFinite.pairedClockSquaring
+#print axioms Bgs.MaximalZeroPrefixFourClockFinite.pairedClockSquaring
+#check Bgs.MaximalZeroPrefixFourClockFinite.phaseSpeedNumerators
+#print axioms Bgs.MaximalZeroPrefixFourClockFinite.phaseSpeedNumerators
+#check Bgs.MaximalZeroPrefixFourClockFinite.calibrationCutoffs
+#print axioms Bgs.MaximalZeroPrefixFourClockFinite.calibrationCutoffs
+#check Bgs.MaximalZeroPrefixFourClockFinite.referenceBudget
+#print axioms Bgs.MaximalZeroPrefixFourClockFinite.referenceBudget
+#check Bgs.MaximalZeroPrefixFourClockFinite.uniformFloorPrices
+#print axioms Bgs.MaximalZeroPrefixFourClockFinite.uniformFloorPrices

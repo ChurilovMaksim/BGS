@@ -1,6 +1,6 @@
 # Actual native translation-conjugacy group: all-order configuration-law rigidity
 
-**Registry:** BGS-TRACE-2040. Scope-limited analytic proof and finite checks; independent review completed, integrated CI separate. The coupling is the original fixed literal tau=10^-80, the physical map F=Phi_tau L (or its bare-conjugated convention L Phi_tau). No averaged kick or boundary twist is introduced. This is a fixed-degree exact-total-character result, not a proof of the complete broad high-representation gap or BGS.
+**Registry:** BGS-TRACE-2040. The analytic proof and finite constituent verification are distinct. The coupling is the original fixed literal tau=10^-80, the physical map F=Phi_tau L (or its bare-conjugated convention L Phi_tau). No averaged kick or boundary twist is introduced. This is a fixed-degree exact-total-character result, not a proof of the complete broad high-representation gap or BGS.
 
 ## 1. Statement
 
@@ -44,11 +44,11 @@ The conclusion does not identify rates for small distinct character centers, qua
 
 ## 6. A uniform positive finite-word macro loss estimate, rather than only qualitative compactness
 
-Write P=P_w, P'=P_{w'}, and define the actual two-time probability loss ell=||(I-P')Q_N psi||² for unit psi in ran P. Fix a positive separation epsilon and any smooth compact test 0≤b≤1 supported in E_epsilon, the compact subset of product torus at distance at least epsilon from the finite pairing union. There are constants C_epsilon<∞ and c>0 independent of N,w,w',psi and of the choice of b subject to that support, such that
+Write P=P_w, P'=P_{w'}, and define the actual two-time probability loss ell=||(I-P')Q_N psi||² for unit psi in ran P. Fix the balanced degree k and a positive separation epsilon, and take any smooth compact test 0≤b≤1 supported in E_epsilon, the compact subset of product torus at distance at least epsilon from the finite pairing union. There are constants C_epsilon<∞ and c>0 independent of N,w,w',psi and of the choice of b subject to that support, such that
 
     <psi, AW_N(b) psi> ≤ C_epsilon ell + O_epsilon(N^{-c}).       (12)
 
-Here the constants need not be uniform as epsilon→0; the test's own derivative norm is not required in the right-hand comparison because AW_N is positive. This assertion is for the exact-character input and target (not broad bands).
+Here the constants may depend on the fixed degree k and need not be uniform as epsilon→0; the test's own derivative norm is not required in the right-hand comparison because AW_N is positive. This assertion is for the exact-character input and target (not broad bands).
 
 To prove it, for each Z in E_epsilon some equality block has nonzero signed charge. Choose a smooth Hamiltonian supported in a small disk around this block's point, disjoint from all other distinct coordinates, equal to a linear Hamiltonian near the point. Its sufficiently short flow moves that block by a small nonzero torus vector h only, producing a nonzero signed-total change c_B h. By §2 this flow is a limit of finite group words g in translations and F^{-1}-conjugated translations, so a finite exact word gives nonzero signed-total change at Z as well. Smoothness then gives an open neighborhood with positive change. By compactness, finitely many such exact words g_1,...,g_M and a single eta>0 exist for which every Z in E_epsilon satisfies dist(S(g_i Z),S(Z))>3 eta for at least one i. Choose a fixed smooth torus function a in [0,1] equal zero near zero and one outside the ball of radius eta. For every y and every Z, we have the exact pointwise bound
 

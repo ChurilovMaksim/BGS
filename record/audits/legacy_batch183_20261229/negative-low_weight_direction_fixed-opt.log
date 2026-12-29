@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle58/negative.py", line 22, in <module>
+    demand(100<=1 and 0<=1)
+  File "/workspace/shared/bgs-editor-fm-cycle58/negative.py", line 6, in demand
+    if not q:raise ArithmeticError('counterexample to '+sys.argv[1])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: counterexample to low_weight_direction_fixed

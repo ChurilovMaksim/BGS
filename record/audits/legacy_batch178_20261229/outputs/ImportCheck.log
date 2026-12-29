@@ -1,0 +1,50 @@
+Bgs.StructuralPacketSignedFactorialFinite.bezoutImage4 (a b c d A B C D g x : Int)
+  (h : a * A + b * B + c * C + d * D = g) : a * (A * x) + b * (B * x) + c * (C * x) + d * (D * x) = g * x
+'Bgs.StructuralPacketSignedFactorialFinite.bezoutImage4' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StructuralPacketSignedFactorialFinite.parsevalFour (a b c d : Rat) :
+  (a + b + c + d) ^ 2 + 2 * ((a - c) ^ 2 + (b - d) ^ 2) + (a - b + c - d) ^ 2 = 4 * (a ^ 2 + b ^ 2 + c ^ 2 + d ^ 2)
+'Bgs.StructuralPacketSignedFactorialFinite.parsevalFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StructuralPacketSignedFactorialFinite.evenCosetIdentity (a b c d : Rat) :
+  (a + b + c + d) ^ 2 + (a - b + c - d) ^ 2 = 2 * ((a + c) ^ 2 + (b + d) ^ 2)
+'Bgs.StructuralPacketSignedFactorialFinite.evenCosetIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StructuralPacketSignedFactorialFinite.evenCosetSlack (a b c d : Rat) :
+  2 * (a ^ 2 + b ^ 2 + c ^ 2 + d ^ 2) - ((a + c) ^ 2 + (b + d) ^ 2) = (a - c) ^ 2 + (b - d) ^ 2
+'Bgs.StructuralPacketSignedFactorialFinite.evenCosetSlack' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StructuralPacketSignedFactorialFinite.sharedProbeObstruction : 4 ^ 4 / 4 > (4 ^ 2 / 4) ^ 2
+'Bgs.StructuralPacketSignedFactorialFinite.sharedProbeObstruction' does not depend on any axioms
+Bgs.StructuralPacketSignedFactorialFinite.sumScale (a : Rat) (l : List Rat) :
+  (List.map (fun x => a * x) l).sum = a * l.sum
+'Bgs.StructuralPacketSignedFactorialFinite.sumScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StructuralPacketSignedFactorialFinite.independentRead (xs ys : List Rat) :
+  Bgs.StructuralPacketSignedFactorialFinite.productRead xs ys = xs.sum * ys.sum
+'Bgs.StructuralPacketSignedFactorialFinite.independentRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StructuralPacketSignedFactorialFinite.zeroPivotsUnique {ι : Type} (fixed p q : ι → Int) (b v w : Int)
+  (hp : ∀ (i : ι), p i + fixed i = 0) (hq : ∀ (i : ι), q i + fixed i = 0) (hv : v + b = 0) (hw : w + b = 0) :
+  p = q ∧ v = w
+'Bgs.StructuralPacketSignedFactorialFinite.zeroPivotsUnique' depends on axioms: [propext, Quot.sound]
+Bgs.StructuralPacketSignedFactorialFinite.weightedReplicate (n : Nat) (x : Rat) : (List.replicate n x).sum = ↑n * x
+'Bgs.StructuralPacketSignedFactorialFinite.weightedReplicate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeCayleyMarkedResolventFinite.wardDifference (v e eta : Rat) :
+  (v - e) ^ 2 + (eta + 1) ^ 2 - ((v - e) ^ 2 + (eta - 1) ^ 2) = 4 * eta
+'Bgs.NativeCayleyMarkedResolventFinite.wardDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeCayleyMarkedResolventFinite.wardLadder (h eta t : Rat) (ht : 1 - t = 4 * eta * h) :
+  (1 - t) * (eta * h) + 4 * eta * h * h = (1 - t) * ((eta + 1) * h)
+'Bgs.NativeCayleyMarkedResolventFinite.wardLadder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeCayleyMarkedResolventFinite.geometricCleared (t : Rat) (k : Nat) :
+  (1 - t) * Bgs.NativeCayleyMarkedResolventFinite.geometric t k = 1 - Bgs.NativeCayleyMarkedResolventFinite.powRec t k
+'Bgs.NativeCayleyMarkedResolventFinite.geometricCleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeCayleyMarkedResolventFinite.movingCenterSquare (v p q : Rat) :
+  2 * (v - p) ^ 2 + 2 * (p - q) ^ 2 - (v - q) ^ 2 = (v - 2 * p + q) ^ 2
+'Bgs.NativeCayleyMarkedResolventFinite.movingCenterSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeCayleyMarkedResolventFinite.congruenceDet (a b d s t : Rat) :
+  s ^ 2 * a * (t ^ 2 * d) - (s * t * b) ^ 2 = (s * t) ^ 2 * (a * d - b ^ 2)
+'Bgs.NativeCayleyMarkedResolventFinite.congruenceDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeCayleyMarkedResolventFinite.symmetricThreshold (pos neg same absGT : Rat) (hs : pos = neg)
+  (hp : pos + neg = absGT) (hc : 2 * absGT + same = 1) (ht : same = 0) : pos = 1 / 4 ∧ neg = 1 / 4
+'Bgs.NativeCayleyMarkedResolventFinite.symmetricThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeCayleyMarkedResolventFinite.orientedHeightRecovery (up down : List Int)
+  (hu : List.Pairwise (fun x1 x2 => x1 ≤ x2) up) (hd : List.Pairwise (fun x1 x2 => x1 ≤ x2) down.reverse)
+  (hcount : ∀ (k : Int), List.count k up = List.count k down) : up = down.reverse
+'Bgs.NativeCayleyMarkedResolventFinite.orientedHeightRecovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,385 @@
+{
+  "baseline": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "tree": "0224b03e0be658419f014e82a280ef29c4c21b38",
+  "new_path": "formalization/Bgs/RepeatedRerootRigidityConstituents.lean",
+  "new_sha256": "79bace3114a834e04c7350b0adbef28afd7ba07e1b3f4fef559fa05a4b20aa65",
+  "new_bytes": 17579,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "4827215af4eed2651e933b3a4253cbfab95fec5226ac94a50aa611bb12465fc3",
+  "required_root_import": "import Bgs.RepeatedRerootRigidityConstituents",
+  "additional_baseline_sources": {
+    "formalization/Bgs/AffineSymmetricHalfOrbitFinite.lean": "576a57cd16591fc109942da7405ba9318f827e84a0faf3746c68172618e61d71",
+    "formalization/Bgs/ApproximateAffineHalfSymmetryFinite.lean": "1752e027c7ee6e04595433d23d4292b5234621c67af36d5025436a1bd64abe2d",
+    "formalization/Bgs/NativePrimitiveDiagonalDisplacementFourierFinite.lean": "ca31eeb241967a8ed8644b1e9e773a4b56d72349048e13ba824c5f7360fa1a17",
+    "formalization/Bgs/NativePrimitiveRerootDisplacementEntropyFinite.lean": "dba319c278197157d5870ed965876b80706d8e85dc6bfb336801762514c94808",
+    "formalization/Bgs/NativeStaticRoundingPhaseFamilyFinite.lean": "5942ea772d360160284f0c3423fcfa3eabae43127883671a3811fa7cd7330b19",
+    "formalization/Bgs/RepeatedMarkTracePowerCalendarMassFinite.lean": "07bf00bb89c4402b3e6a8aa47080c2006217238266366de760fa0cc9825f5e94",
+    "mathematics/fixed-map/native_approximate_affine_half_symmetry_sparse_failure_deletion.md": "c89188d8e1b68785418891f23876ab8b074bf8f522c23c6158691546e26f855e",
+    "mathematics/fixed-map/native_primitive_diagonal_displacement_fourier_profile.md": "16ab52a1e1546860a3c856c86228bcfa1ab856b9ce4dd3d8779345529e8f0ba0"
+  },
+  "claim_entries": {
+    "BGS-TRACE-1949": "fffc9ddc5bf2276a263cd9fc58cb4d333108e54700aaf5a35f3775b5dff54cd3",
+    "BGS-TRACE-1950": "b68d2c88fa8bbcdc001cab12406df745af8e164c666208ed89c05017745a10f7",
+    "BGS-TRACE-1951": "bcfc991ff9ac9cf93c272c0a2155dbafeb427e694500d90eb66d60130d1230bd",
+    "BGS-TRACE-1952": "bf85aa0a650b1e1d4bd606cec423b492c6f178ac42a345c2750dcb2d3192413a"
+  },
+  "math_sources": {
+    "mathematics/fixed-map/native_repeated_mark_trace_power_calendar_mass.md": "b992a33bf3f184febbcd2f10001d4b5dbeec23fb96c82ab6d6b52180fd6dc50c",
+    "mathematics/fixed-map/native_primitive_reroot_displacement_entropy_threshold.md": "2258a78ffee786d64891838bfc16772f82f18e89225e1426419668134b93bd1b",
+    "mathematics/fixed-map/native_primitive_diagonal_displacement_fourier_profile.md": "16ab52a1e1546860a3c856c86228bcfa1ab856b9ce4dd3d8779345529e8f0ba0",
+    "mathematics/fixed-map/native_affine_symmetric_half_orbit_absolute_trace_deletion.md": "c0bd69efa66caf9c6b68cd1642312de7739b106c2ecf5c63a78787196a7cacac",
+    "mathematics/fixed-map/native_approximate_affine_half_symmetry_sparse_failure_deletion.md": "c89188d8e1b68785418891f23876ab8b074bf8f522c23c6158691546e26f855e",
+    "mathematics/fixed-map/native_static_exterior_rounding_barrier_and_phase_family_rigidity.md": "cdd50404f953c484e6775fdf648c5d05bacf8223a5d0b39e97b586a9cfa224d8"
+  },
+  "reviewed_current_sources": {
+    "mathematics/fixed-map/native_affine_symmetric_half_orbit_absolute_trace_deletion.md": "c0bd69efa66caf9c6b68cd1642312de7739b106c2ecf5c63a78787196a7cacac",
+    "mathematics/fixed-map/native_static_exterior_rounding_barrier_and_phase_family_rigidity.md": "cdd50404f953c484e6775fdf648c5d05bacf8223a5d0b39e97b586a9cfa224d8",
+    "mathematics/fixed-map/native_approximate_affine_half_symmetry_sparse_failure_deletion.md": "c89188d8e1b68785418891f23876ab8b074bf8f522c23c6158691546e26f855e",
+    "mathematics/fixed-map/native_repeated_mark_trace_power_calendar_mass.md": "a44f7a1d316b8ca7c2332a1253e09103e5a5bd6314f135c24804e176668dd44b",
+    "mathematics/fixed-map/native_primitive_reroot_displacement_entropy_threshold.md": "133d79dd63012c5f619781a1eb01a8ad163024e10ee5990c78f6bd36788bcb2d",
+    "mathematics/fixed-map/native_primitive_diagonal_displacement_fourier_profile.md": "3e8750c4801a98e8ba0cc400df5d4195bf08dd11225a7e50f4abe574a9a8d16c"
+  },
+  "allowed_pending_source_baselines": {
+    "mathematics/fixed-map/native_repeated_mark_trace_power_calendar_mass.md": "b992a33bf3f184febbcd2f10001d4b5dbeec23fb96c82ab6d6b52180fd6dc50c",
+    "mathematics/fixed-map/native_primitive_reroot_displacement_entropy_threshold.md": "2258a78ffee786d64891838bfc16772f82f18e89225e1426419668134b93bd1b",
+    "mathematics/fixed-map/native_primitive_diagonal_displacement_fourier_profile.md": "16ab52a1e1546860a3c856c86228bcfa1ab856b9ce4dd3d8779345529e8f0ba0"
+  },
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.LinearAlgebra.Matrix.Trace": {
+      "source_path": "Mathlib/LinearAlgebra/Matrix/Trace.lean",
+      "source_sha256": "8053b04dc1c67b3a7d14262acc43b574e521940085e031726947f3c2241b7a73"
+    },
+    "Mathlib.LinearAlgebra.Matrix.Kronecker": {
+      "source_path": "Mathlib/LinearAlgebra/Matrix/Kronecker.lean",
+      "source_sha256": "2b246b20d1348c0e4343932599e7eb6b8c9288d9bf4c7b1111a318fc389ade02"
+    },
+    "Mathlib.Analysis.Real.Sqrt": {
+      "source_path": "Mathlib/Analysis/Real/Sqrt.lean",
+      "source_sha256": "d6055b85eb3279133dd76eead0e1306032314c2c42c99b431b07e6aad654da86"
+    },
+    "Mathlib.Analysis.Complex.Basic": {
+      "source_path": "Mathlib/Analysis/Complex/Basic.lean",
+      "source_sha256": "a3bcb36c68213d371e7a48bc84c2b70b6595fdf7de424fe1f84b98c95e2f39db"
+    },
+    "Mathlib.Dynamics.PeriodicPts.Defs": {
+      "source_path": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+      "source_sha256": "e2e260981e2cd985149de5ebb4a157aa3216ee7c359bb9bfe83a133b3f869574"
+    },
+    "Mathlib.Algebra.BigOperators.Ring.Finset": {
+      "source_path": "Mathlib/Algebra/BigOperators/Ring/Finset.lean",
+      "source_sha256": "472cd5000412d8ec35c8b9ee919b2aeedbf0a830033a55009aad436595923809"
+    },
+    "Mathlib.Analysis.Normed.Group.Basic": {
+      "source_path": "Mathlib/Analysis/Normed/Group/Basic.lean",
+      "source_sha256": "85d307e042cb03073a2e9160c52adbfcef85c921d2f9b17584b13597d8a5c7bc"
+    },
+    "Mathlib.Analysis.SpecialFunctions.Exp": {
+      "source_path": "Mathlib/Analysis/SpecialFunctions/Exp.lean",
+      "source_sha256": "df9c7572f9816cccc1a7f8f6b03c2e11200654c18251fc7869c69ae63c20b9a6"
+    }
+  },
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "baseline_project_config": {
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "theorem_statement_sha256": {
+    "intertwiner_card": "e46536e4097d0ba6b5744fac148e74d697d94574e87cc276c0284c4f2c227d86",
+    "fixed_permutation_trace": "a75752b0069af54e78aa3c0f47f5cb0e6745088931b2b409937b90633b4395fe",
+    "raw_cross_parseval": "ab90d6218a1bc589a9b8df6d06c3f796211c791f171b6f4677fa4b969f867378",
+    "nonzero_calendar_covariance": "a44f601d0b09690ad2d976f355aab1d6ea6491896bdf4be802c0b72b941b3de1",
+    "conditional_operator_subtraction": "7da43f3eafc35fd5c3446ed560399549aa8b69cb2bf7e15a9398f5fb637363fd",
+    "iterate_hom_sub": "f77215e952455e29a3dbab781abb868003fcea041ed6fd8e0baf27f94a605840",
+    "equal_lag_fibre_iff": "7b0e8abdb151931185d139351f5d6cc32c6d2b5dd9c565ebcc73bd5da330ae9f",
+    "periodic_lag_gcd": "b34eca8b1fafc86c0f9ff629b84af8a20bd05e6c5afb3e8fafd082bee663b70f",
+    "reroot_phase_square": "a29a408300831d57413afdbf6b71e1ace2489b273b0507ee833bc296e9fbe367",
+    "displacement_library_mass": "65e3947458e050c51413275372405480860d73402cd7a446f60394d068dc6b26",
+    "reroot_ordered_pair_energy": "27c4fa8b27a2482f40755b6a5ae1e88ca3764ab891855d70c2f6e4bd12dd51c8",
+    "cyclic_reroot_autocorrelation": "6cab706510d9e5b31f86bf634e4981f6c141f130a28679e88504a127b3f164bf",
+    "fourier_center_gap": "b4896c495f8d0968b5c2c1ed5cc6eabd6125606e4f77a163e266a96fc92bf0af",
+    "half_affinity_split": "4a6ae6319f0eb8efd0841024e8ab33a846aca38ce259e9a0d943af0b98fcca3f",
+    "half_code_card": "bb6d3b5650ebc3d282f110f482b9a573e0dc933d829c181623caa0744b99b6d2",
+    "half_affinity_tail": "fabe8c28bd6acbaa878afc289385e97f2eacf85a0a62ca994b5f8077f225d0c5",
+    "phase_commutator_entry": "9e862d9b999be1dc89f653caa0c81beda9d13f7f4db936d004b02613bf406c37",
+    "phase_commutator_energy": "ee8287cb9114e86fe64b675add630a2997facf80dfb7e6eed00a8288340fde9a",
+    "stochastic_dirichlet_identity": "285e3e662f1227944bc132bb78a0d69ce64e3a0979e94d98f6b8732e682fc2c2",
+    "cofloquet_phase_commutes": "eefaf0f155971ba9359d1545b5f098c63a102cbfee234b1717a635799fda8bb1",
+    "scalar_circle_distance": "9df2abb8067969b87e20eb34e1ebf352481b62699ba0b8782e1227e67468c645",
+    "centered_phase_energy": "4db976a5d0393e3fed83d474e178521112189c121bed202cbfae7f0db8d4c502",
+    "phase_rigidity_from_gap": "74697a1307a3bc37b9651dc773566931d91b503d501d6209a6864df9e207d853",
+    "detuned_grid_distinct": "c0318c8f08e6734efdb54c0ee43509411fc35ea3c267efcb0d17cb3ce60097ec",
+    "detuned_lattice_forbidden": "0d56e3b67671590e4d3922d395b07a7174569b634ee76317597a95c597d2b353"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.RepeatedRerootRigidityConstituents.intertwiner_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.fixed_permutation_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.raw_cross_parseval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.nonzero_calendar_covariance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.conditional_operator_subtraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.iterate_hom_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.equal_lag_fibre_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.periodic_lag_gcd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.reroot_phase_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.displacement_library_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.reroot_ordered_pair_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.cyclic_reroot_autocorrelation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.fourier_center_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.half_affinity_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.half_code_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.half_affinity_tail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.phase_commutator_entry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.phase_commutator_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.stochastic_dirichlet_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.cofloquet_phase_commutes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.scalar_circle_distance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.centered_phase_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.phase_rigidity_from_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.detuned_grid_distinct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.detuned_lattice_forbidden": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "import_axioms": {
+    "Bgs.RepeatedRerootRigidityConstituents.intertwiner_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.fixed_permutation_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.raw_cross_parseval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.nonzero_calendar_covariance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.conditional_operator_subtraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.iterate_hom_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.equal_lag_fibre_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.periodic_lag_gcd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.reroot_phase_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.displacement_library_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.reroot_ordered_pair_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.cyclic_reroot_autocorrelation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.fourier_center_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.half_affinity_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.half_code_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.half_affinity_tail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.phase_commutator_entry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.phase_commutator_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.stochastic_dirichlet_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.cofloquet_phase_commutes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.scalar_circle_distance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.centered_phase_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.phase_rigidity_from_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.detuned_grid_distinct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.RepeatedRerootRigidityConstituents.detuned_lattice_forbidden": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "fresh_post_reset": true,
+  "artifact_sha256": {
+    "repeated-reroot-rigidity.patch": "6223d02f42796d84b6380ad0890d261bb19e06540754de8d4fe13fac3980f4c5",
+    "Module.log": "9897c1e1becad1bcb15fd1baeb7a007f4bb2cff22205ec3771f46ccc6c13e1f7",
+    "ImportCheck.lean": "d2933117efcaf65d49c34fc15669946866a6ec23c608940b7c20c4193dfc2b25",
+    "ImportCheck.log": "35fec8a12e25c422e7f0a217e636a399a84fc6331ff1e4471f800e47fbb9bfb5",
+    "named_constituents.json": "bb24b5c40afa9f9dc347dbe1663206ba9734d81b424ad1f8ae2ce7d6335affd6",
+    "independent_repeated_reroot_rigidity.py": "631333e6c062ce120b909d582ff6ceb0011274b40fed46b6d41bee9367522e0c",
+    "independent.log": "8684256b2c57856dfb261df60ebbc406101fa24953c5d489ffadd22f39b468e0",
+    "independent-O.log": "8684256b2c57856dfb261df60ebbc406101fa24953c5d489ffadd22f39b468e0",
+    "repeated-reroot-rigidity-review.md": "9e9e97fb573670d351416ee259588267ad567f01196003cc9e22d57e7e6daea6",
+    "replay_cycle54.py": "1917c876520a10d2c81deaf695dc2356fe9b42b72f3f354e6162da841f766980",
+    "review-provenance.json": "f38e149769a9d333b8940b16f8214827e395db86157e3aea32ced7d4e4260adb",
+    "companion-reviewed-scope.json": "952f35ef5a182e52cff5a47215d78f60f72001312cd40d163e4d4b2b28de8f42",
+    "companion-reviewed-source.patch": "84bd16f96b65fe169613ab967a6e4be8f9b7fa42e359ebf4d29f73dfb0d4f748"
+  }
+}

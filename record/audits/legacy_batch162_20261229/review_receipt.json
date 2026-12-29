@@ -1,0 +1,30 @@
+{
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "claims": [
+    {
+      "audit": "record/audits/legacy_batch162_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch162_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-1993",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_constituent": "formalization/Bgs/GeneralPairedCommonFlowFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 13 named declarations across both claims; ordinary axioms or none)",
+      "registered_state": "proved",
+      "scope": "General same-flow adapted paired Egorov at fixed smooth dimensions N^-2σ^-2, no high-mode shift restriction; existential native subpolynomial growing residual alphabet for fixed-order sparse-conditioned marked law."
+    },
+    {
+      "audit": "record/audits/legacy_batch162_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch162_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-1994",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_constituent": "formalization/Bgs/NativeBareSummedCayleyCutWeakClusterFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 13 named declarations across both claims; ordinary axioms or none)",
+      "registered_state": "proved",
+      "scope": "Exact native bare Cayley cut inertia and common-origin weak cluster law for u=N²|t|=o(√N/log N); no enlarged-window canonical/factorial moment transfer or fixed literal coupling."
+    }
+  ],
+  "date": "2026-12-29",
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "scope": "Independent strict scoped mathematical review TRACE1993–1994 including finite exact controls and existing named Lean declarations; no native unrestricted pin"
+}

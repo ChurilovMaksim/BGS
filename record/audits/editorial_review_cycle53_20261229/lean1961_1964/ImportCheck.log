@@ -1,0 +1,127 @@
+Bgs.CombPhaseDysonConstituents.static_exterior_factor.{u_1, u_2} {I : Type u_1} {J : Type u_2} [Fintype I]
+  [DecidableEq I] (A : Matrix I I ℂ) (B X : Matrix I J ℂ) (C : Matrix J I ℂ) (D : Matrix J J ℂ) (h : (1 - A) * X = B) :
+  Matrix.fromBlocks A B C D - Matrix.fromBlocks 1 0 0 (D + C * X) =
+    Bgs.CombPhaseDysonConstituents.blockCol (A - 1) C * Bgs.CombPhaseDysonConstituents.blockRow (-X)
+'Bgs.CombPhaseDysonConstituents.static_exterior_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CombPhaseDysonConstituents.static_exterior_rank.{u_1, u_2} {I : Type u_1} {J : Type u_2} [Fintype I] [Fintype J]
+  [DecidableEq I] (A : Matrix I I ℂ) (B X : Matrix I J ℂ) (C : Matrix J I ℂ) (D : Matrix J J ℂ) (h : (1 - A) * X = B) :
+  (Matrix.fromBlocks A B C D - Matrix.fromBlocks 1 0 0 (D + C * X)).rank ≤ Fintype.card I
+'Bgs.CombPhaseDysonConstituents.static_exterior_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CombPhaseDysonConstituents.static_phase_scattering.{u_1, u_2} {I : Type u_1} {J : Type u_2} [Fintype I] [Fintype J]
+  [DecidableEq I] (A : Matrix I I ℂ) (B : Matrix I J ℂ) (C : Matrix J I ℂ) (D Ω : Matrix J J ℂ) [Invertible (1 - A)] :
+  Ω * D + Ω * C * ⅟(1 - A) * B = Ω * (D + C * ⅟(1 - A) * B)
+'Bgs.CombPhaseDysonConstituents.static_phase_scattering' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CombPhaseDysonConstituents.stationary_elimination.{u_1, u_2, u_3} {I : Type u_1} {J : Type u_2} {K : Type u_3}
+  [Fintype I] [Fintype J] [DecidableEq I] (A : Matrix I I ℂ) (B : Matrix I J ℂ) (C : Matrix J I ℂ) (D : Matrix J J ℂ)
+  [Invertible (1 - A)] (X : Matrix I K ℂ) (Y : Matrix J K ℂ) :
+  (1 - A) * X = B * Y ∧ C * X + D * Y = Y ↔ X = ⅟(1 - A) * B * Y ∧ (D + C * ⅟(1 - A) * B) * Y = Y
+'Bgs.CombPhaseDysonConstituents.stationary_elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CombPhaseDysonConstituents.nested_cycle_sum (n : ℕ) : 8 * ∑ j ∈ Finset.range n, 5 * 41 ^ j = 41 ^ n - 1
+'Bgs.CombPhaseDysonConstituents.nested_cycle_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CombPhaseDysonConstituents.nested_comb_recurrence (n : ℕ) :
+  ∑ i ∈ Finset.range (n + 1), ∑ j ∈ Finset.range (n + 1), 5 * 41 ^ min i j =
+    ∑ i ∈ Finset.range n, ∑ j ∈ Finset.range n, 5 * 41 ^ min i j + 2 * ∑ j ∈ Finset.range n, 5 * 41 ^ j + 5 * 41 ^ n
+'Bgs.CombPhaseDysonConstituents.nested_comb_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CombPhaseDysonConstituents.bare_comb_stationary (n : ℕ) :
+  5 * (64 * ∑ i ∈ Finset.range n, ∑ j ∈ Finset.range n, 5 * 41 ^ min i j + 16 * ↑n) = 42 * (41 ^ n - 1)
+'Bgs.CombPhaseDysonConstituents.bare_comb_stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CombPhaseDysonConstituents.rebase_involution.{u_1, u_2} {A : Type u_1} {I : Type u_2} [AddCommGroup A] (a : A)
+  (v : I → A) : (Bgs.CombPhaseDysonConstituents.rebase (-a) fun i => v i - a) = (a, v)
+'Bgs.CombPhaseDysonConstituents.rebase_involution' depends on axioms: [propext, Quot.sound]
+Bgs.CombPhaseDysonConstituents.complete_displacement_transform.{u_1, u_2} {A : Type u_1} {I : Type u_2} [Fintype A]
+  [AddCommGroup A] [Fintype I] [DecidableEq I] (f : A → ℂ) (g χ : I → A → ℂ)
+  (hχ : ∀ (i : I) (x y : A), χ i (y - x) = χ i y * χ i (-x)) :
+  ∑ v, (∑ x, f x * ∏ i, g i (x + v i)) * ∏ i, χ i (v i) = (∑ x, f x * ∏ i, χ i (-x)) * ∏ i, ∑ y, g i y * χ i y
+'Bgs.CombPhaseDysonConstituents.complete_displacement_transform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CombPhaseDysonConstituents.adaptive_mask_variation.{u_3} {X : Type u_3} [Fintype X] (f g M : X → ℂ)
+  (h : ∀ (x : X), ‖M x‖ ≤ 1) : ‖∑ x, M x * (f x - g x)‖ ≤ ∑ x, ‖f x - g x‖
+'Bgs.CombPhaseDysonConstituents.adaptive_mask_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CombPhaseDysonConstituents.shifted_phase_harmonic.{u_3} {X : Type u_3} [Fintype X] (w f χ : X → ℂ)
+  (h : ∀ (x : X), χ x * star (χ x) = 1) : ∑ x, w x * f x * χ x * star (χ x) = ∑ x, w x * f x
+'Bgs.CombPhaseDysonConstituents.shifted_phase_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CombPhaseDysonConstituents.signed_bin_coupling.{u_3, u_4} {X : Type u_3} {B : Type u_4} [Fintype X] [Fintype B]
+  [DecidableEq B] (w : X → ℂ) (f g : X → B) :
+  ∑ b, ‖(∑ x, if f x = b then w x else 0) - ∑ x, if g x = b then w x else 0‖ ≤ 2 * ∑ x, if f x = g x then 0 else ‖w x‖
+'Bgs.CombPhaseDysonConstituents.signed_bin_coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CombPhaseDysonConstituents.collision_exclusion_bound.{u_3} {X : Type u_3} [Fintype X] [DecidableEq X] (w : X → ℂ)
+  (E : X → Bool) : ‖∑ x, w x - ∑ x, if E x = true then w x else 0‖ ≤ ∑ x, if E x = true then 0 else ‖w x‖
+'Bgs.CombPhaseDysonConstituents.collision_exclusion_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CombPhaseDysonConstituents.localized_mask_counting.{u_3} {X : Type u_3} (s : Finset X) (f M : X → ℂ)
+  (h : ∀ x ∈ s, ‖M x‖ ≤ 1) : ‖∑ x ∈ s, M x * f x‖ ^ 2 ≤ ↑s.card * ∑ x ∈ s, ‖f x‖ ^ 2
+'Bgs.CombPhaseDysonConstituents.localized_mask_counting' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CombPhaseDysonConstituents.conditional_amplitude_mass.{u_3} {X : Type u_3} [Fintype X] (W : X → ℝ) (f : X → ℂ)
+  (hW : ∀ (x : X), 0 ≤ W x) (h0 : ∀ (x : X), W x = 0 → f x = 0) : ∑ x, W x * ‖f x / ↑(W x)‖ = ∑ x, ‖f x‖
+'Bgs.CombPhaseDysonConstituents.conditional_amplitude_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CombPhaseDysonConstituents.intensity_gram_entry.{u_1} {I : Type u_1} [Fintype I] (p : Matrix I I ℝ) (a b : I) :
+  Bgs.CombPhaseDysonConstituents.intensityGram p a b = ∑ i, p i a * p i b
+'Bgs.CombPhaseDysonConstituents.intensity_gram_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CombPhaseDysonConstituents.intensity_gram_symmetric.{u_1} {I : Type u_1} [Fintype I] (p : Matrix I I ℝ) (a b : I) :
+  Bgs.CombPhaseDysonConstituents.intensityGram p a b = Bgs.CombPhaseDysonConstituents.intensityGram p b a
+'Bgs.CombPhaseDysonConstituents.intensity_gram_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CombPhaseDysonConstituents.intensity_gram_row.{u_1} {I : Type u_1} [Fintype I] (p : Matrix I I ℝ) (a : I)
+  (hr : ∀ (i : I), ∑ b, p i b = 1) (hc : ∀ (b : I), ∑ i, p i b = 1) :
+  ∑ b, Bgs.CombPhaseDysonConstituents.intensityGram p a b = 1
+'Bgs.CombPhaseDysonConstituents.intensity_gram_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CombPhaseDysonConstituents.intensity_gram_quadratic.{u_1} {I : Type u_1} [Fintype I] (p : Matrix I I ℝ)
+  (x : I → ℝ) : ∑ a, ∑ b, x a * Bgs.CombPhaseDysonConstituents.intensityGram p a b * x b = ∑ i, (∑ a, p i a * x a) ^ 2
+'Bgs.CombPhaseDysonConstituents.intensity_gram_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CombPhaseDysonConstituents.centered_gram_covariance.{u_1} {I : Type u_1} [Fintype I] (p : Matrix I I ℝ) (a b : I)
+  (N : ℝ) (hN : N ≠ 0) (hcard : ↑(Fintype.card I) = N) (hc : ∀ (b : I), ∑ i, p i b = 1) :
+  ∑ i, (p i a - 1 / N) * (p i b - 1 / N) = Bgs.CombPhaseDysonConstituents.intensityGram p a b - 1 / N
+'Bgs.CombPhaseDysonConstituents.centered_gram_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CombPhaseDysonConstituents.reference_gram_derivative.{u_1} {I : Type u_1} [Fintype I] [DecidableEq I]
+  (D : I → I → ℝ) (N : ℝ) (_hN : N + 1 ≠ 0) (h : ∀ (a : I), ∑ b, D a b = 0) :
+  ∑ a, ∑ b, ((if a = b then 1 else 0) + 1) / (N + 1) * D a b = (∑ a, D a a) / (N + 1)
+'Bgs.CombPhaseDysonConstituents.reference_gram_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CombPhaseDysonConstituents.weighted_pair_antisymmetry.{u_1} {I : Type u_1} [Fintype I] (C K : I → I → ℝ) (F : I → ℝ)
+  (hc : ∀ (a b : I), C a b = C b a) (hk : ∀ (a b : I), K a b = -K b a) :
+  ∑ a, ∑ b, C a b * K a b * F a = (∑ a, ∑ b, C a b * K a b * (F a - F b)) / 2
+'Bgs.CombPhaseDysonConstituents.weighted_pair_antisymmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CombPhaseDysonConstituents.centered_gram_psd.{u_1} {I : Type u_1} [Fintype I] (p : Matrix I I ℝ) (x : I → ℝ) (N : ℝ)
+  (hN : N ≠ 0) (hcard : ↑(Fintype.card I) = N) (hc : ∀ (a : I), ∑ i, p i a = 1) :
+  0 ≤ ∑ a, ∑ b, x a * (Bgs.CombPhaseDysonConstituents.intensityGram p a b - 1 / N) * x b
+'Bgs.CombPhaseDysonConstituents.centered_gram_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CombPhaseDysonConstituents.weighted_dyson_error.{u_1, u_2} {I : Type u_1} [Fintype I] {J : Type u_2} [Fintype J]
+  (C R D : I → I → ℝ) (p q : J → ℝ) :
+  |∑ a, ∑ b, C a b * D a b + ∑ j, p j - (∑ a, ∑ b, R a b * D a b + ∑ j, q j)| ≤
+    ∑ a, ∑ b, |C a b - R a b| * |D a b| + ∑ j, |p j - q j|
+'Bgs.CombPhaseDysonConstituents.weighted_dyson_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CombPhaseDysonConstituents.intensity_score_budget.{u_1} {I : Type u_1} [Fintype I] (p : Matrix I I ℝ) (F u : I → ℝ)
+  (hp : ∀ (i a : I), 0 ≤ p i a) : |∑ i, (∑ a, p i a * F a) * u i| ≤ ∑ i, ∑ a, p i a * |F a| * |u i|
+'Bgs.CombPhaseDysonConstituents.intensity_score_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CombPhaseDysonConstituents.sign_preserved_charge.{u_1, u_2} {I : Type u_1} {A : Type u_2} [Fintype I]
+  [AddCommGroup A] (p : Equiv.Perm I) (s : I → ℤ) (x : I → A) (h : ∀ (i : I), s (p i) = s i) :
+  ∑ i, s i • x (p i) = ∑ i, s i • x i
+'Bgs.CombPhaseDysonConstituents.sign_preserved_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CombPhaseDysonConstituents.mixed_charge_split.{u_1, u_2} {I : Type u_1} {A : Type u_2} [Fintype I] [AddCommGroup A]
+  [DecidableEq I] (s : I → Bool) (x : I → A) :
+  (∑ i, if s i = true then x i else -x i) = ∑ i with s i = true, x i - ∑ i with s i = false, x i
+'Bgs.CombPhaseDysonConstituents.mixed_charge_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CombPhaseDysonConstituents.signed_zsmul_twice.{u_2} {A : Type u_2} [AddCommGroup A] (s : Bool) (a : A) :
+  (if s = true then 1 else -1) • (if s = true then 1 else -1) • a = a
+'Bgs.CombPhaseDysonConstituents.signed_zsmul_twice' depends on axioms: [propext]
+Bgs.CombPhaseDysonConstituents.affine_fixed_action.{u_3, u_4} {V : Type u_3} [AddCommGroup V] [Module ℂ V]
+  {J : Type u_4} [Fintype J] (P : J → V → V) (χ : J → ℂ) (q : ℂ) (x : V) (h : ∀ (j : J), P j x = x)
+  (hχ : q * ∑ j, χ j = 0 ∨ q * ∑ j, χ j = 1) : q • ∑ j, χ j • P j x = 0 ∨ q • ∑ j, χ j • P j x = x
+'Bgs.CombPhaseDysonConstituents.affine_fixed_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CombPhaseDysonConstituents.sign_group_permutation_count.{u_1} {I : Type u_1} [Fintype I] [DecidableEq I]
+  (s : I → Bool) :
+  Fintype.card (Equiv.Perm { i // s i = true } × Equiv.Perm { i // s i = false }) =
+    (Fintype.card { i // s i = true }).factorial * (Fintype.card { i // s i = false }).factorial
+'Bgs.CombPhaseDysonConstituents.sign_group_permutation_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CombPhaseDysonConstituents.singleton_sign_fixed.{u_1} {I : Type u_1} (s : I → Bool) (p : Equiv.Perm I) (i : I)
+  (h : ∀ (j : I), s j = s i → j = i) (hp : ∀ (j : I), s (p j) = s j) : p i = i
+'Bgs.CombPhaseDysonConstituents.singleton_sign_fixed' depends on axioms: [Quot.sound]
+Bgs.CombPhaseDysonConstituents.isolated_plus_bracket.{u_3} {R : Type u_3} [Ring R] (k w v : R) :
+  (k, 0) * (w, v) - (w, v) * (k, 0) = (k * w - w * k, 0)
+'Bgs.CombPhaseDysonConstituents.isolated_plus_bracket' depends on axioms: [propext]
+Bgs.CombPhaseDysonConstituents.isolated_nested_bracket.{u_3} {R : Type u_3} [Ring R] (k w v h : R) :
+  ((k, 0) * (w, v) - (w, v) * (k, 0)) * (h, 0) - (h, 0) * ((k, 0) * (w, v) - (w, v) * (k, 0)) =
+    ((k * w - w * k) * h - h * (k * w - w * k), 0)
+'Bgs.CombPhaseDysonConstituents.isolated_nested_bracket' depends on axioms: [propext]
+Bgs.CombPhaseDysonConstituents.nested_stripe_determinant (w k : ℤ × ℤ) :
+  (w.1 + k.1) * -k.2 - (w.2 + k.2) * -k.1 = -(w.1 * k.2 - w.2 * k.1)
+'Bgs.CombPhaseDysonConstituents.nested_stripe_determinant' depends on axioms: [propext, Quot.sound]
+LEAN_EXIT=0

@@ -1,0 +1,62 @@
+Bgs.MarkedApertureClarkFinite.orderedSchurCorrection (l g b : Bgs.MarkedApertureClarkFinite.MatTwo) :
+  Bgs.MarkedApertureClarkFinite.sub
+      (Bgs.MarkedApertureClarkFinite.mul l
+        (Bgs.MarkedApertureClarkFinite.sub Bgs.MarkedApertureClarkFinite.I
+          (Bgs.MarkedApertureClarkFinite.mul (Bgs.MarkedApertureClarkFinite.sub g Bgs.MarkedApertureClarkFinite.I)
+            (Bgs.MarkedApertureClarkFinite.sub b Bgs.MarkedApertureClarkFinite.I))))
+      (Bgs.MarkedApertureClarkFinite.sub Bgs.MarkedApertureClarkFinite.I
+        (Bgs.MarkedApertureClarkFinite.mul (Bgs.MarkedApertureClarkFinite.sub Bgs.MarkedApertureClarkFinite.I l) b)) =
+    Bgs.MarkedApertureClarkFinite.mul
+      (Bgs.MarkedApertureClarkFinite.sub Bgs.MarkedApertureClarkFinite.I (Bgs.MarkedApertureClarkFinite.mul l g))
+      (Bgs.MarkedApertureClarkFinite.sub b Bgs.MarkedApertureClarkFinite.I)
+'Bgs.MarkedApertureClarkFinite.orderedSchurCorrection' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MarkedApertureClarkFinite.noncommutingRotation :
+  have s := { a := 1 / 2, b := 0, c := 0, d := 0 };
+  have b := { a := 0, b := -1, c := 1, d := 0 };
+  Bgs.MarkedApertureClarkFinite.mul s b ≠ Bgs.MarkedApertureClarkFinite.mul b s
+'Bgs.MarkedApertureClarkFinite.noncommutingRotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MarkedApertureClarkFinite.clearedPositiveReal (x y t : Rat) :
+  4 * (x * x + y * y + t * x) - ((x + t) * (x + t) + y * y) = 3 * x * x + 2 * t * x + 3 * y * y - t * t
+'Bgs.MarkedApertureClarkFinite.clearedPositiveReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MarkedApertureClarkFinite.positiveTailNumerator (x y t : Rat) (hx : 0 ≤ x) (ht : 0 ≤ t) (hy : t * t ≤ y * y) :
+  (x + t) * (x + t) + y * y ≤ 4 * (x * x + y * y + t * x)
+'Bgs.MarkedApertureClarkFinite.positiveTailNumerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.BoundedRankPairExcessFinite.partialSummation (x y : Rat) (steps : List (Rat × Rat)) :
+  Bgs.BoundedRankPairExcessFinite.jumps x steps + Bgs.BoundedRankPairExcessFinite.drift x y steps =
+    Bgs.BoundedRankPairExcessFinite.endProd x y steps - x * y
+'Bgs.BoundedRankPairExcessFinite.partialSummation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.BoundedRankPairExcessFinite.primitiveMidpoint (l x h : Rat) (hl : l ≤ x) (hh : x ≤ h) :
+  -(h - l) ≤ 2 * x - (h + l) ∧ 2 * x - (h + l) ≤ h - l
+'Bgs.BoundedRankPairExcessFinite.primitiveMidpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.BoundedRankPairExcessFinite.displaceProduct (a b u v : Rat) : (a + u) * (b + v) - a * b = u * (b + v) + a * v
+'Bgs.BoundedRankPairExcessFinite.displaceProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.BoundedRankPairExcessFinite.twoSignOdd (n r : Rat) : n * n - (n - 2 * r) * (n - 2 * r) = 4 * r * (n - r)
+'Bgs.BoundedRankPairExcessFinite.twoSignOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeSubheisenbergBlockInertiaFinite.rayleigh_survives (u v margin tail noise cut q : Rat) (hv : 0 < v)
+  (hUV : v ≤ 2 * u) (hm : 0 ≤ margin) (hgap : 2 * (tail + noise + cut) < margin)
+  (hq : margin * u - (tail + noise) * v ≤ q) : cut * v < q
+'Bgs.NativeSubheisenbergBlockInertiaFinite.rayleigh_survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeSubheisenbergBlockInertiaFinite.no_spurious_direction (v noise cut q : Rat) (hv : 0 < v)
+  (hnoise : noise < cut) (hq : q ≤ noise * v) : q < cut * v
+'Bgs.NativeSubheisenbergBlockInertiaFinite.no_spurious_direction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.NativeSubheisenbergBlockInertiaFinite.map_mul_sum (x : Rat) (b : List Rat) :
+  (List.map (fun y => x * y) b).sum = x * b.sum
+'Bgs.NativeSubheisenbergBlockInertiaFinite.map_mul_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeSubheisenbergBlockInertiaFinite.conv_mass (a b : List Rat) :
+  (List.flatMap (fun x => List.map (fun y => x * y) b) a).sum = a.sum * b.sum
+'Bgs.NativeSubheisenbergBlockInertiaFinite.conv_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeSubheisenbergBlockInertiaFinite.filter_support (s l remainder : Nat) : s * l + 1 ≤ s * l + remainder + 1
+'Bgs.NativeSubheisenbergBlockInertiaFinite.filter_support' depends on axioms: [propext, Quot.sound]
+Bgs.NativeSubheisenbergBlockInertiaFinite.two_sided_no_return (L m : Nat) (hm : 0 < m) (hL : m < L) :
+  m % L ≠ 0 ∧ (L - m) % L ≠ 0
+'Bgs.NativeSubheisenbergBlockInertiaFinite.two_sided_no_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.NativeSubheisenbergBlockInertiaFinite.net_slack (alpha beta delta : Rat) (h : 8 * delta = alpha + beta - 1)
+  (hd : 0 < delta) :
+  alpha - 2 * delta - (1 - beta + 2 * delta) = 4 * delta ∧ 0 < alpha - 2 * delta - (1 - beta + 2 * delta)
+'Bgs.NativeSubheisenbergBlockInertiaFinite.net_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeSubheisenbergBlockInertiaFinite.double_gap_excess (r d : Rat) (hd : 2 * d = r + 1) : 2 * (d - 1) = r - 1
+'Bgs.NativeSubheisenbergBlockInertiaFinite.double_gap_excess' depends on axioms: [propext, Classical.choice, Quot.sound]

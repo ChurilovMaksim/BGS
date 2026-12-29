@@ -1,0 +1,94 @@
+--- a/manuscript/unified_sections/fixed_map_frontier.tex
++++ b/manuscript/unified_sections/fixed_map_frontier.tex
+@@ -116906,9 +116906,7 @@
+ alphabet}\label{dirac-2005a-stable-classical-observation-gap-for-a-sufficiently-large-fixed-residual-alphabet}
+ 
+-\textbf{Registry:} BGS-TRACE-2005. Analytic proof and scoped finite
+-kernels below are distinct; integrate only on independently verified
+-head.
+-
+-\textbf{Scope and snapshot.} This is a result for the actual
++\textbf{Registry:} BGS-TRACE-2005. The analytic proof and scoped finite algebraic verification are distinct.
++
++\textbf{Scope.} This is a result for the actual
+ \textbf{classical} observation groups at the literal kick, not the norm
+ gap for the complete finite-dimensional \textbf{quantum} product. It
+@@ -116916,6 +116914,5 @@
+ \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_fixed_residual_alphabet_discrete_group_barriers_and_conditional_gap_criterion.md}{TRACE-2001
+ §4}. The threshold is existential. The theorem need not hold for every
+-small fixed alphabet. Relative to the Hilbert wave at commit
+-7378be3b9390f25f0136b165200f6b8442cef28c.
++small fixed alphabet.
+ 
+ \subsection{1. Statement}\label{dirac-2005a-statement}
+@@ -117233,8 +117230,5 @@
+ profile}\label{dirac-2006-one-short-native-closed-echo-reads-the-full-moving-local-pair-profile}
+ 
+-\textbf{Registry:} BGS-TRACE-2006. Candidate result pending independent
+-audit and integrated-head checking; not a proof of the BGS law. This
+-text is prepared against the research stack ending at TRACE-2004.
+-Exact-head independent audit/integration is required. No claim of
++\textbf{Registry:} BGS-TRACE-2006. Scoped readout theorem, not a proof of the BGS law. No claim of
+ priority for classical Haar moment or maximal inequalities is made.
+ 
+@@ -117278,6 +117272,5 @@
+ (in particular \(i=j\), if a specified eigenbasis is desired). For the
+ basis-independent factorial gap version subtract the deterministic self
+-mass \(\delta_0\) from both sides; no simple-spectrum premise is
+-necessary. For \(p\ge6\), (2) implies almost-sure \textbf{simultaneous}
++mass \(\delta_0\) from both sides; the target is the nonnegative factorial gap measure, but the estimator so obtained can be signed. This is not the same as deleting the random diagonal entries of a chosen eigenbasis. No simple-spectrum premise is necessary. For \(p\ge6\), (2) implies almost-sure \textbf{simultaneous}
+ absolute agreement on all these arcs as \(n\to\infty\), under any
+ coupling of the marginal bridge draws across dimensions. It includes
+@@ -117511,10 +117504,9 @@
+ records}\label{dirac-2007-local-loss-of-phase-information-for-native-signed-offset-records}
+ 
+-\textbf{Candidate registry ID:} BGS-TRACE-2007. This note uses the
++\textbf{Registry:} BGS-TRACE-2007. This note uses the
+ analytic gaps of TRACE-1964/2002, not their finite test cases. Its new
+ assertions are the total-variation (all readouts simultaneously)
+ estimates (5), (9), and the native signed conditional consequence (10).
+-Core theorem proof below; independent checks must be reported
+-separately.
++The finite verification addresses constituent identities only.
+ 
+ \subsection{1. Literal chronology and the observed
+@@ -117625,8 +117617,5 @@
+ not its number of entries. This proves (5). In particular (5) controls
+ total variation on the bins of any prescribed partial bijection, not
+-just the signed sum aggregated on that graph. Outside the gap the two
+-words may have completely different arrangements in the two arcs. This
+-estimate does not require the readout relation at the measured locations
+-to give any three-date gap itself.
++just the signed sum aggregated on that graph. The exterior words may have completely different arrangements on the two arcs. The readout relation at these positions need not supply a three-date gap.
+ 
+ For full-resolution readouts the same assertion, with a factor at most
+@@ -117719,12 +117708,9 @@
+ \(P_{\rm tot}=\sum_z |Z^\circ(z)|^2=1+O(D^2\epsilon_d)\). The complete
+ signed measure on all \(d\) labels, \(S_{\rm full}(z)=(Z^\circ(z))^2\),
+-accordingly has counting \(\ell^1\) norm near 1. By contrast, after
+-forgetting the consecutive gap, \[
++has counting \(\ell^1\) norm equal to \(P_{\rm tot}\), hence tending to 1 whenever \(D^2\epsilon_d\to0\). In particular this condition holds on the stated Heisenberg band. By contrast, after forgetting the consecutive gap, if \(P_{\rm tot}>0\), \[
+  \|S\|_{\ell^1}\le D^2\epsilon_g,\qquad
+  \|P/P_{\rm tot}-\beta\|_{\ell^1}\le
+             (D^2\epsilon_g+D^2\epsilon_d)/P_{\rm tot}.                    \tag{9}
+-\] This strengthens a small \emph{global signed sum} into a small
+-variation for every adversarial readout test of nearly the whole
+-trajectory. In particular under the probability
++\] When \(D^2\epsilon_g\to0\), the bounds imply \(P_{\rm tot}\to1\) (since \(g\le d\)), and strengthen a small global signed sum into a small variation for every bounded exterior readout test of nearly the whole trajectory. In particular under the probability
+ \(\mu(z)=|Z^\circ(z)|^2/P_{\rm tot}\), assigning phase arbitrarily at
+ zero-amplitude labels (which have no mass), one has \[
+@@ -117973,5 +117959,5 @@
+  \mathbb E^0 Z_x=\int_0^x(1-K(t)^2)\,dt
+    =a x^3+b x^5+O(x^7),\qquad
+- \mathbb E^0 {Z_{2x}\choose 2}=O(x^6).
++ \mathbb E^0 \binom{Z_{2x}}{2}=O(x^6).
+ \] Indeed \(\rho_3(0,t,u)\) is the Gram determinant of the three unit
+ Fourier vectors at \(0,t,u\) on \([-1/2,1/2]\). Removing their
+@@ -118038,6 +118024,5 @@
+ 
+ Applying (1)--(2) at the native pinned matrices requires only the
+-registered simplicity hypothesis (on \(N=41^n\), the project cites
+-BGS-FM-008 for nonzero algebraic coupling when \(7\nmid N\)). Equations
++registered simplicity hypothesis (on \(N=41^n\), BGS-FM-008 establishes simplicity for nonzero algebraic coupling when \(7\nmid N\)). Equations
+ (5)--(6) diagnose their susceptibility \textbf{if} their common-origin
+ spectra converge to the unitary sine process. The perturbing operator is

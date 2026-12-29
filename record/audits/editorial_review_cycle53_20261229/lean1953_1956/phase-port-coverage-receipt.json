@@ -1,0 +1,403 @@
+{
+  "baseline": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "tree": "0224b03e0be658419f014e82a280ef29c4c21b38",
+  "new_path": "formalization/Bgs/PhasePortCoverageConstituents.lean",
+  "new_sha256": "6b666b19bbcf8fda1e88cd8d800301dda3012ccf976f40fcc7a9479580c1d011",
+  "new_bytes": 19812,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "4827215af4eed2651e933b3a4253cbfab95fec5226ac94a50aa611bb12465fc3",
+  "required_root_import": "import Bgs.PhasePortCoverageConstituents",
+  "additional_baseline_sources": {
+    "formalization/Bgs/NativeDiffusePhaseDlrChargeFinite.lean": "a6b157b5047b805e1bb847dce8493651b0eac1215e479f90d397c6d34cee6f23",
+    "formalization/Bgs/NativeEqualClockApproximateAffinePartnerFinite.lean": "6ff0b8f69f81c34f698705afe12f6e13b8e0badaefb1a22518b1afab05ccc414",
+    "formalization/Bgs/NativeGeneratorPhaseDiffuseRigidityFinite.lean": "649959dc394de4db423c6fcfbb4d81b4f57b17ffefd42257d49ee33a0ac2f896",
+    "formalization/Bgs/NativeHalfDensityPairTemplateEntropyCoverageFinite.lean": "5b95cf20f8b76688dd983e355bd8693c22b0735e9666c6dc933811e650c092f2",
+    "formalization/Bgs/NativeWeakRankPortAnnealFinite.lean": "f079327c17ca0f4ca109304bd2d75752fff41b28637069bcbf5867fe18e0a678",
+    "formalization/Bgs/SignDistinctCollectiveHammingBallFinite.lean": "232276fbcc7ad82e74cd4fc8af9e5063e747fa2f2fd4e35676a2c5f15cfb3c97",
+    "mathematics/fixed-map/native_diffuse_phase_dlr_transfer_and_static_charge_filter.md": "89ddbef62e34e0975d4054b330a0c0be609b37ac9fa4125100422e7580e1ee27",
+    "mathematics/fixed-map/native_half_density_pair_template_entropy_coverage.md": "52def707ca762d8bcd2e604b9bd1c3a031a83e9731ee5021889dd8109becae2c"
+  },
+  "claim_entries": {
+    "BGS-TRACE-1953": "bc40fbbe08214ab1e86c8e9346e8e30572f010456022d250dc2c2063a93c8f96",
+    "BGS-TRACE-1954": "514ec8cc91f1678079857a8e27dd6c6e44e528a653da04355945039a3047a7c9",
+    "BGS-TRACE-1955": "6ffb1468ee68f0b994bce6437cdc1efc0fd68cdff3c483ebe482de13a4dc8d91",
+    "BGS-TRACE-1956": "7543c7557f22818bc2d39360ded8d0cd215adc4efe4832d7d3885ea3257a67bc"
+  },
+  "math_sources": {
+    "mathematics/fixed-map/native_generator_phase_diffuse_super_planck_local_rigidity.md": "7417e0af17d8f1ed46ad93e099998712bd47647e19d69baba6e4b60b1ef2860d",
+    "mathematics/fixed-map/native_diffuse_phase_dlr_transfer_and_static_charge_filter.md": "89ddbef62e34e0975d4054b330a0c0be609b37ac9fa4125100422e7580e1ee27",
+    "mathematics/fixed-map/native_weak_rank_port_anneal_exact_retention.md": "c468879a0305ec5ac89510e30d28559b82614fa32228dd41d2d287f4fb80ffdd",
+    "mathematics/fixed-map/native_sign_distinct_collective_total_hamming_ball_deletion.md": "3341cbb2faa2e85e5024ebdbe17b9f4427ac4558bc9bfaed18ec0a74afe2fd32",
+    "mathematics/fixed-map/native_equal_clock_approximate_piecewise_affine_partner_deletion.md": "1cc4199a32c17d5021283464ba8b59aadd7c085a5ba3f699ac30c5472da5c91a",
+    "mathematics/fixed-map/native_half_density_pair_template_entropy_coverage.md": "52def707ca762d8bcd2e604b9bd1c3a031a83e9731ee5021889dd8109becae2c"
+  },
+  "reviewed_current_sources": {
+    "mathematics/fixed-map/native_generator_phase_diffuse_super_planck_local_rigidity.md": "7417e0af17d8f1ed46ad93e099998712bd47647e19d69baba6e4b60b1ef2860d",
+    "mathematics/fixed-map/native_diffuse_phase_dlr_transfer_and_static_charge_filter.md": "89ddbef62e34e0975d4054b330a0c0be609b37ac9fa4125100422e7580e1ee27",
+    "mathematics/fixed-map/native_weak_rank_port_anneal_exact_retention.md": "c468879a0305ec5ac89510e30d28559b82614fa32228dd41d2d287f4fb80ffdd",
+    "mathematics/fixed-map/native_sign_distinct_collective_total_hamming_ball_deletion.md": "3341cbb2faa2e85e5024ebdbe17b9f4427ac4558bc9bfaed18ec0a74afe2fd32",
+    "mathematics/fixed-map/native_equal_clock_approximate_piecewise_affine_partner_deletion.md": "1cc4199a32c17d5021283464ba8b59aadd7c085a5ba3f699ac30c5472da5c91a",
+    "mathematics/fixed-map/native_half_density_pair_template_entropy_coverage.md": "52def707ca762d8bcd2e604b9bd1c3a031a83e9731ee5021889dd8109becae2c"
+  },
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.LinearAlgebra.Matrix.Trace": {
+      "source_path": "Mathlib/LinearAlgebra/Matrix/Trace.lean",
+      "source_sha256": "8053b04dc1c67b3a7d14262acc43b574e521940085e031726947f3c2241b7a73"
+    },
+    "Mathlib.LinearAlgebra.Matrix.Rank": {
+      "source_path": "Mathlib/LinearAlgebra/Matrix/Rank.lean",
+      "source_sha256": "67b4fa7bee02c1806f29562718bfb34c0e1f40af5ec6a91ef91cc33610657491"
+    },
+    "Mathlib.LinearAlgebra.Matrix.Kronecker": {
+      "source_path": "Mathlib/LinearAlgebra/Matrix/Kronecker.lean",
+      "source_sha256": "2b246b20d1348c0e4343932599e7eb6b8c9288d9bf4c7b1111a318fc389ade02"
+    },
+    "Mathlib.Analysis.Complex.Basic": {
+      "source_path": "Mathlib/Analysis/Complex/Basic.lean",
+      "source_sha256": "a3bcb36c68213d371e7a48bc84c2b70b6595fdf7de424fe1f84b98c95e2f39db"
+    },
+    "Mathlib.Analysis.Real.Sqrt": {
+      "source_path": "Mathlib/Analysis/Real/Sqrt.lean",
+      "source_sha256": "d6055b85eb3279133dd76eead0e1306032314c2c42c99b431b07e6aad654da86"
+    },
+    "Mathlib.Algebra.Order.BigOperators.Ring.Finset": {
+      "source_path": "Mathlib/Algebra/Order/BigOperators/Ring/Finset.lean",
+      "source_sha256": "c89a7463df5acd6485e64d14b958daaedf6b857aad2808a4ead0570b52220568"
+    },
+    "Mathlib.Analysis.SpecialFunctions.Exp": {
+      "source_path": "Mathlib/Analysis/SpecialFunctions/Exp.lean",
+      "source_sha256": "df9c7572f9816cccc1a7f8f6b03c2e11200654c18251fc7869c69ae63c20b9a6"
+    },
+    "Mathlib.Algebra.BigOperators.Ring.Finset": {
+      "source_path": "Mathlib/Algebra/BigOperators/Ring/Finset.lean",
+      "source_sha256": "472cd5000412d8ec35c8b9ee919b2aeedbf0a830033a55009aad436595923809"
+    },
+    "Mathlib.Data.Fintype.BigOperators": {
+      "source_path": "Mathlib/Data/Fintype/BigOperators.lean",
+      "source_sha256": "bfa35992c02f47d7c78a5425ea3c4eecba0ad54de1b5752db565b37de11148c0"
+    }
+  },
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "baseline_project_config": {
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "theorem_statement_sha256": {
+    "rms_transport": "b2003bac405085d26b34e7900ef20cb0817994d5f4324fdd1b224a80646c63ac",
+    "path_charge_balanced": "d2cc86b3000ecacb49c4d73441d951bf093d2aaf59c2a8d49966984a4e4ee9ae",
+    "path_charge_l1": "e5e91478a8d0967da34ace054595bb6a762841743a28a54838d33cd8d0abf133",
+    "path_charge_linear": "5d1f664aadf9affd899284ca2925120c19adcf51121739e0e66dfcae9ad50520",
+    "path_phase_product": "f37b31a06582559671bf162bcea40152bd01f0120bdbec98d9b06248fa700b2e",
+    "common_phase_cancels": "77de0538a53a1a5535efb1b9a5b52da233a7acbb8866a62aead186e95275bc51",
+    "diagonal_covariance_quadratic": "e2928527278832de3edb10c0daf0e55ed4fc0be209b181f28a546b68e83a0eb9",
+    "path_charge_square_budget": "a8bcddeab6950eba5bd80f27c59c1de01bd418827bd2669b80836fce48c88a7e",
+    "count_vector_union": "ce97e565958cb6249d9955d0ce93ceaed47da2ca582e0003a148d62585931105",
+    "phase_port_unitary": "39e9377360198c6d3eeac6ba91ef5cac6139b39cc5f40f1de42b08dbfd2f170c",
+    "phase_port_trace": "93586b52a9487efa2a15e24e0407027ebb99fc6f3ad9cfa4293556e880e2909d",
+    "phase_port_intensity": "fdd70583216e2d828c19eac032810dd572137c79cfdf0e03965e20272670706d",
+    "two_sector_product": "d217eecde8f719ac3df2ebdbf25224c5016bb22d4424aac581a55510db34e032",
+    "channel_product": "6c78f3a07564dbac1c6952ac711c6eff2beb10d82a72ec5936d1bde4dfbea54b",
+    "coordinate_port_unit_multiplier": "e51bc4ce35b9627dd9117f690463ac63575d5d7a7962988b14ea40b09b5d5a80",
+    "retained_positive_clock_sum": "3c7621160171a9418db6468e1c1b540ed88fe14eeb7dae7a75c812e87fb4e894",
+    "coordinate_port_rank": "ecb3fe02dd3948b31753fe371bec8277a1e4ccb8d73d022a4b72e95ceeee9a36",
+    "rank_port_word": "be130c68f77aaafb72432469a9a830f481f7cf94edeff67441e6ddec5141a85e",
+    "coordinate_port_average": "10acf1819acd5f9c40007f78ce7d7255a5b7400e86375c22691fe9d8cf8d5487",
+    "matching_subset_cancellation": "8a4c25cf52b2944b62e0d19c94bc39ad8171a4976ea19d4c7462101edf26f964",
+    "opposite_pair_defect": "dc39c3c237ff36015262221795ed967e85253357b54e7c7c22ccd9ac80c0855d",
+    "hamming_defect_union": "8473af5573f518dcaac2d033440d4b9fcb352b1ac7dc6049fc1e1edc27363719",
+    "paired_activity_entry": "bd3a0e87f7a0745b77b4b5589e0a20677eb5baa56c4e63368fb03884c2c0e410",
+    "template_union_card": "f5f517c3ce33944e87fb56cfc6f3d4a0bb2bdac5b79508db844411ee43d9e633",
+    "typical_target_mass": "d6c807b2276ccc7ce81c36356dd5e30c9a6e5e7700057ccccdf99e2800902260",
+    "integrate_conditional_target": "fce46850388219f054923e77faa1a9aeda75cfadc408eec1f30c060970daee2d",
+    "bad_cell_fibre_card": "76b9fb9e6786abf25bb617731d6b74e0d34e58a35a084908234be7b59f451da3",
+    "inversion_template_unique": "f029cde2bd4b49fcb8d0bc10a367872050c424aa5999bc264f6da42557474e2d"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.PhasePortCoverageConstituents.rms_transport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.path_charge_balanced": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.path_charge_l1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.path_charge_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.path_phase_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.common_phase_cancels": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.diagonal_covariance_quadratic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.path_charge_square_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.count_vector_union": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.phase_port_unitary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.phase_port_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.phase_port_intensity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.two_sector_product": [],
+    "Bgs.PhasePortCoverageConstituents.channel_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.coordinate_port_unit_multiplier": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.retained_positive_clock_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.coordinate_port_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.rank_port_word": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.coordinate_port_average": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.matching_subset_cancellation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.opposite_pair_defect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.hamming_defect_union": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.paired_activity_entry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.template_union_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.typical_target_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.integrate_conditional_target": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.bad_cell_fibre_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.inversion_template_unique": [
+      "propext"
+    ]
+  },
+  "import_axioms": {
+    "Bgs.PhasePortCoverageConstituents.rms_transport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.path_charge_balanced": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.path_charge_l1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.path_charge_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.path_phase_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.common_phase_cancels": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.diagonal_covariance_quadratic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.path_charge_square_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.count_vector_union": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.phase_port_unitary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.phase_port_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.phase_port_intensity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.two_sector_product": [],
+    "Bgs.PhasePortCoverageConstituents.channel_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.coordinate_port_unit_multiplier": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.retained_positive_clock_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.coordinate_port_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.rank_port_word": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.coordinate_port_average": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.matching_subset_cancellation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.opposite_pair_defect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.hamming_defect_union": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.paired_activity_entry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.template_union_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.typical_target_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.integrate_conditional_target": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.bad_cell_fibre_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PhasePortCoverageConstituents.inversion_template_unique": [
+      "propext"
+    ]
+  },
+  "fresh_post_reset": true,
+  "artifact_sha256": {
+    "phase-port-coverage.patch": "afdee057f81b9f1d8951adea603ccd9722ba3eec276c7a796ffe3681a1a434bf",
+    "Module.log": "0d389dad45b645396deb1a44cc10fc1946d5b8a7371395b5b2e3bc5e6be2c85a",
+    "ImportCheck.lean": "284bb4faf51bf95d9fb626f6e53e9a22d704966a22c84eca20c523baa82c99ff",
+    "ImportCheck.log": "b7ba86c26c9fec3261b65d8b867fc344b2898e031978ad485827e232b9d170d0",
+    "named_constituents.json": "97f717d27d055c52e5b9625bce30b3495f33e56e400306263d484a5b6d60dd9b",
+    "independent_phase_port_coverage.py": "b9791831dca792c16705ba10a3c4f746b65d8b116cd29a1713443aca72217ad4",
+    "independent.log": "4856c5b43796afd68027a30b2a304955c6b597136d5176acddf8b4afc33a7448",
+    "independent-O.log": "4856c5b43796afd68027a30b2a304955c6b597136d5176acddf8b4afc33a7448",
+    "phase-port-coverage-review.md": "8755d84975aa9d91a09f82cdfb0edf335531e5b99c7f5e86462540505f055100",
+    "replay_cycle55.py": "5eb16bfc9bd693097b85d6b1641264dcaeee3958c0c8ba0afd3c36e305a1dde8",
+    "review-provenance.json": "4698e5a5d640bc779a35acb4e68a37380100ff8dce21cb5f995af1c15fd57505"
+  }
+}

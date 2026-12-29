@@ -1,0 +1,383 @@
+{
+  "baseline": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "tree": "0224b03e0be658419f014e82a280ef29c4c21b38",
+  "new_path": "formalization/Bgs/AffinityOverlapCyclicFoldConstituents.lean",
+  "new_sha256": "e20df62bcdba0eb21a2f63908e94481ff643793cdb05b48947ad3101a67f2424",
+  "new_bytes": 17146,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "4827215af4eed2651e933b3a4253cbfab95fec5226ac94a50aa611bb12465fc3",
+  "required_root_import": "import Bgs.AffinityOverlapCyclicFoldConstituents",
+  "additional_baseline_sources": {
+    "formalization/Bgs/ArbitraryWeightedSoftMarkerNuclearDeletionFinite.lean": "16ef3d5409e2b6b67dbc8553f1305945158bbc84d16950a165b220d5d8eba08e",
+    "formalization/Bgs/NativeEigenvectorOverlapAbelFinite.lean": "5619dc4f042cde4a15746a2d7bdb414a6e21c92ad910a5837938d4cf8e36fc1d",
+    "formalization/Bgs/NativeProperPeriodDisplacementCyclicFoldFinite.lean": "16e0642e38f5de5094afbfb61e07635f5cea0bf93756c1b353675a7d4557b1f0",
+    "formalization/Bgs/NativeSuperPlanckWeightedOverlapObstructionFinite.lean": "2e853ded8676a2ea86c984013e6062e815fda59bff1179387d2f89dfd93d4e2f",
+    "formalization/Bgs/UniformCompleteDisplacementAffinityEntropyFinite.lean": "88202ea157a6a52a03963da0f33e5fc0ee7f722cb7178a4f9477ceb5d058ec24",
+    "mathematics/fixed-map/native_super_planck_rounding_weighted_overlap_obstruction.md": "d24d3f7aff9addec6b4b0d117623a30c2357dfba3f14fbd75e34f3da5b509e5f"
+  },
+  "claim_entries": {
+    "BGS-TRACE-1969": "29bc28bdf9489603e7fcbb13271f11c0ab4d05fd1395aa8c5ea7721aedf98c7f",
+    "BGS-TRACE-1970": "0968a1c1ba5ee74e2232bf801c76e0673378a9761648975f4b11112acf497d87",
+    "BGS-TRACE-1971": "936f3a4eaa9e9c5bdc7b93b0b462ca679944d7f5671e8007c18cf53a61829801",
+    "BGS-TRACE-1972": "850c7e8ed0e43ceda7450df6509400edb60eea179cca9f791b03787b3783f8ae"
+  },
+  "math_sources": {
+    "mathematics/fixed-map/native_uniform_complete_displacement_affinity_entropy_and_phase_exceptional_support.md": "870b590d77ce6950ae851a31b0e0424efe3cc7b76a7b93e44b710420af5250a6",
+    "mathematics/fixed-map/native_eigenvector_intensity_overlap_positive_abel_bridge.md": "9899a34e694abc5d6d8bd94d9e08625ed7c826c20c56d366d51ecb4ab141e066",
+    "mathematics/fixed-map/native_super_planck_rounding_weighted_overlap_obstruction.md": "d24d3f7aff9addec6b4b0d117623a30c2357dfba3f14fbd75e34f3da5b509e5f",
+    "mathematics/fixed-map/native_arbitrary_weighted_soft_marker_nuclear_deletion.md": "ce13ee4660e229cf8139219f7efd89e02fd771a6c8e8becfc3de84d39aae1605",
+    "mathematics/fixed-map/native_proper_period_displacement_exact_cyclic_difference_fold.md": "ff7fc9d672d4e21096673effbd5335cf82576bd9dcdcc26df50184eb78e3223b"
+  },
+  "reviewed_current_sources": {
+    "mathematics/fixed-map/native_uniform_complete_displacement_affinity_entropy_and_phase_exceptional_support.md": "1f46a4caa5bb473751ecbb1123ec389edf36b44b4d76be1ce09830dd40042845",
+    "mathematics/fixed-map/native_eigenvector_intensity_overlap_positive_abel_bridge.md": "37c37c14e3cca3fb5c1b31fad2509a584a206b6218092c01b5fa697ac2fb2368",
+    "mathematics/fixed-map/native_super_planck_rounding_weighted_overlap_obstruction.md": "68157590705899bdbac588fa06ea9f395155761163679d8485e6a0cf8bfe69a3",
+    "mathematics/fixed-map/native_arbitrary_weighted_soft_marker_nuclear_deletion.md": "ce13ee4660e229cf8139219f7efd89e02fd771a6c8e8becfc3de84d39aae1605",
+    "mathematics/fixed-map/native_proper_period_displacement_exact_cyclic_difference_fold.md": "ff7fc9d672d4e21096673effbd5335cf82576bd9dcdcc26df50184eb78e3223b"
+  },
+  "allowed_pending_source_baselines": {
+    "mathematics/fixed-map/native_uniform_complete_displacement_affinity_entropy_and_phase_exceptional_support.md": "870b590d77ce6950ae851a31b0e0424efe3cc7b76a7b93e44b710420af5250a6",
+    "mathematics/fixed-map/native_eigenvector_intensity_overlap_positive_abel_bridge.md": "9899a34e694abc5d6d8bd94d9e08625ed7c826c20c56d366d51ecb4ab141e066",
+    "mathematics/fixed-map/native_super_planck_rounding_weighted_overlap_obstruction.md": "d24d3f7aff9addec6b4b0d117623a30c2357dfba3f14fbd75e34f3da5b509e5f"
+  },
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.Analysis.Complex.Basic": {
+      "source_path": "Mathlib/Analysis/Complex/Basic.lean",
+      "source_sha256": "a3bcb36c68213d371e7a48bc84c2b70b6595fdf7de424fe1f84b98c95e2f39db"
+    },
+    "Mathlib.Analysis.Real.Sqrt": {
+      "source_path": "Mathlib/Analysis/Real/Sqrt.lean",
+      "source_sha256": "d6055b85eb3279133dd76eead0e1306032314c2c42c99b431b07e6aad654da86"
+    },
+    "Mathlib.Algebra.BigOperators.Ring.Finset": {
+      "source_path": "Mathlib/Algebra/BigOperators/Ring/Finset.lean",
+      "source_sha256": "472cd5000412d8ec35c8b9ee919b2aeedbf0a830033a55009aad436595923809"
+    },
+    "Mathlib.Data.Fintype.BigOperators": {
+      "source_path": "Mathlib/Data/Fintype/BigOperators.lean",
+      "source_sha256": "bfa35992c02f47d7c78a5425ea3c4eecba0ad54de1b5752db565b37de11148c0"
+    },
+    "Mathlib.LinearAlgebra.Matrix.Trace": {
+      "source_path": "Mathlib/LinearAlgebra/Matrix/Trace.lean",
+      "source_sha256": "8053b04dc1c67b3a7d14262acc43b574e521940085e031726947f3c2241b7a73"
+    },
+    "Mathlib.Data.ZMod.Basic": {
+      "source_path": "Mathlib/Data/ZMod/Basic.lean",
+      "source_sha256": "c910cf5089e3f961c495763c0a6c9609bcb8033f500faa1e7e4f0666f7eb5f99"
+    }
+  },
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "baseline_project_config": {
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "theorem_statement_sha256": {
+    "translated_root_average": "277f29297f426d9363dd316d44cfba0aad5e5af3551ee0f5f10b042639054fd2",
+    "orbit_log_sum": "7fafc6d7f18264ab556bef9c3b3503a3cde56926113bac48bb5c804956412963",
+    "weighted_exceptional_count": "eba5d80d4747041176603274b0e57a06ed57b08411aa2ef6e50494f22c5c6200",
+    "arbitrary_library_budget": "944ee8f01bd122d9019dc8a90c68525a6173e5374ecda9d17145012097be0c3a",
+    "weighted_library_cauchy": "48e6173c3d53994d5544ab5b757d52faaef5b48da47af2ec880104344a653810",
+    "annihilator_quadratic_scale": "42967b2a8cc7ba60bbb947e77ddc4b667ccc7a4b0d1ffb02657435c96f0a3182",
+    "pell_power_multiply": "8b950be38b26ec0c9ae1d15a551222670b5ba9d3219783025c5a1ec9c0bb2e61",
+    "quadratic_frequency_floor": "be5f0d9c13e4a0c57157062d025b5daf9a68e5537b30c98135626c5f0e403332",
+    "overlap_fourier": "e5f1551b46e1294c296b96695cf41036967f6786ec17b25b6fcb88d08f744c56",
+    "overlap_total_mass": "f0993010312658d3977045b502331bd9a3d54fb35d8302c6c18620d97a13064f",
+    "diagonal_return_trace_bound": "075f5855e9e21f8448038e70344f84de402deaab4b4a21c293413a5447b55516",
+    "translated_positive_return": "1230f48c98c07cab5762e8f39788ba1d5da174af2a181d1b1c1329a200921c05",
+    "fejer_middle_block": "de0c598b39078fd46e89c01d2fcdea1e6b6f6e5061a2f5e2852ec86240557e21",
+    "cluster_weighted_floor": "2097496c7228b007e84e519d12d9e7bfdc92ead44a0f3cb4350aa30573f664c3",
+    "weighted_row_containment": "45b3e1c3a39d8c5a4bd068d2c696735b6e89192ac3456a156cbc314f3a6fe057",
+    "atom_constant_zero": "6041560f41373e033740d9f600184867e9747107e285c7592767aec16a5e097d",
+    "low_layer_radial_cauchy": "435fc4e6f99bebf51f997cbaa6cb7ecdcb2b75223a3cfbb49d92b88e75eac6f6",
+    "finite_polynomial_parseval": "29a1a582b228a4fc00ff7d618979b51630cfde1aefbcd0951fb759dde3ef3599",
+    "affine_evolution_split": "13b3c5a30978da449017165787363c0f499c7ca85531ece70e6f9e0a56418385",
+    "geometric_input_add": "12f12259ac1b1f66db59e5ea8495b3820d8acac3153a5a9f80bc13ee3ec5f52d",
+    "geometric_input_neg": "eb5080a1d9ed07958e84151d4209fa98e3b3cddbd25759b8f9a5d95b91569620",
+    "geometric_power_difference": "6995497fd5c7d2a7b65edfbf33af52922f7782ae5693c1efca44a7505b15d63b",
+    "cyclic_fold_iff": "d3daae8e81bebf898a9218c23732807641d6a569d414ad8587b0e2011afe9ab4",
+    "seam_offset_difference": "8bec76b44876d58747f686728cde550b827410296f2c59da50db46d375013928",
+    "transported_difference": "77c2fd9263636c00ee7cbd66487f279aab2b136e1fbea84eded8cd15bd1dc391",
+    "cyclic_difference_sum": "d70354b1bcc54807cd0b6cc348f2dcb6d70e6dfc39ad916f28617cca2d5fde9e",
+    "center_transport": "e90e1748bb673fe2889487487627a31e9c3d85ef1d9fa0f02c926febe2e5c971"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.AffinityOverlapCyclicFoldConstituents.translated_root_average": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.orbit_log_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.weighted_exceptional_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.arbitrary_library_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.weighted_library_cauchy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.annihilator_quadratic_scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.pell_power_multiply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.quadratic_frequency_floor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.overlap_fourier": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.overlap_total_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.diagonal_return_trace_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.translated_positive_return": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.fejer_middle_block": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.cluster_weighted_floor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.weighted_row_containment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.atom_constant_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.low_layer_radial_cauchy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.finite_polynomial_parseval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.affine_evolution_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.geometric_input_add": [
+      "propext"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.geometric_input_neg": [
+      "propext"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.geometric_power_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.cyclic_fold_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.seam_offset_difference": [
+      "propext"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.transported_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.cyclic_difference_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.center_transport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "import_axioms": {
+    "Bgs.AffinityOverlapCyclicFoldConstituents.translated_root_average": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.orbit_log_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.weighted_exceptional_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.arbitrary_library_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.weighted_library_cauchy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.annihilator_quadratic_scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.pell_power_multiply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.quadratic_frequency_floor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.overlap_fourier": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.overlap_total_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.diagonal_return_trace_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.translated_positive_return": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.fejer_middle_block": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.cluster_weighted_floor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.weighted_row_containment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.atom_constant_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.low_layer_radial_cauchy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.finite_polynomial_parseval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.affine_evolution_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.geometric_input_add": [
+      "propext"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.geometric_input_neg": [
+      "propext"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.geometric_power_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.cyclic_fold_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.seam_offset_difference": [
+      "propext"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.transported_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.cyclic_difference_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.AffinityOverlapCyclicFoldConstituents.center_transport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "fresh_post_reset": true,
+  "artifact_sha256": {
+    "affinity-overlap-cyclic-fold.patch": "84d85922eecc0d490967d992ac604a25e68eeaf61b43247ddbadeba71388abe5",
+    "Module.log": "ae3a979fc9855cea2c781e15bc66377776ed52e66e808920889c23bd82a23864",
+    "ImportCheck.lean": "35c9ba89eee3d99033f8cd34ba3e96195242edb279d25352bd8c3b0c36e534b6",
+    "ImportCheck.log": "439ace4c6ec25664339dba432c7c1efc8d97802f4b8b74522e67416ccba06aa9",
+    "named_constituents.json": "1a5ac0c79f72b7625c7c2f035987d931a296b92115523ace05bbbe9ab3e6d39c",
+    "independent_affinity_overlap_cyclic_fold.py": "cc393977ac36f7f433b0a925fdd9b771e8cc8f45102689b6a4730b07a4f2a92d",
+    "independent.log": "03cdc8ecf974908a2300f4b702262bc3e373cab3dc5c669c0e1e974a03e8e790",
+    "independent-O.log": "03cdc8ecf974908a2300f4b702262bc3e373cab3dc5c669c0e1e974a03e8e790",
+    "affinity-overlap-cyclic-fold-review.md": "070711ed7697ef62dded8604cbbf673cb0281f4cc1066232692dfef1e31f25bc",
+    "replay_cycle59.py": "e8fee366966d593e97efbf3e192bd0e537478feb10577e26b85f14a1f8343a83",
+    "review-provenance.json": "3e0ff2a683de37d0c483190d5cc8ec0bc92b7757e0998f86865f4cc07ce18827",
+    "companion-reviewed-scope.json": "ca167cae75b40a15407ab42bc65ac4b609577061c4f9b97208b8a2d82153ab7a",
+    "companion-reviewed-source.patch": "86e020113a7b6ad712ded4ac999955870b95294594e37bf36fcde57b78a6fd9b"
+  }
+}

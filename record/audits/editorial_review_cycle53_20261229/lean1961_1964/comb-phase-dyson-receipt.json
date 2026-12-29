@@ -1,0 +1,457 @@
+{
+  "baseline": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "tree": "0224b03e0be658419f014e82a280ef29c4c21b38",
+  "new_path": "formalization/Bgs/CombPhaseDysonConstituents.lean",
+  "new_sha256": "5dafe9fdff0ac497be0232910354d2dcceaf877a9eec6aeffa9ed9bd7f57d05a",
+  "new_bytes": 22641,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "4827215af4eed2651e933b3a4253cbfab95fec5226ac94a50aa611bb12465fc3",
+  "required_root_import": "import Bgs.CombPhaseDysonConstituents",
+  "additional_baseline_sources": {
+    "formalization/Bgs/NativeAdaptiveDisplacementPhaseSignedFinite.lean": "9db91323e1c98c05e831041f8e029d200b58741d26735a3081321253148bb020",
+    "formalization/Bgs/NativeEqualClockCompleteDisplacementPhaseFinite.lean": "7e0dae3292a39fef14947ff006b006ccd446cf1a91a0da6753babfe1cba7769c",
+    "formalization/Bgs/NativeGeneratorPhaseDysonFinite.lean": "9e8924ab0af314342586678810c38592a31e69748733f7a2e6d6d5df93c341a7",
+    "formalization/Bgs/NativeStaticBareCombCanonicalFinite.lean": "218ee371fd13b1c858b3c10f14306b3b060e73abaea9d448712f6f1c77057f3a",
+    "formalization/Bgs/NativeUniformMixedSignAffineCollectiveFinite.lean": "034228ba20ebd380db8525f14b61413a2ee2fd7fb4d0d7a78f7b0121da4c5808",
+    "mathematics/fixed-map/native_adaptive_displacement_phase_signed_response.md": "ccbf1e9c200de4e23cb2af2c7ddedb942d063255dc07ab20f17c6049c0a058fa"
+  },
+  "claim_entries": {
+    "BGS-TRACE-1961": "70ad743eac3c84abc96580500a88bb29d10bf5101b55868d31dd836387b0abca",
+    "BGS-TRACE-1962": "08739d992864dfa789c92048477e8b80c2962e6d7a6f6f193f4995d29fc51842",
+    "BGS-TRACE-1963": "b2400925e4c2a2e7a962fe6447dbfa6d8e7642f671127a8baa961d4cd657bc6a",
+    "BGS-TRACE-1964": "454c7cdd76241e39b46fe0241b8ecec4b3a3e4b3d737ed3018e0b6332e711231"
+  },
+  "math_sources": {
+    "mathematics/fixed-map/native_static_bare_comb_canonical_nonvanishing.md": "ac7687b149e598803af634ee62c239ee31ab74880c2d0a52d5d05bf1c7212848",
+    "mathematics/fixed-map/native_equal_clock_complete_displacement_joint_phase_law.md": "ff08e1f77ddda4bee07018c7cee6938d1e4d09ff424659cdb9393703c0ef815f",
+    "mathematics/fixed-map/native_adaptive_displacement_phase_signed_response.md": "ccbf1e9c200de4e23cb2af2c7ddedb942d063255dc07ab20f17c6049c0a058fa",
+    "mathematics/fixed-map/native_generator_phase_brownian_weighted_dyson_residual.md": "a9c14ec1c124afd677a8d76aa4d72df2e8a3257f33b722be4ae2cb32813f4699",
+    "mathematics/fixed-map/native_uniform_mixed_sign_affine_collective_calendar_gap.md": "d2d9db47998736c67629ece79cba8c8b26252b2f7954035c17696a597b637e36"
+  },
+  "reviewed_current_sources": {
+    "mathematics/fixed-map/native_generator_phase_brownian_weighted_dyson_residual.md": "a9c14ec1c124afd677a8d76aa4d72df2e8a3257f33b722be4ae2cb32813f4699",
+    "mathematics/fixed-map/native_uniform_mixed_sign_affine_collective_calendar_gap.md": "d2d9db47998736c67629ece79cba8c8b26252b2f7954035c17696a597b637e36",
+    "mathematics/fixed-map/native_static_bare_comb_canonical_nonvanishing.md": "ac7687b149e598803af634ee62c239ee31ab74880c2d0a52d5d05bf1c7212848",
+    "mathematics/fixed-map/native_equal_clock_complete_displacement_joint_phase_law.md": "ff08e1f77ddda4bee07018c7cee6938d1e4d09ff424659cdb9393703c0ef815f",
+    "mathematics/fixed-map/native_adaptive_displacement_phase_signed_response.md": "ccbf1e9c200de4e23cb2af2c7ddedb942d063255dc07ab20f17c6049c0a058fa"
+  },
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.LinearAlgebra.Matrix.Trace": {
+      "source_path": "Mathlib/LinearAlgebra/Matrix/Trace.lean",
+      "source_sha256": "8053b04dc1c67b3a7d14262acc43b574e521940085e031726947f3c2241b7a73"
+    },
+    "Mathlib.LinearAlgebra.Matrix.Rank": {
+      "source_path": "Mathlib/LinearAlgebra/Matrix/Rank.lean",
+      "source_sha256": "67b4fa7bee02c1806f29562718bfb34c0e1f40af5ec6a91ef91cc33610657491"
+    },
+    "Mathlib.LinearAlgebra.Matrix.SchurComplement": {
+      "source_path": "Mathlib/LinearAlgebra/Matrix/SchurComplement.lean",
+      "source_sha256": "a064102c025395540240d0ca8df41b42fba25f4a874e0817ff9e3c58c1b9e43d"
+    },
+    "Mathlib.Analysis.Complex.Basic": {
+      "source_path": "Mathlib/Analysis/Complex/Basic.lean",
+      "source_sha256": "a3bcb36c68213d371e7a48bc84c2b70b6595fdf7de424fe1f84b98c95e2f39db"
+    },
+    "Mathlib.Analysis.Real.Sqrt": {
+      "source_path": "Mathlib/Analysis/Real/Sqrt.lean",
+      "source_sha256": "d6055b85eb3279133dd76eead0e1306032314c2c42c99b431b07e6aad654da86"
+    },
+    "Mathlib.Algebra.BigOperators.Ring.Finset": {
+      "source_path": "Mathlib/Algebra/BigOperators/Ring/Finset.lean",
+      "source_sha256": "472cd5000412d8ec35c8b9ee919b2aeedbf0a830033a55009aad436595923809"
+    },
+    "Mathlib.Data.ZMod.Basic": {
+      "source_path": "Mathlib/Data/ZMod/Basic.lean",
+      "source_sha256": "c910cf5089e3f961c495763c0a6c9609bcb8033f500faa1e7e4f0666f7eb5f99"
+    },
+    "Mathlib.Data.Fintype.BigOperators": {
+      "source_path": "Mathlib/Data/Fintype/BigOperators.lean",
+      "source_sha256": "bfa35992c02f47d7c78a5425ea3c4eecba0ad54de1b5752db565b37de11148c0"
+    },
+    "Mathlib.Data.Fintype.Perm": {
+      "source_path": "Mathlib/Data/Fintype/Perm.lean",
+      "source_sha256": "e8756bd3968e86cfcd80327198dbd8ef239ec320ade1db544663b0b09cdfe611"
+    }
+  },
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "baseline_project_config": {
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "theorem_statement_sha256": {
+    "static_exterior_factor": "d48409b8623cce60a2e6ae31026eeea2f370868f6a14f0af44b831f04c48a882",
+    "static_exterior_rank": "4752116f83b15faa71baedb224d5c37342980a24e874397715e37865db937c07",
+    "static_phase_scattering": "2b701a5a74cf3daddd9a4f64c3e728c52fb9eb79ff1f6f0215e0c622bac5820a",
+    "stationary_elimination": "76888f4b4f3f6e7852baad028d1aa05d480149f0970919b63d145a30d3030ab0",
+    "nested_cycle_sum": "e2ae8463e0590f466b6025477ac5042bc818804ecb6d5ec4242321f4e1fa57fe",
+    "nested_comb_recurrence": "86a00e076f99c72b230826ff3db77dbf8a488ccc36745945dd66ecb0f4b894db",
+    "bare_comb_stationary": "39872675f7db64ec682c0afd1cf32fbfd4ea7572fc3df027400a190e6dfd79fe",
+    "rebase_involution": "5b76b5214681b26e81aa565f06838e50f57998b4fcbd61fff024c979863217bd",
+    "complete_displacement_transform": "ee421559048f88b1523d54b6a300aba51dc0a183654b61969292733c945ed51c",
+    "adaptive_mask_variation": "7fcf87712c5c644efca6cffa217c1a224257a9b706e3ce38bb1526479dde28ad",
+    "shifted_phase_harmonic": "9d48e39df74a845cc10c28daaa008ac0788da88feb4beed33e838617394e129a",
+    "signed_bin_coupling": "742cc6d5808d0e459dcf927bbc48f35692ce071a4ee3bdfebae17f20d86f6ea1",
+    "collision_exclusion_bound": "301504a93a0ebbd02b0fbf0beeb760cb83549a240bbab3f6ae053b625385bc54",
+    "localized_mask_counting": "0bda725ccd3967326e947bc853b1ac3e4419242473a1321b9218be258ac57e3b",
+    "conditional_amplitude_mass": "84c54a4a6d459c6d9f75e0a1cc412e4520e5f2248f6b0132fe0721853e730711",
+    "intensity_gram_entry": "8ff686eefa39ddf6f0079f5672037e27c6ce1f1846c40d393ce5434d2fdf95c5",
+    "intensity_gram_symmetric": "d481b90e2f4614bfa4e50fefe5c63ab9f92dae64ef653f0462db8e3288178527",
+    "intensity_gram_row": "7d9faa6c85a7c9718854f1c36009f2fd76c843aa5d2ff6e8e20342be74753bcb",
+    "intensity_gram_quadratic": "1473a9a2a1c10e25227cc6be9fae94078daade76606d7562e3c0389a95b571fd",
+    "centered_gram_covariance": "4f5a5e9715506ebcf5c64e04c625219c0351c44fb477140d6cbe3880124e4be9",
+    "reference_gram_derivative": "32bfa37be64b4efa611f6b860016866b74bbce25a7259c5520a1842387fb69a7",
+    "weighted_pair_antisymmetry": "6b6d8637f8fa68da9dd04f8e5571c934cd30ba03c8380ea7dd80d84c520d7fe5",
+    "centered_gram_psd": "425ae5cb080d3ac4257d7583e058b767bc95c99d5a80c1e40e8f84991bfca624",
+    "weighted_dyson_error": "9734328b3af1c717c7027fbee07eab990122811e4f35a51b126cf49d4959eb70",
+    "intensity_score_budget": "40c01fd9ca092967ea051627ca19bdedc2dce0dba5ed015f30b6d0c8c2d5f660",
+    "sign_preserved_charge": "c4d11346b443840b42564879367d72eccfc2d86ea182c62f4e976724a6022e72",
+    "mixed_charge_split": "498fd67507721dc1deb88cac77cd05450b4350ed95f4c54a37cb4d48e289282d",
+    "signed_zsmul_twice": "745f5cbcf364204434f39b62c04e185e7b419f22efef0009fee608bb921ff366",
+    "affine_fixed_action": "72e7bb5246d01c3a879cb001e6f9afd7bfd40d3802f85a532818c58c5f268a29",
+    "sign_group_permutation_count": "e8030a5ba267d5e032d10a681121d946de658af90d7925571dd26e1ed7c6cc2c",
+    "singleton_sign_fixed": "a4cfc6224158f2a880a1e249a7cce171a94acb797a4de857ea3719ece59a152c",
+    "isolated_plus_bracket": "6c209c43e00a9aeab53527ba5af3af57168dc9e8f18d704c288362f39c045f9a",
+    "isolated_nested_bracket": "a80f4803e2cfe77411558f5fc7a55ed30b566bd4c5bcb9b6d8ef01be69585fc8",
+    "nested_stripe_determinant": "087156818eea7c0bd54897ec6c118d2da93366c135c8077e4a8390e6c162008c"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.CombPhaseDysonConstituents.static_exterior_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.static_exterior_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.static_phase_scattering": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.stationary_elimination": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.nested_cycle_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.nested_comb_recurrence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.bare_comb_stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.rebase_involution": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.complete_displacement_transform": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.adaptive_mask_variation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.shifted_phase_harmonic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.signed_bin_coupling": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.collision_exclusion_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.localized_mask_counting": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.conditional_amplitude_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.intensity_gram_entry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.intensity_gram_symmetric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.intensity_gram_row": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.intensity_gram_quadratic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.centered_gram_covariance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.reference_gram_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.weighted_pair_antisymmetry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.centered_gram_psd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.weighted_dyson_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.intensity_score_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.sign_preserved_charge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.mixed_charge_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.signed_zsmul_twice": [
+      "propext"
+    ],
+    "Bgs.CombPhaseDysonConstituents.affine_fixed_action": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.sign_group_permutation_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.singleton_sign_fixed": [
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.isolated_plus_bracket": [
+      "propext"
+    ],
+    "Bgs.CombPhaseDysonConstituents.isolated_nested_bracket": [
+      "propext"
+    ],
+    "Bgs.CombPhaseDysonConstituents.nested_stripe_determinant": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "import_axioms": {
+    "Bgs.CombPhaseDysonConstituents.static_exterior_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.static_exterior_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.static_phase_scattering": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.stationary_elimination": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.nested_cycle_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.nested_comb_recurrence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.bare_comb_stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.rebase_involution": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.complete_displacement_transform": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.adaptive_mask_variation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.shifted_phase_harmonic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.signed_bin_coupling": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.collision_exclusion_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.localized_mask_counting": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.conditional_amplitude_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.intensity_gram_entry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.intensity_gram_symmetric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.intensity_gram_row": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.intensity_gram_quadratic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.centered_gram_covariance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.reference_gram_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.weighted_pair_antisymmetry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.centered_gram_psd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.weighted_dyson_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.intensity_score_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.sign_preserved_charge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.mixed_charge_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.signed_zsmul_twice": [
+      "propext"
+    ],
+    "Bgs.CombPhaseDysonConstituents.affine_fixed_action": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.sign_group_permutation_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.singleton_sign_fixed": [
+      "Quot.sound"
+    ],
+    "Bgs.CombPhaseDysonConstituents.isolated_plus_bracket": [
+      "propext"
+    ],
+    "Bgs.CombPhaseDysonConstituents.isolated_nested_bracket": [
+      "propext"
+    ],
+    "Bgs.CombPhaseDysonConstituents.nested_stripe_determinant": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "fresh_post_reset": true,
+  "artifact_sha256": {
+    "comb-phase-dyson.patch": "7497abb778901fbfc45de17f28fbba4a00108c5194cf044dd8bc383b04e3b461",
+    "Module.log": "c97f3843c4e3adbd6a4b88b6550cddf2807e100fe92c0a7a007cb55a1a9009ef",
+    "ImportCheck.lean": "9cbf98808f6f2b653cac1ad086208fe671b70fd3cb68495977f65268534b782a",
+    "ImportCheck.log": "8b963a7dac0337da88fccaea165f442a9bab61e869bf7fded300715e36409dcd",
+    "named_constituents.json": "0545f454d276a0855f26db7aef61ba1dc1d573c81adbcd0b36f8f00d3b0ff8a9",
+    "independent_comb_phase_dyson.py": "85831671bfbf9c7532eda7edf280b93cfd1afa5acb607dec68f656a09a0a6e0b",
+    "independent.log": "073888a49915f981fb900ca1ed8e6b560582ee00d9d7a3cc66d0ef2bd942ca7c",
+    "independent-O.log": "073888a49915f981fb900ca1ed8e6b560582ee00d9d7a3cc66d0ef2bd942ca7c",
+    "comb-phase-dyson-review.md": "cf5d54257eebc6b301aad7acb82ffda157f9ec3663c5ed7617052ece8bcf1167",
+    "replay_cycle57.py": "b402e30cc54f6e3bfc257d18c7f0939c5013669ff10f5b1968784eda3d62d41e",
+    "review-provenance.json": "d75d3f2c35ab023c45ddfd1239ae414c11aaf2dad0073ac577eeac2d0fd617be"
+  }
+}

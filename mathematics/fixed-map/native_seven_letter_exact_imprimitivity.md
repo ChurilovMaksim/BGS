@@ -1,6 +1,6 @@
 # The native seven-letter two-observation group is imprimitive at every kick strength
 
-**Registry:** BGS-TRACE-2029. Scoped mathematical and finite verification; integrated exact-head checks remain required.
+**Registry:** BGS-TRACE-2029. The analytic proof and finite constituent verification are distinct.
 
 **Statement.** Let \(N=7h\) be odd, \(Z=T_N(0,1)\), \(U(s)=e^{isA_N}M_N\) the raw physical propagator, \(b\) any integer, and \(s\) **any real number**, in particular \(s=N10^{-80}\). Take the two chronological observations
 \[
@@ -15,7 +15,7 @@ Use \(v_N=2^{-1}\pmod N\), with \(h=N/7\) distinct in notation from \(v_N\). Set
  D'=PDP^*=M_N Z^h M_N^*=T_N(4h,3h),\qquad
  E'=PEP^*=e^{-isA_N} Z^h e^{isA_N}.
 \]
-An overall Weyl rephasing in the first equality does not affect the argument. In the raw convention \((T_N(a,d)u)(x)=e_N(d(x+v_N a))u(x+a)\), the image of the basis vector with index \(x\) under \(D'\) has index \(x-4h\), with a nonzero phase. The preceding offset \(b\) has cancelled, not been averaged.
+The raw covariance in the odd trace/algebraic rigidity proof (10.1) is exact; an overall rephasing would not affect the block permutation. In the raw convention \((T_N(a,d)u)(x)=e_N(d(x+v_N a))u(x+a)\), the image of the basis vector with index \(x\) under \(D'\) has index \(x-4h\), with a nonzero phase. The preceding offset \(b\) has cancelled, not been averaged.
 
 The only off-diagonal entries of \(A_N\) join nearest neighbors and
 \[

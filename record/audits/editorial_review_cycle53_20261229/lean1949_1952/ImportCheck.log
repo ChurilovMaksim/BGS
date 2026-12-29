@@ -1,0 +1,129 @@
+Bgs.RepeatedRerootRigidityConstituents.intertwiner_card.{u_1} {G : Type u_1} [Group G] [Fintype G] [DecidableEq G]
+  (s t k : G) (hk : s * k = k * t) : Fintype.card { v // t * v = v * t } = Fintype.card { p // s * p = p * t }
+'Bgs.RepeatedRerootRigidityConstituents.intertwiner_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.RepeatedRerootRigidityConstituents.fixed_permutation_trace.{u_2} {I : Type u_2} [Fintype I] [DecidableEq I]
+  (p : Equiv.Perm I) : (Matrix.trace fun i j => if p i = j then 1 else 0) = ↑{i | p i = i}.card
+'Bgs.RepeatedRerootRigidityConstituents.fixed_permutation_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.RepeatedRerootRigidityConstituents.raw_cross_parseval.{u_1, u_2} {X : Type u_1} {C : Type u_2} [Fintype X]
+  [DecidableEq X] [Fintype C] (f g : X → ℂ) (χ : X → C → ℂ) (M : ℂ)
+  (h : ∀ (x y : X), ∑ c, χ x c * star (χ y c) = if x = y then M else 0) :
+  ∑ c, (∑ x, f x * χ x c) * ∑ y, star (g y) * star (χ y c) = M * ∑ x, f x * star (g x)
+'Bgs.RepeatedRerootRigidityConstituents.raw_cross_parseval' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.RepeatedRerootRigidityConstituents.nonzero_calendar_covariance.{u_2} {C : Type u_2} [Fintype C] [DecidableEq C]
+  (A B : C → ℂ) (c₀ : C) (u v W : ℂ) (hA : A c₀ = u) (hB : B c₀ = v) (h : ∑ c, A c * star (B c) = W) :
+  ∑ c ∈ Finset.univ.erase c₀, A c * star (B c) = W - u * star v
+'Bgs.RepeatedRerootRigidityConstituents.nonzero_calendar_covariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.RepeatedRerootRigidityConstituents.conditional_operator_subtraction.{u_1, u_3} {X : Type u_1} [Fintype X]
+  {V : Type u_3} [AddCommGroup V] [Module ℂ V] (w : X → ℂ) (A : X → V) (Q : V) (p : ℂ) (hp : p ≠ 0) (h : ∑ x, w x = p) :
+  p⁻¹ • ∑ x, w x • A x - Q = p⁻¹ • ∑ x, w x • (A x - Q)
+'Bgs.RepeatedRerootRigidityConstituents.conditional_operator_subtraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.RepeatedRerootRigidityConstituents.iterate_hom_sub.{u_1} {A : Type u_1} [AddCommGroup A] (L : A →+ A) (j : ℕ)
+  (x y : A) : (⇑L)^[j] (x - y) = (⇑L)^[j] x - (⇑L)^[j] y
+'Bgs.RepeatedRerootRigidityConstituents.iterate_hom_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.RepeatedRerootRigidityConstituents.equal_lag_fibre_iff.{u_1} {A : Type u_1} [AddCommGroup A] (L : A →+ A) (j : ℕ)
+  (x y : A) :
+  Bgs.RepeatedRerootRigidityConstituents.lagDisplacement L j x =
+      Bgs.RepeatedRerootRigidityConstituents.lagDisplacement L j y ↔
+    Function.IsPeriodicPt (⇑L) j (x - y)
+'Bgs.RepeatedRerootRigidityConstituents.equal_lag_fibre_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.RepeatedRerootRigidityConstituents.periodic_lag_gcd.{u_1} {A : Type u_1} [AddCommGroup A] (L : A →+ A) (m j : ℕ)
+  (x y : A) (hx : Function.IsPeriodicPt (⇑L) m x) (hy : Function.IsPeriodicPt (⇑L) m y)
+  (h :
+    Bgs.RepeatedRerootRigidityConstituents.lagDisplacement L j x =
+      Bgs.RepeatedRerootRigidityConstituents.lagDisplacement L j y) :
+  Function.IsPeriodicPt (⇑L) (m.gcd j) (x - y)
+'Bgs.RepeatedRerootRigidityConstituents.periodic_lag_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.RepeatedRerootRigidityConstituents.reroot_phase_square.{u_2} {I : Type u_2} [Fintype I] (a : I → ℂ) :
+  ∑ i, a i * star (∑ j, a j) = ∑ i, ∑ j, a i * star (a j)
+'Bgs.RepeatedRerootRigidityConstituents.reroot_phase_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.RepeatedRerootRigidityConstituents.displacement_library_mass.{u_2, u_3} {X : Type u_2} {Y : Type u_3} [Fintype X]
+  [DecidableEq Y] (L : X → Y) (s : Finset Y) (w : X → ℝ) (B : ℝ) (K : ℕ) (hB : 0 ≤ B) (hw : ∀ (x : X), w x ≤ B)
+  (hK : ∀ y ∈ s, {x | L x = y}.card ≤ K) : ∑ y ∈ s, ∑ x with L x = y, w x ≤ ↑s.card * ↑K * B
+'Bgs.RepeatedRerootRigidityConstituents.displacement_library_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.RepeatedRerootRigidityConstituents.reroot_ordered_pair_energy.{u_2} {I : Type u_2} [Fintype I] (a : I → ℂ) :
+  (∑ i, ∑ j, a i * star (a j)).re = ‖∑ i, a i‖ ^ 2
+'Bgs.RepeatedRerootRigidityConstituents.reroot_ordered_pair_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.RepeatedRerootRigidityConstituents.cyclic_reroot_autocorrelation.{u_2} {C : Type u_2} [Fintype C] [AddGroup C]
+  (a : C → ℂ) : ∑ j, ∑ x, a (x + j) * star (a x) = (∑ x, a x) * star (∑ x, a x)
+'Bgs.RepeatedRerootRigidityConstituents.cyclic_reroot_autocorrelation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.RepeatedRerootRigidityConstituents.fourier_center_gap.{u_1} {I : Type u_1} [Fintype I] (u v : I → ℂ) :
+  ∑ i, (star (u i - v i) * u i).re - ∑ i, (star (u i - v i) * v i).re = ∑ i, ‖u i - v i‖ ^ 2
+'Bgs.RepeatedRerootRigidityConstituents.fourier_center_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.RepeatedRerootRigidityConstituents.half_affinity_split.{u_1} {I : Type u_1} [DecidableEq I] (f g : I → ℝ)
+  (s e : Finset I) (he : e ⊆ s) (hf : ∀ (i : I), 0 ≤ f i) (hg : ∀ (i : I), 0 ≤ g i) :
+  ∑ i ∈ s, √(f i) * √(g i) ≤ √(∑ i ∈ e, f i) * √(∑ i ∈ e, g i) + √(∑ i ∈ s \ e, f i) * √(∑ i ∈ s \ e, g i)
+'Bgs.RepeatedRerootRigidityConstituents.half_affinity_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.RepeatedRerootRigidityConstituents.half_code_card.{u_1, u_2, u_3} {X : Type u_1} {A : Type u_2} {B : Type u_3}
+  [Fintype X] [Fintype A] [Fintype B] (f : X → A) (g : X → B) (h : ∀ (x y : X), f x = f y → g x = g y → x = y) :
+  Fintype.card X ≤ Fintype.card A * Fintype.card B
+'Bgs.RepeatedRerootRigidityConstituents.half_code_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.RepeatedRerootRigidityConstituents.half_affinity_tail.{u_1} {I : Type u_1} [DecidableEq I] (f g : I → ℝ)
+  (s e : Finset I) (he : e ⊆ s) (hf : ∀ (i : I), 0 ≤ f i) (hg : ∀ (i : I), 0 ≤ g i) (C ε : ℝ) (_hC : 0 ≤ C)
+  (_hε : 0 ≤ ε) (hfe : ∑ i ∈ e, f i ≤ ε) (hge : ∑ i ∈ e, g i ≤ C) (hfc : ∑ i ∈ s \ e, f i ≤ C)
+  (hgc : ∑ i ∈ s \ e, g i ≤ ε) : ∑ i ∈ s, √(f i) * √(g i) ≤ 2 * √C * √ε
+'Bgs.RepeatedRerootRigidityConstituents.half_affinity_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.RepeatedRerootRigidityConstituents.phase_commutator_entry.{u_1} {I : Type u_1} [Fintype I] [DecidableEq I]
+  (U : Matrix I I ℂ) (d : I → ℂ) (i j : I) : (Matrix.diagonal d * U - U * Matrix.diagonal d) i j = (d i - d j) * U i j
+'Bgs.RepeatedRerootRigidityConstituents.phase_commutator_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.RepeatedRerootRigidityConstituents.phase_commutator_energy.{u_1} {I : Type u_1} [Fintype I] [DecidableEq I]
+  (U : Matrix I I ℂ) (d : I → ℂ) :
+  ∑ i, ∑ j, ‖(Matrix.diagonal d * U - U * Matrix.diagonal d) i j‖ ^ 2 = ∑ i, ∑ j, ‖d i - d j‖ ^ 2 * ‖U i j‖ ^ 2
+'Bgs.RepeatedRerootRigidityConstituents.phase_commutator_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.RepeatedRerootRigidityConstituents.stochastic_dirichlet_identity.{u_1} {I : Type u_1} [Fintype I] (w : Matrix I I ℝ)
+  (d : I → ℂ) (hr : ∀ (i : I), ∑ j, w i j = 1) (hc : ∀ (j : I), ∑ i, w i j = 1) :
+  ∑ i, ∑ j, Complex.normSq (d i - d j) * w i j =
+    2 * ∑ i, Complex.normSq (d i) - 2 * ∑ i, ∑ j, (d i * star (d j)).re * w i j
+'Bgs.RepeatedRerootRigidityConstituents.stochastic_dirichlet_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.RepeatedRerootRigidityConstituents.cofloquet_phase_commutes.{u_1} {I : Type u_1} [Fintype I] [DecidableEq I]
+  (D U V T : Matrix I I ℂ) (hUT : U * T = 1) (_hTU : T * U = 1) (hV : V = D * U) (h : V * U = U * V) : D * U = U * D
+'Bgs.RepeatedRerootRigidityConstituents.cofloquet_phase_commutes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.RepeatedRerootRigidityConstituents.scalar_circle_distance (b : ℝ) (hb : 0 ≤ b) (hb' : b ≤ 1) :
+  2 * (1 - b) ≤ 2 * (1 - b ^ 2)
+'Bgs.RepeatedRerootRigidityConstituents.scalar_circle_distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.RepeatedRerootRigidityConstituents.centered_phase_energy.{u_1} {I : Type u_1} [Fintype I] [DecidableEq I]
+  (U : Matrix I I ℂ) (d : I → ℂ) (c : ℂ) :
+  ∑ i, ∑ j, ‖((Matrix.diagonal fun i => d i - c) * U - U * Matrix.diagonal fun i => d i - c) i j‖ ^ 2 =
+    ∑ i, ∑ j, ‖(Matrix.diagonal d * U - U * Matrix.diagonal d) i j‖ ^ 2
+'Bgs.RepeatedRerootRigidityConstituents.centered_phase_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.RepeatedRerootRigidityConstituents.phase_rigidity_from_gap.{u_1} {I : Type u_1} [Fintype I] [DecidableEq I]
+  (U : Matrix I I ℂ) (d : I → ℂ) (c : ℂ) (γ : ℝ) (hγ : 0 < γ)
+  (hgap : γ * ∑ i, ‖d i - c‖ ^ 2 ≤ ∑ i, ∑ j, ‖(Matrix.diagonal d * U - U * Matrix.diagonal d) i j‖ ^ 2)
+  (hcomm : Matrix.diagonal d * U = U * Matrix.diagonal d) (i : I) : d i = c
+'Bgs.RepeatedRerootRigidityConstituents.phase_rigidity_from_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.RepeatedRerootRigidityConstituents.detuned_grid_distinct (a x y : ℝ) (k : ℤ) (ha : 0 < a) (hxy : x ≠ y)
+  (hd : |x - y| < a) : ↑k * a + x - y ≠ 0
+'Bgs.RepeatedRerootRigidityConstituents.detuned_grid_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.RepeatedRerootRigidityConstituents.detuned_lattice_forbidden (a x y δ : ℝ) (k : ℤ) (ha : 2 / 3 ≤ a)
+  (hx : -1 / 24 < x ∧ x < 1 / 24) (hy : 7 / 24 < y ∧ y < 9 / 24) (hδ : |δ| ≤ 1 / 12) : y - x ≠ ↑k * a + δ
+'Bgs.RepeatedRerootRigidityConstituents.detuned_lattice_forbidden' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_EXIT=0

@@ -1,0 +1,57 @@
+Bgs.ReversibleMemorySparseFailureFinite.selectorExact (bs ss : List Bool) :
+  Bgs.ReversibleMemorySparseFailureFinite.selector bs ss = if ss = List.map (fun b => !b) bs then 1 else 0
+'Bgs.ReversibleMemorySparseFailureFinite.selectorExact' depends on axioms: [propext]
+Bgs.ReversibleMemorySparseFailureFinite.contourSlack (a : Rat) : 1 - a / 2 - (1 - a + a / 4 * (2 - a)) = a * a / 4
+'Bgs.ReversibleMemorySparseFailureFinite.contourSlack' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ReversibleMemorySparseFailureFinite.affineParseval (a b r : Rat) :
+  (a + r * b) * (a + r * b) + (a - r * b) * (a - r * b) = 2 * (a * a + r * r * b * b)
+'Bgs.ReversibleMemorySparseFailureFinite.affineParseval' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ReversibleMemorySparseFailureFinite.finiteTwoPointParseval (xs : List (Rat × Rat)) (r : Rat) :
+  (List.map (fun p => (p.fst + r * p.snd) * (p.fst + r * p.snd) + (p.fst - r * p.snd) * (p.fst - r * p.snd)) xs).sum =
+    2 * (List.map (fun p => p.fst * p.fst + r * r * p.snd * p.snd) xs).sum
+'Bgs.ReversibleMemorySparseFailureFinite.finiteTwoPointParseval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.ReversibleMemorySparseFailureFinite.weightedSumScale (a : Rat) (xs : List Rat) :
+  (List.map (fun x => a * x) xs).sum = a * xs.sum
+'Bgs.ReversibleMemorySparseFailureFinite.weightedSumScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ReversibleMemorySparseFailureFinite.subsetPartition (rs : List Rat) :
+  (Bgs.ReversibleMemorySparseFailureFinite.subsetWeights rs).sum = (List.map (fun r => 1 + r) rs).prod
+'Bgs.ReversibleMemorySparseFailureFinite.subsetPartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ReversibleMemorySparseFailureFinite.weightedSquareScale (a : Rat) (xs : List Rat) :
+  (List.map (fun z => z * z) (List.map (fun x => a * x) xs)).sum = a * a * (List.map (fun z => z * z) xs).sum
+'Bgs.ReversibleMemorySparseFailureFinite.weightedSquareScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ReversibleMemorySparseFailureFinite.subsetSquaredPartition (rs : List Rat) :
+  (List.map (fun r => r * r) (Bgs.ReversibleMemorySparseFailureFinite.subsetWeights rs)).sum =
+    (List.map (fun r => 1 + r * r) rs).prod
+'Bgs.ReversibleMemorySparseFailureFinite.subsetSquaredPartition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.ReversibleMemorySparseFailureFinite.lowCostCube (theta r : Rat) (h0 : 0 ≤ theta) (h : theta ≤ r) :
+  theta * theta * theta ≤ r * r * r
+'Bgs.ReversibleMemorySparseFailureFinite.lowCostCube' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MaximalZeroPrefixFourClockFinite.fourClockWindow (d : Nat) (hd : 4 ≤ d) :
+  4 * (2 * d + 2) < 5 * (2 * d + 1) ∧
+    5 * (2 * d + 1) < 4 * (3 * d) ∧ 4 * (3 * d + 3) < 7 * (2 * d + 1) ∧ 7 * (2 * d + 1) < 4 * (4 * d)
+'Bgs.MaximalZeroPrefixFourClockFinite.fourClockWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MaximalZeroPrefixFourClockFinite.sevenBoundary : 5 * 7 < 4 * 12 ∧ 4 * 12 < 7 * 7 ∧ 12 = 4 * 3
+'Bgs.MaximalZeroPrefixFourClockFinite.sevenBoundary' does not depend on any axioms
+Bgs.MaximalZeroPrefixFourClockFinite.innerCubic (x y l : Rat) :
+  x * l - x * x * l * y = l * x * (1 - x * y) ∧ l * l * x * y * y - l * l * y = -(l * l * y) * (1 - x * y)
+'Bgs.MaximalZeroPrefixFourClockFinite.innerCubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MaximalZeroPrefixFourClockFinite.pairedClockSquaring (u : Rat) :
+  (3 - 3 * u) ^ 2 + (3 + 3 * u) ^ 2 = 18 * (1 + u * u) ∧ (3 - u) ^ 2 + (3 + u) ^ 2 = 2 * (9 + u * u)
+'Bgs.MaximalZeroPrefixFourClockFinite.pairedClockSquaring' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MaximalZeroPrefixFourClockFinite.phaseSpeedNumerators (d a : Rat) :
+  (d + 1) * (1 - a) + d * (1 + a) = 2 * d + 1 - a ∧ (d + 1) * (1 + a) + d * (1 - a) = 2 * d + 1 + a
+'Bgs.MaximalZeroPrefixFourClockFinite.phaseSpeedNumerators' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MaximalZeroPrefixFourClockFinite.calibrationCutoffs :
+  3 * 8 * 7 ^ 2 * 8 ^ 2 > 8 * 9 ^ 4 ∧ 50 * 8 * 35 ^ 2 * 9 ^ 6 > 151 * 41 ^ 2 * 10 ^ 6 ∧ 151 > 3 * 50
+'Bgs.MaximalZeroPrefixFourClockFinite.calibrationCutoffs' does not depend on any axioms
+Bgs.MaximalZeroPrefixFourClockFinite.referenceBudget :
+  1 + 7 + 7 ^ 2 + 7 ^ 3 = 400 ∧ 2 * 3 ^ 3 + 3 * (2 * 3 * 8) = 3 * 66
+'Bgs.MaximalZeroPrefixFourClockFinite.referenceBudget' does not depend on any axioms
+Bgs.MaximalZeroPrefixFourClockFinite.uniformFloorPrices :
+  41 * (10 ^ 9 + 1) < 3 * 20 * 10 ^ 9 ∧
+    4 * 400 < 10 ^ 9 ∧ 49 * 50 * (132 * 1600 * 10 ^ 9 + 1600 ^ 2) < (10 ^ 9) ^ 2 ∧ 40 < 10 ^ 9 ∧ 100 * 160 < 10 ^ 9
+'Bgs.MaximalZeroPrefixFourClockFinite.uniformFloorPrices' does not depend on any axioms

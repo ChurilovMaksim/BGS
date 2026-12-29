@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle54/negative.py", line 26, in <module>
+    m={0,4}; demand(all((i+1)%5 not in m for i in m))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle54/negative.py", line 4, in demand
+    if not q: raise ArithmeticError('mutated claim contradicted: '+sys.argv[1])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: mutated claim contradicted: open_path_matching

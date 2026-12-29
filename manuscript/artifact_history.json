@@ -1,7 +1,7 @@
 {
   "schema": "bgs-manuscript-artifact-history-v1",
   "scope": "Historical exact PDF byte parts. Each immutable Git commit is reachable from the verified published editorial branch baseline. Historical source and artifact bytes remain in Git. Only redundant old active-tree copies may be removed; current snapshot remains separate. These are typesetting receipts, not proof certifications.",
-  "verified_public_branch_baseline": "b838d11915ed6c2d92fc0c8d3d80ee73780fe487",
+  "verified_public_branch_baseline": "a1a7604cb34291bbe0990b930e72b99a16790234",
   "snapshots": [
     {
       "label": "Reconciled historical audit",
@@ -944,6 +944,32 @@
           "path": "manuscript/artifacts/20261229_editorial_cycle47/BGS_unified.pdf.part03",
           "bytes": 6931947,
           "sha256": "e5892c72664fa1e4fa4b6cd5d4605b3dfe54b7d15310fb6b26aacd597b63d7b4"
+        }
+      ]
+    },
+    {
+      "label": "2026-12-29 editorial cycle52 (4396-page exact snapshot)",
+      "commit": "a1a7604cb34291bbe0990b930e72b99a16790234",
+      "tree": "d23c5f6e8d7032279c7694912145a91072a6be48",
+      "snapshot_receipt_sha256": "483a99592dd950090829bca987eb839f6d430fb1ca04ec8853b54e084e87b8b0",
+      "page_count": 4396,
+      "pdf_bytes": 25936977,
+      "pdf_sha256": "fe132a1184256ff1c5cd2c2e9bd09cf3331fb16ccc505d325a84b583ba6c6aeb",
+      "parts": [
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle52_synced/BGS_unified.pdf.part01",
+          "bytes": 9500000,
+          "sha256": "4260b043a3f7d6fc919f94b73bf0c8eb79c987942e61baf035f8e68897397c90"
+        },
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle52_synced/BGS_unified.pdf.part02",
+          "bytes": 9500000,
+          "sha256": "e64cf131c7014a13540a631756a1bc073aadd074ad0e36aa5f8ccdde619b7f4c"
+        },
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle52_synced/BGS_unified.pdf.part03",
+          "bytes": 6936977,
+          "sha256": "b924889b6ca0e620b8d7b8e009dbf89eea98aa7743c5b7e70f62fb7c6908013a"
         }
       ]
     }

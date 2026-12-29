@@ -1,0 +1,26 @@
+Bgs.NativeUnitaryPhaseCompletionFinite.frequency_range (L k j : Int) (hk : 1 ≤ k ∧ k ≤ L) (hj : 1 ≤ j ∧ j ≤ L) :
+  1 ≤ k + j ∧ k + j ≤ 2 * L ∧ -2 * L ≤ k - j ∧ k - j ≤ 2 * L ∧ (k - j = 0 ↔ k = j)
+'Bgs.NativeUnitaryPhaseCompletionFinite.frequency_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeUnitaryPhaseCompletionFinite.prefix_ball (r y remainder new : Rat) (hy : 2 * y ≤ r) (he : 2 * remainder ≤ r)
+  (hn : new ≤ y + remainder) : new ≤ r
+'Bgs.NativeUnitaryPhaseCompletionFinite.prefix_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeUnitaryPhaseCompletionFinite.phase_ball (N a residual out : Rat) (ha : a ≤ 2 * N) (hr : residual ≤ N)
+  (ho : out ≤ a + residual) : out ≤ 3 * N
+'Bgs.NativeUnitaryPhaseCompletionFinite.phase_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeUnitaryPhaseCompletionFinite.gap_positive (g t : Rat) (hg : 0 < g) (ht : 1 / 2 ≤ t) : 0 < g * t
+'Bgs.NativeUnitaryPhaseCompletionFinite.gap_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeUnitaryPhaseCompletionFinite.motif_excess : (41 + 1) / 2 - 1 = 20
+'Bgs.NativeUnitaryPhaseCompletionFinite.motif_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeAdjacentOffsetGapFinite.conjugatePower {G : Type} (mul : G → G → G) (one : G)
+  (assoc : ∀ (a b c : G), mul (mul a b) c = mul a (mul b c)) (units : ∀ (a : G), mul a one = a ∧ mul one a = a)
+  (z zi e : G) (leftInv : mul zi z = one) (rightInv : mul z zi = one) (m : Nat) :
+  Bgs.NativeAdjacentOffsetGapFinite.power mul one (mul (mul zi e) z) m =
+    mul (mul zi (Bgs.NativeAdjacentOffsetGapFinite.power mul one e m)) z
+'Bgs.NativeAdjacentOffsetGapFinite.conjugatePower' depends on axioms: [propext]
+Bgs.NativeAdjacentOffsetGapFinite.affineCancel (a b c t u : Int) : a * u + b * t - c * t - a * u + c * t - b * t = 0
+'Bgs.NativeAdjacentOffsetGapFinite.affineCancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeAdjacentOffsetGapFinite.adjacentSquared (x y : Int) : (x + y) ^ 2 ≤ 2 * x * x + 2 * y * y
+'Bgs.NativeAdjacentOffsetGapFinite.adjacentSquared' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeAdjacentOffsetGapFinite.lossBudget (a b c d : Int) :
+  a * a + b * b + c * c + (b + d) ^ 2 ≤ 3 * (a * a + b * b + c * c) + 2 * d * d
+'Bgs.NativeAdjacentOffsetGapFinite.lossBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
