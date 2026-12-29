@@ -90,7 +90,7 @@ and the full odd-block alternating sum $2b$ of the edge at the cut (TRACE-2071) 
  b|P(e^{ix})|=c_N\mathbb E(1+T^2)^{-N/2},\qquad
  c_N=\frac{((N-2)!!)^2}{(N-1)!}=\frac{\Gamma(N/2)}{\sqrt\pi\,\Gamma((N+1)/2)}.               \tag{10}
 \]
-For a self-contained verification of the divided-difference integral, its order-zero case is immediate. At order $n$, use the divided-difference recurrence with the first and last nodes and the common $n-1$ interior weights $u_ige0$, with $s=1-sum_i u_ige0$. The difference of the two order-$(n-1)$ integrands is
+For a self-contained verification of the divided-difference integral, its order-zero case is immediate. At order $n$, use the divided-difference recurrence with the first and last nodes and the common $n-1$ interior weights $u_i\ge0$, with $s=1-\sum_i u_i\ge0$. The difference of the two order-$(n-1)$ integrands is
 \[
  f^{(n-1)}(\textstyle\sum_i u_iX_i+sX_n)-f^{(n-1)}(\textstyle\sum_i u_iX_i+sX_0)
  =(X_n-X_0)\int_0^s f^{(n)}(\textstyle\sum_i u_iX_i+(s-v)X_0+vX_n)\,dv .
