@@ -21,3 +21,5 @@ For any N-level spectrum with unit void H tending to zero and liminf V_w positiv
 For odd N a 16-periodic Weyl multiplier yields an explicit polynomial error for the genuine ordinary two-return trace at s=Nτ. At the literal kick τ=10^(-80) the nine individual levels 41^49 through 41^57 satisfy the stated rigorous modulus intervals; at 41^51 the rotational unfolded transport from the bare spectrum exceeds 0.108, and exceeds 0.103 in the stated odd residue-class band. Not an asymptotic fixed-coupling Heisenberg-band law; earlier qualitative crossovers are credited.
 
 Five maintained notes are byte-identical to the checkpoint. The sixth removes one trailing ASCII space after a display; its original bytes are exactly reconstructible and authenticated in the packet test. No rendered text or formula changes.
+
+Local verification on the exact scientific tree: [33 structural gates](structural-gates.json), [three-pass strict full manuscript](strict-pdf.json) (5263 pages, no forbidden warnings), and [independent finite and Lean replay](finite_replay.json). Hosted checks remain mandatory.
