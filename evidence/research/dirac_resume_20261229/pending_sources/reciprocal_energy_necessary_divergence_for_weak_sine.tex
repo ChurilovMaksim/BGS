@@ -1,0 +1,57 @@
+% Complete mathematical source 609c61231cfd3be1407dd98e759b685daace0c88a67d7bffd2ca7683abebccf1
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+\subsection{Weak Sine-two necessarily escapes the reciprocal clock-energy scale}
+
+Let simple odd deterministic circular spectra have reciprocal edge energy $E_N$ from TRACE2243, with their actual counting configurations unfolded at a single uniform spatial origin. \textbf{If these point processes converge weakly (vague topology) to Sine$_2$ at intensity one, then necessarily $N^2 E_N\to\infty$.} More generally, a bounded subsequence of $N^2 E_N$ can have only stationary weak limits whose ordinary centered interval counts are tight uniformly in interval length, with a uniform fractional moment (and the stronger explicit Cauchy-smoothed bound below). This is a general implication for the unmarked process, not an actual native energy bound nor a converse.
+
+Suppose $N^2 E_N\le C$ along a subsequence. Write $q_r(z)=\prod_j(1-r e^{-it_j}z)$ and $f_r=1/q_r$. From the exact reciprocal identity (1), or (8) integrated with the same radial weight, one has
+\[
+ N^2 E_N=\frac4\pi\int_0^\infty a e^{-a}\|f_{e^{-a/N}}\|_{H^2}^2\,da .
+\]
+The norm integrand is nonincreasing in $a$ by its nonnegative squared-coefficient series. Hence for each fixed $a>0$, the norm at $r=e^{-a/N}$ is bounded by $(\pi C/4)/(\int_0^a u e^{-u}\,du)$, uniformly in $N$. Use the analytic logarithm $\log q_r$ normalized to zero at $z=0$. Its boundary real part $u$ and imaginary part $v$ have angular means zero. The negative part of $u$ is $\log_+|f_r|\le\frac12\log(1+|f_r|^2)$, so Jensen gives $\|u\|_1\le\log(1+\|f_r\|_{H^2}^2)$. This also records the quantitative dependence on the energy.
+
+For clarity the fractional bound on $v$ requires no external Hilbert transform estimate. Split $u=u^+-u^-$ and define holomorphic Herglotz functions $F_\pm$ on the disk with real parts the Poisson extensions of $u^\pm$ and imaginary parts zero at the center. Then $\log q_r=F_+-F_-$. Unless identically zero each $F_\pm$ has positive real part; for $0<\alpha<1$ its analytic fractional power satisfies $\Re F_\pm^\alpha\ge\cos(\pi\alpha/2)|F_\pm|^\alpha$. The mean-value identity on every internal circle gives $\int |F_\pm|^\alpha\le\sec(\pi\alpha/2)(\int u^\pm)^\alpha$ there, with normalized angular integration. Since $|\Im(F_+-F_-)|^\alpha\le|F_+|^\alpha+|F_-|^\alpha$, pass to the boundary using continuity of $\log q_r$ on the closed disk. Thus $v$ has a uniform angular fractional $\alpha$ moment, bounded in fact by a constant times $\|u\|_1^\alpha$.
+
+In unfolded coordinates $y_j=Nt_j/(2\pi)$, differentiate the analytic log along the real angular circle. With $P_r(t)=(1-r^2)/|1-r e^{it}|^2$,
+\begin{align*}
+ \frac{d}{dx}v\left(\frac{2\pi(X+x)}{N}\right)&=\pi(1-\rho_{N,a}(x)),\\
+ \rho_{N,a}(x)&=\frac1N\sum_j P_r\left(\frac{2\pi(X+x-y_j)}N\right).
+\end{align*}
+The first identity is the imaginary part of $-i r e^{it}/(1-r e^{it})$; its sign and the factor $\pi$ follow from $P_r(t)=1+2\Re(r e^{it}/(1-r e^{it}))$. The second is exactly the convolution of the periodized actual process with $K_a(x)=2a/(a^2+4\pi^2 x^2)$, whose Fourier transform in the $e^{-2\pi i\xi x}$ convention is $e^{-a|\xi|}$. Indeed periodization of $K_a$ with period $N$ has coefficients $N^{-1}e^{-a|m|/N}$, the displayed Poisson series divided by $N$. There is no random mark or choice of a moving origin besides the one uniform $X$. Integrating from $0$ to $L$, stationarity of $X$ and subadditivity of $\alpha$ powers give the exact finite bound
+\[
+ \mathbb E_X\left|\int_0^L(\rho_{N,a}(x)-1)\,dx\right|^\alpha
+ \le C_\alpha[\log(1+C_a N^2 E_N)]^\alpha. \tag{*}
+\]
+In particular this is uniform in $N,L$ on a bounded-energy subsequence. Inequality (*) is a direct finite deterministic unmarked bound, valid for every simple odd spectrum and every $L>0$; it may be inverted to force a quantitative reciprocal-energy lower bound from any observed large smoothed-count fractional moment.
+
+For each fixed $L$ this is the centered counting statistic of the continuous $L^1$ test $f_{L,a}={\bf1}_{[0,L]}*K_a$. Under a weak common-origin point-process limit the statistics converge in distribution if the limit has intensity at most one: compactly supported truncations follow by vague continuity, and expected absolute tails of the positive test are uniformly small by the exact unit intensity at each $N$. A limiting intensity $\le1$ follows by Fatou for positive compact tests and stationarity; in particular this holds for the Sine$_2$ limit. Portmanteau for the fractional moment yields the same bound uniformly over fixed $L$ in the limit. Consequently these smoothed centered counts cannot escape to infinity in probability as $L$ grows.
+
+There is also a sharper finite statement for the \textbf{ordinary unmarked interval count}, without assuming any moment bound on the actual local occupancy. Set $J_a=2K_a-K_{2a}$. The exact subtraction gives
+\[
+ J_a(x)=\frac{12a^3}{(a^2+4\pi^2 x^2)(4a^2+4\pi^2x^2)}\ge0.
+\]
+This kernel has mass one and first absolute moment $a\log(4)/\pi^2$, by elementary partial fractions after $t=4\pi^2 x^2$. Its centered count statistic is twice the Cauchy-smoothed statistic at $a$ minus the one at $2a$, so subadditivity of $\alpha$ powers and (*) bound its fractional moment by $C_\alpha[\log(1+C_a N^2 E_N)]^\alpha$ (enlarge the constants to cover both widths). The exact unit intensity at each $N$ gives
+\begin{align*}
+ \mathbb E_X\big|\#\Xi_N([0,L])-\Xi_N({\bf1}_{[0,L]}*J_a)\big|
+ &\le\|{\bf1}_{[0,L]}-{\bf1}_{[0,L]}*J_a\|_1\\
+ &\le2\int |x|J_a(x)\,dx=\frac{2a\log(4)}{\pi^2},
+\end{align*}
+because the symmetric difference of the interval and a translate has measure at most $2|x|$ (endpoints occur with zero probability under $X$). Jensen for the fractional power and the preceding centered statistic show for every fixed $a>0$, $0<\alpha<1$, simultaneously all $N,L>0$,
+\[
+ \mathbb E_X|\#\Xi_N([0,L])-L|^\alpha
+ \le C_\alpha[\log(1+C_a N^2 E_N)]^\alpha+C_\alpha a^\alpha. \tag{**}
+\]
+In particular take $a=1$. Bounded-scale reciprocal energy controls the ordinary count discrepancy uniformly over \textbf{all} interval lengths, even with no native bin bound. Every stationary common-origin weak point-process limit has no atom at either fixed endpoint, so its ordinary interval counts inherit (**) for each fixed $L$ by Portmanteau; the bound is independent of $L$. The resulting limit-side tightness is genuinely unmarked, not a smoothed test requiring a priori raw factorial uniform integrability.
+
+For Sine$_2$ this fails. The variance of its ordinary interval count is
+\[
+ 2\int_0^\infty\min(x,L)\left(\frac{\sin\pi x}{\pi x}\right)^2dx
+     =\frac1{\pi^2}\log L+O(1).
+\]
+The Fredholm determinant of the restricted sine projection factors as the generating function of independent Bernoulli variables with its eigenvalues as success probabilities (Soshnikov, \emph{Determinantal random point fields}, Russian Math. Surveys 55 (2000), \href{https://arxiv.org/pdf/math/0002099}{arXiv:math/0002099v4}, \S1 Theorem 2, formula (1.28), printed PDF p.~10; this is also the exact count input already used in \texttt{information\_rigidity.md}, TRACE1880). These are bounded summands with total variance diverging; the elementary triangular-array Lindeberg theorem gives a standard normal limit after centering and division by the standard deviation. Cauchy smoothing changes the centered count by a random variable of uniformly bounded variance: the difference test $g_L=f_{L,a}-{\bf1}_{[0,L]}$ is in $L^1\cap L^2$ with integral zero; the projection DPP variance is at most $\|g_L\|_2^2$ (from its correlation formula or the projection commutator). Parseval bounds this uniformly since
+\[
+ |\widehat g_L(\xi)|\le |e^{-a|\xi|}-1|\min\!\left(L,\frac1{\pi|\xi|}\right)
+     \le C\min(a,1/|\xi|).
+\]
+Thus the smoothed centered interval count has the same normal limit at the diverging standard deviation, and its distributions cannot be uniformly tight in $L$. This contradicts the fractional-moment bound. Every bounded-energy subsequence is excluded, proving the necessary divergence $N^2 E_N\to\infty$. No implication of raw factorial uniform integrability or of a particular divergence rate is asserted; in particular a bound $N^2 E_N\le C$ for the actual fixed map would rule out weak Sine$_2$, but has not been proved.
+\endgroup

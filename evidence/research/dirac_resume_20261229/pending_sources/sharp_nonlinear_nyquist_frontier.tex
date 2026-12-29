@@ -1,0 +1,59 @@
+\subsection{The sharp nonlinear canonical frontier at positive critical defect}
+Use the unmarked traces, critical defect $D_N$ and tents $V_N^{(k)}$ of the sharp folding theorem. For fixed $k\ge1$ put $n=2k+1$, $h_1=4\sin^2(\pi/(2n))$, and on $[0,h_1]$ set
+\[
+ f_k(h)=4\sin^2\!\left(n\arcsin(\sqrt{h}/2)\right).
+\]
+Let $\Phi_k$ be this initial branch continued by $4$ for $h\ge h_1$. There is a unique $h_c\in(0,h_1)$ for which $\Phi_k(h_c)-h_c\Phi_k'(h_c)=2$; put $d_k=h_c/4$. For $k=0$ use $\Phi_0(h)=\min(h,4)$ and $d_0=1$.
+
+\paragraph{Nonlinear extremal theorem.}
+For every sequence of circular $N$-point spectra with $D_N\to d<\infty$,
+\[
+ \limsup V_N^{(k)}\le16\max_{0\le t\le d}
+ \left[(1/4+t/2)\Phi_k\!\left(\frac d{1/4+t/2}\right)-t\right].
+\]
+In even dimensions this inequality holds finitely with $d=D_N$, without a limit. For $0\le d\le d_k$ the maximizer may be taken to be $t=0$, so that
+\[
+ \limsup V_N^{(k)}\le16\sin^2\!\left((2k+1)\arcsin\sqrt d\right).
+\]
+Every value of this positive-defect frontier is attained on $N=41^j$ by simple passive completions preserving the exact native determinant, eigenbasis and every complex short trace in a prescribed complete certified logarithmic prefix. In fact for each $0\le d\le1$ one such family attains this last trigonometric expression simultaneously for all fixed $k$, whether or not the expression is an upper envelope at that $k$. We do not assert sharpness above the stated branch.
+
+At the original $k=1$ the cutoff $d_1=h_c/4$ has $h_c$ the root of $h^3-3h^2+1=0$ in $(0,1)$, hence $d_1>1/8$. The exact extremal value is $16d(3-4d)^2$ there. A native plateau $V_N\to8/3$ would therefore require
+\[
+ \liminf D_N\ge\sin^2\!\left(\tfrac13\arcsin(1/\sqrt6)\right)
+     =0.0195215335\ldots .
+\]
+This is strictly larger than the linear bound $1/54$ and optimal from the two scalars, even under the protected short data. It does not evaluate the actual defect. The general upper bound is at most $16(1+d)$ on every bounded-defect sequence.
+
+\paragraph{Positive half-frame measure and odd dimensions.}
+Use integer intervals $J=[0,l)$, $I'=[l,N)$ with $l=\lfloor N/2\rfloor$, and $W_k=J\cup(kN+I')$. In the physical spectral basis let $\mathcal O$ remove the coordinate diagonal, $B=\mathcal O F(J)$, and $S$ denote conjugation by $\operatorname{diag}(e^{2\pi i l\theta_a})$. Set $\eta_{ab}=e^{2\pi il(\theta_a-\theta_b)}$ and form the same positive measure for all $k$:
+\[
+ \Lambda=\frac1N\sum_{a\ne b}|B_{ab}|^2\delta_{|1+\eta_{ab}|^2},
+ \qquad W=\Lambda([0,4]).
+\]
+Let $t$ be $1/N$ times the sum of $|g_{s-j}|^2$ over all ordered different chronological dates within either $J$ or $I'$. Then $0\le t\le D_N$ and
+\[
+ W=(l/N)(1-l/N)+\frac1N\sum_{s\ne j\in J}|g_{s-j}|^2\le1/4+t/2
+\]
+because $F(J)$ has diagonal $(l/N)I$, and the longer upper half contains at least as many occurrences of every within-block lag. The last inequality is equality for even dimensions.
+
+For $N=2l$, removing the coordinate diagonal from the full frame gives $(I+S)B$, and doing so from $F(W_k)$ gives $(I+S^{2k+1})B$. Their diagonals are the identity. Consequently, writing $t_r=\min(r/N,1-r/N)$,
+\begin{align*}
+ D_N&=\int h\,d\Lambda(h),\\
+ t+2\sum_{r=1}^{N-1}t_r |g_{kN+r}|^2
+  &=\int 4\sin^2\!\left(n\arcsin(\sqrt h/2)\right)\,d\Lambda(h).
+\end{align*}
+Indeed $|1+\eta^n|^2$ is the displayed function of $h=|1+\eta|^2$ for odd $n$, and the cross multiplicity is that of the previous sharp-fold theorem. In odd dimensions both identities have additive errors at most $C_k(\sqrt{D_N/N}+1/N)$. To see this, $I'$ is a translate of $J$ and one extra final date. Since $kN+l=(2k+1)l+k$, the two half-frame translates differ by shifting the $l$-date interval by $k$, leaving at most $2k$ unmatched rank-one terms of norm one. The final date costs at most one more; $\mathcal O$ contracts. The original sharp fold bounds the actual sparse defect norm by $(2k+1)\sqrt{ND_N}$, so difference of squares and division by $N$ give the claimed errors, also at $k=0$. No nonintegral angular gauge or replacement of the physical dimension has been used.
+
+\paragraph{The concave majorant.}
+Parametrize the first branch by $h=4\sin^2\theta$ with $0<\theta<\pi/(2n)$. Its derivative is $n\sin(2n\theta)/\sin(2\theta)$, strictly decreasing from $n^2$ to zero for $n>1$. The logarithmic derivative has sign given by $(2n\theta)\cot(2n\theta)-(2\theta)\cot(2\theta)<0$. At the first peak the value is $4$, and it is again $4$ at $h=4$ since $n$ is odd; the continuation by $4$ is therefore the least concave majorant on $[0,4]$. For $k=0$ the integrand is simply $h$. By the pointwise tent bound $w_k(k+r/N)\le32t_r$, the preceding identities and Jensen give
+\[
+ V_N^{(k)}/16\le W\Phi_k\!\left(\int h\,d\Lambda/W\right)-t
+\]
+up to the odd-dimension errors in the two identities. At finite $d>0$ the limiting $W$ is at least $d/4$ by support, so pass to a subsequence realizing the upper limit on which $W,t$ converge. At $d=0$ the sharp linear bound already suffices. Concavity and $\Phi_k(0)=0$ make $w\Phi_k(d/w)$ nondecreasing in $w$; substitute $W\le1/4+t/2$. This proves the general bound, including the zero even case by continuity. Since $\Phi_k\le4$, it also proves the stated large-$d$ ceiling.
+
+The intercept $\Phi_k(h)-h\Phi_k'(h)$ increases from zero to $4$ on the first branch because its derivative is $-h\Phi_k''(h)>0$. If $d\le h_c/4$, $x=d/(1/4+t/2)\le h_c$, and the derivative of the variational expression is $(\Phi_k(x)-x\Phi_k'(x))/2-1\le0$. Evaluating at $t=0$ proves the small-defect formula; for $k=0$ it also follows directly for $d\le1$. For $k=1$, the initial branch is $h(3-h)^2$ and the tangent condition becomes $3h^2-h^3=1$. The claimed canonical threshold follows by strict monotonicity on that branch and the identity $3\sin\theta-4\sin^3\theta=\sin(3\theta)$.
+
+\paragraph{Exact protected realizations on the odd tower.}
+In an even $M$-site bulk use the angles $x_b=2\pi b/M+(s/M)(-1)^b$ in radians, where $d=\sin^2(s/2)$ and $0\le s\le\pi$. At $d=1$ take $s\uparrow\pi$ strictly. For $s<\pi$ they are simple. By the $M/2$-fold rotation, the bulk power sums vanish away from multiples of $M/2$; at $(2k+1)M/2$ their $M$-normalized modulus is $|\sin((2k+1)s/2)|$, and at $M$ it is $|\cos s|$.
+For $N=41^j$ let the fixed certified logarithmic prefix $a\le J_0$ have $|g_a^{\rm native}|\le C N^{-\beta}$ with fixed $0<\beta\le1/2$. Set $r_0=41^{\lfloor(1-\beta/2)j\rfloor}$ and $M=2r_0(\lfloor N/(2r_0)\rfloor-1)$ for all large dimensions. Then $r=N-M\in[2r_0,4r_0)$ and $M/N\to1$. Keep the $M$ bulk phases, add an $r$-clock, and set the native determinant by a common rotation of size at most $\pi/N$. Both sets have exactly zero low traces up to $J_0<\min(r,M/2)$. The needed reservoir corrections are uniformly $O(N^{1-\beta}/r)=O(N^{-\beta/2})$. The exact sparse moment construction from the preceding sharp-fold theorem applies at arbitrary $r$: the mean-angle and normalized cosine/sine constraints have derivative $\operatorname{diag}(1,1/2,\ldots,1/2)$ and the fitted angles remain separated by $c/r$. Generic movement on the exact moment level set avoids collisions with the fixed bulk while preserving the sum of shifts and hence the determinant. Use the actual eigenbasis with the selected simple eigenvalues.
+The separated sampling estimate bounds the Euclidean norm of the entire $N$-normalized fitted reservoir on each $O_k(N)$ clock interval by $O_k(\sqrt{r/N})=o(1)$. The finite bulk energy there is bounded, because only $O_k(1)$ harmonics survive, so adding this reservoir does not change the limiting squared energies. In the critical prefix only $M/2$ and $M$ survive; their Fej\'er multipliers including both signs tend to $1$ and $0$, respectively. In the $k$th tent the sole possible bulk resonance is $(2k+1)M/2$; its weight tends to $16$. The bulk normalization contributes $(M/N)^2\to1$. This proves simultaneous attainment with the native data, without claiming that the comparison eigenvalues or the frontier value are those of the literal map.
