@@ -1,0 +1,6 @@
+# Independent review cycle 37
+The literal original fixed-pin complete raw squared-tent trace energy at the three finite levels n=30,31,32 has strict two-sided enclosures in native_raw/README.md, based on a full real paired gap-kernel remainder, primitive linear cancellation, and exact polynomial summation of retained positive bounds. Both directed arithmetic implementations plus normal/optimized and adverse controls agree. All clocks and ordered pairs enter the upper, not only a marked subset. This is finite only, not a BGS limit or a physical position-inverse result.
+
+TRACE1861–1864 and two companions: analytic independent scoped reviews and 335598 exact checks, independently rerun by the integrator with identical logs in normal/optimized Python. Existing 24 Lean constituents inspected, no new complete Lean claim for those four entries. The recovered TRACE1864 provenance remains distinct from an unrecovered historic digest. Registry, topic map, direct source hash reconciliation and manuscript references were checked without state promotion.
+
+The missing python-flint dependency in the earlier hosted computation is repaired by adding a version pin and reporting its actual distribution version, without changing any gate. The exact H7 helper regression passes locally; hosted CI on the integrated head remains mandatory.

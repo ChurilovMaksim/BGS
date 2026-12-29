@@ -32096,14 +32096,16 @@
         "evidence/research/native_finite_microscopic_through32/A2000_expected.json",
         "record/audits/legacy_batch69_20261227/trace10121018.md",
         "evidence/executions/20261227/legacy_batch69/replay_legacy_trace10121018_independent.txt",
-        "record/audits/editorial_review_cycle35_20261228/native_finite/README.md"
+        "record/audits/editorial_review_cycle35_20261228/native_finite/README.md",
+        "record/audits/editorial_review_cycle37_20261229/native_raw/README.md",
+        "record/audits/editorial_review_cycle37_20261229/native_raw/root-portability.md"
       ],
       "verifiers": [
         "computations/verification/replay_native_finite_microscopic_through32.py",
         "computations/verification/replay_native_finite_microscopic_A2000_appendix.py",
         "computations/verification/replay_legacy_trace10121018_independent.py"
       ],
-      "boundary": "At the literal original zero-character fixed strength tau=10^-80 and exactly N=41^30, 41^31, 41^32, ordered distinct actual eigenlabels with nonzero circular radian gap at most 0.1/N satisfy 6.1329N < E_0.1 < 7.598802N. Separately, with the original unweighted canonical squared tent and no contact-length cutoff, the selected signed sum with at least two returns and at least one actual nonzero near spectral contact of angular gap strictly below 10^6/N exceeds 1.20, 1.20, 0.62, respectively. Neither the sign at the tiny cutoff, monotonicity in the cutoff, n=33, a tower estimate, nor the BGS limit is proved. At the independently tested shorter radius 2000/N (and the same three dimensions, original tent, true near-word selection and absence of a contact-length cutoff), the signed selected multiple-return subtotal exceeds 0.61, 0.61, 0.03, respectively. This is a separate cutoff bound, not an interpolation or a monotonicity statement. Independent 2026-12-27 review: Finite actual microscopic tiny count and two distinct selected radii, certified A2000 lower bounds. Fresh refined tiny count/N intervals (6.82926,7.400000001), (6.82926,7.400001), (6.6105,7.416); complete raw V_N lower >21.74011,21.73752,21.45230, and selected nonlinear 10^6/N band >1.2235,1.2209,0.9356, respectively. All remain finite; no tiny signed or limit claim.",
+      "boundary": "At the literal original zero-character fixed strength tau=10^-80 and exactly N=41^30, 41^31, 41^32, ordered distinct actual eigenlabels with nonzero circular radian gap at most 0.1/N satisfy 6.1329N < E_0.1 < 7.598802N. Separately, with the original unweighted canonical squared tent and no contact-length cutoff, the selected signed sum with at least two returns and at least one actual nonzero near spectral contact of angular gap strictly below 10^6/N exceeds 1.20, 1.20, 0.62, respectively. Neither the sign at the tiny cutoff, monotonicity in the cutoff, n=33, a tower estimate, nor the BGS limit is proved. At the independently tested shorter radius 2000/N (and the same three dimensions, original tent, true near-word selection and absence of a contact-length cutoff), the signed selected multiple-return subtotal exceeds 0.61, 0.61, 0.03, respectively. This is a separate cutoff bound, not an interpolation or a monotonicity statement. Independent 2026-12-27 review: Finite actual microscopic tiny count and two distinct selected radii, certified A2000 lower bounds. Fresh refined tiny count/N intervals (6.82926,7.400000001), (6.82926,7.400001), (6.6105,7.416); complete raw V_N lower >21.74011,21.73752,21.45230, and selected nonlinear 10^6/N band >1.2235,1.2209,0.9356, respectively. All remain finite; no tiny signed or limit claim. Complete strict finite unmarked raw V_N enclosures at n30/31/32: (21.740141044801,21.740141045242), (21.740140428751,21.740175765459), (21.714780514765,24.844021283391); the upper includes all clocks and ordered pairs. Selected 10^6/N nonlinear lower >1.223559593077,1.223558977027,1.198199063041. Neither asymptotic nor physical inverse closure.",
       "state": "proved",
       "external_dependencies": [],
       "formalization": [],
@@ -32111,7 +32113,8 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "proof_dependencies": [
-        "mathematics/fixed-map/native_finite_transport_refinement_through32.md"
+        "mathematics/fixed-map/native_finite_transport_refinement_through32.md",
+        "mathematics/fixed-map/native_finite_raw_two_sided_through32.md"
       ]
     },
     {
@@ -32213,28 +32216,38 @@
       "source": "mathematics/fixed-map/balanced_scalar_finite_complete_first_return.md",
       "dependencies": [
         "BGS-FM-001",
-        "BGS-TRACE-807",
-        "BGS-TRACE-997",
         "BGS-TRACE-1005",
-        "BGS-TRACE-1013"
+        "BGS-TRACE-1013",
+        "BGS-TRACE-807",
+        "BGS-TRACE-813",
+        "BGS-TRACE-980",
+        "BGS-TRACE-997"
       ],
       "dependency_scope": "FM-001 fixes the literal map; TRACE-807 supplies the bare multiplicity profile and return-period arithmetic, TRACE-997 actual finite W1 transport and raw lower bounds, TRACE-1005 simple actual eigenphases and TRACE-1013 certified true near counts, true finite distant-angle control and the original tent norm. The trace compression, complex resolvent comparison and signed boundary plus disjoint radial bounds are checked in the source. TRACE-1016 is a sequencing anchor only; neither its asymptotic selected bound nor a proximity assertion outside n=30–32 is used.",
       "evidence": [
         "evidence/research/balanced_scalar_finite_complete_first_return/README.md",
         "evidence/research/balanced_scalar_finite_complete_first_return/expected.json",
         "record/audits/legacy_batch69_20261227/trace10121018.md",
-        "evidence/executions/20261227/legacy_batch69/replay_legacy_trace10121018_independent.txt"
+        "evidence/executions/20261227/legacy_batch69/replay_legacy_trace10121018_independent.txt",
+        "record/audits/editorial_review_cycle36_20261228/native_balanced/README.md",
+        "record/audits/editorial_review_cycle36_20261228/native_balanced/decimal-endpoint-correction.md",
+        "record/audits/editorial_review_cycle37_20261229/native_raw/README.md",
+        "record/audits/editorial_review_cycle37_20261229/native_raw/root-portability.md"
       ],
       "verifiers": [
         "computations/verification/replay_balanced_scalar_finite_complete_first_return.cjs",
         "computations/verification/replay_legacy_trace10121018_independent.py"
       ],
-      "boundary": "For the original fixed zero-character map at tau=10^-80 and exactly N=41^30,41^31,41^32, retain every angular contact and every positive contact length in the balanced scalar renewal of the actual paired eigenphase measure. On the original squared tent, the signed upper bounds for the complete first-return band are .00874,2.459,13.728, respectively; the first two are absolute bounds, and the separate absolute upper at n=32 is 14.57. The lower bounds for the complete multiple-return band are 21.718,19.265,7.4149. After subtracting the stationary-only nonlinear series, the true contacts-containing increment exceeds 19.638,17.185,5.3349. These are whole-contact, balanced scalar, finite statements, not bounds on any selected central angular mark, a primitive/physical position inverse, a later n or the canonical limit. Independent 2026-12-27 review: Finite original complete balanced first returns n30–32, separate signed and Poisson deficits.",
+      "boundary": "For the original fixed zero-character map at tau=10^-80 and exactly N=41^30,41^31,41^32, retain every angular contact and every positive contact length in the balanced scalar renewal of the actual paired eigenphase measure. On the original squared tent, the signed upper bounds for the complete first-return band are .00874,2.459,13.728, respectively; the first two are absolute bounds, and the separate absolute upper at n=32 is 14.57. The lower bounds for the complete multiple-return band are 21.718,19.265,7.4149. After subtracting the stationary-only nonlinear series, the true contacts-containing increment exceeds 19.638,17.185,5.3349. These are whole-contact, balanced scalar, finite statements, not bounds on any selected central angular mark, a primitive/physical position inverse, a later n or the canonical limit. Independent 2026-12-27 review: Finite original complete balanced first returns n30–32, separate signed and Poisson deficits. Fresh strict refined complete balanced scalar bounds: at n=30,31,32 respectively, first-return upper <1.773e-8, .001428822, 13.464143 (first two absolute; third signed, absolute <14.469093), complete nonlinear band >21.74010998, 21.73609117, 7.988157 and true-nonzero-contact increment >19.66010998, 19.65609117, 5.908157. Same literal pin, original squared tent, finite dimensions only; no physical position inverse or asymptotic conclusion. Using the complete finite raw refinement, complete balanced scalar nonlinear >21.7401410270,21.7387116067,8.2506375147 and true-nonzero-contact increments >19.6601410270,19.6587116067,6.1706375147. No limiting claim.",
       "state": "proved",
       "external_dependencies": [],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_finite_transport_refinement_through32.md",
+        "mathematics/fixed-map/native_finite_raw_two_sided_through32.md"
       ]
     },
     {
@@ -54274,7 +54287,10 @@
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/harmonic_mixed_words_verification.md",
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/audit_harmonic_mixed_words.md",
         "record/audits/legacy_batch109_20261228/trace18541862.md",
-        "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log"
+        "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log",
+        "record/audits/editorial_review_cycle36_20261228/fm1857_1860/RECEIPT.md",
+        "record/audits/editorial_review_cycle36_20261228/lean1857_1859/harmonic-observation-reverified-receipt.json",
+        "record/audits/editorial_review_cycle36_20261228/lean1857_1859/named_constituents.json"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_hard_monitor_harmonic_mixed_words.py"
@@ -54283,7 +54299,8 @@
       "state": "proved",
       "external_dependencies": [],
       "formalization": [
-        "formalization/Bgs/HardMonitorHarmonicMixedWordsFinite.lean"
+        "formalization/Bgs/HardMonitorHarmonicMixedWordsFinite.lean",
+        "formalization/Bgs/HarmonicObservation.lean"
       ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
@@ -54309,7 +54326,8 @@
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/audit_toeplitz_body_sharp_minimax.md",
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/operator_factorization_prior_and_finite_fixedpoint.md",
         "record/audits/legacy_batch109_20261228/trace18541862.md",
-        "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log"
+        "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log",
+        "record/audits/editorial_review_cycle36_20261228/fm1857_1860/RECEIPT.md"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_hard_monitor_toeplitz_body_minimax.py"
@@ -54342,7 +54360,10 @@
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/audit_all_horizon_pinned_independent.md",
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/audit_all_horizon_moment_resolution.md",
         "record/audits/legacy_batch109_20261228/trace18541862.md",
-        "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log"
+        "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log",
+        "record/audits/editorial_review_cycle36_20261228/fm1857_1860/RECEIPT.md",
+        "record/audits/editorial_review_cycle36_20261228/lean1857_1859/harmonic-observation-reverified-receipt.json",
+        "record/audits/editorial_review_cycle36_20261228/lean1857_1859/named_constituents.json"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_all_horizon_moment_resolution.py"
@@ -54353,7 +54374,8 @@
         "EXT-DR-2009"
       ],
       "formalization": [
-        "formalization/Bgs/HardMonitorAllHorizonFinite.lean"
+        "formalization/Bgs/HardMonitorAllHorizonFinite.lean",
+        "formalization/Bgs/HarmonicObservation.lean"
       ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
@@ -54376,7 +54398,8 @@
         "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/native_arithmetic_conditioning_finite_and_lean_receipt.txt",
         "record/audits/legacy_batch109_20261228/trace18541862.md",
         "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log",
-        "mathematics/fixed-map/native_growing_relation_width_and_carry_suppression.md"
+        "mathematics/fixed-map/native_growing_relation_width_and_carry_suppression.md",
+        "record/audits/editorial_review_cycle36_20261228/fm1857_1860/RECEIPT.md"
       ],
       "verifiers": [
         "computations/verification/verify_native_arithmetic_conditioning.py"
@@ -54411,7 +54434,9 @@
         "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/audit_late_native_scalar_carry_and_primitive_log.md",
         "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/native_mixed_and_signed_carry_finite_and_lean_receipt.txt",
         "record/audits/legacy_batch109_20261228/trace18541862.md",
-        "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log"
+        "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log",
+        "record/audits/editorial_review_cycle37_20261229/fm1861_1864/RECEIPT.md",
+        "record/audits/editorial_review_cycle37_20261229/fm1861_1864/root-normal.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_mixed_and_signed_carry.py"
@@ -54451,7 +54476,9 @@
         "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/native_dense_sphere_finite_and_lean_receipt.txt",
         "record/audits/legacy_batch109_20261228/trace18541862.md",
         "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log",
-        "mathematics/fixed-map/native_full_prefix_sparse_and_dense_sphere_cancellation.md"
+        "mathematics/fixed-map/native_full_prefix_sparse_and_dense_sphere_cancellation.md",
+        "record/audits/editorial_review_cycle37_20261229/fm1861_1864/RECEIPT.md",
+        "record/audits/editorial_review_cycle37_20261229/fm1861_1864/root-normal.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_mixed_and_signed_carry.py",
@@ -54496,7 +54523,9 @@
         "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/audit_clustered_carry_full_prefix_corollary.md",
         "record/audits/legacy_batch109_20261228/trace18631872.md",
         "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log",
-        "mathematics/fixed-map/clustered_carry_full_prefix_corollary.md"
+        "mathematics/fixed-map/clustered_carry_full_prefix_corollary.md",
+        "record/audits/editorial_review_cycle37_20261229/fm1861_1864/RECEIPT.md",
+        "record/audits/editorial_review_cycle37_20261229/fm1861_1864/root-normal.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_positive_density_clustered_carry.py",
@@ -54535,7 +54564,9 @@
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/follow-up/pinned/pinned-staircase-w6-final-evidence.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
         "record/audits/legacy_batch109_20261228/trace18631872.md",
-        "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log"
+        "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log",
+        "record/audits/editorial_review_cycle37_20261229/fm1861_1864/RECEIPT.md",
+        "record/audits/editorial_review_cycle37_20261229/fm1861_1864/root-normal.log"
       ],
       "verifiers": [
         "computations/verification/check_critical_prefix_transport.py"

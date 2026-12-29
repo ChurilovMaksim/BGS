@@ -1,0 +1,139 @@
+Bgs.HarmonicObservation.adjoint_contraction.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (D : E →ₗ[ℂ] E) (hD : ∀ (x : E), ‖D x‖ ≤ ‖x‖) (x : E) : ‖(LinearMap.adjoint D) x‖ ≤ ‖x‖
+'Bgs.HarmonicObservation.adjoint_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.HarmonicObservation.roundtrip_defect.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (D : E →ₗ[ℂ] E) (hD : ∀ (x : E), ‖D x‖ ≤ ‖x‖) (x : E) :
+  ‖x - (LinearMap.adjoint D) (D x)‖ ^ 2 ≤ ‖x‖ ^ 2 - ‖D x‖ ^ 2
+'Bgs.HarmonicObservation.roundtrip_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.HarmonicObservation.backward_step.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (D : E →ₗ[ℂ] E) (hD : ∀ (x : E), ‖D x‖ ≤ ‖x‖) (x y : E) (h : D x = y) (e : ℝ) (he : 0 ≤ e)
+  (hdrop : ‖x‖ ^ 2 - ‖y‖ ^ 2 ≤ e ^ 2) : ‖(LinearMap.adjoint D) y - x‖ ≤ e
+'Bgs.HarmonicObservation.backward_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.HarmonicObservation.displacement_bounds (w : List Bool) :
+  -↑w.length ≤ Bgs.HarmonicObservation.displacement w ∧ Bgs.HarmonicObservation.displacement w ≤ ↑w.length
+'Bgs.HarmonicObservation.displacement_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.HarmonicObservation.letter_contraction.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (D : E →ₗ[ℂ] E) (hD : ∀ (x : E), ‖D x‖ ≤ ‖x‖) (b : Bool) (x : E) :
+  ‖(Bgs.HarmonicObservation.letter D b) x‖ ≤ ‖x‖
+'Bgs.HarmonicObservation.letter_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.HarmonicObservation.word_tracking.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (D : E →ₗ[ℂ] E) (hD : ∀ (x : E), ‖D x‖ ≤ ‖x‖) (Y : ℤ → E) (p : ℕ) (e : ℝ) (he : 0 ≤ e)
+  (hf : ∀ (t : ℤ), -↑p ≤ t → t < ↑p → D (Y t) = Y (t + 1))
+  (hb : ∀ (t : ℤ), -↑p < t → t ≤ ↑p → ‖(LinearMap.adjoint D) (Y t) - Y (t - 1)‖ ≤ e) (w : List Bool)
+  (hw : w.length ≤ p) :
+  ‖(Bgs.HarmonicObservation.evaluateWord D w) (Y 0) - Y (Bgs.HarmonicObservation.displacement w)‖ ≤ ↑w.length * e
+'Bgs.HarmonicObservation.word_tracking' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.HarmonicObservation.equal_displacement_words.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (D : E →ₗ[ℂ] E) (hD : ∀ (x : E), ‖D x‖ ≤ ‖x‖) (Y : ℤ → E) (p : ℕ) (e : ℝ) (he : 0 ≤ e)
+  (hf : ∀ (t : ℤ), -↑p ≤ t → t < ↑p → D (Y t) = Y (t + 1))
+  (hb : ∀ (t : ℤ), -↑p < t → t ≤ ↑p → ‖(LinearMap.adjoint D) (Y t) - Y (t - 1)‖ ≤ e) (w v : List Bool)
+  (hw : w.length ≤ p) (hv : v.length ≤ p)
+  (hdisp : Bgs.HarmonicObservation.displacement w = Bgs.HarmonicObservation.displacement v) :
+  ‖(Bgs.HarmonicObservation.evaluateWord D w) (Y 0) - (Bgs.HarmonicObservation.evaluateWord D v) (Y 0)‖ ≤ 2 * ↑p * e
+'Bgs.HarmonicObservation.equal_displacement_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.HarmonicObservation.guarded_word_operator.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (D : E →ₗ[ℂ] E) (hD : ∀ (x : E), ‖D x‖ ≤ ‖x‖) {F : Type u_2} [NormedAddCommGroup F]
+  [InnerProductSpace ℂ F] (Y : ℤ → F →ₗ[ℂ] E) (p : ℕ) (e : ℝ) (he : 0 ≤ e)
+  (hf : ∀ (t : ℤ), -↑p ≤ t → t < ↑p → D ∘ₗ Y t = Y (t + 1))
+  (hdrop : ∀ (t : ℤ), -↑p ≤ t → t < ↑p → ∀ (x : F), ‖(Y t) x‖ ^ 2 - ‖(Y (t + 1)) x‖ ^ 2 ≤ e ^ 2 * ‖x‖ ^ 2)
+  (w v : List Bool) (hw : w.length ≤ p) (hv : v.length ≤ p)
+  (hdisp : Bgs.HarmonicObservation.displacement w = Bgs.HarmonicObservation.displacement v) (x : F) :
+  ‖(Bgs.HarmonicObservation.evaluateWord D w) ((Y 0) x) - (Bgs.HarmonicObservation.evaluateWord D v) ((Y 0) x)‖ ≤
+    2 * ↑p * e * ‖x‖
+'Bgs.HarmonicObservation.guarded_word_operator' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.HarmonicObservation.guarded_word_near_norm.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (D : E →ₗ[ℂ] E) (hD : ∀ (x : E), ‖D x‖ ≤ ‖x‖) (Y : ℤ → E) (p : ℕ) (e r : ℝ) (he : 0 ≤ e)
+  (_hr : 0 ≤ r) (hf : ∀ (t : ℤ), -↑p ≤ t → t < ↑p → D (Y t) = Y (t + 1))
+  (hb : ∀ (t : ℤ), -↑p < t → t ≤ ↑p → ‖(LinearMap.adjoint D) (Y t) - Y (t - 1)‖ ≤ e)
+  (hclock : ∀ (t : ℤ), -↑p ≤ t → t ≤ ↑p → |‖Y t‖ - ‖Y 0‖| ≤ r) (w : List Bool) (hw : w.length ≤ p) :
+  |‖(Bgs.HarmonicObservation.evaluateWord D w) (Y 0)‖ - ‖Y 0‖| ≤ ↑p * e + r
+'Bgs.HarmonicObservation.guarded_word_near_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.HarmonicObservation.compression_schwarz_gap.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F] [FiniteDimensional ℂ F]
+  (D : F →ₗ[ℂ] F) (Z : E →ₗ[ℂ] F) (hZ : LinearMap.adjoint Z ∘ₗ Z = 1) (B : E →ₗ[ℂ] E)
+  (hB : LinearMap.adjoint Z ∘ₗ D ∘ₗ Z = B) :
+  LinearMap.adjoint (D ∘ₗ Z) ∘ₗ D ∘ₗ Z - LinearMap.adjoint B * B =
+    LinearMap.adjoint (D ∘ₗ Z - Z ∘ₗ B) ∘ₗ (D ∘ₗ Z - Z ∘ₗ B)
+'Bgs.HarmonicObservation.compression_schwarz_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.HarmonicObservation.equality_forces_invariance.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F] [FiniteDimensional ℂ F]
+  (D : F →ₗ[ℂ] F) (Z : E →ₗ[ℂ] F) (hZ : LinearMap.adjoint Z ∘ₗ Z = 1) (B : E →ₗ[ℂ] E)
+  (hB : LinearMap.adjoint Z ∘ₗ D ∘ₗ Z = B) (hMix : LinearMap.adjoint (D ∘ₗ Z) ∘ₗ D ∘ₗ Z = LinearMap.adjoint B * B) :
+  D ∘ₗ Z = Z ∘ₗ B
+'Bgs.HarmonicObservation.equality_forces_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.HarmonicObservation.contraction_powers.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (D : E →ₗ[ℂ] E) (hD : ∀ (x : E), ‖D x‖ ≤ ‖x‖) (n : ℕ) (x : E) : ‖(D ^ n) x‖ ≤ ‖x‖
+'Bgs.HarmonicObservation.contraction_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.HarmonicObservation.defect_inner_telescope.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (D K : E →ₗ[ℂ] E) (hK : ∀ (x y : E), inner ℂ (K x) (K y) = inner ℂ x y - inner ℂ (D x) (D y)) (n : ℕ) (x y : E) :
+  ∑ j ∈ Finset.range n, inner ℂ (K ((D ^ j) x)) (K ((D ^ j) y)) = inner ℂ x y - inner ℂ ((D ^ n) x) ((D ^ n) y)
+'Bgs.HarmonicObservation.defect_inner_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.HarmonicObservation.observation_energy.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (D K : E →ₗ[ℂ] E) (hK : ∀ (x y : E), inner ℂ (K x) (K y) = inner ℂ x y - inner ℂ (D x) (D y)) (n : ℕ) (x : E) :
+  ∑ j ∈ Finset.range n, ‖K ((D ^ j) x)‖ ^ 2 = ‖x‖ ^ 2 - ‖(D ^ n) x‖ ^ 2
+'Bgs.HarmonicObservation.observation_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.HarmonicObservation.observation_energy_segment.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (D K : E →ₗ[ℂ] E) (hK : ∀ (x y : E), inner ℂ (K x) (K y) = inner ℂ x y - inner ℂ (D x) (D y)) (n s : ℕ) (x : E) :
+  ∑ j ∈ Finset.range s, ‖K ((D ^ (n + j)) x)‖ ^ 2 = ‖(D ^ n) x‖ ^ 2 - ‖(D ^ (n + s)) x‖ ^ 2
+'Bgs.HarmonicObservation.observation_energy_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.HarmonicObservation.finite_correlation_cauchy.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] {ι : Type u_2} [Fintype ι] (u v : ι → E) :
+  ‖∑ j, inner ℂ (u j) (v j)‖ ^ 2 ≤ (∑ j, ‖u j‖ ^ 2) * ∑ j, ‖v j‖ ^ 2
+'Bgs.HarmonicObservation.finite_correlation_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.HarmonicObservation.observation_offset_identity.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (D K : E →ₗ[ℂ] E) (hK : ∀ (x y : E), inner ℂ (K x) (K y) = inner ℂ x y - inner ℂ (D x) (D y)) (n s : ℕ) (x : E) :
+  inner ℂ x ((D ^ s) x) =
+    ∑ j ∈ Finset.range n, inner ℂ (K ((D ^ j) x)) (K ((D ^ (j + s)) x)) + inner ℂ ((D ^ n) x) ((D ^ (n + s)) x)
+'Bgs.HarmonicObservation.observation_offset_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.HarmonicObservation.late_moment_bound.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (D : E →ₗ[ℂ] E) (hD : ∀ (x : E), ‖D x‖ ≤ ‖x‖) (n s : ℕ) (hs : n ≤ s) (x : E) (e : ℝ) (hx : ‖x‖ = 1)
+  (hterm : ‖(D ^ n) x‖ ≤ e) : ‖inner ℂ x ((D ^ s) x)‖ ≤ e
+'Bgs.HarmonicObservation.late_moment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.HarmonicObservation.normalize_correlation (a : ℂ) (B : ℝ) (hB : 0 < B) (h1 : B ≤ 1) (ha : ‖a‖ ≤ B) :
+  ‖a / ↑B - a‖ ≤ 1 - B
+'Bgs.HarmonicObservation.normalize_correlation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.HarmonicObservation.finite_correlation_cauchy_range.{u_1} {E : Type u_1} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] (u v : ℕ → E) (s : ℕ) :
+  ‖∑ j ∈ Finset.range s, inner ℂ (u j) (v j)‖ ^ 2 ≤ (∑ j ∈ Finset.range s, ‖u j‖ ^ 2) * ∑ j ∈ Finset.range s, ‖v j‖ ^ 2
+'Bgs.HarmonicObservation.finite_correlation_cauchy_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.HarmonicObservation.finite_tail_bound.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (u v : ℕ → E) (s : ℕ) (e : ℝ) (he : 0 ≤ e) (hu : ∑ j ∈ Finset.range s, ‖u j‖ ^ 2 ≤ 1)
+  (hv : ∑ j ∈ Finset.range s, ‖v j‖ ^ 2 ≤ e ^ 2) : ‖∑ j ∈ Finset.range s, inner ℂ (u j) (v j)‖ ≤ e
+'Bgs.HarmonicObservation.finite_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.HarmonicObservation.normalized_observation_bound (moment a tail terminal : ℂ) (B e : ℝ) (_he : 0 ≤ e) (hB : 0 < B)
+  (hB1 : B ≤ 1) (hBmass : 1 - B ≤ e ^ 2) (ha : ‖a‖ ≤ B) (ht : ‖tail‖ ≤ e) (hend : ‖terminal‖ ≤ e ^ 2)
+  (hm : moment = a + tail + terminal) : ‖moment - a / ↑B‖ ≤ e + 2 * e ^ 2
+'Bgs.HarmonicObservation.normalized_observation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.HarmonicObservation.shifted_energy_le (f : ℕ → ℝ) (hf : ∀ (j : ℕ), 0 ≤ f j) (a b n : ℕ) (h : a + b ≤ n) :
+  ∑ j ∈ Finset.range b, f (a + j) ≤ ∑ j ∈ Finset.range n, f j
+'Bgs.HarmonicObservation.shifted_energy_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.HarmonicObservation.finite_correlation_budget.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (Y : ℕ → E) (n s : ℕ) (hs : s ≤ n) (B : ℝ) (hB : 0 ≤ B) (henergy : ∑ j ∈ Finset.range n, ‖Y j‖ ^ 2 ≤ B) :
+  ‖∑ j ∈ Finset.range (n - s), inner ℂ (Y j) (Y (j + s))‖ ≤ B
+'Bgs.HarmonicObservation.finite_correlation_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.HarmonicObservation.observation_coefficient_late_zero.{u_1} {E : Type u_1} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] (D K : E →ₗ[ℂ] E) (n s : ℕ) (x : E) (hs : n ≤ s) :
+  Bgs.HarmonicObservation.observationCoefficient D K n s x = 0
+'Bgs.HarmonicObservation.observation_coefficient_late_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.HarmonicObservation.observation_coefficient_zero_one.{u_1} {E : Type u_1} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] (D K : E →ₗ[ℂ] E) (hK : ∀ (x y : E), inner ℂ (K x) (K y) = inner ℂ x y - inner ℂ (D x) (D y))
+  (n : ℕ) (x : E) (hx : ‖x‖ = 1) (ht : ‖(D ^ n) x‖ < 1) : Bgs.HarmonicObservation.observationCoefficient D K n 0 x = 1
+'Bgs.HarmonicObservation.observation_coefficient_zero_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.HarmonicObservation.all_lag_observation_early.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (D K : E →ₗ[ℂ] E) (hD : ∀ (x : E), ‖D x‖ ≤ ‖x‖)
+  (hK : ∀ (x y : E), inner ℂ (K x) (K y) = inner ℂ x y - inner ℂ (D x) (D y)) (n s : ℕ) (hs : s ≤ n) (x : E)
+  (hx : ‖x‖ = 1) (e : ℝ) (he : 0 ≤ e) (he1 : e < 1) (hterm : ‖(D ^ n) x‖ ≤ e) :
+  ‖inner ℂ x ((D ^ s) x) - Bgs.HarmonicObservation.observationCoefficient D K n s x‖ ≤ e + 2 * e ^ 2
+'Bgs.HarmonicObservation.all_lag_observation_early' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.HarmonicObservation.all_lag_observation.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (D K : E →ₗ[ℂ] E) (hD : ∀ (x : E), ‖D x‖ ≤ ‖x‖)
+  (hK : ∀ (x y : E), inner ℂ (K x) (K y) = inner ℂ x y - inner ℂ (D x) (D y)) (n : ℕ) (x : E) (hx : ‖x‖ = 1) (e : ℝ)
+  (he : 0 ≤ e) (he1 : e < 1) (hterm : ‖(D ^ n) x‖ ≤ e) (s : ℕ) :
+  ‖inner ℂ x ((D ^ s) x) - Bgs.HarmonicObservation.observationCoefficient D K n s x‖ ≤ e + 2 * e ^ 2
+'Bgs.HarmonicObservation.all_lag_observation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.HarmonicObservation.observation_poly_expand.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (Y : ℕ → E) (n : ℕ) (z : ℂ) :
+  ↑(‖∑ j ∈ Finset.range n, z ^ j • Y j‖ ^ 2) =
+    ∑ i ∈ Finset.range n, ∑ j ∈ Finset.range n, star (z ^ i) * z ^ j * inner ℂ (Y i) (Y j)
+'Bgs.HarmonicObservation.observation_poly_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0

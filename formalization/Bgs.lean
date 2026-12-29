@@ -848,3 +848,5 @@ import Bgs.PrefixCauchy
 import Bgs.CharacterCutoff
 
 import Bgs.NativeDefectClock
+
+import Bgs.HarmonicObservation

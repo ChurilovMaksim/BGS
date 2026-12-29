@@ -1,0 +1,59 @@
+import Bgs.HarmonicObservation
+#check Bgs.HarmonicObservation.adjoint_contraction
+#print axioms Bgs.HarmonicObservation.adjoint_contraction
+#check Bgs.HarmonicObservation.roundtrip_defect
+#print axioms Bgs.HarmonicObservation.roundtrip_defect
+#check Bgs.HarmonicObservation.backward_step
+#print axioms Bgs.HarmonicObservation.backward_step
+#check Bgs.HarmonicObservation.displacement_bounds
+#print axioms Bgs.HarmonicObservation.displacement_bounds
+#check Bgs.HarmonicObservation.letter_contraction
+#print axioms Bgs.HarmonicObservation.letter_contraction
+#check Bgs.HarmonicObservation.word_tracking
+#print axioms Bgs.HarmonicObservation.word_tracking
+#check Bgs.HarmonicObservation.equal_displacement_words
+#print axioms Bgs.HarmonicObservation.equal_displacement_words
+#check Bgs.HarmonicObservation.guarded_word_operator
+#print axioms Bgs.HarmonicObservation.guarded_word_operator
+#check Bgs.HarmonicObservation.guarded_word_near_norm
+#print axioms Bgs.HarmonicObservation.guarded_word_near_norm
+#check Bgs.HarmonicObservation.compression_schwarz_gap
+#print axioms Bgs.HarmonicObservation.compression_schwarz_gap
+#check Bgs.HarmonicObservation.equality_forces_invariance
+#print axioms Bgs.HarmonicObservation.equality_forces_invariance
+#check Bgs.HarmonicObservation.contraction_powers
+#print axioms Bgs.HarmonicObservation.contraction_powers
+#check Bgs.HarmonicObservation.defect_inner_telescope
+#print axioms Bgs.HarmonicObservation.defect_inner_telescope
+#check Bgs.HarmonicObservation.observation_energy
+#print axioms Bgs.HarmonicObservation.observation_energy
+#check Bgs.HarmonicObservation.observation_energy_segment
+#print axioms Bgs.HarmonicObservation.observation_energy_segment
+#check Bgs.HarmonicObservation.finite_correlation_cauchy
+#print axioms Bgs.HarmonicObservation.finite_correlation_cauchy
+#check Bgs.HarmonicObservation.observation_offset_identity
+#print axioms Bgs.HarmonicObservation.observation_offset_identity
+#check Bgs.HarmonicObservation.late_moment_bound
+#print axioms Bgs.HarmonicObservation.late_moment_bound
+#check Bgs.HarmonicObservation.normalize_correlation
+#print axioms Bgs.HarmonicObservation.normalize_correlation
+#check Bgs.HarmonicObservation.finite_correlation_cauchy_range
+#print axioms Bgs.HarmonicObservation.finite_correlation_cauchy_range
+#check Bgs.HarmonicObservation.finite_tail_bound
+#print axioms Bgs.HarmonicObservation.finite_tail_bound
+#check Bgs.HarmonicObservation.normalized_observation_bound
+#print axioms Bgs.HarmonicObservation.normalized_observation_bound
+#check Bgs.HarmonicObservation.shifted_energy_le
+#print axioms Bgs.HarmonicObservation.shifted_energy_le
+#check Bgs.HarmonicObservation.finite_correlation_budget
+#print axioms Bgs.HarmonicObservation.finite_correlation_budget
+#check Bgs.HarmonicObservation.observation_coefficient_late_zero
+#print axioms Bgs.HarmonicObservation.observation_coefficient_late_zero
+#check Bgs.HarmonicObservation.observation_coefficient_zero_one
+#print axioms Bgs.HarmonicObservation.observation_coefficient_zero_one
+#check Bgs.HarmonicObservation.all_lag_observation_early
+#print axioms Bgs.HarmonicObservation.all_lag_observation_early
+#check Bgs.HarmonicObservation.all_lag_observation
+#print axioms Bgs.HarmonicObservation.all_lag_observation
+#check Bgs.HarmonicObservation.observation_poly_expand
+#print axioms Bgs.HarmonicObservation.observation_poly_expand
