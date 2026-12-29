@@ -1,0 +1,30 @@
+{
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "date": "2026-12-29",
+  "scope": "Independent scientific review of TRACE1883–1884 and all six direct companion sources on read-only review union; exact direct source snapshots, independent finite guards and original registered replays, fresh original finite Lean modules with imported named declarations. No new full native proof; nonnative comparisons and conditional asymptotic claims retained. Local sign clarification in 1883 plus editorial/technical wording repairs.",
+  "claims": [
+    {
+      "id": "BGS-TRACE-1883",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch112_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch112_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "lean_constituent": "formalization/Bgs/W6ClusterExtremalFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (pinned Lean 4.33.1; ordinary axioms; 12 named declarations across both IDs, no full proof)",
+      "scope": "1883: universal prefix upper scales; explicitly nonnative extremal rephasing construction and native real large-field/saturation scalar-product responses; no native pinned form factor or moment bound. Correct F to negative determinant log."
+    },
+    {
+      "id": "BGS-TRACE-1884",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch112_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch112_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "lean_constituent": "formalization/Bgs/NativeRankBudgetFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (pinned Lean 4.33.1; ordinary axioms; 12 named declarations across both IDs, no full proof)",
+      "scope": "1884: literal N=41^33 rank-budget count tests and exact N41 calibration; asymptotic divergence necessary only under weak Sine₂, exterior UI equivalence under annealed weak Sine₂, nonnative dense patch demonstrates insufficient UI; no native limit or actual asymptotic transport claim."
+    }
+  ]
+}

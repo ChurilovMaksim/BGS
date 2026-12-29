@@ -3,7 +3,7 @@
 **Registry:** BGS-TRACE-1884. Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-**Proposed TRACE-1884.** All one-body spectra use the same common uniform spatial origin and unfolded circumference \(N\). Results in Sections 1–3 are rigorously finite for the literal fixed-coupling, zero-characteristic \(U_N=e^{iN10^{-80}A_N}M_N\) at \(N=41^{33}\). Section 4 is an asymptotic **necessary condition**, not a proof or refutation of native weak Sine₂. The auxiliary perturbations include every Clark port, and are not promoted to the native model or assumed random.
+**Finite rank robustness and a conditional asymptotic transport criterion.** All one-body spectra use the same common uniform spatial origin and unfolded circumference \(N\). Results in Sections 1–3 are rigorously finite for the literal fixed-coupling, zero-characteristic \(U_N=e^{iN10^{-80}A_N}M_N\) at \(N=41^{33}\). Section 4 is an asymptotic **necessary condition**, not a proof or refutation of native weak Sine₂. The auxiliary perturbations include every Clark port, and are not promoted to the native model or assumed random.
 
 ## 1. General finite transport and rank-budget estimate
 
@@ -64,7 +64,7 @@ Apply (1)–(3) with exactly \(h=8\) and these fixed rationals. The following de
 
 In particular EVERY native rank-one Clark phase and EVERY choice of aperture has a bounded count-test discrepancy greater than .0845 from Sine₂. The same is true of its full annealed law under any phase/port distribution, however chosen. Even rank-three corrections cannot conceal the finite local discrepancy. This says considerably more than one mean energy or a particular exceptional phase, but does not extrapolate this finite result to larger levels.
 
-There is also a finite information-theoretic consequence. Observe \(m\) adjacent disjoint intervals of the specified length \(b\), with full integer counts. Each has the same marginal under the stationary mixture. The indicators of the challenged events \(C_b\ge k\) are increasing, so the Sine₂ continuum negative association (Lyons, arXiv:1406.2707, Theorem 3.7) and the relative entropy variational inequality give, for \(t>0\),
+There is also a finite information-theoretic consequence. Observe \(m\) adjacent disjoint intervals of the specified length \(b\), with \(mb\le N\) on the common circle, and retain their full integer counts. Each has the same marginal under the stationary mixture. The indicators of the challenged events \(C_b\ge k\) are increasing, so the Sine₂ continuum negative association (Lyons, arXiv:1406.2707, Theorem 3.7) and the relative entropy variational inequality give, for \(t>0\),
 \[
  D(P^c\|Q^c)\ge m\big[tP(C_b\ge k)-\log(1+(e^t-1)Q(C_b\ge k))\big].
 \]
@@ -76,7 +76,7 @@ For the fixed map at **every** \(N=41^n\) we use the exact bare reference spectr
 \[
  8\sum_{r=0}^j 41^{j-r}=\frac{41^{j+1}-1}5=L_j-\frac15
 \]
-off null endpoints, because all these periods divide the window length. Their complement's count \(K\) is nonnegative integer with mean \(1/5\), by intensity. All coarser clock teeth and the singleton lie on the grid of pitch \(D41^{j+1}\) and that entire grid is present. Hence \(K>0\) exactly on the event that the window meets that coarsest remaining grid, of probability \(1/41\). (The singleton is at the common phase.) Therefore
+off null endpoints, because all these periods divide the window length. Their complement's count \(K\) is nonnegative integer with mean \(1/5\), by intensity. All coarser clock teeth and the singleton lie on the grid of pitch \(D41^{j+1}\) and that entire grid is present. Hence \(K>0\) exactly on the event that the window meets that finest grid among the remaining coarser clocks, of probability \(1/41\). (The singleton is at the common phase.) Therefore
 \[
  \mathbb E|C_{M_N}(L_j)-L_j|
  =\mathbb E|K-1/5|=\frac{2}{5}\Pr(K=0)=\frac{16}{41}. \tag{4}

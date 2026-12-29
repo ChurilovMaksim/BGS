@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2505 maintained proof notes; 10 topic views; 2046 core claim IDs.**
+**2507 maintained proof notes; 10 topic views; 2046 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2303 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2305 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -819,6 +819,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A finite signed long-return diagnostic for the 41-dimensional map (BGS-TRACE-992)](../mathematics/fixed-map/native_finite_long_cut_certificates.md) | `BGS-TRACE-992` (proved) |
 | [Finite microscopic phase counts and a positive nonlinear band for the fixed map](../mathematics/fixed-map/native_finite_microscopic_count_and_selected_near_through32.md) | `BGS-TRACE-1013` (proved) |
 | [Actual finite nonlinear positive word subtotal at the fixed micro radius 2000/N](../mathematics/fixed-map/native_finite_microscopic_positive_A2000_appendix.md) | Consult proof and full ledger |
+| [Audited mixed-moment refinement of the complete finite native raw upper](../mathematics/fixed-map/native_finite_raw_mixed_upper_through32.md) | Consult proof and full ledger |
+| [An improved complete finite raw upper using the occupied bare comb](../mathematics/fixed-map/native_finite_raw_occupied_upper_through32.md) | Consult proof and full ledger |
 | [Complete finite unmarked raw trace-energy enclosure at the literal coupling](../mathematics/fixed-map/native_finite_raw_two_sided_through32.md) | Consult proof and full ledger |
 | [Native finite scalar erasure sign through level 29: proof and exact replay](../mathematics/fixed-map/native_finite_scalar_erasure_flux_through29.md) | `BGS-TRACE-980` (proved) |
 | [Refined finite native angular transport, positional mass and microscopic returns](../mathematics/fixed-map/native_finite_transport_refinement_through32.md) | Consult proof and full ledger |

@@ -3,7 +3,7 @@
 **Companion to BGS-TRACE-1883.** Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-Companion candidate to TRACE-1879; not part of the already reviewed SHA. The quantum propagator and its literal parameter never change. The auxiliary **counting field** can be subexponentially large. Use the exact physical orbit factor \(\mathcal F(iu,x)\), deterministic Gram \(\Sigma\), interval lengths \(L_j\), \(L(w)=\sum_j|w_j|L_j\), and smoothing \(a>0\) from TRACE-1879. The source of all information about the true W6 monodromies is the proved all-clock block/cubic bound of that theorem.
+Large real counting fields extend the finite factorial product of TRACE-1879. The quantum propagator and its literal parameter never change. The auxiliary **counting field** can be subexponentially large. Use the exact physical orbit factor \(\mathcal F(iu,x)\), deterministic Gram \(\Sigma\), interval lengths \(L_j\), \(L(w)=\sum_j|w_j|L_j\), and smoothing \(a>0\) from TRACE-1879. The source of all information about the true W6 monodromies is the proved all-clock block/cubic bound of that theorem.
 
 For a real coefficient vector \(w\) put \(w_\gamma=\sum_j w_j z_{j,\gamma}(x)\in\mathbb R\). For all real vectors and all \(a>0\), no ball restriction, the continuous imaginary-axis orbit logarithm
 \[

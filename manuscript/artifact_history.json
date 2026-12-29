@@ -1,7 +1,7 @@
 {
   "schema": "bgs-manuscript-artifact-history-v1",
   "scope": "Historical exact PDF byte parts. Each immutable Git commit is reachable from the verified published editorial branch baseline. Historical source and artifact bytes remain in Git. Only redundant old active-tree copies may be removed; current snapshot remains separate. These are typesetting receipts, not proof certifications.",
-  "verified_public_branch_baseline": "27919b4ea07c267ea9fa0769f28bd4d755da075c",
+  "verified_public_branch_baseline": "3cd1dc574c272d633672325b861fcd4fd0bcd2d7",
   "snapshots": [
     {
       "label": "Reconciled historical audit",
@@ -840,6 +840,32 @@
           "path": "manuscript/artifacts/20261228_editorial_cycle35_recovered/BGS_unified.pdf.part03",
           "bytes": 204268,
           "sha256": "23ad8a23bbf652002bfe8bcdfe824fff4148a8cff87236ac24976226b1a4d1d9"
+        }
+      ]
+    },
+    {
+      "label": "2026-12-29 exact current-main union editorial cycle38 (4394-page snapshot)",
+      "commit": "3cd1dc574c272d633672325b861fcd4fd0bcd2d7",
+      "tree": "7e1c79e4bd1e1015b09d603499bcb9c35cec0860",
+      "snapshot_receipt_sha256": "e40d4ede0bab9b32550016147931dbd68c35902740505f8b897ca7e763a32a2a",
+      "page_count": 4394,
+      "pdf_bytes": 25925951,
+      "pdf_sha256": "aa9775aede176d49a050dea4be5e706444c82f043273773d146b63bea07452c9",
+      "parts": [
+        {
+          "path": "manuscript/artifacts/20261229_editorial_union_cycle38/BGS_unified.pdf.part01",
+          "bytes": 9500000,
+          "sha256": "9afe4d71b55b958f423ed470f970d48576414b6c23c309af6f4101550c6e55b6"
+        },
+        {
+          "path": "manuscript/artifacts/20261229_editorial_union_cycle38/BGS_unified.pdf.part02",
+          "bytes": 9500000,
+          "sha256": "711054e264055f6802d9c02c2257d57f2446cd4d414098a0f732d72ec27fdeaa"
+        },
+        {
+          "path": "manuscript/artifacts/20261229_editorial_union_cycle38/BGS_unified.pdf.part03",
+          "bytes": 6925951,
+          "sha256": "1af993d1e87cc52fbab10bfdcbb665f632883edfaf822d874518f7fef63e67da"
         }
       ]
     }

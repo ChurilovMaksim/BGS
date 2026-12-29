@@ -3,7 +3,7 @@
 **Companion to BGS-TRACE-1877.** Independent scoped mathematical review and finite controls are separate. Mandatory integrated-head checks remain required.
 
 
-Conditional synthesis of the rank-one pin theorem and prospective information-rigidity TRACE-1880. Neither native information hypothesis is proved here.
+Conditional synthesis of the rank-one pin theorem and the information-rigidity implication in TRACE1880. Neither native information hypothesis is proved here.
 
 Under the random-aperture/common-pin hypotheses of the optional appendix (in particular, a fixed aperture is allowed), let \bar P^c_{N,a,L} be the count-word law for the full single-common-origin stationary phase/port mixture. Choose a_N dyadic tending to zero, L_N integral, R_N=a_NL_N→∞. If
 \[

@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "e19fd115cc98db752554764d19c36f20428e6936",
+  "source_blob_sha": "833268fff532e4d43e1221fb9154878ac2e1049b",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -42650,7 +42650,7 @@
       "title": "Finite actual microscopic gap counts and positive selected nonlinear returns at n=30–32",
       "state": "proved",
       "ledger_status": "PROVED FINITE TRUE TINY-GAP COUNT AND POSITIVE SELECTED NONLINEAR BOUND AT DISTINCT FIXED RADII; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
-      "boundary": "At the literal original zero-character fixed strength tau=10^-80 and exactly N=41^30, 41^31, 41^32, ordered distinct actual eigenlabels with nonzero circular radian gap at most 0.1/N satisfy 6.1329N < E_0.1 < 7.598802N. Separately, with the original unweighted canonical squared tent and no contact-length cutoff, the selected signed sum with at least two returns and at least one actual nonzero near spectral contact of angular gap strictly below 10^6/N exceeds 1.20, 1.20, 0.62, respectively. Neither the sign at the tiny cutoff, monotonicity in the cutoff, n=33, a tower estimate, nor the BGS limit is proved. At the independently tested shorter radius 2000/N (and the same three dimensions, original tent, true near-word selection and absence of a contact-length cutoff), the signed selected multiple-return subtotal exceeds 0.61, 0.61, 0.03, respectively. This is a separate cutoff bound, not an interpolation or a monotonicity statement. Independent 2026-12-27 review: Finite actual microscopic tiny count and two distinct selected radii, certified A2000 lower bounds. Fresh refined tiny count/N intervals (6.82926,7.400000001), (6.82926,7.400001), (6.6105,7.416); complete raw V_N lower >21.74011,21.73752,21.45230, and selected nonlinear 10^6/N band >1.2235,1.2209,0.9356, respectively. All remain finite; no tiny signed or limit claim. Complete strict finite unmarked raw V_N enclosures at n30/31/32: (21.740141044801,21.740141045242), (21.740140428751,21.740175765459), (21.714780514765,24.844021283391); the upper includes all clocks and ordered pairs. Selected 10^6/N nonlinear lower >1.223559593077,1.223558977027,1.198199063041. Neither asymptotic nor physical inverse closure.",
+      "boundary": "At the literal original zero-character fixed strength tau=10^-80 and exactly N=41^30, 41^31, 41^32, ordered distinct actual eigenlabels with nonzero circular radian gap at most 0.1/N satisfy 6.1329N < E_0.1 < 7.598802N. Separately, with the original unweighted canonical squared tent and no contact-length cutoff, the selected signed sum with at least two returns and at least one actual nonzero near spectral contact of angular gap strictly below 10^6/N exceeds 1.20, 1.20, 0.62, respectively. Neither the sign at the tiny cutoff, monotonicity in the cutoff, n=33, a tower estimate, nor the BGS limit is proved. At the independently tested shorter radius 2000/N (and the same three dimensions, original tent, true near-word selection and absence of a contact-length cutoff), the signed selected multiple-return subtotal exceeds 0.61, 0.61, 0.03, respectively. This is a separate cutoff bound, not an interpolation or a monotonicity statement. Independent 2026-12-27 review: Finite actual microscopic tiny count and two distinct selected radii, certified A2000 lower bounds. Fresh refined tiny count/N intervals (6.82926,7.400000001), (6.82926,7.400001), (6.6105,7.416); complete raw V_N lower >21.74011,21.73752,21.45230, and selected nonlinear 10^6/N band >1.2235,1.2209,0.9356, respectively. All remain finite; no tiny signed or limit claim. Complete strict finite unmarked raw V_N enclosures at n30/31/32: (21.740141044801,21.740141045242), (21.740140428751,21.740175765459), (21.714780514765,24.844021283391); the upper includes all clocks and ordered pairs. Selected 10^6/N nonlinear lower >1.223559593077,1.223558977027,1.198199063041. Neither asymptotic nor physical inverse closure. Complete unmarked raw upper strengthened at n30,31,32 to 21.740141044845,21.740143456586,21.950785225255, retaining earlier exact native all-layer lower; full pair/clock upper, finite only. Equal bare center omission is one-sided in the upper remainder, not an absolute or lower estimate. No asymptotic or physical-inverse assertion. Refined complete unmarked finite raw upper at n30,31,32: 21.740141044832,21.740142454080,21.864331842276. Previous all-layer lower unchanged. One-sided equal-center sign independently re-audited and prior rational/Arb upper freshly replayed; no absolute-remainder, n33 or limiting claim.",
       "evidence": [
         "evidence/research/native_finite_microscopic_through32/README.md",
         "evidence/research/native_finite_microscopic_through32/expected.json",
@@ -42659,7 +42659,11 @@
         "evidence/executions/20261227/legacy_batch69/replay_legacy_trace10121018_independent.txt",
         "record/audits/editorial_review_cycle35_20261228/native_finite/README.md",
         "record/audits/editorial_review_cycle37_20261229/native_raw/README.md",
-        "record/audits/editorial_review_cycle37_20261229/native_raw/root-portability.md"
+        "record/audits/editorial_review_cycle37_20261229/native_raw/root-portability.md",
+        "record/audits/editorial_review_cycle39_20261229/native_raw_upper/README.md",
+        "record/audits/editorial_review_cycle39_20261229/native_raw_upper/outputs/upper-controls.json",
+        "record/audits/editorial_review_cycle40_20261229/native_raw_mixed_upper/README.md",
+        "record/audits/editorial_review_cycle40_20261229/native_raw_mixed_upper/outputs/mixed-controls.json"
       ],
       "verifiers": [
         "computations/verification/replay_native_finite_microscopic_through32.py",
@@ -42668,7 +42672,7 @@
       ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 8,
+        "evidence": 12,
         "verifiers": 3,
         "formalization": 0
       },
@@ -70332,18 +70336,21 @@
         "record/audits/editorial_review_cycle33_20261228/fm1845_1848/RECEIPT.md",
         "record/audits/editorial_review_cycle33_20261228/fm1845_1848/root-normal.log",
         "record/audits/editorial_review_cycle38_20261229/native_prefix/README.md",
-        "record/audits/editorial_review_cycle38_20261229/native_prefix/outputs/prefix-controls.json"
+        "record/audits/editorial_review_cycle38_20261229/native_prefix/outputs/prefix-controls.json",
+        "record/audits/editorial_review_cycle39_20261229/lean1848/occupied-comb-receipt.json",
+        "record/audits/editorial_review_cycle39_20261229/lean1848/named_constituents.json"
       ],
       "verifiers": [
         "computations/verification/verify_native_endpoint_prefix.py"
       ],
       "formalization": [
-        "formalization/Bgs/ActualEndpointPrefixGuard.lean"
+        "formalization/Bgs/ActualEndpointPrefixGuard.lean",
+        "formalization/Bgs/OccupiedCombPrefix.lean"
       ],
       "receipt_counts": {
-        "evidence": 10,
+        "evidence": 12,
         "verifiers": 1,
-        "formalization": 1
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",
@@ -71116,18 +71123,21 @@
         "record/audits/legacy_batch109_20261228/trace18631872.md",
         "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log",
         "record/audits/editorial_review_cycle38_20261229/fm1865_1868/RECEIPT.md",
-        "record/audits/editorial_review_cycle38_20261229/fm1865_1868/root-normal.log"
+        "record/audits/editorial_review_cycle38_20261229/fm1865_1868/root-normal.log",
+        "record/audits/editorial_review_cycle40_20261229/lean1865_1868/winding-clark-receipt.json",
+        "record/audits/editorial_review_cycle40_20261229/lean1865_1868/named_constituents.json"
       ],
       "verifiers": [
         "computations/verification/check_winding_variance_interpolation.py"
       ],
       "formalization": [
-        "formalization/Bgs/WindingVarianceFinite.lean"
+        "formalization/Bgs/WindingVarianceFinite.lean",
+        "formalization/Bgs/WindingClarkConstituents.lean"
       ],
       "receipt_counts": {
-        "evidence": 10,
+        "evidence": 12,
         "verifiers": 1,
-        "formalization": 1
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",
@@ -71162,18 +71172,21 @@
         "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log",
         "record/audits/editorial_review_cycle21_20261228/independent_trace1866/review.md",
         "record/audits/editorial_review_cycle38_20261229/fm1865_1868/RECEIPT.md",
-        "record/audits/editorial_review_cycle38_20261229/fm1865_1868/root-normal.log"
+        "record/audits/editorial_review_cycle38_20261229/fm1865_1868/root-normal.log",
+        "record/audits/editorial_review_cycle40_20261229/lean1865_1868/winding-clark-receipt.json",
+        "record/audits/editorial_review_cycle40_20261229/lean1865_1868/named_constituents.json"
       ],
       "verifiers": [
         "computations/verification/check_bandlimited_winding_highpass.py"
       ],
       "formalization": [
-        "formalization/Bgs/BandlimitedWindingFinite.lean"
+        "formalization/Bgs/BandlimitedWindingFinite.lean",
+        "formalization/Bgs/WindingClarkConstituents.lean"
       ],
       "receipt_counts": {
-        "evidence": 12,
+        "evidence": 14,
         "verifiers": 1,
-        "formalization": 1
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",
@@ -71206,18 +71219,21 @@
         "record/audits/legacy_batch109_20261228/trace18631872.md",
         "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log",
         "record/audits/editorial_review_cycle38_20261229/fm1865_1868/RECEIPT.md",
-        "record/audits/editorial_review_cycle38_20261229/fm1865_1868/root-normal.log"
+        "record/audits/editorial_review_cycle38_20261229/fm1865_1868/root-normal.log",
+        "record/audits/editorial_review_cycle40_20261229/lean1865_1868/winding-clark-receipt.json",
+        "record/audits/editorial_review_cycle40_20261229/lean1865_1868/named_constituents.json"
       ],
       "verifiers": [
         "computations/verification/replay_counting_staircase.py"
       ],
       "formalization": [
-        "formalization/Bgs/CountingStaircaseGuard.lean"
+        "formalization/Bgs/CountingStaircaseGuard.lean",
+        "formalization/Bgs/WindingClarkConstituents.lean"
       ],
       "receipt_counts": {
-        "evidence": 10,
+        "evidence": 12,
         "verifiers": 1,
-        "formalization": 1
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",
@@ -71250,18 +71266,21 @@
         "record/audits/legacy_batch109_20261228/trace18631872.md",
         "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log",
         "record/audits/editorial_review_cycle38_20261229/fm1865_1868/RECEIPT.md",
-        "record/audits/editorial_review_cycle38_20261229/fm1865_1868/root-normal.log"
+        "record/audits/editorial_review_cycle38_20261229/fm1865_1868/root-normal.log",
+        "record/audits/editorial_review_cycle40_20261229/lean1865_1868/winding-clark-receipt.json",
+        "record/audits/editorial_review_cycle40_20261229/lean1865_1868/named_constituents.json"
       ],
       "verifiers": [
         "computations/verification/replay_primitive_log_clark.py"
       ],
       "formalization": [
-        "formalization/Bgs/PrimitiveLogMatchedGuard.lean"
+        "formalization/Bgs/PrimitiveLogMatchedGuard.lean",
+        "formalization/Bgs/WindingClarkConstituents.lean"
       ],
       "receipt_counts": {
-        "evidence": 10,
+        "evidence": 12,
         "verifiers": 1,
-        "formalization": 1
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",
@@ -71293,7 +71312,9 @@
         "evidence/research/hilbert_handoff_first_wave_20261228/fresh-supplements/1869/MANIFEST.json",
         "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
         "record/audits/legacy_batch109_20261228/trace18631872.md",
-        "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log"
+        "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log",
+        "record/audits/editorial_review_cycle39_20261229/fm1869_1872/RECEIPT.md",
+        "record/audits/editorial_review_cycle39_20261229/fm1869_1872/root-normal.log"
       ],
       "verifiers": [
         "computations/verification/check_regularized_clark_transfer.py"
@@ -71302,7 +71323,7 @@
         "formalization/Bgs/RegularizedClarkTransferFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 9,
+        "evidence": 11,
         "verifiers": 1,
         "formalization": 1
       },
@@ -71334,7 +71355,9 @@
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/audit_topological_entropy_clustered_winding.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
         "record/audits/legacy_batch109_20261228/trace18631872.md",
-        "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log"
+        "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log",
+        "record/audits/editorial_review_cycle39_20261229/fm1869_1872/RECEIPT.md",
+        "record/audits/editorial_review_cycle39_20261229/fm1869_1872/root-normal.log"
       ],
       "verifiers": [
         "computations/verification/check_native_topological_cluster_entropy.py"
@@ -71343,7 +71366,7 @@
         "formalization/Bgs/NativeTopologicalClusterFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 7,
+        "evidence": 9,
         "verifiers": 1,
         "formalization": 1
       },
@@ -71383,7 +71406,9 @@
         "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log",
         "mathematics/fixed-map/native_clean_type_sensitive_schur_alternate.md",
         "mathematics/fixed-map/native_clean_twenty_one_type_separated_schur.md",
-        "mathematics/fixed-map/native_clean_seven_power_contraction.md"
+        "mathematics/fixed-map/native_clean_seven_power_contraction.md",
+        "record/audits/editorial_review_cycle39_20261229/fm1869_1872/RECEIPT.md",
+        "record/audits/editorial_review_cycle39_20261229/fm1869_1872/root-normal.log"
       ],
       "verifiers": [
         "computations/verification/replay_clean_high_power.py",
@@ -71396,7 +71421,7 @@
         "formalization/Bgs/NativeCleanTwentyOneFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 15,
+        "evidence": 17,
         "verifiers": 3,
         "formalization": 3
       },
@@ -71431,7 +71456,9 @@
         "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
         "record/audits/legacy_batch109_20261228/trace18631872.md",
         "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log",
-        "mathematics/fixed-map/native_relative_alignment_multi_arc_quotient_entropy.md"
+        "mathematics/fixed-map/native_relative_alignment_multi_arc_quotient_entropy.md",
+        "record/audits/editorial_review_cycle39_20261229/fm1869_1872/RECEIPT.md",
+        "record/audits/editorial_review_cycle39_20261229/fm1869_1872/root-normal.log"
       ],
       "verifiers": [
         "computations/verification/check_whole_geometric_cluster_pairs.py",
@@ -71442,7 +71469,7 @@
         "formalization/Bgs/MultiArcQuotientFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 10,
+        "evidence": 12,
         "verifiers": 2,
         "formalization": 2
       },
@@ -71475,7 +71502,9 @@
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/folded_rank_pressure_adversarial_stdout.json",
         "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
         "record/audits/legacy_batch109_20261228/trace18761880.md",
-        "evidence/executions/20261228/legacy_batch109/trace1876-1880/logs/independent.log"
+        "evidence/executions/20261228/legacy_batch109/trace1876-1880/logs/independent.log",
+        "record/audits/editorial_review_cycle40_20261229/fm1876_1879/RECEIPT.md",
+        "record/audits/editorial_review_cycle40_20261229/fm1876_1879/root-normal.log"
       ],
       "verifiers": [
         "computations/verification/check_folded_support_rank_entropy.py"
@@ -71484,7 +71513,7 @@
         "formalization/Bgs/FoldedSupportRankEntropyFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 8,
+        "evidence": 10,
         "verifiers": 1,
         "formalization": 1
       },
@@ -71519,7 +71548,9 @@
         "evidence/executions/20261228/legacy_batch109/trace1876-1880/logs/independent.log",
         "mathematics/fixed-map/positive_canonical_pin.md",
         "mathematics/fixed-map/haar_port_appendix.md",
-        "mathematics/fixed-map/annealed_pair_bridge.md"
+        "mathematics/fixed-map/annealed_pair_bridge.md",
+        "record/audits/editorial_review_cycle40_20261229/fm1876_1879/RECEIPT.md",
+        "record/audits/editorial_review_cycle40_20261229/fm1876_1879/root-normal.log"
       ],
       "verifiers": [
         "computations/verification/rank_one_pin_control.py",
@@ -71530,7 +71561,7 @@
         "formalization/Bgs/PositiveCanonicalPinKernel.lean"
       ],
       "receipt_counts": {
-        "evidence": 10,
+        "evidence": 12,
         "verifiers": 2,
         "formalization": 2
       },
@@ -71564,7 +71595,9 @@
         "record/audits/legacy_batch109_20261228/trace18761880.md",
         "evidence/executions/20261228/legacy_batch109/trace1876-1880/logs/independent.log",
         "mathematics/fixed-map/native_rational_subtorus_envelope.md",
-        "mathematics/fixed-map/entropy_costed_toral_character_smoothing.md"
+        "mathematics/fixed-map/entropy_costed_toral_character_smoothing.md",
+        "record/audits/editorial_review_cycle40_20261229/fm1876_1879/RECEIPT.md",
+        "record/audits/editorial_review_cycle40_20261229/fm1876_1879/root-normal.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_product_centralizer.py"
@@ -71573,7 +71606,7 @@
         "formalization/Bgs/NativeProductCentralizerFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 9,
+        "evidence": 11,
         "verifiers": 1,
         "formalization": 1
       },
@@ -71604,7 +71637,9 @@
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/holonomy/audit_actual_w6_factorial_lattice.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
         "record/audits/legacy_batch109_20261228/trace18761880.md",
-        "evidence/executions/20261228/legacy_batch109/trace1876-1880/logs/independent.log"
+        "evidence/executions/20261228/legacy_batch109/trace1876-1880/logs/independent.log",
+        "record/audits/editorial_review_cycle40_20261229/fm1876_1879/RECEIPT.md",
+        "record/audits/editorial_review_cycle40_20261229/fm1876_1879/root-normal.log"
       ],
       "verifiers": [
         "computations/verification/verify_actual_w6_factorial_lattice.py",
@@ -71614,7 +71649,7 @@
         "formalization/Bgs/NativeW6FactorialLattice.lean"
       ],
       "receipt_counts": {
-        "evidence": 6,
+        "evidence": 8,
         "verifiers": 2,
         "formalization": 1
       },
@@ -71687,7 +71722,10 @@
         "evidence/research/hilbert_second_wave_20261228/originals/second-wave/carry/lean_stdout.txt",
         "evidence/research/hilbert_second_wave_20261228/originals/second-wave/carry/replay_stdout.json",
         "evidence/research/hilbert_second_wave_20261228/final-reviewed/1881-audit_common_calendar_plancherel.md",
-        "evidence/research/hilbert_second_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_second_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch110_20261229/review.md",
+        "record/audits/legacy_batch110_20261229/independent.log",
+        "record/audits/legacy_batch110_20261229/registered-1881.log"
       ],
       "verifiers": [
         "computations/verification/check_common_calendar_plancherel.py"
@@ -71696,7 +71734,7 @@
         "formalization/Bgs/CommonCalendarPlancherelFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 6,
+        "evidence": 9,
         "verifiers": 1,
         "formalization": 1
       },
@@ -71726,7 +71764,10 @@
         "evidence/research/hilbert_second_wave_20261228/originals/second-wave/holonomy/verified_receipt.txt",
         "evidence/research/hilbert_second_wave_20261228/final-reviewed/1882-audit_diffuse_linear_aperture_and_independent_clock_loss.md",
         "evidence/research/hilbert_second_wave_20261228/final-reviewed/1882-audit_relative_weak_mixing_equal_sum_joinings.md",
-        "evidence/research/hilbert_second_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_second_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch110_20261229/review.md",
+        "record/audits/legacy_batch110_20261229/independent.log",
+        "record/audits/legacy_batch110_20261229/registered-1882.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_relative_joining.py"
@@ -71735,7 +71776,7 @@
         "formalization/Bgs/NativeRelativeJoiningFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 6,
+        "evidence": 9,
         "verifiers": 1,
         "formalization": 1
       },
@@ -71767,7 +71808,11 @@
         "evidence/research/hilbert_second_wave_20261228/originals/second-wave/coherent/numerical_receipt.txt",
         "evidence/research/hilbert_second_wave_20261228/originals/coherent/saturation_front_receipt.txt",
         "evidence/research/hilbert_second_wave_20261228/final-reviewed/1883-audit_w6_saturation_extremal_information_barrier.md",
-        "evidence/research/hilbert_second_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_second_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch112_20261229/review.md",
+        "record/audits/legacy_batch112_20261229/review_receipt.json",
+        "record/audits/legacy_batch112_20261229/outputs/independent.log",
+        "record/audits/legacy_batch112_20261229/outputs/ImportCheck.log"
       ],
       "verifiers": [
         "computations/verification/verify_w6_cluster_extremal.py",
@@ -71777,7 +71822,7 @@
         "formalization/Bgs/W6ClusterExtremalFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 8,
+        "evidence": 12,
         "verifiers": 2,
         "formalization": 1
       },
@@ -71810,7 +71855,12 @@
         "evidence/research/hilbert_second_wave_20261228/originals/general/independent_single_exterior_audit.md",
         "evidence/research/hilbert_second_wave_20261228/final-reviewed/1884-independent_rank_audit.md",
         "evidence/research/hilbert_second_wave_20261228/final-reviewed/1884-ResonantBareCountFinite.lean",
-        "evidence/research/hilbert_second_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_second_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch112_20261229/review.md",
+        "record/audits/legacy_batch112_20261229/review_receipt.json",
+        "record/audits/legacy_batch112_20261229/outputs/independent.log",
+        "record/audits/legacy_batch112_20261229/outputs/ImportCheck.log",
+        "record/remaining_breakthrough_task_20261021.md"
       ],
       "verifiers": [
         "computations/verification/native_rank_budget.py",
@@ -71822,7 +71872,7 @@
         "formalization/Bgs/ResonantBareCountFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 9,
+        "evidence": 14,
         "verifiers": 3,
         "formalization": 2
       },

@@ -26,7 +26,7 @@ Write \(f(x)=\log p(a\cdot x)\) and \(A=L^r\). In an adapted diagonal norm the o
 \[
   \int\log p\,d\nu_a\le P_A(f)-h_\nu(A)=r[H-h_\nu(L)]=r\delta. \tag{4}
 \]
-Here the pressure equality follows with the stated reverse bound; \(h_\nu(L^r)=r h_\nu(L)\).
+The pressure upper bound suffices for (4); equality also follows from the stated reverse bound. In addition, \(h_\nu(L^r)=r h_\nu(L)\).
 
 For continuous real \(g\) on the circle, put \(\check K(s)=K(-s)\). Jensen gives \(\check K*g\le\log(\check K*e^g)\). The positive polynomial \(p=(\check K*e^g)/\int e^g\,dm_1\) has degree \(\le d\) and integral one. From (4),
 \[

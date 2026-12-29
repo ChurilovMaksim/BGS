@@ -3,7 +3,7 @@
 **Registry:** BGS-TRACE-1877. Independent scoped mathematical review and finite controls are separate. Mandatory integrated-head checks remain required.
 
 
-**Proposed BGS-TRACE-1877, conditional transfer and unconditional finite identities.**
+**Conditional transfer and unconditional finite identities.**
 Let U be an N-dimensional unitary, e a unit cyclic vector, P=ee*, A the compression of U to e-perp, and U_s=(I+(a-1)P)U, a=exp(2πis), s in R/Z. The port and U may change arbitrarily with N. At s=0 this is exactly U. For the actual tower of the fixed map the native sites e0,e1 are cyclic by TRACE-1115 as used in TRACE-1563/1564. The flat spectral seed is another admissible, but spectral-dependent, choice. The transfer uses the ONE-BODY circle and a single uniform **common** spatial origin, not adjoint eigenangles, independent origins, a varying Hamiltonian coupling, or Bloch boundary parameters.
 
 ## 1. Uniform rank-one pin theorem for the full process
@@ -18,7 +18,7 @@ For a nonnegative compactly supported C¹ function f, G_f(ξ)=exp(-∫f dξ), �
 \[
 |\mu_{N,s}(G_f)-\mu_{N,t}(G_f)|\le \ell d.
 \]
-Indeed use the same origin T at both phases. The exponential is 1-Lipschitz on nonnegative arguments. The integral over T of the sum of differences of periodic copies is bounded by the sum of |x'_j-x_j| times ||f'||₁, after dividing by N: ∫_R |f(u+D)-f(u)|du≤|D| ||f'||₁. This also covers f whose support exceeds N. A jump discontinuity is not used in this Lipschitz proof.
+Indeed use the same origin T at both phases. The exponential is 1-Lipschitz on nonnegative arguments. The integral over T of the sum of differences of periodic copies is bounded by the sum of the matching distances |x_j(t)-x_j(s)| times ||f'||₁, after dividing by N: ∫_R |f(u+D)-f(u)|du≤|D| ||f'||₁. This also covers f whose support exceeds N. A jump discontinuity is not used in this Lipschitz proof.
 
 **Ergodic extraction without moment assumptions.** Put c=ν(G_f), h(s)=μ_{N,s}(G_f)-c and M=sup_s |h(s)|≤1. On a phase arc about a maximizer of total length at least min(1,M/ℓ), |h|≥M/2; if ℓ=0 the bound is immediate. Therefore M³≤4 max(1,ℓ)∫h(s)² ds. For any L>0 set A_LG=L^{-1}∫₀ᴸ G(θ_t ξ)dt, with θ_t denoting translation. Stationarity and Jensen imply
 \[
@@ -43,7 +43,7 @@ Take the analytic logarithm normalized at zero. With b_{m,k}=[z^m]B(z)^k (zero w
 \frac{d_m(a)}{m}=\sum_{1\le k\le m}\frac{a^k b_{m,k}}{k},\qquad
 \sum_{m\ge1}\frac{d_m(a)\overline{d_m(b)}}{m^2}=\sum_{k\ge1}\frac{(a\bar b)^k}{k^2}.\tag{3}
 \]
-Indeed finite partial sums in k converge in H² by orthogonality and ∑k^{-2}<∞, while the power series on each compact subdisk is -log(1-aB). Formula (3) follows by Parseval. The diagonal is exactly π²/6 for every pin; for δ=arg(a/b) in [0,2π], subtracting the two pins gives ∑_{m≥1}|Tr U_s^m−Tr U_t^m|²/m²=δ(2π−δ)/2, by the elementary Fourier series for the periodic quadratic. No finite band is replaced by this full sum.
+Indeed finite partial sums in k converge in H² by orthogonality and ∑k^{-2}<∞, while the power series on each compact subdisk is -log(1-aB). Formula (3) follows by Parseval. The diagonal is exactly π²/6 for the full coefficient sum at every pin; for δ=arg(a/b) in [0,2π], subtracting the two pins gives ∑_{m≥1}|Tr U_s^m−Tr U_t^m|²/m²=δ(2π−δ)/2, by the elementary Fourier series for the periodic quadratic. No finite band is replaced by this full sum.
 
 For any finite K≥1, define P_{m,K}(a)=Tr A^m +m∑_{k≤min(m,K)} a^k b_{m,k}/k. The literal weight is w(t)=16(1−4|t−3/2|)_+². Put V_N(a)=∑_{m≥1}w(m/N)|Tr U_s^m|²/N², and V_{N,K}(a) the same sum using P_{m,K}. Then uniformly over U,N,s,
 \[
@@ -71,7 +71,7 @@ There is one shared uniform u for ALL endpoints, not independent rounding. The i
 \]
 An image of length at least one covers the entire circle, and endpoints of the arcs have zero Haar measure. If (6) tends to the Sine₂ gap determinant det(I−1_J K 1_J) on L²(J) for all these J, the annealed full law tends to Sine₂ and hence every pin tends to Sine₂.
 
-For completeness, tightness follows from unit intensity. Every subsequential law η is stationary with expected counting measure bounded by Lebesgue measure (apply lower semicontinuity to nonnegative compact continuous tests and truncate the random variable). In particular there are almost surely no atoms on a prescribed rational endpoint. All the indicated void probabilities therefore pass to this subsequential limit (integer counts, boundary null). On any finite dyadic partition of a bounded window, avoidance of all subunions, by finite inclusion-exclusion, determines the joint law of occupied cells. Place a single atom at each occupied cell's midpoint. Finer dyadic approximations converge locally to the **simple support** of every locally finite point measure, not necessarily to its original multiplicities; this follows from separation of the finitely many distinct atoms on each compact window. The simple-support law of η thus equals Sine₂, which is simple and already has expected measure equal to Lebesgue measure. The excess multiplicity is a nonnegative measure of zero expected mass on each bounded window, hence vanishes almost surely. Therefore η is Sine₂. The unit-intensity comparison is essential: avoidance in isolation is blind to multiplicities. This criterion does not reduce to single-interval gap probabilities.
+For completeness, tightness follows from unit intensity. Every subsequential law η is stationary with expected counting measure bounded by Lebesgue measure (apply lower semicontinuity to nonnegative compact continuous tests and truncate the random variable). In particular there are almost surely no atoms on a prescribed rational endpoint. All the indicated void probabilities therefore pass to this subsequential limit (integer counts, boundary null). On any finite dyadic partition of a bounded window, avoidance of all subunions, by finite inclusion-exclusion, determines the joint law of occupied cells. Place a single atom at each occupied cell's midpoint. Finer dyadic approximations converge locally to the **simple support** of every locally finite point measure, not necessarily to its original multiplicities; this follows from separation of the finitely many distinct atoms on each compact window. The simple-support law of η thus equals that of Sine₂, which is simple and already has expected measure equal to Lebesgue measure. The excess multiplicity is a nonnegative measure of zero expected mass on each bounded window, hence vanishes almost surely. Therefore η is Sine₂. The unit-intensity comparison is essential: avoidance in isolation is blind to multiplicities. This criterion does not reduce to single-interval gap probabilities.
 
 ## 4. Falsification: matching the annealed 8/3 can coexist with pinned 0
 

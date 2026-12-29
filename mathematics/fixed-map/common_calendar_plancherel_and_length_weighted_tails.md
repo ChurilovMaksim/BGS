@@ -3,7 +3,7 @@
 **Registry:** BGS-TRACE-1881. Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-Prospective TRACE1881; actual original fixed deterministic model, \(N=41^n\), \(\tau=10^{-80}\), \(L=\left(\begin{smallmatrix}3&-4\\-2&3\end{smallmatrix}\right)\), \(\lambda=3+2\sqrt2\), \(H=\log\lambda\), \(b=13\log10\). All amplitudes and signs below are the original physical ones, not a resampled phase model. This improves the after-root-sum absolute bound and controls high-active-fraction long-run **pattern** sums; it does not estimate the no-long-blank complement, \(V_N\), or BGS.
+Consider the original fixed deterministic model, \(N=41^n\), \(\tau=10^{-80}\), \(L=\left(\begin{smallmatrix}3&-4\\-2&3\end{smallmatrix}\right)\), \(\lambda=3+2\sqrt2\), \(H=\log\lambda\), \(b=13\log10\). All amplitudes and signs below are the original physical ones, not a resampled phase model. This improves the after-root-sum absolute bound and controls high-active-fraction long-run **pattern** sums; it does not estimate the no-long-blank complement, \(V_N\), or BGS.
 
 ## 1. Exact objects and imported norm inputs
 

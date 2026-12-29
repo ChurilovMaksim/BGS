@@ -1,0 +1,159 @@
+{
+  "status": "passed",
+  "optimization_mode": 0,
+  "wrapper_sha256": "a637c8d2cbeaac0bb1e652543b3e5ad70987ff8d70fcacc213bf3742a9c1c421",
+  "calls": [
+    {
+      "family": "author",
+      "case": null,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/tmp/bgs-current-union/computations/verification/fractional_hamming/author_checks.py",
+        "--output",
+        "/tmp/bgs_fractional_hamming_ro_uybek/author.json"
+      ],
+      "external_output": true,
+      "timeout_seconds": 340
+    },
+    {
+      "family": "synthesis",
+      "case": null,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/tmp/bgs-current-union/computations/verification/fractional_hamming/synthesis_checks.py",
+        "--output",
+        "/tmp/bgs_fractional_hamming_ro_uybek/synthesis.json"
+      ],
+      "external_output": true,
+      "timeout_seconds": 340
+    },
+    {
+      "family": "independent",
+      "case": "full_end_2_1",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/tmp/bgs-current-union/computations/verification/fractional_hamming/case_runner.py",
+        "--case",
+        "full_end_2_1",
+        "--output",
+        "/tmp/bgs_fractional_hamming_yd3zubkl/independent.json"
+      ],
+      "external_output": true,
+      "timeout_seconds": 340
+    },
+    {
+      "family": "independent",
+      "case": "full_end_2_2",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/tmp/bgs-current-union/computations/verification/fractional_hamming/case_runner.py",
+        "--case",
+        "full_end_2_2",
+        "--output",
+        "/tmp/bgs_fractional_hamming_o20a72k6/independent.json"
+      ],
+      "external_output": true,
+      "timeout_seconds": 340
+    },
+    {
+      "family": "independent",
+      "case": "full_end_2_3",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/tmp/bgs-current-union/computations/verification/fractional_hamming/case_runner.py",
+        "--case",
+        "full_end_2_3",
+        "--output",
+        "/tmp/bgs_fractional_hamming_78kl9ijs/independent.json"
+      ],
+      "external_output": true,
+      "timeout_seconds": 340
+    },
+    {
+      "family": "independent",
+      "case": "full_end_3_2",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/tmp/bgs-current-union/computations/verification/fractional_hamming/case_runner.py",
+        "--case",
+        "full_end_3_2",
+        "--output",
+        "/tmp/bgs_fractional_hamming_fw1zk979/independent.json"
+      ],
+      "external_output": true,
+      "timeout_seconds": 340
+    },
+    {
+      "family": "independent",
+      "case": "top_gram",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/tmp/bgs-current-union/computations/verification/fractional_hamming/case_runner.py",
+        "--case",
+        "top_gram",
+        "--output",
+        "/tmp/bgs_fractional_hamming_bm260gbx/independent.json"
+      ],
+      "external_output": true,
+      "timeout_seconds": 340
+    },
+    {
+      "family": "independent",
+      "case": "torus",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/tmp/bgs-current-union/computations/verification/fractional_hamming/case_runner.py",
+        "--case",
+        "torus",
+        "--output",
+        "/tmp/bgs_fractional_hamming_hfaoxkas/independent.json"
+      ],
+      "external_output": true,
+      "timeout_seconds": 340
+    },
+    {
+      "family": "independent",
+      "case": "network",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/tmp/bgs-current-union/computations/verification/fractional_hamming/case_runner.py",
+        "--case",
+        "network",
+        "--output",
+        "/tmp/bgs_fractional_hamming_gyw6yvc4/independent.json"
+      ],
+      "external_output": true,
+      "timeout_seconds": 340
+    },
+    {
+      "family": "independent",
+      "case": "offcharge_bound",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/tmp/bgs-current-union/computations/verification/fractional_hamming/case_runner.py",
+        "--case",
+        "offcharge_bound",
+        "--output",
+        "/tmp/bgs_fractional_hamming_idswofnj/independent.json"
+      ],
+      "external_output": true,
+      "timeout_seconds": 340
+    }
+  ],
+  "silent_import_and_no_argument_main": true,
+  "temporary_outputs_removed_on_success_and_failure": true,
+  "scientific_corruption_rejected": true,
+  "all_nine_current_entries_covered": true,
+  "repository_unchanged": true,
+  "scope": "Routing and read-only behavior tested with subprocess fixture outputs; no repeat of expensive mathematics. Actual adapter results are separately pinned in the six-run manifest."
+}

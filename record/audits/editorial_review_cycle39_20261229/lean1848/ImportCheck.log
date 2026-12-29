@@ -1,0 +1,65 @@
+Bgs.OccupiedCombPrefix.abel_identity (d f : ℕ → ℝ) (m : ℕ) :
+  ∑ i ∈ Finset.range (m + 1), d i * f i =
+    (∑ i ∈ Finset.range (m + 1), d i) * f m +
+      ∑ i ∈ Finset.range m, (∑ j ∈ Finset.range (i + 1), d j) * (f i - f (i + 1))
+'Bgs.OccupiedCombPrefix.abel_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.OccupiedCombPrefix.abel_occupancy (d f : ℕ → ℝ) (m : ℕ) (ρ B : ℝ)
+  (hprefix : ∀ i ≤ m, ∑ j ∈ Finset.range (i + 1), d j ≤ ρ * (↑i + 1) + B) (hf : 0 ≤ f m)
+  (hmono : ∀ i < m, f (i + 1) ≤ f i) :
+  ∑ i ∈ Finset.range (m + 1), d i * f i ≤ ρ * ∑ i ∈ Finset.range (m + 1), f i + B * f 0
+'Bgs.OccupiedCombPrefix.abel_occupancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.OccupiedCombPrefix.reciprocal_shift (j : ℕ) (c : ℝ) (_hc : 0 ≤ c) (hc' : c ≤ 1 / 4) :
+  0 < ↑j + 1 - c ∧ 1 / (↑j + 1 - c) ≤ 4 / 3 * (1 / (↑j + 1))
+'Bgs.OccupiedCombPrefix.reciprocal_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.OccupiedCombPrefix.reciprocal_shift_mono (j : ℕ) (c : ℝ) (hc' : c ≤ 1 / 4) :
+  1 / (↑(j + 1) + 1 - c) ≤ 1 / (↑j + 1 - c)
+'Bgs.OccupiedCombPrefix.reciprocal_shift_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.OccupiedCombPrefix.harmonic_occupancy (d : ℕ → ℝ) (m : ℕ) (ρ B c H : ℝ) (hρ : 0 ≤ ρ) (hB : 0 ≤ B) (hc : 0 ≤ c)
+  (hc' : c ≤ 1 / 4) (hprefix : ∀ i ≤ m, ∑ j ∈ Finset.range (i + 1), d j ≤ ρ * (↑i + 1) + B)
+  (hH : ∑ j ∈ Finset.range (m + 1), 1 / (↑j + 1) ≤ H) :
+  ∑ j ∈ Finset.range (m + 1), d j * (1 / (↑j + 1 - c)) ≤ 4 / 3 * (ρ * H + B)
+'Bgs.OccupiedCombPrefix.harmonic_occupancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.OccupiedCombPrefix.harmonic_occupancy_unshifted (d : ℕ → ℝ) (m : ℕ) (ρ B H : ℝ) (hρ : 0 ≤ ρ)
+  (hprefix : ∀ i ≤ m, ∑ j ∈ Finset.range (i + 1), d j ≤ ρ * (↑i + 1) + B)
+  (hH : ∑ j ∈ Finset.range (m + 1), 1 / (↑j + 1) ≤ H) : ∑ j ∈ Finset.range (m + 1), d j * (1 / (↑j + 1)) ≤ ρ * H + B
+'Bgs.OccupiedCombPrefix.harmonic_occupancy_unshifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.OccupiedCombPrefix.hybrid_small (h : ℝ) (h0 : 0 ≤ h) (hh : h ≤ 25 / 2) :
+  Bgs.OccupiedCombPrefix.hybrid h = 40 * h ^ 2
+'Bgs.OccupiedCombPrefix.hybrid_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.OccupiedCombPrefix.hybrid_large (h : ℝ) (hh : 25 / 2 ≤ h) : Bgs.OccupiedCombPrefix.hybrid h = 500 * h
+'Bgs.OccupiedCombPrefix.hybrid_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.OccupiedCombPrefix.hybrid_nonneg (h : ℝ) (h0 : 0 ≤ h) : 0 ≤ Bgs.OccupiedCombPrefix.hybrid h
+'Bgs.OccupiedCombPrefix.hybrid_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.OccupiedCombPrefix.hybrid_monotone (x y : ℝ) (hx : 0 ≤ x) (hxy : x ≤ y) :
+  Bgs.OccupiedCombPrefix.hybrid x ≤ Bgs.OccupiedCombPrefix.hybrid y
+'Bgs.OccupiedCombPrefix.hybrid_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.OccupiedCombPrefix.hybrid_one_sided (x y : ℝ) (hx : 0 ≤ x) (hxy : x ≤ y) :
+  Bgs.OccupiedCombPrefix.hybrid y - Bgs.OccupiedCombPrefix.hybrid x ≤ 1000 * (y - x)
+'Bgs.OccupiedCombPrefix.hybrid_one_sided' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.OccupiedCombPrefix.hybrid_lipschitz (x y : ℝ) (hx : 0 ≤ x) (hy : 0 ≤ y) :
+  |Bgs.OccupiedCombPrefix.hybrid x - Bgs.OccupiedCombPrefix.hybrid y| ≤ 1000 * |x - y|
+'Bgs.OccupiedCombPrefix.hybrid_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.OccupiedCombPrefix.hybrid_two_legs (u v : ℝ) :
+  Bgs.OccupiedCombPrefix.hybrid (2 * |u + v|) ≤ 2000 * |u| + 160 * v ^ 2
+'Bgs.OccupiedCombPrefix.hybrid_two_legs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.OccupiedCombPrefix.hybrid_row_from_branches (R h H : ℝ) (hh : 0 ≤ h) (hH : 25 / 2 ≤ H)
+  (hquad : h ≤ H → R ≤ 40 * h ^ 2) (hlin : R ≤ 500 * h) : R ≤ Bgs.OccupiedCombPrefix.hybrid h
+'Bgs.OccupiedCombPrefix.hybrid_row_from_branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.OccupiedCombPrefix.ordered_pair_restore.{u_1} {ι : Type u_1} (S : Finset ι) (R C : ι → ι → ℝ)
+  (h : ∀ a ∈ S, ∀ b ∈ S, R a b = C a b + C b a) : ∑ a ∈ S, ∑ b ∈ S, R a b = 2 * ∑ a ∈ S, ∑ b ∈ S, C a b
+'Bgs.OccupiedCombPrefix.ordered_pair_restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.OccupiedCombPrefix.normalized_remainder.{u_1} {ι : Type u_1} (S : Finset ι) (R C : ι → ι → ℝ) (u v : ι → ℝ)
+  (N U V : ℝ) (hN : 0 < N) (hpart : ∀ a ∈ S, ∀ b ∈ S, R a b = C a b + C b a)
+  (hrow : ∀ a ∈ S, |∑ b ∈ S, C a b| ≤ Bgs.OccupiedCombPrefix.hybrid (2 * |u a + v a|)) (hU : (∑ a ∈ S, |u a|) / N ≤ U)
+  (hV : (∑ a ∈ S, v a ^ 2) / N ≤ V) : |(∑ a ∈ S, ∑ b ∈ S, R a b) / N| ≤ 8 * (500 * U + 40 * V)
+'Bgs.OccupiedCombPrefix.normalized_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.OccupiedCombPrefix.literal_row_constants (H B p : ℝ) (_hH : 0 ≤ H) (_hB : 0 ≤ B) (hH' : H ≤ 129) (hB' : B ≤ 257)
+  (hp : 31 / 10 ≤ p) :
+  16 / 1000 * B + p / (4 * (2 * p * (41 / 5))) * (4 / 3) * (41 / 5 * H + B) < 40 ∧
+    2 * H / p + (2 * p * (41 / 5) / p + B) / 4 + 4 * p / (2 * p * (41 / 5)) * (41 / 5 * H + B) < 500 ∧
+      25 / 2 < 2 * p * (41 / 5) / 4
+'Bgs.OccupiedCombPrefix.literal_row_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.OccupiedCombPrefix.near_row_budget (h H M : ℝ) (hh : 0 ≤ h) (_hH : 0 ≤ H) (hM : 0 ≤ M) (p : ℝ) (hp : 0 < p) :
+  (h / p + M) * min (h / 4) (2 * H) ≤ (2 * H / p + M / 4) * h
+'Bgs.OccupiedCombPrefix.near_row_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0

@@ -1,0 +1,176 @@
+Bgs.WindingClarkConstituents.cyclic_telescope (f : ℕ → ℝ) (n : ℕ) : ∑ j ∈ Finset.range n, (f (j + 1) - f j) = f n - f 0
+'Bgs.WindingClarkConstituents.cyclic_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.staircase_graph_primitive (a b : ℕ → ℝ) (G : ℝ → ℝ) (n : ℕ) (h : a n = a 0) :
+  ∑ j ∈ Finset.range n, (G (b j) - G (a (j + 1))) = ∑ j ∈ Finset.range n, (G (b j) - G (a j))
+'Bgs.WindingClarkConstituents.staircase_graph_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.staircase_actual_segments (n : ℕ) (x : ℕ → ℝ) (c : ℝ) (hper : x n = x 0 + ↑n)
+  (hsort : ∀ j < n, x j ≤ x (j + 1)) :
+  have a := fun j => ↑j - x j - c;
+  have b := fun j => ↑j + 1 - x j - c;
+  a n = a 0 ∧ ∀ j < n, b j - a j = 1 ∧ b j - a (j + 1) = x (j + 1) - x j ∧ a (j + 1) ≤ b j
+'Bgs.WindingClarkConstituents.staircase_actual_segments' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.staircase_actual_graph (n : ℕ) (x : ℕ → ℝ) (c : ℝ) (G : ℝ → ℝ) (hper : x n = x 0 + ↑n) :
+  ∑ j ∈ Finset.range n, (G (↑j + 1 - x j - c) - G (↑(j + 1) - x (j + 1) - c)) =
+    ∑ j ∈ Finset.range n, (G (↑j + 1 - x j - c) - G (↑j - x j - c))
+'Bgs.WindingClarkConstituents.staircase_actual_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.midpoint_sum (n : ℕ) : ∑ j ∈ Finset.range n, (↑j + 1 / 2) = ↑n ^ 2 / 2
+'Bgs.WindingClarkConstituents.midpoint_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.centeredOffset_sum (n : ℕ) (x : ℕ → ℝ) (hn : 0 < n) :
+  ∑ j ∈ Finset.range n, Bgs.WindingClarkConstituents.centeredOffset n x j = 0
+'Bgs.WindingClarkConstituents.centeredOffset_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.jump_second (d : ℝ) : ((d + 1 / 2) ^ 3 - (d - 1 / 2) ^ 3) / 3 = d ^ 2 + 1 / 12
+'Bgs.WindingClarkConstituents.jump_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.jump_first (d : ℝ) : ((d + 1 / 2) ^ 2 - (d - 1 / 2) ^ 2) / 2 = d
+'Bgs.WindingClarkConstituents.jump_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.staircase_centered_first (n : ℕ) (x : ℕ → ℝ) (hn : 0 < n) (hper : x n = x 0 + ↑n) :
+  ∑ j ∈ Finset.range n,
+      ((↑j + 1 - x j - Bgs.WindingClarkConstituents.staircaseCenter n x) ^ 2 -
+          (↑(j + 1) - x (j + 1) - Bgs.WindingClarkConstituents.staircaseCenter n x) ^ 2) /
+        2 =
+    0
+'Bgs.WindingClarkConstituents.staircase_centered_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.staircase_centered_second (n : ℕ) (x : ℕ → ℝ) (hn : 0 < n) (hper : x n = x 0 + ↑n) :
+  (∑ j ∈ Finset.range n,
+        ((↑j + 1 - x j - Bgs.WindingClarkConstituents.staircaseCenter n x) ^ 3 -
+            (↑(j + 1) - x (j + 1) - Bgs.WindingClarkConstituents.staircaseCenter n x) ^ 3) /
+          3) /
+      ↑n =
+    (∑ j ∈ Finset.range n, Bgs.WindingClarkConstituents.centeredOffset n x j ^ 2) / ↑n + 1 / 12
+'Bgs.WindingClarkConstituents.staircase_centered_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.centered_clock_rigidity (n : ℕ) (x : ℕ → ℝ)
+  (h : ∑ j ∈ Finset.range n, Bgs.WindingClarkConstituents.centeredOffset n x j ^ 2 = 0) (j : ℕ) :
+  j < n → x j = ↑j + 1 / 2 - Bgs.WindingClarkConstituents.staircaseCenter n x
+'Bgs.WindingClarkConstituents.centered_clock_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.log_tangent (s u : ℝ) (hs : 0 ≤ s) (hu : 0 ≤ u) :
+  Real.log (2 + s) ≤ Real.log (2 + u) + s / (2 + u) - u / (2 + u)
+'Bgs.WindingClarkConstituents.log_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.rms_first (n : ℕ) (s : ℕ → ℝ) (u : ℝ) (hu : 0 ≤ u) (hs : ∀ j ∈ Finset.range n, 0 ≤ s j)
+  (hS : ∑ j ∈ Finset.range n, s j ^ 2 ≤ ↑n * u ^ 2) : ∑ j ∈ Finset.range n, s j ≤ ↑n * u
+'Bgs.WindingClarkConstituents.rms_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.finite_winding_interpolation (n : ℕ) (s : ℕ → ℝ) (u : ℝ) (hu : 0 ≤ u)
+  (hs : ∀ j ∈ Finset.range n, 0 ≤ s j) (hS : ∑ j ∈ Finset.range n, s j ^ 2 ≤ ↑n * u ^ 2) :
+  ∑ j ∈ Finset.range n, min (s j ^ 2) (s j * (1 + Real.log (2 + s j))) ≤
+    min (↑n * u ^ 2) (↑n * u * (2 + Real.log (2 + u)))
+'Bgs.WindingClarkConstituents.finite_winding_interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.inverse_clock_moment.{u_1} {ι : Type u_1} (S : Finset ι) (s d : ι → ℝ) (c C T : ℝ)
+  (hc : 0 < c) (hs : ∀ j ∈ S, 0 ≤ s j) (hd : ∀ j ∈ S, c * s j ≤ |d j|) (hT : ∑ j ∈ S, d j ^ 2 ≤ C * T) :
+  ∑ j ∈ S, s j ^ 2 ≤ C * T / c ^ 2
+'Bgs.WindingClarkConstituents.inverse_clock_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.positive_bandlimited_density.{u_1} {ι : Type u_1} (S : Finset ι) (p χ : ι → ℂ) (N c : ℝ)
+  (hN : 0 < N) (_hc : 0 < c) (hχ : ∀ i ∈ S, ‖χ i‖ ≤ 1) (hcap : 2 * ∑ i ∈ S, ‖p i‖ ≤ (1 - c) * N) :
+  c ≤ 1 + 2 / N * (∑ i ∈ S, p i * χ i).re ∧ 1 + 2 / N * (∑ i ∈ S, p i * χ i).re ≤ 2 - c
+'Bgs.WindingClarkConstituents.positive_bandlimited_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.inverse_branch_mean (q : ℕ) (hq : 0 < q) (v : ℝ) :
+  (∑ j ∈ Finset.range q, ((↑j + v) / ↑q - 1 / 2)) / ↑q = (v - 1 / 2) / ↑q
+'Bgs.WindingClarkConstituents.inverse_branch_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.inverse_branch_product (q : ℕ) (hq : 0 < q) (v : ℝ) :
+  (∑ j ∈ Finset.range q, ((↑j + v) / ↑q - 1 / 2) * (v - 1 / 2)) / ↑q = (v - 1 / 2) ^ 2 / ↑q
+'Bgs.WindingClarkConstituents.inverse_branch_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.covariance_primitive (q : ℕ) :
+  (1 ^ 3 / 3 - 1 ^ 2 / 2 + 1 / 4 - (0 ^ 3 / 3 - 0 ^ 2 / 2 + 0 / 4)) / ↑q = 1 / (12 * ↑q)
+'Bgs.WindingClarkConstituents.covariance_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.reverse_lag_sum (n : ℕ) (r : ℝ) :
+  ∑ i ∈ Finset.range n, r ^ (n - i) = ∑ i ∈ Finset.range n, r ^ (i + 1)
+'Bgs.WindingClarkConstituents.reverse_lag_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.toeplitz_covariance_sum (n : ℕ) (r : ℝ) :
+  ∑ i ∈ Finset.range n, ∑ j ∈ Finset.range n, r ^ (i - j + (j - i)) = 2 * ∑ d ∈ Finset.range n, (↑n - ↑d) * r ^ d - ↑n
+'Bgs.WindingClarkConstituents.toeplitz_covariance_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.tail_two_legs (L a b s : ℝ) (hL : 0 ≤ L) (_ha : 0 ≤ a) (_hb : 0 ≤ b) (_hs : 0 ≤ s)
+  (hab : s ≤ a + b) :
+  Bgs.WindingClarkConstituents.tailCost (2 * L) s ≤
+    2 * Bgs.WindingClarkConstituents.tailCost L a + 2 * Bgs.WindingClarkConstituents.tailCost L b
+'Bgs.WindingClarkConstituents.tail_two_legs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.tail_excess (A s : ℝ) (_hs : 0 ≤ s) :
+  Bgs.WindingClarkConstituents.tailCost (2 * A) s ≤ 2 * max 0 (s - A)
+'Bgs.WindingClarkConstituents.tail_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.finite_flux_center (n : ℕ) (f : ℕ → ℝ) (c L e : ℝ) (hn : 0 < n) (_hL : 0 ≤ L) (_he : 0 ≤ e)
+  (hmean : ∑ j ∈ Finset.range n, f j = 0) (hcost : ∑ j ∈ Finset.range n, max 0 (|f j + c| - 4 * L) ≤ ↑n * e) :
+  |c| ≤ 4 * L + e ∧ ∑ j ∈ Finset.range n, max 0 (|f j| - 8 * L - e) ≤ ↑n * e
+'Bgs.WindingClarkConstituents.finite_flux_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.finite_flux_tail (n : ℕ) (f : ℕ → ℝ) (c L e : ℝ) (hn : 0 < n) (hL : 0 ≤ L) (he : 0 ≤ e)
+  (hmean : ∑ j ∈ Finset.range n, f j = 0) (hcost : ∑ j ∈ Finset.range n, max 0 (|f j + c| - 4 * L) ≤ ↑n * e) :
+  ∑ j ∈ Finset.range n, Bgs.WindingClarkConstituents.tailCost (16 * L + 2 * e) |f j| ≤ ↑n * 2 * e
+'Bgs.WindingClarkConstituents.finite_flux_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.fourth_real_part (z : ℂ) : (z ^ 4).re = z.re ^ 4 - 6 * z.re ^ 2 * z.im ^ 2 + z.im ^ 4
+'Bgs.WindingClarkConstituents.fourth_real_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.fourth_moment_comparison.{u_1} {ι : Type u_1} (S : Finset ι) (z : ι → ℂ)
+  (h : ∑ j ∈ S, (z j ^ 4).re = 0) : ∑ j ∈ S, (z j).im ^ 4 ≤ 36 * ∑ j ∈ S, (z j).re ^ 4
+'Bgs.WindingClarkConstituents.fourth_moment_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.clark_resolvent_re (w : ℂ) (hw : Complex.normSq w < 1) :
+  2 * (1 - w)⁻¹.re - 1 = (1 - Complex.normSq w) / Complex.normSq (1 - w)
+'Bgs.WindingClarkConstituents.clark_resolvent_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.clark_halfplane (z lam : ℂ) (hz : Complex.normSq z < 1) (hlam : Complex.normSq lam = 1) :
+  1 / 2 < (1 - z * lam)⁻¹.re
+'Bgs.WindingClarkConstituents.clark_halfplane' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.weighted_clark_halfplane.{u_1} {ι : Type u_1} (S : Finset ι) (z : ℂ) (lam : ι → ℂ)
+  (w : ι → ℝ) (hz : Complex.normSq z < 1) (hlam : ∀ j ∈ S, Complex.normSq (lam j) = 1) (hw : ∀ j ∈ S, 0 ≤ w j)
+  (hn : ∑ j ∈ S, w j = 1) : 1 / 2 < (∑ j ∈ S, ↑(w j) * (1 - z * lam j)⁻¹).re
+'Bgs.WindingClarkConstituents.weighted_clark_halfplane' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.geometric_cap (a : ℝ) (n : ℕ) (ha : 0 ≤ a) (ha' : a < 1) :
+  ∑ j ∈ Finset.range n, a ^ j ≤ 1 / (1 - a)
+'Bgs.WindingClarkConstituents.geometric_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.power_reverse (a : ℝ) (m n : ℕ) (ha : 0 ≤ a) (ha' : a ≤ 1) (h : m ≤ n) : a ^ n ≤ a ^ m
+'Bgs.WindingClarkConstituents.power_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.repeat_uniform_cap (a : ℝ) (m k : ℕ) (ha : 0 ≤ a) (ha' : a < 1) (hk : 2 * k ≤ m) :
+  ∑ d ∈ Finset.range (k + 1), a ^ (m - 2 * d) ≤ 1 / (1 - a ^ 2)
+'Bgs.WindingClarkConstituents.repeat_uniform_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.repeat_exponential_cap (a : ℝ) (m k : ℕ) (ha : 0 ≤ a) (ha' : a < 1) (hk : 2 * k ≤ m) :
+  ∑ d ∈ Finset.range (k + 1), a ^ (2 * (m - d)) ≤ a ^ m / (1 - a ^ 2)
+'Bgs.WindingClarkConstituents.repeat_exponential_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.harmonic_convolution (k : ℕ) :
+  ∑ j ∈ Finset.range k, 1 / ((↑j + 1) * (↑k - ↑j)) = 2 / (↑k + 1) * ∑ j ∈ Finset.range k, 1 / (↑j + 1)
+'Bgs.WindingClarkConstituents.harmonic_convolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.pair_variance_identity.{u_1} {ι : Type u_1} (S : Finset ι) (d : ι → ℝ) :
+  ∑ i ∈ S, ∑ j ∈ S, (d i - d j) ^ 2 = 2 * ↑S.card * ∑ i ∈ S, d i ^ 2 - 2 * (∑ i ∈ S, d i) ^ 2
+'Bgs.WindingClarkConstituents.pair_variance_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.ordered_cluster_pair (i j : ℕ) (x y c L : ℝ) (h : y - x ≤ L) :
+  ↑j + 1 / 2 - y - c - (↑i + 1 / 2 - x - c) ≥ ↑j - ↑i - L
+'Bgs.WindingClarkConstituents.ordered_cluster_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.finite_character_zero (z : ℂ) (n : ℕ) (hz : z ^ n = 1) (hne : z ≠ 1) :
+  ∑ j ∈ Finset.range n, z ^ j = 0
+'Bgs.WindingClarkConstituents.finite_character_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.finite_projection_recovery.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} [DecidableEq κ]
+  (S : Finset ι) (I : Finset κ) (m : κ) (χ ψ : κ → ι → ℂ) (p : κ → ℂ) (N : ℂ) (hN : N ≠ 0) (h0 : ∑ j ∈ S, χ m j = 0)
+  (horth : ∀ k ∈ I, ∑ j ∈ S, χ m j * ψ k j = if m = k then N else 0) :
+  ∑ j ∈ S, χ m j * (1 + (∑ k ∈ I, p k * ψ k j) / N) = if m ∈ I then p m else 0
+'Bgs.WindingClarkConstituents.finite_projection_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.clark_log_floor (g : ℂ) (hg : 1 / 2 < g.re) : -Real.log 2 < Real.log ‖g‖
+'Bgs.WindingClarkConstituents.clark_log_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.phase_normsq_invariant (a η : ℂ) (hη : Complex.normSq η = 1) :
+  Complex.normSq (η * a) = Complex.normSq a
+'Bgs.WindingClarkConstituents.phase_normsq_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.finite_matched_fourth.{u_1} {ι : Type u_1} [DecidableEq ι] (S : Finset ι) (w : ι → ℝ) :
+  (∑ i ∈ S, ∑ j ∈ S, if i = j then w i ^ 2 else 2 * w i * w j) = 2 * (∑ i ∈ S, w i) ^ 2 - ∑ i ∈ S, w i ^ 2
+'Bgs.WindingClarkConstituents.finite_matched_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.matched_phase_products.{u_1} {ι : Type u_1} (S : Finset ι) (a η : ι → ℂ) (e : ι → ℕ)
+  (hη : ∀ i ∈ S, Complex.normSq (η i) = 1) :
+  ∏ i ∈ S, Complex.normSq (η i * a i) ^ e i = ∏ i ∈ S, Complex.normSq (a i) ^ e i
+'Bgs.WindingClarkConstituents.matched_phase_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.clock_square_expansion.{u_1} {ι : Type u_1} (S : Finset ι) (w f : ι → ℝ) (n : ℕ)
+  (g : ℕ → ι → ℝ) :
+  ∑ x ∈ S, w x * (f x + 8 * ∑ i ∈ Finset.range n, g i x) ^ 2 =
+    ∑ x ∈ S, w x * f x ^ 2 + 16 * ∑ i ∈ Finset.range n, ∑ x ∈ S, w x * f x * g i x +
+      64 * ∑ i ∈ Finset.range n, ∑ j ∈ Finset.range n, ∑ x ∈ S, w x * g i x * g j x
+'Bgs.WindingClarkConstituents.clock_square_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.bare_covariance_variance.{u_1} {ι : Type u_1} (S : Finset ι) (w f : ι → ℝ) (n : ℕ)
+  (g : ℕ → ι → ℝ) (h0 : ∑ x ∈ S, w x * f x ^ 2 = 1 / 12)
+  (h1 : ∀ i ∈ Finset.range n, ∑ x ∈ S, w x * f x * g i x = 1 / 60 * (1 / 41) ^ i)
+  (h2 :
+    ∀ i ∈ Finset.range n, ∀ j ∈ Finset.range n, ∑ x ∈ S, w x * g i x * g j x = 1 / 12 * (1 / 41) ^ (i - j + (j - i))) :
+  ∑ x ∈ S, w x * (f x + 8 * ∑ i ∈ Finset.range n, g i x) ^ 2 =
+    1 / 12 + 16 / 60 * ∑ i ∈ Finset.range n, (1 / 41) ^ i +
+      64 / 12 * (2 * ∑ d ∈ Finset.range n, (↑n - ↑d) * (1 / 41) ^ d - ↑n)
+'Bgs.WindingClarkConstituents.bare_covariance_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.digitCoeff_short (n j : ℕ) (h : j ≤ n) :
+  Bgs.WindingClarkConstituents.digitCoeff n j = (1 - (1 / 41) ^ j) / 40
+'Bgs.WindingClarkConstituents.digitCoeff_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.digitCoeff_long (n j : ℕ) (h : n ≤ j) :
+  Bgs.WindingClarkConstituents.digitCoeff n j = (1 / 41) ^ (j - n) * (1 - (1 / 41) ^ n) / 40
+'Bgs.WindingClarkConstituents.digitCoeff_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.digit_short_square_budget (n : ℕ) :
+  ∑ j ∈ Finset.range n, Bgs.WindingClarkConstituents.digitCoeff n (j + 1) ^ 2 ≤ ↑n / 1600
+'Bgs.WindingClarkConstituents.digit_short_square_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WindingClarkConstituents.digit_tail_square_budget (n k : ℕ) :
+  ∑ j ∈ Finset.range k, Bgs.WindingClarkConstituents.digitCoeff n (n + j + 1) ^ 2 ≤ 1 / 1600
+'Bgs.WindingClarkConstituents.digit_tail_square_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0

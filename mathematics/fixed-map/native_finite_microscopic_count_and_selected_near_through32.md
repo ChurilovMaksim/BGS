@@ -98,3 +98,11 @@ At the same three literal levels, the tiny ordered distinct nonzero count divide
 ## Complete two-sided raw finite refinement
 
 The [full finite comparison](native_finite_raw_two_sided_through32.md), using the same literal map, tent and three dimensions, proves strict two-sided enclosures for the **complete unmarked raw** statistic: $(21.740141044801,21.740141045242)$, $(21.740140428751,21.740175765459)$ and $(21.714780514765,24.844021283391)$ in order. Unlike the selected nonlinear statistic, this upper includes all tested clocks and every ordered spectral pair. The real paired kernel and exact primitive Weyl cancellation remove the leading static term on the divisible-by-five clocks; a second-order comparison on all nontrivial bare layers improves the lower estimate. Substituting the new raw lower bounds in the previously proved selected-band transfer gives strict selected lower bounds $1.223559593077,1.223558977027,1.198199063041$ at the unchanged radius $10^6/N$. No cutoff monotonicity or asymptotic assertion is made.
+
+## Sharper complete raw upper
+
+The [occupied-comb upper refinement](native_finite_raw_occupied_upper_through32.md) improves the complete unmarked raw upper endpoints at the same literal three levels to $21.740141044845,21.740143456586,21.950785225255$. Prior all-layer lower endpoints and their downstream selected and balanced assertions remain valid. This uses the one-sided sign at equal bare centers, the sharper discrete atom-smooth derivative estimate, the actual bare occupancy and the separated dynamic/static linear costs. No claim about the infinite tower is made.
+
+## Audited mixed-moment refinement of the full finite upper
+
+The [mixed-moment upper refinement](native_finite_raw_mixed_upper_through32.md) freshly replays the preceding upper and verifies its one-sided equal-bare-center remainder, including why it cannot give an absolute or lower bound. The complete unmarked raw upper is strengthened at the same literal three levels to $21.740141044832$, $21.740142454080$, and $21.864331842276$. This uses the extended middle occupied-row bound, exact mixed L1/L2 allocation and signed uniform-longest-clock cancellation in the dynamic linear part. All prior lower consequences remain valid; the result is finite only.

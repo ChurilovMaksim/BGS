@@ -1,0 +1,100 @@
+import Bgs.WindingClarkConstituents
+
+#check Bgs.WindingClarkConstituents.cyclic_telescope
+#print axioms Bgs.WindingClarkConstituents.cyclic_telescope
+#check Bgs.WindingClarkConstituents.staircase_graph_primitive
+#print axioms Bgs.WindingClarkConstituents.staircase_graph_primitive
+#check Bgs.WindingClarkConstituents.staircase_actual_segments
+#print axioms Bgs.WindingClarkConstituents.staircase_actual_segments
+#check Bgs.WindingClarkConstituents.staircase_actual_graph
+#print axioms Bgs.WindingClarkConstituents.staircase_actual_graph
+#check Bgs.WindingClarkConstituents.midpoint_sum
+#print axioms Bgs.WindingClarkConstituents.midpoint_sum
+#check Bgs.WindingClarkConstituents.centeredOffset_sum
+#print axioms Bgs.WindingClarkConstituents.centeredOffset_sum
+#check Bgs.WindingClarkConstituents.jump_second
+#print axioms Bgs.WindingClarkConstituents.jump_second
+#check Bgs.WindingClarkConstituents.jump_first
+#print axioms Bgs.WindingClarkConstituents.jump_first
+#check Bgs.WindingClarkConstituents.staircase_centered_first
+#print axioms Bgs.WindingClarkConstituents.staircase_centered_first
+#check Bgs.WindingClarkConstituents.staircase_centered_second
+#print axioms Bgs.WindingClarkConstituents.staircase_centered_second
+#check Bgs.WindingClarkConstituents.centered_clock_rigidity
+#print axioms Bgs.WindingClarkConstituents.centered_clock_rigidity
+#check Bgs.WindingClarkConstituents.log_tangent
+#print axioms Bgs.WindingClarkConstituents.log_tangent
+#check Bgs.WindingClarkConstituents.rms_first
+#print axioms Bgs.WindingClarkConstituents.rms_first
+#check Bgs.WindingClarkConstituents.finite_winding_interpolation
+#print axioms Bgs.WindingClarkConstituents.finite_winding_interpolation
+#check Bgs.WindingClarkConstituents.inverse_clock_moment
+#print axioms Bgs.WindingClarkConstituents.inverse_clock_moment
+#check Bgs.WindingClarkConstituents.positive_bandlimited_density
+#print axioms Bgs.WindingClarkConstituents.positive_bandlimited_density
+#check Bgs.WindingClarkConstituents.inverse_branch_mean
+#print axioms Bgs.WindingClarkConstituents.inverse_branch_mean
+#check Bgs.WindingClarkConstituents.inverse_branch_product
+#print axioms Bgs.WindingClarkConstituents.inverse_branch_product
+#check Bgs.WindingClarkConstituents.covariance_primitive
+#print axioms Bgs.WindingClarkConstituents.covariance_primitive
+#check Bgs.WindingClarkConstituents.reverse_lag_sum
+#print axioms Bgs.WindingClarkConstituents.reverse_lag_sum
+#check Bgs.WindingClarkConstituents.toeplitz_covariance_sum
+#print axioms Bgs.WindingClarkConstituents.toeplitz_covariance_sum
+#check Bgs.WindingClarkConstituents.tail_two_legs
+#print axioms Bgs.WindingClarkConstituents.tail_two_legs
+#check Bgs.WindingClarkConstituents.tail_excess
+#print axioms Bgs.WindingClarkConstituents.tail_excess
+#check Bgs.WindingClarkConstituents.finite_flux_center
+#print axioms Bgs.WindingClarkConstituents.finite_flux_center
+#check Bgs.WindingClarkConstituents.finite_flux_tail
+#print axioms Bgs.WindingClarkConstituents.finite_flux_tail
+#check Bgs.WindingClarkConstituents.fourth_real_part
+#print axioms Bgs.WindingClarkConstituents.fourth_real_part
+#check Bgs.WindingClarkConstituents.fourth_moment_comparison
+#print axioms Bgs.WindingClarkConstituents.fourth_moment_comparison
+#check Bgs.WindingClarkConstituents.clark_resolvent_re
+#print axioms Bgs.WindingClarkConstituents.clark_resolvent_re
+#check Bgs.WindingClarkConstituents.clark_halfplane
+#print axioms Bgs.WindingClarkConstituents.clark_halfplane
+#check Bgs.WindingClarkConstituents.weighted_clark_halfplane
+#print axioms Bgs.WindingClarkConstituents.weighted_clark_halfplane
+#check Bgs.WindingClarkConstituents.geometric_cap
+#print axioms Bgs.WindingClarkConstituents.geometric_cap
+#check Bgs.WindingClarkConstituents.power_reverse
+#print axioms Bgs.WindingClarkConstituents.power_reverse
+#check Bgs.WindingClarkConstituents.repeat_uniform_cap
+#print axioms Bgs.WindingClarkConstituents.repeat_uniform_cap
+#check Bgs.WindingClarkConstituents.repeat_exponential_cap
+#print axioms Bgs.WindingClarkConstituents.repeat_exponential_cap
+#check Bgs.WindingClarkConstituents.harmonic_convolution
+#print axioms Bgs.WindingClarkConstituents.harmonic_convolution
+#check Bgs.WindingClarkConstituents.pair_variance_identity
+#print axioms Bgs.WindingClarkConstituents.pair_variance_identity
+#check Bgs.WindingClarkConstituents.ordered_cluster_pair
+#print axioms Bgs.WindingClarkConstituents.ordered_cluster_pair
+#check Bgs.WindingClarkConstituents.finite_character_zero
+#print axioms Bgs.WindingClarkConstituents.finite_character_zero
+#check Bgs.WindingClarkConstituents.finite_projection_recovery
+#print axioms Bgs.WindingClarkConstituents.finite_projection_recovery
+#check Bgs.WindingClarkConstituents.clark_log_floor
+#print axioms Bgs.WindingClarkConstituents.clark_log_floor
+#check Bgs.WindingClarkConstituents.phase_normsq_invariant
+#print axioms Bgs.WindingClarkConstituents.phase_normsq_invariant
+#check Bgs.WindingClarkConstituents.finite_matched_fourth
+#print axioms Bgs.WindingClarkConstituents.finite_matched_fourth
+#check Bgs.WindingClarkConstituents.matched_phase_products
+#print axioms Bgs.WindingClarkConstituents.matched_phase_products
+#check Bgs.WindingClarkConstituents.clock_square_expansion
+#print axioms Bgs.WindingClarkConstituents.clock_square_expansion
+#check Bgs.WindingClarkConstituents.bare_covariance_variance
+#print axioms Bgs.WindingClarkConstituents.bare_covariance_variance
+#check Bgs.WindingClarkConstituents.digitCoeff_short
+#print axioms Bgs.WindingClarkConstituents.digitCoeff_short
+#check Bgs.WindingClarkConstituents.digitCoeff_long
+#print axioms Bgs.WindingClarkConstituents.digitCoeff_long
+#check Bgs.WindingClarkConstituents.digit_short_square_budget
+#print axioms Bgs.WindingClarkConstituents.digit_short_square_budget
+#check Bgs.WindingClarkConstituents.digit_tail_square_budget
+#print axioms Bgs.WindingClarkConstituents.digit_tail_square_budget
