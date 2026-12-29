@@ -1,0 +1,89 @@
+{
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "dependency_closure": {
+    "BGS-TRACE-1921": {
+      "ancestor_count": 779,
+      "nonproved": []
+    },
+    "BGS-TRACE-1922": {
+      "ancestor_count": 774,
+      "nonproved": []
+    }
+  },
+  "direct_antecedents": {
+    "BGS-TRACE-1921": {
+      "BGS-FM-006": {
+        "sha256": "d5fe29446b601ec9941ebc246839228294b3a019f137c602711828ef52d504ce",
+        "source": "mathematics/fixed-map/nonlinear_bracket_pressure.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1132": {
+        "sha256": "79c2a7bb1af363cda6ac1b90a6d2968bdb54678adabf165a1b0fd14305d41fe3",
+        "source": "mathematics/fixed-map/native_pressure_zero_action_dephasing_and_primitive_determinant.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1249": {
+        "sha256": "c39fd18d33c8f76f8a95fe570a56a329e1ada907193feaace8a1323a2b3633b4",
+        "source": "mathematics/fixed-map/native_exact_quantum_modulus_pressure_zero_bloch_transfer.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1307": {
+        "sha256": "cf445532e31d4162870368c927ec525a514a2732bb5761e71e481023f8477d42",
+        "source": "mathematics/fixed-map/native_signed_additive_collision_pressure_and_subcubic_aperture_rank.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1910": {
+        "sha256": "09c773e77bda372153625779f1e76d86c2543e3b0a5bb89cc6d55a902c132da7",
+        "source": "mathematics/fixed-map/native_generic_clock_winding_information.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1913": {
+        "sha256": "345a888526375c2c3059f11d25bc75a1ee876e2f50722070237a39bb5802416c",
+        "source": "mathematics/fixed-map/native_growing_calendar_winding_information.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1915": {
+        "sha256": "cf99f90a189f6e806f5a3532515e5e3e294cf123da4a80e8d29c05f56b7fc66c",
+        "source": "mathematics/fixed-map/native_power_weighted_phase_and_complex_winding_decoder.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-625": {
+        "sha256": "3f4db4cf19de5fc71ff00a200c10d21d38e432540e50ddf5df50afb1441ec34f",
+        "source": "mathematics/fixed-map/physical_native_exact_wiener_sector_harmonics.md",
+        "state": "proved"
+      }
+    },
+    "BGS-TRACE-1922": {
+      "BGS-TRACE-1909": {
+        "sha256": "dafb2253e559dea3710e3f254e327595d82693d27908c1026fca42bd8344fc17",
+        "source": "mathematics/fixed-map/native_equal_offset_all_power_semiclassical_gap.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1917": {
+        "sha256": "677303aabeaf9f2952bb0d952cabb2f125fbf22ae36c13659c8bdb37121b72f3",
+        "source": "mathematics/fixed-map/native_collective_total_hop_classical_gap_quantum_delocalization.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-483": {
+        "sha256": "2474b548efcdb0cc0b18ab5c0b6d23063d47aee4fad07c0a6ba27853560b11aa",
+        "source": "mathematics/fixed-map/physical_native_single_step_offset_entropy.md",
+        "state": "proved"
+      }
+    }
+  },
+  "source_hashes": {
+    "computations/verification/verify_half_density_decoder.py": "281d0353b03f21afd2bcc5f58770d653f29961fd2d698a18a42c2758b63caaab",
+    "computations/verification/verify_native_collective_total_hop_high_high_trace_rank.py": "d3262499f2fdaeef6987754cc54a7467d0135d4818953eda71029973d5e8897b",
+    "formalization/Bgs/HalfDensityReciprocalFinite.lean": "2ff5f5497d65365778871001441610eaf3c6f525b423a3f5d865468a95a1ae0b",
+    "formalization/Bgs/NativeCollectiveTotalHopHighHighRankFinite.lean": "8cfe764246e702e118860badea449c9023c00f946cf599e62606a20b0e7b8455",
+    "mathematics/fixed-map/four_branch_parametrix.md": "c696ebd39a52ca83205800a41fc30a9d570ebd3ed5dc96069f212948275600d7",
+    "mathematics/fixed-map/native_collective_total_hop_high_high_trace_rank.md": "0c11857be0c8a787371da939cefadf7532f8ae240d3cc1e571cff4b3a1f83ec9",
+    "mathematics/fixed-map/native_half_density_winding_reciprocal_barrier.md": "2b1abbeed9d6bf24c03fab5addc7ba18ebb63a2ad1c5eca1d4cb5b5eb50037bd",
+    "mathematics/fixed-map/native_holonomy_subcritical_multiplicativity_and_critical_curvature.md": "533631ed85ce6a2fa07563ff4d5a025de32e19109c0fa73fb0eb29fe37e181b3",
+    "mathematics/fixed-map/physical_affine_normalizer_partner_suppression_20261202.md": "1f87701c1872c050f04209ee4e4b7dc63266ceef94ef5760ad3be3abf4752c3b",
+    "mathematics/fixed-map/physical_arithmetic_radical_suppression_20261204.md": "b08ba877c0bc1fb1e6d3c64b006e2f1358e06b768225006bd2fa71059cee6c19",
+    "mathematics/fixed-map/weighted_periodic_equidistribution.md": "fcd2a0e67ef02b74faf31d8712c89a81f13269eea6779c44ff06b7976475ed60"
+  },
+  "tree": "1dad027d663c31a392798d59d8b1e258da1ef34b",
+  "union": "e60f44a98c91b13ffd63c2dd00d7b3986ef73bda"
+}

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle46/independent.py", line 53, in <module>
+    sign=(1,-1);one=F(sum(sign),2);pair=F(sum(x*x for x in sign),2);req(pair<=abs(one),'bad_invariant_conjugate_pair')
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle46/independent.py", line 10, in req
+    if not x:raise ArithmeticError(k)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: bad_invariant_conjugate_pair

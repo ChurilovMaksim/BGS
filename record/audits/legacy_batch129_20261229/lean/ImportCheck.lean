@@ -1,0 +1,16 @@
+import NativeStaticSingletonTransferFinite
+import NativeStaticEntropyFreeRankFinite
+#print axioms Bgs.NativeStaticSingletonTransferFinite.fiber_sum_bound
+#print axioms Bgs.NativeStaticSingletonTransferFinite.active_budget
+#print axioms Bgs.NativeStaticSingletonTransferFinite.povm_unit_bound
+#print axioms Bgs.NativeStaticSingletonTransferFinite.soft_group_count
+#print axioms Bgs.NativeStaticSingletonTransferFinite.disjoint_triple_count
+#print axioms Bgs.NativeStaticSingletonTransferFinite.loss_budget
+#print axioms Bgs.NativeStaticEntropyFreeRankFinite.squareTriangle
+#print axioms Bgs.NativeStaticEntropyFreeRankFinite.defectTrace
+#print axioms Bgs.NativeStaticEntropyFreeRankFinite.singularDefectBudget
+#print axioms Bgs.NativeStaticEntropyFreeRankFinite.exactSurvivorDim
+#print axioms Bgs.NativeStaticEntropyFreeRankFinite.bitComplement
+#print axioms Bgs.NativeStaticEntropyFreeRankFinite.boolExistence
+#print axioms Bgs.NativeStaticEntropyFreeRankFinite.positiveDifferenceStep
+#print axioms Bgs.NativeStaticEntropyFreeRankFinite.windowCaps

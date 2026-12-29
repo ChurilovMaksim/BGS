@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle47/independent.py", line 23, in <module>
+    d=(F(1,2),F(1,2)); req(sum(d)**2<=sum(x*x for x in d),'bad_coherent_merge')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle47/independent.py", line 10, in req
+    if not v:raise ArithmeticError(k)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: bad_coherent_merge

@@ -1,0 +1,30 @@
+{
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "claims": [
+    {
+      "audit": "record/audits/legacy_batch127_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch127_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-1921",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_constituent": "formalization/Bgs/HalfDensityReciprocalFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 7 named declarations across both claims; ordinary axioms or none)",
+      "registered_state": "proved",
+      "scope": "Native nonzero-temperature Gibbs translation stabilizer trivial; supported Hellinger and q=1 decoder preserves near-total raw half-density absolute mass in counting L1, with exact pressure P>chi/2. Actual reciprocal square-root energy weights require exponential Wiener cost; obstruction even positive-fraction absolute mass. No inference to unweighted coherent fixed pin."
+    },
+    {
+      "audit": "record/audits/legacy_batch127_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch127_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-1922",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_constituent": "formalization/Bgs/NativeCollectiveTotalHopHighHighRankFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 7 named declarations across both claims; ordinary axioms or none)",
+      "registered_state": "proved",
+      "scope": "Exact total-hop P+ rank N³ and Frobenius squared O(N²) give quadratic rank near-unit singular/eigenvalue sector, and invariant Schur subspace mean two-step loss controls ordinary and swap-twisted low-Weyl mass. Right near-lossless singular vectors controlled; no full high-high gap or trace estimate."
+    }
+  ],
+  "date": "2026-12-29",
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "scope": "Independent strict scoped scientific review TRACE1921–1922, registered replay and independent exact finite guards, named Lean constituent rebuild. No native fixed-pin solution or high-high gap."
+}

@@ -1166,3 +1166,6 @@ import Bgs.SaturationRankConstituents
 
 import Bgs.GraphFusionConstituents
 import Bgs.StripeQuotientConstituents
+import Bgs.CriticalCalendarConstituents
+import Bgs.CollectiveScalarConstituents
+import Bgs.DecoderPartitionConstituents

@@ -1,0 +1,43 @@
+import Bgs.DecoderPartitionConstituents
+#check Bgs.DecoderPartitionConstituents.fibre_error
+#print axioms Bgs.DecoderPartitionConstituents.fibre_error
+#check Bgs.DecoderPartitionConstituents.fibre_mass_lower
+#print axioms Bgs.DecoderPartitionConstituents.fibre_mass_lower
+#check Bgs.DecoderPartitionConstituents.fibre_mass_upper
+#print axioms Bgs.DecoderPartitionConstituents.fibre_mass_upper
+#check Bgs.DecoderPartitionConstituents.decoded_total_mass
+#print axioms Bgs.DecoderPartitionConstituents.decoded_total_mass
+#check Bgs.DecoderPartitionConstituents.reciprocal_weight_identity
+#print axioms Bgs.DecoderPartitionConstituents.reciprocal_weight_identity
+#check Bgs.DecoderPartitionConstituents.restricted_wiener_error
+#print axioms Bgs.DecoderPartitionConstituents.restricted_wiener_error
+#check Bgs.DecoderPartitionConstituents.diagonal_square_budget
+#print axioms Bgs.DecoderPartitionConstituents.diagonal_square_budget
+#check Bgs.DecoderPartitionConstituents.threshold_rank
+#print axioms Bgs.DecoderPartitionConstituents.threshold_rank
+#check Bgs.DecoderPartitionConstituents.fourth_loss
+#print axioms Bgs.DecoderPartitionConstituents.fourth_loss
+#check Bgs.DecoderPartitionConstituents.low_chart_square
+#print axioms Bgs.DecoderPartitionConstituents.low_chart_square
+#check Bgs.DecoderPartitionConstituents.average_fourth_loss
+#print axioms Bgs.DecoderPartitionConstituents.average_fourth_loss
+#check Bgs.DecoderPartitionConstituents.trace_tail_bound
+#print axioms Bgs.DecoderPartitionConstituents.trace_tail_bound
+#check Bgs.DecoderPartitionConstituents.partial_gram
+#print axioms Bgs.DecoderPartitionConstituents.partial_gram
+#check Bgs.DecoderPartitionConstituents.crossed_column_overlap
+#print axioms Bgs.DecoderPartitionConstituents.crossed_column_overlap
+#check Bgs.DecoderPartitionConstituents.drop_incidence_squared
+#print axioms Bgs.DecoderPartitionConstituents.drop_incidence_squared
+#check Bgs.DecoderPartitionConstituents.partition_distinct_has_crossing
+#print axioms Bgs.DecoderPartitionConstituents.partition_distinct_has_crossing
+#check Bgs.DecoderPartitionConstituents.permutation_sum_abs
+#print axioms Bgs.DecoderPartitionConstituents.permutation_sum_abs
+#check Bgs.DecoderPartitionConstituents.displacement_triangle
+#print axioms Bgs.DecoderPartitionConstituents.displacement_triangle
+#check Bgs.DecoderPartitionConstituents.empirical_markov
+#print axioms Bgs.DecoderPartitionConstituents.empirical_markov
+#check Bgs.DecoderPartitionConstituents.energy_tail_split
+#print axioms Bgs.DecoderPartitionConstituents.energy_tail_split
+#check Bgs.DecoderPartitionConstituents.positive_squared_closeness
+#print axioms Bgs.DecoderPartitionConstituents.positive_squared_closeness

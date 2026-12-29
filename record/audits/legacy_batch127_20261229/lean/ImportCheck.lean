@@ -1,0 +1,9 @@
+import HalfDensityReciprocalFinite
+import NativeCollectiveTotalHopHighHighRankFinite
+#print axioms Bgs.HalfDensityReciprocalFinite.max_weight_charge
+#print axioms Bgs.HalfDensityReciprocalFinite.half_density_mass
+#print axioms Bgs.HalfDensityReciprocalFinite.reciprocal_barrier
+#print axioms Bgs.HalfDensityReciprocalFinite.restricted_barrier
+#print axioms Bgs.NativeCollectiveTotalHopHighHighRankFinite.coordinateRankExponent
+#print axioms Bgs.NativeCollectiveTotalHopHighHighRankFinite.bernoulliFourthFinite
+#print axioms Bgs.NativeCollectiveTotalHopHighHighRankFinite.rankThreshold

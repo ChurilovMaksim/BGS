@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-root-cycle48-1945-1946/independent.py", line 60, in <module>
+    if '--negative' in sys.argv:ck(False)
+                                ^^^^^^^^^
+  File "/workspace/shared/bgs-root-cycle48-1945-1946/independent.py", line 7, in ck
+    if not b:raise ArithmeticError(f'check {count} failed')
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: check 12420 failed

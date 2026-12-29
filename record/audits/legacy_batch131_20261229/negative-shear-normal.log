@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle46/independent.py", line 44, in <module>
+    a=F(1,2);req(2*a*(F(1,2)-(1-a))==F(1,2),'bad_orthogonal_pair_only')
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle46/independent.py", line 10, in req
+    if not x:raise ArithmeticError(k)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: bad_orthogonal_pair_only

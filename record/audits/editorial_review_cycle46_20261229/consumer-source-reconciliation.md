@@ -1,0 +1,13 @@
+# Independent integration of reviewed source revisions
+
+The FM45 and FM46 sealed receipts were reviewed on immutable main aa6ead; their exact source and TeX patches are preserved as compressed original patches. New direct-source snapshots bind final maintained bytes, not silently replace original package hashes. Root reviewed cross-consumer differences:
+
+* 1917 uses the earlier 1907/1909 finite extraction and critical cutoff; the latter clarified the positive map-dependent c0 (not universally 1/2), with exponent unchanged. Its selected log-scale transport and gap use only positivity and valid scales.
+* 1923/1924 root audit originally inspected maintained TRACE1918. FM45 removes a working label and explicitly states that TRACE1363/1366's already verified bounds hold in every orthonormal generator eigenbasis. The two-delay chart, opposite-flow contradiction and same-label two-step gap are unchanged. Historical 2673bf... remains the exact archived proof; the current direct proof pin uses corrected bytes.
+* 1920 uses the previously corrected conditioning wording in TRACE1901, generic W6 and actual prior carrier Hellinger bounds; earlier edits explicitly restrict primary positive/conditional claims, and no independent-fibre or fixed-pin inference is used.
+* 1933 depends on 1929 pair support and charge variance. FM46 changes headings and supplies the explicit Haar tensor argument for uniqueness of invariant one-point marginal, preserving all stated assumptions; it does not create a native deterministic trace theorem. The balanced marked branch uses the exact monitor gap of 1932 and separate iid phase twirl.
+* 1934 uses positive map-dependent critical exponent 2/3 in updated 1909, not a numerical universal gap constant. Its zero-word subtraction and primitive repeat mass restrictions are retained.
+* TRACE1919 source and boundary now explicitly restore scalar 1 if every constraint admits the all-original-zero record (otherwise 0). All-distinct excludes it; no reduction to full raw trace is inferred.
+* Current source snapshots updated only for these individually reviewed scopes and evidence; independent original package digests remain immutable. No full native unmarked BGS status change.
+
+* TRACE1940/1941/1943 cite archived originals by exact historical SHA. FM47 and V0 independently verified those archives; maintained source headers and scope clarifications differ, no original archive digest rewritten. TRACE1945/1946 proof audit used the exact activity and marked design source statements; FM47 corrected archived-vs-active wording and supplied missing direct 1942 dependencies without changing norm hypotheses.

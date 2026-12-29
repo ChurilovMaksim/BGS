@@ -1,0 +1,17 @@
+import StaticCharacterResolventLocalizationFinite
+import RawSignDistinctMacroblockFinite
+#print axioms Bgs.StaticCharacterResolventLocalizationFinite.accretivity_numerator
+#print axioms Bgs.StaticCharacterResolventLocalizationFinite.schur_cleared
+#print axioms Bgs.StaticCharacterResolventLocalizationFinite.regular_character_cancellation
+#print axioms Bgs.StaticCharacterResolventLocalizationFinite.event_union
+#print axioms Bgs.StaticCharacterResolventLocalizationFinite.weighted_bit_partition
+#print axioms Bgs.StaticCharacterResolventLocalizationFinite.rank_error
+#print axioms Bgs.RawSignDistinctMacroblockFinite.nestedLoss
+#print axioms Bgs.RawSignDistinctMacroblockFinite.gapScale
+#print axioms Bgs.RawSignDistinctMacroblockFinite.oddSelfOpposite
+#print axioms Bgs.RawSignDistinctMacroblockFinite.nonzeroSignUnique
+#print axioms Bgs.RawSignDistinctMacroblockFinite.incompatibleSigns
+#print axioms Bgs.RawSignDistinctMacroblockFinite.bellBoundaryPower
+#print axioms Bgs.RawSignDistinctMacroblockFinite.bellBoundaryCap
+#print axioms Bgs.RawSignDistinctMacroblockFinite.antipodal
+#print axioms Bgs.RawSignDistinctMacroblockFinite.canonicalBudget

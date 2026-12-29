@@ -1,7 +1,7 @@
 {
   "schema": "bgs-manuscript-artifact-history-v1",
   "scope": "Historical exact PDF byte parts. Each immutable Git commit is reachable from the verified published editorial branch baseline. Historical source and artifact bytes remain in Git. Only redundant old active-tree copies may be removed; current snapshot remains separate. These are typesetting receipts, not proof certifications.",
-  "verified_public_branch_baseline": "b17ed73e59ad94c22d696ae3fa6c943e052ac11a",
+  "verified_public_branch_baseline": "c478c33869898217c8016a149f40542aeae5fe31",
   "snapshots": [
     {
       "label": "Reconciled historical audit",
@@ -892,6 +892,32 @@
           "path": "manuscript/artifacts/20261229_editorial_cycle40/BGS_unified.pdf.part03",
           "bytes": 6930895,
           "sha256": "10269316ffb940ccfbed40f10c0a12454b343b798bd8c19def8f7702454a06ea"
+        }
+      ]
+    },
+    {
+      "label": "2026-12-29 editorial cycle44 (4396-page exact snapshot)",
+      "commit": "c478c33869898217c8016a149f40542aeae5fe31",
+      "tree": "29e5969fdd162dfee3559a738868792cd01c7376",
+      "snapshot_receipt_sha256": "c73455908eabbcd610e806d2e3958f3b796ca7036c4d771ae884f781d2f5f6ca",
+      "page_count": 4396,
+      "pdf_bytes": 25931430,
+      "pdf_sha256": "575da6f0344fe1c1d9a25dc037656615e6a51aa71da3ec58a7c8fb95f37aecc4",
+      "parts": [
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle44/BGS_unified.pdf.part01",
+          "bytes": 9500000,
+          "sha256": "b23f9988d4914fac7309426ad078915831497cb1936429e68dba812d5586cd2e"
+        },
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle44/BGS_unified.pdf.part02",
+          "bytes": 9500000,
+          "sha256": "3522bf0c2a9630155808891d604a7a757b136622b14463f48307e65a70f96062"
+        },
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle44/BGS_unified.pdf.part03",
+          "bytes": 6931430,
+          "sha256": "1359401982c613faabc1eb621426d947cb47b82d053491462eae3a42f14c868e"
         }
       ]
     }

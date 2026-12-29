@@ -1,0 +1,100 @@
+{
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "dependency_closure": {
+    "BGS-TRACE-1925": {
+      "ancestor_count": 777,
+      "nonproved": []
+    },
+    "BGS-TRACE-1926": {
+      "ancestor_count": 778,
+      "nonproved": []
+    }
+  },
+  "direct_antecedents": {
+    "BGS-TRACE-1925": {
+      "BGS-TRACE-1363": {
+        "sha256": "f91feb04593321bdf9638a952cf3559dcc61c99eadf8939b8b4e4ac201471181",
+        "source": "mathematics/fixed-map/native_uniform_kick_basis_markov_singular_gap_normalized_commutators.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1366": {
+        "sha256": "f3d93179bc1a0593dee409f3da0a3cfa3ae8ceeb359e42fa5464d57654939ee7",
+        "source": "mathematics/fixed-map/native_uniform_polynomial_kick_eigenbasis_overlap_critical_rails.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1450": {
+        "sha256": "82a8db6e6252d6738970ef35fdf998db30166c528078744ee85d27129ddbc472",
+        "source": "mathematics/fixed-map/native_unconditional_static_scattering_signed_positive_transfer.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1452": {
+        "sha256": "22a3cc481111363b8ba2d5fd349768cfcc863ab12ebd38ca15ee2a56c488ee60",
+        "source": "mathematics/fixed-map/native_static_exterior_unistochastic_mixing.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1911": {
+        "sha256": "6408aae6221a9388030d3bdb700d540068d61d4c271d121f6dd038eaadfbd364",
+        "source": "mathematics/fixed-map/actual_macroblock_pair_wire_heisenberg_deletion.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1918": {
+        "sha256": "2b9db1065d3a79b5c6b35fbcd2028436823a08728f19c85b04e8193b651ab47f",
+        "source": "mathematics/fixed-map/native_static_exterior_same_label_pair_gap.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1923": {
+        "sha256": "55b3b8205e180b4d82ea9bfb111a96f5d8bdf9d459de840ab706263a404df484",
+        "source": "mathematics/fixed-map/native_static_nonsingleton_partition_calendar_gap.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1924": {
+        "sha256": "8f05fb403d0b5ad2668150a629b55dc5df93a10b83629e6917026c87b25b568a",
+        "source": "mathematics/fixed-map/native_static_microscopic_energy_permutation_pair_gap.md",
+        "state": "proved"
+      }
+    },
+    "BGS-TRACE-1926": {
+      "BGS-TRACE-1366": {
+        "sha256": "f3d93179bc1a0593dee409f3da0a3cfa3ae8ceeb359e42fa5464d57654939ee7",
+        "source": "mathematics/fixed-map/native_uniform_polynomial_kick_eigenbasis_overlap_critical_rails.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1450": {
+        "sha256": "82a8db6e6252d6738970ef35fdf998db30166c528078744ee85d27129ddbc472",
+        "source": "mathematics/fixed-map/native_unconditional_static_scattering_signed_positive_transfer.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1452": {
+        "sha256": "22a3cc481111363b8ba2d5fd349768cfcc863ab12ebd38ca15ee2a56c488ee60",
+        "source": "mathematics/fixed-map/native_static_exterior_unistochastic_mixing.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1911": {
+        "sha256": "6408aae6221a9388030d3bdb700d540068d61d4c271d121f6dd038eaadfbd364",
+        "source": "mathematics/fixed-map/actual_macroblock_pair_wire_heisenberg_deletion.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1923": {
+        "sha256": "55b3b8205e180b4d82ea9bfb111a96f5d8bdf9d459de840ab706263a404df484",
+        "source": "mathematics/fixed-map/native_static_nonsingleton_partition_calendar_gap.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1925": {
+        "sha256": "e2e86832b33579ee2d8a1a924119da55a1bb7056caedff27167361d12ec0f172",
+        "source": "mathematics/fixed-map/native_static_singleton_partition_transfer_and_soft_switch_obstruction.md",
+        "state": "proved"
+      }
+    }
+  },
+  "source_hashes": {
+    "computations/verification/check_static_entropy_free_and_rank.py": "663d0e104616555a16d6df27a8eff025e6cb707a4e608f60fbb7591b4250d566",
+    "computations/verification/check_static_singleton_endpoint_transfer.py": "3ec7032625b38b643e88ed4f775711ac37b705e2191671459bc2348776700796",
+    "formalization/Bgs/NativeStaticEntropyFreeRankFinite.lean": "6b3aa0e198e9b649569d38b4145920b07cdd4ac55112dbf722f033b3710a8b96",
+    "formalization/Bgs/NativeStaticSingletonTransferFinite.lean": "1e6d599de83c0c8aa2192e2dad31baa3511cc7f0408c0659475ec234724cfe92",
+    "mathematics/fixed-map/native_static_all_distinct_birth_death_rank_obstruction.md": "152a9df5f2fe37b8ef5c524f8c288904067596a35728b0444df264beb5cfda9a",
+    "mathematics/fixed-map/native_static_entropy_free_relink_bit_union.md": "b8dd6d56c136f0302f84cefdd3ff5a2b6c97f7bd44fc6a92a5ba6c7db92df89c",
+    "mathematics/fixed-map/native_static_singleton_partition_transfer_and_soft_switch_obstruction.md": "e2e86832b33579ee2d8a1a924119da55a1bb7056caedff27167361d12ec0f172"
+  },
+  "tree": "1dad027d663c31a392798d59d8b1e258da1ef34b",
+  "union": "e60f44a98c91b13ffd63c2dd00d7b3986ef73bda"
+}
