@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "60038f70563497535a53cdf3a983f4f1971f82e5",
+  "source_blob_sha": "81172d08c79d61dadb2b59d9a2d4ab83718058c4",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -91268,6 +91268,325 @@
       ],
       "formalization": [
         "formalization/Bgs/NativeBalancedCyclicParityProductFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2348",
+      "title": "True unmeasured adaptive bare-register escape over moving polynomial and Heisenberg clocks",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Literal fixed strength and N=41^n: the entire bare phase-register collision measure of every fixed order k≥2 tends to c_k Haar, as opposed to a bare atom. All adaptive CN cells and bounded-contraction block-trace channels escape on every growing moving window, including physical Heisenberg; canonical diagonal mass o(1) vs bare 112/5. No bound on growing-norm coherent all-label interference or the unrestricted statistic.",
+      "evidence": [
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/MANIFEST.json",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/README.md",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/audits/2348/independent_bare_register_escape.md",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/finite/2348/unmeasured_adaptive_bare_register_checks.json",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/finite/2348/independent_bare_register_escape.json",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/finite/2348/coherent_author_lean_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_unmeasured_adaptive_bare_register_escape.py",
+        "computations/verification/independent_bare_register_escape.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeUnmeasuredAdaptiveBareRegisterFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2349",
+      "title": "Exact native colored Euler switch heat profile and extensive negative interference",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For every fixed k≥2 and true m=kH comparable to N, actual per-column directed-edge equality yields once-counted m sinh(ks/2)/(k sinh(s/2))+o(m); complete vertex-multiset-minus-edge sector is m times one minus the normalized hyperbolic factor. Single-offset Poisson switch heat and exponential UI, explicit divisible-clock integral. Same sector exists at bare strength; not unrestricted W6 cancellation.",
+      "evidence": [
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/MANIFEST.json",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/README.md",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/audits/2349/independent_colored_euler_switch_heat.md",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/finite/2349/cyclic_heat_finite.json",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/finite/2349/cyclic_heat_lean.log",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/finite/2349/independent_colored_euler_switch.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_cyclic_colored_euler_switch_heat.py",
+        "computations/verification/verify_independent_colored_euler_switch.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCyclicColoredEulerSwitchFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2350",
+      "title": "Distinguished-seam exact signed Euler profile throughout all Heisenberg clocks",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For arbitrary m=kH+r at fixed k≥2, true stored ordered long segment supplies one root when r>0 and all m offsets. Free coherent vertex-only seam has one asymptotically surviving permutation. Same extensive negative profile across every clock, with no density factor in integral (k=2 approximately −1.18963826924723). Distinct physical state-word sectors need not be additive and do not determine the unrestricted W6 or BGS target. TRACE1372 already gives the general fixed row-gap vertex-only boundary feedback; the new part is the directed-edge switch profile, exact distinguished-root count, and the explicit signed difference at all clocks.",
+      "evidence": [
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/MANIFEST.json",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/README.md",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/audits/2350/independent_all_clock_single_seam.md",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/finite/2350/single_seam_finite.json",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/finite/2350/single_seam_lean.log",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/finite/2350/independent_all_clock_single_seam.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_all_clock_single_seam_cyclic_euler_switch.py",
+        "computations/verification/verify_independent_all_clock_single_seam.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAllClockSingleSeamFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2351",
+      "title": "Universal microscopic secular lift and exact independent Cauchy escaped intensity",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For arbitrary deterministic circular spectra with one uniform origin, ergodic vague limit of intensity rho yields joint convergence of the unchanged normalized entire characteristic polynomial with exactly independent Cauchy drift width pi(1-rho). At full component intensity even without ergodicity no drift survives. Weak Sine2 iff compact-open convergence to CUE stochastic zeta, no variance or count-square UI premise; does not establish physical convergence.",
+      "evidence": [
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/MANIFEST.json",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/README.md",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/audits/2351/independent_common_origin_secular_lift_and_cauchy_escape.md",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/finite/2351/common_origin_secular_lift_checks.json",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/finite/2351/common_origin_secular_lift_lean.txt",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/finite/2351/independent_controls.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_common_origin_secular_lift.py",
+        "computations/verification/verify_independent_secular_lift.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCommonOriginSecularLiftFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2352",
+      "title": "Macroscopic disintegration of secular drift and nonergodic lossless obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For an arbitrary deterministic limiting macroscopic spectral measure, joint one-origin limits satisfy the conditional Cauchy characteristic identity for invariant drift and component intensity, conditional intensity dominated by macroscopic density, and exact conditional drift at component saturation. An explicit K-fold quantile lift with uniform macro law and mean microscopic intensity one has nonzero drift; mere mean intensity saturation is insufficient. No physical law inferred.",
+      "evidence": [
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/MANIFEST.json",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/README.md",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/audits/2352/independent_macro_disintegration.md",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/finite/2352/macroscopic_conditional_cauchy_drift_check.json",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/finite/2352/independent_macro_disintegration.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_macroscopic_conditional_cauchy_drift.py",
+        "computations/verification/independent_macro_disintegration.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/MacroscopicConditionalCauchyDriftFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2353",
+      "title": "Full native unmarked intensity tangent code for arbitrary dates and multilevel algebraic filters",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "At literal 41-power pin all independent projective tangent planes and distinct nonconstant algebraic raw intensity filters of echelon degree have nonvanishing full derivative determinant under the stated rank conditions; includes N−1 arbitrary positive dates and simultaneous multilevel aggregate. Local exact coordinate and finite algebraic field extension, not quantitative conditioning or global competitor uniqueness.",
+      "evidence": [
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/MANIFEST.json",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/README.md",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/audits/2353/independent_tangent_shadow_review.md",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/finite/2353/finite.json",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/finite/2353/lean.txt",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/finite/2353/independent_tangent_shadow_controls.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_intensity_tangent_and_unsigned_shadow.py",
+        "computations/verification/independent_tangent_shadow_controls.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeIntensityTangentAndShadowFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2354",
+      "title": "Exact two-date unsigned projector-response inverse of the native spectrum",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "At every positive actual date, one trace intensity and O(N) even raw moments of its infinitesimal absolute rank-one Haar response identify the powered physical spectrum against arbitrary competitors modulo rotation/reflection. Two coprime dates, including consecutive Heisenberg dates, remove lifting ambiguity modulo dihedral symmetry. No eigenstate address, no rate, no replacement of the physical fixed map by the probe law.",
+      "evidence": [
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/MANIFEST.json",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/README.md",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/audits/2354/independent_tangent_shadow_review.md",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/finite/2354/finite.json",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/finite/2354/lean.txt",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/finite/2354/independent_tangent_shadow_controls.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_intensity_tangent_and_unsigned_shadow.py",
+        "computations/verification/independent_tangent_shadow_controls.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeIntensityTangentAndShadowFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2355",
+      "title": "Actual unmeasured one- and two-copy maximal bare spectral register resolvent",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For true U and Ad U the full centered bare spectral probability-register resolvent tends to zero in Hilbert H^{-s} weak L1 of a single common angular origin, uniformly over cone depths and adaptive H^s probes, s>1/2. Includes exact real boundary and residue variation tail characterization, and explicit bare lower floor; the grouped residue display, not intermediate diagonal energy, is basis independent. No control of the deterministic exceptional angular pin, full V or weak Sine.",
+      "evidence": [
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/MANIFEST.json",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/README.md",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/audits/2355/independent_bare_register_maximal_resolvent.md",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/finite/2355/native_bare_register_maximal_checks.json",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/finite/2355/bare_register_maximal_resolvent_lean.txt",
+        "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/finite/2355/independent_controls.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_bare_register_maximal_resolvent.py",
+        "computations/verification/verify_independent_bare_register.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBareRegisterMaximalResolventFinite.lean"
       ],
       "receipt_counts": {
         "evidence": 6,

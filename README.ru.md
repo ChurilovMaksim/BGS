@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2284 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2347.**
-Доказано в заявленном объёме: 2213; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2292 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2355.**
+Доказано в заявленном объёме: 2221; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,14 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2355](mathematics/fixed-map/registration_trace_2355.md) | Actual unmeasured one- and two-copy maximal bare spectral register resolvent | proved |
+| [BGS-TRACE-2354](mathematics/fixed-map/registration_trace_2354.md) | Exact two-date unsigned projector-response inverse of the native spectrum | proved |
+| [BGS-TRACE-2353](mathematics/fixed-map/registration_trace_2353.md) | Full native unmarked intensity tangent code for arbitrary dates and multilevel algebraic filters | proved |
+| [BGS-TRACE-2352](mathematics/fixed-map/registration_trace_2352.md) | Macroscopic disintegration of secular drift and nonergodic lossless obstruction | proved |
+| [BGS-TRACE-2351](mathematics/fixed-map/registration_trace_2351.md) | Universal microscopic secular lift and exact independent Cauchy escaped intensity | proved |
+| [BGS-TRACE-2350](mathematics/fixed-map/registration_trace_2350.md) | Distinguished-seam exact signed Euler profile throughout all Heisenberg clocks | proved |
+| [BGS-TRACE-2349](mathematics/fixed-map/registration_trace_2349.md) | Exact native colored Euler switch heat profile and extensive negative interference | proved |
+| [BGS-TRACE-2348](mathematics/fixed-map/registration_trace_2348.md) | True unmeasured adaptive bare-register escape over moving polynomial and Heisenberg clocks | proved |
 | [BGS-TRACE-2347](mathematics/fixed-map/registration_trace_2347.md) | Relative Bell-loop control and a square-root block-count crossover at prescribed Heisenberg clocks | proved |
 | [BGS-TRACE-2346](mathematics/fixed-map/registration_trace_2346.md) | Uniform all-order physical balanced-calendar determinant and controlled even expansion | proved |
 | [BGS-TRACE-2345](mathematics/fixed-map/registration_trace_2345.md) | Balanced physical multi-anchor sewing, extensive Fejer offshifts and full Abel-energy identity | proved |
@@ -136,14 +144,6 @@ $$
 | [BGS-TRACE-2342](mathematics/fixed-map/registration_trace_2342.md) | Sparse local certificate all-relative alignment pair union with arbitrary certificate overlaps | proved |
 | [BGS-TRACE-2341](mathematics/fixed-map/registration_trace_2341.md) | Actual one-anchored full-other-cyclic common trajectory language signed union deletion | proved |
 | [BGS-TRACE-2340](mathematics/fixed-map/registration_trace_2340.md) | Uniform actual old lifted arbitrary moving-word renewal and half-expansion stability | proved |
-| [BGS-TRACE-2339](mathematics/fixed-map/registration_trace_2339.md) | Actual unbalanced bipartite collision channels and overlapping shifted pair constraints by Choi dimension imbalance | proved |
-| [BGS-TRACE-2338](mathematics/fixed-map/registration_trace_2338.md) | Actual weighted triple adjacency sewing and disjoint two-shift pair intersection suppression | proved |
-| [BGS-TRACE-2337](mathematics/fixed-map/registration_trace_2337.md) | Actual unchanged explicit lossless synchronized pair scalar calibration at logarithmic duration | proved |
-| [BGS-TRACE-2336](mathematics/fixed-map/registration_trace_2336.md) | General analytic measured-channel gap scope, exact coherent defect identity and weak-measurement Dirichlet consequence | proved |
-| [BGS-TRACE-2335](mathematics/fixed-map/registration_trace_2335.md) | Actual old corrected geometric adjacency pair scalar survival and distinct-geometric aligned cancellation | proved |
-| [BGS-TRACE-2334](mathematics/fixed-map/registration_trace_2334.md) | Actual lossless measured collision channel uniformly depolarizes at logarithmic time in diamond and traceless HS norm | proved |
-| [BGS-TRACE-2333](mathematics/fixed-map/registration_trace_2333.md) | Actual lossless normalized collision channel approximates entanglement breaking at logarithmic time | proved |
-| [BGS-TRACE-2332](mathematics/fixed-map/registration_trace_2332.md) | Actual full partition sparse near-Hamming pair deletion and necessary far-label Abel interference | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

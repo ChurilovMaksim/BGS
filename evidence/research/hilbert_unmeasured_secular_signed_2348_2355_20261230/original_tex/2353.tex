@@ -1,0 +1,155 @@
+\section{The unmarked native intensity map: arbitrary Heisenberg dates
+are local projective
+coordinates}\label{the-unmarked-native-intensity-map-arbitrary-heisenberg-dates-are-local-projective-coordinates}
+
+\textbf{Literal scope.} Let \(N=41^n\), \(n\ge1\), and take the actual
+zero-characteristic \(U=e^{it A_N}M_N\) at any nonzero real algebraic
+\(t\), in particular \(t=10^{-80}N\). Let \(x_i=e^{i\theta_i}\) be its
+eigenvalues in \textbf{any} order. Use radians.
+\(I_m=|\operatorname{Tr}U^m|^2\) is the original unmeasured,
+unsubtracted intensity, \(m>0\). No orbit, detector, time or coupling is
+averaged.
+
+Take \textbf{any} finite set \(S\) of distinct positive integer clocks;
+an algebraic \(k\times |S|\) matrix \(C\) of row rank \(k\); and an
+algebraic \(N\times k\) matrix \(B\) whose columns are independent
+modulo the scalar vector \(\mathbf1\). Here and below algebraic means
+over \(K=\overline{\mathbb Q}\), and complex tangents use the
+complexification of real eigenangle space. Let \(G=C(I_m)_{m\in S}\).
+The completely unmarked Jacobian satisfies
+\[\det[C (\partial_{\theta_i} I_m)_{m,i} B]\ne0.       \tag{1}\] No
+algebraic independence hypothesis on the full eigenvalue list is made.
+The quantifiers hold at the \textbf{same} literal pin simultaneously for
+all the finite date sets and all admissible algebraic filters and angle
+planes. The entries of \(B\) specify directions in angle-space, not
+algebraicity of projectors in a laboratory basis.
+
+\textbf{Consequences.} Choosing every \(k\) rows and \(k\) angle columns
+with \(k\le N-1\) gives all corresponding nonvanishing minors, including
+the actual canonical window and any irregular calendar. With \(k=N-1\),
+\emph{arbitrary} \(N-1\) dates, e.g.~\(N,\ldots,2N-2\), are real
+analytic local coordinates for every ordered native spectrum modulo
+rotation, in a neighborhood of the physical point, for independent real
+algebraic filters. Fewer real scalar readings cannot have an injective
+differential on this whole \(N-1\) dimensional manifold. The canonical
+band of width approximately \(N/2\) by itself supplies fewer than
+\(N-1\) distinct dates: its unclipped individual rows do have full row
+rank, not complete local coordinates. On any \(k\)-dimensional algebraic
+plane of angular velocities, any \(k\) dates or independent algebraic
+filters are a local differential decoder. With a fixed plane of
+dimension \(k\), a nonzero complex velocity in this plane therefore has
+vanishing first intensity response on at most \(k-1\) distinct positive
+dates. In particular every nontranslation \textbf{algebraic} velocity
+has nonzero first response for every nonzero scalar algebraic filter,
+including \(V_N\). Here scalar filter means nonzero positive-clock
+coefficient row; adding constants is irrelevant. For scalar \(C\), the
+entries of the gradient have just the one linear relation over \(K\)
+(their sum is zero).
+
+With \(k=N-1\), the field of the \(N-1\) readings has the \textbf{same
+transcendence degree over \(K\)} as the full projective spectrum; every
+ratio \(x_i/x_j\) is algebraic over that field. Indeed fix a projective
+chart \(z_i=x_i/x_N, i<N\); the readings are Laurent polynomials there,
+with matrix of \(\log z_i\) derivatives invertible by (1). In the
+differentials of \(L=K(z_1,\ldots,z_{N-1})\) over \(K(G)\) this forces
+every \(dz_i=0\). In characteristic zero a finitely generated field
+extension with zero differential module is finite algebraic (use a
+separating transcendence basis). This does \textbf{not} state that all
+\(N-1\) readings are algebraically independent, that arbitrary
+competitors are globally unique, or that the Jacobians have controlled
+smallest singular value. Earlier two-reading independence over previous
+levels and regular-value results concern a \emph{kick-frequency} torus.
+Here derivatives act on full spectral-angle space even where that
+exceeds the dimension of that torus. TRACE386 gives global uniqueness
+modulo dihedral symmetry from the \emph{first} \(\binom N2\) raw
+intensities under a separate hypothesis; TRACE2236 concerns linear
+sampling of single nodes \(x_i^m\) and does not by itself control these
+derivatives of pair sums. On the bare \(41^n\) map repeated eigenvalues
+give identical angle columns, hence many singular minors. This is an
+exact distinction at physical Heisenberg dates, not a scale-uniform
+separation of intensities, not a proof of \(V_N\to8/3\), and not a Sine
+limit.
+
+\subsection{Two independent rank
+selections}\label{two-independent-rank-selections}
+
+For indeterminates \(z_i\ne0\) continue \(I_m\) algebraically as
+\(\sum_{a,b}(z_a/z_b)^m\). Use \(i\partial_{\log z_i}\) for its angular
+derivative, retaining the inverse power (not complex conjugation) away
+from the torus. Ignore the harmless common factor \(i\). For each
+oriented nonloop edge \(e=(a,b)\) write \(r_e=z_a/z_b\),
+\(L_e=B_{a,*}-B_{b,*}\), so the compressed matrix is
+\[C\operatorname{diag}(m)_{m\in S}
+          (r_e^m)_{m,e}(L_e)_{e}.                                   \tag{2}\]
+FM-008's algebraic generator, nonzero nested principal minors, and
+imaginary-time root asymptotics imply that the roots of \(e^{sA}M\),
+\(s\to+\infty\), can be labeled \(z_i(s)=c_i e^{s a_i}(1+o(1))\),
+\(c_i\ne0\), for the real simple generator roots \(a_i\). TRACE1354's
+\(B_2\) property gives distinct ordered nonzero slopes \(b_e=a_a-a_b\);
+a difference coincidence would identify two different unordered sums.
+This holds under \textbf{any} permutation of the branch labels. Exactly
+one orientation of each pair has positive slope. The \(L_e\) from
+positive edges span \(K^k\): a vector annihilating them makes all
+entries of its image under \(B\) equal, hence is zero. Ordering edges by
+descending slope, scan and retain a row iff it raises the span, stopping
+at rank \(k\). The selected tuple of slopes \(w_1>\cdots>w_k>0\)
+dominates, termwise, the descending tuple of \textbf{any} other row
+basis, with a strict inequality somewhere unless the basis is identical.
+In fact the \(j\)-th retained edge is the first prefix reaching rank
+\(j\); any basis must take at least \(j\) edges within the prefix ending
+at its own \(j\)-th edge. This proves dominancy without a
+no-ties-on-sums assumption.
+
+Independently scan columns of \(C\) by descending date, retaining rank
+gains. This gives descending dates \(h_1>\cdots>h_k>0\) dominating any
+other column basis componentwise, strictly unless the same. Apply
+Cauchy--Binet twice to (2); expand each middle power determinant by
+permutations. A term with row basis of slopes \(w'_j\) (possibly
+negative), column basis of dates \(h'_j\), sorted descending, has
+exponent at most
+\[\sum_j h'_j w'_j\ \le\ \sum_j h'_j w_j\ \le\ \sum_j h_j w_j .\] The
+first bound on the exponent is strict rearrangement unless dates and
+distinct slopes are identically ordered, by pairwise swaps; the next
+uses \(h'_j>0\), the last \(w_j>0\). Consequently the maximal term is
+\textbf{unique} and has nonzero leading coefficient: two nonzero basis
+determinants, the product of the selected \(m\)'s, and nonzero powers of
+the \(c_a/c_b\). It cannot cancel. This handles algebraic complex
+coefficients and repeated indices across different edges without any
+tropical independence of the \emph{whole} edge set. For fixed inputs
+after permutation there are finitely many terms; no uniform-in-dimension
+remainder is invoked.
+
+The determinant as a Laurent polynomial in labeled roots has algebraic
+coefficients. Multiply its copies over all permutations of the labels.
+Every factor is nonzero for sufficiently large real imaginary-time
+parameter by the preceding argument with relabeled branches. The product
+is symmetric; after clearing a power of the nonzero determinant of the
+matrix it is a polynomial in elementary symmetric coefficients. Its
+value for \(e^{uA}M\) is consequently a finite exponential polynomial
+with algebraic frequencies and coefficients. It is not identically zero
+by the ray. Collecting coincident frequencies, Lindemann--Weierstrass at
+\(u=it\ne0\) algebraic proves nonvanishing, hence nonvanishing of every
+factor at the original pin. This last step guards against inferring
+nonvanishing merely from the imaginary-time limit of a nonsymmetric
+expression.
+
+\textbf{Optional simultaneous version.} Take any finite set of distinct
+\(41^n\) at the common literal coupling; scale the generator slopes by
+\(N\) within each block. Let each date measure \textbf{only the sum}
+\(\sum_N c_N I_m(N)\), for fixed nonzero algebraic block gains \(c_N\)
+(no separation of the data by level). Use \(D=\sum_N(N-1)\) instead of
+\(N-1\), columns independent modulo blockwise constants, and the same
+arbitrary algebraic filters. All conclusions (1) and the finite
+projective field assertion with \(D\) readings extend. Indeed within
+each block \(B_2\) holds. Across distinct levels TRACE1474 / TRACE826
+give distinct fractional 41-adic valuations modulo one for the scaled
+nonzero genuine generator gaps, their reduced denominator having exact
+41-primary part \(41^{n-1}\), hence no equality of real slopes across
+blocks. Use all intra-block oriented edges in (2), multiplying each row
+by the nonzero \(c_N\); positive edges now span the quotient by
+blockwise constants. The unique-leading proof is unchanged. Symmetrize
+separately within each block and use the common imaginary parameter for
+all scaled generators. Thus the original one-level theorem is not a
+surrogate requiring independently chosen clocks or independently
+randomized couplings. No analogue for arbitrary mixed coupling profiles
+with coincident scaled slopes is asserted.
