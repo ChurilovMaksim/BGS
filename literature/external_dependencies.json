@@ -3454,6 +3454,27 @@
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2218_2225.json#EXT-BROUWER-CLOSED-BALL",
       "dependency_role": "Continuous self-map of finite positive-radius Euclidean ball has a fixed point; native winding and pressure derived by project proof.",
       "source_url": "https://isabelle.in.tum.de/library/HOL/HOL-Analysis/Brouwer_Fixpoint.html"
+    },
+    {
+      "id": "EXT-KONTOYIANNIS-HARREMOES-JOHNSON-2005-POISSON-ENTROPY",
+      "authors": [
+        "Ioannis Kontoyiannis",
+        "Peter Harremoës",
+        "Oliver Johnson"
+      ],
+      "title": "Entropy and the law of small numbers",
+      "identifier": "arXiv:math/0211020",
+      "pinned_version": "Primary arXiv PDF checked 2026-12-29",
+      "locator": "Theorem 1, equation (5), PDF p.3 of primary arXiv:math/0211020: relative entropy of a sum of independent Bernoulli variables against the Poisson law of equal mean is at most sum(p_i^3/(1−p_i))/sum p_i.",
+      "checked_on": "2026-12-29",
+      "mapping": "2226 only uses iid Bernoulli p<1 and product additivity for the binomial-vs-Poisson count comparison; neither the genuine common-clock Haar torus law nor the heterogeneous likelihood asymptotic is supplied by the reference.",
+      "project_sources": [
+        "mathematics/fixed-map/native_polynomial_clock_poisson_fields_and_quadratic_channel_transition.md",
+        "evidence/research/hilbert_2226_2234_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2226_2234.json#EXT-KONTOYIANNIS-HARREMOES-JOHNSON-2005-POISSON-ENTROPY",
+      "dependency_role": "Independent Bernoulli count Poisson relative entropy estimate only, no native clock or heterogeneous comparison theorem.",
+      "source_url": "https://arxiv.org/pdf/math/0211020"
     }
   ]
 }

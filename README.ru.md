@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2162 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2225.**
-Доказано в заявленном объёме: 2091; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2171 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2234.**
+Доказано в заявленном объёме: 2100; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,15 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2234](mathematics/fixed-map/registration_trace_2234.md) | One native probe on a complete Heisenberg band: exact Haar variance, all limit laws, Gaussian criterion and sharp passive square-root tooth | proved |
+| [BGS-TRACE-2233](mathematics/fixed-map/registration_trace_2233.md) | Near-half-entropy top-Weyl uncertainty at true Heisenberg and later clocks with a labelled Choi register | proved |
+| [BGS-TRACE-2232](mathematics/fixed-map/registration_trace_2232.md) | Deterministic forward physical polarizations disperse, with sparse coherent spectral readouts | proved |
+| [BGS-TRACE-2231](mathematics/fixed-map/registration_trace_2231.md) | One near-minimal universal far-pulse dictionary covers all short target channels; exact conditional sampler for closed native labels | proved |
+| [BGS-TRACE-2230](mathematics/fixed-map/registration_trace_2230.md) | Single-sample family estimates the complete native short-pulse response and two-time moment process uniformly with no clock logarithm | proved |
+| [BGS-TRACE-2229](mathematics/fixed-map/registration_trace_2229.md) | The actual canonical pin equals an exact midpoint defect of a positive convex short-pulse response | proved |
+| [BGS-TRACE-2228](mathematics/fixed-map/registration_trace_2228.md) | Simultaneous genuine multiscale W6 log-modulus pressure and a sharp ambient alias threshold at growing dimension | proved |
+| [BGS-TRACE-2227](mathematics/fixed-map/registration_trace_2227.md) | Complete heterogeneous multiwindow transition of the true shared polynomial-clock fields | proved |
+| [BGS-TRACE-2226](mathematics/fixed-map/registration_trace_2226.md) | Independent polynomial clocks at the literal algebraic pin produce Poisson window fields and a sharp quadratic-channel transition | proved |
 | [BGS-TRACE-2225](mathematics/fixed-map/registration_trace_2225.md) | True primitive W6 arguments and wrapped log moduli occupy all resolved joint boxes with full pressure and genuine negative signed sectors | proved |
 | [BGS-TRACE-2224](mathematics/fixed-map/registration_trace_2224.md) | Binary homoclinic steering of quantitative genuine vector pressure down to stretched-exponential resolution | proved |
 | [BGS-TRACE-2223](mathematics/fixed-map/registration_trace_2223.md) | Single-clock high-harmonic local action support and full true primitive pressure in each sufficiently resolved arc | proved |
@@ -135,15 +144,6 @@ $$
 | [BGS-TRACE-2221](mathematics/fixed-map/registration_trace_2221.md) | Simultaneous phase-sensitive reconstruction of the entire mixed tensor ball by one native prefix and sharp Hermite costs | proved |
 | [BGS-TRACE-2220](mathematics/fixed-map/registration_trace_2220.md) | Exact optimal fixed-order balanced signed channels, one real trace-intensity extremizer and all fixed-p costs | proved |
 | [BGS-TRACE-2219](mathematics/fixed-map/registration_trace_2219.md) | Exact-period vector rotation support of a fixed Dini local action fills its connected moving subtorus | proved |
-| [BGS-TRACE-2218](mathematics/fixed-map/registration_trace_2218.md) | Every deterministic native forward word has almost maximal Weyl spreading and every short monodromy has an exact time register | proved |
-| [BGS-TRACE-2217](mathematics/fixed-map/registration_trace_2217.md) | All-order multiplicative nonresonance modulo determinant of the actual native Floquet spectrum at every nonzero algebraic coupling | proved |
-| [BGS-TRACE-2216](mathematics/fixed-map/registration_trace_2216.md) | One immutable genuine orbit address simultaneously paves true signed W6 across all dimensions, clocks and address depths | proved |
-| [BGS-TRACE-2215](mathematics/fixed-map/registration_trace_2215.md) | Universal Brownian memory spectral band for every measurable mask, explicit interval spectral type and its sharp high-order erasure cutoff | proved |
-| [BGS-TRACE-2214](mathematics/fixed-map/registration_trace_2214.md) | Critical pressure-scale dimension-compatible actions can prescribe every native band; Dini local actions have a sharp primitive-window rigidity dichotomy | proved |
-| [BGS-TRACE-2213](mathematics/fixed-map/registration_trace_2213.md) | Uniform all-order Edgeworth expansion for the true hard-matching Bessel saddle with sharp dense and sparse first coefficients | proved |
-| [BGS-TRACE-2212](mathematics/fixed-map/registration_trace_2212.md) | Sharp scalar conditioning cost for the actual marked trace and the distinct positive Haar exponential threshold | proved |
-| [BGS-TRACE-2211](mathematics/fixed-map/registration_trace_2211.md) | Exact optimal fixed-port spectral surgery for up to four packets of arbitrary multiplicities, with true native levels through 41^48 | proved |
-| [BGS-TRACE-2210](mathematics/fixed-map/registration_trace_2210.md) | One clock-independent short native pulse exactly reconstructs the full unmarked adjoint channel; sharp signed costs and positive zero-path price | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

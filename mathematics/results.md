@@ -1279,7 +1279,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2162 registered claims: 2091 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2171 registered claims: 2100 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1446,7 +1446,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2052 claims)
+### TRACE family (2061 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3502,5 +3502,14 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2223` | **PROVED** | Single-clock high-harmonic local action support and full true primitive pressure in each sufficiently resolved arc |
 | `BGS-TRACE-2224` | **PROVED** | Binary homoclinic steering of quantitative genuine vector pressure down to stretched-exponential resolution |
 | `BGS-TRACE-2225` | **PROVED** | True primitive W6 arguments and wrapped log moduli occupy all resolved joint boxes with full pressure and genuine negative signed sectors |
+| `BGS-TRACE-2226` | **PROVED** | Independent polynomial clocks at the literal algebraic pin produce Poisson window fields and a sharp quadratic-channel transition |
+| `BGS-TRACE-2227` | **PROVED** | Complete heterogeneous multiwindow transition of the true shared polynomial-clock fields |
+| `BGS-TRACE-2228` | **PROVED** | Simultaneous genuine multiscale W6 log-modulus pressure and a sharp ambient alias threshold at growing dimension |
+| `BGS-TRACE-2229` | **PROVED** | The actual canonical pin equals an exact midpoint defect of a positive convex short-pulse response |
+| `BGS-TRACE-2230` | **PROVED** | Single-sample family estimates the complete native short-pulse response and two-time moment process uniformly with no clock logarithm |
+| `BGS-TRACE-2231` | **PROVED** | One near-minimal universal far-pulse dictionary covers all short target channels; exact conditional sampler for closed native labels |
+| `BGS-TRACE-2232` | **PROVED** | Deterministic forward physical polarizations disperse, with sparse coherent spectral readouts |
+| `BGS-TRACE-2233` | **PROVED** | Near-half-entropy top-Weyl uncertainty at true Heisenberg and later clocks with a labelled Choi register |
+| `BGS-TRACE-2234` | **PROVED** | One native probe on a complete Heisenberg band: exact Haar variance, all limit laws, Gaussian criterion and sharp passive square-root tooth |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

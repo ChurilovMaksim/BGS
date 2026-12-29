@@ -1,0 +1,230 @@
+[
+  {
+    "name": "scientific_registry",
+    "command": [
+      "python",
+      "-B",
+      "computations/verification/scientific_registry_audit.py"
+    ],
+    "returncode": 0,
+    "stdout": "scientific-registry-audit: OK (2171 claims, 173 external dependencies)\n",
+    "stderr": "",
+    "seconds": 13.616
+  },
+  {
+    "name": "repository",
+    "command": [
+      "python",
+      "-B",
+      "computations/verification/repository_audit.py"
+    ],
+    "returncode": 0,
+    "stdout": "PASS check_canonical_identity\nPASS check_required\nPASS check_retired_julia\nPASS check_archive_contract\nPASS check_manuscript_surface\nPASS check_workflows\nPASS check_maintenance_surface\nPASS check_cpp_coverage\nPASS check_lean_coverage\nPASS check_bilingual_readmes\nPASS check_active_markdown_links\nPASS repository_audit\n",
+    "stderr": "",
+    "seconds": 20.779
+  },
+  {
+    "name": "text_control",
+    "command": [
+      "python",
+      "-B",
+      "computations/verification/text_control_audit.py"
+    ],
+    "returncode": 0,
+    "stdout": "Maintained-text C0/UTF-8 audit passed (binary/evidence/archive/papers excluded).\n",
+    "stderr": "",
+    "seconds": 21.593
+  },
+  {
+    "name": "bibliographic",
+    "command": [
+      "python",
+      "-B",
+      "computations/verification/bibliographic_metadata_audit.py",
+      "--self-test"
+    ],
+    "returncode": 0,
+    "stdout": "bibliographic-metadata-audit: 1559 mutation tests passed\nbibliographic-metadata-audit: OK: 173 cached identities match; application coverage={'verified_application_scoped': 42, 'verified_conditional_translation': 3, 'verified_application': 3, 'verified_application_scoped_historical_unregistered': 1, 'verified_application_via_alternate_source_exact_locator_unverified': 1, 'verified_qualitative_translation': 1, 'verified_algebraic_time_application': 1, 'verified_repaired_effective_gap_application': 1, 'verified_reference_translation': 1, 'verified_degree_hypothesis_only': 1, 'verified_finite_kernel_translation': 1, 'verified_spatial_ergodicity_application': 1, 'verified_source_application_scoped': 7, 'verified_attribution_or_law_identification': 4, 'verified_application_scoped_local_box': 1, 'verified_imported_coherent_projector_and_boundary_application': 1, 'verified_imported_generalized_emi_body_application': 1, 'scoped-reviewed-input-or-prior-formula': 7, 'scoped-review-carried-forward': 6, 'primary-source-hypotheses-checked': 6, 'verified_application_reviewed_in_note': 2, 'verified_application_scoped_primary_author_version': 1, 'verified_application_scoped_alternative_original': 1, 'verified_application_with_supplementary_primary_theorem': 1, 'author_and_referee_checked_application': 4, 'verification_pending_in_project': 1, 'scoped_application_checked': 71, 'verified_application_via_registered_alternative': 2}\nNON-CLAIM: metadata agreement and locator hits do not establish theorem applicability.\n",
+    "stderr": "",
+    "seconds": 8.314
+  },
+  {
+    "name": "wave2",
+    "command": [
+      "python",
+      "-B",
+      "computations/verification/wave2_integration_audit.py"
+    ],
+    "returncode": 0,
+    "stdout": "{\n  \"status\": \"passed\",\n  \"immutable_copies\": 92,\n  \"prepared_copies\": 85,\n  \"ward_sealed_files\": 7,\n  \"reviewed_input_pins\": 50,\n  \"scoped_cards\": 6,\n  \"new_theorem_ids\": 5,\n  \"historical_prior_claims\": 96,\n  \"unchanged_prior_claims\": 3,\n  \"explicitly_amended_prior_claims\": 93,\n  \"wrapper_links\": 36,\n  \"replay_tasks\": 8,\n  \"bounded_domains\": 6,\n  \"private_XML_extracts\": 0,\n  \"unavailable_Ward_archive_replayed\": false,\n  \"scope\": \"Mapping, bytes, status and links; not proof audit or aggregate suite.\"\n}\n",
+    "stderr": "",
+    "seconds": 0.376
+  },
+  {
+    "name": "scope",
+    "command": [
+      "python",
+      "-B",
+      "computations/maintenance/render_manuscript_scope.py",
+      "--check"
+    ],
+    "returncode": 0,
+    "stdout": "manuscript-scope: OK (2171 claims)\n",
+    "stderr": "",
+    "seconds": 27.046
+  },
+  {
+    "name": "appendix",
+    "command": [
+      "python",
+      "-B",
+      "computations/maintenance/render_appendix_a.py",
+      "--check"
+    ],
+    "returncode": 0,
+    "stdout": "appendix-a: OK\n",
+    "stderr": "",
+    "seconds": 20.515
+  },
+  {
+    "name": "results",
+    "command": [
+      "python",
+      "-B",
+      "computations/maintenance/render_results.py",
+      "--check"
+    ],
+    "returncode": 0,
+    "stdout": "results-render: OK\n",
+    "stderr": "",
+    "seconds": 4.18
+  },
+  {
+    "name": "registry",
+    "command": [
+      "python",
+      "-B",
+      "computations/maintenance/render_claim_registry.py",
+      "--check"
+    ],
+    "returncode": 0,
+    "stdout": "claim-registry-render: OK\n",
+    "stderr": "",
+    "seconds": 0.19
+  },
+  {
+    "name": "research",
+    "command": [
+      "python",
+      "-B",
+      "computations/maintenance/render_research_views.py",
+      "--check"
+    ],
+    "returncode": 0,
+    "stdout": "Research navigation views synchronized\n",
+    "stderr": "",
+    "seconds": 1.483
+  },
+  {
+    "name": "status",
+    "command": [
+      "python",
+      "-B",
+      "computations/maintenance/render_status.py",
+      "--check"
+    ],
+    "returncode": 0,
+    "stdout": "status-render: OK\n",
+    "stderr": "",
+    "seconds": 12.847
+  },
+  {
+    "name": "asset_test",
+    "command": [
+      "python",
+      "-B",
+      "computations/maintenance/tests/test_hilbert_eighth_sources.py"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.534s\n\nOK\n",
+    "seconds": 0.855
+  },
+  {
+    "name": "canonical",
+    "command": [
+      "python",
+      "-B",
+      "evidence/research/hilbert_2226_2234_20261229/replay_canonical_render.py"
+    ],
+    "returncode": 0,
+    "stdout": "exact full-source render PASS 11 proofs\n",
+    "stderr": "",
+    "seconds": 1.32
+  },
+  {
+    "name": "external_epoch_fixture",
+    "command": [
+      "python",
+      "-B",
+      "computations/maintenance/tests/test_external_epoch_preservation.py"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "......................\n----------------------------------------------------------------------\nRan 22 tests in 2.388s\n\nOK\n",
+    "seconds": 2.694
+  },
+  {
+    "name": "main_reconcile_inventory",
+    "command": [
+      "python",
+      "-B",
+      "computations/maintenance/reconcile_claim_inventory.py",
+      "--check"
+    ],
+    "returncode": 0,
+    "stdout": "claim-inventory: current metadata, no proof inference\n",
+    "stderr": "",
+    "seconds": 0.745
+  },
+  {
+    "name": "main_registry_preflight",
+    "command": [
+      "python",
+      "-B",
+      "computations/maintenance/registry_preflight.py",
+      "--output-dir",
+      "/tmp/hilbert-main-eighth-registry-preflight"
+    ],
+    "returncode": 0,
+    "stdout": "scientific_registry_audit.py: PASS\nbibliographic_metadata_audit.py: PASS\nrender_bibliography.py: PASS\nrender_claim_registry.py: PASS\nrender_errata.py: PASS\nrender_research_views.py: PASS\nrender_status.py: PASS\nrender_results.py: PASS\nrender_appendix_a.py: PASS\nrender_manuscript_scope.py: PASS\nfrozen_packets.py: PASS\nrepository_audit.py: PASS\ntext_control_audit.py: PASS\n",
+    "stderr": "",
+    "seconds": 120.446
+  },
+  {
+    "name": "main_registry_union_tests",
+    "command": [
+      "python",
+      "-B",
+      "computations/maintenance/tests/test_registry_union.py"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.002s\n\nOK\n",
+    "seconds": 0.128
+  },
+  {
+    "name": "main_inventory_tests",
+    "command": [
+      "python",
+      "-B",
+      "-m",
+      "unittest",
+      "computations.maintenance.tests.test_claim_inventory_reconciliation"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": ".............\n----------------------------------------------------------------------\nRan 13 tests in 0.408s\n\nOK\n",
+    "seconds": 0.511
+  }
+]

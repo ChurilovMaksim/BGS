@@ -1314,3 +1314,12 @@ import Bgs.OptimalSparseChargeFinite
 import Bgs.W6ActualSpiralFinite
 import Bgs.W6BinaryVectorSteeringFinite
 import Bgs.W6ResolvedLocalActionFinite
+import Bgs.NativeBandFluctuationFinite
+import Bgs.NativeClockPoissonScoreFinite
+import Bgs.NativeConvexSusceptibilityFinite
+import Bgs.NativeForwardPolarizationSparseFinite
+import Bgs.NativeHeterogeneousClockFinite
+import Bgs.NativeLateWeylFrameFinite
+import Bgs.NativeTrueModulusMultiplexFinite
+import Bgs.NativeUniformResponseProcessFinite
+import Bgs.NativeUniversalPulseDictionaryFinite
