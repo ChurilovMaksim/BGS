@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle46/independent.py", line 40, in <module>
+    m={0:1,1:0,2:3,3:2};req(cycles(m)==2,'bad_replica_match')
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle46/independent.py", line 10, in req
+    if not x:raise ArithmeticError(k)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: bad_replica_match

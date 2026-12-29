@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle60/negative.py", line 9, in <module>
+    elif m=='zero_mass_strip':ck(0>F(1,100))
+                              ^^^^^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle60/negative.py", line 4, in ck
+    if not v:raise ArithmeticError('adverse mutant rejected: '+sys.argv[1])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: adverse mutant rejected: zero_mass_strip

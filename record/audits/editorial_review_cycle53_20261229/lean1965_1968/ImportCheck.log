@@ -1,0 +1,96 @@
+Bgs.MonitorGaugeBridgeConstituents.soft_loss_identity.{u_1} {I : Type u_1} [Fintype I] (B F : I → Bool) (z : ℂ)
+  (x : I → ℂ) :
+  ∑ i, (‖x i‖ ^ 2 - ‖Bgs.MonitorGaugeBridgeConstituents.softStep B F z x i‖ ^ 2) =
+    ∑ i, if B i = true then 0 else if F i = true then (1 - ‖z‖ ^ 2) * ‖x i‖ ^ 2 else ‖x i‖ ^ 2
+'Bgs.MonitorGaugeBridgeConstituents.soft_loss_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MonitorGaugeBridgeConstituents.soft_loss_lower.{u_1} {I : Type u_1} [Fintype I] (B F : I → Bool) (z : ℂ)
+  (x : I → ℂ) :
+  ((1 - ‖z‖ ^ 2) * ∑ i, if B i = true then 0 else ‖x i‖ ^ 2) ≤
+    ∑ i, (‖x i‖ ^ 2 - ‖Bgs.MonitorGaugeBridgeConstituents.softStep B F z x i‖ ^ 2)
+'Bgs.MonitorGaugeBridgeConstituents.soft_loss_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MonitorGaugeBridgeConstituents.soft_loss_upper.{u_1} {I : Type u_1} [Fintype I] (B F : I → Bool) (z : ℂ)
+  (x : I → ℂ) :
+  ∑ i, (‖x i‖ ^ 2 - ‖Bgs.MonitorGaugeBridgeConstituents.softStep B F z x i‖ ^ 2) ≤
+    ∑ i, if B i = true then 0 else ‖x i‖ ^ 2
+'Bgs.MonitorGaugeBridgeConstituents.soft_loss_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MonitorGaugeBridgeConstituents.soft_step_movement.{u_1} {I : Type u_1} [Fintype I] (B F : I → Bool) (z : ℂ)
+  (x : I → ℂ) (hz : ‖z‖ ≤ 1) :
+  ∑ i, ‖Bgs.MonitorGaugeBridgeConstituents.softStep B F z x i - x i‖ ^ 2 ≤ 4 * ∑ i, if B i = true then 0 else ‖x i‖ ^ 2
+'Bgs.MonitorGaugeBridgeConstituents.soft_step_movement' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MonitorGaugeBridgeConstituents.witness_triple_square (a b c : ℝ) :
+  (a + b) ^ 2 + (a + 2 * b + c) ^ 2 ≤ 8 * (a ^ 2 + b ^ 2 + c ^ 2)
+'Bgs.MonitorGaugeBridgeConstituents.witness_triple_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MonitorGaugeBridgeConstituents.movement_counting.{u_1} {I : Type u_1} [Fintype I] (l : I → ℝ) :
+  (2 * ∑ i, l i) ^ 2 ≤ 4 * ↑(Fintype.card I) * ∑ i, l i ^ 2
+'Bgs.MonitorGaugeBridgeConstituents.movement_counting' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MonitorGaugeBridgeConstituents.nonzero_witness_budget (δ L : ℝ) (hδ : 0 ≤ δ) (h : δ * (1 - 2 * L) ≤ 8 * L) :
+  δ / (8 + 2 * δ) ≤ L
+'Bgs.MonitorGaugeBridgeConstituents.nonzero_witness_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MonitorGaugeBridgeConstituents.half_disk_geometric (n : ℕ) : ∑ j ∈ Finset.range (n + 1), 2 ^ j = 2 ^ (n + 1) - 1
+'Bgs.MonitorGaugeBridgeConstituents.half_disk_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MonitorGaugeBridgeConstituents.signed_atom_bits.{u_1, u_2} {I : Type u_1} {J : Type u_2} (row : J → I → ℤ)
+  (h : ∀ (j : J) (i : I), row j i = -1 ∨ row j i = 0 ∨ row j i = 1) (a b : I) :
+  (∀ (j : J), row j a = row j b) ↔ ∀ (j : J), (row j a = 1 ↔ row j b = 1) ∧ (row j a = -1 ↔ row j b = -1)
+'Bgs.MonitorGaugeBridgeConstituents.signed_atom_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MonitorGaugeBridgeConstituents.signed_row_reversal.{u_1, u_2} {I : Type u_1} [Fintype I] {A : Type u_2}
+  [AddCommGroup A] (row : I → ℤ) (x : I → A) (target : A) : ∑ i, row i • x i = target ↔ ∑ i, -row i • x i = -target
+'Bgs.MonitorGaugeBridgeConstituents.signed_row_reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MonitorGaugeBridgeConstituents.augmented_singleton_fixed.{u_1, u_2} {I : Type u_1} {J : Type u_2} (row : J → I → ℤ)
+  (p : Equiv.Perm I) (a : I) (j : J) (h : ∀ (b : I), row j b = row j a → b = a)
+  (hp : ∀ (j : J) (i : I), row j (p i) = row j i) : p a = a
+'Bgs.MonitorGaugeBridgeConstituents.augmented_singleton_fixed' depends on axioms: [Quot.sound]
+Bgs.MonitorGaugeBridgeConstituents.overlapping_pair_fixed.{u_1} {I : Type u_1} [DecidableEq I] (S T : Finset I) (a : I)
+  (p : Equiv.Perm I) (ha : S ∩ T = {a}) (hS : ∀ (i : I), i ∈ S ↔ p i ∈ S) (hT : ∀ (i : I), i ∈ T ↔ p i ∈ T) : p a = a
+'Bgs.MonitorGaugeBridgeConstituents.overlapping_pair_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MonitorGaugeBridgeConstituents.singleton_row_eq.{u_1, u_2} {I : Type u_1} [Fintype I] [DecidableEq I] {A : Type u_2}
+  [AddCommGroup A] (x : I → A) (a : I) : ∑ i, (if i = a then 1 else 0) • x i = x a
+'Bgs.MonitorGaugeBridgeConstituents.singleton_row_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MonitorGaugeBridgeConstituents.signed_pair_row_eq.{u_1, u_2} {I : Type u_1} [Fintype I] [DecidableEq I]
+  {A : Type u_2} [AddCommGroup A] (x : I → A) (a b : I) (η : ℤ) :
+  ∑ i, ((if i = a then 1 else 0) - η * if i = b then 1 else 0) • x i = x a - η • x b
+'Bgs.MonitorGaugeBridgeConstituents.signed_pair_row_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MonitorGaugeBridgeConstituents.invariant_soft_monomial.{u_1} {I : Type u_1} [Fintype I] (bad : I → Bool) (z : ℂ) :
+  (∏ i, if bad i = true then z else 1) = z ^ {i | bad i = true}.card
+'Bgs.MonitorGaugeBridgeConstituents.invariant_soft_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MonitorGaugeBridgeConstituents.gauge_telescope_pair.{u_1} {R : Type u_1} [Ring R] (A B G H H' J' : R)
+  (hH : H * H' = 1) : J' * B * H * (H' * A * G) = J' * (B * A) * G
+'Bgs.MonitorGaugeBridgeConstituents.gauge_telescope_pair' depends on axioms: [propext]
+Bgs.MonitorGaugeBridgeConstituents.gauge_full_telescope.{u_1} {R : Type u_1} [Ring R] (A B G H : ℕ → R)
+  (hG : ∀ (n : ℕ), G n * H n = 1) (hH : ∀ (n : ℕ), H n * G n = 1) (hB : ∀ (n : ℕ), B n = H (n + 1) * A n * G n)
+  (n : ℕ) : Bgs.MonitorGaugeBridgeConstituents.chron B n = H n * Bgs.MonitorGaugeBridgeConstituents.chron A n * G 0
+'Bgs.MonitorGaugeBridgeConstituents.gauge_full_telescope' depends on axioms: [propext]
+Bgs.MonitorGaugeBridgeConstituents.ordered_independent_product.{u_1, u_2, u_3} {R : Type u_1} [Ring R] {I : Type u_2}
+  {J : Type u_3} [Fintype I] [Fintype J] (A : I → R) (B : J → R) : ∑ j, ∑ i, B j * A i = (∑ j, B j) * ∑ i, A i
+'Bgs.MonitorGaugeBridgeConstituents.ordered_independent_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.MonitorGaugeBridgeConstituents.bridge_endpoint_solution.{u_2} {S : Type u_2} [CommRing S] (x y u v : S)
+  (h : 4 * u = x) (hv : v = y - 3 * u) : (4 * u, 3 * u + v) = (x, y)
+'Bgs.MonitorGaugeBridgeConstituents.bridge_endpoint_solution' depends on axioms: [propext]
+Bgs.MonitorGaugeBridgeConstituents.bridge_endpoint_unique.{u_2} {S : Type u_2} [CommRing S] [Invertible 4]
+  (u v u' v' : S) (h : (4 * u, 3 * u + v) = (4 * u', 3 * u' + v')) : u = u' ∧ v = v'
+'Bgs.MonitorGaugeBridgeConstituents.bridge_endpoint_unique' depends on axioms: [propext]
+Bgs.MonitorGaugeBridgeConstituents.bridge_uniform_fibre.{u_2} (S : Type u_2) [CommRing S] [Invertible 4] [Fintype S]
+  [DecidableEq S] (xy : S × S) : {uv | (Bgs.MonitorGaugeBridgeConstituents.bridgeEndpointEquiv S) uv = xy}.card = 1
+'Bgs.MonitorGaugeBridgeConstituents.bridge_uniform_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MonitorGaugeBridgeConstituents.mixed_phase_strip (g x y : ℂ) (q u : ℕ) (hg : g * star g = 1) :
+  (g * x) ^ (q + u) * star (g * x) ^ q * star (g * y) ^ u = x ^ (q + u) * star x ^ q * star y ^ u
+'Bgs.MonitorGaugeBridgeConstituents.mixed_phase_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MonitorGaugeBridgeConstituents.mixed_phase_division (g x y : ℂ) (q u : ℕ) (hg : g * star g = 1) (hy : y ≠ 0) :
+  (g * x) ^ (q + u) * star (g * x) ^ q * star (g * y) ^ u / star y ^ u = x ^ (q + u) * star x ^ q
+'Bgs.MonitorGaugeBridgeConstituents.mixed_phase_division' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MonitorGaugeBridgeConstituents.radial_phase_invariance (g x : ℂ) (p : ℕ) (h : ‖g‖ = 1) :
+  ‖g * x‖ ^ (2 * p) = ‖x‖ ^ (2 * p)
+'Bgs.MonitorGaugeBridgeConstituents.radial_phase_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MonitorGaugeBridgeConstituents.phase_robust_uniform_coefficient.{u_1} {I : Type u_1} [Fintype I] (w ζ : I → ℂ)
+  (h : ∀ (i : I), ‖ζ i‖ = 1) : ‖∑ i, ζ i * w i‖ ^ 2 ≤ ↑(Fintype.card I) * ∑ i, ‖w i‖ ^ 2
+'Bgs.MonitorGaugeBridgeConstituents.phase_robust_uniform_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.MonitorGaugeBridgeConstituents.charge_variance.{u_1} {I : Type u_1} [Fintype I] [DecidableEq I] (b : I → ℝ) (V : ℝ)
+  (C : I → I → ℝ) (h : ∀ (i j : I), C i j = if i = j then V else 0) : ∑ i, ∑ j, b i * b j * C i j = V * ∑ i, b i ^ 2
+'Bgs.MonitorGaugeBridgeConstituents.charge_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.MonitorGaugeBridgeConstituents.charge_variance_nonzero.{u_1} {I : Type u_1} [Fintype I] (b : I → ℝ) (V : ℝ)
+  (hV : 0 < V) (hb : ∑ i, b i ≠ 0) : 0 < V * ∑ i, b i ^ 2
+'Bgs.MonitorGaugeBridgeConstituents.charge_variance_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0

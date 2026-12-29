@@ -1,0 +1,63 @@
+import Bgs.StripeQuotientConstituents
+#check Bgs.StripeQuotientConstituents.coefficientNorms
+#print axioms Bgs.StripeQuotientConstituents.coefficientNorms
+#check Bgs.StripeQuotientConstituents.mixedCoefficientSeparation
+#print axioms Bgs.StripeQuotientConstituents.mixedCoefficientSeparation
+#check Bgs.StripeQuotientConstituents.exactMixedSolve
+#print axioms Bgs.StripeQuotientConstituents.exactMixedSolve
+#check Bgs.StripeQuotientConstituents.unitPowerLipschitz
+#print axioms Bgs.StripeQuotientConstituents.unitPowerLipschitz
+#check Bgs.StripeQuotientConstituents.unitProductCorrection
+#print axioms Bgs.StripeQuotientConstituents.unitProductCorrection
+#check Bgs.StripeQuotientConstituents.matchedToRobust
+#print axioms Bgs.StripeQuotientConstituents.matchedToRobust
+#check Bgs.StripeQuotientConstituents.stripeErrorAbsorption
+#print axioms Bgs.StripeQuotientConstituents.stripeErrorAbsorption
+#check Bgs.StripeQuotientConstituents.twoStepLossArithmetic
+#print axioms Bgs.StripeQuotientConstituents.twoStepLossArithmetic
+#check Bgs.StripeQuotientConstituents.z0SquareSeparation
+#print axioms Bgs.StripeQuotientConstituents.z0SquareSeparation
+#check Bgs.StripeQuotientConstituents.z0SeventhSeparation
+#print axioms Bgs.StripeQuotientConstituents.z0SeventhSeparation
+#check Bgs.StripeQuotientConstituents.normReverseDifference
+#print axioms Bgs.StripeQuotientConstituents.normReverseDifference
+#check Bgs.StripeQuotientConstituents.geom7AtNegOne
+#print axioms Bgs.StripeQuotientConstituents.geom7AtNegOne
+#check Bgs.StripeQuotientConstituents.geom7NearNegOne
+#print axioms Bgs.StripeQuotientConstituents.geom7NearNegOne
+#check Bgs.StripeQuotientConstituents.matchedPhaseDetection
+#print axioms Bgs.StripeQuotientConstituents.matchedPhaseDetection
+#check Bgs.StripeQuotientConstituents.matchedDifferenceFactor
+#print axioms Bgs.StripeQuotientConstituents.matchedDifferenceFactor
+#check Bgs.StripeQuotientConstituents.normalizedDifferenceTwo
+#print axioms Bgs.StripeQuotientConstituents.normalizedDifferenceTwo
+#check Bgs.StripeQuotientConstituents.normalizedDifferenceSeven
+#print axioms Bgs.StripeQuotientConstituents.normalizedDifferenceSeven
+#check Bgs.StripeQuotientConstituents.matchedPositionSeparation
+#print axioms Bgs.StripeQuotientConstituents.matchedPositionSeparation
+#check Bgs.StripeQuotientConstituents.quotientKernelIntersectionCard
+#print axioms Bgs.StripeQuotientConstituents.quotientKernelIntersectionCard
+#check Bgs.StripeQuotientConstituents.residualCosetIntersection
+#print axioms Bgs.StripeQuotientConstituents.residualCosetIntersection
+#check Bgs.StripeQuotientConstituents.subgroupIntersectionExponent
+#print axioms Bgs.StripeQuotientConstituents.subgroupIntersectionExponent
+#check Bgs.StripeQuotientConstituents.affineFiberCard
+#print axioms Bgs.StripeQuotientConstituents.affineFiberCard
+#check Bgs.StripeQuotientConstituents.affineFiberEmpty
+#print axioms Bgs.StripeQuotientConstituents.affineFiberEmpty
+#check Bgs.StripeQuotientConstituents.lowExponentKill
+#print axioms Bgs.StripeQuotientConstituents.lowExponentKill
+#check Bgs.StripeQuotientConstituents.hiddenRepresentationBound
+#print axioms Bgs.StripeQuotientConstituents.hiddenRepresentationBound
+#check Bgs.StripeQuotientConstituents.robustPositionSeparation
+#print axioms Bgs.StripeQuotientConstituents.robustPositionSeparation
+#check Bgs.StripeQuotientConstituents.twoStepActualLoss
+#print axioms Bgs.StripeQuotientConstituents.twoStepActualLoss
+#check Bgs.StripeQuotientConstituents.squaredLossToNormGap
+#print axioms Bgs.StripeQuotientConstituents.squaredLossToNormGap
+#check Bgs.StripeQuotientConstituents.actualConservativeGap
+#print axioms Bgs.StripeQuotientConstituents.actualConservativeGap
+#check Bgs.StripeQuotientConstituents.exactPrimitiveReconstruct
+#print axioms Bgs.StripeQuotientConstituents.exactPrimitiveReconstruct
+#check Bgs.StripeQuotientConstituents.finiteEntryL2
+#print axioms Bgs.StripeQuotientConstituents.finiteEntryL2

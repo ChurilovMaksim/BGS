@@ -1,0 +1,32 @@
+Bgs.NativeAllTowerFullSecular.privateRemains (privateCount lowerCount consumed : Nat) (h₁ : lowerCount < privateCount)
+  (h₂ : consumed ≤ lowerCount) : 0 < privateCount - consumed
+'Bgs.NativeAllTowerFullSecular.privateRemains' depends on axioms: [propext, Quot.sound]
+Bgs.NativeAllTowerFullSecular.lowerPairsStrict (p l : Nat) (hp : 0 < p) (h : 3360 * l ≤ 1681 * p) : l < p
+'Bgs.NativeAllTowerFullSecular.lowerPairsStrict' depends on axioms: [propext, Quot.sound]
+Bgs.NativeOrderZeroSublinearChordFinite.commutatorDifference (c cs a ashift : Rat) :
+  c * ashift - a * cs = c * (ashift - a) + a * (c - cs)
+'Bgs.NativeOrderZeroSublinearChordFinite.commutatorDifference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.NativeOrderZeroSublinearChordFinite.squareDifference (x y : Rat) : x * x - y * y = (x - y) * (x + y)
+'Bgs.NativeOrderZeroSublinearChordFinite.squareDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeOrderZeroSublinearChordFinite.shiftedProduct (a b c d : Rat) : a * b - c * d = (a - c) * b + c * (b - d)
+'Bgs.NativeOrderZeroSublinearChordFinite.shiftedProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeQuantumExactCharacterGapFinite.ordinary_wrap (a b u v x N : Int) :
+  2 * (b + N * v) * x + (b + N * v) * (a + N * u) - (2 * b * x + b * a) = N * (2 * v * x + b * u + v * a + N * u * v)
+'Bgs.NativeQuantumExactCharacterGapFinite.ordinary_wrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeQuantumExactCharacterGapFinite.ordinary_product (a b c d x : Int) :
+  2 * b * x + b * a + (2 * d * (x + a) + d * c) - (2 * (b + d) * x + (b + d) * (a + c)) = a * d - b * c
+'Bgs.NativeQuantumExactCharacterGapFinite.ordinary_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeQuantumExactCharacterGapFinite.geomHalf_bound (n : Nat) :
+  Bgs.NativeQuantumExactCharacterGapFinite.geomHalf n ≤ 2
+'Bgs.NativeQuantumExactCharacterGapFinite.geomHalf_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeQuantumExactCharacterGapFinite.geomQuarter_bound (n : Nat) :
+  Bgs.NativeQuantumExactCharacterGapFinite.geomQuarter n ≤ 4 / 3
+'Bgs.NativeQuantumExactCharacterGapFinite.geomQuarter_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeQuantumExactCharacterGapFinite.partition_cancel (v w c a b : Rat) (h : a + b = 0) :
+  v * a + w * b = (v - c) * a + (w - c) * b
+'Bgs.NativeQuantumExactCharacterGapFinite.partition_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeQuantumExactCharacterGapFinite.projected_loss (loss normSq lim err : Rat) (hn : lim ≤ normSq)
+  (he : loss ≤ err * lim) (he0 : 0 ≤ err) : loss ≤ err * normSq
+'Bgs.NativeQuantumExactCharacterGapFinite.projected_loss' depends on axioms: [propext, Classical.choice, Quot.sound]

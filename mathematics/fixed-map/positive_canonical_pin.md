@@ -30,7 +30,7 @@ Indeed (i) and the weak-law pin theorem give weak convergence at every moving ph
  |\sqrt{V_N(e^{2\pi is})}-\sqrt{V_N(e^{2\pi it})}|
  \le 6\pi\sqrt{2d(s,t)(1-d(s,t))}\le C\sqrt{d(s,t)},\quad C=6\pi\sqrt2 .
 \]
-Hence a fixed positive excess of the maximum above its lower limit persists on a phase arc of length bounded below independently of N. More explicitly write q=inf_a V_N(a), M=sup_a√V_N(a)−√q. On the arc of radius (M/(2C))² about a maximizer one has √V_N≥√q+M/2. Since M≤C/√2 the stated radius is ≤1/8; integrating its length gives
+Hence a fixed positive excess of the maximum above its lower limit persists on a phase arc of length bounded below independently of N. More explicitly write q=inf_a V_N(a), M=sup_a√V_N(a)−√q. On the arc of radius (M/(2C))² about a maximizer one has √V_N≥√q+M/2. Since M≤C/√2 the stated radius is ≤1/8. On this arc the excess in the squared norm is at least M²/4, and the arc has length M²/(2C²); integration gives
 \[
  M^4 \le 8C^2(\bar V_N-q)=576\pi^2(\bar V_N-q).                      \tag{C2}
 \]

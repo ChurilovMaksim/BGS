@@ -1,0 +1,153 @@
+{
+  "base_commit": "118d3481e9cd57f0973423a4ae6aae3bd722614e",
+  "scope": [
+    "BGS-TRACE-1869",
+    "BGS-TRACE-1870",
+    "BGS-TRACE-1871",
+    "BGS-TRACE-1872"
+  ],
+  "primary_and_antecedents": {
+    "BGS-TRACE-1062": {
+      "state": "proved",
+      "files": {
+        "mathematics/fixed-map/native_krylov_rank_one_opening_energy_equivalence.md": "61a0a1d0c1fec2e4b82d6ff18e02756cc315d2a2d202d8abe2b03a7ec7a8e812",
+        "computations/verification/native_block_krylov_opening_exact.py": "6570326bfac5db89e8e09b3d893f24a235efe1ba12345346927c96ad297039e8",
+        "computations/verification/replay_legacy_trace10611067_replay.py": "c3ef567b4b86a6e9e900b0970ddb93de9ec472477ca031a40c9a4ab9c264863e"
+      }
+    },
+    "BGS-TRACE-1115": {
+      "state": "proved",
+      "files": {
+        "mathematics/fixed-map/native_two_site_full_cyclicity_no_pure_color.md": "802775d9f21d4b92e83917d5422ec264c197bfe4c8158826a4bc85fbfd291661",
+        "computations/verification/replay_legacy_trace11101116_independent.py": "fa4be955dc912b40a9bd548b63010bcb829b714a72b6c7aaaafb48d8746d4aff"
+      }
+    },
+    "BGS-TRACE-1208": {
+      "state": "proved",
+      "files": {
+        "mathematics/fixed-map/native_exact_w6_primitive_matched_determinant_ratio.md": "f57b814dfb504ca62f68ec5881837c707a10b7ba8d05ffc86d372012a47ea51b",
+        "computations/verification/replay_legacy_trace12081214_replay.py": "372f3c4b413e81b608699c8fe56f12b6c26cfad3db4cc3177f9bcdd8dc1ce111"
+      }
+    },
+    "BGS-TRACE-1249": {
+      "state": "proved",
+      "files": {
+        "mathematics/fixed-map/native_exact_quantum_modulus_pressure_zero_bloch_transfer.md": "c39fd18d33c8f76f8a95fe570a56a329e1ada907193feaace8a1323a2b3633b4",
+        "computations/verification/replay_legacy_trace12431249_independent.py": "de42581efec54a59ffe41de7f9ed892fb298f451e372a0a0a1dd08e854dae2d7",
+        "formalization/Bgs/NativeUniqueDeckRelift.lean": "ff39c2edc43ff4c354d6f92b86b5e6a9496643d792112d1db319cc93513c24f1"
+      }
+    },
+    "BGS-TRACE-1312": {
+      "state": "proved",
+      "files": {
+        "mathematics/fixed-map/native_graph_conditioned_lyapunov_and_arbitrary_moment_packet_localization.md": "a420c71f05c8332852f6fc8a493d3188666420fdb0cf1ab4c7b6f98571c80713",
+        "computations/verification/replay_legacy_trace13061312_replay.py": "486c400f0a4946a01489a403767886c6d92c4c6395e43172c83398f0568ed8ac"
+      }
+    },
+    "BGS-TRACE-1563": {
+      "state": "proved",
+      "files": {
+        "mathematics/fixed-map/native_discriminant_clark_krylov_log_energy.md": "c900ded23e87435517d39f26e2026f2de9b9d6e7690ddd18cb97f68300f88954",
+        "computations/verification/verify_log_energy_short_bridge_port_flow_finite.py": "3223621998b1a8d41918b4f5ff53c95fb3895093ff9888795db65c3fbb7e655b",
+        "formalization/Bgs/NativeLogEnergyShortBridgePortFinite.lean": "df2e317fef3430b7e7a3cbca447109eed7a92316bee9b8c32cd0fcd11b04f810"
+      }
+    },
+    "BGS-TRACE-1564": {
+      "state": "proved",
+      "files": {
+        "mathematics/fixed-map/native_discriminant_clark_krylov_log_energy.md": "c900ded23e87435517d39f26e2026f2de9b9d6e7690ddd18cb97f68300f88954",
+        "computations/verification/verify_log_energy_short_bridge_port_flow_finite.py": "3223621998b1a8d41918b4f5ff53c95fb3895093ff9888795db65c3fbb7e655b",
+        "formalization/Bgs/NativeLogEnergyShortBridgePortFinite.lean": "df2e317fef3430b7e7a3cbca447109eed7a92316bee9b8c32cd0fcd11b04f810"
+      }
+    },
+    "BGS-TRACE-1863": {
+      "state": "proved",
+      "files": {
+        "mathematics/fixed-map/native_positive_density_clustered_carry_cancellation.md": "51668f04873b94bfa314cc177f0b7b9c649394c4abd74711eeba3ff8abce0b3a",
+        "computations/verification/verify_native_positive_density_clustered_carry.py": "9f32e7134605d8349b2d07f1026d80c56eb2104533c1b1d6fec48470762f1466",
+        "computations/verification/verify_native_clustered_full_prefix.py": "d5bd64be1b259af13f754392e15b2c02d9c08aec19304734367aaee4e1190281",
+        "formalization/Bgs/ClusteredCarryFinite.lean": "c0e754be7a38fb3391e4505d04d73e723dfeab4a713bc7786de5a5c273f1facf",
+        "formalization/Bgs/ClusteredCarryFullPrefixFinite.lean": "869374d06120edf4366f92e3840c678d34a4c6d1aae9341a9a69426fc09803a8",
+        "formalization/Bgs/CarryTransportConstituents.lean": "e564f4683b3a797397f046f3af4d327c8d58774883b4dba8954c68c1bc9853e4",
+        "mathematics/fixed-map/clustered_carry_full_prefix_corollary.md": "638bd228a340dc285e994c68279993cc7914e2503add8816d8314b3d26d06ba5"
+      }
+    },
+    "BGS-TRACE-1867": {
+      "state": "proved",
+      "files": {
+        "mathematics/fixed-map/literal-counting-staircase-transport.md": "13a030ee71013b77ad4c26292c0d9e8829dad498ef0616e31836663cd3f52225",
+        "computations/verification/replay_counting_staircase.py": "d78eefc738f45656d83baa4745bfa462a39781c3b703f8148c7606f1034aad57",
+        "formalization/Bgs/CountingStaircaseGuard.lean": "37dd06e7dc57dd142c964ae948881ff4a490647973213e75f27c1986aa309f85"
+      }
+    },
+    "BGS-TRACE-1868": {
+      "state": "proved",
+      "files": {
+        "mathematics/fixed-map/literal-primitive-log-and-clark-transfer.md": "54c0e79d3135a3bfd02c490725caedfd06b42dddd1b74b2483209b48da001185",
+        "computations/verification/replay_primitive_log_clark.py": "7e040121372efcf1a28391ec1277d0b8dea39d96cb4c4ecd5f0815083d9a556e",
+        "formalization/Bgs/PrimitiveLogMatchedGuard.lean": "53628f2b960fc0f194e77f6133a674561b38a48b5b598d97a7831809ddca5a6c"
+      }
+    },
+    "BGS-TRACE-1869": {
+      "state": "proved",
+      "files": {
+        "mathematics/fixed-map/native_regularized_clark_mean_transfer.md": "dbb7a8f02d3d318a40cdcfc00f52f555a5c3754f054024fddec1c9fb508918f8",
+        "computations/verification/check_regularized_clark_transfer.py": "55b3479e194e618e1a9af74e2cc82a5289f59250a7966d1049b38f03c851146e",
+        "formalization/Bgs/RegularizedClarkTransferFinite.lean": "51f91d1ef5e897d646d08032c9dbb1aed00bb2f207a029a74f861aef084f01f3"
+      }
+    },
+    "BGS-TRACE-1870": {
+      "state": "proved",
+      "files": {
+        "mathematics/fixed-map/native_topological_entropy_clustered_winding_cancellation.md": "c02990dc30bf247b79cf03a99558210c57983818f6ff3e58e4f376724bb5bf04",
+        "computations/verification/check_native_topological_cluster_entropy.py": "f077af60d15dd08fb49f201281db9a286adf7240e2dd7eac78ed2302b6e1f78a",
+        "formalization/Bgs/NativeTopologicalClusterFinite.lean": "7a6ff8572f02e563c8e71b1e53dd3df4c1a4d5cb0a85908fc9bdd9a6cda6f265"
+      }
+    },
+    "BGS-TRACE-1871": {
+      "state": "proved",
+      "files": {
+        "mathematics/fixed-map/native_clean_twenty_three_exact_symbol_dyadic_contraction.md": "2295a8be2e16b0ac116a187e4d9ba4dc9e34d2d15665c9c7127cb164ac6baf84",
+        "computations/verification/replay_clean_high_power.py": "b65ea580147a4782968e3fb16d534931a43262904851f171aaf5988b1af2ad9e",
+        "computations/verification/check_native_clean_high_power.py": "9307f1d480fff79936d31ed448ecf737980002e2b6e6d4d55d40f6f69f7e4482",
+        "computations/verification/check_native_clean_twenty_one.py": "3fc0f25060e16b6a064eedce8c91815c5804f15d79c4dfae92983185c87d2b01",
+        "formalization/Bgs/CleanTwentyThreeFinite.lean": "78d2cbe68e13bd7124edfb3c811e6049d0e81d4ceb86e29364d5dc1c17cc0f32",
+        "formalization/Bgs/NativeCleanHighPowerFinite.lean": "0f371633e205c5ed175b8d1e0d68276bd0cd09e2a7465c379e609c35017089a1",
+        "formalization/Bgs/NativeCleanTwentyOneFinite.lean": "acbc10138433e6305b9a66664e73d487a40fa386b32505ab73036109e3b8b6c1",
+        "mathematics/fixed-map/native_clean_type_sensitive_schur_alternate.md": "468877f733fc07057cfc92faf4051c280953cf8e647bf1faf6ccdc77a58340d8",
+        "mathematics/fixed-map/native_clean_twenty_one_type_separated_schur.md": "896defb7db1d80df9afb588d36668fcd6eb3f09f05a0eead41619b992eb48ad7",
+        "mathematics/fixed-map/native_clean_seven_power_contraction.md": "1a680298357bd3ddc699912fe5fb83aa21230955d27764bcd181b6174b7b84b0"
+      }
+    },
+    "BGS-TRACE-1872": {
+      "state": "proved",
+      "files": {
+        "mathematics/fixed-map/native_whole_geometric_primitive_pair_cluster_excision.md": "d4929f42411c8523cf38fc6981cc34b2301e136ee2026830bb2e370552e8f06e",
+        "computations/verification/check_whole_geometric_cluster_pairs.py": "60aaa8a5b4e61dbcd342829aaa3a70bcadbe9684df48659638653e86c9b80627",
+        "computations/verification/check_multi_arc_quotient_entropy.py": "ffdd43145f7074c78a8737b8c2197f3db01ee4b61acfc62b80bc7ffbb6f048c2",
+        "formalization/Bgs/WholeGeometricPairsFinite.lean": "484502efc3ccfc9607b3258d925cf47564ddecb052f640480b770d2cc7ab01cc",
+        "formalization/Bgs/MultiArcQuotientFinite.lean": "22af4f239cbda6c34c2ed7a7268bcee063c724c4e1d7221479d8429a01e772a0",
+        "mathematics/fixed-map/native_relative_alignment_multi_arc_quotient_entropy.md": "5a9661218fc724d8cdba0ecf703905e444e83c3470a6cf7ca3fa9bce54c0d3ef"
+      }
+    },
+    "BGS-TRACE-651": {
+      "state": "proved",
+      "files": {
+        "mathematics/fixed-map/physical_native_raw_leclerc_pressure_prefix.md": "7ab2df10f0fb48c62e6a7b3bccc62af8a444598e3d1eebdec68851538e7d8947",
+        "computations/verification/replay_native_raw_leclerc_pressure_prefix.py": "973aebeff49ea0903727d6b27ac50c9f7d143624bae3b9dfb8d3cb0756648ebc",
+        "computations/verification/replay_legacy_trace648654_replay.py": "820749fe1aadf5aa0aee07d4525b672a2659bbc7914abb3024e5200e6aba34d1",
+        "formalization/Bgs/NativeRawPrefixGuard.lean": "8e4b0b76c2a40fa087cfd7c30de2932fc9e84f124bbde201c10e005a7011482b"
+      }
+    },
+    "BGS-TRACE-741": {
+      "state": "proved",
+      "files": {
+        "mathematics/fixed-map/physical_native_clean_blank_threshold.md": "98caf8054f714b36e77c2aa9f368a24104e43a8d3ae5637f97f09f818023cd85",
+        "computations/verification/replay_native_uncentered_deck_aperture_exact.py": "3f957c619b8eddc8808d199d8095042d6f392a4df2a6dbd89d5d40b5817d0764",
+        "computations/verification/replay_native_clean_blank_singular_certificate.py": "1c3722b7e70456b3d4a96eba5f08f89e503d7a27e37641915abe46f4ae7236d5",
+        "computations/verification/replay_legacy_trace739745_independent.py": "b5ba01dea29869c205d4cf6d333c6eb54d4586b0dfaf412a607b2b89a85091ad",
+        "formalization/Bgs/NativeUncenteredDeckGuard.lean": "ded71d55385c3d869adf736e8b78a472f2bc149e784378811b8ac6083aaf79dd"
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+import NativeCriticalJetInducedFinite
+import NativePolylogCrossBlockSpectrumFinite
+#check Bgs.NativeCriticalJetInducedFinite.heisCocycle
+#print axioms Bgs.NativeCriticalJetInducedFinite.heisCocycle
+#check Bgs.NativeCriticalJetInducedFinite.sectionGauge
+#print axioms Bgs.NativeCriticalJetInducedFinite.sectionGauge
+#check Bgs.NativeCriticalJetInducedFinite.markedTransport
+#print axioms Bgs.NativeCriticalJetInducedFinite.markedTransport
+#check Bgs.NativeCriticalJetInducedFinite.nonsplitOrder
+#print axioms Bgs.NativeCriticalJetInducedFinite.nonsplitOrder
+#check Bgs.NativeCriticalJetInducedFinite.finiteSectionDominates
+#print axioms Bgs.NativeCriticalJetInducedFinite.finiteSectionDominates
+#check Bgs.NativePolylogCrossBlockSpectrumFinite.pairing_overlap
+#print axioms Bgs.NativePolylogCrossBlockSpectrumFinite.pairing_overlap
+#check Bgs.NativePolylogCrossBlockSpectrumFinite.small_ball_floor
+#print axioms Bgs.NativePolylogCrossBlockSpectrumFinite.small_ball_floor
+#check Bgs.NativePolylogCrossBlockSpectrumFinite.sign_contraction
+#print axioms Bgs.NativePolylogCrossBlockSpectrumFinite.sign_contraction
+#check Bgs.NativePolylogCrossBlockSpectrumFinite.ramp_to_lower
+#print axioms Bgs.NativePolylogCrossBlockSpectrumFinite.ramp_to_lower

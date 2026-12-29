@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle62/negative.py", line 15, in <module>
+    ck(F(0)==F(1,9))
+  File "/workspace/shared/bgs-editor-fm-cycle62/negative.py", line 5, in ck
+    if not v:raise ArithmeticError('adverse mutant rejected: '+sys.argv[1])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: adverse mutant rejected: zero_character_uniform

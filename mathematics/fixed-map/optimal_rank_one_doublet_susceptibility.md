@@ -221,7 +221,7 @@ give, under the reduced Palm distribution at zero, for
 \[
  \mathbb E^0 Z_x=\int_0^x(1-K(t)^2)\,dt
    =a x^3+b x^5+O(x^7),\qquad
- \mathbb E^0 {Z_{2x}\choose 2}=O(x^6).
+ \mathbb E^0 \binom{Z_{2x}}{2}=O(x^6).
 \]
 Indeed \(\rho_3(0,t,u)\) is the Gram determinant of the three unit
 Fourier vectors at \(0,t,u\) on \([-1/2,1/2]\). Removing their components
@@ -286,7 +286,7 @@ An everywhere-supported perturbing vector produces strict interlacing
 instead: exact doublets rely on zero coordinates on the upper eigenvectors.
 
 Applying (1)–(2) at the native pinned matrices requires only the registered
-simplicity hypothesis (on \(N=41^n\), the project cites BGS-FM-008 for
+simplicity hypothesis (on \(N=41^n\), BGS-FM-008 establishes simplicity for
 nonzero algebraic coupling when \(7\nmid N\)). Equations (5)–(6) diagnose
 their susceptibility **if** their common-origin spectra converge to the
 unitary sine process. The perturbing operator is not the prescribed native

@@ -1025,6 +1025,13 @@
     },
     {
       "id": "ERR-144",
+      "title": "TRACE307 finite twist-digit rounding correction",
+      "disposition": "The original dps34 pure relative twist error fails 56 nonzero tested positions; a relative plus 1e-23 additive bound modulo one is exact for all 143722 reproduced positions. Existing KAP slack covers the extra phase allowance. Fresh direct CA-fp replay and outward scalar assembly strictly recover the registered core cap.",
+      "downstream": "No H4 or full-Arb dense-chain claim, original raw historical input identity remains partial, no registered state promotion.",
+      "authority": "mathematics/fixed-map/lineN15_fresh_twist_error_correction.md"
+    },
+    {
+      "id": "ERR-145",
       "title": "TRACE2217 priority and independent adjacent-minor proof",
       "disposition": "TRACE1005 already proved all-order projective native independence; TRACE1163 is stronger in relative-field exclusion at the common literal coupling. TRACE2217 is an alternative elementary adjacent-minor proof and abstract criterion; TRACE2050 predates single late-clock Poisson.",
       "downstream": "Attribution only; no mathematical statement, source bytes, reviewed scope or registry state changes. Full fixed-coupling BGS remains open.",

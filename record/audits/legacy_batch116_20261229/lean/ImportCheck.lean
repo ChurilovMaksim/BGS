@@ -1,0 +1,18 @@
+import NativeLowEntropyChoiFinite
+import NativeExactUnitaryPositiveNonpairFinite
+import NativeAnnularProbeKernel
+#print axioms Bgs.NativeLowEntropyChoiFinite.precedingFactorResidual
+#print axioms Bgs.NativeLowEntropyChoiFinite.refinedJoiningEntropy
+#print axioms Bgs.NativeLowEntropyChoiFinite.notCanonicalMaximum
+#print axioms Bgs.NativeLowEntropyChoiFinite.shiftedTwoShoreSum
+#print axioms Bgs.NativeLowEntropyChoiFinite.zeroDifferences
+#print axioms Bgs.NativeExactUnitaryPositiveNonpairFinite.linearMassSurvives
+#print axioms Bgs.NativeExactUnitaryPositiveNonpairFinite.weightedEntropyExcess
+#print axioms Bgs.NativeExactUnitaryPositiveNonpairFinite.fourthMomentCap
+#print axioms Bgs.NativeExactUnitaryPositiveNonpairFinite.largerPart
+#print axioms Bgs.NativeAnnularProbeKernel.signedRemainder
+#print axioms Bgs.NativeAnnularProbeKernel.radialScalar
+#print axioms Bgs.NativeAnnularProbeKernel.gradientCap
+#print axioms Bgs.NativeAnnularProbeKernel.cayleyNorm
+#print axioms Bgs.NativeAnnularProbeKernel.rateBalance
+#print axioms Bgs.NativeAnnularProbeKernel.countShift

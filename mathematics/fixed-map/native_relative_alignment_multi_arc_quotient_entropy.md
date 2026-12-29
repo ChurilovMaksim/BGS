@@ -3,7 +3,7 @@
 **Companion to BGS-TRACE-1872.** Recovered source; exact prior local integration was not available. Mandatory integrated-head checks remain required.
 
 
-This companion strictly improves the many-arc case of `native_whole_geometric_primitive_pair_cluster_excision.md` (SHA-256 `fbf1fd15869f2c6ec4b2addc381ffbf6a7b14eec6573dd34358b73735e401246`), retaining its independently proved one-arc near-half result, all conventions, rooted normalization and restrictions on weights. It was prompted by the observation that the worst even-clock quotient forces an anti-periodic difference; the proof below handles **all** divisors in one argument. This is a refinement in the same whole-geometric claim, not a second registry result.
+This companion strictly improves the many-arc case of the preceding whole-geometric proof (TRACE1872), retaining its independently proved one-arc near-half result, all conventions, rooted normalization and restrictions on weights. It was prompted by the observation that the worst even-clock quotient forces an anti-periodic difference; the proof below handles **all** divisors in one argument. This is a refinement in the same whole-geometric claim, not a second registry result.
 
 For \(S=S_m^{(q)}\), \(q=\lfloor m/(\log(2N)\log\log(3N))\rfloor\), and clocks whose least prime divisor is at least \(P\ge2\), inequality (1) of that source holds throughout the larger range
 \[
@@ -21,7 +21,7 @@ Since \(b,b_0\) have the same quotient label, \((L^m-I)\tilde d\in(L^g-I)\mathbb
 \[
            \sum_{t=0}^{k-1} L^{tg}d=0 \quad\text{on the torus}.                        \tag{3}
 \]
-Conversely this relation would suffice, but is not needed. Divide the cyclic dates into their \(k\) consecutive disjoint \(g\)-edge blocks. Omit a block containing at least \(|E|/k\) active-budget edges (ties immaterial), and start at the following block. The discarded block is chosen using only the fixed certificate, not the unknown orbit or phases. The remaining \(k-1\) blocks are **one consecutive interval**, and contain at most \((1-1/k)|E|\) uncontrolled edges in at most \(q+1\) contiguous pieces. The centered digit language on each of these pieces has at most \(C\lambda^h\) possibilities if its length is \(h\) by the full seam-stratum theorem. On all intervening edges the digit is exactly zero. Hence the number of admissible observed full words of length \((k-1)g\) is at most
+Conversely this relation would suffice, but is not needed. Divide the cyclic dates into their \(k\) consecutive disjoint \(g\)-edge blocks. Omit a block containing at least \(|E|/k\) active-budget edges (ties immaterial), and start at the following block. The discarded block is chosen using only the fixed certificate, not the unknown orbit or phases; the count sums over certificates afterwards. The remaining \(k-1\) blocks are **one consecutive interval**, and contain at most \((1-1/k)|E|\) uncontrolled edges in at most \(q+1\) contiguous pieces. The centered digit language on each of these pieces has at most \(C\lambda^h\) possibilities if its length is \(h\) by the full seam-stratum theorem. On all intervening edges the digit is exactly zero. Hence the number of admissible observed full words of length \((k-1)g\) is at most
 \[
             C^{q+2}\lambda^{(1-1/k)(K+4q)} .                                         \tag{4}
 \]
@@ -31,7 +31,7 @@ The observed word fixes \(d\) up to at most \((k+1)^2\) possibilities. In the ch
 \[
          \left(\sum_{t=0}^{k-1}L^{tg}\right)p_0 = n-\sum_{t=0}^{k-1}w_t .            \tag{5}
 \]
-The matrix has strictly positive real eigenvalues \(\sum_{t=0}^{k-1}\lambda^{\pm tg}\), so the observed digits and \(n\) determine \(p_0\) uniquely. There are at most \((k+1)^2\le(m+1)^2\) such integer vectors. Equations (4)–(5) and the subexponential certificate count prove (2), uniformly, including arbitrary \(41\)-adic or other divisor structure. Reflected offsets can be added by negating whole families after the count, at most a factor two; one does not reflect the half-open digits without checking their seams.
+The matrix in (5) is invertible because it has strictly positive real eigenvalues \(\sum_{t=0}^{k-1}\lambda^{\pm tg}\), so the observed digits and \(n\) determine \(p_0\) uniquely. There are at most \((k+1)^2\le(m+1)^2\) such integer vectors. Equations (4)–(5) and the subexponential certificate count prove (2), uniformly, including arbitrary \(41\)-adic or other divisor structure. Reflected offsets can be added by negating whole families after the count, at most a factor two; one does not reflect the half-open digits without checking their seams.
 
 Finally (6) of the main source implies \(T_{m,j}\le |S|\exp(o(m))\lambda^{(1-1/k)K}\). Multiplying by the exact finite kernel ceiling \(C\lambda^{m/k}\) in its double-hit equation (5) gives per-clock excess exponent at most
 \[

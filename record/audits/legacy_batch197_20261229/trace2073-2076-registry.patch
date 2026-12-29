@@ -1,0 +1,30 @@
+--- a/record/claims.json
++++ b/record/claims.json
+@@ -62695,5 +62695,5 @@
+         "computations/verification/verify_native_cyclic_force_codes_finite.py"
+       ],
+-      "boundary": "At fixed physical coupling and m in a compact Heisenberg band, affine cyclic force codes with fixed block size/filters have signed clean subtotal |J| times the zero-target indicator and primitive subtotal (|J|−1) times that indicator up to exponentially small error, although nonzero code square energy is exponentially small. Under uniform closed-gauge marks the primitive field tends in law and all fixed moments to Exp(1)−1. No control of the unrestricted primitive residual at the deterministic mark.",
++      "boundary": "At fixed physical coupling and m in a compact Heisenberg band, affine cyclic force codes with fixed block size and fixed filter families containing at least one nonzero filter have signed clean subtotal |J| times the zero-target indicator and primitive subtotal (|J|−1) times that indicator up to exponentially small error, although nonzero code square energy is exponentially small. Under uniform closed-gauge marks the primitive field tends in law and all fixed moments to Exp(1)−1. Boolean calibration requires each tested family to contain a nonzero filter and the Boolean function to vanish on all-false; no zero-only/complement law. No control of the unrestricted primitive residual at the deterministic mark.",
+       "state": "proved",
+       "external_dependencies": [],
+@@ -62729,5 +62729,5 @@
+         "computations/verification/verify_native_closed_history_sparse_date.py"
+       ],
+-      "boundary": "For fixed balanced degree, squared closed physical complementary-history amplitudes on q cyclic dates have total-variation distance from product-uniform at most C_r(q/N² + D³q θ^(L−2) + D²θ^(m−1)) under the stated normalization. Sharp order-N² horizon obstruction already at r=1, with cylinder escape bounds. Neither decorrelation of unmarked eigenphases nor coherent ungated loss is asserted.",
++      "boundary": "For fixed balanced degree, squared closed physical complementary-history amplitudes on q cyclic dates have total-variation distance from product-uniform at most C_r(q/N² + D³q θ^(L−2) + D²θ^(m−1)) with minimum cyclic spacing L≥2 and Z_m≥b_r/2. Sharp order-N² horizon obstruction already at r=1, with cylinder escape bounds. Neither decorrelation of unmarked eigenphases nor coherent ungated loss is asserted.",
+       "state": "proved",
+       "external_dependencies": [],
+@@ -62762,5 +62762,5 @@
+         "computations/verification/verify_even_secular_phase_inverse.py"
+       ],
+-      "boundary": "In ordered simple even dimension, inverse root amplitudes plus alternating angular gap sum are global analytic coordinates: the amplitude-only fibres are full open intervals. The explicit two-parity log-volume equals the square of (m−1)! times the trace of the inverse Toeplitz moment matrix, with sharp equality at two interlacing regular clocks; iid uniform angles induce the stated reference density only. No even-dimensional native law or uniform metric inverse bound follows.",
++      "boundary": "In ordered simple even dimension, inverse root amplitudes plus alternating angular gap sum are global analytic coordinates: the amplitude-only fibres are full open intervals. The explicit two-parity log-volume equals the square of (m−1)! times the trace of the inverse Toeplitz moment matrix, with sharp equality at two interlacing regular clocks; iid uniform angles induce the stated reference density only. Ordinary Clark lists distinct from the paired terminal-dual lists, which require fixed nonzero mark phase and half-interleaving in the open adjacent-edge polytope. No even-dimensional native law or uniform metric inverse bound follows.",
+       "state": "proved",
+       "external_dependencies": [],
+@@ -62797,5 +62797,5 @@
+         "computations/verification/verify_peak_curvature_clark_inverse.py"
+       ],
+-      "boundary": "For any finite ordered simple circular spectrum modulo common phase, inverse peak curvatures with normalization n/(4K_i) parametrize the entire open probability simplex. For fixed nonzero rank-one phase the two positive ordinary Clark lists determine the marked pair up to unitary equivalence and phase; finite error and isometry estimates are scoped to their stated norms. No native microscopic curvature or mark distribution.",
++      "boundary": "For any finite ordered simple circular spectrum modulo common phase, inverse peak curvatures with normalization n/(4K_i) parametrize the entire open probability simplex. For fixed rank-one phase φ∈(0,2π) the two positive ordinary Clark lists determine the marked pair up to unitary equivalence and phase; finite one-list change / trial residual and differential two-list bounds are distinct, in ordinary radians and the stated weighted norms. No native microscopic curvature or mark distribution.",
+       "state": "proved",
+       "external_dependencies": [],

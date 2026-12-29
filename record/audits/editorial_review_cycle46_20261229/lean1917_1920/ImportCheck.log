@@ -1,0 +1,114 @@
+Bgs.CollectiveScalarConstituents.collectiveChargeLinear.{u_1} {ι : Type u_1} (S : Finset ι) (l c h : ι → ℤ) :
+  ∑ i ∈ S, l i * (c i + h i) = ∑ i ∈ S, l i * c i + ∑ i ∈ S, l i * h i
+'Bgs.CollectiveScalarConstituents.collectiveChargeLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveScalarConstituents.initialLaterAnchor.{u_1} {ι : Type u_1} (S : Finset ι) (l n : ι → ℤ) (w : ℤ) :
+  ∑ i ∈ S, l i * (n i * w) = w * ∑ i ∈ S, l i * n i
+'Bgs.CollectiveScalarConstituents.initialLaterAnchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveScalarConstituents.singleShoreStripe.{u_1} {ι : Type u_1} [DecidableEq ι] (S : Finset ι) (l n : ι → ℤ)
+  (i : ι) (hi : i ∈ S) (w h : ℤ) : ∑ j ∈ S, l j * (n j * w + if j = i then h else 0) = w * ∑ j ∈ S, l j * n j + l i * h
+'Bgs.CollectiveScalarConstituents.singleShoreStripe' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveScalarConstituents.integerNoAlias (a b B N : ℤ) (hN : 2 * B < N) (ha : -B ≤ a ∧ a ≤ B)
+  (hb : -B ≤ b ∧ b ≤ B) (h : a % N = b % N) : a = b
+'Bgs.CollectiveScalarConstituents.integerNoAlias' depends on axioms: [propext, Quot.sound]
+Bgs.CollectiveScalarConstituents.separatedMagnitude (a b u v : ℤ) (hA : 0 < |u|) (hB : |v| ≤ 233)
+  (hs : 233 * |b| < |a|) : a * u ≠ b * v
+'Bgs.CollectiveScalarConstituents.separatedMagnitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveScalarConstituents.geometricWeightSeparation (i j : ℕ) (u v : ℤ) (hij : i < j) (hu : |u| ≤ 233)
+  (hv : 0 < |v|) : 257 ^ j * v ≠ 257 ^ i * u
+'Bgs.CollectiveScalarConstituents.geometricWeightSeparation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveScalarConstituents.scalarBlockMultiply.{u_1} {ι : Type u_1} [Fintype ι] (s t : ℂ) (A B : Matrix ι ι ℂ) :
+  Bgs.CollectiveScalarConstituents.scalarBlock s A * Bgs.CollectiveScalarConstituents.scalarBlock t B =
+    Bgs.CollectiveScalarConstituents.scalarBlock (s * t) (A * B)
+'Bgs.CollectiveScalarConstituents.scalarBlockMultiply' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveScalarConstituents.scalarBlockTrace.{u_1} {ι : Type u_1} [Fintype ι] (s : ℂ) (A : Matrix ι ι ℂ) :
+  (Bgs.CollectiveScalarConstituents.scalarBlock s A).trace = s + A.trace
+'Bgs.CollectiveScalarConstituents.scalarBlockTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveScalarConstituents.scalarBlockOne.{u_1} {ι : Type u_1} [DecidableEq ι] :
+  Bgs.CollectiveScalarConstituents.scalarBlock 1 1 = 1
+'Bgs.CollectiveScalarConstituents.scalarBlockOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveScalarConstituents.scalarBlockWord.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι]
+  (xs : List (ℂ × Matrix ι ι ℂ)) :
+  (List.map (fun z => Bgs.CollectiveScalarConstituents.scalarBlock z.1 z.2) xs).prod =
+    Bgs.CollectiveScalarConstituents.scalarBlock (List.map Prod.fst xs).prod (List.map Prod.snd xs).prod
+'Bgs.CollectiveScalarConstituents.scalarBlockWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveScalarConstituents.scalarRestoredCyclicTrace.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι]
+  (xs : List (ℂ × Matrix ι ι ℂ)) :
+  (List.map (fun z => Bgs.CollectiveScalarConstituents.scalarBlock z.1 z.2) xs).prod.trace =
+    (List.map Prod.fst xs).prod + (List.map Prod.snd xs).prod.trace
+'Bgs.CollectiveScalarConstituents.scalarRestoredCyclicTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveScalarConstituents.scalarScoreRestoration.{u_1} {Ω : Type u_1} [DecidableEq Ω] (S : Finset Ω) (z : Ω)
+  (full centered : Ω → ℂ) (h : ∀ x ∈ S, full x = centered x + if x = z then 1 else 0) :
+  ∑ x ∈ S, full x = ∑ x ∈ S, centered x + if z ∈ S then 1 else 0
+'Bgs.CollectiveScalarConstituents.scalarScoreRestoration' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveScalarConstituents.allScalarExcluded.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} (S : Finset (ι → Ω)) (z : Ω)
+  (i j : ι) (hne : i ≠ j) (h : ∀ w ∈ S, Function.Injective w) : (fun x => z) ∉ S
+'Bgs.CollectiveScalarConstituents.allScalarExcluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveScalarConstituents.collectiveChordTriangle (u v : ℂ) (hu : ‖u‖ = 1) (hv : ‖v‖ = 1) :
+  ‖u * v - 1‖ ≤ ‖u - 1‖ + ‖v - 1‖ ∧ ‖u - 1‖ ≤ ‖u * v - 1‖ + ‖v - 1‖ ∧ ‖v - 1‖ ≤ ‖u * v - 1‖ + ‖u - 1‖
+'Bgs.CollectiveScalarConstituents.collectiveChordTriangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveScalarConstituents.twoCollectiveChords (u v : ℂ) (hu : ‖u‖ = 1) (hv : ‖v‖ = 1) (δ : ℝ)
+  (h : δ ≤ max ‖u - 1‖ ‖v - 1‖) :
+  δ / 2 ≤ ‖u - 1‖ ∧ δ / 2 ≤ ‖v - 1‖ ∨ δ / 2 ≤ ‖u - 1‖ ∧ δ / 2 ≤ ‖u * v - 1‖ ∨ δ / 2 ≤ ‖v - 1‖ ∧ δ / 2 ≤ ‖u * v - 1‖
+'Bgs.CollectiveScalarConstituents.twoCollectiveChords' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveScalarConstituents.weightedSpanAbsorb (common relative E ε : ℝ) (hc : 0 ≤ common) (hr : 0 ≤ relative)
+  (he : 0 ≤ E) (_hε : 0 ≤ ε) (hep : ε ≤ 1 / 10 ^ 20) (h1 : common ≤ 10 * E + 100 * ε * (common + relative))
+  (h2 : relative ≤ 2000 * (E + common + 10 * ε * (common + relative))) : common + relative ≤ 10 ^ 6 * E
+'Bgs.CollectiveScalarConstituents.weightedSpanAbsorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveScalarConstituents.finiteAverageNearSurvivor.{u_1} {ι : Type u_1} (S : Finset ι) (F : ι → ℂ) (D e : ℝ)
+  (hD : 0 < D) (he : 0 ≤ e) (hc : ↑S.card ≤ D) (hF : ∀ i ∈ S, ‖F i‖ ≤ e) : ‖(∑ i ∈ S, F i) / ↑D‖ ≤ e
+'Bgs.CollectiveScalarConstituents.finiteAverageNearSurvivor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveScalarConstituents.squareEntryL1.{u_1} {ι : Type u_1} (S : Finset ι) (a b : ι → ℂ) (E : ℝ) (hE : 0 ≤ E)
+  (ha : ∑ i ∈ S, ‖a i‖ ^ 2 ≤ 1) (hb : ∑ i ∈ S, ‖b i‖ ^ 2 ≤ 1) (hd : ∑ i ∈ S, ‖a i - b i‖ ^ 2 ≤ E ^ 2) :
+  ∑ i ∈ S, ‖a i ^ 2 - b i ^ 2‖ ≤ 2 * E
+'Bgs.CollectiveScalarConstituents.squareEntryL1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveScalarConstituents.complexSquareStochasticDominates.{u_1} {ι : Type u_1} (S : Finset ι) (u x : ι → ℂ) :
+  ‖∑ i ∈ S, u i ^ 2 * x i‖ ≤ ∑ i ∈ S, Complex.normSq (u i) * ‖x i‖
+'Bgs.CollectiveScalarConstituents.complexSquareStochasticDominates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CollectiveScalarConstituents.affineOutsidePreimage.{u_1, u_2} {G : Type u_1} {H : Type u_2} [AddCommGroup G]
+  [AddCommGroup H] (f : G →+ H) (B : AddSubgroup H) (eta : H) (x x0 : G) (h0 : eta - f x0 ∈ B) :
+  eta - f x ∈ B ↔ x - x0 ∈ AddSubgroup.comap f B
+'Bgs.CollectiveScalarConstituents.affineOutsidePreimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveScalarConstituents.originalOutsideUnderQuotient.{u_1} {G : Type u_1} [AddCommGroup G]
+  (Bad Other : AddSubgroup G) (x : G) : x ∈ Bad ⊔ Other ↔ ∃ b ∈ Bad, ∃ y ∈ Other, x = b + y
+'Bgs.CollectiveScalarConstituents.originalOutsideUnderQuotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CollectiveScalarConstituents.finiteAffineProductBound.{u_1, u_2} {ι : Type u_1} {G : Type u_2} [Fintype ι]
+  [DecidableEq ι] [Fintype G] (S : Finset (ι → G)) (T : ι → Finset G) (f : ι → G → ℂ)
+  (hmap : ∀ x ∈ S, ∀ (i : ι), x i ∈ T i) : ‖∑ x ∈ S, ∏ i, f i (x i)‖ ≤ ∏ i, ∑ y ∈ T i, ‖f i y‖
+'Bgs.CollectiveScalarConstituents.finiteAffineProductBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveScalarConstituents.conditionalTowerBound.{u_1} {ι : Type u_1} (S : Finset ι) (w : ι → ℝ) (G err : ι → ℂ)
+  (e : ℝ) (hw : ∀ i ∈ S, 0 ≤ w i) (he : ∀ i ∈ S, ‖err i‖ ≤ e) :
+  ‖∑ i ∈ S, ↑(w i) * G i * err i‖ ≤ e * ∑ i ∈ S, w i * ‖G i‖
+'Bgs.CollectiveScalarConstituents.conditionalTowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveScalarConstituents.phaseTransportPoint (s u z v : ℂ) (_hz : ‖z‖ = 1) (hv : ‖v‖ = 1) (hs : s = ↑‖s‖ * z)
+  (hu : u = ↑‖u‖ * v) : ‖s‖ * ‖z - v‖ ≤ 2 * ‖s - u‖
+'Bgs.CollectiveScalarConstituents.phaseTransportPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveScalarConstituents.phaseTransportL2.{u_1} {ι : Type u_1} (S : Finset ι) (s u z v : ι → ℂ) (E : ℝ)
+  (hE : 0 ≤ E) (hz : ∀ i ∈ S, ‖z i‖ = 1) (hv : ∀ i ∈ S, ‖v i‖ = 1) (hs : ∀ i ∈ S, s i = ↑‖s i‖ * z i)
+  (hu : ∀ i ∈ S, u i = ↑‖u i‖ * v i) (hn : ∑ i ∈ S, ‖s i‖ ^ 2 ≤ 1) (herr : ∑ i ∈ S, ‖s i - u i‖ ^ 2 ≤ E ^ 2) :
+  ∑ i ∈ S, ‖s i‖ ^ 2 * ‖z i - v i‖ ≤ 2 * E
+'Bgs.CollectiveScalarConstituents.phaseTransportL2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveScalarConstituents.productBoundedTelescoping (xs : List (ℝ × ℝ))
+  (h : ∀ p ∈ xs, 0 ≤ p.1 ∧ p.1 ≤ 1 ∧ 0 ≤ p.2 ∧ p.2 ≤ 1) :
+  |(List.map Prod.fst xs).prod - (List.map Prod.snd xs).prod| ≤ (List.map (fun p => |p.1 - p.2|) xs).sum
+'Bgs.CollectiveScalarConstituents.productBoundedTelescoping' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveScalarConstituents.schurSquareBound.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} (S : Finset ι) (T : Finset κ)
+  (K : ι → κ → ℝ) (x : κ → ℝ) (R C : ℝ) (hR : 0 ≤ R) (_hC : 0 ≤ C) (hK : ∀ i ∈ S, ∀ j ∈ T, 0 ≤ K i j)
+  (hrow : ∀ i ∈ S, ∑ j ∈ T, K i j ≤ R) (hcol : ∀ j ∈ T, ∑ i ∈ S, K i j ≤ C) :
+  ∑ i ∈ S, (∑ j ∈ T, K i j * x j) ^ 2 ≤ R * C * ∑ j ∈ T, x j ^ 2
+'Bgs.CollectiveScalarConstituents.schurSquareBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveScalarConstituents.coarseLossFromTwoTails (a b e : ℝ) (ha : 0 ≤ a ∧ a ≤ e) (hb : 0 ≤ b ∧ b ≤ 2 * e)
+  (_he : 0 ≤ e) : a ^ 2 + b ^ 2 ≤ 5 * e ^ 2
+'Bgs.CollectiveScalarConstituents.coarseLossFromTwoTails' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveScalarConstituents.cyclicColorConstant (c : ℕ → Bool) (r : ℕ) (h : ∀ i < r, c (i + 1) = c i) (j : ℕ)
+  (hj : j ≤ r) : c j = c 0
+'Bgs.CollectiveScalarConstituents.cyclicColorConstant' depends on axioms: [propext, Quot.sound]
+Bgs.CollectiveScalarConstituents.allDistinctScoreNoScalar.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} [DecidableEq (ι → Ω)]
+  (S : Finset (ι → Ω)) (z : Ω) (i j : ι) (hne : i ≠ j) (hdist : ∀ w ∈ S, Function.Injective w)
+  (full centered : (ι → Ω) → ℂ) (h : ∀ w ∈ S, full w = centered w + if w = fun x => z then 1 else 0) :
+  ∑ w ∈ S, full w = ∑ w ∈ S, centered w
+'Bgs.CollectiveScalarConstituents.allDistinctScoreNoScalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0

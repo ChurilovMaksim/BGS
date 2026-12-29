@@ -8,7 +8,7 @@
  e_s=\left(N^{-1}\sum_i|\delta_i|^s\right)^{1/s}\longrightarrow0.
                                                                \tag{1}
 \]
-Let c_j count ORIGINAL points in unit half-open bins j∈Z/N. A fixed finite source count moment p, with
+Let c_j count original points in unit half-open bins j∈Z/N. A fixed finite source count moment \(p\ge1\), with
 \[
  k<s+1,\qquad
  p\ge p_c(s,k):=\frac{k(s-1)+1}{s+1-k},\qquad
@@ -51,7 +51,7 @@ If q exceeds the circular length the near region saturates, its count is still �
  b'_j\le C_{p,s} S_j^{s/[p(s+1)-1]}E_j^{(p-1)/[p(s+1)-1]}.
                                                                \tag{5}
 \]
-If this optimizer is <1, E_j<S_j^{1/p}; (5) follows from b'_j≤E_j since the two exponents on S_j and E_j combine to exactly one when S_j=E_j^p. In fact for p>1 one also has S_j≤(b'_j)^p≤E_j^p so q≥1 automatically, but the preceding argument covers either case. Empty bins have zero both sides. The finite p in (2) is >k≥2, so no p=1 case of this optimization is needed for sufficiency.
+In fact \(S_j\le (b'_j)^p\le E_j^p\) for \(p\ge1\), so the optimizer is automatically at least one. Empty bins have zero both sides. The finite p in (2) is >k≥2, so no p=1 case of this optimization is needed for sufficiency.
 
 Let a=sk/[p(s+1)-1], b=k(p−1)/[p(s+1)-1]. The threshold in (2) is exactly a+b≤1. Source count is paid only once:
 \[

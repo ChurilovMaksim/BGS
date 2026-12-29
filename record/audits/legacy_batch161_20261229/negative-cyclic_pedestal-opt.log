@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle52/negative.py", line 21, in <module>
+    ck(4==factorial(4))
+  File "/workspace/shared/bgs-editor-fm-cycle52/negative.py", line 6, in ck
+    if not x:raise ArithmeticError(sys.argv[1]+' rejected')
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: cyclic_pedestal rejected

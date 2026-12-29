@@ -1,8 +1,8 @@
 # Exact signed autocorrelation of complete character histories, and unavoidable dense coherent cancellation
 
-**Registry:** BGS-TRACE-2057. Scoped mathematical and finite verification; integrated exact-head checks remain required.
+**Registry:** BGS-TRACE-2057. The analytic proof and finite constituent verification are distinct.
 
-**TRACE-2057 candidate.** Use the actual fixed pinned unitary $U_N=e^{iN\tau A_N}M_N$, $\tau=10^{-80}$, on odd dimensions in the exact-character gap theorem TRACE-2049. Fix $k\ge1$. Let $\mathcal H_{N,k}=(\operatorname{End}\mathbb C^N)^{\otimes k}$ with the normalized Hilbert--Schmidt scalar product, $Q_k=(\operatorname{Ad}U_N)^{\otimes k}$, and $P_w^{(k)}$ its orthogonal exact total Weyl-character projections for the common balanced Weyl translation. The space dimension is $N^{2k}$ and the character group is $G_N=(\mathbb Z/N)^2$.
+**Scope.** Use the actual fixed pinned unitary $U_N=e^{iN\tau A_N}M_N$, $\tau=10^{-80}$, on odd dimensions in the exact-character gap theorem TRACE-2049. Fix $k\ge1$. Let $\mathcal H_{N,k}=(\operatorname{End}\mathbb C^N)^{\otimes k}$ with the normalized Hilbert--Schmidt scalar product, $Q_k=(\operatorname{Ad}U_N)^{\otimes k}$, and $P_w^{(k)}$ its orthogonal exact total Weyl-character projections for the common balanced Weyl translation. The space dimension is $N^{2k}$ and the character group is $G_N=(\mathbb Z/N)^2$.
 
 For a complete closed character calendar $\gamma=(w_0,\ldots,w_{m-1})\in G_N^m$, set
 $$

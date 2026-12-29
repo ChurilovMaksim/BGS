@@ -1,0 +1,55 @@
+import Bgs.StaticMaskPoleConstituents
+#check Bgs.StaticMaskPoleConstituents.endpoint_column_slice
+#print axioms Bgs.StaticMaskPoleConstituents.endpoint_column_slice
+#check Bgs.StaticMaskPoleConstituents.endpoint_slice_energy
+#print axioms Bgs.StaticMaskPoleConstituents.endpoint_slice_energy
+#check Bgs.StaticMaskPoleConstituents.orthogonal_fibre_loss
+#print axioms Bgs.StaticMaskPoleConstituents.orthogonal_fibre_loss
+#check Bgs.StaticMaskPoleConstituents.slice_resolvent_bound
+#print axioms Bgs.StaticMaskPoleConstituents.slice_resolvent_bound
+#check Bgs.StaticMaskPoleConstituents.orthogonal_energy
+#print axioms Bgs.StaticMaskPoleConstituents.orthogonal_energy
+#check Bgs.StaticMaskPoleConstituents.orthogonal_slice_transfer
+#print axioms Bgs.StaticMaskPoleConstituents.orthogonal_slice_transfer
+#check Bgs.StaticMaskPoleConstituents.entry_mask_resolution
+#print axioms Bgs.StaticMaskPoleConstituents.entry_mask_resolution
+#check Bgs.StaticMaskPoleConstituents.partition_mask_multiplication
+#print axioms Bgs.StaticMaskPoleConstituents.partition_mask_multiplication
+#check Bgs.StaticMaskPoleConstituents.bitWeight_nonneg
+#print axioms Bgs.StaticMaskPoleConstituents.bitWeight_nonneg
+#check Bgs.StaticMaskPoleConstituents.bitProduct_bound
+#print axioms Bgs.StaticMaskPoleConstituents.bitProduct_bound
+#check Bgs.StaticMaskPoleConstituents.bitWeight_count
+#print axioms Bgs.StaticMaskPoleConstituents.bitWeight_count
+#check Bgs.StaticMaskPoleConstituents.complementary_window_excess
+#print axioms Bgs.StaticMaskPoleConstituents.complementary_window_excess
+#check Bgs.StaticMaskPoleConstituents.destination_mark_trace
+#print axioms Bgs.StaticMaskPoleConstituents.destination_mark_trace
+#check Bgs.StaticMaskPoleConstituents.adjacent_mark_trace
+#print axioms Bgs.StaticMaskPoleConstituents.adjacent_mark_trace
+#check Bgs.StaticMaskPoleConstituents.exact_transpose_weight
+#print axioms Bgs.StaticMaskPoleConstituents.exact_transpose_weight
+#check Bgs.StaticMaskPoleConstituents.rare_indicator_weight
+#print axioms Bgs.StaticMaskPoleConstituents.rare_indicator_weight
+#check Bgs.StaticMaskPoleConstituents.adjacent_rare_union
+#print axioms Bgs.StaticMaskPoleConstituents.adjacent_rare_union
+#check Bgs.StaticMaskPoleConstituents.unit_vector_real_loss
+#print axioms Bgs.StaticMaskPoleConstituents.unit_vector_real_loss
+#check Bgs.StaticMaskPoleConstituents.inverse_difference_identity
+#print axioms Bgs.StaticMaskPoleConstituents.inverse_difference_identity
+#check Bgs.StaticMaskPoleConstituents.coupled_inverse_difference
+#print axioms Bgs.StaticMaskPoleConstituents.coupled_inverse_difference
+#check Bgs.StaticMaskPoleConstituents.pole_shift_exact
+#print axioms Bgs.StaticMaskPoleConstituents.pole_shift_exact
+#check Bgs.StaticMaskPoleConstituents.pole_shift_bound
+#print axioms Bgs.StaticMaskPoleConstituents.pole_shift_bound
+#check Bgs.StaticMaskPoleConstituents.complete_bit_expansion
+#print axioms Bgs.StaticMaskPoleConstituents.complete_bit_expansion
+#check Bgs.StaticMaskPoleConstituents.two_rare_marks
+#print axioms Bgs.StaticMaskPoleConstituents.two_rare_marks
+#check Bgs.StaticMaskPoleConstituents.marked_scalar_two_type
+#print axioms Bgs.StaticMaskPoleConstituents.marked_scalar_two_type
+#check Bgs.StaticMaskPoleConstituents.actual_unit_vector_loss
+#print axioms Bgs.StaticMaskPoleConstituents.actual_unit_vector_loss
+#check Bgs.StaticMaskPoleConstituents.near_one_power
+#print axioms Bgs.StaticMaskPoleConstituents.near_one_power

@@ -1,0 +1,67 @@
+Bgs.NativeCoupledAutocorrelationSuperplanckFinite.neighborMean (p h : Rat) : (1 - p) * (-h * p) + p * (h * (1 - p)) = 0
+'Bgs.NativeCoupledAutocorrelationSuperplanckFinite.neighborMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.NativeCoupledAutocorrelationSuperplanckFinite.neighborSecond (p h : Rat) :
+  (1 - p) * (-h * p) ^ 2 + p * (h * (1 - p)) ^ 2 = h ^ 2 * p * (1 - p)
+'Bgs.NativeCoupledAutocorrelationSuperplanckFinite.neighborSecond' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.NativeCoupledAutocorrelationSuperplanckFinite.balancedCentering (a b : Rat) : a - b - (a - b) = 0
+'Bgs.NativeCoupledAutocorrelationSuperplanckFinite.balancedCentering' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.NativeCoupledAutocorrelationSuperplanckFinite.schurQuadratic (a b c k e A B C : Rat) (hc : 0 ≤ c) (hk : 0 ≤ k)
+  (he : 0 ≤ e) (hB : 0 ≤ B) (ha : a ≤ A * e * e) (hbe : b ≤ B * e) (hce : c ≤ C * e) :
+  a + b * k * c ≤ (A + B * k * C) * e * e
+'Bgs.NativeCoupledAutocorrelationSuperplanckFinite.schurQuadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.NativeFullPadicTraceFinite.affineTraceNecessary (d a N x b u v q : Int) (ha : a = d * u) (hN : N = d * v)
+  (hsol : a * x - b = N * q) : b = d * (u * x - v * q)
+'Bgs.NativeFullPadicTraceFinite.affineTraceNecessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeFullPadicTraceFinite.affineTraceCoset (a d h N b x j k q : Int) (ha : a = d * k) (hN : N = d * h)
+  (hs : a * x - b = N * q) : a * (x + h * j) - b = N * (q + k * j)
+'Bgs.NativeFullPadicTraceFinite.affineTraceCoset' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeFullPadicTraceFinite.phaseCoset (a d u h N x bmid j : Int) (ha : a = d * u) (hN : N = d * h) :
+  a * (x + h * j + bmid) - a * (x + bmid) = N * (u * j)
+'Bgs.NativeFullPadicTraceFinite.phaseCoset' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeFullPadicTraceFinite.productCongruence (a b a' b' d u v : Int) (ha : a' = a + d * u) (hb : b' = b + d * v) :
+  a' * b' - a * b = d * (a * v + b * u + d * u * v)
+'Bgs.NativeFullPadicTraceFinite.productCongruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeFullPadicTraceFinite.linearCongruence (a b a' b' r s d u v : Int) (ha : a' - a = d * u)
+  (hb : b' - b = d * v) : r * a' + s * b' - (r * a + s * b) = d * (r * u + s * v)
+'Bgs.NativeFullPadicTraceFinite.linearCongruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeFullPadicTraceFinite.positiveValuationBudget (n j v : Int) (hn : 1 ≤ n) (hj : 1 ≤ j) (hv : 40 * v ≤ j - 1) :
+  n ≤ j * n - v
+'Bgs.NativeFullPadicTraceFinite.positiveValuationBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeFullPadicTraceFinite.quadraticValuationBudget (n j v : Int) (hn : 1 ≤ n) (hj : 3 ≤ j) (hv : 40 * v ≤ j - 1) :
+  2 * n ≤ j * n - v
+'Bgs.NativeFullPadicTraceFinite.quadraticValuationBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeFullPadicTraceFinite.secondOrderValuation (n : Int) : 2 * n - 0 = 2 * n
+'Bgs.NativeFullPadicTraceFinite.secondOrderValuation' depends on axioms: [propext, Quot.sound]
+Bgs.NativeFullPadicTraceFinite.rationalScaleNumerator (d k q : Int) (hq : q = 1 + d * k) : 1 - q = d * -k
+'Bgs.NativeFullPadicTraceFinite.rationalScaleNumerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeMicroscopicCompletionsFinite.prefix_exponents (alpha beta : Rat) (h : beta < alpha - 1 / 2) :
+  1 + 2 * beta - 2 * alpha < 0 ∧ 1 / 2 + beta - alpha < 0
+'Bgs.NativeMicroscopicCompletionsFinite.prefix_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeMicroscopicCompletionsFinite.centered_sum (xs : List Rat) (m : Rat) :
+  (Bgs.NativeMicroscopicCompletionsFinite.centered xs m).sum = xs.sum - ↑xs.length * m
+'Bgs.NativeMicroscopicCompletionsFinite.centered_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeMicroscopicCompletionsFinite.mean_zero (xs : List Rat) (m : Rat) (h : xs.sum = ↑xs.length * m) :
+  (Bgs.NativeMicroscopicCompletionsFinite.centered xs m).sum = 0
+'Bgs.NativeMicroscopicCompletionsFinite.mean_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeMicroscopicCompletionsFinite.derivative_budget (d : Rat) (_h : 0 ≤ d) : 2 * d ≤ 1 + d * d
+'Bgs.NativeMicroscopicCompletionsFinite.derivative_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeMicroscopicCompletionsFinite.fitting_budget (r y e : Rat) (hy : 2 * y ≤ r) (he : 2 * e ≤ r) : y + e ≤ r
+'Bgs.NativeMicroscopicCompletionsFinite.fitting_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativePadicCyclicTraceFinite.repeatedWeight (s q : Nat) : (List.replicate q s).sum = q * s
+'Bgs.NativePadicCyclicTraceFinite.repeatedWeight' depends on axioms: [propext]
+Bgs.NativePadicCyclicTraceFinite.orbitValuation (h l q j t : Nat) (hm : h = l + q) (hj : j = q + t) : h - j ≤ l
+'Bgs.NativePadicCyclicTraceFinite.orbitValuation' depends on axioms: [propext, Quot.sound]
+Bgs.NativePadicCyclicTraceFinite.cyclicLinearBudget (h j n v w : Int) (hn : 1 ≤ n) (hj : 1 ≤ j) (hv : 40 * v ≤ j - 1)
+  (hw : 40 * w ≤ j - 1) : h + n ≤ h + j * n - v - w
+'Bgs.NativePadicCyclicTraceFinite.cyclicLinearBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativePadicCyclicTraceFinite.cyclicQuadraticBudget (h j n v w : Int) (hn : 1 ≤ n) (hj : 3 ≤ j) (hv : 40 * v ≤ j - 1)
+  (hw : 40 * w ≤ j - 1) : h + 2 * n ≤ h + j * n - v - w
+'Bgs.NativePadicCyclicTraceFinite.cyclicQuadraticBudget' depends on axioms: [propext, Classical.choice, Quot.sound]

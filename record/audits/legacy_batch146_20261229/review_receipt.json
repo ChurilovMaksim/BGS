@@ -1,0 +1,30 @@
+{
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "claims": [
+    {
+      "audit": "record/audits/legacy_batch146_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch146_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-1961",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_constituent": "formalization/Bgs/NativeStaticBareCombCanonicalFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 17 named declarations across both claims; ordinary axioms or none)",
+      "registered_state": "proved",
+      "scope": "Actual algebraic static phase family at literal tower. Exact Schur stationarity, sharp arc-rank discrepancy, bare centered multiplicity, quantitative positive bare canonical witness >7.7. Qualitative LW excludes zero actual stationary-subtracted score for sufficiently large N, with no lower magnitude/sign or limit at literal tau."
+    },
+    {
+      "audit": "record/audits/legacy_batch146_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch146_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-1962",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_constituent": "formalization/Bgs/NativeEqualClockCompleteDisplacementPhaseFinite.lean; formalization/Bgs/NativeAdaptiveDisplacementPhaseSignedFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 17 named declarations across both claims; ordinary axioms or none)",
+      "registered_state": "proved",
+      "scope": "Actual fixed equal-clock primitive roots at compact Heisenberg band, fixed r and strict pressure entropy margin. Raw complete-displacement mixed-charge counting l2 after exact orbit exclusion; averaged conditional principal hard-grid TV at exponentially fine resolution; corrected sublinear grid. Exact signed adaptive masks retain frozen subprincipal reference and explicit sqrt-count localized raw cost; no unrestricted unmarked scalar cancellation."
+    }
+  ],
+  "date": "2026-12-29",
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "scope": "Independent strict mathematical audit TRACE1961–1962, original replays, named existing Lean constituents, qualitative external theorem source rechecked; no native unrestricted BGS proof."
+}

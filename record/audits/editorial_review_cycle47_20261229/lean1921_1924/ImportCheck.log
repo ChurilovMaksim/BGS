@@ -1,0 +1,68 @@
+Bgs.DecoderPartitionConstituents.fibre_error.{u_1} {I : Type u_1} [DecidableEq I] (s : Finset I) (d : I) (hd : d ∈ s)
+  (f : I → ℂ) : ‖∑ i ∈ s, f i - f d‖ ≤ ∑ i ∈ s.erase d, ‖f i‖
+'Bgs.DecoderPartitionConstituents.fibre_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DecoderPartitionConstituents.fibre_mass_lower.{u_1} {I : Type u_1} [DecidableEq I] (s : Finset I) (d : I)
+  (hd : d ∈ s) (f : I → ℂ) : ‖f d‖ - ∑ i ∈ s.erase d, ‖f i‖ ≤ ‖∑ i ∈ s, f i‖
+'Bgs.DecoderPartitionConstituents.fibre_mass_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DecoderPartitionConstituents.fibre_mass_upper.{u_1} {I : Type u_1} (s : Finset I) (f : I → ℂ) :
+  ‖∑ i ∈ s, f i‖ ≤ ∑ i ∈ s, ‖f i‖
+'Bgs.DecoderPartitionConstituents.fibre_mass_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DecoderPartitionConstituents.decoded_total_mass (total lost err observed : ℝ) (_hl : 0 ≤ lost) (he : 2 * lost ≤ err)
+  (ho : total - 2 * lost ≤ observed) : total - err ≤ observed
+'Bgs.DecoderPartitionConstituents.decoded_total_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DecoderPartitionConstituents.reciprocal_weight_identity.{u_1} {I : Type u_1} (s : Finset I) (w : I → ℝ)
+  (h : ∀ i ∈ s, 0 < w i) : ∑ i ∈ s, w i ^ 2 * (w i)⁻¹ = ∑ i ∈ s, w i
+'Bgs.DecoderPartitionConstituents.reciprocal_weight_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DecoderPartitionConstituents.restricted_wiener_error.{u_1} {I : Type u_1} (s : Finset I) (r g d : I → ℝ) (B : ℝ)
+  (hr : ∀ i ∈ s, 0 ≤ r i) (hd : ∀ i ∈ s, |d i| ≤ B) : ∑ i ∈ s, r i * g i - B * ∑ i ∈ s, r i ≤ ∑ i ∈ s, r i * |g i - d i|
+'Bgs.DecoderPartitionConstituents.restricted_wiener_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DecoderPartitionConstituents.diagonal_square_budget.{u_1} {I : Type u_1} [Fintype I] (a : I → I → ℂ) :
+  ∑ i, ‖a i i‖ ^ 2 ≤ ∑ i, ∑ j, ‖a i j‖ ^ 2
+'Bgs.DecoderPartitionConstituents.diagonal_square_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DecoderPartitionConstituents.threshold_rank.{u_1} {I : Type u_1} [Fintype I] (s : Finset I) (a : I → ℝ) (h : ℝ)
+  (hn : ∀ (i : I), 0 ≤ a i) (ht : ∀ i ∈ s, h ≤ a i) : ↑s.card * h ≤ ∑ i, a i
+'Bgs.DecoderPartitionConstituents.threshold_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DecoderPartitionConstituents.fourth_loss (x ε : ℝ) (hx : 0 ≤ x) (h1 : x ≤ 1) (hε : 1 - ε ≤ x) : 1 - x ^ 4 ≤ 4 * ε
+'Bgs.DecoderPartitionConstituents.fourth_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DecoderPartitionConstituents.low_chart_square (x y a b : ℝ) (hx : 0 ≤ x) (hy : 0 ≤ y) (h : x + y ≤ a + b) :
+  x ^ 2 + y ^ 2 ≤ 2 * (a ^ 2 + b ^ 2)
+'Bgs.DecoderPartitionConstituents.low_chart_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DecoderPartitionConstituents.average_fourth_loss.{u_1} {I : Type u_1} (s : Finset I) (x : I → ℝ) (ε : ℝ)
+  (hx : ∀ i ∈ s, 0 ≤ x i) (h1 : ∀ i ∈ s, x i ≤ 1) (he : ∀ i ∈ s, 1 - ε ≤ x i) :
+  ∑ i ∈ s, (1 - x i ^ 4) ≤ ↑s.card * (4 * ε)
+'Bgs.DecoderPartitionConstituents.average_fourth_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DecoderPartitionConstituents.trace_tail_bound.{u_1} {I : Type u_1} (s : Finset I) (z : I → ℂ) (ρ : ℝ) (k : ℕ)
+  (_hρ : 0 ≤ ρ) (hz : ∀ i ∈ s, ‖z i‖ ≤ ρ) : ‖∑ i ∈ s, z i ^ (k + 2)‖ ≤ ρ ^ k * ∑ i ∈ s, ‖z i‖ ^ 2
+'Bgs.DecoderPartitionConstituents.trace_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DecoderPartitionConstituents.partial_gram.{u_1, u_2} {I : Type u_1} {J : Type u_2} [Fintype I] [DecidableEq J]
+  (a b : I → J → ℂ) (i : I) (j k : J) (hb : ∑ l, star (b l j) * b l k = if j = k then 1 else 0) :
+  ∑ l, star (a i j * b l j) * (a i k * b l k) = if j = k then star (a i j) * a i k else 0
+'Bgs.DecoderPartitionConstituents.partial_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DecoderPartitionConstituents.crossed_column_overlap.{u_1} {I : Type u_1} [Fintype I] (p q : I → ℝ) (M : ℝ)
+  (hq : ∀ (i : I), 0 ≤ q i) (hp : ∀ (i : I), p i ≤ M) (hs : ∑ i, q i = 1) : ∑ i, p i * q i ≤ M
+'Bgs.DecoderPartitionConstituents.crossed_column_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DecoderPartitionConstituents.drop_incidence_squared.{u_1, u_2} {I : Type u_1} {J : Type u_2} [Fintype I] [Fintype J]
+  (f : I → J → ℝ) (pick : I → J) : ∑ i, f i (pick i) ^ 2 ≤ ∑ i, ∑ j, f i j ^ 2
+'Bgs.DecoderPartitionConstituents.drop_incidence_squared' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DecoderPartitionConstituents.partition_distinct_has_crossing.{u_1, u_2} {I : Type u_1} {J : Type u_2} (p q : I → J)
+  (h : ¬∀ (i j : I), p i = p j ↔ q i = q j) : (∃ i j, p i = p j ∧ q i ≠ q j) ∨ ∃ i j, q i = q j ∧ p i ≠ p j
+'Bgs.DecoderPartitionConstituents.partition_distinct_has_crossing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.DecoderPartitionConstituents.permutation_sum_abs.{u_1} {I : Type u_1} [Fintype I] (σ : I ≃ I) (E : I → ℝ) :
+  ∑ i, |E (σ i)| = ∑ i, |E i|
+'Bgs.DecoderPartitionConstituents.permutation_sum_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DecoderPartitionConstituents.displacement_triangle.{u_1} {I : Type u_1} (E : I → ℝ) (σ τ : I ≃ I) (i : I) :
+  |E (τ (σ i)) - E i| ≤ |E (τ (σ i)) - E (σ i)| + |E (σ i) - E i|
+'Bgs.DecoderPartitionConstituents.displacement_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DecoderPartitionConstituents.empirical_markov.{u_1} {I : Type u_1} [Fintype I] (s : Finset I) (w : I → ℝ) (R : ℝ)
+  (hw : ∀ (i : I), 0 ≤ w i) (ht : ∀ i ∈ s, R ≤ w i) : ↑s.card * R ≤ ∑ i, w i
+'Bgs.DecoderPartitionConstituents.empirical_markov' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DecoderPartitionConstituents.energy_tail_split.{u_1} {I : Type u_1} [Fintype I] [DecidableEq I] (s : Finset I)
+  (w : I → ℝ) (R M : ℝ) (hsmall : ∀ i ∈ s, w i ^ 2 ≤ R) (hlarge : ∀ i ∈ Finset.univ \ s, w i ^ 2 ≤ M) :
+  ∑ i, w i ^ 2 ≤ ↑s.card * R + ↑(Finset.univ \ s).card * M
+'Bgs.DecoderPartitionConstituents.energy_tail_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DecoderPartitionConstituents.positive_squared_closeness.{u_1} {I : Type u_1} [Fintype I] (a b : I → ℝ)
+  (ha : ∀ (i : I), 0 ≤ a i) (hab : ∀ (i : I), a i ≤ b i) : ∑ i, (b i - a i) ^ 2 ≤ ∑ i, b i ^ 2 - ∑ i, a i ^ 2
+'Bgs.DecoderPartitionConstituents.positive_squared_closeness' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0

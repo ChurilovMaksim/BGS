@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle56/negative.py", line 18, in <module>
+    N=121;K=11;h=N//K; demand((4*h*h)%N!=0)
+                       ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle56/negative.py", line 5, in demand
+    if not q:raise ArithmeticError('counterexample to '+sys.argv[1])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: counterexample to zero_kick_gap

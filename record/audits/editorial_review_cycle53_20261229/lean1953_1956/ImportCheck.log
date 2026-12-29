@@ -1,0 +1,116 @@
+Bgs.PhasePortCoverageConstituents.rms_transport.{u_1} {I : Type u_1} [Fintype I] (δ : I → ℝ) :
+  (∑ i, |δ i|) ^ 2 ≤ ↑(Fintype.card I) * ∑ i, δ i ^ 2
+'Bgs.PhasePortCoverageConstituents.rms_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PhasePortCoverageConstituents.path_charge_balanced.{u_1, u_2} {I : Type u_1} {T : Type u_2} [Fintype I]
+  [DecidableEq I] [Fintype T] (i j : T → I) : ∑ a, Bgs.PhasePortCoverageConstituents.pathCharge i j a = 0
+'Bgs.PhasePortCoverageConstituents.path_charge_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PhasePortCoverageConstituents.path_charge_l1.{u_1, u_2} {I : Type u_1} {T : Type u_2} [Fintype I] [DecidableEq I]
+  [Fintype T] (i j : T → I) : ∑ a, |Bgs.PhasePortCoverageConstituents.pathCharge i j a| ≤ 2 * ↑(Fintype.card T)
+'Bgs.PhasePortCoverageConstituents.path_charge_l1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PhasePortCoverageConstituents.path_charge_linear.{u_1, u_2} {I : Type u_1} {T : Type u_2} [Fintype I]
+  [DecidableEq I] [Fintype T] (i j : T → I) (d : I → ℝ) :
+  ∑ t, (d (i t) - d (j t)) = ∑ a, ↑(Bgs.PhasePortCoverageConstituents.pathCharge i j a) * d a
+'Bgs.PhasePortCoverageConstituents.path_charge_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PhasePortCoverageConstituents.path_phase_product.{u_1, u_2} {I : Type u_1} {T : Type u_2} [Fintype I]
+  [DecidableEq I] [Fintype T] (i j : T → I) (d : I → ℝ) :
+  ∏ t, Complex.exp (Complex.I * ↑(d (i t) - d (j t))) =
+    Complex.exp (Complex.I * ↑(∑ a, ↑(Bgs.PhasePortCoverageConstituents.pathCharge i j a) * d a))
+'Bgs.PhasePortCoverageConstituents.path_phase_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PhasePortCoverageConstituents.common_phase_cancels.{u_1, u_2} {I : Type u_1} {T : Type u_2} [Fintype I]
+  [DecidableEq I] [Fintype T] (i j : T → I) (d : I → ℝ) (c : ℝ) :
+  ∑ a, ↑(Bgs.PhasePortCoverageConstituents.pathCharge i j a) * (d a + c) =
+    ∑ a, ↑(Bgs.PhasePortCoverageConstituents.pathCharge i j a) * d a
+'Bgs.PhasePortCoverageConstituents.common_phase_cancels' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PhasePortCoverageConstituents.diagonal_covariance_quadratic.{u_1, u_3} {I : Type u_1} [Fintype I] [DecidableEq I]
+  {X : Type u_3} [Fintype X] (w : X → ℝ) (f : I → X → ℝ) (b v : I → ℝ)
+  (h : ∀ (i j : I), ∑ x, w x * f i x * f j x = if i = j then v i else 0) :
+  ∑ x, w x * (∑ i, b i * f i x) ^ 2 = ∑ i, b i ^ 2 * v i
+'Bgs.PhasePortCoverageConstituents.diagonal_covariance_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.PhasePortCoverageConstituents.path_charge_square_budget.{u_1, u_2} {I : Type u_1} {T : Type u_2} [Fintype I]
+  [DecidableEq I] [Fintype T] (i j : T → I) (K : ℝ) (hK : 0 ≤ K)
+  (h : ∀ (a : I), |↑(Bgs.PhasePortCoverageConstituents.pathCharge i j a)| ≤ K) :
+  ∑ a, ↑(Bgs.PhasePortCoverageConstituents.pathCharge i j a) ^ 2 ≤ 2 * ↑(Fintype.card T) * K
+'Bgs.PhasePortCoverageConstituents.path_charge_square_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PhasePortCoverageConstituents.count_vector_union.{u_3, u_4} {X : Type u_3} {J : Type u_4} [Fintype X] [Fintype J]
+  (μ : X → ℝ) (f g : X → J → ℤ) (hμ : ∀ (x : X), 0 ≤ μ x) :
+  (∑ x, μ x * if ∃ j, f x j ≠ g x j then 1 else 0) ≤ ∑ j, ∑ x, μ x * |↑(f x j - g x j)|
+'Bgs.PhasePortCoverageConstituents.count_vector_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PhasePortCoverageConstituents.phase_port_unitary.{u_1} {I : Type u_1} [Fintype I] [DecidableEq I] (P : Matrix I I ℂ)
+  (ζ : ℂ) (hP : P * P = P) (hH : P.conjTranspose = P) (hζ : ‖ζ‖ = 1) :
+  (1 + (ζ - 1) • P) * (1 + (ζ - 1) • P).conjTranspose = 1
+'Bgs.PhasePortCoverageConstituents.phase_port_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PhasePortCoverageConstituents.phase_port_trace.{u_1} {I : Type u_1} [Fintype I] [DecidableEq I] (P : Matrix I I ℂ)
+  (ζ r : ℂ) (hr : P.trace = r) : (1 + (ζ - 1) • P).trace = ↑(Fintype.card I) + (ζ - 1) * r
+'Bgs.PhasePortCoverageConstituents.phase_port_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PhasePortCoverageConstituents.phase_port_intensity (n r : ℝ) (ζ : ℂ) (hζ : Complex.normSq ζ = 1) :
+  Complex.normSq (↑n + (ζ - 1) * ↑r) = n ^ 2 - 2 * r * (n - r) * (1 - ζ.re)
+'Bgs.PhasePortCoverageConstituents.phase_port_intensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PhasePortCoverageConstituents.two_sector_product.{u_2} {R : Type u_2} [Ring R] (P A B : R) (hP : P * P = P)
+  (hAP : A * P = 0) (_hPA : P * A = 0) (_hBP : B * P = 0) (hPB : P * B = 0) : (P + A) * (P + B) = P + A * B
+'Bgs.PhasePortCoverageConstituents.two_sector_product' does not depend on any axioms
+Bgs.PhasePortCoverageConstituents.channel_product.{u_1} {I : Type u_1} [Fintype I] [DecidableEq I] (P Q : Matrix I I ℂ)
+  (hP : P * P = P) (hQ : Q * Q = Q) (hPQ : P * Q = 0) (hQP : Q * P = 0) (hI : P + Q = 1) (xs : List ℂ) :
+  (List.map (fun a => P + a • Q) xs).prod = P + xs.prod • Q
+'Bgs.PhasePortCoverageConstituents.channel_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PhasePortCoverageConstituents.coordinate_port_unit_multiplier (s t : Bool) (ζ : ℂ) (hζ : ζ * star ζ = 1) :
+  (if s = true then ζ else 1) * star (if t = true then ζ else 1) = if s = t then 1 else if s = true then ζ else star ζ
+'Bgs.PhasePortCoverageConstituents.coordinate_port_unit_multiplier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.PhasePortCoverageConstituents.retained_positive_clock_sum.{u_2} {T : Type u_2} [Fintype T] (w x a : T → ℝ) (c : ℝ)
+  (hw : ∀ (t : T), 0 ≤ w t) (hx : ∀ (t : T), 0 ≤ x t) (ha : ∀ (t : T), c ≤ a t ∧ a t ≤ 1) :
+  c * ∑ t, w t * x t ≤ ∑ t, w t * (1 + a t * (x t - 1))
+'Bgs.PhasePortCoverageConstituents.retained_positive_clock_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.PhasePortCoverageConstituents.coordinate_port_rank.{u_1} {I : Type u_1} [Fintype I] [DecidableEq I] :
+  (Matrix.diagonal fun x => if x.1 = x.2 then 1 else 0).rank = Fintype.card I
+'Bgs.PhasePortCoverageConstituents.coordinate_port_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PhasePortCoverageConstituents.rank_port_word.{u_1} {I : Type u_1} [Fintype I] (A D B : Matrix I I ℂ) :
+  (A * D * B).rank ≤ D.rank
+'Bgs.PhasePortCoverageConstituents.rank_port_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PhasePortCoverageConstituents.coordinate_port_average.{u_2} {X : Type u_2} [Fintype X] (μ ζ : X → ℂ)
+  (hμ : ∑ x, μ x = 1) (hζ : ∀ (x : X), ζ x * star (ζ x) = 1) (hzero : ∑ x, μ x * ζ x = 0)
+  (hzero' : ∑ x, μ x * star (ζ x) = 0) (s t : Bool) :
+  ∑ x, μ x * ((if s = true then ζ x else 1) * star (if t = true then ζ x else 1)) = if s = t then 1 else 0
+'Bgs.PhasePortCoverageConstituents.coordinate_port_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PhasePortCoverageConstituents.matching_subset_cancellation.{u_1} {B : Type u_1} [DecidableEq B] (s : Finset B) :
+  ∑ t ∈ s.powerset, (-1) ^ t.card = if s = ∅ then 1 else 0
+'Bgs.PhasePortCoverageConstituents.matching_subset_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.PhasePortCoverageConstituents.opposite_pair_defect.{u_2, u_3} {I : Type u_2} [Fintype I] {A : Type u_3}
+  [AddCommGroup A] [DecidableEq A] (pairs : I → A) (single target : A) (z : ℂ) :
+  (if ∑ i, (pairs i + -pairs i) + single = target then 1 else z) = if single = target then 1 else z
+'Bgs.PhasePortCoverageConstituents.opposite_pair_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PhasePortCoverageConstituents.hamming_defect_union.{u_3, u_4} {A : Type u_3} {T : Type u_4} [DecidableEq A]
+  [DecidableEq T] (s t : Finset T) (hst : Disjoint s t) (f g : T → A) :
+  {i ∈ s ∪ t | f i ≠ g i}.card = {i ∈ s | f i ≠ g i}.card + {i ∈ t | f i ≠ g i}.card
+'Bgs.PhasePortCoverageConstituents.hamming_defect_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PhasePortCoverageConstituents.paired_activity_entry.{u_3} {A : Type u_3} [AddCommGroup A] [DecidableEq A]
+  (pairCharge singleton target : A) (w z : ℂ) :
+  (if pairCharge = 0 then w * if pairCharge + singleton = target then 1 else z else 0) =
+    if pairCharge = 0 then w * if singleton = target then 1 else z else 0
+'Bgs.PhasePortCoverageConstituents.paired_activity_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PhasePortCoverageConstituents.template_union_card.{u_2, u_3} {Y : Type u_2} {T : Type u_3} [DecidableEq Y]
+  (L : Finset T) (F : T → Finset Y) (K : ℕ) (h : ∀ t ∈ L, (F t).card ≤ K) : (L.biUnion F).card ≤ L.card * K
+'Bgs.PhasePortCoverageConstituents.template_union_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PhasePortCoverageConstituents.typical_target_mass.{u_2} {Y : Type u_2} [Fintype Y] [DecidableEq Y] (F : Finset Y)
+  (good : Y → Bool) (w : Y → ℝ) (p B : ℝ) (hp : 0 ≤ p) (hw : ∀ (y : Y), 0 ≤ w y)
+  (hgood : ∀ (y : Y), good y = true → w y ≤ p) (hbad : ∑ y with good y = false, w y ≤ B) :
+  ∑ y ∈ F, w y ≤ ↑F.card * p + B
+'Bgs.PhasePortCoverageConstituents.typical_target_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PhasePortCoverageConstituents.integrate_conditional_target.{u_1} {X : Type u_1} [Fintype X] (μ q : X → ℝ) (B : ℝ)
+  (hμ : ∀ (x : X), 0 ≤ μ x) (h : ∑ x, μ x = 1) (hq : ∀ (x : X), q x ≤ B) : ∑ x, μ x * q x ≤ B
+'Bgs.PhasePortCoverageConstituents.integrate_conditional_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.PhasePortCoverageConstituents.bad_cell_fibre_card.{u_1} {X : Type u_1} [Fintype X] (k K : ℕ)
+  (code : X → Fin k → Fin K) (h : Function.Injective code) : Fintype.card X ≤ K ^ k
+'Bgs.PhasePortCoverageConstituents.bad_cell_fibre_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PhasePortCoverageConstituents.inversion_template_unique.{u_4} {A : Type u_4} [AddCommGroup A] (x y : A) :
+  ∃! v, y = -x + v
+'Bgs.PhasePortCoverageConstituents.inversion_template_unique' depends on axioms: [propext]
+LEAN_EXIT=0

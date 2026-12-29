@@ -1,0 +1,101 @@
+Bgs.CriticalCalendarConstituents.criticalTailBound (u K eps L lam C tail : ℝ) (hu : 0 < u) (heps : 0 < eps)
+  (hK : eps * u ^ 2 / 2 ≤ K) (hL : 0 ≤ L) (hlam : 0 ≤ lam) (hloss : L ≤ lam / u ^ 2) (hC : 0 ≤ C)
+  (htail : tail ≤ C * (u ^ 3 / K) * √L) : tail ≤ 2 * C / eps * √lam
+'Bgs.CriticalCalendarConstituents.criticalTailBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CriticalCalendarConstituents.cutoffLowNorm (c t F : ℝ) (hc : 0 < c) (hc1 : c ≤ 1) (ht0 : 0 ≤ t) (ht : t ≤ c / 64)
+  (hF0 : 0 ≤ F) (hF : F ^ 2 = 1 - t ^ 2) : 1 / 2 ≤ F ∧ F ≤ 1
+'Bgs.CriticalCalendarConstituents.cutoffLowNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CriticalCalendarConstituents.criticalCutoffContradiction (c t F δ E L : ℝ) (hc : 0 < c) (hc1 : c ≤ 1) (ht0 : 0 ≤ t)
+  (ht : t ≤ c / 64) (hF0 : 0 ≤ F) (hF : F ^ 2 = 1 - t ^ 2) (hE : 0 ≤ E) (hEb : E ≤ c / 8) (_hL : 0 ≤ L)
+  (hsmall : 2 * √(2 * L) ≤ c / 16) (hupper : δ ≤ 2 * √(2 * L) + 2 * t + E * F) (hlower : c * F ≤ δ) : False
+'Bgs.CriticalCalendarConstituents.criticalCutoffContradiction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CriticalCalendarConstituents.criticalEgorovTerms (u K eps C : ℝ) (hu : 0 < u) (_heps : 0 ≤ eps) (hK0 : 0 ≤ K)
+  (hK : K ≤ eps * u ^ 2) (hC : 0 ≤ C) :
+  C * (K ^ 3 / u ^ 6 + (K / u ^ 3) ^ 3 + K / u ^ 3) ≤ C * (eps ^ 3 + (eps / u) ^ 3 + eps / u)
+'Bgs.CriticalCalendarConstituents.criticalEgorovTerms' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CriticalCalendarConstituents.finiteContractionPowers.{u_1} {R : Type u_1} [NormedRing R] [NormOneClass R] (A : R)
+  (g : ℝ) (hg : 0 ≤ g) (ha : ‖A‖ ≤ 1) (h2 : ‖A ^ 2‖ ≤ g) (m : ℕ) : ‖A ^ m‖ ≤ g ^ (m / 2)
+'Bgs.CriticalCalendarConstituents.finiteContractionPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CriticalCalendarConstituents.eigenPowerComparison.{u_1} {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℂ E]
+  (T : E →ₗᵢ[ℂ] E) (x y : E) (z : ℂ) (hz : ‖z‖ = 1) (hy : T y = z • y) : ‖T x - z • x‖ ≤ 2 * ‖x - y‖
+'Bgs.CriticalCalendarConstituents.eigenPowerComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CriticalCalendarConstituents.shiftedCovariance.{u_1, u_2} {G : Type u_1} {Ω : Type u_2} [DecidableEq G]
+  (S : Finset G) (T : Finset Ω) (χ : Ω → G → ℂ) (f k : G → ℂ) (D : ℂ)
+  (horth : ∀ x ∈ S, ∀ y ∈ S, ∑ a ∈ T, χ a x * (starRingEnd ℂ) (χ a y) = if x = y then D else 0) :
+  ∑ a ∈ T, (∑ x ∈ S, f x * k x * χ a x) * (starRingEnd ℂ) (∑ y ∈ S, f y * χ a y) =
+    D * ∑ x ∈ S, ↑(Complex.normSq (f x)) * k x
+'Bgs.CriticalCalendarConstituents.shiftedCovariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CriticalCalendarConstituents.shiftedCovarianceNormalized.{u_1, u_2} {G : Type u_1} {Ω : Type u_2} [DecidableEq G]
+  (S : Finset G) (T : Finset Ω) (χ : Ω → G → ℂ) (f k : G → ℂ) (hT : T.Nonempty)
+  (horth : ∀ x ∈ S, ∀ y ∈ S, ∑ a ∈ T, χ a x * (starRingEnd ℂ) (χ a y) = if x = y then ↑T.card else 0) :
+  (∑ a ∈ T, (∑ x ∈ S, f x * k x * χ a x) * (starRingEnd ℂ) (∑ y ∈ S, f y * χ a y)) / ↑T.card =
+    ∑ x ∈ S, ↑(Complex.normSq (f x)) * k x
+'Bgs.CriticalCalendarConstituents.shiftedCovarianceNormalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CriticalCalendarConstituents.finiteDecoderMass.{u_1} {ι : Type u_1} [DecidableEq ι] (S : Finset ι) (a : ι → ℝ)
+  (x₀ : ι) (h0 : x₀ ∈ S) (hn : ∀ x ∈ S, 0 ≤ a x) (hmax : ∀ x ∈ S, a x ≤ a x₀) :
+  2 * ∑ x ∈ S.erase x₀, a x ^ 2 ≤ ∑ x ∈ S, ∑ y ∈ S.erase x, a x * a y
+'Bgs.CriticalCalendarConstituents.finiteDecoderMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CriticalCalendarConstituents.finiteIntensityTestBound.{u_1} {ι : Type u_1} (S : Finset ι) (p q : ι → ℝ) (χ : ι → ℂ)
+  (hχ : ∀ i ∈ S, ‖χ i‖ ≤ 1) : ‖∑ i ∈ S, (↑(p i) - ↑(q i)) * χ i‖ ≤ ∑ i ∈ S, |p i - q i|
+'Bgs.CriticalCalendarConstituents.finiteIntensityTestBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CriticalCalendarConstituents.movingCalendarEven (x : ℕ → ℝ) (g : ℝ) (hg : 0 ≤ g)
+  (h2 : ∀ (n : ℕ), x (n + 2) ≤ g * x n) (m : ℕ) : x (2 * m) ≤ g ^ m * x 0
+'Bgs.CriticalCalendarConstituents.movingCalendarEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CriticalCalendarConstituents.movingCalendarBound (x : ℕ → ℝ) (g : ℝ) (hg : 0 ≤ g) (h1 : ∀ (n : ℕ), x (n + 1) ≤ x n)
+  (h2 : ∀ (n : ℕ), x (n + 2) ≤ g * x n) (m : ℕ) : x m ≤ g ^ (m / 2) * x 0
+'Bgs.CriticalCalendarConstituents.movingCalendarBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CriticalCalendarConstituents.arbitraryProjectionPairBudget (x : ℕ → ℝ) (g u : ℝ) (hg : 0 ≤ g)
+  (h1 : ∀ (n : ℕ), x (n + 1) ≤ x n) (h2 : ∀ (n : ℕ), x (n + 2) ≤ g * x n) (h0 : x 0 ≤ u) (d : ℕ) :
+  x (d - 1) ≤ g ^ ((d - 1) / 2) * u
+'Bgs.CriticalCalendarConstituents.arbitraryProjectionPairBudget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CriticalCalendarConstituents.chronologicalExpansion.{u_1, u_2} {ι : Type u_1} {R : Type u_2} [Ring R] (S : Finset ι)
+  (fs : List (ι → R)) :
+  Bgs.CriticalCalendarConstituents.chronologicalSum S fs = (List.map (fun f => ∑ i ∈ S, f i) fs.reverse).prod
+'Bgs.CriticalCalendarConstituents.chronologicalExpansion' depends on axioms: [propext, Quot.sound]
+Bgs.CriticalCalendarConstituents.twoClassMergedDistinct.{u_1} {α : Type u_1} [AddGroup α] (w v a : α) (h : v = w + a)
+  (ha : a ≠ 0) : v ≠ w
+'Bgs.CriticalCalendarConstituents.twoClassMergedDistinct' depends on axioms: [propext]
+Bgs.CriticalCalendarConstituents.partitionBoundTransfer.{u_1} {ι : Type u_1} (S : Finset ι) (μ T : ι → ℂ) (C B : ℝ)
+  (_hC : 0 ≤ C) (hB : 0 ≤ B) (hμ : ∑ i ∈ S, ‖μ i‖ ≤ C) (hT : ∀ i ∈ S, ‖T i‖ ≤ B) : ‖∑ i ∈ S, μ i * T i‖ ≤ C * B
+'Bgs.CriticalCalendarConstituents.partitionBoundTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CriticalCalendarConstituents.twistedRatioErrorIdentity.{u_1} {R : Type u_1} [Ring R] (X B Ei t ti : R)
+  (ht : t * ti = 1) (hcomm : Commute t B) :
+  X * (B * Ei) - B * Ei * X = (X * B - t * B * X) * Ei + t * B * (X * Ei - ti * Ei * X)
+'Bgs.CriticalCalendarConstituents.twistedRatioErrorIdentity' depends on axioms: [propext]
+Bgs.CriticalCalendarConstituents.twistedInverseErrorIdentity.{u_1} {R : Type u_1} [Ring R] (X E Ei t ti : R)
+  (ht : ti * t = 1) (hcomm : Commute ti Ei) (hE : E * Ei = 1) (hEi : Ei * E = 1) :
+  X * Ei - ti * Ei * X = -(ti * Ei) * (X * E - t * E * X) * Ei
+'Bgs.CriticalCalendarConstituents.twistedInverseErrorIdentity' depends on axioms: [propext]
+Bgs.CriticalCalendarConstituents.twistedRatioErrorBound.{u_1} {R : Type u_1} [NormedRing R] (X B Ei t ti : R) (e : ℝ)
+  (he : 0 ≤ e) (ht : t * ti = 1) (hcomm : Commute t B) (htnorm : ‖t‖ ≤ 1) (hB : ‖B‖ ≤ 1) (hEi : ‖Ei‖ ≤ 2)
+  (hnum : ‖X * B - t * B * X‖ ≤ e) (hinv : ‖X * Ei - ti * Ei * X‖ ≤ 4 * e) : ‖X * (B * Ei) - B * Ei * X‖ ≤ 6 * e
+'Bgs.CriticalCalendarConstituents.twistedRatioErrorBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CriticalCalendarConstituents.wirePathProduct.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι]
+  (fs : List (Matrix ι ι ℂ)) (a b : ι) : Bgs.CriticalCalendarConstituents.wirePath fs a b = fs.prod a b
+'Bgs.CriticalCalendarConstituents.wirePathProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CriticalCalendarConstituents.closedWireTrace.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι]
+  (fs : List (Matrix ι ι ℂ)) : ∑ i, Bgs.CriticalCalendarConstituents.wirePath fs i i = fs.prod.trace
+'Bgs.CriticalCalendarConstituents.closedWireTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CriticalCalendarConstituents.finiteWireNormBudget.{u_1} {R : Type u_1} [NormedRing R] [NormOneClass R] (fs : List R)
+  (q : R → ℝ) (hq : ∀ x ∈ fs, 0 ≤ q x) (h : ∀ x ∈ fs, ‖x‖ ≤ q x) : ‖fs.prod‖ ≤ (List.map q fs).prod
+'Bgs.CriticalCalendarConstituents.finiteWireNormBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CriticalCalendarConstituents.coarseningExponentialBudget (D c r b e T : ℝ) (hD : 0 ≤ D) (hc : 0 ≤ c) (_hr : 0 ≤ r)
+  (_hb : 0 ≤ b) (_he : 0 ≤ e) (hcover : r ≤ 2 * (b + e)) (hpair : T ≤ D * Real.exp (-c * b))
+  (hmiddle : T ≤ D * Real.exp (-c * e)) : T ≤ D * Real.exp (-c * r / 4)
+'Bgs.CriticalCalendarConstituents.coarseningExponentialBudget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CriticalCalendarConstituents.pairGapExponential.{u_1} {R : Type u_1} [NormedRing R] [NormOneClass R] (A : R) (δ : ℝ)
+  (_hδ : 0 ≤ δ) (hδ1 : δ ≤ 1) (ha : ‖A‖ ≤ 1) (h2 : ‖A ^ 2‖ ≤ 1 - δ) (m : ℕ) : ‖A ^ m‖ ≤ Real.exp (-δ * ↑(m / 2))
+'Bgs.CriticalCalendarConstituents.pairGapExponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CriticalCalendarConstituents.movingCalendarExponential (x : ℕ → ℝ) (δ u : ℝ) (_hδ : 0 ≤ δ) (hδ1 : δ ≤ 1)
+  (hu : 0 ≤ u) (h1 : ∀ (n : ℕ), x (n + 1) ≤ x n) (h2 : ∀ (n : ℕ), x (n + 2) ≤ (1 - δ) * x n) (h0 : x 0 ≤ u) (d : ℕ) :
+  x (d - 1) ≤ Real.exp (-δ * ↑((d - 1) / 2)) * u
+'Bgs.CriticalCalendarConstituents.movingCalendarExponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0

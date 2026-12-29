@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle56/negative.py", line 21, in <module>
+    N=11;p=N;q=0;demand((p-q)%N!=0)
+                 ^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle56/negative.py", line 5, in demand
+    if not q:raise ArithmeticError('counterexample to '+sys.argv[1])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: counterexample to charge_always_absent

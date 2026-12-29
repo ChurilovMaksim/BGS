@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle50/negative.py", line 11, in <module>
+    n=9; ck(len({(3*a%n,b%n) for a in range(n) for b in range(n)})==n*n)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle50/negative.py", line 5, in ck
+    if not cond:raise ArithmeticError(sys.argv[1]+' rejected')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: nonunit rejected

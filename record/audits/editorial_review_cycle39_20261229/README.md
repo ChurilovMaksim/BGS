@@ -1,0 +1,6 @@
+# Editorial cycle 39: independent precise finite re-audit
+TRACE1013 complete unmarked raw upper tightened at n=30,31,32 to 21.740141044845, 21.740143456586, 21.950785225255. Prior all-layer lower remains unchanged. Equal-center contributions nonpositive in the signed upper Taylor remainder, not in an absolute estimate or a lower bound. Independent exact rational and directed Arb, 29886 exact controls and three negative controls; root rerun both arithmetic modes and all required predecessor seals PASS.
+
+TRACE1848: 18 further named finite Lean theorems for exact Abel occupied-comb bounds, shifted harmonic rays, mixed quadratic-linear Lipschitz remainder and normalized all-pair restoration. Pinned module and independent import PASS, ordinary kernel axioms; 21096 independent exact controls normal/optimized match. Not the native asymptotic theorem or whole BGS.
+
+TRACE1869–1872 and five source notes: independent analytic review, 155236 exact checks normal/optimized, 5 negative controls, seven original registered verifiers PASS, 50 existing finite Lean declarations inspected. Clarified identity twist, contractive exterior wording, historical provenance references, section locator and cut monotonicity. The existing multiple-arc companion is essential for the stronger stated threshold; no state promotion.

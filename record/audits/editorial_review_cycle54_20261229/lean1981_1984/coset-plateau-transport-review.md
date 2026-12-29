@@ -1,0 +1,9 @@
+# Finite constituent extension TRACE1981–1984
+
+22 named finite declarations, root/V0 exact sealed primary and companion baselines. The corrected maintained TRACE1984 source in cycle53 retains V0's continuous-representative hypothesis and has clean mathematical rendering. The provenance-only source diff reconstructs its exact observed target; it is not a proposed re-application. 
+- TRACE1981: exact high gauge recurrence over arbitrary additive endomorphism, integer subgroup stride division, arithmetic interval span and rectangular event cardinality. No sub-square-root native endpoint estimate, semiclassical control or Gaussian bridge theorem.
+- TRACE1982: exact full cyclic nearest-neighbor quadratic coset expansion with both neighbors, gcd support under explicit divisibility, independent linear harmonic factorization/vanishing. No nontrivial quadratic harmonic suppression, arbitrary spectator native gap, full phase-conditioned law or deterministic pin result.
+- TRACE1983: actual complete finite Wiener plateau inequality constant 8, complex coefficient phase defect, weighted recovery and arbitrary finite character product; companion exact arbitrary nonfactorized universal ternary calendar dual evaluation and correlated Fourier coefficient bound given the one-date functional cap. This does not certify that cap's analytic trigonometric estimate, asymptotic method obstruction on realizable paths, native broad seam norm or signed trace.
+- TRACE1984: exact all mixed bad-good monomial bound, normalized cluster factorial linear sharpness algebra, pointwise tent partition of unity on a sampling interval; no measure convolution identity, distributional derivative bound, full analytic transport-rate theorem or fixed-pin transfer.
+
+Independent integer/rational tests include nontrivial exact Z/4 plateau exits, not only trivially cancelling coefficients, and malformed representative negative control. Main not changed.

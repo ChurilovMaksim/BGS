@@ -3,7 +3,7 @@
 **Registry:** BGS-TRACE-1902. Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-**Prospective fifth-wave quantitative strengthening of TRACE1893.** Retain the literal odd-dimensional native pair-only equal-coordinate-offset compression, not the multiset or complete total-Weyl monitor. For all sufficiently large odd \(N\) (hence on \(41^n\)), with unchanged \(\tau=10^{-80}\), define
+**Quantitative strengthening of TRACE1893.** Retain the literal odd-dimensional native pair-only equal-coordinate-offset compression, not the multiset or complete total-Weyl monitor. For all sufficiently large odd \(N\) (hence on \(41^n\)), with unchanged \(\tau=10^{-80}\), define
 \[
  V=(\operatorname{Ad} U_N)^{\otimes2},\qquad
  A=\Pi_{\rm eq} V\Pi_{\rm eq}\big|_{\operatorname{ran}\Pi_{\rm eq}\cap(\mathcal K\otimes\mathcal K)},
@@ -36,7 +36,7 @@ This follows termwise from \(N|2\sin(\pi\Omega_4/N)|\le2\pi|\Omega_4|\) and \(\s
 
 Let \(A_\Sigma=A_N\otimes I+I\otimes A_N\) denote the literal kick polynomial on the two physical shores; \(A'_\Sigma=\operatorname{Ad}(M\otimes M) A_\Sigma\). Single-kick ordinary coefficient sum is \(<2\), support \(|a|\le1,|b|\le9\), as in the actual finite kick source and the Fourier-response source; hence \(A_\Sigma\) has support length \(\le10\), sum \(<4\); \(A'_\Sigma\) has support length \(\le68=5+7\cdot9\), sum \(<4\). At \(\rho=1/4\), their combined norm \(<4(e^{2.5}+e^{17})<10^8\).
 
-Allow a complex kick parameter \(t\), with physical value \(t=\tau\) (so the generator is \(iNt A_N\)). Define stripped conjugates
+Allow a complex kick parameter \(t\), with physical value \(t=\tau\) (so the generator is \(iNt A_N\)). For complex t, chronological conjugation uses the algebraic inverse, not the Hermitian adjoint of the complex-parameter matrix. Define stripped conjugates
 \[
  B_v(t)=D_1(t) C_v^{-1},\qquad B_{v_2}(t)=D_2(t) C_{v_2}^{-1}.
 \]
@@ -71,7 +71,7 @@ Define
 \]
 Both functions extend holomorphically at \(t=0\). On the disk \(R\), (3) gives \(\|L_6-I\|\le15C|t|\) by multiplying six factors, and \(\|L_6^{-1}-I\|\le16C|t|\) by inverse geometric series. Thus \(\|G_s(t)\|_{1/4},\|F_s(t)\|_{1/4}<10^{16}\) (for \(F_s\) use \(\|B_{v_2}-I\|\|L_6^{-1}\|+\|L_6^{-1}-I\|\)). These are bounds after division by \(t\), not semiclassical divisions of \(O(Nt)\) errors.
 
-Write \(A_N=\sum_k c_k W_k\), \(c_{(a,b)}=c_{b,a}\). The first jet of a stripped conjugation with \(C_w\) is \(iN(A_\Sigma-C_w A_\Sigma C_w^{-1})\); hence its first-shore coefficient at Weyl label \(k\) is
+Write \(A_N=\sum_k c_k W_k\), where \(c_{(a,b)}=c^{\rm ord}_{b,a}=(-1)^{ab}c^{\rm mod}_{b,a}\). Here \(c^{\rm mod}\) denotes the finite modular-T coefficients of (2.3)–(2.4) in the [literal kick source](../spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md), and \(c^{\rm ord}\) the ordinary shifted midpoint-symbol coefficients of its (5.2). The latter are the coefficients used below, including the shifted mixed kick. The first jet of a stripped conjugation with \(C_w\) is \(iN(A_\Sigma-C_w A_\Sigma C_w^{-1})\); hence its first-shore coefficient at Weyl label \(k\) is
 \[
  iN[1-e_N(\Omega(w,k))]c_k\longrightarrow 2\pi\Omega(w,k)c_k
 \]

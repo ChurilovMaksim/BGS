@@ -1,0 +1,30 @@
+{
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "claims": [
+    {
+      "audit": "record/audits/legacy_batch116_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch116_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-1895",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_constituent": "formalization/Bgs/NativeLowEntropyChoiFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 15 named declarations across both claims; ordinary axioms only)",
+      "registered_state": "proved",
+      "scope": "Native auxiliary exact unitary Choi families realize arbitrarily low entropy nonpair ergodic joins with qualitative holonomy and full product marginals. Quantitative logarithmic-rate exact unitary witness with positive nonpair mass and entropy below canonical (paired mass explicitly allowed). No full diffuse exact-plus-log witness, no conclusion about unmarked native spectral law."
+    },
+    {
+      "audit": "record/audits/legacy_batch116_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch116_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-1896",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_constituent": "formalization/Bgs/NativeAnnularProbeKernel.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 15 named declarations across both claims; ordinary axioms only)",
+      "registered_state": "proved",
+      "scope": "Unconditional native log-clock coordinate smoothing and dimension-free Steinhaus/Gaussian Lindeberg comparison, one-state Laplace and signed complex annular readout, concentration and quantitative full common-phase annealed step-Laplace replacement retaining true base counts. No local UI needed for this readout, no evaluation of the actual unweighted/Haar limiting Laplace law."
+    }
+  ],
+  "date": "2026-12-29",
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "scope": "Independent scientific referee review of TRACE1895–1896 plus direct hybrid companion. Exact finite guards and registered replays; existing named Lean finite constituents. No new native limit claim."
+}

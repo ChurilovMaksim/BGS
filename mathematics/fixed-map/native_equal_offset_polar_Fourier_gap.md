@@ -3,7 +3,7 @@
 **Companion to BGS-TRACE-1902.** Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-**Separate prospective improvement of the already audited polynomial \(N^{-22}\) theorem; do not overwrite that source.** Keep exactly its literal odd-dimensional native operator, equal-offset two-traceless range, \(D_j=(U_N\otimes U_N)^j D_0(U_N\otimes U_N)^{-j}\), and compression \(A\). All Weyl phases, stripped Taylor bounds, exact stripe functions \(G_s,F_s\), and native first jets referred to here are from §§1–3 of [the polynomial \(N^{-22}\) proof](native_equal_offset_polynomial_norm_gap.md). No new physical coupling or modified Floquet matrix is used. The auxiliary polar matrices are functions of the three actual chronological generators, used only to estimate their commutants.
+**Independent improvement of the polynomial \(N^{-22}\) theorem.** Keep exactly its literal odd-dimensional native operator, equal-offset two-traceless range, \(D_j=(U_N\otimes U_N)^j D_0(U_N\otimes U_N)^{-j}\), and compression \(A\). All Weyl phases, stripped Taylor bounds, exact stripe functions \(G_s,F_s\), and native first jets referred to here are from §§1–3 of [the polynomial \(N^{-22}\) proof](native_equal_offset_polynomial_norm_gap.md). No new physical coupling or modified Floquet matrix is used. The auxiliary polar matrices are functions of the three actual chronological generators, used only to estimate their commutants.
 
 **Theorem.** For all sufficiently large odd \(N\),
 \[

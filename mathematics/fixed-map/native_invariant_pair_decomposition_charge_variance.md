@@ -3,7 +3,7 @@
 **Companion to BGS-TRACE-1929.** Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-**Compact all-order classical companion.** Retain the native collective classical diagonal flow groups on \(M=\mathbb T^2\) and the independently proved distinct-pair invariant probability uniqueness: any invariant probability on \(M^2\) giving zero mass to coincidence equals Haar product \(m\otimes m\). This follows from the actual punctured local kernel smoothing and \(L^2\) gap. No higher-order independence assumption is added.
+Retain the native collective classical diagonal flow groups on \(M=\mathbb T^2\) and the independently proved distinct-pair invariant probability uniqueness: any invariant probability on \(M^2\) giving zero mass to coincidence equals Haar product \(m\otimes m\). This follows from the actual punctured local kernel smoothing and \(L^2\) gap. No higher-order independence assumption is added.
 
 First the only one-point invariant probability is Haar m. Indeed if ν is invariant, ν⊗m is invariant for the diagonal pair action, and it has zero coincidence mass because m is nonatomic: \((\nu\otimes m)\{x=y\}=\int m\{x\}\,d\nu(x)=0\). Pair uniqueness implies ν⊗m=m⊗m, hence ν=m. Now let λ be any invariant pair probability, with coincidence mass a. Its normalized restrictions to coincidence and its complement, whenever their mass is positive, are separately invariant because the two sets are preserved by every flow diffeomorphism. The first is a diagonal lift of the one-point invariant law m; the second is m⊗m by the distinct-pair theorem. Therefore exactly
 \[

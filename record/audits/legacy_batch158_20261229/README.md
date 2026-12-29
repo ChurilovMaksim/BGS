@@ -1,0 +1,3 @@
+# Portable TRACE1983–1984 review
+Run python independent.py and python -O independent.py; exact finite outputs agree. Run three original registered verifiers from exact repository root and check normal pass, optimized rejection. Compile lean/*Finite.lean with Lean 4.33.1, then LEAN_PATH="$PWD" lean ImportCheck.lean for 16 named axioms.
+IMPORTANT: before accepting 1984 general-weight proof, root applies continuous_sampled_weight_scope.patch after git apply --check and exact registry-boundary-clarification.json guard (1977 and 1984). These modify only maintained sources/TeX/contract; historical archives untouched. Recompute final source snapshots and verify CI from integrated tree. sha256sum -c SHA256SUMS validates retained receipt.

@@ -1,0 +1,55 @@
+--- a/manuscript/unified_sections/fixed_map_frontier.tex
++++ b/manuscript/unified_sections/fixed_map_frontier.tex
+@@ -122714,6 +122714,5 @@
+  \begin{aligned}D'&=PDP^*=M_N Z^h M_N^*=T_N(4h,3h),\\
+  E'&=PEP^*=e^{-isA_N} Z^h e^{isA_N}.\end{aligned}
+-\] An overall Weyl rephasing in the first equality does not affect the
+-argument. In the raw convention
++\] The raw covariance in the odd trace/algebraic rigidity proof (10.1) is exact; an overall rephasing would not affect the block permutation. In the raw convention
+ \((T_N(a,d)u)(x)=e_N(d(x+v_N a))u(x+a)\), the image of the basis vector
+ with index \(x\) under \(D'\) has index \(x-4h\), with a nonzero phase.
+@@ -122850,7 +122849,5 @@
+ large-alphabet theorem} hold unchanged. Together with the seven-letter
+ obstruction, this makes \textbf{nine} the sharp uniform odd-alphabet
+-threshold: every odd \(K\ge9\) works, whereas \(K=7\) does not. This
+-does not claim that nine is the smallest single alphabet that works, or
+-classify \(K=3\). There is no dimension-uniform mixing rate.
++threshold: every odd \(K\ge9\) works, whereas \(K=7\) does not. This uniform threshold is not the smallest individual working alphabet; the three-letter theorem below handles \(K=3\) separately. There is no dimension-uniform mixing rate.
+ 
+ \textbf{Proof.} Keep the same raw convention and notation as in the
+@@ -122909,5 +122906,5 @@
+ all-moduli complex Lie bracket propagation, punctured-fixed-dimension
+ tensor specialization, exponential-polynomial rank transfer at nonzero
+-algebraic \(s\), and Haar identification from every mixed tensor then
++algebraic \(s\) (Lindemann--Weierstrass, EXT-POPESCU-2023 Theorem 3.2), and Haar identification from every mixed tensor then
+ apply exactly as proved in \S{}\S{}2--3 of the large-alphabet theorem. No new
+ transcendence theorem or finite-group-to-Lie density principle is used.
+@@ -122955,5 +122952,5 @@
+ limiting extra tensor. Conjugate \textbf{all} the directions by \(P\)
+ (and the tensor by the corresponding representation). Now \(PHP^*=A_N\),
+-\(PBP^*=D=Z^h\), and \(PDP^*=T_N(4h,3h)\) up to scalar. Consequently on
++\(PBP^*=D=Z^h\), and \(PDP^*=T_N(4h,3h)\) by the exact raw covariance (odd trace/algebraic rigidity proof (10.1)). Consequently on
+ the original raw Weyl label \(T_N(a,d)\) the two phases are
+ \(e_3(4d-3a),e_3(-a)\). Both are nontrivial for \(a=1,d=\pm1\bmod3\). On
+@@ -123034,6 +123031,5 @@
+ \(N/3\).
+ 
+-The punctured fixed-dimension tensor argument, nonzero algebraic-time
+-rank transfer and identification of Haar by all mixed tensors in \S{}3 of
++The punctured fixed-dimension tensor argument, nonzero algebraic-time rank transfer (Lindemann--Weierstrass, EXT-POPESCU-2023 Theorem 3.2) and identification of Haar by all mixed tensors in \S{}3 of
+ the large-alphabet theorem now apply unchanged, establishing the dense
+ \textbf{actual} group. The result is neither a uniform spectral gap nor
+@@ -123064,5 +123060,5 @@
+    \widetilde Z=\max_{y\;{\rm mod}\ N}
+          (N/r)\sum_m b_m e^{-2\pi i m y/N}\operatorname{Tr}\widetilde G_m.
+-\] The maximand is a real trigonometric polynomial. Declare \textbf{failure} when \(\widetilde Z>Q/8\), and \textbf{pass} otherwise. The same test applies to the actual deterministic fixed-pin, fixed-coupling propagator.
++\] The maximand is a real trigonometric polynomial. All threshold tests here are exact inequalities on the supplied record; no bit-complexity or finite-precision decision theorem at equality is claimed. Declare \textbf{failure} when \(\widetilde Z>Q/8\), and \textbf{pass} otherwise. The same test applies to the actual deterministic fixed-pin, fixed-coupling propagator.
+ 
+ Write \(W=(N/r)^{1/2}V\) in a deterministic eigenbasis of the passive unitary, with eigenangle coordinates \(x_i\) on the length-\(N\) circle. With probability \(1-O_A(N^{-A})\) for each fixed \(A\), simultaneously: (a) each row has leverage \(1/2\le w_i=\|W_i\|^2\le 3/2\); (b) on every set \(I_y=\{i:|x_i-y|_N\le D\}\) of size at most \(Q\), \(\|W_{I_y}W_{I_y}^*-I\|\le1/2\). Indeed rerun the net and \textbf{fixed trace-moment} argument of TRACE-2026 §2 with \(t=N^{-e/4}\): \(rt^2/Q\asymp N^{e/2}\to\infty\). Include all \(N\) singleton index sets in its final \(O(N)\) union even in a very heavy interval. All parameters are fixed; no high-degree-uniform design statement is used. Work on this event. It holds eventually almost surely for any coupling of the pulse draws along the tower. It need not hold simultaneously for spectra chosen after the pulse.
+@@ -123080,5 +123076,5 @@
+ \] each origin \(X\) in a cell makes every ordered distinct tuple of its \(c_j\) labels contribute at least \(c_b^p\). This is exactly the finite factorial Fourier normalization in the \href{https://github.com/ChurilovMaksim/BGS/blob/main/record/remaining_breakthrough_task_20261021.md}{signed criterion}, §3, by periodization and integration over \(X\). If the Fourier convention gives minus instead of plus in the weights, the chosen even real test is unchanged. For \(c_j\ge2p\), \((c_j)_p\ge2^{-p}c_j^p\); the remaining cells have \(\sum c_j^p\le (2p)^{p-1}N\). Thus (1) gives \[
+            M_{p,N}(b)-e_p(T_{N,b}) \ge c_{p,b} N^\kappa-O_{p,b}(1).       \tag{2}
+-\] The exact finite Haar reference is uniformly bounded by \((\int b)^p/p!\), as in that criterion. This is a certificate from the short block data, \textbf{not} a claim that failure occurs infinitely often. For \(p=2\), available when \(2\alpha+\beta>2\), \(\sum c_j^2/N\) is bounded above by the actual normalized number of ordered pairs at unfolded distance at most one (including the diagonal). Thus failure also certifies polynomial growth of the true positive Planck mass: the Poisson kernel at \(e^{-s/N}\), \(s>0\) fixed, is bounded below by \(c_sN\) on such pairs.
++\] The exact finite Haar reference is uniformly bounded by \((\int b)^p/p!\), as in that criterion. This is a certificate from the short block data, \textbf{not} a claim that failure occurs infinitely often. For \(p=2\), available when \(2\alpha+\beta>2\), \(\sum_j c_j^2/N\) is bounded above by \(N^{-1}\#\{(i,j):|x_i-x_j|_N\le1\}\), including diagonal labels. Thus failure also certifies polynomial growth of the full normalized positive Planck mass (TRACE-1914 (5)), \(S_N(s)=N^{-2}\sum_{m\in\mathbb Z}e^{-s|m|/N}|\operatorname{Tr}U^m|^2\): the Poisson kernel at \(e^{-s/N}\), \(s>0\) fixed, is bounded below by \(c_sN\) on such pairs. In particular \(S_N(s)\ge c_s\sum_j c_j^2/N\).
+ 
+ \subsection{\texorpdfstring{Passing gives a uniformly matched \(N\)-point spectrum}{Passing gives a uniformly matched N-point spectrum}}\label{dirac-BGS-TRACE-2030-0-bgs-trace-2030:passing-gives-a-uniformly-matched-n-point-spectrum}

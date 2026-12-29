@@ -1,0 +1,79 @@
+diff --git a/mathematics/fixed-map/annealed_pair_bridge.md b/mathematics/fixed-map/annealed_pair_bridge.md
+index 5cc63e536..850b69613 100644
+--- a/mathematics/fixed-map/annealed_pair_bridge.md
++++ b/mathematics/fixed-map/annealed_pair_bridge.md
+@@ -3,7 +3,7 @@
+ **Companion to BGS-TRACE-1877.** Independent scoped mathematical review and finite controls are separate. Mandatory integrated-head checks remain required.
+ 
+ 
+-Conditional synthesis of the rank-one pin theorem and prospective information-rigidity TRACE-1880. Neither native information hypothesis is proved here.
++Conditional synthesis of the rank-one pin theorem and the information-rigidity implication in TRACE1880. Neither native information hypothesis is proved here.
+ 
+ Under the random-aperture/common-pin hypotheses of the optional appendix (in particular, a fixed aperture is allowed), let \bar P^c_{N,a,L} be the count-word law for the full single-common-origin stationary phase/port mixture. Choose a_N dyadic tending to zero, L_N integral, R_N=a_NL_N→∞. If
+ \[
+
+diff --git a/mathematics/fixed-map/haar_port_appendix.md b/mathematics/fixed-map/haar_port_appendix.md
+index 7a53fd55f..8dd28a9ef 100644
+--- a/mathematics/fixed-map/haar_port_appendix.md
++++ b/mathematics/fixed-map/haar_port_appendix.md
+@@ -39,4 +39,4 @@ The joint characteristic function χ(t)=E_e exp(iΣt_lY_l) for t∈R^d is the fo
+  \qquad
+  \chi(t)=\frac{\prod_{j}D(\lambda_j)}{\prod_{j}Q_t(\lambda_j)}. \tag{A2}
+ \]
+-Indeed each exponential contributes [1−(i/N)Σt_l(cot((ψ_l−θ_j)/2)−h)]^{-1} and cot((ψ−θ)/2)=i(ρ+λ)/(ρ−λ). Denominators are nonzero: after dividing Q_t(λ_j) by D(λ_j), the real part is exactly one. In particular |χ(t)|≤1. Writing P_U(z)=det(zI−U), the numerator is ∏_l P_U(ρ_l). If Q_t has degree k≤d, leading coefficient c and roots q_m with multiplicity, the denominator is c^N (−1)^{Nk}∏_{m=1}^k P_U(q_m), including k=0. There are thus at most 2d polynomial evaluations per frequency t (not just one frequency in all). The common sign law in the finitely many inequalities is determined uniquely by (A2), for example by smoothing indicator functions before Fourier inversion. Native counts n_U(I) remain additional input; \emph{no claim} reduces those integer counts to endpoint polynomial evaluations. Combining this sign law with the native counts, then averaging the common origin and h with dh/[π(1+h²)], gives the exact annealed union-void tests of §3. Proving their Sine₂ gap determinants on the fixed map is open.
++Indeed each exponential contributes [1−(i/N)Σt_l(cot((ψ_l−θ_j)/2)−h)]^{-1} and cot((ψ−θ)/2)=i(ρ+λ)/(ρ−λ). Denominators are nonzero: after dividing Q_t(λ_j) by D(λ_j), the real part is exactly one. In particular |χ(t)|≤1. Writing P_U(z)=det(zI−U), the numerator is ∏_l P_U(ρ_l). If Q_t has degree k≤d, leading coefficient c and roots q_m with multiplicity, the denominator is c^N (−1)^{Nk}∏_{m=1}^k P_U(q_m), including k=0. There are thus at most 2d polynomial evaluations for each prescribed frequency t, not a finite list of evaluations determining the whole characteristic function at all frequencies. The common sign law in the finitely many inequalities is determined uniquely by (A2), for example by smoothing indicator functions before Fourier inversion. Native counts n_U(I) remain additional input; \emph{no claim} reduces those integer counts to endpoint polynomial evaluations. Combining this sign law with the native counts, then averaging the common origin and h with dh/[π(1+h²)], gives the exact annealed union-void tests of §3. Proving their Sine₂ gap determinants on the fixed map is open.
+
+diff --git a/mathematics/fixed-map/positive_canonical_pin.md b/mathematics/fixed-map/positive_canonical_pin.md
+index a8b427e63..bd2cffe52 100644
+--- a/mathematics/fixed-map/positive_canonical_pin.md
++++ b/mathematics/fixed-map/positive_canonical_pin.md
+@@ -30,7 +30,7 @@ Indeed (i) and the weak-law pin theorem give weak convergence at every moving ph
+  |\sqrt{V_N(e^{2\pi is})}-\sqrt{V_N(e^{2\pi it})}|
+  \le 6\pi\sqrt{2d(s,t)(1-d(s,t))}\le C\sqrt{d(s,t)},\quad C=6\pi\sqrt2 .
+ \]
+-Hence a fixed positive excess of the maximum above its lower limit persists on a phase arc of length bounded below independently of N. More explicitly write q=inf_a V_N(a), M=sup_a√V_N(a)−√q. On the arc of radius (M/(2C))² about a maximizer one has √V_N≥√q+M/2. Since M≤C/√2 the stated radius is ≤1/8; integrating its length gives
++Hence a fixed positive excess of the maximum above its lower limit persists on a phase arc of length bounded below independently of N. More explicitly write q=inf_a V_N(a), M=sup_a√V_N(a)−√q. On the arc of radius (M/(2C))² about a maximizer one has √V_N≥√q+M/2. Since M≤C/√2 the stated radius is ≤1/8. On this arc the excess in the squared norm is at least M²/4, and the arc has length M²/(2C²); integration gives
+ \[
+  M^4 \le 8C^2(\bar V_N-q)=576\pi^2(\bar V_N-q).                      \tag{C2}
+ \]
+
+diff --git a/mathematics/fixed-map/rank_one_pin.md b/mathematics/fixed-map/rank_one_pin.md
+index 6f3b88ce1..88ef457c9 100644
+--- a/mathematics/fixed-map/rank_one_pin.md
++++ b/mathematics/fixed-map/rank_one_pin.md
+@@ -3,7 +3,7 @@
+ **Registry:** BGS-TRACE-1877. Independent scoped mathematical review and finite controls are separate. Mandatory integrated-head checks remain required.
+ 
+ 
+-**Proposed BGS-TRACE-1877, conditional transfer and unconditional finite identities.**
++**Conditional transfer and unconditional finite identities.**
+ Let U be an N-dimensional unitary, e a unit cyclic vector, P=ee*, A the compression of U to e-perp, and U_s=(I+(a-1)P)U, a=exp(2πis), s in R/Z. The port and U may change arbitrarily with N. At s=0 this is exactly U. For the actual tower of the fixed map the native sites e0,e1 are cyclic by TRACE-1115 as used in TRACE-1563/1564. The flat spectral seed is another admissible, but spectral-dependent, choice. The transfer uses the ONE-BODY circle and a single uniform **common** spatial origin, not adjoint eigenangles, independent origins, a varying Hamiltonian coupling, or Bloch boundary parameters.
+ 
+ ## 1. Uniform rank-one pin theorem for the full process
+@@ -18,7 +18,7 @@ For a nonnegative compactly supported C¹ function f, G_f(ξ)=exp(-∫f dξ), 
+ \[
+ |\mu_{N,s}(G_f)-\mu_{N,t}(G_f)|\le \ell d.
+ \]
+-Indeed use the same origin T at both phases. The exponential is 1-Lipschitz on nonnegative arguments. The integral over T of the sum of differences of periodic copies is bounded by the sum of |x'_j-x_j| times ||f'||₁, after dividing by N: ∫_R |f(u+D)-f(u)|du≤|D| ||f'||₁. This also covers f whose support exceeds N. A jump discontinuity is not used in this Lipschitz proof.
++Indeed use the same origin T at both phases. The exponential is 1-Lipschitz on nonnegative arguments. The integral over T of the sum of differences of periodic copies is bounded by the sum of the matching distances |x_j(t)-x_j(s)| times ||f'||₁, after dividing by N: ∫_R |f(u+D)-f(u)|du≤|D| ||f'||₁. This also covers f whose support exceeds N. A jump discontinuity is not used in this Lipschitz proof.
+ 
+ **Ergodic extraction without moment assumptions.** Put c=ν(G_f), h(s)=μ_{N,s}(G_f)-c and M=sup_s |h(s)|≤1. On a phase arc about a maximizer of total length at least min(1,M/ℓ), |h|≥M/2; if ℓ=0 the bound is immediate. Therefore M³≤4 max(1,ℓ)∫h(s)² ds. For any L>0 set A_LG=L^{-1}∫₀ᴸ G(θ_t ξ)dt, with θ_t denoting translation. Stationarity and Jensen imply
+ \[
+@@ -43,7 +43,7 @@ Take the analytic logarithm normalized at zero. With b_{m,k}=[z^m]B(z)^k (zero w
+ \frac{d_m(a)}{m}=\sum_{1\le k\le m}\frac{a^k b_{m,k}}{k},\qquad
+ \sum_{m\ge1}\frac{d_m(a)\overline{d_m(b)}}{m^2}=\sum_{k\ge1}\frac{(a\bar b)^k}{k^2}.\tag{3}
+ \]
+-Indeed finite partial sums in k converge in H² by orthogonality and ∑k^{-2}<∞, while the power series on each compact subdisk is -log(1-aB). Formula (3) follows by Parseval. The diagonal is exactly π²/6 for every pin; for δ=arg(a/b) in [0,2π], subtracting the two pins gives ∑_{m≥1}|Tr U_s^m−Tr U_t^m|²/m²=δ(2π−δ)/2, by the elementary Fourier series for the periodic quadratic. No finite band is replaced by this full sum.
++Indeed finite partial sums in k converge in H² by orthogonality and ∑k^{-2}<∞, while the power series on each compact subdisk is -log(1-aB). Formula (3) follows by Parseval. The diagonal is exactly π²/6 for the full coefficient sum at every pin; for δ=arg(a/b) in [0,2π], subtracting the two pins gives ∑_{m≥1}|Tr U_s^m−Tr U_t^m|²/m²=δ(2π−δ)/2, by the elementary Fourier series for the periodic quadratic. No finite band is replaced by this full sum.
+ 
+ For any finite K≥1, define P_{m,K}(a)=Tr A^m +m∑_{k≤min(m,K)} a^k b_{m,k}/k. The literal weight is w(t)=16(1−4|t−3/2|)_+². Put V_N(a)=∑_{m≥1}w(m/N)|Tr U_s^m|²/N², and V_{N,K}(a) the same sum using P_{m,K}. Then uniformly over U,N,s,
+ \[
+@@ -71,7 +71,7 @@ There is one shared uniform u for ALL endpoints, not independent rounding. The i
+ \]
+ An image of length at least one covers the entire circle, and endpoints of the arcs have zero Haar measure. If (6) tends to the Sine₂ gap determinant det(I−1_J K 1_J) on L²(J) for all these J, the annealed full law tends to Sine₂ and hence every pin tends to Sine₂.
+ 
+-For completeness, tightness follows from unit intensity. Every subsequential law η is stationary with expected counting measure bounded by Lebesgue measure (apply lower semicontinuity to nonnegative compact continuous tests and truncate the random variable). In particular there are almost surely no atoms on a prescribed rational endpoint. All the indicated void probabilities therefore pass to this subsequential limit (integer counts, boundary null). On any finite dyadic partition of a bounded window, avoidance of all subunions, by finite inclusion-exclusion, determines the joint law of occupied cells. Place a single atom at each occupied cell's midpoint. Finer dyadic approximations converge locally to the **simple support** of every locally finite point measure, not necessarily to its original multiplicities; this follows from separation of the finitely many distinct atoms on each compact window. The simple-support law of η thus equals Sine₂, which is simple and already has expected measure equal to Lebesgue measure. The excess multiplicity is a nonnegative measure of zero expected mass on each bounded window, hence vanishes almost surely. Therefore η is Sine₂. The unit-intensity comparison is essential: avoidance in isolation is blind to multiplicities. This criterion does not reduce to single-interval gap probabilities.
++For completeness, tightness follows from unit intensity. Every subsequential law η is stationary with expected counting measure bounded by Lebesgue measure (apply lower semicontinuity to nonnegative compact continuous tests and truncate the random variable). In particular there are almost surely no atoms on a prescribed rational endpoint. All the indicated void probabilities therefore pass to this subsequential limit (integer counts, boundary null). On any finite dyadic partition of a bounded window, avoidance of all subunions, by finite inclusion-exclusion, determines the joint law of occupied cells. Place a single atom at each occupied cell's midpoint. Finer dyadic approximations converge locally to the **simple support** of every locally finite point measure, not necessarily to its original multiplicities; this follows from separation of the finitely many distinct atoms on each compact window. The simple-support law of η thus equals that of Sine₂, which is simple and already has expected measure equal to Lebesgue measure. The excess multiplicity is a nonnegative measure of zero expected mass on each bounded window, hence vanishes almost surely. Therefore η is Sine₂. The unit-intensity comparison is essential: avoidance in isolation is blind to multiplicities. This criterion does not reduce to single-interval gap probabilities.
+ 
+ ## 4. Falsification: matching the annealed 8/3 can coexist with pinned 0
+ 

@@ -1,0 +1,50 @@
+Bgs.NativeClosedPulseKrylovCovarianceFinite.centralFactor (n q : Int) :
+  Bgs.NativeClosedPulseKrylovCovarianceFinite.centerNumer n q =
+    3 * q * (n - q) * (2 * (n - 2 * q) ^ 2 + q * (n - q) * (n + 2))
+'Bgs.NativeClosedPulseKrylovCovarianceFinite.centralFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeClosedPulseKrylovCovarianceFinite.fourthUpperCertificate (x y : Int) :
+  15 * (x + 1) ^ 2 * Bgs.NativeClosedPulseKrylovCovarianceFinite.denom (x + 1 + y) -
+      Bgs.NativeClosedPulseKrylovCovarianceFinite.centerNumer (x + 1 + y) (x + 1) =
+    15 * x ^ 5 + 165 * x ^ 4 + 675 * x ^ 3 + 1275 * x ^ 2 + 1110 * x + 360 + y ^ 3 * (12 * x ^ 2 + 18 * x + 6) +
+        y ^ 2 * (42 * x ^ 3 + 222 * x ^ 2 + 318 * x + 138) +
+      y * (45 * x ^ 4 + 354 * x ^ 3 + 957 * x ^ 2 + 1032 * x + 384)
+'Bgs.NativeClosedPulseKrylovCovarianceFinite.fourthUpperCertificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.NativeClosedPulseKrylovCovarianceFinite.realPair (a b s t : Int) :
+  (a * s - b * t) ^ 2 + (b * s + a * t) ^ 2 = (a ^ 2 + b ^ 2) * (s ^ 2 + t ^ 2)
+'Bgs.NativeClosedPulseKrylovCovarianceFinite.realPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeClosedPulseKrylovCovarianceFinite.unionNumerator (j q ratio : Nat) :
+  2 * (j * (ratio * q)) + j * q = (2 * ratio + 1) * j * q
+'Bgs.NativeClosedPulseKrylovCovarianceFinite.unionNumerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeShortClockPhaseKrylovFinite.window_cap (m : Nat) (xs : List (Nat × Nat))
+  (cap : ∀ (a : Nat × Nat), a ∈ xs → a.fst ≤ m) :
+  Bgs.NativeShortClockPhaseKrylovFinite.windowEnergy xs ≤ m * m * Bgs.NativeShortClockPhaseKrylovFinite.totalEnergy xs
+'Bgs.NativeShortClockPhaseKrylovFinite.window_cap' depends on axioms: [propext, Quot.sound]
+Bgs.NativeShortClockPhaseKrylovFinite.shift_cutoff (d t s : Int) (ht : 0 ≤ t ∧ t ≤ d) (hs : 0 ≤ s ∧ s ≤ d) :
+  -(d + 1) ≤ t + 1 - s ∧ t + 1 - s ≤ d + 1
+'Bgs.NativeShortClockPhaseKrylovFinite.shift_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeShortClockPhaseKrylovFinite.shell_margin (near far full : Rat) (hn : 0 ≤ near) (ht : 2 * far ≤ near)
+  (hl : near - far ≤ full) : near * near ≤ 4 * (full * full)
+'Bgs.NativeShortClockPhaseKrylovFinite.shell_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeShortClockPhaseKrylovFinite.gram_floor (floor err observed : Rat) (hf : 0 < floor) (he : 2 * err ≤ floor)
+  (ho : floor - err ≤ observed) : 0 < observed ∧ floor ≤ 2 * observed
+'Bgs.NativeShortClockPhaseKrylovFinite.gram_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ReversibleOnePortResonanceFinite.rankOneCofactors (p b q z r g : Rat) (h₁ : p * g = p - z * q)
+  (h₂ : p * g = b * r) : p = z * q + b * r
+'Bgs.ReversibleOnePortResonanceFinite.rankOneCofactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ReversibleOnePortResonanceFinite.boundaryNorm (a b x y : Rat) (h : x * x + y * y = 1) :
+  (1 - a * x - b * y) ^ 2 + (a * y - b * x) ^ 2 = (x - a) ^ 2 + (y - b) ^ 2
+'Bgs.ReversibleOnePortResonanceFinite.boundaryNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ReversibleOnePortResonanceFinite.nonnegativeSpeedNumerator (a b : Rat) (h : a * a + b * b ≤ 1) :
+  0 ≤ 1 - (a * a + b * b)
+'Bgs.ReversibleOnePortResonanceFinite.nonnegativeSpeedNumerator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.ReversibleOnePortResonanceFinite.constantOnOrbit {α β : Type} (f : α → α) (g : α → β)
+  (hg : ∀ (x : α), g (f x) = g x) (n : Nat) (x : α) : g (Bgs.ReversibleOnePortResonanceFinite.steps f n x) = g x
+'Bgs.ReversibleOnePortResonanceFinite.constantOnOrbit' depends on axioms: [propext]
+Bgs.ReversibleOnePortResonanceFinite.transitiveInvariant {α β : Type} (f : α → α) (g : α → β)
+  (hg : ∀ (x : α), g (f x) = g x) (ht : ∀ (x y : α), ∃ n, Bgs.ReversibleOnePortResonanceFinite.steps f n x = y)
+  (x y : α) : g x = g y
+'Bgs.ReversibleOnePortResonanceFinite.transitiveInvariant' depends on axioms: [propext]

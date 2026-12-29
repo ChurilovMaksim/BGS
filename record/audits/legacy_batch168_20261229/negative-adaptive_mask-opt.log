@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle54/negative.py", line 20, in <module>
+    N=10; demand(N-1<=1)
+          ^^^^^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle54/negative.py", line 4, in demand
+    if not q: raise ArithmeticError('mutated claim contradicted: '+sys.argv[1])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: mutated claim contradicted: adaptive_mask

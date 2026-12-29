@@ -1,0 +1,16 @@
+--- a/record/claims.json
++++ b/record/claims.json
+@@ -60274,5 +60274,5 @@
+         "computations/verification/verify_native_short_closed_echo_full_local_pair_profile.py"
+       ],
+-      "boundary": "On N=41^n one reused actual random closed translated-kick bridge of length N^{o(1)} gives uniform absolute short-arc pair-profile L^p error O((log N)^{-1/2+1/p}) for fixed even p>2, almost surely for p>=6, and absolute canonical MSE O(1/log N), unconditionally even if V_N diverges. Not evaluation of V_N, fixed deterministic bridge, arbitrary adaptive masks, or BGS.",
++      "boundary": "On N=41^n one reused actual random closed translated-kick bridge of length N^{o(1)} gives uniform absolute short-arc pair-profile L^p error O((log N)^{-1/2+1/p}) for fixed even p>2, almost surely for p>=6, and absolute canonical MSE O(1/log N), unconditionally even if V_N diverges; deterministic self-mass subtraction gives a basis-independent, possibly signed factorial estimator. Not evaluation of V_N, fixed deterministic bridge, arbitrary adaptive masks, or BGS.",
+       "state": "proved",
+       "external_dependencies": [],
+@@ -60307,5 +60307,5 @@
+         "computations/verification/verify_blind_interval_signed_raw_graph_phase_loss.py"
+       ],
+-      "boundary": "For two aligned disjoint actual arcs with unitary free seams and one unread consecutive gap, arbitrary bounded exterior readout graph with bounded Schur census has signed deletion D² L exp(-c delta g), including strict full-residue sign-distinct IE. Near-complete record signed square marginal vanishes and positive marginal approaches Born norm; second phase quadrature conditionally unguessable at stated gap. Unread interval essential, not arbitrary unread-dependent weights, full circular law, fixed pin or full BGS.",
++      "boundary": "For two aligned disjoint actual arcs with unitary free seams and one unread consecutive gap, arbitrary bounded exterior readout graph with bounded Schur census has signed deletion D² L exp(-c delta g), including strict full-residue sign-distinct IE. If D² epsilon_g tends to zero, the near-complete record signed square marginal vanishes in counting variation and its normalized positive marginal approaches Born law; the second conditional phase harmonic tends to zero in mean. Unread interval essential, not arbitrary unread-dependent weights, full circular law, fixed pin or full BGS.",
+       "state": "proved",
+       "external_dependencies": [],

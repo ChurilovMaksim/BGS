@@ -1,0 +1,104 @@
+Bgs.SaturationRankConstituents.logBounds (t : ℝ) (ht : 0 ≤ t) : t / (1 + t) ≤ Real.log (1 + t) ∧ Real.log (1 + t) ≤ t
+'Bgs.SaturationRankConstituents.logBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SaturationRankConstituents.logEnergyLoss (u z : ℝ) (hu : u ≠ 0) :
+  0 ≤ z ^ 2 - Real.log (1 + (u * z) ^ 2) / u ^ 2 ∧ z ^ 2 - Real.log (1 + (u * z) ^ 2) / u ^ 2 ≤ z ^ 2 * (u * z) ^ 2
+'Bgs.SaturationRankConstituents.logEnergyLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SaturationRankConstituents.logEnergyNonnegative (u z : ℝ) : 0 ≤ Real.log (1 + (u * z) ^ 2) / u ^ 2
+'Bgs.SaturationRankConstituents.logEnergyNonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SaturationRankConstituents.finiteHighTail.{u_1} {ι : Type u_1} (S : Finset ι) (u δ : ℝ) (z : ι → ℝ) (hu : u ≠ 0)
+  (h : ∀ i ∈ S, (u * z i) ^ 2 ≤ δ) :
+  0 ≤ ∑ i ∈ S, z i ^ 2 - ∑ i ∈ S, Real.log (1 + (u * z i) ^ 2) / u ^ 2 ∧
+    ∑ i ∈ S, z i ^ 2 - ∑ i ∈ S, Real.log (1 + (u * z i) ^ 2) / u ^ 2 ≤ δ * ∑ i ∈ S, z i ^ 2
+'Bgs.SaturationRankConstituents.finiteHighTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SaturationRankConstituents.finiteTailSandwich.{u_1} {ι : Type u_1} [DecidableEq ι] (S L H : Finset ι) (hL : L ⊆ H)
+  (hH : H ⊆ S) (z F : ι → ℝ) (e₁ e₂ : ℝ) (hf : ∀ i ∈ S, 0 ≤ F i ∧ F i ≤ z i ^ 2) (hLow : ∑ i ∈ L, F i ≤ e₁)
+  (hHigh : ∑ i ∈ S \ H, (z i ^ 2 - F i) ≤ e₂) :
+  ∑ i ∈ S \ H, z i ^ 2 - e₂ ≤ ∑ i ∈ S, F i ∧ ∑ i ∈ S, F i ≤ ∑ i ∈ S \ L, z i ^ 2 + e₁
+'Bgs.SaturationRankConstituents.finiteTailSandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SaturationRankConstituents.blockTransfer.{u_1} {ι : Type u_1} (S : Finset ι) (w E : ι → ℝ) (W B : ℝ) (hW : 0 ≤ W)
+  (hE : ∀ i ∈ S, 0 ≤ E i) (hw : ∀ i ∈ S, w i ≤ W) (hB : ∑ i ∈ S, E i ≤ B) : ∑ i ∈ S, w i * E i ≤ W * B
+'Bgs.SaturationRankConstituents.blockTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SaturationRankConstituents.finiteMatchedCountBudget.{u_1} {ι : Type u_1} (S : Finset ι) (a b : ι → ℝ) (r s e N : ℝ)
+  (hN : 0 < N) (hs : 0 ≤ s) (ha : ∑ i ∈ S, a i ^ 2 ≤ N * s ^ 2) (hb : ∑ i ∈ S, b i ≤ N * e)
+  (hr : ∀ i ∈ S, r ≤ a i + b i) : r * (↑S.card / N) ≤ s * √(↑S.card / N) + e
+'Bgs.SaturationRankConstituents.finiteMatchedCountBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SaturationRankConstituents.toothBadBudget.{u_1} {ι : Type u_1} (S B : Finset ι) (c : ι → ℝ) (h C : ℝ) (hB : B ⊆ S)
+  (hc : ∀ i ∈ S, 0 ≤ c i) (hbad : ∀ i ∈ B, h ≤ c i) (hC : ∑ i ∈ S, c i ≤ C) : ↑B.card * h ≤ C
+'Bgs.SaturationRankConstituents.toothBadBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SaturationRankConstituents.rankBudgetGoodTeeth.{u_1} {ι : Type u_1} [DecidableEq ι] (S B : Finset ι) (c : ι → ℝ)
+  (h C N x : ℝ) (hh : 0 < h) (hB : B ⊆ S) (hc : ∀ i ∈ S, 0 ≤ c i) (hbad : ∀ i ∈ B, h ≤ c i) (hC : ∑ i ∈ S, c i ≤ C)
+  (hcut : C < N * x ^ 2) : ↑S.card - N * x ^ 2 / h < ↑(S \ B).card
+'Bgs.SaturationRankConstituents.rankBudgetGoodTeeth' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SaturationRankConstituents.tailCutoffStability (S a b δ : ℝ) (h : |a - b| ≤ δ) : |max 0 (S - a) - max 0 (S - b)| ≤ δ
+'Bgs.SaturationRankConstituents.tailCutoffStability' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SaturationRankConstituents.N41Row1 :
+  15 + 15 = 30 ∧ 4 * 30 * 27 = 1 ∧ 2 * 30 * 13 = 1 ∧ 15 - 31 ^ 2 * 27 = 21 ∧ -31 * 31 * 13 = 12
+'Bgs.SaturationRankConstituents.N41Row1' depends on axioms: [propext, Quot.sound]
+Bgs.SaturationRankConstituents.N41Row2 :
+  21 + 15 = 36 ∧ 4 * 36 * 2 = 1 ∧ 2 * 36 * 4 = 1 ∧ 21 - 12 ^ 2 * 2 = 20 ∧ -12 * 31 * 4 = 29 ∧ 15 - 31 ^ 2 * 2 = 20
+'Bgs.SaturationRankConstituents.N41Row2' depends on axioms: [propext, Quot.sound]
+Bgs.SaturationRankConstituents.N41Row3 :
+  20 + 15 = 35 ∧ 4 * 35 * 29 = 1 ∧ 2 * 35 * 17 = 1 ∧ 20 - 29 ^ 2 * 29 = 26 ∧ -29 * 31 * 17 = 10 ∧ 15 - 31 ^ 2 * 29 = 26
+'Bgs.SaturationRankConstituents.N41Row3' depends on axioms: [propext, Quot.sound]
+Bgs.SaturationRankConstituents.N41Row4 : 26 + 15 = 0 ∧ 10 + 31 = 0
+'Bgs.SaturationRankConstituents.N41Row4' depends on axioms: [propext, Quot.sound]
+Bgs.SaturationRankConstituents.countComparison.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} (S : Finset ι) (R : Finset κ)
+  (u v : ι → κ → ℝ) (w : κ → ℝ) (p L B : ℝ) (hw : ∀ j ∈ R, 0 ≤ w j)
+  (hRank : ∀ j ∈ R, |∑ i ∈ S, u i j - ∑ i ∈ S, v i j| ≤ p) (hBase : ∑ j ∈ R, w j * |∑ i ∈ S, v i j - L| ≤ B) :
+  ∑ j ∈ R, w j * |∑ i ∈ S, u i j - L| ≤ B + p * ∑ j ∈ R, w j
+'Bgs.SaturationRankConstituents.countComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SaturationRankConstituents.logRatioStrict (t v : ℝ) (ht : 0 < t) (htv : t < v) :
+  Real.log (1 + v) / v < Real.log (1 + t) / t
+'Bgs.SaturationRankConstituents.logRatioStrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SaturationRankConstituents.logResponseStrict (u v z : ℝ) (hu : 0 < u) (huv : u < v) (hz : z ≠ 0) :
+  Real.log (1 + (v * z) ^ 2) / v ^ 2 < Real.log (1 + (u * z) ^ 2) / u ^ 2
+'Bgs.SaturationRankConstituents.logResponseStrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SaturationRankConstituents.finiteResponseStrict.{u_1} {ι : Type u_1} (S : Finset ι) (u v : ℝ) (z : ι → ℝ)
+  (hu : 0 < u) (huv : u < v) (hz : ∃ i ∈ S, z i ≠ 0) :
+  ∑ i ∈ S, Real.log (1 + (v * z i) ^ 2) / v ^ 2 < ∑ i ∈ S, Real.log (1 + (u * z i) ^ 2) / u ^ 2
+'Bgs.SaturationRankConstituents.finiteResponseStrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SaturationRankConstituents.finiteKernelDiagonal.{u_1} {ι : Type u_1} [DecidableEq ι] (S : Finset ι) (n : ι → ℝ)
+  (K : ι → ι → ℝ) (C : ℝ) (hn : ∀ i ∈ S, 0 ≤ n i) (hK : ∀ i ∈ S, ∀ j ∈ S, 0 ≤ K i j) (hdiag : ∀ i ∈ S, K i i = C) :
+  C * ∑ i ∈ S, n i ^ 2 ≤ ∑ i ∈ S, ∑ j ∈ S, n i * n j * K i j
+'Bgs.SaturationRankConstituents.finiteKernelDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SaturationRankConstituents.finiteFejerDiagonalLower.{u_1} {ι : Type u_1} [DecidableEq ι] (S : Finset ι) (n : ι → ℝ)
+  (K : ι → ι → ℝ) (N E : ℝ) (hn : ∀ i ∈ S, 0 ≤ n i) (hN : ∑ i ∈ S, n i = N) (hK : ∀ i ∈ S, ∀ j ∈ S, 0 ≤ K i j)
+  (hdiag : ∀ i ∈ S, K i i = 2 * ↑S.card + 1) (hFejer : ∑ i ∈ S, ∑ j ∈ S, n i * n j * K i j ≤ N ^ 2 + 2 * E) :
+  N ^ 2 ≤ 2 * E
+'Bgs.SaturationRankConstituents.finiteFejerDiagonalLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SaturationRankConstituents.finiteSymmetricKernelBudget.{u_1} {ι : Type u_1} (S : Finset ι) (n : ι → ℝ)
+  (K : ι → ι → ℝ) (B : ℝ) (hK : ∀ i ∈ S, ∀ j ∈ S, 0 ≤ K i j) (hsym : ∀ i ∈ S, ∀ j ∈ S, K i j = K j i)
+  (hrow : ∀ i ∈ S, ∑ j ∈ S, K i j ≤ B) : ∑ i ∈ S, ∑ j ∈ S, n i * n j * K i j ≤ B * ∑ i ∈ S, n i ^ 2
+'Bgs.SaturationRankConstituents.finiteSymmetricKernelBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SaturationRankConstituents.imaginaryFactorNormSq (y : ℝ) : Complex.normSq (1 + Complex.I * ↑y) = 1 + y ^ 2
+'Bgs.SaturationRankConstituents.imaginaryFactorNormSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SaturationRankConstituents.finiteProductModulus.{u_1} {ι : Type u_1} (S : Finset ι) (y : ι → ℝ) :
+  Complex.normSq (∏ i ∈ S, (1 + Complex.I * ↑(y i))) = ∏ i ∈ S, (1 + y i ^ 2)
+'Bgs.SaturationRankConstituents.finiteProductModulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SaturationRankConstituents.finiteProductNonzero.{u_1} {ι : Type u_1} (S : Finset ι) (y : ι → ℝ) :
+  ∏ i ∈ S, (1 + Complex.I * ↑(y i)) ≠ 0
+'Bgs.SaturationRankConstituents.finiteProductNonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SaturationRankConstituents.finiteProductLogModulus.{u_1} {ι : Type u_1} (S : Finset ι) (y : ι → ℝ) :
+  Real.log (Complex.normSq (∏ i ∈ S, (1 + Complex.I * ↑(y i)))) = ∑ i ∈ S, Real.log (1 + y i ^ 2)
+'Bgs.SaturationRankConstituents.finiteProductLogModulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SaturationRankConstituents.finiteLowTail.{u_1} {ι : Type u_1} (S : Finset ι) (u A : ℝ) (z : ι → ℝ) (_hA : 0 ≤ A)
+  (hz : ∀ i ∈ S, z i ^ 2 ≤ A) :
+  ∑ i ∈ S, Real.log (1 + (u * z i) ^ 2) / u ^ 2 ≤ ↑S.card * (Real.log (1 + u ^ 2 * A) / u ^ 2)
+'Bgs.SaturationRankConstituents.finiteLowTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SaturationRankConstituents.N41TraceSignPowers :
+  30 ^ 20 = -1 ∧
+    36 ^ 20 = 1 ∧
+      35 ^ 20 = -1 ∧
+        (15 + 31 + 15) ^ 20 = 1 ∧ (21 + 12 + 21) ^ 20 = -1 ∧ (20 + 29 + 20) ^ 20 = -1 ∧ (26 + 10 + 26) ^ 20 = 1
+'Bgs.SaturationRankConstituents.N41TraceSignPowers' depends on axioms: [propext, Quot.sound]
+Bgs.SaturationRankConstituents.finiteTau41Guard : 41 * (1 / 10 ^ 80) * (79 / 50) < 1 / 10 ^ 78
+'Bgs.SaturationRankConstituents.finiteTau41Guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SaturationRankConstituents.exteriorTailPoint (X Z : ℂ) (B L : ℝ) (_hB : 0 ≤ B) (hL : 0 ≤ L) (h : ‖X - Z‖ ≤ B)
+  (hx : 2 * B + L < ‖X‖) : B + L < ‖Z‖ ∧ ‖X‖ ^ 2 ≤ 4 * ‖Z‖ ^ 2
+'Bgs.SaturationRankConstituents.exteriorTailPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SaturationRankConstituents.exteriorTailBudget.{u_1} {ι : Type u_1} (S : Finset ι) (X Z : ι → ℂ) (w : ι → ℝ)
+  (B L : ℝ) (hB : 0 ≤ B) (hL : 0 ≤ L) (hw : ∀ i ∈ S, 0 ≤ w i) (h : ∀ i ∈ S, ‖X i - Z i‖ ≤ B) :
+  (∑ i ∈ S, w i * if 2 * B + L < ‖X i‖ then ‖X i‖ ^ 2 else 0) ≤
+    4 * ∑ i ∈ S, w i * if B + L < ‖Z i‖ then ‖Z i‖ ^ 2 else 0
+'Bgs.SaturationRankConstituents.exteriorTailBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0

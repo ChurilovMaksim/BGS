@@ -1,0 +1,96 @@
+Bgs.AntiperiodicEchoMomentConstituents.antiperiodic_intersection.{u_1} {G : Type u_1} [AddCommGroup G] (T : G →+ G)
+  (v : G) (hp : T v = v) (hm : T v = -v) : v + v = 0
+'Bgs.AntiperiodicEchoMomentConstituents.antiperiodic_intersection' depends on axioms: [propext]
+Bgs.AntiperiodicEchoMomentConstituents.pair_sum_recurrence.{u_1} {G : Type u_1} [AddCommGroup G] (T : G →+ G)
+  (u v a b : G) : T u + a + (T v + b) = T (u + v) + (a + b)
+'Bgs.AntiperiodicEchoMomentConstituents.pair_sum_recurrence' depends on axioms: [propext]
+Bgs.AntiperiodicEchoMomentConstituents.winding_range_equivalence.{u_1} {G : Type u_1} [AddCommGroup G] (A : G →+ G)
+  (w0 w1 : G) : (∃ q, A q - q = A w0 + w1) ↔ ∃ q, A q - q = w0 + w1
+'Bgs.AntiperiodicEchoMomentConstituents.winding_range_equivalence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.AntiperiodicEchoMomentConstituents.chirp_gauss_square.{u_1} {G : Type u_1} [AddCommGroup G] [Fintype G] (χ : G → ℂ)
+  (B : G → G → ℂ) (hχ : ∀ (v : G), χ v * star (χ v) = 1) (hB : ∀ (u v : G), χ (v + u) = χ v * χ u * B v u) :
+  (∑ x, χ x) * star (∑ x, χ x) = ∑ u, χ u * ∑ v, B v u
+'Bgs.AntiperiodicEchoMomentConstituents.chirp_gauss_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.AntiperiodicEchoMomentConstituents.chirp_radical_bound.{u_1} {G : Type u_1} [AddCommGroup G] [Fintype G] (χ : G → ℂ)
+  (B : G → G → ℂ) (hχ : ∀ (v : G), χ v * star (χ v) = 1) (hn : ∀ (v : G), ‖χ v‖ = 1)
+  (hB : ∀ (u v : G), χ (v + u) = χ v * χ u * B v u) (rad : G → Bool) (k : ℕ)
+  (ho : ∀ (u : G), ∑ v, B v u = if rad u = true then ↑(Fintype.card G) else 0) (hk : {u | rad u = true}.card ≤ k) :
+  ‖(∑ x, χ x) * star (∑ x, χ x)‖ ≤ ↑(Fintype.card G) * ↑k
+'Bgs.AntiperiodicEchoMomentConstituents.chirp_radical_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.AntiperiodicEchoMomentConstituents.two_pedestal_signed_trace.{u_2, u_3} {I : Type u_2} {J : Type u_3} [Fintype I]
+  [Fintype J] (P : Matrix I I ℂ) (Q : Matrix J J ℂ) :
+  (Matrix.fromBlocks (Matrix.fromBlocks 1 0 0 P) 0 0 (-Q)).trace - 2 = P.trace - Q.trace
+'Bgs.AntiperiodicEchoMomentConstituents.two_pedestal_signed_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.AntiperiodicEchoMomentConstituents.first_echo_factor.{u_1} {R : Type u_1} [Ring R] (E Ei A Ai W Wi γ : R)
+  (hA : Ai * A = 1) (hAr : A * Ai = 1) (hcomm : A * W = γ * W * A) (hγ : ∀ (x : R), γ * x = x * γ) :
+  Wi * Ei * A * E * W * Ai = γ * Wi * (Ei * A * E * Ai) * W
+'Bgs.AntiperiodicEchoMomentConstituents.first_echo_factor' depends on axioms: [propext]
+Bgs.AntiperiodicEchoMomentConstituents.quotient_right_generator.{u_1} {R : Type u_1} [Ring R] (E Ei T c b : R)
+  (h : Ei * E = 1) : T * c * Ei - T * b * Ei = T * Ei * (E * (c - b) * Ei)
+'Bgs.AntiperiodicEchoMomentConstituents.quotient_right_generator' depends on axioms: [propext]
+Bgs.AntiperiodicEchoMomentConstituents.accessible_right_generator.{u_1} {R : Type u_1} [Ring R] (E Ei F Fi b c : R)
+  (hE : E * Ei = 1) (hEi : Ei * E = 1) (hF : F * Fi = 1) :
+  -(b * Ei * F * E) + Ei * F * c * E + Ei * F * E * b = Ei * F * E * (Ei * c * E + b - Ei * Fi * E * b * (Ei * F * E))
+'Bgs.AntiperiodicEchoMomentConstituents.accessible_right_generator' depends on axioms: [propext]
+Bgs.AntiperiodicEchoMomentConstituents.relative_scalar_cancel.{u_1} {R : Type u_1} [Ring R] (Qi T γ γi : R)
+  (hγ : γ * γi = 1) (hc : ∀ (a : R), γi * a = a * γi) : γ * T * (Qi * γi) = T * Qi
+'Bgs.AntiperiodicEchoMomentConstituents.relative_scalar_cancel' depends on axioms: [propext]
+Bgs.AntiperiodicEchoMomentConstituents.matrix_second_moment.{u_1, u_2} {I : Type u_1} {J : Type u_2} [Fintype I]
+  [Fintype J] (B : I → Matrix J J ℂ) (w : J → ℂ) (d : J → I → ℂ) (v : I → ℂ) [DecidableEq I]
+  (h : ∀ (i k : I), ∑ j, w j * d j i * d j k = if i = k then v i else 0) :
+  ∑ j, w j • ((∑ i, d j i • B i) * ∑ i, d j i • B i) = ∑ i, v i • (B i * B i)
+'Bgs.AntiperiodicEchoMomentConstituents.matrix_second_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.AntiperiodicEchoMomentConstituents.power_insertion_sum.{u_3} {R : Type u_3} [Ring R] (X B : R) (n : ℕ) :
+  Bgs.AntiperiodicEchoMomentConstituents.powerInsertion X B n = ∑ j ∈ Finset.range n, X ^ j * B * X ^ (n - 1 - j)
+'Bgs.AntiperiodicEchoMomentConstituents.power_insertion_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.AntiperiodicEchoMomentConstituents.cyclic_trace_insert.{u_3} {I : Type u_3} [Fintype I] [DecidableEq I]
+  (X B : Matrix I I ℂ) (j k : ℕ) : (B * X ^ j * B * X ^ k).trace = (B * X ^ k * B * X ^ j).trace
+'Bgs.AntiperiodicEchoMomentConstituents.cyclic_trace_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.AntiperiodicEchoMomentConstituents.symmetric_fourth_insertion.{u_1} {I : Type u_1} [Fintype I] (w : I → I → ℝ)
+  (ev : I → ℝ) (hw : ∀ (a b : I), 0 ≤ w a b) (hs : ∀ (a b : I), w a b = w b a) :
+  ∑ a, ∑ b, w a b * ev a * ev b ≤ ∑ a, ∑ b, w a b * ev a ^ 2
+'Bgs.AntiperiodicEchoMomentConstituents.symmetric_fourth_insertion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.AntiperiodicEchoMomentConstituents.fourth_insertion_defect.{u_1} {I : Type u_1} [Fintype I] (w : I → I → ℝ)
+  (ev : I → ℝ) (hs : ∀ (a b : I), w a b = w b a) :
+  2 * (∑ a, ∑ b, w a b * ev a ^ 2 - ∑ a, ∑ b, w a b * ev a * ev b) = ∑ a, ∑ b, w a b * (ev a - ev b) ^ 2
+'Bgs.AntiperiodicEchoMomentConstituents.fourth_insertion_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.AntiperiodicEchoMomentConstituents.centered_scalar_budget (x y : ℝ) (hx : 0 ≤ x) (hy : 0 ≤ y) (h : y ≤ x) (n : ℕ) :
+  (x + y) ^ n ≤ (2 * x) ^ n
+'Bgs.AntiperiodicEchoMomentConstituents.centered_scalar_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.AntiperiodicEchoMomentConstituents.weyl_cocycle (x y z : ℤ × ℤ) :
+  Bgs.AntiperiodicEchoMomentConstituents.det x y + Bgs.AntiperiodicEchoMomentConstituents.det (x + y) z =
+    Bgs.AntiperiodicEchoMomentConstituents.det y z + Bgs.AntiperiodicEchoMomentConstituents.det x (y + z)
+'Bgs.AntiperiodicEchoMomentConstituents.weyl_cocycle' depends on axioms: [propext]
+Bgs.AntiperiodicEchoMomentConstituents.weyl_adjoint (x y : ℤ × ℤ) :
+  Bgs.AntiperiodicEchoMomentConstituents.det (-y) (-x) = -Bgs.AntiperiodicEchoMomentConstituents.det x y
+'Bgs.AntiperiodicEchoMomentConstituents.weyl_adjoint' depends on axioms: [propext]
+Bgs.AntiperiodicEchoMomentConstituents.iterated_scalar_difference (c z : ℂ) (n : ℕ) :
+  Bgs.AntiperiodicEchoMomentConstituents.scalarDiff c z n = (c - 1) ^ n * z
+'Bgs.AntiperiodicEchoMomentConstituents.iterated_scalar_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.AntiperiodicEchoMomentConstituents.distinct_shift_product (cs : List ℂ) (z : ℂ) :
+  List.foldl (fun x c => c * x - x) z cs = (List.map (fun c => c - 1) cs).prod * z
+'Bgs.AntiperiodicEchoMomentConstituents.distinct_shift_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.AntiperiodicEchoMomentConstituents.stripe_all_orders_nonzero (c : ℂ) (hc : c ≠ 0) (n : ℕ) : (-7) ^ n * c ≠ 0
+'Bgs.AntiperiodicEchoMomentConstituents.stripe_all_orders_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.AntiperiodicEchoMomentConstituents.discrete_echo_calibration (a : ℝ) (ha : 0 < a) :
+  1 ≤ a * ↑⌈1 / a⌉ ∧ a * ↑⌈1 / a⌉ < 1 + a
+'Bgs.AntiperiodicEchoMomentConstituents.discrete_echo_calibration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_EXIT=0

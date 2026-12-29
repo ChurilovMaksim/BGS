@@ -1,0 +1,35 @@
+import MarkedApertureClarkFinite
+import BoundedRankPairExcessFinite
+import NativeSubheisenbergBlockInertiaFinite
+#check Bgs.MarkedApertureClarkFinite.orderedSchurCorrection
+#print axioms Bgs.MarkedApertureClarkFinite.orderedSchurCorrection
+#check Bgs.MarkedApertureClarkFinite.noncommutingRotation
+#print axioms Bgs.MarkedApertureClarkFinite.noncommutingRotation
+#check Bgs.MarkedApertureClarkFinite.clearedPositiveReal
+#print axioms Bgs.MarkedApertureClarkFinite.clearedPositiveReal
+#check Bgs.MarkedApertureClarkFinite.positiveTailNumerator
+#print axioms Bgs.MarkedApertureClarkFinite.positiveTailNumerator
+#check Bgs.BoundedRankPairExcessFinite.partialSummation
+#print axioms Bgs.BoundedRankPairExcessFinite.partialSummation
+#check Bgs.BoundedRankPairExcessFinite.primitiveMidpoint
+#print axioms Bgs.BoundedRankPairExcessFinite.primitiveMidpoint
+#check Bgs.BoundedRankPairExcessFinite.displaceProduct
+#print axioms Bgs.BoundedRankPairExcessFinite.displaceProduct
+#check Bgs.BoundedRankPairExcessFinite.twoSignOdd
+#print axioms Bgs.BoundedRankPairExcessFinite.twoSignOdd
+#check Bgs.NativeSubheisenbergBlockInertiaFinite.rayleigh_survives
+#print axioms Bgs.NativeSubheisenbergBlockInertiaFinite.rayleigh_survives
+#check Bgs.NativeSubheisenbergBlockInertiaFinite.no_spurious_direction
+#print axioms Bgs.NativeSubheisenbergBlockInertiaFinite.no_spurious_direction
+#check Bgs.NativeSubheisenbergBlockInertiaFinite.map_mul_sum
+#print axioms Bgs.NativeSubheisenbergBlockInertiaFinite.map_mul_sum
+#check Bgs.NativeSubheisenbergBlockInertiaFinite.conv_mass
+#print axioms Bgs.NativeSubheisenbergBlockInertiaFinite.conv_mass
+#check Bgs.NativeSubheisenbergBlockInertiaFinite.filter_support
+#print axioms Bgs.NativeSubheisenbergBlockInertiaFinite.filter_support
+#check Bgs.NativeSubheisenbergBlockInertiaFinite.two_sided_no_return
+#print axioms Bgs.NativeSubheisenbergBlockInertiaFinite.two_sided_no_return
+#check Bgs.NativeSubheisenbergBlockInertiaFinite.net_slack
+#print axioms Bgs.NativeSubheisenbergBlockInertiaFinite.net_slack
+#check Bgs.NativeSubheisenbergBlockInertiaFinite.double_gap_excess
+#print axioms Bgs.NativeSubheisenbergBlockInertiaFinite.double_gap_excess

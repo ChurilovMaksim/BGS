@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-root-cycle46-1927-1928/independent.py", line 77, in <module>
+    if '--negative' in sys.argv:check(False)
+                                ^^^^^^^^^^^^
+  File "/workspace/shared/bgs-root-cycle46-1927-1928/independent.py", line 8, in check
+    if not ok:raise ArithmeticError(f'control {count} failed')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: control 2416684 failed

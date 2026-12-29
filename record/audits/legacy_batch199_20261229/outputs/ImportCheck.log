@@ -1,0 +1,44 @@
+Bgs.NativeForcePlancherelBiasFinite.propagatePair {α : Type} (z : α) (step : α → α → α) (s0 : step z z = z)
+  (f : Nat → α) (rec : ∀ (n : Nat), f (n + 2) = step (f n) (f (n + 1))) (i : Nat) (hi : f i = z) (hj : f (i + 1) = z)
+  (k : Nat) : f (i + k) = z ∧ f (i + k + 1) = z
+'Bgs.NativeForcePlancherelBiasFinite.propagatePair' does not depend on any axioms
+Bgs.NativeForcePlancherelBiasFinite.cycleZero {α : Type} (z : α) (step : α → α → α) (s0 : step z z = z) (f : Nat → α)
+  (rec : ∀ (n : Nat), f (n + 2) = step (f n) (f (n + 1))) (i m : Nat) (lt : i < m) (per : ∀ (j : Nat), f (j + m) = f j)
+  (ha : f i = z) (hb : f (i + 1) = z) (j : Nat) : f j = z
+'Bgs.NativeForcePlancherelBiasFinite.cycleZero' depends on axioms: [propext, Quot.sound]
+Bgs.NativeForcePlancherelBiasFinite.wt_append {α : Type} [DecidableEq α] (z : α) (u v : List α) :
+  Bgs.NativeForcePlancherelBiasFinite.wt z (u ++ v) =
+    Bgs.NativeForcePlancherelBiasFinite.wt z u + Bgs.NativeForcePlancherelBiasFinite.wt z v
+'Bgs.NativeForcePlancherelBiasFinite.wt_append' depends on axioms: [propext, Quot.sound]
+Bgs.NativeForcePlancherelBiasFinite.wt_repeat {α : Type} [DecidableEq α] (z a : α) (n : Nat) :
+  Bgs.NativeForcePlancherelBiasFinite.wt z (List.replicate n a) = n * Bgs.NativeForcePlancherelBiasFinite.nz z a
+'Bgs.NativeForcePlancherelBiasFinite.wt_repeat' depends on axioms: [propext, Quot.sound]
+Bgs.NativeForcePlancherelBiasFinite.allInteriorWeights {α : Type} [DecidableEq α] (z : α) (scale : α → α)
+  (pres : ∀ (a : α), Bgs.NativeForcePlancherelBiasFinite.nz z (scale a) = Bgs.NativeForcePlancherelBiasFinite.nz z a)
+  (n : Nat) (xs : List α) :
+  Bgs.NativeForcePlancherelBiasFinite.wt z (Bgs.NativeForcePlancherelBiasFinite.interiorList scale n xs) =
+    n * Bgs.NativeForcePlancherelBiasFinite.wt z xs
+'Bgs.NativeForcePlancherelBiasFinite.allInteriorWeights' depends on axioms: [propext, Quot.sound]
+Bgs.NativeForcePlancherelBiasFinite.fourModNine :
+  ((List.range 9).all fun x => decide (4 * x % 9 = 0) == decide (x = 0)) = true
+'Bgs.NativeForcePlancherelBiasFinite.fourModNine' does not depend on any axioms
+Bgs.NativeForcePlancherelBiasFinite.fourEvenCollision : 4 * 3 % 6 = 0 ∧ 3 % 6 ≠ 0
+'Bgs.NativeForcePlancherelBiasFinite.fourEvenCollision' does not depend on any axioms
+Bgs.NativeForcePlancherelBiasFinite.fourJointSlots :
+  Bgs.NativeForcePlancherelBiasFinite.bijFour.length = 24 ∧
+    (List.filter (fun p => (List.range 4).all fun j => decide (p[j]?.getD 4 / 2 = j / 2))
+          Bgs.NativeForcePlancherelBiasFinite.bijFour).length =
+      4
+'Bgs.NativeForcePlancherelBiasFinite.fourJointSlots' depends on axioms: [propext]
+BGS.NativeTwoShoreLocalCoherenceFinite.partialTraceGrade (a b s : Int) : a + s - (b + s) = a - b
+'BGS.NativeTwoShoreLocalCoherenceFinite.partialTraceGrade' depends on axioms: [propext, Quot.sound]
+BGS.NativeTwoShoreLocalCoherenceFinite.noGradedOverlap {α : Type} (A : α → Prop) (s : α → α)
+  (h : ∀ (x : α), A x → ¬A (s x)) (x : α) : ¬(A x ∧ A (s x))
+'BGS.NativeTwoShoreLocalCoherenceFinite.noGradedOverlap' does not depend on any axioms
+BGS.NativeTwoShoreLocalCoherenceFinite.collarDichotomy {ι α : Type} (x : ι → α) (z : α) (C : α → Prop)
+  (h : ∀ (i : ι), C (x i)) : (∀ (i : ι), x i = z) ∨ ∃ i, C (x i) ∧ x i ≠ z
+'BGS.NativeTwoShoreLocalCoherenceFinite.collarDichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+BGS.NativeTwoShoreLocalCoherenceFinite.pathCover (a : Bool) (bs : List Bool) :
+  BGS.NativeTwoShoreLocalCoherenceFinite.covers a bs ≤
+    BGS.NativeTwoShoreLocalCoherenceFinite.bit a + 2 * BGS.NativeTwoShoreLocalCoherenceFinite.mass bs
+'BGS.NativeTwoShoreLocalCoherenceFinite.pathCover' depends on axioms: [propext, Quot.sound]

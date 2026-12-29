@@ -262,6 +262,6 @@ this distinction. The separate single-mode Line D collision is also not a
 certificate for the Line B kick. These corrections preserve the trace
 formula, the conditional stabilizer estimate and the open general question.
 
-## ERR-144 — TRACE2217 attribution and scope, 29 December 2026
+## ERR-145 — TRACE2217 attribution and scope, 29 December 2026
 
 The independently verified adjacent-minor mechanism is a different proof and abstract distinct-adjacent-gap criterion. The literal tower projective all-order assertion was already proved by TRACE1005, and TRACE1163 proves the stronger relative-field exclusion at the common literal coupling; fixed-dimension clock-first conclusions also have these antecedents. TRACE2050 already records the single late-clock Poisson result. This is a priority correction only; all mathematical conclusions, proof states, and immutable source receipts remain unchanged. See [the exact attribution audit](audits/trace2217_priority_and_independent_mechanism_20261229.md).

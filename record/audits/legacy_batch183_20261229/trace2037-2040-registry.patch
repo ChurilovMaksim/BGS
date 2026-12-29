@@ -1,0 +1,46 @@
+--- a/record/claims.json
++++ b/record/claims.json
+@@ -61342,5 +61342,6 @@
+         "BGS-FM-005",
+         "BGS-TRACE-2023",
+-        "BGS-TRACE-2029"
++        "BGS-TRACE-2029",
++        "BGS-FM-008"
+       ],
+       "dependency_scope": "Native exact raw Jacobi and observation chronology, two-observer transcendental rank transfer. Character-two mixed diagonal triples separate uncut edges up to at most double fibers, second weighted stripe resolves doubles; Lie-algebra subgroup inclusion via all tensor invariants, finite determinant quotient and third flat conjugate. General block variant with specified algebraic nearest-neighbor bonds and flat Weyl covariance.",
+@@ -61361,7 +61362,9 @@
+         "computations/verification/audit_2037_seven_observer_independent.py"
+       ],
+-      "boundary": "For native N=7h>7 odd and any nonzero algebraic kick, two-observer connected component exactly SU(h)^7 with finite quotient order 343 or 7; third chronological observer restores dense SU(N) for every admissible offset. N=7 remains finite, while all other odd alphabets already dense by two dates. General theorem for prescribed resonant Jacobi class with odd composite L, h>=3, nonzero algebraic three-lane coefficients and flat Weyl-covariant M: SU(h)^L and component quotient L*(L/gcd(L,h^2))^2, third restores. No dimension-uniform gap, no extrapolated original kick at L other than 7, no BGS.",
+-      "state": "proved",
+-      "external_dependencies": [],
++      "boundary": "For native N=7h>7 odd and any nonzero algebraic kick, two-observer connected component exactly SU(h)^7 with finite quotient order 343 or 7; third chronological observer restores dense SU(N) for every admissible offset. N=7 remains finite, while all other odd alphabets already dense by two dates. General theorem for prescribed resonant Jacobi class with odd L>=3 (including composite), odd h>=3, nonzero algebraic three-lane coefficients and flat Weyl-covariant M: SU(h)^L and component quotient L*(L/gcd(L,h^2))^2, third restores. No dimension-uniform gap, no extrapolated original kick at L other than 7, no BGS.",
++      "state": "proved",
++      "external_dependencies": [
++        "EXT-POPESCU-2023"
++      ],
+       "formalization": [
+         "formalization/Bgs/NativeSevenThirdObserverFinite.lean",
+@@ -61372,5 +61375,7 @@
+       ],
+       "proof_dependencies": [
+-        "mathematics/fixed-map/resonant_jacobi_block_restoration_general.md"
++        "mathematics/fixed-map/resonant_jacobi_block_restoration_general.md",
++        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md",
++        "mathematics/fixed-map/native_three_letter_cyclotomic_density.md"
+       ]
+     },
+@@ -61397,5 +61402,5 @@
+         "computations/verification/audit_2038_flux_moment_independent.py"
+       ],
+-      "boundary": "For the actual frozen short-pulse prepared opening of any fixed rank d, every fixed compact positive scaled-width strip has all local resonance-count moments uniformly integrable on the 41 tower, with limiting superexponential count tails. If marked weak resonance law holds, corresponding interior all-order factorial moments converge. No claim for width approaching zero/infinity, growing rank, unprepared aperture, actual closed weak Sine2 or canonical limit.",
++      "boundary": "For the actual frozen short-pulse prepared opening of any fixed rank d and any predetermined passive unitary/frame, every fixed compact positive scaled-width strip has all local resonance-count moments uniformly integrable on the 41 tower, with limiting superexponential count tails. If the marked weak resonance law holds, corresponding interior all-order factorial moments converge; closed weak Sine2 with a prepared port supplies the forward law at every fixed rank via TRACE2025/2036 part 1, not an inverse arbitrary-rank theorem. No claim for width approaching zero/infinity, growing rank, unprepared aperture, actual closed weak Sine2 or canonical limit.",
+       "state": "proved",
+       "external_dependencies": [],
+@@ -61461,5 +61466,5 @@
+         "computations/verification/verify_native_all_degree_translation_group_rigidity.py"
+       ],
+-      "boundary": "Actual literal map, every fixed degree: translations and their F-conjugates densely generate all Hamiltonian flows; invariant diagonal laws are mixtures of product Haar over equality partitions. On fixed signed total only balanced partitions survive. True two-time exact-character blocks have uniform positive macroloss with inverse-power remainder and strict deficit when either center is macroscopically nonzero. No broad windows, microscopic norm pairing, full canonical or BGS.",
++      "boundary": "Actual literal map, every fixed degree: translations and their F-conjugates densely generate all Hamiltonian flows; invariant diagonal laws are mixtures of product Haar over equality partitions. On fixed signed total only balanced partitions survive. True two-time exact-character blocks have uniform positive macroloss at each fixed degree and separation with inverse-power remainder and strict deficit when either center is macroscopically nonzero. No broad windows, microscopic norm pairing, full canonical or BGS.",
+       "state": "proved",
+       "external_dependencies": [],

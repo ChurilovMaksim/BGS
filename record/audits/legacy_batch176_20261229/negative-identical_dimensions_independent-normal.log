@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle56/negative.py", line 24, in <module>
+    a,b=2,2;demand((a-b)**2>0)
+            ^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle56/negative.py", line 5, in demand
+    if not q:raise ArithmeticError('counterexample to '+sys.argv[1])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: counterexample to identical_dimensions_independent

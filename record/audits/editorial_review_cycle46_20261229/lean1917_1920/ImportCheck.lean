@@ -1,0 +1,61 @@
+import Bgs.CollectiveScalarConstituents
+#check Bgs.CollectiveScalarConstituents.collectiveChargeLinear
+#print axioms Bgs.CollectiveScalarConstituents.collectiveChargeLinear
+#check Bgs.CollectiveScalarConstituents.initialLaterAnchor
+#print axioms Bgs.CollectiveScalarConstituents.initialLaterAnchor
+#check Bgs.CollectiveScalarConstituents.singleShoreStripe
+#print axioms Bgs.CollectiveScalarConstituents.singleShoreStripe
+#check Bgs.CollectiveScalarConstituents.integerNoAlias
+#print axioms Bgs.CollectiveScalarConstituents.integerNoAlias
+#check Bgs.CollectiveScalarConstituents.separatedMagnitude
+#print axioms Bgs.CollectiveScalarConstituents.separatedMagnitude
+#check Bgs.CollectiveScalarConstituents.geometricWeightSeparation
+#print axioms Bgs.CollectiveScalarConstituents.geometricWeightSeparation
+#check Bgs.CollectiveScalarConstituents.scalarBlockMultiply
+#print axioms Bgs.CollectiveScalarConstituents.scalarBlockMultiply
+#check Bgs.CollectiveScalarConstituents.scalarBlockTrace
+#print axioms Bgs.CollectiveScalarConstituents.scalarBlockTrace
+#check Bgs.CollectiveScalarConstituents.scalarBlockOne
+#print axioms Bgs.CollectiveScalarConstituents.scalarBlockOne
+#check Bgs.CollectiveScalarConstituents.scalarBlockWord
+#print axioms Bgs.CollectiveScalarConstituents.scalarBlockWord
+#check Bgs.CollectiveScalarConstituents.scalarRestoredCyclicTrace
+#print axioms Bgs.CollectiveScalarConstituents.scalarRestoredCyclicTrace
+#check Bgs.CollectiveScalarConstituents.scalarScoreRestoration
+#print axioms Bgs.CollectiveScalarConstituents.scalarScoreRestoration
+#check Bgs.CollectiveScalarConstituents.allScalarExcluded
+#print axioms Bgs.CollectiveScalarConstituents.allScalarExcluded
+#check Bgs.CollectiveScalarConstituents.collectiveChordTriangle
+#print axioms Bgs.CollectiveScalarConstituents.collectiveChordTriangle
+#check Bgs.CollectiveScalarConstituents.twoCollectiveChords
+#print axioms Bgs.CollectiveScalarConstituents.twoCollectiveChords
+#check Bgs.CollectiveScalarConstituents.weightedSpanAbsorb
+#print axioms Bgs.CollectiveScalarConstituents.weightedSpanAbsorb
+#check Bgs.CollectiveScalarConstituents.finiteAverageNearSurvivor
+#print axioms Bgs.CollectiveScalarConstituents.finiteAverageNearSurvivor
+#check Bgs.CollectiveScalarConstituents.squareEntryL1
+#print axioms Bgs.CollectiveScalarConstituents.squareEntryL1
+#check Bgs.CollectiveScalarConstituents.complexSquareStochasticDominates
+#print axioms Bgs.CollectiveScalarConstituents.complexSquareStochasticDominates
+#check Bgs.CollectiveScalarConstituents.affineOutsidePreimage
+#print axioms Bgs.CollectiveScalarConstituents.affineOutsidePreimage
+#check Bgs.CollectiveScalarConstituents.originalOutsideUnderQuotient
+#print axioms Bgs.CollectiveScalarConstituents.originalOutsideUnderQuotient
+#check Bgs.CollectiveScalarConstituents.finiteAffineProductBound
+#print axioms Bgs.CollectiveScalarConstituents.finiteAffineProductBound
+#check Bgs.CollectiveScalarConstituents.conditionalTowerBound
+#print axioms Bgs.CollectiveScalarConstituents.conditionalTowerBound
+#check Bgs.CollectiveScalarConstituents.phaseTransportPoint
+#print axioms Bgs.CollectiveScalarConstituents.phaseTransportPoint
+#check Bgs.CollectiveScalarConstituents.phaseTransportL2
+#print axioms Bgs.CollectiveScalarConstituents.phaseTransportL2
+#check Bgs.CollectiveScalarConstituents.productBoundedTelescoping
+#print axioms Bgs.CollectiveScalarConstituents.productBoundedTelescoping
+#check Bgs.CollectiveScalarConstituents.schurSquareBound
+#print axioms Bgs.CollectiveScalarConstituents.schurSquareBound
+#check Bgs.CollectiveScalarConstituents.coarseLossFromTwoTails
+#print axioms Bgs.CollectiveScalarConstituents.coarseLossFromTwoTails
+#check Bgs.CollectiveScalarConstituents.cyclicColorConstant
+#print axioms Bgs.CollectiveScalarConstituents.cyclicColorConstant
+#check Bgs.CollectiveScalarConstituents.allDistinctScoreNoScalar
+#print axioms Bgs.CollectiveScalarConstituents.allDistinctScoreNoScalar

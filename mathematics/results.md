@@ -1,5 +1,16 @@
 # Theorem families and their limits
 
+## 2026-12-29: Sharp Nyquist, coherent dispersion, scar deletion, smooth spectral transport, W6 local bridges and reciprocal boundary mass
+
+- **BGS-TRACE-2248 (proved):** [Sharp linear and nonlinear Nyquist frontiers and inverse rigidity for the complete unmarked canonical trace](../mathematics/fixed-map/registration_trace_2248.md). Every finite unitary spectrum, including the actual literal map and all half-integer shifted fixed Heisenberg bands: V_N^(k)<=16(2k+1)^2 D_N, sharp even with exact native short-prefix data in simple passive comparisons. For the genuine balanced pulse, D_N tending to zero is equivalent to a single standard-normal scalar reading, the full integer-comb pair law and folded Brownian whole path. Neither D_N nor V_N is evaluated for the literal nonlinear spectrum. Inverse rigidity at near saturation of the canonical bound forces all reflected and unreflected shifted bands to concentrate at their half-integer centers with explicit square-root stability, and the directly measured wrap defect gives quadratic reflected-band propagation. For bounded fixed positive D_N limits the Chebyshev frontier gives an improved nonlinear bound and exact sharp positive corridor, attained by exact-native-prefix comparison spectra. A canonical plateau requires the stronger threshold sin²(arcsin(1/sqrt(6))/3), but the native D_N is still unevaluated.
+- **BGS-TRACE-2249 (proved):** [Uniform forward hyperbolic coherent dispersion and all-order one-sided Planck graph deletion in the actual spectrum](../mathematics/fixed-map/registration_trace_2249.md). All odd native dimensions and any deterministic forward Weyl-translated word up to a fixed logarithmic clock: uniform all-center cross overlap decay, coherent arc bounds, positive compressed Planck detector trace and absolute deletion of arbitrary one-sided product-Husimi incidences in canonical and every fixed-order microscopic factorial test. The sharp average-only frame counterexample is nonnative; does not evaluate the unmarked V_N or prove Sine₂. Derivative-sensitive coherent dispersion C||Dg(x)||^{-1/2} (in particular the full half-hyperbolic cone exponent) follows by positive anti-Wick dyadic shells; no Heisenberg-time extrapolation.
+- **BGS-TRACE-2250 (proved):** [Absolute entropy-scar excision from the genuine canonical and factorial tests; common-origin local weak law stability](../mathematics/fixed-map/registration_trace_2250.md). Actual fixed map, closed quantum-state classes separated from product area: entropy count deficit gives absolute deletion from canonical and factorial sums above the stated deficit thresholds. Deleting any density-zero scar class changes the full local common-origin configuration law by vanishing total variation at fixed windows, even with arbitrary clusters; tower exceptional origin Hausdorff bound and conditional area tags. No Sine₂ convergence, no factorial moment conclusion from weak TV alone.
+- **BGS-TRACE-2251 (proved):** [Gaussian ordered spectral transport over the complete infinite-dimensional smooth perturbation ball of the literal spectrum](../mathematics/fixed-map/registration_trace_2251.md). Actual pinned odd-dimensional U; entire fixed compact smooth-symbol ball including arbitrary adaptive noncommuting perturbations, with amplitude S/N for S up to A sqrt(log N). Uniform empirical exponential bound on supremum over all perturbations after common scalar shift, all ordered gap laws and common-origin processes at subcritical scale, tightness at critical scale, no law of the critical field or BGS. Credits the earlier scalar TRACE416/420/428 and finite commuting TRACE1953. Separate bare Pell-comparison composite subsequence shows mean-spacing critical mobility for the actual generator under a vanishing kick, with earlier TRACE647 credited; not fixed nonzero tau or a weak-law separation.
+- **BGS-TRACE-2252 (proved):** [True native W6 multivariate sharp local large deviations, microcanonical Brownian bridge and polynomial radial resolution](../mathematics/fixed-map/registration_trace_2252.md). Genuine least-period rooted W6 coefficients with fixed-dimensional real record, fixed compact tilt and fixed radial Fourier bandwidth, exact nonlattice condition from independent physical periodic means; Planck-scale angular positive detectors and all fixed terminal boxes/ballistic orthants. Precise local prefactors and exponential overshoot, functional conditioned Brownian bridge with rare-event tightness and genuinely complex signed sector products. Separately a polynomially growing radial Fourier band and genuinely shrinking true radial windows follow from the physical su-temporal interval mechanism, not joint growing radial and Planck angular resolution. No unfiltered cancellation or local spectrum.
+- **BGS-TRACE-2253 (proved):** [Multipole reciprocal CUE boundary classification, sharp typical scale and necessary energy divergence for any weak Sine₂ spectrum](../mathematics/fixed-map/registration_trace_2253.md). Haar U(N) only: fixed positive integer pole charges and arbitrary deterministic weakly convergent mixtures on the closed polydisk, survival of interior Gaussian analytic mass and boundary mass collapse, exact finite tilted trace moments and typical N^-2 << E_N << N^-1. Separately, for every simple odd deterministic spectrum, weak common-origin Sine₂ entails N²E_N→infinity by a uniform fractional bound on Cauchy-smoothed count discrepancy. No actual native E_N estimate or proof of its convergence.
+
+Independent reviews: [evidence/research/dirac_2248_2253_20261229](../evidence/research/dirac_2248_2253_20261229/README.md).
+
 ## 2026-12-29: Reciprocal energy, genuine pulse paths, algebraic charge rank, primitive W6 tails, and mixed quantum entropy
 
 - **BGS-TRACE-2243 (proved):** [Exact reciprocal symmetric-power energy, sharp circular-beta collision tail and CUE boundary Palm collapse](../mathematics/fixed-map/registration_trace_2243.md). Every simple odd circular spectrum, including the actual 41-power tower: exact all-degree positive energy, sharp clock minimum, uniform normalized high-frequency tail and weighted neighbor transport. Circular-beta collision tails are fixed-N reference laws; CUE reciprocal mass convergence is for Haar only, arbitrary deterministic radial mixtures and fixed positive integer power. No native unweighted local law.
@@ -1289,7 +1300,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2184 registered claims: 2113 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2190 registered claims: 2119 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1456,7 +1467,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2074 claims)
+### TRACE family (2080 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3534,5 +3545,11 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2245` | **PROVED** | Exact native algebraic charge-measurement rank, inverse secular pinning and explicit cubic 41-adic rank floor |
 | `BGS-TRACE-2246` | **PROVED** | Sharp radial moderate tails at Planck angular resolution for genuine native W6 coefficients |
 | `BGS-TRACE-2247` | **PROVED** | Rank-sensitive mixed quantum entropy and level-two scarcity of exceptional actual quantum states |
+| `BGS-TRACE-2248` | **PROVED** | Sharp linear and nonlinear Nyquist frontiers and inverse rigidity for the complete unmarked canonical trace |
+| `BGS-TRACE-2249` | **PROVED** | Uniform forward hyperbolic coherent dispersion and all-order one-sided Planck graph deletion in the actual spectrum |
+| `BGS-TRACE-2250` | **PROVED** | Absolute entropy-scar excision from the genuine canonical and factorial tests; common-origin local weak law stability |
+| `BGS-TRACE-2251` | **PROVED** | Gaussian ordered spectral transport over the complete infinite-dimensional smooth perturbation ball of the literal spectrum |
+| `BGS-TRACE-2252` | **PROVED** | True native W6 multivariate sharp local large deviations, microcanonical Brownian bridge and polynomial radial resolution |
+| `BGS-TRACE-2253` | **PROVED** | Multipole reciprocal CUE boundary classification, sharp typical scale and necessary energy divergence for any weak Sine₂ spectrum |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

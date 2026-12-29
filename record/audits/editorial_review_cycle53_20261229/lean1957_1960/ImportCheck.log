@@ -1,0 +1,143 @@
+Bgs.WeylRadicalOverlapConstituents.weight_commutator_entry.{u_1} {I : Type u_1} [Fintype I] [DecidableEq I] (w : I → ℂ)
+  (L : Matrix I I ℂ) (i j : I) : (Matrix.diagonal w * L - L * Matrix.diagonal w) i j = (w i - w j) * L i j
+'Bgs.WeylRadicalOverlapConstituents.weight_commutator_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WeylRadicalOverlapConstituents.skew_weight_energy.{u_1} {I : Type u_1} [Fintype I] (W L : Matrix I I ℂ)
+  (hL : L.conjTranspose = -L) : L.conjTranspose * W + W * L = W * L - L * W
+'Bgs.WeylRadicalOverlapConstituents.skew_weight_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WeylRadicalOverlapConstituents.weighted_tail_energy.{u_1} {I : Type u_1} [Fintype I] (s : Finset I) (f : I → ℂ)
+  (w : I → ℝ) (K : ℝ) (hK : 0 < K) (h : ∀ i ∈ s, K ≤ w i) (_hw : ∀ (i : I), 0 ≤ w i) :
+  ∑ i ∈ s, ‖f i‖ ^ 2 ≤ (∑ i, w i ^ 2 * ‖f i‖ ^ 2) / K ^ 2
+'Bgs.WeylRadicalOverlapConstituents.weighted_tail_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WeylRadicalOverlapConstituents.proper_weyl_seed_trace (n k : ℕ) (z : ℂ) (h : z ^ n = 1) (hk : z ^ k ≠ 1) :
+  (Matrix.diagonal fun i => (z ^ k) ^ ↑i).trace = 0
+'Bgs.WeylRadicalOverlapConstituents.proper_weyl_seed_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WeylRadicalOverlapConstituents.sequential_survival.{u_2} {E : Type u_2} [NormedAddCommGroup E] (x y : ℕ → E)
+  (e : ℕ → ℝ) (h0 : x 0 = y 0) (h : ∀ (k : ℕ), ‖x (k + 1) - y (k + 1)‖ ≤ ‖x k - y k‖ + e k) (n : ℕ) :
+  ‖x n - y n‖ ≤ ∑ k ∈ Finset.range n, e k
+'Bgs.WeylRadicalOverlapConstituents.sequential_survival' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WeylRadicalOverlapConstituents.retained_state_norm.{u_2} {E : Type u_2} [NormedAddCommGroup E] (x y : E)
+  (h : ‖y‖ = 1) (e : ℝ) (he : ‖x - y‖ ≤ e) : 1 - e ≤ ‖x‖
+'Bgs.WeylRadicalOverlapConstituents.retained_state_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WeylRadicalOverlapConstituents.finite_schur_squared.{u_1} {I : Type u_1} [Fintype I] (A : Matrix I I ℝ) (x : I → ℝ)
+  (C : ℝ) (hA : ∀ (i j : I), 0 ≤ A i j) (hC : 0 ≤ C) (hr : ∀ (i : I), ∑ j, A i j ≤ C) (hc : ∀ (j : I), ∑ i, A i j ≤ C) :
+  ∑ i, (∑ j, A i j * x j) ^ 2 ≤ C ^ 2 * ∑ j, x j ^ 2
+'Bgs.WeylRadicalOverlapConstituents.finite_schur_squared' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WeylRadicalOverlapConstituents.radical_autocorrelation_one.{u_1} {A : Type u_1} [Fintype A] [AddCommGroup A]
+  (b : A → ℂ) (v : A) (h : ∀ (x : A), b (x + v) = b x) (hn : ∑ x, b x * star (b x) = 1) :
+  ∑ x, b (x + v) * star (b x) = 1
+'Bgs.WeylRadicalOverlapConstituents.radical_autocorrelation_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.WeylRadicalOverlapConstituents.displacement_autocorrelation_sum.{u_1} {A : Type u_1} [Fintype A] [AddCommGroup A]
+  (b : A → ℂ) : ∑ v, ∑ x, b (x + v) * star (b x) = (∑ x, b x) * star (∑ x, b x)
+'Bgs.WeylRadicalOverlapConstituents.displacement_autocorrelation_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.WeylRadicalOverlapConstituents.outside_radical_zero.{u_1} {A : Type u_1} [Fintype A] [DecidableEq A] (K : Finset A)
+  (C : A → ℂ) (h : ∑ v, C v = ↑K.card) (hk : ∀ v ∈ K, C v = 1) : ∑ v ∈ Finset.univ \ K, C v = 0
+'Bgs.WeylRadicalOverlapConstituents.outside_radical_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WeylRadicalOverlapConstituents.retained_cross_partition.{u_2} {X : Type u_2} (s : Finset X) (geo rad : X → Bool)
+  (b : X → ℂ) (h : ∑ x ∈ s with rad x = false, b x = 0) :
+  ∑ x ∈ s with geo x = false ∧ rad x = false, b x =
+    -(∑ x ∈ s with geo x = true, b x - ∑ x ∈ s with geo x = true ∧ rad x = true, b x)
+'Bgs.WeylRadicalOverlapConstituents.retained_cross_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WeylRadicalOverlapConstituents.evaluation_constant_bridge.{u_2, u_3} {I : Type u_2} [Fintype I] [DecidableEq I]
+  {K : Type u_3} [Field K] [Algebra K ℂ] (a : I → K) (χ : I → ℂ) (i₀ : I) (h₀ : χ i₀ = 1)
+  (hind : ∀ (b : I → K), ∑ i, (algebraMap K ℂ) (b i) * χ i = 0 → ∀ (i : I), b i = 0) (c : K)
+  (h : ∑ i, (algebraMap K ℂ) (a i) * χ i = (algebraMap K ℂ) c) : ∑ i, a i = c
+'Bgs.WeylRadicalOverlapConstituents.evaluation_constant_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.WeylRadicalOverlapConstituents.even_winding_symplectic (u w : ℤ × ℤ) (h1 : Even w.1) (h2 : Even w.2) :
+  Even (Bgs.WeylRadicalOverlapConstituents.symplecticInt u w)
+'Bgs.WeylRadicalOverlapConstituents.even_winding_symplectic' depends on axioms: [propext]
+Bgs.WeylRadicalOverlapConstituents.radical_conjugation_exponent (Nv n w : ℤ × ℤ) (N : ℤ) (h1 : Even w.1)
+  (h2 : Even w.2) :
+  Even
+    (2 * Bgs.WeylRadicalOverlapConstituents.symplecticInt Nv n +
+        N * Bgs.WeylRadicalOverlapConstituents.symplecticInt w n +
+      Bgs.WeylRadicalOverlapConstituents.symplecticInt Nv w)
+'Bgs.WeylRadicalOverlapConstituents.radical_conjugation_exponent' depends on axioms: [propext, Quot.sound]
+Bgs.WeylRadicalOverlapConstituents.evaluation_nonzero_bridge.{u_2, u_3} {I : Type u_2} [Fintype I] [DecidableEq I]
+  {K : Type u_3} [Field K] [Algebra K ℂ] (a : I → K) (χ : I → ℂ) (i₀ : I) (h₀ : χ i₀ = 1)
+  (hind : ∀ (b : I → K), ∑ i, (algebraMap K ℂ) (b i) * χ i = 0 → ∀ (i : I), b i = 0) (hbare : ∑ i, a i ≠ 0) :
+  ∑ i, (algebraMap K ℂ) (a i) * χ i ≠ 0
+'Bgs.WeylRadicalOverlapConstituents.evaluation_nonzero_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.WeylRadicalOverlapConstituents.uniform_arc_incidence.{u_1, u_2} {I : Type u_1} {J : Type u_2} [Fintype I]
+  [Fintype J] (w : I → ℝ) (E : J → I → Bool) (k : ℕ) (h : ∀ (i : I), {j | E j i = true}.card = k) :
+  (∑ j, ∑ i, if E j i = true then w i else 0) = ↑k * ∑ i, w i
+'Bgs.WeylRadicalOverlapConstituents.uniform_arc_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WeylRadicalOverlapConstituents.single_cut_product_ceiling (b r n β C : ℝ) (_hβ : 0 ≤ β) (_hC : 0 < C) (hn : 0 < n)
+  (hr : 0 < r) (h : r / n ≤ C * β ^ 2) : b ^ 4 / n ≤ C * (b * β) ^ 2 * (b ^ 2 / r)
+'Bgs.WeylRadicalOverlapConstituents.single_cut_product_ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.WeylRadicalOverlapConstituents.isotropic_pair_energy.{u_1} {I : Type u_1} [Fintype I] (d : I → ℝ) :
+  ∑ i, ∑ j, (d i - d j) ^ 2 = 2 * ↑(Fintype.card I) * ∑ i, d i ^ 2 - 2 * (∑ i, d i) ^ 2
+'Bgs.WeylRadicalOverlapConstituents.isotropic_pair_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WeylRadicalOverlapConstituents.distinct_pair_energy.{u_1} {I : Type u_1} [Fintype I] [DecidableEq I] (d : I → ℝ) :
+  ∑ i, ∑ j ∈ Finset.univ.erase i, (d i - d j) ^ 2 = 2 * ↑(Fintype.card I) * ∑ i, d i ^ 2 - 2 * (∑ i, d i) ^ 2
+'Bgs.WeylRadicalOverlapConstituents.distinct_pair_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WeylRadicalOverlapConstituents.centered_synthetic_pair_covariance.{u_1} {I : Type u_1} [Fintype I] [DecidableEq I]
+  (d : I → ℝ) (hN : 2 ≤ Fintype.card I) (hc : ∑ i, d i = 0) :
+  (∑ i, ∑ j ∈ Finset.univ.erase i, (d i - d j) ^ 2) / (↑(Fintype.card I) * (↑(Fintype.card I) - 1)) =
+    2 / (↑(Fintype.card I) - 1) * ∑ i, d i ^ 2
+'Bgs.WeylRadicalOverlapConstituents.centered_synthetic_pair_covariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.WeylRadicalOverlapConstituents.subset_commutator.{u_1, u_2} {I : Type u_1} {G : Type u_2} [Group G] (S T : I → Bool)
+  (u v : G) :
+  Bgs.WeylRadicalOverlapConstituents.subsetAction S u * Bgs.WeylRadicalOverlapConstituents.subsetAction T v *
+        (Bgs.WeylRadicalOverlapConstituents.subsetAction S u)⁻¹ *
+      (Bgs.WeylRadicalOverlapConstituents.subsetAction T v)⁻¹ =
+    Bgs.WeylRadicalOverlapConstituents.subsetAction (fun i => S i && T i) (u * v * u⁻¹ * v⁻¹)
+'Bgs.WeylRadicalOverlapConstituents.subset_commutator' depends on axioms: [propext, Quot.sound]
+Bgs.WeylRadicalOverlapConstituents.subset_difference.{u_1, u_2} {I : Type u_1} {G : Type u_2} [Group G] (S T : I → Bool)
+  (u : G) :
+  Bgs.WeylRadicalOverlapConstituents.subsetAction S u *
+      (Bgs.WeylRadicalOverlapConstituents.subsetAction (fun i => S i && T i) u)⁻¹ =
+    Bgs.WeylRadicalOverlapConstituents.subsetAction (fun i => S i && !T i) u
+'Bgs.WeylRadicalOverlapConstituents.subset_difference' depends on axioms: [propext, Quot.sound]
+Bgs.WeylRadicalOverlapConstituents.subset_action_mul.{u_1, u_2} {I : Type u_1} {G : Type u_2} [Group G] (S : I → Bool)
+  (u v : G) :
+  Bgs.WeylRadicalOverlapConstituents.subsetAction S (u * v) =
+    Bgs.WeylRadicalOverlapConstituents.subsetAction S u * Bgs.WeylRadicalOverlapConstituents.subsetAction S v
+'Bgs.WeylRadicalOverlapConstituents.subset_action_mul' depends on axioms: [propext, Quot.sound]
+Bgs.WeylRadicalOverlapConstituents.cross_pair_singleton.{u_1} {I : Type u_1} [DecidableEq I] (F : List (I → Bool))
+  (i j : I) (hij : ∃ s ∈ F, s i ≠ s j) (k : I) (hk : ∀ s ∈ F, s i = s k) (hp : k = i ∨ k = j) : k = i
+'Bgs.WeylRadicalOverlapConstituents.cross_pair_singleton' does not depend on any axioms
+Bgs.WeylRadicalOverlapConstituents.cross_pair_fixed.{u_1} {I : Type u_1} [DecidableEq I] (F : List (I → Bool))
+  (p : Equiv.Perm I) (i j : I) (hij : ∃ s ∈ F, s i ≠ s j) (h : ∀ s ∈ F, ∀ (k : I), s k = s (p k))
+  (hp : p i = i ∨ p i = j) : p i = i
+'Bgs.WeylRadicalOverlapConstituents.cross_pair_fixed' depends on axioms: [Quot.sound]
+Bgs.WeylRadicalOverlapConstituents.isometry_word_movement.{u_3} {X : Type u_3} [PseudoMetricSpace X] (f : List (X → X))
+  (x : X) (ε : ℝ) (hf : ∀ g ∈ f, Isometry g) (h : ∀ g ∈ f, dist (g x) x ≤ ε) :
+  dist (List.foldr (fun g y => g y) x f) x ≤ ↑f.length * ε
+'Bgs.WeylRadicalOverlapConstituents.isometry_word_movement' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WeylRadicalOverlapConstituents.permute_diagonal.{u_3} {J : Type u_3} [Fintype J] [DecidableEq J] (p : Equiv.Perm J)
+  (d : J → ℂ) :
+  Bgs.WeylRadicalOverlapConstituents.shiftMatrix p * Matrix.diagonal d *
+      Bgs.WeylRadicalOverlapConstituents.shiftMatrix (Equiv.symm p) =
+    Matrix.diagonal fun i => d ((Equiv.symm p) i)
+'Bgs.WeylRadicalOverlapConstituents.permute_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WeylRadicalOverlapConstituents.diagonal_shift_commutator.{u_3} {J : Type u_3} [Fintype J] [DecidableEq J]
+  (p : Equiv.Perm J) (d e lam : J → ℂ) (h : ∀ (i : J), d i * e ((Equiv.symm p) i) = lam i) :
+  Matrix.diagonal d *
+      (Bgs.WeylRadicalOverlapConstituents.shiftMatrix p * Matrix.diagonal e *
+        Bgs.WeylRadicalOverlapConstituents.shiftMatrix (Equiv.symm p)) =
+    Matrix.diagonal lam
+'Bgs.WeylRadicalOverlapConstituents.diagonal_shift_commutator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.WeylRadicalOverlapConstituents.phase_prefix_ratio.{u_3} {G : Type u_3} [CommGroup G] (roots : ℕ → G) (j : ℕ) :
+  Bgs.WeylRadicalOverlapConstituents.phasePrefix roots (j + 1) *
+      (Bgs.WeylRadicalOverlapConstituents.phasePrefix roots j)⁻¹ =
+    roots j
+'Bgs.WeylRadicalOverlapConstituents.phase_prefix_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.WeylRadicalOverlapConstituents.phase_prefix_wrap.{u_3} {G : Type u_3} [CommGroup G] (roots : ℕ → G) (n : ℕ)
+  (h : ∏ i ∈ Finset.range n, roots i = 1) :
+  Bgs.WeylRadicalOverlapConstituents.phasePrefix roots n = Bgs.WeylRadicalOverlapConstituents.phasePrefix roots 0
+'Bgs.WeylRadicalOverlapConstituents.phase_prefix_wrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0

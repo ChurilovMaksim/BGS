@@ -3,7 +3,7 @@
 **Registry:** BGS-TRACE-1882. Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-**Prospective TRACE1882, second-wave separate proof.** Let \(L\in SL_2(\mathbb Z)\) be a hyperbolic toral automorphism with irrational eigendirections, \(\lambda>1\) its spectral radius and \(H=\log\lambda\). Let \(\mu\) be a full-support Hölder Gibbs equilibrium of \(L\), with uniform sufficiently-small-radius, two-sided Gibbs Bowen-box bounds. In particular this is the literal native Gibbs probability \(\mu=h_*m\), \(hF=Lh\), at \(\tau=10^{-80}\), by the exact geometric input of TRACE1293, TRACE1307 and TRACE1819. Nothing here assumes the convolution of Gibbs measures is itself Gibbs, Haar, or absolutely continuous.
+Let \(L\in SL_2(\mathbb Z)\) be a hyperbolic toral automorphism with irrational eigendirections, \(\lambda>1\) its spectral radius and \(H=\log\lambda\). Let \(\mu\) be a full-support Hölder Gibbs equilibrium of \(L\), with uniform sufficiently-small-radius, two-sided Gibbs Bowen-box bounds. In particular this is the literal native Gibbs probability \(\mu=h_*m\), \(hF=Lh\), at \(\tau=10^{-80}\), by the exact geometric input of TRACE1293, TRACE1307 and TRACE1819. Nothing here assumes the convolution of Gibbs measures is itself Gibbs, Haar, or absolutely continuous.
 
 Fix \(k\ge2\), \(r\ge2\), with \(\beta=\mu^k\), additive factor \(s:(\mathbb T^2)^k\to\mathbb T^2\), \(s(y)=\sum_i y_i\), and \(\sigma=s_*\beta\). Let \(\kappa_t\) be its exact conditional laws, with \(\beta=\int\kappa_t\,d\sigma(t)\). On the equal-sum graph of \(r\) shores consider the canonical relatively independent joining
 \[

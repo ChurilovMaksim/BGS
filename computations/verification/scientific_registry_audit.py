@@ -203,6 +203,8 @@ HILBERT_NINTH_TEX = "manuscript/unified_sections/fullspark_confluent_sine_path_a
 HILBERT_NINTH_RANGE = frozenset(range(2235, 2243))
 DIRAC_RESUMED_TEX = "manuscript/unified_sections/dirac_reciprocal_pulse_charge_w6_entropy_2243_2247.tex"
 DIRAC_RESUMED_RANGE = frozenset(range(2243, 2248))
+DIRAC_SECOND_TEX = "manuscript/unified_sections/dirac_nyquist_coherent_scar_smooth_w6_reciprocal_2248_2253.tex"
+DIRAC_SECOND_RANGE = frozenset(range(2248, 2254))
 
 
 def winding_w6_anchors(root: Path, previous: str = FRONTIER_TEX, chapter: str = WINDING_W6_TEX) -> set[int]:
@@ -241,6 +243,7 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
     hilbert_eighth_numbers = None
     hilbert_ninth_numbers = None
     dirac_resumed_numbers = None
+    dirac_second_numbers = None
     for cid, row in claims.items():
         if not cid.startswith("BGS-TRACE-") or row["state"] != "proved":
             continue
@@ -376,6 +379,12 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
                 chain = (FRONTIER_TEX,WINDING_W6_TEX,ITINERARY_W6_TEX,CURVATURE_W6_TEX,CHARGE_ENTROPY_TEX,CHARGE_ACTIVATION_TEX,SWITCHING_TEX,RARE_HISTORY_TEX,TURNING_PRESSURE_TEX,RECOVERED_STAGE11_TEX,HILBERT_RESUMED_TEX,HILBERT_THIRD_TEX,HILBERT_FOURTH_TEX,HILBERT_FIFTH_TEX,HILBERT_SIXTH_TEX,HILBERT_SEVENTH_TEX,HILBERT_EIGHTH_TEX,HILBERT_NINTH_TEX,DIRAC_RESUMED_TEX)
                 for previous,chapter in zip(chain,chain[1:]):dirac_resumed_numbers=winding_w6_anchors(ROOT,previous,chapter)
             if DIRAC_RESUMED_TEX not in row['manuscript'] or i not in dirac_resumed_numbers:fail(f'{cid}: new Dirac continuation lacks its own inline manuscript anchor')
+            continue
+        if i in DIRAC_SECOND_RANGE:
+            if dirac_second_numbers is None:
+                chain = (FRONTIER_TEX,WINDING_W6_TEX,ITINERARY_W6_TEX,CURVATURE_W6_TEX,CHARGE_ENTROPY_TEX,CHARGE_ACTIVATION_TEX,SWITCHING_TEX,RARE_HISTORY_TEX,TURNING_PRESSURE_TEX,RECOVERED_STAGE11_TEX,HILBERT_RESUMED_TEX,HILBERT_THIRD_TEX,HILBERT_FOURTH_TEX,HILBERT_FIFTH_TEX,HILBERT_SIXTH_TEX,HILBERT_SEVENTH_TEX,HILBERT_EIGHTH_TEX,HILBERT_NINTH_TEX,DIRAC_RESUMED_TEX,DIRAC_SECOND_TEX)
+                for previous,chapter in zip(chain,chain[1:]):dirac_second_numbers=winding_w6_anchors(ROOT,previous,chapter)
+            if DIRAC_SECOND_TEX not in row['manuscript'] or i not in dirac_second_numbers:fail(f'{cid}: new Dirac second continuation lacks its own inline manuscript anchor')
             continue
         if i >= FRONTIER_START and (FRONTIER_TEX not in row["manuscript"] or i not in numbers):
             fail(f"{cid}: proved recent frontier claim lacks an inline manuscript anchor")

@@ -1,0 +1,31 @@
+Bgs.NativeCriticalJetInducedFinite.heisCocycle (g h : Bgs.NativeCriticalJetInducedFinite.Heis) (a : Int × Int) :
+  Bgs.NativeCriticalJetInducedFinite.weight (Bgs.NativeCriticalJetInducedFinite.mul g h) a =
+    Bgs.NativeCriticalJetInducedFinite.weight g (Bgs.NativeCriticalJetInducedFinite.act h a) +
+      Bgs.NativeCriticalJetInducedFinite.weight h a
+'Bgs.NativeCriticalJetInducedFinite.heisCocycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeCriticalJetInducedFinite.sectionGauge {Q : Type} (s : Q → Int) (a b c : Q) (w₁ w₂ : Int) :
+  w₁ + s b - s c + (w₂ + s a - s b) = w₁ + w₂ + s a - s c
+'Bgs.NativeCriticalJetInducedFinite.sectionGauge' depends on axioms: [propext, Quot.sound]
+Bgs.NativeCriticalJetInducedFinite.markedTransport (rA rB rG : Int) (h : rB = rG + rA) : -rB + rG = -rA
+'Bgs.NativeCriticalJetInducedFinite.markedTransport' depends on axioms: [propext, Quot.sound]
+Bgs.NativeCriticalJetInducedFinite.nonsplitOrder :
+  (Bgs.NativeCriticalJetInducedFinite.mul { x := 1, y := 0, z := 0 } { x := 0, y := 1, z := 0 }).z -
+      (Bgs.NativeCriticalJetInducedFinite.mul { x := 0, y := 1, z := 0 } { x := 1, y := 0, z := 0 }).z =
+    1
+'Bgs.NativeCriticalJetInducedFinite.nonsplitOrder' does not depend on any axioms
+Bgs.NativeCriticalJetInducedFinite.finiteSectionDominates (xs : List Rat) (v : Rat) (hx : ∀ (a : Rat), a ∈ xs → 0 ≤ a)
+  (hv : v ∈ xs) : v ≤ xs.sum
+'Bgs.NativeCriticalJetInducedFinite.finiteSectionDominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativePolylogCrossBlockSpectrumFinite.pairing_overlap (square diagonal offdiag : Rat)
+  (split : square = diagonal + offdiag) : diagonal + 2 * offdiag = 2 * square - diagonal
+'Bgs.NativePolylogCrossBlockSpectrumFinite.pairing_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativePolylogCrossBlockSpectrumFinite.small_ball_floor (tail p : Rat) (h : 3 / 16 ≤ tail)
+  (cs : tail * tail ≤ 3 * p) : 1 / 100 < p
+'Bgs.NativePolylogCrossBlockSpectrumFinite.small_ball_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativePolylogCrossBlockSpectrumFinite.sign_contraction (a b f g x y L C : Rat)
+  (h : f - g ≤ L * (x - y) ∨ f - g ≤ L * (y - x)) (huv : a + b + L * x - L * y ≤ C) (hvu : a + b + L * y - L * x ≤ C) :
+  a + b + f - g ≤ C
+'Bgs.NativePolylogCrossBlockSpectrumFinite.sign_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativePolylogCrossBlockSpectrumFinite.ramp_to_lower (p mass square : Rat) (hp : p ≤ mass) (h : mass ≤ 64 * square) :
+  p ≤ 64 * square
+'Bgs.NativePolylogCrossBlockSpectrumFinite.ramp_to_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,264 @@
+{
+  "baseline": "a0aaeef504b186244062de381b6e85271d707827",
+  "tree": "39a6d4b309ea4beed531f378debdb9f1a517d855",
+  "new_path": "formalization/Bgs/OccupiedCombPrefix.lean",
+  "new_sha256": "4487eee0c9a760024a02af8e18375b7d61678321274d0be6a1a624b3535b78a6",
+  "new_bytes": 12783,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "01e0bba79d6418ac986e42e3a08b83dfaa609ddb6e3abe4e06112e99dc97a940",
+  "required_root_import": "import Bgs.OccupiedCombPrefix",
+  "additional_baseline_sources": {
+    "formalization/Bgs/ActualEndpointPrefixGuard.lean": "fc3da8f58a989e49a617afd647b58675510c403b43923930f3bcff35671a528c"
+  },
+  "claim_entries": {
+    "BGS-TRACE-1848": "03c936194193f4269390f817e746b8f3c34b5492c708e05771d85059a85806e7"
+  },
+  "math_sources": {
+    "mathematics/fixed-map/literal-finite-prefix-and-sharp-comparator-defect.md": "511d57c128d6dc14804ad7bc46de085f6ec8ec28b4d1b658d89a1911469cd5a3"
+  },
+  "refinement_sources": {
+    "mathematics/fixed-map/native_finite_harmonic_prefix_through32.md": "1ac69cf33980fc2eb08fca8e0d0692c39a2c9f7bfbb9764719daa4feb082e1d3"
+  },
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.Analysis.InnerProductSpace.SingularValues": {
+      "source_path": "Mathlib/Analysis/InnerProductSpace/SingularValues.lean",
+      "source_sha256": "ce8193fcd5d226845a71f66b8ca7ad385358916a6e0e688745410ac412ed5c81"
+    },
+    "Mathlib.Tactic.Linarith": {
+      "source_path": "Mathlib/Tactic/Linarith.lean",
+      "source_sha256": "0581fd9f80f34d728ad628e7c1fb5a93d36cb9cb48d469fbc797869e83ebe0a6"
+    },
+    "Mathlib.Tactic.Ring": {
+      "source_path": "Mathlib/Tactic/Ring.lean",
+      "source_sha256": "d3ef5c49ebbd1108ce3f935e5ad95485e143abf02f28c027dba4bb6f3be8196e"
+    },
+    "Mathlib.Tactic.FieldSimp": {
+      "source_path": "Mathlib/Tactic/FieldSimp.lean",
+      "source_sha256": "924a11d74ca2851409f1d78284affbd60c21c9d54ac5bb4fb4676f17cbecb679"
+    }
+  },
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "baseline_project_config": {
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "theorem_statement_sha256": {
+    "abel_identity": "a646f66a6dba017a2e25a637bd5278c8bb43c690e25b2fe2a7128b9f640a7480",
+    "abel_occupancy": "5ef5e6012f0d3f1144ad5452a7081ef6f383878637a18f8c60bf74ee25298082",
+    "reciprocal_shift": "3fcbe33902cee53a16f479a473c96cb729d2739532e4af899d0b81a2ebd8a97f",
+    "reciprocal_shift_mono": "f7bd5e7bedfa358758a5c107bea66a92a02af7f5b8e3a3b7434623f7469b9b1e",
+    "harmonic_occupancy": "7a823b923a2d43271c9b234a43984ce3b70231956eb844defbe0484aa0820a07",
+    "harmonic_occupancy_unshifted": "1fdeaaf786dfd0e785a7865d81c2a81abcd699f3b84eabe9ce55d44da284d358",
+    "hybrid_small": "7ac4b1372cb97b43e78e7615d211954c4ea6f4d4f2f7bdde6047b15f8d393bf6",
+    "hybrid_large": "4d28aff4541ba5fd91013ccec4a853101b63e90ace614220b6c3feaf482b74ba",
+    "hybrid_nonneg": "5a2c96cacb4cdcdf5a8b7815287d5042e08ca899284a089931c0e428751b579e",
+    "hybrid_monotone": "b43ccbe83e9c56f3b74475a84382f5b302b905ce95cd675cec3ed61a5ecd7b94",
+    "hybrid_one_sided": "58d542d081e550603344746cb2930be3c299221819b5945b011dd667687a1e72",
+    "hybrid_lipschitz": "0ae819d6167ee41dbcc49b7f7d8d53207fa2e4e1175f103276a408b9429e3cba",
+    "hybrid_two_legs": "e7d112c5041688f74b8eff5db33a8994dab2d5f93c33530ed06ed76208f170c8",
+    "hybrid_row_from_branches": "b04f9989904323edae101dd0249366a17c5fee0c059771d48ebe801e54113f4c",
+    "ordered_pair_restore": "07e4052c5133be52c196dfdef29862a02162d037cd72ec83facb2d7dbae2347c",
+    "normalized_remainder": "410f1558e8298ce749988f37bc2267ce8cb27c57bd3a9be64c6a9f06aa705e95",
+    "literal_row_constants": "51eb3ceb5474aca51d06dfada88e351f1170aa8eace398f779f35746dd728591",
+    "near_row_budget": "02fdd80d474e0b66fd4702aecaf1325a5b27342d0fc0f675c0075a88f5050210"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.OccupiedCombPrefix.abel_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.abel_occupancy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.reciprocal_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.reciprocal_shift_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.harmonic_occupancy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.harmonic_occupancy_unshifted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.hybrid_small": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.hybrid_large": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.hybrid_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.hybrid_monotone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.hybrid_one_sided": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.hybrid_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.hybrid_two_legs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.hybrid_row_from_branches": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.ordered_pair_restore": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.normalized_remainder": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.literal_row_constants": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.near_row_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "import_axioms": {
+    "Bgs.OccupiedCombPrefix.abel_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.abel_occupancy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.reciprocal_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.reciprocal_shift_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.harmonic_occupancy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.harmonic_occupancy_unshifted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.hybrid_small": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.hybrid_large": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.hybrid_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.hybrid_monotone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.hybrid_one_sided": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.hybrid_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.hybrid_two_legs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.hybrid_row_from_branches": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.ordered_pair_restore": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.normalized_remainder": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.literal_row_constants": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.OccupiedCombPrefix.near_row_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "fresh_post_reset": true,
+  "artifact_sha256": {
+    "occupied-comb.patch": "aadfe0b967a21de52b737f3c6aba43e4b7832bdc17e63b90d81610801817e5ec",
+    "Module.log": "231c589b75d109b828fdaaa9478f4133a5c82cdce122e3c87302ff2811a6ecb4",
+    "ImportCheck.lean": "2a8b730e7966fe2ba43e2283e2cbc488270ef91f622da8b4e1e3a564abba225e",
+    "ImportCheck.log": "c9b6048dafe8ae015bb8bada259926c5030445a193079da2267a4b35ac97e25d",
+    "named_constituents.json": "01a6ef42d32fb542a450af1bc74c439dfc9c43351375e907ea7258c07adbfcd2",
+    "independent_prefix.py": "e8c2ba5392517407252293e331cb2300909b25f19fc1c3317dfd446986a550ba",
+    "independent.log": "6c9a311f65e17547ab7cbf8f4f8e40caef13c4013fb964ad0498b6f3b30254de",
+    "independent-O.log": "6c9a311f65e17547ab7cbf8f4f8e40caef13c4013fb964ad0498b6f3b30254de",
+    "occupied-comb-review.md": "2df4ebe08cde963c17c90800232ef62d7a0a32b54ef2c7b66d08644ca572f0e3",
+    "replay_cycle39.py": "38fe399311159d97d7d94409a39933ebdc3895e1d702d8657771b04464327a38"
+  }
+}

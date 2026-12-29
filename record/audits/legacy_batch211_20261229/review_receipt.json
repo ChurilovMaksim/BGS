@@ -1,0 +1,26 @@
+{
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "base": "9f1ed786f198cc247496252ec7a7293d5bcc2cd5",
+  "date": "2026-12-29",
+  "scope": "Scoped supplemental review; historical unresolved records remain partial.",
+  "claims": [
+    {
+      "id": "BGS-TRACE-307",
+      "registered_state": "proved",
+      "independent_analytic_review": "PARTIAL_PROOF_AUDIT",
+      "audit": "record/audits/legacy_batch211_20261229/trace307/review.md",
+      "finite_replay": "record/audits/legacy_batch211_20261229/trace307/digit_additive_check.py",
+      "lean_constituent": "formalization/Bgs/Trace307FreshSlackFinite.lean",
+      "scope": "Fresh full direct CA-fp core and correction confirmed, historical raw input identity absent; full Arb dense chain and H4 excluded."
+    },
+    {
+      "id": "BGS-TRACE-1866",
+      "registered_state": "verification-pending",
+      "independent_analytic_review": "PARTIAL_NATIVE_HIGH_TAIL_PREMISE_UNPROVED",
+      "audit": "record/audits/legacy_batch211_20261229/trace1866/RECEIPT.md",
+      "finite_replay": "record/audits/legacy_batch211_20261229/trace1866/independent.py",
+      "lean_constituent": null,
+      "scope": "Conditional tail implication and finite native estimates; nonnative hostile comparator excludes inference from trace cap alone. Actual native high-tail premise open, no descendants."
+    }
+  ]
+}

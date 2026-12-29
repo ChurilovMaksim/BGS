@@ -1,0 +1,58 @@
+import Bgs.InverseSecularAlternatingFinite
+import Bgs.OddSecularInverseCoordinatesFinite
+import Bgs.PositiveEdgeLocalizationFinite
+import Bgs.ReversibleReciprocalTransportFinite
+#check Bgs.InverseSecularAlternatingFinite.triangleSurplusIdentity
+#print axioms Bgs.InverseSecularAlternatingFinite.triangleSurplusIdentity
+#check Bgs.InverseSecularAlternatingFinite.triangleSquareCap
+#print axioms Bgs.InverseSecularAlternatingFinite.triangleSquareCap
+#check Bgs.InverseSecularAlternatingFinite.addMassCap
+#print axioms Bgs.InverseSecularAlternatingFinite.addMassCap
+#check Bgs.InverseSecularAlternatingFinite.listCap
+#print axioms Bgs.InverseSecularAlternatingFinite.listCap
+#check Bgs.InverseSecularAlternatingFinite.adjacentSquares
+#print axioms Bgs.InverseSecularAlternatingFinite.adjacentSquares
+#check Bgs.InverseSecularAlternatingFinite.threeCycleIdentity
+#print axioms Bgs.InverseSecularAlternatingFinite.threeCycleIdentity
+#check Bgs.InverseSecularAlternatingFinite.altEvenAppend
+#print axioms Bgs.InverseSecularAlternatingFinite.altEvenAppend
+#check Bgs.InverseSecularAlternatingFinite.oddCycleAdjacentSum
+#print axioms Bgs.InverseSecularAlternatingFinite.oddCycleAdjacentSum
+#check Bgs.InverseSecularAlternatingFinite.independentSquareBudget
+#print axioms Bgs.InverseSecularAlternatingFinite.independentSquareBudget
+#check Bgs.InverseSecularAlternatingFinite.sharpExamples
+#print axioms Bgs.InverseSecularAlternatingFinite.sharpExamples
+#check Bgs.OddSecularInverseCoordinatesFinite.diffProdNonzero
+#print axioms Bgs.OddSecularInverseCoordinatesFinite.diffProdNonzero
+#check Bgs.OddSecularInverseCoordinatesFinite.vandProdNonzero
+#print axioms Bgs.OddSecularInverseCoordinatesFinite.vandProdNonzero
+#check Bgs.OddSecularInverseCoordinatesFinite.sumEvenClusters
+#print axioms Bgs.OddSecularInverseCoordinatesFinite.sumEvenClusters
+#check Bgs.OddSecularInverseCoordinatesFinite.normalizedJacobian
+#print axioms Bgs.OddSecularInverseCoordinatesFinite.normalizedJacobian
+#check Bgs.OddSecularInverseCoordinatesFinite.logJacobian
+#print axioms Bgs.OddSecularInverseCoordinatesFinite.logJacobian
+#check Bgs.OddSecularInverseCoordinatesFinite.edgeProduct
+#print axioms Bgs.OddSecularInverseCoordinatesFinite.edgeProduct
+#check Bgs.OddSecularInverseCoordinatesFinite.bridgeScale
+#print axioms Bgs.OddSecularInverseCoordinatesFinite.bridgeScale
+#check Bgs.PositiveEdgeLocalizationFinite.incidentEdgeLarge
+#print axioms Bgs.PositiveEdgeLocalizationFinite.incidentEdgeLarge
+#check Bgs.PositiveEdgeLocalizationFinite.adjacentAmplitude
+#print axioms Bgs.PositiveEdgeLocalizationFinite.adjacentAmplitude
+#check Bgs.PositiveEdgeLocalizationFinite.halfBandUpper
+#print axioms Bgs.PositiveEdgeLocalizationFinite.halfBandUpper
+#check Bgs.PositiveEdgeLocalizationFinite.halfBandLower
+#print axioms Bgs.PositiveEdgeLocalizationFinite.halfBandLower
+#check Bgs.PositiveEdgeLocalizationFinite.integratedTailFactor
+#print axioms Bgs.PositiveEdgeLocalizationFinite.integratedTailFactor
+#check Bgs.ReversibleReciprocalTransportFinite.marginalRemainder
+#print axioms Bgs.ReversibleReciprocalTransportFinite.marginalRemainder
+#check Bgs.ReversibleReciprocalTransportFinite.mutualChoiceSquareBudget
+#print axioms Bgs.ReversibleReciprocalTransportFinite.mutualChoiceSquareBudget
+#check Bgs.ReversibleReciprocalTransportFinite.matchingCoefficient
+#print axioms Bgs.ReversibleReciprocalTransportFinite.matchingCoefficient
+#check Bgs.ReversibleReciprocalTransportFinite.twoThirdsJump
+#print axioms Bgs.ReversibleReciprocalTransportFinite.twoThirdsJump
+#check Bgs.ReversibleReciprocalTransportFinite.sharpTripleJump
+#print axioms Bgs.ReversibleReciprocalTransportFinite.sharpTripleJump

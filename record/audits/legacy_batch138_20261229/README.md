@@ -1,0 +1,2 @@
+# Legacy review candidate
+Run python independent.py and python -O independent.py (SymPy required); logs should match. From repo root run registered original scripts listed in source-scope-hashes.json with OPENBLAS_NUM_THREADS=1 and OMP_NUM_THREADS=1, ordinary Python. Compile copied lean modules with pinned Lean 4.33.1 and check LEAN_PATH=$PWD lean ImportCheck.lean from lean/. Verify SHA256SUMS before integration. Original handoff hashes are tracked archival paths, not live source names; both are recorded. All scientific conclusions scoped; no native full BGS solution. 

@@ -1,9 +1,9 @@
-# Conditional linear factorial and signed canonical stability at the full native iid phase logarithmic window
+# Conditional linear factorial and signed canonical stability at the full native independent-phase logarithmic window
 
 **Registry:** BGS-TRACE-1995. Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-**Short quantitative companion.** Use the exact actual independent bounded mean-zero generator-phase family of [native independent generator phase all order log transport](https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_independent_generator_phase_all_order_log_transport.md) (frozen SHA75b07093…), with \(\epsilon_N=b_N/N\), \(L_N=\lfloor c\log N\rfloor\), and put
+**Short quantitative companion.** Use the exact actual independent bounded mean-zero generator-phase family of [native independent generator phase all order log transport](https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_independent_generator_phase_all_order_log_transport.md) (TRACE1987; original archival SHA-256 prefix `75b07093`), with \(\epsilon_N=b_N/N\), \(L_N=\lfloor c\log N\rfloor\), and put
 \[
         R_N=b_N/\sqrt{L_N}+b_N^2L_N/N .
 \]
@@ -12,13 +12,13 @@ For every fixed order k≥2, assume the original literal or the random phase-per
              \boxed{\mathbb E|\mathcal M_{k,N}(V;f)-
                             \mathcal M_{k,N}(U;f)|\le C_{f,p,k}R_N.}\tag{1}
 \]
-Moreover the maintained literal weighted signed canonical pair statistic (or the fixed compact Heisenberg-band weights of the sharp linear canonical theorem) satisfies under any fixed \(p>2\)
+Moreover the maintained literal weighted signed canonical pair statistic (or the fixed compact Heisenberg-band weights of the sharp linear canonical theorem, taken in their continuous representatives with the stated measure-valued second derivative bounds) satisfies under any fixed \(p>2\)
 \[
                     \boxed{\mathbb E|V_N(V)-V_N(U)|\le C_{w,p}R_N.}\tag{2}
 \]
 The random source need not be independent of the matching. The common scalar shift is removed by rotating the uniform origin and changes a fixed-bin moment by at most a constant factor. In particular these conditional rates hold on the entire \(b_N=o(\sqrt{\log N})\) window, not only an order-dependent subwindow from RMS/max interpolation. They do not prove the occupancy assumption or evaluate either endpoint.
 
-**Proof.** Choose fixed \(s\ge (k-1)(p-1)/(p-k)>k-1\) (s≥1), or s≥k−1 for a uniform cap. The actual all-order phase matching has \(\bar e_s=(\mathbb E N^{-1}\sum_i|\delta_i|^s)^{1/s}\le C_s R_N\) on this same logarithmic window. Take the measurable minimum-cost matching at this one chosen s with common scalar first removed. The linear-rate theorem [sharp linear factorial and canonical transport rates](https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/sharp_linear_factorial_and_canonical_transport_rates.md) exact dbf4ab02… is not simply used with a samplewise random source constant. Instead apply its deterministic derivation on the joint probability of noise and normalized bins/labels/origin. Source \(L^p\) bound is exactly the assumed \(\mathbb E M_p\); the bad transport energy mean is \(\bar e_s^s\). The pointwise near/far bad-arrival estimate (5) of the sharp hierarchy and its product-measure Hölder summation give \(\|B\|_k^k\le C\bar e_s^{k-1}\) at either endpoint, because its exponent is at least k−1. Also \(\|B\|_1\le C\bar e_s^s\), and \(\|G\|_p\le C\) for the good local counts (fixed-radius source convolution). These norms are joint over noise and origin, or over noise and bins for the canonical proof. Then exactly as the linear-rate theorem, interpolate with \(q=p/(p-k+1)\) and weight \(1-k/p\) on L1 to obtain
+**Proof.** Choose fixed \(s\ge (k-1)(p-1)/(p-k)>k-1\) (s≥1), or s≥k−1 for a uniform cap. The actual all-order phase matching has \(\bar e_s=(\mathbb E N^{-1}\sum_i|\delta_i|^s)^{1/s}\le C_s R_N\) on this same logarithmic window. Take the measurable minimum-cost matching at this one chosen s with common scalar first removed. The linear-rate theorem [sharp linear factorial and canonical transport rates](https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/sharp_linear_factorial_and_canonical_transport_rates.md) (TRACE1984; original archival SHA-256 prefix `dbf4ab02`) is not simply used with a samplewise random source constant. Instead apply its deterministic derivation on the joint probability of noise and normalized bins/labels/origin. Source \(L^p\) bound is exactly the assumed \(\mathbb E M_p\); the bad transport energy mean is \(\bar e_s^s\). The pointwise near/far bad-arrival estimate (5) of the sharp hierarchy and its product-measure Hölder summation give \(\|B\|_k^k\le C\bar e_s^{k-1}\) at either endpoint, because its exponent is at least k−1. Also \(\|B\|_1\le C\bar e_s^s\), and \(\|G\|_p\le C\) for the good local counts (fixed-radius source convolution). These norms are joint over noise and origin, or over noise and bins for the canonical proof. Then exactly as the linear-rate theorem, interpolate with \(q=p/(p-k+1)\) and weight \(1-k/p\) on L1 to obtain
 \[
        \|B\|_q\le C\bar e_s^{s(1-k/p)+(k-1)/p}
                                  \le C\bar e_s^{k-1}.              \tag{3}

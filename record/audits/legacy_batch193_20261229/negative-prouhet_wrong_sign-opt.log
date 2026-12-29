@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle61/negative.py", line 17, in <module>
+    r=3;sg=[(-1)**(r-u.bit_count()) for u in range(8)];sg[0]*=-1;ck(sum(sg)==0)
+                                                                 ^^^^^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle61/negative.py", line 5, in ck
+    if not v:raise ArithmeticError('adverse mutant rejected: '+sys.argv[1])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: adverse mutant rejected: prouhet_wrong_sign

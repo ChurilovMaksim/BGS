@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2184 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2247.**
-Доказано в заявленном объёме: 2113; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2190 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2253.**
+Доказано в заявленном объёме: 2119; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,12 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2253](mathematics/fixed-map/registration_trace_2253.md) | Multipole reciprocal CUE boundary classification, sharp typical scale and necessary energy divergence for any weak Sine₂ spectrum | proved |
+| [BGS-TRACE-2252](mathematics/fixed-map/registration_trace_2252.md) | True native W6 multivariate sharp local large deviations, microcanonical Brownian bridge and polynomial radial resolution | proved |
+| [BGS-TRACE-2251](mathematics/fixed-map/registration_trace_2251.md) | Gaussian ordered spectral transport over the complete infinite-dimensional smooth perturbation ball of the literal spectrum | proved |
+| [BGS-TRACE-2250](mathematics/fixed-map/registration_trace_2250.md) | Absolute entropy-scar excision from the genuine canonical and factorial tests; common-origin local weak law stability | proved |
+| [BGS-TRACE-2249](mathematics/fixed-map/registration_trace_2249.md) | Uniform forward hyperbolic coherent dispersion and all-order one-sided Planck graph deletion in the actual spectrum | proved |
+| [BGS-TRACE-2248](mathematics/fixed-map/registration_trace_2248.md) | Sharp linear and nonlinear Nyquist frontiers and inverse rigidity for the complete unmarked canonical trace | proved |
 | [BGS-TRACE-2247](mathematics/fixed-map/registration_trace_2247.md) | Rank-sensitive mixed quantum entropy and level-two scarcity of exceptional actual quantum states | proved |
 | [BGS-TRACE-2246](mathematics/fixed-map/registration_trace_2246.md) | Sharp radial moderate tails at Planck angular resolution for genuine native W6 coefficients | proved |
 | [BGS-TRACE-2245](mathematics/fixed-map/registration_trace_2245.md) | Exact native algebraic charge-measurement rank, inverse secular pinning and explicit cubic 41-adic rank floor | proved |
@@ -138,12 +144,6 @@ $$
 | [BGS-TRACE-2240](mathematics/fixed-map/registration_trace_2240.md) | Uniform complex long-trace waveform excludes isolated Dirichlet sites and forces a positive-jump shape for true band-fluctuation limits | proved |
 | [BGS-TRACE-2239](mathematics/fixed-map/registration_trace_2239.md) | A single microscopic maximal-occupancy criterion for one complete band fluctuation and its two-sided variance scale | proved |
 | [BGS-TRACE-2238](mathematics/fixed-map/registration_trace_2238.md) | Arbitrary-multiplicity confluent eigenvalue sampling at every nonzero algebraic native pin | proved |
-| [BGS-TRACE-2237](mathematics/fixed-map/registration_trace_2237.md) | Dependent integer-polynomial powers of the literal spectrum have a complete local Poisson branch law, with common-origin splitting | proved |
-| [BGS-TRACE-2236](mathematics/fixed-map/registration_trace_2236.md) | Exact full spark of the native eigenvalue array on every finite integer clock set and every spectral subset | proved |
-| [BGS-TRACE-2235](mathematics/fixed-map/registration_trace_2235.md) | Full classical level-two orbit-measure deviations persist after microscopic phase and true-modulus selection of genuine native W6 coefficients | proved |
-| [BGS-TRACE-2234](mathematics/fixed-map/registration_trace_2234.md) | One native probe on a complete Heisenberg band: exact Haar variance, all limit laws, Gaussian criterion and sharp passive square-root tooth | proved |
-| [BGS-TRACE-2233](mathematics/fixed-map/registration_trace_2233.md) | Near-half-entropy top-Weyl uncertainty at true Heisenberg and later clocks with a labelled Choi register | proved |
-| [BGS-TRACE-2232](mathematics/fixed-map/registration_trace_2232.md) | Deterministic forward physical polarizations disperse, with sparse coherent spectral readouts | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

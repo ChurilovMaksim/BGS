@@ -1,0 +1,98 @@
+Bgs.StaticMaskPoleConstituents.endpoint_column_slice.{u_1} {I : Type u_1} [Fintype I] (u : I → I → ℂ) (x : I → ℂ)
+  (i j : I) : ∑ a, u i a * star (u j a) * x a = ∑ a, star (u j a) * (u i a * x a)
+'Bgs.StaticMaskPoleConstituents.endpoint_column_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticMaskPoleConstituents.endpoint_slice_energy.{u_1} {I : Type u_1} [Fintype I] (u x : I → ℂ) (p : ℝ)
+  (hp : ∀ (i : I), ‖u i‖ ^ 2 ≤ p) : ∑ i, ‖u i * x i‖ ^ 2 ≤ p * ∑ i, ‖x i‖ ^ 2
+'Bgs.StaticMaskPoleConstituents.endpoint_slice_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticMaskPoleConstituents.orthogonal_fibre_loss.{u_1} {I : Type u_1} [Fintype I] (a b : I → ℝ) (p : ℝ)
+  (h : ∀ (i : I), a i ^ 2 ≤ p * b i ^ 2) : ∑ i, a i ^ 2 ≤ p * ∑ i, b i ^ 2
+'Bgs.StaticMaskPoleConstituents.orthogonal_fibre_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticMaskPoleConstituents.slice_resolvent_bound.{u_1} {R : Type u_1} [NormedRing R] (C A B : R) (s M : ℝ)
+  (hs : 0 ≤ s) (_hM : 0 ≤ M) (hC : ‖C‖ ≤ s) (hA : ‖A‖ ≤ M) (hB : ‖B‖ ≤ 1) : ‖C * A * B‖ ≤ s * M
+'Bgs.StaticMaskPoleConstituents.slice_resolvent_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticMaskPoleConstituents.orthogonal_energy.{u_1, u_2} {I : Type u_1} {E : Type u_2} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] (s : Finset I) (v : I → E) (hv : ∀ i ∈ s, ∀ j ∈ s, i ≠ j → inner ℂ (v i) (v j) = 0) :
+  ‖∑ i ∈ s, v i‖ ^ 2 = ∑ i ∈ s, ‖v i‖ ^ 2
+'Bgs.StaticMaskPoleConstituents.orthogonal_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticMaskPoleConstituents.orthogonal_slice_transfer.{u_1, u_2} {I : Type u_1} {E : Type u_2} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] (s : Finset I) (v w : I → E) (p : ℝ) (hv : ∀ i ∈ s, ∀ j ∈ s, i ≠ j → inner ℂ (v i) (v j) = 0)
+  (hw : ∀ i ∈ s, ∀ j ∈ s, i ≠ j → inner ℂ (w i) (w j) = 0) (h : ∀ i ∈ s, ‖w i‖ ^ 2 ≤ p * ‖v i‖ ^ 2) :
+  ‖∑ i ∈ s, w i‖ ^ 2 ≤ p * ‖∑ i ∈ s, v i‖ ^ 2
+'Bgs.StaticMaskPoleConstituents.orthogonal_slice_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticMaskPoleConstituents.entry_mask_resolution.{u_1, u_2} {I : Type u_1} {J : Type u_2} (A : Matrix I J ℂ)
+  (p : I → J → Bool) :
+  ((Matrix.of fun i j => if p i j = true then A i j else 0) + Matrix.of fun i j => if p i j = true then 0 else A i j) =
+    A
+'Bgs.StaticMaskPoleConstituents.entry_mask_resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticMaskPoleConstituents.partition_mask_multiplication.{u_1} {I : Type u_1} [Fintype I] (A B : Matrix I I ℂ)
+  (p q : I → I → Bool) (i k : I) :
+  ((Matrix.of fun i j => if p i j = true then A i j else 0) * Matrix.of fun j k => if q j k = true then B j k else 0) i
+      k =
+    ∑ j, if (p i j && q j k) = true then A i j * B j k else 0
+'Bgs.StaticMaskPoleConstituents.partition_mask_multiplication' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.StaticMaskPoleConstituents.bitWeight_nonneg (δ : ℝ) (hδ : 0 ≤ δ) (bs : List Bool) :
+  0 ≤ Bgs.StaticMaskPoleConstituents.bitWeight δ bs
+'Bgs.StaticMaskPoleConstituents.bitWeight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticMaskPoleConstituents.bitProduct_bound.{u_1} {R : Type u_1} [NormedRing R] [NormOneClass R] (B C : R) (δ : ℝ)
+  (hδ : 0 ≤ δ) (hB : ‖B‖ ≤ δ) (hC : ‖C‖ ≤ 1 + δ) (bs : List Bool) :
+  ‖Bgs.StaticMaskPoleConstituents.bitProduct B C bs‖ ≤ Bgs.StaticMaskPoleConstituents.bitWeight δ bs
+'Bgs.StaticMaskPoleConstituents.bitProduct_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticMaskPoleConstituents.bitWeight_count (δ : ℝ) (bs : List Bool) :
+  Bgs.StaticMaskPoleConstituents.bitWeight δ bs = δ ^ List.count true bs * (1 + δ) ^ List.count false bs
+'Bgs.StaticMaskPoleConstituents.bitWeight_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticMaskPoleConstituents.complementary_window_excess (η : ℝ) (hη : 0 ≤ η) (n : ℕ) :
+  (1 + 2 * η) ^ (n + 1) - (1 + η) ^ (n + 1) ≤ ↑(n + 1) * η * (1 + 2 * η) ^ n
+'Bgs.StaticMaskPoleConstituents.complementary_window_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticMaskPoleConstituents.destination_mark_trace.{u_1} {I : Type u_1} [Fintype I] (Q : Matrix I I ℂ) (f : I → ℂ) :
+  (Matrix.of fun i j => f i * Q i j).trace = ∑ i, f i * Q i i
+'Bgs.StaticMaskPoleConstituents.destination_mark_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticMaskPoleConstituents.adjacent_mark_trace.{u_1} {I : Type u_1} [Fintype I] (A B : Matrix I I ℂ) (f g : I → ℂ) :
+  ((Matrix.of fun i j => f i * A i j) * Matrix.of fun j k => g j * B j k).trace = ∑ i, ∑ j, f i * g j * A i j * B j i
+'Bgs.StaticMaskPoleConstituents.adjacent_mark_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticMaskPoleConstituents.exact_transpose_weight (a : ℂ) : a * star a = ↑(‖a‖ ^ 2)
+'Bgs.StaticMaskPoleConstituents.exact_transpose_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticMaskPoleConstituents.rare_indicator_weight.{u_1} {I : Type u_1} (s : Finset I) (p f : I → ℝ) (δ : ℝ)
+  (hp : ∀ i ∈ s, 0 ≤ p i) (hf : ∀ i ∈ s, f i ^ 2 ≤ δ) : ∑ i ∈ s, p i * f i ^ 2 ≤ δ * ∑ i ∈ s, p i
+'Bgs.StaticMaskPoleConstituents.rare_indicator_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticMaskPoleConstituents.adjacent_rare_union.{u_1} {I : Type u_1} (s : Finset I) (p : I → ℝ) (δ : ℝ)
+  (h : ∀ i ∈ s, p i ≤ δ) : ∑ i ∈ s, p i ≤ ↑s.card * δ
+'Bgs.StaticMaskPoleConstituents.adjacent_rare_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticMaskPoleConstituents.unit_vector_real_loss (a : ℂ) (loss : ℝ) (ha : a.im = 0) (h : loss = 2 - 2 * a.re) :
+  1 - a = ↑(loss / 2)
+'Bgs.StaticMaskPoleConstituents.unit_vector_real_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticMaskPoleConstituents.inverse_difference_identity.{u_1} {R : Type u_1} [Ring R] (A B X Y : R) (hAX : X * A = 1)
+  (hBY : B * Y = 1) : X - Y = X * (B - A) * Y
+'Bgs.StaticMaskPoleConstituents.inverse_difference_identity' does not depend on any axioms
+Bgs.StaticMaskPoleConstituents.coupled_inverse_difference.{u_1} {R : Type u_1} [NormedRing R] (A B X Y b c : R)
+  (M e u v : ℝ) (hAX : X * A = 1) (hBY : B * Y = 1) (hX : ‖X‖ ≤ M) (hY : ‖Y‖ ≤ M) (hD : ‖B - A‖ ≤ e) (hb : ‖b‖ ≤ u)
+  (hc : ‖c‖ ≤ v) : ‖c * (X - Y) * b‖ ≤ v * M * e * M * u
+'Bgs.StaticMaskPoleConstituents.coupled_inverse_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticMaskPoleConstituents.pole_shift_exact (a a' q q' lam lam' : ℂ) (h : lam = a + q) (h' : lam' = a' + q') :
+  lam' - lam = a' - a + (q' - q)
+'Bgs.StaticMaskPoleConstituents.pole_shift_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticMaskPoleConstituents.pole_shift_bound (a a' q q' lam lam' s : ℂ) (e1 e2 : ℝ) (h : lam = a + q)
+  (h' : lam' = a' + q') (h1 : ‖a' - a - s‖ ≤ e1) (h2 : ‖q' - q‖ ≤ e2) : ‖lam' - lam - s‖ ≤ e1 + e2
+'Bgs.StaticMaskPoleConstituents.pole_shift_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticMaskPoleConstituents.complete_bit_expansion.{u_1} {R : Type u_1} [Ring R] (B C : R) (n : ℕ) :
+  (List.map (Bgs.StaticMaskPoleConstituents.bitProduct B C) (Bgs.StaticMaskPoleConstituents.allBits n)).sum =
+    (C + B) ^ n
+'Bgs.StaticMaskPoleConstituents.complete_bit_expansion' depends on axioms: [propext, Quot.sound]
+Bgs.StaticMaskPoleConstituents.two_rare_marks (z w : ℂ) (a b : Bool) :
+  ((if a = true then z else 1) * if b = true then w else 1) - 1 =
+    ((if a = true then z - 1 else 0) + if b = true then w - 1 else 0) + if (a && b) = true then (z - 1) * (w - 1) else 0
+'Bgs.StaticMaskPoleConstituents.two_rare_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticMaskPoleConstituents.marked_scalar_two_type.{u_1} {I : Type u_1} (s : Finset I) (p : I → ℂ) (a b : I → Bool)
+  (z w : ℂ) :
+  ∑ i ∈ s, p i * (((if a i = true then z else 1) * if b i = true then w else 1) - 1) =
+    (((z - 1) * ∑ i ∈ s, if a i = true then p i else 0) + (w - 1) * ∑ i ∈ s, if b i = true then p i else 0) +
+      (z - 1) * (w - 1) * ∑ i ∈ s, if (a i && b i) = true then p i else 0
+'Bgs.StaticMaskPoleConstituents.marked_scalar_two_type' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticMaskPoleConstituents.actual_unit_vector_loss.{u_1} {E : Type u_1} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] (x y : E) (hx : ‖x‖ = 1) (hy : ‖y‖ = 1) : 1 - (inner ℂ x y).re = ‖x - y‖ ^ 2 / 2
+'Bgs.StaticMaskPoleConstituents.actual_unit_vector_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticMaskPoleConstituents.near_one_power (x ε : ℝ) (hx : 0 ≤ x) (h1 : x ≤ 1) (he : 1 - ε ≤ x) (n : ℕ) :
+  1 - ↑n * ε ≤ x ^ n
+'Bgs.StaticMaskPoleConstituents.near_one_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0

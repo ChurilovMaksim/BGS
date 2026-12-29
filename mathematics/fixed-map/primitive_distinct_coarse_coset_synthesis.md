@@ -3,7 +3,7 @@
 **Companion to BGS-TRACE-1900.** Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-Companion synthesis of the fifth-wave raw distinct-orbit and quotient-coset cancellations (the precise inputs are the two preceding mathematical notes, not an independence approximation). Fix the literal native map at odd \(N=41^n\), its unchanged W6 primitive root amplitudes, fixed macroscopic band, and the same fixed no-zero-column scalar integer matrix \(C_0\) of size \(r\times s\) with two disjoint unimodular bases \(B_1,B_2\). Put \(q=s-2r\) and use the exact clock rule and threshold of the quotient-coset theorem,
+Companion synthesis of the raw distinct-orbit and quotient-coset cancellations (the precise inputs are the two preceding mathematical notes, not an independence approximation). Fix the literal native map at odd \(N=41^n\), its unchanged W6 primitive root amplitudes, fixed macroscopic band, and the same fixed no-zero-column scalar integer matrix \(C_0\) of size \(r\times s\) with two disjoint unimodular bases \(B_1,B_2\). Put \(q=s-2r\) and use the exact clock rule and threshold of the quotient-coset theorem,
 \[
  \delta=\frac{a_0(H-\kappa)}{4H(s-1)(q+1)},\qquad
  I=\{j:\gcd(m_j,m_u)<\delta N\ \forall u\ne j\}.

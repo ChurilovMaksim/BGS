@@ -1,0 +1,368 @@
+{
+  "baseline": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "tree": "0224b03e0be658419f014e82a280ef29c4c21b38",
+  "new_path": "formalization/Bgs/CollectiveChargeGapConstituents.lean",
+  "new_sha256": "2375a0492f4d7e36db0204691b424322ba6818d332350b5bab3f146f4e1f0187",
+  "new_bytes": 12871,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "4827215af4eed2651e933b3a4253cbfab95fec5226ac94a50aa611bb12465fc3",
+  "required_root_import": "import Bgs.CollectiveChargeGapConstituents",
+  "additional_baseline_sources": {
+    "formalization/Bgs/NativeCollectiveAllFixedOrderLogarithmicGapFinite.lean": "2913575eb99ee2fe0c04451fc6ea06db1178645a0c14647b55f23b33d35073de",
+    "formalization/Bgs/NativeCollectiveAllFixedOrderPairSupportFinite.lean": "029c5824320158736bf92fda79c4daea6d3b8cd0fa3c03e8510cb65dd9fcb2d3",
+    "formalization/Bgs/NativeCollectiveTotalHopLogarithmicDriftFinite.lean": "5509ab57b9ca257d30132e6ca97faa461e25871c8095209445a968e90a698231",
+    "formalization/Bgs/NativeCollectiveTotalHopPairSupportFinite.lean": "20c23093746c6eb86d604c2dff9e9d078ecf6bc814c0c5e04dfce16f99c5f1c7",
+    "formalization/Bgs/NativeInvariantPairDecompositionFinite.lean": "56e5864f9fa07dd3fca2726a27f3178acd65ac4de51273ac131856cfdae53ebf",
+    "formalization/Bgs/StaticChronologicalTransposeFoldFinite.lean": "dacd5507af7b5aafdbddf95cf301216b5707149d635615cffc17bfe2c0b62041",
+    "mathematics/fixed-map/native_collective_total_hop_semiclassical_pair_support.md": "d14f64f0cd4fd51b43fd2dcb1c028cb9ea5c33faffae06db8883318f86ef510a",
+    "mathematics/fixed-map/native_invariant_pair_decomposition_charge_variance.md": "2b158da1cf0ba7b51a302b7ca1b6a85e385d1c978b59ebb95f96df9adf22db9b"
+  },
+  "claim_entries": {
+    "BGS-TRACE-1929": "f47881992e14b5988c3b246301aa1bdcf895ddfcfc4d24e070075e17611a5276",
+    "BGS-TRACE-1930": "a4b51c3e9addee6cf524fda6a0151ef07f8e3983e04589048b97d22d85c0404d",
+    "BGS-TRACE-1931": "a5a5c1118f89e19ed79cc93acd6e514942b390ef25b0a5bffcfcebe2b13eb9b6",
+    "BGS-TRACE-1932": "6496f511ca67b33e71a67cdbc3c4705919f74597d844fc68952eb5842221f7f6"
+  },
+  "math_sources": {
+    "mathematics/fixed-map/native_collective_all_fixed_order_pair_support.md": "591da419d68e0391cab7c0bd3e19ffe454c5c64ae27fda294e30043aa1bb2e9a",
+    "mathematics/fixed-map/native_static_chronological_transpose_fold.md": "f3302431493c76d7c09149199747566feffcd4a38b3fe93fca46405a1624569b",
+    "mathematics/fixed-map/native_collective_total_hop_logarithmic_distance_drift.md": "3ef26e4811e385808368d530266466dc6ea20002a7716efca5584917592af905",
+    "mathematics/fixed-map/native_collective_all_fixed_order_logarithmic_gap_and_balanced_design.md": "1fb6265aad05967f75b906badbd6d79e4a376d93c87ca5596a3fc7a284f0e1e7"
+  },
+  "reviewed_current_sources": {
+    "mathematics/fixed-map/native_collective_all_fixed_order_pair_support.md": "938b6cc57c36efc363e1c84446086f2f6881185bab3c2d72497ddf10d57deb63",
+    "mathematics/fixed-map/native_collective_total_hop_semiclassical_pair_support.md": "487c352032288e6c3f848de79d9d1e268ef557240b73517ad9bd9c14dd701ffa",
+    "mathematics/fixed-map/native_invariant_pair_decomposition_charge_variance.md": "5b3211fbee2b4175d4dbc0e076fb3741b47744b9abcf4cf443edf010bf90077c",
+    "mathematics/fixed-map/native_static_chronological_transpose_fold.md": "7a1f4e34bf9f3a460d1b8bf842a434749749af83531cded21bbebd25bcfed9a9",
+    "mathematics/fixed-map/native_collective_total_hop_logarithmic_distance_drift.md": "4af3ee302a63c6d3dbe16f1857c42294cc16ba4baeeafec4604e61f8a078b182",
+    "mathematics/fixed-map/native_collective_all_fixed_order_logarithmic_gap_and_balanced_design.md": "610691ec83dc98bb2270a8c1d9a812ca9500813f998af49e342116ae17bb0af5"
+  },
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.Analysis.InnerProductSpace.SingularValues": {
+      "source_path": "Mathlib/Analysis/InnerProductSpace/SingularValues.lean",
+      "source_sha256": "ce8193fcd5d226845a71f66b8ca7ad385358916a6e0e688745410ac412ed5c81"
+    },
+    "Mathlib.Analysis.MeanInequalities": {
+      "source_path": "Mathlib/Analysis/MeanInequalities.lean",
+      "source_sha256": "aea57be3b9fba6441497656bbdf98633ab43b41ccbc6a45bde71c5d3e1e9fcdc"
+    },
+    "Mathlib.Analysis.Complex.Exponential": {
+      "source_path": "Mathlib/Analysis/Complex/Exponential.lean",
+      "source_sha256": "78ca88512755a04b7346806b8e74fb3930bf14c0ec289107694a33c1947b7821"
+    },
+    "Mathlib.Data.ZMod.Basic": {
+      "source_path": "Mathlib/Data/ZMod/Basic.lean",
+      "source_sha256": "c910cf5089e3f961c495763c0a6c9609bcb8033f500faa1e7e4f0666f7eb5f99"
+    },
+    "Mathlib.Data.Fintype.Perm": {
+      "source_path": "Mathlib/Data/Fintype/Perm.lean",
+      "source_sha256": "e8756bd3968e86cfcd80327198dbd8ef239ec320ade1db544663b0b09cdfe611"
+    },
+    "Mathlib.Data.Fin.Tuple.Basic": {
+      "source_path": "Mathlib/Data/Fin/Tuple/Basic.lean",
+      "source_sha256": "c9a91f26403ddab92eb0599176545bc834f6b1e242e420875c3401bbdd9db0b7"
+    },
+    "Mathlib.LinearAlgebra.LinearIndependent.Defs": {
+      "source_path": "Mathlib/LinearAlgebra/LinearIndependent/Defs.lean",
+      "source_sha256": "a52ccf21d86a16e690674f4a978da5a2a531f602c659d661c7d21586bb9994d1"
+    },
+    "Mathlib.LinearAlgebra.Matrix.Block": {
+      "source_path": "Mathlib/LinearAlgebra/Matrix/Block.lean",
+      "source_sha256": "67732b3a0aecc12968edfc5333d5da4d723f8888541427a6d833f57301599ae3"
+    },
+    "Mathlib.Tactic.Linarith": {
+      "source_path": "Mathlib/Tactic/Linarith.lean",
+      "source_sha256": "0581fd9f80f34d728ad628e7c1fb5a93d36cb9cb48d469fbc797869e83ebe0a6"
+    },
+    "Mathlib.Tactic.Ring": {
+      "source_path": "Mathlib/Tactic/Ring.lean",
+      "source_sha256": "d3ef5c49ebbd1108ce3f935e5ad95485e143abf02f28c027dba4bb6f3be8196e"
+    }
+  },
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "baseline_project_config": {
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "theorem_statement_sha256": {
+    "class_indicator_resolution": "e5b19ed5c433a6df05b792caa72f7c3946dfbb8709fa35a09f2e73140b4db689",
+    "covariance_class_energy": "9df0e680f760ea5825d88f733cb1b521c61b03b00aa3748fca3863a56a7bab7e",
+    "zero_class_energy": "4243f84666c90db37a2139e23667344fda783cee1e720a3445a3654ab53ac7d7",
+    "class_charge_variance": "7222d9fdf1e2c897aeccb30d30dd58ac961c03581ce9f73ec005d5f68469271e",
+    "charge_count_equivalence": "d4da480e0e821b5ee4a6737ed75b077ffdc8061e9cfcfff797ae2010bde4ccce",
+    "cyclic_commutation_shift": "3357f5c133f05062ec3719754fa42175cc5a527709c95526babb54a14cfc1db7",
+    "complex_seam_column_bound": "6fd2d58059e0046e3d768796509d4551d9c151c13651dfb4b29f05362e2bced1",
+    "bounded_trace": "ba0b584eb3708a8a82c810dcd5bb18837edacd47271a6d4ea37d2a457f8a2a83",
+    "degree_two_cycle_cap": "fae06f34b1ef6679488c88bf0f3d89855d907ded3c491a9002adcb6220bbbe81",
+    "fewer_cycle_suppression": "8345236ce695ef09ba9faf7295b6c916bc9637f21d3aa3c97d2b4399b20ea3d4",
+    "expectation_difference": "fe97e5917b1bfeaa36ced7881b3e9019e13469f23526903e59e073eea2fd5522",
+    "two_step_even_decay": "63b8162cd82011d1c863854da6733c879eb6560888a8927d4bd23ab01c8dac63",
+    "two_step_odd_decay": "bc277956ce03855989564493d4f55fccba242788d2237f01a24688f6f23d814f",
+    "contraction_power_exp": "ecbcdd08276e15b9030ee5cb033afb7f1df0970bfb3c0305f5f905199d1ad86a",
+    "paired_gap_exp": "9822ab08aeaff33192de33873d67f175eb440cb4df0837565504cf5254a47699",
+    "abs_overlap_energy": "58c4500cc176a46a308460041b9f929bb4045c5bc2f1228402a4cd055fe2861f",
+    "weighted_energy_row": "6c3c468ba51ac89966f57da75d008e3c91e16911dd75143ac7363ec7b070a836",
+    "weighted_energy_column": "180d5e2905f9cee75743c5293c72089f33474b30de03e374db45613f1aeb11da",
+    "real_overlap_energy_identity": "25464a7b4507a1482c806a65c9a188965904dd97ccc9ffd1f4a82019232b191d",
+    "independent_coordinate_witness": "54d7f1966d89485d946e9ab26077add1ee687595fda337cf31f80d2dbc5cf8c3",
+    "permutation_label_injective": "76201ba84f6bbc8d6041e2bb7ebedb63a403cc3c766530492bdc5e8cc0f797d1",
+    "distinct_label_permutation_independence": "9e02c159b0ee28b9940e235b6605bd6a6b25aa9e9521b8b68484ddca2c869006",
+    "permutation_matrix_independence": "729b2ef7c0b40cc9c8ef79b8214462be6a6fa027c66c7b7aace2df531bfcd74b",
+    "charge_fibre_card": "5e14c32869d38fa1989b83299423111139f1464aee8b62990617dc35f87fac28"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.CollectiveChargeGapConstituents.class_indicator_resolution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.covariance_class_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.zero_class_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.class_charge_variance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.charge_count_equivalence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.cyclic_commutation_shift": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.complex_seam_column_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.bounded_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.degree_two_cycle_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.fewer_cycle_suppression": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.expectation_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.two_step_even_decay": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.two_step_odd_decay": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.contraction_power_exp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.paired_gap_exp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.abs_overlap_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.weighted_energy_row": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.weighted_energy_column": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.real_overlap_energy_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.independent_coordinate_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.permutation_label_injective": [
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.distinct_label_permutation_independence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.permutation_matrix_independence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.charge_fibre_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "import_axioms": {
+    "Bgs.CollectiveChargeGapConstituents.class_indicator_resolution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.covariance_class_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.zero_class_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.class_charge_variance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.charge_count_equivalence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.cyclic_commutation_shift": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.complex_seam_column_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.bounded_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.degree_two_cycle_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.fewer_cycle_suppression": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.expectation_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.two_step_even_decay": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.two_step_odd_decay": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.contraction_power_exp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.paired_gap_exp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.abs_overlap_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.weighted_energy_row": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.weighted_energy_column": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.real_overlap_energy_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.independent_coordinate_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.permutation_label_injective": [
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.distinct_label_permutation_independence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.permutation_matrix_independence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CollectiveChargeGapConstituents.charge_fibre_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "fresh_post_reset": true,
+  "artifact_sha256": {
+    "collective-charge-gap.patch": "cc048378abca5bfd20b6a61013b1f535c7b8516c7a774d09cb23974b739c3450",
+    "Module.log": "65ab1fffd3482d79e5c13da2067bb5fb3fea2fad88490771dd41538236f2a2ef",
+    "ImportCheck.lean": "32ef9103632cd0518169a76b94a507c75564fbabc09aaa996288e205e07ec872",
+    "ImportCheck.log": "de351e9d19f0a2a89e0e0d1925b84edfea0b8b54ca57e3755506f5b333caf5c8",
+    "named_constituents.json": "f3b9f6bc88e5869ba0bc92ee726ce78c9969f52668fd24ac9cd2db08348f4a6b",
+    "independent_collective_charge_gap.py": "7a6050e6896684c9c1fe98aa8ed272f4e4178d9f6705b023c7374b91b92c69b3",
+    "independent.log": "46013dc1e34570fdd6db3cf5349c538c6cfde69917f32326e38b0d7ad7336851",
+    "independent-O.log": "46013dc1e34570fdd6db3cf5349c538c6cfde69917f32326e38b0d7ad7336851",
+    "collective-charge-gap-review.md": "f10b1ce873c8f743ab9e8b808045d1e155f88ff42da637f6af72611769ee0fae",
+    "replay_cycle49.py": "d03cc902a99213df6a64ccda50b73ba6a16c59e93fd34c940dee8cff52e6bd27",
+    "fm-reviewed-scope.json": "06cd3ef959317fc08e336f8d423c18cbd1c724940a537a676eaa6fbe1949a682",
+    "fm-reviewed-source.patch": "81b536a3127eb9ffb1a221744c8f03fec3a5fec838c496990fd1c08fd5f490b2"
+  }
+}

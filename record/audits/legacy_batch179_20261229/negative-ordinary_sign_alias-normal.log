@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle57/negative.py", line 20, in <module>
+    demand(F(1,2)+F(1,4)==F(1,4))
+  File "/workspace/shared/bgs-editor-fm-cycle57/negative.py", line 4, in demand
+    if not q:raise ArithmeticError('false scope '+sys.argv[1])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: false scope ordinary_sign_alias

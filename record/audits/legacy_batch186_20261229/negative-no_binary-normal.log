@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle59/negative.py", line 19, in <module>
+    demand(len({(4*a%N,(3*a+b)%N) for a,b in product(vals,repeat=2)})==N*N)
+  File "/workspace/shared/bgs-editor-fm-cycle59/negative.py", line 6, in demand
+    if not v:raise ArithmeticError('adverse mutant rejected: '+sys.argv[1])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: adverse mutant rejected: no_binary

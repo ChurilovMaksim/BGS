@@ -13,13 +13,13 @@ The full current PDF is stored as verified exact byte parts for reproducible art
 
 Reconstruct the identical PDF with `python computations/maintenance/manuscript_pdf_parts.py --output BGS_unified_current.pdf` from the repository root.
 
-- [BGS_unified.pdf.part01](artifacts/20261229_editorial_union_cycle38/BGS_unified.pdf.part01) — 9500000 bytes.
-- [BGS_unified.pdf.part02](artifacts/20261229_editorial_union_cycle38/BGS_unified.pdf.part02) — 9500000 bytes.
-- [BGS_unified.pdf.part03](artifacts/20261229_editorial_union_cycle38/BGS_unified.pdf.part03) — 6925951 bytes.
+- [BGS_unified.pdf.part01](artifacts/20261229_editorial_cycle55_final_review/BGS_unified.pdf.part01) — 9500000 bytes.
+- [BGS_unified.pdf.part02](artifacts/20261229_editorial_cycle55_final_review/BGS_unified.pdf.part02) — 9500000 bytes.
+- [BGS_unified.pdf.part03](artifacts/20261229_editorial_cycle55_final_review/BGS_unified.pdf.part03) — 6944327 bytes.
 
-**4394 pages**; verified typesetting build on 2026-12-29 with pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian).
+**4396 pages**; verified typesetting build on 2026-12-29 with pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian).
 
-SHA-256: `aa9775aede176d49a050dea4be5e706444c82f043273773d146b63bea07452c9`.
+SHA-256: `a2630d77b45706bf6ef837c417c19215da96ceb1037e0891312ba72b1aa7ae80`.
 
 **The TeX inputs have changed since this build.** The PDF is a historical snapshot until rebuilt.
 
@@ -53,18 +53,18 @@ python computations/maintenance/manuscript_pdf_parts.py --check-history
 
 <!-- BEGIN GENERATED: manuscript history (render_status.py). Do not edit by hand. -->
 
-Latest 8 of 34 indexed archived snapshots (newest first). See the [complete immutable index](artifact_history.json) for all receipts.
+Latest 8 of 41 indexed archived snapshots (newest first). See the [complete immutable index](artifact_history.json) for all receipts.
 
 | Snapshot | Pages | Exact immutable receipt |
 |---|---:|---|
+| 2026-12-29 cycle54 complete scoped review (4395 pages) | 4395 | [GitHub: 9f1ed786f1](https://github.com/ChurilovMaksim/BGS/blob/9f1ed786f198cc247496252ec7a7293d5bcc2cd5/manuscript/current_snapshot.json) |
+| 2026-12-29 editorial cycle53 (4395-page exact snapshot) | 4395 | [GitHub: 590575ecde](https://github.com/ChurilovMaksim/BGS/blob/590575ecdeb52aafad86fd4716ac4d6e09195197/manuscript/current_snapshot.json) |
+| 2026-12-29 editorial cycle52 (4396-page exact snapshot) | 4396 | [GitHub: a1a7604cb3](https://github.com/ChurilovMaksim/BGS/blob/a1a7604cb34291bbe0990b930e72b99a16790234/manuscript/current_snapshot.json) |
+| 2026-12-29 editorial cycle47 (4396-page exact snapshot) | 4396 | [GitHub: b838d11915](https://github.com/ChurilovMaksim/BGS/blob/b838d11915ed6c2d92fc0c8d3d80ee73780fe487/manuscript/current_snapshot.json) |
+| 2026-12-29 editorial cycle44 (4396-page exact snapshot) | 4396 | [GitHub: c478c33869](https://github.com/ChurilovMaksim/BGS/blob/c478c33869898217c8016a149f40542aeae5fe31/manuscript/current_snapshot.json) |
+| 2026-12-29 editorial cycle40 (4395-page exact snapshot) | 4395 | [GitHub: b17ed73e59](https://github.com/ChurilovMaksim/BGS/blob/b17ed73e59ad94c22d696ae3fa6c943e052ac11a/manuscript/current_snapshot.json) |
+| 2026-12-29 exact current-main union editorial cycle38 (4394-page snapshot) | 4394 | [GitHub: 3cd1dc574c](https://github.com/ChurilovMaksim/BGS/blob/3cd1dc574c272d633672325b861fcd4fd0bcd2d7/manuscript/current_snapshot.json) |
 | 2026-12-28 recovered editorial cycle 35 | 3228 | [GitHub: 27919b4ea0](https://github.com/ChurilovMaksim/BGS/blob/27919b4ea07c267ea9fa0769f28bd4d755da075c/manuscript/current_snapshot.json) |
-| 2026-12-28 editorial cycle 34 (verified PDF) | 3227 | [GitHub: a0aaeef504](https://github.com/ChurilovMaksim/BGS/blob/a0aaeef504b186244062de381b6e85271d707827/manuscript/current_snapshot.json) |
-| 2026-12-28 editorial cycle 33 (verified PDF, normalized receipt) | 3226 | [GitHub: f9c98661de](https://github.com/ChurilovMaksim/BGS/blob/f9c98661de416cd24430c3972df10cc164c26047/manuscript/current_snapshot.json) |
-| 2026-12-28 editorial cycle 32 (verified PDF) | 3226 | [GitHub: 338d975d10](https://github.com/ChurilovMaksim/BGS/blob/338d975d10d1cc4db1eef25feea21375fea876f5/manuscript/current_snapshot.json) |
-| 2026-12-28 editorial cycle 31 (verified PDF) | 3225 | [GitHub: 1ab7dc5867](https://github.com/ChurilovMaksim/BGS/blob/1ab7dc58672b162f5dac3007fdaaac5d2d57c7e9/manuscript/current_snapshot.json) |
-| 20261228 editorial cycle30 | 3224 | [GitHub: b06f59dba5](https://github.com/ChurilovMaksim/BGS/blob/b06f59dba5d1f81f47143e1118b65cf9f7b79127/manuscript/current_snapshot.json) |
-| 2026-12-28 editorial cycle 29 (verified PDF) | 3223 | [GitHub: fec945c087](https://github.com/ChurilovMaksim/BGS/blob/fec945c087e7a8505f6aad92badfc5dc80da214b/manuscript/current_snapshot.json) |
-| 2026-12-28 editorial cycle 28 (verified PDF) | 3223 | [GitHub: 0f5b10d5b6](https://github.com/ChurilovMaksim/BGS/blob/0f5b10d5b647842560ced6008cf5e4923a091b0c/manuscript/current_snapshot.json) |
 
 <!-- END GENERATED: manuscript history (render_status.py) -->
 

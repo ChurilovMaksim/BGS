@@ -1,0 +1,34 @@
+{
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "claims": [
+    {
+      "audit": "record/audits/legacy_batch182_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch182_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-2035",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_additional_constituents": [
+        "formalization/Bgs/NativeClosedPulseKrylovCovarianceFinite.lean"
+      ],
+      "lean_constituent": "formalization/Bgs/NativeShortClockPhaseKrylovFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 13 named declarations across both claims; standard axioms or none)",
+      "registered_state": "proved",
+      "scope": "For any predetermined H tending to infinity with H<=c log N, O(N/H) independent frozen physical inputs, passive clocks M=O(H), rM=O(N) and O(N^2/H) block entries reconstruct entire literal U up to unitary basis with stable polar and explicit noise bound, hence all unfolded eigenangles at prescribed precision. All odd N for independent four-phase coordinate states; 41^n for independent literal closed histories by new two-sided covariance. Passive U not randomized; no runtime saving or evaluated BGS limit, no shared-pulse upper frame inferred."
+    },
+    {
+      "audit": "record/audits/legacy_batch182_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch182_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-2036",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_additional_constituents": [],
+      "lean_constituent": "formalization/Bgs/ReversibleOnePortResonanceFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 13 named declarations across both claims; standard axioms or none)",
+      "registered_state": "proved",
+      "scope": "For arbitrary deterministic unitary and port, joint microscopic complex nonunitary radius-angle resonance law D1 iff exponential-marked Sine2, under the exact hypotheses; one native prepared port thus equivalent to literal pinned weak Sine2; combine with true open energy c1 to transfer the simultaneous scalar criterion. Macroscopic joint angle-width marginal and cyclicity alone provably insufficient (simple clustered true unitary dilation yields empty microscopic laws). No actual native D1 or canonical value established."
+    }
+  ],
+  "date": "2026-12-29",
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "scope": "Independent scoped analytic/finite/Lean constituent review, TRACE2035–2036; no literal pin closure"
+}

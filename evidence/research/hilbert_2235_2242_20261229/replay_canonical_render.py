@@ -171,12 +171,39 @@ TRACE1005 already establishes all-order projective native phase independence on 
 '''
 suffix+='\\endgroup\n'
 expected={'base_sha256':h(base),'append_sha256':h(suffix),'render':records}
+def verify_receipt(expected):
+ historical=json.loads((E/'canonical_render.json').read_text())
+ if historical==expected:return
+ # Pin the independently replayed serializer-specific AST hashes, with
+ # identical source/token counts, literal-token hashes and full TeX hashes.
+ assert subprocess.check_output(['pandoc','--version'],text=True).splitlines()[0]=='pandoc 3.1.11.1'
+ path=R/'record/audits/dirac_fresh_main_union_20261229/hilbert_ninth_pandoc_3_1_11_1.json'
+ assert h(path.read_bytes())=='bd75ee6a0afaa580addc04cb79d46ae4f6dc0600e25bdc6f05c0ba3a6f6f2197'
+ alternate=json.loads(path.read_text())
+ assert alternate==expected
+ assert historical['base_sha256']==alternate['base_sha256'] and historical['append_sha256']==alternate['append_sha256']
+ assert len(historical['render'])==len(alternate['render'])
+ for a,b in zip(historical['render'],alternate['render']):
+  assert all(a.get(k)==b.get(k) for k in set(a)|set(b) if k!='pandoc_math_sha256')
 import sys
+# The published historical rendering and its byte receipt remain exact.
+# The already-merged editorial ERR-144 takes precedence; only the live
+# attribution identifier in this unmerged successor is renumbered to ERR-145.
+errata=json.loads((R/'record/errata.json').read_text())['entries']
+renumber=any(x['id']=='ERR-145' and x['authority']=='record/audits/trace2217_priority_and_independent_mechanism_20261229.md' for x in errata)
+live=suffix
+if renumber:
+ old_label=r'\paragraph*{ERR-144: attribution and independent proof mechanism.}'
+ assert live.count(old_label)==1
+ live=live.replace(old_label,old_label.replace('ERR-144','ERR-145'))
 if '--write' in sys.argv:
- (R/F).write_bytes(suffix.encode())
- (E/'canonical_render.json').write_text(json.dumps(expected,ensure_ascii=False,indent=2)+'\n')
+ if (E/'canonical_render.json').exists():
+  verify_receipt(expected)
+ else:
+  (E/'canonical_render.json').write_text(json.dumps(expected,ensure_ascii=False,indent=2)+'\n')
+ (R/F).write_bytes(live.encode())
 else:
- assert (R/F).read_bytes()==suffix.encode(), 'Canonical full proof section bytes diverged.'
- assert json.loads((E/'canonical_render.json').read_text())==expected
+ assert (R/F).read_bytes()==live.encode(), 'Canonical full proof section bytes diverged.'
+ verify_receipt(expected)
 assert len(records)==sum(len(g['proofs']) for g in J.values()) and len(set(v['row'] for v in records))==len(J)
 print('exact full-source render PASS',len(records),'proofs')

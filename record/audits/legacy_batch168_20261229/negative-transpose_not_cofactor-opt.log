@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle54/negative.py", line 8, in <module>
+    demand((1,2)==(1,-2))
+  File "/workspace/shared/bgs-editor-fm-cycle54/negative.py", line 4, in demand
+    if not q: raise ArithmeticError('mutated claim contradicted: '+sys.argv[1])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: mutated claim contradicted: transpose_not_cofactor

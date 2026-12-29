@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle49/negative.py", line 9, in <module>
+    require(abs(center(22)-center(20))<=2,'wrong signed modular lift')
+  File "/workspace/shared/bgs-editor-fm-cycle49/negative.py", line 5, in require
+    if not ok:raise ArithmeticError(name)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: wrong signed modular lift

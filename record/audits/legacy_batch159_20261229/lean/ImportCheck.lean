@@ -1,0 +1,16 @@
+import CriticalSubgroupEchoFinite
+import NativeAntiperiodicDisplacementTotalSeamFinite
+#print axioms Bgs.CriticalSubgroupEchoFinite.weylProductExponent
+#print axioms Bgs.CriticalSubgroupEchoFinite.barePhase
+#print axioms Bgs.CriticalSubgroupEchoFinite.secondScalarCancellation
+#print axioms Bgs.CriticalSubgroupEchoFinite.stripeFactor
+#print axioms Bgs.CriticalSubgroupEchoFinite.integratedBudget
+#print axioms Bgs.CriticalSubgroupEchoFinite.criticalBudget
+#print axioms Bgs.CriticalSubgroupEchoFinite.unequalChargeSquares
+#print axioms Bgs.NativeAntiperiodicDisplacementTotalSeamFinite.sumRecurrence
+#print axioms Bgs.NativeAntiperiodicDisplacementTotalSeamFinite.sumSeam
+#print axioms Bgs.NativeAntiperiodicDisplacementTotalSeamFinite.halfFoldPolynomial
+#print axioms Bgs.NativeAntiperiodicDisplacementTotalSeamFinite.intersectionTwoTorsion
+#print axioms Bgs.NativeAntiperiodicDisplacementTotalSeamFinite.signedPedestal
+#print axioms Bgs.NativeAntiperiodicDisplacementTotalSeamFinite.bareWitness
+#print axioms Bgs.NativeAntiperiodicDisplacementTotalSeamFinite.fifthUnitDet

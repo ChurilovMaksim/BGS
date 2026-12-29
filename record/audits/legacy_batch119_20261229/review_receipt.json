@@ -1,0 +1,30 @@
+{
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "claims": [
+    {
+      "audit": "record/audits/legacy_batch119_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch119_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-1903",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_constituent": "formalization/Bgs/NativeBalancedProbeFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 18 named declarations across both claims; ordinary axioms only)",
+      "registered_state": "proved",
+      "scope": "Actual two-probe signed local contrast, exact balanced connected partition and Eulerian wire bounds, every fixed-order origin-average conditional cumulant evaluated (not unconditional joint cumulants), covariance limit and unconditional negative-Sobolev tightness. Exact UI equivalence for count powers vs contrast moments, disconnected fourth-moment obstruction and nonnative flat-prefix countercontrols. No unweighted native count UI or limiting Laplace functional evaluation. Uniform small-ball bound on actual nonempty-window balanced contrast and one-common-origin union-void readout without count UI; no evaluation of the void limit."
+    },
+    {
+      "audit": "record/audits/legacy_batch119_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch119_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-1904",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_constituent": "formalization/Bgs/FineGcdAllOrderMarkedNetworkFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 18 named declarations across both claims; ordinary axioms only)",
+      "registered_state": "proved",
+      "scope": "Unconditional actual raw signed selected affine monomial network O(log^{2s−2}(2N)/N) at every fixed order s with nonzero columns and bounded integer monomial coefficients, arbitrary row rank/dates/offsets and extra affine constraints; no disjoint basis or physical carrier equation required. Fine N/logN gcd clock components, conditional subgroup energy, and exact primitive orbit partition fusion. No zero-column/unmarked sector, arbitrary offset unions, or full BGS result."
+    }
+  ],
+  "date": "2026-12-29",
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "scope": "Independent scoped scientific audit TRACE1903–1904 and smallball companion. Exact finite controls, registered verifiers, original named Lean finite constituents. No unmarked native limit."
+}

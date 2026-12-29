@@ -1,0 +1,57 @@
+Bgs.AffineSparseConstituents.collision_jacobi.{u_1, u_2, u_3} {ι : Type u_1} {κ : Type u_2} [Fintype ι] [Fintype κ]
+  [DecidableEq ι] [DecidableEq κ] {K : Type u_3} [Field K] (A : Matrix ι ι K) (B : Matrix ι κ K) (C : Matrix κ ι K)
+  (D H : Matrix κ κ K) [Invertible A] (h : (D - C * ⅟A * B) * H = 1) : (Matrix.fromBlocks A B C D).det * H.det = A.det
+'Bgs.AffineSparseConstituents.collision_jacobi' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.AffineSparseConstituents.collision_block_inverse.{u_1, u_2, u_3} {ι : Type u_1} {κ : Type u_2} [Fintype ι]
+  [Fintype κ] [DecidableEq ι] [DecidableEq κ] {K : Type u_3} [Field K] (A : Matrix ι ι K) (B : Matrix ι κ K)
+  (C : Matrix κ ι K) (D H : Matrix κ κ K) (Y : Matrix ι κ K) [Invertible A] (h₁ : A * Y + B * H = 0)
+  (h₂ : C * Y + D * H = 1) : (D - C * ⅟A * B) * H = 1
+'Bgs.AffineSparseConstituents.collision_block_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.AffineSparseConstituents.subtract_common_character_term.{u_3, u_4} {K : Type u_3} [Field K] {χ : Type u_4}
+  [Fintype χ] (w f : χ → K) (b : K) (h : ∑ x, w x = 0) : ∑ x, w x * (f x - b) = ∑ x, w x * f x
+'Bgs.AffineSparseConstituents.subtract_common_character_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.AffineSparseConstituents.signed_compose.{u_1} {G : Type u_1} [AddCommGroup G] (a b : Bool) (x : G) :
+  Bgs.AffineSparseConstituents.signed a (Bgs.AffineSparseConstituents.signed b x) =
+    Bgs.AffineSparseConstituents.signed (a ^^ b) x
+'Bgs.AffineSparseConstituents.signed_compose' depends on axioms: [propext]
+Bgs.AffineSparseConstituents.signed_path.{u_1} {G : Type u_1} [AddCommGroup G] (es : List Bool) (x : G) :
+  List.foldr Bgs.AffineSparseConstituents.signed x es = Bgs.AffineSparseConstituents.signed (List.foldr xor false es) x
+'Bgs.AffineSparseConstituents.signed_path' depends on axioms: [propext]
+Bgs.AffineSparseConstituents.negative_closed_path.{u_1} {G : Type u_1} [AddCommGroup G] (es : List Bool) (x : G)
+  (h : List.foldr xor false es = true) (hc : List.foldr Bgs.AffineSparseConstituents.signed x es = x) : x = -x
+'Bgs.AffineSparseConstituents.negative_closed_path' depends on axioms: [propext]
+Bgs.AffineSparseConstituents.signed_equivalence_transitive.{u_1} {G : Type u_1} [AddCommGroup G] (x y z : G)
+  (hxy : ∃ a, y = Bgs.AffineSparseConstituents.signed a x) (hyz : ∃ b, z = Bgs.AffineSparseConstituents.signed b y) :
+  ∃ c, z = Bgs.AffineSparseConstituents.signed c x
+'Bgs.AffineSparseConstituents.signed_equivalence_transitive' depends on axioms: [propext]
+Bgs.AffineSparseConstituents.fibre_fourier_sum.{u_1, u_2, u_3} {X : Type u_1} {Y : Type u_2} [Fintype X] [DecidableEq Y]
+  {χ : Type u_3} [Fintype χ] (L : X → Y) (c : Y → χ → ℂ) (F : X → ℂ) (t : Y) (n : ℂ)
+  (h : ∀ (y : Y), ∑ j, c y j = if y = t then n else 0) : ∑ j, ∑ x, c (L x) j * F x = n * ∑ x, if L x = t then F x else 0
+'Bgs.AffineSparseConstituents.fibre_fourier_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.AffineSparseConstituents.surjective_dual_detect {n d k : ℕ} [NeZero n] (L : (Fin d → ZMod n) → Fin k → ZMod n)
+  (hL : Function.Surjective L) (ξ : Fin k → ZMod n) (h : ∀ (x : Fin d → ZMod n), ∑ j, ξ j * L x j = 0) : ξ = 0
+'Bgs.AffineSparseConstituents.surjective_dual_detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.AffineSparseConstituents.equal_fibre_card.{u_3, u_4} {A : Type u_3} {B : Type u_4} [AddCommGroup A] [AddCommGroup B]
+  [Fintype A] [DecidableEq B] (L : A →+ B) (hL : Function.Surjective ⇑L) (s t : B) :
+  Fintype.card { x // L x = s } = Fintype.card { x // L x = t }
+'Bgs.AffineSparseConstituents.equal_fibre_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.AffineSparseConstituents.soft_twirl_identity.{u_1} {R : Type u_1} [Ring R] (C P : R) (h : C * P = P) (a : R) :
+  P + a * (C * (1 - P)) = a * C + (1 - a) * P
+'Bgs.AffineSparseConstituents.soft_twirl_identity' depends on axioms: [propext]
+Bgs.AffineSparseConstituents.soft_squared_loss (e p d c : ℝ) (_he₀ : 0 ≤ e) (_he₁ : e ≤ 1) (hc : c ≤ d) :
+  e * (2 - e) * d ≤ p + d - (p + (1 - e) ^ 2 * c)
+'Bgs.AffineSparseConstituents.soft_squared_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.AffineSparseConstituents.soft_norm_gap (u x : ℝ) (_hu : 0 ≤ u) (hu' : u ≤ 1) (_hx : 0 ≤ x) (h : x ^ 2 ≤ 1 - u) :
+  x ≤ 1 - u / 2
+'Bgs.AffineSparseConstituents.soft_norm_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.AffineSparseConstituents.bernoulli_exp_budget (p : ℝ) (_hp : 0 ≤ p) (t : ℝ) :
+  1 - p + p * Real.exp t ≤ Real.exp (p * (Real.exp t - 1))
+'Bgs.AffineSparseConstituents.bernoulli_exp_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.AffineSparseConstituents.bernoulli_product_budget.{u_1} {I : Type u_1} [Fintype I] (p : I → ℝ)
+  (h₀ : ∀ (i : I), 0 ≤ p i) (h₁ : ∀ (i : I), p i ≤ 1) (t : ℝ) :
+  ∏ i, (1 - p i + p i * Real.exp t) ≤ Real.exp (∑ i, p i * (Real.exp t - 1))
+'Bgs.AffineSparseConstituents.bernoulli_product_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.AffineSparseConstituents.conditioned_complex_error (a b : ℂ) (δ M : ℝ) (hδ₀ : 0 ≤ δ) (hδ : δ < 1) (hM : 0 ≤ M)
+  (ha : ‖a‖ ≤ M * (1 - δ)) (hb : ‖b‖ ≤ M * δ) : ‖a / ↑(1 - δ) - (a + b)‖ ≤ 2 * M * δ / (1 - δ)
+'Bgs.AffineSparseConstituents.conditioned_complex_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0

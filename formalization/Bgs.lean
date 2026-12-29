@@ -1144,6 +1144,51 @@ import Bgs.NativePolynomialForceCalendarFinite
 import Bgs.NativePolynomialForceFloorConicFinite
 import Bgs.NativeZeroForcePositionFinite
 
+import Bgs.SchurAnnulus
+import Bgs.TaperedRank
+import Bgs.ShiftedResolution
+import Bgs.DirectionalCompression
+import Bgs.StaticExterior
+import Bgs.PrefixCauchy
+import Bgs.CharacterCutoff
+import Bgs.NativeDefectClock
+import Bgs.HarmonicObservation
+
+import Bgs.CarryTransportConstituents
+
+import Bgs.OccupiedCombPrefix
+
+import Bgs.WindingClarkConstituents
+
+import Bgs.CalendarJoiningConstituents
+
+import Bgs.SaturationRankConstituents
+
+import Bgs.GraphFusionConstituents
+import Bgs.StripeQuotientConstituents
+import Bgs.CriticalCalendarConstituents
+import Bgs.CollectiveScalarConstituents
+import Bgs.DecoderPartitionConstituents
+import Bgs.StaticMaskPoleConstituents
+import Bgs.CollectiveChargeGapConstituents
+import Bgs.MarkedCalendarSeamConstituents
+import Bgs.AffineSparseConstituents
+import Bgs.SparseGraphActivityConstituents
+import Bgs.PinRoundingFuzzyConstituents
+import Bgs.RepeatedRerootRigidityConstituents
+import Bgs.PhasePortCoverageConstituents
+import Bgs.WeylRadicalOverlapConstituents
+import Bgs.CombPhaseDysonConstituents
+import Bgs.MonitorGaugeBridgeConstituents
+import Bgs.AffinityOverlapCyclicFoldConstituents
+import Bgs.BareSeamCocycleConstituents
+import Bgs.CanonicalArcFactorialConstituents
+import Bgs.CosetPlateauTransportConstituents
+import Bgs.AntiperiodicEchoMomentConstituents
+import Bgs.PairedCyclotomicClusterConstituents
+import Bgs.CommonFlowCutTransportConstituents
+import Bgs.Trace307FreshSlackFinite
+import Bgs.CongruenceCubicWeightedEchoConstituents
 import Bgs.CriticalWeylSpectralDiagonalFinite
 import Bgs.NativeAllWindingPoissonFinite
 import Bgs.NativeCanonicalTwoHoleSecantsFinite
@@ -1152,62 +1197,50 @@ import Bgs.NativePolynomialConicEndpointFinite
 import Bgs.NativeSubcriticalWeylReadoutFinite
 import Bgs.NativeTwoShoreExtensiveSingletonFinite
 import Bgs.PositiveWeylPinFrameFinite
-
 import Bgs.LowDigitHeisenbergTransportFinite
 import Bgs.NativeCompatibleScalarMomentPowerFinite
 import Bgs.NativeGrowingScalarMomentLadderFinite
 import Bgs.PolynomialDigitNeutralSieveFinite
-
 import Bgs.NativeAdaptiveRelativeBlochApertureFinite
 import Bgs.NativeCanonicalSignedGapBarrierFinite
-
 import Bgs.NativeHolonomyHSGapLogLibraryFinite
 import Bgs.NativeNearCriticalHolonomyBoxDepolarizationFinite
-
 import Bgs.LocalWindingTaperFinite
 import Bgs.NativeGeometricMultipulseHolonomyFinite
 import Bgs.NativeMultipulsePrefixConditionalDesignFinite
 import Bgs.NativeSharpWindingMomentLadderFinite
 import Bgs.NearFullCompatibleScalarLadderFinite
-
 import Bgs.NativeBalancedHolonomySparseExpansionFinite
 import Bgs.NativeGeneralSmallBandlimitedHyperbolicDesignsFinite
 import Bgs.NativePositivePairProjectiveAnchorFinite
-
 import Bgs.FourLegHighRankCountermodelsFinite
 import Bgs.NativeGeometricCodeTwoPositiveFinite
-
 import Bgs.NativeBottTensorFluxRankFinite
 import Bgs.NativeBroadLongLeafSectionFinite
 import Bgs.NativeW6AnalyticLowHitFinite
-
 import Bgs.NativeConnectedNormalizerFluxFinite
 import Bgs.NativeUniversalProjectiveEscapeFinite
 import Bgs.NativeW6FixedTrajectoryOpenFinite
 import Bgs.NativeHardIsolatingPlateauFinite
 import Bgs.NativeDirectDampedHardShoreFinite
 import Bgs.NativeBufferedEncounterFinite
-
 import Bgs.NativeRaggedCollisionFinite
 import Bgs.NativePovmLinearRiskFinite
 import Bgs.NativeLogArcPalmFinite
 import Bgs.UniversalEscapeHeisenbergCountermodelFinite
 import Bgs.NativeHardColouredOccupationWedgeFinite
 import Bgs.NativeOutcomeVolumeDispersionFinite
-
 import Bgs.NativeModerateItineraryFinite
 import Bgs.NativeSparseItineraryDistinctFinite
 import Bgs.NativeSubshiftTransparentSplitFinite
 import Bgs.NativeW6OrderedDefectCalendarFinite
 import Bgs.NativeSparseForestAllOrderFinite
 import Bgs.NativeChargeDoubleForestFinite
-
 import Bgs.NativeCoupledSlabBellFinite
 import Bgs.NativeCovariantCurvatureRectanglesFinite
 import Bgs.NativeFloquetCovariantWindowsFinite
 import Bgs.NativeCurvatureBrownianFinite
 import Bgs.NativeStableEffectiveCurvatureFinite
-
 import Bgs.NativeAllShoreReachableFlagFinite
 import Bgs.NativeGrowingShoreTransferFinite
 import Bgs.NativeStructuralChargeBlocksFinite
@@ -1216,27 +1249,23 @@ import Bgs.NativePostmeasurementUncertaintyFinite
 import Bgs.NativeCorrelatedTensorEntropyFinite
 import Bgs.NativeMixedTensorEntropyFinite
 import Bgs.NativeWindingHammingFinite
-
 import Bgs.NativeUniformChargeWindowsFinite
 import Bgs.NativePermutationSectorFinite
 import Bgs.NativeCoherentChargeSchmidtFinite
 import Bgs.NativeHomoclinicActivationFinite
 import Bgs.ExplicitCompatibleRectanglesFinite
-
 import Bgs.NativeBlockSwitchingFinite
 import Bgs.NativePermutationMatchingCoolingFinite
 import Bgs.NativeSignedLaguerreFinite
 import Bgs.NativeSignedStrataEntropyFinite
 import Bgs.NativeGraphMincutActivationFinite
 import Bgs.NativeW6CriticalPoissonFinite
-
 import Bgs.NativeW6UltraRareRelativeFinite
 import Bgs.NativeMatchingHellingerCyclesFinite
 import Bgs.WholeWindingTupleFinite
 import Bgs.AllHarmonicWholeSpectrumFinite
 import Bgs.NativeAdaptiveChargeHistoryFinite
 import Bgs.NativeMatrixMarkedWindowsFinite
-
 import Bgs.NativeAllOrderTurningConeFinite
 import Bgs.NativeW6SignedCentralProfilesFinite
 import Bgs.NativeMulticlockSignedLaguerreFinite
@@ -1285,16 +1314,6 @@ import Bgs.NativePoissonSymmetricSquareFinite
 import Bgs.OptimalPortSpectralSurgeryFinite
 import Bgs.W6BesselOccupancyFinite
 import Bgs.W6JointPrivatePrimitiveFinite
-import Bgs.SchurAnnulus
-import Bgs.TaperedRank
-import Bgs.ShiftedResolution
-import Bgs.DirectionalCompression
-import Bgs.StaticExterior
-import Bgs.PrefixCauchy
-import Bgs.CharacterCutoff
-import Bgs.NativeDefectClock
-import Bgs.HarmonicObservation
-import Bgs.CarryTransportConstituents
 import Bgs.MemorySpectralTypeFinite
 import Bgs.NativeAllOrderNonresonanceFinite
 import Bgs.NativeBesselEdgeworthFinite
@@ -1340,3 +1359,19 @@ import Bgs.NativeChargeRankInverseSecularFinite
 import Bgs.NativeCubicDigitRankFinite
 import Bgs.W6PlanckAngularTiltFinite
 import Bgs.NativeMixedQuantumEntropyFinite
+import Bgs.NativeSharpNyquistFoldFinite
+import Bgs.NativeNyquistInverseRigidityFinite
+import Bgs.NativeNonlinearNyquistFrontierFinite
+import Bgs.NativePlanckGraphSpectralExcisionFinite
+import Bgs.NativeUniformCoherentHyperbolicDispersionFinite
+import Bgs.NativeDerivativeSensitiveCoherentDispersionFinite
+import Bgs.NativeScarSpectralExcisionFinite
+import Bgs.NativeOriginWindowScarExcisionFinite
+import Bgs.NativeMultiparameterOrderedRigidityFinite
+import Bgs.NativeSmoothBallChainingFinite
+import Bgs.BarePellCriticalTransportFinite
+import Bgs.W6MultivariateLocalFinite
+import Bgs.W6MicrocanonicalBridgeFinite
+import Bgs.W6PolynomialRadialResolutionFinite
+import Bgs.ReciprocalPoleClassificationFinite
+import Bgs.ReciprocalSineNecessaryFinite

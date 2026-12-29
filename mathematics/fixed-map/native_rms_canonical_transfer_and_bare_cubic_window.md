@@ -11,7 +11,7 @@ Partition the angular circle into N equal half-open bins (one unfolded unit), an
 \[
                           \sum_{j=0}^{N-1}s_j^3\le C_3 N.     \tag{1}
 \]
-For the actual canonical clock weight w (or any fixed bounded weight compactly supported in (0,∞) with w and xw having distributional second derivatives of finite total variation), let V_N(θ)=N^-2∑_m w(m/N)|∑_i e^{imθ_i}|². Then the following deterministic estimate, without a maximum displacement or perturbed crowding assumption, holds:
+For the actual canonical clock weight w (or any fixed continuous weight compactly supported in (0,∞), sampled pointwise in its continuous representative, with w and xw having distributional second derivatives of finite total variation), let V_N(θ)=N^-2∑_m w(m/N)|∑_i e^{imθ_i}|². Then the following deterministic estimate, without a maximum displacement or perturbed crowding assumption, holds:
 \[
  \boxed{\quad |V_N(\theta+\Delta)-V_N(\theta)|
                  \le C_{C_3,w}(\sqrt e+e).\quad}             \tag{2}
@@ -27,6 +27,13 @@ Thus RMS angular displacement o(1/N) alone transfers the canonical squared trace
 In particular the actual bare non-CUE limit persists uniformly for |t|=o(N^-5/3), a polynomial super-Planck kick-phase regime. The broader fixed literal τ=10^-80 remains outside this vanishing-coupling window, asymptotically. This proof sharpens only the good/bad matching argument of the preceding independently reviewed theorem and does not change that archived source.
 
 ## 1. Exact kernel bounds and good-good pairs
+
+Here and below, samples of each weight are taken from its continuous representative. For $g=w$ or $g(x)=xw(x)$, write $\mu_g=D^2g$ for its finite distributional second-derivative measure and $h=N^{-1}$. For the continuous representative,
+\[
+g((m+1)h)-2g(mh)+g((m-1)h)
+=\int_{\mathbb R}(h-|mh-t|)_+\,d\mu_g(t).
+\]
+Since $\sum_{m\in\mathbb Z}(h-|mh-t|)_+=h$ pointwise, the sum of the absolute sampled second differences is at most $h\|\mu_g\|_{\rm TV}$. This justifies the summation by parts; distributional regularity alone does not constrain arbitrary changes of point values on the sampling grid.
 
 Define F_N(φ)=∑_m w(m/N)e^{imφ}; its exact weighted pair score is V_N=N^-2∑_{i,j}F_N(θ_i−θ_j). Twice summation by parts for the sampled compact weight w and the weight xw (triangle convolution of their distributional second derivatives), combined with trivial absolute bounds, yields
 \[
@@ -58,11 +65,11 @@ The last inequality is the exact definition of bad (|ε_i|>1), including angular
               b'_j\le (5q)^{2/3}S_j^{1/3}
                                 +E_j/(4\pi^2 q^2).            \tag{6}
 \]
-Take q=(E_j/S_j^{1/3})^{3/8} when this is at least one, obtaining
+Since \(S_j\le(b'_j)^3\le E_j^3\), take \(q=(E_j/S_j^{1/3})^{3/8}\ge1\), obtaining
 \[
                        (b'_j)^2\le C\sqrt{S_j E_j}.          \tag{7}
 \]
-If this optimizer is less than one, E_j<S_j^{1/3}; using E_j≥b'_j gives (b'_j)^2≤E_j²<√(S_j E_j), so (7) holds in that case too. An empty arrival bin has both sides zero. There is no upper cap needed on q: if q exceeds the circular length the far mass is empty, the near count bound still valid. This proves an exact per-target occupation estimate even when arrivals create a large cluster.
+An empty arrival bin has both sides zero. There is no upper cap needed on q: if q exceeds the circular length the far mass is empty, the near count bound still valid. This proves an exact per-target occupation estimate even when arrivals create a large cluster.
 
 The source conservation identity is crucial:
 \[
@@ -120,4 +127,4 @@ This is its equation (6), from the Hilbert--Schmidt commutator comparison and fi
 
 Conditional relevance to the fixed literal problem: the earlier actual generator-phase RMS weak-law rigidity (TRACE1953) would additionally transfer canonical V by (2) if a uniform cubic original microscopic-bin count moment were proved; such a bound is not established by that rigidity or by pair tightness alone. The sharp counterexample above explains why this missing quantitative occupancy information cannot be omitted from a general RMS deannealing argument. This is a precise new deterministic stability bridge, not an evaluation of the literal scalar. All full BGS claims remain open.
 
-Dependencies: exact arithmetic long-orbit bare stability source d7f42b4dd4f9f6e2120bccd9fdf4a6a0eb51df83a9831722c717302d75e8c1a3 §§1–2 and bare series (10), TRACE1458, TRACE1953; elementary finite Hölder, Cauchy--Schwarz, Young, transport-energy split, scalar second differences and geometric sum only. Finite tests/Lean kernels concerned with counting and interpolation arithmetic only, separate from the maintained native averaging and matching inputs.
+Dependencies: exact arithmetic long-orbit bare stability TRACE1973 (original archival SHA-256 `d7f42b4dd4f9f6e2120bccd9fdf4a6a0eb51df83a9831722c717302d75e8c1a3`) §§1–2 and bare series (10), TRACE1458, TRACE1953; elementary finite Hölder, Cauchy--Schwarz, Young, transport-energy split, scalar second differences and geometric sum only. Finite tests/Lean kernels concerned with counting and interpolation arithmetic only, separate from the maintained native averaging and matching inputs.

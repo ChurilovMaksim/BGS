@@ -3,7 +3,7 @@
 **Registry:** BGS-TRACE-1899. Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-**Fifth-wave native signed theorem.** The previous independently clocked marked-network estimate can be extended in two substantive directions: all endpoint time shifts may be chosen independently, including shifts of order the whole orbit or larger; and in the paired sparse incidence networks one may now impose that **all genuine primitive geometric orbits are different**, with the same power of N. In particular the previously open raw geometric-orbit subtraction in these selected sectors is controlled. This is not a statement about the general unmarked complement or the canonical pair scalar.
+**Native signed network theorem.** The previous independently clocked marked-network estimate can be extended in two substantive directions: all endpoint time shifts may be chosen independently, including shifts of order the whole orbit or larger; and in the paired sparse incidence networks one may now impose that **all genuine primitive geometric orbits are different**, with the same power of N. In particular the previously open raw geometric-orbit subtraction in these selected sectors is controlled. This is not a statement about the general unmarked complement or the canonical pair scalar.
 
 ## 1. Native inputs and exact finite constraint calculus
 
@@ -45,7 +45,7 @@ Indeed, use the probability-normalized dual of \(G^r\). The offset contributes a
 
 ## 2. Clock isolation with commuting endomorphisms
 
-Assume every column has some nondegenerate coefficient \(D_j=C_{ij}\), and write \(K_{\mathbf m}=\max_j|\det D_j|\), using the best such row per column. For fixed r,s with \(s\ge2r\ge2\), choose
+For each column choose a nondegenerate block \(D_j=C_{ij}\) and define \(K_{\mathbf m}=\max_j|\det D_j|\), using the best such row per column. For fixed r,s with \(s\ge2r\ge2\), choose
 \[
   \delta=\frac{a_0(H-\kappa)}{4H(s-1)} .
 \]
@@ -58,12 +58,12 @@ show on \(G_{m_j}\) that
  D_j B'_j x_j=\Big(\prod_{u\ne j}Q_{ju}(L)\Big)D_jB_jx_j,\qquad
  B'_j=\prod_{u\ne j}(L^{\gcd(m_u,m_j)}-I).
 \]
-Every contributing x_j belongs to one fixed affine fibre of the nondegenerate toral map \(D_jB'_j\), of cardinality at most
+Every contributing \(x_j\) belongs to one fixed affine fibre of the nondegenerate toral map \(D_jB'_j\), of cardinality at most
 \[
   |\det D_j|\prod_{u\ne j}D_{\gcd(m_u,m_j)}
   \le |\det D_j|e^{H(s-1)\delta N}. \tag{6}
 \]
-Restrict f_j to this fibre without changing the score. Its counting \(\ell^1\) mass, hence also its counting \(\ell^2\) norm and transform sup, is at most \(C K_{\mathbf m}e^{-a_0(H-\kappa)N/4}\). Formula (5) then gives
+Restrict \(f_j\) to this fibre without changing the score. Its counting \(\ell^1\) mass, hence also its counting \(\ell^2\) norm and transform sup, is at most \(C K_{\mathbf m}e^{-a_0(H-\kappa)N/4}\). Formula (5) then gives
 \[
  |A_{\mathbf m}|\le C_s N^{s-2r}J_{\mathbf m}
        \min\{1,K_{\mathbf m}e^{-c_0N}\},\qquad c_0=a_0(H-\kappa)/4, \tag{7}

@@ -1,0 +1,32 @@
+--- a/manuscript/unified_sections/fixed_map_frontier.tex
++++ b/manuscript/unified_sections/fixed_map_frontier.tex
+@@ -120983,7 +120983,5 @@
+ 
+ Use raw labels \(l=(a,d)\), \(T_lT_k=e_N(\omega(l,k)/2)T_{l+k}\),
+-\(\omega(l,k)=a k_2-d k_1\); half is the modular inverse. By exact
+-native bare covariance, \(M_N^*T_lM_N=T_{S^{-1}l}\), up to an irrelevant
+-character if rephased, where
++\(\omega(l,k)=a k_2-d k_1\); half is the modular inverse. By the exact native bare covariance and trace orthogonality (odd trace/algebraic rigidity proof (10.1)--(10.2)), \(M_N^*T_lM_N=T_{S^{-1}l}\) in this raw convention, where
+ \(S^{-1}=\left(\begin{smallmatrix}3&-4\\-2&3\end{smallmatrix}\right)\).
+ Put \(v=(0,1)\), \(w=S^{-1}v=(-4,3)\), \(P=M_N Z^b\), \(B=P^*DP\), and
+@@ -121094,5 +121092,5 @@
+ input of
+ \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/frozen_algebraic_spectral_simplicity.md\#4-fixed-algebraic-times-and-spectral-consequences}{FM-008
+-\S{}4}, EXT-POPESCU-2023 Theorem 3.2) makes its value nonzero at
++\S{}4}, the independently reviewed EXT-POPESCU-2023 Theorem 3.2; no spectral-simplicity assumption on the kick or the propagator is used) makes its value nonzero at
+ \emph{every} nonzero real algebraic s. The rank is at least the
+ displayed size and cannot be larger since \(\mathcal I\) is always in
+@@ -121136,5 +121134,5 @@
+   line exists there; taking a sequence of nonzero algebraic s tending to
+   zero at this \emph{fixed} dimension gives singular values tending to
+-  one by continuity. A lower gap uniform in phase is false. This example
++  one by continuity. A positive lower bound for the gap uniform over nonzero algebraic kick parameters approaching zero is therefore false at those dimensions. This example
+   does not address a rate along the prescribed sequence \(s=N10^{-80}\).
+ \item
+@@ -121300,5 +121298,5 @@
+ 
+ \paragraph{Exact centered word generator.}
+-Use the signed classical convention of TRACE-106, equations (4)--(11): conjugation by \(K_N(t)\) on \(\operatorname{Op}_N(a)\) gives \(\operatorname{Op}_N(T_ta)+O_a(|t|N^{-2})\); its infinitesimal pullback is the signed Poisson derivation \(L_g\) of \(iN[A_N,\operatorname{Op}_N(a)]\). Denote the exact cat pullback by \(T_m\). The cat has odd diagonals and even off-diagonals, so ordinary integer Weyls respect its covariance with their own midpoint phases. Collecting cat powers to the right in the word gives, with \(r\) its total cat exponent,
++Use the signed classical convention of TRACE-106, equations (4)--(11): conjugation by \(K_N(t)\) on \(\operatorname{Op}_N(a)\) gives \(\operatorname{Op}_N(T_ta)+O_a(|t|N^{-2})\); its infinitesimal pullback is the signed Poisson derivation \(L_g\) of \(iN[A_N,\operatorname{Op}_N(a)]\). Denote the exact cat pullback by \(T_m\). The exact bare covariance and ordinary Weyl convention (odd trace/algebraic rigidity proof (5.1), (10.1)--(10.2)) apply here: the cat has odd diagonals and even off-diagonals, so ordinary integer Weyls respect its covariance with their own midpoint phases. Collecting cat powers to the right in the word gives, with \(r\) its total cat exponent,
+ \[
+  W_N=V_N M_N^r,\qquad

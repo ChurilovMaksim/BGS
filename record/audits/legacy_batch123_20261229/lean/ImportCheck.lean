@@ -1,0 +1,16 @@
+import GrowingCalendarWindingFinite
+import NativeTwoProbeVarianceFinite
+#print axioms Bgs.GrowingCalendarWindingFinite.divisorFloorTerm
+#print axioms Bgs.GrowingCalendarWindingFinite.divisorFloorSum
+#print axioms Bgs.GrowingCalendarWindingFinite.twoSidedCalendar
+#print axioms Bgs.GrowingCalendarWindingFinite.maxCharge
+#print axioms Bgs.GrowingCalendarWindingFinite.complexDecoderBudget
+#print axioms Bgs.GrowingCalendarWindingFinite.intensityDecoderBudget
+#print axioms Bgs.GrowingCalendarWindingFinite.weightedMeanBound
+#print axioms Bgs.GrowingCalendarWindingFinite.indicatorMgf
+#print axioms Bgs.GrowingCalendarWindingFinite.secantAggregate
+#print axioms Bgs.NativeTwoProbeVarianceFinite.sumSquaresCap
+#print axioms Bgs.NativeTwoProbeVarianceFinite.crossCenter
+#print axioms Bgs.NativeTwoProbeVarianceFinite.varianceExpansion
+#print axioms Bgs.NativeTwoProbeVarianceFinite.canonicalVarianceNumerator
+#print axioms Bgs.NativeTwoProbeVarianceFinite.canonicalCleared

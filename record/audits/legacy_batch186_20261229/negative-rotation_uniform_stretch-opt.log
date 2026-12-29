@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle59/negative.py", line 23, in <module>
+    demand((abs(p)<=abs(q))==(abs(p/t)<=abs(t*q)))
+  File "/workspace/shared/bgs-editor-fm-cycle59/negative.py", line 6, in demand
+    if not v:raise ArithmeticError('adverse mutant rejected: '+sys.argv[1])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: adverse mutant rejected: rotation_uniform_stretch

@@ -1,6 +1,6 @@
 # Complete signed deletion of dense repeated offset histories, including growing repetition counts
 
-**BGS-TRACE-2063 candidate.** Use the actual literal odd-dimensional native \(U_N=e^{iN10^{-80}A_N}M_N\), its primitive scalar modulation \(Z\) as in TRACE-2053, and the actual single-body closed path amplitudes and signed offset autocorrelation \(C_m^{\rm sb}(d)\) of TRACE-2057 (12)–(15). All traces below are ordinary. No randomness is added to the physical period. Fix \(0<a<b<\infty\) and all integer clocks \(aN\le m\le bN\). Write \(m=rp\), with arbitrary integers \(r\ge2,p\ge1\), **not necessarily fixed**. Write \(d_{i,j}=d_{ip+j}\) for \(0\le i<r,\ 0\le j<p\).
+**Scope (BGS-TRACE-2063).** Use the actual literal odd-dimensional native \(U_N=e^{iN10^{-80}A_N}M_N\), its primitive scalar modulation \(Z\) as in TRACE-2053, and the actual single-body closed path amplitudes and signed offset autocorrelation \(C_m^{\rm sb}(d)\) of TRACE-2057 (12)–(15). All traces below are ordinary. No randomness is added to the physical period. Fix \(0<a<b<\infty\) and all integer clocks \(aN\le m\le bN\). Write \(m=rp\), with arbitrary integers \(r\ge2,p\ge1\), **not necessarily fixed**. Write \(d_{i,j}=d_{ip+j}\) for \(0\le i<r,\ 0\le j<p\).
 
 At each folded date \(j\) choose any deterministic shifts \(b_{i,j}\in\mathbb Z/N\) and arbitrary subset \(J_j\subset\mathbb Z/N\). Call that date good when
 \[
@@ -92,7 +92,7 @@ The unitary seam preserves (8) and cannot increase the operator norm. We use the
 
 Every exact schedule gives a disjoint set of calendars. Accordingly its scalar contribution is one precisely when it contains the zero history, and summing over schedules with \(|D|\le\delta p\) gives precisely the scalar in (2). For \(0<\delta<1/2\) the elementary binomial entropy bound
 \[
-    \sum_{j=0}^{\lfloor\delta p\rfloor}{p\choose j}\le e^{pH(\delta)},
+    \sum_{j=0}^{\lfloor\delta p\rfloor}\binom{p}{j}\le e^{pH(\delta)},
        \qquad H(t)=-t\log t-(1-t)\log(1-t),                         \tag{11}
 \]
 follows by expanding \((t+(1-t))^p\) and using that each selected Bernoulli weight is at least \(t^{tp}(1-t)^{(1-t)p}\). Thus the sum of all remainders in (10) is bounded by

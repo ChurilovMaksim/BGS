@@ -1,0 +1,51 @@
+import Bgs.CriticalCalendarConstituents
+#check Bgs.CriticalCalendarConstituents.criticalTailBound
+#print axioms Bgs.CriticalCalendarConstituents.criticalTailBound
+#check Bgs.CriticalCalendarConstituents.cutoffLowNorm
+#print axioms Bgs.CriticalCalendarConstituents.cutoffLowNorm
+#check Bgs.CriticalCalendarConstituents.criticalCutoffContradiction
+#print axioms Bgs.CriticalCalendarConstituents.criticalCutoffContradiction
+#check Bgs.CriticalCalendarConstituents.criticalEgorovTerms
+#print axioms Bgs.CriticalCalendarConstituents.criticalEgorovTerms
+#check Bgs.CriticalCalendarConstituents.finiteContractionPowers
+#print axioms Bgs.CriticalCalendarConstituents.finiteContractionPowers
+#check Bgs.CriticalCalendarConstituents.eigenPowerComparison
+#print axioms Bgs.CriticalCalendarConstituents.eigenPowerComparison
+#check Bgs.CriticalCalendarConstituents.shiftedCovariance
+#print axioms Bgs.CriticalCalendarConstituents.shiftedCovariance
+#check Bgs.CriticalCalendarConstituents.shiftedCovarianceNormalized
+#print axioms Bgs.CriticalCalendarConstituents.shiftedCovarianceNormalized
+#check Bgs.CriticalCalendarConstituents.finiteDecoderMass
+#print axioms Bgs.CriticalCalendarConstituents.finiteDecoderMass
+#check Bgs.CriticalCalendarConstituents.finiteIntensityTestBound
+#print axioms Bgs.CriticalCalendarConstituents.finiteIntensityTestBound
+#check Bgs.CriticalCalendarConstituents.movingCalendarEven
+#print axioms Bgs.CriticalCalendarConstituents.movingCalendarEven
+#check Bgs.CriticalCalendarConstituents.movingCalendarBound
+#print axioms Bgs.CriticalCalendarConstituents.movingCalendarBound
+#check Bgs.CriticalCalendarConstituents.arbitraryProjectionPairBudget
+#print axioms Bgs.CriticalCalendarConstituents.arbitraryProjectionPairBudget
+#check Bgs.CriticalCalendarConstituents.chronologicalExpansion
+#print axioms Bgs.CriticalCalendarConstituents.chronologicalExpansion
+#check Bgs.CriticalCalendarConstituents.twoClassMergedDistinct
+#print axioms Bgs.CriticalCalendarConstituents.twoClassMergedDistinct
+#check Bgs.CriticalCalendarConstituents.partitionBoundTransfer
+#print axioms Bgs.CriticalCalendarConstituents.partitionBoundTransfer
+#check Bgs.CriticalCalendarConstituents.twistedRatioErrorIdentity
+#print axioms Bgs.CriticalCalendarConstituents.twistedRatioErrorIdentity
+#check Bgs.CriticalCalendarConstituents.twistedInverseErrorIdentity
+#print axioms Bgs.CriticalCalendarConstituents.twistedInverseErrorIdentity
+#check Bgs.CriticalCalendarConstituents.twistedRatioErrorBound
+#print axioms Bgs.CriticalCalendarConstituents.twistedRatioErrorBound
+#check Bgs.CriticalCalendarConstituents.wirePathProduct
+#print axioms Bgs.CriticalCalendarConstituents.wirePathProduct
+#check Bgs.CriticalCalendarConstituents.closedWireTrace
+#print axioms Bgs.CriticalCalendarConstituents.closedWireTrace
+#check Bgs.CriticalCalendarConstituents.finiteWireNormBudget
+#print axioms Bgs.CriticalCalendarConstituents.finiteWireNormBudget
+#check Bgs.CriticalCalendarConstituents.coarseningExponentialBudget
+#print axioms Bgs.CriticalCalendarConstituents.coarseningExponentialBudget
+#check Bgs.CriticalCalendarConstituents.pairGapExponential
+#print axioms Bgs.CriticalCalendarConstituents.pairGapExponential
+#check Bgs.CriticalCalendarConstituents.movingCalendarExponential
+#print axioms Bgs.CriticalCalendarConstituents.movingCalendarExponential

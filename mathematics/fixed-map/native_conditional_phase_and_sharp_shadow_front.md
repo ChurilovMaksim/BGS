@@ -3,7 +3,7 @@
 **Registry:** BGS-TRACE-1888. Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-**Prospective TRACE-1888.** Same fixed physical coupling, \(N=41^n\), period \(m\) in any fixed positive compact band of \(m/N\), actual W6 phases (not independent phase replacement), genuine geometric primitive roots. The result joins a sharp logarithmic geometric collision law with an exact native auxiliary-dimension conditional phase bound. It also evaluates the exponentially large signed phase-bin subtotals of the *dense* distinct-primitive residual. These subtotals require cancellation **between** phase bins; their separate absolute values cannot bound the full signed trace. No result here implies \(8/3\), a bound on the complete unmarked canonical statistic, or the Sine₂ law.
+**Scope of the geometric and conditional-phase theorem.** Same fixed physical coupling, \(N=41^n\), period \(m\) in any fixed positive compact band of \(m/N\), actual W6 phases (not independent phase replacement), genuine geometric primitive roots. The result joins a sharp logarithmic geometric collision law with an exact native auxiliary-dimension conditional phase bound. It also evaluates the exponentially large signed phase-bin subtotals of the *dense* distinct-primitive residual. These subtotals require cancellation **between** phase bins; their separate absolute values cannot bound the full signed trace. No result here implies \(8/3\), a bound on the complete unmarked canonical statistic, or the Sine₂ law.
 
 Let \(L\) be the actual linear structural coordinate cat, \(G_m=\ker(L^m-I)\), \(\phi\) its fixed geometric unstable potential in these labels, \(P_L(-\phi)=0\), \(\inf\phi>0\). Set
 \[
@@ -26,7 +26,7 @@ Thus all independently re-rooted alignments are permitted, and both endpoint ver
 \]
 No randomness of actions is assumed; the only probability is the specified positive orbit-weight sampling.
 
-### Results
+## Results
 
 1. **Sharp actual geometric collision law.** Under the true distinct-primitive pair measure,
 \[
@@ -66,7 +66,7 @@ The sum is over ordered rooted pairs on primitive, distinct geometric orbits. He
 
 ### A. Periodic Gibbs collision estimates
 
-The prior exact modulus formula (TRACE1208/1249/1227 §1) gives, uniformly in this band before primitive restriction,
+The prior exact modulus formula (TRACE1208, TRACE1249 and TRACE1227 §1) gives, uniformly in this band before primitive restriction,
 \[
  |\beta_{N,m}(x)|=e^{-S_m\phi(x)/2}(1+O(N^{-1})+O(e^{-cm})).
 \]

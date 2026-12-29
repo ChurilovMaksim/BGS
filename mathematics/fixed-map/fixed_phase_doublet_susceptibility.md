@@ -104,13 +104,13 @@ one-budget optimum is unchanged under a reversal (map \(j\) to \(-j\)).
 Thus (1) at \(s\) is the same maximum as (1) for the reversed array at
 \(1-s\), and the previous proof gives (2) including its upper bound.
 
-For a finite control, take six unfolded-relative weights
+For a finite control, take six normalized gap weights
 \((1,9,1,9,1,9)\) divided by 30. At \(s=1/2\) the adjustable-budget
 maximum is three double sites, but the fixed phase permits only two:
 its only three-edge matchings have left/right costs \(3/30,27/30\) or
 the reverse. Selecting starts on the first and fourth gaps gives
 \(C_L=C_R=10/30\). Thus the finite equality cannot be claimed without
-an integrality loss; also the exact fixed-phase curve need not be monotone.
+an integrality loss. The same array has three double sites at \(s=3/30\) but only two at \(s=7/30\) (choose the first and third gaps, giving left/right costs \(2/30,18/30\)); thus even on the first half-turn the exact fixed-phase curve need not be monotone.
 
 ## 2. Sharp minimax and full limiting fixed-phase law
 
@@ -163,7 +163,7 @@ isolating its finitely many atoms in disjoint neighborhoods. Thus the
 expected number of double sites would tend to zero. Under the uniform
 origin this expectation equals their density, a contradiction.
 
-Choose vectors \(e'_N\) cyclic for the **native** \(U_N\) with
+Choose vectors \(e'_N\) cyclic for the given simple input unitary \(U_N\) with
 \(\|e'_N-e_N\|\to0\); every full-support eigenbasis vector is cyclic for
 a simple unitary, and such vectors are dense in the unit sphere.
 Uniformly in all pins \(t\), with \(V_{e,t}=(I+(e^{2\pi it}-1)P_e)U_N\),

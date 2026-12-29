@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle55/negative.py", line 20, in <module>
+    check((7,0) in packs(8,3))
+  File "/workspace/shared/bgs-editor-fm-cycle55/negative.py", line 5, in check
+    if not v:raise ArithmeticError('false scope: '+sys.argv[1])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: false scope: cyclic_overlap

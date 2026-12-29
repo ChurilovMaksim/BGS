@@ -1,0 +1,36 @@
+import Bgs.NativeAllDegreeMovingLinePoissonFinite
+import Bgs.NativeMovingLinePoissonFinite
+import Bgs.NyquistInverseCostFinite
+import Bgs.PolynomialSlopePoissonFinite
+#check BGS.NativeAllDegreeMovingLinePoissonFinite.coincidentPairsLeaveOne
+#print axioms BGS.NativeAllDegreeMovingLinePoissonFinite.coincidentPairsLeaveOne
+#check BGS.NativeAllDegreeMovingLinePoissonFinite.onePairObstruction
+#print axioms BGS.NativeAllDegreeMovingLinePoissonFinite.onePairObstruction
+#check BGS.NativeAllDegreeMovingLinePoissonFinite.commonSectorValue
+#print axioms BGS.NativeAllDegreeMovingLinePoissonFinite.commonSectorValue
+#check BGS.NativeMovingLinePoissonFinite.nonconstantImage
+#print axioms BGS.NativeMovingLinePoissonFinite.nonconstantImage
+#check BGS.NativeMovingLinePoissonFinite.nonzeroCoefficientDetectsShift
+#print axioms BGS.NativeMovingLinePoissonFinite.nonzeroCoefficientDetectsShift
+#check BGS.NativeMovingLinePoissonFinite.extraHitsChargePairs
+#print axioms BGS.NativeMovingLinePoissonFinite.extraHitsChargePairs
+#check BGS.NativeMovingLinePoissonFinite.blockExcessBound
+#print axioms BGS.NativeMovingLinePoissonFinite.blockExcessBound
+#check BGS.NyquistInverseCostFinite.high_bin_squares
+#print axioms BGS.NyquistInverseCostFinite.high_bin_squares
+#check BGS.NyquistInverseCostFinite.high_bins_pay
+#print axioms BGS.NyquistInverseCostFinite.high_bins_pay
+#check BGS.NyquistInverseCostFinite.gap_count
+#print axioms BGS.NyquistInverseCostFinite.gap_count
+#check BGS.NyquistInverseCostFinite.charge_sum
+#print axioms BGS.NyquistInverseCostFinite.charge_sum
+#check BGS.PolynomialSlopePoissonFinite.axes_pair_x_diag
+#print axioms BGS.PolynomialSlopePoissonFinite.axes_pair_x_diag
+#check BGS.PolynomialSlopePoissonFinite.axes_pair_y_diag
+#print axioms BGS.PolynomialSlopePoissonFinite.axes_pair_y_diag
+#check BGS.PolynomialSlopePoissonFinite.coordinate_period
+#print axioms BGS.PolynomialSlopePoissonFinite.coordinate_period
+#check BGS.PolynomialSlopePoissonFinite.no_short_alias
+#print axioms BGS.PolynomialSlopePoissonFinite.no_short_alias
+#check BGS.PolynomialSlopePoissonFinite.pairCover
+#print axioms BGS.PolynomialSlopePoissonFinite.pairCover

@@ -3,7 +3,7 @@
 **Companion to BGS-TRACE-1889.** Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-**Separate prospective follow-up to TRACE1889; not part of its frozen proof.** All parameters and phase conventions are those of TRACE1307's literal balanced four-leg additive aperture, with \(\mu=h_*m\), \(H=\log(3+2\sqrt2)\), native \(\psi=-\phi\), \(P_L(\psi)=0\), \(\tau=10^{-80}\). Let \(\sigma=\mu*\mu\), \(s_2=h_\sigma(L)\), and let \(\mathcal P_2=P_G(\Psi)\) be the actual pressure on the compact linear equal-sum graph \(G=\{y_1+y_2=z_1+z_2\}\), \(\Psi=\psi(y_1)+\psi(y_2)+\psi(z_1)+\psi(z_2)\). Here the clock on \(G\) is the common product cat, linearly conjugate to the cat on three free coordinates.
+**Independent Shannon–collision comparison for TRACE1889.** All parameters and phase conventions are those of TRACE1307's literal balanced four-leg additive aperture, with \(\mu=h_*m\), \(H=\log(3+2\sqrt2)\), native \(\psi=-\phi\), \(P_L(\psi)=0\), \(\tau=10^{-80}\). Let \(\sigma=\mu*\mu\), \(s_2=h_\sigma(L)\), and let \(\mathcal P_2=P_G(\Psi)\) be the actual pressure on the compact linear equal-sum graph \(G=\{y_1+y_2=z_1+z_2\}\), \(\Psi=\psi(y_1)+\psi(y_2)+\psi(z_1)+\psi(z_2)\). Here the clock on \(G\) is the common product cat, linearly conjugate to the cat on three free coordinates.
 
 **Theorem.** There is an explicit strict gap
 \[

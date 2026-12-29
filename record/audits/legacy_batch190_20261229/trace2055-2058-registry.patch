@@ -1,0 +1,73 @@
+--- a/record/claims.json
++++ b/record/claims.json
+@@ -61996,5 +61996,5 @@
+         "computations/verification/verify_2055_independent_highdim_bridge.py"
+       ],
+-      "boundary": "For standard quantized symplectic tori of any fixed dimension and finite products of fixed finite-Fourier Hamiltonian kicks and exactly covariant metaplectics, smooth Hamiltonian generation of translations and F-conjugates implies uniform quantum exact-character block gap outside permutation sector for every fixed degree. Explicit sufficient small fixed nonzero kick Fourier anchors q_i,p_i,q1+q_i; independent-plane spectator true unit-character counterexample outside condition. No uniformity growing dimension/degree or coherent broad sum, no spectral BGS.",
++      "boundary": "For standard quantized symplectic tori of any fixed dimension and finite products of fixed finite-Fourier Hamiltonian kicks and exactly covariant metaplectics, smooth Hamiltonian generation in the exact-covariance quantization convention of translations and F-conjugates implies uniform quantum exact-character block gap outside permutation sector for every fixed degree. Explicit sufficient small fixed nonzero kick Fourier anchors q_i,p_i,q1+q_i; independent-plane spectator true unit-character counterexample outside condition. No uniformity growing dimension/degree or coherent broad sum, no spectral BGS.",
+       "state": "proved",
+       "external_dependencies": [],
+@@ -62005,5 +62005,7 @@
+         "manuscript/unified_sections/fixed_map_frontier.tex"
+       ],
+-      "proof_dependencies": []
++      "proof_dependencies": [
++        "mathematics/fixed-map/native_order_zero_sublinear_chord_angular_egorov.md"
++      ]
+     },
+     {
+@@ -62019,5 +62021,7 @@
+         "BGS-TRACE-1917",
+         "BGS-TRACE-1931",
+-        "BGS-TRACE-1999"
++        "BGS-TRACE-1999",
++        "BGS-TRACE-2005",
++        "BGS-TRACE-2011"
+       ],
+       "dependency_scope": "Exact registered native dependencies and fixed-scope proof; no transfer to the unrestricted BGS law beyond the stated theorem.",
+@@ -62037,5 +62041,5 @@
+         "computations/verification/verify_weighted_2056_independent.py"
+       ],
+-      "boundary": "Uniform constant four-observer gap at each fixed degree for every sufficiently large allowed fixed K, arbitrary affine residues and offsets. Angular arbitrary-density rigidity with exact pair stripping replaces log-distance rate. Genuine binary-mark exact modulus-N closure at C log² N with relative normalization o(1) and superpolynomial fixed-degree balanced moment error when K_N diverges arbitrarily slowly. Separate original polynomial residual three-observer constant gap for fixed arbitrary integer weights under TRACE1999 hypotheses. No plain fixed-K triple, subpolynomial echo or passive BGS.",
++      "boundary": "Uniform constant four-observer gap at each fixed degree for every sufficiently large allowed fixed K, arbitrary affine residues and offsets. Angular arbitrary-density rigidity with exact pair stripping replaces log-distance rate. Genuine binary-mark exact modulus-N closure at C log² N with relative normalization o(1) (only polynomial decay is asserted at fixed C) and superpolynomial fixed-degree marked mixed and ungauged balanced moment comparison when K_N diverges arbitrarily slowly. Separate original polynomial residual three-observer constant gap for fixed arbitrary integer weights under TRACE1999 hypotheses. No plain fixed-K triple, subpolynomial echo or passive BGS.",
+       "state": "proved",
+       "external_dependencies": [],
+@@ -62047,5 +62051,6 @@
+       ],
+       "proof_dependencies": [
+-        "mathematics/fixed-map/native_polynomial_weighted_three_observer_constant_gap.md"
++        "mathematics/fixed-map/native_polynomial_weighted_three_observer_constant_gap.md",
++        "mathematics/fixed-map/native_order_zero_sublinear_chord_angular_egorov.md"
+       ]
+     },
+@@ -62062,5 +62067,6 @@
+         "BGS-TRACE-1974",
+         "BGS-TRACE-1983",
+-        "BGS-TRACE-2041"
++        "BGS-TRACE-2041",
++        "BGS-TRACE-1967"
+       ],
+       "dependency_scope": "Exact registered native dependencies and fixed-scope proof; no transfer to the unrestricted BGS law beyond the stated theorem.",
+@@ -62078,5 +62084,5 @@
+         "computations/verification/verify_2057_fundamental_exact_paths.py"
+       ],
+-      "boundary": "Exact actual full-character history tensor autocorrelation for every deterministic moving offset calendar, exponential selected library suppression and true proper-period mixed seam. Parseval proves constant offdiagonal squared mass with exponentially large absolute mass; complete signed sum cancels relative to that mass exponentially. Original one-body scalar path autocorrelation exactly sums to |Tr U^m|²; canonical signed residue differs from V_N by 8/(3N)+o(1/N), exponential relative cancellation on the true canonical band. Broad necessary recurrence library still exponentially too large. No absolute aggregate value, no −4/3 root-sector or 8/3 evaluation, no BGS.",
++      "boundary": "Exact actual full-character history tensor autocorrelation for every deterministic moving offset calendar, exponential selected library suppression and true proper-period mixed seam. Parseval proves asymptotically constant offdiagonal squared mass with exponentially large absolute mass for m/log N→∞; complete signed sum cancels relative to that mass exponentially. Original one-body scalar path autocorrelation exactly sums to |Tr U^m|²; canonical signed residue differs from V_N by 8/(3N)+o(1/N), exponential relative cancellation on the true canonical band. Broad necessary recurrence library still exponentially too large. No absolute aggregate value, no −4/3 root-sector or 8/3 evaluation, no BGS.",
+       "state": "proved",
+       "external_dependencies": [],
+@@ -62098,5 +62104,7 @@
+         "BGS-TRACE-2053",
+         "BGS-TRACE-2049",
+-        "BGS-TRACE-2040"
++        "BGS-TRACE-2040",
++        "BGS-FM-001",
++        "BGS-TRACE-1177"
+       ],
+       "dependency_scope": "Exact registered native dependencies and fixed-scope proof; no transfer to the unrestricted BGS law beyond the stated theorem.",
+@@ -62114,5 +62122,5 @@
+         "computations/verification/verify_2058_independent.py"
+       ],
+-      "boundary": "Both native physical axes: true mixed tape sign scalar character blocks have uniform positive gap on sign-preserving permutation complement, all fixed balanced tape counts, arbitrary exact centers, unrestricted coherent transverse labels. Common classical shear; first-jet phase triangle for one axis and explicit literal second-jet nonalignment for the other. Exact scalar calendars contract; no coherent union of scalar chars, signed canonical evaluation or BGS.",
++      "boundary": "Both native physical axes at the literal fixed coupling and sufficiently large odd N: true mixed tape sign scalar character blocks have uniform positive gap on sign-preserving permutation complement, all fixed balanced tape counts, arbitrary exact centers, unrestricted coherent transverse labels. Common classical shear; first-jet phase triangle for one axis and explicit literal second-jet nonalignment for the other. Exact scalar calendars contract; no coherent union of scalar chars, signed canonical evaluation or BGS.",
+       "state": "proved",
+       "external_dependencies": [],

@@ -1,0 +1,21 @@
+import NativeBalancedProbeFinite
+import NativeContrastSmallballFinite
+import FineGcdAllOrderMarkedNetworkFinite
+#print axioms Bgs.NativeBalancedProbeFinite.repeatedCut
+#print axioms Bgs.NativeBalancedProbeFinite.lastInternal
+#print axioms Bgs.NativeBalancedProbeFinite.twoRowGain
+#print axioms Bgs.NativeBalancedProbeFinite.twoFixedRowGain
+#print axioms Bgs.NativeBalancedProbeFinite.contrastVariance
+#print axioms Bgs.NativeBalancedProbeFinite.fourthDisconnected
+#print axioms Bgs.NativeBalancedProbeFinite.permFactor
+#print axioms Bgs.NativeBalancedProbeFinite.contrastRareCluster
+#print axioms Bgs.NativeContrastSmallballFinite.sumNonneg
+#print axioms Bgs.NativeContrastSmallballFinite.prodLinear
+#print axioms Bgs.NativeContrastSmallballFinite.smoothingNumerator
+#print axioms Bgs.NativeContrastSmallballFinite.normalizedCaps
+#print axioms Bgs.FineGcdAllOrderMarkedNetworkFinite.forestRatioExponent
+#print axioms Bgs.FineGcdAllOrderMarkedNetworkFinite.rankFreePowerGain
+#print axioms Bgs.FineGcdAllOrderMarkedNetworkFinite.worstLogExponent
+#print axioms Bgs.FineGcdAllOrderMarkedNetworkFinite.collapsedPairGain
+#print axioms Bgs.FineGcdAllOrderMarkedNetworkFinite.primitiveRankFreePower
+#print axioms Bgs.FineGcdAllOrderMarkedNetworkFinite.isolatedSupCount

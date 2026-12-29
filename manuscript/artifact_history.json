@@ -1,7 +1,7 @@
 {
   "schema": "bgs-manuscript-artifact-history-v1",
   "scope": "Historical exact PDF byte parts. Each immutable Git commit is reachable from the verified published editorial branch baseline. Historical source and artifact bytes remain in Git. Only redundant old active-tree copies may be removed; current snapshot remains separate. These are typesetting receipts, not proof certifications.",
-  "verified_public_branch_baseline": "27919b4ea07c267ea9fa0769f28bd4d755da075c",
+  "verified_public_branch_baseline": "9f1ed786f198cc247496252ec7a7293d5bcc2cd5",
   "snapshots": [
     {
       "label": "Reconciled historical audit",
@@ -26,7 +26,7 @@
       "verified_against_active_bytes": true
     },
     {
-      "label": "Editorial cycles 1–2",
+      "label": "Editorial cycles 1\u20132",
       "commit": "8a21a97c7353f1ec744088d571591d27605222c2",
       "tree": "b072b7441784c8262bc2859b36fedb8374f716fe",
       "snapshot_receipt_sha256": "21c25bff5e062ce05568c1678156db778fecdb28311b3909695d204cca9154c6",
@@ -48,7 +48,7 @@
       "verified_against_active_bytes": true
     },
     {
-      "label": "Editorial cycles 3–4",
+      "label": "Editorial cycles 3\u20134",
       "commit": "90fd6b29541e96263a832bd3c41a822509d7989d",
       "tree": "9fbc8c5c788706ef9515c557969a077f4b72e730",
       "snapshot_receipt_sha256": "53a7cf07f8e14efbc369962bff9f642db5c8d5ff9b63bf6ed87ab79d48920f19",
@@ -840,6 +840,188 @@
           "path": "manuscript/artifacts/20261228_editorial_cycle35_recovered/BGS_unified.pdf.part03",
           "bytes": 204268,
           "sha256": "23ad8a23bbf652002bfe8bcdfe824fff4148a8cff87236ac24976226b1a4d1d9"
+        }
+      ]
+    },
+    {
+      "label": "2026-12-29 exact current-main union editorial cycle38 (4394-page snapshot)",
+      "commit": "3cd1dc574c272d633672325b861fcd4fd0bcd2d7",
+      "tree": "7e1c79e4bd1e1015b09d603499bcb9c35cec0860",
+      "snapshot_receipt_sha256": "e40d4ede0bab9b32550016147931dbd68c35902740505f8b897ca7e763a32a2a",
+      "page_count": 4394,
+      "pdf_bytes": 25925951,
+      "pdf_sha256": "aa9775aede176d49a050dea4be5e706444c82f043273773d146b63bea07452c9",
+      "parts": [
+        {
+          "path": "manuscript/artifacts/20261229_editorial_union_cycle38/BGS_unified.pdf.part01",
+          "bytes": 9500000,
+          "sha256": "9afe4d71b55b958f423ed470f970d48576414b6c23c309af6f4101550c6e55b6"
+        },
+        {
+          "path": "manuscript/artifacts/20261229_editorial_union_cycle38/BGS_unified.pdf.part02",
+          "bytes": 9500000,
+          "sha256": "711054e264055f6802d9c02c2257d57f2446cd4d414098a0f732d72ec27fdeaa"
+        },
+        {
+          "path": "manuscript/artifacts/20261229_editorial_union_cycle38/BGS_unified.pdf.part03",
+          "bytes": 6925951,
+          "sha256": "1af993d1e87cc52fbab10bfdcbb665f632883edfaf822d874518f7fef63e67da"
+        }
+      ]
+    },
+    {
+      "label": "2026-12-29 editorial cycle40 (4395-page exact snapshot)",
+      "commit": "b17ed73e59ad94c22d696ae3fa6c943e052ac11a",
+      "tree": "f600609fcb3d7bb005834eaa574619688e2d9f5c",
+      "snapshot_receipt_sha256": "c6abe49e9ad32504d4417ea7318777165f7a109a1a84bbf25bf82a61424dbe12",
+      "page_count": 4395,
+      "pdf_bytes": 25930895,
+      "pdf_sha256": "663b4e23b64acff5320a4244b70bf2eb81d540d3b4dbd236b6a37f618027ce95",
+      "parts": [
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle40/BGS_unified.pdf.part01",
+          "bytes": 9500000,
+          "sha256": "5757c9915e18f2212ae4f4e6185c0c9fe55a93cdbb4176190d18ae378261225e"
+        },
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle40/BGS_unified.pdf.part02",
+          "bytes": 9500000,
+          "sha256": "8adf634a5ac50f32fde4e19bce868553da33a3f0fc75191040dc76ad041e42a3"
+        },
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle40/BGS_unified.pdf.part03",
+          "bytes": 6930895,
+          "sha256": "10269316ffb940ccfbed40f10c0a12454b343b798bd8c19def8f7702454a06ea"
+        }
+      ]
+    },
+    {
+      "label": "2026-12-29 editorial cycle44 (4396-page exact snapshot)",
+      "commit": "c478c33869898217c8016a149f40542aeae5fe31",
+      "tree": "29e5969fdd162dfee3559a738868792cd01c7376",
+      "snapshot_receipt_sha256": "c73455908eabbcd610e806d2e3958f3b796ca7036c4d771ae884f781d2f5f6ca",
+      "page_count": 4396,
+      "pdf_bytes": 25931430,
+      "pdf_sha256": "575da6f0344fe1c1d9a25dc037656615e6a51aa71da3ec58a7c8fb95f37aecc4",
+      "parts": [
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle44/BGS_unified.pdf.part01",
+          "bytes": 9500000,
+          "sha256": "b23f9988d4914fac7309426ad078915831497cb1936429e68dba812d5586cd2e"
+        },
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle44/BGS_unified.pdf.part02",
+          "bytes": 9500000,
+          "sha256": "3522bf0c2a9630155808891d604a7a757b136622b14463f48307e65a70f96062"
+        },
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle44/BGS_unified.pdf.part03",
+          "bytes": 6931430,
+          "sha256": "1359401982c613faabc1eb621426d947cb47b82d053491462eae3a42f14c868e"
+        }
+      ]
+    },
+    {
+      "label": "2026-12-29 editorial cycle47 (4396-page exact snapshot)",
+      "commit": "b838d11915ed6c2d92fc0c8d3d80ee73780fe487",
+      "tree": "3639ecad230fc68cea23e319b2f7f110f2d98479",
+      "snapshot_receipt_sha256": "e7a4175214adc5662dceece5376b4d5a6cbdad0e2b9df5eb2f5697a64d6c245e",
+      "page_count": 4396,
+      "pdf_bytes": 25931947,
+      "pdf_sha256": "da384208b1bbc37d9a1496e3e132dfd3f9aadb127b15952a3a53b8d6fff035b7",
+      "parts": [
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle47/BGS_unified.pdf.part01",
+          "bytes": 9500000,
+          "sha256": "2be760f81313ba5cf07d0473a2033367510656bbd9ca7be26b3d050144d7b352"
+        },
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle47/BGS_unified.pdf.part02",
+          "bytes": 9500000,
+          "sha256": "0651281d139d9e325956d6ecc2d72f0a1101f0b32134df1555a9b6847c6010fe"
+        },
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle47/BGS_unified.pdf.part03",
+          "bytes": 6931947,
+          "sha256": "e5892c72664fa1e4fa4b6cd5d4605b3dfe54b7d15310fb6b26aacd597b63d7b4"
+        }
+      ]
+    },
+    {
+      "label": "2026-12-29 editorial cycle52 (4396-page exact snapshot)",
+      "commit": "a1a7604cb34291bbe0990b930e72b99a16790234",
+      "tree": "d23c5f6e8d7032279c7694912145a91072a6be48",
+      "snapshot_receipt_sha256": "483a99592dd950090829bca987eb839f6d430fb1ca04ec8853b54e084e87b8b0",
+      "page_count": 4396,
+      "pdf_bytes": 25936977,
+      "pdf_sha256": "fe132a1184256ff1c5cd2c2e9bd09cf3331fb16ccc505d325a84b583ba6c6aeb",
+      "parts": [
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle52_synced/BGS_unified.pdf.part01",
+          "bytes": 9500000,
+          "sha256": "4260b043a3f7d6fc919f94b73bf0c8eb79c987942e61baf035f8e68897397c90"
+        },
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle52_synced/BGS_unified.pdf.part02",
+          "bytes": 9500000,
+          "sha256": "e64cf131c7014a13540a631756a1bc073aadd074ad0e36aa5f8ccdde619b7f4c"
+        },
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle52_synced/BGS_unified.pdf.part03",
+          "bytes": 6936977,
+          "sha256": "b924889b6ca0e620b8d7b8e009dbf89eea98aa7743c5b7e70f62fb7c6908013a"
+        }
+      ]
+    },
+    {
+      "label": "2026-12-29 editorial cycle53 (4395-page exact snapshot)",
+      "commit": "590575ecdeb52aafad86fd4716ac4d6e09195197",
+      "tree": "a8c803c99383d291a0eee37b6b24dbe02704f8cc",
+      "snapshot_receipt_sha256": "46b908385263aa5929f06dc728cac486c746c2b48863fb1a2e3b81d791a30e70",
+      "page_count": 4395,
+      "pdf_bytes": 25940563,
+      "pdf_sha256": "1d4a584f3b76853f701cceaac40f760b05fbb75f4441971d5d25e7ca75601dff",
+      "parts": [
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle53/BGS_unified.pdf.part01",
+          "bytes": 9500000,
+          "sha256": "12da8933bd9c68c50189fa8af429c484ce6b6cdc320fc027fd90f5d49ab3081c"
+        },
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle53/BGS_unified.pdf.part02",
+          "bytes": 9500000,
+          "sha256": "b51c8a6c38a99ef0679951ecb5a454d334a31153d0bddb990cbbe37fbb08cacb"
+        },
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle53/BGS_unified.pdf.part03",
+          "bytes": 6940563,
+          "sha256": "d18c0ed5cd27052ee8c2e93102043225bdb2f7cb872f5294884047105c035c09"
+        }
+      ]
+    },
+    {
+      "label": "2026-12-29 cycle54 complete scoped review (4395 pages)",
+      "commit": "9f1ed786f198cc247496252ec7a7293d5bcc2cd5",
+      "tree": "5fe545b224e19d53e5d54e8a9247ab5c3e67952f",
+      "snapshot_receipt_sha256": "9a246f845ca80116bbbd6797174d3e818c4c10a20a715f156a26e7c3eb532e8b",
+      "page_count": 4395,
+      "pdf_bytes": 25943365,
+      "pdf_sha256": "e8f386b4cf71b42fe5992f4879a5b321f7aa3542b6e7b2347f9909917e6a2a17",
+      "parts": [
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle54_complete_review/BGS_unified.pdf.part01",
+          "bytes": 9500000,
+          "sha256": "469a1d257a862a7c35d009c82051b4a3434cf95748c0ca1c6ed41e80473579d4"
+        },
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle54_complete_review/BGS_unified.pdf.part02",
+          "bytes": 9500000,
+          "sha256": "12efffd7fd4eb3a6edb20b3e08b5d4a6ef7817ddc59faf6d5a601e8d9191b60d"
+        },
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle54_complete_review/BGS_unified.pdf.part03",
+          "bytes": 6943365,
+          "sha256": "ca13566757ef380ae4f01bb23c3239ec4b07cac5af493b42ac6650e5d4e85e55"
         }
       ]
     }

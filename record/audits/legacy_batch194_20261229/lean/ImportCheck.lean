@@ -1,0 +1,26 @@
+import Bgs.FixedShapeSharpPrefixFinite
+import Bgs.NativeCmvAuxiliaryFinite
+#check Bgs.FixedShapeSharpPrefixFinite.rowsSufficient
+#print axioms Bgs.FixedShapeSharpPrefixFinite.rowsSufficient
+#check Bgs.FixedShapeSharpPrefixFinite.disjointDim
+#print axioms Bgs.FixedShapeSharpPrefixFinite.disjointDim
+#check Bgs.FixedShapeSharpPrefixFinite.normalizedPlusOrigin
+#print axioms Bgs.FixedShapeSharpPrefixFinite.normalizedPlusOrigin
+#check Bgs.FixedShapeSharpPrefixFinite.partialDim
+#print axioms Bgs.FixedShapeSharpPrefixFinite.partialDim
+#check Bgs.FixedShapeSharpPrefixFinite.normalizedFixedRotation
+#print axioms Bgs.FixedShapeSharpPrefixFinite.normalizedFixedRotation
+#check Bgs.FixedShapeSharpPrefixFinite.oddCritical
+#print axioms Bgs.FixedShapeSharpPrefixFinite.oddCritical
+#check Bgs.FixedShapeSharpPrefixFinite.evenCritical
+#print axioms Bgs.FixedShapeSharpPrefixFinite.evenCritical
+#check Bgs.FixedShapeSharpPrefixFinite.smallerEven
+#print axioms Bgs.FixedShapeSharpPrefixFinite.smallerEven
+#check Bgs.NativeCmvAuxiliaryFinite.complementaryGramRatio
+#print axioms Bgs.NativeCmvAuxiliaryFinite.complementaryGramRatio
+#check Bgs.NativeCmvAuxiliaryFinite.reciprocalWeightRoundtrip
+#print axioms Bgs.NativeCmvAuxiliaryFinite.reciprocalWeightRoundtrip
+#check Bgs.NativeCmvAuxiliaryFinite.mirrorMagnitude
+#print axioms Bgs.NativeCmvAuxiliaryFinite.mirrorMagnitude
+#check Bgs.NativeCmvAuxiliaryFinite.adaptiveVariance
+#print axioms Bgs.NativeCmvAuxiliaryFinite.adaptiveVariance

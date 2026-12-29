@@ -1,0 +1,57 @@
+--- a/record/claims.json
++++ b/record/claims.json
+@@ -59858,5 +59858,6 @@
+         "BGS-TRACE-1980",
+         "BGS-TRACE-1984",
+-        "BGS-TRACE-1987"
++        "BGS-TRACE-1987",
++        "BGS-TRACE-1380"
+       ],
+       "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+@@ -59870,5 +59871,5 @@
+         "computations/verification/verify_native_independent_generator_phase_optimal_linear_factorial_rate.py"
+       ],
+-      "boundary": "Actual native iid bounded generator-diagonal phase all-fixed L^s displacement bound combined with sharp optimal linear product-measure transport gives expected absolute local order-k factorial and global canonical pair difference O(b/sqrt L+b² L/N), conditional on averaged source p>k or p>2 respectively; arbitrary correlations of source spectrum with noise permitted. No actual occupancy upper or universal limit proved.",
++      "boundary": "Actual native independent bounded mean-zero generator-diagonal phase all-fixed L^s displacement bound combined with sharp optimal linear product-measure transport gives expected absolute local order-k factorial and global canonical pair difference O(b/sqrt L+b² L/N), conditional on averaged source p>k or p>2 respectively; arbitrary correlations of source spectrum with noise permitted. No actual occupancy upper or universal limit proved.",
+       "state": "proved",
+       "external_dependencies": [],
+@@ -59895,5 +59896,6 @@
+         "BGS-TRACE-1988",
+         "BGS-TRACE-1989",
+-        "BGS-TRACE-1990"
++        "BGS-TRACE-1990",
++        "BGS-TRACE-1917"
+       ],
+       "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+@@ -59916,5 +59918,7 @@
+         "manuscript/unified_sections/fixed_map_frontier.tex"
+       ],
+-      "proof_dependencies": []
++      "proof_dependencies": [
++        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md"
++      ]
+     },
+     {
+@@ -59947,5 +59951,5 @@
+         "computations/verification/verify_native_arithmetic_signed_incidence_staggered_raw_congruence_calendar_deletion.py"
+       ],
+-      "boundary": "Actual deterministic original sign-distinct nonzero macroscopic raw trace, arbitrary signed 0±1 congruence rows with per-witness varying K=N/h, h≤N^β fixed β<1, staggered direct soft window gap and exact invariant atom rotations. Full-mod-N whole-record zero or ± equality inclusion-exclusion via h=1 rows; conflicting coarser residues exact. Broad arithmetic congruence Hamming-ball deletion of total signed coherent mass O(1/N) canonical (or stronger if no rotation), one row covers h^d original exact calendars without termwise summation. No arbitrary contiguous broad union or full signed unmarked pin.",
++      "boundary": "Actual deterministic original sign-distinct nonzero macroscopic raw trace, arbitrary signed 0±1 congruence rows with per-witness varying K=N/h, h≤N^β fixed β<1, staggered direct soft window gap and exact invariant atom rotations. Full-mod-N whole-record zero or ± equality inclusion-exclusion via h=1 rows; conflicting coarser residues exact. Broad arithmetic congruence Hamming-ball deletion of total signed coherent mass O(1/N) canonical (or stronger if no rotation), one row covers h^d original exact calendar-label arrays before sign-distinct deletion without termwise summation. No arbitrary contiguous broad union or full signed unmarked pin.",
+       "state": "proved",
+       "external_dependencies": [],
+@@ -59970,5 +59974,6 @@
+         "BGS-TRACE-1984",
+         "BGS-TRACE-1992",
+-        "BGS-TRACE-1994"
++        "BGS-TRACE-1994",
++        "BGS-TRACE-1107"
+       ],
+       "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+@@ -59998,5 +60003,6 @@
+       ],
+       "proof_dependencies": [
+-        "mathematics/fixed-map/native_cubic_stationary_phase_sharper_cayley_factorial_corridor.md"
++        "mathematics/fixed-map/native_cubic_stationary_phase_sharper_cayley_factorial_corridor.md",
++        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md"
+       ]
+     },
