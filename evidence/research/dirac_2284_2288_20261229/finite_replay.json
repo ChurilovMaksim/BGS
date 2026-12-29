@@ -1,0 +1,205 @@
+{
+  "scope": "Historical exact pre-reset finite and Lean replay for preserved TRACE2288 bytes only. Not a fresh hosted CI receipt.",
+  "rows": [
+    {
+      "kind": "finite",
+      "source": "verify_native_single_void_cardinality_two.py",
+      "sha256": "b34845fbe498b67bffc91d7806383181f8824a106fd2d08b50ab6eb8c93b741c",
+      "argv_kind": "direct",
+      "flag": null,
+      "exit": 0,
+      "stdout": "{\"status\": \"PASS\", \"scope\": \"exact finite coefficient identities and declared nonnative finite marker plus analytic Gaussian-tail fixtures; no physical W6 asymptotic verification\", \"exact_coefficient_controls\": 33614, \"high_precision_gaussian_marker_cases\": 3, \"max_normalized_recovery_error\": 0.00031393660393481173, \"max_N_scaled_recovery_error\": 0.012871400761327282, \"max_gaussian_A_relative_error\": 6.335248675723804e-70}\n",
+      "seconds": 11.616
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_single_void_cardinality_two.py",
+      "sha256": "b34845fbe498b67bffc91d7806383181f8824a106fd2d08b50ab6eb8c93b741c",
+      "argv_kind": "direct",
+      "flag": "-O",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.185
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_single_void_cardinality_two.py",
+      "sha256": "b34845fbe498b67bffc91d7806383181f8824a106fd2d08b50ab6eb8c93b741c",
+      "argv_kind": "optimized import",
+      "flag": "-O",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.692
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_single_void_cardinality_two.py",
+      "sha256": "b34845fbe498b67bffc91d7806383181f8824a106fd2d08b50ab6eb8c93b741c",
+      "argv_kind": "direct",
+      "flag": "-OO",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.118
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_single_void_cardinality_two.py",
+      "sha256": "b34845fbe498b67bffc91d7806383181f8824a106fd2d08b50ab6eb8c93b741c",
+      "argv_kind": "optimized import",
+      "flag": "-OO",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.567
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_single_void_cardinality_two.py",
+      "sha256": "b34845fbe498b67bffc91d7806383181f8824a106fd2d08b50ab6eb8c93b741c",
+      "argv_kind": "direct",
+      "flag": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.096
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_single_void_cardinality_two.py",
+      "sha256": "b34845fbe498b67bffc91d7806383181f8824a106fd2d08b50ab6eb8c93b741c",
+      "argv_kind": "optimized import",
+      "flag": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 1.021
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_single_void_cardinality_two.py",
+      "sha256": "b34845fbe498b67bffc91d7806383181f8824a106fd2d08b50ab6eb8c93b741c",
+      "argv_kind": "direct",
+      "flag": "PYTHONOPTIMIZE=2",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.08
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_single_void_cardinality_two.py",
+      "sha256": "b34845fbe498b67bffc91d7806383181f8824a106fd2d08b50ab6eb8c93b741c",
+      "argv_kind": "optimized import",
+      "flag": "PYTHONOPTIMIZE=2",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.652
+    },
+    {
+      "kind": "finite",
+      "source": "verify_native_signed_pair_moment_stability.py",
+      "sha256": "36c4628a56b37e773ae2f8a255539c1a742df356e092a45f5d8d0b5a0dbc15e2",
+      "argv_kind": "direct",
+      "flag": null,
+      "exit": 0,
+      "stdout": "{\"status\": \"PASS\", \"scope\": \"exact finite root-origin bin/indicator inequalities and finite pair derivative fixtures only; no native moment or asymptotic verification\", \"exact_root_origin_controls\": 1710, \"matrix_free_derivative_cases\": 20, \"max_finite_difference_error\": 1.3137857611811299e-06, \"max_canonical_derivative_identity_error\": 2.3675506000131463e-13}\n",
+      "seconds": 0.642
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_signed_pair_moment_stability.py",
+      "sha256": "36c4628a56b37e773ae2f8a255539c1a742df356e092a45f5d8d0b5a0dbc15e2",
+      "argv_kind": "direct",
+      "flag": "-O",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.032
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_signed_pair_moment_stability.py",
+      "sha256": "36c4628a56b37e773ae2f8a255539c1a742df356e092a45f5d8d0b5a0dbc15e2",
+      "argv_kind": "optimized import",
+      "flag": "-O",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.163
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_signed_pair_moment_stability.py",
+      "sha256": "36c4628a56b37e773ae2f8a255539c1a742df356e092a45f5d8d0b5a0dbc15e2",
+      "argv_kind": "direct",
+      "flag": "-OO",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.06
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_signed_pair_moment_stability.py",
+      "sha256": "36c4628a56b37e773ae2f8a255539c1a742df356e092a45f5d8d0b5a0dbc15e2",
+      "argv_kind": "optimized import",
+      "flag": "-OO",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.379
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_signed_pair_moment_stability.py",
+      "sha256": "36c4628a56b37e773ae2f8a255539c1a742df356e092a45f5d8d0b5a0dbc15e2",
+      "argv_kind": "direct",
+      "flag": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.036
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_signed_pair_moment_stability.py",
+      "sha256": "36c4628a56b37e773ae2f8a255539c1a742df356e092a45f5d8d0b5a0dbc15e2",
+      "argv_kind": "optimized import",
+      "flag": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.176
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_signed_pair_moment_stability.py",
+      "sha256": "36c4628a56b37e773ae2f8a255539c1a742df356e092a45f5d8d0b5a0dbc15e2",
+      "argv_kind": "direct",
+      "flag": "PYTHONOPTIMIZE=2",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.023
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_signed_pair_moment_stability.py",
+      "sha256": "36c4628a56b37e773ae2f8a255539c1a742df356e092a45f5d8d0b5a0dbc15e2",
+      "argv_kind": "optimized import",
+      "flag": "PYTHONOPTIMIZE=2",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.202
+    },
+    {
+      "kind": "lean",
+      "source": "NativeSingleVoidCardinalityTwoFinite.lean",
+      "sha256": "d2d769af08fdbddfb53c3587a825b0cae5a835c74138a21c619340a6ea6fe57b",
+      "argv_kind": "direct",
+      "flag": null,
+      "exit": 0,
+      "stdout": "'Bgs.NativeSingleVoidCardinalityTwoFinite.secondCoeffExact' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeSingleVoidCardinalityTwoFinite.meanZeroAccounting' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeSingleVoidCardinalityTwoFinite.gaussianCoefficientAccounting' depends on axioms: [propext]\n",
+      "seconds": 1.969
+    },
+    {
+      "kind": "lean",
+      "source": "NativeSignedPairMomentFinite.lean",
+      "sha256": "bbf4c8e5750ace7b57715d2cf64843d91253c3cf6a1fd34534077ee77ab0ae99",
+      "argv_kind": "direct",
+      "flag": null,
+      "exit": 0,
+      "stdout": "'Bgs.NativeSignedPairMomentFinite.pairEndpointBound' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeSignedPairMomentFinite.weightedTerm' does not depend on any axioms\n'Bgs.NativeSignedPairMomentFinite.weightedRootBound' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeSignedPairMomentFinite.tailSplit' depends on axioms: [propext, Quot.sound]\n",
+      "seconds": 1.035
+    }
+  ]
+}

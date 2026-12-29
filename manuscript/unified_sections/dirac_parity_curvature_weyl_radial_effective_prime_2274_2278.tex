@@ -1,0 +1,545 @@
+% Dirac complete proof integration, 29 December 2026, seventh wave.
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+\noindent\textbf{BGS-TRACE-2274.} \BgsSource{mathematics/fixed-map/native_regulator_free_parity_curvature_inverse_and_variation_obstruction.md}{Proof source.}\par
+% Complete proof: exact short-range physical parity inverse and variation obstruction.
+\subsection{One unweighted parity curve recovers the actual spectrum, but its local convergence does not control pairs or the complete form factor}\label{dirac2274-2278-curvature-one-unweighted-parity-curve-recovers-the-actual-spectrum-but-its-local-convergence-does-not-control-pairs-or-the-complete-form-factor}
+
+Fix the true zero-characteristic \(U_N\), \(\tau=10^{-80}\), \(N=41^n\). Let \(u_i\) be its cyclically increasing unfolded eigenangles on \(\mathbb R/N\mathbb Z\), with period-\(N\) lifts, and \(d_i=u_{i+1}-u_i\). For any \(N\)-point spectrum \(A\), define the one actual unmarked parity curve \[
+ P_A(L)=\frac1N\int_0^N(-1)^{C_{A,L}(x)}\,dx,\qquad
+ C_{A,L}(x)=\#\{u_i(A)\in(x,x+L]\},\quad 0\le L\le N.                   \tag{1}
+\] No regulator, Euler marking, auxiliary data at a different coupling, probing of eigenvectors, or sample of an independently shifted clock appears.
+
+\textbf{Exact physical local inversion.} For \(A=U_N\) and \(0<L<N\), in the sense of signed Radon measures, \[
+ \begin{split}
+ P_A''&=\frac4N\sum_{i=1}^{N}\sum_{h=1}^{N-1}
+                 (-1)^{h+1}\delta_{u_{i+h}-u_i},\\
+ \tfrac14|P_A''|&=\frac1N\sum_{i=1}^{N}\sum_{h=1}^{N-1}
+                              \delta_{u_{i+h}-u_i}.                       \end{split}\tag{2}
+\] Every displayed distance is distinct. Thus the variation of the distributional curvature of \textbf{one bounded unweighted observable} gives the \emph{absolute actual ordered two-level separation measure}, already locally on any open length interval: there is no cancellation between individual atoms at the given physical pin. The atom signs additionally record odd/even directed rank. In particular with \(p_m=\operatorname{Tr}U_N^m\) and the canonical squared tent \(w\), \[
+ \begin{split}
+ |p_m|^2&=N+\frac N4\int_{(0,N)}e^{2\pi i mL/N}\,d|P_A''|(L),\\
+ V_N&=\frac1N\sum_{m\ge1}w(m/N)
+ +\frac1{4N}\int_{(0,N)}
+       \left(\sum_{m\ge1}w(m/N)\cos(2\pi mL/N)\right)d|P_A''|(L).
+ \end{split}\tag{3}
+\] The atom at a seam, if one differentiates a globally extended curve, is deliberately excluded. No assumption on a limiting local law is used.
+
+\textbf{Full unmarked rigidity against arbitrary competitors.} The restriction of \(P_A\) to \(0<L<R\), for any \(R>\max_i(d_i+d_{i+1})\) with \(R\le N\), determines the actual entire spectrum up to rotation and reflection, even among \emph{arbitrary} \(N\)-point comparison spectra on the same circle counting multiplicity. For all sufficiently large native \(N\) one may take \(R=C N/\log(2N)\) with a fixed constant: the observed angular window thus tends to zero. First extract the positive support locations of the curvature on \((0,R)\), \emph{including both signs}; those not expressible as a sum of two positive locations in this list are exactly the single gaps. Two recovered gaps are neighbors precisely along the observed sums joining them; the correct cycle is the one fixed by these pairs as specified in the proof. Only this one-variable function of one interval length is observed, not all cylinder probabilities.
+
+\textbf{Instability with exact native short data.} Conversely fix \emph{any} unfolded separation \(s_0>0\). There are deterministic nonnative simple comparison spectra \(A'_N\) such that, for a sufficiently small fixed \(c>0\), simultaneously \[
+ \begin{split}
+ &\det A'_N=\det U_N,\qquad
+   \operatorname{Tr}(A'_N)^m=\operatorname{Tr}U_N^m
+              \quad(1\le m\le\lfloor c\log N\rfloor),\\
+ &\sup_{0\le L\le R}|P_{A'_N}(L)-P_{U_N}(L)|
+                \le C(1+R)N^{-1/4}(\log(2N))^{3/2}
+                      \quad(0\le R\le N),\\
+ &\tfrac14|P_{A'_N}''|((s_0-\varepsilon,s_0+\varepsilon))
+                  \ge c_0 N^{1/2}
+            \quad\text{for every fixed }0<\varepsilon<s_0
+                       \text{ and all sufficiently large }N,\\
+ &V_N(A'_N)\ge c_{s_0}N^{1/2}.
+ \end{split}\tag{4}
+\] The readout difference bound over very large \(R\) is allowed to be larger than two. In fact all bounded finite-window joint counting tests of the two arrays agree up to \(o(1)\) on fixed interval families, uniformly in the chosen sets of integer outcomes. The arrays have the same possible subsequential \emph{weak} stationary local limits. In particular if \(U_N\) has weak Sine statistics, so do these comparisons; their large unweighted pair excess occurs near a prescribed \textbf{positive} unfolded separation, not solely at coincident levels. The comparisons may use the \textbf{same actual eigenbasis} and retain all nonconstant projective phase monomials nonalgebraic. More generally one may preserve every polynomial nonvanishing on the actual secular coefficients/conjugates, at any finite list of levels over a prescribed countable coefficient field. One cannot infer variation convergence from local convergence of (1), even adding those exact low traces, determinant and arithmetic noncancellation of individual pair distances. This is not a failure of curvature convergence or universality for the physical Hamiltonian itself.
+
+\subsubsection{1. Curvature, absence of hidden cancellations and exact short-range reconstruction}\label{dirac2274-2278-curvature-curvature-absence-of-hidden-cancellations-and-exact-short-range-reconstruction}
+
+For a simple odd spectrum take the real sign section \(f(x)\) which changes sign at every point with \(f(x+N)=-f(x)\). Its arbitrary initial sign cancels: \(P_A(L)=N^{-1}\int_0^N f(x)f(x+L)\,dx\), exactly as in TRACE2262. Work on its ordinary periodic double circle of length \(2N\) to avoid any endpoint convention. The second derivative of this autocorrelation equals the negative autocorrelation of \(f'\), by periodic integration by parts in distributions. Its jumps are \(2e_i\) at \(u_i\), with \(e_i=\pm1\), \(e_{i+h}=(-1)^he_i\). Each directed pair repeats twice over the double circle with the same product; division by \(2N\) gives the first line of (2) on \((0,N)\). Equivalently, test this identity against a smooth compactly supported function there and sum the two finite jump measures. Near \(L=0\) the actual slope is \(-2\). For a nonsimple competing spectrum, only the distinct sites of \textbf{odd} multiplicity flip the sign, so its slope at zero is \(-2M/N\) where \(M\) is the number of such sites. Equality of (1) on an open right neighborhood of zero therefore already forces \(M=N\), hence a simple competitor.
+
+Use the actual all-power projective independence, TRACE2217 (also TRACE1005 in its stated range): a nonconstant integer charge monomial in the actual \(\exp(2\pi i u_i/N)\) is never an algebraic number. In particular the \(N\) \emph{gap lengths} \(d_i\) are linearly independent over \(\mathbb Q\) as real numbers. Indeed if \(\sum a_i d_i=0\) for integral \(a_i\), exponentiation gives a product with exponent vector \(a_{i-1}-a_i\) equal to one. The vector has sum zero, so independence forces it identically zero. Then all \(a_i\) are the same and their original sum is \(a_1 N\), forcing \(a_1=0\). The nonhomogeneous equation \(\sum d_i=N\) is no contradiction. Each oriented proper arc from one point to another is the sum of a distinct nonempty proper contiguous subset of these gaps. Rational independence shows that two different ordered pairs cannot have the same positive distance. Taking total variation in (2) is therefore legitimate. Formula (3) follows by adding the \(N\) diagonal pairs and using symmetry under \(L\mapsto N-L\).
+
+Let \(\mathcal T\) be the support locations in \((0,R)\). Every nonsingleton native arc in \(\mathcal T\) splits at an interior point into two arcs in \(\mathcal T\). No singleton gap can so split, even into lengths of arcs elsewhere, by rational independence. Thus all \(N\) distinct native gaps are recovered. For two distinct recovered gaps \(d,e\), an observed location \(d+e<R\) occurs if and only if those two gaps are adjacent: equality of arc length sums implies equality of their integral indicator vectors. Every actual neighboring pair is visible because of the strict bound on \(R\). Consequently the graph constructed by adding every observed such edge is the \(N\)-cycle on the recovered gap labels. Traversing it fixes the cyclic order up to reversal and cyclic shift. Adding its lengths reconstructs the eigenangles up to rotation and reflection.
+
+There is an extra logical point for an \emph{arbitrary} competitor: it need not initially have distinct pair distances, so its signed atoms might cancel. After using the slope to establish simplicity, let \(\mathcal M\) be the positive additive monoid generated by the \(N\) recovered native gaps, together with zero. Every competing single gap below \(R\) belongs to \(\mathcal M\). Otherwise consider the smallest counterexample among its finitely many gap lengths. Any competing longer-rank arc of that particular length would split into smaller competing singleton gaps, all already in \(\mathcal M\); this is impossible. All contributions there are therefore positive singleton atoms; the atom cannot be hidden by curvature cancellation. The observed support is native and every native location is a sum of native gaps, a contradiction. Conversely each native singleton gap \(d\) is an observed location, so at least one competing arc has length \(d\). Its constituent single gaps are all below \(R\) and hence belong to \(\mathcal M\). Freeness of the native length generators makes this expression of \(d\) exactly the one singleton \(d\). Each of the \(N\) distinct native gaps must therefore occur as a singleton of the competitor; these exhaust its \(N\) gaps. It now also has distinct arc sums, and the same adjacent-pair argument determines its order. This step is essential: merely assuming no collisions for the reference curve would not alone rule out invisible comparisons.
+
+Finally the actual arc discrepancy in unfolded count units is \(O(N/\log(2N))\) by TRACE113 and the short-trace Fejér/Jackson argument in TRACE2262. An open arc from a point to its second successor has exactly one interior level and length \(d_i+d_{i+1}\); by taking endpoint limits in the discrepancy bound, \(d_i+d_{i+1}\le1+O(N/\log(2N))\). Increasing the fixed constant gives the stated \(R<N\) eventually. There is no assertion that a dimension-independent compact observation range always contains the two longest neighboring gaps.
+
+\subsubsection{2. A comparison that is locally invisible to the true count law}\label{dirac2274-2278-curvature-a-comparison-that-is-locally-invisible-to-the-true-count-law}
+
+Put \(k=\lfloor N^{3/4}\rfloor\), \(H=N^{1/8}\), and \(J=\lfloor c\log N\rfloor\) with \(c\) small enough that the native uniform short trace bound \(|p_m|\le C b^m\) of TRACE113 gives \(\max_{1\le m\le2J}|p_m|/N=O(N^{-1/2})\). In the unfolded circle choose a center \(y\) whose \(3H\)-neighborhood contains \(O(H)\) original points: average over \(y\), using exact total intensity. Remove all points in this neighborhood, then any additional original points until exactly \(2k\) have been removed. Insert \(k\) distinct points within \(N^{-3}\) unfolded distance of \(y\), and another \(k\) within that distance of \(y+s_0\); for large \(N\) this is inside the cleared neighborhood. A common angular rotation of magnitude \(\le\pi/N\) makes the determinant equal to its native value. It changes no common-origin law, difference, or trace magnitude, and contributes at most \(O(m/N)\) to the normalized complex moment at clock \(m\).
+
+We detail restoration of the \emph{complex} short traces because merely suppressing them or preserving their moduli is weaker. With current angles \(\theta_a\) in radians, use the vectors \[
+ b(t)=(1,\cos jt,\sin jt\,:\,1\le j\le J),\qquad
+ h(t)=(t,\sin(jt)/j,-\cos(jt)/j\,:\,1\le j\le J),\quad h'=b
+\] where the displayed trigonometric pairs are interleaved in increasing \(j\). Set \(T(v)=N^{-1}\sum_a h(\theta_a+b(\theta_a)\cdot v)\), choosing consistent lifts in its first coordinate. Its first derivative at zero is \(G=N^{-1}\sum b(\theta_a)b(\theta_a)^T\). The unrotated replacements change each normalized moment through \(2J\) by \(O(k/N)\); rotation does not change their modulus. Comparing trigonometric matrix entries to the Haar diagonal \(1,\tfrac12,\ldots,\tfrac12\) gives \[
+ \|G-G_{\rm Haar}\|\le C J(N^{-1/2}+k/N)=o(1),\qquad
+ \sup_v\|T''(v)\|\le C J^{5/2}.
+\] The second bound uses \(\|b\|_\infty\le C\sqrt J\) and the Euclidean bound \(\sup_t|h''(t)|\le C J^{3/2}\). The target has the same first coordinate and the original real and imaginary \(j\)th moments divided by \(j\) in the remaining coordinates with the displayed signs. Its difference \(\Delta\) from \(T(0)\) satisfies \(|\Delta|\le C(k/N+\sqrt J/N)=O(k/N)\) because \(\sum_{j\ge1}j^{-2}<\infty\). On a ball of radius \(2\|G^{-1}\||\Delta|\) the fixed-inverse Newton map \(v\mapsto v-G^{-1}(T(v)-T(0)-\Delta)\) maps the ball into itself and is a contraction for large \(N\) (\(J^{5/2}k/N\to0\)). It therefore attains the exact target. The resulting circle diffeomorphism \(t\mapsto t+b(t)\cdot v\) has derivative \(1+O(J^{3/2}k/N)=1+O(\delta)\), \(\delta=J^{3/2}k/N=o(1)\), and is strictly increasing. This uses the genuine native Fourier prefix and is the standard finite-inverse mechanism behind TRACE632/1219, not a claim of a new Newton method. Its first coordinate preserves the already correct determinant.
+
+The \(2k\) replacements change (1) by at most \(C R k/N\) for \(L\le R\), by bounding the probability that any deleted or inserted point hits the test window. The common rotation costs zero. For the smooth correction parameterize the target origin by the image of the source origin: its Jacobian differs from one by \(O(\delta)\), and the preimage of a test interval of length \(L\) then has length \(L+O(\delta L)\) with the same initial origin. A discrepant count requires a level in an \(O(\delta L)\)-wide neighborhood of the nominal terminal endpoint. Its mean is \(O(\delta L)\), solely by integrating a fixed set of levels over uniform translation. This proves the parity bound in (4). The same coupling bounds the probability of unequal count vectors for any fixed finite family of translated intervals: their starts as well as their ends move by \(O(\delta R)\) relative to the common origin when all their endpoints are in a fixed \([-R,R]\). The density change costs \(O(\delta)\). Uniform intensities ensure tightness of the point processes; equality up to \(o(1)\) of bounded count tests on fixed rational windows then gives the same weak subsequential laws (any stationary subsequential limit has no atom at deterministic endpoints by the uniform mean bound). The increasingly strong distortion on huge unfolded windows is not concealed by a claim of uniform local-law approximation at every scale.
+
+The two corrected groups still have diameters \(o(1)\), their centers are separated by \(s_0+o(1)\), and every other point is at circular distance \(\ge H\) from the first center eventually, because the diffeomorphism has derivative \(1+O(\delta)\). Thus \(k^2\) distinct-label cross pairs lie inside any fixed positive test neighborhood of \(s_0\). Below we make all oriented distances distinct, so the exact curvature identity applies to the comparison as well.
+
+\subsubsection{3. Why the actual complete high band of the comparison has to be large}\label{dirac2274-2278-curvature-why-the-actual-complete-high-band-of-the-comparison-has-to-be-large}
+
+Fix a nonzero nonnegative smooth \(\psi\) compactly supported strictly inside \((5/4,7/4)\), where the true weight \(w\) is bounded below on this support. Use the genuine positive-clock packet \[
+ W_N(x)=N^{-1}\sum_m\psi(m/N)e^{2\pi i m x/N}.
+\] Poisson summation, or repeated finite differences, gives \(|W_N(x)|\le C_b(1+\operatorname{dist}(x,N\mathbb Z))^{-b}\) for each fixed \(b\). On bounded unfolded arguments this converges uniformly to \(W(x)=\int\psi(t)e^{2\pi itx}dt\). Since the argument is not constant on an interval of positive \(\psi\), \(|W(s_0)|<W(0)\) strictly for every prescribed \(s_0>0\). Center \(W_N\) at the first group's center \(y'\). The two groups contribute \(k(W(0)+W(s_0)+o(1))\), of modulus \(\ge c_{s_0} k\). All outside levels cost \(O_b(N H^{-b})=o(k)\), say \(b=8\). The coherent sum cannot be canceled by the surrounding unmodified spectrum even after exact short-trace restoration. Cauchy--Schwarz on the \emph{true band} gives \[
+ \left|\sum_i W_N(u_i(A'_N)-y')\right|^2
+ \le V_N(A'_N)\sum_m\frac{|\psi(m/N)|^2}{w(m/N)}
+ \le C N V_N(A'_N),
+\] with zero-over-zero terms omitted. This proves the last bound in (4).
+
+The corrected spectrum is simple. In its self-inversive secular coefficient space, fixing its determinant and first \(J\) complex traces fixes the two endpoint blocks and leaves the middle real/imaginary coefficient pairs as free coordinates for odd \(N\). Simple circle roots are relatively open there: disjoint inversion-invariant tiny neighborhoods each contain exactly one root after a small self-inversive perturbation, and it must be unitary. Choose such perturbations as small as needed (for instance all root shifts \(<N^{-5}\) unfolded) to retain every geometric and quantitative assertion above. For any prescribed countable base field enlarge it by conjugation and all actual constrained coefficient values at the countably many levels. Choose the free real coordinates in the respective open boxes to be jointly algebraically independent over the resulting countable field. Every finite multilevel polynomial in secular coefficients and conjugates nonzero at the actual spectra is a nonzero polynomial on the same product of affine constraint spaces, so it remains nonzero at these generic choices. This is the qualitative nonvanishing argument used in the paraorthogonal negative comparator, not equality of extra physical data. In particular include the algebraic numbers in the initial field. For each nonconstant charge vector and each nonzero algebraic target take the symmetric product of the charge-minus-target polynomial over all eigenvalue label permutations, clearing determinant powers. TRACE2217 makes this polynomial nonzero at the native pin; it stays nonzero here. Thus (2) also holds for the new arrays. Tiny root perturbations cannot affect the parity estimate since each moved level changes translated interval parity on at most twice its displacement divided by the circumference. One may use the original eigenbasis with any chosen assignment of these simple phases. Neither the actual kick-cat factorization, exact independent long phases, nor a uniform curvature variation bound is among the preserved inputs.
+
+\textbf{Prior scope and boundary.} TRACE2262 established the unweighted parity/sign autocorrelation and a weak-Sine harmonic necessity; TRACE2217 supplies all-order native charge independence; TRACE1742 reconstructs algebraic comparison families from a physical ordered ratio by secular monodromy. Here one observes only a bounded common-origin interval curve at the literal pin, obtains the actual local pair measure by variation, and reconstructs against arbitrary competitors, including originally coincident or cancellation-prone ones. TRACE1180 separated weak Poisson from high-band moment behavior in synthetic arrays, TRACE1578 preserved true low traces and a weak microscopic law under a rare near-collision, and TRACE632/1219 already construct high/low canonical comparisons from a true Fourier prefix. The obstruction in (4) simultaneously shadows the \emph{actual unknown local counting law}, restores its exact logarithmic prefix, forces variation blow-up at an arbitrarily prescribed \textbf{nonzero} separation, and quantitatively forces the full canonical energy to diverge without long-clock information on the native background. Equality in (2)--(3) is an exact native reduction, not an evaluation of \(V_N(U_N)\) or a derivation of the sine-kernel pair law from weak convergence of \(P_{U_N}\).
+
+\noindent\textbf{BGS-TRACE-2275.} \BgsSource{mathematics/fixed-map/native_growing_smooth_gauge_operator_stability.md}{Proof source.}\par
+\paragraph{Growing smooth-gauge corridor.}
+\BgsSource{mathematics/fixed-map/native_growing_smooth_gauge_operator_stability.md}{Growing-gauge source.}
+Keep the preceding unchanged native $U_N$, centered fixed smooth $H_N$, comparison $V_N(s)=e^{isH_N/N}U_N$, one Haar origin and notation $R_s,E_s$. If $B_N\ge1$ and $B_N=o(\sqrt{\log N})$, the operator-valued conclusions hold uniformly over this growing interval:
+\[
+\begin{aligned}
+\int \sup_{|s|\le B_N}\|R_s-R_0\|_{\rm HS}^2\,dX
+&\le C B_N^2/\log N,\\
+\int \sup_{|s|\le B_N}\|E_s(f)-E_0(f)\|_{\rm HS}^2\,dX
+&\le C_f B_N^2/\log N,\\
+\int \sup_{|s|\le B_N}\|E_s(f)-E_0(f)\|_1\,dX
+&\le C_f B_N/\sqrt{\log N}.
+\end{aligned}
+\]
+Here $f$ is compactly supported Lipschitz. For each fixed finite union $I$ of bounded intervals,
+\[
+\sup_{|s|\le B_N}\int\|E_s(1_I)-E_0(1_I)\|_1\,dX
+\le C_I (B_N/\sqrt{\log N})^{1/2}.
+\]
+All norms are ordinary unnormalized Schatten norms. This is stronger than the registered smooth-family eigenangle-only comparison; the new assertion controls changes of the physical local spectral subspaces as well, without any count moment.
+
+For $T=\lfloor c\log N\rfloor$, the normalized HS difference of the $t$-conjugates of $H_N$ under $V_N(s)$ and $U_N$ is at most $C_h t|s|/N$ by unitarity telescoping and $\|V_N(s)-U_N\|\le C_h|s|/N$. Thus the native log-average bound $O((\log N)^{-1/2})$ persists uniformly in $s$, and the same finite Cesaro multiplier lower bound on turn gap at most $c'/\log N$ gives instantaneous normalized HS stripe square $O(1/\log N)$ in the actual eigenbasis of $V_N(s)$. The exact differentiable resolvent path gives
+\[
+R_s'=-i R_s H_N(e^{-2\pi iX}V_N(s))R_s.
+\]
+The unitary factor commutes with $R_s$. Apply the preceding pair-resolvent weight estimate and the instantaneous stripe bound in that eigenbasis, without a growing inverse comparison factor. It gives $\int\|R_s'\|_{\rm HS}^2dX\le C/\log N$ uniformly. Integrate along the parameter interval with Cauchy--Schwarz to obtain the first bound; the fixed scalar Lipschitz coordinate and mixed-basis HS inequality give the second.
+
+For the third bound, at each fixed $X,N$ the effect $E_s(f)$ is a finite-dimensional Lipschitz matrix path and hence differentiable a.e. real $s$, with HS derivative norm at most $C_f\|R_s'\|_{\rm HS}$ by difference quotients. Let the support of $f$ lie in $[-K,K]$. For sufficiently small parameter increment $\delta$, the local count of $V_N(s+\delta)$ in that support is bounded by the count of $V_N(s)$ in $[-K-1,K+1]$; actual continuous ordered eigenangles move unfolded distance at most $C_h|\delta|$ by the same spectral-flow argument. The difference quotient rank is therefore at most twice that last count. At a differentiability point its limiting derivative retains that rank bound by closedness of the vanishing-minor condition, also at spectral collisions. The expected rank bound is $\le4(K+1)$ for every fixed $s$ by exact origin intensity. Measurability follows by taking a countable vanishing difference quotient and zero on failure; Fubini gives joint differentiability up to a null set. Schatten Cauchy--Schwarz and Cauchy in origin give $\int\|E_s'(f)\|_1dX\le C_f/\sqrt{\log N}$ a.e. $s$. Integrate the absolute-continuity bound over $[-B_N,B_N]$, proving the third estimate with constant linear in the sup and Lipschitz norms for fixed support. This avoids any rank penalty from the entire growing path. For a sharp interval indicator, a Lipschitz smoothing in boundary collars of width $\eta$ costs $O_I(\eta)$ in integrated trace norm for each fixed $s$ by exact intensity; combine with the third bound to obtain $C_I(\eta+B_N/(\eta\sqrt{\log N}))$. Optimize at $\eta=(B_N/\sqrt{\log N})^{1/2}$. The supremum for discontinuous projections is outside the expectation. No growing-corridor almost-sure origin claim, direct second count moment estimate, canonical pair limit, or proof of BGS is made.
+
+\noindent\textbf{BGS-TRACE-2275.} \BgsSource{mathematics/fixed-map/native_all_weyl_path_microscopic_operator_stability.md}{Proof source.}\par
+\paragraph{All-Weyl ordered path extension on the literal tower.}
+\BgsSource{mathematics/fixed-map/native_all_weyl_path_microscopic_operator_stability.md}{All-Weyl path source.}
+On $N=41^n$ use the actual full logarithmic nonzero-row bound of TRACE1506. For arbitrary dimension-dependent, measurable selfadjoint traceless generators $H_N(s)=\sum_{a\ne0}h_a(s)W_a$ on a finite parameter interval, with the original centered residue Weyl normalization, put
+\[
+a_N(s)=\sum_{a\ne0}|h_a(s)|,\quad A_N=\int a_N(s)ds,\quad
+V'_N(s)=iH_N(s)V_N(s)/N,\quad V_N(0)=U_N.
+\]
+Assume the integrated coefficient norm is finite and $A_N=o(\sqrt{\log N})$. The unique absolutely continuous unitary path includes arbitrary time-ordered Weyl-pulse products and macroscopic moving labels. For a common Haar origin and the preceding notation of resolvents and compactly supported Lipschitz effects,
+\[
+\begin{aligned}
+\int \sup_s\|R_s-R_0\|_{\rm HS}^2\,dX
+&\le C_z A_N^2/\log N,\\
+\int \sup_s\|E_s(f)-E_0(f)\|_{\rm HS}^2\,dX
+&\le C_f A_N^2/\log N,\\
+\int \sup_s\|E_s(f)-E_0(f)\|_1\,dX
+&\le C_f A_N/\sqrt{\log N}.
+\end{aligned}
+\]
+For a fixed finite union of bounded intervals $I$,
+\[
+\sup_s\int\|E_s(1_I)-E_0(1_I)\|_1\,dX
+\le C_I(A_N/\sqrt{\log N})^{1/2}.
+\]
+If $A_N=0$ equality holds identically. Norms are ordinary unnormalized Schatten norms. Constants do not depend on the path order, number of pulses, moving labels or parameter length. A nonzero normalized trace of the generator is removed by its calculated scalar path first. This is an averaged-origin statement, not an almost-sure origin comparison for nonsmooth gauges.
+
+TRACE1506's actual all-nonzero-label autocorrelation bound through $T=\lfloor c\log N\rfloor$ dates gives normalized HS Cesaro norm $O((\log N)^{-1/2})$ for every $W_a$, $a\ne0$. Taking the coefficient triangle gives $C a_N(s)/\sqrt{\log N}$ for the native average of the instantaneous $H_N(s)$. Unitary Duhamel gives $\|V_N(s)-U_N\|\le A_N/N$ and $\|H_N(s)\|,\|H_N(s)\|_{2,N}\le a_N(s)$. The two fixed-unitary adjoint averages for the instantaneous matrix under $V_N(s)$ and $U_N$ differ by at most $C a_N(s)A_N\log N/N$ by telescoping the two unitary powers. Uniformly $s$ this is absorbed in $C a_N(s)/\sqrt{\log N}$. The scalar Cesaro multiplier lower bound on turn gap at most $c_2/\log N$ then gives instantaneous normalized HS stripe square $\le C a_N(s)^2/\log N$. This uses the full native row estimate, not Egorov for a moving high-frequency symbol.
+
+The AC resolvent derivative is $R_s'=-iR_s H_N(s)e^{-2\pi iX}V_N(s)R_s$ a.e.; its HS norm equals that of $R_s H_N(s) R_s$ by commutation of the unitary factor and its resolvent. In its instantaneous eigenbasis the integrated pair-resolvent square weight is bounded by $C_z/[N(1+N|t_i-t_j|_{\mathbb T})^2]$. Split the gaps in the preceding stripe from larger gaps, whose weight is $O((\log N/N)^2)$ and total normalized HS square is at most $a_N(s)^2$. Thus $\int\|R_s'\|_{\rm HS}^2dX\le C_z a_N(s)^2/\log N$. Path variation and Minkowski in origin give the first bound, with total integrated length rather than peak generator size. The shared resolvent coordinate and mixed-basis HS inequality give the second and the AC effect derivative bound $\|E_s'(f)\|_{\rm HS}\le C_f\|R_s'\|_{\rm HS}$.
+
+For support $[-K,K]$, at a differentiability point rank of $E_s'(f)$ is bounded by twice the instantaneous count in $[-K-1,K+1]$: the finite unitary path and its full eigenangle list, with multiplicities, are continuous; small increments have support count bounded by that enlarged instantaneous count; ranks of difference quotients survive the limit by closedness of the vanishing-minor condition. Joint derivatives can be defined measurably by a countable vanishing difference quotient and zero on failure; Fubini gives joint differentiability up to a null set. The expected rank bound is $\le4(K+1)$ for every fixed $s$ by exact origin intensity. Schatten Cauchy and Cauchy in origin yield $\int\|E_s'(f)\|_1dX\le C_f a_N(s)/\sqrt{\log N}$ a.e. $s$, so integration proves the third estimate; its constant is linear in the sup and Lipschitz norms for fixed support. Approximate a sharp interval indicator on boundary collars by a Lipschitz test, costing $C_I\eta$ in integrated trace norm for each fixed matrix; combine to get $C_I(\eta+A_N/(\eta\sqrt{\log N}))$ and optimize at $\eta=(A_N/\sqrt{\log N})^{1/2}$.
+
+Conditioning allows random paths independent of the one common origin and satisfying the same length budget. This is a stability/transfer theorem, not a local randomization mechanism: ordinary full-matrix Brownian evolution at local relaxation scale does not meet the small displacement corridor. It does not bound the actual local count second moment or evaluate the literal canonical pair scalar, and does not prove Sine$_2$.
+
+\noindent\textbf{BGS-TRACE-2275.} \BgsSource{mathematics/fixed-map/native_all_weyl_trace_resolvent_radial_stability.md}{Proof source.}\par
+\paragraph{Full trace-norm radial resolvent and log-ratio stability.}
+\BgsSource{mathematics/fixed-map/native_all_weyl_trace_resolvent_radial_stability.md}{Radial trace-resolvent source.}
+In the preceding all-Weyl ordered path,
+\[
+\int \sup_s\|R_s(X,z)-R_0(X,z)\|_1dX
+\le C_z A_N/\sqrt{\log N}.
+\]
+Constants are uniform on compact positive real $z$ intervals. This also applies to the all-odd fixed smooth growing-gauge corridor by its instantaneous stripe estimate. Write $A_s=N(e^{-2\pi iX}V_s-I)$ and define the continuously lifted complex radial log determinant increment
+\[
+L_s(X;z_1,z_2)=-\int_{z_1}^{z_2}\operatorname{Tr} R_s(X,z)\,dz,
+\quad 0<z_1\le z_2<\infty.
+\]
+Its exponential is exactly $\det(A_s-z_2I)/\det(A_s-z_1I)$. Then
+\[
+\int \sup_s |L_s(X;z_1,z_2)-L_0(X;z_1,z_2)|\,dX
+\le C_{z_1,z_2} A_N/\sqrt{\log N}.
+\]
+This concerns the complete radial resolvent and finite log-ratio increments, not an absolute logarithm law.
+
+Indeed at a.e. instantaneous parameter write $a=a_N(s)$. The preceding native stripe square at turn gaps $\le c/\log N$ is bounded by $Ca^2/\log N$, total normalized HS square by $a^2$. Split the instantaneous unfolded labels at each origin into spectral projectors $P_j$: $|t|<1$ for $j=0$, $2^{j-1}\le |t|<2^j$ for $j\ge1$, truncating the seam. Expected rank of $P_j$ is at most $C2^j$ by exact intensity; $\|R_s P_j\|\le C_z2^{-j}$. For a block $Z_{jl}=P_j R_s H_N(s) R_s P_l$, the rank is at most the smaller of the two counts, with expected rank $\le C2^{\min(j,l)}$. Each ordered eigenpair contributing to its HS square has overlap of origin annuli at most $C2^{\min(j,l)}/N$. If $2^{\max(j,l)}\le cN/(4\log N)$, all such pairs have turn gap in the instantaneous log stripe; the resolvent weights yield
+\[
+\int\|Z_{jl}\|_{\rm HS}^2dX
+\le \frac{C_z a^2}{\log N}2^{\min(j,l)-2j-2l}.
+\]
+For other pairs the same bound without $1/\log N$ uses the total HS square. Hence the trace-versus-HS rank inequality and Cauchy in origin give $\int\|Z_{jl}\|_1dX\le C_z a\,2^{-\max(j,l)}$ times $(\log N)^{-1/2}$ in the near region and one otherwise. There are $2m+1$ ordered dyadic pairs of maximum $m$; their weighted series $\sum_{m\ge0}(2m+1)2^{-m}$ converges. The far tail beginning at $2^m\asymp N/\log N$ costs $O((\log N)^2/N)$. Summing the blocks and using the exact resolvent derivative, whose trace norm equals that of $R_s H_N(s)R_s$, gives $\int\|R_s'\|_1dX\le C_z a_N(s)/\sqrt{\log N}$. Integrate path variation, then integrate in $z$ using $|\operatorname{Tr}D|\le\|D\|_1$ to prove both assertions. Ranks of the annuli may grow; only their exact origin expectations were used. No new count moment, canonical Heisenberg limit or BGS theorem follows.
+
+\noindent\textbf{BGS-TRACE-2275.} \BgsSource{mathematics/fixed-map/native_all_weyl_small_radial_corridor.md}{Proof source.}\par
+\paragraph{Uniform shrinking radial coordinate.}
+\BgsSource{mathematics/fixed-map/native_all_weyl_small_radial_corridor.md}{Small radial corridor source.}
+Uniformly every $0<z\le1$, the full ordinary trace-norm stability is
+\[
+\int \sup_s\|R_s(X,z)-R_0(X,z)\|_1dX
+\le C A_N/(z\sqrt{\log N}).
+\]
+Consequently for any deterministic $0<z_N\le1$, the complex continuously lifted log-ratio increment to the fixed radius obeys
+\[
+\int\sup_s|L_s(X;z_N,1)-L_0(X;z_N,1)|dX
+\le C A_N\log(1/z_N)/\sqrt{\log N}.
+\]
+In particular a genuinely shrinking microscopic radial coordinate is allowed if $A_N\log(1/z_N)=o(\sqrt{\log N})$; the claim does not reach the extreme $e^{-N^2}$ regulator.
+
+Replace the preceding dyadic annular scales by $z2^j$. The rank expectation and pair overlap each obtain a factor $z$, while the resolvent bound is $C/(z2^j)$. Thus the HS square estimate has a factor $z^{-3}$, and the rank-times-HS trace norm estimate contributes $z^{-1}$. The near condition is now $z2^{\max(j,l)}\le cN/(4\log N)$. Summing the resulting trace block bounds $Ca_N(s)2^{-\max(j,l)}/(z\sqrt{\log N})$ over this region uses the same convergent series, and summing the rest without $1/\sqrt{\log N}$ costs $O(a_N(s)\log N\log(N/z)/N)$. This is absorbed uniformly into $C a_N(s)/(z\sqrt{\log N})$ because $z\log(N/z)\le\log N+1$ for $0<z\le1$. Integrate the actual trace-resolvent derivative along the path and then integrate its difference over $z$ from $z_N$ to $1$, proving both assertions and the analogous all-odd fixed smooth statement. This bounds relative radial increments, not an absolute logarithm law, local count moments or the canonical pair statistic.
+
+\noindent\textbf{BGS-TRACE-2275.} \BgsSource{mathematics/fixed-map/native_trace_norm_effect_cayley_refinement.md}{Proof source.}\par
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+% Source native_trace_norm_effect_cayley_refinement.md SHA256 e2e9540b50a60f72e414e9bf42a186733691d2bc659ff5227430e4d392b9fd92
+\noindent\BgsSource{mathematics/fixed-map/native_trace_norm_effect_cayley_refinement.md}{Proof source.}\par
+\subsection{Exact unitary Cayley refinement of averaged microscopic
+spectral-effect
+stability}
+
+Retain the arbitrary unitaries \(A_N,B_N\) and common-turn-origin
+microscopic effects from the preceding trace-norm projector theorem. Write
+\(\epsilon=\|B_N-A_N\|_1\) in ordinary unnormalized trace norm. For all
+sufficiently large \(N\) and \(0<\epsilon\le1\), we improve the
+preceding effect and interval estimates: \[
+\begin{split}
+ \int\|E_B(X;f)-E_A(X;f)\|_1\,dX
+  &\le C_f\epsilon ,\\
+ \int\|E_B(X;f)-E_A(X;f)\|_1\,dX
+  &\le C_f\epsilon^{2/3} ,\\
+ \int\|P_B(X,I)-P_A(X,I)\|_1\,dX
+  &\le C_I\sqrt\epsilon .
+\end{split}                                                     \tag{1}
+\] The first line holds for $f\in C_c^3(\mathbb R)$, the second for compactly supported Lipschitz $f$, and the third for a fixed finite union $I$ of bounded intervals. Here complex \(f\) is allowed; endpoint conventions are arbitrary,
+and constants depend on the fixed support and stated norms but not on
+\(N,\epsilon\), or the unitaries. In the actual native near scalar-shift
+application of that paper, this upgrades (3) to \(C_I\sqrt\epsilon\) and
+(4) to \(C_{h,R}((\log N)^{-1}+\sqrt\epsilon)\) without a new dynamical
+assumption. The result remains an averaged operator-space comparison,
+not a local count moment, a full physical gradient bound, or a proof of
+BGS.
+
+\paragraph{Exact normal resolvent circle becomes a
+unitary}
+
+Fix \(z>0\), set \(c=N+z\) and \(k=c^2-N^2=2Nz+z^2\). The scalar
+coordinate of the preceding local resolvent is
+\(r_N(t)=[N\zeta-c]^{-1}\) for \(\zeta=e^{2\pi it/N}\). Its affine
+transform \[
+ C_N(t)=\frac{k r_N(t)+c}{N}=\frac{c\zeta-N}{N\zeta-c}
+\] has modulus one exactly, since numerator and denominator have the
+same modulus. Its Möbius map of the unit circle is bijective (the
+fractional linear determinant is \(N^2-c^2\ne0\)). Hence
+\(C_A(X)=(kR_A(X,z)+cI)/N\) and \(C_B(X)\) are genuine normal unitary
+matrices with exactly these transformed spectral values. The previous
+integrated trace-norm resolvent bound gives \[
+ \int\|C_B(X)-C_A(X)\|_1\,dX\le C_z\epsilon,                 \tag{2}
+\] because \(k/N=2z+z^2/N\) is bounded. The affine constant cancels.
+
+For a fixed compactly supported smooth \(f\), let the scalar function
+\(g_N\) on the ordinary unit circle be \(g_N(C_N(t))=f(t)\), with the
+original unfolded coordinate \(t\) in \([-N/2,N/2)\). It is well-defined
+and smooth across the unfolded seam for large \(N\) because the support
+stays in a fixed bounded interval. On any fixed enlarged interval
+\([-K-1,K+1]\) around the support its angular inverse chart has
+derivatives of each fixed order bounded uniformly in \(N\). To check
+this, direct differentiation gives \[
+ |C_N'(t)|=(2\pi k/N)|r_N(t)|^2,
+\] uniformly bounded above and separated below from zero there: both
+upper and lower bounds on the resolvent denominator are fixed positive
+constants on a fixed unfolded interval. Successive differentiation of
+the reciprocal, using \(N(e^{2\pi it/N}-1)\) and its derivatives, gives
+uniformly bounded derivatives of each fixed order, and likewise of the
+local inverse by the chain rule. The angular derivative of a unit
+circle-valued curve has magnitude \(|C_N'(t)|\), with nonzero fixed
+orientation on this arc. Choose an angular chart covering the support
+image, rotating its seam if needed; the original Möbius bijection
+ensures it is a proper arc. Outside that image \(g_N\) is zero and all
+derivatives vanish for smooth compactly supported f.~Thus for
+\(j=1,2,3\) and \(q=1,2\), \[
+ \|g_N^{(j)}\|_{L^q(\mathbb T)}\le C_{K,z}
+      \sum_{\ell=1}^j \|f^{(\ell)}\|_{L^q(\mathbb R)}.       \tag{3}
+\] Rotation of the circular chart does not affect these norms or Fourier
+magnitudes. Derivatives here use turns; the constant \(2\pi\) factors
+are absorbed.
+
+For every circular \(g\) with
+\(\sum_{m\in\mathbb Z}|m||\widehat g(m)|<\infty\), exact Fourier
+functional calculus and unitary telescoping yield \[
+ \|g(C_B)-g(C_A)\|_1
+    \le \left(\sum_m |m||\widehat g(m)|\right)\|C_B-C_A\|_1.
+\] Negative powers obey the same bound because inverse unitary
+difference has identical trace norm. With \(g=g_N\), the two effects are
+exactly \(E_B(X;f),E_A(X;f)\) by normal functional calculus. Thus \[
+ \int\|E_B(X;f)-E_A(X;f)\|_1\,dX
+       \le C_z\epsilon\sum_m |m||\widehat g_N(m)|.            \tag{4}
+\] For fixed \(C_c^3\) f, integrate by parts three times and use (3);
+the sum of \(|m|^{-2}\) converges. This proves the first line of (1). No
+dimension-dependent eigenbasis or operator-Lipschitz theorem is used.
+
+\paragraph{Sharp-window and Lipschitz
+refinements}
+
+Let \(f_\eta=1_I*\phi_\eta\) use a fixed smooth nonnegative compactly
+supported probability mollifier at scale \(0<\eta\le1\), on the unfolded
+real line. The support stays in a fixed enlargement of I; it differs
+from the original interval indicator only in \(O(\eta)\) endpoint
+collars and is bounded between zero and one. The distributional
+derivative of the finite union indicator is a bounded-total-variation
+finite signed endpoint measure. Hence \(\|f_\eta'\|_1\le C_I\),
+\(\|f_\eta''\|_1\le C_I/\eta\), \(\|f_\eta'''\|_1\le C_I/\eta^2\). By
+(3) the corresponding \(g_N\) has first and third derivative \(L^1\)
+norms bounded by \(C_I\) and \(C_I\eta^{-2}\). Fourier integration by
+parts of orders one and three gives \[
+ \sum_{m\ne0}|m||\widehat g_N(m)|
+       \le C_I\sum_{m\ge1}\min(1,\eta^{-2}m^{-2})
+       \le C_I/\eta,
+\] by splitting at \(m=\lceil1/\eta\rceil\). For each of the two
+matrices the integrated trace norm of the indicator effect minus the
+smoothed effect is at most \(C_I\eta\), by exact origin intensity as in
+the preceding lemma. Combining (4) gives \(C_I(\eta+\epsilon/\eta)\);
+choose \(\eta=\sqrt\epsilon\). This proves the sharper interval estimate
+in (1). No sharpness of the exponent itself is asserted.
+
+For compactly supported Lipschitz \(f\), take \(f_\eta=f*\phi_\eta\),
+whose sup difference from \(f\) is \(O_f(\eta)\), with fixed compact
+support enlargement. Exact intensity gives corresponding integrated
+trace-norm replacement cost \(O_f(\eta)\) for each matrix separately.
+Its first derivative is bounded in \(L^2\) uniformly, and second and
+third derivative \(L^2\) norms are \(O_f(\eta^{-1})\) and
+\(O_f(\eta^{-2})\), respectively, by convolution of the weak first
+derivative against the mollifier derivatives. Formula (3) yields
+\(\|g_N'\|_2=O_f(1)\) and \(\|g_N'''\|_2=O_f(\eta^{-2})\).
+Cauchy--Schwarz and Parseval on frequencies up to
+\(M=\lceil1/\eta\rceil\) and the high tail separately give \[
+ \begin{split}
+ \sum_{0<|m|\le M}|m||\hat g_N(m)|&\le C_f\sqrt M,\\
+ \sum_{|m|>M}|m||\hat g_N(m)|&\le C_f
+           \Big(\sum_{|m|>M}|m|^{-4}\Big)^{1/2}\eta^{-2}
+           \le C_f M^{-3/2}\eta^{-2}.
+ \end{split}
+\] Thus weighted Fourier sum \(O_f(\eta^{-1/2})\). Equation (4) and the
+two replacement costs give total \(O_f(\eta+\epsilon\eta^{-1/2})\);
+choose \(\eta=\epsilon^{2/3}\) to obtain the second line of (1).
+
+The native application of the preceding trace-norm-proximity lemma uses
+only the integrated projection estimate and the unchanged log-time
+centered-observable stripe bound, so substituting the sharper projection
+estimate proves exactly the improved two assertions stated above. No
+prior occupancy cap, higher order local count, or growth of window
+lengths was needed.
+
+\par\endgroup
+
+\noindent\textbf{BGS-TRACE-2276.} \BgsSource{mathematics/fixed-map/native_full_unmarked_pin_effective_archimedean_polynomial_escape.md}{Proof source.}\par
+% Source SHA256 fea89b0ff2adadf3bd64f6b854f5ccc4a13d16ba0858a4f941204060d9cbaa7d
+\subsection{An explicit Archimedean escape floor for all moderate-degree polynomial predictions of the two literal Heisenberg bands}\label{dirac2274-2278-effective-an-explicit-archimedean-escape-floor-for-all-moderate-degree-polynomial-predictions-of-the-two-literal-heisenberg-bands}
+
+Keep \(N=41^n\), \(n\ge1\), the original coupling \(10^{-80}\), and the unchanged complete pair of real readings \((D_N,V_N)\) at \(t=1\). No clock or parameter averaging is used. Put \(J=N(N-1)\) and use exactly the positive constants of the existing native FM-011 gap floor: \[\begin{gathered}
+d_*=4NN!,\quad Q_*=N!(2000^2d_*)^N,\quad K_*=N2^{14d_*J},\quad C_*=(2N^2)^N2^J,\\
+D_*=2Nd_*JQ_*,\quad H_*=(K_*^JC_*)^{d_*},\quad q_*=800Q_*10^{80},\quad S_*=6d_*N(N!)D_*,\\
+\mathcal B_N=3d_*S_*^N\log H_*+(2Nq_*S_*)^{18S_*^N}+Jd_*\log(2K_*).
+\end{gathered}\] For every nonzero \(P\in\mathbb Z[X,Y]\) of total degree \(d\le N/8\) with all coefficient absolute values at most \(2^{N^2/8}\), simultaneously, \[ \boxed{\quad |P(D_N,V_N)|\ge N^{-4d}\exp(-\mathcal B_N).\quad} \] In particular \(V_N\ge N^{-4}e^{-\mathcal B_N}\) and \(|V_N-8/3|\ge (3N^4)^{-1}e^{-\mathcal B_N}\). Also \(D_N\) and \(V_N\) cannot satisfy approximate relations within this radius even with a different polynomial chosen at every level from the indicated growing class. This is a genuine positive bound on the actual unmarked pair, but its numerical scale is extremely far below the required BGS plateau. In particular it is consistent with \(V_N\to0\), \(V_N\to8/3\), and subsequential oscillation. The underlying transcendence measure is not new; the new part is the simultaneous physical two-reading nonvanishing and the demonstration that this entire growing polynomial class fits the \emph{unchanged} FM-011 arithmetic budget.
+
+\textbf{Proof.} Denote the simple algebraic eigenvalues and projectors of the true Hermitian kick generator by \(a_j,P_j\). Take the independent formal torus model \(\mathcal U(X)=\sum_j X_jP_jM_N\), with formal inverse \(M_N^{-1}\sum_jX_j^{-1}P_j\). On the unit torus these matrices are unitary and inverse. In the formal Laurent construction of each squared trace, multiply the trace of the forward power by that of the inverse power. The result is a Laurent polynomial \(I_m(X)\) of total absolute exponent at most \(2m\); it is the actual squared intensity on the unit torus. Thus \(D(X),V(X)\) are exactly the stated sums of these \(I_m\) with rational weights. Explicitly \(N^4D=2N\sum_{m<N}(N-m)I_m\) and \(N^4V=16\sum_{5N/4<m<7N/4}(N-2|2m-3N|)^2I_m\), with positive \(m\) only. On any such unit torus, \(0\le D\le N-1\) and \(0\le V\le16N\) by \(I_m\le N^2\). These bounds remain valid after each coefficient embedding as in FM-011 because the embedded generator projectors are orthogonal and the embedded metaplectic Fourier matrix stays unitary.
+
+Set \(G(X)=N^{4d}P(D(X),V(X))\). Its total absolute exponent is at most \((7N/2)d\le J\), and its unit-torus norm in any embedding is at most \[ (d+1)^2\,2^{N^2/8}(17N^5)^d\le2^J. \] Indeed \(17N^5\le2^N\) for all \(N\ge41\) (check at \(41\) and use \((1+1/N)^5<2\) thereafter), \((d+1)^2\le2^N\) and \(N^2/4+N\le J\). The same FM-011 integer \(K\le K_*\) makes \(KP_jM_N\) integral; \(KM_N^{-1}P_j\) is likewise integral by Hermitian adjunction, which preserves algebraic integers. Hence \(K^J G\) has algebraic-integer coefficients: \(N^{4d}\) cleared all rational weights and every expanded word uses at most \(J\) matrix factors. Since \(|\sigma G|\le2^J\) throughout the independent torus, Fourier coefficient extraction bounds each conjugate Laurent coefficient by \(2^J\). There are at most \((2J+1)^N\le(2N^2)^N\) such monomials. Consequently every embedded \(K^J G\) has coefficient \(\ell^1\) norm at most \(K_*^J C_*\).
+
+Apply the arithmetic coordinates from FM-011, equations (4)--(5), without changing them: the exponent basis has size \(r\le N\), local integer exponent entries \(|n_{kj}|\le Q_*\), actual common denominator \(q=800g10^{80}\le q_*\), conjugate exponent bound \(2N\), joint coefficient field degree at most \(d_*\), and unit physical coordinates \(Z_k=e^{\alpha_k}\). The Laurent substitution \(X_j=\prod Z_k^{n_{kj}}\) leaves \(K^JG\) nonzero because its physical value is \(K^JN^{4d}P(D_N,V_N)\ne0\) by the new consecutive two-reading arithmetic theorem, source the preceding two-reading theorem. Each new coordinate exponent has modulus at most \(JQ_*\). Taking the coefficient-field norm of the \textbf{scaled} Laurent polynomial, and clearing negative exponents by a single monomial, gives a nonzero integer polynomial of total degree at most \(D_*\) and coefficient bound at most \(H_*\) by the same norm argument. Its physical absolute value is at most \((2K_*)^{Jd_*}|G(X^*)|\): the identity factor is \(K^JG(X^*)\), and all the other coefficient embeddings are bounded on the same unit-modulus variables by \(K^J2^J\). This does not substitute conjugates of the fixed transcendental torus coordinates.
+
+The applicable external input is \href{https://arxiv.org/abs/1607.00579}{D. Roy, \emph{Une version effective du théorème de Lindemann--Weierstrass}, Theorem 1.1}, with its hypotheses and the model-specific arithmetic data checked in \href{frozen_effective_gap_floor.md}{FM-011}. The resulting lower bound for the normed integer polynomial is \(\exp[-3d_*S_*^N\log H_*-(2Nq_*S_*)^{18S_*^N}]\). Dividing the actual bound by the nonidentity coefficient factors and by \(N^{4d}\) gives exactly the statement. In particular there is no assertion that the upper numerical bound \(q_*\) itself is an integrality denominator. From the displayed factorial constants one has \(\log S_*=O(N^2\log N)\) and \(\mathcal B_N\le\exp(\exp(O(N^3\log N)))\). This is an effective arithmetic floor only. The exponentially invisible paraorthogonal comparators explain why mere qualitative nonvanishing and the correct short spectral data do not provide a physically useful floor.
+
+\noindent\textbf{BGS-TRACE-2276.} \BgsSource{mathematics/fixed-map/nonnative_exact_unmarked_native_prefix_exponential_band_extremizers.md}{Proof source.}\par
+% Source SHA256 0ed6e4b4707b7fabdc12f9585b8bc925bf45c6948638e91e188fe7ac22a713fe
+\subsection{Explicit algebraic completions of the true nonlinear trace prefix with exponentially invisible complete Heisenberg band}\label{dirac2274-2278-extremal-explicit-algebraic-completions-of-the-true-nonlinear-trace-prefix-with-exponentially-invisible-complete-heisenberg-band}
+
+\textbf{Nonnative extremal sequence; actual prefix and determinant, not the actual operator.} Let \(N=41^n\), \(p_j=\operatorname{Tr}U_N^j\) for the unchanged \(\tau=10^{-80}\), and \(\gamma=\det U_N\). Use any fixed constants \(B>1,C\) for which the proved native short-trace bound is \(|p_j|\le C B^j\) in the prefix used below (TRACE-113; the small protected logarithmic prefix also follows directly from TRACE-2218). For a fixed \(\lambda>0\) take any \(J=J_N\ge1\) with \[ L_0=(\log N-3\log\log N)/J-\log B\ \ge\lambda . \] This includes every \(J\le c\log N\) for any fixed sufficiently small \(c\), and every fixed or \(o(\log N)\) prefix. Set \(R=\exp(L_0-\lambda/2)>1\). For all sufficiently large \(N\) there exists an \textbf{explicit algebraically defined} simple comparison spectrum \(C_N\) with \[ \begin{gathered}
+ \det C_N=\gamma,\qquad \operatorname{Tr} C_N^j=p_j\quad(1\le j\le J),\\
+ \max_{5N/4\le m\le7N/4}|\operatorname{Tr}C_N^m|\le C_1N\exp(C_1N/\log^3 N)\,R^{-N/4}.
+ \end{gathered} \] Every unfolded gap of this spectrum is \(1+O_\lambda(1/\log N)\), uniformly around the entire circle, and its actual Fejér frame defect is \(O_\lambda(1/\log N)\). Its full positive canonical squared-tent energy consequently satisfies \[ V_N(C_N)\le C_2N\exp(C_2N/\log^3 N)\,R^{-N/2}. \] In particular \(V_N(C_N)\le e^{-c_\lambda N}\) even with a logarithmic prefix fixed \textbf{exactly}, and \[\log V_N(C_N)\le-(1/2-o(1))N\log N/J\] for \(J=o(\log N)\) (interpreting \(\log0=-\infty\)). Its eigenvalues may be chosen algebraic over the field of the specified native prefix, its conjugate, and its determinant; the operator can use the native eigenbasis if desired. The conditional form does not assume the longer full-pressure cutoff automatically satisfies \(L_0\ge\lambda\). TRACE-1219 already proves vanishing canonical energy, an \(O((\log N)^8)\) trace ceiling and nonclock void examples for the entire pressure prefix; the contribution here is exponential or superexponential suppression, an explicit paraorthogonal algebraic design, and the qualitative arithmetic boundary below, not the first vanishing comparator or an extension to its full-pressure endpoint.
+
+\textbf{Explicit finite construction.} Define \(M=C' N/\log^3N\), \(L=\lfloor N/\log N\rfloor\), \(R_+=e^{L_0}\), \(P(z)=-\sum_{j=1}^J p_jz^j/j\), and take the Maclaurin polynomial \(A(z)=[e^{P(z)}]_{\le L}\). On \(|z|\le R_+\), \(|P(z)|\le M\) since \((BR_+)^J=N/\log^3 N\) and the geometric sum has a uniform ratio bound \(BR_+>B\). Cauchy's coefficient bound on \(e^P\) gives \[ \max_{|z|\le R}|A(z)e^{-P(z)}-1|\le \frac{\exp(2M)(R/R_+)^{L+1}}{1-R/R_+}=O(e^{-c_\lambda L}). \] Hence \(A(0)=1\), \(A\) is zero free on \(|z|\le R\), and the branch of \(\log A\) equal to zero at zero differs from \(P\) by \(O(e^{-c_\lambda L})\) on that disk. Taylor coefficients of \(A\) require only finite sums/products and rational scalings of the specified data. With \(A^\#(z)=z^L\overline{A(1/\bar z)}\), take the exact polynomial \[ Q_N(z)=A(z)-\gamma z^{N-L}A^\#(z). \] Its constant coefficient is 1 and its degree-\(N\) coefficient is \(-\gamma\), the correct sign because \(N\) is odd. The map \(z^{N-L}A^\#/A\) is a finite Blaschke product of degree \(N\): its \(L\) inner zeros, counting extra zeros from degree padding, have modulus at most \(1/R\), besides the \(N-L\) zeros at zero. Its angular phase derivative is \(N-L\) plus the sum of the \(L\) positive Poisson kernels of those inner zeros. Each kernel is uniformly bounded in terms of \(R\ge e^{\lambda/2}\), so the derivative is \(N+O_\lambda(L)>0\) throughout. The \(N\) solutions of \(z^{N-L}A^\#/A=\gamma^{-1}\) are thus distinct on the unit circle, and all their angular gaps are \((2\pi/N)(1+O_\lambda(L/N))\). Taking their reciprocals as eigenvalues gives \(Q_N(z)=\det(I-z C_N)\). In the formal logarithm \(-\log Q_N=\sum_m \operatorname{Tr}(C_N^m)z^m/m\), the reflected term starts at \(N-L>J\) and \(\log A=P+O(z^{L+1})\) at zero, proving the exact prefix.
+
+\textbf{Where the high clocks went.} Write \(H=A^\#/A\). For \(m\in[5N/4,7N/4]\) only one reflected power in \[ -\log Q_N=-\log A+\sum_{r\ge1}\gamma^r z^{r(N-L)}H(z)^r/r \] can occur, since \(2(N-L)>7N/4\). The \(-\log A\) coefficient at \(m>J\) is \(O(e^{-c_\lambda L}R^{-m})\). On \(|z|=R\), \(|H(z)|\le C R^L e^{2M}\) by reflection and the zero-free bound. Hence \(|[z^{m-(N-L)}]H|\le C e^{2M}R^{-(m-N)}\); the apparent loss of radius \(R^L\) cancels exactly. This proves the claimed all-clock and complete weighted estimates. The same proof gives exponentially small traces on any fixed compact positive clock ratios disjoint from the integers: for the finitely many \(r\) with \(r(N-L)\le m\), the coefficient bound is \(C_r e^{2rM}R^{-(m-rN)}\), and \(m/N\) separated from an integer ensures \(m-rN\ge \eta N\) whenever that reflected term is present, for \(N\) large.
+
+For clarity the frame defect bound is an elementary archimedean statement. For \(1\le j\le N/2\) each forward \(j\)-neighbor difference in unfolded units is \(x=j+O_\lambda(jL/N)\); the same holds backwards. The full-frame off-diagonal kernel \(|N^{-1}\sum_{h=0}^{N-1}e^{2\pi ihx/N}|^2\) is at most \(C\min((L/N)^2,j^{-2})\), by the uniform sine lower bound in the denominator and \(|\sin\pi(x-j)|\le \min(1,CjL/N)\) in the numerator. Sum in both directions and average all centers to obtain \(D_N(C_N)=O_\lambda(L/N)\). On the other hand \(D_N(C_N)\ge2(1-1/N)|p_1|^2/N^2\). The actual unprobed first-trace law at the tiny fixed pin has \(|p_1|^2\) bounded away from zero for all sufficiently large odd \(N\), since its lower asymptotic endpoint is \((B_\mathrm{amp}-|A_\mathrm{amp}|)^2>0\). Thus this same comparator has a positive polynomial-sized frame lower bound but its upper-band energy is smaller than every fixed power of its frame defect. This does not claim matching the unknown value of the native \(D_N\).
+
+\textbf{Maximal exact arithmetic nonvanishing does not repair the lower estimate.} As a separate choice, not necessarily algebraic over the prefix, these estimates (with arbitrarily small relaxation of the finite right-hand sides) may be enforced while preserving \emph{every polynomial nonvanishing test on secular coefficients that the true tower satisfies} over any prescribed countable coefficient field. This holds simultaneously across all levels, and permits finite multi-level tests. To prove it, write \(Q_N(z)=\sum_{j=0}^N c_j z^j\). The simple circle spectra with the prescribed determinant and first \(J\) complex traces lie in the real affine space defined by \(c_0=1\), \(c_N=-\gamma\), \(c_{N-j}=c_N\overline{c_j}\), and the first \(J\) coefficients fixed by Newton. Since \(N\) is odd, the remaining real and imaginary parts of \(c_j\) for \(J<j\le(N-1)/2\) are free affine coordinates. Our explicit simple-root spectrum has a relatively open neighborhood there of simple circle spectra: use disjoint tiny conjugate-reciprocal-invariant neighborhoods of its roots and continuity of roots; uniqueness of a root in each forces it to be fixed by the involution. Shrink the neighborhood to preserve the stated high-band estimate within a factor two and the spacing estimate (e.g.~allow an additive \(1/N\) in the unfolded gap tolerance). Take a coordinate box inside each such neighborhood. Enlarge the specified field by conjugation and all countably many true input values, then choose the countably many free real coordinates in the boxes algebraically independent over this field, successively avoiding its countable algebraic closures. A polynomial test in any finite collection of secular coefficients and conjugates that is nonzero at the actual native spectra restricts to a nonzero polynomial on the same product of affine spaces; hence it is nonzero at these generic choices. This includes every known nonvanishing test expressed by a symmetric Laurent polynomial of the eigenvalues after clearing determinant powers, as well as unconditional algebraic independence tests on the two full signed aggregate readings when they are actually known. It does not impose additional physical algebraic \textbf{equalities}, the genuine Hamiltonian/metaplectic factorization, or true long-time phases. Small dimensions outside the stated range can be left exactly native, and their data included in the coefficient field.
+
+Accordingly no bound decaying more slowly than the indicated exponential scale follows from the actual logarithmic trace prefix, determinant, good local gaps and qualitative secular nonvanishing alone. The result is a sharp separation in type of information, not a proof of an optimal exponent or any bound in the physical high band of the unchanged \(U_N\).
+
+\noindent\textbf{BGS-TRACE-2277.} \BgsSource{mathematics/fixed-map/native_prime_canonical_dichotomy_and_density.md}{Proof source.}\par
+% Full frozen source SHA256 ec371160c39b190da98205149300cce3a017e6202fd7808e7b04b2d612f89580.
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+\noindent\BgsSource{mathematics/fixed-map/native_prime_canonical_dichotomy_and_density.md}{Full proof source.}\par
+\subsection{The literal post-Heisenberg scalar at every moderate prime and almost every prime in a super-Planck interval}\label{dirac2274-2278-prime-the-literal-post-heisenberg-scalar-at-every-moderate-prime-and-almost-every-prime-in-a-super-planck-interval}
+
+\textbf{Direct actual full-band bounds.} Use the exact zero-character native \(U_p=e^{ip\tau A_p}M_p\), \(\tau=10^{-80}\), and original \(\mathcal V_p=p^{-2}\sum_{m\ge1}16(1-4|m/p-3/2|)_+^2|\operatorname{Tr}U_p^m|^2\). For primes \(1000\le p\le10^{47}\) let \(h\) be the order of \(S\) modulo \(p\), \(\chi=(2/p)\), and \(d=(p-\chi)/h\). Then:
+\begin{itemize}
+\item If \(d=1\) (necessarily maximal inert), \textbf{\(\mathcal V_p<0.70\)}.
+\item If \(d=3\), or if \(d\ge2\) and \(h\ge10(p^2\tau)^2\), \textbf{\(\mathcal V_p>3.40\)}.
+\item This dichotomy therefore holds at \textbf{every prime \(1000\le p\le10^{40}\)}, with no unspecified exceptional primes. It also holds at \textbf{more than 99.5 percent of all primes in \([5\cdot10^{44},10^{45}]\)}: fewer than \(10^{40}\) possible exceptional primes out of more than \(2\cdot10^{42}\). In that block \(p^2\tau\ge2.5\cdot10^9\) and a direct bare-versus-kicked power telescope does not give the result.
+\item Two explicit physical dimensions beyond \(8\cdot10^{46}\), both in this same original family, give opposite signs: \(p_-=80016932374245658812190653187706987442750845413\) has \(\mathcal V_{p_-}<0.70\) and \(p_+=84285666477846490163434247211474482311852982273\) has \(\mathcal V_{p_+}>3.40\). These are certified finite consequences, not numerical diagonalizations.
+\end{itemize}
+
+In particular the bounds concern the entire uncensored band, not a change of weight, a return trace by itself, a common-origin void, or an auxiliary model. The same-dimensional CUE expectation is \(8/3+O(p^{-2})\) by TRACE672, with explicit correction of magnitude below \(11/p^2\). The prior all-prime void theorem and prescribed band-two witnesses use a different local observable or a different clock weight. The general cyclic gauge estimate and arithmetic order classification below are taken from the all-prime void and Fejér sources; TRACE1984 already gives linear \textbf{energy} transport under sharp count hypotheses. The quantitative amplitude estimate with the one-hole source, unconditional uniform prime dichotomy, exceptional-modulus count and certified fixed examples are the assertions here. The fixed-\(\tau\) ranges are \emph{finite}. Nothing here evaluates \(\lim_{n\to\infty}\mathcal V_{41^n}\), proves a failure at arbitrarily large physical dimensions, or solves weak Sine-two.
+
+\subsubsection{1. Exact prime source and normalized full-band transport}\label{dirac2274-2278-prime-exact-prime-source-and-normalized-full-band-transport}
+
+The native ordinary/raw Weil covariance implies \(|\operatorname{Tr}M_p^m|^2=|\ker(S^m-I\bmod p)|\): the trace of the adjoint is the number of fixed raw Weyls. The eigenvalues of \(S\) are \(\lambda=3+2\sqrt2\) and its inverse in the quadratic algebra, distinct mod \(p\). Hence the kernel size is \(p^2\) if \(h\mid m\), else \(1\). Write \(M_p^h=\omega I\), a unit scalar. In the split case \(\lambda=(1+\sqrt2)^2\) gives \(h\mid(p-1)/2\). In the inert case Frobenius sends \(1+\sqrt2\) to \(1-\sqrt2\); thus \((1+\sqrt2)^{p+1}=-1\) and \(h\mid p+1\). If \(d=1\), the bare support is a rotated \((p+1)\)-grid missing exactly one site: its site multiplicities \(c_j\) sum to \(p\), and discrete Parseval gives \(\sum_j c_j^2=(p^2+h-1)/h=p\). This also proves absence of multiplicities.
+
+For use when \(h=p+1\), consider \emph{any} matched target with shortest displacements \(\delta_j\) in turns from the distinct source sites, and put \(\rho=p(p^{-1}\sum_j\delta_j^2)^{1/2}\). Then \[ \sqrt{\mathcal V_p(\mathrm{target})}\le\sqrt{8/p+16/p^2}+240\rho,\qquad p\ge1000. \tag{1}\] Indeed the unnormalized bare traces have modulus one on the support of \(w\) (it contains no multiple of \(h\)), which gives the displayed bare term by counting at most \(p/2+1\) integers. The square root is a weighted \(\ell^2\) norm, so use Minkowski. For short displacements \(|\delta_j|\le a/p\), \(a=1/10\), Taylor-expand \(e^{2\pi i m\delta_j}-1\) and separately use the exact finite Fourier Parseval bound on each Taylor coefficient. The clock interval has fewer than \(h\) integers, hence no repeated residue modulo \(h\). The Fourier coefficients of the vector equal to \(\delta_j^r\) on these sites and zero elsewhere have squared sum at most \(h(a/p)^{2r-2}\sum_j\delta_j^2\). Since \(\sqrt w\le4\), \(m/p\le7/4\), its entire contribution to the normalized weighted norm is at most \[4\sqrt{h/p}\,(e^{7\pi a/2}-1)\rho/a.\] For the long displacements form the signed sum \(H(x)\) of indicators of their oriented arcs on the unit circle, positive for increasing displacement, negative for decreasing. For arcs with one orientation, each intersecting unordered pair can be charged to an arc whose interior contains the start of the other (null endpoints do not matter); this remains true across the seam since shortest arcs have length at most one half. Its overlap has length at most that of the charged arc, and at most \(h|\delta_j|\) other grid starts lie beyond its own start up to that length. For the negative orientation use the reversed circle. Opposite signs only \emph{decrease} \(H^2\). Thus \[ \int |H|^2\le\sum_{\rm long}(|\delta_j|+2h\delta_j^2)\le(a^{-1}+2h/p)\rho^2.\] Each Fourier trace difference is \(2\pi im\) times the corresponding Fourier coefficient of \(H\), up to Fourier sign. Full Fourier Parseval bounds the long contribution by \(14\pi\sqrt{a^{-1}+2h/p}\,\rho\). The two constants add to less than \(240\) at \(p\ge1000\). This proof controls the full \textbf{complex amplitude vector}, does not require a perturbed occupancy bound, and has no square-root loss in the displacement. In particular a microscopic bare gap in Fourier support gives a quadratic smallness scale for the energy, apart from the one omitted point.
+
+\subsubsection{2. Orbital gauge that reaches the physical dimensions}\label{dirac2274-2278-prime-orbital-gauge-that-reaches-the-physical-dimensions}
+
+Here all \(32\) true nonzero generator labels have full orbit of length \(h\): at these primes their nonzero integer quadratic norms of magnitude at most \(162\) remain units. The sum of their absolute Fourier coefficients is at most \(C=6/5\) (TRACE939/672). Write \(s=p\tau\). There is a unitary conjugate of \(U_p\) whose normalized Hilbert--Schmidt distance from \(M_p\) is at most \(E\). We may take the lesser of the following positive bounds: \[ E_1=C s/\sqrt h+C^2s^2(2\sqrt{h/12}+1),\qquad
+ E_B=C s\sqrt{2B/h}+C^2s^2(\sqrt{h/B}+1),\quad 1\le B\le h/2. \tag{2}\] For clarity the first is the all-prime cohomological Duhamel estimate: the full average \(A_{\rm lo}\) has HS norm \(C/\sqrt h\); the exact zero-mean primitive of the complementary cyclic word has HS norm \(\le C\sqrt{h/12}\). For the second, use the triangular filter \((1-|m|/B)_+\) on the spectral projections \(A_m\) of \(\operatorname{Ad}M_p\). Exact Weyl orthogonality gives \(\|A_m\|_2\le C/\sqrt h\) and hence \(\|A_{\rm lo}\|_2\le C\sqrt{2B/h}\). This filter is a positive convex average, so \(\|A_{\rm lo}\|_{op}\le C\). Solve \(G-M_pGM_p^*=A_p-A_{\rm lo}\). On centered modes \(|1-e^{2\pi im/h}|\ge4|m|/h\) yields \(\|G\|_2^2\le C^2h(1/B+\sum_{m>B}m^{-2})/8\le C^2 h/(4B)\). Paired modes give a Hermitian \(G\). Comparing \(e^{-isG}U_pe^{isG}\) to \(M_p\) by twice using the unitary Duhamel product estimate costs at most \(s\|A_{\rm lo}\|_2+s^2(2C\|G\|_2+C^2)\); see \texttt{all\_prime\_void\_20261129.md}, \texttt{fejer\_all\_odd\_void\_20261129.md}. This is a true physical bound, and the conjugation does not affect traces.
+
+Set \(b=p s^{3/2}\le10^{-2.5}\), \(s\le10^{-33}\). If \(sh\ge1\) choose \(B=\lceil sh\rceil\le2sh\le h/2\). Then \(pE\le(2C+C^2+C^2\sqrt s)b<0.0122\). If \(sh<1\), use \(E_1\). Whenever \(h\ge10(p^2\tau)^2\), \[pE\le C/\sqrt{10}+C^2(2/\sqrt{12}+\sqrt s)b<0.383.\tag{3}\] For \(d=1\) or \(3\), \(h\ge(p-1)/3\), so the linear term in \(pE_1\) is \(\le C\sqrt{3p/(p-1)}p^{3/2}\tau<7\cdot10^{-10}\). The same quadratic bound for \(sh<1\) gives \(pE<0.0122\) in both these branches, unconditionally.
+
+Matching the two normal matrices by spectral overlap and Birkhoff gives a permutation with mean-square chordal difference at most \(E^2\). The distance in shortest turns is at most one quarter of chordal distance by \(2\sin(\pi x)\ge4x\) on \([0,1/2]\). Thus \(\rho\le pE/4\). For \(d=1\), (1) is at most \(\sqrt{8/1000+16/10^6}+240(0.0122)/4<\sqrt{0.70}\).
+
+For \(h\mid m\) and \(m\) in the actual weight, a conjugated full-power telescope gives \(\|U_p^m-\omega^{m/h}I\|_2\le mE\) (the distance to a scalar is conjugation invariant). Thus \[ |\operatorname{tr}_p U_p^m|\ge1-(7pE/4)^2/2. \tag{4}\] If \(d\) is even, take \(m=(3d/2)h\); its weight is at least \(16(1-6/p)^2\). If \(d\) is odd and \(d\ge3\), take both \(m=((3d\pm1)/2)h\). Their weight sum is at least \(32(1-2/d-7/p)^2\), since \(h/p=(1-\chi/p)/d\). Every selected clock is in the positive interior. For \(d=3\) this weight lower bound and \(pE<0.0122\) give \(\mathcal V_p>3.40\), already at \(p=1000\). For \(d\) even or \(d\ge5\) odd use \(pE<0.383\) under the stated order condition: even the smaller odd bound gives more than \(6.7\). All omitted physical clocks are nonnegative contributions to the original statistic.
+
+\subsubsection{3. Complete moderate range, exceptional count and large exact examples}\label{dirac2274-2278-prime-complete-moderate-range-exceptional-count-and-large-exact-examples}
+
+For \(p\le10^{20}\) the order condition holds trivially. For \(10^{20}\le p\le10^{40}\) it suffices to have \(h\ge10\). The prime \(p\) divides the positive integer \(D_h=\lambda^h+\lambda^{-h}-2<\lambda^h\) (the nonzero norm up to sign), so \(h\ge\log p/\log\lambda>10\). This proves the claimed all-prime moderate range.
+
+Let \(X=10^{45}\). For \(X/2\le p\le X\), it suffices to have \(h\ge Y=10^{21}\). Every exceptional prime divides at least one \(D_j\), \(1\le j<Y\). The sum of the logarithms of these integers is at most \(\log(\lambda)Y(Y-1)/2<10^{42}\). Since \(\log(X/2)>100\), fewer than \(10^{40}\) distinct primes can be bad. Here is an elementary count showing it is a genuine explicit proportion. For \(\vartheta(n)=\sum_{p\le n}\log p\), the middle binomial coefficient gives \(\vartheta(n)-\vartheta(\lceil n/2\rceil)\le n\log2\), hence \(\vartheta(n)\le(2n+\lceil\log_2 n\rceil)\log2\) by dyadic summation. Also \(\binom X{X/2}\ge 2^X/(X+1)\). The primes \(\le\sqrt X\) each contribute at most \(\log X\) by the floor-difference formula for the valuation; primes in \((X/3,X/2]\) contribute zero. Therefore \[ \vartheta(X)-\vartheta(X/2)\ge X\log2-\log(X+1)-\sqrt X\log X-\vartheta(\lfloor X/3\rfloor)>0.23X.\] Division by \(\log X\) gives more than \(2\cdot10^{42}\) primes. Combining the two explicit unconditioned counts gives the advertised percentage. No Artin-order conjecture or prime-distribution asymptotic is needed.
+
+For \(p_-\) take \(q=10025078\cdot3^{83}+1\) and \(p_-=2q-1\). Both are prime: for \(n=q,p_-\) respectively, bases \(a=2,3\) give \(a^{n-1}=1\pmod n\), \(\gcd(a^{(n-1)/3}-1,n)=1\), and \(3^{83}\mid n-1\), \(3^{83}>\sqrt n\). Each prime divisor must thus exceed \(\sqrt n\), by the elementary order argument. Since \(p_-=5\bmod8\), \((3+2\sqrt2)^q=-1\) in the inert algebra. Its order is \(2q\) (not \(2\), since the element is not \(-1\)), so \(d=1\). For \(p_+=7559\cdot2^{143}+1\), \(3^{(p_+-1)/2}=-1\pmod{p_+}\) gives the elementary prime certificate by the same order argument since \(2^{143}>\sqrt{p_+}\). This is split, and in the quadratic algebra \((3+2\sqrt2)^{(p_+-1)/4}=-1\), hence \(h\) is divisible by \(2^{142}\). In particular \(h\ge10(p_+^2\tau)^2\), and the split square ensures \(d\ge2\). The entire comparison uses ordinary finite arithmetic certificates, not trust in a numerical spectral experiment or an unproved prime/order assumption.
+
+\paragraph{Finite controls and their scope.} The finite controls certify both large primes without relying on a primality oracle, the exact source order and sign, exact rational error margins, directed arc loads, individual full-band arithmetic enclosures, and 112-digit literal power traces in small odd prime dimensions. The Lean kernel proves eleven explicit finite residue, size, normalization and scalar inequalities; neither finite file is a formal proof of an infinite fixed-coupling plateau.
+\endgroup
+
+\noindent\textbf{BGS-TRACE-2277.} \BgsSource{mathematics/fixed-map/native_prime_canonical_critical_physical_witnesses.md}{Proof source.}\par
+% Full frozen source SHA256 ef49121d4467395fc12c0b6ba213ca52dc9601d3a5ba91fae58b17a8757555f7.
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+\noindent\BgsSource{mathematics/fixed-map/native_prime_canonical_critical_physical_witnesses.md}{Full proof source.}\par
+\subsection{A fixed-coupling full-band dichotomy through 10\^{}51 at bounded prime index, with opposed 51-digit witnesses}\label{dirac2274-2278-critical-a-fixed-coupling-full-band-dichotomy-through-1051-at-bounded-prime-index-with-opposed-51-digit-witnesses}
+
+Use \(\tau=10^{-80}\), the exact original odd prime-level \(U_p=e^{ip\tau A_p}M_p\), the original full canonical test \(\mathcal V_p=p^{-2}\sum_m w(m/p)|\operatorname{Tr}U_p^m|^2\), \(w(t)=16(1-4|t-3/2|)_+^2\), and the arithmetic index \(d=(p-(2/p))/r\) with \(r=\operatorname{ord}_pS\). For \textbf{all} primes \(1000\le p\le10^{51}\) of index \(d\le1000\), \[ d=1\quad\Longrightarrow\quad\mathcal V_p<1.10,
+\qquad 2\le d\le1000\quad\Longrightarrow\quad\mathcal V_p>3.40. \tag{1}\] In particular there are two explicit nearby \(p>8\cdot10^{50}\) with opposite full physical values: \[ \begin{split}
+ p_-&=800061244000735388772679122871834904391541001774173,\\
+ &\mathcal V_{p_-}<1.10,\\
+ p_+&=800927466709788760113042371813207864761352539062503,\\
+ &\mathcal V_{p_+}>15.99 .
+ \end{split} \tag{2}\] Their independent arithmetic certificates appear below. This extends the direct original-band dichotomy of the earlier prime theorem in a different regime, of bounded index rather than high-density at \(10^{45}\). It also supplies a more precise sufficient quantity for the maximal branch, not merely an inference from its one-spacing void. The earlier real-time chronological theorem already supplies other bounded local witnesses at comparable or larger dimensions; this assertion is specifically the original post-Heisenberg positive scalar. It does not cover every prime of index larger than \(1000\), imply infinitely many primes of small index, settle the infinite fixed-coupling limit, or certify every real number between the two displayed values.
+
+\subsubsection{An explicit quadratic-short, linear-long transport cost}\label{dirac2274-2278-critical-an-explicit-quadratic-short-linear-long-transport-cost}
+
+In the maximal inert case \(d=1\), the normalized operator \(M_p\) has a rotated \((p+1)\)-grid missing just one site (up to an irrelevant global phase). Let an arbitrary target be matched to these sites with unfolded displacements \(D_j=p\delta_j\) (signed shortest turns \(\delta_j\)), and put \[H=p^{-1}\sum_j\min(|D_j|^2,|D_j|).\] We will use \[ \sqrt{\mathcal V_p(\mathrm{target})}\le
+       \sqrt{8/p+16/p^2}+\sqrt{45400H}.                 \tag{3}\] The truncated quadratic cost, rather than total RMS (which overcharges rare long moves) or mean transport (which overcharges ordinary short moves), is essential to these explicit constants.
+
+For arbitrary complex site weights \(a_j\) at addresses \(y_j\) in turns, on each of the \(p\) unit unfolded bins put \(b_k=\sum_{y_j\in k}|a_j|\). A direct positive Fourier large-sieve bound is \[ p^{-2}\sum_m w(m/p)\left|\sum_j a_j e^{2\pi i m y_j}\right|^2
+       \le 88 p^{-1}\sum_k b_k^2 .                      \tag{4}\] Indeed \(w(m/p)\le22(1-|m-m_0|/p)_+\) with \(m_0\) the nearest integer to \(3p/2\), for \(p\ge1000\). Extend to every integer. The unmodulated positive Fejér kernel is \(p^{-1}|\sum_{j=0}^{p-1}e^{2\pi ijx}|^2\le p\min(1,(2p\|x\|)^{-2})\). For bin differences \(0,\pm1\) use one; for cyclic separation \(h\ge2\) use \([2(h-1)]^{-2}\). The row sum of this discrete envelope is at most \(3+\pi^2/12<4\). Triangle for the modulated phase and discrete Young prove (4).
+
+Split \(H=H_s+H_l\) at \(|D_j|=1\). During the linear transport of short labels, each unit bin contains at most four intermediate sites: the source points lie on the distinct \((p+1)\)-grid in an enlarged interval of unfolded length three. Differentiate their complex Fourier vector along the path, apply Minkowski and (4) with weights \(D_j\), and use \(2\pi |m|/p\le7\pi/2\). This gives a difference of weighted amplitudes bounded by \((7\pi/2)\sqrt{88\cdot4 H_s}\). For the long labels the original bin cap is two, so their source vector in (4) has \(p^{-1}\sum b_k^2\le2H_l\). At an arrived bin containing \(q\) long labels, their total travel \(D\) is at least \(q\). If \(q\le8\) then \(q^2\le8D\). If \(q\ge9\), at most \((1+q/4)(p+1)/p+1\le q/2\) source grid points lie within unfolded distance \(q/8\) of that bin, so \(q^2\le16D\). Thus their two endpoint amplitudes together cost at most \(\sqrt{88}(\sqrt2+4)\sqrt{H_l}\). Cauchy--Schwarz between the short and long terms gives a squared combined constant \(88\cdot4(7\pi/2)^2+88(\sqrt2+4)^2<45400\). The bare band costs at most \(8/p+16/p^2\) since no multiple of \(p+1\) occurs. This proves (3), without assumptions on the target point density.
+
+\subsubsection{Literal chronological-energy certificates}\label{dirac2274-2278-critical-literal-chronological-energy-certificates}
+
+Put \(\alpha=p^{3/2}\tau\le0.0003163\). Use the actual chronological estimate for every interval \(j\le r\) from \texttt{log\_free\_chronological\_return\_20261130.md} and the common-overlap proof in the harmonic prime-tower theorem: \[ \begin{aligned}
+ \|U_p^j-M_p^j\|_2^2&\le A^2j/r+26AZ(j/r)^{3/2}+(11/2)Z^2(j/r)^2\\
+ &\le B j/r,\qquad B=A^2+26AZ+(11/2)Z^2<3.65\cdot10^{-7}.
+ \end{aligned}\tag{5}\] At these primes all \(32\) raw labels (unit norms modulo \(p\)) have exact orbit length \(r\). Their individual first-order partial sums on any \(j\le r\) are sums of orthogonal Weyls, so \(A\le(6/5)\sqrt{r/p}\,\alpha<1.21\alpha\), since \(r\le p+1\). The previously checked actual fourth-moment/chronological constant is at most \(152\alpha^2 K(p)\sqrt{d(p)}\) with \(K(p)=1+1/p\) and divisor count \(d(p)=2\) (not the arithmetic index \(d\)); hence \(Z\le216\alpha^2\). Substitution gives (5). The real-time and modulus conditions are satisfied; there is no assumption of conditional phase independence.
+
+For the maximal inert case \(r=p+1\), let \(x\) be the shortest angular distance in turns in the \emph{single} squared eigenbasis-overlap coupling. For every even \(2\le J\le p+1\) the normalized Fejér inequality and (5) imply \[ \mathbb E\min(1,Jx)^2\le\frac43\sum_{j=1}^{J-1}
+       \frac{J-j}{J^2}\|U_p^j-M_p^j\|_2^2
+    \le\frac29 B J/p,\] since \(\sum_{j=1}^{J-1}j(J-j)=J(J^2-1)/6\). At \(J=p+1\) this bounds the capped squared microscopic distance. At \(1\le y\le p/2\) take the least even \(J\ge p/y\); then \(J\le p+1\), \(J\le2p/y\) and \(Jx\ge1\) on \(px\ge y\), whence \(\Pr(px\ge y)\le4B/(9y)\). The exact layer-cake identity for \(D=px\) is \(\min(D^2,D)=\min(1,D)^2+(D-1)_+\). Thus \[ \mathbb E\min((px)^2,px)\le B\{(2/9)(p+1)/p+
+                         (4/9)\log(p/2)\}<53B .            \tag{6}\] Birkhoff provides one permutation with \(H\) no larger. Now \(8/p+16/p^2<0.09^2\) and \((0.09+\sqrt{45400\cdot53\cdot3.65\cdot10^{-7}})^2<1.10\). This proves the upper branch.
+
+In the other branch \(\|U_p^r-\omega I\|_2\le\sqrt B<0.000605\). Consequently every multiple \(m=kr\) obeys \(|\operatorname{tr}_p U_p^{kr}|\ge1-k^2B/2\). For even \(d\) use the central \(k=3d/2\le1500\), of weight at least \(16(1-6/p)^2\); this alone gives more than \(5.4\). For odd \(d\ge5\) use both integers \((3d\pm1)/2\le1500\), of weight sum at least \(32(1-2/d-7/p)^2\). Even the \(d=5\) weight lower bound and worst \(k=1500\) give more than \(3.8\). For \(d=3\) these two \(k\) are \(4,5\), so the bound is larger than \(32(1/3-7/1000)^2(1-25B/2)^2>3.40\). These nonnegative terms lower-bound the \emph{whole actual} scalar. For \(d=2\), \(k=3\) gives \(16(1-6/p)^2(1-9B/2)^2>15.99\) for \(p\ge10^7\).
+
+\subsubsection{Exact opposed examples}\label{dirac2274-2278-critical-exact-opposed-examples}
+
+For \(p_-\) let \(q=45833214\cdot3^{90}+1\) and \(p_-=2q-1\). At both \(n=q,p_-\), base \(a=2\) satisfies \(a^{n-1}=1\pmod n\), \(\gcd(a^{(n-1)/3}-1,n)=1\), \(3^{90}\mid n-1\) and \(3^{180}>n\). Thus the order of \(a\) modulo any prime divisor of \(n\) contains \(3^{90}\), forcing that divisor to exceed \(\sqrt n\): both are primes. Since \(p_-=5\pmod8\), \((3+2\sqrt2)^q=-1\) by inert norm. The element is not \(-1\), so its exact order is \(2q\) and \(d=1\).
+
+For \(p_+\) let \(q=3693626\cdot5^{63}+1\) and \(p_+=2q+1\). Base \(5\) similarly certifies \(q\), with the single known factor \(5^{63}>\sqrt q\) of \(q-1\). Base \(2\) gives \(2^{p_+-1}=1\pmod{p_+}\) and \(\gcd(2^2-1,p_+)=1\), while the already proven prime \(q\) divides \(p_+-1\) and exceeds \(\sqrt{p_+}\). This certifies \(p_+\). Since \(p_+=7\pmod8\) is split, the exact order of \(3+2\sqrt2=(1+\sqrt2)^2\) divides \((p_+-1)/2=q\) and is not one. Its order is \(q\), proving \(d=2\). All certificates use only integer arithmetic. The observed full-band dichotomy cannot be extrapolated beyond its fixed finite range.
+
+\paragraph{Finite controls and their scope.} The finite controls verify four explicit primality certificates with known large factors, the two distinct arithmetic orders, the exact rational chronological and sign budgets for all indices up to 1000, the positive complex-weight Fourier sieve, oriented arrived-bin travel, and common coupling Fejér inequalities. Ten finite Lean identities check concrete 51-digit witnesses, normalization and sign margins; the real-time chronological theorem is an analytic input.
+\endgroup
+
+\noindent\textbf{BGS-TRACE-2278.} \BgsSource{mathematics/fixed-map/native_prime_tower_canonical_harmonic_transport_v3.md}{Proof source.}\par
+% Full frozen source SHA256 f13e4ed904272155bc60b299a569864b4573d3daf9c26b82f911532d6fd71a5b.
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+\noindent\BgsSource{mathematics/fixed-map/native_prime_tower_canonical_harmonic_transport_v3.md}{Full proof source.}\par
+\subsection{The true canonical arithmetic plateau up to the square-root/harmonic window on every fixed odd prime tower}\label{dirac2274-2278-harmonic-the-true-canonical-arithmetic-plateau-up-to-the-square-rootharmonic-window-on-every-fixed-odd-prime-tower}
+
+\textbf{Direct physical statistic; varying coupling only.} Fix any odd prime \(p\), set \(N=p^n\) and keep the original generator, raw odd Weyls, zero-character cat and \(U_N(t)=e^{iNtA_N}M_N\). For real \(t=t_N\) satisfying \[ |t_N|N^{3/2}\sqrt{\log N}\longrightarrow0,\] the \emph{entire} original unmarked post-Heisenberg scalar \(\mathcal V_N=N^{-2}\sum_{m\ge1}w(m/N)|\operatorname{Tr}U_N(t)^m|^2\), \(w(t)=16(1-4|t-3/2|)_+^2\), has the explicit limit \[ (1-p^{-2})\sum_{k\ge0}p^{-2k}\sum_{j\ge1}w\big(j/(D p^k)\big),\qquad D=p^\kappa/r_1, \tag{1}\] where \(r_1\) is the order of the native cat modulo \(p\) and \(\kappa=v_p((3+2\sqrt2)^{r_1}-1)\) in the unramified quadratic algebra (both split valuations agree). On the primary \(41\)-tower this gives the known \emph{bare} number \(157511996/7245215\), now for the true perturbed scalar over the wider range \(u=N^2|t_N|=o(\sqrt{N/\log N})\). In particular \emph{every power below} \(u=N^{1/2}\) transfers. For priority, TRACE1998 obtained \(u=o(N^{3/8}/\log N)\) by cut inertia, TRACE2009 subsequently reached \(u=o(\sqrt N/(\log N)^{7/4})\), and TRACE2263 already gave the uncensored full pair and canonical law on \(41^n\) up to \(u=o(\sqrt N/\log N)\) from the layered arithmetic source. The present improvement on that tower is precisely the gain from logarithmic power \(1\) to \(1/2\), not a new polynomial power over the current frontier. It also supplies all fixed odd prime towers and the sharp explicit transport modulus below. The earlier chronological and capped-clock results already give bounded weak local laws in related ranges, and the dyadic odd-harmonic matching in \texttt{both\_parities\_one\_spacing\_void\_20261130.md} already attains this harmonic shrinking scale for its void, not this odd-dimensional unbounded full-band statistic. The scale \(t_N\) above vanishes and eventually excludes the literal fixed \(10^{-80}\): it is not an asymptotic physical fixed-coupling counterexample. At the endpoint \(|t_N|N^{3/2}\sqrt{\log N}=O(1)\) we also obtain a uniform upper bound for the full band, not necessarily the bare limit.
+
+\textbf{Sharp endpoint stability on the 41-adic source.} If the true \emph{bare} \(41^n\)-spectrum is matched to any deterministic target with mean unfolded circular displacement \(e\le1/2\), then \[|\mathcal V_N(\mathrm{target})-\mathcal V_N(M_N)|\le C e\log(2/e).\tag{2}\] The usual global uniform source count cap is false here. The logarithm is sharp already on the same arithmetic source, via moving only one level by one bare site. This general matched-target claim is distinct from the physically perturbed application of (1). TRACE1984 already gives a linear rate with a uniform bin cap or sufficiently strong displacement/crowding moments; the qualitative mean-displacement-only transfer for the actual \(41\)-ladder was already known from TRACE2263. The sharp logarithmic modulus and saturating one-level physical-bare-source example refine that endpoint.
+
+\subsubsection{1. One common eigenbasis coupling at all relative clocks}\label{dirac2274-2278-harmonic-one-common-eigenbasis-coupling-at-all-relative-clocks}
+
+Use normalized Hilbert--Schmidt norm. Put \(r=\operatorname{ord}_{p^n}S\asymp_p N\). Relative powers \(U_N(t)^j M_N^{-j}\) are contiguous words in the true conjugated kicks. The real-unitary dyadic chronological estimate in \texttt{log\_free\_chronological\_return\_20261130.md}, §§1--2, applies to each initial subblock \(1\le j\le r\). More precisely the bounds for every subblock of relative length \(x\) are \(\|X\|_2\le A\sqrt x\), \(\|X^2\|_2,\|Y\|_2\le Zx\) in that proof, where \(X=iNt\sum A_k\) and \(Y\) is the signed chronological quadratic commutator. Its native odd arithmetic inputs on the fixed-prime tower give \[ A\le C_p \alpha,\quad Z\le C_p\alpha^2\sqrt{n+1},\quad \alpha=|t|N^{3/2}.\] Apply the same theorem with the root at the initial block of length \(j\) and scale these two parameters by \(\sqrt{j/r}\) and \(j/r\). Since the chronological word is unitary, \(\|P-I\|_2^2=2-2\Re\operatorname{tr}P\), whether or not \(j\) itself is an arithmetic return. This gives \[ \|U^j-M^j\|_2^2\le A^2j/r+26AZ(j/r)^{3/2}+(11/2)Z^2(j/r)^2. \tag{3}\] No \(j\)-dependent diagonal basis change is made. In particular we may exploit \emph{one and the same} joint probability law throughout: choose eigenvalue labels of \(U,M\) with weight \(N^{-1}|\langle v_a,u_b\rangle|^2\). Both marginals are uniform, and for their circular distance \(x\in[0,1/2]\) in turns, \(\mathbb E[4\sin^2(\pi j x)]=\|U^j-M^j\|_2^2\).
+
+Let even \(2\le J\le r\). The normalized Fejér filter \(F_J(x)=|\sum_{j=0}^{J-1}e^{2\pi ijx}|^2/J^2\) satisfies \(\min(1,Jx)^2\le(4/3)(1-F_J(x))\): for \(Jx\le1\) split at \(J/2\) and use the cosine factor; for \(Jx\ge1\) use \(\sin(\pi x)\ge2x\). The positive coefficients of \(1-\mathbb E F_J\) in the squared discrepancies (3) have sum at most one. Hence, with a fixed absolute constant, \[ \mathbb E\min(1,Jx)^2\le C[A^2 J/r+AZ(J/r)^{3/2}+Z^2(J/r)^2]. \tag{4}\] This is the standard capped-clock comparison. To obtain the \textbf{uncapped} cost in this same joint law, use the following all-fixed-odd-tower Fejér version of the previously used dyadic harmonic-matching argument. Fix \(0<c_p\le\min(r/N,1)/4\) uniformly for large \(n\). An even \(J\asymp_p N\) bounds \(\mathbb E\min(1,Nx)\le C_p(A+\sqrt{AZ}+Z)\). For \(1\le y\le c_p N/4\), choose the largest even integer \(J\le c_p N/y\); then \(J\asymp_p N/y\) and \(Jx\ge c'_p>0\) whenever \(Nx\ge y\). Consequently \[\Pr(Nx\ge y)\le C_p[A^2/y+AZ/y^{3/2}+Z^2/y^2].\] On \(c_pN/4\le y\le N/2\) use monotonicity and the bound at \(c_pN/4\); its integral is \(O_p(A^2+AZ+Z^2)\). Integrating from \(1\) to \(N/2\) gives \[\mathbb E[Nx]\le C_p\{A+\sqrt{AZ}+Z+A^2\log(2N)+AZ+Z^2\}.\tag{5}\] Birkhoff's theorem now gives one permutation with mean unfolded distance \(e\) no larger than (5). In particular \(e\to0\) when \(\alpha\sqrt{\log N}\to0\), and \(e=O_p(1)\) at the stated bounded endpoint. Neither a cap chosen at a single date nor an independently chosen coupling for each \(J\) would justify the integration.
+
+\subsubsection{2. Bounded average transport suffices on this spatially sparse heavy-multiplicity source}\label{dirac2274-2278-harmonic-bounded-average-transport-suffices-on-this-spatially-sparse-heavy-multiplicity-source}
+
+Use half-open unit bins on the unfolded circle of circumference \(N\) and source counts \(c_j\). For every fixed-prime bare tower there are constants depending only on \(p\), uniform over \(n\), with \[ N^{-1}\sum_j e^{\gamma c_j}\le C,\qquad
+ \sum_{j\in I}c_j\le C\big(|I|+1+\max_{j\in I}c_j\big) \tag{6}\] for every nonempty consecutive cyclic bin interval \(I\). Indeed \texttt{odd\_prime\_tower\_local\_law\_20261130.md} and the bare prime-tower decomposition there give the grid of spacing \(D\) for large \(n\). For a split tower its site multiplicities are a fixed constant times \(\sum_{a=0}^{n-\kappa}\mathbf1_{p^a\mid j}\) plus a bounded total number of early levels. An interval containing \(L\) consecutive grid sites meets at most \(L/p^a+1\) multiples of \(p^a\); beyond its largest attained valuation there are none. Summation gives \(O_p(L+1+\max c_j)\). Centered labels modulo the grid length can be unwrapped since every indicated \(p^a\) divides that length. Geometric valuation tails give the first part of (6); a unit bin contains at most a fixed number of sites, and the same bounds persist for arbitrary rotation of the source. In the inert case the full torus generator has simple spectrum (with holes), and passing to the actual order adds at most a fixed multiplicity \((p+1)p^{\kappa-1}/r_1\), independent of \(n\), by the same prime-tower decomposition. Its uniform cap proves both inequalities immediately. On the primary \(41\)-tower \(D=41/5\) and the exact rotated multiplicities are \(c_j^{\rm site}=8\sum_{a=0}^{n-1}\mathbf1_{41^a\mid j}+\mathbf1_{j=0}\).
+
+We prove (2) for \emph{every} deterministic source satisfying (6). The elementary twice-summed Fourier estimate for the actual sampled \(w\) in TRACE1977/1984 gives the following normalized pair bounds. A source/target pair with unfolded bin difference \(j-k\) contributes at most \(C N^{-1}K(j-k)\) in absolute value with \(K(h)=(1+\operatorname{dist}(h,N\mathbb Z))^{-2}\). If both matched endpoints move by at most one unfolded unit, their pair-score change is bounded by \(C N^{-1}(|\delta_i|+|\delta_b|)K(j-k)\) at the source bins; a bounded bin enlargement changes \(C\) only. This follows from the equally summable envelope for the derivative of the sampled Fourier sum. The fixed diagonal terms agree exactly.
+
+Call movements of length greater than \(1\) bad. The good source and good target count vectors are both bounded pointwise by a fixed neighbor sum of \(c\). They therefore have normalized bounded exponential moments; so do nonnegative convolutions with \(K\), by Jensen after dividing by its bounded \(\ell^1\) norm. Uniformly \(N^{-1}\sum_j c_j(K*c)_j\mathbf1_{(K*c)_j>L}\le C e^{-cL}\) by Cauchy--Schwarz and exponential moments (here and below \(c>0\) in exponents is a constant). Summing the good-good kernel derivative bound after splitting the row weight \(K*c\) at \(L\ge1\) therefore costs \(C(Le+e^{-cL})\).
+
+Write \(b_j\) for the bad count at its \textbf{arrived} bin \(j\) and let \(d_j\) be the sum of the travel lengths of those \(b_j\) labels. Thus \(\sum b_j\le Ne\), \(\sum d_j\le Ne\). The new point is a union estimate for many labels arriving together. Fix large \(K_0\) and consider \(b_j>K_0\). Choose \(R=\lfloor b_j/C_0\rfloor\) with \(C_0\) a sufficiently large system constant, so the interval of bins of distance \(\le R\) from \(j\) has cardinality \(\le2R+1\). If at least \(b_j/2\) of the labels originate outside this interval, their unfolded distances are at least \(R\) (up to a harmless unit), giving \(b_j^2\le C d_j\). Otherwise at least \(b_j/2\) source labels lie inside it. By (6), and choosing \(C_0,K_0\) sufficiently large, there is some source bin \(\ell\) there with \(c_\ell\ge c_* b_j\). Charge \(j\) to that bin. Conversely such a \(j\) is at cyclic bin distance at most \(C c_\ell\) from \(\ell\) and contributes \(b_j^2\le C c_\ell^2\). Thus \textbf{every} bin charged to a single source bin costs in total at most \(C c_\ell^3\); no unique charge across bins is assumed. The exponential source tail implies \[ N^{-1}\sum_j b_j^2\le C\{K_0 e+e+e^{-c K_0}\}. \tag{7}\] Indeed \(b_j\le K_0\) costs at most \(K_0 b_j\) per bin. The bad source vector has the same bound just by splitting the source counts at \(K_0\). This proof never posits any exponential moment for the \emph{target}.
+
+The absolute bad-bad pair scores at each endpoint are bounded by (7) times a constant by \(\ell^2\) Young. For bad-good scores, write \(y=K*g\) for the good convolution at that endpoint. It has bounded exponential moments, so its part on \(y>L\) has normalized \(\ell^2\) norm \(O(e^{-cL})\). The part on \(y\le L\) costs \(Le\) after summing the bad labels. The other part costs \(Ce^{-cL}\) by Cauchy--Schwarz, since (7) gives a bounded bad \(\ell^2\) norm for \(e\le1/2\) already with one fixed \(K_0\). Setting both thresholds to large fixed multiples of \(\log(2/e)\) proves (2). For \(e=0\) the conclusions are exact. For bounded (not small) \(e\) use a fixed \(K_0\) in (7) and Young, obtaining uniform boundedness of the target pair energy. The same proof transfers any fixed compact Lipschitz second factorial test after the common-origin average (compact pair kernel with bounded derivative or Lipschitz difference); no higher factorial hierarchy is asserted.
+
+\textbf{Necessity of the modulus on the actual bare source.} At \(N=41^n\) move just one label from site \(j=1\) into site \(j=0\); then \(e=D/N\). Set \(f_N(x)=N^{-1}\sum_mw(m/N)e^{2\pi i mx/N}\), so each ordered pair costs \(f_N/N\). Pairing the moved label against the \(8n+1\) original labels at zero gains \((2/N)(8n+1)\operatorname{Re}(f_N(0)-f_N(D))\), whose leading factor is positive: the bracket tends by Riemann sums to \(\int w(t)(1-\cos(2\pi Dt))\,dt>0\). All other labels give \(O(1/N)\) in total, since at a nonzero centered site \(j\) the bare multiplicity is \(\le8(1+\log_{41}|j|)\), and \(|f_N(Dj)|+|f_N(D(j-1))|\) has a uniform summable quadratic envelope centered at \(0,1\) on this grid. The changed label's self-pair never contributes a difference. Hence the energy change is of order \(n/N\asymp e\log(2/e)\). The example is an exact deterministic displacement from the actual bare spectrum, not a purported construction of the literal \(U_N(t)\).
+
+\subsubsection{3. Evaluation, not only equivalence}\label{dirac2274-2278-harmonic-evaluation-not-only-equivalence}
+
+For \(a\ge1\) write \(r_a=\operatorname{ord}_{p^a}S\); \(r_a=r_1p^{a-\kappa}\) for \(a\ge\kappa\) by odd-prime binomial lifting. The odd raw-Weyl trace identity gives the squared \textbf{unnormalized} bare power trace as \(|\ker(S^m-I\bmod p^n)|\). At any fixed prime, the eigenvalues of this multiplication have quadratic norm one and are reciprocal in the unramified quadratic algebra; valuations of \(\lambda^m-1\) and \(\lambda^{-m}-1\) coincide. In the inert case the ring is a degree-two unramified extension; in the split case the two components have this same valuation. Consequently the kernel size is exactly \[ 1+\sum_{a=1}^n(p^{2a}-p^{2(a-1)})\mathbf1_{r_a\mid m}. \] The constant 1 costs \(O(1/N)\) after summing the true canonical window. For \(a=n-k\ge\kappa\), the depth term gives exactly \((1-p^{-2})p^{-2k}\sum_{j\ge1} w(j/(D p^k))\). Its absolute value is \(O_p(p^{-k})\) by counting supported grid points. The finitely many initial levels \(a<\kappa\) cost \(O_p(1/N)\). Dominated summation proves (1); its \(p=41\) evaluation is precisely TRACE899's bare rational. Combining the actual matching (5), arithmetic endpoint (2) and the bounded comparison endpoint now proves the advertised \textbf{perturbed} Heisenberg statements. The program does not assert logarithmic-factor necessity for actual native coupling, and does not infer a fixed-\(\tau\) limit from this varying regime.
+
+\paragraph{Finite controls and their scope.} The finite controls compare full bare power traces to brute fixed-label enumeration on fourteen odd prime-power levels, replay the geometric 41-sum as an exact rational, check the common eigenbasis Fejér inequalities, sparse arithmetic interval and crowded-arrival alternatives, and the sharp actual 41-source one-label defect. Ten finite Lean identities verify signs, normalizations and scaling; the asymptotic theorem remains analytic.
+\endgroup
+
+\noindent\textbf{BGS-TRACE-2278.} \BgsSource{mathematics/fixed-map/native_mesoscopic_gauge_uncensored_prime_tower_window.md}{Proof source.}\par
+% Full frozen source SHA256 079228828b760542d3a4eb5efdeb666cd7aa0f50d594d457e307f222babc72dd.
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+\noindent\BgsSource{mathematics/fixed-map/native_mesoscopic_gauge_uncensored_prime_tower_window.md}{Full proof source.}\par
+\subsection{A fixed mesoscopic unitary gauge removes the first harmonic loss in the uncensored arithmetic plateau}\label{dirac2274-2278-mesogauge-a-fixed-mesoscopic-unitary-gauge-removes-the-first-harmonic-loss-in-the-uncensored-arithmetic-plateau}
+
+\textbf{Stronger native shrinking-coupling theorem.} On every fixed odd prime tower \(N=p^n\) with the unchanged native generator and cat, the full original squared-tent scalar of \(U_N(t)=e^{iNtA_N}M_N\) has the explicit bare arithmetic limit (1) of the harmonic-transport theorem already under \[ |t_N|N^{3/2}(\log N)^{1/4}\longrightarrow0.                \tag{1}\] In particular on the genuine \(41\)-tower the physical \textbf{perturbed} value is \(157511996/7245215\) asymptotically in this regime. At \(|t_N|N^{3/2}(\log N)^{1/4}=O(1)\) the entire scalar is uniformly bounded. Relative to the successive \(41\)-tower uncensored pair/canonical windows this improves the earlier logarithmic denominator powers \(7/4\) (TRACE2009), \(1\) (TRACE2263) and \(1/2\) (the preceding all-prime harmonic theorem) to \(1/4\) in \(u=N^2|t|=o(\sqrt N/(\log N)^{1/4})\). The old log-free chronological source already gave bounded local tests/weak information at this scale. Here ordinary \emph{uncapped} mean unfolded spectral transport tends to zero and the \emph{unbounded original band} transfers. The scope is varying coupling; no assertion concerns \(n\to\infty\) at fixed \(10^{-80}\).
+
+There is also a prime-level result across \textbf{varying} prime \(N\), with arithmetic indices \((N-(2/N))/r\) bounded by a fixed \(d_0\) (\(r\) the native order). Here the divisor count is \(2\) rather than \(n+1\), and the condition is only \[ |t_N|N^{3/2}\sqrt{\log\log(3N)}\longrightarrow0.           \tag{2}\] The entire scalar differs by \(o(1)\) from the exact bare scalar and, on any fixed arithmetic index \(d\), tends to \(\sum_{k\ge1}w(k/d)\). This equals zero at maximal inert index, and is bounded strictly above \(8/3\) at every integer \(d\ge2\) (the two nearest positive multiples suffice). No prime distribution assumption is made and no existence of infinitely many primes of any particular fixed index is inferred. All constants in this part are uniform in those prime levels at fixed \(d_0\).
+
+\subsubsection{1. First-order linearization of the true partial physical word, with an integrable remainder}\label{dirac2274-2278-mesogauge-first-order-linearization-of-the-true-partial-physical-word-with-an-integrable-remainder}
+
+Use normalized Schatten norms, \(s=Nt\), \(A_j=M^j A_NM^{-j}\) and \(S_j=\sum_{q=0}^{j-1}A_q\). We work throughout with \(r\asymp N\), with system constants allowed to depend on the fixed prime tower or the fixed index upper bound. Let \(\alpha=|t|N^{3/2}\). The actual odd arithmetic estimates in \texttt{log\_free\_chronological\_return\_20261130.md} on any contiguous block \(I\) of length \(j\le r\), with \(v=j/r\), are \[ \|sS_I\|_2\le A\sqrt v,\quad \|(sS_I)^2\|_2,\ \|Y_I\|_2\le Z v,\qquad
+ A\le C\alpha,\quad Z\le C\alpha^2\sqrt{n+1}.\tag{3}\] Here \(Y_I\) is the signed chronological quadratic correction, and for prime levels replace \(\sqrt{n+1}\) by a uniform constant since \(K(N)=1+1/N\) and the divisor count is \(2\). Cyclic translates satisfy the same estimates by exact conjugation and periodicity \(A_{j+r}=A_j\). In particular \(\|S_I\|_2\le C\sqrt j\) and \(\|S_I\|_4\le C(n+1)^{1/4}\sqrt j\); in the prime-level statement omit the \(n\) factor. These follow from (3) and its explicit input constants independently of \(s\), including at \(s=0\).
+
+Write \(P_j=U^jM^{-j}\) and \(W_j=e^{isS_j}e^{Y_j}\), both unitary. The absolute dyadic proof of the same chronological estimate, \emph{before} taking real traces, bounds \[\|P_j-W_j\|_1\le C[(A\sqrt v)(Zv)+(Zv)^2],\quad
+  \|W_j-I-isS_j\|_2\le(3/2)Zv.\] Indeed the first inequality sums \(\|W_LW_R-W_I\|_1\) over the binary tree, with all exterior factors unitary; the source's bound even includes its extra comparison from \(W_{\rm root}\) to the quadratic polynomial. The second follows from real-time exponential remainders. Using \(\|P_j-W_j\|_{op}\le2\) and \(\|B\|_2^2\le\|B\|_{op}\|B\|_1\) therefore gives \[ \|P_j-I-isS_j\|_2^2\le C[AZ v^{3/2}+Z^2v^2].          \tag{4}\] The chronological error has a power of \(v\) \emph{strictly greater than one}: it will not pay the leading harmonic sum. Estimate (4) is not an operator-norm expansion and does not assume \(|s|j\ll1\).
+
+\subsubsection{2. A single conjugation, not a different model for each relative power}\label{dirac2274-2278-mesogauge-a-single-conjugation-not-a-different-model-for-each-relative-power}
+
+Let \(K=\max(1,\lfloor r/(\log(2N))^2\rfloor)\), \(L=r/K\asymp (\log N)^2\), eventually. Form the partial rectangle average \(A_{\rm lo}=K^{-1}\sum_{m=0}^{K-1}A_m\), and the Hermitian partial primitive \[ G=\sum_{m=0}^{K-1}(1-(m+1)/K) A_m=K^{-1}\sum_{v=1}^{K-1}S_v. \] Thus \(G-MGM^{-1}=A_N-A_{\rm lo}\), with this sign. Use \textbf{one fixed unitary} \(e^{-isG}\) at the given level, for all clocks, defining \(U^\sharp=e^{-isG}Ue^{isG}\) with exactly the same spectrum as \(U\). This gate is where an uncapped argument differs from choosing unrelated power-by-power comparisons.
+
+Put \(G_j=M^j G M^{-j}\), \(S_{j,\rm lo}=\sum_{q<j} M^q A_{\rm lo}M^{-q}\) (here \(0\le q<j\)), \(D_j=G-G_j=S_j-S_{j,\rm lo}\). Averaging translated blocks and also using the single-block \(K\) bound gives \[ \|S_{j,\rm lo}\|_2\le C\min(\sqrt j,j/\sqrt K),\qquad
+ \|G\|_4\le C(n+1)^{1/4}\sqrt K,\quad
+ \|D_j\|_4\le C(n+1)^{1/4}\sqrt j.                     \tag{5}\] For the last inequality write \(S_{j,\rm lo}\) as a convex average of cyclic translates of \(S_j\) and use (3); once again on prime levels omit the logarithmic factor in the two Schatten-four bounds.
+
+There is a useful exact all-\(s\) endpoint estimate for arbitrary Hermitian \(G,G_j\). With \(D=G-G_j\), integrating the derivative of \(e^{-iuG}e^{iuG_j}\) gives \[ \|e^{-isG}(I+isD)e^{isG_j}-I\|_2
+ \le (s^2/2)(\|GD\|_2+\|DG_j\|_2)\le s^2\|G\|_4\|D\|_4. \tag{6}\] Indeed, after adding \(is e^{-isG}D e^{isG_j}\), the integral is of the difference of \(e^{-iuG}D e^{iuG_j}\) at \(u\) and at \(s\); differentiate this term once more and use unitarity, also for negative \(s\). This is a relative endpoint bound: expanding the two large exponential endpoints separately would erroneously pay a nonvanishing error at every small \(j\).
+
+The exact relative unitary is \((U^\sharp)^jM^{-j}=e^{-isG}P_j e^{isG_j}\). Insert \(I+is S_j\), then \(S_j=D_j+S_{j,\rm lo}\). From (4)--(6) we obtain, uniformly at all \(j\le r\), \[ \boxed{\ 
+ \|(U^\sharp)^j-M^j\|_2^2\le C\{A_0^2\min(v,Lv^2)
+       +A_0Z_0 v^{3/2}+Z_0^2v^2+(Z_0^2/L)v\},\quad v=j/r .\ } \tag{7}\] Here \(A_0=C\alpha\), \(Z_0=C\alpha^2\sqrt{n+1}\) (or \(C\alpha^2\) at prime levels); increasing fixed constants absorbs the comparison between \(r\) and \(N\). The new linear error comes only with \(Z_0^2/L\), not \(A_0^2\). No Taylor approximation of \(U^\sharp\) at a Heisenberg power was made.
+
+\subsubsection{3. Price of the remaining clocks and direct evaluation}\label{dirac2274-2278-mesogauge-price-of-the-remaining-clocks-and-direct-evaluation}
+
+Use the single overlap coupling of the eigenbases of \(U^\sharp,M\), not of differently conjugated powers. In the proof of (5) of the preceding harmonic-transport theorem substitute the increasing right side of (7) for its power discrepancy. For \(1\le y\le c N\), the normalized Fejér filter gives a tail bound at \(Nx\ge y\) by \(C\) times the same expression with \(v\) replaced by \(1/y\) (constant-factor changes in \(v\) are harmless). Near \(y=0\) use the square root of the bound at \(v=1\) for the capped mean; for \(y\ge cN\) use monotonicity at \(cN\) as before. In particular \[ \int_1^{N/2}\min(1/y,L/y^2)\,dy\le 1+\log L, \] whereas the \(1/y^{3/2}\) and \(1/y^2\) costs remain bounded. We find a single actual spectral permutation satisfying \[ e\le C\{A_0+\sqrt{A_0 Z_0}+Z_0+
+          A_0^2(1+\log L)+A_0 Z_0+Z_0^2+(Z_0^2/L)\log(2N)\}.\tag{8}\] No estimate here integrates a tail belonging to a different coupling. For fixed \(p\), (1) says \(A_0\to0\), \(Z_0\to0\). Also \(A_0^2\log L=O(\alpha^2\log\log(3N))\to0\) and \(\log N/L\) is bounded. On varying prime levels with bounded index, (2) gives the same conclusions. At the bounded fixed-tower endpoint (8) gives \(e=O(1)\).
+
+For the fixed towers use the preceding sharp arithmetic-source canonical transport, including boundedness at bounded mean displacement and direct convergent depth sum. For varying prime levels the bare sites have uniform bin cap: \(r\)-grid multiplicities are bounded by \(d_0+2\). To see this without invoking a local limit, up to rotation the maximal split torus generator has its regular \(p-1\) grid with one extra fixed zero-position level (permutation by a primitive unit); the maximal inert torus generator has the \(p+1\) grid with one missing site by fixed-label trace Parseval. Passing to the power of index \(d\) identifies at most \(d\) sites; the ratio \(r/N\le 1+1/N\) bounds the number of grid sites per unit bin. Equivalently a split multiplicative dilator of order \(r\) has \((p-1)/r=d\) position cycles and one fixed position, giving the same estimate directly. Thus there is a uniform (system-dependent) cap for unit bins, sufficient for canonical stability by TRACE1984 or the preceding endpoint proof. In the inert case the full norm-one torus is cyclic over the prime field and acts by genuine zero-character Weyl implementations up to phase; its cyclic generator can be chosen and powered so its \(d\)-th power has the same arithmetic order class as the native map, or simply use the appropriate unit multiple of that \(d\)-th power, which has the identical occupancy bound. Finally the exact prime fixed-label trace is \(p^2\) at multiples of \(r\) and one otherwise (here \(p=N\)), so its full bare band tends to \(\sum_{k\ge1} w(k/d)\) on each fixed-index subsequence. This establishes the direct evaluations (1)--(2) and their precise scope.
+
+\paragraph{Finite controls and their scope.} The finite controls use genuine odd native matrices at ten dimensions and both signs of shrinking coupling, compare the complete chronological trace-norm word to its quadratic approximation, verify the partial cohomological primitive and relative endpoint Duhamel inequality, and test the same phase-overlap coupling at every relative power. Ten finite Lean identities verify the primitive, telescopes and exponent normalizations; the expanding-window conclusions remain analytic.
+\endgroup
+
+\endgroup

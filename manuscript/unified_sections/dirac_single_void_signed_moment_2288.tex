@@ -1,0 +1,121 @@
+% Exact preserved source tail for TRACE2288; previous recovered chapter retained unchanged.
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+\noindent\textbf{BGS-TRACE-2288.} \BgsSource{mathematics/fixed-map/native_single_void_cardinality_two_pair_readout.md}{Proof source.}\par
+\paragraph{One full void coefficient with cardinality two.}
+\BgsSource{mathematics/fixed-map/native_single_void_cardinality_two_pair_readout.md}{Single-void quadratic source.}
+Keep the same actual W6 counting marker. For $a=e^{-N^4}$ and $N^{-6}\le L\le N/2$, put
+\[
+\begin{aligned}
+Q&=\sum_\gamma Q_\gamma,\qquad
+D_{2,0}(L)=\tfrac12\int_{-1}^1 e^{i\pi\theta L}
+\int B_2(\theta,L,x)\frac{dx}{N}\,d\theta,\\
+A(Q,L)&=\tfrac12\int_{-1}^1 e^{-Q\theta^2/2}
+ \theta^2\cos(\pi L\theta)\,d\theta .
+\end{aligned}
+\]
+Here $D_{2,0}$ is the entire signed cardinality-two void readout, including all neutral factors and repeat charges. Uniformly $Q=N^4+O(\log N)$ and $A(Q,L)>0$ with $A\asymp N^{-6}$, and
+\[
+\frac{2D_{2,0}(L)}{A(Q,L)}
+ =Q-\pi^2\operatorname{Var}_X C_L+O(\log\log(3N)/N).
+\]
+Thus a single full void coefficient determines actual count variance to additive $o(1)$ uniformly, rather than only fixed count probabilities. Extending its variance readout by zero on $[0,N^{-6})$ preserves that uniform error. By the preceding exact length orthogonality the full canonical statistic obeys
+\[
+ V_N=4-\frac2{\pi^2}\int_{N^{-6}}^{N/2}
+       K_N''(L)\frac{D_{2,0}(L)}{A(Q,L)}\,dL+o(1).
+\]
+The remaining signed integral, not evaluated here, must tend to $-4/3$. This uses the full void channel at precisely cardinality two, not a sharp high-cardinality radial shell.
+
+Indeed uniformly all lengths the endpoint bound $|A_m|\le Ce^{-am/N}/m$ and the W6 ground weights yield $M_\gamma=\sup|v_\gamma|\le C|\alpha_\gamma|e^{-ad/N}$, $\sum M_\gamma^3\le C$, and $Q=2S_0+O(1)$, $S_0=\pi^2\sum m|A_m|^2$. The repeat-square and pressure errors are absolutely convergent exponential tails with $1/d$ weight. The two-endpoint logarithm calculation gives $2S_0=N^4+O(\log N)$ on $N^{-6}\le L\le N/2$ since the off-diagonal chord is comparable to $L/N$ and $a\ll L$. Let $\Delta(x)=\sum v_\gamma^2-Q$. Its origin mean is zero by exact temporal orthogonality, and $|\Delta|\le C\log\log(3N)$: the actual signed doubled first-lap bound costs at each period at most $C d|A_d|^2\min(1,Ne^{-cd})\le (C/d)\min(1,Ne^{-cd})$, summable to $O(\log\log(3N))$; repeat-cross terms cost $O(1)$ absolutely. Also $|\Phi|\le\pi N$.
+
+Choose fixed small $\theta_*>0$ so $b_\gamma$ stays away from zero for real $|\theta|\le\theta_*$. Put $f_\gamma=(e^{i\theta v_\gamma}-b_\gamma)/b_\gamma$. The actual partial-product expansion gives $B_2=(B_0/2)[(\sum f_\gamma)^2-\sum f_\gamma^2]$. Cubic errors converge absolutely, and the known first-order signed sum is $\Phi$. Thus
+\[
+\begin{aligned}
+B_0&=e^{-Q\theta^2/2}(1+O(|\theta|^3)),\
+\sum f_\gamma&=i\theta\Phi-\tfrac12\theta^2\Delta+O(\theta^3),\
+\sum f_\gamma^2&=-\theta^2(Q+\Delta)+O(|\theta|^3).
+\end{aligned}
+\]
+Dividing by $b_\gamma=1+O(\theta^2M_\gamma^2)$ affects the first-order term only at cubic summable cost. Average in $x$ and use $\mathbb E\Delta=0$. The leading term of $\mathbb E B_2$ is $e^{-Q\theta^2/2}\theta^2(Q-\mathbb E\Phi^2)/2$. Its absolute error is bounded by the same Gaussian times a constant times
+\[
+\begin{aligned}
+&|\theta|^3(N\log\log(3N)+1)\\
+&\quad+|\theta|^4((\log\log(3N))^2+N+1)\\
+&\quad+|\theta|^5(Q+N^2+\log\log(3N)+1).
+\end{aligned}
+\]
+These bounds follow from the cross $\theta\Phi$ with $\theta^2\Delta$, square of $\theta^2\Delta$, cross with the cubic terms, and the cubic relative error of $B_0$; higher powers are absorbed on the fixed small interval. Multiplying by the outer void phase preserves them. Integrate and divide by $Q^{-3/2}$: the bound is
+\[
+C\left(\frac{N\log\log(3N)+1}{\sqrt Q}
+ +\frac{(\log\log(3N))^2+N+1}{Q}
+ +\frac{Q+N^2+\log\log(3N)+1}{Q^{3/2}}\right).
+\]
+This is $O(\log\log(3N)/N)$.
+
+The remaining real mark interval $\theta_*\le |\theta|\le1$ is exponentially negligible for the full void coefficient. On $|z|\le1/2$ separate finitely many short periods so the tail admits the factor logarithm expansion. The finite factors have bounded magnitude on the real angular mark. The tail's real log is at most $-c\theta^2Q_{\rm tail}+C|\theta||\Phi_{\rm tail}|+C\theta^2|\Delta_{\rm tail}|+C$, by the exact quadratic expansion and summable cubic errors. Removal of the finite short factors costs $O(1)$ in the three sums. Since $Q\asymp N^4$, $|\Phi|\le\pi N$ and $|\Delta|=O(\log\log N)$, the bound is $-c'Q$ there. Cauchy in $z$ bounds the full coefficient $B_2$ by $Ce^{-c'Q}$. No actual void mass at large mark is replaced by a model.
+
+The full-line Gaussian transform computes $A(Q,L)$ up to exponential tail as
+\[
+\tfrac12\sqrt{2\pi/Q}(Q^{-1}-\pi^2L^2Q^{-2})
+e^{-\pi^2L^2/(2Q)}.
+\]
+This is positive and comparable to $Q^{-3/2}$ uniformly. Integrating the leading term gives the displayed formula with $\mathbb E\Phi^2=\pi^2\operatorname{Var} C_{L,a}$. Sharp variance differs by $O(Na)$ by the preceding smoothing estimate. On the omitted short length segment the true variance is at most $NL\le N^{-5}$; the neutral $Q(L)\le C(1+\log(N/a))=O(N^4)$ there, so its integrated contribution with bounded $K_N''$ costs $O(N^{-2})$. The previous neutral evaluation and uniform $L^1$ bound on $K_N''$ therefore prove the canonical formula. No actual count limit or signed pair complement evaluation follows.
+
+\noindent\textbf{BGS-TRACE-2288.} \BgsSource{mathematics/fixed-map/native_all_weyl_signed_pair_moment_stability.md}{Proof source.}\par
+\subsection{Actual all-Weyl signed pair-curvature stability at quantitative local moment scales}
+\BgsSource{mathematics/fixed-map/native_all_weyl_signed_pair_moment_stability.md}{Full pair-moment stability source.}
+Keep the literal $N=41^n$, original $U_N$, and the preceding centered ordered all-Weyl gauge path $V_s$ of integrated coefficient length $A_N=o(\sqrt{\log N})$, instantaneous coefficient norm $a_N(s)$. Let $u_i(s)$ be ordered unfolded labels with periodic lifts. For fixed real or complex $f\in C_c^1((0,\infty))$, eventually supported in $(0,N/2)$, define
+\[
+\begin{aligned}
+Q_f(s)&=N^{-1}\sum_i\sum_{h=1}^{N-1}f(u_{i+h}(s)-u_i(s)),\\
+S_f(s)&=N^{-1}\sum_i\sum_{h=1}^{N-1}(-1)^{h+1}f(u_{i+h}(s)-u_i(s)).
+\end{aligned}
+\]
+At the physical pin these test $|P''|/4$ and $P''/4$ respectively by the actual parity curvature inverse theorem and distinct oriented distances. For a gauged spectrum with multiplicities the alternating identity remains true, but total variation can have cancellations, and no equality of $Q_f(s)$ with that variation is asserted. Also set $V^{\rm can}(s)=N^{-2}\sum_m w(m/N)|\operatorname{Tr}V_s^m|^2$. For any of these three tests $T(s)$, unconditionally,
+\[
+\sup_s|T(s)-T(0)|\le C_f A_N N/(\log N)^{3/2}.
+\tag{1}
+\]
+Thus $A_N=o((\log N)^{3/2}/N)$ gives additive $o(1)$ without any local count moment, and the full admitted corridor has relative error $o(N/\log N)$ at the known unconditional cap scale. For signed/unsigned curvature (1) is a test estimate, not total variation stability.
+
+Suppose additionally the origin-unit-interval count $C_s(X)$ has uniform moment $2+\beta$, $\beta>0$, over all $N,s$. Then
+\[
+\sup_s|T(s)-T(0)|\le
+C_{f,\beta} A_N(\log N)^{-\min(1/2,\,\beta/(1+\beta))}.
+\tag{2}
+\]
+A uniform third or higher moment suffices for additive $o(1)$ throughout the admitted path corridor. For bounded $A_N$ the moment need be assumed only for the unchanged native pin. With bounded $A_N$ even uniform integrability of the squares of the actual native unit counts suffices for additive $o(1)$, with no specified rate. No such native moment bound is proved here.
+
+\paragraph{Velocity and actual diagonal control.}
+The absolutely continuous unitary path has continuous ordered eigenangle branches on local cuts, patched with periodic lifts. At a.e. parameter the unfolded slopes are $H_{ii}/(2\pi)$ in an instantaneous orthonormal eigenbasis; select the basis inside a degenerate eigenspace by diagonalizing the compression of the generator, using finite Hermitian logarithms and first-order min-max as in TRACE2256. Cyclic relabeling preserves both tests. At almost every $s$, writing $H=H_N(s)$ and $a=a_N(s)$, the actual instantaneous centered adjoint-stripe bound of the all-Weyl path gives
+\[
+ N^{-1}\sum_i|H_{ii}|^2\le Ca^2/\log N,\qquad \max_i|H_{ii}|\le a.
+\]
+The diagonal and full degenerate blocks belong to the gap-zero stripe, so every permissible velocity basis is covered. For all $s$ the op distance to the pin is at most $A_N/N$. Use a relative-unitary principal logarithm and its spectral flow to match eigenangles with maximum unfolded displacement $CA_N$. The actual native short-clock Fejer cap is $C(N/\log N+L)$ for any unfolded interval length $L$ (cover it by intervals of Fejer peak scale $N/\log N$). Enlarging by $CA_N$ proves the same fixed-unit-interval cap $CN/\log N$ for the whole path.
+
+Put $k_N(u)=(1+|u|_N)^{-2}$ with unfolded circular distance, and $Z_i(s)=\sum_jk_N(u_j-u_i)$. A fixed compact support derivative $f'$ is bounded by $C_fk_N$ on the periodically extended directed circle. The canonical pair potential $K_N(L)=N^{-1}\sum_mw(m/N)\cos(2\pi mL/N)$ also has $|K_N'(L)|\le Ck_N(L)$ by the preceding two-finite-difference argument for the compact coefficient $tw(t)$ with derivative of bounded variation; the diagonal contribution to $V^{\rm can}$ is constant. Differentiating the finite pair sums a.e. gives for all three tests
+\[
+ |T'(s)|\le C_fN^{-1}\sum_i|H_{ii}| Z_i(s).
+\tag{3}
+\]
+Signed rank weights have modulus one. These sums are absolutely continuous on local ordered charts and relabeling-invariant. Coincidences cause no missing boundary term: $f$ vanishes near zero and the seam, and the canonical potential is smooth periodic; repeated labels in parity give formal alternating jumps which cancel in pairs at even multiplicity and combine to the true sign jump at odd.
+
+Summing the unit interval cap with the summable weights of $k_N$ gives $\max_i Z_i\le CN/\log N$. Combine with the actual diagonal square bound and Cauchy in (3) to give $|T'|\le C_f aN/(\log N)^{3/2}$; integrate the path length to prove (1).
+
+\paragraph{Root-weighted moment estimate.}
+Let $q=2+\beta$. The weighted root count $Z_i$ is bounded by a sum of shifted unit-bin counts with fixed summable nonnegative weights proportional to $(1+|b|)^{-2}$ for integer shifts $b$ on the unfolded circle. Jensen for power $q-1\ge1$ reduces its normalized root moment to the same moment of each bin. For a fixed bin at shift $b$ from the root $u_i$, integrate $x$ over $[u_i-1,u_i]$ (unfolded length one), so that the shifted bin count at $u_i$ is bounded by $C_B(x+b)$ for a fixed enlarged interval of length $B$. Each origin $x$ receives at most $C_1(x)$ such roots. It follows that
+\[
+\begin{aligned}
+ N^{-1}\sum_i C_{\rm bin}(u_i+b)^{q-1}
+ &\le\int C_1(x) C_B(x+b)^{q-1}\,dx/N\\
+ &\le\|C_1\|_{L^q}\|C_B\|_{L^q}^{q-1}.
+\end{aligned}
+\]
+Stationarity gives a uniform bound in $b$, and a fixed enlarged interval is covered by finitely many unit intervals. Thus $Z_i$ has uniformly bounded normalized root $L^{q-1}$ norm. In (3) take the dual exponent $p=(q-1)/(q-2)$. For $p\le2$, the diagonal norm is $O(a/\sqrt{\log N})$; for $p>2$, its $L^2/L^\infty$ bounds give $O(a(\log N)^{-1/p})$. Integrating proves (2). For bounded $A_N$ the matched actual unit interval only enlarges by a fixed amount, so the native moment transfers uniformly in $s$.
+
+For uniform integrability, at the root-bin level use the same origin integral with the bin restricted to values above $M$. The corresponding root average of the count times this indicator is bounded by
+\[
+ \int C_1(x) C_B(x+b){\bf1}_{C_B(x+b)>M}\,dx/N,
+\]
+which tends uniformly to zero by Cauchy--Schwarz and UI of enlarged count squares. Fixed enlargement preserves UI by finite translated sums, and uniform root first-moment bounds plus summable bin weights preserve UI of the full root $Z_i$: first truncate the weights in $L^1$ uniformly, then use UI of their finite sum. For bounded $A_N$ the native UI thus gives uniform root tails $N^{-1}\sum_i Z_i{\bf1}_{Z_i>M}\to0$ as $M\to\infty$ over the path. Split (3) at $M$ and bound its normalized product by $C a(M/\sqrt{\log N}+\mathrm{tail}(M))$. Take first $N\to\infty$, then $M\to\infty$, and integrate the bounded path length. This proves additive stability without a fixed higher moment. It does not evaluate the original canonical pair discrepancy, establish native UI or a finite fixed local count cap, or provide a BGS comparison.
+
+\endgroup

@@ -1,0 +1,15 @@
+# BGS-TRACE-2275: Physical all-Weyl ordered path microscopic operator stability, shrinking radial corridor and sharp trace-norm Cayley transfer
+
+For original 41 tower, arbitrary deterministic measurable ordered selfadjoint centered Weyl generators, including high frequencies, with total Wiener length A_N=o(sqrt(log N)), yield actual averaged physical local effects trace distance O(A_N/sqrt(log N)), HS² O(A_N²/log N), sharp projection control, and full radial resolvent trace distance O(A_N/(z sqrt(log N))) uniformly for 0<z≤1. Exact relative lifted log determinant radial increment remains stable down to z_N when A_N log(1/z_N)=o(sqrt(log N)). General arbitrary-unitary trace-norm comparison improves through exact Möbius unitary and Fourier telescope to sharp interval O(sqrt(epsilon)), smooth O(epsilon) and Lipschitz O(epsilon^(2/3)); actual scalar-shift physical near-stripe intertwining, no constraint on off-window gradient. No absolute microscopic moment or canonical value follows.
+
+## Proof and dependencies
+
+For original 41 tower, arbitrary deterministic measurable ordered selfadjoint centered Weyl generators, including high frequencies, with total Wiener length A_N=o(sqrt(log N)), yield actual averaged physical local effects trace distance O(A_N/sqrt(log N)), HS² O(A_N²/log N), sharp projection control, and full radial resolvent trace distance O(A_N/(z sqrt(log N))) uniformly for 0<z≤1. Exact relative lifted log determinant radial increment remains stable down to z_N when A_N log(1/z_N)=o(sqrt(log N)). General arbitrary-unitary trace-norm comparison improves through exact Möbius unitary and Fourier telescope to sharp interval O(sqrt(epsilon)), smooth O(epsilon) and Lipschitz O(epsilon^(2/3)); actual scalar-shift physical near-stripe intertwining, no constraint on off-window gradient. No absolute microscopic moment or canonical value follows. The linked complete sources and independent reviews establish the stated scope. Finite Lean kernels and numerical controls are not a formalization of the full analytic chain.
+
+- [native_growing_smooth_gauge_operator_stability.md](native_growing_smooth_gauge_operator_stability.md) (SHA256 a98a585428aae8046fbd17c2f1ef52e94d018bd379ceed50c498db98c8e0a664)
+- [native_all_weyl_path_microscopic_operator_stability.md](native_all_weyl_path_microscopic_operator_stability.md) (SHA256 465fe678ec81eefba357c42bcecb11a22f1e9f53d23b63d96b3639d955961e8e)
+- [native_all_weyl_trace_resolvent_radial_stability.md](native_all_weyl_trace_resolvent_radial_stability.md) (SHA256 3e91402788c3ee3cbad40f22e92108318aa5a111dcb5d905b7c1bd5d4ac5496a)
+- [native_all_weyl_small_radial_corridor.md](native_all_weyl_small_radial_corridor.md) (SHA256 68426b3c5ca8144308f893d6f8d017b423a02d22af6a4fb551b5556cc5434fe7)
+- [native_trace_norm_effect_cayley_refinement.md](native_trace_norm_effect_cayley_refinement.md) (SHA256 e2e9540b50a60f72e414e9bf42a186733691d2bc659ff5227430e4d392b9fd92)
+
+Independent audits and finite controls are linked in the registry. The fixed-strength BGS conjecture remains open.
