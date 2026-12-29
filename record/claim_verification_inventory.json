@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "ef8123b92581e17b47af6f7e1050b0baebee6c0f",
+  "source_blob_sha": "2422b5d369d03b5c5eda202291f1372606bfea0d",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -87779,6 +87779,211 @@
         "evidence": 6,
         "verifiers": 1,
         "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2259",
+      "title": "Genuine Planck radial winding Haar law and all polynomial measurements of true W6 intensity",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Actual odd native N<m<2N: joint physical argument and N log|beta| modulo one with relative microscopic angular/radial cells, polynomial-transfer gap, shrinking true local/LD windows and conditional free Brownian path. At squared true coefficient intensity every fixed polynomial band and complete polynomial-size circular experiment has superpolynomial TV approximation by identical tests on one Haar point, preserving all deterministic aliases; at true half-density q=1 only the explicit bounded oscillation-dependent power range is claimed. No exponentially precise unfiltered signed cancellation or native quantum spectrum law.",
+      "evidence": [
+        "evidence/research/dirac_2259_2263_20261229/MANIFEST.json",
+        "evidence/research/dirac_2259_2263_20261229/finite_replay.json",
+        "evidence/research/dirac_2259_2263_20261229/README.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2259/independent_planck_radial_review.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2259/independent_allpower_review.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2259/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_true_w6_planck_radial_joint.py",
+        "computations/verification/verify_true_w6_all_polynomial_intensity.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6PlanckRadialJointFinite.lean",
+        "formalization/Bgs/W6AllPolynomialIntensityFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2260",
+      "title": "Controlled ordinary spectral traces recover individual periodic orbit stability and relative action, and directed quantum commutator tomography of the classical map",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Original fixed odd native map and every fixed return clock m: controlled trivial-principal-periodic-product smooth phase probes isolate individual orbit stability in actual trace differences, relative action modulo one from odd dimensions N and 2N+1. Implementable quantum-only four-pulse mixed trace Hessian probes using U,U* and known symbols recover the oriented graph of the classical map via all fixed m and localization. These are controlled indexed families of ordinary spectra, not reconstruction from a lone fixed U, no growing clock, and no BGS evaluation.",
+      "evidence": [
+        "evidence/research/dirac_2259_2263_20261229/MANIFEST.json",
+        "evidence/research/dirac_2259_2263_20261229/finite_replay.json",
+        "evidence/research/dirac_2259_2263_20261229/README.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2260/independent_trace_action_tomography_review.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2260/independent_trace_tomography_and_relative_action_audit.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2260/independent_directed_tomography_review.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2260/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_isolated_periodic_orbit_trace_tomography.py",
+        "computations/verification/verify_native_relative_periodic_action.py",
+        "computations/verification/verify_native_directed_commutator_hessian.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePeriodicOrbitTomographyFinite.lean",
+        "formalization/Bgs/NativeRelativePeriodicActionFinite.lean",
+        "formalization/Bgs/NativeDirectedCommutatorHessianFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 3,
+        "formalization": 3
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2261",
+      "title": "Nonnative crystalline spectrum matching exact native short complex traces, nonresonance, all marked coherent dispersion and periodic-character spectral observations",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Passive explicitly nonnative simple comparisons on 41-power tower: exact prescribed logarithmic native complex prefix and determinant, all nonconstant-charge multiplicative monomials nonalgebraic, true period-two crystal residual, and deterministically selected Haar-conjugate basis satisfying uniform every forward Weyl history/coherent-center dispersion on the logarithmic corridor. A fixed finite family matches exact source-wise spectral observations and scalar Livsic shifts with common crystal. Does not preserve literal native F, eigenbasis, operator Egorov, Hamiltonian/metaplectic dynamics or actual symbolic conjugacy. Hence an insufficiency result for the specified spectral/dispersion observations, not a counterexample to fixed BGS.",
+      "evidence": [
+        "evidence/research/dirac_2259_2263_20261229/MANIFEST.json",
+        "evidence/research/dirac_2259_2263_20261229/finite_replay.json",
+        "evidence/research/dirac_2259_2263_20261229/README.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2261/independent_crystal_prefix_fundamental_review.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2261/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_nonnative_crystal_all_marked_coherent_dispersion.py",
+        "computations/verification/verify_nonnative_joint_crystal_periodic_character_observation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NonnativeCrystalAllMarkedCoherentFinite.lean",
+        "formalization/Bgs/NonnativeJointCrystalPeriodicCharacterFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2262",
+      "title": "Radial reciprocal logarithmic escape and antiperiodic secular parity Fourier necessity for weak unmarked Sine₂",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Any simple odd deterministic spectrum with weak common-origin Sine₂: for every fixed positive radial scale and Hardy power the logarithmic reciprocal radial mean and reciprocal norm must diverge; arbitrary slow comparison on literal tower, no universal N rate. All antiperiodic unmarked sign harmonics vanish uniformly and fixed low-band mass stays positive, forcing nonconstant normalized positive reciprocal-edge amplitudes. Actual leading physical orbit surrogate sign transfer uses exact registered trace residual and preserves bounded parity observables, not a proved actual harmonic limit. No actual spectrum asymptotic or proof of BGS.",
+      "evidence": [
+        "evidence/research/dirac_2259_2263_20261229/MANIFEST.json",
+        "evidence/research/dirac_2259_2263_20261229/finite_replay.json",
+        "evidence/research/dirac_2259_2263_20261229/README.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2262/independent_legacy_parity_transfer_review.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2262/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_parity_spectrum_finite.py",
+        "computations/verification/verify_reciprocal_radial_escape_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ParitySpectrumFinite.lean",
+        "formalization/Bgs/ReciprocalRadialEscapeFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2263",
+      "title": "Layered transport controls complete uncensored pair law and literal native half-frame predictor obstruction through dimension 41^31",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Deterministic all-label W1 transport to the bare nested reference lattices implies the full uncensored pair law and local squared-count UI, strengthening the genuine weak kick corridor logarithmic endpoint. At the literal t=10^-80 across all finite 41^n with 1<=n<=31, the true untrimmed order-ten half-frame predictor is strictly below 4/25, and below 2/25 up to n=28, versus weak-Sine necessary asymptotic innovation threshold. No infinite fixed coupling conclusion or BGS disproof.",
+      "evidence": [
+        "evidence/research/dirac_2259_2263_20261229/MANIFEST.json",
+        "evidence/research/dirac_2259_2263_20261229/finite_replay.json",
+        "evidence/research/dirac_2259_2263_20261229/README.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2263/independent_native28_and31_full_transport_review.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2263/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_first28_half_frame.py",
+        "computations/verification/verify_layered_transport_uncensored_pair.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFirst28UnmarkedHalfFrameFinite.lean",
+        "formalization/Bgs/NativeLayeredTransportUncensoredPairFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",
