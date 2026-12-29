@@ -1,4 +1,6 @@
 """Independent exact finite single-seam rooted Euler checks, no asymptotic proof."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import sys
 if sys.flags.optimize:
     raise SystemExit("optimization prohibited")

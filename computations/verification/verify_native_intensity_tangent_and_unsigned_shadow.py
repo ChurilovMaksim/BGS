@@ -2,6 +2,8 @@
 The actual tiny-kick replay uses direct finite matrix powers; its spot checks do not
 certify rank of a 40x40 physical Jacobian by low precision or approximate degeneracy."""
 if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+if not __debug__:
     raise RuntimeError("Run checks without -O/-OO.")
 from fractions import Fraction as Q
 from itertools import combinations as combs, permutations,product

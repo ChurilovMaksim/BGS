@@ -1,0 +1,23 @@
+{
+  "schema": "historical-exact-versus-maintained-assertion-guard-v1",
+  "reason": "Hosted computation exposed two fail-closed verifiers whose noncanonical refusal did not satisfy repository-wide CLI/import/mutation policy.",
+  "policy_source": "computations/maintenance/assertion_policy.py",
+  "entries": {
+    "computations/verification/verify_independent_grand_calendar_det.py": {
+      "original": "evidence/research/hilbert_grand_balanced_2346_2347_20261230/original_verifiers/verify_independent_grand_calendar_det.py",
+      "original_sha256": "f3f02fead6f6cb5a90a822ea4e70a42fdf2be1f8d983e032910a23780555868b",
+      "maintained_sha256": "5d50744c58bd40b9f0b9b91bfcf1e9a3adb9469c222fbbd029a31e00abf96071",
+      "old_guard": "if not __debug__:\n    raise SystemExit(\"REFUSED: assertions disabled\")\n",
+      "new_guard": "if not __debug__:\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\n",
+      "unchanged_after_original_guard_sha256": "67ce1456644307b9f146399530b047c7245056f15cbbf14950caaef411009df0"
+    },
+    "computations/verification/verify_independent_balanced_square_root.py": {
+      "original": "evidence/research/hilbert_grand_balanced_2346_2347_20261230/original_verifiers/verify_independent_balanced_square_root.py",
+      "original_sha256": "1111128b1d27c40fbd0fa57f70d93659825146ca4041ac6c28b760ccddea26b8",
+      "maintained_sha256": "5b3f381b57fe4ec4758c3f30540593de9c8ce2f106669a580e05c778b62f601c",
+      "old_guard": "if not __debug__: raise SystemExit(\"REFUSED: assertions disabled\")\n",
+      "new_guard": "if not __debug__:\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\n",
+      "unchanged_after_original_guard_sha256": "01fe0a49f0f468d499daa3b8c5fb48540d95f865a3316368764980d95db5e966"
+    }
+  }
+}
