@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "c85f76dff8ae72ff8fab7c284551ca67493f4324",
+  "source_blob_sha": "35e9385cac9bda03451e8f6b55f94456131bb167",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -89527,6 +89527,191 @@
         "evidence": 5,
         "verifiers": 2,
         "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2302",
+      "title": "Exact native critical fixed-point run Poisson retention and lattice-sensitive signed Gram normalization",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For a fixed permitted small physical product box and fixed critical insertion duration r, pressure-zero weighted periodic source roots have run-start factorial moments (d c_U lambda^(-r))^h+o(1) at every fixed h, uniformly on the canonical clocks. Bonferroni gives the exact nonstationary Poisson void and retained actual primitive weight, with oscillatory integer rounding retained. Consequently the actual fixed-k bin Gram normalization has an explicit positive integral coefficient at each rounding scale. No full cross-source signed phase estimate.",
+      "evidence": [
+        "evidence/research/dirac_2302_2305_20261229/MANIFEST.json",
+        "evidence/research/dirac_2302_2305_20261229/finite_replay.json",
+        "evidence/research/dirac_2302_2305_20261229/README.md",
+        "evidence/research/dirac_2302_2305_20261229/audits/2302/independent_critical_fixed_point_run_poisson_retained_weight_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_critical_fixed_point_run_poisson_retained_weight.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCriticalFixedPointRunRetainedWeightFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2303",
+      "title": "True chronological quantum aperture norm bound and critical classical mark obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For a fixed smooth physical p-box mark quantized by finite isotropic anti-Wick positive contractions, the true chronological product has trace norm bounded by C(N lambda^(-ell)+1+exp(C ell)) at logarithmic ell, and inherits a polynomial trace-norm and singular-count saving at actual critical duration by contraction. The collapsed critical isotropic anti-Wick strip has small operator norm but is not a sharp Weyl projector. No exact marked W6 transfer or critical O(1) trace-norm theorem. ",
+      "evidence": [
+        "evidence/research/dirac_2302_2305_20261229/MANIFEST.json",
+        "evidence/research/dirac_2302_2305_20261229/finite_replay.json",
+        "evidence/research/dirac_2302_2305_20261229/README.md",
+        "evidence/research/dirac_2302_2305_20261229/audits/2303/independent_chronological_quantum_aperture_trace_norm_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_chronological_quantum_aperture_trace_norm_and_critical_strip_obstruction.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeQuantumApertureTraceNormFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2304",
+      "title": "Exact nonnative determinant completion obstruction preserving protected physical insertion families",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "With any fixed finite list of protected selected insertion families frozen at all canonical clocks, their exact original monodromies and all internal signed sectors are preserved by nonnative continuous primitive rephasing outside those families. Half-density Gibbs rare-run upper and sampled lower estimates give a large unfrozen reserve; exact recursive phase completion then realizes distinct unitary determinant trace targets and retains the numerical marked repetition bounds at the stated scope. This is a comparator information obstruction, not a phase change of the literal physical map or a BGS disproof.",
+      "evidence": [
+        "evidence/research/dirac_2302_2305_20261229/MANIFEST.json",
+        "evidence/research/dirac_2302_2305_20261229/finite_replay.json",
+        "evidence/research/dirac_2302_2305_20261229/README.md",
+        "evidence/research/dirac_2302_2305_20261229/audits/2304/independent_frozen_protected_insertion_families_exact_completion_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_frozen_protected_insertion_completion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFrozenProtectedInsertionCompletionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2305",
+      "title": "Exact global anti-reciprocal secular polynomial and directional Gram deficit with universal conditioning obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For every finite unitary including the literal native map, exact self-inversive determinant identities remove the artificial angular poles, leave a finite bidegree N-1 anti-reciprocal quotient and collapse the complete CUE form-factor deficit to a single lower diagonal coefficient channel, with all numerator seams cancelling identically. A further exact finite secular-prefix Hardy/Schur Gram factorization yields a distinguished directional Abel criterion with known eigenvalue one. Its exact Cauchy-Toeplitz product determinant rules out simultaneous near-isometry at two fixed radial scales for every unitary sequence; over suitable fixed pairs of radii the universal necessary condition number can be made arbitrarily large. The remaining directional or lower-channel coefficient bound is not proved; no full native BGS law.",
+      "evidence": [
+        "evidence/research/dirac_2302_2305_20261229/MANIFEST.json",
+        "evidence/research/dirac_2302_2305_20261229/finite_replay.json",
+        "evidence/research/dirac_2302_2305_20261229/README.md",
+        "evidence/research/dirac_2302_2305_20261229/audits/2305/independent_global_secular_gram_anti_reflection_deficit_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_global_secular_gram_anti_reflection_deficit.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGlobalSecularGramAntiReflectionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2306",
+      "title": "Native reciprocal Schur radial energy and negligible logarithmic terminal collar",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the actual literal fixed-pin unitary at Planck radius r=exp(-a/(2N)), the unnormalized reciprocal Bernstein-Szego measure gives exact radial logarithmic energy as the depth-weighted reflection entropy and reciprocal Hardy mass as the unweighted entropy. The terminal reflection is universal clock contribution. Actual pressure-prefix and self-inversive coefficients control the next c log N backward depths uniformly on compact positive a intervals: modulus O(N^-3/4), aggregate unnormalized energy O(N^-1/2 log N). At any fixed backward depth i the leading scaled complex coefficient exactly recovers the conjugated actual p_i with uniform O(N^-1) error. Thus normalized radial energy variation is the universal clock baseline plus a genuinely deep Schur budget. No deep budget, positive tightness or canonical limit is proved.",
+      "evidence": [
+        "evidence/research/dirac_2302_2305_20261229/MANIFEST.json",
+        "evidence/research/dirac_2302_2305_20261229/finite_replay.json",
+        "evidence/research/dirac_2302_2305_20261229/README.md",
+        "evidence/research/dirac_2302_2305_20261229/audits/2306/independent_reciprocal_schur_radial_terminal_collar_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_reciprocal_schur_radial_terminal_collar.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeReciprocalSchurRadialCollarFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
       },
       "methods": [
         "analytic_proof",
