@@ -1,0 +1,186 @@
+\subsection{Radial logarithmic cost of vanishing unit void and the full off-integer profile}
+\paragraph{Scope.}
+This reconstructs the radial extension of the earlier logarithmic discriminant
+cost theorem. It is an unconditional theorem for arbitrary circular spectra
+(including multiplicities), and hence for the literal fixed-coupling map.
+It does not establish an upper bound on the actual native radial energy.
+Use the unfolded cyclic coordinates $u_i$ on circumference $N$,
+$g_i=u_{i+1}-u_i$, $H=N^{-1}\sum_i(1-g_i)_+=\Pr(C_1=0)$,
+and $p_m=\sum_i e^{2\pi i m u_i/N}$. Fix $a>0$, set $r=e^{-a/N}$,
+and define $E_{N,a}=\sum_{m\ge1}r^m|p_m|^2/m$.
+For any continuous nonnegative compactly supported weight $w$ in
+$(0,\infty)\setminus\mathbb Z$ with $I_w=\int w>0$ put
+$V_w=N^{-2}\sum_{m\ge1}w(m/N)|p_m|^2$.
+If $H\to0$ and $\liminf V_w>0$, then
+\[
+\liminf\frac{E_{N,a}}{N V_w\log(1/H)}\ge\frac1{I_w}.\tag{1}
+\]
+In particular a physical $O_a(N)$ upper bound on this radial energy together
+with a positive band lower limit would force $\liminf H>0$. The needed native
+upper remains open. The coefficient is sharp by the known multiblock and
+exact-prefix critical examples for the boundary discriminant deficit.
+
+\paragraph{Finite convex minorant of the radial logarithm.}
+Put $k=\pi/N$, $b=\sinh(a/(2N))$, and
+\[
+f(x)= -\log|1-r e^{2\pi i x/N}|
+     =\frac{a}{2N}-\log 2-\frac12\log(b^2+\sin^2(kx)).
+\]
+Direct differentiation gives
+\[
+ f'(x)=-\frac{k\sin(kx)\cos(kx)}{b^2+\sin^2(kx)},\qquad
+ f''(x)=k^2\frac{\sin^2(kx)-b^2\cos(2kx)}
+                    {(b^2+\sin^2(kx))^2}.
+\]
+On $[0,N/2]$ the unique interior inflection point obeys
+$\sin^2(kx)=b^2/(1+2b^2)$. Take $L=\max(2,a)$ and $N$ sufficiently
+large relative to $a$. The tangent at $L$ lies below $f$ on $[0,L]$:
+indeed
+\[
+ f(0)-f(L)+Lf'(L)
+ \ge\tfrac12\log(1+\sin^2(kL)/b^2)-1>0,
+\]
+since $-Lf'(L)\le kL\cot(kL)\le1$ and
+$\sin(kL)/b\to2\pi L/a\ge2\pi$. The derivative of the difference from
+the tangent is positive until a unique crossing before the inflection and
+nonpositive afterwards through $L$, so its minimum is attained at an
+endpoint. Extend the tangent line on each of $[0,L]$ and $[N-L,N]$, retaining
+$f$ in between, and denote the resulting symmetric convex $C^1$ function
+by $g\le f$. Uniformly for $x\in[0,L]$, $f(x)-g(x)=O_a(1)$ by the
+ratio of $b^2+\sin^2(kx)$ to $b^2+\sin^2(kL)$ and the bound on $Lf'(L)$.
+Consequently $\sum_{s=1}^{N-1}(f(s)-g(s))=O_a(1)$. On $[L,N/2]$,
+comparison of $f''$ to $k^2/\sin^2(kx)$, with $\sin(kx)\ge2x/N$ and
+$b=O_a(N^{-1})$, gives
+\[
+g''(x)\ge x^{-2}-C_a x^{-4}.\tag{2}
+\]
+
+\paragraph{Ordered Bregman budget.}
+For each rank $s$ let $v_{i,s}=u_{i+s}-u_i\in[0,N]$. Since
+$\sum_i v_{i,s}=Ns$, the tangent terms cancel exactly in
+\[
+B_{\rm tot}=\sum_i\sum_{s=1}^{N-1}B_g(v_{i,s}\mid s),\qquad
+B_g(v\mid s)=g(v)-g(s)-g'(s)(v-s)\ge0.
+\]
+The convergent radial Fourier series gives
+$E_{N,a}=\sum_{i,j}f(u_j-u_i\bmod N)$, and the same-size clock has
+$E_{\rm clk}=-N\log(1-e^{-a})$. The diagonal terms agree, so
+\[
+B_{\rm tot}\le E_{N,a}-E_{\rm clk}
+                  +N\sum_{s=1}^{N-1}(f(s)-g(s))
+             \le E_{N,a}+C_aN.\tag{3}
+\]
+For any distinct ordered labels, use the shorter spatial arc, resolving
+ties consistently, of length $v\le N/2$ and rank $s$. If $v<s$, integrate
+$B_g(v\mid s)=\int_v^s(x-v)g''(x)\,dx$ over
+$[\max(v,L),\min(s,N/2)]$; (2) gives
+\[
+ B_g(v\mid s)\ge\log\frac{s}{\max(v,L)}-C_a.\tag{4}
+\]
+Indeed if this subinterval is nonempty its leading integral equals
+$\log(q/p)+v/q-v/p\ge\log(q/p)-1$ for endpoints $p,q$, and the
+error is bounded by $C_a\int_p^q x^{-3}dx=O_a(1)$; also $q\ge s/2$.
+If the interval is empty or $v\ge s$, the bound follows from convexity
+after increasing the constant. Symmetry gives equal Bregman entries for
+both orientations; no factor two is lost.
+
+\paragraph{Exact physical gap-field charging.}
+Use the maintained exact shortfall-interval/void split of $C_1-1$, with
+$\delta=\sqrt H$ and $T=\{i:g_i<\delta\}$,
+$b_T=|T|\le NH/(1-\delta)$. The omitted field has squared unnormalized
+$L^2$ norm at most $CNH/\delta$, so the unit-box multiplier inverse and
+Parseval on this off-integer band give
+$|\sqrt{V_w}-\sqrt{E_T}|\le C_wH^{1/4}$. For smooth $w$ the retained
+norm is exactly
+\[
+ E_T=N^{-1}\sum_{i,j\in T}K_{g_i,g_j,N}(a_i-a_j),\qquad
+ a_i=(u_i+u_{i+1})/2,
+\]
+\[
+ K_{h,g,N}(y)=N^{-1}\sum_m w(m/N)F_h(m/N)F_g(m/N)e^{2\pi imy/N},
+ \quad F_h(t)=\frac{\sin(\pi t(1-h))}{\sin(\pi t)}.
+\]
+Since the symbols are uniformly smooth on the separated support for
+$h,g\le\delta$, two integrations by parts and periodization give
+$|K(y)|\le C_w/(1+\operatorname{dist}(y,N\mathbb Z)^2)$; also
+$|K|\le I_w+O_w(\delta)+o(1)$.
+Write $D=\log(1/H)$ and $S=\max(2,\lceil1/(HD^2)\rceil)$.
+Diagonals and ranks $s<S$ cost $O_w(b_T S/N)=o(1)$.
+For $s\ge S$ and $v\ge s^{3/4}$ the total absolute cost is
+$O_w((b_T/N)\sum_{s\ge S}s^{-3/2})=o(1)$, since each rank occurs
+at most twice per label and midpoint distance differs from $v$
+by at most $\delta$. For the other pairs with $v\le R$ for fixed $R>L+1$,
+(4) pays $(1-o(1))D$. If $R<v<s^{3/4}$ it pays at least
+$(\log S)/4-C_a$; choose $R$ sufficiently large that the kernel bound
+$C_w/(1+(R-1)^2)$ is $<I_w/8$. Thus all retained contributions satisfy
+\[
+ E_T\le o(1)+(I_w+o(1))\,B_{\rm tot}/(ND)
+       \le o(1)+(I_w+o(1))(E_{N,a}+C_aN)/(ND).
+\]
+The square-root triangle reverses with relative error $o(1)$ when
+$\liminf V_w>0$, even for unbounded $V_w$. This proves (1); continuous
+weights follow by smooth nonnegative majorants with the same separation
+from integers and integrals arbitrarily near $I_w$.
+
+For simple spectra, $|1-r e^{it}|^2\ge r|1-e^{it}|^2$ gives the exact
+comparison with the ordinary discriminant deficit $D_{\rm disc}$,
+\[
+ E_{N,a}\le D_{\rm disc}-N\log[N(1-r)]-\tfrac{N(N-1)}2\log r
+           =D_{\rm disc}+O_a(N).
+\]
+It transfers the previously proved explicit multiblock and critical
+exact-native-prefix comparator sharpness to the radial theorem.
+These examples are nonnative, not physical perturbations of the pin.
+
+\paragraph{Full off-integer profile barrier under bounded radial budget.}
+Suppose $H_N\to0$ and $E_{N,a}/(N\log(1/H_N))$ is bounded on a sequence.
+If the positive-frequency form-factor measures
+$\nu_N=N^{-2}\sum_{m\ge1}|p_m|^2\delta_{m/N}$
+have a common distributional off-integer subsequential limit,
+that limit is $F(t)\,dt$ where
+\[
+F(t)=\int_{\mathbb R}e^{2\pi ity}\,d\sigma(y),
+\]
+for a finite nonnegative symmetric measure $\sigma$ with
+$\sigma(\mathbb R)\le\liminf E_{N,a}/(N\log(1/H_N))$ on the given subsequence.
+In particular $F$ is real, continuous, even and $0\le F(t)\le F(0)$.
+For the proof first refine to attain the liminf and take the positive
+symmetric midpoint pair measures
+$\sigma_N=N^{-1}\sum_{i,j\in T}\delta_{[a_i-a_j]_N}$, using signed shorter
+representatives and splitting exact antipodes equally. For every fixed $R$
+the small-rank pair mass on $[-R,R]$ is $o(1)$; every remaining pair there
+costs $(1-o(1))D$ by (4). Thus the measures are locally bounded, and
+vague subsequential compactness with exhaustion gives a finite limit
+$\sigma$ and the claimed mass bound. For smooth off-integer $w$, kernels
+converge uniformly on compact $y$ intervals to
+$K_w(y)=\int w(t)e^{2\pi ity}\,dt$ for $h,g\le\delta$. To control all other
+pairs, small ranks and $v\ge s^{3/4}$ contribute $o(1)$ as above; the
+normalized mass of the remaining pairs of midpoint distance $>R$ is
+at most $5B_{\rm tot}/(ND)=O(1)$ by (4), while their individual kernels
+are $O_w(R^{-2})$. No global tightness of finite pair measures is assumed.
+Using a continuous cutoff and then $R\to\infty$ establishes
+$\lim V_w=\int K_w\,d\sigma=\int wF$.
+Positivity on the off-integer line extends to all real $t$ by continuity
+and symmetry. The clock case $H=0$ has zero off-integer measure and
+is immediate.
+
+If the entire noninteger form factor agrees asymptotically with the CUE
+ramp and plateau $\min(t,1)\,dt$ and $H_N\to0$, a bounded-budget subsequence
+would yield $F(0)=0$ by continuity as $t\downarrow0$, forcing
+$\sigma(\mathbb R)=0$ and contradicting the nonzero plateau.
+Consequently
+\[
+ \frac{E_{N,a}}{N\log(1/H_N)}\longrightarrow\infty
+ \qquad\text{for every fixed }a>0.\tag{5}
+\]
+This conclusion is a necessary cost, not any assertion of the actual
+CUE law or of $H_N\to0$.
+
+At the literal native map the already proved TRACE--1846 radial static
+exterior transfer gives
+$-\log|\det(I-e^{-a/N}W)|=E_{N,a}+O_a(N/\log N)$,
+so (1) and (5) apply also to that exact physical exterior at the real
+carrier. Bounds on its rank-$(N-1)$ eliminated interior and logarithmic
+short-clock trace envelope do not imply the remaining positive energy
+upper $E_{N,a}=O(N)$. Neither this upper estimate nor $J_2\to-4/3$ is
+claimed.
