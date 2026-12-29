@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/hilbert/dec29/fundamental/verify_broken_stick_spectral_type.py", line 45, in <module>
+    s=Q(4,5);j=2;wrong=(1-j*(1-s))**(j-1);truth=((1-j*(1-s))/s)**j;need(wrong==truth,'unweighted gap-simplex atom is not the observed positive spectral atom')
+                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/hilbert/dec29/fundamental/verify_broken_stick_spectral_type.py", line 11, in need
+    if not c:raise AssertionError(s)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unweighted gap-simplex atom is not the observed positive spectral atom

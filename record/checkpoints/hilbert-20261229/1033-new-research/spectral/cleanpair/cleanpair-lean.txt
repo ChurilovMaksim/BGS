@@ -1,0 +1,115 @@
+NativeCleanTwoObserverRigidityFinite.lean:37:28: error: `grind` failed
+case grind.1
+a : Int
+xs : List Int
+ih : 0 ≤ (List.map (fun x => x * x) xs).sum ∧ ((List.map (fun x => x * x) xs).sum = 0 → ∀ (x : Int), x ∈ xs → x = 0)
+h : a * a + 1 ≤ 0
+h_1 : (List.map (fun x => x * x) xs).sum = 0
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] -1 * (List.map (fun x => x * x) xs).sum ≤ 0 ∧
+          ((List.map (fun x => x * x) xs).sum = 0 → ∀ (x : Int), x ∈ xs → x = 0)
+    [prop] a * a + 1 ≤ 0
+    [prop] (List.map (fun x => x * x) xs).sum = 0
+  [eqc] True propositions
+    [prop] -1 * (List.map (fun x => x * x) xs).sum ≤ 0 ∧
+          ((List.map (fun x => x * x) xs).sum = 0 → ∀ (x : Int), x ∈ xs → x = 0)
+    [prop] (List.map (fun x => x * x) xs).sum = 0
+    [prop] a * a + 1 ≤ 0
+    [prop] -1 * (List.map (fun x => x * x) xs).sum ≤ 0
+    [prop] ∀ (x : Int), x ∈ xs → x = 0
+    [prop] (List.map (fun x => x * x) xs).sum = 0 → ∀ (x : Int), x ∈ xs → x = 0
+  [eqc] Equivalence classes
+    [eqc] {0, (List.map (fun x => x * x) xs).sum}
+  [cases] Case analyses
+    [cases] [1/2]: (List.map (fun x => x * x) xs).sum = 0
+      [cases] source: Initial goal
+  [ematch] E-matching patterns
+    [thm] List.map_map: [@List.map #5 #4 #2 (@List.map #3 _ #1 #0)]
+    [thm] Nat.pow_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+    [thm] Nat.div_pow_of_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+    [thm] local_0: [@Membership.mem `[Int] `[List Int] `[List.instMembership] `[xs] #1]
+  [cutsat] Assignment satisfying linear constraints
+    [assign] a := 0
+    [assign] (List.map (fun x => x * x) xs).sum := 0
+    [assign] 「a ^ 2」 := -1
+  [ring] Ring `Int`
+    [basis] Basis
+      [_] (List.map (fun x => x * x) xs).sum = 0
+NativeCleanTwoObserverRigidityFinite.lean:43:26: error: `grind` failed
+case grind.1
+a : Int
+xs : List Int
+ih : 0 ≤ (List.map (fun x => x * x) xs).sum ∧ ((List.map (fun x => x * x) xs).sum = 0 → ∀ (x : Int), x ∈ xs → x = 0)
+sa : 0 ≤ a * a
+h : a * a + (List.map (fun x => x * x) xs).sum = 0
+x : Int
+ha : a * a = 0
+h_1 : ¬a = 0
+h_2 : x = a
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] -1 * (List.map (fun x => x * x) xs).sum ≤ 0 ∧
+          ((List.map (fun x => x * x) xs).sum = 0 → ∀ (x : Int), x ∈ xs → x = 0)
+    [prop] -1 * (a * a) ≤ 0
+    [prop] (List.map (fun x => x * x) xs).sum + a * a = 0
+    [prop] x = a ∨ x ∈ xs
+    [prop] a * a = 0
+    [prop] ¬a = 0
+    [prop] x ∈ xs → x = 0
+    [prop] x = a
+  [eqc] True propositions
+    [prop] -1 * (List.map (fun x => x * x) xs).sum ≤ 0 ∧
+          ((List.map (fun x => x * x) xs).sum = 0 → ∀ (x : Int), x ∈ xs → x = 0)
+    [prop] x = a ∨ x ∈ xs
+    [prop] x = a
+    [prop] (List.map (fun x => x * x) xs).sum = 0
+    [prop] -1 * (List.map (fun x => x * x) xs).sum ≤ 0
+    [prop] -1 * (a * a) ≤ 0
+    [prop] ∀ (x : Int), x ∈ xs → x = 0
+    [prop] (List.map (fun x => x * x) xs).sum = 0 → ∀ (x : Int), x ∈ xs → x = 0
+    [prop] x ∈ xs → x = 0
+  [eqc] False propositions
+    [prop] a = 0
+    [prop] x ∈ xs
+    [prop] x = 0
+  [eqc] Equivalence classes
+    [eqc] {a, x}
+    [eqc] {0,
+        (List.map (fun x => x * x) xs).sum,
+        (List.map (fun x => x * x) xs).sum + a * a,
+        a ^ 2 + (List.map (fun x => x * x) xs).sum,
+        a * a}
+    [eqc] {-1 * (List.map (fun x => x * x) xs).sum, -1 * (a * a)}
+  [cases] Case analyses
+    [cases] [1/2]: x = a ∨ x ∈ xs
+      [cases] source: Initial goal
+  [ematch] E-matching patterns
+    [thm] List.map_map: [@List.map #5 #4 #2 (@List.map #3 _ #1 #0)]
+    [thm] Nat.pow_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+    [thm] Nat.div_pow_of_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+    [thm] List.mem_map: [@Membership.mem #3 (List _) _ (@List.map #4 _ #1 #0) #2]
+    [thm] local_0: [@Membership.mem `[Int] `[List Int] `[List.instMembership] `[xs] #1]
+  [cutsat] Assignment satisfying linear constraints
+    [assign] a := 1
+    [assign] x := 1
+    [assign] (List.map (fun x => x * x) xs).sum := 0
+    [assign] 「a ^ 2」 := 0
+  [ring] Ring `Int`
+    [basis] Basis
+      [_] a ^ 2 + (List.map (fun x => x * x) xs).sum = 0
+      [_] (List.map (fun x => x * x) xs).sum = 0
+    [diseqs] Disequalities
+      [_] ¬a = 0
+      [_] ¬a = 0
+[grind] Diagnostics
+  [thm] E-Matching instances
+    [thm] local_0 ↦ 1
+'Bgs.CleanTwoObserver.consecutiveChord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.CleanTwoObserver.shearDet' depends on axioms: [propext, Quot.sound]
+'Bgs.CleanTwoObserver.shortListCounter' does not depend on any axioms
+'Bgs.CleanTwoObserver.symplecticOrthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.CleanTwoObserver.cleanCommutatorLedger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.CleanTwoObserver.zeroClassVariances' depends on axioms: [propext, sorryAx, Quot.sound]
