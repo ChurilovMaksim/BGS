@@ -1,0 +1,47 @@
+# Positive native Stieltjes readings for the whole weak law, and the sharp finite-probe obstruction to a positive unbiased Laplace decoder
+
+Use the unchanged $U_N$, one common uniform origin, genuine balanced short word, finite forward filter $f$, its inverse transform $g$, and the linear coherent amplitude $A_{N,f}$ of [the bounded Bessel theorem](native_full_weak_sine_iff_bounded_bessel_transform_one_forward_trace_pulse.md). No moment-uniform-integrability hypothesis on point counts is made. Write $V_N(X)=\Xi_N^X(|g|^2)$ here, **not** the project's canonical unbounded pair statistic. On the $41$-tower take arbitrary cross-dimensional couplings as before.
+
+## An actually nonnegative decoder of the full weak law
+
+For one pulse at the dimension, all $s>0$ and all $f$ in the fixed countable dense test family, the **positive**, forward-clock-only readout satisfies, almost surely,
+\[
+ P_{N,f}(s)=E_X e^{-s|A_{N,f}(X,Y_N)|^2}
+      = E_X(1+s V_N(X))^{-1}+o(1).                                      \tag{1}
+\]
+For every fixed $f$ the error is uniform over compact $s$-intervals in $[0,\infty)$. Both the statement and the calculation use a single word, not independent samples at each origin or at each $s$.
+
+The elementary identity $\int_0^\infty e^{-u}J_0(2\sqrt{u x})du=e^{-x}$ holds for $x\ge0$: the termwise absolute integrated series is $\sum_{k\ge0}x^k/k!<\infty$. Apply the Bessel theorem at the scaled forward filter $\sqrt{s u}\,f$ for fixed $s>0$ and each $u>0$. By product-measure Fubini for the word sequence and $e^{-u}du$, almost every word sequence then has convergence for almost every $u$ (the differences are jointly measurable, including the finite physical sums). The readings are bounded by one, so integrate the differences by dominated convergence. The Gaussian-origin side gives $\int e^{-u}E_X e^{-suV_N}du=E_X(1+sV_N)^{-1}$. Do this simultaneously for all rational $s>0$ and all members of the fixed countable family. Both sides of (1) are nonincreasing functions of $s$; the right hand family is uniformly Lipschitz with constant $E_X V_N=\|g\|_2^2$ by exact unfolded intensity. A rational mesh, with the equality at zero, now gives the asserted local-uniform convergence. The analogous conclusions in probability on general growing dimension sequences follow by boundedness from the integrated first absolute mean, and a finite mesh.
+
+For any given stationary target $\mathcal P$ of intensity at most one, the full deterministic weak common-origin law converges to $\mathcal P$ **iff** the positive readings at the countably many filters and positive rational $s$ converge to $E_{\mathcal P}(1+s\Xi(|g|^2))^{-1}$. In particular the Sine$_2$ target is explicitly
+\[
+ \int_0^\infty e^{-u}\det(I-M_{\sqrt{h_u}}K_{\sin}M_{\sqrt{h_u}})du,
+ \qquad h_u=1-e^{-su|g|^2}.                                             \tag{2}
+\]
+For the converse, at a fixed filter the random nonnegative $V_N$ are tight by their first moment. Each subsequential law is identified by its Stieltjes values at all rational $s>0$, hence by continuity at every $s>0$. For an elementary uniqueness proof put $Q=1/(1+V)\in(0,1]$. At $s$ near one, $(1+sV)^{-1}=Q\sum_{k\ge0} (1-s)^k(1-Q)^k$. The coefficients determine all moments of $Q$: they give $E[Q(1-Q)^k]$ for every $k$, and the zeroth moment of any probability law is one. Polynomial approximation on $[0,1]$ completes uniqueness. Thus $E_X e^{-V_N}$ has the specified limit for each filter, which characterizes the full weak law by the previous bounded Bessel theorem. The direct implication uses the uniform spatial tails afforded by intensity and $|(1+sa)^{-1}-(1+sb)^{-1}|\le s|a-b|$. Formula (2) uses the determinantal Laplace formula, not an independence assertion on Sine points. Enlarging the countable family to include its rescalings $\sqrt s\,f$ for rational $s>0$, the readout hardware may be fixed at $s=1$.
+
+## Exactly what positivity cannot do at any fixed number of coherent Gaussian probes
+
+Given a *single* unknown local variance $v>0$, let $Z_1,\ldots,Z_r$ be $r\ge1$ independent complex circular Gaussians of variance $v$. Put $S=\sum_j|Z_j|^2$. Fix $s>0$. Among **all** real estimators of $e^{-sv}$ from these $r$ probes which are integrable and unbiased for every $v$, the unique estimator after conditional expectation given $S$ is
+\[
+ H_{r,s}(S)=\sum_{k\ge0}\frac{(-sS)^k}{k!(r)_k}
+  =(r-1)!(\sqrt{sS})^{1-r}J_{r-1}(2\sqrt{sS}),                      \tag{3}
+\]
+using the continuous value $1$ at $S=0$ and rising factorial $(r)_k$. It takes both signs for **every** finite $r$. Consequently **no nonnegative unbiased decoder of this Laplace value exists**, even allowing extra parameter-independent randomization and unrestricted use of the complex directions. For squared error, (3) has simultaneously least variance at every $v$, with exact performance at $x=sv$:
+\[
+ \operatorname{Var}_v H_{r,s}=e^{-2x}\left[\sum_{k\ge0}\frac{x^{2k}}{k!(r)_k}-1\right],
+ \qquad r\,\sup_{v>0}\operatorname{Var}_v H_{r,s}\longrightarrow e^{-2}.       \tag{4}
+\]
+This is a finite-sample statistical obstruction and sharp calibration for the conditional Gaussian comparison experiment. It does **not** assert exactly Gaussian entries for a finite native word, a lower bound for all possible spectral experiments, or a variance estimate for a spatially averaged native reading.
+
+For proof, $S/v$ is Gamma with shape $r$ and unit scale; the direction on the complex unit sphere is uniform, independent of $S$ and $v$. Spherical averaging $\exp(2i\sqrt{s}\,\mathrm{Re}\langle U,z\rangle)$ for uniform $U$ on that sphere gives (3) and $|H_{r,s}|\le1$: for a unit vector $w$, $E|\langle U,w\rangle|^{2k}=k!/(r)_k$ by the uniform-simplex law of squared complex coordinates (for $r=1$ the coordinate has modulus one), and its angle is uniform. Integrating instead over the circular Gaussian vector first gives $E_vH_{r,s}=e^{-sv}$. The equality with $J_{r-1}$ follows from its power series ([DLMF 10.2.2](https://dlmf.nist.gov/10.2.E2)).
+
+Conditioning an arbitrary unbiased estimator on $S$ integrates over a sphere with a distribution independent of $v$, yielding one and the same radial function for all $v$. The difference $D(t)$ from (3) has $\int_0^\infty D(t)t^{r-1}e^{-\lambda t}\,dt=0$ for every $\lambda>0$, absolutely integrably. Tilt by $e^{-t}$ to obtain a finite signed measure and use the test functions $e^{-kt}$, $k=0,1,\ldots$; mapping $t\mapsto e^{-t}$ and polynomial approximation proves that measure zero. Thus $D=0$ almost everywhere. Orthogonal conditional expectation gives minimum variance whenever the competing variance is finite (and is automatic versus infinite variance). Extra independent randomization is averaged out by the same argument. To see the required sign change without a large-argument asymptotic, $w(t)=\sqrt t J_{r-1}(t)$ solves $w''+q(t)w=0$, $q(t)=1-((r-1)^2-1/4)/t^2$ ([DLMF 10.2.1](https://dlmf.nist.gov/10.2.E1)). It is not identically zero by its series. If nonnegative on a final half-line, choose $[a,b]$ of length $\pi\sqrt2$ there with $q>1/2$. Integrating $w''\phi-w\phi''$ with $\phi=\sin((t-a)/\sqrt2)$ gives boundary value $(w(a)+w(b))/\sqrt2\ge0$, yet the interior is $\int (1/2-q)w\phi<0$. The same argument for $-w$ excludes eventual nonpositivity. Thus (3) is genuinely negative on open intervals of positive Gamma probability.
+
+For (4) average two independent directions $U,U'$ in the spherical representation, using the conjugate representation for the second factor since $H$ is real. Conditional Gaussian integration gives
+\[
+  E_vH_{r,s}^2=E_{U,U'}\exp[-2x(1-\mathrm{Re}\langle U,U'\rangle)].
+\]
+The same coordinate moments give the stated positive series. On compact $x$-intervals, $r\operatorname{Var}\to x^2e^{-2x}$ uniformly. For $0\le x\le r$, $(r)_k\ge r^k$ and $e^t-1\le te^t$ yield $r\operatorname{Var}\le x^2e^{-2x+x^2/r}\le x^2e^{-x}$. For $x\ge r$, the displayed direction integral is nonincreasing; its value at $r$ is at most $e^{-r}$ by the same series bound. Therefore the supremum also converges, its limit attained uniquely at $x=1$.
+
+Finally $E_X H_{r,s}(\sum_{j=1}^r|A_{N,f}(X,Y_N^{(j)})|^2)$ from **independent actual words at the given dimension**, each reused at all origins and clocks, also calibrates $E_X e^{-sV_N(X)}$ almost surely on the tower. Indeed even and odd truncations of (3) are global upper and lower bounds by the spherical cosine average, and for conditional independent Gaussian forms the gap in expected polynomials at degree $d$ is $(s v)^d/d!$ by the Gamma moments. On good origins with coefficient norm squared $v\le L$ the mixed products of any fixed polynomial transfer by independence across words and balanced comparison within each via (4) of the Bessel theorem. In the origin-integrated variance every Gaussian nonconstant covariance term has a shared cross-origin inner product within at least one word, bounded after averaging by $\|g\|_1^2/N$; other factors are bounded at fixed $r,L$ and degree. The comparison adds $O(1/N)$. Use first Borel–Cantelli, take degree to infinity at fixed $L$, discard a fraction $O(1/L)$ using $|H|\le1$, and remove periodization as in the one-pulse theorem. This last assertion concerns calibration, **not** transfer of the optimal variance across the joint origin measure. Neither the positive Stieltjes criterion nor (3) evaluates the native deterministic Sine target or its unbounded pair statistic.

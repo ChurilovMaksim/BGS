@@ -1,0 +1,463 @@
+{
+  "2243": {
+    "title": "Directed independent cross-pulse rings test every oriented local correlation of one unchanged unitary",
+    "scope": "At each fixed k≥2, k independent preparations of the same first balanced-design law, one unchanged physical spectrum and one fixed word per channel. Exact observable expectations test all oriented ordered k-point local difference measures, including repeat-index strata, and all k characterize single-uniform-origin Sine₂ together with UI of every local count power. No sample-efficient one-shot procedure, nor actual fixed-map convergence, has been proved here.",
+    "proofs": [
+      {
+        "path": "signed/native_directed_cross_pulse_rings_full_oriented_all_order_sine_tomography.md",
+        "sha256": "25f932cd32d486cdd8d0026fa4b7bd3c24291694efbccf245c4a109bbaecfa6c"
+      }
+    ],
+    "audits": [
+      {
+        "path": "fundamental/audits/independent_directed_all_order_ring_review.md",
+        "sha256": "34f3501d9efee1183cfc913feb60b91c52de83975eae78aab252de571915e901"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "signed/verify_oriented_cross_pulse_rings.py",
+        "sha256": "d9d108e6f06d77929dbd8160dd5c0c43b5cf1d9349cae84841f0be1767d42f3f"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "signed/NativeOrientedCrossPulseRingFinite.lean",
+        "sha256": "11659ecda753895ed99ae0baa5e0c8e39439c664eea82b9b6af1046a94e1d337"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "signed/oriented-ring-python.json",
+        "sha256": "637a2b2ef238bf9ef665f268e9527bc69a4c5dbcba6bf5acc16f04405281893d"
+      },
+      {
+        "path": "signed/oriented-ring-lean.log",
+        "sha256": "0e32c2daa5f09acbfa46982809a1e6dba78d54ad85737e7b099b50e9f9d66345"
+      },
+      {
+        "path": "fundamental/audits/independent_oriented_ring_25f932_controls.json",
+        "sha256": "925a5f8df7e113bf12b5cadfa4da307270dbddf5a53af388a187d8123c0be2e5"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2201",
+      "BGS-TRACE-2241"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "fundamental/audits/independent_oriented_ring_25f932_controls.py",
+        "sha256": "6e6c6b46f0d0c9fbdd9629cd9df55d38ddb4aa64577b8a50d71980e54ed66573"
+      }
+    ]
+  },
+  "2244": {
+    "title": "Sharp iid dictionary oversampling to achieve every fixed signed reproduction norm",
+    "scope": "For specified normalized fixed-degree dictionaries and native moment/exposure laws, a single prescribed target and fixed 1<p≤∞: empirical-to-population optimal exact norm tends to one iff M/L diverges; bounded-ratio random dictionaries fail all shrinking near-optimality tolerances. Iid sample necessity, not deterministic quadrature or a growing-exponent bound.",
+    "proofs": [
+      {
+        "path": "geometry/sample/native_iid_pulse_sharp_sample_threshold_every_signed_norm.md",
+        "sha256": "1d67159511ca088629344c0dbfadb79438d3714e277ca42575de35725bcd08b5"
+      }
+    ],
+    "audits": [
+      {
+        "path": "signed/geometry29_iid_sharp_caps_independent_signed_review.md",
+        "sha256": "b2a8e6a98af28e25c91ab3e76dadb499940aa08d379858e51553080eae9d9b90"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "geometry/sample/verify_native_critical_dictionary_and_signed_sample.py",
+        "sha256": "47a6f4b1e1703da7c8cfd68412c3ef0e235ea965177fcd371706fe6a20f60c25"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "geometry/sample/NativeCriticalPulseSampleFinite.lean",
+        "sha256": "3db522aa2ab8cb5721e850a0cc9b3de24bfe5219b3c89b2d3600db78371ea0de"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "geometry/sample/finite.json",
+        "sha256": "d358db2de030b9677eede3a0374af868f2f93a4efe7e2730232e68d35b9bf6aa"
+      },
+      {
+        "path": "geometry/sample/lean.log",
+        "sha256": "ce2244d4494940d6a6b93522b1f441cc66917ac2d92f9e3d836f578eec13c078"
+      },
+      {
+        "path": "signed/independent-iid-residual.json",
+        "sha256": "d2da88779df416431d9703bed4c8e38971e39db18ab8fe5783cc4b3ca67b3abc"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2210",
+      "BGS-TRACE-2220",
+      "BGS-TRACE-2221",
+      "BGS-TRACE-2222",
+      "BGS-TRACE-2231"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "signed/independent_iid_saturation_residual.py",
+        "sha256": "fa257c1fd35d0f0b809a9426e3b8ec4c5ec70a20e795084474ea5f433faf6740"
+      }
+    ]
+  },
+  "2245": {
+    "title": "Critical Marchenko–Pastur feature covariance and near-square exact rank for the native random pulse dictionary",
+    "scope": "True finite-word feature rows are not assumed internally independent. For a prescribed nonzero target and fixed M/L=α>1, sharp L² cost inflation tends to sqrt(α/(α−1)); blowup at α=1 and infeasible below as stated. Genuine anisotropic selection at fixed aspect ratios; exact native near-square full-rank window only at the quantified N-dependent distances, not invertibility exactly at square.",
+    "proofs": [
+      {
+        "path": "geometry/sample/native_pulse_feature_covariance_critical_marchenko_pastur_and_exact_rank.md",
+        "sha256": "4998c91dd91fd510b2a388a5eaf216af29cfc66b765393f8864c6e1d47af6675"
+      }
+    ],
+    "audits": [
+      {
+        "path": "spectral/review_critical_mp/independent_native_feature_mp_complete_edge_review.md",
+        "sha256": "8459cb9448eaec0114ae4cb671cb00495c6f9c5c1f50b28ba376677bd835614f"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "geometry/sample/verify_native_critical_dictionary_and_signed_sample.py",
+        "sha256": "47a6f4b1e1703da7c8cfd68412c3ef0e235ea965177fcd371706fe6a20f60c25"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "geometry/sample/NativeCriticalPulseSampleFinite.lean",
+        "sha256": "3db522aa2ab8cb5721e850a0cc9b3de24bfe5219b3c89b2d3600db78371ea0de"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "geometry/sample/finite.json",
+        "sha256": "d358db2de030b9677eede3a0374af868f2f93a4efe7e2730232e68d35b9bf6aa"
+      },
+      {
+        "path": "geometry/sample/lean.log",
+        "sha256": "ce2244d4494940d6a6b93522b1f441cc66917ac2d92f9e3d836f578eec13c078"
+      },
+      {
+        "path": "spectral/review_critical_mp/independent-mp.json",
+        "sha256": "0538632756a4669410a2772b5d911684346c096cc8fd4a14e7ff03227ccc5db2"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2203",
+      "BGS-TRACE-2220",
+      "BGS-TRACE-2221",
+      "BGS-TRACE-2222",
+      "BGS-TRACE-2231",
+      "BGS-TRACE-2244"
+    ],
+    "externals": [
+      "EXT-MECKES-MECKES-2013-UNITARY-CONCENTRATION"
+    ],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "spectral/review_critical_mp/independent_row_dependent_mp_and_edge.py",
+        "sha256": "7d952e5803845600b06a470194bf6b2314ce2d4de949bedcb899ec5c557d28bb"
+      }
+    ]
+  },
+  "2246": {
+    "title": "Full weak native spectrum iff bounded Bessel readouts of one forward trace pulse",
+    "scope": "One common random origin, arbitrary local weak subsequential limits including multiplicities. Single finite forward band per test, all test laws; no pair moments or uniform integrability assumption. An equivalence, not proof the physical limit is Sine2.",
+    "proofs": [
+      {
+        "path": "fundamental/native_full_weak_sine_iff_bounded_bessel_transform_one_forward_trace_pulse.md",
+        "sha256": "45200cb130e4490a91f5db7f9de932882950839fe1ed0c0087f9672ec2d367ab"
+      }
+    ],
+    "audits": [
+      {
+        "path": "handoff/besselweak29/independent_single_forward_bessel_full_weak_review.md",
+        "sha256": "6220e8bd698ea4e6c96aa8700652868045263f5ae07afc060985635115bdfa08"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "fundamental/verify_native_bounded_bessel_forward_weak.py",
+        "sha256": "396b240349fc45e69b50af4f4987e515d76b4eb970b3fe561f7e6afb1393202b"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "fundamental/NativeBoundedBesselWeakFinite.lean",
+        "sha256": "569c75cbca089e52e588fc41dca48b5c17be6bede428a7a8a9fd681d182d511e"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "fundamental/native_bounded_bessel_weak_controls.json",
+        "sha256": "2ef05f7de551d6d764a3bb7a7eb1c1c5a58ef39a4e20249152d39084ca8d5600"
+      },
+      {
+        "path": "fundamental/NativeBoundedBesselWeakFinite.axioms.txt",
+        "sha256": "4b1336b5ba2ec8a0145387edf8f65519dc19aad591d5c81a16ac080a7bf1cf76"
+      },
+      {
+        "path": "handoff/besselweak29/forward-bessel-independent.json",
+        "sha256": "5fa5b33f5b6ddf744814030f2990f811fce8ff87163eca559ae280834294b80d"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-434",
+      "BGS-TRACE-2011",
+      "BGS-TRACE-2201",
+      "BGS-TRACE-2241"
+    ],
+    "externals": [
+      "EXT-CS-2006"
+    ],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "handoff/besselweak29/verify_forward_bessel_calibration_independent.py",
+        "sha256": "df28ce12bf7c03352dcad27509df5c1469c953b4bc3041c1cdc441ff4b205a31"
+      }
+    ]
+  },
+  "2247": {
+    "title": "Geometric cluster profiles and diffuse Gaussian dust for native passive pulse limits",
+    "scope": "Positive band with passive deterministic spectra, subsequential cluster profiles. Nontrivial profile pulses separate from diffuse Gaussian remainder; no assertion that the native base spectrum contains or excludes particular profiles.",
+    "proofs": [
+      {
+        "path": "fundamental/native_pulse_cluster_profile_decomposition_and_diffuse_gaussian_dust.md",
+        "sha256": "b9e757e52553120543b2c2ebfa3750b68cd35d88c52e8cf57bc95f0e20fff4b8"
+      }
+    ],
+    "audits": [
+      {
+        "path": "handoff/fluct29/independent_geometric_cluster_profiles_review.md",
+        "sha256": "b716d38a1c288347a07dc3dba1b120510554256e8a43dc486e1ab57c1a6fe610"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "fundamental/verify_native_geometric_pulse_profiles.py",
+        "sha256": "11852ba1a966044a49733a7e93c09912d67f27565cc4c04cd4d00ec46a0648ab"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "fundamental/NativeGeometricPulseProfileFinite.lean",
+        "sha256": "80de84ffb4c920f9d7aea7b8abb6b5351c14a514c8e1af0c2ea00ee7fa4e9307"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "fundamental/native_geometric_profile_controls.json",
+        "sha256": "3f831333eaa00f4018ad50dd4eb0902cbe6944b76688841164e08c1b87d94d3a"
+      },
+      {
+        "path": "fundamental/NativeGeometricPulseProfileFinite.axioms.txt",
+        "sha256": "02bdd05698a5685fea9a6d1ba041495d64e07222415098566c066c85a2dc480b"
+      },
+      {
+        "path": "handoff/fluct29/geometric-profile-independent.json",
+        "sha256": "587f2d0f731f26677cde5f0281bec1cb660af923b936131c7491bda223905fed"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2241"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "handoff/fluct29/verify_geometric_profiles_independent.py",
+        "sha256": "90d1b35529efbdd285faeba59798f7e598d8352daa891f90b3ed2a0fac74a80b"
+      }
+    ]
+  },
+  "2248": {
+    "title": "Late-clock quotient entropy and independent Brownian bridge and microscopic Poisson field",
+    "scope": "Physical late clock joint quotient limit, with late-clock limit first. Joint macro Brownian bridge and local Poisson independence with explicit quotient entropy; not the local spectrum of unpowered original map.",
+    "proofs": [
+      {
+        "path": "spectral/clockscales/native_clock_spectrum_brownian_poisson_independence_and_quotient_entropy.md",
+        "sha256": "824ab2e62e7fc5f27e4b92d1aac3460e97cf5b17ca4451aca0176b49fb262363"
+      }
+    ],
+    "audits": [
+      {
+        "path": "signed/spectral29_three_scale_clock_field_independent_signed_review.md",
+        "sha256": "e3853339022696b86ef2184889d8387eea2e65d4346310706a8a631a818b2312"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "spectral/clockscales/verify_native_clock_quotient_entropy_and_two_scales.py",
+        "sha256": "fdd7eedc7f08bb87621a1b5c0ca59aa763a6af6260ba85e22fc572785f7fa86b"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "spectral/clockscales/NativeClockQuotientAndTwoScaleFinite.lean",
+        "sha256": "25fc2f483b55863edf5efd84e4796e0c1f16c4ea0235f3c1b9971bb786d6440e"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "spectral/clockscales/clock-scales-finite.json",
+        "sha256": "fcbcee828be7290e751721ecd04649fc2fc2930a5719765be68097f285667a39"
+      },
+      {
+        "path": "spectral/clockscales/clock-scales-lean.txt",
+        "sha256": "080f7d6eb89f039f1fdec7a92ca5fbdf6074461764420022b9a499b4f74eec17"
+      },
+      {
+        "path": "signed/independent-clock-three-scales.json",
+        "sha256": "2c9243afc72d3833c12ffc7d6ae9430813d26965faad160a94e9450c97031259"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2218",
+      "BGS-TRACE-2226",
+      "BGS-TRACE-2237"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "signed/independent_clock_three_scales.py",
+        "sha256": "9dc5b6300f103f895bd6629460df17ba283277de77d0c4bfd4673e5cf639c4bc"
+      }
+    ]
+  },
+  "2249": {
+    "title": "All-rank clock Gram majorization and native pulse fluctuation shape",
+    "scope": "Two-sided comparison of Ky Fan partial sums with ordered microscopic cell occupancies, and convex prefix/Schatten consequences. Not coordinatewise two-sided spectral comparison, nor a new proof of native BGS or priority claim for the scalar Gaussian endpoint.",
+    "proofs": [
+      {
+        "path": "handoff/fluct29/native_multirank_clock_gram_majorization_and_fluctuation_shape.md",
+        "sha256": "b4fe071997a3bca6f2b596b8a7a4cb7d038a7fe7d39d4cacd2adf097aff2525a"
+      }
+    ],
+    "audits": [
+      {
+        "path": "fundamental/audits/independent_multirank_clock_gram_majorization_review.md",
+        "sha256": "e4744b49188ecb1b41306c1eef6815a8cc368af7eb71614b941904421e7fcb7a"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "handoff/fluct29/verify_full_rank_gram_majorization.py",
+        "sha256": "7aa7c796646d62cdaacbd60fcd6c8ce42efc45c9ae23970ffb74173d2d02dfd0"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "handoff/fluct29/NativeMultirankGramFinite.lean",
+        "sha256": "a84a86e985b9b4568017b767ce39fb82cd438e516757e3a4f5412369c59604d3"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "handoff/fluct29/multirank-gram-python.json",
+        "sha256": "03b45ade992c9d9cae00ef6f1503908dddf09dd550dfc63a1093464c9c19e149"
+      },
+      {
+        "path": "handoff/fluct29/multirank-gram-lean.log",
+        "sha256": "44eb68abff79af63064dcaed6d18751f888ff49c0e4130c0d631df86f285dd67"
+      },
+      {
+        "path": "fundamental/audits/independent_multirank_clock_gram.json",
+        "sha256": "04bb7a195f41d5326d524209f2dd9aab229ff9a8b289b1a871f44c5afbdfc46e"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2241"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "fundamental/audits/independent_multirank_clock_gram.py",
+        "sha256": "a0db0a14bbcfe66cead9b1438d71ebe72ec73d3ae2c07523c1cc8fe50bfb01f5"
+      }
+    ]
+  },
+  "2250": {
+    "title": "One rational causal phaseless pulse determines a simple intensity-one weak spectral target",
+    "scope": "All finite-dimensional joint laws of one fixed rational causal intensity at countably many sites identify any simple intensity-one target. Infinite exponentially weighted forward band; finite O(HN) truncation followed by H→∞. Analytic uniqueness, not stable numerical inversion or exact decoding of multiplicity from a single Gaussian mark.",
+    "proofs": [
+      {
+        "path": "signed/native_single_causal_phaseless_trace_curve_recovers_true_weak_spectrum.md",
+        "sha256": "1c916af0e8df2fdc56edf8d2dd020adb5a6ea837c371ad2018f04c37a24f437a"
+      }
+    ],
+    "audits": [
+      {
+        "path": "handoff/besselweak29/independent_single_causal_phaseless_record_review.md",
+        "sha256": "6d3340cea0b33eac7b9fc09f7b11b853395d43a47b2afb2e2434dc057feeff25"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "signed/verify_native_single_phaseless_causal_curve.py",
+        "sha256": "d1a04492bc3cfd5b907f9bc7431e3a29450fe4ca08186e1e893d6c26e4ad4222"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "signed/NativeCausalPhaselessFinite.lean",
+        "sha256": "6a0488e166fe181ee2b4d42cad607629215738f473f20c19bce1bea4500b74e0"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "signed/causal-phaseless-python.json",
+        "sha256": "c1a8eb8ebf3ff59090a93b7c1bcf09db3662682a8134f0be25fc1ff2667f3afb"
+      },
+      {
+        "path": "signed/causal-phaseless-lean.log",
+        "sha256": "ea9e5ef02495b0a65f92c295cfa0ae74d142d834565c8ce3af0dd5c1dd4ef82b"
+      },
+      {
+        "path": "handoff/besselweak29/phaseless-independent.json",
+        "sha256": "8d4924325f4a4c63bac5d2c703eece8f46d38a6e620a77de38d6e7a75259d1a7"
+      },
+      {
+        "path": "handoff/besselweak29/phaseless-author-replay.json",
+        "sha256": "c1a8eb8ebf3ff59090a93b7c1bcf09db3662682a8134f0be25fc1ff2667f3afb"
+      },
+      {
+        "path": "handoff/besselweak29/phaseless-author-lean.log",
+        "sha256": "84fee9dbaed076c186047eb7bd84cac508f233cd31693568947060716f7f2677"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2246"
+    ],
+    "externals": [
+      "EXT-CS-2006"
+    ],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "handoff/besselweak29/verify_meromorphic_phaseless_independent.py",
+        "sha256": "8e6ef268a0934642535eb30310f6629a70fce68064ae45b3ca29c9d1b0fd6fe6"
+      }
+    ]
+  }
+}
