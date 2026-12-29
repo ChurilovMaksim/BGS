@@ -1,0 +1,347 @@
+{
+  "schema": "hilbert-raw-increment-v1",
+  "snapshot": "2026-12-30 04:45:44 EKB",
+  "base_commit": "e858b0c2741df8a03a4b5ec3fce6fcd3d4661d4e",
+  "base_tree": "bb233865d4452b28f96cb7af2c3518eade91dce2",
+  "status": "raw mathematical work, evidence and independent receipts only; no promotion, hosted approval or completed BGS claim",
+  "prior_manifests": [
+    "record/checkpoints/hilbert-20261230/0342-new-research/MANIFEST.json",
+    "record/checkpoints/hilbert-20261230/0344-independent-review/MANIFEST.json",
+    "record/checkpoints/hilbert-20261230/0345-new-research/MANIFEST.json",
+    "record/checkpoints/hilbert-20261230/0348-new-research/MANIFEST.json",
+    "record/checkpoints/hilbert-20261230/0351-reviewed-increment/MANIFEST.json",
+    "record/checkpoints/hilbert-20261230/continued-0358-sources/MANIFEST.json",
+    "record/checkpoints/hilbert-20261230/continued-0403-audit-and-decoder/MANIFEST.json",
+    "record/checkpoints/hilbert-20261230/continued-0416-checked-frontier/MANIFEST.json",
+    "record/checkpoints/hilbert-20261230/continued-0425-jensen-and-spectral-frontier/MANIFEST.json",
+    "record/checkpoints/hilbert-20261230/continued-0434-joint-secular-signed-and-diffraction/MANIFEST.json"
+  ],
+  "unchanged_or_byte_identical_existing_sources_skipped": 356,
+  "duplicate_bytes_within_snapshot": {},
+  "inputs": [
+    {
+      "path": "coherent/audits/independent_2380_final_integrity.json",
+      "bytes": 1466,
+      "sha256": "1b0876aefa993eadc9ca441b829cf75d9d0782f9b68542f2837fdfe8eb51a7b0",
+      "git_blob": "cdc45b1cdc7e683434bd0c41ab65bed7985e8713"
+    },
+    {
+      "path": "coherent/audits/independent_2380_final_integrity.py",
+      "bytes": 10545,
+      "sha256": "eaa35a8471bf387bac2150d5a790df339ceda682e894b1dafbf39b7fa4a9ceea",
+      "git_blob": "967db60507f1da97bd538556b483e20c58554a57"
+    },
+    {
+      "path": "coherent/audits/independent_complete_physical_current.json",
+      "bytes": 659,
+      "sha256": "c516e87757f427f7b67f63a336feea6db05f8de9dc176615970d015acc75b89d",
+      "git_blob": "57b38616b671c02898a20174be25e0d0369e3e5c"
+    },
+    {
+      "path": "coherent/audits/independent_complete_physical_current.py",
+      "bytes": 5197,
+      "sha256": "313e9b4d1cae13a6aa12676172b033a79aa9469650afe6adf4b14584dc88bb9b",
+      "git_blob": "ccbf5c82327a51c6f786909067580c9731177051"
+    },
+    {
+      "path": "coherent/audits/independent_complete_physical_current_review.md",
+      "bytes": 5102,
+      "sha256": "224760a0cffc34546866dfc37af9b668e02f67b8178e9d3c15630be34d466140",
+      "git_blob": "2c82bcb42b7273bf376b64c8429cdf448600a9f0"
+    },
+    {
+      "path": "coherent/audits/independent_macrotagged_defect.json",
+      "bytes": 641,
+      "sha256": "b69bf7908d6ee64b92f5dbe95237e11608405481f63a10e3c244dfd873f5c9d7",
+      "git_blob": "7b4a54baef2b3656b611f086e9e06e1a94a78ef2"
+    },
+    {
+      "path": "coherent/audits/independent_macrotagged_defect.py",
+      "bytes": 6480,
+      "sha256": "a3042925629f19335c242f21b15c757162cf624620e7ed0b70c5b75b305df6d8",
+      "git_blob": "f53884e135726be3000f244597e566fd4b495001"
+    },
+    {
+      "path": "coherent/audits/independent_tagged_drift_tails.json",
+      "bytes": 787,
+      "sha256": "a5fe58c99d351b0ec9710265c5d0d77490a8cd4eca225fa3a409ff54f7520edf",
+      "git_blob": "5221cd4f2890403eb8b5ba67b75b28d44e7caa55"
+    },
+    {
+      "path": "coherent/audits/independent_tagged_drift_tails.py",
+      "bytes": 5923,
+      "sha256": "494c23a68ea8abf3a3ad547b70362b9256b34424ac32ed77dce7ad0acad92962",
+      "git_blob": "cc6fb238e2a96c586b6a08a0ca99f1fa52203911"
+    },
+    {
+      "path": "coherent/audits/independent_tagged_drift_tails_review.md",
+      "bytes": 5677,
+      "sha256": "6bcecd12cedd84a3875ded86cc65a6bd6da745a64c4c54d3a32a3f9595bc1600",
+      "git_blob": "12999a9dd4147d1f6a1be5c51b056107df5397a2"
+    },
+    {
+      "path": "fundamental/OneSidedTaggedDriftTailsFinite.lean",
+      "bytes": 2488,
+      "sha256": "f0e5bc9b922bfbb264d8444cbc7ac7b3e4ac40188dd9284687be70da63325584",
+      "git_blob": "97fb071575638d2e7263dfbf97e0061ae67b2111"
+    },
+    {
+      "path": "fundamental/audits/higher_correlation_frontier_checks.json",
+      "bytes": 934,
+      "sha256": "aa00566b4f7db3015d10a9cecf01430544635629f700435eff616528607cb613",
+      "git_blob": "c99a19c87eab8dd434881db08d8222f794f8e245"
+    },
+    {
+      "path": "fundamental/audits/independent_higher_defect_cubic.md",
+      "bytes": 3766,
+      "sha256": "3f2303d91c06ff16cd7e21306ba60f31093faf72c942bdee47d634e4ca38cb7a",
+      "git_blob": "234dac46638df079b30b7708c719315babe1031c"
+    },
+    {
+      "path": "fundamental/audits/independent_single_passive_abel_spectral_flow.md",
+      "bytes": 4646,
+      "sha256": "c8d0820049ffca58e966dd368826163783f0f58a09bb72b365812834765ea396",
+      "git_blob": "d2430c5a8812bb6be49635e3c86d6be8eab0b8c1"
+    },
+    {
+      "path": "fundamental/audits/passive_abel_spectral_flow_checks.json",
+      "bytes": 797,
+      "sha256": "d24a0df2f723006b82e99d21e6140ed33b7fb867aa662a2a741283d303f7ccb9",
+      "git_blob": "bd089321d40b3db697f6605695bb193cba5963d9"
+    },
+    {
+      "path": "fundamental/audits/verify_higher_correlation_frontier.py",
+      "bytes": 4024,
+      "sha256": "a0c3bc24ba0fc94c097095817660cd5e8756cf4f07a24ce2ec0de4d8da76ce88",
+      "git_blob": "9b68feb05f3c2d7144bab0f81026c4a709a7e02f"
+    },
+    {
+      "path": "fundamental/audits/verify_passive_abel_spectral_flow.py",
+      "bytes": 4783,
+      "sha256": "fdc4cae49d8d0c1800ab5fe71a724ff8d2943c5ec17c5221b6a78ddf4de64739",
+      "git_blob": "ef7717da9f38d6662088c32eaf4a8b3d46d4b979"
+    },
+    {
+      "path": "fundamental/conditional_strip_law_and_sharp_hardy_drift.md",
+      "bytes": 15958,
+      "sha256": "b87e4804d68301e7e37b61fecf6eb75ba8ca85864d97956a00ed5c1227141d04",
+      "git_blob": "fe3f5e756682eb4a688a34501f3fd160834fe8cd"
+    },
+    {
+      "path": "fundamental/conditional_strip_law_and_sharp_hardy_drift.tex",
+      "bytes": 16755,
+      "sha256": "f2eb7da119b3f200b63bfd2088c9172985dda6156182b5a9681882b91b54a5e0",
+      "git_blob": "2f236c8c405cec90b50b9aa0477939cd53a30408"
+    },
+    {
+      "path": "fundamental/one_sided_tagged_drift_tails_checks.json",
+      "bytes": 1374,
+      "sha256": "5879e8297e195a10e0d7832f2f7e480402fecee897da60b482328b04a18e57d9",
+      "git_blob": "c65e3dd4ff9d80f43eaf7a32e41f4f640a0f34e0"
+    },
+    {
+      "path": "fundamental/one_sided_tagged_drift_tails_lean.txt",
+      "bytes": 1282,
+      "sha256": "2a3474a8ff561e0b419723bcda2955cdb4a08147af1572448905cc8159d81910",
+      "git_blob": "60b0b328527dd721be7a013a0671eb3c80c0cb35"
+    },
+    {
+      "path": "fundamental/verify_one_sided_tagged_drift_tails.py",
+      "bytes": 5662,
+      "sha256": "871866ea6786e3db0586ca4203ebfa08fc3a12975e8b9f34fb1ddbe8680dca8f",
+      "git_blob": "d879a85e7dbe8545bf6d8027646355e38999952f"
+    },
+    {
+      "path": "handoff/audits/independent_correlated_drift_and_lattice_tails.json",
+      "bytes": 746,
+      "sha256": "382a330c12ad00590bf9b4d459a0511670228c57d840cddc77e629e914c35c47",
+      "git_blob": "61a573241ad866ce50ea3cf743c38c9d602a2554"
+    },
+    {
+      "path": "handoff/audits/independent_correlated_drift_and_lattice_tails.py",
+      "bytes": 5378,
+      "sha256": "4949c7dc58ca6236d5e0f45e459afea5502e785051e996976466865cc5a8bd02",
+      "git_blob": "4e5f349b744663cbc440daca6eb8272a185f5369"
+    },
+    {
+      "path": "handoff/audits/independent_correlated_tagged_drift_review.md",
+      "bytes": 4677,
+      "sha256": "2e6a7fb4e3f339a85d5d3faa28015d89e3502ed195606c6ae3dc1b8b7517acd3",
+      "git_blob": "1a4fda72d4370ed4be2e0d7698065844bd870ceb"
+    },
+    {
+      "path": "root/NativeTaggedHigherDefectFinite.lean",
+      "bytes": 1179,
+      "sha256": "66a0517b68f800c7f252f952e1e9271766213653eb98bdf291e9c23778079943",
+      "git_blob": "bae20f3a63e28b50a3cf146b546ae56bd890e9c9"
+    },
+    {
+      "path": "root/audits/independent_higher_defect_cubic.json",
+      "bytes": 184,
+      "sha256": "1f881b4663f34e62d6947fbbffc2d314b33c731f8cbc23c16751948d913904d6",
+      "git_blob": "08fcd81327654739a78c5c915fe9279f963a2e34"
+    },
+    {
+      "path": "root/audits/independent_higher_defect_cubic.md",
+      "bytes": 5451,
+      "sha256": "5d97a958878fb344edb8638a24a0029ba972c4c4e01a0aa7ca733824c316b849",
+      "git_blob": "c9caa6b8802b29c02027d57bb9dde83117e00af6"
+    },
+    {
+      "path": "root/audits/verify_independent_higher_defect_cubic.py",
+      "bytes": 2616,
+      "sha256": "54a839fe820567bb461d35f28e60fca06a8ee01c56037d9f12b0fb53a2fa419f",
+      "git_blob": "55530583ffd58db11d60f6849e539506f7f9f39a"
+    },
+    {
+      "path": "root/native_tagged_higher_correlation_defect_cone.md",
+      "bytes": 12133,
+      "sha256": "5b323d84bfec6eaabce6fdd7b7bceca908fde2675058ecb87158091f68b145cb",
+      "git_blob": "fa4efa237b5477c85375feb5e58161b7cc9edc79"
+    },
+    {
+      "path": "root/native_tagged_higher_correlation_defect_cone.tex",
+      "bytes": 12426,
+      "sha256": "38090067d06d3b9454d013554fe542186fc0842047fd55d18ddf62a3306a44ab",
+      "git_blob": "85ee45fb0ec600d478291a4d454b5d08768727d3"
+    },
+    {
+      "path": "root/native_tagged_higher_defect_checks.json",
+      "bytes": 202,
+      "sha256": "ba14428b5b853dabb4ebdec7cc745a5407458a56c8c3a025449e02346fb929da",
+      "git_blob": "ee69c19d4687a580572c2429f43fa860d7443c54"
+    },
+    {
+      "path": "root/verify_native_tagged_higher_defect.py",
+      "bytes": 4515,
+      "sha256": "fbcc9e9d12eda50cd345bed1810a2e2c0cf5b91972d9618662f147b7867a9164",
+      "git_blob": "23487fa803f6dd675236530b68ca8af6e8267bf1"
+    },
+    {
+      "path": "signed/NativePositivePhysicalCouplingWindowsFinite.lean",
+      "bytes": 3350,
+      "sha256": "ee975d18c79886394eca297ae76b9fa1e09a77cc6e3c59c921571e38b488f831",
+      "git_blob": "0f7d302737c7c1d8a1620646061d869818578206"
+    },
+    {
+      "path": "signed/audits/independent_explicit_charge_pressure_finite.json",
+      "bytes": 1205,
+      "sha256": "da2a4cbeb6021e4d47c81091cdada9a1a11187f69536b3a5d407ee2057f130e6",
+      "git_blob": "02a3f9345a671afd9056620206ed4571e06deba1"
+    },
+    {
+      "path": "signed/audits/independent_full_physical_canonical_current.md",
+      "bytes": 5692,
+      "sha256": "558138ee667e54c6e7fa43faf9feba5302cd87f5e308bc7b7460ca1f3214baed",
+      "git_blob": "e1d819706c48d5cdd2a5d7497ebc1db02293ae2f"
+    },
+    {
+      "path": "signed/audits/independent_physical_canonical_current_finite.json",
+      "bytes": 578,
+      "sha256": "59ce42b99adefc5894ec476ae1ad6cd217b8273bcd28d93206f18de01382b933",
+      "git_blob": "606673c2b1185d6fd58479025d6b9a6c4d53761b"
+    },
+    {
+      "path": "signed/audits/verify_independent_explicit_charge_pressure.py",
+      "bytes": 6082,
+      "sha256": "4d26272c3907f358e0d6e4f6cca77fc524fd8790e36894d26050af4f2e047246",
+      "git_blob": "5374d6ccfe97e15c166eadcac63b0a909f5cfea3"
+    },
+    {
+      "path": "signed/audits/verify_independent_physical_canonical_current.py",
+      "bytes": 5836,
+      "sha256": "815087f5a7e78ef6b835a7b67ca6409ebd537eeef9fd058a8b8513bad40c74bb",
+      "git_blob": "4197faebb5d3e8c73db98b72f06951b019a63672"
+    },
+    {
+      "path": "signed/native_positive_physical_coupling_windows_and_signed_canonical_pin.md",
+      "bytes": 15161,
+      "sha256": "32cddbfb93d71f327294198b934bebee03dbdd564345dacdcab60d21cbee4dc7",
+      "git_blob": "ce574fd1703f934d2159a7f67c60b7c704581b63"
+    },
+    {
+      "path": "signed/native_positive_physical_coupling_windows_and_signed_canonical_pin.tex",
+      "bytes": 15939,
+      "sha256": "f85cee2b9a1eb3a309c74b2337f7ed61c402dc9861f9ce0b45bae56a61616e0a",
+      "git_blob": "d2b098cc60d0b82c58d89cbe77618dda007e0fcc"
+    },
+    {
+      "path": "signed/positive_physical_coupling_windows_finite.json",
+      "bytes": 810,
+      "sha256": "6bc6f7071eb04e07387bd6d226f73298a224eeccc0b22c51a00cc0ec7f73a0db",
+      "git_blob": "1721393eedaedcd548ca3a1873de62b604c869bd"
+    },
+    {
+      "path": "signed/positive_physical_coupling_windows_lean.log",
+      "bytes": 1216,
+      "sha256": "5b9a5c5fcbedabdf8ec3996bd88013fe9618a981d8f853d13e0c967df30b1207",
+      "git_blob": "d958ad13196a080c1e51262f867a8583e756440d"
+    },
+    {
+      "path": "signed/verify_native_positive_physical_coupling_windows.py",
+      "bytes": 7687,
+      "sha256": "905abeb3dbcfdab5e7f1bfeb6dca0c3e956b3d428122e5754bc5ff055b00ea93",
+      "git_blob": "76bf446205e37f752ab530d71104e7e877de16a8"
+    },
+    {
+      "path": "spectral/NativeCertifiedChargePressureFinite.lean",
+      "bytes": 4718,
+      "sha256": "488cee01f14884ad3f81beadb6396c60497f132898294daa9e7651a0a66a9d38",
+      "git_blob": "d012e642b20410d17273d3f8c32330db57111236"
+    },
+    {
+      "path": "spectral/NativeFullPhysicalCanonicalCurrentFinite.lean",
+      "bytes": 2435,
+      "sha256": "da24f40b4bf9d364a4e40439d3d9dee4db2995ad0418b2dabe41c421078f26d7",
+      "git_blob": "646f02dcbcc87f4c18839caa7194c6e287569906"
+    },
+    {
+      "path": "spectral/explicit_charge_pressure_checks.json",
+      "bytes": 1480,
+      "sha256": "fc4d83344d8d566dc6be6b7b9e2bebc0b73bb84c6ed758808e64ef29ad3acc36",
+      "git_blob": "168cf2c98d1228fcf243308a7aade8f871ea75c2"
+    },
+    {
+      "path": "spectral/explicit_charge_pressure_lean.txt",
+      "bytes": 898,
+      "sha256": "dc010ff6b3e0cb8f0a23d4d28746dc1e479585d199be473ae834a7577dcbdaa4",
+      "git_blob": "520f1e98c0660b80b69df0682d670cf1be7aef77"
+    },
+    {
+      "path": "spectral/full_physical_current_checks.json",
+      "bytes": 985,
+      "sha256": "0440dea8a54938ef04568c6579ed4fbf8b2b15e7b62976d788b077981ad086d4",
+      "git_blob": "8eddeec3b81f920052a5496033722254dccab2e3"
+    },
+    {
+      "path": "spectral/full_physical_current_lean.txt",
+      "bytes": 1198,
+      "sha256": "5e1b0312c684c4dfecc63b14a00b67ab77b17e41b90adf38094d43c6230124af",
+      "git_blob": "261f575588e80398cffe3274cb8102ca4ea8fdd1"
+    },
+    {
+      "path": "spectral/native_certified_charge_cutoff_by_finite_toral_pressure.md",
+      "bytes": 10904,
+      "sha256": "b2a69a20c0d812612b6791585bcb689b081d441d6c15596abb8662017de7c17f",
+      "git_blob": "17e54b774007fad5f3a40fbda9ea782b7e63b330"
+    },
+    {
+      "path": "spectral/native_full_physical_canonical_current_and_symmetric_coupling_stability.md",
+      "bytes": 10125,
+      "sha256": "c5b0d664344852eb9bd68f9fb55634e48a7e65940c5441cfe309b077c9558a0f",
+      "git_blob": "ac89bc2fc74cebd8ecdf491d59bae5627e949d5f"
+    },
+    {
+      "path": "spectral/verify_native_explicit_charge_pressure.py",
+      "bytes": 5756,
+      "sha256": "66b5ebfd1e654830601d03abda4e133a5ff2bd793fac5f14b0512ed22db51bf3",
+      "git_blob": "c2c508717d4d9f89e844646674bafaa315c95253"
+    },
+    {
+      "path": "spectral/verify_native_full_physical_canonical_current.py",
+      "bytes": 6095,
+      "sha256": "018f615c00d24bec065c2d3c47c927047e0505927cd2e16144d03b0a9336306b",
+      "git_blob": "edce9c400ebbe7994531d186ccacafb1b9c48143"
+    }
+  ]
+}
