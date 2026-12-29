@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "96a410229485c735f1670baa8324ca0f1001a16e",
+  "source_blob_sha": "5acf412e139d2494724c22e0e623c08014fddab6",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -85321,6 +85321,349 @@
       ],
       "formalization": [
         "formalization/Bgs/W6ActualSpiralFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2226",
+      "title": "Independent polynomial clocks at the literal algebraic pin produce Poisson window fields and a sharp quadratic-channel transition",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "N=41^n, finite integer clocks linearly independent modulo constants over Q per N, first take the common observation-time interval to infinity at fixed N. Almost full labeled-angle independence subject to genuine determinants, multiwindow Poisson approximation and homogeneous critical-likelihood transition. Not the original U at one deterministic finite clock or a Sine law.",
+      "evidence": [
+        "evidence/research/hilbert_2226_2234_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2226_2234_20261229/finite_replay.json",
+        "evidence/research/hilbert_2226_2234_20261229/canonical_render.json",
+        "evidence/research/hilbert_2226_2234_20261229/audits/2226/spectral29_polynomial_clock_poisson_independent_signed_review.md",
+        "evidence/research/hilbert_2226_2234_20261229/independent_controls/2226/audit_common_clock_poisson.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_polynomial_clock_poisson.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeClockPoissonScoreFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2227",
+      "title": "Complete heterogeneous multiwindow transition of the true shared polynomial-clock fields",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Same late-common-clock law with linearly independent integer polynomials as 2226 and arbitrary dimension-dependent window fractions. Subsequential finite macroscopic fractions plus small-channel Gaussian dust give the full critical likelihood law in its stated regimes; total-variation vanishing iff sum of squared fractions tends to zero, with exact exceptional full-separation regimes. No unrestricted dependent-clock or finite-native-time claim.",
+      "evidence": [
+        "evidence/research/hilbert_2226_2234_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2226_2234_20261229/finite_replay.json",
+        "evidence/research/hilbert_2226_2234_20261229/canonical_render.json",
+        "evidence/research/hilbert_2226_2234_20261229/audits/2227/independent_complete_likelihood_array_review.md",
+        "evidence/research/hilbert_2226_2234_20261229/independent_controls/2227/independent_atoms_and_dust_controls.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_heterogeneous_clock_transition.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeHeterogeneousClockFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2228",
+      "title": "Simultaneous genuine multiscale W6 log-modulus pressure and a sharp ambient alias threshold at growing dimension",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "One actual primitive coefficient sampled at a chain K,Q2 K,…,Qd K of integer-ratio radial frequencies. Uniform dimension-independent upper/lower covering radii 1/(2q) and 1/(2(q+1)), exact lower equality for two scales. If q→∞, K=N and log Qd=o(sqrt N), q times the physical covering radius tends to 1/2, full above-threshold positive pressure and genuine negative cross sectors; below threshold some boxes empty. Does not calculate unrestricted coherent residual.",
+      "evidence": [
+        "evidence/research/hilbert_2226_2234_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2226_2234_20261229/finite_replay.json",
+        "evidence/research/hilbert_2226_2234_20261229/canonical_render.json",
+        "evidence/research/hilbert_2226_2234_20261229/audits/2228/handoff29_multiscale_true_modulus_independent_signed_review.md",
+        "evidence/research/hilbert_2226_2234_20261229/independent_controls/2228/independent_dictionary_and_modulus_controls.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_true_modulus_multiplex.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTrueModulusMultiplexFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2229",
+      "title": "The actual canonical pin equals an exact midpoint defect of a positive convex short-pulse response",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Original U at N=41^n. One shared short word prepared with the stated balanced finite orders measures a positive *population* susceptibility; physical statistic equals 128D/N² times the uniform-interval Jensen defect, including odd midpoints, and sample RMS O(B_N/(N sqrt R)). Neither single samples nor the realized target are presumed positive-tight or calibrated to the CUE limit.",
+      "evidence": [
+        "evidence/research/hilbert_2226_2234_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2226_2234_20261229/finite_replay.json",
+        "evidence/research/hilbert_2226_2234_20261229/canonical_render.json",
+        "evidence/research/hilbert_2226_2234_20261229/audits/2229/independent_native_convex_susceptibility_review.md",
+        "evidence/research/hilbert_2226_2234_20261229/independent_controls/2229/verify_susceptibility_independent.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_convex_susceptibility.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeConvexSusceptibilityFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2230",
+      "title": "Single-sample family estimates the complete native short-pulse response and two-time moment process uniformly with no clock logarithm",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "One shared family of R independent eligible short words measures the whole unchanged U over compact macroscopic times. Uniform C^α, α<1/2, fixed Lp sampling error O((B_N/N)/sqrt R) for both linearly interpolated squares and bilinearly interpolated uncentered two-time moments; all BV-second-derivative pair tests simultaneously. Requires fixed higher design orders as dictated by α,p, not only four. Conditional absolute consistency on positive-tight subsequences.",
+      "evidence": [
+        "evidence/research/hilbert_2226_2234_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2226_2234_20261229/finite_replay.json",
+        "evidence/research/hilbert_2226_2234_20261229/canonical_render.json",
+        "evidence/research/hilbert_2226_2234_20261229/audits/2230/independent_uniform_two_time_susceptibility_review.md",
+        "evidence/research/hilbert_2226_2234_20261229/independent_controls/2230/independent_uniform_susceptibility_controls.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_uniform_response_process.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeUniformResponseProcessFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2231",
+      "title": "One near-minimal universal far-pulse dictionary covers all short target channels; exact conditional sampler for closed native labels",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Fixed feature dictionary of dimension L and eligible open/closed fixed-41 short-pulse law satisfying uniform moment and L1 frame bounds. A common randomly selected finite dictionary at the stated oversampling factor realizes all targets with asymptotically sharp cap; separation requires the explicit additional high-degree tail assumptions, not merely degree-h frame inequalities. Rejection-free count-based sampler only for the stated native high-bit endpoint model.",
+      "evidence": [
+        "evidence/research/hilbert_2226_2234_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2226_2234_20261229/finite_replay.json",
+        "evidence/research/hilbert_2226_2234_20261229/canonical_render.json",
+        "evidence/research/hilbert_2226_2234_20261229/audits/2231/geometry29_universal_dictionary_and_closure_independent_signed_review.md",
+        "evidence/research/hilbert_2226_2234_20261229/independent_controls/2231/independent_closed_sampler_rank.py",
+        "evidence/research/hilbert_2226_2234_20261229/independent_controls/2231/independent_dictionary_and_modulus_controls.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_universal_far_pulse_dictionary.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeUniversalPulseDictionaryFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2232",
+      "title": "Deterministic forward physical polarizations disperse, with sparse coherent spectral readouts",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Separate from Weyl-coefficient spreading: specified native physical input/output polarizations and deterministic forward histories in the short logarithmic regime. Includes sparse localized position-space tests at admissible later stride/monodromy scales. Not Haar randomness of every amplitude, all Heisenberg dates, or uniform fixed-pin local law.",
+      "evidence": [
+        "evidence/research/hilbert_2226_2234_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2226_2234_20261229/finite_replay.json",
+        "evidence/research/hilbert_2226_2234_20261229/canonical_render.json",
+        "evidence/research/hilbert_2226_2234_20261229/audits/2232/independent_physical_polarization_forward_review.md",
+        "evidence/research/hilbert_2226_2234_20261229/independent_controls/2232/verify_polarization_forward_independent.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_forward_polarization_sparse_spectra.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeForwardPolarizationSparseFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2233",
+      "title": "Near-half-entropy top-Weyl uncertainty at true Heisenberg and later clocks with a labelled Choi register",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Actual odd-N zero-twist unitaries along any fixed deterministic chronological forward history including absence of marks. Density-one dates in stated arbitrary late windows delocalize the adaptive top Weyl weights, a statement about the operator frame distinct from input/output physical polarization. Does not give every date, or full N² isotropy at Heisenberg times.",
+      "evidence": [
+        "evidence/research/hilbert_2226_2234_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2226_2234_20261229/finite_replay.json",
+        "evidence/research/hilbert_2226_2234_20261229/canonical_render.json",
+        "evidence/research/hilbert_2226_2234_20261229/audits/2233/independent_trajectory_choi_uncertainty_review.md",
+        "evidence/research/hilbert_2226_2234_20261229/independent_controls/2233/independent_late_choi_checks.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_late_weyl_uncertainty.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeLateWeylFrameFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2234",
+      "title": "One native probe on a complete Heisenberg band: exact Haar variance, all limit laws, Gaussian criterion and sharp passive square-root tooth",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Original native dimension tower satisfies M_N=o(N) unconditionally; one actual balanced-design word produces the prescribed probe across the full band. Gaussian iff both normalized linear-site and quadratic operator tests vanish. Limit classes specified as containment, not attainability of every list; M_N=o(sqrt N) sufficient. An equidistributed positive-tight passive square-root tooth with V_N→0 has non-Gaussian quadratic fluctuations, not a native counterexample.",
+      "evidence": [
+        "evidence/research/hilbert_2226_2234_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2226_2234_20261229/finite_replay.json",
+        "evidence/research/hilbert_2226_2234_20261229/canonical_render.json",
+        "evidence/research/hilbert_2226_2234_20261229/audits/2234/independent_full_band_fluctuation_and_tooth_review.md",
+        "evidence/research/hilbert_2226_2234_20261229/independent_controls/2234/verify_native_probe_fluctuations.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_global_band_fluctuations.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBandFluctuationFinite.lean"
       ],
       "receipt_counts": {
         "evidence": 5,
