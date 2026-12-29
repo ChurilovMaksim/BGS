@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/hilbert/dec29/fundamental/verify_unmixed_trace_and_density_countermodel.py", line 69, in <module>
+    a=[-3,-3,-3,3,3,3];req(max(abs(sum(a[:j])) for j in range(len(a)+1))<=3,'false unchanged-order prefix control')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/hilbert/dec29/fundamental/verify_unmixed_trace_and_density_countermodel.py", line 11, in req
+    if not c:raise AssertionError(msg)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: false unchanged-order prefix control
