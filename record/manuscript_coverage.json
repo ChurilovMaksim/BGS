@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "53e9213cb2af1f81b4acba9562231f7b24856acf9158d17f544de1f8e41298bd",
+  "registry_sha256": "14fa14f78fba8a4290df6c3c8a2fcc20fd457d8d7ed5e0c500c44489c3437d43",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -92,6 +92,7 @@
     "manuscript/unified_sections/dirac_single_void_signed_moment_2288.tex",
     "manuscript/unified_sections/dirac_radial_bragg_jet_cocycle_2289_2292.tex",
     "manuscript/unified_sections/dirac_pressure_poisson_angular_arith_2293_2296.tex",
+    "manuscript/unified_sections/dirac_native_polynomial_internal_protected_response_2298_2301.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -159,15 +160,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2234,
-    "claim_sources": 1993,
-    "claims_with_prose_locator": 2094,
+    "claims": 2238,
+    "claim_sources": 1997,
+    "claims_with_prose_locator": 2098,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 56,
-    "claims_with_either_locator": 2234,
+    "claims_with_either_locator": 2238,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3014,
-    "topic_paths_without_direct_registered_claim": 1032
+    "maintained_topic_paths": 3029,
+    "topic_paths_without_direct_registered_claim": 1043
   },
   "claims": [
     {
@@ -103508,6 +103509,185 @@
       ],
       "registered_boundary": "For actual native fixed point p and the unchanged literal map, insert r=ceil(log N/log lambda_p)+fixed b actual fixed-point dates into good true primitive source points and one extra date in the adjacent clock. Geometric injectivity, primitive status, fixed-aperture pressure-zero weight and calibrated W6 rectangle action difference yield a strictly positive order-one rotated selected full adjacent-clock subtotal throughout the proportional canonical band. This is a genuine cross-clock distinct-primitive sector, not a bound for omitted cross-clock pairs or complete same-clock J2.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2298",
+      "state": "proved",
+      "title": "Mandatory arbitrary fixed-polynomial signed compensation from actual multiple fixed-point insertions",
+      "source": "mathematics/fixed-map/registration_trace_2298.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_native_polynomial_internal_protected_response_2298_2301.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_native_polynomial_internal_protected_response_2298_2301.tex",
+          "line": 3
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1137",
+        "BGS-TRACE-1221",
+        "BGS-TRACE-2297",
+        "BGS-TRACE-632",
+        "BGS-TRACE-1237",
+        "BGS-TRACE-1249"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2298_2301_20261229/MANIFEST.json",
+        "evidence/research/dirac_2298_2301_20261229/finite_replay.json",
+        "evidence/research/dirac_2298_2301_20261229/README.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2298/independent_multiple_fixed_point_insertions_polynomial_signed_compensation_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_multiple_fixed_point_insertions_polynomial_signed_compensation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMultipleFixedPointInsertionsCompensationFinite.lean"
+      ],
+      "registered_boundary": "For every fixed integer k≥1, native geometric source families admit k separated critical logarithmic actual fixed-point insertions, an injective intrinsic marker and actual W6 physical phase-bin selection. Complete selected same-clock distinct primitive subtotal is positive of order N^k; by the maintained native pressure bound and actual diagonal/repeat identities its remaining complete distinct complement equals minus that subtotal with relative o(1). This is an actual general fixed-k compensation mechanism, not growing-k, disjointness between k families, or order-one J2.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2299",
+      "state": "proved",
+      "title": "Actual same-source internal cross-bin compensation for every fixed insertion multiplicity",
+      "source": "mathematics/fixed-map/registration_trace_2299.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_native_polynomial_internal_protected_response_2298_2301.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_native_polynomial_internal_protected_response_2298_2301.tex",
+          "line": 153
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2298",
+        "BGS-TRACE-599",
+        "BGS-TRACE-2162",
+        "BGS-TRACE-1221",
+        "BGS-TRACE-1249"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2298_2301_20261229/MANIFEST.json",
+        "evidence/research/dirac_2298_2301_20261229/finite_replay.json",
+        "evidence/research/dirac_2298_2301_20261229/README.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2299/independent_multiple_insertions_internal_cross_bin_compensation_audit.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2299/independent_same_source_insertion_internal_phase_compensation_audit.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2299/independent_internal_cross_bin_polynomial_saving_audit.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2299/independent_multiple_insertions_exact_bin_rank_one_gram_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_multiple_insertions_internal_cross_bin_compensation.py",
+        "computations/verification/verify_same_source_insertion_internal_phase_compensation.py",
+        "computations/verification/verify_native_internal_cross_bin_compensation_polynomial_saving.py",
+        "computations/verification/verify_native_multiple_insertions_exact_bin_rank_one_gram.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMultipleInsertionsInternalCrossBinCompensationFinite.lean",
+        "formalization/Bgs/NativeSameSourceInsertionInternalPhaseFinite.lean",
+        "formalization/Bgs/NativeInternalCrossBinCompensationPolynomialSavingFinite.lean",
+        "formalization/Bgs/NativeMultipleInsertionsExactBinGramFinite.lean"
+      ],
+      "registered_boundary": "For every fixed k, exact local relative W6 amplitude/phase factorization and actual nonstationary area means, pressure-zero periodic block averages, and deterministic separation grids imply complete same-source distinct subtotal o(N^k). The positive selected same-bin subtotal from TRACE2298 is cancelled already by cross-bin pairs within the same source family to relative o(1), without using the global V_N bound. Separate k=1 exact periodic two-mark method gives quantitative O(log N+N^(1−2alpha)+1). No control of full cross-source complement or canonical residual. Quantitative growing-grid refinement gives O_k(1+N^(k-2a)) for every fixed a<min(sigma,1/3). Exact bin-resolved signed same-source Gram limit after actual geometric normalization W~N^k is C^2 u_a conj(u_b), with explicit circular-bin coefficients and strictly negative opposite-bin constants. No retained mass limit assumed.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2300",
+      "state": "proved",
+      "title": "Protected p/q balanced native insertion directly yields negative polynomial sectors at the same clock",
+      "source": "mathematics/fixed-map/registration_trace_2300.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_native_polynomial_internal_protected_response_2298_2301.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_native_polynomial_internal_protected_response_2298_2301.tex",
+          "line": 606
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1784",
+        "BGS-TRACE-2297",
+        "BGS-TRACE-2298",
+        "BGS-TRACE-1137",
+        "BGS-TRACE-768"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2298_2301_20261229/MANIFEST.json",
+        "evidence/research/dirac_2298_2301_20261229/finite_replay.json",
+        "evidence/research/dirac_2298_2301_20261229/README.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2300/independent_two_protected_balanced_insertion_negative_sector_audit.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2300/independent_fixed_k_protected_balanced_insertion_negative_sector_audit.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2300/independent_protected_balanced_insertion_complete_bin_residual_audit.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2300/independent_protected_two_family_internal_cross_bin_cancellation_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_two_protected_fixed_point_balanced_insertion.py",
+        "computations/verification/verify_native_fixed_k_protected_balanced_insertion.py",
+        "computations/verification/verify_native_protected_balanced_insertion_complete_bin_residual.py",
+        "computations/verification/verify_native_protected_two_family_internal_cross_bin_cancellation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTwoProtectedBalancedInsertionFinite.lean",
+        "formalization/Bgs/NativeFixedKProtectedBalancedInsertionFinite.lean",
+        "formalization/Bgs/NativeProtectedBalancedInsertionCompleteBinFinite.lean",
+        "formalization/Bgs/NativeProtectedMixedInternalCancellationFinite.lean"
+      ],
+      "registered_boundary": "The two actual protected fixed points p and q have exact opposite calibrated physical phase for odd N and the same kick value. For each fixed k≥2, one p and k−1 q separated insertions with the extra date moved between them produce disjoint intrinsic target families, pressure-zero weight and true same-bin selected cross-sector of order minus N^k; the two positive same-family selected sectors have order N^k. A direct unrotated negative order-one two-visit pair sector is separately derived. The complete A/B selected same-bin union is positive of order N^k because the literal unequal positive unstable multipliers give a nonzero limiting amplitude imbalance. No sign asserted for all inter-bin/inter-source pairs, growing k, or order-one residual. Four actual protected local marks and a separation/ordering grid give each complete same-source AA, BB, AB+BA species o(N^k) with explicit polynomial saving; their selected bin signs cancel internally without global V_N.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2301",
+      "state": "proved",
+      "title": "Exact operator-uniform Heisenberg dephasing void equivalence and nuclear assignment/Hessian response",
+      "source": "mathematics/fixed-map/registration_trace_2301.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_native_polynomial_internal_protected_response_2298_2301.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_native_polynomial_internal_protected_response_2298_2301.tex",
+          "line": 1256
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2281",
+        "BGS-TRACE-2290",
+        "BGS-TRACE-2295",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1506",
+        "BGS-TRACE-2282"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2298_2301_20261229/MANIFEST.json",
+        "evidence/research/dirac_2298_2301_20261229/finite_replay.json",
+        "evidence/research/dirac_2298_2301_20261229/README.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2301/independent_operator_uniform_heisenberg_dephasing_void_equivalence_audit.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2301/independent_nuclear_carrier_dephasing_assignment_hessian_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_operator_uniform_heisenberg_dephasing.py",
+        "computations/verification/verify_native_nuclear_carrier_dephasing_assignment_hessian.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeOperatorUniformHeisenbergDephasingFinite.lean",
+        "formalization/Bgs/NativeNuclearCarrierAssignmentHessianFinite.lean"
+      ],
+      "registered_boundary": "For simple actual unitary spectrum the normalized operator-to-HS and operator-to-nuclear norms of Heisenberg Cesaro dephasing minus exact conditional expectation equal finite maximum-permutation costs. Unit void H controls both and is equivalent to vanishing full unit-ball defect, with nuclear upper O(H log(2e/H)), and quantitative jitter-carrier extensions. Actual fixed first trace yields only polynomial lower floors; true physical coupling derivative and Hessian residual at qN obey the derived identities, and at least one qN,qN+1 has actual generator offdiagonal squared response of order (qN)^-2. No order-one actual fixed carrier defect.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -111258,6 +111438,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_fixed_k_protected_balanced_insertion_polynomial_negative_sector.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_fixed_memory_static_polar_transfer.md",
       "topics": [
         "fixed-map"
@@ -112726,6 +112913,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_internal_cross_bin_compensation_polynomial_saving.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_internal_unique_dictionary_complement_gram.md",
       "topics": [
         "fixed-map"
@@ -113578,6 +113772,27 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_multiple_fixed_point_insertions_polynomial_signed_compensation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_multiple_insertions_exact_bin_rank_one_gram.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_multiple_insertions_internal_cross_bin_compensation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_multiplex_closed_gauges_and_force_quadratures.md",
       "topics": [
         "fixed-map"
@@ -113770,6 +113985,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_nuclear_carrier_dephasing_assignment_hessian.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_nyquist_extremizer_full_microscopic_crystal.md",
       "topics": [
         "fixed-map"
@@ -113842,6 +114064,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_one_unread_position_primitive_rotation_compensation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_operator_uniform_heisenberg_dephasing_void_equivalence.md",
       "topics": [
         "fixed-map"
       ],
@@ -114577,6 +114806,20 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_protected_balanced_insertion_complete_bin_residual.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_protected_two_family_internal_cross_bin_cancellation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_pulse_maximal_gaussian_slope.md",
       "topics": [
         "fixed-map"
@@ -115100,6 +115343,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1140"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_same_source_insertion_internal_phase_compensation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_scalar_critical_and_supercritical_holonomy_character.md",
@@ -116411,6 +116661,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1914"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_two_protected_fixed_point_balanced_insertion_negative_sector.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_two_shore_extensive_singleton_w6_wedge_deletion.md",
@@ -126656,6 +126913,42 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2297"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2298.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2298"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2299.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2299"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2300.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2300"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2301.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2301"
       ]
     },
     {

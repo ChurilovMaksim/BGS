@@ -73015,6 +73015,176 @@
         "mathematics/fixed-map/native_critical_log_insertion_adjacent_clock_coherent_sector.md"
       ],
       "boundary": "For actual native fixed point p and the unchanged literal map, insert r=ceil(log N/log lambda_p)+fixed b actual fixed-point dates into good true primitive source points and one extra date in the adjacent clock. Geometric injectivity, primitive status, fixed-aperture pressure-zero weight and calibrated W6 rectangle action difference yield a strictly positive order-one rotated selected full adjacent-clock subtotal throughout the proportional canonical band. This is a genuine cross-clock distinct-primitive sector, not a bound for omitted cross-clock pairs or complete same-clock J2."
+    },
+    {
+      "id": "BGS-TRACE-2298",
+      "title": "Mandatory arbitrary fixed-polynomial signed compensation from actual multiple fixed-point insertions",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2298.md",
+      "dependencies": [
+        "BGS-TRACE-1137",
+        "BGS-TRACE-1221",
+        "BGS-TRACE-2297",
+        "BGS-TRACE-632",
+        "BGS-TRACE-1237",
+        "BGS-TRACE-1249"
+      ],
+      "dependency_scope": "For every fixed integer k≥1, native geometric source families admit k separated critical logarithmic actual fixed-point insertions, an injective intrinsic marker and actual W6 physical phase-bin selection. Complete selected same-clock distinct primitive subtotal is positive of order N^k; by the maintained native pressure bound and actual diagonal/repeat identities its remaining complete distinct complement equals minus that subtotal with relative o(1). This is an actual general fixed-k compensation mechanism, not growing-k, disjointness between k families, or order-one J2. Finite kernel scope and analytic proof are distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2298_2301_20261229/MANIFEST.json",
+        "evidence/research/dirac_2298_2301_20261229/finite_replay.json",
+        "evidence/research/dirac_2298_2301_20261229/README.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2298/independent_multiple_fixed_point_insertions_polynomial_signed_compensation_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_multiple_fixed_point_insertions_polynomial_signed_compensation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMultipleFixedPointInsertionsCompensationFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_native_polynomial_internal_protected_response_2298_2301.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_multiple_fixed_point_insertions_polynomial_signed_compensation.md"
+      ],
+      "boundary": "For every fixed integer k≥1, native geometric source families admit k separated critical logarithmic actual fixed-point insertions, an injective intrinsic marker and actual W6 physical phase-bin selection. Complete selected same-clock distinct primitive subtotal is positive of order N^k; by the maintained native pressure bound and actual diagonal/repeat identities its remaining complete distinct complement equals minus that subtotal with relative o(1). This is an actual general fixed-k compensation mechanism, not growing-k, disjointness between k families, or order-one J2."
+    },
+    {
+      "id": "BGS-TRACE-2299",
+      "title": "Actual same-source internal cross-bin compensation for every fixed insertion multiplicity",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2299.md",
+      "dependencies": [
+        "BGS-TRACE-2298",
+        "BGS-TRACE-599",
+        "BGS-TRACE-2162",
+        "BGS-TRACE-1221",
+        "BGS-TRACE-1249"
+      ],
+      "dependency_scope": "For every fixed k, exact local relative W6 amplitude/phase factorization and actual nonstationary area means, pressure-zero periodic block averages, and deterministic separation grids imply complete same-source distinct subtotal o(N^k). The positive selected same-bin subtotal from TRACE2298 is cancelled already by cross-bin pairs within the same source family to relative o(1), without using the global V_N bound. Separate k=1 exact periodic two-mark method gives quantitative O(log N+N^(1−2alpha)+1). No control of full cross-source complement or canonical residual. Quantitative growing-grid refinement gives O_k(1+N^(k-2a)) for every fixed a<min(sigma,1/3). Exact bin-resolved signed same-source Gram limit after actual geometric normalization W~N^k is C^2 u_a conj(u_b), with explicit circular-bin coefficients and strictly negative opposite-bin constants. No retained mass limit assumed. Finite kernel scope and analytic proof are distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2298_2301_20261229/MANIFEST.json",
+        "evidence/research/dirac_2298_2301_20261229/finite_replay.json",
+        "evidence/research/dirac_2298_2301_20261229/README.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2299/independent_multiple_insertions_internal_cross_bin_compensation_audit.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2299/independent_same_source_insertion_internal_phase_compensation_audit.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2299/independent_internal_cross_bin_polynomial_saving_audit.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2299/independent_multiple_insertions_exact_bin_rank_one_gram_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_multiple_insertions_internal_cross_bin_compensation.py",
+        "computations/verification/verify_same_source_insertion_internal_phase_compensation.py",
+        "computations/verification/verify_native_internal_cross_bin_compensation_polynomial_saving.py",
+        "computations/verification/verify_native_multiple_insertions_exact_bin_rank_one_gram.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMultipleInsertionsInternalCrossBinCompensationFinite.lean",
+        "formalization/Bgs/NativeSameSourceInsertionInternalPhaseFinite.lean",
+        "formalization/Bgs/NativeInternalCrossBinCompensationPolynomialSavingFinite.lean",
+        "formalization/Bgs/NativeMultipleInsertionsExactBinGramFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_native_polynomial_internal_protected_response_2298_2301.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_multiple_insertions_internal_cross_bin_compensation.md",
+        "mathematics/fixed-map/native_same_source_insertion_internal_phase_compensation.md",
+        "mathematics/fixed-map/native_internal_cross_bin_compensation_polynomial_saving.md",
+        "mathematics/fixed-map/native_multiple_insertions_exact_bin_rank_one_gram.md"
+      ],
+      "boundary": "For every fixed k, exact local relative W6 amplitude/phase factorization and actual nonstationary area means, pressure-zero periodic block averages, and deterministic separation grids imply complete same-source distinct subtotal o(N^k). The positive selected same-bin subtotal from TRACE2298 is cancelled already by cross-bin pairs within the same source family to relative o(1), without using the global V_N bound. Separate k=1 exact periodic two-mark method gives quantitative O(log N+N^(1−2alpha)+1). No control of full cross-source complement or canonical residual. Quantitative growing-grid refinement gives O_k(1+N^(k-2a)) for every fixed a<min(sigma,1/3). Exact bin-resolved signed same-source Gram limit after actual geometric normalization W~N^k is C^2 u_a conj(u_b), with explicit circular-bin coefficients and strictly negative opposite-bin constants. No retained mass limit assumed."
+    },
+    {
+      "id": "BGS-TRACE-2300",
+      "title": "Protected p/q balanced native insertion directly yields negative polynomial sectors at the same clock",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2300.md",
+      "dependencies": [
+        "BGS-TRACE-1784",
+        "BGS-TRACE-2297",
+        "BGS-TRACE-2298",
+        "BGS-TRACE-1137",
+        "BGS-TRACE-768"
+      ],
+      "dependency_scope": "The two actual protected fixed points p and q have exact opposite calibrated physical phase for odd N and the same kick value. For each fixed k≥2, one p and k−1 q separated insertions with the extra date moved between them produce disjoint intrinsic target families, pressure-zero weight and true same-bin selected cross-sector of order minus N^k; the two positive same-family selected sectors have order N^k. A direct unrotated negative order-one two-visit pair sector is separately derived. The complete A/B selected same-bin union is positive of order N^k because the literal unequal positive unstable multipliers give a nonzero limiting amplitude imbalance. No sign asserted for all inter-bin/inter-source pairs, growing k, or order-one residual. Four actual protected local marks and a separation/ordering grid give each complete same-source AA, BB, AB+BA species o(N^k) with explicit polynomial saving; their selected bin signs cancel internally without global V_N. Finite kernel scope and analytic proof are distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2298_2301_20261229/MANIFEST.json",
+        "evidence/research/dirac_2298_2301_20261229/finite_replay.json",
+        "evidence/research/dirac_2298_2301_20261229/README.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2300/independent_two_protected_balanced_insertion_negative_sector_audit.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2300/independent_fixed_k_protected_balanced_insertion_negative_sector_audit.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2300/independent_protected_balanced_insertion_complete_bin_residual_audit.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2300/independent_protected_two_family_internal_cross_bin_cancellation_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_two_protected_fixed_point_balanced_insertion.py",
+        "computations/verification/verify_native_fixed_k_protected_balanced_insertion.py",
+        "computations/verification/verify_native_protected_balanced_insertion_complete_bin_residual.py",
+        "computations/verification/verify_native_protected_two_family_internal_cross_bin_cancellation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTwoProtectedBalancedInsertionFinite.lean",
+        "formalization/Bgs/NativeFixedKProtectedBalancedInsertionFinite.lean",
+        "formalization/Bgs/NativeProtectedBalancedInsertionCompleteBinFinite.lean",
+        "formalization/Bgs/NativeProtectedMixedInternalCancellationFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_native_polynomial_internal_protected_response_2298_2301.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_two_protected_fixed_point_balanced_insertion_negative_sector.md",
+        "mathematics/fixed-map/native_fixed_k_protected_balanced_insertion_polynomial_negative_sector.md",
+        "mathematics/fixed-map/native_protected_balanced_insertion_complete_bin_residual.md",
+        "mathematics/fixed-map/native_protected_two_family_internal_cross_bin_cancellation.md"
+      ],
+      "boundary": "The two actual protected fixed points p and q have exact opposite calibrated physical phase for odd N and the same kick value. For each fixed k≥2, one p and k−1 q separated insertions with the extra date moved between them produce disjoint intrinsic target families, pressure-zero weight and true same-bin selected cross-sector of order minus N^k; the two positive same-family selected sectors have order N^k. A direct unrotated negative order-one two-visit pair sector is separately derived. The complete A/B selected same-bin union is positive of order N^k because the literal unequal positive unstable multipliers give a nonzero limiting amplitude imbalance. No sign asserted for all inter-bin/inter-source pairs, growing k, or order-one residual. Four actual protected local marks and a separation/ordering grid give each complete same-source AA, BB, AB+BA species o(N^k) with explicit polynomial saving; their selected bin signs cancel internally without global V_N."
+    },
+    {
+      "id": "BGS-TRACE-2301",
+      "title": "Exact operator-uniform Heisenberg dephasing void equivalence and nuclear assignment/Hessian response",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2301.md",
+      "dependencies": [
+        "BGS-TRACE-2281",
+        "BGS-TRACE-2290",
+        "BGS-TRACE-2295",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1506",
+        "BGS-TRACE-2282"
+      ],
+      "dependency_scope": "For simple actual unitary spectrum the normalized operator-to-HS and operator-to-nuclear norms of Heisenberg Cesaro dephasing minus exact conditional expectation equal finite maximum-permutation costs. Unit void H controls both and is equivalent to vanishing full unit-ball defect, with nuclear upper O(H log(2e/H)), and quantitative jitter-carrier extensions. Actual fixed first trace yields only polynomial lower floors; true physical coupling derivative and Hessian residual at qN obey the derived identities, and at least one qN,qN+1 has actual generator offdiagonal squared response of order (qN)^-2. No order-one actual fixed carrier defect. Finite kernel scope and analytic proof are distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2298_2301_20261229/MANIFEST.json",
+        "evidence/research/dirac_2298_2301_20261229/finite_replay.json",
+        "evidence/research/dirac_2298_2301_20261229/README.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2301/independent_operator_uniform_heisenberg_dephasing_void_equivalence_audit.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2301/independent_nuclear_carrier_dephasing_assignment_hessian_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_operator_uniform_heisenberg_dephasing.py",
+        "computations/verification/verify_native_nuclear_carrier_dephasing_assignment_hessian.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeOperatorUniformHeisenbergDephasingFinite.lean",
+        "formalization/Bgs/NativeNuclearCarrierAssignmentHessianFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_native_polynomial_internal_protected_response_2298_2301.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_operator_uniform_heisenberg_dephasing_void_equivalence.md",
+        "mathematics/fixed-map/native_nuclear_carrier_dephasing_assignment_hessian.md"
+      ],
+      "boundary": "For simple actual unitary spectrum the normalized operator-to-HS and operator-to-nuclear norms of Heisenberg Cesaro dephasing minus exact conditional expectation equal finite maximum-permutation costs. Unit void H controls both and is equivalent to vanishing full unit-ball defect, with nuclear upper O(H log(2e/H)), and quantitative jitter-carrier extensions. Actual fixed first trace yields only polynomial lower floors; true physical coupling derivative and Hessian residual at qN obey the derived identities, and at least one qN,qN+1 has actual generator offdiagonal squared response of order (qN)^-2. No order-one actual fixed carrier defect."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
