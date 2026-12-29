@@ -66775,6 +66775,290 @@
         "mathematics/fixed-map/native_whole_band_exponential_orders_and_field_budget.md"
       ],
       "boundary": "All distinct N<m_i<2N allowed simultaneously. The complete signed-strata profile, arbitrary tilt and per-extra-share exponential suppression extend through subexponential R and the stated explicit positive exponential per-clock order/field budget. Local hard-match bound at wider rate applies only to its own extreme stratum. Does not determine physical trace intensities or canonical pin."
+    },
+    {
+      "id": "BGS-TRACE-2193",
+      "title": "Polynomial-clock native diagonal transport admits a simultaneous two-sided operator bulk for bounded scalar and noncommuting clock weights",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2193.md",
+      "dependencies": [
+        "BGS-TRACE-1380",
+        "BGS-TRACE-2184"
+      ],
+      "dependency_scope": "Actual N=41^n, finite-degree independent-modulo-constants clocks meeting the specified coefficient budget and consecutive windows of sufficient length; common Hilbert-Schmidt/positive bulk for fixed scalar lists, normalized partial traces for arbitrary spectator contractions. No common system-only norm assertion for unrestricted spectator dimension. Uses the explicitly listed prior scoped results; see the independent full-source audits. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [
+        "EXT-GREEN-TAO-2012-WEYL"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2193_2200_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2193_2200_20261229/finite_replay.json",
+        "evidence/research/hilbert_2193_2200_20261229/canonical_render.json",
+        "evidence/research/hilbert_2193_2200_20261229/audits/2193/independent-common-bulk-audit.md",
+        "evidence/research/hilbert_2193_2200_20261229/audits/2193/transport_audit_and_contribution.md",
+        "evidence/research/hilbert_2193_2200_20261229/independent_controls/2193/verify_demodulated_bulk_independent.py",
+        "evidence/research/hilbert_2193_2200_20261229/independent_controls/2193/verify_tensor_weight_domination.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_polynomial_demodulated_diagonal_transport.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePolynomialDemodulatedBulkFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/weighted_poly_brownian_mesoscopic_cleanpair_pressure_2193_2200.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_polynomial_demodulated_diagonal_transport_common_bulk.md"
+      ],
+      "boundary": "Actual N=41^n, finite-degree independent-modulo-constants clocks meeting the specified coefficient budget and consecutive windows of sufficient length; common Hilbert-Schmidt/positive bulk for fixed scalar lists, normalized partial traces for arbitrary spectator contractions. No common system-only norm assertion for unrestricted spectator dimension."
+    },
+    {
+      "id": "BGS-TRACE-2194",
+      "title": "Simultaneous coherent native generator packets and exact multi-time isometries at jointly polynomial clocks",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2194.md",
+      "dependencies": [
+        "BGS-TRACE-1380",
+        "BGS-TRACE-2184",
+        "BGS-TRACE-2190"
+      ],
+      "dependency_scope": "Actual 41-adic tower; other dimensions only if same prefix supplied. Finite independent-modulo-constants polynomial family, fixed degree and supported coefficient budget. Density-one calendar windows yield large covered coordinate sets, split into packets with coherent readout and individually corrected exact multi-time isometries. Not an orthonormal basis of global exact clocks. Uses the explicitly listed prior scoped results; see the independent full-source audits. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [
+        "EXT-RAVICHANDRAN-SRIVASTAVA-2019-MULTIPAVING"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2193_2200_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2193_2200_20261229/finite_replay.json",
+        "evidence/research/hilbert_2193_2200_20261229/canonical_render.json",
+        "evidence/research/hilbert_2193_2200_20261229/audits/2194/independent-joint-polynomial-packet-audit.md",
+        "evidence/research/hilbert_2193_2200_20261229/independent_controls/2194/check_joint_packets_independent.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_joint_polynomial_clock_packets.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePolynomialClockPacketsFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/weighted_poly_brownian_mesoscopic_cleanpair_pressure_2193_2200.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_joint_polynomial_clock_coherent_packets.md"
+      ],
+      "boundary": "Actual 41-adic tower; other dimensions only if same prefix supplied. Finite independent-modulo-constants polynomial family, fixed degree and supported coefficient budget. Density-one calendar windows yield large covered coordinate sets, split into packets with coherent readout and individually corrected exact multi-time isometries. Not an orthonormal basis of global exact clocks."
+    },
+    {
+      "id": "BGS-TRACE-2195",
+      "title": "The full physical squared-W6 rooted path has a cyclic Brownian orbit law and an exact invariant self-interference projection",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2195.md",
+      "dependencies": [
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1950",
+        "BGS-TRACE-1958",
+        "BGS-TRACE-2179"
+      ],
+      "dependency_scope": "Odd N, 5N/4≤m≤7N/4; fixed native bounded Hölder/forward cylinder classical root observable with zero mean and positive variance. Functional limit of squared-root geometry, one random Brownian path rerooted by uniform shifts, free endpoint. Complete signed remainder differs by one unestimated coherent rank-one; not a local law for eigenphases. Uses the explicitly listed prior scoped results; see the independent full-source audits. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [
+        "EXT-PP-1990-STATIONARY-CLT"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2193_2200_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2193_2200_20261229/finite_replay.json",
+        "evidence/research/hilbert_2193_2200_20261229/canonical_render.json",
+        "evidence/research/hilbert_2193_2200_20261229/audits/2195/independent_brownian_39a39407_c7a4a7c6.md",
+        "evidence/research/hilbert_2193_2200_20261229/independent_controls/2195/audit_brownian_symmetric_masks.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_cyclic_brownian_projection.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCyclicBrownianProjectionFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/weighted_poly_brownian_mesoscopic_cleanpair_pressure_2193_2200.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_full_memory_cyclic_brownian_projection.md"
+      ],
+      "boundary": "Odd N, 5N/4≤m≤7N/4; fixed native bounded Hölder/forward cylinder classical root observable with zero mean and positive variance. Functional limit of squared-root geometry, one random Brownian path rerooted by uniform shifts, free endpoint. Complete signed remainder differs by one unestimated coherent rank-one; not a local law for eigenphases."
+    },
+    {
+      "id": "BGS-TRACE-2196",
+      "title": "Partial native Brownian memory has a sharp compression norm, exact interval-chaos bands and a unique maximizing first-chaos line",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2196.md",
+      "dependencies": [
+        "BGS-TRACE-2195"
+      ],
+      "dependency_scope": "All measurable Gaussian masks 0<s<1; physical convergence only for fixed bounded continuous increment tests on finitely many arcs. Rank-one fibers, sharp centered norm s, equality only on the local total increment line, explicit interval spectra at each degree. No full statement for discontinuous dimension-dependent names. Uses the explicitly listed prior scoped results; see the independent full-source audits. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_2193_2200_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2193_2200_20261229/finite_replay.json",
+        "evidence/research/hilbert_2193_2200_20261229/canonical_render.json",
+        "evidence/research/hilbert_2193_2200_20261229/audits/2196/independent_brownian_39a39407_c7a4a7c6.md",
+        "evidence/research/hilbert_2193_2200_20261229/independent_controls/2196/audit_brownian_symmetric_masks.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_partial_memory_spectrum.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePartialMemorySpectrumFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/weighted_poly_brownian_mesoscopic_cleanpair_pressure_2193_2200.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_partial_memory_exact_chaos_spectrum.md"
+      ],
+      "boundary": "All measurable Gaussian masks 0<s<1; physical convergence only for fixed bounded continuous increment tests on finitely many arcs. Rank-one fibers, sharp centered norm s, equality only on the local total increment line, explicit interval spectra at each degree. No full statement for discontinuous dimension-dependent names."
+    },
+    {
+      "id": "BGS-TRACE-2197",
+      "title": "All-beta fused-charge screening is relatively uniform up to the sharp mesoscopic square-root boundary",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2197.md",
+      "dependencies": [
+        "BGS-TRACE-2188"
+      ],
+      "dependency_scope": "Fixed β>0; every n≥k and 0<b≤B_k=o(√k), including arbitrarily shrinking windows. Multiplicative correlation, exact-count and tail equivalents, conditional flat Jacobi TV and empty halo for stated κ; finite k=n two-cluster obstruction at b=d√k is specifically to uniform relative correlation extrapolation, not a disproof of an extended correction. Uses the explicitly listed prior scoped results; see the independent full-source audits. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [
+        "EXT-BOBKOV-LEDOUX-2000-CONVEX-VARIANCE"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2193_2200_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2193_2200_20261229/finite_replay.json",
+        "evidence/research/hilbert_2193_2200_20261229/canonical_render.json",
+        "evidence/research/hilbert_2193_2200_20261229/audits/2197/independent_mesoscopic_screening_audit.md",
+        "evidence/research/hilbert_2193_2200_20261229/independent_controls/2197/verify_meso_review.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_mesoscopic_fused_screening.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/MesoscopicFusedScreeningFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/weighted_poly_brownian_mesoscopic_cleanpair_pressure_2193_2200.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/mesoscopic_all_beta_screening_to_the_sharp_square_root_edge.md"
+      ],
+      "boundary": "Fixed β>0; every n≥k and 0<b≤B_k=o(√k), including arbitrarily shrinking windows. Multiplicative correlation, exact-count and tail equivalents, conditional flat Jacobi TV and empty halo for stated κ; finite k=n two-cluster obstruction at b=d√k is specifically to uniform relative correlation extrapolation, not a disproof of an extended correction."
+    },
+    {
+      "id": "BGS-TRACE-2198",
+      "title": "Algebraic port-parameter dimension obstructs native local Sine approximation independently of traversal length",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2198.md",
+      "dependencies": [
+        "BGS-TRACE-2182",
+        "BGS-TRACE-2188"
+      ],
+      "dependency_scope": "All unitary base spectra, native all odd as application; arbitrary joint mixing of rotations/allowed low-dimensional charted openings. Necessary lower bounds for local count-preserving Wasserstein accuracy, Hermitian Cayley and repeated rank-one bounded degree families. Not an affirmative randomization theorem, surgery formula, or deterministic BGS obstruction. Uses the explicitly listed prior scoped results; see the independent full-source audits. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [
+        "EXT-MILNOR-1964-BETTI"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2193_2200_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2193_2200_20261229/finite_replay.json",
+        "evidence/research/hilbert_2193_2200_20261229/canonical_render.json",
+        "evidence/research/hilbert_2193_2200_20261229/audits/2198/independent_native_small_port_audit.md",
+        "evidence/research/hilbert_2193_2200_20261229/independent_controls/2198/verify_port_review.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_small_port_capacity.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SmallPortCapacityFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/weighted_poly_brownian_mesoscopic_cleanpair_pressure_2193_2200.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_small_port_algebraic_phase_capacity.md"
+      ],
+      "boundary": "All unitary base spectra, native all odd as application; arbitrary joint mixing of rotations/allowed low-dimensional charted openings. Necessary lower bounds for local count-preserving Wasserstein accuracy, Hermitian Cayley and repeated rank-one bounded degree families. Not an affirmative randomization theorem, surgery formula, or deterministic BGS obstruction."
+    },
+    {
+      "id": "BGS-TRACE-2199",
+      "title": "The two original observers alone classify continuous off-diagonal pair measures and expand every fixed quantum order above a square-root alphabet",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2199.md",
+      "dependencies": [
+        "BGS-TRACE-1917",
+        "BGS-TRACE-1932",
+        "BGS-TRACE-2043",
+        "BGS-TRACE-2046",
+        "BGS-TRACE-2049",
+        "BGS-TRACE-2056",
+        "BGS-TRACE-2187"
+      ],
+      "dependency_scope": "Actual two continuous observers classify even singular finite invariant pair measures off the diagonal. For odd K|N with K≥C_{p,q}√N the clean unaugmented two-date quantum projections have uniform fixed-order contraction outside the relevant Schur-Haar sector; K=N allowed, fixed K=41 not covered as N→∞. Constants may depend on fixed tensor order. Uses the explicitly listed prior scoped results; see the independent full-source audits. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_2193_2200_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2193_2200_20261229/finite_replay.json",
+        "evidence/research/hilbert_2193_2200_20261229/canonical_render.json",
+        "evidence/research/hilbert_2193_2200_20261229/audits/2199/independent_clean_pair_spectral_review.md",
+        "evidence/research/hilbert_2193_2200_20261229/independent_controls/2199/verify_chord_rigidity_and_weyl_shift.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_clean_two_observer_rigidity_and_probes.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCleanTwoObserverRigidityFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/weighted_poly_brownian_mesoscopic_cleanpair_pressure_2193_2200.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_two_continuous_observer_off_diagonal_measure_rigidity.md",
+        "mathematics/fixed-map/native_clean_two_observer_all_order_quantum_expansion_square_root_alphabet.md"
+      ],
+      "boundary": "Actual two continuous observers classify even singular finite invariant pair measures off the diagonal. For odd K|N with K≥C_{p,q}√N the clean unaugmented two-date quantum projections have uniform fixed-order contraction outside the relevant Schur-Haar sector; K=N allowed, fixed K=41 not covered as N→∞. Constants may depend on fixed tensor order."
+    },
+    {
+      "id": "BGS-TRACE-2200",
+      "title": "Local physical trace pressure forces full-band unfiltered signed cancellation with an explicit cubic high-clock edge",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2200.md",
+      "dependencies": [
+        "BGS-TRACE-632",
+        "BGS-TRACE-2183",
+        "BGS-TRACE-2192"
+      ],
+      "dependency_scope": "All large odd N, actual full unfiltered W6 complete-strata variation, pressure upper dual for arbitrary positive continuous order density and sharp cubic coefficient in the lower-bound profile at order N/(4q), not a claim about onset necessity. Exact trace-zero convention; signed truncation relative to J is explicitly conditional. No estimate for canonical order-one pair pin. Uses the explicitly listed prior scoped results; see the independent full-source audits. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_2193_2200_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2193_2200_20261229/finite_replay.json",
+        "evidence/research/hilbert_2193_2200_20261229/canonical_render.json",
+        "evidence/research/hilbert_2193_2200_20261229/audits/2200/handoff29_pressure_independent_signed_review.md",
+        "evidence/research/hilbert_2193_2200_20261229/independent_controls/2200/audit_pressure_cubic_whole_band.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_band_pressure_action.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBandPressureAbelFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/weighted_poly_brownian_mesoscopic_cleanpair_pressure_2193_2200.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_native_band_local_pressure_and_cubic_cancellation.md"
+      ],
+      "boundary": "All large odd N, actual full unfiltered W6 complete-strata variation, pressure upper dual for arbitrary positive continuous order density and sharp cubic coefficient in the lower-bound profile at order N/(4q), not a claim about onset necessity. Exact trace-zero convention; signed truncation relative to J is explicitly conditional. No estimate for canonical order-one pair pin."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

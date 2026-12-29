@@ -620,6 +620,15 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'verify_true_stride_quantile_capacity',
     'verify_w6_ordinal_profile_paving',
     'verify_whole_band_signed_field',
+    # Prior independently reviewed stage11 finite verifiers.
+    'verify_clean_two_observer_rigidity_and_probes',
+    'verify_cyclic_brownian_projection',
+    'verify_joint_polynomial_clock_packets',
+    'verify_mesoscopic_fused_screening',
+    'verify_native_band_pressure_action',
+    'verify_native_small_port_capacity',
+    'verify_partial_memory_spectrum',
+    'verify_polynomial_demodulated_diagonal_transport',
 })
 
 

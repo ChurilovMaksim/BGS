@@ -1279,7 +1279,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2129 registered claims: 2058 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2137 registered claims: 2066 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1446,7 +1446,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2019 claims)
+### TRACE family (2027 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3469,5 +3469,13 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2190` | **PROVED** | Coherent generator-coordinate packets at physical Heisenberg stride: protected bin readout and exact wandering |
 | `BGS-TRACE-2191` | **PROVED** | Actual three adjacent probes have a uniform first-order quantum-expander gap with the scalar line separated |
 | `BGS-TRACE-2192` | **PROVED** | Whole-band true multi-clock signed variation, weighted cross-share cost and explicit exponential-order field budget |
+| `BGS-TRACE-2193` | **PROVED** | Polynomial-clock native diagonal transport admits a simultaneous two-sided operator bulk for bounded scalar and noncommuting clock weights |
+| `BGS-TRACE-2194` | **PROVED** | Simultaneous coherent native generator packets and exact multi-time isometries at jointly polynomial clocks |
+| `BGS-TRACE-2195` | **PROVED** | The full physical squared-W6 rooted path has a cyclic Brownian orbit law and an exact invariant self-interference projection |
+| `BGS-TRACE-2196` | **PROVED** | Partial native Brownian memory has a sharp compression norm, exact interval-chaos bands and a unique maximizing first-chaos line |
+| `BGS-TRACE-2197` | **PROVED** | All-beta fused-charge screening is relatively uniform up to the sharp mesoscopic square-root boundary |
+| `BGS-TRACE-2198` | **PROVED** | Algebraic port-parameter dimension obstructs native local Sine approximation independently of traversal length |
+| `BGS-TRACE-2199` | **PROVED** | The two original observers alone classify continuous off-diagonal pair measures and expand every fixed quantum order above a square-root alphabet |
+| `BGS-TRACE-2200` | **PROVED** | Local physical trace pressure forces full-band unfiltered signed cancellation with an explicit cubic high-clock edge |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

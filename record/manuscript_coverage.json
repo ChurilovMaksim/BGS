@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "3beb5ce6beee07aedc86857ddff7c583ab1f953ee0adf994dfe890cc85e51ac1",
+  "registry_sha256": "9711cd752541ca270ac9721cf7434150441beda7539545cba6dad3c0788bfb9a",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -74,6 +74,7 @@
     "manuscript/unified_sections/charge_airy_radical_towers_2173_2178.tex",
     "manuscript/unified_sections/negative_index_gap_quantization_polynomial_2179_2184.tex",
     "manuscript/unified_sections/hard_match_ordinal_que_beta_joint_variation_2185_2192.tex",
+    "manuscript/unified_sections/weighted_poly_brownian_mesoscopic_cleanpair_pressure_2193_2200.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -141,15 +142,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2129,
-    "claim_sources": 1888,
-    "claims_with_prose_locator": 1988,
+    "claims": 2137,
+    "claim_sources": 1896,
+    "claims_with_prose_locator": 1996,
     "claims_with_primary_source_breadcrumb": 743,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 2124,
+    "claims_with_either_locator": 2132,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2715,
-    "topic_paths_without_direct_registered_claim": 838
+    "maintained_topic_paths": 2732,
+    "topic_paths_without_direct_registered_claim": 847
   },
   "claims": [
     {
@@ -81096,6 +81097,14 @@
         {
           "tex": "unified_sections/negative_index_gap_quantization_polynomial_2179_2184.tex",
           "line": 139
+        },
+        {
+          "tex": "unified_sections/weighted_poly_brownian_mesoscopic_cleanpair_pressure_2193_2200.tex",
+          "line": 318
+        },
+        {
+          "tex": "unified_sections/weighted_poly_brownian_mesoscopic_cleanpair_pressure_2193_2200.tex",
+          "line": 326
         }
       ],
       "primary_source_locators": [],
@@ -96890,6 +96899,325 @@
       ],
       "registered_boundary": "All distinct N<m_i<2N allowed simultaneously. The complete signed-strata profile, arbitrary tilt and per-extra-share exponential suppression extend through subexponential R and the stated explicit positive exponential per-clock order/field budget. Local hard-match bound at wider rate applies only to its own extreme stratum. Does not determine physical trace intensities or canonical pin.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2193",
+      "state": "proved",
+      "title": "Polynomial-clock native diagonal transport admits a simultaneous two-sided operator bulk for bounded scalar and noncommuting clock weights",
+      "source": "mathematics/fixed-map/registration_trace_2193.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/weighted_poly_brownian_mesoscopic_cleanpair_pressure_2193_2200.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/weighted_poly_brownian_mesoscopic_cleanpair_pressure_2193_2200.tex",
+          "line": 7
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1380",
+        "BGS-TRACE-2184"
+      ],
+      "external_dependencies": [
+        "EXT-GREEN-TAO-2012-WEYL"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2193_2200_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2193_2200_20261229/finite_replay.json",
+        "evidence/research/hilbert_2193_2200_20261229/canonical_render.json",
+        "evidence/research/hilbert_2193_2200_20261229/audits/2193/independent-common-bulk-audit.md",
+        "evidence/research/hilbert_2193_2200_20261229/audits/2193/transport_audit_and_contribution.md",
+        "evidence/research/hilbert_2193_2200_20261229/independent_controls/2193/verify_demodulated_bulk_independent.py",
+        "evidence/research/hilbert_2193_2200_20261229/independent_controls/2193/verify_tensor_weight_domination.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_polynomial_demodulated_diagonal_transport.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePolynomialDemodulatedBulkFinite.lean"
+      ],
+      "registered_boundary": "Actual N=41^n, finite-degree independent-modulo-constants clocks meeting the specified coefficient budget and consecutive windows of sufficient length; common Hilbert-Schmidt/positive bulk for fixed scalar lists, normalized partial traces for arbitrary spectator contractions. No common system-only norm assertion for unrestricted spectator dimension.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2194",
+      "state": "proved",
+      "title": "Simultaneous coherent native generator packets and exact multi-time isometries at jointly polynomial clocks",
+      "source": "mathematics/fixed-map/registration_trace_2194.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/weighted_poly_brownian_mesoscopic_cleanpair_pressure_2193_2200.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/weighted_poly_brownian_mesoscopic_cleanpair_pressure_2193_2200.tex",
+          "line": 62
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1380",
+        "BGS-TRACE-2184",
+        "BGS-TRACE-2190"
+      ],
+      "external_dependencies": [
+        "EXT-RAVICHANDRAN-SRIVASTAVA-2019-MULTIPAVING"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2193_2200_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2193_2200_20261229/finite_replay.json",
+        "evidence/research/hilbert_2193_2200_20261229/canonical_render.json",
+        "evidence/research/hilbert_2193_2200_20261229/audits/2194/independent-joint-polynomial-packet-audit.md",
+        "evidence/research/hilbert_2193_2200_20261229/independent_controls/2194/check_joint_packets_independent.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_joint_polynomial_clock_packets.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePolynomialClockPacketsFinite.lean"
+      ],
+      "registered_boundary": "Actual 41-adic tower; other dimensions only if same prefix supplied. Finite independent-modulo-constants polynomial family, fixed degree and supported coefficient budget. Density-one calendar windows yield large covered coordinate sets, split into packets with coherent readout and individually corrected exact multi-time isometries. Not an orthonormal basis of global exact clocks.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2195",
+      "state": "proved",
+      "title": "The full physical squared-W6 rooted path has a cyclic Brownian orbit law and an exact invariant self-interference projection",
+      "source": "mathematics/fixed-map/registration_trace_2195.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/weighted_poly_brownian_mesoscopic_cleanpair_pressure_2193_2200.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/weighted_poly_brownian_mesoscopic_cleanpair_pressure_2193_2200.tex",
+          "line": 113
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1950",
+        "BGS-TRACE-1958",
+        "BGS-TRACE-2179"
+      ],
+      "external_dependencies": [
+        "EXT-PP-1990-STATIONARY-CLT"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2193_2200_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2193_2200_20261229/finite_replay.json",
+        "evidence/research/hilbert_2193_2200_20261229/canonical_render.json",
+        "evidence/research/hilbert_2193_2200_20261229/audits/2195/independent_brownian_39a39407_c7a4a7c6.md",
+        "evidence/research/hilbert_2193_2200_20261229/independent_controls/2195/audit_brownian_symmetric_masks.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_cyclic_brownian_projection.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCyclicBrownianProjectionFinite.lean"
+      ],
+      "registered_boundary": "Odd N, 5N/4≤m≤7N/4; fixed native bounded Hölder/forward cylinder classical root observable with zero mean and positive variance. Functional limit of squared-root geometry, one random Brownian path rerooted by uniform shifts, free endpoint. Complete signed remainder differs by one unestimated coherent rank-one; not a local law for eigenphases.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2196",
+      "state": "proved",
+      "title": "Partial native Brownian memory has a sharp compression norm, exact interval-chaos bands and a unique maximizing first-chaos line",
+      "source": "mathematics/fixed-map/registration_trace_2196.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/weighted_poly_brownian_mesoscopic_cleanpair_pressure_2193_2200.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/weighted_poly_brownian_mesoscopic_cleanpair_pressure_2193_2200.tex",
+          "line": 167
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2195"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_2193_2200_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2193_2200_20261229/finite_replay.json",
+        "evidence/research/hilbert_2193_2200_20261229/canonical_render.json",
+        "evidence/research/hilbert_2193_2200_20261229/audits/2196/independent_brownian_39a39407_c7a4a7c6.md",
+        "evidence/research/hilbert_2193_2200_20261229/independent_controls/2196/audit_brownian_symmetric_masks.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_partial_memory_spectrum.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePartialMemorySpectrumFinite.lean"
+      ],
+      "registered_boundary": "All measurable Gaussian masks 0<s<1; physical convergence only for fixed bounded continuous increment tests on finitely many arcs. Rank-one fibers, sharp centered norm s, equality only on the local total increment line, explicit interval spectra at each degree. No full statement for discontinuous dimension-dependent names.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2197",
+      "state": "proved",
+      "title": "All-beta fused-charge screening is relatively uniform up to the sharp mesoscopic square-root boundary",
+      "source": "mathematics/fixed-map/registration_trace_2197.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/weighted_poly_brownian_mesoscopic_cleanpair_pressure_2193_2200.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/weighted_poly_brownian_mesoscopic_cleanpair_pressure_2193_2200.tex",
+          "line": 207
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2188"
+      ],
+      "external_dependencies": [
+        "EXT-BOBKOV-LEDOUX-2000-CONVEX-VARIANCE"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2193_2200_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2193_2200_20261229/finite_replay.json",
+        "evidence/research/hilbert_2193_2200_20261229/canonical_render.json",
+        "evidence/research/hilbert_2193_2200_20261229/audits/2197/independent_mesoscopic_screening_audit.md",
+        "evidence/research/hilbert_2193_2200_20261229/independent_controls/2197/verify_meso_review.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_mesoscopic_fused_screening.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/MesoscopicFusedScreeningFinite.lean"
+      ],
+      "registered_boundary": "Fixed β>0; every n≥k and 0<b≤B_k=o(√k), including arbitrarily shrinking windows. Multiplicative correlation, exact-count and tail equivalents, conditional flat Jacobi TV and empty halo for stated κ; finite k=n two-cluster obstruction at b=d√k is specifically to uniform relative correlation extrapolation, not a disproof of an extended correction.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2198",
+      "state": "proved",
+      "title": "Algebraic port-parameter dimension obstructs native local Sine approximation independently of traversal length",
+      "source": "mathematics/fixed-map/registration_trace_2198.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/weighted_poly_brownian_mesoscopic_cleanpair_pressure_2193_2200.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/weighted_poly_brownian_mesoscopic_cleanpair_pressure_2193_2200.tex",
+          "line": 269
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2182",
+        "BGS-TRACE-2188"
+      ],
+      "external_dependencies": [
+        "EXT-MILNOR-1964-BETTI"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_2193_2200_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2193_2200_20261229/finite_replay.json",
+        "evidence/research/hilbert_2193_2200_20261229/canonical_render.json",
+        "evidence/research/hilbert_2193_2200_20261229/audits/2198/independent_native_small_port_audit.md",
+        "evidence/research/hilbert_2193_2200_20261229/independent_controls/2198/verify_port_review.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_small_port_capacity.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SmallPortCapacityFinite.lean"
+      ],
+      "registered_boundary": "All unitary base spectra, native all odd as application; arbitrary joint mixing of rotations/allowed low-dimensional charted openings. Necessary lower bounds for local count-preserving Wasserstein accuracy, Hermitian Cayley and repeated rank-one bounded degree families. Not an affirmative randomization theorem, surgery formula, or deterministic BGS obstruction.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2199",
+      "state": "proved",
+      "title": "The two original observers alone classify continuous off-diagonal pair measures and expand every fixed quantum order above a square-root alphabet",
+      "source": "mathematics/fixed-map/registration_trace_2199.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/weighted_poly_brownian_mesoscopic_cleanpair_pressure_2193_2200.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/weighted_poly_brownian_mesoscopic_cleanpair_pressure_2193_2200.tex",
+          "line": 315
+        },
+        {
+          "tex": "unified_sections/weighted_poly_brownian_mesoscopic_cleanpair_pressure_2193_2200.tex",
+          "line": 355
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1917",
+        "BGS-TRACE-1932",
+        "BGS-TRACE-2043",
+        "BGS-TRACE-2046",
+        "BGS-TRACE-2049",
+        "BGS-TRACE-2056",
+        "BGS-TRACE-2187"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_2193_2200_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2193_2200_20261229/finite_replay.json",
+        "evidence/research/hilbert_2193_2200_20261229/canonical_render.json",
+        "evidence/research/hilbert_2193_2200_20261229/audits/2199/independent_clean_pair_spectral_review.md",
+        "evidence/research/hilbert_2193_2200_20261229/independent_controls/2199/verify_chord_rigidity_and_weyl_shift.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_clean_two_observer_rigidity_and_probes.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCleanTwoObserverRigidityFinite.lean"
+      ],
+      "registered_boundary": "Actual two continuous observers classify even singular finite invariant pair measures off the diagonal. For odd K|N with K≥C_{p,q}√N the clean unaugmented two-date quantum projections have uniform fixed-order contraction outside the relevant Schur-Haar sector; K=N allowed, fixed K=41 not covered as N→∞. Constants may depend on fixed tensor order.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2200",
+      "state": "proved",
+      "title": "Local physical trace pressure forces full-band unfiltered signed cancellation with an explicit cubic high-clock edge",
+      "source": "mathematics/fixed-map/registration_trace_2200.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/weighted_poly_brownian_mesoscopic_cleanpair_pressure_2193_2200.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/weighted_poly_brownian_mesoscopic_cleanpair_pressure_2193_2200.tex",
+          "line": 420
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-632",
+        "BGS-TRACE-2183",
+        "BGS-TRACE-2192"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_2193_2200_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2193_2200_20261229/finite_replay.json",
+        "evidence/research/hilbert_2193_2200_20261229/canonical_render.json",
+        "evidence/research/hilbert_2193_2200_20261229/audits/2200/handoff29_pressure_independent_signed_review.md",
+        "evidence/research/hilbert_2193_2200_20261229/independent_controls/2200/audit_pressure_cubic_whole_band.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_band_pressure_action.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBandPressureAbelFinite.lean"
+      ],
+      "registered_boundary": "All large odd N, actual full unfiltered W6 complete-strata variation, pressure upper dual for arbitrary positive continuous order density and sharp cubic coefficient in the lower-bound profile at order N/(4q), not a claim about onset necessity. Exact trace-zero convention; signed truncation relative to J is explicitly conditional. No estimate for canonical order-one pair pin.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -100613,6 +100941,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/mesoscopic_all_beta_screening_to_the_sharp_square_root_edge.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/mesoscopic_kick_toeplitz_hankel_20261208.md",
       "topics": [
         "fixed-map"
@@ -102669,6 +103004,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_clean_two_observer_all_order_quantum_expansion_square_root_alphabet.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_clean_type_sensitive_schur_alternate.md",
       "topics": [
         "fixed-map"
@@ -104539,6 +104881,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_full_memory_cyclic_brownian_projection.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_full_microscopic_annulus_all_center_contraction.md",
       "topics": [
         "fixed-map"
@@ -105639,6 +105988,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_joint_polynomial_clock_coherent_packets.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_joint_vertex_edge_lag_two_recurrence_union.md",
       "topics": [
         "fixed-map"
@@ -106405,6 +106761,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_native_band_local_pressure_and_cubic_cancellation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_near_balanced_local_weyl_covariance_and_polynomial_holonomy_frame.md",
       "topics": [
         "fixed-map"
@@ -106646,6 +107009,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_partial_memory_exact_chaos_spectrum.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_peak_curvature_bulk_balance_and_sharpness.md",
       "topics": [
         "fixed-map"
@@ -106778,6 +107148,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1459"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_polynomial_demodulated_diagonal_transport_common_bulk.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_polynomial_diffuse_cyclic_ramp_collision_baseline.md",
@@ -107952,6 +108329,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_small_port_algebraic_phase_capacity.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_smooth_coboundary_normal_form_parameter_corridors.md",
       "topics": [
         "fixed-map"
@@ -108613,6 +108997,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1559"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_two_continuous_observer_off_diagonal_measure_rigidity.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_two_defect_temporal_factorization.md",
@@ -117763,6 +118154,78 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2192"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2193.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2193"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2194.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2194"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2195.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2195"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2196.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2196"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2197.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2197"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2198.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2198"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2199.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2199"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2200.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2200"
       ]
     },
     {
