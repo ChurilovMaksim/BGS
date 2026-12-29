@@ -1,13 +1,13 @@
 {
   "status": "PASS",
-  "started_utc": "2026-12-29T04:00:26.882800+00:00",
+  "started_utc": "2026-12-29T04:41:28.212476+00:00",
   "scope": "Three LaTeX passes, no horizontal overflow or unresolved references/citations, immutable TeX inputs. Mathematical truth and page-image inspection are separate.",
   "engine_kind": "pdflatex",
   "engine": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
   "source_sha256": {
     "manuscript/BGS_unified.tex": "f85fa1f5290558e1a3ea78c8f19eaad4ccdd4fb43fbe020e62b4e207d80e6ef7",
-    "manuscript/appendix_a_claim_index.tex": "874a8dd2e06c02120d988821527b9fe09048b8a76393133e743b2d8b3d4b0745",
-    "manuscript/appendix_c_scope_concordance.tex": "680ac5ba6148f528366c31d3d4a41d08b3ca08221a65b27b887c890bcea850d0",
+    "manuscript/appendix_a_claim_index.tex": "0b22f7467f8de9b56d741efe52123e5aaf71dd90f4a3b72ed5b815cabb65dfd3",
+    "manuscript/appendix_c_scope_concordance.tex": "0274ceceacafa09531fd4ef61c23dd3cd0763ae259ddda1960573d8c2acf98e1",
     "manuscript/ch01_introduction.tex": "02755d71f6076ac3f79c5110677e7e9a68668dd73688408355e04c376949b53d",
     "manuscript/compensated_times.tex": "3983f3f79d3f433e6e06c8b06cbe06846f5aeb7b4db775690a328bc4f14d6f70",
     "manuscript/consolidation_addendum.tex": "f1facca13ff7ff4cf7c1e775dca5cfac76f62df61b321b6deaf2ba469108c29f",
@@ -56,7 +56,7 @@
     "manuscript/unified_sections/factorial_ordered_diagonal.tex": "c6558de74584d98940b82e5296400f58ef417f5c991ed46b82c608069ad45991",
     "manuscript/unified_sections/finite_fourier.tex": "ffefb02ca45d74db3793f0ce90812e4d20e4625b0741fad85bdaf0984b6859bd",
     "manuscript/unified_sections/finite_orbit_resonance.tex": "8782e690b9aaa7cdcea1f191af92765c7f84386bb3a920bf27d5bd5a673ceea6",
-    "manuscript/unified_sections/fixed_map_frontier.tex": "79cdef29426fffb7c7d11de8c07df9df4075b16dcbf3eb83aa9fa9def6f160a7",
+    "manuscript/unified_sections/fixed_map_frontier.tex": "5816f25bb33083fadb08a5f97b1fbc474af3a489660aa6a9dc8b264fe82ac02c",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex": "494c811e2239b3773f50e662f15ad2821db2d9207ee30586cdaab9eb88dadb77",
     "manuscript/unified_sections/four_block_unmarking.tex": "1d606609b2ffbcfdfb9cba50944b90b89a043d65bb0ae3bba244c4d82f2f08f9",
     "manuscript/unified_sections/four_cut_rank_two_kernel.tex": "43fe1a2842d8b7365ed77b80224c66eca91c022cd2783b455e7cda5d8e1fa93f",
@@ -138,62 +138,62 @@
         "/usr/bin/pdflatex",
         "-interaction=nonstopmode",
         "-halt-on-error",
-        "-output-directory=/workspace/shared/bgs-cycle47-build-recovered",
+        "-output-directory=/workspace/shared/bgs-cycle52-build-synced3",
         "BGS_unified.tex"
       ],
       "returncode": 0,
       "log": "pass-1.log",
-      "sha256": "ce59efd08a3150cda9b8d7dd5ceb3529566e9d292d50dea77f46809f56b98f45"
+      "sha256": "776436b1cedeaf97a6ea25385054821a616670b09dd33dd53c3819ea0928fce0"
     },
     {
       "command": [
         "/usr/bin/pdflatex",
         "-interaction=nonstopmode",
         "-halt-on-error",
-        "-output-directory=/workspace/shared/bgs-cycle47-build-recovered",
+        "-output-directory=/workspace/shared/bgs-cycle52-build-synced3",
         "BGS_unified.tex"
       ],
       "returncode": 0,
       "log": "pass-2.log",
-      "sha256": "217ec03ba127ea15389a1df0d5aa62ec738c68a1ce7269b41160c97b3d011bfa"
+      "sha256": "73b57862402d2cfb678d95e9dc5df99776f268aa9c9dc22e5d655bf190bf71f6"
     },
     {
       "command": [
         "/usr/bin/pdflatex",
         "-interaction=nonstopmode",
         "-halt-on-error",
-        "-output-directory=/workspace/shared/bgs-cycle47-build-recovered",
+        "-output-directory=/workspace/shared/bgs-cycle52-build-synced3",
         "BGS_unified.tex"
       ],
       "returncode": 0,
       "log": "pass-3.log",
-      "sha256": "8119606ffaee808fba208818f275508fce234f48f8043cef1b9e541d5cdd399d"
+      "sha256": "4d6853c39b85dd48b4baa5adb1f2645baeadf45d9fccaeee562d72861846d5f3"
     }
   ],
   "edition_date": "2026-12-29",
   "sources_unchanged": true,
   "forbidden_warnings": [],
-  "runtime_seconds": 153.73801167999773,
+  "runtime_seconds": 189.23625040500337,
   "page_count": 4396,
-  "pdf_sha256": "da384208b1bbc37d9a1496e3e132dfd3f9aadb127b15952a3a53b8d6fff035b7",
-  "pdf_bytes": 25931947,
-  "latex_log_sha256": "356184f6b002ef73a8990d822104ec86c4ee03a61693d8d563a5bf463d95aa2b",
+  "pdf_sha256": "fe132a1184256ff1c5cd2c2e9bd09cf3331fb16ccc505d325a84b583ba6c6aeb",
+  "pdf_bytes": 25936977,
+  "latex_log_sha256": "e42aa33aa982f7f42d82a035a9a0eaefea2277090126d37b9b4bb37aedacaeaa",
   "artifact_storage": "exact_byte_parts_v1",
   "pdf_parts": [
     {
-      "path": "manuscript/artifacts/20261229_editorial_cycle47/BGS_unified.pdf.part01",
+      "path": "manuscript/artifacts/20261229_editorial_cycle52_synced/BGS_unified.pdf.part01",
       "bytes": 9500000,
-      "sha256": "2be760f81313ba5cf07d0473a2033367510656bbd9ca7be26b3d050144d7b352"
+      "sha256": "4260b043a3f7d6fc919f94b73bf0c8eb79c987942e61baf035f8e68897397c90"
     },
     {
-      "path": "manuscript/artifacts/20261229_editorial_cycle47/BGS_unified.pdf.part02",
+      "path": "manuscript/artifacts/20261229_editorial_cycle52_synced/BGS_unified.pdf.part02",
       "bytes": 9500000,
-      "sha256": "0651281d139d9e325956d6ecc2d72f0a1101f0b32134df1555a9b6847c6010fe"
+      "sha256": "e64cf131c7014a13540a631756a1bc073aadd074ad0e36aa5f8ccdde619b7f4c"
     },
     {
-      "path": "manuscript/artifacts/20261229_editorial_cycle47/BGS_unified.pdf.part03",
-      "bytes": 6931947,
-      "sha256": "e5892c72664fa1e4fa4b6cd5d4605b3dfe54b7d15310fb6b26aacd597b63d7b4"
+      "path": "manuscript/artifacts/20261229_editorial_cycle52_synced/BGS_unified.pdf.part03",
+      "bytes": 6936977,
+      "sha256": "b924889b6ca0e620b8d7b8e009dbf89eea98aa7743c5b7e70f62fb7c6908013a"
     }
   ]
 }

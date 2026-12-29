@@ -1169,3 +1169,8 @@ import Bgs.StripeQuotientConstituents
 import Bgs.CriticalCalendarConstituents
 import Bgs.CollectiveScalarConstituents
 import Bgs.DecoderPartitionConstituents
+import Bgs.StaticMaskPoleConstituents
+import Bgs.CollectiveChargeGapConstituents
+import Bgs.MarkedCalendarSeamConstituents
+import Bgs.AffineSparseConstituents
+import Bgs.SparseGraphActivityConstituents

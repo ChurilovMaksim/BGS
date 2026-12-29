@@ -10,7 +10,7 @@
     s>1,\quad p\ge (2s-1)/(s-1),\quad\sum c_j^p\le C_p N,
        \qquad\text{or }s=1\text{ with uniform source bin cap},               \tag{1}
 \]
-with a cap also admissible for every s>1. Here the clock weight w is the literal compact canonical test, or a fixed bounded weight compactly supported in (0,∞) whose distributional second derivatives of w and xw are finite measures. The threshold is sharp for the literal w: in every failing finite-p regime e→0 and bounded source p moment do not imply canonical stability. The linear rate is optimal for the literal w even for uniformly bounded, simple source spectra. In particular at s=2 the source cubic theorem's earlier O(√e+e) bound sharpens to O(e).
+with a cap also admissible for every s>1. Here the clock weight w is the literal compact canonical test, or a fixed continuous weight compactly supported in (0,∞), sampled pointwise in its continuous representative, whose distributional second derivatives of w and xw are finite measures. The threshold is sharp for the literal w: in every failing finite-p regime e→0 and bounded source p moment do not imply canonical stability. The linear rate is optimal for the literal w even for uniformly bounded, simple source spectra. In particular at s=2 the source cubic theorem's earlier O(√e+e) bound sharpens to O(e).
 None of these general thresholds establishes source crowding or transport estimates for the actual fixed-coupling native spectrum.
 
 ## 1. Sharp linear rate for the local factorial hierarchy
@@ -49,6 +49,14 @@ No uniform dependence on growing k or growing test supports/frequencies is asser
 **Rate sharpness.** Along N divisible by k put k DISTINCT points at offsets 0,1/[2(k−1)],…,1/2 inside each of N/k disjoint unfolded blocks of length k (origins 0,k,2k,…). Every unit interval intersects at most one such cluster, since the following block starts at least k−1/2>1 from the last point. For I=[0,1), the kth falling-factorial contribution of one cluster is k! on a set of common origins of length 1/2 and zero otherwise. Move the last point of every cluster by a small positive unfolded distance \(\epsilon\in(0,1/4)\) forward, matching all other labels unchanged. Clusters remain simple, no interval crosses between clusters, and the length of origins containing all k points decreases by ε. Thus the exact normalized local factorial moment changes by −(k−1)! ε. The matched transport norm is e=ε/k^{1/s}. For any ε_N→0 this gives a nonzero constant times e, under a fixed uniform source unit-bin cap; no uniform o(e) replacement of (4) is possible even for this strong source condition. This is a sharp rate assertion for the stated local test class (it need not be sharp for every individual test).
 
 ## 2. Global canonical pair trace kernel under general L^s transport
+
+Here and below, samples of each weight are taken from its continuous representative. For (g=w) or (g(x)=xw(x)), write (mu_g=D^2 g) for its finite distributional second-derivative measure and (h=N^{-1}). For the continuous representative,
+[
+g((m+1)h)-2g(mh)+g((m-1)h)
+=int_{mathbb R}(h-|mh-t|)_+,dmu_g(t).
+]
+Since (sum_{minmathbb Z}(h-|mh-t|)_+=h) pointwise, the sum of the absolute sampled second differences is at most (h|mu_g|_{
+m TV}). This justifies the summation by parts; distributional regularity alone does not constrain arbitrary changes of point values on the sampling grid.
 
 For the circle angles θ_i=2πx_i/N and actual unfolded displacements δ_i (x_i' = x_i+δ_i modulo N), the exact weighted pair scalar, including diagonal terms, is
 \[

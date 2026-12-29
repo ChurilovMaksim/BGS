@@ -1,0 +1,53 @@
+--- a/record/claims.json
++++ b/record/claims.json
+@@ -58861,5 +58861,6 @@
+         "BGS-TRACE-1940",
+         "BGS-TRACE-1941",
+-        "BGS-TRACE-1949"
++        "BGS-TRACE-1949",
++        "BGS-TRACE-483"
+       ],
+       "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+@@ -58882,5 +58883,7 @@
+         "manuscript/unified_sections/fixed_map_frontier.tex"
+       ],
+-      "proof_dependencies": []
++      "proof_dependencies": [
++        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md"
++      ]
+     },
+     {
+@@ -58897,5 +58900,6 @@
+         "BGS-TRACE-1941",
+         "BGS-TRACE-1964",
+-        "BGS-TRACE-1967"
++        "BGS-TRACE-1967",
++        "BGS-TRACE-1917"
+       ],
+       "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+@@ -58923,5 +58927,6 @@
+       ],
+       "proof_dependencies": [
+-        "mathematics/fixed-map/native_closed_gauge_bridge_full_complex_gaussian_phase_robust_segments.md"
++        "mathematics/fixed-map/native_closed_gauge_bridge_full_complex_gaussian_phase_robust_segments.md",
++        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md"
+       ]
+     },
+@@ -58959,5 +58964,8 @@
+         "manuscript/unified_sections/fixed_map_frontier.tex"
+       ],
+-      "proof_dependencies": []
++      "proof_dependencies": [
++        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/gaussian_cocycle_and_modulus.md",
++        "mathematics/fixed-map/native_adaptive_displacement_phase_signed_response.md"
++      ]
+     },
+     {
+@@ -59000,5 +59008,6 @@
+       ],
+       "proof_dependencies": [
+-        "mathematics/fixed-map/native_super_planck_rounding_weighted_overlap_obstruction.md"
++        "mathematics/fixed-map/native_super_planck_rounding_weighted_overlap_obstruction.md",
++        "record/audits/dirac_trace1970_prefix_fejer_correction_20261228.md"
+       ]
+     },

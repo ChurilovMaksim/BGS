@@ -41,9 +41,16 @@ def coverage(root):
             for field in ("audit","finite_replay","lean_constituent"):
                 p=row.get(field)
                 if p:
-                    q=(root/p).resolve()
-                    if not q.is_relative_to(root.resolve()) or not q.is_file():
-                        raise ValueError(f"Missing or unsafe {field}: {p}")
+                    # Older sealed packets record multiple Lean constituents
+                    # as semicolon-space separated paths. Validate each member
+                    # individually; never treat the raw string as one path.
+                    paths=p.split("; ") if field=="lean_constituent" else [p]
+                    if field=="lean_constituent" and len(paths)>1 and any(not x.startswith("formalization/Bgs/") or not x.endswith(".lean") for x in paths):
+                        raise ValueError(f"Malformed {field}: {p}")
+                    for member in paths:
+                        q=(root/member).resolve()
+                        if not q.is_relative_to(root.resolve()) or not q.is_file():
+                            raise ValueError(f"Missing or unsafe {field}: {member}")
             for field in ("supplemental_audits","supplemental_replays"):
                 for p in row.get(field,[]):
                     q=(root/p).resolve()

@@ -1,0 +1,2 @@
+# Sealed review candidate
+Run python independent.py and python -O independent.py (SymPy required); outputs must match. Original scripts from repository root listed in source-scope-hashes.json, ordinary Python with OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1. Compile exact copied Lean modules with Lean 4.33.1 and LEAN_PATH=$PWD lean ImportCheck.lean within lean/. Verify SHA256SUMS and exact baseline source hashes before integration. Review only, no native full BGS proof.

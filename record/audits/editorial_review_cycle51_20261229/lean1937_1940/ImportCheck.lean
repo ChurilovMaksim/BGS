@@ -1,0 +1,33 @@
+import Bgs.AffineSparseConstituents
+#check Bgs.AffineSparseConstituents.collision_jacobi
+#print axioms Bgs.AffineSparseConstituents.collision_jacobi
+#check Bgs.AffineSparseConstituents.collision_block_inverse
+#print axioms Bgs.AffineSparseConstituents.collision_block_inverse
+#check Bgs.AffineSparseConstituents.subtract_common_character_term
+#print axioms Bgs.AffineSparseConstituents.subtract_common_character_term
+#check Bgs.AffineSparseConstituents.signed_compose
+#print axioms Bgs.AffineSparseConstituents.signed_compose
+#check Bgs.AffineSparseConstituents.signed_path
+#print axioms Bgs.AffineSparseConstituents.signed_path
+#check Bgs.AffineSparseConstituents.negative_closed_path
+#print axioms Bgs.AffineSparseConstituents.negative_closed_path
+#check Bgs.AffineSparseConstituents.signed_equivalence_transitive
+#print axioms Bgs.AffineSparseConstituents.signed_equivalence_transitive
+#check Bgs.AffineSparseConstituents.fibre_fourier_sum
+#print axioms Bgs.AffineSparseConstituents.fibre_fourier_sum
+#check Bgs.AffineSparseConstituents.surjective_dual_detect
+#print axioms Bgs.AffineSparseConstituents.surjective_dual_detect
+#check Bgs.AffineSparseConstituents.equal_fibre_card
+#print axioms Bgs.AffineSparseConstituents.equal_fibre_card
+#check Bgs.AffineSparseConstituents.soft_twirl_identity
+#print axioms Bgs.AffineSparseConstituents.soft_twirl_identity
+#check Bgs.AffineSparseConstituents.soft_squared_loss
+#print axioms Bgs.AffineSparseConstituents.soft_squared_loss
+#check Bgs.AffineSparseConstituents.soft_norm_gap
+#print axioms Bgs.AffineSparseConstituents.soft_norm_gap
+#check Bgs.AffineSparseConstituents.bernoulli_exp_budget
+#print axioms Bgs.AffineSparseConstituents.bernoulli_exp_budget
+#check Bgs.AffineSparseConstituents.bernoulli_product_budget
+#print axioms Bgs.AffineSparseConstituents.bernoulli_product_budget
+#check Bgs.AffineSparseConstituents.conditioned_complex_error
+#print axioms Bgs.AffineSparseConstituents.conditioned_complex_error

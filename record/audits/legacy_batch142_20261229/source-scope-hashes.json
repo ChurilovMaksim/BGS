@@ -1,0 +1,101 @@
+{
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "dependency_closure": {
+    "BGS-TRACE-1951": {
+      "ancestor_count": 780,
+      "nonproved": []
+    },
+    "BGS-TRACE-1952": {
+      "ancestor_count": 790,
+      "nonproved": []
+    }
+  },
+  "direct_antecedents": {
+    "BGS-TRACE-1951": {
+      "BGS-TRACE-1221": {
+        "sha256": "4d0ab803cfdc67799a281bf95ccc745455f3aa31b7c8acd43196bbaa091634d6",
+        "source": "mathematics/fixed-map/native_w6_exact_scalar_pressure_matched_factorization.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1249": {
+        "sha256": "c39fd18d33c8f76f8a95fe570a56a329e1ada907193feaace8a1323a2b3633b4",
+        "source": "mathematics/fixed-map/native_exact_quantum_modulus_pressure_zero_bloch_transfer.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1307": {
+        "sha256": "cf445532e31d4162870368c927ec525a514a2732bb5761e71e481023f8477d42",
+        "source": "mathematics/fixed-map/native_signed_additive_collision_pressure_and_subcubic_aperture_rank.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1915": {
+        "sha256": "cf99f90a189f6e806f5a3532515e5e3e294cf123da4a80e8d29c05f56b7fc66c",
+        "source": "mathematics/fixed-map/native_power_weighted_phase_and_complex_winding_decoder.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1921": {
+        "sha256": "2b1abbeed9d6bf24c03fab5addc7ba18ebb63a2ad1c5eca1d4cb5b5eb50037bd",
+        "source": "mathematics/fixed-map/native_half_density_winding_reciprocal_barrier.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-625": {
+        "sha256": "3f4db4cf19de5fc71ff00a200c10d21d38e432540e50ddf5df50afb1441ec34f",
+        "source": "mathematics/fixed-map/physical_native_exact_wiener_sector_harmonics.md",
+        "state": "proved"
+      }
+    },
+    "BGS-TRACE-1952": {
+      "BGS-TRACE-1363": {
+        "sha256": "f91feb04593321bdf9638a952cf3559dcc61c99eadf8939b8b4e4ac201471181",
+        "source": "mathematics/fixed-map/native_uniform_kick_basis_markov_singular_gap_normalized_commutators.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1366": {
+        "sha256": "f3d93179bc1a0593dee409f3da0a3cfa3ae8ceeb359e42fa5464d57654939ee7",
+        "source": "mathematics/fixed-map/native_uniform_polynomial_kick_eigenbasis_overlap_critical_rails.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1450": {
+        "sha256": "82a8db6e6252d6738970ef35fdf998db30166c528078744ee85d27129ddbc472",
+        "source": "mathematics/fixed-map/native_unconditional_static_scattering_signed_positive_transfer.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1451": {
+        "sha256": "6a9f8344a323db9127f7ea5e85b949996638dcb0564106e65e203818902b91ad",
+        "source": "mathematics/fixed-map/native_fixed_memory_static_polar_transfer.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1452": {
+        "sha256": "22a3cc481111363b8ba2d5fd349768cfcc863ab12ebd38ca15ee2a56c488ee60",
+        "source": "mathematics/fixed-map/native_static_exterior_unistochastic_mixing.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1918": {
+        "sha256": "2b9db1065d3a79b5c6b35fbcd2028436823a08728f19c85b04e8193b651ab47f",
+        "source": "mathematics/fixed-map/native_static_exterior_same_label_pair_gap.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1946": {
+        "sha256": "822d98eea1ce8c85f42b0926bb2f6e4ffeebaf9f454ed1b2bbe3cdff6e22d6d7",
+        "source": "mathematics/fixed-map/native_planck_spectral_rounding_robust_marked_design_barrier.md",
+        "state": "proved"
+      }
+    }
+  },
+  "source_sha256": {
+    "computations/verification/verify_affine_symmetric_half_orbit_deletion.py": "94144d71c10380d4bcee1d0a5febad8d853b0dffa5a215f455f6886646652ef4",
+    "computations/verification/verify_approximate_affine_half_symmetry_deletion.py": "f6430bbff5919bcabe0502e49340f0713a6c36d27c6312470bcff5a9eb2b6d7c",
+    "computations/verification/verify_native_static_rounding_phase_family.py": "118bd59f39a7f5f62f86c80195ffda10f8d2078c029b6f4aa63d0ec461e25913",
+    "evidence/research/hilbert_fourteenth_wave_20261228/originals/fourteenth-wave/general/native_affine_symmetric_half_orbit_absolute_trace_deletion.md": "11d15c5f66f8a527871872c0b1158b01c7db33d36b626026b0bc4fbc6c9f466a",
+    "formalization/Bgs/AffineSymmetricHalfOrbitFinite.lean": "576a57cd16591fc109942da7405ba9318f827e84a0faf3746c68172618e61d71",
+    "formalization/Bgs/ApproximateAffineHalfSymmetryFinite.lean": "1752e027c7ee6e04595433d23d4292b5234621c67af36d5025436a1bd64abe2d",
+    "formalization/Bgs/NativeStaticRoundingPhaseFamilyFinite.lean": "5942ea772d360160284f0c3423fcfa3eabae43127883671a3811fa7cd7330b19",
+    "mathematics/fixed-map/native_affine_symmetric_half_orbit_absolute_trace_deletion.md": "c0bd69efa66caf9c6b68cd1642312de7739b106c2ecf5c63a78787196a7cacac",
+    "mathematics/fixed-map/native_approximate_affine_half_symmetry_sparse_failure_deletion.md": "c89188d8e1b68785418891f23876ab8b074bf8f522c23c6158691546e26f855e",
+    "mathematics/fixed-map/native_static_exterior_rounding_barrier_and_phase_family_rigidity.md": "cdd50404f953c484e6775fdf648c5d05bacf8223a5d0b39e97b586a9cfa224d8",
+    "mathematics/fixed-map/physical_affine_normalizer_partner_suppression_20261202.md": "1f87701c1872c050f04209ee4e4b7dc63266ceef94ef5760ad3be3abf4752c3b",
+    "mathematics/fixed-map/weighted_periodic_equidistribution.md": "fcd2a0e67ef02b74faf31d8712c89a81f13269eea6779c44ff06b7976475ed60",
+    "mathematics/spectral_research/proofs/research_continuation_2026_10_20/gaussian_cocycle_and_modulus.md": "96822adf0d1511b736a6a758395a647e3da5e7610e63850d32f63dd5834548bb",
+    "mathematics/spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md": "ec642c6527ba0de1a6cc916172962f7a16345872b36a7f7188cab0d61949d73f"
+  },
+  "union_head": "e60f44a98c91b13ffd63c2dd00d7b3986ef73bda"
+}

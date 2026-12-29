@@ -1,0 +1,99 @@
+Bgs.CollectiveChargeGapConstituents.class_indicator_resolution.{u_1} {J : Type u_1} [Fintype J] [DecidableEq J]
+  (a b : J) : (∑ k, if a = k ∧ b = k then 1 else 0) = if a = b then 1 else 0
+'Bgs.CollectiveChargeGapConstituents.class_indicator_resolution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CollectiveChargeGapConstituents.covariance_class_energy.{u_1, u_2} {I : Type u_1} {J : Type u_2} [Fintype I]
+  [Fintype J] [DecidableEq J] (c : I → J) (a : I → ℝ) :
+  (∑ i, ∑ j, if c i = c j then a i * a j else 0) = ∑ k, (∑ i, if c i = k then a i else 0) ^ 2
+'Bgs.CollectiveChargeGapConstituents.covariance_class_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveChargeGapConstituents.zero_class_energy.{u_1, u_2} {I : Type u_1} {J : Type u_2} [Fintype I] [Fintype J]
+  [DecidableEq J] (c : I → J) (a : I → ℝ) (h : (∑ i, ∑ j, if c i = c j then a i * a j else 0) = 0) (k : J) :
+  (∑ i, if c i = k then a i else 0) = 0
+'Bgs.CollectiveChargeGapConstituents.zero_class_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveChargeGapConstituents.class_charge_variance.{u_1, u_2} {I : Type u_1} {J : Type u_2} [Fintype I]
+  [Fintype J] [DecidableEq J] (c : I → J) (a : I → ℝ) (v : ℝ) (hv : 0 < v)
+  (h : (v * ∑ i, ∑ j, if c i = c j then a i * a j else 0) = 0) (k : J) : (∑ i, if c i = k then a i else 0) = 0
+'Bgs.CollectiveChargeGapConstituents.class_charge_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveChargeGapConstituents.charge_count_equivalence.{u_1, u_2} {I : Type u_1} {J : Type u_2} [Fintype I]
+  [Fintype J] [DecidableEq J] (out inc : I → J)
+  (h : ∀ (k : J), ∑ i, ((if out i = k then 1 else 0) - if inc i = k then 1 else 0) = 0) (k : J) :
+  {i | out i = k}.card = {i | inc i = k}.card
+'Bgs.CollectiveChargeGapConstituents.charge_count_equivalence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CollectiveChargeGapConstituents.cyclic_commutation_shift {n : ℕ} [NeZero n] (f : ZMod n → ZMod n)
+  (hf : ∀ (a : ZMod n), f (a + 1) = f a + 1) (a : ZMod n) : f a = f 0 + a
+'Bgs.CollectiveChargeGapConstituents.cyclic_commutation_shift' depends on axioms: [propext, Quot.sound]
+Bgs.CollectiveChargeGapConstituents.complex_seam_column_bound.{u_1} {I : Type u_1} [Fintype I] (a b : I → ℂ)
+  (ha : ∑ i, ‖a i‖ ^ 2 ≤ 1) (hb : ∑ i, ‖b i‖ ^ 2 ≤ 1) : ∑ i, ‖a i * b i‖ ≤ 1
+'Bgs.CollectiveChargeGapConstituents.complex_seam_column_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CollectiveChargeGapConstituents.bounded_trace.{u_1} {I : Type u_1} [Fintype I] (A : Matrix I I ℂ) (M : ℝ)
+  (h : ∀ (i : I), ‖A i i‖ ≤ M) : ‖A.trace‖ ≤ ↑(Fintype.card I) * M
+'Bgs.CollectiveChargeGapConstituents.bounded_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveChargeGapConstituents.degree_two_cycle_cap.{u_1} {R : Type u_1} [NormedRing R] [NormOneClass R]
+  (a : List R) (L : ℝ) (hL : 0 ≤ L) (h : ∀ x ∈ a, ‖x‖ ≤ L) : ‖a.prod‖ ≤ L ^ a.length
+'Bgs.CollectiveChargeGapConstituents.degree_two_cycle_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveChargeGapConstituents.fewer_cycle_suppression (L : ℝ) (hL : 1 ≤ L) (c q : ℕ) (hc : c < q) :
+  L ^ c / L ^ q ≤ 1 / L
+'Bgs.CollectiveChargeGapConstituents.fewer_cycle_suppression' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveChargeGapConstituents.expectation_difference.{u_1} {E : Type u_1} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] (A : E →L[ℂ] E) (x y : E) (hx : ‖x‖ = 1) (hy : ‖y‖ = 1) :
+  ‖inner ℂ x (A x) - inner ℂ y (A y)‖ ≤ 2 * ‖A‖ * ‖x - y‖
+'Bgs.CollectiveChargeGapConstituents.expectation_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveChargeGapConstituents.two_step_even_decay.{u_1} {R : Type u_1} [NormedRing R] [NormOneClass R] (T : R)
+  (ρ : ℝ) (_hρ : 0 ≤ ρ) (h : ‖T * T‖ ≤ ρ) (k : ℕ) : ‖T ^ (2 * k)‖ ≤ ρ ^ k
+'Bgs.CollectiveChargeGapConstituents.two_step_even_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveChargeGapConstituents.two_step_odd_decay.{u_1} {R : Type u_1} [NormedRing R] [NormOneClass R] (T : R)
+  (ρ : ℝ) (hρ : 0 ≤ ρ) (ht : ‖T‖ ≤ 1) (h : ‖T * T‖ ≤ ρ) (k : ℕ) : ‖T ^ (2 * k + 1)‖ ≤ ρ ^ k
+'Bgs.CollectiveChargeGapConstituents.two_step_odd_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveChargeGapConstituents.contraction_power_exp (δ : ℝ) (_hδ : 0 ≤ δ) (h1 : δ ≤ 1) (k : ℕ) :
+  (1 - δ) ^ k ≤ Real.exp (-↑k * δ)
+'Bgs.CollectiveChargeGapConstituents.contraction_power_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveChargeGapConstituents.paired_gap_exp.{u_1} {R : Type u_1} [NormedRing R] [NormOneClass R] (T : R) (δ : ℝ)
+  (hδ : 0 ≤ δ) (h1 : δ ≤ 1) (ht : ‖T‖ ≤ 1) (h : ‖T * T‖ ≤ 1 - δ) (k : ℕ) : ‖T ^ (2 * k + 1)‖ ≤ Real.exp (-↑k * δ)
+'Bgs.CollectiveChargeGapConstituents.paired_gap_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveChargeGapConstituents.abs_overlap_energy.{u_1, u_2} {I : Type u_1} {J : Type u_2} [Fintype I] [Fintype J]
+  (a : I → ℝ) (b : J → ℝ) (p : I → J → ℝ) (hp : ∀ (i : I) (j : J), 0 ≤ p i j) :
+  ∑ i, ∑ j, p i j * (|a i| - |b j|) ^ 2 ≤ ∑ i, ∑ j, p i j * (a i - b j) ^ 2
+'Bgs.CollectiveChargeGapConstituents.abs_overlap_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveChargeGapConstituents.weighted_energy_row.{u_1, u_2} {I : Type u_1} {J : Type u_2} [Fintype I] [Fintype J]
+  (a : I → ℝ) (p : I → J → ℝ) (hp : ∀ (i : I), ∑ j, p i j = 1) : ∑ i, ∑ j, p i j * a i ^ 2 = ∑ i, a i ^ 2
+'Bgs.CollectiveChargeGapConstituents.weighted_energy_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveChargeGapConstituents.weighted_energy_column.{u_1, u_2} {I : Type u_1} {J : Type u_2} [Fintype I]
+  [Fintype J] (b : J → ℝ) (p : I → J → ℝ) (hp : ∀ (j : J), ∑ i, p i j = 1) : ∑ i, ∑ j, p i j * b j ^ 2 = ∑ j, b j ^ 2
+'Bgs.CollectiveChargeGapConstituents.weighted_energy_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CollectiveChargeGapConstituents.real_overlap_energy_identity.{u_1, u_2} {I : Type u_1} {J : Type u_2} [Fintype I]
+  [Fintype J] (a : I → ℝ) (b : J → ℝ) (p : I → J → ℝ) (hr : ∀ (i : I), ∑ j, p i j = 1)
+  (hc : ∀ (j : J), ∑ i, p i j = 1) :
+  ∑ i, ∑ j, p i j * (a i - b j) ^ 2 = ∑ i, a i ^ 2 + ∑ j, b j ^ 2 - 2 * ∑ i, ∑ j, p i j * a i * b j
+'Bgs.CollectiveChargeGapConstituents.real_overlap_energy_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CollectiveChargeGapConstituents.independent_coordinate_witness.{u_1, u_2} {I : Type u_1} {J : Type u_2} [Fintype I]
+  (v : I → J → ℂ) (w : I → J) [DecidableEq I] (h : ∀ (i j : I), v i (w j) = if i = j then 1 else 0) :
+  LinearIndependent ℂ v
+'Bgs.CollectiveChargeGapConstituents.independent_coordinate_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CollectiveChargeGapConstituents.permutation_label_injective.{u_1, u_2} {I : Type u_1} {K : Type u_2} (label : I → K)
+  (h : Function.Injective label) : Function.Injective fun p => label ∘ ⇑p
+'Bgs.CollectiveChargeGapConstituents.permutation_label_injective' depends on axioms: [Quot.sound]
+Bgs.CollectiveChargeGapConstituents.distinct_label_permutation_independence.{u_1, u_2} {I : Type u_1} {K : Type u_2}
+  [Fintype I] [DecidableEq I] [DecidableEq K] (label : I → K) (h : Function.Injective label) :
+  LinearIndependent ℂ fun p x => if x = label ∘ ⇑p then 1 else 0
+'Bgs.CollectiveChargeGapConstituents.distinct_label_permutation_independence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CollectiveChargeGapConstituents.permutation_matrix_independence.{u_1, u_2} {I : Type u_1} {K : Type u_2} [Fintype I]
+  [DecidableEq I] [DecidableEq K] (label : I → K) (h : Function.Injective label) :
+  LinearIndependent ℂ fun p xy => if xy.1 = xy.2 ∘ ⇑p then 1 else 0
+'Bgs.CollectiveChargeGapConstituents.permutation_matrix_independence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CollectiveChargeGapConstituents.charge_fibre_card (k n : ℕ) [NeZero n] (a : Fin k → ZMod n) :
+  Fintype.card { x // ∑ i, a i * x i.castSucc + x (Fin.last k) = 0 } = n ^ k
+'Bgs.CollectiveChargeGapConstituents.charge_fibre_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0

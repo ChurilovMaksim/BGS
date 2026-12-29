@@ -1,0 +1,126 @@
+Bgs.SparseGraphActivityConstituents.weighted_fibre_probability.{u_1, u_2, u_3} {X : Type u_1} {C : Type u_2} [Fintype X]
+  [Fintype C] {Y : Type u_3} [DecidableEq Y] (L : X → Y) (t : Y) (w : X → ℂ) (e : C → X → ℂ) (q : ℂ)
+  (h : ∀ (x : X), q * ∑ c, e c x = if L x = t then 1 else 0) :
+  (∑ x, if L x = t then w x else 0) = q * ∑ c, ∑ x, w x * e c x
+'Bgs.SparseGraphActivityConstituents.weighted_fibre_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.SparseGraphActivityConstituents.background_probability.{u_2} {C : Type u_2} [Fintype C] (v : C → ℝ) (c₀ : C)
+  (q p : ℝ) (hq : 0 ≤ q) (hv : ∀ (c : C), 0 ≤ v c) (h₀ : v c₀ = 1) (h : p = q * ∑ c, v c) : q ≤ p
+'Bgs.SparseGraphActivityConstituents.background_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SparseGraphActivityConstituents.normalized_fourier_budget.{u_2, u_3} {C : Type u_2} [Fintype C] {V : Type u_3}
+  [NormedAddCommGroup V] [NormedSpace ℂ V] (e : C → V) (w : C → ℂ) (B p : ℝ) (hp : 0 < p) (hB : 0 ≤ B)
+  (he : ∀ (i : C), ‖e i‖ ≤ B) (hw : ∑ i, ‖w i‖ ≤ 1) : ‖(↑p)⁻¹ • ∑ i, w i • e i‖ ≤ B / p
+'Bgs.SparseGraphActivityConstituents.normalized_fourier_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.SparseGraphActivityConstituents.weighted_dual_product.{u_3} {I : Type u_3} [Fintype I] [DecidableEq I]
+  (charged : I → Bool) (eps : I → ℝ) (v : I → ℂ) (_h₀ : ∀ (i : I), 0 ≤ eps i) (_h₁ : ∀ (i : I), eps i ≤ 1)
+  (h : ∀ (i : I), ‖v i‖ ≤ if charged i = true then 1 - eps i else 1) :
+  ‖∏ i, v i‖ ≤ Real.exp (-∑ i, if charged i = true then eps i else 0)
+'Bgs.SparseGraphActivityConstituents.weighted_dual_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SparseGraphActivityConstituents.relative_fourier_error.{u_2} {C : Type u_2} [Fintype C] [DecidableEq C] (v : C → ℂ)
+  (c₀ : C) (h₀ : v c₀ = 1) (B : ℝ) (h : ∀ (c : C), c ≠ c₀ → ‖v c‖ ≤ B) : ‖∑ c, v c - 1‖ ≤ ↑(Fintype.card C - 1) * B
+'Bgs.SparseGraphActivityConstituents.relative_fourier_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SparseGraphActivityConstituents.endpointEmbed_injective.{u_1} {I : Type u_1} (χ : Equiv.Perm I) :
+  Function.Injective (Bgs.SparseGraphActivityConstituents.endpointEmbed χ)
+'Bgs.SparseGraphActivityConstituents.endpointEmbed_injective' depends on axioms: [Quot.sound]
+Bgs.SparseGraphActivityConstituents.endpoint_graph_factorization.{u_1} {I : Type u_1} (U V : Matrix I I ℂ)
+  (χ ψ : Equiv.Perm I) (x y : I × I × I) :
+  (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) U V)
+          (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) U V)).submatrix
+      (Bgs.SparseGraphActivityConstituents.endpointEmbed ψ) (Bgs.SparseGraphActivityConstituents.endpointEmbed χ) x y =
+    Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (fun i j => U i j * U (ψ i) (χ j))
+      (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) V V) x y
+'Bgs.SparseGraphActivityConstituents.endpoint_graph_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.SparseGraphActivityConstituents.endpoint_masked_factorization.{u_1} {I : Type u_1} (U V : Matrix I I ℂ)
+  (χ ψ : Equiv.Perm I) (e f : I × I × I → ℂ) (x y : I × I × I) :
+  e x *
+        (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) U V)
+              (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) U V)).submatrix
+          (Bgs.SparseGraphActivityConstituents.endpointEmbed ψ) (Bgs.SparseGraphActivityConstituents.endpointEmbed χ) x
+          y *
+      f y =
+    e x *
+        Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (fun i j => U i j * U (ψ i) (χ j))
+          (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) V V) x y *
+      f y
+'Bgs.SparseGraphActivityConstituents.endpoint_masked_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.SparseGraphActivityConstituents.relative_endpoint.{u_1} {I : Type u_1} (χ ψ : Equiv.Perm I) (x : I) :
+  ((Equiv.symm χ).trans ψ) (χ x) = ψ x
+'Bgs.SparseGraphActivityConstituents.relative_endpoint' depends on axioms: [propext, Quot.sound]
+Bgs.SparseGraphActivityConstituents.free_leg_squared_mass.{u_1} {I : Type u_1} [Fintype I] (a b : I → ℂ) :
+  ∑ i, ∑ j, ‖a i * b j‖ ^ 2 = (∑ i, ‖a i‖ ^ 2) * ∑ j, ‖b j‖ ^ 2
+'Bgs.SparseGraphActivityConstituents.free_leg_squared_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SparseGraphActivityConstituents.event_complement_product.{u_1, u_3} {I : Type u_1} {R : Type u_3} [DecidableEq I]
+  [CommRing R] (s : Finset I) (e : I → Bool) :
+  ∏ i ∈ s, (1 - if e i = true then 1 else 0) = if ∀ i ∈ s, e i = false then 1 else 0
+'Bgs.SparseGraphActivityConstituents.event_complement_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.SparseGraphActivityConstituents.augmented_signed_ie.{u_1, u_2, u_3} {I : Type u_1} {X : Type u_2} {R : Type u_3}
+  [DecidableEq I] [CommRing R] [Fintype X] (s : Finset I) (e : I → X → Bool) (w : X → R) :
+  (∑ x, if ∀ i ∈ s, e i x = false then w x else 0) =
+    ∑ x, w x * ∑ t ∈ s.powerset, (-1) ^ t.card * ∏ i ∈ t, if e i x = true then 1 else 0
+'Bgs.SparseGraphActivityConstituents.augmented_signed_ie' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SparseGraphActivityConstituents.permutation_offset_sum.{u_1, u_4} {I : Type u_1} [Fintype I] {G : Type u_4}
+  [AddCommGroup G] (π : Equiv.Perm I) (x : I → G) : ∑ i, (x (π i) - x i) = 0
+'Bgs.SparseGraphActivityConstituents.permutation_offset_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SparseGraphActivityConstituents.offset_unit_coefficient.{u_1} {I : Type u_1} [DecidableEq I] (π : Equiv.Perm I)
+  (i j : I) (hij : i ≠ j) (hi : π i ≠ i) (hj : π j ≠ j) :
+  ∃ k,
+    Bgs.SparseGraphActivityConstituents.offsetCoeff π i j k = 1 ∨
+      Bgs.SparseGraphActivityConstituents.offsetCoeff π i j k = -1 ∨
+        Bgs.SparseGraphActivityConstituents.offsetCoeff π i j k = 2 ∨
+          Bgs.SparseGraphActivityConstituents.offsetCoeff π i j k = -2
+'Bgs.SparseGraphActivityConstituents.offset_unit_coefficient' depends on axioms: [propext, Quot.sound]
+Bgs.SparseGraphActivityConstituents.offset_linear_form.{u_1, u_4} {I : Type u_1} [DecidableEq I] [Fintype I]
+  {S : Type u_4} [CommRing S] (π : Equiv.Perm I) (i j : I) (x : I → S) :
+  ∑ k, ↑(Bgs.SparseGraphActivityConstituents.offsetCoeff π i j k) * x k = x (π i) - x i - x (π j) + x j
+'Bgs.SparseGraphActivityConstituents.offset_linear_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SparseGraphActivityConstituents.unit_affine_completion.{u_4} {S : Type u_4} [CommRing S] (u : Sˣ) (b t : S) :
+  ∃! z, ↑u * z + b = t
+'Bgs.SparseGraphActivityConstituents.unit_affine_completion' depends on axioms: [propext]
+Bgs.SparseGraphActivityConstituents.offset_unit_mod_odd.{u_1} {I : Type u_1} [DecidableEq I] (n : ℕ) (hn : Odd n)
+  (π : Equiv.Perm I) (i j : I) (hij : i ≠ j) (hi : π i ≠ i) (hj : π j ≠ j) :
+  ∃ k, IsUnit ↑(Bgs.SparseGraphActivityConstituents.offsetCoeff π i j k)
+'Bgs.SparseGraphActivityConstituents.offset_unit_mod_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SparseGraphActivityConstituents.activity_power.{u_1} {R : Type u_1} [Ring R] (A B : R) (d : ℕ) :
+  Bgs.SparseGraphActivityConstituents.activitySum A B d = (A + B) ^ d
+'Bgs.SparseGraphActivityConstituents.activity_power' depends on axioms: [propext]
+Bgs.SparseGraphActivityConstituents.zero_activity_coeff.{u_1} {R : Type u_1} [Ring R] (A B : R) (d : ℕ) :
+  Bgs.SparseGraphActivityConstituents.activityCoeff A B d 0 = A ^ d
+'Bgs.SparseGraphActivityConstituents.zero_activity_coeff' depends on axioms: [propext]
+Bgs.SparseGraphActivityConstituents.activity_coeff_above_degree.{u_1} {R : Type u_1} [Ring R] (A B : R) (d a : ℕ)
+  (h : d < a) : Bgs.SparseGraphActivityConstituents.activityCoeff A B d a = 0
+'Bgs.SparseGraphActivityConstituents.activity_coeff_above_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.SparseGraphActivityConstituents.active_nonzero_subtraction.{u_1} {R : Type u_1} [Ring R] (A B : R) (d : ℕ) :
+  Bgs.SparseGraphActivityConstituents.activitySum A B d - Bgs.SparseGraphActivityConstituents.activityCoeff A B d 0 =
+    (A + B) ^ d - A ^ d
+'Bgs.SparseGraphActivityConstituents.active_nonzero_subtraction' depends on axioms: [propext]
+Bgs.SparseGraphActivityConstituents.active_complex_attenuation (z : ℂ) (h : ‖z‖ ≤ 1) (k : ℕ) (hk : 1 ≤ k) :
+  ‖z ^ k‖ ≤ ‖z‖
+'Bgs.SparseGraphActivityConstituents.active_complex_attenuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.SparseGraphActivityConstituents.activity_coeff_sum.{u_1} {R : Type u_1} [Ring R] (A B : R) (d : ℕ) :
+  ∑ a ∈ Finset.range (d + 1), Bgs.SparseGraphActivityConstituents.activityCoeff A B d a = (A + B) ^ d
+'Bgs.SparseGraphActivityConstituents.activity_coeff_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.SparseGraphActivityConstituents.activity_coeff_scale.{u_1, u_2} {R : Type u_1} [Ring R] {S : Type u_2}
+  [CommSemiring S] [Algebra S R] (A B : R) (z : S) (d a : ℕ) :
+  Bgs.SparseGraphActivityConstituents.activityCoeff A (z • B) d a =
+    z ^ a • Bgs.SparseGraphActivityConstituents.activityCoeff A B d a
+'Bgs.SparseGraphActivityConstituents.activity_coeff_scale' depends on axioms: [propext, Quot.sound]
+Bgs.SparseGraphActivityConstituents.activity_polynomial_eval.{u_1, u_2} {R : Type u_1} [Ring R] {S : Type u_2}
+  [CommSemiring S] [Algebra S R] (A B : R) (z : S) (d : ℕ) :
+  ∑ a ∈ Finset.range (d + 1), z ^ a • Bgs.SparseGraphActivityConstituents.activityCoeff A B d a = (A + z • B) ^ d
+'Bgs.SparseGraphActivityConstituents.activity_polynomial_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_EXIT=0

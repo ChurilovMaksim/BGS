@@ -19,7 +19,12 @@ from collections import Counter
 from itertools import product
 from math import gcd
 import warnings
+import os
 
+# SymPy factor_list sorts modular coefficients; FLINT nmod values do not
+# define an ordering. Keep the independent exact regression on the Python
+# ground domain, even when the Arb verifiers require python-flint in CI.
+os.environ["SYMPY_GROUND_TYPES"] = "python"
 import sympy as sp
 from sympy.polys.domains import ZZ
 from sympy.polys.galoistools import gf_irreducible

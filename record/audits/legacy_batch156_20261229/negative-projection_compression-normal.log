@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle51/negative.py", line 25, in <module>
+    a=F(9,25);ck(a*a==a)
+              ^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle51/negative.py", line 5, in ck
+    if not x:raise ArithmeticError(sys.argv[1]+' rejected')
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: projection_compression rejected

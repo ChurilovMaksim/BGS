@@ -18,7 +18,7 @@ The subsequent December work develops the native Heisenberg-time return, signed 
 | refuted | 1 | Shown false as stated |
 | **total** | **2046** | |
 
-1035 non-open claims link Lean 4 files, out of 1025 modules in `formalization/Bgs`. This is a count of links, not compiled theorems or fully formalized claims. Read [the formalization scope](formalization/README.md) and exact build receipts before inferring what was checked.
+1035 non-open claims link Lean 4 files, out of 1030 modules in `formalization/Bgs`. This is a count of links, not compiled theorems or fully formalized claims. Read [the formalization scope](formalization/README.md) and exact build receipts before inferring what was checked.
 
 ## Headline results
 

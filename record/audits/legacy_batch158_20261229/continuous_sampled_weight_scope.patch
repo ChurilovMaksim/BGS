@@ -1,0 +1,102 @@
+--- a/mathematics/fixed-map/native_rms_canonical_transfer_and_bare_cubic_window.md
++++ b/mathematics/fixed-map/native_rms_canonical_transfer_and_bare_cubic_window.md
+@@ -11,7 +11,7 @@
+ \[
+                           \sum_{j=0}^{N-1}s_j^3\le C_3 N.     \tag{1}
+ \]
+-For the actual canonical clock weight w (or any fixed bounded weight compactly supported in (0,∞) with w and xw having distributional second derivatives of finite total variation), let V_N(θ)=N^-2∑_m w(m/N)|∑_i e^{imθ_i}|². Then the following deterministic estimate, without a maximum displacement or perturbed crowding assumption, holds:
++For the actual canonical clock weight w (or any fixed continuous weight compactly supported in (0,∞), sampled pointwise in its continuous representative, with w and xw having distributional second derivatives of finite total variation), let V_N(θ)=N^-2∑_m w(m/N)|∑_i e^{imθ_i}|². Then the following deterministic estimate, without a maximum displacement or perturbed crowding assumption, holds:
+ \[
+  \boxed{\quad |V_N(\theta+\Delta)-V_N(\theta)|
+                  \le C_{C_3,w}(\sqrt e+e).\quad}             \tag{2}
+@@ -27,6 +27,14 @@
+ In particular the actual bare non-CUE limit persists uniformly for |t|=o(N^-5/3), a polynomial super-Planck kick-phase regime. The broader fixed literal τ=10^-80 remains outside this vanishing-coupling window, asymptotically. This proof sharpens only the good/bad matching argument of the preceding independently reviewed theorem and does not change that archived source.
+ 
+ ## 1. Exact kernel bounds and good-good pairs
++
++Here and below, samples of each weight are taken from its continuous representative. For (g=w) or (g(x)=xw(x)), write (mu_g=D^2 g) for its finite distributional second-derivative measure and (h=N^{-1}). For the continuous representative,
++[
++g((m+1)h)-2g(mh)+g((m-1)h)
++=int_{mathbb R}(h-|mh-t|)_+,dmu_g(t).
++]
++Since (sum_{minmathbb Z}(h-|mh-t|)_+=h) pointwise, the sum of the absolute sampled second differences is at most (h|mu_g|_{
++m TV}). This justifies the summation by parts; distributional regularity alone does not constrain arbitrary changes of point values on the sampling grid.
+ 
+ Define F_N(φ)=∑_m w(m/N)e^{imφ}; its exact weighted pair score is V_N=N^-2∑_{i,j}F_N(θ_i−θ_j). Twice summation by parts for the sampled compact weight w and the weight xw (triangle convolution of their distributional second derivatives), combined with trivial absolute bounds, yields
+ \[
+--- a/mathematics/fixed-map/sharp_linear_factorial_and_canonical_transport_rates.md
++++ b/mathematics/fixed-map/sharp_linear_factorial_and_canonical_transport_rates.md
+@@ -10,7 +10,7 @@
+     s>1,\quad p\ge (2s-1)/(s-1),\quad\sum c_j^p\le C_p N,
+        \qquad\text{or }s=1\text{ with uniform source bin cap},               \tag{1}
+ \]
+-with a cap also admissible for every s>1. Here the clock weight w is the literal compact canonical test, or a fixed bounded weight compactly supported in (0,∞) whose distributional second derivatives of w and xw are finite measures. The threshold is sharp for the literal w: in every failing finite-p regime e→0 and bounded source p moment do not imply canonical stability. The linear rate is optimal for the literal w even for uniformly bounded, simple source spectra. In particular at s=2 the source cubic theorem's earlier O(√e+e) bound sharpens to O(e).
++with a cap also admissible for every s>1. Here the clock weight w is the literal compact canonical test, or a fixed continuous weight compactly supported in (0,∞), sampled pointwise in its continuous representative, whose distributional second derivatives of w and xw are finite measures. The threshold is sharp for the literal w: in every failing finite-p regime e→0 and bounded source p moment do not imply canonical stability. The linear rate is optimal for the literal w even for uniformly bounded, simple source spectra. In particular at s=2 the source cubic theorem's earlier O(√e+e) bound sharpens to O(e).
+ None of these general thresholds establishes source crowding or transport estimates for the actual fixed-coupling native spectrum.
+ 
+ ## 1. Sharp linear rate for the local factorial hierarchy
+@@ -49,6 +49,14 @@
+ **Rate sharpness.** Along N divisible by k put k DISTINCT points at offsets 0,1/[2(k−1)],…,1/2 inside each of N/k disjoint unfolded blocks of length k (origins 0,k,2k,…). Every unit interval intersects at most one such cluster, since the following block starts at least k−1/2>1 from the last point. For I=[0,1), the kth falling-factorial contribution of one cluster is k! on a set of common origins of length 1/2 and zero otherwise. Move the last point of every cluster by a small positive unfolded distance \(\epsilon\in(0,1/4)\) forward, matching all other labels unchanged. Clusters remain simple, no interval crosses between clusters, and the length of origins containing all k points decreases by ε. Thus the exact normalized local factorial moment changes by −(k−1)! ε. The matched transport norm is e=ε/k^{1/s}. For any ε_N→0 this gives a nonzero constant times e, under a fixed uniform source unit-bin cap; no uniform o(e) replacement of (4) is possible even for this strong source condition. This is a sharp rate assertion for the stated local test class (it need not be sharp for every individual test).
+ 
+ ## 2. Global canonical pair trace kernel under general L^s transport
++
++Here and below, samples of each weight are taken from its continuous representative. For (g=w) or (g(x)=xw(x)), write (mu_g=D^2 g) for its finite distributional second-derivative measure and (h=N^{-1}). For the continuous representative,
++[
++g((m+1)h)-2g(mh)+g((m-1)h)
++=int_{mathbb R}(h-|mh-t|)_+,dmu_g(t).
++]
++Since (sum_{minmathbb Z}(h-|mh-t|)_+=h) pointwise, the sum of the absolute sampled second differences is at most (h|mu_g|_{
++m TV}). This justifies the summation by parts; distributional regularity alone does not constrain arbitrary changes of point values on the sampling grid.
+ 
+ For the circle angles θ_i=2πx_i/N and actual unfolded displacements δ_i (x_i' = x_i+δ_i modulo N), the exact weighted pair scalar, including diagonal terms, is
+ \[
+--- a/manuscript/unified_sections/fixed_map_frontier.tex
++++ b/manuscript/unified_sections/fixed_map_frontier.tex
+@@ -115076,7 +115076,7 @@
+ 
+ \textbf{Registry:} BGS-TRACE-1977. Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
+ 
+-\textbf{Theorem (general deterministic transport, sharp exponent).} For any matched pair of N-point spectra on the circle, allowing all multiplicities, write the first spectrum angles \ensuremath{\theta}\_i and the second \ensuremath{\theta}\_i+\ensuremath{\Delta}\_i, with any real lifts of matched displacements, and \[e=N\left(N^{-1}\sum_i\Delta_i^2\right)^{1/2}.\] Partition the angular circle into N equal half-open bins (one unfolded unit), and let s\_j be the original counts, j\ensuremath{\in}Z/N. Suppose the \textbf{cubic} count moment is bounded: \[\sum_{j=0}^{N-1}s_j^3\le C_3 N.     \tag{1}\] For the actual canonical clock weight w (or any fixed bounded weight compactly supported in (0,\ensuremath{\infty}) with w and xw having distributional second derivatives of finite total variation), let V\_N(\ensuremath{\theta})=N\^{}-2\ensuremath{\sum}\_m w(m/N)\textbar\ensuremath{\sum}\_i e\^{}\{im\ensuremath{\theta}\_i\}\textbar\ensuremath{{}^2}. Then the following deterministic estimate, without a maximum displacement or perturbed crowding assumption, holds: \[\boxed{\quad |V_N(\theta+\Delta)-V_N(\theta)|
++\textbf{Theorem (general deterministic transport, sharp exponent).} For any matched pair of N-point spectra on the circle, allowing all multiplicities, write the first spectrum angles \ensuremath{\theta}\_i and the second \ensuremath{\theta}\_i+\ensuremath{\Delta}\_i, with any real lifts of matched displacements, and \[e=N\left(N^{-1}\sum_i\Delta_i^2\right)^{1/2}.\] Partition the angular circle into N equal half-open bins (one unfolded unit), and let s\_j be the original counts, j\ensuremath{\in}Z/N. Suppose the \textbf{cubic} count moment is bounded: \[\sum_{j=0}^{N-1}s_j^3\le C_3 N.     \tag{1}\] For the actual canonical clock weight w (or any fixed continuous weight compactly supported in (0,\ensuremath{\infty}), sampled pointwise in its continuous representative, with w and xw having distributional second derivatives of finite total variation), let V\_N(\ensuremath{\theta})=N\^{}-2\ensuremath{\sum}\_m w(m/N)\textbar\ensuremath{\sum}\_i e\^{}\{im\ensuremath{\theta}\_i\}\textbar\ensuremath{{}^2}. Then the following deterministic estimate, without a maximum displacement or perturbed crowding assumption, holds: \[\boxed{\quad |V_N(\theta+\Delta)-V_N(\theta)|
+                  \le C_{C_3,w}(\sqrt e+e).\quad}             \tag{2}\] Thus RMS angular displacement o(1/N) alone transfers the canonical squared trace value when the original spectrum obeys (1). The exponent 3 is \textbf{sharp as a source local count-moment assumption}: for every fixed 1\ensuremath{\le}p\textless3 there are matched spectra with \ensuremath{\sum}s\_j\^{}p=O(N) and e\ensuremath{\to}0, yet actual canonical limits 0 and 8/3 for the literal w. The counterexamples can have simple spectra. This is a general finite matched-spectrum theorem, unlike merely weak point-process transfer; its assumption (1) is not established for the literal fixed-coupling native spectrum.
+ 
+ \textbf{Actual application:} the exact bare N=41\^{}n comb satisfies (1). The independently reviewed arithmetic long-averaging and simultaneous matched RMS bound in \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_bare_super_planck_canonical_stability.md}{native bare super planck canonical stability} §§1--2 then yields \[\boxed{\quad \sup_{|t|\le a_N/N^2}
+@@ -115084,6 +115084,14 @@
+                   \qquad(a_N=o(N^{1/3})).\quad}              \tag{3}\] In particular the actual bare non-CUE limit persists uniformly for \textbar t\textbar=o(N\^{}-5/3), a polynomial super-Planck kick-phase regime. The broader fixed literal \ensuremath{\tau}=10\^{}-80 remains outside this vanishing-coupling window, asymptotically. This proof sharpens only the good/bad matching argument of the preceding independently reviewed theorem and does not change that archived source.
+ 
+ \subsection{1. Exact kernel bounds and good-good pairs}\label{bgs-1977-0-exact-kernel-bounds-and-good-good-pairs}
++
++Here and below, samples of each weight are taken from its continuous representative. For (g=w) or (g(x)=xw(x)), write (mu_g=D^2g) for its finite distributional second-derivative measure and (h=N^{-1}). For the continuous representative,
++[
++g((m+1)h)-2g(mh)+g((m-1)h)
++=int_{mathbb R}(h-|mh-t|)_+,dmu_g(t).
++]
++Since (sum_{minmathbb Z}(h-|mh-t|)_+=h) pointwise, the sum of the absolute sampled second differences is at most (h|mu_g|_{
++m TV}). Distributional regularity alone does not constrain arbitrary changes of point values on the sampling grid.
+ 
+ Define F\_N(\ensuremath{\phi})=\ensuremath{\sum}\_m w(m/N)e\^{}\{im\ensuremath{\phi}\}; its exact weighted pair score is V\_N=N\^{}-2\ensuremath{\sum}\_\{i,j\}F\_N(\ensuremath{\theta}\_i\ensuremath{-}\ensuremath{\theta}\_j). Twice summation by parts for the sampled compact weight w and the weight xw (triangle convolution of their distributional second derivatives), combined with trivial absolute bounds, yields \[|F_N(\phi)|\le \frac{C_w N}{1+(N\operatorname{dist}(\phi,2\pi\mathbb Z))^2},
+  \quad
+@@ -115560,7 +115568,7 @@
+ \textbf{Registry:} BGS-TRACE-1984. Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
+ 
+ \textbf{Companion with general linear rate and a separate global Fourier test.} Retain the general matched unfolded N-circle framework of \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/sharp_local_factorial_moment_transport_hierarchy.md}{sharp local factorial moment transport hierarchy} (independently reviewed exact SHA\nolinkurl{5ca070287438c270f21240e2d68187d0ebe6f6ec5245900dfe0493611717fe42}). For fixed finite real s\ensuremath{\ge}1 put e=e\_s=(N\^{}-1\ensuremath{\sum}\textbar \ensuremath{\delta}\_i\textbar\^{}s)\^{}\{1/s\}, with real lifted unfolded displacements, and suppose 0\ensuremath{\le}e\ensuremath{\le}1. Let c\_j count ORIGINAL points in unit half-open bins. Then: * For fixed k\ensuremath{\ge}2, under the exact sharp count hypotheses of the local theorem (finite p with k\textless s+1 and p(s+1\ensuremath{-}k)\ensuremath{\ge}k(s\ensuremath{-}1)+1; or a uniform source cap with k\ensuremath{\le}s+1), the difference of each fixed compact common-origin local kth factorial test is \textbf{O(e)}. This linear rate is optimal even for simple spectra with a uniform bin cap, in the fixed interval factorial test class. * The global weighted canonical squared trace (not merely compact local moments) is also O(e)-stable under precisely the \textbf{sharp pair threshold} \[s>1,\quad p\ge (2s-1)/(s-1),\quad\sum c_j^p\le C_p N,
+-       \qquad\text{or }s=1\text{ with uniform source bin cap},               \tag{1}\] with a cap also admissible for every s\textgreater1. Here the clock weight w is the literal compact canonical test, or a fixed bounded weight compactly supported in (0,\ensuremath{\infty}) whose distributional second derivatives of w and xw are finite measures. The threshold is sharp for the literal w: in every failing finite-p regime e\ensuremath{\to}0 and bounded source p moment do not imply canonical stability. The linear rate is optimal for the literal w even for uniformly bounded, simple source spectra. In particular at s=2 the source cubic theorem's earlier O(\ensuremath{\surd}e+e) bound sharpens to O(e). None of these general thresholds establishes source crowding or transport estimates for the actual fixed-coupling native spectrum.
++       \qquad\text{or }s=1\text{ with uniform source bin cap},               \tag{1}\] with a cap also admissible for every s\textgreater1. Here the clock weight w is the literal compact canonical test, or a fixed continuous weight compactly supported in (0,\ensuremath{\infty}), sampled pointwise in its continuous representative, whose distributional second derivatives of w and xw are finite measures. The threshold is sharp for the literal w: in every failing finite-p regime e\ensuremath{\to}0 and bounded source p moment do not imply canonical stability. The linear rate is optimal for the literal w even for uniformly bounded, simple source spectra. In particular at s=2 the source cubic theorem's earlier O(\ensuremath{\surd}e+e) bound sharpens to O(e). None of these general thresholds establishes source crowding or transport estimates for the actual fixed-coupling native spectrum.
+ 
+ \subsection{1. Sharp linear rate for the local factorial hierarchy}\label{bgs-1984-0-sharp-linear-rate-for-the-local-factorial-hierarchy}
+ 
+@@ -115582,6 +115590,14 @@
+ \textbf{Rate sharpness.} Along N divisible by k put k DISTINCT points at offsets 0,1/{[}2(k\ensuremath{-}1){]},\ldots,1/2 inside each of N/k disjoint unfolded blocks of length k (origins 0,k,2k,\ldots). Every unit interval intersects at most one such cluster, since the following block starts at least k\ensuremath{-}1/2\textgreater1 from the last point. For I={[}0,1), the kth falling-factorial contribution of one cluster is k! on a set of common origins of length 1/2 and zero otherwise. Move the last point of every cluster by a small positive unfolded distance \(\epsilon\in(0,1/4)\) forward, matching all other labels unchanged. Clusters remain simple, no interval crosses between clusters, and the length of origins containing all k points decreases by \ensuremath{\varepsilon}. Thus the exact normalized local factorial moment changes by \ensuremath{-}(k\ensuremath{-}1)! \ensuremath{\varepsilon}. The matched transport norm is e=\ensuremath{\varepsilon}/k\^{}\{1/s\}. For any \ensuremath{\varepsilon}\_N\ensuremath{\to}0 this gives a nonzero constant times e, under a fixed uniform source unit-bin cap; no uniform o(e) replacement of (4) is possible even for this strong source condition. This is a sharp rate assertion for the stated local test class (it need not be sharp for every individual test).
+ 
+ \subsection{2. Global canonical pair trace kernel under general L\^{}s transport}\label{bgs-1984-0-global-canonical-pair-trace-kernel-under-general-ls-transport}
++
++Here and below, samples of each weight are taken from its continuous representative. For (g=w) or (g(x)=xw(x)), write (mu_g=D^2g) for its finite distributional second-derivative measure and (h=N^{-1}). For the continuous representative,
++[
++g((m+1)h)-2g(mh)+g((m-1)h)
++=int_{mathbb R}(h-|mh-t|)_+,dmu_g(t).
++]
++Since (sum_{minmathbb Z}(h-|mh-t|)_+=h) pointwise, the sum of the absolute sampled second differences is at most (h|mu_g|_{
++m TV}). Distributional regularity alone does not constrain arbitrary changes of point values on the sampling grid.
+ 
+ For the circle angles \ensuremath{\theta}\_i=2\ensuremath{\pi}x\_i/N and actual unfolded displacements \ensuremath{\delta}\_i (x\_i' = x\_i+\ensuremath{\delta}\_i modulo N), the exact weighted pair scalar, including diagonal terms, is \[V_N(x)=N^{-2}\sum_{i,j}F_N(\theta_i-\theta_j),\qquad
+  F_N(\phi)=\sum_{m\ge1} w(m/N)e^{im\phi}.\] This is a global Fourier test and is not inferred from convergence of the fixed compact local tests. The derivative-free and derivative kernel estimates in the independently reviewed cubic canonical theorem (\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_rms_canonical_transfer_and_bare_cubic_window.md}{native rms canonical transfer and bare cubic window} exact final SHA\nolinkurl{799810a3e426bc60bd9112483e44107c4a2df9848c4d913e3520820b3bed8f3f}, eq. (4)), proved by discrete second differences of w,xw, give uniformly summable bin envelopes K,K': for points in arbitrary unfolded bins j,l, \textbar F\_N\textbar\ensuremath{\le}CN K(j\ensuremath{-}l). For both endpoints good (\textbar \ensuremath{\delta}\textbar\ensuremath{\le}1 unfolded), along their matched angular interpolation \textbar F\_N'\textbar\ensuremath{\le}CN\ensuremath{{}^2} K'(j\ensuremath{-}l), since any angular change is at most 4\ensuremath{\pi}/N. Thus the good-good normalized pair difference is bounded by \[C N^{-1}\sum_i |\delta_i| y_{j_i},\qquad y=K'*c,             \tag{5}\] after summing partners using symmetry. For s\textgreater1, finite p\ensuremath{\ge}p\_c=(2s\ensuremath{-}1)/(s\ensuremath{-}1)=1+s/(s\ensuremath{-}1), the normalized source count p and fixed-window/\ensuremath{\ell}\ensuremath{{}^1} kernel Young bound give \[N^{-1}\sum_j c_j y_j^{s/(s-1)}\le C .\] Indeed apply Hölder with p\_c and p\_c/(p\_c\ensuremath{-}1), and use p\ensuremath{\ge}p\_c (normalized counting). Hölder over the matched labels i in (5) now costs only C e. If a uniform original cap holds, y is uniformly bounded and (5) costs C e for every s\ensuremath{\ge}1.

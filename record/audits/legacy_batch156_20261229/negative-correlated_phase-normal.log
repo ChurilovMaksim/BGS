@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle51/negative.py", line 22, in <module>
+    b=(1,1,-1,-1);d=(1,1,-1,-1);ck(sum(x*y for x,y in zip(b,d))**2<=sum(x*x for x in b))
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle51/negative.py", line 5, in ck
+    if not x:raise ArithmeticError(sys.argv[1]+' rejected')
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: correlated_phase rejected

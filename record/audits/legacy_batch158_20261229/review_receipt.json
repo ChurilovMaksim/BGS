@@ -1,0 +1,31 @@
+{
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "claims": [
+    {
+      "audit": "record/audits/legacy_batch158_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch158_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-1983",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_constituent": "formalization/Bgs/NativeBroadDifferencePlateauWienerFinite.lean; formalization/Bgs/NativeMultitimePlateauWienerTensorDualFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 16 named declarations across both claims; ordinary axioms or none)",
+      "registered_state": "proved",
+      "scope": "Universal scalar and nonfactorized product-calendar plateau/support Fourier absolute-norm cost only. No signed broad trace lower bound or trajectory-restricted impossibility."
+    },
+    {
+      "audit": "record/audits/legacy_batch158_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch158_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-1984",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_constituent": "formalization/Bgs/SharpLinearFactorialCanonicalTransportFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 16 named declarations across both claims; ordinary axioms or none)",
+      "registered_state": "proved",
+      "required_clarification": "PASS only after root applies continuous_sampled_weight_scope.patch and registry-boundary-clarification.json; original arbitrary pointwise representative interpretation not proved; literal canonical and local results already PASS.",
+      "scope": "Optimal linear local factorial and canonical pair transport in sharp thresholds; literal continuous tent-square and general continuous sampled representative with finite distributional second derivatives only, after guarded clarification. Not fixed native pin."
+    }
+  ],
+  "date": "2026-12-29",
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "scope": "Strict scoped audit TRACE1983–1984. 1984 local/literal results PASS, general representative correction required/supplied, no literal fixed-pin result"
+}

@@ -1,7 +1,7 @@
 {
   "schema": "bgs-manuscript-artifact-history-v1",
   "scope": "Historical exact PDF byte parts. Each immutable Git commit is reachable from the verified published editorial branch baseline. Historical source and artifact bytes remain in Git. Only redundant old active-tree copies may be removed; current snapshot remains separate. These are typesetting receipts, not proof certifications.",
-  "verified_public_branch_baseline": "c478c33869898217c8016a149f40542aeae5fe31",
+  "verified_public_branch_baseline": "b838d11915ed6c2d92fc0c8d3d80ee73780fe487",
   "snapshots": [
     {
       "label": "Reconciled historical audit",
@@ -918,6 +918,32 @@
           "path": "manuscript/artifacts/20261229_editorial_cycle44/BGS_unified.pdf.part03",
           "bytes": 6931430,
           "sha256": "1359401982c613faabc1eb621426d947cb47b82d053491462eae3a42f14c868e"
+        }
+      ]
+    },
+    {
+      "label": "2026-12-29 editorial cycle47 (4396-page exact snapshot)",
+      "commit": "b838d11915ed6c2d92fc0c8d3d80ee73780fe487",
+      "tree": "3639ecad230fc68cea23e319b2f7f110f2d98479",
+      "snapshot_receipt_sha256": "e7a4175214adc5662dceece5376b4d5a6cbdad0e2b9df5eb2f5697a64d6c245e",
+      "page_count": 4396,
+      "pdf_bytes": 25931947,
+      "pdf_sha256": "da384208b1bbc37d9a1496e3e132dfd3f9aadb127b15952a3a53b8d6fff035b7",
+      "parts": [
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle47/BGS_unified.pdf.part01",
+          "bytes": 9500000,
+          "sha256": "2be760f81313ba5cf07d0473a2033367510656bbd9ca7be26b3d050144d7b352"
+        },
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle47/BGS_unified.pdf.part02",
+          "bytes": 9500000,
+          "sha256": "0651281d139d9e325956d6ecc2d72f0a1101f0b32134df1555a9b6847c6010fe"
+        },
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle47/BGS_unified.pdf.part03",
+          "bytes": 6931947,
+          "sha256": "e5892c72664fa1e4fa4b6cd5d4605b3dfe54b7d15310fb6b26aacd597b63d7b4"
         }
       ]
     }
