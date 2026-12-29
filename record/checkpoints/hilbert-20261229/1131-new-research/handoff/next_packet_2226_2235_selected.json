@@ -1,0 +1,604 @@
+{
+  "2226": {
+    "title": "Independent polynomial clocks at the literal algebraic pin produce Poisson window fields and a sharp quadratic-channel transition",
+    "scope": "N=41^n, finite integer clocks linearly independent modulo constants over Q per N, first take the common observation-time interval to infinity at fixed N. Almost full labeled-angle independence subject to genuine determinants, multiwindow Poisson approximation and homogeneous critical-likelihood transition. Not the original U at one deterministic finite clock or a Sine law.",
+    "proofs": [
+      {
+        "path": "spectral/clockpoisson/native_polynomial_clock_poisson_fields_and_quadratic_channel_transition.md",
+        "sha256": "4c31847da752555965daf8c84d646e1d1b9c781e56ed42940e4bb4f3bda6cb2b"
+      }
+    ],
+    "audits": [
+      {
+        "path": "signed/spectral29_polynomial_clock_poisson_independent_signed_review.md",
+        "sha256": "dbe1bbc8c92e60232f8dc20d9a2cc6943844f6bddeb4d185a7ff14aa4267383b"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "spectral/clockpoisson/verify_native_polynomial_clock_poisson.py",
+        "sha256": "7cda81f3ec6d85c5c98ad91de48ea6ba26b6b01a587e760ab05cf4ec683fdaad"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "spectral/clockpoisson/NativeClockPoissonScoreFinite.lean",
+        "sha256": "3b2f29534ec364a94aa3612213b453fc5c463bed7e107194de15579b1e6e488a"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "spectral/clockpoisson/clock-poisson-finite.json",
+        "sha256": "a5f4749eacbea3c8450068c79fb9ff63690c2282c77e7184ec0a1b67b65ca0c7"
+      },
+      {
+        "path": "spectral/clockpoisson/clock-poisson-lean.txt",
+        "sha256": "5f3fffa46c0fdba33ad79e03dc11f817728ad645ac189e9c47870e1b17e47183"
+      },
+      {
+        "path": "signed/poisson-clock-independent.json",
+        "sha256": "e903db7847a9e60990d1a177d200c0f7711ba4b904bb41120dfe7b006f73498f"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2217"
+    ],
+    "externals": [
+      "EXT-KONTOYIANNIS-HARREMOES-JOHNSON-2005-POISSON-ENTROPY"
+    ],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "signed/audit_common_clock_poisson.py",
+        "sha256": "6044c5f11dd5ebbf4c2e1bb45d5b7c35893294227b52a5b2976cf82648fa0168"
+      }
+    ]
+  },
+  "2227": {
+    "title": "Complete heterogeneous multiwindow transition of the true shared polynomial-clock fields",
+    "scope": "Same late-common-clock law with linearly independent integer polynomials as 2226 and arbitrary dimension-dependent window fractions. Subsequential finite macroscopic fractions plus small-channel Gaussian dust give the full critical likelihood law in its stated regimes; total-variation vanishing iff sum of squared fractions tends to zero, with exact exceptional full-separation regimes. No unrestricted dependent-clock or finite-native-time claim.",
+    "proofs": [
+      {
+        "path": "signed/native_heterogeneous_clock_fields_complete_atom_and_gaussian_dust_transition.md",
+        "sha256": "7340b3f24401397f59c851cf3ae8f8fc208c3840dc1f982a447e1ad534289846"
+      }
+    ],
+    "audits": [
+      {
+        "path": "spectral/review_heterogeneous/independent_complete_likelihood_array_review.md",
+        "sha256": "118b80ac769c6211d9f812dd93cfd156723e5dfab899c162a8bb780ea408b1e1"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "signed/verify_heterogeneous_clock_transition.py",
+        "sha256": "dd53e8311a9756765348a8a0a226eb804e752bd22faa1bfc6a8da280b736b533"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "signed/NativeHeterogeneousClockFinite.lean",
+        "sha256": "04d283ccf0f1ba7e9f7f3f695e3839f8a1f2c5d61aff59047817cac15ed57a8f"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "signed/heterogeneous-python.json",
+        "sha256": "509be085091fa59f8e8ee3ee93e7a548bf0436b220efbef3bad9eb25892d8681"
+      },
+      {
+        "path": "signed/heterogeneous-lean.log",
+        "sha256": "36836d0b217a5f21f74a3f1c845e498508d7fc18c8c16f197168993a3addb296"
+      },
+      {
+        "path": "spectral/review_heterogeneous/independent-heterogeneous.json",
+        "sha256": "ff0272bb59dc8e9e171883077ef410aaa53aab678755689b8782c02556588120"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2226"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "spectral/review_heterogeneous/independent_atoms_and_dust_controls.py",
+        "sha256": "c49b17ee1e32c5b5111f2e74e6594dbade022a8613989d6a21a9f61323aaab46"
+      }
+    ]
+  },
+  "2228": {
+    "title": "Simultaneous genuine multiscale W6 log-modulus pressure and a sharp ambient alias threshold at growing dimension",
+    "scope": "One actual primitive coefficient sampled at a chain K,Q2 K,…,Qd K of integer-ratio radial frequencies. Uniform dimension-independent upper/lower covering radii 1/(2q) and 1/(2(q+1)), exact lower equality for two scales. If q→∞, K=N and log Qd=o(sqrt N), q times the physical covering radius tends to 1/2, full above-threshold positive pressure and genuine negative cross sectors; below threshold some boxes empty. Does not calculate unrestricted coherent residual.",
+    "proofs": [
+      {
+        "path": "handoff/spiral29/native_multiscale_true_modulus_pressure_and_sharp_alias_threshold.md",
+        "sha256": "4fecc09f08ff4b32d69ace682795b652f3a0a68bf2fc20a219aee2e8d1d2a123"
+      }
+    ],
+    "audits": [
+      {
+        "path": "signed/handoff29_multiscale_true_modulus_independent_signed_review.md",
+        "sha256": "7e56fa78a99197f3c11dc8885f9e7268cdeb36c16b5daf7622efbdfe61925118"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "handoff/spiral29/verify_true_modulus_multiplex.py",
+        "sha256": "21dd3b1515111fd029356d2303f3c167ff97f8afdc15e23a19fc864ccf50b5fb"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "handoff/spiral29/NativeTrueModulusMultiplexFinite.lean",
+        "sha256": "16cd78fdfa2d2548638bd7f7694b2ad739f9fc00a735b6d4f90eb12c37293402"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "handoff/spiral29/modulus-multiplex-python.json",
+        "sha256": "b3a48a8266458d85c18b7247be84f3dd2cef9f98f847d123fcf1d6230218a46f"
+      },
+      {
+        "path": "handoff/spiral29/modulus-multiplex-lean.log",
+        "sha256": "e7207ac104801044bb6e5e88e54ce5f708f66f6ea4c5a9efc8b048ccff81746d"
+      },
+      {
+        "path": "signed/independent-dictionary-modulus.json",
+        "sha256": "b391036acd197a5dd6d82c6d000272bcb94960f4d8ab3c9e3667cf3a19aebfbd"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2225"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "signed/independent_dictionary_and_modulus_controls.py",
+        "sha256": "fc4a5a9a6f102581959564c8b19362a745f7685dd9f4ba18960d129fb52c1ee7"
+      }
+    ]
+  },
+  "2229": {
+    "title": "The actual canonical pin equals an exact midpoint defect of a positive convex short-pulse response",
+    "scope": "Original U at N=41^n. One shared short word prepared with the stated balanced finite orders measures a positive *population* susceptibility; physical statistic equals 128D/N² times the uniform-interval Jensen defect, including odd midpoints, and sample RMS O(B_N/(N sqrt R)). Neither single samples nor the realized target are presumed positive-tight or calibrated to the CUE limit.",
+    "proofs": [
+      {
+        "path": "fundamental/native_convex_short_pulse_susceptibility_and_jensen_pin.md",
+        "sha256": "2c78a615d7780dd3bd8b040381b3e9898eab3b8db91798df9c8c70c42c4d55c4"
+      }
+    ],
+    "audits": [
+      {
+        "path": "handoff/jensen29/independent_native_convex_susceptibility_review.md",
+        "sha256": "c63513164b459c96ae7f6b3e5a5f23deaa5e5f1c45906d61b1e7c8a9417d57f3"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "fundamental/verify_native_convex_susceptibility.py",
+        "sha256": "de40b37c1757b01cbeecf5bd8555c941255794e6c4e5864b23a1746f0ecfe6ad"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "fundamental/NativeConvexSusceptibilityFinite.lean",
+        "sha256": "e6ce2a10c3611a7f01f46c2977c17fd9b218058cb4f52c281bf578f00467bbf2"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "fundamental/convex_susceptibility_controls.json",
+        "sha256": "acb7d1e3c07c91b77f0f9e62a05d870bf64a6af2edf2fd1022d822274ed2aa14"
+      },
+      {
+        "path": "fundamental/NativeConvexSusceptibilityFinite.axioms.txt",
+        "sha256": "502226157aa5fe997fe719a82b315e153c91bf86ad598f2da1a8e1b0c96b221a"
+      },
+      {
+        "path": "handoff/jensen29/jensen-independent.json",
+        "sha256": "d1298bccde77c36a08bedf87e43a18d43fd99b78c0936dac3605b15e4f870486"
+      },
+      {
+        "path": "handoff/jensen29/jensen-author-replay.json",
+        "sha256": "acb7d1e3c07c91b77f0f9e62a05d870bf64a6af2edf2fd1022d822274ed2aa14"
+      },
+      {
+        "path": "handoff/jensen29/jensen-author-lean.log",
+        "sha256": "63f3e16bf0258e2cc0ab3010eb1830723df9bb85097b7b72b0137b9be25a78e9"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-437",
+      "BGS-TRACE-1970",
+      "BGS-TRACE-2201",
+      "BGS-TRACE-2210"
+    ],
+    "externals": [
+      "EXT-RAINS-2003"
+    ],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "handoff/jensen29/verify_susceptibility_independent.py",
+        "sha256": "bd8f6780f42db984a412b0d46a6fee1c5849b8580221fbdfaf13657e547c2e40"
+      }
+    ]
+  },
+  "2230": {
+    "title": "Single-sample family estimates the complete native short-pulse response and two-time moment process uniformly with no clock logarithm",
+    "scope": "One shared family of R independent eligible short words measures the whole unchanged U over compact macroscopic times. Uniform C^α, α<1/2, fixed Lp sampling error O((B_N/N)/sqrt R) for both linearly interpolated squares and bilinearly interpolated uncentered two-time moments; all BV-second-derivative pair tests simultaneously. Requires fixed higher design orders as dictated by α,p, not only four. Conditional absolute consistency on positive-tight subsequences.",
+    "proofs": [
+      {
+        "path": "handoff/jensen29/native_uniform_short_pulse_covariance_process_and_simultaneous_pair_tests.md",
+        "sha256": "9bb34813748004d543c0b601efdcb1617d59f8ebfb360d6237009ff008c87de8"
+      }
+    ],
+    "audits": [
+      {
+        "path": "fundamental/audits/independent_uniform_two_time_susceptibility_review.md",
+        "sha256": "48696d743871ce7655b050a1ee969e2edc1ce4ee293d02648f01f2afc2c6c77e"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "handoff/jensen29/verify_uniform_response_process.py",
+        "sha256": "b9a7c62be666b0e251ecebfce29e2a369192b56dd51e64a8c700b2941f3188aa"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "handoff/jensen29/NativeUniformResponseProcessFinite.lean",
+        "sha256": "34e0841b6f65607510488baf94d3c1b7657951f55e0afde3b5c08179a9eaa0b0"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "handoff/jensen29/uniform-process-python.json",
+        "sha256": "a1f845fa675ad76ea9f05b86820a3583664b109bec5db4a36fc400b86a33ba61"
+      },
+      {
+        "path": "handoff/jensen29/uniform-process-lean.log",
+        "sha256": "8d58c153091331ba31d1859e55297f5d852cb029a274ad22123c9995259023a9"
+      },
+      {
+        "path": "fundamental/audits/independent_uniform_susceptibility_controls.json",
+        "sha256": "6c837b8e012761a3a45f226137efbda3af514802d6c6c130d4d8f5e41b9ce0d7"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2210",
+      "BGS-TRACE-2229"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "fundamental/audits/independent_uniform_susceptibility_controls.py",
+        "sha256": "b6e0f9c9e8d7f8ad334b6dab07e3fec8e23ec210d7c9428aa05a9f56d43d0de4"
+      }
+    ]
+  },
+  "2231": {
+    "title": "One near-minimal universal far-pulse dictionary covers all short target channels; exact conditional sampler for closed native labels",
+    "scope": "Fixed feature dictionary of dimension L and eligible open/closed fixed-41 short-pulse law satisfying uniform moment and L1 frame bounds. A common randomly selected finite dictionary at the stated oversampling factor realizes all targets with asymptotically sharp cap; separation requires the explicit additional high-degree tail assumptions, not merely degree-h frame inequalities. Rejection-free count-based sampler only for the stated native high-bit endpoint model.",
+    "proofs": [
+      {
+        "path": "geometry/transfer/native_universal_far_pulse_dictionary_near_minimal_sample.md",
+        "sha256": "790c59f7eb0a6e4dec06907b48dbaca8b1b758c1049f47f1437d318aa7b4ae50"
+      },
+      {
+        "path": "geometry/transfer/universal_dictionary_exact_closed_sampling.md",
+        "sha256": "3dc1021b15197a99f5e3d573d3c77b239f1b53a6b1cdbae7a328498e1420330a"
+      }
+    ],
+    "audits": [
+      {
+        "path": "signed/geometry29_universal_dictionary_and_closure_independent_signed_review.md",
+        "sha256": "b4f8a8df5aee1d049dc0d1ed117a2d9dcf1ecda51fc324ff1cff52d26f2ca0de"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "geometry/transfer/verify_universal_far_pulse_dictionary.py",
+        "sha256": "779e6b535874ff9b6ef34c4fba682daded94f42ef6aed48d5bf1aa891c27791f"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "geometry/transfer/NativeUniversalPulseDictionaryFinite.lean",
+        "sha256": "6d5246995afd1895e9d57d5afc0b022b9dbbae2d4c12d3063859169df073bd4f"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "geometry/transfer/dict-finite.json",
+        "sha256": "dabb01d5c4e01d329198d1d90d2b534ca93dedb813dc8dee78fa6c4569b530d8"
+      },
+      {
+        "path": "geometry/transfer/dict-lean.log",
+        "sha256": "d00b702916b8abeb54cf560be67bfd5cface94ade06cfd8b543065f742cbbb77"
+      },
+      {
+        "path": "signed/independent-closed-sampler-rank.json",
+        "sha256": "dc43187c353bc7e7ba0b3331466986182b4f7e3d0664687aa181f2b3a2187140"
+      },
+      {
+        "path": "signed/independent-dictionary-modulus.json",
+        "sha256": "b391036acd197a5dd6d82c6d000272bcb94960f4d8ab3c9e3667cf3a19aebfbd"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2203",
+      "BGS-TRACE-2210",
+      "BGS-TRACE-2220",
+      "BGS-TRACE-2221",
+      "BGS-TRACE-2222"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "signed/independent_closed_sampler_rank.py",
+        "sha256": "c0a13aca35d376886264476271b6932ddaf18dec3f762383a8b921dce6932ceb"
+      },
+      {
+        "path": "signed/independent_dictionary_and_modulus_controls.py",
+        "sha256": "fc4a5a9a6f102581959564c8b19362a745f7685dd9f4ba18960d129fb52c1ee7"
+      }
+    ]
+  },
+  "2232": {
+    "title": "Deterministic forward physical polarizations disperse, with sparse coherent spectral readouts",
+    "scope": "Separate from Weyl-coefficient spreading: specified native physical input/output polarizations and deterministic forward histories in the short logarithmic regime. Includes sparse localized position-space tests at admissible later stride/monodromy scales. Not Haar randomness of every amplitude, all Heisenberg dates, or uniform fixed-pin local law.",
+    "proofs": [
+      {
+        "path": "spectral/dispersion/native_forward_polarization_dispersion_and_sparse_coherent_spectral_law.md",
+        "sha256": "fcea7a59e2eade72a2a55851501249613456ad1076cfd84343985781ad36c6f3"
+      }
+    ],
+    "audits": [
+      {
+        "path": "geometry/review_dispersion/independent_physical_polarization_forward_review.md",
+        "sha256": "68f7a4714eb305e2fbf183c6a38b33fd404937b6df58a50d764fdbbec53e2f3a"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "spectral/dispersion/verify_forward_polarization_sparse_spectra.py",
+        "sha256": "d916218fd518ef0afac82440490706045990e8730109e7533945607fa77c22fd"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "spectral/dispersion/NativeForwardPolarizationSparseFinite.lean",
+        "sha256": "6321adeb4347800544c1e75804afb28e33216261526590fd7eb6ffd19a9a9170"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "spectral/dispersion/dispersion-finite.json",
+        "sha256": "cdbbb5c2761f63bda2fd241be9b6ba2e05ff72dc1543ad4fc04333360834f574"
+      },
+      {
+        "path": "spectral/dispersion/dispersion-lean.txt",
+        "sha256": "348670cd50a0015839af036e5a68751d91b2ce6c747dfa9863e3366d1d4789f6"
+      },
+      {
+        "path": "geometry/review_dispersion/finite.json",
+        "sha256": "488dafc0cc932e24d4ad586ed62579ea7f927c0b7a0b75358f04c52d3b518a11"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2218"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "geometry/review_dispersion/verify_polarization_forward_independent.py",
+        "sha256": "eac113c5662c62df68f688adefa6761644ec16a39ac84a2ad5912445d555c3a4"
+      }
+    ]
+  },
+  "2233": {
+    "title": "Near-half-entropy top-Weyl uncertainty at true Heisenberg and later clocks with a labelled Choi register",
+    "scope": "Actual odd-N zero-twist unitaries along any fixed deterministic chronological forward history including absence of marks. Density-one dates in stated arbitrary late windows delocalize the adaptive top Weyl weights, a statement about the operator frame distinct from input/output physical polarization. Does not give every date, or full N² isotropy at Heisenberg times.",
+    "proofs": [
+      {
+        "path": "geometry/late/native_late_time_top_weyl_mass_uncertainty_and_labelled_choi_register.md",
+        "sha256": "85d24907ec4c435b8abf551f18ddbdb35d69ee4093454694a648bedf8d52ed32"
+      }
+    ],
+    "audits": [
+      {
+        "path": "spectral/review_late_choi/independent_trajectory_choi_uncertainty_review.md",
+        "sha256": "264933869776c422242a2aa959058a726a9c90a1962f32d35fa4624bc462752d"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "geometry/late/verify_native_late_weyl_uncertainty.py",
+        "sha256": "79195dbb91420061f6bd78322da2a041a717b9239618b04a7c9a15d360289d06"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "geometry/late/NativeLateWeylFrameFinite.lean",
+        "sha256": "9f8c0272b22db8e8c6c93a22053383cb45da28ced6b97f8cf0d136565597f9c8"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "geometry/late/finite.json",
+        "sha256": "9155f6fe46e1ea722169a0aa1706133fa59f6b17ce8a812a3c8f74135feee2b0"
+      },
+      {
+        "path": "geometry/late/lean.log",
+        "sha256": "76dfb89fd2a48e2d55431bb8323f130b59f6f0532b374492318c7d9d499cce67"
+      },
+      {
+        "path": "spectral/review_late_choi/independent-late-choi.json",
+        "sha256": "57a0b497b1ab64dd03a1314880eda3a4ec283ca9269803238948c2cb231bbdfc"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2218"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "spectral/review_late_choi/independent_late_choi_checks.py",
+        "sha256": "8670b8c1842db47c6d564b82c140ca2866e6acd2c7fc55d5359df029296d17b3"
+      }
+    ]
+  },
+  "2234": {
+    "title": "One native probe on a complete Heisenberg band: exact Haar variance, all limit laws, Gaussian criterion and sharp passive square-root tooth",
+    "scope": "Original native dimension tower satisfies M_N=o(N) unconditionally; one actual balanced-design word produces the prescribed probe across the full band. Gaussian iff both normalized linear-site and quadratic operator tests vanish. Limit classes specified as containment, not attainability of every list; M_N=o(sqrt N) sufficient. An equidistributed positive-tight passive square-root tooth with V_N→0 has non-Gaussian quadratic fluctuations, not a native counterexample.",
+    "proofs": [
+      {
+        "path": "fundamental/native_global_band_single_probe_fluctuation_classification.md",
+        "sha256": "762e7cdfb75f28794211be52f9e524d3a0a91c2dadd070707f32c5ff8f3698bb"
+      },
+      {
+        "path": "fundamental/global_band_square_root_tooth_countermodel.md",
+        "sha256": "83e73756a8411f0f09f4ac5140536bd5842d3d2918cfa8a13e94d456ac4ac26d"
+      }
+    ],
+    "audits": [
+      {
+        "path": "handoff/fluct29/independent_full_band_fluctuation_and_tooth_review.md",
+        "sha256": "2e624a1c424c62fc734b024a36a5ebddff242319c60529c5f211ab32161327a6"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "fundamental/verify_native_global_band_fluctuations.py",
+        "sha256": "b9595841768eeef43e51b9aad63f2ec9f0e43e4184511da7aaf3150c4d334259"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "fundamental/NativeBandFluctuationFinite.lean",
+        "sha256": "dfb72fa546c990a67f85ee9079bbb48253c7161cd9ffd2aff6f8d92095bb3c96"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "fundamental/global_band_fluctuations_controls.json",
+        "sha256": "9d00108df4f267702dd64ae9537df3adc5e9ef4c246bf9625e160280e0467e34"
+      },
+      {
+        "path": "fundamental/NativeBandFluctuationFinite.axioms.txt",
+        "sha256": "bc006c84959ba3e734f041de1932f6d1c1d9d73a93e18c064f9f35a3558b8065"
+      },
+      {
+        "path": "handoff/fluct29/global-fluct-independent.json",
+        "sha256": "c4a4dad71aa8616b4a8fbac2a8de1cf2e487e60f4facab9f7b98f09e95728f78"
+      },
+      {
+        "path": "handoff/fluct29/fluct-author-replay.json",
+        "sha256": "9d00108df4f267702dd64ae9537df3adc5e9ef4c246bf9625e160280e0467e34"
+      },
+      {
+        "path": "handoff/fluct29/fluct-author-lean.log",
+        "sha256": "b5d1d4d498fe59d764f83e8664549dbccc2fe0528d57e7aa5636ba697328126e"
+      }
+    ],
+    "dependencies": [
+      "BGS-FM-007",
+      "BGS-TRACE-437",
+      "BGS-TRACE-1294",
+      "BGS-TRACE-2011",
+      "BGS-TRACE-2201"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "handoff/fluct29/verify_native_probe_fluctuations.py",
+        "sha256": "a623c379386ceaa78ccfad32233007ae361297adf0af1095370e1abf84dc9282"
+      }
+    ]
+  },
+  "2235": {
+    "title": "Full classical level-two orbit-measure deviations persist after microscopic phase and true-modulus selection of genuine native W6 coefficients",
+    "scope": "True least-period roots of each eligible N<m<2N, fixed Hölder Gibbs tilt and fixed real modulus power. For moving microscopic argument/radial boxes at steering cost B=o(m), full speed-m empirical-measure LDP for fixed macrostate neighborhoods, including invariant nonergodic and periodic targets. Signed two-shore rate only in the iterated neighborhood limit. No unfiltered signed residual or functional path MDP.",
+    "proofs": [
+      {
+        "path": "signed/native_true_w6_spiral_conditioned_level_two_orbit_large_deviations.md",
+        "sha256": "cb9ca868901caba99923ce82f5776c3dae958b635b338ed39a520071ecb5702c"
+      }
+    ],
+    "audits": [
+      {
+        "path": "handoff/spiral29/independent_true_level_two_ldp_review.md",
+        "sha256": "c8967d811f5559ced9651fdc168359bd4a53d6af2eec85c254bf0717c6a65f2f"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "signed/verify_true_w6_level_two_conditioning.py",
+        "sha256": "3c896a497585bd6120ed2ec6d67ef97f125c04d09b5042a8023f8c75afb7f3b9"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "signed/W6TrueOrbitLevelTwoFinite.lean",
+        "sha256": "c2501fc76d39a8b63b5f051eeb9344752daab76438575c75ceb7a05e93e9d467"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "signed/true-leveltwo-python.json",
+        "sha256": "6937362a8eb2987cbedba2545292879d697aa59a1b9f33aa03edbac7e77cfea7"
+      },
+      {
+        "path": "signed/true-leveltwo-lean.log",
+        "sha256": "10907209d8d3b449ebfd3b3f0d85a769b83ea990512d7b7ce57023d21b5f9000"
+      },
+      {
+        "path": "handoff/spiral29/level-two-independent.json",
+        "sha256": "970f7ac4223e8482d6ed88ac616d012dd172ae3a34e0ac4e15e34c2f8b6aa314"
+      },
+      {
+        "path": "handoff/spiral29/level-two-author-replay.json",
+        "sha256": "6937362a8eb2987cbedba2545292879d697aa59a1b9f33aa03edbac7e77cfea7"
+      },
+      {
+        "path": "handoff/spiral29/level-two-author-lean.log",
+        "sha256": "e1d619f0033c8b5ce1d48e69aa2b264f9e0f05681dce176eaecc183604438706"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-1249",
+      "BGS-TRACE-1250",
+      "BGS-TRACE-2223",
+      "BGS-TRACE-2224",
+      "BGS-TRACE-2225"
+    ],
+    "externals": [
+      "EXT-BOWEN-1975-GIBBS-ANOSOV"
+    ],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "handoff/spiral29/verify_conditional_ldp_independent.py",
+        "sha256": "20831bb2bc732bcf73d04fbbf10f4945e8f07b223b0841148adb3bec110a04f1"
+      }
+    ]
+  }
+}

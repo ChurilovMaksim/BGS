@@ -1,0 +1,77 @@
+{
+  "base": "d07e4783aebf245200d358c61449b7156ffa808f",
+  "frozen_manifest_sha256": "a8541254a95e752e1dd97def6089104669d8bf1af71f5dd9bbcda99fce8ff75e",
+  "original_assets_checked": 67,
+  "canonical_differences": [
+    [
+      "2220",
+      "verifiers",
+      [
+        "--- \n",
+        "+++ \n",
+        "@@ -2,2 +2,4 @@\n",
+        " pairings, rigorous two-threshold brackets, native norm-room and Laurent tests.\"\"\"",
+        "+if not __debug__:",
+        "+    raise RuntimeError('optimized Python prohibited')",
+        " from fractions import Fraction as Q"
+      ]
+    ],
+    [
+      "2222",
+      "verifiers",
+      [
+        "--- \n",
+        "+++ \n",
+        "@@ -2,2 +2,4 @@\n",
+        " vs full angular conditioning, Gamma-median and moment-indeterminate guards.\"\"\"",
+        "+if not __debug__:",
+        "+    raise RuntimeError('optimized Python prohibited')",
+        " from fractions import Fraction as Q"
+      ]
+    ]
+  ],
+  "equation_locators": {
+    "Diaconis-Shahshahani primary PDF": [
+      3,
+      4
+    ],
+    "Isabelle source lemma": "brouwer_ball"
+  },
+  "global_lean_import_reuse": {
+    "import Bgs.NativeForwardCubicPacketAndCapacityFinite": 1,
+    "import Bgs.NativeExactPeriodRotationFinite": 1,
+    "import Bgs.OptimalAllCopyChannelFinite": 1,
+    "import Bgs.NativeCoherentMixedPrefixFinite": 1,
+    "import Bgs.OptimalSparseChargeFinite": 1,
+    "import Bgs.W6ResolvedLocalActionFinite": 1,
+    "import Bgs.W6BinaryVectorSteeringFinite": 1,
+    "import Bgs.W6ActualSpiralFinite": 1
+  },
+  "external_primary_byte_hash_and_counts": {
+    "EXT-DIACONIS-SHAHSHAHANI-1994-UNITARY-TRACE": {
+      "sha256": "0c4d188f4d462c2547a178582302049e8c6348a6693ffb31346614c149b641e5",
+      "pages": 14,
+      "locators": [
+        3,
+        4
+      ]
+    },
+    "EXT-BROUWER-CLOSED-BALL": {
+      "sha256": "6935f1fa81967b2f306a818b9f281dacae5ce6f8e29942b21ee150440b78626d",
+      "lemma": "brouwer_ball",
+      "source": "BROUWER.html"
+    }
+  },
+  "preserved_claims": 2154,
+  "current_claims": 2162,
+  "preserved_external_contracts": 170,
+  "total_contracts": 172,
+  "old_external_metadata_count": 170,
+  "new_external_metadata_count": 172,
+  "added_direct_and_transitive_impact_count": [
+    8,
+    436
+  ],
+  "eight_dependency_closure_size": 875,
+  "scope": "local exact working tree preflight, not CI or strict PDF"
+}
