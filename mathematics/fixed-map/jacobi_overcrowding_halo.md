@@ -3,7 +3,7 @@
 **Registry:** BGS-TRACE-1885. Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-**Prospective BGS-TRACE-1885, general theorem with a necessary native consequence under the full weak-law hypothesis.** The reference assumptions below are not asserted for the literal deterministic map. No claim is made that the native overcrowding geometry has been estimated or that these asymptotics resolve BGS. This strengthens the fixed-partition count-profile result by identifying the entire high-count conditional law, its relative probability constant, and the absence of all additional points in an expanding linear halo. All interval coordinates are unfolded, with Fourier convention \(e^{2\pi ixu}\).
+**General theorem; necessary native consequence only under the full weak-law hypothesis.** The reference assumptions below are not asserted for the literal deterministic map. No claim is made that the native overcrowding geometry has been estimated or that these asymptotics resolve BGS. This strengthens the fixed-partition count-profile result by identifying the entire high-count conditional law, its relative probability constant, and the absence of all additional points in an expanding linear halo. All interval coordinates are unfolded, with Fourier convention \(e^{2\pi ixu}\).
 
 Let \(Q_\sigma\) be the stationary determinantal process on \(\mathbb R\) with convolution kernel
 \[
@@ -132,7 +132,7 @@ For explicit (2), \(Z_{b,k}=k!b^{k^2}\prod_{j=0}^{k-1}h_j\), \(h_j=[(2j+1)\binom
 
 ## 5. Native necessary consequence and boundary
 
-Suppose, **only for this paragraph**, the deterministic literal pinned common-origin processes of the fixed map converge weakly to unit-intensity Sine₂ along the desired all-odd sequence (or its \(41^n\) subtower). Fix b>0 and any \(0<\kappa<1/(\pi e)\). For each fixed k the count-event probability \(p_k=\Pr_{\rm Sine_2}(C_I=k)\) is strictly positive by the exact no-other-points density in a bounded window. The count events on I and on the fixed halo for that k are continuity events under Sine₂ (no deterministic endpoint atoms), hence their probabilities and conditional ratios converge as \(N\to\infty\). Thus for every such \(\kappa\) and \(r\in(\pi e\kappa,1)\),
+Suppose, **only for this paragraph**, the deterministic literal pinned common-origin processes of the fixed map converge weakly to unit-intensity Sine₂ along the desired all-odd sequence (or its \(41^n\) subtower). Fix b>0 and any \(0<\kappa<1/(\pi e)\). For each fixed k the count-event probability \(p_k=\Pr_{\rm Sine_2}(C_I=k)\) is strictly positive: the Gram determinant is positive at distinct sites and the bounded-window compression of the Sine₂ kernel has norm strictly below one (a compactly supported function cannot also be bandlimited). The reduced-Palm compression is bounded by it, so its Fredholm void determinant is positive. The count events on I and on the fixed halo for that k are continuity events under Sine₂ (no deterministic endpoint atoms), hence their probabilities and conditional ratios converge as \(N\to\infty\). Thus for every such \(\kappa\) and \(r\in(\pi e\kappa,1)\),
 \[
  \lim_{N\to\infty}
  P_N\{ C_{[-\kappa k,b+\kappa k]\setminus I}>0\mid C_I=k\}

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle42/independent.py", line 119, in <module>
+    for i in range(m): ck(plus(i)==w[i]+g(i+1)-g(i)*(2 if f=='--bad-cohomology' else 1),'positive cohomology telescoping')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle42/independent.py", line 9, in ck
+    if not b:raise ArithmeticError(s)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: positive cohomology telescoping

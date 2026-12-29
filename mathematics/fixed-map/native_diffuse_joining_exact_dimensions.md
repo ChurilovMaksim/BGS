@@ -3,7 +3,7 @@
 **Companion to BGS-TRACE-1889.** Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-**Separate candidate dimension corollary of second-wave TRACE1882; independent review required.** Keep the literal map \(F\), \(hF=Lh\), area \(m\), \(\mu=h_*m\), \(H=\log(3+2\sqrt2)\), and let \(\chi=h_m(F)=h_\mu(L)>0\) be the actual positive area Lyapunov exponent. The equality is the Pesin entropy formula already used for the native geometric pressure-zero equilibrium. For fixed \(k,r\ge2\), let \(\Xi_{k,r}\) be the canonical relatively independent equal-sum joining of the \(r\) copies of \(\mu^k\), with sum-factor law \(\sigma_k=\mu^{*k}\). Let \(\nu_{k,r}=(h^{-1})_*^{\times kr}\Xi_{k,r}\) be its exact physical joining. Write \(s_k=h_{\sigma_k}(L)\).
+**Exact-dimension corollary of TRACE1882 and TRACE1889.** Keep the literal map \(F\), \(hF=Lh\), area \(m\), \(\mu=h_*m\), \(H=\log(3+2\sqrt2)\), and let \(\chi=h_m(F)=h_\mu(L)>0\) be the actual positive area Lyapunov exponent. The equality is the Pesin entropy formula already used for the native geometric pressure-zero equilibrium. For fixed \(k,r\ge2\), let \(\Xi_{k,r}\) be the canonical relatively independent equal-sum joining of the \(r\) copies of \(\mu^k\), with sum-factor law \(\sigma_k=\mu^{*k}\). Let \(\nu_{k,r}=(h^{-1})_*^{\times kr}\Xi_{k,r}\) be its exact physical joining. Write \(s_k=h_{\sigma_k}(L)\).
 
 **Theorem.** Both measures are exact dimensional, with *different* formulas for their pointwise (and measure Hausdorff) dimensions:
 \[

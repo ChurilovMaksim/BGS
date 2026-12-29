@@ -1,0 +1,30 @@
+{
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "claims": [
+    {
+      "audit": "record/audits/legacy_batch123_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch123_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-1913",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_constituent": "formalization/Bgs/GrowingCalendarWindingFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 14 named declarations across both claims; ordinary axioms only)",
+      "registered_state": "proved",
+      "scope": "Actual growing distinct clock family inside interval length N^{1−epsilon}; sublinear sum of gcd conditions, stretched-exponential Hellinger and conditional mixed-moment error with growing factors tracked. Entire common-dual winding intensity and complex array decoder, entropy/typical law and conditional Chernoff. No estimate for fixed pin or full unmarked trace."
+    },
+    {
+      "audit": "record/audits/legacy_batch123_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch123_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-1914",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_constituent": "formalization/Bgs/NativeTwoProbeVarianceFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 14 named declarations across both claims; ordinary axioms only)",
+      "registered_state": "proved",
+      "scope": "Two independent coordinate-phase probes of same native U give exact zero-bias estimates, relative Abel variance O(N^{-1/2}) without pair tightness, and actual canonical band Var≤C(1+V)/log N via native arc/row bound. Absolute mean-square if V=o(log N); no deterministic bound or limit of V derived."
+    }
+  ],
+  "date": "2026-12-29",
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "scope": "Independent strict scoped scientific audit TRACE1913–1914; exact finite controls, original registered replay and named Lean constituents; no unmarked limit or full BGS result."
+}

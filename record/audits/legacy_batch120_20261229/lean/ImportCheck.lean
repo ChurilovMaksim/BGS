@@ -1,0 +1,11 @@
+import RankfreeCoarseCosetFinite
+import RankfreeSparseNetworkFinite
+#print axioms Bgs.RankfreeCoarseCosetFinite.quotientNormalization
+#print axioms Bgs.RankfreeCoarseCosetFinite.quotientKernel
+#print axioms Bgs.RankfreeCoarseCosetFinite.killHidden
+#print axioms Bgs.RankfreeCoarseCosetFinite.rankFreeVisibleSup
+#print axioms Bgs.RankfreeCoarseCosetFinite.isolatedMate
+#print axioms Bgs.RankfreeCoarseCosetFinite.intersectionProduct
+#print axioms Bgs.RankfreeSparseNetworkFinite.adjugate_orders
+#print axioms Bgs.RankfreeSparseNetworkFinite.normalized_power_count
+#print axioms Bgs.RankfreeSparseNetworkFinite.exponential_pair_margin

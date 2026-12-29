@@ -1,0 +1,110 @@
+{
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "dependency_closure": {
+    "BGS-TRACE-1895": {
+      "ancestor_count": 549,
+      "nonproved": []
+    },
+    "BGS-TRACE-1896": {
+      "ancestor_count": 753,
+      "nonproved": []
+    }
+  },
+  "direct_antecedents": {
+    "BGS-TRACE-1895": {
+      "BGS-TRACE-1005": {
+        "sha256": "bd2ddbae6da70c65db1963b0e94b0e99eeac995d9a1704747c917a1af0e5bc73",
+        "source": "mathematics/fixed-map/native_projective_phase_independence.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1293": {
+        "sha256": "f19528a4651d3dd0bb391a62da48edc7c2aa9eb1a10ec67eeef62c930bf1d581",
+        "source": "mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1812": {
+        "sha256": "8364432ec1260a6b8f315da188cd3fc85fa088aa5b2fbaaebda352a15924642d",
+        "source": "mathematics/fixed-map/native-quantum-nonpair-joining-near-charge-realization.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1817": {
+        "sha256": "55fb38e859e05b056e25b6b1883cd0bccca60f8d78b66b0ab34e2bd664cbc966",
+        "source": "mathematics/fixed-map/native-logarithmic-nonpair-packet-filter-high-rank-quasimodes-final.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1878": {
+        "sha256": "dfc5cb979f88f2bd73e23e1b5fd2e97c97efce241edc01a854a49f7354bc0c1c",
+        "source": "mathematics/fixed-map/native_product_continuous_centralizer_and_mixed_graph_exclusion.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1882": {
+        "sha256": "6fb2394f7f3103e3284aac2dc514435c98545e5389286da270c6c4cca715efb2",
+        "source": "mathematics/fixed-map/native_relative_weak_mixing_equal_sum_joinings.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1889": {
+        "sha256": "c6746c540310ea8b6d25591822e6cc46323e88e12647dbf08f78c3b9051f3f67",
+        "source": "mathematics/fixed-map/native_relative_K_and_entropy_maximal_joining.md",
+        "state": "proved"
+      }
+    },
+    "BGS-TRACE-1896": {
+      "BGS-TRACE-1563": {
+        "sha256": "c900ded23e87435517d39f26e2026f2de9b9d6e7690ddd18cb97f68300f88954",
+        "source": "mathematics/fixed-map/native_discriminant_clark_krylov_log_energy.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1564": {
+        "sha256": "c900ded23e87435517d39f26e2026f2de9b9d6e7690ddd18cb97f68300f88954",
+        "source": "mathematics/fixed-map/native_discriminant_clark_krylov_log_energy.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1599": {
+        "sha256": "b51996b954fbdbc1f20679f29861134d276a9d5b3ad79844fb783dedfc54ebe4",
+        "source": "mathematics/fixed-map/native_flat_clark_first_return_survival.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1877": {
+        "sha256": "d618bec28ec3be9830c4f8d80eb719ff128b051c49ebe17b94c40c2d49acb331",
+        "source": "mathematics/fixed-map/rank_one_pin.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1884": {
+        "sha256": "807cc3177d3cc2635b678815d13c51c42dd4e5a469519b03892e4a770a85e75d",
+        "source": "mathematics/fixed-map/native_rank_budget_transport.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1886": {
+        "sha256": "960acd3f293ccaee168852b3b131f9d011f1970246a012ece272e81c21e327d9",
+        "source": "mathematics/fixed-map/quantitative_multirank_pin.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-433": {
+        "sha256": "493ec7fe99c72b12b20892a7de07b46e9a73925daa6f45640ed61a398cb71199",
+        "source": "mathematics/fixed-map/physical_native_coordinate_single_state_bridge.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-434": {
+        "sha256": "de4688fd86e0b5cf95224839cf20a52d8e709327ee3708b9d3d5c2acbda9650f",
+        "source": "mathematics/fixed-map/physical_single_state_spectral_measure.md",
+        "state": "proved"
+      }
+    }
+  },
+  "source_hashes": {
+    "computations/verification/check_annular_clark_probe.py": "185fcecab3dd88309d0d5d3f816fc10726fd25be5e656dd68537ec5395b6d716",
+    "computations/verification/verify_native_exact_unitary_logarithmic_hybrid.py": "a4358880eb02be9d27a3468ec6e9b4b867fc3932688588c97078464ee26c3554",
+    "computations/verification/verify_native_low_entropy_Choi.py": "365643b523babbdd711517eabcca7934ed27314fa81a74363b5ae21d64745ffe",
+    "formalization/Bgs/NativeAnnularProbeKernel.lean": "912f68103e2ac0d199b26b6163111187c659b3bba5f0e2ae9e1d3cfda33a9f7b",
+    "formalization/Bgs/NativeExactUnitaryPositiveNonpairFinite.lean": "1642ef85b89bd17d7cb824fb355f009d8975e3f21007639c390f7f6a6ffa234e",
+    "formalization/Bgs/NativeLowEntropyChoiFinite.lean": "c98374d769cd81d2922278651eaff31cafa31d155d98eddc1aeb2ee85da88f5f",
+    "mathematics/fixed-map/fixed_power_plane_comb_flatness.md": "6aec282e66796fde647a0751f005397d9c98cd944d13ed1704c5ef5bb2a957fd",
+    "mathematics/fixed-map/native-logarithmic-packet-filter-uniform-phase-and-purity-companion.md": "2c5456b8a363eb2a53fc6602c8111b389a3d6d1a07ee8b7c479a3a30c6bf0a87",
+    "mathematics/fixed-map/native_annular_clark_probe.md": "b6d25dbd42dd672a68c51a81e9bfea4142bbaed4bdd6508c2356b2d7eacc878d",
+    "mathematics/fixed-map/native_arbitrarily_low_entropy_exact_Choi_nonpair_obstruction.md": "06655471ff08e135422329bb260ac7848faf0b8dc2fa524e896a139cdfebc871",
+    "mathematics/fixed-map/native_diffuse_joining_exact_dimensions.md": "a25dcb2c48f35c7302079ff2e98ea9f846b4ce87da6e03f140ce06cd6e1333a4",
+    "mathematics/fixed-map/native_exact_unitary_logarithmic_positive_nonpair_entropy.md": "b035cb6a31930338ce7ab3ea99adaaa9a18105a56daa844acaa306bcb7f0bcfe"
+  },
+  "tree": "1dad027d663c31a392798d59d8b1e258da1ef34b",
+  "union": "e60f44a98c91b13ffd63c2dd00d7b3986ef73bda"
+}

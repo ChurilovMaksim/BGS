@@ -3,7 +3,7 @@
 **Companion to BGS-TRACE-1890.** Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-**Companion to prospective TRACE-1890.** This section uses the actual protected fixed-time stationary-phase trace and the literal \(\tau=10^{-80}\). It gives unconditional lower bounds for the actual unweighted one-body unfolded spectral transport and a specified Fourier component of every matching flux. It does NOT prove the divergent microscopic transport required by the conditional profile/flux theorem, or settle Sine₂. The large limsup uses the actual fixed reference phase of \(M_N\); if one rotates the whole reference artificially by a free \(N\)-dependent scalar, only the rotation-invariant tiny liminf below is asserted.
+**Unconditional protected-trace companion to TRACE1890.** This section uses the actual protected fixed-time stationary-phase trace and the literal \(\tau=10^{-80}\). It gives unconditional lower bounds for the actual unweighted one-body unfolded spectral transport and a specified Fourier component of every matching flux. It does NOT prove the divergent microscopic transport required by the conditional profile/flux theorem, or settle Sine₂. The large limsup uses the actual fixed reference phase of \(M_N\); if one rotates the whole reference artificially by a free \(N\)-dependent scalar, only the rotation-invariant tiny liminf below is asserted.
 
 A simultaneous common rotation of both spectra multiplies the complex trace difference and flux harmonic by the same unit scalar, leaving their moduli and all transport estimates unchanged. This is different from independently rotating the bare reference; (4)–(5) concern the actual common phase alignment specified by the matrices.
 
@@ -59,7 +59,7 @@ by (1)–(2), \(\sin(\pi/43)/\pi-3\tau/500>.0232\), and the fixed-time error van
 
 ## 2. Robustness for actual physical ports, not arbitrary spectrum substitution
 
-The exact fixed-power plane-comb entrywise theorem (mathematics/fixed-map/fixed_power_plane_comb_flatness.md, direct proof dependency of TRACE-433/434) gives \(\max_{x,y}|U_{xy}|\le C/\sqrt N\) at the literal kick for all sufficiently large odd \(N\).
+The [exact fixed-power plane-comb entrywise theorem](fixed_power_plane_comb_flatness.md) (direct proof dependency of TRACE433/434) gives \(\max_{x,y}|U_{xy}|\le C/\sqrt N\) at the literal kick for all sufficiently large odd \(N\).
 
 * For any diagonal unitary \(R_N\) editing at most \(k_N=o(\sqrt N)\) native position phases, \(|\operatorname{Tr}(R_NU)-\operatorname{Tr}U|\le2C k_N/\sqrt N=o(1)\), uniformly over all chosen sites and phases. Thus (3)–(5) remain valid with \(R_NU_N\) in place of \(U_N\), including every coordinate rank-one Clark pin or mixture. No per-pin asymptotic movement hypothesis is used.
 * For a unitary \(R_N\) supported nontrivially on any coordinate subspace of rank \(k_N=o(N^{1/3})\), the same conclusion follows from \(|\operatorname{Tr}((R_N-I)U)|\le2\|P U P\|_1\le 2\sqrt{k_N}\|PUP\|_{\mathrm{HS}}\le2Ck_N^{3/2}/\sqrt N\).

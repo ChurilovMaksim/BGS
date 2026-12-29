@@ -1,0 +1,61 @@
+import Bgs.SaturationRankConstituents
+#check Bgs.SaturationRankConstituents.logBounds
+#print axioms Bgs.SaturationRankConstituents.logBounds
+#check Bgs.SaturationRankConstituents.logEnergyLoss
+#print axioms Bgs.SaturationRankConstituents.logEnergyLoss
+#check Bgs.SaturationRankConstituents.logEnergyNonnegative
+#print axioms Bgs.SaturationRankConstituents.logEnergyNonnegative
+#check Bgs.SaturationRankConstituents.finiteHighTail
+#print axioms Bgs.SaturationRankConstituents.finiteHighTail
+#check Bgs.SaturationRankConstituents.finiteTailSandwich
+#print axioms Bgs.SaturationRankConstituents.finiteTailSandwich
+#check Bgs.SaturationRankConstituents.blockTransfer
+#print axioms Bgs.SaturationRankConstituents.blockTransfer
+#check Bgs.SaturationRankConstituents.finiteMatchedCountBudget
+#print axioms Bgs.SaturationRankConstituents.finiteMatchedCountBudget
+#check Bgs.SaturationRankConstituents.toothBadBudget
+#print axioms Bgs.SaturationRankConstituents.toothBadBudget
+#check Bgs.SaturationRankConstituents.rankBudgetGoodTeeth
+#print axioms Bgs.SaturationRankConstituents.rankBudgetGoodTeeth
+#check Bgs.SaturationRankConstituents.tailCutoffStability
+#print axioms Bgs.SaturationRankConstituents.tailCutoffStability
+#check Bgs.SaturationRankConstituents.N41Row1
+#print axioms Bgs.SaturationRankConstituents.N41Row1
+#check Bgs.SaturationRankConstituents.N41Row2
+#print axioms Bgs.SaturationRankConstituents.N41Row2
+#check Bgs.SaturationRankConstituents.N41Row3
+#print axioms Bgs.SaturationRankConstituents.N41Row3
+#check Bgs.SaturationRankConstituents.N41Row4
+#print axioms Bgs.SaturationRankConstituents.N41Row4
+#check Bgs.SaturationRankConstituents.countComparison
+#print axioms Bgs.SaturationRankConstituents.countComparison
+#check Bgs.SaturationRankConstituents.logRatioStrict
+#print axioms Bgs.SaturationRankConstituents.logRatioStrict
+#check Bgs.SaturationRankConstituents.logResponseStrict
+#print axioms Bgs.SaturationRankConstituents.logResponseStrict
+#check Bgs.SaturationRankConstituents.finiteResponseStrict
+#print axioms Bgs.SaturationRankConstituents.finiteResponseStrict
+#check Bgs.SaturationRankConstituents.finiteKernelDiagonal
+#print axioms Bgs.SaturationRankConstituents.finiteKernelDiagonal
+#check Bgs.SaturationRankConstituents.finiteFejerDiagonalLower
+#print axioms Bgs.SaturationRankConstituents.finiteFejerDiagonalLower
+#check Bgs.SaturationRankConstituents.finiteSymmetricKernelBudget
+#print axioms Bgs.SaturationRankConstituents.finiteSymmetricKernelBudget
+#check Bgs.SaturationRankConstituents.imaginaryFactorNormSq
+#print axioms Bgs.SaturationRankConstituents.imaginaryFactorNormSq
+#check Bgs.SaturationRankConstituents.finiteProductModulus
+#print axioms Bgs.SaturationRankConstituents.finiteProductModulus
+#check Bgs.SaturationRankConstituents.finiteProductNonzero
+#print axioms Bgs.SaturationRankConstituents.finiteProductNonzero
+#check Bgs.SaturationRankConstituents.finiteProductLogModulus
+#print axioms Bgs.SaturationRankConstituents.finiteProductLogModulus
+#check Bgs.SaturationRankConstituents.finiteLowTail
+#print axioms Bgs.SaturationRankConstituents.finiteLowTail
+#check Bgs.SaturationRankConstituents.N41TraceSignPowers
+#print axioms Bgs.SaturationRankConstituents.N41TraceSignPowers
+#check Bgs.SaturationRankConstituents.finiteTau41Guard
+#print axioms Bgs.SaturationRankConstituents.finiteTau41Guard
+#check Bgs.SaturationRankConstituents.exteriorTailPoint
+#print axioms Bgs.SaturationRankConstituents.exteriorTailPoint
+#check Bgs.SaturationRankConstituents.exteriorTailBudget
+#print axioms Bgs.SaturationRankConstituents.exteriorTailBudget

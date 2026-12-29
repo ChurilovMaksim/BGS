@@ -1,0 +1,409 @@
+{
+  "baseline": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "tree": "0224b03e0be658419f014e82a280ef29c4c21b38",
+  "new_path": "formalization/Bgs/StripeQuotientConstituents.lean",
+  "new_sha256": "8c26a374786ffa8f860c06fdab0766d15586d1db4542ec4021aa3d11f09de55b",
+  "new_bytes": 19237,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "4827215af4eed2651e933b3a4253cbfab95fec5226ac94a50aa611bb12465fc3",
+  "required_root_import": "import Bgs.StripeQuotientConstituents",
+  "additional_baseline_sources": {
+    "formalization/Bgs/LowExponentSparseCoarseCosetFinite.lean": "ca77a80e6151682bab4354d912aa698f119f3454fe1d087d5e4512fe5fab4e96",
+    "formalization/Bgs/NativeEqualOffsetBackwardDirectStripeGapFinite.lean": "b11caf3bce4669ad109b939695f76a45a90b8b19a55f1a3be9ba16762c3037c0"
+  },
+  "claim_entries": {
+    "BGS-TRACE-1907": "68315ba966ee9955093a1f9104d089eaa6b1ed7037fb29006f3bbb9c647f40c0",
+    "BGS-TRACE-1908": "2f4c9f1720f1675ee5df2dd27733c302d794a5a396e3b422d37cb1b41b64c00e"
+  },
+  "math_sources": {
+    "mathematics/fixed-map/native_equal_offset_backward_direct_stripe_gap.md": "598ce59c4f2c8342231eb033e80246a857539af34bba9bed727597302cb48e81",
+    "mathematics/fixed-map/rankfree_sparse_large_coarse_coset_cancellation.md": "e99faa6325d2a8f84b94a5806633c18c61c0ea0be75b7329dfb64dada3ee3187"
+  },
+  "reviewed_current_sources": {
+    "mathematics/fixed-map/native_equal_offset_backward_direct_stripe_gap.md": "598ce59c4f2c8342231eb033e80246a857539af34bba9bed727597302cb48e81",
+    "mathematics/fixed-map/rankfree_sparse_large_coarse_coset_cancellation.md": "e99faa6325d2a8f84b94a5806633c18c61c0ea0be75b7329dfb64dada3ee3187"
+  },
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.Analysis.InnerProductSpace.SingularValues": {
+      "source_path": "Mathlib/Analysis/InnerProductSpace/SingularValues.lean",
+      "source_sha256": "ce8193fcd5d226845a71f66b8ca7ad385358916a6e0e688745410ac412ed5c81"
+    },
+    "Mathlib.Analysis.MeanInequalities": {
+      "source_path": "Mathlib/Analysis/MeanInequalities.lean",
+      "source_sha256": "aea57be3b9fba6441497656bbdf98633ab43b41ccbc6a45bde71c5d3e1e9fcdc"
+    },
+    "Mathlib.Tactic.Linarith": {
+      "source_path": "Mathlib/Tactic/Linarith.lean",
+      "source_sha256": "0581fd9f80f34d728ad628e7c1fb5a93d36cb9cb48d469fbc797869e83ebe0a6"
+    },
+    "Mathlib.Tactic.Ring": {
+      "source_path": "Mathlib/Tactic/Ring.lean",
+      "source_sha256": "d3ef5c49ebbd1108ce3f935e5ad95485e143abf02f28c027dba4bb6f3be8196e"
+    },
+    "Mathlib.Tactic.FieldSimp": {
+      "source_path": "Mathlib/Tactic/FieldSimp.lean",
+      "source_sha256": "924a11d74ca2851409f1d78284affbd60c21c9d54ac5bb4fb4676f17cbecb679"
+    },
+    "Mathlib.GroupTheory.Index": {
+      "source_path": "Mathlib/GroupTheory/Index.lean",
+      "source_sha256": "13e9e7c4892b39faaeb35aa203e9c006c9c88f1f0739126329fd4b5ee170cdda"
+    },
+    "Mathlib.Algebra.BigOperators.Ring.Finset": {
+      "source_path": "Mathlib/Algebra/BigOperators/Ring/Finset.lean",
+      "source_sha256": "472cd5000412d8ec35c8b9ee919b2aeedbf0a830033a55009aad436595923809"
+    }
+  },
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "baseline_project_config": {
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "theorem_statement_sha256": {
+    "coefficientNorms": "254a6815095ed145e93fbbdadc03af60eeab6850f21a458ada35fd7adcf478be",
+    "mixedCoefficientSeparation": "41897f6c2aad64ea366569809164ccc5f16115442f6ac2422f149bc9a5c31b32",
+    "exactMixedSolve": "e7fc5d76f0b24695bf2f63753a110081c370991c42ecd230d2e524a7eb08a322",
+    "unitPowerLipschitz": "8e32497f4735c05a043fa0a75719b050a57bc9a55b41db9cbe7a0e83709db10f",
+    "unitProductCorrection": "32ee0e01c2a5abaa592e6aefa4c070bd84c3772abf5109dbb0dfaefea62dbff9",
+    "matchedToRobust": "45be69f1932841b568dfc571f75c3f7b64195a43ca4927454add1b0259a4450a",
+    "stripeErrorAbsorption": "83e4e8387655315aa791699d33b67ec862a23e88bcbabf7b15889542faa57cd0",
+    "twoStepLossArithmetic": "bfecf74b3b07a20514bc8027d803c996597a4f2ab4b58ea633f97f845ff43a00",
+    "z0SquareSeparation": "b20907338e6cfafe8500a4831bcae51ad0ad827aa88d2010c1862dbe4ff2ad9e",
+    "z0SeventhSeparation": "a471e0f14e16f5a6b5dea25d1f17b612666890760edf5bc8544f30cef92e8fa5",
+    "normReverseDifference": "23ee50f164f6cdf6ef1b576a74b7b70c2c4c0478e6e795acbd49f9927dec2ec6",
+    "geom7AtNegOne": "7a2e6ad1cd3a944258653649b38115eea4086ca99d23eb22e5a7ca6f09ff4ab2",
+    "geom7NearNegOne": "27d49278b48e6f47e65b378c9ca5bf82e3664880b3551d71efb48b0879da597a",
+    "matchedPhaseDetection": "ff5951e179835ad7552333d03c30a133282a68ef7f910a40caa315b6c61059fd",
+    "matchedDifferenceFactor": "b9aa4872c9c917409040baf35fd3ecf0772a8cbd1e86db44229936d8dd6c86cb",
+    "normalizedDifferenceTwo": "71938eef953caf10973584ea739851a8c2777ebc2147c9d3a6969254e882be44",
+    "normalizedDifferenceSeven": "0d12efd18bbf4b28aaa87d14dfb5d395f765080bcb54607e4f0067a55621bf08",
+    "matchedPositionSeparation": "252d63a57037f93a5ba138b2615c1218e5e77b26cb044e0c7905a58e2b732a40",
+    "quotientKernelIntersectionCard": "3b1311c9f12aa8300cc0de2771b86af934bceb18359fb2daad69584a7d28dc6e",
+    "residualCosetIntersection": "5ed01d1558fd885bfc4268f686a7c1b8217e2a7c83e2bb75761bbd0f43bb27ec",
+    "subgroupIntersectionExponent": "ac92eda277ee949ffea928314f81c19e841487ec9ff0fb8760ec8e25de3f9bf5",
+    "affineFiberCard": "6446f24f0318ccd77dc316615231b9378826dd105e10685584f1908fdf94a330",
+    "affineFiberEmpty": "5ed8a028322bb2ba4a91d9972883189728551bb12d52909086427a3ef4dfb82d",
+    "lowExponentKill": "87b1fbac1a5f31a34d62c01972b36e46fb6eebd45f6ba1c322c2585b0540f116",
+    "hiddenRepresentationBound": "506188b76b892d2df5cd0b394e90e6085e98584f31cba0f1d88cb72a4711e2c6",
+    "robustPositionSeparation": "fd2cf8271865d06e36e8855bf54a25163e029a8f9c55b301c6ef9636f4288d5c",
+    "twoStepActualLoss": "1a5d5c3bf0734fc7e900f0e9012bf227ba009af2e06df8c8689065abf0799284",
+    "squaredLossToNormGap": "be530d98068d35ffbaf658c67b171e5eae2a05e31d6bab969ea07d4c2d7dbe61",
+    "actualConservativeGap": "836f31c544f36a51735bcae6cacf3932f82c8da873f950f6c482cad153307c55",
+    "exactPrimitiveReconstruct": "af8f0e2e63f5d64d8feea181fe891f60e5b0b69d67f386515a2b5639bef3751e",
+    "finiteEntryL2": "5dbab4fb51fad27f1708d121a9101e12a21bac0341ac124c597e6e41026d6abb"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.StripeQuotientConstituents.coefficientNorms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.mixedCoefficientSeparation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.exactMixedSolve": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.unitPowerLipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.unitProductCorrection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.matchedToRobust": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.stripeErrorAbsorption": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.twoStepLossArithmetic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.z0SquareSeparation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.z0SeventhSeparation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.normReverseDifference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.geom7AtNegOne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.geom7NearNegOne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.matchedPhaseDetection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.matchedDifferenceFactor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.normalizedDifferenceTwo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.normalizedDifferenceSeven": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.matchedPositionSeparation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.quotientKernelIntersectionCard": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.residualCosetIntersection": [
+      "propext"
+    ],
+    "Bgs.StripeQuotientConstituents.subgroupIntersectionExponent": [
+      "propext"
+    ],
+    "Bgs.StripeQuotientConstituents.affineFiberCard": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.affineFiberEmpty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.lowExponentKill": [
+      "propext"
+    ],
+    "Bgs.StripeQuotientConstituents.hiddenRepresentationBound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.robustPositionSeparation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.twoStepActualLoss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.squaredLossToNormGap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.actualConservativeGap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.exactPrimitiveReconstruct": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.finiteEntryL2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "import_axioms": {
+    "Bgs.StripeQuotientConstituents.coefficientNorms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.mixedCoefficientSeparation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.exactMixedSolve": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.unitPowerLipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.unitProductCorrection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.matchedToRobust": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.stripeErrorAbsorption": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.twoStepLossArithmetic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.z0SquareSeparation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.z0SeventhSeparation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.normReverseDifference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.geom7AtNegOne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.geom7NearNegOne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.matchedPhaseDetection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.matchedDifferenceFactor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.normalizedDifferenceTwo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.normalizedDifferenceSeven": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.matchedPositionSeparation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.quotientKernelIntersectionCard": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.residualCosetIntersection": [
+      "propext"
+    ],
+    "Bgs.StripeQuotientConstituents.subgroupIntersectionExponent": [
+      "propext"
+    ],
+    "Bgs.StripeQuotientConstituents.affineFiberCard": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.affineFiberEmpty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.lowExponentKill": [
+      "propext"
+    ],
+    "Bgs.StripeQuotientConstituents.hiddenRepresentationBound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.robustPositionSeparation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.twoStepActualLoss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.squaredLossToNormGap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.actualConservativeGap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.exactPrimitiveReconstruct": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.StripeQuotientConstituents.finiteEntryL2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "fresh_post_reset": true,
+  "artifact_sha256": {
+    "stripe-quotient.patch": "e34028776659b729bf782f9921a50d08996e394a76d9a5820186c06e59638d1e",
+    "Module.log": "9e487b79307780e3a48202a994c10138e272cbaaac5748537b1321b84d53fef1",
+    "ImportCheck.lean": "38672965d83ad45036b68b24592dafbc152947833bfea714fbac698252768618",
+    "ImportCheck.log": "fcc04c1d36e54df731a4212cbc656b96d595b7f81d11796fd5044853b4fb83fd",
+    "named_constituents.json": "5ee7333fa07552b5537a96232ab76c64c8456ef4fb3908c5dfa87b6186d6884e",
+    "independent_stripe_quotient.py": "997c9d8653fce983adce045bf0ff8295d2fc1a61915fa3e92d880dff457a45fd",
+    "independent.log": "6f1b4c4a36aec5f1def002ed4017031cde50d59e0aa63e968e93885a20f86acd",
+    "independent-O.log": "6f1b4c4a36aec5f1def002ed4017031cde50d59e0aa63e968e93885a20f86acd",
+    "stripe-quotient-review.md": "8e469e18534eb3aea2c647f19e2fc14a05b2fef8fe4d45dfba08d1bfaa4e7769",
+    "replay_cycle44.py": "13a60203adbd9407aa624a992132762ef8a5ac0b146452683799ef911d5654c2"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "claims": [
+    {
+      "audit": "record/audits/legacy_batch124_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch124_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-1915",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_constituent": "formalization/Bgs/PowerWeightedPhaseDecoderFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 13 named declarations across both claims; ordinary axioms only)",
+      "registered_state": "proved",
+      "scope": "Actual real-power weights q∈[−1000,1000] for full/primitive roots, all structural characters at genuine nonzero phase harmonics |h|≤cN; exponential relative cancellation, q=2 absolute. Generic fixed-order complex winding decoder and energy-weighted phase law with controlled masks. No coefficient ℓ¹ or unweighted fixed-pin trace claim."
+    },
+    {
+      "audit": "record/audits/legacy_batch124_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch124_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-1916",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_constituent": "formalization/Bgs/BalancedCentralizerCoarseCosetFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 13 named declarations across both claims; ordinary axioms only)",
+      "registered_state": "proved",
+      "scope": "Arbitrary commuting integral matrix blocks with no a priori sparse support or coefficient height bound; one low-determinant row/column for unrestricted root cancellation and all nonzero low-determinant coefficients for exact distinct primitive strata. Balance with powers of L and preserve arbitrary low-exponent coarse quotient/hidden isolates. No bound for arbitrary unmarked offset union or full BGS."
+    }
+  ],
+  "date": "2026-12-29",
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "scope": "Independent scientific referee review TRACE1915–1916, exact finite checks, registered replay and named existing Lean constituents. No unmarked fixed-pin limit or full BGS."
+}

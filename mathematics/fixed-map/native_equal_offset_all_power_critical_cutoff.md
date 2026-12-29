@@ -3,13 +3,13 @@
 **Companion to BGS-TRACE-1909.** Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-**Separate endpoint refinement of the independently audited all-power semiclassical norm-gap theorem, not a change to that proof.** Retain its exact literal native equal-offset two-traceless compression \(A=P V P\), and its already proved estimates (5), (10)--(13). In particular \(c_{\rm cl}>0\) denotes the fixed classical all-power Poincaré constant, \(C\) the fixed comparison constant in (10), and \(C_*\) the fixed primitive-defect tail constant in (12). The constants are independent of \(N,K\) and of the matrix vector.
+**Critical endpoint refinement of the all-power semiclassical norm-gap theorem.** Retain its exact literal native equal-offset two-traceless compression \(A=P V P\), and its already proved estimates (5), (10)--(13). In particular \(c_{\rm cl}>0\) denotes the fixed classical all-power Poincaré constant, \(C\) the fixed comparison constant in (10), and \(C_*\) the fixed primitive-defect tail constant in (12). The constants are independent of \(N,K\) and of the matrix vector.
 
 **Corollary.** For a map-dependent fixed constant \(c_0>0\), for all sufficiently large odd \(N\),
 \[
                         \boxed{\quad\|A^2\|\le1-c_0 N^{-2/3}.\quad}        \tag{1}
 \]
-Hence the true norm powers at clocks \(m\asymp N\) decay at least as \(\exp(-c_1 N^{1/3})\). No other monitor sectors or full pin conclusion is asserted.
+Hence the true norm powers at clocks \(m\asymp N\) decay at least as \(\exp(-c_1 N^{1/3})\), where \(c_1>0\) also depends on the fixed positive lower clock ratio. No other monitor sectors or full pin conclusion is asserted.
 
 **Proof.** Replace \(c_{\rm cl}\) by \(\min(c_{\rm cl},1)\) if needed. Choose a fixed number \(0<\epsilon<1\) sufficiently small that \(C\epsilon^3\le c_{\rm cl}/16\), and a fixed \(\lambda>0\) sufficiently small that
 \[

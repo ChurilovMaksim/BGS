@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle41/independent.py", line 126, in <module>
+    if x==(0,0):ck(all(a==(0,0) for a in carry) != (flag=='--bad-zero'),'identity all-zero control')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle41/independent.py", line 11, in ck
+    if not b: raise ArithmeticError(label)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: identity all-zero control

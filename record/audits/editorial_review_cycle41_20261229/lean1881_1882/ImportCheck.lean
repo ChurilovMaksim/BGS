@@ -1,0 +1,78 @@
+import Bgs.CalendarJoiningConstituents
+
+#check Bgs.CalendarJoiningConstituents.unnormalized_plancherel
+#print axioms Bgs.CalendarJoiningConstituents.unnormalized_plancherel
+#check Bgs.CalendarJoiningConstituents.normalized_plancherel
+#print axioms Bgs.CalendarJoiningConstituents.normalized_plancherel
+#check Bgs.CalendarJoiningConstituents.normalized_plancherel_sup
+#print axioms Bgs.CalendarJoiningConstituents.normalized_plancherel_sup
+#check Bgs.CalendarJoiningConstituents.normalized_difference
+#print axioms Bgs.CalendarJoiningConstituents.normalized_difference
+#check Bgs.CalendarJoiningConstituents.normalized_scalar_zero
+#print axioms Bgs.CalendarJoiningConstituents.normalized_scalar_zero
+#check Bgs.CalendarJoiningConstituents.finite_lp_power_embedding
+#print axioms Bgs.CalendarJoiningConstituents.finite_lp_power_embedding
+#check Bgs.CalendarJoiningConstituents.finite_lp_budget
+#print axioms Bgs.CalendarJoiningConstituents.finite_lp_budget
+#check Bgs.CalendarJoiningConstituents.finite_lp_minkowski
+#print axioms Bgs.CalendarJoiningConstituents.finite_lp_minkowski
+#check Bgs.CalendarJoiningConstituents.lp_from_l2
+#print axioms Bgs.CalendarJoiningConstituents.lp_from_l2
+#check Bgs.CalendarJoiningConstituents.common_calendar_lp
+#print axioms Bgs.CalendarJoiningConstituents.common_calendar_lp
+#check Bgs.CalendarJoiningConstituents.common_calendar_uniform_l2
+#print axioms Bgs.CalendarJoiningConstituents.common_calendar_uniform_l2
+#check Bgs.CalendarJoiningConstituents.boolean_reconstruction
+#print axioms Bgs.CalendarJoiningConstituents.boolean_reconstruction
+#check Bgs.CalendarJoiningConstituents.boolean_under_total
+#print axioms Bgs.CalendarJoiningConstituents.boolean_under_total
+#check Bgs.CalendarJoiningConstituents.boolean_term_norm
+#print axioms Bgs.CalendarJoiningConstituents.boolean_term_norm
+#check Bgs.CalendarJoiningConstituents.boolean_congr
+#print axioms Bgs.CalendarJoiningConstituents.boolean_congr
+#check Bgs.CalendarJoiningConstituents.boolean_zero_function
+#print axioms Bgs.CalendarJoiningConstituents.boolean_zero_function
+#check Bgs.CalendarJoiningConstituents.boolean_selected_head_zero
+#print axioms Bgs.CalendarJoiningConstituents.boolean_selected_head_zero
+#check Bgs.CalendarJoiningConstituents.length_trigger_exp_split
+#print axioms Bgs.CalendarJoiningConstituents.length_trigger_exp_split
+#check Bgs.CalendarJoiningConstituents.pattern_pushforward
+#print axioms Bgs.CalendarJoiningConstituents.pattern_pushforward
+#check Bgs.CalendarJoiningConstituents.pattern_tv_upper
+#print axioms Bgs.CalendarJoiningConstituents.pattern_tv_upper
+#check Bgs.CalendarJoiningConstituents.aligning_phase
+#print axioms Bgs.CalendarJoiningConstituents.aligning_phase
+#check Bgs.CalendarJoiningConstituents.pattern_tv_attained
+#print axioms Bgs.CalendarJoiningConstituents.pattern_tv_attained
+#check Bgs.CalendarJoiningConstituents.folded_exponent
+#print axioms Bgs.CalendarJoiningConstituents.folded_exponent
+#check Bgs.CalendarJoiningConstituents.product_factor_mass
+#print axioms Bgs.CalendarJoiningConstituents.product_factor_mass
+#check Bgs.CalendarJoiningConstituents.product_conditional_mass
+#print axioms Bgs.CalendarJoiningConstituents.product_conditional_mass
+#check Bgs.CalendarJoiningConstituents.finite_conditional_support
+#print axioms Bgs.CalendarJoiningConstituents.finite_conditional_support
+#check Bgs.CalendarJoiningConstituents.mixture_support
+#print axioms Bgs.CalendarJoiningConstituents.mixture_support
+#check Bgs.CalendarJoiningConstituents.product_support
+#print axioms Bgs.CalendarJoiningConstituents.product_support
+#check Bgs.CalendarJoiningConstituents.common_branch_product_support
+#print axioms Bgs.CalendarJoiningConstituents.common_branch_product_support
+#check Bgs.CalendarJoiningConstituents.product_axis_constant
+#print axioms Bgs.CalendarJoiningConstituents.product_axis_constant
+#check Bgs.CalendarJoiningConstituents.shore_sum_eliminate
+#print axioms Bgs.CalendarJoiningConstituents.shore_sum_eliminate
+#check Bgs.CalendarJoiningConstituents.matrix2_unit_surjective
+#print axioms Bgs.CalendarJoiningConstituents.matrix2_unit_surjective
+#check Bgs.CalendarJoiningConstituents.hyperbolic_clock_nonsingular
+#print axioms Bgs.CalendarJoiningConstituents.hyperbolic_clock_nonsingular
+#check Bgs.CalendarJoiningConstituents.hyperbolic_clock_inverse
+#print axioms Bgs.CalendarJoiningConstituents.hyperbolic_clock_inverse
+#check Bgs.CalendarJoiningConstituents.common_calendar_uniform_l1
+#print axioms Bgs.CalendarJoiningConstituents.common_calendar_uniform_l1
+#check Bgs.CalendarJoiningConstituents.rectangle_product_class
+#print axioms Bgs.CalendarJoiningConstituents.rectangle_product_class
+#check Bgs.CalendarJoiningConstituents.finite_uniform_fiber_bound
+#print axioms Bgs.CalendarJoiningConstituents.finite_uniform_fiber_bound
+#check Bgs.CalendarJoiningConstituents.boolean_selected_zero
+#print axioms Bgs.CalendarJoiningConstituents.boolean_selected_zero

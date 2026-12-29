@@ -12,8 +12,7 @@ For fixed arbitrary \(r,s\ge1\), let \(C\) be an \(r\times s\) matrix of two-dim
  C_{ij}=\sum_{\nu=1}^{K} a_{ij,\nu}L^{t_{ij,\nu}},
  \quad t_{ij,\nu}\in\mathbb Z,\quad |a_{ij,\nu}|\le\exp(o(N)),
 \]
-with \(K\) fixed and all \(a_{ij,
-u}\) integers; coefficients and dates and choice of row may vary with the clock tuple. Assume at least one coefficient in each column is nondegenerate, with
+with \(K\) fixed and all \(a_{ij,\nu}\) integers; coefficients and dates and choice of row may vary with the clock tuple. Assume at least one coefficient in each column is nondegenerate, with
 \[
  \log|\det C_{i(j),j}|=o(N/\log(2N))              \tag{1}
 \]

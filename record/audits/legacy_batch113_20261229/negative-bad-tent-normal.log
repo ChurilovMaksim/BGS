@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle41/independent.py", line 60, in <module>
+    ck(exact==wanted*(2 if flag=='--bad-tent' else 1),'weighted simplex full tent')
+  File "/workspace/shared/bgs-editor-fm-cycle41/independent.py", line 11, in ck
+    if not b: raise ArithmeticError(label)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: weighted simplex full tent

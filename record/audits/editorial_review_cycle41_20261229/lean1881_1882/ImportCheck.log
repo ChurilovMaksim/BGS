@@ -1,0 +1,162 @@
+Bgs.CalendarJoiningConstituents.unnormalized_plancherel.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} [DecidableEq κ]
+  (A : Finset ι) (K : Finset κ) (χ : ι → κ → ℂ) (F : κ → ℂ)
+  (horth : ∀ x ∈ K, ∀ y ∈ K, ∑ a ∈ A, (starRingEnd ℂ) (χ a x) * χ a y = if x = y then ↑K.card else 0) :
+  ∑ a ∈ A, Complex.normSq (∑ x ∈ K, F x * (starRingEnd ℂ) (χ a x)) = ↑K.card * ∑ x ∈ K, Complex.normSq (F x)
+'Bgs.CalendarJoiningConstituents.unnormalized_plancherel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.normalized_plancherel.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} [DecidableEq κ]
+  (A : Finset ι) (K : Finset κ) (χ : ι → κ → ℂ) (F : κ → ℂ) (hK : K.Nonempty)
+  (horth : ∀ x ∈ K, ∀ y ∈ K, ∑ a ∈ A, (starRingEnd ℂ) (χ a x) * χ a y = if x = y then ↑K.card else 0) :
+  ∑ a ∈ A, ‖Bgs.CalendarJoiningConstituents.fourierCoeff K χ F a‖ ^ 2 = (∑ x ∈ K, ‖F x‖ ^ 2) / ↑K.card
+'Bgs.CalendarJoiningConstituents.normalized_plancherel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.normalized_plancherel_sup.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} [DecidableEq κ]
+  (A : Finset ι) (K : Finset κ) (χ : ι → κ → ℂ) (F : κ → ℂ) (B : ℝ) (hB : 0 ≤ B) (hK : K.Nonempty)
+  (horth : ∀ x ∈ K, ∀ y ∈ K, ∑ a ∈ A, (starRingEnd ℂ) (χ a x) * χ a y = if x = y then ↑K.card else 0)
+  (hF : ∀ x ∈ K, ‖F x‖ ≤ B) : ∑ a ∈ A, ‖Bgs.CalendarJoiningConstituents.fourierCoeff K χ F a‖ ^ 2 ≤ B ^ 2
+'Bgs.CalendarJoiningConstituents.normalized_plancherel_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.normalized_difference.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} (K : Finset κ)
+  (χ : ι → κ → ℂ) (F G : κ → ℂ) (a : ι) :
+  Bgs.CalendarJoiningConstituents.fourierCoeff K χ (fun x => F x - G x) a =
+    Bgs.CalendarJoiningConstituents.fourierCoeff K χ F a - Bgs.CalendarJoiningConstituents.fourierCoeff K χ G a
+'Bgs.CalendarJoiningConstituents.normalized_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.normalized_scalar_zero.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} (K : Finset κ)
+  (χ : ι → κ → ℂ) (a : ι) (u : ℂ) (h : ∑ x ∈ K, χ a x = 0) :
+  Bgs.CalendarJoiningConstituents.fourierCoeff K χ (fun x => u) a = 0
+'Bgs.CalendarJoiningConstituents.normalized_scalar_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.finite_lp_power_embedding.{u_1} {ι : Type u_1} (S : Finset ι) (x : ι → ℝ) (p : ℝ)
+  (hp : 1 ≤ p) (hp2 : p ≤ 2) (hx : ∀ (i : ι), 0 ≤ x i) :
+  ∑ i ∈ S, x i ^ p ≤ ↑S.card ^ (1 - p / 2) * (∑ i ∈ S, x i ^ 2) ^ (p / 2)
+'Bgs.CalendarJoiningConstituents.finite_lp_power_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.finite_lp_budget.{u_1} {ι : Type u_1} (S : Finset ι) (x : ι → ℝ) (p B : ℝ) (hp : 1 ≤ p)
+  (hp2 : p ≤ 2) (hx : ∀ (i : ι), 0 ≤ x i) (hB : 0 ≤ B) (hS : ∑ i ∈ S, x i ^ 2 ≤ B ^ 2) :
+  ∑ i ∈ S, x i ^ p ≤ ↑S.card ^ (1 - p / 2) * B ^ p
+'Bgs.CalendarJoiningConstituents.finite_lp_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.finite_lp_minkowski.{u_1} {ι : Type u_1} (S : Finset ι) (x y : ι → ℂ) (p : ℝ)
+  (hp : 1 ≤ p) :
+  Bgs.CalendarJoiningConstituents.lpNorm S (fun i => x i + y i) p ≤
+    Bgs.CalendarJoiningConstituents.lpNorm S x p + Bgs.CalendarJoiningConstituents.lpNorm S y p
+'Bgs.CalendarJoiningConstituents.finite_lp_minkowski' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.lp_from_l2.{u_1} {ι : Type u_1} (S : Finset ι) (x : ι → ℂ) (p E : ℝ) (hp : 1 ≤ p)
+  (hp2 : p ≤ 2) (hE : 0 ≤ E) (h : ∑ i ∈ S, ‖x i‖ ^ 2 ≤ E ^ 2) :
+  Bgs.CalendarJoiningConstituents.lpNorm S x p ≤ ↑S.card ^ (1 / p - 1 / 2) * E
+'Bgs.CalendarJoiningConstituents.lp_from_l2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.common_calendar_lp.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} [DecidableEq κ]
+  (S : Finset ι) (I : Finset κ) (assign : ι → κ) (C D : ι → ℂ) (B : κ → ℝ) (p E : ℝ) (hp : 1 ≤ p) (hp2 : p ≤ 2)
+  (hE : 0 ≤ E) (hB : ∀ i ∈ I, 0 ≤ B i) (hm : ∀ a ∈ S, assign a ∈ I)
+  (hgroup : ∀ i ∈ I, ∑ a ∈ S with assign a = i, ‖D a‖ ^ 2 ≤ B i ^ 2) (herror : ∑ a ∈ S, ‖C a - D a‖ ^ 2 ≤ E ^ 2) :
+  Bgs.CalendarJoiningConstituents.lpNorm S C p ≤
+    (∑ i ∈ I, ↑{a ∈ S | assign a = i}.card ^ (1 - p / 2) * B i ^ p) ^ (1 / p) + ↑S.card ^ (1 / p - 1 / 2) * E
+'Bgs.CalendarJoiningConstituents.common_calendar_lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.common_calendar_uniform_l2.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} [DecidableEq κ]
+  (S : Finset ι) (I : Finset κ) (assign : ι → κ) (C D : ι → ℂ) (B E : ℝ) (hB : 0 ≤ B) (hE : 0 ≤ E)
+  (hm : ∀ a ∈ S, assign a ∈ I) (hgroup : ∀ i ∈ I, ∑ a ∈ S with assign a = i, ‖D a‖ ^ 2 ≤ B ^ 2)
+  (herror : ∑ a ∈ S, ‖C a - D a‖ ^ 2 ≤ E ^ 2) : Bgs.CalendarJoiningConstituents.lpNorm S C 2 ≤ √↑I.card * B + E
+'Bgs.CalendarJoiningConstituents.common_calendar_uniform_l2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.boolean_reconstruction (f : List ℕ → ℂ) (xs : List ℕ) :
+  (List.map (Bgs.CalendarJoiningConstituents.booleanTerm f xs) (Bgs.CalendarJoiningConstituents.masks xs.length)).sum =
+    f xs
+'Bgs.CalendarJoiningConstituents.boolean_reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.boolean_under_total (f : List ℕ → ℂ) (xs : List ℕ) (ys : List Bool) (T : ℕ)
+  (h : ∀ (z : List ℕ), z.sum < T → f z = 0) (hs : Bgs.CalendarJoiningConstituents.selectedTotal xs ys < T) :
+  Bgs.CalendarJoiningConstituents.booleanTerm f xs ys = 0
+'Bgs.CalendarJoiningConstituents.boolean_under_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.boolean_term_norm (f : List ℕ → ℂ) (xs : List ℕ) (ys : List Bool) (M : ℝ) (hM : 0 ≤ M)
+  (hf : ∀ (z : List ℕ), ‖f z‖ ≤ M) :
+  ‖Bgs.CalendarJoiningConstituents.booleanTerm f xs ys‖ ≤ 2 ^ Bgs.CalendarJoiningConstituents.selectedCount ys * M
+'Bgs.CalendarJoiningConstituents.boolean_term_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.boolean_congr (f g : List ℕ → ℂ) (xs : List ℕ) (ys : List Bool)
+  (h : ∀ (z : List ℕ), f z = g z) :
+  Bgs.CalendarJoiningConstituents.booleanTerm f xs ys = Bgs.CalendarJoiningConstituents.booleanTerm g xs ys
+'Bgs.CalendarJoiningConstituents.boolean_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.boolean_zero_function (xs : List ℕ) (ys : List Bool) :
+  Bgs.CalendarJoiningConstituents.booleanTerm (fun x => 0) xs ys = 0
+'Bgs.CalendarJoiningConstituents.boolean_zero_function' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.boolean_selected_head_zero (f : List ℕ → ℂ) (xs : List ℕ) (ys : List Bool) :
+  Bgs.CalendarJoiningConstituents.booleanTerm f (0 :: xs) (true :: ys) = 0
+'Bgs.CalendarJoiningConstituents.boolean_selected_head_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.length_trigger_exp_split (b B T q L : ℝ) (hb : 0 ≤ b) (hT : T ≤ B) (hL : q * L ≤ B) :
+  Real.exp (-b * B) ≤ Real.exp (-b * T / 2) * Real.exp (-b * q * L / 2)
+'Bgs.CalendarJoiningConstituents.length_trigger_exp_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.pattern_pushforward.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} [DecidableEq κ]
+  (S : Finset ι) (I : Finset κ) (P : ι → κ) (C : ι → ℂ) (f : κ → ℂ) (h : ∀ a ∈ S, P a ∈ I) :
+  ∑ a ∈ S, C a * f (P a) = ∑ j ∈ I, (∑ a ∈ S with P a = j, C a) * f j
+'Bgs.CalendarJoiningConstituents.pattern_pushforward' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.pattern_tv_upper.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} [DecidableEq κ] (S : Finset ι)
+  (I : Finset κ) (P : ι → κ) (C : ι → ℂ) (f : κ → ℂ) (h : ∀ a ∈ S, P a ∈ I) (hf : ∀ j ∈ I, ‖f j‖ ≤ 1) :
+  ‖∑ a ∈ S, C a * f (P a)‖ ≤ ∑ j ∈ I, ‖∑ a ∈ S with P a = j, C a‖
+'Bgs.CalendarJoiningConstituents.pattern_tv_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.aligning_phase (z : ℂ) :
+  ‖Bgs.CalendarJoiningConstituents.aligningPhase z‖ ≤ 1 ∧ z * Bgs.CalendarJoiningConstituents.aligningPhase z = ↑‖z‖
+'Bgs.CalendarJoiningConstituents.aligning_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.pattern_tv_attained.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} [DecidableEq κ]
+  (S : Finset ι) (I : Finset κ) (P : ι → κ) (C : ι → ℂ) (h : ∀ a ∈ S, P a ∈ I) :
+  ∃ f, (∀ j ∈ I, ‖f j‖ ≤ 1) ∧ ∑ a ∈ S, C a * f (P a) = ↑(∑ j ∈ I, ‖∑ a ∈ S with P a = j, C a‖)
+'Bgs.CalendarJoiningConstituents.pattern_tv_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.folded_exponent (m g k B E P : ℝ) (hk : 2 ≤ k) (hB : 0 ≤ B) (hm : m = k * g)
+  (hE : E = m - B) (hP : E / k ≤ P) : g + E - P - m ≤ -B / 2
+'Bgs.CalendarJoiningConstituents.folded_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.product_factor_mass.{u_1, u_2, u_3, u_4} {ι : Type u_1} {κ : Type u_2} {α : Type u_3}
+  {β : Type u_4} [DecidableEq α] [DecidableEq β] (S : Finset ι) (U : Finset κ) (s : ι → α) (u : κ → β) (w : ι → ℝ)
+  (v : κ → ℝ) (a : α) (b : β) :
+  ∑ i ∈ S with s i = a, ∑ j ∈ U with u j = b, w i * v j = (∑ i ∈ S with s i = a, w i) * ∑ j ∈ U with u j = b, v j
+'Bgs.CalendarJoiningConstituents.product_factor_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.product_conditional_mass (w v M N : ℝ) (_hM : 0 < M) (_hN : 0 < N) :
+  w * v / (M * N) = w / M * (v / N)
+'Bgs.CalendarJoiningConstituents.product_conditional_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.finite_conditional_support (w v M N : ℝ) (hM : 0 < M) (hN : 0 < N) (h : 0 < w ↔ 0 < v) :
+  0 < w / M ↔ 0 < v / N
+'Bgs.CalendarJoiningConstituents.finite_conditional_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.mixture_support.{u_1} {ι : Type u_1} (S : Finset ι) (i₀ : ι) (w K : ι → ℝ)
+  (hi₀ : i₀ ∈ S) (hw : ∀ i ∈ S, 0 < w i) (hK : ∀ i ∈ S, 0 ≤ K i) (he : ∀ i ∈ S, 0 < K i ↔ 0 < K i₀) :
+  0 < ∑ i ∈ S, w i * K i ↔ 0 < K i₀
+'Bgs.CalendarJoiningConstituents.mixture_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.product_support.{u_1} {ι : Type u_1} (S : Finset ι) (a b : ι → ℝ)
+  (ha : ∀ i ∈ S, 0 ≤ a i) (hb : ∀ i ∈ S, 0 ≤ b i) (h : ∀ i ∈ S, 0 < a i ↔ 0 < b i) : 0 < ∏ i ∈ S, a i ↔ 0 < ∏ i ∈ S, b i
+'Bgs.CalendarJoiningConstituents.product_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.common_branch_product_support.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} (S : Finset ι)
+  (R : Finset κ) (i₀ : ι) (w : ι → ℝ) (K : ι → κ → ℝ) (hi₀ : i₀ ∈ S) (hw : ∀ i ∈ S, 0 < w i)
+  (hK : ∀ i ∈ S, ∀ j ∈ R, 0 ≤ K i j) (he : ∀ i ∈ S, ∀ j ∈ R, 0 < K i j ↔ 0 < K i₀ j) :
+  0 < ∑ i ∈ S, w i * ∏ j ∈ R, K i j ↔ 0 < ∏ j ∈ R, ∑ i ∈ S, w i * K i j
+'Bgs.CalendarJoiningConstituents.common_branch_product_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CalendarJoiningConstituents.product_axis_constant.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} (S : Finset ι)
+  (U : Finset κ) (w : ι → ℝ) (v : κ → ℝ) (F : ι → κ → ℝ) (g : ι → ℝ) (h : κ → ℝ) (i₀ : ι) (j₀ : κ) (hi₀ : i₀ ∈ S)
+  (hj₀ : j₀ ∈ U) (hwi : 0 < w i₀) (hvj : 0 < v j₀) (hleft : ∀ i ∈ S, ∀ j ∈ U, 0 < w i → 0 < v j → F i j = g i)
+  (hright : ∀ i ∈ S, ∀ j ∈ U, 0 < w i → 0 < v j → F i j = h j) (i : ι) :
+  i ∈ S → ∀ j ∈ U, 0 < w i → 0 < v j → F i j = F i₀ j₀
+'Bgs.CalendarJoiningConstituents.product_axis_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.shore_sum_eliminate.{u_1} {ι : Type u_1} (S : Finset ι) (a y : ι → ℝ) (b : ℝ) :
+  ∑ i ∈ S, a i * y i = b * ∑ i ∈ S, y i + ∑ i ∈ S, (a i - b) * y i
+'Bgs.CalendarJoiningConstituents.shore_sum_eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.matrix2_unit_surjective.{u_1} {R : Type u_1} [CommRing R] (a b c d u : R)
+  (h : (a * d - b * c) * u = 1) (y₁ y₂ : R) : ∃ x₁ x₂, a * x₁ + b * x₂ = y₁ ∧ c * x₁ + d * x₂ = y₂
+'Bgs.CalendarJoiningConstituents.matrix2_unit_surjective' depends on axioms: [propext, Quot.sound]
+Bgs.CalendarJoiningConstituents.hyperbolic_clock_nonsingular (l : ℝ) (hl : 1 < l) (m n : ℤ) (h : m ≠ n) :
+  (l ^ m - l ^ n) * (l ^ (-m) - l ^ (-n)) ≠ 0
+'Bgs.CalendarJoiningConstituents.hyperbolic_clock_nonsingular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CalendarJoiningConstituents.hyperbolic_clock_inverse (l : ℝ) (hl : 1 < l) (m n : ℤ) (h : m ≠ n) (y₁ y₂ : ℝ) :
+  ∃ x₁ x₂, (l ^ m - l ^ n) * x₁ = y₁ ∧ (l ^ (-m) - l ^ (-n)) * x₂ = y₂
+'Bgs.CalendarJoiningConstituents.hyperbolic_clock_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.common_calendar_uniform_l1.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} [DecidableEq κ]
+  (S : Finset ι) (I : Finset κ) (assign : ι → κ) (C D : ι → ℂ) (B E : ℝ) (hB : 0 ≤ B) (hE : 0 ≤ E)
+  (hm : ∀ a ∈ S, assign a ∈ I) (hgroup : ∀ i ∈ I, ∑ a ∈ S with assign a = i, ‖D a‖ ^ 2 ≤ B ^ 2)
+  (herror : ∑ a ∈ S, ‖C a - D a‖ ^ 2 ≤ E ^ 2) : ∑ a ∈ S, ‖C a‖ ≤ √↑S.card * (√↑I.card * B + E)
+'Bgs.CalendarJoiningConstituents.common_calendar_uniform_l1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.rectangle_product_class.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} (S : Finset ι)
+  (U : Finset κ) (w : ι → κ → ℝ) (a : ι → ℝ) (b : κ → ℝ) (C : ℝ) (hC : 1 ≤ C) (ha : ∀ i ∈ S, 0 ≤ a i)
+  (hb : ∀ j ∈ U, 0 ≤ b j) (hn : ∑ i ∈ S, ∑ j ∈ U, w i j = 1) (hlo : ∀ i ∈ S, ∀ j ∈ U, a i * b j / C ≤ w i j)
+  (hhi : ∀ i ∈ S, ∀ j ∈ U, w i j ≤ C * a i * b j) (i : ι) :
+  i ∈ S →
+    ∀ j ∈ U, ((∑ y ∈ U, w i y) * ∑ x ∈ S, w x j) / C ^ 4 ≤ w i j ∧ w i j ≤ (C ^ 4 * ∑ y ∈ U, w i y) * ∑ x ∈ S, w x j
+'Bgs.CalendarJoiningConstituents.rectangle_product_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.finite_uniform_fiber_bound.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} [DecidableEq κ]
+  (S : Finset ι) (U : Finset κ) (P : ι → κ) (K : ℕ) (h : ∀ i ∈ S, P i ∈ U) (hk : ∀ j ∈ U, {i ∈ S | P i = j}.card ≤ K) :
+  S.card ≤ U.card * K
+'Bgs.CalendarJoiningConstituents.finite_uniform_fiber_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CalendarJoiningConstituents.boolean_selected_zero (f : List ℕ → ℂ) (xs : List ℕ) (ys : List Bool)
+  (h : Bgs.CalendarJoiningConstituents.chosenZero xs ys = true) :
+  Bgs.CalendarJoiningConstituents.booleanTerm f xs ys = 0
+'Bgs.CalendarJoiningConstituents.boolean_selected_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0

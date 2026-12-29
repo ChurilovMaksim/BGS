@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "833268fff532e4d43e1221fb9154878ac2e1049b",
+  "source_blob_sha": "0ea1052d24727821d50e56447bdc4b7472af4b04",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -71725,18 +71725,21 @@
         "evidence/research/hilbert_second_wave_20261228/integrated_preflight/MANIFEST.json",
         "record/audits/legacy_batch110_20261229/review.md",
         "record/audits/legacy_batch110_20261229/independent.log",
-        "record/audits/legacy_batch110_20261229/registered-1881.log"
+        "record/audits/legacy_batch110_20261229/registered-1881.log",
+        "record/audits/editorial_review_cycle41_20261229/lean1881_1882/calendar-joining-receipt.json",
+        "record/audits/editorial_review_cycle41_20261229/lean1881_1882/named_constituents.json"
       ],
       "verifiers": [
         "computations/verification/check_common_calendar_plancherel.py"
       ],
       "formalization": [
-        "formalization/Bgs/CommonCalendarPlancherelFinite.lean"
+        "formalization/Bgs/CommonCalendarPlancherelFinite.lean",
+        "formalization/Bgs/CalendarJoiningConstituents.lean"
       ],
       "receipt_counts": {
-        "evidence": 9,
+        "evidence": 11,
         "verifiers": 1,
-        "formalization": 1
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",
@@ -71767,18 +71770,21 @@
         "evidence/research/hilbert_second_wave_20261228/integrated_preflight/MANIFEST.json",
         "record/audits/legacy_batch110_20261229/review.md",
         "record/audits/legacy_batch110_20261229/independent.log",
-        "record/audits/legacy_batch110_20261229/registered-1882.log"
+        "record/audits/legacy_batch110_20261229/registered-1882.log",
+        "record/audits/editorial_review_cycle41_20261229/lean1881_1882/calendar-joining-receipt.json",
+        "record/audits/editorial_review_cycle41_20261229/lean1881_1882/named_constituents.json"
       ],
       "verifiers": [
         "computations/verification/verify_native_relative_joining.py"
       ],
       "formalization": [
-        "formalization/Bgs/NativeRelativeJoiningFinite.lean"
+        "formalization/Bgs/NativeRelativeJoiningFinite.lean",
+        "formalization/Bgs/CalendarJoiningConstituents.lean"
       ],
       "receipt_counts": {
-        "evidence": 9,
+        "evidence": 11,
         "verifiers": 1,
-        "formalization": 1
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",
@@ -71812,19 +71818,22 @@
         "record/audits/legacy_batch112_20261229/review.md",
         "record/audits/legacy_batch112_20261229/review_receipt.json",
         "record/audits/legacy_batch112_20261229/outputs/independent.log",
-        "record/audits/legacy_batch112_20261229/outputs/ImportCheck.log"
+        "record/audits/legacy_batch112_20261229/outputs/ImportCheck.log",
+        "record/audits/editorial_review_cycle42_20261229/lean1883_1884/saturation-rank-receipt.json",
+        "record/audits/editorial_review_cycle42_20261229/lean1883_1884/named_constituents.json"
       ],
       "verifiers": [
         "computations/verification/verify_w6_cluster_extremal.py",
         "computations/verification/verify_actual_w6_saturation_front.py"
       ],
       "formalization": [
-        "formalization/Bgs/W6ClusterExtremalFinite.lean"
+        "formalization/Bgs/W6ClusterExtremalFinite.lean",
+        "formalization/Bgs/SaturationRankConstituents.lean"
       ],
       "receipt_counts": {
-        "evidence": 12,
+        "evidence": 14,
         "verifiers": 2,
-        "formalization": 1
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",
@@ -71860,7 +71869,9 @@
         "record/audits/legacy_batch112_20261229/review_receipt.json",
         "record/audits/legacy_batch112_20261229/outputs/independent.log",
         "record/audits/legacy_batch112_20261229/outputs/ImportCheck.log",
-        "record/remaining_breakthrough_task_20261021.md"
+        "record/remaining_breakthrough_task_20261021.md",
+        "record/audits/editorial_review_cycle42_20261229/lean1883_1884/saturation-rank-receipt.json",
+        "record/audits/editorial_review_cycle42_20261229/lean1883_1884/named_constituents.json"
       ],
       "verifiers": [
         "computations/verification/native_rank_budget.py",
@@ -71869,12 +71880,13 @@
       ],
       "formalization": [
         "formalization/Bgs/NativeRankBudgetFinite.lean",
-        "formalization/Bgs/ResonantBareCountFinite.lean"
+        "formalization/Bgs/ResonantBareCountFinite.lean",
+        "formalization/Bgs/SaturationRankConstituents.lean"
       ],
       "receipt_counts": {
-        "evidence": 14,
+        "evidence": 16,
         "verifiers": 3,
-        "formalization": 2
+        "formalization": 3
       },
       "methods": [
         "analytic_proof",
@@ -71906,7 +71918,10 @@
         "evidence/research/hilbert_second_wave_20261228/final-reviewed/1885-independent_jacobi_audit.md",
         "evidence/research/hilbert_second_wave_20261228/final-reviewed/1885-verify_orbital_moments.py",
         "evidence/research/hilbert_second_wave_20261228/final-reviewed/1885-orbital-replay.txt",
-        "evidence/research/hilbert_second_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_second_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch113_20261229/RECEIPT.md",
+        "record/audits/legacy_batch113_20261229/review_receipt.json",
+        "record/audits/legacy_batch113_20261229/root-normal.log"
       ],
       "verifiers": [
         "computations/verification/verify_overcrowding_halo.py",
@@ -71918,7 +71933,7 @@
         "formalization/Bgs/CountProfileFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 10,
+        "evidence": 13,
         "verifiers": 3,
         "formalization": 2
       },
@@ -71949,7 +71964,10 @@
         "evidence/research/hilbert_second_wave_20261228/originals/second-wave/root/replay.txt",
         "evidence/research/hilbert_second_wave_20261228/final-reviewed/1886-audit_quantitative_multirank_pin_final.md",
         "evidence/research/hilbert_second_wave_20261228/final-reviewed/1886-independent_rank_audit.md",
-        "evidence/research/hilbert_second_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_second_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch113_20261229/RECEIPT.md",
+        "record/audits/legacy_batch113_20261229/review_receipt.json",
+        "record/audits/legacy_batch113_20261229/root-normal.log"
       ],
       "verifiers": [
         "computations/verification/verify_multirank_pin.py"
@@ -71958,7 +71976,7 @@
         "formalization/Bgs/MultirankPinFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 7,
+        "evidence": 10,
         "verifiers": 1,
         "formalization": 1
       },
@@ -71987,7 +72005,10 @@
         "evidence/research/hilbert_third_wave_20261228/originals/audits/audit_near_native_dense_mode_information_obstruction.md",
         "evidence/research/hilbert_third_wave_20261228/originals/third-wave/carry/lean_stdout.txt",
         "evidence/research/hilbert_third_wave_20261228/originals/third-wave/carry/replay_stdout.json",
-        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/general/independent_third_wave_companions_audit.md"
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/general/independent_third_wave_companions_audit.md",
+        "record/audits/legacy_batch113_20261229/RECEIPT.md",
+        "record/audits/legacy_batch113_20261229/review_receipt.json",
+        "record/audits/legacy_batch113_20261229/root-normal.log"
       ],
       "verifiers": [
         "computations/verification/check_near_native_dense_mode_information_obstruction.py"
@@ -71996,7 +72017,7 @@
         "formalization/Bgs/NearNativeDenseModeFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 5,
+        "evidence": 8,
         "verifiers": 1,
         "formalization": 1
       },
@@ -72025,7 +72046,10 @@
         "evidence/research/hilbert_third_wave_20261228/originals/audits/audit_native_conditional_phase_and_sharp_shadow_front.md",
         "evidence/research/hilbert_third_wave_20261228/originals/third-wave/coherent/lean_receipt.txt",
         "evidence/research/hilbert_third_wave_20261228/originals/third-wave/coherent/numerical_receipt.txt",
-        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/coherent/final_verification_receipt.txt"
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/coherent/final_verification_receipt.txt",
+        "record/audits/legacy_batch113_20261229/RECEIPT.md",
+        "record/audits/legacy_batch113_20261229/review_receipt.json",
+        "record/audits/legacy_batch113_20261229/root-normal.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_conditional_phase_shadow.py"
@@ -72034,7 +72058,7 @@
         "formalization/Bgs/NativeConditionalPhaseShadowFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 5,
+        "evidence": 8,
         "verifiers": 1,
         "formalization": 1
       },
@@ -72066,7 +72090,10 @@
         "evidence/research/hilbert_third_wave_20261228/originals/third-wave/holonomy/verified_receipt.txt",
         "evidence/research/hilbert_third_wave_20261228/originals/third-wave/general/independent_third_wave_companions_audit.md",
         "evidence/research/hilbert_third_wave_20261228/originals/third-wave/general/independent_flux_pressure_replay.txt",
-        "evidence/research/hilbert_third_wave_20261228/originals/audits/audit_native_strict_Shannon_collision_gap.md"
+        "evidence/research/hilbert_third_wave_20261228/originals/audits/audit_native_strict_Shannon_collision_gap.md",
+        "record/audits/legacy_batch114_20261229/RECEIPT.md",
+        "record/audits/legacy_batch114_20261229/review_receipt.json",
+        "record/audits/legacy_batch114_20261229/root-normal.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_relative_K.py",
@@ -72077,7 +72104,7 @@
         "formalization/Bgs/NativeStrictShannonCollisionFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 8,
+        "evidence": 11,
         "verifiers": 2,
         "formalization": 2
       },
@@ -72106,7 +72133,10 @@
         "evidence/research/hilbert_third_wave_20261228/originals/third-wave/spectral/replay.txt",
         "evidence/research/hilbert_third_wave_20261228/originals/third-wave/general/independent_third_wave_companions_audit.md",
         "evidence/research/hilbert_third_wave_20261228/originals/third-wave/general/independent_flux_pressure_replay.txt",
-        "evidence/research/hilbert_third_wave_20261228/originals/audits/audit_native_transport_profile_flux.md"
+        "evidence/research/hilbert_third_wave_20261228/originals/audits/audit_native_transport_profile_flux.md",
+        "record/audits/legacy_batch114_20261229/RECEIPT.md",
+        "record/audits/legacy_batch114_20261229/review_receipt.json",
+        "record/audits/legacy_batch114_20261229/root-normal.log"
       ],
       "verifiers": [
         "computations/verification/check_transport_flux.py"
@@ -72115,7 +72145,7 @@
         "formalization/Bgs/NativeTransportFluxFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 5,
+        "evidence": 8,
         "verifiers": 1,
         "formalization": 1
       },
@@ -72144,7 +72174,10 @@
         "evidence/research/hilbert_third_wave_20261228/originals/audits/audit_digit_matching_evacuation.md",
         "evidence/research/hilbert_third_wave_20261228/originals/third-wave/spectral/independent_digit_audit.md",
         "evidence/research/hilbert_third_wave_20261228/originals/third-wave/general/replay.txt",
-        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/general/lean-replay.txt"
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/general/lean-replay.txt",
+        "record/audits/legacy_batch114_20261229/RECEIPT.md",
+        "record/audits/legacy_batch114_20261229/review_receipt.json",
+        "record/audits/legacy_batch114_20261229/root-normal.log"
       ],
       "verifiers": [
         "computations/verification/verify_digit_matching_evacuation.py"
@@ -72153,7 +72186,7 @@
         "formalization/Bgs/DigitMatchingEvacuationFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 5,
+        "evidence": 8,
         "verifiers": 1,
         "formalization": 1
       },
@@ -72186,7 +72219,10 @@
         "evidence/research/hilbert_third_wave_20261228/originals/second-wave/carry/local_gibbs_lean_stdout.txt",
         "evidence/research/hilbert_third_wave_20261228/originals/second-wave/carry/local_gibbs_replay_stdout.json",
         "evidence/research/hilbert_third_wave_20261228/originals/third-wave/root/positive_cohomology_lean_stdout.txt",
-        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/root/positive_cohomology_presentation_receipt.txt"
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/root/positive_cohomology_presentation_receipt.txt",
+        "record/audits/legacy_batch114_20261229/RECEIPT.md",
+        "record/audits/legacy_batch114_20261229/review_receipt.json",
+        "record/audits/legacy_batch114_20261229/root-normal.log"
       ],
       "verifiers": [
         "computations/verification/check_local_gibbs_shadow_packing.py"
@@ -72196,7 +72232,7 @@
         "formalization/Bgs/PositiveCohomologyShadowFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 9,
+        "evidence": 12,
         "verifiers": 1,
         "formalization": 2
       },
@@ -72230,7 +72266,11 @@
         "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/carry/native_equal_offset_pair_peripheral_exclusion.final.md",
         "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_native_equal_offset_pair_peripheral_exclusion.md",
         "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_ordered_kraus_wire_dense_repetition_cancellation.md",
-        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/carry/pair_lean_stdout.txt"
+        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/carry/pair_lean_stdout.txt",
+        "record/audits/legacy_batch115_20261229/review.md",
+        "record/audits/legacy_batch115_20261229/review_receipt.json",
+        "record/audits/legacy_batch115_20261229/outputs/independent.log",
+        "record/audits/legacy_batch115_20261229/outputs/ImportCheck.log"
       ],
       "verifiers": [
         "computations/verification/check_ordered_kraus_wire_dense_repetition.py",
@@ -72241,7 +72281,7 @@
         "formalization/Bgs/NativePairPeripheralFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 10,
+        "evidence": 14,
         "verifiers": 2,
         "formalization": 2
       },
@@ -72268,7 +72308,11 @@
       "evidence": [
         "evidence/research/hilbert_fourth_wave_20261228/MANIFEST.json",
         "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/coherent/final_verification_receipt.txt",
-        "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_native_bare_action_and_dense_signed_resolution.md"
+        "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_native_bare_action_and_dense_signed_resolution.md",
+        "record/audits/legacy_batch115_20261229/review.md",
+        "record/audits/legacy_batch115_20261229/review_receipt.json",
+        "record/audits/legacy_batch115_20261229/outputs/independent.log",
+        "record/audits/legacy_batch115_20261229/outputs/ImportCheck.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_bare_action_resolution.py"
@@ -72277,7 +72321,7 @@
         "formalization/Bgs/NativeBareActionResolutionFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 3,
+        "evidence": 7,
         "verifiers": 1,
         "formalization": 1
       },
@@ -72305,7 +72349,11 @@
         "evidence/research/hilbert_fourth_wave_20261228/MANIFEST.json",
         "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_native_arbitrarily_low_entropy_exact_Choi_nonpair_obstruction.md",
         "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_native_exact_unitary_logarithmic_positive_nonpair_entropy.md",
-        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/holonomy/verified_receipt.txt"
+        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/holonomy/verified_receipt.txt",
+        "record/audits/legacy_batch116_20261229/review.md",
+        "record/audits/legacy_batch116_20261229/review_receipt.json",
+        "record/audits/legacy_batch116_20261229/outputs/independent.log",
+        "record/audits/legacy_batch116_20261229/outputs/ImportCheck.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_low_entropy_Choi.py",
@@ -72316,7 +72364,7 @@
         "formalization/Bgs/NativeExactUnitaryPositiveNonpairFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 4,
+        "evidence": 8,
         "verifiers": 2,
         "formalization": 2
       },
@@ -72346,7 +72394,11 @@
         "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/spectral/replay.txt",
         "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/holonomy/audit_native_annular_clark_probe.md",
         "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/holonomy/verified_receipt.txt",
-        "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_native_annular_clark_probe.md"
+        "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_native_annular_clark_probe.md",
+        "record/audits/legacy_batch116_20261229/review.md",
+        "record/audits/legacy_batch116_20261229/review_receipt.json",
+        "record/audits/legacy_batch116_20261229/outputs/independent.log",
+        "record/audits/legacy_batch116_20261229/outputs/ImportCheck.log"
       ],
       "verifiers": [
         "computations/verification/check_annular_clark_probe.py"
@@ -72355,7 +72407,7 @@
         "formalization/Bgs/NativeAnnularProbeKernel.lean"
       ],
       "receipt_counts": {
-        "evidence": 6,
+        "evidence": 10,
         "verifiers": 1,
         "formalization": 1
       },
@@ -72386,19 +72438,25 @@
         "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/root/charged_network_replay.txt",
         "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/general/replay.txt",
         "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/general/lean-replay.txt",
-        "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_actual_raw_clock_network_gcd_cancellation.md"
+        "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_actual_raw_clock_network_gcd_cancellation.md",
+        "record/audits/legacy_batch117_20261229/review.md",
+        "record/audits/legacy_batch117_20261229/review_receipt.json",
+        "record/audits/legacy_batch117_20261229/independent.log",
+        "record/audits/editorial_review_cycle43_20261229/lean1897_1898/graph-fusion-receipt.json",
+        "record/audits/editorial_review_cycle43_20261229/lean1897_1898/named_constituents.json"
       ],
       "verifiers": [
         "computations/verification/verify_actual_equal_sum_graph.py",
         "computations/verification/check_charged_finite_abelian_network_haar.py"
       ],
       "formalization": [
-        "formalization/Bgs/ActualEqualSumGraphFinite.lean"
+        "formalization/Bgs/ActualEqualSumGraphFinite.lean",
+        "formalization/Bgs/GraphFusionConstituents.lean"
       ],
       "receipt_counts": {
-        "evidence": 7,
+        "evidence": 12,
         "verifiers": 2,
-        "formalization": 1
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",
@@ -72427,7 +72485,12 @@
         "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/carry/lean-replay.txt",
         "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/root/sparse_polynomial_replay.txt",
         "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/root/sparse_polynomial_lean_replay.txt",
-        "evidence/research/hilbert_fifth_wave_20261228/originals/audits/audit_sparse_polynomial_distinct_orbit_cancellation.final.md"
+        "evidence/research/hilbert_fifth_wave_20261228/originals/audits/audit_sparse_polynomial_distinct_orbit_cancellation.final.md",
+        "record/audits/legacy_batch117_20261229/review.md",
+        "record/audits/legacy_batch117_20261229/review_receipt.json",
+        "record/audits/legacy_batch117_20261229/independent.log",
+        "record/audits/editorial_review_cycle43_20261229/lean1897_1898/graph-fusion-receipt.json",
+        "record/audits/editorial_review_cycle43_20261229/lean1897_1898/named_constituents.json"
       ],
       "verifiers": [
         "computations/verification/check_primitive_distinct_orbit_raw_network.py",
@@ -72435,12 +72498,13 @@
       ],
       "formalization": [
         "formalization/Bgs/PrimitiveDistinctOrbitNetworkFinite.lean",
-        "formalization/Bgs/SparsePolynomialDistinctFinite.lean"
+        "formalization/Bgs/SparsePolynomialDistinctFinite.lean",
+        "formalization/Bgs/GraphFusionConstituents.lean"
       ],
       "receipt_counts": {
-        "evidence": 7,
+        "evidence": 12,
         "verifiers": 2,
-        "formalization": 2
+        "formalization": 3
       },
       "methods": [
         "analytic_proof",
@@ -72467,7 +72531,10 @@
         "evidence/research/hilbert_fifth_wave_20261228/originals/audits/audit_dated_native_network_and_index_barrier.md",
         "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/general/dated_native_network_replay.txt",
         "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/general/dated_native_network_lean_receipt.txt",
-        "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/general/basis_index_barrier_replay.txt"
+        "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/general/basis_index_barrier_replay.txt",
+        "record/audits/legacy_batch118_20261229/RECEIPT.md",
+        "record/audits/legacy_batch118_20261229/review_receipt.json",
+        "record/audits/legacy_batch118_20261229/root-normal.log"
       ],
       "verifiers": [
         "computations/verification/verify_dated_native_network.py",
@@ -72477,7 +72544,7 @@
         "formalization/Bgs/DatedNativeNetworkFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 5,
+        "evidence": 8,
         "verifiers": 2,
         "formalization": 1
       },
@@ -72508,7 +72575,10 @@
         "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/carry/independent_quotient_offset_audit.md",
         "evidence/research/hilbert_fifth_wave_20261228/originals/audits/audit_primitive_distinct_coarse_coset_synthesis.md",
         "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/carry/synthesis-replay.txt",
-        "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/carry/synthesis-lean-replay.txt"
+        "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/carry/synthesis-lean-replay.txt",
+        "record/audits/legacy_batch118_20261229/RECEIPT.md",
+        "record/audits/legacy_batch118_20261229/review_receipt.json",
+        "record/audits/legacy_batch118_20261229/root-normal.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_quotient_offset_network.py",
@@ -72519,7 +72589,7 @@
         "formalization/Bgs/PrimitiveDistinctCoarseCosetFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 7,
+        "evidence": 10,
         "verifiers": 2,
         "formalization": 2
       },
@@ -72558,7 +72628,10 @@
         "evidence/research/hilbert_sixth_wave_20261228/originals/sixth-wave/root/critical_component_replay.txt",
         "evidence/research/hilbert_sixth_wave_20261228/originals/sixth-wave/coherent/critical_two_basis_clock_component_energy_independent_audit.md",
         "evidence/research/hilbert_sixth_wave_20261228/originals/sixth-wave/coherent/check_critical_component_pullback_independent.py",
-        "evidence/research/hilbert_sixth_wave_20261228/originals/sixth-wave/coherent/critical_component_independent_replay.txt"
+        "evidence/research/hilbert_sixth_wave_20261228/originals/sixth-wave/coherent/critical_component_independent_replay.txt",
+        "record/audits/legacy_batch118_20261229/RECEIPT.md",
+        "record/audits/legacy_batch118_20261229/review_receipt.json",
+        "record/audits/legacy_batch118_20261229/root-normal.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_gcd_four_slot.py",
@@ -72569,7 +72642,7 @@
         "formalization/Bgs/CriticalTwoBasisClockComponentEnergyFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 15,
+        "evidence": 18,
         "verifiers": 2,
         "formalization": 2
       },
@@ -72603,7 +72676,10 @@
         "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/holonomy/native_equal_offset_three_clock_position_gap.md",
         "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/holonomy/verify_native_equal_offset_three_clock_position_gap.py",
         "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/holonomy/NativeEqualOffsetThreeClockPositionGapFinite.lean",
-        "evidence/research/hilbert_sixth_wave_20261228/originals/audits/audit_native_equal_offset_three_clock_position_gap.md"
+        "evidence/research/hilbert_sixth_wave_20261228/originals/audits/audit_native_equal_offset_three_clock_position_gap.md",
+        "record/audits/legacy_batch118_20261229/RECEIPT.md",
+        "record/audits/legacy_batch118_20261229/review_receipt.json",
+        "record/audits/legacy_batch118_20261229/root-normal.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_equal_offset_polynomial_norm_gap.py",
@@ -72616,7 +72692,7 @@
         "formalization/Bgs/NativeEqualOffsetThreeClockPositionGapFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 10,
+        "evidence": 13,
         "verifiers": 3,
         "formalization": 3
       },
@@ -72650,7 +72726,11 @@
         "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/general/independent_smallball_void_audit.md",
         "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/spectral/smallball_replay.txt",
         "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/general/independent_balanced_probe_audit.md",
-        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/spectral/native_balanced_probe_cumulants.final.md"
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/spectral/native_balanced_probe_cumulants.final.md",
+        "record/audits/legacy_batch119_20261229/review.md",
+        "record/audits/legacy_batch119_20261229/review_receipt.json",
+        "record/audits/legacy_batch119_20261229/outputs/independent.log",
+        "record/audits/legacy_batch119_20261229/outputs/ImportCheck.log"
       ],
       "verifiers": [
         "computations/verification/check_balanced_probe.py",
@@ -72661,7 +72741,7 @@
         "formalization/Bgs/NativeContrastSmallballFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 10,
+        "evidence": 14,
         "verifiers": 2,
         "formalization": 2
       },
@@ -72691,7 +72771,11 @@
         "evidence/research/hilbert_sixth_wave_all_order_20261228/originals/sixth-wave/root/fine_gcd_lean_replay.txt",
         "evidence/research/hilbert_sixth_wave_all_order_20261228/originals/sixth-wave/coherent/fine_gcd_all_order_independent_audit.md",
         "evidence/research/hilbert_sixth_wave_all_order_20261228/originals/sixth-wave/coherent/check_fine_gcd_independent.py",
-        "evidence/research/hilbert_sixth_wave_all_order_20261228/originals/sixth-wave/coherent/fine_gcd_independent_replay.txt"
+        "evidence/research/hilbert_sixth_wave_all_order_20261228/originals/sixth-wave/coherent/fine_gcd_independent_replay.txt",
+        "record/audits/legacy_batch119_20261229/review.md",
+        "record/audits/legacy_batch119_20261229/review_receipt.json",
+        "record/audits/legacy_batch119_20261229/outputs/independent.log",
+        "record/audits/legacy_batch119_20261229/outputs/ImportCheck.log"
       ],
       "verifiers": [
         "computations/verification/verify_fine_gcd_all_order_native_marked_network.py"
@@ -72700,7 +72784,7 @@
         "formalization/Bgs/FineGcdAllOrderMarkedNetworkFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 6,
+        "evidence": 10,
         "verifiers": 1,
         "formalization": 1
       },
@@ -72728,7 +72812,11 @@
         "evidence/research/hilbert_seventh_wave_20261228/MANIFEST.json",
         "evidence/research/hilbert_seventh_wave_20261228/originals/seventh-wave/coherent/rankfree_coarse_sparse_independent_audit.md",
         "evidence/research/hilbert_seventh_wave_20261228/originals/seventh-wave/handoff/coarse-replay.txt",
-        "evidence/research/hilbert_seventh_wave_20261228/originals/seventh-wave/handoff/coarse-lean-replay.txt"
+        "evidence/research/hilbert_seventh_wave_20261228/originals/seventh-wave/handoff/coarse-lean-replay.txt",
+        "record/audits/legacy_batch120_20261229/review.md",
+        "record/audits/legacy_batch120_20261229/review_receipt.json",
+        "record/audits/legacy_batch120_20261229/outputs/independent.log",
+        "record/audits/legacy_batch120_20261229/outputs/ImportCheck.log"
       ],
       "verifiers": [
         "computations/verification/verify_rankfree_coarse_coset.py"
@@ -72737,7 +72825,7 @@
         "formalization/Bgs/RankfreeCoarseCosetFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 4,
+        "evidence": 8,
         "verifiers": 1,
         "formalization": 1
       },
@@ -72767,7 +72855,11 @@
         "evidence/research/hilbert_seventh_wave_20261228/originals/seventh-wave/coherent/coarse_sparse_independent_replay.txt",
         "evidence/research/hilbert_seventh_wave_20261228/originals/seventh-wave/root/rankfree_sparse_polynomial_replay.txt",
         "evidence/research/hilbert_seventh_wave_20261228/originals/seventh-wave/root/rankfree_sparse_polynomial_lean_replay.txt",
-        "evidence/research/hilbert_seventh_wave_20261228/originals/audits/audit_rankfree_sparse_polynomial_native_network_cancellation.md"
+        "evidence/research/hilbert_seventh_wave_20261228/originals/audits/audit_rankfree_sparse_polynomial_native_network_cancellation.md",
+        "record/audits/legacy_batch120_20261229/review.md",
+        "record/audits/legacy_batch120_20261229/review_receipt.json",
+        "record/audits/legacy_batch120_20261229/outputs/independent.log",
+        "record/audits/legacy_batch120_20261229/outputs/ImportCheck.log"
       ],
       "verifiers": [
         "computations/verification/check_rankfree_sparse_polynomial_native_network.py"
@@ -72776,7 +72868,7 @@
         "formalization/Bgs/RankfreeSparseNetworkFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 6,
+        "evidence": 10,
         "verifiers": 1,
         "formalization": 1
       },
@@ -72802,18 +72894,24 @@
       "boundary": "Exact actual native two-step same-coordinate-offset compression on two one-copy traceless factors, all sufficiently large odd N: norm≤1−10^-200 N^-2 by direct backward chronological stripes, rational coefficient separation, unimodular one-shore primitive reconstruction and weighted error absorption. No long Fourier extraction cost; sufficient decay at polynomially late N²logN scale, not Heisenberg-time gap or full spectral law.",
       "evidence": [
         "evidence/research/hilbert_seventh_wave_20261228/MANIFEST.json",
-        "evidence/research/hilbert_seventh_wave_20261228/originals/audits/audit_native_equal_offset_backward_direct_stripe_gap.md"
+        "evidence/research/hilbert_seventh_wave_20261228/originals/audits/audit_native_equal_offset_backward_direct_stripe_gap.md",
+        "record/audits/legacy_batch121_20261229/review.md",
+        "record/audits/legacy_batch121_20261229/review_receipt.json",
+        "record/audits/legacy_batch121_20261229/independent.log",
+        "record/audits/editorial_review_cycle44_20261229/lean1907_1908/stripe-quotient-receipt.json",
+        "record/audits/editorial_review_cycle44_20261229/lean1907_1908/ImportCheck.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_equal_offset_backward_direct_stripe_gap.py"
       ],
       "formalization": [
-        "formalization/Bgs/NativeEqualOffsetBackwardDirectStripeGapFinite.lean"
+        "formalization/Bgs/NativeEqualOffsetBackwardDirectStripeGapFinite.lean",
+        "formalization/Bgs/StripeQuotientConstituents.lean"
       ],
       "receipt_counts": {
-        "evidence": 2,
+        "evidence": 7,
         "verifiers": 1,
-        "formalization": 1
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",
@@ -72839,18 +72937,24 @@
         "evidence/research/hilbert_eighth_wave_20261228/MANIFEST.json",
         "evidence/research/hilbert_eighth_wave_20261228/originals/eighth-wave/coherent/low_exponent_sparse_coarse_independent_audit.md",
         "evidence/research/hilbert_eighth_wave_20261228/originals/seventh-wave/handoff/low-exponent-replay.txt",
-        "evidence/research/hilbert_eighth_wave_20261228/originals/seventh-wave/handoff/low-exponent-lean-replay.txt"
+        "evidence/research/hilbert_eighth_wave_20261228/originals/seventh-wave/handoff/low-exponent-lean-replay.txt",
+        "record/audits/legacy_batch121_20261229/review.md",
+        "record/audits/legacy_batch121_20261229/review_receipt.json",
+        "record/audits/legacy_batch121_20261229/independent.log",
+        "record/audits/editorial_review_cycle44_20261229/lean1907_1908/stripe-quotient-receipt.json",
+        "record/audits/editorial_review_cycle44_20261229/lean1907_1908/ImportCheck.log"
       ],
       "verifiers": [
         "computations/verification/verify_low_exponent_sparse_coarse_coset.py"
       ],
       "formalization": [
-        "formalization/Bgs/LowExponentSparseCoarseCosetFinite.lean"
+        "formalization/Bgs/LowExponentSparseCoarseCosetFinite.lean",
+        "formalization/Bgs/StripeQuotientConstituents.lean"
       ],
       "receipt_counts": {
-        "evidence": 4,
+        "evidence": 9,
         "verifiers": 1,
-        "formalization": 1
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",
@@ -72876,7 +72980,10 @@
         "evidence/research/hilbert_eighth_wave_20261228/MANIFEST.json",
         "evidence/research/hilbert_eighth_wave_20261228/originals/audits/audit_native_equal_offset_all_power_semiclassical_gap.md",
         "evidence/research/hilbert_eighth_wave_20261228/originals/audits/audit_native_equal_offset_pair_periodic_heisenberg_deletion.md",
-        "evidence/research/hilbert_eighth_wave_20261228/originals/audits/audit_native_equal_offset_repeated_subrecord_free_seams.md"
+        "evidence/research/hilbert_eighth_wave_20261228/originals/audits/audit_native_equal_offset_repeated_subrecord_free_seams.md",
+        "record/audits/legacy_batch122_20261229/RECEIPT.md",
+        "record/audits/legacy_batch122_20261229/review_receipt.json",
+        "record/audits/legacy_batch122_20261229/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_equal_offset_all_power_semiclassical_gap.py",
@@ -72888,7 +72995,7 @@
         "formalization/Bgs/NativeEqualOffsetPairPeriodicHeisenbergFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 4,
+        "evidence": 7,
         "verifiers": 3,
         "formalization": 2
       },
@@ -72924,7 +73031,10 @@
         "evidence/research/hilbert_eighth_wave_20261228/originals/seventh-wave/general/torus_covariance_lean_replay.txt",
         "evidence/research/hilbert_eighth_wave_20261228/originals/audits/audit_native_winding_intensity_torus_covariance.md",
         "evidence/research/hilbert_eighth_wave_20261228/originals/audits/audit_native_winding_intensity_torus_covariance.final.md",
-        "evidence/research/hilbert_eighth_wave_20261228/originals/seventh-wave/coherent/generic_winding_information_independent_audit.md"
+        "evidence/research/hilbert_eighth_wave_20261228/originals/seventh-wave/coherent/generic_winding_information_independent_audit.md",
+        "record/audits/legacy_batch122_20261229/RECEIPT.md",
+        "record/audits/legacy_batch122_20261229/review_receipt.json",
+        "record/audits/legacy_batch122_20261229/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_generic_winding_information.py",
@@ -72935,7 +73045,7 @@
         "formalization/Bgs/TorusCovarianceFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 12,
+        "evidence": 15,
         "verifiers": 2,
         "formalization": 2
       },
@@ -72965,7 +73075,10 @@
         "evidence/research/hilbert_eighth_wave_20261228/originals/eighth-wave/root/macroblock_pair_wire_replay.txt",
         "evidence/research/hilbert_eighth_wave_20261228/originals/eighth-wave/root/macroblock_pair_wire_lean_replay.txt",
         "evidence/research/hilbert_eighth_wave_20261228/originals/eighth-wave/root/actual_macroblock_pair_wire_heisenberg_deletion.final.md",
-        "evidence/research/hilbert_eighth_wave_20261228/originals/audits/audit_actual_macroblock_pair_wire_heisenberg_deletion.final.md"
+        "evidence/research/hilbert_eighth_wave_20261228/originals/audits/audit_actual_macroblock_pair_wire_heisenberg_deletion.final.md",
+        "record/audits/legacy_batch122_20261229/RECEIPT.md",
+        "record/audits/legacy_batch122_20261229/review_receipt.json",
+        "record/audits/legacy_batch122_20261229/independent.log"
       ],
       "verifiers": [
         "computations/verification/check_actual_macroblock_pair_wire.py"
@@ -72974,7 +73087,7 @@
         "formalization/Bgs/MacroblockPairWireFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 6,
+        "evidence": 9,
         "verifiers": 1,
         "formalization": 1
       },
@@ -73003,7 +73116,10 @@
         "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/spectral/independent_calendar_audit.md",
         "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/spectral/independent_calendar_replay.txt",
         "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/carry/replay.txt",
-        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/carry/lean-replay.txt"
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/carry/lean-replay.txt",
+        "record/audits/legacy_batch122_20261229/RECEIPT.md",
+        "record/audits/legacy_batch122_20261229/review_receipt.json",
+        "record/audits/legacy_batch122_20261229/independent.log"
       ],
       "verifiers": [
         "computations/verification/check_phase_robust_difference_calendar.py",
@@ -73013,7 +73129,7 @@
         "formalization/Bgs/PhaseRobustDifferenceFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 5,
+        "evidence": 8,
         "verifiers": 2,
         "formalization": 1
       },
@@ -73041,7 +73157,11 @@
         "evidence/research/hilbert_ninth_wave_20261228/MANIFEST.json",
         "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/coherent/growing_calendar_replay.txt",
         "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/coherent/growing_calendar_lean_replay.txt",
-        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/general/independent_growing_calendar_audit.md"
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/general/independent_growing_calendar_audit.md",
+        "record/audits/legacy_batch123_20261229/review.md",
+        "record/audits/legacy_batch123_20261229/review_receipt.json",
+        "record/audits/legacy_batch123_20261229/outputs/independent.log",
+        "record/audits/legacy_batch123_20261229/outputs/ImportCheck.log"
       ],
       "verifiers": [
         "computations/verification/verify_growing_calendar_winding.py"
@@ -73050,7 +73170,7 @@
         "formalization/Bgs/GrowingCalendarWindingFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 4,
+        "evidence": 8,
         "verifiers": 1,
         "formalization": 1
       },
@@ -73077,7 +73197,11 @@
       "evidence": [
         "evidence/research/hilbert_ninth_wave_20261228/MANIFEST.json",
         "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/carry/independent_two_probe_variance_audit.md",
-        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/spectral/replay.txt"
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/spectral/replay.txt",
+        "record/audits/legacy_batch123_20261229/review.md",
+        "record/audits/legacy_batch123_20261229/review_receipt.json",
+        "record/audits/legacy_batch123_20261229/outputs/independent.log",
+        "record/audits/legacy_batch123_20261229/outputs/ImportCheck.log"
       ],
       "verifiers": [
         "computations/verification/check_two_probe_positive_variance.py"
@@ -73086,7 +73210,7 @@
         "formalization/Bgs/NativeTwoProbeVarianceFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 3,
+        "evidence": 7,
         "verifiers": 1,
         "formalization": 1
       },
@@ -73114,7 +73238,11 @@
         "evidence/research/hilbert_ninth_wave_20261228/MANIFEST.json",
         "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/general/power_weighted_phase_replay.txt",
         "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/general/power_weighted_phase_lean_replay.txt",
-        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/coherent/power_weighted_phase_independent_audit.md"
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/coherent/power_weighted_phase_independent_audit.md",
+        "record/audits/legacy_batch124_20261229/review.md",
+        "record/audits/legacy_batch124_20261229/review_receipt.json",
+        "record/audits/legacy_batch124_20261229/outputs/independent.log",
+        "record/audits/legacy_batch124_20261229/outputs/ImportCheck.log"
       ],
       "verifiers": [
         "computations/verification/verify_power_weighted_phase_decoder.py"
@@ -73123,7 +73251,7 @@
         "formalization/Bgs/PowerWeightedPhaseDecoderFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 4,
+        "evidence": 8,
         "verifiers": 1,
         "formalization": 1
       },
@@ -73151,7 +73279,11 @@
         "evidence/research/hilbert_ninth_wave_20261228/MANIFEST.json",
         "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/handoff/balanced-centralizer-replay.txt",
         "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/handoff/balanced-centralizer-lean-replay.txt",
-        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/coherent/balanced_centralizer_independent_audit.md"
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/coherent/balanced_centralizer_independent_audit.md",
+        "record/audits/legacy_batch124_20261229/review.md",
+        "record/audits/legacy_batch124_20261229/review_receipt.json",
+        "record/audits/legacy_batch124_20261229/outputs/independent.log",
+        "record/audits/legacy_batch124_20261229/outputs/ImportCheck.log"
       ],
       "verifiers": [
         "computations/verification/verify_balanced_centralizer_coarse_coset.py"
@@ -73160,7 +73292,7 @@
         "formalization/Bgs/BalancedCentralizerCoarseCosetFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 4,
+        "evidence": 8,
         "verifiers": 1,
         "formalization": 1
       },

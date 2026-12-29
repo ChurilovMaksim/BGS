@@ -1,0 +1,375 @@
+{
+  "baseline": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "tree": "0224b03e0be658419f014e82a280ef29c4c21b38",
+  "new_path": "formalization/Bgs/GraphFusionConstituents.lean",
+  "new_sha256": "ecfc15fd66b884654855afef2fea15bf379f133453c088a9d646972d18420967",
+  "new_bytes": 18243,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "4827215af4eed2651e933b3a4253cbfab95fec5226ac94a50aa611bb12465fc3",
+  "required_root_import": "import Bgs.GraphFusionConstituents",
+  "additional_baseline_sources": {
+    "formalization/Bgs/ActualEqualSumGraphFinite.lean": "7ac77976603d0c27228dd1a326628b02b0b37beedc2dcd8fc0973b20078f05a9",
+    "formalization/Bgs/PrimitiveDistinctOrbitNetworkFinite.lean": "673a30bafa68e2b738a7462001d07aa572dc0925920d9ed55b51be8bf4ec09dc",
+    "formalization/Bgs/SparsePolynomialDistinctFinite.lean": "8d5efc2ee04bdd6d364bc4bb8caa84416fd656b3a028ce3b6259de5378374efe",
+    "mathematics/fixed-map/actual_raw_clock_network_gcd_cancellation.md": "56b0cc006c4c49bf6d657a6328ffc6f5b42ce10205a42ae8cb39e14a18e10a59",
+    "mathematics/fixed-map/charged_finite_abelian_network_haar.md": "7cff89e114246296826fa249014860d217a9bfeb3c1ab3c64358bf99957e2e47",
+    "mathematics/fixed-map/sparse_polynomial_network_distinct_orbit_cancellation.md": "69269d8dd8fa56f2c3594ca582045b4255dac552f5957a4000a0a6cfc75643f0"
+  },
+  "claim_entries": {
+    "BGS-TRACE-1897": "d5355a1207714489753aedb22867d283be74715211fd885e28bba01a27276ee1",
+    "BGS-TRACE-1898": "9b83119fe6fe829682b85247500701ef8825607be4584c6556fbbdefaef0e4ec"
+  },
+  "math_sources": {
+    "mathematics/fixed-map/actual_equal_sum_all_clock_graph_cancellation.md": "26efcd5d9efecea6b04a77a37b36d44f5c340a671c01d41af1c2734fd0b68e00",
+    "mathematics/fixed-map/primitive_distinct_orbit_raw_network_cancellation.md": "c3ef0d1cab66b64e734eabef537460669586c6e309ca5c1d6d9d94745b64ee64"
+  },
+  "reviewed_current_sources": {
+    "mathematics/fixed-map/actual_equal_sum_all_clock_graph_cancellation.md": "26efcd5d9efecea6b04a77a37b36d44f5c340a671c01d41af1c2734fd0b68e00",
+    "mathematics/fixed-map/charged_finite_abelian_network_haar.md": "7cff89e114246296826fa249014860d217a9bfeb3c1ab3c64358bf99957e2e47",
+    "mathematics/fixed-map/actual_raw_clock_network_gcd_cancellation.md": "56b0cc006c4c49bf6d657a6328ffc6f5b42ce10205a42ae8cb39e14a18e10a59",
+    "mathematics/fixed-map/primitive_distinct_orbit_raw_network_cancellation.md": "c3ef0d1cab66b64e734eabef537460669586c6e309ca5c1d6d9d94745b64ee64",
+    "mathematics/fixed-map/sparse_polynomial_network_distinct_orbit_cancellation.md": "69269d8dd8fa56f2c3594ca582045b4255dac552f5957a4000a0a6cfc75643f0"
+  },
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.Analysis.InnerProductSpace.SingularValues": {
+      "source_path": "Mathlib/Analysis/InnerProductSpace/SingularValues.lean",
+      "source_sha256": "ce8193fcd5d226845a71f66b8ca7ad385358916a6e0e688745410ac412ed5c81"
+    },
+    "Mathlib.Analysis.MeanInequalities": {
+      "source_path": "Mathlib/Analysis/MeanInequalities.lean",
+      "source_sha256": "aea57be3b9fba6441497656bbdf98633ab43b41ccbc6a45bde71c5d3e1e9fcdc"
+    },
+    "Mathlib.Tactic.Linarith": {
+      "source_path": "Mathlib/Tactic/Linarith.lean",
+      "source_sha256": "0581fd9f80f34d728ad628e7c1fb5a93d36cb9cb48d469fbc797869e83ebe0a6"
+    },
+    "Mathlib.Tactic.Ring": {
+      "source_path": "Mathlib/Tactic/Ring.lean",
+      "source_sha256": "d3ef5c49ebbd1108ce3f935e5ad95485e143abf02f28c027dba4bb6f3be8196e"
+    },
+    "Mathlib.Tactic.FieldSimp": {
+      "source_path": "Mathlib/Tactic/FieldSimp.lean",
+      "source_sha256": "924a11d74ca2851409f1d78284affbd60c21c9d54ac5bb4fb4676f17cbecb679"
+    },
+    "Mathlib.Algebra.BigOperators.Ring.Finset": {
+      "source_path": "Mathlib/Algebra/BigOperators/Ring/Finset.lean",
+      "source_sha256": "472cd5000412d8ec35c8b9ee919b2aeedbf0a830033a55009aad436595923809"
+    }
+  },
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "baseline_project_config": {
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "theorem_statement_sha256": {
+    "productSumExact": "c65e3b8e18835d128c42d8a86dc559f648ccaa3223f767581159ed2321a556e8",
+    "basisSumExact": "e470180bc404132689925536a2b55e4983a417ef67e963ba52706c8f4503f44c",
+    "basisNormalizedL2": "406fc65f8c7ecc8448b549db764d00059f419389dcd823b7c76a874f00e7c808",
+    "finiteTwoBasisRaw": "ae2a2724f2bcbb11dc4791b2954bce63091d4999c40363038d28a1fd9aed0cc1",
+    "finitePairedNormalization": "1ce8f69c499aed7b1def698abb77da5b13c48c9dcc1b4c523c6885f8bb7e16a7",
+    "commonStarNormalization": "41c8a9ba67251725c8a0fedf1a57aeb067d9158cbf71c7ffca27f931d8caf666",
+    "indexInflation": "1265ca2ee95b48a74d68f5b92d0ae62b22d194a3cf9441d85f7d12238c108c17",
+    "finiteFusedMass": "c678a222b70463ad1cccfab4afed03b495c23d5a50680bfd4c836c885815f585",
+    "fusedPairSquaredNorm": "a8e433888d9f615e8b8c62224830497df540b51a8b4729d9a450678f8ed336bf",
+    "exactPatternInversion": "598b05e1ceb96720b2f67fae224fa4f716e907014388c247e21adb6c867dfffa",
+    "sparseEigenvalueUpper": "dfb650668e0a560ecfc99dcd66c4e078ee1044c90e582688a6325a047273ea73",
+    "sparseStableEigenvalueUpper": "248fd828c85be1b30e672263bb338ff3b7545dd8ef3b338f12da28527c8ca226",
+    "sparseDeterminantUpper": "b3eb0fa90f564ed902d1f639b9f0d11941cac2e0ac3af664398c3fc1fa4fe2d7",
+    "periodicMultiple": "499644bf3d7aad2a53dda9b53484bf26a9e65c22c1117801d1ec1884c508dc64",
+    "periodicModulo": "31fa82433c8db4b047c98d3acf92628886590854ebdd05127ec68fee72a6daf5",
+    "gcdFixedPoint": "3ea52dbc7cebf2be1d5e8a88a8a8e2198cb093f1075275be328af1935cb0fa95",
+    "fixedPolynomialCompression": "e32e32ce1cc03e79556e143b308ee7b121893a596b7a80213b25808a978e26e2",
+    "fusedFiberL2": "a3309bf8e6b9a1f2b05b7f586bc3c7e4366172b685780821738c6d726224c4f7",
+    "normalizedTwoBasis": "f01767ef509778afbf6320f46d370251e12f1dc1d33039b8ce91fd2c719e3ac9",
+    "chargedAutomorphismNetwork": "fd5fec01ea510a5b4d6660402b7a90c09ba4bda7a6a0e78770c684304b75f80d",
+    "primitiveFusedAbsoluteMass": "baadaefcfa6c9fe2a65184635e073c2359bf29d971d2b8830cd3b1616117722b",
+    "commonStarAllOrders": "eca075dce340467ea036cc79726094e830161d49e9562ed8aac120fe53484794",
+    "periodicNeg": "aea72b0939796a6d8f527d948f60e484d6872213bd3fb9b3dd6a457e3e1c2243",
+    "periodicIntMultiple": "d968e101b109d79c048f3a0b0e7fccdb73309f5d12f94112b609799c1f5b360b",
+    "periodicIntModulo": "4f39f536cfb47b63be0897acb0922982131380d153738929b645185a98dfdcb4",
+    "fixedLaurentCompression": "ed8012ccccdc443e13a03347435d87debc2917e58e400f3855c5a046fe9ed695",
+    "allDistinctIndicatorExpansion": "1faadf8e6b9478980e3b8f9c099568985c25a136d3c19aef0432fccc06c47d86",
+    "positiveShiftDeterminantBound": "9bc7060949af96d5c80e93e12bf387400c4fc24912ce027ba847ae09038586ca"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.GraphFusionConstituents.productSumExact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.basisSumExact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.basisNormalizedL2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.finiteTwoBasisRaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.finitePairedNormalization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.commonStarNormalization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.indexInflation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.finiteFusedMass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.fusedPairSquaredNorm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.exactPatternInversion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.sparseEigenvalueUpper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.sparseStableEigenvalueUpper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.sparseDeterminantUpper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.periodicMultiple": [
+      "propext"
+    ],
+    "Bgs.GraphFusionConstituents.periodicModulo": [
+      "propext"
+    ],
+    "Bgs.GraphFusionConstituents.gcdFixedPoint": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.fixedPolynomialCompression": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.fusedFiberL2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.normalizedTwoBasis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.chargedAutomorphismNetwork": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.primitiveFusedAbsoluteMass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.commonStarAllOrders": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.periodicNeg": [
+      "propext"
+    ],
+    "Bgs.GraphFusionConstituents.periodicIntMultiple": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.periodicIntModulo": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.fixedLaurentCompression": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.allDistinctIndicatorExpansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.positiveShiftDeterminantBound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "import_axioms": {
+    "Bgs.GraphFusionConstituents.productSumExact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.basisSumExact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.basisNormalizedL2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.finiteTwoBasisRaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.finitePairedNormalization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.commonStarNormalization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.indexInflation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.finiteFusedMass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.fusedPairSquaredNorm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.exactPatternInversion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.sparseEigenvalueUpper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.sparseStableEigenvalueUpper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.sparseDeterminantUpper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.periodicMultiple": [
+      "propext"
+    ],
+    "Bgs.GraphFusionConstituents.periodicModulo": [
+      "propext"
+    ],
+    "Bgs.GraphFusionConstituents.gcdFixedPoint": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.fixedPolynomialCompression": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.fusedFiberL2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.normalizedTwoBasis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.chargedAutomorphismNetwork": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.primitiveFusedAbsoluteMass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.commonStarAllOrders": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.periodicNeg": [
+      "propext"
+    ],
+    "Bgs.GraphFusionConstituents.periodicIntMultiple": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.periodicIntModulo": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.fixedLaurentCompression": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.allDistinctIndicatorExpansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.GraphFusionConstituents.positiveShiftDeterminantBound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "fresh_post_reset": true,
+  "artifact_sha256": {
+    "graph-fusion.patch": "9f2e527eb7b729c9d949bf6493293ff8efabae186df26ae0cc6c6872f481be23",
+    "Module.log": "a0acee25d7ada3befdbd483e81b6d0ae7d8af640b5b79d97e497a6460c1b4b0d",
+    "ImportCheck.lean": "1bd4b6f654e6fe1e2ae18b0eef5fa447dfe387300cd7f92d1dcd4758d38bb7db",
+    "ImportCheck.log": "720c6d5f3d99942433d300c623d75c442cbd3c54a4d9f003b4fba897f60f2fc7",
+    "named_constituents.json": "eab13c8dea94e4c1d9c1f160614407226f1a20b6fae78ccabfadf65ed4e30fd1",
+    "independent_graph_fusion.py": "987114fa84a7c3933c1f1ee1a67f84c2a9f7e064f7d7fc19b5a88a637f397b48",
+    "independent.log": "65f0d2714465a884b1ed5b065acd1e084a3d053ad58dc20a1f5849e6c309407a",
+    "independent-O.log": "65f0d2714465a884b1ed5b065acd1e084a3d053ad58dc20a1f5849e6c309407a",
+    "graph-fusion-review.md": "970ed2b49e7870addc56de2de4f8bec0330e0cfb31f6eaa664a34ef01ad55d65",
+    "replay_cycle43.py": "8929f548cbf0b0c6c0584dcc75c34858be5e92e7d3306f9b4327ce0a808941e4"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "dependency_closure": {
+    "BGS-TRACE-1893": {
+      "ancestor_count": 769,
+      "nonproved": []
+    },
+    "BGS-TRACE-1894": {
+      "ancestor_count": 762,
+      "nonproved": []
+    }
+  },
+  "direct_antecedents": {
+    "BGS-TRACE-1893": {
+      "BGS-FM-008": {
+        "sha256": "326a42c03a0a9f11b59e4b92c0fcc2d30fcf8c7dfbb3f597878f50c944db5640",
+        "source": "mathematics/fixed-map/frozen_algebraic_spectral_simplicity.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1163": {
+        "sha256": "fa0bbfe27d00ee5339581bdf80c2dc0d50890e0d269466c8e60daaf189d3f066",
+        "source": "mathematics/fixed-map/native_joint_floquet_kick_phase_independence.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1881": {
+        "sha256": "5b8e51038444d28867ec3d987eb8e3918f0c0b7b80af3d33ebb930fe42f4c703",
+        "source": "mathematics/fixed-map/common_calendar_plancherel_and_length_weighted_tails.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1887": {
+        "sha256": "39f500ed3cec3cd237c6e0ade2c11db8e61d0be2a11fcca89e77f9d52c03c058",
+        "source": "mathematics/fixed-map/near_native_dense_mode_information_obstruction.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-483": {
+        "sha256": "2474b548efcdb0cc0b18ab5c0b6d23063d47aee4fad07c0a6ba27853560b11aa",
+        "source": "mathematics/fixed-map/physical_native_single_step_offset_entropy.md",
+        "state": "proved"
+      }
+    },
+    "BGS-TRACE-1894": {
+      "BGS-TRACE-1132": {
+        "sha256": "79c2a7bb1af363cda6ac1b90a6d2968bdb54678adabf165a1b0fd14305d41fe3",
+        "source": "mathematics/fixed-map/native_pressure_zero_action_dephasing_and_primitive_determinant.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1208": {
+        "sha256": "f57b814dfb504ca62f68ec5881837c707a10b7ba8d05ffc86d372012a47ea51b",
+        "source": "mathematics/fixed-map/native_exact_w6_primitive_matched_determinant_ratio.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1227": {
+        "sha256": "9a0d50069872a8e7dd1763d1c60f58cb7065f55fc86bb5fef9109fe4f6f1c7c9",
+        "source": "mathematics/fixed-map/native_cross_tower_action_charge_resonance_power_coupling.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1249": {
+        "sha256": "c39fd18d33c8f76f8a95fe570a56a329e1ada907193feaace8a1323a2b3633b4",
+        "source": "mathematics/fixed-map/native_exact_quantum_modulus_pressure_zero_bloch_transfer.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1881": {
+        "sha256": "5b8e51038444d28867ec3d987eb8e3918f0c0b7b80af3d33ebb930fe42f4c703",
+        "source": "mathematics/fixed-map/common_calendar_plancherel_and_length_weighted_tails.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1888": {
+        "sha256": "3bed2524c93a10b74819ce8c22047e178f8deeab2f09d5319040bc12b431b2ca",
+        "source": "mathematics/fixed-map/native_conditional_phase_and_sharp_shadow_front.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-625": {
+        "sha256": "3f4db4cf19de5fc71ff00a200c10d21d38e432540e50ddf5df50afb1441ec34f",
+        "source": "mathematics/fixed-map/physical_native_exact_wiener_sector_harmonics.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-632": {
+        "sha256": "ea75f1dd3f7dd90ad4a5632fdf6c6327820934a750fcec35bed7f7ee8a065655",
+        "source": "mathematics/fixed-map/physical_native_raw_clock_pressure_prefix.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-802": {
+        "sha256": "5d4555662bb4bf89820475c3b57b7bc7e9d2f74ea8753910c3c844d7157fe899",
+        "source": "mathematics/fixed-map/physical_native_full_exterior_action_pressure.md",
+        "state": "proved"
+      }
+    }
+  },
+  "source_hashes": {
+    "computations/verification/check_causal_weighted_kraus_wire_contraction.py": "c455fdaca8d244e9138e880dc5aca0e1bd5c555f06bd688b014b48b082363a8c",
+    "computations/verification/check_ordered_kraus_wire_dense_repetition.py": "f11678b401aecac8b9b8541e922c1636da903e8adcd12168aaf604a3da2c4a4f",
+    "computations/verification/verify_native_bare_action_resolution.py": "c2f0a922c77f5e0e6b9132dbe3de73ae801d965fb6b9f7bf4bba58ed9007343e",
+    "formalization/Bgs/NativeBareActionResolutionFinite.lean": "48b031e06cd0b603639c0cde209df323dc25462f6f6f7726a112e2cb380f2b63",
+    "formalization/Bgs/NativePairPeripheralFinite.lean": "9cd364f56ac574a40c5a8635afac9b216c103913fdd8f3ed690219645489ba2e",
+    "formalization/Bgs/OrderedKrausWireFinite.lean": "a25f98d25f85effe456f5d57f5e9933db9ea366d70e63ba4e4269f32cd8e4caf",
+    "mathematics/fixed-map/causal_weighted_kraus_wire_contraction.md": "e740d7473a6d1bbd4ee32ada79dad786cfd098d7af8f1ca82609656af1eaf4fd",
+    "mathematics/fixed-map/factorized_noncausal_kraus_masks.md": "a10ec5a13cc131c499235a83cb4604992da812b57b693069bf8a1765c0822006",
+    "mathematics/fixed-map/fixed_map_path_model.md": "d5365063f0967dabcac741a93c6f411d6402c913074944e1f9e383b2b5149b08",
+    "mathematics/fixed-map/native_bare_action_low_modes_and_fractional_charge_instability.md": "b6cc86bd6f2b6475fd7a02f31aae96a5ccb5a537b2dcff6d0cf390feff831133",
+    "mathematics/fixed-map/native_dense_signed_phase_resolution.md": "1d523b4f3af9665595fef14ff8c877f43596245dc306d328b31de2a4ae2e95a1",
+    "mathematics/fixed-map/native_equal_offset_pair_peripheral_exclusion.md": "6ef68bbbcd0098c3b1ecca46f392194f57e946a86c6822dcf38fa6356d214da6",
+    "mathematics/fixed-map/ordered_kraus_wire_dense_repetition_cancellation.md": "6ba4e8532cd6a7a6d547ffaf176ab45c4e56543a7482976f86baf20fd746cee8",
+    "mathematics/fixed-map/physical_primitive_diagonal_phase_modulus_joint_20261208.md": "7310988e622304dd985a4b3a34e87a22a69143586b23a72f7424ba53b84c23c8"
+  },
+  "tree": "1dad027d663c31a392798d59d8b1e258da1ef34b",
+  "union": "e60f44a98c91b13ffd63c2dd00d7b3986ef73bda"
+}

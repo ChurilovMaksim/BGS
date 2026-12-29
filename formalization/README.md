@@ -1328,3 +1328,9 @@ Cycle 38 [CarryTransportConstituents.lean](Bgs/CarryTransportConstituents.lean) 
 Cycle 39 [OccupiedCombPrefix.lean](Bgs/OccupiedCombPrefix.lean) adds 18 named finite TRACE1848 constituents: exact Abel occupancy, shifted ray bounds, min-quadratic/linear hybrid Lipschitz and normalized ordered-pair remainder. Pinned module and independent import pass. The literal kernel and asymptotics are separate analytic inputs.
 
 Cycle 40 [WindingClarkConstituents.lean](Bgs/WindingClarkConstituents.lean) adds 49 named finite TRACE1865–1868 constituents for cyclic staircase moments, clock covariance, matched transport and the complex Clark resolvent. Pinned module/import and exact finite controls PASS. Continuous/native asymptotic statements remain outside this finite formalization.
+
+Cycle 41 [CalendarJoiningConstituents.lean](Bgs/CalendarJoiningConstituents.lean) adds 38 named finite constituents of TRACE1881/1882: normalized complex Fourier/Plancherel, common-certificate all-p bound, Boolean threshold/cancellation, signed total variation, finite measure-class and rank interfaces. Pinned module and independent import pass. The actual continuous Gibbs/Hopf theorem and native long-time inputs remain separate.
+
+Cycle 42 [SaturationRankConstituents.lean](Bgs/SaturationRankConstituents.lean) adds 30 named finite TRACE1883/1884 constituents (18/12): exact finite real log response and tail, product nonvanishing, Fejer row, rank-budget transport and N41 modular recurrence. Pinned module/import pass; native continuum and asymptotic theorems separate.
+
+Cycle 43 [GraphFusionConstituents.lean](Bgs/GraphFusionConstituents.lean) adds 28 named finite TRACE1897/1898 constituents, including normalized two-basis products, star Jensen, fused orbit partition and toral sparse algebra interfaces. Pinned module/import and exact controls pass; the full native marked graph theorem and continuum/long-time inputs remain distinct.

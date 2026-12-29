@@ -1,0 +1,3 @@
+# Concurrent direct proof dependency review
+
+TRACE1901 editorial repair (cycle43/legacy118) changed only the sentence describing conditioning on all other clock components to conditioning on their complete character restrictions. The actual conditional probability argument and equations were unchanged. The TRACE1904 independent reader cited those same conditional energy interfaces; current checked source changed from 537aeea075224ae24380bae8e3377193cd75bd43e31be2e982b8bb5971732ac3 to 35a9d62928a6df5ca4df40cd46ebbb738a13cbdad173cfa3bdf7e81c4d87598e. Preserve historical prior hashes and receipt. No theorem or state change.

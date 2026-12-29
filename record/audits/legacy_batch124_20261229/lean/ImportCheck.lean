@@ -1,0 +1,15 @@
+import PowerWeightedPhaseDecoderFinite
+import BalancedCentralizerCoarseCosetFinite
+#print axioms Bgs.PowerWeightedPhaseDecoderFinite.exponent_margin
+#print axioms Bgs.PowerWeightedPhaseDecoderFinite.primitive_margin
+#print axioms Bgs.PowerWeightedPhaseDecoderFinite.complex_decoder_budget
+#print axioms Bgs.PowerWeightedPhaseDecoderFinite.phase_difference
+#print axioms Bgs.PowerWeightedPhaseDecoderFinite.harmonic_telescope
+#print axioms Bgs.PowerWeightedPhaseDecoderFinite.mask_phase_budget
+#print axioms Bgs.PowerWeightedPhaseDecoderFinite.cells_bound
+#print axioms Bgs.BalancedCentralizerCoarseCosetFinite.unitBalanceProduct
+#print axioms Bgs.BalancedCentralizerCoarseCosetFinite.conjugateNorm
+#print axioms Bgs.BalancedCentralizerCoarseCosetFinite.halfPeriod
+#print axioms Bgs.BalancedCentralizerCoarseCosetFinite.fusedMargin
+#print axioms Bgs.BalancedCentralizerCoarseCosetFinite.kernelProduct
+#print axioms Bgs.BalancedCentralizerCoarseCosetFinite.residualGain

@@ -3,7 +3,7 @@
 **Companion to BGS-TRACE-1897.** Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-Prospective companion to the actual equal-sum high-order phase law. This supplies a broader network version, not a hypothesis of independent phases. It applies to arbitrary finite abelian groups and actual positive root amplitudes whenever the stated transform input and positive normalization are available.
+This supplies a broader network version, not a hypothesis of independent phases. It applies to arbitrary finite abelian groups and actual positive root amplitudes whenever the stated transform input and positive normalization are available.
 
 Let \(G\) be finite abelian, \(|G|=D\). Fix \(r\ge1,s\ge2r+1\), an integer \(r\times s\) matrix \(C\), weights \(w_i:G\to[0,\infty)\) with total masses \(Z_i>0\), and phases \(\theta_i:G\to\mathbb R/\mathbb Z\). For \(a\in\mathbb Z^s\), define the unnormalized root transform
 \[

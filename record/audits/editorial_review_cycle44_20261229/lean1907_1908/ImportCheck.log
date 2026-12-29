@@ -1,0 +1,112 @@
+Bgs.StripeQuotientConstituents.coefficientNorms :
+  ‖Bgs.StripeQuotientConstituents.r₁‖ = 1 ∧
+    ‖Bgs.StripeQuotientConstituents.z₀‖ = 1 ∧ Bgs.StripeQuotientConstituents.r₁ * Bgs.StripeQuotientConstituents.z₀ = 1
+'Bgs.StripeQuotientConstituents.coefficientNorms' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StripeQuotientConstituents.mixedCoefficientSeparation : ‖1 - Bgs.StripeQuotientConstituents.rm‖ = 8 / 5
+'Bgs.StripeQuotientConstituents.mixedCoefficientSeparation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StripeQuotientConstituents.exactMixedSolve (x y u v : ℂ) (h₁ : u = x + Bgs.StripeQuotientConstituents.rm * y)
+  (h₂ : v = x + y) : y = (v - u) / (1 - Bgs.StripeQuotientConstituents.rm)
+'Bgs.StripeQuotientConstituents.exactMixedSolve' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StripeQuotientConstituents.unitPowerLipschitz (x y : ℂ) (hx : ‖x‖ = 1) (hy : ‖y‖ = 1) (n : ℕ) :
+  ‖x ^ n - y ^ n‖ ≤ ↑n * ‖x - y‖
+'Bgs.StripeQuotientConstituents.unitPowerLipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StripeQuotientConstituents.unitProductCorrection (x y x' y' : ℂ) (hx' : ‖x'‖ = 1) :
+  ‖x * y / x' - y'‖ = ‖x * y - x' * y'‖
+'Bgs.StripeQuotientConstituents.unitProductCorrection' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StripeQuotientConstituents.matchedToRobust (x y x' y' : ℂ) (r : ℕ → ℂ) (hx : ‖x‖ = 1) (hy : ‖y‖ = 1)
+  (hx' : ‖x'‖ = 1) (hy' : ‖y'‖ = 1) (hR : ∀ b ∈ {1, 2, 7}, ‖r b‖ = 1) (A : ℝ) (_hA : 0 ≤ A)
+  (hobs : ∀ b ∈ {1, 2, 7}, ‖x ^ b + r b * y ^ b - (x' ^ b + r b * y' ^ b)‖ ≤ A)
+  (hmatched :
+    ∀ (t : ℂ),
+      ‖t‖ = 1 →
+        x * y = x' * t →
+          ∀ (B : ℝ),
+            (∀ b ∈ {1, 2, 7}, ‖x ^ b + r b * y ^ b - (x' ^ b + r b * t ^ b)‖ ≤ B) →
+              ‖x - x'‖ ≤ 100 * B ∧ ‖y - t‖ ≤ 100 * B) :
+  max ‖x - x'‖ ‖y - y'‖ ≤ 100 * A + 701 * ‖x * y - x' * y'‖
+'Bgs.StripeQuotientConstituents.matchedToRobust' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StripeQuotientConstituents.stripeErrorAbsorption (M e X N : ℝ) (hM : 0 ≤ M) (hN : 0 < N)
+  (h : M ≤ 10 ^ 4 * (10 ^ 87 * e + 10 ^ (-31) * M)) (hp : 2 * X / N ≤ M) : 10 ^ (-91) * X / N ≤ e
+'Bgs.StripeQuotientConstituents.stripeErrorAbsorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StripeQuotientConstituents.twoStepLossArithmetic (N X L e ell₁ ell₂ : ℝ) (hN : 0 < N) (hX : X = 1)
+  (hL : L = ell₁ ^ 2 + ell₂ ^ 2) (h1 : 0 ≤ ell₁) (h2 : 0 ≤ ell₂) (he : e ≤ 2 * (ell₁ + ell₂))
+  (hcoerc : 10 ^ (-91) * X / N ≤ e) : 10 ^ (-182) / (8 * N ^ 2) ≤ L
+'Bgs.StripeQuotientConstituents.twoStepLossArithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StripeQuotientConstituents.z0SquareSeparation : ‖1 + Bgs.StripeQuotientConstituents.z₀ ^ 2‖ = 198 / 101
+'Bgs.StripeQuotientConstituents.z0SquareSeparation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StripeQuotientConstituents.z0SeventhSeparation : 1 < ‖1 - Bgs.StripeQuotientConstituents.z₀ ^ 7‖
+'Bgs.StripeQuotientConstituents.z0SeventhSeparation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StripeQuotientConstituents.normReverseDifference (a b : ℂ) : ‖a‖ - ‖a - b‖ ≤ ‖b‖
+'Bgs.StripeQuotientConstituents.normReverseDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StripeQuotientConstituents.geom7AtNegOne : Bgs.StripeQuotientConstituents.geom7 (-1) = 1
+'Bgs.StripeQuotientConstituents.geom7AtNegOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StripeQuotientConstituents.geom7NearNegOne (u : ℂ) (hu : ‖u‖ = 1) (h : ‖1 + u‖ < 1 / 100) :
+  79 / 100 ≤ ‖Bgs.StripeQuotientConstituents.geom7 u‖
+'Bgs.StripeQuotientConstituents.geom7NearNegOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StripeQuotientConstituents.matchedPhaseDetection (u z : ℂ) (hu : ‖u‖ = 1) (hz : ‖z‖ = 1) :
+  1 / 100 ≤ ‖1 - Bgs.StripeQuotientConstituents.r₁ * z‖ ∨
+    1 / 100 ≤ ‖1 + u‖ * ‖1 + z ^ 2‖ ∨ 1 / 100 ≤ ‖Bgs.StripeQuotientConstituents.geom7 u‖ * ‖1 - z ^ 7‖
+'Bgs.StripeQuotientConstituents.matchedPhaseDetection' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StripeQuotientConstituents.matchedDifferenceFactor (x x' z r : ℂ) (b : ℕ) :
+  x ^ b + r * (z * x') ^ b - (x' ^ b + r * (z * x) ^ b) = (x ^ b - x' ^ b) * (1 - r * z ^ b)
+'Bgs.StripeQuotientConstituents.matchedDifferenceFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StripeQuotientConstituents.normalizedDifferenceTwo (x u : ℂ) (hx : ‖x‖ = 1) :
+  ‖x ^ 2 - (u * x) ^ 2‖ = ‖x - u * x‖ * ‖1 + u‖
+'Bgs.StripeQuotientConstituents.normalizedDifferenceTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StripeQuotientConstituents.normalizedDifferenceSeven (x u : ℂ) (hx : ‖x‖ = 1) :
+  ‖x ^ 7 - (u * x) ^ 7‖ = ‖x - u * x‖ * ‖Bgs.StripeQuotientConstituents.geom7 u‖
+'Bgs.StripeQuotientConstituents.normalizedDifferenceSeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StripeQuotientConstituents.matchedPositionSeparation (x y x' y' : ℂ) (hx : ‖x‖ = 1) (hy : ‖y‖ = 1) (hx' : ‖x'‖ = 1)
+  (_hy' : ‖y'‖ = 1) (hp : x * y = x' * y') (B : ℝ)
+  (h1 : ‖x + Bgs.StripeQuotientConstituents.r₁ * y - (x' + Bgs.StripeQuotientConstituents.r₁ * y')‖ ≤ B)
+  (h2 : ‖x ^ 2 - y ^ 2 - (x' ^ 2 - y' ^ 2)‖ ≤ B) (h7 : ‖x ^ 7 + y ^ 7 - (x' ^ 7 + y' ^ 7)‖ ≤ B) :
+  ‖x - x'‖ ≤ 100 * B ∧ ‖y - y'‖ ≤ 100 * B
+'Bgs.StripeQuotientConstituents.matchedPositionSeparation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StripeQuotientConstituents.quotientKernelIntersectionCard.{u_1, u_2} {G : Type u_1} {H : Type u_2} [Group G]
+  [Group H] (f : G →* H) (K : Subgroup H) : Nat.card ↥(Subgroup.comap f K) = Nat.card ↥f.ker * Nat.card ↥(K ⊓ f.range)
+'Bgs.StripeQuotientConstituents.quotientKernelIntersectionCard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.StripeQuotientConstituents.residualCosetIntersection.{u_1} {G : Type u_1} [Group G] (K J : Subgroup G)
+  (eta anchor x : G) (ha : eta⁻¹ * anchor ∈ K) (haJ : anchor ∈ J) : eta⁻¹ * x ∈ K ∧ x ∈ J ↔ anchor⁻¹ * x ∈ K ⊓ J
+'Bgs.StripeQuotientConstituents.residualCosetIntersection' depends on axioms: [propext]
+Bgs.StripeQuotientConstituents.subgroupIntersectionExponent.{u_1} {G : Type u_1} [Group G] (K J : Subgroup G) (R : ℕ)
+  (hR : ∀ x ∈ K, x ^ R = 1) (x : G) : x ∈ K ⊓ J → x ^ R = 1
+'Bgs.StripeQuotientConstituents.subgroupIntersectionExponent' depends on axioms: [propext]
+Bgs.StripeQuotientConstituents.affineFiberCard.{u_1, u_2} {G : Type u_1} {H : Type u_2} [Group G] [Group H] (f : G →* H)
+  (y : H) (anchor : G) (ha : f anchor = y) : Nat.card { x // f x = y } = Nat.card ↥f.ker
+'Bgs.StripeQuotientConstituents.affineFiberCard' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StripeQuotientConstituents.affineFiberEmpty.{u_1, u_2} {G : Type u_1} {H : Type u_2} [Group G] [Group H]
+  (f : G →* H) (y : H) (hy : y ∉ f.range) : Nat.card { x // f x = y } = 0
+'Bgs.StripeQuotientConstituents.affineFiberEmpty' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StripeQuotientConstituents.lowExponentKill.{u_1} {G : Type u_1} [CommGroup G] (K : Subgroup G) (R : ℕ)
+  (hR : ∀ x ∈ K, x ^ R = 1) (eta value : G) (h : eta⁻¹ * value ∈ K) : value ^ R = eta ^ R
+'Bgs.StripeQuotientConstituents.lowExponentKill' depends on axioms: [propext]
+Bgs.StripeQuotientConstituents.hiddenRepresentationBound.{u_1, u_2, u_3} {G : Type u_1} [Fintype G] {ι : Type u_2}
+  [Fintype ι] [DecidableEq ι] (S : Finset G) (T : ι → Type u_3) [(i : ι) → Fintype (T i)] (f : ((i : ι) → T i) → G)
+  (hs : ∀ y ∈ S, ∃ x, f x = y) : S.card ≤ ∏ i, Fintype.card (T i)
+'Bgs.StripeQuotientConstituents.hiddenRepresentationBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StripeQuotientConstituents.robustPositionSeparation (x y x' y' : ℂ) (hx : ‖x‖ = 1) (hy : ‖y‖ = 1) (hx' : ‖x'‖ = 1)
+  (hy' : ‖y'‖ = 1) (A : ℝ) (hA : 0 ≤ A)
+  (h1 : ‖x + Bgs.StripeQuotientConstituents.r₁ * y - (x' + Bgs.StripeQuotientConstituents.r₁ * y')‖ ≤ A)
+  (h2 : ‖x ^ 2 - y ^ 2 - (x' ^ 2 - y' ^ 2)‖ ≤ A) (h7 : ‖x ^ 7 + y ^ 7 - (x' ^ 7 + y' ^ 7)‖ ≤ A) :
+  max ‖x - x'‖ ‖y - y'‖ ≤ 100 * A + 701 * ‖x * y - x' * y'‖
+'Bgs.StripeQuotientConstituents.robustPositionSeparation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StripeQuotientConstituents.twoStepActualLoss.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  (V : E →ₗᵢ[ℝ] E) (X AX AAX a b : E) (h1 : V X = AX + a) (h2 : V AX = AAX + b) (ha : inner ℝ AX a = 0)
+  (hb : inner ℝ AAX b = 0) : ‖X‖ ^ 2 - ‖AAX‖ ^ 2 = ‖a‖ ^ 2 + ‖b‖ ^ 2 ∧ ‖V (V X) - AAX‖ ≤ ‖a‖ + ‖b‖
+'Bgs.StripeQuotientConstituents.twoStepActualLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StripeQuotientConstituents.squaredLossToNormGap (a δ : ℝ) (ha : 0 ≤ a) (hδ : 0 ≤ δ) (_hδ1 : δ ≤ 1)
+  (h : a ^ 2 ≤ 1 - 2 * δ) : a ≤ 1 - δ
+'Bgs.StripeQuotientConstituents.squaredLossToNormGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StripeQuotientConstituents.actualConservativeGap (a N : ℝ) (ha : 0 ≤ a) (hN : 1 ≤ N)
+  (h : 10 ^ (-182) / (8 * N ^ 2) ≤ 1 - a ^ 2) : a ≤ 1 - 10 ^ (-200) / N ^ 2
+'Bgs.StripeQuotientConstituents.actualConservativeGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StripeQuotientConstituents.exactPrimitiveReconstruct.{u_1} {G : Type u_1} [AddCommGroup G] (p q : G) :
+  5 • (-4 • p + 3 • q) + 3 • (7 • p + -5 • q) = p ∧ 7 • (-4 • p + 3 • q) + 4 • (7 • p + -5 • q) = q
+'Bgs.StripeQuotientConstituents.exactPrimitiveReconstruct' depends on axioms: [propext, Quot.sound]
+Bgs.StripeQuotientConstituents.finiteEntryL2 (S : Finset ℕ) (a b c : ℕ → ℝ) (ha : ∀ i ∈ S, 0 ≤ a i)
+  (hb : ∀ i ∈ S, 0 ≤ b i) (hc : ∀ i ∈ S, 0 ≤ c i) (h : ∀ i ∈ S, c i ≤ 100 * a i + 701 * b i) :
+  √(∑ i ∈ S, c i ^ 2) ≤ 100 * √(∑ i ∈ S, a i ^ 2) + 701 * √(∑ i ∈ S, b i ^ 2)
+'Bgs.StripeQuotientConstituents.finiteEntryL2' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0

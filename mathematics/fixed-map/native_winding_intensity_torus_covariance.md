@@ -3,7 +3,7 @@
 **Companion to BGS-TRACE-1910.** Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-**Companion to the generic-clock W6 winding-information theorem.** Restrict its monomial columns to one row, \(C_j=c_j L^{t_j}\), bounded nonzero integer scalars and arbitrary integer dates. Use its same generic clocks, and denote the normalized full winding-square distribution by R, true root energy probabilities by p_j and actual physical area pushforward to the structural linear coordinates by μ. Then in the ordinary torus metric,
+**Torus covariance consequence of the generic-clock W6 information theorem.** Restrict its monomial columns to one row, \(C_j=c_j L^{t_j}\), bounded nonzero integer scalars and arbitrary integer dates. Use its same generic clocks, and denote the normalized full winding-square distribution by R, true root energy probabilities by p_j and actual physical area pushforward to the structural linear coordinates by μ. Then in the ordinary torus metric,
 \[
       W_1\Big(R,*_{j=1}^s(c_j)_*\mu\Big)=O_s(1/N).            \tag{1}
 \]

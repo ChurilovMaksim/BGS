@@ -3,7 +3,7 @@
 **Registry:** BGS-TRACE-1900. Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-**Prospective fifth-wave companion to TRACE1897.** This enlarges the exact affine-root graph selection to a genuine partition into much larger affine cosets. A selected coset can collect exponentially many accessible distinct exact offsets, without individually bounding and adding that many offset scores. The result remains a marked sector deletion, not a bound for the union of all cosets, all distinct-root subtractions, or the full unmarked factorial statistic.
+**Coarse-coset extension of TRACE1897.** This enlarges the exact affine-root graph selection to a genuine partition into much larger affine cosets. A selected coset can collect exponentially many accessible distinct exact offsets, without individually bounding and adding that many offset scores. The result remains a marked sector deletion, not a bound for the union of all cosets, all distinct-root subtractions, or the full unmarked factorial statistic.
 
 ## 1. Quotient two-basis inequality on the actual heterogeneous carrier
 
@@ -80,7 +80,7 @@ If j lies in one chosen basis use its L2 bound in (1), otherwise its transform s
    C N^q \exp\big([H(s-1)\delta(|F|+1)-(H-\kappa)a_0/2]N\big)
          \le C N^q e^{-a_0(H-\kappa)N/4}.                            \tag{5}
 \]
-This is the actual signed sum over all fine offsets in the coset *without* paying their number. It used the positive absolute root floor only for the remaining isolated slot and exact harmonic L2 on the original fixed bases. There is no claim of absolute root sum suppression for other slots.
+This is the actual signed sum over all fine offsets in the coset *without* paying their number. It used the pointwise upper bound on the absolute root amplitudes only for the remaining isolated slot and exact harmonic L2 on the original fixed bases. There is no claim of absolute root sum suppression for other slots.
 
 **Remaining clocks.** If no isolated slot, F is empty, the coset is one fine offset, and the original raw bound \(C N^q\) applies. The large-gcd graph on s vertices then has at most \(\lfloor s/2\rfloor\) components; each edge pins a rational ratio from a fixed finite list, hence a spanning tree per component fixes all clocks given one, for \(O(N^{\lfloor s/2\rfloor})\) total tuples. Apply (5) elsewhere, sum and divide by \(N^s\). This proves (3), with no dependence on the giant lcm carrier, arbitrary affine representative, or clock-dependent hidden set obeying the rule.
 

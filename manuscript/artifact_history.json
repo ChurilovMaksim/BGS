@@ -1,7 +1,7 @@
 {
   "schema": "bgs-manuscript-artifact-history-v1",
   "scope": "Historical exact PDF byte parts. Each immutable Git commit is reachable from the verified published editorial branch baseline. Historical source and artifact bytes remain in Git. Only redundant old active-tree copies may be removed; current snapshot remains separate. These are typesetting receipts, not proof certifications.",
-  "verified_public_branch_baseline": "3cd1dc574c272d633672325b861fcd4fd0bcd2d7",
+  "verified_public_branch_baseline": "b17ed73e59ad94c22d696ae3fa6c943e052ac11a",
   "snapshots": [
     {
       "label": "Reconciled historical audit",
@@ -866,6 +866,32 @@
           "path": "manuscript/artifacts/20261229_editorial_union_cycle38/BGS_unified.pdf.part03",
           "bytes": 6925951,
           "sha256": "1af993d1e87cc52fbab10bfdcbb665f632883edfaf822d874518f7fef63e67da"
+        }
+      ]
+    },
+    {
+      "label": "2026-12-29 editorial cycle40 (4395-page exact snapshot)",
+      "commit": "b17ed73e59ad94c22d696ae3fa6c943e052ac11a",
+      "tree": "f600609fcb3d7bb005834eaa574619688e2d9f5c",
+      "snapshot_receipt_sha256": "c6abe49e9ad32504d4417ea7318777165f7a109a1a84bbf25bf82a61424dbe12",
+      "page_count": 4395,
+      "pdf_bytes": 25930895,
+      "pdf_sha256": "663b4e23b64acff5320a4244b70bf2eb81d540d3b4dbd236b6a37f618027ce95",
+      "parts": [
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle40/BGS_unified.pdf.part01",
+          "bytes": 9500000,
+          "sha256": "5757c9915e18f2212ae4f4e6185c0c9fe55a93cdbb4176190d18ae378261225e"
+        },
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle40/BGS_unified.pdf.part02",
+          "bytes": 9500000,
+          "sha256": "8adf634a5ac50f32fde4e19bce868553da33a3f0fc75191040dc76ad041e42a3"
+        },
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle40/BGS_unified.pdf.part03",
+          "bytes": 6930895,
+          "sha256": "10269316ffb940ccfbed40f10c0a12454b343b798bd8c19def8f7702454a06ea"
         }
       ]
     }

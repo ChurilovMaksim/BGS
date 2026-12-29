@@ -3,7 +3,7 @@
 **Registry:** BGS-TRACE-1890. Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-**Prospective TRACE-1890, necessary consequences of the unchanged literal weak-law target.** Here \(X_N\) is the true pinned one-body spectrum of \(U_N=e^{iN10^{-80}A_N}M_N\), zero characteristic, \(N=41^n\). Labels are always counted with multiplicity, and the sole physical randomization is the same uniform common spatial origin. The reference \(Y_N=M_N\) is the exact bare spectrum; the hypotheses in this note are conditional on weak convergence of \(X_N\) to Sine₂, which is not established. These necessary conditions address distinct parts of transport not visible even from divergence of mean unfolded \(W_1\) (TRACE-1884).
+**Necessary consequences of the unchanged literal weak-law target.** Here \(X_N\) is the true pinned one-body spectrum of \(U_N=e^{iN10^{-80}A_N}M_N\), zero characteristic, \(N=41^n\). Labels are always counted with multiplicity, and the sole physical randomization is the same uniform common spatial origin. The reference \(Y_N=M_N\) is the exact bare spectrum; the hypotheses in this note are conditional on weak convergence of \(X_N\) to Sine₂, which is not established. These necessary conditions address distinct parts of transport not visible even from divergence of mean unfolded \(W_1\) (TRACE-1884).
 
 ## 1. Conditional sharp minimal short-match profile
 

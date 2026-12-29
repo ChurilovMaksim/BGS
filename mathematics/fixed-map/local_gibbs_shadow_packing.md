@@ -3,7 +3,7 @@
 **Registry:** BGS-TRACE-1892. Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-Companion to prospective TRACE1881; separate frozen proof. The first theorem is independent of the quantum model. It yields the stronger native primitive pattern estimate of §4, with no global pointwise pressure-loss term \(\kappa m\). All statements are positive diagonal Gibbs-mass estimates or the precisely described signed pattern pushforward; no claim about the full canonical signed residual.
+Separate weighted recurrence theorem extending TRACE1881. The first theorem is independent of the quantum model. It yields the stronger native primitive pattern estimate of §4, with no global pointwise pressure-loss term \(\kappa m\). All statements are positive diagonal Gibbs-mass estimates or the precisely described signed pattern pushforward; no claim about the full canonical signed residual.
 
 ## 1. General theorem (even distinct, time-dependent relative lags and tapes)
 
@@ -76,14 +76,14 @@ Either case proves (1), e.g. with \(c=a_0/40\) after constant adjustment. The un
 
 For actual BGS structural \(A=L\) from TRACE1881, take \(\phi\) the native geometric unstable potential in linear labels, satisfying \(P_L(-\phi)=0\), \(\|\phi-H\|_\infty\le3\cdot10^{10}\tau\), real Hölder and strictly positive. These are the exact native pressure inputs of TRACE1208/1249/1312. At \(m\le5N\), true ground weights satisfy \(|\alpha_m(x)|^2=e^{S_m p_h(x)}\le C e^{-S_m\phi(x)}\) since the \(\|p_h-p_0\|_\infty=O(N^{-2})\) error is bounded on these periods and the periodic sums of \(p_0\) coincide with minus the geometric potential. Thus no uniform loss \(\kappa m\) is needed; (1)–(2) apply directly to the **true positive same-orbit** products, even for proper-period roots in the intermediate upper count.
 
-A nonzero relative same-primitive-orbit displacement is \(a=(L^j-I)x\) with \(j\not\equiv0\bmod m\); its product phase cancels by true cyclic rerooting. The event that the exact long-run pattern \(X(a)\) of TRACE1881 §5 has total recorded length \(B(a)\ge T\) is included in the union of shadow certificates of (2) with \(r=1\), fixed lag \(j\) in each window (our proof in fact allows arbitrary lags). To bound its total **same-orbit product mass**, also counting the \(m-1\) possible lags with multiplicity, use the proof of (2) with an extra factor \(m\): its geometric series has \(q\ge1\), so raising the chosen threshold constant \(C_0\) to beat an additional power of \(m\) absorbs this factor. For \(L_N=\lceil C_0\log(2N)\rceil\) and \(m\le5N\), the result is
+A nonzero relative same-primitive-orbit displacement is \(a=(L^j-I)x\) with \(j\not\equiv0\bmod m\); its product phase cancels by true cyclic rerooting. Fix a real threshold \(T>0\). The event that the exact long-run pattern \(X(a)\) of TRACE1881 §5 has total recorded length \(B(a)\ge T\) is included in the union of shadow certificates of (2) with \(r=1\), fixed lag \(j\) in each window (our proof in fact allows arbitrary lags). To bound its total **same-orbit product mass**, also counting the \(m-1\) possible lags with multiplicity, use the proof of (2) with an extra factor \(m\): its geometric series has \(q\ge1\), so raising the chosen threshold constant \(C_0\) to beat an additional power of \(m\) absorbs this factor. For \(L_N=\lceil C_0\log(2N)\rceil\) and \(m\le5N\), the result is
 \[
        \sum_{\substack{\text{ordered distinct-root same-orbit pairs}\\B(y-x)\ge T}}
            |\alpha_m(y)\alpha_m(x)| \le C e^{-c'T}.                       \tag{4}
 \]
 This eliminates the previous factor \(e^{\kappa m}\) and holds uniformly down to sublinear \(T\).
 
-Consequently, on the full macroscopic bands \(a_1N\le m\le5N\), \(a_1>0\), TRACE1881's exact signed pattern theorem (7) and its uniform-twist imprimitive cross-term/ground-replacement subtraction (§6, using the prior half-repeat theorem) give, for every \(\|f\|_\infty\le1,\ f(x)=0\) when \(\sum x_j<T\),
+Consequently, for \(T>0\) on the full macroscopic bands \(a_1N\le m\le5N\), \(a_1>0\), TRACE1881's exact signed pattern theorem (7) and its uniform-twist imprimitive cross-term/ground-replacement subtraction (§6, using the prior half-repeat theorem) give, for every \(\|f\|_\infty\le1,\ f(x)=0\) when \(\sum x_j<T\),
 \[
  \left|
    \sum_{\substack{x,y\ \mathrm{least\ period}\ m\\[x]\ne[y]}}

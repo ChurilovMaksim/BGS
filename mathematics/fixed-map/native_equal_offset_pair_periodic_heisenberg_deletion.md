@@ -18,7 +18,7 @@ For \(m=2d\), denote by \(Z_{2d,N}^{\rm pair}\) the signed raw trace restricted 
      |Z_{2d,N}^{\rm pair,\ne0}|=O(N^3 e^{-c_a N^{1/3}}).
  \quad}                                                                    \tag{1}
 \]
-In particular the entire nonzero repeated-half marker vanishes in the pinned macroscopic band after the standard \(N^{-2}\) weighted sum. This is an actual signed Heisenberg-scale consequence, unlike a fixed-\(N\) peripheral exclusion.
+In particular the entire nonzero repeated-half marker vanishes in the pinned macroscopic band after the standard \(N^{-2}\) weighted sum. This is an actual signed Heisenberg-scale consequence for a prescribed repeated-half marker, not merely a fixed-\(N\) peripheral exclusion.
 
 **Proof.** For a length-\(d\) word \(w=(c_0,\ldots,c_{d-1})\), write \(B_w=P_{c_{d-1}}Q\cdots P_{c_0}Q\) on \(\mathcal K\). The exact folded identity of TRACE1893(8) is
 \[

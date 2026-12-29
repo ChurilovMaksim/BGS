@@ -1,0 +1,30 @@
+{
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "claims": [
+    {
+      "audit": "record/audits/legacy_batch120_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch120_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-1905",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_constituent": "formalization/Bgs/RankfreeCoarseCosetFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 9 named declarations across both claims; ordinary axioms only)",
+      "registered_state": "proved",
+      "scope": "Extends rank-free all-order raw selected monomial networks to coarse affine cosets with exponentially many actual accessible offsets on admissible generic clock tuples with a nonempty hidden set, a feasible visible assignment, and no extra constraints restricting hidden slots. Visible isolated root exact exponential L1 under quotient Fourier; exact primitive distinct partitions preserve the bound. No arbitrary all-offset union or unmarked BGS."
+    },
+    {
+      "audit": "record/audits/legacy_batch120_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch120_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-1906",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_constituent": "formalization/Bgs/RankfreeSparseNetworkFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 9 named declarations across both claims; ordinary axioms only)",
+      "registered_state": "proved",
+      "scope": "Rank-free arbitrary fixed-complexity integer Laurent block coefficients, one sub-N/logN log-determinant row per column, no block bases. Exact bounded-order conditional character energy, fine gcd counting and largest-gap fused pair determinant with unique collapsed lag imply O(log^{2s−2}N/N) raw marked cancellation including all genuine primitive equality strata. Fixed sparsity, nonzero column, determinant conditions essential; no unmarked BGS."
+    }
+  ],
+  "date": "2026-12-29",
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "scope": "Independent scoped review TRACE1905–1906. Exact finite controls, registered replay and named existing Lean finite constituents. No full native limit or new BGS result."
+}

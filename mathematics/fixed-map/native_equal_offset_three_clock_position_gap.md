@@ -3,7 +3,7 @@
 **Companion to BGS-TRACE-1902.** Independent scoped mathematical review and finite controls are separate; mandatory integrated-head checks required.
 
 
-**Separate prospective improvement, not a replacement of the earlier \(N^{-22}\) and \(N^{-6}\) two-step proofs.** Retain their exact literal native odd-\(N\) operator, \(\tau=10^{-80}\), equal-coordinate-offset two-traceless range, chronological generators \(D_j\), and compression \(A\). Use the exact Weyl phases, twisted Fourier algebra, and first-jet comparison in §§1–3 of [the polynomial \(N^{-22}\) proof](native_equal_offset_polynomial_norm_gap.md), and the controlled long polar conjugation and exact Fourier selector of §§1–2 of [the \(N^{-6}\) proof](native_equal_offset_polar_Fourier_gap.md). No changed kick, effective noise, or approximate monitor is introduced.
+**Independent three-step improvement of the earlier \(N^{-22}\) and \(N^{-6}\) two-step estimates.** Retain their exact literal native odd-\(N\) operator, \(\tau=10^{-80}\), equal-coordinate-offset two-traceless range, chronological generators \(D_j\), and compression \(A\). Use the exact Weyl phases, twisted Fourier algebra, and first-jet comparison in §§1–3 of [the polynomial \(N^{-22}\) proof](native_equal_offset_polynomial_norm_gap.md), and the controlled long polar conjugation and exact Fourier selector of §§1–2 of [the \(N^{-6}\) proof](native_equal_offset_polar_Fourier_gap.md). No changed kick, effective noise, or approximate monitor is introduced.
 
 **Theorem.** For all sufficiently large odd \(N\),
 \[
@@ -124,7 +124,7 @@ Crucially this uses the information on the *exact* equal-offset blocks; it would
 
 ## 5. Absorption, primitive Poincaré and the three-step monitor
 
-Let \(M_X\) be the maximum commutator defect with the four elementary one-shore position/momentum Weyls. Every integral tensor Weyl of label \(k\) is a phase times their word of length \(|k|_1\), so its commutator defect is \(\le |k|_1M_X\). At radius .15, all five approximation errors \(<10^{-39}\) in §2 therefore have commutators \(<10^{-37}M_X\), since \(\sup_{t\ge0}t e^{-.15t}<3\). By (6), each ideal operator \(H_j,W_{k_*}\otimes I,I\otimes W_{-k_*}\) has commutator defect at most \(B_X=10^{89}N e_X+10^{-37}M_X\). Apply (8) to obtain the position primitive defects \(\le200B_X\). Multiplying the mixed primitive by its shore's position primitive gives its momentum primitive up to an exact phase:
+Let \(M_X\) denote the largest of the four elementary one-shore position/momentum Weyl commutator defects. Every integral tensor Weyl of label \(k\) is a phase times their word of length \(|k|_1\), so its commutator defect is \(\le |k|_1M_X\). At radius .15, all five approximation errors \(<10^{-39}\) in §2 therefore have commutators \(<10^{-37}M_X\), since \(\sup_{t\ge0}t e^{-.15t}<3\). By (6), each ideal operator \(H_j,W_{k_*}\otimes I,I\otimes W_{-k_*}\) has commutator defect at most \(B_X=10^{89}N e_X+10^{-37}M_X\). Apply (8) to obtain the position primitive defects \(\le200B_X\). Multiplying the mixed primitive by its shore's position primitive gives its momentum primitive up to an exact phase:
 \[
  W_{(-1,-1)}W_{(0,1)}=e^{-\pi i/N}W_{(-1,0)},\qquad
  W_{(1,1)}W_{(0,-1)}=e^{-\pi i/N}W_{(1,0)} .

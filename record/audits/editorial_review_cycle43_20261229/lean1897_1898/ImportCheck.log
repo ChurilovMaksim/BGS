@@ -1,0 +1,105 @@
+Bgs.GraphFusionConstituents.productSumExact.{u_1, u_2} {ι : Type u_1} {G : Type u_2} [Fintype ι] [DecidableEq ι]
+  [Fintype G] (f : ι → G → ℝ) : ∑ x, ∏ i, f i (x i) = ∏ i, ∑ a, f i a
+'Bgs.GraphFusionConstituents.productSumExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.GraphFusionConstituents.basisSumExact.{u_1, u_2, u_3} {ι : Type u_1} {G : Type u_2} {Ω : Type u_3} [Fintype ι]
+  [DecidableEq ι] [Fintype G] [Fintype Ω] (e : Ω ≃ (ι → G)) (f : ι → G → ℝ) : ∑ x, ∏ i, f i (e x i) = ∏ i, ∑ a, f i a
+'Bgs.GraphFusionConstituents.basisSumExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.GraphFusionConstituents.basisNormalizedL2.{u_1, u_2, u_3} {ι : Type u_1} {G : Type u_2} {Ω : Type u_3} [Fintype ι]
+  [DecidableEq ι] [Fintype G] [Fintype Ω] [Nonempty G] (e : Ω ≃ (ι → G)) (f : ι → G → ℂ) :
+  (∑ x, ‖∏ i, f i (e x i)‖ ^ 2) / ↑(Fintype.card Ω) = ∏ i, (∑ a, ‖f i a‖ ^ 2) / ↑(Fintype.card G)
+'Bgs.GraphFusionConstituents.basisNormalizedL2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.GraphFusionConstituents.finiteTwoBasisRaw.{u_1} {Ω : Type u_1} (S : Finset Ω) (A B F : Ω → ℂ) (L R M : ℝ)
+  (hL : 0 ≤ L) (hR : 0 ≤ R) (hM : 0 ≤ M) (ha : ∑ x ∈ S, ‖A x‖ ^ 2 ≤ L ^ 2) (hb : ∑ x ∈ S, ‖B x‖ ^ 2 ≤ R ^ 2)
+  (hf : ∀ x ∈ S, ‖F x‖ ≤ M) : ‖∑ x ∈ S, A x * B x * F x‖ ≤ M * L * R
+'Bgs.GraphFusionConstituents.finiteTwoBasisRaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.GraphFusionConstituents.finitePairedNormalization.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} (S : Finset Ω)
+  (T : Finset ι) (F : ι → Ω → ℂ) (x₀ : Ω) (hx₀ : x₀ ∈ S) (D : ℝ) (hD : 0 < D) :
+  (∏ i ∈ T, ‖F i x₀‖ ^ 2) / D ≤ (∑ x ∈ S, ∏ i ∈ T, ‖F i x‖ ^ 2) / D
+'Bgs.GraphFusionConstituents.finitePairedNormalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.GraphFusionConstituents.commonStarNormalization.{u_1} {Ω : Type u_1} (S : Finset Ω) (a : Ω → ℝ) (D : ℝ) (hD : 0 < D)
+  (hcard : ↑S.card ≤ D) : (∑ x ∈ S, a x) ^ 2 / D ≤ ∑ x ∈ S, a x ^ 2
+'Bgs.GraphFusionConstituents.commonStarNormalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.GraphFusionConstituents.indexInflation.{u_1, u_2} {Ω : Type u_1} {G : Type u_2} [DecidableEq G] (S : Finset Ω)
+  (T : Finset G) (f : G → ℝ) (p : Ω → G) (D I : ℝ) (hD : 0 < D) (_hI : 0 ≤ I) (hf : ∀ y ∈ T, 0 ≤ f y)
+  (hp : ∀ x ∈ S, p x ∈ T) (hcount : ∀ y ∈ T, ↑{x ∈ S | p x = y}.card ≤ I * D) :
+  (∑ x ∈ S, f (p x)) / D ≤ I * ∑ y ∈ T, f y
+'Bgs.GraphFusionConstituents.indexInflation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.GraphFusionConstituents.finiteFusedMass.{u_1} {ι : Type u_1} (S : Finset ι) (a b : ι → ℂ) (L R δ : ℝ) (k : ι → ℂ)
+  (hL : 0 ≤ L) (hR : 0 ≤ R) (hδ : 0 ≤ δ) (ha : ∑ x ∈ S, ‖a x‖ ^ 2 ≤ L ^ 2) (hb : ∑ x ∈ S, ‖b x‖ ^ 2 ≤ R ^ 2)
+  (hk : ∀ x ∈ S, ‖k x‖ ≤ δ) : ‖∑ x ∈ S, a x * b x * k x‖ ≤ δ * L * R
+'Bgs.GraphFusionConstituents.finiteFusedMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.GraphFusionConstituents.fusedPairSquaredNorm.{u_1} {ι : Type u_1} (S : Finset ι) (a b : ι → ℂ) (A : ℝ) (ha : 0 ≤ A)
+  (h : ∀ x ∈ S, ‖a x‖ ≤ A) : ∑ x ∈ S, ‖a x * b x‖ ^ 2 ≤ A ^ 2 * ∑ x ∈ S, ‖b x‖ ^ 2
+'Bgs.GraphFusionConstituents.fusedPairSquaredNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.GraphFusionConstituents.exactPatternInversion.{u_1} {P : Type u_1} [DecidableEq P] [Fintype P] (μ ζ : P → P → ℂ)
+  (f g : P → ℂ) (h : ∀ (p : P), g p = ∑ q, ζ p q * f q) (hm : ∀ (p q : P), ∑ t, μ p t * ζ t q = if p = q then 1 else 0)
+  (p : P) : ∑ t, μ p t * g t = f p
+'Bgs.GraphFusionConstituents.exactPatternInversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.GraphFusionConstituents.sparseEigenvalueUpper.{u_1} {ι : Type u_1} (S : Finset ι) (c : ι → ℝ) (t : ι → ℕ) (T : ℕ)
+  (lam A : ℝ) (hlam : 1 ≤ lam) (hA : 0 ≤ A) (hc : ∀ i ∈ S, |c i| ≤ A) (ht : ∀ i ∈ S, t i ≤ T) :
+  |∑ i ∈ S, c i * lam ^ t i| ≤ ↑S.card * A * lam ^ T
+'Bgs.GraphFusionConstituents.sparseEigenvalueUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.GraphFusionConstituents.sparseStableEigenvalueUpper.{u_1} {ι : Type u_1} (S : Finset ι) (c : ι → ℝ) (t : ι → ℕ)
+  (lam A : ℝ) (hlam : 1 ≤ lam) (hA : 0 ≤ A) (hc : ∀ i ∈ S, |c i| ≤ A) : |∑ i ∈ S, c i * lam⁻¹ ^ t i| ≤ ↑S.card * A
+'Bgs.GraphFusionConstituents.sparseStableEigenvalueUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.GraphFusionConstituents.sparseDeterminantUpper.{u_1} {ι : Type u_1} (S : Finset ι) (c : ι → ℝ) (t : ι → ℕ) (T : ℕ)
+  (lam A : ℝ) (hlam : 1 ≤ lam) (hA : 0 ≤ A) (hc : ∀ i ∈ S, |c i| ≤ A) (ht : ∀ i ∈ S, t i ≤ T) :
+  |(∑ i ∈ S, c i * lam ^ t i) * ∑ i ∈ S, c i * lam⁻¹ ^ t i| ≤ (↑S.card * A) ^ 2 * lam ^ T
+'Bgs.GraphFusionConstituents.sparseDeterminantUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.GraphFusionConstituents.periodicMultiple.{u_1} {α : Type u_1} (F : ℕ → α → α) (h0 : ∀ (x : α), F 0 x = x)
+  (hadd : ∀ (a b : ℕ) (x : α), F (a + b) x = F a (F b x)) (m : ℕ) (x : α) (hm : F m x = x) (q : ℕ) : F (m * q) x = x
+'Bgs.GraphFusionConstituents.periodicMultiple' depends on axioms: [propext]
+Bgs.GraphFusionConstituents.periodicModulo.{u_1} {α : Type u_1} (F : ℕ → α → α) (h0 : ∀ (x : α), F 0 x = x)
+  (hadd : ∀ (a b : ℕ) (x : α), F (a + b) x = F a (F b x)) (m : ℕ) (x : α) (hm : F m x = x) (n : ℕ) : F n x = F (n % m) x
+'Bgs.GraphFusionConstituents.periodicModulo' depends on axioms: [propext]
+Bgs.GraphFusionConstituents.gcdFixedPoint.{u_1} {α : Type u_1} (F : ℕ → α → α) (h0 : ∀ (x : α), F 0 x = x)
+  (hadd : ∀ (a b : ℕ) (x : α), F (a + b) x = F a (F b x)) (m n : ℕ) (x : α) (hm : F m x = x) (hn : F n x = x) :
+  F (m.gcd n) x = x
+'Bgs.GraphFusionConstituents.gcdFixedPoint' depends on axioms: [propext, Quot.sound]
+Bgs.GraphFusionConstituents.fixedPolynomialCompression.{u_1, u_2} {α : Type u_1} [AddCommMonoid α] (F : ℕ → α → α)
+  (h0 : ∀ (x : α), F 0 x = x) (hadd : ∀ (a b : ℕ) (x : α), F (a + b) x = F a (F b x)) (m : ℕ) (x : α) (hm : F m x = x)
+  {ι : Type u_2} (S : Finset ι) (t c : ι → ℕ) : ∑ i ∈ S, c i • F (t i) x = ∑ i ∈ S, c i • F (t i % m) x
+'Bgs.GraphFusionConstituents.fixedPolynomialCompression' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.GraphFusionConstituents.fusedFiberL2.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} [DecidableEq κ] (S : Finset ι)
+  (T : Finset κ) (p : ι → κ) (a : ι → ℂ) (K : ℝ) (_hK : 0 ≤ K) (hmap : ∀ x ∈ S, p x ∈ T)
+  (hcap : ∀ y ∈ T, ↑{x ∈ S | p x = y}.card ≤ K) : ∑ y ∈ T, ‖∑ x ∈ S with p x = y, a x‖ ^ 2 ≤ K * ∑ x ∈ S, ‖a x‖ ^ 2
+'Bgs.GraphFusionConstituents.fusedFiberL2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.GraphFusionConstituents.normalizedTwoBasis.{u_1} {Ω : Type u_1} (S : Finset Ω) (A B F : Ω → ℂ) (D L R M : ℝ)
+  (hD : 0 < D) (hL : 0 ≤ L) (hR : 0 ≤ R) (hM : 0 ≤ M) (ha : (∑ x ∈ S, ‖A x‖ ^ 2) / D ≤ L ^ 2)
+  (hb : (∑ x ∈ S, ‖B x‖ ^ 2) / D ≤ R ^ 2) (hf : ∀ x ∈ S, ‖F x‖ ≤ M) : ‖(∑ x ∈ S, A x * B x * F x) / ↑D‖ ≤ M * L * R
+'Bgs.GraphFusionConstituents.normalizedTwoBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.GraphFusionConstituents.chargedAutomorphismNetwork.{u_1, u_2, u_3} {ι : Type u_1} {G : Type u_2} {Ω : Type u_3}
+  [Fintype ι] [DecidableEq ι] [Fintype G] [Nonempty G] [Fintype Ω] [Nonempty Ω] (e₁ e₂ : Ω ≃ (ι → G)) (a b : ι → G → ℂ)
+  (F : Ω → ℂ) (M : ℝ) (hM : 0 ≤ M) (hf : ∀ (x : Ω), ‖F x‖ ≤ M) :
+  ‖(∑ x, ((∏ i, a i (e₁ x i)) * ∏ i, b i (e₂ x i)) * F x) / ↑(Fintype.card Ω)‖ ≤
+    M * √(∏ i, (∑ y, ‖a i y‖ ^ 2) / ↑(Fintype.card G)) * √(∏ i, (∑ y, ‖b i y‖ ^ 2) / ↑(Fintype.card G))
+'Bgs.GraphFusionConstituents.chargedAutomorphismNetwork' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.GraphFusionConstituents.primitiveFusedAbsoluteMass.{u_1} {ι : Type u_1} (S : Finset ι) (a b k : ι → ℂ) (L R δ : ℝ)
+  (hL : 0 ≤ L) (hR : 0 ≤ R) (hδ : 0 ≤ δ) (ha : ∑ x ∈ S, ‖a x‖ ^ 2 ≤ L ^ 2) (hb : ∑ x ∈ S, ‖b x‖ ^ 2 ≤ R ^ 2)
+  (hk : ∀ x ∈ S, ‖k x‖ ≤ δ) : ∑ x ∈ S, ‖a x * b x * k x‖ ≤ δ * L * R
+'Bgs.GraphFusionConstituents.primitiveFusedAbsoluteMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.GraphFusionConstituents.commonStarAllOrders.{u_1} {ι : Type u_1} (S : Finset ι) (w : ι → ℝ) (r : ℕ) (hr : 1 ≤ r)
+  (hS : S.Nonempty) (hw : ∀ i ∈ S, 0 ≤ w i) : (∑ i ∈ S, w i) ^ r / ↑S.card ^ (r - 1) ≤ ∑ i ∈ S, w i ^ r
+'Bgs.GraphFusionConstituents.commonStarAllOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.GraphFusionConstituents.periodicNeg.{u_1} {α : Type u_1} (F : ℤ → α → α) (h0 : ∀ (x : α), F 0 x = x)
+  (hadd : ∀ (a b : ℤ) (x : α), F (a + b) x = F a (F b x)) (m : ℤ) (x : α) (hm : F m x = x) : F (-m) x = x
+'Bgs.GraphFusionConstituents.periodicNeg' depends on axioms: [propext]
+Bgs.GraphFusionConstituents.periodicIntMultiple.{u_1} {α : Type u_1} (F : ℤ → α → α) (h0 : ∀ (x : α), F 0 x = x)
+  (hadd : ∀ (a b : ℤ) (x : α), F (a + b) x = F a (F b x)) (m : ℤ) (x : α) (hm : F m x = x) (q : ℤ) : F (m * q) x = x
+'Bgs.GraphFusionConstituents.periodicIntMultiple' depends on axioms: [propext, Quot.sound]
+Bgs.GraphFusionConstituents.periodicIntModulo.{u_1} {α : Type u_1} (F : ℤ → α → α) (h0 : ∀ (x : α), F 0 x = x)
+  (hadd : ∀ (a b : ℤ) (x : α), F (a + b) x = F a (F b x)) (m : ℤ) (x : α) (hm : F m x = x) (n : ℤ) : F n x = F (n % m) x
+'Bgs.GraphFusionConstituents.periodicIntModulo' depends on axioms: [propext, Quot.sound]
+Bgs.GraphFusionConstituents.fixedLaurentCompression.{u_1, u_2} {α : Type u_1} [AddCommGroup α] (F : ℤ → α → α)
+  (h0 : ∀ (x : α), F 0 x = x) (hadd : ∀ (a b : ℤ) (x : α), F (a + b) x = F a (F b x)) (m : ℤ) (x : α) (hm : F m x = x)
+  {ι : Type u_2} (S : Finset ι) (t c : ι → ℤ) (a : ℤ) :
+  ∑ i ∈ S, c i • F (t i + a) x = ∑ i ∈ S, c i • F ((t i + a) % m) x
+'Bgs.GraphFusionConstituents.fixedLaurentCompression' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.GraphFusionConstituents.allDistinctIndicatorExpansion.{u_1} {E : Type u_1} [DecidableEq E] (S : Finset E)
+  (equal : E → Bool) :
+  (if ∀ i ∈ S, equal i = false then 1 else 0) = ∑ t ∈ S.powerset, ∏ i ∈ t, if equal i = true then -1 else 0
+'Bgs.GraphFusionConstituents.allDistinctIndicatorExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.GraphFusionConstituents.positiveShiftDeterminantBound (lam : ℝ) (t : ℕ) (hlam : 1 ≤ lam) :
+  |(lam ^ t - 1) * (lam⁻¹ ^ t - 1)| ≤ lam ^ t
+'Bgs.GraphFusionConstituents.positiveShiftDeterminantBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0
