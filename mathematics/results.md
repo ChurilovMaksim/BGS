@@ -1,5 +1,12 @@
 # Theorem families and their limits
 
+## 2026-12-29: Native logarithmic quantum escape, order-one actual insertion Gram and global character/analytic criteria
+
+- **BGS-TRACE-2310 (proved):** [Actual long chronological quantum aperture nuclear decay and open-operator escape](../mathematics/fixed-map/registration_trace_2310.md). For the literal actual smooth fixed-point chronological quantum aperture, uniform analytic mixed endpoint transport with two WKB corrections yields trace norm O(sqrt(N) lambda^(-(ell-1)/2)+poly(ell) q_*^(ell-1)+(1+ell)/N^2) from critical through every fixed logarithmic window, with the actual q_*<(lambda_p)^(-1/3). Double-log and triple-log duration give O(N^-1/2), O(N^-1); splitting exact chronological blocks yields arbitrary inverse-polynomial decay with O_A(log N) marks and a true open-operator spectral radius upper limit. No sharp W6 run-root formula or transfer to full canonical statistic.
+- **BGS-TRACE-2311 (proved):** [Exact actual order-one signed phase-bin Gram of doubled-log native physical insertions](../mathematics/fixed-map/registration_trace_2311.md). For every fixed k, at r=ceil(2 log N/log lambda_p)+b the full eligible native primitive source mass tends to one and the exact fixed-k selected signed eight-bin canonical Gram has explicit rank-one limit with rounding factor (N^2 lambda^(-r))^k and rational integral of t^(2k+1)w(t). Selected same-bin positive and opposite bins negative contributions are now order one in the original canonical normalization; complete same-source distinct sum cancels with absolute o(1), exact diagonal O(N^-k). These are actual same-clock sectors, not unrelated source pairs; no full J2 calculation.
+- **BGS-TRACE-2312 (proved):** [Exact rational-character Casimir shells and signed cumulative rectangular criterion](../mathematics/fixed-map/registration_trace_2312.md). For the exact full lower character channel, each balanced mixed hook on shell (p,L) has quadratic Casimir 2p(p+N-1-L) in the unnormalized Hilbert-Schmidt metric; the complete canonical class function is supported in microscopic heat-scale modes of order N^2. The Haar reference Dirichlet energy and variance have explicit limits at stated scaling. Two-dimensional Abel summation gives a sufficient signed rectangular cumulative maximum o(N^2); dyadic Haar orthogonality yields L2 compatibility with CUE, unlike unsigned HS budget. No actual deterministic rectangular estimate or physical heat averaging.
+- **BGS-TRACE-2313 (proved):** [Actual pressure-controlled averaged two-variable complex angular extension of the physical determinant ratio](../mathematics/fixed-map/registration_trace_2313.md). Using the true centered determinant ratio and native coarse trace pressure/arc cap, deterministic factor envelopes and exact center integration give bounded two-variable Z in angular strips of width order log(N)^2/N^2 at the radial endpoints and log(N)/N^(3/2) in the radial interior with fixed buffer, plus a tiny complex disk. A nonnative replicated cluster with the same coarse guard and arc cap shows sharp scale order under those inputs; not exact native traces. The extension does not reach Planck scale or bound the required directional derivative; no physical pin averaging or BGS conclusion.
+
 ## 2026-12-29: Bounded native critical aperture, mixed rational characters and Schur partition occupations
 
 - **BGS-TRACE-2307 (proved):** [Bounded true critical chronological quantum aperture trace norm via analytic mixed-endpoint transport](../mathematics/fixed-map/registration_trace_2307.md). For the literal native map and a sufficiently small fixed physical aperture, the exact noncommuting isotropic anti-Wick chronology at r=ceil(log N/log lambda_p)+b has bounded Hilbert-Schmidt norm and, more strongly, bounded unnormalized trace norm. Exact comb sampling and actual local WKB, uniform analytic mixed-boundary orbit with separated endpoint phases, a summable two-dimensional Fourier kernel and first-order transport corrections give o(1) trace-norm remainder. No sharp marked periodic-orbit formula or unmarked root amplification bound; no full canonical law. Exact bare transverse projection and flat polarized critical mark trace-class calculation, and marked-root multiplicity normalization, explain why even a hypothetical exact O(1) marked W6 transfer does not bound unmarked shore energy at order one.
@@ -1412,7 +1419,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2246 registered claims: 2175 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2250 registered claims: 2179 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1579,7 +1586,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2136 claims)
+### TRACE family (2140 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3719,5 +3726,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2307` | **PROVED** | Bounded true critical chronological quantum aperture trace norm via analytic mixed-endpoint transport |
 | `BGS-TRACE-2308` | **PROVED** | Exact balanced rational-character representation of the global lower secular channel and sharp Haar L2 scales |
 | `BGS-TRACE-2309` | **PROVED** | Exact native Schur Cauchy Blaschke determinantal partition process and Bernoulli pressure-prefix block |
+| `BGS-TRACE-2310` | **PROVED** | Actual long chronological quantum aperture nuclear decay and open-operator escape |
+| `BGS-TRACE-2311` | **PROVED** | Exact actual order-one signed phase-bin Gram of doubled-log native physical insertions |
+| `BGS-TRACE-2312` | **PROVED** | Exact rational-character Casimir shells and signed cumulative rectangular criterion |
+| `BGS-TRACE-2313` | **PROVED** | Actual pressure-controlled averaged two-variable complex angular extension of the physical determinant ratio |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
