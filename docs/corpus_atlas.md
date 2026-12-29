@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2991 maintained proof notes; 10 topic views; 2225 core claim IDs.**
+**3002 maintained proof notes; 10 topic views; 2229 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2154 |
+| proved | 2158 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2789 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2800 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -1195,6 +1195,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual moving monomial bases and a large coherent collision-quasimode subspace](../mathematics/fixed-map/native_moving_monomial_collision_quasimodes.md) | `BGS-TRACE-1851` (proved) |
 | [Coherent aspect-bin overlap and multi-reference absolute mirror constraints](../mathematics/fixed-map/native_multi_reference_aspect_overlap_mirror_constraint.md) | `BGS-TRACE-1437` (proved) |
 | [Actual two-tower per-primitive principal-charge-neutral canonical sector factorizes at leading order](../mathematics/fixed-map/native_multi_tower_charge_neutral_connected_factorization.md) | `BGS-TRACE-1234` (proved) |
+| [A two-sided multi-carrier Bragg algebra at a vanishing unit-void scale](../mathematics/fixed-map/native_multicarrier_bragg_convolution_criterion.md) | Consult proof and full ledger |
 | [Collective signed cancellation at a total half-dimensional order over a real logarithmic Heisenberg-clock block](../mathematics/fixed-map/native_multiclock_collective_signed_cancellation_threshold.md) | Consult proof and full ledger |
 | [Entire logarithmic blocks of genuine Heisenberg clocks: joint signed Laguerre layers with exponential suppression of cross-clock shared orbits](../mathematics/fixed-map/native_multiclock_signed_laguerre_factorization.md) | Consult proof and full ledger |
 | [Rank-free signed variation product law across an entire real logarithmic clock block](../mathematics/fixed-map/native_multiclock_signed_variation_product_law.md) | Consult proof and full ledger |
@@ -1341,6 +1342,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Quantitative relative Poisson corridor at growing weak noise](../mathematics/fixed-map/native_quantitative_weak_gaussian_relative_poisson_corridor.md) | `BGS-TRACE-1418` (proved) |
 | [Actual centered seam diffraction and a quantitative one-step matched-deck singular gate](../mathematics/fixed-map/native_quantum_seam_diffraction_matched_deck_gate.md) | `BGS-TRACE-1340` (proved) |
 | [Actual all-clock W6 cancellation for exponentially many affine offsets in a coarse coset](../mathematics/fixed-map/native_quotient_offset_network_cancellation.md) | `BGS-TRACE-1900` (proved) |
+| [Exact order-size radial energy criterion via clipped circular rank geometry](../mathematics/fixed-map/native_radial_budget_clipped_rank_geometry.md) | Consult proof and full ledger |
+| [The radial-log budget barrier for the complete off-integer form factor](../mathematics/fixed-map/native_radial_budget_full_offinteger_profile_barrier.md) | Consult proof and full ledger |
+| [Sharp radial logarithmic cost of vanishing unit void at positive off-integer band energy](../mathematics/fixed-map/native_radial_log_energy_cost_of_vanishing_unit_void_reconstructed.md) | Consult proof and full ledger |
 | [A two-sided entropy-production floor for arbitrary ragged projective measurements of the native winding](../mathematics/fixed-map/native_ragged_bidirectional_block_collision.md) | Consult proof and full ledger |
 | [Fixed random relative color matching: exact coherent alternating decomposition and two-clock leading covariance](../mathematics/fixed-map/native_random_relative_color_matching_anova.md) | `BGS-TRACE-1127` (proved) |
 | [Native fixed-prefix random-vector CMV Gaussian law and exact terminal reciprocal-secular-derivative entropy criterion](../mathematics/fixed-map/native_random_vector_cmv_early_gaussian_and_terminal_entropy.md) | `BGS-TRACE-2068` (proved) |
@@ -1448,11 +1452,13 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Power cancellation after randomizing one short closed window of a pinned physical word](../mathematics/fixed-map/native_sparse_closed_window_scrambling_uniform_deterministic_completion.md) | `BGS-TRACE-2017` (proved) |
 | [Exponentially accurate arithmetic conditioning after short sparse lag relations in the genuine scalar trace](../mathematics/fixed-map/native_sparse_lag_arithmetic_conditioning.md) | `BGS-TRACE-1860` (proved) |
 | [Native sparse minorized one-coordinate phase design: polylogarithmic random clocks suffice](../mathematics/fixed-map/native_sparse_minorized_collective_design.md) | `BGS-TRACE-1940` (proved) |
+| [Exponentially sparse primitive rephasing cannot implement a regular physical action cocycle](../mathematics/fixed-map/native_sparse_physical_circle_cocycle_retuning_rigidity.md) | Consult proof and full ledger |
 | [Sparse structural packets recover the full pinned signed scalar and all fixed factorial orders](../mathematics/fixed-map/native_sparse_structural_packet_full_signed_factorial_transfer.md) | `BGS-TRACE-2027` (proved) |
 | [Strengthened literal split Markov theorem: asymptotic rank-one transition via cohomological phase rigidity and sparse-grid Gram cancellation](../mathematics/fixed-map/native_split_asymptotic_rank_one_cohomological_gram.md) | `BGS-TRACE-1173` (proved) |
 | [Native split Weyl orbit averages, temporal Fourier bounds and functional calculus](../mathematics/fixed-map/native_split_cartans_operator_partial_cancellation.md) | `BGS-TRACE-1167` (proved) |
 | [Literal arithmetic split-basis singular mixing gap and dense cyclic signed sector](../mathematics/fixed-map/native_split_singular_gap_and_dense_rotational_ramp.md) | `BGS-TRACE-1171` (proved) |
 | [Uniform native split-basis entries and complete sparse state-path deletion](../mathematics/fixed-map/native_split_uniform_entry_sparse_path_removal.md) | `BGS-TRACE-1168` (proved) |
+| [A square-root charged-cardinality threshold for unweighted void readout](../mathematics/fixed-map/native_square_root_cardinality_void_jet_threshold.md) | Consult proof and full ledger |
 | [Actual squeezed stopped packet localization and global positive near-vector support](../mathematics/fixed-map/native_squeezed_actual_stopped_packet_and_global_neareigenvector_support.md) | `BGS-TRACE-1430` (proved) |
 | [Actual stable affine monitor gap with arbitrary-dimensional bare spectators and joint operator-moment decoupling](../mathematics/fixed-map/native_stable_actual_affine_gap_arbitrary_bare_spectator_and_joint_decoupling.md) | `BGS-TRACE-1975` (proved) |
 | [Stable actual arithmetic subgroup gap through h=o(N^{2/3}) by exact echo support and squeezed chart drift](../mathematics/fixed-map/native_stable_arithmetic_subgroup_squeezed_echo_endpoint_two_thirds.md) | Consult proof and full ledger |
@@ -1638,6 +1644,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Rare-gap obstruction preserving the exact native short prefix and every fixed Abel energy](../mathematics/fixed-map/nonnative_exact_prefix_rare_gap_obstruction.md) | `BGS-TRACE-1578` (proved) |
 | [Explicit algebraic completions of the true nonlinear trace prefix with exponentially invisible complete Heisenberg band](../mathematics/fixed-map/nonnative_exact_unmarked_native_prefix_exponential_band_extremizers.md) | Consult proof and full ledger |
 | [A fixed-generator, algebraic phase-independent obstruction to the circular determinant-resampling test](../mathematics/fixed-map/nonnative_fixed_generator_dlr_resampling_obstruction.md) | `BGS-TRACE-1562` (proved) |
+| [The exact mean-one void moment obstruction is geometrically realizable](../mathematics/fixed-map/nonnative_geometric_exact_moment_void_obstruction.md) | Consult proof and full ledger |
 | [A deterministic circular-DLR conductor with vacuum, full intensity, and every subquadratic local count moment](../mathematics/fixed-map/nonnative_hard_arc_circular_dlr_sharpness_exact_prefix.md) | `BGS-TRACE-1591` (proved) |
 | [Even the exact short unweighted spectral probes and the periodic-character matching comparison are compatible with a crystal](../mathematics/fixed-map/nonnative_joint_crystal_periodic_character_observation_obstruction.md) | Consult proof and full ledger |
 | [Nonnative sharp logarithmic weighted-charge cap despite constant monitored gap](../mathematics/fixed-map/nonnative_log_row_sharp_weighted_micro_charge_comparison.md) | `BGS-TRACE-1511` (proved) |
@@ -2734,6 +2741,10 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2286: Sharp logarithmic discriminant cost for positive off-integer bands at vanishing physical unit void](../mathematics/fixed-map/registration_trace_2286.md) | `BGS-TRACE-2286` (proved) |
 | [BGS-TRACE-2287: Explicit individual second-clock crossover and certified fixed-coupling transport separation near the 41^51 level](../mathematics/fixed-map/registration_trace_2287.md) | `BGS-TRACE-2287` (proved) |
 | [BGS-TRACE-2288: Actual single-void cardinality-two pair readout and quantitative physical signed pair moment stability](../mathematics/fixed-map/registration_trace_2288.md) | `BGS-TRACE-2288` (proved) |
+| [BGS-TRACE-2289: Radial logarithmic unit-void energy cost, complete off-integer profile barrier and exact clipped rank geometry](../mathematics/fixed-map/registration_trace_2289.md) | `BGS-TRACE-2289` (proved) |
+| [BGS-TRACE-2290: Quantitative multicarrier Bragg convolution and phase coherence at critical unit void](../mathematics/fixed-map/registration_trace_2290.md) | `BGS-TRACE-2290` (proved) |
+| [BGS-TRACE-2291: Sharp square-root charged-cardinality threshold for unweighted void jets and exact geometric moment ambiguity](../mathematics/fixed-map/registration_trace_2291.md) | `BGS-TRACE-2291` (proved) |
+| [BGS-TRACE-2292: Sparse physical Hölder scalar cocycle retuning rigidity for exact all-lap W6 traces](../mathematics/fixed-map/registration_trace_2292.md) | `BGS-TRACE-2292` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |

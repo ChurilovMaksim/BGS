@@ -1,5 +1,7 @@
 # BGS research brief
 
+29 December resumed: Radial logarithmic unit-void energy cost, complete off-integer profile barrier and exact clipped rank geometry; Quantitative multicarrier Bragg convolution and phase coherence at critical unit void; Sharp square-root charged-cardinality threshold for unweighted void jets and exact geometric moment ambiguity; Sparse physical Hölder scalar cocycle retuning rigidity for exact all-lap W6 traces. The actual full fixed-pin BGS law remains open.
+
 Recovered Dirac TRACE2288: Actual single-void cardinality-two pair readout and quantitative physical signed pair moment stability. Fixed-pin Sine₂ and the canonical signed limit remain open.
 
 Sharp unit-void spectral profiles at and away from integer carriers, their logarithmic discriminant cost, and rigorous second-clock separation at the literal kick. Fixed-pin Sine₂ and the unmasked canonical limit remain open.
