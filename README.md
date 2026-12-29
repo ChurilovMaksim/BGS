@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2195 registered claims; latest TRACE: BGS-TRACE-2258.**
-Proved at stated scope: 2124; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2200 registered claims; latest TRACE: BGS-TRACE-2263.**
+Proved at stated scope: 2129; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2263](mathematics/fixed-map/registration_trace_2263.md) | Layered transport controls complete uncensored pair law and literal native half-frame predictor obstruction through dimension 41^31 | proved |
+| [BGS-TRACE-2262](mathematics/fixed-map/registration_trace_2262.md) | Radial reciprocal logarithmic escape and antiperiodic secular parity Fourier necessity for weak unmarked Sine₂ | proved |
+| [BGS-TRACE-2261](mathematics/fixed-map/registration_trace_2261.md) | Nonnative crystalline spectrum matching exact native short complex traces, nonresonance, all marked coherent dispersion and periodic-character spectral observations | proved |
+| [BGS-TRACE-2260](mathematics/fixed-map/registration_trace_2260.md) | Controlled ordinary spectral traces recover individual periodic orbit stability and relative action, and directed quantum commutator tomography of the classical map | proved |
+| [BGS-TRACE-2259](mathematics/fixed-map/registration_trace_2259.md) | Genuine Planck radial winding Haar law and all polynomial measurements of true W6 intensity | proved |
 | [BGS-TRACE-2258](mathematics/fixed-map/registration_trace_2258.md) | Weak Sine₂ forces an explicit half-frame spectral-density lower bound and optimal chronological innovation energies | proved |
 | [BGS-TRACE-2257](mathematics/fixed-map/registration_trace_2257.md) | Reciprocal-energy clock stability and period-one cyclic-factor obstruction to every mixing unmarked local limit | proved |
 | [BGS-TRACE-2256](mathematics/fixed-map/registration_trace_2256.md) | Actual periodic-character equivalence of unmarked microscopic smooth quantizations; winding gauge and factorial even-jet determinacy | proved |
@@ -139,11 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2250](mathematics/fixed-map/registration_trace_2250.md) | Absolute entropy-scar excision from the genuine canonical and factorial tests; common-origin local weak law stability | proved |
 | [BGS-TRACE-2249](mathematics/fixed-map/registration_trace_2249.md) | Uniform forward hyperbolic coherent dispersion and all-order one-sided Planck graph deletion in the actual spectrum | proved |
 | [BGS-TRACE-2248](mathematics/fixed-map/registration_trace_2248.md) | Sharp linear and nonlinear Nyquist frontiers and inverse rigidity for the complete unmarked canonical trace | proved |
-| [BGS-TRACE-2247](mathematics/fixed-map/registration_trace_2247.md) | Rank-sensitive mixed quantum entropy and level-two scarcity of exceptional actual quantum states | proved |
-| [BGS-TRACE-2246](mathematics/fixed-map/registration_trace_2246.md) | Sharp radial moderate tails at Planck angular resolution for genuine native W6 coefficients | proved |
-| [BGS-TRACE-2245](mathematics/fixed-map/registration_trace_2245.md) | Exact native algebraic charge-measurement rank, inverse secular pinning and explicit cubic 41-adic rank floor | proved |
-| [BGS-TRACE-2244](mathematics/fixed-map/registration_trace_2244.md) | Brownian microscopes and realized quadratic variation of a single genuine Heisenberg pulse; sharp maximal universal Gaussian slope | proved |
-| [BGS-TRACE-2243](mathematics/fixed-map/registration_trace_2243.md) | Exact reciprocal symmetric-power energy, sharp circular-beta collision tail and CUE boundary Palm collapse | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

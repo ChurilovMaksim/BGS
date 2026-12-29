@@ -71432,6 +71432,219 @@
         "mathematics/fixed-map/native_weak_sine_unmarked_half_frame_innovation.md"
       ],
       "boundary": "For any deterministic simple odd spectra whose one common-origin point-process law converges weakly to Sine₂, with no prior factorial uniform integrability: half-frame spectral measure dominates explicit reference density, all fixed-degree monic predictor innovations have explicit lower bounds, the actual self-consistent quadratic half-frame residual is at least 73/216 in liminf. Equality of one optimized innovation is equivalent to full uncensored pair convergence under the weak premise. No established native weak Sine₂ or value of the actual residual."
+    },
+    {
+      "id": "BGS-TRACE-2259",
+      "title": "Genuine Planck radial winding Haar law and all polynomial measurements of true W6 intensity",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2259.md",
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-629",
+        "BGS-TRACE-765",
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1256",
+        "BGS-TRACE-2225",
+        "BGS-TRACE-2252",
+        "BGS-TRACE-2255"
+      ],
+      "dependency_scope": "Actual odd native N<m<2N: joint physical argument and N log|beta| modulo one with relative microscopic angular/radial cells, polynomial-transfer gap, shrinking true local/LD windows and conditional free Brownian path. At squared true coefficient intensity every fixed polynomial band and complete polynomial-size circular experiment has superpolynomial TV approximation by identical tests on one Haar point, preserving all deterministic aliases; at true half-density q=1 only the explicit bounded oscillation-dependent power range is claimed. No exponentially precise unfiltered signed cancellation or native quantum spectrum law. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [
+        "EXT-PP-1990",
+        "EXT-BOWEN-1975-GIBBS-ANOSOV"
+      ],
+      "evidence": [
+        "evidence/research/dirac_2259_2263_20261229/MANIFEST.json",
+        "evidence/research/dirac_2259_2263_20261229/finite_replay.json",
+        "evidence/research/dirac_2259_2263_20261229/README.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2259/independent_planck_radial_review.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2259/independent_allpower_review.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2259/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_true_w6_planck_radial_joint.py",
+        "computations/verification/verify_true_w6_all_polynomial_intensity.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6PlanckRadialJointFinite.lean",
+        "formalization/Bgs/W6AllPolynomialIntensityFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_planck_tomography_obstruction_parity_transport_2259_2263.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_true_w6_planck_radial_joint_winding_haar.md",
+        "mathematics/fixed-map/native_true_w6_all_polynomial_intensity_measurements.md"
+      ],
+      "boundary": "Actual odd native N<m<2N: joint physical argument and N log|beta| modulo one with relative microscopic angular/radial cells, polynomial-transfer gap, shrinking true local/LD windows and conditional free Brownian path. At squared true coefficient intensity every fixed polynomial band and complete polynomial-size circular experiment has superpolynomial TV approximation by identical tests on one Haar point, preserving all deterministic aliases; at true half-density q=1 only the explicit bounded oscillation-dependent power range is claimed. No exponentially precise unfiltered signed cancellation or native quantum spectrum law."
+    },
+    {
+      "id": "BGS-TRACE-2260",
+      "title": "Controlled ordinary spectral traces recover individual periodic orbit stability and relative action, and directed quantum commutator tomography of the classical map",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2260.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-017",
+        "BGS-TRACE-1481",
+        "BGS-TRACE-2256"
+      ],
+      "dependency_scope": "Original fixed odd native map and every fixed return clock m: controlled trivial-principal-periodic-product smooth phase probes isolate individual orbit stability in actual trace differences, relative action modulo one from odd dimensions N and 2N+1. Implementable quantum-only four-pulse mixed trace Hessian probes using U,U* and known symbols recover the oriented graph of the classical map via all fixed m and localization. These are controlled indexed families of ordinary spectra, not reconstruction from a lone fixed U, no growing clock, and no BGS evaluation. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2259_2263_20261229/MANIFEST.json",
+        "evidence/research/dirac_2259_2263_20261229/finite_replay.json",
+        "evidence/research/dirac_2259_2263_20261229/README.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2260/independent_trace_action_tomography_review.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2260/independent_trace_tomography_and_relative_action_audit.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2260/independent_directed_tomography_review.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2260/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_isolated_periodic_orbit_trace_tomography.py",
+        "computations/verification/verify_native_relative_periodic_action.py",
+        "computations/verification/verify_native_directed_commutator_hessian.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePeriodicOrbitTomographyFinite.lean",
+        "formalization/Bgs/NativeRelativePeriodicActionFinite.lean",
+        "formalization/Bgs/NativeDirectedCommutatorHessianFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_planck_tomography_obstruction_parity_transport_2259_2263.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_isolated_periodic_orbit_trace_tomography_v3.md",
+        "mathematics/fixed-map/native_full_relative_periodic_action_from_odd_spectra_v2.md",
+        "mathematics/fixed-map/native_directed_map_from_implementable_spectral_commutator_hessians.md"
+      ],
+      "boundary": "Original fixed odd native map and every fixed return clock m: controlled trivial-principal-periodic-product smooth phase probes isolate individual orbit stability in actual trace differences, relative action modulo one from odd dimensions N and 2N+1. Implementable quantum-only four-pulse mixed trace Hessian probes using U,U* and known symbols recover the oriented graph of the classical map via all fixed m and localization. These are controlled indexed families of ordinary spectra, not reconstruction from a lone fixed U, no growing clock, and no BGS evaluation."
+    },
+    {
+      "id": "BGS-TRACE-2261",
+      "title": "Nonnative crystalline spectrum matching exact native short complex traces, nonresonance, all marked coherent dispersion and periodic-character spectral observations",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2261.md",
+      "dependencies": [
+        "BGS-FM-007",
+        "BGS-TRACE-1594",
+        "BGS-TRACE-2218",
+        "BGS-TRACE-2249",
+        "BGS-TRACE-2254",
+        "BGS-TRACE-2256"
+      ],
+      "dependency_scope": "Passive explicitly nonnative simple comparisons on 41-power tower: exact prescribed logarithmic native complex prefix and determinant, all nonconstant-charge multiplicative monomials nonalgebraic, true period-two crystal residual, and deterministically selected Haar-conjugate basis satisfying uniform every forward Weyl history/coherent-center dispersion on the logarithmic corridor. A fixed finite family matches exact source-wise spectral observations and scalar Livsic shifts with common crystal. Does not preserve literal native F, eigenbasis, operator Egorov, Hamiltonian/metaplectic dynamics or actual symbolic conjugacy. Hence an insufficiency result for the specified spectral/dispersion observations, not a counterexample to fixed BGS. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [
+        "EXT-MECKES-MECKES-2013-UNITARY-CONCENTRATION",
+        "EXT-CS-2006"
+      ],
+      "evidence": [
+        "evidence/research/dirac_2259_2263_20261229/MANIFEST.json",
+        "evidence/research/dirac_2259_2263_20261229/finite_replay.json",
+        "evidence/research/dirac_2259_2263_20261229/README.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2261/independent_crystal_prefix_fundamental_review.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2261/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_nonnative_crystal_all_marked_coherent_dispersion.py",
+        "computations/verification/verify_nonnative_joint_crystal_periodic_character_observation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NonnativeCrystalAllMarkedCoherentFinite.lean",
+        "formalization/Bgs/NonnativeJointCrystalPeriodicCharacterFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_planck_tomography_obstruction_parity_transport_2259_2263.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/nonnative_crystal_exact_native_prefix_all_marked_coherent_dispersion.md",
+        "mathematics/fixed-map/nonnative_joint_crystal_periodic_character_observation_obstruction.md"
+      ],
+      "boundary": "Passive explicitly nonnative simple comparisons on 41-power tower: exact prescribed logarithmic native complex prefix and determinant, all nonconstant-charge multiplicative monomials nonalgebraic, true period-two crystal residual, and deterministically selected Haar-conjugate basis satisfying uniform every forward Weyl history/coherent-center dispersion on the logarithmic corridor. A fixed finite family matches exact source-wise spectral observations and scalar Livsic shifts with common crystal. Does not preserve literal native F, eigenbasis, operator Egorov, Hamiltonian/metaplectic dynamics or actual symbolic conjugacy. Hence an insufficiency result for the specified spectral/dispersion observations, not a counterexample to fixed BGS."
+    },
+    {
+      "id": "BGS-TRACE-2262",
+      "title": "Radial reciprocal logarithmic escape and antiperiodic secular parity Fourier necessity for weak unmarked Sine₂",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2262.md",
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-2071",
+        "BGS-TRACE-2243",
+        "BGS-TRACE-2253",
+        "BGS-TRACE-2257"
+      ],
+      "dependency_scope": "Any simple odd deterministic spectrum with weak common-origin Sine₂: for every fixed positive radial scale and Hardy power the logarithmic reciprocal radial mean and reciprocal norm must diverge; arbitrary slow comparison on literal tower, no universal N rate. All antiperiodic unmarked sign harmonics vanish uniformly and fixed low-band mass stays positive, forcing nonconstant normalized positive reciprocal-edge amplitudes. Actual leading physical orbit surrogate sign transfer uses exact registered trace residual and preserves bounded parity observables, not a proved actual harmonic limit. No actual spectrum asymptotic or proof of BGS. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [
+        "EXT-SOSH-2000"
+      ],
+      "evidence": [
+        "evidence/research/dirac_2259_2263_20261229/MANIFEST.json",
+        "evidence/research/dirac_2259_2263_20261229/finite_replay.json",
+        "evidence/research/dirac_2259_2263_20261229/README.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2262/independent_legacy_parity_transfer_review.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2262/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_parity_spectrum_finite.py",
+        "computations/verification/verify_reciprocal_radial_escape_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ParitySpectrumFinite.lean",
+        "formalization/Bgs/ReciprocalRadialEscapeFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_planck_tomography_obstruction_parity_transport_2259_2263.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_reciprocal_radial_log_escape_weak_sine_v2.md",
+        "mathematics/fixed-map/native_unmarked_parity_spectrum_weak_sine_v3.md"
+      ],
+      "boundary": "Any simple odd deterministic spectrum with weak common-origin Sine₂: for every fixed positive radial scale and Hardy power the logarithmic reciprocal radial mean and reciprocal norm must diverge; arbitrary slow comparison on literal tower, no universal N rate. All antiperiodic unmarked sign harmonics vanish uniformly and fixed low-band mass stays positive, forcing nonconstant normalized positive reciprocal-edge amplitudes. Actual leading physical orbit surrogate sign transfer uses exact registered trace residual and preserves bounded parity observables, not a proved actual harmonic limit. No actual spectrum asymptotic or proof of BGS."
+    },
+    {
+      "id": "BGS-TRACE-2263",
+      "title": "Layered transport controls complete uncensored pair law and literal native half-frame predictor obstruction through dimension 41^31",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2263.md",
+      "dependencies": [
+        "BGS-TRACE-672",
+        "BGS-TRACE-786",
+        "BGS-TRACE-807",
+        "BGS-TRACE-2009",
+        "BGS-TRACE-2258"
+      ],
+      "dependency_scope": "Deterministic all-label W1 transport to the bare nested reference lattices implies the full uncensored pair law and local squared-count UI, strengthening the genuine weak kick corridor logarithmic endpoint. At the literal t=10^-80 across all finite 41^n with 1<=n<=31, the true untrimmed order-ten half-frame predictor is strictly below 4/25, and below 2/25 up to n=28, versus weak-Sine necessary asymptotic innovation threshold. No infinite fixed coupling conclusion or BGS disproof. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2259_2263_20261229/MANIFEST.json",
+        "evidence/research/dirac_2259_2263_20261229/finite_replay.json",
+        "evidence/research/dirac_2259_2263_20261229/README.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2263/independent_native28_and31_full_transport_review.md",
+        "evidence/research/dirac_2259_2263_20261229/audits/2263/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_first28_half_frame.py",
+        "computations/verification/verify_layered_transport_uncensored_pair.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFirst28UnmarkedHalfFrameFinite.lean",
+        "formalization/Bgs/NativeLayeredTransportUncensoredPairFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_planck_tomography_obstruction_parity_transport_2259_2263.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_first_28_unmarked_ten_half_frame_revives.md",
+        "mathematics/fixed-map/native_layered_transport_uncensored_pair_and_31st_predictor.md"
+      ],
+      "boundary": "Deterministic all-label W1 transport to the bare nested reference lattices implies the full uncensored pair law and local squared-count UI, strengthening the genuine weak kick corridor logarithmic endpoint. At the literal t=10^-80 across all finite 41^n with 1<=n<=31, the true untrimmed order-ten half-frame predictor is strictly below 4/25, and below 2/25 up to n=28, versus weak-Sine necessary asymptotic innovation threshold. No infinite fixed coupling conclusion or BGS disproof."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
