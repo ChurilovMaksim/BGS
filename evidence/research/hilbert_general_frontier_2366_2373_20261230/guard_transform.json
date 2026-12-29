@@ -1,0 +1,127 @@
+{
+  "schema": "historical-exact-versus-maintained-assertion-guard-v2",
+  "policy_source": "computations/maintenance/assertion_policy.py",
+  "inserted_prologue": "if not __debug__:\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\n",
+  "entries": {
+    "computations/verification/independent_logclock_sharp_budget.py": {
+      "original": "evidence/research/hilbert_general_frontier_2366_2373_20261230/original_verifiers/independent_logclock_sharp_budget.py",
+      "original_sha256": "918415b42d1ce0a01bd86c25f2e1ba08d0ac21d2325b2c6b5c3997101fe9b9fd",
+      "maintained_sha256": "a6e375364fbd47b364d5a4c73a1ca4c6043dcab3a575471c9aec071995c33e51",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 107,
+      "unchanged_prefix_sha256": "5f9c29c2523ae01a7361b96255ad2b3678bfe394a95e76f2b168e5fb0a23bfdc",
+      "unchanged_suffix_sha256": "26fe90d6942a4f5b2adc97bd1f75e3bf858a4bd4eb64527db25ecdcfbdf0e5d4",
+      "claims": [
+        "BGS-TRACE-2369"
+      ]
+    },
+    "computations/verification/verify_conditional_jensen_drift.py": {
+      "original": "evidence/research/hilbert_general_frontier_2366_2373_20261230/original_verifiers/verify_conditional_jensen_drift.py",
+      "original_sha256": "86312d1bd22eab2e450251ea2a1c06543779f6b3d728e18ee073f75092e84b3e",
+      "maintained_sha256": "2451413900648ea18a4a981389a4ef0f2abd29e0aa36af733bb682f9034ce213",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 78,
+      "unchanged_prefix_sha256": "a78185c7599c3ecaf7c7a3d7151654551c4e77e39cba315af88a95fa55f26819",
+      "unchanged_suffix_sha256": "3dd783e0dac4c35d7812dc15db575e5d536257a0cf965697f6303fadce00ea32",
+      "claims": [
+        "BGS-TRACE-2372"
+      ]
+    },
+    "computations/verification/verify_independent_all_modular_offset_unlocked.py": {
+      "original": "evidence/research/hilbert_general_frontier_2366_2373_20261230/original_verifiers/verify_independent_all_modular_offset_unlocked.py",
+      "original_sha256": "60bb0202fb98a3ac94a1932f9b0e1568cda9f9934ef62521fe54cce341f0858a",
+      "maintained_sha256": "a04dc85d4fba7ac6c62e03954963006a263632b94a328a27d0b5b06874aedbcc",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 120,
+      "unchanged_prefix_sha256": "2c7eadb7504f04db18fc5212905dc154d7d581f85178841baa95a768862e39c6",
+      "unchanged_suffix_sha256": "9eba8d760d4d40a96b6b18378d5536a1d49aee3b0cf44a65da99bb479c1774c4",
+      "claims": [
+        "BGS-TRACE-2368"
+      ]
+    },
+    "computations/verification/verify_independent_conditional_jensen.py": {
+      "original": "evidence/research/hilbert_general_frontier_2366_2373_20261230/original_verifiers/verify_independent_conditional_jensen.py",
+      "original_sha256": "b46873d7eae4426b6c9b7e140c4c827a7abcab73533397b85e20de42f55ae820",
+      "maintained_sha256": "e13cf893adce2f8f55dc046a8f402460ecda36e2b3865f5306ff97313f715f67",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 93,
+      "unchanged_prefix_sha256": "0ef831801fd41f3f97ec902f9701d092ad960e6e0d63f325f81a800645229d19",
+      "unchanged_suffix_sha256": "e46d1f662ed6097319144ccb5b453b6e0db993383a69972677d2c050979890e7",
+      "claims": [
+        "BGS-TRACE-2372"
+      ]
+    },
+    "computations/verification/verify_independent_exact_prefix_universality.py": {
+      "original": "evidence/research/hilbert_general_frontier_2366_2373_20261230/original_verifiers/verify_independent_exact_prefix_universality.py",
+      "original_sha256": "188675aaef225d411d6f2913766d7367718ff29ef9333cc68922c9cde2821975",
+      "maintained_sha256": "f740c0e05d70d7f16200c79e07dcfc3fe4a041de564d6580fcebe7c1d3f69c12",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 119,
+      "unchanged_prefix_sha256": "44d3d6e30e8c4faf91f2df7d3571954d9175127a6cc41327983dbf00a17790c6",
+      "unchanged_suffix_sha256": "214026edb34a40fc82cca1f41ff520da50bd8e25bbe2888732f4f36c3913a2df",
+      "claims": [
+        "BGS-TRACE-2370"
+      ]
+    },
+    "computations/verification/verify_independent_sparse_all_clock_comparability.py": {
+      "original": "evidence/research/hilbert_general_frontier_2366_2373_20261230/original_verifiers/verify_independent_sparse_all_clock_comparability.py",
+      "original_sha256": "b718c8e41aae5963e42578ba968907381080fc0a17204b017cf3080ca502e88a",
+      "maintained_sha256": "0eb23fabf33be36a9aa20460fc944189d61b0119cf2b4c4cdc3adcc8aa39a912",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 83,
+      "unchanged_prefix_sha256": "28a01836dca4448dd746b75e19046568bc68d384fd1a079babfe94391347f677",
+      "unchanged_suffix_sha256": "55fba48a5e2ab9e981d0f8eac79312011032e1aa09b0f9a1a5f1f674e69e8bef",
+      "claims": [
+        "BGS-TRACE-2373"
+      ]
+    },
+    "computations/verification/verify_native_all_modular_offset_obstruction.py": {
+      "original": "evidence/research/hilbert_general_frontier_2366_2373_20261230/original_verifiers/verify_native_all_modular_offset_obstruction.py",
+      "original_sha256": "4e172f0a4088ba91c7bc5b6e5c02f597595f723aad430578e44e494cbdaffa3d",
+      "maintained_sha256": "533dee60be008243c9fb50f1645a48d773b5325b431ca20651e6757e53ce8e65",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 134,
+      "unchanged_prefix_sha256": "634830293c18f7b9af615a5064688df354f7c687b37f15c31dd06bd3e60dc91f",
+      "unchanged_suffix_sha256": "fd35a2ce982a274aaad483cb35ebf3f6624917752a3e12870574bc2b62818e12",
+      "claims": [
+        "BGS-TRACE-2368"
+      ]
+    },
+    "computations/verification/verify_native_canonical_logclock_obstruction.py": {
+      "original": "evidence/research/hilbert_general_frontier_2366_2373_20261230/original_verifiers/verify_native_canonical_logclock_obstruction.py",
+      "original_sha256": "ed9f3577dadc77b0767e932a2a723008e1595c9f263289abce669d0168efa0d5",
+      "maintained_sha256": "8914d86f18f967f1109a368c577ec6f17886609f7ca85a342119a78a2d936b9e",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 119,
+      "unchanged_prefix_sha256": "207fe7a69ace8a2c5209b6168c751ff4b0c3819ee587403646d6669c7a3d522f",
+      "unchanged_suffix_sha256": "bc3efa9322f86e878f25cf1c1cd3625418efd64259cde74cf1df93b12a4de417",
+      "claims": [
+        "BGS-TRACE-2369"
+      ]
+    },
+    "computations/verification/verify_native_single_calendar_oracle.py": {
+      "original": "evidence/research/hilbert_general_frontier_2366_2373_20261230/original_verifiers/verify_native_single_calendar_oracle.py",
+      "original_sha256": "802a399f15d228fd04319f9e6918e74da013401c01039edddaf1ab02c295494a",
+      "maintained_sha256": "d5cb7dedd8cf575e3cf38f6d597cec18bc17a4374909918e6561987c3ee9b16c",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 134,
+      "unchanged_prefix_sha256": "3645ca440591d8261ccce80812ebb4757a4507fd48fb7ac9bf49717f71813cf1",
+      "unchanged_suffix_sha256": "4c38ff01be52249a62a9a974868c1af5a3e73142e458a64618138dae293a7a10",
+      "claims": [
+        "BGS-TRACE-2371"
+      ]
+    },
+    "computations/verification/verify_native_sparse_all_clock_comparability.py": {
+      "original": "evidence/research/hilbert_general_frontier_2366_2373_20261230/original_verifiers/verify_native_sparse_all_clock_comparability.py",
+      "original_sha256": "e5c0be0b6b467e935c749f9e70c1fbc1a39f14677a2b5d5bcfa3accbecf4621f",
+      "maintained_sha256": "524ab50eaf271d5fb25641f274966f3cb10c8f4d47a68797446d3b8310421091",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 138,
+      "unchanged_prefix_sha256": "5b6bf76bb1b542d6c72701da3e91693ff22e0257ce55664bb8b98b7af0f0a067",
+      "unchanged_suffix_sha256": "b16dbd836b5844b3a216797994d7584d83db77ca72ff70accb389afbe17cf863",
+      "claims": [
+        "BGS-TRACE-2373"
+      ]
+    }
+  }
+}

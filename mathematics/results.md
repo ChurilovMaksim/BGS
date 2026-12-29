@@ -1,5 +1,17 @@
 # Theorem families and their limits
 
+## 2026-12-30: full unlocked interference, spectral obstruction and secular classification
+
+- **BGS-TRACE-2366 (proved at stated scope):** [Hard stationary zero-divisor principal values and exact exponential type of one-origin determinant limits](../mathematics/fixed-map/registration_trace_2366.md). Any finite-intensity stationary point measure has the hard symmetric normalization and almost-sure directional growth at the stated nonreal rays. The real centered determinant has finite type pi but, for ergodic microscopic limits, limit type sqrt((pi*rho)^2+D^2) and the explicitly stated Cauchy escape law. Nonergodic assertions are componentwise; no real-axis uniform growth, Cartwright claim or native convergence.
+- **BGS-TRACE-2367 (proved at stated scope):** [Static native word-velocity normal form and hidden canonical energy activated by the exact off-axis bare pulse](../mathematics/fixed-map/registration_trace_2367.md). Fixed-word Planck pulses preserve all literal weak common-origin spectral laws; under the separate count-integrability hypothesis canonical energy is stable. A comparison with the actual bare operator, correct initial local sine law and initial energy demonstrates failure of unconditional off-axis energy stability from these diagnostics. The comparison is not the literal quantization.
+- **BGS-TRACE-2368 (proved at stated scope):** [True simultaneous signed deletion outside all modular occupation locks and exact ambiguity of the remaining row phase](../mathematics/fixed-map/registration_trace_2368.md). Classify jointly every successful modular offset and erase overused predictors on both physical shores with the stated total error. The exact kick difference in the original canonical sum lies outside every tested lock. An explicit flat row-phase pair preserves all tested locked amplitudes but changes the remaining signed center. This does not evaluate the unlocked difference for the native fixed kick.
+- **BGS-TRACE-2369 (proved at stated scope):** [Actual sliding unit budget on the unmarked logarithmic calendar and a sharp full bare-register obstruction](../mathematics/fixed-map/registration_trace_2369.md). For every late or data-selected window of logarithmic diameter the genuine squared normalized traces obey the simultaneous unit budget; the weighted energy bound has scale N/log N with the stated coefficient. Distinct near-grid comparison mechanisms, including one in a true physical eigenbasis, preserve their separately listed endpoint, collision and resolvent diagnostics while attaining that scale. No pointwise estimate for an individual revival, or evaluation of the native target.
+- **BGS-TRACE-2370 (proved at stated scope):** [Full tagged local-law universality under the unchanged native logarithmic power prefix and almost maximal band energy](../mathematics/fixed-map/registration_trace_2370.md). For each measurable conditional stationary law with conditional intensity at most one, simple comparison spectra in a true eigenbasis reproduce the exact native short powers and determinant and realize the prescribed tagged local law. Even at full mean intensity, divergence may exceed every prescribed o(N/log N) target at the specified scale. These are comparison matrices, not the native limiting law; mean conditional intensity is not a bound on each ergodic component.
+- **BGS-TRACE-2371 (proved at stated scope):** [Exact unbiased inverse of an unconditional critical sewing readout with at most one calendar query per trial](../mathematics/fixed-map/registration_trace_2371.md). Below the pi norm threshold one sampled, bounded terminal calendar response suffices per unbiased trial to estimate a prescribed unconditional aggregate inverse coordinate, with the asymptotically optimal ambient second moment and controlled physical bias. Specified or label-postselected identity calendars can return the noiseless physical coordinate directly in a different access model; no physical variance or oracle cost lower bound is claimed.
+- **BGS-TRACE-2372 (proved at stated scope):** [Conditional Jensen obstruction on the actual one-origin invariant secular drift beyond all analytic Cauchy projections](../mathematics/fixed-map/registration_trace_2372.md). For every deterministic circular spectral sequence with a stationary joint one-origin lift and arbitrary macro limit, the component center and intensity form a conditional Jensen measure at the macro Herglotz boundary value. An explicit compact positive-intensity harmonic representer with no mean intensity loss violates this condition. Necessity and strictness only here, with null sets allowed to depend on each test; no fixed-map limiting-law assertion.
+- **BGS-TRACE-2373 (proved at stated scope):** [Sharp sparse-label threshold at the unchanged native spectrum, preserving all clocks and complete hard registers](../mathematics/fixed-map/registration_trace_2373.md). Changing at most R genuine native eigenlabels yields determinant-preserving simple comparison spectra with energy at least (8/3-o(1))R squared over N, preserving every tagged fixed-window local limit and the stated strong all-clock endpoint and bare-charge diagnostics. The square-root order is sharp, not an optimal constant in the stability inequality; no law or energy of the original spectrum is asserted.
+
+
 ## 2026-12-30: native Heisenberg control and discrimination, all-order sewing, and absolute form-factor stability
 
 - **BGS-TRACE-2356 (proved at stated scope):** [Global projective inverse from a single ordered class-function two-jet and genuine growing-clock separation](../mathematics/fixed-map/registration_trace_2356.md). With a nonscalar gradient, calibrated full ordered first/second derivatives determine a unitary up to phase with projective error at most 48 times the data error over the gradient diameter, independent of dimension and individual eigengaps. At the literal tower the stated native intensity filters supply separation and sensitivity at almost all moving Heisenberg dates. Full directed controls are required; this is not a two-scalar or uncalibrated measurement and does not infer a local law.
@@ -1509,7 +1521,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2302 registered claims: 2231 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2310 registered claims: 2239 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1676,7 +1688,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2192 claims)
+### TRACE family (2200 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3872,5 +3884,13 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2363` | **PROVED** | Sharp norm transition and conditioning of the complete critical all-impulse physical sewing decoder |
 | `BGS-TRACE-2364` | **PROVED** | Full-matrix erasure of all frequent predictor histograms and native entropy at the sharp flatness scale |
 | `BGS-TRACE-2365` | **PROVED** | Optimal target-blind factorial charge witness and adaptive multi-query converse on native clocks |
+| `BGS-TRACE-2366` | **PROVED** | Hard stationary zero-divisor principal values and exact exponential type of one-origin determinant limits |
+| `BGS-TRACE-2367` | **PROVED** | Static native word-velocity normal form and hidden canonical energy activated by the exact off-axis bare pulse |
+| `BGS-TRACE-2368` | **PROVED** | True simultaneous signed deletion outside all modular occupation locks and exact ambiguity of the remaining row phase |
+| `BGS-TRACE-2369` | **PROVED** | Actual sliding unit budget on the unmarked logarithmic calendar and a sharp full bare-register obstruction |
+| `BGS-TRACE-2370` | **PROVED** | Full tagged local-law universality under the unchanged native logarithmic power prefix and almost maximal band energy |
+| `BGS-TRACE-2371` | **PROVED** | Exact unbiased inverse of an unconditional critical sewing readout with at most one calendar query per trial |
+| `BGS-TRACE-2372` | **PROVED** | Conditional Jensen obstruction on the actual one-origin invariant secular drift beyond all analytic Cauchy projections |
+| `BGS-TRACE-2373` | **PROVED** | Sharp sparse-label threshold at the unchanged native spectrum, preserving all clocks and complete hard registers |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

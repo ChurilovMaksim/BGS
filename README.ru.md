@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2302 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2365.**
-Доказано в заявленном объёме: 2231; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2310 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2373.**
+Доказано в заявленном объёме: 2239; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,14 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2373](mathematics/fixed-map/registration_trace_2373.md) | Sharp sparse-label threshold at the unchanged native spectrum, preserving all clocks and complete hard registers | proved |
+| [BGS-TRACE-2372](mathematics/fixed-map/registration_trace_2372.md) | Conditional Jensen obstruction on the actual one-origin invariant secular drift beyond all analytic Cauchy projections | proved |
+| [BGS-TRACE-2371](mathematics/fixed-map/registration_trace_2371.md) | Exact unbiased inverse of an unconditional critical sewing readout with at most one calendar query per trial | proved |
+| [BGS-TRACE-2370](mathematics/fixed-map/registration_trace_2370.md) | Full tagged local-law universality under the unchanged native logarithmic power prefix and almost maximal band energy | proved |
+| [BGS-TRACE-2369](mathematics/fixed-map/registration_trace_2369.md) | Actual sliding unit budget on the unmarked logarithmic calendar and a sharp full bare-register obstruction | proved |
+| [BGS-TRACE-2368](mathematics/fixed-map/registration_trace_2368.md) | True simultaneous signed deletion outside all modular occupation locks and exact ambiguity of the remaining row phase | proved |
+| [BGS-TRACE-2367](mathematics/fixed-map/registration_trace_2367.md) | Static native word-velocity normal form and hidden canonical energy activated by the exact off-axis bare pulse | proved |
+| [BGS-TRACE-2366](mathematics/fixed-map/registration_trace_2366.md) | Hard stationary zero-divisor principal values and exact exponential type of one-origin determinant limits | proved |
 | [BGS-TRACE-2365](mathematics/fixed-map/registration_trace_2365.md) | Optimal target-blind factorial charge witness and adaptive multi-query converse on native clocks | proved |
 | [BGS-TRACE-2364](mathematics/fixed-map/registration_trace_2364.md) | Full-matrix erasure of all frequent predictor histograms and native entropy at the sharp flatness scale | proved |
 | [BGS-TRACE-2363](mathematics/fixed-map/registration_trace_2363.md) | Sharp norm transition and conditioning of the complete critical all-impulse physical sewing decoder | proved |
@@ -136,14 +144,6 @@ $$
 | [BGS-TRACE-2360](mathematics/fixed-map/registration_trace_2360.md) | Unconditional additive canonical-energy stability at deterministic and centered angular-strain scales | proved |
 | [BGS-TRACE-2359](mathematics/fixed-map/registration_trace_2359.md) | Full hard bare-register resolution of physical one-origin and adjoint non-tangential resolvents | proved |
 | [BGS-TRACE-2358](mathematics/fixed-map/registration_trace_2358.md) | Moving-clock collision entropy and uniform operational separation of the actual channel from every bare-covariant channel | proved |
-| [BGS-TRACE-2357](mathematics/fixed-map/registration_trace_2357.md) | Density-one coherent chronological control normal form for unmeasured Heisenberg evolution | proved |
-| [BGS-TRACE-2356](mathematics/fixed-map/registration_trace_2356.md) | Global projective inverse from a single ordered class-function two-jet and genuine growing-clock separation | proved |
-| [BGS-TRACE-2355](mathematics/fixed-map/registration_trace_2355.md) | Actual unmeasured one- and two-copy maximal bare spectral register resolvent | proved |
-| [BGS-TRACE-2354](mathematics/fixed-map/registration_trace_2354.md) | Exact two-date unsigned projector-response inverse of the native spectrum | proved |
-| [BGS-TRACE-2353](mathematics/fixed-map/registration_trace_2353.md) | Full native unmarked intensity tangent code for arbitrary dates and multilevel algebraic filters | proved |
-| [BGS-TRACE-2352](mathematics/fixed-map/registration_trace_2352.md) | Macroscopic disintegration of secular drift and nonergodic lossless obstruction | proved |
-| [BGS-TRACE-2351](mathematics/fixed-map/registration_trace_2351.md) | Universal microscopic secular lift and exact independent Cauchy escaped intensity | proved |
-| [BGS-TRACE-2350](mathematics/fixed-map/registration_trace_2350.md) | Distinguished-seam exact signed Euler profile throughout all Heisenberg clocks | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "98a414c262a4e53680258bcb48997847d81cf958ec35c3560e67cfe6b7681a2c",
+  "registry_sha256": "e745c4f8216c7e0530a1a015e405ed49fabb4e09acccd91f8f8c6a4ff653ab10",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -105,6 +105,7 @@
     "manuscript/unified_sections/hilbert_grand_balanced_sewings_2346_2347.tex",
     "manuscript/unified_sections/hilbert_unmeasured_secular_signed_2348_2355.tex",
     "manuscript/unified_sections/hilbert_physical_fusion_2356_2365.tex",
+    "manuscript/unified_sections/hilbert_general_frontier_2366_2373.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -172,15 +173,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2302,
-    "claim_sources": 2061,
-    "claims_with_prose_locator": 2163,
+    "claims": 2310,
+    "claim_sources": 2069,
+    "claims_with_prose_locator": 2171,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 56,
-    "claims_with_either_locator": 2302,
+    "claims_with_either_locator": 2310,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3168,
-    "topic_paths_without_direct_registered_claim": 1118
+    "maintained_topic_paths": 3184,
+    "topic_paths_without_direct_registered_claim": 1126
   },
   "claims": [
     {
@@ -3223,6 +3224,10 @@
         "manuscript/unified_sections/actual_path_theorems.tex"
       ],
       "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_general_frontier_2366_2373.tex",
+          "line": 114
+        },
         {
           "tex": "unified_sections/three_block_unmarking.tex",
           "line": 54
@@ -106777,6 +106782,359 @@
       ],
       "registered_boundary": "One fixed k-copy effect known from the bare symmetry, not the target or its date, has true power at least 1−binom(k,2)P(d) and false acceptance at most 1/k! under arbitrary separately invariant, even correlated, nulls. The actual collision estimate yields density-one simultaneous discrimination at growing k=o(sqrt(log N)); a flat-charge family proves the factorial ratio sharp even for adaptive ordinary channel calls. Separate invariance is essential; correlated shared global twirls are not covered, and the result does not imply BGS.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2366",
+      "state": "proved",
+      "title": "Hard stationary zero-divisor principal values and exact exponential type of one-origin determinant limits",
+      "source": "mathematics/fixed-map/registration_trace_2366.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_general_frontier_2366_2373.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_general_frontier_2366_2373.tex",
+          "line": 2
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2351"
+      ],
+      "external_dependencies": [
+        "EXT-COTLAR-COMEZ-2006",
+        "EXT-AIZENMAN-WARZEL-2015-STATIONARY-CAUCHY"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/MANIFEST.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/README.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/audits/2366/independent_principal_value_minimal_type_review.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2366/common_origin_principal_value_minimal_type_checks.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2366/common_origin_principal_value_minimal_type_lean.txt",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2366/independent_principal_value_type_controls.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_common_origin_principal_value_minimal_type.py",
+        "computations/verification/independent_principal_value_type_controls.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePrincipalValueMinimalTypeFinite.lean"
+      ],
+      "registered_boundary": "Any finite-intensity stationary point measure has the hard symmetric normalization and almost-sure directional growth at the stated nonreal rays. The real centered determinant has finite type pi but, for ergodic microscopic limits, limit type sqrt((pi*rho)^2+D^2) and the explicitly stated Cauchy escape law. Nonergodic assertions are componentwise; no real-axis uniform growth, Cartwright claim or native convergence.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2367",
+      "state": "proved",
+      "title": "Static native word-velocity normal form and hidden canonical energy activated by the exact off-axis bare pulse",
+      "source": "mathematics/fixed-map/registration_trace_2367.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_general_frontier_2366_2373.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_general_frontier_2366_2373.tex",
+          "line": 54
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-993",
+        "BGS-TRACE-1042",
+        "BGS-TRACE-1419",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1843",
+        "BGS-TRACE-2357"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/MANIFEST.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/README.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/audits/2367/independent_off_axis_sideband.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/audits/2367/independent_static_free_word_hidden_sideband.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2367/native_static_hidden_sideband_checks.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2367/independent_off_axis_sideband.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2367/independent_off_axis_sideband_lean.txt",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2367/independent_static_hidden_sideband_finite.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_static_hidden_sideband.py",
+        "computations/verification/independent_off_axis_sideband.py",
+        "computations/verification/verify_independent_static_hidden_sideband.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeStaticHiddenCanonicalSidebandFinite.lean"
+      ],
+      "registered_boundary": "Fixed-word Planck pulses preserve all literal weak common-origin spectral laws; under the separate count-integrability hypothesis canonical energy is stable. A comparison with the actual bare operator, correct initial local sine law and initial energy demonstrates failure of unconditional off-axis energy stability from these diagnostics. The comparison is not the literal quantization.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2368",
+      "state": "proved",
+      "title": "True simultaneous signed deletion outside all modular occupation locks and exact ambiguity of the remaining row phase",
+      "source": "mathematics/fixed-map/registration_trace_2368.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_general_frontier_2366_2373.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_general_frontier_2366_2373.tex",
+          "line": 99
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-447",
+        "BGS-TRACE-1370",
+        "BGS-TRACE-1371",
+        "BGS-TRACE-1391",
+        "BGS-TRACE-1973",
+        "BGS-TRACE-2109",
+        "BGS-TRACE-2364",
+        "BGS-FM-021"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/MANIFEST.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/README.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/audits/2368/independent_all_modular_offset_unlocked.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2368/all_modular_obstruction_finite.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2368/all_modular_obstruction_lean.log",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2368/independent_all_modular_offset_unlocked.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_all_modular_offset_obstruction.py",
+        "computations/verification/verify_independent_all_modular_offset_unlocked.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAllModularOffsetObstructionFinite.lean"
+      ],
+      "registered_boundary": "Classify jointly every successful modular offset and erase overused predictors on both physical shores with the stated total error. The exact kick difference in the original canonical sum lies outside every tested lock. An explicit flat row-phase pair preserves all tested locked amplitudes but changes the remaining signed center. This does not evaluate the unlocked difference for the native fixed kick.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2369",
+      "state": "proved",
+      "title": "Actual sliding unit budget on the unmarked logarithmic calendar and a sharp full bare-register obstruction",
+      "source": "mathematics/fixed-map/registration_trace_2369.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_general_frontier_2366_2373.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_general_frontier_2366_2373.tex",
+          "line": 127
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1458",
+        "BGS-TRACE-1513",
+        "BGS-TRACE-2348",
+        "BGS-TRACE-2355",
+        "BGS-TRACE-2358",
+        "BGS-TRACE-2359"
+      ],
+      "external_dependencies": [
+        "EXT-ZAGIER-1997"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/MANIFEST.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/README.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/audits/2369/independent_logclock_sharp_budget_review.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2369/canonical_logclock_obstruction_checks.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2369/canonical_logclock_obstruction_lean.txt",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2369/independent_logclock_sharp_budget.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_canonical_logclock_obstruction.py",
+        "computations/verification/independent_logclock_sharp_budget.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCanonicalLogclockObstructionFinite.lean"
+      ],
+      "registered_boundary": "For every late or data-selected window of logarithmic diameter the genuine squared normalized traces obey the simultaneous unit budget; the weighted energy bound has scale N/log N with the stated coefficient. Distinct near-grid comparison mechanisms, including one in a true physical eigenbasis, preserve their separately listed endpoint, collision and resolvent diagnostics while attaining that scale. No pointwise estimate for an individual revival, or evaluation of the native target.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2370",
+      "state": "proved",
+      "title": "Full tagged local-law universality under the unchanged native logarithmic power prefix and almost maximal band energy",
+      "source": "mathematics/fixed-map/registration_trace_2370.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_general_frontier_2366_2373.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_general_frontier_2366_2373.tex",
+          "line": 379
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-1419",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-2261",
+        "BGS-TRACE-2267",
+        "BGS-TRACE-2285",
+        "BGS-TRACE-2351",
+        "BGS-TRACE-2359"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/MANIFEST.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/README.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/audits/2370/independent_exact_prefix_tagged_universality_spectral.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/audits/2370/independent_exact_prefix_tagged_universality.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2370/native_exact_prefix_tagged_universality_checks.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2370/native_exact_prefix_tagged_universality_lean.txt",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2370/independent_exact_prefix_controls.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2370/independent_exact_prefix_tagged_finite.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_exact_prefix_tagged_universality.py",
+        "computations/verification/verify_independent_exact_prefix_universality.py",
+        "computations/verification/verify_independent_exact_prefix_tagged_universality.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeExactPrefixTaggedUniversalityFinite.lean"
+      ],
+      "registered_boundary": "For each measurable conditional stationary law with conditional intensity at most one, simple comparison spectra in a true eigenbasis reproduce the exact native short powers and determinant and realize the prescribed tagged local law. Even at full mean intensity, divergence may exceed every prescribed o(N/log N) target at the specified scale. These are comparison matrices, not the native limiting law; mean conditional intensity is not a bound on each ergodic component.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2371",
+      "state": "proved",
+      "title": "Exact unbiased inverse of an unconditional critical sewing readout with at most one calendar query per trial",
+      "source": "mathematics/fixed-map/registration_trace_2371.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_general_frontier_2366_2373.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_general_frontier_2366_2373.tex",
+          "line": 446
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2347",
+        "BGS-TRACE-2362",
+        "BGS-TRACE-2363"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/MANIFEST.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/README.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/audits/2371/independent_single_calendar_oracle_access_scope.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/audits/2371/independent_single_calendar_oracle.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2371/single_calendar_oracle_finite.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2371/single_calendar_oracle_lean.log",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2371/independent_single_calendar_oracle_finite.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_single_calendar_oracle.py",
+        "computations/verification/verify_independent_single_calendar_oracle.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSingleCalendarOracleFinite.lean"
+      ],
+      "registered_boundary": "Below the pi norm threshold one sampled, bounded terminal calendar response suffices per unbiased trial to estimate a prescribed unconditional aggregate inverse coordinate, with the asymptotically optimal ambient second moment and controlled physical bias. Specified or label-postselected identity calendars can return the noiseless physical coordinate directly in a different access model; no physical variance or oracle cost lower bound is claimed.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2372",
+      "state": "proved",
+      "title": "Conditional Jensen obstruction on the actual one-origin invariant secular drift beyond all analytic Cauchy projections",
+      "source": "mathematics/fixed-map/registration_trace_2372.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_general_frontier_2366_2373.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_general_frontier_2366_2373.tex",
+          "line": 627
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2351",
+        "BGS-TRACE-2352"
+      ],
+      "external_dependencies": [
+        "EXT-AIZENMAN-WARZEL-2015-STATIONARY-CAUCHY"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/MANIFEST.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/README.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/audits/2372/independent_conditional_jensen.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2372/conditional_jensen_drift_checks.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2372/independent_conditional_jensen_finite.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_conditional_jensen_drift.py",
+        "computations/verification/verify_independent_conditional_jensen.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ConditionalJensenDriftFinite.lean"
+      ],
+      "registered_boundary": "For every deterministic circular spectral sequence with a stationary joint one-origin lift and arbitrary macro limit, the component center and intensity form a conditional Jensen measure at the macro Herglotz boundary value. An explicit compact positive-intensity harmonic representer with no mean intensity loss violates this condition. Necessity and strictness only here, with null sets allowed to depend on each test; no fixed-map limiting-law assertion.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2373",
+      "state": "proved",
+      "title": "Sharp sparse-label threshold at the unchanged native spectrum, preserving all clocks and complete hard registers",
+      "source": "mathematics/fixed-map/registration_trace_2373.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/hilbert_general_frontier_2366_2373.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/hilbert_general_frontier_2366_2373.tex",
+          "line": 745
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1419",
+        "BGS-TRACE-1513",
+        "BGS-TRACE-2261",
+        "BGS-TRACE-2267",
+        "BGS-TRACE-2285",
+        "BGS-TRACE-2348",
+        "BGS-TRACE-2355",
+        "BGS-TRACE-2358",
+        "BGS-TRACE-2359"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/MANIFEST.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/README.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/audits/2373/independent_sparse_all_clock_comparability.md",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2373/sparse_all_clock_comparability_checks.json",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2373/sparse_all_clock_comparability_lean.txt",
+        "evidence/research/hilbert_general_frontier_2366_2373_20261230/finite/2373/independent_sparse_all_clock_comparability.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_sparse_all_clock_comparability.py",
+        "computations/verification/verify_independent_sparse_all_clock_comparability.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSparseAllClockComparabilityFinite.lean"
+      ],
+      "registered_boundary": "Changing at most R genuine native eigenlabels yields determinant-preserving simple comparison spectra with energy at least (8/3-o(1))R squared over N, preserving every tagged fixed-window local limit and the stated strong all-clock endpoint and bare-charge diagnostics. The square-root order is sharp, not an optimal constant in the stability inequality; no law or energy of the original spectrum is asserted.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -107890,6 +108248,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/common_origin_principal_value_minimal_type_and_escape.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/common_origin_secular_lift_and_cauchy_escape.md",
       "topics": [
         "fixed-map"
@@ -107928,6 +108293,13 @@
     },
     {
       "source": "mathematics/fixed-map/conditional-pin-transfer-obstructions.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/conditional_jensen_drift_obstruction.md",
       "topics": [
         "fixed-map"
       ],
@@ -111893,6 +112265,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_all_modular_offset_records_and_unlocked_row_phase_obstruction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_all_nonzero_time_cycles_independent_edge_pulse_signed_bands.md",
       "topics": [
         "fixed-map"
@@ -112654,6 +113033,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-969"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_canonical_logclock_budget_and_sharp_full_register_obstruction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_canonical_signed_gap_mass_and_short_clock_majorant_barrier.md",
@@ -114152,6 +114538,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_exact_period_vector_action_rotation_subtorus.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_exact_prefix_tagged_universality_and_near_maximal_energy.md",
       "topics": [
         "fixed-map"
       ],
@@ -119288,6 +119681,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_single_calendar_oracle_subcritical_fusion_decoder.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_single_clock_resolved_local_action_and_full_primitive_pressure.md",
       "topics": [
         "fixed-map"
@@ -119396,6 +119796,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1941"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_sparse_all_clock_comparability_and_sharp_canonical_label_threshold.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_sparse_caustic_rank_third_factorial_cayley_window.md",
@@ -119616,6 +120023,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1452"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_static_free_word_phase_flow_and_hidden_canonical_sideband.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_static_microscopic_energy_permutation_pair_gap.md",
@@ -131139,6 +131553,78 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2365"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2366.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2366"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2367.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2367"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2368.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2368"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2369.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2369"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2370.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2370"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2371.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2371"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2372.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2372"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2373.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2373"
       ]
     },
     {
