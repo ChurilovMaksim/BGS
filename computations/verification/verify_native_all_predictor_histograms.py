@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """No project imports. Exact signed path matrices/open endpoints/Mobius and an abstract sharpness model."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 if not __debug__: raise SystemExit("REFUSED: assertions disabled")
 from collections import defaultdict, Counter
 from itertools import product,combinations

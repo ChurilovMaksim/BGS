@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Independent finite exact identity, coherence, null controls, and literal N=41 weak kick.
 No asymptotic or all-date conclusion from these numerical controls."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import sys
 if sys.flags.optimize: raise SystemExit("refusing disabled assertions")
 from fractions import Fraction as Q

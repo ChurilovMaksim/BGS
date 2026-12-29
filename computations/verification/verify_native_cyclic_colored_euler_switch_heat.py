@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Finite discrete identities only. Does not verify a Poisson limit, BGS, or W6."""
 if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+if not __debug__:
     raise SystemExit("REFUSED: verifier requires assertions; do not use -O or -OO")
 from itertools import product, permutations, combinations
 from collections import Counter,defaultdict

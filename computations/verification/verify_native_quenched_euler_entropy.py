@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Exact finite tagged-permutation/word crosscheck, adverse examples and independent bridge moments."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 if not __debug__: raise SystemExit("REFUSED: assertions disabled")
 from collections import Counter,defaultdict
 from itertools import permutations, product, combinations

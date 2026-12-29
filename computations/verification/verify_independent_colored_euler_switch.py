@@ -1,5 +1,7 @@
 """Finite independent checks of rooted edge-class sizes and exact switch coefficients.
 Not a calculation of the fixed-strength full coherent pin."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import sys
 if sys.flags.optimize:
     raise SystemExit("optimization prohibited")

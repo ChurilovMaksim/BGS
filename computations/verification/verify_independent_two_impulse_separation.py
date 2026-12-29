@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Independent insertion-of-largest cycle inventory, exact integer colors, stable critical weights."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 if not __debug__: raise SystemExit("REFUSED: assertions disabled")
 from math import prod,cosh,sinh,exp,sqrt
 from collections import Counter

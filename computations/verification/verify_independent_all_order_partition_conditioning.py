@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Independent exact fusion incidence algebra with direct orbit counts; analytic zeros controls."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 if not __debug__: raise SystemExit('REFUSED: assertions disabled')
 from itertools import permutations,combinations
 from functools import lru_cache

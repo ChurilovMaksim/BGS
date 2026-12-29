@@ -1,5 +1,7 @@
 """Finite controls only: cotangent folding, holomorphic Fourier coefficients,
 quantile Taylor geometry, and the explicit nonergodic mixture. Not a BGS test."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import sys
 if sys.flags.optimize:
     raise SystemExit("optimization prohibited")

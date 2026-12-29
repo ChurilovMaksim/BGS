@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Independent finite tests of hard projection, harmonic comparison, endpoint menus and logarithm."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 if not __debug__:raise SystemExit("REFUSED: assertions disabled")
 import numpy as np
 from math import pi,log

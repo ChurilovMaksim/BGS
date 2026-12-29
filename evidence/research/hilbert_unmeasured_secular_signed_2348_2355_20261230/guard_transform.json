@@ -1,0 +1,104 @@
+{
+  "schema": "historical-exact-versus-maintained-assertion-guard-v2",
+  "policy_source": "computations/maintenance/assertion_policy.py",
+  "inserted_prologue": "if not __debug__:\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\n",
+  "entries": {
+    "computations/verification/verify_independent_all_clock_single_seam.py": {
+      "original": "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/original_verifiers/verify_independent_all_clock_single_seam.py",
+      "original_sha256": "039fa05957e4cee464b8636464e6db283498ee358353d7837191f7fe98903309",
+      "maintained_sha256": "53038106dd2be5e7a8c721be056defcf305b86307b761017557b08607e4b64af",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 85,
+      "unchanged_prefix_sha256": "1369b77ec145e2eac90ed7595e7c279874a80e02b3ca4649716911bcdf86e53c",
+      "unchanged_suffix_sha256": "454982ba37fad7eaccc821242e056dd3e486dd05f05850d16a28c7dcffdf8703",
+      "claims": [
+        "BGS-TRACE-2350"
+      ]
+    },
+    "computations/verification/verify_independent_bare_register.py": {
+      "original": "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/original_verifiers/verify_independent_bare_register.py",
+      "original_sha256": "693e70ac12509be73705a5b8d993653b5143b46b19ab82d58ee0ac2ad25c956f",
+      "maintained_sha256": "27a2646b74d99f66731c878f0e4d87add7381d02d7ce1c3176d2a0836a306703",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 101,
+      "unchanged_prefix_sha256": "9d3a2762bf249dd43466a805c98700ece38bca5b58c58a7baac477c2c547b978",
+      "unchanged_suffix_sha256": "489673ad5e37199e7f3f946033e3dcfca903677783128fa819797726392515c7",
+      "claims": [
+        "BGS-TRACE-2355"
+      ]
+    },
+    "computations/verification/verify_independent_colored_euler_switch.py": {
+      "original": "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/original_verifiers/verify_independent_colored_euler_switch.py",
+      "original_sha256": "fe161c3073a7e168e17f177831cfe51413665a046ca82d0f9c10b6a7fc4063f7",
+      "maintained_sha256": "d52a7b415077b4fae94411416bdf4b8ba97dacffb6f124b44af7866e9ed431ee",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 149,
+      "unchanged_prefix_sha256": "949b77b8ae6a1f9fddc3ca835ed4296092708faec1c3c4fb2453ef06aea3bf85",
+      "unchanged_suffix_sha256": "352c3ece99703eb3003951f619dc4c62162461be315157f1d7bced1248a04a2d",
+      "claims": [
+        "BGS-TRACE-2349"
+      ]
+    },
+    "computations/verification/verify_independent_secular_lift.py": {
+      "original": "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/original_verifiers/verify_independent_secular_lift.py",
+      "original_sha256": "e99a2da9279acde8626379da97a0289ad2a0732715ab5b1accd771d03b371d98",
+      "maintained_sha256": "c7cff8b98f2143862429879a99e46bf27cbfd49d53098954ae3c235c2514bb75",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 302,
+      "unchanged_prefix_sha256": "00d884066c3a8dbee791453c69bc742ccbfc662ea105e7f70165a194b1efed3e",
+      "unchanged_suffix_sha256": "b3e11c8324a5d765f46254b9eaa8233f4ea777b821454a89e97dc4b638c811c7",
+      "claims": [
+        "BGS-TRACE-2351"
+      ]
+    },
+    "computations/verification/verify_macroscopic_conditional_cauchy_drift.py": {
+      "original": "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/original_verifiers/verify_macroscopic_conditional_cauchy_drift.py",
+      "original_sha256": "de7af56607e82131eafb4d3269deb91c2f1dd4536cfbb9e0bc2626e4c6135704",
+      "maintained_sha256": "8896bfff13f0d313fc4ac67a00f045f065ef175ba1a8787a283326ddcd156963",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 160,
+      "unchanged_prefix_sha256": "ba797882cc158141721bf865d5043794f17324e221f43168f9144d59ba4659ca",
+      "unchanged_suffix_sha256": "f59e65c0678abc54b0eb8badf413043b2cb5b75cccede700a6b6c2a747f97b7b",
+      "claims": [
+        "BGS-TRACE-2352"
+      ]
+    },
+    "computations/verification/verify_native_all_clock_single_seam_cyclic_euler_switch.py": {
+      "original": "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/original_verifiers/verify_native_all_clock_single_seam_cyclic_euler_switch.py",
+      "original_sha256": "e959c004bdce047615eaba36ef86a41b3543e84854a773038866337a7eb433ab",
+      "maintained_sha256": "b9ce67720ff446c62b1e0d8ab76bcc131ef70e2aed4c5d542298e5e29d261ffb",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 124,
+      "unchanged_prefix_sha256": "e738907f8bcd24c019d888a0a6675e6bd9a03d553d7d10c1a05fb95eb1e4d03d",
+      "unchanged_suffix_sha256": "28c112f7100bc09a29231d0e091af2e611da2c1e310779ebd995206cd267d7b6",
+      "claims": [
+        "BGS-TRACE-2350"
+      ]
+    },
+    "computations/verification/verify_native_cyclic_colored_euler_switch_heat.py": {
+      "original": "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/original_verifiers/verify_native_cyclic_colored_euler_switch_heat.py",
+      "original_sha256": "a40f257a59c5089cca070ae6578f2ae22c5b4a33b4b04d5c749e09bea27b497c",
+      "maintained_sha256": "198c9ea7d3d05740bb7a2e9264d2e92339ae853b9838bc1b1e2d85d9cfa1849e",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 107,
+      "unchanged_prefix_sha256": "c318dd52c220a844a0840524f5352d8e99e78cac4e9eb090691afd5ff8ab669e",
+      "unchanged_suffix_sha256": "af3f209877f63a76d25fe3bf2f2c50260529615c939927ab76fc22674c6f5219",
+      "claims": [
+        "BGS-TRACE-2349"
+      ]
+    },
+    "computations/verification/verify_native_intensity_tangent_and_unsigned_shadow.py": {
+      "original": "evidence/research/hilbert_unmeasured_secular_signed_2348_2355_20261230/original_verifiers/verify_native_intensity_tangent_and_unsigned_shadow.py",
+      "original_sha256": "65081e13878e0498b581473d6a5bc6b6dbe5474f73a46d7e83c361a2e1a84722",
+      "maintained_sha256": "2574213f2eb618fe3f46939be4f31d1049448c7f225c3511c59be80e5994a2dc",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 261,
+      "unchanged_prefix_sha256": "d7b4cd6a1ea93e52fcd43f1a7b66db3ab02ccdafcbb40c1fbee15257d45acb78",
+      "unchanged_suffix_sha256": "87e4c2bc8c527fe4842b73e419624a22a2fc436c533766d91b420d139faa51c3",
+      "claims": [
+        "BGS-TRACE-2353",
+        "BGS-TRACE-2354"
+      ]
+    }
+  }
+}
