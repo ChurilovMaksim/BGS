@@ -1375,3 +1375,13 @@ import Bgs.W6MicrocanonicalBridgeFinite
 import Bgs.W6PolynomialRadialResolutionFinite
 import Bgs.ReciprocalPoleClassificationFinite
 import Bgs.ReciprocalSineNecessaryFinite
+import Bgs.NativeNyquistCrystalRigidityFinite
+import Bgs.NativeNyquistSpatialCrystalFinite
+import Bgs.W6SuperlinearAngularJointFinite
+import Bgs.W6WindingTransitionFinite
+import Bgs.NativeWindingGaugeFinite
+import Bgs.NativePeriodicCharacterEquivalenceFinite
+import Bgs.NativePeriodicJetObstructionFinite
+import Bgs.ReciprocalClockMinimumFinite
+import Bgs.ReciprocalCyclicFactorFinite
+import Bgs.NativeWeakSineInnovationFinite

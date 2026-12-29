@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "22ce70a50c17e1e72c5782ad587f423462833e6f",
+  "source_blob_sha": "ef8123b92581e17b47af6f7e1050b0baebee6c0f",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -87574,6 +87574,211 @@
         "evidence": 6,
         "verifiers": 2,
         "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2254",
+      "title": "Full unmarked microscopic crystal rigidity from sharp Nyquist extremality and one self-consistent half-frame residual",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Every fixed positive d in the sharp nonlinear Nyquist extremal corridor: saturation of one half-integer tent forces the entire uncensored Fourier and pair measures and the weak common-origin law to be the uniformly shifted two-site period-two crystal. More generally one measured self-consistent half-frame residual forces and is equivalent to the full uncensored crystal pair and Fourier laws for every fixed 0<d<1, with no resonant exceptions. Does not assert saturation, residual convergence or a crystal law for the actual nonlinear map.",
+      "evidence": [
+        "evidence/research/dirac_2254_2258_20261229/MANIFEST.json",
+        "evidence/research/dirac_2254_2258_20261229/finite_replay.json",
+        "evidence/research/dirac_2254_2258_20261229/README.md",
+        "evidence/research/dirac_2254_2258_20261229/audits/2254/independent_nyquist_crystal_inverse_review.md",
+        "evidence/research/dirac_2254_2258_20261229/audits/2254/independent_all_defect_crystal_review.md",
+        "evidence/research/dirac_2254_2258_20261229/audits/2254/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_nyquist_crystal_rigidity.py",
+        "computations/verification/verify_nyquist_one_frame_crystallization.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeNyquistCrystalRigidityFinite.lean",
+        "formalization/Bgs/NativeNyquistSpatialCrystalFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2255",
+      "title": "True native W6 superlinear angular and polynomial radial joint laws and the functional winding transition",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Actual genuine primitive W6 coefficient for N<m<2N: joint exponentially small mixed angular harmonics out to N^(1+epsilon) and growing real radial frequencies N^epsilon, exact local and relative rare probabilities at shrinking true radial and sub-1/N angular windows, signed opposite-sector products. For the wrapped radial cell, critical winding gives explicit theta mixture of bridges and the supercritical regime free Brownian path even conditionally on both rare cells; distinct unwrapped endpoint gives bridge. Earlier pure angular polynomial harmonics and parity interpolation TRACE629 credited. No subcritical zero-frequency law, no unfiltered signed plateau or local spectrum.",
+      "evidence": [
+        "evidence/research/dirac_2254_2258_20261229/MANIFEST.json",
+        "evidence/research/dirac_2254_2258_20261229/finite_replay.json",
+        "evidence/research/dirac_2254_2258_20261229/README.md",
+        "evidence/research/dirac_2254_2258_20261229/audits/2255/independent_super_review.md",
+        "evidence/research/dirac_2254_2258_20261229/audits/2255/independent_winding_review.md",
+        "evidence/research/dirac_2254_2258_20261229/audits/2255/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_true_w6_superlinear_angular.py",
+        "computations/verification/verify_true_w6_winding_transition.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6SuperlinearAngularJointFinite.lean",
+        "formalization/Bgs/W6WindingTransitionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2256",
+      "title": "Actual periodic-character equivalence of unmarked microscopic smooth quantizations; winding gauge and factorial even-jet determinacy",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "All odd native dimensions: winding gauge with physical ordinary Weyl integer phase, real even-order corrections and quantitative stability of all fixed factorial orders under the stated operator remainder; sharp comparison thresholds are nonnative. Separately two actual uncorrected smooth circle-principal quantizations with equal products over every true classical periodic orbit have the same weak common-origin micro-spectrum up to explicitly computed integer shift, uniform ordered lag transport and conditional equivalence of full all-fixed-order signed factorial criterion under source bounds. Smooth checkerboard area Anosov extension at stated scope. Neither converse nor actual Sine₂ law is asserted. Earlier FM007, TRACE1481,1967,1980 credited. For uncorrected quantizations, successive formal smooth gauge jets are governed by classical periodic residual sums; the actual nonlinear map has an explicit nonzero first subprincipal fixed-point obstruction to second-order smooth operator conjugacy despite equal principal periodic characters. This is not a weak-spectrum inequivalence.",
+      "evidence": [
+        "evidence/research/dirac_2254_2258_20261229/MANIFEST.json",
+        "evidence/research/dirac_2254_2258_20261229/finite_replay.json",
+        "evidence/research/dirac_2254_2258_20261229/README.md",
+        "evidence/research/dirac_2254_2258_20261229/audits/2256/independent_winding_factorial_jet_audit.md",
+        "evidence/research/dirac_2254_2258_20261229/audits/2256/verify_independent_winding_factorial_jets.py",
+        "evidence/research/dirac_2254_2258_20261229/audits/2256/independent_periodic_character_microscopic_equivalence_audit.md",
+        "evidence/research/dirac_2254_2258_20261229/audits/2256/independent_periodic_jet_obstructions_v2_audit.md",
+        "evidence/research/dirac_2254_2258_20261229/audits/2256/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_winding_jet_stability.py",
+        "computations/verification/verify_native_periodic_character_equivalence.py",
+        "computations/verification/verify_native_periodic_jet_obstruction.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeWindingGaugeFinite.lean",
+        "formalization/Bgs/NativePeriodicCharacterEquivalenceFinite.lean",
+        "formalization/Bgs/NativePeriodicJetObstructionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 8,
+        "verifiers": 3,
+        "formalization": 3
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2257",
+      "title": "Reciprocal-energy clock stability and period-one cyclic-factor obstruction to every mixing unmarked local limit",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Every simple odd deterministic spectrum: asymptotic minimum N²E_N→pi/2 forces weak common-origin translated unit clock and mean absolute local test closeness to determinant-matched clock. On any bounded N²E_N subsequence, every stationary weak limit has unit intensity and a measurable period-one rotation factor via uniform ordinary centered count tightness and AGL; in particular no mixing or weakly mixing local process can arise. No pair moment UI inferred, no actual native reciprocal energy bound or BGS proof.",
+      "evidence": [
+        "evidence/research/dirac_2254_2258_20261229/MANIFEST.json",
+        "evidence/research/dirac_2254_2258_20261229/finite_replay.json",
+        "evidence/research/dirac_2254_2258_20261229/README.md",
+        "evidence/research/dirac_2254_2258_20261229/audits/2257/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_reciprocal_cyclic_factor_finite.py",
+        "computations/verification/verify_reciprocal_clock_minimum_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ReciprocalClockMinimumFinite.lean",
+        "formalization/Bgs/ReciprocalCyclicFactorFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2258",
+      "title": "Weak Sine₂ forces an explicit half-frame spectral-density lower bound and optimal chronological innovation energies",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For any deterministic simple odd spectra whose one common-origin point-process law converges weakly to Sine₂, with no prior factorial uniform integrability: half-frame spectral measure dominates explicit reference density, all fixed-degree monic predictor innovations have explicit lower bounds, the actual self-consistent quadratic half-frame residual is at least 73/216 in liminf. Equality of one optimized innovation is equivalent to full uncensored pair convergence under the weak premise. No established native weak Sine₂ or value of the actual residual.",
+      "evidence": [
+        "evidence/research/dirac_2254_2258_20261229/MANIFEST.json",
+        "evidence/research/dirac_2254_2258_20261229/finite_replay.json",
+        "evidence/research/dirac_2254_2258_20261229/README.md",
+        "evidence/research/dirac_2254_2258_20261229/audits/2258/independent_predictor_review.md",
+        "evidence/research/dirac_2254_2258_20261229/audits/2258/verify_independent_predictor.py",
+        "evidence/research/dirac_2254_2258_20261229/audits/2258/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_weak_sine_innovation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeWeakSineInnovationFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 1,
+        "formalization": 1
       },
       "methods": [
         "analytic_proof",

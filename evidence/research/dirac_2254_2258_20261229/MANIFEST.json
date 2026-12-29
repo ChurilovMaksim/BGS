@@ -1,0 +1,68 @@
+{
+  "schema": "bgs-dirac-independent-research-packet-v1",
+  "base_science": "722312ecbfae0c3561008f957884f8db338145ac",
+  "assets": {
+    "BGS-TRACE-2254": {
+      "mathematics/fixed-map/native_nyquist_extremizer_full_microscopic_crystal.md": "c0c0bb9f799bc0a4716d52db1cec85cab80ac803fe28ae089f66141b8328c616",
+      "mathematics/fixed-map/native_nyquist_one_frame_crystallization_all_defects.md": "397901998769673f12eb2d9c9a114f4f10b55ada4080d029878e641c380cd3c3",
+      "computations/verification/verify_nyquist_crystal_rigidity.py": "57c569006ea283b2ff040f871db3bfcb1d76e6fab3b6be2e96ac990ea57c28f4",
+      "computations/verification/verify_nyquist_one_frame_crystallization.py": "ca91a04c0fa9ac43a98dd61627e7af106f182cd860e7afa57ff99cb5b652e1b0",
+      "formalization/Bgs/NativeNyquistCrystalRigidityFinite.lean": "eba1ab9b0b794cbac70813c6b4ad869aede6b15104c44ad4ae9a209eeac0534f",
+      "formalization/Bgs/NativeNyquistSpatialCrystalFinite.lean": "75a2c021b8a983672202f26369333fb1349e7d534ae43716c6f637c5c90761a1",
+      "evidence/research/dirac_2254_2258_20261229/audits/2254/independent_nyquist_crystal_inverse_review.md": "482f4b1fc56e1653aaf3595779060d860e20bb01b803a66e5ecf9c3c56164bf9",
+      "evidence/research/dirac_2254_2258_20261229/audits/2254/independent_all_defect_crystal_review.md": "21729a8010d4446fe804e4baf95025caf8ea6a3749be1eaff5599a8ac37e34c4",
+      "evidence/research/dirac_2254_2258_20261229/audits/2254/root_analytic_review.md": "45c4a88b31f169134496504366842dd2b3169ee747eaf28f744b0e8bb471301e",
+      "mathematics/fixed-map/registration_trace_2254.md": "23b80a57f279091bcc6b543bce747598b4283068037d5f5769fb4f45d4817063"
+    },
+    "BGS-TRACE-2255": {
+      "mathematics/fixed-map/native_true_w6_superlinear_angular_polynomial_joint_law.md": "cecadc1e8a27bb294698829920d42245726802cdf5e2be48f1c24944edf67cf4",
+      "mathematics/fixed-map/native_true_w6_winding_transition_functional_law.md": "d653e32ee2286ff952e0565932634ec3116488e83f372dc644cf8e650e1b3c6a",
+      "computations/verification/verify_true_w6_superlinear_angular.py": "652dcb946e3020f778a190ba5897461f63b6bcbb0b5af96854bc8f3621fa59c3",
+      "computations/verification/verify_true_w6_winding_transition.py": "171b21f8187d834df86b159136b731d20a121cc048c0078a0d100d64f31d67ea",
+      "formalization/Bgs/W6SuperlinearAngularJointFinite.lean": "faa17746061d9663d3e8890e31726abe1d48ef6cf41b64a006563c131799cbd7",
+      "formalization/Bgs/W6WindingTransitionFinite.lean": "8d23e9ff181e65f97dcc7de0fd8e552a2420ad0e6464357f9c61c0e3f93f4fc5",
+      "evidence/research/dirac_2254_2258_20261229/audits/2255/independent_super_review.md": "e50296b2a8ae80f57eca2b1992c1465a29c59da904219edd83cdd9b3ad772993",
+      "evidence/research/dirac_2254_2258_20261229/audits/2255/independent_winding_review.md": "25da9bd6ae4fd945a09494f0ff034f7ebdd866ff121abf9610f47bd5c46536b4",
+      "evidence/research/dirac_2254_2258_20261229/audits/2255/root_analytic_review.md": "22696210fd7999b3e3b7e094791b76730b90b2cbb99a6f2a5f602d453540ef36",
+      "mathematics/fixed-map/registration_trace_2255.md": "ecef26355e2b481cb823f2a0ccbf1979def70c76e5f190dae1d572dbe99427ec"
+    },
+    "BGS-TRACE-2256": {
+      "mathematics/fixed-map/native_winding_subprincipal_gauge_and_factorial_jet_determinacy_v2.md": "69113311b43ce0e76229f1bc85c014036fd6431910bf1d6e31112d16bba7a480",
+      "mathematics/fixed-map/winding_even_jets_and_sharp_threshold_addendum_v3.md": "2e70619db00071b9f7631054c84a168cf1848d32a35f1db2a7419d27adfb9c70",
+      "mathematics/fixed-map/native_periodic_character_microscopic_equivalence_v2.md": "3e5a6e9713c5584781166760249ce3b918fe8b110c56a63938a3befdd8fca86e",
+      "mathematics/fixed-map/native_periodic_jet_obstructions_and_fixed_point_sharpness_v3.md": "d40bb788f91162a7860640b8070245a90e66f2261025f14bb67cdc9e604238ac",
+      "computations/verification/verify_native_winding_jet_stability.py": "2ae52c90b214f759ae4fc828392a13087fa20c7c76a9f32720ed160d96a1cd7f",
+      "computations/verification/verify_native_periodic_character_equivalence.py": "5cb4999565712ebd6a9ad9ca5a6f75b4f85dd54695fbab8c79d8034fc9b078c2",
+      "computations/verification/verify_native_periodic_jet_obstruction.py": "cb08fdd2eb577f7830ab8f2157f60abb8e0e56456346ca1f351c4540df2c1d20",
+      "formalization/Bgs/NativeWindingGaugeFinite.lean": "cab56fd74e3af95e60918b8ea19cd90f56f65f7ececc9c132eb148dc6cf4c801",
+      "formalization/Bgs/NativePeriodicCharacterEquivalenceFinite.lean": "0ea1a793baede19fa51de7cf354d6be5c290d9676cd86df3063c1231bc7a21ed",
+      "formalization/Bgs/NativePeriodicJetObstructionFinite.lean": "5c0284492cedad278788504c933773b5ab27afa99832a0db0ae14ac98845a3cd",
+      "evidence/research/dirac_2254_2258_20261229/audits/2256/independent_winding_factorial_jet_audit.md": "51f4aa9281f19132bef8cf0270517f98029991d89f88b99b25b751875b94371f",
+      "evidence/research/dirac_2254_2258_20261229/audits/2256/verify_independent_winding_factorial_jets.py": "05472354eebc342e36a597484ac7c11e6d9d96e855d54916083c841cecd3a938",
+      "evidence/research/dirac_2254_2258_20261229/audits/2256/independent_periodic_character_microscopic_equivalence_audit.md": "dfbeeea1a639b8dac615022768094b985c9620571688475247dd47462f88d2d8",
+      "evidence/research/dirac_2254_2258_20261229/audits/2256/independent_periodic_jet_obstructions_v2_audit.md": "95645dc073ba277d9351c5ff351e892864734c0f8f564320583983053bca64d1",
+      "evidence/research/dirac_2254_2258_20261229/audits/2256/root_analytic_review.md": "ee972711d0f4a40c4bd8e0f8a859ace9e927778ab8daea9c06db428ecaa845bf",
+      "mathematics/fixed-map/registration_trace_2256.md": "1c4f9f815dca692952de0607e353d0488b8e64eefc1ff133f5cc36cf12bb6f3e"
+    },
+    "BGS-TRACE-2257": {
+      "mathematics/fixed-map/reciprocal_near_minimum_forces_weak_clock_optional.md": "ddd324807eec3bec1dace5d51c93556ff0d69f475280cda21abbeed3ceb56410",
+      "mathematics/fixed-map/reciprocal_energy_finite_clock_scale_forces_cyclic_factor.md": "7772c783ed9ec3285b68a69b9ee4256a94d36e7de08fced692b8760798212b72",
+      "computations/verification/verify_reciprocal_cyclic_factor_finite.py": "c7cf1a0d7121621f11e64304f14be59e1c11b51c3e2fa0e45f6ea21a2bd3fd08",
+      "computations/verification/verify_reciprocal_clock_minimum_finite.py": "69304d457383550d60e9ddc6170ec86dec63384f8ba612f8ccd0992481ae9d0f",
+      "formalization/Bgs/ReciprocalClockMinimumFinite.lean": "7a86b15f09f67cc7474ba2cb19da2729e50adfbadf6f58f99984857b4dde4419",
+      "formalization/Bgs/ReciprocalCyclicFactorFinite.lean": "3aaa62e3e29dc6aad4217ea97f2cf509d2fb63118fcae4a7fa3b80c8da0abac5",
+      "evidence/research/dirac_2254_2258_20261229/audits/2257/root_analytic_review.md": "6fec393956d1e1b5e39aab18b6cc8ff0b6cf18206d86f1384331d38d3ba992b6",
+      "mathematics/fixed-map/registration_trace_2257.md": "ab687ee65b0d0f5bdd749df7f51196dbaecf51e9770cd6a6d2239cb90896c98d"
+    },
+    "BGS-TRACE-2258": {
+      "mathematics/fixed-map/native_weak_sine_unmarked_half_frame_innovation.md": "b535ca951c80ae8297dfc5be77cfb06f75d625eb4453ed86436536758aac6868",
+      "computations/verification/verify_native_weak_sine_innovation.py": "b9dbdac23facb5b91ca5658f8552e9a145ffc5277231dd99cbd197cafc8bc4d2",
+      "formalization/Bgs/NativeWeakSineInnovationFinite.lean": "68a3bcdcaa1fe5f37982cde02f2fb6ae8a9fc973b3b1d454aec31d314f5b2deb",
+      "evidence/research/dirac_2254_2258_20261229/audits/2258/independent_predictor_review.md": "5e29fc1aefe7849015a25c6bf376ed849c3f1995f540b13200852ed2c7d66bb4",
+      "evidence/research/dirac_2254_2258_20261229/audits/2258/verify_independent_predictor.py": "e6b2acd0e8c200d233eafbf2b9f88fd694eb37327aa689f6627b756e0e0196f6",
+      "evidence/research/dirac_2254_2258_20261229/audits/2258/root_analytic_review.md": "36f938881bb26fd9e0d56a4c10abdbad913e33b6c92cc22a965fc79c31c1828b",
+      "mathematics/fixed-map/registration_trace_2258.md": "2bd86016b1836717579c5ca5b624c7eacd057601dc9f7974b661eca7c8f22528"
+    }
+  },
+  "note": "Exact proof/finite source/audit SHA; not hosted CI."
+}
