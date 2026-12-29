@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "7277d9e9a39948fae9bb7564869c6fe4f852f232",
+  "source_blob_sha": "4123e83feebf4ec48b4b96acf198eb90762c4aa1",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -83589,6 +83589,313 @@
       ],
       "receipt_counts": {
         "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2185",
+      "title": "Sharp itinerary resolution for the true once-counted hard-matched W6 sector",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Actual odd clocks band: sharp TV for hidden random pair matching, distinct birthday threshold on one pair-energy orbit, fixed or growing numbers under stated hypotheses; not full signed tuple law or eigenphase statistics.",
+      "evidence": [
+        "evidence/research/hilbert_2185_2192_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2185_2192_20261229/finite_replay.json",
+        "evidence/research/hilbert_2185_2192_20261229/canonical_render.json",
+        "evidence/research/hilbert_2185_2192_20261229/audits/2185/independent_hard_matched_threshold_audit.md",
+        "evidence/research/hilbert_2185_2192_20261229/independent_controls/2185/verify_hard_matching_once.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_w6_signed_memory_hard_rods.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6NegativeIndexHardRodFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2186",
+      "title": "One ordinal orbit coloring gives exponentially sparse negative interference at every subexponential order",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Actual all odd N, all distinct Heisenberg-band clocks, one deterministic phase-aware coloring per dimension shared by clocks; negative distinct-geometric compensation for every color profile, including BV phase arc control. No global proof for an unweighted fixed pin.",
+      "evidence": [
+        "evidence/research/hilbert_2185_2192_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2185_2192_20261229/finite_replay.json",
+        "evidence/research/hilbert_2185_2192_20261229/canonical_render.json",
+        "evidence/research/hilbert_2185_2192_20261229/audits/2186/independent_ordinal_coloring_review.md",
+        "evidence/research/hilbert_2185_2192_20261229/independent_controls/2186/verify_independent_ordinal_profiles.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_w6_ordinal_profile_paving.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6OrdinalOrbitPavingFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2187",
+      "title": "Two-observer self-copy rigidity for the actual semiclassical density and surface area limit",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Native smooth surfaces and actual two-observer high-frequency self-copy mechanism: excludes finite stationary atoms in the specified one-body density by the product/self-copy argument, identifies the remaining space-area law via Chung; not a full spectral-level unmarked Sine law or arbitrary entangled-copy extension.",
+      "evidence": [
+        "evidence/research/hilbert_2185_2192_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2185_2192_20261229/finite_replay.json",
+        "evidence/research/hilbert_2185_2192_20261229/canonical_render.json",
+        "evidence/research/hilbert_2185_2192_20261229/audits/2187/geometry29_que_independent_signed_review.md",
+        "evidence/research/hilbert_2185_2192_20261229/independent_controls/2187/audit_que_selfcopy_chung.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_selfcopy_anti_scarring.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSurfaceSelfcopyFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2188",
+      "title": "All-beta fused-charge screening: uniform many-point density, sharp overcrowding, flat Jacobi conditioning and empty halo",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "All fixed β>0, 0<b≤b0 fixed upper bound, all finite n≥k and unit-intensity infinite Sine_beta, exact constants, finite correction, k→∞. Tagged optimal one-spectrum resolution is a comparison consequence only; no physical BGS assumption.",
+      "evidence": [
+        "evidence/research/hilbert_2185_2192_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2185_2192_20261229/finite_replay.json",
+        "evidence/research/hilbert_2185_2192_20261229/canonical_render.json",
+        "evidence/research/hilbert_2185_2192_20261229/audits/2188/independent_all_beta_fused_audit.md",
+        "evidence/research/hilbert_2185_2192_20261229/independent_controls/2188/verify_fused_ward_constant_terms.py",
+        "evidence/research/hilbert_2185_2192_20261229/independent_controls/2188/AllBetaWardAuditTmp.lean"
+      ],
+      "verifiers": [
+        "computations/verification/verify_all_beta_fused_screening.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/AllBetaFusedScreeningFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2189",
+      "title": "Folded spectral discrepancy, near-maximal global stride registers and exact deterministic subcapacity",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Actual N=41^n, almost every stride in arbitrary late contiguous windows, tracial folded angular discrepancy and simultaneous global clock synthesis, approximate at near-full packing and exact at the stated restricted height/capacity. No local spacing or literal every-stride conclusion.",
+      "evidence": [
+        "evidence/research/hilbert_2185_2192_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2185_2192_20261229/finite_replay.json",
+        "evidence/research/hilbert_2185_2192_20261229/canonical_render.json",
+        "evidence/research/hilbert_2185_2192_20261229/audits/2189/independent_folded_capacity_review.md",
+        "evidence/research/hilbert_2185_2192_20261229/independent_controls/2189/independent_capacity_controls.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_true_stride_quantile_capacity.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeStrideGlobalCapacity.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2190",
+      "title": "Coherent generator-coordinate packets at physical Heisenberg stride: protected bin readout and exact wandering",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For N=41^n and density-one strides at the stated scales, the coordinate packets cover 1−o(1) of basis rows and each supports simultaneous readout including an entangled reference and corrected exact wandering. Not a global coherent basis or claim about arbitrary superpositions across packets.",
+      "evidence": [
+        "evidence/research/hilbert_2185_2192_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2185_2192_20261229/finite_replay.json",
+        "evidence/research/hilbert_2185_2192_20261229/canonical_render.json",
+        "evidence/research/hilbert_2185_2192_20261229/audits/2190/independent_packet_45a08ae8.md",
+        "evidence/research/hilbert_2185_2192_20261229/independent_controls/2190/audit_packet_paving.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_coherent_generator_packet_paving.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCoherentStridePacketFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2191",
+      "title": "Actual three adjacent probes have a uniform first-order quantum-expander gap with the scalar line separated",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Three specified actual channels, allowed odd K≥9 and compatible odd N, exact adjacent probes, unconditional first-order quantum norm gap in the specified charge sectors (traceless for all-zero, identity line explicit otherwise). Restricted finite K=N bare test is not a fixed-coupling asymptotic. No deterministic spectral BGS.",
+      "evidence": [
+        "evidence/research/hilbert_2185_2192_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2185_2192_20261229/finite_replay.json",
+        "evidence/research/hilbert_2185_2192_20261229/canonical_render.json",
+        "evidence/research/hilbert_2185_2192_20261229/audits/2191/independent-adjacent-quantum-review.md",
+        "evidence/research/hilbert_2185_2192_20261229/independent_controls/2191/check_adjacent_probe_independent.py",
+        "evidence/research/hilbert_2185_2192_20261229/independent_controls/2191/finite_native_projection_control.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_three_channel_quantum_expander.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeExplicitAdjacentQuantumExpanderFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2192",
+      "title": "Whole-band true multi-clock signed variation, weighted cross-share cost and explicit exponential-order field budget",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "All distinct N<m_i<2N allowed simultaneously. The complete signed-strata profile, arbitrary tilt and per-extra-share exponential suppression extend through subexponential R and the stated explicit positive exponential per-clock order/field budget. Local hard-match bound at wider rate applies only to its own extreme stratum. Does not determine physical trace intensities or canonical pin.",
+      "evidence": [
+        "evidence/research/hilbert_2185_2192_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2185_2192_20261229/finite_replay.json",
+        "evidence/research/hilbert_2185_2192_20261229/canonical_render.json",
+        "evidence/research/hilbert_2185_2192_20261229/audits/2192/independent_whole_band_variation_audit.md",
+        "evidence/research/hilbert_2185_2192_20261229/audits/2192/independent_exponential_field_budget_audit.md",
+        "evidence/research/hilbert_2185_2192_20261229/independent_controls/2192/verify_deletion_coefficients.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_whole_band_signed_field.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6WholeBandDeletionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
         "verifiers": 1,
         "formalization": 1
       },

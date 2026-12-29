@@ -1279,7 +1279,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2121 registered claims: 2050 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2129 registered claims: 2058 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1446,7 +1446,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2011 claims)
+### TRACE family (2019 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3461,5 +3461,13 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2182` | **PROVED** | Sharp quenched resolution of one deterministic spectrum and trace-length cost of beating it |
 | `BGS-TRACE-2183` | **PROVED** | Two-sided arbitrary-clock cancellation action with moving physical threshold |
 | `BGS-TRACE-2184` | **PROVED** | Polynomial-clock joint spectral torus equidistribution and exact simultaneous wandering |
+| `BGS-TRACE-2185` | **PROVED** | Sharp itinerary resolution for the true once-counted hard-matched W6 sector |
+| `BGS-TRACE-2186` | **PROVED** | One ordinal orbit coloring gives exponentially sparse negative interference at every subexponential order |
+| `BGS-TRACE-2187` | **PROVED** | Two-observer self-copy rigidity for the actual semiclassical density and surface area limit |
+| `BGS-TRACE-2188` | **PROVED** | All-beta fused-charge screening: uniform many-point density, sharp overcrowding, flat Jacobi conditioning and empty halo |
+| `BGS-TRACE-2189` | **PROVED** | Folded spectral discrepancy, near-maximal global stride registers and exact deterministic subcapacity |
+| `BGS-TRACE-2190` | **PROVED** | Coherent generator-coordinate packets at physical Heisenberg stride: protected bin readout and exact wandering |
+| `BGS-TRACE-2191` | **PROVED** | Actual three adjacent probes have a uniform first-order quantum-expander gap with the scalar line separated |
+| `BGS-TRACE-2192` | **PROVED** | Whole-band true multi-clock signed variation, weighted cross-share cost and explicit exponential-order field budget |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

@@ -612,6 +612,14 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'verify_one_spectrum_resolution',
     'verify_two_discrete_observers_explicit_small_alphabet_surface_stable_gap',
     'verify_w6_signed_memory_hard_rods',
+    # Prior independently reviewed stage11 finite verifiers.
+    'verify_all_beta_fused_screening',
+    'verify_coherent_generator_packet_paving',
+    'verify_native_selfcopy_anti_scarring',
+    'verify_native_three_channel_quantum_expander',
+    'verify_true_stride_quantile_capacity',
+    'verify_w6_ordinal_profile_paving',
+    'verify_whole_band_signed_field',
 })
 
 

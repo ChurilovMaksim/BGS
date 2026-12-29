@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/shared/hilbert/dec29/fundamental/verify_all_beta_fused_screening.py", line 98, in <module>
+    p=argparse.ArgumentParser();p.add_argument('--negative-control',action='store_true');p.add_argument('--exact-only',action='store_true');a=p.parse_args();d=exact(a.negative_control)
+                                                                                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/hilbert/dec29/fundamental/verify_all_beta_fused_screening.py", line 59, in exact
+    req(U==theory,'Ward mean from direct torus integral');ward+=1
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/hilbert/dec29/fundamental/verify_all_beta_fused_screening.py", line 14, in req
+    if not c:raise AssertionError(msg)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Ward mean from direct torus integral

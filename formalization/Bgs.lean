@@ -1262,3 +1262,10 @@ import Bgs.NativePolynomialClockJointSpectralFinite
 import Bgs.OneSpectrumResolutionFinite
 import Bgs.TwoDiscreteObserverSteeringFinite
 import Bgs.W6NegativeIndexHardRodFinite
+import Bgs.AllBetaFusedScreeningFinite
+import Bgs.NativeCoherentStridePacketFinite
+import Bgs.NativeExplicitAdjacentQuantumExpanderFinite
+import Bgs.NativeStrideGlobalCapacity
+import Bgs.NativeSurfaceSelfcopyFinite
+import Bgs.W6OrdinalOrbitPavingFinite
+import Bgs.W6WholeBandDeletionFinite

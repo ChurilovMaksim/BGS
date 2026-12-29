@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2121 registered claims; latest TRACE: BGS-TRACE-2184.**
-Proved at stated scope: 2050; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2129 registered claims; latest TRACE: BGS-TRACE-2192.**
+Proved at stated scope: 2058; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,14 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2192](mathematics/fixed-map/registration_trace_2192.md) | Whole-band true multi-clock signed variation, weighted cross-share cost and explicit exponential-order field budget | proved |
+| [BGS-TRACE-2191](mathematics/fixed-map/registration_trace_2191.md) | Actual three adjacent probes have a uniform first-order quantum-expander gap with the scalar line separated | proved |
+| [BGS-TRACE-2190](mathematics/fixed-map/registration_trace_2190.md) | Coherent generator-coordinate packets at physical Heisenberg stride: protected bin readout and exact wandering | proved |
+| [BGS-TRACE-2189](mathematics/fixed-map/registration_trace_2189.md) | Folded spectral discrepancy, near-maximal global stride registers and exact deterministic subcapacity | proved |
+| [BGS-TRACE-2188](mathematics/fixed-map/registration_trace_2188.md) | All-beta fused-charge screening: uniform many-point density, sharp overcrowding, flat Jacobi conditioning and empty halo | proved |
+| [BGS-TRACE-2187](mathematics/fixed-map/registration_trace_2187.md) | Two-observer self-copy rigidity for the actual semiclassical density and surface area limit | proved |
+| [BGS-TRACE-2186](mathematics/fixed-map/registration_trace_2186.md) | One ordinal orbit coloring gives exponentially sparse negative interference at every subexponential order | proved |
+| [BGS-TRACE-2185](mathematics/fixed-map/registration_trace_2185.md) | Sharp itinerary resolution for the true once-counted hard-matched W6 sector | proved |
 | [BGS-TRACE-2184](mathematics/fixed-map/registration_trace_2184.md) | Polynomial-clock joint spectral torus equidistribution and exact simultaneous wandering | proved |
 | [BGS-TRACE-2183](mathematics/fixed-map/registration_trace_2183.md) | Two-sided arbitrary-clock cancellation action with moving physical threshold | proved |
 | [BGS-TRACE-2182](mathematics/fixed-map/registration_trace_2182.md) | Sharp quenched resolution of one deterministic spectrum and trace-length cost of beating it | proved |
@@ -136,14 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2179](mathematics/fixed-map/registration_trace_2179.md) | Full signed W6 interference: sharp classical memory threshold and macroscopic negative index | proved |
 | [BGS-TRACE-2178](mathematics/fixed-map/registration_trace_2178.md) | All-odd true complete arithmetic-radical deletion preserves signed multiplicity variation and rare turning signs | proved |
 | [BGS-TRACE-2177](mathematics/fixed-map/registration_trace_2177.md) | One actual twist ordinary joint Haar spectrum with locked determinants and absolute-origin microscopic statistics | proved |
-| [BGS-TRACE-2176](mathematics/fixed-map/registration_trace_2176.md) | True signed thermal displacement freezing and exact decoded matching against arbitrary displacement tests | proved |
-| [BGS-TRACE-2175](mathematics/fixed-map/registration_trace_2175.md) | Arbitrary-clock cone-relative native signed variation and collective high-order cancellation in short physical clock blocks | proved |
-| [BGS-TRACE-2174](mathematics/fixed-map/registration_trace_2174.md) | Exact native signed Airy turning edge, full multiplicity phase diagram and opposite sign fluctuations | proved |
-| [BGS-TRACE-2173](mathematics/fixed-map/registration_trace_2173.md) | Exact actual zero-twist charge wandering codes and spectral-band time-frequency tensor towers | proved |
-| [BGS-TRACE-2172](mathematics/fixed-map/registration_trace_2172.md) | Actual zero-twist arbitrarily-late charge occupancy and non-resetting hidden-clock conditional entropy | proved |
-| [BGS-TRACE-2171](mathematics/fixed-map/registration_trace_2171.md) | One shared compatible twist and independent complete projective CUE tower, inherited power laws and extreme multiplet shapes | proved |
-| [BGS-TRACE-2170](mathematics/fixed-map/registration_trace_2170.md) | General hyperbolic toral cold excursion pressure and transverse response | proved |
-| [BGS-TRACE-2169](mathematics/fixed-map/registration_trace_2169.md) | True multiclock signed Laguerre coefficient and complete sign-tagged variation product law | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
