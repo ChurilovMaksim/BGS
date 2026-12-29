@@ -1,0 +1,62 @@
+\subsection{One extremal Heisenberg band determines the full microscopic crystal}
+For any circular spectrum $\theta_b\in\mathbb R/\mathbb Z$, with multiplicities allowed, put \[g_m=N^{-1}\sum_b e^{2\pi i m\theta_b},\qquad D_N=\sum_{0<|m|<N}(1-|m|/N)|g_m|^2.\] The sole randomness in the unfolded process is the uniform common spatial origin. Use the actual sampled band $V_N^{(k)}$ with weight $16(1-4|x-k-1/2|)_+^2$ and the threshold $d_k$ from the preceding sharp nonlinear frontier.
+
+\paragraph{Single-band inverse theorem.}
+Fix $k\ge1$. Suppose $D_N\to d$, $0<d\le d_k$, and $V_N^{(k)}\to16\sin^2((2k+1)\arcsin\sqrt d)$. Write $\phi=\arccos(2d-1)$, $a=\phi/\pi$. Then the complete common-origin eigenphase process converges in law in the vague topology to a uniform translate of
+\[
+                      2\mathbb Z\ \cup\ (a+2\mathbb Z).
+\]
+In particular this is not Sine$_2$. Including the diagonals, the complete Fourier and spatial pair measures converge vaguely:
+\begin{align*}
+ \nu_N&=\sum_{m\in\mathbb Z}|g_m|^2\delta_{m/N}
+     \ \longrightarrow\ \sum_{j\in\mathbb Z}\frac{1+\cos(j\phi)}2\delta_{j/2},\\
+ \sigma_N&=N^{-1}\sum_{b,c}\sum_{v\in\mathbb Z}\delta_{N(\theta_b-\theta_c+v)}
+     \ \longrightarrow\ \sum_{v\in\mathbb Z}
+       \big(\delta_{2v}+\tfrac12\delta_{2v+a}+\tfrac12\delta_{2v-a}\big).
+\end{align*}
+This determines all fixed Heisenberg bands, including the integer and half-integer limiting frequency \emph{cells}, not necessarily a single exact Fourier sample inside such an atom. For $k=1$ the minimal $d=\sin^2(\arcsin(1/\sqrt6)/3)$ compatible with $V_N\to8/3$ forces this unique crystal. The preceding comparison attaining the bound preserves the full prescribed native logarithmic trace prefix and determinant on $41$-power dimensions. No saturation or actual limit is asserted for the fixed nonlinear map.
+
+\paragraph{A general two-measurement version.}
+Put $l=\lfloor N/2\rfloor$, $J=[0,l)$ in integer dates, $v_s=N^{-1/2}(e^{2\pi is\theta_b})_b$, $F(J)=\sum_{s\in J}v_sv_s^*$, $B=F(J)-(l/N)I$. Let $U$ be conjugation by $\mathrm{diag}(e^{2\pi i\theta_b})$, $S=U^l$. With $D_N\to d$, the two conditions
+\[
+ N^{-1}\sum_{s\ne t\in J}|g_{s-t}|^2\to0,
+ \qquad N^{-1}\|(S+S^{-1}-(4d-2)I)B\|_{\mathrm{HS}}^2\to0
+\]
+already give all the preceding limits for each $0<d<1$ except possibly the discrete resonances $d=\cos^2(\pi/q)$, $q=3,4,\ldots$. No failure at a resonance is asserted. Integer cuts avoid all half-angle choices in odd dimension.
+
+\paragraph{Extremality forces both conditions.}
+In the notation of the nonlinear frontier, $t$ is the total within-half chronological energy divided by $N$; $\Lambda$ has weights $|B_{bc}|^2/N$ at $h=|1+e^{2\pi i l(\theta_b-\theta_c)}|^2$, $b\ne c$. Its mass $W$ lies between $(l/N)(1-l/N)$ and $1/4+t/2$, and $\int h\,d\Lambda=D_N+o(1)$, using the $O(\sqrt{D_N/N}+N^{-1})$ odd correction. The chain of upper bounds for $V_N^{(k)}/16$ ends with the maximum of
+\[
+ G_d(u)=(1/4+u/2)\Phi_k\!\left(d/(1/4+u/2)\right)-u .
+\]
+Here $\Phi_k$ is the initial strictly concave increasing branch of $4\sin^2((2k+1)\arcsin(\sqrt h/2))$ continued by its first maximum. For $0<d\le d_k$ the maximum is unique at zero: the derivative is strictly negative when $u>0$, since its argument is less than $4d\le4d_k$ and $\Phi_k-h\Phi'_k$ reaches $2$ only at the critical argument on this branch. This includes $d=d_k$. Along every convergent subsequence of $t,W,\Lambda$, the scalar equality gives $t\to0$ and $W\to1/4$. The limiting Jensen inequality for $\Lambda/W$ is an equality at mean $4d$ strictly before the first maximum. Its positive-slope supporting tangent touches the majorant only there. Hence $\Lambda\to\delta_{4d}/4$. Since $S+S^{-1}$ on entry $(b,c)$ multiplies by $h-2$, this proves the second diagnostic as well. Finally $d_k<\sin^2(\pi/[2(2k+1)])\le1/4$.
+
+\paragraph{A translation recurrence for all frequencies.}
+For all integral $z$ one has
+\[
+ \sum_m (1-|m-z|/N)_+|g_m|^2
+  =N^{-1}\langle F([0,N)),U^zF([0,N))\rangle_{\mathrm{HS}}\le 1+D_N.
+\]
+Thus $\nu_N$ has bounded mass on fixed-length intervals uniformly over their centers. Take any vague subsequential limit $\nu$. With $F=F(J)$, exactly
+\[
+ C_N(z):=N^{-1}\langle F,U^zF\rangle
+  =\sum_m(l/N-|m-z|/N)_+|g_m|^2
+  =(l/N)^2+N^{-1}\langle B,U^z B\rangle .
+\]
+At $z/N\to x$ this approaches $C(x)=(T*\nu)(x)$ for $T(x)=(1/2-|x|)_+$. The first diagnostic gives $C(0)=1/2$. As $\nu\ge\delta_0$, the open interval $(-1/2,1/2)$ has no mass other than the unit atom at zero. Put $c=4d-2$. The other diagnostic and bounded $\|B\|/\sqrt N$ imply, uniformly in $z$,
+\[
+ C_N(z+l)+C_N(z-l)-cC_N(z)=(2-c)(l/N)^2+o(1).
+\]
+Writing $L$ for translation by $1/2$, $(L+L^{-1}-c)C$ is constant. Differentiate twice distributionally. Since $T''=\delta_{-1/2}-2\delta_0+\delta_{1/2}$, $\omega=(L+L^{-1}-c)\nu$ satisfies $(L+L^{-1}-2)\omega=0$. Testing $L^j\omega$ at any fixed smooth compact test gives a bounded affine sequence on all $j\in\mathbb Z$. It is constant, and therefore
+\[
+                         (L-1)(L^2-cL+1)\nu=0.
+\]
+Its three roots are distinct: $1,e^{i\phi},e^{-i\phi}$.
+
+\paragraph{Positivity removes the open half-cells.}
+For any nonnegative smooth test compactly supported in $(0,1/2)$, its translates into $(j/2,(j+1)/2)$ have integrals $x_j=A+B'\cos(j\phi)+C'\sin(j\phi)\ge0$, with $x_{-1}=x_0=0$. In the single-band regime the recurrence gives $x_2=(c+1)x_1$, and $c+1=4d-1<0$. Thus both vanish and all $x_j=0$. For the wider diagnostic, if $\phi/(2\pi)$ is irrational the first-harmonic affine function is nonnegative on the whole circle by density. Its distinct zeros at $0,-\phi$ force it to be identically zero. If $\phi/(2\pi)=p/q$ is reduced, $0<p<q/2$, this affine function on the real plane is nonnegative on the regular $q$-gon. If nonzero it cannot vanish on two nonadjacent vertices, since a line containing both cannot support the polygon. These vertices are nonadjacent for $p\ge2$; $p=1$ is precisely the excluded resonance. In each permitted case $\nu$ is supported on the half-lattice. Its atomic weights $w_j$ obey the same recurrence, so by evenness $w_j=A+B'\cos(j\phi)$. Now $w_0=1$, and the full triangular $1+D_N$ gives $w_0+w_1=1+d$. As $\cos\phi=2d-1$, necessarily $A=B'=1/2$. This identifies every subsequential limit. Poisson summation on the finite periodic pair comb gives that $\sigma_N$ is the Fourier transform of $\nu_N$ in the $2\pi$ convention. The uniform translation bound controls Schwartz tails. Transforming the half-comb and its two modulations gives the displayed spatial limit; positivity gives vague convergence.
+
+\paragraph{The two-point support fixes the entire stationary law.}
+Stationarity gives exact unit intensity, and for compact nonnegative $f,b$ the expectation of the sum of $f(x)b(y-x)$ over distinct ordered point labels is $(\int f)\int b\,d(\sigma_N-\delta_0)$. Unit intensity gives tightness of the laws of locally finite counting measures. Counts in fixed windows have bounded second moments by the spatial limit and compact majorants, so intensity one passes to any weak limit. The nonnegative functional $\iint f(x)b(y-x)\,dX(x)dX(y)-\int f(x)b(0)\,dX(x)$ is continuous for continuous compact tests. Truncation and the lower semicontinuity inequality show, by a countable cover, that every configuration of the limit almost surely has no distinct-pair difference outside $2\mathbb Z\cup(\pm a+2\mathbb Z)$. Taking $b$ positive at zero and supported inside the open forbidden gap of the limiting factorial measure also excludes multiplicities. Higher-moment uniform integrability is not used.
+
+With any point as origin the residues mod $2$ now belong to $0,+a,-a$. The latter two cannot both occur, as $2a$ modulo $2$ is not $0,+a,-a$ for $0<a<1$, $a\ne2/3$. The omitted $2/3$ corresponds to an excluded resonance. Thus every configuration is contained in at most two such cosets. Every cell $[2j,2j+2)$ contains at most two points, and by unit intensity its expected count is exactly two; almost surely all cells have both possible sites. The configuration is the claimed crystal up to translation, and the two orientations differ only by a translation. The only stationary probability on this single circle orbit is uniform translation. This identifies the full weak law. Earlier two-site crystal comparisons in the cubic-phase ambiguity and odd peak-inverse constructions establish examples or mixtures, not this arbitrary-spectrum converse at the scalar boundary.

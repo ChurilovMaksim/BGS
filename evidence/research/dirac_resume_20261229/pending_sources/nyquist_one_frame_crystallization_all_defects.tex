@@ -1,0 +1,44 @@
+\subsection{One self-consistent half-frame residual characterizes complete pair crystallization}
+Use the chronological half-frame $F=F([0,l))$, $l=\lfloor N/2\rfloor$, $B=F-(l/N)I$, half-shift $S$, critical defect $D_N$ and complete measures $\nu_N,\sigma_N$ of the preceding crystal theorem. For any circular spectra with $D_N\to d$, $0<d<1$, measure just
+\[
+ E_N=N^{-1}\|(S+S^{-1}-(4D_N-2)I)B\|_{\mathrm{HS}}^2 .
+\]
+Then the following are equivalent: $E_N\to0$; the complete Fourier measure tends vaguely to the crystalline measure in the preceding theorem; and the complete pair measure including the diagonal tends vaguely to its spatial crystalline measure. Each implies convergence of the entire common-origin unfolded point process to a uniform translate of $2\mathbb Z\cup(a+2\mathbb Z)$ for $a=\arccos(2d-1)/\pi$. This holds for \emph{all} $0<d<1$, including every previous resonance. A second within-half assumption is redundant. Weak point-process convergence alone is not declared equivalent to uncensored pair convergence. This one-frame equivalence does not assert that the residual vanishes for the literal fixed map.
+
+\paragraph{Self-consistency and the positive spatial cost.}
+Set $c=4d-2$. In the preceding positive half-frame notation, $W=\|B\|_{\mathrm{HS}}^2/N\le1/4+D_N/2$ and $\int h\,d\Lambda=D_N+o(1)$, with the established $O(\sqrt{D_N/N}+N^{-1})$ odd error. Replacing $4D_N-2$ by $c$ costs $o(1)$ in normalized residual norm. If $E_N\to0$, then
+\[
+ \left|\int(h-4d)\,d\Lambda\right|
+ \le\sqrt W\left(\int (h-4d)^2\,d\Lambda\right)^{1/2}=o(1).
+\]
+Since $d>0$, $W\to1/4$, and $C_N(0)=\|F\|_{\mathrm{HS}}^2/N=(l/N)^2+W\to1/2$. The full-window frame bounds the masses of $\nu_N$ on every fixed-length interval uniformly over all translations. Each vague subsequential $\nu$ consequently has atom exactly one at zero and no further mass in $(-1/2,1/2)$: its convolution at zero with $(1/2-|x|)_+$ equals $1/2$. Poisson summation identifies its Fourier transform with the spatial limit $\sigma$.
+
+On bounded unfolded differences $x=N(\theta_b-\theta_c+v)$ the exact residual cost per off-diagonal ordered pair, using the common normalization $1/N$ from averaging labels, is
+\[
+ H_N(x)=\left|N^{-1}\sum_{s=0}^{l-1}e^{2\pi i s x/N}\right|^2
+ (2\cos(2\pi l x/N)-c)^2
+ \ \longrightarrow\
+ H(x)=\left|\int_0^{1/2}e^{2\pi iux}\,du\right|^2(2\cos(\pi x)-c)^2 .
+\]
+The convergence is uniform on compact sets by Riemann sums. In a bounded interval each ordered pair has at most one translate for large $N$; self-label translates other than zero cannot enter. Since $d<1$, $H(0)>0$. Its zero set is the nonzero even integers and $\pm a+2\mathbb Z$. Positivity of the residual excludes factorial pairs on all compact subsets of the complement in the limit, including a fixed neighborhood of zero. Coincident labels would have been seen by this test.
+
+\paragraph{No rare-pair escape.}
+The stationary unfolded processes $X_N$ have unit intensity. Split any given bounded window into $M$ cells shorter than a fixed $r>0$ for which $H$ is bounded below on $[-r,r]$. Write $Q=\sum n_i$ for their occupations. Then $Q^2\le M\sum n_i(n_i-1)+MQ$, and the expectation of the sum of distinct in-cell pairs tends to zero by stationarity and the forbidden close-pair count. On $Q>2M$, $Q^2\le2M\sum n_i(n_i-1)$. Local squared counts are therefore uniformly integrable along the sequence, including any finite initial segment separately. Intensity gives tightness. Every weak subsequential limit $X$ is stationary, simple, intensity one and has the complete pair measure $\sigma$, by the just-proved local uniform integrability and vague continuity of compact pair tests. Almost surely all pair differences belong to $2\mathbb Z\cup(\pm a+2\mathbb Z)$. With any point as origin and $a\ne2/3$, residues $+a$ and $-a$ cannot coexist in $0<a<1$. Every pattern lies in at most two such cosets; the count on each period-two cell is at most two and has expectation two. Both cosets are full and stationarity gives the claimed uniformly translated crystal, with both its pair measures.
+
+\paragraph{The exceptional geometry $a=2/3$.}
+Now $d=1/4$ and each nonempty configuration lies in a translate of $(2/3)\mathbb Z$. Write $\sigma=\sum_j A_j\delta_{2j/3}$, $A_0=1$. Its inverse Fourier transform $\nu$ is a positive $3/2$-periodic measure, and on the frequency torus
+\[
+ A_j=\frac23\int_{[-3/4,3/4)}e^{2\pi i(2j/3)x}\,d\nu(x).
+\]
+By evenness the sign convention does not affect the coefficients. Total mass per period is $3/2$. Beyond the unit atom at zero the remaining mass $1/2$ lies on $1/2\le|x|\le3/4$. The cosine at $j=1$ there is at most $-1/2$, and reaches this value only at $\pm1/2$. Thus $A_1\le(2/3)(1-1/4)=1/2$.
+
+Conversely, $A_1$ is the intensity of $X\cap(X+2/3)$ by stationarity and simplicity, or by shrinking compact tests about $2/3$. The union lies in one translate of $(2/3)\mathbb Z$ and has at most three points in any half-open interval of length two. Inclusion--exclusion forces $A_1\ge2-3/2=1/2$. Equality leaves all the remaining Fourier mass at $\pm1/2$, each with weight $1/4$. In particular $A_3=1$, so $X\cap(X+2)$ has full intensity and $X=X+2$ almost surely. The union with $X+2/3$ has maximum intensity $3/2$, so every period-two cell is full in that union. Periodicity of $X$ forces at least two of the three sites per period to be occupied in $X$; its unit intensity forces exactly two almost surely. Every pair of sites out of the three is a translate of the same pattern. This gives both measures and the full process at this last resonance as well. All subsequential limits are identified.
+
+\paragraph{Necessity and a countercontrol.}
+If the crystalline $\nu$ is given, put $P_{j,N}=C_N(jl)-(l/N)^2=N^{-1}\langle B,S^jB\rangle$ and $c_N=4D_N-2$. Exactly,
+\[
+ E_N=2P_{2,N}-4c_NP_{1,N}+(2+c_N^2)P_{0,N}.
+\]
+Each $P_{j,N}\to w_j/2-1/4=\cos(j\phi)/4$ for $j=0,1,2$ since the triangular test centered at $j/2$ meets that one atom with height $1/2$, where $\phi=\arccos(2d-1)$. With $c=2\cos\phi$ the expression gives zero. If instead the crystalline $\sigma$ is given, bounded $D_N$ gives the same uniform translation bound on $\nu_N$. Every vague $\nu$ subsequential limit is tempered with transform $\sigma$ by the uniformly bounded Schwartz tails, hence is the unique crystalline frequency measure. This proves equivalence.
+
+Self-consistency cannot be omitted when prescribing the phase externally. For $4\mid N$, use four unfolded labels $0,2/3,4/3,2$ per period of length $4$. For all non-even pair separations the twice-cosine factor is $-1$; at nonzero even separation modulo $N$ the length-$N/2$ Dirichlet sum vanishes. The residual with externally prescribed $c=-1$ is identically zero but this pattern has period four, not two. Its only possible low resonances are $N/4,N/2,3N/4$, with squared normalized amplitudes $3/16,1/16,0$. Thus $D_N=11/32\ne1/4$ and the example does not satisfy the theorem's measured criterion.
