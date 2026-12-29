@@ -1,0 +1,61 @@
+\subsection{Sharp Nyquist folding of the complete unmarked canonical trace}
+Let $g_m=N^{-1}\operatorname{Tr}U^m$ for the native fixed unitary, or any $N$-point spectrum, with multiplicities allowed. Put
+\[
+ D_N=\sum_{0<|m|<N}(1-|m|/N)|g_m|^2,\qquad
+ w_k(t)=16(1-4|t-k-1/2|)_+^2,\quad
+ V_N^{(k)}=\sum_{m\ge1}w_k(m/N)|g_m|^2 .
+\]
+For every $N\ge2$ and integer $k\ge0$,
+\begin{equation*}
+ \sum_{r=1}^{N-1}\min(r/N,1-r/N)|g_{kN+r}|^2
+       \le \tfrac12(2k+1)^2D_N,
+ \qquad V_N^{(k)}\le16(2k+1)^2D_N .
+\end{equation*}
+In particular the complete original $V_N=V_N^{(1)}$ obeys $V_N\le144D_N$, so the plateau $8/3$ would require $\liminf D_N\ge1/54$. All displayed constants are optimal, simultaneously on one sequence of simple completions of the exact native short traces. This does not evaluate the actual $D_N$.
+
+\paragraph{Exact calendar.}
+In turns write $v_h=N^{-1/2}(e^{2\pi i h\theta_a})_a$, $P_h=v_hv_h^*$, $F(A)=\sum_{h\in A}P_h$, and $F_s=F([s,s+N))$, with integer dates. For every $N$-element set $W$,
+\[
+  \|F(W)-I\|_F^2=\sum_{h\ne j\in W}|g_{h-j}|^2;
+  \qquad \|F_s-I\|_F^2=ND_N .
+\]
+Indeed $\operatorname{Tr}F(W)=N$ and the squared Frobenius norm is its second trace minus $N$. Put $l=\lfloor N/2\rfloor$, $J=[0,l)$ and $I_1=[l,N)$. A half-open interval $B=[a,a+b)$ satisfies
+\[
+  F(B+N)-F(B)=F_{a+b}-F_a .
+\]
+Consequently $W=J\cup(kN+I_1)$ has defect norm at most $(2k+1)\sqrt{ND_N}$ by telescoping $k$ such shifts. Both orientations of its cross pairs contribute
+$2\sum_{r=1}^{N-1}\min(r,N-r)|g_{kN+r}|^2$: the number of $j\in J$ with $j+r\in I_1$ is $\min(r,N-r,l,N-l)=\min(r,N-r)$, in both parities. The other terms are positive. Finally $16(1-4|s-1/2|)_+^2\le32\min(s,1-s)$ on $[0,1]$.
+
+\paragraph{Sharpness, with protected short data.}
+For odd $N$, $p=(N-1)/2$, $u=p/N$, and $a=1/\log N$, use the simple phases in radians
+\[
+  x_j=2\pi j/N+(a/N)\cos(2\pi pj/N).
+\]
+At $m=kN+r$, $1\le r<N$, the degree-zero contribution to $g_m$ vanishes; its first-order coefficient in $a$ is $i(m/N)/2$ exactly for $r=p,N-p$. Over all these $r$ the higher-degree remainder has Euclidean norm $O_k(a^2)$. In fact the degree-$h$ part is the normalized discrete Fourier transform of the $h$th power of the bounded cosine, multiplied rowwise by $(iam/N)^h/h!$; Parseval bounds the unweighted transform's Euclidean norm by one. Thus
+\[
+ D_N=\tfrac12 u(1-u)a^2+O(a^3),\qquad
+ V_N^{(k)}=(8(k+1/2)^2+o_k(1))a^2 .
+\]
+The left triangle sum is $((k+1/2)^2/4+o_k(1))a^2$. Both asserted constants follow since $D_N\sim a^2/8$.
+
+On $N=41^n$, fix any complete certified prefix $1\le j\le J_0=O(\log N)$ with $|g_j^{\rm native}|\le C N^{-\beta}$ for fixed $0<\beta\le1/2$ (FM-007 or TRACE-651). Take $r_0=41^{\lfloor(1-\beta/2)n\rfloor}$ and put the equally spaced reservoir labels back on their $r_0$-clock while keeping the rest of the cosine perturbation. Rotate everything by at most $\pi/N$ to match the determinant. Each low normalized trace has modulus $O(aJ_0/N)$, by the pointwise displacement from the rotated lattice. The required correction of the reservoir moments, after compensating the common rotation, has coordinates $z_j=O(N^{-\beta/2}+aJ_0/r_0)$.
+
+For explicit fitting, set $y_b=2\pi b/r_0$, $v(y)=(y,(\cos(jy)/j,\sin(jy)/j)_{j\le J_0})$, $q=v'$, and perturb $y_b$ by $c\cdot q(y_b)$. At $c=0$ the derivative of the empirical change in $v$ is $\operatorname{diag}(1,1/2,\ldots,1/2)$, because $2J_0<r_0$. On a ball of radius $s$ it changes by $O(J_0^{5/2}s)$ by the bounds on $q,q'$. The target $(0,(\Re z_j/j,\Im z_j/j)_j)$ has norm $O(\max_j|z_j|)$ by square summability of $1/j$. Applying the inverse derivative and contraction on a ball of four times the target norm gives an exact solution of the same order. The first coordinate preserves the determinant; the displacement derivative is $O(J_0^{3/2}\|c\|)=o(1)$, so reservoir spacing is $\ge c_0/r_0$. After deleting any reservoir column, the independently shifted moments and determinant still have full derivative row rank, because a trigonometric polynomial of degree $J_0$ has at most $2J_0$ distinct zeros unless it is zero. Each reservoir angle is a submersion on this moment level set; hence an arbitrarily small variation there avoids all finitely many coincidences with the bulk. Use the actual eigenbasis with the selected simple eigenvalues.
+
+For any $r_0$ points separated by $c_0/N$ the sum of the squared $N$-normalized traces of those points on a block of $O_k(N)$ frequencies is $O_k(r_0/N)$. Shift the block to zero by unit factors at each point. Dualize the inequality $\sum_b|P(y_b)|^2\le C_kN\|P\|_2^2$: integrate on disjoint $c'/N$ arcs, bounding each point value squared by its interval average plus $2\int|P'||P|$, then apply Parseval to $P'$. Both the old cosine reservoir and the fitted one have the required separation. Thus the modification changes every relevant weighted Euclidean norm by $O_k(\sqrt{r_0/N})=o(a)$. Rotation leaves energies unchanged. This proves sharpness with the exact native data, without altering the literal map.
+
+\paragraph{One-reading rigidity at the critical floor.}
+On any subsequence the following are equivalent: $D_N\to0$; the one native pulse reading $Z_N(1)$ of TRACE-2241 converges to a standard real normal; the literal ordered unfolded pair measure converges vaguely to the integer comb, diagonal included; the full common pulse converges on compact intervals in every little H\"older exponent below $1/2$ to the path $kW(1)+W(s)$ at $k+s$, $0\le s\le1$, using one standard Brownian motion on $[0,1]$. This is a characterization of the lattice at the extremal floor, not the Sine$_2$ alternative.
+
+Indeed $Z_N(1)=q_{F_0/\sqrt N}(X)$ has comparator variance $1+D_N$. Tightness forces bounded Frobenius norm by the second and fourth moment replacement and Paley--Zygmund; squared readings are then uniformly integrable. A standard normal limit forces $D_N\to0$. For the forward law, choose a unitary polar completion of $V=(v_0,\ldots,v_{N-1})=\sqrt{F_0}Q$. For $A\subset[0,N)$ set $P(A)=Q\operatorname{diag}(1_A)Q^*$. Writing $E=\sqrt{F_0}-I$, one has $\|E\|_F,\|E\|_4^2\le\sqrt{ND_N}$ from $|\sqrt x-1|,(\sqrt x-1)^2\le |x-1|$. Therefore
+\[
+  \|F(A)-P(A)\|_F
+      \le 2\|E\|_F+\|E\|_4^2\le3\sqrt{ND_N}.
+\]
+At $k+s$ the actual normalized cumulative frame differs from
+$(kI+P([0,\lfloor Ns\rfloor)))/\sqrt N$, with the same fractional-cell interpolation, by $O_k(\sqrt{D_N})$ in Frobenius norm. This follows by the interval telescoping and $k$ complete frames. In Gaussian coordinates in the $Q$ basis these nested projections are partial sums of independent centered unit exponentials; their finite-dimensional limits are jointly $W(s)$ and $W(1)$. TRACE-2241's uniform whole-diagonal moment replacement transfers the small $L^2$ difference and the determining Gaussian limits to the genuine pulse. Its tightness criterion applies: in the $2N$ half-unit unfolded bins of counts $n_j$, two distinct labels in one bin have squared frame overlap $\ge4/\pi^2$. Thus $\sum n_j(n_j-1)\le(\pi^2/4)ND_N$, and pairs at distance $\le1$ are bounded by $C\sum n_j^2$ using bounded bin offsets and Cauchy. The converse follows by evaluating the path at time one.
+
+For the measure assertion, the squared overlap is
+$k_N(x)^2=[\sin(\pi x)/(N\sin(\pi x/N))]^2$. At consecutive unfolded spacings $0\le s\le1$ this is at least $(2/\pi)^2(1-s)^2$. Hence the mean absolute deviation of the gaps from one is $O(\sqrt{D_N})$ by conservation of their sum, so each fixed list of successive spacings about a uniform label tends in probability to ones. The spatial origin is also valid: the preceding gap's length-biased law is within half that mean absolute deviation in total variation of the uniform label, and the relative uniform point in that gap tends to a uniform point in $[0,1]$. For pair expectations there is no lost rare mass: $\sum n_j^2{\bf1}_{n_j\ge2}\le 2\sum n_j(n_j-1)\le CND_N$. On a fixed radius $R$, pairs touching such bins have normalized number $O_R(\sqrt{D_N(1+D_N)})$ by shifted-bin Cauchy. Other points have bounded occupancy in a fixed window; thus the local Palm convergence passes to its pair expectations. Conversely under pair convergence to the comb, compact majorization gives uniformly bounded close count divided by $N$; all unit displacement shells then have uniformly bounded mass by shifted-bin Cauchy. In the centered principal cell $k_N^2\le C(1+|x|)^{-2}$ and it converges locally uniformly to $\operatorname{sinc}^2(\pi x)$, with $\operatorname{sinc}(y)=\sin(y)/y$. Its integral over that cell is $1+D_N$, which tends by the shell bound to its comb value one.
+
+For comparison only, exact finite CUE has $\mathbb E D_N=(1-N^{-2})/3$ by its usual trace second moments. The additive-scale Abel comparison of TRACE-1846 and full radial deficit control of TRACE-1138 do not give this sharp critical folding. No estimate here forces the literal map to saturate the critical floor, nor does the protected short prefix determine its canonical plateau.
