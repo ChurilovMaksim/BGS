@@ -1,5 +1,7 @@
 # BGS research brief
 
+29 December resumed: Actual long chronological quantum aperture nuclear decay and open-operator escape; Exact actual order-one signed phase-bin Gram of doubled-log native physical insertions; Exact rational-character Casimir shells and signed cumulative rectangular criterion; Actual pressure-controlled averaged two-variable complex angular extension of the physical determinant ratio. The actual full fixed-pin BGS law remains open.
+
 29 December resumed: Bounded true critical chronological quantum aperture trace norm via analytic mixed-endpoint transport; Exact balanced rational-character representation of the global lower secular channel and sharp Haar L2 scales; Exact native Schur Cauchy Blaschke determinantal partition process and Bernoulli pressure-prefix block. The actual full fixed-pin BGS law remains open.
 
 29 December resumed: Exact native critical fixed-point run Poisson retention and lattice-sensitive signed Gram normalization; True chronological quantum aperture norm bound and critical classical mark obstruction; Exact nonnative determinant completion obstruction preserving protected physical insertion families; Exact global anti-reciprocal secular polynomial and directional Gram deficit with universal conditioning obstruction. The actual full fixed-pin BGS law remains open.

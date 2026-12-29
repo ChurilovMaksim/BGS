@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2246 registered claims; latest TRACE: BGS-TRACE-2309.**
-Proved at stated scope: 2175; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2250 registered claims; latest TRACE: BGS-TRACE-2313.**
+Proved at stated scope: 2179; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,10 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2313](mathematics/fixed-map/registration_trace_2313.md) | Actual pressure-controlled averaged two-variable complex angular extension of the physical determinant ratio | proved |
+| [BGS-TRACE-2312](mathematics/fixed-map/registration_trace_2312.md) | Exact rational-character Casimir shells and signed cumulative rectangular criterion | proved |
+| [BGS-TRACE-2311](mathematics/fixed-map/registration_trace_2311.md) | Exact actual order-one signed phase-bin Gram of doubled-log native physical insertions | proved |
+| [BGS-TRACE-2310](mathematics/fixed-map/registration_trace_2310.md) | Actual long chronological quantum aperture nuclear decay and open-operator escape | proved |
 | [BGS-TRACE-2309](mathematics/fixed-map/registration_trace_2309.md) | Exact native Schur Cauchy Blaschke determinantal partition process and Bernoulli pressure-prefix block | proved |
 | [BGS-TRACE-2308](mathematics/fixed-map/registration_trace_2308.md) | Exact balanced rational-character representation of the global lower secular channel and sharp Haar L2 scales | proved |
 | [BGS-TRACE-2307](mathematics/fixed-map/registration_trace_2307.md) | Bounded true critical chronological quantum aperture trace norm via analytic mixed-endpoint transport | proved |
@@ -140,10 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2300](mathematics/fixed-map/registration_trace_2300.md) | Protected p/q balanced native insertion directly yields negative polynomial sectors at the same clock | proved |
 | [BGS-TRACE-2299](mathematics/fixed-map/registration_trace_2299.md) | Actual same-source internal cross-bin compensation for every fixed insertion multiplicity | proved |
 | [BGS-TRACE-2298](mathematics/fixed-map/registration_trace_2298.md) | Mandatory arbitrary fixed-polynomial signed compensation from actual multiple fixed-point insertions | proved |
-| [BGS-TRACE-2297](mathematics/fixed-map/registration_trace_2297.md) | Actual critical logarithmic one-copy fixed-point insertion gives a coherent adjacent-clock sector | proved |
-| [BGS-TRACE-2296](mathematics/fixed-map/registration_trace_2296.md) | Effective native arithmetic floors remain compatible with exponentially small nonnative canonical bands | proved |
-| [BGS-TRACE-2295](mathematics/fixed-map/registration_trace_2295.md) | Complete angular carrier recurrence of the actual adjoint under critical small unit void | proved |
-| [BGS-TRACE-2294](mathematics/fixed-map/registration_trace_2294.md) | Actual signed full cardinality Poisson profile and explicit negative adjacent count-channel contribution | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

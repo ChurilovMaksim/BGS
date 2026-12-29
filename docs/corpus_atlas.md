@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3049 maintained proof notes; 10 topic views; 2246 core claim IDs.**
+**3058 maintained proof notes; 10 topic views; 2250 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2175 |
+| proved | 2179 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2847 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2856 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -837,6 +837,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact actual discriminant as rank-one exterior logarithmic energy, and full Krylov/Clark transfer](../mathematics/fixed-map/native_discriminant_clark_krylov_log_energy.md) | `BGS-TRACE-1563` (proved); `BGS-TRACE-1564` (proved) |
 | [Exact noncancellation of the native disjoint-position sector](../mathematics/fixed-map/native_disjoint_position_nonzero.md) | `BGS-TRACE-985` (proved) |
 | [Displacement caustics and sharp classical Schatten threshold for the literal zero-innovation mark](../mathematics/fixed-map/native_displacement_caustics_sharp_classical_schatten_threshold.md) | `BGS-TRACE-1343` (proved) |
+| [Order-one native bin-resolved signed compensation at the doubled logarithmic insertion duration](../mathematics/fixed-map/native_double_log_insertion_order_one_bin_gram.md) | Consult proof and full ledger |
 | [Drifting-offset product mass and arbitrary-shift native two-hop constraints](../mathematics/fixed-map/native_drifting_clock_joinings_and_twohop_constraints.md) | `BGS-TRACE-1075` (proved) |
 | [Native dual-Bloch unitary holonomies and exact cross-spectral densities: joint multiplicity N²](../mathematics/fixed-map/native_dual_bloch_holonomy_cross_spectral_multiplicity.md) | `BGS-TRACE-1253` (proved) |
 | [A dynamical transport gap for the original long-time Hamiltonian echo](../mathematics/fixed-map/native_dynamical_joining_transport_gap.md) | `BGS-TRACE-1070` (proved) |
@@ -1167,10 +1168,12 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The sharp physical logarithmic cost of a positive Heisenberg band when the unit void vanishes](../mathematics/fixed-map/native_logarithmic_discriminant_cost_of_vanishing_unit_void.md) | Consult proof and full ledger |
 | [Inverse-logarithmic native Weyl escape and Hamiltonian commutant coercivity](../mathematics/fixed-map/native_logarithmic_hamiltonian_commutant_gap.md) | `BGS-TRACE-1108` (proved) |
 | [Native logarithmic joint-return budget and a sharp nonnative logical obstruction](../mathematics/fixed-map/native_logarithmic_joint_return_budget_and_comparator.md) | `BGS-TRACE-1560` (proved); `BGS-TRACE-1561` (proved) |
+| [Actual single-fixed-point quantum chronology: double- and triple-logarithmic nuclear decay and arbitrary polynomial suppression](../mathematics/fixed-map/native_long_chronological_quantum_aperture_nuclear_decay.md) | Consult proof and full ledger |
 | [Floquet-compatible whole-bundle sections, simultaneous ultra-narrow covariant windows and weak native curvature](../mathematics/fixed-map/native_long_leaf_floquet_compatibility_and_covariant_spectral_windows.md) | Consult proof and full ledger |
 | [Complete once-counted cancellation of growing long oriented segment rewirings](../mathematics/fixed-map/native_long_oriented_segment_rewiring_signed_cancellation.md) | `BGS-TRACE-1353` (proved) |
 | [Deterministic low-support deletion and near-terminal Schur reveal localization](../mathematics/fixed-map/native_low_support_deterministic_deletion_near_terminal_Schur_localization.md) | `BGS-TRACE-1378` (proved) |
 | [Native low-total tensor aperture has logarithmically long non-invariant survival](../mathematics/fixed-map/native_low_total_tensor_logarithmic_singular_obstruction.md) | `BGS-TRACE-1259` (proved) |
+| [Signed cumulative rectangle criterion at the native lower character channel](../mathematics/fixed-map/native_lower_character_signed_cumulative_rectangle_criterion.md) | Consult proof and full ledger |
 | [The actual lower secular channel is an exact sum of irreducible mixed-hook characters; its natural CUE Hilbert–Schmidt scale is N^(3/2)](../mathematics/fixed-map/native_lower_secular_channel_exact_rational_characters_and_cue_hs_scale.md) | Consult proof and full ledger |
 | [Native macro compression: bilinear finite type four and protected-rail cubic contact](../mathematics/fixed-map/native_macro_bilinear_type_four_and_rail_cubic_contact.md) | `BGS-TRACE-1149` (proved) |
 | [The coherent magnetic factor: strict literal decay and a uniform nonperturbative mesoscopic band](../mathematics/fixed-map/native_magnetic_scalar_strict_mesoscopic_decay.md) | `BGS-TRACE-1610` (proved) |
@@ -1324,6 +1327,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Forced compensation of positive two-single prefix sectors and exact distinct-eigenlabel seam identity](../mathematics/fixed-map/native_prefix_forced_compensation_and_spectral_seam.md) | `BGS-TRACE-1225` (proved) |
 | [Unconditional microscopic anti-crowding for the true prepared open spectrum](../mathematics/fixed-map/native_prepared_open_resonance_all_moment_anticrowding.md) | `BGS-TRACE-2038` (proved) |
 | [The true open compression carries the entire anomalous pair energy: fixed apertures and Poisson depth doubling](../mathematics/fixed-map/native_prepared_opening_energy_calibration.md) | `BGS-TRACE-2031` (proved) |
+| [Averaged angular extension of the actual centered determinant ratio from the native pressure cap](../mathematics/fixed-map/native_pressure_cap_averaged_angular_ratio_extension.md) | Consult proof and full ledger |
 | [An unconditional DPP law for genuine interior resonances at the native pressure radius](../mathematics/fixed-map/native_pressure_disk_open_resonance_universality.md) | `BGS-TRACE-2042` (proved) |
 | [Pressure-normalized half-clock seam and uniform prefix operator convergence](../mathematics/fixed-map/native_pressure_normalized_half_seam_and_prefix_operator_convergence.md) | `BGS-TRACE-1226` (proved) |
 | [Native pressure-zero action dephasing and exponentially small signed half-period repeats](../mathematics/fixed-map/native_pressure_zero_action_dephasing_and_primitive_determinant.md) | `BGS-TRACE-1132` (proved) |
@@ -1377,6 +1381,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Near-full rank logarithmic hard-compression pseudospectrum and subextensive deletion obstruction](../mathematics/fixed-map/native_rank_time_hard_exterior_pseudospectrum.md) | `BGS-TRACE-1441` (proved) |
 | [Fixed-power anisotropic porosity on rate-separated and finite stopped strata](../mathematics/fixed-map/native_rate_separated_finite_stop_geometry_and_flat_anisotropic_fup.md) | `BGS-TRACE-1424` (proved) |
 | [Ratio-free unit raw coverage for all long-track relative cycle lengths](../mathematics/fixed-map/native_ratio_free_all_cycle_raw_coverage.md) | `BGS-TRACE-1505` (proved) |
+| [Exact Casimir shells for the full lower signed character channel and its reference diffusion scale](../mathematics/fixed-map/native_rational_character_casimir_shell_microscopic_heat_scale.md) | Consult proof and full ledger |
 | [Arbitrary rational-conductor shadow templates: signed full and dense-sector deletion](../mathematics/fixed-map/native_rational_conductor_shadow_signed_dense_sector.md) | `BGS-TRACE-1702` (proved) |
 | [Rational affine support of the native balanced joining: the two-copy algebraic-envelope dichotomy](../mathematics/fixed-map/native_rational_subtorus_envelope.md) | Consult proof and full ledger |
 | [Arithmetic of unmarked window counts on the literal tower: the unit void, the convex cone and all neighbor-rank lattices](../mathematics/fixed-map/native_rational_window_count_lattice_and_unit_void_lower_bound.md) | Consult proof and full ledger |
@@ -2792,6 +2797,10 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2307: Bounded true critical chronological quantum aperture trace norm via analytic mixed-endpoint transport](../mathematics/fixed-map/registration_trace_2307.md) | `BGS-TRACE-2307` (proved) |
 | [BGS-TRACE-2308: Exact balanced rational-character representation of the global lower secular channel and sharp Haar L2 scales](../mathematics/fixed-map/registration_trace_2308.md) | `BGS-TRACE-2308` (proved) |
 | [BGS-TRACE-2309: Exact native Schur Cauchy Blaschke determinantal partition process and Bernoulli pressure-prefix block](../mathematics/fixed-map/registration_trace_2309.md) | `BGS-TRACE-2309` (proved) |
+| [BGS-TRACE-2310: Actual long chronological quantum aperture nuclear decay and open-operator escape](../mathematics/fixed-map/registration_trace_2310.md) | `BGS-TRACE-2310` (proved) |
+| [BGS-TRACE-2311: Exact actual order-one signed phase-bin Gram of doubled-log native physical insertions](../mathematics/fixed-map/registration_trace_2311.md) | `BGS-TRACE-2311` (proved) |
+| [BGS-TRACE-2312: Exact rational-character Casimir shells and signed cumulative rectangular criterion](../mathematics/fixed-map/registration_trace_2312.md) | `BGS-TRACE-2312` (proved) |
+| [BGS-TRACE-2313: Actual pressure-controlled averaged two-variable complex angular extension of the physical determinant ratio](../mathematics/fixed-map/registration_trace_2313.md) | `BGS-TRACE-2313` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |
