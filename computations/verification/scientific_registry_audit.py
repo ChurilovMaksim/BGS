@@ -217,6 +217,8 @@ DIRAC_SEVENTH_TEX = "manuscript/unified_sections/dirac_parity_curvature_weyl_rad
 DIRAC_SEVENTH_RANGE = frozenset(range(2274, 2279))
 DIRAC_EIGHTH_TEX = "manuscript/unified_sections/dirac_quadratic_abel_void_path_parity_2279_2283.tex"
 DIRAC_EIGHTH_RANGE = frozenset(range(2279, 2284))
+VOID_PROFILE_TEX = "manuscript/unified_sections/grothendieck_void_profile_bragg_crossover_2284_2287.tex"
+VOID_PROFILE_RANGE = frozenset(range(2284,2288))
 
 
 def winding_w6_anchors(root: Path, previous: str = FRONTIER_TEX, chapter: str = WINDING_W6_TEX) -> set[int]:
@@ -261,6 +263,7 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
     dirac_fifth_numbers = None
     dirac_sixth_numbers = None
     dirac_seventh_numbers = None
+    void_profile_numbers = None
     dirac_eighth_numbers = None
     for cid, row in claims.items():
         if not cid.startswith("BGS-TRACE-") or row["state"] != "proved":
@@ -439,6 +442,12 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
                 chain = (FRONTIER_TEX,WINDING_W6_TEX,ITINERARY_W6_TEX,CURVATURE_W6_TEX,CHARGE_ENTROPY_TEX,CHARGE_ACTIVATION_TEX,SWITCHING_TEX,RARE_HISTORY_TEX,TURNING_PRESSURE_TEX,RECOVERED_STAGE11_TEX,HILBERT_RESUMED_TEX,HILBERT_THIRD_TEX,HILBERT_FOURTH_TEX,HILBERT_FIFTH_TEX,HILBERT_SIXTH_TEX,HILBERT_SEVENTH_TEX,HILBERT_EIGHTH_TEX,HILBERT_NINTH_TEX,DIRAC_RESUMED_TEX,DIRAC_SECOND_TEX,DIRAC_THIRD_TEX,DIRAC_FOURTH_TEX,DIRAC_FIFTH_TEX,DIRAC_SIXTH_TEX,DIRAC_SEVENTH_TEX,DIRAC_EIGHTH_TEX)
                 for previous,chapter in zip(chain,chain[1:]):dirac_eighth_numbers=winding_w6_anchors(ROOT,previous,chapter)
             if DIRAC_EIGHTH_TEX not in row['manuscript'] or i not in dirac_eighth_numbers:fail(f'{cid}: new Dirac eighth continuation lacks its own inline manuscript anchor')
+            continue
+        if i in VOID_PROFILE_RANGE:
+            if void_profile_numbers is None:
+                chain = (FRONTIER_TEX,WINDING_W6_TEX,ITINERARY_W6_TEX,CURVATURE_W6_TEX,CHARGE_ENTROPY_TEX,CHARGE_ACTIVATION_TEX,SWITCHING_TEX,RARE_HISTORY_TEX,TURNING_PRESSURE_TEX,RECOVERED_STAGE11_TEX,HILBERT_RESUMED_TEX,HILBERT_THIRD_TEX,HILBERT_FOURTH_TEX,HILBERT_FIFTH_TEX,HILBERT_SIXTH_TEX,HILBERT_SEVENTH_TEX,HILBERT_EIGHTH_TEX,HILBERT_NINTH_TEX,DIRAC_RESUMED_TEX,DIRAC_SECOND_TEX,DIRAC_THIRD_TEX,DIRAC_FOURTH_TEX,DIRAC_FIFTH_TEX,DIRAC_SIXTH_TEX,DIRAC_SEVENTH_TEX,DIRAC_EIGHTH_TEX,VOID_PROFILE_TEX)
+                for previous,chapter in zip(chain,chain[1:]):void_profile_numbers=winding_w6_anchors(ROOT,previous,chapter)
+            if VOID_PROFILE_TEX not in row['manuscript'] or i not in void_profile_numbers:fail(f'{cid}: new void/profile continuation lacks its own inline manuscript anchor')
             continue
         if i >= FRONTIER_START and (FRONTIER_TEX not in row["manuscript"] or i not in numbers):
             fail(f"{cid}: proved recent frontier claim lacks an inline manuscript anchor")

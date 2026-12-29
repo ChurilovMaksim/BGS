@@ -1438,3 +1438,7 @@ import Bgs.NativeParityAbelRankTailFinite
 import Bgs.W6RationalWindowCountLattice
 import Bgs.NativeFixedCouplingPathLengthFinite
 import Bgs.NativeGlobalParityBVRankSurgeryFinite
+import Bgs.IntegerBraggPredictorFinite
+import Bgs.GapProfileExtractionFinite
+import Bgs.GapDiscriminantBudgetFinite
+import Bgs.SecondClockCrossoverFinite
