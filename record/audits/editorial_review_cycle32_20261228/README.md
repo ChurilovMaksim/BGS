@@ -1,0 +1,5 @@
+# Editorial cycle 32 (28 December 2026)
+
+TRACE408 independent exact connected and whole-horizon replay through sixth order and new complete seventh-order bare-force connected table (5625 rows, 454 nonzero, maximal diameter ten) and directed physical pressure interval. All fixed-order analytic inputs retained. No eigenphase law, growing-order estimate or full BGS. TRACE1841–1844 independent proof review of finite radial and static incidence transfer, sparse-weight UI and recentered sources, and dyadic prefix/logdet; 10097 exact controls. Actual native UI/prefix bound remains open. TRACE1841/1842 28 named actual finite Hilbert-space Lean constituents and 2476 exact independent controls plus three negatives. Portable Lean and C++ source/evidence packages attached.
+
+Three-pass 3226-page build PASS SHA-256 55705d1b2e5e259a80b6a2ffd1cfb27380de5d5a54bb804a703b7a5365a6eea4; pages 292,2563,2565,2567,2569,2572,2573,2575 rendered and visually inspected. Exact previous archived artifact verified before deleting old parts.

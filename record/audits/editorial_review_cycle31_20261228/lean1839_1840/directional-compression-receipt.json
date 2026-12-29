@@ -1,0 +1,617 @@
+{
+  "baseline": "ec1662faed2e8675aead6ee6a2dc59a54cf7bd49",
+  "public_baseline_equivalent": "fec945c087e7a8505f6aad92badfc5dc80da214b",
+  "tree": "24b0f77362f48cc4ec9636e5667d9abfe3a07fe9",
+  "new_path": "formalization/Bgs/DirectionalCompression.lean",
+  "new_sha256": "9b7490da48a79a23bddc3b786289de34e624fb1e24fb1d11335f3feea6a0b3af",
+  "new_bytes": 49092,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "54ef2eb604775ca2b317366414eec5adbee6a1bdb4cb7745aa0dfae42e342fea",
+  "required_root_import": "import Bgs.DirectionalCompression",
+  "additional_baseline_sources": {
+    "formalization/Bgs/HardMonitorNumericalRangeFinite.lean": "134f051b4e5fc75a3fc29f1e4828afc441c4f08f1fb02060c66b89487499959a",
+    "formalization/Bgs/HardMonitorMatricialBallFinite.lean": "ad2e6e4751abdc2c917b286ca0f55f72a0ec0f23c49bc4a117d57952495fc1e3"
+  },
+  "claim_entries": {
+    "BGS-TRACE-1839": "5bf0b76ad444da1d9d25bb97ba0655668fc0b70f0127054ae700fad453359f99",
+    "BGS-TRACE-1840": "8859f661e935c0335824116b821b8d76ebae6df7f82bce92bca613d8838ad029"
+  },
+  "math_sources": {
+    "mathematics/fixed-map/hard-monitor-numerical-range-scalar-compressions.md": "2e645ff7aaa462801327930b065c2578b6ece7e7fedbb581774e00332e0e7dfe",
+    "mathematics/fixed-map/hard-monitor-exact-matricial-ball-universality.md": "ee0da45e5238564956f0b5892d78ceb7c654594737e8d21a0246b24b08e06761"
+  },
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.Analysis.InnerProductSpace.SingularValues": {
+      "source_path": "Mathlib/Analysis/InnerProductSpace/SingularValues.lean",
+      "source_sha256": "ce8193fcd5d226845a71f66b8ca7ad385358916a6e0e688745410ac412ed5c81",
+      "local_compiled_olean_sha256": "46788a5cdd8e6e4513bf286c2b7fa23d4a66bc16ada96f3e340f8b8c46ebae4a"
+    },
+    "Mathlib.Analysis.InnerProductSpace.NormDet": {
+      "source_path": "Mathlib/Analysis/InnerProductSpace/NormDet.lean",
+      "source_sha256": "026d1d697e5652c626442727b854e8655b8789e039f7639ff732dc907d950c06",
+      "local_compiled_olean_sha256": "0027b748f29ee275dbc57baa48051f7fcc7ba5348064d38cac4d3e2a624c1792"
+    },
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic": {
+      "source_path": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+      "source_sha256": "00f647ae54ddeef8ccb4bb194aa104bc92ae548714e80ec6de37e07cb7d7dd02",
+      "local_compiled_olean_sha256": "8c2312807e275c4e12ed04799a2a2312f6bc539005554c34f055ef927e5741d1"
+    },
+    "Mathlib.Tactic.Linarith": {
+      "source_path": "Mathlib/Tactic/Linarith.lean",
+      "source_sha256": "0581fd9f80f34d728ad628e7c1fb5a93d36cb9cb48d469fbc797869e83ebe0a6",
+      "local_compiled_olean_sha256": "f87d414cd6ee07958edb9eb1ccb405173ee00e2df9dbbbffdb526a485c92d322"
+    },
+    "Mathlib.Tactic.Ring": {
+      "source_path": "Mathlib/Tactic/Ring.lean",
+      "source_sha256": "d3ef5c49ebbd1108ce3f935e5ad95485e143abf02f28c027dba4bb6f3be8196e",
+      "local_compiled_olean_sha256": "0d6d9cfc5fb5f47b125e7a85bb0126257337c279edd7a735f4c5aaf810e38061"
+    },
+    "Mathlib.Tactic.FieldSimp": {
+      "source_path": "Mathlib/Tactic/FieldSimp.lean",
+      "source_sha256": "924a11d74ca2851409f1d78284affbd60c21c9d54ac5bb4fb4676f17cbecb679",
+      "local_compiled_olean_sha256": "70c6925cd9edb780a85b5bf695d5ecc45eb1bb650c57e2729c8dbfd8b8c902d4"
+    }
+  },
+  "baseline_project_config": {
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1"
+  },
+  "compiler_version": "Lean 4.33.1 commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "compiler_exit": 0,
+  "compiler_command": "lake env lean --root=<isolated module root> -o <isolated module root>/Bgs/DirectionalCompression.olean <isolated module root>/Bgs/DirectionalCompression.lean",
+  "local_compiled_olean_sha256": "be37e955f996cfa283b51ecbea3a835df910e90c3b0a41b589d00f72caea8759",
+  "theorem_statement_sha256": {
+    "symmetric_expansion": "a6e7def35732ba6f0ecbc8147b2777f8c6f847c970df9bf140fa49ddbeb6d634",
+    "high_coord_lower": "2026f65330754cdca8c90ccef5b41410a86370127744dc70bfe888e0e24ed4e4",
+    "low_coord_strict": "42f46060da1fb6fa01da9a14f3000100f8ba5ca40d0f8bdf949a2d89dc302c7b",
+    "highSynthesis_coord_zero": "fb4bd456a2bc1a41627ef79fd182ecb69f7c20eba2837e2fbff58b044d3a0dc3",
+    "highSynthesis_injective": "40a2b3ab092bd04c9ab1e2dee4e4e8055a8f60ff64926c489f64fd4589af067c",
+    "highCount_le_rank": "008c5c425b3662440088c060e150b095b715a8c53ca9a429519677d1a35abeb5",
+    "highCount_compare": "3e15967ceb8a7d4a99162e75a17ed59a4cbe8b37edce070a388d6103c084fbb1",
+    "directional_symmetric": "7a3328973d258355a2e7b416ee602c3322cb8f3a8c76cf5934d0cb8809a1af9b",
+    "directional_quadratic": "91ebd947c91953847d28f69d1c755f4d0da8f68deab7d1c1c10d80191973d27b",
+    "directional_count_stability": "a3364574bd8da20a07b2fb71cf1450cf560238e952c8d37e632bf98f391e285a",
+    "high_intersects": "e8e4d0a08dceeb80ac96459ac417c799f1924bac1dbf7d0b0975cbfb5eeeb3e7",
+    "weighted_edge": "5a051c6396f3546f2c45632a99aa81c5d3c02019cf165093492e28b50d654faa",
+    "dirichlet_poincare_ground_state": "017ad374d7c1613731b42a09975d254640edc27e1eb9b9d695cb54a462eae6c1",
+    "dirAngle_mul": "afbff8ac465edd334a6336b4c6426829d0b77c844bd70273caaba750770efb22",
+    "dirSine_zero": "140387d7fc6bb3b0d43f2e23a9eac8e4950e07a72c4bc154ee008ad698e87c6d",
+    "dirSine_terminal": "aabfbd021022a890b4eb7608665021a6b1c8b7298fcb678623364a0eb990ead8",
+    "dirSine_recurrence": "59bca2676f0e4218c5e26f2080791002965665eaba245486447b1dc707a3f376",
+    "dirSine_pos": "2479ff41ef921dbfc3c86938287f1c779c17f3df38e5bc6ac319d949bb11061d",
+    "dirichlet_poincare": "2bf39ebdc578b655586107be5c1bba8c95afed39e60b1678ec28bbc9f355f763",
+    "dirichlet_adjacent": "4501768a501b26d89b83ae69e6afa80c24b234b00b16c1afd00a553cb58aad0e",
+    "dirAngle_cos_nonneg": "93f9d7514dffc2383d924b39387e940fb3a8d63167c1fcd823d48698dd905471",
+    "dirSine_normSq": "8ae8f43a9b82b62baff053f49ac089fc1b4ca6076a3bd0f4a500e0b9411a20a1",
+    "dirichlet_vector_clock": "5523beed6e5fea8f7cb5dfe3fe267904e791907e6321b514099a5822728a9260",
+    "defect_inner_telescope": "ea28f578604991cb3a32f6bfbf9075abdb924924fdbf5f421624ec45f3a40e95",
+    "defect_contraction": "4dd46c5862ae6bc8a4bd6d971fd1fba0c07228ed81e5d69a99f6514c215cf301",
+    "gram_expansion": "eb189b2a6507c25a09fc77823c2cf40ec71f6c9b498829e9c3e3f2467fdacd6e",
+    "singularValue_basis_norm": "bcd1f01c0846d315334f162d151feed89371846a05b573173deb2066a8194cda",
+    "contraction_singularValues": "56983ae1ba13b1d02aad564ae8bb3f073c978beebe62ceff5d73221544f08218",
+    "exists_defect": "afcdf5d45008607f530087c19af42b2185068782489064304c7b6f9fdbf4aee8",
+    "exists_defect_bilinear": "618655a2be682f7b581d820bda58edb4aa36553c24ccf510fea602e324152e72",
+    "contraction_powers": "7d426e5b6c0bb2599a6e1e0ee35affe6ca092f1e11bffec4c19a18196c1f6104",
+    "directional_power_bound": "8d4271e4882f6ef4ce21c6b8a02a0c6e392f61a2b15d4f78a8baabf2627d355b",
+    "directional_power_count": "61e0b1753b86b2f83816c17e9ec59c6148d80912a97dca994d9ede6a09428d18",
+    "codim_inf_le": "7d80be46581d665893e20718dd34988313f62438bace934223ea01a3cf5cc3e6",
+    "codim_inf_ker_le": "16be0843111418566b20c4ce4bb73aabcbc6314a4dbdae4f12234224ced50b2f",
+    "high_span_dimension": "012aa3732dfdb1dfbcea3ea24ec7625d7c46c8480936388fb855d3be88ec70a6",
+    "high_span_orthogonal_strict": "c6ea487a2dbea76888f7c7a098808cf1449d73349b4fa79ab80bd1e7ef1af403",
+    "frameProject_apply": "d6358a44973273734baf567fecf4838d5e45c1f5757ffb1a0c001d784e88dff9",
+    "scalar_compression_exact": "3ef46f59fd5dee92e6eb1b121b7e59bd370406e949cd59cca7d136a3fa323902",
+    "frameProject_rank": "9fed0fb905f1675b2a83c0deb8a18227040c4f0ee08aa800bb26ad002102768c",
+    "frameProject_idempotent": "c7c85d8177ace906349a602bb0ec056ebbf5ff2b49e6ab8f2dc2dfd80533b79d",
+    "frameProject_symmetric": "24178a5d3d1b851970148b03ff72c7616e47efebe814b0b2c0fef0daa540089f",
+    "compression_perturbation_unchanged": "cacd48ac7af606a52ce8435d76ec6edb5072a6742603ba57c3e860c207bc9c9c",
+    "subspace_lower_count": "adbc42e27e95f57b7836a4c82f775b473437da84afdaf29902fd1bba7e57a069",
+    "erasure_rank_necessary": "409ab1dd543ce82260dc194d47c2ab70c661f5b8c8c03fc8131a3c4f2b897b5a",
+    "scalar_compression_rank_bound": "eaddb91b2370ff20b69effe8fbca7179d3114cb81a33f2a61faffb160031bcfc",
+    "span_family_dim_le": "a9633c34d3db470b56edd67f0f7fd3e242ef5814dcbfb5600a5346be4895f929",
+    "compression_step_budget": "bfa4e70036b2daf697a9d4f2444875e7ebc14e32b963f9e7a0196c3551a14021",
+    "compression_step_orthogonality": "d4d4992ea9b3cd5da851e928022e6f4ea2d9ff642ad444ecc32d824716f68789"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.DirectionalCompression.symmetric_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.high_coord_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.low_coord_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.highSynthesis_coord_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.highSynthesis_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.highCount_le_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.highCount_compare": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.directional_symmetric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.directional_quadratic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.directional_count_stability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.high_intersects": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.weighted_edge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.dirichlet_poincare_ground_state": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.dirAngle_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.dirSine_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.dirSine_terminal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.dirSine_recurrence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.dirSine_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.dirichlet_poincare": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.dirichlet_adjacent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.dirAngle_cos_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.dirSine_normSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.dirichlet_vector_clock": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.defect_inner_telescope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.defect_contraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.gram_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.singularValue_basis_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.contraction_singularValues": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.exists_defect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.exists_defect_bilinear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.contraction_powers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.directional_power_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.directional_power_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.codim_inf_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.codim_inf_ker_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.high_span_dimension": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.high_span_orthogonal_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.frameProject_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.scalar_compression_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.frameProject_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.frameProject_idempotent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.frameProject_symmetric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.compression_perturbation_unchanged": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.subspace_lower_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.erasure_rank_necessary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.scalar_compression_rank_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.span_family_dim_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.compression_step_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.compression_step_orthogonality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "import_axioms": {
+    "Bgs.DirectionalCompression.symmetric_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.high_coord_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.low_coord_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.highSynthesis_coord_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.highSynthesis_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.highCount_le_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.highCount_compare": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.directional_symmetric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.directional_quadratic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.directional_count_stability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.high_intersects": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.weighted_edge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.dirichlet_poincare_ground_state": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.dirAngle_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.dirSine_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.dirSine_terminal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.dirSine_recurrence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.dirSine_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.dirichlet_poincare": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.dirichlet_adjacent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.dirAngle_cos_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.dirSine_normSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.dirichlet_vector_clock": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.defect_inner_telescope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.defect_contraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.gram_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.singularValue_basis_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.contraction_singularValues": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.exists_defect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.exists_defect_bilinear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.contraction_powers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.directional_power_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.directional_power_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.codim_inf_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.codim_inf_ker_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.high_span_dimension": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.high_span_orthogonal_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.frameProject_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.scalar_compression_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.frameProject_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.frameProject_idempotent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.frameProject_symmetric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.compression_perturbation_unchanged": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.subspace_lower_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.erasure_rank_necessary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.scalar_compression_rank_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.span_family_dim_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.compression_step_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.DirectionalCompression.compression_step_orthogonality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_addition_patch_sha256": "97ee487158e4562cf81f7e16a349143d0f844605dc554ac12566e9cdf03f2bfe",
+  "compiler_log_sha256": "c4792d3eac0c0295f5a4ccaa14bd77c33f1213b13f82325e6ac784b63620e108",
+  "import_check_source_sha256": "f5240efdd8c4c321740c429763a1526717221bdfb2c89b07ccc008626d2c459a",
+  "import_check_log_sha256": "d37d08f176643a2a1fbfc1d5bbe6e3f8de7c3384a32f4615846cf22e8f895db2",
+  "named_constituent_mapping_sha256": "10dc1e6f183f5bec6b6f6380210ddd278bc3af16803aefd86ebd623ce1ec805c",
+  "independent_replay_script_sha256": "7f3792df9028f591fa17df2e46d70dc0a331e6e5c93bdd5ed19c4261aae7daa0",
+  "independent_replay_log_sha256": "e8c059377f2fdd498c4294f2b1b64a301ddad3e9ce1755c4c68d26a931d4ce9e"
+}

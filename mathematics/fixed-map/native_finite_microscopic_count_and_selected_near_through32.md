@@ -89,3 +89,12 @@ Use the disjoint bare layers \(m=kT/p^j\) for \(j=0,1\) on the original tent, ex
 ## Independent shorter-cutoff refinement
 
 A [technical appendix](native_finite_microscopic_positive_A2000_appendix.md) proves a separate pointwise selected lower bound at 2000/N. This is not a monotone comparison with the two radii used above; the tiny-gap statement remains a count only.
+
+
+## Sharpened finite estimates
+
+At the same three literal levels, the tiny ordered distinct nonzero count divided by $N$ is strictly between $(6.82926,7.400000001)$, $(6.82926,7.400001)$ and $(6.6105,7.416)$ respectively. The complete raw statistic has strict lower bounds $21.74011,21.73752,21.45230$; the selected signed nonlinear band at radius $10^6/N$ has lower bounds $1.2235,1.2209,0.9356$. The separate $2000/N$ estimate is unchanged; neither the tiny signed band nor a limiting result follows. See the [complete refinement and its reproducible directed arithmetic](native_finite_transport_refinement_through32.md).
+
+## Complete two-sided raw finite refinement
+
+The [full finite comparison](native_finite_raw_two_sided_through32.md), using the same literal map, tent and three dimensions, proves strict two-sided enclosures for the **complete unmarked raw** statistic: $(21.740141044801,21.740141045242)$, $(21.740140428751,21.740175765459)$ and $(21.714780514765,24.844021283391)$ in order. Unlike the selected nonlinear statistic, this upper includes all tested clocks and every ordered spectral pair. The real paired kernel and exact primitive Weyl cancellation remove the leading static term on the divisible-by-five clocks; a second-order comparison on all nontrivial bare layers improves the lower estimate. Substituting the new raw lower bounds in the previously proved selected-band transfer gives strict selected lower bounds $1.223559593077,1.223558977027,1.198199063041$ at the unchanged radius $10^6/N$. No cutoff monotonicity or asymptotic assertion is made.

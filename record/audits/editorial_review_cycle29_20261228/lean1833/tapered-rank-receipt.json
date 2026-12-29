@@ -1,0 +1,365 @@
+{
+  "baseline": "49dbe15a5312570fce93122744eea7081a19bc5b",
+  "tree": "d29961ab0e2f13acf789482e36bb010d391f862a",
+  "new_path": "formalization/Bgs/TaperedRank.lean",
+  "new_sha256": "74a5672f988c8bff1a6624891c5f2a2932d680a494dd65922bf38a19d34c3402",
+  "new_bytes": 27172,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "37f776933c14fa28694969386ac5efab92de561a551b570a3abd7f90ce571348",
+  "required_root_import": "import Bgs.TaperedRank",
+  "additional_baseline_sources": {
+    "formalization/Bgs/TimeTaperedSingularRankFinite.lean": "ee8b696c5a6dd1b1c0bececcadd5123a678fe0e644088a0836af4b7bf83b590c",
+    "formalization/Bgs/ParryWordTaperedFinite.lean": "fbcc4cd56278b836df7f2bc3d3ff84550e3a28937bb0a90da33612bbde5a7ffe",
+    "mathematics/fixed-map/parry-word-time-tapered-strict-subcubic-corollary.md": "5582b57efcb53df1d74a3babd2193e0d2f81b9d4c5e5079aa1b43c71de18da3f"
+  },
+  "claim": "BGS-TRACE-1833",
+  "claim_entry_sha256": "d80dc4bf51872e4f41fd3fae3a1613699596be915e7b155ed725645e5fe567bb",
+  "math_source": "mathematics/fixed-map/hard-monitor-time-tapered-strict-subcubic-singular-rank.md",
+  "math_source_sha256": "e9fee1337e2bdc12a11f1bca0dc31609a1d57e6905ab1666c93310a450596df9",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.Analysis.InnerProductSpace.SingularValues": {
+      "source_path": "Mathlib/Analysis/InnerProductSpace/SingularValues.lean",
+      "source_sha256": "ce8193fcd5d226845a71f66b8ca7ad385358916a6e0e688745410ac412ed5c81",
+      "local_compiled_olean_sha256": "46788a5cdd8e6e4513bf286c2b7fa23d4a66bc16ada96f3e340f8b8c46ebae4a"
+    },
+    "Mathlib.Analysis.InnerProductSpace.NormDet": {
+      "source_path": "Mathlib/Analysis/InnerProductSpace/NormDet.lean",
+      "source_sha256": "026d1d697e5652c626442727b854e8655b8789e039f7639ff732dc907d950c06",
+      "local_compiled_olean_sha256": "0027b748f29ee275dbc57baa48051f7fcc7ba5348064d38cac4d3e2a624c1792"
+    },
+    "Mathlib.LinearAlgebra.ExteriorPower.Basic": {
+      "source_path": "Mathlib/LinearAlgebra/ExteriorPower/Basic.lean",
+      "source_sha256": "f49d0740ebc7d9b152143aca1f7616771542d4fbf7cce99c3aceab5077ece28c",
+      "local_compiled_olean_sha256": "20cb513f43999f8bf4c0e618f7cc3e4253a7a881db562a53ca8c89f61283045f"
+    },
+    "Mathlib.Analysis.SpecialFunctions.Pow.Real": {
+      "source_path": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
+      "source_sha256": "1f4e64fc28a20f4e19291a94dafd68daa82588b46f6ee5b9203df373ba595fa3",
+      "local_compiled_olean_sha256": "db2ea8233d5b8ea5d867e6047f110262136eb422264207004b7738579ffc839a"
+    },
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic": {
+      "source_path": "Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
+      "source_sha256": "1f36a9802233e878953d809b16e020beaf0ace5afd4c8279d47b52af6ee186bf",
+      "local_compiled_olean_sha256": "3573a8a7daf859eb549ebd0909338a38253b7e926cda30169945fe2ff2504c98"
+    },
+    "Mathlib.Tactic.Linarith": {
+      "source_path": "Mathlib/Tactic/Linarith.lean",
+      "source_sha256": "0581fd9f80f34d728ad628e7c1fb5a93d36cb9cb48d469fbc797869e83ebe0a6",
+      "local_compiled_olean_sha256": "f87d414cd6ee07958edb9eb1ccb405173ee00e2df9dbbbffdb526a485c92d322"
+    },
+    "Mathlib.Tactic.Ring": {
+      "source_path": "Mathlib/Tactic/Ring.lean",
+      "source_sha256": "d3ef5c49ebbd1108ce3f935e5ad95485e143abf02f28c027dba4bb6f3be8196e",
+      "local_compiled_olean_sha256": "0d6d9cfc5fb5f47b125e7a85bb0126257337c279edd7a735f4c5aaf810e38061"
+    }
+  },
+  "baseline_project_config": {
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1"
+  },
+  "compiler_version": "Lean 4.33.1 commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "compiler_exit": 0,
+  "compiler_command": "lake env lean --root=<isolated module root> -o <isolated module root>/Bgs/TaperedRank.olean <isolated module root>/Bgs/TaperedRank.lean",
+  "local_compiled_olean_sha256": "410dcd00941232a04bdc631ec93987829ab8434a482301317c57e8a505b4c0bc",
+  "theorem_statement_sha256": {
+    "later_below_threshold": "db279cc6003ea1d37111085b1fd94f280ce523515a56f9501bc976b59b53a999",
+    "top_product_cutoff": "ee3c5e74108e23fcd5bbaedea108685b92884b0a02d8d6de5f7bd98673ab8ede",
+    "last_factor_power_le": "02d5d294061408038dc68fadf2c27ab6097ca11d99bdcdf118beb9737b11cf78",
+    "all_blocks_bound": "cbe71b21f890e090792321a17005effcea095b7609c74f0eb89a59606fffa503",
+    "even_root_cutoff": "8f5228de3b9b1e56684dbb1932efa57c26e89d8b29ca7672844e459142fa279d",
+    "exterior_map_power": "8d076758dc76e58a954cc3ac835db627de59f2d703ad2bb27be40030127c6c21",
+    "rank_cutoff_from_exterior": "78c5c166fca637c9b40f3ca8edc90bb65c8e8ebef64ad79f12cd10ffa488499e",
+    "nuclear_tail_bound": "24e240de662a2ad13173cde3db847ce07472b0b836515ed523dd22e9285ddf39",
+    "singularValue_basis_norm": "bcd1f01c0846d315334f162d151feed89371846a05b573173deb2066a8194cda",
+    "contraction_singularValues": "56983ae1ba13b1d02aad564ae8bb3f073c978beebe62ceff5d73221544f08218",
+    "contraction_normDet_le_one": "1c63801767cea8b159e86d29eae483732b89b13f7fc5b4f31cc069fe58e6db45",
+    "volume_comp_bound": "30826de96d866406cbbaa0d7bff4cf4ed85afa7e399191331e3d7c863e0d4a86",
+    "contraction_comp_normDet": "438dd216186026f3834a5b065ee2e40d1907e7a1fd28f21a330156e040175da9",
+    "volume_blocks_bound": "c62cb5fac4c2fbd2d89890aa1cd32d053055bec3e8f994f484357fb840bebe3b",
+    "rank_cutoff_actual": "a9074bbb6750c18fd4baf03eae291b69b86ae14f01035ea619e7950e44b31153",
+    "contraction_normDet_cutoff": "6997e82d36d51111d8b9662dd28376856b768db5af1ba2c1c719ab69933a3ad1",
+    "gram_expansion": "eb189b2a6507c25a09fc77823c2cf40ec71f6c9b498829e9c3e3f2467fdacd6e",
+    "spectral_floor": "4bf29598a7f9e0c86f4415289a8e44ff6dad8da41bd171b18d7985be60ff9b62",
+    "spectral_ceiling": "96a4efbff2b0abbb4d43277b4c6d16a8d019bea4023557ad4561820c29df7ff2",
+    "restriction_singular_le": "e69cbea139c4d01b49205a06b729f4df799620857bad7bd7b517fda604ca34d6",
+    "restriction_volume_le": "d588ef318935b065b6a733682d0b677386cb90743c7fba45a4d80473bbb059b9",
+    "head_subspace": "23e09c0379e1f2ffd17a046dd78f9d62887bdfad3182f2a08f9dcfb2f9149c8e",
+    "head_subspace_volume": "960418f2a64fd862665d98f82b67c97876464ee6224e3333a3dec4728643240d",
+    "rank_cutoff_via_volume": "3878dba2ed5336da9e3cfa9f26e64e491b03f4513e57a84944043541940feef9",
+    "contraction_powers": "7d426e5b6c0bb2599a6e1e0ee35affe6ca092f1e11bffec4c19a18196c1f6104",
+    "rank_and_tail_from_contraction": "7d48e1ea2bedf2eb664f990546f4f6dca95578336b4e632b28b659a40a9190d7"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.TaperedRank.later_below_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.top_product_cutoff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.last_factor_power_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.all_blocks_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.even_root_cutoff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.exterior_map_power": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.rank_cutoff_from_exterior": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.nuclear_tail_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.singularValue_basis_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.contraction_singularValues": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.contraction_normDet_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.volume_comp_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.contraction_comp_normDet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.volume_blocks_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.rank_cutoff_actual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.contraction_normDet_cutoff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.gram_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.spectral_floor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.spectral_ceiling": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.restriction_singular_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.restriction_volume_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.head_subspace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.head_subspace_volume": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.rank_cutoff_via_volume": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.contraction_powers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.rank_and_tail_from_contraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "import_axioms": {
+    "Bgs.TaperedRank.later_below_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.top_product_cutoff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.last_factor_power_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.all_blocks_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.even_root_cutoff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.exterior_map_power": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.rank_cutoff_from_exterior": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.nuclear_tail_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.singularValue_basis_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.contraction_singularValues": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.contraction_normDet_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.volume_comp_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.contraction_comp_normDet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.volume_blocks_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.rank_cutoff_actual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.contraction_normDet_cutoff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.gram_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.spectral_floor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.spectral_ceiling": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.restriction_singular_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.restriction_volume_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.head_subspace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.head_subspace_volume": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.rank_cutoff_via_volume": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.contraction_powers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.TaperedRank.rank_and_tail_from_contraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_addition_patch_sha256": "dc148550f0325c29bf39e6224d482c70e5bdf64b9700a86180dce5ecf9210a2d",
+  "compiler_log_sha256": "1a643159b3497fc427ea1ed61d6215efd4f1143ab6f7256a80e4b7eb9da42d9a",
+  "import_check_source_sha256": "5afd57ae0a645352f2dda1181a16e50dbe02970114cd9696eee1744a67227593",
+  "import_check_log_sha256": "fa1a8e020361345ed57e0b02d48b06c4cc067a3e486dcfd1eae3e2c7b62eedfe",
+  "named_constituent_mapping_sha256": "bc07d9d508a0026b74a06f1e2c27de8b5637cb24c7301b31649b759da8f799bb",
+  "independent_replay_script_sha256": "dded0d6135f688f8224d687d019043379936d3bd53aeb5871bb2d4902a0f069c",
+  "independent_replay_log_sha256": "cccc2ad15c72b778dde2f2bd5192e309d820ab5ca0e4d8e51088c4b409ccb720"
+}

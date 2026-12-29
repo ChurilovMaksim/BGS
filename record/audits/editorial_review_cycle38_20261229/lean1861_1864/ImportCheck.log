@@ -1,0 +1,177 @@
+Bgs.CarryTransportConstituents.denominator_separation (p q : ℕ) (a b : ℤ) (hp : 0 < p) (hq : 0 < q)
+  (hn : a * ↑q ≠ b * ↑p) : 1 / (↑p * ↑q) ≤ |↑a / ↑p - ↑b / ↑q|
+'Bgs.CarryTransportConstituents.denominator_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.denominator_midpoint_zero (p q Q : ℕ) (a b : ℤ) (hp : 0 < p) (hq : 0 < q) (hpQ : p ≤ Q)
+  (hqQ : q ≤ Q) (h : |↑a / ↑p - ↑b / ↑q| < 1 / ↑Q ^ 2) : ↑a / ↑p = ↑b / ↑q
+'Bgs.CarryTransportConstituents.denominator_midpoint_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.carry_budget_sum.{u_1} {ι : Type u_1} (s : Finset ι) (d e w : ι → ℝ)
+  (hd : ∀ j ∈ s, w j ≤ e j + 7 * d j) (hcyc : ∑ j ∈ s, e j = ∑ j ∈ s, d j) : ∑ j ∈ s, w j ≤ 8 * ∑ j ∈ s, d j
+'Bgs.CarryTransportConstituents.carry_budget_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.carry_weight_bound (σ sb B CG : ℝ) (h : sb ≤ 8 * CG * B * σ) (hB : 0 < B)
+  (hCG : 0 < CG) : sb / (8 * CG * B) ≤ σ
+'Bgs.CarryTransportConstituents.carry_weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.backSum_last (r : ℝ) (b : ℤ → ℝ) (m : ℕ) (j : ℤ) :
+  Bgs.CarryTransportConstituents.backSum r b j (m + 1) =
+    Bgs.CarryTransportConstituents.backSum r b j m + r ^ m * b (j - ↑m)
+'Bgs.CarryTransportConstituents.backSum_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.backSum_nonneg (r : ℝ) (b : ℤ → ℝ) (hr : 0 ≤ r) (hb : ∀ (j : ℤ), 0 ≤ b j) (m : ℕ)
+  (j : ℤ) : 0 ≤ Bgs.CarryTransportConstituents.backSum r b j m
+'Bgs.CarryTransportConstituents.backSum_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.backSum_upper (r : ℝ) (b : ℤ → ℝ) (hr : 0 ≤ r) (hr1 : r < 1) (hb : ∀ (j : ℤ), b j ≤ 1)
+  (m : ℕ) (j : ℤ) : (1 - r) * Bgs.CarryTransportConstituents.backSum r b j m ≤ 1 - r ^ m
+'Bgs.CarryTransportConstituents.backSum_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.stableSum_step (r : ℝ) (b : ℤ → ℝ) (m : ℕ) (j : ℤ) (hr : 0 ≤ r) (hr1 : r < 1)
+  (hm : 0 < m) (hp : ∀ (j : ℤ), b (j - ↑m) = b j) :
+  Bgs.CarryTransportConstituents.stableSum r b m (j + 1) = r * Bgs.CarryTransportConstituents.stableSum r b m j + b j
+'Bgs.CarryTransportConstituents.stableSum_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.stableSum_nonneg (r : ℝ) (b : ℤ → ℝ) (m : ℕ) (j : ℤ) (hr : 0 ≤ r) (hr1 : r < 1)
+  (hm : 0 < m) (hb : ∀ (j : ℤ), 0 ≤ b j) : 0 ≤ Bgs.CarryTransportConstituents.stableSum r b m j
+'Bgs.CarryTransportConstituents.stableSum_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.stableSum_upper (r : ℝ) (b : ℤ → ℝ) (m : ℕ) (j : ℤ) (hr : 0 ≤ r) (hr1 : r < 1)
+  (hm : 0 < m) (hb : ∀ (j : ℤ), b j ≤ 1) : Bgs.CarryTransportConstituents.stableSum r b m j ≤ 1 / (1 - r)
+'Bgs.CarryTransportConstituents.stableSum_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.backSum_period (r : ℝ) (b : ℤ → ℝ) (m n : ℕ) (j : ℤ) (hp : ∀ (j : ℤ), b (j + ↑m) = b j) :
+  Bgs.CarryTransportConstituents.backSum r b (j + ↑m) n = Bgs.CarryTransportConstituents.backSum r b j n
+'Bgs.CarryTransportConstituents.backSum_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.stableSum_period (r : ℝ) (b : ℤ → ℝ) (m : ℕ) (j : ℤ) (hp : ∀ (j : ℤ), b (j + ↑m) = b j) :
+  Bgs.CarryTransportConstituents.stableSum r b m (j + ↑m) = Bgs.CarryTransportConstituents.stableSum r b m j
+'Bgs.CarryTransportConstituents.stableSum_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.unstableSum_step (r : ℝ) (b : ℤ → ℝ) (m : ℕ) (j : ℤ) (hr : 0 ≤ r) (hr1 : r < 1)
+  (hm : 0 < m) (hp : ∀ (j : ℤ), b (j + ↑m) = b j) :
+  Bgs.CarryTransportConstituents.unstableSum r b m j =
+    r * Bgs.CarryTransportConstituents.unstableSum r b m (j + 1) + b j
+'Bgs.CarryTransportConstituents.unstableSum_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.unstableSum_period (r : ℝ) (b : ℤ → ℝ) (m : ℕ) (j : ℤ)
+  (hp : ∀ (j : ℤ), b (j + ↑m) = b j) :
+  Bgs.CarryTransportConstituents.unstableSum r b m (j + ↑m) = Bgs.CarryTransportConstituents.unstableSum r b m j
+'Bgs.CarryTransportConstituents.unstableSum_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.pulse_parameters (s : ℝ) (hs : s ^ 2 = 2) (hsp : 0 < s) :
+  0 < 3 - 2 * s ∧
+    3 - 2 * s < 1 ∧ 0 < (s - 1) / 2 ∧ 0 < (2 - s) / 4 ∧ 4 * ((s - 1) / 2) = 1 - (3 - 2 * s) ∧ (2 - s) / 4 < (s - 1) / 2
+'Bgs.CarryTransportConstituents.pulse_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.binary_chart (s S T : ℝ) (hs : s ^ 2 = 2) (hsp : 0 < s) (hS : 0 ≤ S) (hT : 0 ≤ T)
+  (hS' : S ≤ 1 / (1 - (3 - 2 * s))) (hT' : T ≤ 1 / (1 - (3 - 2 * s))) :
+  -1 / 2 ≤ -((s - 1) / 2) * (S + T) ∧
+    -((s - 1) / 2) * (S + T) < 1 / 2 ∧ -1 / 2 ≤ (2 - s) / 4 * (T - S) ∧ (2 - s) / 4 * (T - S) < 1 / 2
+'Bgs.CarryTransportConstituents.binary_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.native_pulse_step (s S T S' T' b : ℝ) (hs : s ^ 2 = 2) (hS : S' = (3 - 2 * s) * S + b)
+  (hT : T = (3 - 2 * s) * T' + b) :
+  -((s - 1) / 2) * (S' + T') = 3 * (-((s - 1) / 2) * (S + T)) - 4 * ((2 - s) / 4) * (T - S) + b ∧
+    (2 - s) / 4 * (T' - S') = -2 * (-((s - 1) / 2) * (S + T)) + 3 * ((2 - s) / 4) * (T - S) - b
+'Bgs.CarryTransportConstituents.native_pulse_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.binary_cyclic_lift (s : ℝ) (m : ℕ) (b : ℤ → ℝ) (hs : s ^ 2 = 2) (hsp : 0 < s)
+  (hm : 0 < m) (hb : ∀ (j : ℤ), b j = 0 ∨ b j = 1) (hp : ∀ (j : ℤ), b (j + ↑m) = b j) :
+  ∃ x y,
+    (∀ (j : ℤ), x (j + ↑m) = x j ∧ y (j + ↑m) = y j) ∧
+      (∀ (j : ℤ), -1 / 2 ≤ x j ∧ x j < 1 / 2 ∧ -1 / 2 ≤ y j ∧ y j < 1 / 2) ∧
+        ∀ (j : ℤ), x (j + 1) = 3 * x j - 4 * y j + b j ∧ y (j + 1) = -2 * x j + 3 * y j - b j
+'Bgs.CarryTransportConstituents.binary_cyclic_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.centered_rep_unique (x y : ℝ) (a : ℤ) (hx : -1 / 2 ≤ x ∧ x < 1 / 2)
+  (hy : -1 / 2 ≤ y ∧ y < 1 / 2) (h : x - y = ↑a) : x = y
+'Bgs.CarryTransportConstituents.centered_rep_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.centered_step_unique (x y X Y X' Y' : ℝ) (a b : ℤ) (hX : -1 / 2 ≤ X ∧ X < 1 / 2)
+  (hX' : -1 / 2 ≤ X' ∧ X' < 1 / 2) (h1 : X = 3 * x - 4 * y + ↑a) (h2 : X' = 3 * x - 4 * y + ↑b)
+  (h3 : Y = -2 * x + 3 * y - ↑a) (h4 : Y' = -2 * x + 3 * y - ↑b) : a = b ∧ X = X' ∧ Y = Y'
+'Bgs.CarryTransportConstituents.centered_step_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.binary_word_injective_forward (x y X Y : ℕ → ℝ) (a b : ℕ → ℤ)
+  (hx : ∀ (j : ℕ), -1 / 2 ≤ x j ∧ x j < 1 / 2) (hX : ∀ (j : ℕ), -1 / 2 ≤ X j ∧ X j < 1 / 2)
+  (ha : ∀ (j : ℕ), x (j + 1) = 3 * x j - 4 * y j + ↑(a j) ∧ y (j + 1) = -2 * x j + 3 * y j - ↑(a j))
+  (hb : ∀ (j : ℕ), X (j + 1) = 3 * X j - 4 * Y j + ↑(b j) ∧ Y (j + 1) = -2 * X j + 3 * Y j - ↑(b j))
+  (h0 : x 0 = X 0 ∧ y 0 = Y 0) (j : ℕ) : a j = b j ∧ x j = X j ∧ y j = Y j
+'Bgs.CarryTransportConstituents.binary_word_injective_forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CarryTransportConstituents.common_cut_cardinal_sq.{u_1} {ι : Type u_1} (s : Finset ι) (c : ι → ℝ) (E : ℝ)
+  (h : ∑ i ∈ s, c i ^ 2 ≤ E ^ 2) : (∑ i ∈ s, c i) ^ 2 ≤ ↑s.card * E ^ 2
+'Bgs.CarryTransportConstituents.common_cut_cardinal_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.common_cut_cardinal_norm.{u_1} {ι : Type u_1} (s : Finset ι) (c : ι → ℝ) (E : ℝ)
+  (hE : 0 ≤ E) (hc : ∀ i ∈ s, 0 ≤ c i) (h : ∑ i ∈ s, c i ^ 2 ≤ E ^ 2) : ∑ i ∈ s, c i ≤ √↑s.card * E
+'Bgs.CarryTransportConstituents.common_cut_cardinal_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.sorted_cell_cap (q : ℕ) (t B : ℝ) (d : ℕ → ℝ)
+  (h : ∀ i ∈ Finset.range q, ↑i + 1 ≤ t + B + 2 * d i) : ↑q ^ 2 ≤ 2 * (t + B) * ↑q + 4 * ∑ i ∈ Finset.range q, d i
+'Bgs.CarryTransportConstituents.sorted_cell_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.mixed_leg_h (t s a b : ℝ) (ht : 0 < t) (hs : 0 ≤ s) (ha : 0 ≤ a) (hb : 0 ≤ b)
+  (hab : s ≤ a + b) : min (4 * s ^ 2 / t) s ≤ 2 * (4 * a ^ 2 / t + b)
+'Bgs.CarryTransportConstituents.mixed_leg_h' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.same_set_block_bound.{u_1} {ι : Type u_1} (D : Finset ι) (q : ℕ) (hq : 0 < q)
+  (f : ℕ → ι → ℝ) (M : ℝ) (hf : ∀ i ∈ Finset.range q, ∀ x ∈ D, 0 ≤ f i x)
+  (hM : ∀ i ∈ Finset.range q, ∑ x ∈ D, f i x ^ q ≤ M) : ∑ x ∈ D, ∏ i ∈ Finset.range q, f i x ≤ M
+'Bgs.CarryTransportConstituents.same_set_block_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.same_set_exp_budget.{u_1} {ι : Type u_1} (D : Finset ι) (q : ℕ) (hq : 0 < q) (σ : ι → ℝ)
+  (support : ℕ → ι → ℝ) (g M : ℝ) (hg : 0 ≤ g) (hs : ∀ x ∈ D, ∑ i ∈ Finset.range q, support i x ≤ σ x)
+  (hM : ∀ i ∈ Finset.range q, ∑ x ∈ D, Real.exp (-(g * ↑q) * support i x) ≤ M) : ∑ x ∈ D, Real.exp (-g * σ x) ≤ M
+'Bgs.CarryTransportConstituents.same_set_exp_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.dyadic_sum (J : ℕ) : ∑ j ∈ Finset.range J, 2 ^ j = 2 ^ J - 1
+'Bgs.CarryTransportConstituents.dyadic_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.dyadic_square_sum (J : ℕ) : 3 * ∑ j ∈ Finset.range J, (2 ^ j) ^ 2 = 2 ^ (2 * J) - 1
+'Bgs.CarryTransportConstituents.dyadic_square_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.octave_mean_budget.{u_1} {ι : Type u_1} (A : Finset ι) (s : ι → ℝ) (N B : ℝ) (J : ℕ)
+  (hN : 0 < N) (hB : 0 ≤ B) (hs : ∀ i ∈ A, 0 ≤ s i) (hJ : 2 ^ J ≤ N / 2) (E : ℕ → ℝ)
+  (hE : ∀ j ∈ Finset.range J, E j ≤ (558 + 396 * B * 2 ^ j / N) * ∑ i ∈ A, s i) :
+  ∑ j ∈ Finset.range J, E j ≤ (558 * ↑J + 198 * B) * ∑ i ∈ A, s i
+'Bgs.CarryTransportConstituents.octave_mean_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.literal_transport_cap (x y : ℝ) (hx : 0 ≤ x) (_hy : 0 ≤ y)
+  (h : (x - y) ^ 2 < 8765105088 / 1000000) (href : y ^ 2 < 14) : x ^ 2 < 9500
+'Bgs.CarryTransportConstituents.literal_transport_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.octave_mixed_budget (N B A D : ℝ) (J : ℕ) (hN : 0 < N) (hB : 0 ≤ B) (hA : 0 ≤ A)
+  (hD : 0 ≤ D) (hJ : 2 ^ J ≤ N / 2) (E : ℕ → ℝ)
+  (hE : ∀ j ∈ Finset.range J, E j ≤ (558 + 396 * B * 2 ^ j / N) * (8 * A * 2 ^ j / N + 2 * D)) :
+  ∑ j ∈ Finset.range J, E j ≤ 8 * (279 + 33 * B) * A + 2 * (558 * ↑J + 198 * B) * D
+'Bgs.CarryTransportConstituents.octave_mixed_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.common_matching_octave.{u_1} {ι : Type u_1} (C : Finset ι) (s a b : ι → ℝ) (N B K : ℝ)
+  (hN : 0 < N) (hB : 0 ≤ B) (hK : 0 < K) (hs : ∀ i ∈ C, 0 ≤ s i) (ha : ∀ i ∈ C, 0 ≤ a i) (hb : ∀ i ∈ C, 0 ≤ b i)
+  (h : ∀ i ∈ C, s i ≤ a i + b i) (E : ℝ)
+  (he : E ≤ (558 + 396 * B * K / N) * ∑ i ∈ C, min (4 * s i ^ 2 / (N / K)) (s i)) :
+  E ≤ (558 + 396 * B * K / N) * ((8 * ∑ i ∈ C, a i ^ 2) * K / N + 2 * ∑ i ∈ C, b i)
+'Bgs.CarryTransportConstituents.common_matching_octave' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.sqrt_two_parameters : √2 ^ 2 = 2 ∧ 0 < √2
+'Bgs.CarryTransportConstituents.sqrt_two_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.periodicDigit_period (m : ℕ) (I : Finset ℕ) (j : ℤ) :
+  Bgs.CarryTransportConstituents.periodicDigit m I (j + ↑m) = Bgs.CarryTransportConstituents.periodicDigit m I j
+'Bgs.CarryTransportConstituents.periodicDigit_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.periodicDigit_native_date (m : ℕ) (I : Finset ℕ) (j : ℕ) (hj : j < m) :
+  Bgs.CarryTransportConstituents.periodicDigit m I ↑j = if j ∈ I then 1 else 0
+'Bgs.CarryTransportConstituents.periodicDigit_native_date' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.binary_sphere_count (m k : ℕ) (hm : 0 < m) :
+  ∃ C,
+    C.card = m.choose k ∧
+      ∀ p ∈ C,
+        ∃ I ⊆ Finset.range m,
+          I.card = k ∧
+            ∃ x y,
+              p = (x 0, y 0) ∧
+                (∀ (j : ℤ), x (j + ↑m) = x j ∧ y (j + ↑m) = y j) ∧
+                  (∀ (j : ℤ), -1 / 2 ≤ x j ∧ x j < 1 / 2 ∧ -1 / 2 ≤ y j ∧ y j < 1 / 2) ∧
+                    ∀ (j : ℤ),
+                      x (j + 1) = 3 * x j - 4 * y j + ↑(Bgs.CarryTransportConstituents.periodicDigit m I j) ∧
+                        y (j + 1) = -2 * x j + 3 * y j - ↑(Bgs.CarryTransportConstituents.periodicDigit m I j)
+'Bgs.CarryTransportConstituents.binary_sphere_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.weighted_support_count.{u_1} {ι : Type u_1} (D : Finset ι) (t A : ℕ) (s : ι → ℕ) (z : ℝ)
+  (hz : 0 ≤ z) (hs : ∀ b ∈ D, 0 < s b ∧ s b ≤ t)
+  (hc : ∀ k ∈ Finset.range (t + 1), {b ∈ D | s b = k}.card ≤ t.choose k * A ^ k) :
+  ∑ b ∈ D, z ^ s b ≤ (1 + ↑A * z) ^ t - 1
+'Bgs.CarryTransportConstituents.weighted_support_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.homogeneous_periodic_zero (s : ℝ) (m : ℕ) (x y : ℕ → ℝ) (hs : s ^ 2 = 2) (hsp : 0 < s)
+  (hm : 0 < m) (hstep : ∀ (j : ℕ), x (j + 1) = 3 * x j - 4 * y j ∧ y (j + 1) = -2 * x j + 3 * y j)
+  (hper : x m = x 0 ∧ y m = y 0) : x 0 = 0 ∧ y 0 = 0
+'Bgs.CarryTransportConstituents.homogeneous_periodic_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.cyclic_word_initial_unique (m : ℕ) (x y X Y a b : ℕ → ℝ) (hm : 0 < m)
+  (hstep : ∀ (j : ℕ), x (j + 1) = 3 * x j - 4 * y j + a j ∧ y (j + 1) = -2 * x j + 3 * y j + b j)
+  (hstep' : ∀ (j : ℕ), X (j + 1) = 3 * X j - 4 * Y j + a j ∧ Y (j + 1) = -2 * X j + 3 * Y j + b j)
+  (hper : x m = x 0 ∧ y m = y 0) (hper' : X m = X 0 ∧ Y m = Y 0) : x 0 = X 0 ∧ y 0 = Y 0
+'Bgs.CarryTransportConstituents.cyclic_word_initial_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CarryTransportConstituents.same_set_nonzero_carry_bracket.{u_1} {ι : Type u_1} (D : Finset ι) (q t A : ℕ)
+  (hq : 0 < q) (support : ℕ → ι → ℕ) (σ : ι → ℝ) (g : ℝ) (hg : 0 ≤ g)
+  (hs : ∀ b ∈ D, ∑ i ∈ Finset.range q, ↑(support i b) ≤ σ b)
+  (hblock : ∀ i ∈ Finset.range q, ∀ b ∈ D, 0 < support i b ∧ support i b ≤ t)
+  (hc : ∀ i ∈ Finset.range q, ∀ k ∈ Finset.range (t + 1), {b ∈ D | support i b = k}.card ≤ t.choose k * A ^ k) :
+  ∑ b ∈ D, Real.exp (-g * σ b) ≤ (1 + ↑A * Real.exp (-g * ↑q)) ^ t - 1
+'Bgs.CarryTransportConstituents.same_set_nonzero_carry_bracket' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CarryTransportConstituents.positive_pushforward_price.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} [DecidableEq κ]
+  (A : Finset ι) (D : Finset κ) (P : ι → κ) (K : ℕ) (w : ι → ℝ) (v : κ → ℝ) (hm : ∀ a ∈ A, P a ∈ D)
+  (hw : ∀ a ∈ A, w a ≤ v (P a)) (hv : ∀ b ∈ D, 0 ≤ v b) (hk : ∀ b ∈ D, {a ∈ A | P a = b}.card ≤ K) :
+  ∑ a ∈ A, w a ≤ ↑K * ∑ b ∈ D, v b
+'Bgs.CarryTransportConstituents.positive_pushforward_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0

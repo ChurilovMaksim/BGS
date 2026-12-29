@@ -158,7 +158,8 @@ def check_external_epoch(root, epoch):
              'EXT-TIKHOMIROV-2018-COVARIANCE',
              'EXT-CHHAIBI-NAJNUDEL-2026-CIRCULAR-GMC',
              'EXT-BERTACCO-2023-SUBCRITICAL-GMC',
-             'EXT-BUFETOV-2019-EXCESS', 'EXT-BOURGADE-SODIN-ZEITOUNI-2026-EXCESS'}
+             'EXT-BUFETOV-2019-EXCESS', 'EXT-BOURGADE-SODIN-ZEITOUNI-2026-EXCESS',
+             'EXT-LI-SZE-2008-NUMERICAL-RANGE'}
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')
@@ -173,6 +174,8 @@ def check_external_epoch(root, epoch):
         rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
         raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
         require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted Paley-Wiener contract differs: '+key)
+    li_sze={name:value for name,value in active['EXT-LI-SZE-2008-NUMERICAL-RANGE'].items() if name!='metadata_audit'}
+    require(hashlib.sha256(json.dumps(li_sze,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')).hexdigest()=='8bc9687fb7d247e4c9654eedc94500b5ec5a5e9011cca83451aece00b41cddc5','reviewed Li-Sze contract differs')
     amended={}
     for row in external_amendments(root):
         require(isinstance(row,dict) and

@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle38/independent.py", line 49, in <module>
+    v=winding(xs)
+      ^^^^^^^^^^^
+  File "/workspace/shared/bgs-editor-fm-cycle38/independent.py", line 35, in winding
+    check(sum(ds)==0,'centered exact displacement')
+  File "/workspace/shared/bgs-editor-fm-cycle38/independent.py", line 18, in check
+    raise ArithmeticError(description)
+ArithmeticError: centered exact displacement

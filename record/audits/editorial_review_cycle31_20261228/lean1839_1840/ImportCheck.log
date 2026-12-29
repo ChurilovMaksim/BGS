@@ -1,0 +1,222 @@
+Bgs.DirectionalCompression.symmetric_expansion.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (H : E →ₗ[ℂ] E) (hH : H.IsSymmetric) (x : E) :
+  (inner ℂ x (H x)).re = ∑ i, hH.eigenvalues ⋯ i * ‖inner ℂ ((hH.eigenvectorBasis ⋯) i) x‖ ^ 2
+'Bgs.DirectionalCompression.symmetric_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.high_coord_lower.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (H : E →ₗ[ℂ] E) (hH : H.IsSymmetric) (y : ℝ) (x : E)
+  (hz : ∀ i ∉ Bgs.DirectionalCompression.highIndices H hH y, inner ℂ ((hH.eigenvectorBasis ⋯) i) x = 0) :
+  y * ‖x‖ ^ 2 ≤ (inner ℂ x (H x)).re
+'Bgs.DirectionalCompression.high_coord_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.low_coord_strict.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (H : E →ₗ[ℂ] E) (hH : H.IsSymmetric) (y : ℝ) (x : E) (hx : x ≠ 0)
+  (hz : ∀ i ∈ Bgs.DirectionalCompression.highIndices H hH y, inner ℂ ((hH.eigenvectorBasis ⋯) i) x = 0) :
+  (inner ℂ x (H x)).re < y * ‖x‖ ^ 2
+'Bgs.DirectionalCompression.low_coord_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.highSynthesis_coord_zero.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (H : E →ₗ[ℂ] E) (hH : H.IsSymmetric) (y : ℝ)
+  (f : ↥(Bgs.DirectionalCompression.highIndices H hH y) → ℂ) (i : Fin (Module.finrank ℂ E))
+  (hi : i ∉ Bgs.DirectionalCompression.highIndices H hH y) :
+  inner ℂ ((hH.eigenvectorBasis ⋯) i) ((Bgs.DirectionalCompression.highSynthesis H hH y) f) = 0
+'Bgs.DirectionalCompression.highSynthesis_coord_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.highSynthesis_injective.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (H : E →ₗ[ℂ] E) (hH : H.IsSymmetric) (y : ℝ) :
+  Function.Injective ⇑(Bgs.DirectionalCompression.highSynthesis H hH y)
+'Bgs.DirectionalCompression.highSynthesis_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.highCount_le_rank.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (H : E →ₗ[ℂ] E) (hH : H.IsSymmetric) (R : E →ₗ[ℂ] E) (y : ℝ)
+  (hker : ∀ x ∈ R.ker, x ≠ 0 → (inner ℂ x (H x)).re < y * ‖x‖ ^ 2) :
+  Bgs.DirectionalCompression.highCount H hH y ≤ Module.finrank ℂ ↥R.range
+'Bgs.DirectionalCompression.highCount_le_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.highCount_compare.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (H K : E →ₗ[ℂ] E) (hH : H.IsSymmetric) (hK : K.IsSymmetric) (R : E →ₗ[ℂ] E) (y : ℝ)
+  (hagree : ∀ x ∈ R.ker, (inner ℂ x (K x)).re = (inner ℂ x (H x)).re) :
+  Bgs.DirectionalCompression.highCount K hK y ≤ Bgs.DirectionalCompression.highCount H hH y + Module.finrank ℂ ↥R.range
+'Bgs.DirectionalCompression.highCount_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.directional_symmetric.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (A : E →ₗ[ℂ] E) (z : ℂ) : (Bgs.DirectionalCompression.directional A z).IsSymmetric
+'Bgs.DirectionalCompression.directional_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.directional_quadratic.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (A : E →ₗ[ℂ] E) (z : ℂ) (v : E) :
+  (inner ℂ v ((Bgs.DirectionalCompression.directional A z) v)).re = (star z * inner ℂ v (A v)).re
+'Bgs.DirectionalCompression.directional_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.directional_count_stability.{u_1} {E : Type u_1} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] (A R : E →ₗ[ℂ] E) (z : ℂ) (y : ℝ) :
+  Bgs.DirectionalCompression.directionalCount (A + R) z y ≤
+      Bgs.DirectionalCompression.directionalCount A z y + Module.finrank ℂ ↥R.range ∧
+    Bgs.DirectionalCompression.directionalCount A z y ≤
+      Bgs.DirectionalCompression.directionalCount (A + R) z y + Module.finrank ℂ ↥R.range
+'Bgs.DirectionalCompression.directional_count_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.high_intersects.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (H : E →ₗ[ℂ] E) (hH : H.IsSymmetric) (y : ℝ) (G : Submodule ℂ E)
+  (hcod : Module.finrank ℂ ↥Gᗮ < Bgs.DirectionalCompression.highCount H hH y) :
+  ∃ x ∈ G, x ≠ 0 ∧ y * ‖x‖ ^ 2 ≤ (inner ℂ x (H x)).re
+'Bgs.DirectionalCompression.high_intersects' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.weighted_edge (u v : ℕ → ℝ) (j : ℕ) (hu0 : u 0 = 0) (hv0 : v 0 = 0) (hup : 0 < u (j + 1))
+  (huj : j ≠ 0 → 0 < u j) :
+  (1 - u j / u (j + 1)) * v (j + 1) ^ 2 + (1 - u (j + 1) / u j) * v j ^ 2 ≤ (v (j + 1) - v j) ^ 2
+'Bgs.DirectionalCompression.weighted_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.dirichlet_poincare_ground_state (u v : ℕ → ℝ) (T : ℕ) (lam : ℝ) (hu0 : u 0 = 0)
+  (hv0 : v 0 = 0) (huT : u (T + 1) = 0) (hu : ∀ (j : ℕ), 0 < j → j ≤ T → 0 < u j)
+  (hrec : ∀ j < T, 2 * u (j + 1) - u j - u (j + 2) = lam * u (j + 1)) :
+  lam * ∑ j ∈ Finset.range T, v (j + 1) ^ 2 ≤ ∑ j ∈ Finset.range T, (v (j + 1) - v j) ^ 2 + v T ^ 2
+'Bgs.DirectionalCompression.dirichlet_poincare_ground_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.dirAngle_mul (T : ℕ) : (↑T + 1) * Bgs.DirectionalCompression.dirAngle T = Real.pi
+'Bgs.DirectionalCompression.dirAngle_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.dirSine_zero (T : ℕ) : Bgs.DirectionalCompression.dirSine T 0 = 0
+'Bgs.DirectionalCompression.dirSine_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.dirSine_terminal (T : ℕ) : Bgs.DirectionalCompression.dirSine T (T + 1) = 0
+'Bgs.DirectionalCompression.dirSine_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.dirSine_recurrence (T j : ℕ) :
+  2 * Bgs.DirectionalCompression.dirSine T (j + 1) - Bgs.DirectionalCompression.dirSine T j -
+      Bgs.DirectionalCompression.dirSine T (j + 2) =
+    (2 - 2 * Real.cos (Bgs.DirectionalCompression.dirAngle T)) * Bgs.DirectionalCompression.dirSine T (j + 1)
+'Bgs.DirectionalCompression.dirSine_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.dirSine_pos (T j : ℕ) (hj : 0 < j) (hjt : j ≤ T) : 0 < Bgs.DirectionalCompression.dirSine T j
+'Bgs.DirectionalCompression.dirSine_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.dirichlet_poincare (v : ℕ → ℝ) (T : ℕ) (hv0 : v 0 = 0) :
+  (2 - 2 * Real.cos (Bgs.DirectionalCompression.dirAngle T)) * ∑ j ∈ Finset.range T, v (j + 1) ^ 2 ≤
+    ∑ j ∈ Finset.range T, (v (j + 1) - v j) ^ 2 + v T ^ 2
+'Bgs.DirectionalCompression.dirichlet_poincare' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.dirichlet_adjacent (v : ℕ → ℝ) (T : ℕ) (hv0 : v 0 = 0) :
+  ∑ j ∈ Finset.range T, v (j + 1) * v j ≤
+    Real.cos (Bgs.DirectionalCompression.dirAngle T) * ∑ j ∈ Finset.range T, v (j + 1) ^ 2
+'Bgs.DirectionalCompression.dirichlet_adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.dirAngle_cos_nonneg (T : ℕ) (hT : 0 < T) :
+  0 ≤ Real.cos (Bgs.DirectionalCompression.dirAngle T)
+'Bgs.DirectionalCompression.dirAngle_cos_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.dirSine_normSq (T : ℕ) (hT : 0 < T) :
+  ∑ j ∈ Finset.range T, Bgs.DirectionalCompression.dirSine T (j + 1) ^ 2 = (↑T + 1) / 2
+'Bgs.DirectionalCompression.dirSine_normSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.dirichlet_vector_clock.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (v : ℕ → E) (z : ℂ) (T : ℕ) (hz : ‖z‖ = 1) (hvT : v T = 0) :
+  ∑ j ∈ Finset.range T, (star z * inner ℂ (v j) (v (j + 1))).re ≤
+    Real.cos (Bgs.DirectionalCompression.dirAngle T) * ∑ j ∈ Finset.range T, ‖v j‖ ^ 2
+'Bgs.DirectionalCompression.dirichlet_vector_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.defect_inner_telescope.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (D F0 : E →ₗ[ℂ] E) (T : ℕ) (x y : E) (hF : ∀ (a b : E), inner ℂ (F0 a) (F0 b) = inner ℂ a b - inner ℂ (D a) (D b)) :
+  ∑ j ∈ Finset.range T, inner ℂ (F0 ((D ^ j) x)) (F0 ((D ^ j) y)) = inner ℂ x y - inner ℂ ((D ^ T) x) ((D ^ T) y)
+'Bgs.DirectionalCompression.defect_inner_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.defect_contraction.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (D F0 : E →ₗ[ℂ] E) (hF : ∀ (a b : E), inner ℂ (F0 a) (F0 b) = inner ℂ a b - inner ℂ (D a) (D b)) (x : E) :
+  ‖F0 x‖ ≤ ‖x‖
+'Bgs.DirectionalCompression.defect_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.gram_expansion.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] {F : Type u_2} [NormedAddCommGroup F] [InnerProductSpace ℂ F] [FiniteDimensional ℂ F]
+  (T : E →ₗ[ℂ] F) (x : E) : ‖T x‖ ^ 2 = ∑ i, T.singularValues ↑i ^ 2 * ‖inner ℂ ((⋯.eigenvectorBasis ⋯) i) x‖ ^ 2
+'Bgs.DirectionalCompression.gram_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.singularValue_basis_norm.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] {F : Type u_2} [NormedAddCommGroup F] [InnerProductSpace ℂ F]
+  [FiniteDimensional ℂ F] (T : E →ₗ[ℂ] F) (i : Fin (Module.finrank ℂ E)) :
+  T.singularValues ↑i = ‖T ((⋯.eigenvectorBasis ⋯) i)‖
+'Bgs.DirectionalCompression.singularValue_basis_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.contraction_singularValues.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] {F : Type u_2} [NormedAddCommGroup F] [InnerProductSpace ℂ F]
+  [FiniteDimensional ℂ F] (T : E →ₗ[ℂ] F) (hc : ∀ (x : E), ‖T x‖ ≤ ‖x‖) (i : ℕ) : T.singularValues i ≤ 1
+'Bgs.DirectionalCompression.contraction_singularValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.exists_defect.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (D : E →ₗ[ℂ] E) (hc : ∀ (v : E), ‖D v‖ ≤ ‖v‖) :
+  ∃ F0, ∀ (x : E), ‖F0 x‖ ^ 2 = ‖x‖ ^ 2 - ‖D x‖ ^ 2
+'Bgs.DirectionalCompression.exists_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.exists_defect_bilinear.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (D : E →ₗ[ℂ] E) (hc : ∀ (x : E), ‖D x‖ ≤ ‖x‖) :
+  ∃ F0, ∀ (x y : E), inner ℂ (F0 x) (F0 y) = inner ℂ x y - inner ℂ (D x) (D y)
+'Bgs.DirectionalCompression.exists_defect_bilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.contraction_powers.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (D : E →ₗ[ℂ] E) (hc : ∀ (x : E), ‖D x‖ ≤ ‖x‖) (n : ℕ) (x : E) : ‖(D ^ n) x‖ ≤ ‖x‖
+'Bgs.DirectionalCompression.contraction_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.directional_power_bound.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (D : E →ₗ[ℂ] E) (z : ℂ) (t : ℕ) (e : ℝ) (hz : ‖z‖ = 1) (he : 0 ≤ e)
+  (hD : ∀ (x : E), ‖D x‖ ≤ ‖x‖) (x : E) (hsmall : ‖(D ^ (t + 1)) x‖ ≤ e * ‖x‖) :
+  (inner ℂ x ((Bgs.DirectionalCompression.directional D z) x)).re ≤
+    (Real.cos (Bgs.DirectionalCompression.dirAngle (t + 1)) + e + e ^ 2) * ‖x‖ ^ 2
+'Bgs.DirectionalCompression.directional_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.directional_power_count.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (D J : E →ₗ[ℂ] E) (z : ℂ) (t : ℕ) (e y : ℝ) (hz : ‖z‖ = 1) (he : 0 ≤ e)
+  (hgap : Real.cos (Bgs.DirectionalCompression.dirAngle (t + 1)) + e + e ^ 2 < y) (hD : ∀ (x : E), ‖D x‖ ≤ ‖x‖)
+  (hJ : ∀ (x : E), ‖(D ^ (t + 1) - J) x‖ ≤ e * ‖x‖) :
+  Bgs.DirectionalCompression.directionalCount D z y ≤ Module.finrank ℂ ↥J.range
+'Bgs.DirectionalCompression.directional_power_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.codim_inf_le.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (G H : Submodule ℂ E) :
+  Module.finrank ℂ ↥(G ⊓ H)ᗮ ≤ Module.finrank ℂ ↥Gᗮ + Module.finrank ℂ ↥Hᗮ
+'Bgs.DirectionalCompression.codim_inf_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.codim_inf_ker_le.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (G : Submodule ℂ E) (R : E →ₗ[ℂ] E) :
+  Module.finrank ℂ ↥(G ⊓ R.ker)ᗮ ≤ Module.finrank ℂ ↥Gᗮ + Module.finrank ℂ ↥R.range
+'Bgs.DirectionalCompression.codim_inf_ker_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.high_span_dimension.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (H : E →ₗ[ℂ] E) (hH : H.IsSymmetric) (y : ℝ) :
+  Module.finrank ℂ ↥(Bgs.DirectionalCompression.highSynthesis H hH y).range =
+    Bgs.DirectionalCompression.highCount H hH y
+'Bgs.DirectionalCompression.high_span_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.high_span_orthogonal_strict.{u_1} {E : Type u_1} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] (H : E →ₗ[ℂ] E) (hH : H.IsSymmetric) (y : ℝ) (x : E) (hx : x ≠ 0)
+  (horth : x ∈ (Bgs.DirectionalCompression.highSynthesis H hH y).rangeᗮ) : (inner ℂ x (H x)).re < y * ‖x‖ ^ 2
+'Bgs.DirectionalCompression.high_span_orthogonal_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.frameProject_apply.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  {ι : Type u_2} [Fintype ι] (v : ι → E) (x : E) :
+  (Bgs.DirectionalCompression.frameProject v) x = ∑ i, inner ℂ (v i) x • v i
+'Bgs.DirectionalCompression.frameProject_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.scalar_compression_exact.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] {ι : Type u_2} [Fintype ι] [DecidableEq ι] (v : ι → E) (A : E →ₗ[ℂ] E) (w : ℂ)
+  (_hv : Orthonormal ℂ v) (hA : ∀ (i j : ι), inner ℂ (v i) (A (v j)) = if i = j then w else 0) :
+  Bgs.DirectionalCompression.frameProject v ∘ₗ A ∘ₗ Bgs.DirectionalCompression.frameProject v =
+    w • Bgs.DirectionalCompression.frameProject v
+'Bgs.DirectionalCompression.scalar_compression_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.frameProject_rank.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  {ι : Type u_2} [Fintype ι] (v : ι → E) (hv : Orthonormal ℂ v) :
+  Module.finrank ℂ ↥(Bgs.DirectionalCompression.frameProject v).range = Fintype.card ι
+'Bgs.DirectionalCompression.frameProject_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.frameProject_idempotent.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] {ι : Type u_2} [Fintype ι] (v : ι → E) (hv : Orthonormal ℂ v) :
+  Bgs.DirectionalCompression.frameProject v ∘ₗ Bgs.DirectionalCompression.frameProject v =
+    Bgs.DirectionalCompression.frameProject v
+'Bgs.DirectionalCompression.frameProject_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.frameProject_symmetric.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] {ι : Type u_2} [Fintype ι] (v : ι → E) :
+  (Bgs.DirectionalCompression.frameProject v).IsSymmetric
+'Bgs.DirectionalCompression.frameProject_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.compression_perturbation_unchanged.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] {ι : Type u_2} [Fintype ι] (v : ι → E) (A R : E →ₗ[ℂ] E) (hR : ∀ (i : ι), R (v i) = 0) :
+  Bgs.DirectionalCompression.frameProject v ∘ₗ (A + R) ∘ₗ Bgs.DirectionalCompression.frameProject v =
+    Bgs.DirectionalCompression.frameProject v ∘ₗ A ∘ₗ Bgs.DirectionalCompression.frameProject v
+'Bgs.DirectionalCompression.compression_perturbation_unchanged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.DirectionalCompression.subspace_lower_count.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (H : E →ₗ[ℂ] E) (hH : H.IsSymmetric) (y : ℝ) (G : Submodule ℂ E)
+  (hG : ∀ v ∈ G, y * ‖v‖ ^ 2 ≤ (inner ℂ v (H v)).re) : Module.finrank ℂ ↥G ≤ Bgs.DirectionalCompression.highCount H hH y
+'Bgs.DirectionalCompression.subspace_lower_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.erasure_rank_necessary.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (A R : E →ₗ[ℂ] E) (z : ℂ) (y : ℝ)
+  (hstrict : ∀ (x : E), x ≠ 0 → (star z * inner ℂ x ((A + R) x)).re < y * ‖x‖ ^ 2) :
+  Bgs.DirectionalCompression.directionalCount A z y ≤ Module.finrank ℂ ↥R.range
+'Bgs.DirectionalCompression.erasure_rank_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.scalar_compression_rank_bound.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] {ι : Type u_2} [Fintype ι] (v : ι → E) (A : E →ₗ[ℂ] E) (z : ℂ) (y : ℝ)
+  (hz : ‖z‖ = 1) (hv : Orthonormal ℂ v)
+  (hA :
+    Bgs.DirectionalCompression.frameProject v ∘ₗ A ∘ₗ Bgs.DirectionalCompression.frameProject v =
+      (↑y * z) • Bgs.DirectionalCompression.frameProject v) :
+  Fintype.card ι ≤ Bgs.DirectionalCompression.directionalCount A z y
+'Bgs.DirectionalCompression.scalar_compression_rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.span_family_dim_le.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  {ι : Type u_2} [Fintype ι] (v : ι → E) : Module.finrank ℂ ↥(Submodule.span ℂ (Set.range v)) ≤ Fintype.card ι
+'Bgs.DirectionalCompression.span_family_dim_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.compression_step_budget.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] {ι : Type u_2} [Fintype ι] (v : ι → E) (A : E →ₗ[ℂ] E)
+  (G : Submodule ℂ E) :
+  have S :=
+    Submodule.span ℂ (Set.range v) ⊔ Submodule.span ℂ (Set.range fun i => A (v i)) ⊔
+      Submodule.span ℂ (Set.range fun i => (LinearMap.adjoint A) (v i));
+  Module.finrank ℂ ↥(G ⊓ Sᗮ)ᗮ ≤ Module.finrank ℂ ↥Gᗮ + 3 * Fintype.card ι
+'Bgs.DirectionalCompression.compression_step_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.DirectionalCompression.compression_step_orthogonality.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] {ι : Type u_2} [Fintype ι] (v : ι → E) (A : E →ₗ[ℂ] E) (x : E)
+  (hx :
+    x ∈
+      (Submodule.span ℂ (Set.range v) ⊔ Submodule.span ℂ (Set.range fun i => A (v i)) ⊔
+          Submodule.span ℂ (Set.range fun i => (LinearMap.adjoint A) (v i)))ᗮ)
+  (i : ι) : inner ℂ (v i) x = 0 ∧ inner ℂ (v i) (A x) = 0 ∧ inner ℂ x (A (v i)) = 0
+'Bgs.DirectionalCompression.compression_step_orthogonality' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0

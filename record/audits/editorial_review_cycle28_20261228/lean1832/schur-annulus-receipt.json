@@ -1,0 +1,261 @@
+{
+  "baseline": "6ccc2bd194f5b5dacb330150811df50066db1a85",
+  "public_baseline_equivalent": "6ccc2bd194f5b5dacb330150811df50066db1a85",
+  "tree": "c84d2b59594547dffeb071337322cea5855aa6cb",
+  "new_path": "formalization/Bgs/SchurAnnulus.lean",
+  "new_sha256": "a0cbb459b5e47d568438a284aae9dd4258c6a110749b4acf5b3d372be86c2301",
+  "new_bytes": 19044,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "90c784b9cdbb7064658fb1f6261e94113f37d690efaef686af2cdca480dbcca9",
+  "required_root_import": "import Bgs.SchurAnnulus",
+  "existing_formalization_path": "formalization/Bgs/StrictSubcubicInverseLogSquaredFinite.lean",
+  "existing_formalization_sha256": "bc6cc1ac918baa344fa8234996b26ca1616132621ce161e04ffbe639713e2cc5",
+  "claim": "BGS-TRACE-1832",
+  "claim_entry_sha256": "def29ae5ae616e6adcd5737d2749f785e080815433380dfb31f9c783ef73f83d",
+  "math_source": "mathematics/fixed-map/hard-monitor-strict-subcubic-inverse-log-squared.md",
+  "math_source_sha256": "99732a11995b39835cd219df8ee086c8edd37384af31f88d22f95193057905f3",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.Analysis.Complex.Basic": {
+      "source_path": "Mathlib/Analysis/Complex/Basic.lean",
+      "source_sha256": "a3bcb36c68213d371e7a48bc84c2b70b6595fdf7de424fe1f84b98c95e2f39db",
+      "local_compiled_olean_sha256": "0bf6347c2d1b295f8746dce5ad1a6b90629987116dc2d76dbc3374571ea1daea"
+    },
+    "Mathlib.LinearAlgebra.Matrix.Trace": {
+      "source_path": "Mathlib/LinearAlgebra/Matrix/Trace.lean",
+      "source_sha256": "8053b04dc1c67b3a7d14262acc43b574e521940085e031726947f3c2241b7a73",
+      "local_compiled_olean_sha256": "20533a776b153d9fb17a35c6306393dd12a4fb50d1487b8b298fb1e951bc23de"
+    },
+    "Mathlib.LinearAlgebra.Matrix.Block": {
+      "source_path": "Mathlib/LinearAlgebra/Matrix/Block.lean",
+      "source_sha256": "67732b3a0aecc12968edfc5333d5da4d723f8888541427a6d833f57301599ae3",
+      "local_compiled_olean_sha256": "03efbe9bfb226a6e7d196c7f2493eb1a5d5f368730371b5a5b8db362572cf36c"
+    },
+    "Mathlib.LinearAlgebra.Matrix.Charpoly.Basic": {
+      "source_path": "Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean",
+      "source_sha256": "584eb12d39eacb591155c98cfa2089479d88cfdea8eb5f31ba5ed687de200a9a",
+      "local_compiled_olean_sha256": "02aff73ad08e319f9aa27cb426b41d4832edf85d102d77c2ef7f98fe23375ce9"
+    },
+    "Mathlib.Algebra.Polynomial.Roots": {
+      "source_path": "Mathlib/Algebra/Polynomial/Roots.lean",
+      "source_sha256": "162d86710afc10cc3ed158236994ed020e589f7fa15d5b39a30bd3e1f153080c",
+      "local_compiled_olean_sha256": "488f2e1dde52dd2f618b922e7b22efa6c6dce9f9791985a3a616eac422ac60f8"
+    },
+    "Mathlib.LinearAlgebra.Matrix.ConjTranspose": {
+      "source_path": "Mathlib/LinearAlgebra/Matrix/ConjTranspose.lean",
+      "source_sha256": "10ace10899567db7c2ccd38c0e89e3bdca2261494975a42d3b1a5535c9e3b1b6",
+      "local_compiled_olean_sha256": "c4169d480a96f5790b34458e8c4fd6e3d816b3dbefb35adaff27b22848661d3b"
+    },
+    "Mathlib.Analysis.SpecialFunctions.Pow.Real": {
+      "source_path": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
+      "source_sha256": "1f4e64fc28a20f4e19291a94dafd68daa82588b46f6ee5b9203df373ba595fa3",
+      "local_compiled_olean_sha256": "db2ea8233d5b8ea5d867e6047f110262136eb422264207004b7738579ffc839a"
+    },
+    "Mathlib.Tactic.Linarith": {
+      "source_path": "Mathlib/Tactic/Linarith.lean",
+      "source_sha256": "0581fd9f80f34d728ad628e7c1fb5a93d36cb9cb48d469fbc797869e83ebe0a6",
+      "local_compiled_olean_sha256": "f87d414cd6ee07958edb9eb1ccb405173ee00e2df9dbbbffdb526a485c92d322"
+    },
+    "Mathlib.Tactic.Ring": {
+      "source_path": "Mathlib/Tactic/Ring.lean",
+      "source_sha256": "d3ef5c49ebbd1108ce3f935e5ad95485e143abf02f28c027dba4bb6f3be8196e",
+      "local_compiled_olean_sha256": "0d6d9cfc5fb5f47b125e7a85bb0126257337c279edd7a735f4c5aaf810e38061"
+    }
+  },
+  "baseline_project_config": {
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1"
+  },
+  "compiler_version": "Lean 4.33.1 commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "compiler_exit": 0,
+  "compiler_command": "lake env lean --root=<isolated module root> -o <isolated module root>/Bgs/SchurAnnulus.olean <isolated module root>/Bgs/SchurAnnulus.lean",
+  "theorem_statement_sha256": {
+    "hsSq_nonneg": "59c0d2740ee2ed57d182820384708e1253e7805149ccce3095925c1392606607",
+    "hsSq_conjTranspose": "06ef6dcb6b55c798b1ab7f0144def81da7096f3aa424a0aa2c66ee65c24bfe55",
+    "column_unit": "ba4b3179c401cc039578fce569ffbf9be30169b6de8188ba79a4f4150b9d1e31",
+    "row_unit": "128820f51ca60fbef0f771969d76bada510a56d42e32da4a1a4b7b3d8b03b8bc",
+    "outward_defect": "706363d66bc2ee9aa3207b6f1fae9cc377fbc3175384d39814d3a8a3da18f345",
+    "inward_defect": "9c6af7ac4ccc9a831cf82b8baac8b8804166e86a2729ab8835fd4d9ae151a1fd",
+    "diagonal_mass_lower": "416f1945f67b2167f5bf15f0bde1d88e32303047c03cfa3d3610fb91131f9fb2",
+    "two_sided_unitary_defect": "7bdb356daffb760ebb6b673c88a1f431cdcc83ad725f94a6a4aaf0a69554d597",
+    "hsSq_eq_trace": "086a26300b6c3821a422d480b3c5a3a3255b7dfd2ccba752f8c773640c4056c3",
+    "projection_conjugation_defect": "1c6372e162e83c98e258124cabe756755535bc1ff62857ec0b877b624d7c879d",
+    "coordinateProjection_selfAdjoint": "4aa7641126ab24f6bb23c773d4f97448dced244468c14dbd2d41c9755855f9da",
+    "coordinateProjection_idempotent": "ca5ad5dad231c5e7de5d021ac1e0447c52a99dd06ba12cc049df54dadaabf951",
+    "coordinateProjection_trace": "e5fa8ca42417910e3c6525645d73108d687598a0ee9e223ca942288a6e403356",
+    "compressed_mass": "020a13828151d5710942d848384bbc2cc6b1397634035ce6462b75ff989f747c",
+    "coordinate_temporal_defect": "57558ddf9b58ff06a3e872d7807f17160260571b434192b5b39adff4f88c9093",
+    "triangular_diagonal_mul": "fdf5d1acadd443a75ac3da9172ab71f13de4a291d086dd8e7aadab2fd575fb50",
+    "triangular_diagonal_pow": "55932952c71a196688b6e4f9b409c128cba4968f6fb2a968e59f52c1109b516b",
+    "triangular_trace_pow": "792eec4c4251203b5ab20655100dc7db4fcfe43dadbd59080a8d01cab4d46700",
+    "diagonal_trace_tail": "4739c85caeaa869f6881d9ae4699cbd8e58380302ccfa51d085007d78f7beae6",
+    "triangular_trace_tail": "94bac2e758ca8de6aa9ca13ce6eda28e7387265f1a997c5a1fd808ea38a867a8",
+    "similarity_pow": "cb5567634a98b05b0a861bdd4eb2c0118ab716a5cfd0a83d8ce0030615e8c03c",
+    "similarity_trace_pow": "8ddacc9944091a1d1f317d34ad75b493f8ff66029da37a4576caea43fe2acc46",
+    "triangular_roots": "5814ad501d521673e5bf7e46ffa3fc90839d9face421640201cff98d6f2fb5ae",
+    "triangular_annulus_count": "f98e303861b38689ed0bc44b8bc574ce8957c66211fff939926ab6bf4998966e",
+    "similarity_annulus_count": "02d0f493485e355d39b67c92629189160559fe30b031ed297339d38422c9037d",
+    "log_cubed_tail": "5e6b4e26776d261e7a0c38b49f7aa03ab46ad274001dedbd4ffa59d1516ead06",
+    "algebraic_trace_tail": "1f3df0d6f1db91e019699673899923667513c2ce083c92ba19a6634a3ecf2867",
+    "count_to_log_cubed_trace": "c6d997d079a57cf963a331cb4a9336b2b98a4274c9edb6373001ec127450ed49"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.SchurAnnulus.coordinateProjection_selfAdjoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SchurAnnulus.coordinateProjection_idempotent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SchurAnnulus.coordinateProjection_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SchurAnnulus.compressed_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SchurAnnulus.coordinate_temporal_defect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SchurAnnulus.hsSq_eq_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SchurAnnulus.projection_conjugation_defect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SchurAnnulus.hsSq_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SchurAnnulus.hsSq_conjTranspose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SchurAnnulus.column_unit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SchurAnnulus.row_unit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SchurAnnulus.outward_defect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SchurAnnulus.inward_defect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SchurAnnulus.diagonal_mass_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SchurAnnulus.two_sided_unitary_defect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SchurAnnulus.similarity_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SchurAnnulus.similarity_trace_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SchurAnnulus.triangular_roots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SchurAnnulus.triangular_annulus_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SchurAnnulus.similarity_annulus_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SchurAnnulus.algebraic_trace_tail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SchurAnnulus.count_to_log_cubed_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SchurAnnulus.triangular_diagonal_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SchurAnnulus.triangular_diagonal_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SchurAnnulus.triangular_trace_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SchurAnnulus.diagonal_trace_tail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SchurAnnulus.triangular_trace_tail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.SchurAnnulus.log_cubed_tail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "import_axioms": {
+    "Bgs.SchurAnnulus.count_to_log_cubed_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "compiled_local_olean_sha256": "79d33b0d88c64b614e6f64dd84cdd770c0e0cbea179df905216a95e324aedba4",
+  "scope": "28 exact matrix finite and conditional constituents: Schur-coordinate leakage, projection conjugation, algebraic multiplicity, trace exponential tail and log-cubed crossing from supplied algebraic count. Actual native Schur localization, pressure, one-copy gap and BGS remain outside this proof.",
+  "source_addition_patch_sha256": "559356c544916da3cd330d248f8e2b244c334b2927c283b93d41e6c8ff00e989",
+  "compiler_log_sha256": "f409e6f848f83afd2ec79d01d7a75318c85dfa3485c6a8a9c3a3de1a9847a1a4",
+  "import_check_source_sha256": "43b7946ffb50a3abc72172b66c7c6595719f89bf966a738d2faa9da08509ed3a",
+  "import_check_log_sha256": "b716d52bd8188b7efa76cd4d6faa1aa526a7543ebb5a1ae275bd3271b3852072",
+  "named_constituent_mapping_sha256": "f20b53c886bda086d0754f54f23672c56ff386923a40e29eed0b5eeae7b8edae",
+  "independent_replay_script_sha256": "6db1d0e3d21f719259fe7d536178ea5738c317cd51f7c0dc22f96e313e9c2180",
+  "independent_replay_log_sha256": "762c7d7b53d987d7f3988f6a1db93887933f6308f9a5412041b2ea0640ff263a"
+}

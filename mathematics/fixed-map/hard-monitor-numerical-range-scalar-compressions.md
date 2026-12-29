@@ -2,7 +2,7 @@
 
 **Registry:** BGS-TRACE-1839. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate; mandatory exact-head checks remain pending.
 
-**Scoped result and general transfer principle.** Let \(D=PQP\) be the actual broad four-endpoint hard monitor of TRACE-1603 on the fixed tower \(N=41^n\), \(\tau=10^{-80}\), with full ambient dimension \(d=N^4\), and set \(c=(\log(3+2\sqrt2))D_2/2>0\). For a unit phase \(\zeta\), define the Hermitian matrix and its counting function
+**Theorem and transfer principle.** Let \(D=PQP\) be the actual broad four-endpoint hard monitor of TRACE-1603 on the fixed tower \(N=41^n\), \(\tau=10^{-80}\), with full ambient dimension \(d=N^4\), and set \(c=(\log(3+2\sqrt2))D_2/2>0\). For a unit phase \(\zeta\), define the Hermitian matrix and its counting function
 \[
  H_\zeta=(\bar\zeta D+\zeta D^*)/2,\qquad
  n_\zeta(y)=\#\{j:\lambda_j(H_\zeta)\ge y\}.
@@ -37,7 +37,7 @@ uses the backward shift on the date register. Also
 \[
  x^*D x=(O_mx)^* O_m D x + (D^m x)^*D^{m+1}x.
 \]
-The Hermitian part of \(\bar\zeta J_m^*\) is unitarily gauge-equivalent to the real tridiagonal matrix with zero diagonal and off-diagonals \(1/2\); its eigenvectors have entries \(\sin((j+1)k\pi/(m+1))\), \(1\le k\le m\), with zero boundary values at \(j=-1,m\) and eigenvalues \(\cos(k\pi/(m+1))\). The largest value is \(h_m\), also with an arbitrary finite tensor multiplicity. Therefore the real expectation on the kernel is at most \(h_m\|O_mx\|^2+(\epsilon+\epsilon^2)\|x\|^2\). Since \(h_m\ge0\), min--max gives (3). These are **two Dirichlet endpoints**; the mixed boundary for the smallest shifted singular value is not the appropriate finite constant.
+The Hermitian part of \(\bar\zeta J_m^*\) is unitarily gauge-equivalent to the real tridiagonal matrix with zero diagonal and off-diagonals \(1/2\); its eigenvectors have entries \(\sin((j+1)k\pi/(m+1))\), \(1\le k\le m\), with zero boundary values at \(j=-1,m\) and eigenvalues \(\cos(k\pi/(m+1))\). The largest value is \(h_m\), also with an arbitrary finite tensor multiplicity. Therefore the real expectation on the kernel is at most \(h_m\|O_mx\|^2+(\epsilon+\epsilon^2)\|x\|^2\). Since \(h_m\ge0\) and \(O_m\) is contractive, the same bound holds with \(\|x\|^2\) in place of \(\|O_mx\|^2\). The kernel subspace has codimension at most \(q\), so Hermitian min--max gives (3). These are **two Dirichlet endpoints**; the mixed boundary for the smallest shifted singular value is not the appropriate finite constant.
 
 Here is a matching finite lower mechanism. Suppose a subspace \(E_m\) of dimension \(\ell\) obeys, for all \(x\in E_m\),
 \[
@@ -57,7 +57,7 @@ Take the two-ended sine taper \(u_j=\sin((j+1)\pi/(m+1))\), \(0\le j<m\), and
  A_\zeta x=\sum_{j=0}^{m-1}\zeta^{-j}u_jD^j x,\qquad
  B=\sum_{j<m}u_j^2=(m+1)/2.
 \]
-The elementary recurrence yields \(\sum_{j=0}^{m-2}u_ju_{j+1}=h_m B\). On \(E_m\), the expansion of \(\|A_\zeta x\|^2\) differs from \(B\|x\|^2\) by at most \(m^2\eta\|x\|^2\). In \(\bar\zeta(A_\zeta x)^*D A_\zeta x\) only the pairs \(p=j+1\) contribute to the main term; their phase is exactly one after the prefactor. The remaining matrix elements, including the last date \(j+1=m\) against every earlier test, are covered by (4). Since \(|u_j|\le1\), its real part differs from \(h_m B\|x\|^2\) by at most \(m^2\eta\|x\|^2\). The first bound makes \(A_\zeta\) injective on the entire subspace. The quotient differs from \(h_m\) by at most \(2m^2\eta/(B-m^2\eta)\le8m\eta\). Min--max on the image gives (5). This is a uniform quadratic-form bound on a linear space, not a count of individual nearly orthogonal packets or just an averaged trace.
+The elementary recurrence yields \(\sum_{j=0}^{m-2}u_ju_{j+1}=h_m B\). On \(E_m\), the expansion of \(\|A_\zeta x\|^2\) differs from \(B\|x\|^2\) by at most \(m^2\eta\|x\|^2\). In \(\bar\zeta(A_\zeta x)^*D A_\zeta x\), the term indexed by \(p,j\) is \(\zeta^{p-j-1}u_pu_j(D^px)^*D^{j+1}x\). Only \(p=j+1\) contributes to the main term, and its phase factor is exactly one. The remaining matrix elements, including the last date \(j+1=m\) against every earlier test, are covered by (4). Since \(|u_j|\le1\), its real part differs from \(h_m B\|x\|^2\) by at most \(m^2\eta\|x\|^2\). The first bound makes \(A_\zeta\) injective on the entire subspace, since \(B-m^2\eta\ge m/4+1/2>0\). Using \(0\le h_m\le1\), the quotient differs from \(h_m\) by at most \(2m^2\eta/(B-m^2\eta)\le8m\eta\). Min--max on the image gives (5). This is a uniform quadratic-form bound on a linear space, not a count of individual nearly orthogonal packets or just an averaged trace.
 
 ## 2. Transfer to the literal retained quantum matrix
 
@@ -80,7 +80,7 @@ Its two adjacent integers bracket the count by monotonicity of the threshold, in
 
 ## 3. Classical numerical geometry gives exact, robust scalar compressions
 
-For any contraction (indeed any finite matrix) and any \(0<y<1\), set \(K=\min_{|\zeta|=1}n_\zeta(y)\). For a subspace \(G\) of codimension \(g<K\), every directional Hermitian spectral subspace at level \(y\) intersects \(G\) nontrivially. The support function of its compressed numerical range
+For any finite complex matrix and any \(y>0\) (in the contraction application \(y<1\)), set \(K=\min_{|\zeta|=1}n_\zeta(y)\). For a subspace \(G\) of codimension \(g<K\), every directional Hermitian spectral subspace at level \(y\) intersects \(G\) nontrivially. The support function of its compressed numerical range
 \[
       W_G(D)=\{x^*Dx:x\in G,\ \|x\|=1\}
 \]
@@ -92,8 +92,37 @@ More strongly, given \(|w|\le y\), an integer \(k\ge1\), and
 \]
 there is a rank-\(k\) orthogonal projection \(S\) with range in \(G\) satisfying \(SDS=wS\). Inductively choose a unit vector of expectation \(w\) in \(G\) orthogonal to the span of every earlier \(x_i,Dx_i,D^*x_i\). At step \(j\) the excluded codimension is at most \(g+3(j-1)<K\), so the entire disk is still available. The selected vectors are orthonormal, both off-diagonal matrix elements between any pair vanish, and all diagonal entries equal \(w\). This proves the exact identity, not merely a small residual. The chosen subspace may depend on \(w,G\); a single nonzero projection is not asserted to realize different scalar values.
 
-There is also a sharp upper obstruction when \(w=y\zeta\): any such subspace has constant \(H_\zeta\) Rayleigh quotient \(y\), so its rank cannot exceed \(n_\zeta(y)\). Conversely, deleting the full \(H_\zeta\) spectral subspace for \([y,\infty)\), of exactly that codimension, leaves a strict support value below \(y\) in the given direction (or the zero space), and destroys that boundary point. Thus (1) and (2) give the asserted order for the worst-direction deletion scale and for the largest exact scalar-compression rank at **each** boundary phase, not just for an averaged phase. For example, set \(g=0\) and choose \(k=\lceil K/3\rceil\); even with \(g\le K/4\) one may take \(k\) a fixed positive multiple of \(K\). The constants are not claimed sharp. An exact identity \(SDS=wS\) can coexist with a nonzero off-range block \((I-S)DS\); the nilpotent shift itself illustrates why no nonzero complex eigenvalue of \(D\) follows.
+There is also an upper rank obstruction, and a sharp directional erasure statement, when \(w=y\zeta\): any such subspace has constant \(H_\zeta\) Rayleigh quotient \(y\), so its rank cannot exceed \(n_\zeta(y)\). Conversely, deleting the full \(H_\zeta\) spectral subspace for \([y,\infty)\), of exactly that codimension, leaves a strict support value below \(y\) in the given direction (or the zero space), and destroys that boundary point. Thus (1) and (2) give the asserted order for the worst-direction deletion scale and for the largest exact scalar-compression rank at **each** boundary phase, not just for an averaged phase. For example, for \(0\le g<K\) choose \(k=\lceil(K-g)/3\rceil\), because \(3(k-1)<K-g\). Even with \(g\le K/4\), this is a fixed positive multiple of \(K\). This elementary construction gives the correct order, not a sharp rank constant or exact equality at every boundary direction. An exact identity \(SDS=wS\) can coexist with a nonzero off-range block \((I-S)DS\); the nilpotent shift itself illustrates why no nonzero complex eigenvalue of \(D\) follows.
+
+## Exact scalar rank under subspace deletion (classical characterization)
+
+For a finite complex \(d\)-by-\(d\) matrix \(A\) and target \(w\), put
+\[
+k_A(w)=\min_{|\zeta|=1}\#\{j:\lambda_j(\operatorname{Re}(\bar\zeta(A-wI)))\ge0\}.
+\]
+The exact higher-rank numerical-range characterization of [Li and Sze (2008)](https://arxiv.org/abs/0706.1536), Theorem 2.2 (equivalently Theorem 3.1 applied to \(A-wI\)), identifies this integer with the maximal rank of a scalar compression at \(w\); zero rank is allowed by convention. This external theorem is used only in the following refinement; the preceding elementary construction and native Hermitian count do not depend on it. The minimum over phases is attained, since the nonempty set of possible integer counts is finite.
+
+For a prescribed subspace \(G\) of codimension \(g\), write \(A_G=P_GA|_G\). Intersecting each nonnegative directional spectral space of \(\operatorname{Re}(\bar\zeta(A-wI))\) with \(G\) reduces its dimension by at most \(g\). Hermitian min--max and the characterization therefore give \(k_{A_G}(w)\ge\max(k_A(w)-g,0)\). This is sharp:
+\[
+\min_{\operatorname{codim}G=g} k_{A_G}(w)=\max(k_A(w)-g,0)
+\qquad (0\le g\le d).
+\]
+Indeed choose a minimizing phase and let \(G\) be the complement of \(g\) orthonormal eigenvectors of that shifted directional matrix, taking its nonnegative eigenvectors first, then negative eigenvectors if necessary. The compressed directional count is exactly the right side, and the necessary direction of the characterization supplies the matching upper bound. The zero-dimensional case has compression rank zero.
+
+For \(y>0\), set \(K_A(y)=\min_\zeta\#\{j:\lambda_j(\operatorname{Re}(\bar\zeta A))\ge y\}\). Every target with \(|w|\le y\) satisfies \(k_A(w)\ge K_A(y)\), because \(\operatorname{Re}(\bar\zeta w)\le y\). If \(\zeta_*\) minimizes this directional count, then \(w=y\zeta_*\) has \(k_A(w)=K_A(y)\). Thus the sharp rank guaranteed for every disk target and every codimension-\(g\) deletion is
+\[
+\min_{|w|\le y}\min_{\operatorname{codim}G=g} k_{A_G}(w)
+   =\max(K_A(y)-g,0).
+\]
+A target-dependent projection of the guaranteed rank exists whenever that rank is positive: if a larger scalar compression exists, restrict it to a subspace of the required dimension. There is no common projection for all targets, and there is no assertion that the exact maximum at an arbitrary boundary phase is its single directional count. This corollary sharpens the finite scalar geometry but changes neither the native clock exponent nor the matrix-ball and unmonitored boundaries.
+
+Allow also an additive matrix \(R\) of rank at most \(p\), with no norm constraint. The sharp simultaneous bound is
+\[
+\min_{\substack{\operatorname{codim}G=g\\ \operatorname{rank}R\le p}}
+ k_{(A+R)_G}(w)=\max(k_A(w)-g-p,0).
+\]
+For the lower bound, intersect each nonnegative directional spectral space with \(G\cap\ker R\); the loss is at most \(g+p\), and the quadratic forms agree there. For equality, take the minimizing phase \(\zeta\) and the eigenvector deletion just constructed, then choose \(P\) as the projection onto up to \(p\) remaining nonnegative eigenvectors of the shifted Hermitian part. With \(R=-t\zeta P\) and sufficiently large \(t>0\), precisely those eigenvalues become negative and all others in \(G\) are unchanged. The same argument minimized over \(|w|\le y\) gives \(\max(K_A(y)-g-p,0)\). These are worst-case scalar ranks, not optimal matrix-ball multiplicities.
 
 ## Provenance and boundaries
 
-Direct native sources are TRACE-1603 for the operator, TRACE-1307 and TRACE-1825/1834 for the short-time approximation with its pressure exponent, and the colored source SHA-256 `c309ddb4780d267cd5ab3770af613c68bde3f9319ba8ba8f960b7f8809a756fc` for the two-time subspaces. No Robin interpolation, exterior-floor limit or passage to an unbounded radius is used. The result is a directional **Hermitian eigenvalue count and scalar compression law** at finite levels; classical shift identities and numerical-range geometry are not claimed new. For context the finite nilpotent numerical-radius bound is classical (Haagerup and de la Harpe, [published article](https://doi.org/10.1090/S0002-9939-1992-1072339-6)), and the general higher-rank numerical range has a stronger exact half-plane characterization (Li and Sze, [original paper](https://arxiv.org/abs/0706.1536)). Neither characterization is imported as a proof step here. No asymptotic prefactor, individual finite-level complex eigenvalue at the specified phase, common invariant eigenspace, or unmonitored form-factor law follows.
+Direct native sources are TRACE-1603 for the operator, TRACE-1307 and TRACE-1825/1834 for the short-time approximation with its pressure exponent, and the colored source SHA-256 `c309ddb4780d267cd5ab3770af613c68bde3f9319ba8ba8f960b7f8809a756fc` for the two-time subspaces. No Robin interpolation, exterior-floor limit or passage to an unbounded radius is used. The result is a directional **Hermitian eigenvalue count and scalar compression law** at finite levels; classical shift identities and numerical-range geometry are not claimed new. For context the finite nilpotent numerical-radius bound is classical (Haagerup and de la Harpe, [published article](https://doi.org/10.1090/S0002-9939-1992-1072339-6)), and the general higher-rank numerical range has a stronger exact half-plane characterization (Li and Sze, [original paper](https://arxiv.org/abs/0706.1536)). Neither characterization is imported into the self-contained proof above; the separate exact scalar rank refinement explicitly uses Li--Sze. No asymptotic prefactor, individual finite-level complex eigenvalue at the specified phase, common invariant eigenspace, or unmonitored form-factor law follows.

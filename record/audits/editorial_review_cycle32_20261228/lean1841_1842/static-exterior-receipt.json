@@ -1,0 +1,380 @@
+{
+  "baseline": "7c8e7439b4bd6607525d35486728feed258d1f6a",
+  "public_baseline_equivalent": "b06f59dba5d1f81f47143e1118b65cf9f7b79127",
+  "tree": "0e55616d5a9355526aaae1b346aceabb87f4a54e",
+  "new_path": "formalization/Bgs/StaticExterior.lean",
+  "new_sha256": "54cc2324578592a6c3c656ffb6f3b5cac9a806a6fb5c71f49af65468a4638b56",
+  "new_bytes": 40328,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "03155bf7affb26a60cf9671524210ec43d56c7098364d1255aaa242bc2c7a381",
+  "required_root_import": "import Bgs.StaticExterior",
+  "additional_baseline_sources": {
+    "formalization/Bgs/StaticExteriorOccupancyGuard.lean": "8b3360a88ba0fe830be2532a1f7d4a165a27a51c2c2663c03d3ebda78b748a55"
+  },
+  "claim_entries": {
+    "BGS-TRACE-1841": "686a8b9fe3c7502a1b906c912a2db5dca46d90f1833c7e50b5f7b0e1a9c54535",
+    "BGS-TRACE-1842": "36a9e5998554578f6400b520495575179b347d4938ae9aae5c5da3ca24d61630"
+  },
+  "math_sources": {
+    "mathematics/fixed-map/native-static-exterior-occupancy-trace-norm.md": "b17cd83a0992d3156a43374e2c78647ee334af92c0f283e52a2e4a729f70e573",
+    "mathematics/fixed-map/static-stationary-one-body-incidence.md": "c47636a1a77eef674e03c15f908b3f8d438badf7f37fa32365e14ffd7f19fefe"
+  },
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.Analysis.InnerProductSpace.SingularValues": {
+      "source_path": "Mathlib/Analysis/InnerProductSpace/SingularValues.lean",
+      "source_sha256": "ce8193fcd5d226845a71f66b8ca7ad385358916a6e0e688745410ac412ed5c81",
+      "local_compiled_olean_sha256": "46788a5cdd8e6e4513bf286c2b7fa23d4a66bc16ada96f3e340f8b8c46ebae4a"
+    },
+    "Mathlib.Analysis.InnerProductSpace.NormDet": {
+      "source_path": "Mathlib/Analysis/InnerProductSpace/NormDet.lean",
+      "source_sha256": "026d1d697e5652c626442727b854e8655b8789e039f7639ff732dc907d950c06",
+      "local_compiled_olean_sha256": "0027b748f29ee275dbc57baa48051f7fcc7ba5348064d38cac4d3e2a624c1792"
+    },
+    "Mathlib.Tactic.Linarith": {
+      "source_path": "Mathlib/Tactic/Linarith.lean",
+      "source_sha256": "0581fd9f80f34d728ad628e7c1fb5a93d36cb9cb48d469fbc797869e83ebe0a6",
+      "local_compiled_olean_sha256": "f87d414cd6ee07958edb9eb1ccb405173ee00e2df9dbbbffdb526a485c92d322"
+    },
+    "Mathlib.Tactic.Ring": {
+      "source_path": "Mathlib/Tactic/Ring.lean",
+      "source_sha256": "d3ef5c49ebbd1108ce3f935e5ad95485e143abf02f28c027dba4bb6f3be8196e",
+      "local_compiled_olean_sha256": "0d6d9cfc5fb5f47b125e7a85bb0126257337c279edd7a735f4c5aaf810e38061"
+    },
+    "Mathlib.Tactic.FieldSimp": {
+      "source_path": "Mathlib/Tactic/FieldSimp.lean",
+      "source_sha256": "924a11d74ca2851409f1d78284affbd60c21c9d54ac5bb4fb4676f17cbecb679",
+      "local_compiled_olean_sha256": "70c6925cd9edb780a85b5bf695d5ecc45eb1bb650c57e2729c8dbfd8b8c902d4"
+    }
+  },
+  "baseline_project_config": {
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1"
+  },
+  "compiler_version": "Lean 4.33.1 commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "compiler_exit": 0,
+  "compiler_command": "lake env lean --root=<isolated module root> -o <isolated module root>/Bgs/StaticExterior.olean <isolated module root>/Bgs/StaticExterior.lean",
+  "local_compiled_olean_sha256": "011e9c6ac38850da882886536476e28b5f74131e3c5668fce3b644945652455c",
+  "theorem_statement_sha256": {
+    "radial_invertible": "f63d5987053ed55c5362965f0ddd7553361275c11f573f49b8d68bf0666e5326",
+    "normalized_resolvent_contracts": "1f938dc2f49c74ffef4f79c092d36f17b3fec19a86f0c4a3007232f47d8e3bb9",
+    "static_graph": "e25a50f38787d1bf3b5153f9abf9993227bc3d05bbf68ff457c1950d40dff201",
+    "static_exterior_isometry": "685bcb1d0166ecb4c3432d9b7534561de1c01651289036fd811e8d9ccaee5c22",
+    "graph_resolvent_identity": "322f8b49c3429bc117dbe071f4f224dd45b46254a3f15b6c2f38498bb2451afc",
+    "compressed_graph_identity": "beaf2aa509518f2a8104935c53ae74030bbd46da85b0eb41b83bdbf89d4e164c",
+    "graph_resolvent_rank": "c1c5947863d83eec7844bd897cdcea2e1c1f2e7b6ca3a8aaa5a9abefeb920e51",
+    "stationary_graph_forward": "f5509b1ec9a91e78f2cdc0093ba0430ca69de39a408751aefcc79d5251f9ae02",
+    "radial_defect_identity": "401abf28db38a964ee4ddaaac867ad358b13794a6976c533912da811407c1c6c",
+    "radial_accretive": "5fb3eb7ecf2bacf25760fb42f8a84517f71683970713690cb523c17e7cde5410",
+    "stationary_graph_converse": "c38537d3b88b135c1867232b5f8bfd885fdc38a839338d0c56b4677b8733ab0f",
+    "compressed_radial_accretive": "28bdaeb60cf43e2e51ef6d26b38b3915d1e31de3e00cc5751bb8a0c7253ac78e",
+    "compressed_radial_norm_lower": "4ac2c7e499c5aad169bd0183b94f8ba120e46feac2c286a8a7e4d3db6f3ac8ec",
+    "complementary_gram_injective": "89998cd511b0136e519b968e64ed69061014595205886716bd2e700aeea197da",
+    "gram_projection": "1e722a28e4c1e09f9caf324c7fcab737556ba0655e5555d06869b978d269ab38",
+    "gram_expansion": "eb189b2a6507c25a09fc77823c2cf40ec71f6c9b498829e9c3e3f2467fdacd6e",
+    "hsSq_basis": "de6cde1cc5819d88a77fd2cdc48780653fe58efd998555d7fe4a23d482fbc477",
+    "nuclear_le_rank_hs": "76d4f96876303f830743c8bf185b7d51ed950a9492bce2fa435e8c6acce590ad",
+    "hs_left_bound": "3d1b71391f982ea742e076f5a2642c12b947e136f91ff21942804bab6162d367",
+    "hsSq_adjoint": "2075af238c22c952693e6cec4b5499fd09b2b657940c1279d1d70aba9d9d579e",
+    "singularValue_basis_norm": "bcd1f01c0846d315334f162d151feed89371846a05b573173deb2066a8194cda",
+    "hs_split": "8e0d81b20aa1525ef886ceb23eb85ca3e8df5f80a584082da23ea08713097d70",
+    "exterior_column_hs_bound": "67e6761085e761f6c35ac9e67de98a35e3af9b6467983389815a985839913727",
+    "static_resolvent_nuclear_bound": "47b62cf64f7a9c22a440e20ebc1691f358fe44f100cef78a52330970e9523186",
+    "stationary_match_unique": "21b4075c44f005045d0eb6db94cbbdc18e3ae1a186ccf1301d20db3e194bfadb",
+    "stationary_match_target_injective": "a68c5b340a5d8cc09d04c45c813bd7b1159a9a69d9f0384131786ea6e0abef4b",
+    "incidence_row_cap": "fee2c66bde23da1c1500613bc49dea1208316f8264215bad7369dd8bbaf61864",
+    "incidence_column_cap": "74ed46317fdbfc3f8170c28af4f2a4d68f25ade102dc4f4a2ba82ef173e98111"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.StaticExterior.radial_invertible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.normalized_resolvent_contracts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.static_graph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.static_exterior_isometry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.graph_resolvent_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.compressed_graph_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.graph_resolvent_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.stationary_graph_forward": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.radial_defect_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.radial_accretive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.stationary_graph_converse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.compressed_radial_accretive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.compressed_radial_norm_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.complementary_gram_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.gram_projection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.gram_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.hsSq_basis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.nuclear_le_rank_hs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.hs_left_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.hsSq_adjoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.singularValue_basis_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.hs_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.exterior_column_hs_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.static_resolvent_nuclear_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.stationary_match_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.stationary_match_target_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.incidence_row_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.incidence_column_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "import_axioms": {
+    "Bgs.StaticExterior.radial_invertible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.normalized_resolvent_contracts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.static_graph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.static_exterior_isometry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.graph_resolvent_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.compressed_graph_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.graph_resolvent_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.stationary_graph_forward": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.radial_defect_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.radial_accretive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.stationary_graph_converse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.compressed_radial_accretive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.compressed_radial_norm_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.complementary_gram_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.gram_projection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.gram_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.hsSq_basis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.nuclear_le_rank_hs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.hs_left_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.hsSq_adjoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.singularValue_basis_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.hs_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.exterior_column_hs_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.static_resolvent_nuclear_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.stationary_match_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.stationary_match_target_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.incidence_row_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.StaticExterior.incidence_column_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_addition_patch_sha256": "944d812d5aeff3e40c45bead7e504749629c1b9722031933deffd41b23d139e9",
+  "compiler_log_sha256": "4ac96f65841b1c921189fc268fcb8ab61e9aa381ae0659e4ea645bbf8c0cfb53",
+  "import_check_source_sha256": "19dddc2e4b986fd3708d5781b2a018382697a2cb81c26f055b9834bb85956e0d",
+  "import_check_log_sha256": "b5d7aef18bc26d659f927867aff8e897cf745863de3b04bceb353875eb5822b0",
+  "named_constituent_mapping_sha256": "fb0f096ac385e57c0f4b84e3460134eaca8a58cbb85819535ecb4423c93cc56a",
+  "independent_replay_script_sha256": "8fcacdb508beeaafa58f9b5bece15593f8f72f18b080cd00059188e3ac08ca08",
+  "independent_replay_log_sha256": "a4ed3380da375e9d93e7c6d915934c82a45521490f29ed6c4a3c33f4ac7fb8c7"
+}

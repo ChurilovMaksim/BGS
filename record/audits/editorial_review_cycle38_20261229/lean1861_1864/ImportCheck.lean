@@ -1,0 +1,86 @@
+import Bgs.CarryTransportConstituents
+
+#check Bgs.CarryTransportConstituents.denominator_separation
+#print axioms Bgs.CarryTransportConstituents.denominator_separation
+#check Bgs.CarryTransportConstituents.denominator_midpoint_zero
+#print axioms Bgs.CarryTransportConstituents.denominator_midpoint_zero
+#check Bgs.CarryTransportConstituents.carry_budget_sum
+#print axioms Bgs.CarryTransportConstituents.carry_budget_sum
+#check Bgs.CarryTransportConstituents.carry_weight_bound
+#print axioms Bgs.CarryTransportConstituents.carry_weight_bound
+#check Bgs.CarryTransportConstituents.backSum_last
+#print axioms Bgs.CarryTransportConstituents.backSum_last
+#check Bgs.CarryTransportConstituents.backSum_nonneg
+#print axioms Bgs.CarryTransportConstituents.backSum_nonneg
+#check Bgs.CarryTransportConstituents.backSum_upper
+#print axioms Bgs.CarryTransportConstituents.backSum_upper
+#check Bgs.CarryTransportConstituents.stableSum_step
+#print axioms Bgs.CarryTransportConstituents.stableSum_step
+#check Bgs.CarryTransportConstituents.stableSum_nonneg
+#print axioms Bgs.CarryTransportConstituents.stableSum_nonneg
+#check Bgs.CarryTransportConstituents.stableSum_upper
+#print axioms Bgs.CarryTransportConstituents.stableSum_upper
+#check Bgs.CarryTransportConstituents.backSum_period
+#print axioms Bgs.CarryTransportConstituents.backSum_period
+#check Bgs.CarryTransportConstituents.stableSum_period
+#print axioms Bgs.CarryTransportConstituents.stableSum_period
+#check Bgs.CarryTransportConstituents.unstableSum_step
+#print axioms Bgs.CarryTransportConstituents.unstableSum_step
+#check Bgs.CarryTransportConstituents.unstableSum_period
+#print axioms Bgs.CarryTransportConstituents.unstableSum_period
+#check Bgs.CarryTransportConstituents.pulse_parameters
+#print axioms Bgs.CarryTransportConstituents.pulse_parameters
+#check Bgs.CarryTransportConstituents.binary_chart
+#print axioms Bgs.CarryTransportConstituents.binary_chart
+#check Bgs.CarryTransportConstituents.native_pulse_step
+#print axioms Bgs.CarryTransportConstituents.native_pulse_step
+#check Bgs.CarryTransportConstituents.binary_cyclic_lift
+#print axioms Bgs.CarryTransportConstituents.binary_cyclic_lift
+#check Bgs.CarryTransportConstituents.centered_rep_unique
+#print axioms Bgs.CarryTransportConstituents.centered_rep_unique
+#check Bgs.CarryTransportConstituents.centered_step_unique
+#print axioms Bgs.CarryTransportConstituents.centered_step_unique
+#check Bgs.CarryTransportConstituents.binary_word_injective_forward
+#print axioms Bgs.CarryTransportConstituents.binary_word_injective_forward
+#check Bgs.CarryTransportConstituents.common_cut_cardinal_sq
+#print axioms Bgs.CarryTransportConstituents.common_cut_cardinal_sq
+#check Bgs.CarryTransportConstituents.common_cut_cardinal_norm
+#print axioms Bgs.CarryTransportConstituents.common_cut_cardinal_norm
+#check Bgs.CarryTransportConstituents.sorted_cell_cap
+#print axioms Bgs.CarryTransportConstituents.sorted_cell_cap
+#check Bgs.CarryTransportConstituents.mixed_leg_h
+#print axioms Bgs.CarryTransportConstituents.mixed_leg_h
+#check Bgs.CarryTransportConstituents.same_set_block_bound
+#print axioms Bgs.CarryTransportConstituents.same_set_block_bound
+#check Bgs.CarryTransportConstituents.same_set_exp_budget
+#print axioms Bgs.CarryTransportConstituents.same_set_exp_budget
+#check Bgs.CarryTransportConstituents.dyadic_sum
+#print axioms Bgs.CarryTransportConstituents.dyadic_sum
+#check Bgs.CarryTransportConstituents.dyadic_square_sum
+#print axioms Bgs.CarryTransportConstituents.dyadic_square_sum
+#check Bgs.CarryTransportConstituents.octave_mean_budget
+#print axioms Bgs.CarryTransportConstituents.octave_mean_budget
+#check Bgs.CarryTransportConstituents.literal_transport_cap
+#print axioms Bgs.CarryTransportConstituents.literal_transport_cap
+#check Bgs.CarryTransportConstituents.octave_mixed_budget
+#print axioms Bgs.CarryTransportConstituents.octave_mixed_budget
+#check Bgs.CarryTransportConstituents.common_matching_octave
+#print axioms Bgs.CarryTransportConstituents.common_matching_octave
+#check Bgs.CarryTransportConstituents.sqrt_two_parameters
+#print axioms Bgs.CarryTransportConstituents.sqrt_two_parameters
+#check Bgs.CarryTransportConstituents.periodicDigit_period
+#print axioms Bgs.CarryTransportConstituents.periodicDigit_period
+#check Bgs.CarryTransportConstituents.periodicDigit_native_date
+#print axioms Bgs.CarryTransportConstituents.periodicDigit_native_date
+#check Bgs.CarryTransportConstituents.binary_sphere_count
+#print axioms Bgs.CarryTransportConstituents.binary_sphere_count
+#check Bgs.CarryTransportConstituents.weighted_support_count
+#print axioms Bgs.CarryTransportConstituents.weighted_support_count
+#check Bgs.CarryTransportConstituents.homogeneous_periodic_zero
+#print axioms Bgs.CarryTransportConstituents.homogeneous_periodic_zero
+#check Bgs.CarryTransportConstituents.cyclic_word_initial_unique
+#print axioms Bgs.CarryTransportConstituents.cyclic_word_initial_unique
+#check Bgs.CarryTransportConstituents.same_set_nonzero_carry_bracket
+#print axioms Bgs.CarryTransportConstituents.same_set_nonzero_carry_bracket
+#check Bgs.CarryTransportConstituents.positive_pushforward_price
+#print axioms Bgs.CarryTransportConstituents.positive_pushforward_price

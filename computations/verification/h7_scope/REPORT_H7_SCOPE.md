@@ -68,7 +68,7 @@ All three lower bounds exceed \(T'\) (gaps \(0.03092\), \(0.08413\), \(0.04083\)
 
 The section reproduces the operator TRACE-223 certifies, at a coarser mode cutoff than the dimension-1980 build; it does not reproduce the \(10^{-10}\) perturbation of that build.
 
-**Numerical only, not claimed.** (i) The edge section was floated only (`logs/h7_multidisc_edge.json`, rates \(\approx0.35\)) — the **edge comparison is [N]**. (ii) The **trace-versus-spectral-radius step is [N]**: numerically \(|\mu_2|/|\mu_1|\approx 2\cdot10^{-16}\) on the \(d=3437426497\) orbit, but the other 279 eigenvalues are not bounded. (iii) **The untruncated operator is not claimed**: the one-step tail section → core is \(<9.646772214969685\cdot10^{-5}\) [P, arb] (`notes/h7_multidisc.md` §4), but no useful bound on the \(57\)- or \(87\)-step product follows (§5).
+**Numerical only, not claimed.** (i) The edge section was floated only (`logs/h7_multidisc_edge.json`, rates \(\approx0.35\)) — the **edge comparison is [N]**. (ii) The **trace-versus-spectral-radius step is [N]**: numerically \(|\mu_2|/|\mu_1|\approx 2\cdot10^{-16}\) on the \(d=3437426497\) orbit, but the other 279 eigenvalues are not bounded. (iii) **The untruncated operator is not claimed**: the one-step tail section → core is \(<9.6467722149763\cdot10^{-5}\) [P, arb] (`notes/h7_multidisc.md` §4), but no useful bound on the \(57\)- or \(87\)-step product follows (§5).
 
 The single-disc Galerkin model of [`notes/h7_rates.md`](notes/h7_rates.md) crosses at the same three orbits (rerun `logs/rerun/orbit_*.json`: 1.458772466584507, 1.5119805994002584, 1.4686852970394262 lower); that is a different projection and is not registered.
 
@@ -98,3 +98,5 @@ Frozen R′ (TRACE-206) stays open.
 ## 6. Not integrated
 
 From PR #85: the ε-span law and Prop. K sharpening (registered separately via PR #88 as BGS-TRACE-337..341), `h7_lin.md` (aggregate Lin comparison), §§3–5 of `h7_h8.md` (Lemma E return length, H8 obstruction, Prop. 9), and the Galerkin-model theorems of `h7_rates.md` (copied as context; not registered).
+
+**Independent tail correction (28 December 2026).** The historical code stopped a positive factorial tail at the fortieth subsequent term. The maintained implementation includes an upper bound on the omitted infinite geometric remainder, preserving the rounded strict one-step cap. Historical archived logs remain unchanged; the corrected complete tail and independent actual finite-sector eigenvalue receipts are recorded in the cycle-28 audit. No monodromy-tail or all-spectrum upper estimate is inferred.

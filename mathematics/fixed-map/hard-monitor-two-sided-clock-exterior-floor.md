@@ -2,7 +2,7 @@
 
 **Registry:** BGS-TRACE-1838. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate; mandatory exact-head checks remain pending.
 
-**Research companion.** Use the actual fixed-coupling four-endpoint hard monitor \(D=PQP\) on the literal \(N=41^n\) tower, \(d=N^4\), \(c=\tfrac12\log(3+2\sqrt2)D_2\), and \(s_T(r)=\sigma_{\min}(J_T-rI)\) for the length-\(T\) nilpotent shift. For every fixed \(0<r_0<1<r_1<\infty\), the native calibrated count
+**Theorem.** Use the actual fixed-coupling four-endpoint hard monitor \(D=PQP\) on the literal \(N=41^n\) tower, \(d=N^4\), \(c=\tfrac12\log(3+2\sqrt2)D_2\), and \(s_T(r)=\sigma_{\min}(J_T-rI)\) for the length-\(T\) nilpotent shift. For every fixed \(0<r_0<1<r_1<\infty\), the native calibrated count
 \[
    \#\{j:\sigma_j(D-zI)\le s_T(|z|)\}
                           \asymp d e^{-cT}                           \tag{1}
@@ -62,13 +62,21 @@ Use \(B_m\gtrsim m\), \(s_m^2/B_m\lesssim m^{-3}\) and \(s_m\le r_1\) in (6). Fo
 \[
                          s_m^2+C_3 m^{-3} .                         \tag{7}
 \]
-All constants are now uniform over \(1\le r\le r_1\). The term \(C_3m^{-3}\) is of the *same* order as the intrinsic one-clock gap, so it cannot be discarded without a clock adjustment.
+All constants are now uniform over \(1\le r\le r_1\). The term \(C_3m^{-3}\) is of the same order as the guaranteed intrinsic one-clock gap, so it cannot be discarded without a clock adjustment.
 
 Take \(m=T+K\) with a fixed integer \(K>C_3/c_{r_1}+1\), using the lower gap constant in (5). Summing (5) over these \(K\) dates gives \(s_T^2-s_m^2\ge K c_{r_1}/m^3\). Min--max on \(A E_m\) and (7) prove the lower bound of order \(d e^{-c(T+K)}\asymp d e^{-cT}\). For the upper bound use an even \(m=T-1\) or \(T-2\). The defect observation identity on the kernel of its finite-rank approximant bounds the shifted gain below by \(s_m\sqrt{1-\varepsilon^2}-\varepsilon\), \(\varepsilon=O_A(N^{-A})\). By (5), \(s_m-s_T\ge c_{r_1}'T^{-3}\), since \(s_m+s_T\le2r_1\). Thus the lower gain exceeds \(s_T\) on this large subspace, and the count does not exceed \(Cde^{-cm}\). Choose final \(a\) below the native short-clock constant, \(T_0\) above the finite exceptional dates, and \(N_0\) large enough for both fixed paddings. Together with the interior uniform proof this establishes (1).
 
 ## 3. Crossing the exterior floor
 
-If \(r>1\), every contraction satisfies \(\sigma_{\min}(D-zI)\ge r-1\). At the exact floor this elementary inequality is *nonstrict*; the equality case may include reducing unit modes. It does not imply a native spectral exclusion at equality. For \(r-1<x<r+1\), set \(0<\theta<\pi\) by \(\cos\theta=(1+r^2-x^2)/(2r)\). In the regimes below \(x<r\) eventually so the one-site block is above level \(x\). The first length \(n_*\) with \(s_{n_*}(r)\le x\) is the ceiling of
+If \(r>1\), every contraction satisfies \(\sigma_{\min}(D-zI)\ge r-1\). At the exact floor the inequality is not strict. More precisely, for \(|\zeta|=1\), every vector \(v\) satisfies
+\[
+\begin{split}
+ \|(D-r\zeta I)v\|^2-(r-1)^2\|v\|^2
+  &=r\|(D-\zeta I)v\|^2\\
+  &\quad +(r-1)(\|v\|^2-\|Dv\|^2).
+\end{split}
+\]
+Both terms on the right are nonnegative. Equality for a nonzero \(v\) holds exactly when \(Dv=\zeta v\). Such a vector is reducing: contraction and norm equality give \(D^*Dv=v\), hence \(D^*v=\bar\zeta v\). Thus a general exclusion of singular values at the exact floor would be unjustified. For \(r-1<x<r+1\), set \(0<\theta<\pi\) by \(\cos\theta=(1+r^2-x^2)/(2r)\). In the regimes below \(x<r\) eventually so the one-site block is above level \(x\). The first length \(n_*\) with \(s_{n_*}(r)\le x\) is the ceiling of
 \[
        t_*=\frac{\operatorname{atan2}(r\sin\theta,\,1-r\cos\theta)}
                          {\theta}.                                  \tag{8}

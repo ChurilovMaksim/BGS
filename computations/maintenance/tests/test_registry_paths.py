@@ -12,6 +12,16 @@ SPEC.loader.exec_module(MODULE)
 
 
 class RegistryPathTests(unittest.TestCase):
+    def test_duplicate_and_malformed_receipt_lists_fail_closed(self):
+        for field in ("evidence", "verifiers", "formalization", "manuscript", "proof_dependencies"):
+            self.assertEqual(MODULE.require_distinct_path_list(["a", "b"], field, "BGS-TEST-001"), ["a", "b"])
+            self.assertEqual(MODULE.require_distinct_path_list([], field, "BGS-TEST-001"), [])
+            with self.assertRaisesRegex(SystemExit, "duplicate path"):
+                MODULE.require_distinct_path_list(["a", "a"], field, "BGS-TEST-001")
+            for malformed in (None, "a", ["a", None], [["a"]]):
+                with self.assertRaisesRegex(SystemExit, "list of repository paths"):
+                    MODULE.require_distinct_path_list(malformed, field, "BGS-TEST-001")
+
     def test_relative_canonical_and_build_exemption(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder).resolve()

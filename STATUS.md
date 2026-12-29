@@ -14,7 +14,7 @@ and scope is [`record/claim_ledger.md`](record/claim_ledger.md).
 ## Registered claims
 
 Registry schema `bgs-claims-v1`; registry updated
-**2026-12-28**. **2046 registered claims.**
+**2026-12-29**. **2046 registered claims.**
 
 | Registered state | Claims |
 |---|---:|
@@ -113,7 +113,7 @@ Epoch record schema `bgs-follow-on-claim-epoch-v1`, base epoch
 It records 1943 follow-on claims adopted after
 wave 3 and 93 historical claim
 amendments admitted through the epoch amendment channel, and an
-external-dependency extension of 104 external IDs.
+external-dependency extension of 105 external IDs.
 
 ## Reading the status surfaces
 

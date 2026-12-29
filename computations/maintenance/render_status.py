@@ -326,6 +326,43 @@ def render_manuscript_readme(path: Path) -> str:
               "", MANUSCRIPT_END]
     return current[:left] + "\n".join(lines) + current[right + len(MANUSCRIPT_END):]
 
+
+HISTORY_BEGIN = "<!-- BEGIN GENERATED: manuscript history (render_status.py). Do not edit by hand. -->"
+HISTORY_END = "<!-- END GENERATED: manuscript history (render_status.py) -->"
+
+
+def render_manuscript_history(path: Path, current: str) -> str:
+    """Derive newest archived receipts from the immutable index, not a stale table."""
+    if current.count(HISTORY_BEGIN) != 1 or current.count(HISTORY_END) != 1:
+        raise SystemExit("manuscript/README.md: invalid history markers")
+    left, right = current.index(HISTORY_BEGIN), current.index(HISTORY_END)
+    if right <= left:
+        raise SystemExit("manuscript/README.md: malformed history markers")
+    try:
+        from .manuscript_pdf_parts import validate_history_index
+    except ImportError:
+        from manuscript_pdf_parts import validate_history_index
+    rows = validate_history_index(load(path.parent / "artifact_history.json"))
+    for row in rows:
+        label, pages = row.get("label"), row.get("page_count")
+        if (not isinstance(label, str) or not label.strip()
+                or any(c in label for c in "\r\n|")
+                or type(pages) is not int or pages <= 0):
+            raise ValueError("invalid historical snapshot label or page count")
+    lines = [HISTORY_BEGIN, "",
+             f"Latest {min(len(rows), 8)} of {len(rows)} indexed archived snapshots (newest first). "
+             "See the [complete immutable index](artifact_history.json) for all receipts.", "",
+             "| Snapshot | Pages | Exact immutable receipt |",
+             "|---|---:|---|"]
+    for row in reversed(rows[-8:]):
+        commit = row["commit"]
+        label = html.escape(row["label"]).replace("_", " ")
+        lines.append(f"| {label} | {row['page_count']} | [GitHub: {commit[:10]}]"
+                     f"(https://github.com/ChurilovMaksim/BGS/blob/{commit}/manuscript/current_snapshot.json) |")
+    lines.extend(["", HISTORY_END])
+    return current[:left] + "\n".join(lines) + current[right + len(HISTORY_END):]
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--check", action="store_true")
@@ -338,7 +375,7 @@ def main() -> int:
                (ROOT / "RESULTS.md", public_results.render(ROOT)),
                (ROOT / "README.md", render_readme(ROOT / "README.md", False)),
                (ROOT / "README.ru.md", render_readme(ROOT / "README.ru.md", True)),
-               (ROOT / "manuscript/README.md", render_manuscript_readme(ROOT / "manuscript/README.md"))]
+               (ROOT / "manuscript/README.md", render_manuscript_history(ROOT / "manuscript/README.md", render_manuscript_readme(ROOT / "manuscript/README.md")))]
     if args.check:
         stale = [
             str(path.relative_to(ROOT))

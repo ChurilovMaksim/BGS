@@ -10,7 +10,7 @@ For parity $p$, set $V_{N,p}=\sum_{m\in I_N,p} w(m/N)|\operatorname{tr}_N U^m|^2
 $$ H_{N,j,p}=|\kappa_{j,p}|^2 V_{N,p}+o(1). $$
 In particular one actual nonzero marked ray per parity suffices as a **positive** canonical test under the input:
 $$ V_N=H_{N,1,e}/|\kappa_{1,e}|^2+H_{N,1,o}/|\kappa_{1,o}|^2+o(1). $$
-The denominators are nonzero since $|H_p(x)|<1000\tau$ at literal $\tau$. No CUE limit for any of the quantities in these equations is claimed.
+The two denominators at label $j=1$ are nonzero: $|H_p(x)|<1000\tau$ implies $\operatorname{Re}\kappa_{1,p}\ge\cos(1000\tau)>0$ at the literal coupling. No nonvanishing assertion for unbounded mark labels is required. No CUE limit for any of the quantities in these equations is claimed.
 
 **Proof.** Two discrete summations by parts and the bounded variation of $w'$ give $|\sum_{m\in\mathbb Z} w(m/N)e^{imt}|\le C N/(1+N^2\operatorname{dist}(t,2\pi\mathbb Z)^2)$: near zero use the trivial $O(N)$ bound, and away from zero use $\sum_m|\Delta^2 w(m/N)|=O(N^{-1})$. For arbitrary diagonal coefficients $d_a$ this yields
 $$ N^{-2}\sum_{m\in\mathbb Z}w(m/N)\Big|\sum_a d_a e^{im\varphi_a}\Big|^2\le \frac C N\sum_a |d_a|^2 L_{N,a}. $$

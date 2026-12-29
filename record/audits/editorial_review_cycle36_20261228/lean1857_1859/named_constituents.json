@@ -1,0 +1,379 @@
+[
+  {
+    "claim": "BGS-TRACE-1857",
+    "declaration": "Bgs.HarmonicObservation.adjoint_contraction",
+    "source": "mathematics/fixed-map/hard-monitor-harmonic-mixed-words.md",
+    "source_section": "1. Guarding both temporal boundaries (5)",
+    "scope": "True adjoint contraction from actual operator bound.",
+    "source_statement_sha256": "98fef2800c6d2a979df660a70549566070711964ccf10a1ecf17bced0c4ac6b0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "claim": "BGS-TRACE-1857",
+    "declaration": "Bgs.HarmonicObservation.roundtrip_defect",
+    "source": "mathematics/fixed-map/hard-monitor-harmonic-mixed-words.md",
+    "source_section": "1. Guarding both temporal boundaries (5)",
+    "scope": "Squared adjoint round-trip defect bounded by true one-step norm loss.",
+    "source_statement_sha256": "c256b2eeb42ada1e26d3fbd4d571e5034bfc6c40a03d68c335caade3f0be2ec5",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "claim": "BGS-TRACE-1857",
+    "declaration": "Bgs.HarmonicObservation.backward_step",
+    "source": "mathematics/fixed-map/hard-monitor-harmonic-mixed-words.md",
+    "source_section": "1. Guarding both temporal boundaries (5)",
+    "scope": "Actual backward step derived from exact forward step and small norm loss.",
+    "source_statement_sha256": "ce63a4eda1e9c7e34ccfdc59314b12574c466410b4c316d6f9842419b6a015bc",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "claim": "BGS-TRACE-1857",
+    "declaration": "Bgs.HarmonicObservation.displacement_bounds",
+    "source": "mathematics/fixed-map/hard-monitor-harmonic-mixed-words.md",
+    "source_section": "1. Guarding both temporal boundaries (6)",
+    "scope": "Actual signed displacement bounded by length.",
+    "source_statement_sha256": "201ca857c39e5fd3d857739f4e87721a7cf18f201aafb56b6e7e0c3e28bdd13b",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "claim": "BGS-TRACE-1857",
+    "declaration": "Bgs.HarmonicObservation.letter_contraction",
+    "source": "mathematics/fixed-map/hard-monitor-harmonic-mixed-words.md",
+    "source_section": "1. Guarding both temporal boundaries (6)",
+    "scope": "Both actual letters contract.",
+    "source_statement_sha256": "600182d9753891031ae87d7343858e9d11a9ca39506934e32accbcbe3749a292",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "claim": "BGS-TRACE-1857",
+    "declaration": "Bgs.HarmonicObservation.word_tracking",
+    "source": "mathematics/fixed-map/hard-monitor-harmonic-mixed-words.md",
+    "source_section": "1. Guarding both temporal boundaries (6)",
+    "scope": "All finite words track one guarded orbit without number-of-words multiplier.",
+    "source_statement_sha256": "3b7d949b1fc8e2d000703d8b6c9869e46049c33d61bdc1d33fe56d86c228751b",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "claim": "BGS-TRACE-1857",
+    "declaration": "Bgs.HarmonicObservation.equal_displacement_words",
+    "source": "mathematics/fixed-map/hard-monitor-harmonic-mixed-words.md",
+    "source_section": "1. Guarding both temporal boundaries (1),(6)",
+    "scope": "Actual equal-displacement word difference bound 2p e.",
+    "source_statement_sha256": "611e1a51286dd97fba3e8a6f33790f240a7d7e43c6d6f65ce37eeb927c660fee",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "claim": "BGS-TRACE-1857",
+    "declaration": "Bgs.HarmonicObservation.guarded_word_operator",
+    "source": "mathematics/fixed-map/hard-monitor-harmonic-mixed-words.md",
+    "source_section": "1. Guarding both temporal boundaries (5),(6)",
+    "scope": "Pointwise operator-norm estimate on entire input space from actual forward shift and norm loss; arbitrary guarded finite words.",
+    "source_statement_sha256": "552b657b5dd18d44e0978c2d1bc8e836256d410434f10cabd983b32c3425aa84",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "claim": "BGS-TRACE-1857",
+    "declaration": "Bgs.HarmonicObservation.guarded_word_near_norm",
+    "source": "mathematics/fixed-map/hard-monitor-harmonic-mixed-words.md",
+    "source_section": "1. Guarding both temporal boundaries (6)",
+    "scope": "Norm distortion bounded by word tracking plus clock distortion.",
+    "source_statement_sha256": "85f5ceef70c6e59e3ea1c1296c55ff5c2d57364d55e0ecf5816ba36aa2d26c06",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "claim": "BGS-TRACE-1857",
+    "declaration": "Bgs.HarmonicObservation.compression_schwarz_gap",
+    "source": "mathematics/fixed-map/hard-monitor-harmonic-mixed-words.md",
+    "source_section": "4. Why harmonic, and not arbitrary noncommutative, universality is necessary",
+    "scope": "Actual positive Schwarz compression gap equals escaping Gram.",
+    "source_statement_sha256": "3881c2dae85144eb831af7f71ffb118cb4eee6b87625450b045acd2540514d07",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "claim": "BGS-TRACE-1857",
+    "declaration": "Bgs.HarmonicObservation.equality_forces_invariance",
+    "source": "mathematics/fixed-map/hard-monitor-harmonic-mixed-words.md",
+    "source_section": "4. Why harmonic, and not arbitrary noncommutative, universality is necessary",
+    "scope": "Exact mixed target equality forces actual invariance/intertwining.",
+    "source_statement_sha256": "ad50c4c8f9c5fdb12215dcc1bdada207f41a4c513cdf640e13f8b0976a27fedd",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "claim": "BGS-TRACE-1859",
+    "declaration": "Bgs.HarmonicObservation.contraction_powers",
+    "source": "mathematics/fixed-map/hard-monitor-all-horizon-moment-resolution.md",
+    "source_section": "3. A whole history of one vector in the kernel of the long native approximant",
+    "scope": "True contraction of all raw powers.",
+    "source_statement_sha256": "8a461e0d79bfe0f732ce31f6758f14031a5ca684751f43a8456b2394704e1c16",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "claim": "BGS-TRACE-1859",
+    "declaration": "Bgs.HarmonicObservation.defect_inner_telescope",
+    "source": "mathematics/fixed-map/hard-monitor-all-horizon-moment-resolution.md",
+    "source_section": "3. A whole history of one vector in the kernel of the long native approximant",
+    "scope": "Actual complex bilinear Gram telescope.",
+    "source_statement_sha256": "55a3343ae504b6dcb7ca62e7f9b78e143dcb7f9ab8e24d96fde9d099f8673cb4",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "claim": "BGS-TRACE-1859",
+    "declaration": "Bgs.HarmonicObservation.observation_energy",
+    "source": "mathematics/fixed-map/hard-monitor-all-horizon-moment-resolution.md",
+    "source_section": "3. A whole history of one vector in the kernel of the long native approximant",
+    "scope": "Actual full prefix observation mass.",
+    "source_statement_sha256": "3162af0ff02dc60be50839712258a78e2a1efabe8e72322d689038faf28f0c0b",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "claim": "BGS-TRACE-1859",
+    "declaration": "Bgs.HarmonicObservation.observation_energy_segment",
+    "source": "mathematics/fixed-map/hard-monitor-all-horizon-moment-resolution.md",
+    "source_section": "3. A whole history of one vector in the kernel of the long native approximant",
+    "scope": "Actual shifted observation tail mass.",
+    "source_statement_sha256": "4efbbae70a81f9c2c9167c932c7544477b28a8c363345066ce118e390aa2e329",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "claim": "BGS-TRACE-1859",
+    "declaration": "Bgs.HarmonicObservation.finite_correlation_cauchy",
+    "source": "mathematics/fixed-map/hard-monitor-all-horizon-moment-resolution.md",
+    "source_section": "3. A whole history of one vector in the kernel of the long native approximant",
+    "scope": "Finite Hilbert correlation Cauchy bound.",
+    "source_statement_sha256": "381ed00367fab488d734e6876a7b5c9dd08a8e233244c2aafa9b5978d3477149",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "claim": "BGS-TRACE-1859",
+    "declaration": "Bgs.HarmonicObservation.observation_offset_identity",
+    "source": "mathematics/fixed-map/hard-monitor-all-horizon-moment-resolution.md",
+    "source_section": "3. A whole history of one vector in the kernel of the long native approximant",
+    "scope": "Actual offset observation with exact terminal term.",
+    "source_statement_sha256": "4f5eca82c0b13527a949af6ee8bb48198858dc331020bc5ec2e53a5b09f46df1",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "claim": "BGS-TRACE-1859",
+    "declaration": "Bgs.HarmonicObservation.late_moment_bound",
+    "source": "mathematics/fixed-map/hard-monitor-all-horizon-moment-resolution.md",
+    "source_section": "3. A whole history of one vector in the kernel of the long native approximant",
+    "scope": "All raw lags beyond a small terminal have uniformly small moments.",
+    "source_statement_sha256": "ce9eb3056af6ceed9460bed7ccf836ff11966d378a7ffeee2846f40fe7e12459",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "claim": "BGS-TRACE-1859",
+    "declaration": "Bgs.HarmonicObservation.normalize_correlation",
+    "source": "mathematics/fixed-map/hard-monitor-all-horizon-moment-resolution.md",
+    "source_section": "3. A whole history of one vector in the kernel of the long native approximant",
+    "scope": "Correlation normalization cost at most 1\u2212mass.",
+    "source_statement_sha256": "b056d2274e6609fc3cdc01595d1c34090d513da06316e9ecb398c4dfc9e0eef5",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "claim": "BGS-TRACE-1859",
+    "declaration": "Bgs.HarmonicObservation.finite_correlation_cauchy_range",
+    "source": "mathematics/fixed-map/hard-monitor-all-horizon-moment-resolution.md",
+    "source_section": "3. A whole history of one vector in the kernel of the long native approximant",
+    "scope": "Actual finite range correlation Cauchy estimate.",
+    "source_statement_sha256": "f3d6ed930625245421942c0adbc1214c03fb2696ba7a250232d2c5322ba3aca7",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "claim": "BGS-TRACE-1859",
+    "declaration": "Bgs.HarmonicObservation.finite_tail_bound",
+    "source": "mathematics/fixed-map/hard-monitor-all-horizon-moment-resolution.md",
+    "source_section": "3. A whole history of one vector in the kernel of the long native approximant",
+    "scope": "Missing tail bounded by epsilon from actual two energy budgets.",
+    "source_statement_sha256": "6e547894c7eecb97793bbc120e78fad55b920d6cfed642f8bd8eb037477e2860",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "claim": "BGS-TRACE-1859",
+    "declaration": "Bgs.HarmonicObservation.normalized_observation_bound",
+    "source": "mathematics/fixed-map/hard-monitor-all-horizon-moment-resolution.md",
+    "source_section": "3. A whole history of one vector in the kernel of the long native approximant",
+    "scope": "Assemble normalized finite error epsilon+2 epsilon\u00b2.",
+    "source_statement_sha256": "d7a3ec6e4596dd4ec758e67fdebf46707115e887f5beb087c91e46a14a1b57f1",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "claim": "BGS-TRACE-1859",
+    "declaration": "Bgs.HarmonicObservation.shifted_energy_le",
+    "source": "mathematics/fixed-map/hard-monitor-all-horizon-moment-resolution.md",
+    "source_section": "3. A whole history of one vector in the kernel of the long native approximant",
+    "scope": "Shifted finite segment controlled by whole prefix without length factor.",
+    "source_statement_sha256": "0590f5a0495e4d8b2d08b498c52cb049a4ffd9a16b4e7c45e00d95b799866b05",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "claim": "BGS-TRACE-1859",
+    "declaration": "Bgs.HarmonicObservation.finite_correlation_budget",
+    "source": "mathematics/fixed-map/hard-monitor-all-horizon-moment-resolution.md",
+    "source_section": "3. A whole history of one vector in the kernel of the long native approximant",
+    "scope": "Truncated correlation bounded by whole unnormalized prefix mass.",
+    "source_statement_sha256": "235407484bb5d0c63dcd9328e0a10148711986121094619d17379ae5a8528e2e",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "claim": "BGS-TRACE-1859",
+    "declaration": "Bgs.HarmonicObservation.observation_coefficient_late_zero",
+    "source": "mathematics/fixed-map/hard-monitor-all-horizon-moment-resolution.md",
+    "source_section": "3. A whole history of one vector in the kernel of the long native approximant",
+    "scope": "Actual normalized prefix coefficient zero at and beyond cutoff.",
+    "source_statement_sha256": "88ff1fd342cf10a88c866f9302668fdb44e9b3aece050c631a62dface80870a8",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "claim": "BGS-TRACE-1859",
+    "declaration": "Bgs.HarmonicObservation.observation_coefficient_zero_one",
+    "source": "mathematics/fixed-map/hard-monitor-all-horizon-moment-resolution.md",
+    "source_section": "3. A whole history of one vector in the kernel of the long native approximant",
+    "scope": "Actual normalized frequency-zero coefficient one for strict terminal.",
+    "source_statement_sha256": "1412f20624223cb0271fa957172ebbf5234a55cc24d9ea9c1584c9f3e1194128",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "claim": "BGS-TRACE-1859",
+    "declaration": "Bgs.HarmonicObservation.all_lag_observation_early",
+    "source": "mathematics/fixed-map/hard-monitor-all-horizon-moment-resolution.md",
+    "source_section": "3. A whole history of one vector in the kernel of the long native approximant",
+    "scope": "Complete actual early-lag error: derives mass and tail hypotheses solely from contraction and terminal norm.",
+    "source_statement_sha256": "f5655e3a1badc84c5ddeb554ea3dd17b6bf71a1ac04e05aaca506369b9c57b87",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "claim": "BGS-TRACE-1859",
+    "declaration": "Bgs.HarmonicObservation.all_lag_observation",
+    "source": "mathematics/fixed-map/hard-monitor-all-horizon-moment-resolution.md",
+    "source_section": "3. A whole history of one vector in the kernel of the long native approximant",
+    "scope": "One actual prefix sequence uniformly controls every finite lag; epsilon+2 epsilon\u00b2 without horizon factor.",
+    "source_statement_sha256": "53263a6345ea9b1de63f856a1a0130dbb9f93fcef1c5524dd05dc59ff30c0d3d",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "claim": "BGS-TRACE-1859",
+    "declaration": "Bgs.HarmonicObservation.observation_poly_expand",
+    "source": "mathematics/fixed-map/hard-monitor-all-horizon-moment-resolution.md",
+    "source_section": "3. A whole history of one vector in the kernel of the long native approximant",
+    "scope": "Actual complex norm-square polynomial expansion in ordered pairs; positive Fourier polynomial constituent.",
+    "source_statement_sha256": "17dd707bd7f997aae122e0d0bae5d31adddf4a40e2b7b73aeb893a75589a633b",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+]

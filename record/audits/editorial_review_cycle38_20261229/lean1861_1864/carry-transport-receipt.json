@@ -1,0 +1,545 @@
+{
+  "baseline": "a0aaeef504b186244062de381b6e85271d707827",
+  "tree": "39a6d4b309ea4beed531f378debdb9f1a517d855",
+  "new_path": "formalization/Bgs/CarryTransportConstituents.lean",
+  "new_sha256": "e564f4683b3a797397f046f3af4d327c8d58774883b4dba8954c68c1bc9853e4",
+  "new_bytes": 39832,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "01e0bba79d6418ac986e42e3a08b83dfaa609ddb6e3abe4e06112e99dc97a940",
+  "required_root_import": "import Bgs.CarryTransportConstituents",
+  "additional_baseline_sources": {
+    "formalization/Bgs/ClusteredCarryFinite.lean": "c0e754be7a38fb3391e4505d04d73e723dfeab4a713bc7786de5a5c273f1facf",
+    "formalization/Bgs/ClusteredCarryFullPrefixFinite.lean": "869374d06120edf4366f92e3840c678d34a4c6d1aae9341a9a69426fc09803a8",
+    "formalization/Bgs/CriticalPrefixTransportFinite.lean": "1de7c39f2725f791013068d0dca140c30a3ab3c45f14df02ac3ac812f6acbd26",
+    "formalization/Bgs/NativeDenseSphereFinite.lean": "48ca1a0d683c1aa132da14ff6adb55be451bcd8a2e40c9ecfbb4514c071c3f87",
+    "formalization/Bgs/NativeMixedCarryFinite.lean": "f680460e5c5f64358bce5b55c20b70864e3e7b649d9fdd316c122fd6e524d88b"
+  },
+  "claim_entries": {
+    "BGS-TRACE-1861": "ed5c72a19ab71138a17db507629196f804abd3074d3ccd8257aa19c9afcff82e",
+    "BGS-TRACE-1862": "3a2f1f97d458219fcf5090063eeb72630ab7667a04752c63999c3660234af159",
+    "BGS-TRACE-1863": "ad7ad75d51e5974f4a303074db86f5787ce5ac7f1cccd3c1e112bd96cb1ed872",
+    "BGS-TRACE-1864": "2fe566552d04a43bde18901515e2f3802525f77ffbeb765a70ff64577bf3f16e"
+  },
+  "math_sources": {
+    "mathematics/fixed-map/native_mixed_conductor_polynomial_preimages.md": "9c1498cc943c86a70a4d54fc18b7e9c0e1948aa13c6dc18be59b81cc4e006529",
+    "mathematics/fixed-map/native_critical_sparse_carry_signed_entropy.md": "bb4f1cce4c61cc93d29d64c4eee0d94c29403adf777ab5893a89e1fe7aaa090c",
+    "mathematics/fixed-map/native_positive_density_clustered_carry_cancellation.md": "76cf624ab773b4bba82b3c9f48c61d6e9eccd4308b3cfdb24df2ca6ef9d19c89",
+    "mathematics/fixed-map/matched_wasserstein_critical_prefix_transport.md": "0c644024ad71ee85b7799db3385211e2fa82361f627db191efbef7870a7b12b4"
+  },
+  "cycle37_reviewed_sources": {
+    "mathematics/fixed-map/native_mixed_conductor_polynomial_preimages.md": "6021d25a1ceeab2ab147d603328e6fb6f497cb586b0cb0d5e10ec7af7e3a2f80",
+    "mathematics/fixed-map/native_critical_sparse_carry_signed_entropy.md": "d43a86a5ff06019a45a084bc22cf399f72cfc059a4e36b762c6274c906404897",
+    "mathematics/fixed-map/native_positive_density_clustered_carry_cancellation.md": "51668f04873b94bfa314cc177f0b7b9c649394c4abd74711eeba3ff8abce0b3a",
+    "mathematics/fixed-map/matched_wasserstein_critical_prefix_transport.md": "43933ee49006fc5ecc9ae9bc4e29ef21908d8871ad86ff25dacf4876fb9a5c7d"
+  },
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.Analysis.InnerProductSpace.SingularValues": {
+      "source_path": "Mathlib/Analysis/InnerProductSpace/SingularValues.lean",
+      "source_sha256": "ce8193fcd5d226845a71f66b8ca7ad385358916a6e0e688745410ac412ed5c81"
+    },
+    "Mathlib.Analysis.MeanInequalities": {
+      "source_path": "Mathlib/Analysis/MeanInequalities.lean",
+      "source_sha256": "aea57be3b9fba6441497656bbdf98633ab43b41ccbc6a45bde71c5d3e1e9fcdc"
+    },
+    "Mathlib.Tactic.Linarith": {
+      "source_path": "Mathlib/Tactic/Linarith.lean",
+      "source_sha256": "0581fd9f80f34d728ad628e7c1fb5a93d36cb9cb48d469fbc797869e83ebe0a6"
+    },
+    "Mathlib.Tactic.Ring": {
+      "source_path": "Mathlib/Tactic/Ring.lean",
+      "source_sha256": "d3ef5c49ebbd1108ce3f935e5ad95485e143abf02f28c027dba4bb6f3be8196e"
+    },
+    "Mathlib.Tactic.FieldSimp": {
+      "source_path": "Mathlib/Tactic/FieldSimp.lean",
+      "source_sha256": "924a11d74ca2851409f1d78284affbd60c21c9d54ac5bb4fb4676f17cbecb679"
+    }
+  },
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "baseline_project_config": {
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "theorem_statement_sha256": {
+    "denominator_separation": "77667449a3b09ae229a1340b950abec053574b0b0aa969270f828a498eb3c6b6",
+    "denominator_midpoint_zero": "47f47bfdd495f686c2a28b827609df8390d70ac4339e0e97f1da10b6020585e8",
+    "carry_budget_sum": "199886a8eb662a5eb02cbac009b1ac753510add12a865c37b4206923b41e3eb2",
+    "carry_weight_bound": "a0878f56738acba99f0cb0c9f5c79a586aa6db5161a39f5d7236a783d30bec5a",
+    "backSum_last": "8ef209fdf5c38049d35aba48c67b5094a1ed396b0d5bab496eab1089e7ce442a",
+    "backSum_nonneg": "936416bf05131b9ef812b237ebb3a83ad76b8bee70a0f3b04b03a2ad2327889e",
+    "backSum_upper": "0e520b6a9abc1c867f4f831e71a8b23c796682de2e11da6c44c8e619af9eff09",
+    "stableSum_step": "75ad2600faec8266800866f405a02c84c8303e6591f59166846f9c3542c8b712",
+    "stableSum_nonneg": "3a767d4347dd5e138531ddbd60a6fdcbd4d658b462b59115b79308c7d1582584",
+    "stableSum_upper": "6bbda8c8647353b4eaddec7a36974481524386e60f51b1e6607f847ee2f1ab0f",
+    "backSum_period": "03653e8d1b704041246f94d25a42b95c97f8ef25d5bf86ce3d4fb9c25d9b0c6f",
+    "stableSum_period": "26cdd6c5fc609f1c9e177cfda67c614913abd5cc81023931cd32d3540f8eaebf",
+    "unstableSum_step": "b7ef086eb73cf978a1e1d194ebc0e63e337f6bfa5d893b072d0d242c5bff05f4",
+    "unstableSum_period": "9a5a00aa0cfc843a645ae1926d9ec00d1cd2f87002008986f9bf472d21df9e52",
+    "pulse_parameters": "001290779bc58353653d6ebe06a4b305f71506e40c60dcdcd077e5cfb8f29807",
+    "binary_chart": "787116c56dc9b80518fbedac50105b27076526192a842a63dd3020c5a12f51ec",
+    "native_pulse_step": "1ea8cf75e0ef075c50bc54d7bdbb05f803e4c753d65eed919c0a57000d2d5996",
+    "binary_cyclic_lift": "09b70d2ec558218f7bad21b40dfd0498468e8fc4c51138a9426dc2e0b0677045",
+    "centered_rep_unique": "c08876a1baeb405555fda0b4c6da2ba03ee2094853d4dc3c18efaea558628508",
+    "centered_step_unique": "5e42969c003443e084f8b6490489ee3405f675a6eacf7ef22f63b0c861f5a5e3",
+    "binary_word_injective_forward": "6e6c4deecba9494d4355903cf5cf3181f87ac2ef943928a6c98b14e040d3a201",
+    "common_cut_cardinal_sq": "397091d1176bf4ee3b4995111230ec07b083e195e31b084344a1e4507bc040c4",
+    "common_cut_cardinal_norm": "4ab234e033e7869d1daa9e8fc5270f9f06d077f8f682a0b6ef7371dbd29a3e84",
+    "sorted_cell_cap": "b6059c6ff9296707c3ef5dee4fbedb49f05166852d98d2dd76ac8289e8e97715",
+    "mixed_leg_h": "228c9c66cfead094827f9eff488ef1afc14500caf50be9a914df823e01d10fa2",
+    "same_set_block_bound": "8cc7991ca5fe357390ed3686343b497d044e4b3b545c81c00a08ffdc591cac41",
+    "same_set_exp_budget": "5bd94127356f0b2763b1dfb608abf23145ffa98ea1c9a3d4b778fa4c17a27bcb",
+    "dyadic_sum": "94f2a06e35edced3d4aef94ccf857fdd6e815f20e8cca2646107aa4511aa49f1",
+    "dyadic_square_sum": "2b11b4e5b7c66d7eca6014c118e2c0349853af499977797738a3c3e666d8c3a9",
+    "octave_mean_budget": "d9498f12dba94bb12d602a49aea9b78a50746b2f465c957fdf407be75965453f",
+    "literal_transport_cap": "a2f17a2f6d5115c61da519df8655a0885e8a0265d48625b75f31d147597f15de",
+    "octave_mixed_budget": "0b772f62573a896024fb128ac50fa34ea549090d2ff810d674fff8bd82abcd3d",
+    "common_matching_octave": "ef3e17abe15201ef8a8a0aedaa26648fb31daee40c1b2e5294991b28501a8340",
+    "sqrt_two_parameters": "b4b026cac379d25f4642f40bde66c6c336b2977cae8e0a990bdd2bcb36a87ef0",
+    "periodicDigit_period": "5367fe995d5494f9f2759cc5c3349afe0d1657919fa90c3ef68f8ef00a62f88e",
+    "periodicDigit_native_date": "91cd773854802899e2fad3ccf4164f39b706be5b131a6da2159e7f3caa8ac789",
+    "binary_sphere_count": "61781dbfa6751d127a8c74ddd1bfa0bc0f9b1d2a9bf4461149a2eefc76ee6e3e",
+    "weighted_support_count": "1d6668a6b0cb611d73f294f4b5660ea48e299c3a3cc31f0f755f8d27505f64cf",
+    "homogeneous_periodic_zero": "9721ccad2f3a0fd30df0890ccd083c858606c7d376610a3711f25132d21daf10",
+    "cyclic_word_initial_unique": "6c6b81edc1d8063cf37bfcfc9686ec26e571a1b6312ea2e24446d045110e8dab",
+    "same_set_nonzero_carry_bracket": "6841230d0222a97d5ec01be798f52a4afbcd1887bdfaf8bb279c43924d459f5a",
+    "positive_pushforward_price": "6615a9c57b8ec3c7da24056137b0db26dd6c8bc494878609c213e06f80f1f10e"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.CarryTransportConstituents.denominator_separation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.denominator_midpoint_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.carry_budget_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.carry_weight_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.backSum_last": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.backSum_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.backSum_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.stableSum_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.stableSum_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.stableSum_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.backSum_period": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.stableSum_period": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.unstableSum_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.unstableSum_period": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.pulse_parameters": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.binary_chart": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.native_pulse_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.binary_cyclic_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.centered_rep_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.centered_step_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.binary_word_injective_forward": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.common_cut_cardinal_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.common_cut_cardinal_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.sorted_cell_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.mixed_leg_h": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.same_set_block_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.same_set_exp_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.dyadic_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.dyadic_square_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.octave_mean_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.literal_transport_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.octave_mixed_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.common_matching_octave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.sqrt_two_parameters": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.periodicDigit_period": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.periodicDigit_native_date": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.binary_sphere_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.weighted_support_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.homogeneous_periodic_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.cyclic_word_initial_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.same_set_nonzero_carry_bracket": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.positive_pushforward_price": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "import_axioms": {
+    "Bgs.CarryTransportConstituents.denominator_separation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.denominator_midpoint_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.carry_budget_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.carry_weight_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.backSum_last": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.backSum_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.backSum_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.stableSum_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.stableSum_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.stableSum_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.backSum_period": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.stableSum_period": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.unstableSum_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.unstableSum_period": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.pulse_parameters": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.binary_chart": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.native_pulse_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.binary_cyclic_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.centered_rep_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.centered_step_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.binary_word_injective_forward": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.common_cut_cardinal_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.common_cut_cardinal_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.sorted_cell_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.mixed_leg_h": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.same_set_block_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.same_set_exp_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.dyadic_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.dyadic_square_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.octave_mean_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.literal_transport_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.octave_mixed_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.common_matching_octave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.sqrt_two_parameters": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.periodicDigit_period": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.periodicDigit_native_date": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.binary_sphere_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.weighted_support_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.homogeneous_periodic_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.cyclic_word_initial_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.same_set_nonzero_carry_bracket": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.CarryTransportConstituents.positive_pushforward_price": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "fresh_post_reset": true,
+  "artifact_sha256": {
+    "carry-transport.patch": "dbd3af30acf4ae55e7bb72662a9a4f553157e0164bfb0ff943d36119ed5954f3",
+    "Module.log": "b2186e90b0c4df261d3c4af2b91365d36074c246e4ef95ee5191660e985f4608",
+    "ImportCheck.lean": "b496700a38b292cb0562730230860f796932e80268d1c365ef07302d38945135",
+    "ImportCheck.log": "1ea1fe8ff10e5010cd45b21898f86598b0cace56efadd8c80d9ecdde86205670",
+    "named_constituents.json": "7af34148ba57466a44c0d989b0bc0dfedf9b7557b787a6a21379662ec3a55915",
+    "independent_carry_transport.py": "e4c169b183bf90c7841b7f77f804f4da29d7f0004d5d7d9bf43c41f85d931ca9",
+    "independent.log": "e015e027b286d0e78257ce69ecd3caf11473f07dfd55746158a31de580c2020b",
+    "independent-O.log": "e015e027b286d0e78257ce69ecd3caf11473f07dfd55746158a31de580c2020b",
+    "carry-transport-review.md": "1513b5f8f34faadb8e8b1c7cfb441d23562ba212364ae5c6c79c704f497795db",
+    "replay_cycle38.py": "a7e644b6b54155f33dd23d6b7f4d9cfb292ea14d3b34168c39170ea3440222fd"
+  }
+}
