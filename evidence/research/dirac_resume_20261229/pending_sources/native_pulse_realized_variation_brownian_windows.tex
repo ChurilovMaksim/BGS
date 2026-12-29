@@ -1,0 +1,88 @@
+\subsection{Quadratic variation of the genuine Heisenberg pulse path and its Brownian windows}
+\label{sec:native-pulse-variation-brownian-windows}
+Keep the literal zero-twist $U=U_N$ at $\tau=10^{-80}$, $N=41^n$, with eigenphases $\theta_a$ in turns. Draw one genuine short balanced-design pulse $Y$ satisfying the all-fixed-degree superpolynomial comparison of TRACE-2241, in the same eigenbasis for all clocks. Haar $Y$ is also admissible. Define $Z_N(0)=0$ and linearly interpolate the path with increments
+\[
+ Z_N((h+1)/N)-Z_N(h/N)=N^{-1/2}\bigl(|\operatorname{Tr}(U^hY)|^2-1\bigr).
+\]
+All averaging over clocks below uses the \emph{same} realization of $Y$. No rotation of the spectrum, coupling or twist is introduced. Put $g_j=N^{-1}\operatorname{Tr}U^j$ and $J=\lfloor c\log N\rfloor$. The physical input is FM-007, equation (9): for $1\le |j|\le J$, $|g_j|\le C N^{-1/40}$ with fixed positive constants. The longer polynomially small short trace prefix of TRACE-651 can be used with its own constants.
+
+\paragraph{Global quadratic variation.}
+Fix $b>0$. Take any prescribed starting integer $h_0\ge0$ and any prescribed partition of the next $\lfloor bN\rfloor$ dates into consecutive nonempty cells $I_i$ of lengths $l_i$. Its maximum length $m=\max_i l_i$ is measured in \emph{original clock steps}. Denote by $R_N(t)$ the sum of the squared $Z_N$-increments over the cells completed by $h_0+Nt$, $0\le t\le b$. If $m=o(J)$, then
+\[
+ \sup_{0\le t\le b}|R_N(t)-t|\ \longrightarrow\ 0\quad\text{in probability}.
+\]
+The variance at a given $t$ is $O_b(m/J+N^{-1/4})$. If $m=O(J^{1-\epsilon})$ for some $\epsilon>0$, convergence is almost sure on $N=41^n$, for \emph{any} coupling of the pulse laws across dimensions. The estimates are uniform over choices of prescribed partitions; no path-adaptive supremum over partitions is asserted. This establishes a property of the original, unnormalized path over its whole Heisenberg interval without assuming microscopic pair tightness.
+
+Set $v_h=N^{-1/2}(e^{-2\pi i h\theta_a})_a$, $P_h=v_hv_h^*$, $X_a=\sqrt N Y_{aa}$, and $q_A(x)=x^*Ax-\operatorname{Tr}A$. The increment above is $N^{-1/2}q_{P_h}(X)$ exactly. For each fixed order, TRACE-2241 permits replacing the mixed moments of finitely many $q_{A_i}(X)$ by those with $G$ standard independent complex Gaussian coordinates, at additive cost $O(N^{-1/4})$ if all Frobenius norms are bounded. This follows for mixed moments by real polarization. All constants in a fixed-order comparison are independent of the dates and matrices.
+
+The Gram of any $J$ consecutive $v_h$ is within $O(J N^{-1/40})=o(1)$ in operator norm of the identity, by row sums. Their synthesis thus has squared norm at most $1+o(1)$. Applying its adjoint to $v_0$ and partitioning a longer interval into consecutive blocks gives the Bessel estimate, uniform in every integer interval $I$,
+\begin{equation}
+ \sum_{u\in I}|g_u|^2\le (1+o(1))\lceil |I|/J\rceil.
+ \label{eq:native-pulse-qv-bessel}
+\end{equation}
+For $D_i=l_i^{-1/2}\sum_{h\in I_i}P_h$ we have $\operatorname{Tr}D_i^2=1+O(mN^{-1/20})$, $\|D_i\|_F\le C$. Its squared path increment is $(l_i/N)q_{D_i}(X)^2$. For arbitrary positive Hermitian matrices $A,B$ the circular Gaussian comparison gives the exact identity
+\begin{equation}
+ \operatorname{Cov}(q_A(G)^2,q_B(G)^2)
+ =2(\operatorname{Tr}AB)^2+4\operatorname{Tr}(A^2B^2)+2\operatorname{Tr}(ABAB).
+ \label{eq:native-pulse-qv-wick}
+\end{equation}
+Indeed the centered Wick permutations have no one-cycles. The two cross pairings give the first term; the six four-cycles give the two others, and the independent same-side pairing cancels. All three are nonnegative: the last two are $\|AB\|_F^2$ and $\operatorname{Tr}[(B^{1/2}AB^{1/2})^2]$, respectively. For bounded Frobenius norms the whole expression is $O(\operatorname{Tr}AB)$: in each mixed cyclic trace write the successive $A$ and $B$ as products of their half-powers and bound two transition factors $A^{1/2} B^{1/2}$ or its adjoint in Hilbert--Schmidt norm and the rest in operator norm.
+
+Thus the Gaussian variance of $R_N(t)$ is at most
+\[
+ {C\over N^2}\sum_{u,v\in[h_0,h_0+\lfloor bN\rfloor)}
+ \sqrt{l_{i(u)}l_{i(v)}}\,|g_{u-v}|^2
+ \le C_b m(1/N+1/J)
+\]
+by \eqref{eq:native-pulse-qv-bessel}. Its mean differs from $t$ by $O_b(m/N+mN^{-1/20})$. Replacing by the genuine pulse costs $O_b(N^{-1/4})$ for means and variances: each fixed joint moment has this error, and the sum of the positive calendar weights is bounded by $b$. Monotonicity then upgrades convergence at finitely many net points to uniform-in-$t$ convergence in probability.
+
+Here are details of the almost-sure upgrade. A real centered Gaussian polynomial $F$ of bounded degree $d$ satisfies $\mathbb E F^{2r}\le C_{d,r}(\operatorname{Var}F)^r$ independent of dimension. For a self-contained verification, expand $F=\sum_{s=1}^d\langle T_s,{:}g^{\otimes s}{:}\rangle$ in symmetric Hermite tensors of the independent real coordinates. Differentiating $\exp(t\cdot g-\|t\|^2/2)$ and its joint Gaussian mean gives $\operatorname{Var} F=\sum_s s!\|T_s\|_F^2$ and the pairing expansion with no within-tensor edges. Each complete contraction is bounded by the product of the Frobenius norms: use Cauchy--Schwarz in each edge index, which has two distinct incident tensors, replacing both factors by their partial square norms, and iterate. There are finitely many patterns depending only on $d,r$. Apply this to centered Gaussian $R_N(t)$ of degree four. Centering the actual path statistic at the deterministic Gaussian mean, its $2r$-moment is $O_{b,r}((m/J)^r+N^{-1/4})$ by mixed-moment comparison and the bounded weight sum. This is summable for $N=41^n$ when $r>1/\epsilon$. Borel--Cantelli, applied at rational $t$ and then using monotonicity and continuity of $t\mapsto t$, proves the assertion, including the endpoints.
+
+\paragraph{The moving Brownian window and its dependence at different clocks.}
+Let $1\ll L=o(J)$ and put
+\[
+ W_{h,N}(s)=\sqrt{N/L}\,[Z_N((h+Ls)/N)-Z_N(h/N)],\qquad s\in[0,T],
+\]
+for arbitrary fixed $T$. At \emph{every} moving integer $h\ge0$, $W_{h,N}$ converges to standard real Brownian motion in little $C^\alpha$, $0\le\alpha<1/2$, using the uniform topology at zero. At finitely many arbitrary moving centers $h_i$, the joint family is tight, every subsequential limit is jointly Gaussian, and its cross covariance is a nonnegative delay mixture. More precisely, passing to subsubsequences if necessary, let
+\[
+ \sigma_{ij}=\lim_{\mathrm{vague}}\sum_{k\in\mathbb Z}|g_{h_j-h_i+k}|^2\delta_{k/L}.
+\]
+These positive measures have total mass at most one by \eqref{eq:native-pulse-qv-bessel}, since every fixed compact uses $O(L)=o(J)$ consecutive lags. The limit covariance between window $i$ at $s$ and $j$ at $t$ equals
+\[
+ \int_{\mathbb R}|[0,s]\cap[-u,t-u]|\,d\sigma_{ij}(u).
+\]
+For $i=j$ the measure is $\delta_0$. An unbounded calendar separation alone cannot force independence: for each finite passive unitary, ordinary simultaneous recurrence can bring arbitrarily late powers arbitrarily close to the identity, if the time is unconstrained. This statement does not identify a return in a specified Heisenberg band.
+
+Indeed $W_{h,N}(s)=q_{C_h(s)}(X)$ for $C_h(s)=L^{-1/2}\sum_{r<Ls}P_{h+r}$ with fractional last cell. The local synthesis bound gives $\|C_h(s)\|_{\mathrm{op}}=O_T(L^{-1/2})$ and bounded Frobenius norm. At grid points the covariance trace equals $L^{-1}\sum_{r<Ls,\,a<Lt}|g_{h_j-h_i+a-r}|^2$. Group by $k=a-r$; its coefficient differs from $|[0,s]\cap[-k/L,t-k/L]|$ by $O(1/L)$. The local Bessel estimate bounds the total mass in the support of this error. The diagonal is $\delta_0$ by the physical short trace bound. For every fixed signed linear combination of times the comparator is $\sum_a \lambda_a(E_a-1)$, $E_a$ independent unit exponentials, with $\max|\lambda_a|=o(1)$ and bounded $\sum_a\lambda_a^2$. Its centered logarithmic characteristic expansion gives the stated joint Gaussian law, also in zero-variance directions. Its fixed moments converge by bounded higher moments and transfer to the true pulse. An increment over $k$ whole cells has matrix Frobenius norm at most $C\sqrt{k/L}$; within a cell linear interpolation gives the same square-root time modulus. TRACE-2241 gives the bound in every fixed moment. Dyadic chaining at an even order $p$ with $1/2-1/p>\alpha'>\alpha$ controls the $C^{\alpha'}$ norm; compactness in little $C^\alpha$ proves the path assertion.
+
+\paragraph{Wiener statistics of one complete observation.}
+In any interval of $H$ consecutive starting dates with $H/L\to\infty$, the empirical measure of the overlapping $W_{h,N}$ from \emph{one pulse} converges weakly in probability to Wiener measure on the same path space. More generally use $H$ starts $h_0+jD$, $0\le j<H$, $1\le D\le C L$, $HD/L\to\infty$. This includes the nonoverlapping consecutive windows $D=L$. For every fixed polynomial in finitely many window observations its empirical mean has variance
+\[
+ O_{F,T,C}\bigl(L/(HD)+L/J+N^{-1/4}\bigr).
+\]
+Write $D_h=C_h(T')$ for a common fixed $T'\ge T$. In the covariance of two Gaussian polynomial cylinder tests every surviving Wick term has a cycle joining centers $h,k$. Within such a cycle a positive matrix $A\le D_h$ factors as $D_h^{1/2} C D_h^{1/2}$ with $C$ a contraction on its range, and similarly at $k$. At two changes of center bound the resulting half-power seam in Hilbert--Schmidt norm; all other factors use operator norms. The mixed cycle is at most $C_F\operatorname{Tr}(D_hD_k)$ in absolute value. All unmixed cycles are bounded by using two bounded Frobenius norms. Actual mixed moment error is $O_F(N^{-1/4})$. In the sum of all windows each calendar point is covered at most $O_{T,C}(L/D)$ times; their union lies in $O(HD)$ consecutive dates. Hence the mean of $\operatorname{Tr}(D_hD_k)$ over the two starts is
+\[
+ O_{T,C}\biggl({(L/D)^2(HD)(1+HD/J)\over H^2 L}\biggr)
+ =O_{T,C}(L/(HD)+L/J)
+\]
+by \eqref{eq:native-pulse-qv-bessel}. The expectations converge to the Brownian moments. Alternatively randomize two starting indices independently only to represent the square of the empirical integral. Their cross covariance traces tend to zero in probability by the preceding positive estimate; all joint cumulants of order at least three vanish uniformly by the small local operator norm. The Gaussian comparison, uniform moment bounds and path tightness now give two independent limiting Brownian paths. The expectation and second moment of any bounded continuous empirical path test therefore converge to its Wiener mean and the square of that mean. A countable bounded Lipschitz convergence-determining class in the separable little H\"older space gives the stated convergence of random measures in probability. No independence of overlapping windows has been assumed.
+
+\paragraph{Separation from the full fluctuating path.}
+Let $b_N=N^{-1}\#\{(a,b):\|\theta_a-\theta_b\|_{\mathbb R/\mathbb Z}\le1/N\}$, counting diagonals and multiplicities. On any subsequence on which $Z_N/\sqrt{b_N}$ converges in law on compact intervals, every joint subsequential limit of the preceding finite collection of windows is \emph{independent} of that entire limiting normalized path. These normalized global paths are always tight by the increment estimate of TRACE-2241, without assuming $b_N=O(1)$. Their possible unnormalized limits and the deterministic global covariance have not been identified here.
+
+The positive matrix of a normalized global value is $B_t=(Nb_N)^{-1/2}\sum_{0\le a<Nt}P_a$ with the usual last fraction. It has bounded Frobenius norm on compact $t$-ranges by TRACE-2241. For any at-most-$bN$ consecutive lags $I$, uniformly in their location, $\sum_{u\in I}|g_u|^2\le C_b b_N$: cover the interval by a translated positive triangular weight supported on $O_b(N)$ neighboring frequencies. Its pair-space Fourier kernel has envelope $C_bN/(1+N\|x\|)^2$, by the elementary Fej\'er formula. Each displacement shell of width $1/N$ contains $O(N b_N)$ pairs, by equal-bin shift and Cauchy--Schwarz. This proves the bound, including arbitrary interval translations, after the $N^{-2}$ normalization of $|g_u|^2$. Consequently $\operatorname{Tr}(C_h(s)B_t)=O_b(\sqrt{L b_N/N})=O_b(\sqrt{L/J})$. The last step uses the physical occupancy bound $O(N/J)$ per $1/N$ arc in FM-007 following equation (9). For mixed cycles of length at least three use one local operator norm $O(L^{-1/2})$ and two other bounded Frobenius norms. Thus every mixed Gaussian cumulant vanishes in the limit, including the two-cycle just estimated. Fixed mixed moments transfer to the same true pulse; the limiting laws of bounded-Frobenius Gaussian quadratics are determined by their moments because their real exponential moments are uniformly finite near zero. This proves independence at all finite times, then on path space by joint tightness.
+
+\paragraph{Sharp scale even for a simple completion of the exact native short data.}
+The cutoff $o(J)$ in the one-pulse quadratic-variation and empirical conclusions cannot in general be replaced by a fixed positive fraction of $J$ merely from the known short information. The comparison can preserve the \emph{actual} normalized short traces $g_1,\ldots,g_J$, determinant, eigenbasis and simplicity. Choose $d=41^{\lceil\log_{41}(2J+1)\rceil}$, so $2J<d\le41(2J+1)$, $d\mid N$ eventually; place one copy of the same $k=N/d$ distinct offsets in $[-N^{-4},N^{-4}]$ radians at each of the $d$ equally spaced group centers. A common rotation $|\gamma|\le\pi/N$ matches the literal determinant. With $B_j=k^{-1}\sum_r e^{ij\phi_r}=1+O(JN^{-4})$ for the offsets, invoke the center fit of TRACE-1594, Section~2, with targets $z_j=e^{-ij\gamma}g_j/B_j$.
+
+For clarity the adaptation only requires $2J<d$. Set $\theta_a^0=2\pi a/d$ and $b(x)=(1,(-\sin(jx),\cos(jx))_{j=1}^J)$, and translate group $a$ by $\delta_a=p\cdot b(\theta_a^0)$. For $v(x)=(x,(\cos(jx)/j,\sin(jx)/j)_{j=1}^J)$ the derivative at zero of the empirical average of $v(\theta_a^0+\delta_a)-v(\theta_a^0)$ is $\mathrm{diag}(1,1/2,\ldots,1/2)$ by discrete orthogonality. Its deviation on a ball of radius $r$ is $O(J^{5/2}r)$ using the norms of $b,b'$. The desired target $(0,(\Re z_j/j,\Im z_j/j)_j)$ is $O(N^{-\eta})$ in Euclidean norm for a fixed $\eta>0$. Contraction with the fixed inverse derivative gives an exact $p=O(N^{-\eta})$. Thus $\max_a|\delta_a|=O(\sqrt J N^{-\eta})=o(1/d)$, so groups do not meet. The zero sum of the center shifts preserves the determinant, and the filled spectrum is simple in the actual eigenbasis. The unchanged quantum dynamics is not asserted for this comparison.
+
+Use $L=\lfloor d/128\rfloor\le J$ eventually, $L/d\to\rho=1/128$, $H=\lfloor N/L\rfloor$ complete disjoint cells of $L$ steps. Their covered length $HL$ differs from $N$ by $O(L)$. For the average of their normalized endpoint matrices, $\bar D=(H\sqrt L)^{-1}\sum_{h<HL}P_h$, we have $\operatorname{Tr}\bar D^2\ge(1-o(1))L/d$. Indeed on the whole calendar each within-group phase difference produces an exponential $1+O(N^{-3})$, and there are $dk^2=N^2/d$ such ordered pairs. The Gaussian empirical normalized endpoint mean accordingly has variance bounded below by $\rho-o(1)$. Positivity in \eqref{eq:native-pulse-qv-wick} and finite Jensen give
+\[
+ \operatorname{Var}_G\left[H^{-1}\sum_i q_{D_i}^2\right]
+ \ge 2H^{-2}\sum_{ij}(\operatorname{Tr}D_iD_j)^2
+ \ge 2(\operatorname{Tr}\bar D^2)^2\ge 2\rho^2-o(1).
+\]
+The factor $HL/N$ converting the last statistic to genuine realized variation tends to one (a remaining short final cell changes it by $o(1)$ in fixed moments). The exact physical prefix gives bounded Frobenius norms of every $D_i$ and $\operatorname{Tr}D_i^2=1+o(1)$. Thus fixed-moment transfer supplies the same lower variance bounds, means and bounded higher moments for the balanced pulse. The variation cannot converge in probability to one, by uniform integrability of its square. Neither can the empirical path law converge weakly in probability to a deterministic Wiener law: truncate its endpoint mean by bounded continuous tests; its empirical fourth moments are bounded in expectation, whereas the untruncated mean has a nonvanishing variance and bounded fourth moment.
+
+The classical functional Breuer--Major theorem (I.~Nourdin and D.~Nualart, \emph{The functional Breuer--Major theorem}, arXiv:1808.02378) concerns a fixed stationary Gaussian sequence with a summable correlation power. That premise fails for finite atomic spectra with recurrent Fourier coefficients, and no such theorem was used in the proof. The quadratic variation established here is observed on partitions that shrink with $N$. It is not a statement about interchanging the partition and dimension limits, and it does not yield the missing physical Heisenberg covariance of TRACE-2241, the canonical value $8/3$, or the unmarked Sine$_2$ law.
