@@ -1,0 +1,467 @@
+{
+  "baseline": "a0aaeef504b186244062de381b6e85271d707827",
+  "tree": "39a6d4b309ea4beed531f378debdb9f1a517d855",
+  "new_path": "formalization/Bgs/NativeDefectClock.lean",
+  "new_sha256": "08deda36b588ab127f9befe3f81da38a4e44eea3ae878fa9c7e78b28093bd013",
+  "new_bytes": 24214,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "01e0bba79d6418ac986e42e3a08b83dfaa609ddb6e3abe4e06112e99dc97a940",
+  "required_root_import": "import Bgs.NativeDefectClock",
+  "additional_baseline_sources": {
+    "formalization/Bgs/HardMonitorPowerWindowFinite.lean": "579c86cb0df0ab79a981b7892442d9e04df4f64a2d3000b46d67e39c1291f16b",
+    "formalization/Bgs/HardMonitorExactPowerMomentsFinite.lean": "c42be74437760b54820171897cd63862818d4a947eabc77370db8d696491bb98",
+    "formalization/Bgs/HardMonitorDefectRegistersFinite.lean": "2bf35f0a63cb3b97583ee385a9e155d0752deafcd5706a254ce37ea122b7b399"
+  },
+  "claim_entries": {
+    "BGS-TRACE-1855": "3587946358ddc618cd8b2c0e562c9de2650499390fdd0f779660634833682168",
+    "BGS-TRACE-1856": "3597110e2fd3bae1e4950cebe94108532c0d309ce13b7833d7c723c11abfc016"
+  },
+  "math_sources": {
+    "mathematics/fixed-map/hard-monitor-simultaneous-power-compressions.md": "5d72edacd210713bc0a1471cce6720b100ffa27eebea7dce5084d898a361f850",
+    "mathematics/fixed-map/hard-monitor-exact-logarithmic-power-dilations.md": "430c7e8849e17fb447146289cef816db5267f4186af0a3506f79e01a077bc04c",
+    "mathematics/fixed-map/hard-monitor-true-defect-registers.md": "fa866c6bea839d2d548ad2928ae9ad9bd888b4a1a2f6f857aa42b9ab12b5d36d"
+  },
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.Analysis.InnerProductSpace.SingularValues": {
+      "source_path": "Mathlib/Analysis/InnerProductSpace/SingularValues.lean",
+      "source_sha256": "ce8193fcd5d226845a71f66b8ca7ad385358916a6e0e688745410ac412ed5c81",
+      "compiled_olean_sha256": "46788a5cdd8e6e4513bf286c2b7fa23d4a66bc16ada96f3e340f8b8c46ebae4a"
+    },
+    "Mathlib.Analysis.InnerProductSpace.NormDet": {
+      "source_path": "Mathlib/Analysis/InnerProductSpace/NormDet.lean",
+      "source_sha256": "026d1d697e5652c626442727b854e8655b8789e039f7639ff732dc907d950c06",
+      "compiled_olean_sha256": "0027b748f29ee275dbc57baa48051f7fcc7ba5348064d38cac4d3e2a624c1792"
+    },
+    "Mathlib.Tactic.Linarith": {
+      "source_path": "Mathlib/Tactic/Linarith.lean",
+      "source_sha256": "0581fd9f80f34d728ad628e7c1fb5a93d36cb9cb48d469fbc797869e83ebe0a6",
+      "compiled_olean_sha256": "f87d414cd6ee07958edb9eb1ccb405173ee00e2df9dbbbffdb526a485c92d322"
+    },
+    "Mathlib.Tactic.Ring": {
+      "source_path": "Mathlib/Tactic/Ring.lean",
+      "source_sha256": "d3ef5c49ebbd1108ce3f935e5ad95485e143abf02f28c027dba4bb6f3be8196e",
+      "compiled_olean_sha256": "0d6d9cfc5fb5f47b125e7a85bb0126257337c279edd7a735f4c5aaf810e38061"
+    }
+  },
+  "baseline_project_config": {
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1"
+  },
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "compiler_exit": 0,
+  "theorem_statement_sha256": {
+    "clock_zero": "f18ddd48bbcbd8c64bc01c7447ad9c53bdc074965dc78a9b2e3f18308ffeaa43",
+    "clock_succ": "af6a58554987c1fa547e816d177f4b5d154689b654ac1f650b1dcbacc1682e91",
+    "idealGram_reverse": "b0cde701905498aa48b60fef4c5bcc3e51391e7a4d7b829ff3b65410c37fd2b0",
+    "adj_mul": "1f7fc19a96fe2a9cc6d27c3df0c766a08d0d6c3ff3e138dcaeabbd8ba126526b",
+    "ideal_escape_reverse": "46831df17c8dee5c5641911803f3450fddf4914154d10c33fd025ab4c3ce8bb5",
+    "ideal_escape_upper": "e92147c569670d420cb90bf912dcb53c6273a6621c27d70dadf1d1e694006b0a",
+    "ideal_escape_gram": "c9a1787624a043fd5d0d4516f5ac7e289642f3efeee5941c2917d804087a7a1b",
+    "escape_initial": "2933e33e214e2ac1fc6c2b024861359242df7c4e503d8027702d66d8348f595a",
+    "escape_shift": "1711c74e26e85e668871d96a41ae5fa10ab88faf30f4f88199ad0341309dfb4a",
+    "escape_foreground_orthogonal": "0c1e47a9e83c30170aebef243bd00e9819a7033875aee5ad5296f3cb662c7f3e",
+    "escape_gram_actual": "167f34b8277718548c3834b96bef7e04c687da0d4de296684cc777cc409c21ad",
+    "escape_gram_exact": "297eee3038290cb77da14d470d2c3c7109f92243f71cccfd177149475a18d807",
+    "outgoing_gram": "4c8d645281685d416c2f616392df0a0398092553e622e3af53543fe85048adfb",
+    "defect_corr_term": "43386b432dd6c989720fa1bd1290d7d5c371de02b4e9bcf3e8585174b871097e",
+    "defect_corr_telescope": "47b559888f5333dfefb7eee5c52684ba75064e460788bb9c496e7feb1a741749",
+    "defect_encoding_gram": "672907c027da5f5a5d3972075dab3705cbbeda40c6e430c51b6a0b055485a2db",
+    "defect_encoding_moment": "7e7c0255a8128881515ea818244cc9100882e8be55a9389f0c95e50b1e8cd745",
+    "contraction_power_bound": "535661bcb91d550ce17af71089c1ac7b825f13b33ce4dbadfe02721d7097622f",
+    "registerMap_apply": "27b1efb904a3e3992159b5d44d9d627878f4572355e63e56623475007bd15ea0",
+    "backShift_apply": "bae98a254dae7839e2b7b54a28c3f92d84e18142a4f7e98eda95ec53fd13d6a5",
+    "factor_corr_register": "4db63f2bcbeab05f967e4515406e4e5bb1f657f910bfa7bec4fd094ec8f627ae",
+    "adjoint_contraction": "1677cbd4e38e12148d253189c5acae3b581baeae66cb461c8ae604c077a143c0",
+    "map_error_mul_right": "58dbe0e582144efefff009fe83e0235396ea5c983f7635a1907b188382bb796a",
+    "map_error_mul_left": "affe86b28506cf619b25b872ccb624b6f28bdafa6da370ecdc8084fea0159b50",
+    "escape_gram_four_error": "e33095410d935bd0a511d84d58b5ad39f6f6961b72fa0c5ccc1bfed00b0b213f",
+    "strict_defect_inverse": "921c4f6801051b2848a010b9180c02858c0c65bd0264124e6551f71dc4f4b5eb",
+    "norm_escape_orthogonal": "b6ae907d7e1e847d787e34c960523c80b4f4490d60e12ff4b07e127b3de06fa8",
+    "norm_escape_initial": "c3ce56bde277b2e71d5a84483c122832f4bb962ad739425e139a49e6e01db507",
+    "norm_escape_shift": "d6b6d457308b6b40a0b045b81593d9e9375c95c0d68d878561af1dd1ca9b4185",
+    "normalized_defect_gram": "87021933076b22ab4341e6b0f5568cb28d7310ef341aaaf2c87874f31d4e1a6e",
+    "norm_escape_gram_error": "f8f0c14467f053490a33cf46760005a5bebaa449b286d65552dad4aa0c8a5cdb",
+    "block_norm_bound": "d5accdd07699912421793e18f0d6b9c2a31cca856d9b8ebe07811c80993fc054",
+    "backShift_zero": "f701f7c1bf98a06131ff9a9e91f19cdb68c863ddb9ef02ef225b6f3ced80bc47",
+    "backShift_add": "63f2ae4eacd6f5d6438f6c27788b2f69d1f2bf3af5a3136594f2be16e84a63b0",
+    "backShift_power": "7cc68243262c8eb325900fe7e0853879c747e7b4a2a8a1910a4dd7d4b208e121",
+    "defect_register_power": "8a46e4e3165add16f387a4949ba1dbe77cc50d87161a0fa30abf46e4ab738173"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.NativeDefectClock.clock_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.clock_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.idealGram_reverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.adj_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.ideal_escape_reverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.ideal_escape_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.ideal_escape_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.escape_initial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.escape_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.escape_foreground_orthogonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.escape_gram_actual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.escape_gram_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.outgoing_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.defect_corr_term": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.defect_corr_telescope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.defect_encoding_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.defect_encoding_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.contraction_power_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.registerMap_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.backShift_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.factor_corr_register": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.adjoint_contraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.map_error_mul_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.map_error_mul_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.escape_gram_four_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.strict_defect_inverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.norm_escape_orthogonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.norm_escape_initial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.norm_escape_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.normalized_defect_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.norm_escape_gram_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.block_norm_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.backShift_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.backShift_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.backShift_power": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.defect_register_power": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "import_axioms": {
+    "Bgs.NativeDefectClock.clock_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.clock_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.idealGram_reverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.adj_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.ideal_escape_reverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.ideal_escape_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.ideal_escape_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.escape_initial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.escape_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.escape_foreground_orthogonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.escape_gram_actual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.escape_gram_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.outgoing_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.defect_corr_term": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.defect_corr_telescope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.defect_encoding_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.defect_encoding_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.contraction_power_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.registerMap_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.backShift_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.factor_corr_register": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.adjoint_contraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.map_error_mul_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.map_error_mul_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.escape_gram_four_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.strict_defect_inverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.norm_escape_orthogonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.norm_escape_initial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.norm_escape_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.normalized_defect_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.norm_escape_gram_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.block_norm_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.backShift_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.backShift_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.backShift_power": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.NativeDefectClock.defect_register_power": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "prior_exact_source_sha256": "08deda36b588ab127f9befe3f81da38a4e44eea3ae878fa9c7e78b28093bd013",
+  "fresh_post_reset": true,
+  "artifact_sha256": {
+    "native-defect-clock.patch": "64ba97604ede8069e6710f935da69254115cc4a42c9fac2c554a1f41504c7d3b",
+    "Module.log": "cb25012d60102fe32f77a08331102626861d510393445790ffcfa97927ee859f",
+    "ImportCheck.lean": "bccd729620b2beea306c85a078e27fc1d6878b122bf66dfd6fdf4165e74d8c77",
+    "ImportCheck.log": "ee670c6357336682d49122a37d13750ea9b247a1db926c9c2654f0308c539450",
+    "named_constituents.json": "e0b4b59cdc4109838806fcf5a795cd7c001f88d3898ba20cb1f2f1b09a2cafd8",
+    "independent_defect_clock.py": "4f3bdc19121a12fbfc542dc94244f6f426884240605fb723bf7e045a7cd4a753",
+    "independent_defect_clock.log": "0d770f357fbe2c65e6c64799dc2ab73b55d087648a4564490789ae9e376c6d2d"
+  }
+}

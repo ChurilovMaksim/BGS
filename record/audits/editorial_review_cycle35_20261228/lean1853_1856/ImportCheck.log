@@ -1,0 +1,183 @@
+Bgs.NativeDefectClock.clock_zero.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [NormedAddCommGroup F] [InnerProductSpace ℂ F] (D : F →ₗ[ℂ] F) (Z : E →ₗ[ℂ] F) : Bgs.NativeDefectClock.clock D Z 0 = Z
+'Bgs.NativeDefectClock.clock_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.clock_succ.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [NormedAddCommGroup F] [InnerProductSpace ℂ F] (D : F →ₗ[ℂ] F) (Z : E →ₗ[ℂ] F) (j : ℕ) :
+  Bgs.NativeDefectClock.clock D Z (j + 1) = D ∘ₗ Bgs.NativeDefectClock.clock D Z j
+'Bgs.NativeDefectClock.clock_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.idealGram_reverse.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (B : E →ₗ[ℂ] E) (i j : ℕ) :
+  LinearMap.adjoint (Bgs.NativeDefectClock.idealGram B i j) = Bgs.NativeDefectClock.idealGram B j i
+'Bgs.NativeDefectClock.idealGram_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.adj_mul.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (A B : E →ₗ[ℂ] E) : LinearMap.adjoint (A * B) = LinearMap.adjoint B * LinearMap.adjoint A
+'Bgs.NativeDefectClock.adj_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.ideal_escape_reverse.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (B : E →ₗ[ℂ] E) (i j : ℕ) :
+  LinearMap.adjoint (Bgs.NativeDefectClock.idealEscape B i j) = Bgs.NativeDefectClock.idealEscape B j i
+'Bgs.NativeDefectClock.ideal_escape_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.ideal_escape_upper.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (B : E →ₗ[ℂ] E) (i j : ℕ) (hij : i < j) : Bgs.NativeDefectClock.idealEscape B i j = 0
+'Bgs.NativeDefectClock.ideal_escape_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.ideal_escape_gram.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (B : E →ₗ[ℂ] E) (i j : ℕ) :
+  Bgs.NativeDefectClock.idealEscape B i j = if i = j then 1 - LinearMap.adjoint B * B else 0
+'Bgs.NativeDefectClock.ideal_escape_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.escape_initial.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F] (D : F →ₗ[ℂ] F) (Z : E →ₗ[ℂ] F)
+  (B : E →ₗ[ℂ] E) : D ∘ₗ Z = Z ∘ₗ B + Bgs.NativeDefectClock.escape D Z B 0
+'Bgs.NativeDefectClock.escape_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.escape_shift.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F] (D : F →ₗ[ℂ] F) (Z : E →ₗ[ℂ] F) (B : E →ₗ[ℂ] E)
+  (j : ℕ) : D ∘ₗ Bgs.NativeDefectClock.escape D Z B j = Bgs.NativeDefectClock.escape D Z B (j + 1)
+'Bgs.NativeDefectClock.escape_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.escape_foreground_orthogonal.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F] [FiniteDimensional ℂ F]
+  (D : F →ₗ[ℂ] F) (Z : E →ₗ[ℂ] F) (B : E →ₗ[ℂ] E) (j : ℕ)
+  (h0 : LinearMap.adjoint Z ∘ₗ Bgs.NativeDefectClock.clock D Z j = B ^ j)
+  (h1 : LinearMap.adjoint Z ∘ₗ Bgs.NativeDefectClock.clock D Z (j + 1) = B ^ (j + 1)) :
+  LinearMap.adjoint Z ∘ₗ Bgs.NativeDefectClock.escape D Z B j = 0
+'Bgs.NativeDefectClock.escape_foreground_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.escape_gram_actual.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F] [FiniteDimensional ℂ F]
+  (D : F →ₗ[ℂ] F) (Z : E →ₗ[ℂ] F) (B : E →ₗ[ℂ] E) (i j : ℕ) :
+  LinearMap.adjoint (Bgs.NativeDefectClock.escape D Z B i) ∘ₗ Bgs.NativeDefectClock.escape D Z B j =
+    Bgs.NativeDefectClock.mixedGram D Z (i + 1) (j + 1) - Bgs.NativeDefectClock.mixedGram D Z (i + 1) j * B -
+        LinearMap.adjoint B * Bgs.NativeDefectClock.mixedGram D Z i (j + 1) +
+      LinearMap.adjoint B * Bgs.NativeDefectClock.mixedGram D Z i j * B
+'Bgs.NativeDefectClock.escape_gram_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.escape_gram_exact.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F] [FiniteDimensional ℂ F]
+  (D : F →ₗ[ℂ] F) (Z : E →ₗ[ℂ] F) (B : E →ₗ[ℂ] E) (i j : ℕ)
+  (h :
+    ∀ (a b : ℕ),
+      a ≤ i + 1 → b ≤ j + 1 → Bgs.NativeDefectClock.mixedGram D Z a b = Bgs.NativeDefectClock.idealGram B a b) :
+  LinearMap.adjoint (Bgs.NativeDefectClock.escape D Z B i) ∘ₗ Bgs.NativeDefectClock.escape D Z B j =
+    if i = j then 1 - LinearMap.adjoint B * B else 0
+'Bgs.NativeDefectClock.escape_gram_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.outgoing_gram.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F] [FiniteDimensional ℂ F]
+  (Z A : E →ₗ[ℂ] F) (B : E →ₗ[ℂ] E) (hz : LinearMap.adjoint Z ∘ₗ Z = 1) (ha : LinearMap.adjoint Z ∘ₗ A = B) :
+  LinearMap.adjoint (A - Z ∘ₗ B) ∘ₗ (A - Z ∘ₗ B) = LinearMap.adjoint A ∘ₗ A - LinearMap.adjoint B * B
+'Bgs.NativeDefectClock.outgoing_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.defect_corr_term.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (B K : E →ₗ[ℂ] E) (hK : LinearMap.adjoint K * K = 1 - LinearMap.adjoint B * B) (j s : ℕ) :
+  LinearMap.adjoint (K * B ^ j) * (K * B ^ (j + s)) =
+    LinearMap.adjoint (B ^ j) * B ^ (j + s) - LinearMap.adjoint (B ^ (j + 1)) * B ^ (j + 1 + s)
+'Bgs.NativeDefectClock.defect_corr_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.defect_corr_telescope.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (B K : E →ₗ[ℂ] E) (hK : LinearMap.adjoint K * K = 1 - LinearMap.adjoint B * B) (s n : ℕ) :
+  Bgs.NativeDefectClock.defectCorr B K s n = B ^ s - LinearMap.adjoint (B ^ n) * B ^ (n + s)
+'Bgs.NativeDefectClock.defect_corr_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.defect_encoding_gram.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (B K : E →ₗ[ℂ] E) (hK : LinearMap.adjoint K * K = 1 - LinearMap.adjoint B * B) (l : ℕ) :
+  Bgs.NativeDefectClock.defectCorr B K 0 l = 1 - LinearMap.adjoint (B ^ l) * B ^ l
+'Bgs.NativeDefectClock.defect_encoding_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.defect_encoding_moment.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (B K : E →ₗ[ℂ] E) (hK : LinearMap.adjoint K * K = 1 - LinearMap.adjoint B * B) (l s : ℕ)
+  (hs : s ≤ l) : Bgs.NativeDefectClock.defectCorr B K s (l - s) = B ^ s - LinearMap.adjoint (B ^ (l - s)) * B ^ l
+'Bgs.NativeDefectClock.defect_encoding_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.contraction_power_bound.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (B : E →ₗ[ℂ] E) (rho : ℝ) (hr : 0 ≤ rho) (hB : ∀ (x : E), ‖B x‖ ≤ rho * ‖x‖) (j : ℕ) (x : E) :
+  ‖(B ^ j) x‖ ≤ rho ^ j * ‖x‖
+'Bgs.NativeDefectClock.contraction_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.registerMap_apply.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (G : ℕ → E →ₗ[ℂ] E) (l : ℕ) (x : E) (j : Fin l) : ((Bgs.NativeDefectClock.registerMap G l) x).ofLp j = (G ↑j) x
+'Bgs.NativeDefectClock.registerMap_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.backShift_apply.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E] (l s : ℕ)
+  (x : PiLp 2 fun x => E) (j : Fin l) :
+  ((Bgs.NativeDefectClock.backShift l s) x).ofLp j = if hj : ↑j + s < l then x.ofLp ⟨↑j + s, hj⟩ else 0
+'Bgs.NativeDefectClock.backShift_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.factor_corr_register.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (G : ℕ → E →ₗ[ℂ] E) (l s : ℕ) :
+  LinearMap.adjoint (Bgs.NativeDefectClock.registerMap G l) ∘ₗ
+      Bgs.NativeDefectClock.backShift l s ∘ₗ Bgs.NativeDefectClock.registerMap G l =
+    Bgs.NativeDefectClock.factorCorr G s l
+'Bgs.NativeDefectClock.factor_corr_register' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.adjoint_contraction.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (B : E →ₗ[ℂ] E) (hB : ∀ (x : E), ‖B x‖ ≤ ‖x‖) (x : E) : ‖(LinearMap.adjoint B) x‖ ≤ ‖x‖
+'Bgs.NativeDefectClock.adjoint_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.map_error_mul_right.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (A B T : E →ₗ[ℂ] E) (e : ℝ) (he : 0 ≤ e) (h : ∀ (x : E), ‖(A - B) x‖ ≤ e * ‖x‖) (hT : ∀ (x : E), ‖T x‖ ≤ ‖x‖)
+  (x : E) : ‖(A * T - B * T) x‖ ≤ e * ‖x‖
+'Bgs.NativeDefectClock.map_error_mul_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.map_error_mul_left.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (A B T : E →ₗ[ℂ] E) (e : ℝ) (h : ∀ (x : E), ‖(A - B) x‖ ≤ e * ‖x‖) (hT : ∀ (x : E), ‖T x‖ ≤ ‖x‖) (x : E) :
+  ‖(T * A - T * B) x‖ ≤ e * ‖x‖
+'Bgs.NativeDefectClock.map_error_mul_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.escape_gram_four_error.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F] [FiniteDimensional ℂ F]
+  (D : F →ₗ[ℂ] F) (Z : E →ₗ[ℂ] F) (B : E →ₗ[ℂ] E) (i j : ℕ) (e : ℝ) (he : 0 ≤ e) (hB : ∀ (x : E), ‖B x‖ ≤ ‖x‖)
+  (h :
+    ∀ (a b : ℕ),
+      a ≤ i + 1 →
+        b ≤ j + 1 →
+          ∀ (x : E), ‖(Bgs.NativeDefectClock.mixedGram D Z a b - Bgs.NativeDefectClock.idealGram B a b) x‖ ≤ e * ‖x‖)
+  (x : E) :
+  ‖(LinearMap.adjoint (Bgs.NativeDefectClock.escape D Z B i) ∘ₗ Bgs.NativeDefectClock.escape D Z B j -
+          if i = j then 1 - LinearMap.adjoint B * B else 0)
+        x‖ ≤
+    4 * e * ‖x‖
+'Bgs.NativeDefectClock.escape_gram_four_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.strict_defect_inverse.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (B K : E →ₗ[ℂ] E) (rho : ℝ) (hr0 : 0 ≤ rho) (hr : rho < 1) (hB : ∀ (x : E), ‖B x‖ ≤ rho * ‖x‖)
+  (hK : LinearMap.adjoint K * K = 1 - LinearMap.adjoint B * B) :
+  ∃ G, K * G = 1 ∧ G * K = 1 ∧ ∀ (x : E), ‖G x‖ ≤ 1 / √(1 - rho ^ 2) * ‖x‖
+'Bgs.NativeDefectClock.strict_defect_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.norm_escape_orthogonal.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F] [FiniteDimensional ℂ F]
+  (D : F →ₗ[ℂ] F) (Z : E →ₗ[ℂ] F) (B G : E →ₗ[ℂ] E) (j : ℕ)
+  (h0 : LinearMap.adjoint Z ∘ₗ Bgs.NativeDefectClock.clock D Z j = B ^ j)
+  (h1 : LinearMap.adjoint Z ∘ₗ Bgs.NativeDefectClock.clock D Z (j + 1) = B ^ (j + 1)) :
+  LinearMap.adjoint Z ∘ₗ Bgs.NativeDefectClock.normEscape D Z B G j = 0
+'Bgs.NativeDefectClock.norm_escape_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.norm_escape_initial.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F] (D : F →ₗ[ℂ] F) (Z : E →ₗ[ℂ] F)
+  (B K G : E →ₗ[ℂ] E) (hG : G * K = 1) : D ∘ₗ Z = Z ∘ₗ B + Bgs.NativeDefectClock.normEscape D Z B G 0 ∘ₗ K
+'Bgs.NativeDefectClock.norm_escape_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.norm_escape_shift.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F] (D : F →ₗ[ℂ] F) (Z : E →ₗ[ℂ] F)
+  (B G : E →ₗ[ℂ] E) (j : ℕ) :
+  D ∘ₗ Bgs.NativeDefectClock.normEscape D Z B G j = Bgs.NativeDefectClock.normEscape D Z B G (j + 1)
+'Bgs.NativeDefectClock.norm_escape_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.normalized_defect_gram.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (B K G : E →ₗ[ℂ] E) (hK : LinearMap.adjoint K * K = 1 - LinearMap.adjoint B * B)
+  (hG : K * G = 1) : LinearMap.adjoint G * (1 - LinearMap.adjoint B * B) * G = 1
+'Bgs.NativeDefectClock.normalized_defect_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.norm_escape_gram_error.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F] [FiniteDimensional ℂ F]
+  (D : F →ₗ[ℂ] F) (Z : E →ₗ[ℂ] F) (B K G : E →ₗ[ℂ] E) (i j : ℕ) (e d : ℝ) (he : 0 ≤ e) (hd : 0 ≤ d)
+  (hK : LinearMap.adjoint K * K = 1 - LinearMap.adjoint B * B) (hG : K * G = 1) (hGn : ∀ (x : E), ‖G x‖ ≤ d * ‖x‖)
+  (hGadj : ∀ (x : E), ‖(LinearMap.adjoint G) x‖ ≤ d * ‖x‖) (hB : ∀ (x : E), ‖B x‖ ≤ ‖x‖)
+  (h :
+    ∀ (a b : ℕ),
+      a ≤ i + 1 →
+        b ≤ j + 1 →
+          ∀ (x : E), ‖(Bgs.NativeDefectClock.mixedGram D Z a b - Bgs.NativeDefectClock.idealGram B a b) x‖ ≤ e * ‖x‖)
+  (x : E) :
+  ‖(LinearMap.adjoint (Bgs.NativeDefectClock.normEscape D Z B G i) ∘ₗ Bgs.NativeDefectClock.normEscape D Z B G j -
+          if i = j then 1 else 0)
+        x‖ ≤
+    4 * e * d ^ 2 * ‖x‖
+'Bgs.NativeDefectClock.norm_escape_gram_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.block_norm_bound.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E] (p : ℕ)
+  (A : Fin p → Fin p → E →ₗ[ℂ] E) (e : ℝ) (he : 0 ≤ e) (h : ∀ (i j : Fin p) (x : E), ‖(A i j) x‖ ≤ e * ‖x‖)
+  (x : PiLp 2 fun x => E) : ‖WithLp.toLp 2 fun i => ∑ j, (A i j) (x.ofLp j)‖ ≤ ↑p * e * ‖x‖
+'Bgs.NativeDefectClock.block_norm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.backShift_zero.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E] (l : ℕ) :
+  Bgs.NativeDefectClock.backShift l 0 = 1
+'Bgs.NativeDefectClock.backShift_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.backShift_add.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E] (l s t : ℕ) :
+  Bgs.NativeDefectClock.backShift l (s + t) = Bgs.NativeDefectClock.backShift l s * Bgs.NativeDefectClock.backShift l t
+'Bgs.NativeDefectClock.backShift_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.backShift_power.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E] (l s : ℕ) :
+  Bgs.NativeDefectClock.backShift l 1 ^ s = Bgs.NativeDefectClock.backShift l s
+'Bgs.NativeDefectClock.backShift_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeDefectClock.defect_register_power.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (B K : E →ₗ[ℂ] E) (hK : LinearMap.adjoint K * K = 1 - LinearMap.adjoint B * B) (l s : ℕ)
+  (hs : s ≤ l) :
+  LinearMap.adjoint (Bgs.NativeDefectClock.registerMap (fun j => K * B ^ j) l) ∘ₗ
+      (Bgs.NativeDefectClock.backShift l 1 ^ s) ∘ₗ Bgs.NativeDefectClock.registerMap (fun j => K * B ^ j) l =
+    B ^ s - LinearMap.adjoint (B ^ (l - s)) * B ^ l
+'Bgs.NativeDefectClock.defect_register_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0
