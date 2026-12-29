@@ -1,0 +1,101 @@
+Bgs.BareSeamCocycleConstituents.triangular_weight_sum.{u_1} {A : Type u_1} [AddCommGroup A] (f : ℕ → A) (H : ℕ) :
+  Bgs.BareSeamCocycleConstituents.triangle f H = ∑ j ∈ Finset.range (H + 1), (H - j) • f j
+'Bgs.BareSeamCocycleConstituents.triangular_weight_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.BareSeamCocycleConstituents.triangular_coboundary.{u_1} {A : Type u_1} [AddCommGroup A] (T : A →+ A) (f : ℕ → A)
+  (hf : ∀ (j : ℕ), T (f j) = f (j + 1)) (n : ℕ) :
+  (n + 1) • f 0 =
+    ∑ j ∈ Finset.range (n + 1), f j + Bgs.BareSeamCocycleConstituents.triangle f n -
+      T (Bgs.BareSeamCocycleConstituents.triangle f n)
+'Bgs.BareSeamCocycleConstituents.triangular_coboundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.BareSeamCocycleConstituents.commutator_coboundary.{u_2} {R : Type u_2} [Ring R] (A B H QB : R)
+  (h : QB = B + H - A) : (A - B) * QB - QB * (A - B) = A * QB - QB * A - (B * (H - A) - (H - A) * B)
+'Bgs.BareSeamCocycleConstituents.commutator_coboundary' depends on axioms: [propext]
+Bgs.BareSeamCocycleConstituents.pair_rms_bound.{u_2} {I : Type u_2} [Fintype I] (a y : I → ℝ) :
+  (∑ i, |a i| * y i) ^ 2 ≤ (∑ i, a i ^ 2) * ∑ i, y i ^ 2
+'Bgs.BareSeamCocycleConstituents.pair_rms_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.BareSeamCocycleConstituents.bad_displacement_count.{u_2} {I : Type u_2} [Fintype I] (a : I → ℝ) (R : ℝ)
+  (hR : 0 ≤ R) : ↑{i | R < |a i|}.card * R ^ 2 ≤ ∑ i, a i ^ 2
+'Bgs.BareSeamCocycleConstituents.bad_displacement_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.BareSeamCocycleConstituents.geometric_matrix_factor.{u_1} {R : Type u_1} [Ring R] (A : R) (n : ℕ) :
+  (A - 1) * Bgs.BareSeamCocycleConstituents.geom A n = A ^ n - 1
+'Bgs.BareSeamCocycleConstituents.geometric_matrix_factor' depends on axioms: [propext]
+Bgs.BareSeamCocycleConstituents.scalar_kernel_unit_factor.{u_2} {A : Type u_2} [AddCommGroup A] (C : A →+ A)
+  (hC : Function.Injective ⇑C) (k : ℕ) (x : A) : C (k • x) = 0 ↔ k • x = 0
+'Bgs.BareSeamCocycleConstituents.scalar_kernel_unit_factor' depends on axioms: [propext]
+Bgs.BareSeamCocycleConstituents.prime_power_kernel_divisibility (p n s x : ℕ) (hp : 0 < p) (hs : s ≤ n) :
+  p ^ n ∣ p ^ s * x ↔ p ^ (n - s) ∣ x
+'Bgs.BareSeamCocycleConstituents.prime_power_kernel_divisibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.BareSeamCocycleConstituents.aperture_pair_card.{u_2} {A : Type u_2} [AddCommGroup A] [Fintype A] (G : A → Prop)
+  [DecidablePred G] : Fintype.card { ab // G (ab.2 - ab.1) } = Fintype.card A * Fintype.card { r // G r }
+'Bgs.BareSeamCocycleConstituents.aperture_pair_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.BareSeamCocycleConstituents.commute_compression.{u_1} {R : Type u_1} [Ring R] (P Q S : R) (hP : Commute S P)
+  (hQ : Commute S Q) (n : ℕ) : Commute S ((P * Q * P) ^ n)
+'Bgs.BareSeamCocycleConstituents.commute_compression' does not depend on any axioms
+Bgs.BareSeamCocycleConstituents.signed_seam_block.{u_2, u_3} {I : Type u_2} {J : Type u_3} [Fintype I] [Fintype J]
+  (P : Matrix I I ℂ) (Q : Matrix J J ℂ) : (Matrix.fromBlocks P 0 0 (-Q)).trace = P.trace - Q.trace
+'Bgs.BareSeamCocycleConstituents.signed_seam_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.BareSeamCocycleConstituents.scalar_seam_subtract.{u_2, u_3} {I : Type u_2} {J : Type u_3} [Fintype I] [Fintype J]
+  (P : Matrix I I ℂ) (Q : Matrix J J ℂ) :
+  (Matrix.fromBlocks (Matrix.fromBlocks 1 0 0 P) 0 0 (-Q)).trace - 1 = P.trace - Q.trace
+'Bgs.BareSeamCocycleConstituents.scalar_seam_subtract' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.BareSeamCocycleConstituents.symmetric_mask_swap.{u_2} {A : Type u_2} [AddCommGroup A] (G : A → Prop)
+  (h : ∀ (a : A), G (-a) ↔ G a) (a b : A) : G (b - a) ↔ G (a - b)
+'Bgs.BareSeamCocycleConstituents.symmetric_mask_swap' depends on axioms: [propext]
+Bgs.BareSeamCocycleConstituents.orthogonal_block_budget.{u_1} {I : Type u_1} [Fintype I] (err src : I → ℝ) (C : ℝ)
+  (h : ∀ (i : I), err i ^ 2 ≤ C ^ 2 * src i ^ 2) : ∑ i, err i ^ 2 ≤ C ^ 2 * ∑ i, src i ^ 2
+'Bgs.BareSeamCocycleConstituents.orthogonal_block_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.BareSeamCocycleConstituents.centered_lift_character (χ : ℤ → ℂ) (N a b c k : ℤ) (h : c - b = a + N * k)
+  (hχ : ∀ (x y : ℤ), χ (x + y) = χ x * χ y) (hN : ∀ (k : ℤ), χ (N * k) = 1) : χ (c - b) = χ a
+'Bgs.BareSeamCocycleConstituents.centered_lift_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.BareSeamCocycleConstituents.sliced_calendar_bound.{u_1} {I : Type u_1} [Fintype I] (w e : I → ℂ) (ε : ℝ)
+  (h : ∀ (i : I), ‖e i‖ ≤ ε) : ‖∑ i, w i * e i‖ ≤ (∑ i, ‖w i‖) * ε
+'Bgs.BareSeamCocycleConstituents.sliced_calendar_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.BareSeamCocycleConstituents.spectator_unit_coefficient.{u_1, u_2} {I : Type u_1} {J : Type u_2} [Fintype I]
+  [Fintype J] (a : I → ℂ) (b u v : J → ℂ) (hb : ∑ j, star (v j) * b j * u j = 1) :
+  ∑ i, ∑ j, a i * (star (v j) * b j * u j) = ∑ i, a i
+'Bgs.BareSeamCocycleConstituents.spectator_unit_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.BareSeamCocycleConstituents.scalar_projective_cancel (γ x : ℂ) (h : star γ * γ = 1) : star γ * x * γ = x
+'Bgs.BareSeamCocycleConstituents.scalar_projective_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.BareSeamCocycleConstituents.charge_partition.{u_1, u_2} {I : Type u_1} {J : Type u_2} [Fintype I] [Fintype J]
+  [DecidableEq J] (cl : I → J) (b : I → ℤ) : ∑ j, ∑ i with cl i = j, b i = ∑ i, b i
+'Bgs.BareSeamCocycleConstituents.charge_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.BareSeamCocycleConstituents.nonzero_total_charge_some_class.{u_1, u_2} {I : Type u_1} {J : Type u_2} [Fintype I]
+  [Fintype J] [DecidableEq J] (cl : I → J) (b : I → ℤ) (h : ∑ i, b i ≠ 0) : ∃ j, ∑ i with cl i = j, b i ≠ 0
+'Bgs.BareSeamCocycleConstituents.nonzero_total_charge_some_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.BareSeamCocycleConstituents.coordinate_mark_reconstruct.{u_1} {R : Type u_1} [CommRing R] (y : ℕ → R) (t : ℕ) :
+  have x := fun t => y (t + 1) - 6 * y t;
+  have b := fun t => y (t + 2) - 6 * y (t + 1) + y t;
+  x (t + 1) = -y t + b t ∧ y (t + 1) = x t + 6 * y t
+'Bgs.BareSeamCocycleConstituents.coordinate_mark_reconstruct' depends on axioms: [propext]
+Bgs.BareSeamCocycleConstituents.adjacent_shift.{u_1} {R : Type u_1} [CommRing R] (y : ℕ → R) (n : ℕ) :
+  ∑ t ∈ Finset.range n, y (t + 1) * y (t + 2) - ∑ t ∈ Finset.range n, y t * y (t + 1) = y n * y (n + 1) - y 0 * y 1
+'Bgs.BareSeamCocycleConstituents.adjacent_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.BareSeamCocycleConstituents.cocycle_quadratic_chain.{u_1} {R : Type u_1} [CommRing R] (y : ℕ → R) (n : ℕ)
+  (h0 : y 0 = 0) (hn : y n = 0) :
+  ∑ t ∈ Finset.range n, y (t + 1) * (y (t + 2) - 6 * y (t + 1) + y t) =
+    2 * (∑ t ∈ Finset.range n, y t * y (t + 1) - 3 * ∑ t ∈ Finset.range n, y (t + 1) ^ 2)
+'Bgs.BareSeamCocycleConstituents.cocycle_quadratic_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.BareSeamCocycleConstituents.odd_proper_divisor_budget (N g k : ℕ) (h : N = g * k) (hn : N % 2 = 1) (hk : 1 < k) :
+  3 * g ≤ N
+'Bgs.BareSeamCocycleConstituents.odd_proper_divisor_budget' depends on axioms: [propext, Quot.sound]
+Bgs.BareSeamCocycleConstituents.fibre_energy_count.{u_2} {I : Type u_2} [Fintype I] (s : Finset I) (f : I → ℂ)
+  (h : ∀ i ∈ s, ‖f i‖ ≤ 1) : ‖∑ i ∈ s, f i‖ ≤ ↑s.card
+'Bgs.BareSeamCocycleConstituents.fibre_energy_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.BareSeamCocycleConstituents.gauss_cross_energy.{u_2, u_3} {X : Type u_2} {Y : Type u_3} [Fintype X] [Fintype Y]
+  (a : X → ℂ) (χ : X → Y → ℂ) (rel : X → X → Bool)
+  (h : ∀ (x k : X), ∑ y, χ x y * star (χ k y) = if rel x k = true then ↑(Fintype.card Y) else 0) :
+  ∑ y, (∑ x, a x * χ x y) * star (∑ x, a x * χ x y) =
+    ↑(Fintype.card Y) * ∑ x, ∑ k, if rel x k = true then a x * star (a k) else 0
+'Bgs.BareSeamCocycleConstituents.gauss_cross_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.BareSeamCocycleConstituents.gauss_congruence_pair_count.{u_2} {X : Type u_2} [Fintype X] (a : X → ℂ)
+  (rel : X → X → Bool) (g : ℕ) (ha : ∀ (x : X), ‖a x‖ = 1) (hg : ∀ (x : X), {k | rel x k = true}.card ≤ g) :
+  ‖∑ x, ∑ k, if rel x k = true then a x * star (a k) else 0‖ ≤ ↑(Fintype.card X) * ↑g
+'Bgs.BareSeamCocycleConstituents.gauss_congruence_pair_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.BareSeamCocycleConstituents.phase_grid_l1.{u_2} {I : Type u_2} [Fintype I] (f : I → ℂ) (m : ℝ)
+  (h : ↑(Fintype.card I) * ∑ i, ‖f i‖ ^ 2 ≤ m) : (∑ i, ‖f i‖) ^ 2 ≤ m
+'Bgs.BareSeamCocycleConstituents.phase_grid_l1' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0

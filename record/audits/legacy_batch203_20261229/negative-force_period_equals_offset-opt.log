@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle64/negative.py", line 16, in <module>
+    ck(len(set(r))!=1 or len(set(d))==1)
+  File "/workspace/shared/bgs-editor-fm-cycle64/negative.py", line 4, in ck
+    if not v:raise ArithmeticError('adverse mutant rejected: '+sys.argv[1])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: adverse mutant rejected: force_period_equals_offset

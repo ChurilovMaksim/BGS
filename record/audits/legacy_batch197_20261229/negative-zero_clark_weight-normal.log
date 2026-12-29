@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle62/negative.py", line 27, in <module>
+    ck(min(F(1),F(0))>0)
+  File "/workspace/shared/bgs-editor-fm-cycle62/negative.py", line 5, in ck
+    if not v:raise ArithmeticError('adverse mutant rejected: '+sys.argv[1])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: adverse mutant rejected: zero_clark_weight

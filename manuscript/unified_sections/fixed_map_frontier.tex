@@ -79239,76 +79239,76 @@ claim of external priority.
 \subsection{1. Rank-one monodromy and a void-probability lower
 bound}\label{bgs-trace-1574-rank-one-monodromy-and-a-void-probability-lower-bound}
 
-For an arbitrary unitary U of dimension N and rank-one projection P=aa*,
-\textbar\textbar a\textbar\textbar=1, put U(t)=exp(itP)U,
-0\textless=t\textless=2pi. Let theta\_j(t) be the piecewise analytic
-lifted eigenangles with multiplicity, p\_j(t)=theta\_j'(t).
-Hellmann--Feynman gives
-p\_j=\textbar\textless a,psi\_j\textgreater\textbar\^{}2 a.e. Decompose
-the space into the cyclic subspace C=span\{U\^{}k a:k in Z\}, dimension
-n, and its orthogonal complement. U(t) restricts to the fixed U on
-C-perp; its N-n corresponding branches have p\_j=0. On C the initial
-eigenangles
-alpha\_1\textless\ldots\textless alpha\_n\textless alpha\_1+2pi=alpha\_\{n+1\}
-are distinct, and the spectral weights w\_j all strictly positive.
+For an arbitrary unitary $U$ of dimension $N$ and rank-one projection
+$P=aa^*$, $\|a\|=1$, put $U(t)=e^{itP}U$, $0\le t\le2\pi$. Let
+$\theta_j(t)$ be the piecewise analytic lifted eigenangles with multiplicity,
+$p_j(t)=\theta'_j(t)$. Hellmann--Feynman gives
+$p_j=|\langle a,\psi_j\rangle|^2$ a.e. Decompose the space into
+the cyclic subspace $C=\operatorname{span}\{U^k a:k\in\mathbb Z\}$,
+dimension $n$, and its orthogonal complement. $U(t)$ restricts to the
+fixed $U$ on $C^\perp$; its $N-n$ corresponding branches have $p_j=0$.
+On $C$ the initial eigenangles
+$\alpha_1<\cdots<\alpha_n<\alpha_1+2\pi=\alpha_{n+1}$
+are distinct, and the spectral weights $w_j$ all strictly positive.
 
-The rank-one determinant lemma applied in C gives, at a new eigenangle
-theta, the secular equation
-
-\begin{verbatim}
-sum_j w_j cot[(theta-alpha_j)/2] = cot(t/2).
-\end{verbatim}
+The rank-one determinant lemma applied in $C$ gives, at a new eigenangle
+$\theta$, the secular equation
+\[
+ \sum_j w_j\cot\!\left(\frac{\theta-\alpha_j}{2}\right)
+ =\cot(t/2).
+\]
 
 On every active cyclic gap the left side decreases continuously from
-+infinity to -infinity, and the right side does the same as t increases
-from 0 to 2pi. Consequently each active branch is simple, strictly
-increasing, and goes from alpha\_j to alpha\_\{j+1\}; stationary
-inactive branches may cross it only at finitely many t. Thus
+$+\infty$ to $-\infty$, and the right side does the same as $t$ increases
+from $0$ to $2\pi$. Consequently each active branch is simple, strictly
+increasing, and goes from $\alpha_j$ to $\alpha_{j+1}$; stationary
+inactive branches may cross it only at finitely many $t$. Thus
+\[
+ \int_0^{2\pi}p_j(t)\,dt=\alpha_{j+1}-\alpha_j
+ \quad\text{(active branch)}.
+\]
 
-\begin{verbatim}
-integral_0^{2pi} p_j(t) dt = alpha_{j+1}-alpha_j  (active branch).
-\end{verbatim}
+Put $h_j=N(\alpha_{j+1}-\alpha_j)/(2\pi)$, so $\sum_jh_j=N$. The
+exact centered $L^1$ path estimate is
+\[
+\begin{aligned}
+\int_0^{2\pi}\sum_{j=1}^N |p_j(t)-1/N|\,dt
+ &\ge\frac{2\pi}{N}\left(\sum_{j=1}^n |h_j-1|+N-n\right)\\
+ &=\frac{4\pi}{N}\sum_{j=1}^n(h_j-1)_+.
+\end{aligned}
+\]
 
-Put h\_j=N(alpha\_\{j+1\}-alpha\_j)/(2pi), so sum\_j h\_j=N. The exact
-centered L1 path estimate is
-
-\begin{verbatim}
-integral_0^{2pi} sum_{j=1}^N |p_j(t)-1/N| dt
->= (2pi/N)(sum_{j=1}^n |h_j-1| + N-n)
- = (4pi/N) sum_{j=1}^n (h_j-1)_+.
-\end{verbatim}
-
-The last sum divided by N is the exact probability of an empty circular
-interval of unfolded length 1 when the origin is Haar and one retains
-only C's active eigenangles. Deleting stationary eigenvalues can only
+The last sum divided by $N$ is the exact probability of an empty circular
+interval of unfolded length $1$ when the origin is Haar and one retains
+only $C$'s active eigenangles. Deleting stationary eigenvalues can only
 increase the void probability. Therefore universally
-
-\begin{verbatim}
-integral_0^{2pi} sum_j |p_j(t)-1/N| dt >= 4pi V_U(1),             (1)
-\end{verbatim}
-
-where V\_U(1) is the void probability of the full U spectrum under
+\[
+ \int_0^{2\pi}\sum_j|p_j(t)-1/N|\,dt\ge4\pi V_U(1).
+ \tag{1}
+\]
+Here $V_U(1)$ is the void probability of the full $U$ spectrum under
 uniform origin and unit-intensity unfolding. In the cyclic case,
-Cauchy--Schwarz similarly gives integrated L2 defect \textgreater=
-(2pi/N)*(1/N)sum\_j(h\_j-1)\^{}2.
+Cauchy--Schwarz similarly gives integrated $L^2$ defect at least
+$(2\pi/N)\cdot(1/N)\sum_j(h_j-1)^2$.
 
-Sine\_2 has strictly positive unit-length void probability: the Fredholm
-determinant of the restricted sine kernel is positive because the
-finite-interval restriction is trace class, with no eigenvalue 1 (a
-nonzero band-limited function cannot be supported on a bounded
-interval). Hence any common-rotation approximation requiring the LHS of
-(1) to be o(1) on an entire coordinate phase loop is incompatible with a
-sine\_2 limit. Moreover, for U(phi)=diag(e\^{}\{i phi\_a\}) S with
-uniform independent phases, applying (1) on every coordinate circle with
-all other phases fixed and averaging the basepoint yields, for every
-port a,
-
-\begin{verbatim}
-E_phi sum_j ||<e_a,psi_j(phi)>|^2-1/N| >= 2 E_phi V_{U(phi)}(1).
-\end{verbatim}
+$\mathrm{Sine}_2$ has strictly positive unit-length void probability:
+the Fredholm determinant of the restricted sine kernel is positive because
+the finite-interval restriction is trace class, with no eigenvalue $1$
+(a nonzero band-limited function cannot be supported on a bounded
+interval). Hence any common-rotation approximation requiring the LHS
+of (1) to be $o(1)$ on an entire coordinate phase loop is incompatible with
+a $\mathrm{Sine}_2$ limit. Moreover, for
+$U(\phi)=\operatorname{diag}(e^{i\phi_a})S$ with uniform independent
+phases, applying (1) on every coordinate circle with all other phases fixed
+and averaging the basepoint yields, for every port $a$,
+\[
+ \mathbb E_\phi\sum_j
+ \left||\langle e_a,\psi_j(\phi)\rangle|^2-1/N\right|
+ \ge2\mathbb E_\phi V_{U(\phi)}(1).
+\]
 
 This implication does not exclude law-level couplings unrelated to
-pathwise common rotation. Mean gap L1 rigidity alone also does not
+pathwise common rotation. Mean gap $L^1$ rigidity alone also does not
 determine the unbounded canonical BGS high-window statistic, absent
 local-pair uniform integrability.
 
@@ -126368,7 +126368,7 @@ The obstruction is stronger than the original pointwise J1 tuning with all earli
 \section{Joint exact projective charge independence on the entire literal 41-primary tower}
 \label{dirac-BGS-TRACE-2045-0-sec:native-all-tower-joint-projective-charge-independence}
 
-Registry: BGS-TRACE-2045 (provisional). Scope. The exact native zero-character propagator \(U_N=\exp(i\tau N A_N)M_N\), \(\tau=10^{-80}\), at every \(N=41^n\), \(n\ge1\). This removes the dimension separation requirement for simultaneous \emph{multiplicative} phase relations, not for polynomial relations of symmetric energies. It uses the actual full symmetric monodromy of TRACE-1743 and the single-dimension projective charge theorem TRACE-1005. No late power, Galois substitution, random probe or twist is substituted for the fixed-pin, unpowered BGS problem.
+Scope. An alternative proof of the earlier all-level projective independence theorem (TRACE-1474), with an exact mixed charge-degree formula. The exact native zero-character propagator \(U_N=\exp(i\tau N A_N)M_N\), \(\tau=10^{-80}\), at every \(N=41^n\), \(n\ge1\). The earlier theorem already removed the dimension separation requirement for simultaneous \emph{multiplicative} phase relations, not for polynomial relations of symmetric energies. It uses the actual full symmetric monodromy of TRACE-1743 and the single-dimension projective charge theorem TRACE-1005. No late power, Galois substitution, random probe or twist is substituted for the fixed-pin, unpowered BGS problem.
 
 \subsection{Theorem}
 
@@ -126393,7 +126393,7 @@ For any charge array \(u\), put \(m_{d,c}=\#\{a:u_{d,a}=c\}\), \(D_d=N_d!/\prod_
 \]
 For \(J=\varnothing\) the ratio is one. Thus in particular for bounded-support charges in all sufficiently large tower dimensions, the exact degree is the \emph{full product} of the single-level multinomial orbit sizes. For general charges we do not claim independent sign extensions or that \(G\) itself is the full direct product.
 
-\subsection{1. Independent alternating subgroups in the joint secular field}
+\subsection{Independent alternating subgroups in the joint secular field}
 
 Use TRACE-1743, Theorem and its joint-torus provision, with a single basis for all the scaled \(N_da_{d,a}\), and evaluate at \(s=\tau\), which is a nonzero real algebraic scalar. Rational multiplication by \(N_d\) changes neither frequency parallelism nor the permitted finite étale enlargement; more formally, regard the generators as \(N_dA_{N_d}\), and apply the one-level theorem at scalar \(s_0=N_d\tau\) with the joint unscaled basis \((b_l/N_d)\). This basis includes all frequencies of \(A_{N_d}\) and all auxiliary scaled frequency sets divided by \(N_d\), and its exponentials at \(s_0\) generate exactly \(K\). The geometric/physical specialization in that theorem applies to each member over this common field, not just over unrelated small one-body fields. Each single splitting field \(L_d/K\) has Galois group \(S_{N_d}\); the compositum is finite Galois and restriction surjects to every individual group. Distinct eigenvalues at the actual evaluation are known from FM-008. We identify the groups with their faithful actions on these labeled roots.
 
@@ -126401,7 +126401,7 @@ Here is the elementary subdirect-product argument. If \(G\subseteq\prod S_{N_d}\
 
 For completeness any subdirect subgroup of finitely many pairwise nonisomorphic finite nonabelian simple groups \(T_d\) is their full product. Induct on the number, projecting onto the first \(j-1\) (full by induction). The kernel embeds as a normal subgroup of \(T_j\) since the last projection is onto, and is either all or trivial. In the first case, any choice of the first coordinates can be corrected to any last coordinate. In the second the subgroup is the graph of a surjective homomorphism \(\prod_{d<j}T_d\to T_j\). The image of each input factor is normal in \(T_j\), hence trivial or all, and at least one must be all. A nontrivial homomorphism between simple groups is injective, so such a surjection would identify two nonisomorphic groups. This is impossible. Applying the argument to \(D\) proves \(D=\prod \operatorname{Alt}(N_d)\). Taking factorwise permutation sign gives (2). In particular there are automorphisms in \(G\) acting as any prescribed single 3-cycle in one dimension while fixing all the roots in the other dimensions.
 
-\subsection{2. Applying isolated 3-cycles at the physical coupling}
+\subsection{Applying isolated 3-cycles at the physical coupling}
 
 Suppose the left-hand product in (1) is algebraic; it thus lies in the constant field \(\overline{\mathbb Q}\subset K\). For any \(d\) apply one isolated 3-cycle \(\sigma\) to its equality. Divide by the original equality, which is legal since unitary eigenvalues are nonzero. All factors outside \(d\) cancel, leaving
 \[
@@ -126413,7 +126413,7 @@ The charge products obtained by distinct permutations of fixed block patterns ar
 
 For (3), the full \(S_{N_d}\) orbit of pattern \(u_d\) has size \(D_d\). If its entries are not all distinct its stabilizer contains an odd transposition of two equal coordinates, so the alternating-group orbit has the same size, with any given attainable image accessible by both parities. If its entries are all distinct the stabilizer is trivial, and its orbit splits into two alternating-group orbits of equal size \(D_d/2\), distinguished by permutation sign. Thus on the full product of pattern orbits, \(\prod_d \operatorname{Alt}(N_d)\) has \(2^{|J|}\) equal-sized orbits, indexed by those signs on \(J\). The additional cosets of \(G\) join exactly the sign orbits in one translate of \(\operatorname{pr}_J H\), because \(G\) contains the whole even kernel. The charge stabilizer and product equality correspond exactly by the preceding paragraph. In a finite Galois splitting field the degree of an element over \(K\) is the size of its Galois orbit, proving (3).
 
-\subsection{3. Simultaneous common-clock consequence and the explicit limit of the method}
+\subsection{Simultaneous common-clock consequence and the explicit limit of the method}
 
 Let \(P_d=\mathbb T^{N_d}/\mathbb T\) be the labeled phase torus modulo common scalar phase. Consider the single native common-clock trajectory \(\big([\lambda_d^m]\big)_{d=1}^j\) in \(\prod_dP_d\) for positive integers \(m\). A character is represented by integer vectors \(u_d\) with \(\sum_a u_{d,a}=0\) in every dimension. Its value at clock \(m\) is \(\chi^m\) with \(\chi=\prod_{d,a}\lambda_{d,a}^{u_{d,a}}\). By (1), any nonzero character has \(\chi\ne1\); indeed \(\chi\) is transcendental. The uniform translated Cesàro averages of \(\chi^m\) over \(m\in\{M+1,\ldots,M+R\}\) have modulus at most \(2/(R|1-\chi|)\). Trigonometric polynomial approximation on each fixed finite-dimensional torus proves convergence to product Haar uniformly in the integer start \(M\), as \(R\to\infty\) at those fixed dimensions. Cylinder functions imply the corresponding fixed-start weak Cesàro convergence on the countable product of projective tori over the entire 41 tower.
 
@@ -126435,7 +126435,7 @@ The character estimate has no uniform positive denominator over all nonzero char
 adjacent binary
 mark}\label{dirac-BGS-TRACE-2046-0-native_adjacent_binary_polylog_closed_mark_design-polylogarithmic-exact-native-closed-pulse-designs-using-an-adjacent-binary-mark}
 
-\textbf{Companion to TRACE-2043 / TRACE-2046 candidate.} The added
+\textbf{Scope.} The added
 observation in the adjacent-offset gap can be realized by one
 independent binary low-offset choice per mark in the true native
 product. For any prescribed fixed collection of balanced or mixed tensor
@@ -126448,7 +126448,7 @@ simultaneously one may take any diverging residual alphabet however
 slowly it grows. The extra low bit is essential to this proof; no single
 deterministic mark path or removal of that bit is asserted.
 
-\subsection{1. Statement}\label{dirac-BGS-TRACE-2046-0-native_adjacent_binary_polylog_closed_mark_design-statement}
+\subsection{Statement}\label{dirac-BGS-TRACE-2046-0-native_adjacent_binary_polylog_closed_mark_design-statement}
 
 Preserve the literal zero-characteristic \(U_N=e^{iN10^{-80}A_N}M_N\),
 odd \(N\), raw primitive \(Z=T_N(0,1)\). Let \(K\mid N\) be odd,
@@ -126504,7 +126504,7 @@ and all consequences using its fixed balanced moments. At mixed unequal
 degrees the statement concerns the marked \(Y\); a quadratic scalar
 cocycle need not disappear after removing it.
 
-\subsection{2. A contraction for a genuine three-mark
+\subsection{A contraction for a genuine three-mark
 block}\label{dirac-BGS-TRACE-2046-0-native_adjacent_binary_polylog_closed_mark_design-a-contraction-for-a-genuine-three-mark-block}
 
 Denote \(R_{p,q}\) by \(R\). For any high-mark character
@@ -126561,7 +126561,7 @@ contractions. For all sufficiently large \(d\) the resulting bound is
 independent native marked product, with just one additional bit, not for
 averaging all low cosets.
 
-\subsection{3. Full modular closure has nearly uniform
+\subsection{Full modular closure has nearly uniform
 probability}\label{dirac-BGS-TRACE-2046-0-native_adjacent_binary_polylog_closed_mark_design-full-modular-closure-has-nearly-uniform-probability}
 
 Here is a self-contained Fourier estimate for the closing condition.
@@ -126610,7 +126610,7 @@ characters proves the stated relative probability estimate at every
 target. It used the real cat recurrence, not any prime-field
 distribution assumption or exponential-length order of the modular cat.
 
-\subsection{4. Exact conditional tensor comparison and the new length
+\subsection{Exact conditional tensor comparison and the new length
 scale}\label{dirac-BGS-TRACE-2046-0-native_adjacent_binary_polylog_closed_mark_design-exact-conditional-tensor-comparison-and-the-new-length-scale}
 
 Insert the elementary Fourier formula for the indicator of \(a_d=y\)
@@ -126619,7 +126619,7 @@ into the operator expectation. For each of the \(N^2\) characters
  e_N\!\left(\ell\cdot C^{d-1-j}v_0\, b_j^0\right)\,
  e_K\!\left(\ell\cdot C^{d-1-j}v_0\,u_j\right)\,
  e_N\!\left(\ell\cdot C^{d-1-j}v_0\,\epsilon_j\right).
-\] These are exactly the admissible constant, high-character and low-bit
+\] The high projector index is the negative of the displayed character coefficient. These are exactly the admissible constant, high-character and low-bit
 weights from \S{}2. On the invariant complement the product contraction
 thus applies to every Fourier term, with zero dependence on the
 conditioning target. The triangle bound including the normalization is
@@ -126685,7 +126685,7 @@ external scientific priority claim follows.
 
 This is a \textbf{classical} operator theorem about two genuine translation subgroups and one fixed nonlinear step, not a randomization of the pinned quantum operator and not a uniform-in-\(N\) tensor quantum gap. Its proof identifies and excludes all possible classical concentration near collision strata by retaining their relative angular directions. The missing quantum problem includes the collision neighborhoods at and below the semiclassical resolution. No BGS microscopic limit or Heisenberg-time trace is asserted.
 
-\subsection{1. Abstract angular-lift criterion: hypotheses and approximate characters}\label{dirac-BGS-TRACE-2047-0-bgs-trace-2047:abstract-angular-lift-criterion-hypotheses-and-approximate-characters}
+\subsection{Abstract angular-lift criterion: hypotheses and approximate characters}\label{dirac-BGS-TRACE-2047-0-bgs-trace-2047:abstract-angular-lift-criterion-hypotheses-and-approximate-characters}
 
 The following proof works more generally on a compact connected symplectic manifold \((M,\omega)\) of dimension \(2s\ge2\), with normalized symplectic volume, and smooth compact connected Lie subgroups \(K_1,\ldots,K_v\) of symplectic diffeomorphisms. Here \(G=\langle K_1,\ldots,K_v\rangle\) is the group of actual finite words. Let \(\mathcal D\) be the C-infinity-closed real linear span of the differences \(g_*Y-Y\), \(g\in G\), with \(Y\) any infinitesimal field of one of these compact groups. Assume \(\mathcal D\) contains all smooth Hamiltonian vector fields. Under this explicit sufficient hypothesis there is, for each fixed diagonal degree \(d\), \textbf{no} sequence of unit mean-zero L² functions almost transforming by one-dimensional unitary characters for \emph{each} of the compact subgroups, uniformly over its group elements. The characters may vary arbitrarily with the members of the sequence. We prove this criterion, then verify its hypothesis on the literal map using only two actual Fourier anchors. No historical priority for general spectral-gap criteria for random diffeomorphisms is claimed.
 
@@ -126699,7 +126699,7 @@ For any finite word, unitarity telescoping gives the product of its specified ch
                   c_{g,Y}'(0)=g_*Y-Y                                      \tag{3}
 \] have bounded word length independent of \(t\) and \(n\). No uniform convergence of pullbacks of \(f_n\) under spatial approximation of a diffeomorphism is assumed. The distinction between fixed actual paths (3) and their limiting flows is important below.
 
-\subsection{2. The derived tangent span and Hamiltonian closure, including the actual Fourier anchors}\label{dirac-BGS-TRACE-2047-0-bgs-trace-2047:the-derived-tangent-span-and-hamiltonian-closure-including-the-actual-fourier-anchors}
+\subsection{The derived tangent span and Hamiltonian closure, including the actual Fourier anchors}\label{dirac-BGS-TRACE-2047-0-bgs-trace-2047:the-derived-tangent-span-and-hamiltonian-closure-including-the-actual-fourier-anchors}
 
 Every tangent field in (3) belongs to the Lie algebra of the smooth closure of \(G'\): the compositions \(c_{g,Y}(t/j)^j\) converge in C-infinity to its time-t flow, by the first-order Taylor expansion with \(O(j^{-2})\) local remainder and the ordinary fixed-time flow approximation estimate at each derivative order. The space of fields whose whole flow is in this closure is real-linear, closed under Lie brackets and smooth limits by the elementary addition/commutator splitting formulas in \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_all_degree_translation_group_rigidity.md}{the native translation-group rigidity proof}. Hence \(\mathcal D\) is contained in that space and the closure contains every Hamiltonian flow under the abstract hypothesis.
 
@@ -126710,7 +126710,7 @@ For the native map, conjugate the two subgroups by the bare \(L\) if \(F=\Phi_\t
  \qquad X=-J\nabla g/(2\pi).
 \] Thus the transverse complex Fourier coefficient of \(Y_j\) at the unit frequency \(e_j\) is nonzero at the literal coupling. For \(g=T_t\), the generator difference \((T_t)_*Y_j-Y_j\) lies in \(\mathcal D\). Integrating it against real sine/cosine weights at \(e_j\) is a smooth limit of real Riemann sums and annihilates the constant-in-\(t\) subtracted term. Therefore \(\mathcal D\) includes both real Hamiltonian modes at each unsigned unit frequency. Complexify and use \([Jk e(k\cdot z),J\ell e(\ell\cdot z)]\) at nonparallel \(k,\ell\): the coefficient of mode \(k+\ell\) is a nonzero scalar multiple of \(J(k+\ell)\) since it contains \(\det(k,\ell)\ne0\). Starting with \(\pm e_1,\pm e_2\), generate \((m,\pm1)\) by horizontal steps, then all \((m,n)\), \(m,n\ne0\), by vertical steps, and the two axes by removing a transverse unit component. Fourier approximation in every derivative gives all smooth real Hamiltonian vector fields. Thus the abstract hypothesis holds. Bare linear conjugation preserves Hamiltonian fields, product area, constants and the character lattice. This proof actually supplies the derived-group hypothesis, not merely density of \(G\) itself, needed for arbitrary varying characters.
 
-\subsection{3. No invariant boundary probability on the angular blow-up of a pair collision}\label{dirac-BGS-TRACE-2047-0-bgs-trace-2047:no-invariant-boundary-probability-on-the-angular-blow-up-of-a-pair-collision}
+\subsection{No invariant boundary probability on the angular blow-up of a pair collision}\label{dirac-BGS-TRACE-2047-0-bgs-trace-2047:no-invariant-boundary-probability-on-the-angular-blow-up-of-a-pair-collision}
 
 Write \(X=M^d\), \(\mu_0\) its normalized product volume. For each distinct pair \(i,j\), let \(B_{ij}\) be the real oriented blow-up of \(D_{ij}=\{z_i=z_j\}\) in \(X\): replace the collision by its normal direction sphere. One explicit local chart near this diagonal, using a local manifold coordinate \(x\), writes \(z_j-z_i=r u\) with \(r\ge0\), \(|u|=1\), and keeps the remaining endpoint coordinates. These collar charts glued to the unchanged complement give a compact space with continuous projection \(\pi_{ij}:B_{ij}\to X\), an isomorphism off \(D_{ij}\) and with boundary over that diagonal. Different choices of smooth metric merely reparametrize directions. Each diagonal smooth diffeomorphism lifts continuously: at the boundary it sends the centers to their images and the direction to \(Dg(x)u/|Dg(x)u|\) in local coordinates. Indeed the divided coordinate difference is \(\int_0^1 Dg(x+sru)u\,ds\); near the boundary the derivative is uniformly invertible. This also proves uniform convergence of the lifted maps when the original diffeomorphisms converge smoothly to a diffeomorphism (use finitely many compact collar charts and the unchanged compact complement). It applies to arbitrary collision patterns of other endpoints: only one pair is blown up at a time.
 
@@ -126729,7 +126729,7 @@ All U(s) directions are generated by their small one-parameter rotations; this c
 
 Now take any subsequence of \(|f_n|^2\mu_0\) converging weakly to \(\mu\) on \(X\). For each pair, a further subsequence of the lifts has limit \(\nu\) as above, whose continuous projection is \(\mu\). Hence \(\mu(D_{ij})=\nu(\pi_{ij}^{-1}(D_{ij}))=0\). There are finitely many pairs, so \(\mu\) gives zero mass to \textbf{all} collision diagonals. It is also invariant under all smooth Hamiltonian flows, by the same exact-word and smooth-closure argument on the compact base. The elementary distinct-configuration invariant-density classification in \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_all_degree_translation_group_rigidity.md}{the native translation-group theorem} applies verbatim in Darboux coordinates on \(M\): independent local translations force constant density, and the ordered distinct-point configuration manifold is connected in dimension at least two (move one point at a time via paths avoiding finitely many occupied positions). Thus \(\mu=\mu_0\). We only need one convergent subsequence; equivalently every subsequential weak limit is the same. This step genuinely controls concentration of the \textbf{original vectors' squared densities} and not merely weak invariance on the compactification without normal directions.
 
-\subsection{4. Local averaging from actual finite paths removes all residual L² oscillation}\label{dirac-BGS-TRACE-2047-0-bgs-trace-2047:local-averaging-from-actual-finite-paths-removes-all-residual-luxb2-oscillation}
+\subsection{Local averaging from actual finite paths removes all residual L² oscillation}\label{dirac-BGS-TRACE-2047-0-bgs-trace-2047:local-averaging-from-actual-finite-paths-removes-all-residual-luxb2-oscillation}
 
 The weak L² limit of the mean-zero \(f_n\), after a subsequence, is zero. Indeed any weak limit is invariant under each \(g\in G'\) by the norm approximations. The Koopman representation is strongly continuous under smooth convergence of volume-preserving maps: approximate a fixed L² vector by continuous functions and use isometry plus uniform convergence. The limit is therefore invariant under all Hamiltonian flows. Every invariant measurable event of positive product volume, with its normalized restricted volume, is an invariant probability on the distinct-point stratum and so equals \(\mu_0\) by the preceding classification. Thus the only invariant L² functions are constants (use level sets of their real and imaginary parts), and the retained zero mean forces the weak limit to vanish.
 
@@ -126744,7 +126744,7 @@ On the other hand each \(G_t\) is represented by a fixed total number of actual 
           \le \|\chi\|_\infty\int p(t)\|R(G_t)f_n-f_n\|_2\,dt=o(1).
 \] This is the needed smoothing step using \textbf{exact finite words}, not limits of spatial control approximations acting on arbitrary oscillatory vectors. Compactness of \(K\) and \(f_n\rightharpoonup0\) force \(\|\chi f_n\|_2\to0\), whereas §3 gives \(\|\chi f_n\|_2^2\to\int |\chi|^2d\mu_0>0\). This contradiction proves the abstract criterion and hence (1). When \(d=1\) there are no pair diagonals to blow up; §3 simply gives invariant product area by local translations, and the same smoothing argument works. The constants can depend on fixed \(d\) and \(F\); the sequential contradiction in (2) proves uniformity in all frequencies without furnishing a computable rate.
 
-\subsection{5. Consequences and the quantum boundary}\label{dirac-BGS-TRACE-2047-0-bgs-trace-2047:consequences-and-the-quantum-boundary}
+\subsection{Consequences and the quantum boundary}\label{dirac-BGS-TRACE-2047-0-bgs-trace-2047:consequences-and-the-quantum-boundary}
 
 For the two classical compact averages \(P=P_0\) and \(Q=R(F)^{-1}P R(F)\), (1) gives a strict bound on \(PQP=(P R(F)P)^*(P R(F)P)\) on mean-zero vectors. Equivalently their two families have a positive combined averaged squared loss there; the lazy average \((P+Q)/2\) also has a spectral gap (otherwise its almost-norm-preserving unit vectors would be almost invariant under both groups, contradicting the criterion at trivial character). The same compactness criterion gives such a gap for any fixed positive convex combination of the compact-group averages in the abstract setting. This is an averaged \textbf{classical} mixing statement; the actual deterministic Koopman operator remains an isometry and no exponential mixing of arbitrary L² vectors under its unaveraged powers is claimed.
 
@@ -126767,7 +126767,7 @@ This result complements the finite-degree quantum exact-character rigidity of th
 \section{A uniform one-step quantum norm gap for every exact total Weyl
 character}\label{dirac-BGS-TRACE-2048-0-native_exact_total_character_quantum_uniform_log_gap-a-uniform-one-step-quantum-norm-gap-for-every-exact-total-weyl-character}
 
-\textbf{TRACE-2048 candidate.} For the original pinned native quantum
+\textbf{Scope.} For the original pinned native quantum
 map, a single actual nonlinear step between \textbf{any two exact
 two-dimensional total Weyl characters} has a uniform logarithmic norm
 deficit on the physical permutation complement, in every fixed balanced
@@ -126776,7 +126776,7 @@ clock phase or changed coupling is used. This does not claim a gap on a
 coherent sum or a wide interval of total characters, nor identify the
 fixed-map spectral point process.
 
-\subsection{1. Statement}\label{dirac-BGS-TRACE-2048-0-native_exact_total_character_quantum_uniform_log_gap-statement}
+\subsection{Statement}\label{dirac-BGS-TRACE-2048-0-native_exact_total_character_quantum_uniform_log_gap-statement}
 
 Fix \(r\ge1\). On the \(r\)-factor physical operator space, identified
 with the balanced \(r,r\) tensor representation, use the normalized
@@ -126818,7 +126818,7 @@ otherwise, with the appropriate endpoint convention. This is a true
 contraction for deterministic exact character calendars, not an estimate
 of the unrestricted sum of their amplitudes.
 
-\subsection{2. A classical twisted positive average and its exact finite
+\subsection{A classical twisted positive average and its exact finite
 Weyl
 comparison}\label{dirac-BGS-TRACE-2048-0-native_exact_total_character_quantum_uniform_log_gap-a-classical-twisted-positive-average-and-its-exact-finite-weyl-comparison}
 
@@ -126947,7 +126947,7 @@ constant coefficient zero in that same case because
 cube is allowed. Equation (4) is a norm bound on the whole low cube, not
 a bound for one selected Weyl label.
 
-\subsection{3. Actual physical endpoint support of a bad
+\subsection{Actual physical endpoint support of a bad
 sequence}\label{dirac-BGS-TRACE-2048-0-native_exact_total_character_quantum_uniform_log_gap-actual-physical-endpoint-support-of-a-bad-sequence}
 
 Suppose the asserted uniform logarithmic norm gap fails. Choose
@@ -126991,7 +126991,7 @@ pairing chord vector (including a finite list of individual chords in
 any prescribed permutation chart). This uses the real area-preserving F
 and does not posit a common quantum shear control.
 
-\subsection{4. The compensated logarithmic drift removes the
+\subsection{The compensated logarithmic drift removes the
 Planck-scale pairing
 neighborhoods}\label{dirac-BGS-TRACE-2048-0-native_exact_total_character_quantum_uniform_log_gap-the-compensated-logarithmic-drift-removes-the-planck-scale-pairing-neighborhoods}
 
@@ -127012,8 +127012,7 @@ Set \(\delta=M/(C_1N)\) with large fixed \(C_1\) and choose a small
 fixed upper cutoff \(r_0\). Use the same capped log test as
 \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_collective_all_fixed_order_logarithmic_gap_and_balanced_design.md}{TRACE-1932,
 the pairing drift argument} and
-\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_polynomial_index_arithmetic_subgroup_affine_monitor_design.md}{the
-polynomial native pairing proof, \S{}\S{}3--4}, \[
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_polynomial_index_arithmetic_subgroup_affine_monitor_design.md}{TRACE-1979, the polynomial native pairing proof, \S{}\S{}3--4}, \[
  a_{\pi,\delta}=f_\delta(R_\pi),\qquad
           f_\delta(R)=-\int_\delta^{r_0}\chi(R/s)\,ds/s,
 \] with smooth fixed \(\chi\) equal one up to \(1/2\), zero from one
@@ -128308,7 +128307,7 @@ masks, nor an obstruction to microscopic BGS universality.
 symplectic
 tori}\label{dirac-BGS-TRACE-2055-0-a-general-all-degree-exact-character-quantum-gap-criterion-on-symplectic-tori}
 
-\textbf{BGS-TRACE-2055 (scoped).} This
+\textbf{Scope.} This
 is an abstract extension of the two-dimensional exact-character theorem
 TRACE2049, not a spectral universality assertion. It gives a concrete
 sufficient native-like class in every fixed symplectic dimension,
@@ -128352,7 +128351,7 @@ microscopic law for the closed passive spectrum is claimed. In
 particular Hamiltonian generation alone does not give a broad-aperture
 norm gap, as the literal coherent-unit-rescue example shows.
 
-\subsection{1. Classical group, configuration laws and direction
+\subsection{Classical group, configuration laws and direction
 laws}\label{dirac-BGS-TRACE-2055-0-classical-group-configuration-laws-and-direction-laws}
 
 The argument of TRACE2040 extends from a two-dimensional torus to \(M\):
@@ -128399,7 +128398,7 @@ open sector whose ratio lies between \(s^{-2}\) and 1. Any positive base
 mass can be localized in such a chart, so the contradiction excludes the
 whole measure. This works even for singular initial direction measures.
 
-\subsection{2. Quantum compactness, scaled chord transport and pair
+\subsection{Quantum compactness, scaled chord transport and pair
 stripping}\label{dirac-BGS-TRACE-2055-0-quantum-compactness-scaled-chord-transport-and-pair-stripping}
 
 Assume failure of (2) along some \(N\to\infty\) with exact source
@@ -128504,7 +128503,7 @@ sequence in degree \(k-1\), still orthogonal to its permutation span. At
 proves (2). All these arguments use the actual unitaries under the
 stated quantization, not a model substitute.
 
-\subsection{3. An explicit sufficient finite Fourier witness family in
+\subsection{An explicit sufficient finite Fourier witness family in
 any
 dimension}\label{dirac-BGS-TRACE-2055-0-an-explicit-sufficient-finite-fourier-witness-family-in-any-dimension}
 
@@ -128579,7 +128578,7 @@ universality.
 quadratic-logarithmic exact closed
 pulses}\label{dirac-BGS-TRACE-2056-0-native_adjacent_offset_constant_gap_and_quadratic_log_pulse-constant-quantum-gap-for-adjacent-offset-observers-and-quadratic-logarithmic-exact-closed-pulses}
 
-\textbf{TRACE-2056 candidate.} The logarithmic deficit in the
+\textbf{Scope.} The logarithmic deficit in the
 four-observer fixed-alphabet gap of
 \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_fixed_alphabet_adjacent_offset_quantum_gap.md}{TRACE-2043}
 can be replaced by a dimension-independent positive constant in every
@@ -128594,7 +128593,7 @@ genuine exactly closed native pulse of length \(C(\log N)^2\), with one
 binary adjacent mark and arbitrarily slowly diverging residual alphabet
 (or a sufficiently large fixed alphabet for each prescribed degree).
 
-\subsection{1. The constant augmented
+\subsection{The constant augmented
 gap}\label{dirac-BGS-TRACE-2056-0-native_adjacent_offset_constant_gap_and_quadratic_log_pulse-the-constant-augmented-gap}
 
 Retain exactly the four physical generators
@@ -128648,7 +128647,7 @@ family converges smoothly to the fixed word \(g\). No estimate of long
 words on a high-frequency vector or approximate independence of its
 tensor factors is assumed.
 
-\subsection{2. A mixed one-pair rigidity
+\subsection{A mixed one-pair rigidity
 lemma}\label{dirac-BGS-TRACE-2056-0-native_adjacent_offset_constant_gap_and_quadratic_log_pulse-a-mixed-one-pair-rigidity-lemma}
 
 Here \(\rho_i\) need \textbf{not} commute with every primitive Weyl
@@ -128788,7 +128787,7 @@ uniform positive stretch times \(\sigma(\text{cosphere})>0\). This
 proves the impossibility of positive escaping sublinear mass and
 establishes (1).
 
-\subsection{3. Exact pair stripping and the uniform
+\subsection{Exact pair stripping and the uniform
 cutoff}\label{dirac-BGS-TRACE-2056-0-native_adjacent_offset_constant_gap_and_quadratic_log_pulse-exact-pair-stripping-and-the-uniform-cutoff}
 
 The selected opposite-sign physical pair had positive limiting collision
@@ -128820,7 +128819,7 @@ finite-grid operator approximation at fixed \(K\); the only
 continuous-grid limiting step took place in the quantifier-appropriate
 sequence \(K_i\to\infty\).
 
-\subsection{4. A genuinely shorter exact full-modulus closed
+\subsection{A genuinely shorter exact full-modulus closed
 preparation}\label{dirac-BGS-TRACE-2056-0-native_adjacent_offset_constant_gap_and_quadratic_log_pulse-a-genuinely-shorter-exact-full-modulus-closed-preparation}
 
 Use precisely the actual adjacent-binary mark product of TRACE-2046:
@@ -128994,7 +128993,7 @@ broad coherent aggregate or the literal fixed-pin BGS law.
 and unavoidable dense coherent
 cancellation}\label{dirac-BGS-TRACE-2057-0-dirac-history-autocorr-exact-signed-autocorrelation-of-complete-character-histories-and-unavoidable-dense-coherent-cancellation}
 
-\textbf{TRACE-2057 candidate.} Use the actual fixed pinned unitary
+\textbf{Scope.} Use the actual fixed pinned unitary
 \(U_N=e^{iN\tau A_N}M_N\), \(\tau=10^{-80}\), on odd dimensions in the
 exact-character gap theorem TRACE-2049. Fix \(k\ge1\). Let
 \(\mathcal H_{N,k}=(\operatorname{End}\mathbb C^N)^{\otimes k}\) with
@@ -129057,7 +129056,7 @@ value in (6). In particular neither deleting all nonzero calendars using
 (2) alone nor replacing them with independent signs can evaluate the
 native canonical second moment.
 
-\subsection{1. Exact tensor trace, invariant dimension and all-clock
+\subsection{Exact tensor trace, invariant dimension and all-clock
 estimate}\label{dirac-BGS-TRACE-2057-0-dirac-history-autocorr-exact-tensor-trace-invariant-dimension-and-all-clock-estimate}
 
 On the matrix-pair space the antiunitary \(X\mapsto X^*\) commutes with
@@ -129114,7 +129113,7 @@ complete offset-history libraries with bounded weights. The
 corresponding diagonal in the original calendar need not be a sparse set
 of microscopic root paths.
 
-\subsection{2. Parseval forces exponentially many individually small
+\subsection{Parseval forces exponentially many individually small
 coherent
 correlations}\label{dirac-BGS-TRACE-2057-0-dirac-history-autocorr-parseval-forces-exponentially-many-individually-small-coherent-correlations}
 
@@ -129163,7 +129162,7 @@ combinatorial obstacles to triangle-summing phase masks: it concerns the
 genuine native signed amplitudes after all sums within each exact offset
 class.
 
-\subsection{3. Application and limitation for the actual proper-period
+\subsection{Application and limitation for the actual proper-period
 difference
 seam}\label{dirac-BGS-TRACE-2057-0-dirac-history-autocorr-application-and-limitation-for-the-actual-proper-period-difference-seam}
 
@@ -129270,7 +129269,7 @@ the remaining residual nor the broad physical near/complement class,
 actual scalar \(V_N\to8/3\), weak Sine\(_2\), or the unpowered fixed-map
 BGS conjecture is evaluated.
 
-\subsection{4. Direct single-body signed transfer for the original
+\subsection{Direct single-body signed transfer for the original
 canonical
 scalar}\label{dirac-BGS-TRACE-2057-0-dirac-history-autocorr-direct-single-body-signed-transfer-for-the-original-canonical-scalar}
 
@@ -129412,12 +129411,11 @@ difference mask and the canonical scalar limit remain open.
 \begingroup
 \setlength{\emergencystretch}{6em}
 % Full proof SHA256: bcc567d355def9136c8b375115bc485396146c5392e58d39db8f0b2a622e23eb
-\section{BGS-TRACE-2058: Mixed tape signs with only one exact native character: literal
+\section{Mixed tape signs with only one exact native character: literal
 second-jet separation of the two Hamiltonian
 shores}\label{dirac-BGS-TRACE-2058-0-bgs-trace-2058:mixed-tape-signs-with-only-one-exact-native-character-literal-second-jet-separation-of-the-two-hamiltonian-shores}
 
-\textbf{BGS-TRACE-2058, candidate sequel to TRACE-2052 and TRACE-2053,
-awaiting independent audit.} Keep the same actual
+\textbf{Scope.} Keep the same actual
 \(U_N=e^{iN\tau A_N}M_N\), \(\tau=10^{-80}\), zero characteristic, odd
 \(N\). Work in the physical torus convention \(F=\Phi_\tau L\),
 \(L=\begin{pmatrix}3&-4\\-2&3\end{pmatrix}\), of FM-001/TRACE-1177. We
@@ -129446,7 +129444,7 @@ multiple prescribed scalar characters. No conclusion for broad signed
 masks, unmonitored histories or the native Heisenberg signed complement
 is supplied.
 
-\subsection{1. Signed translations after a common classical
+\subsection{Signed translations after a common classical
 straightening}\label{dirac-BGS-TRACE-2058-0-bgs-trace-2058:signed-translations-after-a-common-classical-straightening}
 
 The classical subgroup now consists of the paired generators \[
@@ -129484,7 +129482,7 @@ modes and their negatives, and then taking real and imaginary parts,
 extends isolation to other nonparallel labels. We now show actual ratio
 separation for both axes.
 
-\subsection{2. Horizontal axis: first-jet phase
+\subsection{Horizontal axis: first-jet phase
 triangle}\label{dirac-BGS-TRACE-2058-0-bgs-trace-2058:horizontal-axis-first-jet-phase-triangle}
 
 The actual ordinary-half \(g\) from TRACE-2052 (2) has \(r_{\pm1}=1/2\),
@@ -129513,7 +129511,7 @@ error is less than \(10^{-48}\) and \[
 Their integer combinations and nonparallel brackets generate all modes
 independently, as in TRACE-2052 §1.
 
-\subsection{3. Vertical axis: first-jet phase locking is broken by the
+\subsection{Vertical axis: first-jet phase locking is broken by the
 second
 jet}\label{dirac-BGS-TRACE-2058-0-bgs-trace-2058:vertical-axis-first-jet-phase-locking-is-broken-by-the-second-jet}
 
@@ -129630,7 +129628,7 @@ class. Together with the linear-coordinate convention and, if needed,
 inverse-map conjugacy, this is the signed one-axis analogue of
 TRACE-2052 (7).
 
-\subsection{4. Macro invariant law and actual quantum scalar
+\subsection{Macro invariant law and actual quantum scalar
 gap}\label{dirac-BGS-TRACE-2058-0-bgs-trace-2058:macro-invariant-law-and-actual-quantum-scalar-gap}
 
 The fixed-degree positive Husimi/Egorov, compactness and two-character
@@ -129639,7 +129637,7 @@ TRACE-2053. A near-lossless sequence of exact signed scalar-character
 inputs and outputs gives a probability invariant under the two
 respective signed one-axis action groups, hence the independent
 Hamiltonian groups just proved. Its scalar signed total in the
-unmonitored coordinate's conjugate linear direction is fixed by the
+primitive circle direction dual to the monitored translation axis is fixed by the
 exact input character. Restricting to the finitely many within-shore
 equality strata, the independent product-Haar classification of
 TRACE-2052 §2 holds without change. A nonzero within-shore block charge
@@ -130784,7 +130782,7 @@ comparators. No full BGS result or positive-tightness result follows.
 including growing repetition
 counts}\label{dirac-BGS-TRACE-2063-0-trace2063-complete-signed-deletion-of-dense-repeated-offset-histories-including-growing-repetition-counts}
 
-\textbf{BGS-TRACE-2063 candidate.} Use the actual literal
+\textbf{Scope.} Use the actual literal
 odd-dimensional native \(U_N=e^{iN10^{-80}A_N}M_N\), its primitive
 scalar modulation \(Z\) as in TRACE-2053, and the actual single-body
 closed path amplitudes and signed offset autocorrelation
@@ -130833,7 +130831,7 @@ signed subtotal is \(V_N(U_N)-8/(3N)+o(1/N)\). This is an exponential
 deletion of a genuinely dense temporally correlated coherent family, not
 an evaluation of the remaining primitive family.
 
-\subsection{1. Exact chronological folding and the cyclic
+\subsection{Exact chronological folding and the cyclic
 scalar/traceless sector
 rule}\label{dirac-BGS-TRACE-2063-0-trace2063-exact-chronological-folding-and-the-cyclic-scalartraceless-sector-rule}
 
@@ -130888,7 +130886,7 @@ is thus the trace on \[
 \] There is \textbf{no factor \(2^r\)} from sector enumeration, and no
 use of a growing-degree spectral gap.
 
-\subsection{2. Tensorized fixed two-tape exact-character
+\subsection{Tensorized fixed two-tape exact-character
 gap}\label{dirac-BGS-TRACE-2063-0-trace2063-tensorized-fixed-two-tape-exact-character-gap}
 
 Use the constants \(0<\vartheta_1,\vartheta_2<1\) of TRACE-2053 in
@@ -130948,7 +130946,7 @@ scalar contribution is one precisely when it contains the zero history,
 and summing over schedules with \(|D|\le\delta p\) gives precisely the
 scalar in (2). For \(0<\delta<1/2\) the elementary binomial entropy
 bound \[
-    \sum_{j=0}^{\lfloor\delta p\rfloor}{p\choose j}\le e^{pH(\delta)},
+    \sum_{j=0}^{\lfloor\delta p\rfloor}\binom{p}{j}\le e^{pH(\delta)},
        \qquad H(t)=-t\log t-(1-t)\log(1-t),                         \tag{11}
 \] follows by expanding \((t+(1-t))^p\) and using that each selected
 Bernoulli weight is at least \(t^{tp}(1-t)^{(1-t)p}\). Thus the sum of
@@ -130958,7 +130956,7 @@ all remainders in (10) is bounded by \[
 \] The formula with a possibly negative exponent factor remains an upper
 bound by contractivity.
 
-\subsection{3. Large repetition counts: exact free-date completion
+\subsection{Large repetition counts: exact free-date completion
 before
 counting}\label{dirac-BGS-TRACE-2063-0-trace2063-large-repetition-counts-exact-free-date-completion-before-counting}
 
@@ -130998,7 +130996,7 @@ labels at the bad folded dates would cost up to \(N^{r|D|}\) and would
 not give a dimension-uniform defect fraction. The free-date sum is
 coherent and exact.
 
-\subsection{4. Uniform choice of constants and full divisor
+\subsection{Uniform choice of constants and full divisor
 union}\label{dirac-BGS-TRACE-2063-0-trace2063-uniform-choice-of-constants-and-full-divisor-union}
 
 Choose a fixed \(\delta\in(0,1/8)\) small enough that
@@ -131036,7 +131034,7 @@ distinct near-period events for different divisors nor their signed
 union is asserted: they no longer form the product constraints used in
 (7) or the exact divisor lattice.
 
-\subsection{5. Fixed number of tapes: arbitrary weighted affine
+\subsection{Fixed number of tapes: arbitrary weighted affine
 relations}\label{dirac-BGS-TRACE-2063-0-trace2063-fixed-number-of-tapes-arbitrary-weighted-affine-relations}
 
 A broader fixed-\(r\) version of (7) is worth recording. Fix distinct
@@ -131110,7 +131108,7 @@ made.
 \section{Dense interlaced pair-only record deletion at every macroscopic
 clock}\label{dirac-BGS-TRACE-2063-1-trace2063-pair-only-dense-interlaced-pair-only-record-deletion-at-every-macroscopic-clock}
 
-\textbf{Companion candidate to TRACE-2063; resolves the paired-record
+\textbf{Companion to TRACE-2063; resolves the paired-record
 regime left by TRACE-1893 (3)--(7) for sufficiently long block records.}
 Keep exactly the actual native one-body signed offset histories and
 scalar one-axis projectors of the primary statement. Fix a positive band
@@ -131154,7 +131152,7 @@ its general wire bound does not imply (1). We use the actual fixed
 two-tape distinct-weight gap TRACE-2059, not a phase-blind Kraus norm
 hypothesis.
 
-\subsection{1. Simultaneous all-record folding with one original
+\subsection{Simultaneous all-record folding with one original
 chronological
 seam}\label{dirac-BGS-TRACE-2063-1-trace2063-pair-only-simultaneous-all-record-folding-with-one-original-chronological-seam}
 
@@ -131221,7 +131219,7 @@ argument gains at each pair rather than only at a third occurrence: the
 coupled two-tape gap is used before the chronological seam, not the
 one-tape Kraus-register norm alone.
 
-\subsection{2. Arbitrary exact pattern tests, with overlaps paid
+\subsection{Arbitrary exact pattern tests, with overlaps paid
 once}\label{dirac-BGS-TRACE-2063-1-trace2063-pair-only-arbitrary-exact-pattern-tests-with-overlaps-paid-once}
 
 Write \(T(\pi)\) for the actual signed sum with exact decoded equality
@@ -131250,7 +131248,7 @@ at most \(\lambda_2(d-1)\epsilon k/6\). Since \(dk>m-d\ge m/2\) and
 \(d-1\ge d/2\) for large \(N\), (5) is bounded by
 \(\exp[-\lambda_2\epsilon m/24]\). This proves (1).
 
-\subsection{3. Prescribed near-class constraints without a transitive
+\subsection{Prescribed near-class constraints without a transitive
 approximate
 relation}\label{dirac-BGS-TRACE-2063-1-trace2063-pair-only-prescribed-near-class-constraints-without-a-transitive-approximate-relation}
 
@@ -131311,7 +131309,7 @@ proof.
 \setlength{\emergencystretch}{6em}
 \section[Complete clean physical force profiles]{\raggedright Complete clean physical force profiles carry unavoidable coherent signed cancellation}\label{dirac-BGS-TRACE-2064-0-dirac-clean-force-complete-clean-physical-force-profiles-carry-unavoidable-coherent-signed-cancellation}
 
-\textbf{TRACE-2064 candidate.} Use the literal odd-dimensional native
+\textbf{Scope.} Use the literal odd-dimensional native
 \(U_N=e^{iN\tau A_N}M_N\), \(\tau=10^{-80}\), the primitive coordinate
 modulation \(Z_N\) of TRACE-2057, and its actual rank-one position
 projectors \(E_j\). For \(m\asymp N\) let
@@ -131326,7 +131324,7 @@ in square energy as well as in signed total. The surviving clean force
 classes must still cancel exponentially in relative terms. The absolute
 signed native residue is not evaluated.
 
-\subsection{1. Complete cyclic force pushforward and its true
+\subsection{Complete cyclic force pushforward and its true
 action-gauge
 dual}\label{dirac-BGS-TRACE-2064-0-dirac-clean-force-complete-cyclic-force-pushforward-and-its-true-action-gauge-dual}
 
@@ -131376,7 +131374,7 @@ generator is the original \(A_N\) conjugated by the corresponding Weyl
 translation. The unmarked word is still the pin \(v=0\) and its
 intensity is (1), not an average of (2).
 
-\subsection{2. Square energy of the complete force profiles from the
+\subsection{Square energy of the complete force profiles from the
 exact
 gaps}\label{dirac-BGS-TRACE-2064-0-dirac-clean-force-square-energy-of-the-complete-force-profiles-from-the-exact-gaps}
 
@@ -131410,7 +131408,7 @@ energies, not assuming statistical independence of the marks conditioned
 on cyclic closure. In particular no supports of individual offset
 amplitudes have been inferred from their small aggregated values.
 
-\subsection{3. Native local action screening survives complete partial
+\subsection{Native local action screening survives complete partial
 Parseval}\label{dirac-BGS-TRACE-2064-0-dirac-clean-force-native-local-action-screening-survives-complete-partial-parseval}
 
 Take the literal threshold \(\delta=10^{-75}\), \(s=1/36\) and
@@ -131477,7 +131475,7 @@ force values. It is an energy estimate on the actual \textbf{full} array
 of force-fibre sums. It does not assert absolute suppression of the
 fully resolved far array in \(\ell^1\), which (9) alone could not give.
 
-\subsection{4. The fully liftable clean subset still carries the
+\subsection{The fully liftable clean subset still carries the
 exponential absolute
 mass}\label{dirac-BGS-TRACE-2064-0-dirac-clean-force-the-fully-liftable-clean-subset-still-carries-the-exponential-absolute-mass}
 
@@ -131494,7 +131492,7 @@ nonzero deck obstruction requires an alias in the regrouped raw
 insertion histories, and bounds the complete jointly censored profiles
 with that obstruction by \[
  E_{N,m}=N^2m e^{-2.39N}(1+2 e^{-\delta N/50})^{m-1}.
-\] In its proof the same bound holds with an extra difference-only force
+\] This is the all-clock profile bound of TRACE-485 (1), not the individual-shadow absolute-sum bound restricted to \(m\le2.7N\). In its proof the same bound holds with an extra difference-only force
 character \(e_N(v\cdot r)\) on the original histories: the factor is a
 product of actual unitary diagonal site characters since r=Ld, invariant
 under every common-site translation. Thus it preserves the one-bin
@@ -131573,7 +131571,7 @@ gaps nor the force-family square-energy estimates determine that sum.
 \setlength{\emergencystretch}{5em}
 \section{Exponentially many extensively unequal native occupation profiles with arbitrarily small genuine action-phase differences}\label{dirac-BGS-TRACE-2065-0-bgs-trace-2065:exponentially-many-extensively-unequal-native-occupation-profiles-with-arbitrarily-small-genuine-action-phase-differences}
 
-\textbf{Provisional TRACE2065.} Let \(N=41^n\), \(U_N=e^{iN\tau A_N}M_N\) be the original passive unitary, \(\tau=10^{-80}\), and write \(a_i\) for the exact eigenvalues of its generator \(A_N\). In an exact generator eigenbasis write \(M'_{ij}\) for the actual metaplectic matrix, \(P_{ij}=|M'_{ij}|^2\), and give a rooted cyclic word \(\mathbf i=(i_1,\ldots,i_m)\), \(i_{m+1}=i_1\), its exact stripped amplitude \(W_{\mathbf i}=\prod_{t=1}^m M'_{i_t i_{t+1}}\), occupation vector \(C_i(\mathbf i)\) and energy \(E(C)=\sum_i C_i a_i\). Thus the physical scalar trace is exactly \[
+\textbf{Scope.} Let \(N=41^n\), \(U_N=e^{iN\tau A_N}M_N\) be the original passive unitary, \(\tau=10^{-80}\), and write \(a_i\) for the exact eigenvalues of its generator \(A_N\). In an exact generator eigenbasis write \(M'_{ij}\) for the actual metaplectic matrix, \(P_{ij}=|M'_{ij}|^2\), and give a rooted cyclic word \(\mathbf i=(i_1,\ldots,i_m)\), \(i_{m+1}=i_1\), its exact stripped amplitude \(W_{\mathbf i}=\prod_{t=1}^m M'_{i_t i_{t+1}}\), occupation vector \(C_i(\mathbf i)\) and energy \(E(C)=\sum_i C_i a_i\). Thus the physical scalar trace is exactly \[
  \operatorname{Tr}U_N^m=\sum_{\mathbf i}W_{\mathbf i}e^{iN\tau E(C(\mathbf i))}.
 \] Take every clock in a fixed positive Heisenberg band \(aN\le m\le bN\). For every fixed integer \(r\ge3\) there exists \(c_r>0\) such that, with probability at least \(1-\exp(-c_r N/\log^2N)\) in the \textbf{actual normalized nonnegative cyclic source-square law} \(|W_{\mathbf i}|^2/\operatorname{Tr}P^m\), a source occupation vector admits at least \(\exp(c_r N)\) distinct target occupation vectors of the \emph{same} clock having all the following properties simultaneously:
 
@@ -131593,11 +131591,11 @@ gaps nor the force-family square-energy estimates determine that sum.
 
 This identifies a concrete dense unequal-occupation sector where even the high polynomial harmonics of the true generator action provide no oscillatory separation. The sector is not merely a list of hypothetical frequencies: it applies uniformly to a high-probability source under the literal cyclic square law. It does \textbf{not} give a positive lower bound on the target incoherent probability, a bound or sign on the coherent subtotal, or a new estimate for the actual canonical \(V_N\). The complex chronological products \(W\) are essential for any deletion of this sector; exact energy inequality, joint arithmetic nonrelation, or oscillation of marginal generator phase profiles do not evaluate it.
 
-\subsection{1. Exact generator labels on a regular action lattice}\label{dirac-BGS-TRACE-2065-0-bgs-trace-2065:exact-generator-labels-on-a-regular-action-lattice}
+\subsection{Exact generator labels on a regular action lattice}\label{dirac-BGS-TRACE-2065-0-bgs-trace-2065:exact-generator-labels-on-a-regular-action-lattice}
 
 Use the actual regular action-lattice construction of TRACE1439 and its stated application in \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_nonpolynomial_action_and_all_polynomial_kick_phase_harmonics.md}{TRACE1453, polynomial kick-phase harmonics}, including the nonpolynomiality theorem there. On a regular action component its analytic inverse energy \(e(I)\) is not a polynomial on any open interval. Thus for every fixed \(r\), \(e^{(r)}\) is nonidentically zero. Choose nested compact positive-length action intervals \(J\Subset J_1\) inside the same regular chart with \(|e^{(r)}|\ge d_r>0\) and constant sign on \(J_1\), and \(|e'|\ge d_0>0\) there because the action is inverse to regular energy with finite nonzero period. Shrinking \(J_1\) if necessary gives the bounds on an open enlargement. The normal form supplies approximate normalized eigenmodes at the action points \(I_j=(j+\zeta)/N\) with corrected energies \(f_N(I_j)\), where \(f_N=e+O(N^{-1})\) in every fixed required derivative norm and the residual is \(O_M(N^{-M})\) for any prescribed fixed order \(M\) by constructing the symbol expansion sufficiently far. A spectral phase shift bounded independently of \(N\) in this lattice is immaterial. Choose \(M>r+2\). For each of these labels the spectral theorem supplies at least one exact eigenenergy \(a_{j,N}\) within \(O(N^{-M})\) of \(f_N(I_j)\) (the approximate mode norm is bounded below). The corrected energies have spacing \(\ge d_0/(2N)\) by the fixed derivative control. Hence these small intervals are disjoint, and the chosen actual eigenvalues correspond to distinct exact generator labels. This argument inside one component does not assume global absence of clusters between different components. Each chosen \(a_{j,N}\) has the stated uniform approximation, and only this fixed action chart is used in the sequel. The generator is simple for these dimensions by FM-008; fixing its actual eigenbasis or choosing different unimodular eigenvector phases does not change \(P\) or its cyclic amplitudes.
 
-\subsection{2. A signed finite difference on a fixed block of actual eigenvalues}\label{dirac-BGS-TRACE-2065-0-bgs-trace-2065:a-signed-finite-difference-on-a-fixed-block-of-actual-eigenvalues}
+\subsection{A signed finite difference on a fixed block of actual eigenvalues}\label{dirac-BGS-TRACE-2065-0-bgs-trace-2065:a-signed-finite-difference-on-a-fixed-block-of-actual-eigenvalues}
 
 Put \(d=2^r\) and for \(0\le u<d\) set \[
  q_u=(-1)^{r-\operatorname{popcount}(u)}\in\{-1,1\}.
@@ -131610,7 +131608,7 @@ Put \(d=2^r\) and for \(0\le u<d\) set \[
               c_r N^{-r}\le |D_{j,N}|\le C_r N^{-r}.                \tag{4}
 \] There are no exact energy collisions with the source in this construction, even when individual chosen labels' arithmetic branch positions are unknown. This is the real action-lattice effect, not a p-adic approximation or a statistical averaging of the physical coupling. For every fixed \(r\) the interval and constants are allowed to depend on \(r\); no claim is made for growing \(r\).
 
-\subsection{3. Strong-law number of available blocks in the actual cyclic path law}\label{dirac-BGS-TRACE-2065-0-bgs-trace-2065:strong-law-number-of-available-blocks-in-the-actual-cyclic-path-law}
+\subsection{Exponential concentration of available blocks in the actual cyclic path law}\label{dirac-BGS-TRACE-2065-0-bgs-trace-2065:strong-law-number-of-available-blocks-in-the-actual-cyclic-path-law}
 
 Partition the consecutive action sites contained in \(J\) into disjoint consecutive blocks of length \(d\), omitting fewer than \(d\) sites at the end. There are \(L_N\asymp_r N\) blocks. On each, let \(q^-\) be the zero-one occupancy pattern equal to one at negative signs of \(q\) and zero at positive signs; let \(q^+\) be the complementary pattern. A block is eligible at a source if its actual occupation vector there is exactly \(q^-\). Disjoint action blocks consist of distinct actual generator labels by §1.
 
@@ -131620,7 +131618,7 @@ For \(s=m/N\in[a,b]\), TRACE1370, \href{https://github.com/ChurilovMaksim/BGS/bl
 
 For completeness the exponential tail follows by exactly the coupling estimate in the proof of TRACE1370, without assuming independence of the block indicators. The transition matrix \(P\) has the native uniform centered singular gap used there; for \(L=\lceil C\log N\rceil\), any two \(L\)-step rows have total variation distance at most \(1/4\). Coupling successive blocks of \(L\) dates by maximal endpoint coupling and their correct conditional bridges gives expected future Hamming difference \(O(L)\). Changing a single word date changes two source counts, hence can change at most two eligible-block indicators because the action blocks are disjoint. The Doob martingale for the eligible-block count along the stationary chain has increments bounded by \(C L\), by the same future-coupling bound. Azuma consequently shows the probability of fewer than \(c_r N\) eligible blocks is at most \(\exp(-c'_r N/\log^2N)\) for the stationary open path. As in that proof the exact cyclic density relative to the stationary open law is \(N P_{i_m i_1}/\operatorname{Tr}P^m\le 2N\) for large \(N\), with zero mass if the open path has zero mass. Transfer the event with this factor, reducing the exponential constant. Uniformity in the positive macroscopic clock band is preserved. Thus \(K\ge c_r N\) eligible blocks with the claimed probability.
 
-\subsection{4. A large hypercube of different actual profiles with the same histogram and same-sign energies}\label{dirac-BGS-TRACE-2065-0-bgs-trace-2065:a-large-hypercube-of-actual-different-histograms-and-same-sign-energies}
+\subsection{A large hypercube of different actual profiles with the same histogram and same-sign energies}\label{dirac-BGS-TRACE-2065-0-bgs-trace-2065:a-large-hypercube-of-actual-different-histograms-and-same-sign-energies}
 
 At each eligible block replace \(q^-\) by \(q^+\) independently, or leave it unchanged. No other occupation changes. Every choice produces a distinct nonnegative integer occupation vector with total \(m\); both patterns have exactly \(d/2\) zeros and \(d/2\) ones. Therefore their global empirical count histograms and all factorials in \(\prod_i C_i!\) give identical products; equivalently the exact number \(m!/\prod_i C_i!\) of rooted words is unchanged. The new words need not be hypothetical: there is a specific map of the source word changing the visited negative labels to the positive labels, for example use the bijection \(u\mapsto u\mathbin{\mathrm{xor}}1\), which reverses the popcount parity, at the unique date of each negative label in a flipped block. Every other date is left unchanged. This changes exactly \(d/2\) dates per flip and all \(d\) corresponding occupation coordinates. Every entry of \(M'\) is nonzero by the total-square-minor nonvanishing theorem FM-008 (also explicitly invoked in \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_lacunary_tower_full_energy_algebraic_independence.md}{TRACE1295 §3}). Thus every one of these words, and every rooted ordering with the new histogram, has nonzero actual individual amplitude. No assertion is made for the sum within an occupation class.
 
@@ -131628,7 +131626,7 @@ For a subset \(S\) of the eligible blocks the exact energy gap is the sum of \(D
 
 As an optional counting consequence, the typical-source bound \(\sum_i C_i^2\le N\sqrt{\log N}\) with probability \(1-O((\log N)^{-1/2})\) from TRACE1374 (via the uniform second Poisson factorial moment) is preserved exactly by the flips, since the empirical histogram is unchanged. On the intersection event every target has at least \(\exp((1-o(1))m\log N)\) rooted reorderings by \(\log(C_i!)\le C_i^2\) and the elementary factorial lower bound. This is only an unweighted count, not a target-square probability or a signed subtotal estimate.
 
-\subsection{5. Exact implication and remaining coherent issue}\label{dirac-BGS-TRACE-2065-0-bgs-trace-2065:exact-implication-and-remaining-coherent-issue}
+\subsection{Exact implication and remaining coherent issue}\label{dirac-BGS-TRACE-2065-0-bgs-trace-2065:exact-implication-and-remaining-coherent-issue}
 
 TRACE1453 and TRACE1457 establish marginal harmonic cancellation of the literal generator eigenphase distribution. TRACE1354 and TRACE1359 give exact low-order occupation arithmetic and higher-degree congruences, and TRACE1374 excludes coverage of typical equal occupations by certain local modular descriptor libraries. Those conclusions coexist with this new explicit action-lattice family: the exponentially numerous extensively different target profiles have nonzero, but arbitrarily high polynomially small, physical phase gaps, are present for typical \emph{actual} source words, and cannot be individually separated by oscillation of that scalar phase factor. They can still have very small target mass or cancel under the actual metaplectic products. The unresolved Heisenberg estimate is control of the signed sum of \(W_{\mathbf i}\overline{W_{\mathbf j}}\) over the physical occupation sectors, including these dense near-resonant classes: the approximate scalar phase identity on a normalized Hilbert space cannot be summed over the coherent word family at its enormous cardinality. A termwise replacement error \(O(N^{-B})\) is not summable against an uncontrolled exponentially large absolute amplitude subtotal. No such replacement or signed evaluation is made here, and no implication for the pinned canonical \(8/3\) or the geometric \(-4/3\) residue is asserted.
 \par
@@ -131643,7 +131641,7 @@ TRACE1453 and TRACE1457 establish marginal harmonic cancellation of the literal 
 \setlength{\emergencystretch}{6em}
 \section[Complete imprimitive clean-force deletion]{\raggedright Complete signed deletion of imprimitive clean liftable physical force profiles}\label{dirac-BGS-TRACE-2066-0-dirac-primitive-force-complete-signed-deletion-of-imprimitive-clean-liftable-physical-force-profiles}
 
-\textbf{TRACE-2066 candidate (synthesis of TRACE-2063 and TRACE-2064).}
+\textbf{Scope (synthesis of TRACE-2063 and TRACE-2064).}
 Keep the literal odd-dimensional native \(U_N=e^{iN10^{-80}A_N}M_N\),
 the exact single-body signed offset correlations \(C_m(d)\) from
 TRACE-2057 (12)--(15), the complete cyclic physical force map
@@ -131681,7 +131679,7 @@ exactly \[
                         =V_N(U_N)-\frac{8}{3N}+o(N^{-1}).             \tag{3}
 \] No value or boundedness of the remaining native scalar is claimed.
 
-\subsection{1. Periodicity of the force is an affine periodicity problem
+\subsection{Periodicity of the force is an affine periodicity problem
 for the
 offset}\label{dirac-BGS-TRACE-2066-0-dirac-primitive-force-periodicity-of-the-force-is-an-affine-periodicity-problem-for-the-offset}
 
@@ -131715,7 +131713,7 @@ force-periodicity by offset-periodicity was used: (4) includes all
 translated fibres with nonzero h, even when the underlying offsets have
 least period m.
 
-\subsection{2. Uniform full Ward screening against any force
+\subsection{Uniform full Ward screening against any force
 character}\label{dirac-BGS-TRACE-2066-0-dirac-primitive-force-uniform-full-ward-screening-against-any-force-character}
 
 It remains to pass from (5) to the stipulated all-clean and liftable
@@ -131791,12 +131789,12 @@ alias selection: \[
 \] Its extra character is exactly the same unitary difference-only site
 test; the deck-nonzero condition forces a raw wrap in the local
 insertion resummation, and no coefficient weight changes under the
-character. It too is \(O(e^{-c_3m})\) uniformly on the fixed band. This
+character. The all-clock profile estimate TRACE-485 (1) is used, not its individual-shadow absolute-sum estimate limited to \(m\le2.7N\). It too is \(O(e^{-c_3m})\) uniformly on the fixed band. This
 force-profile result does not rely on multiplying the number of separate
 classical shadow centres by E, nor on an individual-centre absolute
 estimate.
 
-\subsection{3. Exact subgroup masks, divisor inversion, and full native
+\subsection{Exact subgroup masks, divisor inversion, and full native
 residual}\label{dirac-BGS-TRACE-2066-0-dirac-primitive-force-exact-subgroup-masks-divisor-inversion-and-full-native-residual}
 
 For each p put \(H_p=\{r:S^p r=r\}\), a subgroup of G. Finite character

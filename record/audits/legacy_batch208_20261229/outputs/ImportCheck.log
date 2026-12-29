@@ -1,0 +1,47 @@
+BGS.ExactSecularCubicPacketFinite.only_third_packet (n e j m : Nat) (hwidth : 8 * e < n) (hband₁ : 5 * n ≤ 4 * m)
+  (hband₂ : 4 * m ≤ 7 * n) (hsupp₁ : j * (n - e) ≤ 2 * m) (hsupp₂ : 2 * m ≤ j * (n + e)) : j = 3
+'BGS.ExactSecularCubicPacketFinite.only_third_packet' depends on axioms: [propext, Quot.sound]
+BGS.ExactSecularCubicPacketFinite.third_packet_fits (n e m : Nat) (hwidth : 8 * e < n) (hl : 3 * (n - e) ≤ 2 * m)
+  (hr : 2 * m ≤ 3 * (n + e)) : 5 * n ≤ 4 * m ∧ 4 * m ≤ 7 * n
+'BGS.ExactSecularCubicPacketFinite.third_packet_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+BGS.ExactSecularCubicPacketFinite.empty_prefix (n e j m : Nat) (hj : 0 < j) (hm : 2 * m < n - e) : ¬j * (n - e) ≤ 2 * m
+'BGS.ExactSecularCubicPacketFinite.empty_prefix' depends on axioms: [propext, Quot.sound]
+BGS.ExactSecularCubicPacketFinite.calibrated_gap_witness (r d x y : Int) (hx : 4 * x = 2 * d - 2 * r)
+  (hy : 4 * y = 2 * d + r) : 4 * (y - x) = 3 * r
+'BGS.ExactSecularCubicPacketFinite.calibrated_gap_witness' depends on axioms: [propext, Quot.sound]
+BGS.ExactSecularCubicPacketFinite.cubic_target (d r3 v : Int) (hr : 3 * r3 = 2 * d) (hv : v = 8 * (d - r3)) :
+  3 * v = 8 * d
+'BGS.ExactSecularCubicPacketFinite.cubic_target' depends on axioms: [propext, Quot.sound]
+BGS.ExactSecularCubicPacketFinite.odd_harmonic_has_integral_slot (a n : Int) : 2 * n + 1 + (2 * a + 1) = 2 * (n + a + 1)
+'BGS.ExactSecularCubicPacketFinite.odd_harmonic_has_integral_slot' depends on axioms: [propext, Quot.sound]
+Bgs.ForceDescriptionPeriodTubes.firstMaskExists {β : Type} (fs : List (β → Bool)) (x : β) :
+  (Bgs.ForceDescriptionPeriodTubes.firstMask fs x).isSome = fs.any fun f => f x
+'Bgs.ForceDescriptionPeriodTubes.firstMaskExists' depends on axioms: [propext]
+Bgs.ForceDescriptionPeriodTubes.sparseRecurrenceCosets (m z d : Nat) (hs : m ≤ 2 * z) (ht : z ≤ 2 * d)
+  (hd : 4 * d < m) : False
+'Bgs.ForceDescriptionPeriodTubes.sparseRecurrenceCosets' depends on axioms: [propext, Quot.sound]
+Bgs.ForceDescriptionPeriodTubes.boxInterior (a b c w : Int) (a₁ : w ≤ a) (a₂ : a ≤ 2 * w) (b₁ : w ≤ b) (b₂ : b ≤ 2 * w)
+  (c₁ : w ≤ c) (c₂ : c ≤ 2 * w) : 2 * w ≤ 6 * a - b - c ∧ 6 * a - b - c ≤ 10 * w
+'Bgs.ForceDescriptionPeriodTubes.boxInterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ForceDescriptionPeriodTubes.unionCounting (N cap k d : Nat) (h : N ≤ cap * k) (hd : k ≤ d) : N ≤ cap * d
+'Bgs.ForceDescriptionPeriodTubes.unionCounting' does not depend on any axioms
+Bgs.NearPeriodScale.refineTileCount (p k t u a b : Nat) (hu : u ≤ k * t) (ht : b * t ≤ a * p) : b * u ≤ a * (k * p)
+'Bgs.NearPeriodScale.refineTileCount' depends on axioms: [propext, Quot.sound]
+Bgs.NearPeriodScale.coverWeight (a b : Bool) (x : Nat) :
+  (if (a || b) = true then x else 0) ≤ (if a = true then x else 0) + if b = true then x else 0
+'Bgs.NearPeriodScale.coverWeight' depends on axioms: [propext, Quot.sound]
+Bgs.NearPeriodScale.cancelledSetsNotUnion : 100 + -100 = 0 ∧ -100 + 100 = 0 ∧ 100 + -100 + 100 ≠ 0
+'Bgs.NearPeriodScale.cancelledSetsNotUnion' does not depend on any axioms
+BGS.OddPeakCrystalFinite.no_midpoint_odd (d k : Nat) : 2 * d ≠ 2 * k + 1
+'BGS.OddPeakCrystalFinite.no_midpoint_odd' depends on axioms: [propext, Quot.sound]
+BGS.OddPeakCrystalFinite.middle_signed_slots (k : Int) : 2 * k - (2 * k + 1) = -1 ∧ 2 * (k + 1) - (2 * k + 1) = 1
+'BGS.OddPeakCrystalFinite.middle_signed_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+BGS.OddPeakCrystalFinite.centered_even_kernel (d k : Nat) (h : 2 * d = 2 * k) : d = k
+'BGS.OddPeakCrystalFinite.centered_even_kernel' depends on axioms: [propext, Quot.sound]
+BGS.OddPeakCrystalFinite.alternating_endpoints (den a b : Int) (ha : -den < a) (hb : b < den) :
+  0 < den + a ∧ -den + b < 0
+'BGS.OddPeakCrystalFinite.alternating_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+BGS.OddPeakCrystalFinite.cosine_half_energy : 72 * 16 - 144 * 4 + 80 = 41 * 16
+'BGS.OddPeakCrystalFinite.cosine_half_energy' does not depend on any axioms
+BGS.OddPeakCrystalFinite.matched_energy_brackets : 41 * 3 > 8 * 4 ∧ 5 * 3 > 8
+'BGS.OddPeakCrystalFinite.matched_energy_brackets' does not depend on any axioms

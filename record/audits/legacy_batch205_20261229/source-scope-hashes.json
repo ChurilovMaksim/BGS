@@ -1,0 +1,182 @@
+{
+  "active_head": "54acc7e2783d7a66122d09b878277270140bc0be",
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "claims": {
+    "BGS-TRACE-2095": {
+      "active_sha256": "68dbb56d6456bff60202ea08b7a505dee97205d698e730468eda65100c9a7621",
+      "base_sha256": "68dbb56d6456bff60202ea08b7a505dee97205d698e730468eda65100c9a7621",
+      "formalization": {
+        "formalization/Bgs/NyquistInverseCostFinite.lean": {
+          "active_sha256": "771eda976a3965d60770642db453d1ece04d7fc7544ef3f2644c6749a35a1e82",
+          "base_sha256": "771eda976a3965d60770642db453d1ece04d7fc7544ef3f2644c6749a35a1e82"
+        }
+      },
+      "source": "mathematics/fixed-map/registration_trace_2095.md",
+      "verifiers": {
+        "computations/verification/verify_nyquist_occupancy_inverse_audit.py": {
+          "active_sha256": "d49a9ed6059ec8e8bfb4478d5a336feed26f777b913f5ce2f8188d7e1cf26620",
+          "base_sha256": "d49a9ed6059ec8e8bfb4478d5a336feed26f777b913f5ce2f8188d7e1cf26620"
+        },
+        "computations/verification/verify_operational_excess_and_nyquist_stability.py": {
+          "active_sha256": "acadd1ce5b1887c6e76d1e348114e3389ffcbb13bc64e61396a9936c94f82418",
+          "base_sha256": "acadd1ce5b1887c6e76d1e348114e3389ffcbb13bc64e61396a9936c94f82418"
+        }
+      }
+    },
+    "BGS-TRACE-2096": {
+      "active_sha256": "e1259fcae14c67659e47ea572f9a6c7f164f97f8cbc9faff7f89378a38cb83ad",
+      "base_sha256": "e1259fcae14c67659e47ea572f9a6c7f164f97f8cbc9faff7f89378a38cb83ad",
+      "formalization": {
+        "formalization/Bgs/NativeAllDegreeMovingLinePoissonFinite.lean": {
+          "active_sha256": "ef33e570e9d576188c6e9fe1f6c2bd9ed1d68800e45f779775e4e9703c42e74e",
+          "base_sha256": "ef33e570e9d576188c6e9fe1f6c2bd9ed1d68800e45f779775e4e9703c42e74e"
+        },
+        "formalization/Bgs/NativeMovingLinePoissonFinite.lean": {
+          "active_sha256": "8909a1f71e687b3202ea8e19df60764907d5438e4ec95c3e55765f985c102352",
+          "base_sha256": "8909a1f71e687b3202ea8e19df60764907d5438e4ec95c3e55765f985c102352"
+        },
+        "formalization/Bgs/PolynomialSlopePoissonFinite.lean": {
+          "active_sha256": "0265467c61cbd360abe9ae6e9b799396cf79ee7223937c20dc0f6c6e3809a215",
+          "base_sha256": "0265467c61cbd360abe9ae6e9b799396cf79ee7223937c20dc0f6c6e3809a215"
+        }
+      },
+      "source": "mathematics/fixed-map/registration_trace_2096.md",
+      "verifiers": {
+        "computations/verification/verify_independent_all_degree_poisson.py": {
+          "active_sha256": "d23f31fdd40a94c769cb431278f202ce0a5deb46a840d4a7c6f9ce1518c9a971",
+          "base_sha256": "d23f31fdd40a94c769cb431278f202ce0a5deb46a840d4a7c6f9ce1518c9a971"
+        },
+        "computations/verification/verify_independent_polynomial_slope_space_time_poisson_standalone.py": {
+          "active_sha256": "ba01c7546792cb0fe4bd9a9a995de2393b61af2955bfe925b9a198f897a66f25",
+          "base_sha256": "ba01c7546792cb0fe4bd9a9a995de2393b61af2955bfe925b9a198f897a66f25"
+        },
+        "computations/verification/verify_native_all_degree_heisenberg_moving_line_poisson.py": {
+          "active_sha256": "199c7e205321861b26bbe7b363f0cabdd5079d1d62d740cd1975f4244cedd990",
+          "base_sha256": "199c7e205321861b26bbe7b363f0cabdd5079d1d62d740cd1975f4244cedd990"
+        },
+        "computations/verification/verify_native_heisenberg_moving_line_poisson.py": {
+          "active_sha256": "3bc7f329f1c3cf11239e0e6167adb82c3d7c4135e70794900f5f5d0705d7e7f2",
+          "base_sha256": "3bc7f329f1c3cf11239e0e6167adb82c3d7c4135e70794900f5f5d0705d7e7f2"
+        },
+        "computations/verification/verify_polynomial_slope_poisson_independent.py": {
+          "active_sha256": "426fbd8377dc89f6588fbb3055bc32021c03d2801afc832d075e7b82e8be20ce",
+          "base_sha256": "426fbd8377dc89f6588fbb3055bc32021c03d2801afc832d075e7b82e8be20ce"
+        }
+      }
+    }
+  },
+  "dependency_closure": {
+    "BGS-TRACE-2095": {
+      "ancestor_count": 542,
+      "nonproved": []
+    },
+    "BGS-TRACE-2096": {
+      "ancestor_count": 862,
+      "nonproved": []
+    }
+  },
+  "direct_antecedents": {
+    "BGS-TRACE-2095": {
+      "BGS-TRACE-2086": {
+        "active_sha256": "1e51f441c7fa964942e850470c13da2ab5441e4f186a17b2cb2cc50533b9b718",
+        "base_sha256": "1e51f441c7fa964942e850470c13da2ab5441e4f186a17b2cb2cc50533b9b718",
+        "source": "mathematics/fixed-map/registration_trace_2086.md",
+        "state": "proved"
+      }
+    },
+    "BGS-TRACE-2096": {
+      "BGS-TRACE-1177": {
+        "active_sha256": "b94761f75fb5a53f6155a3ebb847de057ce2cd45c56aaa75974b5935dca93fa3",
+        "base_sha256": "b94761f75fb5a53f6155a3ebb847de057ce2cd45c56aaa75974b5935dca93fa3",
+        "source": "mathematics/fixed-map/native_all_fixed_powers_every_chord_regularity.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1287": {
+        "active_sha256": "a878a9ff4c04d9c04bd7f5e26f93a5a946bab9c9a3a23b18a5fb49dc7ad0f9ac",
+        "base_sha256": "a878a9ff4c04d9c04bd7f5e26f93a5a946bab9c9a3a23b18a5fb49dc7ad0f9ac",
+        "source": "mathematics/fixed-map/native_translated_outer_total_band_uniform_escape.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2049": {
+        "active_sha256": "78297952a586a91b83af4b2396ee0b602fd9dce56a67ad062415b10047bf663c",
+        "base_sha256": "78297952a586a91b83af4b2396ee0b602fd9dce56a67ad062415b10047bf663c",
+        "source": "mathematics/fixed-map/native_all_degree_quantum_exact_character_permutation_complement_gap.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2057": {
+        "active_sha256": "25b0e8895ab02fc4ea263acf23de017e2a546053ad683612a13e95b9103a3dfc",
+        "base_sha256": "25b0e8895ab02fc4ea263acf23de017e2a546053ad683612a13e95b9103a3dfc",
+        "source": "mathematics/fixed-map/native_full_character_history_signed_autocorrelation.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2074": {
+        "active_sha256": "f23d838182e14fe6e712fa8f68fe921729bbd723cde0fc71d31aadf0fbf728b8",
+        "base_sha256": "f23d838182e14fe6e712fa8f68fe921729bbd723cde0fc71d31aadf0fbf728b8",
+        "source": "mathematics/fixed-map/registration_trace_2074.md",
+        "state": "proved"
+      }
+    }
+  },
+  "proof_dependencies": {
+    "BGS-TRACE-2095": {
+      "mathematics/fixed-map/critical_clock_nonisolation_and_secular_energy.md": {
+        "active_sha256": "d1838a1ca58e2693904211c88b4616874aa6cb37a0843bb4b425b028a07fe841",
+        "base_sha256": "d1838a1ca58e2693904211c88b4616874aa6cb37a0843bb4b425b028a07fe841"
+      },
+      "mathematics/fixed-map/critical_clock_operational_excess_and_exact_local_readout.md": {
+        "active_sha256": "17fb7a3146eaa4622ac414f239bad68a966a1a2eaec93d8c9a850022edf7355e",
+        "base_sha256": "17fb7a3146eaa4622ac414f239bad68a966a1a2eaec93d8c9a850022edf7355e"
+      },
+      "mathematics/fixed-map/nyquist_inverse_cost_crowding_and_clock_stability.md": {
+        "active_sha256": "e33f9a5987847c406382b85c26fedc48864afe543e8a0220aee5709dcc735f13",
+        "base_sha256": "e33f9a5987847c406382b85c26fedc48864afe543e8a0220aee5709dcc735f13"
+      },
+      "mathematics/fixed-map/registration_trace_2086.md": {
+        "active_sha256": "1e51f441c7fa964942e850470c13da2ab5441e4f186a17b2cb2cc50533b9b718",
+        "base_sha256": "1e51f441c7fa964942e850470c13da2ab5441e4f186a17b2cb2cc50533b9b718"
+      }
+    },
+    "BGS-TRACE-2096": {
+      "mathematics/fixed-map/native_all_degree_quantum_exact_character_permutation_complement_gap.md": {
+        "active_sha256": "78297952a586a91b83af4b2396ee0b602fd9dce56a67ad062415b10047bf663c",
+        "base_sha256": "78297952a586a91b83af4b2396ee0b602fd9dce56a67ad062415b10047bf663c"
+      },
+      "mathematics/fixed-map/native_all_fixed_degree_heisenberg_moving_line_poisson.md": {
+        "active_sha256": "a84765bb8b375b43e2860da6c91e44c8139631ff52571f59ce2bf7892b49c45d",
+        "base_sha256": "a84765bb8b375b43e2860da6c91e44c8139631ff52571f59ce2bf7892b49c45d"
+      },
+      "mathematics/fixed-map/native_all_fixed_powers_every_chord_regularity.md": {
+        "active_sha256": "b94761f75fb5a53f6155a3ebb847de057ce2cd45c56aaa75974b5935dca93fa3",
+        "base_sha256": "b94761f75fb5a53f6155a3ebb847de057ce2cd45c56aaa75974b5935dca93fa3"
+      },
+      "mathematics/fixed-map/native_closed_history_sparse_date_total_variation_and_cylinder_escape.md": {
+        "active_sha256": "2c81940f443298fd65b3eccd200e87e9538595c3f9d58974107c39d881628b03",
+        "base_sha256": "2c81940f443298fd65b3eccd200e87e9538595c3f9d58974107c39d881628b03"
+      },
+      "mathematics/fixed-map/native_full_character_history_signed_autocorrelation.md": {
+        "active_sha256": "25b0e8895ab02fc4ea263acf23de017e2a546053ad683612a13e95b9103a3dfc",
+        "base_sha256": "25b0e8895ab02fc4ea263acf23de017e2a546053ad683612a13e95b9103a3dfc"
+      },
+      "mathematics/fixed-map/native_heisenberg_all_date_moving_line_poisson.md": {
+        "active_sha256": "f1eb69111b5da83f4a8b973a7e5a513ab77d943d9738028ba3937e4f4ad6d3d6",
+        "base_sha256": "f1eb69111b5da83f4a8b973a7e5a513ab77d943d9738028ba3937e4f4ad6d3d6"
+      },
+      "mathematics/fixed-map/native_order_zero_sublinear_chord_angular_egorov.md": {
+        "active_sha256": "986f146db790dc4f9ca7905381d7b689758bc8a79b64c22c8b68ba5386742e03",
+        "base_sha256": "986f146db790dc4f9ca7905381d7b689758bc8a79b64c22c8b68ba5386742e03"
+      },
+      "mathematics/fixed-map/native_polynomial_slope_space_time_poisson.md": {
+        "active_sha256": "9e15258aa5b347de3886a029e3683f276003ff4d452335e8b6875257135d5b03",
+        "base_sha256": "9e15258aa5b347de3886a029e3683f276003ff4d452335e8b6875257135d5b03"
+      },
+      "mathematics/fixed-map/native_translated_outer_total_band_uniform_escape.md": {
+        "active_sha256": "a878a9ff4c04d9c04bd7f5e26f93a5a946bab9c9a3a23b18a5fb49dc7ad0f9ac",
+        "base_sha256": "a878a9ff4c04d9c04bd7f5e26f93a5a946bab9c9a3a23b18a5fb49dc7ad0f9ac"
+      },
+      "mathematics/fixed-map/registration_trace_2074.md": {
+        "active_sha256": "f23d838182e14fe6e712fa8f68fe921729bbd723cde0fc71d31aadf0fbf728b8",
+        "base_sha256": "f23d838182e14fe6e712fa8f68fe921729bbd723cde0fc71d31aadf0fbf728b8"
+      }
+    }
+  }
+}

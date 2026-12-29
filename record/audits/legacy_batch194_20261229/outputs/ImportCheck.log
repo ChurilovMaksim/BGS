@@ -1,0 +1,33 @@
+Bgs.FixedShapeSharpPrefixFinite.rowsSufficient (N : Nat) : N + 2 ≤ 2 * (N / 2 + 1) + 1
+'Bgs.FixedShapeSharpPrefixFinite.rowsSufficient' depends on axioms: [propext, Quot.sound]
+Bgs.FixedShapeSharpPrefixFinite.disjointDim (N M D : Nat) (hN : 2 ≤ N) (hM : M ≤ N) (hD : N + 2 ≤ D) :
+  N + M - min (N + M) D ≤ N - 2
+'Bgs.FixedShapeSharpPrefixFinite.disjointDim' depends on axioms: [propext, Quot.sound]
+Bgs.FixedShapeSharpPrefixFinite.normalizedPlusOrigin (t N : Nat) (ht : 1 ≤ t) (hN : 2 ≤ N) (h : t ≤ N - 2) :
+  t - 1 + 1 < N - 1
+'Bgs.FixedShapeSharpPrefixFinite.normalizedPlusOrigin' depends on axioms: [propext, Quot.sound]
+Bgs.FixedShapeSharpPrefixFinite.partialDim (N M D r : Nat) (hN : 2 ≤ N) (hM : M ≤ N) (hD : N + 2 ≤ D) (hr : r < N) :
+  max r (N + M - D) ≤ N - 1
+'Bgs.FixedShapeSharpPrefixFinite.partialDim' depends on axioms: [propext, Quot.sound]
+Bgs.FixedShapeSharpPrefixFinite.normalizedFixedRotation (t N : Nat) (hN : 2 ≤ N) (h : t ≤ N - 1) : t - 1 ≤ N - 2
+'Bgs.FixedShapeSharpPrefixFinite.normalizedFixedRotation' depends on axioms: [propext, Quot.sound]
+Bgs.FixedShapeSharpPrefixFinite.oddCritical (N : Nat) (h : N % 2 = 1) : 2 * (N / 2) + 1 = N
+'Bgs.FixedShapeSharpPrefixFinite.oddCritical' depends on axioms: [propext, Quot.sound]
+Bgs.FixedShapeSharpPrefixFinite.evenCritical (N K : Nat) (h : N = 2 * K) : 2 * K + 1 = N + 1
+'Bgs.FixedShapeSharpPrefixFinite.evenCritical' depends on axioms: [propext, Quot.sound]
+Bgs.FixedShapeSharpPrefixFinite.smallerEven (N K k : Nat) (h : N = 2 * K) (hk : k < K) : 2 * k + 1 < N
+'Bgs.FixedShapeSharpPrefixFinite.smallerEven' depends on axioms: [propext, Quot.sound]
+Bgs.NativeCmvAuxiliaryFinite.complementaryGramRatio (D a b c x y z : Rat) (hx : x * D = a) (hy : y * D = b)
+  (hz : z * D = c) : x * z * b * b = a * c * y * y
+'Bgs.NativeCmvAuxiliaryFinite.complementaryGramRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeCmvAuxiliaryFinite.reciprocalWeightRoundtrip (w wt ww der C C' : Rat) (h1 : w * der * wt = C)
+  (h2 : wt * der * ww = C') : C * ww = C' * w
+'Bgs.NativeCmvAuxiliaryFinite.reciprocalWeightRoundtrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeCmvAuxiliaryFinite.mirrorMagnitude (d a : Rat × Rat) (hd : Bgs.NativeCmvAuxiliaryFinite.normSq d = 1) :
+  Bgs.NativeCmvAuxiliaryFinite.normSq (Bgs.NativeCmvAuxiliaryFinite.cmul d (Bgs.NativeCmvAuxiliaryFinite.cc a)) =
+    Bgs.NativeCmvAuxiliaryFinite.normSq a
+'Bgs.NativeCmvAuxiliaryFinite.mirrorMagnitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.NativeCmvAuxiliaryFinite.adaptiveVariance (H : Rat) (xs : List (Rat × Rat))
+  (h : Bgs.NativeCmvAuxiliaryFinite.AllBudget H xs) :
+  Bgs.NativeCmvAuxiliaryFinite.sumVar xs = H * Bgs.NativeCmvAuxiliaryFinite.sumP xs
+'Bgs.NativeCmvAuxiliaryFinite.adaptiveVariance' depends on axioms: [propext, Classical.choice, Quot.sound]

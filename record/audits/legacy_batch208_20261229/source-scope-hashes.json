@@ -1,0 +1,194 @@
+{
+  "active_head": "54acc7e2783d7a66122d09b878277270140bc0be",
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "claims": {
+    "BGS-TRACE-2101": {
+      "active_sha256": "7685f75e4c612f14b342b2077d04ced2eebbdd9c40dc0b82f5f9cb3887a4c54d",
+      "base_sha256": "7685f75e4c612f14b342b2077d04ced2eebbdd9c40dc0b82f5f9cb3887a4c54d",
+      "formalization": {
+        "formalization/Bgs/ForceDescriptionPeriodTubesFinite.lean": {
+          "active_sha256": "2563bede9a3ace0c0fc4c42c14869677b65089fd3216d6b26b709406170bf86e",
+          "base_sha256": "2563bede9a3ace0c0fc4c42c14869677b65089fd3216d6b26b709406170bf86e"
+        },
+        "formalization/Bgs/NearPeriodScaleFinite.lean": {
+          "active_sha256": "3b92d111f8552fe699729fbf94f611c4352b3661671dfa2db15e1ebcc7d317ba",
+          "base_sha256": "3b92d111f8552fe699729fbf94f611c4352b3661671dfa2db15e1ebcc7d317ba"
+        }
+      },
+      "source": "mathematics/fixed-map/registration_trace_2101.md",
+      "verifiers": {
+        "computations/verification/verify_fold_scale_and_weyl_cone_independent.py": {
+          "active_sha256": "81f7e2f5d0b4369530d921dfd0df562a017ea048c2ab2372ca3d936fef6e91fb",
+          "base_sha256": "81f7e2f5d0b4369530d921dfd0df562a017ea048c2ab2372ca3d936fef6e91fb"
+        },
+        "computations/verification/verify_force_description_period_tubes.py": {
+          "active_sha256": "731e2b1e97cf5c9ac2dcb2e366c30059e932628fc7492213aa053c5fdb11f588",
+          "base_sha256": "731e2b1e97cf5c9ac2dcb2e366c30059e932628fc7492213aa053c5fdb11f588"
+        },
+        "computations/verification/verify_independent_unread_periodic_companions.py": {
+          "active_sha256": "abbc15adb3fd5a4b56e10194ad2e9dab4425401c1817457e21e5fd4f129fd46a",
+          "base_sha256": "abbc15adb3fd5a4b56e10194ad2e9dab4425401c1817457e21e5fd4f129fd46a"
+        },
+        "computations/verification/verify_near_period_union_scale.py": {
+          "active_sha256": "19866de34c855cb93f91bdb95e57a6662a9ccefa7553212faccf98904c67f1d7",
+          "base_sha256": "19866de34c855cb93f91bdb95e57a6662a9ccefa7553212faccf98904c67f1d7"
+        }
+      }
+    },
+    "BGS-TRACE-2102": {
+      "active_sha256": "aaedd62556b2de933524fcf4622592a490e600a7e7ba3cab92623d8fb2b12f18",
+      "base_sha256": "aaedd62556b2de933524fcf4622592a490e600a7e7ba3cab92623d8fb2b12f18",
+      "formalization": {
+        "formalization/Bgs/ExactSecularCubicPacketFinite.lean": {
+          "active_sha256": "f66473fa596c70449e5f0a6545f5f6dd922b35bd77fc966722352cf7cd9aea4f",
+          "base_sha256": "f66473fa596c70449e5f0a6545f5f6dd922b35bd77fc966722352cf7cd9aea4f"
+        },
+        "formalization/Bgs/OddPeakCrystalFinite.lean": {
+          "active_sha256": "4ad728a69bcab4932a860de0fc097e04820f553863bd66988ddb26aa45e7a9da",
+          "base_sha256": "4ad728a69bcab4932a860de0fc097e04820f553863bd66988ddb26aa45e7a9da"
+        }
+      },
+      "source": "mathematics/fixed-map/registration_trace_2102.md",
+      "verifiers": {
+        "computations/verification/verify_cubic_trace_packet_and_calibration.py": {
+          "active_sha256": "0e70f4410847ba4afcde91af118efacbc48c68c5bbba864a3c9cb93e292ff92c",
+          "base_sha256": "0e70f4410847ba4afcde91af118efacbc48c68c5bbba864a3c9cb93e292ff92c"
+        },
+        "computations/verification/verify_cubic_trace_packet_independent.py": {
+          "active_sha256": "3b3d7d9c36f20e3a9b0c6125e18b5ec0b90ca90977d03a6d9a334a7166e143d4",
+          "base_sha256": "3b3d7d9c36f20e3a9b0c6125e18b5ec0b90ca90977d03a6d9a334a7166e143d4"
+        },
+        "computations/verification/verify_odd_peak_crystal_instability_guarded.py": {
+          "active_sha256": "acad18c9d4c9074c5440ea8f08d73ee0278852d6d8975d3e5171458cb50e0d1e",
+          "base_sha256": "acad18c9d4c9074c5440ea8f08d73ee0278852d6d8975d3e5171458cb50e0d1e"
+        },
+        "computations/verification/verify_unweighted_peak_crystal_independent.py": {
+          "active_sha256": "36efcba8d8dabc0d96bdd7935eca8de1806891d87453eb23e3121553f41e05df",
+          "base_sha256": "36efcba8d8dabc0d96bdd7935eca8de1806891d87453eb23e3121553f41e05df"
+        }
+      }
+    }
+  },
+  "dependency_closure": {
+    "BGS-TRACE-2101": {
+      "ancestor_count": 879,
+      "nonproved": []
+    },
+    "BGS-TRACE-2102": {
+      "ancestor_count": 2,
+      "nonproved": []
+    }
+  },
+  "direct_antecedents": {
+    "BGS-TRACE-2101": {
+      "BGS-TRACE-2063": {
+        "active_sha256": "0fd81fda2c1bc67ce74e85eb790bdd5ca7bc04e41a1f6161be58806dd02259a7",
+        "base_sha256": "0fd81fda2c1bc67ce74e85eb790bdd5ca7bc04e41a1f6161be58806dd02259a7",
+        "source": "mathematics/fixed-map/native_dense_temporal_repetition_signed_deletion.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2064": {
+        "active_sha256": "eeab552faae619c92b17bda5f618a503b6b413d508d7698487e6267e33ccbb9a",
+        "base_sha256": "eeab552faae619c92b17bda5f618a503b6b413d508d7698487e6267e33ccbb9a",
+        "source": "mathematics/fixed-map/native_complete_clean_force_signed_cancellation.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2066": {
+        "active_sha256": "05f2f253c54b254321239fd46def7a139179da67e818e3c483d8648b40d085e1",
+        "base_sha256": "05f2f253c54b254321239fd46def7a139179da67e818e3c483d8648b40d085e1",
+        "source": "mathematics/fixed-map/native_imprimitive_force_profile_complete_deletion.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2073": {
+        "active_sha256": "d049d6fcc4238d1573bfc566f747759e4ac02d03ca06fe65d515bb66f90c4bf7",
+        "base_sha256": "d049d6fcc4238d1573bfc566f747759e4ac02d03ca06fe65d515bb66f90c4bf7",
+        "source": "mathematics/fixed-map/registration_trace_2073.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2090": {
+        "active_sha256": "7a61abfc4ac81a8bfdd39814a68f6f469e8785b21b9edb4877b074df9a05f99e",
+        "base_sha256": "7a61abfc4ac81a8bfdd39814a68f6f469e8785b21b9edb4877b074df9a05f99e",
+        "source": "mathematics/fixed-map/registration_trace_2090.md",
+        "state": "proved"
+      }
+    },
+    "BGS-TRACE-2102": {
+      "BGS-FM-008": {
+        "active_sha256": "326a42c03a0a9f11b59e4b92c0fcc2d30fcf8c7dfbb3f597878f50c944db5640",
+        "base_sha256": "326a42c03a0a9f11b59e4b92c0fcc2d30fcf8c7dfbb3f597878f50c944db5640",
+        "source": "mathematics/fixed-map/frozen_algebraic_spectral_simplicity.md",
+        "state": "proved"
+      }
+    }
+  },
+  "proof_dependencies": {
+    "BGS-TRACE-2101": {
+      "mathematics/fixed-map/native-all-proper-period-force-tubes-coherent-primitive-deletion.md": {
+        "active_sha256": "536519fa500edc7ff7bd7ec757a9e701a666ee3a65c9462a150fde62495b0604",
+        "base_sha256": "536519fa500edc7ff7bd7ec757a9e701a666ee3a65c9462a150fde62495b0604"
+      },
+      "mathematics/fixed-map/native-complete-force-fibres-dilute-library-saturation.md": {
+        "active_sha256": "66653055f066699850fbc6a0383ad2a93640463694a0f63a2344496060c57e03",
+        "base_sha256": "66653055f066699850fbc6a0383ad2a93640463694a0f63a2344496060c57e03"
+      },
+      "mathematics/fixed-map/native-full-dilute-discrepancy-record-total-variation.md": {
+        "active_sha256": "d9230422b83c4e82f144a7c681350e5066ca046f1bcd05326154daba8bc45a73",
+        "base_sha256": "d9230422b83c4e82f144a7c681350e5066ca046f1bcd05326154daba8bc45a73"
+      },
+      "mathematics/fixed-map/native-moving-offset-library-dilute-force-TV.md": {
+        "active_sha256": "a2c82aa8bfed492845406cc8c4a117a2f45a4e760511afa560cfd385b3778e54",
+        "base_sha256": "a2c82aa8bfed492845406cc8c4a117a2f45a4e760511afa560cfd385b3778e54"
+      },
+      "mathematics/fixed-map/native-near-period-union-scale-and-energy-companion-corrected.md": {
+        "active_sha256": "1157a107b50e268dace1ecbf81335a276879234995689c4ec3204a59cc0fa99d",
+        "base_sha256": "1157a107b50e268dace1ecbf81335a276879234995689c4ec3204a59cc0fa99d"
+      },
+      "mathematics/fixed-map/native-primitive-residual-description-length-and-innovation-thresholds.md": {
+        "active_sha256": "ba263cf759ee0ed3a01e2050f05977f597cc2f2656eb8f198c1c5de3ffc34b8d",
+        "base_sha256": "ba263cf759ee0ed3a01e2050f05977f597cc2f2656eb8f198c1c5de3ffc34b8d"
+      },
+      "mathematics/fixed-map/native_complete_clean_force_signed_cancellation.md": {
+        "active_sha256": "eeab552faae619c92b17bda5f618a503b6b413d508d7698487e6267e33ccbb9a",
+        "base_sha256": "eeab552faae619c92b17bda5f618a503b6b413d508d7698487e6267e33ccbb9a"
+      },
+      "mathematics/fixed-map/native_cyclic_force_codes_primitive_coherence.md": {
+        "active_sha256": "767f32f589ff0fe776650f87dbb66f1b16146c51deaacf3f8e043e1a131beb26",
+        "base_sha256": "767f32f589ff0fe776650f87dbb66f1b16146c51deaacf3f8e043e1a131beb26"
+      },
+      "mathematics/fixed-map/native_dense_interlaced_pair_only_long_record_deletion.md": {
+        "active_sha256": "d48daec8271024b482309a7489c863ff5d39ec6e92c76493cf1e1ba6ceb1c748",
+        "base_sha256": "d48daec8271024b482309a7489c863ff5d39ec6e92c76493cf1e1ba6ceb1c748"
+      },
+      "mathematics/fixed-map/native_dense_temporal_repetition_signed_deletion.md": {
+        "active_sha256": "0fd81fda2c1bc67ce74e85eb790bdd5ca7bc04e41a1f6161be58806dd02259a7",
+        "base_sha256": "0fd81fda2c1bc67ce74e85eb790bdd5ca7bc04e41a1f6161be58806dd02259a7"
+      },
+      "mathematics/fixed-map/native_imprimitive_force_profile_complete_deletion.md": {
+        "active_sha256": "05f2f253c54b254321239fd46def7a139179da67e818e3c483d8648b40d085e1",
+        "base_sha256": "05f2f253c54b254321239fd46def7a139179da67e818e3c483d8648b40d085e1"
+      },
+      "mathematics/fixed-map/registration_trace_2073.md": {
+        "active_sha256": "d049d6fcc4238d1573bfc566f747759e4ac02d03ca06fe65d515bb66f90c4bf7",
+        "base_sha256": "d049d6fcc4238d1573bfc566f747759e4ac02d03ca06fe65d515bb66f90c4bf7"
+      },
+      "mathematics/fixed-map/registration_trace_2090.md": {
+        "active_sha256": "7a61abfc4ac81a8bfdd39814a68f6f469e8785b21b9edb4877b074df9a05f99e",
+        "base_sha256": "7a61abfc4ac81a8bfdd39814a68f6f469e8785b21b9edb4877b074df9a05f99e"
+      }
+    },
+    "BGS-TRACE-2102": {
+      "mathematics/fixed-map/exact_trace_packet_cubic_phase_ambiguity.md": {
+        "active_sha256": "7c3ab9040e29c17f24e0e7bcbebf5fb6af36cc5195dfab933436bec58e488670",
+        "base_sha256": "7c3ab9040e29c17f24e0e7bcbebf5fb6af36cc5195dfab933436bec58e488670"
+      },
+      "mathematics/fixed-map/frozen_algebraic_spectral_simplicity.md": {
+        "active_sha256": "326a42c03a0a9f11b59e4b92c0fcc2d30fcf8c7dfbb3f597878f50c944db5640",
+        "base_sha256": "326a42c03a0a9f11b59e4b92c0fcc2d30fcf8c7dfbb3f597878f50c944db5640"
+      },
+      "mathematics/fixed-map/odd_unweighted_peak_inverse_and_two_crystal_instability.md": {
+        "active_sha256": "3a7c58584986be9650c4ca8bc80b62d8d6c5012ec8fbf4f053795041714070a6",
+        "base_sha256": "3a7c58584986be9650c4ca8bc80b62d8d6c5012ec8fbf4f053795041714070a6"
+      }
+    }
+  }
+}

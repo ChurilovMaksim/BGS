@@ -1,0 +1,57 @@
+import Bgs.BareSeamCocycleConstituents
+#check Bgs.BareSeamCocycleConstituents.triangular_weight_sum
+#print axioms Bgs.BareSeamCocycleConstituents.triangular_weight_sum
+#check Bgs.BareSeamCocycleConstituents.triangular_coboundary
+#print axioms Bgs.BareSeamCocycleConstituents.triangular_coboundary
+#check Bgs.BareSeamCocycleConstituents.commutator_coboundary
+#print axioms Bgs.BareSeamCocycleConstituents.commutator_coboundary
+#check Bgs.BareSeamCocycleConstituents.pair_rms_bound
+#print axioms Bgs.BareSeamCocycleConstituents.pair_rms_bound
+#check Bgs.BareSeamCocycleConstituents.bad_displacement_count
+#print axioms Bgs.BareSeamCocycleConstituents.bad_displacement_count
+#check Bgs.BareSeamCocycleConstituents.geometric_matrix_factor
+#print axioms Bgs.BareSeamCocycleConstituents.geometric_matrix_factor
+#check Bgs.BareSeamCocycleConstituents.scalar_kernel_unit_factor
+#print axioms Bgs.BareSeamCocycleConstituents.scalar_kernel_unit_factor
+#check Bgs.BareSeamCocycleConstituents.prime_power_kernel_divisibility
+#print axioms Bgs.BareSeamCocycleConstituents.prime_power_kernel_divisibility
+#check Bgs.BareSeamCocycleConstituents.aperture_pair_card
+#print axioms Bgs.BareSeamCocycleConstituents.aperture_pair_card
+#check Bgs.BareSeamCocycleConstituents.commute_compression
+#print axioms Bgs.BareSeamCocycleConstituents.commute_compression
+#check Bgs.BareSeamCocycleConstituents.signed_seam_block
+#print axioms Bgs.BareSeamCocycleConstituents.signed_seam_block
+#check Bgs.BareSeamCocycleConstituents.scalar_seam_subtract
+#print axioms Bgs.BareSeamCocycleConstituents.scalar_seam_subtract
+#check Bgs.BareSeamCocycleConstituents.symmetric_mask_swap
+#print axioms Bgs.BareSeamCocycleConstituents.symmetric_mask_swap
+#check Bgs.BareSeamCocycleConstituents.orthogonal_block_budget
+#print axioms Bgs.BareSeamCocycleConstituents.orthogonal_block_budget
+#check Bgs.BareSeamCocycleConstituents.centered_lift_character
+#print axioms Bgs.BareSeamCocycleConstituents.centered_lift_character
+#check Bgs.BareSeamCocycleConstituents.sliced_calendar_bound
+#print axioms Bgs.BareSeamCocycleConstituents.sliced_calendar_bound
+#check Bgs.BareSeamCocycleConstituents.spectator_unit_coefficient
+#print axioms Bgs.BareSeamCocycleConstituents.spectator_unit_coefficient
+#check Bgs.BareSeamCocycleConstituents.scalar_projective_cancel
+#print axioms Bgs.BareSeamCocycleConstituents.scalar_projective_cancel
+#check Bgs.BareSeamCocycleConstituents.charge_partition
+#print axioms Bgs.BareSeamCocycleConstituents.charge_partition
+#check Bgs.BareSeamCocycleConstituents.nonzero_total_charge_some_class
+#print axioms Bgs.BareSeamCocycleConstituents.nonzero_total_charge_some_class
+#check Bgs.BareSeamCocycleConstituents.coordinate_mark_reconstruct
+#print axioms Bgs.BareSeamCocycleConstituents.coordinate_mark_reconstruct
+#check Bgs.BareSeamCocycleConstituents.adjacent_shift
+#print axioms Bgs.BareSeamCocycleConstituents.adjacent_shift
+#check Bgs.BareSeamCocycleConstituents.cocycle_quadratic_chain
+#print axioms Bgs.BareSeamCocycleConstituents.cocycle_quadratic_chain
+#check Bgs.BareSeamCocycleConstituents.odd_proper_divisor_budget
+#print axioms Bgs.BareSeamCocycleConstituents.odd_proper_divisor_budget
+#check Bgs.BareSeamCocycleConstituents.fibre_energy_count
+#print axioms Bgs.BareSeamCocycleConstituents.fibre_energy_count
+#check Bgs.BareSeamCocycleConstituents.gauss_cross_energy
+#print axioms Bgs.BareSeamCocycleConstituents.gauss_cross_energy
+#check Bgs.BareSeamCocycleConstituents.gauss_congruence_pair_count
+#print axioms Bgs.BareSeamCocycleConstituents.gauss_congruence_pair_count
+#check Bgs.BareSeamCocycleConstituents.phase_grid_l1
+#print axioms Bgs.BareSeamCocycleConstituents.phase_grid_l1

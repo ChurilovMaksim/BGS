@@ -1,0 +1,36 @@
+Bgs.IntrinsicPeakCurvatureFinite.weakHilbertQuarter (a v b : Rat) (ha : 0 ≤ a) (hb : 0 ≤ b) (hv : b * b ≤ v * v) :
+  (a + b) * (a + b) + v * v ≤ 4 * (a * (a + b) + v * v)
+'Bgs.IntrinsicPeakCurvatureFinite.weakHilbertQuarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.IntrinsicPeakCurvatureFinite.reciprocalFields (a b A B : Rat) (h : a * a + b * b ≠ 0) (hA : (a * a + b * b) * A = a)
+  (hB : (a * a + b * b) * B = -b) : a * A - b * B = 1 ∧ a * B + b * A = 0
+'Bgs.IntrinsicPeakCurvatureFinite.reciprocalFields' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.IntrinsicPeakCurvatureFinite.inverseDerivativeMark (n d w A : Rat) (hA : d * (n * n) = A) (hw : d * w = 1) :
+  w * A = n * n
+'Bgs.IntrinsicPeakCurvatureFinite.inverseDerivativeMark' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.IntrinsicPeakCurvatureFinite.twoNeighborDeficit (s t : Rat) :
+  (s + t) ^ 2 * (s ^ 2 + t ^ 2) - 8 * (s * t) ^ 2 = (s - t) ^ 2 * (s ^ 2 + 4 * s * t + t ^ 2)
+'Bgs.IntrinsicPeakCurvatureFinite.twoNeighborDeficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.IntrinsicPeakCurvatureFinite.twoNeighborCap (s t : Rat) (hs : 0 ≤ s) (ht : 0 ≤ t) :
+  8 * (s * t) ^ 2 ≤ (s + t) ^ 2 * (s ^ 2 + t ^ 2)
+'Bgs.IntrinsicPeakCurvatureFinite.twoNeighborCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.IntrinsicPeakCurvatureFinite.massSumAppend (f : Rat → Rat) (xs ys : List Rat) :
+  Bgs.IntrinsicPeakCurvatureFinite.massSum f (xs ++ ys) =
+    Bgs.IntrinsicPeakCurvatureFinite.massSum f xs + Bgs.IntrinsicPeakCurvatureFinite.massSum f ys
+'Bgs.IntrinsicPeakCurvatureFinite.massSumAppend' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.IntrinsicPeakCurvatureFinite.massSumRepeated (f : Rat → Rat) (xs : List Rat) (r : Nat) :
+  Bgs.IntrinsicPeakCurvatureFinite.massSum f (Bgs.IntrinsicPeakCurvatureFinite.repeated xs r) =
+    ↑r * Bgs.IntrinsicPeakCurvatureFinite.massSum f xs
+'Bgs.IntrinsicPeakCurvatureFinite.massSumRepeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.OneBitSecularSlopeFinite.thresholdSign (c : Rat) : (c + 1) * (c - 1) < 0 ↔ -1 < c ∧ c < 1
+'Bgs.OneBitSecularSlopeFinite.thresholdSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.OneBitSecularSlopeFinite.upperCross (a b c₁ c₂ : Rat) (ha : 0 < a) (hc : c₂ < c₁) : 0 < (b - c₂) * a - (b - c₁) * a
+'Bgs.OneBitSecularSlopeFinite.upperCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.OneBitSecularSlopeFinite.stripInverse (u v a b : Rat) (hr : (u + 1) * a - v * b = -v)
+  (hi : (u + 1) * b + v * a = u - 1) : u * (1 - b) - v * a = 1 + b ∧ u * a + v * (1 - b) = -a
+'Bgs.OneBitSecularSlopeFinite.stripInverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.OneBitSecularSlopeFinite.polynomField (p q : Rat) :
+  (p + q) ^ 2 + (p - q) ^ 2 = 2 * (p * p + q * q) ∧ (p + q) ^ 2 - (p - q) ^ 2 = 4 * p * q
+'Bgs.OneBitSecularSlopeFinite.polynomField' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.OneBitSecularSlopeFinite.sumLower (xs : List Rat) (e : Rat) (h : ∀ (x : Rat), x ∈ xs → e ≤ x) :
+  ↑xs.length * e ≤ Bgs.OneBitSecularSlopeFinite.total xs
+'Bgs.OneBitSecularSlopeFinite.sumLower' depends on axioms: [propext, Classical.choice, Quot.sound]

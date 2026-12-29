@@ -1,0 +1,30 @@
+{
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "claims": [
+    {
+      "audit": "record/audits/legacy_batch194_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch194_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-2067",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_constituent": "formalization/Bgs/FixedShapeSharpPrefixFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 12 named declarations across both claims; standard axioms)",
+      "registered_state": "proved",
+      "scope": "Known fixed support generic exact half-prefix identification uniformly in origin, odd and even sharp critical thresholds with regular polygon exception, countable shapes and cross-shape singularity; fixed known late conditional law point mass. No quantitative conditioning or local BGS."
+    },
+    {
+      "audit": "record/audits/legacy_batch194_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch194_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "id": "BGS-TRACE-2068",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "lean_constituent": "formalization/Bgs/NativeCmvAuxiliaryFinite.lean",
+      "lean_status": "FRESH_EXACT_EXISTING_CONSTITUENT_BUILD_AND_IMPORT_PASS (Lean 4.33.1, 12 named declarations across both claims; standard axioms)",
+      "registered_state": "proved",
+      "scope": "Actual fixed-time trace inputs yield fixed auxiliary random-vector early proper Gaussian Verblunsky law; simple finite support all-k reciprocal secular derivative duality and terminal phase; adaptive entropy conditional concentration if H diverges, positive finite Gram limit. Native entropy and literal canonical V remain open."
+    }
+  ],
+  "date": "2026-12-29",
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "scope": "Independent scoped analytic/finite/Lean constituent review TRACE2067–2068; no literal pin closure"
+}

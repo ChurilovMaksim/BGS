@@ -1,0 +1,19 @@
+--- a/mathematics/fixed-map/native_exact_total_character_quantum_uniform_log_gap.md
++++ b/mathematics/fixed-map/native_exact_total_character_quantum_uniform_log_gap.md
+@@ -1,7 +1,7 @@
+ # A uniform one-step quantum norm gap for every exact total Weyl character
+ 
+-**Registry:** BGS-TRACE-2048. Scoped mathematical and finite verification; integrated exact-head checks remain required.
++**Registry:** BGS-TRACE-2048. The analytic proof and finite constituent verification are distinct.
+ 
+-**TRACE-2048 candidate.** For the original pinned native quantum map, a single actual nonlinear step between **any two exact two-dimensional total Weyl characters** has a uniform logarithmic norm deficit on the physical permutation complement, in every fixed balanced degree. No additional offset branching, third observation, independent clock phase or changed coupling is used. This does not claim a gap on a coherent sum or a wide interval of total characters, nor identify the fixed-map spectral point process.
++**Scope.** For the original pinned native quantum map, a single actual nonlinear step between **any two exact two-dimensional total Weyl characters** has a uniform logarithmic norm deficit on the physical permutation complement, in every fixed balanced degree. No additional offset branching, third observation, independent clock phase or changed coupling is used. This does not claim a gap on a coherent sum or a wide interval of total characters, nor identify the fixed-map spectral point process.
+ 
+ ## 1. Statement
+@@ -98,5 +98,5 @@
+ For an exact torsion translation the hypothesized \(x_i\) is a scalar eigenvector. For a conjugated translation \({\cal U}_{N_i}^*D_v{\cal U}_{N_i}\), its distance from the prescribed scalar action is at most \(2\sqrt{L_i}\): decompose \({\cal U}_{N_i}x_i\) into its exact target phase projection and orthogonal error. Thus every implemented fixed-length word of §3 moves \(x_i\) up to a scalar with error \(O_\mathcal W(\sqrt{L_i})\). The phase of every word is immaterial for expectation comparisons. This is the exact two-observer projective loss mechanism, involving every full torsion power but no growing word length.
+ 
+-Let \(R_\pi\) denote the combined physical chord length pairing the outgoing endpoints to the incoming endpoints in one permutation chart. Set \(\delta=M/(C_1N)\) with large fixed \(C_1\) and choose a small fixed upper cutoff \(r_0\). Use the same capped log test as [TRACE-1932, the pairing drift argument](native_collective_all_fixed_order_logarithmic_gap_and_balanced_design.md) and [the polynomial native pairing proof, §§3–4](native_polynomial_index_arithmetic_subgroup_affine_monitor_design.md),
++Let \(R_\pi\) denote the combined physical chord length pairing the outgoing endpoints to the incoming endpoints in one permutation chart. Set \(\delta=M/(C_1N)\) with large fixed \(C_1\) and choose a small fixed upper cutoff \(r_0\). Use the same capped log test as [TRACE-1932, the pairing drift argument](native_collective_all_fixed_order_logarithmic_gap_and_balanced_design.md) and [TRACE-1979, the polynomial native pairing proof, §§3–4](native_polynomial_index_arithmetic_subgroup_affine_monitor_design.md),
+ \[
+  a_{\pi,\delta}=f_\delta(R_\pi),\qquad

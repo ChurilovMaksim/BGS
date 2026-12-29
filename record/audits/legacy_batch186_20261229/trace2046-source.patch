@@ -1,0 +1,19 @@
+--- a/mathematics/fixed-map/native_adjacent_binary_polylog_closed_mark_design.md
++++ b/mathematics/fixed-map/native_adjacent_binary_polylog_closed_mark_design.md
+@@ -1,7 +1,7 @@
+ # Polylogarithmic exact native closed-pulse designs using an adjacent binary mark
+ 
+-**Registry:** BGS-TRACE-2046. Scoped mathematical and finite verification; integrated exact-head checks remain required.
++**Registry:** BGS-TRACE-2046. The analytic proof and finite constituent verification are distinct.
+ 
+-**Companion to TRACE-2043 / TRACE-2046 candidate.** The added observation in the adjacent-offset gap can be realized by one independent binary low-offset choice per mark in the true native product. For any prescribed fixed collection of balanced or mixed tensor degrees, a sufficiently large **fixed** arithmetic residual alphabet and that one bit suffice for superpolynomial Haar-moment comparison in polylogarithmic clock length, even conditional on the **full ordinary native gauge closure modulo \(N\)**, not merely closure modulo the residual alphabet. For all fixed orders simultaneously one may take any diverging residual alphabet however slowly it grows. The extra low bit is essential to this proof; no single deterministic mark path or removal of that bit is asserted.
++**Scope.** The added observation in the adjacent-offset gap can be realized by one independent binary low-offset choice per mark in the true native product. For any prescribed fixed collection of balanced or mixed tensor degrees, a sufficiently large **fixed** arithmetic residual alphabet and that one bit suffice for superpolynomial Haar-moment comparison in polylogarithmic clock length, even conditional on the **full ordinary native gauge closure modulo \(N\)**, not merely closure modulo the residual alphabet. For all fixed orders simultaneously one may take any diverging residual alphabet however slowly it grows. The extra low bit is essential to this proof; no single deterministic mark path or removal of that bit is asserted.
+ 
+ ## 1. Statement
+@@ -99,5 +99,5 @@
+  e_N\!\left(\ell\cdot C^{d-1-j}v_0\,\epsilon_j\right).
+ \]
+-These are exactly the admissible constant, high-character and low-bit weights from §2. On the invariant complement the product contraction thus applies to every Fourier term, with zero dependence on the conditioning target. The triangle bound including the normalization is
++These are exactly the admissible constant, high-character and low-bit weights from §2 (take the high projector index to be the negative of the coefficient in the displayed character). On the invariant complement the product contraction thus applies to every Fourier term, with zero dependence on the conditioning target. The triangle bound including the normalization is
+ \[
+        \frac1{N^2\Pr(a_d=y)}\,N^2 C

@@ -1,0 +1,30 @@
+{
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "date": "2026-12-29",
+  "scope": "Marked critical perturbation covariance and nonnative sparse inverse-weight realization; no deterministic marked-to-pin inference.",
+  "claims": [
+    {
+      "id": "BGS-TRACE-2077",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch198_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch198_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "lean_constituent": null,
+      "lean_status": "Existing finite links conserved; no full analytic formalization.",
+      "scope": "For the actual scalar-marked maps U and U exp(i εD), fixed moments in the critical regime approach a proper Gaussian pair with cross-covariance exp(−u), with u the subsequential limit of m ε²γ. The positive form γ has exactly the diagonal conjugation tangent nullspace; supercritical independence needs the stated uniform nondegeneracy and time conditions. It is not a deterministic unmarked trace, original pin or BGS limit."
+    },
+    {
+      "id": "BGS-TRACE-2078",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch198_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch198_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "lean_constituent": null,
+      "lean_status": "Existing finite links conserved; no full analytic formalization.",
+      "scope": "For any simple macroscopically uniform baseline, a single nonnative determinant-preserving sparse spectral completion keeps bounded unfolded window laws and the complete fixed Heisenberg-band energies within o(1), while prescribing different inverse-Gamma source limits at shapes >1, =1 and <1. Counts, sub-Planck refinements and weak-Sine assumptions have exactly their stated conditions. This does not evaluate native inverse weights or the physical signed statistic."
+    }
+  ]
+}

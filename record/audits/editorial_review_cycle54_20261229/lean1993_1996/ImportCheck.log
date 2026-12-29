@@ -1,0 +1,75 @@
+Bgs.CommonFlowCutTransportConstituents.relativeTranslationFactor.{u_1} {R : Type u_1} [CommRing R] (k u c d t : R)
+  (h : k * u = 0) : k * (c + d + t * u) - k * c = k * d
+'Bgs.CommonFlowCutTransportConstituents.relativeTranslationFactor' depends on axioms: [propext]
+Bgs.CommonFlowCutTransportConstituents.pairedQuintic.{u_1} {R : Type u_1} [CommRing R] (c d : R) :
+  (c - d) ^ 5 + d ^ 5 = c * (c ^ 4 - 5 * c ^ 3 * d + 10 * c ^ 2 * d ^ 2 - 10 * c * d ^ 3 + 5 * d ^ 4)
+'Bgs.CommonFlowCutTransportConstituents.pairedQuintic' depends on axioms: [propext, Quot.sound]
+Bgs.CommonFlowCutTransportConstituents.stageSquareBound (n j m : ℕ) (h : j * j ≤ n) (hm : n ≤ j * m) : j ≤ m
+'Bgs.CommonFlowCutTransportConstituents.stageSquareBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CommonFlowCutTransportConstituents.stageFactorBound (p n m : ℕ) (h : m ≤ n) : p ^ m * p ^ (n - m) = p ^ n
+'Bgs.CommonFlowCutTransportConstituents.stageFactorBound' depends on axioms: [propext]
+Bgs.CommonFlowCutTransportConstituents.cayleyNoncomm.{u_1} {R : Type u_1} [Ring R] (i X z M U : R)
+  (h : (1 - i * X) * U = (1 + i * X) * M) : (1 - i * X) * (z - U) = z - M - i * X * (z + M)
+'Bgs.CommonFlowCutTransportConstituents.cayleyNoncomm' depends on axioms: [propext]
+Bgs.CommonFlowCutTransportConstituents.cayleyDiagonalProduct.{u_2} {S : Type u_2} [CommRing S] (i z m d : S)
+  (h : i * d * (z + m) = z - m) : z - m - i * d * (z + m) = 0
+'Bgs.CommonFlowCutTransportConstituents.cayleyDiagonalProduct' depends on axioms: [propext]
+Bgs.CommonFlowCutTransportConstituents.halfOpenFiniteCount.{u_1} {I : Type u_1} [Fintype I] (x : I → ℤ) (l r : ℤ)
+  (h : l ≤ r) :
+  ((∑ j, if l < x j then 1 else 0) - ∑ j, if r < x j then 1 else 0) = ∑ j, if l < x j ∧ x j ≤ r then 1 else 0
+'Bgs.CommonFlowCutTransportConstituents.halfOpenFiniteCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CommonFlowCutTransportConstituents.unmatchedOneTooth (a b : ℕ) : a - min a b ≤ a - b + (b - a)
+'Bgs.CommonFlowCutTransportConstituents.unmatchedOneTooth' depends on axioms: [propext, Quot.sound]
+Bgs.CommonFlowCutTransportConstituents.unmatchedDefect.{u_1} {I : Type u_1} [Fintype I] (a b : I → ℕ) :
+  ∑ j, a j - ∑ j, min (a j) (b j) ≤ ∑ j, (a j - b j + (b j - a j))
+'Bgs.CommonFlowCutTransportConstituents.unmatchedDefect' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CommonFlowCutTransportConstituents.binWeightedMass.{u_1} {I : Type u_1} [Fintype I] (g : I → ℚ) :
+  ∑ i, ∑ j, g i * g j = (∑ i, g i) ^ 2
+'Bgs.CommonFlowCutTransportConstituents.binWeightedMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CommonFlowCutTransportConstituents.weightedBound.{u_1} {I : Type u_1} [Fintype I] (f w : I → ℚ) (C : ℚ)
+  (hf : ∀ (i : I), f i ≤ C) (hw : ∀ (i : I), 0 ≤ w i) : ∑ i, f i * w i ≤ C * ∑ i, w i
+'Bgs.CommonFlowCutTransportConstituents.weightedBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CommonFlowCutTransportConstituents.thresholdFraction (p k s : ℚ) (hp : k < p)
+  (h : (k - 1) * (p - 1) ≤ s * (p - k)) : (k - 1) * (p - 1) / (p - k) ≤ s
+'Bgs.CommonFlowCutTransportConstituents.thresholdFraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CommonFlowCutTransportConstituents.goodExponent (p k s : ℚ) (hp : k < p) (hs : 1 < s) (hk : 2 ≤ k)
+  (h : (k - 1) * (p - 1) ≤ s * (p - k)) : 1 + (k - 1) * s / (s - 1) ≤ p
+'Bgs.CommonFlowCutTransportConstituents.goodExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CommonFlowCutTransportConstituents.interpolationExponent (p k s : ℚ) (hp : 0 < p)
+  (h : (k - 1) * (p - 1) ≤ s * (p - k)) : k - 1 ≤ s * (1 - k / p) + (k - 1) / p
+'Bgs.CommonFlowCutTransportConstituents.interpolationExponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CommonFlowCutTransportConstituents.capExponent (k s : ℚ) (hs : 0 ≤ s) (hk : k - 1 ≤ s) : k - 1 ≤ s * k / (s + 1)
+'Bgs.CommonFlowCutTransportConstituents.capExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CommonFlowCutTransportConstituents.exactMixedTuple (g b : ℚ) :
+  (g + b) ^ 3 - g ^ 3 = 3 * g ^ 2 * b + 3 * g * b ^ 2 + b ^ 3
+'Bgs.CommonFlowCutTransportConstituents.exactMixedTuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CommonFlowCutTransportConstituents.mixedTupleBound (g b : ℚ) (hb : 0 ≤ b) :
+  (g + b) ^ 3 - g ^ 3 ≤ 5 * (b * g ^ 2 + b ^ 3)
+'Bgs.CommonFlowCutTransportConstituents.mixedTupleBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CommonFlowCutTransportConstituents.oddPowerSign (e : ℤ) (h : e = 1 ∨ e = -1) (j : ℕ) : e ^ (2 * j + 1) = e
+'Bgs.CommonFlowCutTransportConstituents.oddPowerSign' depends on axioms: [propext]
+Bgs.CommonFlowCutTransportConstituents.evenPowerSign (e : ℤ) (h : e = 1 ∨ e = -1) (j : ℕ) : e ^ (2 * j) = 1
+'Bgs.CommonFlowCutTransportConstituents.evenPowerSign' depends on axioms: [propext]
+Bgs.CommonFlowCutTransportConstituents.signedEchoProduct (e : ℚ) (j : ℕ) (η Δ κ : ℚ) (h : κ = η * Δ) :
+  e * η * (e ^ j * Δ) = e ^ (j + 1) * κ
+'Bgs.CommonFlowCutTransportConstituents.signedEchoProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CommonFlowCutTransportConstituents.commutatorScalarCancels (a s : ℚ) (h : s ≠ 0) : s * a / s = a
+'Bgs.CommonFlowCutTransportConstituents.commutatorScalarCancels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CommonFlowCutTransportConstituents.calibrationInterval (a m : ℚ) (ha1 : a ≤ 1) (hl : 1 ≤ a * m)
+  (hu : a * (m - 1) < 1) : 1 ≤ a * m ∧ a * m ≤ 2
+'Bgs.CommonFlowCutTransportConstituents.calibrationInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CommonFlowCutTransportConstituents.conditionalVarianceTwo (a b v w c : ℚ) (hv : 0 < v) (hw : 0 < w) (hc : c = 0)
+  (h : a ^ 2 * v + b ^ 2 * w + 2 * a * b * c = 0) : a = 0 ∧ b = 0
+'Bgs.CommonFlowCutTransportConstituents.conditionalVarianceTwo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CommonFlowCutTransportConstituents.conditionalVarianceAll.{u_1} {I : Type u_1} [Fintype I] (b v : I → ℚ)
+  (hv : ∀ (i : I), 0 < v i) (hz : ∑ i, b i ^ 2 * v i = 0) (i : I) : b i = 0
+'Bgs.CommonFlowCutTransportConstituents.conditionalVarianceAll' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_EXIT=0

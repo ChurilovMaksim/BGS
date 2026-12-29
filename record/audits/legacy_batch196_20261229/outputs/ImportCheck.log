@@ -1,0 +1,91 @@
+Bgs.InverseSecularAlternatingFinite.triangleSurplusIdentity (a b c : Rat) :
+  (a * a + b * b + c * c) * (a * a + b * b + c * c) - 2 * (a * a * a * a + b * b * b * b + c * c * c * c) =
+    (a + b + c) * (-a + b + c) * (a - b + c) * (a + b - c)
+'Bgs.InverseSecularAlternatingFinite.triangleSurplusIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.InverseSecularAlternatingFinite.triangleSquareCap (a b c : Rat) (h0 : 0 ≤ a + b + c) (h1 : 0 ≤ -a + b + c)
+  (h2 : 0 ≤ a - b + c) (h3 : 0 ≤ a + b - c) :
+  2 * (a * a * a * a + b * b * b * b + c * c * c * c) ≤ (a * a + b * b + c * c) * (a * a + b * b + c * c)
+'Bgs.InverseSecularAlternatingFinite.triangleSquareCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.InverseSecularAlternatingFinite.addMassCap (s t x : Rat) (hb : 2 * t ≤ s * s) (hx : 0 ≤ x) (hxmax : 0 ≤ 2 * s - x) :
+  2 * (t + x * x) ≤ (s + x) * (s + x)
+'Bgs.InverseSecularAlternatingFinite.addMassCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.InverseSecularAlternatingFinite.listCap (xs : List Rat) (s t : Rat) (hb : 2 * t ≤ s * s)
+  (hc : Bgs.InverseSecularAlternatingFinite.Admissible s xs) :
+  2 * (Bgs.InverseSecularAlternatingFinite.Final s t xs).snd ≤
+    (Bgs.InverseSecularAlternatingFinite.Final s t xs).fst * (Bgs.InverseSecularAlternatingFinite.Final s t xs).fst
+'Bgs.InverseSecularAlternatingFinite.listCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.InverseSecularAlternatingFinite.adjacentSquares (b c : Rat) : (b + c) * (b + c) ≤ 2 * (b * b + c * c)
+'Bgs.InverseSecularAlternatingFinite.adjacentSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.InverseSecularAlternatingFinite.threeCycleIdentity (a b c : Rat) :
+  a + b - c + (c + a - b) = 2 * a ∧ a + b - c + (b + c - a) = 2 * b ∧ b + c - a + (c + a - b) = 2 * c
+'Bgs.InverseSecularAlternatingFinite.threeCycleIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.InverseSecularAlternatingFinite.altEvenAppend (a : Rat) (xs : List Rat) :
+  Bgs.InverseSecularAlternatingFinite.EvenTail xs →
+    Bgs.InverseSecularAlternatingFinite.alt (xs ++ [a]) = Bgs.InverseSecularAlternatingFinite.alt xs + a
+'Bgs.InverseSecularAlternatingFinite.altEvenAppend' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.InverseSecularAlternatingFinite.oddCycleAdjacentSum (a : Rat) (xs : List Rat)
+  (h : Bgs.InverseSecularAlternatingFinite.EvenTail xs) :
+  Bgs.InverseSecularAlternatingFinite.alt (a :: xs) + Bgs.InverseSecularAlternatingFinite.alt (xs ++ [a]) = 2 * a
+'Bgs.InverseSecularAlternatingFinite.oddCycleAdjacentSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.InverseSecularAlternatingFinite.independentSquareBudget (selected incident other : Rat)
+  (hs : selected ≤ 2 * incident) (hc : incident ≤ other) : 3 * selected ≤ 2 * (selected + other)
+'Bgs.InverseSecularAlternatingFinite.independentSquareBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.InverseSecularAlternatingFinite.sharpExamples :
+  1 / 2 * (1 / 2) + 1 / 2 * (1 / 2) = 1 / 2 ∧
+    2 / 3 * (2 / 3) + 2 * (1 / 6) * (1 / 6) = 1 / 2 ∧ (2 / 3) ^ 3 + 2 * (1 / 6) ^ 3 = 11 / 36
+'Bgs.InverseSecularAlternatingFinite.sharpExamples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Bgs.InverseSecularAlternatingFinite.sharpExamples._native.native_decide.ax_1_1]
+Bgs.OddSecularInverseCoordinatesFinite.diffProdNonzero (x : Rat) (xs : List Rat) :
+  ¬x ∈ xs → Bgs.OddSecularInverseCoordinatesFinite.diffProd x xs ≠ 0
+'Bgs.OddSecularInverseCoordinatesFinite.diffProdNonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.OddSecularInverseCoordinatesFinite.vandProdNonzero (xs : List Rat) :
+  xs.Nodup → Bgs.OddSecularInverseCoordinatesFinite.vandProd xs ≠ 0
+'Bgs.OddSecularInverseCoordinatesFinite.vandProdNonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.OddSecularInverseCoordinatesFinite.sumEvenClusters (xs : List Nat) (he : ∀ (x : Nat), x ∈ xs → x % 2 = 0) :
+  xs.sum % 2 = 0
+'Bgs.OddSecularInverseCoordinatesFinite.sumEvenClusters' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.OddSecularInverseCoordinatesFinite.normalizedJacobian (dA dT mat first tail c jac : Rat) (hn : dA ≠ 0)
+  (h1 : dA * first = mat) (h2 : dT = c * mat * tail) (h3 : jac * dA = dT) : jac = c * first * tail
+'Bgs.OddSecularInverseCoordinatesFinite.normalizedJacobian' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.OddSecularInverseCoordinatesFinite.logJacobian (jacLog jacAngle prodA c : Rat) (h : prodA ≠ 0)
+  (h1 : jacAngle = c * prodA) (h2 : jacLog * prodA = jacAngle) : jacLog = c
+'Bgs.OddSecularInverseCoordinatesFinite.logJacobian' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.OddSecularInverseCoordinatesFinite.edgeProduct (xs : List Rat) (first last : Rat) :
+  Bgs.OddSecularInverseCoordinatesFinite.edgeProd first last xs =
+    first * last * Bgs.OddSecularInverseCoordinatesFinite.prod xs * Bgs.OddSecularInverseCoordinatesFinite.prod xs
+'Bgs.OddSecularInverseCoordinatesFinite.edgeProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.OddSecularInverseCoordinatesFinite.bridgeScale (c productB productA productK jac rhs : Rat) (ha : productA ≠ 0)
+  (h1 : jac * c = productB) (h2 : productK * productA = productB) (h3 : rhs * productA = jac) : rhs * c = productK
+'Bgs.OddSecularInverseCoordinatesFinite.bridgeScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PositiveEdgeLocalizationFinite.incidentEdgeLarge (a l r : Rat) (h : a = l + r) : a ≤ 2 * l ∨ a ≤ 2 * r
+'Bgs.PositiveEdgeLocalizationFinite.incidentEdgeLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PositiveEdgeLocalizationFinite.adjacentAmplitude (a b c : Rat) (ha : a = b + c) (hc : 0 ≤ c) : b ≤ a
+'Bgs.PositiveEdgeLocalizationFinite.adjacentAmplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PositiveEdgeLocalizationFinite.halfBandUpper (N m L k : Int) (hdeg : 2 * m * (L - 1) ≤ N - 3)
+  (hk : k ≤ m * (L - 1)) : 2 * k + 1 ≤ N - 2
+'Bgs.PositiveEdgeLocalizationFinite.halfBandUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PositiveEdgeLocalizationFinite.halfBandLower (N m L k : Int) (hdeg : 2 * m * (L - 1) ≤ N - 3)
+  (hk : -(m * (L - 1)) ≤ k) : -(N - 2) ≤ 2 * k - 1
+'Bgs.PositiveEdgeLocalizationFinite.halfBandLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PositiveEdgeLocalizationFinite.integratedTailFactor (m : Nat) (hm : 1 ≤ m) : m ≤ 2 * m - 1
+'Bgs.PositiveEdgeLocalizationFinite.integratedTailFactor' depends on axioms: [propext, Quot.sound]
+Bgs.ReversibleReciprocalTransportFinite.marginalRemainder (a l r wl wr : Rat) (ha : a = l + r) (hl : wl ≤ l * a)
+  (hr : wr ≤ r * a) : wl + wr ≤ a * a
+'Bgs.ReversibleReciprocalTransportFinite.marginalRemainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ReversibleReciprocalTransportFinite.mutualChoiceSquareBudget (u v : Rat) (h : 0 ≤ (u - v) * (u - v)) :
+  2 * u * v ≤ u * u + v * v
+'Bgs.ReversibleReciprocalTransportFinite.mutualChoiceSquareBudget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.ReversibleReciprocalTransportFinite.matchingCoefficient (n : Int) : 2 - 3 * (2 - n) = 3 * n - 4
+'Bgs.ReversibleReciprocalTransportFinite.matchingCoefficient' depends on axioms: [propext, Quot.sound]
+Bgs.ReversibleReciprocalTransportFinite.twoThirdsJump (S T M : Rat) (hNorm : 2 * (S + T) = 1)
+  (hMatch : 2 * T - 3 * M ≤ S) : 2 / 3 ≤ 2 * (S + M)
+'Bgs.ReversibleReciprocalTransportFinite.twoThirdsJump' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.ReversibleReciprocalTransportFinite.sharpTripleJump : 2 * (1 - 2 / 3) = 2 / 3
+'Bgs.ReversibleReciprocalTransportFinite.sharpTripleJump' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Bgs.ReversibleReciprocalTransportFinite.sharpTripleJump._native.native_decide.ax_1_1]

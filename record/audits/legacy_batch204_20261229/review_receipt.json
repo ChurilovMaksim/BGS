@@ -1,0 +1,30 @@
+{
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "date": "2026-12-29",
+  "scope": "Reference one-bit calibration and actual low-clock peak curvature balance, finite Clark volume. Not native microscopic evaluation.",
+  "claims": [
+    {
+      "id": "BGS-TRACE-2093",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch204_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch204_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "lean_constituent": null,
+      "lean_status": "Existing finite links recorded; no complete analytic formalization.",
+      "scope": "Reference sine-process color intersections become computable with the stated cutoff and resolution errors. This is not a native convergence theorem, an independent color law, or a full point process identification."
+    },
+    {
+      "id": "BGS-TRACE-2094",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch204_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch204_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "lean_constituent": null,
+      "lean_status": "Existing finite links recorded; no complete analytic formalization.",
+      "scope": "The native curvature result uses the proved logarithmic trace prefix and applies to macroscopic blocks at that resolution; the ordinary two-boundary volume is a separate finite inverse result. Neither implies microscopic universality."
+    }
+  ]
+}

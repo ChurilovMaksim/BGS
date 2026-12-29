@@ -1,8 +1,8 @@
 # Constant quantum gap for adjacent-offset observers and quadratic-logarithmic exact closed pulses
 
-**Registry:** BGS-TRACE-2056. Scoped mathematical and finite verification; integrated exact-head checks remain required.
+**Registry:** BGS-TRACE-2056. The analytic proof and finite constituent verification are distinct.
 
-**TRACE-2056 candidate.** The logarithmic deficit in the four-observer fixed-alphabet gap of [TRACE-2043](native_fixed_alphabet_adjacent_offset_quantum_gap.md) can be replaced by a dimension-independent positive constant in every fixed balanced degree. The extra actual adjacent-offset observation is still present. The improvement uses the mixed-state sublinear-chord angular calculus of the TRACE-2049 technical companion; crucially a reduced density need not be diagonal in the primitive Weyl basis. Combined with [TRACE-2046](native_adjacent_binary_polylog_closed_mark_design.md), it gives superpolynomial fixed-degree balanced moment comparison on a genuine exactly closed native pulse of length \(C(\log N)^2\), with one binary adjacent mark and arbitrarily slowly diverging residual alphabet (or a sufficiently large fixed alphabet for each prescribed degree).
+**Scope.** The logarithmic deficit in the four-observer fixed-alphabet gap of [TRACE-2043](native_fixed_alphabet_adjacent_offset_quantum_gap.md) can be replaced by a dimension-independent positive constant in every fixed balanced degree. The extra actual adjacent-offset observation is still present. The improvement uses the mixed-state sublinear-chord angular calculus of the TRACE-2049 technical companion; crucially a reduced density need not be diagonal in the primitive Weyl basis. Combined with [TRACE-2046](native_adjacent_binary_polylog_closed_mark_design.md), it gives superpolynomial fixed-degree balanced moment comparison on a genuine exactly closed native pulse of length \(C(\log N)^2\), with one binary adjacent mark and arbitrarily slowly diverging residual alphabet (or a sufficiently large fixed alphabet for each prescribed degree).
 
 ## 1. The constant augmented gap
 

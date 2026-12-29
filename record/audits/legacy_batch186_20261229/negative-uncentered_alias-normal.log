@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle59/negative.py", line 28, in <module>
+    demand(2*abs(w+N*k)>=N*abs(k))
+  File "/workspace/shared/bgs-editor-fm-cycle59/negative.py", line 6, in demand
+    if not v:raise ArithmeticError('adverse mutant rejected: '+sys.argv[1])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: adverse mutant rejected: uncentered_alias

@@ -1,7 +1,7 @@
 {
   "schema": "bgs-manuscript-artifact-history-v1",
   "scope": "Historical exact PDF byte parts. Each immutable Git commit is reachable from the verified published editorial branch baseline. Historical source and artifact bytes remain in Git. Only redundant old active-tree copies may be removed; current snapshot remains separate. These are typesetting receipts, not proof certifications.",
-  "verified_public_branch_baseline": "a1a7604cb34291bbe0990b930e72b99a16790234",
+  "verified_public_branch_baseline": "590575ecdeb52aafad86fd4716ac4d6e09195197",
   "snapshots": [
     {
       "label": "Reconciled historical audit",
@@ -26,7 +26,7 @@
       "verified_against_active_bytes": true
     },
     {
-      "label": "Editorial cycles 1–2",
+      "label": "Editorial cycles 1\u20132",
       "commit": "8a21a97c7353f1ec744088d571591d27605222c2",
       "tree": "b072b7441784c8262bc2859b36fedb8374f716fe",
       "snapshot_receipt_sha256": "21c25bff5e062ce05568c1678156db778fecdb28311b3909695d204cca9154c6",
@@ -48,7 +48,7 @@
       "verified_against_active_bytes": true
     },
     {
-      "label": "Editorial cycles 3–4",
+      "label": "Editorial cycles 3\u20134",
       "commit": "90fd6b29541e96263a832bd3c41a822509d7989d",
       "tree": "9fbc8c5c788706ef9515c557969a077f4b72e730",
       "snapshot_receipt_sha256": "53a7cf07f8e14efbc369962bff9f642db5c8d5ff9b63bf6ed87ab79d48920f19",
@@ -970,6 +970,32 @@
           "path": "manuscript/artifacts/20261229_editorial_cycle52_synced/BGS_unified.pdf.part03",
           "bytes": 6936977,
           "sha256": "b924889b6ca0e620b8d7b8e009dbf89eea98aa7743c5b7e70f62fb7c6908013a"
+        }
+      ]
+    },
+    {
+      "label": "2026-12-29 editorial cycle53 (4395-page exact snapshot)",
+      "commit": "590575ecdeb52aafad86fd4716ac4d6e09195197",
+      "tree": "a8c803c99383d291a0eee37b6b24dbe02704f8cc",
+      "snapshot_receipt_sha256": "46b908385263aa5929f06dc728cac486c746c2b48863fb1a2e3b81d791a30e70",
+      "page_count": 4395,
+      "pdf_bytes": 25940563,
+      "pdf_sha256": "1d4a584f3b76853f701cceaac40f760b05fbb75f4441971d5d25e7ca75601dff",
+      "parts": [
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle53/BGS_unified.pdf.part01",
+          "bytes": 9500000,
+          "sha256": "12da8933bd9c68c50189fa8af429c484ce6b6cdc320fc027fd90f5d49ab3081c"
+        },
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle53/BGS_unified.pdf.part02",
+          "bytes": 9500000,
+          "sha256": "b51c8a6c38a99ef0679951ecb5a454d334a31153d0bddb990cbbe37fbb08cacb"
+        },
+        {
+          "path": "manuscript/artifacts/20261229_editorial_cycle53/BGS_unified.pdf.part03",
+          "bytes": 6940563,
+          "sha256": "d18c0ed5cd27052ee8c2e93102043225bdb2f7cb872f5294884047105c035c09"
         }
       ]
     }

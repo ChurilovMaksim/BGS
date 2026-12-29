@@ -1,0 +1,19 @@
+--- a/mathematics/fixed-map/native_imprimitive_force_profile_complete_deletion.md
++++ b/mathematics/fixed-map/native_imprimitive_force_profile_complete_deletion.md
+@@ -1,7 +1,7 @@
+ # Complete signed deletion of imprimitive clean liftable physical force profiles
+ 
+-**Registry:** BGS-TRACE-2066. Scoped mathematical and finite verification; integrated exact-head checks remain required.
++**Registry:** BGS-TRACE-2066. The analytic proof and finite constituent verification are distinct.
+ 
+-**TRACE-2066 candidate (synthesis of TRACE-2063 and TRACE-2064).** Keep the literal odd-dimensional native $U_N=e^{iN10^{-80}A_N}M_N$, the exact single-body signed offset correlations $C_m(d)$ from TRACE-2057 (12)--(15), the complete cyclic physical force map $L=6I-S-S^{-1}$ and $B_m(r)=\sum_{d:Ld=r} C_m(d)$ from TRACE-2064, with $S$ the cyclic time shift on $G=(\mathbb Z/N)^m$. The whole signed pair trace is the exact sum of $B_m(r)$ over G. Fix any proportional clock band $0<a\le m/N\le b<\infty$. Let $\mathcal R_m^0$ be the all-sites-clean force profiles at the literal threshold $\delta=10^{-75}$, and $\mathcal R_m\subset\mathcal R_m^0$ the liftable ones (zero deck obstruction of TRACE-484/485), as in TRACE-2064 §4. Empty force fibres have zero score. A force profile has minimal cyclic period $\operatorname{per}(r)\mid m$.
++**Scope (synthesis of TRACE-2063 and TRACE-2064).** Keep the literal odd-dimensional native $U_N=e^{iN10^{-80}A_N}M_N$, the exact single-body signed offset correlations $C_m(d)$ from TRACE-2057 (12)--(15), the complete cyclic physical force map $L=6I-S-S^{-1}$ and $B_m(r)=\sum_{d:Ld=r} C_m(d)$ from TRACE-2064, with $S$ the cyclic time shift on $G=(\mathbb Z/N)^m$. The whole signed pair trace is the exact sum of $B_m(r)$ over G. Fix any proportional clock band $0<a\le m/N\le b<\infty$. Let $\mathcal R_m^0$ be the all-sites-clean force profiles at the literal threshold $\delta=10^{-75}$, and $\mathcal R_m\subset\mathcal R_m^0$ the liftable ones (zero deck obstruction of TRACE-484/485), as in TRACE-2064 §4. Empty force fibres have zero score. A force profile has minimal cyclic period $\operatorname{per}(r)\mid m$.
+ 
+ There is $c>0$ such that, uniformly on this band and for **every** proper divisor $p\mid m$, $p<m$,
+@@ -68,5 +68,5 @@
+  E_{N,m}=N^2m e^{-2.39N}(1+2e^{-\delta N/50})^{m-1}.               \tag{8}
+ $$
+-Its extra character is exactly the same unitary difference-only site test; the deck-nonzero condition forces a raw wrap in the local insertion resummation, and no coefficient weight changes under the character. It too is $O(e^{-c_3m})$ uniformly on the fixed band. This force-profile result does not rely on multiplying the number of separate classical shadow centres by E, nor on an individual-centre absolute estimate.
++Its extra character is exactly the same unitary difference-only site test; the deck-nonzero condition forces a raw wrap in the local insertion resummation, and no coefficient weight changes under the character. The all-clock profile estimate TRACE-485 (1) is used, not its individual-shadow absolute-sum estimate limited to $m\le2.7N$. It too is $O(e^{-c_3m})$ uniformly on the fixed band. This force-profile result does not rely on multiplying the number of separate classical shadow centres by E, nor on an individual-centre absolute estimate.
+ 
+ ## 3. Exact subgroup masks, divisor inversion, and full native residual

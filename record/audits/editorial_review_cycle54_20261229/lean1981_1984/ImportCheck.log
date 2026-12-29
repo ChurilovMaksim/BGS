@@ -1,0 +1,90 @@
+Bgs.CosetPlateauTransportConstituents.high_gauge_recurrence.{u_1} {A : Type u_1} [AddCommGroup A] (C : A →+ A)
+  (a c v : A) (b u h : ℤ) : C (a + h • c) + (b + h * u) • v = C a + b • v + h • (C c + u • v)
+'Bgs.CosetPlateauTransportConstituents.high_gauge_recurrence' depends on axioms: [propext]
+Bgs.CosetPlateauTransportConstituents.high_modular_division (h K x y : ℤ) (hh : h ≠ 0) : h * K ∣ h * (x - y) ↔ K ∣ x - y
+'Bgs.CosetPlateauTransportConstituents.high_modular_division' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CosetPlateauTransportConstituents.arithmetic_interval_span (h L x y : ℕ) (hh : 0 < h) (_hxy : x ≤ y)
+  (hspan : h * y - h * x < L) : y - x ≤ L / h
+'Bgs.CosetPlateauTransportConstituents.arithmetic_interval_span' depends on axioms: [propext]
+Bgs.CosetPlateauTransportConstituents.rectangular_sample_count.{u_2, u_3} {I : Type u_2} {J : Type u_3} [Fintype I]
+  [Fintype J] (S : Finset I) (T : Finset J) : (S ×ˢ T).card = S.card * T.card
+'Bgs.CosetPlateauTransportConstituents.rectangular_sample_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CosetPlateauTransportConstituents.coset_chain_expansion.{u_1, u_2} {I : Type u_1} [Fintype I] {R : Type u_2}
+  [CommRing R] (p : Equiv.Perm I) (y z : I → R) (h : R) :
+  (Bgs.CosetPlateauTransportConstituents.chainQuadratic p fun i => y i + h * z i) =
+    Bgs.CosetPlateauTransportConstituents.chainQuadratic p y +
+        h * ∑ i, (y ((Equiv.symm p) i) + y (p i) - 6 * y i) * z i +
+      h ^ 2 * Bgs.CosetPlateauTransportConstituents.chainQuadratic p z
+'Bgs.CosetPlateauTransportConstituents.coset_chain_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CosetPlateauTransportConstituents.coset_polynomial_support.{u_1} {I : Type u_1} [Fintype I] (a z : I → ℤ)
+  (g h Q : ℤ) (hg : g ∣ h) (ha : ∀ (i : I), g ∣ a i) : g ∣ ∑ i, a i * z i + h * Q
+'Bgs.CosetPlateauTransportConstituents.coset_polynomial_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CosetPlateauTransportConstituents.independent_linear_harmonic.{u_1, u_3} {I : Type u_1} [Fintype I] [DecidableEq I]
+  {X : Type u_3} [Fintype X] (f : I → X → ℂ) : ∑ x, ∏ i, f i (x i) = ∏ i, ∑ x, f i x
+'Bgs.CosetPlateauTransportConstituents.independent_linear_harmonic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CosetPlateauTransportConstituents.independent_harmonic_zero.{u_1} {I : Type u_1} [Fintype I] (f : I → ℂ) (i : I)
+  (h : f i = 0) : ∏ j, f j = 0
+'Bgs.CosetPlateauTransportConstituents.independent_harmonic_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CosetPlateauTransportConstituents.unit_phase_defect (z : ℂ) (h : ‖z‖ = 1) : ‖z - 1‖ ^ 2 = 2 * (1 - z.re)
+'Bgs.CosetPlateauTransportConstituents.unit_phase_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CosetPlateauTransportConstituents.weighted_phase_defect.{u_1} {I : Type u_1} [Fintype I] (w : I → ℝ) (z : I → ℂ)
+  (h : ∀ (i : I), ‖z i‖ = 1) : ∑ i, w i * ‖z i - 1‖ ^ 2 = 2 * (∑ i, w i - ∑ i, w i * (z i).re)
+'Bgs.CosetPlateauTransportConstituents.weighted_phase_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CosetPlateauTransportConstituents.plateau_single_defect (η χ : ℂ) (hη : ‖η‖ = 1) :
+  ‖χ - 1‖ ^ 2 ≤ 2 * (‖η * χ - 1‖ ^ 2 + ‖η - 1‖ ^ 2)
+'Bgs.CosetPlateauTransportConstituents.plateau_single_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CosetPlateauTransportConstituents.unit_product_defect (zs : List ℂ) (h : ∀ z ∈ zs, ‖z‖ = 1) :
+  ‖zs.prod - 1‖ ≤ (List.map (fun z => ‖z - 1‖) zs).sum
+'Bgs.CosetPlateauTransportConstituents.unit_product_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CosetPlateauTransportConstituents.universal_inner_dual.{u_2} {J : Type u_2} [Fintype J] [DecidableEq J]
+  (F : (J → Bool) → ℂ) (h : ∀ (x : J → Bool), F x = 1) : ∑ x, F x * ∏ _j, 1 / 2 = 1
+'Bgs.CosetPlateauTransportConstituents.universal_inner_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CosetPlateauTransportConstituents.correlated_universal_dual_eval.{u_2} {J : Type u_2} [Fintype J] [DecidableEq J]
+  (F : (J → Option Bool) → ℂ) (t : ℂ) (hIn : ∀ (x : J → Option Bool), (∀ (j : J), x j ≠ none) → F x = 1)
+  (hOut : ∀ (x : J → Option Bool), (∃ j, x j = none) → F x = 0) : (∑ x, F x * ∏ j, if x j = none then -t else 1 / 2) = 1
+'Bgs.CosetPlateauTransportConstituents.correlated_universal_dual_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CosetPlateauTransportConstituents.weighted_plateau_step.{u_1} {I : Type u_1} [Fintype I] (w : I → ℝ) (η χ : I → ℂ)
+  (hw : ∀ (i : I), 0 ≤ w i) (hη : ∀ (i : I), ‖η i‖ = 1) (hχ : ∀ (i : I), ‖χ i‖ = 1) (hz : ∑ i, w i * (η i).re = 1)
+  (hv : ∑ i, w i * (η i * χ i).re = 1) : ∑ i, w i * ‖χ i - 1‖ ^ 2 ≤ 8 * (∑ i, w i - 1)
+'Bgs.CosetPlateauTransportConstituents.weighted_plateau_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CosetPlateauTransportConstituents.weighted_fourier_recovery.{u_1} {I : Type u_1} [Fintype I] (w : I → ℝ) (z : I → ℂ)
+  (hw : ∀ (i : I), 0 ≤ w i) : ‖∑ i, ↑(w i) * z i‖ ^ 2 ≤ (∑ i, w i) * ∑ i, w i * ‖z i‖ ^ 2
+'Bgs.CosetPlateauTransportConstituents.weighted_fourier_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CosetPlateauTransportConstituents.finite_unit_product_defect.{u_2} {J : Type u_2} (S : Finset J) (z : J → ℂ)
+  (h : ∀ j ∈ S, ‖z j‖ = 1) : ‖∏ j ∈ S, z j - 1‖ ≤ ∑ j ∈ S, ‖z j - 1‖
+'Bgs.CosetPlateauTransportConstituents.finite_unit_product_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.CosetPlateauTransportConstituents.finite_wiener_plateau.{u_1, u_2} {I : Type u_1} [Fintype I] {J : Type u_2}
+  [Fintype J] (w : I → ℝ) (η : I → ℂ) (χ : I → J → ℂ) (hw : ∀ (i : I), 0 ≤ w i) (hη : ∀ (i : I), ‖η i‖ = 1)
+  (hχ : ∀ (i : I) (j : J), ‖χ i j‖ = 1) (hz : ∑ i, w i * (η i).re = 1)
+  (hv : ∀ (j : J), ∑ i, w i * (η i * χ i j).re = 1) :
+  ‖∑ i, ↑(w i) * η i * (∏ j, χ i j - 1)‖ ^ 2 ≤ (8 * ↑(Fintype.card J) ^ 2 * ∑ i, w i) * (∑ i, w i - 1)
+'Bgs.CosetPlateauTransportConstituents.finite_wiener_plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CosetPlateauTransportConstituents.correlated_dual_bound.{u_1, u_2} {I : Type u_1} [Fintype I] {J : Type u_2}
+  [Fintype J] (a : I → ℂ) (L : I → J → ℂ) (q : ℝ) (_hq : 0 ≤ q) (h : ∀ (i : I) (j : J), ‖L i j‖ ≤ q) :
+  ‖∑ i, a i * ∏ j, L i j‖ ≤ (∑ i, ‖a i‖) * q ^ Fintype.card J
+'Bgs.CosetPlateauTransportConstituents.correlated_dual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CosetPlateauTransportConstituents.mixed_monomial_bound (B G : ℝ) (k j : ℕ) (hB : 0 ≤ B) (hG : 0 ≤ G) (hj : 1 ≤ j)
+  (hjk : j ≤ k) : B ^ j * G ^ (k - j) ≤ B * G ^ (k - 1) + B ^ k
+'Bgs.CosetPlateauTransportConstituents.mixed_monomial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CosetPlateauTransportConstituents.cluster_linear_change (k blocks : ℕ) (N ε : ℝ) (hk : 0 < k) (hN : N ≠ 0)
+  (h : N = ↑blocks * ↑k) :
+  ↑blocks * ↑k.factorial * (1 / 2 - ε) / N - ↑blocks * ↑k.factorial * (1 / 2) / N = -↑(k - 1).factorial * ε
+'Bgs.CosetPlateauTransportConstituents.cluster_linear_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CosetPlateauTransportConstituents.tent_two_neighbor_sum (h t : ℝ) (ht : 0 ≤ t) (hth : t ≤ h) :
+  max (h - |t|) 0 + max (h - |h - t|) 0 = h
+'Bgs.CosetPlateauTransportConstituents.tent_two_neighbor_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0

@@ -1,0 +1,26 @@
+import Bgs.IntrinsicPeakCurvatureFinite
+import Bgs.OneBitSecularSlopeFinite
+#check Bgs.IntrinsicPeakCurvatureFinite.weakHilbertQuarter
+#print axioms Bgs.IntrinsicPeakCurvatureFinite.weakHilbertQuarter
+#check Bgs.IntrinsicPeakCurvatureFinite.reciprocalFields
+#print axioms Bgs.IntrinsicPeakCurvatureFinite.reciprocalFields
+#check Bgs.IntrinsicPeakCurvatureFinite.inverseDerivativeMark
+#print axioms Bgs.IntrinsicPeakCurvatureFinite.inverseDerivativeMark
+#check Bgs.IntrinsicPeakCurvatureFinite.twoNeighborDeficit
+#print axioms Bgs.IntrinsicPeakCurvatureFinite.twoNeighborDeficit
+#check Bgs.IntrinsicPeakCurvatureFinite.twoNeighborCap
+#print axioms Bgs.IntrinsicPeakCurvatureFinite.twoNeighborCap
+#check Bgs.IntrinsicPeakCurvatureFinite.massSumAppend
+#print axioms Bgs.IntrinsicPeakCurvatureFinite.massSumAppend
+#check Bgs.IntrinsicPeakCurvatureFinite.massSumRepeated
+#print axioms Bgs.IntrinsicPeakCurvatureFinite.massSumRepeated
+#check Bgs.OneBitSecularSlopeFinite.thresholdSign
+#print axioms Bgs.OneBitSecularSlopeFinite.thresholdSign
+#check Bgs.OneBitSecularSlopeFinite.upperCross
+#print axioms Bgs.OneBitSecularSlopeFinite.upperCross
+#check Bgs.OneBitSecularSlopeFinite.stripInverse
+#print axioms Bgs.OneBitSecularSlopeFinite.stripInverse
+#check Bgs.OneBitSecularSlopeFinite.polynomField
+#print axioms Bgs.OneBitSecularSlopeFinite.polynomField
+#check Bgs.OneBitSecularSlopeFinite.sumLower
+#print axioms Bgs.OneBitSecularSlopeFinite.sumLower

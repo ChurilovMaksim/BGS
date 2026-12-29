@@ -1,0 +1,24 @@
+import NativeBoundedCardinalityMacroFinite
+import NativeOneAxisGapCalendarFinite
+#check Bgs.NativeBoundedCardinalityMacroFinite.sumConst
+#print axioms Bgs.NativeBoundedCardinalityMacroFinite.sumConst
+#check Bgs.NativeBoundedCardinalityMacroFinite.diffListLength
+#print axioms Bgs.NativeBoundedCardinalityMacroFinite.diffListLength
+#check Bgs.NativeBoundedCardinalityMacroFinite.cancelBase
+#print axioms Bgs.NativeBoundedCardinalityMacroFinite.cancelBase
+#check Bgs.NativeBoundedCardinalityMacroFinite.differenceBound
+#print axioms Bgs.NativeBoundedCardinalityMacroFinite.differenceBound
+#check Bgs.NativeBoundedCardinalityMacroFinite.powerBox
+#print axioms Bgs.NativeBoundedCardinalityMacroFinite.powerBox
+#check Bgs.NativeOneAxisGapCalendarFinite.horizontal_anchor_det
+#print axioms Bgs.NativeOneAxisGapCalendarFinite.horizontal_anchor_det
+#check Bgs.NativeOneAxisGapCalendarFinite.vertical_anchor_det
+#print axioms Bgs.NativeOneAxisGapCalendarFinite.vertical_anchor_det
+#check Bgs.NativeOneAxisGapCalendarFinite.straighten
+#print axioms Bgs.NativeOneAxisGapCalendarFinite.straighten
+#check Bgs.NativeOneAxisGapCalendarFinite.twice_injective
+#print axioms Bgs.NativeOneAxisGapCalendarFinite.twice_injective
+#check Bgs.NativeOneAxisGapCalendarFinite.four_injective
+#print axioms Bgs.NativeOneAxisGapCalendarFinite.four_injective
+#check Bgs.NativeOneAxisGapCalendarFinite.final_scalar_pair
+#print axioms Bgs.NativeOneAxisGapCalendarFinite.final_scalar_pair

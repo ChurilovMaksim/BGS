@@ -1,0 +1,27 @@
+diff --git a/mathematics/fixed-map/sharp_linear_factorial_and_canonical_transport_rates.md b/mathematics/fixed-map/sharp_linear_factorial_and_canonical_transport_rates.md
+index e26f02908..8a94a9a40 100644
+--- a/mathematics/fixed-map/sharp_linear_factorial_and_canonical_transport_rates.md
++++ b/mathematics/fixed-map/sharp_linear_factorial_and_canonical_transport_rates.md
+@@ -10,7 +10,7 @@
+     s>1,\quad p\ge (2s-1)/(s-1),\quad\sum c_j^p\le C_p N,
+        \qquad\text{or }s=1\text{ with uniform source bin cap},               \tag{1}
+ \]
+-with a cap also admissible for every s>1. Here the clock weight w is the literal compact canonical test, or a fixed bounded weight compactly supported in (0,∞) whose distributional second derivatives of w and xw are finite measures. The threshold is sharp for the literal w: in every failing finite-p regime e→0 and bounded source p moment do not imply canonical stability. The linear rate is optimal for the literal w even for uniformly bounded, simple source spectra. In particular at s=2 the source cubic theorem's earlier O(√e+e) bound sharpens to O(e).
++with a cap also admissible for every s>1. Here the clock weight w is the literal compact canonical test, or a fixed continuous weight compactly supported in (0,∞), sampled pointwise in its continuous representative, whose distributional second derivatives of w and xw are finite measures. The threshold is sharp for the literal w: in every failing finite-p regime e→0 and bounded source p moment do not imply canonical stability. The linear rate is optimal for the literal w even for uniformly bounded, simple source spectra. In particular at s=2 the source cubic theorem's earlier O(√e+e) bound sharpens to O(e).
+ None of these general thresholds establishes source crowding or transport estimates for the actual fixed-coupling native spectrum.
+ 
+ ## 1. Sharp linear rate for the local factorial hierarchy
+@@ -50,6 +50,13 @@ No uniform dependence on growing k or growing test supports/frequencies is asser
+ 
+ ## 2. Global canonical pair trace kernel under general L^s transport
+ 
++Here and below, samples of each weight are taken from its continuous representative. For $g=w$ or $g(x)=xw(x)$, write $\mu_g=D^2g$ for its finite distributional second-derivative measure and $h=N^{-1}$. For the continuous representative,
++\[
++g((m+1)h)-2g(mh)+g((m-1)h)
++=\int_{\mathbb R}(h-|mh-t|)_+\,d\mu_g(t).
++\]
++Since $\sum_{m\in\mathbb Z}(h-|mh-t|)_+=h$ pointwise, the sum of the absolute sampled second differences is at most $h\|\mu_g\|_{\rm TV}$. This justifies the summation by parts; distributional regularity alone does not constrain arbitrary changes of point values on the sampling grid.
++
+ For the circle angles θ_i=2πx_i/N and actual unfolded displacements δ_i (x_i' = x_i+δ_i modulo N), the exact weighted pair scalar, including diagonal terms, is
+ \[
+  V_N(x)=N^{-2}\sum_{i,j}F_N(\theta_i-\theta_j),\qquad

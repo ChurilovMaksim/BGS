@@ -1,0 +1,10 @@
+# Finite constituent extension TRACE1977–1980
+
+23 named finite declarations; pinned fresh module/import, ordinary axioms and exact independent checks. FM51 sealed source amendments reconstructed as pending targets; V0 continuity first hypothesis hunk included in provenance, ensuring continuous pointwise representative explicitly. The second V0 supplemental proof hunk contains malformed TeX/Markdown commands and is not reproduced; the scientific identity it intends is the second difference equal to convolution with the tent kernel against the distributional second derivative, whose shifted tents sum to h. The parent may integrate corrected mathematical rendering separately. The underlying fixed canonical w and xw actually satisfy continuity in Lean; no arbitrary a.e. sampled representative is used. Exact hostile grid-point tests show why that hypothesis matters.
+
+- TRACE1977: literal continuous w and xw, endpoints/support, finite second difference multiplier, source row cubic conservation, incoming energy S≤E³ (corrected optimization branch), bad occupancy Cauchy. No analytic distributional derivative bound, native spectral transport, full canonical stability or fixed pin.
+- TRACE1978: centered finite energy, covariance expansion, variance cap and positive spectral cutoff count. The centered compression is not asserted to be a projection; no native mesoscopic arc estimate or moving-commutant transport proven.
+- TRACE1979: exact modular Euclidean coset enumeration incl high-residue fibre cardinality h, subgroup power, transpose annihilator under surjectivity over arbitrary commutative rings. No high-carrier semiclassical or polynomial-index gap proved.
+- TRACE1980: exact ordered distinct-label pair and arbitrary-order factorial count, bad-label tuple union, threshold denominator comparison. No full transport hierarchy including continuous origin integrals or sharpness limit is formally certified.
+
+No main edits, no native asymptotic promotion. Exact controls support but do not replace proofs.

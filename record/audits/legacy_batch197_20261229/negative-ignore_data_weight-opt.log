@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-fm-cycle62/negative.py", line 31, in <module>
+    ck(sum((a-b)**2/a for a,b in zip(p,q))==sum((a-b)**2/b for a,b in zip(p,q)))
+  File "/workspace/shared/bgs-editor-fm-cycle62/negative.py", line 5, in ck
+    if not v:raise ArithmeticError('adverse mutant rejected: '+sys.argv[1])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: adverse mutant rejected: ignore_data_weight

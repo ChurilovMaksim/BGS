@@ -1,0 +1,221 @@
+{
+  "CUE_finite_sanity_not_a_proof": [
+    {
+      "N": 3,
+      "mean_squared_terminal": 0.499172094275619,
+      "samples": 400
+    },
+    {
+      "N": 5,
+      "mean_squared_terminal": 0.5017578368115649,
+      "samples": 400
+    },
+    {
+      "N": 7,
+      "mean_squared_terminal": 0.501589627693004,
+      "samples": 400
+    }
+  ],
+  "clock_uniform_exceptions": 4,
+  "clustered_support_bounded_entropy": [
+    {
+      "H": 0.6931471805599606,
+      "N": 31,
+      "top2_mass": 0.9999999999999998
+    },
+    {
+      "H": 0.6931471805604358,
+      "N": 101,
+      "top2_mass": 0.9999999999999865
+    },
+    {
+      "H": 0.6931471805720103,
+      "N": 301,
+      "top2_mass": 0.9999999999996525
+    }
+  ],
+  "entropy_analytic_inequality_checks": [
+    {
+      "H": 4.605170185988091,
+      "N": 100,
+      "case": "uniform",
+      "entropy_barycenter_abs": 2.6901209123841548e-17,
+      "normal_barycenter_abs": 3.010736613659646e-17
+    },
+    {
+      "H": 2.99070710562724,
+      "N": 100,
+      "case": "half-heavy",
+      "entropy_barycenter_abs": 0.10695302469813249,
+      "normal_barycenter_abs": 0.49494949494949486
+    },
+    {
+      "H": 3.6807777450583643,
+      "N": 100,
+      "case": "harmonic",
+      "entropy_barycenter_abs": 0.42679270270427416,
+      "normal_barycenter_abs": 0.5937072859853895
+    },
+    {
+      "H": 1.9894002570952698,
+      "N": 100,
+      "case": "skew-heavy",
+      "entropy_barycenter_abs": 0.11666805203503003,
+      "normal_barycenter_abs": 0.6969696969696968
+    },
+    {
+      "H": 7.6009024595420875,
+      "N": 2000,
+      "case": "uniform",
+      "entropy_barycenter_abs": 3.347717223547839e-17,
+      "normal_barycenter_abs": 1.4393708097848575e-17
+    },
+    {
+      "H": 4.49334834781015,
+      "N": 2000,
+      "case": "half-heavy",
+      "entropy_barycenter_abs": 0.07666869759982108,
+      "normal_barycenter_abs": 0.4997498749374685
+    },
+    {
+      "H": 5.624927011617109,
+      "N": 2000,
+      "case": "harmonic",
+      "entropy_barycenter_abs": 0.582481498236158,
+      "normal_barycenter_abs": 0.7229939408547298
+    },
+    {
+      "H": 2.8909850024050128,
+      "N": 2000,
+      "case": "skew-heavy",
+      "entropy_barycenter_abs": 0.0859053726052609,
+      "normal_barycenter_abs": 0.6998499249624816
+    },
+    {
+      "H": 9.903487552536118,
+      "N": 20000,
+      "case": "uniform",
+      "entropy_barycenter_abs": 1.5884375623857418e-17,
+      "normal_barycenter_abs": 2.7372601043944886e-17
+    },
+    {
+      "H": 5.644865956202967,
+      "N": 20000,
+      "case": "half-heavy",
+      "entropy_barycenter_abs": 0.06134931548458393,
+      "normal_barycenter_abs": 0.4999749987499372
+    },
+    {
+      "H": 7.021633801303029,
+      "N": 20000,
+      "case": "harmonic",
+      "entropy_barycenter_abs": 0.6549598801169269,
+      "normal_barycenter_abs": 0.7792506821041135
+    },
+    {
+      "H": 3.5818955674407262,
+      "N": 20000,
+      "case": "skew-heavy",
+      "entropy_barycenter_abs": 0.06965748625917552,
+      "normal_barycenter_abs": 0.6999849992499628
+    }
+  ],
+  "entropy_finite_monte_carlo_diagnostics": [
+    {
+      "N": 100,
+      "case": "uniform",
+      "median_barycenter_error": 0.29494575323015954,
+      "median_sum_over_H": 1.1763962321883683,
+      "tail_hits_of_64": 12
+    },
+    {
+      "N": 100,
+      "case": "half-heavy",
+      "median_barycenter_error": 0.3525418587115394,
+      "median_sum_over_H": 1.4465266488974207,
+      "tail_hits_of_64": 19
+    },
+    {
+      "N": 100,
+      "case": "harmonic",
+      "median_barycenter_error": 0.2914435117229267,
+      "median_sum_over_H": 1.2986941204141054,
+      "tail_hits_of_64": 16
+    },
+    {
+      "N": 100,
+      "case": "skew-heavy",
+      "median_barycenter_error": 0.357641624330747,
+      "median_sum_over_H": 1.4782899250842538,
+      "tail_hits_of_64": 25
+    },
+    {
+      "N": 2000,
+      "case": "uniform",
+      "median_barycenter_error": 0.1983873171809073,
+      "median_sum_over_H": 1.1994260977291522,
+      "tail_hits_of_64": 9
+    },
+    {
+      "N": 2000,
+      "case": "half-heavy",
+      "median_barycenter_error": 0.28955532707644693,
+      "median_sum_over_H": 1.4190623984263877,
+      "tail_hits_of_64": 20
+    },
+    {
+      "N": 2000,
+      "case": "harmonic",
+      "median_barycenter_error": 0.15989172139761137,
+      "median_sum_over_H": 1.2715546982624424,
+      "tail_hits_of_64": 14
+    },
+    {
+      "N": 2000,
+      "case": "skew-heavy",
+      "median_barycenter_error": 0.3948221733648023,
+      "median_sum_over_H": 1.7937915067665853,
+      "tail_hits_of_64": 25
+    },
+    {
+      "N": 20000,
+      "case": "uniform",
+      "median_barycenter_error": 0.13400557784567468,
+      "median_sum_over_H": 0.9999747857310457,
+      "tail_hits_of_64": 1
+    },
+    {
+      "N": 20000,
+      "case": "half-heavy",
+      "median_barycenter_error": 0.21006310260235345,
+      "median_sum_over_H": 1.2082380005259894,
+      "tail_hits_of_64": 16
+    },
+    {
+      "N": 20000,
+      "case": "harmonic",
+      "median_barycenter_error": 0.1581457729035207,
+      "median_sum_over_H": 1.2920449350445775,
+      "tail_hits_of_64": 8
+    },
+    {
+      "N": 20000,
+      "case": "skew-heavy",
+      "median_barycenter_error": 0.34137767763957944,
+      "median_sum_over_H": 1.4317283106274081,
+      "tail_hits_of_64": 16
+    }
+  ],
+  "max_complex_formula_error": 8.796021741098618e-15,
+  "max_norm_ratio_error": 2.233768725545815e-13,
+  "max_threshold_residual": 5.9060285507847436e-15,
+  "nonregular_interlaced_positive_exceptions": 4,
+  "rotation_covariance_checks": 420,
+  "status": "PASS",
+  "strictly_positive_lower_prefix_ambiguities": 108,
+  "successful_rotation_candidates": 372,
+  "terminal_formula_checks": 420,
+  "trig_union_rank_checks": 45,
+  "upper_threshold_full_polynomial_candidate_checks": 108
+}
+code:0

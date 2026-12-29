@@ -1,0 +1,98 @@
+Bgs.PairedCyclotomicClusterConstituents.pair_weyl_phase.{u_1} {R : Type u_1} [CommRing R] (c d a b a' b' : R) :
+  b * (2 * c + a) + b' * (2 * (c + d) - a') = (b + b') * (2 * c + a) + b' * (2 * d - a - a')
+'Bgs.PairedCyclotomicClusterConstituents.pair_weyl_phase' depends on axioms: [propext, Quot.sound]
+Bgs.PairedCyclotomicClusterConstituents.pair_weyl_position.{u_1} {R : Type u_1} [CommRing R] (c d a a' : R) :
+  (Bgs.PairedCyclotomicClusterConstituents.pairPositionEquiv R) (c + a, c + d - a') = (c + a, d - a - a')
+'Bgs.PairedCyclotomicClusterConstituents.pair_weyl_position' depends on axioms: [propext, Quot.sound]
+Bgs.PairedCyclotomicClusterConstituents.center_relative_phase.{u_1} {R : Type u_1} [CommRing R]
+  (cp cq dp dq np nq jp jq : R) :
+  (np - jp) * (cp - dp) + (nq - jq) * cq + jp * -dp + jq * (cq + dq) = (np - jp) * cp + nq * cq - np * dp + jq * dq
+'Bgs.PairedCyclotomicClusterConstituents.center_relative_phase' depends on axioms: [propext, Quot.sound]
+Bgs.PairedCyclotomicClusterConstituents.carrier_parallel_cancels.{u_1} {R : Type u_1} [CommRing R] (a b c d h : R) :
+  (a + h * c) * d - (b + h * d) * c = a * d - b * c
+'Bgs.PairedCyclotomicClusterConstituents.carrier_parallel_cancels' depends on axioms: [propext]
+Bgs.PairedCyclotomicClusterConstituents.paired_residual_split.{u_1} {R : Type u_1} [Ring R] (a b U V : R) :
+  a * U + b * V = a * (U + V) + (b - a) * V
+'Bgs.PairedCyclotomicClusterConstituents.paired_residual_split' depends on axioms: [propext]
+Bgs.PairedCyclotomicClusterConstituents.paired_cubic_factor.{u_2} {R : Type u_2} [CommRing R] (c d : R) :
+  (c - d) ^ 3 + d ^ 3 = c * (c ^ 2 - 3 * c * d + 3 * d ^ 2)
+'Bgs.PairedCyclotomicClusterConstituents.paired_cubic_factor' depends on axioms: [propext, Quot.sound]
+Bgs.PairedCyclotomicClusterConstituents.odd_pair_center_factor.{u_2} {R : Type u_2} [CommRing R] (c d : R) (n : ℕ) :
+  c ∣ (c - d) ^ (2 * n + 1) + d ^ (2 * n + 1)
+'Bgs.PairedCyclotomicClusterConstituents.odd_pair_center_factor' depends on axioms: [propext, Quot.sound]
+Bgs.PairedCyclotomicClusterConstituents.residual_two_weights (a b x y : ℝ) : a * x + b * y = a * (x + y) + (b - a) * y
+'Bgs.PairedCyclotomicClusterConstituents.residual_two_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.PairedCyclotomicClusterConstituents.paired_scalar_phase_cancel (a b c d : ℤ) : -a * d - b * c = -(a * d + b * c)
+'Bgs.PairedCyclotomicClusterConstituents.paired_scalar_phase_cancel' depends on axioms: [propext, Quot.sound]
+Bgs.PairedCyclotomicClusterConstituents.paired_sine_exact (c d : ℝ) :
+  Real.sin (c - d) - (c - d) + (Real.sin d - d) = Real.sin c * Real.cos d - c + Real.sin d * (1 - Real.cos c)
+'Bgs.PairedCyclotomicClusterConstituents.paired_sine_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PairedCyclotomicClusterConstituents.geometric_fixed_action.{u_1} {G : Type u_1} [AddCommGroup G] (A : G →+ G)
+  (x : G) (h : A x = x) (n : ℕ) : Bgs.PairedCyclotomicClusterConstituents.geometricAction A x n = n • x
+'Bgs.PairedCyclotomicClusterConstituents.geometric_fixed_action' depends on axioms: [propext]
+Bgs.PairedCyclotomicClusterConstituents.fixed_intersection_torsion.{u_1} {G : Type u_1} [AddCommGroup G] (A : G →+ G)
+  (x : G) (h : A x = x) (n : ℕ) : Bgs.PairedCyclotomicClusterConstituents.geometricAction A x n = 0 ↔ n • x = 0
+'Bgs.PairedCyclotomicClusterConstituents.fixed_intersection_torsion' depends on axioms: [propext]
+Bgs.PairedCyclotomicClusterConstituents.affine_fibre_card.{u_1, u_2} {G : Type u_1} [AddCommGroup G] {H : Type u_2}
+  [AddCommGroup H] [Fintype G] [DecidableEq H] (A : G →+ H) (x0 : G) :
+  Fintype.card { x // A x = A x0 } = Fintype.card { v // A v = 0 }
+'Bgs.PairedCyclotomicClusterConstituents.affine_fibre_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PairedCyclotomicClusterConstituents.power_minus_identity_range.{u_1} {G : Type u_1} [AddCommGroup G] (A : G →+ G)
+  (x : G) (n : ℕ) : ∃ q, A q - q = (⇑A)^[n] x - x
+'Bgs.PairedCyclotomicClusterConstituents.power_minus_identity_range' depends on axioms: [propext, Quot.sound]
+Bgs.PairedCyclotomicClusterConstituents.cyclic_winding_range.{u_1, u_2} {G : Type u_1} [AddCommGroup G] {I : Type u_2}
+  [Fintype I] (A : G →+ G) (w : I → G) (n : I → ℕ) : (∃ q, A q - q = ∑ i, (⇑A)^[n i] (w i)) ↔ ∃ q, A q - q = ∑ i, w i
+'Bgs.PairedCyclotomicClusterConstituents.cyclic_winding_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.PairedCyclotomicClusterConstituents.cyclic_centralizer_card.{u_1} {I : Type u_1} [Fintype I] [DecidableEq I]
+  (σ : Equiv.Perm I) (a : I) (h : ∀ (b : I), ∃ n, (σ ^ n) a = b) : Fintype.card { p // p * σ = σ * p } = Fintype.card I
+'Bgs.PairedCyclotomicClusterConstituents.cyclic_centralizer_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.PairedCyclotomicClusterConstituents.cyclic_pedestal_trace.{u_1} {I : Type u_1} [Fintype I] [DecidableEq I]
+  (σ : Equiv.Perm I) (a : I) (h : ∀ (b : I), ∃ n, (σ ^ n) a = b) :
+  (∑ p, if p * σ = σ * p then 1 else 0) = Fintype.card I
+'Bgs.PairedCyclotomicClusterConstituents.cyclic_pedestal_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.PairedCyclotomicClusterConstituents.bare_power_witness_nonzero (j : ℕ) (hj : 0 < j) :
+  41 ^ (2 * (2 * j)) ≠ 41 ^ (2 * j)
+'Bgs.PairedCyclotomicClusterConstituents.bare_power_witness_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.PairedCyclotomicClusterConstituents.joint_tower_compatibility (p m l x d : ℕ) (hml : m ≤ l) (hx : p ^ l ∣ x) :
+  p ^ m ∣ x + d ↔ p ^ m ∣ d
+'Bgs.PairedCyclotomicClusterConstituents.joint_tower_compatibility' depends on axioms: [propext]
+Bgs.PairedCyclotomicClusterConstituents.divisible_residue_count (q K : ℕ) (hq : 0 < q) :
+  {x ∈ Finset.range (q * K) | q ∣ x}.card = K
+'Bgs.PairedCyclotomicClusterConstituents.divisible_residue_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.PairedCyclotomicClusterConstituents.joint_tower_count (p n m l d : ℕ) (hp : 0 < p) (hml : m ≤ l) (hln : l ≤ n) :
+  {x ∈ Finset.range (p ^ n) | p ^ l ∣ x ∧ p ^ m ∣ x + d}.card = if p ^ m ∣ d then p ^ (n - l) else 0
+'Bgs.PairedCyclotomicClusterConstituents.joint_tower_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PairedCyclotomicClusterConstituents.geometric_max_recurrence.{u_1} {R : Type u_1} [CommRing R] (q : R) (n : ℕ) :
+  ∑ i ∈ Finset.range (n + 1), ∑ j ∈ Finset.range (n + 1), q ^ max i j =
+    ∑ i ∈ Finset.range n, ∑ j ∈ Finset.range n, q ^ max i j + (2 * ↑n + 1) * q ^ n
+'Bgs.PairedCyclotomicClusterConstituents.geometric_max_recurrence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.PairedCyclotomicClusterConstituents.geometric_max_closed.{u_1} {R : Type u_1} [CommRing R] (q : R) (n : ℕ) :
+  (1 - q) ^ 2 * ∑ i ∈ Finset.range n, ∑ j ∈ Finset.range n, q ^ max i j =
+    1 + q - q ^ n * (2 * ↑n + 1 - (2 * ↑n - 1) * q)
+'Bgs.PairedCyclotomicClusterConstituents.geometric_max_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.PairedCyclotomicClusterConstituents.geometric_cluster_tail (n : ℕ) : 40 * ∑ j ∈ Finset.range n, 41 ^ j = 41 ^ n - 1
+'Bgs.PairedCyclotomicClusterConstituents.geometric_cluster_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Bgs.PairedCyclotomicClusterConstituents.pair_multiplicity_split (m n : ℕ) :
+  (m + n).descFactorial 2 = m.descFactorial 2 + n.descFactorial 2 + 2 * m * n
+'Bgs.PairedCyclotomicClusterConstituents.pair_multiplicity_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_EXIT=0

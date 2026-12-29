@@ -1,0 +1,30 @@
+{
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "date": "2026-12-29",
+  "scope": "Reciprocal-exponential and Gamma deterministic probability array dichotomies; auxiliary reverse law only.",
+  "claims": [
+    {
+      "id": "BGS-TRACE-2069",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch195_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch195_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "lean_constituent": null,
+      "lean_status": "Existing finite links kept; no full asymptotic formalization.",
+      "scope": "Arbitrary deterministic positive arrays and circle sites (repetitions allowed) with iid reciprocal rate-one exponential weights and uniform common rotation. Bounded Shannon entropy implies every subsequential weak measure-law limit has an atom a.s.; divergent entropy gives concentration on deterministic entropy-weighted measure and any diffuse subsequential law is random rotation of one deterministic shape. Uniform fixed finite three-observable separation vs each diffuse target random measure with nondegenerate |m1|² (large H variance gap, bounded H atom/Fejér-square gap). In particular no deterministic simple spectral sequence with Haar cyclic observer and common rotation reproduces normalized critical CUE/GMC reverse law; actual 41 tower included. No bound on native H or microscopic V_N / local BGS; not a disproof."
+    },
+    {
+      "id": "BGS-TRACE-2070",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch195_20261229/review.md",
+      "finite_replay": "record/audits/legacy_batch195_20261229/independent.py",
+      "finite_replay_status": "PASS_INDEPENDENT_FINITE_GUARDS_AND_REGISTERED_REPLAYS",
+      "lean_constituent": null,
+      "lean_status": "Existing finite links kept; no full asymptotic formalization.",
+      "scope": "For any fixed Gamma shape a>1 and arbitrary deterministic arrays, maximal input weight vanishing gives deterministic weighted-measure concentration (uniform by finite mean truncation); otherwise tight denominator and input max establish atom a.s. on subsequences. For 0<a<1, scale A=(sum p_i^a)^{1/a}; reciprocal-Gamma power tails give uniform max/denominator control and small labeled mass ≤C s^{1-a}; finite-K concentration and closed-set limits prove every weak law limit is pure atomic a.s., incl repeated sites. Uniform fixed-observable separation vs diffuse reference with nondegenerate |m1|² for a≥1; single Fejér-square observable vs any diffuse reference for a<1. β=2a≥2 reversed circular-beta normalized subcritical/critical GMC reference excluded for deterministic support + symmetric Dirichlet weights/rotation; β<2 atomic reference compatible, not identified/excluded. No BGS microscopic disproof or native trace estimate."
+    }
+  ]
+}

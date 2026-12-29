@@ -1,0 +1,218 @@
+{
+  "active_head": "54acc7e2783d7a66122d09b878277270140bc0be",
+  "base": "aa6ead355603807cc44f44dc7e1a3fb1ab13b1e6",
+  "claims": {
+    "BGS-TRACE-2049": {
+      "active_sha256": "78297952a586a91b83af4b2396ee0b602fd9dce56a67ad062415b10047bf663c",
+      "base_sha256": "78297952a586a91b83af4b2396ee0b602fd9dce56a67ad062415b10047bf663c",
+      "formalization": {
+        "formalization/Bgs/NativeOrderZeroSublinearChordFinite.lean": {
+          "active_sha256": "32af5c744765bae1b74bb370b0861876a82ef5897b097f70c978486f2ad8a6ed",
+          "base_sha256": "32af5c744765bae1b74bb370b0861876a82ef5897b097f70c978486f2ad8a6ed"
+        },
+        "formalization/Bgs/NativeQuantumExactCharacterGapFinite.lean": {
+          "active_sha256": "9d31c107c42d0366c62d42a2825a7aa7c7762bc856e9792820b018c719f2e0bf",
+          "base_sha256": "9d31c107c42d0366c62d42a2825a7aa7c7762bc856e9792820b018c719f2e0bf"
+        }
+      },
+      "source": "mathematics/fixed-map/native_all_degree_quantum_exact_character_permutation_complement_gap.md",
+      "verifiers": {
+        "computations/verification/verify_2049_independent_scaled_assembly.py": {
+          "active_sha256": "0eaaf77c08e641b40125572c3c783c2ba7441b77fcf2ce515ae6e728bfbd14f8",
+          "base_sha256": "0eaaf77c08e641b40125572c3c783c2ba7441b77fcf2ce515ae6e728bfbd14f8"
+        },
+        "computations/verification/verify_native_quantum_exact_character_complement_gap.py": {
+          "active_sha256": "d40d0fb600718703b12b684055048e2c04adc0b7a3510b0995dfeabd9621957f",
+          "base_sha256": "d40d0fb600718703b12b684055048e2c04adc0b7a3510b0995dfeabd9621957f"
+        },
+        "computations/verification/verify_order_zero_sublinear_chord.py": {
+          "active_sha256": "50ca5cddd332b177cb738196dda5df1a15153a20a654f455f552465840c76944",
+          "base_sha256": "50ca5cddd332b177cb738196dda5df1a15153a20a654f455f552465840c76944"
+        }
+      }
+    },
+    "BGS-TRACE-2050": {
+      "active_sha256": "cc9ed4093805f23bb32ee9a49b4e2291a01cfe98d5503306feba2079dd2df04c",
+      "base_sha256": "cc9ed4093805f23bb32ee9a49b4e2291a01cfe98d5503306feba2079dd2df04c",
+      "formalization": {
+        "formalization/Bgs/AllTowerFullSecularFinite.lean": {
+          "active_sha256": "14b53fa4312643567ce3b71db0a2c569c7af338d5d11dd1bedc0d7e8905dd458",
+          "base_sha256": "14b53fa4312643567ce3b71db0a2c569c7af338d5d11dd1bedc0d7e8905dd458"
+        }
+      },
+      "source": "mathematics/fixed-map/native_all_tower_joint_full_secular_disjointness.md",
+      "verifiers": {
+        "computations/verification/verify_2045_full_secular_independent.py": {
+          "active_sha256": "322805dbffa6acb679edfecd5e20ce0b0437603ab22bef6726e92b7c098971bd",
+          "base_sha256": "322805dbffa6acb679edfecd5e20ce0b0437603ab22bef6726e92b7c098971bd"
+        },
+        "computations/verification/verify_all_tower_joint_full_secular_disjointness.py": {
+          "active_sha256": "4944531c623c75f51467b7e918a98b6c7d1b13525903f569b85132b1f72c9b49",
+          "base_sha256": "4944531c623c75f51467b7e918a98b6c7d1b13525903f569b85132b1f72c9b49"
+        }
+      }
+    }
+  },
+  "dependency_closure": {
+    "BGS-TRACE-2049": {
+      "ancestor_count": 816,
+      "nonproved": []
+    },
+    "BGS-TRACE-2050": {
+      "ancestor_count": 548,
+      "nonproved": []
+    }
+  },
+  "direct_antecedents": {
+    "BGS-TRACE-2049": {
+      "BGS-TRACE-1262": {
+        "active_sha256": "99b0f865c4b85bf8fb1eee6788dc9edf6d179fdbf234f85e59de973f325eb03d",
+        "base_sha256": "99b0f865c4b85bf8fb1eee6788dc9edf6d179fdbf234f85e59de973f325eb03d",
+        "source": "mathematics/fixed-map/native_relative_tensor_rescaled_chord_shell_escape.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1287": {
+        "active_sha256": "a878a9ff4c04d9c04bd7f5e26f93a5a946bab9c9a3a23b18a5fb49dc7ad0f9ac",
+        "base_sha256": "a878a9ff4c04d9c04bd7f5e26f93a5a946bab9c9a3a23b18a5fb49dc7ad0f9ac",
+        "source": "mathematics/fixed-map/native_translated_outer_total_band_uniform_escape.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2040": {
+        "active_sha256": "61f9705fea08a6e8cde211f44fb13daf6095bc5b2e07e1266cbd1704248f9f22",
+        "base_sha256": "61f9705fea08a6e8cde211f44fb13daf6095bc5b2e07e1266cbd1704248f9f22",
+        "source": "mathematics/fixed-map/native_all_degree_translation_group_rigidity.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2047": {
+        "active_sha256": "bb3ebf658875ee569a55f943e8e4dc30e3bacdc49d59e123b1d74c766f4fde9c",
+        "base_sha256": "bb3ebf658875ee569a55f943e8e4dc30e3bacdc49d59e123b1d74c766f4fde9c",
+        "source": "mathematics/fixed-map/native_classical_all_degree_total_character_uniform_gap.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2048": {
+        "active_sha256": "9d5a30451f9de9ec36319e4d3b90fb3d7ee917c4b1498f9837ec7db2374bd4ee",
+        "base_sha256": "9d5a30451f9de9ec36319e4d3b90fb3d7ee917c4b1498f9837ec7db2374bd4ee",
+        "source": "mathematics/fixed-map/native_exact_total_character_quantum_uniform_log_gap.md",
+        "state": "proved"
+      }
+    },
+    "BGS-TRACE-2050": {
+      "BGS-FM-008": {
+        "active_sha256": "326a42c03a0a9f11b59e4b92c0fcc2d30fcf8c7dfbb3f597878f50c944db5640",
+        "base_sha256": "326a42c03a0a9f11b59e4b92c0fcc2d30fcf8c7dfbb3f597878f50c944db5640",
+        "source": "mathematics/fixed-map/frozen_algebraic_spectral_simplicity.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1005": {
+        "active_sha256": "bd2ddbae6da70c65db1963b0e94b0e99eeac995d9a1704747c917a1af0e5bc73",
+        "base_sha256": "bd2ddbae6da70c65db1963b0e94b0e99eeac995d9a1704747c917a1af0e5bc73",
+        "source": "mathematics/fixed-map/native_projective_phase_independence.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1474": {
+        "active_sha256": "aa2c7c350a65cd6456d0393281d5ccd5ce1143aed0e3e950f20803442a84cffa",
+        "base_sha256": "aa2c7c350a65cd6456d0393281d5ccd5ce1143aed0e3e950f20803442a84cffa",
+        "source": "mathematics/fixed-map/native_all_level_projective_independence_late_haar_plateau.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1475": {
+        "active_sha256": "5eec582e59a762166d2ee6e0b37939e64fd456bdef2ea6b3c3d582aeb6345f09",
+        "base_sha256": "5eec582e59a762166d2ee6e0b37939e64fd456bdef2ea6b3c3d582aeb6345f09",
+        "source": "mathematics/fixed-map/native_joint_phase_independence_coupling_robustness_and_nonuniformity.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-1743": {
+        "active_sha256": "e608d6db96622d6b744c2bb332f8c0479987d56778f3a18486deea4fa93a0ff1",
+        "base_sha256": "e608d6db96622d6b744c2bb332f8c0479987d56778f3a18486deea4fa93a0ff1",
+        "source": "mathematics/fixed-map/native-full-symmetric-wall.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-2045": {
+        "active_sha256": "2ef9530f28340bc989dfab938acaccc901adb27ce4f33f006bc619b134512d1d",
+        "base_sha256": "2ef9530f28340bc989dfab938acaccc901adb27ce4f33f006bc619b134512d1d",
+        "source": "mathematics/fixed-map/native_all_tower_joint_projective_charge_independence.md",
+        "state": "proved"
+      },
+      "BGS-TRACE-826": {
+        "active_sha256": "bc665ef7f507d20026532efe013138084088a60a170d8b29f0a6093b7a089ff3",
+        "base_sha256": "bc665ef7f507d20026532efe013138084088a60a170d8b29f0a6093b7a089ff3",
+        "source": "mathematics/fixed-map/physical_native_41_late_clock_gaussian_plateau.md",
+        "state": "proved"
+      }
+    }
+  },
+  "external_primary_rows": {
+    "BGS-TRACE-2049": {},
+    "BGS-TRACE-2050": {
+      "EXT-POPESCU-2023": {
+        "active_row_sha256": "f07503d9f9f4f841ed91c40bdbe0d2c28ab2465caf275c6425ecdf38544d0b48",
+        "base_row_sha256": "f07503d9f9f4f841ed91c40bdbe0d2c28ab2465caf275c6425ecdf38544d0b48",
+        "locator": "Theorem 3.2 (the linear independence of exponentials of distinct algebraic exponents over all algebraic coefficients); Corollary 3.2, printed p.16 (nonzero complex algebraic exponent has transcendental exponential)",
+        "registry": "literature/external_dependencies.json",
+        "source_url": "arXiv:2306.14352v2; https://arxiv.org/pdf/2306.14352"
+      }
+    }
+  },
+  "proof_files": {
+    "BGS-TRACE-2049": {
+      "mathematics/fixed-map/native_all_degree_translation_group_rigidity.md": {
+        "active_sha256": "61f9705fea08a6e8cde211f44fb13daf6095bc5b2e07e1266cbd1704248f9f22",
+        "base_sha256": "61f9705fea08a6e8cde211f44fb13daf6095bc5b2e07e1266cbd1704248f9f22"
+      },
+      "mathematics/fixed-map/native_classical_all_degree_total_character_uniform_gap.md": {
+        "active_sha256": "bb3ebf658875ee569a55f943e8e4dc30e3bacdc49d59e123b1d74c766f4fde9c",
+        "base_sha256": "bb3ebf658875ee569a55f943e8e4dc30e3bacdc49d59e123b1d74c766f4fde9c"
+      },
+      "mathematics/fixed-map/native_exact_total_character_quantum_uniform_log_gap.md": {
+        "active_sha256": "9d5a30451f9de9ec36319e4d3b90fb3d7ee917c4b1498f9837ec7db2374bd4ee",
+        "base_sha256": "9d5a30451f9de9ec36319e4d3b90fb3d7ee917c4b1498f9837ec7db2374bd4ee"
+      },
+      "mathematics/fixed-map/native_order_zero_sublinear_chord_angular_egorov.md": {
+        "active_sha256": "986f146db790dc4f9ca7905381d7b689758bc8a79b64c22c8b68ba5386742e03",
+        "base_sha256": "986f146db790dc4f9ca7905381d7b689758bc8a79b64c22c8b68ba5386742e03"
+      },
+      "mathematics/fixed-map/native_relative_tensor_rescaled_chord_shell_escape.md": {
+        "active_sha256": "99b0f865c4b85bf8fb1eee6788dc9edf6d179fdbf234f85e59de973f325eb03d",
+        "base_sha256": "99b0f865c4b85bf8fb1eee6788dc9edf6d179fdbf234f85e59de973f325eb03d"
+      },
+      "mathematics/fixed-map/native_translated_outer_total_band_uniform_escape.md": {
+        "active_sha256": "a878a9ff4c04d9c04bd7f5e26f93a5a946bab9c9a3a23b18a5fb49dc7ad0f9ac",
+        "base_sha256": "a878a9ff4c04d9c04bd7f5e26f93a5a946bab9c9a3a23b18a5fb49dc7ad0f9ac"
+      }
+    },
+    "BGS-TRACE-2050": {
+      "mathematics/fixed-map/frozen_algebraic_spectral_simplicity.md": {
+        "active_sha256": "326a42c03a0a9f11b59e4b92c0fcc2d30fcf8c7dfbb3f597878f50c944db5640",
+        "base_sha256": "326a42c03a0a9f11b59e4b92c0fcc2d30fcf8c7dfbb3f597878f50c944db5640"
+      },
+      "mathematics/fixed-map/native-full-symmetric-wall.md": {
+        "active_sha256": "e608d6db96622d6b744c2bb332f8c0479987d56778f3a18486deea4fa93a0ff1",
+        "base_sha256": "e608d6db96622d6b744c2bb332f8c0479987d56778f3a18486deea4fa93a0ff1"
+      },
+      "mathematics/fixed-map/native_all_level_projective_independence_late_haar_plateau.md": {
+        "active_sha256": "aa2c7c350a65cd6456d0393281d5ccd5ce1143aed0e3e950f20803442a84cffa",
+        "base_sha256": "aa2c7c350a65cd6456d0393281d5ccd5ce1143aed0e3e950f20803442a84cffa"
+      },
+      "mathematics/fixed-map/native_all_tower_joint_projective_charge_independence.md": {
+        "active_sha256": "2ef9530f28340bc989dfab938acaccc901adb27ce4f33f006bc619b134512d1d",
+        "base_sha256": "2ef9530f28340bc989dfab938acaccc901adb27ce4f33f006bc619b134512d1d"
+      },
+      "mathematics/fixed-map/native_joint_phase_independence_coupling_robustness_and_nonuniformity.md": {
+        "active_sha256": "5eec582e59a762166d2ee6e0b37939e64fd456bdef2ea6b3c3d582aeb6345f09",
+        "base_sha256": "5eec582e59a762166d2ee6e0b37939e64fd456bdef2ea6b3c3d582aeb6345f09"
+      },
+      "mathematics/fixed-map/native_projective_phase_independence.md": {
+        "active_sha256": "bd2ddbae6da70c65db1963b0e94b0e99eeac995d9a1704747c917a1af0e5bc73",
+        "base_sha256": "bd2ddbae6da70c65db1963b0e94b0e99eeac995d9a1704747c917a1af0e5bc73"
+      },
+      "mathematics/fixed-map/physical_native_41_late_clock_gaussian_plateau.md": {
+        "active_sha256": "bc665ef7f507d20026532efe013138084088a60a170d8b29f0a6093b7a089ff3",
+        "base_sha256": "bc665ef7f507d20026532efe013138084088a60a170d8b29f0a6093b7a089ff3"
+      },
+      "mathematics/fixed-map/trace2045_predecessor_correction_and_arbitrary_algebraic_profiles.md": {
+        "active_sha256": "5814edff580ad327a9e832dac114bffab791931da59c1697a5c63126622bf97c",
+        "base_sha256": "5814edff580ad327a9e832dac114bffab791931da59c1697a5c63126622bf97c"
+      }
+    }
+  }
+}
