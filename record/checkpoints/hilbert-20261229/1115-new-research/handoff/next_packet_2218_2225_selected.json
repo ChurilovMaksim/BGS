@@ -1,0 +1,477 @@
+{
+  "2218": {
+    "title": "Every deterministic native forward word has almost maximal Weyl spreading and every short monodromy has an exact time register",
+    "scope": "All odd N, every history of positive forward dates with arbitrary deterministic Weyl translations; uniform single-coefficient bound up to c log N, near-maximal participation at m=o(log N), exact/approximate registers for each prescribed period p=o(log N). No inverse echoes or direct long Heisenberg unmarked trace control.",
+    "proofs": [
+      {
+        "path": "spectral/forward/native_deterministic_forward_word_weyl_delocalization_and_period_register.md",
+        "sha256": "6eadee879a6d8694e857eea1db533ce7abba89076bed6e5730225c1f2dd83a88"
+      }
+    ],
+    "audits": [
+      {
+        "path": "geometry/review_forward/independent_forward_word_weyl_delocalization.md",
+        "sha256": "e50e2dd89acc819a5daa267122895a13d8d5724f685cac27aefa16dd0cad3405"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "spectral/forward/verify_native_forward_weyl_spreading.py",
+        "sha256": "f2afce3397dcf05f9b590ace5e128224bd479aabfcf7f5a44cef7de850cedbf1"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "spectral/forward/NativeForwardCubicPacketAndCapacityFinite.lean",
+        "sha256": "eccf18d0ac30a5d93851f2f4507c89bf79cfec1bdbc3d66456c96b3a26e3ddb5"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "spectral/forward/forward-finite.json",
+        "sha256": "5b73d8e12c58e23d2b621e2936e02d2b2dc4ab7862084f016991e167b303f23f"
+      },
+      {
+        "path": "spectral/forward/forward-lean.txt",
+        "sha256": "67c66dcab58228cf60e0b9e43c8a93bc53de69c13d38328e89bdddba4ea30ac0"
+      },
+      {
+        "path": "geometry/review_forward/independent-finite.json",
+        "sha256": "88414b78788196f38dc7d2c27e14a00083ccaf47adb2d0d1096f099960943200"
+      }
+    ],
+    "dependencies": [
+      "BGS-FM-013",
+      "BGS-TRACE-1932",
+      "BGS-TRACE-2043",
+      "BGS-TRACE-2189",
+      "BGS-TRACE-2208"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "geometry/review_forward/verify_native_forward_observability.py",
+        "sha256": "73c5fabbff4940cd44ea079df5add4602527a4f37301cccff14d5a8d4f78fa24"
+      }
+    ]
+  },
+  "2219": {
+    "title": "Exact-period vector rotation support of a fixed Dini local action fills its connected moving subtorus",
+    "scope": "For one finite-dimensional real Dini observable on the given hyperbolic torus map, normalized genuine least-m action supports converge at each individual m to the connected subtorus whose integer annihilator consists of real continuous coboundaries. Qualitative support, not pressure, rates, increasing frequencies, or a signed local law.",
+    "proofs": [
+      {
+        "path": "handoff/rotation29/native_exact_period_vector_action_rotation_subtorus.md",
+        "sha256": "bd8ac65bf9ec303ba6f0af5b3a6cc272cb6e4f18edb3e136d8e0db72ef0dfe6e"
+      }
+    ],
+    "audits": [
+      {
+        "path": "signed/handoff29_exact_period_vector_rotation_independent_signed_review.md",
+        "sha256": "9a1b0ed3ba600432b29586582d3a4491a8dec3acc1a501772c36817bdf91c8a5"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "handoff/rotation29/verify_native_exact_period_vector_rotation.py",
+        "sha256": "e406a5f678a4deff673ebacacbe3f5b3cb7697bb65a42af63fa16248801b4446"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "handoff/rotation29/NativeExactPeriodRotationFinite.lean",
+        "sha256": "00ef4558c9875770cca7d8894af0bc3fb78b540f2a845cff5484d5f13933788a"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "handoff/rotation29/rotation-finite.json",
+        "sha256": "c378deb38b2b4fe552a2846fa9de9a01f0f71d5f0963400a649c02d821268dc5"
+      },
+      {
+        "path": "handoff/rotation29/rotation-lean.log",
+        "sha256": "9e541be4fc911303ad59209a4f0f1b4b0412e3a44721b442e3bc287d8f7c1e37"
+      },
+      {
+        "path": "signed/rotation-vector-independent.json",
+        "sha256": "ea2f8a72e363f415fab40f6f44c454718f5986bde0076ced0b2325c8b813b232"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2214"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "signed/audit_vector_exact_period_green.py",
+        "sha256": "175b50a7197062f89c7bbc2de7afeddd0bc5bfb637c3a61740e267252c621883"
+      }
+    ]
+  },
+  "2220": {
+    "title": "Exact optimal fixed-order balanced signed channels, one real trace-intensity extremizer and all fixed-p costs",
+    "scope": "Every fixed tensor conjugation order s, every fixed 1<p≤∞; actual open/eligible exactly closed pulse or any law having the indicated balanced superpolynomial moments. Uniform targets, full s-copy channel; asymptotic N^(2s) coefficient equals inverse minimum monic Exp(1) Lr norm and extremizers approach a single trace-intensity profile. Not a growing s result or nonbalanced-channel conclusion.",
+    "proofs": [
+      {
+        "path": "fundamental/optimal_all_copy_signed_channels_via_one_exponential_polynomial.md",
+        "sha256": "52360c7edb09a5dc5f080ed5cdb480fd7c08a6de4fcd9d5493870dd9452bea61"
+      }
+    ],
+    "audits": [
+      {
+        "path": "geometry/review_allcopy/independent_all_copy_signed_channels.md",
+        "sha256": "5219de4230b4ca783bcf0f13348bb2ad8e4b51197bdff2a19359664519efb86f"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "fundamental/verify_optimal_all_copy_channels.py",
+        "sha256": "1ddf87a1184147533a4464b1d1cef5c76fe588c63d41e3fa58820f24f3abb007"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "fundamental/OptimalAllCopyChannelFinite.lean",
+        "sha256": "22e66fcdd3a615accdbd60b169138c40da62e630c6de958cd78c6766dac3e001"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "fundamental/optimal_all_copy_controls.json",
+        "sha256": "4ad173e938e13581f5f15b6aa09627184cd3930dd49d4fcdace191320424bd04"
+      },
+      {
+        "path": "fundamental/OptimalAllCopyChannelFinite.axioms.txt",
+        "sha256": "8e3f5b5731fb30077b0f4456945469db090f404a0f494592f81291496e3914e2"
+      },
+      {
+        "path": "geometry/review_allcopy/independent-finite.json",
+        "sha256": "86cb76a6e04ad0b99b6a88f94c2eca40b94b0d7c8543aa76870272d73b430d31"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2201",
+      "BGS-TRACE-2210"
+    ],
+    "externals": [
+      "EXT-MECKES-MECKES-2013-UNITARY-CONCENTRATION",
+      "EXT-DIACONIS-SHAHSHAHANI-1994-UNITARY-TRACE"
+    ],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "geometry/review_allcopy/verify_balanced_harmonic_casimir.py",
+        "sha256": "e5906c4aea2391c34ba2209f8fe8991bf13ea690abdc3f3ceee5337e139adabf"
+      }
+    ]
+  },
+  "2221": {
+    "title": "Simultaneous phase-sensitive reconstruction of the entire mixed tensor ball by one native prefix and sharp Hermite costs",
+    "scope": "Every fixed total-degree ball, including unequal bidegrees, arbitrary deterministic targets and genuine marked laws with all fixed mixed moment discrepancies superpolynomial. One complex-phase-preserving native short prefix; Gaussian real-trace extremizer differs from balanced radial family. No arbitrary growing tensor degree or positive realization.",
+    "proofs": [
+      {
+        "path": "geometry/transfer/native_all_charge_coherent_signed_prefix_and_gaussian_hermite_cost.md",
+        "sha256": "4f5dbb74305973bf060ba69f98eb54bb5fcbd7de3e90cedc25f430f0f7df64cb"
+      }
+    ],
+    "audits": [
+      {
+        "path": "fundamental/audits/independent_all_mixed_gaussian_hermite_review.md",
+        "sha256": "e81dff8e7f9d9096d9222cf86e72a969ca22bd8237718173e9a9c6060dafd4fa"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "geometry/transfer/verify_native_all_charge_hermite_prefix.py",
+        "sha256": "668f3113bc2a437cbac071866166b9b9fb6d3e17e7ea7ad0cc43e7f75d6d1c8d"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "geometry/transfer/NativeCoherentMixedPrefixFinite.lean",
+        "sha256": "8852a58cbd3a08902ec4707637c64b4438ef0a1a9cd24d2240d205b7b1720dfb"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "geometry/transfer/mixed-finite.json",
+        "sha256": "f0b8790e3013664c1a9b97578af282efd96ae1ab67288aaec336e45c1d420fbc"
+      },
+      {
+        "path": "geometry/transfer/mixed-lean.log",
+        "sha256": "b4d0df49eb14a901c818d4d717ba4f84a8a15a16e8eae291f1e522f8586bceeb"
+      },
+      {
+        "path": "fundamental/audits/independent_mixed_hermite.json",
+        "sha256": "bf560f764f336aba8522d2e35e8c92929ea2eab2a68ca28802479995e09b413e"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2201",
+      "BGS-TRACE-2210"
+    ],
+    "externals": [
+      "EXT-MECKES-MECKES-2013-UNITARY-CONCENTRATION",
+      "EXT-DIACONIS-SHAHSHAHANI-1994-UNITARY-TRACE"
+    ],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "fundamental/audits/independent_mixed_hermite.py",
+        "sha256": "df3601f71b95b5d041fb7d609d4ea185ced76563ac454ca92a73417d1d801d19"
+      }
+    ]
+  },
+  "2222": {
+    "title": "Sharp signed cost for arbitrary sparse tensor charge dictionaries with explicit Wick square cost and a high-chaos moment barrier",
+    "scope": "An arbitrary fixed conjugation-symmetric mixed tensor family on laws with corresponding full fixed mixed moment estimates. Sharp normalized cost comes from the actual contraction-downset polynomial space, not an artificially completed degree ball; L² coefficient only sums present maximal bidegrees. Explicit moment-only counterexample is not an obstruction for an independently stronger native law.",
+    "proofs": [
+      {
+        "path": "fundamental/optimal_sparse_charge_dictionaries_and_angular_gamma_cost.md",
+        "sha256": "b6895e28a2e07c187c601314ccbb5cbab9b43499c644d7fb0ab75d4a2e17da9b"
+      },
+      {
+        "path": "fundamental/sparse_dictionary_wick_cost_and_moment_barrier.md",
+        "sha256": "c2c8e5d95142403e35000f81b32d252cc091f915d333c858647b9c06c01a8e13"
+      }
+    ],
+    "audits": [
+      {
+        "path": "geometry/review_sparsecharges/independent_sparse_charge_and_wick.md",
+        "sha256": "0d4fa210a6ab063e34e7777bab0d7d5b703e21d35d2cc131d51d947185a8b3e1"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "fundamental/verify_sparse_dictionary_angular_gamma.py",
+        "sha256": "bd4554dc58555b6fdeaf7324c3d16ad2907036cd3b586938bcc73dc2629a803f"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "fundamental/OptimalSparseChargeFinite.lean",
+        "sha256": "ce32e159d1ca2e6a13724bd01d54bb4f8906074efa97239bcb283e71c32d213e"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "fundamental/sparse_dictionary_controls.json",
+        "sha256": "6e85202f2460c7be2b8aac8431441a5388201d6771769751e12bbe749291a092"
+      },
+      {
+        "path": "fundamental/OptimalSparseChargeFinite.axioms.txt",
+        "sha256": "295e507964d88692e67f0becb28ada7bf10b2605d0494d7a97525130d6d79d7e"
+      },
+      {
+        "path": "geometry/review_sparsecharges/independent-finite.json",
+        "sha256": "18f299e17f86ca7634350b3c9b579b485dd1e2835b977b299e24e28f46ad91b1"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2220",
+      "BGS-TRACE-2221"
+    ],
+    "externals": [
+      "EXT-MECKES-MECKES-2013-UNITARY-CONCENTRATION",
+      "EXT-DIACONIS-SHAHSHAHANI-1994-UNITARY-TRACE"
+    ],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "geometry/review_sparsecharges/verify_sparse_dictionary_dual.py",
+        "sha256": "e87e253f1ba24e3279d8b74deb40dc39658252a09a828f99985c6080fcc88469"
+      }
+    ]
+  },
+  "2223": {
+    "title": "Single-clock high-harmonic local action support and full true primitive pressure in each sufficiently resolved arc",
+    "scope": "Fixed real Hölder local action on native map. For a function not cohomologous to a constant every genuine least-m support at frequencies |K|≥K0, log(2+|K|)=o(m), is a net with explicit mesh; full positive pressure under displayed quantitative width hypotheses for counting, absolute W6 and squared positive W6 laws, not native complex phase cancellation. For constant cohomology the full-pressure-in-every-arc statement is inapplicable.",
+    "proofs": [
+      {
+        "path": "signed/native_single_clock_resolved_local_action_and_full_primitive_pressure.md",
+        "sha256": "9d6ca914c2330f52ec98719d43043cd24edfce6953825ad787ffeafb545aab35"
+      }
+    ],
+    "audits": [
+      {
+        "path": "spectral/review_steer/independent_primitive_pressure_and_binary_steering_review.md",
+        "sha256": "db422f5c25b3c930a0504f7889a92360a769091db698177f077f37128411238a"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "signed/verify_w6_resolved_local_action.py",
+        "sha256": "b1f4249a4dee74297f2a371d508a38a63612bdc49f0ab3112700fcaab63a4240"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "signed/W6ResolvedLocalActionFinite.lean",
+        "sha256": "83bf29ff6da9896b9dc8919c8b97cad1747a8422b5a2bd570c7793fe9d3b77b7"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "signed/resolved-action-python.json",
+        "sha256": "121aecdaa3d7d0af22650b14cae2cd3f11788f71a62d20007ff95967392b2fac"
+      },
+      {
+        "path": "signed/resolved-action-lean.log",
+        "sha256": "9cf9610c93d91a17f0dcfa159bc988fe1a35b4e915e5ef819a2d32853234bdfb"
+      },
+      {
+        "path": "spectral/review_steer/independent-steering.json",
+        "sha256": "8aac01bd3636621d596d755e21eb40c78f9a02bc1807318a127139ad48b34ecd"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-625",
+      "BGS-TRACE-632",
+      "BGS-TRACE-802",
+      "BGS-TRACE-1962",
+      "BGS-TRACE-2214"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "spectral/review_steer/independent_primitive_steering_controls.py",
+        "sha256": "946e1586aff13baa8db42e116e19e3d2404f4e9982860c3114405407d9b21669"
+      }
+    ]
+  },
+  "2224": {
+    "title": "Binary homoclinic steering of quantitative genuine vector pressure down to stretched-exponential resolution",
+    "scope": "Any fixed finite-dimensional Hölder vector. Rational active space: every ball exp(−o(sqrt m)) has full positive pressure at K~m, with uniform quantitative cost; arbitrary irrational active space has the explicitly covering-radius-dependent bound, without Diophantine assumption. Actual signed coefficient is not replaced by selected positive local weights.",
+    "proofs": [
+      {
+        "path": "signed/native_binary_vector_homoclinic_steering_stretched_exponential_pressure.md",
+        "sha256": "357459f92b3c20cebdcb4b18bbc67a69c7dac4485d592fd4c546723a61988eee"
+      }
+    ],
+    "audits": [
+      {
+        "path": "spectral/review_steer/independent_primitive_pressure_and_binary_steering_review.md",
+        "sha256": "db422f5c25b3c930a0504f7889a92360a769091db698177f077f37128411238a"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "signed/verify_w6_binary_vector_steering.py",
+        "sha256": "f7c9810df656f44352a139abfcead9eb6d7a41260c6978a366f77f3203df0db2"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "signed/W6BinaryVectorSteeringFinite.lean",
+        "sha256": "be5075f378442eda75a79021fc6cc2f70c48e2fc40f6e8eb551286a49ffb6a5f"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "signed/binary-vector-python.json",
+        "sha256": "198e26286b58fa9b3543eb0919655dd68e0f17f9550aed1f4c989f7766309271"
+      },
+      {
+        "path": "signed/binary-vector-lean.log",
+        "sha256": "23cdc4d09351c081168baa89d73f0a3df0af38adff35eb78d6b9553a1c0bc896"
+      },
+      {
+        "path": "spectral/review_steer/independent-steering.json",
+        "sha256": "8aac01bd3636621d596d755e21eb40c78f9a02bc1807318a127139ad48b34ecd"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2219",
+      "BGS-TRACE-2223"
+    ],
+    "externals": [
+      "EXT-BROUWER-CLOSED-BALL"
+    ],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "spectral/review_steer/independent_primitive_steering_controls.py",
+        "sha256": "946e1586aff13baa8db42e116e19e3d2404f4e9982860c3114405407d9b21669"
+      }
+    ]
+  },
+  "2225": {
+    "title": "True primitive W6 arguments and wrapped log moduli occupy all resolved joint boxes with full pressure and genuine negative signed sectors",
+    "scope": "Every large odd N, N<m<2N, integer angular harmonic s≠0 and real radial frequency |K|≥K0 under the stated logarithmic cost, counting/absolute/squared true root mass. At s=1 and K=N there are separately prescribed radial shores with actual opposite-angle negative cross sums and canonical exponential rate 7P/2. This does not evaluate the complete order-one signed residual.",
+    "proofs": [
+      {
+        "path": "signed/native_actual_w6_argument_wrapped_modulus_pressure_and_signed_spiral_sectors.md",
+        "sha256": "97f1ffc5bfba5d68131d836534f40465bbf5e388a049fb35055651afdd62cb4b"
+      }
+    ],
+    "audits": [
+      {
+        "path": "handoff/spiral29/independent_actual_w6_spiral_review.md",
+        "sha256": "97d894dfd3ba8d21c92963b63a5e2d06e7e643db372729a6d31a0d309ddfe99f"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "signed/verify_w6_actual_spiral_pair.py",
+        "sha256": "eda592a3dd3d6a43785cf011a5a65d736a5aed1afe3d8c8f4a463ff2ebc72ca9"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "signed/W6ActualSpiralFinite.lean",
+        "sha256": "ec4695e79213a957b10fd2cae131a69c4e1bf06b45ee1fb52d54b54d3c94e46e"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "signed/actual-spiral-python.json",
+        "sha256": "b0dd8afbb685249f0195bebb22898c7f2319d2814636711bac67cf9aa86a1d7c"
+      },
+      {
+        "path": "signed/actual-spiral-lean.log",
+        "sha256": "be80b19bfdf88af78a8804981c52825f628f8a612e416b5817eb8ceeeece81bb"
+      },
+      {
+        "path": "handoff/spiral29/spiral-independent.json",
+        "sha256": "cad0d149d3b9f6f5d9e190cf4d9131c578e7d2e5f99c1f15861336e93a966f09"
+      },
+      {
+        "path": "handoff/spiral29/spiral-author-replayed.json",
+        "sha256": "b0dd8afbb685249f0195bebb22898c7f2319d2814636711bac67cf9aa86a1d7c"
+      },
+      {
+        "path": "handoff/spiral29/spiral-author-pinned.log",
+        "sha256": "a1bdb37f358e4043d5a3cbfe84cf7033d471001eec0bcddf36c32c07f342313e"
+      }
+    ],
+    "dependencies": [
+      "BGS-FM-006",
+      "BGS-TRACE-625",
+      "BGS-TRACE-1962",
+      "BGS-TRACE-1249",
+      "BGS-TRACE-1250",
+      "BGS-TRACE-2223",
+      "BGS-TRACE-2224"
+    ],
+    "externals": [
+      "EXT-BROUWER-CLOSED-BALL"
+    ],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "handoff/spiral29/verify_native_spiral_independent.py",
+        "sha256": "c0af9f953809347e8cdea1adffb9a7294c819ea493b8f77761ca815e1efe91b9"
+      }
+    ]
+  }
+}

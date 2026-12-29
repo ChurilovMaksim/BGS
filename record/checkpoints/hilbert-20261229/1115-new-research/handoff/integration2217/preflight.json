@@ -1,0 +1,97 @@
+{
+  "base": "5ed9d233ae028fa7799b6c011124ff503b5b07a9",
+  "frozen_manifest_sha256": "5bfc8c99d05eafea9d25d65180532aaf3469f2989752827007d70e4798463097",
+  "original_assets_checked": 100,
+  "canonical_differences": [
+    [
+      "2210",
+      "verifiers",
+      [
+        "--- \n",
+        "+++ \n",
+        "@@ -2,2 +2,4 @@\n",
+        " finite laws, exact rational qubit rotations and 4th-moment loop checks.\"\"\"",
+        "+if not __debug__:",
+        "+    raise RuntimeError('optimized Python prohibited')",
+        " from fractions import Fraction as Q"
+      ]
+    ],
+    [
+      "2211",
+      "verifiers",
+      [
+        "--- \n",
+        "+++ \n",
+        "@@ -2,2 +2,4 @@\n",
+        " nonlinear qubit inversions including many degenerate spectator angles.\"\"\"",
+        "+if not __debug__:",
+        "+    raise RuntimeError('optimized Python prohibited')",
+        " from fractions import Fraction as Q"
+      ]
+    ],
+    [
+      "2212",
+      "verifiers",
+      [
+        "--- \n",
+        "+++ \n",
+        "@@ -2,2 +2,4 @@\n",
+        " mutants, exact Haar trace/LIS permutation formulas, positive tilt diagnostics.\"\"\"",
+        "+if not __debug__:",
+        "+    raise RuntimeError('optimized Python prohibited')",
+        " from fractions import Fraction as Q"
+      ]
+    ]
+  ],
+  "equation_locators": {
+    "Rains primary PDF": [
+      2
+    ],
+    "Meckes primary PDF": [
+      11,
+      13
+    ]
+  },
+  "global_lean_import_reuse": {
+    "import Bgs.NativeSecularRegisterDefectFinite": 1,
+    "import Bgs.NativeSignedPrefixFrameFinite": 1,
+    "import Bgs.OptimalSignedChannelFinite": 1,
+    "import Bgs.OptimalFourPacketSurgeryFinite": 1,
+    "import Bgs.OptimalPulseConditioningFinite": 1,
+    "import Bgs.NativeBesselEdgeworthFinite": 1,
+    "import Bgs.W6CriticalDigitsDiniPhaseFinite": 1,
+    "import Bgs.MemorySpectralTypeFinite": 1,
+    "import Bgs.NativeIntervalCutoffFinite": 1,
+    "import Bgs.W6ImmutableAddressFinite": 1,
+    "import Bgs.NativeAllOrderNonresonanceFinite": 1
+  },
+  "external_primary_byte_hash_and_counts": {
+    "EXT-MECKES-MECKES-2013-UNITARY-CONCENTRATION": {
+      "sha256": "412ff410fccf6299da2c43891d6db8e36b144557d79f04f330ab7113e74ec6dd",
+      "pages": 14,
+      "locators": [
+        11,
+        13
+      ]
+    },
+    "EXT-RAINS-1998-UNITARY-TRACE-LIS": {
+      "sha256": "d5242a4d38f52c7af73ed5ce65e83dc3cc8468f9f37636101ffcbc721f80cdc3",
+      "pages": 9,
+      "locators": [
+        2
+      ]
+    }
+  },
+  "preserved_claims": 2145,
+  "current_claims": 2154,
+  "preserved_external_contracts": 168,
+  "total_contracts": 170,
+  "old_external_metadata_count": 168,
+  "new_external_metadata_count": 170,
+  "added_direct_and_transitive_impact_count": [
+    6,
+    498
+  ],
+  "nine_dependency_closure_size": 943,
+  "scope": "local exact working tree preflight, not CI or strict PDF"
+}

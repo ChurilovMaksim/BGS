@@ -1,0 +1,72 @@
+{
+  "2225": {
+    "title": "True primitive W6 arguments and wrapped log moduli occupy all resolved joint boxes with full pressure and genuine negative signed sectors",
+    "scope": "Every large odd N, N<m<2N, integer angular harmonic s≠0 and real radial frequency |K|≥K0 under the stated logarithmic cost, counting/absolute/squared true root mass. At s=1 and K=N there are separately prescribed radial shores with actual opposite-angle negative cross sums and canonical exponential rate 7P/2. This does not evaluate the complete order-one signed residual.",
+    "proofs": [
+      {
+        "path": "signed/native_actual_w6_argument_wrapped_modulus_pressure_and_signed_spiral_sectors.md",
+        "sha256": "97f1ffc5bfba5d68131d836534f40465bbf5e388a049fb35055651afdd62cb4b"
+      }
+    ],
+    "audits": [
+      {
+        "path": "handoff/spiral29/independent_actual_w6_spiral_review.md",
+        "sha256": "97d894dfd3ba8d21c92963b63a5e2d06e7e643db372729a6d31a0d309ddfe99f"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "signed/verify_w6_actual_spiral_pair.py",
+        "sha256": "eda592a3dd3d6a43785cf011a5a65d736a5aed1afe3d8c8f4a463ff2ebc72ca9"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "signed/W6ActualSpiralFinite.lean",
+        "sha256": "ec4695e79213a957b10fd2cae131a69c4e1bf06b45ee1fb52d54b54d3c94e46e"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "signed/actual-spiral-python.json",
+        "sha256": "b0dd8afbb685249f0195bebb22898c7f2319d2814636711bac67cf9aa86a1d7c"
+      },
+      {
+        "path": "signed/actual-spiral-lean.log",
+        "sha256": "be80b19bfdf88af78a8804981c52825f628f8a612e416b5817eb8ceeeece81bb"
+      },
+      {
+        "path": "handoff/spiral29/spiral-independent.json",
+        "sha256": "cad0d149d3b9f6f5d9e190cf4d9131c578e7d2e5f99c1f15861336e93a966f09"
+      },
+      {
+        "path": "handoff/spiral29/spiral-author-replayed.json",
+        "sha256": "b0dd8afbb685249f0195bebb22898c7f2319d2814636711bac67cf9aa86a1d7c"
+      },
+      {
+        "path": "handoff/spiral29/spiral-author-pinned.log",
+        "sha256": "a1bdb37f358e4043d5a3cbfe84cf7033d471001eec0bcddf36c32c07f342313e"
+      }
+    ],
+    "dependencies": [
+      "BGS-FM-006",
+      "BGS-TRACE-625",
+      "BGS-TRACE-1962",
+      "BGS-TRACE-1249",
+      "BGS-TRACE-1250",
+      "BGS-TRACE-2223",
+      "BGS-TRACE-2224"
+    ],
+    "externals": [
+      "EXT-BROUWER-CLOSED-BALL"
+    ],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "handoff/spiral29/verify_native_spiral_independent.py",
+        "sha256": "c0af9f953809347e8cdea1adffb9a7294c819ea493b8f77761ca815e1efe91b9"
+      }
+    ]
+  }
+}
