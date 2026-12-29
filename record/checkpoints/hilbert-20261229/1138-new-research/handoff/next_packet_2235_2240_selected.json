@@ -1,0 +1,368 @@
+{
+  "2235": {
+    "title": "Full classical level-two orbit-measure deviations persist after microscopic phase and true-modulus selection of genuine native W6 coefficients",
+    "scope": "True least-period roots of each eligible N<m<2N, fixed Hölder Gibbs tilt and fixed real modulus power. For moving microscopic argument/radial boxes at steering cost B=o(m), full speed-m empirical-measure LDP for fixed macrostate neighborhoods, including invariant nonergodic and periodic targets. Signed two-shore rate only in the iterated neighborhood limit. No unfiltered signed residual or functional path MDP.",
+    "proofs": [
+      {
+        "path": "signed/native_true_w6_spiral_conditioned_level_two_orbit_large_deviations.md",
+        "sha256": "cb9ca868901caba99923ce82f5776c3dae958b635b338ed39a520071ecb5702c"
+      }
+    ],
+    "audits": [
+      {
+        "path": "handoff/spiral29/independent_true_level_two_ldp_review.md",
+        "sha256": "c8967d811f5559ced9651fdc168359bd4a53d6af2eec85c254bf0717c6a65f2f"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "signed/verify_true_w6_level_two_conditioning.py",
+        "sha256": "3c896a497585bd6120ed2ec6d67ef97f125c04d09b5042a8023f8c75afb7f3b9"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "signed/W6TrueOrbitLevelTwoFinite.lean",
+        "sha256": "c2501fc76d39a8b63b5f051eeb9344752daab76438575c75ceb7a05e93e9d467"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "signed/true-leveltwo-python.json",
+        "sha256": "6937362a8eb2987cbedba2545292879d697aa59a1b9f33aa03edbac7e77cfea7"
+      },
+      {
+        "path": "signed/true-leveltwo-lean.log",
+        "sha256": "10907209d8d3b449ebfd3b3f0d85a769b83ea990512d7b7ce57023d21b5f9000"
+      },
+      {
+        "path": "handoff/spiral29/level-two-independent.json",
+        "sha256": "970f7ac4223e8482d6ed88ac616d012dd172ae3a34e0ac4e15e34c2f8b6aa314"
+      },
+      {
+        "path": "handoff/spiral29/level-two-author-replay.json",
+        "sha256": "6937362a8eb2987cbedba2545292879d697aa59a1b9f33aa03edbac7e77cfea7"
+      },
+      {
+        "path": "handoff/spiral29/level-two-author-lean.log",
+        "sha256": "e1d619f0033c8b5ce1d48e69aa2b264f9e0f05681dce176eaecc183604438706"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-1249",
+      "BGS-TRACE-1250",
+      "BGS-TRACE-2223",
+      "BGS-TRACE-2224",
+      "BGS-TRACE-2225"
+    ],
+    "externals": [
+      "EXT-BOWEN-1975-GIBBS-ANOSOV"
+    ],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "handoff/spiral29/verify_conditional_ldp_independent.py",
+        "sha256": "20831bb2bc732bcf73d04fbbf10f4945e8f07b223b0841148adb3bec110a04f1"
+      }
+    ]
+  },
+  "2236": {
+    "title": "Exact full spark of the native eigenvalue array on every finite integer clock set and every spectral subset",
+    "scope": "At every nonzero real algebraic time on odd N with 7 not dividing N, all q-by-q minors on distinct true eigenlabels and distinct integer clocks are nonzero. Thus exact noiseless uniqueness and zero-count uncertainty for arbitrary sparse coefficients on this finite native spectrum; no quantitative condition number, arbitrary algebraic spectrum, or stability under perturbation.",
+    "proofs": [
+      {
+        "path": "root_polynomial/fullspark/native_full_spark_sparse_spectral_clock_uncertainty.md",
+        "sha256": "22e9aeb351305c72c9dff15a61c28bc46a05e809683474e5af74315306940e32"
+      }
+    ],
+    "audits": [
+      {
+        "path": "spectral/review_fullspark/independent_all_integer_clock_full_spark_review.md",
+        "sha256": "59bbadec7d61fcbfe29f1096397a4c63575f6c05bc85930739c15369cef96067"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "root_polynomial/fullspark/verify_native_full_spark_clock_uncertainty.py",
+        "sha256": "310ed6f186680db03255f1a1df8fd2c9182bcfc643ee3ebd1b464a85bcfeb3e8"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "root_polynomial/fullspark/NativeFullSparkClockFinite.lean",
+        "sha256": "e5bda4666fcef3008e457a1391ab3eaab3036c480cde1070a41aebb4509480bf"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "root_polynomial/fullspark/fullspark-python.json",
+        "sha256": "65d86fdf23ff897a29e4aa35fd2167be3c966ee33d36f9cf69b3ac84c3eaeb92"
+      },
+      {
+        "path": "root_polynomial/fullspark/fullspark-lean.log",
+        "sha256": "46a995a2f3a3ae0c0180374da387bcb4fcc1b562e3eb55239317cc9644b0553e"
+      },
+      {
+        "path": "spectral/review_fullspark/independent-fullspark.json",
+        "sha256": "31bcf99049bec288890f26f3a2282cef2d84176e52d7f5c4277a2ed1349b6f59"
+      }
+    ],
+    "dependencies": [
+      "BGS-FM-008",
+      "BGS-TRACE-1115",
+      "BGS-TRACE-1387",
+      "BGS-TRACE-2209",
+      "BGS-TRACE-2217"
+    ],
+    "externals": [
+      "EXT-POPESCU-2023"
+    ],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "spectral/review_fullspark/independent_fullspark_minor_controls.py",
+        "sha256": "15aa8dcc2cbc8823324435698af0fc69474a1f9e2fd297a3bfbc96fd77875caf"
+      }
+    ]
+  },
+  "2237": {
+    "title": "Dependent integer-polynomial powers of the literal spectrum have a complete local Poisson branch law, with common-origin splitting",
+    "scope": "N=41^n, fixed finite polynomial list including dependencies, use a single common long-clock limit at fixed N before N grows. Fixed origins: exactly shared preimages of proportional full polynomials share limiting points, O(1/log N) TV on bounded windows. One independent common Haar origin: all distinct polynomials asymptotically independent, identical ones remain copies. Not local statistics of the original unpowered spectrum.",
+    "proofs": [
+      {
+        "path": "spectral/clockclusters/native_dependent_polynomial_clock_poisson_cluster_classification.md",
+        "sha256": "56486c3c1277e3245aeda4df1e296bb06a24ae9439f954e0d356b5c4dd032a97"
+      }
+    ],
+    "audits": [
+      {
+        "path": "signed/spectral29_dependent_clock_clusters_independent_signed_review.md",
+        "sha256": "4b3c82b7916746fe5cf8f2dc81cb1728e275b4d68e053866bb97530ff2e307b2"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "spectral/clockclusters/verify_native_dependent_clock_clusters.py",
+        "sha256": "49ef39a520794761fc7eff851a012edd9fbeaa82a2c6d32bdc0eee16f5ff7041"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "spectral/clockclusters/NativeDependentClockClusterFinite.lean",
+        "sha256": "7c935a83820ada8cfff88dc1b3a856aa74e8f549bbd7cac5fc1b614e3b362ca9"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "spectral/clockclusters/cluster-finite.json",
+        "sha256": "960fa33be425c737236f940eeebf85beccd6c359397a3e339e18d6231faf0e8c"
+      },
+      {
+        "path": "spectral/clockclusters/cluster-lean.txt",
+        "sha256": "5c337064d65fbd3e96ca200e45e32f8e2c2648989a5d1d577edf3c31c2b16f22"
+      },
+      {
+        "path": "signed/independent-dependent-clock-clusters.json",
+        "sha256": "47a6e1360ec1abd86023fec30776a3668750b2e732a729606fa97c743819cb7e"
+      }
+    ],
+    "dependencies": [
+      "BGS-FM-001",
+      "BGS-TRACE-2217",
+      "BGS-TRACE-2218",
+      "BGS-TRACE-2226"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "signed/independent_dependent_clock_clusters.py",
+        "sha256": "d2dc91898cb5a959b081557a46291683a58d3e6aba71022aacf88ae260654330"
+      }
+    ]
+  },
+  "2238": {
+    "title": "Arbitrary-multiplicity confluent eigenvalue sampling at every nonzero algebraic native pin",
+    "scope": "Every odd N with 7 not dividing N, any distinct integer observation dates, nonzero algebraic t, and arbitrary multiplicities summing to q (q may exceed N). Exact invertibility and sharp temporal/spectral zero counts, independent algebraic masks when each group has all its maximal minors nonzero. Separate masks are gated observations. Neither numeric condition numbers nor arbitrary complex spectra are covered.",
+    "proofs": [
+      {
+        "path": "spectral/confluent/native_confluent_spectral_clock_interpolation_and_exact_multiplicity_uncertainty.md",
+        "sha256": "2cc1d274206ca35ba8f9c9a83b8491a1d012931593ee86c3bfeef59bebba5b25"
+      }
+    ],
+    "audits": [
+      {
+        "path": "geometry/review_confluent/independent_confluent_native_clock_and_unitary_countermodel.md",
+        "sha256": "25ccf729cba7fb92a7054a5e13e9e43464894bc93b13db49cf2fcd8bc437878d"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "spectral/confluent/verify_native_confluent_spectral_uncertainty.py",
+        "sha256": "54b4b57a724b8c605ec0a4fcae2ae60aa0329842012f947d24afa2f7434f132d"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "spectral/confluent/NativeConfluentSpectralClockFinite.lean",
+        "sha256": "f86d9626e01984b49890f182aa7fe54931e59f93052250d74fa05ab5d4cbf4a0"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "spectral/confluent/confluent-finite.json",
+        "sha256": "505f96d167b777cb9537e36cce070651c7beb6e5a06c14ec74bd695a099cc71b"
+      },
+      {
+        "path": "spectral/confluent/confluent-lean.txt",
+        "sha256": "2e91e9f7de4cd81b65cca9fd77b954c6c400babfc6f4b2f2ed914580ed6cfa55"
+      },
+      {
+        "path": "geometry/review_confluent/finite.json",
+        "sha256": "763136f3003da48cf95db972a482ecd5fc0164a6083117fb2723f67f921ba860"
+      }
+    ],
+    "dependencies": [
+      "BGS-FM-008",
+      "BGS-TRACE-1115",
+      "BGS-TRACE-1387",
+      "BGS-TRACE-2236"
+    ],
+    "externals": [
+      "EXT-POPESCU-2023"
+    ],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "geometry/review_confluent/verify_actual_confluent_logic_independent.py",
+        "sha256": "17aa4b31a157f2c757bba4e7636272d18bdef88c006ee3120a281d1d5ab20beb"
+      }
+    ]
+  },
+  "2239": {
+    "title": "A single microscopic maximal-occupancy criterion for one complete band fluctuation and its two-sided variance scale",
+    "scope": "All native tower dimensions and comparison unitaries with M_N=o(N). A single shared Haar or true fixed balanced-design probe is asymptotically Gaussian iff NM_N/s tends to zero; s² comparable to N² times localized ordered-pair mass plus squared row-field norm. Pure M_N/sqrt(B_N) criterion only under specified additional bound on the physical band mean. No actual limiting value of the diagnostic or mean is claimed.",
+    "proofs": [
+      {
+        "path": "handoff/fluct29/native_single_occupancy_iff_and_variance_mass_law.md",
+        "sha256": "aad3c40d20649e5a857adb6cc8779a18df4781c4d14030ca8598feb4e997356f"
+      }
+    ],
+    "audits": [
+      {
+        "path": "fundamental/audits/independent_scalar_occupancy_iff_and_band_mass_review.md",
+        "sha256": "e16c1e53eb0461cb6c40b8586f6324a14f4920a3fc3f0c4e5a1cb974f96cda5d"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "handoff/fluct29/verify_single_occupancy_calibration.py",
+        "sha256": "e2cde94f56fae44bdc1305da2e49ce448bc76bed2eb92725e52fe76bb4badfdc"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "handoff/fluct29/NativeSingleOccupancyFinite.lean",
+        "sha256": "dc034d835f33e60cf5f4dbd36be3154162b99b5f90b3f99eeef3c3d9d83a3d9a"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "handoff/fluct29/occupancy-python.json",
+        "sha256": "8a2b1f6ee8614070c3a8957e71baa71e5d5219661d4add91f66e77ad407b15fe"
+      },
+      {
+        "path": "handoff/fluct29/occupancy-lean.log",
+        "sha256": "7e6e43c077e140a9578dc30ea63203c3e11876a657ef26d292e43c8a1c4de29c"
+      },
+      {
+        "path": "fundamental/audits/independent_single_occupancy_mass.json",
+        "sha256": "4ef25861b3008783fbcbec0e6afc3c684d5aee72e7e30a64fdd4b9104cdcd4a6"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2229",
+      "BGS-TRACE-2234"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "fundamental/audits/independent_single_occupancy_mass.py",
+        "sha256": "4d70fa613ed994657d6937ac02b3793546138c0ac74f11333a5b518a5db39d1e"
+      }
+    ]
+  },
+  "2240": {
+    "title": "Uniform complex long-trace waveform excludes isolated Dirichlet sites and forces a positive-jump shape for true band-fluctuation limits",
+    "scope": "Positive canonical kernel, M_N=o(N), actual tower covered; uniform complex waveform over all centers O((M_N/N)^(1/4)+N^(-1/10)) in the intrinsic fluctuation normalization. Actual marked laws only weakly compared. Every limiting jump is positive, Gaussian limit iff skew tends to zero; all limit lower tails sub-Gaussian and non-Gaussian right tails have exact exponential slope. Finite growing-threshold tails, positivity of the support and Sine pair law are not asserted.",
+    "proofs": [
+      {
+        "path": "fundamental/native_complex_long_trace_waveform_and_no_site_spikes.md",
+        "sha256": "7a9c8dbae1c0449849bad236e57289ba7e5514e87e462703f3ce30921f721ebd"
+      },
+      {
+        "path": "fundamental/native_positive_band_fluctuations_skew_and_one_sided_levy_law.md",
+        "sha256": "0a075ce32bddf297885bf5a00d92de09adff29aba5a7f0ac0b8c21795a59f61a"
+      }
+    ],
+    "audits": [
+      {
+        "path": "handoff/fluct29/independent_complex_waveform_and_positive_jump_review.md",
+        "sha256": "06614391f835cf3552e40a3137d5bc35708013362d923637637849ad9b5e4e4c"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "fundamental/verify_native_complex_waveform_and_positive_jump.py",
+        "sha256": "bc3e0874b8f729178e310c1af80ed9664f98b454ee76af1a7884b04ec5827270"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "fundamental/NativeWaveformPositiveJumpFinite.lean",
+        "sha256": "c5b0dc9e9c1546dac1ddb8aad08b0855ae11cf8643e73751f7002a0f656d487c"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "fundamental/native_complex_waveform_jump_controls.json",
+        "sha256": "857d51c7dc6c693fb65496f5dc6d9697549c721827452f8e69063aff352bfe10"
+      },
+      {
+        "path": "fundamental/NativeWaveformPositiveJumpFinite.axioms.txt",
+        "sha256": "9752d7faea9f45a2d7e1509d54f083cdd9924fa08c1165d186092b6ff5052756"
+      },
+      {
+        "path": "handoff/fluct29/complex-waveform-levy-independent.json",
+        "sha256": "b3210f76957e817fa4129998333fab9d080929545b3e6c7277169392564a70d3"
+      },
+      {
+        "path": "handoff/fluct29/complex-waveform-author-replay.json",
+        "sha256": "857d51c7dc6c693fb65496f5dc6d9697549c721827452f8e69063aff352bfe10"
+      },
+      {
+        "path": "handoff/fluct29/complex-waveform-author-lean.log",
+        "sha256": "63f3e16bf0258e2cc0ab3010eb1830723df9bb85097b7b72b0137b9be25a78e9"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2234",
+      "BGS-TRACE-2239"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "handoff/fluct29/verify_complex_waveform_levy_independent.py",
+        "sha256": "9b3121358837c5e88c8a82ac446c0a0df10a9419fa4c98da254289b48d1aa8a5"
+      }
+    ]
+  }
+}

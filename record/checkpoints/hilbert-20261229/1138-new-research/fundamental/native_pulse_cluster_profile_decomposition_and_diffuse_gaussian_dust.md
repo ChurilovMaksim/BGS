@@ -1,0 +1,64 @@
+# Geometric concentration–compactness of the entire coherent pulse path for arbitrary deterministic spectra
+
+Use the path $Z_N$ of 3c47b521, original or arbitrary passive spectrum, and one genuine fixed-degree balanced short design as there. This result identifies *which spatial configurations* generate non-Gaussian path modes; it is not merely spectral diagonalization of a single observed quadratic form. Write $x_a=N\theta_a$ on the unfolded circle of length $N$, $B_N=\#\{(a,b):|x_a-x_b|_N\le1\}$ (all ordered labels), $b_N=B_N/N\ge1$, and
+\[
+ \Gamma_N=\frac1{B_N}\sum_{a,b,k}\delta_{x_a-x_b+kN}.
+\]
+Unlike the normalization for the Sine₂ target, this normalization gives translation-bounded pair measures for **every** spectrum, including arbitrary crowding. There is no assumption $M_N=o(N)$ here. Along any sequence $N\to\infty$ the following holds after a further subsequence.
+
+1. $\Gamma_N$ converges vaguely to an even positive translation-bounded $\Gamma$. There is an at most countable list of nonzero local cluster profiles $\rho_r$ on $\mathbb R$, obtained by translating the unfolded spectrum around separated high-occupancy bins and dividing its counting measure by $\sqrt{B_N}$. The distinct chosen centers drift apart on the unfolded circle. The cluster autocorrelations exist locally and
+\[
+       \Gamma_{\rm dust}=\Gamma-\sum_r\rho_r*\widetilde\rho_r\ge0,
+       \qquad \widetilde\rho_r(E)=\rho_r(-E).                        \tag{1}
+\]
+2. For $I_t(x)=\int_0^t e^{2\pi i u x}du$, define the Hermitian kernel operator $T_{r,t}$ on $L^2(\rho_r)$ with kernel $I_t(y-x)$ (or its transpose, provided one convention is used throughout). It is positive semidefinite and Hilbert–Schmidt; it need not be trace-class. Use independent circular complex Gaussian white noises on these spaces. For a Hermitian Hilbert–Schmidt operator $T$, $\mathcal Q_r(T)$ denotes the **centered** quadratic Gaussian integral, defined in $L^2$ by finite-rank approximation; in an eigenbasis it is $\sum_j\lambda_j(|g_j|^2-1)$. The same white noise is used at every $t$ in a profile. Then as a path on every compact time interval,
+\[
+     \frac{Z_N(t)}{\sqrt{b_N}}\ \Longrightarrow\
+         G_{\rm dust}(t)+\sum_r\mathcal Q_r(T_{r,t}),                 \tag{2}
+\]
+where the centered real Gaussian $G_{\rm dust}$ is independent of every cluster field, with covariance
+\[
+   E G_{\rm dust}(t)G_{\rm dust}(s)=\int I_t(x)\overline{I_s(x)}\,d\Gamma_{\rm dust}(x).
+\]
+The integral is real by symmetry. The sum in (2) is in $L^2$ at each time and has locally Hölder versions for every exponent below $1/2$. Convergence is in the little Hölder path topology of each such exponent, or locally uniformly at exponent zero. Subsequence extraction, including profile translations and their order, is not asserted unique. The representation determines the limiting path law and does not assert that every putative decomposition can occur for the literal quantization.
+
+## Extracting the physical profiles
+
+Partition the circle into its $N$ half-open unit bins and let $m_i$ denote their occupancies divided by $\sqrt{B_N}$. Then $\sum_i m_i^2\le1$. In each displacement shell of width one the ordered-pair mass of $\Gamma_N$ is bounded by an absolute constant (each cyclic bin shift costs at most $\sum_i m_i^2$). This proves vague subsequential compactness of $\Gamma_N$. Rank the bins by decreasing $m_i$, with a deterministic tie break. Extract diagonally so their masses converge at every fixed rank, all pairwise integer center differences either eventually equal a fixed integer (after taking shortest representatives) or diverge in circular distance, and their translated counting measures divided by $\sqrt B_N$ converge vaguely. Such local measures are uniformly bounded on compact sets by the bin bound; use periodically continued lifts around their centers. Group ranks at bounded separation. One representative per group with nonzero vague profile gives the list above. A group of ranks of limiting zero mass can carry a nonzero profile only if some bounded neighboring bin has a positive limiting mass, hence bounded rank and is in that same group. The $(J+1)$-st largest bin mass is at most $(J+1)^{-1/2}$ at every $N$.
+
+For fixed finitely many distinct representatives take disjoint windows of radius $R$ at their centers; at fixed $R$ these are disjoint for large $N$. Choose radii with endpoints carrying no limiting atom. For each nonnegative compactly supported continuous displacement test, $\Gamma_N$ dominates the contribution of the pairs within each of these individual windows. After taking the local vague limit (including product measures on each compact window) and then increasing $R$, we get (1) by monotone convergence and then by increasing the finite list. Every profile therefore has square-summable local cell masses, and their squares are summable also **over profiles**: $\sum_{r,i}\rho_r([i,i+1))^2\le\Gamma([-1,1])<\infty$. This allows infinite-mass profiles as long as their local squared masses are summable.
+
+## The cycle traces: a step detecting exactly the exceptional clusters
+
+Fix a real linear combination of times. For integer clocks $j_alpha=\lfloor Nt_\alpha\rfloor$, its normalized quadratic observation in df04258d has matrix entries
+\[
+ A_N(a,b)=\frac1{\sqrt{B_N}}k_N(x_b-x_a),\qquad
+ k_N(x)=\sum_\alpha c_\alpha N^{-1}\sum_{h<j_\alpha} e^{2\pi i hx/N}.
+\]
+Depending on the conjugation convention the transposed matrices have the same joint quadratic laws, since a common coordinatewise conjugation preserves the circular Gaussian. The kernels converge locally uniformly to $k=\sum_\alpha c_\alpha I_{t_\alpha}$ and satisfy $|k_N(x)|\le C/(1+|x|_N)$, $|k(x)|\le C/(1+|x|)$. Thus $\|A_N\|_F$ is bounded uniformly. Its second trace tends to $\int |k|^2d\Gamma$ by shell summability. We claim, for every integer $p\ge3$,
+\[
+                 \operatorname{Tr}A_N^p\longrightarrow
+                   \sum_r\operatorname{Tr}T_r(k)^p .                \tag{3}
+\]
+Here $T_r(k)$ has kernel $k(y-x)$. This is stronger than diagonalizing first and giving no geometrical interpretation of the resulting modes.
+
+First smoothly and evenly cut off every kernel outside displacement $2L$, retaining it fully on $[-L,L]$, with $L$ fixed. The normalized squared Hilbert–Schmidt loss is $O(1/L)$ uniformly in $N$, by shell summation. The same bound holds for the **sum** of squared losses of all $T_r$ by (1). All squared full Hilbert–Schmidt norms are uniformly summable. Telescoping powers at $p\ge2$ (two Frobenius factors and the rest bounded in operator norm) and Cauchy over $r$ give $O_p(L^{-1/2})$ total price in (3). Positive definiteness of the cutoff kernel is not needed; it remains Hermitian. Trace-cycle integrals for a Hermitian Hilbert–Schmidt kernel at $p\ge2$ follow by finite-window, finite-rank approximation, or by iterated kernel multiplication when bounded and of finite range, followed by Hilbert–Schmidt convergence. Absolute integrals are bounded likewise by using the absolute kernel and two Frobenius factors.
+
+For the remaining finite-range kernels, suppress the top $J$ bins as follows. Around each of their unit bins choose a translated continuous cutoff vanishing on its closed bin and equal to one beyond distance one from that bin. Multiply these $J$ cutoffs to form $h_N\in[0,1]$. The trace of the completely suppressed matrix $(h_N A_N h_N)^p$ is bounded by $C_{L,p}(J+1)^{-(p-2)/2}$: each of its absolute row sums is bounded by $C_L/\sqrt{J+1}$ from the finite range and remaining cell occupancies (rows touching a zero factor vanish), whereas its squared Frobenius norm is uniformly bounded. This is precisely where $p\ge3$ is needed: the second moment can remain in diffuse configurations.
+
+In the complementary part of the full trace-cycle integral the integrand is multiplied by $1-\prod_{a=1}^p h_N(x_{i_a})^2$. Therefore one of its vertices is near a top bin, and all its vertices are within $2pL+O(1)$ of that bin. Group the first $J$ bins into their bounded-separation classes. Different classes are eventually disjoint at this fixed observation radius, so each contribution passes directly by local vague convergence of product measures and local uniform convergence of the continuous kernels/cutoffs to the corresponding cluster contribution. The cutoffs associated to the bounded center differences eventually have fixed integer displacements. The cutoff difference has compact support in the translated variables on each group; it may be multiplied by a larger fixed continuous window identically one there. This avoids any assumption that bin boundaries have zero limiting mass. A class with zero profile contributes zero.
+
+As $J\to\infty$, these complementary cluster integrals capture each complete cluster trace: on any fixed compact neighborhood of its representative, the total surviving $h_N^2$-weighted mass is $O(R/\sqrt{J+1})$ before passage to the limit (there are $O(R+1)$ bins in a radius-$R$ window). Thus no local positive mass escapes the increasing family of rank cutoffs. The cutoff products are nonincreasing with $J$ and different profiles have disjoint far-away representatives. For rigor in summing signed traces, dominate their absolute finite-range cycle integrals by $C_{L,p}\sum_i\rho_r([i,i+1))^2$: choose a first bin; all other bins are within $O(pL)$, all such individual masses are bounded, and Cauchy for the remaining pair over finitely many shifts gives the bound. These majorants are summable over $r$ by (1). Taking first $N\to\infty$, then $J\to\infty$, and finally $L\to\infty$ proves (3). No finitely many high bins are presumed to contain the bulk of second-order mass.
+
+## Identification of the path law
+
+For standard circular Gaussians, $q_{A_N}(G)$ has cumulants $(p-1)!\operatorname{Tr} A_N^p$ at $p\ge2$ and mean zero. The same applies to every centered Hilbert–Schmidt quadratic integral by approximation; the isometry $E[\mathcal Q(T)\mathcal Q(S)]=\operatorname{Tr}(TS)$ defines the integral linearly even for noncommuting families. The cluster fields in (2) therefore account for all cumulants of orders at least three by (3). Their variance contribution for the chosen time combination is $\sum_r\int|k|^2d(\rho_r*\widetilde\rho_r)$, finite by (1); the missing nonnegative variance $\int|k|^2d\Gamma_{\rm dust}$ is exactly the independent Gaussian term. This construction is consistent jointly for all times by the displayed covariance and common white noise. The normalized eigenvalue squared sums are bounded, giving a uniform exponential moment in a fixed neighborhood of zero for every chosen time combination of the Gaussian quadratic laws and their stated limit. Moment determination/Cramér–Wold and the complete-diagonal comparison df04258d now identify all native finite-dimensional limits. The normalized response has $p$-norm of any increment at most $C_{b,p}|t-s|^{1/2}$ on compact intervals by the short-span estimate in 3c47b521 (the normalization removes $b_N$). Dyadic chaining as there gives relative tightness in the asserted path topologies and continuous versions of the limit. No upper estimate on the actual unnormalized pin or full microscopic point-process law follows merely from this decomposition.
+
+## An exactly interpretable square-root tooth
+
+For an explicit passive example fix $c>0$, take $M=\lfloor c\sqrt N\rfloor$ coincident eigenphases at zero and the remaining $K=N-M$ roots of unity of order $K$. Their possible shared zero is counted with multiplicity. For large $N$, bulk spacing exceeds $1/N$, so $B_N/N\to1+c^2$ (bulk self-pairs, $M^2$ tooth pairs, $O(M)$ cross pairs). In fixed unfolded windows the bulk pair measure normalized by $B_N$ tends to $(1+c^2)^{-1}\sum_{k\in\mathbb Z}\delta_k$; each fixed multiple of the bulk spacing $N/K\to1$ occurs $K$ times. The ordered cross mass vanishes on compact sets. There is exactly one nonzero normalized local profile, $c(1+c^2)^{-1/2}\delta_0$. Its quadratic mode is $c t(E-1)/\sqrt{1+c^2}$, $E\sim\mathrm{Exp}(1)$. The Gaussian remainder has the explicit representation
+\[
+ G_{\rm grid}(t)/\sqrt{1+c^2},\qquad
+ G_{\rm grid}(n+r)=nW(1)+W(r)\quad(n\in\mathbb Z_{\ge0},\ 0\le r\le1),
+\]
+for a standard real Brownian motion $W$ on $[0,1]$, independent of $E$. Indeed Parseval on $[0,1]$ gives $\sum_{k\in\mathbb Z} I_r(k)\overline{I_s(k)}=\min(r,s)$ there, and for $n+r$ its Fourier coefficients are those of $n+\mathbf1_{[0,r]}$. Thus a coherent square-root tooth yields precisely one independent exponential slope on top of a periodically repeated Brownian increment path, not an unexplained non-Gaussian error. For Sine₂ pair convergence the small-separation repulsion in 3c47b521 forces all these profiles to vanish; (2) then consists entirely of Gaussian dust with the normalization appropriate to $b_N$. This is a geometric classification for arbitrary spectra and not a claim that the example is the literal tower.

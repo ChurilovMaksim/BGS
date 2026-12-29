@@ -1,0 +1,70 @@
+{
+  "base": "966e2b9e0087f841a31f9e8fb34c1defd62a79e0",
+  "frozen_manifest_sha256": "6907efcbd21a66967801d51061767ae48df5d91368b4d5c531985db00718229e",
+  "original_assets_checked": 80,
+  "canonical_differences": [
+    [
+      "2229",
+      "verifiers",
+      [
+        "--- \n",
+        "+++ \n",
+        "@@ -2,2 +2,4 @@\n",
+        " biased noncentral adjoint ensemble whose actual covariance is whitened.\"\"\"",
+        "+if not __debug__:",
+        "+    raise RuntimeError('optimized Python prohibited')",
+        " from fractions import Fraction as Q"
+      ]
+    ],
+    [
+      "2234",
+      "verifiers",
+      [
+        "--- \n",
+        "+++ \n",
+        "@@ -2,2 +2,4 @@\n",
+        " small genuine Haar probe tests, and finite microscopically crowded Fourier-silent teeth.\"\"\"",
+        "+if not __debug__:",
+        "+    raise RuntimeError('optimized Python prohibited')",
+        " from fractions import Fraction as Q"
+      ]
+    ]
+  ],
+  "equation_locators": {
+    "Kontoyiannis\u2013Harremo\u00ebs\u2013Johnson Bernoulli bound": [
+      3
+    ]
+  },
+  "global_lean_import_reuse": {
+    "import Bgs.NativeClockPoissonScoreFinite": 1,
+    "import Bgs.NativeHeterogeneousClockFinite": 1,
+    "import Bgs.NativeTrueModulusMultiplexFinite": 1,
+    "import Bgs.NativeConvexSusceptibilityFinite": 1,
+    "import Bgs.NativeUniformResponseProcessFinite": 1,
+    "import Bgs.NativeUniversalPulseDictionaryFinite": 1,
+    "import Bgs.NativeForwardPolarizationSparseFinite": 1,
+    "import Bgs.NativeLateWeylFrameFinite": 1,
+    "import Bgs.NativeBandFluctuationFinite": 1
+  },
+  "external_primary_byte_hash_and_counts": {
+    "EXT-KONTOYIANNIS-HARREMOES-JOHNSON-2005-POISSON-ENTROPY": {
+      "sha256": "f9864d0b120e8b431e258ef772929cafba7ff5b61a05d16a8675bd653383cf57",
+      "pages": 15,
+      "locators": [
+        3
+      ]
+    }
+  },
+  "preserved_claims": 2162,
+  "current_claims": 2171,
+  "preserved_external_contracts": 172,
+  "total_contracts": 173,
+  "old_external_metadata_count": 172,
+  "new_external_metadata_count": 173,
+  "added_direct_and_transitive_impact_count": [
+    2,
+    490
+  ],
+  "nine_dependency_closure_size": 895,
+  "scope": "local exact working tree preflight, not CI or strict PDF"
+}

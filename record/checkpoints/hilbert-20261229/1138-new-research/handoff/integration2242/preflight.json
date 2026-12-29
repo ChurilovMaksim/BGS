@@ -1,0 +1,60 @@
+{
+  "base": "b9e224366d9499c32efbd76280d571a5089549ee",
+  "frozen_manifest_sha256": "ca5bb67359a1904fa17565d59691986448a7d8d5bdc6bc5974b534c7581bb8c0",
+  "original_assets_checked": 74,
+  "canonical_differences": [
+    [
+      "2240",
+      "verifiers",
+      [
+        "--- \n",
+        "+++ \n",
+        "@@ -2,2 +2,4 @@\n",
+        " noncentral one-sided L\u00e9vy cumulants from raw Gaussian scalar moments.\"\"\"",
+        "+if not __debug__:",
+        "+    raise RuntimeError('optimized Python prohibited')",
+        " from fractions import Fraction as Q"
+      ]
+    ],
+    [
+      "2241",
+      "verifiers",
+      [
+        "--- \n",
+        "+++ \n",
+        "@@ -2,2 +2,4 @@\n",
+        " real spectral pulse/Gram comparisons; finite CUE variance and repulsion guards.\"\"\"",
+        "+if not __debug__:",
+        "+    raise RuntimeError('optimized Python prohibited')",
+        " from fractions import Fraction as Q"
+      ]
+    ]
+  ],
+  "equation_locators": {
+    "new_external_contracts": 0,
+    "explicit_ERR-144_attribution": "8d824d09dddb3c83ffebcee11e2d974a4f59592cc8f8b8fa61d833ebbcd0baca"
+  },
+  "global_lean_import_reuse": {
+    "import Bgs.W6TrueOrbitLevelTwoFinite": 1,
+    "import Bgs.NativeFullSparkClockFinite": 1,
+    "import Bgs.NativeDependentClockClusterFinite": 1,
+    "import Bgs.NativeConfluentSpectralClockFinite": 1,
+    "import Bgs.NativeSingleOccupancyFinite": 1,
+    "import Bgs.NativeWaveformPositiveJumpFinite": 1,
+    "import Bgs.NativeWholeDiagonalSinePathFinite": 1,
+    "import Bgs.W6TruePathModerateFinite": 1
+  },
+  "external_primary_byte_hash_and_counts": {},
+  "preserved_claims": 2171,
+  "current_claims": 2179,
+  "preserved_external_contracts": 173,
+  "total_contracts": 173,
+  "old_external_metadata_count": 173,
+  "new_external_metadata_count": 173,
+  "added_direct_and_transitive_impact_count": [
+    6,
+    435
+  ],
+  "eight_dependency_closure_size": 895,
+  "scope": "local exact working tree preflight, not CI or strict PDF"
+}
