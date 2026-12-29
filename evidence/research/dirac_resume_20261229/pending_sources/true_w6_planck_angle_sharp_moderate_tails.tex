@@ -1,0 +1,246 @@
+% Full exposition of native_true_w6_planck_angle_sharp_moderate_tails.md
+% Frozen proof SHA256 c1dd4a9207b6d5a693955e4c3c2c0d2fc63685ca02c9d1de66b96289c113d589
+\begingroup\sloppy\setlength{\emergencystretch}{3em}
+\subsection{Planck-scale angular detection and sharp radial tails of genuine primitive W6 coefficients}
+
+Use the original zero-characteristic unitary at the literal coupling, in odd dimension
+\(N\) with \(N<m<2N\). Let \(\mathcal P_m\) be the rooted primitive classical
+points of exact period \(m\), and let \(\beta_x\) be the actual W6 root phasor.
+Write
+\[
+ L_x=\log|\beta_x|,\qquad \theta_x=\arg(\beta_x)/(2\pi)\pmod1,
+ \qquad \phi=\log J^u F,\qquad \Pi(q)=P_F(-q\phi/2).
+\]
+Set \(Z(q)=\sum_{x\in\mathcal P_m}e^{qL_x}\) and let \(\Pr_q\) be the
+corresponding positive probability. The once-counted phasor of a primitive
+geometric orbit is \(z_\gamma=m\beta_\gamma\). Below \(q\) varies on a fixed
+slightly enlarged compact interval containing \([0,2]\), such as
+\([-1/8,17/8]\). Constants are for the fixed map; the proved strictly positive
+variance need not give a modest numerical onset.
+
+\paragraph{Conditional central law.}
+There exists \(c>0\) such that every nonnegative real trigonometric
+polynomial \(G\) on the unit circle of mean one and degree at most \(cN\)
+satisfies
+\[
+ \sup_y\left|\Pr_{q,G}
+ \left(\frac{L-m\Pi'(q)}{\sqrt{m\Pi''(q)}}\le y\right)-\Phi(y)\right|
+ \le C m^{-1/2}.                                                   \tag{1}
+\]
+Here \(\Pr_{q,G}\) means tilt by \(G(\theta)\) and normalize, and
+\(\Phi\) is the standard normal distribution function. The bound is uniform
+over all those detectors, including Fej\'er kernels with peak of order \(N\)
+and arbitrarily moving centers. There is also exponential total-variation
+independence for each fixed nonnegative Schwartz density \(g\) with Fourier
+transform supported in a sufficiently small fixed neighborhood of zero in
+the \emph{unscaled} \(L\) variable: the densities
+\(\sum_x\Pr_{q,G}(x)g(y-L_x)\) and \(\sum_x\Pr_q(x)g(y-L_x)\)
+differ by \(O_g(e^{-c'm})\) in \(L^1(dy)\). This convolution specifies a
+family of deterministic tests; no smoothing is applied in (1) or in the tails
+that follow.
+
+\paragraph{Sharp moderate tails.}
+For \(t=t_N\ne0\), \(|t|\to0\), \(|t|\sqrt m\to\infty\), put
+\[
+\begin{aligned}
+ x_t&=\Pi'(q+t),&v_t&=\Pi''(q+t),&
+ H_t&=\{t(L-m x_t)\ge0\},\\
+ J_t&=t x_t-\Pi(q+t)+\Pi(q),&
+ T_t&=\frac{e^{-mJ_t}}{|t|\sqrt{2\pi m v_t}},&
+ \epsilon_t&=|t|+(mt^2)^{-1}+N^{-1}.
+\end{aligned}
+\]
+Then
+\[
+ \Pr_{q,G}(H_t)=T_t(1+O(\epsilon_t)),\qquad
+ \mathbb E_q[G(\theta)\mathbf1_{H_t}]=T_t(1+O(\epsilon_t)).         \tag{2}
+\]
+Every hard arc \(I\), of normalized length \(|I|\), satisfies uniformly
+\[
+\begin{aligned}
+ \Pr_q(H_t,\theta\in I)
+  &=T_t\{\,|I|+O(\epsilon_t|I|+N^{-1})\,\},\\
+ \mathbb E_q[e^{2\pi i\theta}\mathbf1_{H_t}\mathbf1_I(\theta)]
+  &=T_t\left\{\int_I e^{2\pi i u}\,du+O(\epsilon_t|I|+N^{-1})\right\}.
+\end{aligned}                                                       \tag{3}
+\]
+In particular \(N|I|\to\infty\) suffices for the first estimate to be relative;
+the product \(T_t|I|\) itself may be much smaller than \(1/N\). We do not
+assert this sharp prefactor for nonvanishing \(t\).
+
+\paragraph{Signed physical application.}
+At \(q=1\) choose separately \(t_+,t_-\) as above and disjoint arcs
+\(I_+,I_-\). Let \(A_\pm\) denote all genuine geometric primitives in the
+respective angle and radial tail. Define
+\(J(I)=\int_I e^{2\pi i u}\,du\).
+The complete ordered cross sum is
+\[
+\begin{aligned}
+ \sum_{\gamma\in A_+,\,\eta\in A_-}z_\gamma\overline{z_\eta}
+  &=Z(1)^2 T_{t_+}T_{t_-} (J(I_+)+E_+)
+                    (\overline{J(I_-)}+E_-),\\
+ |E_\pm|&\le C(\epsilon_{t_\pm}|I_\pm|+N^{-1}).
+\end{aligned}                                                       \tag{4}
+\]
+For opposite centers a half-turn apart and widths \(N^{-1}\ll d_\pm\le1/4\)
+(with \(Nd_\pm\to\infty\)), the negative real subtotal is therefore asymptotic to
+\[
+ e^{2m\Pi(1)} T_{t_+}T_{t_-}\,
+              \frac{\sin(\pi d_+)\sin(\pi d_-)}{\pi^2}.
+\]
+All primitive pairs satisfying those conditions are retained; phases are not
+resampled. On the full circle the angular integral vanishes, and the allowed
+absolute error after undoing the normalization dwarfs the missing order-one
+plateau. Neither \(V_N\), its unfiltered signed complement, the eigenangle
+law, nor the wrapped radial cell with frequency \(K=N\) of
+TRACE-2225/2235/2242 is evaluated here.
+
+\subsubsection{Native zero harmonic and its rate}
+The exact angular Wiener cap is TRACE-625, (W1)--(W6), with the power
+extension of TRACE-1915, (1)--(5). The earlier weak joint result of the
+project already gives Haar angle times Gaussian log-modulus at squared
+weights. In bare coordinates let \(H=\log(3+2\sqrt2)\). On the fixed-root
+group the true \(L\) has an extension \(-mH/2+A\) with
+\(\|A\|_{\mathcal A}\le\omega m\), \(\omega=0.00021\), in the Fourier
+Wiener norm. For every integer \(k\ne0\) and finite-group multiplier \(D\),
+\[
+ \left|\sum_{x\in\mathrm{Fix}}|\beta_x|e^{2\pi i k\theta_x}D(x)\right|
+       \le C |k|N e^{C_1|k|}\|D\|_{\mathcal A}.
+\]
+This includes the physical transverse remainder. With \(u=-\phi/2\) in
+periodic sums, TRACE-1249, (2), and \(p_h-p_0=O(N^{-2})\) give
+\[
+                    |L-S_m u|\le C/N .                              \tag{5}
+\]
+For \(Z_{\rm cl}(s)=\sum_{x\in\mathcal P_m}\exp(s S_m u)\), uniformly in
+a small complex neighborhood of each real \(q\) in the stated interval,
+\[
+  Z_{\rm cl}(q+z)e^{-m\Pi(q)}
+    =e^{m[\Pi(q+z)-\Pi(q)]}+O(e^{-\eta m}).                           \tag{6}
+\]
+In particular the leading coefficient is one. On the mixing finite Markov
+coding this is the periodic trace estimate of Parry and Pollicott,
+\emph{Ast\'erisque} 187--188 (1990), proof of Theorem 5.5(ii), pp.\ 81--84,
+applied to \(qu-\Pi(q)\) and its complex perturbation \(zu\). The earlier
+weak-joint theorem, \S3, gives the representative-cylinder proof; the
+weighted-periodic-equidistribution source also gives its analytic form in
+(3.3). The finite rectangular partition of the linear toral automorphism
+has boundary in finitely many irrational stable or unstable leaves, each
+containing at most one rational toral point. Only finitely many periodic
+orbits can ever meet it, each with a uniformly bounded number of codings.
+From the above Wiener bound and (5), the classical weights \(e^{S_m u}\)
+lie between \(e^{-Hm/2-0.001m}\) and \(e^{-Hm/2+0.001m}\). The number of
+all roots is asymptotic to \(e^{Hm}\), while at most \(Cm e^{Hm/2}\)
+are imprimitive. Both boundary and imprimitive weights are exponentially
+small at the normalized pressure scale, also in a small complex neighborhood;
+this includes non-period-preserving symbolic fibers on the finite boundary
+cycles. Shrinking the neighborhoods and using compactness proves (6)
+uniformly for true primitive roots, with analytic error.
+
+The pressure variance \(v_q=\Pi''(q)\) is positive. Otherwise
+Parry--Pollicott Proposition 4.12 makes \(u\) cohomologous to a constant
+on the coding. Different physical unstable multipliers at the fixed points
+of FM-006 rule out the required periodic equality: every fixed point has
+a periodic lift of some period by the finite fiber. Consequently \(v_q\) is
+bounded below on the specified compact interval. From (5),
+\(Z(q)=e^{m\Pi(q)}(1+O(1/N))\), and normalized true and classical
+\(q\)-weights agree with pointwise relative error \(O(1/N)\).
+
+For centered \(S_m u\) divided by \(\sqrt{m v_q}\), Taylor expansion of
+(6) gives, on \(|y|\le a\sqrt m\) with fixed sufficiently small \(a>0\),
+a characteristic-function difference from the standard normal of
+\(O(m^{-1/2}|y|^3e^{-c y^2})\) plus the exponentially small analytic
+partition error. The third pressure derivative is uniformly bounded there,
+and the two centered exponents and the segment joining them have real part
+at most \(-c y^2\). After normalization, the error vanishes at zero and
+Cauchy's bound gives at most a polynomial times the same exponential for
+its derivative. Equivalently, one can truncate the smoothing integral at
+\(e^{-cm}\) using boundedness of the variables. Esseen's smoothing
+inequality at cutoff \(a\sqrt m\) gives Kolmogorov error \(O(m^{-1/2})\).
+The total-variation error for the weights is \(O(1/N)\), and the change to
+the standardized true observable costs \(O(1/(N\sqrt m))\) in its argument.
+Using bounded normal density proves (1) for \(G=1\); no high-frequency
+nonlattice premise is needed.
+
+\subsubsection{Simultaneous radial and angular Fourier bandwidths}
+For \(|b|\le b_0\) with sufficiently small fixed \(b_0>0\) and
+\(0<|k|\le cN\),
+\[
+ |\mathbb E_q e^{2\pi i k\theta+i b L}|
+   +m^{-1}|\mathbb E_q L e^{2\pi i k\theta+i b L}|\le C e^{-c'm}.     \tag{7}
+\]
+Use \(D=e^{(q-1+ib)L}\) in the exact cap. Its Wiener norm is bounded by
+\(\exp[-(q-1)Hm/2+(|q-1|+|b|)\omega m]\); the purely imaginary constant
+from \(-ibHm/2\) has no effect. The extra factor \(L\) costs \(O(m)\).
+The full-root normalization is at least
+\(c\exp[(1-q/2)Hm-|q|\omega m]\), and dropping imprimitive roots costs
+at most \(Cm^2\exp[-(H/2-2|q|\omega)m]\) in the normalized tests. Thus all
+\(cN\) harmonics, including the factor \(|k|N e^{C_1|k|}\), fit inside
+the strict exponential margin when \(c\) is small. A smaller \(b_0\) can
+serve both (6) and (7).
+
+Nonnegativity and mean one give \(|\widehat G(k)|\le1\). Summing (7) over
+the nonzero harmonics yields \(\mathbb E_qG(\theta)=1+O(e^{-c'm})\).
+On \(|b|\le b_0\) both the characteristic function of \(L\) and its first
+derivative for the normalized detected law differ exponentially little
+from the undetected ones. This remains true, up to polynomial factors,
+for the standardized variable on \(|y|\le a\sqrt m\). The normalized
+difference vanishes at zero, making the error in the smoothing integral
+exponentially small. Its truncation costs \(O(m^{-1/2})\), proving all of
+(1). For the convolution statement, multiply the characteristic-function
+difference by the fixed smooth transform of \(g\). Both the product and its
+derivative have exponentially small \(L^2\) norms. By Plancherel, the
+density difference \(d\) and \(y d\) have exponentially small \(L^2\) norms.
+Cauchy--Schwarz with \((1+y^2)^{-1/2}\) proves the stated \(L^1\) bound.
+
+\subsubsection{Undoing the exact tilt and removing angular smoothing}
+The change from \(q\) to \(q+t\) is exact since the same true \(L\) occurs
+in the weights and in \(H_t\). Under \(\Pr_{q+t,G}\) put
+\(Y=\operatorname{sgn}(t)(L-mx_t)/\sqrt{mv_t}\) and
+\(U=|t|\sqrt{mv_t}\). The remaining expectation is
+\(\mathbb E[e^{-UY}\mathbf1_{Y\ge0}]\). Its test has variation at most two,
+so (1) changes it from the standard normal integral by \(O(m^{-1/2})\),
+including any atom at zero. Scaling the integration variable gives
+\((2\pi)^{-1/2}U^{-1}(1+O(U^{-2}))\), using
+\(0\le1-e^{-z^2/(2U^2)}\le z^2/(2U^2)\). The absolute error becomes
+relative \(O(|t|)\). The other factors are
+\[
+ \frac{Z(q+t)}{Z(q)}e^{-tm x_t}
+ \frac{\mathbb E_{q+t}G}{\mathbb E_qG}
+       =e^{-mJ_t}(1+O(1/N)),
+\]
+which proves (2). The pressure rate cannot in general be replaced by its
+quadratic approximation throughout \(t=o(1)\).
+
+Let \(\nu\) be the angular probability conditioned on \(H_t\).
+For every allowed detector, \(\int G\,d\nu=1+O(\epsilon_t)\). A degree-\(J\)
+Fej\'er kernel centered anywhere is \(\ge c_0J\) on its central arc of
+length \(1/J\), so all such arcs have \(\nu\)-mass \(O(1/J)\), for \(J\)
+a small fixed multiple of \(N\). Convolving \(\mathbf1_I\) with the
+normalized square of that kernel gives a nonnegative trigonometric
+polynomial of degree \(<2J\le cN\) and integral \(|I|\). At distance
+\(s\) to the boundary the direct convolution error is at most
+\(C(1+Js)^{-3}\). Summing over shells costs \(O(1/J)\) altogether,
+even for arcs shorter than \(1/J\). Hence
+\(\nu(I)=|I|+O(\epsilon_t|I|+N^{-1})\). This estimate for every subarc and
+Stieltjes integration by parts with \(e^{2\pi iu}\) prove the second part of
+(3); endpoint atoms cost \(O(1/N)\). Multiplying by the tail mass from (2)
+proves both claims. Each qualifying geometric primitive contributes exactly
+\(m\) equal rooted terms. Since the shores are disjoint, the ordered sum
+in (4) factors exactly. Using the established \(Z(1)\) asymptotic and the
+integrals on opposite arcs gives the claimed sign and leading factor.
+
+Finally, uniformly for bounded real \(a\) and \(1\ll D\ll\sqrt m\) with
+\(D\to\infty\), take a hard real interval of length \(D\) beginning at
+\(m\Pi'(q)+a\sqrt{m v_q}\). Subtracting the two distribution functions in
+(1) gives its detected probability as
+\[
+ M\{1+O(D^{-1}+D/\sqrt m)\},\qquad
+             M=\frac{D}{\sqrt{2\pi m v_q}}e^{-a^2/2}.
+\]
+The same circle-kernel argument gives for a simultaneous hard angular arc
+the probability \(M\{|I|+O((D^{-1}+D/\sqrt m)|I|+N^{-1})\}\).
+This reaches joint probabilities per shore of order \(D/(N\sqrt m)\)
+times a slowly diverging factor. It does not assert an unsmoothed
+fixed-width real-interval theorem or the physical unfiltered spectral law.
+\endgroup

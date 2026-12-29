@@ -30,7 +30,7 @@ Indeed the centered Wick permutations have no one-cycles. The two cross pairings
 
 Thus the Gaussian variance of $R_N(t)$ is at most
 \[
- {C\over N^2}\sum_{u,v\in[h_0,h_0+\lfloor bN\rfloor)}
+ \frac{C}{N^2}\sum_{u,v\in[h_0,h_0+\lfloor bN\rfloor)}
  \sqrt{l_{i(u)}l_{i(v)}}\,|g_{u-v}|^2
  \le C_b m(1/N+1/J)
 \]
@@ -62,7 +62,7 @@ In any interval of $H$ consecutive starting dates with $H/L\to\infty$, the empir
 \]
 Write $D_h=C_h(T')$ for a common fixed $T'\ge T$. In the covariance of two Gaussian polynomial cylinder tests every surviving Wick term has a cycle joining centers $h,k$. Within such a cycle a positive matrix $A\le D_h$ factors as $D_h^{1/2} C D_h^{1/2}$ with $C$ a contraction on its range, and similarly at $k$. At two changes of center bound the resulting half-power seam in Hilbert--Schmidt norm; all other factors use operator norms. The mixed cycle is at most $C_F\operatorname{Tr}(D_hD_k)$ in absolute value. All unmixed cycles are bounded by using two bounded Frobenius norms. Actual mixed moment error is $O_F(N^{-1/4})$. In the sum of all windows each calendar point is covered at most $O_{T,C}(L/D)$ times; their union lies in $O(HD)$ consecutive dates. Hence the mean of $\operatorname{Tr}(D_hD_k)$ over the two starts is
 \[
- O_{T,C}\biggl({(L/D)^2(HD)(1+HD/J)\over H^2 L}\biggr)
+ O_{T,C}\biggl(\frac{(L/D)^2(HD)(1+HD/J)}{H^2 L}\biggr)
  =O_{T,C}(L/(HD)+L/J)
 \]
 by \eqref{eq:native-pulse-qv-bessel}. The expectations converge to the Brownian moments. Alternatively randomize two starting indices independently only to represent the square of the empirical integral. Their cross covariance traces tend to zero in probability by the preceding positive estimate; all joint cumulants of order at least three vanish uniformly by the small local operator norm. The Gaussian comparison, uniform moment bounds and path tightness now give two independent limiting Brownian paths. The expectation and second moment of any bounded continuous empirical path test therefore converge to its Wiener mean and the square of that mean. A countable bounded Lipschitz convergence-determining class in the separable little H\"older space gives the stated convergence of random measures in probability. No independence of overlapping windows has been assumed.

@@ -90,7 +90,12 @@ and the full odd-block alternating sum $2b$ of the edge at the cut (TRACE-2071) 
  b|P(e^{ix})|=c_N\mathbb E(1+T^2)^{-N/2},\qquad
  c_N=\frac{((N-2)!!)^2}{(N-1)!}=\frac{\Gamma(N/2)}{\sqrt\pi\,\Gamma((N+1)/2)}.               \tag{10}
 \]
-The simplex expectation is normalized: the simplex's coordinate volume is $1/(N-1)!$. In particular (10) is positive and at most $c_N$, sharp as all nodes approach the cut's antipode while remaining distinct. Independent of $N$, if $D=X_N-X_1>0$, condition on the total Dirichlet weight $S_*=\Lambda_1+\Lambda_N$ at the extreme pair and on the interior weights. The division of $S_*$ is uniform, so $T$ has conditional density at most $1/(D S_*)$. The aggregate $S_*$ is Beta$(2,N-2)$ by direct simplex volume; $\mathbb E(1/S_*)=N-1$. Thus its unconditional density is at most $(N-1)/D$. The elementary beta integral $\int_{\mathbb R}(1+t^2)^{-N/2}dt=\sqrt\pi\Gamma((N-1)/2)/\Gamma(N/2)$ and (10) imply
+For a self-contained verification of the divided-difference integral, its order-zero case is immediate. At order $n$, use the divided-difference recurrence with the first and last nodes and the common $n-1$ interior weights $u_ige0$, with $s=1-sum_i u_ige0$. The difference of the two order-$(n-1)$ integrands is
+\[
+ f^{(n-1)}(\textstyle\sum_i u_iX_i+sX_n)-f^{(n-1)}(\textstyle\sum_i u_iX_i+sX_0)
+ =(X_n-X_0)\int_0^s f^{(n)}(\textstyle\sum_i u_iX_i+(s-v)X_0+vX_n)\,dv .
+\]
+After dividing by $X_n-X_0$, the additional coordinate $v$ fills precisely the unit simplex; this proves the formula by induction. The simplex expectation is normalized: the simplex's coordinate volume is $1/(N-1)!$. In particular (10) is positive and at most $c_N$, sharp as all nodes approach the cut's antipode while remaining distinct. Independent of $N$, if $D=X_N-X_1>0$, condition on the total Dirichlet weight $S_*=\Lambda_1+\Lambda_N$ at the extreme pair and on the interior weights. The division of $S_*$ is uniform, so $T$ has conditional density at most $1/(D S_*)$. The aggregate $S_*$ is Beta$(2,N-2)$ by direct simplex volume; $\mathbb E(1/S_*)=N-1$. Thus its unconditional density is at most $(N-1)/D$. The elementary beta integral $\int_{\mathbb R}(1+t^2)^{-N/2}dt=\sqrt\pi\Gamma((N-1)/2)/\Gamma(N/2)$ and (10) imply
 \[
                    b|P(e^{ix})|\le\min(c_N,2/D).                     \tag{11}
 \]
