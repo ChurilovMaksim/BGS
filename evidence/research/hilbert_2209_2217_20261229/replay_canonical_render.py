@@ -149,6 +149,7 @@ for k,g in J.items():
   def readable_formula_block(m):
    body=m[1].strip('\n'); body=body.replace(r'\textbar{}_4',r'\textbar{}\ensuremath{{}_{4}}').replace(')_+)',r')\ensuremath{{}_{+}})').replace(')_+]',r')\ensuremath{{}_{+}}]').replace(')^T',r')\ensuremath{{}^{T}}')
    body=re.sub(r'(?<!\\)_([0-9+])',lambda v:r'\ensuremath{{}_{'+v[1]+'}}',body)
+   body=body.replace(r'^-\textsuperscript{1}',r'\ensuremath{{}^{-1}}')
    body='\n'.join(r'\noindent '+line.lstrip()+r'\par' for line in body.splitlines() if line.strip())
    return r'\begin{quote}\raggedright\small'+'\n'+body+'\n'+r'\end{quote}'
   tex=re.sub(r'\\begin\{verbatim\}(.*?)\\end\{verbatim\}',readable_formula_block,tex,flags=re.S)
