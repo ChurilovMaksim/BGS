@@ -1,0 +1,175 @@
+{
+  "claim": "BGS-TRACE-2114",
+  "result": "PASS",
+  "reviewer": "handoff_independent_integration",
+  "scope": "Fresh, clock-dependent Weyl tags give an unbiased readout of the unknown full pin with subcritical control. At the endpoint the explicit one-step conic metric yields convergence in probability for order N/log N tags per clock, not a rate or almost-sure endpoint, nor the value of the original pin.",
+  "math_proofs": [
+    {
+      "path": "mathematics/fixed-map/native_subcritical_unbiased_weyl_readout_of_whole_pin.md",
+      "sha256": "21969caecd0e260120e794051a1dde7074a984d84373b9ebe932a6c058d6e0ff"
+    },
+    {
+      "path": "mathematics/fixed-map/native_polynomial_conditioned_cone_and_endpoint_pin_readout.md",
+      "sha256": "b102752b6b4721fcc07f6049464d01a3ab440d8b1cd4072c514d4775feb0121b"
+    }
+  ],
+  "replays": [
+    {
+      "source": "computations/verification/verify_native_subcritical_weyl_readout.py",
+      "sha256": "5354ff17fc41411c4f6ef2c6b2effcade09a19f2701eadcbb53cc87bac0b654b",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\"checks\": {\"actual_all_sampled_power_coefficients_bounded_by_stationary_projector\": 285, \"all_actual_affine_translations_unbiased_real_without_assumed_positivity\": 10, \"all_order_sectors_exact_mean_bound_used_for_affine_variance\": 4, \"bounded_increment_exponential_supermartingale_sign_and_denominator\": 12, \"centered_escape_requires_the_charged_growing_number_of_insertions\": 275, \"entire_commutant_exact_rank_one_per_eigenvalue\": 5, \"fejer_majorization_of_actual_stationary_spectral_atom\": 855, \"genuine_perturbed_unitary_eigenbasis\": 5, \"independent_three_clock_errors_add_as_variances\": 5, \"positive_real_tag_weights_contract_variance\": 75, \"true_native_weyl_echo_is_positive_energy_characteristic_function\": 75, \"true_ordinary_hyperbolic_weight_action_not_a_reversed_horizontal_label\": 4560, \"true_single_tag_complex_variance_exactly_nonidentity_fourth_mass\": 75, \"uniform_single_tag_reads_exact_full_scalar_average\": 75, \"wrong_global_tag_seed_covariance_not_zero\": 5}, \"scope\": \"unmasked native real echo, exact nonidentity variance, differing sampling covariance, spectral majorants, affine-tag translations, cutoff tariffs; finite controls do not establish the analytic logarithmic limit or evaluate the pin\", \"status\": \"PASS\"}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "26ce86165f3e1a71c7ef6d1607a06c5f9c85c4373e3ea0f590e77692c6922d60",
+          "output_bytes": 1238
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_full_unbiased_sampling_and_conic_endpoint_independent.py",
+      "sha256": "8e7070b38e6a006315913624df2148b2afc9033f10ee0404c6da852038a34f87",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "PASS sampler: 104 independent raw-unitary mean/variance/collision, wrong-reuse and scalar/Duhamel convention checks at odd dimensions through literal N=41\nPASS cone: 105 distinct literal moving-mask powers at N=1681/68921/2825761, exact bare support and small native perturbation; maximum weighted 2.79149476e-15; 28 tail/endpoint guard cases; reverse metric fails\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "6a7e393e830470cd9681d41be13b83df4ef28726f5d819a72396250563065013",
+          "output_bytes": 365
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "formalization/Bgs/NativeSubcriticalWeylReadoutFinite.lean",
+      "sha256": "fa3320b808fb74b5bc1fb2a41852edadf15d2d9386b1b97417174d10fb0a1c22",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "kernel": "PASS",
+      "scope": "Finite declarations only, not the underlying asymptotic or analytical argument.",
+      "olean_bytes": 115920,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "computations/verification/verify_native_polynomial_conic_endpoint.py",
+      "sha256": "cfc9a4fce3bdf2e08ab4f85591925651e1f65297001888092cda1493551f1bf2",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\n  \"actual\": {\n    \"N\": 1681,\n    \"bare_edges\": 138,\n    \"full_unitary_literal_kick_weighted_error_upper\": \"5.71640420860060760413472465434380803549644047710791921868309E-17\",\n    \"labels\": 798,\n    \"max_weighted_bare\": \"2.71913521279357737009017786005301052778422285021440147949370E-15\",\n    \"max_wrong_inverse_weight\": \"18477574266420844548067082972904887584875711480659376335601.5\"\n  },\n  \"checks\": {\n    \"absolute_bad_rows_and_columns\": 1,\n    \"actual_literal_whole_compressed_Hilbert_norm_bound\": 1,\n    \"actual_native_complete_bare_spectrum_nonzero_edges\": 138,\n    \"actual_wrap_cost\": 4,\n    \"complete_good_block_including_noncore_entries\": 160,\n    \"complete_good_schur_tariff\": 1,\n    \"false_reversed_conic_weight_rejected\": 1,\n    \"finite_signed_series_budget\": 160,\n    \"high_top_tail_squared_mass\": 217,\n    \"including_identity_would_break_endpoint\": 1,\n    \"low_L1_times_Linfty\": 217,\n    \"true_block_schur_neighbors\": 1,\n    \"true_core_weight_direct\": 4659,\n    \"two_distinct_true_masks\": 2,\n    \"two_sided_neighbor_count\": 1,\n    \"unwrapped_or_wrapped_bad_radii\": 10900,\n    \"unwrapped_or_wrapped_weight_amplification\": 10900,\n    \"whole_block_not_a_fake_entrywise_contraction\": 1,\n    \"worst_cone_amplification\": 160\n  },\n  \"noncore_edges_in_complete_good_blocks\": 26672,\n  \"scope\": \"Finite conic and native N=1681 exact-form operator error guards; no fixed-pin value\"\n}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "0504690f57932fd34e9c5669e031f8546dd53ab93fed78aa35ff87782c4a5758",
+          "output_bytes": 1388
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "formalization/Bgs/NativePolynomialConicEndpointFinite.lean",
+      "sha256": "15cf295fbb234b7b63fd00ace8d52dc99653fa7941fd5f5c41f1e6399ed1fde8",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "kernel": "PASS",
+      "scope": "Finite declarations only, not the underlying asymptotic or analytical argument.",
+      "olean_bytes": 134088,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

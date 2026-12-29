@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2046 registered claims; latest TRACE: BGS-TRACE-2109.**
-Proved at stated scope: 1975; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2190 registered claims; latest TRACE: BGS-TRACE-2253.**
+Proved at stated scope: 2119; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
-| [BGS-TRACE-2109](mathematics/fixed-map/registration_trace_2109.md) | The zero-force native record reduces to the diagonal, with at most one unresolved offset per exact force | proved |
-| [BGS-TRACE-2108](mathematics/fixed-map/registration_trace_2108.md) | Adaptive polynomial force calendars with logarithmically many misses on complete native force fibres | proved |
-| [BGS-TRACE-2107](mathematics/fixed-map/registration_trace_2107.md) | A polynomial force floor for the unmarked native pin, strengthened through nine physical height levels | proved |
-| [BGS-TRACE-2106](mathematics/fixed-map/registration_trace_2106.md) | Full-pin stationary defect elimination and a genuine periodic-root action representation | proved |
-| [BGS-TRACE-2105](mathematics/fixed-map/registration_trace_2105.md) | The unmarked hard clean-force transfer retains the entire physical pair-gap spectrum | proved |
-| [BGS-TRACE-2104](mathematics/fixed-map/registration_trace_2104.md) | Physical common-mark Gaussian analytic fields, sparse gauge anchors and the classical parameter metric | proved |
-| [BGS-TRACE-2103](mathematics/fixed-map/registration_trace_2103.md) | Closed-gauge low-rank perturbations and the signed occupation-amplitude analytic field | proved |
-| [BGS-TRACE-2102](mathematics/fixed-map/registration_trace_2102.md) | Finite odd unweighted peak inversion and exact trace-packet ambiguity for comparison spectra | proved |
-| [BGS-TRACE-2101](mathematics/fixed-map/registration_trace_2101.md) | Description length, innovations and coherent deletion in all-proper-period force tubes | proved |
-| [BGS-TRACE-2100](mathematics/fixed-map/registration_trace_2100.md) | Conditional compensation on genuine clean primitive occupations and five microscopic force residues | proved |
-| [BGS-TRACE-2099](mathematics/fixed-map/registration_trace_2099.md) | Native high-force cancellation with one unread raw site and with all positions observed at logarithmic resolution | proved |
-| [BGS-TRACE-2098](mathematics/fixed-map/registration_trace_2098.md) | Strict spatial ordering of the literal signed force-hit intensity | proved |
-| [BGS-TRACE-2097](mathematics/fixed-map/registration_trace_2097.md) | Literal finite secular-color recurrence through level 33 and multi-lag color vectors | proved |
-| [BGS-TRACE-2096](mathematics/fixed-map/registration_trace_2096.md) | Native all-date moving-line Poisson laws: every fixed tensor degree, with a polynomial slope library at degree one | proved |
-| [BGS-TRACE-2095](mathematics/fixed-map/registration_trace_2095.md) | Nyquist inverse cost controls factorial crowding and quantitatively detects the clock | proved |
-| [BGS-TRACE-2094](mathematics/fixed-map/registration_trace_2094.md) | Native peak-curvature bulk balance, sharp logarithmic scale and ordinary Clark transition volume | proved |
+| [BGS-TRACE-2253](mathematics/fixed-map/registration_trace_2253.md) | Multipole reciprocal CUE boundary classification, sharp typical scale and necessary energy divergence for any weak Sine₂ spectrum | proved |
+| [BGS-TRACE-2252](mathematics/fixed-map/registration_trace_2252.md) | True native W6 multivariate sharp local large deviations, microcanonical Brownian bridge and polynomial radial resolution | proved |
+| [BGS-TRACE-2251](mathematics/fixed-map/registration_trace_2251.md) | Gaussian ordered spectral transport over the complete infinite-dimensional smooth perturbation ball of the literal spectrum | proved |
+| [BGS-TRACE-2250](mathematics/fixed-map/registration_trace_2250.md) | Absolute entropy-scar excision from the genuine canonical and factorial tests; common-origin local weak law stability | proved |
+| [BGS-TRACE-2249](mathematics/fixed-map/registration_trace_2249.md) | Uniform forward hyperbolic coherent dispersion and all-order one-sided Planck graph deletion in the actual spectrum | proved |
+| [BGS-TRACE-2248](mathematics/fixed-map/registration_trace_2248.md) | Sharp linear and nonlinear Nyquist frontiers and inverse rigidity for the complete unmarked canonical trace | proved |
+| [BGS-TRACE-2247](mathematics/fixed-map/registration_trace_2247.md) | Rank-sensitive mixed quantum entropy and level-two scarcity of exceptional actual quantum states | proved |
+| [BGS-TRACE-2246](mathematics/fixed-map/registration_trace_2246.md) | Sharp radial moderate tails at Planck angular resolution for genuine native W6 coefficients | proved |
+| [BGS-TRACE-2245](mathematics/fixed-map/registration_trace_2245.md) | Exact native algebraic charge-measurement rank, inverse secular pinning and explicit cubic 41-adic rank floor | proved |
+| [BGS-TRACE-2244](mathematics/fixed-map/registration_trace_2244.md) | Brownian microscopes and realized quadratic variation of a single genuine Heisenberg pulse; sharp maximal universal Gaussian slope | proved |
+| [BGS-TRACE-2243](mathematics/fixed-map/registration_trace_2243.md) | Exact reciprocal symmetric-power energy, sharp circular-beta collision tail and CUE boundary Palm collapse | proved |
+| [BGS-TRACE-2242](mathematics/fixed-map/registration_trace_2242.md) | Gaussian-action path moderate deviations of actual primitive trajectories inside a microscopic genuine complex W6 cell | proved |
+| [BGS-TRACE-2241](mathematics/fixed-map/registration_trace_2241.md) | The physical Sine₂ pair measure is equivalent to one Gaussian short-pulse path; uniform Gaussian replacement of the full unitary diagonal | proved |
+| [BGS-TRACE-2240](mathematics/fixed-map/registration_trace_2240.md) | Uniform complex long-trace waveform excludes isolated Dirichlet sites and forces a positive-jump shape for true band-fluctuation limits | proved |
+| [BGS-TRACE-2239](mathematics/fixed-map/registration_trace_2239.md) | A single microscopic maximal-occupancy criterion for one complete band fluctuation and its two-sided variance scale | proved |
+| [BGS-TRACE-2238](mathematics/fixed-map/registration_trace_2238.md) | Arbitrary-multiplicity confluent eigenvalue sampling at every nonzero algebraic native pin | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

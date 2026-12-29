@@ -1,0 +1,90 @@
+{
+  "scope": "Optional source-binding path and rejection controls for the exact no-argument author computations, not a substitute for their statistical or Lean checks.",
+  "published_parent": "39844366e27c7fe54a6dc8ea79860e6d67e745b9",
+  "cases": [
+    {
+      "source": {
+        "path": "mathematics/fixed-map/native_near_critical_holonomy_hilbert_schmidt_gap_and_logarithmic_library.md",
+        "sha256": "d77a9a9c1063892580ca8617be4d5bf9a48b6b7a910a22d60e172acd16b2e921"
+      },
+      "verifier": {
+        "path": "computations/verification/verify_near_critical_holonomy_hs_gap_and_log_library.py",
+        "sha256": "89862c95e3fd5a9337f4f2276d327c3265b85e75dd1c52dddb7aac0a15dd6164"
+      },
+      "cases": [
+        {
+          "mode": "absent",
+          "result": "PASS_AS_EXPECTED",
+          "exit": 0,
+          "stdout_sha256": "f7bc6bf5cff16a458309254a7eb5274505b45526f4156067d08493ee7538c472"
+        },
+        {
+          "mode": "exact-canonical",
+          "result": "PASS_AS_EXPECTED",
+          "exit": 0,
+          "stdout_sha256": "f7bc6bf5cff16a458309254a7eb5274505b45526f4156067d08493ee7538c472"
+        },
+        {
+          "mode": "wrong-canonical",
+          "result": "PASS_AS_EXPECTED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "wrong-sibling-with-exact-canonical",
+          "result": "PASS_AS_EXPECTED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "exact-both",
+          "result": "PASS_AS_EXPECTED",
+          "exit": 0,
+          "stdout_sha256": "f7bc6bf5cff16a458309254a7eb5274505b45526f4156067d08493ee7538c472"
+        }
+      ]
+    },
+    {
+      "source": {
+        "path": "mathematics/fixed-map/native_near_critical_ordinary_holonomy_box_depolarization.md",
+        "sha256": "409f03747bedd6a9a13d096e0895624daf9028fd14eecca5827eb1de69f16578"
+      },
+      "verifier": {
+        "path": "computations/verification/verify_near_critical_ordinary_holonomy_box_depolarization.py",
+        "sha256": "f42b117ea8f29a62055e607245e0fd6c33a88a14ed14ffaab3c36382643654ac"
+      },
+      "cases": [
+        {
+          "mode": "absent",
+          "result": "PASS_AS_EXPECTED",
+          "exit": 0,
+          "stdout_sha256": "cb7dbf6bfb51734ac11630d0d9cb88cda2c5ab2bae2a36c234793b0343368c49"
+        },
+        {
+          "mode": "exact-canonical",
+          "result": "PASS_AS_EXPECTED",
+          "exit": 0,
+          "stdout_sha256": "cb7dbf6bfb51734ac11630d0d9cb88cda2c5ab2bae2a36c234793b0343368c49"
+        },
+        {
+          "mode": "wrong-canonical",
+          "result": "PASS_AS_EXPECTED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "wrong-sibling-with-exact-canonical",
+          "result": "PASS_AS_EXPECTED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "exact-both",
+          "result": "PASS_AS_EXPECTED",
+          "exit": 0,
+          "stdout_sha256": "cb7dbf6bfb51734ac11630d0d9cb88cda2c5ab2bae2a36c234793b0343368c49"
+        }
+      ]
+    }
+  ]
+}

@@ -2896,6 +2896,585 @@
         "literature/li_sze_2008_higher_rank_numerical_range_sources_20261228.md"
       ],
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261228_editorial_cycle31.json#EXT-LI-SZE-2008-NUMERICAL-RANGE"
+    },
+    {
+      "id": "EXT-ETINGOF-2026-COMPACT",
+      "authors": [
+        "Pavel Etingof"
+      ],
+      "title": "Lie groups and Lie algebras",
+      "identifier": "arXiv:2201.09397v7",
+      "pinned_version": "Author manuscript v7, 14 December 2026",
+      "locator": "Corollary 25.11 (p.128); Theorem 43.4 (p.219); Corollaries 43.5 and 43.6 (p.220); Lemma 44.1 (p.225).",
+      "checked_on": "2026-12-29",
+      "mapping": "The uniqueness of the highest weight line, central quotients of products of compact simple groups, and conjugacy of Cartan/positive root data apply to the connected semisimple normalizer. No group approximation bound is imported.",
+      "project_sources": [
+        "mathematics/fixed-map/native_connected_group_and_full_irreducible_normalizer_escape.md",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_grothendieck_2132_2134.json#EXT-ETINGOF-2026-COMPACT",
+      "dependency_role": "classical compact group structure, not a native spectral estimate",
+      "source_url": "https://arxiv.org/pdf/2201.09397v7"
+    },
+    {
+      "id": "EXT-MILNE-2018-REDUCTIVE",
+      "authors": [
+        "James S. Milne"
+      ],
+      "title": "Reductive Groups",
+      "identifier": "Author-hosted Reductive Groups, v2.00",
+      "pinned_version": "10 March 2018, v2.00",
+      "locator": "Section 21.10, p.114: center table of simply connected split almost-simple groups by root datum.",
+      "checked_on": "2026-12-29",
+      "mapping": "In characteristic zero the center character group of the simply connected simple root datum is the weight lattice modulo the root lattice; the table supplies the possible orders, not any quantum-mechanical conclusion. Transfer to the compact form uses Etingof §43.1.",
+      "project_sources": [
+        "mathematics/fixed-map/native_connected_group_and_full_irreducible_normalizer_escape.md",
+        "evidence/research/grothendieck_recovered_2132_2133_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_grothendieck_2132_2134.json#EXT-MILNE-2018-REDUCTIVE",
+      "dependency_role": "classical compact group structure, not a native spectral estimate",
+      "source_url": "https://www.jmilne.org/math/CourseNotes/RG.pdf"
+    },
+    {
+      "id": "EXT-BECKER-MOSHEIFF-2018-PERMUTATIONS",
+      "authors": [
+        "Oren Becker",
+        "Jonathan Mosheiff"
+      ],
+      "title": "Abelian groups are polynomially stable",
+      "identifier": "arXiv:1811.00578v1; DOI 10.1093/imrn/rnaa017",
+      "pinned_version": "arXiv v1, 1 November 2018",
+      "locator": "Theorem 1.16 p.5; Eq. (1.2) and commutator consequence pp.5–6; proof p.42. Two-permutation specialization also described pp.1–2.",
+      "checked_on": "2026-12-29",
+      "mapping": "Specialize the commutator presentation to two generators of Z^2. The normalized Hamming defect controls distance to a commuting pair by a fixed positive power uniformly in the permutation degree. It supplies no operator-norm or quantum estimate.",
+      "project_sources": [
+        "mathematics/fixed-map/native_ragged_bidirectional_block_collision.md",
+        "evidence/research/grothendieck_2135_2140_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_grothendieck_2135_2140.json#EXT-BECKER-MOSHEIFF-2018-PERMUTATIONS",
+      "dependency_role": "polynomial normalized-Hamming repair for two nearly commuting permutations, not a physical spectral estimate",
+      "source_url": "https://arxiv.org/pdf/1811.00578v1"
+    },
+    {
+      "id": "EXT-CP-2014",
+      "authors": [
+        "Patrick J. Coles",
+        "Marco Piani"
+      ],
+      "title": "Improved entropic uncertainty relations and information exclusion relations",
+      "identifier": "arXiv:1307.4265v2; DOI:10.1103/PhysRevA.89.022112",
+      "pinned_version": "arXiv v2, 18 February 2014; Physical Review A 89, 022112 (2014)",
+      "locator": "arXiv v2 PDF p.3 Theorem 2, Eqs. (8),(9a–c); p.5 Theorem 5, Eqs. (23)–(25); p.6 Lemma 6, Eqs. (27)–(29).",
+      "checked_on": "2026-12-29",
+      "mapping": "For finite orthonormal bases use the state-weighted row or column maximum overlap; for finite POVMs take trivial conditioning systems and the maximum squared product-of-square-roots norm from Lemma 6. The external source supplies the entropy inequalities only, not the physical winding floor, tensor-orbit estimate or decoding converse.",
+      "project_sources": [
+        "mathematics/fixed-map/native_correlated_windings_extensive_measurement_entropy.md",
+        "mathematics/fixed-map/native_correlated_mixed_tensor_entropy.md",
+        "evidence/research/grothendieck_2149_2153_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_grothendieck_2149_2153.json#EXT-CP-2014",
+      "dependency_role": "State-dependent finite measurement uncertainty for two bases and two arbitrary POVMs.",
+      "source_url": "https://arxiv.org/pdf/1307.4265"
+    },
+    {
+      "id": "EXT-HLW-2006",
+      "authors": [
+        "Patrick Hayden",
+        "Debbie W. Leung",
+        "Andreas Winter"
+      ],
+      "title": "Aspects of generic entanglement",
+      "identifier": "arXiv:quant-ph/0407049v2; DOI:10.1007/s00220-006-1535-6",
+      "pinned_version": "arXiv v2, 10 June 2005; Communications in Mathematical Physics 265 (2006), 95–117",
+      "locator": "arXiv v2 PDF p.5, Lemma III.1(1), sphere concentration about the mean (not the median).",
+      "checked_on": "2026-12-29",
+      "mapping": "Take the uniform Euclidean sphere of the finite complex subspace and its Lipschitz observable; invoke only the mean-concentration inequality, not any theorem asserting this physical decomposition or concentration over unspecified output cells.",
+      "project_sources": [
+        "mathematics/fixed-map/native_coherent_charge_all_superposition_subspaces.md",
+        "evidence/research/grothendieck_2154_2157_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_grothendieck_2154_2157.json#EXT-HLW-2006",
+      "dependency_role": "Spherical concentration at the mean only.",
+      "source_url": "https://arxiv.org/pdf/quant-ph/0407049"
+    },
+    {
+      "id": "EXT-BPR-QE",
+      "authors": [
+        "Saugata Basu",
+        "Richard Pollack",
+        "Marie-Françoise Roy"
+      ],
+      "title": "Algorithms in Real Algebraic Geometry",
+      "identifier": "DOI:10.1007/3-540-33099-2; Algorithms and Computation in Mathematics 10",
+      "pinned_version": "Second edition (2006), Springer; author restatement in S. Basu, Algorithms in Real Algebraic Geometry: A Survey, September 2014 PDF",
+      "locator": "Chapter 14 of the 2006 book; explicit degrees and output coefficient bit-size in S. Basu, Survey, §2.5.2 Theorem 2.27, printed pp.16–17 (book is reference [25]).",
+      "checked_on": "2026-12-29",
+      "mapping": "Use the previously established quantifier elimination coefficient and degree bounds only for the fixed four-block real stabilizer predicate. The proof uses no algebraicity of the physical holonomies and does not provide a new elimination algorithm or a Heisenberg-time gap.",
+      "project_sources": [
+        "mathematics/fixed-map/native_explicit_triple_log_compatible_sine2_via_stabilizer_rounding_corrected.md",
+        "evidence/research/grothendieck_2154_2157_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_grothendieck_2154_2157.json#EXT-BPR-QE",
+      "dependency_role": "Established quantitative elimination bound in the stabilizer rounding step.",
+      "source_url": "https://www.math.purdue.edu/~sbasu/raag_survey2011_final-sep4-2014.pdf"
+    },
+    {
+      "id": "EXT-ZHU-2004-BIRKHOFF",
+      "authors": [
+        "Qiji J. Zhu"
+      ],
+      "title": "A variational proof of Birkhoff’s theorem on doubly stochastic matrices",
+      "identifier": "DOI:10.7153/mia-07-34",
+      "pinned_version": "Mathematical Inequalities & Applications 7 (2004), no.3, 309–313; publisher PDF",
+      "locator": "Theorem 1.1 (Birkhoff), printed p.309.",
+      "checked_on": "2026-12-29",
+      "mapping": "The finite doubly stochastic matrix of squared eigenvector overlaps is a convex combination of permutation matrices; one permutation has cost at most the convex mean. The prior theorem is due to G. Birkhoff; this published source gives a proof. Provides no physical coupling, small cost or time estimate.",
+      "project_sources": [
+        "mathematics/fixed-map/native_whole_spectrum_cue_coupling_stretched_resolution.md",
+        "evidence/research/grothendieck_2163_2167_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_grothendieck_2163_2167.json#EXT-ZHU-2004-BIRKHOFF",
+      "dependency_role": "Finite convex decomposition and choice of one permutation only.",
+      "source_url": "https://files.ele-math.com/articles/mia-07-34.pdf"
+    },
+    {
+      "id": "EXT-AUDENAERT-2007",
+      "authors": [
+        "Koenraad M. R. Audenaert"
+      ],
+      "title": "A sharp continuity estimate for the von Neumann entropy",
+      "identifier": "DOI:10.1088/1751-8113/40/28/S18; arXiv:quant-ph/0610146v1",
+      "pinned_version": "Journal of Physics A: Mathematical and Theoretical 40 (2007), 8127–8136; author preprint v1, 18 October 2006, entitled A Sharp Fannes-type Inequality for the von Neumann Entropy",
+      "locator": "Theorem 1, author preprint PDF p.2, Eq. (6).",
+      "checked_on": "2026-12-29",
+      "mapping": "For trace distance T=half the trace norm, the entropy difference is at most T log(d−1)+h(T); convert from bits to nats consistently. Applied only to finite reduced coherent records. This bound supplies neither the dynamical trace estimate nor positivity of a physical entropy rate.",
+      "project_sources": [
+        "mathematics/fixed-map/native_zero_twist_spectral_window_classical_entropy_rate.md",
+        "evidence/research/grothendieck_2163_2167_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_grothendieck_2163_2167.json#EXT-AUDENAERT-2007",
+      "dependency_role": "Finite sharp entropy continuity for record states only.",
+      "source_url": "https://arxiv.org/pdf/quant-ph/0610146"
+    },
+    {
+      "id": "EXT-RUELLE-1976-GENERALIZED-ZETA",
+      "authors": [
+        "David Ruelle"
+      ],
+      "title": "Generalized zeta-functions for Axiom A basic sets",
+      "identifier": "doi:10.1090/S0002-9904-1976-14003-7",
+      "pinned_version": "Bull. Amer. Math. Soc. 82 no. 1 (1976), 153–156, IHES author publication 44, PDF SHA256 504e7ff4cc41d837b5d7b0112a8ec3ba761e36f8a928d3052fa3184f6f29b228",
+      "locator": "Diffeomorphism Theorem 1, printed pp.153–154 (PDF 1–2), scaling law and (a),(b) at top of p.154; pressure real-analyticity corollary, bottom of p.154.",
+      "checked_on": "2026-12-29",
+      "mapping": "L and L×L are mixing Anosov toral automorphisms; after bi-Hölder coordinate pullback all admissible potentials lie in a fixed weakened Hölder space. For each fixed real product potential, subtract the unique pressure pole of the logarithmic derivative. For single f+q with small norm, continuity/scaling of R and local holomorphic log z on one pressure-zero reference circle give uniform Cauchy remainder. No uniformity of the product pressure gap as K grows is assumed; the low-temperature cluster, intensive hard-core and transverse asymptotic laws are proved locally.",
+      "project_sources": [
+        "mathematics/fixed-map/native_hyperbolic_toral_excursion_pressure_and_transverse_response.md",
+        "evidence/research/grothendieck_2168_2172_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_grothendieck_2168_2172.json#EXT-RUELLE-1976-GENERALIZED-ZETA",
+      "dependency_role": "Fixed mixing basic-set determinant and pressure only.",
+      "source_url": "https://www.ihes.fr/~ruelle/PUBLICATIONS/%5B44%5D.pdf"
+    },
+    {
+      "id": "EXT-PP-1990-PRESSURE-DERIVATIVE",
+      "authors": [
+        "William Parry",
+        "Mark Pollicott"
+      ],
+      "title": "Zeta functions and the periodic orbit structure of hyperbolic dynamics",
+      "identifier": "Astérisque 187–188 (1990); Numdam AST_1990__187-188__1_0",
+      "pinned_version": "1990 SMF edition; same book but a distinct theorem from the unchanged EXT-PP-1990 contract.",
+      "locator": "Chapter 4, Proposition 4.10, printed p.60, PDF p.65; the preceding setup ends on printed p.59.",
+      "checked_on": "2026-12-29",
+      "mapping": "For a real Hölder background and perturbation, identify the first pressure derivative with equilibrium integration. No quantitative response, low-temperature pressure law or uniform shrinking-family bound is imported.",
+      "project_sources": [
+        "mathematics/fixed-map/native_hyperbolic_toral_excursion_pressure_and_transverse_response.md",
+        "evidence/research/grothendieck_2168_2172_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_grothendieck_2168_2172.json#EXT-PP-1990-PRESSURE-DERIVATIVE",
+      "dependency_role": "Equilibrium pressure derivative for one real Hölder perturbation only.",
+      "source_url": "https://smf.emath.fr/system/files/filepdf/AST_1990__187-188__1_0.pdf"
+    },
+    {
+      "id": "EXT-JUNGE-XU-2007",
+      "authors": [
+        "Marius Junge",
+        "Quanhua Xu"
+      ],
+      "title": "Noncommutative maximal ergodic theorems",
+      "identifier": "DOI:10.1090/S0894-0347-06-00533-9; arXiv:math/0505308v2",
+      "pinned_version": "J. Amer. Math. Soc. 20 (2007), 385–439; author preprint v2 (8 March 2006).",
+      "locator": "Section 1, Lemma 1.2 (Yeadon maximal inequality), PDF p.7.",
+      "checked_on": "2026-12-29",
+      "mapping": "Yeadon’s weak maximal inequality for positive trace-decreasing contractions supplies a single compressed bound for all anchored positive Cesàro averages. Apply in both time directions and intersect the projections. It supplies neither unanchored pointwise occupancy nor an independent clock sequence.",
+      "project_sources": [
+        "mathematics/fixed-map/native_zero_twist_all_time_charge_occupancy.md",
+        "evidence/research/grothendieck_2168_2172_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_grothendieck_2168_2172.json#EXT-JUNGE-XU-2007",
+      "dependency_role": "Yeadon anchored weak maximal inequality only.",
+      "source_url": "https://arxiv.org/pdf/math/0505308v2"
+    },
+    {
+      "id": "EXT-KRS-2009",
+      "authors": [
+        "Robert König",
+        "Renato Renner",
+        "Christian Schaffner"
+      ],
+      "title": "The operational meaning of min- and max-entropy",
+      "identifier": "DOI:10.1109/TIT.2009.2025545; arXiv:0807.1338v2",
+      "pinned_version": "IEEE Trans. Inform. Theory 55 (2009), 4337–4347; author preprint v2.",
+      "locator": "Theorem 1, PDF pp.8–9, Eq.(18) p.5; Lemma 4, SDP duality, Eqs.(29),(31), pp.7–8.",
+      "checked_on": "2026-12-29",
+      "mapping": "For a finite classical-quantum state the optimal POVM guessing probability equals the least trace of an operator dominating every subnormalized letter state. Use natural logarithms consistently. No independent posterior outcomes or dynamical evolution law is imported.",
+      "project_sources": [
+        "mathematics/fixed-map/native_zero_twist_all_time_charge_occupancy.md",
+        "evidence/research/grothendieck_2168_2172_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_grothendieck_2168_2172.json#EXT-KRS-2009",
+      "dependency_role": "Classical-quantum min-entropy guessing and finite SDP only.",
+      "source_url": "https://arxiv.org/pdf/0807.1338v2"
+    },
+    {
+      "id": "EXT-DEWITT-DOLGOPYAT-ZHANG-2026",
+      "authors": [
+        "Jonathan DeWitt",
+        "Dmitry Dolgopyat",
+        "Zhiyuan Zhang"
+      ],
+      "title": "Ergodicity of (co)expanding on average random dynamical systems",
+      "identifier": "arXiv:2605.21199v1",
+      "pinned_version": "arXiv v1, 20 May 2026; versioned author PDF",
+      "locator": "Definition 1.1 equations (1.1)–(1.2) and Theorem 1.2, v1, section 1.",
+      "checked_on": "2026-12-29",
+      "mapping": "2180 only: stationary surface ergodicity for the explicit smooth compactly supported volume-preserving random walk including its truncated returns. No quantum theorem imported.",
+      "project_sources": [
+        "mathematics/fixed-map/native_two_discrete_observers_explicit_small_alphabet_surface_stable_gap.md",
+        "evidence/research/hilbert_2179_2184_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2179_2184.json#EXT-DEWITT-DOLGOPYAT-ZHANG-2026",
+      "dependency_role": "Compactly supported uniformly expanding volume-preserving random surface action; Theorem 1.2 applied to the synchronous finite-return kernel only. No quantum or BGS result imported.",
+      "source_url": "https://arxiv.org/pdf/2605.21199v1"
+    },
+    {
+      "id": "EXT-PEMANTLE-PERES-2014-DPP-CONCENTRATION",
+      "authors": [
+        "Robin Pemantle",
+        "Yuval Peres"
+      ],
+      "title": "Concentration of Lipschitz functionals of determinantal and other strong Rayleigh measures",
+      "identifier": "DOI:10.1017/S0963548313000345; arXiv:1108.0687v3",
+      "pinned_version": "Combinatorics, Probability & Computing 23 (2014), 140–160; author arXiv v3",
+      "locator": "Theorem 3.5, v3 PDF p.9.",
+      "checked_on": "2026-12-29",
+      "mapping": "2182, concentration of the single CUE histogram TV, under a rescaled counting-measure Lipschitz bound.",
+      "project_sources": [
+        "mathematics/fixed-map/one_spectrum_overcrowding_quantization_and_trace_length_law.md",
+        "evidence/research/hilbert_2179_2184_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2179_2184.json#EXT-PEMANTLE-PERES-2014-DPP-CONCENTRATION",
+      "dependency_role": "Continuous determinantal finite-measure concentration for CUE histogram TV after Lipschitz rescaling; no assertion of native CUE.",
+      "source_url": "https://arxiv.org/pdf/1108.0687v3"
+    },
+    {
+      "id": "EXT-HOLCOMB-VALKO-2015-OVERCROWDING",
+      "authors": [
+        "Diane Holcomb",
+        "Benedek Valkó"
+      ],
+      "title": "Overcrowding asymptotics for the Sine_beta process",
+      "identifier": "arXiv:1506.07117v1; final DOI:10.1214/16-AIHP752",
+      "pinned_version": "arXiv v1, June 2015 (version used), final Ann. IHP 53 (2017)",
+      "locator": "Theorem 1; arXiv:1506.07117v1, fixed interval, beta=2.",
+      "checked_on": "2026-12-29",
+      "mapping": "2182, leading k² log k scale only; subleading b dependence is a separate project input TRACE1885.",
+      "project_sources": [
+        "mathematics/fixed-map/one_spectrum_overcrowding_quantization_and_trace_length_law.md",
+        "evidence/research/hilbert_2179_2184_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2179_2184.json#EXT-HOLCOMB-VALKO-2015-OVERCROWDING",
+      "dependency_role": "Fixed-window leading count tail for Sine-beta (beta=2 for the result), not the sharpened count constant or native pin.",
+      "source_url": "https://arxiv.org/pdf/1506.07117v1"
+    },
+    {
+      "id": "EXT-KATO-ANALYTIC-EIGENBRANCHES",
+      "authors": [
+        "Tosio Kato"
+      ],
+      "title": "Perturbation Theory for Linear Operators",
+      "identifier": "DOI:10.1007/978-3-642-66282-9; ISBN 3-540-58661-X",
+      "pinned_version": "Classics in Mathematics, 1995 reprint of 1980 edition",
+      "locator": "Chapter II §6, Theorem 6.1 (symmetric/Hermitian analytic finite-dimensional family, after a local Hermitian logarithm); see also II §1, Theorem 1.10.",
+      "checked_on": "2026-12-29",
+      "mapping": "2182, local analytic angular branches and diagonalization; not required under the stated optional eigenvalue variation hypothesis (12).",
+      "project_sources": [
+        "mathematics/fixed-map/one_spectrum_overcrowding_quantization_and_trace_length_law.md",
+        "evidence/research/hilbert_2179_2184_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2179_2184.json#EXT-KATO-ANALYTIC-EIGENBRANCHES",
+      "dependency_role": "Finite-dimensional one-parameter Hermitian analytic perturbation: local eigenangle branches and diagonalization. Pure variation formulation does not require this import.",
+      "source_url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kato1.pdf"
+    },
+    {
+      "id": "EXT-GREEN-TAO-2012-WEYL",
+      "authors": [
+        "Ben Green",
+        "Terence Tao"
+      ],
+      "title": "The quantitative behaviour of polynomial orbits on nilmanifolds",
+      "identifier": "DOI:10.4007/annals.2012.175.2.2; arXiv:0709.3562",
+      "pinned_version": "Annals of Mathematics 175 (2012), 465–540, published PDF",
+      "locator": "Lemma 4.4, printed pp.488–489, PDF pp.24–25.",
+      "checked_on": "2026-12-29",
+      "mapping": "2184 only: one-parameter Weyl inverse bound for the standard monomial leading coefficient, **not** the multiparameter theorem.",
+      "project_sources": [
+        "mathematics/fixed-map/native_polynomial_clock_joint_spectral_torus_exact_wandering.md",
+        "evidence/research/hilbert_2179_2184_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2179_2184.json#EXT-GREEN-TAO-2012-WEYL",
+      "dependency_role": "One-parameter inverse Weyl leading standard monomial coefficient estimate, Lemma 4.4. No multiparameter result and no physical spectral claim imported.",
+      "source_url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v175-n2-p02-p.pdf"
+    },
+    {
+      "id": "EXT-CHUNG-2020-STATIONARY-SURFACE",
+      "authors": [
+        "Ping Ngai Chung"
+      ],
+      "title": "Stationary measures and orbit closures of uniformly expanding random dynamical systems on surfaces",
+      "identifier": "arXiv:2006.03166v3",
+      "pinned_version": "Version 3 of author preprint, exact PDF",
+      "locator": "Version 3, §1.2 Theorem C(b), proof §3 and Proposition 3.1; area-preserving uniformly expanding random dynamics on surfaces with log C² moment.",
+      "checked_on": "2026-12-29",
+      "mapping": "2187: dichotomy for ergodic stationary probabilities on the actual smooth surface. Nonatomic conclusion uses separate native self-copy argument.",
+      "project_sources": [
+        "mathematics/fixed-map/native_two_observer_density_selfcopy_quantum_unique_equation.md",
+        "evidence/research/hilbert_2185_2192_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2185_2192.json#EXT-CHUNG-2020-STATIONARY-SURFACE",
+      "dependency_role": "Classification of ergodic stationary probabilities on uniformly expanding volume-preserving surfaces, theorem C(b); nonatomic conclusion uses an independent native proof.",
+      "source_url": "https://arxiv.org/pdf/2006.03166v3"
+    },
+    {
+      "id": "EXT-FORRESTER-WARNAAR-2008-SELBERG",
+      "authors": [
+        "Peter J. Forrester",
+        "S. Ole Warnaar"
+      ],
+      "title": "The importance of the Selberg integral",
+      "identifier": "arXiv:0710.3981; Bull. AMS 45 (2008), 489–534",
+      "pinned_version": "Published review, author-hosted PDF",
+      "locator": "Equations (1.1),(1.17)–(1.18), pp.2,8 of author PDF: ordinary Selberg and Morris circular integrals in their positive real domain; (4.12) is fixed-order context.",
+      "checked_on": "2026-12-29",
+      "mapping": "2188: exact fused finite normalizers and flat-Jacobi Vandermonde integral, not growing-order screening correction.",
+      "project_sources": [
+        "mathematics/fixed-map/all_beta_fused_charge_screening_and_overcrowding.md",
+        "evidence/research/hilbert_2185_2192_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2185_2192.json#EXT-FORRESTER-WARNAAR-2008-SELBERG",
+      "dependency_role": "Exact Selberg and Morris positive-real-domain constants; no confluent asymptotic imported.",
+      "source_url": "https://people.smp.uq.edu.au/OleWarnaar/pubs/Selberg_review.pdf"
+    },
+    {
+      "id": "EXT-BRASCAMP-LIEB-1976-VARIANCE",
+      "authors": [
+        "Herm Jan Brascamp",
+        "Elliott H. Lieb"
+      ],
+      "title": "On extensions of the Brunn–Minkowski and Prékopa–Leindler theorems, including inequalities for log concave functions, and with an application to the diffusion equation",
+      "identifier": "DOI:10.1016/0022-1236(76)90004-5",
+      "pinned_version": "J. Functional Analysis 22 (1976), 366–389; publisher identity checked via Crossref and exact theorem application verified through Bobkov–Ledoux Proposition 2.1",
+      "locator": "Theorem 4.1 (variance with inverse Hessian); convex-chamber version also pinned to Bobkov–Ledoux Proposition 2.1.",
+      "checked_on": "2026-12-29",
+      "mapping": "2188: finite-dimensional inverse-Hessian variance bound only.",
+      "project_sources": [
+        "mathematics/fixed-map/all_beta_fused_charge_screening_and_overcrowding.md",
+        "evidence/research/hilbert_2185_2192_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2185_2192.json#EXT-BRASCAMP-LIEB-1976-VARIANCE",
+      "dependency_role": "Variance inverse-Hessian inequality; exact convex-domain restatement independently verified in primary Bobkov–Ledoux. Direct publisher PDF was unavailable, so no claimed original PDF reread.",
+      "source_url": "https://doi.org/10.1016/0022-1236(76)90004-5"
+    },
+    {
+      "id": "EXT-BOBKOV-LEDOUX-2000-CONVEX-VARIANCE",
+      "authors": [
+        "Sergey G. Bobkov",
+        "Michel Ledoux"
+      ],
+      "title": "From Brunn–Minkowski to Brascamp–Lieb and to logarithmic Sobolev inequalities",
+      "identifier": "GAFA 10 (2000), 1028–1052",
+      "pinned_version": "Author-hosted published PDF, §2 Proposition 2.1",
+      "locator": "§2 Proposition 2.1, printed pp.1031–1032, PDF pp.4–5, inequality (1.5).",
+      "checked_on": "2026-12-29",
+      "mapping": "2188: ordered convex open chamber, smooth positive Hessian in its interior, truncation for unbounded susceptibility.",
+      "project_sources": [
+        "mathematics/fixed-map/all_beta_fused_charge_screening_and_overcrowding.md",
+        "evidence/research/hilbert_2185_2192_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2185_2192.json#EXT-BOBKOV-LEDOUX-2000-CONVEX-VARIANCE",
+      "dependency_role": "Convex-domain Brascamp–Lieb variance inequality with interior positive Hessian, finite susceptibility; the application is checked in proof.",
+      "source_url": "https://www.math.univ-toulouse.fr/~ledoux/BrunnMinkowski.pdf"
+    },
+    {
+      "id": "EXT-RAVICHANDRAN-SRIVASTAVA-2019-MULTIPAVING",
+      "authors": [
+        "Mohan Ravichandran",
+        "Nikhil Srivastava"
+      ],
+      "title": "Asymptotically Optimal Multi-Paving",
+      "identifier": "DOI:10.1093/imrn/rnz111; arXiv:1706.03737v2",
+      "pinned_version": "Author preprint v2; IMRN 2021, 10908–10940",
+      "locator": "Theorem 1 (arXiv:1706.03737v2); one common coordinate partition for finitely many zero-diagonal Hermitian contractions with compressed maximum eigenvalue <η, O(k/η²) colors.",
+      "checked_on": "2026-12-29",
+      "mapping": "2190: include both signs and real/imaginary parts before spectral norm bound; not a wandering or semiclassical theorem.",
+      "project_sources": [
+        "mathematics/fixed-map/native_heisenberg_stride_coherent_generator_packet_paving.md",
+        "evidence/research/hilbert_2185_2192_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2185_2192.json#EXT-RAVICHANDRAN-SRIVASTAVA-2019-MULTIPAVING",
+      "dependency_role": "Exact simultaneous coordinate multi-paving theorem with both signs/quadratures; not the wandering or fixed map result.",
+      "source_url": "https://arxiv.org/pdf/1706.03737v2"
+    },
+    {
+      "id": "EXT-PP-1990-STATIONARY-CLT",
+      "authors": [
+        "William Parry",
+        "Mark Pollicott"
+      ],
+      "title": "Zeta functions and the periodic orbit structure of hyperbolic dynamics",
+      "identifier": "Astérisque 187–188 (1990); Numdam AST_1990__187-188__1_0",
+      "pinned_version": "Published 1990 Numdam scan, separately checked exact pages",
+      "locator": "Chapter 4, Proposition 4.12 (printed p.62, PDF p.67), Theorem 4.13 (printed p.65, PDF p.70), centered Hölder observables with positive variance in an equilibrium state of a mixing finite-type shift.",
+      "checked_on": "2026-12-29",
+      "mapping": "2195: stationary scalar central limit theorem/variance only. Periodic relative block law, path tightness, common-orbit rerooting and Gaussian projection are proved separately. The historical EXT-PP-1990 locator does not list Theorem 4.13; retain its text unchanged.",
+      "project_sources": [
+        "mathematics/fixed-map/native_full_memory_cyclic_brownian_projection.md",
+        "evidence/research/hilbert_2193_2200_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2193_2200.json#EXT-PP-1990-STATIONARY-CLT",
+      "dependency_role": "Centered Hölder stationary scalar central limit theorem/variance in mixing finite type; not Brownian bridge, periodic path CLT or rerooted Gaussian operator, which are established in the project proof.",
+      "source_url": "https://www.numdam.org/item/AST_1990__187-188__1_0.pdf"
+    },
+    {
+      "id": "EXT-DLMF-BESSEL-ZEROS-PRODUCT",
+      "authors": [
+        "F. W. J. Olver",
+        "L. C. Maximon"
+      ],
+      "title": "Bessel Functions",
+      "identifier": "NIST DLMF Chapter 10, §10.21",
+      "pinned_version": "NIST online, checked 2026-12-29",
+      "locator": "NIST Digital Library of Mathematical Functions, Chapter 10, §10.21(iii) equation (10.21.15), infinite product for J_ν; §10.21(vi) equation (10.21.19), fixed-order positive-zero asymptotics. Evaluated at ν=0 only.",
+      "checked_on": "2026-12-29",
+      "mapping": "2207: independent Bernoulli representation of the tilted hard-list occupancy and d_j asymptotic to π²j²/4; not a ready-made local limit or ensemble substitution. Previously pinned EXT-DLMF-BESSEL-TAIL only covers integrals and large-argument asymptotics, not the zero product. Direct NIST equation URLs: https://dlmf.nist.gov/10.21.E15 and https://dlmf.nist.gov/10.21.E19.",
+      "project_sources": [
+        "mathematics/fixed-map/native_unrestricted_order_hard_matching_bessel_saddle_and_birthday.md",
+        "evidence/research/hilbert_2201_2208_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2201_2208.json#EXT-DLMF-BESSEL-ZEROS-PRODUCT",
+      "dependency_role": "Order-zero Bessel infinite product and fixed-order zero asymptotic only; no local limit theorem or ensemble substitution.",
+      "source_url": "https://dlmf.nist.gov/10.21"
+    },
+    {
+      "id": "EXT-MECKES-MECKES-2013-UNITARY-CONCENTRATION",
+      "authors": [
+        "Elizabeth S. Meckes",
+        "Mark W. Meckes"
+      ],
+      "title": "Spectral measures of powers of random matrices",
+      "identifier": "arXiv:1210.2681",
+      "pinned_version": "2013 arXiv PDF checked 2026-12-29",
+      "locator": "Appendix, Theorem 15 (printed/PDF p.11), Corollary 17 (printed/PDF p.13), arXiv:1210.2681. Hilbert–Schmidt product metric, Haar U(N), one-sided concentration about expectation; applied on a single group to both signs.",
+      "checked_on": "2026-12-29",
+      "mapping": "2210: dimension-uniform concentration for Lipschitz f at Haar, after exact HS scaling. Different paper/application from EXT-MECKES-2019-HAAR-CONCENTRATION, not genuine-pulse concentration.",
+      "project_sources": [
+        "mathematics/fixed-map/native_exact_short_pulse_signed_pin_transfer_and_sharp_channel_cost.md",
+        "evidence/research/hilbert_2209_2217_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2209_2217.json#EXT-MECKES-MECKES-2013-UNITARY-CONCENTRATION",
+      "dependency_role": "Haar U(N) Hilbert–Schmidt Lipschitz concentration only; not a native-pulse concentration theorem.",
+      "source_url": "https://arxiv.org/pdf/1210.2681"
+    },
+    {
+      "id": "EXT-RAINS-1998-UNITARY-TRACE-LIS",
+      "authors": [
+        "Eric M. Rains"
+      ],
+      "title": "Increasing subsequences and the classical groups",
+      "identifier": "doi:10.37236/1350",
+      "pinned_version": "Electronic Journal of Combinatorics 5(1), R12, 1998",
+      "locator": "Section 1, Theorem 1.1 at printed p.2, PDF p.2. EJC 5(1), R12 (1998). Raw 2k-th absolute trace moment at Haar U(N) equals the number of length-k permutations with longest increasing subsequence at most N.",
+      "checked_on": "2026-12-29",
+      "mapping": "2212: exact Haar trace/LIS count; Poissonized tilt, moderate deviations, and positive threshold follow internally. Different paper from EXT-RAINS-2003; existing Schensted/Schur-Weyl proof provides corroboration, not another required leaf.",
+      "project_sources": [
+        "mathematics/fixed-map/optimal_signed_pulse_and_positive_haar_conditioning.md",
+        "evidence/research/hilbert_2209_2217_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2209_2217.json#EXT-RAINS-1998-UNITARY-TRACE-LIS",
+      "dependency_role": "Exact Haar trace moment count via permutation LIS; tilted estimates derived in project proof.",
+      "source_url": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v5i1r12/pdf"
+    },
+    {
+      "id": "EXT-DIACONIS-SHAHSHAHANI-1994-UNITARY-TRACE",
+      "authors": [
+        "Persi Diaconis",
+        "Mehrdad Shahshahani"
+      ],
+      "title": "On the eigenvalues of random matrices",
+      "identifier": "doi:10.1017/S0021900200106989",
+      "pinned_version": "J. Appl. Probab. 31A (1994), 49–62 publisher PDF",
+      "locator": "J. Appl. Probab. 31A (1994), 49–62, §2 Theorem 1 (printed p.51, publisher PDF p.3), Theorem 2 (printed p.52, publisher PDF p.4), the stable fixed-degree unitary joint trace moments. For mirrors with an extra JSTOR cover the PDF page indices shift by one.",
+      "checked_on": "2026-12-29",
+      "mapping": "Fixed power-sum products for a genuinely Haar matrix: stable moment convergence to independent normalized circular Gaussian trace powers. No uniformity for increasing degree and no claim of native Haar independence.",
+      "project_sources": [
+        "mathematics/fixed-map/optimal_all_copy_signed_channels_via_one_exponential_polynomial.md",
+        "evidence/research/hilbert_2218_2225_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2218_2225.json#EXT-DIACONIS-SHAHSHAHANI-1994-UNITARY-TRACE",
+      "dependency_role": "Fixed-order unitary trace products at genuine Haar; not mixed native independence.",
+      "source_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/EC5E11265679F60B726244B1DF9B35A4/S0021900200106989a.pdf/on_the_eigenvalues_of_random_matrices.pdf"
+    },
+    {
+      "id": "EXT-BROUWER-CLOSED-BALL",
+      "authors": [
+        "John Harrison",
+        "Robert Himmelmann",
+        "LCP (as credited in the theory source)"
+      ],
+      "title": "Brouwer fixed-point theorem (closed Euclidean ball)",
+      "identifier": "Isabelle/HOL HOL-Analysis.Brouwer_Fixpoint.brouwer_ball",
+      "pinned_version": "Official Isabelle reference checked 2026-12-29",
+      "locator": "Isabelle/HOL theory HOL-Analysis.Brouwer_Fixpoint, lemma brouwer_ball: radius strictly positive, finite-dimensional real Euclidean space, continuous self-map of its closed ball. The zero-radius triviality is not needed.",
+      "checked_on": "2026-12-29",
+      "mapping": "Finite-dimensional topological steering: t maps to A^{-1}(z−D(t)), a continuous self-map of an explicitly controlled ball. No differentiability or native pressure conclusion from the theorem itself; Isabelle reference is not part of project Lean replays.",
+      "project_sources": [
+        "mathematics/fixed-map/native_binary_vector_homoclinic_steering_stretched_exponential_pressure.md",
+        "evidence/research/hilbert_2218_2225_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2218_2225.json#EXT-BROUWER-CLOSED-BALL",
+      "dependency_role": "Continuous self-map of finite positive-radius Euclidean ball has a fixed point; native winding and pressure derived by project proof.",
+      "source_url": "https://isabelle.in.tum.de/library/HOL/HOL-Analysis/Brouwer_Fixpoint.html"
+    },
+    {
+      "id": "EXT-KONTOYIANNIS-HARREMOES-JOHNSON-2005-POISSON-ENTROPY",
+      "authors": [
+        "Ioannis Kontoyiannis",
+        "Peter Harremoës",
+        "Oliver Johnson"
+      ],
+      "title": "Entropy and the law of small numbers",
+      "identifier": "arXiv:math/0211020",
+      "pinned_version": "Primary arXiv PDF checked 2026-12-29",
+      "locator": "Theorem 1, equation (5), PDF p.3 of primary arXiv:math/0211020: relative entropy of a sum of independent Bernoulli variables against the Poisson law of equal mean is at most sum(p_i^3/(1−p_i))/sum p_i.",
+      "checked_on": "2026-12-29",
+      "mapping": "2226 only uses iid Bernoulli p<1 and product additivity for the binomial-vs-Poisson count comparison; neither the genuine common-clock Haar torus law nor the heterogeneous likelihood asymptotic is supplied by the reference.",
+      "project_sources": [
+        "mathematics/fixed-map/native_polynomial_clock_poisson_fields_and_quadratic_channel_transition.md",
+        "evidence/research/hilbert_2226_2234_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2226_2234.json#EXT-KONTOYIANNIS-HARREMOES-JOHNSON-2005-POISSON-ENTROPY",
+      "dependency_role": "Independent Bernoulli count Poisson relative entropy estimate only, no native clock or heterogeneous comparison theorem.",
+      "source_url": "https://arxiv.org/pdf/math/0211020"
     }
   ]
 }

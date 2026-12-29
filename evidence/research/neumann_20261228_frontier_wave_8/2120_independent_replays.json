@@ -1,0 +1,160 @@
+{
+  "claim": "BGS-TRACE-2120",
+  "result": "PASS",
+  "reviewer": "handoff_independent_integration",
+  "scope": "For each Heisenberg clock m comparable to N at the literal coupling, the complete compatible scalar trace energy averaged with the product of two Fejér kernels of order q=floor(λ^(m/2)/(100 N^K)), K=1+10^(−62), is 1+O(N^(−ε₀)), ε₀=10^(−65), uniformly in the center. All sharp axis-parallel rectangles with both qh_i→∞ have conditional energy tending uniformly to 1. This controls the scalar and fixed marked entries, not the full matrix operator norm, the single zero-character trace, the unmarked plateau, or Sine₂.",
+  "math_proofs": [
+    {
+      "path": "mathematics/fixed-map/native_adaptive_relative_bloch_aperture_near_critical_local_energy.md",
+      "sha256": "e97f243a5bf54932746cd446a958c2c6214421cbd820f0fc1571b1b6e3b65e71"
+    }
+  ],
+  "replays": [
+    {
+      "source": "computations/verification/verify_native_adaptive_relative_bloch_aperture.py",
+      "sha256": "12a28924d2f82efb61d813d0d065ad2b1697269404df50cc972d242492be3bd7",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\n  \"checks\": {\n    \"actual_open_two_sided_green_supersolution\": 72,\n    \"actual_translated_ordinary_generator_skew\": 8,\n    \"adaptive_degree_predicate_survives_lift_change\": 32000,\n    \"all_literal_Fourier_support\": 1,\n    \"centered_relative_cap_bound_on_every_integer_lift\": 8000,\n    \"exact_closing_impulse_after_unique_re_lift\": 8000,\n    \"genuine_all_centered_input_order_bound_even_wrapped\": 1968,\n    \"literal_adaptive_Taylor_tail\": 1,\n    \"literal_central_window_margin\": 1,\n    \"literal_logarithm_rate_margin\": 1,\n    \"literal_power_error_margin\": 1,\n    \"literal_supersolution_absorption\": 1,\n    \"no_artificial_periodic_recentering\": 72,\n    \"quadratic_cat_unique_integer_lift_solution\": 8000,\n    \"relative_unwrapped_innovation_budget\": 32000,\n    \"sharp_atomic_product_rectangle_relative_boundary_cost\": 400,\n    \"true_atomic_local_fejer_mean\": 80,\n    \"visible_relative_force_cap\": 72\n  },\n  \"scope\": \"Finite true Weyl columns and exact lift mechanics; open Green and sharp-cell controls. No unmarked limit test.\"\n}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "354cd183dc2e03e102015225ba5d487ab8715f321d86b28a9d3639a483b5ec14",
+          "output_bytes": 1030
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_independent_critical_relative_bloch_aperture.py",
+      "sha256": "220c8ba153dd4ab1e6289ca58f1c28e24f9ba007d87200870d1c90a5e8a90d72",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\"checks\": {\"actual_column_Dyson_budget_at_first_omitted_order\": 9, \"actual_relative_net_shift_in_physical_representative\": 9, \"actual_twisted_quantum_kick_preserves_scalar_and_reducing_complement\": 6, \"constant_positive_Fejer_convolution_with_high_singular_oscillation\": 5, \"entire_projected_blocks_contract_not_entrywise_mask_inference\": 6, \"integer_recenter_agrees_with_true_annihilator_selection\": 3360, \"negative_confusing_a_physical_center_with_whole_integer_lift\": 1, \"physical_centered_adaptive_cap_survives_each_genuine_relift\": 6720, \"sharp_rectangle_boundary_depends_on_two_actual_widths\": 45, \"source_constants_not_lost_to_floating_point\": 1, \"thin_side_alone_can_remain_bad_even_if_other_side_large\": 5, \"true_two_sided_open_mass_in_weighted_Green_norm\": 386, \"two_different_open_endpoint_bounds_backwards_and_forwards\": 386, \"unique_raw_fourier_closed_lift_vs_centered_mod_loop\": 1680, \"unmarked_scalar_selection_uses_literal_N_multiple_closing_impulse\": 840}, \"scope\": \"Mixed-end integer lift and open Green proof guards; three-mode quantum finite stress not literal asymptotic or fixed-pin value.\", \"source_sha256\": \"e97f243a5bf54932746cd446a958c2c6214421cbd820f0fc1571b1b6e3b65e71\"}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "4a1fb8cd1dcd161ca1c4922bf7211b3e3227473dd70ae657a85d986491449ef5",
+          "output_bytes": 1200
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_adaptive_aperture_independent.py",
+      "sha256": "7c6347c5271c915352bc71504461ba9de614e50d77f43842a527f30c5945c8ba",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\"checks\": {\"actual_relative_path_common_middle_envelope\": 75, \"closed_actual_centered_residue\": 1400, \"exact_integer_closing_quotient\": 1400, \"exact_ordinary_half_sine_alias_parity\": 20564, \"exact_relative_impulse_Green_inequality\": 75, \"finite_open_green_weighted_sup_bound\": 75, \"independent_inverse_recovers_the_unique_relift\": 1400, \"independent_open_two_endpoint_recurrence\": 75, \"literal_nonrounded_central_exponents\": 1, \"literal_rank_contraction_margin\": 1, \"literal_relative_geometric_contraction_constant\": 1, \"nontrivial_high_wrap_and_wrong_lift_controls\": 1, \"physical_input_cap_invariant_under_unique_relift\": 9450, \"positive_Fejer_interval_convolution\": 120, \"positive_atomic_square_mass_bound\": 4, \"selected_adaptive_order_retained\": 9450, \"sharp_rectangle_relative_with_atoms_and_anisotropic_sides\": 120, \"unique_integer_relift_closes_exact_marked_loop\": 1400, \"unwrapped_midpoint_commutator_lift_difference\": 20564}, \"high_wrap_shifts\": 20357, \"scope\": \"Independent exact lattice stress, original fixed constants, relative open path and actual positive atomic box calculation; no finite numerical simulation of astronomically slow literal exponents or pin limit.\", \"source_sha256\": \"e97f243a5bf54932746cd446a958c2c6214421cbd820f0fc1571b1b6e3b65e71\", \"worst_sharp_box_scaled_absolute_difference\": 0.5922745155439803, \"wrong_Fourier_survival_rejected\": 1400, \"wrong_lift_cap_cases\": 6528}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "c845482f953d587f703e08835d926aaddca1cc3d0d9a53a3baf1ee590728275d",
+          "output_bytes": 1405
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "formalization/Bgs/NativeAdaptiveRelativeBlochApertureFinite.lean",
+      "sha256": "f705b34115f1fce76c45dbc59d4b3144f5cb28dc2558d9995b925e948807cde1",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "kernel": "PASS",
+      "scope": "Finite declarations only, not the underlying asymptotic or analytical argument.",
+      "olean_bytes": 92160,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

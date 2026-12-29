@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/shared/hilbert/dec29/fundamental/verify_native_small_port_capacity.py", line 71, in <module>
+    p=argparse.ArgumentParser();p.add_argument('--negative-control',action='store_true');a=p.parse_args();u=rankchart(a.negative_control);v=phases();w=collar();print(json.dumps(dict(status='PASS',scope='finite geometry and exact rational-complex determinants, not a bulk or native proof',exact_Cayley_denominators=u[0],exact_rank_degree_sweeps=u[1],saturated_charts=u[2],multiaffine_determinants=v[0],actual_noncommuting_pairs=v[1],endpoint_covers=w[0],large_endpoint_multiplicities=w[1],volume_exponents=bounds(),rank_two_mutation_detected=True),sort_keys=True))
+                                                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/hilbert/dec29/fundamental/verify_native_small_port_capacity.py", line 31, in rankchart
+    if mut:req(wrong==0,'deliberate rank-two affine mutation')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/hilbert/dec29/fundamental/verify_native_small_port_capacity.py", line 12, in req
+    if not c:raise AssertionError(msg)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: deliberate rank-two affine mutation

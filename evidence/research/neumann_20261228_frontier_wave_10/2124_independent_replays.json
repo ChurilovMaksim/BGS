@@ -1,0 +1,415 @@
+{
+  "claim": "BGS-TRACE-2124",
+  "result": "PASS",
+  "reviewer": "handoff_independent_integration",
+  "scope": "Equal-weight translated winding rectangles and, separately, an exponential taper have a relative scalar moment gain for all real orders from 1 to a constant times log log N. The sharp true physical ensemble permits a superquadratic family of loops with small pairwise trace overlap. On an actual nearly full entropy compatible code the ordinary second trace moment is calibrated and the same type of adjacent gain holds. The results average actual labels: they do not evaluate the original all-zero trace statistic or prove Sine-2.",
+  "math_proofs": [
+    {
+      "path": "mathematics/fixed-map/native_sharp_winding_rectangle_scalar_moment_ladder_and_superquadratic_packing.md",
+      "sha256": "6b1d2c85f66e49deedc19b5398c23384b498343a503e745937c82c60ae71db43"
+    },
+    {
+      "path": "mathematics/fixed-map/physical_local_holonomy_winding_high_moment_ladder.md",
+      "sha256": "f6ebb98c3ced010c416a26c05b1a4e67351681dded08d28cd6fba6179833bd09"
+    },
+    {
+      "path": "mathematics/fixed-map/physical_near_full_entropy_compatible_code_scalar_moment_ladder.md",
+      "sha256": "d6c163927f9e69a914b082784ab7945402fdd352441e50ac10545191d7ca69a3"
+    }
+  ],
+  "replays": [
+    {
+      "source": "computations/verification/verify_sharp_winding_local_moment_ladder.py",
+      "sha256": "462c23897812ae9fdff45ce2010bd99bd4ca2b5f8e185b6dabe0982b0e2214e1",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\"checks\": {\"all_four_inward_slope_choices_covered\": 7, \"both_complex_disk_errors_exact\": 300, \"even_physical_corner_never_uses_an_exterior_sample\": 1288, \"exact_complex_analytic_binomial_gluing_two_disks\": 300, \"exact_nonempty_finite_physical_Weyl_repetitions_show_asymptotic_onset_needed\": 9, \"finite_noncommuting_shifted_fibre_composition_and_terminal_trace_order\": 27, \"fresh_coordinate_emission_after_exact_cyclic_time_shift\": 1080, \"genuine_nonzero_literal_tau_N41_all_base_sharp_corner_projective_overlap_margin\": 23739, \"global_bad_set_polynomial_growth_control\": 300, \"literal_integral_dual_cat_orbits_eventually_in_each_required_quadrant\": 28, \"native_four_image_differentiated_Duhamel_and_two_summable_leaf_tails\": 1, \"negative_independent_coordinates_do_not_multiply_same_event_probabilities\": 4, \"negative_multiplying_two_zero_base_loops_changes_the_actual_rule\": 27, \"negative_naive_power_cannot_flatten_near_one\": 11, \"negative_symmetric_filter_would_exit_sharp_corner\": 28, \"odd_and_even_true_balanced_chart_sign\": 450, \"positive_frequency_max_degree_preserves_true_inward_cone\": 1288, \"power_basis_has_no_antiholomorphic_terms\": 300, \"true_multiple_label_sum_reroots_in_actual_compatible_group\": 1080}, \"scope\": \"Exact local frequency, binomial boundary and actual toral shift controls; all-base Duhamel-certified literal finite level. Not an asymptotic finite test, CUE design or fixed zero-character answer.\", \"source_sha256\": \"6b1d2c85f66e49deedc19b5398c23384b498343a503e745937c82c60ae71db43\", \"true_tau_1e_minus_80_native_N41_projective_hits\": [[-19, -29, 52, 49, -19, -26, 4], [-19, -29, 52, 49, 7, -29, 2], [-19, -29, 52, 49, 32, 12, 4], [137, -291, 52, 61, 137, -288, 4], [137, -291, 52, 61, 163, -291, 2], [137, -291, 52, 61, 188, -238, 4], [-14, 117, 43, 51, -14, 120, 4], [-14, 117, 43, 51, 7, 142, 1], [-14, 117, 43, 51, 28, 160, 4]]}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "01ff78eed7f85882bf63157af486f34ef3856a8b907bcd66451cb51af03ade72",
+          "output_bytes": 1863
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_sharp_winding_rectangle_ladder_independent.py",
+      "sha256": "e5b8ff18d8280ea4121de4c3552f13b41669f59d26c29ef78109c51efbb22717",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "PASS: independent complex inward polynomial and corner guards 11952 ; exact same-box reverse/real tilt cases 135 ; odd/even signed compatible reroot 400\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "faf891c165e624b28fa7c88feda94cc26d39203994901a9d77ec955322f445a4",
+          "output_bytes": 153
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_sharp_winding_rectangle_independent.py",
+      "sha256": "acc7a912af1844c253ea7b768bb01b37b308150d35f7ed559b75f8e0364fc3cc",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\"checks\": {\"actual_arbitrary_twist_physical_one_step_and_Hermitian_generator\": 123, \"actual_forward_backward_irrational_axes_supply_one_inward_quadrant\": 16, \"actual_fractional_interfibre_transport_exact_unitary\": 27, \"actual_nonzero_periodic_background\": 9, \"all_four_inward_quadrants_recovered\": 4, \"complex_two_disk_polynomial_errors\": 432, \"every_corner_sender_receiver_inside_original_sharp_rectangle\": 64, \"exact_arbitrary_periodic_base_midpoint_operator_reroot\": 27, \"exact_complex_binomial_complement_and_zero_prefix\": 18, \"exact_small_disk_binomial_constant\": 18, \"negative_deduplicating_original_label_measure_changes_counts\": 8, \"nontrivial_literal_tau_and_shifted_midpoint_controls\": 1, \"one_sided_polynomial_complete_Fourier_support\": 64, \"original_label_uniform_count_even_with_repeated_group_images\": 9, \"resolved_literal_nonzero_kick_in_arbitrary_fibre\": 123, \"signed_clock_reroot_preserves_complex_trace_no_rephase\": 135, \"true_terminal_operator_order_in_marked_midpoint_identity\": 27}, \"scope\": \"Independent exact complex polynomial/corners and finite genuine literal-tau nonzero periodic backgrounds, physical fractional transport and marked reroot algebra; no asymptotic moment numerical extrapolation.\", \"source_sha256\": \"6b1d2c85f66e49deedc19b5398c23384b498343a503e745937c82c60ae71db43\"}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "f23be316e9fc6e71519c3739ef6e807384a5ef5193e7d719fc19b94e5b1eea8a",
+          "output_bytes": 1311
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "formalization/Bgs/NativeSharpWindingMomentLadderFinite.lean",
+      "sha256": "4e5ca0b3f24d4c647807bc42a600fd226a06d697d34d38b83d965b29fec075de",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "kernel": "PASS",
+      "scope": "Finite declarations only, not the underlying asymptotic or analytical argument.",
+      "olean_bytes": 276856,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "computations/verification/verify_tapered_physical_winding_moments.py",
+      "sha256": "bba748ec267881287e5f6d2710b2bb2b3508fb945c35228cc0f95cd050ddf4b1",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "PASS: exact local homoclinic-cocycle matrix guards 1458 ; positive taper mixture/reverse counts/conditional relative-order tariffs 351776 ; finite guards only, not a scalar-pin proof\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "88fe17b87eebc287b713cd25d88fc53988745c904177b9d05a82f898662b4196",
+          "output_bytes": 183
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_independent_tapered_winding_moments.py",
+      "sha256": "de7b83b4db156e916241a687a2dbd213b45c2ad64b4cc8b19e10cd8568ff0363",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\"checks\": {\"actual_infinite_taper_true_nonzero_tau_second_energy_certificate\": 1, \"bare_finite_Weyl_ladder_obstruction_without_true_Gibbs_hypothesis\": 4, \"certified_literal_log_and_nearcritical_dimension_exponent\": 1, \"elementary_true_taper_upper_tail_at_30000\": 1, \"finite_weighted_Jensen_and_adjacent_tilt_monotonicity\": 225, \"infinite_square_taper_and_excluded_shell_exact\": 45, \"native_two_leaf_Duhamel_phased_bare_winding_cost\": 1, \"negative_reindexing_without_taper_factor_false\": 80, \"positive_raw_square_mixture_including_boundary_remainder\": 45, \"positive_shift_cost_opposite_direction_and_recipient_multiplicity\": 90}, \"independent_native_level\": {\"N\": 41, \"actual_untruncated_N_squared_M1_identity_certified_interval\": [\"97/100\", \"104/100\"], \"normalization\": \"whole exact native taper N^(1+1e-62) log(2N), both actual winding leaf comparisons, exact Weyl-residue probability, deterministic tail bound\", \"tau\": \"10^-80\"}, \"scope\": \"Source-specific finite and negative controls; no evaluation of the BGS limit.\", \"source_sha256\": \"f6ebb98c3ced010c416a26c05b1a4e67351681dded08d28cd6fba6179833bd09\"}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "5e85ca3ffb4c89f745c42994043c58244f05918140b764489e138ab019137c9e",
+          "output_bytes": 1108
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_taper_square_mass_and_middle_twists_independent.py",
+      "sha256": "127ee271bfb50257bbdd63c42db03f93eca15859f44cade76dd4669fe89a3577",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\"checks\": {\"actual_even_odd_unreduced_grid_inverse\": 913, \"dropping_endpoint_square_rejected\": 96, \"exact_infinite_square_shell_tail\": 24, \"finite_actual_subset_label_injection\": 33, \"increasing_ratios_via_exact_cross_products\": 144, \"midpoint_character_leaves_fibre_exactly_once\": 913, \"positive_box_mixture_arbitrary_spatial_marks\": 96, \"real_cyclic_root_is_same_periodic_orbit\": 913, \"same_threshold_tilt_increases\": 144, \"shift_comparability_attains_Banach_factor\": 72, \"weighted_double_count_with_edge_emissions\": 72, \"without_long_clock_injection_rejected\": 1}, \"scope\": \"Exact finite shell and reverse-count algebra with adversarial endpoint/alias controls plus actual native integral midpoint labels for 11 even/odd clocks. Not a numerical proof of a high-moment asymptotic.\", \"source_sha256\": \"f6ebb98c3ced010c416a26c05b1a4e67351681dded08d28cd6fba6179833bd09\"}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "28b4035fe3e288ac63062d94313018214b0675788e63573a63ac23a9eadab12a",
+          "output_bytes": 871
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "formalization/Bgs/LocalWindingTaperFinite.lean",
+      "sha256": "a365dcfb3dd07adefeb50d18e0bd6b36270ae13f89ce019a1fbfe9ae3cc4c84f",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "kernel": "PASS",
+      "scope": "Finite declarations only, not the underlying asymptotic or analytical argument.",
+      "olean_bytes": 107136,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "computations/verification/verify_near_full_actual_compatible_code_scalar_ladder.py",
+      "sha256": "d0b08d073955518e66566bf0e491f11f6f097a49e5e3ebad511f1ce25c4a4fe8",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "PASS: exact distinct actual-grid code and conditional signed-reroot arithmetic 24320 ; true same-law conditional moment and wrong product-gain guards 64\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "e1d85fbb6cfc7307ce9729f1e0628be351b038045dc8bb41b766a12b2dcf511d",
+          "output_bytes": 153
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_prefix_and_sharp_code_companions_independent_release.py",
+      "sha256": "56451b8c6aa0bd5cc889b83e4a74d221ef95f1c9798a5ee22bd49c2f067428fa",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\n  \"ladder\": {\n    \"budget\": [\n      {\n        \"D\": 1,\n        \"fraction\": 0.735840428312933,\n        \"m_parity\": 0,\n        \"n\": 16,\n        \"scaled_entropy_deficit\": 3.8426468187556533\n      },\n      {\n        \"D\": 1,\n        \"fraction\": 0.735840428312933,\n        \"m_parity\": 1,\n        \"n\": 16,\n        \"scaled_entropy_deficit\": 3.8426468187556533\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.7072641009998094,\n        \"m_parity\": 0,\n        \"n\": 16,\n        \"scaled_entropy_deficit\": 4.258337730654837\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.7072641009998094,\n        \"m_parity\": 1,\n        \"n\": 16,\n        \"scaled_entropy_deficit\": 4.258337730654837\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.6334626295911336,\n        \"m_parity\": 0,\n        \"n\": 16,\n        \"scaled_entropy_deficit\": 5.331904694429251\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.6334626295911336,\n        \"m_parity\": 1,\n        \"n\": 16,\n        \"scaled_entropy_deficit\": 5.331904694429251\n      },\n      {\n        \"D\": 1,\n        \"fraction\": 0.9011531706822683,\n        \"m_parity\": 0,\n        \"n\": 64,\n        \"scaled_entropy_deficit\": 4.294153823179852\n      },\n      {\n        \"D\": 1,\n        \"fraction\": 0.9011531706822683,\n        \"m_parity\": 1,\n        \"n\": 64,\n        \"scaled_entropy_deficit\": 4.294153823179852\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.8838786690078478,\n        \"m_parity\": 0,\n        \"n\": 64,\n        \"scaled_entropy_deficit\": 5.044601439160517\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.8838786690078478,\n        \"m_parity\": 1,\n        \"n\": 64,\n        \"scaled_entropy_deficit\": 5.044601439160517\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.8408936881442443,\n        \"m_parity\": 0,\n        \"n\": 64,\n        \"scaled_entropy_deficit\": 6.9119766619047045\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.8408936881442443,\n        \"m_parity\": 1,\n        \"n\": 64,\n        \"scaled_entropy_deficit\": 6.9119766619047045\n      },\n      {\n        \"D\": 1,\n        \"fraction\": 0.9689800467916821,\n        \"m_parity\": 0,\n        \"n\": 256,\n        \"scaled_entropy_deficit\": 4.300588975565725\n      },\n      {\n        \"D\": 1,\n        \"fraction\": 0.9689800467916821,\n        \"m_parity\": 1,\n        \"n\": 256,\n        \"scaled_entropy_deficit\": 4.300588975565725\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.9621200110621836,\n        \"m_parity\": 0,\n        \"n\": 256,\n        \"scaled_entropy_deficit\": 5.251660494988842\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.9621200110621836,\n        \"m_parity\": 1,\n        \"n\": 256,\n        \"scaled_entropy_deficit\": 5.251660494988842\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.946210280679084,\n        \"m_parity\": 0,\n        \"n\": 256,\n        \"scaled_entropy_deficit\": 7.457376623259296\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.946210280679084,\n        \"m_parity\": 1,\n        \"n\": 256,\n        \"scaled_entropy_deficit\": 7.457376623259296\n      },\n      {\n        \"D\": 1,\n        \"fraction\": 0.9909836433122924,\n        \"m_parity\": 0,\n        \"n\": 1024,\n        \"scaled_entropy_deficit\": 4.1592310248834705\n      },\n      {\n        \"D\": 1,\n        \"fraction\": 0.9909836433122924,\n        \"m_parity\": 1,\n        \"n\": 1024,\n        \"scaled_entropy_deficit\": 4.1592310248834705\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.9887180199851038,\n        \"m_parity\": 0,\n        \"n\": 1024,\n        \"scaled_entropy_deficit\": 5.2043594686139265\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.9887180199851038,\n        \"m_parity\": 1,\n        \"n\": 1024,\n        \"scaled_entropy_deficit\": 5.2043594686139265\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.9835461949999645,\n        \"m_parity\": 0,\n        \"n\": 1024,\n        \"scaled_entropy_deficit\": 7.5901141230172335\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.9835461949999645,\n        \"m_parity\": 1,\n        \"n\": 1024,\n        \"scaled_entropy_deficit\": 7.5901141230172335\n      }\n    ],\n    \"exact_membership_candidates\": 212137,\n    \"geometry_cases\": [\n      {\n        \"Dm\": 1152,\n        \"m\": 4,\n        \"selected\": 25,\n        \"signed_date\": -3\n      },\n      {\n        \"Dm\": 1152,\n        \"m\": 4,\n        \"selected\": 25,\n        \"signed_date\": 0\n      },\n      {\n        \"Dm\": 1152,\n        \"m\": 4,\n        \"selected\": 25,\n        \"signed_date\": 2\n      },\n      {\n        \"Dm\": 6724,\n        \"m\": 5,\n        \"selected\": 25,\n        \"signed_date\": -3\n      },\n      {\n        \"Dm\": 6724,\n        \"m\": 5,\n        \"selected\": 25,\n        \"signed_date\": 0\n      },\n      {\n        \"Dm\": 6724,\n        \"m\": 5,\n        \"selected\": 25,\n        \"signed_date\": 2\n      }\n    ],\n    \"scope\": \"exact finite compatible parallelogram membership & normalization, arithmetic guard and relative/tilted conditional averaging; no actual large-N scalar evaluation from finite stress\",\n    \"source_sha256\": \"d6c163927f9e69a914b082784ab7945402fdd352441e50ac10545191d7ca69a3\",\n    \"status\": \"PASS\",\n    \"tilt_controls\": [\n      {\n        \"incorrect_unweighted_conditional_tilt\": 0.44841269841269843,\n        \"r\": 1,\n        \"true_tilt\": 0.8496240601503758\n      },\n      {\n        \"incorrect_unweighted_conditional_tilt\": 0.4926448286320898,\n        \"r\": 2,\n        \"true_tilt\": 0.982458793285952\n      },\n      {\n        \"incorrect_unweighted_conditional_tilt\": 0.4989581855349382,\n        \"r\": 3,\n        \"true_tilt\": 0.99774072449186\n      },\n      {\n        \"incorrect_unweighted_conditional_tilt\": 0.499977853715158,\n        \"r\": 5,\n        \"true_tilt\": 0.9999549502445616\n      }\n    ]\n  },\n  \"prefix\": {\n    \"budget\": [\n      {\n        \"D\": 1,\n        \"fraction\": 0.6737287578663839,\n        \"m_parity\": 0,\n        \"n\": 16,\n        \"scaled_entropy_deficit\": 4.746165897488005\n      },\n      {\n        \"D\": 1,\n        \"fraction\": 0.6737287578663839,\n        \"m_parity\": 1,\n        \"n\": 16,\n        \"scaled_entropy_deficit\": 4.746165897488005\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.6737287578663839,\n        \"m_parity\": 0,\n        \"n\": 16,\n        \"scaled_entropy_deficit\": 4.746165897488005\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.6737287578663839,\n        \"m_parity\": 1,\n        \"n\": 16,\n        \"scaled_entropy_deficit\": 4.746165897488005\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.6737287578663839,\n        \"m_parity\": 0,\n        \"n\": 16,\n        \"scaled_entropy_deficit\": 4.746165897488005\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.6737287578663839,\n        \"m_parity\": 1,\n        \"n\": 16,\n        \"scaled_entropy_deficit\": 4.746165897488005\n      },\n      {\n        \"D\": 1,\n        \"fraction\": 0.866006471717492,\n        \"m_parity\": 0,\n        \"n\": 64,\n        \"scaled_entropy_deficit\": 5.821014449600284\n      },\n      {\n        \"D\": 1,\n        \"fraction\": 0.866006471717492,\n        \"m_parity\": 1,\n        \"n\": 64,\n        \"scaled_entropy_deficit\": 5.821014449600284\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.866006471717492,\n        \"m_parity\": 0,\n        \"n\": 64,\n        \"scaled_entropy_deficit\": 5.821014449600284\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.866006471717492,\n        \"m_parity\": 1,\n        \"n\": 64,\n        \"scaled_entropy_deficit\": 5.821014449600284\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.866006471717492,\n        \"m_parity\": 0,\n        \"n\": 64,\n        \"scaled_entropy_deficit\": 5.821014449600284\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.866006471717492,\n        \"m_parity\": 1,\n        \"n\": 64,\n        \"scaled_entropy_deficit\": 5.821014449600284\n      },\n      {\n        \"D\": 1,\n        \"fraction\": 0.9555421288422689,\n        \"m_parity\": 0,\n        \"n\": 256,\n        \"scaled_entropy_deficit\": 6.163614409540509\n      },\n      {\n        \"D\": 1,\n        \"fraction\": 0.9555421288422689,\n        \"m_parity\": 1,\n        \"n\": 256,\n        \"scaled_entropy_deficit\": 6.163614409540509\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.9555421288422689,\n        \"m_parity\": 0,\n        \"n\": 256,\n        \"scaled_entropy_deficit\": 6.163614409540509\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.9555421288422689,\n        \"m_parity\": 1,\n        \"n\": 256,\n        \"scaled_entropy_deficit\": 6.163614409540509\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.9555421288422689,\n        \"m_parity\": 0,\n        \"n\": 256,\n        \"scaled_entropy_deficit\": 6.163614409540509\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.9555421288422689,\n        \"m_parity\": 1,\n        \"n\": 256,\n        \"scaled_entropy_deficit\": 6.163614409540509\n      },\n      {\n        \"D\": 1,\n        \"fraction\": 0.9866378751749013,\n        \"m_parity\": 0,\n        \"n\": 1024,\n        \"scaled_entropy_deficit\": 6.16392696694059\n      },\n      {\n        \"D\": 1,\n        \"fraction\": 0.9866378751749013,\n        \"m_parity\": 1,\n        \"n\": 1024,\n        \"scaled_entropy_deficit\": 6.16392696694059\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.9866378751749013,\n        \"m_parity\": 0,\n        \"n\": 1024,\n        \"scaled_entropy_deficit\": 6.16392696694059\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.9866378751749013,\n        \"m_parity\": 1,\n        \"n\": 1024,\n        \"scaled_entropy_deficit\": 6.16392696694059\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.9866378751749013,\n        \"m_parity\": 0,\n        \"n\": 1024,\n        \"scaled_entropy_deficit\": 6.16392696694059\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.9866378751749013,\n        \"m_parity\": 1,\n        \"n\": 1024,\n        \"scaled_entropy_deficit\": 6.16392696694059\n      }\n    ],\n    \"channel_controls\": [\n      {\n        \"channel\": 2.310417245351393e-16,\n        \"epsilon\": 0.0,\n        \"gram\": 6.659456616552709e-16,\n        \"k\": 1,\n        \"suffix\": 0,\n        \"words\": 9\n      },\n      {\n        \"channel\": 0.0030234525112494137,\n        \"epsilon\": 0.012,\n        \"gram\": 0.0066359210926206415,\n        \"k\": 1,\n        \"suffix\": 0,\n        \"words\": 9\n      },\n      {\n        \"channel\": 3.070288769278313e-16,\n        \"epsilon\": 0.0,\n        \"gram\": 6.314123068996014e-16,\n        \"k\": 1,\n        \"suffix\": 1,\n        \"words\": 9\n      },\n      {\n        \"channel\": 0.0033361182304530107,\n        \"epsilon\": 0.012,\n        \"gram\": 0.007320776324725833,\n        \"k\": 1,\n        \"suffix\": 1,\n        \"words\": 9\n      },\n      {\n        \"channel\": 5.066010082527696e-16,\n        \"epsilon\": 0.0,\n        \"gram\": 8.919539017133817e-16,\n        \"k\": 1,\n        \"suffix\": 2,\n        \"words\": 9\n      },\n      {\n        \"channel\": 0.0031439624563890365,\n        \"epsilon\": 0.012,\n        \"gram\": 0.006671009678175587,\n        \"k\": 1,\n        \"suffix\": 2,\n        \"words\": 9\n      },\n      {\n        \"channel\": 3.6800422376976737e-16,\n        \"epsilon\": 0.0,\n        \"gram\": 6.570742013972835e-16,\n        \"k\": 1,\n        \"suffix\": 3,\n        \"words\": 9\n      },\n      {\n        \"channel\": 0.00293364900745057,\n        \"epsilon\": 0.012,\n        \"gram\": 0.007313329454191698,\n        \"k\": 1,\n        \"suffix\": 3,\n        \"words\": 9\n      },\n      {\n        \"channel\": 3.7064289201616667e-16,\n        \"epsilon\": 0.0,\n        \"gram\": 8.210591475154684e-16,\n        \"k\": 1,\n        \"suffix\": 4,\n        \"words\": 9\n      },\n      {\n        \"channel\": 0.003207078733710166,\n        \"epsilon\": 0.012,\n        \"gram\": 0.007129238075785879,\n        \"k\": 1,\n        \"suffix\": 4,\n        \"words\": 9\n      },\n      {\n        \"channel\": 9.694562616846991e-16,\n        \"epsilon\": 0.0,\n        \"gram\": 7.392827725296301e-16,\n        \"k\": 2,\n        \"suffix\": 0,\n        \"words\": 81\n      },\n      {\n        \"channel\": 0.0009099134139293584,\n        \"epsilon\": 0.012,\n        \"gram\": 0.0017179445158934136,\n        \"k\": 2,\n        \"suffix\": 0,\n        \"words\": 81\n      },\n      {\n        \"channel\": 6.904334562936432e-16,\n        \"epsilon\": 0.0,\n        \"gram\": 7.621631899839774e-16,\n        \"k\": 2,\n        \"suffix\": 1,\n        \"words\": 81\n      },\n      {\n        \"channel\": 0.0009610447245507024,\n        \"epsilon\": 0.012,\n        \"gram\": 0.0019851331830502833,\n        \"k\": 2,\n        \"suffix\": 1,\n        \"words\": 81\n      },\n      {\n        \"channel\": 6.736385223789858e-16,\n        \"epsilon\": 0.0,\n        \"gram\": 7.367322244204425e-16,\n        \"k\": 2,\n        \"suffix\": 2,\n        \"words\": 81\n      },\n      {\n        \"channel\": 0.0009509477436847082,\n        \"epsilon\": 0.012,\n        \"gram\": 0.002042400480586701,\n        \"k\": 2,\n        \"suffix\": 2,\n        \"words\": 81\n      },\n      {\n        \"channel\": 8.229976599899679e-16,\n        \"epsilon\": 0.0,\n        \"gram\": 6.308018181238521e-16,\n        \"k\": 2,\n        \"suffix\": 3,\n        \"words\": 81\n      },\n      {\n        \"channel\": 0.0009044256358063807,\n        \"epsilon\": 0.012,\n        \"gram\": 0.0017688676652749947,\n        \"k\": 2,\n        \"suffix\": 3,\n        \"words\": 81\n      },\n      {\n        \"channel\": 4.4115871014448504e-16,\n        \"epsilon\": 0.0,\n        \"gram\": 1.0464813106536972e-15,\n        \"k\": 2,\n        \"suffix\": 4,\n        \"words\": 81\n      },\n      {\n        \"channel\": 0.0009353471949223056,\n        \"epsilon\": 0.012,\n        \"gram\": 0.001884786902355494,\n        \"k\": 2,\n        \"suffix\": 4,\n        \"words\": 81\n      }\n    ],\n    \"conditional_channel_words\": 900,\n    \"exact_cylinders\": [\n      {\n        \"cylinders\": 729,\n        \"k\": 1,\n        \"m\": 33,\n        \"size\": 9,\n        \"words\": 6561\n      },\n      {\n        \"cylinders\": 729,\n        \"k\": 1,\n        \"m\": 34,\n        \"size\": 9,\n        \"words\": 6561\n      },\n      {\n        \"cylinders\": 81,\n        \"k\": 2,\n        \"m\": 36,\n        \"size\": 81,\n        \"words\": 6561\n      },\n      {\n        \"cylinders\": 81,\n        \"k\": 2,\n        \"m\": 37,\n        \"size\": 81,\n        \"words\": 6561\n      },\n      {\n        \"cylinders\": 81,\n        \"k\": 2,\n        \"m\": 39,\n        \"size\": 81,\n        \"words\": 6561\n      },\n      {\n        \"cylinders\": 81,\n        \"k\": 2,\n        \"m\": 40,\n        \"size\": 81,\n        \"words\": 6561\n      }\n    ],\n    \"exact_prefix_words\": 39366,\n    \"scope\": \"exact coding/cylinder counts; finite abstract actual-order conditional channel with suffix dependence; not high-r conclusion\",\n    \"source_sha256\": \"a1ee16f7e2a623c550066cbdd981fbe6b9aea5d0fb47f66e7ffc9780013d0860\",\n    \"status\": \"PASS\"\n  }\n}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "7237d39756c413e7e76ff19031a3437c06333388b2ad8ac3e3538c79b51de6f5",
+          "output_bytes": 14295
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "formalization/Bgs/NearFullCompatibleScalarLadderFinite.lean",
+      "sha256": "a0fcd81b201f1162fc7e02c7081390923d35afbb538527be0f7df825a1ff7f0d",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "kernel": "PASS",
+      "scope": "Finite declarations only, not the underlying asymptotic or analytical argument.",
+      "olean_bytes": 68592,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

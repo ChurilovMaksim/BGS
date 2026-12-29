@@ -1,0 +1,160 @@
+{
+  "claim": "BGS-TRACE-2119",
+  "result": "PASS",
+  "reviewer": "handoff_independent_integration",
+  "scope": "For every physical circle spectrum the variation has a lower certificate T_N≥8. On any subsequence with the still-unproved plateau V_N→8/3, both off-label sign magnitudes are at least 8/3−o(1). A real L-Lipschitz majorant required only on the off-label gaps costs at least cN/(1+L)−C; L=o(N) cannot give a bounded one-sided certificate. The even two-crystal comparison concerns sharpness, not the native sequence.",
+  "math_proofs": [
+    {
+      "path": "mathematics/fixed-map/native_canonical_signed_gap_mass_and_short_clock_majorant_barrier.md",
+      "sha256": "fc02557f7b4cf49afd5ed78175214daa73f12c45c83aaa564f16726fd76f4d56"
+    }
+  ],
+  "replays": [
+    {
+      "source": "computations/verification/verify_canonical_signed_gap_barrier.py",
+      "sha256": "f27b59b879cb9aa72a27202cc6defff96c268cbec93fe93069425633ea858a88",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\"actual_finite_return\": {\"9\": {\"finite_form_factor\": 2.334736656016928, \"full_variation\": 7.9771894116113025, \"tested_tau\": 0.011}, \"15\": {\"finite_form_factor\": 5.8365632230165705, \"full_variation\": 9.054243196991271, \"tested_tau\": 0.003}, \"41\": {\"finite_form_factor\": 21.25869809937924, \"full_variation\": 22.476295765990194, \"tested_tau\": 1e-80}}, \"checks\": {\"actual_nonnegative_third_and_short_clock_DC_floor\": 11, \"actual_quadratic_window_Fourier_transform_and_positivity\": 53, \"complete_signed_gap_mass_vs_true_clock_form_factor\": 11, \"direct_native_unitary_powers_vs_offlabel_gap_sum\": 3, \"distinct_physical_labels_in_simultaneous_spatial_and_carrier_bins\": 9, \"even_two_rail_sharpness_all_harmonic_cancellations\": 4, \"literal_or_stress_actual_spectrum_is_unitary\": 3, \"minimal_offlabel_Lipschitz_majorant_every_observed_gap\": 45, \"negative_omitting_odd_half_lattice_alias\": 4, \"negative_wrong_cross_rail_displacement_increases_certificate\": 4, \"origin_lower_value_inferred_from_actual_distinct_pairs\": 45, \"positive_and_negative_charges_separate_with_alias_margin\": 11, \"square_carrier_alias_H_coefficients\": 49, \"static_one_sided_majorant_cost_with_absolute_finite_margin\": 45, \"true_shifted_poisson_on_odd_and_even_carriers\": 49}, \"scope\": \"Signed carrier, alias, true native small finite data, even nonnative sharpness; no asymptotic plateau, no estimate of true remaining signed interference.\", \"source_sha256\": \"fc02557f7b4cf49afd5ed78175214daa73f12c45c83aaa564f16726fd76f4d56\"}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "9f8c022cc18e374d9cd6fe772237ec1492c15f72b828e2bc97662c55839481be",
+          "output_bytes": 1491
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_gap_signed_variation_majorant_independent.py",
+      "sha256": "0bdf807e9ada6da1a890a6aee7b1d8566c62e3d25bf805b763d9fd4913f35f32",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "PASS: 192 analytic quadrature, exact raw spectrum gap sums, distinct-gap-only Lipschitz envelopes and odd-alias/negative control fixtures\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "6d8de9f960f2543d45723883cc2f702bf835dfe21d9859c7e5f8ac7d81e8e69c",
+          "output_bytes": 138
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_signed_gap_majorant_independent.py",
+      "sha256": "28a83d5d026a9a1cc5f9744287ca9237e00f0fe4148ea55162f9b027b4ab8dfd",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\"bare_T\": \"63957456/2825761\", \"bare_V\": \"60072000/2825761\", \"checks\": {\"actual_split_cat_similar_to_dilation\": 1, \"cross_rail_third_harmonic_cancellation\": 72, \"exact_bare_period_five\": 5, \"exact_full_variation_at_every_even_rail_dimension\": 72, \"exact_sole_same_rail_high_harmonic\": 72, \"exact_third_rail_and_DC_filter_support\": 72, \"false_diagonal_majorization_is_detected\": 1, \"finite_majorant_dual_certificate_and_no_gap\": 120, \"finite_majorant_primal_feasible\": 120, \"intrinsic_gap_only_pointwise_least_cone\": 120, \"literal_nonzero_coupling_rigorous_full_mass_continuity\": 1, \"native_bare_exact_positive_clock_law\": 1, \"native_nontrivial_separate_finite_alias_margins\": 1, \"native_quadratic_field_gap_sign_certified\": 5, \"native_signed_gap_ledger_exact_enclosure\": 1, \"negative_odd_tower_alias_cannot_be_omitted_at_41\": 1, \"split_dilation_cycle_multiplicities\": 1}, \"literal_nonzero_tau_full_signed_continuity_radius\": 1.10016e-74, \"literal_nonzero_tau_threeband_continuity_radius\": 1.130687219512195e-74, \"lp_fixtures\": 120, \"native_N\": 41, \"scope\": \"Actual fixed N=41 certified perturbation of exact Gauss spectrum, exact even sharpness and independent discrete optimization. No asymptotic pin inference.\", \"source_sha256\": \"fc02557f7b4cf49afd5ed78175214daa73f12c45c83aaa564f16726fd76f4d56\", \"strict_absent_origin_cases\": 55}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "b23f057fc976318962a32259f152e717c8124d8c0f4cf635c9749c6716ef5622",
+          "output_bytes": 1334
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "formalization/Bgs/NativeCanonicalSignedGapBarrierFinite.lean",
+      "sha256": "5a61a8960db28df18cf9c08ecc846a2e45b5208c220fae91dfc923c389cee58d",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "kernel": "PASS",
+      "scope": "Finite declarations only, not the underlying asymptotic or analytical argument.",
+      "olean_bytes": 298288,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

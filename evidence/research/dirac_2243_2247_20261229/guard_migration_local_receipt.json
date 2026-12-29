@@ -1,0 +1,56 @@
+{
+  "status": "local-only",
+  "sources": {
+    "circular_beta_reciprocal_edge_energy_collision_tail": {
+      "md": "7b65caee88287f93b3711fbd7c6937d34c0139e02fecc1b9ecd9a8ac9b1329fa",
+      "tex": "f52b9193fcec5f34f3a9b13091d154d1d5d0d9a017297f1ab8b4140bb032f7c8"
+    },
+    "cue_reciprocal_palm_trace_shift_and_boundary_mass_collapse": {
+      "md": "b2625c04f5a398e6d10e56f4524a57a9312e6f7b96c8ab0b122e4837603ca1bd",
+      "tex": "08aef7f1c459c4948941c54b05c9157e1f1e50b227dd33d639f301417b01423c"
+    },
+    "ReciprocalCollisionTailFinite.lean": "9a0abad54da442b14ad6db96140908791e70462dad0874d3ec1261f16efb2240",
+    "verify_circular_beta_reciprocal_collision_tail.py": "4596cbad576e46eb7cc58652c01e011078b849a757f8c77d5e35e3921149455a",
+    "ReciprocalPalmFinite.lean": "dbe42ee18d08871b5af9028bd92f7d11bfb8c887115566e0249add50f75cb5f3",
+    "verify_cue_reciprocal_palm_moment_stability.py": "041143dbd138e001ce6cac12cb6e40a197d015568adb377d9ce9e916300a334f",
+    "companion_control.pdf": "93ecc2423c341f6cf0914fb276f257dc077bf7acd2676b4440c2c1c83bf44d3f",
+    "guard-fix.patch": "6120ef3e359b2b6b4867b2730e5994ddb05937570c4d1c5c4d1698604ce411d6"
+  },
+  "analytic_scope": "reference CUE and circular-beta results, not native microscopic law",
+  "finite": {
+    "collision_sectors": 153660,
+    "coordinates": 916920,
+    "ties": 5376,
+    "nested_boxes": 1334,
+    "palm_taylor_coefficients": 6528,
+    "optimized_negative_modes": [
+      "-O",
+      "-OO",
+      "PYTHONOPTIMIZE=1",
+      "PYTHONOPTIMIZE=2"
+    ]
+  },
+  "lean": {
+    "version": "4.33.1",
+    "collision_algebra_declarations": 6,
+    "palm_algebra_declarations": 5,
+    "probability_integrals_formalized": false
+  },
+  "tex": {
+    "pages": 6,
+    "size_bytes": 245190,
+    "master_preamble": true,
+    "warnings": false,
+    "full_monograph_build": false
+  },
+  "guard": {
+    "impacted_entries": 42,
+    "package_files": 8,
+    "original_manifests_modified": 0,
+    "historical_paths_rechecked_with_git_show": 42,
+    "hilbert_package_tests": 29,
+    "targeted_cli_import_mutation_subtests": 546,
+    "full_regression_status": "PASS 8/8 repository-wide tests; elapsed 1290.181 s; Python 3.12.16; hosted exact-pair still required",
+    "full_regression_log_sha256": "f79aa7d1ca9d6440ace201230827c99a8bf60a4b284b3a88b294689dc678d546"
+  }
+}

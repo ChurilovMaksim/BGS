@@ -1,0 +1,276 @@
+{
+  "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "scope": "Independent fresh canonical-source invocations in separate empty directories. These are finite constituent checks, not proofs of asymptotic statements.",
+  "runs": [
+    {
+      "claim": "2158",
+      "source": "computations/verification/verify_block_switching_slab.py",
+      "sha256": "216ccb5440eba1205039d78b62d696c451950cf335b03120baed215a67225891",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"exact_interval_cases\": 107136, \"negative_controls\": 1, \"retimed_opportunity_cases\": 800, \"scope\": \"finite arithmetic only\", \"status\": \"PASS\", \"volterra_recursion_cases\": 960}\n"
+    },
+    {
+      "claim": "2158",
+      "source": "computations/verification/verify_block_switching_slab.py",
+      "sha256": "216ccb5440eba1205039d78b62d696c451950cf335b03120baed215a67225891",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_block_switching_slab.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('optimized Python prohibited')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "claim": "2158",
+      "source": "computations/verification/verify_block_switching_slab.py",
+      "sha256": "216ccb5440eba1205039d78b62d696c451950cf335b03120baed215a67225891",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_block_switching_slab.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('optimized Python prohibited')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "claim": "2158",
+      "source": "computations/verification/verify_block_switching_slab.py",
+      "sha256": "216ccb5440eba1205039d78b62d696c451950cf335b03120baed215a67225891",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_block_switching_slab.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('optimized Python prohibited')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "claim": "2158",
+      "source": "formalization/Bgs/NativeBlockSwitchingFinite.lean",
+      "sha256": "ef0b93fce87824dd7f539c07ec0d5246f0f4c7848f08771e56e67f9c2e9bf393",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": ""
+    },
+    {
+      "claim": "2159",
+      "source": "computations/verification/verify_native_permutation_matching_cooling.py",
+      "sha256": "08e76858321c0991548bec90e64443084d3f17738bf3b8d17bee85d10a461ae7",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\n  \"matching\": {\n    \"hard_tuples\": 1136,\n    \"multiply_witnessed_hard\": 907,\n    \"negative_complete_residuals\": 11,\n    \"off_tuples\": 10952,\n    \"tested_tuples\": 12088,\n    \"tight_max_upper\": \"1\",\n    \"visible_partial_tuples\": 572\n  },\n  \"scope\": \"true lattice and nonflat exact model, not asymptotic numerical evaluation of nonlinear W6\",\n  \"toral\": {\n    \"cardinalities\": [\n      4,\n      32,\n      196,\n      1152,\n      6724,\n      39200\n    ],\n    \"individual_preimage_fibers\": 84939,\n    \"low_carry_graph_counts\": 20,\n    \"shift_pairs\": 35,\n    \"weighted_periodic_pair_Bonferroni\": 39456\n  }\n}\n"
+    },
+    {
+      "claim": "2159",
+      "source": "computations/verification/verify_native_permutation_matching_cooling.py",
+      "sha256": "08e76858321c0991548bec90e64443084d3f17738bf3b8d17bee85d10a461ae7",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_permutation_matching_cooling.py\", line 6, in <module>\n    if sys.flags.optimize or not __debug__:raise RuntimeError('optimized Python refused')\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python refused\n"
+    },
+    {
+      "claim": "2159",
+      "source": "computations/verification/verify_native_permutation_matching_cooling.py",
+      "sha256": "08e76858321c0991548bec90e64443084d3f17738bf3b8d17bee85d10a461ae7",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_permutation_matching_cooling.py\", line 6, in <module>\n    if sys.flags.optimize or not __debug__:raise RuntimeError('optimized Python refused')\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python refused\n"
+    },
+    {
+      "claim": "2159",
+      "source": "computations/verification/verify_native_permutation_matching_cooling.py",
+      "sha256": "08e76858321c0991548bec90e64443084d3f17738bf3b8d17bee85d10a461ae7",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_permutation_matching_cooling.py\", line 6, in <module>\n    if sys.flags.optimize or not __debug__:raise RuntimeError('optimized Python refused')\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python refused\n"
+    },
+    {
+      "claim": "2159",
+      "source": "formalization/Bgs/NativePermutationMatchingCoolingFinite.lean",
+      "sha256": "761ca221b013044c168ddba8a976b8e6e1e4c7dda049bed3365e29553ca64903",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": "'Bgs.NativePermutationMatchingCooling.missing_label' depends on axioms: [propext, Quot.sound]\n'Bgs.NativePermutationMatchingCooling.true_common_duration' depends on axioms: [propext, Quot.sound]\n'Bgs.NativePermutationMatchingCooling.proper_gcd_at_most_half' depends on axioms: [propext, Quot.sound]\n'Bgs.NativePermutationMatchingCooling.partial_ways' depends on axioms: [propext, Quot.sound]\n'Bgs.NativePermutationMatchingCooling.signed_cap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePermutationMatchingCooling.finite_negative' depends on axioms: [propext, Quot.sound]\n'Bgs.NativePermutationMatchingCooling.miss_range' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePermutationMatchingCooling.two_bonferroni' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePermutationMatchingCooling.corrected_offset_subtraction' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativePermutationMatchingCooling.matched_tv_complement' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "claim": "2160",
+      "source": "computations/verification/verify_signed_laguerre_hierarchy.py",
+      "sha256": "c37deebd9837f192765671af794fd907357e01536a8122db5577e08c2786f9d6",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"exact_polynomial_coefficients\": 224, \"laguerre_identities\": 2385, \"negative_controls\": 2, \"ordered_tuple_pairs\": 310512, \"scope\": \"exact finite coefficient kernels, no physical asymptotic\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "claim": "2160",
+      "source": "computations/verification/verify_signed_laguerre_hierarchy.py",
+      "sha256": "c37deebd9837f192765671af794fd907357e01536a8122db5577e08c2786f9d6",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_signed_laguerre_hierarchy.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError(\"optimized Python prohibited\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "claim": "2160",
+      "source": "computations/verification/verify_signed_laguerre_hierarchy.py",
+      "sha256": "c37deebd9837f192765671af794fd907357e01536a8122db5577e08c2786f9d6",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_signed_laguerre_hierarchy.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError(\"optimized Python prohibited\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "claim": "2160",
+      "source": "computations/verification/verify_signed_laguerre_hierarchy.py",
+      "sha256": "c37deebd9837f192765671af794fd907357e01536a8122db5577e08c2786f9d6",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_signed_laguerre_hierarchy.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError(\"optimized Python prohibited\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "claim": "2160",
+      "source": "computations/verification/verify_native_signed_strata_entropy.py",
+      "sha256": "8bfc9dad2404d8b15a7c99b2b3b87dc7caed8c955fc7d1201f170319a5b5a3f9",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\n  \"adjacent\": {\n    \"adjacent_lower_bounds\": 3577,\n    \"explicit_coefficient_checks\": 900,\n    \"opposite_sign_four_windows\": 3577,\n    \"signed_total_and_uniform_uppers\": 27,\n    \"weighted_inverse_steps\": 4311\n  },\n  \"clocks\": {\n    \"Markov_fraction_checks\": 31164,\n    \"exact_all_start_Bessel_windows\": 10388\n  },\n  \"negative\": {\n    \"digits_lost_at_single_test\": 13,\n    \"single_degree_exact_root_brackets\": [\n      4,\n      8,\n      12,\n      16,\n      24,\n      32,\n      48\n    ]\n  },\n  \"scope\": \"exact finite kernels; no claim to evaluate original Heisenberg x\"\n}\n"
+    },
+    {
+      "claim": "2160",
+      "source": "computations/verification/verify_native_signed_strata_entropy.py",
+      "sha256": "8bfc9dad2404d8b15a7c99b2b3b87dc7caed8c955fc7d1201f170319a5b5a3f9",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_signed_strata_entropy.py\", line 6, in <module>\n    if sys.flags.optimize or not __debug__:raise RuntimeError('optimized Python refused')\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python refused\n"
+    },
+    {
+      "claim": "2160",
+      "source": "computations/verification/verify_native_signed_strata_entropy.py",
+      "sha256": "8bfc9dad2404d8b15a7c99b2b3b87dc7caed8c955fc7d1201f170319a5b5a3f9",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_signed_strata_entropy.py\", line 6, in <module>\n    if sys.flags.optimize or not __debug__:raise RuntimeError('optimized Python refused')\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python refused\n"
+    },
+    {
+      "claim": "2160",
+      "source": "computations/verification/verify_native_signed_strata_entropy.py",
+      "sha256": "8bfc9dad2404d8b15a7c99b2b3b87dc7caed8c955fc7d1201f170319a5b5a3f9",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_signed_strata_entropy.py\", line 6, in <module>\n    if sys.flags.optimize or not __debug__:raise RuntimeError('optimized Python refused')\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python refused\n"
+    },
+    {
+      "claim": "2160",
+      "source": "formalization/Bgs/NativeSignedLaguerreFinite.lean",
+      "sha256": "5c8956b8d0c1c9f3ddcb95587f101d5d3d2101cbf551aa7d53557985d00ee120",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": ""
+    },
+    {
+      "claim": "2160",
+      "source": "formalization/Bgs/NativeSignedStrataEntropyFinite.lean",
+      "sha256": "e96f6fb1b2cfcc73af1d76d976745f18b76dcb9b91d4bb311d822fe75fa1f346",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": "'Bgs.NativeSignedStrataEntropy.inverse_difference' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSignedStrataEntropy.signed_neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSignedStrataEntropy.positive_forces_negative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSignedStrataEntropy.negative_forces_positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSignedStrataEntropy.sign_stability' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeSignedStrataEntropy.negative_sign_stability' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeSignedStrataEntropy.finite_markov' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeSignedStrataEntropy.block_markov' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeSignedStrataEntropy.two_sign_balance' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "claim": "2161",
+      "source": "computations/verification/verify_native_graph_mincut_activation.py",
+      "sha256": "ae6cb622034683e957a3dbe22069c883e46b1c704004d06431d3b53d4464dbc4",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\n  \"graph\": {\n    \"configurations\": 149256,\n    \"graphs\": 1374,\n    \"negative_hypotheses\": 2,\n    \"structured\": [\n      [\n        2,\n        \"complete\",\n        1\n      ],\n      [\n        2,\n        \"path\",\n        1\n      ],\n      [\n        3,\n        \"complete\",\n        2\n      ],\n      [\n        3,\n        \"path\",\n        1\n      ],\n      [\n        3,\n        \"cycle\",\n        2\n      ],\n      [\n        4,\n        \"complete\",\n        3\n      ],\n      [\n        4,\n        \"path\",\n        1\n      ],\n      [\n        4,\n        \"cycle\",\n        2\n      ],\n      [\n        5,\n        \"complete\",\n        4\n      ],\n      [\n        5,\n        \"path\",\n        1\n      ],\n      [\n        5,\n        \"cycle\",\n        2\n      ]\n    ],\n    \"two_color_minimizers\": 2851\n  },\n  \"mass\": {\n    \"cover_surgeries\": 136,\n    \"group_Holder\": 1170,\n    \"max_ratio\": \"1\"\n  },\n  \"scope\": \"exact finite kernels; not the value of nonlinear Delta\"\n}\n"
+    },
+    {
+      "claim": "2161",
+      "source": "computations/verification/verify_native_graph_mincut_activation.py",
+      "sha256": "ae6cb622034683e957a3dbe22069c883e46b1c704004d06431d3b53d4464dbc4",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_graph_mincut_activation.py\", line 6, in <module>\n    if sys.flags.optimize or not __debug__:raise RuntimeError('optimized Python refused')\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python refused\n"
+    },
+    {
+      "claim": "2161",
+      "source": "computations/verification/verify_native_graph_mincut_activation.py",
+      "sha256": "ae6cb622034683e957a3dbe22069c883e46b1c704004d06431d3b53d4464dbc4",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_graph_mincut_activation.py\", line 6, in <module>\n    if sys.flags.optimize or not __debug__:raise RuntimeError('optimized Python refused')\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python refused\n"
+    },
+    {
+      "claim": "2161",
+      "source": "computations/verification/verify_native_graph_mincut_activation.py",
+      "sha256": "ae6cb622034683e957a3dbe22069c883e46b1c704004d06431d3b53d4464dbc4",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_graph_mincut_activation.py\", line 6, in <module>\n    if sys.flags.optimize or not __debug__:raise RuntimeError('optimized Python refused')\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python refused\n"
+    },
+    {
+      "claim": "2161",
+      "source": "formalization/Bgs/NativeGraphMincutActivationFinite.lean",
+      "sha256": "4b5da513be7c887ab164b3902fc8be03482f0fb314a889642ddb614b9df302be",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": "'Bgs.NativeGraphMincutActivation.sum_mono' does not depend on any axioms\n'Bgs.NativeGraphMincutActivation.sum_scale' depends on axioms: [propext]\n'Bgs.NativeGraphMincutActivation.one_color_cut' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeGraphMincutActivation.sum_one_color_cut' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeGraphMincutActivation.graph_energy_lower' depends on axioms: [propext]\n'Bgs.NativeGraphMincutActivation.graph_mincut_lower' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeGraphMincutActivation.two_color_energy' depends on axioms: [propext]\n'Bgs.NativeGraphMincutActivation.cover_mass' does not depend on any axioms\n'Bgs.NativeGraphMincutActivation.positive_scale' does not depend on any axioms\n"
+    },
+    {
+      "claim": "2162",
+      "source": "computations/verification/verify_w6_critical_poisson.py",
+      "sha256": "8a9635dc41a0ecb03a02994464f0ab127667952f9aee2fed56fbd4a3db9b8966",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"canonical_bare\": {\"dates_recoded\": 442125, \"periodic_schedules\": 14050, \"types\": 4, \"unstable_centered_seam\": true}, \"finite_gas\": {\"enumerated_states\": 39312, \"marked_occurrences\": 196776, \"partitions\": 24}, \"gibbs_conditional\": {\"dependent_word_mgfs\": 1536, \"iid_negative\": true, \"uniform_ratio\": \"16/9\"}, \"laplace\": {\"nonflat_example\": \"A(x)=1+x, x uniform on [0,1] (comparator only)\", \"shift_and_center_tests\": 40}, \"proof_sha256\": \"ab159e0cdfd7dd0e2ce56dfa4c0b0d9590e98b256963a7f7d3f579be94c22f6d\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "claim": "2162",
+      "source": "computations/verification/verify_w6_critical_poisson.py",
+      "sha256": "8a9635dc41a0ecb03a02994464f0ab127667952f9aee2fed56fbd4a3db9b8966",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2162",
+      "source": "computations/verification/verify_w6_critical_poisson.py",
+      "sha256": "8a9635dc41a0ecb03a02994464f0ab127667952f9aee2fed56fbd4a3db9b8966",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2162",
+      "source": "computations/verification/verify_w6_critical_poisson.py",
+      "sha256": "8a9635dc41a0ecb03a02994464f0ab127667952f9aee2fed56fbd4a3db9b8966",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2162",
+      "source": "formalization/Bgs/NativeW6CriticalPoissonFinite.lean",
+      "sha256": "257a22a05e7bca76424ac692f7897bbfe8827843365e8f712b63244b64dbd763",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": "'Bgs.NativeW6CriticalPoissonFinite.uniqueInteriorLift' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeW6CriticalPoissonFinite.excludeTwoCells' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeW6CriticalPoissonFinite.firstActivityIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeW6CriticalPoissonFinite.newDateChoices' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeW6CriticalPoissonFinite.conditionalExcessStep' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeW6CriticalPoissonFinite.boundNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeW6CriticalPoissonFinite.fullPrefixGibbsBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeW6CriticalPoissonFinite.forbiddenDoubleMark' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  ]
+}

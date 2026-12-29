@@ -167,12 +167,225 @@ def inline_trace_numbers(tex: str) -> set[int]:
     return numbers
 
 
+WINDING_W6_TEX = "manuscript/unified_sections/winding_w6_2135_2140.tex"
+WINDING_W6_RANGE = frozenset(range(2135, 2141))
+ITINERARY_W6_TEX = "manuscript/unified_sections/w6_itinerary_networks_2141_2144.tex"
+ITINERARY_W6_RANGE = frozenset(range(2141, 2145))
+CURVATURE_W6_TEX = "manuscript/unified_sections/coupled_w6_curvature_2145_2148.tex"
+CURVATURE_W6_RANGE = frozenset(range(2145, 2149))
+CHARGE_ENTROPY_TEX = "manuscript/unified_sections/charge_blocks_entropy_2149_2153.tex"
+CHARGE_ENTROPY_RANGE = frozenset(range(2149, 2154))
+CHARGE_ACTIVATION_TEX = "manuscript/unified_sections/charge_schmidt_activation_compatible_2154_2157.tex"
+CHARGE_ACTIVATION_RANGE = frozenset(range(2154, 2158))
+SWITCHING_TEX = "manuscript/unified_sections/switching_matching_activation_2158_2162.tex"
+SWITCHING_RANGE = frozenset(range(2158, 2163))
+RARE_HISTORY_TEX = "manuscript/unified_sections/rare_matching_harmonic_histories_2163_2167.tex"
+RARE_HISTORY_RANGE = frozenset(range(2163, 2168))
+TURNING_PRESSURE_TEX = "manuscript/unified_sections/turning_pressure_tower_occupancy_2168_2172.tex"
+TURNING_PRESSURE_RANGE = frozenset(range(2168, 2173))
+RECOVERED_STAGE11_TEX = "manuscript/unified_sections/charge_airy_radical_towers_2173_2178.tex"
+RECOVERED_STAGE11_RANGE = frozenset(range(2173, 2179))
+HILBERT_RESUMED_TEX = "manuscript/unified_sections/negative_index_gap_quantization_polynomial_2179_2184.tex"
+HILBERT_RESUMED_RANGE = frozenset(range(2179, 2185))
+HILBERT_THIRD_TEX = "manuscript/unified_sections/hard_match_ordinal_que_beta_joint_variation_2185_2192.tex"
+HILBERT_THIRD_RANGE = frozenset(range(2185, 2193))
+HILBERT_FOURTH_TEX = "manuscript/unified_sections/weighted_poly_brownian_mesoscopic_cleanpair_pressure_2193_2200.tex"
+HILBERT_FOURTH_RANGE = frozenset(range(2193, 2201))
+HILBERT_FIFTH_TEX = "manuscript/unified_sections/fixed_alphabet_native_pin_hard_bessel_register_2201_2208.tex"
+HILBERT_FIFTH_RANGE = frozenset(range(2201, 2209))
+HILBERT_SIXTH_TEX = "manuscript/unified_sections/schur_signed_channel_packet_surgery_all_order_pin_2209_2217.tex"
+HILBERT_SIXTH_RANGE = frozenset(range(2209, 2218))
+HILBERT_SEVENTH_TEX = "manuscript/unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex"
+HILBERT_SEVENTH_RANGE = frozenset(range(2218, 2226))
+HILBERT_EIGHTH_TEX = "manuscript/unified_sections/late_clock_poisson_jensen_response_fluctuations_2226_2234.tex"
+HILBERT_EIGHTH_RANGE = frozenset(range(2226, 2235))
+HILBERT_NINTH_TEX = "manuscript/unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex"
+HILBERT_NINTH_RANGE = frozenset(range(2235, 2243))
+DIRAC_RESUMED_TEX = "manuscript/unified_sections/dirac_reciprocal_pulse_charge_w6_entropy_2243_2247.tex"
+DIRAC_RESUMED_RANGE = frozenset(range(2243, 2248))
+DIRAC_SECOND_TEX = "manuscript/unified_sections/dirac_nyquist_coherent_scar_smooth_w6_reciprocal_2248_2253.tex"
+DIRAC_SECOND_RANGE = frozenset(range(2248, 2254))
+
+
+def winding_w6_anchors(root: Path, previous: str = FRONTIER_TEX, chapter: str = WINDING_W6_TEX) -> set[int]:
+    """A reviewed continuation must genuinely follow its literal predecessor."""
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "maintenance"))
+    from tex_source_graph import literal_input_names
+    master = root / "manuscript/BGS_unified.tex"
+    primary = previous.removeprefix("manuscript/")
+    continuation = chapter.removeprefix("manuscript/")
+    if not master.is_file() or not (root / chapter).is_file():
+        fail("missing literal reviewed W6 continuation")
+    links = literal_input_names(master.read_text(encoding="utf-8"), master)
+    if (links.count(primary) != 1 or links.count(continuation) != 1
+            or links.index(continuation) != links.index(primary) + 1):
+        fail("reviewed W6 continuation must be included exactly once after its predecessor")
+    return inline_trace_numbers((root / chapter).read_text(encoding="utf-8"))
+
+
 def audit_recent_frontier(claims: dict[str, dict]) -> None:
     numbers = inline_trace_numbers((ROOT / FRONTIER_TEX).read_text(encoding="utf-8"))
+    winding_numbers = None
+    itinerary_numbers = None
+    curvature_numbers = None
+    charge_numbers = None
+    activation_numbers = None
+    switching_numbers = None
+    history_numbers = None
+    turning_numbers = None
+    stage11_numbers = None
+    hilbert_numbers = None
+    hilbert_third_numbers = None
+    hilbert_fourth_numbers = None
+    hilbert_fifth_numbers = None
+    hilbert_sixth_numbers = None
+    hilbert_seventh_numbers = None
+    hilbert_eighth_numbers = None
+    hilbert_ninth_numbers = None
+    dirac_resumed_numbers = None
+    dirac_second_numbers = None
     for cid, row in claims.items():
         if not cid.startswith("BGS-TRACE-") or row["state"] != "proved":
             continue
         i = int(cid.rsplit("-", 1)[1])
+        if i in WINDING_W6_RANGE:
+            if winding_numbers is None:
+                winding_numbers = winding_w6_anchors(ROOT)
+            if WINDING_W6_TEX not in row["manuscript"] or i not in winding_numbers:
+                fail(f"{cid}: reviewed winding-W6 chapter lacks its own inline manuscript anchor")
+            continue
+        if i in ITINERARY_W6_RANGE:
+            if itinerary_numbers is None:
+                # The earlier reviewed link must also remain reachable.
+                if winding_numbers is None:
+                    winding_numbers = winding_w6_anchors(ROOT)
+                itinerary_numbers = winding_w6_anchors(ROOT, WINDING_W6_TEX, ITINERARY_W6_TEX)
+            if ITINERARY_W6_TEX not in row["manuscript"] or i not in itinerary_numbers:
+                fail(f"{cid}: reviewed W6 itinerary chapter lacks its own inline manuscript anchor")
+            continue
+        if i in CURVATURE_W6_RANGE:
+            if curvature_numbers is None:
+                if winding_numbers is None:
+                    winding_numbers = winding_w6_anchors(ROOT)
+                if itinerary_numbers is None:
+                    itinerary_numbers = winding_w6_anchors(ROOT, WINDING_W6_TEX, ITINERARY_W6_TEX)
+                curvature_numbers = winding_w6_anchors(ROOT, ITINERARY_W6_TEX, CURVATURE_W6_TEX)
+            if CURVATURE_W6_TEX not in row["manuscript"] or i not in curvature_numbers:
+                fail(f"{cid}: reviewed coupled slab and curvature chapter lacks its own inline manuscript anchor")
+            continue
+        if i in CHARGE_ENTROPY_RANGE:
+            if charge_numbers is None:
+                # The actual literal master must contain the entire reviewed order, including all earlier links.
+                chain = (FRONTIER_TEX, WINDING_W6_TEX, ITINERARY_W6_TEX, CURVATURE_W6_TEX, CHARGE_ENTROPY_TEX)
+                for previous, chapter in zip(chain, chain[1:]):
+                    charge_numbers = winding_w6_anchors(ROOT, previous, chapter)
+            if CHARGE_ENTROPY_TEX not in row["manuscript"] or i not in charge_numbers:
+                fail(f"{cid}: reviewed charge and entropy chapter lacks its own inline manuscript anchor")
+            continue
+        if i in CHARGE_ACTIVATION_RANGE:
+            if activation_numbers is None:
+                chain = (FRONTIER_TEX, WINDING_W6_TEX, ITINERARY_W6_TEX, CURVATURE_W6_TEX, CHARGE_ENTROPY_TEX, CHARGE_ACTIVATION_TEX)
+                for previous, chapter in zip(chain, chain[1:]):
+                    activation_numbers = winding_w6_anchors(ROOT, previous, chapter)
+            if CHARGE_ACTIVATION_TEX not in row["manuscript"] or i not in activation_numbers:
+                fail(f"{cid}: reviewed spectral and activation chapter lacks its own inline manuscript anchor")
+            continue
+        if i in SWITCHING_RANGE:
+            if switching_numbers is None:
+                chain = (FRONTIER_TEX, WINDING_W6_TEX, ITINERARY_W6_TEX, CURVATURE_W6_TEX, CHARGE_ENTROPY_TEX, CHARGE_ACTIVATION_TEX, SWITCHING_TEX)
+                for previous, chapter in zip(chain, chain[1:]):
+                    switching_numbers = winding_w6_anchors(ROOT, previous, chapter)
+            if SWITCHING_TEX not in row["manuscript"] or i not in switching_numbers:
+                fail(f"{cid}: reviewed switching and matching chapter lacks its own inline manuscript anchor")
+            continue
+        if i in RARE_HISTORY_RANGE:
+            if history_numbers is None:
+                chain = (FRONTIER_TEX, WINDING_W6_TEX, ITINERARY_W6_TEX, CURVATURE_W6_TEX, CHARGE_ENTROPY_TEX, CHARGE_ACTIVATION_TEX, SWITCHING_TEX, RARE_HISTORY_TEX)
+                for previous, chapter in zip(chain, chain[1:]):
+                    history_numbers = winding_w6_anchors(ROOT, previous, chapter)
+            if RARE_HISTORY_TEX not in row["manuscript"] or i not in history_numbers:
+                fail(f"{cid}: reviewed rare matching and spectral histories chapter lacks its own inline manuscript anchor")
+            continue
+        if i in TURNING_PRESSURE_RANGE:
+            if turning_numbers is None:
+                chain = (FRONTIER_TEX, WINDING_W6_TEX, ITINERARY_W6_TEX, CURVATURE_W6_TEX, CHARGE_ENTROPY_TEX, CHARGE_ACTIVATION_TEX, SWITCHING_TEX, RARE_HISTORY_TEX, TURNING_PRESSURE_TEX)
+                for previous, chapter in zip(chain, chain[1:]):
+                    turning_numbers = winding_w6_anchors(ROOT, previous, chapter)
+            if TURNING_PRESSURE_TEX not in row["manuscript"] or i not in turning_numbers:
+                fail(f"{cid}: reviewed turning, pressure, tower and occupancy chapter lacks its own inline manuscript anchor")
+            continue
+        if i in RECOVERED_STAGE11_RANGE:
+            if stage11_numbers is None:
+                chain = (FRONTIER_TEX, WINDING_W6_TEX, ITINERARY_W6_TEX, CURVATURE_W6_TEX, CHARGE_ENTROPY_TEX, CHARGE_ACTIVATION_TEX, SWITCHING_TEX, RARE_HISTORY_TEX, TURNING_PRESSURE_TEX, RECOVERED_STAGE11_TEX)
+                for previous, chapter in zip(chain, chain[1:]):
+                    stage11_numbers = winding_w6_anchors(ROOT, previous, chapter)
+            if RECOVERED_STAGE11_TEX not in row["manuscript"] or i not in stage11_numbers:
+                fail(f"{cid}: recovered stage11 lacks its own inline manuscript anchor")
+            continue
+        if i in HILBERT_RESUMED_RANGE:
+            if hilbert_numbers is None:
+                chain = (FRONTIER_TEX,WINDING_W6_TEX,ITINERARY_W6_TEX,CURVATURE_W6_TEX,CHARGE_ENTROPY_TEX,CHARGE_ACTIVATION_TEX,SWITCHING_TEX,RARE_HISTORY_TEX,TURNING_PRESSURE_TEX,RECOVERED_STAGE11_TEX,HILBERT_RESUMED_TEX)
+                for previous,chapter in zip(chain,chain[1:]):
+                    hilbert_numbers = winding_w6_anchors(ROOT,previous,chapter)
+            if HILBERT_RESUMED_TEX not in row['manuscript'] or i not in hilbert_numbers:
+                fail(f'{cid}: new Hilbert continuation lacks its own inline manuscript anchor')
+            continue
+        if i in HILBERT_THIRD_RANGE:
+            if hilbert_third_numbers is None:
+                chain = (FRONTIER_TEX,WINDING_W6_TEX,ITINERARY_W6_TEX,CURVATURE_W6_TEX,CHARGE_ENTROPY_TEX,CHARGE_ACTIVATION_TEX,SWITCHING_TEX,RARE_HISTORY_TEX,TURNING_PRESSURE_TEX,RECOVERED_STAGE11_TEX,HILBERT_RESUMED_TEX,HILBERT_THIRD_TEX)
+                for previous,chapter in zip(chain,chain[1:]):
+                    hilbert_third_numbers=winding_w6_anchors(ROOT,previous,chapter)
+            if HILBERT_THIRD_TEX not in row['manuscript'] or i not in hilbert_third_numbers:
+                fail(f'{cid}: new Hilbert third continuation lacks its own inline manuscript anchor')
+            continue
+        if i in HILBERT_FOURTH_RANGE:
+            if hilbert_fourth_numbers is None:
+                chain = (FRONTIER_TEX,WINDING_W6_TEX,ITINERARY_W6_TEX,CURVATURE_W6_TEX,CHARGE_ENTROPY_TEX,CHARGE_ACTIVATION_TEX,SWITCHING_TEX,RARE_HISTORY_TEX,TURNING_PRESSURE_TEX,RECOVERED_STAGE11_TEX,HILBERT_RESUMED_TEX,HILBERT_THIRD_TEX,HILBERT_FOURTH_TEX)
+                for previous,chapter in zip(chain,chain[1:]):hilbert_fourth_numbers=winding_w6_anchors(ROOT,previous,chapter)
+            if HILBERT_FOURTH_TEX not in row['manuscript'] or i not in hilbert_fourth_numbers:fail(f'{cid}: new Hilbert fourth continuation lacks its own inline manuscript anchor')
+            continue
+        if i in HILBERT_FIFTH_RANGE:
+            if hilbert_fifth_numbers is None:
+                chain = (FRONTIER_TEX,WINDING_W6_TEX,ITINERARY_W6_TEX,CURVATURE_W6_TEX,CHARGE_ENTROPY_TEX,CHARGE_ACTIVATION_TEX,SWITCHING_TEX,RARE_HISTORY_TEX,TURNING_PRESSURE_TEX,RECOVERED_STAGE11_TEX,HILBERT_RESUMED_TEX,HILBERT_THIRD_TEX,HILBERT_FOURTH_TEX,HILBERT_FIFTH_TEX)
+                for previous,chapter in zip(chain,chain[1:]):hilbert_fifth_numbers=winding_w6_anchors(ROOT,previous,chapter)
+            if HILBERT_FIFTH_TEX not in row['manuscript'] or i not in hilbert_fifth_numbers:fail(f'{cid}: new Hilbert fifth continuation lacks its own inline manuscript anchor')
+            continue
+        if i in HILBERT_SIXTH_RANGE:
+            if hilbert_sixth_numbers is None:
+                chain = (FRONTIER_TEX,WINDING_W6_TEX,ITINERARY_W6_TEX,CURVATURE_W6_TEX,CHARGE_ENTROPY_TEX,CHARGE_ACTIVATION_TEX,SWITCHING_TEX,RARE_HISTORY_TEX,TURNING_PRESSURE_TEX,RECOVERED_STAGE11_TEX,HILBERT_RESUMED_TEX,HILBERT_THIRD_TEX,HILBERT_FOURTH_TEX,HILBERT_FIFTH_TEX,HILBERT_SIXTH_TEX)
+                for previous,chapter in zip(chain,chain[1:]):hilbert_sixth_numbers=winding_w6_anchors(ROOT,previous,chapter)
+            if HILBERT_SIXTH_TEX not in row['manuscript'] or i not in hilbert_sixth_numbers:fail(f'{cid}: new Hilbert sixth continuation lacks its own inline manuscript anchor')
+            continue
+        if i in HILBERT_SEVENTH_RANGE:
+            if hilbert_seventh_numbers is None:
+                chain = (FRONTIER_TEX,WINDING_W6_TEX,ITINERARY_W6_TEX,CURVATURE_W6_TEX,CHARGE_ENTROPY_TEX,CHARGE_ACTIVATION_TEX,SWITCHING_TEX,RARE_HISTORY_TEX,TURNING_PRESSURE_TEX,RECOVERED_STAGE11_TEX,HILBERT_RESUMED_TEX,HILBERT_THIRD_TEX,HILBERT_FOURTH_TEX,HILBERT_FIFTH_TEX,HILBERT_SIXTH_TEX,HILBERT_SEVENTH_TEX)
+                for previous,chapter in zip(chain,chain[1:]):hilbert_seventh_numbers=winding_w6_anchors(ROOT,previous,chapter)
+            if HILBERT_SEVENTH_TEX not in row['manuscript'] or i not in hilbert_seventh_numbers:fail(f'{cid}: new Hilbert seventh continuation lacks its own inline manuscript anchor')
+            continue
+        if i in HILBERT_EIGHTH_RANGE:
+            if hilbert_eighth_numbers is None:
+                chain = (FRONTIER_TEX,WINDING_W6_TEX,ITINERARY_W6_TEX,CURVATURE_W6_TEX,CHARGE_ENTROPY_TEX,CHARGE_ACTIVATION_TEX,SWITCHING_TEX,RARE_HISTORY_TEX,TURNING_PRESSURE_TEX,RECOVERED_STAGE11_TEX,HILBERT_RESUMED_TEX,HILBERT_THIRD_TEX,HILBERT_FOURTH_TEX,HILBERT_FIFTH_TEX,HILBERT_SIXTH_TEX,HILBERT_SEVENTH_TEX,HILBERT_EIGHTH_TEX)
+                for previous,chapter in zip(chain,chain[1:]):hilbert_eighth_numbers=winding_w6_anchors(ROOT,previous,chapter)
+            if HILBERT_EIGHTH_TEX not in row['manuscript'] or i not in hilbert_eighth_numbers:fail(f'{cid}: new Hilbert eighth continuation lacks its own inline manuscript anchor')
+            continue
+        if i in HILBERT_NINTH_RANGE:
+            if hilbert_ninth_numbers is None:
+                chain = (FRONTIER_TEX,WINDING_W6_TEX,ITINERARY_W6_TEX,CURVATURE_W6_TEX,CHARGE_ENTROPY_TEX,CHARGE_ACTIVATION_TEX,SWITCHING_TEX,RARE_HISTORY_TEX,TURNING_PRESSURE_TEX,RECOVERED_STAGE11_TEX,HILBERT_RESUMED_TEX,HILBERT_THIRD_TEX,HILBERT_FOURTH_TEX,HILBERT_FIFTH_TEX,HILBERT_SIXTH_TEX,HILBERT_SEVENTH_TEX,HILBERT_EIGHTH_TEX,HILBERT_NINTH_TEX)
+                for previous,chapter in zip(chain,chain[1:]):hilbert_ninth_numbers=winding_w6_anchors(ROOT,previous,chapter)
+            if HILBERT_NINTH_TEX not in row['manuscript'] or i not in hilbert_ninth_numbers:fail(f'{cid}: new Hilbert ninth continuation lacks its own inline manuscript anchor')
+            continue
+        if i in DIRAC_RESUMED_RANGE:
+            if dirac_resumed_numbers is None:
+                chain = (FRONTIER_TEX,WINDING_W6_TEX,ITINERARY_W6_TEX,CURVATURE_W6_TEX,CHARGE_ENTROPY_TEX,CHARGE_ACTIVATION_TEX,SWITCHING_TEX,RARE_HISTORY_TEX,TURNING_PRESSURE_TEX,RECOVERED_STAGE11_TEX,HILBERT_RESUMED_TEX,HILBERT_THIRD_TEX,HILBERT_FOURTH_TEX,HILBERT_FIFTH_TEX,HILBERT_SIXTH_TEX,HILBERT_SEVENTH_TEX,HILBERT_EIGHTH_TEX,HILBERT_NINTH_TEX,DIRAC_RESUMED_TEX)
+                for previous,chapter in zip(chain,chain[1:]):dirac_resumed_numbers=winding_w6_anchors(ROOT,previous,chapter)
+            if DIRAC_RESUMED_TEX not in row['manuscript'] or i not in dirac_resumed_numbers:fail(f'{cid}: new Dirac continuation lacks its own inline manuscript anchor')
+            continue
+        if i in DIRAC_SECOND_RANGE:
+            if dirac_second_numbers is None:
+                chain = (FRONTIER_TEX,WINDING_W6_TEX,ITINERARY_W6_TEX,CURVATURE_W6_TEX,CHARGE_ENTROPY_TEX,CHARGE_ACTIVATION_TEX,SWITCHING_TEX,RARE_HISTORY_TEX,TURNING_PRESSURE_TEX,RECOVERED_STAGE11_TEX,HILBERT_RESUMED_TEX,HILBERT_THIRD_TEX,HILBERT_FOURTH_TEX,HILBERT_FIFTH_TEX,HILBERT_SIXTH_TEX,HILBERT_SEVENTH_TEX,HILBERT_EIGHTH_TEX,HILBERT_NINTH_TEX,DIRAC_RESUMED_TEX,DIRAC_SECOND_TEX)
+                for previous,chapter in zip(chain,chain[1:]):dirac_second_numbers=winding_w6_anchors(ROOT,previous,chapter)
+            if DIRAC_SECOND_TEX not in row['manuscript'] or i not in dirac_second_numbers:fail(f'{cid}: new Dirac second continuation lacks its own inline manuscript anchor')
+            continue
         if i >= FRONTIER_START and (FRONTIER_TEX not in row["manuscript"] or i not in numbers):
             fail(f"{cid}: proved recent frontier claim lacks an inline manuscript anchor")
 

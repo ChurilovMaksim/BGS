@@ -1,0 +1,314 @@
+{
+  "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "scope": "Independent fresh canonical-source invocations in separate empty directories. These are finite constituent checks, not proofs of asymptotic statements.",
+  "runs": [
+    {
+      "claim": "2154",
+      "source": "computations/verification/verify_uniform_charge_windows.py",
+      "sha256": "586f14f06f1a8ff66ef5063cf6264f2512387177c7b9238b2753150138a64769",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"boundary\": \"finite mechanisms and exact linear comparators; no numerical proof of TRACE1308 or native limit\", \"coverage\": {\"degenerate_full_window_compressions\": 375, \"exact_balanced_partition\": 5050, \"exact_comparator_spectral_windows\": 5616, \"exact_fixed_point_kernel_bounds\": 88, \"exact_frequency_charge_transport\": 1911, \"exact_shift_autocorrelation\": 3476, \"interpiece_negative\": 1, \"jackson_bandlimited_kernels\": 4, \"jackson_endpoint_controls\": 220, \"net_uniform_exponent_controls\": 12, \"noncommuting_trimmed_operator_tests\": 325, \"per_time_only_negatives\": 25, \"schmidt_witness_nontrivial_states\": 400}, \"status\": \"PASS\"}\n"
+    },
+    {
+      "claim": "2154",
+      "source": "computations/verification/verify_uniform_charge_windows.py",
+      "sha256": "586f14f06f1a8ff66ef5063cf6264f2512387177c7b9238b2753150138a64769",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2154",
+      "source": "computations/verification/verify_uniform_charge_windows.py",
+      "sha256": "586f14f06f1a8ff66ef5063cf6264f2512387177c7b9238b2753150138a64769",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2154",
+      "source": "computations/verification/verify_uniform_charge_windows.py",
+      "sha256": "586f14f06f1a8ff66ef5063cf6264f2512387177c7b9238b2753150138a64769",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2154",
+      "source": "computations/verification/verify_permutation_sector_charge.py",
+      "sha256": "a4950391830eee3012e6a9ce03381c0902881db13053046ea143210d87884286",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"boundary\": \"finite algebra and negative/comparator checks; no full native limit by numerics\", \"coverage\": {\"actual_antisymmetric_product_measurements\": 10, \"direct_cycle_words\": 10684, \"exact_spectator_grid_offset\": 2322, \"exact_wedge_and_birthday_checks\": 861, \"mixed_commutant_negatives\": 4, \"noncentral_projection_controls\": 12, \"rank_free_cycle_estimates\": 24, \"regular_orbit_normalizations\": 60, \"spectator_full_operator_windows\": 42, \"tight_frame_HS_controls\": 84}, \"status\": \"PASS\"}\n"
+    },
+    {
+      "claim": "2154",
+      "source": "computations/verification/verify_permutation_sector_charge.py",
+      "sha256": "a4950391830eee3012e6a9ce03381c0902881db13053046ea143210d87884286",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2154",
+      "source": "computations/verification/verify_permutation_sector_charge.py",
+      "sha256": "a4950391830eee3012e6a9ce03381c0902881db13053046ea143210d87884286",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2154",
+      "source": "computations/verification/verify_permutation_sector_charge.py",
+      "sha256": "a4950391830eee3012e6a9ce03381c0902881db13053046ea143210d87884286",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2154",
+      "source": "formalization/Bgs/NativeUniformChargeWindowsFinite.lean",
+      "sha256": "2b2a1697368059afe7cc21e2523ae7d0bcb647c05450be8be692138e08c96ac6",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": ""
+    },
+    {
+      "claim": "2154",
+      "source": "formalization/Bgs/NativePermutationSectorFinite.lean",
+      "sha256": "c2f848d0441ab55e13f4d72a496ec49c1ec50dac9cb93a252cc5a61b035f56d3",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": ""
+    },
+    {
+      "claim": "2155",
+      "source": "computations/verification/verify_coherent_charge_schmidt_budget.py",
+      "sha256": "404c5115dce364e192eefa3b3ef7ab96c4fcaaea81195d4586fd515583accd99",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"boundary\": \"structural implication verified finitely, not a proof of native Egorov or BGS\", \"coverage\": {\"adaptive_per_block_budgets\": 810, \"exact_finite_fourier_columns\": 14712, \"exact_fourth_root_moments\": 354, \"exact_sidonic_pairs\": 668293, \"flat_marginals_product_basis_negatives\": 5, \"global_adaptive_rank_estimates\": 300, \"large_exact_entropy_controls\": 16, \"ordered_schmidt_prefix_controls\": 588, \"singular_trimmed_parents\": 4, \"true_clock_schmidt_checks\": 80}, \"status\": \"PASS\"}\n"
+    },
+    {
+      "claim": "2155",
+      "source": "computations/verification/verify_coherent_charge_schmidt_budget.py",
+      "sha256": "404c5115dce364e192eefa3b3ef7ab96c4fcaaea81195d4586fd515583accd99",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2155",
+      "source": "computations/verification/verify_coherent_charge_schmidt_budget.py",
+      "sha256": "404c5115dce364e192eefa3b3ef7ab96c4fcaaea81195d4586fd515583accd99",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2155",
+      "source": "computations/verification/verify_coherent_charge_schmidt_budget.py",
+      "sha256": "404c5115dce364e192eefa3b3ef7ab96c4fcaaea81195d4586fd515583accd99",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2155",
+      "source": "computations/verification/verify_uniform_charge_windows.py",
+      "sha256": "586f14f06f1a8ff66ef5063cf6264f2512387177c7b9238b2753150138a64769",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"boundary\": \"finite mechanisms and exact linear comparators; no numerical proof of TRACE1308 or native limit\", \"coverage\": {\"degenerate_full_window_compressions\": 375, \"exact_balanced_partition\": 5050, \"exact_comparator_spectral_windows\": 5616, \"exact_fixed_point_kernel_bounds\": 88, \"exact_frequency_charge_transport\": 1911, \"exact_shift_autocorrelation\": 3476, \"interpiece_negative\": 1, \"jackson_bandlimited_kernels\": 4, \"jackson_endpoint_controls\": 220, \"net_uniform_exponent_controls\": 12, \"noncommuting_trimmed_operator_tests\": 325, \"per_time_only_negatives\": 25, \"schmidt_witness_nontrivial_states\": 400}, \"status\": \"PASS\"}\n"
+    },
+    {
+      "claim": "2155",
+      "source": "computations/verification/verify_uniform_charge_windows.py",
+      "sha256": "586f14f06f1a8ff66ef5063cf6264f2512387177c7b9238b2753150138a64769",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2155",
+      "source": "computations/verification/verify_uniform_charge_windows.py",
+      "sha256": "586f14f06f1a8ff66ef5063cf6264f2512387177c7b9238b2753150138a64769",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2155",
+      "source": "computations/verification/verify_uniform_charge_windows.py",
+      "sha256": "586f14f06f1a8ff66ef5063cf6264f2512387177c7b9238b2753150138a64769",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2155",
+      "source": "formalization/Bgs/NativeCoherentChargeSchmidtFinite.lean",
+      "sha256": "f00cade76a4acc477a3577174832a3f9eb3860121021dfff602050756335918b",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": ""
+    },
+    {
+      "claim": "2155",
+      "source": "formalization/Bgs/NativeUniformChargeWindowsFinite.lean",
+      "sha256": "2b2a1697368059afe7cc21e2523ae7d0bcb647c05450be8be692138e08c96ac6",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": ""
+    },
+    {
+      "claim": "2156",
+      "source": "computations/verification/verify_native_homoclinic_activation.py",
+      "sha256": "9b18ef8b462ca54454902d69483b7fe05918afcffa03a05250089442b409e499",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\n  \"carries\": {\n    \"alphabet_classes_sum\": 58,\n    \"explicit_ghost_negatives\": 6,\n    \"group_cardinalities\": [\n      4,\n      32,\n      196,\n      1152,\n      6724,\n      39200\n    ],\n    \"half_open_seams\": 694,\n    \"nonzero\": 47302,\n    \"nonzero_date_witnesses\": 205563,\n    \"periods\": [\n      1,\n      2,\n      3,\n      4,\n      5,\n      6\n    ],\n    \"unique_words\": 47308\n  },\n  \"counting\": {\n    \"cases\": 69,\n    \"cyclic_support_masks\": 196413,\n    \"dense_tests\": 89191,\n    \"letter_weighted_buckets\": 660,\n    \"wrap_clusters\": 44342\n  },\n  \"scope\": \"true bare group + exact rational nonflat comparator, not nonlinear activation pressure\",\n  \"union\": {\n    \"TV_inequalities\": 22,\n    \"actual_root_pairs_with_K\": 78912,\n    \"scales\": [\n      {\n        \"K\": 1,\n        \"all_offset_strict\": false,\n        \"m\": 1,\n        \"root_count\": 4\n      },\n      {\n        \"K\": 2,\n        \"all_offset_strict\": false,\n        \"m\": 1,\n        \"root_count\": 4\n      },\n      {\n        \"K\": 1,\n        \"all_offset_strict\": true,\n        \"m\": 2,\n        \"root_count\": 32\n      },\n      {\n        \"K\": 2,\n        \"all_offset_strict\": true,\n        \"m\": 2,\n        \"root_count\": 32\n      },\n      {\n        \"K\": 1,\n        \"all_offset_strict\": true,\n        \"m\": 3,\n        \"root_count\": 196\n      },\n      {\n        \"K\": 2,\n        \"all_offset_strict\": true,\n        \"m\": 3,\n        \"root_count\": 196\n      }\n    ],\n    \"sum_instead_of_union_failures\": 3608,\n    \"weighted_subsets\": 544000\n  }\n}\n"
+    },
+    {
+      "claim": "2156",
+      "source": "computations/verification/verify_native_homoclinic_activation.py",
+      "sha256": "9b18ef8b462ca54454902d69483b7fe05918afcffa03a05250089442b409e499",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_homoclinic_activation.py\", line 6, in <module>\n    if sys.flags.optimize or not __debug__:raise RuntimeError('Optimized interpreter refused')\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Optimized interpreter refused\n"
+    },
+    {
+      "claim": "2156",
+      "source": "computations/verification/verify_native_homoclinic_activation.py",
+      "sha256": "9b18ef8b462ca54454902d69483b7fe05918afcffa03a05250089442b409e499",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_homoclinic_activation.py\", line 6, in <module>\n    if sys.flags.optimize or not __debug__:raise RuntimeError('Optimized interpreter refused')\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Optimized interpreter refused\n"
+    },
+    {
+      "claim": "2156",
+      "source": "computations/verification/verify_native_homoclinic_activation.py",
+      "sha256": "9b18ef8b462ca54454902d69483b7fe05918afcffa03a05250089442b409e499",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_homoclinic_activation.py\", line 6, in <module>\n    if sys.flags.optimize or not __debug__:raise RuntimeError('Optimized interpreter refused')\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Optimized interpreter refused\n"
+    },
+    {
+      "claim": "2156",
+      "source": "computations/verification/verify_activation_separation_independent.py",
+      "sha256": "f2286062b35d63a45e1a50d450245a29fbcad2108bf7a53fd29b4f7899c428d2",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"cluster_envelopes_cyclic_covers_worst_ratio\": [3832, 2560, \"2186/729\"], \"dependent_eligible_grid_jensen\": 2040, \"exact_toral_pulse_subsets_grid_ghost_control\": [2548, 151, 1], \"proof_sha256\": \"72296cfe2e2250f121ecce1785c3ffd3446923efa96690e53c9dd07f718ce614\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "claim": "2156",
+      "source": "computations/verification/verify_activation_separation_independent.py",
+      "sha256": "f2286062b35d63a45e1a50d450245a29fbcad2108bf7a53fd29b4f7899c428d2",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2156",
+      "source": "computations/verification/verify_activation_separation_independent.py",
+      "sha256": "f2286062b35d63a45e1a50d450245a29fbcad2108bf7a53fd29b4f7899c428d2",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2156",
+      "source": "computations/verification/verify_activation_separation_independent.py",
+      "sha256": "f2286062b35d63a45e1a50d450245a29fbcad2108bf7a53fd29b4f7899c428d2",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2156",
+      "source": "formalization/Bgs/NativeHomoclinicActivationFinite.lean",
+      "sha256": "44e4290cedd772b09db652ac67f04b4e7803d2b2554f59da9713bbd5a5b0547a",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": "'Bgs.NativeHomoclinicActivation.true_inverse' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeHomoclinicActivation.cat_linear' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeHomoclinicActivation.add_interleave' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeHomoclinicActivation.superpose' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeHomoclinicActivation.closed_superposition' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeHomoclinicActivation.affine_closing_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHomoclinicActivation.centered_carry_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHomoclinicActivation.distinct_pulse_witness' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeHomoclinicActivation.zero_on_certain' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHomoclinicActivation.union_certain' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHomoclinicActivation.miss_range' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHomoclinicActivation.union_subadditive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHomoclinicActivation.cyclic_dense_gap_count' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "claim": "2157",
+      "source": "computations/verification/verify_explicit_compatible_rectangles.py",
+      "sha256": "a64812099ee8225c92e9eedd3458f66eaa3cf4709c06194aa2758457ebb184b9",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\n  \"counts\": {\n    \"Euclidean_coordinate_norm_negative\": 7,\n    \"Frobenius_real_imag_distance_to_scalar\": 5,\n    \"Newton_missing_lower_hook_negative\": 48,\n    \"actual_B_compatible_grid_adjugate_cardinality\": 6,\n    \"actual_exterior_character_exact\": 672,\n    \"actual_grid_nonempty_moderate_rectangle_spotcheck\": 12,\n    \"actual_periodic_count_centered_or_wrapped_reroot\": 24,\n    \"almost_fixer_crosses_symmetry_stratum\": 21,\n    \"compressed_Newton_all_signed_powers\": 1904,\n    \"exact_Perron_relative_prefix_word_count\": 994,\n    \"exact_complex_unitary_commutant_scalar_on_unrounded_vector\": 21,\n    \"inverse_series_and_seam_at_j_eq_p\": 1904,\n    \"limiting_stabilizer_is_proper_projective_and_contains_fixer\": 21,\n    \"literal_dual_B_fixed_points_and_reroot_bijection\": 47308,\n    \"overclaimed_zero_radius_negative\": 204,\n    \"reciprocal_polynomial_height_root_exclusion\": 204,\n    \"root_free_sign_stability\": 408,\n    \"rounded_winding_fraction_energy_conversion\": 19,\n    \"same_clock_Dirichlet_box_difference\": 6,\n    \"specific_wrong_noncommuting_word_order_rejected\": 1,\n    \"tested_block_trace_repeats_and_m_lt_memory\": 128,\n    \"true_cyclic_word_character_reroot\": 2040,\n    \"unnormalized_Sym_power_integer_metric_unitarity\": 284\n  },\n  \"scope\": \"genuine exact B-grid and exact finite kernels/negative models; not a computation of a Sine2 limit, QE lower bound, or a full proof in Lean\",\n  \"sources\": [\n    \"69a199ce68fd5e5166476c9127b67e112aefc1477d930c22be3c50afc4bde092\",\n    \"5176d703e6dfcba0c02912bff1a32b9bfd03d219b0f9f5dcfd172c71b78dd728\"\n  ]\n}\n"
+    },
+    {
+      "claim": "2157",
+      "source": "computations/verification/verify_explicit_compatible_rectangles.py",
+      "sha256": "a64812099ee8225c92e9eedd3458f66eaa3cf4709c06194aa2758457ebb184b9",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_explicit_compatible_rectangles.py\", line 4, in <module>\n    if not __debug__: raise RuntimeError(\"fail closed: run without -O\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: fail closed: run without -O\n"
+    },
+    {
+      "claim": "2157",
+      "source": "computations/verification/verify_explicit_compatible_rectangles.py",
+      "sha256": "a64812099ee8225c92e9eedd3458f66eaa3cf4709c06194aa2758457ebb184b9",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_explicit_compatible_rectangles.py\", line 4, in <module>\n    if not __debug__: raise RuntimeError(\"fail closed: run without -O\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: fail closed: run without -O\n"
+    },
+    {
+      "claim": "2157",
+      "source": "computations/verification/verify_explicit_compatible_rectangles.py",
+      "sha256": "a64812099ee8225c92e9eedd3458f66eaa3cf4709c06194aa2758457ebb184b9",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_explicit_compatible_rectangles.py\", line 4, in <module>\n    if not __debug__: raise RuntimeError(\"fail closed: run without -O\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: fail closed: run without -O\n"
+    },
+    {
+      "claim": "2157",
+      "source": "formalization/Bgs/ExplicitCompatibleRectanglesFinite.lean",
+      "sha256": "ee04f85bb86aa240406118d5a4bffee27009dc1893fab9e32fdcc35e5b85a7cf",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": ""
+    }
+  ],
+  "row_invocations": 34,
+  "distinct_source_modes": 29
+}

@@ -1,0 +1,261 @@
+{
+  "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "method": "Compile exact source bytes followed by per-public-declaration #print axioms in a separate empty directory. All finite models only.",
+  "modules": [
+    {
+      "path": "formalization/Bgs/NativeBlockSwitchingFinite.lean",
+      "sha256": "ef0b93fce87824dd7f539c07ec0d5246f0f4c7848f08771e56e67f9c2e9bf393",
+      "declarations": {
+        "Bgs.NativeBlockSwitchingFinite.twoPartialBlocks": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeBlockSwitchingFinite.intervalAdditive": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeBlockSwitchingFinite.discountMultiplicative": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeBlockSwitchingFinite.partialBlockBudget": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeBlockSwitchingFinite.pigeonholeRetimed": [
+          "propext"
+        ],
+        "Bgs.NativeBlockSwitchingFinite.scalarAbsorption": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeBlockSwitchingFinite.twoClasses": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeBlockSwitchingFinite.spacingCost": []
+      }
+    },
+    {
+      "path": "formalization/Bgs/NativePermutationMatchingCoolingFinite.lean",
+      "sha256": "761ca221b013044c168ddba8a976b8e6e1e4c7dda049bed3365e29553ca64903",
+      "declarations": {
+        "Bgs.NativePermutationMatchingCooling.missing_label": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativePermutationMatchingCooling.true_common_duration": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativePermutationMatchingCooling.proper_gcd_at_most_half": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativePermutationMatchingCooling.partial_ways": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativePermutationMatchingCooling.signed_cap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativePermutationMatchingCooling.finite_negative": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativePermutationMatchingCooling.miss_range": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativePermutationMatchingCooling.two_bonferroni": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativePermutationMatchingCooling.corrected_offset_subtraction": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativePermutationMatchingCooling.matched_tv_complement": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "path": "formalization/Bgs/NativeSignedLaguerreFinite.lean",
+      "sha256": "5c8956b8d0c1c9f3ddcb95587f101d5d3d2101cbf551aa7d53557985d00ee120",
+      "declarations": {
+        "Bgs.NativeSignedLaguerreFinite.mixedLogTerm": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeSignedLaguerreFinite.laguerreOne": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeSignedLaguerreFinite.laguerreTwo": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeSignedLaguerreFinite.binomialStrataTwo": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeSignedLaguerreFinite.unmarkedStrataTwo": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeSignedLaguerreFinite.unmarkedStrataThree": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeSignedLaguerreFinite.exactSharedCount": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeSignedLaguerreFinite.signedOneLayerNegative": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "path": "formalization/Bgs/NativeSignedStrataEntropyFinite.lean",
+      "sha256": "e96f6fb1b2cfcc73af1d76d976745f18b76dcb9b91d4bb311d822fe75fa1f346",
+      "declarations": {
+        "Bgs.NativeSignedStrataEntropy.inverse_difference": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeSignedStrataEntropy.signed_neighbors": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeSignedStrataEntropy.positive_forces_negative": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeSignedStrataEntropy.negative_forces_positive": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeSignedStrataEntropy.sign_stability": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeSignedStrataEntropy.negative_sign_stability": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeSignedStrataEntropy.finite_markov": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeSignedStrataEntropy.block_markov": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeSignedStrataEntropy.two_sign_balance": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "path": "formalization/Bgs/NativeGraphMincutActivationFinite.lean",
+      "sha256": "4b5da513be7c887ab164b3902fc8be03482f0fb314a889642ddb614b9df302be",
+      "declarations": {
+        "Bgs.NativeGraphMincutActivation.sum_mono": [],
+        "Bgs.NativeGraphMincutActivation.sum_scale": [
+          "propext"
+        ],
+        "Bgs.NativeGraphMincutActivation.one_color_cut": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeGraphMincutActivation.sum_one_color_cut": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeGraphMincutActivation.graph_energy_lower": [
+          "propext"
+        ],
+        "Bgs.NativeGraphMincutActivation.graph_mincut_lower": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeGraphMincutActivation.two_color_energy": [
+          "propext"
+        ],
+        "Bgs.NativeGraphMincutActivation.cover_mass": [],
+        "Bgs.NativeGraphMincutActivation.positive_scale": []
+      }
+    },
+    {
+      "path": "formalization/Bgs/NativeW6CriticalPoissonFinite.lean",
+      "sha256": "257a22a05e7bca76424ac692f7897bbfe8827843365e8f712b63244b64dbd763",
+      "declarations": {
+        "Bgs.NativeW6CriticalPoissonFinite.uniqueInteriorLift": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeW6CriticalPoissonFinite.excludeTwoCells": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeW6CriticalPoissonFinite.firstActivityIdentity": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeW6CriticalPoissonFinite.newDateChoices": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeW6CriticalPoissonFinite.conditionalExcessStep": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeW6CriticalPoissonFinite.boundNonneg": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeW6CriticalPoissonFinite.fullPrefixGibbsBound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeW6CriticalPoissonFinite.forbiddenDoubleMark": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  ],
+  "total_public_kernels": 52
+}

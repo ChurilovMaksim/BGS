@@ -1,0 +1,376 @@
+{
+  "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "method": "Compile exact source bytes followed by per-public-declaration #print axioms in a separate empty directory. All finite models only.",
+  "modules": [
+    {
+      "path": "formalization/Bgs/NativeAllOrderTurningConeFinite.lean",
+      "sha256": "acc9ba86967c5e24fd6c8c5d6e61c9a5af3ddb6c475d86995e6a403636edacd9",
+      "declarations": {
+        "Bgs.NativeAllOrderTurningCone.hermitian_square": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeAllOrderTurningCone.hermitian_cap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeAllOrderTurningCone.wronskian_step": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeAllOrderTurningCone.adjacent_cd": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeAllOrderTurningCone.frozen_increment": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeAllOrderTurningCone.frozen_nonnegative": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeAllOrderTurningCone.strict_difference_drop": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeAllOrderTurningCone.margin_persists": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeAllOrderTurningCone.negative_margin_persists": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeAllOrderTurningCone.endpoint_constant": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "path": "formalization/Bgs/NativeW6SignedCentralProfilesFinite.lean",
+      "sha256": "c3f57641fb0b97692257a77f389784b99639fa6b9e3393e67e1b139e21076c8c",
+      "declarations": {
+        "Bgs.NativeW6SignedCentralProfilesFinite.rotationResidual": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeW6SignedCentralProfilesFinite.backwardZero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeW6SignedCentralProfilesFinite.euclideanRotation": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeW6SignedCentralProfilesFinite.rotationMetric": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeW6SignedCentralProfilesFinite.normalizedDifference": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeW6SignedCentralProfilesFinite.signedParityParts": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeW6SignedCentralProfilesFinite.lowRootSeriesWitness": []
+      }
+    },
+    {
+      "path": "formalization/Bgs/NativeMulticlockSignedLaguerreFinite.lean",
+      "sha256": "32379a63818f5da552d47be12bce305732144c03649882622d5ac38ae730dd58",
+      "declarations": {
+        "Bgs.NativeMulticlockSignedLaguerreFinite.sharedMin": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeMulticlockSignedLaguerreFinite.crossRemainder": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeMulticlockSignedLaguerreFinite.squareCompletion": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeMulticlockSignedLaguerreFinite.nonnegativeGap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeMulticlockSignedLaguerreFinite.mixedMarker": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeMulticlockSignedLaguerreFinite.cubeControlled": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeMulticlockSignedLaguerreFinite.exponentialBudget": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeMulticlockSignedLaguerreFinite.twoShoreMass": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "path": "formalization/Bgs/NativeMulticlockSignedVariationFinite.lean",
+      "sha256": "dd834ef4b754e7db01c9ad50d6c2e49a10eba9d1a9db87eb9ada59fcd6eddf53",
+      "declarations": {
+        "Bgs.NativeMulticlockSignedVariationFinite.tagMass": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeMulticlockSignedVariationFinite.tagIsometry": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeMulticlockSignedVariationFinite.productTwoL1": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeMulticlockSignedVariationFinite.normalizationCost": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "path": "formalization/Bgs/NativeW6ExcursionPressureFinite.lean",
+      "sha256": "ffe40126be124fb76290d311e0d59a80342f6d1340c8607d5a11f0af54be62ae",
+      "declarations": {
+        "Bgs.NativeW6ExcursionPressureFinite.meanMonotone": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeW6ExcursionPressureFinite.twoPointCovariance": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeW6ExcursionPressureFinite.conditionalHarris": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeW6ExcursionPressureFinite.harrisCube": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeW6ExcursionPressureFinite.pressureSecantCost": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeW6ExcursionPressureFinite.traceSquareClosed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "path": "formalization/Bgs/JointTowerPowerLawsFinite.lean",
+      "sha256": "5786dece1258bb40aa25de6aff4195ba4088543d8760c9286eb68653709a0bed",
+      "declarations": {
+        "Bgs.JointTowerPowerLawsFinite.towerLevelSquareRatio": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.JointTowerPowerLawsFinite.geometricTowerSumStep": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.JointTowerPowerLawsFinite.commonBoxFraction": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.JointTowerPowerLawsFinite.structuralDegreesDiffer": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.JointTowerPowerLawsFinite.separateOriginsSubtract": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.JointTowerPowerLawsFinite.sharedOriginDoesNotDetermineOffsets": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.JointTowerPowerLawsFinite.inheritedSpectralError": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.JointTowerPowerLawsFinite.exactCyclicBlockCount": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.JointTowerPowerLawsFinite.firstBonferroniPair": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.JointTowerPowerLawsFinite.smallIndependentTwoShoreCorrection": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.JointTowerPowerLawsFinite.disjointLabelsMultiplicity": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.JointTowerPowerLawsFinite.integerPeriodCocycleTwo": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "path": "formalization/Bgs/MultipletExtremeShapesFinite.lean",
+      "sha256": "2843bb9eb116ae27201cbe57a6ed0cca76611699ac975bfe887ccd7fe4cf980f",
+      "declarations": {
+        "Bgs.MultipletExtremeShapesFinite.internalShapeHomogeneity": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.MultipletExtremeShapesFinite.unionComplementHomogeneity": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.MultipletExtremeShapesFinite.fullUnionHomogeneity": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.MultipletExtremeShapesFinite.nestedExponentStrict": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.MultipletExtremeShapesFinite.crossScalePowerIdentity": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.MultipletExtremeShapesFinite.normalizedPairTurns": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.MultipletExtremeShapesFinite.dividedDifferencePowerTwo": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.MultipletExtremeShapesFinite.dividedDifferencePowerThree": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.MultipletExtremeShapesFinite.vandermondeTripleTranslation": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.MultipletExtremeShapesFinite.singleAngleCostTwo": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.MultipletExtremeShapesFinite.orderingAcrossMatch": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.MultipletExtremeShapesFinite.seamCircularLift": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.MultipletExtremeShapesFinite.twoHeadBonferroni": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.MultipletExtremeShapesFinite.towerFourthPower": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.MultipletExtremeShapesFinite.towerFourthSumStep": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "path": "formalization/Bgs/NativeAllTimeChargeOccupancyFinite.lean",
+      "sha256": "3418d0b4eea5fd62d8d877d5bcf6a09576bdf7ee608ecc4f8ea03472d2b99137",
+      "declarations": {
+        "BGS.NativeAllTimeChargeOccupancyFinite.blockGram": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "BGS.NativeAllTimeChargeOccupancyFinite.selectedPath": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "BGS.NativeAllTimeChargeOccupancyFinite.noListTariff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "BGS.NativeAllTimeChargeOccupancyFinite.anchoredMargin": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "BGS.NativeAllTimeChargeOccupancyFinite.reusedDate": [
+          "propext"
+        ]
+      }
+    }
+  ],
+  "total_public_kernels": 67
+}

@@ -1,0 +1,160 @@
+{
+  "claim": "BGS-TRACE-2117",
+  "result": "PASS",
+  "reviewer": "handoff_independent_integration",
+  "scope": "For true uniform compatible twists, at every admitted clock the successive normalized scalar moment ratio is at most exp(−c exp(−Ds) log N) uniformly over 1≤s≤c*log log N. This is a relative growing-order bound including the stated tilted tails, not Haar moments or the value of the individual untwisted return.",
+  "math_proofs": [
+    {
+      "path": "mathematics/fixed-map/native_growing_scalar_moment_ladder_and_tilted_extremes.md",
+      "sha256": "6b7deb736fbfab4d76f80b5233e3958d24164cadbf52b807dd8ef6ee18394097"
+    }
+  ],
+  "replays": [
+    {
+      "source": "computations/verification/verify_growing_scalar_moment_ladder.py",
+      "sha256": "7aca4c44d66b2c98c53e17f158e8a019998e9393eefd60cf000309203163929d",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\"actual_small_dimension_negative_control\": {\"N41_m5\": {\"bare_scalar_characteristics\": 4, \"characteristics\": 6724}, \"N7_m3\": {\"bare_scalar_characteristics\": 4, \"characteristics\": 196}}, \"checks\": {\"actual_complete_zero_characteristic_bare_Gauss_return\": 2, \"adjacent_real_moment_ratio_is_monotone\": 50, \"bare_extreme_atom_probability_exactly_N_to_minus_two\": 2, \"bare_metaplectic_full_resonance\": 2, \"complex Fourier_emission_of_power_matches_convolution\": 8, \"correct_finite_all_torsion_surjective_projection\": 2, \"exact_product_lumped_transition\": 176, \"full_block_sum_laws_normalized\": 8, \"full_genuine_twist_group_resonance\": 2, \"full_r_replica_relative_column_bound\": 852, \"independent_all_binary_words_vs_lumped_formula\": 42, \"literal_first_level_counterexample_to_uniform_finite_Haar_moment_rung\": 10, \"negative_absolute_power_loses_complex_emit\": 7, \"negative_iid_without_gap_price\": 129, \"positive_covariance_real_half_integer_tilt_monotonicity\": 150, \"r_fold_signed_domination_pushed_density\": 8, \"real_discriminating_mean_to_power_r\": 8, \"relative_domination_even_for_rare_long_cylinders\": 500, \"release_manifest_source_sha_marker\": 1, \"signed_histogram_relative_domination_all_levels\": 112, \"true_residue_from_Bm_minus_I_lift\": 6920}, \"scope\": \"Product Markov/cyclic laws test the analytic mechanisms, not actual geometric Gibbs asymptotics. True odd compatible groups at bare scalar resonances and rigorous literal tiny-kick perturbation negative controls; no Sine2 or calculation of asymptotic moment values.\", \"source_sha256\": \"6b7deb736fbfab4d76f80b5233e3958d24164cadbf52b807dd8ef6ee18394097\"}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "fe1346a92e2793c9c615741e1d795a6d6627626528fd41c5066ffcbb71e6288b",
+          "output_bytes": 1610
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_relative_scalar_ladder_independent.py",
+      "sha256": "169330fb075cfb8162dfb03f105e2871344f5f5566d5483bac180f671975c90e",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "PASS: exact product-Gibbs relative-block table checks 360 ; complex convolution emission, high-tilt and adjacent real-order controls 1044 ; expected failure of single-twist transfer\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "ae3045d5e9eed4f998b6b1973a9f48f045cc5a9c5346a83e96516aa23a58d505",
+          "output_bytes": 182
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_independent_growing_compatible_scalar_ladder.py",
+      "sha256": "b9accad2d775b01c3401dce19fb70f42b018a3be0a173ab3ae0c99214f3838aa",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\n  \"checks\": {\n    \"arbitrary_block_events_relative_not_absolute\": 162,\n    \"ceil_size_tilt_monotone_moment_ratio\": 18,\n    \"ceil_size_tilt_monotone_tail\": 174,\n    \"fixed_law_uniform_relative_tail_precision\": 18,\n    \"nonhaar_witness_not_product_normalization\": 36,\n    \"nonzero_character_witness_not_uniform_under_large_convolution\": 1,\n    \"r_law_joint_column_event\": 36,\n    \"same_trace_rth_power_bounded_sum_map_density\": 36,\n    \"true_convolution_harmonic_identity\": 36,\n    \"uniform_lipschitz_on_unit_disk\": 348\n  },\n  \"scope\": \"Finite rank-independent conditional transfer and literal algebra of a same-scalar lift, not a growing-order asymptotic test\"\n}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "86486c45fa63e6044c202fedc0c819004ee731abffd4e2ca7de413366f61941a",
+          "output_bytes": 664
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "formalization/Bgs/NativeGrowingScalarMomentLadderFinite.lean",
+      "sha256": "6a2c7ec713f4d8f1954163c59f01910b2278c9cdc8a89d24d563e2556a61d777",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "kernel": "PASS",
+      "scope": "Finite declarations only, not the underlying asymptotic or analytical argument.",
+      "olean_bytes": 289784,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

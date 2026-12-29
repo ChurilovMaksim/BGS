@@ -1,0 +1,231 @@
+{
+  "origin": "Exact coordinated handoff 2158–2162 with 2160 entropy companion 3d69e4c57ee1649b52a3f1704ae506cd1c403aa43d0525d777dc037c18ab7cad",
+  "base_tree": "5587967ecaceec6c2b5fc9a66bbe0024c56145b6",
+  "assets": {
+    "2158": {
+      "proofs": [
+        {
+          "path": "mathematics/fixed-map/native_block_switching_joint_slab_absorption.md",
+          "sha256": "b24987fb6c1443064e7398162139c9d831cf3e726081ca72dca96d42d56a8660"
+        },
+        {
+          "path": "mathematics/fixed-map/block_switching_offset_clarification.md",
+          "sha256": "4915591cfefa34f32454ca2a1400283e777883f87c285b505fc3fc52a3e71831"
+        }
+      ],
+      "audits": [
+        {
+          "path": "evidence/research/grothendieck_2158_2162_20261229/audits/2158/audit_b24987fb_block_switching_joint_slab.md",
+          "sha256": "91f7768927f4a5a166d2eed428b9591d93ad13cc0e90c1dd03082fc8574f7ecf"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_block_switching_slab.py",
+          "sha256": "216ccb5440eba1205039d78b62d696c451950cf335b03120baed215a67225891"
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/NativeBlockSwitchingFinite.lean",
+          "sha256": "ef0b93fce87824dd7f539c07ec0d5246f0f4c7848f08771e56e67f9c2e9bf393"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "evidence/research/grothendieck_2158_2162_20261229/original_receipts/2158/block_switching_finite.log",
+          "sha256": "cdcd49abb57aaa28d280ad55db0b284a0bfed8a86e228a7a5acca37096f54532"
+        },
+        {
+          "path": "evidence/research/grothendieck_2158_2162_20261229/original_receipts/2158/block_switching_lean.log",
+          "sha256": "eb591e1f8f092f146dee6bb1bee4ec6ca505c99fc6b258add249b393cbea24ed"
+        }
+      ]
+    },
+    "2159": {
+      "proofs": [
+        {
+          "path": "mathematics/fixed-map/native_true_all_order_permutation_matching_cooling_and_negative_unmatched_saturation.md",
+          "sha256": "1543a088100cb922b16d08f14e0c2128ebdac0f1dcfd41c7fa14d54204556cec"
+        }
+      ],
+      "audits": [
+        {
+          "path": "evidence/research/grothendieck_2158_2162_20261229/audits/2159/audit_all_order_permutation_cooling_negative_saturation.md",
+          "sha256": "8986729311087238617625cf1de705bc5b522d4aca554d86334360a9986d2af6"
+        },
+        {
+          "path": "evidence/research/grothendieck_2158_2162_20261229/audits/2159/audit_1543a088_permutation_cooling_negative.md",
+          "sha256": "63e114305e270552a81d1bbd5dd04fe016dcf7111423f4fb9aaa64ec5be35065"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_native_permutation_matching_cooling.py",
+          "sha256": "08e76858321c0991548bec90e64443084d3f17738bf3b8d17bee85d10a461ae7"
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/NativePermutationMatchingCoolingFinite.lean",
+          "sha256": "761ca221b013044c168ddba8a976b8e6e1e4c7dda049bed3365e29553ca64903"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "evidence/research/grothendieck_2158_2162_20261229/original_receipts/2159/permutation_cooling_finite.json",
+          "sha256": "37d6b30bd57e1edd4f5eb59d437c2f73fe758c926c126927bfad1c4d4533ef55"
+        },
+        {
+          "path": "evidence/research/grothendieck_2158_2162_20261229/original_receipts/2159/perm_cooling_lean.log",
+          "sha256": "bbc45c9f0ec3ad2319b8c73436ad703640fc42e7ab7d7c1fea320f55db647d02"
+        }
+      ]
+    },
+    "2160": {
+      "proofs": [
+        {
+          "path": "mathematics/fixed-map/native_signed_laguerre_matched_multiplicity_hierarchy.md",
+          "sha256": "a746841688884418b4d19dbbbf89010345d35707b0197e6a0ee7fc53309e64cf"
+        },
+        {
+          "path": "mathematics/fixed-map/native_true_density_one_signed_orbit_strata_entropy_spectrum.md",
+          "sha256": "ec732b53179236fad46d757047ae62787b62864548b380b7874921ca8f897e87"
+        }
+      ],
+      "audits": [
+        {
+          "path": "evidence/research/grothendieck_2158_2162_20261229/audits/2160/audit_a7468416_signed_laguerre_strata.md",
+          "sha256": "dcddde98812d65b94e3eebbdb265b6496dd2a569a595d67afc2b0068fdabecc1"
+        },
+        {
+          "path": "evidence/research/grothendieck_2158_2162_20261229/audits/2160/audit_density_one_signed_entropy.md",
+          "sha256": "0df928a0d2559c4fb595cc3c93647ed285ea0399af1fcd60aa629ac236a87d20"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_signed_laguerre_hierarchy.py",
+          "sha256": "c37deebd9837f192765671af794fd907357e01536a8122db5577e08c2786f9d6"
+        },
+        {
+          "path": "computations/verification/verify_native_signed_strata_entropy.py",
+          "sha256": "8bfc9dad2404d8b15a7c99b2b3b87dc7caed8c955fc7d1201f170319a5b5a3f9"
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/NativeSignedLaguerreFinite.lean",
+          "sha256": "5c8956b8d0c1c9f3ddcb95587f101d5d3d2101cbf551aa7d53557985d00ee120"
+        },
+        {
+          "path": "formalization/Bgs/NativeSignedStrataEntropyFinite.lean",
+          "sha256": "e96f6fb1b2cfcc73af1d76d976745f18b76dcb9b91d4bb311d822fe75fa1f346"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "evidence/research/grothendieck_2158_2162_20261229/original_receipts/2160/signed_laguerre_finite.log",
+          "sha256": "bb552c997cbff8ac9eaa056279e3d13bc37b1e665be9686060ac89bf713dbff3"
+        },
+        {
+          "path": "evidence/research/grothendieck_2158_2162_20261229/original_receipts/2160/signed_laguerre_lean.log",
+          "sha256": "269f675dd981f00256dc793c78341af36ace13f8c7309e881a9ca45500a2d1b9"
+        },
+        {
+          "path": "evidence/research/grothendieck_2158_2162_20261229/original_receipts/2160/signed_strata_entropy_finite.json",
+          "sha256": "22e54189eb6aab191ae46251cd1dc8562c7ba816313ce032a71b5537b0588764"
+        },
+        {
+          "path": "evidence/research/grothendieck_2158_2162_20261229/original_receipts/2160/strata_entropy_lean.log",
+          "sha256": "ca96d76447a5946a44a84e34f6bd5712b77af657a2c63e1855d7a517d745bd9f"
+        }
+      ]
+    },
+    "2161": {
+      "proofs": [
+        {
+          "path": "mathematics/fixed-map/native_connected_graph_mincut_activation_and_true_orbit_synchrony_corrected.md",
+          "sha256": "ea65bf5341921f48fa9f46c6e32a48db4dd41ce2ba3d8d68a43a3d1d0cee5d8b"
+        }
+      ],
+      "audits": [
+        {
+          "path": "evidence/research/grothendieck_2158_2162_20261229/audits/2161/audit_graph_mincut_activation.md",
+          "sha256": "5cf4a07fbed99c1dcfbc851745f17d8ac55bc83ebc70b0238c8dad072dcfcedc"
+        },
+        {
+          "path": "evidence/research/grothendieck_2158_2162_20261229/audits/2161/audit_graph_mincut_final_sha_addendum.md",
+          "sha256": "f55278e3ca453607baf7880595d12cbb52dc4c9155044f7a3b51d684b92ae928"
+        },
+        {
+          "path": "evidence/research/grothendieck_2158_2162_20261229/audits/2161/audit_connected_graph_mincut_activation.md",
+          "sha256": "5b19306fc84c72b9a5b6bf0303b9b7a205a2ff1375ea3d8f499c6d47c99f18de"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_native_graph_mincut_activation.py",
+          "sha256": "ae6cb622034683e957a3dbe22069c883e46b1c704004d06431d3b53d4464dbc4"
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/NativeGraphMincutActivationFinite.lean",
+          "sha256": "4b5da513be7c887ab164b3902fc8be03482f0fb314a889642ddb614b9df302be"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "evidence/research/grothendieck_2158_2162_20261229/original_receipts/2161/graph_activation_finite.json",
+          "sha256": "1e195dcb46cf77fe58ac9ac2109bb09f5506632b6a933848d6005bc59bac4f9f"
+        },
+        {
+          "path": "evidence/research/grothendieck_2158_2162_20261229/original_receipts/2161/graph_activation_lean.log",
+          "sha256": "00142d669ac188681ba68c88b6c8f59a9d243c7e739859882134930b41581c77"
+        }
+      ]
+    },
+    "2162": {
+      "proofs": [
+        {
+          "path": "mathematics/fixed-map/native_w6_critical_homoclinic_poisson_gumbel_law.md",
+          "sha256": "ab159e0cdfd7dd0e2ce56dfa4c0b0d9590e98b256963a7f7d3f579be94c22f6d"
+        }
+      ],
+      "audits": [
+        {
+          "path": "evidence/research/grothendieck_2158_2162_20261229/audits/2162/audit_ab159e0c_critical_poisson_gumbel.md",
+          "sha256": "dbaf8ea39e8b7c686dbdd00db53da5fc1d0e004c9fca0279ff51e387f7a21820"
+        },
+        {
+          "path": "evidence/research/grothendieck_2158_2162_20261229/audits/2162/audit_critical_homoclinic_gas.md",
+          "sha256": "ecb3ed9ecb77fae8d5c40ea06b8ed4fb73780ddc750ad35b15a4a0109ca15065"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_w6_critical_poisson.py",
+          "sha256": "8a9635dc41a0ecb03a02994464f0ab127667952f9aee2fed56fbd4a3db9b8966"
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/NativeW6CriticalPoissonFinite.lean",
+          "sha256": "257a22a05e7bca76424ac692f7897bbfe8827843365e8f712b63244b64dbd763"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "evidence/research/grothendieck_2158_2162_20261229/original_receipts/2162/critical_poisson_finite.json",
+          "sha256": "1f6f7d5df34994c70dc90f6c391755566b304cd8199916eaf19e83ef55837b51"
+        },
+        {
+          "path": "evidence/research/grothendieck_2158_2162_20261229/original_receipts/2162/critical_poisson_lean.log",
+          "sha256": "d93db2d3939c9f6d1cc737663009bf9b6dce3443e5dceb63afecb6520c586619"
+        }
+      ]
+    }
+  },
+  "scope": "Five scoped results: chronological common-slab switching, geometric permutation matching, signed Laguerre strata and their density-one entropy, fixed-graph homoclinic min-cut, and an aligned positive-pair Poisson limit. Neither the signed pair residual nor the original BGS/Sine₂ limit is evaluated."
+}

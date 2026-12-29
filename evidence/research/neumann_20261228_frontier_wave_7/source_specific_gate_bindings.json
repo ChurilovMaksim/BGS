@@ -1,0 +1,175 @@
+{
+  "sources": [
+    {
+      "claim": "BGS-TRACE-2116",
+      "proof": {
+        "path": "mathematics/fixed-map/native_full_compatible_scalar_moment_power_saving.md",
+        "sha256": "8b385907b77fa3b7547cabfed97341004cb2ee78c9918078e0352277d975f989"
+      },
+      "author": "coherent_gap",
+      "author_numerical": {
+        "path": "computations/verification/verify_full_compatible_scalar_moment_power_saving_release.py",
+        "sha256": "c693fc7a39ef8287e946573bb44bfd990e5bda9022dfd0b2f5282b4086e09890"
+      },
+      "independent_numerical": [
+        {
+          "path": "computations/verification/verify_independent_full_compatible_scalar_moments.py",
+          "sha256": "0ebe9ffe6156cc1697dd5f571a82498af9a129aee3ae5cd8a21b6bb28f476acf",
+          "reviewer": "primitive_force"
+        },
+        {
+          "path": "computations/verification/verify_large_spectrum_and_noninjective_packing_independent.py",
+          "sha256": "cab4d8867e2652aed0915813a9f82556d1014806334e6e21064ef7adb14256f1",
+          "reviewer": "inverse_native"
+        },
+        {
+          "path": "computations/verification/verify_compatible_scalar_moment_power_independent.py",
+          "sha256": "5dade4ca4a4a718335c3f085509bf78385b4c17d02a4cdcd0c35684d3bca3571",
+          "reviewer": "independent_frontier"
+        }
+      ],
+      "independent_reviews": [
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_7/reviews/primitive/independent_complete_compatible_scalar_moment_audit.md",
+          "sha256": "53b7d652fb1e144db98ba0a15e260baad68224383a8cec2413aa8f52103a0bf6",
+          "reviewer": "primitive_force"
+        },
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_7/reviews/inverse/full_compatible_scalar_power_saving_independent_audit.md",
+          "sha256": "aa0e34b33a3c75d8a302cd1bc2312524ce4ba5754a3be6837cfeed5b337b87f5",
+          "reviewer": "inverse_native"
+        },
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_7/reviews/audit/review-compatible-scalar-moment-power-saving.md",
+          "sha256": "16e510ac9f8462018606baf93a0fa65fd0f3dadefd0c86b501ed5f9f67bb161d",
+          "reviewer": "independent_frontier"
+        }
+      ],
+      "scoped_finite_lean": {
+        "path": "formalization/Bgs/NativeCompatibleScalarMomentPowerFinite.lean",
+        "sha256": "9293e800d24e6e1da3b9b2a4eeb3518e0a11c022d66f062954983f6739485cbb"
+      },
+      "scope": "At every clock m comparable to N the complete average over compatible boundary characters saves a fixed positive power in every fixed scalar moment of order 2r, r>1, compared with N^(2r−2). This does not give a bounded fourth moment, Haar statistics, or the trace on the single zero-character fibre.",
+      "external_identities_added": []
+    },
+    {
+      "claim": "BGS-TRACE-2117",
+      "proof": {
+        "path": "mathematics/fixed-map/native_growing_scalar_moment_ladder_and_tilted_extremes.md",
+        "sha256": "6b7deb736fbfab4d76f80b5233e3958d24164cadbf52b807dd8ef6ee18394097"
+      },
+      "author": "coherent_gap",
+      "author_numerical": {
+        "path": "computations/verification/verify_growing_scalar_moment_ladder.py",
+        "sha256": "7aca4c44d66b2c98c53e17f158e8a019998e9393eefd60cf000309203163929d"
+      },
+      "independent_numerical": [
+        {
+          "path": "computations/verification/verify_relative_scalar_ladder_independent.py",
+          "sha256": "169330fb075cfb8162dfb03f105e2871344f5f5566d5483bac180f671975c90e",
+          "reviewer": "inverse_native"
+        },
+        {
+          "path": "computations/verification/verify_independent_growing_compatible_scalar_ladder.py",
+          "sha256": "b9accad2d775b01c3401dce19fb70f42b018a3be0a173ab3ae0c99214f3838aa",
+          "reviewer": "primitive_force"
+        }
+      ],
+      "independent_reviews": [
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_7/reviews/inverse/relative_scalar_moment_ladder_independent_audit.md",
+          "sha256": "89d490be5e5c6c6ab4ed8d733f5ce0934f56831f66c878ec876061274c341010",
+          "reviewer": "inverse_native"
+        },
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_7/reviews/primitive/independent_growing_compatible_scalar_ladder_audit.md",
+          "sha256": "60de60b16278c4661b8458ef56ae0fe95f6ae6ccf2a2ea97738b464c991c879f",
+          "reviewer": "primitive_force"
+        }
+      ],
+      "scoped_finite_lean": {
+        "path": "formalization/Bgs/NativeGrowingScalarMomentLadderFinite.lean",
+        "sha256": "6a2c7ec713f4d8f1954163c59f01910b2278c9cdc8a89d24d563e2556a61d777"
+      },
+      "scope": "For true uniform compatible twists, at every admitted clock the successive normalized scalar moment ratio is at most exp(−c exp(−Ds) log N) uniformly over 1≤s≤c*log log N. This is a relative growing-order bound including the stated tilted tails, not Haar moments or the value of the individual untwisted return.",
+      "external_identities_added": []
+    },
+    {
+      "claim": "BGS-TRACE-2118",
+      "proof": {
+        "path": "mathematics/fixed-map/physical_heisenberg_low_digit_quantum_channel_and_all_coset_mixing.md",
+        "sha256": "fa8f118d38f33252f55c356018a0b91e5c1c12220c035038fbf9060ef3f84ef6"
+      },
+      "author": "inverse_native",
+      "author_numerical": {
+        "path": "computations/verification/verify_physical_low_digit_channel_and_cosets_strict.py",
+        "sha256": "47492291d7a174665ec9c6e57936a50bfd7a794096421d2b27905f6acd320ad4"
+      },
+      "independent_numerical": [
+        {
+          "path": "computations/verification/verify_independent_heisenberg_low_digit_channel.py",
+          "sha256": "ad2b5da6621600aaf272d2795ea0ae64c80a5d8f2d0a16a8f8eb6425c10a66d8",
+          "reviewer": "primitive_force"
+        }
+      ],
+      "independent_reviews": [
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_7/reviews/primitive/independent_single_clock_digit_channel_and_polynomial_register_audit.md",
+          "sha256": "0e845ffba44a7562eea5dd8a5c85a86ff39ee0e0feed1a1fa27c3d855c1b628a",
+          "reviewer": "primitive_force"
+        },
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_7/reviews/handoff/independent-digit-channel-scope-review.md",
+          "sha256": "e39a276b3f15995e271787b5a6d7fe270f65a7f5f7ab694c447c2ea8b06cae74",
+          "reviewer": "handoff_independent_integration"
+        }
+      ],
+      "scoped_finite_lean": {
+        "path": "formalization/Bgs/LowDigitHeisenbergTransportFinite.lean",
+        "sha256": "06590c2d5414c2471719162d8c567ae3f0790e9550bbbf417cf07ae44f8a9081"
+      },
+      "scope": "With the higher digits maximally mixed, the true reduced channel mixes at typical Heisenberg clocks. The polynomial register size is for the mean-square estimate with input fixed before averaging (and for the smooth Hilbert–Schmidt mean), not a polynomial-dimensional diamond bound. Individual-clock diamond convergence follows for K³=o(log N); the smooth mean allows K=o(log N). No unweighted scalar limit follows.",
+      "external_identities_added": []
+    },
+    {
+      "claim": "BGS-TRACE-2118",
+      "proof": {
+        "path": "mathematics/fixed-map/physical_polynomial_digit_channel_by_neutral_cone_large_sieve.md",
+        "sha256": "31ac09511d1a2636145b3509877808c6c323a4699160aa65e02b32d85b150147"
+      },
+      "author": "inverse_native",
+      "author_numerical": {
+        "path": "computations/verification/verify_polynomial_digit_time_sieve.py",
+        "sha256": "bc1de752d042eae99afc2bcc0320fa4bdba9b57f90c82b7ee51fbefc8817fbc9"
+      },
+      "independent_numerical": [
+        {
+          "path": "computations/verification/verify_independent_rank_free_operator_sieve.py",
+          "sha256": "ade3b0d486c4c0455ed2548e727a79449d37a78c1f671e44da286699b28838c9",
+          "reviewer": "primitive_force"
+        }
+      ],
+      "independent_reviews": [
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_7/reviews/primitive/independent_single_clock_digit_channel_and_polynomial_register_audit.md",
+          "sha256": "0e845ffba44a7562eea5dd8a5c85a86ff39ee0e0feed1a1fa27c3d855c1b628a",
+          "reviewer": "primitive_force"
+        },
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_7/reviews/handoff/independent-digit-channel-scope-review.md",
+          "sha256": "e39a276b3f15995e271787b5a6d7fe270f65a7f5f7ab694c447c2ea8b06cae74",
+          "reviewer": "handoff_independent_integration"
+        }
+      ],
+      "scoped_finite_lean": {
+        "path": "formalization/Bgs/PolynomialDigitNeutralSieveFinite.lean",
+        "sha256": "16dc35dc5ec58b06dfd7ebf8ca18c3ce4a8f61b954ff40f9443a37f1821c51af"
+      },
+      "scope": "With the higher digits maximally mixed, the true reduced channel mixes at typical Heisenberg clocks. The polynomial register size is for the mean-square estimate with input fixed before averaging (and for the smooth Hilbert–Schmidt mean), not a polynomial-dimensional diamond bound. Individual-clock diamond convergence follows for K³=o(log N); the smooth mean allows K=o(log N). No unweighted scalar limit follows.",
+      "external_identities_added": []
+    }
+  ],
+  "total_distinct_python": 11,
+  "total_distinct_lean": 4,
+  "proof_scope": "Exact finite kernels are not formalization of the asymptotic analytical statements."
+}

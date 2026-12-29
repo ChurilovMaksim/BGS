@@ -1,0 +1,308 @@
+{
+  "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "method": "Compile exact source bytes followed by per-public-declaration #print axioms in a separate empty directory. All finite models only.",
+  "modules": [
+    {
+      "path": "formalization/Bgs/NativeCoupledSlabBellFinite.lean",
+      "sha256": "a23a0909c35a98e34ef00bf5cf3d06750ee318a65b1c70b6eae779be24120352",
+      "declarations": {
+        "Bgs.NativeCoupledSlabBellFinite.unitMul": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCoupledSlabBellFinite.mulZero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCoupledSlabBellFinite.arbitraryUnitaryBellFixed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCoupledSlabBellFinite.exactFixedPowers": [
+          "propext"
+        ],
+        "Bgs.NativeCoupledSlabBellFinite.signedVerticalInclusion": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCoupledSlabBellFinite.scalarOutside": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCoupledSlabBellFinite.oneSidedVerticalSlice": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCoupledSlabBellFinite.correctedTelescope": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCoupledSlabBellFinite.verticalRateTariffs": []
+      }
+    },
+    {
+      "path": "formalization/Bgs/NativeCovariantCurvatureRectanglesFinite.lean",
+      "sha256": "61fd3783714bd48dccd3e331e7892f991f99b99d79526539136e848a8510a299",
+      "declarations": {
+        "BGS.NativeCovariantCurvatureRectanglesFinite.twoShoreProjectiveBudget": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeCovariantCurvatureRectanglesFinite.productCommutatorBudget": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeCovariantCurvatureRectanglesFinite.adjointScalarDefect": [],
+        "BGS.NativeCovariantCurvatureRectanglesFinite.mollifierTransferBudget": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "path": "formalization/Bgs/NativeFloquetCovariantWindowsFinite.lean",
+      "sha256": "a5e572ef525fc7c4dc0f5a4a1ac44d795f2b3c84f50026a4835b3e1b1d6032bb",
+      "declarations": {
+        "BGS.NativeFloquetCovariantWindowsFinite.iteratedTelescope": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeFloquetCovariantWindowsFinite.spectralWindowProduct": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeFloquetCovariantWindowsFinite.pushedDensity": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeFloquetCovariantWindowsFinite.smoothingBalance": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "path": "formalization/Bgs/NativeCurvatureBrownianFinite.lean",
+      "sha256": "8aa198ec553d6b6a90eda13c4dd570e1010e80ea784d9cd27d21528e685e3df0",
+      "declarations": {
+        "Bgs.NativeCurvatureBrownianFinite.geometricSlack": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCurvatureBrownianFinite.largestUnmatchedDominates": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCurvatureBrownianFinite.complexSidonFourth": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCurvatureBrownianFinite.realSidonFourthScaled": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCurvatureBrownianFinite.signedCellGoodMass": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCurvatureBrownianFinite.signedCellsBadMass": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCurvatureBrownianFinite.antipodesCancelNotVariation": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCurvatureBrownianFinite.backwardDrift": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCurvatureBrownianFinite.twoSidedEndpoint": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCurvatureBrownianFinite.telescopingBlock": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCurvatureBrownianFinite.bilateralTelescoping": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCurvatureBrownianFinite.predecessorQuarterRotation": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCurvatureBrownianFinite.radialFourthIndependent": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCurvatureBrownianFinite.annulusCardinality": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCurvatureBrownianFinite.twoSidedAnnulusVariance": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCurvatureBrownianFinite.coboundaryWindowError": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "path": "formalization/Bgs/NativeStableEffectiveCurvatureFinite.lean",
+      "sha256": "02bfb2a36ad311bd4ac60b6aca66f7d86499722933d16cf846bf3f49892b5309",
+      "declarations": {
+        "Bgs.NativeStableEffectiveCurvatureFinite.scalarJensenTwo": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeStableEffectiveCurvatureFinite.gainLossTwin": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeStableEffectiveCurvatureFinite.cauchyAtTwoDates": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeStableEffectiveCurvatureFinite.finiteScalarVarianceSplit": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeStableEffectiveCurvatureFinite.blockQuadraticCross": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeStableEffectiveCurvatureFinite.scalarCorrectionSign": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeStableEffectiveCurvatureFinite.sameSpaceContractionPadding": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeStableEffectiveCurvatureFinite.localStableTwoEnds": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeStableEffectiveCurvatureFinite.directionalCasimirTrace": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeStableEffectiveCurvatureFinite.tracelessCasimirKernel": [
+          "propext"
+        ],
+        "Bgs.NativeStableEffectiveCurvatureFinite.greenKuboCauchyTwo": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeStableEffectiveCurvatureFinite.triangularWindowMultiplicity": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeStableEffectiveCurvatureFinite.inversePolylogThreshold": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeStableEffectiveCurvatureFinite.sharpRadialThresholdScale": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "path": "formalization/Bgs/NativeStableEffectiveCurvatureFinite.lean",
+      "sha256": "02bfb2a36ad311bd4ac60b6aca66f7d86499722933d16cf846bf3f49892b5309",
+      "declarations": {
+        "Bgs.NativeStableEffectiveCurvatureFinite.scalarJensenTwo": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeStableEffectiveCurvatureFinite.gainLossTwin": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeStableEffectiveCurvatureFinite.cauchyAtTwoDates": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeStableEffectiveCurvatureFinite.finiteScalarVarianceSplit": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeStableEffectiveCurvatureFinite.blockQuadraticCross": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeStableEffectiveCurvatureFinite.scalarCorrectionSign": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeStableEffectiveCurvatureFinite.sameSpaceContractionPadding": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeStableEffectiveCurvatureFinite.localStableTwoEnds": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeStableEffectiveCurvatureFinite.directionalCasimirTrace": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeStableEffectiveCurvatureFinite.tracelessCasimirKernel": [
+          "propext"
+        ],
+        "Bgs.NativeStableEffectiveCurvatureFinite.greenKuboCauchyTwo": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeStableEffectiveCurvatureFinite.triangularWindowMultiplicity": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeStableEffectiveCurvatureFinite.inversePolylogThreshold": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeStableEffectiveCurvatureFinite.sharpRadialThresholdScale": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  ],
+  "total_public_kernels": 47,
+  "row_declaration_checks": 61,
+  "distinct_modules": 5
+}

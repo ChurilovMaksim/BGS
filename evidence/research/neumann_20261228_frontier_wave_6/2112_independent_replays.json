@@ -1,0 +1,117 @@
+{
+  "claim": "BGS-TRACE-2112",
+  "result": "PASS",
+  "reviewer": "handoff_independent_integration",
+  "scope": "Uniformly across all compatible characters the two full sector transforms differ by O_A(N^-A), with square-sum control for the coefficient errors. Same-orbit cyclic pairs contribute m+O_A(N^-A); the required distinct-orbit contribution -4/3 is not evaluated. No per-root relative estimate or BGS limit is claimed.",
+  "math_proofs": [
+    {
+      "path": "mathematics/fixed-map/native_all_winding_poisson_stationary_roots_and_cyclic_diagonal.md",
+      "sha256": "499e05e79cd3195525c18328739903c035f2c2d127b2ed70265fd77356efee27"
+    }
+  ],
+  "replays": [
+    {
+      "source": "computations/verification/verify_all_winding_stationary_amplitudes.py",
+      "sha256": "796a220574dd36ab448c5b596debbb3b9c357f97ef8b689534ff4898b7e154c2",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\"checks\": {\"alias_resolved_good_and_bad_cutoffs_recombine_to_genuine_shifted_grid\": 4, \"all_characters_complex_plane_sectors_vs_complete_finite_bare_return\": 3, \"all_lifts_are_integral_actual_winding_group\": 3, \"complete_character_table_normalized_Parseval\": 3, \"complete_dual_return_all_characters\": 1544, \"complex_bare_fibre_and_curved_comparison_in_one_common_gauge\": 18, \"conjugated_character_tangent_wrong_detected_in_physical_asymmetric_kick\": 2, \"exact_full_finite_winding_group_cardinal\": 6, \"full_root_recovery_exact_complex_scalar_no_exponential_factor\": 3, \"genuine_finite_interfibre_unitary_with_twisted_output\": 54, \"honest_shifted_all_alias_complex_Gaussian_Poisson\": 12, \"independent_complete_square_vs_true_lifted_cyclic_action\": 1544, \"last_edge_winding_twist_including_momentum_sign\": 1544, \"literal_kick_generator_on_output_character\": 54, \"literal_tau_highprecision_vs_independent_inserted_Weyl_sector_integrals\": 18, \"mandatory_resolved_nonzero_native_returns\": 1, \"noncoprime_native_character_negative_control\": 1, \"nonzero_tangent_physical_sector_resolved\": 2, \"odd_half_winding_negative_control\": 386, \"scientifically_resolved_nonzero_physical_kick_in_a_return\": 12}, \"scope\": \"complete native odd winding groups and exact bare Gauss returns; literal nonzero physical coupling versus independent plane-Weyl first variation at 112 digits; continuum Poisson/mask finite guards, not an asymptotic wedge evaluation\"}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "828918de6abf6be48e235296b30496dec25447f4740d61b805a8877681b63662",
+          "output_bytes": 1438
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_all_winding_continuum_root_independent.py",
+      "sha256": "5d819b36de0ffa1cb873ad574a22cb700dd221b17d843c4c205fcb58971abce0",
+      "local_module_sha256": {
+        "computations/verification/verify_stationary_defect_islands_independent.py": "4e785ee6a4b58bdd9b32293ced5d1ce64e0c0141812ac27cc1957b4e1b47731e"
+      },
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "PASS exact winding chart phases and deck/alias compatibilities (840, 21840) ; actual full finite character group/Parseval cardinalities [32, 196, 1152]\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "7642950368f6f78ca8bf75a5618a2f09d0b54cb85ac0df38bb7ff35a83629fc5",
+          "output_bytes": 152
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "7642950368f6f78ca8bf75a5618a2f09d0b54cb85ac0df38bb7ff35a83629fc5",
+          "output_bytes": 152
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "7642950368f6f78ca8bf75a5618a2f09d0b54cb85ac0df38bb7ff35a83629fc5",
+          "output_bytes": 152
+        },
+        {
+          "mode": "env-1",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "7642950368f6f78ca8bf75a5618a2f09d0b54cb85ac0df38bb7ff35a83629fc5",
+          "output_bytes": 152
+        },
+        {
+          "mode": "env-2",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "7642950368f6f78ca8bf75a5618a2f09d0b54cb85ac0df38bb7ff35a83629fc5",
+          "output_bytes": 152
+        }
+      ]
+    },
+    {
+      "source": "formalization/Bgs/NativeAllWindingPoissonFinite.lean",
+      "sha256": "e6274d2081a304397e131324d093f9070bdb0da50347b54e8e82b6c488008640",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "kernel": "PASS",
+      "scope": "Finite declarations only, not the underlying asymptotic or analytical argument.",
+      "olean_bytes": 217392,
+      "output_sha256": "e136711dafec755f19d1c76c168db6b7c70af4ad53afedb1fc7ef9e7d35612a5"
+    }
+  ]
+}

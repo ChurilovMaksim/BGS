@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/shared/hilbert/dec29/fundamental/verify_mesoscopic_fused_screening.py", line 77, in <module>
+    p=argparse.ArgumentParser();p.add_argument('--negative-control',action='store_true');p.add_argument('--exact-only',action='store_true');a=p.parse_args();d=exact(a.negative_control)
+                                                                                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/hilbert/dec29/fundamental/verify_mesoscopic_fused_screening.py", line 47, in exact
+    need(lhs==rhs,'Jacobi integration-by-parts Ward equation');need(Q(0)<=q/k-t/k**2<=Q(1,4),'centered variance range');c+=1;odd+=be%2
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/hilbert/dec29/fundamental/verify_mesoscopic_fused_screening.py", line 12, in need
+    if not c:raise AssertionError(s)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Jacobi integration-by-parts Ward equation

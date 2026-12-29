@@ -1,0 +1,245 @@
+{
+  "scope": "Fresh assertions-on finite controls, mandatory optimized-mode refusal, and Std/Lean-only formal kernels; Mathlib modules separately checked when cache usable, exact predecessor receipts preserved. No asymptotic proof from finite controls.",
+  "runs": [
+    {
+      "path": "computations/verification/verify_native_complex_waveform_and_positive_jump.py",
+      "sha256": "c8a600429fbccdb96a5152492eb6627d9897b3f772d4e85fcaa59773e303ce03",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 0.88,
+      "stdout": "{\"augmented_complex_PSD_witnesses\": 1750, \"exact_Gaussian_positive_Levy_cumulants\": 384, \"exact_localization_identities\": 250, \"finite_IMS_commutator_bounds\": 204, \"one_sided_Laplace_derivative_guards\": 199, \"status\": \"PASS\"}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_native_confluent_spectral_uncertainty.py",
+      "sha256": "54b4b57a724b8c605ec0a4fcae2ae60aa0329842012f947d24afa2f7434f132d",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 2.667,
+      "stdout": "{\n  \"actual_literal_confluent\": 78,\n  \"actual_native_confluent_200digits\": 156,\n  \"actual_total_order_exceeds_N\": 76,\n  \"dual_all_coefficients_nonzero\": 8,\n  \"exact_algebraic_block_gate_minors\": 1692,\n  \"independent_contiguous_leaders\": 76,\n  \"ordinary_fullspark_not_confluent_unitary_countermodel\": true,\n  \"sharp_prescribed_temporal_nulls\": 8,\n  \"status\": \"PASS\",\n  \"within_block_tied_permutations\": 144\n}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_native_dependent_clock_clusters.py",
+      "sha256": "49ef39a520794761fc7eff851a012edd9fbeaa82a2c6d32bdc0eee16f5ff7041",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 6.195,
+      "stdout": "{\n  \"all_tower_determinant_identities\": 9,\n  \"bare_literal_DFT_kernel_determinants\": 33,\n  \"complex_sign_disambiguations\": 17,\n  \"dependent_proper_label_models\": 3,\n  \"equal_nonconstant_shifted_labels\": 9,\n  \"exact_rank_two_label_pair_hits\": 177,\n  \"exact_signed_cluster_preimage_windows\": 76320,\n  \"near_common_origin_constraints\": 3165,\n  \"shared_parent_incidence\": 4,\n  \"shared_zero_origin_count_covariance\": 1,\n  \"status\": \"PASS\",\n  \"wrong_drop_constants_countermodels\": 3\n}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_native_diagonal_quadratic_and_sine_path.py",
+      "sha256": "fec8bdd7a8c006e22f13b5e36fc28d4c6fe6123f16825b6eec84ec67ce2a8bef",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 7.675,
+      "stdout": "{\"all_distinct_matched_class\": \"(2,2)\", \"exact_Schatten_fourth_controls\": 997, \"exact_cumulative_Gram_polarizations\": 8974, \"exact_entry_Beta_gaussian_guards\": 936, \"exact_repulsion_pigeonholes\": 3336, \"exact_schatten4\": \"(2*n**3 + 15*n**2 + 36*n + 6)/(n*(n + 1)*(n + 2)*(n + 3))\", \"exact_stein_generator_pairings\": 2274, \"finite_CUE_curvature_limits\": 687, \"quartic_equality_patterns\": 15, \"status\": \"PASS\", \"surviving_Wg_permutation_pairs\": 793}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_native_full_spark_clock_uncertainty.py",
+      "sha256": "310ed6f186680db03255f1a1df8fd2c9182bcfc643ee3ebd1b464a85bcfeb3e8",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 0.371,
+      "stdout": "{\"strict_rearrangement_permutations\": 94496, \"generalized_power_determinants\": 112, \"integer_calendar_difference_sets\": 1023, \"sparse_nonzero_samples\": 160, \"status\": \"PASS\"}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_single_occupancy_calibration.py",
+      "sha256": "e2cde94f56fae44bdc1305da2e49ce448bc76bed2eb92725e52fe76bb4badfdc",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 10.228,
+      "stdout": "{\n  \"canonical-tent-positive-subblock\": 180,\n  \"canonical-variance-mass-lower\": 180,\n  \"centered-Rayleigh-lower-and-operator-witness\": 180,\n  \"dense-arc-in-positive-pair-count\": 180,\n  \"exact-cyclic-pair-shells\": 21303,\n  \"exact-dense-arc-subdivision\": 180,\n  \"pairwise-positive-variance-lower\": 180\n}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_true_w6_level_two_conditioning.py",
+      "sha256": "3c896a497585bd6120ed2ec6d67ef97f125c04d09b5042a8023f8c75afb7f3b9",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 0.198,
+      "stdout": "{\n  \"actual-packed-homoclinic-flips-injective\": 400,\n  \"all-tilted-pressure-sublinear-source-in-binary-calendar\": 20,\n  \"empirical-vector-distortion-at-both-boundaries\": 60,\n  \"exact-periodic-Hoelder-lipschitz-difference\": 400,\n  \"literal-torus-period-closure\": 450,\n  \"native-proper-period-weight-inflates-linearly\": 30,\n  \"regularized-boundary-tilt-and-correct-entropy-cost\": 4,\n  \"subexponential-conditioning-alone-can-kill-rare-macrostate\": 5,\n  \"weighted-exponential-mass-from-all-flips\": 5\n}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_true_w6_path_moderate.py",
+      "sha256": "6b6dd7b78976dbf8dad7b1e4364a17fc0d0807b7887c1d94dc9acd7867f1165f",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 0.153,
+      "stdout": "{\n  \"chronological-action-cyclic-invariant\": 268,\n  \"closed-endpoint-misses-positive-interior-path-action\": 3,\n  \"literal-orbit-cyclic-reroot-for-nonzero-endpoint\": 5864,\n  \"native-toral-root-exact-calendar\": 24,\n  \"nonexponential-condition-does-not-imply-Gaussian-CLT\": 4,\n  \"piecewise-tilted-conditional-quadratic-action\": 32,\n  \"piecewise-velocity-energy-between-endpoint-and-full-path\": 496\n}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_native_complex_waveform_and_positive_jump.py",
+      "sha256": "c8a600429fbccdb96a5152492eb6627d9897b3f772d4e85fcaa59773e303ce03",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.053,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-main-ninth/computations/verification/verify_native_complex_waveform_and_positive_jump.py\", line 4, in <module>\n    raise RuntimeError('optimized Python prohibited')\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "path": "computations/verification/verify_native_confluent_spectral_uncertainty.py",
+      "sha256": "54b4b57a724b8c605ec0a4fcae2ae60aa0329842012f947d24afa2f7434f132d",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.058,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-main-ninth/computations/verification/verify_native_confluent_spectral_uncertainty.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('optimized Python disables verification')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python disables verification\n"
+    },
+    {
+      "path": "computations/verification/verify_native_dependent_clock_clusters.py",
+      "sha256": "49ef39a520794761fc7eff851a012edd9fbeaa82a2c6d32bdc0eee16f5ff7041",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.175,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-main-ninth/computations/verification/verify_native_dependent_clock_clusters.py\", line 5, in <module>\n    if not __debug__: raise RuntimeError('optimized Python disables verification')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python disables verification\n"
+    },
+    {
+      "path": "computations/verification/verify_native_diagonal_quadratic_and_sine_path.py",
+      "sha256": "fec8bdd7a8c006e22f13b5e36fc28d4c6fe6123f16825b6eec84ec67ce2a8bef",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.072,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-main-ninth/computations/verification/verify_native_diagonal_quadratic_and_sine_path.py\", line 4, in <module>\n    raise RuntimeError('optimized Python prohibited')\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "path": "computations/verification/verify_native_full_spark_clock_uncertainty.py",
+      "sha256": "310ed6f186680db03255f1a1df8fd2c9182bcfc643ee3ebd1b464a85bcfeb3e8",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.049,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-main-ninth/computations/verification/verify_native_full_spark_clock_uncertainty.py\", line 2, in <module>\n    if not __debug__: raise RuntimeError('optimized Python prohibited')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "path": "computations/verification/verify_single_occupancy_calibration.py",
+      "sha256": "e2cde94f56fae44bdc1305da2e49ce448bc76bed2eb92725e52fe76bb4badfdc",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.102,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-main-ninth/computations/verification/verify_single_occupancy_calibration.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('optimized Python prohibited')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "path": "computations/verification/verify_true_w6_level_two_conditioning.py",
+      "sha256": "3c896a497585bd6120ed2ec6d67ef97f125c04d09b5042a8023f8c75afb7f3b9",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.095,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-main-ninth/computations/verification/verify_true_w6_level_two_conditioning.py\", line 2, in <module>\n    if not __debug__: raise RuntimeError(\"optimized Python unsupported\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python unsupported\n"
+    },
+    {
+      "path": "computations/verification/verify_true_w6_path_moderate.py",
+      "sha256": "6b6dd7b78976dbf8dad7b1e4364a17fc0d0807b7887c1d94dc9acd7867f1165f",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.077,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-main-ninth/computations/verification/verify_true_w6_path_moderate.py\", line 2, in <module>\n    if not __debug__: raise RuntimeError(\"optimized Python unsupported\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python unsupported\n"
+    },
+    {
+      "path": "formalization/Bgs/NativeConfluentSpectralClockFinite.lean",
+      "sha256": "f86d9626e01984b49890f182aa7fe54931e59f93052250d74fa05ab5d4cbf4a0",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 10.875,
+      "stdout": "'Bgs.ConfluentSpectralClock.rearrangementSwap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ConfluentSpectralClock.signedBlockThree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ConfluentSpectralClock.secondEulerMonomial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ConfluentSpectralClock.ordinaryNotConfluent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ConfluentSpectralClock.unionTwoProfiles' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/NativeDependentClockClusterFinite.lean",
+      "sha256": "7c935a83820ada8cfff88dc1b3a856aa74e8f549bbd7cac5fc1b614e3b362ca9",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 8.186,
+      "stdout": "'Bgs.DependentClockCluster.fourierTowerPhase' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.DependentClockCluster.multiplierSquare' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.DependentClockCluster.dependentCarrier' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.DependentClockCluster.branchScale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.DependentClockCluster.commonOrigin' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.DependentClockCluster.duplicateSame' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/NativeFullSparkClockFinite.lean",
+      "sha256": "e5bda4666fcef3008e457a1391ab3eaab3036c480cde1070a41aebb4509480bf",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 4.595,
+      "stdout": "'Bgs.NativeFullSparkClockFinite.strict_rearrangement_swap' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFullSparkClockFinite.spectral_support_bound' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFullSparkClockFinite.zero_count_bound' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFullSparkClockFinite.irregular_calendar' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/NativeSingleOccupancyFinite.lean",
+      "sha256": "dc034d835f33e60cf5f4dbd36be3154162b99b5f90b3f99eeef3c3d9d83a3d9a",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 1.242,
+      "stdout": "'Bgs.SingleOccupancy.loss_to_witness' depends on axioms: [propext, Quot.sound]\n'Bgs.SingleOccupancy.centered_near_block' depends on axioms: [propext, Quot.sound]\n'Bgs.SingleOccupancy.scalar_scale_square' depends on axioms: [propext, Quot.sound]\n'Bgs.SingleOccupancy.increment_variance' depends on axioms: [propext, Quot.sound]\n'Bgs.SingleOccupancy.shell_count_from_positive_diagonal' does not depend on any axioms\n",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/NativeWaveformPositiveJumpFinite.lean",
+      "sha256": "c5b0dc9e9c1546dac1ddb8aad08b0855ae11cf8643e73751f7002a0f656d487c",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 4.947,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/NativeWholeDiagonalSinePathFinite.lean",
+      "sha256": "12236d37780c257f23ab853e9cb428502a53cf50cc976a554357703d58092b11",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 5.269,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/W6TrueOrbitLevelTwoFinite.lean",
+      "sha256": "c2501fc76d39a8b63b5f051eeb9344752daab76438575c75ceb7a05e93e9d467",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 1.073,
+      "stdout": "'Bgs.W6TrueOrbitLevelTwo.packedCube' depends on axioms: [propext]\n'Bgs.W6TrueOrbitLevelTwo.properDivisorWeightLoss' depends on axioms: [propext, Quot.sound]\n'Bgs.W6TrueOrbitLevelTwo.regularizedTiltBound' depends on axioms: [propext, Quot.sound]\n'Bgs.W6TrueOrbitLevelTwo.validBranchMass' depends on axioms: [propext, Quot.sound]\n'Bgs.W6TrueOrbitLevelTwo.pairedShoreMass' does not depend on any axioms\n",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/W6TruePathModerateFinite.lean",
+      "sha256": "468e1c850da18750d2d62cdf9c82836138adc880f1b1fb1e31611a46a309eb53",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 1.009,
+      "stdout": "'Bgs.W6TruePathModerate.cyclicWrap' depends on axioms: [propext, Quot.sound]\n'Bgs.W6TruePathModerate.intervalCenteredCut' depends on axioms: [propext, Quot.sound]\n'Bgs.W6TruePathModerate.removeIntervalBudget' depends on axioms: [propext]\n'Bgs.W6TruePathModerate.cyclicEnergy' depends on axioms: [propext]\n'Bgs.W6TruePathModerate.closedEndpointCanHidePositiveMotion' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": ""
+    }
+  ]
+}

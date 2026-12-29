@@ -1,0 +1,101 @@
+{
+  "sources": [
+    {
+      "claim": "BGS-TRACE-2121",
+      "proof": {
+        "path": "mathematics/fixed-map/native_near_critical_ordinary_holonomy_box_depolarization.md",
+        "sha256": "409f03747bedd6a9a13d096e0895624daf9028fd14eecca5827eb1de69f16578"
+      },
+      "author": "coherent_gap",
+      "author_numerical": {
+        "path": "computations/verification/verify_near_critical_ordinary_holonomy_box_depolarization.py",
+        "sha256": "f42b117ea8f29a62055e607245e0fd6c33a88a14ed14ffaab3c36382643654ac"
+      },
+      "independent_numerical": [
+        {
+          "path": "computations/verification/verify_uniform_holonomy_box_dual_twirl_independent.py",
+          "sha256": "ef923a10e7d53a4d5c483fc82c5854d764718201db9c81e02b024b2281c266bf",
+          "reviewer": "inverse_native"
+        },
+        {
+          "path": "computations/verification/verify_independent_near_critical_holonomy_box.py",
+          "sha256": "a61763fdb99e2a50cd9d8d2f4270eb92808d2cdd54ee325f6c3493ada6f71a04",
+          "reviewer": "primitive_force"
+        },
+        {
+          "path": "computations/verification/verify_near_critical_holonomy_independent.py",
+          "sha256": "39bad40352a6036b6986c93217f183fabcba26ec4cdbc2848da81af23f759b5c",
+          "reviewer": "spectral_breakthrough"
+        }
+      ],
+      "independent_reviews": [
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_9/reviews/inverse/near_critical_holonomy_box_depolarizing_independent_audit.md",
+          "sha256": "bb03e87f582e230203effdc078ec05ffb2c3bf7712626b9710d31741e26fe078",
+          "reviewer": "inverse_native"
+        },
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_9/reviews/primitive/independent_near_critical_holonomy_box_depolarization_audit.md",
+          "sha256": "48c7abc5ef7106fe74e4fa817c0f8bab5ad7d7ae07d1cc01e3ca74a92d0e13e5",
+          "reviewer": "primitive_force"
+        },
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_9/reviews/spectral/independent_near_critical_holonomy_depolarization_audit.md",
+          "sha256": "8fb77f767762df20128aa6ed2f3fe0e7a2aac64597de2d92458b52d79ef4574d",
+          "reviewer": "spectral_breakthrough"
+        }
+      ],
+      "scoped_finite_lean": {
+        "path": "formalization/Bgs/NativeNearCriticalHolonomyBoxDepolarizationFinite.lean",
+        "sha256": "94debf27b0e32173992893f873993c3317ac6d1aac8c17e40b2a6316bb978325"
+      },
+      "scope": "Uniform counting in the entire winding square of radius R=floor(b_N N^K), K=1+10^(−62), for b_N→∞ of at most polynomial growth, gives asymptotically isotropic ordinary trace covariances for all bounded physical matrix tests. Its conjugation channel tends to the scalar depolarizer from operator norm to normalized trace norm. At fixed positive inflation the fraction of true windings almost commuting with both elementary Weyls is at most C(s+1/N)². No diamond norm, Hilbert–Schmidt Gram norm, single-twist trace, or microscopic BGS limit follows.",
+      "external_identities_added": []
+    },
+    {
+      "claim": "BGS-TRACE-2122",
+      "proof": {
+        "path": "mathematics/fixed-map/native_near_critical_holonomy_hilbert_schmidt_gap_and_logarithmic_library.md",
+        "sha256": "d77a9a9c1063892580ca8617be4d5bf9a48b6b7a910a22d60e172acd16b2e921"
+      },
+      "author": "coherent_gap",
+      "author_numerical": {
+        "path": "computations/verification/verify_near_critical_holonomy_hs_gap_and_log_library.py",
+        "sha256": "89862c95e3fd5a9337f4f2276d327c3265b85e75dd1c52dddb7aac0a15dd6164"
+      },
+      "independent_numerical": [
+        {
+          "path": "computations/verification/verify_holonomy_hs_gap_and_sparse_library_independent.py",
+          "sha256": "51a0262767a980c9ed6fef2f44a9f08996b9acc968c3abc8c6eeed1c9cb6f2cb",
+          "reviewer": "inverse_native"
+        },
+        {
+          "path": "computations/verification/verify_hs_expander_independent.py",
+          "sha256": "002370cc9bc7dbabf5cb97e7ca0ccded895024000ce5b7b58bf9cb1eed96368d",
+          "reviewer": "spectral_breakthrough"
+        }
+      ],
+      "independent_reviews": [
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_9/reviews/inverse/holonomy_hs_gap_sparse_library_independent_audit.md",
+          "sha256": "2bacc322f5c5b654a87db063eb17f1d38660f154ed844768535d4ed3e58c0d6c",
+          "reviewer": "inverse_native"
+        },
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_9/reviews/spectral/independent_near_critical_holonomy_hs_gap_audit.md",
+          "sha256": "cc902c72d47279e375b42de77d7231e96b3f1dfcb841c44e8213c48726bc58e7",
+          "reviewer": "spectral_breakthrough"
+        }
+      ],
+      "scoped_finite_lean": {
+        "path": "formalization/Bgs/NativeHolonomyHSGapLogLibraryFinite.lean",
+        "sha256": "1c2687a88390bcbc94c614f4c49121bdaa6e2cec0c689d0ba51dcb7752312cc0"
+      },
+      "scope": "The ordinary winding conjugation channel contracts the entire traceless Hilbert–Schmidt space. A reusable O(log N) library of distinct true windings yields, with high probability, a contraction by 1/2. Independent products from a successful library approximate a complete first-moment unitary design and reconstruct the full physical signed clock sum by a shared-pulse echo with polynomially small error. They do not determine its value or give a tensor 2-design, a single-loop law, or the unmarked BGS limit.",
+      "external_identities_added": []
+    }
+  ],
+  "total_distinct_python": 7,
+  "total_distinct_lean": 2,
+  "proof_scope": "Exact finite kernels are not formalization of the asymptotic analytical statements."
+}

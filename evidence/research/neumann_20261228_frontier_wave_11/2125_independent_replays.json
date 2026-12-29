@@ -1,0 +1,160 @@
+{
+  "claim": "BGS-TRACE-2125",
+  "result": "PASS",
+  "reviewer": "handoff_independent_integration",
+  "scope": "Fix a positive-expanding hyperbolic integral cat congruent to the identity modulo two, finite symmetric Fourier support and any fixed K>1. A coefficient threshold depending on all three gives the claimed bounded-test winding covariance, one-copy traceless Hilbert–Schmidt contraction and near-full compatible first-moment designs through all odd dimensions. The unperturbed cat is included; the result neither gives a threshold uniform as K decreases to one nor evaluates the original canonical form factor.",
+  "math_proofs": [
+    {
+      "path": "mathematics/fixed-map/general_small_bandlimited_hyperbolic_torus_near_critical_designs.md",
+      "sha256": "85a094cc96f70af6550d2d2fc7c24843d784af36ba138527821b6deb5e91ae7f"
+    }
+  ],
+  "replays": [
+    {
+      "source": "computations/verification/verify_general_small_bandlimited_hyperbolic_torus_designs.py",
+      "sha256": "a4486223339b267032afc57cda500da4a47f2742fafef8a9ac8b8435dbb78421",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\n  \"checks\": {\n    \"actual_elementary_metaplectic_product_unitary\": 24,\n    \"actual_general_closing_impulse_sign\": 2407,\n    \"actual_general_dual_character_iff_unique_integer_relift\": 4800,\n    \"arbitrary_real_finite_Fourier_support_physical_kick\": 6,\n    \"bare_class_exact_chronological_symplectic_phase\": 18,\n    \"general_centering_norm_equivalence_not_monotonicity\": 1200,\n    \"general_complete_good_shell_cone_ratio\": 85,\n    \"general_prescribed_K_core_rate_margin\": 6,\n    \"ordinary_half_theta_covariance_all_odd_including_composite\": 576,\n    \"positive_theta_hyperbolic_class\": 6,\n    \"true_general_compatible_code_injection\": 12\n  },\n  \"scope\": \"Finite varied actual theta cats and arbitrary Hermitian Fourier support, general relifts and codes; no universality claim\"\n}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "f80fe652abf25ef8ea71d305508ae0c44e90e98a01efe59dfe418b41eca6efff",
+          "output_bytes": 779
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_general_small_bandlimited_designs_independent.py",
+      "sha256": "2d9ebea4d2ab1a48b5cea93c64e95aea80ff8c71abb8e07a5f60e63dcf91dae8",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\"checks\": {\"actual_general_finite_metaplectic_constructed_from_Weyl_pair\": 22, \"actual_real_general_finite_Fourier_Hamiltonian_in_translated_chart\": 1280, \"compatible_integer_terminal_deck_general_cat\": 2736, \"exact_bare_prime_power_order_lift\": 9, \"exact_complete_ordinary_Weyl_metaplectic_covariance_on_composite_dimensions\": 1462, \"exact_general_complete_compatible_grid\": 22, \"exact_ordinary_half_alias_scalar_covariance_general_theta\": 2160, \"fixed_integer_cat_det\": 8, \"general_nonzero_integer_quadratic_eigenline_product_invariant\": 2879, \"general_strict_open_Green_exponent_for_every_K_above_one\": 6, \"general_true_finite_marked_adaptive_cut_character_lift_agrees\": 660, \"negative_non_theta_ordinary_zero_characteristic_covariance_detected\": 12, \"negative_wrong_J_Fourier_mark_sign_detected\": 1, \"ordinary_half_sign_cancels_at_pure_cat_recurrence\": 9, \"pure_actual_homoclinic_full_box_depolarizing_residue_budget\": 16, \"pure_actual_twisted_trace_vs_independent_integer_closed_phase\": 2736, \"pure_bare_scope_counterexample_canonical_energy_lower\": 1, \"pure_cat_full_compatible_scalar_energy_exact_one\": 16}, \"pure_bare_canonical_scope_lower\": \"35648/1681\", \"scope\": \"Independent exact ordinary-half theta signs across general cats/composite odd N; actual finite metaplectic and arbitrary nonzero real Fourier stress, direct adaptive cut vs integer-character path signs. Not an asymptotic stress inference or fixed-pin theorem.\", \"source_sha256\": \"85a094cc96f70af6550d2d2fc7c24843d784af36ba138527821b6deb5e91ae7f\", \"wrong_J_sign_rejected\": 409}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "1afd02289d9a4027ba55acf5184e0c8c5126f459dd7585e25954e3466e8d1617",
+          "output_bytes": 1552
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_general_odd_composite_hyperbolic_quantization_independent.py",
+      "sha256": "3e58292cceb7a8feaac0b712683edb8a5e01b7fd20417be0d4576795304d84bd",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "PASS: independent actual odd-composite comb/metaplectic/half-phase tests 450 ; exact general integer Fourier closure controls 2944 ; no scalar BGS inference\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "b4fdff5f723bd4f89796d352b25f565da63478be5686e363a3df53e651dca56e",
+          "output_bytes": 157
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "formalization/Bgs/NativeGeneralSmallBandlimitedHyperbolicDesignsFinite.lean",
+      "sha256": "bc2f181113157518836e3debf0727b42e8a842f1d52f745188866672731ba319",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "kernel": "PASS",
+      "scope": "Finite declarations only, not the underlying asymptotic or analytical argument.",
+      "olean_bytes": 92112,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

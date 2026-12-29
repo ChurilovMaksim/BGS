@@ -1,0 +1,384 @@
+{
+  "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "scope": "Independent fresh canonical-source invocations in separate empty directories. These are finite constituent checks, not proofs of asymptotic statements.",
+  "runs": [
+    {
+      "claim": "2135",
+      "source": "computations/verification/verify_native_ragged_collision.py",
+      "sha256": "4bf7d677bc3d13bdf4c9e4570958eb3e93c7d8b36f41b1bdfb1db4b10608dfa0",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"boundary\": \"finite checks only; physical asymptotic and external stability are not certified by computation\", \"coverage\": {\"exact_rational_quantum_tables\": 80, \"exact_rectangular_tables\": 20425, \"giant_negative\": 21, \"log_bin_cells\": 2180, \"log_bin_tables\": 250, \"nearby_unequal_negative\": 5, \"numeric_polar_completions\": 20, \"one_sided_negative\": 7, \"weighted_commutators_and_lifts\": 550}, \"status\": \"PASS\"}\n"
+    },
+    {
+      "claim": "2135",
+      "source": "computations/verification/verify_native_ragged_collision.py",
+      "sha256": "4bf7d677bc3d13bdf4c9e4570958eb3e93c7d8b36f41b1bdfb1db4b10608dfa0",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_ragged_collision.py\", line 5, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2135",
+      "source": "computations/verification/verify_native_ragged_collision.py",
+      "sha256": "4bf7d677bc3d13bdf4c9e4570958eb3e93c7d8b36f41b1bdfb1db4b10608dfa0",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_ragged_collision.py\", line 5, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2135",
+      "source": "computations/verification/verify_native_ragged_collision.py",
+      "sha256": "4bf7d677bc3d13bdf4c9e4570958eb3e93c7d8b36f41b1bdfb1db4b10608dfa0",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_ragged_collision.py\", line 5, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2135",
+      "source": "computations/verification/verify_ragged_independent.py",
+      "sha256": "9270784c4eb59c1be538d7238eb0b6c02367507651320b470f30af4127c49684",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"matched_unequal_ranks\": 371, \"permutation_hamming_cases\": 1848, \"rectangular_binning_cases\": 12760, \"status\": \"PASS\"}\n"
+    },
+    {
+      "claim": "2135",
+      "source": "computations/verification/verify_ragged_independent.py",
+      "sha256": "9270784c4eb59c1be538d7238eb0b6c02367507651320b470f30af4127c49684",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_ragged_independent.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('optimized Python prohibited')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "claim": "2135",
+      "source": "computations/verification/verify_ragged_independent.py",
+      "sha256": "9270784c4eb59c1be538d7238eb0b6c02367507651320b470f30af4127c49684",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_ragged_independent.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('optimized Python prohibited')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "claim": "2135",
+      "source": "computations/verification/verify_ragged_independent.py",
+      "sha256": "9270784c4eb59c1be538d7238eb0b6c02367507651320b470f30af4127c49684",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_ragged_independent.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('optimized Python prohibited')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "claim": "2135",
+      "source": "formalization/Bgs/NativeRaggedCollisionFinite.lean",
+      "sha256": "0df693b23ff6073def57b07fdaec2e2e32f8b72878465871900973e982d28899",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": ""
+    },
+    {
+      "claim": "2136",
+      "source": "computations/verification/verify_povm_linear_risk_independent.py",
+      "sha256": "7f2456e32ba7b33e6b8eb3b0efbbf3854724ffa700be1485e0c4c90b2e304fb3",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"boundary\": \"Exact finite scalar and floating PSD/measurement identities only; not a native asymptotic proof.\", \"coverage\": {\"exact_decoder_tables\": 4095, \"exact_spectral_selection\": 360, \"noncommuting_source\": 110, \"quantum_joint_cases\": 270, \"singular_polar\": 9, \"small_gini\": 45}, \"status\": \"PASS\"}\n"
+    },
+    {
+      "claim": "2136",
+      "source": "computations/verification/verify_povm_linear_risk_independent.py",
+      "sha256": "7f2456e32ba7b33e6b8eb3b0efbbf3854724ffa700be1485e0c4c90b2e304fb3",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_povm_linear_risk_independent.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2136",
+      "source": "computations/verification/verify_povm_linear_risk_independent.py",
+      "sha256": "7f2456e32ba7b33e6b8eb3b0efbbf3854724ffa700be1485e0c4c90b2e304fb3",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_povm_linear_risk_independent.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2136",
+      "source": "computations/verification/verify_povm_linear_risk_independent.py",
+      "sha256": "7f2456e32ba7b33e6b8eb3b0efbbf3854724ffa700be1485e0c4c90b2e304fb3",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_povm_linear_risk_independent.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2136",
+      "source": "formalization/Bgs/NativePovmLinearRiskFinite.lean",
+      "sha256": "1201c348bf70fcd171ad4f0895098f1b072973fbb9d5ab675bc6fcb5477a5ce7",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": ""
+    },
+    {
+      "claim": "2137",
+      "source": "computations/verification/verify_native_log_arc_palm.py",
+      "sha256": "f5cbe633d42412cc7f3600ecbbc613d10031fca9c2d92f56595ac18a12caa26d",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"all_window_binary_controls\": 98168, \"chronological_and_noncommuting\": [209, 113], \"cyclic_arcs\": 885990, \"exact_toral_palm_negative\": [[[6, 3, 4, 120], [8, 3, 4, 368], [9, 3, 12, 936], [10, 5, 6, 252]], 1, 2], \"positive_schedule_and_entropy\": 3299, \"scope\": \"finite combinatorics only; asymptotic W6, FUP and Gibbs input not tested\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "claim": "2137",
+      "source": "computations/verification/verify_native_log_arc_palm.py",
+      "sha256": "f5cbe633d42412cc7f3600ecbbc613d10031fca9c2d92f56595ac18a12caa26d",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_log_arc_palm.py\", line 7, in <module>\n    raise RuntimeError(\"Run ordinary Python without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run ordinary Python without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2137",
+      "source": "computations/verification/verify_native_log_arc_palm.py",
+      "sha256": "f5cbe633d42412cc7f3600ecbbc613d10031fca9c2d92f56595ac18a12caa26d",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_log_arc_palm.py\", line 7, in <module>\n    raise RuntimeError(\"Run ordinary Python without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run ordinary Python without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2137",
+      "source": "computations/verification/verify_native_log_arc_palm.py",
+      "sha256": "f5cbe633d42412cc7f3600ecbbc613d10031fca9c2d92f56595ac18a12caa26d",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_log_arc_palm.py\", line 7, in <module>\n    raise RuntimeError(\"Run ordinary Python without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run ordinary Python without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2137",
+      "source": "computations/verification/verify_bounded_palm_independent.py",
+      "sha256": "a2cf2c092f3aa23382d6031febf88744a2f8e2b7ff7f1bbc53ea99e62aa5a7f1",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"palm_pairs\": 144, \"source_sha256\": \"ba7cfeb18d12a48e6c11a4a5fe90deb57626b8c21c7d5041b25bccdb431fc7f6\", \"status\": \"PASS\", \"tiling_wraps\": 82880, \"true_weighted_palm\": \"5047/3600\", \"witness_pairs\": 50, \"wrong_noninvariant_test\": \"28427/10800\"}\n"
+    },
+    {
+      "claim": "2137",
+      "source": "computations/verification/verify_bounded_palm_independent.py",
+      "sha256": "a2cf2c092f3aa23382d6031febf88744a2f8e2b7ff7f1bbc53ea99e62aa5a7f1",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2137",
+      "source": "computations/verification/verify_bounded_palm_independent.py",
+      "sha256": "a2cf2c092f3aa23382d6031febf88744a2f8e2b7ff7f1bbc53ea99e62aa5a7f1",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2137",
+      "source": "computations/verification/verify_bounded_palm_independent.py",
+      "sha256": "a2cf2c092f3aa23382d6031febf88744a2f8e2b7ff7f1bbc53ea99e62aa5a7f1",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2137",
+      "source": "computations/verification/verify_palm_logarc_independent.py",
+      "sha256": "07f5be7570c7dfd01c3b1ae553183ebd41bf93e379ace118eaa4cae96fb69fff",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"clip_bounds\": 2430, \"date_pair_roots\": 741, \"detected_unaveraged_radical\": 5, \"scope\": \"independent Palm reroot and positive clip/tiling algebra, not transfer/FUP\", \"status\": \"PASS\", \"tiling_arc_support\": 86640}\n"
+    },
+    {
+      "claim": "2137",
+      "source": "computations/verification/verify_palm_logarc_independent.py",
+      "sha256": "07f5be7570c7dfd01c3b1ae553183ebd41bf93e379ace118eaa4cae96fb69fff",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "FAIL: optimized\n"
+    },
+    {
+      "claim": "2137",
+      "source": "computations/verification/verify_palm_logarc_independent.py",
+      "sha256": "07f5be7570c7dfd01c3b1ae553183ebd41bf93e379ace118eaa4cae96fb69fff",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "FAIL: optimized\n"
+    },
+    {
+      "claim": "2137",
+      "source": "computations/verification/verify_palm_logarc_independent.py",
+      "sha256": "07f5be7570c7dfd01c3b1ae553183ebd41bf93e379ace118eaa4cae96fb69fff",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "FAIL: optimized\n"
+    },
+    {
+      "claim": "2137",
+      "source": "formalization/Bgs/NativeLogArcPalmFinite.lean",
+      "sha256": "34db9622b6446d97b5737b354f382691bbb9c4c88f8868c23a63d5d5de0fa942",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": "'Bgs.NativeLogArcPalm.whole_tile_coverage' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeLogArcPalm.arc_floor_transfer' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeLogArcPalm.palm_cross_multiplier' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeLogArcPalm.rectangular_multiplier' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeLogArcPalm.positive_denominator' does not depend on any axioms\n'Bgs.NativeLogArcPalm.clips_disjoint' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeLogArcPalm.outside_hit' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeLogArcPalm.missed_inner' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeLogArcPalm.diagonal_cost' does not depend on any axioms\n'Bgs.NativeLogArcPalm.centered_zero_square' depends on axioms: [propext]\n"
+    },
+    {
+      "claim": "2138",
+      "source": "computations/verification/verify_universal_escape_heisenberg_countermodel.py",
+      "sha256": "a858a1100481a7e675fc3cd3e703d9c5101cee0d8843db06ee32494ee034b190",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"bad_rate_controls\": 336, \"dimension_pairs\": 28, \"direct_label_phase_choices\": 4, \"direct_two_body_basis_cases\": 10469, \"exact_sign_decompositions\": 224, \"law\": \"nonnative\", \"rational_large_tower_scalings\": 216, \"result\": \"PASS\", \"scope\": \"integer projector entries, rational phase, balanced Markov matrix and sign eigenpairs; not Lie classification or native dynamics\"}\n"
+    },
+    {
+      "claim": "2138",
+      "source": "computations/verification/verify_universal_escape_heisenberg_countermodel.py",
+      "sha256": "a858a1100481a7e675fc3cd3e703d9c5101cee0d8843db06ee32494ee034b190",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "FAIL: optimization disables this evidence path\n"
+    },
+    {
+      "claim": "2138",
+      "source": "computations/verification/verify_universal_escape_heisenberg_countermodel.py",
+      "sha256": "a858a1100481a7e675fc3cd3e703d9c5101cee0d8843db06ee32494ee034b190",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "FAIL: optimization disables this evidence path\n"
+    },
+    {
+      "claim": "2138",
+      "source": "computations/verification/verify_universal_escape_heisenberg_countermodel.py",
+      "sha256": "a858a1100481a7e675fc3cd3e703d9c5101cee0d8843db06ee32494ee034b190",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "FAIL: optimization disables this evidence path\n"
+    },
+    {
+      "claim": "2138",
+      "source": "formalization/Bgs/UniversalEscapeHeisenbergCountermodelFinite.lean",
+      "sha256": "75947a3a1ac983f310f2cdc04988861937b80e8d0b7c116e532b7c4c4830733f",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": ""
+    },
+    {
+      "claim": "2139",
+      "source": "computations/verification/verify_hard_coloured_occupation_wedge.py",
+      "sha256": "3efae3b8ac9cf1da8c805cae5b3af1ae5d9ac4d7c01e014b793abf9ff4531305",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"complete_coloured_histogram_coeffs_margins_responses_gap\": [5402, 2772, 165, 5216], \"cyclic_gibbs_and_square_repeat_controls\": [510, 4680, 3372], \"native_guiding_words\": [{\"N\": 41, \"max_word_norm\": 0.619453779599, \"tau\": 1e-80, \"word_count\": 32}, {\"N\": 41, \"max_word_norm\": 0.617990948067, \"tau\": 0.001, \"word_count\": 32}, {\"N\": 61, \"max_word_norm\": 0.647169115402, \"tau\": 1e-80, \"word_count\": 32}, {\"N\": 61, \"max_word_norm\": 0.649643951944, \"tau\": 0.001, \"word_count\": 32}], \"proof_sha256\": \"663cad8fa3d3d737152e508280ac85234e7ba374ae078499c7288e8ce6e34a9e\", \"scope\": \"finite kernels and native guiding checks only; tau=1e-3 stress, not physical asymptotic\", \"status\": \"PASS\", \"true_occupation_and_clipping\": [3279, 1550]}\n"
+    },
+    {
+      "claim": "2139",
+      "source": "computations/verification/verify_hard_coloured_occupation_wedge.py",
+      "sha256": "3efae3b8ac9cf1da8c805cae5b3af1ae5d9ac4d7c01e014b793abf9ff4531305",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2139",
+      "source": "computations/verification/verify_hard_coloured_occupation_wedge.py",
+      "sha256": "3efae3b8ac9cf1da8c805cae5b3af1ae5d9ac4d7c01e014b793abf9ff4531305",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2139",
+      "source": "computations/verification/verify_hard_coloured_occupation_wedge.py",
+      "sha256": "3efae3b8ac9cf1da8c805cae5b3af1ae5d9ac4d7c01e014b793abf9ff4531305",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2139",
+      "source": "formalization/Bgs/NativeHardColouredOccupationWedgeFinite.lean",
+      "sha256": "779c4e86f0c178ca4a80e0ec74dc0b46630d679d18bd522b6ccaa7225a8b5104",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": ""
+    },
+    {
+      "claim": "2140",
+      "source": "computations/verification/verify_outcome_volume_dispersion.py",
+      "sha256": "b87aff37abee3b35a3122a771053692926553c693e54937f45b90a93f3246515",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"boundary\": \"exact/numerical finite checks, not native asymptotic gap or BGS\", \"coverage\": {\"complex_noncommuting_ensembles\": 16, \"equal_volume_negative\": 1, \"exact_color_pairs\": 855, \"exact_contracting_ensembles\": 112, \"exact_tables\": 4095, \"rare_soft_tail_ensembles\": 60, \"rho_one_negative\": 1}, \"status\": \"PASS\"}\n"
+    },
+    {
+      "claim": "2140",
+      "source": "computations/verification/verify_outcome_volume_dispersion.py",
+      "sha256": "b87aff37abee3b35a3122a771053692926553c693e54937f45b90a93f3246515",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_outcome_volume_dispersion.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2140",
+      "source": "computations/verification/verify_outcome_volume_dispersion.py",
+      "sha256": "b87aff37abee3b35a3122a771053692926553c693e54937f45b90a93f3246515",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_outcome_volume_dispersion.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2140",
+      "source": "computations/verification/verify_outcome_volume_dispersion.py",
+      "sha256": "b87aff37abee3b35a3122a771053692926553c693e54937f45b90a93f3246515",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_outcome_volume_dispersion.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2140",
+      "source": "formalization/Bgs/NativeOutcomeVolumeDispersionFinite.lean",
+      "sha256": "6e6c7ac693b58bc71fb5087f1c85e9cbbd69fe218d56069260eee50ce81c4354",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": ""
+    }
+  ]
+}

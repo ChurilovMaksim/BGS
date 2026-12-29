@@ -159,7 +159,8 @@ def check_external_epoch(root, epoch):
              'EXT-CHHAIBI-NAJNUDEL-2026-CIRCULAR-GMC',
              'EXT-BERTACCO-2023-SUBCRITICAL-GMC',
              'EXT-BUFETOV-2019-EXCESS', 'EXT-BOURGADE-SODIN-ZEITOUNI-2026-EXCESS',
-             'EXT-LI-SZE-2008-NUMERICAL-RANGE'}
+             'EXT-ETINGOF-2026-COMPACT', 'EXT-MILNE-2018-REDUCTIVE', 'EXT-BECKER-MOSHEIFF-2018-PERMUTATIONS', 'EXT-CP-2014', 'EXT-HLW-2006', 'EXT-BPR-QE', 'EXT-ZHU-2004-BIRKHOFF', 'EXT-AUDENAERT-2007', 'EXT-RUELLE-1976-GENERALIZED-ZETA', 'EXT-PP-1990-PRESSURE-DERIVATIVE', 'EXT-JUNGE-XU-2007', 'EXT-KRS-2009', 'EXT-DEWITT-DOLGOPYAT-ZHANG-2026', 'EXT-PEMANTLE-PERES-2014-DPP-CONCENTRATION', 'EXT-HOLCOMB-VALKO-2015-OVERCROWDING', 'EXT-KATO-ANALYTIC-EIGENBRANCHES', 'EXT-GREEN-TAO-2012-WEYL', 'EXT-CHUNG-2020-STATIONARY-SURFACE', 'EXT-FORRESTER-WARNAAR-2008-SELBERG', 'EXT-BRASCAMP-LIEB-1976-VARIANCE', 'EXT-BOBKOV-LEDOUX-2000-CONVEX-VARIANCE', 'EXT-RAVICHANDRAN-SRIVASTAVA-2019-MULTIPAVING', 'EXT-PP-1990-STATIONARY-CLT', 'EXT-DLMF-BESSEL-ZEROS-PRODUCT',
+             'EXT-LI-SZE-2008-NUMERICAL-RANGE', 'EXT-MECKES-MECKES-2013-UNITARY-CONCENTRATION', 'EXT-RAINS-1998-UNITARY-TRACE-LIS', 'EXT-DIACONIS-SHAHSHAHANI-1994-UNITARY-TRACE', 'EXT-BROUWER-CLOSED-BALL', 'EXT-KONTOYIANNIS-HARREMOES-JOHNSON-2005-POISSON-ENTROPY'}
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')
@@ -174,8 +175,72 @@ def check_external_epoch(root, epoch):
         rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
         raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
         require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted Paley-Wiener contract differs: '+key)
+    # These are reviewed full mathematical contracts, not merely whitelisted IDs.
+    for key, wanted in {'EXT-ETINGOF-2026-COMPACT': 'f21af452b085a7991000610eead2ed1068cd0e27f98fc923488d8e57eeb518f1', 'EXT-MILNE-2018-REDUCTIVE': '0abab813d65663215f978ce1ac34380b3da05c1baa12a460c7c90e16250dc503'}.items():
+        rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
+        raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+        require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted compact-group contract differs: '+key)
+    # Full reviewed contract of the new two-permutation input (all prior guards remain).
+    for key, wanted in {'EXT-BECKER-MOSHEIFF-2018-PERMUTATIONS': '19922c61f6091dbad061443cecaf873d6a0d61f9d0dc21c0d3468598ceefd599'}.items():
+        rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
+        raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+        require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted permutation repair contract differs: '+key)
+    # Exact finite state-dependent bases and POVMs input, appended after prior contracts.
+    rec={name:value for name,value in active['EXT-CP-2014'].items() if name!='metadata_audit'}
+    raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+    require(hashlib.sha256(raw).hexdigest()=='5e63edf75301ddac2c00851c0b7389167ce72ed12175021d98d0d64f1a20aac1','newly admitted finite entropy contract differs: EXT-CP-2014')
+    # Two independent reviewed contracts, never substituted for a physical estimate.
+    for key,wanted in {'EXT-HLW-2006': 'c6ead2d423d1ca0a3820e65840a12107de343727fe94ae82cddae20a64a2e061', 'EXT-BPR-QE': 'ab199c6d72edb759d2192c26f2d84ba4c6baeb6173a8f06c7cb3ba6d87c5c7c7'}.items():
+        rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
+        raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+        require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted concentration or elimination contract differs: '+key)
+    # Two distinct finite source inputs; all earlier pinned fields remain active.
+    for key,wanted in {'EXT-ZHU-2004-BIRKHOFF': 'da7e65c6a63a1265c922b45a44d0a83b0c6c844582d10324db37d09287e959d5', 'EXT-AUDENAERT-2007': '22da76b38d847afc4f0c25b7ee8e9584151aaeb026a68ac6eaac5183e26b5439'}.items():
+        rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
+        raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+        require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted matching or continuity contract differs: '+key)
+    # These four new exact contracts are independent of all older substantive pins.
+    for key,wanted in {'EXT-RUELLE-1976-GENERALIZED-ZETA': 'f2ad4540d18a27fb1627eabdcca7f5c2992fd6c4378509d3ba514f5eef4e4c51', 'EXT-PP-1990-PRESSURE-DERIVATIVE': '2e22b17fddac2899a9efbb9a354c9c926b5ed6de669d09e2f807983a03bbbcde', 'EXT-JUNGE-XU-2007': '0b4e3df09e234aa4371f482216a11cdcc3c1b99f85ab603aa0cab43faf09fedd', 'EXT-KRS-2009': 'cbdebb734d0013cae242b2f671d6e95e5e209e6a7c629edf1add327f06a0733d'}.items():
+        rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
+        raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+        require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted pressure or occupancy contract differs: '+key)
+    # Independently reviewed 29 December analytic source contracts.
+    for key,wanted in {'EXT-DEWITT-DOLGOPYAT-ZHANG-2026': '8b9eadbbbe5c07c00a75b67080840ad002a5c7aba27b0fe1dc078903c8cb975d', 'EXT-PEMANTLE-PERES-2014-DPP-CONCENTRATION': '390b804b884b8cf395e0a8939703fef0c3cc11e21ee426a390ef7f6ba89b7028', 'EXT-HOLCOMB-VALKO-2015-OVERCROWDING': '1e5f7280ca0c4b1d62ec3a7c60b9de209507f8dbc5dabfa33f56e0941fbc5c14', 'EXT-KATO-ANALYTIC-EIGENBRANCHES': '65195c14b04a937942b5dfd38a30f9b02bf9f05274f9434b522412007200b403', 'EXT-GREEN-TAO-2012-WEYL': '82c5b67bd2e6df7f070b1b43c780b3a949bbdce3dcf0f2f7b2ed9c9997b95ba0'}.items():
+        rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
+        raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+        require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted Hilbert analytic contract differs: '+key)
+    # Independently reviewed 29 December analytic source contracts.
+    for key,wanted in {'EXT-CHUNG-2020-STATIONARY-SURFACE': 'c5b14542697908e9d0e4fbd0a836495002a00eb882a0adc06c02335fa4dd581a', 'EXT-FORRESTER-WARNAAR-2008-SELBERG': '608faa60b8da77cd3d91320d005e5b1152faf20230329e343442a729a88b1c46', 'EXT-BRASCAMP-LIEB-1976-VARIANCE': '11b3f907e8a981e18c44d90356f5082ec524b8e974f258dd8cc07bb81a7fad11', 'EXT-BOBKOV-LEDOUX-2000-CONVEX-VARIANCE': 'b36a79a19368db638d49cfa7dc1846c67f893959d706f83c6be606597fff7001', 'EXT-RAVICHANDRAN-SRIVASTAVA-2019-MULTIPAVING': 'b900c272002e06297ec427800ed1c54f584a4edfa8fcbbc93f7284f76877fbb3'}.items():
+        rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
+        raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+        require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted Hilbert analytic contract differs: '+key)
+    # Independently reviewed 29 December analytic source contracts.
+    for key,wanted in {'EXT-PP-1990-STATIONARY-CLT': 'e9ab91ce9c42056fbbbc074f94433d01f6ae466c3d9e8e994b904c113cefdaaa'}.items():
+        rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
+        raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+        require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted Hilbert analytic contract differs: '+key)
+    # Independently reviewed 29 December analytic source contracts.
+    for key,wanted in {'EXT-DLMF-BESSEL-ZEROS-PRODUCT': 'dc3c56b010b06d917ff1637ba3df6e3c947acb2d7e3588416d36226488f49e01'}.items():
+        rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
+        raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+        require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted Hilbert analytic contract differs: '+key)
     li_sze={name:value for name,value in active['EXT-LI-SZE-2008-NUMERICAL-RANGE'].items() if name!='metadata_audit'}
     require(hashlib.sha256(json.dumps(li_sze,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')).hexdigest()=='8bc9687fb7d247e4c9654eedc94500b5ec5a5e9011cca83451aece00b41cddc5','reviewed Li-Sze contract differs')
+    # Independently reviewed 29 December analytic source contracts.
+    for key,wanted in {'EXT-MECKES-MECKES-2013-UNITARY-CONCENTRATION': 'cabf7aeca4a16147d629c25535635c9e4d48ca649a38cb48be3a5ecb679a4d29', 'EXT-RAINS-1998-UNITARY-TRACE-LIS': 'fb0c7018ccf8adbd76b5d8d80cd9c18f8209c4c7e020d1f918664b71e7bf780c'}.items():
+        rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
+        raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+        require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted Hilbert analytic contract differs: '+key)
+    # Independently reviewed 29 December analytic source contracts.
+    for key,wanted in {'EXT-DIACONIS-SHAHSHAHANI-1994-UNITARY-TRACE': '3957dbb5acb9325c484b80279338c91f7a1c0b2a9f792931476c9106a6466a23', 'EXT-BROUWER-CLOSED-BALL': '61a8242b8ceb4ca8b6f55706eefb3d2b00f700506331fd16ed868a5329e5ee58'}.items():
+        rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
+        raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+        require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted Hilbert analytic contract differs: '+key)
+    # Independently reviewed 29 December analytic source contracts.
+    for key,wanted in {'EXT-KONTOYIANNIS-HARREMOES-JOHNSON-2005-POISSON-ENTROPY': '4a59f1f2b5b2267d79f84e0e4137d1d2003dc6d2f5b25b53c0f7033a1711ed69'}.items():
+        rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
+        raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+        require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted Hilbert analytic contract differs: '+key)
     amended={}
     for row in external_amendments(root):
         require(isinstance(row,dict) and

@@ -1,0 +1,160 @@
+{
+  "claim": "BGS-TRACE-2128",
+  "result": "PASS",
+  "reviewer": "handoff_independent_integration",
+  "scope": "An explicitly nonnative product-Haar ensemble has perfect one-copy mixing, phase-uniform two-positive suppression, near-complete small-set expansion at every rank o(N^2), and a bounded fourth scalar moment, but retains fixed balanced operators outside the two global pairings. A separate finite ordinary-Weyl comparator also retains relative-coordinate modes; unlike the first example it does not meet the subquadratic singular-count condition. This disproves an abstract implication only, not the physical BGS conjecture.",
+  "math_proofs": [
+    {
+      "path": "mathematics/fixed-map/four_leg_high_rank_countermodels_despite_small_set_expansion.md",
+      "sha256": "891b7511a8d4ac8195311845aa80895c343ebe1901f056970868080458561034"
+    }
+  ],
+  "replays": [
+    {
+      "source": "computations/verification/verify_four_leg_high_rank_countermodels.py",
+      "sha256": "4c06ce3c0614840ef64721e69420619aeab24cd11d5b7ff00e2644284944130e",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\n  \"checks\": {\n    \"actual_factored_unitary_partial_swap_invariants\": 12,\n    \"all_phase_test_single_Weyl_HS_norm_tariff\": 4,\n    \"all_rank_projection_overlap_formula\": 16,\n    \"complete_true_finite_relative_conditional_expectation\": 4,\n    \"exact_balanced_frame_potential_four\": 4,\n    \"exact_sector_orthogonal_projectors\": 64,\n    \"explicit_macro_rank_limit_while_extra_invariant_survives\": 5,\n    \"finite_actual_doubled_center_relative_Weyl\": 164,\n    \"four_inequivalent_sector_dimensions\": 4,\n    \"literal_even_exponent_tower_full_rank_sector\": 5,\n    \"ordinary_relative_invariant_exact\": 4,\n    \"partial_swap_outside_two_global_pairings\": 4,\n    \"uniform_all_contractions_fourth_scalar_bound\": 4\n  },\n  \"scope\": \"Exact nongeneric high-rank countermodels; not the literal native map\"\n}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "f79a3994372d2c16f6adc49e693c9ae950b03e0d9b705280772c11b5c4093b5e",
+          "output_bytes": 791
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_product_twirl_commutant_countermodel_independent.py",
+      "sha256": "98395ebabc6d35d5f5a1c28cdac1aae08971e36f8b6e94bb02e8ff28e59c0f6f",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\"counts\": {\"actual_attainable_rotated_rank_profiles_under_twirl\": 6048, \"actual_doubled_clock_all_phase_exponents\": 4599, \"actual_simultaneous_shift\": 4599, \"center_dephasing_criterion_all_composite_sizes\": 39, \"complete_exact_extra_Haar_fixed_mode\": 14, \"complete_exact_four_qubit_Pauli_twirl_columns\": 256, \"distinct_cube_rotations\": 1, \"invertible_odd_midpoint_difference\": 389, \"minimal_block_attains_rank_overlap_bound\": 42, \"one_qubit_scalar_fourth_moment\": 1, \"physical_contraction_identity_fourth_ceil_attained_in_fixture\": 1, \"relative_rank_one_not_global_swap\": 5, \"same_global_swap_sign_different_invariant\": 14}, \"scope\": \"Product-Haar and finite-Weyl comparison models only; the true fixed-coupling map is not an output of these calculations.\", \"source_sha256\": \"891b7511a8d4ac8195311845aa80895c343ebe1901f056970868080458561034\"}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "b3f18e56e3f4c70b8d4039136fe42fd4f866dcd0bb7ffa857376be3eee4608c3",
+          "output_bytes": 844
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_high_rank_countermodels_independent.py",
+      "sha256": "cd99df9abcd4d102b162b0dcdddb3d20e636e31aae9f0f6cf4844e26129d0cd4",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\"Lie_generators\": 29, \"finite_Weyl\": [420, 0.5037815542682316], \"product_Haar\": [90, [[2, 2, [1, 3, 3, 9]], [2, 3, [3, 6, 9, 18]], [3, 3, [9, 18, 18, 36]]], 0.6058873403105699], \"scope\": \"countermodels only, not the native fixed pin\", \"status\": \"PASS\"}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "b5113a75fd750482fa3abe9d0d87be1e82cacc68dfb6b917e94507162b12dbdf",
+          "output_bytes": 254
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "formalization/Bgs/FourLegHighRankCountermodelsFinite.lean",
+      "sha256": "74bc57c5f53711d713803bf0e7ba04df6834b13a983259602bfa076d406911cd",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "kernel": "PASS",
+      "scope": "Finite declarations only, not the underlying asymptotic or analytical argument.",
+      "olean_bytes": 97576,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

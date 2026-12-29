@@ -1,0 +1,214 @@
+{
+  "sources": [
+    {
+      "claim": "BGS-TRACE-2129",
+      "proof": {
+        "path": "mathematics/fixed-map/native_two_anchor_bott_obstruction_to_all_partial_tensor_swaps.md",
+        "sha256": "9224132a45b2a28dd3c65619a08b23ef4de617719321d18db1aeddf524e21563"
+      },
+      "author": "coherent_gap",
+      "author_numerical": {
+        "path": "computations/verification/verify_native_bott_factor_rank_and_clutching.py",
+        "sha256": "0307c24bc3015d94f813ecc4a4e04cadd9c96247ccf2002bd9a31d4248b990d0"
+      },
+      "independent_numerical": [
+        {
+          "path": "computations/verification/verify_independent_native_bott_flux_rank_escape.py",
+          "sha256": "3cfa543cb78fbef21a89edfe94f1abb16b64151a44d0f8601ced127828774634",
+          "reviewer": "primitive_force"
+        },
+        {
+          "path": "computations/verification/verify_native_bott_rank_independent.py",
+          "sha256": "2c905f54f33ea533ada030eaa66908b902e28ea61bf082997e8a7b0bff2bfe0f",
+          "reviewer": "spectral_breakthrough"
+        }
+      ],
+      "independent_reviews": [
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_13/reviews/primitive/independent_native_bott_flux_and_rank_escape_audit.md",
+          "sha256": "0f4107067e957a78a05b76559f3a0614d579e2601ba6e3aeac8fcbbcaf4bc96a",
+          "reviewer": "primitive_force",
+          "review_scope": "Exact scope of the source as defined in the signed review."
+        },
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_13/reviews/spectral/independent_native_bott_flux_rank_escape_audit.md",
+          "sha256": "a216993e64c3c13770e745229626fcec2c982510a49a668aa817f0030c6281ca",
+          "reviewer": "spectral_breakthrough",
+          "review_scope": "Exact scope of the source as defined in the signed review."
+        }
+      ],
+      "scoped_finite_lean": {
+        "path": "formalization/Bgs/NativeBottTensorFluxRankFinite.lean",
+        "sha256": "6688f55b80fffcd8b2a7f6a6a6ad8d288c132afcb3c23e835b456b66a4580106"
+      },
+      "scope": "At each moving fibre of the literal N=41^n tower and each nontrivial tensor factorization, two actual elementary winding holonomies carry unit Bott flux (a principal-log commutator winding integer), prohibiting simultaneous operator-norm approximation by tensor-product unitaries and near invariance of their partial swap. No general exclusion of all four-leg high-rank modes.",
+      "direct_scientific_rows": [
+        "BGS-TRACE-1253"
+      ],
+      "same_row_original_sources": [],
+      "external_identities_added": []
+    },
+    {
+      "claim": "BGS-TRACE-2129",
+      "proof": {
+        "path": "mathematics/fixed-map/native_amplified_bott_flux_rank_escape_for_true_tensor_factors.md",
+        "sha256": "8b82c014d41a1404e0bdd76dd7737a8f37fe85281e5cefd5d699f2b9481bf112"
+      },
+      "author": "coherent_gap",
+      "author_numerical": {
+        "path": "computations/verification/verify_native_bott_factor_rank_and_clutching.py",
+        "sha256": "0307c24bc3015d94f813ecc4a4e04cadd9c96247ccf2002bd9a31d4248b990d0"
+      },
+      "independent_numerical": [
+        {
+          "path": "computations/verification/verify_independent_native_bott_flux_rank_escape.py",
+          "sha256": "3cfa543cb78fbef21a89edfe94f1abb16b64151a44d0f8601ced127828774634",
+          "reviewer": "primitive_force"
+        },
+        {
+          "path": "computations/verification/verify_native_bott_rank_independent.py",
+          "sha256": "2c905f54f33ea533ada030eaa66908b902e28ea61bf082997e8a7b0bff2bfe0f",
+          "reviewer": "spectral_breakthrough"
+        }
+      ],
+      "independent_reviews": [
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_13/reviews/primitive/independent_native_bott_flux_and_rank_escape_audit.md",
+          "sha256": "0f4107067e957a78a05b76559f3a0614d579e2601ba6e3aeac8fcbbcaf4bc96a",
+          "reviewer": "primitive_force",
+          "review_scope": "Exact scope of the source as defined in the signed review."
+        },
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_13/reviews/spectral/independent_native_bott_flux_rank_escape_audit.md",
+          "sha256": "a216993e64c3c13770e745229626fcec2c982510a49a668aa817f0030c6281ca",
+          "reviewer": "spectral_breakthrough",
+          "review_scope": "Exact scope of the source as defined in the signed review."
+        }
+      ],
+      "scoped_finite_lean": {
+        "path": "formalization/Bgs/NativeBottTensorFluxRankFinite.lean",
+        "sha256": "6688f55b80fffcd8b2a7f6a6a6ad8d288c132afcb3c23e835b456b66a4580106"
+      },
+      "scope": "The true homogeneous winding perturbation and same-row integer flux give amplified, quantitative singular-rank escape from arbitrary genuine tensor factorizations on a mesoscopic physical family, including a finite literal high-rank witness. This does not control every high-rank operator and is not a canonical scalar or universality valuation.",
+      "direct_scientific_rows": [
+        "BGS-TRACE-1290"
+      ],
+      "same_row_original_sources": [
+        {
+          "path": "mathematics/fixed-map/native_two_anchor_bott_obstruction_to_all_partial_tensor_swaps.md",
+          "sha256": "9224132a45b2a28dd3c65619a08b23ef4de617719321d18db1aeddf524e21563"
+        }
+      ],
+      "external_identities_added": []
+    },
+    {
+      "claim": "BGS-TRACE-2130",
+      "proof": {
+        "path": "mathematics/fixed-map/native_exact_w6_analytic_low_hit_shore_deletion_v2.md",
+        "sha256": "aba15889016159733382371943b6e59c945ebe29f1fd2595ba6cdd3654fb6e5f"
+      },
+      "author": "inverse_native",
+      "author_numerical": {
+        "path": "computations/verification/verify_native_exact_w6_analytic_low_hit_shore_deletion.py",
+        "sha256": "55fbfa49be1deee93288e5cf43dfcca3444fc4822d3d719ef57ce8d478456037"
+      },
+      "independent_numerical": [
+        {
+          "path": "computations/verification/verify_w6_low_hit_complete_histogram_independent.py",
+          "sha256": "af4172e17365624f20aa7a3452bfcc90d9ac812d07b844325163c25e197c05b7",
+          "reviewer": "independent_frontier"
+        }
+      ],
+      "independent_reviews": [
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_13/reviews/audit/review-exact-w6-analytic-low-hit-complete-shore.md",
+          "sha256": "1911dbf899269ecbd5b8427465ecdd1798bb4eee4a1208d3b693c45768f104a9",
+          "reviewer": "independent_frontier",
+          "review_scope": "Exact scope of the source as defined in the signed review."
+        },
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_13/reviews/primitive/independent_literal_w6_analytic_low_hit_shore_deletion_audit.md",
+          "sha256": "53af432c74ab748c7c65ee0f39280488a7afe1601c63a0507e7220ef431c26b5",
+          "reviewer": "primitive_force",
+          "review_scope": "Exact scope of the source as defined in the signed review."
+        }
+      ],
+      "scoped_finite_lean": {
+        "path": "formalization/Bgs/NativeW6AnalyticLowHitFinite.lean",
+        "sha256": "f6507a84e6cf87320380be569d91f097fc180763ddd09c16078f75f6faa63591"
+      },
+      "scope": "For a real analytic nonnegative observation with positive coverage over a fixed finite classical window, a positive Bernoulli resolution of singleton orbit assignments in the exact literal W6 germ allows complete signed deletion of the extensive low-hit refinement on either long shore. Whole histogram and signed response are controlled without individual coefficient deletion. This does not delete a sharp geometric class or establish the complementary interference or BGS limit. At the stated W_N threshold this is quantitative exponential smallness of the entire selected signed histogram contribution, not an exact finite-N zero.",
+      "direct_scientific_rows": [
+        "BGS-TRACE-552",
+        "BGS-TRACE-625",
+        "BGS-TRACE-765",
+        "BGS-TRACE-1210",
+        "BGS-TRACE-1212",
+        "BGS-TRACE-1217",
+        "BGS-TRACE-1221",
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1256",
+        "BGS-TRACE-1521",
+        "BGS-TRACE-2115"
+      ],
+      "same_row_original_sources": [],
+      "external_identities_added": []
+    },
+    {
+      "claim": "BGS-TRACE-2131",
+      "proof": {
+        "path": "mathematics/fixed-map/native_broad_holonomy_long_leaf_parallel_sections.md",
+        "sha256": "b1ea4272eff96bedb6b7e6035d00d87cf4cfafe5c2836b99eb1c2d0343f027db"
+      },
+      "author": "independent_frontier",
+      "author_numerical": {
+        "path": "computations/verification/verify_native_broad_long_leaf_sections_portable_release.py",
+        "sha256": "abffb838f8c3943a6e68434283631a5d627dfa3dcbf79e1dc4f5f2dc37f4f881"
+      },
+      "independent_numerical": [
+        {
+          "path": "computations/verification/verify_independent_long_leaf_section.py",
+          "sha256": "e58d8fcaee91b32e199951e8876b5ceb6c1bc723895a9ffb60e839e8c0b1025c",
+          "reviewer": "coherent_gap"
+        }
+      ],
+      "independent_reviews": [
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_13/reviews/coherent/independent_broad_holonomy_long_leaf_section_review.md",
+          "sha256": "daaa59272ee062c8d5977b24623bf54c95e9536c71d5f9ba487fda51d28afa60",
+          "reviewer": "coherent_gap",
+          "review_scope": "Exact scope of the source as defined in the signed review."
+        },
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_13/reviews/handoff/independent_long_leaf_crossing_parallel_section_audit.md",
+          "sha256": "b5f19532e1c693a4eaa0badae902cc3b5570c20f31ea1ca6cded0fd8839c3649",
+          "reviewer": "handoff_independent_integration",
+          "review_scope": "Exact scope of the source as defined in the signed review."
+        }
+      ],
+      "scoped_finite_lean": {
+        "path": "formalization/Bgs/NativeBroadLongLeafSectionFinite.lean",
+        "sha256": "8a9f68f005addf72370f90daa95f1026182e0b6e81ea410b1e385b8fe518b2b5"
+      },
+      "scope": "Starting from an actual near-extremal broad comparison in a fixed balanced tensor representation, a common continuous near-unit section is approximately parallel along both real native eigenlines at all lengths up to a supermacroscopic scale. The bound is a supremum of L2 norms, not pointwise parallelism. Rank projections and arbitrary-phase rays admit measurable roundings with no dimension or rank loss. It does not classify the surviving sections, bound all high-rank modes, or determine the canonical value.",
+      "direct_scientific_rows": [
+        "BGS-TRACE-1253"
+      ],
+      "same_row_original_sources": [],
+      "external_identities_added": [],
+      "author_release_binding": {
+        "path": "evidence/research/neumann_20261228_frontier_wave_13/author_replay_rebinding/2131_broad_long_leaf.md",
+        "sha256": "c7831ed1d2bea0b5c280c6285d138d0fb6ceb49931a9e93941fa4a29e4b0ad5e",
+        "original_verifier_sha256": "78a6f31551f723b0382caba7b247c4f7f3c0fb9c9c2e576812b6a215e3e3705c",
+        "original_normal_author_stdout_sha256": "fa4ffb113eedc209875b019ec5bfe3d128f3cab2091befc885aa5b023f71f836",
+        "original_single_thread_integration_stdout_sha256": "51418cec77008ecce2846f4b1c4db7dd135b39cf170e85bf4a7889e240fd8807",
+        "portable_normal_stdout_sha256": "9ee9c0fd4477248fc7c2dc52bd642cd96efdf4fc7734eccda125eb18e6fb0991",
+        "change": "Scientific kernels and all negative cases are byte-for-byte unchanged. Five floating diagnostics are rendered as explicitly stated conservative bounds, individually rechecked, rather than architecture-specific last-bit measurements."
+      }
+    }
+  ],
+  "total_distinct_python": 7,
+  "total_distinct_lean": 3,
+  "proof_scope": "Exact finite kernels are not formalization of the asymptotic analytical statements."
+}
