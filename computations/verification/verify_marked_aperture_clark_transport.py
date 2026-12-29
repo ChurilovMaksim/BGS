@@ -135,7 +135,7 @@ def main():
             for y in range(-12, 13):
                 if abs(y) >= b:
                     value = q(a, y)/(q(a+b, y))
-                    assert value.x >= F(1, 4)
+                    assert 4 * value.x >= 1  # exact in both Python and FLINT rational domains
                     assert q(4)*(q(a*a+y*y+a*b))-q((a+b)**2+y*y) == q(3*a*a+2*a*b+3*y*y-b*b)
                     pos += 1
     print(f"PASS: {hits} exact Gaussian-rational Schur/resolvent/spectral/Gram checks, "
