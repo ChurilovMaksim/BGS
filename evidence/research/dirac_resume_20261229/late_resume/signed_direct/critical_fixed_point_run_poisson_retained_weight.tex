@@ -1,0 +1,52 @@
+\subsection{Critical fixed-point run starts and the retained-source Poisson void law}
+Keep the literal native map, same true fixed point $p$ and its multiplier $\lambda_p$, odd tower, fixed $k$, critical integer $r=\lceil\log N/\log\lambda_p\rceil+b$, and $d=m-kr\asymp N$. In the original insertion setup choose the allowed forbidden-run box $U=\{|u|<a,|s|<c\}$ in the true axis-normalized product chart, small with one-step margins and also relative to a fixed polygonal Markov partition as below; choose insertion aperture and shadowing tolerance smaller accordingly. This is a permitted setup choice, not a change to an already counted selection. For the actual normalized positive pressure-zero rooted periodic law $\nu_d$, all fixed roots or genuine primitive roots, put
+\[
+ E_r=\{x\in U:F^jx\in U\ (0\leq j<r),\ F^{-1}x\notin U\},\qquad
+ R_{d,N}(x)=\sum_{t=0}^{d-1}\mathbf1_{E_r}(F^tx),
+\]
+\[
+ c_U=2a\lambda_p\int_{c/\lambda_p\leq |s|<c}q_p(0,s)\,ds,\qquad z_{d,N}=dc_U\lambda_p^{-r}.
+\]
+The axis normalization $q_p(0,s)=1$ simplifies $c_U$ to $4ac(\lambda_p-1)>0$. For every fixed positive integer $h$, uniformly in the canonical clocks,
+\[
+ \mathbb E_{\nu_d}(R_{d,N})_h=z_{d,N}^h+o(1),\qquad
+ \nu_d\{R_{d,N}=0\}=e^{-z_{d,N}}+o(1).
+\]
+Here $(R)_h=R(R-1)\cdots(R-h+1)$. No convergence of $z_{d,N}$ is assumed. The mean is from the true actual box and integer-rounded duration, not a probabilistic change to the map.
+
+\paragraph{Run geometry and close starts.}
+The known exact local covariance is $(u,s)\mapsto(\lambda_pu,\lambda_p^{-1}s)$ on chart overlaps. Thus the run-start rectangle is exactly
+\[
+ E_r=\{|u|<a\lambda_p^{-(r-1)},\quad c/\lambda_p\leq|s|<c\},
+\]
+with boundary convention from the open box. Continuity of the actual area density gives $\mu(E_r)=(c_U+o(1))\lambda_p^{-r}$ for the invariant area law $\mu=dx$. Distinct starts cannot occur at a cyclic gap $\leq r$: the predecessor of the later start is then inside the earlier run. For a primitive source of period $d>1$, a run covering the whole period would force $u=s=0$ by local covariance and periodicity, hence the fixed point itself. Thus no run starts is exactly the original no-$r$-run exclusion; the imprimitive mass under the all-rooted law is exponentially small.
+
+Take a sufficiently small fixed polygonal Markov partition of the bare cat map and push it by the actual structural conjugacy as in the maintained native coding. Its finitely many local boundary sides are segments of actual stable or unstable leaves. Reduce $U$ so that no side not itself containing $p$ meets $U$; this is possible by compactness of the finitely many sides, and the original insertion aperture can be chosen smaller. The sides containing $p$ are locally on the two coordinate axes. Every open sign quadrant of $U$ is connected and meets no partition boundary, hence is inside one rectangle interior. During a run signs of the axes are preserved by exact local covariance, so each off-axis run forces one of at most four constant symbol blocks of length $r$. A periodic point on either local stable or unstable leaf of $p$ must be $p$ (take common multiples of the periods and use leaf contraction); thus primitive source roots have no such exception. The area coding's axes have zero weight, and the maintained geometric-symbolic periodic boundary exception has exponentially small weighted mass, negligible even across $d^h$ tuples for fixed $h$.
+
+For each quadrant symbol $s$, the constant code $s^\infty$ is admissible and maps to $p$: a sufficiently small point of that quadrant whose next iterate remains there gives an allowed self-transition, the closure of its rectangle contains $p$, and small expansivity diameter gives the unique point with that full code. The actual pressure-zero Gibbs weight of $s^r$ is therefore $O(e^{-r\phi(p)})=O(\lambda_p^{-r})$ by Gibbs bounded distortion. For any prescribed $h$ starts with cyclic gaps at least $r$, rotate to put the first start at zero. Their length-$r$ words are disjoint, possibly adjacent. The fixed Gibbs quasi-Bernoulli inequality $\mu([uv])\leq C\mu([u])\mu([v])$ on admissible concatenations bounds the mass of these disjoint cylinders by the product of their weights times a fixed-$h$ constant, summing over unspecified gaps. Moreover each length-$d$ periodic symbolic word has pressure-zero weight at most $C$ times the Gibbs probability of its length-$d$ cylinder (Gibbs lower bound evaluated on the periodic representative). These cylinders are disjoint across words. Hence, after bounded normalization and actual boundary transfer,
+\[
+ \nu_d\{h\text{ specified starts with gaps}\geq r\}\leq C_h\lambda_p^{-rh}+O(e^{-cd}).
+\]
+No independence of adjacent runs is used.
+
+\paragraph{Far marked periodic factorization.}
+For each fixed $h,D$ the probability of starts at $h$ specified distinct dates separated cyclically by at least $C_{h,D}\log N$ equals $\mu(E_r)^h+O_{h,D}(N^{-D})$. To show this, smooth the exact rectangle indicator in chart boundary strips of width $N^{-D'}$ with $D'$ sufficiently large. Perimeter is uniformly bounded even with shrinking unstable width. The positive majorant has area $O(N^{-D'})$ and polynomial fixed H\"older norm. Actual one-mark periodic comparison and root invariance replace each factor with error $O(N^{-D'})$ plus an exponentially small term; the error of the bounded product is bounded by the sum of those errors. Pull the smoothed function to the fixed mixing Markov code for the true $-\phi$ equilibrium measure. Use its future-cohomologous normalized representative $g$, $L1=1$, future H\"older exponential gap, and stationary law projecting to area as in the maintained periodic interpolation of TRACE1221. Approximate the bounded two-sided pulled-back test by a centered $(2q+1)$-word representative with $q=C_1\log N$ giving uniform error $O(N^{-D'})$; shift all marks identically by $q$ to a future-local function $G$ of the first $2q+1$ letters, bounded sup and polynomial fixed seminorm. Rotation puts the first mark at zero; denote its following cyclic gaps by $g_1,\ldots,g_h$.
+
+Choose cylinder length $j=C_2\log N\geq2q+1$ and one future $z_v$ in each $j$-cylinder $[v]$. Periodic word interpolation replaces each length-$d$ periodic orbit starting with $v$ by the future obtained appending $z_v$ to that word; the first $d+j$ letters agree, preserving every future-local mark. Relative weight error is $O(\theta^j)$ by summable variations and the exact cyclic predecessor condition is preserved. Bounded partition mass and the exact split property of normalized transfer give the marked partition, up to $O(\theta^j)$, as
+\[
+ \sum_v L^{g_h}\big[G L^{g_{h-1}}(G\cdots L^{g_2}(G L^{g_1}(\mathbf1_{[v]}G))\cdots)\big](z_v).
+\]
+For $h=1$ the expression is $L^d(\mathbf1_{[v]}G)$. Replace the innermost application by its constant stationary mean with sup error $C\theta_1^{g_1}\|\mathbf1_{[v]}G\|_{C^\alpha}$. Outer $L$ operations contract sup and the bounded multiplication factors preserve its order; on the main term replace each successive $L^{g_i}G$ by its constant mean with the corresponding gap loss. Summed error is a polynomial in $N$ times $\sum_i\theta_1^{g_i}$ because cylinder count and norms are polynomial. The main scalar is $\mu(G)^{h-1}\sum_v\mu(\mathbf1_{[v]}G)=\mu(G)^h$. Choose the logarithmic lag threshold large enough and the smoothing/interpolation parameters to give the asserted error. Undo primitive/geometric boundaries and smoothing. This is a timed actual periodic-mark estimate, not the application of one-mark periodic equidistribution to a full-period iterate norm.
+
+\paragraph{Factorial moments, retained weight and Gram normalization.}
+Expand the exact factorial moment over ordered distinct starts. Far tuples number $d^h+O_h(d^{h-1}\log N)$ and contribute $(d\mu(E_r))^h+o(1)$ by the preceding estimate with $D>h+1$. Other tuples number $O_h(d^{h-1}\log N)$; those with gap $<r$ are impossible, all others have mass bounded by the disjoint-run estimate. Since $\lambda_p^{-r}\asymp N^{-1}$ and $d\asymp N$, they give $O_h(\log N/N)+o(1)$. This proves all fixed factorial moments with the actual mean sequence. Finite Bonferroni inclusion--exclusion of the event that at least one of the $d$ starts occurs gives alternating upper and lower bounds on the void by partial factorial-moment sums divided by $h!$. At each fixed truncation order those bounds agree asymptotically with the corresponding partial series for $e^{-z_{d,N}}$; the remainder can be made uniformly small since $z_{d,N}$ is uniformly bounded. This proves the claimed void law.
+
+Let $\mathcal H_d$ consist of all genuine primitive no-run sources with aperture visit fraction $K_B/d\geq c_0$ for fixed $0<c_0<|B|$, optionally imposing the negligible bad-self-track exclusion. The aperture fraction converges to $|B|$ in the actual periodic law in mean square by smoothing fixed $B$, area covariance and sublinear centered block transfer (as in the internal phase theorem), or the preceding two-mark gap estimate for its two indicators. Removing sources with low visit fraction therefore costs $o(1)$ of positive weight even intersected with the no-run event. With the full primitive weight normalization $d\rho_\eta$ per geometric source we obtain
+\[
+ M_d=d\sum_{\eta\in\mathcal H_d}\rho_\eta=e^{-c_Ud\lambda_p^{-r}}+o(1).
+\]
+This is for the full selected admissible family, not an arbitrary smaller subfamily. In the exact bin-Gram normalization of the preceding fixed-$k$ theorem, $W_{k,N}=N^{-2}\sum_m w(m/N)m^2d^{2k-1}\lambda_p^{-kr}M_d$, write $h_N=N\lambda_p^{-r}$, bounded above and below by positive constants. Substitution and the uniform Riemann sum yield
+\[
+ \frac{W_{k,N}}{N^k}=h_N^k\int_{5/4}^{7/4} t^{2k+1}w(t)e^{-c_Uh_N t}\,dt+o(1).
+\]
+The exact rounding is retained; no assumption of a limit of $h_N$ is needed. This evaluates the retained-positive-source weight for this allowed box choice in the physically specified Gram, not the unmarked signed residual or a sine-kernel statistic.
