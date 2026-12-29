@@ -1,0 +1,198 @@
+{
+  "schema": "bgs-reviewed-evidence-manifest-v1",
+  "base_commit": "b2a647d4d02b7add46596803ff6395e3edeb716d",
+  "base_tree": "cc78e1839c78d0f0be941563354ca1b58be3c768",
+  "approved_freeze_sha256": "2e76c7982b1264aa5587f8199d2ffc0ba4837f62d3453f7df7a3be2be7638ca2",
+  "claim_ids": [
+    "BGS-TRACE-2119",
+    "BGS-TRACE-2120"
+  ],
+  "canonical_append_sha256": "1320f07b20cd5d52c7ec46755b11e13b0aca428d40d3a76251a9dfdb6bd11c90",
+  "files": [
+    {
+      "path": "computations/verification/verify_adaptive_aperture_independent.py",
+      "sha256": "7c6347c5271c915352bc71504461ba9de614e50d77f43842a527f30c5945c8ba"
+    },
+    {
+      "path": "computations/verification/verify_canonical_signed_gap_barrier.py",
+      "sha256": "f27b59b879cb9aa72a27202cc6defff96c268cbec93fe93069425633ea858a88"
+    },
+    {
+      "path": "computations/verification/verify_gap_signed_variation_majorant_independent.py",
+      "sha256": "0bdf807e9ada6da1a890a6aee7b1d8566c62e3d25bf805b763d9fd4913f35f32"
+    },
+    {
+      "path": "computations/verification/verify_independent_critical_relative_bloch_aperture.py",
+      "sha256": "220c8ba153dd4ab1e6289ca58f1c28e24f9ba007d87200870d1c90a5e8a90d72"
+    },
+    {
+      "path": "computations/verification/verify_native_adaptive_relative_bloch_aperture.py",
+      "sha256": "12a28924d2f82efb61d813d0d065ad2b1697269404df50cc972d242492be3bd7"
+    },
+    {
+      "path": "computations/verification/verify_signed_gap_majorant_independent.py",
+      "sha256": "28a83d5d026a9a1cc5f9744287ca9237e00f0fe4148ea55162f9b027b4ab8dfd"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_8/2119_independent_replays.json",
+      "sha256": "130014a41c7f5aefadabb716f9943e2be81d53c13d009e54da64f208ef24318b"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_8/2120_independent_replays.json",
+      "sha256": "89bb4185686cd2dbdc1e4ec83e1cff59c8aca63d58711e2f4b098d7961f273cd"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_8/README.md",
+      "sha256": "aa0ce490a0899292962eb580a4beac8a40ad8d5bab88889394f206096f1e7a1b"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_8/canonical_append_layout.json",
+      "sha256": "f1943dba096a816da23fe27ddf1dfa5239fcf00df95ba79a5f2e47688e607067"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_8/canonical_render_sources.json",
+      "sha256": "92059b01fce7b3a65a7514ff409683787320bd285a0fc3ebc34d350af0f5225d"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_8/reviews/coherent/independent_critical_relative_bloch_aperture_audit.md",
+      "sha256": "162674f9ecf44104f1529281b1b8eaa5c8ade548f66564a28e2df27b58b3573d"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_8/reviews/inverse/gap_sign_majorant_barrier_independent_audit.md",
+      "sha256": "3848df4e5cf36d3893e653e3f0730d5c35c6a588b7ee4d36e044c2dded2a7f98"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_8/reviews/spectral/independent_complete_gap_sign_and_majorant_audit.md",
+      "sha256": "525d2b6a1e67218ab1e2187e4e03fcd7b43f586fad5324093140b739da47a115"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_8/reviews/spectral/independent_near_critical_aperture_audit.md",
+      "sha256": "59af2b213e3f82ed6490893adfc0b706146743be6323474059d1fa8d43e385c8"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_8/source_specific_gate_bindings.json",
+      "sha256": "fb425f2b42c59fcac92d7d540a9d52835032daabeb2a7058884eca139e6f0ff1"
+    },
+    {
+      "path": "formalization/Bgs/NativeAdaptiveRelativeBlochApertureFinite.lean",
+      "sha256": "f705b34115f1fce76c45dbc59d4b3144f5cb28dc2558d9995b925e948807cde1"
+    },
+    {
+      "path": "formalization/Bgs/NativeCanonicalSignedGapBarrierFinite.lean",
+      "sha256": "5a61a8960db28df18cf9c08ecc846a2e45b5208c220fae91dfc923c389cee58d"
+    },
+    {
+      "path": "mathematics/fixed-map/native_adaptive_relative_bloch_aperture_near_critical_local_energy.md",
+      "sha256": "e97f243a5bf54932746cd446a958c2c6214421cbd820f0fc1571b1b6e3b65e71"
+    },
+    {
+      "path": "mathematics/fixed-map/native_canonical_signed_gap_mass_and_short_clock_majorant_barrier.md",
+      "sha256": "fc02557f7b4cf49afd5ed78175214daa73f12c45c83aaa564f16726fd76f4d56"
+    },
+    {
+      "path": "mathematics/fixed-map/registration_trace_2119.md",
+      "sha256": "68db0fe70bc928bb7839ca240a0270afd81a54535311b1e27ba1144f3bd4a033"
+    },
+    {
+      "path": "mathematics/fixed-map/registration_trace_2120.md",
+      "sha256": "2a0accbfe7e36b40552e6f16fa3a94a053324a8703c8436f3d3489ca71183efd"
+    }
+  ],
+  "independent_reviews": [
+    {
+      "claims": [
+        "BGS-TRACE-2119"
+      ],
+      "reviewer_id": "inverse_native",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_canonical_signed_gap_mass_and_short_clock_majorant_barrier.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_8/reviews/inverse/gap_sign_majorant_barrier_independent_audit.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2119"
+      ],
+      "reviewer_id": "spectral_breakthrough",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_canonical_signed_gap_mass_and_short_clock_majorant_barrier.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_8/reviews/spectral/independent_complete_gap_sign_and_majorant_audit.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2119"
+      ],
+      "reviewer_id": "handoff_independent_integration",
+      "roles": [
+        "numerical",
+        "counterexample",
+        "presentation",
+        "lean"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_canonical_signed_gap_mass_and_short_clock_majorant_barrier.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_8/2119_independent_replays.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2120"
+      ],
+      "reviewer_id": "coherent_gap",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_adaptive_relative_bloch_aperture_near_critical_local_energy.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_8/reviews/coherent/independent_critical_relative_bloch_aperture_audit.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2120"
+      ],
+      "reviewer_id": "spectral_breakthrough",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_adaptive_relative_bloch_aperture_near_critical_local_energy.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_8/reviews/spectral/independent_near_critical_aperture_audit.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2120"
+      ],
+      "reviewer_id": "handoff_independent_integration",
+      "roles": [
+        "numerical",
+        "counterexample",
+        "presentation",
+        "lean"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_adaptive_relative_bloch_aperture_near_critical_local_energy.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_8/2120_independent_replays.json",
+      "result": "PASS"
+    }
+  ],
+  "scope": "The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged."
+}

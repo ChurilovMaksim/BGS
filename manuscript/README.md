@@ -21,7 +21,7 @@ Reconstruct the identical PDF with `python computations/maintenance/manuscript_p
 
 SHA-256: `aa9775aede176d49a050dea4be5e706444c82f043273773d146b63bea07452c9`.
 
-The recorded TeX input hashes match the checked-in source.
+**The TeX inputs have changed since this build.** The PDF is a historical snapshot until rebuilt.
 
 [Build receipt](current_snapshot.json). Typesetting verification does not certify mathematical truth.
 

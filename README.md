@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2046 registered claims; latest TRACE: BGS-TRACE-2109.**
-Proved at stated scope: 1975; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2145 registered claims; latest TRACE: BGS-TRACE-2208.**
+Proved at stated scope: 2074; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
-| [BGS-TRACE-2109](mathematics/fixed-map/registration_trace_2109.md) | The zero-force native record reduces to the diagonal, with at most one unresolved offset per exact force | proved |
-| [BGS-TRACE-2108](mathematics/fixed-map/registration_trace_2108.md) | Adaptive polynomial force calendars with logarithmically many misses on complete native force fibres | proved |
-| [BGS-TRACE-2107](mathematics/fixed-map/registration_trace_2107.md) | A polynomial force floor for the unmarked native pin, strengthened through nine physical height levels | proved |
-| [BGS-TRACE-2106](mathematics/fixed-map/registration_trace_2106.md) | Full-pin stationary defect elimination and a genuine periodic-root action representation | proved |
-| [BGS-TRACE-2105](mathematics/fixed-map/registration_trace_2105.md) | The unmarked hard clean-force transfer retains the entire physical pair-gap spectrum | proved |
-| [BGS-TRACE-2104](mathematics/fixed-map/registration_trace_2104.md) | Physical common-mark Gaussian analytic fields, sparse gauge anchors and the classical parameter metric | proved |
-| [BGS-TRACE-2103](mathematics/fixed-map/registration_trace_2103.md) | Closed-gauge low-rank perturbations and the signed occupation-amplitude analytic field | proved |
-| [BGS-TRACE-2102](mathematics/fixed-map/registration_trace_2102.md) | Finite odd unweighted peak inversion and exact trace-packet ambiguity for comparison spectra | proved |
-| [BGS-TRACE-2101](mathematics/fixed-map/registration_trace_2101.md) | Description length, innovations and coherent deletion in all-proper-period force tubes | proved |
-| [BGS-TRACE-2100](mathematics/fixed-map/registration_trace_2100.md) | Conditional compensation on genuine clean primitive occupations and five microscopic force residues | proved |
-| [BGS-TRACE-2099](mathematics/fixed-map/registration_trace_2099.md) | Native high-force cancellation with one unread raw site and with all positions observed at logarithmic resolution | proved |
-| [BGS-TRACE-2098](mathematics/fixed-map/registration_trace_2098.md) | Strict spatial ordering of the literal signed force-hit intensity | proved |
-| [BGS-TRACE-2097](mathematics/fixed-map/registration_trace_2097.md) | Literal finite secular-color recurrence through level 33 and multi-lag color vectors | proved |
-| [BGS-TRACE-2096](mathematics/fixed-map/registration_trace_2096.md) | Native all-date moving-line Poisson laws: every fixed tensor degree, with a polynomial slope library at degree one | proved |
-| [BGS-TRACE-2095](mathematics/fixed-map/registration_trace_2095.md) | Nyquist inverse cost controls factorial crowding and quantitatively detects the clock | proved |
-| [BGS-TRACE-2094](mathematics/fixed-map/registration_trace_2094.md) | Native peak-curvature bulk balance, sharp logarithmic scale and ordinary Clark transition volume | proved |
+| [BGS-TRACE-2208](mathematics/fixed-map/registration_trace_2208.md) | The unchanged native Heisenberg-stride propagator has an asymptotically full exact time register | proved |
+| [BGS-TRACE-2207](mathematics/fixed-map/registration_trace_2207.md) | Unrestricted native hard-matching Bessel saddle, Renyi birthday and conditioned occupancies; global unfiltered negative saturation through every clock | proved |
+| [BGS-TRACE-2206](mathematics/fixed-map/registration_trace_2206.md) | The exact minimal fixed port for independent local displacement of k distinct eigenangles has rank ceil(sqrt(k)) | proved |
+| [BGS-TRACE-2205](mathematics/fixed-map/registration_trace_2205.md) | The clean chronological observer pair expands every fixed order at every polynomial alphabet, with sparse stretched-log echo bounds | proved |
+| [BGS-TRACE-2204](mathematics/fixed-map/registration_trace_2204.md) | One native revival trace intensity detects sparse marked defects and their admissible closed positive mixtures | proved |
+| [BGS-TRACE-2203](mathematics/fixed-map/registration_trace_2203.md) | Exact closure fibres, true-root calendar capacity and the positive cost of extracting native W6 pulse statistics | proved |
+| [BGS-TRACE-2202](mathematics/fixed-map/registration_trace_2202.md) | No nonterminal Weyl mark can be erased from the actual native matrix word at any clock | proved |
+| [BGS-TRACE-2201](mathematics/fixed-map/registration_trace_2201.md) | An adjacent native Poisson probe embeds symmetric pairs and upgrades the quantum gap to every fixed degree at a fixed alphabet | proved |
+| [BGS-TRACE-2200](mathematics/fixed-map/registration_trace_2200.md) | Local physical trace pressure forces full-band unfiltered signed cancellation with an explicit cubic high-clock edge | proved |
+| [BGS-TRACE-2199](mathematics/fixed-map/registration_trace_2199.md) | The two original observers alone classify continuous off-diagonal pair measures and expand every fixed quantum order above a square-root alphabet | proved |
+| [BGS-TRACE-2198](mathematics/fixed-map/registration_trace_2198.md) | Algebraic port-parameter dimension obstructs native local Sine approximation independently of traversal length | proved |
+| [BGS-TRACE-2197](mathematics/fixed-map/registration_trace_2197.md) | All-beta fused-charge screening is relatively uniform up to the sharp mesoscopic square-root boundary | proved |
+| [BGS-TRACE-2196](mathematics/fixed-map/registration_trace_2196.md) | Partial native Brownian memory has a sharp compression norm, exact interval-chaos bands and a unique maximizing first-chaos line | proved |
+| [BGS-TRACE-2195](mathematics/fixed-map/registration_trace_2195.md) | The full physical squared-W6 rooted path has a cyclic Brownian orbit law and an exact invariant self-interference projection | proved |
+| [BGS-TRACE-2194](mathematics/fixed-map/registration_trace_2194.md) | Simultaneous coherent native generator packets and exact multi-time isometries at jointly polynomial clocks | proved |
+| [BGS-TRACE-2193](mathematics/fixed-map/registration_trace_2193.md) | Polynomial-clock native diagonal transport admits a simultaneous two-sided operator bulk for bounded scalar and noncommuting clock weights | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

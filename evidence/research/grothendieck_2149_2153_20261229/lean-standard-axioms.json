@@ -1,0 +1,276 @@
+{
+  "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "method": "Compile exact source bytes followed by per-public-declaration #print axioms in a separate empty directory. All finite models only.",
+  "modules": [
+    {
+      "path": "formalization/Bgs/NativeAllShoreReachableFlagFinite.lean",
+      "sha256": "7ee94b47d1cf5d42a961631d749e469c5163f9c0acd2bb5a9914f429c694f0ea",
+      "declarations": {
+        "Bgs.NativeAllShoreReachableFlagFinite.reachableUnobservable": [
+          "propext"
+        ],
+        "Bgs.NativeAllShoreReachableFlagFinite.reachableFlagRescaling": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeAllShoreReachableFlagFinite.pnNonnegative": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeAllShoreReachableFlagFinite.tensorTariff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeAllShoreReachableFlagFinite.numericInnerGap": [],
+        "Bgs.NativeAllShoreReachableFlagFinite.pullDistinguishedHits": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeAllShoreReachableFlagFinite.fixedRootBudget": []
+      }
+    },
+    {
+      "path": "formalization/Bgs/NativeGrowingShoreTransferFinite.lean",
+      "sha256": "4c1beb6ad5497f974a18a358e14eb2ef28b2d22df3c9ac028f05e3a172b9bf25",
+      "declarations": {
+        "Bgs.NativeGrowingShoreTransferFinite.oneOrTwoReplacements": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeGrowingShoreTransferFinite.orderedTensorTelescope": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeGrowingShoreTransferFinite.uniformVerticalAbsorption": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeGrowingShoreTransferFinite.absorbTwoExponentCosts": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeGrowingShoreTransferFinite.entireCubeDiagonal": [
+          "propext"
+        ],
+        "Bgs.NativeGrowingShoreTransferFinite.positiveCubeDiagonal": [
+          "propext"
+        ],
+        "Bgs.NativeGrowingShoreTransferFinite.walshCellEnergy": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "path": "formalization/Bgs/NativeStructuralChargeBlocksFinite.lean",
+      "sha256": "b0c5381b07f6f3c9f937363e2981ffbf3b8c36883cefd2c31e45d525d27ee9f1",
+      "declarations": {
+        "Bgs.NativeStructuralChargeBlocksFinite.traceRankExcess": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeStructuralChargeBlocksFinite.discardedRank": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeStructuralChargeBlocksFinite.retainedRank": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeStructuralChargeBlocksFinite.roundLower": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeStructuralChargeBlocksFinite.roundUpper": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeStructuralChargeBlocksFinite.nativeDualCharge": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeStructuralChargeBlocksFinite.nativeQuadraticInvariant": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "path": "formalization/Bgs/NativeEntangledChargeReadoutFinite.lean",
+      "sha256": "47a7a255679181963f0d19b0fca885a3ff8cdf46f6f9aaae21ecc4e0f43b3cc0",
+      "declarations": {
+        "BGS.NativeEntangledChargeReadoutFinite.surplusBound": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeEntangledChargeReadoutFinite.rareMissedInput": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeEntangledChargeReadoutFinite.discardRepresentatives": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeEntangledChargeReadoutFinite.totalMissed": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeEntangledChargeReadoutFinite.oneWayRatio": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeEntangledChargeReadoutFinite.uniformDecoder": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeEntangledChargeReadoutFinite.rootRiskHalf": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeEntangledChargeReadoutFinite.traceScalarHellinger": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "path": "formalization/Bgs/NativePostmeasurementUncertaintyFinite.lean",
+      "sha256": "3bd726b7eeebc3ea62d649df121a6043dc44a3842d3fb286e53e7daf9b28c521",
+      "declarations": {
+        "BGS.NativePostmeasurementUncertaintyFinite.stochasticDecision": [],
+        "BGS.NativePostmeasurementUncertaintyFinite.cellSquare": [],
+        "BGS.NativePostmeasurementUncertaintyFinite.coarsePurity": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativePostmeasurementUncertaintyFinite.twoDirectional": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "BGS.NativePostmeasurementUncertaintyFinite.eigenTail": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativePostmeasurementUncertaintyFinite.giantPrior": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativePostmeasurementUncertaintyFinite.trimmedPivot": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "BGS.NativePostmeasurementUncertaintyFinite.mixedNontracial": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativePostmeasurementUncertaintyFinite.equalWeightExcess": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "path": "formalization/Bgs/NativeCorrelatedTensorEntropyFinite.lean",
+      "sha256": "abf14988d833f9c076fd86877b0866426d5f6961d892efab50dee45127bb2386",
+      "declarations": {
+        "BGS.NativeCorrelatedTensorEntropyFinite.productBound": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeCorrelatedTensorEntropyFinite.productAttainment": [
+          "propext"
+        ],
+        "BGS.NativeCorrelatedTensorEntropyFinite.sumFloor": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeCorrelatedTensorEntropyFinite.doubledMean": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeCorrelatedTensorEntropyFinite.memorySubtraction": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeCorrelatedTensorEntropyFinite.likelihoodCeiling": []
+      }
+    },
+    {
+      "path": "formalization/Bgs/NativeMixedTensorEntropyFinite.lean",
+      "sha256": "c1418f8d1d4375d064801c43e3b18c34d6d0c76dd22b6397f1133785a40fc9f0",
+      "declarations": {
+        "BGS.NativeMixedTensorEntropyFinite.subuniformCap": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeMixedTensorEntropyFinite.heavyTotal": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeMixedTensorEntropyFinite.moderateCost": [],
+        "BGS.NativeMixedTensorEntropyFinite.volumeAndDecoder": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeMixedTensorEntropyFinite.sumLocal": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "path": "formalization/Bgs/NativeWindingHammingFinite.lean",
+      "sha256": "08302ce197b6ca08e33d629c1ef509331ca2591a4fd352fc6f1c882bad3cf280",
+      "declarations": {
+        "BGS.NativeWindingHammingFinite.cubicCancel": [],
+        "BGS.NativeWindingHammingFinite.rowCapAtBreak": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeWindingHammingFinite.capBelow": [],
+        "BGS.NativeWindingHammingFinite.correctedOverlapCost": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeWindingHammingFinite.sumScale": [
+          "propext"
+        ],
+        "BGS.NativeWindingHammingFinite.allSubsetMgf": [
+          "propext"
+        ],
+        "BGS.NativeWindingHammingFinite.groupedBudget": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeWindingHammingFinite.cubicDeficitRemainder": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "BGS.NativeWindingHammingFinite.fourthMomentDirection": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "BGS.NativeWindingHammingFinite.oneWideGuard": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    }
+  ],
+  "total_public_kernels": 59
+}

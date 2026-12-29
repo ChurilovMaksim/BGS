@@ -1,0 +1,335 @@
+{
+  "scope": "Fresh assertions-on finite controls, mandatory optimized-mode refusal, and all 11 exact pinned Lean 4.33.1 kernels including the two Mathlib modules from the manifest-locked source cache. The full formalization build and hosted CI remain separate. No asymptotic proof from finite controls.",
+  "runs": [
+    {
+      "path": "computations/verification/verify_exact_charge_wandering_codes.py",
+      "sha256": "b7730b38dbf89a0872c2356b7fd1d0bb9e60eabcd32d625d886fad4c8253b6b3",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 3.237,
+      "stdout": "{\"actual_interior_time_shift\": 99, \"coherent_syndrome_decoding\": 108, \"correction_ball\": 360, \"exact_positive_wandering_spectral_row\": 70, \"exact_rational_vanishing_moment\": 420, \"finite_contraction_range\": 36, \"full_repaired_joint_Gram\": 36, \"initial_true_charge_code_stability\": 36, \"noncommutative_linearization\": 2340, \"twice_bandwidth_linearization_obstruction\": 1, \"unscaled_narrow_band_negative\": 1, \"wrapped_disjoint_actual_band_occupancy\": 108}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_charge_time_frequency_towers.py",
+      "sha256": "8cee452497c095f5a17cd86a387c74a9213a2eff5bf872769fcc50b408f3c4ff",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 3.315,
+      "stdout": "{\"Jackson_exact_frequency_band\": 2, \"arbitrary_harmonic_hard_cut_by_positive_tail\": 1064, \"finite_band_signal_has_all_notches\": 1064, \"full_whitening_cost_is_tail\": 32, \"global_equal_band_embedding\": 6, \"integer_exact_convolution_notches\": 2275, \"operator_alignment_from_minimum_real_overlap\": 32, \"orthogonal_band_reassembly_without_count_loss\": 6, \"positive_normalized_finite_filter\": 32, \"retained_charge_amplitude\": 32, \"same_band_full_time_logical_Gram\": 32, \"slow_bandwidth_negative\": 3, \"true_band_exact_repair_numerical_residual\": 32, \"true_projection_maximal_overlap_cap\": 32}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_w6_signed_airy_edge.py",
+      "sha256": "97b2321e5c6f7eb9da4da43d0f593781c5cf49812150809e5ceff0c12eed9502",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 4.289,
+      "stdout": "{\"contour\": {\"calibrated_real_indices\": [[156, 43.578449013372584, 0.004080099675292801], [689, 179.99685226540052, 0.004253807736967795], [2913, 741.0337407654495, 0.004321709796950797]], \"real_interpolation_and_near_tie_tests\": 13}, \"exact_coefficients\": 19, \"proof_sha256\": \"f03c326b9ff2c1c6122c7d7c6bcd6d9b1ca35c43c3666a7a15295fa18df5e391\", \"status\": \"PASS\", \"turning\": {\"edge_integer_comparisons\": 72, \"first_negative_brackets\": 9, \"worst_errors_scaled_by_d2_d4_d6\": [0.480495673187056, 0.8354796629529185, 0.5939733501004857]}}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_native_signed_multiplicity_phase_diagram.py",
+      "sha256": "58003086d033840bf942863251df7ac344c72cbd6f260c0f1849831c995d09a6",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 2.257,
+      "stdout": "{\n  \"circle_and_left_arc\": 1176,\n  \"exact_quadratic_geometric_tails\": 20,\n  \"finite_sign_rates_r420\": [\n    [\n      \"0.3\",\n      0.8330485010793086,\n      0.8330485010793086\n    ],\n    [\n      \"1.0\",\n      1.1828557293406539,\n      1.1828557293406539\n    ],\n    [\n      \"1.8\",\n      1.5835430720409682,\n      1.5832503752383855\n    ],\n    [\n      \"2.0\",\n      1.6843452924919367,\n      1.6806889614263185\n    ],\n    [\n      \"2.3\",\n      1.8235403776642516,\n      1.8106110262380273\n    ],\n    [\n      \"3.2\",\n      2.1537716090878134,\n      2.047669043938553\n    ],\n    [\n      \"3.85\",\n      2.3386939475818256,\n      1.9730084404816952\n    ],\n    [\n      \"4.0\",\n      2.376915160402023,\n      null\n    ],\n    [\n      \"4.5\",\n      2.4946981960584065,\n      null\n    ],\n    [\n      \"7.0\",\n      2.9365309483374458,\n      null\n    ]\n  ],\n  \"frozen_or_oscillatory_cases\": 64,\n  \"phase_cells\": 4210,\n  \"positive_kernels\": 325,\n  \"scope\": \"finite exact rational identities and 75-digit scalar experiments; not actual trace evaluations or proof of limits\",\n  \"smallest_weighted_adjacent_observation\": 0.02030721352072908,\n  \"worst_saddle_relative_error\": 0.03631825163337672,\n  \"xi4_absent_negative\": 1\n}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_native_positive_saddle_negative_lattice.py",
+      "sha256": "55c21dc98033f2bb4f9e7b1896391f6116b303ac6bbe0c32ecbf46c761ef9455",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 1.843,
+      "stdout": "{\n  \"exact_geometric_tails\": 1120,\n  \"exact_moving_lattice_laws\": 224,\n  \"finite_profiles\": [\n    {\n      \"first_negative\": 459,\n      \"max_positive_density_error\": 0.016530291498247685,\n      \"negative_lattice_tv\": 0.11889030703700648,\n      \"r\": 640,\n      \"true_over_predicted_negative_mass\": 0.6753449393603513,\n      \"xi\": 2.8\n    },\n    {\n      \"first_negative\": 975,\n      \"max_positive_density_error\": 0.006219626669021981,\n      \"negative_lattice_tv\": 0.04564213951729086,\n      \"r\": 1200,\n      \"true_over_predicted_negative_mass\": 0.8448075796097007,\n      \"xi\": 3.2\n    },\n    {\n      \"first_negative\": 1592,\n      \"max_positive_density_error\": 0.004261776690722546,\n      \"negative_lattice_tv\": 0.03338638105604447,\n      \"r\": 1800,\n      \"true_over_predicted_negative_mass\": 0.8648930698489627,\n      \"xi\": 3.5\n    },\n    {\n      \"first_negative\": 1987,\n      \"max_positive_density_error\": 0.003865940936387342,\n      \"negative_lattice_tv\": 0.03558293196174024,\n      \"r\": 2100,\n      \"true_over_predicted_negative_mass\": 0.8182278816228228,\n      \"xi\": 3.75\n    },\n    {\n      \"max_positive_density_error\": 0.006912490169684228,\n      \"r\": 800,\n      \"xi\": 4.2\n    },\n    {\n      \"max_positive_density_error\": 0.008925791671724278,\n      \"r\": 1500,\n      \"xi\": 6.0\n    }\n  ],\n  \"negative_moving_lattice_cases\": 4,\n  \"positive_local_probability_cells\": 644,\n  \"scope\": \"exact geometric laws; synthetic scalar trace parameters, 100 decimal digits; not evaluation of physical trace\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_arbitrary_clock_cone_variation.py",
+      "sha256": "ada89d6b8e3d563bdba99db5e9b6899c805dd966e0fe65f9027846a1e3ca4b11",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 0.671,
+      "stdout": "{\"exact_frozen_cone_cases\": 12300, \"exact_stationary_cells\": 1521, \"max_observed_log_ratio_over_sqrt_r\": 0.9740769841801067, \"negative_controls\": 1, \"numeric_envelopes\": 99, \"scope\": \"finite contour arithmetic and numerical scalar envelopes\", \"status\": \"PASS\"}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_multiclock_collective_threshold.py",
+      "sha256": "63433a6825746998283f1714c89ac14ba877009d8e632e794c819aec964149d9",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 3.844,
+      "stdout": "{\"degree_budgets\": 17000, \"negative_controls\": 1, \"normalizations\": 256, \"scope\": \"finite budget and residual product kernels\", \"status\": \"PASS\"}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_native_weighted_adjacent_floor.py",
+      "sha256": "6ce26eb74cc353c61ce771a4e4be5bbf525418b4c4447338ca57f0c44d831af2",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 0.758,
+      "stdout": "{\"adjacent_cases\": 1017, \"cd_identities\": 1017, \"frozen_checks\": 866, \"negative_controls\": 2, \"scope\": \"finite rational sampling; exp upper bounded by constructive Taylor tail\", \"status\": \"PASS\"}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_native_signed_thermal_displacement.py",
+      "sha256": "6a89f3df00f7725938a156cbae1a61ab13b2ad39bf1b9097de48d15d8effc0d7",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 0.296,
+      "stdout": "{\"counts\": {\"negative_controls\": 2, \"parseval\": 168, \"tensor_off_atom\": 15, \"tied_and_untied_decoders\": 428, \"tilts\": 3672}, \"scope\": \"rational finite constituents only\", \"status\": \"PASS\"}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_locked_determinant_origin_fields.py",
+      "sha256": "2693c417417e82ad32e8aeb2b9e56616a9dd886112c9ec545c2c270f277c48f5",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 3.804,
+      "stdout": "{\n  \"checks\": {\n    \"actual_all_character_first_power_is_flat\": 30,\n    \"actual_all_charged_quadratic_Gauss_discrete_values\": 240,\n    \"actual_charged_Gauss_upper\": 240,\n    \"actual_lift_integer_winding\": 8108,\n    \"actual_plane_comb_return_determinant_independent_of_odd_dimension\": 24324,\n    \"ambient_wrapping_interval_Fourier_l1\": 16,\n    \"arbitrary_phase_ray_to_unbalanced_vector_energy\": 221,\n    \"balanced_kernel_cannot_see_nontrivial_scalar_negative\": 16,\n    \"every_surviving_conditional_Weyl_Fourier_mode\": 3528,\n    \"exact_conditional_onepoint_coset_sign_and_frequency\": 20,\n    \"exact_full_determinant_Fourier_polynomial_equals_shifted_complementary_minors\": 70,\n    \"exact_polar_identity_genuine_quadratic_twist\": 46456,\n    \"exact_surviving_frequency_subset_count\": 70,\n    \"no_conditional_determinant_mode_above_number_of_retained_rows\": 20,\n    \"ordinary_kernel_identity_peak_including_center\": 176,\n    \"ordinary_mixed_trace_shared_center_and_wrong_power_negative\": 50,\n    \"restriction_reconstructs_actual_sharp_grid_selector\": 256,\n    \"true_L_power_periodic_twist_group_size\": 5,\n    \"two_torus_b_torsion_bound\": 40\n  },\n  \"scope\": \"genuine plane/comb determinant torsion on finite physical return grids and exact SU-conditioned Weyl Fourier algebra; no simulation of astronomical-clock spectral mixing and no proof of BGS\",\n  \"sources\": [\n    \"9b8f28e7b782c06311a8eec64b25d846b1ad0a40d688a8c0472c73aa2659ef77\",\n    \"9d1ac68ecbdf64d0a80d3dc9ef1714a070bef0d9f4d730a2a789d3c940e58d0e\"\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_native_full_radical_free_signed_symbol.py",
+      "sha256": "c90f6545e9dfa7e8db0d915b729e099e3c01552e0afe94084cf83a74571fce5b",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 38.708,
+      "stdout": "{\n  \"actual_nontrivial_radical_group_cases\": 7,\n  \"actual_radical_pairs\": 11416864,\n  \"exact_double_marker_cells\": 191,\n  \"frozen_exact_larger_root_ratios\": 462,\n  \"multiple_collision_tuples\": 43080,\n  \"optimized_frozen_complex_angle_controls\": 4096,\n  \"ordered_tuples\": 57874,\n  \"same_shore_witness_controls\": 37404,\n  \"scope\": \"true finite cat geometry; synthetic signed roots for coefficient controls; no evaluation of limiting trace\",\n  \"true_cat_quotient_components\": 11392\n}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_exact_charge_wandering_codes.py",
+      "sha256": "b7730b38dbf89a0872c2356b7fd1d0bb9e60eabcd32d625d886fad4c8253b6b3",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.027,
+      "stdout": "",
+      "stderr": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "path": "computations/verification/verify_charge_time_frequency_towers.py",
+      "sha256": "8cee452497c095f5a17cd86a387c74a9213a2eff5bf872769fcc50b408f3c4ff",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.061,
+      "stdout": "",
+      "stderr": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "path": "computations/verification/verify_w6_signed_airy_edge.py",
+      "sha256": "97b2321e5c6f7eb9da4da43d0f593781c5cf49812150809e5ceff0c12eed9502",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.131,
+      "stdout": "",
+      "stderr": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "path": "computations/verification/verify_native_signed_multiplicity_phase_diagram.py",
+      "sha256": "58003086d033840bf942863251df7ac344c72cbd6f260c0f1849831c995d09a6",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.058,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-stage11/computations/verification/verify_native_signed_multiplicity_phase_diagram.py\", line 5, in <module>\n    if sys.flags.optimize or not __debug__:raise RuntimeError('optimized Python refused')\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python refused\n"
+    },
+    {
+      "path": "computations/verification/verify_native_positive_saddle_negative_lattice.py",
+      "sha256": "55c21dc98033f2bb4f9e7b1896391f6116b303ac6bbe0c32ecbf46c761ef9455",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.066,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-stage11/computations/verification/verify_native_positive_saddle_negative_lattice.py\", line 5, in <module>\n    if sys.flags.optimize or not __debug__:raise RuntimeError('optimized Python refused')\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python refused\n"
+    },
+    {
+      "path": "computations/verification/verify_arbitrary_clock_cone_variation.py",
+      "sha256": "ada89d6b8e3d563bdba99db5e9b6899c805dd966e0fe65f9027846a1e3ca4b11",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.079,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-stage11/computations/verification/verify_arbitrary_clock_cone_variation.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError(\"optimized Python prohibited\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "path": "computations/verification/verify_multiclock_collective_threshold.py",
+      "sha256": "63433a6825746998283f1714c89ac14ba877009d8e632e794c819aec964149d9",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.132,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-stage11/computations/verification/verify_multiclock_collective_threshold.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError(\"optimized Python prohibited\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "path": "computations/verification/verify_native_weighted_adjacent_floor.py",
+      "sha256": "6ce26eb74cc353c61ce771a4e4be5bbf525418b4c4447338ca57f0c44d831af2",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.16,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-stage11/computations/verification/verify_native_weighted_adjacent_floor.py\", line 7, in <module>\n    if not __debug__: raise RuntimeError(\"optimized Python prohibited\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "path": "computations/verification/verify_native_signed_thermal_displacement.py",
+      "sha256": "6a89f3df00f7725938a156cbae1a61ab13b2ad39bf1b9097de48d15d8effc0d7",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.137,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-stage11/computations/verification/verify_native_signed_thermal_displacement.py\", line 8, in <module>\n    if not __debug__: raise RuntimeError(\"optimized Python prohibited\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "path": "computations/verification/verify_locked_determinant_origin_fields.py",
+      "sha256": "2693c417417e82ad32e8aeb2b9e56616a9dd886112c9ec545c2c270f277c48f5",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.097,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-stage11/computations/verification/verify_locked_determinant_origin_fields.py\", line 3, in <module>\n    if not __debug__:raise RuntimeError(\"fail closed: run without -O\")\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: fail closed: run without -O\n"
+    },
+    {
+      "path": "computations/verification/verify_native_full_radical_free_signed_symbol.py",
+      "sha256": "c90f6545e9dfa7e8db0d915b729e099e3c01552e0afe94084cf83a74571fce5b",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.047,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-stage11/computations/verification/verify_native_full_radical_free_signed_symbol.py\", line 6, in <module>\n    if sys.flags.optimize or not __debug__:raise RuntimeError('optimized Python refused')\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python refused\n"
+    },
+    {
+      "path": "formalization/Bgs/NativeW6SignedAiryEdgeFinite.lean",
+      "sha256": "df01e5e2e7855be9139d0789f366d1342372c4bd5dabc296448c137346ca6fde",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 7.336,
+      "stdout": "'Bgs.NativeW6SignedAiryEdgeFinite.circleDenominator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeW6SignedAiryEdgeFinite.logisticTaylorThroughSeven' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeW6SignedAiryEdgeFinite.firstAiryCorrection' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeW6SignedAiryEdgeFinite.secondAtRoot' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeW6SignedAiryEdgeFinite.rootCubicIndexShift' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeW6SignedAiryEdgeFinite.signSurvivesLeft' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeW6SignedAiryEdgeFinite.signSurvivesRight' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeW6SignedAiryEdgeFinite.firstNegativeRounded' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/NativeSignedPhaseDiagramFinite.lean",
+      "sha256": "b5bacbbb0fd076e33cc7309497cbc40c92fa0191c539efe95727ef56632da283",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 2.781,
+      "stdout": "'Bgs.NativeSignedPhaseDiagram.poisson_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSignedPhaseDiagram.denomin_drop' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSignedPhaseDiagram.left_denomin' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSignedPhaseDiagram.frozen_discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSignedPhaseDiagram.threshold_difference' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSignedPhaseDiagram.threshold_dominance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSignedPhaseDiagram.frozen_peak_before_edge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSignedPhaseDiagram.poisson_tail_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSignedPhaseDiagram.positive_minus_negative' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeSignedPhaseDiagram.signed_variation' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/NativeOppositeSignedFluctuationFinite.lean",
+      "sha256": "0695b336620f1183f84339d065475657c7e7e7445f536a6625952bbdced38124",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 2.704,
+      "stdout": "'Bgs.NativeOppositeSignedFluctuation.positive_variance_identity' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeOppositeSignedFluctuation.saddle_center_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeOppositeSignedFluctuation.coordinate_shift' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeOppositeSignedFluctuation.lattice_floor_guard' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeOppositeSignedFluctuation.tie_safe_next_atom' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeOppositeSignedFluctuation.lattice_normalizer' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeOppositeSignedFluctuation.tail_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeOppositeSignedFluctuation.smooth_phase_shift' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/NativeArbitraryClockConeVariationFinite.lean",
+      "sha256": "485be0c7175df3b343ed479fe8aa8774264740b04c7f692784688152ef6f5711",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 4.13,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/NativeMulticlockCollectiveThresholdFinite.lean",
+      "sha256": "5a182c4bdd917edc7fc47e30bdffe4a28c0e649996c4aa0f2d52d5cff3b78a61",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 3.198,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/NativeLaguerreCDFinite.lean",
+      "sha256": "20ff3843e778b3e2f28494230ad9bd02a0a1437e75bca285d71d2ffcb936efe5",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 2.284,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/NativeSignedThermalDisplacementFinite.lean",
+      "sha256": "000a94f95d97b62214f7af18e2dbdf8e1487033ef633c0afece3a6fdeeeeaff3",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 2.5,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/LockedDeterminantOriginFieldsFinite.lean",
+      "sha256": "53d48e13f0a3ac584f9efb2d2202d3d32d20dd6eaceabb9241773aa2fe7e444f",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 2.241,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/NativeRadicalFreeSignedSymbolFinite.lean",
+      "sha256": "48913b811d22bc95506c4d911ea5399bc99a336d656deeccc6bc81d59aa3c314",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 1.248,
+      "stdout": "'Bgs.NativeRadicalFreeSignedSymbol.occurrence_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeRadicalFreeSignedSymbol.same_shore_is_extra' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeRadicalFreeSignedSymbol.same_class_implies_same_block' does not depend on any axioms\n'Bgs.NativeRadicalFreeSignedSymbol.quotient_component_order' does not depend on any axioms\n'Bgs.NativeRadicalFreeSignedSymbol.frozen_radius' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeRadicalFreeSignedSymbol.angular_end_difference' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeRadicalFreeSignedSymbol.ratio_barrier_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeRadicalFreeSignedSymbol.split_threshold' does not depend on any axioms\n'Bgs.NativeRadicalFreeSignedSymbol.signed_missing' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeRadicalFreeSignedSymbol.sign_stability' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/NativeExactChargeWanderingFinite.lean",
+      "sha256": "226706a18eca7eae7672801bf61b2d10427955a77787d05544b311f420798720",
+      "kind": "lean-4.33.1-mathlib-exact-pin",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": null,
+      "stdout": "'BGS.NativeExactChargeWanderingFinite.exactDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeExactChargeWanderingFinite.exactBallRoot' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeExactChargeWanderingFinite.disjointRowMoments' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeExactChargeWanderingFinite.quadratureSeparator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeExactChargeWanderingFinite.packing' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/NativeChargeTimeFrequencyFinite.lean",
+      "sha256": "ddf1bc1c4e2a1989e11c594ec13a0fd09a9a071bc0d44f865c077afaca0a40a5",
+      "kind": "lean-4.33.1-mathlib-exact-pin",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": null,
+      "stdout": "'BGS.NativeChargeTimeFrequencyFinite.aperture' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeChargeTimeFrequencyFinite.alignment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeChargeTimeFrequencyFinite.reassembly' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeChargeTimeFrequencyFinite.separatedLabels' does not depend on any axioms\n'BGS.NativeChargeTimeFrequencyFinite.shellExponent' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    }
+  ]
+}

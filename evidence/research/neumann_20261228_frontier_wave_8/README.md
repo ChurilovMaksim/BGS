@@ -1,0 +1,13 @@
+# Direct fixed-map packet: BGS-TRACE-2119 and BGS-TRACE-2120
+
+The native spectral-gap statistic has an unavoidable two-sign contribution on a hypothetical plateau and a stable short-clock majorant obstruction. Separately, the full compatible trace energy is asymptotically uniform on near-critical localized twist rectangles. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
+## BGS-TRACE-2119
+
+For every physical circle spectrum the variation has a lower certificate T_N≥8. On any subsequence with the still-unproved plateau V_N→8/3, both off-label sign magnitudes are at least 8/3−o(1). A real L-Lipschitz majorant required only on the off-label gaps costs at least cN/(1+L)−C; L=o(N) cannot give a bounded one-sided certificate. The even two-crystal comparison concerns sharpness, not the native sequence. The proof derives the Fourier transform, odd-grid alias, periodization and occupancy bounds directly from the sampled squared-tent window and the finite trace identity. No prior asymptotic row or direct external input is needed. The plateau assumption enters only the two-sign corollary.
+
+## BGS-TRACE-2120
+
+For each Heisenberg clock m comparable to N at the literal coupling, the complete compatible scalar trace energy averaged with the product of two Fejér kernels of order q=floor(λ^(m/2)/(100 N^K)), K=1+10^(−62), is 1+O(N^(−ε₀)), ε₀=10^(−65), uniformly in the center. All sharp axis-parallel rectangles with both qh_i→∞ have conditional energy tending uniformly to 1. This controls the scalar and fixed marked entries, not the full matrix operator norm, the single zero-character trace, the unmarked plateau, or Sine₂. Exact all-character extraction and balanced-grid annihilation from TRACE1254–1255, the bare-first unweighted Taylor order budget of TRACE2107 and the polynomially conditioned signed cone compression of TRACE2114. The TRACE2116 scalar moment entropy discussion is a limitation and not a proof premise.
+
+Each original proof and two mathematically independent reviews are bound by SHA-256. The maintained no-argument author and independent numerical programs include finite adversarial or negative cases and were run from isolated directories. Both finite Lean modules compile with the pinned kernel and no warnings. These checks complement the mathematical arguments but do not formalize their analytical limits. Both complete proofs appear in the single canonical monograph. No new external identity is asserted. The exact local full-manuscript build, preservation checks and hosted CI are distinct subsequent gates.

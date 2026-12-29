@@ -1,5 +1,21 @@
 # Theorem families and their limits
 
+The integral flux of two actual native winding holonomies rules out approximating them jointly by arbitrary nontrivial tensor factorizations; its amplified form bounds the number of unavoidable singular discrepancies. For the literal W6 residual, a positive analytic observation with uniform finite-window coverage permits complete signed deletion of the low-hit long-singleton refinement on either shore. This controls the full marked signed subtotal, not a sharp individual orbit class, its complementary interference, or the unmarked value. A separate geometric argument extracts a globally defined near-parallel bundle section on supermacroscopic real leaf segments from a broad near-extremal input, without claiming a full balanced gap. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
+On actual compatible codes of almost full exponential entropy, factored per-coordinate phases have arbitrary inverse-power signed two-positive return suppression, whereas arbitrary joint phases have a separate fixed inverse-power operator bound furnished by two-sided purity. Neither estimate evaluates the single all-zero return. A distinct nonnative comparison shows these families of tests alone cannot rule out high-rank balanced invariants. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
+All odd quantum dimensions and an open, data-dependent ball of perturbations of each fixed positive-expanding theta-compatible hyperbolic cat admit near-critical complete first-moment holonomy designs. The zero-potential benchmark is included. This is a generalization of the holonomy method, not an unmarked spectral limit. In the literal nonzero physical model a uniform two-positive-leg projective gap and polynomial-rank balanced small-set expansion are separate consequences, not a full balanced two-design. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
+Actual chronological holonomies form injective compatible codes of nearly full exponential entropy with accurate first-moment designs even after a later suffix is fixed. Separately, sharp and tapered actual winding observables obey local growing-order relative moment and tilted-tail bounds. The sharp law also holds with calibrated second energy on a true compatible code of nearly full exponential entropy. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
+Uniform ordinary winding boxes of the actual physical holonomies give a bounded-test covariance estimate and a full traceless Hilbert–Schmidt channel gap. A reusable logarithmic library of true loops yields independent products reconstructing the full signed canonical sum by a shared-pulse echo without evaluating it. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
+The native spectral-gap statistic has an unavoidable two-sign contribution on a hypothetical plateau and a stable short-clock majorant obstruction. Separately, the full compatible trace energy is asymptotically uniform on near-critical localized twist rectangles. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
+Three results give genuine high-moment savings and tilted tails across all compatible boundary characters, and quantitative actual Heisenberg-clock mixing for a growing low-digit physical quantum channel. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
+Six results concern the original unmarked quantum operator: the liftable gap transfer, canonical two-hole resummation, full-winding stationary diagonal, positive and unbiased Weyl measurements, and the two-shore extensive-singleton residual. The complete stationary orbit interference and the literal signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
 Five results concern the original unmarked fixed operator: the full hard-clean pair-gap spectrum, globally compensated nonstationary defect patterns and a periodic-root action representation, the polynomial force floor, complete nonlinear-calendar fibres, and the zero-force raw record. The stationary distinct-root interaction and the remaining high-complexity signed contribution are not evaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
 
 Eight reviewed rows preserve actual finite native color comparisons, sector-specific signed physical records, structural comparison examples and explicitly marked analytic fields. The finite n=33 native separation, selected signed totals and common-gauge fields do not evaluate the original unmarked asymptotic. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
@@ -1263,7 +1279,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2046 registered claims: 1975 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2145 registered claims: 2074 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1430,7 +1446,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1936 claims)
+### TRACE family (2035 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3370,5 +3386,104 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2107` | **PROVED** | A polynomial force floor for the unmarked native pin, strengthened through nine physical height levels |
 | `BGS-TRACE-2108` | **PROVED** | Adaptive polynomial force calendars with logarithmically many misses on complete native force fibres |
 | `BGS-TRACE-2109` | **PROVED** | The zero-force native record reduces to the diagonal, with at most one unresolved offset per exact force |
+| `BGS-TRACE-2110` | **PROVED** | The full liftable force transfer retains the physical pair-gap spectrum in four deck sectors |
+| `BGS-TRACE-2111` | **PROVED** | An exact two-hole secant resummation for the complete canonical observable |
+| `BGS-TRACE-2112` | **PROVED** | The all-winding stationary-root representation and its cyclic diagonal |
+| `BGS-TRACE-2113` | **PROVED** | Positive Weyl readouts of the full pin, critical bias and the spectral diagonal |
+| `BGS-TRACE-2114` | **PROVED** | Unbiased subcritical Weyl readout and a polynomially conditioned conic endpoint |
+| `BGS-TRACE-2115` | **PROVED** | Extensive long singly-unmatched time on both shores of the literal W6 residual |
+| `BGS-TRACE-2116` | **PROVED** | Power savings for the full compatible fourth and higher scalar moments at every Heisenberg clock |
+| `BGS-TRACE-2117` | **PROVED** | A growing-order scalar moment ratio and tilted extreme tails for complete compatible returns |
+| `BGS-TRACE-2118` | **PROVED** | Complete physical digit-channel mixing, all-coset Weyl energy and a polynomial HS register |
+| `BGS-TRACE-2119` | **PROVED** | Signed variation of the native eigenphase statistic and the cost of stable short-clock majorization |
+| `BGS-TRACE-2120` | **PROVED** | The true compatible scalar energy is equidistributed on near-critical balanced Bloch rectangles |
+| `BGS-TRACE-2121` | **PROVED** | Deterministic bounded-matrix depolarization in near-critical ordinary winding boxes of the native holonomies |
+| `BGS-TRACE-2122` | **PROVED** | Hilbert–Schmidt mixing and a logarithmic library of true near-critical winding loops |
+| `BGS-TRACE-2123` | **PROVED** | Chronological physical winding codes and first-moment design conditional on the suffix |
+| `BGS-TRACE-2124` | **PROVED** | Sharp and tapered growing scalar moments of actual windings and compatible returns |
+| `BGS-TRACE-2125` | **PROVED** | Near-critical first-moment holonomy designs for an open class of small band-limited hyperbolic torus perturbations |
+| `BGS-TRACE-2126` | **PROVED** | Phase-uniform two-positive holonomy contraction and polynomial-rank balanced expansion at the literal coupling |
+| `BGS-TRACE-2127` | **PROVED** | Signed two-positive return dephasing on actual compatible winding codes at one or two clocks |
+| `BGS-TRACE-2128` | **PROVED** | High-rank balanced invariants in nonnative product-Haar and ordinary-Weyl countermodels |
+| `BGS-TRACE-2129` | **PROVED** | Native two-anchor Bott obstruction to arbitrary tensor factors and amplified singular-rank escape |
+| `BGS-TRACE-2130` | **PROVED** | Analytically marked complete signed deletion of low-hit long singleton shores in the literal W6 germ |
+| `BGS-TRACE-2131` | **PROVED** | Global long-leaf almost-parallel sections from a near-extremal native broad holonomy comparison |
+| `BGS-TRACE-2132` | **PROVED** | Quantitative escape of the native winding ensemble from all proper closed projective subgroups |
+| `BGS-TRACE-2133` | **PROVED** | Exponential cancellation of a fixed hard locally maximal shore in the literal signed W6 sum |
+| `BGS-TRACE-2134` | **PROVED** | Buffered mutual-encounter localization of the complete literal signed W6 pair sum |
+| `BGS-TRACE-2135` | **PROVED** | Inverse-polylogarithmic entropy production for arbitrary ragged projective routing |
+| `BGS-TRACE-2136` | **PROVED** | Arbitrary soft POVMs: dimension-free repair and linear collision-risk transfer |
+| `BGS-TRACE-2137` | **PROVED** | Every-logarithmic-arc positive recurrence and bounded physical Palm disintegration |
+| `BGS-TRACE-2138` | **PROVED** | Nonnative quantitative proper-group escape with Heisenberg-lived complementary balanced modes |
+| `BGS-TRACE-2139` | **PROVED** | Hard geometric and positive empirical occupation colors in complete literal W6 imbalance histograms |
+| `BGS-TRACE-2140` | **PROVED** | Scale-free size-biased outcome-volume dispersion and giant-tail crossover |
+| `BGS-TRACE-2141` | **PROVED** | Moderate absorption and full Plancherel escape of correlated actual W6 itineraries, including distinct geometric pairs |
+| `BGS-TRACE-2142` | **PROVED** | Exact absorption or transparent rank-N packet dichotomy for arbitrary compact finite-alphabet subshifts |
+| `BGS-TRACE-2143` | **PROVED** | Complete literal W6 ordered logarithmic-block defect calendars |
+| `BGS-TRACE-2144` | **PROVED** | All-shore sparse geometric networks and exact charge-resolved double forests |
+| `BGS-TRACE-2145` | **PROVED** | Nonseparable two-body actual W6 slab FUP and exact Bell obstruction |
+| `BGS-TRACE-2146` | **PROVED** | Recovered actual long-leaf Floquet covariant spectral windows and quantitative contractible curvature |
+| `BGS-TRACE-2147` | **PROVED** | Non-Radon curvature, intrinsic Brownian log-resolution law and stable local Casimir energy |
+| `BGS-TRACE-2148` | **PROVED** | Actual polylogarithmic one-adjoint future transfer mixing and effective curvature fluctuation mass |
+| `BGS-TRACE-2149` | **PROVED** | All fixed and slowly growing shore W6 common-slab reachable flags and exclusion |
+| `BGS-TRACE-2150` | **PROVED** | Recovered actual high-rank structural charge blocks and true logarithmic-clock transport |
+| `BGS-TRACE-2151` | **PROVED** | Actual entangled charge one-leg readout and arbitrary fixed-detector postmeasurement uncertainty |
+| `BGS-TRACE-2152` | **PROVED** | Extensive all-copy entropy for arbitrarily correlated true winding and soft local ensembles |
+| `BGS-TRACE-2153` | **PROVED** | Independent winding decoding strong converse and actual Heisenberg compatible-code readout |
+| `BGS-TRACE-2154` | **PROVED** | Uniform actual charge filaments, true zero-twist spectral windows and permutation-sector spectator transfer |
+| `BGS-TRACE-2155` | **PROVED** | Actual coherent charge Schmidt budget, flat Fourier masks and all-superposition pieces |
+| `BGS-TRACE-2156` | **PROVED** | Exact homoclinic activation threshold for absolute W6 synchronization |
+| `BGS-TRACE-2157` | **PROVED** | Explicit compatible-return Sine2 at a very late quantitative stabilizer-rounding clock |
+| `BGS-TRACE-2158` | **PROVED** | Chronological block-switching actual joint slab absorption and exact geometric coincidences |
+| `BGS-TRACE-2159` | **PROVED** | Actual growing all-order geometric permutation matching and unconditional negative unmatched saturation |
+| `BGS-TRACE-2160` | **PROVED** | Actual signed all-multiplicity orbit strata have a universal Laguerre normal form and density-one both-sign entropy law |
+| `BGS-TRACE-2161` | **PROVED** | Actual fixed synchronization network activation barrier equals weighted min-cut times homoclinic energy |
+| `BGS-TRACE-2162` | **PROVED** | Actual critical homoclinic gas: finite gapped ground shapes and centered marked Poisson limit |
+| `BGS-TRACE-2163` | **PROVED** | Actual ultra-rare relative homoclinic gas and whole permutation Hellinger decoding with pooled critical Poisson |
+| `BGS-TRACE-2164` | **PROVED** | Explicit compatible-return rectangle Sine2 and whole winding tuple double-exponential clock |
+| `BGS-TRACE-2165` | **PROVED** | All harmonic physical winding refinement and chronological transfer; true whole-spectrum CUE coupling |
+| `BGS-TRACE-2166` | **PROVED** | Actual adaptive zero-twist classical charge histories and fixed-instrument spectral-window KS entropy rate |
+| `BGS-TRACE-2167` | **PROVED** | True zero-twist signed matrix-marked words and shrinking Floquet crossed-product trace factorization |
+| `BGS-TRACE-2168` | **PROVED** | True all-order signed Laguerre matching symbol, turning cone and diffusive central profiles |
+| `BGS-TRACE-2169` | **PROVED** | True multiclock signed Laguerre coefficient and complete sign-tagged variation product law |
+| `BGS-TRACE-2170` | **PROVED** | General hyperbolic toral cold excursion pressure and transverse response |
+| `BGS-TRACE-2171` | **PROVED** | One shared compatible twist and independent complete projective CUE tower, inherited power laws and extreme multiplet shapes |
+| `BGS-TRACE-2172` | **PROVED** | Actual zero-twist arbitrarily-late charge occupancy and non-resetting hidden-clock conditional entropy |
+| `BGS-TRACE-2173` | **PROVED** | Exact actual zero-twist charge wandering codes and spectral-band time-frequency tensor towers |
+| `BGS-TRACE-2174` | **PROVED** | Exact native signed Airy turning edge, full multiplicity phase diagram and opposite sign fluctuations |
+| `BGS-TRACE-2175` | **PROVED** | Arbitrary-clock cone-relative native signed variation and collective high-order cancellation in short physical clock blocks |
+| `BGS-TRACE-2176` | **PROVED** | True signed thermal displacement freezing and exact decoded matching against arbitrary displacement tests |
+| `BGS-TRACE-2177` | **PROVED** | One actual twist ordinary joint Haar spectrum with locked determinants and absolute-origin microscopic statistics |
+| `BGS-TRACE-2178` | **PROVED** | All-odd true complete arithmetic-radical deletion preserves signed multiplicity variation and rare turning signs |
+| `BGS-TRACE-2179` | **PROVED** | Full signed W6 interference: sharp classical memory threshold and macroscopic negative index |
+| `BGS-TRACE-2180` | **PROVED** | Two actual discrete observers at every odd alphabet K≥9: uniform surface pair and spectator gap |
+| `BGS-TRACE-2181` | **PROVED** | Almost-logarithmic generator-row angular histograms and exact wandering at Heisenberg-size or later stride |
+| `BGS-TRACE-2182` | **PROVED** | Sharp quenched resolution of one deterministic spectrum and trace-length cost of beating it |
+| `BGS-TRACE-2183` | **PROVED** | Two-sided arbitrary-clock cancellation action with moving physical threshold |
+| `BGS-TRACE-2184` | **PROVED** | Polynomial-clock joint spectral torus equidistribution and exact simultaneous wandering |
+| `BGS-TRACE-2185` | **PROVED** | Sharp itinerary resolution for the true once-counted hard-matched W6 sector |
+| `BGS-TRACE-2186` | **PROVED** | One ordinal orbit coloring gives exponentially sparse negative interference at every subexponential order |
+| `BGS-TRACE-2187` | **PROVED** | Two-observer self-copy rigidity for the actual semiclassical density and surface area limit |
+| `BGS-TRACE-2188` | **PROVED** | All-beta fused-charge screening: uniform many-point density, sharp overcrowding, flat Jacobi conditioning and empty halo |
+| `BGS-TRACE-2189` | **PROVED** | Folded spectral discrepancy, near-maximal global stride registers and exact deterministic subcapacity |
+| `BGS-TRACE-2190` | **PROVED** | Coherent generator-coordinate packets at physical Heisenberg stride: protected bin readout and exact wandering |
+| `BGS-TRACE-2191` | **PROVED** | Actual three adjacent probes have a uniform first-order quantum-expander gap with the scalar line separated |
+| `BGS-TRACE-2192` | **PROVED** | Whole-band true multi-clock signed variation, weighted cross-share cost and explicit exponential-order field budget |
+| `BGS-TRACE-2193` | **PROVED** | Polynomial-clock native diagonal transport admits a simultaneous two-sided operator bulk for bounded scalar and noncommuting clock weights |
+| `BGS-TRACE-2194` | **PROVED** | Simultaneous coherent native generator packets and exact multi-time isometries at jointly polynomial clocks |
+| `BGS-TRACE-2195` | **PROVED** | The full physical squared-W6 rooted path has a cyclic Brownian orbit law and an exact invariant self-interference projection |
+| `BGS-TRACE-2196` | **PROVED** | Partial native Brownian memory has a sharp compression norm, exact interval-chaos bands and a unique maximizing first-chaos line |
+| `BGS-TRACE-2197` | **PROVED** | All-beta fused-charge screening is relatively uniform up to the sharp mesoscopic square-root boundary |
+| `BGS-TRACE-2198` | **PROVED** | Algebraic port-parameter dimension obstructs native local Sine approximation independently of traversal length |
+| `BGS-TRACE-2199` | **PROVED** | The two original observers alone classify continuous off-diagonal pair measures and expand every fixed quantum order above a square-root alphabet |
+| `BGS-TRACE-2200` | **PROVED** | Local physical trace pressure forces full-band unfiltered signed cancellation with an explicit cubic high-clock edge |
+| `BGS-TRACE-2201` | **PROVED** | An adjacent native Poisson probe embeds symmetric pairs and upgrades the quantum gap to every fixed degree at a fixed alphabet |
+| `BGS-TRACE-2202` | **PROVED** | No nonterminal Weyl mark can be erased from the actual native matrix word at any clock |
+| `BGS-TRACE-2203` | **PROVED** | Exact closure fibres, true-root calendar capacity and the positive cost of extracting native W6 pulse statistics |
+| `BGS-TRACE-2204` | **PROVED** | One native revival trace intensity detects sparse marked defects and their admissible closed positive mixtures |
+| `BGS-TRACE-2205` | **PROVED** | The clean chronological observer pair expands every fixed order at every polynomial alphabet, with sparse stretched-log echo bounds |
+| `BGS-TRACE-2206` | **PROVED** | The exact minimal fixed port for independent local displacement of k distinct eigenangles has rank ceil(sqrt(k)) |
+| `BGS-TRACE-2207` | **PROVED** | Unrestricted native hard-matching Bessel saddle, Renyi birthday and conditioned occupancies; global unfiltered negative saturation through every clock |
+| `BGS-TRACE-2208` | **PROVED** | The unchanged native Heisenberg-stride propagator has an asymptotically full exact time register |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

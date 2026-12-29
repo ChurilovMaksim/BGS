@@ -1,0 +1,115 @@
+{
+  "claim": "BGS-TRACE-2131",
+  "result": "PASS",
+  "reviewer": "handoff_independent_integration",
+  "scope": "For any fixed balanced tensor action, an actual near-extremal comparison on the square of integer windings yields a common continuous whole-bundle section almost parallel in mean square on both real leaves up to supermacroscopic lengths. The rank-projection and projective-input versions give measurable roundings independent of dimension and rank. These are implications of a near-extremal input, not a classification of sections, a bound on all balanced high-rank modes, or a canonical BGS value.",
+  "math_proofs": [
+    {
+      "path": "mathematics/fixed-map/native_broad_holonomy_long_leaf_parallel_sections.md",
+      "sha256": "b1ea4272eff96bedb6b7e6035d00d87cf4cfafe5c2836b99eb1c2d0343f027db"
+    }
+  ],
+  "replays": [
+    {
+      "source": "computations/verification/verify_native_broad_long_leaf_sections_portable_release.py",
+      "sha256": "abffb838f8c3943a6e68434283631a5d627dfa3dcbf79e1dc4f5f2dc37f4f881",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\n  \"crossing\": {\n    \"crossings\": 2600,\n    \"nonmatching_central_phases\": 2568,\n    \"seam_crossings\": 6\n  },\n  \"discrepancy\": {\n    \"blocks\": 856,\n    \"integer_points\": 2036174,\n    \"max_absolute_discrepancy\": 2.9140625,\n    \"max_convergent_error\": 2.708984375\n  },\n  \"occupation\": {\n    \"direct_intersections\": 96,\n    \"max_endpoint_identity_error\": 7e-52,\n    \"max_scaled_occupation_error\": 1.1667817984695181\n  },\n  \"relative\": {\n    \"G_mixed_upper_bound\": 100.0,\n    \"append_mixed_upper_bound\": 100.0,\n    \"native_relative_steps\": 320,\n    \"recursion_error_upper_bound\": 2e-10\n  },\n  \"scope\": \"exact arbitrary-shift bounded-type counts, Q(sqrt2) crossings/deck/area, direct line occupancy and endpoint controls, literal-kick finite stress mixed base/relative chronology, conditional variance and all-rank projection rounding; not full balanced gap or pin\",\n  \"source_sha256\": \"b1ea4272eff96bedb6b7e6035d00d87cf4cfafe5c2836b99eb1c2d0343f027db\",\n  \"status\": \"PASS\",\n  \"variance\": {\n    \"nonprojection_controls\": 55,\n    \"rounding_excess_upper_bound\": 1e-10,\n    \"variance_and_rounding_cases\": 75,\n    \"variance_error_upper_bound\": 1e-11\n  }\n}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "9ee9c0fd4477248fc7c2dc52bd642cd96efdf4fc7734eccda125eb18e6fb0991",
+          "output_bytes": 1146
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_independent_long_leaf_section.py",
+      "sha256": "e58d8fcaee91b32e199951e8876b5ceb6c1bc723895a9ffb60e839e8c0b1025c",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\"counts\": {\"actual_signed_leaf_mixed_cost_growing_t_no_dimension_factor\": 108, \"balanced_representation_removes_nontrivial_interchart_multiplier\": 375, \"bounded_type_real_interval_conditional_box_occupancy\": 480, \"collinear_signed_leaf_composition_exact_zero_symplectic_area\": 375, \"conditional_independent_true_cross_variance_not_unconditional_label_independence\": 50, \"genuine_rank_rounding_dimension_free_on_physical_HS_sphere\": 50, \"kernel_lift_and_parameter_translated_even_through_torus_seams\": 480, \"physical_fractional_Weyl_cocycle_includes_both_seam_sides\": 375, \"true_relative_chronology_right_append_with_native_inverse_order\": 216, \"unique_homoclinic_index_and_transverse_phase_box_areas\": 1800, \"wrong_left_append_fails_actual_noncommuting_pair\": 24}, \"proof\": \"b1ea4272eff96bedb6b7e6035d00d87cf4cfafe5c2836b99eb1c2d0343f027db\", \"scope\": \"All-lift geometry, exact interval lengths conditioned at centers, signed true finite kicked/declared stress chronology and mixed base estimate, rank-free rounding. No claimed numerical asymptotic or full spectral gap.\"}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "bb637c56e2813df29f8b80aa61625079a1b977efbcaed19447ec8d307380f440",
+          "output_bytes": 1073
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "formalization/Bgs/NativeBroadLongLeafSectionFinite.lean",
+      "sha256": "8a9f68f005addf72370f90daa95f1026182e0b6e81ea410b1e385b8fe518b2b5",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "kernel": "PASS",
+      "scope": "Finite declarations only, not the underlying asymptotic or analytical argument.",
+      "olean_bytes": 182192,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

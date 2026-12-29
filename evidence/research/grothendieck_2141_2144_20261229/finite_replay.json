@@ -1,0 +1,384 @@
+{
+  "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "scope": "Independent fresh canonical-source invocations in separate empty directories. These are finite constituent checks, not proofs of asymptotic statements.",
+  "runs": [
+    {
+      "claim": "2141",
+      "source": "computations/verification/verify_native_moderate_plancherel.py",
+      "sha256": "bcb11fa7dffd28e7c445daf75661e9093d00c869ee12c1033b48176109308bdd",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"buffered_graph\": [165, 27, 11, 127], \"chronological\": [1323, 49], \"cyclotomic\": [822, 9], \"scope\": \"finite frame, coefficient, reroot and positive-clipping identities; no numerical proof of FUP or BGS\", \"status\": \"PASS\", \"toral_parseval\": [108, [[6, 4, 36, 16], [8, 4, 64, 16], [10, 6, 100, 64]]]}\n"
+    },
+    {
+      "claim": "2141",
+      "source": "computations/verification/verify_native_moderate_plancherel.py",
+      "sha256": "bcb11fa7dffd28e7c445daf75661e9093d00c869ee12c1033b48176109308bdd",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_moderate_plancherel.py\", line 9, in <module>\n    raise RuntimeError(\"Run ordinary Python without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run ordinary Python without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2141",
+      "source": "computations/verification/verify_native_moderate_plancherel.py",
+      "sha256": "bcb11fa7dffd28e7c445daf75661e9093d00c869ee12c1033b48176109308bdd",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_moderate_plancherel.py\", line 9, in <module>\n    raise RuntimeError(\"Run ordinary Python without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run ordinary Python without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2141",
+      "source": "computations/verification/verify_native_moderate_plancherel.py",
+      "sha256": "bcb11fa7dffd28e7c445daf75661e9093d00c869ee12c1033b48176109308bdd",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_moderate_plancherel.py\", line 9, in <module>\n    raise RuntimeError(\"Run ordinary Python without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run ordinary Python without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2141",
+      "source": "computations/verification/verify_moderate_transparent_independent.py",
+      "sha256": "136ea140db10c75bf4a50b7a33a8d2d990df1f6c860460e492eaa3eac6b6b8a6",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\n  \"all_past_inverse_ordered_return\": 104,\n  \"backwards_stable_graph_shear\": 104,\n  \"exact_complete_Parseval\": 8,\n  \"exact_fixed_graph_contraction\": 1,\n  \"exact_future_graph_radius\": 1,\n  \"shifted_pair_each_Fourier_row\": 350,\n  \"unannounced_pair_distinct_all_rows\": 350,\n  \"unrephased_constant_row_negative\": 25,\n  \"wrong_inverse_order_negative\": 1\n}\n"
+    },
+    {
+      "claim": "2141",
+      "source": "computations/verification/verify_moderate_transparent_independent.py",
+      "sha256": "136ea140db10c75bf4a50b7a33a8d2d990df1f6c860460e492eaa3eac6b6b8a6",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_moderate_transparent_independent.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError(\"fail closed\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: fail closed\n"
+    },
+    {
+      "claim": "2141",
+      "source": "computations/verification/verify_moderate_transparent_independent.py",
+      "sha256": "136ea140db10c75bf4a50b7a33a8d2d990df1f6c860460e492eaa3eac6b6b8a6",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_moderate_transparent_independent.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError(\"fail closed\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: fail closed\n"
+    },
+    {
+      "claim": "2141",
+      "source": "computations/verification/verify_moderate_transparent_independent.py",
+      "sha256": "136ea140db10c75bf4a50b7a33a8d2d990df1f6c860460e492eaa3eac6b6b8a6",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_moderate_transparent_independent.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError(\"fail closed\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: fail closed\n"
+    },
+    {
+      "claim": "2141",
+      "source": "computations/verification/verify_distinct_itinerary_escape.py",
+      "sha256": "7d7b4aa4d623e1f102e69b9266de394c2d92a6043c4a3f8cc928e4521665c2e6",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"complex_sparse_graph_cases\": 108, \"exact_cyclic_union_cases\": 72, \"exact_mismatch_cases\": 8424, \"negative_controls\": 1, \"proper_repeat_cases\": 40, \"scope\": \"finite arithmetic only\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "claim": "2141",
+      "source": "computations/verification/verify_distinct_itinerary_escape.py",
+      "sha256": "7d7b4aa4d623e1f102e69b9266de394c2d92a6043c4a3f8cc928e4521665c2e6",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_distinct_itinerary_escape.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('optimized Python prohibited')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "claim": "2141",
+      "source": "computations/verification/verify_distinct_itinerary_escape.py",
+      "sha256": "7d7b4aa4d623e1f102e69b9266de394c2d92a6043c4a3f8cc928e4521665c2e6",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_distinct_itinerary_escape.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('optimized Python prohibited')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "claim": "2141",
+      "source": "computations/verification/verify_distinct_itinerary_escape.py",
+      "sha256": "7d7b4aa4d623e1f102e69b9266de394c2d92a6043c4a3f8cc928e4521665c2e6",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_distinct_itinerary_escape.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('optimized Python prohibited')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "claim": "2141",
+      "source": "formalization/Bgs/NativeModerateItineraryFinite.lean",
+      "sha256": "22187c837742119a3b4b975a2d0f3cc536826a005b8cb7412ce33634a093049e",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": "'Bgs.NativeModerateItinerary.shifted_binary_parseval' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeModerateItinerary.binary_loss' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeModerateItinerary.three_letter_variance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeModerateItinerary.two_cell_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeModerateItinerary.exterior_remainder' does not depend on any axioms\n'Bgs.NativeModerateItinerary.forced_agreement' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeModerateItinerary.forced_disagreement' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeModerateItinerary.unshifted_constant_row' depends on axioms: [propext]\n'Bgs.NativeModerateItinerary.graph_rectangular_cost' does not depend on any axioms\n"
+    },
+    {
+      "claim": "2141",
+      "source": "formalization/Bgs/NativeSparseItineraryDistinctFinite.lean",
+      "sha256": "b39f543367ad03d8143b02412a8172dcba471db10bbab1d32088d569478475f2",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": ""
+    },
+    {
+      "claim": "2142",
+      "source": "computations/verification/verify_native_subshift_transparent_split.py",
+      "sha256": "e45b185ad1bdc04f4e9419e0349165aa96a2bfa5c083c887d55d2ce0bdd390a0",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\n  \"source_sha256\": \"fb1e1efd0c7f6b9e4548ed592e82ceade76c5cc7e72e981eefd198f0b5e0f138\",\n  \"packet_finite_exact\": {\n    \"periods\": 12,\n    \"graph_and_shear_checks\": 405,\n    \"connected_majorants_and_tail_identities\": 1134,\n    \"relative_return_ceiling\": \"3474521025841/1786794187500000\",\n    \"wrong_side_witnesses\": 76,\n    \"wrong_inverse_order_witnesses\": 485\n  },\n  \"schedules_and_fourier\": {\n    \"legal_cyclic_schedules\": 16335,\n    \"forward_and_adjoint_eligible_date_checks\": 356628,\n    \"packing_checks\": 65340,\n    \"all_pair_shifted_row_checks\": 618332\n  },\n  \"native_physical\": {\n    \"odd_physical_levels\": 5,\n    \"physical_chronological_checks\": 60,\n    \"noncommuting_genuine_witnesses\": 55,\n    \"smallest_nonbare_kick\": \"1.5717428e-80\",\n    \"worst_Gram_error\": \"4.1581639e-112\",\n    \"decimal_precision\": 111\n  },\n  \"boundary\": \"Manufactured rational transfer not a computation of the true infinite corrected packet; physical probes use the literal fixed kick and actual odd-N Weyl signs.\",\n  \"status\": \"PASS\"\n}\n"
+    },
+    {
+      "claim": "2142",
+      "source": "computations/verification/verify_native_subshift_transparent_split.py",
+      "sha256": "e45b185ad1bdc04f4e9419e0349165aa96a2bfa5c083c887d55d2ce0bdd390a0",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_subshift_transparent_split.py\", line 7, in <module>\n    raise RuntimeError(\"Run ordinary Python without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run ordinary Python without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2142",
+      "source": "computations/verification/verify_native_subshift_transparent_split.py",
+      "sha256": "e45b185ad1bdc04f4e9419e0349165aa96a2bfa5c083c887d55d2ce0bdd390a0",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_subshift_transparent_split.py\", line 7, in <module>\n    raise RuntimeError(\"Run ordinary Python without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run ordinary Python without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2142",
+      "source": "computations/verification/verify_native_subshift_transparent_split.py",
+      "sha256": "e45b185ad1bdc04f4e9419e0349165aa96a2bfa5c083c887d55d2ce0bdd390a0",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_subshift_transparent_split.py\", line 7, in <module>\n    raise RuntimeError(\"Run ordinary Python without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run ordinary Python without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2142",
+      "source": "computations/verification/verify_subshift_split_independent.py",
+      "sha256": "346735c46b3836227ddde6f35c0662f5c9b5bc725965926f94775c43209eb4c9",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"dft_residues\": 111894, \"graphs\": 530, \"noncommuting_clear_splits_unfolding_wrong_order_witnesses\": [160, 320, 80], \"proof_sha256\": \"fb1e1efd0c7f6b9e4548ed592e82ceade76c5cc7e72e981eefd198f0b5e0f138\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "claim": "2142",
+      "source": "computations/verification/verify_subshift_split_independent.py",
+      "sha256": "346735c46b3836227ddde6f35c0662f5c9b5bc725965926f94775c43209eb4c9",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2142",
+      "source": "computations/verification/verify_subshift_split_independent.py",
+      "sha256": "346735c46b3836227ddde6f35c0662f5c9b5bc725965926f94775c43209eb4c9",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2142",
+      "source": "computations/verification/verify_subshift_split_independent.py",
+      "sha256": "346735c46b3836227ddde6f35c0662f5c9b5bc725965926f94775c43209eb4c9",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2142",
+      "source": "formalization/Bgs/NativeSubshiftTransparentSplitFinite.lean",
+      "sha256": "7ba2cc6d5937aa35d9a25f9ef9ef67d1057b00db0d07000ef09f0be90895e0ed",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": "'Bgs.NativeSubshiftTransparentSplit.run_intertwines' does not depend on any axioms\n'Bgs.NativeSubshiftTransparentSplit.hits_append' depends on axioms: [propext]\n'Bgs.NativeSubshiftTransparentSplit.syndetic_count_aligned' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeSubshiftTransparentSplit.syndetic_count_remainder' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeSubshiftTransparentSplit.center_shear' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSubshiftTransparentSplit.stable_shear' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSubshiftTransparentSplit.graph_transform_margins' does not depend on any axioms\n'Bgs.NativeSubshiftTransparentSplit.row_column_mod' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeSubshiftTransparentSplit.distinct_rephased_columns' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeSubshiftTransparentSplit.powered_gain' depends on axioms: [propext]\n"
+    },
+    {
+      "claim": "2143",
+      "source": "computations/verification/verify_w6_ordered_defect_calendar.py",
+      "sha256": "16310c7bdbd1c5c48b87bc094aa6badfbdce4b50f2d541c8658323544a681fd1",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"double_cover_colourings_intervals_four_used\": [55301, 848208, 51980], \"exact_entropy_cases\": 2864, \"native_guiding_calendar_resolution\": [{\"N\": 41, \"complete_patterns\": 16, \"finite_native_norm_error\": 1e-14, \"tau\": 1e-80}, {\"N\": 41, \"complete_patterns\": 16, \"finite_native_norm_error\": 1e-14, \"tau\": 0.001}, {\"N\": 61, \"complete_patterns\": 16, \"finite_native_norm_error\": 1e-14, \"tau\": 1e-80}, {\"N\": 61, \"complete_patterns\": 16, \"finite_native_norm_error\": 1e-14, \"tau\": 0.001}], \"noncommuting_patterns_supersets_order_controls\": [762, 9837, 756], \"ordered_histogram_coeffs_margins_responses_defective_common\": [23747, 7346, 80, 22568, 16], \"proof_sha256\": \"19fff8ff7aae73355397312b1e93d5564fdbd7364999a06afeb07a1b75c6fcab\", \"repeat_holder_jensen_ordered_moments\": [496, 3280, 5, 1260, 60, 1416], \"scope\": \"finite kernels and literal guiding stress; not FUP or a value of the surviving interaction\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "claim": "2143",
+      "source": "computations/verification/verify_w6_ordered_defect_calendar.py",
+      "sha256": "16310c7bdbd1c5c48b87bc094aa6badfbdce4b50f2d541c8658323544a681fd1",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2143",
+      "source": "computations/verification/verify_w6_ordered_defect_calendar.py",
+      "sha256": "16310c7bdbd1c5c48b87bc094aa6badfbdce4b50f2d541c8658323544a681fd1",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2143",
+      "source": "computations/verification/verify_w6_ordered_defect_calendar.py",
+      "sha256": "16310c7bdbd1c5c48b87bc094aa6badfbdce4b50f2d541c8658323544a681fd1",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2143",
+      "source": "formalization/Bgs/NativeW6OrderedDefectCalendarFinite.lean",
+      "sha256": "768b5108eda6cb0c90545f0c5afd45a07c2c9e5da9fca44913d8e951d7cbe55d",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": "'Bgs.NativeW6OrderedDefectCalendarFinite.actAdd' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeW6OrderedDefectCalendarFinite.complementaryAct' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeW6OrderedDefectCalendarFinite.chronologicalAdd' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeW6OrderedDefectCalendarFinite.fullNoncommutingResolution' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeW6OrderedDefectCalendarFinite.momentAppend' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeW6OrderedDefectCalendarFinite.momentMap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeW6OrderedDefectCalendarFinite.exactOrderedMoment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeW6OrderedDefectCalendarFinite.exactPatternCount' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeW6OrderedDefectCalendarFinite.bernoulliFourthRemainder' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeW6OrderedDefectCalendarFinite.bernoulliFourthCover' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeW6OrderedDefectCalendarFinite.doubleCoverFibres' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeW6OrderedDefectCalendarFinite.greedyTwoColours' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeW6OrderedDefectCalendarFinite.goodDurationCharge' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "claim": "2144",
+      "source": "computations/verification/verify_all_order_sparse_forest.py",
+      "sha256": "84d922b937b2d1d7a29a878cc158bc9eb92d24c6f13bee31edf7a107ba304ba1",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"cyclic_graph_cases\": 120, \"graph_cases\": 204, \"mobius_cases\": 284, \"root_equality_array_cases\": 592, \"sharp_cases\": 18, \"status\": \"PASS\"}\n"
+    },
+    {
+      "claim": "2144",
+      "source": "computations/verification/verify_all_order_sparse_forest.py",
+      "sha256": "84d922b937b2d1d7a29a878cc158bc9eb92d24c6f13bee31edf7a107ba304ba1",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_all_order_sparse_forest.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('optimized Python prohibited')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "claim": "2144",
+      "source": "computations/verification/verify_all_order_sparse_forest.py",
+      "sha256": "84d922b937b2d1d7a29a878cc158bc9eb92d24c6f13bee31edf7a107ba304ba1",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_all_order_sparse_forest.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('optimized Python prohibited')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "claim": "2144",
+      "source": "computations/verification/verify_all_order_sparse_forest.py",
+      "sha256": "84d922b937b2d1d7a29a878cc158bc9eb92d24c6f13bee31edf7a107ba304ba1",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_all_order_sparse_forest.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('optimized Python prohibited')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "claim": "2144",
+      "source": "computations/verification/verify_native_charge_double_forest.py",
+      "sha256": "5aa9212157bfa91abfc893b92e786728cd9c2135763334fc6bfa812061d7231d",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\n  \"source_sha256\": \"de5fcb93c27ff6f22f57ea1e190f99a4f3c7feb0c6aab968c75d1d5ab2a64d91\",\n  \"signed_finite\": {\n    \"cases\": 9,\n    \"coset_Fourier_energy_checks\": 837,\n    \"whole_cell_resolutions\": 27,\n    \"fully_signed_collapsed_terms\": 5909,\n    \"two_sparse_graph_bounds\": 48,\n    \"same_and_distinct_Mobius_checks\": 1524,\n    \"second_true_character_checks\": 336,\n    \"displacement_cells\": 336,\n    \"negative_controls\": 2\n  },\n  \"actual_geometric_labels\": {\n    \"fixed_group_sizes\": {\n      \"1\": 4,\n      \"2\": 32,\n      \"3\": 196,\n      \"4\": 1152\n    },\n    \"geometry_degree_tests\": 5536,\n    \"arithmetic_degree_tests\": 33216\n  },\n  \"duration_trials\": 2144,\n  \"boundary\": \"Gaussian amplitudes in joint signed tests are synthetic; toral conjugacy group, clock and N-torsion incidence tests use the actual native integer L.\",\n  \"status\": \"PASS\"\n}\n"
+    },
+    {
+      "claim": "2144",
+      "source": "computations/verification/verify_native_charge_double_forest.py",
+      "sha256": "5aa9212157bfa91abfc893b92e786728cd9c2135763334fc6bfa812061d7231d",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_charge_double_forest.py\", line 8, in <module>\n    raise RuntimeError(\"Run ordinary Python without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run ordinary Python without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2144",
+      "source": "computations/verification/verify_native_charge_double_forest.py",
+      "sha256": "5aa9212157bfa91abfc893b92e786728cd9c2135763334fc6bfa812061d7231d",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_charge_double_forest.py\", line 8, in <module>\n    raise RuntimeError(\"Run ordinary Python without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run ordinary Python without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2144",
+      "source": "computations/verification/verify_native_charge_double_forest.py",
+      "sha256": "5aa9212157bfa91abfc893b92e786728cd9c2135763334fc6bfa812061d7231d",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_charge_double_forest.py\", line 8, in <module>\n    raise RuntimeError(\"Run ordinary Python without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run ordinary Python without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2144",
+      "source": "computations/verification/verify_joint_charge_network_independent.py",
+      "sha256": "7fb219c428dee0a7c0d7864608e5481723449744a88c72f05f188842af481ecc",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"clock_load\": 19, \"proof_sha256\": \"de5fcb93c27ff6f22f57ea1e190f99a4f3c7feb0c6aab968c75d1d5ab2a64d91\", \"root_dependent_conditional_forests\": 24, \"status\": \"PASS\", \"two_poset_inversions\": 255, \"walsh_cells\": 350}\n"
+    },
+    {
+      "claim": "2144",
+      "source": "computations/verification/verify_joint_charge_network_independent.py",
+      "sha256": "7fb219c428dee0a7c0d7864608e5481723449744a88c72f05f188842af481ecc",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2144",
+      "source": "computations/verification/verify_joint_charge_network_independent.py",
+      "sha256": "7fb219c428dee0a7c0d7864608e5481723449744a88c72f05f188842af481ecc",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2144",
+      "source": "computations/verification/verify_joint_charge_network_independent.py",
+      "sha256": "7fb219c428dee0a7c0d7864608e5481723449744a88c72f05f188842af481ecc",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2144",
+      "source": "formalization/Bgs/NativeSparseForestAllOrderFinite.lean",
+      "sha256": "f79644d4b3549dd82cb6f95f9eb51c19101e85a6e2f56cf45b4f72eb93c51c53",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": ""
+    },
+    {
+      "claim": "2144",
+      "source": "formalization/Bgs/NativeChargeDoubleForestFinite.lean",
+      "sha256": "661dff9f41415ef6f6a1cfb13d73b3b9e2ed6f628c6f03ee5a32fecb25f6b42d",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": "'Bgs.NativeChargeDoubleForest.s_congr' depends on axioms: [propext]\n'Bgs.NativeChargeDoubleForest.s_add' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeChargeDoubleForest.s_scale' depends on axioms: [propext]\n'Bgs.NativeChargeDoubleForest.s_zero' depends on axioms: [propext]\n'Bgs.NativeChargeDoubleForest.s_swap' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeChargeDoubleForest.s_cross' depends on axioms: [propext]\n'Bgs.NativeChargeDoubleForest.finite_gram_parseval' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeChargeDoubleForest.double_charge_fubini' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeChargeDoubleForest.exact_triple_distinct' depends on axioms: [propext]\n'Bgs.NativeChargeDoubleForest.pointwise_two_partitions' does not depend on any axioms\n'Bgs.NativeChargeDoubleForest.negative_clock_one_fifth' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeChargeDoubleForest.positive_radical_descriptor' depends on axioms: [propext]\n"
+    }
+  ]
+}

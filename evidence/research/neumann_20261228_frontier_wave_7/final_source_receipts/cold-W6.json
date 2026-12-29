@@ -1,0 +1,704 @@
+{
+  "phase": "scoped",
+  "tree": "67549b85ed8cbd73d6b49734af53a29e598f6d47",
+  "manifest_sha256": "7a1a4916c6242b3c9a0bd84dc191378abe1de3f1d574c3e70b4ee176c5249d88",
+  "outcome": "PASS",
+  "checks": [
+    {
+      "path": "computations/verification/verify_all_winding_continuum_root_independent.py",
+      "sha256": "5d819b36de0ffa1cb873ad574a22cb700dd221b17d843c4c205fcb58971abce0",
+      "checked_sibling_module_sha256": {
+        "computations/verification/verify_stationary_defect_islands_independent.py": "4e785ee6a4b58bdd9b32293ced5d1ce64e0c0141812ac27cc1957b4e1b47731e"
+      },
+      "cases": [
+        {
+          "mode": "normal",
+          "exit": 0,
+          "status": "PASS",
+          "stdout_sha256": "7642950368f6f78ca8bf75a5618a2f09d0b54cb85ac0df38bb7ff35a83629fc5"
+        },
+        {
+          "mode": "-O",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "7642950368f6f78ca8bf75a5618a2f09d0b54cb85ac0df38bb7ff35a83629fc5"
+        },
+        {
+          "mode": "-OO",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "7642950368f6f78ca8bf75a5618a2f09d0b54cb85ac0df38bb7ff35a83629fc5"
+        },
+        {
+          "mode": "env-1",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "7642950368f6f78ca8bf75a5618a2f09d0b54cb85ac0df38bb7ff35a83629fc5"
+        },
+        {
+          "mode": "env-2",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "7642950368f6f78ca8bf75a5618a2f09d0b54cb85ac0df38bb7ff35a83629fc5"
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_all_winding_stationary_amplitudes.py",
+      "sha256": "796a220574dd36ab448c5b596debbb3b9c357f97ef8b689534ff4898b7e154c2",
+      "checked_sibling_module_sha256": {},
+      "cases": [
+        {
+          "mode": "normal",
+          "exit": 0,
+          "status": "PASS",
+          "stdout_sha256": "828918de6abf6be48e235296b30496dec25447f4740d61b805a8877681b63662"
+        },
+        {
+          "mode": "-O",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "-OO",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-1",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-2",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_canonical_two_hole_secant_independent.py",
+      "sha256": "e59a2e99c5e1fd32396ad2f9b2f64054852214b54855a860b78ba378d57e41f1",
+      "checked_sibling_module_sha256": {},
+      "cases": [
+        {
+          "mode": "normal",
+          "exit": 0,
+          "status": "PASS",
+          "stdout_sha256": "82f6f3291469d7436a10672f22da9c3c0a626f04fbf167941ff81229e32ca6fb"
+        },
+        {
+          "mode": "-O",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "82f6f3291469d7436a10672f22da9c3c0a626f04fbf167941ff81229e32ca6fb"
+        },
+        {
+          "mode": "-OO",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "82f6f3291469d7436a10672f22da9c3c0a626f04fbf167941ff81229e32ca6fb"
+        },
+        {
+          "mode": "env-1",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "82f6f3291469d7436a10672f22da9c3c0a626f04fbf167941ff81229e32ca6fb"
+        },
+        {
+          "mode": "env-2",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "82f6f3291469d7436a10672f22da9c3c0a626f04fbf167941ff81229e32ca6fb"
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_critical_frame_spectral_measure.py",
+      "sha256": "7c29fb6a0a9518a44dcff59f2ae9e445511d3b5db17c1e6bfdd09e69dc02c35f",
+      "checked_sibling_module_sha256": {
+        "computations/verification/verify_positive_weyl_full_pin_frame.py": "af84d1685c37b44cb74cfaaeb3df85ffcd64ba396e16c7e3c7f99911d8adc205"
+      },
+      "cases": [
+        {
+          "mode": "normal",
+          "exit": 0,
+          "status": "PASS",
+          "stdout_sha256": "bc93c4a143d7a98d7b4d420069b69cb0efa18bd33fe91e6f35c97857081556f1"
+        },
+        {
+          "mode": "-O",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "bc93c4a143d7a98d7b4d420069b69cb0efa18bd33fe91e6f35c97857081556f1"
+        },
+        {
+          "mode": "-OO",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "bc93c4a143d7a98d7b4d420069b69cb0efa18bd33fe91e6f35c97857081556f1"
+        },
+        {
+          "mode": "env-1",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "bc93c4a143d7a98d7b4d420069b69cb0efa18bd33fe91e6f35c97857081556f1"
+        },
+        {
+          "mode": "env-2",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "bc93c4a143d7a98d7b4d420069b69cb0efa18bd33fe91e6f35c97857081556f1"
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_critical_frame_spectral_measure_independent.py",
+      "sha256": "588b5bfd540dffe92e1f48a052b1311e48151172b01d83f4aa84746904b697ba",
+      "checked_sibling_module_sha256": {
+        "computations/verification/verify_positive_weyl_frame_independent.py": "49bb2d1f5107e9fc4e4628914fd870c01c7e2458cc0c96cb3ac5e807f9f12c43"
+      },
+      "cases": [
+        {
+          "mode": "normal",
+          "exit": 0,
+          "status": "PASS",
+          "stdout_sha256": "d6ed0b49720466b260fd5228bc7bbac88b4180804dd5bfd15f765270d1fee6a7"
+        },
+        {
+          "mode": "-O",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "d6ed0b49720466b260fd5228bc7bbac88b4180804dd5bfd15f765270d1fee6a7"
+        },
+        {
+          "mode": "-OO",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "d6ed0b49720466b260fd5228bc7bbac88b4180804dd5bfd15f765270d1fee6a7"
+        },
+        {
+          "mode": "env-1",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "d6ed0b49720466b260fd5228bc7bbac88b4180804dd5bfd15f765270d1fee6a7"
+        },
+        {
+          "mode": "env-2",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "d6ed0b49720466b260fd5228bc7bbac88b4180804dd5bfd15f765270d1fee6a7"
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_extensive_singleton_w6_wedges.py",
+      "sha256": "55ea403c065e559f7ab6844906fb19f3226febb2c8d0cd5b70a96f43c5a6c6d0",
+      "checked_sibling_module_sha256": {},
+      "cases": [
+        {
+          "mode": "normal",
+          "exit": 0,
+          "status": "PASS",
+          "stdout_sha256": "fe6759bcd0dee3277e681a27e606a66dd74339eb091b1b20c49fbb5581616ac9"
+        },
+        {
+          "mode": "-O",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "-OO",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-1",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-2",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_full_liftable_force_monodromy.py",
+      "sha256": "e254c822cb8afab0c0f2b1ae9c76e16d1d0e5f83d4b3c79c2074a132ab2602d1",
+      "checked_sibling_module_sha256": {
+        "computations/verification/verify_clean_force_transfer_spectral_equivalence.py": "3c03a1b9f7c1a0fca96979d5cbf76c57efb2f8f7e7b7a57de664ebd572d2fdb9"
+      },
+      "cases": [
+        {
+          "mode": "normal",
+          "exit": 0,
+          "status": "PASS",
+          "stdout_sha256": "5777f93afb745a2683cd0256fb00a838de6dfc492e92f02fe41e6a20da1087ee"
+        },
+        {
+          "mode": "-O",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "-OO",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-1",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-2",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_full_unbiased_sampling_and_conic_endpoint_independent.py",
+      "sha256": "8e7070b38e6a006315913624df2148b2afc9033f10ee0404c6da852038a34f87",
+      "checked_sibling_module_sha256": {},
+      "cases": [
+        {
+          "mode": "normal",
+          "exit": 0,
+          "status": "PASS",
+          "stdout_sha256": "6a7e393e830470cd9681d41be13b83df4ef28726f5d819a72396250563065013"
+        },
+        {
+          "mode": "-O",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "-OO",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-1",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-2",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_independent_liftable_deck_spectral_gauge.py",
+      "sha256": "d401c844ec6bb4a05f0ac4f2a06383469ab1a323e74c9743cff34e06e85e501d",
+      "checked_sibling_module_sha256": {
+        "computations/verification/verify_independent_complete_clean_spectrum_intertwining.py": "d5d8933129b60a568ce0de5c59e0ca769a9933cebc3a94b6185e3deddd241abc"
+      },
+      "cases": [
+        {
+          "mode": "normal",
+          "exit": 0,
+          "status": "PASS",
+          "stdout_sha256": "7e249275ecb1f0091dd427ffb08f24f0bc1d903e8f7aa1a7d94b75fc292add52"
+        },
+        {
+          "mode": "-O",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "-OO",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-1",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-2",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_independent_two_hole_secant.py",
+      "sha256": "50f580e643f07b490022653101530a5acad3a49e469442f7621a4d2a6cb7f3db",
+      "checked_sibling_module_sha256": {},
+      "cases": [
+        {
+          "mode": "normal",
+          "exit": 0,
+          "status": "PASS",
+          "stdout_sha256": "7003b29b0911acca36144d4b92dd95fd36db0bd9b54a430beda92fb3e8842f28"
+        },
+        {
+          "mode": "-O",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "-OO",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-1",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-2",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_liftable_force_monodromy_independent.py",
+      "sha256": "fb2d04955fb291a7705b262e9daa947ff2b5c92b987a309f65521d4c40ea38b2",
+      "checked_sibling_module_sha256": {},
+      "cases": [
+        {
+          "mode": "normal",
+          "exit": 0,
+          "status": "PASS",
+          "stdout_sha256": "6646cb473007a6fea16a5864b9d86bff82bfcc16feb7a4b5db1384d592d6a9f1"
+        },
+        {
+          "mode": "-O",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "6646cb473007a6fea16a5864b9d86bff82bfcc16feb7a4b5db1384d592d6a9f1"
+        },
+        {
+          "mode": "-OO",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "6646cb473007a6fea16a5864b9d86bff82bfcc16feb7a4b5db1384d592d6a9f1"
+        },
+        {
+          "mode": "env-1",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "6646cb473007a6fea16a5864b9d86bff82bfcc16feb7a4b5db1384d592d6a9f1"
+        },
+        {
+          "mode": "env-2",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "6646cb473007a6fea16a5864b9d86bff82bfcc16feb7a4b5db1384d592d6a9f1"
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_native_canonical_two_hole_secant.py",
+      "sha256": "8887f46dbf91df6701b5f0bfb06d2e2e5a71601cb95f22b128934e94595b216d",
+      "checked_sibling_module_sha256": {},
+      "cases": [
+        {
+          "mode": "normal",
+          "exit": 0,
+          "status": "PASS",
+          "stdout_sha256": "68492be95253739c60e309d573c8873fcf866470293f28e64e8169d0c93eca03"
+        },
+        {
+          "mode": "-O",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "-OO",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-1",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-2",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_native_polynomial_conic_endpoint.py",
+      "sha256": "cfc9a4fce3bdf2e08ab4f85591925651e1f65297001888092cda1493551f1bf2",
+      "checked_sibling_module_sha256": {},
+      "cases": [
+        {
+          "mode": "normal",
+          "exit": 0,
+          "status": "PASS",
+          "stdout_sha256": "0504690f57932fd34e9c5669e031f8546dd53ab93fed78aa35ff87782c4a5758"
+        },
+        {
+          "mode": "-O",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "-OO",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-1",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-2",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_native_subcritical_weyl_readout.py",
+      "sha256": "5354ff17fc41411c4f6ef2c6b2effcade09a19f2701eadcbb53cc87bac0b654b",
+      "checked_sibling_module_sha256": {},
+      "cases": [
+        {
+          "mode": "normal",
+          "exit": 0,
+          "status": "PASS",
+          "stdout_sha256": "26ce86165f3e1a71c7ef6d1607a06c5f9c85c4373e3ea0f590e77692c6922d60"
+        },
+        {
+          "mode": "-O",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "-OO",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-1",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-2",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_positive_weyl_frame_independent.py",
+      "sha256": "49bb2d1f5107e9fc4e4628914fd870c01c7e2458cc0c96cb3ac5e807f9f12c43",
+      "checked_sibling_module_sha256": {},
+      "cases": [
+        {
+          "mode": "normal",
+          "exit": 0,
+          "status": "PASS",
+          "stdout_sha256": "2a618f854b588c3c6fedf289d86de17e5d21f6d6f9b457cec1b4ff6899ce8ca2"
+        },
+        {
+          "mode": "-O",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "2a618f854b588c3c6fedf289d86de17e5d21f6d6f9b457cec1b4ff6899ce8ca2"
+        },
+        {
+          "mode": "-OO",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "2a618f854b588c3c6fedf289d86de17e5d21f6d6f9b457cec1b4ff6899ce8ca2"
+        },
+        {
+          "mode": "env-1",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "2a618f854b588c3c6fedf289d86de17e5d21f6d6f9b457cec1b4ff6899ce8ca2"
+        },
+        {
+          "mode": "env-2",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "2a618f854b588c3c6fedf289d86de17e5d21f6d6f9b457cec1b4ff6899ce8ca2"
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_positive_weyl_full_pin_frame.py",
+      "sha256": "af84d1685c37b44cb74cfaaeb3df85ffcd64ba396e16c7e3c7f99911d8adc205",
+      "checked_sibling_module_sha256": {},
+      "cases": [
+        {
+          "mode": "normal",
+          "exit": 0,
+          "status": "PASS",
+          "stdout_sha256": "497b0dfc87fb50770c6ac039558faa61e526a806aa8d7d3e348f5b1482c357f4"
+        },
+        {
+          "mode": "-O",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "497b0dfc87fb50770c6ac039558faa61e526a806aa8d7d3e348f5b1482c357f4"
+        },
+        {
+          "mode": "-OO",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "497b0dfc87fb50770c6ac039558faa61e526a806aa8d7d3e348f5b1482c357f4"
+        },
+        {
+          "mode": "env-1",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "497b0dfc87fb50770c6ac039558faa61e526a806aa8d7d3e348f5b1482c357f4"
+        },
+        {
+          "mode": "env-2",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "497b0dfc87fb50770c6ac039558faa61e526a806aa8d7d3e348f5b1482c357f4"
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_two_shore_histogram_wedge_independent.py",
+      "sha256": "04e8a43d9c17772e1f4ef2f2d20c27a4474e6b861d08ab12e5a71193dc566b75",
+      "checked_sibling_module_sha256": {},
+      "cases": [
+        {
+          "mode": "normal",
+          "exit": 0,
+          "status": "PASS",
+          "stdout_sha256": "3e0b4a3edb730f91a09749a7b6e6a65f4f0c0fe7987784ab703cf5327fb11500"
+        },
+        {
+          "mode": "-O",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "3e0b4a3edb730f91a09749a7b6e6a65f4f0c0fe7987784ab703cf5327fb11500"
+        },
+        {
+          "mode": "-OO",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "3e0b4a3edb730f91a09749a7b6e6a65f4f0c0fe7987784ab703cf5327fb11500"
+        },
+        {
+          "mode": "env-1",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "3e0b4a3edb730f91a09749a7b6e6a65f4f0c0fe7987784ab703cf5327fb11500"
+        },
+        {
+          "mode": "env-2",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "3e0b4a3edb730f91a09749a7b6e6a65f4f0c0fe7987784ab703cf5327fb11500"
+        }
+      ]
+    },
+    {
+      "path": "formalization/Bgs/CriticalWeylSpectralDiagonalFinite.lean",
+      "sha256": "4dc5dafd70688d152dfbac93040e90861bd923f5f1df7c8332e4c04934b8056d",
+      "checked_sibling_module_sha256": {},
+      "kernel": "PASS",
+      "version": "4.33.1"
+    },
+    {
+      "path": "formalization/Bgs/NativeAllWindingPoissonFinite.lean",
+      "sha256": "e6274d2081a304397e131324d093f9070bdb0da50347b54e8e82b6c488008640",
+      "checked_sibling_module_sha256": {},
+      "kernel": "PASS",
+      "version": "4.33.1"
+    },
+    {
+      "path": "formalization/Bgs/NativeCanonicalTwoHoleSecantsFinite.lean",
+      "sha256": "2a3029911d4530afcdf35c063297f878577d56bf21244981ab131fb5a42df00b",
+      "checked_sibling_module_sha256": {},
+      "kernel": "PASS",
+      "version": "4.33.1"
+    },
+    {
+      "path": "formalization/Bgs/NativeLiftableForceMonodromyFinite.lean",
+      "sha256": "fbedd55c5548ae5baa405f4cb2af7260c4a19d77cfc4b015bf148b64d49032fc",
+      "checked_sibling_module_sha256": {},
+      "kernel": "PASS",
+      "version": "4.33.1"
+    },
+    {
+      "path": "formalization/Bgs/NativePolynomialConicEndpointFinite.lean",
+      "sha256": "15cf295fbb234b7b63fd00ace8d52dc99653fa7941fd5f5c41f1e6399ed1fde8",
+      "checked_sibling_module_sha256": {},
+      "kernel": "PASS",
+      "version": "4.33.1"
+    },
+    {
+      "path": "formalization/Bgs/NativeSubcriticalWeylReadoutFinite.lean",
+      "sha256": "fa3320b808fb74b5bc1fb2a41852edadf15d2d9386b1b97417174d10fb0a1c22",
+      "checked_sibling_module_sha256": {},
+      "kernel": "PASS",
+      "version": "4.33.1"
+    },
+    {
+      "path": "formalization/Bgs/NativeTwoShoreExtensiveSingletonFinite.lean",
+      "sha256": "9361d2d32e32034b0160595622d48e7fe3bc7bde0e393fcc5810d85ffe72f6ff",
+      "checked_sibling_module_sha256": {},
+      "kernel": "PASS",
+      "version": "4.33.1"
+    },
+    {
+      "path": "formalization/Bgs/PositiveWeylPinFrameFinite.lean",
+      "sha256": "74b3173b4cde8260b22de629ca24ea0b841279552a03ef413499903a88ebfb4f",
+      "checked_sibling_module_sha256": {},
+      "kernel": "PASS",
+      "version": "4.33.1"
+    }
+  ],
+  "scope": "Selected local gate only, no complete scientific proof or hosted merge clearance inferred."
+}

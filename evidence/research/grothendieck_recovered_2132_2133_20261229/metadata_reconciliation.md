@@ -1,0 +1,7 @@
+# Reviewed external dependency update
+
+The prior 143 identities and every historical non-impact observation are preserved. Two separately verified classical references are added for the connected-normalizer proof. The one-dimensional FUP uses the already registered EXT-DJN-2022, Proposition 2.10 and Lemma 2.11, with the original scale overlap. Only named new rows affect the direct/transitive impacts.
+
+EXT-ETINGOF-2026-COMPACT: arXiv:2201.09397v7, Author manuscript v7, 14 December 2026, Corollary 25.11 (p.128); Theorem 43.4 (p.219); Corollaries 43.5 and 43.6 (p.220); Lemma 44.1 (p.225). The uniqueness of the highest weight line, central quotients of products of compact simple groups, and conjugacy of Cartan/positive root data apply to the connected semisimple normalizer. No group approximation bound is imported. [Primary PDF](https://arxiv.org/pdf/2201.09397v7), 271 pages, SHA256 4a2443062e3901ae35c6c08d8de275db4ebaea7ebb066e5baf0227f9b9fbdfd5.
+
+EXT-MILNE-2018-REDUCTIVE: Author-hosted Reductive Groups, v2.00, 10 March 2018, v2.00, Section 21.10, p.114: center table of simply connected split almost-simple groups by root datum. In characteristic zero the center character group of the simply connected simple root datum is the weight lattice modulo the root lattice; the table supplies the possible orders, not any quantum-mechanical conclusion. Transfer to the compact form uses Etingof §43.1. [Primary PDF](https://www.jmilne.org/math/CourseNotes/RG.pdf), 139 pages, SHA256 f5d282908082622f39627e6850395fccebd4f0ed9c47eba3209deda286235291.

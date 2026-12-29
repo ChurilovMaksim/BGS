@@ -1,0 +1,528 @@
+{
+  "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "scope": "Independent fresh canonical-source invocations in separate empty directories. These are finite constituent checks, not proofs of asymptotic statements.",
+  "runs": [
+    {
+      "claim": "2132",
+      "source": "computations/verification/verify_native_connected_normalizer.py",
+      "sha256": "74b3bb44f91570e61c3802723fab451ad0cb50e68ddd8f2ac6b4941e8a22a3fb",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"archival_double_escape_raw\": \"12cfb51da1a34c1438bbe4af04f13c06b12dc183e523595adfb8d4c48e7df16d\", \"counts\": {\"Ad_log_equals_log_Ad_on_each_antiHermitian_generator\": 75, \"actual_tensor_generators_allow_nonzero_index_but_only_multiple_of_41\": 30, \"all_moving_frame_reducible_mark_operator_tariff_no_small_rank_loss\": 14, \"all_pinned_lifts_fix_highest_line_vector_no_projective_multiplier\": 72, \"center_lcm_not_product_including_41_power_diagonal_representations\": 6587, \"coprime_factor_counterexample_to_unqualified_primitive_flux\": 4, \"factor_commutator_connected_with_honest_disconnected_lifts\": 36, \"irreducible_native_dimension_local_log_preserves_real_semisimple_algebra_without_weight_separation\": 25, \"non_normalizing_near_identity_does_not_have_scalar_orthogonal_log\": 20, \"nontrivial_diagram_commutator_not_near_I\": 36, \"nontrivial_simple_factor_dimensions_multiply_to_actual_tower\": 946, \"true_physical_bare_unit_Bott_index_survives_literal_short_kick_all_twists\": 43}, \"proof\": \"12612c71574166273a093e17bd77b613b34c933fd458c54cf2b81fcd4d702a42\", \"scope\": \"Lie algebra normalizers, disconnected permutations and representation center/intertwining guards; true finite winding flux all native levels via Duhamel. No large-dimensional gap extrapolation and no canonical value.\"}\n"
+    },
+    {
+      "claim": "2132",
+      "source": "computations/verification/verify_native_connected_normalizer.py",
+      "sha256": "74b3bb44f91570e61c3802723fab451ad0cb50e68ddd8f2ac6b4941e8a22a3fb",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_connected_normalizer.py\", line 4, in <module>\n    if not __debug__ or sys.flags.optimize or len(sys.argv)!=1:raise RuntimeError('unoptimized, no-argument invocation required')\n                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: unoptimized, no-argument invocation required\n"
+    },
+    {
+      "claim": "2132",
+      "source": "computations/verification/verify_native_connected_normalizer.py",
+      "sha256": "74b3bb44f91570e61c3802723fab451ad0cb50e68ddd8f2ac6b4941e8a22a3fb",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_connected_normalizer.py\", line 4, in <module>\n    if not __debug__ or sys.flags.optimize or len(sys.argv)!=1:raise RuntimeError('unoptimized, no-argument invocation required')\n                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: unoptimized, no-argument invocation required\n"
+    },
+    {
+      "claim": "2132",
+      "source": "computations/verification/verify_native_connected_normalizer.py",
+      "sha256": "74b3bb44f91570e61c3802723fab451ad0cb50e68ddd8f2ac6b4941e8a22a3fb",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_connected_normalizer.py\", line 4, in <module>\n    if not __debug__ or sys.flags.optimize or len(sys.argv)!=1:raise RuntimeError('unoptimized, no-argument invocation required')\n                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: unoptimized, no-argument invocation required\n"
+    },
+    {
+      "claim": "2132",
+      "source": "computations/verification/verify_native_universal_projective_escape.py",
+      "sha256": "e8a597e4cf67c23cf5985c58a9a61eec0a9bc18da03414cb854c5c78da45e663",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"counts\": {\"Hamming_cost_of_half_block_observable_in_uniform_HS\": 240, \"actual_metaplectic_chirp_both_labels_not_mixed_clock\": 14, \"actual_nonzero_literal_finite_map_not_generic_random_unitary\": 2, \"actual_odd_physical_bare_signed_anchor_flux_index_and_literal_kick_margin\": 2, \"both_boosted_native_anchors_same_frame_preserve_unit_flux\": 14, \"both_signed_projections_really_truncate\": 144, \"bounded_digits_each_orientation_including_negative_time\": 4652, \"centered_union_vectors_have_no_hidden_rank_cost\": 6, \"different_torsion_group_orbits_can_be_mixed_before_witness\": 98, \"exact_even_torsion_contains_nonzero_half\": 75, \"exact_signed_dual_boosts_and_primitive_area\": 14, \"full_path_and_other_anchor_in_central_outer_guard\": 8880, \"heterogeneous_orbit_law_no_common_stabilizer_assumed\": 222, \"native_symbol_dilation_identity_no_frequency_cost\": 40, \"native_three_character_common_macroscopic_separation_not_axis_assumption\": 7320, \"odd_group_unique_half_and_shortest_point_near_nonzero_half\": 115, \"one_common_torsion_survives_all_date_average\": 570, \"ordered_joint_fourier_exact_with_both_signed_powers\": 735, \"positive_joint_tracial_measure_for_noncommuting_internal_maps\": 15, \"sheet_commutator_nontrivial_operator_obstruction\": 5, \"signed_fixed_generator_telescope_independent_of_prior_symbol\": 40, \"transitive_commuting_sheet_lattice_exact_annihilator_even_with_noncommuting_blocks\": 596, \"true_hyperbolic_torsion_group_haar_active_each_clock\": 6270, \"two_sided_gate_covers_every_invariant_orbit_not_one_sided_lookalike\": 142, \"whole_path_exact_integer_endpoints_and_logarithmic_length\": 72}, \"proof\": \"e579cbc09b7673b8fb7da47f94256e2f5019c47aea06177edaacd7b4935382fd\", \"scope\": \"Native finite flux/W6 nonzero kick and signed boost controls; ordered tracial orbit laws, torsion gate and covering/digit controls. Finite examples do not test the asymptotic group-uniform lower bound or the BGS limit.\"}\n"
+    },
+    {
+      "claim": "2132",
+      "source": "computations/verification/verify_native_universal_projective_escape.py",
+      "sha256": "e8a597e4cf67c23cf5985c58a9a61eec0a9bc18da03414cb854c5c78da45e663",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_universal_projective_escape.py\", line 4, in <module>\n    if not __debug__ or sys.flags.optimize or len(sys.argv)!=1: raise RuntimeError('unoptimized, no-argument run required')\n                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: unoptimized, no-argument run required\n"
+    },
+    {
+      "claim": "2132",
+      "source": "computations/verification/verify_native_universal_projective_escape.py",
+      "sha256": "e8a597e4cf67c23cf5985c58a9a61eec0a9bc18da03414cb854c5c78da45e663",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_universal_projective_escape.py\", line 4, in <module>\n    if not __debug__ or sys.flags.optimize or len(sys.argv)!=1: raise RuntimeError('unoptimized, no-argument run required')\n                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: unoptimized, no-argument run required\n"
+    },
+    {
+      "claim": "2132",
+      "source": "computations/verification/verify_native_universal_projective_escape.py",
+      "sha256": "e8a597e4cf67c23cf5985c58a9a61eec0a9bc18da03414cb854c5c78da45e663",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_universal_projective_escape.py\", line 4, in <module>\n    if not __debug__ or sys.flags.optimize or len(sys.argv)!=1: raise RuntimeError('unoptimized, no-argument run required')\n                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: unoptimized, no-argument run required\n"
+    },
+    {
+      "claim": "2132",
+      "source": "computations/verification/verify_universal_subgroup_escape_independent.py",
+      "sha256": "2d61d1eeb98d05fd75b26e30675078c725053983a9154e74f8e354bb679a1950",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\n  \"digits\": {\n    \"all_edges\": 76246,\n    \"digit_size_upper_bound\": 12,\n    \"path_and_companion_upper_bound\": 400,\n    \"signed_paths\": 210\n  },\n  \"ordered_spectral\": {\n    \"annihilator_zero_moments\": 1696,\n    \"mixed_error_upper_bound\": 2e-12,\n    \"ordered_mixed_moments\": 1936\n  },\n  \"scope\": \"independent exact finite torsion active/half-preimage and signed huge lattice digits, noncommuting represented block pair positive eigenprojection moments; no full balanced stabilizer rigidity\",\n  \"source_sha256\": \"e579cbc09b7673b8fb7da47f94256e2f5019c47aea06177edaacd7b4935382fd\",\n  \"status\": \"PASS\",\n  \"torsion\": {\n    \"active_checks\": 1128,\n    \"even_half_periods\": 68,\n    \"odd_half_preimages\": 308,\n    \"shortest_pigeonhole_bound\": 4,\n    \"subgroups\": 376\n  }\n}\n"
+    },
+    {
+      "claim": "2132",
+      "source": "computations/verification/verify_universal_subgroup_escape_independent.py",
+      "sha256": "2d61d1eeb98d05fd75b26e30675078c725053983a9154e74f8e354bb679a1950",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2132",
+      "source": "computations/verification/verify_universal_subgroup_escape_independent.py",
+      "sha256": "2d61d1eeb98d05fd75b26e30675078c725053983a9154e74f8e354bb679a1950",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2132",
+      "source": "computations/verification/verify_universal_subgroup_escape_independent.py",
+      "sha256": "2d61d1eeb98d05fd75b26e30675078c725053983a9154e74f8e354bb679a1950",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2132",
+      "source": "computations/verification/verify_native_connected_group_bott_independent.py",
+      "sha256": "4b496e89431779e91cee640d2c90293d3df4d86b1ad27f5da54bf8ad01f4056d",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "PASS independent irreducible spin-log/central checks 125 pinned disconnected SU(3) adjoint outer commutators 80 exact prime-power center order controls 2618\nFinite subgroup and arithmetic identities, not a proof of compact Lie classification or full balanced gap.\n"
+    },
+    {
+      "claim": "2132",
+      "source": "computations/verification/verify_native_connected_group_bott_independent.py",
+      "sha256": "4b496e89431779e91cee640d2c90293d3df4d86b1ad27f5da54bf8ad01f4056d",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_connected_group_bott_independent.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2132",
+      "source": "computations/verification/verify_native_connected_group_bott_independent.py",
+      "sha256": "4b496e89431779e91cee640d2c90293d3df4d86b1ad27f5da54bf8ad01f4056d",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_connected_group_bott_independent.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2132",
+      "source": "computations/verification/verify_native_connected_group_bott_independent.py",
+      "sha256": "4b496e89431779e91cee640d2c90293d3df4d86b1ad27f5da54bf8ad01f4056d",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_connected_group_bott_independent.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2132",
+      "source": "computations/verification/verify_universal_projective_group_escape_independent.py",
+      "sha256": "cb6058344df77cfd07899bb2f77acc935963be313ab450a01e27b83f21ef8356",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "PASS torsion active groups 209 shortest-half controls 192 noncommuting ordered spectral measures 20 Fourier moments 1620 annihilator zeros 1368 frame-product guards 60 actual signed digit paths 80\nFinite group/measure identities only, not a primitive finite-group classification or full balanced gap.\n"
+    },
+    {
+      "claim": "2132",
+      "source": "computations/verification/verify_universal_projective_group_escape_independent.py",
+      "sha256": "cb6058344df77cfd07899bb2f77acc935963be313ab450a01e27b83f21ef8356",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_universal_projective_group_escape_independent.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2132",
+      "source": "computations/verification/verify_universal_projective_group_escape_independent.py",
+      "sha256": "cb6058344df77cfd07899bb2f77acc935963be313ab450a01e27b83f21ef8356",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_universal_projective_group_escape_independent.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2132",
+      "source": "computations/verification/verify_universal_projective_group_escape_independent.py",
+      "sha256": "cb6058344df77cfd07899bb2f77acc935963be313ab450a01e27b83f21ef8356",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_universal_projective_group_escape_independent.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2132",
+      "source": "formalization/Bgs/NativeConnectedNormalizerFluxFinite.lean",
+      "sha256": "fc5f5c69123fc6529f82fcc0011f3fe4dbc1d7f53d17b3508c65da2ce7338ac4",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": ""
+    },
+    {
+      "claim": "2132",
+      "source": "formalization/Bgs/NativeUniversalProjectiveEscapeFinite.lean",
+      "sha256": "2164240d1bd6236b8feb4f8efbff62ca2500887cc85b9096992b0d74209b46cb",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": ""
+    },
+    {
+      "claim": "2133",
+      "source": "computations/verification/verify_native_w6_fixed_trajectory_open_shore.py",
+      "sha256": "7476488a5d1a2f5e9b0daa5c5c2ba9d2a00b95316b8774e349484c81997edc46",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"actual_chronology\": [[[31, 5, 0, \"0.25\", 3.89285668476239, 0.01986902144535149], [31, 5, 0, \"-0.25\", 3.89285668476239, 0.0013780899847132672], [31, 5, 0, \"0.25j\", 3.89285668476239, 0.006089048408325286], [31, 5, 1, \"0.25\", 3.804074141179288, 0.02048196376656237], [31, 5, 1, \"-0.25\", 3.804074141179288, 0.0017974385112533688], [31, 5, 1, \"0.25j\", 3.804074141179288, 0.006197314221854512], [31, 5, 2, \"0.25\", 3.908289806988952, 0.017580191931011988], [31, 5, 2, \"-0.25\", 3.908289806988952, 0.0015231996625463826], [31, 5, 2, \"0.25j\", 3.908289806988952, 0.005052214334471612], [31, 5, 3, \"0.25\", 3.8652137214968247, 0.019426524346794944], [31, 5, 3, \"-0.25\", 3.8652137214968247, 0.000940736268986553], [31, 5, 3, \"0.25j\", 3.8652137214968247, 0.005796954051944847], [31, 5, 4, \"0.25\", 3.887890377390393, 0.018737307355985996], [31, 5, 4, \"-0.25\", 3.887890377390393, 0.0020145664065990606], [31, 5, 4, \"0.25j\", 3.887890377390393, 0.005075264182246676], [41, 5, 0, \"0.25\", 4.190446642059897, 0.01329389163443243], [41, 5, 0, \"-0.25\", 4.190446642059897, 0.001710111369872242], [41, 5, 0, \"0.25j\", 4.190446642059897, 0.004626859828381516], [41, 5, 1, \"0.25\", 4.169340473726433, 0.01712088449387588], [41, 5, 1, \"-0.25\", 4.169340473726433, 0.0015261823889832992], [41, 5, 1, \"0.25j\", 4.169340473726433, 0.004932824171934328], [41, 5, 2, \"0.25\", 3.588344961926174, 0.02574782528104805], [41, 5, 2, \"-0.25\", 3.588344961926174, 0.0017726674939877562], [41, 5, 2, \"0.25j\", 3.588344961926174, 0.007199095376299426], [41, 5, 3, \"0.25\", 3.5468176470001613, 0.021254240696338998], [41, 5, 3, \"-0.25\", 3.5468176470001613, 0.001879136508999326], [41, 5, 3, \"0.25j\", 3.5468176470001613, 0.00681504927691498], [41, 5, 4, \"0.25\", 3.252589601981076, 0.03389180708389924], [41, 5, 4, \"-0.25\", 3.252589601981076, 0.002063081599516533], [41, 5, 4, \"0.25j\", 3.252589601981076, 0.013102119321962664], [81, 5, 0, \"0.25\", 3.6032032041898088, 0.02515558237249409], [81, 5, 0, \"-0.25\", 3.6032032041898088, 0.002567909507618687], [81, 5, 0, \"0.25j\", 3.6032032041898088, 0.008379207630484666], [81, 5, 1, \"0.25\", 3.638742114821659, 0.02233553834359671], [81, 5, 1, \"-0.25\", 3.638742114821659, 0.0014541918266064843], [81, 5, 1, \"0.25j\", 3.638742114821659, 0.007156760899095685], [81, 5, 2, \"0.25\", 3.6446850845234273, 0.02385547320537761], [81, 5, 2, \"-0.25\", 3.6446850845234273, 0.0016449447240803232], [81, 5, 2, \"0.25j\", 3.6446850845234273, 0.008180649254653623], [81, 5, 3, \"0.25\", 3.494716757911694, 0.027833472775949875], [81, 5, 3, \"-0.25\", 3.494716757911694, 0.003077927437392975], [81, 5, 3, \"0.25j\", 3.494716757911694, 0.01061689448453037], [81, 5, 4, \"0.25\", 3.636542876819015, 0.02353356092518546], [81, 5, 4, \"-0.25\", 3.636542876819015, 0.001996716541674558], [81, 5, 4, \"0.25j\", 3.636542876819015, 0.007057366064512106], [127, 6, 0, \"0.25\", 4.495112823901069, 0.012153439024448624], [127, 6, 0, \"-0.25\", 4.495112823901069, 0.000667346776991944], [127, 6, 0, \"0.25j\", 4.495112823901069, 0.003375234074667484], [127, 6, 1, \"0.25\", 4.5148572362199255, 0.011049008629574173], [127, 6, 1, \"-0.25\", 4.5148572362199255, 0.0006073472126597682], [127, 6, 1, \"0.25j\", 4.5148572362199255, 0.0029614397485363624], [127, 6, 2, \"0.25\", 4.43578409913469, 0.012627026627288086], [127, 6, 2, \"-0.25\", 4.43578409913469, 0.0007997588839066404], [127, 6, 2, \"0.25j\", 4.43578409913469, 0.0033578288698272968], [127, 6, 3, \"0.25\", 4.429241023990109, 0.01328146582009584], [127, 6, 3, \"-0.25\", 4.429241023990109, 0.0007655324288285149], [127, 6, 3, \"0.25j\", 4.429241023990109, 0.0035210303887158187], [127, 6, 4, \"0.25\", 4.524436168289772, 0.010656942335154787], [127, 6, 4, \"-0.25\", 4.524436168289772, 0.000495509088902554], [127, 6, 4, \"0.25j\", 4.524436168289772, 0.0029011586067781508]], 180], \"frames\": [[[31, 0.0006034616287304348, 0.9889604756596138, 1.5077948656094662], [41, 0.0005173673107196842, 1.0378852534494416, 1.6181785477954853], [81, 0.00033091858182191506, 1.0884491431045455, 1.792013729883837], [127, 0.00023737440990602708, 1.056685200286062, 1.803450854641998]], 148], \"pair_resolution\": 1080, \"scope\": \"finite actual and exact algebra controls only; no hard-hole or BGS limit\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "claim": "2133",
+      "source": "computations/verification/verify_native_w6_fixed_trajectory_open_shore.py",
+      "sha256": "7476488a5d1a2f5e9b0daa5c5c2ba9d2a00b95316b8774e349484c81997edc46",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_w6_fixed_trajectory_open_shore.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('Verification requires standard Python; -O/-OO/PYTHONOPTIMIZE is forbidden.')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Verification requires standard Python; -O/-OO/PYTHONOPTIMIZE is forbidden.\n"
+    },
+    {
+      "claim": "2133",
+      "source": "computations/verification/verify_native_w6_fixed_trajectory_open_shore.py",
+      "sha256": "7476488a5d1a2f5e9b0daa5c5c2ba9d2a00b95316b8774e349484c81997edc46",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_w6_fixed_trajectory_open_shore.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('Verification requires standard Python; -O/-OO/PYTHONOPTIMIZE is forbidden.')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Verification requires standard Python; -O/-OO/PYTHONOPTIMIZE is forbidden.\n"
+    },
+    {
+      "claim": "2133",
+      "source": "computations/verification/verify_native_w6_fixed_trajectory_open_shore.py",
+      "sha256": "7476488a5d1a2f5e9b0daa5c5c2ba9d2a00b95316b8774e349484c81997edc46",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_w6_fixed_trajectory_open_shore.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('Verification requires standard Python; -O/-OO/PYTHONOPTIMIZE is forbidden.')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Verification requires standard Python; -O/-OO/PYTHONOPTIMIZE is forbidden.\n"
+    },
+    {
+      "claim": "2133",
+      "source": "computations/verification/verify_native_hard_locally_maximal_w6_deletion.py",
+      "sha256": "59906b422b5690e5221cfa528caca284b292853b0c805438f8b69fff82220006",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"actual_arbitrary_hole_words\": [[[31, 6, 0.2891423915535292, 0.7143991877817434], [31, 6, 0.273002648270622, 0.6944269300902325], [31, 6, 0.281958656385376, 0.6952852662712953], [31, 6, 0.2797983819482258, 0.6921770167969203], [31, 6, 0.2533495232140366, 0.7286302152779], [31, 6, 0.2985518949118301, 0.7018651097112464], [41, 6, 0.17415421743258022, 0.7835175216014051], [41, 6, 0.11052243947099608, 0.8536380840496453], [41, 6, 0.2255748545315535, 0.7670388159591566], [41, 6, 0.15228805676596716, 0.8188856680143084], [41, 6, 0.17646843842835777, 0.7762770433946597], [41, 6, 0.06726462029272322, 0.8917166354438218], [81, 6, 0.13961358715107913, 0.8359469514894036], [81, 6, 0.142106837948198, 0.8377550560528352], [81, 6, 0.1594288397452407, 0.8111719656086318], [81, 6, 0.11341535854575921, 0.8680733172729952], [81, 6, 0.15349611670909638, 0.824558927469479], [81, 6, 0.1315437192515565, 0.8469480172399502]], 72], \"exact_bare_fixed_roots\": [[1, 4], [2, 32], [3, 196], [4, 1152], [5, 6724]], \"finite_leaf_buffer\": [361, 28.945, 4], \"hard_product\": 44, \"plateau\": [[[5, \"0.0039092314068337\"], [8, \"0.0039269912159094\"], [11, \"0.0039269911587850\"], [15, \"0.0039269909260178\"], [20, \"0.0039269908546136\"], [30, \"0.0039269908195621\"]], 1025], \"scope\": \"finite controls only; no numerical assertion of the one-dimensional FUP or full native pin\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "claim": "2133",
+      "source": "computations/verification/verify_native_hard_locally_maximal_w6_deletion.py",
+      "sha256": "59906b422b5690e5221cfa528caca284b292853b0c805438f8b69fff82220006",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_hard_locally_maximal_w6_deletion.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('Verification requires standard Python; -O/-OO/PYTHONOPTIMIZE is forbidden.')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Verification requires standard Python; -O/-OO/PYTHONOPTIMIZE is forbidden.\n"
+    },
+    {
+      "claim": "2133",
+      "source": "computations/verification/verify_native_hard_locally_maximal_w6_deletion.py",
+      "sha256": "59906b422b5690e5221cfa528caca284b292853b0c805438f8b69fff82220006",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_hard_locally_maximal_w6_deletion.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('Verification requires standard Python; -O/-OO/PYTHONOPTIMIZE is forbidden.')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Verification requires standard Python; -O/-OO/PYTHONOPTIMIZE is forbidden.\n"
+    },
+    {
+      "claim": "2133",
+      "source": "computations/verification/verify_native_hard_locally_maximal_w6_deletion.py",
+      "sha256": "59906b422b5690e5221cfa528caca284b292853b0c805438f8b69fff82220006",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_hard_locally_maximal_w6_deletion.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('Verification requires standard Python; -O/-OO/PYTHONOPTIMIZE is forbidden.')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Verification requires standard Python; -O/-OO/PYTHONOPTIMIZE is forbidden.\n"
+    },
+    {
+      "claim": "2133",
+      "source": "computations/verification/verify_hard_horseshoe_w6_independent.py",
+      "sha256": "9693159974a2891ada6d5da29c235ef294617e87775a5538f25e47c104e39e7a",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "PASS exact majority/root-product 140 strict exponents 5 shrinking-strip complex polynomial 75 three fixed-hole irrational mesh covers chronological damping 159\nFinite guards only, not simulation of physical saddle/FUP or full exact W6 transfer.\n"
+    },
+    {
+      "claim": "2133",
+      "source": "computations/verification/verify_hard_horseshoe_w6_independent.py",
+      "sha256": "9693159974a2891ada6d5da29c235ef294617e87775a5538f25e47c104e39e7a",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_hard_horseshoe_w6_independent.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2133",
+      "source": "computations/verification/verify_hard_horseshoe_w6_independent.py",
+      "sha256": "9693159974a2891ada6d5da29c235ef294617e87775a5538f25e47c104e39e7a",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_hard_horseshoe_w6_independent.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2133",
+      "source": "computations/verification/verify_hard_horseshoe_w6_independent.py",
+      "sha256": "9693159974a2891ada6d5da29c235ef294617e87775a5538f25e47c104e39e7a",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_hard_horseshoe_w6_independent.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2133",
+      "source": "computations/verification/verify_native_direct_damped_fup_hard_shore.py",
+      "sha256": "aefbb6d15d631d930cf0034b51fee4c80990a26a5e9992d60a87225a94a294cf",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"checks\": {\"actual_finite_coherent_positive_partition_resolution\": 4, \"adjacent_pair_uniform_degree_cauchy\": 48, \"backward_departure_adjoint_mark_exact_column\": 2720, \"counterexample_square_tight_partition_false\": 1, \"discounted_exact_complete_block_geometric\": 90, \"discounted_incomplete_block_kernel_exact\": 4095, \"discounted_sup_incomplete_prefix_price\": 90, \"exact_all_coarse_pair_scalar_not_square_tight\": 48, \"finite_actual_vacuum_inner_product_discount_bound\": 8064, \"finite_connected_return_quadratic_smallness\": 144, \"forward_arrival_mark_exact_column\": 2720, \"positive_aw_squared_profile_sum_bound\": 48, \"two_distinct_half_images_exact_scalar\": 160, \"wrong_backward_mark_order_detected\": 1, \"wrong_backward_order_witnesses\": 713}, \"proof_sha256\": \"f794facbcee48ec289876c7bca7c912302fab1017624b89b15c06a972ab2e708\", \"scope\": \"exact date ordering, genuine finite Gaussian AW partition, discounted rational kernels and finite damped vacuum fixtures; no asymptotic inference\"}\n"
+    },
+    {
+      "claim": "2133",
+      "source": "computations/verification/verify_native_direct_damped_fup_hard_shore.py",
+      "sha256": "aefbb6d15d631d930cf0034b51fee4c80990a26a5e9992d60a87225a94a294cf",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_direct_damped_fup_hard_shore.py\", line 3, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2133",
+      "source": "computations/verification/verify_native_direct_damped_fup_hard_shore.py",
+      "sha256": "aefbb6d15d631d930cf0034b51fee4c80990a26a5e9992d60a87225a94a294cf",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_direct_damped_fup_hard_shore.py\", line 3, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2133",
+      "source": "computations/verification/verify_native_direct_damped_fup_hard_shore.py",
+      "sha256": "aefbb6d15d631d930cf0034b51fee4c80990a26a5e9992d60a87225a94a294cf",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_direct_damped_fup_hard_shore.py\", line 3, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2133",
+      "source": "computations/verification/verify_direct_block_discount_independent.py",
+      "sha256": "0a6e8b48204d4ba693e300da87038b952846245aec469e1bb45421aba0261961",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"exact_rational_cases\": {\"blocked_every_start\": 1248, \"cross_chart_two_image_sum\": 600, \"discounted_vacuum_partial_sum\": 256, \"incomplete_block_sup\": 256, \"positive_square_sum_upper\": 600, \"reject_same_cell_only\": 584, \"reject_uniform_short_block_prefactor_one\": 16, \"signed_volterra_finite_absorption\": 608}, \"proof_sha256\": \"f794facbcee48ec289876c7bca7c912302fab1017624b89b15c06a972ab2e708\", \"scope\": \"Incomplete block prefactors, signed finite Volterra convolution, and cross-cell reconstruction only; not a numerical FUP, native transfer or asymptotic proof.\"}\n"
+    },
+    {
+      "claim": "2133",
+      "source": "computations/verification/verify_direct_block_discount_independent.py",
+      "sha256": "0a6e8b48204d4ba693e300da87038b952846245aec469e1bb45421aba0261961",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_direct_block_discount_independent.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2133",
+      "source": "computations/verification/verify_direct_block_discount_independent.py",
+      "sha256": "0a6e8b48204d4ba693e300da87038b952846245aec469e1bb45421aba0261961",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_direct_block_discount_independent.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2133",
+      "source": "computations/verification/verify_direct_block_discount_independent.py",
+      "sha256": "0a6e8b48204d4ba693e300da87038b952846245aec469e1bb45421aba0261961",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_direct_block_discount_independent.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "2133",
+      "source": "computations/verification/verify_direct_damped_f794_independent.py",
+      "sha256": "8c69d7800546d337f2175ef7b5f9df253ae8105ab851718c9a0bfff7be139a2a",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"detected_wrong_same_cell\": 729, \"discounted_integer_clock_fractions\": 2376, \"exact_two_image_words\": 729, \"forcing_checks\": 432, \"scope\": \"finite kernels only\", \"source_sha256\": \"f794facbcee48ec289876c7bca7c912302fab1017624b89b15c06a972ab2e708\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "claim": "2133",
+      "source": "computations/verification/verify_direct_damped_f794_independent.py",
+      "sha256": "8c69d7800546d337f2175ef7b5f9df253ae8105ab851718c9a0bfff7be139a2a",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2133",
+      "source": "computations/verification/verify_direct_damped_f794_independent.py",
+      "sha256": "8c69d7800546d337f2175ef7b5f9df253ae8105ab851718c9a0bfff7be139a2a",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2133",
+      "source": "computations/verification/verify_direct_damped_f794_independent.py",
+      "sha256": "8c69d7800546d337f2175ef7b5f9df253ae8105ab851718c9a0bfff7be139a2a",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2133",
+      "source": "formalization/Bgs/NativeW6FixedTrajectoryOpenFinite.lean",
+      "sha256": "e73d734d4cf4b7231608289f8dd3599a686e81e711cf864029eb717b3fe7dab9",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": ""
+    },
+    {
+      "claim": "2133",
+      "source": "formalization/Bgs/NativeHardIsolatingPlateauFinite.lean",
+      "sha256": "0fd6c164aa56cf749bfe89d28af1614a5729e67d176cd19c32b2adde797ebb53",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": ""
+    },
+    {
+      "claim": "2133",
+      "source": "formalization/Bgs/NativeDirectDampedHardShoreFinite.lean",
+      "sha256": "dca970bb94a5a6782038733ce04b4d38b532da53c320bf701d7866746d1c5a3d",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": ""
+    },
+    {
+      "claim": "2134",
+      "source": "computations/verification/verify_full_w6_buffered_mutual_encounter.py",
+      "sha256": "86cdf0da86c8f6fc3a5228895293961182fc283aadde94f311022f9a9ef45881",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"buffer_geometry\": 8200, \"exact_full_period_reroot\": [118368, [[1, 4, 4], [2, 32, 18], [3, 196, 68]]], \"exact_signed_union\": 2006, \"scope\": \"finite checks only; equality uses actual analytic W6 cancellation; not sharp encounter or BGS limit\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "claim": "2134",
+      "source": "computations/verification/verify_full_w6_buffered_mutual_encounter.py",
+      "sha256": "86cdf0da86c8f6fc3a5228895293961182fc283aadde94f311022f9a9ef45881",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_full_w6_buffered_mutual_encounter.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('Verification requires standard Python; -O/-OO/PYTHONOPTIMIZE is forbidden.')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Verification requires standard Python; -O/-OO/PYTHONOPTIMIZE is forbidden.\n"
+    },
+    {
+      "claim": "2134",
+      "source": "computations/verification/verify_full_w6_buffered_mutual_encounter.py",
+      "sha256": "86cdf0da86c8f6fc3a5228895293961182fc283aadde94f311022f9a9ef45881",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_full_w6_buffered_mutual_encounter.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('Verification requires standard Python; -O/-OO/PYTHONOPTIMIZE is forbidden.')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Verification requires standard Python; -O/-OO/PYTHONOPTIMIZE is forbidden.\n"
+    },
+    {
+      "claim": "2134",
+      "source": "computations/verification/verify_full_w6_buffered_mutual_encounter.py",
+      "sha256": "86cdf0da86c8f6fc3a5228895293961182fc283aadde94f311022f9a9ef45881",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_full_w6_buffered_mutual_encounter.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('Verification requires standard Python; -O/-OO/PYTHONOPTIMIZE is forbidden.')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Verification requires standard Python; -O/-OO/PYTHONOPTIMIZE is forbidden.\n"
+    },
+    {
+      "claim": "2134",
+      "source": "computations/verification/verify_buffered_encounter_independent.py",
+      "sha256": "ac8d20c7f78547bcd5567c16a16fdd6aa4200304648e9e355d4041e4460c9f13",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"exact_close_buffer_cases\": 4800, \"exact_complex_union_cases\": 96, \"exact_root_pair_cases\": 4512, \"negative_controls\": 1, \"scope\": \"finite arithmetic only\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "claim": "2134",
+      "source": "computations/verification/verify_buffered_encounter_independent.py",
+      "sha256": "ac8d20c7f78547bcd5567c16a16fdd6aa4200304648e9e355d4041e4460c9f13",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_buffered_encounter_independent.py\", line 4, in <module>\n    raise RuntimeError('Optimized mode forbidden')\nRuntimeError: Optimized mode forbidden\n"
+    },
+    {
+      "claim": "2134",
+      "source": "computations/verification/verify_buffered_encounter_independent.py",
+      "sha256": "ac8d20c7f78547bcd5567c16a16fdd6aa4200304648e9e355d4041e4460c9f13",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_buffered_encounter_independent.py\", line 4, in <module>\n    raise RuntimeError('Optimized mode forbidden')\nRuntimeError: Optimized mode forbidden\n"
+    },
+    {
+      "claim": "2134",
+      "source": "computations/verification/verify_buffered_encounter_independent.py",
+      "sha256": "ac8d20c7f78547bcd5567c16a16fdd6aa4200304648e9e355d4041e4460c9f13",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_buffered_encounter_independent.py\", line 4, in <module>\n    raise RuntimeError('Optimized mode forbidden')\nRuntimeError: Optimized mode forbidden\n"
+    },
+    {
+      "claim": "2134",
+      "source": "formalization/Bgs/NativeBufferedEncounterFinite.lean",
+      "sha256": "bc8358197733ee13d402816337787d11bd22acfe2efdc2a71654409dcb7a770e",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": ""
+    }
+  ]
+}

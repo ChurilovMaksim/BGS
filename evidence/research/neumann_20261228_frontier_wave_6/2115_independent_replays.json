@@ -1,0 +1,115 @@
+{
+  "claim": "BGS-TRACE-2115",
+  "result": "PASS",
+  "reviewer": "handoff_independent_integration",
+  "scope": "After primitive identities are aggregated by their full signed period/excess histogram, the large two-shore deficit has exponentially small total coefficient mass. Each shore of the surviving canonical band requires extensive long singly-unmatched time. Common repetitions and the extensive-singleton interference are not evaluated; no pointwise or Sine2 law is inferred.",
+  "math_proofs": [
+    {
+      "path": "mathematics/fixed-map/native_two_shore_extensive_singleton_w6_wedge_deletion.md",
+      "sha256": "6d5c690b86d012baa29532dd0759e95ca44e9933fb779c0f0fdc9da287a5e1b2"
+    }
+  ],
+  "replays": [
+    {
+      "source": "computations/verification/verify_extensive_singleton_w6_wedges.py",
+      "sha256": "55ea403c065e559f7ab6844906fb19f3226febb2c8d0cd5b70a96f43c5a6c6d0",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\"checks\": {\"actual_balanced_excess_histogram_both_shores\": 32, \"actual_merged_doubles_and_absolute_mixed_square_log_with_two_singleton_radii\": 4, \"actual_normalized_histogram_support_each_shore\": 1539, \"actual_odd_interfibre_unitary_and_hermitian_kick\": 224, \"actual_signed_histogram_triangular_response_including_both_seams\": 288, \"analytic_tau_squared_majorant_for_every_sector\": 1, \"both_exact_source_margins_within_each_signed_histogram\": 320, \"complete_character_return_before_physical_mean\": 232, \"complete_period_excess_histogram_entropy_not_number_of_orbits\": 32, \"complete_true_finite_group\": 6, \"countercheck_omitting_unphased_mixed_square_fails\": 4, \"literal_Fredholm_ratio_shore_vs_native_determinant_Newton\": 10, \"literal_plane_symbol_l1_generator_cap\": 1, \"native_full_W6_primitive_repetition_identity_at_nonzero_tau\": 3, \"resolved_nonzero_coupling_in_actual_geometric_sectors\": 1, \"signed_macroscopic_wedge_degree_support_per_histogram\": 96, \"true_cyclic_repeated_monodromy_trace\": 142}, \"scope\": \"complete genuine odd dimension 3 sectors at nonzero literal tau via all-character inversion to certified first-order remainder below 1e-155; exact W6 histogram/ratio/response algebra, local log and entropy; no extrapolation or surviving phase estimate\", \"signed_histograms\": 32, \"true_nonzero_rooted_changes\": 224}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "fe6759bcd0dee3277e681a27e606a66dd74339eb091b1b20c49fbb5581616ac9",
+          "output_bytes": 1329
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_two_shore_histogram_wedge_independent.py",
+      "sha256": "04e8a43d9c17772e1f4ef2f2d20c27a4474e6b861d08ab12e5a71193dc566b75",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "PASS independent exact finite signed full-histogram R-quotient/support/two-wedge checks (72537, 2116, 45888, 6680, 2049)\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "3e0b4a3edb730f91a09749a7b6e6a65f4f0c0fe7987784ab703cf5327fb11500",
+          "output_bytes": 121
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "3e0b4a3edb730f91a09749a7b6e6a65f4f0c0fe7987784ab703cf5327fb11500",
+          "output_bytes": 121
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "3e0b4a3edb730f91a09749a7b6e6a65f4f0c0fe7987784ab703cf5327fb11500",
+          "output_bytes": 121
+        },
+        {
+          "mode": "env-1",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "3e0b4a3edb730f91a09749a7b6e6a65f4f0c0fe7987784ab703cf5327fb11500",
+          "output_bytes": 121
+        },
+        {
+          "mode": "env-2",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "3e0b4a3edb730f91a09749a7b6e6a65f4f0c0fe7987784ab703cf5327fb11500",
+          "output_bytes": 121
+        }
+      ]
+    },
+    {
+      "source": "formalization/Bgs/NativeTwoShoreExtensiveSingletonFinite.lean",
+      "sha256": "9361d2d32e32034b0160595622d48e7fe3bc7bde0e393fcc5810d85ffe72f6ff",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "kernel": "PASS",
+      "scope": "Finite declarations only, not the underlying asymptotic or analytical argument.",
+      "olean_bytes": 376504,
+      "output_sha256": "52ee0277fe2913e6e7a12c54ffa7464a4eac5ca830cc9bc35cb91ebbd7208606"
+    }
+  ]
+}

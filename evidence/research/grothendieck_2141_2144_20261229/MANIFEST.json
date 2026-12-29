@@ -1,0 +1,231 @@
+{
+  "origin": "Grothendieck 2026-12-29 reviewed research checkpoints and exact 2141–2148 handoff (this packet 2141–2144) 9456e87fa1e9da8cc019ac1622d52d55376340d4c3ea4ee2697ca805a1abc8e2",
+  "base_tree": "6674c98f048168e834801dcdbf7a1e6086a9f947",
+  "assets": {
+    "2141": {
+      "proofs": [
+        {
+          "path": "mathematics/fixed-map/native_moderate_absorption_word_plancherel_and_correlated_w6_itinerary_escape.md",
+          "sha256": "b09bde597667ff11126b0a5c7725c91d5550f8185fce9c76493eed5a4c5baa20"
+        },
+        {
+          "path": "mathematics/fixed-map/native_correlated_sparse_itinerary_distinct_orbit_escape.md",
+          "sha256": "a62f643fdbb8b2c9fd8741635ca653d7a7c5fd74c4c62884f906f90791295198"
+        }
+      ],
+      "audits": [
+        {
+          "path": "evidence/research/grothendieck_2141_2144_20261229/audits/2141/audit_moderate_and_transparent_w6.md",
+          "sha256": "f61f2c8b822ac24de249479532087230094665e0cec0bdb9b659c882d65f98de"
+        },
+        {
+          "path": "evidence/research/grothendieck_2141_2144_20261229/audits/2141/audit_a62f643f_distinct_orbit_escape.md",
+          "sha256": "ddbe71371c1905b3f517f09852f93117cf7408e78096397e2c75a37abd511bb8"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_native_moderate_plancherel.py",
+          "sha256": "bcb11fa7dffd28e7c445daf75661e9093d00c869ee12c1033b48176109308bdd"
+        },
+        {
+          "path": "computations/verification/verify_moderate_transparent_independent.py",
+          "sha256": "136ea140db10c75bf4a50b7a33a8d2d990df1f6c860460e492eaa3eac6b6b8a6"
+        },
+        {
+          "path": "computations/verification/verify_distinct_itinerary_escape.py",
+          "sha256": "7d7b4aa4d623e1f102e69b9266de394c2d92a6043c4a3f8cc928e4521665c2e6"
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/NativeModerateItineraryFinite.lean",
+          "sha256": "22187c837742119a3b4b975a2d0f3cc536826a005b8cb7412ce33634a093049e"
+        },
+        {
+          "path": "formalization/Bgs/NativeSparseItineraryDistinctFinite.lean",
+          "sha256": "b39f543367ad03d8143b02412a8172dcba471db10bbab1d32088d569478475f2"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "evidence/research/grothendieck_2141_2144_20261229/original_receipts/2141/moderate_finite.json",
+          "sha256": "812cf7a015344143313aa32d1c070f25d125ce261df68113c2893a58fc718750"
+        },
+        {
+          "path": "evidence/research/grothendieck_2141_2144_20261229/original_receipts/2141/moderate_lean.log",
+          "sha256": "f7e514724cb3fca27a1d0eca3ffaabfb6c869093df52242399c69d921cc918e5"
+        },
+        {
+          "path": "evidence/research/grothendieck_2141_2144_20261229/original_receipts/2141/moderate_transparent_independent.json",
+          "sha256": "94f643f14478b915d5d5a4cfde7dcfa89042be3cbce90b72a380de7f6e2cde9f"
+        },
+        {
+          "path": "evidence/research/grothendieck_2141_2144_20261229/original_receipts/2141/distinct_itinerary_finite.log",
+          "sha256": "1ab607415bf47ea575b5d955105cc58b92b854ce3fb0221b685bfd4ebe0503a0"
+        },
+        {
+          "path": "evidence/research/grothendieck_2141_2144_20261229/original_receipts/2141/distinct_itinerary_lean.log",
+          "sha256": "39429afb2e47f163e826e1cdf6f60ac8875563c1999f665ca732a69c3bdb448b"
+        }
+      ]
+    },
+    "2142": {
+      "proofs": [
+        {
+          "path": "mathematics/fixed-map/native_exact_subshift_absorption_or_transparent_packet_splitting.md",
+          "sha256": "fb1e1efd0c7f6b9e4548ed592e82ceade76c5cc7e72e981eefd198f0b5e0f138"
+        }
+      ],
+      "audits": [
+        {
+          "path": "evidence/research/grothendieck_2141_2144_20261229/audits/2142/audit_fb1e_syndetic_transparent_split.md",
+          "sha256": "4a90c772af6c4e98dbd42f7306827332e029eb2c0a02d4860502605cd0720a07"
+        },
+        {
+          "path": "evidence/research/grothendieck_2141_2144_20261229/audits/2142/audit_moderate_and_transparent_w6.md",
+          "sha256": "f61f2c8b822ac24de249479532087230094665e0cec0bdb9b659c882d65f98de"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_native_subshift_transparent_split.py",
+          "sha256": "e45b185ad1bdc04f4e9419e0349165aa96a2bfa5c083c887d55d2ce0bdd390a0"
+        },
+        {
+          "path": "computations/verification/verify_subshift_split_independent.py",
+          "sha256": "346735c46b3836227ddde6f35c0662f5c9b5bc725965926f94775c43209eb4c9"
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/NativeSubshiftTransparentSplitFinite.lean",
+          "sha256": "7ba2cc6d5937aa35d9a25f9ef9ef67d1057b00db0d07000ef09f0be90895e0ed"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "evidence/research/grothendieck_2141_2144_20261229/original_receipts/2142/transparent_finite.json",
+          "sha256": "3ac59d82d91bc246c2d8510a46ce5c61f2a99ec456524adfe469a5a2169866af"
+        },
+        {
+          "path": "evidence/research/grothendieck_2141_2144_20261229/original_receipts/2142/transparent_lean.log",
+          "sha256": "a35dc0d1e84b0ad07c25c7bf8db07e2d831a09ac0f6da85d286875b6f0f9167c"
+        },
+        {
+          "path": "evidence/research/grothendieck_2141_2144_20261229/original_receipts/2142/subshift_split_independent.json",
+          "sha256": "f544539efd08a0f03047f95bfd757af232e546562ae61c35712928b3aef57657"
+        }
+      ]
+    },
+    "2143": {
+      "proofs": [
+        {
+          "path": "mathematics/fixed-map/native_full_w6_log_block_defect_calendar.md",
+          "sha256": "19fff8ff7aae73355397312b1e93d5564fdbd7364999a06afeb07a1b75c6fcab"
+        }
+      ],
+      "audits": [
+        {
+          "path": "evidence/research/grothendieck_2141_2144_20261229/audits/2143/audit_19fff8ff_ordered_log_calendars.md",
+          "sha256": "3aa927c410d0233a74fa26f155e6a2dd6210da9e700d7f06a4b146d2f4b4ed6b"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_w6_ordered_defect_calendar.py",
+          "sha256": "16310c7bdbd1c5c48b87bc094aa6badfbdce4b50f2d541c8658323544a681fd1"
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/NativeW6OrderedDefectCalendarFinite.lean",
+          "sha256": "768b5108eda6cb0c90545f0c5afd45a07c2c9e5da9fca44913d8e951d7cbe55d"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "evidence/research/grothendieck_2141_2144_20261229/original_receipts/2143/ordered_calendar_finite.json",
+          "sha256": "93fce07987314cb5f790e52ee131816241356f687ca77aff2f3e8169fc86ac4a"
+        },
+        {
+          "path": "evidence/research/grothendieck_2141_2144_20261229/original_receipts/2143/ordered_calendar_lean.log",
+          "sha256": "b7ad64a58624d826d354954fa892d8876cdd453db5a228f9bdc2782f0598d1df"
+        }
+      ]
+    },
+    "2144": {
+      "proofs": [
+        {
+          "path": "mathematics/fixed-map/native_all_shore_sparse_forest_itinerary_deletion.md",
+          "sha256": "19cca01ab3892d77f55adb94b00d70e29ee8272bedbbc0763b12ea2c25587bd6"
+        },
+        {
+          "path": "mathematics/fixed-map/native_all_order_distinct_geometric_sparse_networks.md",
+          "sha256": "43b70a63b6646dd18496802c1581d46f28b83021db70d09f351ef568d07636de"
+        },
+        {
+          "path": "mathematics/fixed-map/native_joint_charge_itinerary_double_forest_and_all_radical_patterns.md",
+          "sha256": "de5fcb93c27ff6f22f57ea1e190f99a4f3c7feb0c6aab968c75d1d5ab2a64d91"
+        }
+      ],
+      "audits": [
+        {
+          "path": "evidence/research/grothendieck_2141_2144_20261229/audits/2144/audit_19cca01a_and_43b70a63_multishore.md",
+          "sha256": "c1bf97880de0f8c3077ff2ad51cbf21541e3da634d4ce264342696ccc74985f0"
+        },
+        {
+          "path": "evidence/research/grothendieck_2141_2144_20261229/audits/2144/audit_deck_charge_double_forest.md",
+          "sha256": "8af7b02e9155674e7d8aac1a2bfe5f8ae4dc1c6c5b6b97b6d4d55aa3c1a63a17"
+        },
+        {
+          "path": "evidence/research/grothendieck_2141_2144_20261229/audits/2144/audit_de5f_joint_double_forest.md",
+          "sha256": "7d276d548bbd033d3ec17c80a3d4cadb39e45a4f1c6282826cb1abcc66bfed2d"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_all_order_sparse_forest.py",
+          "sha256": "84d922b937b2d1d7a29a878cc158bc9eb92d24c6f13bee31edf7a107ba304ba1"
+        },
+        {
+          "path": "computations/verification/verify_native_charge_double_forest.py",
+          "sha256": "5aa9212157bfa91abfc893b92e786728cd9c2135763334fc6bfa812061d7231d"
+        },
+        {
+          "path": "computations/verification/verify_joint_charge_network_independent.py",
+          "sha256": "7fb219c428dee0a7c0d7864608e5481723449744a88c72f05f188842af481ecc"
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/NativeSparseForestAllOrderFinite.lean",
+          "sha256": "f79644d4b3549dd82cb6f95f9eb51c19101e85a6e2f56cf45b4f72eb93c51c53"
+        },
+        {
+          "path": "formalization/Bgs/NativeChargeDoubleForestFinite.lean",
+          "sha256": "661dff9f41415ef6f6a1cfb13d73b3b9e2ed6f628c6f03ee5a32fecb25f6b42d"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "evidence/research/grothendieck_2141_2144_20261229/original_receipts/2144/all_order_sparse_forest_finite.log",
+          "sha256": "6fce283f7560dd0344328da3f30b948d93d1d5e69e46000583a056374345fc59"
+        },
+        {
+          "path": "evidence/research/grothendieck_2141_2144_20261229/original_receipts/2144/all_order_sparse_forest_lean.log",
+          "sha256": "a9e682078acdcbd95767f2929338a0db68fe88095f964400c1d3d001e14a8ef1"
+        },
+        {
+          "path": "evidence/research/grothendieck_2141_2144_20261229/original_receipts/2144/charge_forest_finite.json",
+          "sha256": "3acecc66e7fba9a8e85d375325c2cd66ff2261b6b7a6ad3781bf7c4766e4a8a5"
+        },
+        {
+          "path": "evidence/research/grothendieck_2141_2144_20261229/original_receipts/2144/charge_forest_lean.log",
+          "sha256": "56f42204c0b5be38381b608a61c846906205fe555a256299a0b6456c63b6187a"
+        }
+      ]
+    }
+  },
+  "scope": "Native sparse signed W6 and packet results with scoped independent checks; no complete microscopic law proved."
+}

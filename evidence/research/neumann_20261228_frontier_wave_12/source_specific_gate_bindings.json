@@ -1,0 +1,145 @@
+{
+  "sources": [
+    {
+      "claim": "BGS-TRACE-2127",
+      "proof": {
+        "path": "mathematics/fixed-map/native_geometric_code_same_positive_signed_trace_dephasing.md",
+        "sha256": "ae93b1c76d04ccb4203d288151dc1ecf0e6f5a41139b8189a35927809cdd1cdf"
+      },
+      "author": "spectral_breakthrough",
+      "author_numerical": {
+        "path": "computations/verification/verify_geometric_code_positive_signed_and_joint_purity.py",
+        "sha256": "bc9cbaa30360ff67f4a98fdb5e9a656c117383a1ab2bae3044ae8f546d94c656"
+      },
+      "independent_numerical": [
+        {
+          "path": "computations/verification/verify_independent_geometric_positive_code_pulses.py",
+          "sha256": "d894c3c5b9ada7421c62d7f8068eb7d7a6f2940e8081c20a62a87fc47f9e28eb",
+          "reviewer": "coherent_gap"
+        }
+      ],
+      "independent_reviews": [
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_12/reviews/primitive/independent_two_positive_code_signed_and_joint_phase_audit.md",
+          "sha256": "90099ee37632c2d942ec340d47f4270b363e83775be05288b4a55e50be25c08d",
+          "reviewer": "primitive_force",
+          "review_scope": "Exact scope of the source as defined in the signed review."
+        },
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_12/reviews/coherent/independent_geometric_positive_code_two_signed_theorems.md",
+          "sha256": "2b860135ad5dab5884585a9ac96c1d3dfecc9c00cade36461bff156aa5b5f6bc",
+          "reviewer": "coherent_gap",
+          "review_scope": "Exact scope of the source as defined in the signed review."
+        }
+      ],
+      "scoped_finite_lean": {
+        "path": "formalization/Bgs/NativeGeometricCodeTwoPositiveFinite.lean",
+        "sha256": "0174e11ee6c09e5a5605fa59b6f68e42e4180dae94a5a5866e43121a44231c8b"
+      },
+      "scope": "At one or two macroscopic clocks on an actual near-full compatible code, uniformly after fixing any suffix, arbitrary phases factored by free prefix coordinate yield arbitrary inverse-power suppression of the two-positive signed operator. This yields actual complex trace-square and squared-operator trace averages with appropriate dimension loss. No arbitrary joint coefficient or individual return assertion in this proof.",
+      "direct_scientific_rows": [
+        "BGS-TRACE-2123",
+        "BGS-TRACE-2126"
+      ],
+      "same_row_original_sources": [],
+      "external_identities_added": []
+    },
+    {
+      "claim": "BGS-TRACE-2127",
+      "proof": {
+        "path": "mathematics/fixed-map/native_geometric_code_joint_phase_two_positive_two_sided_purity_dephasing.md",
+        "sha256": "15909bbde6b44355f5d46ce8454732fd4f67a07c9ca48fa7a8e7e4ce27cddc0d"
+      },
+      "author": "spectral_breakthrough",
+      "author_numerical": {
+        "path": "computations/verification/verify_geometric_code_positive_signed_and_joint_purity.py",
+        "sha256": "bc9cbaa30360ff67f4a98fdb5e9a656c117383a1ab2bae3044ae8f546d94c656"
+      },
+      "independent_numerical": [
+        {
+          "path": "computations/verification/verify_independent_geometric_positive_code_pulses.py",
+          "sha256": "d894c3c5b9ada7421c62d7f8068eb7d7a6f2940e8081c20a62a87fc47f9e28eb",
+          "reviewer": "coherent_gap"
+        }
+      ],
+      "independent_reviews": [
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_12/reviews/primitive/independent_two_positive_code_signed_and_joint_phase_audit.md",
+          "sha256": "90099ee37632c2d942ec340d47f4270b363e83775be05288b4a55e50be25c08d",
+          "reviewer": "primitive_force",
+          "review_scope": "Exact scope of the source as defined in the signed review."
+        },
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_12/reviews/coherent/independent_geometric_positive_code_two_signed_theorems.md",
+          "sha256": "2b860135ad5dab5884585a9ac96c1d3dfecc9c00cade36461bff156aa5b5f6bc",
+          "reviewer": "coherent_gap",
+          "review_scope": "Exact scope of the source as defined in the signed review."
+        }
+      ],
+      "scoped_finite_lean": {
+        "path": "formalization/Bgs/NativeGeometricCodeTwoPositiveFinite.lean",
+        "sha256": "0174e11ee6c09e5a5605fa59b6f68e42e4180dae94a5a5866e43121a44231c8b"
+      },
+      "scope": "Using polynomial-rank balanced conductance in TRACE2126 and the preceding true code in this row, two-sided trace-one purity bounds give an O(N^{-a/2}) two-positive operator estimate even for an arbitrary jointly selected prefix coefficient, uniformly in the fixed suffix. An ordinary scalar trace costs N^2. The arbitrary-power and arbitrary-joint-coefficient conclusions are distinct and never combined.",
+      "direct_scientific_rows": [
+        "BGS-TRACE-2126"
+      ],
+      "same_row_original_sources": [
+        {
+          "path": "mathematics/fixed-map/native_geometric_code_same_positive_signed_trace_dephasing.md",
+          "sha256": "ae93b1c76d04ccb4203d288151dc1ecf0e6f5a41139b8189a35927809cdd1cdf"
+        }
+      ],
+      "external_identities_added": []
+    },
+    {
+      "claim": "BGS-TRACE-2128",
+      "proof": {
+        "path": "mathematics/fixed-map/four_leg_high_rank_countermodels_despite_small_set_expansion.md",
+        "sha256": "891b7511a8d4ac8195311845aa80895c343ebe1901f056970868080458561034"
+      },
+      "author": "primitive_force",
+      "author_numerical": {
+        "path": "computations/verification/verify_four_leg_high_rank_countermodels.py",
+        "sha256": "4c06ce3c0614840ef64721e69420619aeab24cd11d5b7ff00e2644284944130e"
+      },
+      "independent_numerical": [
+        {
+          "path": "computations/verification/verify_product_twirl_commutant_countermodel_independent.py",
+          "sha256": "98395ebabc6d35d5f5a1c28cdac1aae08971e36f8b6e94bb02e8ff28e59c0f6f",
+          "reviewer": "handoff_independent_integration"
+        },
+        {
+          "path": "computations/verification/verify_high_rank_countermodels_independent.py",
+          "sha256": "cd99df9abcd4d102b162b0dcdddb3d20e636e31aae9f0f6cf4844e26129d0cd4",
+          "reviewer": "inverse_native"
+        }
+      ],
+      "independent_reviews": [
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_12/reviews/handoff/independent_product_twirl_commutant_countermodel_review.md",
+          "sha256": "f8a5065f4c9196f9b94330400d59fe5da7d72fd30a5e434a87b9a5d8f43cffe6",
+          "reviewer": "handoff_independent_integration",
+          "review_scope": "Exact scope of the source as defined in the signed review."
+        },
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_12/reviews/inverse/high_rank_countermodels_second_independent_audit.md",
+          "sha256": "a69af10f2d0acb8fa86f016ccee51cc904f7144fc96970a40dc9bc3fa3696d1d",
+          "reviewer": "inverse_native",
+          "review_scope": "Exact scope of the source as defined in the signed review."
+        }
+      ],
+      "scoped_finite_lean": {
+        "path": "formalization/Bgs/FourLegHighRankCountermodelsFinite.lean",
+        "sha256": "74bc57c5f53711d713803bf0e7ba04df6834b13a983259602bfa076d406911cd"
+      },
+      "scope": "Standalone nonnative product-Haar and finite ordinary-Weyl scope guards: exact one-copy and two-positive smallness, and for product-Haar small-set expansion through all ranks o(N^2), even with fourth moment at most four and four surviving singular values, do not eliminate high-rank balanced invariants beyond the two global pairings. It is not a construction or counterexample for the literal physical map.",
+      "direct_scientific_rows": [],
+      "same_row_original_sources": [],
+      "external_identities_added": []
+    }
+  ],
+  "total_distinct_python": 5,
+  "total_distinct_lean": 2,
+  "proof_scope": "Exact finite kernels are not formalization of the asymptotic analytical statements."
+}
