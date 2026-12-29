@@ -1,0 +1,78 @@
+\subsection{Two-sided radial energy criterion by clipped circular rank costs}
+\paragraph{Scope.}
+The following companion to the radial logarithmic void-cost theorem
+applies to arbitrary circular spectra with multiplicities, and in
+particular to the unchanged literal propagator. It is not a bound on
+the actual cost of that propagator. Retain the unfolded coordinates
+on the circle of length $N$, with ordered distances
+$v_{i,s}=u_{i+s}-u_i$, $1\le s\le N-1$, extending the labels by
+$u_{i+N}=u_i+N$. Fix $a>0$, set $L=\max(2,a)$, and use the radial
+potential $f(x)=-\log|1-e^{-a/N}e^{2\pi ix/N}|$ and its symmetric
+convex tangent minorant $g$ from the preceding proof. For a convex
+$C^1$ function $q$ set
+\[
+ B_q(v\mid s)=q(v)-q(s)-q'(s)(v-s),\qquad
+ \mathcal B(q)=\sum_{i=1}^{N}\sum_{s=1}^{N-1} B_q(v_{i,s}\mid s).
+\]
+Define $h_N$ to equal $-\log(2\sin(\pi x/N))$ on $[L,N-L]$,
+extended by the tangents at the two endpoints. Uniformly over all such
+spectra and all sufficiently large $N$ there exist positive constants
+depending only on $a$ such that
+\[
+ E_{N,a}\asymp_a N+\mathcal B(g)\asymp_a N+\mathcal B(h_N).
+\]
+Thus a positive order-$N$ radial energy bound holds precisely when
+the full clipped circular rank cost has order at most $N$. The
+criterion includes compression and dilation, not merely a selected
+family of pairs.
+
+\paragraph{Proof.}
+The lower comparison follows from the preceding minorant bound
+$\mathcal B(g)\le E_{N,a}+C_aN$ and the elementary universal floor
+$E_{N,a}\ge e^{-2a}N/4$ (TRACE-1846).
+For the upper comparison, the exact radial Fourier expansion and
+rank-sum identity $\sum_i v_{i,s}=Ns$ give
+\[
+ E_{N,a}=E_{\mathrm{clock},a}+\mathcal B(g)
+ +\sum_{i,s}(f-g)(v_{i,s})-N\sum_s(f-g)(s).
+\]
+The final term is nonpositive. The residual $f-g$ is nonnegative,
+bounded by $C_a$ uniformly in $N$, and supported in
+$[0,L]\cup[N-L,N]$. Reflect any ordered pair in its shorter spatial
+arc if necessary, replacing $(v,s)$ by $(N-v,N-s)$ with the other
+endpoint as starting label. Both the residual and its Bregman entry
+are preserved by this reflection. The compressed-rank estimate
+proved above gives
+\[
+ B_g(v\mid s)\ge\log(s/\max(v,L))-C'_a
+ \qquad(0\le v\le N/2).
+\]
+Choose an integer $S_0>L\exp(C'_a+1)$. Pairs whose reflected
+rank is $s<S_0$ number at most $2NS_0$, because a fixed starting
+label and a fixed rank specify just one ordered pair and reflection
+has at most two preimages. Every other contributing pair pays at
+least one unit in its own Bregman entry. There are at most
+$\mathcal B(g)$ such pairs, including repeated-label geometries.
+Consequently the residual sum is at most
+$C_a(2NS_0+\mathcal B(g))$. As the exact clock energy is
+$-N\log(1-e^{-a})$, the upper comparison follows.
+
+Finally put $u=\sin^2(\pi x/N)$ and $y=\sinh^2(a/(2N))$ on
+the core $[L,N-L]$. Direct differentiation gives
+\[
+ \frac{g''(x)}{h_N''(x)}
+ =\frac{1-(y/u)\cos(2\pi x/N)}{(1+y/u)^2}.
+\]
+Since $\sin(\pi x/N)\ge2\min(x,N-x)/N$ and $L\ge a$,
+one has $y/u\le1/8$ for sufficiently large $N$.
+The ratio lies between fixed positive constants; off the core both
+second derivatives vanish. Both functions have continuous first
+derivatives, so integrating their curvature with the nonnegative
+Bregman weight gives uniform two-sided comparison entry by entry
+and hence after summation. No pole at a repeated root is involved.
+
+For the literal native map, the exact static-exterior determinant
+identity of TRACE-1846 at radius $e^{-a/N}$ transfers this criterion
+to the true static determinant log deficit up to $O_a(N/\log N)$.
+The known short-clock envelope and the rank-$(N-1)$ Schur transfer
+do not establish the needed order-$N$ clipped rank budget.
