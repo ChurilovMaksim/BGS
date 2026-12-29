@@ -253,6 +253,13 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    # Dirac TRACE2269–2273 reviewed standalone finite controls.
+    'verify_unmarked_two_band',
+    'verify_unmarked_physical_contact',
+    'verify_unmarked_global_hermite',
+    'verify_unmarked_exact_return_section',
+    'verify_native_physical_weyl_gradient_planck_bott',
+    'verify_native_trace_norm_microscopic_projector_intertwining',
     # Dirac TRACE2264–2268 reviewed standalone finite controls.
     'verify_native_subplanck_symbol_bott_exclusion',
     # Dirac TRACE2248 exact standalone replays, independently checked 2026-12-29.

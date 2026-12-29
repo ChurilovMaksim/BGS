@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2205 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2268.**
-Доказано в заявленном объёме: 2134; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2210 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2273.**
+Доказано в заявленном объёме: 2139; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2273](mathematics/fixed-map/registration_trace_2273.md) | Finite torus periodic character classification and physical half-Bloch microscopic transport separation | proved |
+| [BGS-TRACE-2272](mathematics/fixed-map/registration_trace_2272.md) | Native microscopic spectral subspace quantum ergodicity and logarithmic two-generator spectral stability; physical coherent-scale Bott exclusion and microscopic resolvent stability | proved |
+| [BGS-TRACE-2271](mathematics/fixed-map/registration_trace_2271.md) | All fixed smooth controlled words can miss order-one canonical energy; two-symbol actual static intertwiner reconstruction | proved |
+| [BGS-TRACE-2270](mathematics/fixed-map/registration_trace_2270.md) | Literal two-band full unmarked pin algebraic openness, exact physical Hermite interpolation and return-section law | proved |
+| [BGS-TRACE-2269](mathematics/fixed-map/registration_trace_2269.md) | Complete actual all-lap signed Euler parity and unmatched primitive-charge central law; full count-cardinality tomography and a strictly negative actual integrated gap shell | proved |
 | [BGS-TRACE-2268](mathematics/fixed-map/registration_trace_2268.md) | Actual finite parity and uncensored pair deficit through 41^33 and higher-order layered Cayley transport | proved |
 | [BGS-TRACE-2267](mathematics/fixed-map/registration_trace_2267.md) | Actual unprobed short-clock trace signal and sharp Heisenberg instability despite complete controlled short-data agreement | proved |
 | [BGS-TRACE-2266](mathematics/fixed-map/registration_trace_2266.md) | Calibrated controlled periodic-character identification and exact one-clock quantum-only operator tomography | proved |
@@ -139,11 +144,6 @@ $$
 | [BGS-TRACE-2260](mathematics/fixed-map/registration_trace_2260.md) | Controlled ordinary spectral traces recover individual periodic orbit stability and relative action, and directed quantum commutator tomography of the classical map | proved |
 | [BGS-TRACE-2259](mathematics/fixed-map/registration_trace_2259.md) | Genuine Planck radial winding Haar law and all polynomial measurements of true W6 intensity | proved |
 | [BGS-TRACE-2258](mathematics/fixed-map/registration_trace_2258.md) | Weak Sine₂ forces an explicit half-frame spectral-density lower bound and optimal chronological innovation energies | proved |
-| [BGS-TRACE-2257](mathematics/fixed-map/registration_trace_2257.md) | Reciprocal-energy clock stability and period-one cyclic-factor obstruction to every mixing unmarked local limit | proved |
-| [BGS-TRACE-2256](mathematics/fixed-map/registration_trace_2256.md) | Actual periodic-character equivalence of unmarked microscopic smooth quantizations; winding gauge and factorial even-jet determinacy | proved |
-| [BGS-TRACE-2255](mathematics/fixed-map/registration_trace_2255.md) | True native W6 superlinear angular and polynomial radial joint laws and the functional winding transition | proved |
-| [BGS-TRACE-2254](mathematics/fixed-map/registration_trace_2254.md) | Full unmarked microscopic crystal rigidity from sharp Nyquist extremality and one self-consistent half-frame residual | proved |
-| [BGS-TRACE-2253](mathematics/fixed-map/registration_trace_2253.md) | Multipole reciprocal CUE boundary classification, sharp typical scale and necessary energy divergence for any weak Sine₂ spectrum | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
