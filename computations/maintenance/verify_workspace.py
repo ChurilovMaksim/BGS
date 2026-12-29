@@ -253,6 +253,8 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    # Dirac TRACE2279–2283 reviewed standalone finite controls.
+    'verify_native_parity_abel_rank_tail_ui_criterion',
     # Dirac TRACE2274–2278 reviewed standalone finite controls.
     'verify_native_trace_norm_effect_cayley_refinement',
     'verify_unmarked_effective_escape_floor',

@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2215 registered claims; latest TRACE: BGS-TRACE-2278.**
-Proved at stated scope: 2144; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2220 registered claims; latest TRACE: BGS-TRACE-2283.**
+Proved at stated scope: 2149; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2283](mathematics/fixed-map/registration_trace_2283.md) | Global parity BV and whole-spectrum sharp rank-sparse instability at exact native prefix | proved |
+| [BGS-TRACE-2282](mathematics/fixed-map/registration_trace_2282.md) | True fixed-coupling spectral transport path length and positive unfolded endpoint barrier | proved |
+| [BGS-TRACE-2281](mathematics/fixed-map/registration_trace_2281.md) | Actual rational-window count lattice and quantitative unit-void separation for the fixed unmarked pin | proved |
+| [BGS-TRACE-2280](mathematics/fixed-map/registration_trace_2280.md) | Exact parity–Abel rank-tail uniform-integrability criterion and full signed recovery of unbounded count-square tails | proved |
+| [BGS-TRACE-2279](mathematics/fixed-map/registration_trace_2279.md) | Quadratic charged-primitive curvature isolates the actual full signed post-Heisenberg complement at moderate radial scale | proved |
 | [BGS-TRACE-2278](mathematics/fixed-map/registration_trace_2278.md) | Sharp all odd prime-tower uncensored canonical harmonic transport in growing weak coupling and fixed mesoscopic gauge refinement | proved |
 | [BGS-TRACE-2277](mathematics/fixed-map/registration_trace_2277.md) | Actual complete canonical prime-band separation with finite density estimates and certified 51-digit witnesses | proved |
 | [BGS-TRACE-2276](mathematics/fixed-map/registration_trace_2276.md) | Actual effective Archimedean polynomial escape for full Heisenberg pair and exponential-band paraorthogonal comparisons | proved |
@@ -139,11 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2270](mathematics/fixed-map/registration_trace_2270.md) | Literal two-band full unmarked pin algebraic openness, exact physical Hermite interpolation and return-section law | proved |
 | [BGS-TRACE-2269](mathematics/fixed-map/registration_trace_2269.md) | Complete actual all-lap signed Euler parity and unmatched primitive-charge central law; full count-cardinality tomography and a strictly negative actual integrated gap shell | proved |
 | [BGS-TRACE-2268](mathematics/fixed-map/registration_trace_2268.md) | Actual finite parity and uncensored pair deficit through 41^33 and higher-order layered Cayley transport | proved |
-| [BGS-TRACE-2267](mathematics/fixed-map/registration_trace_2267.md) | Actual unprobed short-clock trace signal and sharp Heisenberg instability despite complete controlled short-data agreement | proved |
-| [BGS-TRACE-2266](mathematics/fixed-map/registration_trace_2266.md) | Calibrated controlled periodic-character identification and exact one-clock quantum-only operator tomography | proved |
-| [BGS-TRACE-2265](mathematics/fixed-map/registration_trace_2265.md) | Sharp sparse full signed Euler retuning under exact finite spectral closure and atomic weighted cost | proved |
-| [BGS-TRACE-2264](mathematics/fixed-map/registration_trace_2264.md) | Exact circular spectral self-translation, periodic local limits and native topological roughness of almost-commuting order shifts; sub-Planck index exclusion and second-order spectral rigidity | proved |
-| [BGS-TRACE-2263](mathematics/fixed-map/registration_trace_2263.md) | Layered transport controls complete uncensored pair law and literal native half-frame predictor obstruction through dimension 41^31 | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

@@ -1433,3 +1433,8 @@ import Bgs.NativePrimeCanonicalDichotomyFinite
 import Bgs.NativePrimeCriticalPhysicalWitnessesFinite
 import Bgs.NativePrimeTowerCanonicalHarmonicFinite
 import Bgs.NativeMesoscopicGaugeHarmonicFinite
+import Bgs.NativeQuadraticCardinalityFinite
+import Bgs.NativeParityAbelRankTailFinite
+import Bgs.W6RationalWindowCountLattice
+import Bgs.NativeFixedCouplingPathLengthFinite
+import Bgs.NativeGlobalParityBVRankSurgeryFinite
