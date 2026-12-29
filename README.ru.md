@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2225 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2288.**
-Доказано в заявленном объёме: 2154; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2229 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2292.**
+Доказано в заявленном объёме: 2158; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,10 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2292](mathematics/fixed-map/registration_trace_2292.md) | Sparse physical Hölder scalar cocycle retuning rigidity for exact all-lap W6 traces | proved |
+| [BGS-TRACE-2291](mathematics/fixed-map/registration_trace_2291.md) | Sharp square-root charged-cardinality threshold for unweighted void jets and exact geometric moment ambiguity | proved |
+| [BGS-TRACE-2290](mathematics/fixed-map/registration_trace_2290.md) | Quantitative multicarrier Bragg convolution and phase coherence at critical unit void | proved |
+| [BGS-TRACE-2289](mathematics/fixed-map/registration_trace_2289.md) | Radial logarithmic unit-void energy cost, complete off-integer profile barrier and exact clipped rank geometry | proved |
 | [BGS-TRACE-2288](mathematics/fixed-map/registration_trace_2288.md) | Actual single-void cardinality-two pair readout and quantitative physical signed pair moment stability | proved |
 | [BGS-TRACE-2287](mathematics/fixed-map/registration_trace_2287.md) | Explicit individual second-clock crossover and certified fixed-coupling transport separation near the 41^51 level | proved |
 | [BGS-TRACE-2286](mathematics/fixed-map/registration_trace_2286.md) | Sharp logarithmic discriminant cost for positive off-integer bands at vanishing physical unit void | proved |
@@ -140,10 +144,6 @@ $$
 | [BGS-TRACE-2279](mathematics/fixed-map/registration_trace_2279.md) | Quadratic charged-primitive curvature isolates the actual full signed post-Heisenberg complement at moderate radial scale | proved |
 | [BGS-TRACE-2278](mathematics/fixed-map/registration_trace_2278.md) | Sharp all odd prime-tower uncensored canonical harmonic transport in growing weak coupling and fixed mesoscopic gauge refinement | proved |
 | [BGS-TRACE-2277](mathematics/fixed-map/registration_trace_2277.md) | Actual complete canonical prime-band separation with finite density estimates and certified 51-digit witnesses | proved |
-| [BGS-TRACE-2276](mathematics/fixed-map/registration_trace_2276.md) | Actual effective Archimedean polynomial escape for full Heisenberg pair and exponential-band paraorthogonal comparisons | proved |
-| [BGS-TRACE-2275](mathematics/fixed-map/registration_trace_2275.md) | Physical all-Weyl ordered path microscopic operator stability, shrinking radial corridor and sharp trace-norm Cayley transfer | proved |
-| [BGS-TRACE-2274](mathematics/fixed-map/registration_trace_2274.md) | Regulator-free literal parity curvature determines pair correlations and finite spectrum, with sharp variation obstruction | proved |
-| [BGS-TRACE-2273](mathematics/fixed-map/registration_trace_2273.md) | Finite torus periodic character classification and physical half-Bloch microscopic transport separation | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

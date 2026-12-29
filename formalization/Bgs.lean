@@ -1444,3 +1444,7 @@ import Bgs.GapDiscriminantBudgetFinite
 import Bgs.SecondClockCrossoverFinite
 import Bgs.NativeSingleVoidCardinalityTwoFinite
 import Bgs.NativeSignedPairMomentFinite
+import Bgs.NativeRadialVoidBudgetFinite
+import Bgs.NativeMulticarrierBraggFinite
+import Bgs.NativeSquareRootVoidJetFinite
+import Bgs.W6SparsePhysicalCircleCocycleRigidity
