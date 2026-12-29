@@ -1,0 +1,8 @@
+# Review of external inputs, 29 December 2026
+
+Three new external mathematical contracts have been explicitly admitted and pinned. Primary versions checked independently by root and research reviewers; earlier 173 identity fields and observations remain unchanged. The exact direct/transitive claim graph is recomputed.
+
+- EXT-AGL-2000-CYCLIC-FACTOR: Aizenman, Goldstein, Lebowitz, arXiv:math-ph/0007022v2, Theorem 2.1, pp.7–8, equations (2.7)–(2.9), Definition 2.1 / equation (2.1). Unit point-charge multiples and uniformly tight centered interval charges at rho=1 suffice without ergodicity; continuous shift cyclic factor period one. The native reciprocal-energy inequality and limit hypotheses are separately proved.
+- EXT-DLW-2007-S1-LIVSIC: de la Llave and Windsor, arXiv:0711.3229v2, Theorem 3.1 & Remark 3.2, p.10, equations (7)–(9). For the smooth scalar circle cocycle, periodic products imply Holder transfer, invariant metric removes localization condition. Determinant integer and quantum phase transport are internal.
+- EXT-DLMM-1985-SMOOTH-LIVSIC: de la Llave, Marco, Moriyon, Bull. AMS 12 (1985), 91–94, DOI 10.1090/S0273-0979-1985-15298-X, Theorem 1 p.92. Exact primary announcement statement: smooth RHS and zero periodic sums over transitive smooth Anosov imply smooth solution; full Annals 123 (1986) is corroborating extended reference without assigned theorem number.
+- EXT-PP-1990, EXT-BOWEN-1975-GIBBS-ANOSOV, EXT-KALININ-2011, EXT-ADLER-1996: existing fixed Markov and pressure/nonlattice framework, physical W6 joint and winding functional estimates internal. EXT-SOSH-2000 existing sine DPP reference, no native spectral result imported.

@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2190 registered claims; latest TRACE: BGS-TRACE-2253.**
-Proved at stated scope: 2119; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2195 registered claims; latest TRACE: BGS-TRACE-2258.**
+Proved at stated scope: 2124; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2258](mathematics/fixed-map/registration_trace_2258.md) | Weak Sine₂ forces an explicit half-frame spectral-density lower bound and optimal chronological innovation energies | proved |
+| [BGS-TRACE-2257](mathematics/fixed-map/registration_trace_2257.md) | Reciprocal-energy clock stability and period-one cyclic-factor obstruction to every mixing unmarked local limit | proved |
+| [BGS-TRACE-2256](mathematics/fixed-map/registration_trace_2256.md) | Actual periodic-character equivalence of unmarked microscopic smooth quantizations; winding gauge and factorial even-jet determinacy | proved |
+| [BGS-TRACE-2255](mathematics/fixed-map/registration_trace_2255.md) | True native W6 superlinear angular and polynomial radial joint laws and the functional winding transition | proved |
+| [BGS-TRACE-2254](mathematics/fixed-map/registration_trace_2254.md) | Full unmarked microscopic crystal rigidity from sharp Nyquist extremality and one self-consistent half-frame residual | proved |
 | [BGS-TRACE-2253](mathematics/fixed-map/registration_trace_2253.md) | Multipole reciprocal CUE boundary classification, sharp typical scale and necessary energy divergence for any weak Sine₂ spectrum | proved |
 | [BGS-TRACE-2252](mathematics/fixed-map/registration_trace_2252.md) | True native W6 multivariate sharp local large deviations, microcanonical Brownian bridge and polynomial radial resolution | proved |
 | [BGS-TRACE-2251](mathematics/fixed-map/registration_trace_2251.md) | Gaussian ordered spectral transport over the complete infinite-dimensional smooth perturbation ball of the literal spectrum | proved |
@@ -139,11 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2245](mathematics/fixed-map/registration_trace_2245.md) | Exact native algebraic charge-measurement rank, inverse secular pinning and explicit cubic 41-adic rank floor | proved |
 | [BGS-TRACE-2244](mathematics/fixed-map/registration_trace_2244.md) | Brownian microscopes and realized quadratic variation of a single genuine Heisenberg pulse; sharp maximal universal Gaussian slope | proved |
 | [BGS-TRACE-2243](mathematics/fixed-map/registration_trace_2243.md) | Exact reciprocal symmetric-power energy, sharp circular-beta collision tail and CUE boundary Palm collapse | proved |
-| [BGS-TRACE-2242](mathematics/fixed-map/registration_trace_2242.md) | Gaussian-action path moderate deviations of actual primitive trajectories inside a microscopic genuine complex W6 cell | proved |
-| [BGS-TRACE-2241](mathematics/fixed-map/registration_trace_2241.md) | The physical Sine₂ pair measure is equivalent to one Gaussian short-pulse path; uniform Gaussian replacement of the full unitary diagonal | proved |
-| [BGS-TRACE-2240](mathematics/fixed-map/registration_trace_2240.md) | Uniform complex long-trace waveform excludes isolated Dirichlet sites and forces a positive-jump shape for true band-fluctuation limits | proved |
-| [BGS-TRACE-2239](mathematics/fixed-map/registration_trace_2239.md) | A single microscopic maximal-occupancy criterion for one complete band fluctuation and its two-sided variance scale | proved |
-| [BGS-TRACE-2238](mathematics/fixed-map/registration_trace_2238.md) | Arbitrary-multiplicity confluent eigenvalue sampling at every nonzero algebraic native pin | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

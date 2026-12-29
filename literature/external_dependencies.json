@@ -3475,6 +3475,68 @@
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_hilbert_2226_2234.json#EXT-KONTOYIANNIS-HARREMOES-JOHNSON-2005-POISSON-ENTROPY",
       "dependency_role": "Independent Bernoulli count Poisson relative entropy estimate only, no native clock or heterogeneous comparison theorem.",
       "source_url": "https://arxiv.org/pdf/math/0211020"
+    },
+    {
+      "id": "EXT-AGL-2000-CYCLIC-FACTOR",
+      "authors": [
+        "Michael Aizenman",
+        "Sheldon Goldstein",
+        "Joel L. Lebowitz"
+      ],
+      "title": "Bounded Fluctuations and Translation Symmetry Breaking in One-Dimensional Particle Systems",
+      "identifier": "arXiv:math-ph/0007022v2; J. Stat. Phys. 103, 601 (2001)",
+      "pinned_version": "arXiv:math-ph/0007022v2, 3 November 2000, primary author PDF",
+      "locator": "Theorem 2.1, printed / PDF pp.7–8, equations (2.7)–(2.9); Definition 2.1 and equation (2.1), p.6; proof p.19.",
+      "checked_on": "2026-12-29",
+      "mapping": "For a translation-invariant integer-valued point-charge law on the line, uniformly tight centered interval charges at nonzero mean charge density imply a measurable cyclic factor of period charge quantum/density; no ergodicity assumed. TRACE2257 applies e=rho=1 after internally obtaining ordinary unmarked interval-count tightness from reciprocal energy and checking limit intensity. This does not imply the weak law of the actual fixed map.",
+      "project_sources": [
+        "mathematics/fixed-map/reciprocal_energy_finite_clock_scale_forces_cyclic_factor.md",
+        "evidence/research/dirac_2254_2258_20261229/metadata_reconciliation.md"
+      ],
+      "dependency_role": "Cyclic-factor theorem for tight interval charge deviations only.",
+      "source_url": "https://arxiv.org/pdf/math-ph/0007022v2",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_dirac_2254_2258.json#EXT-AGL-2000-CYCLIC-FACTOR"
+    },
+    {
+      "id": "EXT-DLW-2007-S1-LIVSIC",
+      "authors": [
+        "Rafael de la Llave",
+        "Alistair Windsor"
+      ],
+      "title": "Livšic Theorems for Non-Commutative Groups including Diffeomorphism Groups and Results on the Existence of Conformal Structures for Anosov Systems",
+      "identifier": "arXiv:0711.3229v2",
+      "pinned_version": "Primary arXiv:0711.3229v2, 22 November 2007",
+      "locator": "Section 3, Theorem 3.1 and Remark 3.2, equations (7)–(9), printed/PDF p.10.",
+      "checked_on": "2026-12-29",
+      "mapping": "For the transitive smooth Anosov map and smooth S^1 cocycle with trivial periodic products, the compact-circle invariant metric satisfies localization, and a Hölder transfer exists, up to convention inversion. TRACE2256 needs only this scalar compact-circle case; winding extraction, smooth lifting and exact quantum determinant residual are separate.",
+      "project_sources": [
+        "mathematics/fixed-map/native_periodic_character_microscopic_equivalence_v2.md",
+        "evidence/research/dirac_2254_2258_20261229/metadata_reconciliation.md"
+      ],
+      "dependency_role": "Compact commutative circle Livsic existence, not smooth regularity or quantum spectrum.",
+      "source_url": "https://arxiv.org/pdf/0711.3229v2",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_dirac_2254_2258.json#EXT-DLW-2007-S1-LIVSIC"
+    },
+    {
+      "id": "EXT-DLMM-1985-SMOOTH-LIVSIC",
+      "authors": [
+        "Rafael de la Llave",
+        "José Manuel Marco",
+        "Roberto Moriyón"
+      ],
+      "title": "Canonical perturbation theory of Anosov systems, and regularity results for the Livsic cohomology equation",
+      "identifier": "DOI:10.1090/S0273-0979-1985-15298-X",
+      "pinned_version": "Bull. Amer. Math. Soc. (N.S.) 12(1) (1985), 91–94, primary author research announcement; expanded Annals 123 (1986), 537–611, DOI 10.2307/1971334.",
+      "locator": "Theorem 1, printed p.92 (PDF p.2 of the author announcement); smooth real cohomology equation for transitive smooth Anosov diffeomorphism and zero periodic sums.",
+      "checked_on": "2026-12-29",
+      "mapping": "After removing the circle character, the real periodic smooth right-hand side has zero sums and a continuous transfer. The verified scalar regularity statement supplies a smooth transfer. The 1986 full paper is an expanded reference; no printed theorem/page number assigned to that version. TRACE2256 proves the exact quantum winding scalar and spectral comparison internally.",
+      "project_sources": [
+        "mathematics/fixed-map/native_periodic_character_microscopic_equivalence_v2.md",
+        "evidence/research/dirac_2254_2258_20261229/metadata_reconciliation.md"
+      ],
+      "dependency_role": "Smooth scalar Livsic regularity only.",
+      "source_url": "https://artefacts-discovery.researcher.life/full_text/DA-2/c5/c5c52b9f0d5131449f00c633859b50a4/full_text/da98b9dd0e975b62d926792b96073f2c.pdf#page=2",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_dirac_2254_2258.json#EXT-DLMM-1985-SMOOTH-LIVSIC"
     }
   ]
 }
