@@ -1,5 +1,6 @@
 """Finite exact rearrangement, generalized powers and calendar obstruction controls. Not a proof of the analytic native spectral theorem."""
-if not __debug__: raise RuntimeError('optimized Python prohibited')
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as Q
 from itertools import product, permutations, combinations
 import math,json,random

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Finite layer/Clark construction and exact/rejected shortcuts; no asymptotic inference."""
-if not __debug__: raise RuntimeError('Assertions required; optimized execution is not validation.')
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as F
 from itertools import product
 import numpy as np

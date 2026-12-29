@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Exact finite mixed-sign Schur--Weyl, singlet support, small-phase and induction-tail controls."""
-if not __debug__:raise RuntimeError("Run without -O/-OO.")
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import itertools,math,json
 import numpy as np
 from fractions import Fraction as Q

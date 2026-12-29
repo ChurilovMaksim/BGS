@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Finite block-leading coefficients, actual native confluent samples, sharp proper confluent countermodels."""
-if not __debug__: raise RuntimeError('optimized Python disables verification')
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import math, json, itertools as it
 from collections import defaultdict
 from fractions import Fraction as Q

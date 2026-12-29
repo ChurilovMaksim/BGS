@@ -2,7 +2,8 @@
 """Finite controls for coset censoring and many-channel binomial/Poisson likelihood.
 Not a finite-clock certification for the native dynamics, nor a proof of the CLT.
 """
-if not __debug__: raise RuntimeError('optimized Python disables verification')
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import itertools as I, math, json, statistics
 from collections import Counter
 from fractions import Fraction as F

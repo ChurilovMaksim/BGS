@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Finite arithmetic, Fourier relator, word Taylor and slope tests only."""
 if not __debug__:
-    raise RuntimeError("The verification requires assertions; do not use -O or -OO.")
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from collections import Counter
 import cmath
 from fractions import Fraction as Q

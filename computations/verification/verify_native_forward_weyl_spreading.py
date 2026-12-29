@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Finite cubic packet, cone/area and native-mechanics tests, not proofs of asymptotic bounds."""
-if not __debug__:raise RuntimeError('Assertions required; optimized execution is not validation.')
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from itertools import product
 from fractions import Fraction as F
 from math import pi,exp,comb

@@ -1,5 +1,15 @@
 # Theorem families and their limits
 
+## 2026-12-29: Reciprocal energy, genuine pulse paths, algebraic charge rank, primitive W6 tails, and mixed quantum entropy
+
+- **BGS-TRACE-2243 (proved):** [Exact reciprocal symmetric-power energy, sharp circular-beta collision tail and CUE boundary Palm collapse](../mathematics/fixed-map/registration_trace_2243.md). Every simple odd circular spectrum, including the actual 41-power tower: exact all-degree positive energy, sharp clock minimum, uniform normalized high-frequency tail and weighted neighbor transport. Circular-beta collision tails are fixed-N reference laws; CUE reciprocal mass convergence is for Haar only, arbitrary deterministic radial mixtures and fixed positive integer power. No native unweighted local law.
+- **BGS-TRACE-2244 (proved):** [Brownian microscopes and realized quadratic variation of a single genuine Heisenberg pulse; sharp maximal universal Gaussian slope](../mathematics/fixed-map/registration_trace_2244.md). Literal 41-power tower and one shared balanced-design pulse: moving sublogarithmic Brownian windows, empirical self-averaging, independence of normalized global path, actual realized quadratic variation for mesh o(log N), and independent standard normal macroscopic slope. Exact-prefix simple passive completions establish sharpness and maximal common covariance kernel even near minimum pair occupancy; they are not counterexamples to the literal map. The Sine pair law and actual residual covariance remain open.
+- **BGS-TRACE-2245 (proved):** [Exact native algebraic charge-measurement rank, inverse secular pinning and explicit cubic 41-adic rank floor](../mathematics/fixed-map/registration_trace_2245.md). For actual odd native spectra on the stated simple levels and fixed algebraic coupling, arbitrary balanced integer charge observations have exact differential/transcendence rank; inverse secular ratios and canonical V_N have a sharp algebraic information threshold. Multilevel Hall-exterior rank includes the explicit 8n bound and a cubic valuation floor B(n). These are exact algebraic rank and nonresonance statements, not numerical conditioning or asymptotic evaluation of V_N.
+- **BGS-TRACE-2246 (proved):** [Sharp radial moderate tails at Planck angular resolution for genuine native W6 coefficients](../mathematics/fixed-map/registration_trace_2246.md). Actual rooted least-period primitive coefficients at fixed literal map, odd N<m<2N, fixed compact real positive Gibbs/modulus tilts and nonnegative angular detectors of degree cN: uniform conditional Berry–Esseen, fixed radial bandwidth independence and sharp relative moderate-deviation prefactors for t=o(1), |t|sqrt(m) to infinity, and genuinely signed opposite sectors. No unfiltered signed residual or physical Sine law.
+- **BGS-TRACE-2247 (proved):** [Rank-sensitive mixed quantum entropy and level-two scarcity of exceptional actual quantum states](../mathematics/fixed-map/registration_trace_2247.md). Literal torus map at all odd dimensions and every fixed tensor order, positive approximately invariant density matrices with log N times trace defect tending to zero: entropy-rank pressure deficit, orthogonal quasimode level-two count and area-marginal finite-to-one graph restriction. Applies to absolute constrained gap eigenstate count; no relative microscopic gap abundance, missing signed complement or Sine law.
+
+Independent reviews: [evidence/research/dirac_2243_2247_20261229](../evidence/research/dirac_2243_2247_20261229/README.md).
+
 The integral flux of two actual native winding holonomies rules out approximating them jointly by arbitrary nontrivial tensor factorizations; its amplified form bounds the number of unavoidable singular discrepancies. For the literal W6 residual, a positive analytic observation with uniform finite-window coverage permits complete signed deletion of the low-hit long-singleton refinement on either shore. This controls the full marked signed subtotal, not a sharp individual orbit class, its complementary interference, or the unmarked value. A separate geometric argument extracts a globally defined near-parallel bundle section on supermacroscopic real leaf segments from a broad near-extremal input, without claiming a full balanced gap. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
 
 On actual compatible codes of almost full exponential entropy, factored per-coordinate phases have arbitrary inverse-power signed two-positive return suppression, whereas arbitrary joint phases have a separate fixed inverse-power operator bound furnished by two-sided purity. Neither estimate evaluates the single all-zero return. A distinct nonnative comparison shows these families of tests alone cannot rule out high-rank balanced invariants. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
@@ -1279,7 +1289,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2179 registered claims: 2108 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2184 registered claims: 2113 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1446,7 +1456,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2069 claims)
+### TRACE family (2074 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3519,5 +3529,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2240` | **PROVED** | Uniform complex long-trace waveform excludes isolated Dirichlet sites and forces a positive-jump shape for true band-fluctuation limits |
 | `BGS-TRACE-2241` | **PROVED** | The physical Sine₂ pair measure is equivalent to one Gaussian short-pulse path; uniform Gaussian replacement of the full unitary diagonal |
 | `BGS-TRACE-2242` | **PROVED** | Gaussian-action path moderate deviations of actual primitive trajectories inside a microscopic genuine complex W6 cell |
+| `BGS-TRACE-2243` | **PROVED** | Exact reciprocal symmetric-power energy, sharp circular-beta collision tail and CUE boundary Palm collapse |
+| `BGS-TRACE-2244` | **PROVED** | Brownian microscopes and realized quadratic variation of a single genuine Heisenberg pulse; sharp maximal universal Gaussian slope |
+| `BGS-TRACE-2245` | **PROVED** | Exact native algebraic charge-measurement rank, inverse secular pinning and explicit cubic 41-adic rank floor |
+| `BGS-TRACE-2246` | **PROVED** | Sharp radial moderate tails at Planck angular resolution for genuine native W6 coefficients |
+| `BGS-TRACE-2247` | **PROVED** | Rank-sensitive mixed quantum entropy and level-two scarcity of exceptional actual quantum states |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

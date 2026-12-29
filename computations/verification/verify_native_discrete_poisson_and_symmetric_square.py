@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Independent exact finite schedules, stable pair metric, negative controls and native analytic checks."""
-if not __debug__:raise RuntimeError("Run without -O/-OO.")
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as Q
 import itertools,math,random,json,mpmath as mp
 from collections import Counter

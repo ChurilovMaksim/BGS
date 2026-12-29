@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-if not __debug__:raise RuntimeError('run without optimization')
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as Q
 from math import factorial as fa,comb,prod
 from itertools import product

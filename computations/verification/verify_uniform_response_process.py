@@ -1,5 +1,6 @@
 """Finite discrete matrix/circle, signed independent-moment and interpolation controls."""
-if not __debug__:raise RuntimeError('optimized Python unsupported')
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as F
 import numpy as np, math,itertools,collections,json,random
 cnt=collections.Counter();rng=random.Random(2228)

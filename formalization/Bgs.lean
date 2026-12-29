@@ -1331,3 +1331,12 @@ import Bgs.NativeWaveformPositiveJumpFinite
 import Bgs.NativeWholeDiagonalSinePathFinite
 import Bgs.W6TrueOrbitLevelTwoFinite
 import Bgs.W6TruePathModerateFinite
+import Bgs.ReciprocalSymmetricEnergyFinite
+import Bgs.ReciprocalCollisionTailFinite
+import Bgs.ReciprocalPalmFinite
+import Bgs.NativePulseBrownianVariationFinite
+import Bgs.NativeMaximalGaussianSlopeFinite
+import Bgs.NativeChargeRankInverseSecularFinite
+import Bgs.NativeCubicDigitRankFinite
+import Bgs.W6PlanckAngularTiltFinite
+import Bgs.NativeMixedQuantumEntropyFinite

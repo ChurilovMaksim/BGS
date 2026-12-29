@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Sample-support norm controls and a genuine non-rejection Weyl-closure bridge sampler."""
-if not __debug__:raise RuntimeError('run without optimization')
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from collections import Counter
 from fractions import Fraction as Q
 from itertools import product,permutations

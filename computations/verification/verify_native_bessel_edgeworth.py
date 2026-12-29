@@ -1,5 +1,6 @@
 """Finite Edgeworth identities and centered binomial regressions; no limit certified by finite data."""
-if not __debug__:raise RuntimeError('optimized Python prohibited')
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from collections import Counter
 from decimal import Decimal as D,getcontext
 from fractions import Fraction as Q

@@ -1,5 +1,6 @@
 """Finite two-block integral hyperbolic shadow with rational torus coordinates."""
-if not __debug__:raise RuntimeError('optimized Python prohibited')
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as Q
 from math import cos,sin,pi,hypot
 from collections import Counter

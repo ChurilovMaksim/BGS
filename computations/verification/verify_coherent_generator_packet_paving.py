@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Exact finite noncommuting moment, perturbation, and measurement controls.
 No finite control certifies the imported paving theorem, native limits, or BGS."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as F
 import json
-if not __debug__: raise RuntimeError('Assertions required; run without -O.')
 O=(F(),)*4;I=(F(1),F(),F(),F(1))
 def add(A,B):return tuple(x+y for x,y in zip(A,B))
 def sc(c,A):return tuple(c*x for x in A)

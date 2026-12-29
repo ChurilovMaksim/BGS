@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Finite calibration, strip/filter, true word and spectator tests, not proofs of quantum limits."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as F
 from itertools import product
 from collections import Counter
 from math import ceil,cos,log2,pi,sin
 from cmath import exp
 import json
-if not __debug__: raise RuntimeError('Assertions required; optimized execution is not validation.')
 
 def ceilq(z):return -((-z.numerator)//z.denominator)
 def nearest(z):return (2*z.numerator+z.denominator)//(2*z.denominator)

@@ -68759,6 +68759,217 @@
         "mathematics/fixed-map/native_true_w6_conditioned_trajectory_path_moderate_deviations.md"
       ],
       "boundary": "For fixed finite real Hölder observables, true odd-dimensional primitive roots in N<m<2N and fixed real positive Gibbs/modulus tilt. With steering cost B=o(a²), a=o(sqrt m), full functional MDP for centered Birkhoff paths in uniform topology, singular covariance allowed. Geometric signed pair action on opposite shores only for iterated cyclic neighborhoods. Not a conditional CLT, not full process BGS."
+    },
+    {
+      "id": "BGS-TRACE-2243",
+      "title": "Exact reciprocal symmetric-power energy, sharp circular-beta collision tail and CUE boundary Palm collapse",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2243.md",
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-2071"
+      ],
+      "dependency_scope": "Every simple odd circular spectrum, including the actual 41-power tower: exact all-degree positive energy, sharp clock minimum, uniform normalized high-frequency tail and weighted neighbor transport. Circular-beta collision tails are fixed-N reference laws; CUE reciprocal mass convergence is for Haar only, arbitrary deterministic radial mixtures and fixed positive integer power. No native unweighted local law. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2243_2247_20261229/MANIFEST.json",
+        "evidence/research/dirac_2243_2247_20261229/finite_replay.json",
+        "evidence/research/dirac_2243_2247_20261229/README.md",
+        "evidence/research/dirac_2243_2247_20261229/audits/2243/handoff-audit.md",
+        "evidence/research/dirac_2243_2247_20261229/audits/2243/audit_reciprocal_palm_independent.md",
+        "evidence/research/dirac_2243_2247_20261229/audits/2243/audit_reciprocal_toeplitz_moments.py",
+        "evidence/research/dirac_2243_2247_20261229/audits/2243/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_odd_reciprocal_edge_symmetric_energy_finite.py",
+        "computations/verification/verify_circular_beta_reciprocal_collision_tail.py",
+        "computations/verification/verify_cue_reciprocal_palm_moment_stability.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ReciprocalSymmetricEnergyFinite.lean",
+        "formalization/Bgs/ReciprocalCollisionTailFinite.lean",
+        "formalization/Bgs/ReciprocalPalmFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_reciprocal_pulse_charge_w6_entropy_2243_2247.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/odd_reciprocal_edge_symmetric_energy_and_sharp_clock_defect.md",
+        "mathematics/fixed-map/circular_beta_reciprocal_edge_energy_collision_tail.md",
+        "mathematics/fixed-map/cue_reciprocal_palm_trace_shift_and_boundary_mass_collapse.md"
+      ],
+      "boundary": "Every simple odd circular spectrum, including the actual 41-power tower: exact all-degree positive energy, sharp clock minimum, uniform normalized high-frequency tail and weighted neighbor transport. Circular-beta collision tails are fixed-N reference laws; CUE reciprocal mass convergence is for Haar only, arbitrary deterministic radial mixtures and fixed positive integer power. No native unweighted local law."
+    },
+    {
+      "id": "BGS-TRACE-2244",
+      "title": "Brownian microscopes and realized quadratic variation of a single genuine Heisenberg pulse; sharp maximal universal Gaussian slope",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2244.md",
+      "dependencies": [
+        "BGS-FM-007",
+        "BGS-TRACE-651",
+        "BGS-TRACE-1594",
+        "BGS-TRACE-2236",
+        "BGS-TRACE-2241"
+      ],
+      "dependency_scope": "Literal 41-power tower and one shared balanced-design pulse: moving sublogarithmic Brownian windows, empirical self-averaging, independence of normalized global path, actual realized quadratic variation for mesh o(log N), and independent standard normal macroscopic slope. Exact-prefix simple passive completions establish sharpness and maximal common covariance kernel even near minimum pair occupancy; they are not counterexamples to the literal map. The Sine pair law and actual residual covariance remain open. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2243_2247_20261229/MANIFEST.json",
+        "evidence/research/dirac_2243_2247_20261229/finite_replay.json",
+        "evidence/research/dirac_2243_2247_20261229/README.md",
+        "evidence/research/dirac_2243_2247_20261229/audits/2244/audit_gaussian_variation_independent.md",
+        "evidence/research/dirac_2243_2247_20261229/audits/2244/audit_gaussian_variation_independent.py",
+        "evidence/research/dirac_2243_2247_20261229/audits/2244/independent_gaussian_slope_review.md",
+        "evidence/research/dirac_2243_2247_20261229/audits/2244/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_pulse_variation_windows.py",
+        "computations/verification/verify_native_pulse_maximal_gaussian_slope.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePulseBrownianVariationFinite.lean",
+        "formalization/Bgs/NativeMaximalGaussianSlopeFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_reciprocal_pulse_charge_w6_entropy_2243_2247.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_heisenberg_pulse_realized_variation_and_brownian_windows.md",
+        "mathematics/fixed-map/native_pulse_maximal_gaussian_slope.md"
+      ],
+      "boundary": "Literal 41-power tower and one shared balanced-design pulse: moving sublogarithmic Brownian windows, empirical self-averaging, independence of normalized global path, actual realized quadratic variation for mesh o(log N), and independent standard normal macroscopic slope. Exact-prefix simple passive completions establish sharpness and maximal common covariance kernel even near minimum pair occupancy; they are not counterexamples to the literal map. The Sine pair law and actual residual covariance remain open."
+    },
+    {
+      "id": "BGS-TRACE-2245",
+      "title": "Exact native algebraic charge-measurement rank, inverse secular pinning and explicit cubic 41-adic rank floor",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2245.md",
+      "dependencies": [
+        "BGS-TRACE-382",
+        "BGS-TRACE-826",
+        "BGS-TRACE-1295",
+        "BGS-TRACE-1354",
+        "BGS-TRACE-1474",
+        "BGS-TRACE-1743",
+        "BGS-TRACE-2050",
+        "BGS-TRACE-2071"
+      ],
+      "dependency_scope": "For actual odd native spectra on the stated simple levels and fixed algebraic coupling, arbitrary balanced integer charge observations have exact differential/transcendence rank; inverse secular ratios and canonical V_N have a sharp algebraic information threshold. Multilevel Hall-exterior rank includes the explicit 8n bound and a cubic valuation floor B(n). These are exact algebraic rank and nonresonance statements, not numerical conditioning or asymptotic evaluation of V_N. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "evidence": [
+        "evidence/research/dirac_2243_2247_20261229/MANIFEST.json",
+        "evidence/research/dirac_2243_2247_20261229/finite_replay.json",
+        "evidence/research/dirac_2243_2247_20261229/README.md",
+        "evidence/research/dirac_2243_2247_20261229/audits/2245/independent_review.md",
+        "evidence/research/dirac_2243_2247_20261229/audits/2245/independent_rank_check.py",
+        "evidence/research/dirac_2243_2247_20261229/audits/2245/independent_multilevel_review.md",
+        "evidence/research/dirac_2243_2247_20261229/audits/2245/independent_multilevel_check.py",
+        "evidence/research/dirac_2243_2247_20261229/audits/2245/independent_cubic_floor_review.md",
+        "evidence/research/dirac_2243_2247_20261229/audits/2245/independent_cubic_floor_check.py",
+        "evidence/research/dirac_2243_2247_20261229/audits/2245/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_charge_rank_finite.py",
+        "computations/verification/verify_native_cubic_digit_rank.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeChargeRankInverseSecularFinite.lean",
+        "formalization/Bgs/NativeCubicDigitRankFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_reciprocal_pulse_charge_w6_entropy_2243_2247.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_charge_rank_and_inverse_secular_pinning.md",
+        "mathematics/fixed-map/native_multilevel_charge_rank_companion.md",
+        "mathematics/fixed-map/native_cubic_multidigit_rank_floor.md"
+      ],
+      "boundary": "For actual odd native spectra on the stated simple levels and fixed algebraic coupling, arbitrary balanced integer charge observations have exact differential/transcendence rank; inverse secular ratios and canonical V_N have a sharp algebraic information threshold. Multilevel Hall-exterior rank includes the explicit 8n bound and a cubic valuation floor B(n). These are exact algebraic rank and nonresonance statements, not numerical conditioning or asymptotic evaluation of V_N."
+    },
+    {
+      "id": "BGS-TRACE-2246",
+      "title": "Sharp radial moderate tails at Planck angular resolution for genuine native W6 coefficients",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2246.md",
+      "dependencies": [
+        "BGS-FM-006",
+        "BGS-TRACE-625",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1915",
+        "BGS-TRACE-2225",
+        "BGS-TRACE-2235",
+        "BGS-TRACE-2242"
+      ],
+      "dependency_scope": "Actual rooted least-period primitive coefficients at fixed literal map, odd N<m<2N, fixed compact real positive Gibbs/modulus tilts and nonnegative angular detectors of degree cN: uniform conditional Berry–Esseen, fixed radial bandwidth independence and sharp relative moderate-deviation prefactors for t=o(1), |t|sqrt(m) to infinity, and genuinely signed opposite sectors. No unfiltered signed residual or physical Sine law. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [
+        "EXT-PP-1990",
+        "EXT-BOWEN-1975-GIBBS-ANOSOV"
+      ],
+      "evidence": [
+        "evidence/research/dirac_2243_2247_20261229/MANIFEST.json",
+        "evidence/research/dirac_2243_2247_20261229/finite_replay.json",
+        "evidence/research/dirac_2243_2247_20261229/README.md",
+        "evidence/research/dirac_2243_2247_20261229/audits/2246/independent_w6_review.md",
+        "evidence/research/dirac_2243_2247_20261229/audits/2246/independent_w6_controls.py",
+        "evidence/research/dirac_2243_2247_20261229/audits/2246/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_true_w6_planck_angular_tilt.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6PlanckAngularTiltFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_reciprocal_pulse_charge_w6_entropy_2243_2247.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_true_w6_planck_angle_sharp_moderate_tails.md"
+      ],
+      "boundary": "Actual rooted least-period primitive coefficients at fixed literal map, odd N<m<2N, fixed compact real positive Gibbs/modulus tilts and nonnegative angular detectors of degree cN: uniform conditional Berry–Esseen, fixed radial bandwidth independence and sharp relative moderate-deviation prefactors for t=o(1), |t|sqrt(m) to infinity, and genuinely signed opposite sectors. No unfiltered signed residual or physical Sine law."
+    },
+    {
+      "id": "BGS-TRACE-2247",
+      "title": "Rank-sensitive mixed quantum entropy and level-two scarcity of exceptional actual quantum states",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2247.md",
+      "dependencies": [
+        "BGS-FM-006",
+        "BGS-TRACE-1109"
+      ],
+      "dependency_scope": "Literal torus map at all odd dimensions and every fixed tensor order, positive approximately invariant density matrices with log N times trace defect tending to zero: entropy-rank pressure deficit, orthogonal quasimode level-two count and area-marginal finite-to-one graph restriction. Applies to absolute constrained gap eigenstate count; no relative microscopic gap abundance, missing signed complement or Sine law. The proof and finite Lean boundary are distinct.",
+      "external_dependencies": [
+        "EXT-NONNENMACHER-2010",
+        "EXT-BOWEN-1975-GIBBS-ANOSOV"
+      ],
+      "evidence": [
+        "evidence/research/dirac_2243_2247_20261229/MANIFEST.json",
+        "evidence/research/dirac_2243_2247_20261229/finite_replay.json",
+        "evidence/research/dirac_2243_2247_20261229/README.md",
+        "evidence/research/dirac_2243_2247_20261229/audits/2247/independent_entropy_audit.md",
+        "evidence/research/dirac_2243_2247_20261229/audits/2247/verify_mixed_entropy_independent.py",
+        "evidence/research/dirac_2243_2247_20261229/audits/2247/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_mixed_entropy_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMixedQuantumEntropyFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/dirac_reciprocal_pulse_charge_w6_entropy_2243_2247.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_mixed_quantum_entropy_and_level_two_scar_count.md"
+      ],
+      "boundary": "Literal torus map at all odd dimensions and every fixed tensor order, positive approximately invariant density matrices with log N times trace defect tending to zero: entropy-rank pressure deficit, orthogonal quasimode level-two count and area-marginal finite-to-one graph restriction. Applies to absolute constrained gap eigenstate count; no relative microscopic gap abundance, missing signed complement or Sine law."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

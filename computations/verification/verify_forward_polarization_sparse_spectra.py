@@ -2,7 +2,8 @@
 """Finite authentic metaplectics, resolved tiny kick, sparse coherent readouts and nonperiodic Grams.
 Proof of quantitative nonlinear Egorov/rates is analytic, not inferred from these experiments.
 """
-if not __debug__: raise RuntimeError('optimized Python disables verification')
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import math, json, itertools as it
 import numpy as np
 import mpmath as mp

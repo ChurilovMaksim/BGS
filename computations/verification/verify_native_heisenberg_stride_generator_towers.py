@@ -3,6 +3,8 @@
 for complex rational circle spectra, Gram bounds, scalar moment repair, a genuine
 finite native near-revival control (norm bound only), and the endpoint alias witness.
 No finite sample certifies a limiting Haar law, BGS, or an exact large-N grid cap."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as Q
 from functools import lru_cache
 from itertools import product

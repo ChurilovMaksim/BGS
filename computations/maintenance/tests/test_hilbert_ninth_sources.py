@@ -6,6 +6,7 @@ ROOT=Path(__file__).resolve().parents[3]
 sys.path[:0]=[str(ROOT/'computations/maintenance'),str(ROOT/'computations/verification')]
 import scientific_registry_audit as audit
 from verify_workspace import is_root_python_check
+from hilbert_guard_migration import published_bytes
 from wave2_integration_audit import check_external_epoch
 E=ROOT/'evidence/research/hilbert_2235_2242_20261229';ASSETS=json.loads((E/'MANIFEST.json').read_text())['assets']
 class HilbertNinth(unittest.TestCase):
@@ -28,7 +29,7 @@ class HilbertNinth(unittest.TestCase):
   for k,g in ASSETS.items():
    for kind,assets in g.items():
     for a in assets:
-     p=ROOT/a['path'];self.assertEqual(hashlib.sha256(p.read_bytes()).hexdigest(),a['sha256'])
+     p=ROOT/a['path'];self.assertEqual(hashlib.sha256(published_bytes(ROOT,p)).hexdigest(),a['sha256'])
      if kind=='verifiers':
       self.assertTrue(is_root_python_check(p));self.assertNotIn(p,seen);seen.add(p)
       if a.get('carried_prior_canonical'):self.assertTrue(any(a['path'] in v['verifiers'] for j,v in rows.items() if j!=('BGS-TRACE-'+k)))
@@ -36,7 +37,7 @@ class HilbertNinth(unittest.TestCase):
       self.assertEqual(imports.count('import Bgs.'+p.stem),1)
       if a.get('carried_prior_canonical'):self.assertTrue(any(a['path'] in v['formalization'] for j,v in rows.items() if j!=('BGS-TRACE-'+k)))
      if 'original_path' in a:
-      raw=(ROOT/a['original_path']).read_bytes();self.assertEqual(hashlib.sha256(raw).hexdigest(),a['original_sha256']);guard=b"if not __debug__:\n    raise RuntimeError('optimized Python prohibited')\n";self.assertEqual(p.read_bytes().replace(guard,b'',1),raw)
+      raw=(ROOT/a['original_path']).read_bytes();self.assertEqual(hashlib.sha256(raw).hexdigest(),a['original_sha256']);guard=b"if not __debug__:\n    raise RuntimeError('optimized Python prohibited')\n";self.assertEqual(published_bytes(ROOT,p).replace(guard,b'',1),raw)
    for kind in ['verifiers','formalization']:self.assertEqual([x['path'] for x in g[kind]],rows['BGS-TRACE-'+k][kind])
  def test_individual_new_external_pins(self):
   epoch=json.loads((ROOT/'record/claim_integration_epochs.json').read_text());pins=json.loads((E/'external_contract_pins.json').read_text());registry=json.loads((ROOT/'literature/external_dependencies.json').read_text());old=epoch['external_dependency_extension']['historical_registry'];store=ROOT/'record/external_epoch_amendments.json'

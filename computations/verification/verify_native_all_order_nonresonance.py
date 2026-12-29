@@ -1,5 +1,6 @@
 """Finite exact adjacent-minor and exponent-vector controls; independent numerical asymptotic witness is separate. Not a proof of LW."""
-if not __debug__: raise RuntimeError('optimized Python prohibited')
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as Q
 from itertools import product,combinations,permutations
 import json, random

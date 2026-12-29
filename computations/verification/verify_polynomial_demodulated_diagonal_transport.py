@@ -2,7 +2,8 @@
 """Finite rational shifted-arc and complex operator compression controls.
 Not a computation of the true asymptotic or proof of inverse Weyl.
 """
-if not __debug__:raise RuntimeError('optimized Python prohibited')
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import json,sys
 from fractions import Fraction as F
 from itertools import product

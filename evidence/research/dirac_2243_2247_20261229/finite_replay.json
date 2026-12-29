@@ -1,0 +1,905 @@
+{
+  "scope": "Finite algebra and test fixtures, not a proof of native analytic limits. Local Lean 4.33.1 standalone and exact finite verifiers; hosted CI required.",
+  "rows": [
+    {
+      "kind": "finite",
+      "source": "verify_odd_reciprocal_edge_symmetric_energy_finite.py",
+      "sha256": "6ba7a8f9f2d82135fa5de25bc2da5d2a87e578cd3c0fe6f6c0ee55d7fba03121",
+      "argv_kind": "direct",
+      "flag": null,
+      "exit": 0,
+      "stdout": "PASS: 36 exact circular rational fixtures; 5 high-precision energy/contour and midpoint checks; 4 exact covariance-tail rearrangements. Scoped finite controls only.\n",
+      "seconds": 8.644
+    },
+    {
+      "kind": "guard",
+      "source": "verify_odd_reciprocal_edge_symmetric_energy_finite.py",
+      "sha256": "6ba7a8f9f2d82135fa5de25bc2da5d2a87e578cd3c0fe6f6c0ee55d7fba03121",
+      "argv_kind": "direct",
+      "flag": "-O",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.052
+    },
+    {
+      "kind": "guard",
+      "source": "verify_odd_reciprocal_edge_symmetric_energy_finite.py",
+      "sha256": "6ba7a8f9f2d82135fa5de25bc2da5d2a87e578cd3c0fe6f6c0ee55d7fba03121",
+      "argv_kind": "optimized import",
+      "flag": "-O",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.111
+    },
+    {
+      "kind": "guard",
+      "source": "verify_odd_reciprocal_edge_symmetric_energy_finite.py",
+      "sha256": "6ba7a8f9f2d82135fa5de25bc2da5d2a87e578cd3c0fe6f6c0ee55d7fba03121",
+      "argv_kind": "direct",
+      "flag": "-OO",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.076
+    },
+    {
+      "kind": "guard",
+      "source": "verify_odd_reciprocal_edge_symmetric_energy_finite.py",
+      "sha256": "6ba7a8f9f2d82135fa5de25bc2da5d2a87e578cd3c0fe6f6c0ee55d7fba03121",
+      "argv_kind": "optimized import",
+      "flag": "-OO",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.246
+    },
+    {
+      "kind": "guard",
+      "source": "verify_odd_reciprocal_edge_symmetric_energy_finite.py",
+      "sha256": "6ba7a8f9f2d82135fa5de25bc2da5d2a87e578cd3c0fe6f6c0ee55d7fba03121",
+      "argv_kind": "direct",
+      "flag": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.043
+    },
+    {
+      "kind": "guard",
+      "source": "verify_odd_reciprocal_edge_symmetric_energy_finite.py",
+      "sha256": "6ba7a8f9f2d82135fa5de25bc2da5d2a87e578cd3c0fe6f6c0ee55d7fba03121",
+      "argv_kind": "optimized import",
+      "flag": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.253
+    },
+    {
+      "kind": "guard",
+      "source": "verify_odd_reciprocal_edge_symmetric_energy_finite.py",
+      "sha256": "6ba7a8f9f2d82135fa5de25bc2da5d2a87e578cd3c0fe6f6c0ee55d7fba03121",
+      "argv_kind": "direct",
+      "flag": "PYTHONOPTIMIZE=2",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.061
+    },
+    {
+      "kind": "guard",
+      "source": "verify_odd_reciprocal_edge_symmetric_energy_finite.py",
+      "sha256": "6ba7a8f9f2d82135fa5de25bc2da5d2a87e578cd3c0fe6f6c0ee55d7fba03121",
+      "argv_kind": "optimized import",
+      "flag": "PYTHONOPTIMIZE=2",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.141
+    },
+    {
+      "kind": "finite",
+      "source": "verify_circular_beta_reciprocal_collision_tail.py",
+      "sha256": "4596cbad576e46eb7cc58652c01e011078b849a757f8c77d5e35e3921149455a",
+      "argv_kind": "direct",
+      "flag": null,
+      "exit": 0,
+      "stdout": "{\"status\": \"passed\", \"dimensions\": [3, 5, 7], \"distinct_beta\": 10, \"full_sector_mark_cases\": 153660, \"coordinates\": 916920, \"doubly_critical_sector_mark_cases\": 5376, \"nested_boxes\": 1334}\n",
+      "seconds": 15.35
+    },
+    {
+      "kind": "guard",
+      "source": "verify_circular_beta_reciprocal_collision_tail.py",
+      "sha256": "4596cbad576e46eb7cc58652c01e011078b849a757f8c77d5e35e3921149455a",
+      "argv_kind": "direct",
+      "flag": "-O",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.047
+    },
+    {
+      "kind": "guard",
+      "source": "verify_circular_beta_reciprocal_collision_tail.py",
+      "sha256": "4596cbad576e46eb7cc58652c01e011078b849a757f8c77d5e35e3921149455a",
+      "argv_kind": "optimized import",
+      "flag": "-O",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.169
+    },
+    {
+      "kind": "guard",
+      "source": "verify_circular_beta_reciprocal_collision_tail.py",
+      "sha256": "4596cbad576e46eb7cc58652c01e011078b849a757f8c77d5e35e3921149455a",
+      "argv_kind": "direct",
+      "flag": "-OO",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.086
+    },
+    {
+      "kind": "guard",
+      "source": "verify_circular_beta_reciprocal_collision_tail.py",
+      "sha256": "4596cbad576e46eb7cc58652c01e011078b849a757f8c77d5e35e3921149455a",
+      "argv_kind": "optimized import",
+      "flag": "-OO",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.213
+    },
+    {
+      "kind": "guard",
+      "source": "verify_circular_beta_reciprocal_collision_tail.py",
+      "sha256": "4596cbad576e46eb7cc58652c01e011078b849a757f8c77d5e35e3921149455a",
+      "argv_kind": "direct",
+      "flag": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.039
+    },
+    {
+      "kind": "guard",
+      "source": "verify_circular_beta_reciprocal_collision_tail.py",
+      "sha256": "4596cbad576e46eb7cc58652c01e011078b849a757f8c77d5e35e3921149455a",
+      "argv_kind": "optimized import",
+      "flag": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.12
+    },
+    {
+      "kind": "guard",
+      "source": "verify_circular_beta_reciprocal_collision_tail.py",
+      "sha256": "4596cbad576e46eb7cc58652c01e011078b849a757f8c77d5e35e3921149455a",
+      "argv_kind": "direct",
+      "flag": "PYTHONOPTIMIZE=2",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.047
+    },
+    {
+      "kind": "guard",
+      "source": "verify_circular_beta_reciprocal_collision_tail.py",
+      "sha256": "4596cbad576e46eb7cc58652c01e011078b849a757f8c77d5e35e3921149455a",
+      "argv_kind": "optimized import",
+      "flag": "PYTHONOPTIMIZE=2",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.243
+    },
+    {
+      "kind": "finite",
+      "source": "verify_cue_reciprocal_palm_moment_stability.py",
+      "sha256": "041143dbd138e001ce6cac12cb6e40a197d015568adb377d9ce9e916300a334f",
+      "argv_kind": "direct",
+      "flag": null,
+      "exit": 0,
+      "stdout": "{\"status\": \"passed\", \"integer_charges\": [1, 2, 3], \"exact_taylor_coefficients\": 6528, \"horizon\": 16, \"degree_bound_negative_control\": \"detected\"}\n",
+      "seconds": 0.275
+    },
+    {
+      "kind": "guard",
+      "source": "verify_cue_reciprocal_palm_moment_stability.py",
+      "sha256": "041143dbd138e001ce6cac12cb6e40a197d015568adb377d9ce9e916300a334f",
+      "argv_kind": "direct",
+      "flag": "-O",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.03
+    },
+    {
+      "kind": "guard",
+      "source": "verify_cue_reciprocal_palm_moment_stability.py",
+      "sha256": "041143dbd138e001ce6cac12cb6e40a197d015568adb377d9ce9e916300a334f",
+      "argv_kind": "optimized import",
+      "flag": "-O",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.12
+    },
+    {
+      "kind": "guard",
+      "source": "verify_cue_reciprocal_palm_moment_stability.py",
+      "sha256": "041143dbd138e001ce6cac12cb6e40a197d015568adb377d9ce9e916300a334f",
+      "argv_kind": "direct",
+      "flag": "-OO",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.041
+    },
+    {
+      "kind": "guard",
+      "source": "verify_cue_reciprocal_palm_moment_stability.py",
+      "sha256": "041143dbd138e001ce6cac12cb6e40a197d015568adb377d9ce9e916300a334f",
+      "argv_kind": "optimized import",
+      "flag": "-OO",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.242
+    },
+    {
+      "kind": "guard",
+      "source": "verify_cue_reciprocal_palm_moment_stability.py",
+      "sha256": "041143dbd138e001ce6cac12cb6e40a197d015568adb377d9ce9e916300a334f",
+      "argv_kind": "direct",
+      "flag": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.035
+    },
+    {
+      "kind": "guard",
+      "source": "verify_cue_reciprocal_palm_moment_stability.py",
+      "sha256": "041143dbd138e001ce6cac12cb6e40a197d015568adb377d9ce9e916300a334f",
+      "argv_kind": "optimized import",
+      "flag": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.138
+    },
+    {
+      "kind": "guard",
+      "source": "verify_cue_reciprocal_palm_moment_stability.py",
+      "sha256": "041143dbd138e001ce6cac12cb6e40a197d015568adb377d9ce9e916300a334f",
+      "argv_kind": "direct",
+      "flag": "PYTHONOPTIMIZE=2",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.038
+    },
+    {
+      "kind": "guard",
+      "source": "verify_cue_reciprocal_palm_moment_stability.py",
+      "sha256": "041143dbd138e001ce6cac12cb6e40a197d015568adb377d9ce9e916300a334f",
+      "argv_kind": "optimized import",
+      "flag": "PYTHONOPTIMIZE=2",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.23
+    },
+    {
+      "kind": "lean",
+      "source": "ReciprocalSymmetricEnergyFinite.lean",
+      "sha256": "9fce8e4cac75046cfc9b8dd28f7af2d5682ffbff5d8ee556e494765ff88d15e9",
+      "argv_kind": "direct",
+      "flag": null,
+      "exit": 0,
+      "stdout": "",
+      "seconds": 1.562
+    },
+    {
+      "kind": "lean",
+      "source": "ReciprocalCollisionTailFinite.lean",
+      "sha256": "9a0abad54da442b14ad6db96140908791e70462dad0874d3ec1261f16efb2240",
+      "argv_kind": "direct",
+      "flag": null,
+      "exit": 0,
+      "stdout": "",
+      "seconds": 2.415
+    },
+    {
+      "kind": "lean",
+      "source": "ReciprocalPalmFinite.lean",
+      "sha256": "dbe42ee18d08871b5af9028bd92f7d11bfb8c887115566e0249add50f75cb5f3",
+      "argv_kind": "direct",
+      "flag": null,
+      "exit": 0,
+      "stdout": "",
+      "seconds": 2.032
+    },
+    {
+      "kind": "finite",
+      "source": "verify_native_pulse_variation_windows.py",
+      "sha256": "e761795980512c243d09f2be9cc0bc89ac43baebc0fd62b06d737786ceecc921",
+      "argv_kind": "direct",
+      "flag": null,
+      "exit": 0,
+      "stdout": "{\"coverage\": {\"critical_clock_Bessel_budgets\": 6900, \"exact_critical_means_and_variations\": 350, \"exact_independent_complex_Gaussian_covariances\": 120, \"exact_irregular_calendar_variances\": 575, \"floating_center_fits\": 4, \"noncommuting_covariances\": 76, \"signed_lag_window_cardinalities\": 24863}, \"scope\": \"exact finite Wick, signed delay, partition, and clock identities; four synthetic floating center fits; no asymptotic or native-energy numerical inference\", \"status\": \"PASS\"}\n",
+      "seconds": 0.331
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_pulse_variation_windows.py",
+      "sha256": "e761795980512c243d09f2be9cc0bc89ac43baebc0fd62b06d737786ceecc921",
+      "argv_kind": "direct",
+      "flag": "-O",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.046
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_pulse_variation_windows.py",
+      "sha256": "e761795980512c243d09f2be9cc0bc89ac43baebc0fd62b06d737786ceecc921",
+      "argv_kind": "optimized import",
+      "flag": "-O",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.184
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_pulse_variation_windows.py",
+      "sha256": "e761795980512c243d09f2be9cc0bc89ac43baebc0fd62b06d737786ceecc921",
+      "argv_kind": "direct",
+      "flag": "-OO",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.067
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_pulse_variation_windows.py",
+      "sha256": "e761795980512c243d09f2be9cc0bc89ac43baebc0fd62b06d737786ceecc921",
+      "argv_kind": "optimized import",
+      "flag": "-OO",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.298
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_pulse_variation_windows.py",
+      "sha256": "e761795980512c243d09f2be9cc0bc89ac43baebc0fd62b06d737786ceecc921",
+      "argv_kind": "direct",
+      "flag": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.1
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_pulse_variation_windows.py",
+      "sha256": "e761795980512c243d09f2be9cc0bc89ac43baebc0fd62b06d737786ceecc921",
+      "argv_kind": "optimized import",
+      "flag": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.132
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_pulse_variation_windows.py",
+      "sha256": "e761795980512c243d09f2be9cc0bc89ac43baebc0fd62b06d737786ceecc921",
+      "argv_kind": "direct",
+      "flag": "PYTHONOPTIMIZE=2",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.095
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_pulse_variation_windows.py",
+      "sha256": "e761795980512c243d09f2be9cc0bc89ac43baebc0fd62b06d737786ceecc921",
+      "argv_kind": "optimized import",
+      "flag": "PYTHONOPTIMIZE=2",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.218
+    },
+    {
+      "kind": "finite",
+      "source": "verify_native_pulse_maximal_gaussian_slope.py",
+      "sha256": "9349847052f48904d778cdc0bf06df16ec5a5dc12a87a96e9d4632645848c66b",
+      "argv_kind": "direct",
+      "flag": null,
+      "exit": 0,
+      "stdout": "{\"coverage\": {\"balanced_cluster_cardinality_and_period_variance\": 3967, \"floating_full_period_clock_returns\": 32, \"floating_sparse_reservoir_exact_target_controls\": 4, \"simple_exact_cesaro_slope_identities\": 300, \"two_period_rational_rank_certificates\": 48}, \"scope\": \"population, variance, rational realization rank, Cesaro algebra exact; four synthetic floating sparse reservoir controls and period readouts; no asymptotic or true native energy experiment\", \"status\": \"PASS\"}\n",
+      "seconds": 1.213
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_pulse_maximal_gaussian_slope.py",
+      "sha256": "9349847052f48904d778cdc0bf06df16ec5a5dc12a87a96e9d4632645848c66b",
+      "argv_kind": "direct",
+      "flag": "-O",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.072
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_pulse_maximal_gaussian_slope.py",
+      "sha256": "9349847052f48904d778cdc0bf06df16ec5a5dc12a87a96e9d4632645848c66b",
+      "argv_kind": "optimized import",
+      "flag": "-O",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.372
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_pulse_maximal_gaussian_slope.py",
+      "sha256": "9349847052f48904d778cdc0bf06df16ec5a5dc12a87a96e9d4632645848c66b",
+      "argv_kind": "direct",
+      "flag": "-OO",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.085
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_pulse_maximal_gaussian_slope.py",
+      "sha256": "9349847052f48904d778cdc0bf06df16ec5a5dc12a87a96e9d4632645848c66b",
+      "argv_kind": "optimized import",
+      "flag": "-OO",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.23
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_pulse_maximal_gaussian_slope.py",
+      "sha256": "9349847052f48904d778cdc0bf06df16ec5a5dc12a87a96e9d4632645848c66b",
+      "argv_kind": "direct",
+      "flag": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.043
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_pulse_maximal_gaussian_slope.py",
+      "sha256": "9349847052f48904d778cdc0bf06df16ec5a5dc12a87a96e9d4632645848c66b",
+      "argv_kind": "optimized import",
+      "flag": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.304
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_pulse_maximal_gaussian_slope.py",
+      "sha256": "9349847052f48904d778cdc0bf06df16ec5a5dc12a87a96e9d4632645848c66b",
+      "argv_kind": "direct",
+      "flag": "PYTHONOPTIMIZE=2",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.053
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_pulse_maximal_gaussian_slope.py",
+      "sha256": "9349847052f48904d778cdc0bf06df16ec5a5dc12a87a96e9d4632645848c66b",
+      "argv_kind": "optimized import",
+      "flag": "PYTHONOPTIMIZE=2",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.258
+    },
+    {
+      "kind": "lean",
+      "source": "NativePulseBrownianVariationFinite.lean",
+      "sha256": "529b3d3c7f694fcd6e9ce09d0f9466e28c7890727b20bdb201fa881b6e3bbd06",
+      "argv_kind": "direct",
+      "flag": null,
+      "exit": 0,
+      "stdout": "",
+      "seconds": 3.241
+    },
+    {
+      "kind": "lean",
+      "source": "NativeMaximalGaussianSlopeFinite.lean",
+      "sha256": "cab8b37079fe75e6a506f01226776ddf3d4073de9a462b29e0e907e15c9da8d2",
+      "argv_kind": "direct",
+      "flag": null,
+      "exit": 0,
+      "stdout": "",
+      "seconds": 2.96
+    },
+    {
+      "kind": "finite",
+      "source": "verify_native_charge_rank_finite.py",
+      "sha256": "d41b7ec34c23fa018b03e9168ef90503116e72571574ade3b8de573e79f77027",
+      "argv_kind": "direct",
+      "flag": null,
+      "exit": 0,
+      "stdout": "{\n  \"boundary\": \"Finite algebra, not Galois, transcendence, W6, V limit or Sine2.\",\n  \"counts\": {\n    \"characteristic_polynomial_evaluations\": 5280,\n    \"even_rectangle_counterexamples\": 4,\n    \"gaussian_rational_circle_conjugations\": 1080,\n    \"integer_hook_projector_columns\": 2325,\n    \"intertwining_entries\": 34320,\n    \"missing_symmetry_counterexamples\": 1,\n    \"projective_jacobians\": 660,\n    \"tower_valuation_classes_extracted\": 5040\n  },\n  \"result\": \"PASS\"\n}\n",
+      "seconds": 2.39
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_charge_rank_finite.py",
+      "sha256": "d41b7ec34c23fa018b03e9168ef90503116e72571574ade3b8de573e79f77027",
+      "argv_kind": "direct",
+      "flag": "-O",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.022
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_charge_rank_finite.py",
+      "sha256": "d41b7ec34c23fa018b03e9168ef90503116e72571574ade3b8de573e79f77027",
+      "argv_kind": "optimized import",
+      "flag": "-O",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.126
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_charge_rank_finite.py",
+      "sha256": "d41b7ec34c23fa018b03e9168ef90503116e72571574ade3b8de573e79f77027",
+      "argv_kind": "direct",
+      "flag": "-OO",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.035
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_charge_rank_finite.py",
+      "sha256": "d41b7ec34c23fa018b03e9168ef90503116e72571574ade3b8de573e79f77027",
+      "argv_kind": "optimized import",
+      "flag": "-OO",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.146
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_charge_rank_finite.py",
+      "sha256": "d41b7ec34c23fa018b03e9168ef90503116e72571574ade3b8de573e79f77027",
+      "argv_kind": "direct",
+      "flag": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.046
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_charge_rank_finite.py",
+      "sha256": "d41b7ec34c23fa018b03e9168ef90503116e72571574ade3b8de573e79f77027",
+      "argv_kind": "optimized import",
+      "flag": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.49
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_charge_rank_finite.py",
+      "sha256": "d41b7ec34c23fa018b03e9168ef90503116e72571574ade3b8de573e79f77027",
+      "argv_kind": "direct",
+      "flag": "PYTHONOPTIMIZE=2",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.03
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_charge_rank_finite.py",
+      "sha256": "d41b7ec34c23fa018b03e9168ef90503116e72571574ade3b8de573e79f77027",
+      "argv_kind": "optimized import",
+      "flag": "PYTHONOPTIMIZE=2",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.238
+    },
+    {
+      "kind": "finite",
+      "source": "verify_native_cubic_digit_rank.py",
+      "sha256": "7dc9be7fc067d46ae0efc72b259fafe589eb18e8446e13431c3bf41a10301ef9",
+      "argv_kind": "direct",
+      "flag": null,
+      "exit": 0,
+      "stdout": "{\n  \"boundary\": \"No new numerical or formal proof of the inherited Jacobi gluing.\",\n  \"counts\": {\n    \"mixed_precision_and_endpoint_inequalities\": 1099560,\n    \"valuation_numerators\": 465256\n  },\n  \"range\": \"1<=n<=33\",\n  \"result\": \"PASS\",\n  \"source_table_rows\": 21\n}\n",
+      "seconds": 1.793
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_cubic_digit_rank.py",
+      "sha256": "7dc9be7fc067d46ae0efc72b259fafe589eb18e8446e13431c3bf41a10301ef9",
+      "argv_kind": "direct",
+      "flag": "-O",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.046
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_cubic_digit_rank.py",
+      "sha256": "7dc9be7fc067d46ae0efc72b259fafe589eb18e8446e13431c3bf41a10301ef9",
+      "argv_kind": "optimized import",
+      "flag": "-O",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.3
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_cubic_digit_rank.py",
+      "sha256": "7dc9be7fc067d46ae0efc72b259fafe589eb18e8446e13431c3bf41a10301ef9",
+      "argv_kind": "direct",
+      "flag": "-OO",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.042
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_cubic_digit_rank.py",
+      "sha256": "7dc9be7fc067d46ae0efc72b259fafe589eb18e8446e13431c3bf41a10301ef9",
+      "argv_kind": "optimized import",
+      "flag": "-OO",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.535
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_cubic_digit_rank.py",
+      "sha256": "7dc9be7fc067d46ae0efc72b259fafe589eb18e8446e13431c3bf41a10301ef9",
+      "argv_kind": "direct",
+      "flag": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.049
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_cubic_digit_rank.py",
+      "sha256": "7dc9be7fc067d46ae0efc72b259fafe589eb18e8446e13431c3bf41a10301ef9",
+      "argv_kind": "optimized import",
+      "flag": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.339
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_cubic_digit_rank.py",
+      "sha256": "7dc9be7fc067d46ae0efc72b259fafe589eb18e8446e13431c3bf41a10301ef9",
+      "argv_kind": "direct",
+      "flag": "PYTHONOPTIMIZE=2",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.037
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_cubic_digit_rank.py",
+      "sha256": "7dc9be7fc067d46ae0efc72b259fafe589eb18e8446e13431c3bf41a10301ef9",
+      "argv_kind": "optimized import",
+      "flag": "PYTHONOPTIMIZE=2",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.355
+    },
+    {
+      "kind": "lean",
+      "source": "NativeChargeRankInverseSecularFinite.lean",
+      "sha256": "43042702af021bb3e97f3cf579aa1c68669f32d7797e9beadabf0939ee386f5b",
+      "argv_kind": "direct",
+      "flag": null,
+      "exit": 0,
+      "stdout": "'Bgs.NativeChargeRankInverseSecularFinite.rowPencil' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeChargeRankInverseSecularFinite.residuePencilEigenvalue' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeChargeRankInverseSecularFinite.oddSlopeNoResonance' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeChargeRankInverseSecularFinite.evenSlopeResonance' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeChargeRankInverseSecularFinite.canonicalIndependentThreshold' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeChargeRankInverseSecularFinite.canonicalAlgebraicThreshold' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeChargeRankInverseSecularFinite.hookScoresSeparate' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeChargeRankInverseSecularFinite.valuationQuota' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeChargeRankInverseSecularFinite.separatedNumeratorBands' depends on axioms: [propext, Quot.sound]\n",
+      "seconds": 6.726
+    },
+    {
+      "kind": "lean",
+      "source": "NativeCubicDigitRankFinite.lean",
+      "sha256": "ad7f1ab6d3edb42b3cc0947ebc0304147eae97b01ecc4c58b223497e9b306323",
+      "argv_kind": "direct",
+      "flag": null,
+      "exit": 0,
+      "stdout": "'Bgs.NativeCubicDigitRankFinite.firstEndpointSecondDifference' does not depend on any axioms\n'Bgs.NativeCubicDigitRankFinite.secondDigit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCubicDigitRankFinite.thirdDigit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCubicDigitRankFinite.threeScaleMargin' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeCubicDigitRankFinite.baseTaylorMargin' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCubicDigitRankFinite.distinctResidueRanges' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 2.001
+    },
+    {
+      "kind": "finite",
+      "source": "verify_true_w6_planck_angular_tilt.py",
+      "sha256": "456c145c7c124f056ef21ebe84f4fb5b5b9029710d2c3303a52ffc1a39340802",
+      "argv_kind": "direct",
+      "flag": null,
+      "exit": 0,
+      "stdout": "{\"exact_low_band_detector_tests\": 2100, \"exact_rational_tilts\": 1872, \"lower_upper_tails\": [24, 24], \"max_relative_error_divided_by_stated_model_scale\": 0.488094, \"normal_prefactor_integrals\": 15, \"ordered_two_shore_identities\": 776, \"out_of_band_nonindependence_controls\": 20, \"scope\": \"finite kernels and explicit nonnative models only; no fixed-map asymptotic numerical inference\", \"status\": \"PASS\", \"synthetic_binomial_Cramer_tests\": 48}\n",
+      "seconds": 0.851
+    },
+    {
+      "kind": "guard",
+      "source": "verify_true_w6_planck_angular_tilt.py",
+      "sha256": "456c145c7c124f056ef21ebe84f4fb5b5b9029710d2c3303a52ffc1a39340802",
+      "argv_kind": "direct",
+      "flag": "-O",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.034
+    },
+    {
+      "kind": "guard",
+      "source": "verify_true_w6_planck_angular_tilt.py",
+      "sha256": "456c145c7c124f056ef21ebe84f4fb5b5b9029710d2c3303a52ffc1a39340802",
+      "argv_kind": "optimized import",
+      "flag": "-O",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.133
+    },
+    {
+      "kind": "guard",
+      "source": "verify_true_w6_planck_angular_tilt.py",
+      "sha256": "456c145c7c124f056ef21ebe84f4fb5b5b9029710d2c3303a52ffc1a39340802",
+      "argv_kind": "direct",
+      "flag": "-OO",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.04
+    },
+    {
+      "kind": "guard",
+      "source": "verify_true_w6_planck_angular_tilt.py",
+      "sha256": "456c145c7c124f056ef21ebe84f4fb5b5b9029710d2c3303a52ffc1a39340802",
+      "argv_kind": "optimized import",
+      "flag": "-OO",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.133
+    },
+    {
+      "kind": "guard",
+      "source": "verify_true_w6_planck_angular_tilt.py",
+      "sha256": "456c145c7c124f056ef21ebe84f4fb5b5b9029710d2c3303a52ffc1a39340802",
+      "argv_kind": "direct",
+      "flag": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.078
+    },
+    {
+      "kind": "guard",
+      "source": "verify_true_w6_planck_angular_tilt.py",
+      "sha256": "456c145c7c124f056ef21ebe84f4fb5b5b9029710d2c3303a52ffc1a39340802",
+      "argv_kind": "optimized import",
+      "flag": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.118
+    },
+    {
+      "kind": "guard",
+      "source": "verify_true_w6_planck_angular_tilt.py",
+      "sha256": "456c145c7c124f056ef21ebe84f4fb5b5b9029710d2c3303a52ffc1a39340802",
+      "argv_kind": "direct",
+      "flag": "PYTHONOPTIMIZE=2",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.039
+    },
+    {
+      "kind": "guard",
+      "source": "verify_true_w6_planck_angular_tilt.py",
+      "sha256": "456c145c7c124f056ef21ebe84f4fb5b5b9029710d2c3303a52ffc1a39340802",
+      "argv_kind": "optimized import",
+      "flag": "PYTHONOPTIMIZE=2",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.229
+    },
+    {
+      "kind": "lean",
+      "source": "W6PlanckAngularTiltFinite.lean",
+      "sha256": "3c0310d451a72f18d85eaf415c48c4d56dbba60bcb7271e4811ee52bdf6a454c",
+      "argv_kind": "direct",
+      "flag": null,
+      "exit": 0,
+      "stdout": "",
+      "seconds": 2.067
+    },
+    {
+      "kind": "finite",
+      "source": "verify_native_mixed_entropy_finite.py",
+      "sha256": "dba6a3c0854634ef43bd3b10c9d6e48f638502bbc59cd6dd32e75e7b73d7c29b",
+      "argv_kind": "direct",
+      "flag": null,
+      "exit": 0,
+      "stdout": "{\n  \"exact_equalities\": 52,\n  \"one_outcome_op_cap_counterexamples\": 30,\n  \"two_leg_entropy\": 9,\n  \"weighted_commuting\": 256,\n  \"weighted_noncommuting\": 128,\n  \"word_trace_and_tensor\": 500\n}\n",
+      "seconds": 0.903
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_mixed_entropy_finite.py",
+      "sha256": "dba6a3c0854634ef43bd3b10c9d6e48f638502bbc59cd6dd32e75e7b73d7c29b",
+      "argv_kind": "direct",
+      "flag": "-O",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.028
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_mixed_entropy_finite.py",
+      "sha256": "dba6a3c0854634ef43bd3b10c9d6e48f638502bbc59cd6dd32e75e7b73d7c29b",
+      "argv_kind": "optimized import",
+      "flag": "-O",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.139
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_mixed_entropy_finite.py",
+      "sha256": "dba6a3c0854634ef43bd3b10c9d6e48f638502bbc59cd6dd32e75e7b73d7c29b",
+      "argv_kind": "direct",
+      "flag": "-OO",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.04
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_mixed_entropy_finite.py",
+      "sha256": "dba6a3c0854634ef43bd3b10c9d6e48f638502bbc59cd6dd32e75e7b73d7c29b",
+      "argv_kind": "optimized import",
+      "flag": "-OO",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.13
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_mixed_entropy_finite.py",
+      "sha256": "dba6a3c0854634ef43bd3b10c9d6e48f638502bbc59cd6dd32e75e7b73d7c29b",
+      "argv_kind": "direct",
+      "flag": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.062
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_mixed_entropy_finite.py",
+      "sha256": "dba6a3c0854634ef43bd3b10c9d6e48f638502bbc59cd6dd32e75e7b73d7c29b",
+      "argv_kind": "optimized import",
+      "flag": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.265
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_mixed_entropy_finite.py",
+      "sha256": "dba6a3c0854634ef43bd3b10c9d6e48f638502bbc59cd6dd32e75e7b73d7c29b",
+      "argv_kind": "direct",
+      "flag": "PYTHONOPTIMIZE=2",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.021
+    },
+    {
+      "kind": "guard",
+      "source": "verify_native_mixed_entropy_finite.py",
+      "sha256": "dba6a3c0854634ef43bd3b10c9d6e48f638502bbc59cd6dd32e75e7b73d7c29b",
+      "argv_kind": "optimized import",
+      "flag": "PYTHONOPTIMIZE=2",
+      "exit": 1,
+      "stdout": "",
+      "seconds": 0.116
+    },
+    {
+      "kind": "lean",
+      "source": "NativeMixedQuantumEntropyFinite.lean",
+      "sha256": "6ea3f3da545616487d44fb8baf7efc2bd30aef1aca190d078efff221910d8d19",
+      "argv_kind": "direct",
+      "flag": null,
+      "exit": 0,
+      "stdout": "'Bgs.NativeMixedQuantumEntropyFinite.columnCap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeMixedQuantumEntropyFinite.scaleSum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeMixedQuantumEntropyFinite.rectangularMass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeMixedQuantumEntropyFinite.oneOutcomeNormCapFalse' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeMixedQuantumEntropyFinite.joiningBudget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeMixedQuantumEntropyFinite.finiteCoverCap' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "seconds": 3.613
+    }
+  ]
+}

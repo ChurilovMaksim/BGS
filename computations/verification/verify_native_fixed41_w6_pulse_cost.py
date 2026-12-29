@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Finite structural W6-root/carry, exact fibre, and scalar-inequality controls."""
-if not __debug__: raise RuntimeError("Run without -O/-OO")
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from itertools import product, permutations
 from collections import Counter,deque
 from math import gcd,lcm,comb,factorial,log,sqrt

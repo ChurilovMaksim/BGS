@@ -1,7 +1,7 @@
 """Finite exact algebra/countermodels and separate large-count numerical saddle diagnostics.
 No large-N or operator-theoretic conclusion is inferred from this replay."""
 if not __debug__:
-    raise RuntimeError('optimized Python prohibited')
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import itertools as it
 import math
 from fractions import Fraction as F

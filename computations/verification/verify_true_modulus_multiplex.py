@@ -1,5 +1,6 @@
 """Exact rational backward grid, all-order generator, and exact analytic d=2 covering radius."""
-if not __debug__:raise RuntimeError('optimized Python unsupported')
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as F
 import math,itertools,random,collections,json
 c=collections.Counter()

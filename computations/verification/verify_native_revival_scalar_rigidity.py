@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Independent full-Weyl Gram, exact recurrence/closure and literal Taylor controls."""
-if not __debug__: raise RuntimeError("Run without -O/-OO")
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from collections import Counter, defaultdict
 from functools import lru_cache
 from fractions import Fraction as F

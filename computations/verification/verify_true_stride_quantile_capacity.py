@@ -2,10 +2,11 @@
 """Independent finite mechanisms in the native-global-capacity proof.
 Circle samples are nonnative unless explicitly labeled. A rational stereographic
 projection makes the solved quadratures exact; floating trials are labeled."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as Q
 from math import pi,tan,exp,cos,sin
 import cmath,json,random
-if not __debug__:raise RuntimeError('Assertions required; run without -O.')
 def pair(t):return ((1-t*t)/(1+t*t),2*t/(1+t*t))
 def mul(v,w):return (v[0]*w[0]-v[1]*w[1],v[0]*w[1]+v[1]*w[0])
 def moments(z,H):

@@ -1,7 +1,7 @@
 """Independent exact RMS localization identity and augmented complex PSD Gram;
 noncentral one-sided Lévy cumulants from raw Gaussian scalar moments."""
 if not __debug__:
-    raise RuntimeError('optimized Python prohibited')
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as Q
 from collections import Counter
 from itertools import product

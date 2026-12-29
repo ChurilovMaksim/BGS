@@ -4,7 +4,7 @@ The synthetic controller accuracy is numerical only. The literal N=41 replay
 uses integers / rational inequalities, not floating eigenvectors in split clusters.
 """
 if not __debug__:
-    raise RuntimeError('optimized Python prohibited')
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import argparse
 from fractions import Fraction as Q
 import itertools

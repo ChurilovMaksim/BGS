@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-if not __debug__:raise RuntimeError('Run without -O/-OO')
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from itertools import product
 from fractions import Fraction as Q
 from math import gcd,isqrt

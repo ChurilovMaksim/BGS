@@ -1,7 +1,7 @@
 """Finite discrete LP against exact quantile duality, atom and normalization
 mutants, exact Haar trace/LIS permutation formulas, positive tilt diagnostics."""
 if not __debug__:
-    raise RuntimeError('optimized Python prohibited')
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as Q
 import itertools, math, random, json
 from bisect import bisect_left

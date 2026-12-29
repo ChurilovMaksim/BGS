@@ -1,0 +1,9 @@
+# Review of external inputs, 29 December 2026
+
+No new external theorem leaf: reviewed primary sources below, existing registered identity contracts remain unchanged. The source-cache direct and transitive claim sets were recomputed from all 2184 current registry rows.
+
+- EXT-POPESCU-2023 Theorem 3.2, linear independence over algebraic coefficients for finitely many distinct algebraic exponents; used only for the actual finite rank transfer in TRACE2245.
+- EXT-PP-1990, Props.4.10–4.12 on pressure derivatives/variance and chapter 5 periodic trace proof Theorem 5.5(ii) (primary Numdam volume). Used in TRACE2246, ordinary mixing real and locally complex Hölder pressure. Genuine W6 angular cap, actual modulus correction, relative saddlepoint prefactor and hard arc transfer are internal.
+- EXT-BOWEN-1975-GIBBS-ANOSOV, real equilibrium and uniqueness for mixing Anosov Hölder potentials; no arbitrary conditional spectral theorem.
+- EXT-NONNENMACHER-2010, arXiv:1004.4964v1 printed pp.40–42 Lemmas 42–43 and final per-column estimate before Cauchy–Schwarz, Prop.41; independent inverse agent checked the primary proof exactly on the same SHA. Used for each column of the localized torus propagator and thus HS dispersion, not the announced operator norm times dimension; mixed entropy and scarcity derived in TRACE2247.
+- C. de Boor, Divided Differences, SAT 1 (2005) 46–69, arXiv:math/0502036v1, Sec.9 equation (52) printed p.64, author copy https://pages.cs.wisc.edu/~deboor/sat/papers/2/2.pdf (retrieved primary passage). For TRACE2243 the formula is independently proved by the explicit recurrence/FTC, so no additional required external leaf. Schur orthogonality and Pieri, Cauchy kernel derivations and finite-state weighted entropy inequality are classical algebraic/probability inputs with internal proofs.

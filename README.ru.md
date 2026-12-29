@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2179 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2242.**
-Доказано в заявленном объёме: 2108; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2184 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2247.**
+Доказано в заявленном объёме: 2113; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2247](mathematics/fixed-map/registration_trace_2247.md) | Rank-sensitive mixed quantum entropy and level-two scarcity of exceptional actual quantum states | proved |
+| [BGS-TRACE-2246](mathematics/fixed-map/registration_trace_2246.md) | Sharp radial moderate tails at Planck angular resolution for genuine native W6 coefficients | proved |
+| [BGS-TRACE-2245](mathematics/fixed-map/registration_trace_2245.md) | Exact native algebraic charge-measurement rank, inverse secular pinning and explicit cubic 41-adic rank floor | proved |
+| [BGS-TRACE-2244](mathematics/fixed-map/registration_trace_2244.md) | Brownian microscopes and realized quadratic variation of a single genuine Heisenberg pulse; sharp maximal universal Gaussian slope | proved |
+| [BGS-TRACE-2243](mathematics/fixed-map/registration_trace_2243.md) | Exact reciprocal symmetric-power energy, sharp circular-beta collision tail and CUE boundary Palm collapse | proved |
 | [BGS-TRACE-2242](mathematics/fixed-map/registration_trace_2242.md) | Gaussian-action path moderate deviations of actual primitive trajectories inside a microscopic genuine complex W6 cell | proved |
 | [BGS-TRACE-2241](mathematics/fixed-map/registration_trace_2241.md) | The physical Sine₂ pair measure is equivalent to one Gaussian short-pulse path; uniform Gaussian replacement of the full unitary diagonal | proved |
 | [BGS-TRACE-2240](mathematics/fixed-map/registration_trace_2240.md) | Uniform complex long-trace waveform excludes isolated Dirichlet sites and forces a positive-jump shape for true band-fluctuation limits | proved |
@@ -139,11 +144,6 @@ $$
 | [BGS-TRACE-2234](mathematics/fixed-map/registration_trace_2234.md) | One native probe on a complete Heisenberg band: exact Haar variance, all limit laws, Gaussian criterion and sharp passive square-root tooth | proved |
 | [BGS-TRACE-2233](mathematics/fixed-map/registration_trace_2233.md) | Near-half-entropy top-Weyl uncertainty at true Heisenberg and later clocks with a labelled Choi register | proved |
 | [BGS-TRACE-2232](mathematics/fixed-map/registration_trace_2232.md) | Deterministic forward physical polarizations disperse, with sparse coherent spectral readouts | proved |
-| [BGS-TRACE-2231](mathematics/fixed-map/registration_trace_2231.md) | One near-minimal universal far-pulse dictionary covers all short target channels; exact conditional sampler for closed native labels | proved |
-| [BGS-TRACE-2230](mathematics/fixed-map/registration_trace_2230.md) | Single-sample family estimates the complete native short-pulse response and two-time moment process uniformly with no clock logarithm | proved |
-| [BGS-TRACE-2229](mathematics/fixed-map/registration_trace_2229.md) | The actual canonical pin equals an exact midpoint defect of a positive convex short-pulse response | proved |
-| [BGS-TRACE-2228](mathematics/fixed-map/registration_trace_2228.md) | Simultaneous genuine multiscale W6 log-modulus pressure and a sharp ambient alias threshold at growing dimension | proved |
-| [BGS-TRACE-2227](mathematics/fixed-map/registration_trace_2227.md) | Complete heterogeneous multiwindow transition of the true shared polynomial-clock fields | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

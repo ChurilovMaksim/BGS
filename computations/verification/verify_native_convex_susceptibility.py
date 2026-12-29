@@ -1,7 +1,7 @@
 """Finite midpoint/Jensen W6 identity; exact arbitrary spectral powers and a
 biased noncentral adjoint ensemble whose actual covariance is whitened."""
 if not __debug__:
-    raise RuntimeError('optimized Python prohibited')
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as Q
 from collections import Counter
 from itertools import permutations, product

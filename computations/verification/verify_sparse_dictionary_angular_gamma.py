@@ -1,7 +1,7 @@
 """Sharp sparse square costs by exact Gaussian Wick-Gram identities; sparse
 vs full angular conditioning, Gamma-median and moment-indeterminate guards."""
 if not __debug__:
-    raise RuntimeError('optimized Python prohibited')
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as Q
 import itertools,math,random,json,collections
 import mpmath as mp

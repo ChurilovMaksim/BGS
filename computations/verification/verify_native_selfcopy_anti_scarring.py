@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Exact finite self-copy identity, atom/limiting law guards and test of incoming convention."""
 if not __debug__:
-    raise RuntimeError("Run without -O/-OO.")
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import sympy as s
 from fractions import Fraction as Q
 import itertools,json

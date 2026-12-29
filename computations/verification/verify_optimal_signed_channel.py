@@ -1,7 +1,7 @@
 """Frame/LP controls for full signed channel reproduction, with noncentral
 finite laws, exact rational qubit rotations and 4th-moment loop checks."""
 if not __debug__:
-    raise RuntimeError('optimized Python prohibited')
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as Q
 import itertools, math, collections, json
 import numpy as np

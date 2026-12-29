@@ -1,5 +1,6 @@
 """Finite discrete geometry, exact moments, and asymptotic-scale countercontrols only."""
-if not __debug__:raise RuntimeError('optimized Python prohibited')
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from itertools import combinations_with_replacement,product
 from fractions import Fraction as Q
 from decimal import Decimal as D,getcontext

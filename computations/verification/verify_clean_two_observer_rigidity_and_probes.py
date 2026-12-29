@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Independent finite exact/rate/negative controls. Not an asymptotic proof."""
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as Q
 from math import gcd,isqrt,sin,cos,pi
 from itertools import product,combinations
 import json
-if not __debug__:raise RuntimeError('Assertions required.')
 S=(0,1,-1,6,-6,7,-7,8,-8)
 def tor(k,q):
  k=k%q;return min(k,q-k)

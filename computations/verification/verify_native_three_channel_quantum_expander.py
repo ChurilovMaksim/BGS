@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """True finite-grid characters, 185-digit native bounded-symbol words, exact finite controls."""
-if not __debug__: raise RuntimeError("Run without -O/-OO.")
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as Q
 from itertools import product
 from math import gcd

@@ -1,6 +1,6 @@
 """Finite pressure-certificate controls only. Never an asymptotic verification."""
 if not __debug__:
-    raise RuntimeError("optimized Python prohibited")
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from decimal import Decimal as D, getcontext
 from fractions import Fraction as Q
 from itertools import product

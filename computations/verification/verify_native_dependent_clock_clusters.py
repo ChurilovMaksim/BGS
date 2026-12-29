@@ -2,7 +2,8 @@
 """Determinant signs, dependent calendar collisions and genuine signed parent maps.
 Small clock-limit/collision models; no assumption on a finite equidistribution rate.
 """
-if not __debug__: raise RuntimeError('optimized Python disables verification')
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import math, json, itertools as it
 from collections import Counter
 from fractions import Fraction as F

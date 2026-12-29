@@ -1,7 +1,7 @@
 """Exact Dirichlet integer moment oracle, independent Gaussian fourth cumulants,
 small genuine Haar probe tests, and finite microscopically crowded Fourier-silent teeth."""
 if not __debug__:
-    raise RuntimeError('optimized Python prohibited')
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as Q
 from collections import Counter
 from itertools import product

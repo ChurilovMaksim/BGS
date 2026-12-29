@@ -1,7 +1,7 @@
 """Finite stable Gaussian-central grammar, exact extremal Laguerre dual
 pairings, rigorous two-threshold brackets, native norm-room and Laurent tests."""
 if not __debug__:
-    raise RuntimeError('optimized Python prohibited')
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as Q
 import itertools, math, collections, json, random
 import numpy as np

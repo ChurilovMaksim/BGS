@@ -1,7 +1,7 @@
 """Exact Gram/readout/radius/tower/arc controls, independently executed
 nonlinear qubit inversions including many degenerate spectator angles."""
 if not __debug__:
-    raise RuntimeError('optimized Python prohibited')
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as Q
 import itertools,math,random,json
 from collections import Counter

@@ -1,7 +1,7 @@
 """Exact fourth-order unitary matching control; fixed-entry Haar/Beta guards;
 real spectral pulse/Gram comparisons; finite CUE variance and repulsion guards."""
 if not __debug__:
-    raise RuntimeError('optimized Python prohibited')
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as Q
 from itertools import permutations,product
 from collections import Counter,defaultdict
