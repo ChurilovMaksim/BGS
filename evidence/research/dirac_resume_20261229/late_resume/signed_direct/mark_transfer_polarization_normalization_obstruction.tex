@@ -1,0 +1,52 @@
+\subsection{Polarized half-density marks and exact orbit-root normalization}
+The first two calculations are exact diagnostics for a possible marked-transfer mechanism: the soluble bare linear component and its local polarized critical dilation. They are not substituted for the literal fixed nonzero-coupling dynamics. The third statement is an exact normalization barrier on the actual multiple-insertion shore families, independent of semiclassical approximation.
+
+\paragraph{Exact bare projected mark.}
+Use the unchanged ordinary odd midpoint convention, bare $L$ with expanding multiplier $\lambda=3+2\sqrt2$, zero characteristic, bare $M_N$, physical Darboux eigenframe of TRACE765 section B. In this calculation alone set the kick to zero. Put $h=(2\pi N)^{-1}$, $\epsilon=N^{-1/2}$ and for ordinary Fourier label $k$ write $\alpha=k\cdot e_u$, $\beta=k\cdot e_s$. Its exact Zak/guiding split gives multiplication by the torus character as $W_N(k)\otimes B_k$, where
+\[
+ B_k=\exp(\epsilon S_k),\qquad S_k=i\sqrt{2\pi}(\alpha z+i\beta\partial_z),
+\]
+and the bare half-density-normalized prequantum evolution is $M_N\otimes T$, $T\psi(z)=\psi(z/\lambda)$. The transverse ground has right vector 1 and left evaluation $\delta_0$ (direct by dilation and its fixed evaluation, in the bare rank-one splitting of TRACE765). For $c=\sqrt{2\pi}$ the central BCH identity gives
+\[
+ B_k\psi(z)=e^{i\epsilon c\alpha z-i\pi\alpha\beta/N}\psi(z-\epsilon c\beta),
+ \qquad \delta_0(B_k1)=e^{-i\pi\alpha\beta/N}.
+\]
+The projected Fourier mark has modulus one for every ordinary label, not the isotropic coherent Gaussian overlap. The ground projection is nonorthogonal (constant/evaluation). This is an exact ordering effect in the bare model.
+
+For $m\geq1$ let $\Lambda=\lambda^m$. The transverse operator $T^mB_k$ maps
+\[
+ \psi(z)\longmapsto e^{i\epsilon c\alpha z/\Lambda-i\pi\alpha\beta/N}
+                   \psi(z/\Lambda-\epsilon c\beta).
+\]
+Its flat trace is obtained at the unique fixed point $z_*=-\epsilon c\beta/(1-\Lambda^{-1})$ of the argument map with reciprocal Jacobian $(1-\Lambda^{-1})^{-1}$, hence equals
+\[
+ \operatorname{Tr}_{\rm flat}(T^mB_k)=\frac1{1-\Lambda^{-1}}
+         \exp\left[-\frac{i\pi\alpha\beta}{N}\frac{1+\Lambda^{-1}}{1-\Lambda^{-1}}\right].
+\]
+This is the real affine delta-kernel trace, equivalently the fixed-$N,k,m$ heat regularization of TRACE765 section G; no uniform heat cutoff estimate is presumed. The guiding factor is exactly $\operatorname{Tr}(M_N^mW_N(k))$. In the bare marked prequantum fixed-point formula the scalar weight $\sqrt\Lambda/|\det(I-L^m)|=\Lambda^{-1/2}/(1-\Lambda^{-1})^2$ differs from the exact bare Gaussian/metaplectic physical scalar $|\det(I-L^m)|^{-1/2}=\Lambda^{-1/2}/(1-\Lambda^{-1})$ by $(1-\Lambda^{-1})^{-1}$. Removing this extra factor gives the marked bare physical-weighted orbit sum as the pure phase above times the actual bare guiding Weyl trace. For proportional clocks and polynomial ordinary labels the phase differs from $e^{-i\pi\alpha\beta/N}$ by an exponentially small error. In adapted Darboux coordinates $(u,s)$ the unit factor is exactly the ordinary left-order versus Weyl-order multiplier of $e^{2\pi i(\alpha u+\beta s)}$, by the scalar commutator. It is not suppression of the mark by Gaussian smoothing. This is a bare calculation only.
+
+\paragraph{Critical polarized dilation has order-one flat trace norm.}
+In flat canonical coordinates $(u,s)$ on the line use the left quantization
+\[
+ (\operatorname{Op}_h^L b)f(u)=(2\pi h)^{-1}\int e^{i(u-v)s/h}b(u,s)f(v)\,dv\,ds.
+\]
+For fixed smooth compactly supported apertures $\chi_u,\chi_s$ set $b_r=\lambda^{-r/2}\chi_u(u)\chi_s(s)e^{i(\lambda^{-r}-1)us/h}$. Fourier inversion gives the exact identity
+\[
+ \operatorname{Op}_h^L(b_r)=M_{\chi_u}D_r\chi_s(hD),\quad
+ D_r f(u)=\lambda^{-r/2}f(\lambda^{-r}u),\quad D=-i\partial_u,
+\]
+with unitary $D_r$. In particular without apertures the small pointwise scalar amplitude quantizes to a unitary, not a small coherent effect. With apertures, $M_{\chi_u}D_r=D_rM_{\chi_u(\lambda^r\cdot)}$; rescale $u=h x$ by the unitary $L^2$ scaling. Then the trace norm equals that of $M_{\chi_u(t x)}\chi_s(D_x)$, $t=h\lambda^r$. At critical $r=\lceil\log_\lambda N\rceil+b$, $t$ stays in a fixed positive compact interval. Put $w(x)=(1+x^2)^{-1}$, $f_t(x)=\chi_u(t x)$ and factor
+\[
+ M_{f_t}\chi_s(D)=\big[M_{f_t}(1+D^2)^{-1}M_{w^{-1}}\big]
+                        \big[M_w(1+D^2)\chi_s(D)\big].
+\]
+The first bracket has kernel $f_t(x)R(x-y)w(y)^{-1}$ for fixed exponentially decaying resolvent kernel $R$, with uniformly bounded $x$ support, so has uniformly bounded Hilbert--Schmidt norm. The second is Hilbert--Schmidt by Plancherel because $w$ and $(1+\xi^2)\chi_s(\xi)$ are square-integrable. The product is trace class with uniformly bounded norm (the identity on the Schwartz core extends by boundedness). This is a correct-polarization critical flat trace norm estimate, not the isotropic anti-Wick strip estimate.
+
+For the actual nonlinear local chart with true density $q_p$ the area phase has exact mixed-coordinate form $\Delta_r(u,s)=\pm[S_p(u,s)-S_p(u/\lambda_p^r,s)]$, where $S_p(u,s)=\int_0^u\int_0^s q_p(v,t)\,dt\,dv$. The relative amplitude simplifies by the exact frame telescope of TRACE1139 section 1, applied to all $r$ consecutive fixed dates:
+\[
+ a_r(x)=\sqrt{q_p(u/\lambda_p^r,s)/q_p(u,s)}.
+\]
+Indeed the unsteady-frame factors telescope from $A_p(y_r)$ to $A_p(z_r)$ with $\lambda_p^r$, the incoming/outgoing chart tails give $A_x(y_r)$ and $1/A_x(z_r)$, and overlapping product charts change separated coordinates by $f(u),g(s)$ with $q_p(u,s)=f'(u)g'(s)$ on the source-centered axis $g(s)=0$. This recovers the true isolated correction; metric coboundaries cancel on the decaying tails. It is uniformly $C^{3/4}$, and with $q_p(0,s)=1$ its limit is $q_p(u,s)^{-1/2}$. These are polarized mixed-generating-function and relative metric amplitudes, not a collapsed positive classical indicator. But $q_p$ is not replaced by 1: a fixed area-phase discrepancy is multiplied by $N$. The actual corrected prequantum band comparison of TRACE765 by itself gives no exact literal W6 transfer for this fast mark, and its ordinary transverse packet displacement cost at frequencies $|k|\asymp N$ is bounded only by $e^{O(\sqrt N)}$, not by a controlled marked outer-band estimate. A true nonlinear polarized projection and phase-faithful marked W6-to-quantum trace theorem are still missing.
+
+\paragraph{Actual root normalization is a separate barrier.}
+In the true fixed-$k$ multiple insertion shore $\Gamma_m$, every geometric primitive has full period $m$ and precisely $k$ intrinsic inserted run starts. Its unmarked trace subtotal is $p_m^{\rm shore}=m\sum_{\gamma\in\Gamma_m}\beta_\gamma$. The corresponding root-start-marked physical orbit subtotal is $R_m^{\rm mark}=k\sum_{\gamma\in\Gamma_m}\beta_\gamma$. Even if a future exact chronological transfer handles all source-global eligibility filters and obtains a true critical quantum trace norm $O(1)$, yielding $|R_m^{\rm mark}|\leq C$, this only bounds $|p_m^{\rm shore}/N|=O_k(1)$ and the normalized shore energy by $O_k(N)$. More generally a uniform bound $|R_m^{\rm mark}|\leq\varepsilon_N$ implies shore energy at most $C_kN\varepsilon_N^2$. Bounded energy by this argument needs $\varepsilon_N=O(N^{-1/2})$; vanishing energy needs $o(N^{-1/2})$. To delete the interference with the entire actual trace by Cauchy and the known $V_N=O(N/\log N)$ one needs the stronger $\varepsilon_N=o(\sqrt{\log N}/N)$. These are sufficient norm targets, not claims that exact phases can never achieve deletion otherwise. Cyclic averaging of the run-start mark preserves the marked trace and gives root average $k/m$; summing its shifts restores the factor $m$ and its norm cost. Thus even a solved critical local rank and exact marked-trace transfer would not by themselves yield the needed full Heisenberg shore control. The nonlinear actual signed pair residual remains open.

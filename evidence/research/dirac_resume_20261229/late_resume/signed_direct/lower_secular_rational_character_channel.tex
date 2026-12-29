@@ -1,0 +1,97 @@
+\subsection{The complete lower secular channel in irreducible rational U(N) characters}
+Keep the exact physical fixed pin, odd tower and canonical tent $w$. In the preceding anti-reciprocal Gram reduction let $c_{p,L}=[x^pt^L]P_N(x,t,t)$ be the finite lower diagonal coefficient ($p\geq1,0\leq L\leq N-2$), distinct from the original characteristic coefficients. Its exact full canonical discrepancy is
+\[
+ V_N-N^{-1}\sum_m w(m/N)=N^{-2}\sum_{p\geq1}\sum_{L=0}^{N-2}
+   [w(p/N)-w((p+N-1-L)/N)]c_{p,L}.
+\]
+For $H(p,r)=(p-r,1^r)$, $0\leq r<p$, the hook partition of size $p$, and $\chi_{[\alpha,\beta]}$ the irreducible rational $U(N)$ character of signature $(\alpha_1,\ldots,\alpha_{\ell(\alpha)},0,\ldots,0,-\beta_{\ell(\beta)},\ldots,-\beta_1)$, we have the exact deterministic formula
+\[
+ \boxed{\ c_{p,L}=(-1)^L\sum_{\substack{r+s=L\\0\leq r,s<p}}
+           \chi_{[H(p,r),H(p,s)]}(U_N)\ }.
+\]
+The stable length condition is precisely $r+s+2\leq N$; there is no restriction on the total size $p$ beyond the indicated hook bounds, or a further finite-size correction. All these are characters evaluated on the actual literal matrix, not a random ensemble. For the reference calculation only, take Haar $U(N)$. Then
+\[
+ \mathbb E c_{p,L}=0,\qquad
+ \mathbb E c_{p,L}\overline{c_{q,M}}=\mathbf1_{p=q,L=M}n_{p,L},
+ \quad n_{p,L}=\max(0,\min(L,p-1)-\max(0,L-p+1)+1).
+\]
+Consequently the squared Hilbert--Schmidt budget of this lower channel satisfies
+\[
+ \mathbb E\sum_{N/4<p<7N/4}\sum_{L=0}^{N-2}|c_{p,L}|^2=(119/192+o(1))N^3.
+\]
+An $o(N)$ Hilbert--Schmidt norm bound is thus substantially stronger than the reference root-mean-square size $N^{3/2}$. This expectation alone does not imply failure of that budget in probability. In contrast, the exact signed canonical deficit above has reference mean zero and variance $(2008/105+o(1))/N$. No analogous bound on the weighted deterministic character sum at the actual fixed pin is supplied.
+
+\paragraph{Self-contained finite companion and Weyl-alternant identity.}
+Write $D(u)=\sum_{j=0}^N C_j u^j$, $D(u)^{-1}=\sum_{l\geq0}h_lu^l$ with $h_l=0$ for negative $l$, and $G_{p,r}=[u^p]D_{\leq r}(u)/D(u)$. These are the coefficient tails of the actual $G=(Z-1)/A$ for positive $p$. Set $H=N-1$, $D_g=H-r-s>0$. From $C_{\rm act}=G-xZ/[(1-xT)(1-xT')]$, the coefficient of the subtracted term at $x^pT^rT'^s$ factors exactly as
+\[
+ \left[\sum_{a=0}^r C_{r-a}\overline{h_{p-s-1-a}}\right]
+ \left[\sum_{b=0}^s\overline{C_{s-b}}h_{p-r-1-b}\right].
+\]
+Indeed expand the two geometric series and use the explicit coefficient $C_jh_{q-j}$ of $F_q(T)$, with the negative-index convention. The full secular convolution at $p+D_g>0$ is zero, so its complementary tails and $C_{N-b}=C_N\overline{C_b}$ give
+\begin{align*}
+ G_{p+D_g,r+D_g}&=-C_N\sum_{b=0}^s\overline{C_{s-b}}h_{p-r-1-b},\\
+ G_{p+D_g,s+D_g}&=-C_N\sum_{a=0}^r\overline{C_{r-a}}h_{p-s-1-a}.
+\end{align*}
+Thus the lower coefficient of $C_{\rm act}$ is precisely $G_{p,r}\overline{G_{p,s}}-G_{p+D_g,r+D_g}\overline{G_{p+D_g,s+D_g}}$.
+
+Let $C$ be multiplication by $z$ modulo $z^ND(1/z)$ with basis $e_i=z^i$, $0\leq i\leq H$. The exact resolvent identity
+\[
+ \sum_{n\geq0}(C^ne_0)_i u^n=u^i D_{\leq H-i}(u)/D(u)
+\]
+follows because $(1-uz)\sum_{i=0}^H u^iz^iD_{\leq H-i}(u)=D(u)-u^Nz^ND(1/z)$. Hence $(C^p)_{i,j}=G_{p+j-i,H-i}$ for $p\geq0$. For distinct unit-circle eigenvalues, reversal-conjugation $f(z)\mapsto z^H\overline{f(1/\bar z)}$ on degree $\leq H$ intertwines multiplication by $z$ and $z^{-1}$: evaluate at each actual root and use uniqueness of interpolation. In matrix terms $C^{-p}=J\overline{C^p}J$, $J$ coordinate reversal. Choose holes $i=s$, $j=H-r$ with $i<j$. The lower coefficient just derived is the minor
+\[
+ (C^{-p})_{i,i}(C^p)_{j,j}-(C^p)_{i,j}(C^{-p})_{j,i}.
+\]
+It is the determinant ratio for replacing exactly base monomials $z^i,z^j$ by $z^{i-p},z^{j+p}$ in the evaluation Vandermonde, since quotient remainders agree at every eigenvalue. If $p\leq s$ or $p\leq r$, an exterior replacement is instead a duplicate retained base exponent, giving zero. Otherwise the new exponents lie strictly outside the base band, and moving low to first and high to last in ascending order has parity $(-1)^{s+r}$. Sorted decreasing exponents minus the base exponents $H,\ldots,0$ are $(p-r,1^r,0^{N-r-s-2},-1^s,-(p-s))$. The exact Weyl alternant is therefore the mixed-hook character with sign $(-1)^{r+s}$. Summing $r+s=L$ proves the formula; the pole-removal tail cannot affect this lower channel. The argument for distinct eigenvalues extends by continuity to multiplicities. This companion identity and its alternant proof are independent of any universal-character specialization.
+
+\paragraph{Independent virtual-alphabet character derivation.}
+The alternate stable rational-character identity is the Littlewood formula, recorded with its length hypothesis by S.~P.~Albion, \emph{Universal characters twisted by roots of unity}, Algebraic Combinatorics 6 (2023), 1653--1676, DOI 10.5802/alco.320; arXiv:2212.07343v3, section 2, equations (2.9),(2.10), printed pages 7--8. The directly checked identity is
+\[
+ rs_{\alpha,\beta}(Z;Y)=\sum_\nu(-1)^{|\nu|}s_{\alpha/\nu}(Z)s_{\beta/\nu'}(Y),\qquad
+ rs_{\alpha,\beta}(Z;Z^{-1})=s_{[\alpha,\beta]}(Z)
+ \quad(\ell(\alpha)+\ell(\beta)\leq N),
+\]
+where $Z$ is $N$ nonzero variables. Albion credits D.~E.~Littlewood, \emph{On invariant theory under restricted groups}, Philos. Trans. Roy. Soc. London Ser. A 239 (1944), 387--417. The classical universal-character framework is K.~Koike, \emph{On the decomposition of tensor products of the representations of the classical groups: By means of the universal characters}, Adv. Math. 74 (1989), 57--86, DOI 10.1016/0001-8708(89)90004-2. We use its stable length specialization including equality, not a presumed bound on the number of boxes.
+
+In formal symmetric-function alphabets let $C(X,Z)=\exp(\sum_{m\geq1}p_m(X)p_m(Z)/m)$ be the ordinary Cauchy kernel and $E(X,Y)=\exp(-\sum_{m\geq1}p_m(X)p_m(Y)/m)$ the dual product. Multiply their usual Schur expansions: $E=\sum_\nu(-1)^{|\nu|}s_\nu(X)s_{\nu'}(Y)$ and $C=\sum_\lambda s_\lambda(X)s_\lambda(Z)$. By the skew Littlewood--Richardson expansion, the coefficient of $s_\alpha(X)s_\beta(Y)$ in $E(X,Y)C(X,Z)C(Y,W)$ is precisely $rs_{\alpha,\beta}(Z;W)$. Thus degree by degree,
+\[
+ E(X,Y)C(X,Z)C(Y,W)=\sum_{\alpha,\beta}s_\alpha(X)s_\beta(Y)rs_{\alpha,\beta}(Z;W).
+\]
+Set $Z$ to the actual eigenvalues, $W=Z^{-1}$ and $X=u(1-T),Y=v(1-T')$ as virtual alphabets, i.e. $p_m(X)=u^m(1-T^m)$ and $p_m(Y)=v^m(1-T'^m)$. Then the two Cauchy factors are $D(uT)/D(u)$ and $\bar D(vT')/\bar D(v)$ (coefficient conjugation), while the dual factor is
+\[
+ E(X,Y)=\frac{(1-uv)(1-uvTT')}{(1-uvT)(1-uvT')}=R(uv,T,T')^{-1}.
+\]
+Extracting equal degrees in $u,v$ and replacing $uv$ by $x$ gives exactly the physical normalized centered ratio $Z(x,T,T')/R$, since $R^{-1}$ itself has only equal-degree powers. This is formal diagonal extraction, not separate eigenangle averaging.
+
+The virtual specialization has $h_0=e_0=1$, $h_j[1-T]=1-T$, $e_j[1-T]=(1-T)(-T)^{j-1}$ for $j\geq1$, by the generating functions $(1-Tz)/(1-z)$ and $(1+z)/(1+Tz)$. A nonhook partition has second row at least two, hence its first two Jacobi--Trudi rows consist entirely of the same $1-T$ and vanish. For a hook $(a,1^r)$ use $s_{(a,1^r)}=\sum_{i=0}^r(-1)^i h_{a+i}e_{r-i}$; the finite geometric sum gives $(1-T)(-T)^r$. Homogeneity adds $u^p$ for size $p$. Thus the constant term is 1, and all positive equal-degree terms have common factor $(1-T)(1-T')$. Dividing yields
+\[
+ C_{\rm act}=\frac{Z/R-1}{(1-T)(1-T')}
+  =\sum_{p\geq1}x^p\sum_{0\leq r,s<p}(-T)^r(-T')^s
+                    rs_{H(p,r),H(p,s)}(Z;Z^{-1}).
+\]
+The exact pole-removal universal tail has angular exponents at least $N$ and cannot affect any coefficient on the lower diagonal $L\leq N-2$. Putting $T=T'=t$ and applying the stated stable rational-character identity proves the boxed formula. In particular $p=1,L=0$ gives the adjoint character $|\operatorname{Tr}U|^2-1$, checking the sign and center subtraction directly.
+
+\paragraph{Exact reference covariance and signed directional scale.}
+Every admissible $(p,r,s)$ has a distinct nontrivial $U(N)$ highest-weight signature, because its positive and negative parts recover the two nonempty hooks, including at the boundary $r+s+2=N$. Their equal box count is $p$. Irreducible character orthogonality under Haar therefore gives the stated exact covariance. The coefficients are real by conjugate exchange of $r,s$; no extra covariance factors arise because ordered signatures are distinct, and no independence of higher character moments is assumed.
+
+Writing $t=p/N,l=L/N$, the count $n_{p,L}/N$ converges uniformly up to $O(N^{-1})$ discretization to
+\[
+ b(t,l)=\max(0,\min(l,t)-\max(0,l-t)),\qquad
+    1/4\leq t\leq7/4,\ 0\leq l\leq1 .
+\]
+Its integral in $l$ equals $t^2$ for $1/4\leq t\leq1/2$, $2t-t^2-1/2$ for $1/2\leq t\leq1$ and $1/2$ for $1\leq t\leq7/4$. The double integral is $119/192$, giving the squared budget expectation by Riemann summation. Meanwhile the actual signed directional functional evaluated under Haar has exact variance
+\[
+ N^{-4}\sum_{p,L}n_{p,L}[w(p/N)-w((p+N-1-L)/N)]^2.
+\]
+Multiply by $N$ and take Riemann limit to get
+\[
+ \int_{1/4}^{7/4}\int_0^1 b(t,l)[w(t)-w(t+1-l)]^2\,dl\,dt=2008/105.
+\]
+For the exact rational integration split $t$ at $1/4,1/2,3/4,1,5/4,3/2,7/4$ and $l$ at the active lines $0,1,t,2t,t-1/4,t-1/2,t-3/4$ in $[0,1]$. Each tent is zero or one of its quadratic branches, each active $b$ linear, and the 12 nonzero polynomial subcells give the stated rational constant (finite exact replay). This establishes the reference directional variance but not a high-probability lower bound on the HS budget.
+
+Therefore a more structurally precise actual deterministic objective is the weighted signed mixed-character sum
+\[
+ \frac1{N^2}\sum_{p,r,s:\,r+s\leq N-2,\,r,s<p}(-1)^{r+s}
+    [w(p/N)-w((p+N-1-r-s)/N)]\chi_{[H(p,r),H(p,s)]}(U_N)\longrightarrow0.
+\]
+The individual terms are true balanced rational tensor-subquotient traces of the literal $U_N$, of generally growing degree $p\asymp N$. Neither fixed-degree Expander or design averages nor the reference ensemble's orthogonality estimates their deterministic evaluation at the pin. The actual character sum, signed complement and BGS remain unresolved.
