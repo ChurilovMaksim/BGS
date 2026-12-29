@@ -1279,7 +1279,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2137 registered claims: 2066 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2145 registered claims: 2074 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1446,7 +1446,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2027 claims)
+### TRACE family (2035 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3477,5 +3477,13 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2198` | **PROVED** | Algebraic port-parameter dimension obstructs native local Sine approximation independently of traversal length |
 | `BGS-TRACE-2199` | **PROVED** | The two original observers alone classify continuous off-diagonal pair measures and expand every fixed quantum order above a square-root alphabet |
 | `BGS-TRACE-2200` | **PROVED** | Local physical trace pressure forces full-band unfiltered signed cancellation with an explicit cubic high-clock edge |
+| `BGS-TRACE-2201` | **PROVED** | An adjacent native Poisson probe embeds symmetric pairs and upgrades the quantum gap to every fixed degree at a fixed alphabet |
+| `BGS-TRACE-2202` | **PROVED** | No nonterminal Weyl mark can be erased from the actual native matrix word at any clock |
+| `BGS-TRACE-2203` | **PROVED** | Exact closure fibres, true-root calendar capacity and the positive cost of extracting native W6 pulse statistics |
+| `BGS-TRACE-2204` | **PROVED** | One native revival trace intensity detects sparse marked defects and their admissible closed positive mixtures |
+| `BGS-TRACE-2205` | **PROVED** | The clean chronological observer pair expands every fixed order at every polynomial alphabet, with sparse stretched-log echo bounds |
+| `BGS-TRACE-2206` | **PROVED** | The exact minimal fixed port for independent local displacement of k distinct eigenangles has rank ceil(sqrt(k)) |
+| `BGS-TRACE-2207` | **PROVED** | Unrestricted native hard-matching Bessel saddle, Renyi birthday and conditioned occupancies; global unfiltered negative saturation through every clock |
+| `BGS-TRACE-2208` | **PROVED** | The unchanged native Heisenberg-stride propagator has an asymptotically full exact time register |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

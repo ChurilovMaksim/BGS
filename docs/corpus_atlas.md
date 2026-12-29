@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2732 maintained proof notes; 10 topic views; 2137 core claim IDs.**
+**2752 maintained proof notes; 10 topic views; 2145 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2066 |
+| proved | 2074 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2530 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2550 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -652,6 +652,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual super-Planck vanishing-coupling arithmetic cluster law and all fixed local factorial moments](../mathematics/fixed-map/native_bare_all_fixed_local_factorial_window.md) | `BGS-TRACE-1992` (proved) |
 | [Depth-resolved native Cayley cut inertia: polynomial all-fixed factorial and wider canonical bare-cluster windows](../mathematics/fixed-map/native_bare_depth_resolved_cayley_factorial_canonical_window.md) | `BGS-TRACE-1998` (proved) |
 | [Bare prime-power sharp noise scale and exact same-tower noise-response obstruction](../mathematics/fixed-map/native_bare_prime_power_noise_threshold_and_same_tower_response_obstruction.md) | `BGS-TRACE-1330` (proved) |
+| [A single native revival trace intensity detects every nontrivial sparse Weyl pulse](../mathematics/fixed-map/native_bare_revival_scalar_intensity_mark_rigidity.md) | Consult proof and full ledger |
 | [Actual bare arithmetic cluster weak-law stability through the larger super-Planck window: summed Cayley cut inertia](../mathematics/fixed-map/native_bare_summed_cayley_cut_weak_cluster_stability.md) | `BGS-TRACE-1994` (proved) |
 | [Quantitative native bare-cat canonical stability beyond the Planck phase scale](../mathematics/fixed-map/native_bare_super_planck_canonical_stability.md) | `BGS-TRACE-1973` (proved) |
 | [Compressed analytic observations and a near-extensive primitive insertion library at pressure zero](../mathematics/fixed-map/native_binomial_observation_pressure_zero_near_extensive_primitive_library.md) | `BGS-TRACE-1476` (proved) |
@@ -690,11 +691,13 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Literal type-separated twenty-first-power clean Weyl contraction](../mathematics/fixed-map/native_clean_twenty_one_type_separated_schur.md) | Consult proof and full ledger |
 | [Actual clean Weyl norm below $10^{-13}$ by exact symbol moments and type-sensitive dyadic geometry](../mathematics/fixed-map/native_clean_twenty_three_exact_symbol_dyadic_contraction.md) | `BGS-TRACE-1871` (proved) |
 | [The clean two-observer quantum gap at all fixed tensor orders: no adjacent branch above a square-root alphabet threshold](../mathematics/fixed-map/native_clean_two_observer_all_order_quantum_expansion_square_root_alphabet.md) | Consult proof and full ledger |
+| [The original two observers at every polynomial alphabet, and a sparsely filtered near-square-root-log echo](../mathematics/fixed-map/native_clean_two_observer_all_polynomial_and_sparse_stretched_echo.md) | Consult proof and full ledger |
 | [Independent type-sensitive clean Schur check at p=20](../mathematics/fixed-map/native_clean_type_sensitive_schur_alternate.md) | Consult proof and full ledger |
 | [Actual closed translated-kick Weyl gauge bridge: full complex Gaussian and phase-robust independent segments](../mathematics/fixed-map/native_closed_gauge_bridge_full_complex_gaussian_phase_robust_segments.md) | Consult proof and full ledger |
 | [Moving low-rank scatterers under one actual closed gauge: joint trace crossover and the signed occupation-amplitude field](../mathematics/fixed-map/native_closed_gauge_low_rank_scatterers_and_signed_occupation_gaf.md) | Consult proof and full ledger |
 | [Actual closed-gauge parametric Gaussian fields, sparse-anchor stability, and the analytic zero process](../mathematics/fixed-map/native_closed_gauge_parameter_gaussian_field_zeros.md) | Consult proof and full ledger |
 | [Sharp microscopic joint equidistribution of sparse dates in genuine closed exact-character histories](../mathematics/fixed-map/native_closed_history_sparse_date_total_variation_and_cylinder_escape.md) | Consult proof and full ledger |
+| [Closed positive mixtures cannot hide the four sparse revival defects](../mathematics/fixed-map/native_closed_positive_revival_mixtures_and_literal_tower_bound.md) | Consult proof and full ledger |
 | [Two-sided local covariance for independent literal closed-pulse probes](../mathematics/fixed-map/native_closed_pulse_krylov_upper_covariance.md) | Consult proof and full ledger |
 | [Actual closed Weyl gauge bridges of translated literal kicks: conditioned radial Gaussian and small-translation exclusion](../mathematics/fixed-map/native_closed_weyl_gauge_translated_kick_bridge.md) | `BGS-TRACE-1967` (proved) |
 | [Actual coarse affine strips can preserve noninvariant states through growing short windows](../mathematics/fixed-map/native_coarse_affine_ehrenfest_window_obstruction.md) | `BGS-TRACE-1957` (proved) |
@@ -790,6 +793,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Quantitative limits of the present microscopic-diffusion proof for diffuse phase dephasing](../mathematics/fixed-map/native_diffuse_phase_dephasing_rate_limit.md) | `BGS-TRACE-1959` (proved) |
 | [Diffuse actual generator phase perturbations: DLR residual transfer and the exact static charge filter](../mathematics/fixed-map/native_diffuse_phase_dlr_transfer_and_static_charge_filter.md) | Consult proof and full ledger |
 | [Dimension-independent rational primitive phase compatibility: rigidity threshold and approximate determinant countermodel (exact finite closure excluded)](../mathematics/fixed-map/native_dimension_compatible_rational_rephase_zero_free_obstruction.md) | `BGS-TRACE-1232` (proved) |
+| [Discrete Poisson phase probes embed the symmetric square: the actual two-date adjacent native quantum 2-design gap for every odd alphabet at least nine](../mathematics/fixed-map/native_discrete_poisson_probe_stable_symmetric_square.md) | Consult proof and full ledger |
 | [Exact actual discriminant as rank-one exterior logarithmic energy, and full Krylov/Clark transfer](../mathematics/fixed-map/native_discriminant_clark_krylov_log_energy.md) | `BGS-TRACE-1563` (proved); `BGS-TRACE-1564` (proved) |
 | [Exact noncancellation of the native disjoint-position sector](../mathematics/fixed-map/native_disjoint_position_nonzero.md) | `BGS-TRACE-985` (proved) |
 | [Displacement caustics and sharp classical Schatten threshold for the literal zero-innovation mark](../mathematics/fixed-map/native_displacement_caustics_sharp_classical_schatten_threshold.md) | `BGS-TRACE-1343` (proved) |
@@ -817,6 +821,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Native survival poles for every balanced static permutation: longer cycles and signed rare-collision correction](../mathematics/fixed-map/native_every_balanced_static_calendar_survival.md) | `BGS-TRACE-1928` (proved) |
 | [Relative L² flatness of the actual complete split displacement marginal at every fixed nonzero clock](../mathematics/fixed-map/native_every_fixed_clock_displacement_l2_flatness.md) | `BGS-TRACE-1198` (proved) |
 | [Exactly balanced adaptive area-period masks for actual native three-source partners](../mathematics/fixed-map/native_exact_adaptive_area_mask_cancellation.md) | `BGS-TRACE-1583` (proved) |
+| [No internal native Weyl mark can be erased from the actual physical product at any clock](../mathematics/fixed-map/native_exact_all_clock_no_weyl_mark_deletion.md) | Consult proof and full ledger |
 | [Exact averaged chord determinant and sharpened near-extensive native compensation rate](../mathematics/fixed-map/native_exact_averaged_chord_determinant_compensation_rate.md) | `BGS-TRACE-1397` (proved) |
 | [Exact common-source to single-orbit relinking and localized critical signed compensation](../mathematics/fixed-map/native_exact_common_source_single_orbit_localized_compensation.md) | `BGS-TRACE-1502` (proved) |
 | [Exact corrected short-clock determinant-cancelled supertrace](../mathematics/fixed-map/native_exact_corrected_short_clock_supertrace.md) | `BGS-TRACE-1540` (proved) |
@@ -867,6 +872,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Fixed-five native paired returns and the first-mark renewal](../mathematics/fixed-map/native_five_first_paired_return.md) | `BGS-TRACE-986` (proved) |
 | [The native two-observer density theorem at five letters and nine letters](../mathematics/fixed-map/native_five_nine_two_observer_density.md) | Consult proof and full ledger |
 | [Superpolynomial purely geometric interference on five fixed microscopic residues, with almost every raw position known](../mathematics/fixed-map/native_five_residue_primitive_pin_context_exchange.md) | Consult proof and full ledger |
+| [The cost of extracting a native fixed-41 pulse from the unmarked W6 pair: two support obstructions and a scalar-scale obstruction](../mathematics/fixed-map/native_fixed_41_w6_pulse_extraction_cost_and_scalar_scale.md) | Consult proof and full ledger |
 | [Actual fixed-K discrete observation: every nonconstant individual Fourier character changes under the genuine native nonlinear map](../mathematics/fixed-map/native_fixed_K_actual_discrete_observation_eliminates_individual_fourier_characters.md) | Consult proof and full ledger |
 | [A fixed residual alphabet quantum gap from one adjacent-offset observation](../mathematics/fixed-map/native_fixed_alphabet_adjacent_offset_quantum_gap.md) | `BGS-TRACE-2043` (proved) |
 | [Uniform polynomial count of exceptional quantum observations by localized return](../mathematics/fixed-map/native_fixed_alphabet_polynomial_quantum_outlier_count.md) | `BGS-TRACE-2015` (proved) |
@@ -999,6 +1005,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Complete centered Heisenberg state fluctuations and deterministic coherent-energy obstruction](../mathematics/fixed-map/native_heisenberg_centered_state_fluctuation_and_coherent_obstruction.md) | `BGS-TRACE-1294` (proved) |
 | [Suppression of growing arithmetic layers at fixed coupling](../mathematics/fixed-map/native_heisenberg_low_conductor_suppression.md) | `BGS-TRACE-1003` (proved) |
 | [High-rank generator packets at true Heisenberg strides: a uniform measurement law including entangled spectators, and exact coherent time codes](../mathematics/fixed-map/native_heisenberg_stride_coherent_generator_packet_paving.md) | Consult proof and full ledger |
+| [Asymptotically full **exact** time-register capacity of the unchanged native Heisenberg-stride propagator](../mathematics/fixed-map/native_heisenberg_stride_exact_asymptotically_full_time_register.md) | Consult proof and full ledger |
 | [The true Heisenberg-stride clock: quantitative folded-spectrum discrepancy, near-full physical time register, and exact half-capacity](../mathematics/fixed-map/native_heisenberg_stride_folded_discrepancy_and_global_capacity.md) | Consult proof and full ledger |
 | [The true Heisenberg-stride spectrum in almost every generator row: almost logarithmic histograms and exact orthogonal orbit codes](../mathematics/fixed-map/native_heisenberg_stride_generator_spectral_histogram_and_wandering.md) | Consult proof and full ledger |
 | [High-density line porosity and actual shortened-core same-center mirror support](../mathematics/fixed-map/native_high_density_line_porosity_and_same_center_short_core_mirror.md) | `BGS-TRACE-1438` (proved) |
@@ -1041,6 +1048,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Joint microscopic phase-stripe uncertainty for the literal static and adjoint dynamics](../mathematics/fixed-map/native_joint_kick_bare_phase_stripe_uncertainty.md) | `BGS-TRACE-1458` (proved) |
 | [Coupling-robust joint projective independence and quantitative nonuniformity of the late plateau](../mathematics/fixed-map/native_joint_phase_independence_coupling_robustness_and_nonuniformity.md) | `BGS-TRACE-1475` (proved) |
 | [Simultaneous high-rank native generator packets at genuinely different polynomial clocks, with exact multi-time isometries](../mathematics/fixed-map/native_joint_polynomial_clock_coherent_packets.md) | Consult proof and full ledger |
+| [Unfiltered shared-orbit interference across all Heisenberg clocks: sublinear order per clock and unrestricted joint free energy](../mathematics/fixed-map/native_joint_unfiltered_negative_saturation_sublinear_per_clock.md) | Consult proof and full ledger |
 | [Exact joint vertex, one-step edge, and lag-two innovation recurrence deletion](../mathematics/fixed-map/native_joint_vertex_edge_lag_two_recurrence_union.md) | `BGS-TRACE-1194` (proved) |
 | [Joint native vertex/edge recurrence deletion by compact spectral transfer and finite marked-return Schur](../mathematics/fixed-map/native_joint_vertex_innovation_recurrence_union.md) | `BGS-TRACE-1186` (proved) |
 | [Complete all-alignment near-rotation Hamming union](../mathematics/fixed-map/native_kick_basis_complete_near_rotation_hamming_union.md) | `BGS-TRACE-1357` (proved) |
@@ -1313,6 +1321,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [One common compatible twist, independent whole CUE spectra across the entire moving 41-adic tower](../mathematics/fixed-map/native_single_twist_all_level_independent_whole_cue_spectra.md) | Consult proof and full ledger |
 | [Poisson limits of simultaneous rare multiplet shapes across an actual, single-twist Floquet tower](../mathematics/fixed-map/native_single_twist_all_multiplet_extreme_poisson_shapes.md) | Consult proof and full ledger |
 | [Ordinary whole spectra at one common literal return: Haar with precisely one shared determinant](../mathematics/fixed-map/native_single_twist_ordinary_haar_with_locked_determinants.md) | Consult proof and full ledger |
+| [A fixed-alphabet all-orders bootstrap from the second quantum design and one small genuine phase](../mathematics/fixed-map/native_small_commutator_second_moment_to_all_orders.md) | Consult proof and full ledger |
 | [Static port dimension, not traversal length: a native obstruction to angular randomization](../mathematics/fixed-map/native_small_port_algebraic_phase_capacity.md) | Consult proof and full ledger |
 | [Smooth coboundary normal forms and enlarged physical spectral matching corridors](../mathematics/fixed-map/native_smooth_coboundary_normal_form_parameter_corridors.md) | `BGS-TRACE-1481` (proved) |
 | [Finite-band native primitive resampler and fixed-action algebraic obstruction](../mathematics/fixed-map/native_smooth_high_cutoff_and_fixed_action_primitive_foil.md) | `BGS-TRACE-1582` (proved) |
@@ -1434,6 +1443,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Dimension-free weighted nonbacktracking cell coefficients for arbitrary unitary block matrices](../mathematics/fixed-map/native_unitary_weighted_nonbacktracking_cell_coefficients.md) | `BGS-TRACE-1490` (proved) |
 | [Unmarked hard-box free energy, exact native W6 compensation, and endpoint collapse of the deleted circular heat bath](../mathematics/fixed-map/native_unmarked_hard_box_physical_gibbs_endpoints.md) | `BGS-TRACE-1589` (proved) |
 | [Exact unmatched secular-prefix Gram invariant and completion-excess slice representation](../mathematics/fixed-map/native_unmatched_prefix_gram_completion_excess_observable.md) | `BGS-TRACE-1220` (proved) |
+| [The exact all-order scale of native negative interference, its Rényi birthday and its conditioned Bessel occupations](../mathematics/fixed-map/native_unrestricted_order_hard_matching_bessel_saddle_and_birthday.md) | Consult proof and full ledger |
 | [Variance-scaled Gaussian phase metric and actual logarithmic Fourier correspondence](../mathematics/fixed-map/native_variance_scaled_spectral_tangent_logarithmic_fourier_metric.md) | `BGS-TRACE-1386` (proved) |
 | [Actual vertical caustic forces a lower bound on Weyl purity](../mathematics/fixed-map/native_vertical_caustic_weyl_moments.md) | `BGS-TRACE-1027` (proved) |
 | [Leading trace-norm profile of the actual vertical mark, and its non-Hermitian component](../mathematics/fixed-map/native_vertical_szego_profile.md) | `BGS-TRACE-1039` (proved) |
@@ -1513,6 +1523,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [An optimal large-sieve obstruction after the exact signed winding deletions](../mathematics/fixed-map/optimal-deleted-winding-large-sieve-obstruction.md) | `BGS-TRACE-1776` (proved) |
 | [Optimal compact variance-budget witnesses for an actual normalized trace revival](../mathematics/fixed-map/optimal_bounded_trace_revival_witness.md) | `BGS-TRACE-389` (proved) |
 | [Sharp Fourier-positive spectral mass obstruction between the critical and canonical scales](../mathematics/fixed-map/optimal_canonical_mass_cross_scale_obstruction.md) | `BGS-TRACE-1159` (proved) |
+| [Optimal fixed physical port for exact local spectral surgery: rank ceiling square root of the number of independently movable angles](../mathematics/fixed-map/optimal_fixed_port_rank_exact_spectral_surgery.md) | Consult proof and full ledger |
+| [Literal N=41 corollary and certificate for the optimal-rank surgery theorem](../mathematics/fixed-map/optimal_port_surgery_native41_receipt.md) | Consult proof and full ledger |
 | [BGS-TRACE-2014: optimal positive-rank susceptibility at every multiplicity](../mathematics/fixed-map/optimal_positive_rank_multiplicity_susceptibility.md) | `BGS-TRACE-2014` (proved) |
 | [BGS-TRACE-2008: optimal rank-one eigenphase doublets](../mathematics/fixed-map/optimal_rank_one_doublet_susceptibility.md) | `BGS-TRACE-2008` (proved) |
 | [Two consequences: exact local transport cost and a pinned inverse-speed sum rule](../mathematics/fixed-map/optional-dual-port-transport-speeds.md) | `BGS-TRACE-1828` (proved) |
@@ -2479,6 +2491,14 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2198: Algebraic port-parameter dimension obstructs native local Sine approximation independently of traversal length](../mathematics/fixed-map/registration_trace_2198.md) | `BGS-TRACE-2198` (proved) |
 | [BGS-TRACE-2199: The two original observers alone classify continuous off-diagonal pair measures and expand every fixed quantum order above a square-root alphabet](../mathematics/fixed-map/registration_trace_2199.md) | `BGS-TRACE-2199` (proved) |
 | [BGS-TRACE-2200: Local physical trace pressure forces full-band unfiltered signed cancellation with an explicit cubic high-clock edge](../mathematics/fixed-map/registration_trace_2200.md) | `BGS-TRACE-2200` (proved) |
+| [BGS-TRACE-2201: An adjacent native Poisson probe embeds symmetric pairs and upgrades the quantum gap to every fixed degree at a fixed alphabet](../mathematics/fixed-map/registration_trace_2201.md) | `BGS-TRACE-2201` (proved) |
+| [BGS-TRACE-2202: No nonterminal Weyl mark can be erased from the actual native matrix word at any clock](../mathematics/fixed-map/registration_trace_2202.md) | `BGS-TRACE-2202` (proved) |
+| [BGS-TRACE-2203: Exact closure fibres, true-root calendar capacity and the positive cost of extracting native W6 pulse statistics](../mathematics/fixed-map/registration_trace_2203.md) | `BGS-TRACE-2203` (proved) |
+| [BGS-TRACE-2204: One native revival trace intensity detects sparse marked defects and their admissible closed positive mixtures](../mathematics/fixed-map/registration_trace_2204.md) | `BGS-TRACE-2204` (proved) |
+| [BGS-TRACE-2205: The clean chronological observer pair expands every fixed order at every polynomial alphabet, with sparse stretched-log echo bounds](../mathematics/fixed-map/registration_trace_2205.md) | `BGS-TRACE-2205` (proved) |
+| [BGS-TRACE-2206: The exact minimal fixed port for independent local displacement of k distinct eigenangles has rank ceil(sqrt(k))](../mathematics/fixed-map/registration_trace_2206.md) | `BGS-TRACE-2206` (proved) |
+| [BGS-TRACE-2207: Unrestricted native hard-matching Bessel saddle, Renyi birthday and conditioned occupancies; global unfiltered negative saturation through every clock](../mathematics/fixed-map/registration_trace_2207.md) | `BGS-TRACE-2207` (proved) |
+| [BGS-TRACE-2208: The unchanged native Heisenberg-stride propagator has an asymptotically full exact time register](../mathematics/fixed-map/registration_trace_2208.md) | `BGS-TRACE-2208` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |

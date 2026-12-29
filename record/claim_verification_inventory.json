@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "628f6e39b5f46eb94da1e07e5423b735d224f2c3",
+  "source_blob_sha": "7c2f99a05d4b94cde4a2a84ae60dc164cd2b7e7e",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -84199,6 +84199,319 @@
       ],
       "formalization": [
         "formalization/Bgs/NativeBandPressureAbelFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2201",
+      "title": "An adjacent native Poisson probe embeds symmetric pairs and upgrades the quantum gap to every fixed degree at a fixed alphabet",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Odd K|N with K≥9; three specified adjacent channels, actual degree-two gap plus bootstrap for arbitrary fixed balanced and unbalanced orders, stated Haar/permutation sector removed. K=41 fixed along its tower allowed. Not uniform over growing degree, the unaugmented pair, or the unmarked pin.",
+      "evidence": [
+        "evidence/research/hilbert_2201_2208_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2201_2208_20261229/finite_replay.json",
+        "evidence/research/hilbert_2201_2208_20261229/canonical_render.json",
+        "evidence/research/hilbert_2201_2208_20261229/audits/2201/independent_symmetric_square_907431ec.md",
+        "evidence/research/hilbert_2201_2208_20261229/audits/2201/geometry29_all_orders_independent_signed_review.md",
+        "evidence/research/hilbert_2201_2208_20261229/independent_controls/2201/independent_sym2_controls.py",
+        "evidence/research/hilbert_2201_2208_20261229/independent_controls/2201/audit_mixed_schur_bootstrap.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_discrete_poisson_and_symmetric_square.py",
+        "computations/verification/verify_native_small_phase_all_order_bootstrap.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePoissonSymmetricSquareFinite.lean",
+        "formalization/Bgs/NativePhaseSecondToAllOrdersFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2202",
+      "title": "No nonterminal Weyl mark can be erased from the actual native matrix word at any clock",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Every odd multiple of 41, all m≥1; exact full-matrix equality up to arbitrary two endpoint Weyls and projective phase at the literal coupling forces vanishing entrance/internal marks and precisely the terminal exit mark. Scalar equality or isospectrality alone is not covered.",
+      "evidence": [
+        "evidence/research/hilbert_2201_2208_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2201_2208_20261229/finite_replay.json",
+        "evidence/research/hilbert_2201_2208_20261229/canonical_render.json",
+        "evidence/research/hilbert_2201_2208_20261229/audits/2202/independent_no_weyl_and_w6_pulse_review.md",
+        "evidence/research/hilbert_2201_2208_20261229/independent_controls/2202/independent_no_weyl_pulse_controls.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_no_weyl_mark_deletion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePinMarkAndRevivalFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2203",
+      "title": "Exact closure fibres, true-root calendar capacity and the positive cost of extracting native W6 pulse statistics",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Fixed 41 high marks with arbitrary compatible fixed low bits under full-modulus closure. Root/homomorphic and consecutive nonlinear carry support obstructions for the specified maps; moment readout and extraction cost under stated positive-marginal assumptions, not an obstruction for an unrestricted signed disintegration.",
+      "evidence": [
+        "evidence/research/hilbert_2201_2208_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2201_2208_20261229/finite_replay.json",
+        "evidence/research/hilbert_2201_2208_20261229/canonical_render.json",
+        "evidence/research/hilbert_2201_2208_20261229/audits/2203/independent_no_weyl_and_w6_pulse_review.md",
+        "evidence/research/hilbert_2201_2208_20261229/independent_controls/2203/independent_no_weyl_pulse_controls.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_fixed41_w6_pulse_cost.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePinMarkAndRevivalFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2204",
+      "title": "One native revival trace intensity detects sparse marked defects and their admissible closed positive mixtures",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Actual N=41^n, literal nonzero algebraic kick, first native scalar bare revival and explicitly sparse higher multiples with stated support and closure constraints. Includes scoped rational positive mixtures and literal quantitative tower estimate under its explicit hypotheses. Not all physical clocks, arbitrary signed mixtures, or universal ordering of intensities.",
+      "evidence": [
+        "evidence/research/hilbert_2201_2208_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2201_2208_20261229/finite_replay.json",
+        "evidence/research/hilbert_2201_2208_20261229/canonical_render.json",
+        "evidence/research/hilbert_2201_2208_20261229/audits/2204/geometry29_revival_and_closed_mixtures_independent_signed_review.md",
+        "evidence/research/hilbert_2201_2208_20261229/independent_controls/2204/audit_galois_revival_marks.py",
+        "evidence/research/hilbert_2201_2208_20261229/independent_controls/2204/verify_native_revival_literal_matrix.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_revival_scalar_rigidity.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePinMarkAndRevivalFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2205",
+      "title": "The clean chronological observer pair expands every fixed order at every polynomial alphabet, with sparse stretched-log echo bounds",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Actual unaugmented two probes, odd K|N. For fixed ε>0 and fixed tensor degrees there is a uniform positive gap for K≥N^ε. Separate quantitative, generally shrinking lower bound on the stated sparse stretched-log sequences; no uniform constant there, fixed K excluded, no deterministic unmarked conclusion.",
+      "evidence": [
+        "evidence/research/hilbert_2201_2208_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2201_2208_20261229/finite_replay.json",
+        "evidence/research/hilbert_2201_2208_20261229/canonical_render.json",
+        "evidence/research/hilbert_2201_2208_20261229/audits/2205/independent_sparse_two_observer_echo.md",
+        "evidence/research/hilbert_2201_2208_20261229/independent_controls/2205/verify_sparse_echo_calibration.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_clean_sparse_filtered_quantum_echo.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCleanSparseFilteredEchoFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2206",
+      "title": "The exact minimal fixed port for independent local displacement of k distinct eigenangles has rank ceil(sqrt(k))",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "All unitary base spectra and selected pairwise distinct eigenvalues, even if unselected vectors share those eigenvalues. All nonselected eigenvectors unchanged. Matching local exact upper and parameter-dimension lower for a fixed port; source includes actual N=41 rank-two four-angle chart with explicit radius. Repeated selected centers and unrestricted remote surgery not asserted.",
+      "evidence": [
+        "evidence/research/hilbert_2201_2208_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2201_2208_20261229/finite_replay.json",
+        "evidence/research/hilbert_2201_2208_20261229/canonical_render.json",
+        "evidence/research/hilbert_2201_2208_20261229/audits/2206/independent_optimal_port_review.md",
+        "evidence/research/hilbert_2201_2208_20261229/independent_controls/2206/verify_independent_fixed_port.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_optimal_fixed_port_surgery.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/OptimalPortSpectralSurgeryFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2207",
+      "title": "Unrestricted native hard-matching Bessel saddle, Renyi birthday and conditioned occupancies; global unfiltered negative saturation through every clock",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Genuine once-counted match for arbitrary r→∞, native pressure-calibrated birthday with λ/4 thinning, conditional subvector TV by variance fraction. Global hard match for all distinct N<m<2N: all-degree logarithmic factorization per slot, relative factorization only in certified range, and actual unmatched signed mass asymptotically negative at sublinear order (e²/4+δ)N/q at each clock. No deterministic order-one sign or pin.",
+      "evidence": [
+        "evidence/research/hilbert_2201_2208_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2201_2208_20261229/finite_replay.json",
+        "evidence/research/hilbert_2201_2208_20261229/canonical_render.json",
+        "evidence/research/hilbert_2201_2208_20261229/audits/2207/independent_unrestricted_bessel_audit.md",
+        "evidence/research/hilbert_2201_2208_20261229/audits/2207/independent_joint_unfiltered_negative_audit.md",
+        "evidence/research/hilbert_2201_2208_20261229/independent_controls/2207/bessel_independent_check.py",
+        "evidence/research/hilbert_2201_2208_20261229/independent_controls/2207/global_independent_check.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_w6_bessel_birthday.py",
+        "computations/verification/verify_joint_private_primitive_sign.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6BesselOccupancyFinite.lean",
+        "formalization/Bgs/W6JointPrivatePrimitiveFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2208",
+      "title": "The unchanged native Heisenberg-stride propagator has an asymptotically full exact time register",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Actual N=41^n; density-one strides in every consecutive B≥L window; simultaneous exact wandering r(H+1)=(1−o(1))N at H=floor(L^(1/3−6/q)). Not at H=L^(1/2−o(1)), not a prescribed local coordinate port, no exact floor(N/P) assertion, no native spectral-spacing conclusion.",
+      "evidence": [
+        "evidence/research/hilbert_2201_2208_20261229/MANIFEST.json",
+        "evidence/research/hilbert_2201_2208_20261229/finite_replay.json",
+        "evidence/research/hilbert_2201_2208_20261229/canonical_render.json",
+        "evidence/research/hilbert_2201_2208_20261229/audits/2208/independent_near_full_time_register_review.md",
+        "evidence/research/hilbert_2201_2208_20261229/independent_controls/2208/independent_time_register.py"
+      ],
+      "verifiers": [
+        "computations/verification/verify_exact_near_full_time_register.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeExactNearFullTimeRegisterFinite.lean"
       ],
       "receipt_counts": {
         "evidence": 5,

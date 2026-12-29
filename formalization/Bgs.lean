@@ -1277,3 +1277,11 @@ import Bgs.NativePartialMemorySpectrumFinite
 import Bgs.NativePolynomialClockPacketsFinite
 import Bgs.NativePolynomialDemodulatedBulkFinite
 import Bgs.SmallPortCapacityFinite
+import Bgs.NativeCleanSparseFilteredEchoFinite
+import Bgs.NativeExactNearFullTimeRegisterFinite
+import Bgs.NativePhaseSecondToAllOrdersFinite
+import Bgs.NativePinMarkAndRevivalFinite
+import Bgs.NativePoissonSymmetricSquareFinite
+import Bgs.OptimalPortSpectralSurgeryFinite
+import Bgs.W6BesselOccupancyFinite
+import Bgs.W6JointPrivatePrimitiveFinite

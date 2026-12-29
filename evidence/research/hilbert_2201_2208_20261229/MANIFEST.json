@@ -1,0 +1,502 @@
+{
+  "origin": "Exact new Hilbert baton packet selected manifest 9cbd9293bb88c17482009dfb5fe66df99df05cecb6a061f00d7dd4ca7bff00a7 with completed independent audits. No implicit promotion of other candidates.",
+  "base_tree": "9228c39dd0a7463e70c0e736288b50903b2e1c98",
+  "assets": {
+    "2201": {
+      "proofs": [
+        {
+          "path": "mathematics/fixed-map/native_discrete_poisson_probe_stable_symmetric_square.md",
+          "sha256": "907431ec12f5290d2bbd579008f4f8f99cdbdbb54eea086bdd52916234fe83fc"
+        },
+        {
+          "path": "mathematics/fixed-map/native_small_commutator_second_moment_to_all_orders.md",
+          "sha256": "4e96bbebd6091e4ae8183b3221f282f8d3280ce85ceda34b07902ca3ad21ef51"
+        }
+      ],
+      "audits": [
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/audits/2201/independent_symmetric_square_907431ec.md",
+          "sha256": "3375f5fb2237f3586a008db47e20d2247d381266ce37b8db82262966a987e516"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/audits/2201/geometry29_all_orders_independent_signed_review.md",
+          "sha256": "5c7eb8b4926c0c18b9190baed844c2e3c9434cb020d37b15a4c94ebe02d8d1f5"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_native_discrete_poisson_and_symmetric_square.py",
+          "sha256": "c22d0d2deddefdb1611956a77fe1266653f1fe1bc1f24fe837ba85ce8cf5722e"
+        },
+        {
+          "path": "computations/verification/verify_native_small_phase_all_order_bootstrap.py",
+          "sha256": "4c063205c8adc9fdf5716c5c5a7987221e9f33ed2ad5b538af931afaa493ae2c"
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/NativePoissonSymmetricSquareFinite.lean",
+          "sha256": "df1d909de7a584ce85382242555bf6b9e5c16f73c84de6b1a1c17a10382856a6"
+        },
+        {
+          "path": "formalization/Bgs/NativePhaseSecondToAllOrdersFinite.lean",
+          "sha256": "a37f465631b20607b855cb33b682a620682302d3d0b937d9c746e04e6c35e82c"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2201/two-design-finite.json",
+          "sha256": "b65dce220de0946ac6a2790cf2687298bffe923cd1bb6867f6e291bf31bc2a58"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2201/two-design-lean.log",
+          "sha256": "6bd4217b4c3b8344e61694bee1eb0b15a54fde692ebbcca1d91a2b894f71a3ba"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2201/all-order-finite.json",
+          "sha256": "f9a796497b468a70ae845fe488c700c681309bf4188b322d0392f99947809c9c"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2201/all-order-lean.log",
+          "sha256": "7b6ad5527d7231f682900e86809d104209597a9039480fc11e6822c53353ada8"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2201/independent_sym2_controls.json",
+          "sha256": "99633c5c6b7bc0d82bb82e43f7d31700f7232bf5615575396e4bc3d0cdbce1b5"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2201/fundamental_sym2_author_replay.json",
+          "sha256": "b65dce220de0946ac6a2790cf2687298bffe923cd1bb6867f6e291bf31bc2a58"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2201/fundamental_sym2_lean_replay.log",
+          "sha256": "6bd4217b4c3b8344e61694bee1eb0b15a54fde692ebbcca1d91a2b894f71a3ba"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2201/mixed-schur-audit.txt",
+          "sha256": "7a90c7007a368d8a1baa4fd5bd305f0b02faa3f38affb49f5c8ae7d08dcb1452"
+        }
+      ],
+      "independent_controls": [
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/independent_controls/2201/independent_sym2_controls.py",
+          "sha256": "71fb054cda29708d0b23a255f4400474d4441de469e392cb9c17c0589443bcb6"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/independent_controls/2201/audit_mixed_schur_bootstrap.py",
+          "sha256": "eead6de92efa3d65bc53851bc5628b265d33138959dd283278fee259bf5ddccc"
+        }
+      ]
+    },
+    "2202": {
+      "proofs": [
+        {
+          "path": "mathematics/fixed-map/native_exact_all_clock_no_weyl_mark_deletion.md",
+          "sha256": "ad4b5cff84f4e208e2dac8c2b151b08198fe55e991cbbc0d67ee6a2f0e19f3f4"
+        }
+      ],
+      "audits": [
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/audits/2202/independent_no_weyl_and_w6_pulse_review.md",
+          "sha256": "8fd40b7f7137480df3b8f56c9354c57f26ed70a7c67cc5cdf5b2723bcd4f12e5"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_native_no_weyl_mark_deletion.py",
+          "sha256": "17f757c9147da5608e76431867590287aac6b1756cdf5fb0cc3c9245360a5165"
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/NativePinMarkAndRevivalFinite.lean",
+          "sha256": "77c46cfd69854a6142972f39d1ce5cd6672afbb1828f7768c3ed46b93de5c90b"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2202/mark-deletion-finite.json",
+          "sha256": "da08895de4ccb9c02cba5c09873d9aebf1cbaf8ac42494b60b03a05607ce5b5f"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2202/pin-lean.log",
+          "sha256": "b0d0ef640a84a944cac926585a8563edfe81087942a7d65556213ccf88069cdc"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2202/literal_finite_projective_separation.md",
+          "sha256": "06f09184ecf1330fbd58db947b11273a30d8b8cce0d3df84c187efe772db56d4"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2202/independent_no_weyl_pulse_controls.json",
+          "sha256": "03614a2fc86a3b7cccca7a22e41ae4d28a49601cf5fc428379cdf82a3f665378"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2202/no_weyl_author_replay.json",
+          "sha256": "da08895de4ccb9c02cba5c09873d9aebf1cbaf8ac42494b60b03a05607ce5b5f"
+        }
+      ],
+      "independent_controls": [
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/independent_controls/2202/independent_no_weyl_pulse_controls.py",
+          "sha256": "1d8705eaf303c3a574770aeb6f9d331870f1bcd45274413688e932e389a82661"
+        }
+      ]
+    },
+    "2203": {
+      "proofs": [
+        {
+          "path": "mathematics/fixed-map/native_fixed_41_w6_pulse_extraction_cost_and_scalar_scale.md",
+          "sha256": "401528076fc4f0554334d964762d5675ba29692865e8ef97035f9436f0d260d0"
+        }
+      ],
+      "audits": [
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/audits/2203/independent_no_weyl_and_w6_pulse_review.md",
+          "sha256": "8fd40b7f7137480df3b8f56c9354c57f26ed70a7c67cc5cdf5b2723bcd4f12e5"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_native_fixed41_w6_pulse_cost.py",
+          "sha256": "214f8ecefd30c9a96785ae93426e391142f7292f75e678dff8766c3e8fe3ccd3"
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/NativePinMarkAndRevivalFinite.lean",
+          "sha256": "77c46cfd69854a6142972f39d1ce5cd6672afbb1828f7768c3ed46b93de5c90b",
+          "carried_prior_canonical": true
+        }
+      ],
+      "receipts": [
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2203/w6-pulse-cost-finite.json",
+          "sha256": "9251689d1276e0e953a373d8411d072d522c4e493bbc450d1054d07f2aff6226"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2203/pin-lean.log",
+          "sha256": "b0d0ef640a84a944cac926585a8563edfe81087942a7d65556213ccf88069cdc"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2203/independent_no_weyl_pulse_controls.json",
+          "sha256": "03614a2fc86a3b7cccca7a22e41ae4d28a49601cf5fc428379cdf82a3f665378"
+        }
+      ],
+      "independent_controls": [
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/independent_controls/2203/independent_no_weyl_pulse_controls.py",
+          "sha256": "1d8705eaf303c3a574770aeb6f9d331870f1bcd45274413688e932e389a82661"
+        }
+      ]
+    },
+    "2204": {
+      "proofs": [
+        {
+          "path": "mathematics/fixed-map/native_bare_revival_scalar_intensity_mark_rigidity.md",
+          "sha256": "7ec96f4a0eaa7b3d085e21e02f4ecfa9e526f688114055da5e33354a66a832f7"
+        },
+        {
+          "path": "mathematics/fixed-map/native_closed_positive_revival_mixtures_and_literal_tower_bound.md",
+          "sha256": "8138ea9d7219647dd1bd65276b0207300583588f5068e1fd586335ba75dcdba1"
+        }
+      ],
+      "audits": [
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/audits/2204/geometry29_revival_and_closed_mixtures_independent_signed_review.md",
+          "sha256": "8d07f835302a22fdca21b838e23427a6885f5b7ffd2d3213d2f2bf36bb476a77"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_native_revival_scalar_rigidity.py",
+          "sha256": "8a5e48ffb348d301c86812af67f05f3146e72575db3e31a2aa4a5550a878ec0f"
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/NativePinMarkAndRevivalFinite.lean",
+          "sha256": "77c46cfd69854a6142972f39d1ce5cd6672afbb1828f7768c3ed46b93de5c90b",
+          "carried_prior_canonical": true
+        }
+      ],
+      "receipts": [
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2204/revival-scalar-finite.json",
+          "sha256": "f390abf14d83cd628fde40030d0b631a879a2fc4f7a8db3751d63e3ea3ee7dc5"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2204/revival-literal-matrix.json",
+          "sha256": "df6b7a47c4e2df1391b8d41cc1698f8f1fccafb42755f9f990a7fb409b6a4ccd"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2204/pin-lean.log",
+          "sha256": "b0d0ef640a84a944cac926585a8563edfe81087942a7d65556213ccf88069cdc"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2204/galois-pulse-independent.json",
+          "sha256": "f404c0cb3835c0a92b936c657110f7cf730920d2416a4b34e5d2d20932bbd44c"
+        }
+      ],
+      "independent_controls": [
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/independent_controls/2204/audit_galois_revival_marks.py",
+          "sha256": "f6bbba1aa12386d0b44d14a33662736bd74974608f9ff2786dccb80170730efe"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/independent_controls/2204/verify_native_revival_literal_matrix.py",
+          "sha256": "1b0bdf12b7011aa0926010bb2725d094155d5e10555376b52c585a6ed5fdf03e"
+        }
+      ]
+    },
+    "2205": {
+      "proofs": [
+        {
+          "path": "mathematics/fixed-map/native_clean_two_observer_all_polynomial_and_sparse_stretched_echo.md",
+          "sha256": "84a85fd502b225ed9fb9923ee5fb9f6dc0fd3349527799708ca39d06442f1017"
+        }
+      ],
+      "audits": [
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/audits/2205/independent_sparse_two_observer_echo.md",
+          "sha256": "e5bb7599c154572b991f3a23e1a3c9ff72493ec1fd2bf729d895b9b19b5223ab"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_clean_sparse_filtered_quantum_echo.py",
+          "sha256": "4a77e8a741fca3092600e556febed8e4c7900ec535bbca1ab7b3cf4f8f64f247"
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/NativeCleanSparseFilteredEchoFinite.lean",
+          "sha256": "505447a38ae29217ac998a0356514033e4c13ed03c4c8071225278633c69dea3"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2205/sparse-echo-finite.json",
+          "sha256": "347cd075fc0dc06d6c621a632b58da8cdab1f14ac42c500cea28683bd331cf61"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2205/sparse-echo-lean.txt",
+          "sha256": "d4943c6a149b5a5444f813a767377a9bc0000db53629dff1d12eeb8ecd4ded15"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2205/independent-finite.json",
+          "sha256": "b5b268b3a1825e7e81d9dba003c7c7225b5904916f401d6f63b73d468056f530"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2205/proof-validation-receipt.md",
+          "sha256": "6abb5406b200404db9aa9362ca22264ae245ebc561d9af2b0e15b526db3cc5f3"
+        }
+      ],
+      "independent_controls": [
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/independent_controls/2205/verify_sparse_echo_calibration.py",
+          "sha256": "0716a3e431ed17ce2ee714b5079139331213e9514fd0b57b002c048f7f06bd71"
+        }
+      ]
+    },
+    "2206": {
+      "proofs": [
+        {
+          "path": "mathematics/fixed-map/optimal_fixed_port_rank_exact_spectral_surgery.md",
+          "sha256": "217b08dcc21d73e28ca8a3875cc768c37c64cdb01ff68024b2c7e7e63e8f1382"
+        },
+        {
+          "path": "mathematics/fixed-map/optimal_port_surgery_native41_receipt.md",
+          "sha256": "afd13a4ae7ebc3492f6cb134b7ea829c9bd22de4633043f8dadf0fd6c1bd36a6"
+        }
+      ],
+      "audits": [
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/audits/2206/independent_optimal_port_review.md",
+          "sha256": "36e35558cdd66b4f825134d8ef1b649eb78fe884c580e8fb6fcae16c8e975301"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_optimal_fixed_port_surgery.py",
+          "sha256": "5fddc5f9f35e49fb09df5ba92bf2a0b8a6eb8ba039f18c2cadd0fb6a97677614",
+          "original_path": "evidence/research/hilbert_2201_2208_20261229/original_guard_sources/verify_optimal_fixed_port_surgery.py",
+          "original_sha256": "21f7d5ed95d1dde4fb35a278941e5daae56b70e232f2a1b9a15f15949ca1b274"
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/OptimalPortSpectralSurgeryFinite.lean",
+          "sha256": "e44032a363b654a06774be5cdf0fa7c33d423c9dc85a978f81707d3781795137"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2206/optimal_surgery_finite_receipt.txt",
+          "sha256": "98aa8d770426ea44464e683404aaf35cee27cd32c27692e7ea53c9bcd58bd64d"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2206/optimal_surgery_lean_axioms.txt",
+          "sha256": "238d23c21b996fdd098ed6c06fa9705b70855bd239991295c7ef9f4178cb08c4"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2206/author_python_replay.json",
+          "sha256": "5c43ed872ef54f0372dda99c017ed00d8126d9dfc0934daa18b72f1da3826ce5"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2206/independent_lean_replay.txt",
+          "sha256": "adb260454ee50a44a73479db52a5f49e5c8c1fdefa517bd97663a37784345684"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2206/independent-finite.json",
+          "sha256": "4f588bafe5ff5688854bf931a9810de355c83f05d0d69cb6a44adae2461805d0"
+        }
+      ],
+      "independent_controls": [
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/independent_controls/2206/verify_independent_fixed_port.py",
+          "sha256": "754febfddbd9be910f8cf759608148f52887f625268c6029e41802b612bd93e5"
+        }
+      ]
+    },
+    "2207": {
+      "proofs": [
+        {
+          "path": "mathematics/fixed-map/native_unrestricted_order_hard_matching_bessel_saddle_and_birthday.md",
+          "sha256": "4c9ae2df890ce7e1333ab23a2b449609188dbb054c073f8619baa4f23af6861c"
+        },
+        {
+          "path": "mathematics/fixed-map/native_joint_unfiltered_negative_saturation_sublinear_per_clock.md",
+          "sha256": "d23eb959dff8ffe74fe551b9f89a2c9edf748968550cd337e12044a0d9baebee"
+        }
+      ],
+      "audits": [
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/audits/2207/independent_unrestricted_bessel_audit.md",
+          "sha256": "084fefcd65e6e459f49128f964208d8e0f87a89a848d7638d375c56f83022d0c"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/audits/2207/independent_joint_unfiltered_negative_audit.md",
+          "sha256": "2dcaee2921316b634603f5245dfc77e004be5789d6ca891fab416cb3c7f7fa0d"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_w6_bessel_birthday.py",
+          "sha256": "f52e2f547d4c3c4ebd527d61f3f7f0b4e10a978486c17d0bfb2fda32d8360e0f"
+        },
+        {
+          "path": "computations/verification/verify_joint_private_primitive_sign.py",
+          "sha256": "f59728180a3ac31483677d752d7fb7709bbf83dbb8aeb2d12592823b49a93471"
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/W6BesselOccupancyFinite.lean",
+          "sha256": "8bc71b7942c63cd538ab922af52f6ec097be7d01aa370a4f4331d7dae12b611d"
+        },
+        {
+          "path": "formalization/Bgs/W6JointPrivatePrimitiveFinite.lean",
+          "sha256": "ef48f44f741394e4353461709e16b6eee912f71fb926e97f4b017934b05f0a4c"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2207/bessel-python.json",
+          "sha256": "342b40ef2fe9135667d043a90f0966914b1b163678a589a9d548fd74683eb8d9"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2207/bessel-lean.log",
+          "sha256": "a2107d37b9f76acf2543b22aa4a413edd4e92e415c3e9ae170995f53323e19cd"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2207/joint-negative-python.json",
+          "sha256": "b8a0a61805d807cac26da4ba5d90f0b64e85062c27b8cdd1d0c540545eed5007"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2207/joint-negative-lean.log",
+          "sha256": "058927494946a103b79fc6b485388ed2734cff807871b310e6e175a04ab786f1"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2207/bessel-independent.log",
+          "sha256": "dc08f3a55503195944c540f33b97795554ab69687f66ce6b8847f923dd388132"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2207/global-independent.log",
+          "sha256": "8c2e98ddf78ac22354e7d5c2073c8b79611c39398e5b8330a5b55471090c203c"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2207/bessel-author.json",
+          "sha256": "342b40ef2fe9135667d043a90f0966914b1b163678a589a9d548fd74683eb8d9"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2207/global-author.json",
+          "sha256": "b8a0a61805d807cac26da4ba5d90f0b64e85062c27b8cdd1d0c540545eed5007"
+        }
+      ],
+      "independent_controls": [
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/independent_controls/2207/bessel_independent_check.py",
+          "sha256": "b1ed869f5c18d9e14db21ad0f6592f69381725e599bfb68d8bf5812aa0f5f7fb"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/independent_controls/2207/global_independent_check.py",
+          "sha256": "81c1486e0ba75ae52112dd81f5df5712ec82b9d19a3c4bcb0aa362869777337c"
+        }
+      ]
+    },
+    "2208": {
+      "proofs": [
+        {
+          "path": "mathematics/fixed-map/native_heisenberg_stride_exact_asymptotically_full_time_register.md",
+          "sha256": "991979d922089697d37754b89f7032a66d94d9c53753ea90113b14d9e4ebd7df"
+        }
+      ],
+      "audits": [
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/audits/2208/independent_near_full_time_register_review.md",
+          "sha256": "0f6adeaa08432d6a751d2001a4663cbd3483cda34377eee60255ce7319f0a09c"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_exact_near_full_time_register.py",
+          "sha256": "55cfa01476e18cc5beaaaaf07f8d7d9b3db24eb0c295819a6ab8aab9b7cef772"
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/NativeExactNearFullTimeRegisterFinite.lean",
+          "sha256": "e1058cf317965ab7bbd73015aa8c1bda401430a36bef54e408030ac1099b0955"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2208/exact-near-full-finite.json",
+          "sha256": "1d827b969326bd9792fb3662c07cd6f66d3d7916d94ef768e7be82450848a187"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2208/exact-near-full-lean.txt",
+          "sha256": "4c19cdf5a3fcf787cf55497c24ae013c06cf2dd527d7096d958da9a93430877b"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2208/register-check.json",
+          "sha256": "21aa6c935f1e4c790786dde219580c27a16dbfe9d197904b8353e320913c8cfc"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2208/register-author.json",
+          "sha256": "1d827b969326bd9792fb3662c07cd6f66d3d7916d94ef768e7be82450848a187"
+        },
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/original_receipts/2208/register-lean.log",
+          "sha256": "4c19cdf5a3fcf787cf55497c24ae013c06cf2dd527d7096d958da9a93430877b"
+        }
+      ],
+      "independent_controls": [
+        {
+          "path": "evidence/research/hilbert_2201_2208_20261229/independent_controls/2208/independent_time_register.py",
+          "sha256": "e7f5d31131ba7403a4b714b41be922cbae466fafe33abc4e7b22ab2309446821"
+        }
+      ]
+    }
+  }
+}

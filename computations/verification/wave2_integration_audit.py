@@ -159,7 +159,7 @@ def check_external_epoch(root, epoch):
              'EXT-CHHAIBI-NAJNUDEL-2026-CIRCULAR-GMC',
              'EXT-BERTACCO-2023-SUBCRITICAL-GMC',
              'EXT-BUFETOV-2019-EXCESS', 'EXT-BOURGADE-SODIN-ZEITOUNI-2026-EXCESS',
-             'EXT-ETINGOF-2026-COMPACT', 'EXT-MILNE-2018-REDUCTIVE', 'EXT-BECKER-MOSHEIFF-2018-PERMUTATIONS', 'EXT-CP-2014', 'EXT-HLW-2006', 'EXT-BPR-QE', 'EXT-ZHU-2004-BIRKHOFF', 'EXT-AUDENAERT-2007', 'EXT-RUELLE-1976-GENERALIZED-ZETA', 'EXT-PP-1990-PRESSURE-DERIVATIVE', 'EXT-JUNGE-XU-2007', 'EXT-KRS-2009', 'EXT-DEWITT-DOLGOPYAT-ZHANG-2026', 'EXT-PEMANTLE-PERES-2014-DPP-CONCENTRATION', 'EXT-HOLCOMB-VALKO-2015-OVERCROWDING', 'EXT-KATO-ANALYTIC-EIGENBRANCHES', 'EXT-GREEN-TAO-2012-WEYL', 'EXT-CHUNG-2020-STATIONARY-SURFACE', 'EXT-FORRESTER-WARNAAR-2008-SELBERG', 'EXT-BRASCAMP-LIEB-1976-VARIANCE', 'EXT-BOBKOV-LEDOUX-2000-CONVEX-VARIANCE', 'EXT-RAVICHANDRAN-SRIVASTAVA-2019-MULTIPAVING', 'EXT-PP-1990-STATIONARY-CLT'}
+             'EXT-ETINGOF-2026-COMPACT', 'EXT-MILNE-2018-REDUCTIVE', 'EXT-BECKER-MOSHEIFF-2018-PERMUTATIONS', 'EXT-CP-2014', 'EXT-HLW-2006', 'EXT-BPR-QE', 'EXT-ZHU-2004-BIRKHOFF', 'EXT-AUDENAERT-2007', 'EXT-RUELLE-1976-GENERALIZED-ZETA', 'EXT-PP-1990-PRESSURE-DERIVATIVE', 'EXT-JUNGE-XU-2007', 'EXT-KRS-2009', 'EXT-DEWITT-DOLGOPYAT-ZHANG-2026', 'EXT-PEMANTLE-PERES-2014-DPP-CONCENTRATION', 'EXT-HOLCOMB-VALKO-2015-OVERCROWDING', 'EXT-KATO-ANALYTIC-EIGENBRANCHES', 'EXT-GREEN-TAO-2012-WEYL', 'EXT-CHUNG-2020-STATIONARY-SURFACE', 'EXT-FORRESTER-WARNAAR-2008-SELBERG', 'EXT-BRASCAMP-LIEB-1976-VARIANCE', 'EXT-BOBKOV-LEDOUX-2000-CONVEX-VARIANCE', 'EXT-RAVICHANDRAN-SRIVASTAVA-2019-MULTIPAVING', 'EXT-PP-1990-STATIONARY-CLT', 'EXT-DLMF-BESSEL-ZEROS-PRODUCT'}
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')
@@ -215,6 +215,11 @@ def check_external_epoch(root, epoch):
         require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted Hilbert analytic contract differs: '+key)
     # Independently reviewed 29 December analytic source contracts.
     for key,wanted in {'EXT-PP-1990-STATIONARY-CLT': 'e9ab91ce9c42056fbbbc074f94433d01f6ae466c3d9e8e994b904c113cefdaaa'}.items():
+        rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
+        raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+        require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted Hilbert analytic contract differs: '+key)
+    # Independently reviewed 29 December analytic source contracts.
+    for key,wanted in {'EXT-DLMF-BESSEL-ZEROS-PRODUCT': 'dc3c56b010b06d917ff1637ba3df6e3c947acb2d7e3588416d36226488f49e01'}.items():
         rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
         raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
         require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted Hilbert analytic contract differs: '+key)
