@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3002 maintained proof notes; 10 topic views; 2229 core claim IDs.**
+**3014 maintained proof notes; 10 topic views; 2234 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2158 |
+| proved | 2163 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2800 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2812 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -741,6 +741,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual total-hop near-survivors: four-endpoint semiclassical measures are supported on the two permutation diagonals](../mathematics/fixed-map/native_collective_total_hop_semiclassical_pair_support.md) | Consult proof and full ledger |
 | [Common all-twist polynomial holonomy frame and exact classical obstruction to leading-symbol pairing](../mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md) | `BGS-TRACE-1293` (proved) |
 | [Native common-mark critical perturbation law and the exact gauge-quotient metric](../mathematics/fixed-map/native_common_mark_critical_perturbation_metric.md) | Consult proof and full ledger |
+| [Complete angular-band recurrence of the literal adjoint forced by a vanishing unit void](../mathematics/fixed-map/native_complete_angular_carrier_recurrence.md) | Consult proof and full ledger |
 | [Complete canonical pin: an exact two-hole alternant, and what native determinant cancellation leaves](../mathematics/fixed-map/native_complete_canonical_two_hole_secant_resummation.md) | Consult proof and full ledger |
 | [Complete clean physical force profiles carry unavoidable coherent signed cancellation](../mathematics/fixed-map/native_complete_clean_force_signed_cancellation.md) | `BGS-TRACE-2064` (proved) |
 | [The genuine hard clean-force transfer retains the whole physical pair-gap spectrum](../mathematics/fixed-map/native_complete_clean_force_transfer_quantum_spectral_equivalence.md) | Consult proof and full ledger |
@@ -781,6 +782,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Critical square-root arithmetic subgroup: native unbalanced affine gap from an exact translated-kick quantum echo](../mathematics/fixed-map/native_critical_arithmetic_subgroup_unbalanced_gap_quantum_echo.md) | `BGS-TRACE-1986` (proved) |
 | [Actual native critical Jackson count-covariance defect recovers near-gap profile, including Pell-resolved signed increments and an explicit canonical divergence test](../mathematics/fixed-map/native_critical_jackson_defect_recovery_bridge.md) | `BGS-TRACE-1182` (proved) |
 | [The critical coupling jets: an explicit induced strong limit, including phase-space observables](../mathematics/fixed-map/native_critical_jet_induced_symbol_strong_limit.md) | `BGS-TRACE-2034` (proved) |
+| [A coherent native adjacent-clock insertion sector at the critical logarithmic scale](../mathematics/fixed-map/native_critical_log_insertion_adjacent_clock_coherent_sector.md) | Consult proof and full ledger |
 | [Critical modular weak-mark spectral geometry and exact occupancy or Abel transfer estimates](../mathematics/fixed-map/native_critical_modular_mark_spectral_geometry_and_occupancy_abel_transfer.md) | `BGS-TRACE-1342` (proved) |
 | [Exact hard pairing cross transitions are microlocalized at the actual full diagonal](../mathematics/fixed-map/native_critical_pairing_cross_full_diagonal_localization.md) | `BGS-TRACE-1275` (proved) |
 | [Exact monitored critical pairing sectors at native Heisenberg clocks](../mathematics/fixed-map/native_critical_pairing_hard_chord_monitors_exact_trace.md) | `BGS-TRACE-1271` (proved) |
@@ -833,6 +835,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Drifting-offset product mass and arbitrary-shift native two-hop constraints](../mathematics/fixed-map/native_drifting_clock_joinings_and_twohop_constraints.md) | `BGS-TRACE-1075` (proved) |
 | [Native dual-Bloch unitary holonomies and exact cross-spectral densities: joint multiplicity N²](../mathematics/fixed-map/native_dual_bloch_holonomy_cross_spectral_multiplicity.md) | `BGS-TRACE-1253` (proved) |
 | [A dynamical transport gap for the original long-time Hamiltonian echo](../mathematics/fixed-map/native_dynamical_joining_transport_gap.md) | `BGS-TRACE-1070` (proved) |
+| [The registered effective arithmetic escape floors are compatible with exponentially invisible canonical bands](../mathematics/fixed-map/native_effective_arithmetic_floor_compatible_exponential_band_extremizers.md) | Consult proof and full ledger |
 | [Exact native eigenvector-intensity overlap measure and positive Abel/diagonal-return criterion](../mathematics/fixed-map/native_eigenvector_intensity_overlap_positive_abel_bridge.md) | `BGS-TRACE-1970` (proved) |
 | [Actual negative distinct-orbit cancellation for vanishing endpoint shifts](../mathematics/fixed-map/native_endpoint_increment_signed_distinct_orbit_cancellation.md) | `BGS-TRACE-1129` (proved) |
 | [Exact occupation endpoint derivatives and sharp dephasing information barrier](../mathematics/fixed-map/native_endpoint_occupation_derivatives_and_dephasing_information_barrier.md) | `BGS-TRACE-1377` (proved) |
@@ -934,6 +937,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Fixed-resolution one-state spectral thinning and its sharp inverse obstructions](../mathematics/fixed-map/native_fixed_threshold_spectral_thinning_and_inverse_obstructions.md) | `BGS-TRACE-2018` (proved) |
 | [Macroscopic loss of fixed-depth Weyl color return](../mathematics/fixed-map/native_fixed_torsion_weyl_echo.md) | `BGS-TRACE-1020` (proved) |
 | [Direct fixed-band uniform gap, including a one-step singular gap at exact total zero](../mathematics/fixed-map/native_fixed_total_uniform_gap_direct_localization.md) | `BGS-TRACE-1283` (proved) |
+| [Fixed-window actual signed cardinality profile on its central fluctuation scale](../mathematics/fixed-map/native_fixed_window_signed_poisson_central_profile.md) | Consult proof and full ledger |
 | [Fixed-word free Haar limits for the literal and bare maps (BGS-TRACE-993)](../mathematics/fixed-map/native_fixed_word_free_haar.md) | `BGS-TRACE-993` (proved) |
 | [Flat Clark first-return infrared mass: positive coordinate-monitor transfer and native logarithmic bound](../mathematics/fixed-map/native_flat_clark_first_return_survival.md) | `BGS-TRACE-1599` (proved) |
 | [Flattened anisotropic memory transfer and inverse-logarithmic signed recurrence at all fixed positive lags](../mathematics/fixed-map/native_flattened_escape_weight_all_fixed_lag_inverse_log.md) | `BGS-TRACE-1469` (proved) |
@@ -1043,6 +1047,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Growing library of actual short primitive loop insertions: deletion of the entire shoreline](../mathematics/fixed-map/native_growing_short_primitive_insertion_library_shore.md) | `BGS-TRACE-1141` (proved) |
 | [Growing actual smooth-gauge corridor: trace-norm stability of whole microscopic spectral effects](../mathematics/fixed-map/native_growing_smooth_gauge_operator_stability.md) | Consult proof and full ledger |
 | [Single-source invariant-area deletion for growing long tracks of every relative cycle type](../mathematics/fixed-map/native_growing_transposition_long_track_invariant_area_deletion.md) | `BGS-TRACE-1494` (proved) |
+| [Actual half-density first angular character saturates the critical pressure in every N-clock Heisenberg-or-later window](../mathematics/fixed-map/native_half_density_character_critical_pressure_saturation.md) | Consult proof and full ledger |
 | [Actual half-density pair population: entropy cost of covering generic W6 pairs by affine template libraries](../mathematics/fixed-map/native_half_density_pair_template_entropy_coverage.md) | Consult proof and full ledger |
 | [Actual half-density winding decoder and the reciprocal-weight obstruction](../mathematics/fixed-map/native_half_density_winding_reciprocal_barrier.md) | `BGS-TRACE-1921` (proved) |
 | [Actual three-clock Hamiltonian ellipticity and positive two-hop crowding bridge](../mathematics/fixed-map/native_hamiltonian_ellipticity_two_hop_frame.md) | `BGS-TRACE-1045` (proved) |
@@ -1434,6 +1439,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Positive Gaussian versus negative integer Airy-lobe law for the same actual signed multiplicities](../mathematics/fixed-map/native_signed_w6_positive_saddle_and_negative_airy_lattice_laws.md) | Consult proof and full ledger |
 | [The central signed W6 strata: Gaussian homogenization, trace-dependent standing waves, and moving-node profiles](../mathematics/fixed-map/native_signed_w6_strata_central_gaussian_and_moving_node_profiles.md) | Consult proof and full ledger |
 | [The entire physical Sine₂ pair law is equivalent to one Gaussian pulse path with a random slope and a finite-range residual](../mathematics/fixed-map/native_sine_pair_law_iff_one_pulse_gaussian_path_with_finite_range_residual.md) | Consult proof and full ledger |
+| [Explicit negative native single-pair count-channel coefficients](../mathematics/fixed-map/native_single_adjacent_cardinality_pair_negative_channel.md) | Consult proof and full ledger |
 | [Resolved physical-frequency local actions at a single clock have full primitive pressure in every arc](../mathematics/fixed-map/native_single_clock_resolved_local_action_and_full_primitive_pressure.md) | Consult proof and full ledger |
 | [A single microscopic-occupancy criterion for the Gaussian band fluctuation, with its sharp variance scale](../mathematics/fixed-map/native_single_occupancy_iff_and_variance_mass_law.md) | Consult proof and full ledger |
 | [One common compatible twist, independent whole CUE spectra across the entire moving 41-adic tower](../mathematics/fixed-map/native_single_twist_all_level_independent_whole_cue_spectra.md) | Consult proof and full ledger |
@@ -1551,6 +1557,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Full cyclicity at two adjacent native coordinates](../mathematics/fixed-map/native_two_site_full_cyclicity_no_pure_color.md) | `BGS-TRACE-1115` (proved) |
 | [The true Heisenberg scalar from a static two-generator operator with four known classical symbols: quantitative reconstruction and an exact spectral no-go](../mathematics/fixed-map/native_two_symbol_static_intertwiner_canonical_reconstruction.md) | Consult proof and full ledger |
 | [Two-way nonnative spectral comparison under vanishing eigenangle perturbations](../mathematics/fixed-map/native_two_way_canonical_spectral_jitter_rounding_obstruction.md) | `BGS-TRACE-1347` (proved) |
+| [Actual full signed primitive-cardinality law for ultra-short windows](../mathematics/fixed-map/native_ultrashort_signed_even_poisson_cardinality.md) | Consult proof and full ledger |
 | [Unavoidable all-distinct spectral charge crowds at the Heisenberg scale](../mathematics/fixed-map/native_unavoidable_distinct_charge_heisenberg_near_resonances.md) | `BGS-TRACE-2051` (proved) |
 | [Actual unbalanced total-hop gaps and complex Gaussian moments of independent one-coordinate marked trace products](../mathematics/fixed-map/native_unbalanced_collective_hop_gap_marked_gaussian.md) | `BGS-TRACE-1933` (proved) |
 | [A fixed nonnegative full pair deficit on the first 33 literal levels, with mesoscopic number-variance control for the nested arithmetic crystal](../mathematics/fixed-map/native_uncensored_pair_notch_and_mesoscopic_counts_through33.md) | Consult proof and full ledger |
@@ -2745,6 +2752,11 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2290: Quantitative multicarrier Bragg convolution and phase coherence at critical unit void](../mathematics/fixed-map/registration_trace_2290.md) | `BGS-TRACE-2290` (proved) |
 | [BGS-TRACE-2291: Sharp square-root charged-cardinality threshold for unweighted void jets and exact geometric moment ambiguity](../mathematics/fixed-map/registration_trace_2291.md) | `BGS-TRACE-2291` (proved) |
 | [BGS-TRACE-2292: Sparse physical Hölder scalar cocycle retuning rigidity for exact all-lap W6 traces](../mathematics/fixed-map/registration_trace_2292.md) | `BGS-TRACE-2292` (proved) |
+| [BGS-TRACE-2293: Uniform actual critical half-density pressure saturation in every N-clock window](../mathematics/fixed-map/registration_trace_2293.md) | `BGS-TRACE-2293` (proved) |
+| [BGS-TRACE-2294: Actual signed full cardinality Poisson profile and explicit negative adjacent count-channel contribution](../mathematics/fixed-map/registration_trace_2294.md) | `BGS-TRACE-2294` (proved) |
+| [BGS-TRACE-2295: Complete angular carrier recurrence of the actual adjoint under critical small unit void](../mathematics/fixed-map/registration_trace_2295.md) | `BGS-TRACE-2295` (proved) |
+| [BGS-TRACE-2296: Effective native arithmetic floors remain compatible with exponentially small nonnative canonical bands](../mathematics/fixed-map/registration_trace_2296.md) | `BGS-TRACE-2296` (proved) |
+| [BGS-TRACE-2297: Actual critical logarithmic one-copy fixed-point insertion gives a coherent adjacent-clock sector](../mathematics/fixed-map/registration_trace_2297.md) | `BGS-TRACE-2297` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |

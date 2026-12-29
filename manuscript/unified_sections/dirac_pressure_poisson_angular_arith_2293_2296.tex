@@ -1,0 +1,712 @@
+% Exact reviewed post-reset proof sources.
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+\noindent\textbf{BGS-TRACE-2293.} \BgsSource{mathematics/fixed-map/native_half_density_character_critical_pressure_saturation.md}{Proof source.}\par
+\subsection{Critical half-density character pressure saturates in every full Heisenberg window}
+Keep the exact physical W6 library, literal fixed coupling, odd tower and zero characteristic. Write $p_m=\operatorname{Tr}U_N^m$, $\beta_\gamma=\operatorname{Tr}T_{\gamma,N}$, $d_\gamma$ for least period, $B_m=m\sum_{d_\gamma=m}|\beta_\gamma|$, and
+\[
+ \chi_{N,m}=\frac{m\sum_{d_\gamma=m}\beta_\gamma}{B_m},\qquad
+ P=P_F(-\tfrac12\log J^u F)>0.
+\]
+This is the actual first angular harmonic of the genuine positive primitive-root law of the all-polynomial W6 frequency theorem at the half-density tilt $(1,0)$. For every fixed $a_0>0$, uniformly over integers $M\geq a_0N$,
+\[
+ P-O(N^{-2}+\log N/M)\leq \min_{M\leq m<M+N}\frac{-\log|\chi_{N,m}|}{m}
+ \leq P+O_{a_0}(\log\log N/\log N).
+\]
+Here $-\log0=+\infty$. Thus a normalized character damping exponent strictly larger than $P$ is impossible on every full $N$-clock window down to any fixed positive multiple of $N$, not just in a fixed-dimension infinite-clock limit. This remains an exponential-scale result, not a $\sqrt N$ trace estimate or a conclusion about $J_2$.
+
+\paragraph{Backwards recurrence and determinant bounds.}
+For any unitary $U$ of size $N$, $0<r<1$, put $H_r=\sum_{l\geq1}|p_l|r^l/l$ and $E_M=\max_{M\leq m<M+N}|p_m|$. We first prove
+\[
+ E_M\geq N^{-1}e^{-2H_r}r^{M+N-1},\qquad M\geq1.
+\]
+Set $K=M+N-1$, $q_j=p_{K-j}$ for $j\geq0$, including negative powers, and $D_-(x)=\prod_i(1-z_i^{-1}x)=\sum_{j=0}^N c_jx^j$ for the unitary eigenvalues with multiplicity. On $|x|<1$,
+\[
+ Q(x)=\sum_{j\geq0}q_jx^j=\sum_i\frac{z_i^K}{1-z_i^{-1}x}
+       =\frac{A(x)}{D_-(x)},\qquad \deg A\leq N-1.
+\]
+The normalized logarithm of $D_-$ at zero is $-\sum_{l\geq1}\overline{p_l}x^l/l$. Hence both $|D_-|$ and $|D_-^{-1}|$ are bounded by $e^{H_r}$ on $|x|=r$. Cauchy's bound gives $|c_j|\leq e^{H_r}r^{-j}$ and $|h_l|\leq e^{H_r}r^{-l}$ for the coefficients of $D_-^{-1}$. The numerator coefficients $a_j=\sum_{i=0}^j c_iq_{j-i}$ are bounded by $NE_Me^{H_r}r^{-j}$ for $j<N$. Therefore
+\[
+ N=|q_K|=\left|\sum_{j<N}a_jh_{K-j}\right|\leq N^2 E_M e^{2H_r}r^{-K}.
+\]
+No spacing, Vandermonde inverse or simple spectrum is required. With generic coefficient bounds only, this argument loses $e^{O(N)}$ at proportional clocks. The actual TRACE113 bound $|p_l|\leq C A_0^l$, $1<A_0<\sqrt{3+2\sqrt2}$, holds uniformly in all $l\geq1$ and sufficiently large odd $N$, and $|p_l|\leq N$ by unitarity. Set $L=\lfloor\log N/(2\log A_0)\rfloor$, $\eta=2\log\log N$, $r=e^{-\eta/L}$ for large $N$. Then
+\[
+ H_r\leq C\sum_{l\leq L}\frac{A_0^l}{l}+N\sum_{l>L}\frac{r^l}{l}
+ \leq C'\sqrt N+\frac{N r^{L+1}}{(L+1)(1-r)}
+ \leq C'\sqrt N+\frac{C''N}{(\log N)^2\log\log N}=:H_N.
+\]
+Use $1-r\geq\eta/(2L)$ for large $N$. Consequently
+\[
+ \begin{gathered}E_M\geq\exp[-\log N-2H_N-(\eta/L)(M+N-1)]\geq e^{-\epsilon_N M}\\
+ (M\geq a_0N),\qquad \epsilon_N=O_{a_0}(\log\log N/\log N).\end{gathered}
+\]
+Both coefficient bounds are taken on the same slowly approaching radius; no determinant control at Planck radius is presumed. Qualitatively, normalized fixed-clock traces tending to zero already imply the $e^{-o(N)}$ lower bound on proportional windows: fix $r<1$, use dominated convergence in $H_r/N$, then let $r$ approach one.
+
+\paragraph{Transfer through actual signed repeats.}
+TRACE1237 states uniformly in all $m\geq1$ and large $N$ that
+\[
+ \left|p_m-m\sum_{d_\gamma=m}\beta_\gamma\right|\leq C\min(1,Ne^{-cm}).
+\]
+This controls actual signed double laps as well as higher repeats. At a maximizer $m\in[M,M+N-1]$ of $E_M$, the error is at most $CN e^{-cm}=o(e^{-\epsilon_NM})$, uniformly $M\geq a_0N$. Hence the genuine primitive sum is at least $\frac12e^{-\epsilon_NM}$ in modulus. The TRACE1223 half-density pressure partition and W6 ground comparison give
+\[
+ C'^{-1}e^{Pm-C'm/N^2}\leq B_m\leq C'e^{Pm+C'm/N^2}
+\]
+uniformly for large $m,N$: the classical proper-repeat rooted mass is $O(1)$ and the genuine primitive-root half-weight sum is comparable to $e^{Pm}$, while the actual primitive ground modulus is compared by $e^{\pm Cm/N^2}$ and its transverse trace is at most $C(.175)^m$ times its modulus. This retains $m/N^2$ even at very late times. At the maximizer the lower bound for the primitive sum and the upper bound for $B_m$ give
+\[
+ -m^{-1}\log|\chi_{N,m}|\leq P+C'/N^2+\epsilon_N+\log(2C')/m.
+\]
+At every clock the bounds $|p_m|\leq N$ and TRACE1237 give the reverse lower bound $P-C'/N^2-\log(C'(N+C))/m$. The window assertion follows. The uniform $N$-clock spectrum is a nonnative sharpness example for the width: $p_m=0$ except at multiples of $N$, so even simple spectra with exact low-clock zeros can have the entire canonical half-$N$ band vanish.
+
+\paragraph{High-frequency interpretation and unresolved signed scale.}
+The prior physical all-polynomial intensity/temporal-rectangle theorem bounds the normalized half-density angular character at physical frequency $B=2\pi N$ by $C\exp[-cm/(2+B)^\kappa]$ for a fixed sufficiently small positive $\kappa$, for $m$ proportional to $N$. Its physical symplectic area mechanism and Markov-trivialized connection are not a globally real scalar roof. This bound is subexponential in $m$, hence insufficient after multiplying by $B_m\asymp e^{Pm+O(m/N^2)}$. Our result prohibits any uniform $\operatorname{poly}(N)e^{-(P+\epsilon)m}$ bound on a full proportional $N$-clock window for fixed $\epsilon>0$. The exact pure-primitive divisor of TRACE1237 already obstructs overcritical damping at a single fixed dimension as $m\to\infty$; the new assertion supplies the dimension-uniform sliding-window scale via the short-clock trace bound. Faure--Tsujii's prequantum band theorem (Ast\'erisque 375, 2015, arXiv:1206.0282, Theorems 1.35, 1.38, 1.69, sections 11--12, checked in TRACE765) describes their isolated outer quantum band, not the actual fixed-midpoint local spacing law. No transfer estimate for that different quantization has been substituted here.
+
+By TRACE1237 and TRACE2279 the complete $V_N=N^{-2}\sum_m w(m/N) B_m^2|\chi_{N,m}|^2+o(1)$ and $J_{2,N}=V_N-4+o(1)$. Thus the remaining problem is still the polynomial-size critical prefactor and its cross-clock distribution, not just stronger positive phase mixing. There is no inferred $J_{2,N}\to-4/3$ or estimate on the canonical band's full signed complement.
+
+\noindent\textbf{BGS-TRACE-2294.} \BgsSource{mathematics/fixed-map/native_ultrashort_signed_even_poisson_cardinality.md}{Proof source.} \BgsSource{mathematics/fixed-map/native_fixed_window_signed_poisson_central_profile.md}{Proof source.} \BgsSource{mathematics/fixed-map/native_single_adjacent_cardinality_pair_negative_channel.md}{Proof source.}\par
+\subsection{Actual full signed primitive-cardinality law for ultra-short windows}
+
+Keep the literal native odd tower, zero characteristic, \(\tau=10^{-80}\), and true W6 all-lap primitive monodromies. The sole random variable is the common uniform unfolded origin \(x\). Put \(L_N=e^{-N^2}\), \(a_N=L_N/N\), and use the exact positive two-radius smoothed count \(C_{L_N,a_N}\). Use precisely the continuous physical mark of the native quadratic-cardinality theorem, with
+\[
+ \Phi(x)=\pi(C_{L_N,a_N}(x)-L_N),\quad
+ Q_\gamma=\int v_\gamma(x;\phi)^2\,d\phi/(2\pi),\quad
+ S_N=\pi^2\sum_{m\ge1}m|A_m|^2.
+\]
+Write \(j_\gamma(\theta)=\int e^{i\theta v_\gamma(x;\phi)}d\phi/(2\pi)\) and
+\[
+ \mathcal E(\theta,z,x)=
+ \prod_\gamma[j_\gamma(\theta)+z(e^{i\theta v_\gamma(x)}-j_\gamma(\theta))]
+ =\sum_{j\ge0}B_j(\theta,x)z^j .
+\tag{1}
+\]
+The product uses the maintained native primitive-period grouping of the complete signed first-order trace sum. No additional origin, phase, or spectral averaging is used.
+
+\textbf{Theorem.} For every fixed \(R>1\), as \(N=41^n\to\infty\),
+\[
+ \sup_{|\theta|,|z|\le R}
+ \left|\mathbb E_x\mathcal E(\theta,z,x)
+       -\exp\{(z^2-1)\theta^2 S_N\}\right|
+ \le e^{-N^2/2}
+ \tag{2}
+\]
+eventually. The normalization is
+\[
+ S_N={1\over2}\log N+{1\over2}\log(\pi/2)+2\log(3/2)+o(1).
+ \tag{3}
+\]
+In particular at the fixed physical mark \(\theta=1\), the entire signed cardinality sequence is asymptotic in absolute \(\ell^1\) to an even Poisson distribution:
+\[
+ \sum_{j\ge0}\left|\mathbb E_x B_j(1,x)
+       -{\bf1}_{j=2h,\ h\in\mathbb Z_{\ge0}}e^{-S_N}{S_N^h\over h!}\right|
+ \le {R\over R-1}e^{-N^2/2}.
+ \tag{4}
+\]
+In (4) the comparison is zero at odd \(j\). It follows that the complete signed subtotals on any varying sets of cardinalities are approximated by the corresponding even-Poisson masses, without selecting primitive phases or taking absolute values of individual microscopic histories. This is stronger than localization to a relative shell.
+
+For \(r\ge0\), let \(D_{r,j}=\mathbb E_x\partial_\theta^r B_j(0,x)\). Uniformly in every \(j\ge0\) the error from the following explicit table is at most \(r!R^{-r-j}e^{-N^2/2}\):
+\[
+ D_{r,j}^{(0)}=
+ \begin{cases}
+ (2k)!S_N^k(-1)^{k-h}{\binom{k}{h}\over k!},&
+           r=2k,\ j=2h,\ 0\le h\le k,\\
+ 0,&\text{otherwise}.
+ \end{cases}
+ \tag{5}
+\]
+Thus at every fixed even order there is a compulsory alternating exact signed cancellation of divergent cardinality sectors, with additive \(o(1)\), not just an asymptotic ratio. At \(r=2\), the neutral and two-cardinality values are \(-2S_N\) and \(+2S_N\). At \(r=4\), the neutral, two-, and four-cardinality values are \(12S_N^2,-24S_N^2,12S_N^2\), respectively. The total underlying count derivatives of positive order vanish asymptotically. The higher-order statement concerns the complete native marks, not independent primitive surrogates.
+
+\subsubsection{Proof}
+
+Use exactly the all-clock native estimates (8) in \texttt{native\_full\_euler\_unmatched\_charge\_shores\_unweighted\_parity.md}, the trace ordering of (9), and the quadratic continuous mark of \texttt{native\_quadratic\_cardinality\_signed\_pair\_curvature.md}. These inputs apply at every positive smoothing, arbitrarily small. Let \(d=d_\gamma\) and \(\alpha_\gamma\) be the actual ground eigenvalue. Since \(|A_m|\le 2L_Ne^{-a_Nm/N}/N\), the proof of (10)--(11) of the native parity theorem, retaining the window length factor in every term, gives
+\[
+ \begin{split}
+ \max_\gamma M_\gamma&\le C L_N/N,\qquad
+ \sum_\gamma M_\gamma^3\le C(L_N/N)^3,\\
+ |\sum_\gamma Q_\gamma-2S_N|&\le C L_N^2/N^2,\\
+ \sup_x|\sum_\gamma v_\gamma(x)^2-2S_N|
+       &\le C L_N^2\log^2(2N)/N^2 .
+ \end{split}
+ \tag{6}
+\]
+Here \(M_\gamma=\sup_{x,\phi}|v_\gamma(x;\phi)|\). Explicitly, \(M_\gamma\le C(L_N/N)d|\alpha_\gamma|\); the repeated-lap part has an extra \(q^d\), where \(q<1\). The squared primitive weight bound \(d\sum_{\gamma:d}|\alpha_\gamma|^2\le C\) makes the cubic and repeat errors summable against \(d^2q^d\) and \(dq^d\). The signed square estimate \(d|\sum_{\gamma:d}(\operatorname{Tr}T_\gamma)^2|\le C\min(1,Ne^{-cd})\) bounds the nonneutral square by \(C(L_N/N)^2\sum_{d\ge1}d\min(1,Ne^{-cd})\). This last series is \(O(\log^2(2N))\) by splitting at a constant multiple of \(\log(2N)\). The mean-zero auxiliary phase and exact first-order signed sum are unchanged.
+
+For bounded complex \(\theta,z\), every individual factor of (1) is uniformly near one for \(N\) large. Taylor expansion of its analytic logarithm at one, with absolute remainder bounded by \(C_R M_\gamma^3\), gives
+\[
+ iz\theta v_\gamma
+ -{\theta^2\over2}(z-z^2)v_\gamma^2
+ -{\theta^2\over2}(1-z)Q_\gamma+O_R(M_\gamma^3).
+\]
+The first order converges in the prescribed native trace ordering; second and higher orders are absolutely summable for every fixed \(N,a_N>0\). Summing using (6),
+\[
+ \mathcal E(\theta,z,x)=
+  \exp\big\{iz\theta\Phi(x)+(z^2-1)\theta^2 S_N+\mathcal R_N\big\},
+ \qquad
+ |\mathcal R_N|\le C_R(L_N/N)^2\log^2(2N).
+ \tag{7}
+\]
+Uniform convergence on each such polydisk and the explicit boundedness at fixed \(N\) permit averaging and coefficient extraction.
+
+The exact count kernel is a convolution of the sharp count with a nonnegative probability kernel (the positivity is the algebraic identity in the parity theorem). Hence \(0\le C_{L_N,a_N}\le N\) and \(\mathbb E C_{L_N,a_N}=L_N\). In particular \(\mathbb E|\Phi|\le2\pi L_N\), \(|\Phi|\le\pi(N+1)\). The elementary complex inequality \(|e^u-1|\le |u|e^{|u|}\) gives
+\[
+ |\mathbb E e^{iz\theta\Phi}-1|
+       \le 2\pi R^2L_N e^{\pi R^2(N+1)}.
+\tag{8}
+\]
+The extra error from \(\mathcal R_N\) in (7) is bounded by
+\(e^{\pi R^2(N+1)} |\mathcal R_N|_{\sup} e^{|\mathcal R_N|_{\sup}}\).
+This controls complex marks without any unproved count moment or spacing input.
+
+To compute \(S_N\) with no Riemann-sum error at these extraordinarily small radii, set \(b=2\pi L_N/N\), \(s_j=ja_N/N\), \(j=2,3,4\). The elementary absolutely convergent logarithmic identity is
+\[
+ \sum_{m\ge1}{e^{-s m}(1-\cos bm)\over m}
+ =\tfrac12\log {1-2e^{-s}\cos b+e^{-2s}\over(1-e^{-s})^2}.
+\]
+It follows from the power series of \(-\log(1-z)\). With the native two-radius multiplier \(h_m=2e^{-a_Nm/N}-e^{-2a_Nm/N}\), the endpoint sine formula gives \(S_N=\sum_m h_m^2(1-\cos bm)/(2m)\). Thus \(S_N\) is one fourth the combination with weights \(4,-4,1\) of the three logarithms on the right (without their factor \(1/2\)). Their inner ratios equal \(1+2e^{-s_j}(1-\cos b)/(1-e^{-s_j})^2=1+(2\pi N/j)^2(1+o(1))\), since \(b,s_j\to0\). This proves (3). By (7)--(8) and \(S_N=O(\log N)\), the absolute error in (2) is bounded by \(e^{-N^2+O_R(N+\log N)}\), proving (2).
+
+The \(z\)-coefficient of the comparison at \(\theta=1\) is exactly the even-Poisson law. The Cauchy coefficient estimate on \(|z|=R\) bounds its error by \(R^{-j}e^{-N^2/2}\); summation proves (4). The two-variable Cauchy estimate gives error \(r!R^{-r-j}e^{-N^2/2}\) in (5), and direct expansion of \(\exp((z^2-1)\theta^2S_N)\) gives the displayed constants. Finally at \(z=1\), the genuine physical product equals \(e^{i\theta\Phi}\), so all genuine totals agree with the corresponding vanishing derivatives (also directly from \(\mathbb E|\Phi|=O(L_N)\) and \(|\Phi|\le\pi(N+1)\)).
+
+\subsubsection{Exact scope}
+
+These are evaluations of the actual complete signed orbit marker, not a reconstruction that leaves an unknown spectrum functional on the right. The earlier vanishing-endpoint TRACE1129 variance cancellation and native fixed-window parity shell theorem do not provide the full even-Poisson signed cardinality mass or all-order infinitesimal table (5). The present strong scale comes from choosing \(L_N\) so small that even bounded complex marks cannot amplify its rare counts significantly. Its active orbit clocks extend to \(N/a_N\), extraordinarily far beyond the Heisenberg scale. The statement neither establishes the fixed positive local-window count law nor the canonical \(V_N=8/3+o(1)\); the latter remains unresolved.
+
+
+\subsection{Fixed-window actual signed cardinality profile on its central fluctuation scale}
+
+Keep the original literal zero-character native map, \(N=41^n\), \(\tau=10^{-80}\), true all-lap W6 orbit trace, and sole common uniform unfolded origin \(x\). Fix any \(L>0\). Use the original two-radius positive count smoothing at \(a_N=e^{-N^2}\), precisely the regulator already used in the native full-Euler parity theorem. Let \(C(x)=C_L(x)\) be the sharp count, \(C_a(x)\) the smoothed count, \(\Phi(x)=\pi(C_a(x)-L)\), \(\varepsilon(x)=(-1)^{C(x)}\), and \(S=\pi^2\sum_{m\ge1}m|A_m|^2=N^2/2+O_L(1)\). Write
+\[
+  \mathcal E(z,x)=\sum_{j\ge0}B_j(x)z^j
+\]
+for the genuine full signed primitive-cardinality coefficients at the physical mark \(1\), exactly as in the native parity theorem. Let \(p_h=e^{-S}S^h/h!\), \(h=0,1,\dots\).
+
+\textbf{Theorem.} Uniformly at every origin,
+\[
+ \sum_{h\ge0}\big(
+ |B_{2h}(x)-p_h\cos\Phi(x)|
+ +|B_{2h+1}(x)-ip_h\sin\Phi(x)|\big)
+ \le C_L {1+|\Phi(x)|\over N}
+       +C_L{\log^2(2N)\over N^2}.
+ \tag{1}
+\]
+In particular the right side is \(O_L(1/\log(2N))\) uniformly. After unweighted sharpening the full signed cardinality sequence is asymptotic in absolute joint \(L^1(dx/N;\ell^1)\) to the parity-demodulated even/odd Poisson profile:
+\[
+ \mathbb E_x\sum_{h\ge0}\big(
+ |B_{2h}(x)-p_h\varepsilon(x)\cos\pi L|
+ +|B_{2h+1}(x)+ip_h\varepsilon(x)\sin\pi L|\big)
+ \le C_L/N.
+ \tag{2}
+\]
+The stronger single-coefficient estimates, uniformly in every \(h\ge0\), are
+\[
+ \mathbb E_x|B_{2h}-p_h\varepsilon\cos\pi L|
+ +\mathbb E_x|B_{2h+1}+ip_h\varepsilon\sin\pi L|
+ \le C_L/N^2 .
+ \tag{2a}
+\]
+For \(h\) with \(|h-S|\le A\sqrt S\), \(A\) fixed, Stirling's formula yields
+\(\sqrt S p_h=(2\pi)^{-1/2}\exp(-(h-S)^2/(2S))+o_A(1)\) uniformly. Hence the actual parity-resolved coefficients have an individual Gaussian local limit on this central band, in \(L^1(dx/N)\) after multiplication by \(\sqrt S\). In particular if \(0<L<1/2\), the exact intensity implies \(\mathbb E\varepsilon\ge1-2L>0\). For all individual \(h\) in this band, eventually \(\operatorname{Re}\mathbb E B_{2h}>c_{L,A}/N\) and \(\operatorname{Im}\mathbb E B_{2h+1}<-c_{L,A}/N\), for some \(c_{L,A}>0\). These are actual evaluated signs and lower bounds for the complete individual charged cardinalities, without sign selection.
+
+For every sequence of bounded complex tests \(F_N(x,j)\), the absolute error of integrating their product against the signed coefficient sequence versus the explicit profile in (2) is at most \((C_L/N)\sup|F_N|\). The tests may depend on the actual count and all actual spectral data at the same origin. This is a joint signed identity, not merely a weak centered shell concentration.
+
+Thus the entire signed cardinality structure in the true fixed window has a universal central fluctuation profile, not just localization within a fixed relative error of \(2S\): \(2H\) and \(2H+1\), \(H\) Poisson of mean \(S\), have fluctuations of size \(2\sqrt S\), and their weights are the genuine sharp parity with explicit deterministic even/odd phases. The profile admits arbitrary cardinality masks and origin-dependent masks. It does not evaluate the unknown unmarked parity expectation \(P_N(L)\), count law, or canonical \(V_N\).
+
+\subsubsection{Proof}
+
+Use the analytic full-Euler parity theorem, specifically equations (3) and (8)--(13) in \texttt{native\_full\_euler\_unmatched\_charge\_shores\_unweighted\_parity.md}. It applies at this unchanged regulator, uniformly on \(|z|\le2\):
+\[
+ \mathcal E(z,x)=P(z)e^{iz\Phi(x)}e^{\mathcal R(z,x)},\qquad
+ P(z)=e^{(z^2-1)S},\qquad
+ \sup_{|z|\le2,x}|\mathcal R(z,x)|\le C_L\log^2(2N)/N^2 .
+ \tag{3}
+\]
+Here \(\mathcal R\) is analytic on the disk by the analytic logarithm construction. No positivity of the original microscopic histories is assumed. The actual short-clock Fejér bound (used in TRACE1129) controls the sharp count on every interval of fixed length \(L\) by \(C_L N/\log(2N)\). The positive probability-kernel convolution preserves this pointwise bound, so \(\sup_x|\Phi(x)|\le M=C_LN/\log(2N)\). Exactly \(\mathbb E C_a=L\), giving \(\mathbb E|\Phi|\le2\pi L\).
+
+Here is a general analytic estimate for real \(u\) and \(S\ge1\) with \(u^2/S\le K\) for any fixed \(K\):
+\[
+ \|P(z)(e^{iuz}-\cos u-iz\sin u)\|_{\mathcal A}
+ \le C_K{1+|u|\over\sqrt S}.
+ \tag{4}
+\]
+The norm \(\|\sum c_j z^j\|_{\mathcal A}=\sum_j|c_j|\) is the absolute coefficient norm (analytic Wiener norm). Let \(z=e^{it}\), \(\delta=\operatorname{dist}(t,\pi\mathbb Z)\in[0,\pi/2]\), and \(h(z)=e^{iuz}-\cos u-iz\sin u\). Then \(h\) vanishes at both \(+1,-1\). Since \(|\sin t|\le\delta\), integration along the shortest arc from either zero and direct differentiation give
+\[
+ |h(e^{it})|\le(1+|u|)\delta e^{|u|\delta},\qquad
+ |\partial_t h(e^{it})|\le(1+|u|)e^{|u|\delta}.
+ \tag{5}
+\]
+The Gaussian localization owes only to
+\[
+ |P(e^{it})|=e^{-2S\sin^2 t}\le e^{-cS\delta^2}.
+\]
+Absorb \(e^{|u|\delta}\) by completing the square with \(u^2/S\le K\); the resulting bound is \(C_K e^{-c'S\delta^2}\). For normalized circle \(L^2\) norm this immediately yields
+\[
+ \|Ph\|_2\le C_K(1+|u|)S^{-3/4}.
+\]
+For the centered derivative \(D=-i\partial_t-2S\), one has \(D(Ph)=2S(z^2-1)Ph-iP\partial_th\), and \(|z^2-1|\le2\delta\). Consequently
+\[
+ \|D(Ph)\|_2\le C_K(1+|u|)S^{-1/4};
+\]
+the first term uses the Gaussian \(\delta^2\) moment and the second uses its zeroth moment. All moment bounds follow by substitution \(\xi=\sqrt S\delta\) in the corresponding finite circle integrals, extending to \([0,\infty)\) for an upper bound.
+
+For \(f(z)=Ph(z)=\sum_{j\ge0}c_jz^j\), Parseval and weighted Cauchy--Schwarz give
+\[
+ \begin{split}
+ \sum_j|c_j|&\le
+ \Big(\sum_{j\ge0}{1\over1+(j-2S)^2/S}\Big)^{1/2}
+ \left(\|f\|_2^2+S^{-1}\|Df\|_2^2\right)^{1/2}\\
+ &\le C S^{1/4}\left(\|f\|_2+S^{-1/2}\|Df\|_2\right).
+ \end{split}
+\]
+The first series is \(O(\sqrt S)\) by comparison to the whole integer lattice, with distance grouped in successive bands of width \(\sqrt S\) about \(2S\); each band contains \(O(\sqrt S)\) integers and the reciprocal weights are \(O((1+k^2)^{-1})\). This proves (4).
+
+Apply (4) with \(u=\Phi(x)\); the cap gives \(u^2/S=O_L(\log^{-2}N)\). The Wiener norm of \(P(z)(\cos u+iz\sin u)\) is \(|\cos u|+|\sin u|\le2\), because the coefficients of \(P\) are the nonnegative Poisson masses at distinct even degrees and multiplication by \(z\) gives disjoint odd degrees. Thus \(\|P e^{izu}\|_{\mathcal A}\le C_L\) uniformly, by (4). Cauchy's estimate at radius two applied to \(e^{\mathcal R}-1\) in (3) gives its Wiener norm \(O_L(\log^2(2N)/N^2)\). By coefficient convolution the analytic Wiener norm is submultiplicative; therefore
+\[
+ \|\mathcal E-P(\cos\Phi+iz\sin\Phi)\|_{\mathcal A}
+ \le C_L(1+|\Phi|)/\sqrt S+C_L\log^2(2N)/N^2.
+\]
+Use \(\sqrt S\asymp N\) to obtain (1). In particular all infinite absolute sums here are legitimate, despite the oscillatory signed microscopic product.
+
+Average (1) with \(\mathbb E|\Phi|\le2\pi L\). The original positive two-radius kernel sharpening gives \(\mathbb E|C_a-C|\le C_L a_N\); sine and cosine on the real axis are one-Lipschitz. Therefore their new errors, after summing the Poisson coefficients of total mass one in each parity, are \(O_L(a_N)\). Finally
+\[
+ \cos\{\pi(C-L)\}=\varepsilon\cos(\pi L),\qquad
+ \sin\{\pi(C-L)\}=-\varepsilon\sin(\pi L).
+\]
+This proves (2) and the bounded-test assertion by the triangle inequality.
+
+For the individual coefficient estimate, use the same pointwise Gaussian bounds (5), now in normalized circle \(L^1\). They give
+\(\|Ph\|_1\le C_K(1+|u|)/S\) and \(\|P e^{izu}\|_1\le C_K/\sqrt S\). Every single Fourier coefficient is bounded by the \(L^1\) norm, so the additive error from \(Ph\) is at most \(C_K(1+|u|)/S\), and that from \(P e^{izu}(e^{\mathcal R}-1)\) is at most \(C_L\log^2(2N)/(N^2\sqrt S)\) by the unit-circle supremum bound on the remainder. Averaging uses \(\mathbb E|u|\le2\pi L\), and sharpening costs at most \(C_La_N p_h\le C_La_N\), giving (2a). For the central band Stirling's factorial asymptotic and the Taylor expansion of \(\log(h/S)\) give the stated Poisson local limit uniformly for fixed \(A\). Since \(\varepsilon=1\) on the void event, \(\mathbb E\varepsilon\ge1-2\mathbb P(C\ge1)\ge1-2L\). Both \(\sin\pi L\) and \(\cos\pi L\) are positive on \(0<L<1/2\), yielding the strict individual signs and lower bounds after the \(O_L(N^{-2})\) error. These bounds do not require any assumptions on convergence of the actual sharp parity or count moments.
+
+\subsubsection{Exact scope and prior distinction}
+
+The earlier native parity theorem provides the analytic generating function (3), parity selection and exponential deletion outside a relative shell. The subsequent counting-cardinality tomography theorem, \texttt{native\_full\_euler\_counting\_cardinality\_tomography\_and\_negative\_gap\_shell.md} Section 1 equation (9), already proves all fixed centered Wiener moments and hence central-scale tightness by weighted Parseval and Cauchy--Schwarz. Here the refinement is the explicit parity-resolved Poisson comparison in absolute full coefficient norm, including the central fluctuation scale, even for arbitrarily varying signed masks of cardinality and joint origin-dependent tests; the analytic argument uses the two vanishing endpoints to obtain the extra factor of inverse square-root width. The proof uses the same fixed-window literal native map and same regulator; no random-phase approximation. This is not a canonical Heisenberg-band result: the bounded phase factors still contain the original fixed-window unmarked parity, and \(S\) derives from damping at \(a_N=e^{-N^2}\). No BGS completion is claimed.
+
+
+\subsection{Explicit negative native single-pair count-channel coefficients}
+
+Keep the literal native odd tower, zero characteristic, fixed \(\tau=10^{-80}\), true all-lap W6 orbit trace, and sole uniform unfolded origin \(x\). Fix \(L>0\), use \(a=e^{-N^2}\), and use the exact one-interval continuous physical counting marker of the native counting-cardinality tomography theorem. Write \(C=C_L(x)\), \(C_a=C_{L,a}(x)\), and let \(S_0=\pi^2\sum_{m\ge1}m|A_m|^2=N^2/2+O_L(1)\). For real \(-1\le\theta\le1\), use its genuine coefficients \(B_j(\theta,x)\) and the true count-channel coefficients
+\[
+ D_{j,n}(x)=\tfrac12\int_{-1}^1e^{i\pi\theta(L-n)}B_j(\theta,x)\,d\theta,\qquad n\in\mathbb Z.
+\]
+Let \(0<\rho<1\) be fixed and \(h=h_N\) be any sequence of nonnegative integers with \(h/S_0\to\rho^2\). The adjacent pair is \(j=2h,2h+1\), not a broad shell.
+
+\textbf{Theorem.} For every integer-valued (possibly origin-dependent and dimension-dependent) label \(n=n(x)\),
+\[
+ \mathbb E_x\left|D_{2h,n}+D_{2h+1,n}
+       -\int_0^1 e^{-\theta^2 S_0}{(\theta^2 S_0)^h\over h!}
+                        \cos\{\pi\theta(C-n)\}\,d\theta\right|
+       =o(N^{-2})
+ \tag{1}
+\]
+uniformly over all such labels. In particular for every fixed \(k\in\mathbb Z\) and exact recentered channel \(n=C(x)+k\),
+\[
+ N^2(D_{2h,C+k}(x)+D_{2h+1,C+k}(x))
+       \longrightarrow \rho^{-1}\cos(\pi\rho k)
+ \quad\text{in }L^1(dx/N).
+ \tag{2}
+\]
+This is an absolute evaluated native signed individual adjacent-cardinality pair, including all true primitive charges and repeated laps. For \(k=1\) and \(\rho>1/2\) it is strictly negative. For example \(\rho=2/3\) gives the exact limit \(-3/4\). Neither \(n=C+k\) nor the pair count is a count probability; the readout is deliberately the actual wrong-count channel.
+
+There is also a negative result at the fixed unconditioned readout \(n=1\) with no recentering:
+\[
+ \limsup_N N^2\mathbb E_x(D_{2h,1}+D_{2h+1,1})
+ \le { (1-L)\cos(\pi\rho)+L\over \rho}
+ \quad\text{for }\rho>1/2,\ 0<L<1.
+ \tag{3}
+\]
+It is strictly negative for \(L<-\cos(\pi\rho)/(1-\cos(\pi\rho))\). In particular \(\rho=2/3,L=1/4\) gives the explicit upper bound \(-3/16\). The channel quantities are real by the existing symmetry in the native counting-cardinality theorem.
+
+\subsubsection{Proof}
+
+Use the maintained counting-cardinality theorem \texttt{native\_full\_euler\_counting\_cardinality\_tomography\_and\_negative\_gap\_shell.md}, equations (7)--(9). For the single interval its logarithmic expansion is
+\[
+ \mathcal E_\theta(z,x)=\exp\{iz u+(z^2-1)S+R(z,\theta,x)\},\quad
+ u=\pi\theta(C_a-L),\quad S=\theta^2 S_0 ,
+ \tag{4}
+\]
+with \(R\) analytic and uniformly \(O_L(\log^2(2N)/N^2)\) on \(|z|\le2\). The sharp and positively smoothed counts satisfy the same cap \(O_L(N/\log(2N))\), exact mean \(L\), and \(\mathbb E|C_a-C|\le C_La\). Thus \(|u|^2/S=O_L(\log^{-2}N)\) whenever \(S>0\), and \(\mathbb E|u|\le2\pi L\). The prior theorem's all-order centered Wiener estimate states, for every fixed positive integer \(H\),
+\[
+ |B_j(\theta,x)|\le C_{L,H}(1+|j-2S|/\sqrt{1+S})^{-H}
+ \tag{5}
+\]
+uniformly in \(\theta,x,N,j\).
+
+Let \(p_h(S)=e^{-S}S^h/h!\). For \(|\theta|\) bounded below by a fixed positive constant, the analytic individual-coefficient estimate from the fixed-window central-profile theorem applies to (4), with \(u,S\) in place of its \(\Phi,S_0\). Its proof uses the elementary circle \(L^1\) bounds on \(P(e^{iz u}-\cos u-iz\sin u)\) and \(P e^{izu}\) with \(P=e^{(z^2-1)S}\). It gives
+\[
+ \mathbb E_x\big|B_{2h}(\theta,x)+B_{2h+1}(\theta,x)
+                   -p_h(S)e^{iu}\big| \le C_{L,\rho}/N^2 .
+ \tag{6}
+\]
+Here \(S\asymp N^2\); averaging uses \(\mathbb E|u|\le2\pi L\). This estimate is independent of \(h\) and uses no extra Markov distribution for the actual orbits.
+
+Choose a fixed \(\delta=1/4\). Split the \(\theta\) integral into the set \(E_N=\{|\theta^2 S_0-h|\le N^{1+\delta}\}\) and its complement. Since \(h/S_0\to\rho^2\) with \(0<\rho<1\), for large \(N\) this set lies in two intervals around \(\pm\rho\), bounded away from zero and of total length \(O_\rho(N^{-1+\delta})\), by the mean value theorem applied to \(\theta^2\). The bound (6) integrated there is \(O_{L,\rho}(N^{-3+\delta})=o(N^{-2})\).
+
+On the complement, each of \(j=2h,2h+1\) satisfies \(|j-2S|\ge N^{1+\delta}\) eventually. Since \(\sqrt{1+S}=O(N)\), (5) with \(H=16\) makes the integral of each exact signed coefficient \(O_L(N^{-4})\). The Poisson comparison satisfies the same tail bound. Indeed, for a Poisson variable \(Y_S\) of mean \(S\),
+\(\mathbb E|Y_S-S|^{16}\le C(1+S)^8\). For completeness its centered moment generating function is \(\exp(S(e^t-1-t))\). The coefficient of degree 16 comprises only products of at most eight factors of positive degree at least two, hence its 16th derivative at zero is a polynomial in \(S\) of degree at most eight with fixed nonnegative coefficients. For \(S=0\) the statement is exact. Markov's inequality at \(|h-S|>N^{1+\delta}\) gives \(\Pr(Y_S=h)\le C N^{-16\delta}=C N^{-4}\), as claimed. This legitimizes full \(\theta\)-integration of the coefficient comparison with \(o(N^{-2})\) error.
+
+The count-channel phase multiplier has modulus one for every real \(\theta\) and arbitrary integer \(n(x)\), so the entire bound is uniform before choosing that label. Replace \(C_a\) by \(C\) in \(e^{iu}\) with mean error at most \(\pi\mathbb E|C_a-C|=O_L(a)\); the Poisson coefficients are at most one. Then the \(\theta\)-phase in (4) combines exactly to \(e^{i\pi\theta(C-n)}\). Its sine part cancels in the integral over the symmetric interval since \(S=\theta^2 S_0\). This proves (1).
+
+The normalization weight is evaluated without any physical replacement:
+\[
+ W_h=\int_0^1p_h(\theta^2S_0)\,d\theta
+ ={1\over2\sqrt{S_0}}{\Gamma(h+1/2)\over h!}
+       \Pr(Y\le S_0),\qquad Y\sim\operatorname{Gamma}(h+1/2,1).
+\]
+Here the gamma variable is only an elementary integral representation of the explicit comparison weight, not a randomization of the spectrum. In the substitution \(y=\theta^2S_0\), its density is proportional to \(y^{h-1/2}e^{-y}\). Its mean and variance equal \(h+1/2\), so \(Y/S_0\to\rho^2\) in probability by Chebyshev and \(\Pr(Y\le S_0)\to1\). Stirling gives \(\Gamma(h+1/2)/h!\sim h^{-1/2}\), whence \(N^2 W_h\to1/\rho\). Inserting any fixed continuous function of \(\theta\) into the integral therefore multiplies this limit by its value at \(\rho\). For \(n=C+k\), the integrand cosine is exactly the fixed function \(\cos(\pi k\theta)\) at every \(x\); (2) follows.
+
+For fixed \(n=1\), on the actual void event \(C=0\) this same calculation gives the scaled comparison \(\rho^{-1}\cos\pi\rho+o(1)\). On its complement the integral is bounded above by \(W_h\), since the Poisson weights are nonnegative and cosine is at most one. The exact mean count gives \(\mathbb P(C=0)\ge1-L\). Because \(\cos\pi\rho<0\), replacing its actual void weight by this lower bound gives (3) after (1); no count moment convergence is needed.
+
+\subsubsection{Exact scope}
+
+The prior counting-cardinality tomography theorem evaluates a wide radial shell and its Gram law, including a negative wrong-count channel. Here the local cardinality coefficient estimate narrows the negative evaluation to one adjacent pair of integer cardinalities near \(2\rho^2S_0\), with explicit \(N^{-2}\) normalization and limit; this is not obtained by dividing the wide-shell total by a presumed uniform coefficient count. The proof simultaneously uses the explicit central profile and all-order derivative tail controls. No unmarked count probability, parity expectation, pair-correlation limit or BGS universality is inferred. In particular the active damping is still \(a=e^{-N^2}\), not the canonical Heisenberg band.
+
+
+\noindent\textbf{BGS-TRACE-2295.} \BgsSource{mathematics/fixed-map/native_complete_angular_carrier_recurrence.md}{Proof source.}\par
+\subsection{Complete angular-band recurrence of the literal adjoint
+forced by a vanishing unit
+void}\label{dirac2295-0-complete-angular-band-recurrence-of-the-literal-adjoint-forced-by-a-vanishing-unit-void}
+
+Let \(U=U_N\) be the actual zero-characteristic unitary on the fixed
+41-power tower at the literal coupling, \(Q=\operatorname{Ad}U\) acting
+unitarily on \(M_N(\mathbb C)\) with normalized matrix HS inner product,
+and \(p_m=\operatorname{Tr}U^m\) (signed powers). Write the eigenphases
+as \(e^{2\pi i u_i/N}\) on the unfolded circle of length \(N\), with
+cyclic gaps \(d_i\). Put \[
+H=N^{-1}\sum_i(d_i-1)_+,\qquad M=NH=\tfrac12\sum_i|d_i-1|.
+\] All statements below are exact finite implications for this spectrum,
+without randomized Hamiltonians or a substitute spectrum. The
+unit-origin randomness only enters the exact identity defining \(H\).
+
+For a real width \(2\le R\le N/4\), let \(\Pi_R\) be the complete
+spectral projector of \(Q\) onto eigenphases of shortest unfolded
+angular distance at most \(R\) from zero. It includes the diagonal with
+multiplicity and all genuinely close off-diagonal pairs. Write
+\(D_R=\operatorname{Tr}_{M_N}\Pi_R\), where the superoperator trace and
+HS norm are unnormalized.
+
+\textbf{Theorem.} For all integers \(q\), set \(L=\lceil R\rceil+2\).
+Then \[
+\begin{split}
+|D_R-2NR|&\le 5N+8ML+M^2,\\
+\|(Q^{qN}-I)\Pi_R\|_{\mathrm{HS}(M_N)}^2
+ &\le 12\pi |q| M L(L+1)+8M(2L+1)+4M^2.
+\end{split}\tag{1}
+\] In particular, on any subsequence with \(H=o(N^{-1/3})\) choose \[
+R\to\infty,\quad R=o(N),\quad NH^2/R\to0,\quad RH\to0
+\] (which is possible by \(NH^3\to0\)). Then \[
+D_R=(2+o(1))NR,\quad
+D_R^{-1}\|(Q^{qN}-I)\Pi_R\|_{\mathrm{HS}(M_N)}^2=o(1),\quad
+D_R^{-1}\operatorname{Tr}_{M_N}(Q^{qN}\Pi_R)\to1.           \tag{2}
+\] The bounds hold uniformly for \(|q|\le Q_N\) if also \(Q_N RH\to0\).
+At the canonical critical void \(H=O(N^{-1/2})\), the choice
+\(R=N^{1/4}\) gives relative squared recurrence error \(O_q(N^{-1/4})\).
+More generally, an order-one relative angular recurrence defect at a
+chosen \(R\) implies a lower bound through all three terms
+\(RH,H,NH^2/R\); at \(R=N^{1/3}\) it forces \(H\gg N^{-1/3}\). This is
+an actual necessary condition for a small true void, not a proof of such
+a defect.
+
+\textbf{1. Complete band rank.} Partition the unfolded circle into \(N\)
+half-open unit cells with a common shift. Averaging the number of empty
+cells over a uniformly shifted partition gives \(NH=M\) by the unit-void
+identity, so there is a partition with \(h\le M\) holes. Retain one
+point from each occupied cell, calling these the good points. The other
+\(h\) points are bad because the total point count is \(N\).
+Multiplicities are allowed: repeated labels in one cell are treated in
+the same way. All pair counts below are ordered.
+
+Associate the original \(N\) unit cells with the \(N\) reference grid
+sites at their left endpoints. For an ordered pair of good points its
+circular distance differs from that of the corresponding sites by less
+than one (the signed displacement difference of their within-cell
+coordinates is less than one). With at most \(h\) missing sites,
+removing these sites from the reference band count at radius \(R-1\)
+deletes at most \(2h(2L+1)\) pairs. The full reference site count at
+either radius \(R\pm1\), in the stipulated range, differs from \(2NR\)
+by at most \(3N\). The good-good count thus lies between
+\(2NR-3N-2h(2L+1)\) and \(2NR+3N\). Each bad point has at most \(2L+1\)
+good partners within circular distance \(R\) (one per intersecting
+cell), hence bad-good and good-bad pairs contribute at most
+\(2h(2L+1)\), and bad-bad at most \(h^2\). These bounds imply the first
+inequality in (1), with slack: \(2h(2L+1)\le8ML\).
+
+\textbf{2. Uniform recurrence budget on all close pairs.} The cyclic
+good list \(v_a\), of length \(N-h\), has gaps \(g_a=v_{a+1}-v_a\) with
+the full circle lift. Removing one label of the original cyclic list
+replaces two adjacent gaps \(x,y\) by \(x+y\); its increase of
+\(\sum |d_i-1|\) is at most one by the triangle inequality. Repeating
+(all retained lists are nonempty) gives \[
+G:=\sum_a|g_a-1|\le2M+h\le3M.                         \tag{3}
+\] For \(1\le k\le L\), let \(S_{a,k}=\sum_{j=0}^{k-1}(g_{a+j}-1)\) with
+cyclic indices. When \(k\) is at most the length of the list, use the
+cyclic lift, including the full wrap if necessary; for larger \(k\) the
+same sum is defined by repetition and is only an overcount in the
+inequality below. Since \(qk\) is integral, \[
+|e^{2\pi i q(v_{a+k}-v_a)}-1|^2
+ \le 4\pi |q|\,|S_{a,k}|
+ \le 4\pi |q|\sum_{j=0}^{k-1}|g_{a+j}-1|.
+\] Here \(|e^{ix}-1|^2\le2|x|\) for all real \(x\), by the two bounds
+\(|e^{ix}-1|\le\min(2,|x|)\). Summing over \(a\) gives \(4\pi |q|kG\). A
+good-good pair at circular distance at most \(R\) is either diagonal
+(zero recurrence defect) or lies in a directed arc of length at most
+\(R\) in one of the two orientations. The arc meets at most
+\(\lceil R\rceil+2=L\) cells, hence traverses at most \(L\) good labels.
+Summing both orientations over \(k=1,\ldots,L\), allowing overcount,
+gives at most \(4\pi |q|G L(L+1)\). The remaining bad pairs each cost at
+most four, giving the second inequality in (1).
+
+In an eigenbasis of \(U\), the normalized matrix units diagonalize \(Q\)
+with eigenvalues \(e^{2\pi i(u_i-u_j)/N}\), so the angular selection and
+squared recurrence sums above are precisely the superoperator rank and
+HS quantity stated. There is no assumption on the associated
+eigenvectors. Taking the trace and applying Cauchy--Schwarz on the
+projector range bounds the absolute relative trace discrepancy by the
+square root of the relative squared recurrence error. In fact the
+projector is adjoint-symmetric in the pair indices, and the trace is
+real, so the exact relative trace discrepancy is \textbf{half} the
+relative squared recurrence error. This proves (2). All errors are
+deterministic; the common shift used to select a partition is not an
+ensemble average of the quantum map.
+
+\textbf{3. The actual chronological, physical Weyl readout.} Let
+\(\{W_l:l\bmod N\}\) denote the literal ordinary orthonormal Weyl basis,
+not winding holonomies or independent Weyl marks. The following identity
+is exact in that basis: \[
+\frac{\sum_l\|(Q^{qN}-I)\Pi_R W_l\|_{2,N}^2}
+{\sum_l\|\Pi_R W_l\|_{2,N}^2}
+=D_R^{-1}\|(Q^{qN}-I)\Pi_R\|_{\mathrm{HS}(M_N)}^2.     \tag{4}
+\] Thus (2) is actual relative recurrence of the entire physically
+filtered Weyl ensemble, at integer Heisenberg clocks. It is not a bound
+for unfiltered \(W_l\), nor for any selected individual \(l\).
+
+For the equivalent fully chronological scalar readout, fix an even
+nonnegative Lipschitz function \(f\) supported in \([-1,1]\), not
+identically zero, and set \(F_R(Q)=f(N\arg Q/(2\pi R))\) by signed
+principal angles (the support avoids the branch cut). In addition to
+(1), the same partition comparison yields \[
+\operatorname{Tr}_{M_N}F_R(Q)=NR\int_{\mathbb R} f(x)\,dx
+                +O_f(N+ML+M^2).                       \tag{5}
+\] Indeed the reference grid sum is \(N\sum_{k\in\mathbb Z} f(k/R)\),
+whose Riemann error is \(O_f(N)\). Good-good arguments differ from the
+signed reference arguments by at most \(1/R\) on their shared support
+(or its \(1/R\) enlargement). At most \(N(2L+1)\) reference pairs can
+occur in that union. The Lipschitz error is \(O_f(N)\); removing missing
+reference sites and adding bad pairs costs \(O_f(ML+M^2)\). The same
+proof includes multiplicities. In particular (2) gives the chronological
+recurrence \[
+\frac{\operatorname{Tr}_{M_N}(Q^{qN}F_R(Q))}
+{\operatorname{Tr}_{M_N} F_R(Q)}\longrightarrow1 ,
+\] with absolute error at most a constant times \(|q|RH+H+NH^2/R\) in
+this corridor. This follows by even pair symmetry and the bound
+\(\|f\|_\infty\) times the squared recurrence error (1), divided by
+twice (5).
+
+When \(f\) is smooth, use
+\(\widehat f(\xi)=\int f(x)e^{-2\pi i\xi x}dx\). Its exact periodic
+Fourier coefficients in the physical angle are
+\((R/N)\widehat f(mR/N)\). Since \(\operatorname{Tr}_{M_N} Q^s=|p_s|^2\)
+for signed integer \(s\), the recurrence is equivalently \[
+\frac{\sum_{m\in\mathbb Z}\widehat f(mR/N)|p_{qN+m}|^2}
+{\sum_{m\in\mathbb Z}\widehat f(mR/N)|p_m|^2}\to1.      \tag{6}
+\] All series are absolutely convergent at each \(N\), with the original
+physical traces at the indicated clocks. The bandwidth is \(N/R\). For
+\(f=\varphi*\widetilde\varphi\) with a fixed even nonnegative smooth
+\(\varphi\) supported in \([-1/2,1/2]\),
+\(\widehat f=|\widehat\varphi|^2\) is nonnegative, so both sides are
+positive weighted complete integer-carrier energies. This is a relative
+recurrence of the \emph{whole angularly filtered adjoint}, stronger at
+the physical operator level than a lower bound on one absolute carrier
+trace. It exploits the additional pair-rank asymptotic and measures a
+positive squared operator defect.
+
+\textbf{4. Actual remaining premise.} TRACE2284 supplies unit-void Bragg
+prediction; the multi-carrier convolution companion gives the hard-band
+complex phase algebra at the same \(o(N^{-1/3})\) threshold. Equations
+(1)--(6) distinguish the operator angular recurrence from the latter
+scalar constraints. Neither the established native pressure-prefix
+bounds nor the finite winding holonomy identities bound (4) away from
+zero at a Heisenberg clock. The genuine winding covariance transforms a
+fixed label by exponentially growing \(B^{qN}\), outside the known
+polynomial-winding comparison corridor. A proven positive defect for (4)
+or (6) at \(R=N^{1/3}\) would exclude \(H=o(N^{-1/3})\) and, in
+particular, critical-sized void \(O(N^{-1/2})\); no such defect,
+positive dimension-independent void, complete canonical plateau, or Sine
+law is asserted.
+
+\noindent\textbf{BGS-TRACE-2296.} \BgsSource{mathematics/fixed-map/native_effective_arithmetic_floor_compatible_exponential_band_extremizers.md}{Proof source.}\par
+\subsection{Effective arithmetic floors do not preclude exponentially invisible canonical bands}
+This is a nonnative information obstruction, not a result about the actual fixed-pin canonical value. Keep $N=41^n$, the literal native short traces and determinant $\gamma$. The prior paraorthogonal extremizer theorem \texttt{nonnative\_exact\_unmarked\_native\_prefix\_exponential\_band\_extremizers.md} uses a prefix $J_0\geq1$ with $L_0=(\log N-3\log\log N)/J_0-\log B\geq\lambda>0$, where $B$ is a TRACE113 constant. Set $R=e^{L_0-\lambda/2}>1$. Its explicit simple comparator $C_N^0$ matches these actual data, has all unfolded gaps $1+O_\lambda(1/\log N)$ and canonical energy at most $C_2N e^{C_2N/\log^3N}R^{-N/2}$. The comparison already admits every qualitative native secular polynomial nonvanishing test. We strengthen this to preservation of the unchanged numerical effective floors as well.
+
+There are simple nonnative comparisons $C_N^*$ with the same exact prefix and determinant, the same gap asymptotic and
+\[
+ V(C_N^*)\leq 2C_2N e^{C_2N/\log^3N}R^{-N/2}+O(N^3e^{-2N^2}),
+\]
+which simultaneously obey every effective escape test of the prior effective Archimedean two-band escape theorem:
+\[
+ |P(D(C_N^*),V(C_N^*))|\geq N^{-4d}e^{-\mathcal B_N}
+\]
+for every nonzero integer polynomial $P$ of total degree $d\leq N/8$ and coefficient bound $2^{N^2/8}$, with precisely the old FM011 constant $\mathcal B_N$. They also obey the native-only TRACE1764 signed-charge lower bound $|1-\lambda^v|\geq e^{-\mathcal B_{N,R_c}}$ simultaneously for every integer charge cap $R_c\geq1$ and nonconstant $v$ with $\|v\|_1\leq R_c$, again with the exact old numerical constants, and hence the corresponding native-only late-projective discrepancy bounds. The cross-alternative charge tests are not asserted. All these conditions permit exponentially or superexponentially small canonical energy, depending on $J_0$.
+
+\paragraph{First use the unused degree margin in the actual effective theorem.}
+Use the old FM011 constants with $J=N(N-1)$:
+\begin{align*}
+ d_*&=4NN!,\quad Q_*=N!(2000^2d_*)^N,\quad K_*=N2^{14d_*J},\quad C_*=(2N^2)^N2^J,\\
+ D_*&=2Nd_*JQ_*,\quad H_*=(K_*^JC_*)^{d_*},\quad q_*=800Q_*10^{80},\quad S_*=6d_*N(N!)D_*,\\
+ \mathcal B_N&=3d_*S_*^N\log H_*+(2Nq_*S_*)^{18S_*^N}+Jd_*\log(2K_*).
+\end{align*}
+The prior actual proof uses exact formal torus intensity $I_m(X)=\operatorname{Tr}\mathcal U(X)^m\operatorname{Tr}\mathcal U(X)^{-m}$, of total absolute Laurent exponent at most $2m$, and the rational formulas
+\[
+ N^4D=2N\sum_{m<N}(N-m)I_m,
+ \qquad N^4V=16\sum_{5N/4<m<7N/4}(N-2|2m-3N|)^2I_m.
+\]
+Their composition $G=N^{4d}P(D,V)$ has actual total absolute Laurent exponent at most $(7N/2)d\leq 7N^2/16$. Put $J_1=\lceil7N^2/16\rceil\leq J/2$ for $N\geq41$. Keep every old field, coefficient integrality, height and conjugate bound, including scaling by $K^J$. In the normed integer polynomial after frequency substitution and clearing of negative exponents its degree is now bounded by $D_1=2Nd_*J_1Q_*$ since the coordinate exponent bound before norm is $J_1Q_*$. Thus $S_1=6d_*N(N!)D_1\leq S_*/2$. The same already audited Roy theorem (arXiv:1607.00579v1, Theorem 1.1) and actual two-reading nonvanishing theorem supply
+\[
+ |P(D_N,V_N)|\geq N^{-4d} e^{-b_N},\qquad
+ b_N=3d_*S_1^N\log H_*+(2Nq_*S_1)^{18S_1^N}+Jd_*\log(2K_*).
+\]
+No new integrality denominator or stronger transcendence estimate is assumed. The actual denominator, not its upper bound, is used as in FM011. The slack $\mathcal B_N-b_N\geq\tfrac12(2Nq_*S_*)^{18S_*^N}$ for all large $N$ dominates every fixed polynomial in $N$, because $S_1\leq S_*/2$. Hence no unproved assertion about extra margin in the earlier bound is needed.
+
+\paragraph{A tiny affine line with exact prefix and unitary roots.}
+Write $D_0(z)=\det(I-z C_N^0)$, $D_1(z)=\det(I-zU_N)$ for the polynomials, not the scalar Fej\'er readings, and set $Q_t=(1-t)D_0+tD_1$ for real $t$. Both have constant coefficient one, common final coefficient $-\gamma$ ($N$ odd), the same first $J_0$ coefficients by Newton identities, and $c_{N-j}=c_N\overline{c_j}$. These constraints are real-affine and remain exact. Let $T_N=e^{-3N^2}$ and $\delta_N=e^{-N^2}$. If $z_i$ is a root of $D_0$, every other root has distance $\geq c_\lambda/N$. On the circle of radius $\delta_N$ about $z_i$, $|D_0(z)|\geq \delta_N(c_\lambda/(2N))^{N-1}$, whereas
+\[
+ |Q_t(z)-D_0(z)|\leq t(N+1)2^{N+1}(1+\delta_N)^N
+\]
+by the binomial secular coefficient bounds. For $0\leq t\leq T_N$ the latter is strictly smaller. Rouch\'e gives one root in each disk; the self-inversive symmetry sends each root to its conjugate reciprocal within $2\delta_N$ of the same center, hence to itself, since all other roots lie in the much farther other disks. Thus every root is simple and unit modulus on the tiny interval, without asserting this for the rest of the line. Taking reciprocal roots for the comparison eigenvalues preserves the exact first $J_0$ traces and determinant. The unfolded gap perturbation is $O(N\delta_N)$. At $m=O(N)$ the trace perturbation is at most $mN\delta_N$, so the canonical weighted norm perturbation is $O(N^{3/2}\delta_N)$ and gives the asserted energy ceiling. The tiny additive error is below the stated prior ceiling since $J_0\geq1$ and $\log R\leq\log N$.
+
+\paragraph{Effective finite root exclusion.}
+The reciprocal-root power sum $p_m(t)$ is polynomial in the secular coefficients of ordinary degree at most $m$ by Newton. It is consequently polynomial in $t$, and $I_m(t)=p_m(t)\overline{p_m(\bar t)}$ is polynomial of degree at most $2m$. Define $D(t),V(t)$ by the preceding rational weighted expressions. They equal the comparison readings on the tiny interval and the actual readings at $t=1$. The degree of $F_P(t)=P(D(t),V(t))$ is at most $J_1$, and $F_P(1)$ has the stronger lower bound just proved. Put $k=\lfloor N/8\rfloor$, $H=\lfloor2^{N^2/8}\rfloor$, $K_N=(2H+1)^{(k+1)(k+2)/2}$ and $\rho_N=T_N/(8K_NJ_1)$. The number of all allowed polynomial tests is at most $K_N$ with $\log K_N=O(N^4)$, so the complete list of their roots has length at most $K_NJ_1$. Removing real points in $[0,T_N]$ within complex distance $\rho_N$ of any listed root costs interval length at most $T_N/4$. For each surviving $t$ and each root $\zeta$ of $F_P$, one has (since $t\in[0,1]$)
+\[
+ \frac{|t-\zeta|}{|1-\zeta|}\geq\frac{|t-\zeta|}{1+|t-\zeta|}\geq\rho_N/2.
+\]
+Exact polynomial factorization thus gives $|F_P(t)|\geq |F_P(1)|(\rho_N/2)^{J_1}\geq N^{-4d}\exp[-b_N-J_1\log(2/\rho_N)]$. The extra loss is $O(N^6)$, negligible compared with the rigorous unused margin in the old constant. All the registered two-reading floors therefore hold on the positive-measure remainder, with their original numerical constants.
+
+\paragraph{Every charge cap, not just finitely many.}
+Now use the different constants of TRACE1764 equation (1), with $t_*=2N$, $F=N^{2R_c}$, $J=(2N+1)R_c F$, $D_*=2t_*d_*JQ$, $S_*=6d_*t_*(t_*!)D_*$ and
+\[
+ \mathcal B_{N,R_c}=3d_*S_*^{t_*}\log H_*+(2Nq_*S_*)^{18S_*^{t_*}}+d_*(J\log K_*+F\log2).
+\]
+All other constants have exactly their TRACE1764 definitions. For nonconstant integer charge $u$ with $\|u\|_1\leq R_c$, that theorem uses the native-only symmetric product
+\[
+ G_u=\prod_{v\in O(u)}((\det U)^a-\lambda^{v+a\mathbf1}),
+ \qquad a=\max(0,-\min_i u_i).
+\]
+All exponents are nonnegative, the factor count at most $N^{R_c}$, each factor's total root degree at most $(N+1)R_c$. Thus its polynomial in secular coefficients has weighted (and ordinary) degree bounded by $J_c=(N+1)R_cN^{R_c}\leq J/2$; the formal torus total degree obeys the same bound. As before keep the exact old integrality scaling $K^J$, coefficient bound $H_*$, field and denominator maxima. Only the degree of the normed integer polynomial decreases to $D_c=2t_*d_*J_c Q$, so $S_c=6d_*t_*(t_*!)D_c\leq S_*/2$. The audited TRACE1764 norm and Roy argument gives for the actual product
+\[
+ |G_u(U_N)|\geq e^{-b_{N,R_c}},\quad
+ b_{N,R_c}=3d_*S_c^{t_*}\log H_*+(2Nq_*S_c)^{18S_c^{t_*}}+d_*(J\log K_*+F\log2).
+\]
+The final term already more than covers converting normed-polynomial bound to actual product. The uniform margin $\mathcal B_{N,R_c}-b_{N,R_c}\geq\tfrac12(2Nq_*S_*)^{18S_*^{t_*}}$ follows as before, now for every $R_c\geq1$. On the affine line $G_u(t)$ has degree at most $J_c$ and is nonzero at $t=1$. There are at most $K_c=(2R_c+1)^N$ allowed charges. Exclude each root of each test at complex distance $<\rho_c=T_N/(2^{R_c+4}K_cJ_c)$; total length for cap $R_c$ at most $T_N/2^{R_c+3}$, summed over all $R_c\geq1$ at most $T_N/8$. Thus a positive-measure subset survives both kinds of exclusions. On it the same factorization argument controls the product by $e^{-b_{N,R_c}-J_c\log(2/\rho_c)}$. Every other factor in $G_u(t)$ has modulus at most two by unitarity, so the desired individual factor obeys
+\[
+ |1-\lambda(t)^v|\geq\exp[-b_{N,R_c}-J_c\log(2/\rho_c)-N^{R_c}\log2].
+\]
+The new loss is bounded uniformly by $CJN^2(R_c+1)\leq C'J^4$ using $N,R_c\leq J$, while the unused margin dominates $J^4$ uniformly since $S_*\geq J$. This proves every unchanged TRACE1764 native-only numerical floor simultaneously. The same native-only geometric-series discrepancy and late-clock moment estimates are therefore compatible with the vanishing canonical energy, with no cross-alternative claim.
+
+Any further countably many qualitative secular Laurent-polynomial tests nonzero at the actual spectrum can be imposed on the still positive-measure parameter set: clear determinant powers (constant nonzero along the line), express symmetric polynomials in secular coefficients, and use that their restriction is polynomial in $t$ and nonzero at one. Only countably many finite root sets are excluded. For finitely many levels jointly, independent normalized restricted Lebesgue probabilities on the allowed sets and the nonvanishing of the polynomial at all $t_i=1$ give zero measure of its zero set; countably many tests are simultaneously avoidable. No arbitrary native algebraic equalities or quantitative bounds beyond the registered classes are asserted.
+
+The actual critical-pressure saturation argument is valid in every full $N$-clock window, but exact noncommensurability and these same extremely small *effective* arithmetic floors, even together with the actual logarithmic prefix, determinant and quasi-uniform gaps, cannot shrink that inference to the canonical half-width band. A new physical quantitative ingredient is required. The nonnative comparison is not an allowed physical W6 phase replacement and does not establish a native negative result or $J_{2,N}\to-4/3$.
+
+\noindent\textbf{BGS-TRACE-2297.} \BgsSource{mathematics/fixed-map/native_critical_log_insertion_adjacent_clock_coherent_sector.md}{Proof source.}\par
+\subsection{A coherent native adjacent-clock insertion sector at the critical logarithmic scale}
+
+Keep the original literal zero-character native map \(F=C_\tau L\), \(\tau=10^{-80}\), \(N=41^n\), full actual W6 primitive monodromies \(T_{\gamma,N}\), and unchanged canonical tent \(w\). Fix one actual hyperbolic fixed point \(p\) of \(F\), with positive unstable multiplier \(\lambda_p>5\), and let \(\omega_{N,p}\) be the unit phase of its exact W6 ground eigenvalue. No phase is reassigned. All phase comparisons below use the original fixed prequantum calibration.
+
+There is a fixed integer \(b>0\), independent of \(N\), such that for
+\[
+  r=r_N=\left\lceil{\log N\over\log\lambda_p}\right\rceil+b
+\]
+the following selected true cross-clock sector exists. At each integer \(m\) with \(m,m+1\in I_N=[5N/4,7N/4]\cap\mathbb Z\), take \(d=m-r\) and a specified family of actual good rooted primitive period-\(d\) points \(x\) in a fixed small aperture at \(p\). Construct the exact primitive period-\(m\) shadow \(\gamma_r(x)\) of one copy of this source followed by \(r\) fixed-point dates, and the period-\(m+1\) shadow \(\gamma_{r+1}(x)\) with one more fixed-point date. For each of these two maps from the eligible rooted sources to geometric targets, the map is injective. In particular every ordered cross-clock geometric pair in this family is counted once. Write \(\beta_\gamma=\operatorname{Tr}T_{\gamma,N}\) and put
+\[
+ \mathcal K_N={1\over N^2}
+   \sum_{\substack{m,m+1\in I_N}} w(m/N)\,m(m+1)
+      \sum_{x\ {\rm eligible\ at}\ d}
+          \beta_{\gamma_{r+1}(x)}\,\overline{\beta_{\gamma_r(x)}} .
+ \tag{1}
+\]
+The factors \(m(m+1)\) include all root choices on the two actual geometric primitives.
+
+\textbf{Theorem.} There are constants \(0<c<C<\infty\), independent of \(N\), such that eventually
+\[
+ c\ \le\ \operatorname{Re}\{\overline{\omega_{N,p}}\mathcal K_N\}
+          \ \le\ |\mathcal K_N|\ \le\ C .
+ \tag{2}
+\]
+More precisely the positive lower and upper scales are constant multiples of \(N\lambda_p^{-r}\), which stays in the fixed interval \([\lambda_p^{-b-1},\lambda_p^{-b}]\). This is an order-one coherent signed subtotal of the actual adjacent-clock trace product, not a modulus-only count of possible histories. It is not a bound for the whole adjacent-clock product, because all omitted pairs can cancel this sector. It is also not a same-clock pair plateau or evaluation of \(V_N\).
+
+\subsubsection{1. Eligible sources at the critical duration}
+
+Use the physical axis-normalized product chart \(\Psi_p(u,s)\) and area density \(q_p(u,s)>0\) of TRACE599/772 and \texttt{native\_odd\_primitive\_one\_step\_repeat\_insertion\_sector.md}. On this chart the true map sends \((u,s)\) to \((\lambda_p u,\lambda_p^{-1}s)\) wherever both points stay in the chart. Fix a sufficiently small positive \(\delta_0\) and a fixed small cone width \(\zeta>0\), and set
+\[
+ B=\{\delta_0/\lambda_p<|u|\le\delta_0,\ |s|\le\zeta |u|\}.
+\]
+It has positive physical area, its piecewise smooth chart boundary has area zero, and it is a last-unstable aperture: if successive chart iterates stay in the chart, every positive iterate of a point in \(B\) has unstable label strictly larger in magnitude than its upper cutoff.
+
+Let \(\rho_d(x)=\Lambda_{d,x}^{-1}\), the actual stability pressure-zero weight. The eligible set \(X_d\) consists of physical rooted fixed points of \(F^d\) in \(B\), with the standard goodness condition of TRACE599/768 (no two distinct cyclic offsets self-track within the fixed small cone tolerance for \(J=\lceil C_J\log N\rceil\) consecutive dates), and with \textbf{no} run of \(r\) consecutive dates in a fixed small product-chart box \(U\) about \(p\). Choose \(U\) after \(\delta_0\) so that it contains all reference-source points within twice the periodic shadowing error from the fixed point, and lies in the product chart well inside the local covariance and expansivity radius. This is possible by reducing \(\delta_0\); the periodic shadowing error is at most \(C_0\delta_0\) with a fixed constant. All subsequent local comparisons use small enough \(\delta_0,U\) that any two full matched source orbits within the resulting tolerance coincide by expansivity.
+
+Uniformly for \(d=m-r\asymp N\), the actual positive stability-weighted periodic law has the aperture mass
+\[
+       \sum_{F^d x=x,\ x\in B}\rho_d(x)=|B|+o(1).
+\]
+This follows from the actual weighted periodic equidistribution theorem and fixed-boundary approximation; its weighted bad-self-track mass is \(O(N^{-20})\) by TRACE599/768, with \(C_J\) sufficiently large, and good sources are primitive.
+
+The weight of a fixed run of \(r\) dates in \(U\) is at most \(C\lambda_p^{-r}+o(N^{-2})\). Indeed, start the run at zero. Exact local covariance forces its starting unstable label to obey \(|u_0|\le C_U\lambda_p^{-r+1}\) and stable label \(|s_0|\le C_U\). This fixed-chart thin rectangle has area \(O(\lambda_p^{-r})\). Majorize its indicator by a positive cutoff of the same area scale, constructed from fixed bumps dilated to width \(C_U\lambda_p^{-r+1}\); its fixed Hölder norm is polynomial in \(N\) since \(r=O(\log N)\). Actual stability-weighted periodic equidistribution for this single test gives the stated error, uniformly in \(d\asymp N\). By invariance of the periodic weighted law and a union bound, the total removed weight from the \(d\) possible run starts is \(O(d\lambda_p^{-r})+o(1)\). Now choose \(b\) sufficiently large that this bound is eventually less than \(|B|/4\). We obtain
+\[
+             c_B\le\sum_{x\in X_d}\rho_d(x)\le C_B
+ \tag{3}
+\]
+uniformly on the entire band. The choice of \(b\) can be enlarged a fixed amount later, with these bounds still valid.
+
+\subsubsection{2. True primitive shadows and geometric injectivity}
+
+For \(x\in X_d\), take the cyclic reference consisting of the \(d\) consecutive dates \(x,Fx,\ldots,F^{d-1}x\), then \(r\) copies of the actual fixed point \(p\). There are exactly two small defects, \(x\to p\) and \(p\to x\); periodic shadowing produces a unique actual period-\(d+r\) orbit within \(C_0\delta_0\), with the usual two-ended exponential tracking decay away from the seam dates. This is the same fixed-map cyclic inverse and cone estimate used in TRACE594/599 and the one-step insertion theorem. For \(r+1\) the construction is identical. Both targets are primitive: any proper target period \(e\le(d+r+1)/2\) would make its first \(d-e\) dates self-track at shift \(e<d\), hence the source itself tracks two distinct cyclic offsets for \(d-e\gg J\), prohibited by goodness. This argument does not require the target period to be odd.
+
+For a fixed inserted duration \(l=r\) or \(r+1\), suppose the same geometric target is represented by two roots with sources \(x,x'\), differing by a cyclic start shift \(v\). The two prescribed \(l\)-date fixed-point intervals must overlap. Otherwise the second sits completely in the first source track, which puts \(l\ge r\) consecutive source dates in \(U\), contrary to eligibility. Since \(l\ll d\), overlap yields a representative \(|v|<l\). Swap the two representations if necessary and consider \(0<v<l\).
+
+At the \(d-v\) overlapping source dates, the two full source forecasts \(F^v x,x'\) track one another within twice the fixed shadowing error. The remaining \(v\) source dates of the second representation lie in the first fixed-point interval, whereas the corresponding wrapped first-source forecasts lie in the second fixed-point interval. Thus both forecasts there lie in \(U\), within the expansivity tolerance of one another. The forecasts match for a full period \(d\), so expansivity gives \(x'=F^v x\). Moreover the first \(v\) dates of \(x\) are in \(U\) (the second fixed-point interval covers them) and the endpoint \(F^v x=x'\) lies in \(B\). Exact chart covariance gives \(|u(x')|=\lambda_p^v|u(x)|>\delta_0\), impossible because both endpoints lie in the last-unstable aperture. Therefore \(v=0\) and \(x'=x\). This establishes geometric injection separately at durations \(r,r+1\), not merely at a fixed root. In particular the ordered pair in (1) is unique for each eligible source; the conventional \(m,m+1\) root multiplicities are justified.
+
+\subsubsection{3. Physical action difference at adjacent insertion lengths}
+
+We spell out the critical action estimate. Use the actual fixed prequantum lift calibrated in TRACE765/768, with action in turns \(A_x\) for the primitive source and \(A_p\) at the fixed point. The true local isolated \(l\)-step splice into the source at \(x=\Psi_p(u,s)\) begins at \(y_l=\Psi_p(u/\lambda_p^l,s)\) and ends at \(F^l y_l=\Psi_p(u,s/\lambda_p^l)\). These are respectively on the local unstable and stable leaves of \(x\). Along the inserted fixed-point segment the exact local covariance keeps the full splice inside the chart: its unstable coordinate grows toward \(u\) and its stable coordinate shrinks from \(s\). The past and future source tracking errors decay geometrically.
+
+The two-seam ribbon calculation of TRACE1137/1141 gives in this one-copy case
+\[
+ A_{\gamma_l(x)}=A_x+l A_p+\Delta_l(x)+O((d+l)e^{-c_0d})\pmod1,
+ \qquad
+ \Delta_l(x)=\pm\int_{u/\lambda_p^l}^{u}\int_0^s q_p(v,t)\,dt\,dv .
+ \tag{4}
+\]
+Here is why that calculation applies with one copy and growing \(l=O(\log N)\), rather than assuming a second tour of the source. The direct seam connector pair \(x\leftrightarrow p\) is inverse, so the cyclic reference holonomy is the single source holonomy times the \(l\)-fold fixed-point holonomy. Compare the finite shadow to the two-sided isolated splice on the inserted segment and both adjacent source collars of length \(\lfloor d/2\rfloor\) (the two collars share at most one source endpoint). Apply the two-ended cone estimate on the interior segment consisting of the insertion and adjacent collars of length \(\lfloor d/3\rfloor\), thereby obtaining \(O(e^{-c_0d})\) uniform difference, using the \(d/6-O(1)\) buffers. Outside those interior collars, both individual tracking errors against the uninterrupted source are already exponentially small, and all remaining tracking tails contribute \(O((d+l)e^{-c_0d})\) to the ribbon area. Choose unstable leaf connectors along the past source tail and stable leaf connectors along the future source tail; the original lift preserves the connection, so changing connectors telescopes and the vanishing tails remove endpoint terms. Through the inserted segment use \(p\to y_l\) along the unstable axis followed by the vertical segment, and transport this connector by the true \(F\) at every inserted date. Inner ribbons vanish. The two remaining seam ribbons form the product-chart rectangle with horizontal limits \(u/\lambda_p^l,u\) and vertical limits \(0,s\), giving precisely (4). This is the same actual rectangle as in the variable-loop theorem, with the fixed point iterated \(l\) times instead of a primitive loop of duration \(l\). The comparison of finite and isolated shadows uses only the single long source collar on each side, available in the one-copy cyclic reference because \(l\ll d\). All winding and calibration phases of the true source and fixed-point segments are retained by the connection argument.
+
+Subtract (4) at \(l=r+1,r\). The source action cancels exactly, and
+\[
+ |\Delta_{r+1}(x)-\Delta_r(x)|
+      \le C_{B,p}\lambda_p^{-r},
+ \tag{5}
+\]
+by integrating the bounded density over the narrow difference strip. This is the physical reason for the critical length scale; a bound on the unrelated action values at each target would not suffice.
+
+Use now the full original W6 monodromy. TRACE1221 equations (2)--(3) give \(\beta_{\gamma}=\alpha_{\gamma,N}(1+O(.175)^{m_\gamma})\), with \(\alpha\) the actual W6 ground scalar, and \(|\alpha_{\gamma,N}|=\Lambda_\gamma^{-1/2}\exp(O(m_\gamma/N^2))\). The exact common per-step scalar and winding phase convention is that of TRACE1221 §4. The smooth real angular representative \(I_h\) of the quantum ground correction, \(h=(2\pi N)^{-1}\), has fixed positive Hölder norm \(O(h)\), by \texttt{native\_true\_w6\_all\_polynomial\_intensity\_measurements.md} §1 (crediting TRACE629). Its periodic sum for each shadow differs from the sum on the cyclic reference by \(O(h)\), since the tracking errors have two geometric tails on both the source and inserted segment, summable after a fixed positive Hölder power. The periodic reference difference at adjacent durations is exactly \(I_h(p)\). Thus \(\omega_{N,p}\), the actual fixed-point ground phase, removes precisely the common per-step and fixed-point action/quantum phase in the ratio of target ground scalars. The residual unit phase of \(\overline{\omega_{N,p}}\beta_{\gamma_{r+1}}\overline{\beta_{\gamma_r}}\) has argument, modulo \(2\pi\), bounded by
+\[
+ C N\lambda_p^{-r}+O(h)+O(N(d+r)e^{-c_0d}),
+ \tag{6}
+\]
+with exponentially small relative transverse errors in the full primitive traces. Increase \(b\) further to make the fixed first bound at most \(1/10\). The latter two tend to zero uniformly in the chosen band.
+
+For the magnitude, the true unstable logarithm \(\phi\) is Hölder, and the same summable tracking tails give
+\[
+ \log\Lambda_{\gamma_l}=\log\Lambda_x+l\log\lambda_p+O(1)
+\]
+uniformly for both lengths. The original ground modulus bound then yields
+\[
+ |\beta_{\gamma_{r+1}}\beta_{\gamma_r}|
+      \asymp \rho_d(x)\lambda_p^{-r-1/2},
+ \qquad
+ \operatorname{Re}(\overline{\omega_{N,p}}\,
+       \beta_{\gamma_{r+1}}\overline{\beta_{\gamma_r}})
+      \ge c\,\rho_d(x)\lambda_p^{-r-1/2}.
+ \tag{7}
+\]
+No equality of exact and corrected phases is assumed; the bound uses the literal W6 angular representative. Notice that one-copy insertion is essential to obtain the pressure-zero weight \(\rho_d\) for the \textbf{paired} product, rather than the square of that weight.
+
+Sum (7) over the actual eligible source roots using (3). For \(m,m+1\in I_N\) the ratio \(m(m+1)/N^2\) is bounded above and below by positive constants, and the nonnegative tent has discrete sum comparable to \(N\) even after omitting the end clock. Consequently (1) lies between the asserted positive lower and absolute upper constants times \(N\lambda_p^{-r}\); by the definition of \(r\), this proves (2).
+
+\subsubsection{Boundary and relation to prior work}
+
+The previous insertion shore theorem treats two tours of a long primitive source and an independent true short loop, giving same-clock signed deletion. This theorem uses one source tour, repeated dates of one true fixed point, and the *difference of adjacent insertion actions*. The phase residual is at the critical physical scale because the actual local area strip decreases as \(\lambda_p^{-r}\), and the source weights for the cross product have pressure zero. The new evaluated object is a selected cross-clock signed subtotal of order one with a specified phase, including geometric injection and no extra random parameter. Neither the full adjacent-clock trace correlation nor the same-clock signed complement is evaluated; a cancellation of this positive rotated subtotal against the remaining cross-clock pairs is not excluded.
+
+
+\endgroup

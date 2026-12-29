@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2229 registered claims; latest TRACE: BGS-TRACE-2292.**
-Proved at stated scope: 2158; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2234 registered claims; latest TRACE: BGS-TRACE-2297.**
+Proved at stated scope: 2163; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2297](mathematics/fixed-map/registration_trace_2297.md) | Actual critical logarithmic one-copy fixed-point insertion gives a coherent adjacent-clock sector | proved |
+| [BGS-TRACE-2296](mathematics/fixed-map/registration_trace_2296.md) | Effective native arithmetic floors remain compatible with exponentially small nonnative canonical bands | proved |
+| [BGS-TRACE-2295](mathematics/fixed-map/registration_trace_2295.md) | Complete angular carrier recurrence of the actual adjoint under critical small unit void | proved |
+| [BGS-TRACE-2294](mathematics/fixed-map/registration_trace_2294.md) | Actual signed full cardinality Poisson profile and explicit negative adjacent count-channel contribution | proved |
+| [BGS-TRACE-2293](mathematics/fixed-map/registration_trace_2293.md) | Uniform actual critical half-density pressure saturation in every N-clock window | proved |
 | [BGS-TRACE-2292](mathematics/fixed-map/registration_trace_2292.md) | Sparse physical Hölder scalar cocycle retuning rigidity for exact all-lap W6 traces | proved |
 | [BGS-TRACE-2291](mathematics/fixed-map/registration_trace_2291.md) | Sharp square-root charged-cardinality threshold for unweighted void jets and exact geometric moment ambiguity | proved |
 | [BGS-TRACE-2290](mathematics/fixed-map/registration_trace_2290.md) | Quantitative multicarrier Bragg convolution and phase coherence at critical unit void | proved |
@@ -139,11 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2284](mathematics/fixed-map/registration_trace_2284.md) | Integer-carrier Bragg prediction and critical complex alias reconstruction from the physical unit void | proved |
 | [BGS-TRACE-2283](mathematics/fixed-map/registration_trace_2283.md) | Global parity BV and whole-spectrum sharp rank-sparse instability at exact native prefix | proved |
 | [BGS-TRACE-2282](mathematics/fixed-map/registration_trace_2282.md) | True fixed-coupling spectral transport path length and positive unfolded endpoint barrier | proved |
-| [BGS-TRACE-2281](mathematics/fixed-map/registration_trace_2281.md) | Actual rational-window count lattice and quantitative unit-void separation for the fixed unmarked pin | proved |
-| [BGS-TRACE-2280](mathematics/fixed-map/registration_trace_2280.md) | Exact parity–Abel rank-tail uniform-integrability criterion and full signed recovery of unbounded count-square tails | proved |
-| [BGS-TRACE-2279](mathematics/fixed-map/registration_trace_2279.md) | Quadratic charged-primitive curvature isolates the actual full signed post-Heisenberg complement at moderate radial scale | proved |
-| [BGS-TRACE-2278](mathematics/fixed-map/registration_trace_2278.md) | Sharp all odd prime-tower uncensored canonical harmonic transport in growing weak coupling and fixed mesoscopic gauge refinement | proved |
-| [BGS-TRACE-2277](mathematics/fixed-map/registration_trace_2277.md) | Actual complete canonical prime-band separation with finite density estimates and certified 51-digit witnesses | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
