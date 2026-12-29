@@ -1,0 +1,44 @@
+\subsection{The compulsory innovation in every finite half-period predictor of weak Sine statistics}
+Take arbitrary circular spectra with multiplicities and one uniform common origin. Assume the unfolded point processes converge weakly to unit-intensity Sine$_2$, without uniform integrability of squared local counts or an unmarked pair-measure limit. Put $l=\lfloor N/2\rfloor$, $v_s=N^{-1/2}(e^{2\pi is\theta_b})_b$, $F=\sum_{s<l,\ s\ge0}v_sv_s^*$, $B=F-(l/N)I$ and $S=\operatorname{Ad}\mathrm{diag}(e^{2\pi il\theta_b})$. The circle measure $\mu_N$ puts mass $|B_{bc}|^2/N$ at $e^{2\pi il(\theta_b-\theta_c)}$ for every $b\ne c$, so that its squared polynomial norms are $N^{-1}\|P(S)B\|_{\mathrm{HS}}^2$. No weak law or residual value is asserted for the actual nonlinear quantum map.
+
+\paragraph{Necessary measure and exact predictive hierarchy.}
+For every continuous $F_0\ge0$ on the circle, even for uniformly convergent nonnegative filters $F_{0,N}\to F_0$,
+\[
+ \liminf_N\int F_{0,N}\,d\mu_N\ \ge\int F_0(e^{it})f(t)\frac{dt}{2\pi},
+ \qquad f(t)=\frac{(1-\cos t)(4+\cos t)}{12}.
+\]
+If the actual complete pair measures converge vaguely to the Sine pair measure, $\mu_N$ converges weakly to this full density. Under that stronger hypothesis the reference covariances also follow from half-time increments in the preceding cubic-covariance functional theorem after removing its common slope. Here domination and the following data-adaptive tests require weak Sine alone.
+
+For fixed $p\ge0$ put $I_{p,N}=\inf_{a_j}N^{-1}\|S^pB-\sum_{j=0}^{p-1}a_jS^jB\|_{\mathrm{HS}}^2$ with complex coefficients, an empty sum for $p=0$. Let $r=4-\sqrt{15}$, $s=-1/r$, $\gamma=(4+\sqrt{15})/48$, $n=p+2$, $A_n=\sum_{j=1}^n s^j$ and $B_n=\sum_{j=1}^n s^{2j}$. Then
+\[
+ \liminf_N I_{p,N}\ge i_p=\gamma\left[1+\frac{n+B_n-2A_n}{nB_n-A_n^2}\right]>\gamma,
+ \qquad\lim_{p\to\infty}i_p=\gamma .
+\]
+These are the exact minima for the Sine pair law. For \emph{any one fixed} $p$, under the weak Sine premise, $I_{p,N}\to i_p$ is equivalent to full uncensored pair convergence and to uniform integrability of bounded-window squared counts. In particular it implies the actual canonical $V_N\to8/3$, not convergence of higher factorial moments. The order of limits cannot be reversed: every fixed finite-dimensional $S$ admits a monic annihilating polynomial. For the two-sided real residual of $S+S^{-1}-c$, the lower value at fixed $c$ is $L(c)=(13+12c+7c^2)/24$. Minimizing over all real $c$, even data-dependent, gives a lower limit $55/168$. At the physical self-consistent coefficient $c_N=4D_N-2$ the stronger bound is
+\[
+ \liminf_N E_N=\liminf_N N^{-1}\|(S+S^{-1}-c_N I)B\|_{\mathrm{HS}}^2\ge73/216.
+\]
+There is equality under full pair convergence. Attaining $73/216$ on any subsequence under weak Sine forces $D_N\to1/3$ and complete pair convergence there.
+
+\paragraph{Positive spatial test and its exact symbol.}
+Use representatives $x=N(\theta_b-\theta_c+v)\in[-N/2,N/2)$. The exact weight is
+\[
+ K_N(x)=\left|N^{-1}\sum_{s=0}^{l-1}e^{2\pi i s x/N}\right|^2
+ \longrightarrow |K(x)|^2,\qquad K(x)=\int_0^{1/2}e^{2\pi iux}\,du,
+\]
+uniformly on compact sets, and $e^{2\pi ilx/N}\to e^{i\pi x}$ there. For compact nonnegative $b$, weak convergence gives $\liminf\int b\,d\sigma_N^!\ge\int b(x)[1-\mathrm{sinc}^2(\pi x)]\,dx$, where $\sigma_N^!=\sigma_N-\delta_0$ and $\mathrm{sinc}(u)=\sin(u)/u$. Use the nonnegative continuous ordered-distinct-pair functional with integrand $\rho(y)b(x-y)$, with $\rho$ compact and of unit integral; truncate its value before using weak convergence, then use monotone convergence and stationarity. On each compact set the varying actual nonnegative product weights dominate the positive part of the limiting kernel minus any fixed $\epsilon$. Cut off first, then let $\epsilon\downarrow0$ and the cutoff grow. This dominates the pushforward of $|K(x)|^2[1-\mathrm{sinc}^2(\pi x)]\,dx$ under $e^{i\pi x}$, without multiplying a uniform weight error by an unbounded local mass.
+
+Writing $T_b(y)=(b-|y|)_+$, the $j$th circle Fourier coefficient is $T_{1/2}(j/2)-(T_{1/2}*T_1)(j/2)$. Integration of the two triangular kernels gives $7/24,-1/8,-1/48$ for $|j|=0,1,2$ and zero otherwise. This is precisely $f$. Under complete pair convergence every unit-bin mass of $\sigma_N$ is bounded uniformly in its center: $(T_1*\sigma_N)(y)\le(T_1*\sigma_N)(0)$ by stationarity and Cauchy--Schwarz for the counts of shifted unit windows. The right-hand side is bounded by the local convergence. The Dirichlet bound $K_N(x)\le C/(1+|x|^2)$ on the chosen representatives now controls all tails and gives full convergence.
+
+\paragraph{Reference optimum and moving polynomials.}
+For fixed $p$ compactness of the coefficient unit sphere and the varying-filter lower bound imply an eventual positive lower spectral bound on the Gram forms: every limiting nonzero polynomial has positive squared norm under $f$. Thus whenever the minimized actual energies stay bounded the minimizing monic coefficient vectors stay bounded. Finite-dimensional least squares attains its minimum even in a singular finite Gram matrix. Taking convergent subsequences proves the lower bound by the exact reference optimum; if the full pair law holds its fixed minimizing polynomial supplies the upper bound.
+
+For $|z|=1$, $f=\gamma|(1-z)(1+rz)|^2$. Reverse-conjugate a monic degree-$p$ polynomial to $Q$ with $Q(0)=1$, degree at most $p$, preserving its boundary modulus. For $G=(1-z)(1+rz)Q$ the conditions are exactly $G(0)=1$, $G(1)=G(s)=0$, $\deg G\le n$. Parseval leaves a least-norm problem in the coefficients of degrees $1,\ldots,n$ with two right sides $(-1,-1)$. Their Gram matrix has diagonal $n,B_n$ and off-diagonal $A_n$; it is positive definite since $n\ge2$ and the two rows are independent. Inversion gives the asserted $i_p$. Geometric sums give $A_n/B_n,1/B_n\to0$ and bounded $A_n^2/B_n$, so $i_p\to\gamma$. The unique minimizing monic polynomial $P_p$ has all zeros strictly inside the disk: for $P_p=(z-\lambda)H$, orthogonality to $H$ makes $\lambda$ the normalized average of $z$ under $|H|^2f$, strictly inside by full circle support. Hence $P_p(1)\ne0$, also true for $p=0$.
+
+\paragraph{One adaptive saturation is enough.}
+If $I_{p,N}\to i_p$, compactness and uniqueness force the actual minimizers to converge coefficientwise to $P_p$. On the finite-period representatives consider the positive factorial pair measures weighted by $K_N(x)|P_N(e^{2\pi ilx/N})|^2$. Their total masses are $I_{p,N}$. The compact-test lower bound dominates their limit inferior by the measure with density $|K(x)|^2|P_p(e^{i\pi x})|^2[1-\mathrm{sinc}^2(\pi x)]$, whose total mass is already $i_p$. Complementary compact cutoffs therefore give vague convergence to precisely this measure, with no escaping mass. The multiplier is positive on a neighborhood of zero and the finite multipliers converge uniformly there. Consequently $\sigma_N^!$ converges there unweighted and its mass on $[-u,u]$ tends to $O(u^3)$ for all small fixed $u>0$.
+
+Partition a window of length $L$ into $M=O_L(1/u)$ cells of length at most $u$, with occupancies $n_j$ and total $Q$. On $Q>2M$, $Q^2\le2M\sum_j n_j(n_j-1)$. By stationarity the expected sum is at most $L\sigma_N^!([-u,u])$, whence $\limsup_N\mathbb E[Q^2;Q>2M]=O_L(u^2)$. Send $u$ to zero. Uniform integrability and the weak premise now give every compact pair test. Conversely under the weak premise full pair convergence gives UI: interval counts converge in law (no fixed endpoint atoms) and their second moments converge by the triangular overlap test. UI directly implies full pair convergence by local domination. The uniform bin bound above and the known summable Fourier kernel give the canonical band limit. The earlier weak-law pair-acceptance theorem supplies its general one-exact-positive-test mechanism; here the optimizer varies with the data, has an explicit exact benchmark, and does not erase the cluster at zero.
+
+\paragraph{Explicit recurrence barriers.}
+The first three Fourier coefficients give $\int|z+z^{-1}-c|^2f\,dt/(2\pi)=L(c)$, minimized at $-6/7$; minimizers of the actual real test can be chosen in $[-2,2]$. For the full $N$-frame the exact off-diagonal Dirichlet cost is $D_N$. The same positivity argument gives $\liminf D_N\ge\int \mathrm{sinc}^2(\pi x)[1-\mathrm{sinc}^2(\pi x)]\,dx=1/3$, using Parseval on $T_1$; the controlled tails give equality under full pair convergence. If $D_N\to\infty$, the self-consistent residual diverges since $\|S+S^{-1}\|\le2$ and $\|B\|_{\mathrm{HS}}^2/N\ge(l/N)(1-l/N)$. On finite cluster points $c\ge-2/3$, $L(c)$ is strictly increasing, yielding $73/216$. Equality forces $D_N\to1/3$ along that subsequence. Saturation of the full-frame cost controls local factorial pairs near zero by the same nonvanishing-weight argument and so upgrades to full pair convergence there.
