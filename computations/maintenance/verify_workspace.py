@@ -629,6 +629,17 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'verify_native_small_port_capacity',
     'verify_partial_memory_spectrum',
     'verify_polynomial_demodulated_diagonal_transport',
+    # Prior independently reviewed stage11 finite verifiers.
+    'verify_clean_sparse_filtered_quantum_echo',
+    'verify_exact_near_full_time_register',
+    'verify_joint_private_primitive_sign',
+    'verify_native_discrete_poisson_and_symmetric_square',
+    'verify_native_fixed41_w6_pulse_cost',
+    'verify_native_no_weyl_mark_deletion',
+    'verify_native_revival_scalar_rigidity',
+    'verify_native_small_phase_all_order_bootstrap',
+    'verify_optimal_fixed_port_surgery',
+    'verify_w6_bessel_birthday',
 })
 
 
