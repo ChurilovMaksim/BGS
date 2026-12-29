@@ -253,6 +253,39 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_native_full_language_uncorrected_synchronized_pair_deletion',
+    'verify_native_synchronized_collective_word_collision',
+    'verify_native_exact_graded_trace_simplified_corrected_weights',
+
+    'verify_native_moving_itinerary_half_expansion_rate_via_weighted_defects',
+    'verify_native_full_entropy_repeated_marker_itinerary_signed_deletion',
+    'verify_native_shared_marker_itinerary_distinct_orbit_pair_signed_deletion',
+    'verify_native_full_language_physical_synchronized_collision_nuclear_cap',
+    'verify_native_full_language_corrected_branch_synchronized_pair_transfer',
+
+    'verify_native_uniform_moving_aperture_chronological_nuclear_decay',
+    'verify_native_low_entropy_smooth_itinerary_signed_deletion',
+    'verify_native_cyclic_low_entropy_language_union_signed_deletion',
+    'verify_native_cyclic_factorial_language_entropy_signed_deletion',
+
+    'verify_native_corrected_multiplicative_log_run_signed_transfer',
+    'verify_native_original_corrected_w6_smooth_log_run_signed_deletion',
+    'verify_native_all_cyclic_smooth_run_union_signed_deletion',
+
+    'verify_rational_character_casimir_shell',
+    'verify_lower_character_signed_cumulative_rectangle',
+
+    'verify_mark_transfer_polarization_normalization',
+
+    'verify_lower_secular_rational_character_channel',
+
+    'verify_critical_fixed_point_run_poisson_retained_weight',
+
+    # Dirac TRACE2299 independently reviewed standalone finite check.
+    'verify_same_source_insertion_internal_phase_compensation',
+    # Dirac TRACE2293–2296 independently reviewed standalone checks.
+    'verify_half_density_character_pressure_saturation',
+    'verify_effective_arithmetic_floor_compatibility',
     # Dirac TRACE2279–2283 reviewed standalone finite controls.
     'verify_native_parity_abel_rank_tail_ui_criterion',
     # Dirac TRACE2274–2278 reviewed standalone finite controls.

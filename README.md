@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2225 registered claims; latest TRACE: BGS-TRACE-2288.**
-Proved at stated scope: 2154; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2265 registered claims; latest TRACE: BGS-TRACE-2328.**
+Proved at stated scope: 2194; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
-| [BGS-TRACE-2288](mathematics/fixed-map/registration_trace_2288.md) | Actual single-void cardinality-two pair readout and quantitative physical signed pair moment stability | proved |
-| [BGS-TRACE-2287](mathematics/fixed-map/registration_trace_2287.md) | Explicit individual second-clock crossover and certified fixed-coupling transport separation near the 41^51 level | proved |
-| [BGS-TRACE-2286](mathematics/fixed-map/registration_trace_2286.md) | Sharp logarithmic discriminant cost for positive off-integer bands at vanishing physical unit void | proved |
-| [BGS-TRACE-2285](mathematics/fixed-map/registration_trace_2285.md) | Sharp unit-void energy ceiling, microscopic saturation cluster and complete off-integer form-factor profiles | proved |
-| [BGS-TRACE-2284](mathematics/fixed-map/registration_trace_2284.md) | Integer-carrier Bragg prediction and critical complex alias reconstruction from the physical unit void | proved |
-| [BGS-TRACE-2283](mathematics/fixed-map/registration_trace_2283.md) | Global parity BV and whole-spectrum sharp rank-sparse instability at exact native prefix | proved |
-| [BGS-TRACE-2282](mathematics/fixed-map/registration_trace_2282.md) | True fixed-coupling spectral transport path length and positive unfolded endpoint barrier | proved |
-| [BGS-TRACE-2281](mathematics/fixed-map/registration_trace_2281.md) | Actual rational-window count lattice and quantitative unit-void separation for the fixed unmarked pin | proved |
-| [BGS-TRACE-2280](mathematics/fixed-map/registration_trace_2280.md) | Exact parity–Abel rank-tail uniform-integrability criterion and full signed recovery of unbounded count-square tails | proved |
-| [BGS-TRACE-2279](mathematics/fixed-map/registration_trace_2279.md) | Quadratic charged-primitive curvature isolates the actual full signed post-Heisenberg complement at moderate radial scale | proved |
-| [BGS-TRACE-2278](mathematics/fixed-map/registration_trace_2278.md) | Sharp all odd prime-tower uncensored canonical harmonic transport in growing weak coupling and fixed mesoscopic gauge refinement | proved |
-| [BGS-TRACE-2277](mathematics/fixed-map/registration_trace_2277.md) | Actual complete canonical prime-band separation with finite density estimates and certified 51-digit witnesses | proved |
-| [BGS-TRACE-2276](mathematics/fixed-map/registration_trace_2276.md) | Actual effective Archimedean polynomial escape for full Heisenberg pair and exponential-band paraorthogonal comparisons | proved |
-| [BGS-TRACE-2275](mathematics/fixed-map/registration_trace_2275.md) | Physical all-Weyl ordered path microscopic operator stability, shrinking radial corridor and sharp trace-norm Cayley transfer | proved |
-| [BGS-TRACE-2274](mathematics/fixed-map/registration_trace_2274.md) | Regulator-free literal parity curvature determines pair correlations and finite spectrum, with sharp variation obstruction | proved |
-| [BGS-TRACE-2273](mathematics/fixed-map/registration_trace_2273.md) | Finite torus periodic character classification and physical half-Bloch microscopic transport separation | proved |
+| [BGS-TRACE-2328](mathematics/fixed-map/registration_trace_2328.md) | Exact graded transfer trace for simplified explicit corrected weights | proved |
+| [BGS-TRACE-2327](mathematics/fixed-map/registration_trace_2327.md) | Actual unchanged explicit TRACE765 full-language synchronized distinct-geometric pair deletion | proved |
+| [BGS-TRACE-2326](mathematics/fixed-map/registration_trace_2326.md) | Actual full-language synchronized corrected-branch paired orbit transfer at canonical scale | proved |
+| [BGS-TRACE-2325](mathematics/fixed-map/registration_trace_2325.md) | Actual full-language synchronized physical quantum collision nuclear cap without entropy restriction | proved |
+| [BGS-TRACE-2324](mathematics/fixed-map/registration_trace_2324.md) | Actual distinct-geometric paired shared-marker signed deletion at arbitrary comparable clocks | proved |
+| [BGS-TRACE-2323](mathematics/fixed-map/registration_trace_2323.md) | Actual global high-entropy repeated marker itinerary signed deletion | proved |
+| [BGS-TRACE-2322](mathematics/fixed-map/registration_trace_2322.md) | Actual moving itinerary strict half-expansion rate by weighted noncommuting defect convolution | proved |
+| [BGS-TRACE-2321](mathematics/fixed-map/registration_trace_2321.md) | Actual full Abel/log energy and entire Schur partition TV transfer under smooth run deletion | proved |
+| [BGS-TRACE-2320](mathematics/fixed-map/registration_trace_2320.md) | Exact multicolor smooth run automaton Fredholm factorization and whole Planck-disk determinant deletion | proved |
+| [BGS-TRACE-2319](mathematics/fixed-map/registration_trace_2319.md) | Global cyclic categorical low-entropy itinerary union suppression with overlap control | proved |
+| [BGS-TRACE-2318](mathematics/fixed-map/registration_trace_2318.md) | Actual signed anchored low-entropy arbitrary smooth itinerary language deletion | proved |
+| [BGS-TRACE-2317](mathematics/fixed-map/registration_trace_2317.md) | Uniform actual moving-aperture chronological nuclear decay along arbitrary local itinerary words | proved |
+| [BGS-TRACE-2316](mathematics/fixed-map/registration_trace_2316.md) | Actual cyclic soft union of all smooth long-run marks has arbitrary signed suppression | proved |
+| [BGS-TRACE-2315](mathematics/fixed-map/registration_trace_2315.md) | Arbitrary signed suppression of fixed smooth chronological runs with unchanged actual TRACE765 graph weights | proved |
+| [BGS-TRACE-2314](mathematics/fixed-map/registration_trace_2314.md) | Actual corrected multiplicative chronological marked transfer and signed Heisenberg graph suppression | proved |
+| [BGS-TRACE-2313](mathematics/fixed-map/registration_trace_2313.md) | Actual pressure-controlled averaged two-variable complex angular extension of the physical determinant ratio | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

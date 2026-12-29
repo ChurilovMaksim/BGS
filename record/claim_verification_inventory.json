@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "cc7d43c1094199fe9cd0dd14e67a8700310ed25c",
+  "source_blob_sha": "2a5afcba73a51ac54a2cdf485083d623fa8af674",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -89015,6 +89015,1542 @@
         "evidence": 6,
         "verifiers": 2,
         "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2289",
+      "title": "Radial logarithmic unit-void energy cost, complete off-integer profile barrier and exact clipped rank geometry",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For arbitrary circular spectra including multiplicities, each fixed positive Planck radial parameter a has sharp logarithmic lower E_{N,a}/(N V_w log(1/H))≥1/(integral of w) in the stated vanishing-void positive-band regime; bounded normalized logarithmic radial budget forces continuous positive-measure Fourier profiles and excludes the full CUE ramp if H→0. Exact E_{N,a} comparable to N plus clipped rank Bregman sum. Actual static exterior transfer valid; O(N) native upper remains open.",
+      "evidence": [
+        "evidence/research/dirac_2289_2292_20261229/MANIFEST.json",
+        "evidence/research/dirac_2289_2292_20261229/finite_replay.json",
+        "evidence/research/dirac_2289_2292_20261229/README.md",
+        "evidence/research/dirac_2289_2292_20261229/audits/2289/independent_radial_log_budget_and_profile_audit.md",
+        "evidence/research/dirac_2289_2292_20261229/audits/2289/independent_radial_clipped_rank_geometry_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_radial_log_energy_cost_reconstruction.py",
+        "computations/verification/verify_radial_budget_clipped_rank_geometry.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeRadialVoidBudgetFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2290",
+      "title": "Quantitative multicarrier Bragg convolution and phase coherence at critical unit void",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For every circular spectrum including the literal map, the unit-box profile approximates exact complex Fourier carrier offsets with explicit error O((1+|q|)H sqrt K + min(sqrt(|q|NH/K), |q|NH/sqrt K)). In H=o(N^-1/3) (including critical H=O(N^-1/2)) admissible windows force unit mass and convolution/autocorrelation consistency of actual complex carriers, uniformly as stated. This is a necessary physical criterion, not a proof of an actual violation or positive void lower limit.",
+      "evidence": [
+        "evidence/research/dirac_2289_2292_20261229/MANIFEST.json",
+        "evidence/research/dirac_2289_2292_20261229/finite_replay.json",
+        "evidence/research/dirac_2289_2292_20261229/README.md",
+        "evidence/research/dirac_2289_2292_20261229/audits/2290/independent_multicarrier_bragg_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_multicarrier_bragg_convolution.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMulticarrierBraggFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2291",
+      "title": "Sharp square-root charged-cardinality threshold for unweighted void jets and exact geometric moment ambiguity",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Given native deterministic cap M, the true unit void is recoverable to tolerance ε from infinitesimal primitive-cardinality jets through r=ceil(sqrt(M) log(2/ε)/2), with explicit ill-conditioned finite real sampling. Any estimator using only d moments of abstract mean-one laws on 0,...,M has sharp square-root information obstruction. Nonnative simple circular comparisons realize exact count-moment equality, arbitrary determinant and nonvanishing void separation for a growing count of moments, not equality of native short traces. No actual H or V estimate.",
+      "evidence": [
+        "evidence/research/dirac_2289_2292_20261229/MANIFEST.json",
+        "evidence/research/dirac_2289_2292_20261229/finite_replay.json",
+        "evidence/research/dirac_2289_2292_20261229/README.md",
+        "evidence/research/dirac_2289_2292_20261229/audits/2291/independent_square_root_void_jet_audit.md",
+        "evidence/research/dirac_2289_2292_20261229/audits/2291/independent_geometric_exact_void_moments_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_square_root_cardinality_void_jet_threshold.py",
+        "computations/verification/verify_nonnative_geometric_exact_moment_void_obstruction.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSquareRootVoidJetFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2292",
+      "title": "Sparse physical Hölder scalar cocycle retuning rigidity for exact all-lap W6 traces",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "A uniformly subexponential Hölder norm scalar circle cocycle over the same actual F with subexponential weighted changed primitive support at every clock on a proportional band necessarily has exponentially small multipliers on all its band primitives and exponentially small full signed trace change including repeats. At fixed N all-clock sufficiently sparse changes force trivial periodic data. This separates abstract TRACE2265 sparse phase surgery from physical regular action changes; it is not an evaluation of actual signed J₂.",
+      "evidence": [
+        "evidence/research/dirac_2289_2292_20261229/MANIFEST.json",
+        "evidence/research/dirac_2289_2292_20261229/finite_replay.json",
+        "evidence/research/dirac_2289_2292_20261229/README.md",
+        "evidence/research/dirac_2289_2292_20261229/audits/2292/independent_sparse_physical_circle_cocycle_rigidity_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_sparse_physical_circle_cocycle_retuning_rigidity.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6SparsePhysicalCircleCocycleRigidity.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2293",
+      "title": "Uniform actual critical half-density pressure saturation in every N-clock window",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the literal original physical W6 first angular character, every window of N consecutive clocks starting M≥a0 N contains critical pressure exponent P+O_a(loglog N/log N); exact native logarithmic short-trace bound, backward determinant recurrence and true proper-repeat suppression yield the uniform quantitative result. Uniform stronger absolute angular damping is excluded. No guarantee in half-N canonical band, no polynomial prefactor or actual J₂ evaluation.",
+      "evidence": [
+        "evidence/research/dirac_2293_2296_20261229/MANIFEST.json",
+        "evidence/research/dirac_2293_2296_20261229/finite_replay.json",
+        "evidence/research/dirac_2293_2296_20261229/README.md",
+        "evidence/research/dirac_2293_2296_20261229/audits/2293/independent_half_density_character_pressure_saturation_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_half_density_character_pressure_saturation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6HalfDensityCharacterPressureSaturation.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2294",
+      "title": "Actual signed full cardinality Poisson profile and explicit negative adjacent count-channel contribution",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For actual all-lap W6 and sole common origin, ultra-short L=e^-N² at a=L/N yields complete signed even-Poisson coefficient law with exact discrete logarithmic normalization and complex jets; fixed L, a=e^-N² gives full parity-conditioned signed Poisson central profile with uniform coefficient l1 error O(1/log N), integrated O(1/N), individual coefficient O(N^-2), central Gaussian scaling and strict even/odd signs for 0<L<1/2. For one adjacent pair of count-channel cardinalities near rho^2N², recentered wrong-count k=1 at rho=2/3 gives scaled limit −3/4; fixed n=1,L=1/4 gives scaled limsup ≤−3/16. Genuine individual signed sector, not full count probability, parity value or canonical J₂.",
+      "evidence": [
+        "evidence/research/dirac_2293_2296_20261229/MANIFEST.json",
+        "evidence/research/dirac_2293_2296_20261229/finite_replay.json",
+        "evidence/research/dirac_2293_2296_20261229/README.md",
+        "evidence/research/dirac_2293_2296_20261229/audits/2294/independent_ultrashort_signed_even_poisson_audit.md",
+        "evidence/research/dirac_2293_2296_20261229/audits/2294/independent_fixed_window_signed_poisson_central_profile_audit.md",
+        "evidence/research/dirac_2293_2296_20261229/audits/2294/independent_single_adjacent_cardinality_pair_negative_channel_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_ultrashort_signed_even_poisson_cardinality.py",
+        "computations/verification/verify_native_fixed_window_signed_poisson_central_profile.py",
+        "computations/verification/verify_native_single_adjacent_cardinality_pair_negative_channel.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeUltrashortSignedEvenPoissonFinite.lean",
+        "formalization/Bgs/NativeFixedWindowSignedPoissonProfileFinite.lean",
+        "formalization/Bgs/NativeSingleAdjacentCardinalityPairFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 3,
+        "formalization": 3
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2295",
+      "title": "Complete angular carrier recurrence of the actual adjoint under critical small unit void",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For every circular spectrum including actual fixed native operator, at admissible unfolded width R with NH^2 much smaller than R, R much smaller than 1/H, H=o(N^-1/3) forces normalized complete positive low-angle spectral-projector recurrence under Ad U^(qN), with exact rank and an explicit total defect bound. At H=O(N^-1/2) choose R=N^1/4, yielding O(N^-1/4) relative squared defect for fixed q. Provides exact physical Weyl aggregate and positive chronological ratio condition; an actual violation is not established, so no native void lower.",
+      "evidence": [
+        "evidence/research/dirac_2293_2296_20261229/MANIFEST.json",
+        "evidence/research/dirac_2293_2296_20261229/finite_replay.json",
+        "evidence/research/dirac_2293_2296_20261229/README.md",
+        "evidence/research/dirac_2293_2296_20261229/audits/2295/independent_complete_angular_carrier_recurrence_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_complete_angular_carrier_recurrence.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCompleteAngularCarrierFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2296",
+      "title": "Effective native arithmetic floors remain compatible with exponentially small nonnative canonical bands",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Nonnative simple circular comparisons match exact original short prefix and determinant, preserve the same registered growing-degree two-reading effective polynomial floors and every native-only integer-charge floor across caps simultaneously, yet have exponentially small full off-integer canonical energy. Uses tightened degree within original Roy/FM011 budget, root avoidance along tiny affine secular coefficient segment, exact real self-inverse symmetry and unit-circle root stability. No cross-alternative floor, no statement about actual native V or limit.",
+      "evidence": [
+        "evidence/research/dirac_2293_2296_20261229/MANIFEST.json",
+        "evidence/research/dirac_2293_2296_20261229/finite_replay.json",
+        "evidence/research/dirac_2293_2296_20261229/README.md",
+        "evidence/research/dirac_2293_2296_20261229/audits/2296/independent_effective_arithmetic_floor_extremizer_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_effective_arithmetic_floor_compatibility.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/EffectiveArithmeticFloorCompatibility.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2297",
+      "title": "Actual critical logarithmic one-copy fixed-point insertion gives a coherent adjacent-clock sector",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For actual native fixed point p and the unchanged literal map, insert r=ceil(log N/log lambda_p)+fixed b actual fixed-point dates into good true primitive source points and one extra date in the adjacent clock. Geometric injectivity, primitive status, fixed-aperture pressure-zero weight and calibrated W6 rectangle action difference yield a strictly positive order-one rotated selected full adjacent-clock subtotal throughout the proportional canonical band. This is a genuine cross-clock distinct-primitive sector, not a bound for omitted cross-clock pairs or complete same-clock J2.",
+      "evidence": [
+        "evidence/research/dirac_2293_2296_20261229/MANIFEST.json",
+        "evidence/research/dirac_2293_2296_20261229/finite_replay.json",
+        "evidence/research/dirac_2293_2296_20261229/README.md",
+        "evidence/research/dirac_2293_2296_20261229/audits/2297/independent_critical_log_insertion_adjacent_clock_coherent_sector_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_critical_log_insertion_adjacent_clock_coherent_sector.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCriticalLogInsertionAdjacentClockFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2298",
+      "title": "Mandatory arbitrary fixed-polynomial signed compensation from actual multiple fixed-point insertions",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For every fixed integer k≥1, native geometric source families admit k separated critical logarithmic actual fixed-point insertions, an injective intrinsic marker and actual W6 physical phase-bin selection. Complete selected same-clock distinct primitive subtotal is positive of order N^k; by the maintained native pressure bound and actual diagonal/repeat identities its remaining complete distinct complement equals minus that subtotal with relative o(1). This is an actual general fixed-k compensation mechanism, not growing-k, disjointness between k families, or order-one J2.",
+      "evidence": [
+        "evidence/research/dirac_2298_2301_20261229/MANIFEST.json",
+        "evidence/research/dirac_2298_2301_20261229/finite_replay.json",
+        "evidence/research/dirac_2298_2301_20261229/README.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2298/independent_multiple_fixed_point_insertions_polynomial_signed_compensation_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_multiple_fixed_point_insertions_polynomial_signed_compensation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMultipleFixedPointInsertionsCompensationFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2299",
+      "title": "Actual same-source internal cross-bin compensation for every fixed insertion multiplicity",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For every fixed k, exact local relative W6 amplitude/phase factorization and actual nonstationary area means, pressure-zero periodic block averages, and deterministic separation grids imply complete same-source distinct subtotal o(N^k). The positive selected same-bin subtotal from TRACE2298 is cancelled already by cross-bin pairs within the same source family to relative o(1), without using the global V_N bound. Separate k=1 exact periodic two-mark method gives quantitative O(log N+N^(1−2alpha)+1). No control of full cross-source complement or canonical residual. Quantitative growing-grid refinement gives O_k(1+N^(k-2a)) for every fixed a<min(sigma,1/3). Exact bin-resolved signed same-source Gram limit after actual geometric normalization W~N^k is C^2 u_a conj(u_b), with explicit circular-bin coefficients and strictly negative opposite-bin constants. No retained mass limit assumed.",
+      "evidence": [
+        "evidence/research/dirac_2298_2301_20261229/MANIFEST.json",
+        "evidence/research/dirac_2298_2301_20261229/finite_replay.json",
+        "evidence/research/dirac_2298_2301_20261229/README.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2299/independent_multiple_insertions_internal_cross_bin_compensation_audit.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2299/independent_same_source_insertion_internal_phase_compensation_audit.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2299/independent_internal_cross_bin_polynomial_saving_audit.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2299/independent_multiple_insertions_exact_bin_rank_one_gram_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_multiple_insertions_internal_cross_bin_compensation.py",
+        "computations/verification/verify_same_source_insertion_internal_phase_compensation.py",
+        "computations/verification/verify_native_internal_cross_bin_compensation_polynomial_saving.py",
+        "computations/verification/verify_native_multiple_insertions_exact_bin_rank_one_gram.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMultipleInsertionsInternalCrossBinCompensationFinite.lean",
+        "formalization/Bgs/NativeSameSourceInsertionInternalPhaseFinite.lean",
+        "formalization/Bgs/NativeInternalCrossBinCompensationPolynomialSavingFinite.lean",
+        "formalization/Bgs/NativeMultipleInsertionsExactBinGramFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 4,
+        "formalization": 4
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2300",
+      "title": "Protected p/q balanced native insertion directly yields negative polynomial sectors at the same clock",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "The two actual protected fixed points p and q have exact opposite calibrated physical phase for odd N and the same kick value. For each fixed k≥2, one p and k−1 q separated insertions with the extra date moved between them produce disjoint intrinsic target families, pressure-zero weight and true same-bin selected cross-sector of order minus N^k; the two positive same-family selected sectors have order N^k. A direct unrotated negative order-one two-visit pair sector is separately derived. The complete A/B selected same-bin union is positive of order N^k because the literal unequal positive unstable multipliers give a nonzero limiting amplitude imbalance. No sign asserted for all inter-bin/inter-source pairs, growing k, or order-one residual. Four actual protected local marks and a separation/ordering grid give each complete same-source AA, BB, AB+BA species o(N^k) with explicit polynomial saving; their selected bin signs cancel internally without global V_N.",
+      "evidence": [
+        "evidence/research/dirac_2298_2301_20261229/MANIFEST.json",
+        "evidence/research/dirac_2298_2301_20261229/finite_replay.json",
+        "evidence/research/dirac_2298_2301_20261229/README.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2300/independent_two_protected_balanced_insertion_negative_sector_audit.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2300/independent_fixed_k_protected_balanced_insertion_negative_sector_audit.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2300/independent_protected_balanced_insertion_complete_bin_residual_audit.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2300/independent_protected_two_family_internal_cross_bin_cancellation_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_two_protected_fixed_point_balanced_insertion.py",
+        "computations/verification/verify_native_fixed_k_protected_balanced_insertion.py",
+        "computations/verification/verify_native_protected_balanced_insertion_complete_bin_residual.py",
+        "computations/verification/verify_native_protected_two_family_internal_cross_bin_cancellation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTwoProtectedBalancedInsertionFinite.lean",
+        "formalization/Bgs/NativeFixedKProtectedBalancedInsertionFinite.lean",
+        "formalization/Bgs/NativeProtectedBalancedInsertionCompleteBinFinite.lean",
+        "formalization/Bgs/NativeProtectedMixedInternalCancellationFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 4,
+        "formalization": 4
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2301",
+      "title": "Exact operator-uniform Heisenberg dephasing void equivalence and nuclear assignment/Hessian response",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For simple actual unitary spectrum the normalized operator-to-HS and operator-to-nuclear norms of Heisenberg Cesaro dephasing minus exact conditional expectation equal finite maximum-permutation costs. Unit void H controls both and is equivalent to vanishing full unit-ball defect, with nuclear upper O(H log(2e/H)), and quantitative jitter-carrier extensions. Actual fixed first trace yields only polynomial lower floors; true physical coupling derivative and Hessian residual at qN obey the derived identities, and at least one qN,qN+1 has actual generator offdiagonal squared response of order (qN)^-2. No order-one actual fixed carrier defect.",
+      "evidence": [
+        "evidence/research/dirac_2298_2301_20261229/MANIFEST.json",
+        "evidence/research/dirac_2298_2301_20261229/finite_replay.json",
+        "evidence/research/dirac_2298_2301_20261229/README.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2301/independent_operator_uniform_heisenberg_dephasing_void_equivalence_audit.md",
+        "evidence/research/dirac_2298_2301_20261229/audits/2301/independent_nuclear_carrier_dephasing_assignment_hessian_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_operator_uniform_heisenberg_dephasing.py",
+        "computations/verification/verify_native_nuclear_carrier_dephasing_assignment_hessian.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeOperatorUniformHeisenbergDephasingFinite.lean",
+        "formalization/Bgs/NativeNuclearCarrierAssignmentHessianFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2302",
+      "title": "Exact native critical fixed-point run Poisson retention and lattice-sensitive signed Gram normalization",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For a fixed permitted small physical product box and fixed critical insertion duration r, pressure-zero weighted periodic source roots have run-start factorial moments (d c_U lambda^(-r))^h+o(1) at every fixed h, uniformly on the canonical clocks. Bonferroni gives the exact nonstationary Poisson void and retained actual primitive weight, with oscillatory integer rounding retained. Consequently the actual fixed-k bin Gram normalization has an explicit positive integral coefficient at each rounding scale. No full cross-source signed phase estimate.",
+      "evidence": [
+        "evidence/research/dirac_2302_2305_20261229/MANIFEST.json",
+        "evidence/research/dirac_2302_2305_20261229/finite_replay.json",
+        "evidence/research/dirac_2302_2305_20261229/README.md",
+        "evidence/research/dirac_2302_2305_20261229/audits/2302/independent_critical_fixed_point_run_poisson_retained_weight_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_critical_fixed_point_run_poisson_retained_weight.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCriticalFixedPointRunRetainedWeightFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2303",
+      "title": "True chronological quantum aperture norm bound and critical classical mark obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For a fixed smooth physical p-box mark quantized by finite isotropic anti-Wick positive contractions, the true chronological product has trace norm bounded by C(N lambda^(-ell)+1+exp(C ell)) at logarithmic ell, and inherits a polynomial trace-norm and singular-count saving at actual critical duration by contraction. The collapsed critical isotropic anti-Wick strip has small operator norm but is not a sharp Weyl projector. No exact marked W6 transfer or critical O(1) trace-norm theorem. ",
+      "evidence": [
+        "evidence/research/dirac_2302_2305_20261229/MANIFEST.json",
+        "evidence/research/dirac_2302_2305_20261229/finite_replay.json",
+        "evidence/research/dirac_2302_2305_20261229/README.md",
+        "evidence/research/dirac_2302_2305_20261229/audits/2303/independent_chronological_quantum_aperture_trace_norm_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_chronological_quantum_aperture_trace_norm_and_critical_strip_obstruction.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeQuantumApertureTraceNormFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2304",
+      "title": "Exact nonnative determinant completion obstruction preserving protected physical insertion families",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "With any fixed finite list of protected selected insertion families frozen at all canonical clocks, their exact original monodromies and all internal signed sectors are preserved by nonnative continuous primitive rephasing outside those families. Half-density Gibbs rare-run upper and sampled lower estimates give a large unfrozen reserve; exact recursive phase completion then realizes distinct unitary determinant trace targets and retains the numerical marked repetition bounds at the stated scope. This is a comparator information obstruction, not a phase change of the literal physical map or a BGS disproof.",
+      "evidence": [
+        "evidence/research/dirac_2302_2305_20261229/MANIFEST.json",
+        "evidence/research/dirac_2302_2305_20261229/finite_replay.json",
+        "evidence/research/dirac_2302_2305_20261229/README.md",
+        "evidence/research/dirac_2302_2305_20261229/audits/2304/independent_frozen_protected_insertion_families_exact_completion_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_frozen_protected_insertion_completion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFrozenProtectedInsertionCompletionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2305",
+      "title": "Exact global anti-reciprocal secular polynomial and directional Gram deficit with universal conditioning obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For every finite unitary including the literal native map, exact self-inversive determinant identities remove the artificial angular poles, leave a finite bidegree N-1 anti-reciprocal quotient and collapse the complete CUE form-factor deficit to a single lower diagonal coefficient channel, with all numerator seams cancelling identically. A further exact finite secular-prefix Hardy/Schur Gram factorization yields a distinguished directional Abel criterion with known eigenvalue one. Its exact Cauchy-Toeplitz product determinant rules out simultaneous near-isometry at two fixed radial scales for every unitary sequence; over suitable fixed pairs of radii the universal necessary condition number can be made arbitrarily large. The remaining directional or lower-channel coefficient bound is not proved; no full native BGS law.",
+      "evidence": [
+        "evidence/research/dirac_2302_2305_20261229/MANIFEST.json",
+        "evidence/research/dirac_2302_2305_20261229/finite_replay.json",
+        "evidence/research/dirac_2302_2305_20261229/README.md",
+        "evidence/research/dirac_2302_2305_20261229/audits/2305/independent_global_secular_gram_anti_reflection_deficit_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_global_secular_gram_anti_reflection_deficit.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGlobalSecularGramAntiReflectionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2306",
+      "title": "Native reciprocal Schur radial energy and negligible logarithmic terminal collar",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the actual literal fixed-pin unitary at Planck radius r=exp(-a/(2N)), the unnormalized reciprocal Bernstein-Szego measure gives exact radial logarithmic energy as the depth-weighted reflection entropy and reciprocal Hardy mass as the unweighted entropy. The terminal reflection is universal clock contribution. Actual pressure-prefix and self-inversive coefficients control the next c log N backward depths uniformly on compact positive a intervals: modulus O(N^-3/4), aggregate unnormalized energy O(N^-1/2 log N). At any fixed backward depth i the leading scaled complex coefficient exactly recovers the conjugated actual p_i with uniform O(N^-1) error. Thus normalized radial energy variation is the universal clock baseline plus a genuinely deep Schur budget. No deep budget, positive tightness or canonical limit is proved.",
+      "evidence": [
+        "evidence/research/dirac_2302_2305_20261229/MANIFEST.json",
+        "evidence/research/dirac_2302_2305_20261229/finite_replay.json",
+        "evidence/research/dirac_2302_2305_20261229/README.md",
+        "evidence/research/dirac_2302_2305_20261229/audits/2306/independent_reciprocal_schur_radial_terminal_collar_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_reciprocal_schur_radial_terminal_collar.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeReciprocalSchurRadialCollarFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2307",
+      "title": "Bounded true critical chronological quantum aperture trace norm via analytic mixed-endpoint transport",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the literal native map and a sufficiently small fixed physical aperture, the exact noncommuting isotropic anti-Wick chronology at r=ceil(log N/log lambda_p)+b has bounded Hilbert-Schmidt norm and, more strongly, bounded unnormalized trace norm. Exact comb sampling and actual local WKB, uniform analytic mixed-boundary orbit with separated endpoint phases, a summable two-dimensional Fourier kernel and first-order transport corrections give o(1) trace-norm remainder. No sharp marked periodic-orbit formula or unmarked root amplification bound; no full canonical law. Exact bare transverse projection and flat polarized critical mark trace-class calculation, and marked-root multiplicity normalization, explain why even a hypothetical exact O(1) marked W6 transfer does not bound unmarked shore energy at order one.",
+      "evidence": [
+        "evidence/research/dirac_2307_2309_20261229/MANIFEST.json",
+        "evidence/research/dirac_2307_2309_20261229/finite_replay.json",
+        "evidence/research/dirac_2307_2309_20261229/README.md",
+        "evidence/research/dirac_2307_2309_20261229/audits/2307/independent_critical_chronological_aperture_bounded_hilbert_schmidt_audit.md",
+        "evidence/research/dirac_2307_2309_20261229/audits/2307/independent_critical_chronological_aperture_bounded_trace_norm_audit.md",
+        "evidence/research/dirac_2307_2309_20261229/audits/2307/independent_mark_transfer_polarization_normalization_obstruction_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_critical_chronological_aperture_bounded_hilbert_schmidt.py",
+        "computations/verification/verify_native_critical_chronological_aperture_bounded_trace_norm.py",
+        "computations/verification/verify_mark_transfer_polarization_normalization.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCriticalChronologicalApertureHilbertSchmidtFinite.lean",
+        "formalization/Bgs/NativeCriticalChronologicalApertureTraceNormFinite.lean",
+        "formalization/Bgs/NativeMarkTransferPolarizationNormalizationFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 3,
+        "formalization": 3
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2308",
+      "title": "Exact balanced rational-character representation of the global lower secular channel and sharp Haar L2 scales",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For every finite unitary including the actual native map, each finite lower-channel coefficient c_(p,L) is the alternating sum over r+s=L of distinct balanced rational hook characters in stable length range L<=N-2. A self-contained companion/Vandermonde alternant proof supplies the exact equality, independent of the verified alternate Littlewood-Koike identity. Haar character orthogonality gives exact mean-square coefficient budget asymptotic (119/192)N^3 on the active shell and signed canonical variance asymptotic 2008/(105N), not a probability obstruction from expectation alone. No actual deterministic character cancellation or BGS conclusion. Exact N-dimensional companion two-minor interpolation and telescoping give the same coefficient identity without external specialization; a nonnative replicated clock-cluster has the correct canonical scalar and coarse trace pressure guard but violates the proposed unsigned HS coefficient sufficiency budget, so it is not necessary.",
+      "evidence": [
+        "evidence/research/dirac_2307_2309_20261229/MANIFEST.json",
+        "evidence/research/dirac_2307_2309_20261229/finite_replay.json",
+        "evidence/research/dirac_2307_2309_20261229/README.md",
+        "evidence/research/dirac_2307_2309_20261229/audits/2308/independent_lower_secular_channel_exact_rational_characters_and_cue_hs_scale_audit.md",
+        "evidence/research/dirac_2307_2309_20261229/audits/2308/independent_companion_two_minor_lower_channel_hs_barrier_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_lower_secular_rational_character_channel.py",
+        "computations/verification/verify_native_companion_two_minor_lower_channel_hs_barrier.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeLowerSecularRationalCharacterFinite.lean",
+        "formalization/Bgs/NativeCompanionTwoMinorFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2309",
+      "title": "Exact native Schur Cauchy Blaschke determinantal partition process and Bernoulli pressure-prefix block",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "At any fixed compact positive radial range, exact Schur-Cauchy probability weights for the literal spectrum yield the fixed-rank Blaschke Hardy model-space determinantal process of shifted partition sites. Native pressure-prefix control gives a logarithmic low-site block of asymptotically independent Bernoulli occupation, with every configuration probability relative error uniformly small, and a geometric partition-length deficiency law in total variation. Exact bulk partition-size compound Poisson law and mean identify actual positive Abel energy; no actual mean bound beyond previously established cap or native BGS limit. Actual all-start pressure cap and exact compound Poisson law yield a shared reverse-radius coupling with uniform L2 deviation O(1/log N) for normalized full partition size about its unknown actual deterministic mean, and polynomial exponential concentration at every fixed threshold. No new mean estimate.",
+      "evidence": [
+        "evidence/research/dirac_2307_2309_20261229/MANIFEST.json",
+        "evidence/research/dirac_2307_2309_20261229/finite_replay.json",
+        "evidence/research/dirac_2307_2309_20261229/README.md",
+        "evidence/research/dirac_2307_2309_20261229/audits/2309/independent_schur_cauchy_blaschke_partition_occupation_audit.md",
+        "evidence/research/dirac_2307_2309_20261229/audits/2309/independent_schur_partition_size_uniform_concentration_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_schur_cauchy_blaschke_partition_occupation.py",
+        "computations/verification/verify_native_schur_partition_size_uniform_concentration.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSchurCauchyPartitionOccupationFinite.lean",
+        "formalization/Bgs/NativeSchurPartitionSizeConcentrationFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2310",
+      "title": "Actual long chronological quantum aperture nuclear decay and open-operator escape",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the literal actual smooth fixed-point chronological quantum aperture, uniform analytic mixed endpoint transport with two WKB corrections yields trace norm O(sqrt(N) lambda^(-(ell-1)/2)+poly(ell) q_*^(ell-1)+(1+ell)/N^2) from critical through every fixed logarithmic window, with the actual q_*<(lambda_p)^(-1/3). Double-log and triple-log duration give O(N^-1/2), O(N^-1); splitting exact chronological blocks yields arbitrary inverse-polynomial decay with O_A(log N) marks and a true open-operator spectral radius upper limit. No sharp W6 run-root formula or transfer to full canonical statistic.",
+      "evidence": [
+        "evidence/research/dirac_2310_2313_20261229/MANIFEST.json",
+        "evidence/research/dirac_2310_2313_20261229/finite_replay.json",
+        "evidence/research/dirac_2310_2313_20261229/README.md",
+        "evidence/research/dirac_2310_2313_20261229/audits/2310/independent_long_chronological_quantum_aperture_nuclear_decay_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_long_chronological_quantum_aperture_nuclear_decay.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeLongChronologicalQuantumApertureNuclearDecayFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2311",
+      "title": "Exact actual order-one signed phase-bin Gram of doubled-log native physical insertions",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For every fixed k, at r=ceil(2 log N/log lambda_p)+b the full eligible native primitive source mass tends to one and the exact fixed-k selected signed eight-bin canonical Gram has explicit rank-one limit with rounding factor (N^2 lambda^(-r))^k and rational integral of t^(2k+1)w(t). Selected same-bin positive and opposite bins negative contributions are now order one in the original canonical normalization; complete same-source distinct sum cancels with absolute o(1), exact diagonal O(N^-k). These are actual same-clock sectors, not unrelated source pairs; no full J2 calculation.",
+      "evidence": [
+        "evidence/research/dirac_2310_2313_20261229/MANIFEST.json",
+        "evidence/research/dirac_2310_2313_20261229/finite_replay.json",
+        "evidence/research/dirac_2310_2313_20261229/README.md",
+        "evidence/research/dirac_2310_2313_20261229/audits/2311/independent_double_log_insertion_order_one_bin_gram_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_double_log_insertion_order_one_bin_gram.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeDoubleLogInsertionOrderOneBinGramFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2312",
+      "title": "Exact rational-character Casimir shells and signed cumulative rectangular criterion",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the exact full lower character channel, each balanced mixed hook on shell (p,L) has quadratic Casimir 2p(p+N-1-L) in the unnormalized Hilbert-Schmidt metric; the complete canonical class function is supported in microscopic heat-scale modes of order N^2. The Haar reference Dirichlet energy and variance have explicit limits at stated scaling. Two-dimensional Abel summation gives a sufficient signed rectangular cumulative maximum o(N^2); dyadic Haar orthogonality yields L2 compatibility with CUE, unlike unsigned HS budget. No actual deterministic rectangular estimate or physical heat averaging.",
+      "evidence": [
+        "evidence/research/dirac_2310_2313_20261229/MANIFEST.json",
+        "evidence/research/dirac_2310_2313_20261229/finite_replay.json",
+        "evidence/research/dirac_2310_2313_20261229/README.md",
+        "evidence/research/dirac_2310_2313_20261229/audits/2312/independent_rational_character_casimir_shell_microscopic_heat_scale_audit.md",
+        "evidence/research/dirac_2310_2313_20261229/audits/2312/independent_lower_character_signed_cumulative_rectangle_criterion_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_rational_character_casimir_shell.py",
+        "computations/verification/verify_lower_character_signed_cumulative_rectangle.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeRationalCharacterCasimirShellFinite.lean",
+        "formalization/Bgs/NativeSignedCumulativeRectangleFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2313",
+      "title": "Actual pressure-controlled averaged two-variable complex angular extension of the physical determinant ratio",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Using the true centered determinant ratio and native coarse trace pressure/arc cap, deterministic factor envelopes and exact center integration give bounded two-variable Z in angular strips of width order log(N)^2/N^2 at the radial endpoints and log(N)/N^(3/2) in the radial interior with fixed buffer, plus a tiny complex disk. A nonnative replicated cluster with the same coarse guard and arc cap shows sharp scale order under those inputs; not exact native traces. The extension does not reach Planck scale or bound the required directional derivative; no physical pin averaging or BGS conclusion.",
+      "evidence": [
+        "evidence/research/dirac_2310_2313_20261229/MANIFEST.json",
+        "evidence/research/dirac_2310_2313_20261229/finite_replay.json",
+        "evidence/research/dirac_2310_2313_20261229/README.md",
+        "evidence/research/dirac_2310_2313_20261229/audits/2313/independent_pressure_cap_averaged_angular_ratio_extension_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_pressure_cap_averaged_angular_ratio_extension.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePressureCapAngularRatioFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2314",
+      "title": "Actual corrected multiplicative chronological marked transfer and signed Heisenberg graph suppression",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "With the actual corrected lift, finite label-branch vertical jet updates and scalar normalization preserve the degree-three vacuum identities uniformly on logarithmic windows, including exact annular projectors. True chronological quantum nuclear decay and exact block crossing estimates yield arbitrary inverse polynomial suppression of the complete signed actual marked graph trace at Heisenberg clocks. At the doubled critical logarithmic duration the corrected branch-dependent signed graph trace is O(N^-1/2) by nuclear outer compression and exponentially small long-return complement. The mark modifies the explicit feedback fibre and scalar, so this is a new corrected smooth observable, not the unchanged explicit TRACE765 coefficient or implicit W6 sharp run or native exact primitive.",
+      "evidence": [
+        "evidence/research/dirac_2314_2315_20261229/MANIFEST.json",
+        "evidence/research/dirac_2314_2315_20261229/finite_replay.json",
+        "evidence/research/dirac_2314_2315_20261229/README.md",
+        "evidence/research/dirac_2314_2315_20261229/audits/2314/independent_corrected_multiplicative_log_run_signed_transfer_audit.md",
+        "evidence/research/dirac_2314_2315_20261229/audits/2314/independent_corrected_multiplicative_log_run_double_log_addendum_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_corrected_multiplicative_log_run_signed_transfer.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCorrectedMultiplicativeLogRunSignedTransferFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2315",
+      "title": "Arbitrary signed suppression of fixed smooth chronological runs with unchanged actual TRACE765 graph weights",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For an actual fixed compact Gevrey local aperture with plateau and unchanged TRACE765 explicit corrected native periodic weights, pure multiplicative Fourier marks with vertical identity admit uniform packet displacement estimates and first-degree parity vacuum cancellations. At a doubled logarithmic block the actual full lifted marked operator has norm O(N^-1/2) by summable first/last crossing convolutions; arbitrary complete block repetition then makes the global Heisenberg rooted graph trace O(N^-A) at sufficiently long logarithmic duration. Exact fixed Gevrey mark removal uses superexponential Fourier tails; smooth start/end differences and finitely many disjoint additional blocks are allowed. The explicit corrected graph weight is not asserted termwise identical to implicit W6 scalar or actual exact native primitive trace; no sharp run indicator or unrestricted signed complement bound.",
+      "evidence": [
+        "evidence/research/dirac_2314_2315_20261229/MANIFEST.json",
+        "evidence/research/dirac_2314_2315_20261229/finite_replay.json",
+        "evidence/research/dirac_2314_2315_20261229/README.md",
+        "evidence/research/dirac_2314_2315_20261229/audits/2315/independent_original_trace765_smooth_log_run_signed_deletion_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_original_corrected_w6_smooth_log_run_signed_deletion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeOriginalCorrectedW6SmoothLogRunSignedDeletionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2316",
+      "title": "Actual cyclic soft union of all smooth long-run marks has arbitrary signed suppression",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the actual explicit unchanged TRACE765 corrected weights, define at each rooted periodic orbit independent Bernoulli auxiliary variables with success probabilities equal to the fixed smooth aperture along cyclic dates. The exact soft union of all long consecutive cyclic successes, including the all-success event, has arbitrary inverse-polynomial globally summed signed graph weight for sufficiently long fixed logarithmic run length. Compatible first-start intersections have disjoint blocks and exact operator trace-ideal suppression; their total inclusion-exclusion budget summed before cutoff removal is polynomially small. The complementary soft weight vanishes on every sharp run in the inner plateau and is one on orbits without an outer-support run; transition smoothing is retained and cannot be dropped. Root cyclic invariance exact. No sharp signed run union, implicit W6 or native exact primitive identity, or full BGS result.",
+      "evidence": [
+        "evidence/research/dirac_2314_2315_20261229/MANIFEST.json",
+        "evidence/research/dirac_2314_2315_20261229/finite_replay.json",
+        "evidence/research/dirac_2314_2315_20261229/README.md",
+        "evidence/research/dirac_2314_2315_20261229/audits/2316/independent_all_cyclic_smooth_run_union_signed_deletion_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_all_cyclic_smooth_run_union_signed_deletion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAllCyclicSmoothRunUnionSignedDeletionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2317",
+      "title": "Uniform actual moving-aperture chronological nuclear decay along arbitrary local itinerary words",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the literal native map and any fixed finite translated local smooth aperture alphabet, actual noncommuting chronological products along arbitrary moving aperture words satisfy uniform true nuclear estimate O(sqrt(N) 5.5^(-(ell-1)/2)+poly(ell)q_*^(ell-1)+(ell+1)/N^2) at logarithmic lengths. The unique deck transition, moving complex mixed-boundary orbit around real reference, uniformly scaled inverse endpoint derivative, endpoint phase removal and summable differentiated aperture products require no fixed-point plateau. Infeasible support words have vanishing retained WKB terms. This is actual finite quantum operator estimate, not sharp orbit or full BGS.",
+      "evidence": [
+        "evidence/research/dirac_2317_2321_20261229/MANIFEST.json",
+        "evidence/research/dirac_2317_2321_20261229/finite_replay.json",
+        "evidence/research/dirac_2317_2321_20261229/README.md",
+        "evidence/research/dirac_2317_2321_20261229/audits/2317/independent_uniform_moving_aperture_chronological_nuclear_decay_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_uniform_moving_aperture_chronological_nuclear_decay.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeUniformMovingApertureChronologicalNuclearDecayFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2318",
+      "title": "Actual signed anchored low-entropy arbitrary smooth itinerary language deletion",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For any fixed finite small Gevrey aperture alphabet, true local support graph and integer deck recentering yield actual uniform first-order WKB Hilbert-Schmidt decay for arbitrary prescribed words on logarithmic windows. Varying uncorrected multiplicative TRACE765 lifted marks retain vacuum first-order parity and exact noncommuting crossings, giving uniform word norm exponential rate every c<log(5.5)/3-log(1.001). Hence all anchored smooth word families of strict entropy below this rate have arbitrary polynomial globally signed deletion for logarithmic duration, using unchanged explicit TRACE765 corrected weight. No full Markov language, implicit W6 or sharp indicator conclusion.",
+      "evidence": [
+        "evidence/research/dirac_2317_2321_20261229/MANIFEST.json",
+        "evidence/research/dirac_2317_2321_20261229/finite_replay.json",
+        "evidence/research/dirac_2317_2321_20261229/README.md",
+        "evidence/research/dirac_2317_2321_20261229/audits/2318/independent_low_entropy_smooth_itinerary_signed_deletion_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_low_entropy_smooth_itinerary_signed_deletion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeLowEntropySmoothItinerarySignedDeletionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2319",
+      "title": "Global cyclic categorical low-entropy itinerary union suppression with overlap control",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the actual explicit TRACE765 graph weights and smooth categorical partition probabilities, group exact inclusion-exclusion by fixed label words and connected overlapping windows. A suffix recurrence bounds every non-full cluster coefficient by one and the full cyclic cover by m. Minimal covers yield effective entropy at most twice the language exponent; nearest-neighbor grammar yields the original exponent by strictly overlapping clusters and adjacent separate words. This proves arbitrary polynomial globally signed deletion of the union over all cyclic starts for sufficiently low entropy, not full Markov language, sharp event or BGS. This extends the sharper threshold h<c to any fixed factorial language or subshift of that entropy and arbitrary sublanguages, by fixed-memory near-overlap grouping, compatible weak-overlap trimming and uniform cyclic coefficient bounds.",
+      "evidence": [
+        "evidence/research/dirac_2317_2321_20261229/MANIFEST.json",
+        "evidence/research/dirac_2317_2321_20261229/finite_replay.json",
+        "evidence/research/dirac_2317_2321_20261229/README.md",
+        "evidence/research/dirac_2317_2321_20261229/audits/2319/independent_cyclic_low_entropy_language_union_signed_deletion_audit.md",
+        "evidence/research/dirac_2317_2321_20261229/audits/2319/independent_cyclic_factorial_language_entropy_signed_deletion_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_cyclic_low_entropy_language_union_signed_deletion.py",
+        "computations/verification/verify_native_cyclic_factorial_language_entropy_signed_deletion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCyclicLowEntropyLanguageUnionSignedDeletionFinite.lean",
+        "formalization/Bgs/NativeCyclicFactorialLanguageEntropySignedDeletionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2320",
+      "title": "Exact multicolor smooth run automaton Fredholm factorization and whole Planck-disk determinant deletion",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For any fixed finite disjoint smooth native aperture families, construct exact finite run-length memory transfer on copies of the actual TRACE765 lifted space. Noncommutative Fredholm Schur/Sylvester factorization gives an exact determinant identity after all-color correction, with nuclear perturbative tail built from actual powers of the marked transfers. On every fixed positive Planck disk, original resolvent O(N) and arbitrary long block suppression give arbitrary inverse polynomial uniform log determinant difference. The true smooth cyclic safe selector and exact original corrected canonical energy transfer follow with controlled Fourier cutoff; no sharp event, implicit W6 or full BGS conclusion.",
+      "evidence": [
+        "evidence/research/dirac_2317_2321_20261229/MANIFEST.json",
+        "evidence/research/dirac_2317_2321_20261229/finite_replay.json",
+        "evidence/research/dirac_2317_2321_20261229/README.md",
+        "evidence/research/dirac_2317_2321_20261229/audits/2320/independent_global_smooth_run_automaton_fredholm_deletion_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_global_smooth_run_automaton_fredholm_deletion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGlobalSmoothRunAutomatonFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2321",
+      "title": "Actual full Abel/log energy and entire Schur partition TV transfer under smooth run deletion",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the actual physical unitary, compare the explicit finite outer band S=U+Delta with norm Delta=O(N^-2), using first-order diagonal trace perturbation, Poisson kernel and actual all-start pressure cap to obtain full weighted logarithmic trace Hilbert distance O(1/log N) squared over all clocks. Combining multicolor Fredholm automaton determinant deletion with exact inner-band subtraction, native low-clock patch and finite true Gevrey cutoff gives actual full positive Abel discrepancy O(1/log N), normalized logarithmic radial energy discrepancy O(1/sqrt(log N)), and total variation O(1/sqrt(log N)) between the entire conditional Schur partition laws by exact Cauchy coherent overlaps. Formal remaining graph specialization not asserted to be finite unitary or rank N. No actual mean bound nor full BGS. A true safe-automaton outer-band approximate intertwiner and Riesz projection yield exactly N exterior eigenvalues radially 1+O(N^-2), remaining spectrum in a fixed inner disk, and conditioned operator similarity to the original corrected band with arbitrary inverse power error. This gives another finite safe outer specialization, not a phase cancellation or global decay gap.",
+      "evidence": [
+        "evidence/research/dirac_2317_2321_20261229/MANIFEST.json",
+        "evidence/research/dirac_2317_2321_20261229/finite_replay.json",
+        "evidence/research/dirac_2317_2321_20261229/README.md",
+        "evidence/research/dirac_2317_2321_20261229/audits/2321/independent_full_abel_schur_partition_run_deletion_transfer_audit.md",
+        "evidence/research/dirac_2317_2321_20261229/audits/2321/independent_safe_automaton_outer_band_similarity_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_full_abel_schur_partition_run_deletion_transfer.py",
+        "computations/verification/verify_native_safe_automaton_outer_band_similarity.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFullAbelSchurPartitionTransferFinite.lean",
+        "formalization/Bgs/NativeSafeAutomatonOuterBandSimilarityFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2322",
+      "title": "Actual moving itinerary strict half-expansion rate by weighted noncommuting defect convolution",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Use the exact actual arbitrary-order direct Weyl moving-word transport, bare coefficient-zero ordered vacuum and geometric sector crossings. The weighted length sum of worst coefficient-zero word norms is O(N^(sigma/(2 gamma_0))) for every sigma<gamma_0=(log 5.5)/2; exact noncommuting one-step defects of size O(N^-1/2) then sum a convergent geometric weighted convolution. This upgrades actual moving smooth signed itinerary deletion to every strict half-expansion exponent; arbitrary language unions admit entropy below half this exponent and fixed factorial languages below the full exponent with whole-event cutoff handling. No full Markov language, sharp events or BGS.",
+      "evidence": [
+        "evidence/research/dirac_2322_2326_20261229/MANIFEST.json",
+        "evidence/research/dirac_2322_2326_20261229/finite_replay.json",
+        "evidence/research/dirac_2322_2326_20261229/README.md",
+        "evidence/research/dirac_2322_2326_20261229/audits/2322/independent_moving_itinerary_half_expansion_rate_via_weighted_defects_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_moving_itinerary_half_expansion_rate_via_weighted_defects.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMovingItineraryHalfExpansionWeightedDefectsFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2323",
+      "title": "Actual global high-entropy repeated marker itinerary signed deletion",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For actual fixed categorical Gevrey apertures and marker-first words having no subsequent marker, any two occurrences are nonoverlapping including wrap. Exact multiplicity tail binomial identity and all-pattern union bound with uniformly exponentially decaying moving lifted words give arbitrary signed suppression of all patterns repeated at least k times simultaneously whenever k times the strict word rate exceeds the pattern entropy. This includes arbitrary full finite-alphabet entropy by choosing fixed k large enough, not one unrestricted occurrence. Explicit TRACE765 corrected weight, not sharp event or full BGS.",
+      "evidence": [
+        "evidence/research/dirac_2322_2326_20261229/MANIFEST.json",
+        "evidence/research/dirac_2322_2326_20261229/finite_replay.json",
+        "evidence/research/dirac_2322_2326_20261229/README.md",
+        "evidence/research/dirac_2322_2326_20261229/audits/2323/independent_full_entropy_repeated_marker_itinerary_signed_deletion_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_full_entropy_repeated_marker_itinerary_signed_deletion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFullEntropyRepeatedMarkerItinerarySignedDeletionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2324",
+      "title": "Actual distinct-geometric paired shared-marker signed deletion at arbitrary comparable clocks",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For any fixed finite categorical aperture family with a nonempty open marker plateau, two actual explicit TRACE765 corrected rooted orbit systems at comparable Heisenberg clocks (repeats included) admit a complete all-pattern shared marker paired multiplicity selector of counts k1,k2. Tensor factorization of signed graph words before determinant simplification and exact categorical union bounds suppress the global paired subtotal to arbitrary inverse polynomial when (k1+k2) times the word rate exceeds the pattern entropy. Same-geometric pairs are removed by actual pressure-zero Gibbs avoidance and AM-GM rooted multiplicities. This is a true distinct-geometric selected pair sector, not unrestricted J2 or implicit W6 coefficients.",
+      "evidence": [
+        "evidence/research/dirac_2322_2326_20261229/MANIFEST.json",
+        "evidence/research/dirac_2322_2326_20261229/finite_replay.json",
+        "evidence/research/dirac_2322_2326_20261229/README.md",
+        "evidence/research/dirac_2322_2326_20261229/audits/2324/independent_shared_marker_itinerary_distinct_orbit_pair_signed_deletion_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_shared_marker_itinerary_distinct_orbit_pair_signed_deletion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSharedMarkerItineraryDistinctOrbitPairSignedDeletionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2325",
+      "title": "Actual full-language synchronized physical quantum collision nuclear cap without entropy restriction",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For a fixed plateau-capable finite small aperture family with positive operator sum at most identity and a fixed open classical square-probability loss, exact CP subtrace and actual subcritical Egorov plus Gibbs cylinder loss give aggregate full-language Hilbert-Schmidt mass O(N^(1-delta)). Uniform joint endpoint derivatives at all fixed WKB correction orders and separated Fourier rank truncation at polynomial rank then yield sum of all word nuclear norms squared O(N^(1-delta-prime)) for logarithmic windows, independent of language entropy. Consequently full synchronized physical pair trace contributes o(1) canonically at equal clocks. No square-normalized zero-loss instrument or unrestricted BGS conclusion.",
+      "evidence": [
+        "evidence/research/dirac_2322_2326_20261229/MANIFEST.json",
+        "evidence/research/dirac_2322_2326_20261229/finite_replay.json",
+        "evidence/research/dirac_2322_2326_20261229/README.md",
+        "evidence/research/dirac_2322_2326_20261229/audits/2325/independent_full_language_physical_synchronized_collision_nuclear_cap_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_full_language_physical_synchronized_collision_nuclear_cap.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFullLanguagePhysicalSynchronizedCollisionNuclearCapFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2326",
+      "title": "Actual full-language synchronized corrected-branch paired orbit transfer at canonical scale",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "At one fixed critical logarithmic synchronized window, actual scaled corrected multiplicative marks on two copies and a common aperture label per date form the full collision lift. Exact degree-three tensor vacuum normalization, actual physical CP norm and fixed complex disc Cauchy estimates give synchronized band approximation with nuclear error o(N) in dimension N^2. The independently bounded actual full-language physical nuclear sum and four long-return projector sectors yield corrected branch-dependent complete paired graph trace o(N), hence equal-clock canonical o(1), without entropy or repeated-pattern restriction. This retains branch modifications, not an unchanged explicit TRACE765 scalar or implicit W6 or unrestricted J2.",
+      "evidence": [
+        "evidence/research/dirac_2322_2326_20261229/MANIFEST.json",
+        "evidence/research/dirac_2322_2326_20261229/finite_replay.json",
+        "evidence/research/dirac_2322_2326_20261229/README.md",
+        "evidence/research/dirac_2322_2326_20261229/audits/2326/independent_full_language_corrected_branch_synchronized_pair_transfer_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_full_language_corrected_branch_synchronized_pair_transfer.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFullLanguageCorrectedBranchSynchronizedPairTransferFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2327",
+      "title": "Actual unchanged explicit TRACE765 full-language synchronized distinct-geometric pair deletion",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For every fixed finite plateau-capable smooth Gevrey local alphabet with sum at most one and fixed open square-probability loss, actual full-language physical Weyl nuclear cap and exact coefficient-zero doubled outer CP word identity give a long free-word nuclear/small-operator split. Exact defect expansion splits zero to two defects from at least three, with actual external trace ideal controlling the latter; thus the complete synchronized rooted anchored pair sum with unchanged explicit TRACE765 weights is O(N^(1-delta)) on a fixed logarithmic window, equal-clock canonical o(1), with no entropy or repeat restriction. Actual pressure-zero loss avoidance and AM-GM rooted counts remove same-geometric pairs, including repeats and comparable different clocks. A separate collective word-column escape proof upgrades this entire explicit anchored full-language selected pair sum to arbitrary inverse polynomial at sufficiently long logarithmic duration, for equal or comparable clocks and distinct geometry, without entropy count. No implicit W6 or unrestricted J2.",
+      "evidence": [
+        "evidence/research/dirac_2322_2326_20261229/MANIFEST.json",
+        "evidence/research/dirac_2322_2326_20261229/finite_replay.json",
+        "evidence/research/dirac_2322_2326_20261229/README.md",
+        "evidence/research/dirac_2322_2326_20261229/audits/2327/independent_full_language_uncorrected_synchronized_pair_deletion_audit.md",
+        "evidence/research/dirac_2322_2326_20261229/audits/2327/independent_synchronized_collective_word_collision_escape_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_full_language_uncorrected_synchronized_pair_deletion.py",
+        "computations/verification/verify_native_synchronized_collective_word_collision.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFullLanguageUncorrectedSynchronizedPairDeletionFinite.lean",
+        "formalization/Bgs/NativeSynchronizedCollectiveWordCollisionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2328",
+      "title": "Exact graded transfer trace for simplified explicit corrected weights",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the literal explicit TRACE765 corrected graph, finite alternating forward exterior tangent cocycle traces and horizontal inverse expansion exactly cancel the auxiliary vertical and stable factors in the graph denominator. The exact simplified corrected orbit sum is a finite graded trace in actual trace-class sectors, also with ordinary multiplicative marks. Nontrivial sectors have actual uniform adapted contraction, including complete categorical column family. No termwise equivalence to implicit W6 or actual native primitive trace, and no global full BGS result.",
+      "evidence": [
+        "evidence/research/dirac_2322_2326_20261229/MANIFEST.json",
+        "evidence/research/dirac_2322_2326_20261229/finite_replay.json",
+        "evidence/research/dirac_2322_2326_20261229/README.md",
+        "evidence/research/dirac_2322_2326_20261229/audits/2328/independent_exact_graded_trace_simplified_corrected_weights_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_exact_graded_trace_simplified_corrected_weights.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeExactGradedTraceSimplifiedCorrectedWeightsFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
       },
       "methods": [
         "analytic_proof",
