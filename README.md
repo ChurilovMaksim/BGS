@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2292 registered claims; latest TRACE: BGS-TRACE-2355.**
-Proved at stated scope: 2221; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2302 registered claims; latest TRACE: BGS-TRACE-2365.**
+Proved at stated scope: 2231; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2365](mathematics/fixed-map/registration_trace_2365.md) | Optimal target-blind factorial charge witness and adaptive multi-query converse on native clocks | proved |
+| [BGS-TRACE-2364](mathematics/fixed-map/registration_trace_2364.md) | Full-matrix erasure of all frequent predictor histograms and native entropy at the sharp flatness scale | proved |
+| [BGS-TRACE-2363](mathematics/fixed-map/registration_trace_2363.md) | Sharp norm transition and conditioning of the complete critical all-impulse physical sewing decoder | proved |
+| [BGS-TRACE-2362](mathematics/fixed-map/registration_trace_2362.md) | Separation-resolved critical two-impulse sewing and a single-duration native form-factor readout | proved |
+| [BGS-TRACE-2361](mathematics/fixed-map/registration_trace_2361.md) | Quenched entropy and forced compensation of true rooted Euler fibers at every divergent periodic visitation scale | proved |
+| [BGS-TRACE-2360](mathematics/fixed-map/registration_trace_2360.md) | Unconditional additive canonical-energy stability at deterministic and centered angular-strain scales | proved |
+| [BGS-TRACE-2359](mathematics/fixed-map/registration_trace_2359.md) | Full hard bare-register resolution of physical one-origin and adjoint non-tangential resolvents | proved |
+| [BGS-TRACE-2358](mathematics/fixed-map/registration_trace_2358.md) | Moving-clock collision entropy and uniform operational separation of the actual channel from every bare-covariant channel | proved |
+| [BGS-TRACE-2357](mathematics/fixed-map/registration_trace_2357.md) | Density-one coherent chronological control normal form for unmeasured Heisenberg evolution | proved |
+| [BGS-TRACE-2356](mathematics/fixed-map/registration_trace_2356.md) | Global projective inverse from a single ordered class-function two-jet and genuine growing-clock separation | proved |
 | [BGS-TRACE-2355](mathematics/fixed-map/registration_trace_2355.md) | Actual unmeasured one- and two-copy maximal bare spectral register resolvent | proved |
 | [BGS-TRACE-2354](mathematics/fixed-map/registration_trace_2354.md) | Exact two-date unsigned projector-response inverse of the native spectrum | proved |
 | [BGS-TRACE-2353](mathematics/fixed-map/registration_trace_2353.md) | Full native unmarked intensity tangent code for arbitrary dates and multilevel algebraic filters | proved |
 | [BGS-TRACE-2352](mathematics/fixed-map/registration_trace_2352.md) | Macroscopic disintegration of secular drift and nonergodic lossless obstruction | proved |
 | [BGS-TRACE-2351](mathematics/fixed-map/registration_trace_2351.md) | Universal microscopic secular lift and exact independent Cauchy escaped intensity | proved |
 | [BGS-TRACE-2350](mathematics/fixed-map/registration_trace_2350.md) | Distinguished-seam exact signed Euler profile throughout all Heisenberg clocks | proved |
-| [BGS-TRACE-2349](mathematics/fixed-map/registration_trace_2349.md) | Exact native colored Euler switch heat profile and extensive negative interference | proved |
-| [BGS-TRACE-2348](mathematics/fixed-map/registration_trace_2348.md) | True unmeasured adaptive bare-register escape over moving polynomial and Heisenberg clocks | proved |
-| [BGS-TRACE-2347](mathematics/fixed-map/registration_trace_2347.md) | Relative Bell-loop control and a square-root block-count crossover at prescribed Heisenberg clocks | proved |
-| [BGS-TRACE-2346](mathematics/fixed-map/registration_trace_2346.md) | Uniform all-order physical balanced-calendar determinant and controlled even expansion | proved |
-| [BGS-TRACE-2345](mathematics/fixed-map/registration_trace_2345.md) | Balanced physical multi-anchor sewing, extensive Fejer offshifts and full Abel-energy identity | proved |
-| [BGS-TRACE-2344](mathematics/fixed-map/registration_trace_2344.md) | Combined periodic and sparse-certificate signed deletion covers all shared near-logarithmic categorical tracks | proved |
-| [BGS-TRACE-2343](mathematics/fixed-map/registration_trace_2343.md) | Full lifted Choi frame and growing-order disjoint relative-alignment intersections | proved |
-| [BGS-TRACE-2342](mathematics/fixed-map/registration_trace_2342.md) | Sparse local certificate all-relative alignment pair union with arbitrary certificate overlaps | proved |
-| [BGS-TRACE-2341](mathematics/fixed-map/registration_trace_2341.md) | Actual one-anchored full-other-cyclic common trajectory language signed union deletion | proved |
-| [BGS-TRACE-2340](mathematics/fixed-map/registration_trace_2340.md) | Uniform actual old lifted arbitrary moving-word renewal and half-expansion stability | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

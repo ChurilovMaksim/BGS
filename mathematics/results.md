@@ -1,5 +1,19 @@
 # Theorem families and their limits
 
+## 2026-12-30: native Heisenberg control and discrimination, all-order sewing, and absolute form-factor stability
+
+- **BGS-TRACE-2356 (proved at stated scope):** [Global projective inverse from a single ordered class-function two-jet and genuine growing-clock separation](../mathematics/fixed-map/registration_trace_2356.md). With a nonscalar gradient, calibrated full ordered first/second derivatives determine a unitary up to phase with projective error at most 48 times the data error over the gradient diameter, independent of dimension and individual eigengaps. At the literal tower the stated native intensity filters supply separation and sensitivity at almost all moving Heisenberg dates. Full directed controls are required; this is not a two-scalar or uncalibrated measurement and does not infer a local law.
+- **BGS-TRACE-2357 (proved at stated scope):** [Density-one coherent chronological control normal form for unmeasured Heisenberg evolution](../mathematics/fixed-map/registration_trace_2357.md). Under a fixed finite physical word-control dictionary with the stated per-step scale, for a density-one set of true eigenstates the entire evolved state with arbitrary spectator has the explicit axial normal form, uniformly for changing controls and every date through BN. The separate growing corridor applies to the actual kick generator with its stated norm budget. No estimate for an arbitrary growing dictionary or for unrestricted trace interference.
+- **BGS-TRACE-2358 (proved at stated scope):** [Moving-clock collision entropy and uniform operational separation of the actual channel from every bare-covariant channel](../mathematics/fixed-map/registration_trace_2358.md). For the true uninterrupted literal propagator the full bare-adjoint-charge collision has mean O(1/log N) on every sufficiently long translated interval. On density-one Heisenberg dates the unhalved one-use diamond distance to every covariant, including noisy, comparison channel tends to two, with one common maximally entangled input. Target projector may depend on the date; no required local Sine law or per-date statement.
+- **BGS-TRACE-2359 (proved at stated scope):** [Full hard bare-register resolution of physical one-origin and adjoint non-tangential resolvents](../mathematics/fixed-map/registration_trace_2359.md). In all growing odd dimensions, an origin-independent partition of bare arcs including endpoint atoms gives dimension-free weak-L1 of the complete l2 output at order J^{-1/2}; an adaptive arc endpoint menu costs 1+log K instead. Includes degenerate exact bare projectors and adjoint difference charges without inserting measurements, not arbitrary coherent unnormalized mask or microscopic convergence.
+- **BGS-TRACE-2360 (proved at stated scope):** [Unconditional additive canonical-energy stability at deterministic and centered angular-strain scales](../mathematics/fixed-map/registration_trace_2360.md). For the original complete native canonical energy, deterministic circle strain o(log N/N) gives absolute stability and centered random strain o(sqrt(log N/N)) gives absolute mean stability with no microscopic count UI or bounded-energy hypothesis. Both scales are sharp among spectra satisfying the stated coarse arc count. No requirement or conclusion that altered angles are another quantization, or that the unaltered energy tends to 8/3.
+- **BGS-TRACE-2361 (proved at stated scope):** [Quenched entropy and forced compensation of true rooted Euler fibers at every divergent periodic visitation scale](../mathematics/fixed-map/registration_trace_2361.md). Under the genuine squared cyclic word weights, exact colored Euler-class log size has fixed-color Poisson factorial entropy at speed N, and tends to (s/2)log 2 at speed L=m/q when q,L both diverge with no minimum rate. Typical actual occupation fibers force exponential negative compensation; rooted connectivity, parallel edges, and slow L are controlled. Not equality of quenched and annealed rates, or of any unmarked signed target.
+- **BGS-TRACE-2362 (proved at stated scope):** [Separation-resolved critical two-impulse sewing and a single-duration native form-factor readout](../mathematics/fixed-map/registration_trace_2362.md). At k/sqrt(N) tending to s>0, the weighted relative-cycle same-component probability at marked cyclic separation u has explicit hyperbolic profile. Unnormalized complete lower-order physical sum with two opposite time impulses depends uniformly on the actual trace square, and at sublinear separation recovers it at its native normalization without spectral assumptions. The entire canonical weight fits one common duration; neither this nor the historical two-slot extraction evaluates 8/3 or the unmeasured limit.
+- **BGS-TRACE-2363 (proved at stated scope):** [Sharp norm transition and conditioning of the complete critical all-impulse physical sewing decoder](../mathematics/fixed-map/registration_trace_2363.md). At x=lim k²/(2N)>0, labeled same-duration cyclic-order sums with uniformly assigned partition-block impulses give a stochastic fusion operator on all partitions, up to arbitrary inverse-power physical error in sup norm. Below pi its inverse norm tends exactly to sinh(x)/sin(x). At and above pi the ambient inverse norm diverges, at least linearly in k above pi, even for deterministic admissible representatives. The upper conclusion requires symmetrization; no instability of the physical moment variety or local-statistics result follows.
+- **BGS-TRACE-2364 (proved at stated scope):** [Full-matrix erasure of all frequent predictor histograms and native entropy at the sharp flatness scale](../mathematics/fixed-map/registration_trace_2364.md). For time-varying transition dictionaries under bounded overlap, censoring every predictor above suitable thresholds gives a uniform sum of operator-norm errors for the full marked record. On positive native Heisenberg bands the entire one-shore propagator and its true two-shore canonical energy survive deleting all over-used transitions; the retained paths satisfy a basis-specific entropy bound. Fourier examples show the natural ma_N scale cannot in general be lowered from flatness alone. This is not arbitrary postselection or full Sine2.
+- **BGS-TRACE-2365 (proved at stated scope):** [Optimal target-blind factorial charge witness and adaptive multi-query converse on native clocks](../mathematics/fixed-map/registration_trace_2365.md). One fixed k-copy effect known from the bare symmetry, not the target or its date, has true power at least 1−binom(k,2)P(d) and false acceptance at most 1/k! under arbitrary separately invariant, even correlated, nulls. The actual collision estimate yields density-one simultaneous discrimination at growing k=o(sqrt(log N)); a flat-charge family proves the factorial ratio sharp even for adaptive ordinary channel calls. Separate invariance is essential; correlated shared global twirls are not covered, and the result does not imply BGS.
+
+
 ## 2026-12-30: unmeasured register escape, full-clock negative Euler sector, secular and inverse results
 
 - **BGS-TRACE-2348 (proved at stated scope):** [True unmeasured adaptive bare-register escape over moving polynomial and Heisenberg clocks](../mathematics/fixed-map/registration_trace_2348.md). Literal fixed strength and N=41^n: the entire bare phase-register collision measure of every fixed order k≥2 tends to c_k Haar, as opposed to a bare atom. All adaptive CN cells and bounded-contraction block-trace channels escape on every growing moving window, including physical Heisenberg; canonical diagonal mass o(1) vs bare 112/5. No bound on growing-norm coherent all-label interference or the unrestricted statistic.
@@ -1495,7 +1509,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2292 registered claims: 2221 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2302 registered claims: 2231 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1662,7 +1676,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2182 claims)
+### TRACE family (2192 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3848,5 +3862,15 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2353` | **PROVED** | Full native unmarked intensity tangent code for arbitrary dates and multilevel algebraic filters |
 | `BGS-TRACE-2354` | **PROVED** | Exact two-date unsigned projector-response inverse of the native spectrum |
 | `BGS-TRACE-2355` | **PROVED** | Actual unmeasured one- and two-copy maximal bare spectral register resolvent |
+| `BGS-TRACE-2356` | **PROVED** | Global projective inverse from a single ordered class-function two-jet and genuine growing-clock separation |
+| `BGS-TRACE-2357` | **PROVED** | Density-one coherent chronological control normal form for unmeasured Heisenberg evolution |
+| `BGS-TRACE-2358` | **PROVED** | Moving-clock collision entropy and uniform operational separation of the actual channel from every bare-covariant channel |
+| `BGS-TRACE-2359` | **PROVED** | Full hard bare-register resolution of physical one-origin and adjoint non-tangential resolvents |
+| `BGS-TRACE-2360` | **PROVED** | Unconditional additive canonical-energy stability at deterministic and centered angular-strain scales |
+| `BGS-TRACE-2361` | **PROVED** | Quenched entropy and forced compensation of true rooted Euler fibers at every divergent periodic visitation scale |
+| `BGS-TRACE-2362` | **PROVED** | Separation-resolved critical two-impulse sewing and a single-duration native form-factor readout |
+| `BGS-TRACE-2363` | **PROVED** | Sharp norm transition and conditioning of the complete critical all-impulse physical sewing decoder |
+| `BGS-TRACE-2364` | **PROVED** | Full-matrix erasure of all frequent predictor histograms and native entropy at the sharp flatness scale |
+| `BGS-TRACE-2365` | **PROVED** | Optimal target-blind factorial charge witness and adaptive multi-query converse on native clocks |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
