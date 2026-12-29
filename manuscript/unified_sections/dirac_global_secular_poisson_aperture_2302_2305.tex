@@ -1,0 +1,761 @@
+% Exact reviewed post-reset proof sources.
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+\noindent\textbf{BGS-TRACE-2302.} \BgsSource{mathematics/fixed-map/native_critical_fixed_point_run_poisson_retained_source_weight.md}{Proof source.}\par
+\subsection{Critical fixed-point run starts and the retained-source Poisson void law}
+Keep the literal native map, same true fixed point $p$ and its multiplier $\lambda_p$, odd tower, fixed $k$, critical integer $r=\lceil\log N/\log\lambda_p\rceil+b$, and $d=m-kr\asymp N$. In the original insertion setup choose the allowed forbidden-run box $U=\{|u|<a,|s|<c\}$ in the true axis-normalized product chart, small with one-step margins and also relative to a fixed polygonal Markov partition as below; choose insertion aperture and shadowing tolerance smaller accordingly. This is a permitted setup choice, not a change to an already counted selection. For the actual normalized positive pressure-zero rooted periodic law $\nu_d$, all fixed roots or genuine primitive roots, put
+\[
+ E_r=\{x\in U:F^jx\in U\ (0\leq j<r),\ F^{-1}x\notin U\},\qquad
+ R_{d,N}(x)=\sum_{t=0}^{d-1}\mathbf1_{E_r}(F^tx),
+\]
+\[
+ c_U=2a\lambda_p\int_{c/\lambda_p\leq |s|<c}q_p(0,s)\,ds,\qquad z_{d,N}=dc_U\lambda_p^{-r}.
+\]
+The axis normalization $q_p(0,s)=1$ simplifies $c_U$ to $4ac(\lambda_p-1)>0$. For every fixed positive integer $h$, uniformly in the canonical clocks,
+\[
+ \mathbb E_{\nu_d}(R_{d,N})_h=z_{d,N}^h+o(1),\qquad
+ \nu_d\{R_{d,N}=0\}=e^{-z_{d,N}}+o(1).
+\]
+Here $(R)_h=R(R-1)\cdots(R-h+1)$. No convergence of $z_{d,N}$ is assumed. The mean is from the true actual box and integer-rounded duration, not a probabilistic change to the map.
+
+\paragraph{Run geometry and close starts.}
+The known exact local covariance is $(u,s)\mapsto(\lambda_pu,\lambda_p^{-1}s)$ on chart overlaps. Thus the run-start rectangle is exactly
+\[
+ E_r=\{|u|<a\lambda_p^{-(r-1)},\quad c/\lambda_p\leq|s|<c\},
+\]
+with boundary convention from the open box. Continuity of the actual area density gives $\mu(E_r)=(c_U+o(1))\lambda_p^{-r}$ for the invariant area law $\mu=dx$. Distinct starts cannot occur at a cyclic gap $\leq r$: the predecessor of the later start is then inside the earlier run. For a primitive source of period $d>1$, a run covering the whole period would force $u=s=0$ by local covariance and periodicity, hence the fixed point itself. Thus no run starts is exactly the original no-$r$-run exclusion; the imprimitive mass under the all-rooted law is exponentially small.
+
+Take a sufficiently small fixed polygonal Markov partition of the bare cat map and push it by the actual structural conjugacy as in the maintained native coding. Its finitely many local boundary sides are segments of actual stable or unstable leaves. Reduce $U$ so that no side not itself containing $p$ meets $U$; this is possible by compactness of the finitely many sides, and the original insertion aperture can be chosen smaller. The sides containing $p$ are locally on the two coordinate axes. Every open sign quadrant of $U$ is connected and meets no partition boundary, hence is inside one rectangle interior. During a run signs of the axes are preserved by exact local covariance, so each off-axis run forces one of at most four constant symbol blocks of length $r$. A periodic point on either local stable or unstable leaf of $p$ must be $p$ (take common multiples of the periods and use leaf contraction); thus primitive source roots have no such exception. The area coding's axes have zero weight, and the maintained geometric-symbolic periodic boundary exception has exponentially small weighted mass, negligible even across $d^h$ tuples for fixed $h$.
+
+For each quadrant symbol $s$, the constant code $s^\infty$ is admissible and maps to $p$: a sufficiently small point of that quadrant whose next iterate remains there gives an allowed self-transition, the closure of its rectangle contains $p$, and small expansivity diameter gives the unique point with that full code. The actual pressure-zero Gibbs weight of $s^r$ is therefore $O(e^{-r\phi(p)})=O(\lambda_p^{-r})$ by Gibbs bounded distortion. For any prescribed $h$ starts with cyclic gaps at least $r$, rotate to put the first start at zero. Their length-$r$ words are disjoint, possibly adjacent. The fixed Gibbs quasi-Bernoulli inequality $\mu([uv])\leq C\mu([u])\mu([v])$ on admissible concatenations bounds the mass of these disjoint cylinders by the product of their weights times a fixed-$h$ constant, summing over unspecified gaps. Moreover each length-$d$ periodic symbolic word has pressure-zero weight at most $C$ times the Gibbs probability of its length-$d$ cylinder (Gibbs lower bound evaluated on the periodic representative). These cylinders are disjoint across words. Hence, after bounded normalization and actual boundary transfer,
+\[
+ \nu_d\{h\text{ specified starts with gaps}\geq r\}\leq C_h\lambda_p^{-rh}+O(e^{-cd}).
+\]
+No independence of adjacent runs is used.
+
+\paragraph{Far marked periodic factorization.}
+For each fixed $h,D$ the probability of starts at $h$ specified distinct dates separated cyclically by at least $C_{h,D}\log N$ equals $\mu(E_r)^h+O_{h,D}(N^{-D})$. To show this, smooth the exact rectangle indicator in chart boundary strips of width $N^{-D'}$ with $D'$ sufficiently large. Perimeter is uniformly bounded even with shrinking unstable width. The positive majorant has area $O(N^{-D'})$ and polynomial fixed H\"older norm. Actual one-mark periodic comparison and root invariance replace each factor with error $O(N^{-D'})$ plus an exponentially small term; the error of the bounded product is bounded by the sum of those errors. Pull the smoothed function to the fixed mixing Markov code for the true $-\phi$ equilibrium measure. Use its future-cohomologous normalized representative $g$, $L1=1$, future H\"older exponential gap, and stationary law projecting to area as in the maintained periodic interpolation of TRACE1221. Approximate the bounded two-sided pulled-back test by a centered $(2q+1)$-word representative with $q=C_1\log N$ giving uniform error $O(N^{-D'})$; shift all marks identically by $q$ to a future-local function $G$ of the first $2q+1$ letters, bounded sup and polynomial fixed seminorm. Rotation puts the first mark at zero; denote its following cyclic gaps by $g_1,\ldots,g_h$.
+
+Choose cylinder length $j=C_2\log N\geq2q+1$ and one future $z_v$ in each $j$-cylinder $[v]$. Periodic word interpolation replaces each length-$d$ periodic orbit starting with $v$ by the future obtained appending $z_v$ to that word; the first $d+j$ letters agree, preserving every future-local mark. Relative weight error is $O(\theta^j)$ by summable variations and the exact cyclic predecessor condition is preserved. Bounded partition mass and the exact split property of normalized transfer give the marked partition, up to $O(\theta^j)$, as
+\[
+ \sum_v L^{g_h}\big[G L^{g_{h-1}}(G\cdots L^{g_2}(G L^{g_1}(\mathbf1_{[v]}G))\cdots)\big](z_v).
+\]
+For $h=1$ the expression is $L^d(\mathbf1_{[v]}G)$. Replace the innermost application by its constant stationary mean with sup error $C\theta_1^{g_1}\|\mathbf1_{[v]}G\|_{C^\alpha}$. Outer $L$ operations contract sup and the bounded multiplication factors preserve its order; on the main term replace each successive $L^{g_i}G$ by its constant mean with the corresponding gap loss. Summed error is a polynomial in $N$ times $\sum_i\theta_1^{g_i}$ because cylinder count and norms are polynomial. The main scalar is $\mu(G)^{h-1}\sum_v\mu(\mathbf1_{[v]}G)=\mu(G)^h$. Choose the logarithmic lag threshold large enough and the smoothing/interpolation parameters to give the asserted error. Undo primitive/geometric boundaries and smoothing. This is a timed actual periodic-mark estimate, not the application of one-mark periodic equidistribution to a full-period iterate norm.
+
+\paragraph{Factorial moments, retained weight and Gram normalization.}
+Expand the exact factorial moment over ordered distinct starts. Far tuples number $d^h+O_h(d^{h-1}\log N)$ and contribute $(d\mu(E_r))^h+o(1)$ by the preceding estimate with $D>h+1$. Other tuples number $O_h(d^{h-1}\log N)$; those with gap $<r$ are impossible, all others have mass bounded by the disjoint-run estimate. Since $\lambda_p^{-r}\asymp N^{-1}$ and $d\asymp N$, they give $O_h(\log N/N)+o(1)$. This proves all fixed factorial moments with the actual mean sequence. Finite Bonferroni inclusion--exclusion of the event that at least one of the $d$ starts occurs gives alternating upper and lower bounds on the void by partial factorial-moment sums divided by $h!$. At each fixed truncation order those bounds agree asymptotically with the corresponding partial series for $e^{-z_{d,N}}$; the remainder can be made uniformly small since $z_{d,N}$ is uniformly bounded. This proves the claimed void law.
+
+Let $\mathcal H_d$ consist of all genuine primitive no-run sources with aperture visit fraction $K_B/d\geq c_0$ for fixed $0<c_0<|B|$, optionally imposing the negligible bad-self-track exclusion. The aperture fraction converges to $|B|$ in the actual periodic law in mean square by smoothing fixed $B$, area covariance and sublinear centered block transfer (as in the internal phase theorem), or the preceding two-mark gap estimate for its two indicators. Removing sources with low visit fraction therefore costs $o(1)$ of positive weight even intersected with the no-run event. With the full primitive weight normalization $d\rho_\eta$ per geometric source we obtain
+\[
+ M_d=d\sum_{\eta\in\mathcal H_d}\rho_\eta=e^{-c_Ud\lambda_p^{-r}}+o(1).
+\]
+This is for the full selected admissible family, not an arbitrary smaller subfamily. In the exact bin-Gram normalization of the preceding fixed-$k$ theorem, $W_{k,N}=N^{-2}\sum_m w(m/N)m^2d^{2k-1}\lambda_p^{-kr}M_d$, write $h_N=N\lambda_p^{-r}$, bounded above and below by positive constants. Substitution and the uniform Riemann sum yield
+\[
+ \frac{W_{k,N}}{N^k}=h_N^k\int_{5/4}^{7/4} t^{2k+1}w(t)e^{-c_Uh_N t}\,dt+o(1).
+\]
+The exact rounding is retained; no assumption of a limit of $h_N$ is needed. This evaluates the retained-positive-source weight for this allowed box choice in the physically specified Gram, not the unmarked signed residual or a sine-kernel statistic.
+
+\noindent\textbf{BGS-TRACE-2303.} \BgsSource{mathematics/fixed-map/native_chronological_quantum_aperture_trace_norm_and_critical_strip_obstruction.md}{Proof source.}\par
+\subsection{Actual chronological quantum aperture marks: trace-norm saving and the critical-strip anti-Wick obstruction}
+
+Keep the original literal zero-character native unitary \(U_N=e^{iN10^{-80}A_N}M_N\), \(N=41^n\), and its true physical Anosov map, with the original ordinary Weyl convention. Fix a true hyperbolic fixed point \(p\) of \(F\), expanding multiplier \(\lambda_p>5\), and a sufficiently small fixed product-coordinate box \(U\) around it, contained in the exact local covariance chart of TRACE599/772. Choose once a fixed smooth physical symbol \(0\le\chi\le1\) supported inside \(U\), equal to one on a smaller product box. It is not a spectral cutoff depending on the unknown spectrum.
+
+Let \(G_z\) be the actual normalized periodized isotropic Gaussian packets at the discrete full Weyl orbit \(X_N=(N^{-1}\mathbb Z/\mathbb Z)^2\); their exact tight frame resolution is \(N^{-1}\sum_{z\in X_N}|G_z\rangle\langle G_z|=I\). Use the exact finite coherent-state quantization
+\[
+ {\cal A}_N(b)=N^{-1}\sum_{z\in X_N}b(z)|G_z\rangle\langle G_z|,\qquad
+ A_N^{\rm loc}={\cal A}_N(\chi),\qquad A_j=U_N^{-j}A_N^{\rm loc}U_N^j .
+\]
+This notation \(A_N^{\rm loc}\) is the local aperture effect, not the kick generator \(A_N\). Set
+\[
+ K_l=A_{l-1}A_{l-2}\cdots A_0,\qquad
+ b_l(x)=\prod_{j=0}^{l-1}\chi(F^j x).
+ \tag{1}
+\]
+Use the ordinary Egorov orientation for which \(U^{-1}\operatorname{Op}_N(b)U\) compares to \(\operatorname{Op}_N(b\circ F)\); if the inverse physical convention is chosen, reverse the orbit direction and interchange stable and unstable coordinates below. The run measure estimates are identical.
+
+\textbf{Theorem.} There are fixed system/aperture constants \(C,C'>0\) such that for every \(l\ge1\)
+\[
+ \|K_l-{\cal A}_N(b_l)\|_{\rm op}\le C N^{-1}e^{C'l},
+ \qquad
+ \|K_l\|_1\le C(N\lambda_p^{-l}+1+e^{C'l}).
+ \tag{2}
+\]
+Here \(\|\cdot\|_1\) is the unnormalized matrix trace norm. Moreover with \(\epsilon_l=C N^{-1}e^{C'l}\), the actual singular values satisfy
+\[
+ \#\{j:s_j(K_l)>t\}
+      \le {C(N\lambda_p^{-l}+1)\over t-\epsilon_l}
+                         \quad(t>\epsilon_l).
+ \tag{3}
+\]
+Consequently one may choose a fixed \(c_*>0\) so small that at \(l_*=\lfloor c_*\log N\rfloor\) the trace norm is \(O(N^{1-\delta})\) for a fixed \(\delta>0\). Since every further factor is a contraction, for all \(l\ge l_*\), including the \textbf{critical} insertion duration \(r=\lceil\log_{\lambda_p}N\rceil+b\), one has
+\[
+      \|K_l\|_1=O(N^{1-\delta}),
+ \qquad \#\{j:s_j(K_l)>t\}=O_t(N^{1-\delta})
+             \quad(t>0\text{ fixed}).
+ \tag{4}
+\]
+In particular the genuine chronological marked trace, at \textbf{any} integer \(m\ge l-1\), has the unconditional bound
+\[
+ \big|\operatorname{Tr}(U_N^mK_l)\big|
+   =\left|\operatorname{Tr}\big(U_N^{m-l+1}
+                   A_N^{\rm loc} U_N A_N^{\rm loc}\cdots U_N A_N^{\rm loc}\big)\right|
+    \le \|K_l\|_1 .
+ \tag{5}
+\]
+There are exactly \(l\) aperture effects at consecutive dates; (5) is an identity of actual quantum operators, not a phase-averaged semiclassical trace.
+
+\textbf{Critical scale obstruction.} At \(r=\lceil\log_{\lambda_p}N\rceil+b\) with fixed \(b\), the classically collapsed mark in (1) is supported on a strip of physical area \(O(N^{-1})\), but its \textbf{isotropic} coherent-state quantization satisfies
+\[
+       \operatorname{Tr}{\cal A}_N(b_r)\le C,\qquad
+       \|{\cal A}_N(b_r)\|_{\rm op}\le C N^{-1/2}.
+ \tag{6}
+\]
+Thus at the critical area scale this positive anti-Wick effect is norm-small, not a sharp rank-one localization with unit effect. Furthermore there are exact axis-aligned strip symbols of this same width for which the ordinary Weyl quantization is a rank-one projection \(P\), while their isotropic coherent-state quantizations \(Q\) are trace one and satisfy
+\[
+                 \|P-Q\|_{\rm op}\to1,\qquad
+                 \|P-Q\|_1\to2 .
+ \tag{7}
+\]
+The two quantizations cease to be interchangeable at width \(N^{-1}\), even for a nonnegative smooth symbol with trace one. These explicit obstructions delimit (2): its error at the critical duration is not controlled by the subcritical Egorov argument. \textbf{No equality or small trace-error comparison of the true critical chronological marked operator and the W6 sharp orbit-run subtotal is claimed.} In particular neither (4) nor (5) bounds that orbit subtotal without a further, scale-sensitive trace theorem.
+
+\subsubsection{1. Exact coherent quantization versus ordinary Weyl at controlled derivatives}
+
+For a smooth symbol \(b\) let \(M_s(b)=\sum_{k\in\mathbb Z^2}(1+|k|)^s|\widehat b(k)|\), using the ordinary integer Weyl labels before finite aliasing. We use the coherent overlap identity in the ordinary midpoint convention of TRACE2249 §2: for the normalized \(G_0\), its Weyl expectation obeys
+\[
+ \langle G_0,W_N(k)G_0\rangle=e^{-\pi|k|^2/(2N)}+O(e^{-cN})
+ \quad (|k|_\infty\le N/4).
+\tag{8}
+\]
+At higher labels use only the exact unitary bound. The coherent frame analysis operator \(v\mapsto(N^{-1/2}\langle G_z,v\rangle)_z\) is an isometry; \({\cal A}_N(b)\) is its compression of the diagonal multiplier \(b(z)\). In particular \(\|{\cal A}_N(b)\|_{\rm op}\le\|b\|_\infty\) also for complex \(b\). For \(0\le b\le1\) it is a positive contraction.
+
+By the actual Weyl covariance \(\langle G_z,W_N(k)G_z\rangle=e^{2\pi i k\cdot z}\langle G_0,W_N(k)G_0\rangle\), the coherent quantization of an individual character \(e_k(z)=e^{2\pi i k\cdot z}\) equals a scalar times the corresponding ordinary Weyl matrix. For \(|k|_\infty\le N/4\) that scalar is \(\langle G_0,W_N(k)^*G_0\rangle\): take the normalized trace against each of the orthogonal finite Weyl matrices; the discrete character sum vanishes at every other residue, and the matching coefficient is precisely that expectation. Thus (8) gives
+\[
+ \|{\cal A}_N(e_k)-W_N(k)\|\le C |k|^2/N+C e^{-cN}
+\]
+on the low box. This derivation does not assume the same scalar formula at an aliased label. Outside the box the difference is bounded by two, using the coherent multiplier contraction and exact Weyl unitarity, so its weighted Fourier tail is bounded by \(C N^{-2}M_2(b)\) for any smooth \(b\). Summing the two parts, with \(e^{-cN}\) absorbed, yields the actual operator-norm estimate
+\[
+                 \|{\cal A}_N(b)-\operatorname{Op}_N(b)\|
+                                      \le C N^{-1}M_2(b).
+ \tag{9}
+\]
+For real nonnegative \(b\), the exact trace is \(N^{-1}\sum_{z\in X_N} b(z)\) and its trace norm is this trace.
+
+\subsubsection{2. A subcritical true chronological marking estimate}
+
+The ordinary Weyl product inequality
+\[
+ \|\operatorname{Op}_N(c)\operatorname{Op}_N(d)
+                  -\operatorname{Op}_N(cd)\|
+                        \le C N^{-1}M_1(c)M_1(d)
+\]
+and the exact cubic-sine, ordinary Egorov estimate for true forward dates are established for the literal model in TRACE1388/2218/2249. Applied to the fixed smooth aperture, the latter gives
+\[
+ \|U_N^{-j}\operatorname{Op}_N(\chi)U_N^j
+                       -\operatorname{Op}_N(\chi\circ F^j)\|
+                          \le C N^{-2}e^{Cj}.
+ \tag{10}
+\]
+The exponential derivative cost is genuine: each fixed-order chain derivative of the actual smooth iterate is bounded by \(C_s e^{C_sj}\); the one-step Duhamel error involves only fixed derivative/Wiener orders and telescopes by unitarity. Ordinary integer labels are used before aliasing, as in those sources. For the fixed aperture itself (9) then gives
+\[
+               \|A_j-\operatorname{Op}_N(\chi\circ F^j)\|
+                                \le C N^{-1}e^{Cj}.
+ \tag{11}
+\]
+
+For each fixed derivative order, \(b_l\) in (1) has derivative norms bounded by \(C_s e^{C_s l}\). This follows by the Leibniz rule: since each undifferentiated \(\chi\circ F^j\) has sup norm at most one, a derivative of fixed order \(s\) involves at most \(s\) differentiated factors, \(O_s(l^s)\) choices, and exponential growth bounded by \(e^{C_s l}\). Thus its needed Wiener norms also grow at most exponentially in \(l\), by a fixed larger derivative order and the Fourier tail estimate. In particular there is no product cost \(e^{Cl^2}\).
+
+Let \(K_0=I,b_0=1\). With \(e_j=\|K_j-\operatorname{Op}_N(b_j)\|\), telescope
+\[
+ \begin{split}
+ K_{j+1}-\operatorname{Op}_N(b_{j+1})
+   ={}&A_j(K_j-\operatorname{Op}_N(b_j))\\
+      &+(A_j-\operatorname{Op}_N(\chi\circ F^j))\operatorname{Op}_N(b_j)\\
+      &+\operatorname{Op}_N(\chi\circ F^j)\operatorname{Op}_N(b_j)
+                                   -\operatorname{Op}_N(b_{j+1}).
+ \end{split}
+\]
+The first term costs at most \(e_j\) by contraction; the other two cost \(C N^{-1}e^{Cj}\) by (11), the Wiener product bound, and the exponential derivative estimates. Therefore \(e_l\le C N^{-1}e^{C'l}\). Applying (9) to \(b_l\) adds the same type of error and proves the first assertion of (2).
+
+The classical support is controlled at every duration without a quantum approximation: if every \(\chi(F^j x)\) is nonzero for \(0\le j<l\), then the whole run is inside the fixed box \(U\). Exact local covariance forces its starting unstable coordinate to have magnitude \(\le C_U\lambda_p^{-(l-1)}\), with stable coordinate in the fixed inner chart range. Thus \(b_l\) is supported on a curvilinear rectangle of width \(O(\lambda_p^{-l})\) and fixed length. Since the product chart is uniformly bi-Lipschitz on a larger compact neighborhood, the union of square grid cells of side \(1/N\) attached to grid centers in this strip lies in the same chart with its widths enlarged by \(O(1/N)\). Its area is \(O(\lambda_p^{-l}+N^{-1})\). Hence the number of grid centers is at most \(C(N^2\lambda_p^{-l}+N)\), including any boundary centers, and
+\[
+       {\rm Tr}\,{\cal A}_N(b_l)\le C(N\lambda_p^{-l}+1).
+\tag{12}
+\]
+No derivative estimate at scale \(\lambda_p^{-l}\) is needed for this exact discrete count.
+
+Because \({\cal A}_N(b_l)\) is positive, combine (12) with \(\|K_l-{\cal A}_N(b_l)\|_1\le N\|K_l-{\cal A}_N(b_l)\|\), proving the trace-norm bound in (2). The elementary singular-value stability inequality \(s_j(K_l)\le s_j({\cal A}_N(b_l))+\epsilon_l\) follows directly from the variational characterization of singular values by subspaces of codimension \(j-1\); for the positive comparison its singular values are its eigenvalues. Markov's bound on these positive eigenvalues by their sum (12) gives (3).
+
+Choose \(c_*>0\) so small that \(c_*(C'+\log\lambda_p)<1\). At \(l_*=\lfloor c_*\log N\rfloor\), the term \(e^{C'l_*}\) is \(O(N\lambda_p^{-l_*})\), and \(N\lambda_p^{-l_*}=O(N^{1-\delta})\) with \(\delta=c_*\log\lambda_p>0\). In particular \(\epsilon_{l_*}=o(1)\). Extra chronological factors on the left are contractions, so \(K_l\) for all \(l\ge l_*\) has trace norm and each singular value bounded by those of \(K_{l_*}\) (use the same variational characterization). This proves (4). Finally \(U^{l-1}K_l=A_N^{\rm loc}U A_N^{\rm loc}\cdots U A_N^{\rm loc}\) by cancellation of the Heisenberg conjugations; multiply by \(U^{m-l+1}\) and use the exact trace dual norm inequality to obtain (5). This is a true chronological positive mark at each date, despite \(K_l\) itself not being selfadjoint.
+
+\subsubsection{3. Exact critical scale of the collapsed isotropic mark}
+
+The periodized coherent overlap formula underlying (8) also bounds, for any pair of grid centers \(z,z'\), the absolute overlap
+\[
+           |\langle G_z,G_{z'}\rangle|
+                   \le C e^{-cN\,{\rm dist}(z,z')^2}.
+ \tag{13}
+\]
+Indeed express the difference by its centered ordinary Weyl label in the box \([-N/2,N/2]^2\). The exact Gaussian completion and Poisson summation of TRACE2249 §2 give a sum of deck Gaussians of magnitudes \(C e^{-\pi|k+N n|^2/(2N)}\), \(n\in\mathbb Z^2\). Every term is bounded by an absolute convergent Gaussian tail times the exponential of a fixed fraction of the minimal displacement squared. This proves (13) on the full finite torus, even when several deck terms share the minimum.
+
+At \(r\) as in the theorem the support strip has width \(O(1/N)\). The number of grid centers in its intersection with any ball of radius \((R+1)/\sqrt N\) is at most \(C(R+1)\sqrt N+C\), for all integers \(R\ge0\). To see this, enlarge the strip and the ball by a grid-cell diameter \(O(1/N)\). In the larger fixed product chart their intersection has unstable width \(O(1/N)\), stable length \(O((R+1)/\sqrt N+1/N)\), by the Lipschitz inverse chart. Multiply the resulting area bound by \(N^2\). For a ball crossing a coordinate seam use its bounded number of local lifts; for \(R\ge\sqrt N\) the global strip count \(O(N)\) gives the same bound. All constants are uniform in the center.
+
+Write \(Q_b\) for the matrix with columns \(\sqrt{b_r(z)}G_z\) for the grid centers of the strip. Then \({\cal A}_N(b_r)=N^{-1}Q_b Q_b^*\), and its op norm is \(N^{-1}\|Q_b^*Q_b\|\). Because all weights are between zero and one, the absolute row sums of this Gram matrix are bounded by sums of the overlaps (13). In successive Gaussian shells about any row center, the above count gives
+\[
+ \sum_{z'\ {\rm in\ strip}}|\langle G_z,G_{z'}\rangle|
+     \le C\sqrt N\sum_{R\ge0}(R+1)e^{-cR^2}\le C'\sqrt N .
+\]
+The Hermitian row-sum bound proves the op-norm assertion in (6). The trace assertion is (12) at the critical duration. This is a property of the \textbf{collapsed isotropic coherent effect}, not of the noncommuting chronological product \(K_r\).
+
+\subsubsection{4. A sharp finite strip example and what is missing for orbit-run deletion}
+
+Choose a fixed smooth real bump \(\vartheta\) supported in \((-a,a)\) with \(0<a<1/2\), \(0\le\vartheta\le1\), \(\vartheta(0)=1\), and consider the ordinary torus symbol
+\[
+                      c_N(q,p)=\sum_{\ell\in\mathbb Z}
+                                      \vartheta(N(q-\ell)).
+\]
+It is nonnegative smooth and supported in an axis-aligned strip of width \(2a/N\). In the ordinary Weyl convention its quantization is multiplication by \(c_N(j/N)\) in the position basis (or the corresponding polarization after a fixed coordinate exchange); this follows directly from the Fourier series in the position coordinate alone. Exactly one sampled position has value one and all others have value zero. Thus \(P=\operatorname{Op}_N(c_N)\) is a rank-one orthogonal projection. The exact coherent effect \(Q={\cal A}_N(c_N)\) is positive and has trace \(N^{-1}\cdot N=1\), because the strip has exactly one row of \(N\) phase-space grid centers. The Gaussian Gram estimate just proved for a width-\(O(1/N)\) strip gives \(\|Q\|\le C N^{-1/2}\). Consequently \(\|P-Q\|\ge1-O(N^{-1/2})\); since both \(P,Q\) are positive contractions, this norm is at most one. For the trace norm use the test operator \(2P-I\), of norm one:
+\[
+ \|P-Q\|_1\ \ge\
+   \big|\operatorname{Tr}((2P-I)(P-Q))\big|
+           =2(1-\operatorname{Tr}(PQ))\ge2-O(N^{-1/2}).
+\]
+The upper bound is two by the triangle inequality and their positive traces one. This proves (7) by a concrete ordinary finite-quantization calculation. This strip example is not an assertion that the curved physical strip has this same rank-one Weyl symbol; it demonstrates why the two quantizations cannot simply be interchanged based only on equal area and positivity at this scale.
+
+In the physical fixed-point insertion theorem the r-date run criterion is geometric and exact for the true periodic roots. Its smoothed classical product analogue is precisely \(b_r\), supported on the critical strip just analyzed. The exact chronological \textbf{quantum} product is \(K_r\). Estimate (2) links the two quantizations only at a sufficiently short subcritical logarithmic duration; at \(r\sim\log N/\log\lambda_p\) its operator error need not tend to zero and its trace error is not controlled. The isotropic collapsed effect at that scale obeys (6), and the elementary example (7) rules out a generic critical-strip Weyl/anti-Wick replacement in operator or trace norm. A genuinely anisotropic or local hyperbolic quantum propagation estimate, together with a trace formula that preserves the actual run insertion through the Heisenberg return, is necessary to turn the exact quantum operator bound (5) into a bound for the selected signed orbit-run total. No such transfer is assumed, and the result does not settle the unmarked canonical plateau or the fine signed complement.
+
+
+\noindent\textbf{BGS-TRACE-2304.} \BgsSource{mathematics/fixed-map/native_frozen_protected_insertion_families_exact_completion_obstruction.md}{Proof source.}\par
+\subsection{Exact completion obstruction with protected insertion families frozen}
+
+\textbf{Research candidate for independent review. This is explicitly NONNATIVE, not a counterexample to the literal map.} Retain the true native W6 monodromy library on \(N=41^n\), \(\tau=10^{-80}\), the original exact positive half-density pressure, actual primitive/same-geometric modulus arrays, and the prescribed pressure prefix used in TRACE1223/1883. Fix any finite list of the verified protected balanced-insertion families from the fixed-\(k\) negative-sector theorem (each \(k\ge2\) fixed, each construction parameter \(b_k\) chosen sufficiently large), including both allocation families, all their visit sets, all bins, and all their actual primitive targets in the canonical clock band. The construction below preserves the \textbf{original complete monodromies and phases of every one of these targets exactly}. In particular every internal selected positive/negative, complete-bin residual, and complete same-source all-bin subtotal of these frozen families is exactly the same numerical signed quantity as in the actual native map.
+
+There exist phase multipliers of the remaining primitive monodromies, chosen separately at each dimension, with exact finite degree-\(N\) unitary characteristic polynomial closure and with the true determinant and exact pressure prefix, attaining both previously established canonical comparison scales
+\[
+ V_N^{\rm small}\longrightarrow0,\qquad
+ V_N^{\rm big}\asymp N/\log N .
+\]
+They retain all same-primitive matched determinants termwise, all real stability/pressure and diagonal modulus weights, and the numeric all-order marked-repeat cap of TRACE1223. The latter is not the actual auxiliary-dimension winding identity. Other cross-orbit phases are reassigned, so these constructions are not quantizations of the literal torus map. The conclusion is an information obstruction: the full chosen insertion-family signed data, exact unitary polynomial closure, pressure weights and numerical same-orbit caps together cannot force the unmarked canonical value. They do not prove anything about its true limit.
+
+\subsubsection{1. Reserve domination from the true half-density Gibbs law}
+
+We show that the geometric primitive targets of the fixed finite frozen list occupy at most a fixed small fraction \(\epsilon_0<1/10\) of the actual positive half-density mass at every canonical clock \(m\), for large \(N\). This uses the genuine intrinsic run marker, not counts of independent auxiliary phases.
+
+Set \(\phi=\log J^u F\), \(\psi=-\phi/2\) and \(P=P(\psi)>0\). Let \(\mu_\psi\) be the actual equilibrium Gibbs probability. In the fixed chart of the distinguished protected point \(p=(0,0)\), write \(\lambda_p=e^{\phi(p)}>5\), and set \(\theta=P+\phi(p)/2\). For any fixed sufficiently small Bowen radius \(\epsilon\), the actual Gibbs property gives
+\[
+ \mu_\psi(B_l(p,\epsilon))\asymp_\epsilon
+                e^{S_l\psi(p)-lP}=e^{-\theta l},             \tag{1}
+\]
+where \(B_l(p,\epsilon)\) is the set remaining within that radius of \(p\) for dates \(0,\ldots,l-1\). This is the ordinary equilibrium Gibbs property already used for the native half-density partition in TRACE1488. The constants can depend on the fixed map and chart.
+
+We need this comparison in the actual period-\(m\) positive rooted law \(\nu_m\) proportional to \(\Lambda_{m,z}^{-1/2}\) on geometric primitive roots. The actual W6 half-density law has relative \(1+O(1/N)\) difference from \(\nu_m\) on this band by TRACE1221 equations (2)--(3), since \(m\asymp N\); any uniform small probability bounds below transfer directly. The half-pressure normalization is \(e^{Pm}(1+O(e^{-cm}))\), as in TRACE802.
+
+Here is the periodic comparison used for rare events. Pull back \(\psi\) to the fixed finite mixing Markov shift, normalize its bounded Hölder future cohomologous potential by its pressure and Perron function so \(\mathcal L1=1\). Its invariant probability projects to \(\mu_\psi\), with fixed exponential Hölder spectral gap. Finite-to-one geometric/code-boundary discrepancies have exponentially small relative weight: on a bare finite rectangular partition only finitely many periodic rational points lie on boundary stable and unstable leaves (two distinct rational points cannot lie on the same irrational eigendirection); the actual conjugacy handles their images. Their weighted contribution is negligible. Proper-repeat geometric roots have total half-weight \(O(1)\) before \(e^{-Pm}\) normalization (TRACE802). Thus period-\(m\) estimates for normalized symbolic periodic words pass to \(\nu_m\) at exponentially small error.
+
+For a union of cylinders of length \(L=O(\log N)\), its indicator has sup bound one and polynomial-in-\(N\) fixed symbolic Hölder norm. If the cylinder window is two-sided, shift the mark by its common left offset to make it future-only, preserving the periodic means and every lag. For any fixed \(D>0\), these one-mark probabilities differ from \(\mu_\psi\) by \(O(N^{-D})\) uniformly \(m\asymp N\). Two such marks at cyclic separation between \(C_D\log N\) and \(m-C_D\log N\) have joint probability equal to the product of their \(\mu_\psi\) means up to \(O(N^{-D})\). To verify the bound directly, choose a cylinder depth \(j=C'_D\log N\ge L\), one representative future \(z_w\) for each cylinder \([w]\), and replace each periodic word \(u^\infty\) in that cylinder by its period-\(m\) predecessor word \(u\) followed by \(z_w\). All marks used through time \(m-1\) agree (the first \(m+j\) symbols agree), and the normalized potential error accumulated over \(m\) dates is \(O(\vartheta^j)\) by a geometric variation sum. This yields the two-mark expression
+\[
+ \sum_w \mathcal L^{m-t}\!\left[G_2\,\mathcal L^t(1_{[w]}G_1)\right](z_w)
+           +O(\vartheta^j).
+\]
+Apply the uniform Hölder gap at both indicated times; the number of cylinders, and each Hölder norm, are polynomial in \(N\). The error is \(O(\vartheta^j+N^C(\rho^t+\rho^{m-t}))\) for fixed \(\rho<1\), hence \(O(N^{-D})\) with the chosen depths and lag threshold. The main term is \(\mu_\psi(G_1)\mu_\psi(G_2)\). The one-mark case uses the whole \(m\)-step gap. Normalization by the unmarked periodic partition is harmless because its value is \(1+O(e^{-cm})\). This is the normalized periodic interpolation of TRACE1221 section 1 (and the same two-mark argument in the signed\_direct internal phase compensation theorem), here at the half-density real potential and for cylinder unions with growing logarithmic depth.
+
+For a physical \(r\)-date run in the fixed \(U_p^0\) box of the protected insertion theorem, cover it by the union of symbolic cylinders on \([-J,r+J]\) whose images intersect that event. A fixed sufficiently large buffer \(J\) ensures that all iterates through the run of any point in one such cylinder lie in a larger fixed Bowen radius about \(p\), still within the Gibbs scale. This follows by Hölder coding and agreement of the centered \(2J+1\) symbols at each date. The union has \(\mu_\psi\)-mass at most \(C e^{-\theta r}\) by (1), and covers the physical run event. Its \(\nu_m\)-mass has the same upper bound plus \(O(N^{-D})\). Here and below \(r=\lceil\log N/\log\lambda_p\rceil+b\).
+
+There is also a lower cylinder union contained in the exact marker event: the preceding date outside \(U_p^0\), the next \(r+1\) dates inside \(U_p^0\), and the subsequent date outside. Indeed choose fixed \(u,v\) in the strict interior of the two-sided aperture \(B_p\), and \(y=\Psi_p(u/\lambda_p^r,v)\). The chart segment \(y,Fy,\ldots,F^r y\) has all dates in \(U_p^0\) by fixed margins independent of \(r\) (the maximum stable coordinate is its initial one and maximum unstable coordinate the final one). Its predecessor and successor are outside with fixed margins by the two-sided aperture definition. A fixed small Bowen ball centered at \(F^{-1}y\) of length \(r+3\) thus lies inside the marker event, with a larger enclosing radius still inside that event. Its Gibbs mass is \(\gtrsim e^{-\theta r}\): the local segment coordinates decay from its two ends geometrically, so \(\sum_{j=0}^{r+2}\psi(F^j(F^{-1}y))=(r+3)\psi(p)+O(1)\) by Hölder continuity, with the two exterior dates contributing bounded terms. Cover the smaller such Bowen ball by symbolic cylinders on \([-J,r+3+J]\) intersecting it; with a fixed sufficiently large buffer their entire images lie in the larger Bowen ball and hence in the exact marker event. Their union has \(\mu_\psi\)-mass at least \(c e^{-\theta r}\) and is a valid lower test in the actual symbolic periodic law. This avoids any assumption of absolute continuity of the half-density measure or a smooth boundary collar.
+
+If \(\theta\ge\log\lambda_p\), the union bound over the \(m\) possible run starts gives
+\[
+  \nu_m\{\text{any }r\text{-date }U_p^0\text{ run}\}
+     \le Cm e^{-\theta r}+o(1)\le C'\lambda_p^{-b}+o(1).
+\]
+For each member of the finite frozen list take its fixed \(b\) sufficiently large that the sum of these bounds is below \(\epsilon_0/2\).
+
+If \(\theta<\log\lambda_p\), let \(\delta=1-\theta/\log\lambda_p>0\), a fixed number. Sample the lower exact-marker cylinder event at \(n=\lfloor m/H_N\rfloor\) dates \(jH_N\), where \(H_N=\lceil C_D\log N\rceil\) exceeds the cylinder lag threshold and the run duration. Every pair of sample dates has cyclic separation at least \(H_N\). The event count \(X\) has mean \(\gtrsim n e^{-\theta r}\asymp N^\delta/\log N\to\infty\), and variance bounded by \(C E X+O(n^2 N^{-D})\), from the Bernoulli diagonal and the uniform two-mark estimate just proved (choose fixed \(D\) sufficiently large). Chebyshev implies \(\nu_m(X\le1)=o(1)\), uniformly on the canonical band, even if \(\delta\) is tiny positive.
+
+Each frozen target by the intrinsic marker theorem has \textbf{exactly one} long \(p\)-run (of length \(r+1\) or \(r+2\)), and no other \(U_p^0\)-runs of length at least \(r\). Thus it can have at most one hit of the exact lower-marker event, and hence at most one sampled hit. The frozen target probability is \(o(1)\) in this second case for each of the finitely many fixed \(k,b\). Combining both cases and using the relative W6 half-weight comparison proves uniform mass below \(\epsilon_0\) for the frozen union, after increasing the fixed \(b\)'s if needed. These choices do not affect the sign, amplitude-ratio, or internal-bin conclusions of the previously verified insertion families.
+
+\subsubsection{2. Small phase adjustment of the entire nonfrozen reserve}
+
+At a canonical clock \(m\) set \(a_\gamma=m\beta_\gamma\), \(\zeta_\gamma=a_\gamma/|a_\gamma|\), \(B_m=\sum_{\gamma:m}|a_\gamma|\asymp e^{Pm}\). Let \(F_m\) be the frozen target subset (union over the fixed list), \(R_m\) the remaining primitive orbits. All \(a_\gamma\) are nonzero at these clocks by the original full-trace/ground comparison. The reserve mass \(Z_m=\sum_{R_m}|a_\gamma|\ge(1-\epsilon_0)B_m\).
+
+The actual half-density doubled phase cap at \(m\asymp N\) is
+\[
+ \left|\sum_{\gamma:m}|a_\gamma|\zeta_\gamma^2\right|\le C N .
+\]
+This is the actual auxiliary-dimension \(2N\) and W6 Wiener comparison of the native unitarity-consistent phase completion source section 3 equation (3), translated from rooted to geometric notation. Therefore the analogous reserve sum \(S_{2,R}=\sum_{R_m}|a_\gamma|\zeta_\gamma^2\) obeys \(|S_{2,R}|/Z_m\le\epsilon_0/(1-\epsilon_0)+o(1)<1/4\).
+
+For complex parameter \(u\) of modulus at most \(C_0N\), leave all \(\eta_\gamma=1\) on \(F_m\). On \(R_m\) use the unit phases
+\[
+ \eta_\gamma(u)=
+  \frac{1+2u\overline{\zeta_\gamma}/Z_m}
+       {|1+2u\overline{\zeta_\gamma}/Z_m|}.
+\]
+The real Taylor estimate of the normalized phase near one, as in the same cited equation (4), gives
+\[
+ \sum_{R_m}a_\gamma(\eta_\gamma(u)-1)
+   =u-\overline u\,S_{2,R}/Z_m+\mathcal R_m(u),
+ \quad \mathcal R_m(0)=0,\quad
+ \operatorname{Lip}\mathcal R_m\le C_{C_0}N/Z_m .
+\]
+Consequently any prescribed increment of modulus at most \(3N\) is realized exactly, by contraction on a sufficiently large fixed-radius-multiple \(C_0N\) disk. Moreover \(\sup_{R_m}|\eta_\gamma-1|\le C N/Z_m\) is exponentially small in \(m\).
+
+\subsubsection{3. Exact all-clock determinant completion and repeat caps}
+
+Use the low-energy target from TRACE1223 and the high-energy target from TRACE1883, both exact unitary comparison spectra with native determinant, identical pressure-prefix \(p'_m=p_m\) for \(m<q_N=\lfloor\log N/P\rfloor\), transition zeros \(q_N\le m<q_N+K\) and \(|p'_m|\le N\) for all later times. They also have the required two distinct canonical asymptotics. Perform the TRACE1223 period-by-period recursive scalar rephasing: primitive period \(m\) changes the trace at clock \(m\) by the corresponding rooted first sum, and all proper-repeat contributions to this clock have already been assigned. At clocks outside the canonical band there are no frozen targets, and use the exact bulk-plus-reserve realization of TRACE1223 section 5 (which depends only on the already assigned proper-repeat subtotal, not on how it was attained). In the canonical band use the small-angle reserve correction of section 2. The trace increment required from the original first sum is at most \(3N\) eventually: desired and original full unitary trace moduli are at most \(N\), and both the original and the previously reassigned proper-repeat masses in absolute value are \(O(1)\) at \(m\asymp N\). Indeed scalar phases preserve absolute repeat weights and the bound in TRACE1237 section 1 before its signed refinement is \(C e^{Cm/N^2}\sum_{d\le m/2}5^{-(m/2-d)}=O(1)\) on this band. Thus the exact recursive target matching succeeds. Every frozen primitive keeps its actual \(T_{\gamma,N}\) unaltered (not merely preserved relative phases).
+
+Absolute convergence in a small disk and equality of the complete trace sequences imply that the rephased W6 Fredholm product is exactly the finite target unitary characteristic polynomial as normalized analytic germs, as in TRACE1223. The ground moduli, transverse ratios, repeated absolute powers, all geometric diagonal contributions and equal-primitive multiplicity-matched ratio coefficients remain unchanged.
+
+At every changed period \(d\) in the canonical band, the small phase change also retains the numerical repeated-power cap. Write \(\ell_0=(\log\lambda)/2\). The ground bound in TRACE1223 section 5 is \(\max_\gamma|\alpha_\gamma|\le e^{-(\ell_0-.0002)d}\), with \(\sum_{\gamma:d}d|\alpha_\gamma|^2\le C e^{Cd/N^2}\). For each repeated power \(j\ge2\), each bare character \(J\) (modulus one), use \(|\eta_\gamma^j-1|\le j|\eta_\gamma-1|\) and \(|\operatorname{Tr}T_\gamma^j|\le C|\alpha_\gamma|^j\). The change of its complete rooted primitive marked sum has absolute value at most
+\[
+ C j N e^{-Pd+Cd/N^2}
+                       e^{-(\ell_0-.0002)(j-2)d}.
+\]
+Here \(Z_d\gtrsim e^{Pd-Cd/N^2}\) and the frozen phases are unchanged. The actual half-pressure bound TRACE1488 gives \(P\ge\ell_0-\delta_\tau\), \(\delta_\tau<10^{-6}\). Thus for sufficiently large \(N\) the previous bound is at most
+\(CjN e^{-(\ell_0-.001)(j-1)d}\), in the native numerical W17 scope. Add the existing native marked cap on the original primitive sum. Outside the canonical band the TRACE1223 comparison retains the marked primitive caps by its own construction, and the short protected prefix never changes. The same divisor summation as TRACE1223 section 5 restores the full numerical W17 bounds; equivalently the extra change in this band can be summed geometrically over \(d\) dividing the repeated clock, with the stronger exponential margin before replacing \(.001\) by its final cap. Exact geometric/auxiliary-dimension phase identities are not preserved, independently of these numerical inequalities.
+
+The proof works for a fixed finite list of selected protected families on their stated canonical clocks, not for unbounded \(k\) or a universal list of all possible physical phase relations. Source monodromies themselves need not be frozen unless they also belong to a protected target set; an identity relating their absolute phases to a frozen target may therefore change. The common source phase cancels from the internal selected pair products at issue. It shows the full explicitly frozen selected-sector signed data can coexist with radically different exact total canonical traces in nonnative completions. It cannot be used to contradict the literal native map's BGS conjecture; it isolates additional genuine cross-source relations as indispensable.
+
+\noindent\textbf{BGS-TRACE-2305.} \BgsSource{mathematics/fixed-map/native_global_secular_gram_anti_reflection_deficit.md}{Proof source.}\par
+\subsection{Global anti-reciprocal secular Gram reduction and
+condition-number
+obstruction}\label{dirac2305-0-global-anti-reciprocal-secular-gram-reduction-and-condition-number-obstruction}
+
+Use the original literal physical unitary \(U_N\), zero characteristic,
+\(\tau=10^{-80}\), \(N=41^n\), and the unchanged canonical weight \(w\).
+All algebra below applies to any finite \(N\ge2\) unitary, including
+multiplicities. It uses no random spectra, change of coupling or
+boundary average. The exact physical centered determinant ratio is the
+maintained TRACE1210/1212 ratio. The \textbf{global} simplification here
+deletes its artificial angular poles, cancels all numerator-seam
+derivatives, gives a single finite diagonal-polynomial channel for the
+\emph{complete} physical CUE form-factor deficit, and establishes an
+obstruction to near-isometry of the associated true secular Gram. It
+does not assert smallness of the remaining coefficients or the BGS
+limit.
+
+\subsubsection{1. Exact removal of the raw angular
+poles}\label{dirac2305-0-exact-removal-of-the-raw-angular-poles}
+
+Write \(D(z)=\det(I-zU)=\sum_{j=0}^N c_j z^j\), with
+\(c_j=c_N\overline{c_{N-j}}\) and \(|c_N|=1\). Write
+\(D(uT)/D(u)=\sum_{p\ge0} u^p F_p(T)\), \(F_0=1\), \(F_p(1)=0\) for
+\(p>0\). As in TRACE1210 the exact center-averaged actual germ is \[
+ Z(x,T,T')=\sum_{p\ge0}x^p F_p(T)\overline{F_p}(T'),\qquad
+ R=\frac{(1-xT)(1-xT')}{(1-x)(1-xTT')}.
+\] The bar conjugates coefficients only. For each fixed \(|x|<1\), \(Z\)
+is a polynomial of bidegree at most \(N\) in \(T,T'\) with analytic
+\(x\)-coefficients. The exact one-source margins are
+\(Z(x,T,1)=Z(x,1,T')=1\).
+
+Set \(A=(1-T)(1-T')\), \(B=(1-xT)(1-xT')\), \(C_0=(1-x)(1-xTT')\) and
+define the raw, divided normalized error \[
+ C_{\rm act}=\frac{Z/R-1}{A}.
+\] For \(0<x<1\), the physical center ratio at \(u=\sqrt x\) uses the
+variables \(C=\sqrt x\,T\), \(D'=\sqrt x\,T'\). Reflecting both
+determinant numerators by the exact self-inversive relation gives \[
+ Z(x,T,T')=x^N(TT')^N Z(x,1/(xT'),1/(xT)).                    \tag{1}
+\] It first holds for \(T,T'\ne0\), hence polynomially everywhere;
+analytic continuation in \(x\) gives the identity wherever the displayed
+substitution is defined. In particular at \(T=1/x\) the reflected
+negative argument is 1, so the exact one-source identity gives
+\(Z(x,1/x,T')=T'^N\), and similarly \(Z(x,T,1/x)=T^N\).
+
+The product \(B C_{\rm act}=(C_0 Z-B)/A\) is polynomial of bidegree at
+most \(N\): the numerator vanishes on \(T=1,T'=1\), allowing division by
+\(A\). At \(T=1/x\) its value is \[
+ (B C_{\rm act})(x,1/x,T')=\frac{(1-x)(1-T')T'^N}{(1-1/x)(1-T')}
+                            =-xT'^N,
+\] and similarly in the other variable. Thus adding \(x^{N+1}(TT')^N\)
+cancels both entire linear-factor residues. Dividing by \(B\) leaves the
+exact identity \[
+\boxed{\quad C_{\rm act}(x,T,T')=
+ P_N(x,T,T')-\frac{x^{N+1}(TT')^N}{(1-xT)(1-xT')},\qquad
+ \deg_T P_N,\deg_{T'}P_N\le N-1.\quad}                          \tag{2}
+\] Here \(P_N\) has analytic coefficients for \(|x|<1\) including zero:
+the left germ and added universal tail are analytic there, and for every
+\(0<|x|<1\) the degree bound just proved kills all higher Taylor
+coefficients in \(T,T'\). In particular (2) is also a formal series
+identity. Every positive \(x\)-degree \(p\) of \(P_N\) has
+\(r,s\le p-1\) in \(T^rT'^s\), by the original support of \(Z,R\),
+division by \(A\), and support of the universal tail. The raw pole at
+\(xT=1\) (and the companion line) is genuine; (2) removes it
+\textbf{exactly}, not by assuming an enlarged-radius analyticity of the
+raw normalized error. Its universal tail has \(r,s\ge N\), invisible to
+the boundary calculation below.
+
+\subsubsection{2. Anti-reciprocal finite polynomial and complete
+one-channel
+deficit}\label{dirac2305-0-anti-reciprocal-finite-polynomial-and-complete-one-channel-deficit}
+
+Set \(h=N-1\). Under \(S:(T,T')\mapsto(1/(xT'),1/(xT))\) we have
+\(A^S=B/(x^2TT')\), \(B^S=A/(TT')\), \(C_0^S=-C_0/(xTT')\). Insert (1)
+into the exact polynomial formula \(P_N=(C_0Z-B+x^{N+1}(TT')^N A)/(AB)\)
+from (2). Its numerator acquires the common factor
+\(-x^{-N-1}(TT')^{-N-1}\), and its denominator acquires
+\(x^{-2}(TT')^{-2}\). Consequently \[
+             P_N(x,T,T')=-x^h(TT')^h
+                                P_N(x,1/(xT'),1/(xT)).           \tag{3}
+\] For \(C_L(x)=[t^L]P_N(x,t,t)\) this gives \(C_h=0\) and
+\(C_{2h-L}(x)=-x^{h-L}C_L(x)\). Write \(C_L(x)=\sum_p c_{p,L}x^p\);
+these lowercase coefficients are distinct from the original secular
+coefficients \(c_j\). The complete deficit identity is \[
+\begin{split}
+ \sum_{m\ge1} x^m\bigl(|\operatorname{Tr}U^m|^2-\min(m,N)\bigr)
+   &=P_N(x,1,1)\\
+   &=\sum_{L=0}^{N-2}(1-x^{N-1-L})C_L(x).
+\end{split}\tag{4}
+\] Indeed the mixed derivative of \(Z\) at \(T=T'=1\) is
+\(\sum_m x^m|\operatorname{Tr}U^m|^2\), from
+\(F_p'(1)=-\operatorname{Tr}U^p\). The mixed derivative of \(R\) is
+\(x/(1-x)^2=\sum_m m x^m\). Since both germs equal one on either margin,
+\(C_{\rm act}(x,1,1)\) is their mixed derivative difference. The pole
+subtraction in (2) contributes \(x^{N+1}/(1-x)^2=\sum_{m>N}(m-N)x^m\),
+giving the first equality in (4). The second is exactly (3), pairing
+complementary coefficients on the finite diagonal. This does not depend
+on primitive-marker selection or on a matched-sector approximation.
+
+In particular the complete literal canonical deviation from the CUE
+reference is the single-channel coefficient sum \[
+ V_N-N^{-1}\sum_m w(m/N)
+ =N^{-2}\sum_{p\ge1}\sum_{L=0}^{N-2}
+       [w(p/N)-w((p+N-1-L)/N)]c_{p,L}.                         \tag{5}
+\] The canonical support is above 1. Only \(N/4<p<7N/4\) can contribute.
+By TRACE1210 the selected physical matched value differs from this
+reference by \(O(N^{-1})\), so (5) controls the actual triangular
+unmatched remainder up to that error. No mixed derivative, numerator
+seam, or independent \(T,T'\) coefficient array needs to be bounded in
+(5).
+
+For perspective, the exact general unmatched boundary formula extends
+the TRACE1212 wedge identity. If \(E=(Z-Z_{\rm match})/R\), then by its
+one-source margins \(E=(1-T)(1-T')C\). In this paragraph set
+\(c_{p,L}=[x^p t^L]C(x,t,t)\) and
+\(b_{p,L}=[x^p t^L](T\partial_T T'\partial_{T'} C)(x,t,t)\) for this
+\emph{unmatched} \(C\). Put \(w_p=w(p/N)\), \(W_p^+=\sum_{m>p}w_m\).
+Double forward differences of the TRACE1210 monomial response give its
+exact weighted unmatched value multiplied by \(N^2\) as \[
+\sum_{p\ge1}\left\{\sum_{L\le N-2}(w_p-w_{p+N-L-1})c_{p,L}
+                         +W_p^+ S_p+w_p T_p\right\},
+\] where \[
+\begin{split}
+ S_p={}&b_{p,N}-2b_{p,N-1}+b_{p,N-2}
+             +(N-1)c_{p,N-2}-(N-2)c_{p,N-1},\\
+ T_p={}&b_{p,N}-b_{p,N-1}-(N-1)c_{p,N-1}.
+\end{split}
+\] Indeed for \(p<m\), the min kernel \(h(L)=\min(m-p,(N-L)_+)\) has
+second forward difference \({\bf1}_{L=N-1}-{\bf1}_{L=N-(m-p)-1}\). The
+separate seam \(rs{\bf1}_{L=N}\) contributes \(rs\) at \(L=N\),
+\(-2rs-L\) at \(L=N-1\), and \((r+1)(s+1)\) at \(L=N-2\). For \(p=m\),
+the kernel \(rs{\bf1}_{L\le N}\) has mixed forward difference 1 on
+\(L\le N-2\), \(-rs-L\) at \(L=N-1\), and \(rs\) at \(L=N\). This gives
+the formula including all seams. In the actual normalized-reference case
+replace \(C\) by \(C_{\rm act}\), whose universal tail is invisible
+here. The exact symmetry (3) makes \(c_{p,N-1}=b_{p,N-1}=0\) and \[
+ b_N(x)=-x[b_{N-2}(x)+(N-1)C_{N-2}(x)].
+\] Thus \(S(x)=(1-x)D_*(x)\), \(T(x)=-xD_*(x)\),
+\(D_*=b_{N-2}+(N-1)C_{N-2}\), and the entire weighted seam term
+telescopes to zero (as does the individual-clock seam). This is an
+explicit alternate derivation of the no-seam identity in (5), not an
+assumption of unmatched coefficient smallness.
+
+\subsubsection{3. Exact finite Gram, further factorization and
+directional
+criterion}\label{dirac2305-0-exact-finite-gram-further-factorization-and-directional-criterion}
+
+Let \(G=(Z-1)/A\). Its coefficient matrix for fixed real \(0<x<1\) is
+positive semidefinite because \[
+ G(x,T,T')=\sum_{p\ge1}x^p G_p(T)\overline{G_p}(T'),\qquad
+ G_p(T)=F_p(T)/(1-T).
+\] In fact \(G\) has bidegree at most \(h\). Its coefficients are the
+Gram of physical secular prefix tails: with
+\(D_{\le r}(z)=\sum_{j=0}^r c_j z^j\), \(z=\sqrt x e^{i\theta}\), \[
+ G_{rs}(x)=\int\left(\frac{D_{\le r}(z)}{D(z)}-1\right)
+              \overline{\left(\frac{D_{\le s}(z)}{D(z)}-1\right)}
+                                     \frac{d\theta}{2\pi},
+ \qquad 0\le r,s\le h .
+\] This follows simply by Parseval in \(z\); the coefficients of the
+analytic tail at positive degree \(p\) are the cumulative coefficients
+of \(F_p\). Equivalently they are the signed Schur hook characters
+\((-1)^r s_{(p-r,1^r)}(U)\) when \(r\le\min(p,N)-1\), zero otherwise, by
+the already maintained TRACE1231 hook identity. In particular for the
+lower diagonal channel \(L\le N-2\) no universal tail is present and \[
+ C_L(x)=[t^L]\left(G(x,t,t)-\frac{x Z(x,t,t)}{(1-x t)^2}\right).    \tag{6}
+\] This uses \(R^{-1}=1-xA/B\) and retains the actual signed Gram
+difference rather than replacing mixed hooks by unsigned dimensions.
+
+By (3), \(P_N\) vanishes identically on \(xTT'=1\), so
+\(P_N=(1-xTT')\mathcal L_N\) with \(\mathcal L_N\) polynomial of
+bidegree at most \(N-2\). To see divisibility directly for \(x\ne0\),
+substitute \(T'=1/(xT)\) into (3); zero on that hypersurface implies
+divisibility by the irreducible linear-in-\(T'\) factor. At \(x=0\) the
+analytic-coefficient extension follows from division by a constant-one
+germ and the degree bound. The resulting polynomial is self-reciprocal
+of degree parameter \(N-2\). The identity
+\(B=xA+(1-x)C_0/(1-x)=xA+(1-x)(1-xTT')\) yields the particularly simple
+exact Gram formula \[
+ \mathcal L_N(x,T,T')=
+ \frac{(1-x)G(x,T,T')-x\sum_{j=0}^{N-1}(xTT')^j}
+              {(1-xT)(1-xT')}.                                \tag{7}
+\] The numerator, and the quotient as kernel on \(T'=\overline T\), are
+differences of two positive semidefinite Gram kernels, not generally
+positive. Indeed the Hermitian coefficient matrix of \(P_N\), scaled on
+both sides by \(\operatorname{diag}(x^{-r/2})\), is equal to minus its
+transpose conjugated by the coordinate-reversal matrix, by (3). Its
+positive and negative inertia are equal (an antiunitary involution sends
+a real eigenvalue to its negative), so it cannot be positive
+semidefinite unless it vanishes. For odd \(N\) it has a null direction.
+No sign inequality for the complete signed deficit is implied.
+
+Define the positive Gram matrix \[
+ {\cal G}_N(x)=\frac{1-x}{x}\operatorname{diag}(x^{-r/2})G(x)
+                                \operatorname{diag}(x^{-r/2}),\quad 0\le r\le h .
+\] Here \(G(x)\) means its coefficient matrix \((G_{rs}(x))\), not the
+evaluation \(G(x,T,T')\). Evaluation of the numerator in (7) at
+\(T'=1/x\) gives the exact eigenvector \[
+ {\cal G}_N(x)v=v,\qquad v_r=x^{-r/2}.
+\] Indeed \(G(x,T,1/x)=x/(1-x)\sum_{j=0}^{h}T^j\). Set \(u_r=x^{r/2}\).
+Evaluation of (7) and (4) gives the exact scalar criterion \[
+ \sum_m x^m(|p_m|^2-\min(m,N))
+       =\frac{x}{1-x}\,u^*({\cal G}_N(x)-I)u .                   \tag{8}
+\] Thus at \(x=e^{-a/N}\), \(a>0\), its normalized absolute deficit is
+at most \(b_N(a)\|{\cal G}_N(x)-I\|_{\rm op}\) where
+\(b_N(a)=x(1-x^N)/(N^2(1-x)^2)\to(1-e^{-a})/a^2\). A directional
+estimate \(N^{-1}u^*({\cal G}_N-I)u\to0\) at every \(a>0\) would give
+full positive Abel convergence to the CUE reference. Positivity of the
+actual scaled form-factor measure then gives convergence against compact
+continuous weights: after multiplication by \(e^{-a t}\), finite
+measures have their Laplace transforms converging, including total mass,
+and these transforms determine the measure. In particular this would
+imply the canonical scalar limit. Merely controlling the radius of a
+physical transfer operator does not bound this distinguished Gram
+direction.
+
+A stronger directional test than the scalar, but far weaker than Gram
+near-isometry, is \(N^{-1}\|({\cal G}_N-I)u\|^2\to0\). Its individual
+row coordinates have a direct physical finite formula with no two-hook
+sum. Let \(S_r(x)=\sum_{p\ge1}x^p [T^r]G_p(T)\,\overline{p_p}\). Since
+\(\sum_r[T^r]G_p(T)=p_p\) and the scalar series converges for \(x<1\),
+\[
+S_r(x)=\sum_i \left(\frac{D_{\le r}(x\overline{\lambda_i})}
+                            {D(x\overline{\lambda_i})}-1\right),\qquad
+[({\cal G}_N-I)u]_r=x^{-r/2}\left(\frac{1-x}{x}S_r(x)-x^r\right).
+\] The first identity is the generating function of the actual secular
+prefix tail evaluated at each actual radially contracted eigenangle. For
+a simple spectrum its partial fraction expansion is
+\(D_{\le r}(z)/D(z)=\sum_j a_{rj}/(1-\lambda_j z)\) with
+\(a_{rj}=-\lambda_j D_{\le r}(\overline{\lambda_j})/D'(\overline{\lambda_j})\).
+These complex weights obey both exact margins \(\sum_j a_{rj}=1\)
+(evaluate at zero) and \(\sum_r a_{rj}=1\) (use
+\(\sum_{r=0}^{N-1}D_{\le r}(z_j)=-z_jD'(z_j)\) at every root \(z_j\)).
+Hence
+\(S_r(x)=\sum_j a_{rj}\sum_i x\lambda_j\overline{\lambda_i}/(1-x\lambda_j\overline{\lambda_i})\).
+At each fixed simple dimension, \((1-x)S_r(x)\to1\) as \(x\uparrow1\) by
+the exact row margin. Uniform control of the non-diagonal radial
+contributions and of these secular-prefix weights as \(x=e^{-a/N}\) is
+not provided by fixed-dimensional simplicity or this residue identity.
+
+The distinguished direction can itself be projected onto \(v^\perp\) in
+(8) since \(({\cal G}_N-I)v=0\). Without any norm assumption positivity
+gives the exact universal Abel lower
+\(\sum_m x^m|p_m|^2\ge N^2x^N/(1-x^N)\), by retaining the
+\(v\)-component of \(u\); indeed the full Abel sum equals
+\(x u^*{\cal G}_N u/(1-x)\), \(\langle v,u\rangle=N\), and
+\(\|v\|^2=x^{1-N}(1-x^N)/(1-x)\). A strictly positive dimensional
+estimate on the remaining directional component is not supplied by this
+lower.
+
+\subsubsection{4. The Gram near-isometry condition is impossible over
+two
+radii}\label{dirac2305-0-the-gram-near-isometry-condition-is-impossible-over-two-radii}
+
+The tempting sufficient condition \(\kappa({\cal G}_N(e^{-a/N}))\to1\)
+for every \(a>0\) is actually impossible for \textbf{any} sequence of
+unitary matrices, including this native map. Here \(\kappa\) is the
+condition number of the positive Gram; singular matrices have
+\(\kappa=+\infty\).
+
+To show this, the prefix tails \((D_{\le r}/D-1)=-\sum_{j>r} c_j z^j/D\)
+are obtained from the \(N\) functions \(z^j/D(z)\), \(1\le j\le N\), by
+a triangular coefficient matrix of determinant of absolute value
+\(\prod_{j=1}^N|c_j|\). The Gram of the latter functions has determinant
+\(x^{N(N+1)/2}\) times the order-\(N\) Toeplitz determinant of
+\(|D(\sqrt x e^{i\theta})|^{-2}\). By Heine's determinant integration
+formula and the ordinary Schur Cauchy identity, this Toeplitz
+determinant is exactly \[
+ \prod_{i,j=1}^N(1-x\lambda_i\overline{\lambda_j})^{-1}
+                  =\exp\left(\sum_{m\ge1}\frac{x^m|p_m|^2}{m}\right),
+\] where \(p_m=\operatorname{Tr}U^m\), \(\lambda_i\) are its
+eigenvalues. For clarity, write \(a_i=\sqrt x\,\lambda_i\), expand
+\(\prod_{i,j}(1-a_i z_j)^{-1}\) into Schur polynomials over \(N\)
+unit-circle variables, integrate the product with its conjugate using
+Schur orthogonality in the Heine integral, and apply Cauchy again.
+Absolute convergence holds since \(|a_i|<1\). The two diagonal
+rescalings in \({\cal G}_N\) cancel the powers of \(x\), giving the
+exact Gram determinant \[
+ \det{\cal G}_N(x)=(1-x)^N\left|\prod_{j=1}^N c_j\right|^2
+                      \exp\left(\sum_{m\ge1}\frac{x^m|p_m|^2}{m}\right).
+                                                                    \tag{9}
+\] If any \(c_j=0\), this Gram is singular at every radius and the
+asserted near-isometry already fails. Otherwise put
+\(f_N(a)=N^{-1}\log\det{\cal G}_N(e^{-a/N})\) and
+\(\mu_N(a)=N^{-2}\sum_m e^{-am/N}|p_m|^2\). All sums converge absolutely
+and may be differentiated on compact positive \(a\)-ranges at fixed
+\(N\). Then (9) implies \[
+ f_N'(a)=\frac{e^{-a/N}}{N(1-e^{-a/N})}-\mu_N(a).
+\] Let
+\(K_N=\max(\kappa({\cal G}_N(e^{-1/N})),\kappa({\cal G}_N(e^{-2/N})))\).
+The exact eigenvalue 1 shows that, when finite, all Gram eigenvalues at
+both radii lie between \(K_N^{-1}\) and \(K_N\), hence
+\(|f_N(1)|,|f_N(2)|\le\log K_N\). Equation (8) and the upper eigenvalue
+give \(\mu_N(1)\le K_N b_N(1)\). Because \(\mu_N(a)\) is decreasing, \[
+ \log(1+e^{-1/N})-2\log K_N
+       \le\int_1^2\mu_N(a)\,da\le\mu_N(1)\le K_N b_N(1).          \tag{10}
+\] The first term follows by integration of \(f_N'\). Since
+\(b_N(1)\to1-e^{-1}\) and \(\log2>1-e^{-1}\), (10) precludes
+\(K_N\to1\); for example \(\liminf K_N\ge1.01\) (use \(\log 2>.69\),
+\(1-e^{-1}<.64\), \(2\log(1.01)\le.02\)). More generally for any fixed
+\(0<a<b\), putting
+\(K_N(a,b)=\max(\kappa({\cal G}_N(e^{-a/N})),\kappa({\cal G}_N(e^{-b/N})))\),
+the same argument gives the exact necessary inequality \[
+\log\frac{1-e^{-b/N}}{1-e^{-a/N}}\le 2\log K_N(a,b)+(b-a)K_N(a,b)b_N(a).
+\] For each arbitrarily large fixed \(M>1\), choose sufficiently large
+fixed \(a\) and \(b=a^{3/2}\). The left limiting value \(\frac12\log a\)
+exceeds \(2\log M+(b-a)M(1-e^{-a})/a^2\), so
+\(\liminf_N K_N(a,b)\ge M\). Thus no fixed condition bound can hold
+simultaneously over all positive fixed Abel radii. If instead the full
+positive Abel CUE law were established, (9) would imply
+\(f_N(b)-f_N(a)\to\int_a^b[1/t-(1-e^{-t})/t^2]dt\); monotonicity bounds
+the integrated positive transforms on the compact radius interval. This
+is a geometric-mean spectral determinant variation, not a result
+inferred from the canonical compact statistic alone.
+
+Thus Gram near-isometry is not even a possible necessary surrogate for
+BGS. The directional scalar in (8) can vanish while other Gram modes
+retain a nontrivial spread. What is required is a genuine bound on that
+direction, not the full condition number.
+
+\textbf{Exact remaining global target.} A sufficient non-tautological
+coefficient budget for the compact canonical limit is
+\((\sum_{L\le N-2}\sum_{N/4<p<7N/4}|c_{p,L}|^2)^{1/2}=o(N)\), directly
+from (5) and Cauchy. It would follow for instance from an \(o(N)\) Hardy
+\(L^2\) norm of the lower diagonal polynomial channel on
+\(|x|=e^{-a/N},\,|t|=1\) for one fixed \(a>0\). The exact pole removal
+(2) makes the angular polynomial entire rather than assuming a false
+contour extension, but supplies no such norm bound. The transfer radius
+by itself cannot give it: the actual complete adjoint restricted off its
+commutant is normal with radius 1 and condition number 1, its
+eigenvalues are the true unit-modulus phase differences, and trace
+cancellation depends on their arguments. Nor does ordinary transfer
+conditioning imply the much stronger, actually impossible two-radius
+Gram near-isometry (10). No signed inter-source compensation estimate
+yielding (5) tending to zero, canonical BGS conclusion, or Sine law is
+asserted.
+
+\noindent\textbf{BGS-TRACE-2306.} \BgsSource{mathematics/fixed-map/native_reciprocal_schur_radial_terminal_collar.md}{Proof source.}\par
+\subsection{Native reciprocal Schur radial entropy and logarithmic terminal collar}\label{dirac2306-0-native-reciprocal-schur-radial-entropy-and-logarithmic-terminal-collar}
+
+For the literal physical $U_N$, zero characteristic, fixed $\tau=10^{-80}$, $N=41^n$, set $D(z)=\det(I-zU_N)=\sum_j c_jz^j$, $p_m=\operatorname{Tr}U_N^m$. Fix a compact interval $I=[a_0,a_1]\subset(0,\infty)$, $r=e^{-a/(2N)}$, $x=r^2$. All estimates below are uniform for $a\in I$. The positive radial logarithmic energy is $E_N(a)=\sum_{m\ge1}x^m|p_m|^2/m$, and the complete unmarked positive Abel energy is $\mu_N(a)=N^{-2}\sum_{m\ge1}x^m|p_m|^2$. No averaging of the physical pin is introduced.
+
+There is a finite positive reciprocal measure $d\nu=|D(r e^{it})|^{-2}dt/(2\pi)$. Its monic OPUC have reversed polynomials $Q_d$, with $Q_0=1$ and $Q_N=D(rz)$. Write $b_d=[z^d]Q_d$ and $\ell_d=-\log(1-|b_d|^2)$, $d=1,\ldots,N$. Thus $-b_d$ is the standard Verblunsky parameter of index $d-1$. Then
+\[
+E_N(a)=\sum_{d=1}^N d\ell_d(a),\qquad
+\log H_N(a)=\sum_{d=1}^N\ell_d(a),\qquad
+H_N(a)=\int|D(r e^{it})|^{-2}\frac{dt}{2\pi}.
+\tag{1}
+\]
+The universal last reflection satisfies $\ell_N=-\log(1-e^{-a})$. More significantly, there is $c>0$ independent of $N,a$ such that $K=\lfloor c\log N\rfloor$ obeys
+\[
+\max_{N-K\le d<N}|b_d(a)|\le C N^{-3/4},\qquad
+\sum_{d=N-K}^{N-1}d\ell_d(a)=O(N^{-1/2}\log N).
+\tag{2}
+\]
+This is an actual native, uniform-in-radius pressure-prefix theorem, not an ensemble comparator. In particular every order-$N$ excess above the exact clock logarithmic energy is supported on Schur elimination depths exceeding $K$. The proof does not estimate those deeper coefficients. The reciprocal measure depends on $a$; it is not the random cyclic-vector spectral measure on the original eigenangles.
+
+\subsubsection{1. Exact radial entropy and reflection recursion}\label{dirac2306-0-exact-radial-entropy-and-reflection-recursion}
+
+The zeros of $D(rz)$ lie strictly outside the unit disk, and its reciprocal has a convergent analytic power series on a neighborhood of the closed unit disk. Put $Q^*(z)=z^d\overline{Q(1/\bar z)}$ for a polynomial of degree parameter $d$. The monic polynomial $\Phi_N=Q_N^*$ has squared $\nu$ norm exactly 1 and is orthogonal to $z^j$ for $j<N$: their inner product is the circle mean of $z^{N-j}/D(rz)$, zero by analyticity. Thus $Q_N$ is exactly the reversed monic orthogonal polynomial of degree $N$. All lower monic orthogonal polynomials exist uniquely, by the strictly positive continuous weight.
+
+The standard backward finite recurrence follows directly from orthogonal projection:
+\[
+ Q_{d-1}=(Q_d-b_d Q_d^*)/(1-|b_d|^2),\qquad
+ \sigma_d=\sigma_{d-1}(1-|b_d|^2),\quad
+ \sigma_j=\|\Phi_j\|_{L^2(\nu)}^2.
+\tag{3}
+\]
+Indeed $\Phi_d$ is $z\Phi_{d-1}$ plus a scalar multiple of $\Phi_{d-1}^*$: both are orthogonal to $z,\dots,z^{d-1}$, and the difference is a polynomial of degree at most $d-1$ in that one-dimensional orthogonality space. The constant term of $\Phi_d$ is $\bar b_d$, while $\Phi_{d-1}^*(0)=1$, so that scalar is $\bar b_d$. Reversal yields $Q_d=Q_{d-1}+b_d z\Phi_{d-1}$. Subtraction in (3) follows by conjugate reversal. The decomposition $z\Phi_{d-1}=\Phi_d-\bar b_d\Phi_{d-1}^*$ is orthogonal since $\Phi_d$ is orthogonal to all degrees less than $d$, proving the norm relation and $|b_d|<1$. Hence $\sigma_N=1$ implies $\sigma_j=\prod_{d=j+1}^N(1-|b_d|^2)^{-1}$. Gram--Schmidt gives $\det T_N(\nu)=\prod_{j=0}^{N-1}\sigma_j$. The exact reciprocal Toeplitz determinant identity (the Heine--Schur Cauchy identity in the independent global secular Gram theorem) is
+\[
+\det T_N(\nu)=\prod_{i,j=1}^N(1-x\lambda_i\overline{\lambda_j})^{-1}=\exp E_N(a),
+\]
+where $\lambda_i$ are the eigenvalues with multiplicity. For completeness, the Heine integral is the Haar $U(N)$ integral of the product of reciprocal determinants with arguments $r\lambda_i$ and their conjugates. Expand each by the Schur Cauchy identity, integrate by Schur orthogonality, and sum by Cauchy again. Absolute convergence on the circle follows for $r<1$. This gives (1), since $\sigma_0=H_N$. No normalization of $\nu$ is required.
+
+The constant term of each $Q_d$ is 1. Unitarity gives $c_{N-j}=c_N\bar c_j$, $|c_N|=1$, and $b_N=c_Nr^N$. In particular the first elimination has explicit coefficients
+\[
+ [z^j]Q_{N-1}=c_j r^j\frac{1-r^{2(N-j)}}{1-r^{2N}},
+ \qquad 0\le j<N.\tag{4}
+\]
+For $j=N-1-s$ its magnitude is bounded by $C(s+1)|c_{s+1}|/N$, uniformly on $I$. For low $j$ it is at most $C|c_j|$.
+
+\subsubsection{2. Uniform native bound after logarithmically many backward steps}\label{dirac2306-0-uniform-native-bound-after-logarithmically-many-backward-steps}
+
+The actual W6 pressure-prefix bound TRACE-632, equation (C4) of the physical native raw clock pressure-prefix proof, gives $|p_m|\le Ce^{Pm}$ for $1\le m<q=\lfloor\log N/P\rfloor$, $P>0$. Choose fixed $R=e^{-P-1}$ and $\rho=R/2$. For every $j<q$, the Newton generating identity gives
+\[
+ c_j=[z^j]\exp\left(-\sum_{m=1}^{q-1}p_mz^m/m\right).
+\]
+The truncated exponential has modulus at most $\exp(C\sum_{m\ge1}e^{-m}/m)=C_0$ on $|z|=R$. Thus $|c_j|\le C_0R^{-j}$ for $j<q$, and the sum of $(j+1)|c_j|\rho^j$ over any range $j<q$ is bounded independently of $N$. This is the only native asymptotic input.
+
+Let $K=\lfloor c\log N\rfloor<q-2$, with $c$ to be decreased. For $d=N-i$, $1\le i\le K$, define
+\[
+ L_i=\sum_{j=0}^{K-i}|[z^j]Q_d|\rho^j,\qquad
+ H_i^\sharp=\sum_{j=0}^{K-i}|[z^{d-j}]Q_d|\rho^j .
+\]
+These are two coefficient edges of the true secular eliminant, not the Hardy norm $H_N$. Equation (4) and the pressure coefficient bound imply $L_1\le M$, $H_1^\sharp\le M/N$, with $M\ge1$ independent of $N,a$. Since $|b_d|\le H_i^\sharp$, (3) gives for $i<K$,
+\[
+ L_{i+1}\le\frac{L_i+(H_i^\sharp)^2}{1-(H_i^\sharp)^2},\qquad
+ H_{i+1}^\sharp\le
+ \frac{H_i^\sharp(1+L_i)}{\rho(1-(H_i^\sharp)^2)}
+ \tag{5}
+\]
+whenever $H_i^\sharp<1$. For the second inequality the shifted high edge uses coefficient degree $d-1-j$, whose rank from the old top is $j+1$; the reflected low edge uses $j+1$ as well, hence precisely $\rho^{-1}$. For the first inequality low rank $j$ is paired with top rank $j$ and no shift. All required ranks are at most $K-i$.
+
+Choose $A=2(1+2M)/\rho$ and $c>0$ sufficiently small that $c\log A\le1/4$ and $c<1/(2P)$. Inductively $L_i\le2M$, $H_i^\sharp\le MA^{i-1}/N\le MN^{-3/4}$: under this high bound the first inequality in (5) gives $L_{i+1}+1\le(L_i+1)/(1-M^2N^{-3/2})$, so for $K=O(\log N)$ its total inflation factor is $1+O(N^{-3/2}\log N)$. This closes the low bootstrap for all large $N$. The denominator in the second inequality is at least $1/2$, closing the high bootstrap. This includes the edge with $K-i=0$ at $i=K$, so $|b_d|$ obeys (2). For large $N$, $-\log(1-|b_d|^2)\le2|b_d|^2$, giving the energy bound in (2).
+
+\subsubsection{3. Fixed backward depths recover the literal low traces}\label{dirac2306-0-fixed-backward-depths-recover-the-literal-low-traces}
+
+For every fixed integer $i\ge1$, a stronger complex statement holds uniformly on $I$:
+\[
+ N b_{N-i}=-\eta_N(a)\overline{p_i}+O_i(N^{-1}),\qquad
+ \eta_N(a)=c_N\frac{a e^{-a/2}}{1-e^{-a}}.
+\tag{8}
+\]
+All low secular coefficients at fixed rank are uniformly bounded by the pressure estimate. At the first step, (4) gives
+\[
+ N[z^{N-1-j}]Q_{N-1}=\eta_N(a)(j+1)\overline{c_{j+1}}+O_j(N^{-1}),
+ \quad [z^j]Q_{N-1}=c_j+O_j(N^{-1})
+\]
+for fixed $j$. At each subsequent fixed-depth elimination, the low coefficients remain $c_j+O(N^{-1})$ by (3), and the top coefficients remain $O(N^{-1})$. In the leading high coefficient, divide by the nonzero $\eta_N(a)$, bounded away from zero on $I$, and multiply by $N$. Formula (3) then changes the high-rank generating series $F$ into $(F-F(0)C)/z$, up to $O(N^{-1})$ in each fixed rank, where $C(z)=\sum_{j\ge0}\bar c_jz^j$. The initial series is $C'(z)$. Consequently extraction of successive constants is ordinary power series division of $C'$ by $C$, whose coefficient at degree $i-1$ by the Newton identity is $-\bar p_i$. This proves (8) with only finitely many bounded coefficients at each fixed $i$. In particular a finite nonzero protected trace does imprint the terminal radial Schur reflection, but contributes only on the unnormalized scale $O(N^{-1})$ to (1). It does not produce order-$N$ excess there.
+
+\subsubsection{4. Exact consequence for the global secular Gram radial variation}\label{dirac2306-0-exact-consequence-for-the-global-secular-gram-radial-variation}
+
+Use the global actual secular Gram determinant identity
+\[
+ f_N(a)=N^{-1}\log\det{\cal G}_N(e^{-a/N})
+ =\log(1-e^{-a/N})+\frac2N\sum_{j=1}^N\log|c_j|+\frac{E_N(a)}N
+\]
+when no $c_j$ vanishes. The radial differences below have the same direct meaning even if some $c_j$ vanish: subtract the shared secular-product term, or use (1) directly. Write
+\[
+ B_N^{\rm deep}(a)=\frac1N\sum_{d=1}^{N-K-1} d\ell_d(a)\ge0.
+\]
+Then uniformly on I,
+\[
+ \frac{E_N(a)}N=-\log(1-e^{-a})+B_N^{\rm deep}(a)+O(N^{-3/2}\log N).
+ \tag{6}
+\]
+Since $E_N'(a)/N=-\mu_N(a)$ exactly, for $a<b$ in $I$,
+\[
+ \int_a^b\mu_N(t)dt=
+ \log\frac{1-e^{-b}}{1-e^{-a}}+B_N^{\rm deep}(a)-B_N^{\rm deep}(b)
+ +O(N^{-3/2}\log N).\tag{7}
+\]
+This is an exact finite elimination mechanism for the normalized radial variation, with a negligible entire terminal pressure collar. No termwise derivative of the error is needed. The clock baseline corresponds to all $b_d=0$ for $d<N$.
+
+Equation (1) also gives $E_N/N\le\log H_N$; thus a genuine uniform reciprocal Hardy bound $H_N(a)\le C_a$ at the actual Planck radius would suffice for positive Abel tightness at slightly larger $a$, via monotonicity of $\mu_N$ and integration over a fixed interval. But the known positive reciprocal contour weighted tails in TRACE-2243 are controlled by the inverse derivative mass $Z=\sum_j|P'(\lambda_j)|^{-2}$ rather than an absolute bound on $H_N$. They yield $H_N(a)\le C_aNZ$ by geometric summation of its dyadic frequency estimates (including the low block beginning at $N/2$); no $O(1)$ bound on $NZ$ is known. The unitarity-consistent W6 pressure-prefix bound supplies (2), not the deep Schur budget. Equations (6)--(7) precisely isolate the remaining radial target without imposing a false all-Gram near-isometry condition. It remains open whether $B_N^{\rm deep}(a)=O(1)$ for the actual pin, or whether its radial variation approaches the CUE value.
+
+\endgroup

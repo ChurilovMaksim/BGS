@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2238 registered claims; latest TRACE: BGS-TRACE-2301.**
-Proved at stated scope: 2167; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2243 registered claims; latest TRACE: BGS-TRACE-2306.**
+Proved at stated scope: 2172; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2306](mathematics/fixed-map/registration_trace_2306.md) | Native reciprocal Schur radial energy and negligible logarithmic terminal collar | proved |
+| [BGS-TRACE-2305](mathematics/fixed-map/registration_trace_2305.md) | Exact global anti-reciprocal secular polynomial and directional Gram deficit with universal conditioning obstruction | proved |
+| [BGS-TRACE-2304](mathematics/fixed-map/registration_trace_2304.md) | Exact nonnative determinant completion obstruction preserving protected physical insertion families | proved |
+| [BGS-TRACE-2303](mathematics/fixed-map/registration_trace_2303.md) | True chronological quantum aperture norm bound and critical classical mark obstruction | proved |
+| [BGS-TRACE-2302](mathematics/fixed-map/registration_trace_2302.md) | Exact native critical fixed-point run Poisson retention and lattice-sensitive signed Gram normalization | proved |
 | [BGS-TRACE-2301](mathematics/fixed-map/registration_trace_2301.md) | Exact operator-uniform Heisenberg dephasing void equivalence and nuclear assignment/Hessian response | proved |
 | [BGS-TRACE-2300](mathematics/fixed-map/registration_trace_2300.md) | Protected p/q balanced native insertion directly yields negative polynomial sectors at the same clock | proved |
 | [BGS-TRACE-2299](mathematics/fixed-map/registration_trace_2299.md) | Actual same-source internal cross-bin compensation for every fixed insertion multiplicity | proved |
@@ -139,11 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2293](mathematics/fixed-map/registration_trace_2293.md) | Uniform actual critical half-density pressure saturation in every N-clock window | proved |
 | [BGS-TRACE-2292](mathematics/fixed-map/registration_trace_2292.md) | Sparse physical Hölder scalar cocycle retuning rigidity for exact all-lap W6 traces | proved |
 | [BGS-TRACE-2291](mathematics/fixed-map/registration_trace_2291.md) | Sharp square-root charged-cardinality threshold for unweighted void jets and exact geometric moment ambiguity | proved |
-| [BGS-TRACE-2290](mathematics/fixed-map/registration_trace_2290.md) | Quantitative multicarrier Bragg convolution and phase coherence at critical unit void | proved |
-| [BGS-TRACE-2289](mathematics/fixed-map/registration_trace_2289.md) | Radial logarithmic unit-void energy cost, complete off-integer profile barrier and exact clipped rank geometry | proved |
-| [BGS-TRACE-2288](mathematics/fixed-map/registration_trace_2288.md) | Actual single-void cardinality-two pair readout and quantitative physical signed pair moment stability | proved |
-| [BGS-TRACE-2287](mathematics/fixed-map/registration_trace_2287.md) | Explicit individual second-clock crossover and certified fixed-coupling transport separation near the 41^51 level | proved |
-| [BGS-TRACE-2286](mathematics/fixed-map/registration_trace_2286.md) | Sharp logarithmic discriminant cost for positive off-integer bands at vanishing physical unit void | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

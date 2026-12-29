@@ -1,5 +1,7 @@
 # BGS research brief
 
+29 December resumed: Exact native critical fixed-point run Poisson retention and lattice-sensitive signed Gram normalization; True chronological quantum aperture norm bound and critical classical mark obstruction; Exact nonnative determinant completion obstruction preserving protected physical insertion families; Exact global anti-reciprocal secular polynomial and directional Gram deficit with universal conditioning obstruction. The actual full fixed-pin BGS law remains open.
+
 29 December resumed: Mandatory arbitrary fixed-polynomial signed compensation from actual multiple fixed-point insertions; Actual same-source internal cross-bin compensation for every fixed insertion multiplicity; Protected p/q balanced native insertion directly yields negative polynomial sectors at the same clock; Exact operator-uniform Heisenberg dephasing void equivalence and nuclear assignment/Hessian response. The actual full fixed-pin BGS law remains open.
 
 29 December: Actual critical logarithmic one-copy fixed-point insertion gives a coherent adjacent-clock sector. Actual full signed complement remains open.
