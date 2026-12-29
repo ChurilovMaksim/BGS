@@ -1,0 +1,45 @@
+\subsection{Exact Casimir shells of the complete lower character channel}
+Use the exact lower-channel rational-character identity just proved. For the actual unitary $U_N$, or any deterministic finite unitary $U$, the centered complete canonical scalar is the class function
+\[
+\begin{aligned}
+\mathcal D_N(U)&=N^{-2}\sum_m w(m/N)|\operatorname{Tr}U^m|^2
+-N^{-1}\sum_mw(m/N)\\
+&=N^{-2}\sum_{p,L}a_{p,L}c_{p,L}(U),\\
+a_{p,L}&=w(p/N)-w(q/N),\quad q=p+N-1-L.
+\end{aligned}
+\]
+All shell characters are in the true rational representations indexed by two hooks $H(p,r),H(p,s)$, $r+s=L\leq N-2$. Give $U(N)$ the unnormalized Hilbert--Schmidt bi-invariant metric $\langle X,Y\rangle=-\operatorname{Tr}(XY)$ on anti-Hermitian tangent matrices, and $\Delta=\sum_a X_a^2$ for an orthonormal left-invariant basis. Thus $\Delta$ is nonpositive on Haar $L^2$ and the heat generator is $\Delta/2$. For integer highest weight $\nu$, its quadratic Casimir has scalar
+\[
+ C_2(\nu)=\sum_i\nu_i(\nu_i+N+1-2i),\qquad \Delta\chi_\nu=-C_2(\nu)\chi_\nu .
+\]
+Indeed the negative Lie-algebra sum of squares in this metric complexifies to $\sum_{i,j}E_{ij}E_{ji}$ (use $iE_{ii}$ and $(E_{ij}-E_{ji})/\sqrt2,i(E_{ij}+E_{ji})/\sqrt2$). This element is central by the matrix-unit commutator rule. On a highest-weight vector the off-diagonal paired terms reduce to $E_{ii}-E_{jj}$ for $i<j$, and the diagonals to $\nu_i^2$, giving the displayed scalar. This fixes the metric normalization.
+
+For the positive hook $H(p,r)$ the contribution is
+\[
+ (p-r)(p-r+N-1)+\sum_{i=2}^{r+1}(N+2-2i)=p(p+N-1-2r).
+\]
+For the negative reversed hook with $s$, use $i\mapsto N+1-i$, $\nu\mapsto-\nu$ to obtain the same formula with $s$. They do not overlap since $r+s\leq N-2$. Thus each entire mixed-hook shell is a Laplace eigenfunction with the same exact product Casimir
+\[
+             C_2=2p(p+N-1-L)=2pq,\qquad \Delta c_{p,L}=-2pq\,c_{p,L}.
+\]
+The sum of highest weights is zero, so the central $U(1)$ generator annihilates these characters and the same value holds on $SU(N)$ with the inherited metric. On any nonzero canonical weight difference, $p>N/4$, $q>5N/4$, $p<7N/4$, $q<11N/4$, because $q-p\in[1,N-1]$ and one clock is in the positive tent support. In particular all nonzero shells have Casimir between $(5/8)N^2$ and $(77/8)N^2$, with no constant or low-frequency component.
+
+The exact mathematical group heat filter at time $s/N^2$ consequently gives
+\[
+ e^{s\Delta/(2N^2)}\mathcal D_N(U)=N^{-2}\sum_{p,L}a_{p,L}e^{-spq/N^2}c_{p,L}(U).
+\]
+The paired clock product supplies its exact multiplier; no heat averaging of the physical fixed map is performed. Under Haar, solely as a reference diagnostic, the distinct mixed-character orthogonality also gives the Dirichlet-energy identity
+\[
+ \mathbb E\|\nabla\mathcal D_N\|^2=N^{-4}\sum_{p,L}(2pq)a_{p,L}^2n_{p,L}.
+\]
+By Riemann summation with $b(t,l)=\max(0,\min(l,t)-\max(0,l-t))$,
+\[
+ N^{-1}\mathbb E\|\nabla\mathcal D_N\|^2\longrightarrow
+ \int_{1/4}^{7/4}\int_0^1 2t(t+1-l)b(t,l)[w(t)-w(t+1-l)]^2\,dl\,dt=15517/180.
+\]
+The same 12 nonzero polynomial subcells as the variance calculation give this exact rational integral after inserting the factor $2t(t+1-l)$ (finite exact replay). The reference variance is $(2008/105+o(1))/N$. Orthogonality with the displayed Casimir support implies for $s\geq0$
+\[
+ e^{-77s/16}\|\mathcal D_N\|_{L^2}\leq
+ \|e^{s\Delta/(2N^2)}\mathcal D_N\|_{L^2}\leq e^{-5s/16}\|\mathcal D_N\|_{L^2},
+\]
+where all norms in this last inequality are Haar norms. Thus the reference mathematical diffusion scale is $N^{-2}$, despite the signed scalar variance tending to zero. The literal $U_N=e^{iN\tau A_N}M_N$ follows one Hamiltonian direction, not the complete Lie algebra sum. The exact Casimir identity and reference heat decay do not estimate the direct deterministic character sum at that fixed point, nor justify replacing it by a heat average. The global signed residual remains open.
