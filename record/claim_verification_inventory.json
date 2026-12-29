@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "079b90d0fc7621b6b8ba5ffc20ecd6bf88215733",
+  "source_blob_sha": "d6f2aa35b3eab21236a2320e2017d1cc04715154",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -90805,6 +90805,268 @@
       ],
       "formalization": [
         "formalization/Bgs/NativeOldCorrectedGeometricAdjacencyScalarPairFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2336",
+      "title": "General analytic measured-channel gap scope, exact coherent defect identity and weak-measurement Dirichlet consequence",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "The actual lossless measured depolarization extends to the stated fixed analytic near-hyperbolic toral class under explicit uniform cone, sampled principal half-density exact FIO and exponential area-mixing hypotheses; the bare linear cat in this class has a different unmeasured canonical limit, so no unmeasured BGS implication. Exact coherent double-commutator defect and sealed logarithmic trace telescope identify the remaining coherent return. Positive rotating-frame energy duality gives weak-measurement uniform loss of order epsilon per logarithmic block, and exact conservative observability yields actual diagonal eigenbasis reversible transition gap at least c/log N even for degenerate unmeasured eigenphases. No eigenangle spacing or full unmeasured trace bound.",
+      "evidence": [
+        "evidence/research/dirac_2336_2339_20261229/MANIFEST.json",
+        "evidence/research/dirac_2336_2339_20261229/finite_replay.json",
+        "evidence/research/dirac_2336_2339_20261229/README.md",
+        "evidence/research/dirac_2336_2339_20261229/audits/2336/independent_measured_gap_analytic_class_and_bare_unmeasured_barrier_audit.md",
+        "evidence/research/dirac_2336_2339_20261229/audits/2336/independent_weak_measurement_uniform_block_loss_and_eigenbasis_dirichlet_gap_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_measured_gap_analytic_class_and_bare_unmeasured_barrier.py",
+        "computations/verification/verify_native_weak_measurement_uniform_block_loss_and_eigenbasis_dirichlet_gap.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMeasuredGapAnalyticClassAndBareUnmeasuredBarrierFinite.lean",
+        "formalization/Bgs/NativeWeakMeasurementUniformBlockLossAndEigenbasisDirichletGapFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2337",
+      "title": "Actual unchanged explicit lossless synchronized pair scalar calibration at logarithmic duration",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the actual square-normalized local Gevrey family, the complete lossless measured gap gives a fixed complementary contour and rank-one old-lift scalar via exact degree-one Feshbach parity. Exact full-clock pair graph diagonality by expansivity and finite graded trace then calibrates the actual scalar eigenvalue exponentially close to one using consecutive proportional clocks. At a sufficiently long fixed logarithmic window, actual explicit corrected lossless synchronized paired graph trace equals physical p_(m−n)/N plus O(log N/N), at equal clocks 1+o(1); same-geometric other roots are negligible by actual Gibbs/Bowen avoidance at the required scope. Arithmetic sum of all relative shifts gives canonical linear 4 and its distinct-geometric remainder o(1), not nonlinear union. No complete signed complement or BGS.",
+      "evidence": [
+        "evidence/research/dirac_2336_2339_20261229/MANIFEST.json",
+        "evidence/research/dirac_2336_2339_20261229/finite_replay.json",
+        "evidence/research/dirac_2336_2339_20261229/README.md",
+        "evidence/research/dirac_2336_2339_20261229/audits/2337/independent_lossless_synchronized_corrected_pair_stationary_mass_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_lossless_synchronized_corrected_pair_stationary_mass.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeLosslessSynchronizedCorrectedPairStationaryMassFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2338",
+      "title": "Actual weighted triple adjacency sewing and disjoint two-shift pair intersection suppression",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Fixed-q retained moving WKB coefficient normalization by true word sup weights and cushions, weighted Bowen representative partition pressure and strict three-copy half-expansion margin eliminate the crude alphabet overlap factor. Actual full triple geometric adjacency nuclear norm and old lifted operator decay give arbitrary-power signed suppression of exact sewn two-shift intersections of original paired corrected graph weights when matched windows on the second orbit are disjoint. Both shared-label sampled intersection and literal product via refined first alphabet are distinguished. Exact swap sewing retains each original second orbit once; further physical constraints are contractions at stated scope, no exponential inclusion-exclusion or all-relative union conclusion.",
+      "evidence": [
+        "evidence/research/dirac_2336_2339_20261229/MANIFEST.json",
+        "evidence/research/dirac_2336_2339_20261229/finite_replay.json",
+        "evidence/research/dirac_2336_2339_20261229/README.md",
+        "evidence/research/dirac_2336_2339_20261229/audits/2338/independent_weighted_triple_adjacency_sewn_pair_overlap_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_weighted_triple_adjacency_sewn_pair_overlap.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeWeightedTripleAdjacencySewnPairFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2339",
+      "title": "Actual unbalanced bipartite collision channels and overlapping shifted pair constraints by Choi dimension imbalance",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For fixed bipartite graph with unequal shore copy counts, local square product partitions, actual lossless measured depolarization and Weyl Perron/diamond frame estimate give dimension-imbalance suppression of the reshuffled paired collision operator. Fixed tensor graded lift, exact word compression and contractions yield arbitrary-power signed sewn intersection estimates. Disjoint and overlapping two relative matches whose cyclic displacement is at least a fixed fraction of logarithmic window are handled by exact strip decomposition, partial inactive coordinates, and cyclic swap sewing with one graded sector/sign per original orbit. No growing-copy assertion, arbitrary tiny displacement without separate periodic argument, or nonlinear all-alignment union. No full BGS.",
+      "evidence": [
+        "evidence/research/dirac_2336_2339_20261229/MANIFEST.json",
+        "evidence/research/dirac_2336_2339_20261229/finite_replay.json",
+        "evidence/research/dirac_2336_2339_20261229/README.md",
+        "evidence/research/dirac_2336_2339_20261229/audits/2339/independent_unbalanced_bipartite_collision_channels_and_shift_overlap_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_unbalanced_bipartite_collision_channels_and_shift_overlap.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeUnbalancedBipartiteCollisionShiftOverlapFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2340",
+      "title": "Uniform actual old lifted arbitrary moving-word renewal and half-expansion stability",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For actual uncorrected multiplicative TRACE765 lifted words, exact degree-zero/one primitive inner excursions vanish under arbitrary time-dependent marks; fixed-disc summable higher defects give uniform variation-of-constants bounds. Local aperture words have norm rate every beta<log(5.5)/2 with prefactor O(sqrt(N) polylog N); arbitrary nonlocal positive label subset return words remain uniformly O(1) through Heisenberg under physical contractions. This controls actual word-dependent intervening returns without long semiclassical error accumulation. No full-calendar union or BGS.",
+      "evidence": [
+        "evidence/research/dirac_2336_2339_20261229/MANIFEST.json",
+        "evidence/research/dirac_2336_2339_20261229/finite_replay.json",
+        "evidence/research/dirac_2336_2339_20261229/README.md",
+        "evidence/research/dirac_2336_2339_20261229/audits/2340/independent_old_moving_word_renewal_half_expansion_stability_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_old_moving_word_renewal_half_expansion_stability.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeOldMovingWordRenewalStabilityFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2341",
+      "title": "Actual one-anchored full-other-cyclic common trajectory language signed union deletion",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Fix one anchor on the first actual explicit corrected orbit and allow every cyclic start on the second at possibly different comparable clocks. Exact overlap cluster recurrence and minimal cover count, injective common word to merged cluster assignments, and collective nuclear/HS Cauchy estimates suppress the true all-other-starts nonlinear union to arbitrary inverse polynomial without entropy limit, including complete category cutoff and safe same-geometric correction. Stronger than fixed pair alignment but not union over all first anchors or full J2.",
+      "evidence": [
+        "evidence/research/dirac_2336_2339_20261229/MANIFEST.json",
+        "evidence/research/dirac_2336_2339_20261229/finite_replay.json",
+        "evidence/research/dirac_2336_2339_20261229/README.md",
+        "evidence/research/dirac_2336_2339_20261229/audits/2341/independent_one_anchored_full_other_cyclic_alignment_union_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_one_anchored_full_other_cyclic_alignment_union.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeOneAnchoredOtherCyclicUnionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2342",
+      "title": "Sparse local certificate all-relative alignment pair union with arbitrary certificate overlaps",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For actual explicit TRACE765 corrected weights, arbitrary Gevrey categorical local certificate words of longer logarithmic or polylogarithmic support with deterministic marker center spacing R sufficiently large logarithmic admit exact all-relative-alignment pair deletion, even when certificate supports overlap. Group IE by calendars and common word-type partitions; compatible label assignments give partial bijections between marked calendars, and collective cluster Cauchy controls full alphabet counts, while disjoint R-cores absorb calendar/type entropy. Fixed-field deterministic sparse local ID marker construction ensures common polylog track with eligible interior ID contains shared certificate; low-period exceptions are explicit and not yet combined. Safe one-side graph correction and distinct-geometric pair suppression, no unrestricted common track or whole J2.",
+      "evidence": [
+        "evidence/research/dirac_2336_2339_20261229/MANIFEST.json",
+        "evidence/research/dirac_2336_2339_20261229/finite_replay.json",
+        "evidence/research/dirac_2336_2339_20261229/README.md",
+        "evidence/research/dirac_2336_2339_20261229/audits/2342/independent_sparse_local_certificate_all_alignment_pair_deletion_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_sparse_local_certificate_all_alignment_pair_deletion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSparseLocalCertificateAllAlignmentPairDeletionFinite.lean"
       ],
       "receipt_counts": {
         "evidence": 4,

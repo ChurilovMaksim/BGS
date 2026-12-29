@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2272 registered claims; latest TRACE: BGS-TRACE-2335.**
-Proved at stated scope: 2201; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2279 registered claims; latest TRACE: BGS-TRACE-2342.**
+Proved at stated scope: 2208; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,13 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2342](mathematics/fixed-map/registration_trace_2342.md) | Sparse local certificate all-relative alignment pair union with arbitrary certificate overlaps | proved |
+| [BGS-TRACE-2341](mathematics/fixed-map/registration_trace_2341.md) | Actual one-anchored full-other-cyclic common trajectory language signed union deletion | proved |
+| [BGS-TRACE-2340](mathematics/fixed-map/registration_trace_2340.md) | Uniform actual old lifted arbitrary moving-word renewal and half-expansion stability | proved |
+| [BGS-TRACE-2339](mathematics/fixed-map/registration_trace_2339.md) | Actual unbalanced bipartite collision channels and overlapping shifted pair constraints by Choi dimension imbalance | proved |
+| [BGS-TRACE-2338](mathematics/fixed-map/registration_trace_2338.md) | Actual weighted triple adjacency sewing and disjoint two-shift pair intersection suppression | proved |
+| [BGS-TRACE-2337](mathematics/fixed-map/registration_trace_2337.md) | Actual unchanged explicit lossless synchronized pair scalar calibration at logarithmic duration | proved |
+| [BGS-TRACE-2336](mathematics/fixed-map/registration_trace_2336.md) | General analytic measured-channel gap scope, exact coherent defect identity and weak-measurement Dirichlet consequence | proved |
 | [BGS-TRACE-2335](mathematics/fixed-map/registration_trace_2335.md) | Actual old corrected geometric adjacency pair scalar survival and distinct-geometric aligned cancellation | proved |
 | [BGS-TRACE-2334](mathematics/fixed-map/registration_trace_2334.md) | Actual lossless measured collision channel uniformly depolarizes at logarithmic time in diamond and traceless HS norm | proved |
 | [BGS-TRACE-2333](mathematics/fixed-map/registration_trace_2333.md) | Actual lossless normalized collision channel approximates entanglement breaking at logarithmic time | proved |
@@ -137,13 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2329](mathematics/fixed-map/registration_trace_2329.md) | Global all-cyclic aligned synchronized pair automaton with exact doubled Planck determinant | proved |
 | [BGS-TRACE-2328](mathematics/fixed-map/registration_trace_2328.md) | Exact graded transfer trace for simplified explicit corrected weights | proved |
 | [BGS-TRACE-2327](mathematics/fixed-map/registration_trace_2327.md) | Actual unchanged explicit TRACE765 full-language synchronized distinct-geometric pair deletion | proved |
-| [BGS-TRACE-2326](mathematics/fixed-map/registration_trace_2326.md) | Actual full-language synchronized corrected-branch paired orbit transfer at canonical scale | proved |
-| [BGS-TRACE-2325](mathematics/fixed-map/registration_trace_2325.md) | Actual full-language synchronized physical quantum collision nuclear cap without entropy restriction | proved |
-| [BGS-TRACE-2324](mathematics/fixed-map/registration_trace_2324.md) | Actual distinct-geometric paired shared-marker signed deletion at arbitrary comparable clocks | proved |
-| [BGS-TRACE-2323](mathematics/fixed-map/registration_trace_2323.md) | Actual global high-entropy repeated marker itinerary signed deletion | proved |
-| [BGS-TRACE-2322](mathematics/fixed-map/registration_trace_2322.md) | Actual moving itinerary strict half-expansion rate by weighted noncommuting defect convolution | proved |
-| [BGS-TRACE-2321](mathematics/fixed-map/registration_trace_2321.md) | Actual full Abel/log energy and entire Schur partition TV transfer under smooth run deletion | proved |
-| [BGS-TRACE-2320](mathematics/fixed-map/registration_trace_2320.md) | Exact multicolor smooth run automaton Fredholm factorization and whole Planck-disk determinant deletion | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
