@@ -1,0 +1,366 @@
+{
+  "schema": "hilbert-raw-increment-v1",
+  "snapshot": "2026-12-30 03:58:15 EKB",
+  "base_commit": "dff1d3fe0689261c588e23991581ae144583fb25",
+  "base_tree": "3076321c3ba9fa5e9989d27e18c3d9f87fa63588",
+  "status": "raw mathematical work, evidence and independent receipts only; no promotion, hosted approval or completed BGS claim",
+  "prior_manifests": [
+    "record/checkpoints/hilbert-20261230/0342-new-research/MANIFEST.json",
+    "record/checkpoints/hilbert-20261230/0344-independent-review/MANIFEST.json",
+    "record/checkpoints/hilbert-20261230/0345-new-research/MANIFEST.json",
+    "record/checkpoints/hilbert-20261230/0348-new-research/MANIFEST.json",
+    "record/checkpoints/hilbert-20261230/0351-reviewed-increment/MANIFEST.json"
+  ],
+  "unchanged_or_byte_identical_existing_sources_skipped": 79,
+  "duplicate_bytes_within_snapshot": {},
+  "inputs": [
+    {
+      "path": "coherent/NativeUnmeasuredFreeWordControlFinite.lean",
+      "bytes": 3614,
+      "sha256": "a88bad34e0ff4d17d134975d8da1d427ce7e79a1af86047afa17e189827765b4",
+      "git_blob": "b520d450a6464ddb18e5cf5e8724524fe3cbdf1b"
+    },
+    {
+      "path": "coherent/audits/independent_single_scalar_jet_controls.json",
+      "bytes": 750,
+      "sha256": "8c79607fe808698ea7eb80727d6c32deb5aeece8271eba14f54b60f651a6525a",
+      "git_blob": "ef9d7499cd044367104cea845f9318a6e912eb33"
+    },
+    {
+      "path": "coherent/audits/independent_single_scalar_jet_controls.py",
+      "bytes": 6827,
+      "sha256": "cf885c5136a85b58eb7b221ee29bdc5fa4e59da1132331b248c5a768635102a0",
+      "git_blob": "24d877b3c08ee8e43c80bc0742320a50a1e90a09"
+    },
+    {
+      "path": "coherent/audits/independent_single_scalar_jet_review.md",
+      "bytes": 6473,
+      "sha256": "a159b7f974a452f69c6b42d34c62d43367fdbd6ed61c5eab8eb130a465379e0c",
+      "git_blob": "dae5db7b8cedcc7eeeb1ae01f4375e6b40dc1d5f"
+    },
+    {
+      "path": "coherent/native_absolute_canonical_strain_and_centered_warp.md",
+      "bytes": 10455,
+      "sha256": "cebb467da8446b264e50700f477973a76d99ae21cd127ddb4ec5314ea2cde83b",
+      "git_blob": "cfcff8bd1381b62cb1e9a9486475823306e42c45"
+    },
+    {
+      "path": "coherent/native_unmeasured_free_word_control_normal_form.tex",
+      "bytes": 12400,
+      "sha256": "596bfe37ffbb6d6746f941f28516ceeb4a952792f8f0a517d36f561c0f32243b",
+      "git_blob": "5dbe695d417373144f122b5206536e64549d93b5"
+    },
+    {
+      "path": "coherent/unmeasured_free_word_control_checks.json",
+      "bytes": 542,
+      "sha256": "ab874c64c0e3b3d7fec7cd9cad1d51b0d3ffb31c91b0eded9f092ca065b5a013",
+      "git_blob": "1e1b4aa8c30b0a7df863dd7cf0b8e3c132f97f4a"
+    },
+    {
+      "path": "coherent/verify_unmeasured_free_word_control_normal_form.py",
+      "bytes": 7046,
+      "sha256": "b305224cdc153de2e2a4ef815886819b9bfcd4d4d755157ea924bb340115c5fc",
+      "git_blob": "0e34fd68fc7ee0a5f621ddf94c79a3583628a931"
+    },
+    {
+      "path": "fundamental/NativeSharpHardBareRegisterFinite.lean",
+      "bytes": 3397,
+      "sha256": "2db82dc7c35a054ed837134cc51a6ed2cb99b0836fe3abc3493c5dd75148cc6b",
+      "git_blob": "59434dc4695a114cbfc726e772c0e930bb003f64"
+    },
+    {
+      "path": "fundamental/audits/independent_charge_collision_discrimination.json",
+      "bytes": 765,
+      "sha256": "2ffc2a496fd85c16777027c290986903464582dd4011c49fd52375509e30e07d",
+      "git_blob": "9c0694781d71c67e841a61cdc363c5a1589acb83"
+    },
+    {
+      "path": "fundamental/audits/independent_charge_collision_discrimination.py",
+      "bytes": 4794,
+      "sha256": "a5082d5f448493c4f91e48b774f00b8ea875113df9e610facfd7734140838763",
+      "git_blob": "c53bd5be9f6a31d80293fce128cdafdf67ea84fb"
+    },
+    {
+      "path": "fundamental/audits/independent_word_control_check.json",
+      "bytes": 541,
+      "sha256": "b1686a284aba5664c1763dcb1a76ad5b3af08f821f328b7b490b12100ab921d1",
+      "git_blob": "823d81696758f0306042353ea14cc9690d597ca7"
+    },
+    {
+      "path": "fundamental/audits/independent_word_control_check.py",
+      "bytes": 3976,
+      "sha256": "188a60d1aacb3071b76d61d5b7ca1e050add326f4af9e2f16f16955b5eefc08c",
+      "git_blob": "adeb43c407ad0ad604d5f3e441f33eec73b33ac6"
+    },
+    {
+      "path": "fundamental/audits/independent_word_control_lean.txt",
+      "bytes": 1182,
+      "sha256": "d3918cb6e98536e452fb3ad05fd00756cadd44f779b2f3ba42b644b41f5dff14",
+      "git_blob": "3e0bd8cee95615125bf813a6ad0fc5e5c21029b6"
+    },
+    {
+      "path": "fundamental/audits/independent_word_control_normal_form.md",
+      "bytes": 5500,
+      "sha256": "2fd521a8470ed8afb25c164598454bce98d16e2bf3b7f62fa3e3be7ae1554673",
+      "git_blob": "a31108f563250a3b9927a3fc10cff4e28c520220"
+    },
+    {
+      "path": "fundamental/native_sharp_hard_bare_register_checks.json",
+      "bytes": 819,
+      "sha256": "ecd79d73147c1dfd3e19a559c7dfa0a2d1eadcd71cac66d98e2690d3674a323b",
+      "git_blob": "a5c9ee3828b79683001e74922e346ab93f07f16c"
+    },
+    {
+      "path": "fundamental/native_sharp_hard_bare_register_lean.txt",
+      "bytes": 1008,
+      "sha256": "3fd42f4e78082df1232b10ab30efc548c7bfda3e05f6b1fc41eec12504d2180f",
+      "git_blob": "2b6c4d83e68a8d8e8145ae014c360c93c6deefd9"
+    },
+    {
+      "path": "fundamental/native_sharp_hard_bare_register_resolution.md",
+      "bytes": 13118,
+      "sha256": "7d4fc92c62567eecf76baf337c37fc2b25dca1084699a65eb15f260b15512c64",
+      "git_blob": "9166139e316eec00181b57f14ef59b74b7c32ab3"
+    },
+    {
+      "path": "fundamental/native_sharp_hard_bare_register_resolution.tex",
+      "bytes": 13816,
+      "sha256": "f90e4ba23c0a3c5d199dc7431a456a8263421a39029b3ed1209dcb371a3b00ad",
+      "git_blob": "8a0a8e175326ad1aea1e6c7998884ebce27ceedb"
+    },
+    {
+      "path": "fundamental/verify_native_sharp_hard_bare_register_resolution.py",
+      "bytes": 6900,
+      "sha256": "0d9ede04f97e2fdc82fe84848d7186a764e7532129dd9cfaf1897473f8979f14",
+      "git_blob": "bf91b7223a061e0e0edc153e81b281ed06e92794"
+    },
+    {
+      "path": "handoff/audits/audit_root_2355.py",
+      "bytes": 4723,
+      "sha256": "4618fee322430b2c580ee0958fdd63d4a587736097112f269e6090b416a6f8a6",
+      "git_blob": "2b9821216eb54a855b343ecda2422d0f3bd4f266"
+    },
+    {
+      "path": "handoff/audits/independent_quenched_euler_entropy.md",
+      "bytes": 4537,
+      "sha256": "c53686bbd308a80c89326b8bd007822f59a050df5a284793ffe028af0dc87991",
+      "git_blob": "151ddfd2a82b0979b2f2b3b25e7a40aa1e3ff3fb"
+    },
+    {
+      "path": "handoff/audits/independent_quenched_euler_finite.json",
+      "bytes": 658,
+      "sha256": "4989ce4ab809ab2ba6f787b4c22838765dc00d1f9146db31494fcdc3b415cc9b",
+      "git_blob": "f4807485e3026aa1c59600ed65b04003be0b141f"
+    },
+    {
+      "path": "handoff/audits/root2355_worktree.json",
+      "bytes": 582,
+      "sha256": "3fa1a4bc10cef44e52bdf2f96b9aa582512c73551020ddbc3f0d2c3af74d86ea",
+      "git_blob": "cb5c3c6c55226e9a0b949e30b4ea952a64428618"
+    },
+    {
+      "path": "handoff/audits/verify_independent_quenched_euler.py",
+      "bytes": 5444,
+      "sha256": "13ae416fa61d94a2193bd6099a6f25920f567b4f700f18a815e99f03ae2ff9c7",
+      "git_blob": "e9157d0ae852ebfee238c8e4a503c9d102776c9c"
+    },
+    {
+      "path": "handoff/new/NativeSeparationResolvedTwoImpulseFinite.lean",
+      "bytes": 1310,
+      "sha256": "fdca310bbdf51467d333a79f69eb8778e5bce1ecca490f6519e585eadb1e4dd7",
+      "git_blob": "d6c9388122798d9ca7e51293abd1d27f1fb4e38c"
+    },
+    {
+      "path": "handoff/new/native_separation_resolved_two_impulse_cyclic_sewing.md",
+      "bytes": 6817,
+      "sha256": "08d987238924c3d2a5e7a834c116ef1e21c071c9feaedf2a413a9aad137ff54b",
+      "git_blob": "16e56e2df2cce0bc0cc7115683be924f510abc4d"
+    },
+    {
+      "path": "handoff/new/two_impulse_lean.log",
+      "bytes": 423,
+      "sha256": "f064fb10dfc1a98324fed06b0d28fac032d8060c1309cf3a6719122852ce7f6a",
+      "git_blob": "c4dc9a7358e1f119e0cbf02eed8094117e4461c7"
+    },
+    {
+      "path": "handoff/new/verify_native_separation_resolved_two_impulse.py",
+      "bytes": 3551,
+      "sha256": "a6eea863a16b6cc3f91efc533d5bdf629143d43a9e324dca2e98443a8866bd72",
+      "git_blob": "c4d4a7d31116dcf219c8487a889827e86917908f"
+    },
+    {
+      "path": "handoff/new/verify_two_impulse_finite.json",
+      "bytes": 587,
+      "sha256": "a6245d9e51a36a0374b25fdc452a70f04361088cd86788ca19c9d9acd07a97cb",
+      "git_blob": "1aa4b4f639bfb0179dbc2f617acf9ee15abc912e"
+    },
+    {
+      "path": "signed/NativeAllPredictorHistogramFinite.lean",
+      "bytes": 1990,
+      "sha256": "95606999fcabc690fafb71119a8ec1b7caebda42303596c2c501f410612b3dbd",
+      "git_blob": "09c81c73302383f1f2839be21eb18736aaf8ebf6"
+    },
+    {
+      "path": "signed/NativeQuenchedEulerEntropyFinite.lean",
+      "bytes": 2576,
+      "sha256": "c3283081d77be194ec8bf5681bf53c88f4776baf89a3e06727bd7098c24163f2",
+      "git_blob": "98cc74e9f77e0feb0fd7d569df1123c669af4496"
+    },
+    {
+      "path": "signed/all_predictor_finite.json",
+      "bytes": 336,
+      "sha256": "583edf43aa1633884683a4620b0efb3fa9b4942d8c3c8b820040fa4ebf73b4f7",
+      "git_blob": "c8ceec3f5c128120153053fcac27e1b2bb11d4d1"
+    },
+    {
+      "path": "signed/all_predictor_lean.log",
+      "bytes": 188,
+      "sha256": "57144c1518c4120bd920fd2f7515b7b977cbbd913dd9302603c3a27c26fe7de5",
+      "git_blob": "96fec90a807cc306d28413111215a00545e341e4"
+    },
+    {
+      "path": "signed/audits/independent_two_impulse_cyclic_sewing.md",
+      "bytes": 3956,
+      "sha256": "4553424fb603eea9870f3006d28daf59067986e54817b4f396c4360b88ef6fea",
+      "git_blob": "752c35abc5d7c2802deb48920cee9d4bd8788517"
+    },
+    {
+      "path": "signed/audits/independent_two_impulse_finite.json",
+      "bytes": 338,
+      "sha256": "10c3a06fa18f063e188e67ffd68c7047d2932bad202c0d807f2c7635cd499ffb",
+      "git_blob": "9e65b3ddf93034bec8f844bb58a379ba9d93deec"
+    },
+    {
+      "path": "signed/audits/verify_independent_hard_bare_register.py",
+      "bytes": 6283,
+      "sha256": "57d5d51e68b7e102392c27aa3e4ca8d0228f2eb39198716411205cd62849828c",
+      "git_blob": "deb7bab3b4e961b1c6eae8500c767903693773ad"
+    },
+    {
+      "path": "signed/audits/verify_independent_two_impulse_separation.py",
+      "bytes": 3598,
+      "sha256": "1a802f9f044ce26102428ae886d8a34f0b24323e770d01dab33995316f4ba34a",
+      "git_blob": "5b9c21ae69a8f2a4049813f9ef0b51c089d2a384"
+    },
+    {
+      "path": "signed/native_all_predictor_histograms_full_propagator_entropy_and_sharpness.md",
+      "bytes": 8279,
+      "sha256": "c8db70d067b624c31dccb250a8155edeb57aa04d7da99e5b6e6cad32ddaa3a4b",
+      "git_blob": "4fb8d232d9dd4935727f7d2f211b2dee7198cc47"
+    },
+    {
+      "path": "signed/native_all_predictor_histograms_full_propagator_entropy_and_sharpness.tex",
+      "bytes": 8481,
+      "sha256": "4bfa08deac2393d0f5b35b8473b366fa723f477e9bdb934ae73446f60e396bce",
+      "git_blob": "883ecca46d2db7a115c230f9da6c1c707b7d318d"
+    },
+    {
+      "path": "signed/native_quenched_euler_entropy_all_periodic_clock_scales.md",
+      "bytes": 10530,
+      "sha256": "0dca9b5fb2357b0ec4f763f472da7b2d2927e3ada3b858fd389471c609f4d25e",
+      "git_blob": "8a976c611141e6fdfc4f6f36d671d876c0aca288"
+    },
+    {
+      "path": "signed/native_quenched_euler_entropy_all_periodic_clock_scales.tex",
+      "bytes": 10697,
+      "sha256": "1aa101243c595ee0056e8328c91782eaa3e864b5b7e2e57feeef9196ef87f5f9",
+      "git_blob": "03a9f300bf5e3a11a59abe03754e053f8fd449f3"
+    },
+    {
+      "path": "signed/quenched_euler_finite.json",
+      "bytes": 402,
+      "sha256": "9808c468f72117f52a14e92d1fb840d0ffa0b9d3fe6aa0c23077844a1be4187f",
+      "git_blob": "b61db4e69bad4567e327707fe960a9cbef89490c"
+    },
+    {
+      "path": "signed/quenched_euler_lean.log",
+      "bytes": 284,
+      "sha256": "2f3271c0c6a0712f7f1ac19dc2b8a1432ef076b525b89c3095f91d4732b8d96b",
+      "git_blob": "dbc5f19d43c93692e02a823212cc40a7b9ca193a"
+    },
+    {
+      "path": "signed/verify_native_all_predictor_histograms.py",
+      "bytes": 6251,
+      "sha256": "fbd5454231d9ee13ed5664b69fbc3851ea3eed08dfce3b397666a6a71fd4da46",
+      "git_blob": "77939861c5d730088c246de74e6bbad86f032a74"
+    },
+    {
+      "path": "signed/verify_native_quenched_euler_entropy.py",
+      "bytes": 5719,
+      "sha256": "f5c6a1ad53bf51cab757fada8288b03317d579e9f3af559a57479954f6b8f0ba",
+      "git_blob": "f522e639716161dee09fcdeae5bf47b20c032a37"
+    },
+    {
+      "path": "spectral/NativeHeisenbergChargeCollisionFinite.lean",
+      "bytes": 2620,
+      "sha256": "b7806f6c06a6e99bc8fb4688a0af7a1b815dbd258d8e79c6e8ba9cb31a3df89f",
+      "git_blob": "d99d57d90a3429df423ea76e5b78adcb8910429d"
+    },
+    {
+      "path": "spectral/NativeScalarJetProjectiveInverseFinite.lean",
+      "bytes": 2733,
+      "sha256": "afeb038944add6e218b52fc4544da3868c8b7819027fb5138c84c024611b750d",
+      "git_blob": "2437216c6b603df5a9abf0c4f4386a0acffca9fa"
+    },
+    {
+      "path": "spectral/heisenberg_charge_collision_checks.json",
+      "bytes": 814,
+      "sha256": "bd1f40f7a9fb319b767bc4224109231fc8ba1055ec2aae2a81e4ebabe08b1048",
+      "git_blob": "610da5a410228a5bbea63ac11cef6982335787d4"
+    },
+    {
+      "path": "spectral/heisenberg_charge_collision_lean.txt",
+      "bytes": 1067,
+      "sha256": "6c06f6cd7e863c2c46c9cb59df53770bcb704868100ee4bee8131a33059b10a3",
+      "git_blob": "ecff7f5c743e4a1e1ab9a26c89eb781ac053ac44"
+    },
+    {
+      "path": "spectral/native_heisenberg_charge_collision_and_uniform_channel_discrimination.md",
+      "bytes": 11194,
+      "sha256": "3e5a32033e4e3a97161359dcfe5bda0d9570b97d61b1122ad5064aef77fc65a2",
+      "git_blob": "93c0b77554d2a93a370f31b47a841aba178d8640"
+    },
+    {
+      "path": "spectral/review_bare_register/independent_bare_register_maximal_resolvent.md",
+      "bytes": 5553,
+      "sha256": "0ab04f33c163d34b4eae5bbf6134a7d31ac54d463855924201c34414d03b8846",
+      "git_blob": "33f2f4ea983ffa31f7723626673e56467b38dc88"
+    },
+    {
+      "path": "spectral/review_bare_register/independent_controls.json",
+      "bytes": 213,
+      "sha256": "3411d07bf965b0060f76039fb052395ec41b690b70e64e961b1e9657a99caefd",
+      "git_blob": "4a4ae37a3958603f47120da2d232fe6ad046c6f4"
+    },
+    {
+      "path": "spectral/review_bare_register/verify_independent_bare_register.py",
+      "bytes": 4462,
+      "sha256": "693e70ac12509be73705a5b8d993653b5143b46b19ab82d58ee0ac2ad25c956f",
+      "git_blob": "aaf1ee3064f4f83107c7c0a6ee9e4ea66b7aabf1"
+    },
+    {
+      "path": "spectral/scalar_jet_checks.json",
+      "bytes": 728,
+      "sha256": "7d0dd52c291430b45521be5fed11bacd21d8d541f71c0f55ca16a4b2fd4328af",
+      "git_blob": "92325239edc97a69ee35bc5344d4afd5f262ca6a"
+    },
+    {
+      "path": "spectral/scalar_jet_lean.txt",
+      "bytes": 1104,
+      "sha256": "324f963541ef356eeb8160d9c71a467816613c194a1d442eff266f366c048f42",
+      "git_blob": "021698dffb837ab1449e75539a24f4d7d8498faf"
+    },
+    {
+      "path": "spectral/verify_native_heisenberg_charge_collision.py",
+      "bytes": 6963,
+      "sha256": "636bf0c0560dec059588d0b88647c1a11c68d8ad85ac2fa324b12a62946f0dfb",
+      "git_blob": "6d0741d959c36c84876ead76955ed7a7ff831cbc"
+    },
+    {
+      "path": "spectral/verify_native_scalar_jet_projective_inverse.py",
+      "bytes": 7137,
+      "sha256": "935e2835ae9c78d0f36831593fa1cd087027611deb490314859075b91181f039",
+      "git_blob": "fe8351e32000640ce05454e6194983d94db0cc1d"
+    }
+  ]
+}
