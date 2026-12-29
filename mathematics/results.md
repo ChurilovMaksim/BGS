@@ -1279,7 +1279,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2171 registered claims: 2100 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2179 registered claims: 2108 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1446,7 +1446,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2061 claims)
+### TRACE family (2069 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3511,5 +3511,13 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2232` | **PROVED** | Deterministic forward physical polarizations disperse, with sparse coherent spectral readouts |
 | `BGS-TRACE-2233` | **PROVED** | Near-half-entropy top-Weyl uncertainty at true Heisenberg and later clocks with a labelled Choi register |
 | `BGS-TRACE-2234` | **PROVED** | One native probe on a complete Heisenberg band: exact Haar variance, all limit laws, Gaussian criterion and sharp passive square-root tooth |
+| `BGS-TRACE-2235` | **PROVED** | Full classical level-two orbit-measure deviations persist after microscopic phase and true-modulus selection of genuine native W6 coefficients |
+| `BGS-TRACE-2236` | **PROVED** | Exact full spark of the native eigenvalue array on every finite integer clock set and every spectral subset |
+| `BGS-TRACE-2237` | **PROVED** | Dependent integer-polynomial powers of the literal spectrum have a complete local Poisson branch law, with common-origin splitting |
+| `BGS-TRACE-2238` | **PROVED** | Arbitrary-multiplicity confluent eigenvalue sampling at every nonzero algebraic native pin |
+| `BGS-TRACE-2239` | **PROVED** | A single microscopic maximal-occupancy criterion for one complete band fluctuation and its two-sided variance scale |
+| `BGS-TRACE-2240` | **PROVED** | Uniform complex long-trace waveform excludes isolated Dirichlet sites and forces a positive-jump shape for true band-fluctuation limits |
+| `BGS-TRACE-2241` | **PROVED** | The physical Sine₂ pair measure is equivalent to one Gaussian short-pulse path; uniform Gaussian replacement of the full unitary diagonal |
+| `BGS-TRACE-2242` | **PROVED** | Gaussian-action path moderate deviations of actual primitive trajectories inside a microscopic genuine complex W6 cell |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

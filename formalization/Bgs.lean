@@ -1323,3 +1323,11 @@ import Bgs.NativeLateWeylFrameFinite
 import Bgs.NativeTrueModulusMultiplexFinite
 import Bgs.NativeUniformResponseProcessFinite
 import Bgs.NativeUniversalPulseDictionaryFinite
+import Bgs.NativeConfluentSpectralClockFinite
+import Bgs.NativeDependentClockClusterFinite
+import Bgs.NativeFullSparkClockFinite
+import Bgs.NativeSingleOccupancyFinite
+import Bgs.NativeWaveformPositiveJumpFinite
+import Bgs.NativeWholeDiagonalSinePathFinite
+import Bgs.W6TrueOrbitLevelTwoFinite
+import Bgs.W6TruePathModerateFinite

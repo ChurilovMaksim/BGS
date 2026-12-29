@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2171 registered claims; latest TRACE: BGS-TRACE-2234.**
-Proved at stated scope: 2100; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2179 registered claims; latest TRACE: BGS-TRACE-2242.**
+Proved at stated scope: 2108; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,14 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2242](mathematics/fixed-map/registration_trace_2242.md) | Gaussian-action path moderate deviations of actual primitive trajectories inside a microscopic genuine complex W6 cell | proved |
+| [BGS-TRACE-2241](mathematics/fixed-map/registration_trace_2241.md) | The physical Sine₂ pair measure is equivalent to one Gaussian short-pulse path; uniform Gaussian replacement of the full unitary diagonal | proved |
+| [BGS-TRACE-2240](mathematics/fixed-map/registration_trace_2240.md) | Uniform complex long-trace waveform excludes isolated Dirichlet sites and forces a positive-jump shape for true band-fluctuation limits | proved |
+| [BGS-TRACE-2239](mathematics/fixed-map/registration_trace_2239.md) | A single microscopic maximal-occupancy criterion for one complete band fluctuation and its two-sided variance scale | proved |
+| [BGS-TRACE-2238](mathematics/fixed-map/registration_trace_2238.md) | Arbitrary-multiplicity confluent eigenvalue sampling at every nonzero algebraic native pin | proved |
+| [BGS-TRACE-2237](mathematics/fixed-map/registration_trace_2237.md) | Dependent integer-polynomial powers of the literal spectrum have a complete local Poisson branch law, with common-origin splitting | proved |
+| [BGS-TRACE-2236](mathematics/fixed-map/registration_trace_2236.md) | Exact full spark of the native eigenvalue array on every finite integer clock set and every spectral subset | proved |
+| [BGS-TRACE-2235](mathematics/fixed-map/registration_trace_2235.md) | Full classical level-two orbit-measure deviations persist after microscopic phase and true-modulus selection of genuine native W6 coefficients | proved |
 | [BGS-TRACE-2234](mathematics/fixed-map/registration_trace_2234.md) | One native probe on a complete Heisenberg band: exact Haar variance, all limit laws, Gaussian criterion and sharp passive square-root tooth | proved |
 | [BGS-TRACE-2233](mathematics/fixed-map/registration_trace_2233.md) | Near-half-entropy top-Weyl uncertainty at true Heisenberg and later clocks with a labelled Choi register | proved |
 | [BGS-TRACE-2232](mathematics/fixed-map/registration_trace_2232.md) | Deterministic forward physical polarizations disperse, with sparse coherent spectral readouts | proved |
@@ -136,14 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2229](mathematics/fixed-map/registration_trace_2229.md) | The actual canonical pin equals an exact midpoint defect of a positive convex short-pulse response | proved |
 | [BGS-TRACE-2228](mathematics/fixed-map/registration_trace_2228.md) | Simultaneous genuine multiscale W6 log-modulus pressure and a sharp ambient alias threshold at growing dimension | proved |
 | [BGS-TRACE-2227](mathematics/fixed-map/registration_trace_2227.md) | Complete heterogeneous multiwindow transition of the true shared polynomial-clock fields | proved |
-| [BGS-TRACE-2226](mathematics/fixed-map/registration_trace_2226.md) | Independent polynomial clocks at the literal algebraic pin produce Poisson window fields and a sharp quadratic-channel transition | proved |
-| [BGS-TRACE-2225](mathematics/fixed-map/registration_trace_2225.md) | True primitive W6 arguments and wrapped log moduli occupy all resolved joint boxes with full pressure and genuine negative signed sectors | proved |
-| [BGS-TRACE-2224](mathematics/fixed-map/registration_trace_2224.md) | Binary homoclinic steering of quantitative genuine vector pressure down to stretched-exponential resolution | proved |
-| [BGS-TRACE-2223](mathematics/fixed-map/registration_trace_2223.md) | Single-clock high-harmonic local action support and full true primitive pressure in each sufficiently resolved arc | proved |
-| [BGS-TRACE-2222](mathematics/fixed-map/registration_trace_2222.md) | Sharp signed cost for arbitrary sparse tensor charge dictionaries with explicit Wick square cost and a high-chaos moment barrier | proved |
-| [BGS-TRACE-2221](mathematics/fixed-map/registration_trace_2221.md) | Simultaneous phase-sensitive reconstruction of the entire mixed tensor ball by one native prefix and sharp Hermite costs | proved |
-| [BGS-TRACE-2220](mathematics/fixed-map/registration_trace_2220.md) | Exact optimal fixed-order balanced signed channels, one real trace-intensity extremizer and all fixed-p costs | proved |
-| [BGS-TRACE-2219](mathematics/fixed-map/registration_trace_2219.md) | Exact-period vector rotation support of a fixed Dini local action fills its connected moving subtorus | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

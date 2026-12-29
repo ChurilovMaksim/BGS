@@ -1,6 +1,6 @@
 {
   "schema": "bgs-errata-v1",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "status_authority": "record/retractions.md",
   "entries": [
     {
@@ -1022,6 +1022,13 @@
       "disposition": "For the positive overlap measure with nonnegative Fourier returns, a single O(N) prefix up to any fixed positive bN already implies the uniform weighted microscopic cap and full normalized Abel bound via the Fejér kernel. No separate tail assumption is needed; late blocks are uniformly O(N).",
       "downstream": "Actual prefix bound remains open. No change to existing registered state, finite Lean scope, native pinned scalar or BGS.",
       "authority": "record/audits/dirac_trace1970_prefix_fejer_correction_20261228.md"
+    },
+    {
+      "id": "ERR-144",
+      "title": "TRACE2217 priority and independent adjacent-minor proof",
+      "disposition": "TRACE1005 already proved all-order projective native independence; TRACE1163 is stronger in relative-field exclusion at the common literal coupling. TRACE2217 is an alternative elementary adjacent-minor proof and abstract criterion; TRACE2050 predates single late-clock Poisson.",
+      "downstream": "Attribution only; no mathematical statement, source bytes, reviewed scope or registry state changes. Full fixed-coupling BGS remains open.",
+      "authority": "record/audits/trace2217_priority_and_independent_mechanism_20261229.md"
     }
   ]
 }

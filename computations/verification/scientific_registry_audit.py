@@ -199,6 +199,8 @@ HILBERT_SEVENTH_TEX = "manuscript/unified_sections/forward_mixed_channels_and_sp
 HILBERT_SEVENTH_RANGE = frozenset(range(2218, 2226))
 HILBERT_EIGHTH_TEX = "manuscript/unified_sections/late_clock_poisson_jensen_response_fluctuations_2226_2234.tex"
 HILBERT_EIGHTH_RANGE = frozenset(range(2226, 2235))
+HILBERT_NINTH_TEX = "manuscript/unified_sections/fullspark_confluent_sine_path_and_conditioned_orbit_ldp_2235_2242.tex"
+HILBERT_NINTH_RANGE = frozenset(range(2235, 2243))
 
 
 def winding_w6_anchors(root: Path, previous: str = FRONTIER_TEX, chapter: str = WINDING_W6_TEX) -> set[int]:
@@ -235,6 +237,7 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
     hilbert_sixth_numbers = None
     hilbert_seventh_numbers = None
     hilbert_eighth_numbers = None
+    hilbert_ninth_numbers = None
     for cid, row in claims.items():
         if not cid.startswith("BGS-TRACE-") or row["state"] != "proved":
             continue
@@ -358,6 +361,12 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
                 chain = (FRONTIER_TEX,WINDING_W6_TEX,ITINERARY_W6_TEX,CURVATURE_W6_TEX,CHARGE_ENTROPY_TEX,CHARGE_ACTIVATION_TEX,SWITCHING_TEX,RARE_HISTORY_TEX,TURNING_PRESSURE_TEX,RECOVERED_STAGE11_TEX,HILBERT_RESUMED_TEX,HILBERT_THIRD_TEX,HILBERT_FOURTH_TEX,HILBERT_FIFTH_TEX,HILBERT_SIXTH_TEX,HILBERT_SEVENTH_TEX,HILBERT_EIGHTH_TEX)
                 for previous,chapter in zip(chain,chain[1:]):hilbert_eighth_numbers=winding_w6_anchors(ROOT,previous,chapter)
             if HILBERT_EIGHTH_TEX not in row['manuscript'] or i not in hilbert_eighth_numbers:fail(f'{cid}: new Hilbert eighth continuation lacks its own inline manuscript anchor')
+            continue
+        if i in HILBERT_NINTH_RANGE:
+            if hilbert_ninth_numbers is None:
+                chain = (FRONTIER_TEX,WINDING_W6_TEX,ITINERARY_W6_TEX,CURVATURE_W6_TEX,CHARGE_ENTROPY_TEX,CHARGE_ACTIVATION_TEX,SWITCHING_TEX,RARE_HISTORY_TEX,TURNING_PRESSURE_TEX,RECOVERED_STAGE11_TEX,HILBERT_RESUMED_TEX,HILBERT_THIRD_TEX,HILBERT_FOURTH_TEX,HILBERT_FIFTH_TEX,HILBERT_SIXTH_TEX,HILBERT_SEVENTH_TEX,HILBERT_EIGHTH_TEX,HILBERT_NINTH_TEX)
+                for previous,chapter in zip(chain,chain[1:]):hilbert_ninth_numbers=winding_w6_anchors(ROOT,previous,chapter)
+            if HILBERT_NINTH_TEX not in row['manuscript'] or i not in hilbert_ninth_numbers:fail(f'{cid}: new Hilbert ninth continuation lacks its own inline manuscript anchor')
             continue
         if i >= FRONTIER_START and (FRONTIER_TEX not in row["manuscript"] or i not in numbers):
             fail(f"{cid}: proved recent frontier claim lacks an inline manuscript anchor")
