@@ -1,0 +1,176 @@
+{
+  "2243": {
+    "title": "Directed independent cross-pulse rings test every oriented local correlation of one unchanged unitary",
+    "scope": "At each fixed k≥2, k independent preparations of the same first balanced-design law, one unchanged physical spectrum and one fixed word per channel. Exact observable expectations test all oriented ordered k-point local difference measures, including repeat-index strata, and all k characterize single-uniform-origin Sine₂ together with UI of every local count power. No sample-efficient one-shot procedure, nor actual fixed-map convergence, has been proved here.",
+    "proofs": [
+      {
+        "path": "signed/native_directed_cross_pulse_rings_full_oriented_all_order_sine_tomography.md",
+        "sha256": "25f932cd32d486cdd8d0026fa4b7bd3c24291694efbccf245c4a109bbaecfa6c"
+      }
+    ],
+    "audits": [
+      {
+        "path": "fundamental/audits/independent_directed_all_order_ring_review.md",
+        "sha256": "34f3501d9efee1183cfc913feb60b91c52de83975eae78aab252de571915e901"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "signed/verify_oriented_cross_pulse_rings.py",
+        "sha256": "d9d108e6f06d77929dbd8160dd5c0c43b5cf1d9349cae84841f0be1767d42f3f"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "signed/NativeOrientedCrossPulseRingFinite.lean",
+        "sha256": "11659ecda753895ed99ae0baa5e0c8e39439c664eea82b9b6af1046a94e1d337"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "signed/oriented-ring-python.json",
+        "sha256": "637a2b2ef238bf9ef665f268e9527bc69a4c5dbcba6bf5acc16f04405281893d"
+      },
+      {
+        "path": "signed/oriented-ring-lean.log",
+        "sha256": "0e32c2daa5f09acbfa46982809a1e6dba78d54ad85737e7b099b50e9f9d66345"
+      },
+      {
+        "path": "fundamental/audits/independent_oriented_ring_25f932_controls.json",
+        "sha256": "925a5f8df7e113bf12b5cadfa4da307270dbddf5a53af388a187d8123c0be2e5"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2201",
+      "BGS-TRACE-2241"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "fundamental/audits/independent_oriented_ring_25f932_controls.py",
+        "sha256": "6e6c6b46f0d0c9fbdd9629cd9df55d38ddb4aa64577b8a50d71980e54ed66573"
+      }
+    ]
+  },
+  "2244": {
+    "title": "Sharp iid dictionary oversampling to achieve every fixed signed reproduction norm",
+    "scope": "For specified normalized fixed-degree dictionaries and native moment/exposure laws, a single prescribed target and fixed 1<p≤∞: empirical-to-population optimal exact norm tends to one iff M/L diverges; bounded-ratio random dictionaries fail all shrinking near-optimality tolerances. Iid sample necessity, not deterministic quadrature or a growing-exponent bound.",
+    "proofs": [
+      {
+        "path": "geometry/sample/native_iid_pulse_sharp_sample_threshold_every_signed_norm.md",
+        "sha256": "1d67159511ca088629344c0dbfadb79438d3714e277ca42575de35725bcd08b5"
+      }
+    ],
+    "audits": [
+      {
+        "path": "signed/geometry29_iid_sharp_caps_independent_signed_review.md",
+        "sha256": "b2a8e6a98af28e25c91ab3e76dadb499940aa08d379858e51553080eae9d9b90"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "geometry/sample/verify_native_critical_dictionary_and_signed_sample.py",
+        "sha256": "47a6f4b1e1703da7c8cfd68412c3ef0e235ea965177fcd371706fe6a20f60c25"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "geometry/sample/NativeCriticalPulseSampleFinite.lean",
+        "sha256": "3db522aa2ab8cb5721e850a0cc9b3de24bfe5219b3c89b2d3600db78371ea0de"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "geometry/sample/finite.json",
+        "sha256": "d358db2de030b9677eede3a0374af868f2f93a4efe7e2730232e68d35b9bf6aa"
+      },
+      {
+        "path": "geometry/sample/lean.log",
+        "sha256": "ce2244d4494940d6a6b93522b1f441cc66917ac2d92f9e3d836f578eec13c078"
+      },
+      {
+        "path": "signed/independent-iid-residual.json",
+        "sha256": "d2da88779df416431d9703bed4c8e38971e39db18ab8fe5783cc4b3ca67b3abc"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2210",
+      "BGS-TRACE-2220",
+      "BGS-TRACE-2221",
+      "BGS-TRACE-2222",
+      "BGS-TRACE-2231"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "signed/independent_iid_saturation_residual.py",
+        "sha256": "fa257c1fd35d0f0b809a9426e3b8ec4c5ec70a20e795084474ea5f433faf6740"
+      }
+    ]
+  },
+  "2245": {
+    "title": "Critical Marchenko–Pastur feature covariance and near-square exact rank for the native random pulse dictionary",
+    "scope": "True finite-word feature rows are not assumed internally independent. For a prescribed nonzero target and fixed M/L=α>1, sharp L² cost inflation tends to sqrt(α/(α−1)); blowup at α=1 and infeasible below as stated. Genuine anisotropic selection at fixed aspect ratios; exact native near-square full-rank window only at the quantified N-dependent distances, not invertibility exactly at square.",
+    "proofs": [
+      {
+        "path": "geometry/sample/native_pulse_feature_covariance_critical_marchenko_pastur_and_exact_rank.md",
+        "sha256": "4998c91dd91fd510b2a388a5eaf216af29cfc66b765393f8864c6e1d47af6675"
+      }
+    ],
+    "audits": [
+      {
+        "path": "spectral/review_critical_mp/independent_native_feature_mp_complete_edge_review.md",
+        "sha256": "8459cb9448eaec0114ae4cb671cb00495c6f9c5c1f50b28ba376677bd835614f"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "geometry/sample/verify_native_critical_dictionary_and_signed_sample.py",
+        "sha256": "47a6f4b1e1703da7c8cfd68412c3ef0e235ea965177fcd371706fe6a20f60c25"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "geometry/sample/NativeCriticalPulseSampleFinite.lean",
+        "sha256": "3db522aa2ab8cb5721e850a0cc9b3de24bfe5219b3c89b2d3600db78371ea0de"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "geometry/sample/finite.json",
+        "sha256": "d358db2de030b9677eede3a0374af868f2f93a4efe7e2730232e68d35b9bf6aa"
+      },
+      {
+        "path": "geometry/sample/lean.log",
+        "sha256": "ce2244d4494940d6a6b93522b1f441cc66917ac2d92f9e3d836f578eec13c078"
+      },
+      {
+        "path": "spectral/review_critical_mp/independent-mp.json",
+        "sha256": "0538632756a4669410a2772b5d911684346c096cc8fd4a14e7ff03227ccc5db2"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2203",
+      "BGS-TRACE-2220",
+      "BGS-TRACE-2221",
+      "BGS-TRACE-2222",
+      "BGS-TRACE-2231",
+      "BGS-TRACE-2244"
+    ],
+    "externals": [
+      "EXT-MECKES-MECKES-2013-UNITARY-CONCENTRATION"
+    ],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "spectral/review_critical_mp/independent_row_dependent_mp_and_edge.py",
+        "sha256": "7d952e5803845600b06a470194bf6b2314ce2d4de949bedcb899ec5c557d28bb"
+      }
+    ]
+  }
+}
