@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2129 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2192.**
-Доказано в заявленном объёме: 2058; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2137 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2200.**
+Доказано в заявленном объёме: 2066; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,14 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2200](mathematics/fixed-map/registration_trace_2200.md) | Local physical trace pressure forces full-band unfiltered signed cancellation with an explicit cubic high-clock edge | proved |
+| [BGS-TRACE-2199](mathematics/fixed-map/registration_trace_2199.md) | The two original observers alone classify continuous off-diagonal pair measures and expand every fixed quantum order above a square-root alphabet | proved |
+| [BGS-TRACE-2198](mathematics/fixed-map/registration_trace_2198.md) | Algebraic port-parameter dimension obstructs native local Sine approximation independently of traversal length | proved |
+| [BGS-TRACE-2197](mathematics/fixed-map/registration_trace_2197.md) | All-beta fused-charge screening is relatively uniform up to the sharp mesoscopic square-root boundary | proved |
+| [BGS-TRACE-2196](mathematics/fixed-map/registration_trace_2196.md) | Partial native Brownian memory has a sharp compression norm, exact interval-chaos bands and a unique maximizing first-chaos line | proved |
+| [BGS-TRACE-2195](mathematics/fixed-map/registration_trace_2195.md) | The full physical squared-W6 rooted path has a cyclic Brownian orbit law and an exact invariant self-interference projection | proved |
+| [BGS-TRACE-2194](mathematics/fixed-map/registration_trace_2194.md) | Simultaneous coherent native generator packets and exact multi-time isometries at jointly polynomial clocks | proved |
+| [BGS-TRACE-2193](mathematics/fixed-map/registration_trace_2193.md) | Polynomial-clock native diagonal transport admits a simultaneous two-sided operator bulk for bounded scalar and noncommuting clock weights | proved |
 | [BGS-TRACE-2192](mathematics/fixed-map/registration_trace_2192.md) | Whole-band true multi-clock signed variation, weighted cross-share cost and explicit exponential-order field budget | proved |
 | [BGS-TRACE-2191](mathematics/fixed-map/registration_trace_2191.md) | Actual three adjacent probes have a uniform first-order quantum-expander gap with the scalar line separated | proved |
 | [BGS-TRACE-2190](mathematics/fixed-map/registration_trace_2190.md) | Coherent generator-coordinate packets at physical Heisenberg stride: protected bin readout and exact wandering | proved |
@@ -136,14 +144,6 @@ $$
 | [BGS-TRACE-2187](mathematics/fixed-map/registration_trace_2187.md) | Two-observer self-copy rigidity for the actual semiclassical density and surface area limit | proved |
 | [BGS-TRACE-2186](mathematics/fixed-map/registration_trace_2186.md) | One ordinal orbit coloring gives exponentially sparse negative interference at every subexponential order | proved |
 | [BGS-TRACE-2185](mathematics/fixed-map/registration_trace_2185.md) | Sharp itinerary resolution for the true once-counted hard-matched W6 sector | proved |
-| [BGS-TRACE-2184](mathematics/fixed-map/registration_trace_2184.md) | Polynomial-clock joint spectral torus equidistribution and exact simultaneous wandering | proved |
-| [BGS-TRACE-2183](mathematics/fixed-map/registration_trace_2183.md) | Two-sided arbitrary-clock cancellation action with moving physical threshold | proved |
-| [BGS-TRACE-2182](mathematics/fixed-map/registration_trace_2182.md) | Sharp quenched resolution of one deterministic spectrum and trace-length cost of beating it | proved |
-| [BGS-TRACE-2181](mathematics/fixed-map/registration_trace_2181.md) | Almost-logarithmic generator-row angular histograms and exact wandering at Heisenberg-size or later stride | proved |
-| [BGS-TRACE-2180](mathematics/fixed-map/registration_trace_2180.md) | Two actual discrete observers at every odd alphabet K≥9: uniform surface pair and spectator gap | proved |
-| [BGS-TRACE-2179](mathematics/fixed-map/registration_trace_2179.md) | Full signed W6 interference: sharp classical memory threshold and macroscopic negative index | proved |
-| [BGS-TRACE-2178](mathematics/fixed-map/registration_trace_2178.md) | All-odd true complete arithmetic-radical deletion preserves signed multiplicity variation and rare turning signs | proved |
-| [BGS-TRACE-2177](mathematics/fixed-map/registration_trace_2177.md) | One actual twist ordinary joint Haar spectrum with locked determinants and absolute-origin microscopic statistics | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
