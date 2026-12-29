@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "b7036f3fb9288bf23890bc1f239daaf33203b81d4e0a4f0a7bc71d1450953ca4",
+  "registry_sha256": "fafb1f9f95ade1ce157092e87d2b2f06ff149b0124266aa2ee979517e482f80b",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -94,6 +94,7 @@
     "manuscript/unified_sections/dirac_pressure_poisson_angular_arith_2293_2296.tex",
     "manuscript/unified_sections/dirac_native_polynomial_internal_protected_response_2298_2301.tex",
     "manuscript/unified_sections/dirac_global_secular_poisson_aperture_2302_2305.tex",
+    "manuscript/unified_sections/dirac_critical_aperture_characters_schur_partition_2307_2309.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -161,15 +162,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2243,
-    "claim_sources": 2002,
-    "claims_with_prose_locator": 2103,
+    "claims": 2246,
+    "claim_sources": 2005,
+    "claims_with_prose_locator": 2106,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 56,
-    "claims_with_either_locator": 2243,
+    "claims_with_either_locator": 2246,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3039,
-    "topic_paths_without_direct_registered_claim": 1048
+    "maintained_topic_paths": 3049,
+    "topic_paths_without_direct_registered_claim": 1055
   },
   "claims": [
     {
@@ -2555,6 +2556,10 @@
         {
           "tex": "unified_sections/dirac_full_parity_pin_hermite_static_local_bloch_2269_2273.tex",
           "line": 234
+        },
+        {
+          "tex": "unified_sections/dirac_critical_aperture_characters_schur_partition_2307_2309.tex",
+          "line": 713
         },
         {
           "tex": "unified_sections/actual_seven_primary_commutant.tex",
@@ -28372,6 +28377,18 @@
         {
           "tex": "unified_sections/dirac_global_secular_poisson_aperture_2302_2305.tex",
           "line": 698
+        },
+        {
+          "tex": "unified_sections/dirac_critical_aperture_characters_schur_partition_2307_2309.tex",
+          "line": 756
+        },
+        {
+          "tex": "unified_sections/dirac_critical_aperture_characters_schur_partition_2307_2309.tex",
+          "line": 835
+        },
+        {
+          "tex": "unified_sections/dirac_critical_aperture_characters_schur_partition_2307_2309.tex",
+          "line": 862
         },
         {
           "tex": "unified_sections/editorial_fixed_map_late.tex",
@@ -103861,6 +103878,14 @@
         {
           "tex": "unified_sections/dirac_global_secular_poisson_aperture_2302_2305.tex",
           "line": 652
+        },
+        {
+          "tex": "unified_sections/dirac_critical_aperture_characters_schur_partition_2307_2309.tex",
+          "line": 797
+        },
+        {
+          "tex": "unified_sections/dirac_critical_aperture_characters_schur_partition_2307_2309.tex",
+          "line": 802
         }
       ],
       "primary_source_locators": [],
@@ -103884,6 +103909,128 @@
         "formalization/Bgs/NativeReciprocalSchurRadialCollarFinite.lean"
       ],
       "registered_boundary": "For the actual literal fixed-pin unitary at Planck radius r=exp(-a/(2N)), the unnormalized reciprocal Bernstein-Szego measure gives exact radial logarithmic energy as the depth-weighted reflection entropy and reciprocal Hardy mass as the unweighted entropy. The terminal reflection is universal clock contribution. Actual pressure-prefix and self-inversive coefficients control the next c log N backward depths uniformly on compact positive a intervals: modulus O(N^-3/4), aggregate unnormalized energy O(N^-1/2 log N). At any fixed backward depth i the leading scaled complex coefficient exactly recovers the conjugated actual p_i with uniform O(N^-1) error. Thus normalized radial energy variation is the universal clock baseline plus a genuinely deep Schur budget. No deep budget, positive tightness or canonical limit is proved.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2307",
+      "state": "proved",
+      "title": "Bounded true critical chronological quantum aperture trace norm via analytic mixed-endpoint transport",
+      "source": "mathematics/fixed-map/registration_trace_2307.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_critical_aperture_characters_schur_partition_2307_2309.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_critical_aperture_characters_schur_partition_2307_2309.tex",
+          "line": 3
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2303",
+        "BGS-TRACE-1258",
+        "BGS-TRACE-765"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2307_2309_20261229/MANIFEST.json",
+        "evidence/research/dirac_2307_2309_20261229/finite_replay.json",
+        "evidence/research/dirac_2307_2309_20261229/README.md",
+        "evidence/research/dirac_2307_2309_20261229/audits/2307/independent_critical_chronological_aperture_bounded_hilbert_schmidt_audit.md",
+        "evidence/research/dirac_2307_2309_20261229/audits/2307/independent_critical_chronological_aperture_bounded_trace_norm_audit.md",
+        "evidence/research/dirac_2307_2309_20261229/audits/2307/independent_mark_transfer_polarization_normalization_obstruction_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_critical_chronological_aperture_bounded_hilbert_schmidt.py",
+        "computations/verification/verify_native_critical_chronological_aperture_bounded_trace_norm.py",
+        "computations/verification/verify_mark_transfer_polarization_normalization.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCriticalChronologicalApertureHilbertSchmidtFinite.lean",
+        "formalization/Bgs/NativeCriticalChronologicalApertureTraceNormFinite.lean",
+        "formalization/Bgs/NativeMarkTransferPolarizationNormalizationFinite.lean"
+      ],
+      "registered_boundary": "For the literal native map and a sufficiently small fixed physical aperture, the exact noncommuting isotropic anti-Wick chronology at r=ceil(log N/log lambda_p)+b has bounded Hilbert-Schmidt norm and, more strongly, bounded unnormalized trace norm. Exact comb sampling and actual local WKB, uniform analytic mixed-boundary orbit with separated endpoint phases, a summable two-dimensional Fourier kernel and first-order transport corrections give o(1) trace-norm remainder. No sharp marked periodic-orbit formula or unmarked root amplification bound; no full canonical law. Exact bare transverse projection and flat polarized critical mark trace-class calculation, and marked-root multiplicity normalization, explain why even a hypothetical exact O(1) marked W6 transfer does not bound unmarked shore energy at order one.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2308",
+      "state": "proved",
+      "title": "Exact balanced rational-character representation of the global lower secular channel and sharp Haar L2 scales",
+      "source": "mathematics/fixed-map/registration_trace_2308.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_critical_aperture_characters_schur_partition_2307_2309.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_critical_aperture_characters_schur_partition_2307_2309.tex",
+          "line": 390
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2305",
+        "BGS-TRACE-1231"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2307_2309_20261229/MANIFEST.json",
+        "evidence/research/dirac_2307_2309_20261229/finite_replay.json",
+        "evidence/research/dirac_2307_2309_20261229/README.md",
+        "evidence/research/dirac_2307_2309_20261229/audits/2308/independent_lower_secular_channel_exact_rational_characters_and_cue_hs_scale_audit.md",
+        "evidence/research/dirac_2307_2309_20261229/audits/2308/independent_companion_two_minor_lower_channel_hs_barrier_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_lower_secular_rational_character_channel.py",
+        "computations/verification/verify_native_companion_two_minor_lower_channel_hs_barrier.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeLowerSecularRationalCharacterFinite.lean",
+        "formalization/Bgs/NativeCompanionTwoMinorFinite.lean"
+      ],
+      "registered_boundary": "For every finite unitary including the actual native map, each finite lower-channel coefficient c_(p,L) is the alternating sum over r+s=L of distinct balanced rational hook characters in stable length range L<=N-2. A self-contained companion/Vandermonde alternant proof supplies the exact equality, independent of the verified alternate Littlewood-Koike identity. Haar character orthogonality gives exact mean-square coefficient budget asymptotic (119/192)N^3 on the active shell and signed canonical variance asymptotic 2008/(105N), not a probability obstruction from expectation alone. No actual deterministic character cancellation or BGS conclusion. Exact N-dimensional companion two-minor interpolation and telescoping give the same coefficient identity without external specialization; a nonnative replicated clock-cluster has the correct canonical scalar and coarse trace pressure guard but violates the proposed unsigned HS coefficient sufficiency budget, so it is not necessary.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2309",
+      "state": "proved",
+      "title": "Exact native Schur Cauchy Blaschke determinantal partition process and Bernoulli pressure-prefix block",
+      "source": "mathematics/fixed-map/registration_trace_2309.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_critical_aperture_characters_schur_partition_2307_2309.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_critical_aperture_characters_schur_partition_2307_2309.tex",
+          "line": 696
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2306",
+        "BGS-TRACE-2305",
+        "BGS-TRACE-632"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2307_2309_20261229/MANIFEST.json",
+        "evidence/research/dirac_2307_2309_20261229/finite_replay.json",
+        "evidence/research/dirac_2307_2309_20261229/README.md",
+        "evidence/research/dirac_2307_2309_20261229/audits/2309/independent_schur_cauchy_blaschke_partition_occupation_audit.md",
+        "evidence/research/dirac_2307_2309_20261229/audits/2309/independent_schur_partition_size_uniform_concentration_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_schur_cauchy_blaschke_partition_occupation.py",
+        "computations/verification/verify_native_schur_partition_size_uniform_concentration.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSchurCauchyPartitionOccupationFinite.lean",
+        "formalization/Bgs/NativeSchurPartitionSizeConcentrationFinite.lean"
+      ],
+      "registered_boundary": "At any fixed compact positive radial range, exact Schur-Cauchy probability weights for the literal spectrum yield the fixed-rank Blaschke Hardy model-space determinantal process of shifted partition sites. Native pressure-prefix control gives a logarithmic low-site block of asymptotically independent Bernoulli occupation, with every configuration probability relative error uniformly small, and a geometric partition-length deficiency law in total variation. Exact bulk partition-size compound Poisson law and mean identify actual positive Abel energy; no actual mean bound beyond previously established cap or native BGS limit. Actual all-start pressure cap and exact compound Poisson law yield a shared reverse-radius coupling with uniform L2 deviation O(1/log N) for normalized full partition size about its unknown actual deterministic mean, and polynomial exponential concentration at every fixed threshold. No new mean estimate.",
       "closure_condition": null
     }
   ],
@@ -110070,6 +110217,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_companion_two_minor_lower_channel_hs_barrier.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_complete_angular_carrier_recurrence.md",
       "topics": [
         "fixed-map"
@@ -110387,6 +110541,20 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1986"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_critical_chronological_aperture_bounded_hilbert_schmidt.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_critical_chronological_aperture_bounded_trace_norm.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_critical_fixed_point_run_poisson_retained_source_weight.md",
@@ -113620,6 +113788,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_lower_secular_channel_exact_rational_characters_and_cue_hs_scale.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_macro_bilinear_type_four_and_rail_cubic_contact.md",
       "topics": [
         "fixed-map"
@@ -113636,6 +113811,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1610"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_mark_transfer_polarization_and_root_normalization_obstruction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_marked_half_density_pressure_interpolation.md",
@@ -115627,6 +115809,20 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1073"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_schur_cauchy_blaschke_partition_occupation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_schur_partition_size_uniform_concentration.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_schur_positive_stationary_mass.md",
@@ -127226,6 +127422,33 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2306"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2307.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2307"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2308.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2308"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2309.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2309"
       ]
     },
     {
