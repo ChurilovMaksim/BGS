@@ -1,0 +1,3 @@
+# Root decimal transcription correction (28 December 2026)
+
+The sealed exact rational/Arb output is unchanged. For n=31, `full_multireturn_lower_e12=21736091178256` and `true_nonzero_contact_multireturn_lower_e12=19656091178256` give the conservative rounded strict claims $21.73609117$ and $19.65609117$, respectively. The earlier prose `21.73609178` and `19.65609178` incorrectly omitted the first digit after `091`. The first-return upper bound $0.001428822$ and all other strict guards remain valid. The original signed source suggestion is retained for provenance; use the corrected manuscript proof and registry, not the erroneous decimal transcription. No new proof failure or change in numerical computation was found.

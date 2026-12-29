@@ -117,7 +117,7 @@ class ExternalEpochPreservation(unittest.TestCase):
 
     def test_current_epoch_preserves_39_contracts(self):
         epoch=json.loads((ROOT/'record/claim_integration_epochs.json').read_text())
-        self.assertEqual(check_external_epoch(ROOT,epoch),(39,104))
+        self.assertEqual(check_external_epoch(ROOT,epoch),(39,105))
 
     def test_exact_dr_operator_extension_rejects_all_unreviewed_mutations(self):
         epoch=json.loads((ROOT/'record/claim_integration_epochs.json').read_text())
@@ -205,7 +205,7 @@ class ExternalEpochPreservation(unittest.TestCase):
                  for path in sealed['project_sources']]
             self.save_store(root,[self.amendment(sealed,'project_sources',new)])
             self.save(root,self.relocated_registry(registry,'project_sources',new))
-            self.assertEqual(check_external_epoch(root,epoch),(39,104))
+            self.assertEqual(check_external_epoch(root,epoch),(39,105))
 
     def test_tampered_amended_value_rejected(self):
         with tempfile.TemporaryDirectory() as temporary:
@@ -284,6 +284,17 @@ class ExternalEpochPreservation(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError,'.'):
                 check_external_epoch(root,epoch)
 
+
+    def test_scientific_registry_rejects_bad_epoch_before_expensive_audit(self):
+        from unittest.mock import patch
+        import scientific_registry_audit as audit
+        with patch.object(audit, 'load', return_value={}), \
+             patch('wave2_integration_audit.check_external_epoch',
+                   side_effect=RuntimeError('undeclared external dependency')), \
+             patch.object(audit, 'audit_claims') as expensive:
+            with self.assertRaisesRegex(SystemExit, 'external dependency epoch'):
+                audit.main()
+            expensive.assert_not_called()
 
 if __name__=='__main__':
     unittest.main()

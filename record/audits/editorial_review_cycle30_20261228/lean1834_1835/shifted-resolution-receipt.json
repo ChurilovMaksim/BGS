@@ -1,0 +1,462 @@
+{
+  "baseline": "0f5b10d5b647842560ced6008cf5e4923a091b0c",
+  "tree": "866f9d3f44197fe9b3420bfff05e5a4e03e03f62",
+  "new_path": "formalization/Bgs/ShiftedResolution.lean",
+  "new_sha256": "89c9c2c2f7e5b1a60834dbcf2eb25ab70e0b4c0b95168757705d319ff4f5fb34",
+  "new_bytes": 39388,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "dcd512d5a4d13e2f8382509f7672f259f580f6de80bd2c81e382bdced43530b0",
+  "required_root_import": "import Bgs.ShiftedResolution",
+  "additional_baseline_sources": {
+    "formalization/Bgs/HardMonitorInteriorResolutionFinite.lean": "74585520a433d2911ab613e36d5e6016e5323b74bcfe28a3c48fe459b04535bc",
+    "formalization/Bgs/HardMonitorUnitEdgeFinite.lean": "dac731832ba25d9bf91f1970a99bf812124a2d44f5cb64a42e3d79b64b7f8c7b"
+  },
+  "claim_entries": {
+    "BGS-TRACE-1834": "563eb5691fd9dcbbaa56a0d15d91156746a4dc1d0333f7eee431649ce939bd31",
+    "BGS-TRACE-1835": "cf9c4814f5687dcf9f63805444ed54d27aa7c5eca6deab3ebd6d1d02001042a7"
+  },
+  "math_sources": {
+    "mathematics/fixed-map/hard-monitor-interior-polynomial-pseudospectral-count.md": "73597b8fc94835d415561ef20ed7fb5b3efb07c06a0e4363178925dfdae3fe5c",
+    "mathematics/fixed-map/hard-monitor-unit-edge-logarithmic-resolution.md": "9f6749984dd1950f4b3020a533e8482f6f0739c0c81d079582b8454016af58d9"
+  },
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.Analysis.InnerProductSpace.SingularValues": {
+      "source_path": "Mathlib/Analysis/InnerProductSpace/SingularValues.lean",
+      "source_sha256": "ce8193fcd5d226845a71f66b8ca7ad385358916a6e0e688745410ac412ed5c81",
+      "local_compiled_olean_sha256": "46788a5cdd8e6e4513bf286c2b7fa23d4a66bc16ada96f3e340f8b8c46ebae4a"
+    },
+    "Mathlib.Analysis.InnerProductSpace.NormDet": {
+      "source_path": "Mathlib/Analysis/InnerProductSpace/NormDet.lean",
+      "source_sha256": "026d1d697e5652c626442727b854e8655b8789e039f7639ff732dc907d950c06",
+      "local_compiled_olean_sha256": "0027b748f29ee275dbc57baa48051f7fcc7ba5348064d38cac4d3e2a624c1792"
+    },
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic": {
+      "source_path": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+      "source_sha256": "00f647ae54ddeef8ccb4bb194aa104bc92ae548714e80ec6de37e07cb7d7dd02",
+      "local_compiled_olean_sha256": "8c2312807e275c4e12ed04799a2a2312f6bc539005554c34f055ef927e5741d1"
+    },
+    "Mathlib.Tactic.Linarith": {
+      "source_path": "Mathlib/Tactic/Linarith.lean",
+      "source_sha256": "0581fd9f80f34d728ad628e7c1fb5a93d36cb9cb48d469fbc797869e83ebe0a6",
+      "local_compiled_olean_sha256": "f87d414cd6ee07958edb9eb1ccb405173ee00e2df9dbbbffdb526a485c92d322"
+    },
+    "Mathlib.Tactic.Ring": {
+      "source_path": "Mathlib/Tactic/Ring.lean",
+      "source_sha256": "d3ef5c49ebbd1108ce3f935e5ad95485e143abf02f28c027dba4bb6f3be8196e",
+      "local_compiled_olean_sha256": "0d6d9cfc5fb5f47b125e7a85bb0126257337c279edd7a735f4c5aaf810e38061"
+    },
+    "Mathlib.Tactic.FieldSimp": {
+      "source_path": "Mathlib/Tactic/FieldSimp.lean",
+      "source_sha256": "924a11d74ca2851409f1d78284affbd60c21c9d54ac5bb4fb4676f17cbecb679",
+      "local_compiled_olean_sha256": "70c6925cd9edb780a85b5bf695d5ecc45eb1bb650c57e2729c8dbfd8b8c902d4"
+    }
+  },
+  "baseline_project_config": {
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1"
+  },
+  "compiler_version": "Lean 4.33.1 commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "compiler_exit": 0,
+  "compiler_command": "lake env lean --root=<isolated module root> -o <isolated module root>/Bgs/ShiftedResolution.olean <isolated module root>/Bgs/ShiftedResolution.lean",
+  "local_compiled_olean_sha256": "b708ec6a00d02dcd4122e0be75a5c8953b8f86b6810d2b0560cc6adfbd1b9907",
+  "theorem_statement_sha256": {
+    "gram_expansion": "eb189b2a6507c25a09fc77823c2cf40ec71f6c9b498829e9c3e3f2467fdacd6e",
+    "lowCount_le_rank": "ccef5f6ad5a369126f1285dfdfeca7807bb3652d8534c4b6a25e27236771bef4",
+    "approximate_left_inverse_count": "f120a175065563a178272ccb397f985be3250b535db4629951036be19b0ee93c",
+    "shiftedSum_eq_sum": "119500e964b151ad7fa2bb3c36fb060a7eea4450794a9bd479118b01e08e7063",
+    "shiftedSum_mul": "5fd7145eb1e31edc401d65e73902b622d4d84d29e0e9488401ec4830f03fe888",
+    "shiftedSum_norm": "b70c57145996a9ddc436ed3ca2b498a26a3888eb3b3f23e9e9445b3964974b20",
+    "contraction_powers": "fe7e7dd4d49b6ec44af092b349c157502b092d07ebc4b88df292ce8a18578b0d",
+    "interior_count": "1d0c3541a0ebb275355e30d446f1b326fdcc52235d66e77355ea572d2d99281f",
+    "singularValue_basis_norm": "bcd1f01c0846d315334f162d151feed89371846a05b573173deb2066a8194cda",
+    "contraction_singularValues": "56983ae1ba13b1d02aad564ae8bb3f073c978beebe62ceff5d73221544f08218",
+    "shifted_polynomial": "8d9099c7bfe7b815d71b5784ad69e6bd9ec4a7ecf8c1f15e840a244ee38700df",
+    "continued_coeff_cancel": "5fd13b745404747ebc7764808dbb52dfda2a67536d1431a124448eccb3ce8866",
+    "mixed_energy_identity": "8a1223e50cfc39f163236be63b12ba5442fe54a4b432e54882adc5a72f2a205f",
+    "mixedAngle_mul": "dddc06fc46fed530d05c580e03a428d9b4a9b0561891cae190f0709b47101c30",
+    "mixedSine_zero": "1ec2cd15f876a31a6d28c46f057ca74d99820d98af34cd23b0394da96d437060",
+    "mixedSine_neumann": "20c4e3531fc19a7104b855f4f4249e370b495e96826069f44e063b10f18ac20d",
+    "mixedSine_recurrence": "098b161becf4bbc62eee1f9c4fc20ae2d1c1fe79eb89b015ad3bb3164314ff84",
+    "mixedSine_energy": "51828c35bf5fad6e9893b14ca405f8b54a039f74a2594c41d96f84fab640efc5",
+    "mixedSine_normSq": "b1a1b347f4ad9a5ab1f2ebe9879e00d06bf42f74d3525abbf05a815c98038282",
+    "weighted_edge": "5a051c6396f3546f2c45632a99aa81c5d3c02019cf165093492e28b50d654faa",
+    "mixed_poincare_ground_state": "80bcfa8e1cfb3e19ff10a7fc8b09fe936a5454b8fccedca3ae92aeb33c5dffbf",
+    "mixedSine_pos": "28e7a5235a3e8e0cca1b5fe94e501ac8c5b66b5c98ac7fedb4eaacbc51652096",
+    "mixed_poincare": "f60795922fe6c0dd0587686dd367ec013d4187ae55ca6201b03139f4cf96abe8",
+    "mixed_poincare_backward": "9948c1038ec88e0c134693002b9d02163da23099a092f67cedab7883e3125668",
+    "mixedSine_threshold_nonneg": "75b9d384b767d50330f05cdc6261e120258e23c2c9789ee452eea3776ffcc126",
+    "mixed_clock_coercive": "acb8cf67a29b04bc26c1b75f5d3416863027f1a6c544db5dc114c5cd858768b0",
+    "defect_observation_energy": "04becc60ffa60978251e3d9f69d7da3b31cb00a0bca07045fa8b11cb8b9c135f",
+    "defect_observation_intertwine": "e8fe5b8b0b5bd6a620ab7c453cc1dd3f8f3b362a7250e932245d61fa3f6f9b0e",
+    "exists_defect": "afcdf5d45008607f530087c19af42b2185068782489064304c7b6f9fdbf4aee8",
+    "unit_observation_sq": "74c296ef83574ca1a44329eff271474113b155bb50a261193dc3a87343721d2d",
+    "unit_edge_count": "bb9df0f8e03484ca89db6be115f620e084a854a06f0002fc1c9dc6cf82422db2",
+    "weighted_low_count": "9dfd6dcac09fa3ccbf9d463f62cb8f3f4cc747c89a1c9eebe51fab58586d4528",
+    "finite_frame_count": "a7cf9243cd6c69a603820fb69287fee2e668b9e7a5476f12604ed40ac088dbff",
+    "adjoint_norm_bound": "7eb9da906fd69402d8615ae3ae7e303f9d43f5fa1f6452ef13ab1a454848c9de",
+    "frame_count_from_bessel": "7d7b89d1bf30326a1e5981a8d66f49f8603e3ff349996610a4b91bc37e081db0"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.ShiftedResolution.gram_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.lowCount_le_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.approximate_left_inverse_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.shiftedSum_eq_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.shiftedSum_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.shiftedSum_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.contraction_powers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.interior_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.singularValue_basis_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.contraction_singularValues": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.shifted_polynomial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.continued_coeff_cancel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.mixed_energy_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.mixedAngle_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.mixedSine_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.mixedSine_neumann": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.mixedSine_recurrence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.mixedSine_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.mixedSine_normSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.weighted_edge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.mixed_poincare_ground_state": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.mixedSine_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.mixed_poincare": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.mixed_poincare_backward": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.mixedSine_threshold_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.mixed_clock_coercive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.defect_observation_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.defect_observation_intertwine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.exists_defect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.unit_observation_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.unit_edge_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.weighted_low_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.finite_frame_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.adjoint_norm_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.frame_count_from_bessel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "import_axioms": {
+    "Bgs.ShiftedResolution.gram_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.lowCount_le_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.approximate_left_inverse_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.shiftedSum_eq_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.shiftedSum_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.shiftedSum_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.contraction_powers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.interior_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.singularValue_basis_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.contraction_singularValues": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.shifted_polynomial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.continued_coeff_cancel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.mixed_energy_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.mixedAngle_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.mixedSine_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.mixedSine_neumann": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.mixedSine_recurrence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.mixedSine_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.mixedSine_normSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.weighted_edge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.mixed_poincare_ground_state": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.mixedSine_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.mixed_poincare": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.mixed_poincare_backward": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.mixedSine_threshold_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.mixed_clock_coercive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.defect_observation_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.defect_observation_intertwine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.exists_defect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.unit_observation_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.unit_edge_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.weighted_low_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.finite_frame_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.adjoint_norm_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.ShiftedResolution.frame_count_from_bessel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_addition_patch_sha256": "1e894be3d9f01cedbebbc2387b6e38243b231e32f114297ebf040e0b97b4414a",
+  "compiler_log_sha256": "073f904ae47c6d36082b47606c1f58e2c952b5c69d441ca3e5d2cd1fa6aeefb8",
+  "import_check_source_sha256": "05775f8cb45ea4ea967b0b09286a7b64be9b7c6021d81ccbf130aa2804e44b3b",
+  "import_check_log_sha256": "60902297c93f8f5ef9112e1865ec1a9beea3185327a52ca886484fe7c93043b5",
+  "named_constituent_mapping_sha256": "14c6ccb54ebbb73bc9385f06b6d081a8b3e88ecb29e0cc0cd4c1dcecd37ab60d",
+  "independent_replay_script_sha256": "272282adcb2e56d53f372731423b86ccc655d7566cd8a6fba1f4a3d865fc4786",
+  "independent_replay_log_sha256": "6b8cd38182b883f4d88a6c633cbf8c872960f0aadf2d9dcf7f06340dfa13bc1e"
+}

@@ -2,7 +2,7 @@
 
 **Registry:** BGS-TRACE-1850. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate; mandatory exact-head checks remain pending.
 
-**Native witness and its obstruction to a qualitative gap argument.** On the literal odd tower \(N=41^n\), \(\tau=10^{-80}\), the two actual fixed balanced endpoint holonomies detect the coherence between relative Weyl sectors. The result is uniform over **all** density matrices and **any two nontrivial translation subgroups** of the finite physical torus, even unrelated noncyclic ones of different orders. It is not a full Haar-complement gap. An actual nonpair near-mode of TRACE-1812 shows why qualitative near time invariance, small projected loss, and flat marginals cannot imply the simultaneous pair dephasing which would close such a gap.
+**Overlapping pair-dephasing obstruction.** On the literal odd tower \(N=41^n\), \(\tau=10^{-80}\), the two actual fixed balanced endpoint holonomies detect the coherence between relative Weyl sectors. The result is uniform over **all** density matrices and **any two nontrivial translation subgroups** of the finite physical torus, even unrelated noncyclic ones of different orders. It is not a full Haar-complement gap. An actual nonpair near-mode of TRACE-1812 shows why qualitative near time invariance, small projected loss, and flat marginals cannot imply the simultaneous pair dephasing which would close such a gap.
 
 ## 1. Density inequality and its meaning
 
@@ -42,7 +42,7 @@ There are no unbounded physical harmonics, derivatives of the structural conjuga
 
 ## 3. Native pair twirls, positive physical Husimi measures, and a four-corner cancellation
 
-Let \(\nu=\mu_\rho\) be the normalized positive grid product-Husimi measure of TRACE-1318, and \(\nu_a\) its image on leg \(a\). By product frame resolution, \(\nu_a\) is precisely the one-leg Husimi measure of \(\rho_a\); for \(I/N\) it is \(m_N\). Positive anti-Wick quantization has norm at most the test sup norm. Because \(|\Delta_y\Delta_z f|^2\le 16\|f\|_\infty^2\le1\) in the specified small lift, (2) implies
+Let \(\nu=\mu_\rho\) be the normalized positive grid product-Husimi measure of TRACE-1318, and \(\nu_a\) its image on leg \(a\). By product frame resolution, \(\nu_a\) is precisely the one-leg Husimi measure of \(\rho_a\); for \(I/N\) it is \(m_N\). Positive anti-Wick quantization has norm at most the test sup norm. Because \(\|\ell\|=\sqrt3\) and \(4\|d\|_\infty<1/100\), the test satisfies \(|\Delta_y\Delta_z f|^2\le16\|f\|_\infty^2<3/10^4<1\). Contractivity of the positive measurement on Hermitian differences and (2) imply
 \[
   \mathbb E_{x\sim\nu_a,y,z}|\Delta_y\Delta_z f(x)|^2
                            \ge\gamma^2-m_a.                         \tag{3}
@@ -68,13 +68,16 @@ For \(h=\Delta_y\Delta_z d(x_a)\), the native small lift gives \(|v_j\cdot h|\le
 \[
  \sum_j|e(v_j\cdot h)-1|^2\ge(16/3)|\Delta_y\Delta_z f(x_a)|^2.    \tag{6}
 \]
-Combining (3), (5), (6), and dividing by 64 gives
-\(\delta_1+\delta_2+m_a+d_{ab,G}+d_{ad,H}\ge\gamma^2/12-\kappa_N\).
+Write \(D=d_{ab,G}+d_{ad,H}\). Combining (3), (5), (6) and dividing by 64 gives the stronger intermediate inequality
+\[
+ \frac{\delta_1+\delta_2}{2}+\kappa_N+D\ge\frac{\gamma^2-m_a}{12}.
+\]
+Nonnegativity of the deficits therefore gives \(\delta_1+\delta_2+m_a+D\ge\gamma^2/12-\kappa_N\).
 Taking \(\kappa_N\le\gamma^2/24\) proves (1).
 
 ## 4. All stabilizer polarizations, whole sectors and genuine nonpair near-modes
 
-In particular let \(G\) be any order-\(N\) maximal isotropic Weyl displacement subgroup on the odd torus, including noncyclic ones at composite levels. In the symmetric-residue Weyl convention its restricted projective representation can be taken linear (the cocycle is the symplectic product times the inverse of two, zero on \(G\)). Its character is \(N\) at the identity and zero at every other element, hence each of its \(N\) characters occurs once on \(H\). This gives an orthonormal polarization basis, with no bound on integral lifts. For two opposite pairs \((1,2)\) and \((1,4)\), the pair unitaries commute in this case, and the joint characters determine the two ratios of the four leg characters. Each joint eigenspace has dimension \(N^2\) (choose the first and third characters freely). The combined twirl removes all cross terms between the \(N^2\) such sectors. Hence (1) excludes every joint-sector state and every incoherent mixture across those sectors from simultaneously having asymptotically flat first marginal and asymptotically perfect two holonomy tests. This is deliberately not a bound on arbitrary coherent superpositions of those sectors.
+In particular let \(G\) be any order-\(N\) maximal isotropic Weyl displacement subgroup on the odd torus, including noncyclic ones at composite levels. In the symmetric-residue Weyl convention its restricted projective representation can be taken linear (the cocycle is the symplectic product times the inverse of two, zero on \(G\)). Its character is \(N\) at the identity and zero at every other element, hence each of its \(N\) characters occurs once on \(H\). This gives an orthonormal polarization basis, with no bound on integral lifts. For two opposite pairs \((1,2)\) and \((1,4)\), the pair unitaries commute in this case, and the joint characters determine the two ratios of the four leg characters. Each joint eigenspace has dimension \(N^2\): for fixed ratios, choosing the first and third characters freely fixes the second and fourth uniquely. The combined twirl removes all cross terms between the \(N^2\) such sectors. Hence (1) excludes every joint-sector state and every incoherent mixture across those sectors from simultaneously having asymptotically flat first marginal and asymptotically perfect two holonomy tests. This is deliberately not a bound on arbitrary coherent superpositions of those sectors.
 
 The normalized vectorization of the collision projector \(\sum_\chi|e_\chi e_\chi\rangle\langle e_\chi e_\chi|\) is fixed on each of the two opposite pairs independently. Its first leg is exactly \(I/N\). Its normalized Haar-subtracted template differs in vector norm by \(O(N^{-1/2})\) uniformly in the chosen polarization, because the correction has squared Hilbert--Schmidt norm \(2N/(N+1)\) before normalizing the raw norm \(\sqrt N\). Trace distance between the associated pure states is \(O(N^{-1/2})\). Thus (1) gives a positive phase-minimized native anchor gap on **every** finite stabilizer polarization, not just individual directions with \(|w|\le N^\beta\). The earlier primitive-polarization Fourier/GHZ statement still supplies the explicit classical expectation for its sublinear integer lifts. No restriction on arbitrary non-Weyl bases or claim about the full rank of the unmonitored propagator is implicit.
 

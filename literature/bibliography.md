@@ -514,3 +514,7 @@ Daniel Ueltschi, *Cluster expansions and correlation functions*, Moscow Mathemat
 - R. Bowen (1975), *Equilibrium States and the Ergodic Theory of Anosov Diffeomorphisms*, LNM 470, doi:10.1007/BFb0081279. Publisher identity/chapter range verified, original full theorem text not independently reached; the mathematical Gibbs/coding input in TRACE1888 and TRACE1892 is inherited from reviewed EXT-PP-1990, EXT-BOWEN-1970, and the internal source chain.
 
 See the exact scoped external dependency registry and archived independent third-wave audits.
+
+### Higher-rank numerical range
+
+- C.-K. Li and N.-S. Sze, *Canonical forms, higher rank numerical ranges, totally isotropic subspaces, and matrix equations*, [arXiv:0706.1536v2](https://arxiv.org/abs/0706.1536v2), Theorems 2.2, 3.1. [Scoped application](li_sze_2008_higher_rank_numerical_range_sources_20261228.md).

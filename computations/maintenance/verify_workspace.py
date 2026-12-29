@@ -598,7 +598,7 @@ def command_version(command: str) -> str | None:
 
 def package_versions() -> dict[str,str | None]:
     out={}
-    for name in ('numpy','sympy','mpmath','matplotlib','scipy'):
+    for name in ('numpy','sympy','mpmath','matplotlib','scipy','python-flint'):
         try:out[name]=importlib.metadata.version(name)
         except importlib.metadata.PackageNotFoundError:out[name]=None
     return out

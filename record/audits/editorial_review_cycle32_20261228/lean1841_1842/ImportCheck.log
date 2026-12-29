@@ -1,0 +1,175 @@
+Bgs.StaticExterior.radial_invertible.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [FiniteDimensional ℂ H] (V : H →ₗ[ℂ] H) (r : ℝ) (hr : 0 ≤ r) (hr1 : r < 1) (hV : ∀ (x : H), ‖V x‖ ≤ ‖x‖) :
+  ∃ B, (LinearMap.id - ↑r • V) ∘ₗ B = LinearMap.id ∧ B ∘ₗ (LinearMap.id - ↑r • V) = LinearMap.id
+'Bgs.StaticExterior.radial_invertible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticExterior.normalized_resolvent_contracts.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  (V B : H →ₗ[ℂ] H) (r : ℝ) (hr : 0 ≤ r) (hr1 : r < 1) (hV : ∀ (x : H), ‖V x‖ ≤ ‖x‖)
+  (hB : (LinearMap.id - ↑r • V) ∘ₗ B = LinearMap.id) (x : H) : ‖(↑(1 - r) • B) x‖ ≤ ‖x‖
+'Bgs.StaticExterior.normalized_resolvent_contracts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticExterior.static_graph.{u_1, u_2, u_3} {H : Type u_1} {P : Type u_2} {R : Type u_3} [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H] [FiniteDimensional ℂ H] [NormedAddCommGroup P] [InnerProductSpace ℂ P] [FiniteDimensional ℂ P]
+  [NormedAddCommGroup R] [InnerProductSpace ℂ R] [FiniteDimensional ℂ R] (V : H →ₗ[ℂ] H) (i : P →ₗ[ℂ] H) (J : R →ₗ[ℂ] H)
+  (X : R →ₗ[ℂ] P) (_hii : LinearMap.adjoint i ∘ₗ i = LinearMap.id) (_hJJ : LinearMap.adjoint J ∘ₗ J = LinearMap.id)
+  (_hiJ : LinearMap.adjoint i ∘ₗ J = 0) (_hJi : LinearMap.adjoint J ∘ₗ i = 0)
+  (hsplit : i ∘ₗ LinearMap.adjoint i + J ∘ₗ LinearMap.adjoint J = LinearMap.id)
+  (hX : X - (LinearMap.adjoint i ∘ₗ V) ∘ₗ i ∘ₗ X = (LinearMap.adjoint i ∘ₗ V) ∘ₗ J) :
+  have Z := J + i ∘ₗ X;
+  have W := (LinearMap.adjoint J ∘ₗ V) ∘ₗ Z;
+  V ∘ₗ Z = i ∘ₗ X + J ∘ₗ W ∧ (LinearMap.id - V) ∘ₗ Z = J ∘ₗ (LinearMap.id - W)
+'Bgs.StaticExterior.static_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticExterior.static_exterior_isometry.{u_1, u_2, u_3} {H : Type u_1} {P : Type u_2} {R : Type u_3}
+  [NormedAddCommGroup H] [InnerProductSpace ℂ H] [FiniteDimensional ℂ H] [NormedAddCommGroup P] [InnerProductSpace ℂ P]
+  [FiniteDimensional ℂ P] [NormedAddCommGroup R] [InnerProductSpace ℂ R] [FiniteDimensional ℂ R] (V : H →ₗ[ℂ] H)
+  (i : P →ₗ[ℂ] H) (J : R →ₗ[ℂ] H) (X : R →ₗ[ℂ] P) (W : R →ₗ[ℂ] R) (hii : LinearMap.adjoint i ∘ₗ i = LinearMap.id)
+  (hJJ : LinearMap.adjoint J ∘ₗ J = LinearMap.id) (hiJ : LinearMap.adjoint i ∘ₗ J = 0)
+  (hJi : LinearMap.adjoint J ∘ₗ i = 0) (hV : LinearMap.adjoint V ∘ₗ V = LinearMap.id)
+  (hgraph : V ∘ₗ (J + i ∘ₗ X) = i ∘ₗ X + J ∘ₗ W) : LinearMap.adjoint W ∘ₗ W = LinearMap.id
+'Bgs.StaticExterior.static_exterior_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticExterior.graph_resolvent_identity.{u_1, u_2, u_3} {H : Type u_1} {P : Type u_2} {R : Type u_3}
+  [NormedAddCommGroup H] [InnerProductSpace ℂ H] [NormedAddCommGroup P] [InnerProductSpace ℂ P] [NormedAddCommGroup R]
+  [InnerProductSpace ℂ R] (V HV : H →ₗ[ℂ] H) (W HW : R →ₗ[ℂ] R) (i : P →ₗ[ℂ] H) (J : R →ₗ[ℂ] H) (X : R →ₗ[ℂ] P)
+  (r h : ℂ) (hh : h ≠ 0) (hr : r + h = 1) (hgraph : V ∘ₗ (J + i ∘ₗ X) = i ∘ₗ X + J ∘ₗ W)
+  (hHV : HV ∘ₗ (LinearMap.id - r • V) = h • LinearMap.id) (hHW : (LinearMap.id - r • W) ∘ₗ HW = h • LinearMap.id) :
+  HV ∘ₗ J - J ∘ₗ HW = (LinearMap.id - HV) ∘ₗ i ∘ₗ X ∘ₗ HW
+'Bgs.StaticExterior.graph_resolvent_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticExterior.compressed_graph_identity.{u_1, u_2, u_3} {H : Type u_1} {P : Type u_2} {R : Type u_3}
+  [NormedAddCommGroup H] [InnerProductSpace ℂ H] [FiniteDimensional ℂ H] [NormedAddCommGroup P] [InnerProductSpace ℂ P]
+  [FiniteDimensional ℂ P] [NormedAddCommGroup R] [InnerProductSpace ℂ R] (HV : H →ₗ[ℂ] H) (HW : R →ₗ[ℂ] R)
+  (i : P →ₗ[ℂ] H) (J : R →ₗ[ℂ] H) (X : R →ₗ[ℂ] P) (hii : LinearMap.adjoint i ∘ₗ i = LinearMap.id)
+  (hiJ : LinearMap.adjoint i ∘ₗ J = 0) (hcomp : HV ∘ₗ J - J ∘ₗ HW = (LinearMap.id - HV) ∘ₗ i ∘ₗ X ∘ₗ HW) :
+  LinearMap.adjoint i ∘ₗ HV ∘ₗ J = (LinearMap.id - LinearMap.adjoint i ∘ₗ HV ∘ₗ i) ∘ₗ X ∘ₗ HW
+'Bgs.StaticExterior.compressed_graph_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticExterior.graph_resolvent_rank.{u_1, u_2, u_3} {H : Type u_1} {P : Type u_2} {R : Type u_3}
+  [NormedAddCommGroup H] [InnerProductSpace ℂ H] [FiniteDimensional ℂ H] [NormedAddCommGroup P] [InnerProductSpace ℂ P]
+  [FiniteDimensional ℂ P] [NormedAddCommGroup R] [InnerProductSpace ℂ R] [FiniteDimensional ℂ R] (HV : H →ₗ[ℂ] H)
+  (HW : R →ₗ[ℂ] R) (i : P →ₗ[ℂ] H) (J : R →ₗ[ℂ] H) (X : R →ₗ[ℂ] P)
+  (hsplit : i ∘ₗ LinearMap.adjoint i + J ∘ₗ LinearMap.adjoint J = LinearMap.id)
+  (hcomp : HV ∘ₗ J - J ∘ₗ HW = (LinearMap.id - HV) ∘ₗ i ∘ₗ X ∘ₗ HW) :
+  Module.finrank ℂ ↥(HV - (J ∘ₗ HW) ∘ₗ LinearMap.adjoint J).range ≤ 2 * Module.finrank ℂ P
+'Bgs.StaticExterior.graph_resolvent_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticExterior.stationary_graph_forward.{u_1, u_2, u_3} {H : Type u_1} {P : Type u_2} {R : Type u_3}
+  [NormedAddCommGroup H] [InnerProductSpace ℂ H] [NormedAddCommGroup P] [InnerProductSpace ℂ P] [NormedAddCommGroup R]
+  [InnerProductSpace ℂ R] (V : H →ₗ[ℂ] H) (W : R →ₗ[ℂ] R) (i : P →ₗ[ℂ] H) (J : R →ₗ[ℂ] H) (X : R →ₗ[ℂ] P)
+  (hgraph : V ∘ₗ (J + i ∘ₗ X) = i ∘ₗ X + J ∘ₗ W) (y : R) (hy : W y = y) : V ((J + i ∘ₗ X) y) = (J + i ∘ₗ X) y
+'Bgs.StaticExterior.stationary_graph_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticExterior.radial_defect_identity.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  (V : H →ₗ[ℂ] H) (r : ℝ) (hV : ∀ (u : H), ‖V u‖ = ‖u‖) (u : H) :
+  (inner ℂ (u - ↑r • V u) (↑r • (u - V u))).re = r * (1 + r) / 2 * ‖u - V u‖ ^ 2
+'Bgs.StaticExterior.radial_defect_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticExterior.radial_accretive.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  (V B : H →ₗ[ℂ] H) (r : ℝ) (hr : 0 ≤ r) (hV : ∀ (u : H), ‖V u‖ = ‖u‖)
+  (hB : (LinearMap.id - ↑r • V) ∘ₗ B = LinearMap.id) (x : H) :
+  r / (2 * (1 + r)) * ‖x - V x‖ ^ 2 ≤ (inner ℂ x (x - ↑(1 - r) • B x)).re
+'Bgs.StaticExterior.radial_accretive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticExterior.stationary_graph_converse.{u_1, u_2, u_3} {H : Type u_1} {P : Type u_2} {R : Type u_3}
+  [NormedAddCommGroup H] [InnerProductSpace ℂ H] [FiniteDimensional ℂ H] [NormedAddCommGroup P] [InnerProductSpace ℂ P]
+  [FiniteDimensional ℂ P] [NormedAddCommGroup R] [InnerProductSpace ℂ R] [FiniteDimensional ℂ R] (V : H →ₗ[ℂ] H)
+  (W : R →ₗ[ℂ] R) (i : P →ₗ[ℂ] H) (J : R →ₗ[ℂ] H) (X : R →ₗ[ℂ] P) (hii : LinearMap.adjoint i ∘ₗ i = LinearMap.id)
+  (hJJ : LinearMap.adjoint J ∘ₗ J = LinearMap.id) (hiJ : LinearMap.adjoint i ∘ₗ J = 0)
+  (_hJi : LinearMap.adjoint J ∘ₗ i = 0) (hsplit : i ∘ₗ LinearMap.adjoint i + J ∘ₗ LinearMap.adjoint J = LinearMap.id)
+  (hgraph : V ∘ₗ (J + i ∘ₗ X) = i ∘ₗ X + J ∘ₗ W) (rho : ℝ) (hrho : rho < 1)
+  (hA : ∀ (p : P), ‖(LinearMap.adjoint i) (V (i p))‖ ≤ rho * ‖p‖) (v : H) (hv : V v = v) :
+  v = (J + i ∘ₗ X) ((LinearMap.adjoint J) v) ∧ W ((LinearMap.adjoint J) v) = (LinearMap.adjoint J) v
+'Bgs.StaticExterior.stationary_graph_converse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticExterior.compressed_radial_accretive.{u_1, u_2} {H : Type u_1} {P : Type u_2} [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H] [FiniteDimensional ℂ H] [NormedAddCommGroup P] [InnerProductSpace ℂ P] [FiniteDimensional ℂ P]
+  (V B : H →ₗ[ℂ] H) (i : P →ₗ[ℂ] H) (r rho : ℝ) (hr : 1 / 2 ≤ r) (hrho : rho ≤ 1) (hV : ∀ (u : H), ‖V u‖ = ‖u‖)
+  (hii : LinearMap.adjoint i ∘ₗ i = LinearMap.id) (hA : ∀ (p : P), ‖(LinearMap.adjoint i) (V (i p))‖ ≤ rho * ‖p‖)
+  (hB : (LinearMap.id - ↑r • V) ∘ₗ B = LinearMap.id) (p : P) :
+  (1 - rho) / 3 * ‖p‖ ^ 2 ≤ (inner ℂ p (p - (LinearMap.adjoint i) (↑(1 - r) • B (i p)))).re
+'Bgs.StaticExterior.compressed_radial_accretive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticExterior.compressed_radial_norm_lower.{u_1, u_2} {H : Type u_1} {P : Type u_2} [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H] [FiniteDimensional ℂ H] [NormedAddCommGroup P] [InnerProductSpace ℂ P] [FiniteDimensional ℂ P]
+  (V B : H →ₗ[ℂ] H) (i : P →ₗ[ℂ] H) (r rho : ℝ) (hr : 1 / 2 ≤ r) (hrho : rho < 1) (hV : ∀ (u : H), ‖V u‖ = ‖u‖)
+  (hii : LinearMap.adjoint i ∘ₗ i = LinearMap.id) (hA : ∀ (p : P), ‖(LinearMap.adjoint i) (V (i p))‖ ≤ rho * ‖p‖)
+  (hB : (LinearMap.id - ↑r • V) ∘ₗ B = LinearMap.id) (p : P) :
+  (1 - rho) / 3 * ‖p‖ ≤ ‖p - (LinearMap.adjoint i) (↑(1 - r) • B (i p))‖
+'Bgs.StaticExterior.compressed_radial_norm_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticExterior.complementary_gram_injective.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2} {K : Type u_3}
+  [NormedAddCommGroup E] [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F]
+  [FiniteDimensional ℂ F] [NormedAddCommGroup K] [InnerProductSpace ℂ K] [FiniteDimensional ℂ K] (S : E →ₗ[ℂ] F)
+  (C : E →ₗ[ℂ] K) (hgram : LinearMap.adjoint S ∘ₗ S + LinearMap.adjoint C ∘ₗ C = LinearMap.id) (rho : ℝ)
+  (hrho : 0 ≤ rho) (hrho1 : rho < 1) (hC : ∀ (x : E), ‖C x‖ ≤ rho * ‖x‖) : Function.Injective ⇑S
+'Bgs.StaticExterior.complementary_gram_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticExterior.gram_projection.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F] [FiniteDimensional ℂ F]
+  (S : E →ₗ[ℂ] F) (hS : Function.Injective ⇑S) :
+  ∃ B,
+    B ∘ₗ LinearMap.adjoint S ∘ₗ S = LinearMap.id ∧
+      (LinearMap.adjoint S ∘ₗ S) ∘ₗ B = LinearMap.id ∧
+        have Q := S ∘ₗ B ∘ₗ LinearMap.adjoint S;
+        Q ∘ₗ Q = Q ∧ Q.range = S.range ∧ ∀ (x : F), (LinearMap.adjoint S) (x - Q x) = 0
+'Bgs.StaticExterior.gram_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticExterior.gram_expansion.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F] [FiniteDimensional ℂ F]
+  (T : E →ₗ[ℂ] F) (x : E) : ‖T x‖ ^ 2 = ∑ i, T.singularValues ↑i ^ 2 * ‖inner ℂ ((⋯.eigenvectorBasis ⋯) i) x‖ ^ 2
+'Bgs.StaticExterior.gram_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticExterior.hsSq_basis.{u_1, u_2, u_4} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F] [FiniteDimensional ℂ F]
+  {ι : Type u_4} [Fintype ι] (T : E →ₗ[ℂ] F) (b : OrthonormalBasis ι ℂ E) :
+  Bgs.StaticExterior.hsSq T = ∑ i, ‖T (b i)‖ ^ 2
+'Bgs.StaticExterior.hsSq_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticExterior.nuclear_le_rank_hs.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F] [FiniteDimensional ℂ F]
+  (T : E →ₗ[ℂ] F) : Bgs.StaticExterior.nuclear T ≤ √(↑(Module.finrank ℂ ↥T.range) * Bgs.StaticExterior.hsSq T)
+'Bgs.StaticExterior.nuclear_le_rank_hs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticExterior.hs_left_bound.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F] [FiniteDimensional ℂ F] (L : F →ₗ[ℂ] F)
+  (T : E →ₗ[ℂ] F) (M : ℝ) (_hM : 0 ≤ M) (hL : ∀ (x : F), ‖L x‖ ≤ M * ‖x‖) :
+  Bgs.StaticExterior.hsSq (L ∘ₗ T) ≤ M ^ 2 * Bgs.StaticExterior.hsSq T
+'Bgs.StaticExterior.hs_left_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticExterior.hsSq_adjoint.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F] [FiniteDimensional ℂ F] (T : E →ₗ[ℂ] F) :
+  Bgs.StaticExterior.hsSq (LinearMap.adjoint T) = Bgs.StaticExterior.hsSq T
+'Bgs.StaticExterior.hsSq_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticExterior.singularValue_basis_norm.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F] [FiniteDimensional ℂ F]
+  (T : E →ₗ[ℂ] F) (i : Fin (Module.finrank ℂ E)) : T.singularValues ↑i = ‖T ((⋯.eigenvectorBasis ⋯) i)‖
+'Bgs.StaticExterior.singularValue_basis_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticExterior.hs_split.{u_1, u_2, u_3, u_4} {E : Type u_1} {F : Type u_2} {K : Type u_3} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F] [FiniteDimensional ℂ F]
+  [NormedAddCommGroup K] [InnerProductSpace ℂ K] [FiniteDimensional ℂ K] (T : E →ₗ[ℂ] F) (i : K →ₗ[ℂ] E) {R : Type u_4}
+  [NormedAddCommGroup R] [InnerProductSpace ℂ R] [FiniteDimensional ℂ R] (J : R →ₗ[ℂ] E)
+  (hsplit : i ∘ₗ LinearMap.adjoint i + J ∘ₗ LinearMap.adjoint J = LinearMap.id) :
+  Bgs.StaticExterior.hsSq (T ∘ₗ i) + Bgs.StaticExterior.hsSq (T ∘ₗ J) = Bgs.StaticExterior.hsSq T
+'Bgs.StaticExterior.hs_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticExterior.exterior_column_hs_bound.{u_1, u_2, u_3} {H : Type u_1} {P : Type u_2} {R : Type u_3}
+  [NormedAddCommGroup H] [InnerProductSpace ℂ H] [FiniteDimensional ℂ H] [NormedAddCommGroup P] [InnerProductSpace ℂ P]
+  [FiniteDimensional ℂ P] [NormedAddCommGroup R] [InnerProductSpace ℂ R] [FiniteDimensional ℂ R] (HV : H →ₗ[ℂ] H)
+  (HW : R →ₗ[ℂ] R) (i : P →ₗ[ℂ] H) (J : R →ₗ[ℂ] H) (X : R →ₗ[ℂ] P) (δ : ℝ) (hδ : 0 < δ) (hi : ∀ (p : P), ‖i p‖ = ‖p‖)
+  (hHV : ∀ (x : H), ‖HV x‖ ≤ ‖x‖) (hK : ∀ (p : P), δ * ‖p‖ ≤ ‖p - (LinearMap.adjoint i) (HV (i p))‖)
+  (hcomp : HV ∘ₗ J - J ∘ₗ HW = (LinearMap.id - HV) ∘ₗ i ∘ₗ X ∘ₗ HW) (hii : LinearMap.adjoint i ∘ₗ i = LinearMap.id)
+  (hiJ : LinearMap.adjoint i ∘ₗ J = 0) :
+  Bgs.StaticExterior.hsSq (HV ∘ₗ J - J ∘ₗ HW) ≤ (2 / δ) ^ 2 * Bgs.StaticExterior.hsSq (LinearMap.adjoint i ∘ₗ HV ∘ₗ J)
+'Bgs.StaticExterior.exterior_column_hs_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticExterior.static_resolvent_nuclear_bound.{u_1, u_2, u_3} {H : Type u_1} {P : Type u_2} {R : Type u_3}
+  [NormedAddCommGroup H] [InnerProductSpace ℂ H] [FiniteDimensional ℂ H] [NormedAddCommGroup P] [InnerProductSpace ℂ P]
+  [FiniteDimensional ℂ P] [NormedAddCommGroup R] [InnerProductSpace ℂ R] [FiniteDimensional ℂ R] (HV : H →ₗ[ℂ] H)
+  (HW : R →ₗ[ℂ] R) (i : P →ₗ[ℂ] H) (J : R →ₗ[ℂ] H) (X : R →ₗ[ℂ] P) (δ : ℝ) (hδ : 0 < δ) (hi : ∀ (p : P), ‖i p‖ = ‖p‖)
+  (hHV : ∀ (x : H), ‖HV x‖ ≤ ‖x‖) (hnormal : ∀ (x : H), ‖HV x‖ = ‖(LinearMap.adjoint HV) x‖)
+  (hK : ∀ (p : P), δ * ‖p‖ ≤ ‖p - (LinearMap.adjoint i) (HV (i p))‖) (hii : LinearMap.adjoint i ∘ₗ i = LinearMap.id)
+  (hiJ : LinearMap.adjoint i ∘ₗ J = 0) (hJi : LinearMap.adjoint J ∘ₗ i = 0)
+  (hJJ : LinearMap.adjoint J ∘ₗ J = LinearMap.id)
+  (hsplit : i ∘ₗ LinearMap.adjoint i + J ∘ₗ LinearMap.adjoint J = LinearMap.id)
+  (hcomp : HV ∘ₗ J - J ∘ₗ HW = (LinearMap.id - HV) ∘ₗ i ∘ₗ X ∘ₗ HW) :
+  Bgs.StaticExterior.nuclear (HV - (J ∘ₗ HW) ∘ₗ LinearMap.adjoint J) ≤
+    √(2 * ↑(Module.finrank ℂ P) * (1 + (2 / δ) ^ 2) * Bgs.StaticExterior.hsSq (LinearMap.adjoint i ∘ₗ HV))
+'Bgs.StaticExterior.static_resolvent_nuclear_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticExterior.stationary_match_unique.{u_1} {ι : Type u_1} (lam : ι → ℂ) (hinj : Function.Injective lam)
+  (hn : ∀ (a : ι), lam a ≠ 0) (eta : ℂ) (a b c : ι) (hb : lam a * star (lam b) = eta)
+  (hc : lam a * star (lam c) = eta) : b = c
+'Bgs.StaticExterior.stationary_match_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticExterior.stationary_match_target_injective.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} (lam : ι → ℂ)
+  (hinj : Function.Injective lam) (hn : ∀ (a : ι), lam a ≠ 0) (s t : κ → ι) (hs : Function.Injective s) (eta : ℂ)
+  (hm : ∀ (a : κ), lam (s a) * star (lam (t a)) = eta) : Function.Injective t
+'Bgs.StaticExterior.stationary_match_target_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticExterior.incidence_row_cap.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} [Fintype ι] [Fintype κ] (H : ι → ι → ℝ)
+  (s t : κ → ι) (ht : Function.Injective t) (epsilon : ℝ) (he : 0 ≤ epsilon) (hH : ∀ (i j : ι), 0 ≤ H i j)
+  (hmax : ∀ (i j : ι), H i j ≤ epsilon) (hrows : ∀ (i : ι), ∑ j, H i j = 1) (i : ι) :
+  ∑ a, H i (s a) * H i (t a) ≤ epsilon
+'Bgs.StaticExterior.incidence_row_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.StaticExterior.incidence_column_cap.{u_1} {ι : Type u_1} [Fintype ι] (H : ι → ι → ℝ) (epsilon : ℝ)
+  (hH : ∀ (i j : ι), 0 ≤ H i j) (hmax : ∀ (i j : ι), H i j ≤ epsilon) (hcols : ∀ (j : ι), ∑ i, H i j = 1) (a b : ι) :
+  ∑ i, H i a * H i b ≤ epsilon
+'Bgs.StaticExterior.incidence_column_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0

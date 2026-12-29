@@ -1,6 +1,6 @@
 # BGS programme: what was achieved
 
-*Generated from [`record/claims.json`](record/claims.json) (registry updated 2026-12-28) and [`record/results_spec.json`](record/results_spec.json) by `computations/maintenance/render_results.py`. Do not edit by hand. This page is a summary for navigation. The registry decides every status; see [SOURCE_OF_TRUTH.md](SOURCE_OF_TRUTH.md).*
+*Generated from [`record/claims.json`](record/claims.json) (registry updated 2026-12-29) and [`record/results_spec.json`](record/results_spec.json) by `computations/maintenance/render_results.py`. Do not edit by hand. This page is a summary for navigation. The registry decides every status; see [SOURCE_OF_TRUTH.md](SOURCE_OF_TRUTH.md).*
 
 ## In one paragraph
 
@@ -18,7 +18,7 @@ The subsequent December work develops the native Heisenberg-time return, signed 
 | refuted | 1 | Shown false as stated |
 | **total** | **2046** | |
 
-1035 non-open claims link Lean 4 files, out of 1006 modules in `formalization/Bgs`. This is a count of links, not compiled theorems or fully formalized claims. Read [the formalization scope](formalization/README.md) and exact build receipts before inferring what was checked.
+1035 non-open claims link Lean 4 files, out of 1016 modules in `formalization/Bgs`. This is a count of links, not compiled theorems or fully formalized claims. Read [the formalization scope](formalization/README.md) and exact build receipts before inferring what was checked.
 
 ## Headline results
 

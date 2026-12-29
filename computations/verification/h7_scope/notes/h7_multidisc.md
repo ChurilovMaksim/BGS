@@ -84,11 +84,17 @@ Write \(\theta = 1/(2\rho) + 1/\lambda\). The enclosed value is \(\theta < 0.588
 
 On one source disc, with letters \(|n|\le 16\):
 
-- **Exit.** A mode \(k<40\) produces output modes \(\ge 40\) only through the tail of \(\exp(zu)\), at most \(\theta^k\sum_{m\ge 40-k}|z|^m/m!\). Summing modes, letters and both signs gives a one-disc bound whose \(\sqrt{7}\)-stacked operator norm is \(< 4.4732051773632864\cdot 10^{-5}\).
+- **Exit.** A mode \(k<40\) produces output modes \(\ge 40\) only through the tail of \(\exp(zu)\), at most \(\theta^k\sum_{m\ge 40-k}|z|^m/m!\). Summing modes, letters and both signs gives a one-disc bound whose \(\sqrt{7}\)-stacked operator norm is \(< 4.473205177371\cdot 10^{-5}\).
 - **Return.** A mode \(k\ge 40\) has mass \(\le\theta^k\), and \(\|\exp(zu)\|\le e^{|z|}\), so the whole block from high modes is \(< 2.3227663651960194\cdot 10^{-7}\) after the same stacking.
 - **Omitted letters.** \(\sum_{|n|>16}|J_n(1.8)|e^{\alpha|n|}/(1-\theta) < 5.1503393739544364\cdot 10^{-5}\) after stacking, with \(\alpha = \pi\rho/(2\sqrt{2})\). The series tail is \(t^{17}/17!/(1-t/18)\) at \(t = 0.9 e^{\alpha}\), not a subtraction of partial sums.
 
-The stacking \(\sqrt{7}\) is Cauchy–Schwarz on sources that share a target: there are \(7\) sources, and each source column carries one block. The sum of the three pieces is \(< 9.646772214969684\cdot 10^{-5}\). This bounds the operator norm of one step of the difference between the section and the core operator on the same centres, all modes, all letters. It is not a bound on the monodromy.
+For a nonnegative argument \(z\) and starting index \(m\ge1\), the finite sum through \(m+40\) is augmented by
+\[
+\frac{z^{m+41}}{(m+41)!}\frac{1}{1-z/(m+42)}
+\]
+when \(z/(m+42)<1\). This bounds the entire positive remainder by successive ratios. The historical truncated helper omitted this remainder; the independent directed correction preserves the strict rounded bound below. The archived original receipts are retained unchanged.
+
+The stacking \(\sqrt{7}\) is Cauchy–Schwarz on sources that share a target: there are \(7\) sources, and each source column carries one block. The sum of the three pieces is \(< 9.6467722149763\cdot 10^{-5}\). This bounds the operator norm of one step of the difference between the section and the core operator on the same centres, all modes, all letters. It is not a bound on the monodromy.
 
 ## 5. Why the monodromy tail is not claimed
 

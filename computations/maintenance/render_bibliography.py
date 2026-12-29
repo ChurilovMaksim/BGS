@@ -51,6 +51,8 @@ FIELD_ORDER = [
 # record for those entries; changing a pinned value requires the same
 # source review as changing the entry itself.
 MD_ONLY = {
+    "LiSze2008HigherRank": (2008, None, "0706.1536",
+                           "section 'Higher-rank numerical range' (Li--Sze; primary v2 reviewed)"),
     "Roy2016": (2016, None, "1607.00579",
                 "section 'Exponential independence' (Roy)"),
     "Rains2000": (2000, None, "math/0008079",

@@ -1,0 +1,170 @@
+Bgs.CharacterCutoff.symmetric_expansion.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (H : E →ₗ[ℂ] E) (hH : H.IsSymmetric) (x : E) :
+  (inner ℂ x (H x)).re = ∑ i, hH.eigenvalues ⋯ i * ‖inner ℂ ((hH.eigenvectorBasis ⋯) i) x‖ ^ 2
+'Bgs.CharacterCutoff.symmetric_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.residualForm_symmetric.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F] [FiniteDimensional ℂ F]
+  {ι : Type u_3} [Fintype ι] (A : ι → E →ₗ[ℂ] F) : (Bgs.CharacterCutoff.residualForm A).IsSymmetric
+'Bgs.CharacterCutoff.residualForm_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.residualForm_energy.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F] [FiniteDimensional ℂ F]
+  {ι : Type u_3} [Fintype ι] (A : ι → E →ₗ[ℂ] F) (x : E) :
+  (inner ℂ x ((Bgs.CharacterCutoff.residualForm A) x)).re = ∑ j, ‖(A j) x‖ ^ 2
+'Bgs.CharacterCutoff.residualForm_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.residualForm_trace.{u_1, u_2, u_3, u_4} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F] [FiniteDimensional ℂ F]
+  {ι : Type u_3} {κ : Type u_4} [Fintype ι] [Fintype κ] (A : ι → E →ₗ[ℂ] F) (b : OrthonormalBasis κ ℂ E) :
+  ((LinearMap.trace ℂ E) (Bgs.CharacterCutoff.residualForm A)).re = ∑ k, ∑ j, ‖(A j) (b k)‖ ^ 2
+'Bgs.CharacterCutoff.residualForm_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.eigenvalue_nonneg.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (H : E →ₗ[ℂ] E) (hH : H.IsSymmetric) (hp : ∀ (x : E), 0 ≤ (inner ℂ x (H x)).re)
+  (i : Fin (Module.finrank ℂ E)) : 0 ≤ hH.eigenvalues ⋯ i
+'Bgs.CharacterCutoff.eigenvalue_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.bad_trace_bound.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (H : E →ₗ[ℂ] E) (hH : H.IsSymmetric) (hp : ∀ (x : E), 0 ≤ (inner ℂ x (H x)).re) (u : ℝ) :
+  ↑(Bgs.CharacterCutoff.badIndices H hH u).card * u ≤ ((LinearMap.trace ℂ E) H).re
+'Bgs.CharacterCutoff.bad_trace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.goodSynthesis_coord_zero.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (H : E →ₗ[ℂ] E) (hH : H.IsSymmetric) (y : ℝ)
+  (f : ↥(Bgs.CharacterCutoff.goodIndices H hH y) → ℂ) (i : Fin (Module.finrank ℂ E))
+  (hi : i ∉ Bgs.CharacterCutoff.goodIndices H hH y) :
+  inner ℂ ((hH.eigenvectorBasis ⋯) i) ((Bgs.CharacterCutoff.goodSynthesis H hH y) f) = 0
+'Bgs.CharacterCutoff.goodSynthesis_coord_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.goodSynthesis_injective.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (H : E →ₗ[ℂ] E) (hH : H.IsSymmetric) (y : ℝ) :
+  Function.Injective ⇑(Bgs.CharacterCutoff.goodSynthesis H hH y)
+'Bgs.CharacterCutoff.goodSynthesis_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.good_span_budget.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (H : E →ₗ[ℂ] E) (hH : H.IsSymmetric) (hp : ∀ (x : E), 0 ≤ (inner ℂ x (H x)).re) (u : ℝ) :
+  ↑(Module.finrank ℂ E - Module.finrank ℂ ↥(Bgs.CharacterCutoff.goodSynthesis H hH u).range) * u ≤
+    ((LinearMap.trace ℂ E) H).re
+'Bgs.CharacterCutoff.good_span_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.good_span_energy.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (H : E →ₗ[ℂ] E) (hH : H.IsSymmetric) (u : ℝ) (x : E)
+  (hx : x ∈ (Bgs.CharacterCutoff.goodSynthesis H hH u).range) : (inner ℂ x (H x)).re ≤ u * ‖x‖ ^ 2
+'Bgs.CharacterCutoff.good_span_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.simultaneous_residual_cutoff.{u_1, u_2, u_3, u_4} {E : Type u_1} {F : Type u_2}
+  [NormedAddCommGroup E] [InnerProductSpace ℂ E] [FiniteDimensional ℂ E] [NormedAddCommGroup F] [InnerProductSpace ℂ F]
+  [FiniteDimensional ℂ F] {ι : Type u_3} {κ : Type u_4} [Fintype ι] [Fintype κ] (A : ι → E →ₗ[ℂ] F)
+  (b : OrthonormalBasis κ ℂ E) (u e : ℝ) (hbudget : ∑ k, ∑ j, ‖(A j) (b k)‖ ^ 2 ≤ e * ↑(Fintype.card κ)) :
+  ∃ S,
+    ↑(Module.finrank ℂ E - Module.finrank ℂ ↥S) * u ≤ e * ↑(Fintype.card κ) ∧
+      ∀ x ∈ S, ∀ (j : ι), ‖(A j) x‖ ^ 2 ≤ u * ‖x‖ ^ 2
+'Bgs.CharacterCutoff.simultaneous_residual_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.phase_orthogonal.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (U : E →ₗᵢ[ℂ] E) (x y : E) (z : ℂ) (hz : z ≠ 1) (hx : U x = z • x) (hy : U y = y) : inner ℂ y x = 0
+'Bgs.CharacterCutoff.phase_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.projection_squared_split.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (P : E →ₗ[ℂ] E) (hp : P.IsSymmetric) (hi : P ∘ₗ P = P) (x : E) : ‖P x‖ ^ 2 + ‖x - P x‖ ^ 2 = ‖x‖ ^ 2
+'Bgs.CharacterCutoff.projection_squared_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.projection_contractive.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (P : E →ₗ[ℂ] E) (hp : P.IsSymmetric) (hi : P ∘ₗ P = P) (x : E) : ‖P x‖ ≤ ‖x‖
+'Bgs.CharacterCutoff.projection_contractive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.projection_near_lower.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (P : E →ₗ[ℂ] E) (x : E) (d : ℝ) (hl : ‖x - P x‖ ≤ d * ‖x‖) : (1 - d) * ‖x‖ ≤ ‖P x‖
+'Bgs.CharacterCutoff.projection_near_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.projection_image_dimension.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (P : E →ₗ[ℂ] E) (S : Submodule ℂ E) (d : ℝ) (hd : d < 1) (hl : ∀ x ∈ S, ‖x - P x‖ ≤ d * ‖x‖) :
+  Module.finrank ℂ ↥(Submodule.map P S) = Module.finrank ℂ ↥S
+'Bgs.CharacterCutoff.projection_image_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.projected_residual_bound.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (P Q : E →ₗ[ℂ] E) (hp : P.IsSymmetric) (hi : P ∘ₗ P = P) (hq : ∀ (x : E), ‖Q x‖ ≤ ‖x‖) (x : E) (z : ℂ) (d : ℝ)
+  (hd0 : 0 ≤ d) (hd : d < 1) (hl : ‖x - P x‖ ≤ d * ‖x‖) (hr : ‖Q x - z • x‖ ≤ d * ‖x‖) :
+  ‖P (Q (P (P x))) - z • P x‖ ≤ 2 * d / (1 - d) * ‖P x‖
+'Bgs.CharacterCutoff.projected_residual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.projected_residual_subspace.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  [FiniteDimensional ℂ E] (P Q : E →ₗ[ℂ] E) (hp : P.IsSymmetric) (hi : P ∘ₗ P = P) (hq : ∀ (x : E), ‖Q x‖ ≤ ‖x‖)
+  (S : Submodule ℂ E) (z : ℂ) (d : ℝ) (hd0 : 0 ≤ d) (hd : d < 1) (hl : ∀ x ∈ S, ‖x - P x‖ ≤ d * ‖x‖)
+  (hr : ∀ x ∈ S, ‖Q x - z • x‖ ≤ d * ‖x‖) :
+  Module.finrank ℂ ↥(Submodule.map P S) = Module.finrank ℂ ↥S ∧
+    ∀ y ∈ Submodule.map P S, ‖P (Q (P y)) - z • y‖ ≤ 2 * d / (1 - d) * ‖y‖
+'Bgs.CharacterCutoff.projected_residual_subspace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.sum_fibre_card.{u_2} {H : Type u_2} [AddCommGroup H] [Fintype H] [DecidableEq H] (k : ℕ) (t : H) :
+  Fintype.card { a // ∑ i, a i = t } = Fintype.card H ^ k
+'Bgs.CharacterCutoff.sum_fibre_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.nonzero_sum_card.{u_1} {G : Type u_1} [AddCommGroup G] [Fintype G] [DecidableEq G] (k : ℕ) :
+  Fintype.card { a // ∑ i, a i ≠ 0 } = Fintype.card G ^ (k + 1) - Fintype.card G ^ k
+'Bgs.CharacterCutoff.nonzero_sum_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.character_population.{u_1, u_2} {G : Type u_1} {H : Type u_2} [AddCommGroup G] [AddCommGroup H]
+  [Fintype G] [Fintype H] [DecidableEq G] [DecidableEq H] (k : ℕ) (t : H) :
+  Fintype.card ({ a // ∑ i, a i = t } × { u // ∑ i, u i ≠ 0 }) =
+    Fintype.card H ^ k * (Fintype.card G ^ (k + 1) - Fintype.card G ^ k)
+'Bgs.CharacterCutoff.character_population' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.frob_nonneg.{u_1} {n : Type u_1} [Fintype n] (A : Matrix n n ℂ) : 0 ≤ Bgs.CharacterCutoff.frob A
+'Bgs.CharacterCutoff.frob_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.frob_sq_trace.{u_1} {n : Type u_1} [Fintype n] (A : Matrix n n ℂ) :
+  Bgs.CharacterCutoff.frob A ^ 2 = (A.conjTranspose * A).trace.re
+'Bgs.CharacterCutoff.frob_sq_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.frob_adjoint.{u_1} {n : Type u_1} [Fintype n] (A : Matrix n n ℂ) :
+  Bgs.CharacterCutoff.frob A.conjTranspose = Bgs.CharacterCutoff.frob A
+'Bgs.CharacterCutoff.frob_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.frob_left_unitary.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (U A : Matrix n n ℂ)
+  (hU : U.conjTranspose * U = 1) : Bgs.CharacterCutoff.frob (U * A) = Bgs.CharacterCutoff.frob A
+'Bgs.CharacterCutoff.frob_left_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.frob_right_unitary.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (U A : Matrix n n ℂ)
+  (hU : U * U.conjTranspose = 1) : Bgs.CharacterCutoff.frob (A * U) = Bgs.CharacterCutoff.frob A
+'Bgs.CharacterCutoff.frob_right_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.frob_add_le.{u_1} {n : Type u_1} [Fintype n] (A B : Matrix n n ℂ) :
+  Bgs.CharacterCutoff.frob (A + B) ≤ Bgs.CharacterCutoff.frob A + Bgs.CharacterCutoff.frob B
+'Bgs.CharacterCutoff.frob_add_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.conjugation_frob_telescope.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (U M A : Matrix n n ℂ)
+  (hU : U.conjTranspose * U = 1) (hM : M.conjTranspose * M = 1) (hA₁ : A.conjTranspose * A = 1)
+  (hA₂ : A * A.conjTranspose = 1) :
+  Bgs.CharacterCutoff.frob (U * A * U.conjTranspose - M * A * M.conjTranspose) ≤ 2 * Bgs.CharacterCutoff.frob (U - M)
+'Bgs.CharacterCutoff.conjugation_frob_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.unitary_vectorized_marginals.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (U : Matrix n n ℂ)
+  (_hN : 0 < Fintype.card n) (hL : U * U.conjTranspose = 1) (hR : U.conjTranspose * U = 1) (i j : n) :
+  ((∑ k, U i k * star (U j k)) / ↑(Fintype.card n) = if i = j then 1 / ↑(Fintype.card n) else 0) ∧
+    (∑ k, star (U k i) * U k j) / ↑(Fintype.card n) = if i = j then 1 / ↑(Fintype.card n) else 0
+'Bgs.CharacterCutoff.unitary_vectorized_marginals' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.collision_density.{u_1, u_2} {n : Type u_1} {m : Type u_2} [Fintype m] [DecidableEq n]
+  [DecidableEq m] (b : n → m) (hb : Function.Injective b) (c : n → ℂ) :
+  Bgs.CharacterCutoff.collision b c * (Bgs.CharacterCutoff.collision b c).conjTranspose =
+    Matrix.diagonal fun i => ↑(‖c i‖ ^ 2)
+'Bgs.CharacterCutoff.collision_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.collision_weighted_error.{u_1, u_2} {n : Type u_1} {m : Type u_2} [Fintype n] [Fintype m]
+  [DecidableEq n] [DecidableEq m] (D : Matrix n n ℂ) (b : n → m) (hb : Function.Injective b) (c : n → ℂ) :
+  ∑ i, ∑ j, ‖(D * Bgs.CharacterCutoff.collision b c) i j‖ ^ 2 = ∑ r, ‖c r‖ ^ 2 * ∑ i, ‖D i r‖ ^ 2
+'Bgs.CharacterCutoff.collision_weighted_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.projection_defect_energy.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+  (P : E →ₗ[ℂ] E) (hp : P.IsSymmetric) (hi : P ∘ₗ P = P) (x : E) : (inner ℂ x (x - P x)).re = ‖x - P x‖ ^ 2
+'Bgs.CharacterCutoff.projection_defect_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.projection_preserves_orthogonality.{u_1} {E : Type u_1} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] (P : E →ₗ[ℂ] E) (hp : P.IsSymmetric) (S K : Submodule ℂ E) (hS : S ≤ Kᗮ)
+  (hP : ∀ x ∈ K, P x = x) : Submodule.map P S ≤ Kᗮ
+'Bgs.CharacterCutoff.projection_preserves_orthogonality' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.cyclic_char_norm {J : ℕ} [NeZero J] (q : ZMod J) : ‖ZMod.stdAddChar q‖ = 1
+'Bgs.CharacterCutoff.cyclic_char_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.cyclic_char_conj {J : ℕ} [NeZero J] (q : ZMod J) : star (ZMod.stdAddChar q) = ZMod.stdAddChar (-q)
+'Bgs.CharacterCutoff.cyclic_char_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.cyclic_char_sum {J : ℕ} [NeZero J] (q : ZMod J) :
+  ∑ r, ZMod.stdAddChar (q * r) = if q = 0 then ↑J else 0
+'Bgs.CharacterCutoff.cyclic_char_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.clockChar_norm {J h : ℕ} [NeZero J] [NeZero h] (u : ZMod J) (a : ZMod h) (r : ZMod J) (i : ZMod h) :
+  ‖Bgs.CharacterCutoff.clockChar u a r i‖ = 1
+'Bgs.CharacterCutoff.clockChar_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.clockChar_orthogonal {J h : ℕ} [NeZero J] [NeZero h] (u v : ZMod J) (a b : ZMod h) :
+  ∑ r, ∑ i, star (Bgs.CharacterCutoff.clockChar u a r i) * Bgs.CharacterCutoff.clockChar v b r i =
+    if u = v ∧ a = b then ↑J * ↑h else 0
+'Bgs.CharacterCutoff.clockChar_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.clockChar_date_shift {J h : ℕ} [NeZero J] [NeZero h] (u : ZMod J) (a : ZMod h) (r : ZMod J)
+  (i : ZMod h) :
+  Bgs.CharacterCutoff.clockChar u a r (i - 1) = ZMod.stdAddChar (-a) * Bgs.CharacterCutoff.clockChar u a r i
+'Bgs.CharacterCutoff.clockChar_date_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.clockChar_column_shift {J h : ℕ} [NeZero J] [NeZero h] (u : ZMod J) (a : ZMod h) (r : ZMod J)
+  (i : ZMod h) :
+  Bgs.CharacterCutoff.clockChar u a (r - 1) i = ZMod.stdAddChar (-u) * Bgs.CharacterCutoff.clockChar u a r i
+'Bgs.CharacterCutoff.clockChar_column_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.normalized_conjugation_telescope.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n]
+  (U M A : Matrix n n ℂ) (hU : U.conjTranspose * U = 1) (hM : M.conjTranspose * M = 1) (hA₁ : A.conjTranspose * A = 1)
+  (hA₂ : A * A.conjTranspose = 1) :
+  Bgs.CharacterCutoff.frob (U * A * U.conjTranspose - M * A * M.conjTranspose) / √↑(Fintype.card n) ≤
+    2 * (Bgs.CharacterCutoff.frob (U - M) / √↑(Fintype.card n))
+'Bgs.CharacterCutoff.normalized_conjugation_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.CharacterCutoff.collision_uniform_density.{u_1, u_2} {n : Type u_1} {m : Type u_2} [Fintype n] [Fintype m]
+  [DecidableEq n] [DecidableEq m] (b : n → m) (hb : Function.Injective b) (hn : 0 < Fintype.card n) :
+  (Bgs.CharacterCutoff.collision b fun x => ↑(1 / √↑(Fintype.card n))) *
+      (Bgs.CharacterCutoff.collision b fun x => ↑(1 / √↑(Fintype.card n))).conjTranspose =
+    (1 / ↑(Fintype.card n)) • 1
+'Bgs.CharacterCutoff.collision_uniform_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0

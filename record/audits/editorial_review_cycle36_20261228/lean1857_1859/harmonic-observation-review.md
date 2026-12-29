@@ -1,0 +1,18 @@
+# TRACE1857/1859 actual finite guarded-word and all-lag observation constituents
+
+Exact source baseline: public cycle34 `a0aaeef504b186244062de381b6e85271d707827`, tree `39a6d4b309ea4beed531f378debdb9f1a517d855`. Both registered source texts, exact claim entries, old finite modules, exact theorem statements and imported pinned Mathlib sources are SHA-bound in `harmonic-observation-reverified-receipt.json`.
+
+## Verified finite mathematics
+
+* TRACE1857: actual adjoint contraction and squared round-trip defect from one-step norm loss, not an inverse. From true forward shifts and uniformly small norm loss on one entire input, derive the backward step; all words of bounded length then track the same guarded signed clock, with actual operator-norm error at most (2pe) for equal displacement. No count of words. The near-norm statement is pointwise and controlled by tracking plus clock distortion. True positive compression Schwarz gap is the Gram of escaping energy; exact mixed target equality forces actual intertwining, not merely a compressed equality.
+* TRACE1859: true offset defect telescope and actual shifted energy budgets for raw powers. Finite Cauchy tail bound with no horizon multiplier. The normalized correlation coefficient is defined by the actual defect orbit and full prefix mass; its frequency zero is exactly one and coefficients at/beyond cutoff vanish. The complete finite theorem `all_lag_observation` derives *all* bounds on prefix mass, intermediate truncation and terminal from contraction, defect identity and one actual small terminal norm (e<1). It proves uniformly every finite lag is within (e+2e^2) of the normalized prefix coefficient sequence, including late lags. The norm-square polynomial expansion is an actual finite complex double sum, not a numerical assertion of positivity. This realizes the core of the source's one-vector observation estimate, not the native dimension-clock theorem.
+
+## Deliberate scope limits
+
+No native actual guarded-column existence, near-isometry of the entire native clock with its prescribed asymptotic errors, finite-matrix Fejér–Riesz factorization, Toeplitz body extension, native rank approximation, full all-horizon Hausdorff law, physical pin closure, or unmonitored form factor is established by this finite module. The actual defect Gram/bilinear identity is a mathematical assumption of the observation theorem, not an assumed conclusion. It is the standard defect identity separately constructed in earlier finite formalizations. The polynomial expansion itself does not formalize the matrix-valued moment body, Fourier coefficient minimax or outer factor existence. All theorem scope labels are exact.
+
+## Evidence
+
+Following an unexpected environment reset, the official Lean 4.33.1 toolchain (commit `819816b2e0a3bf405af45ae5c7af2491d8f5bee6`) and targeted exact Mathlib revision `0df444a360eaa60ab8c11dca51a86af692955474` cache were restored. Fresh isolated module compilation and independent import: 29 named declarations, both exit 0, ordinary kernel axioms only, no errors or warnings. The pre-reset draft is superseded by this verified source and receipt; it is retained only as historical recovery evidence, not integration evidence.
+
+Independent exact Gaussian-rational control scenarios: 300 actual round-trip defects, 840 guarded words, 840 near norms, 1,290 equal-displacement pairs, 9,600 all-lag observations, 6,300 late moments and 5,500 polynomial positivity/double-sum expansions = 24,670 scenarios; three separate negative controls. The normal and -O results match exactly. No repository write. Proposed new root import `import Bgs.HarmonicObservation`. Exact-head whole-project CI remains separate.

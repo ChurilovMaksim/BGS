@@ -1,0 +1,5 @@
+# Editorial cycle 30 (28 December 2026)
+
+TRACE331 complete all 8,487 freshly computed eligible j14 pairs, all 17,251 eligible j<=14 fresh in exact source-bound CA-fp; independent exact/Fraction and Arb upper totals satisfy original finite caps. Separate old approximate-vector residual bridge remains weaker and historical raw witness remains unrecovered; no H4, tail or native asymptotic. TRACE1834/1835: 35 named finite Hilbert-space Lean theorems, actual complex minmax, defect observation and sharp mixed boundary coercivity and Bessel/covariance extraction; native physical approximants remain premises. TRACE1836–1838: scoped proof/academic review and combined 8577 exact checks, strict exterior-floor equality characterization. Root TRACE1839 separately recorded proposal using primary Li–Sze theorem for exact deletion/perturbation scalar rank (not the original self-contained proof or native result), pending explicit external registry integration after independent review.
+
+Full 3224-page build, targeted rendered pages 2544, 2547, 2550, 2552, 2556 and 2814 visually inspected: formulas and text fit page bounds.

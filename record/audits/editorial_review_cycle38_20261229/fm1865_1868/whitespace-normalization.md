@@ -1,0 +1,1 @@
+The independent receipt ends in an extra blank line. The tracked readable receipt only removes that blank line; the exact original bytes and included agent manifest are preserved in RECEIPT.md.original.gz and SHA256SUMS.

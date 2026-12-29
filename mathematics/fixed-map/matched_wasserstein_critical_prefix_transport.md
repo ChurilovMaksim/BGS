@@ -15,7 +15,7 @@ More precisely, if the **same matching** has $s_a\le a_a+b_a$, $a_a,b_a\ge0$, wi
 \[
        D_P(x,y)^2/N\le8(279+33B)\sigma^2+2(558J+198B)e .                              \tag{3}
 \]
-This separates the genuinely mean-square part from an uncontrolled-tail, mean-only part. A mean distance to the *nearest* reference point does not suffice in place of a mass-preserving matching.
+This separates the genuinely mean-square part from an uncontrolled-tail, mean-only part. A mean distance to the nearest reference point does not suffice in place of a mass-preserving matching. All sums use the same labels of the reference-to-target matching.
 
 ## Proof of the transport estimates
 
@@ -24,7 +24,7 @@ For each dyadic frequency $K=2^j<N/4$, let $t=N/K$, partition the unfolded circl
  \sum_{K\le m<2K}|\sum_a c_a e^{2\pi i m z_a/N}|^2
        \le9K\sum_C\left(\sum_{a:z_a\in C}|c_a|\right)^2.                             \tag{4}
 \]
-Indeed center a triangular Fourier majorant at $K+\lfloor K/2\rfloor$ with half-width $2K$: its weights are at least $3/4$ on the tested integers. After modulation its kernel has absolute value $F_{2K}(u)=(2K)^{-1}|\sum_{h<2K}e^{2\pi i h u}|^2$. Within the same or adjacent cells this is at most $2K$. At cyclic cell distance $d\ge2$ it is at most $K/[8(d-1)^2]$, using $|\sin\pi u|\ge2\|u\|$. The row sum of the cell majorant is bounded by $K(6+\pi^2/24)$, even on a short cyclic grid; multiply by $4/3$ and use $2ab\le a^2+b^2$ to obtain (4).
+Indeed center a triangular Fourier majorant at $K+\lfloor K/2\rfloor$ with half-width $2K$: its weights are at least $3/4$ on the tested integers. After modulation its kernel has absolute value $F_{2K}(u)=(2K)^{-1}|\sum_{h<2K}e^{2\pi i h u}|^2$. Within the same or adjacent cells this is at most $2K$. At cyclic cell distance $d\ge2$ it is at most $K/[8(d-1)^2]$, using $|\sin\pi u|\ge2\|u\|$. The row sum of the cell majorant is bounded by $K(6+\pi^2/24)$: at most three cells at distance zero or one contribute $2K$ each, and at most two at each distance $d\ge2$ contribute $K/[8(d-1)^2]$ each; this overcount is valid also on a short cyclic grid. Multiply by $4/3$ and use $2ab\le a^2+b^2$ to obtain (4).
 
 Call an arc short at this scale if $s_a\le t/4$, otherwise long. Write $h_t(s)=\min(4s^2/t,s)$. For short arcs use constant-speed shortest-path transport (choose either sign for a tie). The derivative of the $m$-th Fourier trace has factor $2\pi i m/N$ and coefficients the signed speeds. At each intermediate time, any current $t$-cell has short origins in an enlarged interval of length at most $3t/2$; if this covers the circle the bound $3t/2+B$ still holds. Thus Cauchy--Schwarz inside each cell and (1) give
 \[
@@ -35,7 +35,7 @@ Jensen in path time, $m<2K$, and (4) yield for its squared norm with $1/m$ weigh
  E_{\mathrm {short}}\le {72\pi^2\over t^2}(3t/2+B)\sum_{a\text{ short}}s_a^2
   = (27\pi^2+18\pi^2 B/t)\sum_{a\text{ short}}h_t(s_a).                              \tag{5}
 \]
-For $S$ long arcs set $L=\sum_{\rm long}s_a>St/4$ (allow the empty set). Their source bin counts satisfy $Q_0=\sum n_C^2\le(t+B)S$. In any destination cell with $q$ such arcs, order their distances increasingly: the first $i$ origins lie in the destination cell expanded by $s_{(i)}$ on both sides. By (1), $i\le t+B+2s_{(i)}$, including when the expanded cell wraps or covers the entire circle. Summation gives $q^2\le2(t+B)q+4\sum_{\rm cell}s_a$. Hence the destination counts satisfy $Q_1\le2(t+B)S+4L$. Apply (4) to the two endpoints separately, using $m\ge K$ and the squared triangle inequality. The long-arc contribution is at most
+For a nonempty family of $S$ long arcs set $L=\sum_{\rm long}s_a>St/4$; in the empty case its contribution is zero. Their source bin counts satisfy $Q_0=\sum n_C^2\le(t+B)S$. In any destination cell with $q$ such arcs, order their distances increasingly: the first $i$ origins lie in the destination cell expanded by $s_{(i)}$ on both sides. By (1), $i\le t+B+2s_{(i)}$, including when the expanded cell wraps or covers the entire circle. Summation gives $q^2\le2(t+B)q+4\sum_{\rm cell}s_a$. Hence the destination counts satisfy $Q_1\le2(t+B)S+4L$. Apply (4) to the two endpoints separately, using $m\ge K$ and the squared triangle inequality. The long-arc contribution is at most
 \[
  E_{\mathrm {long}}\le18(Q_0+Q_1)\le(288+216B/t)\sum_{\rm long}h_t(s_a).            \tag{6}
 \]
@@ -44,7 +44,7 @@ Combining via $(\sqrt{c_1 L_1}+\sqrt{c_2 L_2})^2\le(c_1+c_2)(L_1+L_2)$ and $\pi^
    \sum_{K\le m<2K}{|p_m(x)-p_m(y)|^2\over m}
        \le(558+396 B/t)\sum_a h_t(s_a).                                                   \tag{7}
 \]
-The proof works for arbitrary integer $K\ge1$, even when $t<1$. For the prefix, $\sum_{K<N/4}K/N<1/2$, $\sum_{K<N/4}(K/N)^2<1/12$ over those dyadic $K$. Since $h_t(s)\le s$, (2) follows. Also $h_t(s)\le 2(4a^2/t+b)$ if $s\le a+b$: when $b\le t/4$ square the sum, and when $b>t/4$ use $a\le4a^2/t+t/16\le4a^2/t+b$. Summing (7) with these bounds proves (3). Thus $B$ contributes **once**, not once per octave. This logarithmic counting is essential for hierarchical bare combs with $B=O(\log N)$.
+The proof works for arbitrary integer $K\ge1$, even when $t<1$. For the prefix, the full-octave upper bound covers all integers $1\le m<N/4$ exactly once, with extra nonnegative terms only in the last octave. The geometric sums over the dyadic $K<N/4$ give $\sum K/N<1/2$ and $\sum(K/N)^2<1/12$. Since $h_t(s)\le s$, (2) follows. Also $h_t(s)\le 2(4a^2/t+b)$ if $s\le a+b$: when $b\le t/4$ square the sum, and when $b>t/4$ use $a\le4a^2/t+t/16\le4a^2/t+b$. Summing (7) with these bounds proves (3). Thus $B$ contributes **once**, not once per octave. This logarithmic counting is essential for hierarchical bare combs with $B=O(\log N)$.
 
 The corresponding full Abel estimate for $E_\theta(x)=\sum_{m\ge1}e^{-\theta m/N}|p_m(x)|^2/m$ is
 \[
@@ -77,7 +77,7 @@ The order of (11)'s maximal uniform size is sharp in general, even on the requir
 
 ## Literal isolated level $N=41^{33}$ from an existing, correctly scaled matching
 
-For the bare $M_N$, TRACE-1458 gives its cycle decomposition: one singleton and eight copies of a regular clock of each length $5\cdot41^{s-1}$, $1\le s\le n$, up to a shared rotation. A clock component of length $L$ contributes at most $1+L|I|/N$ labels to a circular interval; summing sizes gives (1) with $B=8n+1$. The unit-bin squared counts are at most the bare tooth multiplicity sum $1+8.4(N-1)<9N$ since its teeth are more than one unit apart. The earlier finite-prefix companion (exact bare harmonic formula (3), source digest `59c8f132da4ca4889327c41cbe09f358e4930c3064081d95a13ae04d78799717`) gives $P(M_N)/N<14$ throughout the tower.
+For the bare $M_N$, TRACE-1458 gives its cycle decomposition: one singleton and eight copies of a regular clock of each length $5\cdot41^{s-1}$, $1\le s\le n$, up to a shared rotation. A clock component of length $L$ contributes at most $1+L|I|/N$ labels to a circular interval; summing sizes gives (1) with $B=8n+1$. The unit-bin squared counts are at most the bare tooth multiplicity sum $1+(42/5)(N-1)<9N$, since the distinct bare teeth are more than one unfolded unit apart. The earlier finite-prefix companion (exact bare harmonic formula (3), source digest `59c8f132da4ca4889327c41cbe09f358e4930c3064081d95a13ae04d78799717`) gives $P(M_N)/N<14$ throughout the tower.
 
 At the *actual* positive-coupling $U_N$, $n=33$ only, TRACE-1600 §3, equation (5) explicitly gives a **single** common-seam matching from these bare angles to the true angles via onsite intermediates with unfolded $N^{-1}\sum a_i^2<(.233)^2$ and $N^{-1}\sum b_i<.01614$. The short direct distances obey $s_i\le a_i+b_i$. These are not two unrelated optimal couplings or the older headline $.355$ bound; the source itself also records the implied $.24914$ upper bound on the same origin. Here $B=265$ and $J=175$ (equivalently $2^{174}<41^{33}/4<2^{175}$). Equation (3) gives
 \[

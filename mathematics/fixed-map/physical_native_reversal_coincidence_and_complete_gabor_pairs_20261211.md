@@ -24,7 +24,7 @@ offset s has
 At every sufficiently large odd N and every fixed Heisenberg band
 \(aN\le m\le bN\),
 \[
-             \sum_{(z,w)\text{ paired}} |H(z)H(w)|\le e^{-m/12}.       \tag{2}
+             \sum_{(z,w)\text{ paired}} |H(z)H(w)|\le e^{-0.16m}.       \tag{2}
 \]
 This is absolute variation **before any microscopic phase summation**,
 for *all* original Gabor paths, even paths with graph-bad links. It
@@ -158,6 +158,28 @@ exact zero is in Y itself; the margin 30 proves
 exact one-transition coincidence locus
 \(\{c:D_t c=c,\ D_t(R F R c)=R F R c\}\) is precisely Y.
 
+**Fresh directed verification.** The [independent directed certificate](../../record/audits/editorial_review_cycle33_20261228/trace573/README.md) recomputes all 784
+rational seeds in turns, on each of the four physical sheets, and
+verified Krawczyk inclusion at radius \(10^{-70}\) using Arb at 320
+and 384 bits. All 768 excluded inverse-image gradient norms have
+directed lower bound greater than \(0.00526289\). The true literal
+two-flow map \(D_t=\Phi_g^{-t}J\Phi_g^{-t}J\) was also enclosed at
+every seed at 900 and 1024 bits. For each flow the second-order
+Taylor polynomial has a rigorous real remainder at most
+\[
+\frac{(M_2M_0^2+M_1^2M_0)|t|^3}{6},
+\]
+using global bounds \(M_0,M_1,M_2\) on the field and its first
+two derivatives. The second flow is enclosed over the full interval
+output of the first, with exact involution between them. The
+normalized angular displacement residual at every seed is strictly
+less than \(3\cdot10^{-76}\); the row-margin estimate in §1 then gives
+distance to the actual perturbed root less than \(2\cdot10^{-78}\)
+turns. These finite geometry checks retain the global existence and
+uniqueness proof, and the original physical matching tolerance and
+exact surviving set \(Y\) are unchanged.
+
+
 Even before any quantum estimate this implies that exact F-orbits
 uniformly \(2\sigma\)-matched under physical R-reversal at every time
 must lie in Y (§4). In particular no primitive orbit of period greater
@@ -268,7 +290,7 @@ masks, bad cells and runs bounds each participating path's possible
 preimages, for the fixed defects, by
 \[
    16\sum_{l\le .031m}\binom ml(16\cdot256)^l
-   \le16\exp\{m[H(.031)+.031\log4096]\}<16 e^{.401m},
+   \le16\exp\{m[H(.031)+.031\log4096]\}<16 e^{.396053m},
 \]
 where H is the binary entropy in natural logs. This superset works
 for any cyclic offset because nearness to Y is offset-independent.
@@ -285,15 +307,19 @@ factor \(N^m\), and likewise for the second path. On each product
 cube the relaxed relation at the same good matching dates is valid.
 Apply the coarea/change-of-variables formula to the two coverings
 of §3. For each array pair in §4 the number of related preimage pairs
-is at most \(16^2e^{.802m}\). With the Jacobians and (4) their
+is at most \(16^2e^{.792106m}\). With the Jacobians and (4) their
 total contribution is
 \[
-                C e^{.802m}(3.60/5.80)^{2m}.
+                C e^{.792106m}(3.60/5.80)^{2m}.
 \]
-The exact replay verifies \(\log(5.80/3.60)>.45\) and
-\(2(.45-.401)>1/12\); these deliberately lose slack. Constant
-prefactors and a polynomial in m can therefore be absorbed for
-sufficiently large m.
+The independent directed replay verifies
+\(H(.031)+.031\log4096<.396053\); an exact rational exponential
+comparison gives \(\log(5.80/3.60)=\log(29/18)>.4769\).
+Consequently \(2(.4769-.396053)>.16169\).
+Constant prefactors and a polynomial in m can be absorbed in the
+remaining strict margin over .16 for sufficiently large m. This
+strengthens the previous bound \(e^{-m/12}\) for the identical
+matching sector.
 
 For the other array pairs use the full covering multiplicity \(D_m^2\).
 At least um specified entries of one path pay the far tail in (4);

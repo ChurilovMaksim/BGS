@@ -97,3 +97,8 @@ a common bare phase at every \(kT\), hence the exact consequence
 1-2\pi kT W_1\), with no assumption on matching eigenvectors.
 The scalar bounds do not imply any asymptotic recurrence:
 already the static scale \(\kappa\) grows along the fixed-strength tower.
+
+
+## Sharpened finite estimates
+
+The same one-seam construction admits sharpened directed bounds $TW_1<1.342828675\cdot10^{-9},3.52572374\cdot10^{-7},9.62706720\cdot10^{-5}$ at the three literal levels. The refinement uses the inverse-square tail estimate for the static conjugation and a quadratic bound only at exact bare Pell clocks; the previous bounds remain valid. See the [complete refinement and its reproducible directed arithmetic](native_finite_transport_refinement_through32.md).
