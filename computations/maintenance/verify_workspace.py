@@ -652,6 +652,15 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'verify_optimal_four_packet_surgery',
     'verify_optimal_pulse_conditioning',
     'verify_optimal_signed_channel',
+    # Prior independently reviewed stage11 finite verifiers.
+    'verify_native_all_charge_hermite_prefix',
+    'verify_native_exact_period_vector_rotation',
+    'verify_native_forward_weyl_spreading',
+    'verify_optimal_all_copy_channels',
+    'verify_sparse_dictionary_angular_gamma',
+    'verify_w6_actual_spiral_pair',
+    'verify_w6_binary_vector_steering',
+    'verify_w6_resolved_local_action',
 })
 
 

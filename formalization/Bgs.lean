@@ -1306,3 +1306,11 @@ import Bgs.OptimalPulseConditioningFinite
 import Bgs.OptimalSignedChannelFinite
 import Bgs.W6CriticalDigitsDiniPhaseFinite
 import Bgs.W6ImmutableAddressFinite
+import Bgs.NativeCoherentMixedPrefixFinite
+import Bgs.NativeExactPeriodRotationFinite
+import Bgs.NativeForwardCubicPacketAndCapacityFinite
+import Bgs.OptimalAllCopyChannelFinite
+import Bgs.OptimalSparseChargeFinite
+import Bgs.W6ActualSpiralFinite
+import Bgs.W6BinaryVectorSteeringFinite
+import Bgs.W6ResolvedLocalActionFinite

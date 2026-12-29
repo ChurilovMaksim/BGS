@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2154 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2217.**
-Доказано в заявленном объёме: 2083; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2162 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2225.**
+Доказано в заявленном объёме: 2091; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,14 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2225](mathematics/fixed-map/registration_trace_2225.md) | True primitive W6 arguments and wrapped log moduli occupy all resolved joint boxes with full pressure and genuine negative signed sectors | proved |
+| [BGS-TRACE-2224](mathematics/fixed-map/registration_trace_2224.md) | Binary homoclinic steering of quantitative genuine vector pressure down to stretched-exponential resolution | proved |
+| [BGS-TRACE-2223](mathematics/fixed-map/registration_trace_2223.md) | Single-clock high-harmonic local action support and full true primitive pressure in each sufficiently resolved arc | proved |
+| [BGS-TRACE-2222](mathematics/fixed-map/registration_trace_2222.md) | Sharp signed cost for arbitrary sparse tensor charge dictionaries with explicit Wick square cost and a high-chaos moment barrier | proved |
+| [BGS-TRACE-2221](mathematics/fixed-map/registration_trace_2221.md) | Simultaneous phase-sensitive reconstruction of the entire mixed tensor ball by one native prefix and sharp Hermite costs | proved |
+| [BGS-TRACE-2220](mathematics/fixed-map/registration_trace_2220.md) | Exact optimal fixed-order balanced signed channels, one real trace-intensity extremizer and all fixed-p costs | proved |
+| [BGS-TRACE-2219](mathematics/fixed-map/registration_trace_2219.md) | Exact-period vector rotation support of a fixed Dini local action fills its connected moving subtorus | proved |
+| [BGS-TRACE-2218](mathematics/fixed-map/registration_trace_2218.md) | Every deterministic native forward word has almost maximal Weyl spreading and every short monodromy has an exact time register | proved |
 | [BGS-TRACE-2217](mathematics/fixed-map/registration_trace_2217.md) | All-order multiplicative nonresonance modulo determinant of the actual native Floquet spectrum at every nonzero algebraic coupling | proved |
 | [BGS-TRACE-2216](mathematics/fixed-map/registration_trace_2216.md) | One immutable genuine orbit address simultaneously paves true signed W6 across all dimensions, clocks and address depths | proved |
 | [BGS-TRACE-2215](mathematics/fixed-map/registration_trace_2215.md) | Universal Brownian memory spectral band for every measurable mask, explicit interval spectral type and its sharp high-order erasure cutoff | proved |
@@ -136,14 +144,6 @@ $$
 | [BGS-TRACE-2212](mathematics/fixed-map/registration_trace_2212.md) | Sharp scalar conditioning cost for the actual marked trace and the distinct positive Haar exponential threshold | proved |
 | [BGS-TRACE-2211](mathematics/fixed-map/registration_trace_2211.md) | Exact optimal fixed-port spectral surgery for up to four packets of arbitrary multiplicities, with true native levels through 41^48 | proved |
 | [BGS-TRACE-2210](mathematics/fixed-map/registration_trace_2210.md) | One clock-independent short native pulse exactly reconstructs the full unmarked adjoint channel; sharp signed costs and positive zero-path price | proved |
-| [BGS-TRACE-2209](mathematics/fixed-map/registration_trace_2209.md) | Every Schur character is nonzero at every power of the native algebraic pin; exact register defect obstruction | proved |
-| [BGS-TRACE-2208](mathematics/fixed-map/registration_trace_2208.md) | The unchanged native Heisenberg-stride propagator has an asymptotically full exact time register | proved |
-| [BGS-TRACE-2207](mathematics/fixed-map/registration_trace_2207.md) | Unrestricted native hard-matching Bessel saddle, Renyi birthday and conditioned occupancies; global unfiltered negative saturation through every clock | proved |
-| [BGS-TRACE-2206](mathematics/fixed-map/registration_trace_2206.md) | The exact minimal fixed port for independent local displacement of k distinct eigenangles has rank ceil(sqrt(k)) | proved |
-| [BGS-TRACE-2205](mathematics/fixed-map/registration_trace_2205.md) | The clean chronological observer pair expands every fixed order at every polynomial alphabet, with sparse stretched-log echo bounds | proved |
-| [BGS-TRACE-2204](mathematics/fixed-map/registration_trace_2204.md) | One native revival trace intensity detects sparse marked defects and their admissible closed positive mixtures | proved |
-| [BGS-TRACE-2203](mathematics/fixed-map/registration_trace_2203.md) | Exact closure fibres, true-root calendar capacity and the positive cost of extracting native W6 pulse statistics | proved |
-| [BGS-TRACE-2202](mathematics/fixed-map/registration_trace_2202.md) | No nonterminal Weyl mark can be erased from the actual native matrix word at any clock | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
