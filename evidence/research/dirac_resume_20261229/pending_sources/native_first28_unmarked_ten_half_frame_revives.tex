@@ -1,0 +1,41 @@
+\subsection{A literal unmarked ten-half-frame revival on the first 28 split-prime levels}
+Let $N=41^n$, $l=\lfloor N/2\rfloor$, $U_N=e^{isA_N}M_N$, $s=N10^{-80}$, with the original zero characteristic. In a spectral basis put $v_t=N^{-1/2}(e^{2\pi it\theta_b})_b$, $B=\sum_{t=0}^{l-1}v_tv_t^*-(l/N)I$, $\mathcal U=\operatorname{Ad}\operatorname{diag}(e^{2\pi i\theta_b})$ and $S=\mathcal U^l$. The actual full, uncensored deterministic return satisfies
+\[
+  N^{-1}\|(S^{10}-I)B\|_{\rm HS}^2<2/25
+  \qquad(1\le n\le28).
+\]
+In particular its data-optimized order-ten prediction cost is below even $(4+\sqrt{15})/48$. For the specified polynomial $z^{10}-1$, any weak-Sine sequence must instead have lower limit at least $7/12$ by the compulsory half-frame density, whose Fourier support is $\{-2,-1,0,1,2\}$. This is a true finite precursor, not a contradiction to an asymptotic conjecture. The previous canonical scalar lower bounds through $n=33$ are different tests. The proof uses the split bare grid and averaged Cayley barriers of TRACE786/807 but keeps the actual contributions from all bad and good endpoints.
+
+\paragraph{Bare multiplicities, final counting barriers and row occupancy.}
+Write $T=5N/41$. The bare eigenvalues $\eta e^{2\pi ij/T}$ have multiplicity
+\[
+ d_j=8\sum_{a=0}^{n-1}{\bf1}_{41^a\mid j}+{\bf1}_{j=0},\qquad j\bmod T.
+\]
+Indeed the metaplectic dilation has coordinate annuli of order $5\cdot41^{n-a-1}$ and a single zero site; $\eta$ is a common unit scalar. In particular $M_N^{5N}$ is scalar. A contiguous cyclic interval of $L$ indices contains at most $(41/5)L+8n+1$ labels, since at most $L/41^a+1$ indices are multiples of $41^a$. Directly expanding the square gives
+\[
+ N^{-1}\sum_jd_j^2=64(T/N)\sum_{a=0}^{n-1}(2a+1)41^{-a}+(16n+1)/N<9:
+\]
+the infinite first term is $8.4$ and the correction is at most $17/41$.
+
+Take the safe actual operator and Wiener bound $a=2$ (certified value below $1.151$), $\epsilon=1/8000$, $\gamma=9/10$. For each of the two barriers at $j\pm\epsilon$ in index units, TRACE807, Section~1, bounds the bad fraction by
+\[
+ b=\frac{s^2a^2N}{4\gamma^2}
+ \left(\frac{\epsilon^{-1}+2(1+\log T)/(1-\epsilon)}{3}\right)^2,
+ \quad (as)^3 T/(3\epsilon)<1-\gamma,\quad as/2\le1/4.
+\]
+The actual open disjoint arc around a center with both barriers good contains exactly $d_j$ final labels. For $n\le28$, $N^310^{-160}<3\cdot10^{-25}$, $\log T<110$, the parenthesis is below $2750$, and both smallness conditions hold, giving $b<3\cdot10^{-18}$. Declare the labels in these guaranteed arcs good and all others bad. Their fraction obeys $\epsilon_{\rm bad}\le2b(8n+1)5/41<55b$ by the maximum original center multiplicity. No interval of the coupling homotopy is averaged into the conclusion.
+
+On the continuous path $e^{itA}M$, each eigenangle in radians has speed at most $a$. Locally analytically diagonalize a Hermitian logarithm, continuing its branches through repeated roots; differentiating a normalized eigenpair gives the expectation of $A$, also for a branch at a crossing. Thus there exists an all-label matching of the final and initial points with unfolded displacement at most $R=Ns a/(2\pi)<N^210^{-80}/3$. Every unit interval meets at most $K=2R+8n+11$ actual labels: its enlarged interval of length $1+2R<N$ meets at most $1+(5/41)(1+2R)$ consecutive bare centers. Thus $K<15\cdot10^9$ through $n=28$. This auxiliary control includes bad--bad microscopic accumulations.
+
+\paragraph{Full weighted pair sum.}
+For a distinct pair at relative position $x\in[-N/2,N/2)$ the squared half-frame entry is bounded by $1/4$ and, for $x\ne0$, by $1/(4x^2)$ using the exact geometric sum. Every all-label row sums to at most $4K$: the central unit bin costs $K/4$, while the two bins centered on $\pm j$, $j\ge1$, cost at most $K/[2(j-1/2)^2]$. Here $\sum_{j\ge1}(j-1/2)^{-2}\le4+2$, and the circular seams can truncate bins. For good--good pairs in a common original center use $1/4$; those with nonzero shortest cyclic index difference $j$ have $|x|\ge(41/5)(|j|-2\epsilon)\ge8|j|$. The number of ordered pairs per such $j$ is at most $\sum_i d_i d_{i+j}\le\sum_i d_i^2$. Therefore their total normalized unweighted mass, including the common-center bound, is less than $9(1/4+4/256)<12/5$.
+
+At a good label the $5N$th phase differs by at most $2\pi\,41\epsilon$ in radians from the common phase $\eta^{5N}$. Hence the squared good--good multiplier is at most $(4\pi\,41\epsilon)^2$. Otherwise use $4$, charge the bad endpoint in either position, and use the all-label row sum. This proves
+\[
+  N^{-1}\|(\mathcal U^{5N}-I)B\|_{\rm HS}^2
+  \le (12/5)(4\pi\,41\epsilon)^2+32K\epsilon_{\rm bad}<11/1000.
+\]
+The numerical budget uses only $\pi\le22/7$, $K<15\cdot10^9$ and $\epsilon_{\rm bad}<55\cdot3\cdot10^{-18}$. A vanishing fraction of bad points alone would not have justified the row-weighted return.
+
+\paragraph{Shift by the remaining five dates.}
+Since $10l=5N-5$, the desired squared cost is at most $(\sqrt{11/1000}+\sqrt{50/N})^2$. Indeed the difference of the two shifts of the consecutive $l$-frame cancels except for two sums of five positive rank-one terms; each sum has Frobenius norm at most five and their mutual Frobenius inner product is nonnegative. For $n\ge2$ the bound is at most $(\sqrt{11/1000}+\sqrt{50}/41)^2<2/25$. For $n=1$, $T=5$ divides $10l=200$, so $M_N^{200}$ is scalar and telescoping gives $\operatorname{dist}_{\rm op}(U_N^{200},\mathrm{scalar})\le200as$. Therefore the normalized Frobenius norm is at most $400as\|B\|_{\rm HS}/\sqrt{N}$; orthogonal diagonal removal gives $\|B\|_{\rm HS}\le l$ and proves the stated inequality at $N=41$ as well.
