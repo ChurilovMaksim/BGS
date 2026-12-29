@@ -1,0 +1,61 @@
+{
+  "2185": {
+    "title": "Sharp itinerary resolution for the true once-counted hard-matched W6 sector",
+    "scope": "Actual odd clocks band: sharp TV for hidden random pair matching, distinct birthday threshold on one pair-energy orbit, fixed or growing numbers under stated hypotheses; not full signed tuple law or eigenphase statistics.",
+    "proofs": [
+      {
+        "path": "signed/native_hard_matched_w6_name_detection_hard_rod_threshold.md",
+        "sha256": "241f303ef96186dd1a15bd37c969ac05497af79dd3b19b32cf6112e4e2211634"
+      }
+    ],
+    "audits": [
+      {
+        "path": "handoff/rod29/independent_hard_matched_threshold_audit.md",
+        "sha256": "9c27162f6f13d301aced2781f615d9c6b7aece7e783344cc8c25f0d267fe2e5f"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "signed/verify_w6_signed_memory_hard_rods.py",
+        "sha256": "d4c054833d303a5d42396031f02e7e8541330028ecdf42aa891f4e7272e7e91c"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "signed/W6NegativeIndexHardRodFinite.lean",
+        "sha256": "76b6a4cb0bb21ff886d4a9118cf1cc511167ec37d3e3e6ca7da6a7d2f236646c"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "signed/finite_controls.json",
+        "sha256": "d8e20225a8f32b8553f52154c6132233b336fc96fabb11a6bdc91d929e492082"
+      },
+      {
+        "path": "signed/lean_control.log",
+        "sha256": "a75ecf6674910a5e15b91e7748b23e2a09bd4ba2cb9bee4b156c283e7924e484"
+      },
+      {
+        "path": "signed/optimized-refusal.log",
+        "sha256": "0a26ecbfd6d88e456123133736d99690b26ff870df644962a93af6d834049ebd"
+      },
+      {
+        "path": "handoff/rod29/once_counted_receipt.json",
+        "sha256": "14f53058207b2cfacfe0c281442209da54cc0d4aa6b14953d2cec5fedc831882"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2159",
+      "BGS-TRACE-2179"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true,
+    "independent_controls": [
+      {
+        "path": "handoff/rod29/verify_hard_matching_once.py",
+        "sha256": "7afccc17af16a83f2ed26ab6b830bae79b6c3464a03ab6aee9dcf2b6ffdb9c66"
+      }
+    ]
+  }
+}

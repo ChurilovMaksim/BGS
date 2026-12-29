@@ -1,0 +1,54 @@
+{
+  "base": "c0fef1eca7c81fb5c9cafed0244d26e50db33b6e",
+  "frozen_manifest_sha256": "201b65b97b03f2c3d4022d5cd31de4f410d1cc5ec0e68507547abf0c7a45e59e",
+  "original_assets_checked": 56,
+  "canonical_differences": [
+    [
+      "2182",
+      "verifiers",
+      [
+        "--- \n",
+        "+++ \n",
+        "@@ -2,2 +2,4 @@\n",
+        " No large-N or operator-theoretic conclusion is inferred from this replay.\"\"\"",
+        "+if not __debug__:",
+        "+    raise RuntimeError('optimized Python prohibited')",
+        " import itertools as it"
+      ]
+    ]
+  ],
+  "external_primary_byte_hash_and_counts": {
+    "EXT-DEWITT-DOLGOPYAT-ZHANG-2026": [
+      28,
+      "478ed38967069f69a5129c19b5f46c60fdfbef7f0cf15482899a26d11ad14c79"
+    ],
+    "EXT-PEMANTLE-PERES-2014-DPP-CONCENTRATION": [
+      23,
+      "66ba88e13a429a0a3d01f1a7a2b0a8c5fdfd52b816427d94d0b95d09b6791499"
+    ],
+    "EXT-HOLCOMB-VALKO-2015-OVERCROWDING": [
+      20,
+      "602aa3a2e5aedcbc45dbf547667c77e9f252e7ef28c3866cd51849239641c235"
+    ],
+    "EXT-KATO-ANALYTIC-EIGENBRANCHES": [
+      643,
+      "ec4a79bbbcd6e94097c04a5cd2e324c00ca776349c3b9559e779e79cfbc8bdf3"
+    ],
+    "EXT-GREEN-TAO-2012-WEYL": [
+      76,
+      "8c7ea5eced84dc5da97508f4eda39fa84c958d3e659a797ab402645c1c207c8f"
+    ]
+  },
+  "preserved_claims": 2115,
+  "current_claims": 2121,
+  "preserved_external_contracts": 155,
+  "total_contracts": 160,
+  "old_external_metadata_count": 155,
+  "new_external_metadata_count": 160,
+  "added_direct_and_transitive_impact_count": [
+    6,
+    298
+  ],
+  "six_dependency_closure_size": 897,
+  "scope": "local exact working tree preflight, not CI or strict PDF"
+}

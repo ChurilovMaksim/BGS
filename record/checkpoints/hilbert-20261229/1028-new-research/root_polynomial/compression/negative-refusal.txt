@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/shared/hilbert/dec29/root_polynomial/compression/verify_polynomial_demodulated_diagonal_transport.py", line 79, in <module>
+    if '--negative-control' in sys.argv:ck(False,'deliberate_wrong_cutoff')
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/shared/hilbert/dec29/root_polynomial/compression/verify_polynomial_demodulated_diagonal_transport.py", line 12, in ck
+    if not t:raise AssertionError(k)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: deliberate_wrong_cutoff
