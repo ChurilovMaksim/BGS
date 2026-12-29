@@ -1,0 +1,3 @@
+# One distinct finite-CUE formula
+
+Alexander B. Soshnikov, Gaussian Fluctuation for the Number of Particles in Airy, Bessel, Sine, and Other Determinantal Random Point Fields, Journal of Statistical Physics 100 (2000), 491–522; author-hosted published PDF, 32 pages. DOI:10.1023/A:1018672622921. Section 4, equation (4.20), printed p.519 (PDF p.29). [Author-hosted PDF](https://www.math.ucdavis.edu/~soshniko/stati/JSP2000.pdf#page=29). File SHA256 `fbc1280089ee7d6a3cbebe68ab36e913018435cd69221dc85ee9bc80d07bf026`. The finite projection kernel is evaluated at order two, with ordinary-interval overlap in the limit. No Haar model is used for the physical deterministic map. The older EXT-SOSH-2000 concerns a different publication and is not changed.

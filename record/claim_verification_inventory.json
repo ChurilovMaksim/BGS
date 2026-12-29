@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "32d28b859ab191e531a51ef4b7b62289e10cc6d8",
+  "source_blob_sha": "5e413092e105daa3af7b2fa39d8d4c0e12260eb0",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -88815,6 +88815,163 @@
       ],
       "receipt_counts": {
         "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2284",
+      "title": "Integer-carrier Bragg prediction and critical complex alias reconstruction from the physical unit void",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For any circular spectrum the true unit void controls the mean-square error of a bounded degree-(2k−2) predictor of U^(qN), forcing order-one total power in a shrinking normalized band on each integer carrier if H tends to zero. At bounded NH, fixed low traces and determinant determine all critical Bragg offset profiles strongly in ℓ². For the actual tower the distinct-orbit contribution would have to survive in that band; pressure and rank bounds alone do not control it. No actual upper bound on the Bragg mass, or lower limit of H, is shown.",
+      "evidence": [
+        "evidence/research/grothendieck_2284_2287_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2284_2287_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2284_2287_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2284_2287_20261229/README.md",
+        "evidence/research/grothendieck_2284_2287_20261229/audits/independent_dirac_void_profiles_audit.md",
+        "evidence/research/grothendieck_2284_2287_20261229/audits/independent_dirac_second_clock_bragg_audit.md",
+        "evidence/research/grothendieck_2284_2287_20261229/audits/independent_finite_and_logic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_integer_bragg_prediction.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/IntegerBraggPredictorFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2285",
+      "title": "Sharp unit-void energy ceiling, microscopic saturation cluster and complete off-integer form-factor profiles",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For M=NH tending to infinity the sharp normalized off-integer energy ceiling is the mass of its fixed nonnegative weight, saturated exactly by a shrinking unfolded cluster with (1+o(1))M levels. All subsequential normalized profiles are sums of squared Fourier transforms of positive clusters of total mass at most one; every such profile has a nonnative short-prefix-matched realization. Actual off-integer ramp and plateau would force √N H to diverge, without assuming local moment bounds. A full nonnative ramp with arbitrarily slow divergence is compatible with weak clock statistics. Neither integer-carrier control nor convergence for the actual pin follows.",
+      "evidence": [
+        "evidence/research/grothendieck_2284_2287_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2284_2287_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2284_2287_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2284_2287_20261229/README.md",
+        "evidence/research/grothendieck_2284_2287_20261229/audits/independent_dirac_void_profiles_audit.md",
+        "evidence/research/grothendieck_2284_2287_20261229/audits/independent_finite_and_logic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_gap_profile_extraction.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/GapProfileExtractionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2286",
+      "title": "Sharp logarithmic discriminant cost for positive off-integer bands at vanishing physical unit void",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For any N-level spectrum with unit void H tending to zero and liminf V_w positive on a fixed continuous nonnegative compact off-integer band, the discriminant deficit obeys liminf D/(N V_w log(1/H)) at least the reciprocal band mass. Sharp comparison constructions attain this constant on intermediate and critical scales, including exact native short data in the critical example. At the literal pin only a necessary cost is inferred, not a corresponding upper estimate on D or convergence of V.",
+      "evidence": [
+        "evidence/research/grothendieck_2284_2287_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2284_2287_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2284_2287_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2284_2287_20261229/README.md",
+        "evidence/research/grothendieck_2284_2287_20261229/audits/independent_dirac_void_profiles_audit.md",
+        "evidence/research/grothendieck_2284_2287_20261229/audits/independent_finite_and_logic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_gap_discriminant_cost.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/GapDiscriminantBudgetFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2287",
+      "title": "Explicit individual second-clock crossover and certified fixed-coupling transport separation near the 41^51 level",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For odd N a 16-periodic Weyl multiplier yields an explicit polynomial error for the genuine ordinary two-return trace at s=Nτ. At the literal kick τ=10^(-80) the nine individual levels 41^49 through 41^57 satisfy the stated rigorous modulus intervals; at 41^51 the rotational unfolded transport from the bare spectrum exceeds 0.108, and exceeds 0.103 in the stated odd residue-class band. Not an asymptotic fixed-coupling Heisenberg-band law; earlier qualitative crossovers are credited.",
+      "evidence": [
+        "evidence/research/grothendieck_2284_2287_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2284_2287_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2284_2287_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2284_2287_20261229/README.md",
+        "evidence/research/grothendieck_2284_2287_20261229/audits/independent_dirac_second_clock_bragg_audit.md",
+        "evidence/research/grothendieck_2284_2287_20261229/audits/independent_finite_and_logic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_second_clock_pin_intervals.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SecondClockCrossoverFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
         "verifiers": 1,
         "formalization": 1
       },
