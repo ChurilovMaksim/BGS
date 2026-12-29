@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "c00c3e2ba96dd0a337bae389cbabcabfcfce9bfe55cf6ed3cef38329129c3b0c",
+  "registry_sha256": "1e46be330971291b770bd0264fd1e08f0f3cf878d4f453e9d5fb8d701ad3ea7c",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -86,6 +86,7 @@
     "manuscript/unified_sections/dirac_planck_tomography_obstruction_parity_transport_2259_2263.tex",
     "manuscript/unified_sections/dirac_topology_sparse_euler_controlled_inverse_native_tests_2264_2268.tex",
     "manuscript/unified_sections/dirac_full_parity_pin_hermite_static_local_bloch_2269_2273.tex",
+    "manuscript/unified_sections/dirac_parity_curvature_weyl_radial_effective_prime_2274_2278.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -153,15 +154,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2210,
-    "claim_sources": 1969,
-    "claims_with_prose_locator": 2070,
+    "claims": 2215,
+    "claim_sources": 1974,
+    "claims_with_prose_locator": 2075,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 56,
-    "claims_with_either_locator": 2210,
+    "claims_with_either_locator": 2215,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 2951,
-    "topic_paths_without_direct_registered_claim": 993
+    "maintained_topic_paths": 2968,
+    "topic_paths_without_direct_registered_claim": 1005
   },
   "claims": [
     {
@@ -2712,6 +2713,30 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 94382
+        },
+        {
+          "tex": "unified_sections/dirac_parity_curvature_weyl_radial_effective_prime_2274_2278.tex",
+          "line": 340
+        },
+        {
+          "tex": "unified_sections/dirac_parity_curvature_weyl_radial_effective_prime_2274_2278.tex",
+          "line": 344
+        },
+        {
+          "tex": "unified_sections/dirac_parity_curvature_weyl_radial_effective_prime_2274_2278.tex",
+          "line": 346
+        },
+        {
+          "tex": "unified_sections/dirac_parity_curvature_weyl_radial_effective_prime_2274_2278.tex",
+          "line": 348
+        },
+        {
+          "tex": "unified_sections/dirac_parity_curvature_weyl_radial_effective_prime_2274_2278.tex",
+          "line": 350
+        },
+        {
+          "tex": "unified_sections/dirac_parity_curvature_weyl_radial_effective_prime_2274_2278.tex",
+          "line": 352
         }
       ],
       "primary_source_locators": [],
@@ -8928,6 +8953,10 @@
         {
           "tex": "unified_sections/dirac_planck_tomography_obstruction_parity_transport_2259_2263.tex",
           "line": 934
+        },
+        {
+          "tex": "unified_sections/dirac_parity_curvature_weyl_radial_effective_prime_2274_2278.tex",
+          "line": 358
         },
         {
           "tex": "unified_sections/november_fixed_map_continuation.tex",
@@ -53571,6 +53600,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 105122
+        },
+        {
+          "tex": "unified_sections/dirac_parity_curvature_weyl_radial_effective_prime_2274_2278.tex",
+          "line": 361
         }
       ],
       "primary_source_locators": [
@@ -99712,6 +99745,10 @@
         {
           "tex": "unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex",
           "line": 7
+        },
+        {
+          "tex": "unified_sections/dirac_parity_curvature_weyl_radial_effective_prime_2274_2278.tex",
+          "line": 358
         }
       ],
       "primary_source_locators": [],
@@ -102380,6 +102417,254 @@
         "formalization/Bgs/W6FiniteCharacterHalfBlochTransport.lean"
       ],
       "registered_boundary": "For the true fixed classical dynamics, finite periodic character resonance reduces to order one or two; exact signed phase orbit imbalance and physical four-fibre Weyl transport, with fractional determinant shift. Explicit smooth zero-pinned physical cocycle has the same squares of all classical periodic characters and positive asymptotic projective W1 separation from the literal spectrum (at least 28 tau). No assertion that their weak local laws differ or that actual BGS fails.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2274",
+      "state": "proved",
+      "title": "Regulator-free literal parity curvature determines pair correlations and finite spectrum, with sharp variation obstruction",
+      "source": "mathematics/fixed-map/registration_trace_2274.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_parity_curvature_weyl_radial_effective_prime_2274_2278.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_parity_curvature_weyl_radial_effective_prime_2274_2278.tex",
+          "line": 3
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-1005",
+        "BGS-TRACE-2061",
+        "BGS-TRACE-2262",
+        "BGS-TRACE-2268",
+        "BGS-TRACE-2269"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2274_2278_20261229/MANIFEST.json",
+        "evidence/research/dirac_2274_2278_20261229/finite_replay.json",
+        "evidence/research/dirac_2274_2278_20261229/README.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2274/independent_regulator_free_parity_inverse_review.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2274/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_regulator_free_parity_curvature_inverse.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6RegulatorFreeParityCurvatureInverse.lean"
+      ],
+      "registered_boundary": "For actual simple projectively multiplicatively independent native spectrum, distinct ordered gaps give exactly one signed curvature atom ±4/N and total variation equals four times the actual complete ordered pair measure, with exact finite spectral reconstruction from a short bounded parity curve prefix. Arbitrary comparator collisions cannot fake this complete finite data, by shortest-length additive monoid and cyclic adjacency. Separately nonnative comparisons with exact native complex logarithmic prefix, determinant, weak common-origin shadowing and all qualitative nonvanishings still have divergent curvature variation and canonical V; weak or uniform parity convergence alone cannot imply pair limits. No actual limiting parity, pair or V value is inferred.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2275",
+      "state": "proved",
+      "title": "Physical all-Weyl ordered path microscopic operator stability, shrinking radial corridor and sharp trace-norm Cayley transfer",
+      "source": "mathematics/fixed-map/registration_trace_2275.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_parity_curvature_weyl_radial_effective_prime_2274_2278.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_parity_curvature_weyl_radial_effective_prime_2274_2278.tex",
+          "line": 87
+        },
+        {
+          "tex": "unified_sections/dirac_parity_curvature_weyl_radial_effective_prime_2274_2278.tex",
+          "line": 116
+        },
+        {
+          "tex": "unified_sections/dirac_parity_curvature_weyl_radial_effective_prime_2274_2278.tex",
+          "line": 150
+        },
+        {
+          "tex": "unified_sections/dirac_parity_curvature_weyl_radial_effective_prime_2274_2278.tex",
+          "line": 177
+        },
+        {
+          "tex": "unified_sections/dirac_parity_curvature_weyl_radial_effective_prime_2274_2278.tex",
+          "line": 194
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1096",
+        "BGS-TRACE-1506",
+        "BGS-TRACE-2264",
+        "BGS-TRACE-2272"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2274_2278_20261229/MANIFEST.json",
+        "evidence/research/dirac_2274_2278_20261229/finite_replay.json",
+        "evidence/research/dirac_2274_2278_20261229/README.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2275/independent_growing_gauge_operator_stability_audit.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2275/independent_all_weyl_path_radial_audit.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2275/independent_small_radial_corridor_audit.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2275/independent_trace_norm_cayley_refinement_audit.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2275/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_all_weyl_path.py",
+        "computations/verification/verify_native_dyadic_trace_resolvent.py",
+        "computations/verification/verify_native_trace_norm_effect_cayley_refinement.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAllWeylPathFinite.lean",
+        "formalization/Bgs/NativeDyadicTraceResolventFinite.lean",
+        "formalization/Bgs/TraceNormCayleyRefinementFinite.lean"
+      ],
+      "registered_boundary": "For original 41 tower, arbitrary deterministic measurable ordered selfadjoint centered Weyl generators, including high frequencies, with total Wiener length A_N=o(sqrt(log N)), yield actual averaged physical local effects trace distance O(A_N/sqrt(log N)), HS² O(A_N²/log N), sharp projection control, and full radial resolvent trace distance O(A_N/(z sqrt(log N))) uniformly for 0<z≤1. Exact relative lifted log determinant radial increment remains stable down to z_N when A_N log(1/z_N)=o(sqrt(log N)). General arbitrary-unitary trace-norm comparison improves through exact Möbius unitary and Fourier telescope to sharp interval O(sqrt(epsilon)), smooth O(epsilon) and Lipschitz O(epsilon^(2/3)); actual scalar-shift physical near-stripe intertwining, no constraint on off-window gradient. No absolute microscopic moment or canonical value follows.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2276",
+      "state": "proved",
+      "title": "Actual effective Archimedean polynomial escape for full Heisenberg pair and exponential-band paraorthogonal comparisons",
+      "source": "mathematics/fixed-map/registration_trace_2276.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_parity_curvature_weyl_radial_effective_prime_2274_2278.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_parity_curvature_weyl_radial_effective_prime_2274_2278.tex",
+          "line": 336
+        },
+        {
+          "tex": "unified_sections/dirac_parity_curvature_weyl_radial_effective_prime_2274_2278.tex",
+          "line": 354
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-011",
+        "BGS-TRACE-1219",
+        "BGS-TRACE-1474",
+        "BGS-TRACE-2270"
+      ],
+      "external_dependencies": [
+        "EXT-ROY-2016"
+      ],
+      "evidence": [
+        "evidence/research/dirac_2274_2278_20261229/MANIFEST.json",
+        "evidence/research/dirac_2274_2278_20261229/finite_replay.json",
+        "evidence/research/dirac_2274_2278_20261229/README.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2276/independent_effective_archimedean_band_review.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2276/independent_exact_prefix_extremizer_review.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2276/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_unmarked_effective_escape_floor.py",
+        "computations/verification/verify_unmarked_exponential_extremizers.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePinEffectiveEscapeExtremalFinite.lean"
+      ],
+      "registered_boundary": "The literal 41 fixed pin meets an explicit simultaneous effective nonvanishing bound for every integer polynomial in exact D_N,V_N of degree ≤N/8 and height ≤2^(N²/8), within the already authenticated FM011 Roy transcendence budget. In particular V_N>0 and V_N−8/3 nonzero with explicit vanishing floor; no dimension-uniform order-one lower bound. Independent nonnative self-inversive paraorthogonal construction retains native exact logarithmic prefix and determinant, near-clock gaps, exponentially small entire off-integer Heisenberg bands, and optionally all qualitative polynomial nonvanishings over arbitrary countable field. This establishes a limit to purely qualitative arithmetic inference, not the actual V_N size.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2277",
+      "state": "proved",
+      "title": "Actual complete canonical prime-band separation with finite density estimates and certified 51-digit witnesses",
+      "source": "mathematics/fixed-map/registration_trace_2277.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_parity_curvature_weyl_radial_effective_prime_2274_2278.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_parity_curvature_weyl_radial_effective_prime_2274_2278.tex",
+          "line": 373
+        },
+        {
+          "tex": "unified_sections/dirac_parity_curvature_weyl_radial_effective_prime_2274_2278.tex",
+          "line": 417
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-672",
+        "BGS-TRACE-939",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1984",
+        "BGS-TRACE-2009",
+        "BGS-TRACE-2263"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2274_2278_20261229/MANIFEST.json",
+        "evidence/research/dirac_2274_2278_20261229/finite_replay.json",
+        "evidence/research/dirac_2274_2278_20261229/README.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2277/independent_prime_canonical_dichotomy_audit.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2277/independent_prime_canonical_critical_witness_audit.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2277/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_prime_canonical_dichotomy.py",
+        "computations/verification/verify_native_prime_critical_witnesses.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePrimeCanonicalDichotomyFinite.lean",
+        "formalization/Bgs/NativePrimeCriticalPhysicalWitnessesFinite.lean"
+      ],
+      "registered_boundary": "For actual original kick 10^-80, full uncensored canonical V_p, elementary arithmetic and direct all-label cyclic-gauge transport prove dichotomy below .70 or above 3.40 for all primes 1000≤p≤10^40 and more than 99.5 percent of the specified finite [5·10^44,10^45] block; certified opposite 47-digit witnesses. Stronger capped short-quadratic/long-linear chronological transport for bounded index gives full V_p finite separation through specified 10^51 regime and explicit certified 51-digit maximal versus split indices V<1.10 and V>15.99. Exact finite native theorems only; neither infinitely many such primes nor limiting 41-tower law established.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2278",
+      "state": "proved",
+      "title": "Sharp all odd prime-tower uncensored canonical harmonic transport in growing weak coupling and fixed mesoscopic gauge refinement",
+      "source": "mathematics/fixed-map/registration_trace_2278.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/dirac_parity_curvature_weyl_radial_effective_prime_2274_2278.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/dirac_parity_curvature_weyl_radial_effective_prime_2274_2278.tex",
+          "line": 464
+        },
+        {
+          "tex": "unified_sections/dirac_parity_curvature_weyl_radial_effective_prime_2274_2278.tex",
+          "line": 502
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-786",
+        "BGS-TRACE-807",
+        "BGS-TRACE-1984",
+        "BGS-TRACE-1998",
+        "BGS-TRACE-2009",
+        "BGS-TRACE-2020",
+        "BGS-TRACE-2263",
+        "BGS-TRACE-2268"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_2274_2278_20261229/MANIFEST.json",
+        "evidence/research/dirac_2274_2278_20261229/finite_replay.json",
+        "evidence/research/dirac_2274_2278_20261229/README.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2278/independent_prime_tower_harmonic_transport_audit.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2278/independent_mesoscopic_gauge_uncensored_tower_audit.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2278/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_prime_tower_canonical_harmonic.py",
+        "computations/verification/verify_native_mesoscopic_gauge_window.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePrimeTowerCanonicalHarmonicFinite.lean",
+        "formalization/Bgs/NativeMesoscopicGaugeHarmonicFinite.lean"
+      ],
+      "registered_boundary": "For each fixed odd prime tower N=p^n, true arithmetic multiplicity staircase and common multiscale harmonic spectral matching, sharp e log(2/e) endpoint for literal 41 staircase (attained by one moved label), all uncensored canonical transport under varying |tau_N|N^{3/2} sqrt(log N)→0 with explicit bare limit and uniform bound at O(1). Improves the prior 41 log corridor to square-root log and extends the complete result to all fixed odd towers. It is not a fixed nonzero kick infinite result. One genuine fixed mesoscopic conjugating gauge, common across all powers and overlap couplings, removes the first harmonic loss: every fixed odd tower has its complete uncensored bare canonical limit for |tau_N| N^{3/2}(log N)^{1/4}→0 and boundedness at O(1); varying bounded-index primes require only |tau_N|N^{3/2}sqrt(log log(3N))→0, with exact finite-index bare band limit. This explicitly strengthens log^-1/2, but remains varying coupling.",
       "closure_condition": null
     }
   ],
@@ -107607,6 +107892,27 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_all_weyl_path_microscopic_operator_stability.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_all_weyl_small_radial_corridor.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_all_weyl_trace_resolvent_radial_stability.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_all_winding_poisson_stationary_roots_and_cyclic_diagonal.md",
       "topics": [
         "fixed-map"
@@ -110605,6 +110911,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_full_unmarked_pin_effective_archimedean_polynomial_escape.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_full_unmarked_pin_exact_physical_polynomial_contact_order.md",
       "topics": [
         "fixed-map"
@@ -111014,6 +111327,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1141"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_growing_smooth_gauge_operator_stability.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_growing_transposition_long_track_invariant_area_deletion.md",
@@ -112075,6 +112395,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1100"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_mesoscopic_gauge_uncensored_prime_tower_window.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_micro_elimination_exact_wide_scattering_dwell_budget.md",
@@ -113167,6 +113494,20 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_prime_canonical_critical_physical_witnesses.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_prime_canonical_dichotomy_and_density.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_prime_power_galois_projective_nonisospectrality.md",
       "topics": [
         "fixed-map"
@@ -113183,6 +113524,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1974"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_prime_tower_canonical_harmonic_transport_v3.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_primitive_diagonal_displacement_fourier_profile.md",
@@ -113624,6 +113972,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1869"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_regulator_free_parity_curvature_inverse_and_variation_obstruction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_relative_K_and_entropy_maximal_joining.md",
@@ -114749,6 +115104,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_trace_norm_effect_cayley_refinement.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_trace_norm_microscopic_projector_intertwining.md",
       "topics": [
         "fixed-map"
@@ -115851,6 +116213,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1578"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/nonnative_exact_unmarked_native_prefix_exponential_band_extremizers.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/nonnative_fixed_generator_dlr_resampling_obstruction.md",
@@ -125040,6 +125409,51 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2273"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2274.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2274"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2275.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2275"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2276.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2276"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2277.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2277"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2278.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2278"
       ]
     },
     {

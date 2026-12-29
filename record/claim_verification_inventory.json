@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "5838a8e837c079e821d02d9ca193282a36264c58",
+  "source_blob_sha": "cf452f46e4154c7025754fe52939c6f218a9cb0a",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -88420,6 +88420,211 @@
         "evidence": 5,
         "verifiers": 1,
         "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2274",
+      "title": "Regulator-free literal parity curvature determines pair correlations and finite spectrum, with sharp variation obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For actual simple projectively multiplicatively independent native spectrum, distinct ordered gaps give exactly one signed curvature atom ±4/N and total variation equals four times the actual complete ordered pair measure, with exact finite spectral reconstruction from a short bounded parity curve prefix. Arbitrary comparator collisions cannot fake this complete finite data, by shortest-length additive monoid and cyclic adjacency. Separately nonnative comparisons with exact native complex logarithmic prefix, determinant, weak common-origin shadowing and all qualitative nonvanishings still have divergent curvature variation and canonical V; weak or uniform parity convergence alone cannot imply pair limits. No actual limiting parity, pair or V value is inferred.",
+      "evidence": [
+        "evidence/research/dirac_2274_2278_20261229/MANIFEST.json",
+        "evidence/research/dirac_2274_2278_20261229/finite_replay.json",
+        "evidence/research/dirac_2274_2278_20261229/README.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2274/independent_regulator_free_parity_inverse_review.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2274/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_regulator_free_parity_curvature_inverse.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6RegulatorFreeParityCurvatureInverse.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2275",
+      "title": "Physical all-Weyl ordered path microscopic operator stability, shrinking radial corridor and sharp trace-norm Cayley transfer",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For original 41 tower, arbitrary deterministic measurable ordered selfadjoint centered Weyl generators, including high frequencies, with total Wiener length A_N=o(sqrt(log N)), yield actual averaged physical local effects trace distance O(A_N/sqrt(log N)), HS² O(A_N²/log N), sharp projection control, and full radial resolvent trace distance O(A_N/(z sqrt(log N))) uniformly for 0<z≤1. Exact relative lifted log determinant radial increment remains stable down to z_N when A_N log(1/z_N)=o(sqrt(log N)). General arbitrary-unitary trace-norm comparison improves through exact Möbius unitary and Fourier telescope to sharp interval O(sqrt(epsilon)), smooth O(epsilon) and Lipschitz O(epsilon^(2/3)); actual scalar-shift physical near-stripe intertwining, no constraint on off-window gradient. No absolute microscopic moment or canonical value follows.",
+      "evidence": [
+        "evidence/research/dirac_2274_2278_20261229/MANIFEST.json",
+        "evidence/research/dirac_2274_2278_20261229/finite_replay.json",
+        "evidence/research/dirac_2274_2278_20261229/README.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2275/independent_growing_gauge_operator_stability_audit.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2275/independent_all_weyl_path_radial_audit.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2275/independent_small_radial_corridor_audit.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2275/independent_trace_norm_cayley_refinement_audit.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2275/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_all_weyl_path.py",
+        "computations/verification/verify_native_dyadic_trace_resolvent.py",
+        "computations/verification/verify_native_trace_norm_effect_cayley_refinement.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAllWeylPathFinite.lean",
+        "formalization/Bgs/NativeDyadicTraceResolventFinite.lean",
+        "formalization/Bgs/TraceNormCayleyRefinementFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 8,
+        "verifiers": 3,
+        "formalization": 3
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2276",
+      "title": "Actual effective Archimedean polynomial escape for full Heisenberg pair and exponential-band paraorthogonal comparisons",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "The literal 41 fixed pin meets an explicit simultaneous effective nonvanishing bound for every integer polynomial in exact D_N,V_N of degree ≤N/8 and height ≤2^(N²/8), within the already authenticated FM011 Roy transcendence budget. In particular V_N>0 and V_N−8/3 nonzero with explicit vanishing floor; no dimension-uniform order-one lower bound. Independent nonnative self-inversive paraorthogonal construction retains native exact logarithmic prefix and determinant, near-clock gaps, exponentially small entire off-integer Heisenberg bands, and optionally all qualitative polynomial nonvanishings over arbitrary countable field. This establishes a limit to purely qualitative arithmetic inference, not the actual V_N size.",
+      "evidence": [
+        "evidence/research/dirac_2274_2278_20261229/MANIFEST.json",
+        "evidence/research/dirac_2274_2278_20261229/finite_replay.json",
+        "evidence/research/dirac_2274_2278_20261229/README.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2276/independent_effective_archimedean_band_review.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2276/independent_exact_prefix_extremizer_review.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2276/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_unmarked_effective_escape_floor.py",
+        "computations/verification/verify_unmarked_exponential_extremizers.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePinEffectiveEscapeExtremalFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2277",
+      "title": "Actual complete canonical prime-band separation with finite density estimates and certified 51-digit witnesses",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For actual original kick 10^-80, full uncensored canonical V_p, elementary arithmetic and direct all-label cyclic-gauge transport prove dichotomy below .70 or above 3.40 for all primes 1000≤p≤10^40 and more than 99.5 percent of the specified finite [5·10^44,10^45] block; certified opposite 47-digit witnesses. Stronger capped short-quadratic/long-linear chronological transport for bounded index gives full V_p finite separation through specified 10^51 regime and explicit certified 51-digit maximal versus split indices V<1.10 and V>15.99. Exact finite native theorems only; neither infinitely many such primes nor limiting 41-tower law established.",
+      "evidence": [
+        "evidence/research/dirac_2274_2278_20261229/MANIFEST.json",
+        "evidence/research/dirac_2274_2278_20261229/finite_replay.json",
+        "evidence/research/dirac_2274_2278_20261229/README.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2277/independent_prime_canonical_dichotomy_audit.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2277/independent_prime_canonical_critical_witness_audit.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2277/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_prime_canonical_dichotomy.py",
+        "computations/verification/verify_native_prime_critical_witnesses.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePrimeCanonicalDichotomyFinite.lean",
+        "formalization/Bgs/NativePrimeCriticalPhysicalWitnessesFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2278",
+      "title": "Sharp all odd prime-tower uncensored canonical harmonic transport in growing weak coupling and fixed mesoscopic gauge refinement",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For each fixed odd prime tower N=p^n, true arithmetic multiplicity staircase and common multiscale harmonic spectral matching, sharp e log(2/e) endpoint for literal 41 staircase (attained by one moved label), all uncensored canonical transport under varying |tau_N|N^{3/2} sqrt(log N)→0 with explicit bare limit and uniform bound at O(1). Improves the prior 41 log corridor to square-root log and extends the complete result to all fixed odd towers. It is not a fixed nonzero kick infinite result. One genuine fixed mesoscopic conjugating gauge, common across all powers and overlap couplings, removes the first harmonic loss: every fixed odd tower has its complete uncensored bare canonical limit for |tau_N| N^{3/2}(log N)^{1/4}→0 and boundedness at O(1); varying bounded-index primes require only |tau_N|N^{3/2}sqrt(log log(3N))→0, with exact finite-index bare band limit. This explicitly strengthens log^-1/2, but remains varying coupling.",
+      "evidence": [
+        "evidence/research/dirac_2274_2278_20261229/MANIFEST.json",
+        "evidence/research/dirac_2274_2278_20261229/finite_replay.json",
+        "evidence/research/dirac_2274_2278_20261229/README.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2278/independent_prime_tower_harmonic_transport_audit.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2278/independent_mesoscopic_gauge_uncensored_tower_audit.md",
+        "evidence/research/dirac_2274_2278_20261229/audits/2278/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_prime_tower_canonical_harmonic.py",
+        "computations/verification/verify_native_mesoscopic_gauge_window.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePrimeTowerCanonicalHarmonicFinite.lean",
+        "formalization/Bgs/NativeMesoscopicGaugeHarmonicFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",

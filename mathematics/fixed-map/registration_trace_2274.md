@@ -1,0 +1,11 @@
+# BGS-TRACE-2274: Regulator-free literal parity curvature determines pair correlations and finite spectrum, with sharp variation obstruction
+
+For actual simple projectively multiplicatively independent native spectrum, distinct ordered gaps give exactly one signed curvature atom ±4/N and total variation equals four times the actual complete ordered pair measure, with exact finite spectral reconstruction from a short bounded parity curve prefix. Arbitrary comparator collisions cannot fake this complete finite data, by shortest-length additive monoid and cyclic adjacency. Separately nonnative comparisons with exact native complex logarithmic prefix, determinant, weak common-origin shadowing and all qualitative nonvanishings still have divergent curvature variation and canonical V; weak or uniform parity convergence alone cannot imply pair limits. No actual limiting parity, pair or V value is inferred.
+
+## Proof and dependencies
+
+For actual simple projectively multiplicatively independent native spectrum, distinct ordered gaps give exactly one signed curvature atom ±4/N and total variation equals four times the actual complete ordered pair measure, with exact finite spectral reconstruction from a short bounded parity curve prefix. Arbitrary comparator collisions cannot fake this complete finite data, by shortest-length additive monoid and cyclic adjacency. Separately nonnative comparisons with exact native complex logarithmic prefix, determinant, weak common-origin shadowing and all qualitative nonvanishings still have divergent curvature variation and canonical V; weak or uniform parity convergence alone cannot imply pair limits. No actual limiting parity, pair or V value is inferred. The linked complete sources and independent reviews establish the stated scope. Finite Lean kernels and numerical controls are not a formalization of the full analytic chain.
+
+- [native_regulator_free_parity_curvature_inverse_and_variation_obstruction.md](native_regulator_free_parity_curvature_inverse_and_variation_obstruction.md) (SHA256 cf2547310e1de6bdc1ab0e6edfaefd1a536abab92ec4e87a251d095c3ac374d0)
+
+Independent audits and finite controls are linked in the registry. The fixed-strength BGS conjecture remains open.
