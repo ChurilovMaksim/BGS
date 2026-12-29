@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2258 registered claims; latest TRACE: BGS-TRACE-2321.**
-Proved at stated scope: 2187; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2265 registered claims; latest TRACE: BGS-TRACE-2328.**
+Proved at stated scope: 2194; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,13 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2328](mathematics/fixed-map/registration_trace_2328.md) | Exact graded transfer trace for simplified explicit corrected weights | proved |
+| [BGS-TRACE-2327](mathematics/fixed-map/registration_trace_2327.md) | Actual unchanged explicit TRACE765 full-language synchronized distinct-geometric pair deletion | proved |
+| [BGS-TRACE-2326](mathematics/fixed-map/registration_trace_2326.md) | Actual full-language synchronized corrected-branch paired orbit transfer at canonical scale | proved |
+| [BGS-TRACE-2325](mathematics/fixed-map/registration_trace_2325.md) | Actual full-language synchronized physical quantum collision nuclear cap without entropy restriction | proved |
+| [BGS-TRACE-2324](mathematics/fixed-map/registration_trace_2324.md) | Actual distinct-geometric paired shared-marker signed deletion at arbitrary comparable clocks | proved |
+| [BGS-TRACE-2323](mathematics/fixed-map/registration_trace_2323.md) | Actual global high-entropy repeated marker itinerary signed deletion | proved |
+| [BGS-TRACE-2322](mathematics/fixed-map/registration_trace_2322.md) | Actual moving itinerary strict half-expansion rate by weighted noncommuting defect convolution | proved |
 | [BGS-TRACE-2321](mathematics/fixed-map/registration_trace_2321.md) | Actual full Abel/log energy and entire Schur partition TV transfer under smooth run deletion | proved |
 | [BGS-TRACE-2320](mathematics/fixed-map/registration_trace_2320.md) | Exact multicolor smooth run automaton Fredholm factorization and whole Planck-disk determinant deletion | proved |
 | [BGS-TRACE-2319](mathematics/fixed-map/registration_trace_2319.md) | Global cyclic categorical low-entropy itinerary union suppression with overlap control | proved |
@@ -137,13 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2315](mathematics/fixed-map/registration_trace_2315.md) | Arbitrary signed suppression of fixed smooth chronological runs with unchanged actual TRACE765 graph weights | proved |
 | [BGS-TRACE-2314](mathematics/fixed-map/registration_trace_2314.md) | Actual corrected multiplicative chronological marked transfer and signed Heisenberg graph suppression | proved |
 | [BGS-TRACE-2313](mathematics/fixed-map/registration_trace_2313.md) | Actual pressure-controlled averaged two-variable complex angular extension of the physical determinant ratio | proved |
-| [BGS-TRACE-2312](mathematics/fixed-map/registration_trace_2312.md) | Exact rational-character Casimir shells and signed cumulative rectangular criterion | proved |
-| [BGS-TRACE-2311](mathematics/fixed-map/registration_trace_2311.md) | Exact actual order-one signed phase-bin Gram of doubled-log native physical insertions | proved |
-| [BGS-TRACE-2310](mathematics/fixed-map/registration_trace_2310.md) | Actual long chronological quantum aperture nuclear decay and open-operator escape | proved |
-| [BGS-TRACE-2309](mathematics/fixed-map/registration_trace_2309.md) | Exact native Schur Cauchy Blaschke determinantal partition process and Bernoulli pressure-prefix block | proved |
-| [BGS-TRACE-2308](mathematics/fixed-map/registration_trace_2308.md) | Exact balanced rational-character representation of the global lower secular channel and sharp Haar L2 scales | proved |
-| [BGS-TRACE-2307](mathematics/fixed-map/registration_trace_2307.md) | Bounded true critical chronological quantum aperture trace norm via analytic mixed-endpoint transport | proved |
-| [BGS-TRACE-2306](mathematics/fixed-map/registration_trace_2306.md) | Native reciprocal Schur radial energy and negligible logarithmic terminal collar | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

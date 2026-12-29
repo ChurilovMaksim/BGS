@@ -1,5 +1,7 @@
 # BGS research brief
 
+29 December resumed: Actual moving itinerary strict half-expansion rate by weighted noncommuting defect convolution; Actual global high-entropy repeated marker itinerary signed deletion; Actual distinct-geometric paired shared-marker signed deletion at arbitrary comparable clocks; Actual full-language synchronized physical quantum collision nuclear cap without entropy restriction; Actual full-language synchronized corrected-branch paired orbit transfer at canonical scale. The actual full fixed-pin BGS law remains open.
+
 29 December resumed: Uniform actual moving-aperture chronological nuclear decay along arbitrary local itinerary words; Actual signed anchored low-entropy arbitrary smooth itinerary language deletion; Global cyclic categorical low-entropy itinerary union suppression with overlap control; Exact multicolor smooth run automaton Fredholm factorization and whole Planck-disk determinant deletion; Actual full Abel/log energy and entire Schur partition TV transfer under smooth run deletion. The actual full fixed-pin BGS law remains open.
 
 29 December resumed: Actual corrected multiplicative chronological marked transfer and signed Heisenberg graph suppression; Arbitrary signed suppression of fixed smooth chronological runs with unchanged actual TRACE765 graph weights. The actual full fixed-pin BGS law remains open.

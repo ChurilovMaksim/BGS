@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3076 maintained proof notes; 10 topic views; 2258 core claim IDs.**
+**3091 maintained proof notes; 10 topic views; 2265 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2187 |
+| proved | 2194 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2874 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2889 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -872,6 +872,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact common-source to single-orbit relinking and localized critical signed compensation](../mathematics/fixed-map/native_exact_common_source_single_orbit_localized_compensation.md) | `BGS-TRACE-1502` (proved) |
 | [Exact corrected short-clock determinant-cancelled supertrace](../mathematics/fixed-map/native_exact_corrected_short_clock_supertrace.md) | `BGS-TRACE-1540` (proved) |
 | [Exact unitary deck fibres, two peripheral modes, and actual classical observation obstruction](../mathematics/fixed-map/native_exact_deck_fibres_peripheral_two_and_classical_observation_entropy.md) | `BGS-TRACE-1335` (proved) |
+| [Exact graded trace of the original explicit corrected orbit weights, with uniformly contracting nontrivial sectors](../mathematics/fixed-map/native_exact_graded_trace_simplified_corrected_weights.md) | Consult proof and full ledger |
 | [Actual one-body arbitrary-hole logarithmic observability and exact hard locally maximal invariant-set deletion from the literal W6 trace](../mathematics/fixed-map/native_exact_hard_locally_maximal_horseshoe_w6_signed_deletion.md) | Consult proof and full ledger |
 | [The exact homoclinic activation energy for absolute W6 synchronization](../mathematics/fixed-map/native_exact_homoclinic_activation_threshold_for_absolute_w6_synchronization.md) | Consult proof and full ledger |
 | [Exact homoclinic translation quasi-invariance and coherent graph caps](../mathematics/fixed-map/native_exact_homoclinic_translation_quasi_invariance_and_coherent_graph_cap.md) | `BGS-TRACE-1429` (proved) |
@@ -972,12 +973,16 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A power saving in the complete compatible scalar fourth and higher moments of the literal kicked cat](../mathematics/fixed-map/native_full_compatible_scalar_moment_power_saving.md) | Consult proof and full ledger |
 | [Full critical coherent hard pairing union has monitored trace two](../mathematics/fixed-map/native_full_critical_coherent_pairing_union_trace_two.md) | `BGS-TRACE-1277` (proved) |
 | [Full near-diagonal tensor monitor contracts at logarithmic times: exact torus hyperbolic dispersion and entropy counting](../mathematics/fixed-map/native_full_diagonal_monitored_pressure_contraction.md) | `BGS-TRACE-1266` (proved) |
+| [Full-alphabet repeated-marker itinerary deletion for the unchanged native corrected trace](../mathematics/fixed-map/native_full_entropy_repeated_marker_itinerary_signed_deletion.md) | Consult proof and full ledger |
 | [Full unweighted counting tomography from charged-primitive cardinality, with a negative native gap shell](../mathematics/fixed-map/native_full_euler_counting_cardinality_tomography_and_negative_gap_shell.md) | Consult proof and full ledger |
 | [The two genuine unmatched-charge shores of physical spectral parity](../mathematics/fixed-map/native_full_euler_unmatched_charge_shores_unweighted_parity.md) | Consult proof and full ledger |
 | [Full-frequency diagonal Poisson susceptibility comparison and mesoscopic classical density](../mathematics/fixed-map/native_full_frequency_poisson_susceptibility_unmarked_diagonal_bridge.md) | `BGS-TRACE-1376` (proved) |
 | [Actual translated four-distinct cross-source swapping cancellation](../mathematics/fixed-map/native_full_grid_translated_cross_source_four_distinct_swap_cancellation.md) | `BGS-TRACE-1518` (proved) |
 | [All legal logarithmic-track translated two-source relinkings including exchanged endpoints](../mathematics/fixed-map/native_full_grid_two_source_logarithmic_track_relinking.md) | `BGS-TRACE-1523` (proved) |
 | [An all-order near-biased positive-real inverse for the literal hard chronology](../mathematics/fixed-map/native_full_hard_chronology_fejer_near_model.md) | `BGS-TRACE-1000` (proved) |
+| [Full synchronized language: globally controlled corrected-branch paired trace transfer](../mathematics/fixed-map/native_full_language_corrected_branch_synchronized_pair_transfer.md) | Consult proof and full ledger |
+| [Full-language synchronized physical collision: an aggregate nuclear saving beyond word entropy](../mathematics/fixed-map/native_full_language_physical_synchronized_collision_nuclear_cap.md) | Consult proof and full ledger |
+| [Full synchronized language with the unchanged TRACE-765 periodic weights: direct signed deletion by defect expansion](../mathematics/fixed-map/native_full_language_uncorrected_synchronized_pair_deletion.md) | Consult proof and full ledger |
 | [Native infinite terminal mark density and entire translated field on ordinary periodic support](../mathematics/fixed-map/native_full_macro_translated_terminal_mark_field.md) | `BGS-TRACE-1524` (proved) |
 | [The full classical memory of actual squared W6 roots: cyclic Brownian orbit law and the exact invariant projection in signed interference](../mathematics/fixed-map/native_full_memory_cyclic_brownian_projection.md) | Consult proof and full ledger |
 | [Full microscopic-total relative annulus contraction, including all center-difference scales](../mathematics/fixed-map/native_full_microscopic_annulus_all_center_contraction.md) | `BGS-TRACE-1273` (proved) |
@@ -1218,6 +1223,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact modular innovation dephasing versus native Bloch bridge survival](../mathematics/fixed-map/native_modular_dephasing_short_bridge_separation.md) | `BGS-TRACE-1580` (proved) |
 | [Actual almost-unmarked modular innovation channel attenuation and reducing-copy trace](../mathematics/fixed-map/native_modular_innovation_attenuation_and_reducing_copy_trace.md) | `BGS-TRACE-1341` (proved) |
 | [Matched modular innovation channels: exact mixing and complete cyclic-near pairing](../mathematics/fixed-map/native_modular_innovation_matched_mixing_and_cyclic_near_pairing.md) | `BGS-TRACE-1338` (proved) |
+| [Actual uniform moving smooth chronology up to the half-expansion rate by a weighted defect convolution](../mathematics/fixed-map/native_moving_itinerary_half_expansion_rate_via_weighted_defects.md) | Consult proof and full ledger |
 | [Actual moving monomial bases and a large coherent collision-quasimode subspace](../mathematics/fixed-map/native_moving_monomial_collision_quasimodes.md) | `BGS-TRACE-1851` (proved) |
 | [Coherent aspect-bin overlap and multi-reference absolute mirror constraints](../mathematics/fixed-map/native_multi_reference_aspect_overlap_mirror_constraint.md) | `BGS-TRACE-1437` (proved) |
 | [Actual two-tower per-primitive principal-charge-neutral canonical sector factorizes at leading order](../mathematics/fixed-map/native_multi_tower_charge_neutral_connected_factorization.md) | `BGS-TRACE-1234` (proved) |
@@ -1445,6 +1451,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The native seven-letter two-observation group is imprimitive at every kick strength](../mathematics/fixed-map/native_seven_letter_exact_imprimitivity.md) | `BGS-TRACE-2029` (proved) |
 | [The exact seven-letter component group and restoration by the third physical observation](../mathematics/fixed-map/native_seven_letter_third_observer_restoration.md) | `BGS-TRACE-2037` (proved) |
 | [A common fixed alphabet gives joint product Haar across distinct physical dimensions at late marked word length](../mathematics/fixed-map/native_shared_alphabet_cross_dimension_haar.md) | Consult proof and full ledger |
+| [Shared repeated marker itineraries: arbitrary-power signed deletion in the actual distinct-geometric orbit pair representation](../mathematics/fixed-map/native_shared_marker_itinerary_distinct_orbit_pair_signed_deletion.md) | Consult proof and full ledger |
 | [The exact pressure-scale threshold for uniformly small, dimension-compatible action shifts](../mathematics/fixed-map/native_sharp_critical_dimension_compatible_action_rephasing.md) | Consult proof and full ledger |
 | [Sharp microscopic crowding criterion for uniform sub-Planck phase stability](../mathematics/fixed-map/native_sharp_crowding_criterion_for_uniform_sub_planck_smooth_phase_stability.md) | `BGS-TRACE-1422` (proved) |
 | [The sharp nonlinear Heisenberg leakage frontier at positive critical defect](../mathematics/fixed-map/native_sharp_nonlinear_nyquist_frontier.md) | Consult proof and full ledger |
@@ -1536,6 +1543,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Superlinear native holonomy centrality and necessity of a supermacro one-design library](../mathematics/fixed-map/native_superlinear_holonomy_centrality_and_frame_scale.md) | `BGS-TRACE-1313` (proved) |
 | [Actual superlinear winding libraries: sharp all-phase logarithmic one-body gap and polynomial product capacity](../mathematics/fixed-map/native_superlinear_winding_mesoscopic_all_phase_sieve.md) | `BGS-TRACE-1854` (proved) |
 | [Native swapped-energy bracket separation and uniform two-step diagonal-phase trace cancellation](../mathematics/fixed-map/native_swapped_bracket_separation_uniform_two_step_phase_trace_and_inverse_radius.md) | `BGS-TRACE-1428` (proved) |
+| [Actual complete anchored synchronized word collision: soft-overlap escape through collective beam and lifted chronology](../mathematics/fixed-map/native_synchronized_physical_word_collision_escape_checkpoint.md) | Consult proof and full ledger |
 | [Physical temporal-defect translated quartet cancellation beyond exact track matching](../mathematics/fixed-map/native_temporal_defect_translated_quartet_envelope.md) | `BGS-TRACE-1528` (proved) |
 | [Flattened anisotropic vector memory recurrence at inverse-log density for fixed even trace moments](../mathematics/fixed-map/native_tensor_flattened_inverse_log_all_fixed_lag_recurrence.md) | `BGS-TRACE-1470` (proved) |
 | [Tensor higher-moment extension of every-fixed-lag signed arithmetic recurrence deletion](../mathematics/fixed-map/native_tensor_higher_moment_all_fixed_lag_signed_deletion.md) | `BGS-TRACE-1205` (proved) |
@@ -2819,6 +2827,13 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2319: Global cyclic categorical low-entropy itinerary union suppression with overlap control](../mathematics/fixed-map/registration_trace_2319.md) | `BGS-TRACE-2319` (proved) |
 | [BGS-TRACE-2320: Exact multicolor smooth run automaton Fredholm factorization and whole Planck-disk determinant deletion](../mathematics/fixed-map/registration_trace_2320.md) | `BGS-TRACE-2320` (proved) |
 | [BGS-TRACE-2321: Actual full Abel/log energy and entire Schur partition TV transfer under smooth run deletion](../mathematics/fixed-map/registration_trace_2321.md) | `BGS-TRACE-2321` (proved) |
+| [BGS-TRACE-2322: Actual moving itinerary strict half-expansion rate by weighted noncommuting defect convolution](../mathematics/fixed-map/registration_trace_2322.md) | `BGS-TRACE-2322` (proved) |
+| [BGS-TRACE-2323: Actual global high-entropy repeated marker itinerary signed deletion](../mathematics/fixed-map/registration_trace_2323.md) | `BGS-TRACE-2323` (proved) |
+| [BGS-TRACE-2324: Actual distinct-geometric paired shared-marker signed deletion at arbitrary comparable clocks](../mathematics/fixed-map/registration_trace_2324.md) | `BGS-TRACE-2324` (proved) |
+| [BGS-TRACE-2325: Actual full-language synchronized physical quantum collision nuclear cap without entropy restriction](../mathematics/fixed-map/registration_trace_2325.md) | `BGS-TRACE-2325` (proved) |
+| [BGS-TRACE-2326: Actual full-language synchronized corrected-branch paired orbit transfer at canonical scale](../mathematics/fixed-map/registration_trace_2326.md) | `BGS-TRACE-2326` (proved) |
+| [BGS-TRACE-2327: Actual unchanged explicit TRACE765 full-language synchronized distinct-geometric pair deletion](../mathematics/fixed-map/registration_trace_2327.md) | `BGS-TRACE-2327` (proved) |
+| [BGS-TRACE-2328: Exact graded transfer trace for simplified explicit corrected weights](../mathematics/fixed-map/registration_trace_2328.md) | `BGS-TRACE-2328` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |

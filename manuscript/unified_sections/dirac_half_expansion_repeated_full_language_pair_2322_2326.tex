@@ -1,0 +1,1464 @@
+% Exact reviewed post-reset proof sources.
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+\noindent\textbf{BGS-TRACE-2322.} \BgsSource{mathematics/fixed-map/native_moving_itinerary_half_expansion_rate_via_weighted_defects.md}{Proof source.}\par
+\begingroup\setlength{\emergencystretch}{2em}
+\subsection{Actual uniform moving smooth chronology up to the
+half-expansion rate by a weighted defect
+convolution}\label{dirac2322-0-actual-uniform-moving-smooth-chronology-up-to-the-half-expansion-rate-by-a-weighted-defect-convolution}
+
+Use the original actual finite native unitary, literal
+\(\tau=10^{-80}\), zero characteristic, exact plane/comb conventions,
+unchanged TRACE-765 transfer \(E_N\), and a fixed finite Gevrey
+small-box aperture alphabet as in the actual moving-itinerary deletion
+theorem. Thus for every allowed transition there is at most one deck
+recentering; it is an integer Weyl translation and acts by a scalar on
+the zero-character finite comb. No aperture has to contain a fixed
+point. Put \[
+          \gamma_0=\tfrac12\log(5.5),\qquad 0<\sigma<\gamma_0 .
+\] For each label \(a\) let \(T_a=\mathcal M_a E_N\) be the original
+actual multiplication mark and corrected transfer (with the same Fourier
+cutoff \(|d|_\infty\le N^2\) used only to realize the physical smooth
+mark), in the equivalent packet Hilbert norm of the moving-itinerary
+theorem.
+
+\textbf{Theorem.} Uniformly for every length \(s\ge0\) and all words in
+this finite alphabet, \[
+      \sup_{a_0,\ldots,a_{s-1}}\|T_{a_{s-1}}\cdots T_{a_0}\|_*
+                 \le C_\sigma N^{\sigma/(2\gamma_0)}e^{-\sigma s}.
+                                                               \tag{1}
+\] In fact the weighted sum of these suprema over \(s\ge0\) is at most
+\(C_\sigma N^{\sigma/(2\gamma_0)}\). The rate may approach \(\gamma_0\),
+the uniform half-expansion rate supplied by the actual global horizontal
+graph cone. This improves the earlier three-logarithmic block rate
+\(c_*=\log(5.5)/3-\log(1.001)\); it does not assert the boundary rate
+\(\sigma=\gamma_0\).
+
+The proof avoids the saturation of a single outer-compression
+perturbation estimate at order \(N^{-1}\): it bounds the exact
+coefficient-zero word and sums the small \textbf{full lifted one-step
+defects} in a weighted convolution. No modified marked feedback or
+independent resampling is introduced.
+
+\subsection{1. Arbitrary fixed-order finite Weyl chronology, without
+replacing Weyl marks by positive marks at each
+date}\label{dirac2322-0-arbitrary-fixed-order-finite-weyl-chronology-without-replacing-weyl-marks-by-positive-marks-at-each-date}
+
+Let \(B_a\) be the exact finite Weyl matrix of the prescribed Fourier
+cutoff of \(\chi_a\). The unchanged-run theorem gives
+\(\|B_a\|\le1+C/N\): this uses the coherent comparison at the level of a
+one-date norm bound only. We do not telescope a difference between the
+true Weyl and coherent marks in the chronological wave. Instead we apply
+the direct fixed-order Weyl expansion to the Weyl marks themselves. The
+full fixed-symbol Fourier quantization differs from \(B_a\) in norm by
+\(O(e^{-cN^{9/5}})\), because all ordinary Weyl matrices have unit norm.
+It too has norm at most \(1+C/N\). On every fixed logarithmic window
+this tail is negligible at every fixed power, so we may use the full
+compact smooth symbol in the following direct expansion, followed by its
+exact finite cutoff with no change of order estimates.
+
+For every fixed integer \(M\ge1\) and fixed \(C_0<\infty\) we claim
+uniformly over words of length \(1\le s\le C_0\log N\), \[
+ \|B_{a_{s-1}}U_N\cdots B_{a_0}U_N\|
+ \le C_{M,C_0}\left[\min\{1,\sqrt N e^{-\gamma_0 s}\}
+                             +(1+s)N^{1/2-M}\right].             \tag{2}
+\] This extends the first-order finite-beam recurrence of the audited
+moving-itinerary proof to arbitrary fixed order. We give the order
+control explicitly.
+
+Use the same fixed local lifts, unique deck transitions, exact
+normalized comb sampling and true global horizontal phase graph. After
+the first step its position expansion is at least \(5.5\), hence the
+inverse derivative bound is \((5.5)^{-1}\) and its principal
+half-density multiplier has absolute value at most
+\(q_*=e^{-\gamma_0}\). All fixed derivatives of the global graph,
+inverse position maps and successive inverse compositions have the
+already established uniform bounds; integer recentering preserves them.
+The principal transport on a graph is the scalar \(\chi_a\) on the graph
+times the exact unitary principal half-density, then inverse-position
+pullback. As in the previous actual theorem, a length-\(i\) product of
+these principal transports has \(C^b\) norm bounded by
+\(C_b(1+i)^b q_*^i\) on \(C^b\) input, absorbing the first step and a
+fixed number of differentiated factors into the constant. This follows
+by Leibniz and the uniformly bounded derivatives of each composed
+inverse map, not by multiplying a derivative-norm loss per date.
+
+The exact one-step plane kernel amplitude is genuinely smooth in real
+\(h_{\rm sc}=(2\pi N)^{-1}\) to every fixed order. More precisely, the
+admitted exact-amplitude source
+(mathematics/\allowbreak spectral\_research/\allowbreak proofs/\allowbreak research\_continuation\_2026\_10\_20/\allowbreak exact\_amplitude.md,
+Section 6) constructs the convergent Dyson series and proves uniform
+convergence of each fixed real-\(h_{\rm sc}\) derivative in a reserved
+analytic spatial strip (the polynomial-in-Dyson-index derivative loss is
+summable); Cauchy in a smaller strip supplies all fixed mixed
+spatial/\(h_{\rm sc}\) derivative bounds. This is actual \(C^\infty\)
+dependence, not convergence of the Taylor series. Taylor the exact
+kernel amplitude to order \(M-1\) with \(O(h_{\rm sc}^M)\) remainder in
+the finitely required spatial norms. Uniform one-dimensional stationary
+phase on the true evolving horizontal graph, whose Hessian
+\(\mathcal F_{qq}+g_i'\) is bounded away from zero and whose fixed
+derivatives are bounded, gives the expansion through that fixed order.
+Recenterings add only affine/constant phases and cannot affect these
+constants. At order zero it is the actual half-density transport above;
+each positive-order coefficient is a fixed finite differential operator
+on the old amplitude evaluated at the inverse position map, with
+uniformly bounded fixed derivatives of its coefficients.
+
+For the periodic ordinary Weyl aperture, use its exact Fourier action
+(multiplication by \(e^{2\pi i k(q+\pi h_{\rm sc} l)}\) followed by
+shift \(q\mapsto q+2\pi h_{\rm sc}l\)). Expand the ordinary midpoint
+factor, the smooth amplitude shift and the real WKB phase increment to
+order \(M-1\) in \(h_{\rm sc}\). For a label \((k,l)\), after extracting
+its symbol phase and using real Taylor remainders for the exponential,
+the remainder on the fixed output compact interval is at most
+\(C_M h_{\rm sc}^M\) times a fixed polynomial in \(1+|k|+|l|\) times
+finitely many amplitude and graph derivative norms. This follows by
+differentiating the shifted amplitude and the real phase quotient in
+\(h_{\rm sc}\), since the quotient is the integral of a first spatial
+derivative along the shift. All Fourier polynomial moments are finite,
+so the resulting expansion and error are uniform. Each coefficient of a
+positive order is a fixed-order differential operator using derivatives
+of the original compact symbol restricted to the graph: differentiating
+the Fourier factors yields just the corresponding symbol derivatives.
+Hence local supports are inherited at every order, not assigned to a
+Fourier-truncated noncompact leading support. The finite momentum-beam
+initialization is the same exact finite Weyl midpoint series applied to
+the beam, expanded to order \(M-1\), with compact smooth initial
+coefficients and \(O(h_{\rm sc}^M)\) finite vector error. No first-order
+anti-Wick symbol correction is needed for these direct Weyl marks.
+
+For clarity about far samples, on the bounded input support the exact
+plane phase derivative grows linearly outside a fixed enlarged output
+position interval; repeated integrations by parts at any sufficiently
+high fixed order give \(O(h_{\rm sc}^M)\) times summable inverse powers
+of the far endpoint. For the Weyl shift action outside that interval a
+nonzero shifted amplitude forces a label of length at least a constant
+times the far-endpoint distance divided by \(h_{\rm sc}\); smooth
+Fourier tails give the same summable powers at arbitrary fixed order.
+Thus the remainder is still \(O(h_{\rm sc}^M)\) after the exact
+normalized sample-periodization, as in the earlier actual plane/comb
+argument, not only in a local plane norm. The finite collection of
+bounded recentered boxes and the uniqueness of their deck overlap make
+these constants uniform. If a transition is impossible all leading and
+differential-symbol coefficients at that stage vanish; their supports
+cannot produce a missing deck copy.
+
+Writing \(a_{i,j}\) for the \(j\)th coefficient of the WKB amplitude at
+date \(i\), the actual fixed-order recurrence takes the triangular form
+\[
+ a_{i+1,j}=P_{i+1}a_{i,j}
+              +\sum_{v=1}^j L_{i+1,v}a_{i,j-v},
+                           \qquad 0\le j<M ,
+\] where \(P_i\) is the principal transport and \(L_{i,v}\) the uniform
+finite-order differential operators just described. This notation
+\(P_i\) is only for plane amplitudes. Induct on the fixed coefficient
+index \(j\), using the product estimate for any consecutive string of
+the \(P_i\). If all lower indices have each fixed derivative norm
+bounded by \(C(1+i)^B q_*^i\), their inhomogeneous transport sums are
+bounded by a fixed polynomial in \(i\) times \(q_*^i\): each summand has
+the exponential factor \(q_*^{i-t-1}q_*^t\) and a fixed polynomial in
+\(i,t\), and only finitely many lower coefficient derivative orders are
+needed for a prescribed output derivative. Induction therefore proves
+for every fixed \(b,j\) \[
+                \|a_{i,j}\|_{C^b}\le C_{b,j}(1+i)^{B_{b,j}}q_*^i .
+\] For \(j=0,b=0\) the sharper bound \(Cq_*^i\) follows directly from
+the undifferentiated product of principal scalar half-densities (no
+polynomial loss). Every needed derivative is uniformly bounded in \(i\).
+For \(s\le C_0\log N\), the positive-order terms with their powers
+\(h_{\rm sc}^j\) change the undifferentiated leading bound \(Cq_*^s\) by
+only a bounded factor. Thus every actual momentum-beam column has a
+leading-plus-corrections sampled norm at most \(C q_*^s\).
+
+The one-step sampled error is \(O(N^{-M})\) in the actual normalized
+finite vector norm. Propagate previous errors by the actual finite
+operators \(B_a,U_N\), with per-step norm at most \(1+C/N\). Their
+product on the stated window is bounded, so the final error per column
+is \(O((1+s)N^{-M})\). Summing squared norms over the full \(N\)
+orthonormal momentum beams proves the HS estimate
+\(C[\sqrt N q_*^s+(1+s)N^{1/2-M}]\); combining with the bound
+\((1+C/N)^s\le C\) on operator norm yields (2). The extra rightmost
+unitary in (2) does not change any norm.
+
+\subsection{2. Exact coefficient-zero lifted word and weighted sum of
+its
+norms}\label{dirac2322-0-exact-coefficient-zero-lifted-word-and-weighted-sum-of-its-norms}
+
+Denote by \(E_0\) the constant coefficient of the original TRACE-765
+expansion in \(\epsilon=N^{-1/2}\), keeping all finite guiding matrices
+at their actual values of \(N\). Put \(T_a^0=M_{a,0}E_0\), where
+\(M_{a,0}=B_a\otimes I\). The actual one-step lift estimate from the
+uncorrected multiplicative mark theorem gives on the adapted Hilbert
+space \[
+                       \|T_a-T_a^0\|_*\le C N^{-1/2}.          \tag{3}
+\] Indeed use its fixed-gap Taylor composition through the first order;
+the linear coefficient is bounded and the remainder is \(O(N^{-1})\).
+This uniform estimate needs no cumulative parity cancellation.
+
+Let \(P\) be the exact annular Riesz projector of \(E_0\) and \(Q=I-P\),
+not the bare projector. The coefficient-zero ordered vacuum identity of
+TRACE-766 for arbitrary finite central matrices gives for every finite
+word, exactly, \[
+ C P\, T_{a_{s-1}}^0\cdots T_{a_0}^0 P J
+                = B_{a_{s-1}}U_N\cdots B_{a_0}U_N,\qquad CPJ=I.
+\] This is an exact algebraic coefficient identity, so there is no
+growing-word approximation error to estimate. The rank-\(N\)
+identification \(C|_{\operatorname{ran}P}\) and its inverse \(PJ\) are
+uniformly bounded by the same Riesz contour perturbation as in the
+actual lift proof. The adapted norm bound \(\|Q T_a^0 Q\|_*\le .4\)
+follows from the same small perturbation of the bare transverse
+contracting sector as for the original actual \(T_a\), now at
+coefficient zero. Its off-sector blocks are uniformly bounded as well,
+since \(T_a^0\) and the two projections are bounded uniformly. There is
+no claim \(M_{a,0}\) commutes with the exact band projector.
+
+For the full coefficient-zero product use the same first/last crossing
+sector expansion as in the moving-itinerary theorem, now with no outer
+comparison error: contributions have at most two geometric tails of
+\(.4^j\) and one exact middle \(P\)-to-\(P\) compression. This grouping
+is valid for varying factors, because the first and last visit determine
+the two inner strings and the exact middle compression contains all
+intermediate choices. As \(.4/q_*<1\), convolution of either majorant
+\(1\) or \(\sqrt N q_*^s\) with these geometric tails preserves the
+respective order; the minimum may therefore be kept. The increasing
+error majorant in (2) is also preserved under the convolution. The
+all-inner block decays by \(.4^s\). Write \[
+       f_N(s)=\sup_{a_0,\ldots,a_{s-1}}
+                 \|T_{a_{s-1}}^0\cdots T_{a_0}^0\|_*,
+                          \qquad f_N(0)=1.
+\] For each fixed \(M,C_0\), by (2) and the foregoing exact identities,
+\[
+       f_N(s)\le C_{M,C_0}
+          [\min(1,\sqrt N e^{-\gamma_0 s})+(1+s)N^{1/2-M}],
+                          \quad 0\le s\le C_0\log N.          \tag{4}
+\] Here the fixed constants may depend on the chosen finite WKB order
+and window but not on the word or \(N\). The sequence \(f_N\) is
+submultiplicative by splitting arbitrary words.
+
+Fix the prescribed \(0<\sigma<\gamma_0\). Choose a fixed \(C_0\) large
+enough that \((C_0/2)(\gamma_0-\sigma)>1/2\), and a fixed \(M\) so large
+that \(M>2+\sigma C_0\). Let \(L_N=\lceil(C_0/2)\log N\rceil\)
+(eventually inside the window of (4)). It follows from (4) that \[
+                         e^{\sigma L_N} f_N(L_N)=o(1).
+\] Indeed the first term is at most a constant times
+\(N^{1/2-(C_0/2)(\gamma_0-\sigma)}\), and the second is
+\(O((1+\log N)N^{1/2-M+\sigma C_0/2})\). On the block of lengths
+\(0\le s<L_N\), split the first part of (4) at \(\log N/(2\gamma_0)\).
+Before it, the weighted majorant is \(e^{\sigma s}\); afterwards it is
+\(\sqrt N e^{-(\gamma_0-\sigma)s}\). Both summations are bounded by
+\(C_\sigma N^{\sigma/(2\gamma_0)}\) by geometric series. The weighted
+error sum is \(O((1+\log N)^2 N^{1/2-M+\sigma C_0/2})=o(1)\). Now split
+arbitrary length \(s=kL_N+b\) by submultiplicativity to obtain the full
+weighted sum \[
+ \begin{aligned}
+ F_N(\sigma)&=\sum_{s\ge0}e^{\sigma s}f_N(s)\\
+ &\le\frac{\sum_{0\le b<L_N}e^{\sigma b}f_N(b)}
+             {1-e^{\sigma L_N}f_N(L_N)}
+     \le C_\sigma N^{\sigma/(2\gamma_0)} .
+ \end{aligned}                                                    \tag{5}
+\] This is why the prefactor exponent matters: it is strictly less than
+\(1/2\) at any fixed \(\sigma<\gamma_0\).
+
+\subsection{3. Weighted defect convolution for the actual
+lift}\label{dirac2322-0-weighted-defect-convolution-for-the-actual-lift}
+
+For a fixed actual word substitute \(T_a=T_a^0+D_a\),
+\(\|D_a\|_*\le d_N=CN^{-1/2}\) by (3). Expand the exact product, without
+commuting the factors. A term with \(k\) defect dates and intervening
+coefficient-zero subword lengths \(b_0,\ldots,b_k\ge0\), with
+\(k+\sum b_i=s\), is bounded in norm by \(d_N^k\prod_i f_N(b_i)\). For
+ordered dates every such length tuple corresponds to exactly one set of
+defect locations; adjacent defects are represented by zero-length
+subwords. The supremum over words obeys the resulting scalar bound.
+Taking the nonnegative weighted sum over all \(s,k,b_i\) yields \[
+ \begin{aligned}
+ \sum_{s\ge0}e^{\sigma s}\sup_{\mathbf a\in\mathcal A^s}
+                                  \|T_{a_{s-1}}\cdots T_{a_0}\|_*
+ &\le F_N(\sigma)\sum_{k\ge0}
+                 \big(d_N e^\sigma F_N(\sigma)\big)^k\\
+ &=\frac{F_N(\sigma)}{1-d_N e^\sigma F_N(\sigma)}
+      \le C'_\sigma N^{\sigma/(2\gamma_0)} .
+ \end{aligned}
+\] The denominator is positive for all sufficiently large \(N\) because
+(5) gives \[d_N F_N=O(N^{-1/2+\sigma/(2\gamma_0)})=o(1).\] Every scalar
+summand is nonnegative, so the grouping is justified first for finite
+lengths and then by monotone summation of the upper bound. This proves
+(1). In contrast to telescoping one aggregate \(O(N^{-1})\) band error
+over a long word, the cost of each actual one-step defect is matched
+against the weighted sum of all intervening coefficient-zero lengths;
+the rare large-length norm losses are absorbed by the strict margin
+\(\sigma<\gamma_0\). This is an actual estimate on the unchanged lift.
+
+\subsection{4. Corrected trace consequences and exact graph/weight
+distinction}\label{dirac2322-0-corrected-trace-consequences-and-exact-graphweight-distinction}
+
+For a consecutive marked block and at least one unmarked date, one
+unmarked nuclear step and the bounded powers of \(E_N\) give the exact
+marked graph trace bound
+\(C_\sigma N^{1+\sigma/(2\gamma_0)}e^{-\sigma r}\). Here the graph trace
+includes the common original extra vertical/geometric factor of
+TRACE-765. Likewise all-marked words have the same order bound by using
+one marked nuclear step and (1) on the remaining contiguous word. For
+anchored weighted families with total absolute word coefficient at most
+\(Ce^{h r}\) for \(h<\sigma\), this yields arbitrary-power decay of the
+exact graph trace for \(r\ge C_A\log N\). Passing to the simplified
+explicit corrected coefficient \(\beta_{m,x}\) requires care: a crude
+per-word determinant-factor error \(O(.54^m)\) must not be multiplied by
+an entropy factor \(e^{hr}\) if \(h\) exceeds \(-\log .54\) and
+\(r\asymp m\). It remains valid for any logarithmic anchored block
+\(r=O(\log N)\), and for all \(r\le m\) if the scalar marked-family
+function is bounded pointwise by a fixed polynomial (for example
+unweighted subsets of a partition-of-unity alphabet). In the latter case
+the entire sum of graph terms is simplified together. Fourier cutoff
+removal under a word coefficient budget \(e^{hr}\) is still
+superexponentially accurate, by the original Gevrey argument.
+
+For the simultaneous all-cyclic categorical union theorems, the original
+proof already sums the exact whole probability polynomial \emph{before}
+removing the common determinant factor. The polynomial is bounded by one
+on the actual orbit and superexponentially close after truncation by the
+product \(\ell^1\) estimate; hence the per-word entropy issue does not
+arise. Replace the former operator rate and prefactor by (1) in those
+proofs: each cluster contributes at most
+\(C_\sigma\sqrt N e^{-\sigma\ell}\) (since \(\sigma/(2\gamma_0)<1/2\)),
+so the former bound \(CN\) per cluster remains sufficient. All
+combinatorial and trimming arguments are unchanged. Consequently the
+arbitrary-language all-cyclic threshold improves to \(h<\gamma_0/2\) and
+the fixed factorial/subshift threshold improves to
+\(h_{\mathcal F}<\gamma_0\), by taking a fixed \(\sigma<\gamma_0\)
+strictly above the required entropy cost. This is a true enlargement of
+the actual deletable class with the unchanged corrected weights; no
+equality with a sharp indicator or implicit W6 scalar is used.
+
+There is still no full-entropy cancellation theorem. The actual entire
+symbolic language has growth above the half-expansion rate, and the sum
+over every word in a partition is exactly the original unmarked data.
+The present weighted defect bound, however, removes the earlier
+artificial three-logarithmic approximation-rate barrier and reaches
+every strict rate below the actual uniform half-expansion scale. It does
+not evaluate the remaining signed pair complement or prove BGS.
+
+\endgroup
+
+\noindent\textbf{BGS-TRACE-2323.} \BgsSource{mathematics/fixed-map/native_full_entropy_repeated_marker_itinerary_signed_deletion.md}{Proof source.}\par
+\subsection{Full-alphabet repeated-marker itinerary deletion for the unchanged native corrected trace}
+
+Use the explicit TRACE-765 corrected native weight \(\beta_{m,x}(N)\), the actual moving-aperture nuclear theorem and the time-dependent uncorrected multiplicative parity/outer-complement transfer. Fix a finite alphabet \(\mathcal A\), with one distinguished marker symbol \(M\). Choose a fixed family of Gevrey local physical apertures \(\chi_a\), \(a\in\mathcal A\), of sufficiently small support diameter, with \(0\le\chi_a\le1\), \(\sum_a\chi_a\le1\), and Fourier decay \(Ce^{-c|d|^{9/10}}\) uniformly. They may, for example, be placed in pairwise disjoint small boxes with a plateau one in each inner box. Adjoin a null alphabet symbol \(0\) of probability \(1-\sum_a\chi_a\); it will not be used in patterns. This is a fixed collection independent of \(N\) and of the orbit.
+
+For an integer word length \(r\), choose any set \(\mathcal P_r\) of distinct words of length \(r\) over \(\mathcal A\), every word starting with \(M\) and having no \(M\) among its other \(r-1\) positions. No smaller entropy assumption is imposed: one may take \textbf{all} such words. For the rooted orbit \(F^m x=x\), independently label the cyclic dates by categorical probabilities \(\chi_a(F^j x)\) and the null probability. For each \(p\in\mathcal P_r\), let \(L_p\) count its exact occurrences as a cyclic consecutive word. Define the finite polynomial
+\[
+        R_{m,r,k}(x)=\mathbb P(\exists p\in\mathcal P_r:L_p\ge k).  \tag{1}
+\]
+This is merely a smooth function of deterministic orbit coordinates, not an ensemble averaging of the physical map. Its values lie in \([0,1]\), with exact cyclic invariance. If an orbit has \(k\) occurrences of a common pattern with each of the indicated dates inside that symbol's plateau-one inner box, then \(R_{m,r,k}=1\).
+
+\textbf{Theorem.} Let \(h_0\) be any constant satisfying \(|\mathcal P_r|\le C e^{h_0r}\) for all considered \(r\) (for the full marker language take \(h_0=\log(|\mathcal A|-1)\)). There is a fixed \(\sigma>0\), e.g. any slightly smaller value than \(.32\log5.5\) under the moving-nuclear transfer, such that for every fixed integer \(k\) satisfying \(k\sigma>h_0\), and every \(A_*>0\), one can fix \(C_{A_*}\) so that uniformly at integer \(5N/4\le m\le7N/4\), \(C_{A_*}\log N\le r\le m\),
+\[
+                 \sum_{F^m x=x}\beta_{m,x}(N)R_{m,r,k}(x)
+                                         =O(N^{-A_*}).    \tag{2}
+\]
+Thus for \textbf{any fixed alphabet size} one may choose a fixed multiplicity \(k\) and delete, simultaneously, every repeated marker pattern of the entire exponential-size family, with arbitrary inverse polynomial error in the original explicit corrected trace. The new trace weights \(1-R_{m,r,k}\) exactly exclude all periodic orbits containing any such repeated plateau-one itinerary. This is not a low-entropy bound on the pattern family; the price is the required number of repeated separated tracks. The sharp indicator of an isolated repeated pattern family is not separately evaluated.
+
+\subsubsection{1. Uniform actual transfer cost for every marked block}
+
+For each symbol use the same uncorrected base-identity multiplication by the cutoff \(\chi_{a,N}\), \(|d|_\infty\le N^2\), and the unchanged original lifted transfer \(E_N\): put \(T_a=\operatorname{Mul}(\chi_{a,N})E_N\). In the adapted norm of the direct uncorrected theorem each one-step polynomial has norm \(\le1+\gamma\), \(\gamma=.001\), and every actual complement factor \(QT_aQ\) has norm \(\le.4\), uniformly for the finite alphabet. The degree-one parity argument is unchanged for a time-dependent product: each zeroth coefficient is parity preserving, each first coefficient parity reversing, and the same two annular projectors and vacuum kill the first coefficient. The degree-zero ordered central word identity of TRACE-766 is arbitrary in its central insertions, so Cauchy and actual one-step telescoping give the uniform outer comparison error \(C(1+s)N^{-1}(1+\gamma)^s\). The actual moving-aperture nuclear theorem and ordinary coherent/Weyl comparison then bound the outer compression of every length-\(s\) word, for \(0\le s\le C_0\log N\), by
+\[
+ C[\min\{1,\sqrt N\,5.5^{-s/2}\}+(1+s)N^{-1}(1+\gamma)^s].
+\]
+The exact first/last crossing formulas of the direct theorem extend to ordered words by placing the corresponding \(T_a\) factors at their original dates; each complementary subinterval is bounded by \(.4\) to its length, and each outer subinterval by the displayed uniform bound. Since \(.4\sqrt{5.5}<1\), the same geometric convolution bounds the full lifted word by this expression. In particular with \(t=\lceil2.9\log_{5.5}N\rceil\) every such word of length \(t\) has norm \(O(N^{-.95})\), and all shorter residual word norms are bounded uniformly. Grouping a longer word into consecutive length-\(t\) blocks gives, uniformly over all word letters,
+\[
+ \|T_{a_s}\cdots T_{a_1}\|_*
+             \le C(CN^{-.95})^{\lfloor s/t\rfloor}.
+\]
+For every fixed \(\sigma<(.95/2.9)\log5.5\), increasing a fixed duration constant absorbs the one lost incomplete-block exponent and the fixed block constants: uniformly when \(s\ge C_\sigma\log N\),
+\[
+                   \|T_{a_s}\cdots T_{a_1}\|_*\le C e^{-\sigma s}.  \tag{3}
+\]
+For clarity one may reserve a strict margin from the exponent \((.95/2.9)\log5.5\) and then absorb the prefactor \(N^{.95+o(1)}\) with \(s\ge C_\sigma\log N\). All \(T_a\) are nuclear with norm \(O(N)\) by the original unmarked nuclear step and uniform Gevrey multiplication, and original unmarked powers through \(2N\) are uniformly bounded. Taking one end factor in trace norm and the remaining length \(s-1\) by (3), a sufficiently long marked block also satisfies
+\[
+                   \|T_{a_s}\cdots T_{a_1}\|_1\le CN e^{-\sigma s}.  \tag{4}
+\]
+This holds for all patterns, including impossible local trajectories; no estimate on pattern entropy is used in this single-word lemma.
+
+\subsubsection{2. Marker code compatibility and exact multiplicity polynomial}
+
+Two distinct occurrences of any allowed words at cyclic forward distance from 1 to \(r-1\) are incompatible: the later starting \(M\) would be inside the earlier word's nonmarker portion. At the same start, two distinct word types also are incompatible because the categorical label sequence has a unique word. Consequently every consistent simultaneous occurrence set over all word types consists of pairwise disjoint marked date intervals of length \(r\), including intervals which merely touch (gap exactly \(r\)). Their compatible intersection probability is the product of the specified categorical probabilities, one factor per marked date. There are no independent-window approximations and no restrictions on the intervening unmarked dates.
+
+For any integer count \(L\ge0\), the exact tail identity is
+\[
+  1_{\{L\ge k\}}=\sum_{j=k}^{L}(-1)^{j-k}\binom{j-1}{k-1}\binom Lj .  \tag{5}
+\]
+If \(L<k\) both sides are zero; otherwise use
+\(\binom{j-1}{k-1}\binom Lj=(k/j)\binom Lk\binom{L-k}{j-k}\), expand the binomial in \(k\binom Lk\int_0^1 t^{k-1}(1-t)^{L-k}dt=1\). For a specific word \(p\), the factor \(\binom{L_p}j\) equals the sum over \(j\)-element occurrence-start sets of their joint indicator. Finally the exact union identity over word types is \(1-\prod_{p\in\mathcal P_r}(1-1_{\{L_p\ge k\}})\). Expand this using (5), and then take categorical expectation. All inconsistent intersections are identically zero; for any nonzero term the whole marked date set is disjoint and contains at least \(k\) occurrences of each selected pattern type. This is an exact finite multilinear identity in the one-date categorical variables (with the null probability included). Incompatible distinct symbol requirements at a date are zero algebraically. Although its initial construction uses probability vectors, the identity extends to cutoff values by polynomial continuation in the nonnull coordinates with null probability defined by the complementary sum.
+
+\subsubsection{3. Absolute sum of the signed trace words for all pattern types}
+
+Let \(I\subset\mathcal P_r\) be a nonempty selected set of pattern types in the expansion, and let \(j_p\ge k\) be fixed occurrence counts in a term. The number of ways to select the occurrence-start sets is bounded above by \(\prod_{p\in I} m^{j_p}/j_p!\), ignoring incompatibilities (which can only decrease this count). For a compatible selection of total length-block count \(J=\sum_{p\in I}j_p\), the corresponding corrected transfer word has \(J\) length-\(r\) marked blocks and at most \(J\) unmarked powers between them. Use (3) on all marked blocks but one, (4) on that block, and boundedness of each unmarked power. Its \textbf{signed full trace modulus} is bounded by
+\[
+                         CN(C'e^{-\sigma r})^J.           \tag{6}
+\]
+This also covers the case when the marked blocks tile the whole cyclic word and no unmarked date remains, because we used a marked block in trace norm. All constants are uniform even as \(J\) grows.
+
+Put \(z=mC'e^{-\sigma r}\). From (5), the combined absolute summation weight of a selected pattern is bounded by
+\[
+    f_k(z)=\sum_{j\ge k}\binom{j-1}{k-1}\frac{z^j}{j!}
+                  \le \frac{z^k}{(k-1)!}\,e^z.             \tag{7}
+\]
+Indeed \(\binom{j-1}{k-1}/j!=1/[j(k-1)!(j-k)!]\le 1/[(k-1)!(j-k)!]\). Therefore the absolute sum of all nonempty-type terms, already evaluated as full signed traces, is bounded by
+\[
+            CN\bigl((1+f_k(z))^{|\mathcal P_r|}-1\bigr)
+             \le CN\left(e^{|\mathcal P_r|f_k(z)}-1\right).  \tag{8}
+\]
+For \(r\ge C_{A_*}\log N\), \(z=o(1)\) and
+\[
+   |\mathcal P_r|f_k(z)\le C_k N^k e^{-(k\sigma-h_0)r}
+\]
+is smaller than any prescribed inverse polynomial after increasing the fixed duration multiple, precisely because \(k\sigma>h_0\). This proves arbitrary-smallness of the entire polynomial transfer trace. No summation over exponentially many pointwise orbit remainders is made, and no fixed number of types or occurrence starts is assumed.
+
+\subsubsection{4. Exact graph amplitude, cutoff removal, and hard inner exclusion}
+
+For each finite marked transfer word the actual flat trace is the unchanged exact graph amplitude of TRACE-765 times the indicated product of cutoff base values. Sum these exact identities over the finite combinatorial polynomial first; the resulting trace is exactly
+\[
+ \sum_{F^m x=x}G_{m,x}(N)
+            R(\{\chi_{a,N}(F^j x)\}_{a,j}),
+\]
+where \(G_{m,x}(N)\) is the original common exact vertical/geometric graph weight. There is no mark feedback, base translation or modified periodic orbit multiplicity. Cyclic reindexing merely permutes the rooted fixed point set.
+
+To remove cutoff and graph denominator without paying for the exponentially many patterns, use the direct categorical product-measure formulation of the polynomial: sum over precisely the categorical cyclic words in the event of (1). For \(\delta_N=\max_a\|\chi_{a,N}-\chi_a\|_\infty\le Ce^{-cN^{9/5}}\), the one-date formal categorical vector differs from the true probability vector by \(\ell^1\) norm at most \(2|\mathcal A|\delta_N\), including the null probability. Hence its absolute norm is at most \(1+2|\mathcal A|\delta_N\). Tensor-product telescoping, with no dependence on the event structure, bounds the event-polynomial difference uniformly by
+\[
+                 2m|\mathcal A|\delta_N
+                      (1+2|\mathcal A|\delta_N)^{m-1},      \tag{9}
+\]
+and its cutoff absolute value by \((1+2|\mathcal A|\delta_N)^m\le2\). The original common graph denominator error costs \(O(.54^m)\) after absolute summation, and the remaining Fourier cutoff error is superexponentially small even after multiplying the exponential fixed-point weight sum \(C(\lambda_b/\sqrt5)^m\). Combining (8),(9) proves (2) exactly for the fixed apertures and the original explicit TRACE-765 corrected periodic weight, not for a separate modified feedback.
+
+The polynomial event is invariant under cyclic date rotation, so the trace retains the exact unmarked primitive-root multiplier. If a geometric orbit contains \(k\) occurrences of one marker-coded itinerary within the specified inner plateaux, all these label requirements occur with probability one, so \(1-R=0\) exactly on that orbit and every root. Consequently this is a full trace reduction excluding all such high-multiplicity encounters throughout the full marker language. With a fixed finite alphabet of arbitrary size, choosing \(k>h_0/\sigma\) always works. If an independently verified entropy bound \(h_0\) for a smaller symbolic family is below \(4\sigma\), fourfold repeats already suffice. No claim is made that marker-code occurrences cover every possible sharp repeated trajectory, that the transition smoothing can be dropped, or that pair/triple encounters and general signed primitive interference have been resolved. In particular the canonical \(8/3\) and full fixed-pinned BGS remain open.
+
+\noindent\textbf{BGS-TRACE-2324.} \BgsSource{mathematics/fixed-map/native_shared_marker_itinerary_distinct_orbit_pair_signed_deletion.md}{Proof source.}\par
+\subsection{Shared repeated marker itineraries: arbitrary-power signed deletion in the actual distinct-geometric orbit pair representation}
+
+Inherit the explicit TRACE-765 corrected native weight \(\beta_{m,x}(N)\), the actual moving aperture and uncorrected multiplicative word transfer, and the finite Gevrey categorical alphabet with distinguished marker \(M\) of the full-entropy repeated-marker theorem. For each length \(r\), the allowed pattern family \(\mathcal P_r\) consists of distinct words starting with \(M\), with no other \(M\) in the word; \(|\mathcal P_r|\le C e^{h_0 r}\). The alphabet may be the full marker language, with \(h_0=\log(|\mathcal A|-1)\). Require that the distinguished marker aperture is identically one on a nonempty fixed open plateau \(W\). Fix positive integers \(k_1,k_2\). For a rooted pair \(F^m x=x,F^n y=y\), form independent categorical label sequences on their respective cyclic dates, conditional on their physical coordinates, with the fixed smooth probabilities. Let \(L_p^{(1)},L_p^{(2)}\) be the occurrence counts of each allowed pattern. Define the smooth event polynomial
+\[
+ R_{m,n,r;k_1,k_2}(x,y)=\mathbb P(\exists p\in\mathcal P_r:\ L_p^{(1)}\ge k_1,\ L_p^{(2)}\ge k_2).
+                                                                  \tag{1}
+\]
+The conditional labels are merely the definition of a deterministic polynomial of the two periodic coordinate sequences, not a random quantum map or eigenvalue ensemble. The labels of the two sequences remain independent even if the underlying geometric orbits happen to coincide. This polynomial is nonnegative, at most one, invariant under separate cyclic root rotations, and equals one when a common pattern has the indicated occurrence multiplicities in the plateau-one inner boxes of both orbits.
+
+\textbf{Theorem.} Choose the fixed moving-word suppression rate \(\sigma>0\) of the repeated-marker theorem, with \(\sigma<.32\log5.5<-\log(.54)\), and suppose \((k_1+k_2)\sigma>h_0\). For every fixed \(A_*>0\), after taking a sufficiently large fixed duration constant \(C_{A_*}\), uniformly at integer \(5N/4\le m,n\le7N/4\), \(C_{A_*}\log N\le r\le\min(m,n)\),
+\[
+ \sum_{\substack{F^m x=x,\ F^n y=y\\\mathcal O(x)\ne\mathcal O(y)}}
+       \beta_{m,x}(N)\overline{\beta_{n,y}(N)}
+                       R_{m,n,r;k_1,k_2}(x,y)=O(N^{-A_*}).   \tag{2}
+\]
+Here \(\mathcal O(x)\) denotes its geometric periodic orbit (least-period orbit set); the sum includes the original rooted repeat weights when they occur, but excludes all pairs belonging to the same geometric orbit. The same bound holds before this exclusion. The alphabet and plateau sizes are fixed, independent of \(N\); no low entropy restriction on the full marker pattern language is needed if the total occurrence multiplicity is chosen large enough. This is a true signed pair suppression for the actual unmarked TRACE-765 explicit corrected representation, not a replacement by shifted orbit graphs. It does not evaluate arbitrary pairs or the full canonical signed complement.
+
+An optional variant uses the union of events with at least \(k\ge2\) total occurrences of a common pattern and at least one on each orbit, with the condition \(k\sigma>h_0\). Since this is the union of the fixed \(k-1\) splits \((k_1,k_2)=(a,k-a)\), expand within each pattern and bound its fixed number of nonempty split intersections as in §2 below. This gives the same conclusion for that variant, without multiplying the entire union by a pointwise monotonicity bound on signed traces.
+
+\subsubsection{1. One-side simplified signed word estimate before forming tensor sums}
+
+Let cutoff each nonnull aperture at \(|d|_\infty\le N^2\), as in the direct uncorrected theorem. For either clock consider any compatible word selection with \(J\ge1\) disjoint marked blocks of length \(r\), with prescribed nonnull categorical letters. The moving-word transfer estimate gives an actual trace bound \(CN(C'e^{-\sigma r})^J\), choosing one marked block in nuclear norm and every other block in operator norm; between them the original unmarked powers through \(2N\) are uniformly bounded. This bound holds even if the marked intervals tile the full cycle. The exact graph trace has the common original amplitude \(G_{m,x}(N)\) and the product of those cutoff base values.
+
+We need the bound directly for the \textbf{simplified stationary weight} \(\beta_{m,x}\) before pairing, rather than dropping a one-side determinant after multiplying by an exponential unsigned pair sum. For each one-side word, the absolute summed graph-factor error of TRACE-765 is \(O(.54^m)\), multiplied by at most \((1+Ce^{-cN^{9/5}})^m\le2\). Since \(Jr\le m\) and \(\sigma<-\log(.54)\), this error is itself bounded by \(C e^{-\sigma Jr}\). Therefore its one-side simplified signed word sum satisfies the very same bound
+\[
+              \left|\sum_{F^m x=x}\beta_{m,x}(N)
+                             \prod_{j\ {\rm marked}}\chi_{a_j,N}(F^j x)\right|
+                       \le CN(C'e^{-\sigma r})^J.           \tag{3}
+\]
+The same holds for clock \(n\), and by conjugation for its conjugate signed sum. No exponentially many pointwise phase errors have been discarded. This absorption of the graph-factor error in the actual word bound is important when forming a pair sum; it is not justified merely by the smallness of an individual one-root error. If a side has no marked dates its simplified unmarked modulus is \(O(N)\) by the original band comparison; for the stated thresholds every selected type has at least one occurrence on both sides.
+
+\subsubsection{2. Tensor multiplicity combinatorics}
+
+For each selected pattern type apply the exact tail identity of the repeated-marker theorem in both cyclic sequences: the coefficients for a side with \(j\ge k_i\) occurrences have magnitude \(\binom{j-1}{k_i-1}\). Products of occurrence indicators within either sequence vanish identically if they overlap or specify two different patterns at the same start, by the distinguished initial marker and its absence at every other position. This handles cyclic wrap and gap exactly \(r\) in each circle separately. Distinct sequences are independent in the polynomial construction, so each surviving intersection is exactly the product of its specified non-null marked date probabilities on each side. The two rooted orbit sums \textbf{factor exactly} for each such term before the distinct-geometric restriction. Apply (3) and its conjugate. For a selected pattern the absolute sum of coefficients times trace attenuation and possible start sets, in the two sequences, is bounded by
+\[
+ f_{k_1}(z_1)f_{k_2}(z_2),\qquad
+ z_1=mC'e^{-\sigma r},\ z_2=nC'e^{-\sigma r},\qquad
+ f_k(z)=\sum_{j\ge k}\binom{j-1}{k-1}\frac{z^j}{j!}
+                            \le \frac{z^k}{(k-1)!}e^z.     \tag{4}
+\]
+Here the factor \(m^j/j!\) or \(n^j/j!\) is the upper count of start sets; inconsistent choices are simply omitted. Expand the union over all pattern types exactly, as in the single-orbit theorem. The total absolute sum of the \textbf{already signed factorized pair traces} is bounded by
+\[
+   CN^2\left(\exp\{ |\mathcal P_r|f_{k_1}(z_1)f_{k_2}(z_2)\}-1\right).
+                                                                  \tag{5}
+\]
+The exponent is \(O(N^{k_1+k_2}e^{-((k_1+k_2)\sigma-h_0)r})\), made smaller than any prescribed inverse power by the fixed longer logarithmic duration. This proves arbitrary-smallness for the unrestricted rooted pair sum using the cutoff probabilities.
+
+For the optional total-count variant, a nonempty intersection of a subset of the \(k-1\) splits \(a\) for a fixed pattern is exactly the thresholds \(L_p^{(1)}\ge\max a\), \(L_p^{(2)}\ge k-\min a\). Their sum is at least \(k\), both positive; summing these finitely many split contributions in (4) costs only a constant depending on \(k\) times \((z_1+z_2)^k e^{z_1+z_2}\) once \(z_1,z_2\le1\). Then (5) with this per-type bound gives the same conclusion when \(k\sigma>h_0\). This is an exact signed polynomial expansion, not a monotone comparison of complex orbit sums.
+
+Finally the cutoff removal is applied to the entire event polynomial (1), using its categorical product-measure formulation over \(m+n\) dates. Its sup error from cutoff is at most \(C(m+n)e^{-cN^{9/5}}(1+Ce^{-cN^{9/5}})^{m+n}\), by the same tensor \(\ell^1\) telescoping as in the repeated-marker theorem. Both unsigned corrected orbit sums are bounded exponentially in their clocks, so this superexponential error remains negligible. The unrestricted rooted pair statement now holds for the actual fixed smooth apertures.
+
+\subsubsection{3. Positive marker-avoidance escape for the same-geometric pair correction}
+
+To obtain (2) we must actually remove the same-geometric sector, not assume it follows from the factorized pair bound. Choose the marker aperture with a nonempty fixed plateau-one open subset \(W\). This is allowed in the original construction. A pattern occurrence at any root requires a marker followed by \(r-1\) nonmarker labels. If any of those following dates lies in \(W\), its label is necessarily the marker, making the occurrence impossible. Thus, for any pair event (1) with \(k_1,k_2\ge1\), its probability is bounded by the indicator \(H_{m,r}(x)\) that the first geometric orbit has some \(r-1\) consecutive dates outside \(W\), and likewise by \(H_{n,r}(y)\) for the other. The total-count variant with at least one on each side has the same property.
+
+We recall and detail the needed classical positive estimate. Use the fixed mixing Markov code and pressure-zero Gibbs law for \(-\log J^u\) of the actual map, as in the audited weighted periodic equidistribution and retained-source run proofs. There exists a fixed finite two-sided cylinder whose entire geometric image is contained in \(W\): choose a point in the open plateau away from partition boundaries and use the shrinking diameter of centered cylinders. Shift the cylinder to a one-sided word with its center at a fixed internal offset. The mixing finite Markov coding has a primitive transition matrix, so from any admissible last symbol one can find an extension of a fixed length \(b\) containing this chosen cylinder word as a specified internal subblock. The Gibbs bounded distortion property implies a uniform lower conditional cylinder probability for such an extension given any admissible preceding finite prefix: the ratio of the Gibbs cylinder weights is bounded below by a positive constant depending on the fixed length \(b\), the bounded potential, and the fixed Gibbs constants, not on the prefix length. This follows directly by applying the two Gibbs inequalities to the extended word and its prefix using the same representative (the full sum differs by only the extra fixed-length potential sum). For the initial empty prefix use the positive mass of an allowed fixed word. Consequently in disjoint length-\(b\) future blocks inside a long interval, conditioning successively on the past, the probability of missing the marker cylinder in all of them is at most \((1-c_0)^{\lfloor (r-1)/b\rfloor-O(1)}\). Avoiding \(W\) throughout the interval implies such misses. This gives \(Ce^{-c r}\) under the symbolic Gibbs law, with fixed \(c>0\).
+
+Transfer this to the actual rooted positive periodic weight. The same maintained periodic cylinder domination used in the retained-source proof bounds weight of every length-\(m\) periodic symbolic word by a fixed constant times its Gibbs cylinder mass (pressure zero and bounded distortion), with exponentially small total geometric-symbolic Markov boundary exceptions. The avoidance condition in an interval of at most \(m\) dates implies absence of the chosen internal cylinder in each of the disjoint complete prefix blocks; rotate the periodic root to its beginning. Summing the corresponding length-\(m\) cylinders hence yields, uniformly at a single prescribed cyclic interval of length \(r-1\), a positive periodic mass at most \(C e^{-cr}+C e^{-c' m}\). This uses only the actual pressure-zero Gibbs cylinder comparison and not fixed-order mixing extended to a growing number of dates. The exact graph weights satisfy \(|\beta_{m,x}|^2=|\det(I-DF^m(x))|^{-1}\), by the pure-imaginary unmarked feedback. These inverse determinant weights are the positive rooted periodic partition weights of the maintained theorem, with total \(O(1)\); equivalently they differ from inverse expanding multipliers by bounded factors. Union over the \(m\) cyclic intervals therefore gives
+\[
+          \sum_{F^m x=x}|\beta_{m,x}(N)|^2 H_{m,r}(x)
+                    \le C m(e^{-cr}+e^{-c' m}).            \tag{10}
+\]
+This remains true including repeated periodic roots; the positive partition comparison already includes the full rooted periodic set.
+
+Now on same-geometric pairs, the number of partners of any given rooted point is at most \(\min(m,n)\le2N\). By \(|ab|\le(|a|^2+|b|^2)/2\) and \(0\le R\le H_{m,r}(x),H_{n,r}(y)\), the absolute same-geometric contribution to (1)'s signed total is bounded by
+\[
+ CN\left(\sum_{F^m x=x}|\beta_{m,x}|^2H_{m,r}(x)
+                  +\sum_{F^n y=y}|\beta_{n,y}|^2H_{n,r}(y)\right)
+             \le C N^2(e^{-cr}+e^{-c''N}).                \tag{11}
+\]
+Increase the fixed logarithmic run-duration multiple once more to make (11) smaller than any desired inverse power. Subtracting these same-geometric pairs from the unrestricted signed tensor sum proves (2). The correction does not require the two roots to have equal clocks, nor a particular convention for repeated-root multiplicities, beyond their exact rooted periodic counts.
+
+\subsubsection{4. Canonical and scientific scope}
+
+The event is genuinely a shared itinerary pattern, rather than the independent existence of some arbitrary pattern on each orbit. For any fixed finite alphabet one can choose \(k_1,k_2\ge1\) with total sufficiently large that the full pattern language has \(h_0<(k_1+k_2)\sigma\); if a verified geometric language entropy is below \(4\sigma\), for instance two occurrences in each orbit suffice. Thus one may delete this complete shared repeated marker-code sector from the explicit corrected distinct-geometric pair representation at arbitrary precision, even with polynomially many clocks and polynomial weights. Separate cyclic invariance retains the actual geometric primitive root multipliers, instead of introducing a marked-root-count normalization. The smooth polynomial is identically one for the designated repeated inner-plateau itineraries and retains transition weights elsewhere. This is not a sharp indicator evaluation, does not cover every pair sharing arbitrary orbit tracks (in particular the marker condition and sufficiently high repetition remain), and does not determine the unrestricted signed interference. In particular it does not assert \(J_2=-4/3\), \(V_N\to8/3\), or the full fixed-pinned BGS law, and no pointwise equality to the separate implicit W6 coefficients has been used.
+
+\noindent\textbf{BGS-TRACE-2325.} \BgsSource{mathematics/fixed-map/native_full_language_physical_synchronized_collision_nuclear_cap.md}{Proof source.}\par
+\subsection{Full-language synchronized physical collision: an aggregate nuclear saving beyond word entropy}
+
+Use the actual native finite unitary \(U_N\) and the uniform moving local-aperture nuclear construction. Choose a fixed finite collection of nonnegative smooth local aperture symbols \(\chi_a\), all with sufficiently small support diameters, with \(\sum_a\chi_a\le1\). Require a nonempty fixed open loss set \(W\) and \(\epsilon_0>0\) on which \(c(x)=\sum_a\chi_a(x)^2\le1-\epsilon_0\). For example take disjoint small Gevrey boxes with individual plateau-one inner boxes and a nonempty gap; more generally overlapping smooth symbols are allowed with the same sum and loss conditions. This condition permits genuine hard-confident local labels, rather than demanding that every label be strictly below one globally. Let \(A_a=\mathcal A_N(\chi_a)\) be the actual coherent effects and for every length-\(r\) alphabet word write
+\[
+        B_w=A_{a_r}U_N\cdots A_{a_1}U_N .
+\]
+All words are included, with no entropy restriction and no exclusion of high-complexity itineraries.
+
+\textbf{Theorem.} For every fixed \(C_0<\infty\), there is a fixed \(\delta>0\) such that uniformly at integer \(\lceil\log_{5.5}N\rceil+b\le r\le C_0\log N\),
+\[
+                    \sum_{w\in\mathcal A^r}\|B_w\|_1^2
+                                      =O(N^{1-\delta}).      \tag{1}
+\]
+Here \(b\) is a fixed offset. In particular for all comparable Heisenberg clocks \(m,n\), the actual full-language synchronized physical tensor trace is bounded in absolute value by the same quantity:
+\[
+ \left|\sum_{w\in\mathcal A^r}\operatorname{Tr}(B_wU_N^{m-r})
+                       \overline{\operatorname{Tr}(B_wU_N^{n-r})}\right|
+                      \le C N^{1-\delta}.                  \tag{2}
+\]
+At equal clocks this is a nonnegative sum of squared actual traces; summed in the canonical window with its \(N^{-2}\) normalization it is \(O(N^{-\delta})\). This is a true physical full-language collision estimate including every local word, not a triangle estimate of an exponentially large family by its sup word norm. It does \textbf{not} yet identify these quantum tensor insertions with the corresponding old TRACE-765 orbit event, and it does not prove a trace estimate for a square-normalized partition with no classical loss.
+
+\subsubsection{1. Aggregate Hilbert--Schmidt mass and actual positive escape}
+
+The coherent frame is an isometry, so positivity and \(\sum_a\chi_a\le1\) imply exactly \(0\le A_a\le I,\ \sum_a A_a\le I\), hence \(\sum_a A_a^2\le I\). Define the completely positive map
+\[
+                      Q_N(X)=\sum_a A_a U_N XU_N^* A_a.
+\]
+It is subunital, hence contracts operator norm on Hermitian inputs by order; it is subtrace-preserving on positive inputs because \(\sum_a U_N^*A_a^2U_N\le I\). Direct chronological expansion gives
+\[
+                 \sum_{|w|=r}\|B_w\|_{\rm HS}^2
+                                 =\operatorname{Tr}Q_N^r(I).   \tag{3}
+\]
+This is the actual quantum instrument, without treating its different words as orthogonal.
+
+We control (3) at a shorter fixed sub-Ehrenfest logarithmic duration and use positivity afterward. For the symbol \(b_s=\prod_{j=0}^{s-1} c\circ F^{-j}\) with \(b_0=1\), every fixed derivative/Wiener norm is \(O(e^{C s})\), using \(0\le c\le1\), the fixed smooth map and Leibniz (only a fixed number of factors differentiated). The exact one-step Egorov and coherent/Weyl comparison and ordinary symbol product bound of the original chronology theorem yield
+\[
+                 Q_N(\operatorname{Op}_N(b_s))
+                  =\operatorname{Op}_N(b_{s+1})+O(N^{-1}e^{Cs})
+\]
+in operator norm: apply the actual conjugation by \(U_N\), whose principal symbol is the pullback by \(F^{-1}\), then each coherent left/right mark contributes \(\chi_a^2\). The Hermitian remainders telescope through the actual subunital map; thus \(Q_N^s(I)=\operatorname{Op}_N(b_s)+O(N^{-1}e^{C's})\). Normalized finite trace of \(\operatorname{Op}_N(b_s)\) differs from its area integral by at most \(N^{-M}e^{C_Ms}\) for a fixed sufficiently large Fourier moment, by finite ordinary Weyl orthogonality and the high-label tail (no aliased low label formula). Choose \(s=\lfloor c_0\log N\rfloor\) with fixed small positive \(c_0\) so these errors are polynomially small.
+
+The classical area expectation of \(b_s\) is exponentially small. Indeed the pressure-zero mixing Markov code has a fixed cylinder whose image is inside \(W\). As in the positive marker escape proof, from any admissible prefix one can in a fixed bounded next block specify a bridge and that cylinder, with uniformly positive conditional Gibbs probability by bounded distortion and the primitive transition matrix. On such a visit one factor \(c\) is at most \(1-\epsilon_0\); all other factors are at most one. Iterating conditional expectation on disjoint complete blocks shows the expectation of the product is at most \(C(1-p_0\epsilon_0)^{\lfloor s/L\rfloor}\) for fixed \(p_0,L>0\). More explicitly the product is bounded by the product of \((1-\epsilon_0 1_{H_j})\) for the chosen cylinder hit event in each disjoint block, and each next factor has conditional expectation at most \(1-p_0\epsilon_0\) given all preceding blocks; iterate from the last conditional factor. Stationarity identifies backward and forward product expectations. This uses the actual invariant area and a fixed open loss, not an independence assumption for orbit visits.
+
+It follows that \(\operatorname{Tr}Q_N^s(I)=O(N^{1-\delta_0})\) for a fixed \(\delta_0>0\). Since \(Q_N\) preserves positivity and is subtrace-preserving, (3) gives for every \(r\ge s\)
+\[
+                         \sum_w\|B_w\|_{\rm HS}^2
+                                      \le C N^{1-\delta_0}.  \tag{4}
+\]
+No fixed-time Egorov statement was extrapolated across the actual long chronology.
+
+\subsubsection{2. Uniform joint derivatives at every fixed WKB order}
+
+The moving-aperture proof established joint endpoint regularity of the leading kernel and output-position derivatives of its finite correction coefficients. For the aggregate nuclear estimate we additionally need the same joint derivative bounds for each fixed number of correction orders. This follows directly from the global horizontal graph transform with the input momentum parameter \(\eta\), as we now specify.
+
+Write \(g_i(q,\eta)\) for the graph slope function (the graph momentum, not its derivative), initially \(g_0(q,\eta)=\eta\), and the previous inverse position map \(q=\varphi_i(Q,\eta)\). Each step is the same actual near-linear canonical map with a possible affine integer recentering. At fixed \(Q\), differentiating the generating graph with respect to \(\eta\) yields
+\[
+       \partial_\eta g_{i+1}(Q,\eta)
+        =\frac{\partial_\eta g_i(\varphi_i(Q,\eta),\eta)}
+               {Q_q+Q_p\partial_q g_i},                   \tag{5}
+\]
+by determinant one, exactly as the first graph derivative formula. Also \(\partial_Q\varphi_i\) is the inverse of that same uniformly expanding denominator. To bound all mixed derivatives of a fixed total order \(d\ge2\), repeatedly differentiate the exact two graph relations. The coefficient of the highest old derivative is the determinant-one reciprocal denominator times pullback of its derivative tensor by the first derivative of \((Q,\eta)\mapsto(\varphi_i(Q,\eta),\eta)\): this follows from implicit differentiation, since the highest old variation enters the two equations linearly and solving for its graph-momentum variation is precisely the determinant-one factor in (5). In a derivative with \(a\) copies of \(\partial_Q\) and \(b\) copies of \(\partial_\eta\), total \(a+b=d\), the term with the same \(b\) input-momentum derivatives has coefficient \((Q_q+Q_p\partial_q g_i)^{-1-a}\), strictly contracting uniformly. Every other highest-order term has fewer than \(b\) input-momentum derivatives: a pullback \(\partial_Q\) is always \((\partial_Q\varphi_i)\partial_q\) and a pullback \(\partial_\eta\) is \(\partial_\eta+(\partial_\eta\varphi_i)\partial_q\). All lower-total-order terms have already bounded coefficients. Thus induction first on total order, then on the number \(b\) within that order, gives uniform bounds for all fixed joint derivatives of positive order of the graphs. The initial slope derivative (5) and the earlier global horizontal derivative bound start this induction. For the inverse position maps themselves, implicit differentiation using the same denominator gives bounded fixed mixed derivatives. Compositions of these maps with the common parameter \(\eta\) also have bounded fixed derivatives: add the next inverse map on the outside, so every highest-order derivative of the previous composition is multiplied by its uniformly contracting first position derivative, and all other terms use bounded lower derivatives. For first parameter derivatives this is simply the usual affine geometric recursion. This argument is unaffected by any integer deck recentering.
+
+Consequently every fixed-order stationary-phase or pseudo-differential graph transport correction, obtained from the exact smooth real-\(h\) kernel amplitude and fixed coherent-symbol Fourier expansion, has uniformly bounded mixed coefficient derivatives and fixed differential order in the previous amplitude's position variable. Its support is the original transported support intersected with the next symbol support closure. If one keeps any fixed \(L\) correction orders, the resulting triangular recurrence is
+\[
+ a_{i+1,\ell}=T_i a_{i,\ell}+\sum_{j=1}^{\ell}L_{i,j}a_{i,\ell-j},\quad 0\le\ell\le L.
+\]
+The principal \(T_i\) is multiplication by a fixed-smooth half-density/aperture factor of sup norm at most \(q_*=5.5^{-1/2}\) after the first step, followed by its inverse position map. Products of such transports have joint \(C^d\) bounds \(C_d(1+i)^d q_*^i\) times the input derivative bound, by the product rule and the above composition bounds. Iterating the finite triangular recurrence gives \(\|a_{i,\ell}\|_{C^d(Q,\eta)}\le C_{d,L}(1+i)^{B_{d,L}}q_*^i\) for every fixed order. The fixed-order sampled remainder at each exact finite step is \(O(h^{L+1})\) in the normalized vector norm: the exact real-\(h\) amplitude admits this order, stationary Hessian is uniformly nonzero, and the same fixed smooth Fourier tails, local sampling and far-deck integration-by-parts estimates of the audited moving nuclear theorem apply. Summing errors through exact contractions gives \(O((1+r)h^{L+1})\) per actual finite momentum beam. All constants depend on the chosen finite orders but not on the word, duration within the specified logarithmic window, or input momentum. No arbitrarily high order is taken as a function of \(N\); we choose a large \textbf{fixed} order below.
+
+\subsubsection{3. Aggregate low-rank approximation without a word count loss}
+
+For each word either its retained WKB terminal coefficients are zero (impossible local trajectory), or choose a true support-closure reference trajectory as in the moving nuclear proof. The mixed generating phase separates into independent input/output phases and a residual whose fixed derivatives are \(O(5.5^{-(r-1)})\); hence the residual exponential at these durations has bounded fixed derivatives. All finite retained correction kernels share that same phase. After unitary row/column removal of the endpoint phases, they are compact joint endpoint symbols with fixed derivative bounds supplied by §2, multiplied by \(N^{-1/2}q_*^{r-1}\), with harmless polynomial factors in \(r\). The finite initial and final unitary endpoint factors from writing \(B_w\), rather than the version with no final unitary, do not change any norm or rank.
+
+Truncate the separated two-dimensional ordinary Fourier series to \(|a|,|b|\le K\). Its rank is at most \(2K+1\) (the rows lie in the span of those Fourier characters); this is also true of the combined retained correction kernel since all orders have the same row/column phases. Each rank-one character has nuclear norm \(N\). Fixed-order integration by parts in the joint endpoint symbol, and the actual sampled remainder of §2 bounded in nuclear norm by \(N\) times the maximum column remainder, therefore produce a rank-\(2K+1\) matrix \(R_w\) with
+\[
+  \|B_w-R_w\|_1\le C_{D,L}(1+r)^{B_{D,L}}\sqrt N q_*^{r-1}K^{-D}
+                                  + C_L(1+r)N^{-L}.       \tag{6}
+\]
+This holds for every fixed Fourier decay order \(D\) and WKB order \(L\), uniformly over all words. At \(r\ge\lceil\log_{5.5}N\rceil+b\), the square-root prefactor is bounded. The count of all words in the fixed upper logarithmic window is at most \(N^{C_0\log|\mathcal A|}\), a fixed polynomial even though their entropy per date is unrestricted. Choose \(K=\lfloor N^{\delta_0/4}\rfloor\), and then sufficiently large fixed \(D,L\) so that \(\sum_w\|B_w-R_w\|_1^2=o(1)\) by (6). The constants and finite expansion order are fixed before taking the limit. This uses the large derivative order to defeat the number of words, not an assumption that all word errors cancel.
+
+Finally for each word,
+\[
+ \|B_w\|_1\le\|R_w\|_1+\|B_w-R_w\|_1
+       \le\sqrt{2K+1}\,\|B_w\|_{\rm HS}
+         +(1+\sqrt{2K+1})\|B_w-R_w\|_1.
+\]
+Square and sum, then use (4),(6). The result is \(O(KN^{1-\delta_0})+o(K)=O(N^{1-3\delta_0/4})\), proving (1). Equation (2) follows by trace duality against the actual unitary powers. This gives a synchronized physical squared-nuclear saving for all words, with no requirement that different word matrices be pairwise orthogonal.
+
+\subsubsection{4. Scope and remaining orbit/diagonal bridge}
+
+The loss condition is genuinely a condition on the physical aperture family, but is compatible with fixed plateau-one neighborhoods. It enters only the classical/instrument survival mass; no assumption of uniform strict overlap is used. Conversely a square-normalized full generating partition with \(\sum\chi_a^2=1\) everywhere has no such positive escape, so (4) does not follow there. The diagonal stationary channel or any exact trace-preserving normalized instrument is not altered by this theorem. The estimate concerns actual finite quantum collision words; it is not automatically a signed bound on the corresponding pair of explicit old TRACE-765 marked periodic sums. In particular the uncorrected tensor band's first-degree parity gives an operator error of order \(h\), whose dimension-\(N^2\) trace cost need not be \(o(N)\); a further globally controlled comparison is needed. The theorem does not evaluate arbitrary unmarked generic primitive interference or the canonical BGS plateau.
+
+\noindent\textbf{BGS-TRACE-2326.} \BgsSource{mathematics/fixed-map/native_full_language_corrected_branch_synchronized_pair_transfer.md}{Proof source.}\par
+\subsection{Full synchronized language: globally controlled corrected-branch paired trace transfer}
+
+Inherit the actual full-language physical collision nuclear cap, the TRACE-765 explicit corrected native lift, and the degree-three corrected multiplicative Fourier mark construction (including its finite vertical update and scalar reset). The latter is a \textbf{new mark-dependent} correction, not the old uncorrected product mark. Fix the finite local Gevrey family with \(\sum_a\chi_a\le1\) and a nonempty loss open set of the physical collision theorem. Fix \(r=\lceil\log_{5.5}N\rceil+b\) with integer offset \(b\), and clocks \(5N/4\le m,n\le7N/4\). Then the exact corrected-branch synchronized pair sum specified below is \(O(N^{1-\delta})\) for a fixed \(\delta>0\), uniformly at these clocks; at equal clocks its canonical weighted sum with normalization \(N^{-2}\) is \(o(1)\). All alphabet words are included. This does not identify their corrected marks with the old scalar product or the implicit W6 weights.
+
+\subsubsection{1. Synchronized tensor polynomial, not a sum of per-word errors}
+
+Use the scaled fibre realization of the corrected multiplicative construction, \(R=L N^{.01}\), \(\eta=\sqrt h R\), cutoff \(|d|_\infty\le N^{.01}\), uniform moment bounds (the alphabet is fixed finite). For label \(a\), use its coherent-aperture Fourier coefficients at that cutoff, the corrected actual mark \(\mathcal M_{a,N}\), and actual lifted operator \(T_a=\mathcal M_{a,N}E_N\). Write its coefficient polynomial to degree three as \(\mathcal T_a(\zeta)\), and use a bar on coefficients (not on the complex variable \(\zeta\)) for the conjugate realization. Define
+\[
+ S_N=\sum_a T_a\otimes\overline{T_a},
+ \qquad \mathcal S(\zeta)=\left[\sum_a\mathcal T_a(\zeta)\otimes
+                                 \overline{\mathcal T_a}(\zeta)\right]_{\le3}.
+\]
+All hypotheses of the scaled radius-gap estimates hold uniformly for this finite sum, so \(\|S_N-\mathcal S(\eta)\|=O(\eta^4)\) and its polynomial coefficients are uniformly bounded. In the adapted tensor norm, the degree-zero operator differs by \(O(R^{-1})\) plus the literal tiny kick perturbation from
+\[
+      \sum_a(A_{a,N,K}U_N)\otimes\overline{(A_{a,N,K}U_N)}\otimes(D\otimes D).
+\]
+Here \(A_{a,N,K}\) is the coherent matrix truncated at the above cutoff. The true coherent family has \(\sum A_a^2\le I\); the associated synchronized guiding CP map is subunital and subtrace on Hermitian matrices, and contracts Hilbert--Schmidt norm. For the latter, use the standard positive block/Kraus Cauchy--Schwarz inequality \(\Phi(X)^*\Phi(X)\le\|\Phi(I)\|\Phi(X^*X)\), obtained by writing the Kraus row as a contraction, then take trace. The superpolynomial finite Fourier tail changes this guiding norm by less than any inverse power. The bare tensor dilation has norm one and norm at most .3 on the complement of the double vacuum. Therefore on a fixed sufficiently small complex disk the synchronized polynomial and its actual value have adapted norm at most \(1+\gamma\), say \(\gamma=.001\), using exactly the scaled small perturbations and coefficient bounds. No alphabet-size exponential power enters this bound.
+
+Let \(\Pi_2(\zeta)=\Pi(\zeta)\otimes\overline{\Pi}(\zeta)\), the product unmarked annular projectors, with uniformly bounded contour estimates. The coefficient identities through order three for corrected multiplicative marks apply independently on each copy; expand in the fixed common alphabet label sequence and independent Fourier-control sequences on each side. In each copy the corrected scalar path vacuum equals its physical central word through degree three, so the tensor vacuum coefficient at positive total degree at most three vanishes. The degree-zero coefficient is precisely the complete synchronized physical guiding word sum, equivalently the \(r\)-th power of the displayed CP guiding map. The contour argument of the one-copy proof applies separately on the two annular projectors. Now use Cauchy on the fixed complex disk, not a number-of-words triangle inequality, to control the coefficient remainder of the whole operator polynomial power. Telescoping the actual one-step errors and projector errors gives
+\[
+ \left\|\Phi_2\Pi_2 S_N^r\Pi_2\Phi_2^{-1}
+        -\left(\sum_a A_{a,N,K}U_N\otimes\overline{A_{a,N,K}U_N}\right)^r\right\|
+                       \le C(1+r)\eta^4(1+\gamma)^r,
+\]
+with \(\Phi_2=\Phi\otimes\overline\Phi\) uniformly conditioned. The outer dimension is \(N^2\), so its nuclear comparison error is \(O(N^{.04+o_{\log N}(1)+\gamma/\log5.5})=o(N)\) (equivalently use \(CN^{.04}(1+r)(1+\gamma)^r\)). The true physical synchronized word sum has nuclear norm bounded by \(\sum_w\|B_w\|_1^2=O(N^{1-\delta_0})\) from the full-language collision theorem; replacing the coherent matrices by the truncated ones costs superpolynomially small error after telescope of the synchronized CP polynomial power, including the dimension factor. Thus the outer compression nuclear norm is \(O(N^{1-\delta})\) for some fixed \(\delta>0\).
+
+The unmarked return \(E_N^{m-r}\otimes\overline{E_N}^{n-r}\) is exactly diagonal across the four band/complement sectors. Its outer sector norm is uniformly bounded (the scaled identification remains \(O(\eta^4)\)-close to physical and \(N\eta^4=o(1)\)); each other sector has exponentially small nuclear norm by the fixed inner contours and one-copy unmarked nuclear bound \(O(N)\). Since \(\|S_N^r\|\) is only polynomial, the complete trace obeys
+\[
+        |\operatorname{Tr}[S_N^r(E_N^{m-r}\otimes\overline{E_N}^{n-r})]|
+                                    =O(N^{1-\delta}).
+\]
+
+\subsubsection{2. Exact paired graph observable and legitimate simplification}
+
+Expand only for the exact graph identity: a common alphabet word \(w=(a_1,\ldots,a_r)\) on both rooted orbits, with independent Fourier branches on the two copies of that word. For each copy and alphabet word the exact base is unchanged \(F\); its graph contribution is the formula of the corrected multiplicative theorem, with the original action and expanding multiplier, branch-dependent feedback \(B_x(\mathbf d)\), reset scalar \(C_x(\mathbf d)\), product of that word's Fourier coefficients and base Fourier phases, and its corresponding exact vertical determinant. The second clock uses the conjugate of the same expression with its own rooted orbit and Fourier branch. The paired graph sum is the sum of products over all common alphabet words. This identity follows by linearity of the exact one-copy heat-regularized trace and its conjugate, with both clocks rooted in their original base map. In particular there are no shifted maps or orbit-count approximations.
+
+To drop the extra vertical/geometric factor, first sum the Fourier branches and rooted points for \textbf{one} word on \textbf{one} copy. Its absolute discarded error is exponentially small, as in the corrected mark theorem: the marked length is logarithmic, the scaled real scalar is bounded by \(e^{O(N^{.02})}\), the fibre derivative is .22-contractive and the root count has its original exponential bound. The signed other-copy word trace is bounded polynomially by the actual one-word operator norm growth and one nuclear return step; its simplified value obeys the same polynomial bound after its own exponential error. Thus multiplying the single-copy exponential simplification error by this signed polynomial bound, then summing the polynomial number \(|\mathcal A|^r\) of common words, is still exponentially small. We do not multiply a one-copy determinant error by the unsigned exponential orbit count of the other copy.
+
+Therefore the signed paired sum with both standard stationary denominators, and all common alphabet words and branch-dependent corrected marks preserved, has the same \(O(N^{1-\delta})\) bound. At equal clocks the graph sum is the sum of squared moduli of these corrected word traces, and its canonical weighted sum is \(O(N^{-\delta})\). This is a genuine synchronized signed orbit estimate for the newly corrected paired observable at arbitrary language entropy, but the corrections on the marks are necessary: no old uncorrected scalar product, sharp shared-encounter indicator, pair primitive-root reduction, or canonical complete complement value is asserted. In particular the full fixed-pinned BGS theorem remains open.
+
+\noindent\textbf{BGS-TRACE-2327.} \BgsSource{mathematics/fixed-map/native_full_language_uncorrected_synchronized_pair_deletion.md}{Proof source.} \BgsSource{mathematics/fixed-map/native_synchronized_physical_word_collision_escape_checkpoint.md}{Proof source.}\par
+\subsection{Full synchronized language with the unchanged TRACE-765 periodic weights: direct signed deletion by defect expansion}
+
+Inherit the actual full-language physical collision nuclear cap, the uncorrected multiplicative fixed Gevrey mark construction, and the original TRACE-765 corrected lift. Fix a finite family \(\chi_a\) of sufficiently small supported local symbols with Gevrey Fourier decay, \(0\le\chi_a\), \(\sum_a\chi_a\le1\), and with a fixed nonempty open loss set where \(\sum_a\chi_a^2\le1-\epsilon_0\). Plateaux equal to one are allowed. Let
+\[
+        c(x,y)=\sum_a\chi_a(x)\chi_a(y),\qquad
+        \beta_{m,x}=\frac{a_{m,x}e^{B_{m,x}/N}}{\sqrt{|\det(I-DF^m(x))|}}
+\]
+be the ordinary shared-label probability at two positions and the unchanged original explicit TRACE-765 corrected weight. There is a fixed \(C_*>0\) and \(\delta>0\) such that at \(r=\lceil C_*\log N\rceil\), uniformly for integer \(5N/4\le m,n\le7N/4\),
+\[
+ \sum_{F^m x=x,F^n y=y}\beta_{m,x}\overline{\beta_{n,y}}
+       \prod_{j=0}^{r-1} c(F^j x,F^j y)=O(N^{1-\delta}).      \tag{1}
+\]
+The same bound holds when all same-geometric pairs are excluded, including different comparable clocks and repeated rooted points. At equal clocks the canonical weighted energy of this full-language synchronized rooted pair sector is \(o(1)\). Neither any extra correction to the marks nor a low-entropy or repeated-pattern restriction is present. The loss condition remains essential; no claim about a square-normalized collision with exact identity stationary direction is made. This is the explicit TRACE-765 corrected representation, not an asserted pointwise equivalence with the implicit W6 coefficients.
+
+\subsubsection{1. Physical Weyl full-language bound}
+
+For the proof intermediate cutoff let \(B_a=\operatorname{Op}_N(\chi_{a,N})\) with the fixed Gevrey cutoff \(|d|_\infty\le N^2\) of the uncorrected theorem. It differs from the actual coherent \(A_a\) by \(O(h)\), \(h=N^{-1}\), by the fixed-symbol comparison; both are Hermitian. For the finite family the one-step column operators \(v\mapsto(A_aU_Nv)_a\) and \(v\mapsto(B_aU_Nv)_a\) differ by \(O(h)\); the first has norm at most one by \(\sum A_a^2\le I\), the second at most \(1+Ch\). Iterating into the direct sum of all word histories (each old component receives the corresponding column operator) gives difference \(O(sh(1+Ch)^s)\) between the two whole word-column operators. Summing its squared action on an orthonormal input basis shows that the aggregate Hilbert--Schmidt difference norm over all words of length \(s=O(\log N)\) is \(O(\sqrt N sh)\). Thus the physical collision theorem's aggregate HS mass bound \(O(N^{1-\delta_0})\) holds equally for the Weyl words.
+
+The joint moving WKB rank proof also applies to the actual Weyl marks: omit the coherent heat-symbol correction, retain the same exact plane propagation and Fourier action, and telescope each actual Weyl operator error using \(\|B_a\|\le1+Ch\) over the logarithmic window. The principal symbols and all joint derivative/support estimates are exactly unchanged. One may first use the fixed full smooth Weyl symbol, then replace by its cutoff using the superexponentially small operator norm error; at the polynomial number of words this costs less than any inverse power even in trace norm. The same arbitrary fixed-order WKB/Fourier rank approximation and aggregate HS estimate therefore give
+\[
+  \sum_{|w|=s}\|B_{a_s}U_N\cdots B_{a_1}U_N\|_1^2
+          \le C N^{1-\delta_1},\quad
+  \lceil\log_{5.5}N\rceil\le s\le C_0\log N                 \tag{2}
+\]
+for every fixed upper logarithmic window, with a fixed positive saving. In particular the physical guiding synchronized transfer \(G_N=\sum_a (B_aU_N)\otimes\overline{(B_aU_N)}\) has \(\|G_N^s\|_1\le CN^{1-\delta_1}\) there, and \(\|G_N^s\|\le (1+Ch)^s\) for all \(s\) by the Kraus row inequality and \(\sum B_a^2\le I+Ch\). This is an aggregate statement, not an entropy-bound per-word triangle.
+
+\subsubsection{2. Coefficient-zero doubled transfer has uniformly bounded powers and long nuclear bounds}
+
+Use the original TRACE-765 packet space and uncorrected multiplication \(M_a\) by \(\chi_{a,N}\), \(T_a=M_aE_N\). Its coefficient-zero operator in the transverse Taylor expansion is \(T_{a,0}=(B_a\otimes I)E_0\). Put
+\[
+       C=\sum_a T_a\otimes\overline{T_a},\qquad
+       C_0=\sum_a T_{a,0}\otimes\overline{T_{a,0}}.
+\]
+The unmarked coefficient-zero transfer \(E_0\) has outer annular projector \(\Pi_0\), and TRACE-765's vacuum coefficient identities give \(C_{\rm vac}\Pi_0 J=I\) exactly. With \(P=\Pi_0\otimes\overline{\Pi_0}\), \(Q=I-P\), the arbitrary-central-word degree-zero identity of TRACE-766, separately on both copies and both annular contours, gives \textbf{exactly}
+\[
+               \Phi_0 P C_0^s P\Phi_0^{-1}=G_N^s             \tag{3}
+\]
+for every integer \(s\ge0\), with uniformly conditioned doubled identification \(\Phi_0\). This identity is coefficientwise exact for each finite word, so summing synchronized words introduces no remainder. It does not assert that the full coefficient-zero transfer equals its outer compression.
+
+In the adapted tensor norm the bare vacuum complement of \(D\otimes D\) has norm at most .3, and the exact guiding synchronized Kraus sum has norm at most \(1+Ch\). The coefficient-zero unmarked kick and projector differ from their bare counterparts by literal tiny fixed perturbations as in the direct uncorrected theorem. Since \(C_0=(\sum_a B_a\otimes\overline B_a\otimes I)(E_0\otimes\overline E_0)\), the prefactor is one CP guiding matrix rather than the sum of separate norm bounds. Thus \(\|QC_0Q\|_*\le.4=q\) for large \(N\). No nuclear bound on \(C_0\) itself is needed.
+
+The exact first/last crossing formulas (the three block identities of the direct uncorrected theorem) apply with \(C_0,P,Q\). By (3) the outer compression norm is bounded for all \(s\le2N\) using \((1+Ch)^s\), and the Q powers contract geometrically. Summing the one- and two-crossing convolution with \(q^j,q^{i+j}\) therefore proves \(\sup_{s\le2N}\|C_0^s\|_*\le C\). In particular there is no growing factor \((1+\text{tiny})^s\) in the following defect expansion.
+
+Let \(t=\lceil\log_{5.5}N\rceil+b\) with fixed harmless offset and let \(t_{\rm big}=\lceil4\log N\rceil\); set \(s_*=t+2t_{\rm big}+2\). For \(s_*\le s\le C_0'\log N\), split the terms in the same crossing identities into \(L_s\), those with an outer interval of length at least \(t\), and \(R_s\), the remaining ones. In every term of \(L_s\), (2),(3) give a nuclear bound \(CN^{1-\delta_1}\) on that outer interval, all other factor norms uniformly bounded. Every term in \(R_s\) either is all-inner or has a complementary interval of length at least \(t_{\rm big}\). Bound it by \(Cq^{t_{\rm big}}\) in operator norm. There are \(O((\log N)^2)\) terms, so with fixed \(\delta_3>0\),
+\[
+        C_0^s=L_s+R_s,\quad \|L_s\|_1\le CN^{1-\delta_3},
+                    \quad \|R_s\|\le CN^{-3},              \tag{4}
+\]
+since \(4\log(2.5)>3\). This is sufficient after multiplication by the actual unmarked return, and avoids any use of nuclearity of the coefficient-zero unmarked model.
+
+\subsubsection{3. Defect expansion gives the unchanged actual pair observable}
+
+The actual uncorrected multiplication displacement expansion at fixed radius gaps, together with the original one-step lift Taylor expansion, gives \(\|T_a-T_{a,0}\|=O(\sqrt h)\); the actual and zero marked steps are uniformly bounded. The Gevrey displacement bound is uniform even at cutoff \(N^2\), as proved previously. Consequently the doubled defect \(D_C=C-C_0\) satisfies
+\[
+                         \|D_C\|=O(\sqrt h)              \tag{5}
+\]
+by tensor product norm bounds and the fixed alphabet sum. This estimate is for the actual uncorrected base-identity mark, not a rescaled corrected branch construction.
+
+Let \(H=E_N^{m-r}\otimes\overline{E_N}^{n-r}\) be the actual long unmarked return. Its norm is uniformly bounded by the original band comparison; its nuclear norm is \(O(N^2)\) by the actual one-step original nuclear bound and uniform remaining powers, since both return lengths are comparable to \(N\). Choose \(r=3s_*+2=O(\log N)\) (a larger fixed multiple works). Expand \(\operatorname{Tr}(C^rH)\) without commuting factors; group maximal runs of \(C_0\). Terms with \(j\le2\) defects have at least one free run of length at least \(s_*\). Split it as (4). In its \(L_s\) term, take that factor in nuclear norm and \(H\) in operator norm; for its \(R_s\) term take \(H\) in nuclear norm and \(R_s\) in its small operator norm. Other free runs are uniformly bounded, and each defect costs (5). Summing \(O(r^2)\) terms preserves a positive power saving over \(N\). For \(j\ge3\), take \(H\) in nuclear norm, all free runs uniformly bounded, and all defects in operator norm. The total trace bound is
+\[
+ CN^2\sum_{j=3}^r\binom rj(C\sqrt h)^j=O(N^{1/2}(\log N)^3)=o(N).
+\]
+Thus \(|\operatorname{Tr}(C^rH)|=O(N^{1-\delta})\) for a fixed positive \(\delta\), without a degree-two parity error of size \(N\), without assuming coefficient-zero nuclearity and without mark-dependent corrections.
+
+\subsubsection{4. Exact old-weight graph observable}
+
+For each common alphabet word, use the exact uncorrected multiplicative graph traces on the two original orbits, with the original unchanged feedback fibres. Their product is exactly the corresponding term of the doubled trace. Dropping each one-side extra graph factor costs \(O(.54^m)\) or \(O(.54^n)\) after absolute summation on that side, since each cutoff base product is bounded by 2. Multiply this exponential error by the \textbf{signed} other-side word trace, bounded polynomially by the adapted one-step bound for logarithmic duration and one nuclear return. The number of common alphabet words is polynomial since \(r=O(\log N)\). Therefore the total paired simplification costs exponentially small error, without multiplying by an unsigned second orbit count. Summing the resulting exact old stationary weights over the common alphabet words factorizes their base products into \(\prod_{j=0}^{r-1}\sum_a\chi_{a,N}(F^j x)\chi_{a,N}(F^j y)\). The uniform cutoff error in this full product is superexponentially small \(e^{-cN^{9/5}}\) times a polynomial, so it remains negligible after the two exponential rooted orbit weight sums. This proves (1) at the displayed deterministic logarithmic duration (or a sufficiently large fixed nearby multiple). The product is anchored on the two rooted sequences; it is not the full union of all pairs of shared run starts. No additional primitive-root normalization is asserted. The following separately removes the same-geometric contributions.
+
+\subsubsection{5. The same-geometric positive correction is smaller at the canonical scale}
+
+Put \(c_0(x)=\sum_a\chi_a(x)^2\). Pointwise Cauchy--Schwarz gives \(c(x,y)\le\sqrt{c_0(x)c_0(y)}\). Let \(L_{m,r}(x)=\prod_{j=0}^{r-1}c_0(F^j x)\). The actual positive pressure-zero rooted periodic law has the bound
+\[
+        \sum_{F^m x=x}|\beta_{m,x}|^2 L_{m,r}(x)
+                    \le C(e^{-c r}+e^{-c' m}).             \tag{6}
+\]
+Indeed the fixed open loss set contains a fixed Markov cylinder, since centered cylinders shrink and the loss set is open (if the stated inequality defines a set containing a nonempty open subset, use that subset). Use the mixing finite Markov coding and Gibbs prefix conditional extension to this cylinder within a fixed next block, as in the paired repeated-marker diagonal proof. Conditional hitting probability is uniformly positive for every admissible preceding prefix by the fixed Gibbs bounded distortion constants and mixing bridges. Each hit costs a factor at most \(1-\epsilon_0\) in the product, while all other factors are at most one. Iterating conditional expectation on disjoint complete blocks within the prescribed interval gives \(Ce^{-c r}\). Rooted periodic cylinder dominance of the true positive inverse determinant weight and exponentially small boundary exceptions transfer this bound as in the maintained weighted periodic theorem. The unmarked feedback has unit modulus, so \(|\beta|^2\) is exactly this inverse determinant weight. This argument concerns a single anchored interval and has no factor \(m\) from union of starts.
+
+For pairs of roots from the same geometric orbit there are at most \(2N\) partners of either root at these clocks. By the product Cauchy bound and ordinary AM--GM,
+\[
+ |\beta_{m,x}\beta_{n,y}|\prod_{j<r}c(F^j x,F^j y)
+       \le \tfrac12(|\beta_{m,x}|^2 L_{m,r}(x)
+                      +|\beta_{n,y}|^2 L_{n,r}(y)).          \tag{7}
+\]
+Summing (7) over the same-geometric pairs and using (6) gives \(O(N(e^{-cr}+e^{-c'N}))=O(N^{1-\delta_4})\) for a fixed positive saving at the chosen logarithmic duration. This holds for repeated roots and different comparable clocks as well as equal clocks; no equality of least period and clock was used. Thus subtracting the same-geometric sector from (1) retains its \(o(N)\) and fixed power saving. The result is a direct synchronized full-language \textbf{distinct-geometric signed pair-sector} deletion at the canonical scale, rather than a statement involving an unremoved positive same-orbit component. It does not evaluate arbitrary pairs outside this shared-occupancy window: the marker/plateau union of all starts, no-loss square-normalized collision, primitive-only convention, and the full signed complement remain separate questions. The full fixed-pinned BGS law remains open.
+
+\subsection{Actual complete anchored synchronized word collision:
+soft-overlap escape through collective beam and lifted
+chronology}\label{dirac2327-1-actual-complete-anchored-synchronized-word-collision-soft-overlap-escape-through-collective-beam-and-lifted-chronology}
+
+This proves a full physical and TRACE765 lifted collective word bound
+and a signed anchored one-occurrence pair deletion, not the full
+canonical BGS law. Use the actual finite \(U_N\), actual fixed smooth
+categorical partition \(1=\sum_{a\in\mathcal A}\chi_a\), with
+nonnegative Gevrey apertures in small boxes as in the actual moving
+aperture theorem. Each \(\chi_a\le1\); retain the whole alphabet and do
+not assume low language entropy. Write \(B_a\) for the exact finite Weyl
+operator of the prescribed cutoff. For a word of length \(s\) put
+\(K_{\mathbf a}=B_{a_{s-1}}U_N\cdots B_{a_0}U_N\).
+
+The physical claim is that there exists \(\gamma>0\), depending on the
+fixed partition and the actual classical map, for every fixed
+\(C_0<\infty\), \[
+ \left(\sum_{\mathbf a\in\mathcal A^s}\|K_{\mathbf a}\|_{\rm HS}^2\right)^{1/2}
+ \le C_{C_0,M}\left(\sqrt N e^{-\gamma s}+N^{-M}\right),
+ \quad 0\le s\le C_0\log N,                                      \tag{1}
+\] for each prescribed \(M>0\). Moreover the collective column norm \[
+ f_N(s)=\left\|\sum_{\mathbf a\in\mathcal A^s}K_{\mathbf a}^*K_{\mathbf a}\right\|^{1/2}
+ \le C\min(1,\sqrt N e^{-\gamma s})+O(N^{-M})                     \tag{2}
+\] on the same fixed logarithmic window. Here \(\rm HS\) is ordinary
+unnormalized Hilbert--Schmidt norm. The bound (1) is for the full
+library, not the supremum over one word multiplied by its entropy.
+
+\subsubsection{1. Uniform positive escape along initial momentum
+beams}\label{dirac2327-1-uniform-positive-escape-along-initial-momentum-beams}
+
+Set \(S(x)=\sum_a\chi_a(x)^2\). Then \(0<S\le1\), and \(S\le1-\delta\)
+on some fixed nonempty open set \(W\) for some \(\delta>0\). Indeed if
+\(S=1\) everywhere, the nonnegative partition would be disjoint at every
+point, hence consist of continuous idempotents on connected torus,
+impossible for a partition by small supported nontrivial marks. Fix a
+smaller open ball \(W'\Subset W\).
+
+We claim for each fixed integer \(D\ge0\), uniformly in the initial
+physical momentum \(\eta\) and sets of omitted dates
+\(I\subset\{0,\ldots,s-1\}\), \(|I|\le D\), \[
+ \int_0^1\prod_{\substack{0\le j<s\\j\notin I}}
+               S(F^j(q,\eta))\,dq\le C_D e^{-c s} .               \tag{3}
+\] This is a classical bound along each horizontal line, not merely a
+two-dimensional Lebesgue integral. Use the actual expanding horizontal
+graph cone and its uniform bounded slope/derivative estimates of the
+moving beam proof. After a fixed number of initial steps horizontal arcs
+lie in the unstable cone, with expansion at least a fixed
+\(\lambda_*>1\) in horizontal length; their compact local graph family
+has uniformly bounded slope and curvature. The bounded distortion needed
+below is uniform in the total history: if a small graph interval has
+horizontal length at most \(2\ell\) at the terminal date, its lifted
+inverse intervals have lengths \(O(\ell\lambda_*^{-k})\) at \(k\)
+previous dates. The log of each horizontal expansion multiplier has a
+uniform Lipschitz bound along these curves (bounded graph derivative and
+map derivative, strictly positive multiplier). Summing those variations
+proves that the ratio of full initial-to-terminal horizontal derivatives
+at any two points in the small terminal interval is bounded by a fixed
+constant independent of duration.
+
+For completeness the fixed-block hitting property can be obtained from
+the native structural conjugacy and local product charts. Fix a
+sufficiently small \(\ell>0\). Every graph arc in this uniformly
+transverse compact cone-arc family with horizontal length in
+\([\ell,2\ell]\) has a continuous stable projection onto a local
+unstable plaque, after choosing its local product chart. It is an
+interval of uniformly positive plaque length by transversality and
+compactness (an arc cannot contain two points of one local stable leaf
+since the cone is transverse). The actual unstable foliation is minimal
+by the conjugacy to the irrational expanding bare cat direction. More
+specifically forward images of every nontrivial unstable interval grow
+into long unstable segments whose conjugate preimages on the bare line
+have uniformly growing length, by uniform continuity of the conjugacy
+and inverse on fixed-length plaque pieces. Long segments of the
+irrational bare line meet the inverse image of \(W'\), uniformly in
+their initial point. Stable displacement from the projected arc decays
+uniformly to zero under forward iteration. Hence every such actual graph
+arc has an interior subarc whose points hit \(W\) at a bounded forward
+date: for large enough fixed date the projected unstable arc hits
+\(W'\), and the original graph arc hits \(W\). The compactness of the
+local arcs and continuous dependence of each finite-time graph on its
+initial arc give fixed \(b\) and \(d_0>0\) such that an interior subarc
+of horizontal length at least \(d_0\) hits \(W\) at some date \(<b\).
+One may arrange hits of \(W'\) followed by the stable shadow into \(W\)
+and use strict interior margins to take this common subarc length. This
+requires only one-body minimality, not a product joining assumption.
+
+Increase the fixed block length \(b\) by a fixed extra expansion time
+until the image at the block end of this subarc has length \(>4\ell\).
+Every expanded arc may be subdivided into intervals of horizontal length
+in \([\ell,2\ell]\), and at least one entire child interval then lies in
+that hit subarc image. Recursively subdivide all initial graph arcs in
+this way at block boundaries, keeping the inverse images as a nested
+partition of the initial parameter \(q\). Initial fixed-length pieces
+and a fixed initial transient only change the constant. At a block with
+no omitted date, the product of the \(S\) factors over that block is at
+most \(1-\delta\) on each whole child known to hit \(W\), and at most
+one on all others. Such a child has uniformly positive inverse
+horizontal measure compared with its parent: its terminal length is at
+least \(\ell\), the parent's total block image length is bounded by a
+fixed multiple of \(2\ell\), and the full accumulated inverse derivative
+distortion on the \emph{parent} is bounded by the previous estimate.
+Distortion during the fixed block is bounded as well. Thus the original
+one-dimensional measure of the selected children is at least a fixed
+fraction \(\epsilon>0\) of each parent. Assign upper weights
+\(1-\delta\) to those children and one to others. The total weighted
+original measure contracts by \(1-\epsilon\delta\) on each whole good
+block by summing child measures within each parent, because all earlier
+assigned upper weights are constant on that parent. At most \(D\) blocks
+contain any omitted date and these may simply be assigned upper weight
+one; incomplete initial/final blocks are also ignored. This proves (3)
+with \(c=-b^{-1}\log(1-\epsilon\delta)>0\). The constants are
+independent of \(\eta,s,I\).
+
+\subsubsection{2. Summation of all physical WKB words without an entropy
+cost on the retained
+amplitudes}\label{dirac2327-1-summation-of-all-physical-wkb-words-without-an-entropy-cost-on-the-retained-amplitudes}
+
+The common rightmost unitary in \(K_{\mathbf a}\) can be removed in both
+(1) and (2). Begin with the actual momentum beam of momentum \(\eta\),
+initially horizontal, normalized in the exact finite Hilbert space. The
+actual arbitrary fixed-order Weyl chronology of the half-expansion
+weighted-defect proof applies to each word, including its initial Weyl
+mark, local recenterings and all impossible paths. Because each aperture
+has a sufficiently small box there is at most one deck choice in each
+consecutive transition; the exact finite comb is unchanged except for
+unit phases. Each WKB coefficient is supported on the actual word's
+support closures, so impossible words give only the high-order sampled
+error.
+
+A retained coefficient of order zero on its local output graph, with
+final horizontal coordinate \(Q=q_{s-1}\), has absolute value \[
+ \big(\partial_Q q_0\big)^{1/2}\prod_{j=0}^{s-1}\chi_{a_j}(F^j(q_0,\eta)).
+\] This is the actual unitary principal half-density from the
+mixed-boundary moving itinerary proof, multiplied by all marks. In
+particular its squared amplitude integrated in \(Q\), after change of
+variables to \(q_0\), is exactly the classical integral of the squared
+mark product on that word's physical initial horizontal line. Sum over
+the whole library and use \(\sum_a\chi_a^2=S\); each physical initial
+point contributes its actual mark weights with the uniquely consistent
+recenterings. There is no topological entropy factor in this sum. The
+integral equals the left side of (3) with \(I=\varnothing\).
+
+For every fixed order \(J\), the same argument applies to the
+positive-order WKB coefficients with a polynomial loss and at most
+\(D_J\) omitted mark dates, as follows. In the actual triangular
+transport recurrence, a term at order \(j\le J\) has at most \(j\)
+insertions of positive-order differential transport instead of the
+leading operator and uses at most a fixed total number of derivatives
+(bounded in terms of \(J\)). The number of insertion/derivative date
+assignments is bounded by a fixed polynomial in \(1+s\). At each step
+factor out the exact positive principal horizontal half-density of the
+\emph{unmarked} evolving graph. Its log derivatives of each fixed order,
+as functions of the terminal horizontal coordinate, are uniformly
+bounded: write its logarithm as the sum of the logarithms of the
+single-step positive horizontal multipliers composed with the
+inverse-position maps. Each fixed positive-order derivative of a long
+inverse composition is exponentially small in its number of steps, by
+the uniformly contracting inverse derivative, the uniform higher
+derivatives and the chain rule inductively; hence the sum of these
+derivatives is a convergent geometric majorant. Equivalently use the
+uniform holomorphic inverse-derivative comparison in the actual
+mixed-boundary proof. Thus differentiation of half-density factors costs
+only a bounded factor relative to the full telescoped half-density, not
+a separate exponential loss per date. Positive-order differential
+insertions in the ordinary Weyl expansion may differentiate at their own
+mark and at finitely many earlier marks; the latter arise by Leibniz on
+the transported amplitude. Their total number is bounded by the fixed
+total derivative count and the fixed number of insertions. All symbol
+derivatives and inverse-position derivatives used at those dates are
+uniformly bounded. All other date factors are the exact undifferentiated
+\(\chi_{a_j}(F^j(q_0,\eta))\).
+
+Consequently, after squaring and Cauchy over the polynomially many
+terms, the squared coefficient is bounded by a polynomial in \(1+s\)
+times \(\partial_Q q_0\) times a sum over sets \(I\) of at most \(D_J\)
+dates of the products of undifferentiated squared marks outside \(I\).
+The terms at the omitted dates are bounded by fixed constants. Their
+support still requires the corresponding aperture support closures by
+the exact local differential recurrence. Change variables to initial
+\(q_0\), then sum over the library. Each such omitted-date product is
+bounded in that sum by
+\(|\mathcal A|^{|I|}\prod_{j\notin I}S(F^j(q_0,\eta))\); dropping
+support restrictions can only enlarge this nonnegative majorant. Using
+(3) gives a bound \(C_J(1+s)^{C_J}e^{-cs}\) per momentum beam for each
+fixed squared coefficient integral.
+
+The quadrature from the local output graph coordinate integral to the
+exact normalized finite position sample has arbitrary-order residual,
+uniformly per word and momentum beam. Indeed after removing unit phases
+the squared coefficients are smooth supported on the local output
+interval, with uniform fixed derivative bounds up to a polynomial in
+\(1+s\) by the actual arbitrary-order WKB recurrence; periodize their
+compact support using the local recentering (not a seam cut). Standard
+periodic Fourier integration by parts of sufficiently high order
+controls the normalized sampled Riemann sum. The true per-beam WKB
+truncation error from the same recurrence is \(O((1+s)N^{-J})\) in
+normalized finite vector norm. Both errors may be summed \textbf{after}
+multiplying by the crude number of words
+\(|\mathcal A|^s\le N^{C_0\log|\mathcal A|}\) and by the \(N\) beams, by
+choosing the fixed expansion order \(J\) and the quadrature derivative
+order sufficiently large in terms of the fixed \(C_0,M\). No growth with
+\(N\) of either order is needed. The fixed positive-order correction
+terms have powers \(N^{-j}\); since their coefficient growth in \(s\) is
+polynomial, they are bounded by the same \(Ce^{-cs}\) after decreasing
+\(c\) by a fixed factor if desired. Summing all beams yields (1).
+
+Finally \(B_a\) is self-adjoint and
+\(\sum_a B_a^2=\mathrm{Op}_N^{\rm Weyl}(S)+O(N^{-1})\) in norm, by
+fixed-symbol finite Weyl composition, with cutoff tails superpolynomial.
+The AW comparison gives \(\|\sum_a B_a^2\|\le1+C/N\). Positivity and
+induction on word length therefore give \(f_N(s)\le(1+C/N)^{s/2}\). The
+squared column norm is also at most
+\(\sum_{\mathbf a}\|K_{\mathbf a}\|_{\rm HS}^2\). Combine these bounds
+to obtain (2) on every fixed logarithmic window. The collective column
+norm is submultiplicative by summing the positive products first over
+the later block. It follows already on the physical space, with the same
+weighted-block argument as the half-expansion weighted-defect theorem,
+that for every fixed \(0<\sigma<\gamma\), \[
+ \sum_{s\ge0}e^{\sigma s}f_N(s)\le C_\sigma N^{\sigma/(2\gamma)}.
+\]
+
+\subsubsection{3. What remains for the native lifted signed orbit
+expression}\label{dirac2327-1-what-remains-for-the-native-lifted-signed-orbit-expression}
+
+For a fixed trace-class operator \(D\) and any word operators
+\(W_{\mathbf a}\) on a common Hilbert space, the exact column inequality
+\[
+ \left(\sum_{\mathbf a}|\operatorname{Tr}(D W_{\mathbf a})|^2\right)^{1/2}
+ \le\|D\|_1\left\|\sum_{\mathbf a}W_{\mathbf a}^*W_{\mathbf a}\right\|^{1/2}
+\] follows by nuclear rank-one expansion, Minkowski and the column norm.
+At the physical level this grants full anchored same-word collision
+suppression by (2) at sufficiently large logarithmic \(s\), regardless
+of language entropy. To pass to the actual TRACE765 corrected weight, a
+corresponding collective column bound for the full coefficient-zero
+lifted word is essential. Individual inner-block bounds
+\(\|QT_a^0Q\|<.4\) alone cannot be summed over a large alphabet; the
+common multiplier structure must be used. If the lifted coefficient-zero
+column majorant satisfies the same weighted sum with exponent strictly
+below \(1/2\), the exact full lifted one-step defects, whose column norm
+is at most \(C\sqrt{|\mathcal A|}N^{-1/2}\), are absorbed by the
+identical weighted convolution proof. Section 4 below supplies this
+collective lift and its signed anchored consequence. The result does not
+itself control the all-cyclic union event, repeated pair intervals or
+full unmatched scalar.
+
+\subsubsection{4. Actual collective column lift and complete anchored
+pair
+cancellation}\label{dirac2327-1-actual-collective-column-lift-and-complete-anchored-pair-cancellation}
+
+The transfer step in Section 3 can be closed using the tensor structure at
+coefficient zero. Let \(E_0\) be the constant-coefficient lift of the
+maintained TRACE765 expansion, \(T_a^0=(B_a\otimes I)E_0\), \(P\) its
+exact rank-\(N\) outer Riesz band projector, \(Q=I-P\), and \(P_0,Q_0\)
+the reference bare band projectors in the adapted Hilbert norm of the
+actual lift proof. The adapted norm is tensor guiding space times
+transverse space. Hence for any vector \(v\), \[
+ \sum_a\|(B_a\otimes I)v\|_*^2
+   \le (1+C/N)\|v\|_*^2 .
+\] This statement is about the entire fixed categorical alphabet, not an
+estimate obtained by multiplying an individual bound by the number of
+labels. It implies a uniformly bounded column norm for every family of
+the one-step sector blocks. In the inner compression it gives the
+stricter estimate \(d<.4\) for the common family \((Q T_a^0 Q)_a\): at
+the bare split \(Q_0\) commutes with every \(B_a\otimes I\), and the
+bare inner contraction is at most \(.3+\varepsilon_0\) in the
+established adapted norm. Replacing \(Q_0\) by the true \(Q\), with the
+established uniformly tiny \(\|Q-Q_0\|_*=O(\varepsilon_0)\), costs
+\(O(\varepsilon_0)\) in the collective column norm, by expanding the two
+projection differences and applying the displayed common-family
+inequality and the uniformly bounded \(E_0\). There is no alphabet-size
+loss in the projection errors. Use the same fixed small perturbation
+margin as the single-word coefficient-zero adapted inner-sector proof.
+
+Write \(F_N(s)\) for the collective column norm of all length-\(s\)
+coefficient-zero lifted words. The exact ordered-vacuum identity of
+TRACE766 for arbitrary finite central matrices says that the middle
+\(P\)-to-\(P\) compression of each complete coefficient-zero word, under
+the fixed-conditioned vacuum identification, is exactly the
+corresponding physical word \(K_{\mathbf a}\). The same identity handles
+a length-zero middle segment. Thus the collective column norm of that
+compressed word family is at most a fixed constant times the physical
+\(f_N(s)\). Partition each sector expansion by the first and last visit
+to \(P\); the purely inner words decay by \(d^s\), and each other
+contribution has an initial inner string, at most two single crossing
+factors, a complete \(P\)-to-\(P\) middle compression, and a final inner
+string. Taking collective column norms uses Minkowski on the common
+word-library direct sum and the product inequality for independent
+serial concatenated alphabets; it does not sum individual word operator
+norms. The latter inequality follows by evaluating
+\(\sum_{\mathbf a,\mathbf b}\|X_{\mathbf b}Y_{\mathbf a}v\|^2\) by the
+column bound on the later family and then the earlier family. Therefore
+the same first/last crossing argument as in the actual single-word lift
+majorant gives \[
+  F_N(s)\le C\sum_{b+c\le s}d^{b+c} f_N(s-b-c)+O(d^s)
+\] up to fixed length shifts for the crossing factors and their fixed
+bounded constants. Take \(\gamma\) in (1) smaller if needed so that
+\(d<e^{-\gamma}\). Convolution with these geometric tails preserves the
+min majorant on each fixed logarithmic window, including its
+polynomially small error after choosing an arbitrary prescribed physical
+accuracy. In particular \[
+ F_N(s)\le C_{C_0}\min(1,\sqrt N e^{-\gamma s})+O(N^{-M})
+ \quad(s\le C_0\log N).
+\] Since \(F_N\) itself is the collective column norm of the full
+library it is submultiplicative. The weighted block argument of the
+half-expansion theorem now applies verbatim with this \(\gamma>0\). For
+any fixed \(0<\sigma<\gamma\), choose the fixed block multiple \(C_0\)
+sufficiently large and the fixed approximation order sufficiently high.
+This gives \[
+ \sum_{s\ge0}e^{\sigma s}F_N(s)\le C_\sigma N^{\sigma/(2\gamma)} .   \tag{4}
+\]
+
+Now use the actual full lifted operators \(T_a=T_a^0+D_a\), where the
+established one-step lift defect is \(O(N^{-1/2})\) in adapted norm
+uniformly in the fixed alphabet. Its collective column norm is
+\(O(\sqrt{|\mathcal A|}N^{-1/2})=O(N^{-1/2})\). Expand every word into
+its defect dates without commuting factors; view the resulting families
+indexed by the same full word library and use collective Minkowski and
+the serial product inequality for each fixed defect calendar. Exactly
+the weighted defect convolution of the half-expansion theorem therefore
+bounds the weighted sum of the actual collective word norms by \[
+  \frac{\sum_s e^{\sigma s}F_N(s)}
+       {1-CN^{-1/2}e^\sigma\sum_s e^{\sigma s}F_N(s)}
+  \le C_\sigma N^{\sigma/(2\gamma)}
+\] for all large \(N\); the denominator tends to one since
+\(\sigma/(2\gamma)<1/2\). In particular \[
+ \left\|\sum_{\mathbf a\in\mathcal A^r}
+       (T_{a_{r-1}}\cdots T_{a_0})^*(T_{a_{r-1}}\cdots T_{a_0})
+                              \right\|_*^{1/2}
+ \le C_\sigma N^{\sigma/(2\gamma)}e^{-\sigma r},                 \tag{5}
+\] where the adjoint is that of the adapted Hilbert scalar product. This
+is the actual full lifted collective collision estimate. No independent
+phase ensemble and no replacement of the actual Weyl marks was made.
+
+For any rooted clock \(m\) in a fixed Heisenberg band, and a prescribed
+cyclic anchor of a length-\(r\) interval, \(r\le m\), let \[
+ b_{m,\mathbf a}=
+  \sum_{F^m x=x}\beta_{m,x}(N)\prod_{j=0}^{r-1}\chi_{a_j}(F^j x)
+\] with the actual simplified TRACE765 weight and with the anchor
+rotated to zero. Then \[
+      \left(\sum_{\mathbf a}|b_{m,\mathbf a}|^2\right)^{1/2}
+          \le C_\sigma N^{1+\sigma/(2\gamma)}e^{-\sigma r}
+                   +O(e^{-c m}).                               \tag{6}
+\] Indeed if \(m>r\) the actual graph trace is
+\(\operatorname{Tr}(E_N^{m-r}T_{a_{r-1}}\cdots T_{a_0})\); \(E_N^{m-r}\)
+has nuclear norm \(O(N)\) by the original unmarked power and one-step
+nuclear bounds, so apply Section 3 and (5). If \(m=r\), apply the same bound to
+the first \(r-1\) marks and the final marked nuclear step separately for
+each last letter, and sum over that fixed finite alphabet; this costs
+only a fixed factor \(e^\sigma\sqrt{|\mathcal A|}\). The actual graph
+trace weights differ from the simplified \(\beta\) by an absolute-summed
+one-side error \(O(.54^m)\). Importantly this error is \(\ell^1\)-small
+over the whole word library, not merely pointwise small: before taking
+absolute values sum the nonnegative products of true categorical mark
+probabilities over all words, which equals one at each root. With the
+Fourier cutoff, the analogous sum of absolute products is at most
+\((1+\epsilon_N)^r\), \(\epsilon_N=O(e^{-cN^{9/5}})\), since the
+aperture family is fixed; this is bounded. The cutoff removal also has
+\(\ell^1\) error at most \(C r\epsilon_N(1+\epsilon_N)^r\) at each root
+by categorical product telescoping, so even multiplied by the full
+exponential unsigned periodic amplitude sum it remains superpolynomially
+small. Thus no exponentially growing entropy factor is introduced when
+comparing each full vector of word traces to the actual corrected rooted
+coefficients; (6) holds also for \(r\) comparable to the complete clock.
+
+In particular, for two independently rooted Heisenberg clocks \(m,n\)
+and any prescribed pair of cyclic interval anchors, the complete
+synchronized soft categorical collision selector is \[
+ R_r(x,y)=\prod_{j=0}^{r-1}\sum_{a\in\mathcal A}
+               \chi_a(F^j x)\chi_a(F^j y).
+\] Its full signed pair sum factors exactly as
+\(\sum_{\mathbf a} b_{m,\mathbf a}\overline{b_{n,\mathbf a}}\). By
+Cauchy and (6) it is \(O_A(N^{-A})\) for every fixed \(A>0\) if
+\(r\ge C_A\log N\), uniformly \(r\le\min(m,n)\). This is a
+\textbf{single occurrence on each orbit, full alphabet, no distinguished
+anchor marker and no entropy condition}, for the actual explicit
+simplified representation. It is not a union over all anchor pairs.
+Arbitrary polynomially bounded weighted linear sums over anchor pairs
+are allowed by choosing the fixed duration multiple larger.
+
+To remove the same-geometric pairs, Cauchy in the categorical alphabet
+gives \(R_r(x,y)\le\prod_{j<r}S(F^jx)^{1/2}\), and likewise in \(y\).
+The actual pressure-zero Gibbs cylinder domination gives a uniform
+exponential positive periodic expectation of this soft product at each
+fixed cyclic interval (choose a fixed interior cylinder in \(W\) and use
+the same fixed extension argument as the marker-avoidance theorem;
+conditional probability of hitting \(W\) in a bounded block is uniformly
+positive and \(S^{1/2}\le\sqrt{1-\delta}<1\) there; bound each cylinder
+product by its hit-block upper majorant). Thus
+\(\sum_{F^m x=x}|\beta_{m,x}|^2R_r(x,y)\) is bounded by
+\(Ce^{-cr}+Ce^{-c'm}\) upon replacing \(R_r\) by its one-side majorant,
+independently of the partner. Each root has at most \(2N\)
+same-geometric partners in the Heisenberg band; apply
+\(|ab|\le(|a|^2+|b|^2)/2\) with the two one-side majorants. The
+same-geometric correction is \(O(N e^{-cr}+N e^{-c'N})\), hence
+arbitrary-power small at sufficiently large fixed logarithmic duration.
+This proves the claimed anchored synchronized cancellation also in the
+actual distinct-geometric orbit pair representation.
+
+There is still no evaluation of the union over all cyclic anchor pairs,
+arbitrary shared sharp symbolic trajectories, or the full canonical
+unmatched scalar. In particular exact synchronized words in a
+plateau-only discontinuous labeling cannot be substituted for the soft
+categorical selector: the strict open overlap responsible for the
+one-body soft escape is essential. The full anchored smooth tensor
+sector and the lifted column suppression (5), however, do not pay the
+language entropy and require only one occurrence per side, unlike the
+preceding repeated marker theorem.
+
+\noindent\textbf{BGS-TRACE-2328.} \BgsSource{mathematics/fixed-map/native_exact_graded_trace_simplified_corrected_weights.md}{Proof source.}\par
+\subsection{Exact graded trace of the original explicit corrected orbit
+weights, with uniformly contracting nontrivial
+sectors}\label{dirac2328-0-exact-graded-trace-of-the-original-explicit-corrected-orbit-weights-with-uniformly-contracting-nontrivial-sectors}
+
+Inherit the original literal TRACE-765 map and corrected transfer
+\(E_N\) on its real packet/dual Hardy space. In particular retain the
+very same base map, once-per-\(N\) action calibration and original
+periodic scalar \(B_{m,x}\), without changing any orbit or solving for a
+new correcting fibre. Let \(\beta\in\mathbb R^D\), \(D\le31\), be the
+original contracting vertical coordinates of TRACE-765 Section C, including the
+unstable slope and all feedback coordinates. Let \(\mathcal R_x\) be its
+forward fibre map over one true base step, and let \(\beta_*(x)\) denote
+the unique periodic fibre point over a base periodic point \(x=F^m x\).
+Write \(R^{(m)}_x\) for the fibre composition around that orbit and
+\(A_x=D_\beta R^{(m)}_x(\beta_*(x))\). The actual positive expanding
+multiplier is \(\Lambda_x\); the exact original graph trace formula has
+weight \[
+ G_{m,x}(N)=\frac{\beta_{m,x}(N)}
+                      {(1-\Lambda_x^{-1})\det(I-A_x)},\qquad
+ \beta_{m,x}(N)=
+ \frac{a_{m,x}(N)e^{B_{m,x}/N}}{\sqrt{|\det(I-DF^m(x))|}} .
+                                                               \tag{1}
+\] This is the original explicit correction, not the separate implicit
+W6 weight. Previously the replacement of \(G_{m,x}\) by \(\beta_{m,x}\)
+used an absolute error summed over one orbit. That estimate is not
+automatically adequate after taking two orbit sums or exponentially many
+marked words.
+
+\textbf{Theorem.} There are finitely many exact augmented transfers
+\(E_{k,\nu}\), \(0\le k\le D\), \(\nu\in\{0,1\}\), on the original
+packet space tensored with \(\bigwedge^k\mathbb C^D\), with
+\(E_{0,0}=E_N\), such that the following holds for every finite clock
+and every chronological sequence of fixed smooth aperture marks realized
+by the finite Fourier truncations of the moving-itinerary theorem. At
+each date an unmarked step is \(E_{k,\nu}\) and a marked step is
+\(\mathcal M_a E_{k,\nu}\), with the original base multiplier
+\(\mathcal M_a\) acting as identity on the additional exterior factor.
+Write \(W_{k,\nu}\) for that augmented word and \(M_{m,x}\) for the
+product of those truncated physical aperture values at the specified
+periodic dates. Then the exact identity is \[
+    \sum_{F^m x=x}\beta_{m,x}(N) M_{m,x}
+          =\sum_{k=0}^D\sum_{\nu=0}^1(-1)^{k+\nu}
+                                      \operatorname{Tr}W_{k,\nu}.       \tag{2}
+\] There is \textbf{no} discarded geometric or vertical determinant term
+in (2). The bound on every nontrivial sector, in a fixed equivalent
+Hilbert norm independent of \(N,m\), is \[
+ \|E_{k,\nu}\|_*\le .18,\qquad
+ \|\mathcal M_a E_{k,\nu}\|_*\le .25,\qquad
+ \|E_{k,\nu}\|_1+\|\mathcal M_a E_{k,\nu}\|_1\le C N,
+                                   \quad k+\nu>0.                       \tag{3}
+\] This is uniform over any fixed finite Gevrey aperture alphabet and
+sufficiently large \(N\). Thus the difference in (2) from the ordinary
+\(E_N\) word trace is at most \(CN(.25)^{m-1}\), uniformly even for
+varying marks at every date. More strongly, for a nonnegative
+partition-of-unity alphabet the column norm of the entire nontrivial
+marked operator family obeys \[
+ \left\|\sum_a(\mathcal M_a E_{k,\nu})^*
+                       (\mathcal M_a E_{k,\nu})\right\|_*^{1/2}\le .25 .
+                                                                    \tag{4}
+\] Here the adjoints and the column norm in (4) are in the adapted
+Hilbert norm; equivalent trace ideals in (3) have their fixed constants
+included. No bound of this size is asserted for the original sector
+\((0,0)\).
+
+\subsection{1. Forward cocycles: exact horizontal and vertical
+determinant
+numerators}\label{dirac2328-0-forward-cocycles-exact-horizontal-and-vertical-determinant-numerators}
+
+Use the original vertical affine bare map and kick flow, not a
+differentiation of stable/unstable foliations on the torus. At each
+original step augment the forward fibre transport by the finite matrix
+\[
+ \bigwedge^k D_\beta\mathcal R_x(\beta)
+\] acting on the complexified vertical tangent exterior space. Also
+multiply its scalar by \(H_x(\beta)^{-\nu}\), where \(H_x\) is the
+expanding horizontal component growth in the original slope gauge.
+Concretely, TRACE-765 Section C defines \(a(x,y)\) to be the \emph{half-log
+rate} of that component during the kick; the bare horizontal growth is
+\(\lambda=3+2\sqrt2\). Thus \[
+ H_x(\beta)=\lambda\exp\left(2\int_0^\tau a(x(t),y(t))\,dt\right)
+\] along the actual lifted kick. On the unique periodic slope
+\(\beta_*(x)\) its full product is exactly \(\Lambda_x\), because the
+initial and final slope vectors agree in this gauge. No choice of metric
+unstable density is inserted. Taking \(\nu=1\) gives the reciprocal
+multiplier; the additional scalar has bare factor \(\lambda^{-\nu}\) and
+the kick rate \(-2\nu a\).
+
+For the vertical cocycle, a vector-valued density transported forward by
+the vertical flow generated by \(V(x,\beta)\) acquires the linear
+evolution \(v'=D_\beta V\,v\) on its vector at degree one; on degree
+\(k\) the generator is the induced exterior derivation \[
+    (D_\beta V)^{[k]}(v_1\wedge\cdots\wedge v_k)
+     =\sum_{i=1}^k v_1\wedge\cdots\wedge(D_\beta V\,v_i)
+                        \wedge\cdots\wedge v_k .
+\] For \(k=0\) it is zero. Its time evolution is exactly the forward
+matrix \(\bigwedge^k D_\beta\mathcal R\) by differentiating the wedge
+product along the variational equation. The original divergence in the
+density transport is left unchanged: in local vertical coordinates the
+augmented vector density solves the same pushforward equation with the
+added \textbf{multiplication} \((D_\beta V)^{[k]}-2\nu aI\). In
+particular there is no second density Jacobian.
+
+This defines \(E_{k,\nu}\) as an actual transfer on the same base and
+same vertical map, not a formal alternating series. At the bare step
+\(D_\beta\mathcal R_{\rm bare}\) is the diagonal matrix of multipliers
+\(\lambda^{-2}\) for the slope and \(\lambda^{-2a-k}\) for the existing
+feedback coordinates of TRACE-765 Section C (with the original coefficient
+indices, distinct from the present exterior degree). All of its
+directions have modulus at most \(\lambda^{-1}<.172\). Its exterior
+power has Euclidean operator norm at most \(\lambda^{-k}\), by
+tensor-power restriction to the exterior space. The additional bare
+factor is \(\lambda^{-(k+\nu)}\) in norm.
+
+\subsection{2. Bounded analytic coefficient multipliers and actual
+contraction of all nontrivial
+sectors}\label{dirac2328-0-bounded-analytic-coefficient-multipliers-and-actual-contraction-of-all-nontrivial-sectors}
+
+Use the exact original guiding/transverse split, real packet radius
+spaces \(H_\delta\), dual analytic Hardy moments and adapted norm of
+TRACE-765 and the actual multiplicative mark proof. Tensor them with the
+standard Euclidean Hermitian norm on the finite exterior space. The
+extra exterior dimension is fixed, at most \(2^{31}\), and affects only
+fixed constants in nuclear norms. It is not multiplied into our operator
+growth estimates.
+
+In the original kick with the physical guiding matrices
+\(K_t^{-1}W_dK_t\) kept exact, the extra unscaled terms are \[
+ \sum_d (K_t^{-1}W_dK_t)\otimes e^{\epsilon S_d}
+       \big[(D_\beta \widehat V_d)^{[k]}
+                           -2\nu\,g_d a_d I\big],
+               \qquad \epsilon=N^{-1/2}.
+                                                               \tag{5}
+\] Here \(\widehat V_d\) are the original joint vector-field Fourier
+coefficients, already including the factors \(g_d\) exactly as in
+TRACE-765 Section C, and \(a=\sum_d g_d a_d e(d\cdot x)\) is the original rate.
+There is no second \(g_d\) multiplying the field derivative, and these
+terms have no factor \(N\) or \(\epsilon^{-1}\). Indeed they are just
+additional multiplication by functions of base and vertical coordinates;
+the exact split implements each base Fourier label by the same guiding
+Weyl and real displacement as other multiplication terms of TRACE-765.
+The matrix factor acts on the exterior coordinates and the polynomial
+coefficient acts by multiplication on the original dual Hardy moments.
+
+For explicit uniform bounds, TRACE-765 Section D establishes the total Fourier
+coefficient polynomial \(2\)-weighted sum for the joint field and
+feedback below \(10^{18}\), with polynomial shifts of size at most 20.
+Differentiating a monomial of degree \(n\) and measuring its coefficient
+at radius \(1.5\) adds at most a fixed factor bounded by
+\(\sup_{n\ge1}n(1.5)^{n-1}/2^n\) per coordinate. Even summing over all
+at most 31 coordinates the total differentiated coefficient sum is below
+\(10^{20}\). The induced exterior derivation of a matrix has operator
+norm at most \(k\) times the matrix operator norm (embed in the tensor
+sum of \(k\) copies), and a matrix-unit coefficient costs at most one
+before this factor. Thus the sum of vertical-polynomial Fourier
+coefficient operator norms in (5), weighted at radius \(1.5\), is less
+than \(10^{22}\); the additional scalar \(-2\nu a\) is well inside that
+ceiling by the original bounds on \(a\). We use this operator norm
+estimate, not the dimension of the exterior representation.
+
+To check the dual moment realization, the original exact identity
+\(\beta^b e_m=e_{m-b}\) (zero if some \(m_i<b_i\)) makes a
+multiplication monomial a single downward shift. On \(H_\delta\),
+\(|\delta|\le.02\), the ratio of output to input moment weights is
+bounded by \(e^{.02|b|}\), less than the coefficient radius
+\(1.5^{|b|}\). Summing the operator-valued polynomial coefficients
+therefore gives a same-space bounded multiplication operator. The
+omitted horizontal displacement in (5) is real; packet covariance gives
+its exact shift of order \(\epsilon|d|\) as in the actual mark theorem.
+The base field has the original fixed Fourier support \(|d|<10\) and
+these derivative polynomials introduce no additional base frequencies.
+Thus its same-space operator bound is less than \(10^3\) for all large
+\(N\), by the elementary exponential weight ratio in that theorem. The
+guiding factors are unitary. Consequently the whole extra generator (5)
+has norm less than \(10^{25}\) on each of the fixed \(H_\delta\), also
+with a spare radius gap. This estimate uses no holomorphic-time
+displacement.
+
+The original real packet energy estimate of TRACE-765 Section D has ceiling
+\(10^{28}\) times the positive weight
+\(\langle q\rangle+\langle p\rangle+|m|\); the added same-space bounded
+generator increases this ceiling by less than \(10^{25}\). Choosing the
+radius loss rate \(2\cdot10^{28}\) absorbs both, and loses less than
+\(2\cdot10^{-52}\) during the literal kick. Across a spare radius gap at
+least \(.001\) the original full generator ceiling \(10^{38}\) plus (5)
+is below \(10^{39}\). The bare step has the original smoothing norm
+below \(10^6\) across the full bilateral radius gap, times an extra
+matrix contraction of norm at most one. Integrating the kick difference
+from identity after the bare smoothing (with unused gaps as in
+TRACE-765) gives in \(H_0\) the uniform bound \[
+ \left\|E_{k,\nu}
+        -U_N\otimes D\otimes D_v\otimes
+              \big(\lambda^{-\nu}\bigwedge^k D_\beta\mathcal R_{\rm bare}\big)
+  \right\|\le10^{46}\tau.
+                                                               \tag{6}
+\] Here the notation \(D,D_v\) is exactly the normalized transverse bare
+operator and bare vertical moment operator of TRACE-765; the guiding
+\(K_\tau\) has been restored to the original \(M_N\) to give \(U_N\).
+The ceiling in (6) leaves two extra orders over the original small-kick
+estimate for the added generator, the bare norm and the bounded
+shifted-radius evolution. The same density/domain argument of TRACE-765
+applies: on finite Hermite/vertical columns the new cocycle is a
+finite-dimensional analytic solution along the same base and fibre flow,
+multiplying the original analytic data; its bounded polynomial generator
+and the common positive analytic margin give the same exponential moment
+tails and justify differentiating before completing the spaces. The
+extra multiplication does not change the order of the vertical shift
+derivative or require an exponentiated holomorphic oscillator.
+
+The original adapted Hilbert norm has both fixed comparisons with
+\(H_0\) bounded conservatively by \(10^{15}\), and the original bare
+guiding/transverse/vertical operator has adapted norm at most one. This
+remains true after tensoring with the Euclidean exterior space. Even
+multiplying the error in (6) by \(10^{30}\) gives at most \(10^{-4}\)
+because \(\tau=10^{-80}\). Thus for \(k+\nu>0\) the bare sector norm is
+at most \(.172\) and the actual norm at most \(.1721<.18\). The bare
+bilateral radius gain and the tiny actual loss also leave a fixed
+positive spare output radius for \(E_{k,\nu}\) as an operator from
+\(H_0\). Two positive-radius inclusions give a nuclear bound \(CN\) by
+the same HS inclusion argument of TRACE-765, with the fixed exterior
+dimension absorbed into \(C\). This proves the unmarked part of (3).
+
+For a marked step the original Fourier truncated base multiplier
+\(\mathcal M_a\) has \(B_a\otimes I\) at coefficient zero, with the
+same-space displacement bound and the fixed-gap Taylor bound of the
+actual unchanged-run mark theorem. In particular across a fixed positive
+spare radius, \[
+     \|\mathcal M_a-(B_a\otimes I)\|=O(N^{-1/2})
+\] uniformly over the fixed alphabet, and \(\|B_a\|\le1+C/N\). Tensoring
+with exterior identity changes neither assertion. Compose across the
+spare output radius of \(E_{k,\nu}\) and use the exact tensor adapted
+norm for \(B_a\otimes I\). Thus \[
+      \|\mathcal M_a E_{k,\nu}\|_*
+                  \le(1+C/N)\|E_{k,\nu}\|_*+O(N^{-1/2})<.25
+\] for all large \(N\) in every nontrivial sector. The actual
+\(\mathcal M_a\) is uniformly bounded on the same radius by its original
+Gevrey displacement bound, even for the cutoff labels beyond the finite
+guiding box; hence the marked word step is nuclear with norm \(CN\).
+This completes (3).
+
+If the \(\chi_a\) form a nonnegative partition of unity, their actual
+coherent effects \(A_a\) obey \(\sum_a A_a=I\) and \(0\le A_a\le I\), so
+\(\sum_a A_a^*A_a\le I\). Fixed-symbol coherent/Weyl comparison and the
+finite Gevrey cutoff give \(\sum_a B_a^*B_a\le(1+C/N)I\) for the finite
+alphabet. On the exact tensor adapted norm the column map
+\(v\mapsto((B_a\otimes I)E_{k,\nu}v)_a\) therefore has norm at most
+\((1+C/N)^{1/2}\|E_{k,\nu}\|_*\). The column error norm from the full
+\(\mathcal M_a\) after composing with \(E_{k,\nu}\) is
+\(O(\sqrt{|\mathcal A|}N^{-1/2})\). Triangle gives (4). In particular
+all words of any length \(r\) in a nontrivial sector have column norm at
+most \(.25^r\), by applying this family estimate at each date, without
+summing individual operator norms as if each could be simultaneously
+maximized.
+
+\subsection{3. Exact forward graph trace and determinant
+cancellation}\label{dirac2328-0-exact-forward-graph-trace-and-determinant-cancellation}
+
+The graph trace proof of TRACE-765 Section G continues to apply to the
+augmented transfer, including any chronological scalar base marks. The
+vertical map is the \textbf{same} original contraction on the
+radius-1.05 polydisc with its single periodic point; matrix amplitude is
+now multiplied by the finite cocycle from Section 1. It is holomorphic
+on the same polydisc: the original \(D_\beta\mathcal R\) and horizontal
+factor are analytic there as derivatives/solutions of the original
+polynomial kick flow, and finite exterior powers preserve this. For each
+fixed \(N,m\) the matrix amplitude is bounded on the polydisc. The
+original Cauchy estimates for the vertical composition coefficients
+still hold with this bound (and the exterior factor dimension is fixed).
+The original common real/packet Gaussian heat core comparison and
+horizontal heat trace proof apply entry by entry in the additional
+finite matrix indices; the actual domain and nuclear estimates have been
+addressed above. Scalar marks are the original base multipliers with
+unchanged vertical dynamics and fibre identity. Thus no new base
+stationary equation or trace orientation is introduced.
+
+To specify the matrix trace orientation, pair densities with covector
+tests by the bilinear distribution pairing. If the forward density
+multiplier is \(L(\beta)\), the test pullback is
+\(f\mapsto L(\beta)^T f(R(\beta))\). Around the full cycle its matrix is
+the transpose of the forward chronological product, so its trace is the
+trace of that forward product, without a complex conjugation or inverse
+determinant. In the monomial coefficient trace proof of TRACE-765,
+summing over the additional finite vector index inserts the trace of
+this matrix amplitude into the same polytorus integral. The substitution
+\(w=\beta-R^{(m)}_x(\beta)\) and multivariate Cauchy then evaluate it at
+\(\beta_*(x)\) and give the original vertical Jacobian denominator
+\(\det(I-A_x)\), unchanged. The horizontal heat regularization gives the
+same original base fixed-point Jacobian and holonomy. Equivalently, on
+the forward fibre the matrix factor at the periodic point is exactly
+\(\bigwedge^k A_x\), by the chain rule, and the additional scalar is
+\(\Lambda_x^{-\nu}\) by the periodic slope property.
+
+It follows that the exact graph trace in sector \((k,\nu)\) is \[
+ \operatorname{Tr}W_{k,\nu}
+   =\sum_{F^m x=x} G_{m,x}(N) M_{m,x}\;
+            \Lambda_x^{-\nu}\operatorname{Tr}\big(\bigwedge^k A_x\big).
+                                                               \tag{7}
+\] In particular the sign of the inverse horizontal growth is fixed by
+the forward expanding multiplier and the vertical tangent matrix is the
+forward derivative of the same contracting map; neither is an inverse
+fibre derivative. The exterior trace identity \[
+          \sum_{k=0}^D(-1)^k \operatorname{Tr}\big(\bigwedge^k A\big)
+                        =\det(I-A)
+\] holds for every finite complex matrix (triangularize, or compare the
+characteristic polynomial coefficients). Summing (7) with signs
+\((-1)^{k+\nu}\) therefore multiplies each original graph coefficient by
+precisely \((1-\Lambda_x^{-1})\det(I-A_x)\), which cancels the extra
+factor in (1). This proves (2) exactly. Choosing one step in nuclear
+norm and all the other steps in operator norm in (3) gives the claimed
+exponential bound on each nontrivial word trace and its finite
+alternating sum.
+
+The identity is for the finite Fourier realization of the marks. For the
+original fixed Gevrey smooth marks one can remove the cutoff exactly as
+before at Heisenberg clocks, with a superexponentially small difference
+even after any \(e^{O(N)}\) absolute word-coefficient budget;
+alternatively sum a whole categorical union polynomial first and use its
+\(\ell^1\) cutoff estimate. There is no determinant error to amplify in
+this replacement. In particular products of simplified one-copy orbit
+sums now have an exact finite two-copy graded trace representation by
+tensoring (2) with its conjugate, so an analysis of synchronized
+full-language words can retain the original \(\beta_{m,x}\) without an
+unjustified product of one-copy absolute determinant remainders. The
+nontrivial sectors are uniformly contractive as above. This does not
+estimate the ordinary-sector coherent two-copy sum, nor prove BGS or
+assert any pointwise equality of the explicit and implicit W6 scalar.
+
+\endgroup
