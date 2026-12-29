@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "909bdc370b900354163a7ead7a2c09ae0c885502",
+  "source_blob_sha": "5838a8e837c079e821d02d9ca193282a36264c58",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -88203,6 +88203,223 @@
         "evidence": 5,
         "verifiers": 3,
         "formalization": 3
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2269",
+      "title": "Complete actual all-lap signed Euler parity and unmatched primitive-charge central law; full count-cardinality tomography and a strictly negative actual integrated gap shell",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the actual finite literal spectrum, the complete marked primitive Euler product includes all laps, exact signed phase charges, positive two-radius smoothing and the full exact physical p_m. Uniform logarithmic quadratic law and two-saddle cardinality local limit in the stated regimes. At a=e^-N^2 the bounded unweighted spectral parity is carried by full signed cardinals j≈N^2, with uniformly exponentially small outer sectors, even/odd shore cancellation at integer/half-odd volume, and a positive small-window high-cardinality mean. The bound is regulator-dependent and does not evaluate arbitrary native parity expectations or the Heisenberg scalar. Full Fourier inversion in the actual count angle yields general occupancy tomography from charge-cardinality shells, including multivariate disjoint windows and exact universal Gram limit; for L=1/4 and absolute fixed n=1 the genuine signed shell j in [N²/4,N²] at the stated regulator has limsup mean at most -3/(4pi)+1/8<-.1137. The full one-count probability is nonnegative; fixed actual void/count limit still unknown.",
+      "evidence": [
+        "evidence/research/dirac_2269_2273_20261229/MANIFEST.json",
+        "evidence/research/dirac_2269_2273_20261229/finite_replay.json",
+        "evidence/research/dirac_2269_2273_20261229/README.md",
+        "evidence/research/dirac_2269_2273_20261229/audits/2269/independent_full_signed_parity_review.md",
+        "evidence/research/dirac_2269_2273_20261229/audits/2269/independent_full_counting_tomography_review.md",
+        "evidence/research/dirac_2269_2273_20261229/audits/2269/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_full_euler_unmatched_charge_parity.py",
+        "computations/verification/verify_full_euler_counting_cardinality_tomography.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6EulerParityChargeShoreFinite.lean",
+        "formalization/Bgs/W6EulerCountingCardinalityTomography.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2270",
+      "title": "Literal two-band full unmarked pin algebraic openness, exact physical Hermite interpolation and return-section law",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "At each literal 41-power, any two linearly independent positive-clock coefficient rows give full unmarked intensities algebraically independent over the complete old-level field, with pin regular-value and positive smooth local Haar pushforward for finitely many level pairs. The full raw-clock window has the stated linear Hermite rank, not arbitrary joint algebraic independence. On the true real coupling curve, at any fixed finite level, exact algebraic-coupling Hermite interpolation is sharp; every single nontrivial D or V distinguishes all positive algebraic couplings, but the resulting map is discontinuous in finite-precision data. For unrestricted real coupling, positive asymptotic intensity of exact D returns and continuous positive conditional density of other readings near actual pin. These are levelwise results, not estimates uniform in n or identification of actual limiting V.",
+      "evidence": [
+        "evidence/research/dirac_2269_2273_20261229/MANIFEST.json",
+        "evidence/research/dirac_2269_2273_20261229/finite_replay.json",
+        "evidence/research/dirac_2269_2273_20261229/README.md",
+        "evidence/research/dirac_2269_2273_20261229/audits/2270/independent_two_band_and_regular_review.md",
+        "evidence/research/dirac_2269_2273_20261229/audits/2270/independent_polynomial_contact_review.md",
+        "evidence/research/dirac_2269_2273_20261229/audits/2270/independent_global_physical_hermite_review.md",
+        "evidence/research/dirac_2269_2273_20261229/audits/2270/independent_exact_physical_return_section_review.md",
+        "evidence/research/dirac_2269_2273_20261229/audits/2270/independent_physical_contact_audit.md",
+        "evidence/research/dirac_2269_2273_20261229/audits/2270/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_unmarked_two_band.py",
+        "computations/verification/verify_unmarked_physical_contact.py",
+        "computations/verification/verify_unmarked_global_hermite.py",
+        "computations/verification/verify_unmarked_exact_return_section.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeUnmarkedTwoBandFinite.lean",
+        "formalization/Bgs/NativePhysicalHermiteFinite.lean",
+        "formalization/Bgs/NativePhysicalReturnSectionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 9,
+        "verifiers": 4,
+        "formalization": 3
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2271",
+      "title": "All fixed smooth controlled words can miss order-one canonical energy; two-symbol actual static intertwiner reconstruction",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Nonnative paired arrays have exact genuine initial log-prefix and determinant, same all fixed smooth controlled tracial words to O(N^-infty), including balanced words, yet separated canonical energy; comparison not guaranteed to match true native Egorov. Conversely the actual two fixed Weyl generator conjugations through the cubic Moyal term (four fixed computable symbols) produce a static linear intertwiner whose unique bottom singular vector reconstructs the literal U up to scalar and normalized HS O(N^-3), hence true canonical scalar to additive O(N^-1) without occupancy. The exact intertwiner spectrum is flat under unitary change; the realigned projector, not its eigenvalues, carries V. This is a genuine sufficient input, not a limit evaluation.",
+      "evidence": [
+        "evidence/research/dirac_2269_2273_20261229/MANIFEST.json",
+        "evidence/research/dirac_2269_2273_20261229/finite_replay.json",
+        "evidence/research/dirac_2269_2273_20261229/README.md",
+        "evidence/research/dirac_2269_2273_20261229/audits/2271/independent_fixed_smooth_all_words_audit.md",
+        "evidence/research/dirac_2269_2273_20261229/audits/2271/independent_static_intertwiner_audit.md",
+        "evidence/research/dirac_2269_2273_20261229/audits/2271/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_fixed_smooth_all_orders_heisenberg_no_go.py",
+        "computations/verification/verify_all_words_controlled_heisenberg_no_go.py",
+        "computations/verification/verify_native_two_symbol_static_intertwiner.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/FixedSmoothControlledHeisenbergFinite.lean",
+        "formalization/Bgs/AllWordsControlledHeisenbergFinite.lean",
+        "formalization/Bgs/NativeTwoSymbolStaticIntertwinerFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 3,
+        "formalization": 3
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2272",
+      "title": "Native microscopic spectral subspace quantum ergodicity and logarithmic two-generator spectral stability; physical coherent-scale Bott exclusion and microscopic resolvent stability",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Actual fixed map: all unit superpositions in typical shrinking spectral-window subspaces have area Husimi limit; basis-invariant compressed observables vanish in operator norm on typical microscopic origins, with quantitative level-two exceptional set bound and ordinary Hilbert-Schmidt compression estimate. Two-generator normalized-HS Egorov difference o(N^-2 sqrt(log N)) implies weak local-spectral equivalence by dyadic log averaging and compact Fourier gradients; no factorial-moment or canonical V claim. Without any presumed symbol class, actual scalar near-commutants with both physical Weyl operator-norm gradients o(N^-1/2) have zero Bott index; hence any nonzero-index family must have genuinely coherent-scale roughness. Actual smooth O(1/N) phase comparisons enjoy basis-invariant operator norm convergence of microscopic compact spectral effects for almost every fixed tower origin, expected ordinary HS² O(1/log N), trace-norm O(1/sqrt(log N)), and smoothed fixed-s sharp projection trace-norm control; no second count moment is assumed. For arbitrary finite unitaries, small ordinary trace-norm distance controls origin-averaged microscopic resolvent trace distance, compact effects and sharp projection stability; actual almost-scalar shift conjugators thus intertwine physical local spectral subspaces with the translated origin, leaving off-window gradients undetermined.",
+      "evidence": [
+        "evidence/research/dirac_2269_2273_20261229/MANIFEST.json",
+        "evidence/research/dirac_2269_2273_20261229/finite_replay.json",
+        "evidence/research/dirac_2269_2273_20261229/README.md",
+        "evidence/research/dirac_2269_2273_20261229/audits/2272/independent_second_order_log_stability_audit.md",
+        "evidence/research/dirac_2269_2273_20261229/audits/2272/independent_qe_half_bloch_audit.md",
+        "evidence/research/dirac_2269_2273_20261229/audits/2272/independent_physical_gradient_fundamental_review.md",
+        "evidence/research/dirac_2269_2273_20261229/audits/2272/independent_trace_norm_projector_intertwining_audit.md",
+        "evidence/research/dirac_2269_2273_20261229/audits/2272/independent_microscopic_operator_resolvent_audit.md",
+        "evidence/research/dirac_2269_2273_20261229/audits/2272/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_dyadic_gradient_finite.py",
+        "computations/verification/verify_native_physical_weyl_gradient_planck_bott.py",
+        "computations/verification/verify_native_local_subspace_resolvent.py",
+        "computations/verification/verify_native_trace_norm_microscopic_projector_intertwining.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeDyadicFourierGradientFinite.lean",
+        "formalization/Bgs/PhysicalWeylGradientPlanckBottFinite.lean",
+        "formalization/Bgs/NativeLocalSubspaceResolventFinite.lean",
+        "formalization/Bgs/NativeTraceNormProjectorFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 9,
+        "verifiers": 4,
+        "formalization": 4
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2273",
+      "title": "Finite torus periodic character classification and physical half-Bloch microscopic transport separation",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the true fixed classical dynamics, finite periodic character resonance reduces to order one or two; exact signed phase orbit imbalance and physical four-fibre Weyl transport, with fractional determinant shift. Explicit smooth zero-pinned physical cocycle has the same squares of all classical periodic characters and positive asymptotic projective W1 separation from the literal spectrum (at least 28 tau). No assertion that their weak local laws differ or that actual BGS fails.",
+      "evidence": [
+        "evidence/research/dirac_2269_2273_20261229/MANIFEST.json",
+        "evidence/research/dirac_2269_2273_20261229/finite_replay.json",
+        "evidence/research/dirac_2269_2273_20261229/README.md",
+        "evidence/research/dirac_2269_2273_20261229/audits/2273/independent_qe_half_bloch_audit.md",
+        "evidence/research/dirac_2269_2273_20261229/audits/2273/root_analytic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_finite_character_half_bloch_transport.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/W6FiniteCharacterHalfBlochTransport.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
       },
       "methods": [
         "analytic_proof",
