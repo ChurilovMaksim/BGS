@@ -233,6 +233,8 @@ DIRAC_CRITICAL_TEX = "manuscript/unified_sections/dirac_critical_aperture_charac
 DIRAC_CRITICAL_RANGE = frozenset(range(2307,2310))
 DIRAC_ORDER_ONE_TEX = "manuscript/unified_sections/dirac_order_one_escape_casimir_angular_2310_2313.tex"
 DIRAC_ORDER_ONE_RANGE = frozenset(range(2310,2314))
+DIRAC_MARK_TEX = "manuscript/unified_sections/dirac_signed_smooth_mark_transfer_2314_2315.tex"
+DIRAC_MARK_RANGE = frozenset(range(2314,2317))
 
 
 def winding_w6_anchors(root: Path, previous: str = FRONTIER_TEX, chapter: str = WINDING_W6_TEX) -> set[int]:
@@ -285,6 +287,7 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
     dirac_global_numbers = None
     dirac_critical_numbers = None
     dirac_order_one_numbers = None
+    dirac_mark_numbers = None
     dirac_eighth_numbers = None
     for cid, row in claims.items():
         if not cid.startswith("BGS-TRACE-") or row["state"] != "proved":
@@ -511,6 +514,12 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
                 chain = (FRONTIER_TEX,WINDING_W6_TEX,ITINERARY_W6_TEX,CURVATURE_W6_TEX,CHARGE_ENTROPY_TEX,CHARGE_ACTIVATION_TEX,SWITCHING_TEX,RARE_HISTORY_TEX,TURNING_PRESSURE_TEX,RECOVERED_STAGE11_TEX,HILBERT_RESUMED_TEX,HILBERT_THIRD_TEX,HILBERT_FOURTH_TEX,HILBERT_FIFTH_TEX,HILBERT_SIXTH_TEX,HILBERT_SEVENTH_TEX,HILBERT_EIGHTH_TEX,HILBERT_NINTH_TEX,DIRAC_RESUMED_TEX,DIRAC_SECOND_TEX,DIRAC_THIRD_TEX,DIRAC_FOURTH_TEX,DIRAC_FIFTH_TEX,DIRAC_SIXTH_TEX,DIRAC_SEVENTH_TEX,DIRAC_EIGHTH_TEX,VOID_PROFILE_TEX,RECOVERED_DIRAC_SINGLE_TEX,DIRAC_LATE_TEX,DIRAC_NIGHT_TEX,DIRAC_COMPENSATION_TEX,DIRAC_GLOBAL_TEX,DIRAC_CRITICAL_TEX,DIRAC_ORDER_ONE_TEX)
                 for previous,chapter in zip(chain,chain[1:]):dirac_order_one_numbers=winding_w6_anchors(ROOT,previous,chapter)
             if DIRAC_ORDER_ONE_TEX not in row['manuscript'] or i not in dirac_order_one_numbers:fail(f'{cid}: Dirac order-one continuation lacks its own inline manuscript anchor')
+            continue
+        if i in DIRAC_MARK_RANGE:
+            if dirac_mark_numbers is None:
+                chain = (FRONTIER_TEX,WINDING_W6_TEX,ITINERARY_W6_TEX,CURVATURE_W6_TEX,CHARGE_ENTROPY_TEX,CHARGE_ACTIVATION_TEX,SWITCHING_TEX,RARE_HISTORY_TEX,TURNING_PRESSURE_TEX,RECOVERED_STAGE11_TEX,HILBERT_RESUMED_TEX,HILBERT_THIRD_TEX,HILBERT_FOURTH_TEX,HILBERT_FIFTH_TEX,HILBERT_SIXTH_TEX,HILBERT_SEVENTH_TEX,HILBERT_EIGHTH_TEX,HILBERT_NINTH_TEX,DIRAC_RESUMED_TEX,DIRAC_SECOND_TEX,DIRAC_THIRD_TEX,DIRAC_FOURTH_TEX,DIRAC_FIFTH_TEX,DIRAC_SIXTH_TEX,DIRAC_SEVENTH_TEX,DIRAC_EIGHTH_TEX,VOID_PROFILE_TEX,RECOVERED_DIRAC_SINGLE_TEX,DIRAC_LATE_TEX,DIRAC_NIGHT_TEX,DIRAC_COMPENSATION_TEX,DIRAC_GLOBAL_TEX,DIRAC_CRITICAL_TEX,DIRAC_ORDER_ONE_TEX,DIRAC_MARK_TEX)
+                for previous,chapter in zip(chain,chain[1:]):dirac_mark_numbers=winding_w6_anchors(ROOT,previous,chapter)
+            if DIRAC_MARK_TEX not in row['manuscript'] or i not in dirac_mark_numbers:fail(f'{cid}: Dirac mark continuation lacks its own inline manuscript anchor')
             continue
         if i >= FRONTIER_START and (FRONTIER_TEX not in row["manuscript"] or i not in numbers):
             fail(f"{cid}: proved recent frontier claim lacks an inline manuscript anchor")

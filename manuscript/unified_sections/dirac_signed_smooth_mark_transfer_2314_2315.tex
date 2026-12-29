@@ -1,0 +1,418 @@
+% Exact reviewed post-reset proof sources.
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+\noindent\textbf{BGS-TRACE-2314.} \BgsSource{mathematics/fixed-map/native_corrected_multiplicative_log_run_signed_transfer.md}{Proof source.}\par
+\subsection{Actual corrected multiplicative chronological marks: polynomially small signed Heisenberg graph traces}
+
+\textbf{Theorem.} This uses the native corrected lift of TRACE-765, the central-label polarization of TRACE-766, and the actual local quantum aperture trace-norm theorem. It does not identify a sharp run indicator in the original W6 coefficients.
+
+Let the native fixed point \(p\) and fixed smooth nonnegative local aperture \(\chi\le1\), equal to 1 near \(p\), be those of the chronological aperture theorem. Let \(A_N\) be its exact coherent aperture, \(U_N\) the unchanged physical propagator. Write \(h=N^{-1}\), \(\lambda=\lambda_p\), \(D\) for the normalized transverse bare dilation together with the bare contraction of the TRACE-765 fibre. Choose \(\delta=1/100\), \(K=\lfloor N^\delta\rfloor\), and \(R=L N^\delta\), where \(L\) is a sufficiently large fixed constant. Set \(\eta=\sqrt h R\). The fibre coordinates \(P_{j,a,k}\) of TRACE-765 are now expressed as \(P_{j,a,k}=R^j\widetilde P_{j,a,k}\), \(j=1,2\). This is a linear change of coordinates, not a change of unmarked dynamics or its cyclic scalar correction. Let \(E_N\) be the actual corrected lift realized on these scaled fibre spaces.
+
+Write \(A_{N,K}=\sum_{|d|_\infty\le K} c_{N,d}W_d\), where \(c_{N,d}\) are the exact coherent-aperture Fourier coefficients (the smooth \(\chi\) coefficients times its coherent scalar multiplier). The ordinary-half Weyl convention is the same as TRACE-765. Fixed smoothness gives, for every fixed \(B\),
+\[
+ \|A_{N,K}-A_N\|=O_B(N^{-B}),\qquad
+ \sum_d |c_{N,d}|(1+|d|)^j\le C_j.                    \tag{1}
+\]
+All Fourier sums in the actual auxiliary mark below are truncated, rather than relying on unsupported analytic continuation of a compactly supported smooth aperture.
+
+\subsubsection{1. A corrected multiplicative Fourier mark without horizontal translation}
+
+Use the TRACE-765 formal marginal \(W_j\), \(W_0=R_y\delta_y\), \(R_y(z)=e^{-iyz^2/2}\), with the coefficient normalization \(P_{2,0,0}=0\). For a real integer Fourier label \(d\), form
+\[
+ \widehat W_j=\sum_{a=0}^j \frac{S_d^a}{a!}W_{j-a},\quad j=1,2,
+ \qquad c_d(y,P)=[z^0\delta_y] R_y^{-1}\widehat W_2.       \tag{2}
+\]
+Define the finite vertical map \(M_d^{\rm vert}\) by keeping \(y\) unchanged, assigning the order-one coefficients from \(\widehat W_1\), and assigning the order-two coefficients from \(\widehat W_2-c_dW_0\). It is well-defined: the transverse displacement generator only acts on \(z\), raises polynomial degree by at most one, preserves the prescribed degree/order ranges, and changes parity. It leaves the order-one vacuum zero. The actual mark is multiplication by \(e(d\cdot x)\) on sections, pushforward of the vertical density by \(M_d^{\rm vert}\), and multiplication of its scalar by \(\exp(-hc_d)\) evaluated on the input fibre. In particular its \textbf{base action is identity}, in contrast to the central raw Weyl mark (TRACE-766) which translates the base by \(-hJd\).
+
+The exact horizontal split of this mark is \(W_d\otimes\exp(\sqrt h S_d)\). Its low-order vacuum coefficients after applying the corrected vertical update are precisely the new \(W_j\): at order two the scalar subtracts \(c_dW_0\). To see the marginal assertion even in the presence of vertical derivative distributions, integrate over all the added \(P\) coordinates first. The update preserves \(y\), so this integration commutes with the pushforward; the order-two scalar factor multiplies only the leading density supported at the current fibre. The order-three marginal has odd transverse parity, even though its coefficient is not tracked, since the mark has even-in-\(\sqrt h\) scalar correction and the transverse displacement reverses the order-one parity. Thus the marked vacuum is exactly 1 through degree three on a scalar chronological path with fixed labels. The recursive kick proof of TRACE-765 applies between these marks; the new \(P\) entries are exactly its required initial marginal coefficients. The scalar term may be complex and is not discarded.
+
+Let \(\mathcal M_{N,d}\) denote this combined actual mark and \(T_N=\sum_{|d|_\infty\le K}c_{N,d}\mathcal M_{N,d}E_N\). This is a sum of true base-identity marked transfers followed in composition by the same native one step. The label dependence of its added fibre dynamics is essential.
+
+\subsubsection{2. Uniform scaled spaces and one-step operator control}
+
+Here are the quantitative details which permit a growing number of marks. On the fixed radius-2 polydisc in \(y,\widetilde P\), each scaled vertical formula (2) differs from identity by a polynomial bounded, with its first derivatives, by
+\[
+ C(|d|/R+|d|^2/R^2),\qquad |c_d|\le C R^2.             \tag{3}
+\]
+Indeed a contribution from \(W_{j-a}\) has exactly at most degree \(a\) in the label, and after rescaling its coefficient is multiplied by \(R^{-a}\). Multiplication by \(S_d\) on the gauge \(R_y\) has coefficients linear in label and bounded polynomial in \(y,z,\partial_z\). The new order-two constant has terms from \(W_0,W_1\) only, since the previous constant was zero. Derivative estimates follow from the same finite polynomials. Choose \(L\) so large that these shifts and derivatives for all truncated labels are less than \(10^{-3}\) on the radius-1.5 polydisc; the numerical choice is independent of \(N\). The bare normalized vertical step still contracts by at least \(\lambda_{\rm bare}^{-1}<.172\). After the actual kick its map is inside radius .2 and derivative norm at most .2, exactly as in TRACE-765. The corrected mark then produces a vertical map inside radius .201 with derivative norm at most .201; we use .22 throughout. No Fourier-branch fixed point is lost.
+
+For clarity, the scaled kick bounds from TRACE-765 are uniform in \(R\): its order-\(j\) field is linear in \(P_j\) and lower-order entries, since the displayed recurrence is linear in the marginal coefficients and the velocity \(v(y)\) is independent of them. Scaling only introduces powers \(R^{-a}\le1\) on lower-order-to-higher-order terms. Bare contraction multipliers are unchanged. The feedback polynomial \(b/R^2\) is bounded by the same uniform weighted coefficient ceiling, since its terms have order at most two and are linear in the coefficient entries. In the actual generator replace \(\sqrt h\) by \(\eta/R\), and \(h b\) by \(\eta^2 (b/R^2)\). All the centered real displacement, Gaussian Schur, and vertical weighted-shift estimates of TRACE-765 §D therefore retain the displayed ceilings (or fixed factors from the same coordinate basis); the kick is still bounded by \(10^{44}\tau\) in its one-step comparison to the bare normalized transfer. The whole one-step kick Taylor expansion to order three in \(\eta\), retaining the actual physical guiding matrices, has uniform coefficient bounds and uniform \(O(\eta^4)\) remainders across any of the fixed positive radius gaps used there. The real-domain proof uses the actual analytic lift with the scaled coordinates and is unchanged: the small scaled field maps a polydisc strictly inside the next polydisc; the horizontal shift covariance is unchanged. For the zero model and the finite-order hierarchy the same diagonal dilation and bounded polynomial degree shift proof applies.
+
+For the mark, displacement size is bounded by \(C|\eta||d|/R\). The real packet translation kernel and its finite Taylor remainder are bounded across each fixed positive radius gap by the polynomial-Gaussian kernel in TRACE-765, uniformly for these labels (replace each label factor by \(|d|/R\)). The fibre pushforward is analytic by (3). On the dual analytic Hardy coefficient spaces, composition by a map within \(\epsilon\) of identity differs from identity by \(O(\epsilon)\) across a fixed positive radius gap: by Cauchy, the test gradient on the smaller disc is at most a gap-dependent constant times its Hardy norm on a larger disc; integrate on the segment joining the two images, then sum the coefficient bound on a still smaller disc. This also supplies its uniform operator bound. The scalar multiplier \(e^{-\eta^2 c_d/R^2}\) and its Taylor remainder have uniform bounds across the same gaps. In particular, if a mark follows a bare-smoothed or kicked-smoothed vector, its degree-zero operator differs from \(W_d\otimes I\) on the output space by at most \(C(|d|/R+|d|^2/R^2)\) times the incoming smoothing norm. This proof uses neither a standalone boundedness assertion for an arbitrary analytic composition on a fixed Hardy radius nor exponentiation of full real displacement on holomorphic oscillator space.
+
+Write \(\mathcal E(\zeta)\), \(\mathcal T(\zeta)\) for the operator coefficient polynomials to degree three, respectively of one unmarked step and one marked step (truncate the product by total degree). They are actual bounded polynomials on the same packet space \(H_0\), and
+\[
+ \|E_N-\mathcal E(\eta)\|+\|T_N-\mathcal T(\eta)\|
+ \le C\eta^4.                                             \tag{4}
+\]
+The proof allocates a fixed number of positive gaps to the fixed-degree coefficient products and integral remainders. There is ample gain from the bare before both real small kick and mark: e.g. start with the TRACE-765 gain from radius -.02 to .02, use .001 for the true kick and reserve a fixed .005 for a mark and its polynomial test estimates. For (4) no number of gaps grows with duration. The same allocation retains a positive gain on the actual \(E_N,T_N\), giving trace norm \(O(N)\) by two Hardy/packet inclusions. From (1),(3) the summed degree-zero mark error after smoothing is \(O(R^{-1})\), not \(\sum |c_{N,d}|\) times a fixed error.
+
+\subsubsection{3. Adapted norm and uniform logarithmic compression}
+
+Let \(P_0=JC\) be the bare vacuum projection on the transverse and vertical factors. The exact bare power bound of TRACE-765 is \(\|D^n-P_0\|\le10^{12}\lambda_{\rm bare}^{-n}\). Give this tensor product the equivalent Hilbert norm
+\[
+ |v|_*^2=\|P_0v\|^2+\sum_{j\ge0} (.3)^{-2j}
+                     \|D^j(I-P_0)v\|^2.                 \tag{5}
+\]
+Equivalence constants are absolute (conservatively \(10^{15}\)); the upper bound follows from \(\lambda_{\rm bare}^{-1}<.172<.3\), the lower from the \(j=0\) term, and all central guiding matrices have exactly their ordinary operator bound after tensoring. The vacuum is orthogonal to its complement in this norm, and \(D\) has norm at most 1, with complement norm at most .3. Consequently, in (5), the actual and degree-zero \(E_N\) differ from \(U_N\otimes D\) by a uniformly tiny perturbation (\(10^{44}\tau\) times the fixed norm equivalence, still <\(10^{-15}\)). The degree-zero \(T_N\) differs from \(A_{N,K}U_N\otimes D\) by that same tiny kick perturbation times \(\|A_{N,K}\|\), plus \(O(R^{-1})\). This uses the summed Fourier degree-zero estimate above rather than bounding the norm by the Fourier Wiener norm to the power of duration.
+
+Fix \(\gamma=10^{-3}\). By (1),(4), the uniform polynomial coefficient bounds, and the tiny perturbations just noted, there exists a fixed \(\zeta_0>0\) such that, for all sufficiently large \(N\) and \(|\zeta|\le\zeta_0\),
+\[
+ |\mathcal E(\zeta)|_*\le1+\gamma,\qquad
+ |\mathcal T(\zeta)|_*\le1+\gamma,                         \tag{6}
+\]
+and the same bounds hold for the real actual \(E_N,T_N\). Shrinking the fixed radius if necessary, the exact annular projectors \(\Pi(\zeta)\) of \(\mathcal E(\zeta)\), and the actual projector \(\Pi\) of \(E_N\), satisfy uniform resolvent and projector bounds and are close to \(P_0\) (say within \(10^{-3}\)). Indeed in (5) the bare unitary band and .3 complement give the fixed contour resolvent directly by Neumann; the uniform perturbation on both contours is small. Actual projector error relative to \(\Pi(\eta)\) is \(O(\eta^4)\). With \(Q=I-\Pi\), it follows directly by expanding around \(P_0\) and its orthogonal complement that
+\[
+                       |QT_NQ|_*\le .4 .                 \tag{7}
+\]
+For example the difference from \((I-P_0)(A_{N,K}U_N\otimes D)(I-P_0)\) is bounded by the one-step norm perturbation plus twice the projection error times the uniformly bounded operator and projector norms. This is a genuine bound on the actual compressed inner operation, not a spectral-radius assumption.
+
+By the scalar path vacuum identity of §1, the coefficient through degree three of every fixed vacuum word of unmarked and corrected Fourier marked steps is exactly its physical central word at zero degree and is zero at degrees 1,2,3. This follows by the noncommuting central label polarization of TRACE-765/766: expand the finitely many labels of each marked step and the kick scalar controls. For each fixed label/control string, central guiding product is identical for every allocation of transverse degree; the normalized vertical recurrence gives the cancellation. The scaled parameters give the same coefficient identity, since replacing \(\sqrt h\) by \(\zeta/R\) only multiplies an entire degree by \(R^{-j}\). Extend the coefficient identity from exterior resolvent power series to the two annular contours just as in TRACE-766 (one variable at a time). This proves, for each fixed integer \(s\), the identity through degree three for
+\[
+                  C\Pi(\zeta)\mathcal T(\zeta)^s\Pi(\zeta)J
+\]
+with zero-degree \((A_{N,K}U_N)^s\). The statement is coefficientwise finite, not a uniform assertion about fixed-time Dyson expansions. To obtain growing-time control, instead use (6) on the fixed complex disc and Cauchy: the degree-four and higher remainder at \(\eta\) is at most \(C\eta^4(1+\gamma)^s\). The real one-step error (4) then telescopes to at most \(Cs\eta^4(1+\gamma)^s\); projectors cost the same. Likewise \(C\Pi J=I+O(\eta^4)\) and \(CE_N\Pi J=U_N+O(\eta^4)\). With the uniformly conditioned identification \(\Phi=C|_{\operatorname{ran}\Pi}\), we obtain
+\[
+ \left\|\Phi\Pi T_N^s\Pi\Phi^{-1}-(A_{N,K}U_N)^s\right\|
+       \le C(1+s)\eta^4(1+\gamma)^s.                     \tag{8}
+\]
+The power \(\eta^4=L^4N^{-2+4\delta}\) is enough; no arbitrary-order corrected lift is invoked. Also \(\|E_N^m\|\le C\) uniformly for \(0\le m\le2N\), by its outer identification error \(O(\eta^4)\), the unitary physical band and its inner fixed contour. These bounds are in equivalent norms uniformly in \(N\).
+
+\subsubsection{4. Actual suppression and full lifted power decay}
+
+Put \(t_N=\lceil2\log_\lambda N\rceil+b\), where a fixed integer offset is harmless. By the actual long chronology theorem, \(\|(A_NU_N)^s\|\le C N^{-1/2}\) for \(t_N\le s\le3t_N\) (unitary endpoints do not alter the cyclic chronology product norm; later factors contract). By (1), the same follows for \(A_{N,K}\) on this window by direct telescoping. The error in (8) on \(0\le s\le3t_N\) is \(o(N^{-1/2})\), since \(4\delta=.04\), \(\gamma=.001\), and \(\lambda>5\). Hence in the full scaled space
+\[
+             \|\Pi T_N^s\Pi\|_*\le C N^{-1/2},
+                         \qquad t_N\le s\le3t_N.          \tag{9}
+\]
+To control the entire operator, one must not simply replace its complementary blocks by outer ones. Use the exact first/last crossing formulas, e.g.
+\[
+ QT^s\Pi=\sum_{j=0}^{s-1}(QTQ)^j QT\Pi\,\Pi T^{s-j-1}\Pi,
+\]
+\[
+ \Pi T^sQ=\sum_{j=0}^{s-1}\Pi T^{s-j-1}\Pi\,\Pi TQ(QTQ)^j,
+\]
+and
+\[
+ QT^sQ=(QTQ)^s+\sum_{i,j\ge0,\ i+j\le s-2}(QTQ)^i QT\Pi
+                  \,\Pi T^{s-i-j-2}\Pi\,\Pi TQ(QTQ)^j.
+\]
+They partition a word by its first and last visit to the outer sector, or follow by the block recurrence. At \(s=3t_N+2\), use (8),(9) also with these fixed +2 endpoints. Each term either has an outer interval of length at least \(t_N\), or one of its complementary intervals of length at least \(t_N\). In the latter case (7) costs \(.4^{t_N}\), while the remaining block norms are at most \(C(1+\gamma)^{3t_N+2}\); in the former case use (9), with other blocks contractive by (7). Thus the number \(O(t_N^2)\) of terms gives
+\[
+                   \|T_N^{3t_N+2}\|_*\le C N^{-1/3}.      \tag{10}
+\]
+Indeed \(.4^{t_N}\le C N^{-2\log(2.5)/\log\lambda}\), with \(\lambda<6\), and the loss from (6) is less than \(N^{.004}\). Now any prescribed \(A_*>0\) follows by a fixed number of complete blocks (10); a residual shorter block costs at most \((1+\gamma)^{3t_N+2}\), and this is absorbed by one extra full block. In particular for every \(A_*>0\) there is \(C_{A_*}\) such that
+\[
+   |\operatorname{Tr}(T_N^r E_N^{m-r})|=O(N^{-A_*}),
+   \quad C_{A_*}\log N\le r\le m-1,
+   \quad 5N/4\le m\le7N/4.                               \tag{11}
+\]
+Use one nuclear unmarked factor \(\|E_N\|_1=O(N)\), the uniformly bounded remaining unmarked power from §3, and enough complete marked blocks. This is a global signed bound, not an exponentially large sum of pointwise semiclassical errors.
+
+\subsubsection{5. Canonical doubled logarithmic marked block}
+
+In addition to the arbitrary-power long-duration statement, at the shorter duration \(r=t_N=\lceil2\log_\lambda N\rceil+b\) the *corrected-branch* trace already obeys
+\[
+                    |\operatorname{Tr}(T_N^{t_N}E_N^{m-t_N})|
+                                   =O(N^{-1/2}).              \tag{11a}
+\]
+To see this, the unmarked long return is exactly block-diagonal with respect to the unmarked \(\Pi,Q\). The two mixed trace blocks vanish by cyclicity and \(\Pi Q=0\), and the all-inner term is exponentially small by the inner fixed-contour nuclear estimate \(\|Q E_N^{m-t_N}\|_1\le CN2^{-(m-t_N)+1}\), multiplied by the polynomial bound on \(\|T_N^{t_N}\|\) from (6). In the outer finite band (8) costs at most \(CN(1+t_N)\eta^4(1+\gamma)^{t_N}=o(N^{-1/2})\) in trace norm, since \(\eta^4=L^4N^{-2+.04}\). The actual chronological nuclear norm \(\|(A_NU_N)^{t_N}\|_1=O(N^{-1/2})\) is the double-logarithmic theorem; (1) permits the truncated coefficient matrix replacement with error smaller than any inverse power, even in trace norm. The outer long-return norm is bounded by the conditioned physical comparison. This proves (11a). It concerns precisely the new branch-corrected mark with its scalar correction retained, not the original uncorrected smooth product.
+
+\subsubsection{6. Exact corrected smooth graph observable}
+
+For definiteness restrict \(r\le C_0\log N\) for a fixed sufficiently large \(C_0\); (11) has no such restriction but this is the intended run scale. Expand exactly the finite Fourier label word \(\mathbf d=(d_1,\ldots,d_r)\) in the marked block. For each original fixed point \(F^m x=x\), follow the unchanged base periodic orbit and the unique cyclic lifted fibre with the corrected marks (2) at the (r) indicated successive dates. Existence and uniqueness follow from the .22 contraction per combined marked step and .2 unmarked step in the same fixed polydisc. Let \(B_x(\mathbf d)\) be the accumulated original kick feedback on that fibre, let \(C_x(\mathbf d)=\sum_j c_{d_j}(y_j,P_j)\) evaluated before the marks, and let \(R_{x,\mathbf d}\) denote the cyclic vertical map. Write \(x_j\) for the base date at which the mark is applied (after its associated physical \(F\) step). TRACE-765 §G's horizontal heat regularization applies to these branch transfers: the base mark is multiplication by an analytic mode and has no translation, the vertical map is analytic and strictly contracting after its associated step, and the finite Fourier branch lies on the same common Hermite core. At fixed \(N,m,r\) every sum is finite. The common-core real realization is for the combined branch \(\mathcal M_{N,d}E_N\), whose vertical map sends a slightly enlarged unit disc strictly inside radius .22, so the real vertical matrix coefficients are exponentially summable as in TRACE-765 §G. No standalone fixed-radius boundedness of the raw vertical mark is needed. Thus the actual graph trace is exactly
+\[
+ \sum_{\mathbf d}\prod_{j=1}^r c_{N,d_j}
+  \sum_{F^m x=x} \frac{a_{m,x}(N)\sqrt{\Lambda_x}
+      \exp\{h[B_x(\mathbf d)-C_x(\mathbf d)]\}
+       \prod_{j=1}^r e(d_j\cdot x_j)}
+      {|\det(I-DF^m(x))|\det(I-DR_{x,\mathbf d})}.        \tag{12}
+\]
+The metaplectic scalar/action phase \(a_{m,x}\) is precisely the unmarked original one: no marked base twist was introduced. The expanding multiplier \(\Lambda_x\) is likewise unchanged, since the mark keeps \(y\) fixed, so the exact Riccati lift follows the same base orbit. No additional vertical Jacobian arises from density pushforward other than the displayed graph determinant. The norm of the cyclic fibre derivative is bounded by \(.22^m\); the absolute corrected scalar is bounded by \(\exp(C hR^2(m+r))=\exp(O(N^{2\delta}))\), using the scaled bounds. This coarse bound suffices: after dropping the extra factor \([(1-\Lambda_x^{-1})\det(I-DR_{x,\mathbf d})]^{-1}\), the absolute discarded sum is at most
+\[
+ C\left(\sum_d|c_{N,d}|\right)^r e^{C N^{2\delta}}
+                      (.22\lambda_{\rm bare}/\sqrt{5})^m.
+\]
+The fixed point count is \(<\lambda_{\rm bare}^m\), \(\Lambda_x\ge5^m\); the ratio estimate uses the fixed finite fibre dimension. Since \(.22\lambda_{\rm bare}/\sqrt5<.58\), and \(r=O(\log N)\), this is exponentially small. Combining (11),(12) gives the corrected smooth signed sum with the standard stationary denominator:
+\[
+ \boxed{\displaystyle
+  \sum_{F^m x=x}\frac{a_{m,x}(N)}{\sqrt{|\det(I-DF^m(x))|}}
+  \sum_{\mathbf d}\prod_{j=1}^r c_{N,d_j}e(d_j\cdot x_j)
+       \exp\{h[B_x(\mathbf d)-C_x(\mathbf d)]\}
+        = O(N^{-A_*}).}                                   \tag{13}
+\]
+The duration constant depends on \(A_*\) and the fixed aperture, and all clocks in (11) are uniform. At \(r=t_N\), the identical corrected branch graph sum in (13) is instead \(O(N^{-1/2})\) by (11a) and the same exponentially small discarded determinant bound. The exact marked trace counts rooted fixed points once each; it is not multiplied by an unmarked primitive period. Its signed completion includes all primitive/repeat roots and all retained Fourier labels.
+
+\subsubsection{7. Scope and the open bridge}
+
+Equation (13) is a new corrected multiplicative smooth occupancy observable of the *actual* periodic orbit system with a true fixed-point aperture, not a separate shifted-map or random-ensemble trace. But it is \textbf{not} the bare scalar product \(\prod_j\chi(x_j)\) multiplying the old TRACE-765/true W6 corrected weight. The mark modifies the finite feedback fibre, and its additional scalar \(c_d\), with all chronological branch dependencies, must be retained. Moreover the truncated coherent Fourier mark is not a sharp run-start indicator; the actual smooth chronological quantum product cannot be replaced by the isotropic quantization of a collapsed classical strip. No termwise \(O(h)\) error permits removal of these distinctions over exponentially many roots. Even if a sharp run-root sum were proved equal to (13), converting its rooted mark multiplicity to an unmarked geometric primitive sum requires the exact run count and a factor comparable to \(m\) for a single unique mark. No statement about all omitted complementary orbit sectors, canonical \(J_2\), \(V_N\to8/3\), or full Sine2 follows here.
+
+\noindent\textbf{BGS-TRACE-2315.} \BgsSource{mathematics/fixed-map/native_original_corrected_w6_smooth_log_run_signed_deletion.md}{Proof source.}\par
+\subsection{Unchanged TRACE-765 corrected periodic weights: arbitrary-power signed deletion by a fixed smooth chronological occupancy mark}
+
+Inherit the original fixed-strength native quantum map, its smooth actual classical map \(F\), the exact corrected prequantum transfer \(E_N\) of TRACE-765 and its \textbf{unchanged} periodic scalar \(B_{m,x}\) (including the original once-per-\(N\) action calibration). Let \(p\) be an actual fixed point, \(\lambda=\lambda_p\in(5,6)\) its multiplier. Work with the sufficiently small fixed neighborhood of \(p\) on which the actual long chronological quantum aperture theorem holds.
+
+\textbf{Theorem.} There is a fixed real compactly supported smooth aperture \(0\le\chi\le1\), equal to one on a fixed neighborhood of \(p\), supported within the preceding neighborhood, for which the following holds. Define the actual unmarked, corrected periodic weight and rooted chronology
+\[
+ \beta_{m,x}(N)=\frac{a_{m,x}(N)\exp(B_{m,x}/N)}
+                       {\sqrt{|\det(I-DF^m(x))|}},\quad
+ \mathcal S_{N,m,r}(\chi)=\sum_{F^m x=x}\beta_{m,x}(N)
+                                      \prod_{j=0}^{r-1}\chi(F^j x).
+\]
+For every fixed \(A_*>0\), there exists \(C_{A_*}\) such that uniformly at integer clocks
+\[
+  5N/4\le m\le7N/4,\qquad C_{A_*}\log N\le r\le m-1,
+       \qquad \mathcal S_{N,m,r}(\chi)=O(N^{-A_*}).         \tag{1}
+\]
+The same conclusion holds for any fixed sufficiently local aperture satisfying the Gevrey Fourier condition (2) below and the hypotheses of the actual quantum aperture theorem. It uses no shifted base orbit, no change of the TRACE-765 periodic feedback, no averaging of the pinned quantum operator and no branch-dependent mark correction. The result is a genuinely signed, globally summed Heisenberg-time periodic estimate for the explicit TRACE-765 corrected orbit representation; no pointwise equality to the separate implicit W6 graph scalar is asserted. It is not a sharp indicator or a complete signed complement theorem.
+
+\subsubsection{1. Fixed smooth aperture and an extremely accurate finite Fourier realization}
+
+Choose the aperture to satisfy
+\[
+                  |\widehat\chi(d)|\le C e^{-c|d|^{9/10}}.
+                                                                   \tag{2}
+\]
+For completeness this is possible with a fixed plateau inside a sufficiently small Euclidean coordinate rectangle in the lifted native neighborhood. The elementary function \(f(t)=e^{-t^{-9}}\) for \(t>0\), zero otherwise, has derivative bounds \(C^{k+1}(k!)^{10/9}\) on a bounded interval: on a complex circle of radius \(c_0t\), choose \(c_0\) so that \(\operatorname{Re}(z^{-9})\ge c_1t^{-9}\), use Cauchy, and maximize \(t^{-k}e^{-c_1t^{-9}}\). This maximum is at most \(C^k k^{k/9}\), which is at most \(C_2^k(k!)^{1/9}\). These estimates also show smooth flat extension at zero. Products \(f(t)f(1-t)\) and rescalings give fixed nonnegative supported Gevrey kernels; convolution of a normalized such kernel with an interval indicator gives a plateau equal to one and values between zero and one. Leibniz and the convolution derivative bound retain the stated Gevrey order. Take the product in the two original physical coordinates and periodize the small supported patch. Integrate by parts in the larger coordinate frequency and optimize the integer derivative order \(k\) proportional to \(|d|^{9/10}\) to obtain (2).
+
+Set \(h=1/N,\epsilon=\sqrt h\), and truncate only for the intermediate operator realization:
+\[
+      \chi_N(x)=\sum_{|d|_\infty\le N^2}\widehat\chi(d)e(d\cdot x),
+      \quad B_N=\sum_{|d|_\infty\le N^2}\widehat\chi(d)W_d .
+                                                                 \tag{3}
+\]
+The ordinary-half integer Weyl representatives are the exact ones of TRACE-765, even for these labels extending past the modular box; their finite matrices are unitary. By (2), \(\|\chi_N-\chi\|_\infty\le C e^{-c'N^{9/5}}\). Also the actual coherent aperture \(A_N=\mathcal A_N(\chi)\) satisfies
+\[
+                \|B_N-A_N\|=O(h),\qquad \|B_N\|\le1+Ch.         \tag{4}
+\]
+Indeed the fixed-symbol coherent comparison in the chronological aperture theorem uses the exact low integer-label scalar and the unitary high-label tail, and holds for this fixed smooth \(\chi\). The additional truncation tail is exponentially small. No low-label multiplier formula is asserted for an aliased label.
+
+\subsubsection{2. Uncorrected base-identity mark on the original exact lift}
+
+Let \(\mathcal M_N\) be multiplication by the trigonometric polynomial \(\chi_N(x)\) on the original prequantum sections, acting as \textbf{identity} on the full TRACE-765 contracting fibre. Define \(T_N=\mathcal M_N E_N\). In contrast to central Weyl insertions (TRACE-766), this is exactly a base-value mark, not a translating cut. By the exact split of TRACE-765 §B, its label component is \(W_d\otimes e^{\epsilon S_d}\), acting trivially on the vertical variables. No feedback or normalization specific to a mark is introduced.
+
+Use the unchanged real packet Hilbert spaces \(H_\delta\) and positive-radius gaps of TRACE-765. For the real transverse displacement \(e^{u S_d}\), packet covariance gives exactly a phase-space translation of the packet transform by a fixed linear vector of size at most \(C|u||d|\), up to a unit-modulus factor. Each function \(\langle q\rangle,\langle p\rangle\) is 1-Lipschitz, so the ratio of the exponential weights is bounded by \(\exp(C|u||d|)\). This proves the \textbf{same-space} operator estimate, not merely a small-displacement assertion,
+\[
+                 \|e^{u S_d}\|_{H_\delta\to H_\delta}
+                           \le e^{C|u||d|}.                   \tag{5}
+\]
+The vertical factor is unchanged. For every fixed positive gap, \(\|S_d^k\|_{H_{\delta_2}\to H_{\delta_1}}\le C_k|d|^k\) for \(k=1,2\), using the polynomial-Gaussian matrix elements of TRACE-765 §D, or its Taylor estimate with the label factors restored. The real integral Taylor remainder, combined with (5), gives
+\[
+ \|e^{\epsilon S_d}-I-\epsilon S_d\|_{H_{\delta_2}\to H_{\delta_1}}
+                       \le C h |d|^2 e^{C\epsilon |d|}.       \tag{6}
+\]
+No complex-time full displacement is used. Because for all labels in (3)
+\[
+ \epsilon |d|^{1/10}\le C N^{-1/2} (N^2)^{1/10}=O(N^{-3/10}),
+\]
+the factor \(e^{C\epsilon|d|}\) is absorbed by half the Gevrey exponent (2) for sufficiently large \(N\), uniformly even at frequencies far beyond the finite guiding label box. Therefore every fixed Fourier moment with this extra exponential factor is summable uniformly. Equations (5),(6) give uniform boundedness of the actual \(\mathcal M_N\) on each fixed packet radius and the fixed-gap expansion
+\[
+ \mathcal M_N=M_0+\epsilon M_1+O(h),\quad
+ M_0=B_N\otimes I,\quad M_1=\sum_{|d|_\infty\le N^2}
+                        \widehat\chi(d) W_d\otimes S_d.       \tag{7}
+\]
+Here \(M_1\) is only used across a fixed positive gap. The real packet space is the true one, not a holomorphic oscillator space.
+
+Write \(\mathcal E(\zeta)=E_0+\zeta E_1\) for the first two coefficient operators of TRACE-765; \(E_N=\mathcal E(\epsilon)+O(h)\), with its higher-order comparison to the physical band still available unchanged. Define the bounded polynomial
+\[
+             \mathcal T(\zeta)=M_0E_0+\zeta(M_1E_0+M_0E_1).
+\]
+The positive radius gain of the bare step before the small kick leaves a fixed positive gap also after one first-order coefficient. This is exactly the radius-gap Taylor construction in TRACE-765 §D; here it is needed only for a fixed number of factors at one step. Thus composing (7) across a spare gap yields
+\[
+                       \|T_N-\mathcal T(\epsilon)\|=O(h)       \tag{8}
+\]
+on \(H_0\). All polynomial coefficients are uniformly bounded. Actual \(T_N\) is nuclear because \(E_N\) is nuclear and (5),(2) bound the actual mark uniformly; no standalone assertion of compactness for multiplication is used.
+
+\subsubsection{3. Uniform outer compression for logarithmically many dates: only parity is needed}
+
+Use the equivalent Hilbert norm on the guiding/transverse space constructed from the bare vacuum projection \(P_0=JC\) and normalized bare transverse/vertical operator \(D\):
+\[
+ |v|_*^2=\|P_0v\|^2+\sum_{j\ge0}(.3)^{-2j}
+                                  \|D^j(I-P_0)v\|^2.         \tag{9}
+\]
+The exact TRACE-765 bound \(\|D^j-P_0\|\le10^{12}\lambda_{\rm bare}^{-j}\) with \(\lambda_{\rm bare}^{-1}<.172\) shows equivalence with fixed constants, conservatively \(10^{15}\). The vacuum and its complement are orthogonal; \(D\) has norm at most one and complement norm at most .3 here. Every guiding matrix tensored with identity has exactly its ordinary operator bound in this tensor norm. TRACE-765's actual and coefficient-zero kick perturbations from \(U_N\otimes D\) are below \(10^{44}\tau\) in the original norm, still far below \(10^{-15}\) after equivalence. By (4), the constant term \(M_0E_0\) is correspondingly close to \(B_N U_N\otimes D\). Also actual \(T_N\) differs from this constant term by \(O(\epsilon)\) from (7),(8).
+
+Fix \(\gamma=.001\). By uniform coefficient bounds, choose a fixed complex disk \(|\zeta|\le\zeta_0\) on which both polynomials and the actual operators for sufficiently large \(N\) have adapted norm at most \(1+\gamma\). This uses the ordinary near-contraction (4), not the Fourier Wiener norm of the mark. On this disk the annular Riesz projectors \(\Pi(\zeta)\) of \(\mathcal E(\zeta)\) have uniformly bounded norms and can be taken within \(10^{-3}\) of \(P_0\): the bare band is unitary and the complement has norm .3, so use direct contour Neumann estimates on \(|w|=1/2,2\) and shrink the disk. The actual projector \(\Pi\) of original \(E_N\) obeys the same closeness and differs from \(\Pi(\epsilon)\) by \(O(h)\). Put \(Q_N=I-\Pi\). Expanding the actual compressed mark around the bare complement gives
+\[
+                        |Q_N T_N Q_N|_*\le .4 .             \tag{10}
+\]
+Indeed the bare complement norm is at most \(.3\|B_N\|\), and the difference is bounded by the small projection errors and the one-step norm perturbation, with the uniformly bounded projector/operator norms. This is an actual operator contraction, not a conjectured resonance gap.
+
+The coefficient-zero ordered vacuum identity for arbitrary central matrices is exactly TRACE-766 §1: thus the degree-zero coefficient of
+\[
+                 C\Pi(\zeta)\mathcal T(\zeta)^s\Pi(\zeta)J
+\]
+is \((B_N U_N)^s\), by the resolvent-power series and the two annular contours, for each fixed integer \(s\). The coefficient of degree one vanishes for a simpler reason than the corrected mark construction: let \(\mathscr P\) be transverse parity \(z\mapsto-z\). It preserves the packet norms, fixes the vacuum, and conjugates \(S_d\) to \(-S_d\), while every vertical map is unaffected. In TRACE-765's generator each coefficient of degree \(j\) has transverse parity \((-1)^j\): the displacement has degree \(j\), the residual quadratic term degree \(j+2\), and the feedback carries an even power. Bare dilation commutes with parity. Therefore \(\mathscr P E_0\mathscr P=E_0\) and \(\mathscr P E_1\mathscr P=-E_1\); the same is true of the constant and linear terms of \(\mathcal T\) by (7). It follows by contour calculus that \(\mathscr P\Pi(\zeta)\mathscr P=\Pi(-\zeta)\), so the displayed vacuum word is even in \(\zeta\). No marked second-order scalar is needed. The fixed-degree contour identity is not extrapolated directly to growing times.
+
+Instead use the uniform product bound \(C(1+\gamma)^s\) on the fixed complex disk; Cauchy bounds the degree-two and higher remainder at \(\zeta=\epsilon\) by \(Ch(1+\gamma)^s\). Telescope the actual one-step errors (8) and the projectors, obtaining a further \(C(1+s)h(1+\gamma)^s\). The unchanged outer-band identification \(\Phi=C|_{\operatorname{ran}\Pi}\) of TRACE-765 uses \(C\Pi J=I+O(h^2)\); its two directions are uniformly bounded. Consequently
+\[
+ \|\Phi\Pi T_N^s\Pi\Phi^{-1}-(B_NU_N)^s\|
+                            \le C(1+s)h(1+\gamma)^s.       \tag{11}
+\]
+In particular the error in this \textbf{operator-norm} comparison is \(o(N^{-1/2})\) throughout any fixed additive perturbation of \(s\le 6\log_\lambda N\). For this conclusion a first-degree parity cancellation suffices. It would be insufficient to telescope a separate per-root semiclassical amplitude correction.
+
+\subsubsection{4. Actual logarithmic block contraction and arbitrary powers}
+
+Let \(t_N=\lceil2\log_\lambda N\rceil\). By (4) and the actual long chronological aperture bound, uniformly at \(t_N\le s\le3t_N+2\),
+\[
+ \|(B_NU_N)^s\|\le\|(A_NU_N)^s\|+C s h(1+Ch)^s
+                                          =O(N^{-1/2}).       \tag{12}
+\]
+The first term uses the true chronology norm at the double logarithmic duration, and contraction thereafter; unitary endpoints do not alter the norm. From (11),(12), the actual band compression \(\Pi T_N^s\Pi\) has adapted norm \(O(N^{-1/2})\) in this window. This alone does not bound the full marked transfer.
+
+Write \(T=T_N, Q=Q_N\). The exact first/last crossing formulas are
+\[
+ \begin{split}
+ QT^s\Pi&=\sum_{j=0}^{s-1}(QTQ)^j QT\Pi\,\Pi T^{s-j-1}\Pi,\\
+ \Pi T^sQ&=\sum_{j=0}^{s-1}\Pi T^{s-j-1}\Pi\,\Pi TQ(QTQ)^j,\\
+ QT^sQ&=(QTQ)^s+\sum_{i,j\ge0,\ i+j\le s-2}(QTQ)^i QT\Pi
+                      \Pi T^{s-i-j-2}\Pi\,\Pi TQ(QTQ)^j.
+ \end{split}                                                     \tag{13}
+\]
+The zero power in a complementary block means its identity on that sector. These are valid noncommutative operator identities, partitioning sector words by first and last outer visit. The convolution identities yield a useful sharper bound than simply counting crossing terms. For all \(0\le k\le3t_N+2\), use the actual long chronology theorem (and contraction at shorter durations), (4),(11), to obtain
+\[
+ \|\Pi T_N^k\Pi\|_*\le C\left[\min\{1,\sqrt N\lambda^{-k/2}\}
+              +(1+k)h(1+\gamma)^k\right].                  \tag{14}
+\]
+To verify the first term for the longer window, the actual long theorem gives \(\sqrt N\lambda^{-(k-1)/2}+(1+k)^Bq_*^{k-1}+(1+k)/N^2\), where \(q_*=1/\sqrt{5.5}\). On this window \((q_*\sqrt\lambda)^k\le C N^{6\log(\sqrt{6/5.5})/\log5}\le C N^{.17}\), so the second term is bounded by the first for large \(N\); the last term is absorbed by the second term in (14). At short durations contraction gives 1; the coherent/Weyl comparison telescopes with error \(O(kh(1+Ch)^k)\), included in the second term. Fixed integer offsets and the conditioned identification cost only fixed constants.
+
+Since \(q=.4<\lambda^{-1/2}\) uniformly for \(\lambda\in(5,6)\), exponential convolution of the first term in (14) against one or two sequences \(q^j\) preserves the majorant \(C\sqrt N\lambda^{-s/2}\): factor out this majorant and sum the convergent geometric series in \(q\sqrt\lambda<1\). Convolution of its bounded majorant 1 also stays bounded. The second term is increasing with argument and is convolved against summable \(q^j\), so retains its form. The direct complementary term \(q^s\) is bounded by both first majorants. Applying (13) yields, uniformly on the same window,
+\[
+ \|T_N^s\|_*\le C\left[\min\{1,\sqrt N\lambda^{-s/2}\}
+                   +(1+s)h(1+\gamma)^s\right].            \tag{15}
+\]
+This is an actual full lifted-power estimate. In particular \(\|T_N^{t_N}\|_*\le C N^{-1/2}\) and \(\sup_{0\le s<t_N}\|T_N^s\|_*\le C\). Multiplying complete blocks and one residual proves
+\[
+             \|T_N^r\|_*\le C\,(C N^{-1/2})^{\lfloor r/t_N\rfloor}.
+                                                                  \tag{16}
+\]
+For every prescribed inverse polynomial precision one needs only a fixed number of complete logarithmic blocks. Original \(E_N\) has uniformly bounded powers up to \(2N\) because its unmarked outer band is similar with uniformly bounded identification to \(U_N+O(N^{-2})\), and its inner fixed contour decays (TRACE-765). Using \(\|E_N\|_1=O(N)\) and one unmarked step gives, in particular,
+\[
+ \left|\operatorname{Tr}(T_N^rE_N^{m-r})\right|
+       \le C N\,(C N^{-1/2})^{\lfloor r/t_N\rfloor},      \tag{17}
+\]
+for the indicated Heisenberg clocks and \(r\le m-1\). Thus the signed amplitude is \(O(N^{-1})\) already at all durations \(r\ge4t_N\) (about eight times the logarithmic scale), and arbitrary inverse powers follow by increasing that fixed multiple. No spectral normality assumption on the auxiliary transfer was made.
+
+\subsubsection{5. Exact flat trace, unchanged corrected orbit weight, and removal of the Fourier truncation}
+
+The actual word \(T_N^r E_N^{m-r}\) is the original corrected transfer on the unchanged base graph with multiplication by the scalar product of \(\chi_N\) at the marked dates. Its vertical dynamics and feedback are identically original. At fixed \(N,m,r\), the horizontal Mehler heat regularization of TRACE-765 §G applies without modification: multiplication by the finite trigonometric polynomial is smooth and bounded in the real-section realization, and by (5),(2) bounded in the packet realization. Its identity on the vertical factor preserves all the common-core and analytic moment summability properties; the whole word includes nuclear unmarked steps. Thus the exact graph trace is
+\[
+ \sum_{F^m x=x} \frac{a_{m,x}(N)\sqrt{\Lambda_x}
+            e^{B_{m,x}/N}}{|\det(I-DF^m(x))|\det(I-D\mathcal R_x^{(m)})}
+                           \prod_{j=0}^{r-1}\chi_N(F^j x).       \tag{18}
+\]
+Depending on where a cyclic word starts, its dates may initially be a cyclic shift of those displayed; the bijection \(x\mapsto F^k x\) among fixed points, together with the cyclic action, expanding multiplier, feedback and determinant invariance, gives exactly (18). There are no translations of \(F\), no marked scalar phases, no added mark-dependent fibre variables. All real-root multiplicities are the usual ones. The old feedback is purely imaginary on the real periodic fibre (TRACE-765 §J), so its exponential has modulus one. The exact fixed point count is less than \(\lambda_{\rm bare}^m\), the expanding multiplier at least \(5^m\), the vertical determinant correction \(1+O(.2^m)\), and \(\|\chi_N\|_\infty\le1+O(e^{-cN^{9/5}})\). Dropping the extra vertical/geometric factor costs only \(O(.54^m)\) in absolute sum, exactly the TRACE-765 computation multiplied by \((1+O(e^{-cN^{9/5}}))^r\le2\). The resulting weight is precisely \(\beta_{m,x}(N)\).
+
+Finally, no unsupported uniform approximation over exponentially many roots is needed for removal of the Fourier cutoff: (2),(3) give a \textbf{superexponentially} small uniform error, and
+\[
+ \left|\prod_{j=0}^{r-1}\chi_N(F^j x)-\prod_{j=0}^{r-1}\chi(F^j x)\right|
+               \le C r e^{-cN^{9/5}}(1+Ce^{-cN^{9/5}})^r.
+\]
+Multiplying by the absolute corrected orbit-weight sum, bounded by \(C(\lambda_{\rm bare}/\sqrt5)^m\), is still superexponentially small since \(m,r=O(N)\). This proves (1) with the fixed, compactly supported \(\chi\) itself, not a dimension-dependent smoothed symbol. The Fourier cutoff \(N^2\) is solely a proof device; low-frequency truncation would not permit this argument.
+
+\subsubsection{6. Consequence at the canonical scale and precise limit}
+
+For the actual corrected rooted scalar trace \(P_N(m)=\sum_{F^m x=x}\beta_{m,x}(N)\), TRACE-765 and the canonical variance cap give \(N^{-2}\sum_m w(m/N)|P_N(m)|^2=O(N/\log N)\). If one deletes this exact \textbf{smooth rooted chronology} with multiplicity factor \(b_{N,m}\) bounded by a fixed power of \(N\), (1) implies that the weighted trace energy changes by \(o(1)\) for a sufficiently large fixed logarithmic run-duration constant: use the triangle/Cauchy--Schwarz inequality with \(N^{-2}\sum_m w|b\mathcal S|^2=O(N^{2\deg b-2A_*-1})\). This allows polynomial root-normalization factors as an algebraic matter; it does not assert that a sharp unique primitive run has that normalization.
+
+In particular the explicit bound \(O(N^{-1})\) at \(r\ge4t_N\) already permits a factor \(O(N)\) in the root-scaled amplitude with \(o(1)\) canonical weighted energy change: the marked energy is \(O(N^{-1})\), and its cross term with the native cap is \(O((\log N)^{-1/2})\).
+
+For a fixed number of disjoint chronological blocks of the same aperture, the exact graph trace argument extends verbatim when there is at least one unmarked date. One block of duration at least the stated \(C_{A_*}\log N\) suffices for arbitrary-power suppression: (16) gives uniform boundedness of every other marked block power, unmarked powers at these clocks are uniformly bounded, and one unmarked nuclear step gives the same factor \(O(N)\). The finite product of fixed bounded factors changes no inverse-power exponent. The graph trace has the product of \(\chi\) over the union of the specified dates, with the same rooted multiplier; the Gevrey tail argument uses only that their total number is at most \(m\).
+
+An immediate exact smooth-start consequence is that multiplying the anchored product by \(1-\chi(F^{-1}x)\) changes its sum to \(\mathcal S_{N,m,r}-\mathcal S_{N,m,r+1}\), using cyclic relabeling; marking both preceding and following dates outside in this smooth sense gives the second difference \(\mathcal S_{N,m,r}-2\mathcal S_{N,m,r+1}+\mathcal S_{N,m,r+2}\), whenever the durations remain within the stated range. These are also arbitrarily small signed sums. A true run indicator \(1_U\), a run-start indicator recording the preceding date outside \(U\), and the union of all primitive runs are not the fixed Gevrey smooth mark treated here. No uniform superexponential approximation of a discontinuous box indicator by this construction is available, nor is there a signed continuity estimate that would justify such a substitution at Heisenberg time. The trace is an anchored smooth root observable; it does not yet evaluate the entire signed run sector or the unrestricted cross-source orbit interactions. In particular (1) is compatible with every currently open value of the original canonical signed complement; it does not prove \(V_N\to8/3\), refute it, or prove full Sine2.
+
+\noindent\textbf{BGS-TRACE-2316.} \BgsSource{mathematics/fixed-map/native_all_cyclic_smooth_run_union_signed_deletion.md}{Proof source.}\par
+\subsection{Simultaneous signed deletion of every cyclic long run: exact Bernoulli smoothing and full exclusion of inner-box runs}
+
+Inherit the original TRACE-765 explicit corrected native periodic weight
+\[
+ \beta_{m,x}(N)=\frac{a_{m,x}(N)e^{B_{m,x}/N}}{\sqrt{|\det(I-DF^m(x))|}}
+\]
+and the actual fixed compact Gevrey local aperture \(0\le\chi\le1\) of the audited uncorrected multiplicative logarithmic-run deletion theorem. In particular \(\chi=1\) on a fixed inner neighborhood \(U_{\rm in}\) and \(\operatorname{supp}\chi\subset U_{\rm out}\), a sufficiently small fixed neighborhood of an actual fixed point. No measure on quantum maps or spectra is introduced.
+
+For fixed rooted periodic \(F^m x=x\), define independent Bernoulli labels on its cyclic dates \(j\in\mathbb Z/m\mathbb Z\), with success parameters \(p_j=\chi(F^j x)\). Let
+\[
+ R_{m,r}(x)=\mathbb P_{p_0,\ldots,p_{m-1}}
+     (\text{some cyclic run of at least }r\text{ consecutive successes}),
+       \qquad 1\le r\le m.                                \tag{1}
+\]
+This is just a finite polynomial in the fixed smooth physical values, not an added randomization of the periodic weight or of the deterministic quantum map. In particular it is cyclically invariant, \(0\le R_{m,r}\le1\); it equals 1 if the orbit contains an inner-neighborhood run of length \(r\), and is zero if no length-\(r\) run lies in \(U_{\rm out}\).
+
+\textbf{Theorem.} For every fixed \(A_*>0\) there is a fixed \(C_{A_*}\) such that at all integer \(5N/4\le m\le7N/4\) and \(C_{A_*}\log N\le r\le m\),
+\[
+       \sum_{F^m x=x}\beta_{m,x}(N)R_{m,r}(x)=O(N^{-A_*}).   \tag{2}
+\]
+Consequently the full corrected trace can be replaced to arbitrary inverse polynomial error by the sum with weight \(1-R_{m,r}\). This replacement **completely excludes all rooted periodic orbits containing any length-\(r\) visit inside \(U_{\rm in}\)**, retains unchanged those with no such visit inside \(U_{\rm out}\), and retains the specified nonnegative smooth weights on the intervening orbits. It removes all cyclic starts simultaneously, rather than only a fixed number of anchored windows; no factor of the primitive period and no division by the number of roots is necessary. It is not an estimate of the separate sharp indicator sum, since transition-region weights are part of the deletion.
+
+\subsubsection{1. Exact polynomial union without overlapping starts}
+
+For Bernoulli labels \(Y_j\) define start event \(G_j=\{Y_{j-1}=0,Y_j=\cdots=Y_{j+r-1}=1\}\) at each cyclic date. When \(r<m\), any binary word with a success run of length \(r\) either has at least one such start or is the all-success word. The latter is disjoint from every start. Two distinct starts at cyclic forward distance between 1 and \(r\) are incompatible: the predecessor of the later start is one of the successes of the earlier start. Thus a nonempty simultaneous start set \(J\) must have every cyclic consecutive separation at least \(r+1\). Call such a set compatible. For compatible \(J\), the marked date sets (one failure followed by \(r\) successes per start) are pairwise disjoint, so its intersection probability is exactly
+\[
+ W_J(p)=\prod_{j\in J}(1-p_{j-1})\prod_{\ell=0}^{r-1}p_{j+\ell}.
+\]
+The exact polynomial identity is therefore
+\[
+       R(p)=\prod_{j=0}^{m-1}p_j+
+       \sum_{\substack{\varnothing\ne J\subset\mathbb Z/m\mathbb Z\\
+                         J\ {\rm compatible}}}
+                         (-1)^{|J|+1} W_J(p).              \tag{3}
+\]
+The omitted incompatible intersections are identically zero, not assigned an analytic approximation. When \(r=m\), there are no start events since a required failure overlaps success; (3) consists of the all-success term alone. The identity follows for real \(p_j\in[0,1]\) by finite inclusion-exclusion and is a polynomial identity there, so also for arbitrary complex inputs. This permits later use of the truncated Fourier aperture without any false assumption that it remains positive.
+
+\subsubsection{2. Bound all compatible trace words, including unbounded count of windows}
+
+As in the uncorrected multiplicative theorem, let \(E_N\) be the original actual corrected transfer, \(\chi_N\) the intermediate Fourier cutoff at \(|d|_\infty\le N^2\), \(\mathcal M_N\) the exact base multiplication by \(\chi_N\), and put
+\[
+        T_N=\mathcal M_N E_N,\qquad
+        V_N^{\rm fail}=(I-\mathcal M_N)E_N.
+\]
+Use the adapted packet norm of that theorem. From its equations (5), (15), (16), and the unchanged original TRACE-765 spectral band estimates,
+\[
+ \sup_{0\le g\le2N}\|E_N^g\|_*\le C,\quad
+ \|V_N^{\rm fail}\|_*\le C,\quad
+ \|V_N^{\rm fail}\|_1+\|T_N\|_1\le CN,
+\]
+\[
+ \sup_{r\ge C_D\log N}\|T_N^r\|_*\le C_D' N^{-D}          \tag{4}
+\]
+for every prescribed fixed \(D>0\). The norm equivalence constants between adapted and original spaces are fixed, so the trace/nuclear bounds also hold with fixed constants. The failure mark is simply a bounded multiplier followed by the same nuclear step; no separate open-gap theorem for failure is assumed.
+
+For a compatible set \(J\) of size \(k\ge1\), its exact base-marked operator word is cyclically a product of \(k\) blocks \(T_N^r\), \(k\) one-date failure steps \(V_N^{\rm fail}\), and \(k\) possibly empty unmarked powers \(E_N^{g_i}\), all with \(g_i\le m\). The precise cyclic ordering follows the polynomial marking dates. Choose one failure factor to estimate in trace norm, all the other factors in operator norm. By (4), for \(r\ge C_D\log N\) the absolute trace of each such word is at most
+\[
+                              C N(C_D''N^{-D})^k .         \tag{5}
+\]
+The constants are independent of \(k,m,r,N,J\); per-block constants have already been included to their \(k\)-th power. This holds even when \(k\) grows extensively relative to the logarithmic window: no fixed-count marked expansion is being applied.
+
+There are at most \(\binom{m}{k}\le m^k/k!\) compatible sets of size \(k\). Therefore the entire nonempty-start operator trace sum in (3), including all orders, satisfies
+\[
+ CN\sum_{k\ge1}\frac{(m C_D''N^{-D})^k}{k!}
+   =CN\left(e^{mC_D''N^{-D}}-1\right)=O(N^{2-D})            \tag{6}
+\]
+for \(D>1\). The all-success term is the actual \(\operatorname{Tr}(T_N^m)\); using one nuclear \(T_N\) and the remaining \(m-1\) factors via (4) makes it smaller than any prescribed inverse power, since \(m\asymp N\). For a desired \(A_*\) choose \(D>A_*+2\). This is an absolute sum of already signed \textbf{full orbit traces for each compatible word}, not an exponential union of orbitwise semiclassical errors.
+
+\subsubsection{3. Exact common graph weight; removing the truncation only after summing the polynomial}
+
+For every fixed \(N\), each marked word in (3) uses base multiplication by a trigonometric polynomial or its complement, and no vertical dynamics alteration. The exact horizontal heat graph trace of TRACE-765 applies as in the direct uncorrected theorem. Along each rooted original periodic orbit it gives a common exact unmarked graph amplitude
+\[
+ G_{m,x}(N)=\frac{a_{m,x}(N)\sqrt{\Lambda_x}e^{B_{m,x}/N}}
+                   {|\det(I-DF^m(x))|\det(I-D\mathcal R_x^{(m)})}
+\]
+times its base product. All cyclic reindexings are bijections of the rooted fixed point set, so apply (3) to the precise times of each word. Sum all these finite trace identities \textbf{before dropping any graph factor}, obtaining exactly
+\[
+             \sum_{F^m x=x}G_{m,x}(N)
+                R(\chi_N(x),\ldots,\chi_N(F^{m-1}x)).       \tag{7}
+\]
+By (6) the modulus of (7) is \(O(N^{-A_*})\) after increasing the fixed duration multiple.
+
+It remains to show that common-factor simplification and cutoff removal do not acquire a combinatorial loss from (3). Use the equivalent elementary product-measure formulation of the polynomial: sum over binary words in the event of (1) their formal weight \(\prod_j p_j^{Y_j}(1-p_j)^{1-Y_j}\). The Fourier cutoff error is \(\delta_N=\|\chi_N-\chi\|_\infty\le C e^{-cN^{9/5}}\). Each formal two-coordinate one-date vector \((1-p_j,p_j)\) with \(p_j=\chi_N(F^j x)\) has \(\ell^1\) norm at most \(1+2\delta_N\), and differs from the true probability vector by \(\ell^1\) norm at most \(2\delta_N\). Tensor-product telescoping gives the exact uniform bound
+\[
+ |R(\chi_N)-R(\chi)|\le2m\delta_N(1+2\delta_N)^{m-1},
+           \qquad |R(\chi_N)|\le(1+2\delta_N)^m.             \tag{8}
+\]
+These bounds are independent of the number of compatible sets and never rely on positivity of the cutoff polynomial. The original periodic feedback has modulus one on the real slice (TRACE-765 §J). Its graph amplitude simplification costs \(O(.54^m)\) after the absolute orbit sum, multiplied in (7) by at most 2 from (8). Replacing the cutoff by the true compact Gevrey aperture then costs at most \(C(\lambda_{\rm bare}/\sqrt5)^m m e^{-cN^{9/5}}\), superexponentially small at the indicated clocks. This is exactly (2).
+
+\subsubsection{4. Canonical energy and the remaining sharp distinction}
+
+The new corrected trace \(\widetilde P_N(m)=\sum_{F^m x=x}\beta_{m,x}(N)(1-R_{m,r}(x))\) differs from the original by arbitrary inverse power uniformly in the canonical window. Its weighted squared-trace sum therefore has the same limit questions as the original corrected trace, by the native \(O(N/\log N)\) variance cap and Cauchy--Schwarz, and hence by the unchanged TRACE-765 comparison also as the actual pinned variance. Each smooth weight is invariant under cyclic rotation of the rooted date sequence, hence constant on all roots of a given geometric primitive/repeated orbit: the usual unmarked primitive-root multiplier is retained automatically. In contrast with a fixed anchored window, no root normalization ambiguity remains.
+
+The theorem gives a real orbit exclusion reduction: for any specified fixed sufficiently small inner neighborhood on which the constructed aperture is one, no rooted periodic orbit with a long full visit there contributes at all to \(\widetilde P_N\). But the removed weighted family also contains transition-region runs, and no estimate for the isolated signed sharp indicator \(1_{\{\exists\,r\text{ dates in }U_{\rm in}\}}\) follows by monotonicity of complex orbit weights. Nor does this remove all encounters of arbitrary type or all unmarked generic primitive interference. No value of the remaining canonical signed complement, no \(8/3\) plateau, no fixed-pinned BGS theorem follows at present. The comparison uses the explicit TRACE-765 corrected representation, not a claimed pointwise identity of the separate implicit W6 coefficients.
+
+\endgroup

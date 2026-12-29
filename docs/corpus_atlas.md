@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3058 maintained proof notes; 10 topic views; 2250 core claim IDs.**
+**3064 maintained proof notes; 10 topic views; 2253 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2179 |
+| proved | 2182 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2856 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2862 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -591,6 +591,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Chronological all-Bloch collective Weyl trace comparison](../mathematics/fixed-map/native_all_bloch_chronological_collective_weyl_comparison.md) | `BGS-TRACE-1536` (proved) |
 | [A single phase-sensitive short pulse for all tensor bidegrees: sharp Hermite rather than radial cost](../mathematics/fixed-map/native_all_charge_coherent_signed_prefix_and_gaussian_hermite_cost.md) | Consult proof and full ledger |
 | [All-clock arbitrary growing-order staggered dense column rearrangement cancellation and boundary feedback](../mathematics/fixed-map/native_all_clock_growing_order_staggered_dense_column_union.md) | `BGS-TRACE-1372` (proved) |
+| [Simultaneous signed deletion of every cyclic long run: exact Bernoulli smoothing and full exclusion of inner-box runs](../mathematics/fixed-map/native_all_cyclic_smooth_run_union_signed_deletion.md) | Consult proof and full ledger |
 | [Uniform all-date arithmetic mixed harmonics, exact spectral participation and fixed tensor uncertainty](../mathematics/fixed-map/native_all_date_commutant_mixed_harmonics.md) | `BGS-TRACE-1460` (proved) |
 | [Polynomial native deck-character bound through arbitrary Heisenberg marked words](../mathematics/fixed-map/native_all_deck_character_polynomial_marked_word_transfer.md) | `BGS-TRACE-1521` (proved) |
 | [A simultaneous all-degree logarithmic digit Lie frame from the Haar logarithm and finite trace sparsification](../mathematics/fixed-map/native_all_degree_logarithmic_digit_lie_frame.md) | `BGS-TRACE-1605` (proved) |
@@ -774,6 +775,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The physical pin as the midpoint defect of a positive, convex short-pulse susceptibility](../mathematics/fixed-map/native_convex_short_pulse_susceptibility_and_jensen_pin.md) | Consult proof and full ledger |
 | [Coordinate-erasure depth doubling and the native unequal-support defect](../mathematics/fixed-map/native_coordinate_erasure_doubling.md) | `BGS-TRACE-981` (proved) |
 | [Core-word marker uniqueness and signed symbolic transfer for logarithmic long-track relinking](../mathematics/fixed-map/native_core_good_logarithmic_track_matching.md) | `BGS-TRACE-1507` (proved) |
+| [Actual corrected multiplicative chronological marks: polynomially small signed Heisenberg graph traces](../mathematics/fixed-map/native_corrected_multiplicative_log_run_signed_transfer.md) | Consult proof and full ledger |
 | [Corrected analytic orbit determinant captures every native microscopic spacing](../mathematics/fixed-map/native_corrected_orbit_determinant_micro_matching.md) | `BGS-TRACE-1128` (proved) |
 | [All-copy uncertainty for arbitrary soft local encodings with correlated native windings](../mathematics/fixed-map/native_correlated_mixed_tensor_entropy.md) | Consult proof and full ledger |
 | [Complete signed distinct-orbit deletion for buffered cyclic low-mismatch physical itineraries](../mathematics/fixed-map/native_correlated_sparse_itinerary_distinct_orbit_escape.md) | Consult proof and full ledger |
@@ -1265,6 +1267,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform order-zero angular Egorov on growing sublinear native Weyl chords](../mathematics/fixed-map/native_order_zero_sublinear_chord_angular_egorov.md) | Consult proof and full ledger |
 | [Exponentially sparse negative interference at every order of the native W6 expansion](../mathematics/fixed-map/native_ordinal_orbit_coloring_all_order_signed_saturation.md) | Consult proof and full ledger |
 | [The actual microscopic point process is insensitive to the whole scarred spectrum; a deterministic exceptional-origin dimension bound](../mathematics/fixed-map/native_origin_window_scar_excision.md) | Consult proof and full ledger |
+| [Unchanged TRACE-765 corrected periodic weights: arbitrary-power signed deletion by a fixed smooth chronological occupancy mark](../mathematics/fixed-map/native_original_corrected_w6_smooth_log_run_signed_deletion.md) | Consult proof and full ledger |
 | [A channel-level outcome-volume dispersion inequality and the full giant-outcome crossover](../mathematics/fixed-map/native_outcome_volume_dispersion.md) | Consult proof and full ledger |
 | [The fixed-pin tangent of the outer W6 sector](../mathematics/fixed-map/native_outer_kick_response.md) | `BGS-TRACE-970` (proved) |
 | [Actual exterior marking, stationary absorption and microscopic weak-mark localization](../mathematics/fixed-map/native_outside_marked_rank_stationary_absorption_and_weak_mark_localization.md) | `BGS-TRACE-1323` (proved) |
@@ -2801,6 +2804,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2311: Exact actual order-one signed phase-bin Gram of doubled-log native physical insertions](../mathematics/fixed-map/registration_trace_2311.md) | `BGS-TRACE-2311` (proved) |
 | [BGS-TRACE-2312: Exact rational-character Casimir shells and signed cumulative rectangular criterion](../mathematics/fixed-map/registration_trace_2312.md) | `BGS-TRACE-2312` (proved) |
 | [BGS-TRACE-2313: Actual pressure-controlled averaged two-variable complex angular extension of the physical determinant ratio](../mathematics/fixed-map/registration_trace_2313.md) | `BGS-TRACE-2313` (proved) |
+| [BGS-TRACE-2314: Actual corrected multiplicative chronological marked transfer and signed Heisenberg graph suppression](../mathematics/fixed-map/registration_trace_2314.md) | `BGS-TRACE-2314` (proved) |
+| [BGS-TRACE-2315: Arbitrary signed suppression of fixed smooth chronological runs with unchanged actual TRACE765 graph weights](../mathematics/fixed-map/registration_trace_2315.md) | `BGS-TRACE-2315` (proved) |
+| [BGS-TRACE-2316: Actual cyclic soft union of all smooth long-run marks has arbitrary signed suppression](../mathematics/fixed-map/registration_trace_2316.md) | `BGS-TRACE-2316` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |
