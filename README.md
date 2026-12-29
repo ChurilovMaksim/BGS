@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2210 registered claims; latest TRACE: BGS-TRACE-2273.**
-Proved at stated scope: 2139; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2215 registered claims; latest TRACE: BGS-TRACE-2278.**
+Proved at stated scope: 2144; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2278](mathematics/fixed-map/registration_trace_2278.md) | Sharp all odd prime-tower uncensored canonical harmonic transport in growing weak coupling and fixed mesoscopic gauge refinement | proved |
+| [BGS-TRACE-2277](mathematics/fixed-map/registration_trace_2277.md) | Actual complete canonical prime-band separation with finite density estimates and certified 51-digit witnesses | proved |
+| [BGS-TRACE-2276](mathematics/fixed-map/registration_trace_2276.md) | Actual effective Archimedean polynomial escape for full Heisenberg pair and exponential-band paraorthogonal comparisons | proved |
+| [BGS-TRACE-2275](mathematics/fixed-map/registration_trace_2275.md) | Physical all-Weyl ordered path microscopic operator stability, shrinking radial corridor and sharp trace-norm Cayley transfer | proved |
+| [BGS-TRACE-2274](mathematics/fixed-map/registration_trace_2274.md) | Regulator-free literal parity curvature determines pair correlations and finite spectrum, with sharp variation obstruction | proved |
 | [BGS-TRACE-2273](mathematics/fixed-map/registration_trace_2273.md) | Finite torus periodic character classification and physical half-Bloch microscopic transport separation | proved |
 | [BGS-TRACE-2272](mathematics/fixed-map/registration_trace_2272.md) | Native microscopic spectral subspace quantum ergodicity and logarithmic two-generator spectral stability; physical coherent-scale Bott exclusion and microscopic resolvent stability | proved |
 | [BGS-TRACE-2271](mathematics/fixed-map/registration_trace_2271.md) | All fixed smooth controlled words can miss order-one canonical energy; two-symbol actual static intertwiner reconstruction | proved |
@@ -139,11 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2265](mathematics/fixed-map/registration_trace_2265.md) | Sharp sparse full signed Euler retuning under exact finite spectral closure and atomic weighted cost | proved |
 | [BGS-TRACE-2264](mathematics/fixed-map/registration_trace_2264.md) | Exact circular spectral self-translation, periodic local limits and native topological roughness of almost-commuting order shifts; sub-Planck index exclusion and second-order spectral rigidity | proved |
 | [BGS-TRACE-2263](mathematics/fixed-map/registration_trace_2263.md) | Layered transport controls complete uncensored pair law and literal native half-frame predictor obstruction through dimension 41^31 | proved |
-| [BGS-TRACE-2262](mathematics/fixed-map/registration_trace_2262.md) | Radial reciprocal logarithmic escape and antiperiodic secular parity Fourier necessity for weak unmarked Sine₂ | proved |
-| [BGS-TRACE-2261](mathematics/fixed-map/registration_trace_2261.md) | Nonnative crystalline spectrum matching exact native short complex traces, nonresonance, all marked coherent dispersion and periodic-character spectral observations | proved |
-| [BGS-TRACE-2260](mathematics/fixed-map/registration_trace_2260.md) | Controlled ordinary spectral traces recover individual periodic orbit stability and relative action, and directed quantum commutator tomography of the classical map | proved |
-| [BGS-TRACE-2259](mathematics/fixed-map/registration_trace_2259.md) | Genuine Planck radial winding Haar law and all polynomial measurements of true W6 intensity | proved |
-| [BGS-TRACE-2258](mathematics/fixed-map/registration_trace_2258.md) | Weak Sine₂ forces an explicit half-frame spectral-density lower bound and optimal chronological innovation energies | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
