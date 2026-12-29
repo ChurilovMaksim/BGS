@@ -1,0 +1,418 @@
+{
+  "schema": "hilbert-raw-increment-v1",
+  "snapshot": "2026-12-30 04:34:42 EKB",
+  "base_commit": "9f3271e637da93f66da5766be54af11a582d219e",
+  "base_tree": "98a5422a9629f698aef538f592c6a3af457122ed",
+  "status": "raw mathematical work, evidence and independent receipts only; no promotion, hosted approval or completed BGS claim",
+  "prior_manifests": [
+    "record/checkpoints/hilbert-20261230/0342-new-research/MANIFEST.json",
+    "record/checkpoints/hilbert-20261230/0344-independent-review/MANIFEST.json",
+    "record/checkpoints/hilbert-20261230/0345-new-research/MANIFEST.json",
+    "record/checkpoints/hilbert-20261230/0348-new-research/MANIFEST.json",
+    "record/checkpoints/hilbert-20261230/0351-reviewed-increment/MANIFEST.json",
+    "record/checkpoints/hilbert-20261230/continued-0358-sources/MANIFEST.json",
+    "record/checkpoints/hilbert-20261230/continued-0403-audit-and-decoder/MANIFEST.json",
+    "record/checkpoints/hilbert-20261230/continued-0416-checked-frontier/MANIFEST.json",
+    "record/checkpoints/hilbert-20261230/continued-0425-jensen-and-spectral-frontier/MANIFEST.json"
+  ],
+  "unchanged_or_byte_identical_existing_sources_skipped": 290,
+  "duplicate_bytes_within_snapshot": {},
+  "inputs": [
+    {
+      "path": "coherent/NativeCompleteQuadraticDefectPentagonFinite.lean",
+      "bytes": 4299,
+      "sha256": "2865ea3f2468ad2357003f4502b2d0a46945220427f8b7659dd4380963466dad",
+      "git_blob": "3a5b19923eff5b7a5a7ab3392a218688767eb5b0"
+    },
+    {
+      "path": "coherent/NativeHigherDefectCubicSchurFinite.lean",
+      "bytes": 4424,
+      "sha256": "15048bb29ba6e336cc181a0f2df18037f4a7dbe66c1bfcc1e5c49a441f443e06",
+      "git_blob": "349266bc32954cfe512899a566d2b9116695bef1"
+    },
+    {
+      "path": "coherent/native_complete_quadratic_defect_cone_and_pentagon_obstruction.md",
+      "bytes": 21758,
+      "sha256": "c4265e8526632a16cfb86bbad05535169157cbaa96cb86e642867dafaf16a3e3",
+      "git_blob": "2cf2c935eac608f494a8e12fb7070dd0b8449da3"
+    },
+    {
+      "path": "coherent/native_complete_quadratic_defect_cone_and_pentagon_obstruction.tex",
+      "bytes": 22691,
+      "sha256": "5684f8732692308fa42b85ba85b3f6121e28837dace38d72a143012d910eed5d",
+      "git_blob": "bf266e47e6a37d3a029a09ccf8a66144c218efdc"
+    },
+    {
+      "path": "coherent/native_complete_quadratic_defect_cone_checks.json",
+      "bytes": 1080,
+      "sha256": "9d2151954a7f7bae2cf048c0ecc9e450e37f5482d8059013f5375e627b866a5a",
+      "git_blob": "86bc260a81e1195fbd21bbac0de96fec04604397"
+    },
+    {
+      "path": "coherent/native_complete_quadratic_defect_pentagon_lean.txt",
+      "bytes": 1550,
+      "sha256": "99c979a3d3232f053e545d55a2a77a072cc83dd009bd5936ae7f1b57c4322823",
+      "git_blob": "9803378a809f6e34dee58edd1944c69b74e754e6"
+    },
+    {
+      "path": "coherent/native_higher_correlation_defect_cone_and_cubic_schur_frontier.md",
+      "bytes": 16238,
+      "sha256": "43a8a2e4eb7f92605b1346d7a5598915ee77d291044d0f1792c31212dea048d1",
+      "git_blob": "eeba3fe3403bdae9b3de3609790f56a50b3ee183"
+    },
+    {
+      "path": "coherent/native_higher_correlation_defect_cone_and_cubic_schur_frontier.tex",
+      "bytes": 16969,
+      "sha256": "232bede8cadf74fbe50874aafad9792eec62f537f6767a908b03c147721a14bf",
+      "git_blob": "85a1bdd73133e379d5f12468c4fd1ce1d05e229b"
+    },
+    {
+      "path": "coherent/native_higher_defect_cubic_frontier_checks.json",
+      "bytes": 800,
+      "sha256": "a1d7003b22c10f4a45d7d494d3b2cda269768961c376e9cfbf4a3922b735b3a5",
+      "git_blob": "f9ca2b7c5b250c64f73dee912bf41e74cf8ab154"
+    },
+    {
+      "path": "coherent/native_higher_defect_cubic_schur_lean.txt",
+      "bytes": 1439,
+      "sha256": "698cf0769a15379ec66c933db18baa102ec9cc960e0566e750c627931d4320ae",
+      "git_blob": "cf1c8f8f52cce85302907f81e3ad934756b978d2"
+    },
+    {
+      "path": "coherent/verify_native_complete_quadratic_defect_cone.py",
+      "bytes": 7747,
+      "sha256": "f5bc8f99f8c5c33467d5b94e7ccf3124a6b767954cb36718bce40f11a5dd1c4d",
+      "git_blob": "5e4703484131590dea1abc7f44f4e084e20f133a"
+    },
+    {
+      "path": "coherent/verify_native_higher_defect_cubic_frontier.py",
+      "bytes": 8469,
+      "sha256": "4029c11d79c1579f8c15ebb480383cbcf69bff9eaa21bcc17b190f5366199cf8",
+      "git_blob": "fb71a2929cf8918dcad3ef3d4c63a890324638f1"
+    },
+    {
+      "path": "fundamental/CompleteMacroJointPointFieldFinite.lean",
+      "bytes": 3062,
+      "sha256": "8cad77468cd1ef09e4bdb6b2eab1f7887e11ba4fcf26975824e5d1bda3695f66",
+      "git_blob": "3c1647ff9f16153e8725b9edf0391c4b1e48e40a"
+    },
+    {
+      "path": "fundamental/audits/complete_pair_defect_checks.json",
+      "bytes": 1192,
+      "sha256": "be2d14b9775f569d4b4abbc612cc359e47452849d1eeb67cb26f0683cf228cad",
+      "git_blob": "0ce79a2a53d0aa1c9c6ca31f7eb4a0b19cbeb049"
+    },
+    {
+      "path": "fundamental/audits/exact_prefix_joint_field_checks.json",
+      "bytes": 879,
+      "sha256": "0d44ae7a4c0ec34cc9ec59a6c8566fe15ee3fad0d05d995a06ef9b697e42f624",
+      "git_blob": "b104e81d81e157f72969c00b4c83184b903e6bb8"
+    },
+    {
+      "path": "fundamental/audits/independent_complete_pair_defect.md",
+      "bytes": 5014,
+      "sha256": "92e9b04ff3a5bae4fefe195e5f7241d94fe96e56474295678706641975f599a4",
+      "git_blob": "873a2cf0a223dc6aaee12c78507b84a5d901468b"
+    },
+    {
+      "path": "fundamental/audits/independent_exact_prefix_full_joint_field.md",
+      "bytes": 4020,
+      "sha256": "e62b6d61f83453383927e5d592475d51181c32195c75df90b176cbe2ae9248d4",
+      "git_blob": "81fb5b3046dcf9883d14ed8746ae1ff2720c74b3"
+    },
+    {
+      "path": "fundamental/audits/verify_complete_pair_defect.py",
+      "bytes": 5461,
+      "sha256": "6da638090c08a287dd281cd3f9348c017258934570d7f067b71a62b1d8da0a36",
+      "git_blob": "561460946e9ef28f1798763c937c7e2399264e1f"
+    },
+    {
+      "path": "fundamental/audits/verify_exact_prefix_joint_field.py",
+      "bytes": 4146,
+      "sha256": "3695c134bec59cde6bfd27ac6a8a72b70eaa9ae235f39d299058feb030df6364",
+      "git_blob": "4f9d490914884eecb55e6026848a8082e6040811"
+    },
+    {
+      "path": "fundamental/complete_macro_joint_point_field_checks.json",
+      "bytes": 1465,
+      "sha256": "87f47f556217d104b4ab74b1f060d2b01ead843ebb4d7d3f5eaf200770757950",
+      "git_blob": "702b78000aa80fb916d1538cbbf5f118cd74081b"
+    },
+    {
+      "path": "fundamental/complete_macro_joint_point_field_lean.txt",
+      "bytes": 1241,
+      "sha256": "fd6f0aa69cfbe5f327e867b7094583f133ef93d0adec4ec2e37ea04c9ae82d41",
+      "git_blob": "bc34a3a5bc2bee682c43930d0665de62e2365016"
+    },
+    {
+      "path": "fundamental/one_sided_tagged_drift_tails_and_variance.md",
+      "bytes": 11126,
+      "sha256": "92706a0ec0198a150fdb09a652da0bac2ba793c015c011a983d093d1a8047f46",
+      "git_blob": "1c576a9bcbdb3eaf1938b99d647fba31c0f0d37e"
+    },
+    {
+      "path": "fundamental/one_sided_tagged_drift_tails_and_variance.tex",
+      "bytes": 11710,
+      "sha256": "7be26416b9fa6daa1933e83e24c21322f9d61c4c7bd914e03e6030365a509b6b",
+      "git_blob": "26c4a43177b7d83ec1b5abae33c4c621bb22ee99"
+    },
+    {
+      "path": "fundamental/verify_complete_macro_joint_point_field.py",
+      "bytes": 6713,
+      "sha256": "9e4d315a86b17fe0726ad22a34cfb28736699a7d138465669d1f4121c9035d64",
+      "git_blob": "b90ac5acf9e4ef496b320475db37969143c4b60e"
+    },
+    {
+      "path": "handoff/audits/check_2373_exact_tree.py",
+      "bytes": 5494,
+      "sha256": "73020e6307ed89cd70d20143f4589c3c9a97e3126b68cfebf674f3028a5c710e",
+      "git_blob": "d410c4b644c6293659bb4e50a47d68fdc51398aa"
+    },
+    {
+      "path": "handoff/audits/fourth_exact_final.json",
+      "bytes": 579,
+      "sha256": "3ef9100d0000ea93cb48987ece89db90dd838cf1268bfe06b1e5bef0153ab5b1",
+      "git_blob": "fac4d031b9d055051d707d837c89ecac649dfb0c"
+    },
+    {
+      "path": "handoff/audits/independent_arbitrary_macro_joint_secular_finite.json",
+      "bytes": 453,
+      "sha256": "8f2e6c08b284747dede3b2afcd31e4d6ac2dd0a7f3d85b515665fd573b80a990",
+      "git_blob": "efba0618c6713e299552e9eb0344af569c1324fc"
+    },
+    {
+      "path": "handoff/audits/independent_complete_arbitrary_macro_joint.md",
+      "bytes": 4418,
+      "sha256": "9bc093feb6df2f973c3e2199f41fa48f7efe6fcba1d048ccc90c073a8acad919",
+      "git_blob": "d279c9f8c5da6e373984776a90d37a7f950eff31"
+    },
+    {
+      "path": "handoff/audits/verify_independent_arbitrary_macro_joint_secular.py",
+      "bytes": 4488,
+      "sha256": "6223c766e9178835b581c75c06d3479ea349c5b1bcdaf24e6d1b6f709a69c098",
+      "git_blob": "67d5b5a81fcadf8558e2ed3be07c8358f4786e58"
+    },
+    {
+      "path": "handoff/new/NativePrefixFullJointSecularFinite.lean",
+      "bytes": 2015,
+      "sha256": "f2d0c4e486c13aad06be5e0a1508111797595ece164b1ba74911d5c798d7227e",
+      "git_blob": "efe7c4e91099995922ae853d873432634bbaa669"
+    },
+    {
+      "path": "handoff/new/exact_native_prefix_full_joint_secular_finite.json",
+      "bytes": 441,
+      "sha256": "bc0f21dca7ce754f2246db6cd7279343eba362b11c1c8e55f2bef74f9fca9b3f",
+      "git_blob": "ab9cb51bf5696e9b60dcc6c2d9c5e71788a2e877"
+    },
+    {
+      "path": "handoff/new/exact_native_prefix_full_joint_secular_lean.log",
+      "bytes": 677,
+      "sha256": "9439b5b481a6ce3dee495ec6d763fc159a67536173a46cde788c4a56f14ec855",
+      "git_blob": "b3d4c5a71f0c601eddd6c0eb2171dc883a60efe0"
+    },
+    {
+      "path": "handoff/new/exact_native_prefix_full_joint_secular_universality.md",
+      "bytes": 12675,
+      "sha256": "c26cadc158dfcb202915d36af9388cb899d8741948bfbdbc4caee20294287cdd",
+      "git_blob": "11f5a44c897ce549864c09382d5bf56e214b8d24"
+    },
+    {
+      "path": "handoff/new/exact_native_prefix_full_joint_secular_universality.tex",
+      "bytes": 13423,
+      "sha256": "f6033a66ed7d5e41acf119562912418932226fd23aa49df91160ef5fbf703cce",
+      "git_blob": "2c97bf7bef8cf58daae35666f992cf577a3169d8"
+    },
+    {
+      "path": "handoff/new/verify_exact_native_prefix_full_joint_secular.py",
+      "bytes": 3525,
+      "sha256": "7cfe3f56ec1b15a9b3ec3c9783515aa475084e49c68e71308699bacb286ccd4d",
+      "git_blob": "833c9a3b3949c87bb90c843af50080c38e16a003"
+    },
+    {
+      "path": "root/audits/independent_complete_macro_joint.json",
+      "bytes": 215,
+      "sha256": "73cf10699627993f78be54a4b3e241e0ec308737a550c08154c1b25c9961b248",
+      "git_blob": "0400b92668ab8bb356ac652bb02eb3d920c73161"
+    },
+    {
+      "path": "root/audits/independent_complete_macro_joint.md",
+      "bytes": 5311,
+      "sha256": "99a28b40dc3908db65125c6f26f73a1c7a59ab9e6af0aabbfbfb7a9a3800adfa",
+      "git_blob": "f8e66bb85cb58d973d4d2e30e4b680dd05f28d9e"
+    },
+    {
+      "path": "root/audits/verify_independent_complete_macro_joint.py",
+      "bytes": 2883,
+      "sha256": "9ab94f958ddd4072c6806385deeb63d4455b75e530a18a1e103d8c669198ac3e",
+      "git_blob": "b7ef000b189eccd446431daeefc41b667a8d67c9"
+    },
+    {
+      "path": "signed/NativeFixedKickChargeCutoffFinite.lean",
+      "bytes": 1738,
+      "sha256": "3149d2f02423845bf0578bd8e35f200219a8b5ebc01d399f400f087ef483fad1",
+      "git_blob": "827b21100e200c3ef3e24c439a1d2a215a15e95a"
+    },
+    {
+      "path": "signed/audits/independent_complete_quadratic_defect_cone.md",
+      "bytes": 6451,
+      "sha256": "1dae12e356dda21d9ee690ebe27712938cb2d17af869771c44a657fd19123282",
+      "git_blob": "bdbad0368bd91e0e9349239621aa11951fe6c1ca"
+    },
+    {
+      "path": "signed/audits/independent_fixed_kick_central_moderate_deviations.md",
+      "bytes": 6960,
+      "sha256": "e7cfb179ce418aa1896fb1633cebf20bc05a8c4ec928342dbdc9f29e0d12ce0e",
+      "git_blob": "5d5d9b782bf2a41dba038a15ae387f7e1f0f0ab5"
+    },
+    {
+      "path": "signed/audits/independent_fixed_kick_central_moderate_finite.json",
+      "bytes": 392,
+      "sha256": "d2e993efc61e6bba3932a2346a71eb007864943e27370ed72f4cebdc3f3e188b",
+      "git_blob": "7d264ba277504c6022e22effffdbafd9c21753bb"
+    },
+    {
+      "path": "signed/audits/independent_general_macro_joint_field.md",
+      "bytes": 5654,
+      "sha256": "758054ab6a4ee935b57373f919c3a586acbce700f0fff26cc0f91a1fc178a858",
+      "git_blob": "1a5a8893185b03afba895dd1383f8a0e31eb841c"
+    },
+    {
+      "path": "signed/audits/independent_general_macro_joint_field_finite.json",
+      "bytes": 462,
+      "sha256": "780285784e56e82d0dd0f8a641aefb8d6e66d0ee461c952dab652fbcb8145934",
+      "git_blob": "0632ec1cc84ec0252f3913211f4b412230806b57"
+    },
+    {
+      "path": "signed/audits/independent_quadratic_defect_cone_finite.json",
+      "bytes": 329,
+      "sha256": "df164da0c48a4b0d30d4c8e9b06ad0aa4b88422a9357e16e8c270669412fdcc3",
+      "git_blob": "fcb6e5b61a00584439c11222b0a5124cd88c9881"
+    },
+    {
+      "path": "signed/audits/verify_independent_fixed_kick_central_moderate.py",
+      "bytes": 5334,
+      "sha256": "0d675733737d9fbc402a43f60a16307c2cb589b17a9f15a9a34a8fb0fa70088d",
+      "git_blob": "2d2fbbfa60bbb8f18d277e040cb437d3d896395a"
+    },
+    {
+      "path": "signed/audits/verify_independent_general_macro_joint_field.py",
+      "bytes": 3567,
+      "sha256": "b9ad5ec10b0727b6a839f1956942c9f8ff77828b0185eee75490fb396adbd4fe",
+      "git_blob": "5e87f768fb99fe192157eaab71fbcfc3b791b3da"
+    },
+    {
+      "path": "signed/audits/verify_independent_quadratic_defect_cone.py",
+      "bytes": 4103,
+      "sha256": "3ae8d55bb9ebd237d9451ef1fcf2a4f212fda28f88fae429e2a4c1321fe48f31",
+      "git_blob": "daaf7f091d882eaa9da87bdbc3e38f88f5e3d823"
+    },
+    {
+      "path": "signed/fixed_kick_charge_cutoff_finite.json",
+      "bytes": 666,
+      "sha256": "78b4ba62e9e7060dc384efcfef0ad595edbb16468692e1188c1f45e3f1bea4a5",
+      "git_blob": "ebdd5b703d51ee0210750e70f6347d6594a936a2"
+    },
+    {
+      "path": "signed/fixed_kick_charge_cutoff_lean.log",
+      "bytes": 636,
+      "sha256": "dbdba39c6ca6b7baf84d4305f54946d6215f06b47ca98ae4915b3d4737351418",
+      "git_blob": "aef639c8873c5db4d866390045e65fc31b8b3721"
+    },
+    {
+      "path": "signed/native_fixed_kick_canonical_charge_cutoff_and_pressure_curvature.md",
+      "bytes": 9047,
+      "sha256": "5a2355fd5f516cfd4c88fa22b4bb239f0c91fb534c22d3cb8f7b9250549503a6",
+      "git_blob": "bd256fa6809e41f53b7fb71f1e0d8e3c735bbd94"
+    },
+    {
+      "path": "signed/native_fixed_kick_canonical_charge_cutoff_and_pressure_curvature.tex",
+      "bytes": 9423,
+      "sha256": "43bf2b3db9b9e0ddf8e9168f17cb806d7e09df441f853ddd35b9d59ef325e9aa",
+      "git_blob": "70bba6d4e4a66c160fbd1e43bbe5dbb7e65cefea"
+    },
+    {
+      "path": "signed/verify_native_fixed_kick_charge_cutoff.py",
+      "bytes": 3717,
+      "sha256": "9889c002fbdcada49c0974c63ee951f22fd2a72215d68a62e078cddc3c3d1dd3",
+      "git_blob": "01f6b1c9c00475922a6095e34c835c1becc00e93"
+    },
+    {
+      "path": "spectral/NativeFixedKickCentralModerateFinite.lean",
+      "bytes": 3434,
+      "sha256": "06468dde8ec827b85a1bae886989a5fd0e69081198e82b616b4fcf2f42d79236",
+      "git_blob": "e55e6d02fd6fba49c9efa85a52f8fb8dd637a91b"
+    },
+    {
+      "path": "spectral/central_moderate_checks.json",
+      "bytes": 1049,
+      "sha256": "78f2670967b30182c805057852affaff0cd94f456094631e34bcc857f09804d1",
+      "git_blob": "eeb1e900990d1e02b22f2e4184c54caf95fb46ce"
+    },
+    {
+      "path": "spectral/central_moderate_lean.txt",
+      "bytes": 1242,
+      "sha256": "b7ca9603e16413904846937c6c61d74a0bc757b9eb43bbaff41f197bdbad982e",
+      "git_blob": "5d021ae23700f04ed24ae069f5390adc405765c0"
+    },
+    {
+      "path": "spectral/native_fixed_kick_central_signed_moderate_deviations.md",
+      "bytes": 17892,
+      "sha256": "aab622be28a714fe0827ac3877bcaefb425f5d44f6ea403d54a6ccc07c98cce1",
+      "git_blob": "4bfc9145ae8d68967adea7e5dc67d556b79cd3d9"
+    },
+    {
+      "path": "spectral/review_diffraction/diffraction_review_checks.json",
+      "bytes": 948,
+      "sha256": "0db1ccfd3b58a60d42dae1d91f87ca726416cae9425ef55fd81bd411c10ad7d3",
+      "git_blob": "53aba770ff3103587a42dc465968c84a80115aee"
+    },
+    {
+      "path": "spectral/review_diffraction/independent_resonant_origin_and_punctured_diffraction.md",
+      "bytes": 5337,
+      "sha256": "303b65cc55768fd28f21df5e5ca1152e380f7c07ebef52cfb9f988192b377400",
+      "git_blob": "3d44970cac452a97eaa0babcf3cb83aee8b541fa"
+    },
+    {
+      "path": "spectral/review_diffraction/independent_resonant_origin_and_punctured_diffraction.py",
+      "bytes": 4718,
+      "sha256": "5e8e32dc13d68cf9e85a80111f859e497f68b9da23e6d33bfe8b0439a8c66dae",
+      "git_blob": "3e03fa547bf1bb124808c6078400f087778ffea0"
+    },
+    {
+      "path": "spectral/review_occupation/curvature_review_checks.json",
+      "bytes": 318,
+      "sha256": "fb28b3ec4b61b18c6eb47a48d67d6ab814f04483902b0a888614a58892513ad7",
+      "git_blob": "4108aad83e6a8171a1511f15c39165aa0eae9d53"
+    },
+    {
+      "path": "spectral/review_occupation/independent_fixed_kick_pressure_curvature.py",
+      "bytes": 2809,
+      "sha256": "6e37eadb80a5581e2d7a5f0ebcb6e546113d892eef75df63582657f7f319060f",
+      "git_blob": "00a54ab831e5978907027aa187ada39c897f1ea9"
+    },
+    {
+      "path": "spectral/review_occupation/independent_fixed_kick_signed_occupation.py",
+      "bytes": 6278,
+      "sha256": "cfc2bfe8110506f30a2d2f2a1cf734e8a9e240486150881b59ee4b777300d902",
+      "git_blob": "866aae922e3d62fc36bdbfd201eaca6ad99e8aff"
+    },
+    {
+      "path": "spectral/review_occupation/independent_fixed_kick_signed_occupation_and_pressure.md",
+      "bytes": 7295,
+      "sha256": "e0e85878928c3f2967fdfeac67f37f12a65664b419174fee11f1c09a91511557",
+      "git_blob": "35ef502ac69d4626e4e370f2d5f53771fa91b808"
+    },
+    {
+      "path": "spectral/review_occupation/occupation_review_checks.json",
+      "bytes": 683,
+      "sha256": "63162ffa60376078168364e9221abc8fc0d7f3c4f58dc0cfb51d070823431dde",
+      "git_blob": "0ba7b9f1de0327c648bcf72f5cec3016e96bf136"
+    },
+    {
+      "path": "spectral/verify_native_fixed_kick_central_moderate.py",
+      "bytes": 8098,
+      "sha256": "7c4c888ad412ebf4e72603e658fdfa84be9cbe5793c646c9320e1db5533cab02",
+      "git_blob": "71404ce5a48c099720fbbd4e583741a400fe9d79"
+    }
+  ]
+}
