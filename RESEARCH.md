@@ -1,5 +1,8 @@
 # BGS research brief
 
+29 December Hilbert resumed wave: Full signed W6 interference: sharp classical memory threshold and macroscopic negative index; Two actual discrete observers at every odd alphabet K≥9: uniform surface pair and spectator gap; Almost-logarithmic generator-row angular histograms and exact wandering at Heisenberg-size or later stride; Sharp quenched resolution of one deterministic spectrum and trace-length cost of beating it; Two-sided arbitrary-clock cancellation action with moving physical threshold; Polynomial-clock joint spectral torus equidistribution and exact simultaneous wandering. These are precisely scoped results, not the full fixed physical spectrum law.
+
+
 29 December Hilbert continuation (exact prior stage11): Exact actual zero-twist charge wandering codes and spectral-band time-frequency tensor towers; Exact native signed Airy turning edge, full multiplicity phase diagram and opposite sign fluctuations; Arbitrary-clock cone-relative native signed variation and collective high-order cancellation in short physical clock blocks; True signed thermal displacement freezing and exact decoded matching against arbitrary displacement tests; One actual twist ordinary joint Haar spectrum with locked determinants and absolute-origin microscopic statistics; All-odd true complete arithmetic-radical deletion preserves signed multiplicity variation and rare turning signs. These are precisely scoped results, not the full fixed physical spectrum law.
 
 

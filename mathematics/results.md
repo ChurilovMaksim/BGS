@@ -1279,7 +1279,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2115 registered claims: 2044 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2121 registered claims: 2050 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1446,7 +1446,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2005 claims)
+### TRACE family (2011 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3455,5 +3455,11 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2176` | **PROVED** | True signed thermal displacement freezing and exact decoded matching against arbitrary displacement tests |
 | `BGS-TRACE-2177` | **PROVED** | One actual twist ordinary joint Haar spectrum with locked determinants and absolute-origin microscopic statistics |
 | `BGS-TRACE-2178` | **PROVED** | All-odd true complete arithmetic-radical deletion preserves signed multiplicity variation and rare turning signs |
+| `BGS-TRACE-2179` | **PROVED** | Full signed W6 interference: sharp classical memory threshold and macroscopic negative index |
+| `BGS-TRACE-2180` | **PROVED** | Two actual discrete observers at every odd alphabet K≥9: uniform surface pair and spectator gap |
+| `BGS-TRACE-2181` | **PROVED** | Almost-logarithmic generator-row angular histograms and exact wandering at Heisenberg-size or later stride |
+| `BGS-TRACE-2182` | **PROVED** | Sharp quenched resolution of one deterministic spectrum and trace-length cost of beating it |
+| `BGS-TRACE-2183` | **PROVED** | Two-sided arbitrary-clock cancellation action with moving physical threshold |
+| `BGS-TRACE-2184` | **PROVED** | Polynomial-clock joint spectral torus equidistribution and exact simultaneous wandering |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

@@ -1,0 +1,11 @@
+# Independent primary source reconciliation: six scoped claims
+
+Five new reviewed external contracts. All earlier source records and theorem-contract pins are retained exactly; their impact closure alone is extended. Parry–Pollicott existing leaf is reused at its verified Gibbs/CLT scope, with new independent proof review rather than rewriting the historical contract.
+
+- `EXT-DEWITT-DOLGOPYAT-ZHANG-2026`. Definition 1.1 equations (1.1)–(1.2) and Theorem 1.2, v1, section 1. Reviewed scope: Compactly supported uniformly expanding volume-preserving random surface action; Theorem 1.2 applied to the synchronous finite-return kernel only. No quantum or BGS result imported. Primary response SHA256 `478ed38967069f69a5129c19b5f46c60fdfbef7f0cf15482899a26d11ad14c79`.
+- `EXT-PEMANTLE-PERES-2014-DPP-CONCENTRATION`. Theorem 3.5, v3 PDF p.9. Reviewed scope: Continuous determinantal finite-measure concentration for CUE histogram TV after Lipschitz rescaling; no assertion of native CUE. Primary response SHA256 `66ba88e13a429a0a3d01f1a7a2b0a8c5fdfd52b816427d94d0b95d09b6791499`.
+- `EXT-HOLCOMB-VALKO-2015-OVERCROWDING`. Theorem 1; arXiv:1506.07117v1, fixed interval, beta=2. Reviewed scope: Fixed-window leading count tail for Sine-beta (beta=2 for the result), not the sharpened count constant or native pin. Primary response SHA256 `602aa3a2e5aedcbc45dbf547667c77e9f252e7ef28c3866cd51849239641c235`.
+- `EXT-KATO-ANALYTIC-EIGENBRANCHES`. Chapter II §6, Theorem 6.1 (symmetric/Hermitian analytic finite-dimensional family, after a local Hermitian logarithm); see also II §1, Theorem 1.10. Reviewed scope: Finite-dimensional one-parameter Hermitian analytic perturbation: local eigenangle branches and diagonalization. Pure variation formulation does not require this import. Primary response SHA256 `ec4a79bbbcd6e94097c04a5cd2e324c00ca776349c3b9559e779e79cfbc8bdf3`.
+- `EXT-GREEN-TAO-2012-WEYL`. Lemma 4.4, printed pp.488–489, PDF pp.24–25. Reviewed scope: One-parameter inverse Weyl leading standard monomial coefficient estimate, Lemma 4.4. No multiparameter result and no physical spectral claim imported. Primary response SHA256 `8c7ea5eced84dc5da97508f4eda39fa84c958d3e659a797ab402645c1c207c8f`.
+
+No external theorem here computes the original fixed-pin form factor.

@@ -178,6 +178,8 @@ TURNING_PRESSURE_TEX = "manuscript/unified_sections/turning_pressure_tower_occup
 TURNING_PRESSURE_RANGE = frozenset(range(2168, 2173))
 RECOVERED_STAGE11_TEX = "manuscript/unified_sections/charge_airy_radical_towers_2173_2178.tex"
 RECOVERED_STAGE11_RANGE = frozenset(range(2173, 2179))
+HILBERT_RESUMED_TEX = "manuscript/unified_sections/negative_index_gap_quantization_polynomial_2179_2184.tex"
+HILBERT_RESUMED_RANGE = frozenset(range(2179, 2185))
 
 
 def winding_w6_anchors(root: Path, previous: str = FRONTIER_TEX, chapter: str = WINDING_W6_TEX) -> set[int]:
@@ -207,6 +209,7 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
     history_numbers = None
     turning_numbers = None
     stage11_numbers = None
+    hilbert_numbers = None
     for cid, row in claims.items():
         if not cid.startswith("BGS-TRACE-") or row["state"] != "proved":
             continue
@@ -284,6 +287,14 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
                     stage11_numbers = winding_w6_anchors(ROOT, previous, chapter)
             if RECOVERED_STAGE11_TEX not in row["manuscript"] or i not in stage11_numbers:
                 fail(f"{cid}: recovered stage11 lacks its own inline manuscript anchor")
+            continue
+        if i in HILBERT_RESUMED_RANGE:
+            if hilbert_numbers is None:
+                chain = (FRONTIER_TEX,WINDING_W6_TEX,ITINERARY_W6_TEX,CURVATURE_W6_TEX,CHARGE_ENTROPY_TEX,CHARGE_ACTIVATION_TEX,SWITCHING_TEX,RARE_HISTORY_TEX,TURNING_PRESSURE_TEX,RECOVERED_STAGE11_TEX,HILBERT_RESUMED_TEX)
+                for previous,chapter in zip(chain,chain[1:]):
+                    hilbert_numbers = winding_w6_anchors(ROOT,previous,chapter)
+            if HILBERT_RESUMED_TEX not in row['manuscript'] or i not in hilbert_numbers:
+                fail(f'{cid}: new Hilbert continuation lacks its own inline manuscript anchor')
             continue
         if i >= FRONTIER_START and (FRONTIER_TEX not in row["manuscript"] or i not in numbers):
             fail(f"{cid}: proved recent frontier claim lacks an inline manuscript anchor")

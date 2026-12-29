@@ -1,0 +1,185 @@
+{
+  "scope": "Fresh assertions-on finite controls, mandatory optimized-mode refusal, and Std/Lean-only formal kernels; Mathlib modules separately checked when cache usable, exact predecessor receipts preserved. No asymptotic proof from finite controls.",
+  "runs": [
+    {
+      "path": "computations/verification/verify_w6_signed_memory_hard_rods.py",
+      "sha256": "d4c054833d303a5d42396031f02e7e8541330028ecdf42aa891f4e7272e7e91c",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 2.34,
+      "stdout": "{\n  \"IID-names-finite-TV-upper\": 23,\n  \"actual-off-orbit-negative-dark-direction\": 17,\n  \"complex-rank-one-signed-identity\": 1124,\n  \"distinct-chaoses-orthogonal\": 20,\n  \"exact-Bernoulli-chaos-overlap-spectrum\": 39,\n  \"exact-dark-full-raw-amplitude\": 17,\n  \"exact-hidden-shift-suffix-test\": 56,\n  \"exact-rooted-geometric-mass\": 17,\n  \"hidden-permutation-raw-product\": 12,\n  \"identical-moduli-opposite-constant-test-sign-control\": 1,\n  \"labelled-circular-hard-rods\": 162,\n  \"once-counted-hard-matched-measure\": 4,\n  \"witness-overcount-negative-control\": 3\n}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_two_discrete_observers_explicit_small_alphabet_surface_stable_gap.py",
+      "sha256": "1fe35b4fce7eee873e93521fe6f44518aad5525e6af43dea4a3bb95abbec8e33",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 1.148,
+      "stdout": "{\"DFT_max_abs_error\": 3.469446951953614e-15, \"DFT_mode_output_tests\": 540, \"exact_angle_identities\": 2600, \"exact_relator_jet_tests\": 2560, \"finite_return_score_checks\": 320, \"isolated_mode_tests\": 1518, \"literal_RK4_spots\": 12, \"max_literal_scaled_jet_error\": \"3.41028e-80\", \"max_observed_jet_magnitude\": \"0.20073\", \"small_K_control_obstructions\": {\"3\": [[1, -1], [1, 0], [1, 1]], \"5\": [[1, -1], [1, 1]], \"7\": [[1, -1], [1, 0], [1, 1]]}, \"status\": \"PASS\"}\nFinite arithmetic and native word-jet checks only; surface ergodicity and global norm gap are analytic.\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_native_heisenberg_stride_generator_towers.py",
+      "sha256": "ddfecee7370d2b48e5dc3f846eb953bcb10837428b048309cb5763ddf3c7c6ab",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 1.245,
+      "stdout": "{\n  \"actual_41_tower_finite_revival_bounds_n_1_through_24\": 24,\n  \"actual_row_modulus_n24_at_d_eq_45N_over_41_at_least\": \"995505194883482941010543305858323391724985758329672812093765243939458375225557009/1000000000000000000000000000000000000000000000000000000000000000000000000000000000\",\n  \"exact_weighted_divisor_Holder_controls\": 54,\n  \"full_time_gram_controls\": 40,\n  \"positive_exact_toeplitz_spectral_repairs\": 24,\n  \"restricted_divisor_lcm_moments\": 81,\n  \"root_comb_endpoint_alias_negative_controls\": 159,\n  \"scope\": \"Exact finite identities/controls; native finite lower estimates use indicated metaplectic and operator norm bounds, not evaluated eigenvectors or an asymptotic.\",\n  \"translated_offset_fejer_blocks\": 288\n}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_one_spectrum_resolution.py",
+      "sha256": "be178d0c5e0ad7cd82e426833dd44b038fa9f019ee58117fa845dd3378a93375",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 0.389,
+      "stdout": "{\"arbitrary_histogram_variances\": 12, \"exact_adaptive_couplings\": 200, \"exact_gram_even_and_quadratic\": 528, \"exact_janossy_product_tv\": 36, \"floating_refined_saddles\": 36, \"forward_relay_total_template_variation\": 1350, \"negative_independence_witnesses\": 3, \"saddle_factor\": 1176, \"translated_tied_templates\": 3632}\nPASS: exact template, coupling, color and finite DPP controls; numerical saddle diagnostic separate. No deterministic BGS inference.\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_native_cancellation_action.py",
+      "sha256": "d843ff3d6293711f4fef7ad908a76dc5ee8273e52dc5d116df147a13a912ff7f",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 0.494,
+      "stdout": "{\"multiclock_product\": 1200, \"negative_controls\": 2, \"scalar_cases\": 312, \"scope\": \"finite rational controls; no native asymptotic inferred\", \"status\": \"PASS\", \"weighted_deficit\": 1200, \"zero_cases\": 24}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_native_polynomial_clock_joint_spectral_torus.py",
+      "sha256": "bdc8540ce070c07b4bb626ea676c1d51a3dfd8806bf298e9c430a34fa1213243",
+      "kind": "normal",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 8.134,
+      "stdout": "{\"counts\": {\"arc_length_mass\": 3024, \"dependent_clock_negative\": 61, \"exact_joint_Toeplitz_solution\": 582, \"joint_polynomial_moment\": 15075, \"leading_coeff_rate\": 840, \"length_rate\": 840, \"rational_major_arc_union\": 84672, \"reweight_l1_positive\": 18, \"short_uniform_comb_zero_mode\": 434, \"unrestricted_leading_coefficient_negative\": 27720}, \"scope\": \"exact rational and integer finite kernels only\", \"status\": \"PASS\"}\n",
+      "stderr": ""
+    },
+    {
+      "path": "computations/verification/verify_w6_signed_memory_hard_rods.py",
+      "sha256": "d4c054833d303a5d42396031f02e7e8541330028ecdf42aa891f4e7272e7e91c",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.373,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-next/computations/verification/verify_w6_signed_memory_hard_rods.py\", line 10, in <module>\n    raise RuntimeError(\"optimized Python is unsupported; run without -O\")\nRuntimeError: optimized Python is unsupported; run without -O\n"
+    },
+    {
+      "path": "computations/verification/verify_two_discrete_observers_explicit_small_alphabet_surface_stable_gap.py",
+      "sha256": "1fe35b4fce7eee873e93521fe6f44518aad5525e6af43dea4a3bb95abbec8e33",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.079,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-next/computations/verification/verify_two_discrete_observers_explicit_small_alphabet_surface_stable_gap.py\", line 4, in <module>\n    raise RuntimeError(\"The verification requires assertions; do not use -O or -OO.\")\nRuntimeError: The verification requires assertions; do not use -O or -OO.\n"
+    },
+    {
+      "path": "computations/verification/verify_native_heisenberg_stride_generator_towers.py",
+      "sha256": "ddfecee7370d2b48e5dc3f846eb953bcb10837428b048309cb5763ddf3c7c6ab",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.297,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-next/computations/verification/verify_native_heisenberg_stride_generator_towers.py\", line 129, in <module>\n    if __name__=='__main__':run()\n                            ^^^^^\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-next/computations/verification/verify_native_heisenberg_stride_generator_towers.py\", line 38, in run\n    raise RuntimeError(\"Run without -O: mathematical assertions must be active.\")\nRuntimeError: Run without -O: mathematical assertions must be active.\n"
+    },
+    {
+      "path": "computations/verification/verify_one_spectrum_resolution.py",
+      "sha256": "be178d0c5e0ad7cd82e426833dd44b038fa9f019ee58117fa845dd3378a93375",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.075,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-next/computations/verification/verify_one_spectrum_resolution.py\", line 4, in <module>\n    raise RuntimeError('optimized Python prohibited')\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "path": "computations/verification/verify_native_cancellation_action.py",
+      "sha256": "d843ff3d6293711f4fef7ad908a76dc5ee8273e52dc5d116df147a13a912ff7f",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.201,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-next/computations/verification/verify_native_cancellation_action.py\", line 9, in <module>\n    if not __debug__:raise RuntimeError('optimized Python prohibited')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "path": "computations/verification/verify_native_polynomial_clock_joint_spectral_torus.py",
+      "sha256": "bdc8540ce070c07b4bb626ea676c1d51a3dfd8806bf298e9c430a34fa1213243",
+      "kind": "optimized-negative",
+      "returncode": 1,
+      "pass_": true,
+      "duration_seconds": 0.102,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/dc3084d96c94/bgs-dec29-next/computations/verification/verify_native_polynomial_clock_joint_spectral_torus.py\", line 5, in <module>\n    if not __debug__: raise RuntimeError('optimized Python prohibited')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "path": "formalization/Bgs/W6NegativeIndexHardRodFinite.lean",
+      "sha256": "76b6a4cb0bb21ff886d4a9118cf1cc511167ec37d3e3e6ca7da6a7d2f236646c",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 1.879,
+      "stdout": "'Bgs.W6SignedMemory.finiteOrbitDecomposition' depends on axioms: [propext, Quot.sound]\n'Bgs.W6SignedMemory.darkSignedDirection' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.W6SignedMemory.overlapLetter' does not depend on any axioms\n'Bgs.W6SignedMemory.recoverGaps' depends on axioms: [propext, Quot.sound]\n'Bgs.W6SignedMemory.slackTotal' depends on axioms: [propext, Quot.sound]\n'Bgs.W6SignedMemory.equalSlackLists' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/TwoDiscreteObserverSteeringFinite.lean",
+      "sha256": "f98f06ef98e14f7f21755ddf8efc3ff92aafd95d7435c5fbef64a762c7f3acd4",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 3.658,
+      "stdout": "'Bgs.TwoDiscreteObserverSteeringFinite.gridBasis' does not depend on any axioms\n'Bgs.TwoDiscreteObserverSteeringFinite.separatedLarge' depends on axioms: [propext, Quot.sound]\n'Bgs.TwoDiscreteObserverSteeringFinite.separatedNine' depends on axioms: [propext, Quot.sound]\n'Bgs.TwoDiscreteObserverSteeringFinite.exceptionalModes' does not depend on any axioms\n'Bgs.TwoDiscreteObserverSteeringFinite.selectedDotProducts' does not depend on any axioms\n'Bgs.TwoDiscreteObserverSteeringFinite.secondAngleIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.TwoDiscreteObserverSteeringFinite.fourthAngleIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.TwoDiscreteObserverSteeringFinite.conjugatedRelatorFirstJet' depends on axioms: [propext, Quot.sound]\n'Bgs.TwoDiscreteObserverSteeringFinite.compressionAndCompiledRemainder' does not depend on any axioms\n'Bgs.TwoDiscreteObserverSteeringFinite.floorMargin' does not depend on any axioms\n'Bgs.TwoDiscreteObserverSteeringFinite.accumulatedMargin' does not depend on any axioms\n'Bgs.TwoDiscreteObserverSteeringFinite.driftMargin' does not depend on any axioms\n'Bgs.TwoDiscreteObserverSteeringFinite.returnReserve' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/NativeHeisenbergStrideGeneratorFinite.lean",
+      "sha256": "45378c5dc5f19ad3228a542aee3aefafd8859150ab1348e259d4d99cd6275e0f",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 5.272,
+      "stdout": "'Bgs.HeisenbergStrideGenerator.singleVisit' depends on axioms: [propext, Quot.sound]\n'Bgs.HeisenbergStrideGenerator.multiplicity' depends on axioms: [propext, Quot.sound]\n'Bgs.HeisenbergStrideGenerator.maximumShell' depends on axioms: [propext, Quot.sound]\n'Bgs.HeisenbergStrideGenerator.negativeSquares' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.HeisenbergStrideGenerator.toeplitzRepair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.HeisenbergStrideGenerator.endpointExactAlias' depends on axioms: [propext]\n'Bgs.HeisenbergStrideGenerator.nativeFiniteMargin' does not depend on any axioms\n",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/OneSpectrumResolutionFinite.lean",
+      "sha256": "0eceaa372ab7f09a58944ac894f3b8e997f9975b99c31324ffda144823870b3f",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 3.696,
+      "stdout": "'Bgs.OneSpectrumResolutionFinite.anchoredTube' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSpectrumResolutionFinite.movingTube' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSpectrumResolutionFinite.positiveRelay' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSpectrumResolutionFinite.colorFlow' depends on axioms: [propext, Quot.sound]\n'Bgs.OneSpectrumResolutionFinite.crossingDegree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OneSpectrumResolutionFinite.rectangularPairs' depends on axioms: [propext]\n'Bgs.OneSpectrumResolutionFinite.sameCategoryIdentity' depends on axioms: [propext]\n'Bgs.OneSpectrumResolutionFinite.quantizedEnvelope' depends on axioms: [propext, Quot.sound]\n'Bgs.OneSpectrumResolutionFinite.saddleIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/NativeCancellationActionFinite.lean",
+      "sha256": "b4f5fa0741bbe8a50a987ab87727667ffc31d7fc4ecd0e18aebc32ca5d422efa",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 4.639,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "path": "formalization/Bgs/NativePolynomialClockJointSpectralFinite.lean",
+      "sha256": "896f4740fbf2343aabd30759f50485ffa7cc66a875bd8abd2975e3b9c7e7f51a",
+      "kind": "lean-4.33.1",
+      "returncode": 0,
+      "pass_": true,
+      "duration_seconds": 1.2,
+      "stdout": "'Bgs.NativePolynomialClockJointSpectralFinite.cover_pair_count' depends on axioms: [propext, Quot.sound]\n'Bgs.NativePolynomialClockJointSpectralFinite.cover_count_with_horizon' depends on axioms: [propext, Quot.sound]\n'Bgs.NativePolynomialClockJointSpectralFinite.difference_bound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativePolynomialClockJointSpectralFinite.joint_linear_time' depends on axioms: [propext]\n'Bgs.NativePolynomialClockJointSpectralFinite.dependent_clock' depends on axioms: [propext, Quot.sound]\n'Bgs.NativePolynomialClockJointSpectralFinite.zero_mod_large_leading' depends on axioms: [propext]\n",
+      "stderr": ""
+    }
+  ]
+}
