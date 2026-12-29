@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2234 registered claims; latest TRACE: BGS-TRACE-2297.**
-Proved at stated scope: 2163; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2238 registered claims; latest TRACE: BGS-TRACE-2301.**
+Proved at stated scope: 2167; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,10 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2301](mathematics/fixed-map/registration_trace_2301.md) | Exact operator-uniform Heisenberg dephasing void equivalence and nuclear assignment/Hessian response | proved |
+| [BGS-TRACE-2300](mathematics/fixed-map/registration_trace_2300.md) | Protected p/q balanced native insertion directly yields negative polynomial sectors at the same clock | proved |
+| [BGS-TRACE-2299](mathematics/fixed-map/registration_trace_2299.md) | Actual same-source internal cross-bin compensation for every fixed insertion multiplicity | proved |
+| [BGS-TRACE-2298](mathematics/fixed-map/registration_trace_2298.md) | Mandatory arbitrary fixed-polynomial signed compensation from actual multiple fixed-point insertions | proved |
 | [BGS-TRACE-2297](mathematics/fixed-map/registration_trace_2297.md) | Actual critical logarithmic one-copy fixed-point insertion gives a coherent adjacent-clock sector | proved |
 | [BGS-TRACE-2296](mathematics/fixed-map/registration_trace_2296.md) | Effective native arithmetic floors remain compatible with exponentially small nonnative canonical bands | proved |
 | [BGS-TRACE-2295](mathematics/fixed-map/registration_trace_2295.md) | Complete angular carrier recurrence of the actual adjoint under critical small unit void | proved |
@@ -140,10 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2288](mathematics/fixed-map/registration_trace_2288.md) | Actual single-void cardinality-two pair readout and quantitative physical signed pair moment stability | proved |
 | [BGS-TRACE-2287](mathematics/fixed-map/registration_trace_2287.md) | Explicit individual second-clock crossover and certified fixed-coupling transport separation near the 41^51 level | proved |
 | [BGS-TRACE-2286](mathematics/fixed-map/registration_trace_2286.md) | Sharp logarithmic discriminant cost for positive off-integer bands at vanishing physical unit void | proved |
-| [BGS-TRACE-2285](mathematics/fixed-map/registration_trace_2285.md) | Sharp unit-void energy ceiling, microscopic saturation cluster and complete off-integer form-factor profiles | proved |
-| [BGS-TRACE-2284](mathematics/fixed-map/registration_trace_2284.md) | Integer-carrier Bragg prediction and critical complex alias reconstruction from the physical unit void | proved |
-| [BGS-TRACE-2283](mathematics/fixed-map/registration_trace_2283.md) | Global parity BV and whole-spectrum sharp rank-sparse instability at exact native prefix | proved |
-| [BGS-TRACE-2282](mathematics/fixed-map/registration_trace_2282.md) | True fixed-coupling spectral transport path length and positive unfolded endpoint barrier | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

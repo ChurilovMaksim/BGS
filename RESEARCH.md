@@ -1,5 +1,7 @@
 # BGS research brief
 
+29 December resumed: Mandatory arbitrary fixed-polynomial signed compensation from actual multiple fixed-point insertions; Actual same-source internal cross-bin compensation for every fixed insertion multiplicity; Protected p/q balanced native insertion directly yields negative polynomial sectors at the same clock; Exact operator-uniform Heisenberg dephasing void equivalence and nuclear assignment/Hessian response. The actual full fixed-pin BGS law remains open.
+
 29 December: Actual critical logarithmic one-copy fixed-point insertion gives a coherent adjacent-clock sector. Actual full signed complement remains open.
 
 29 December resumed: Uniform actual critical half-density pressure saturation in every N-clock window; Actual signed full cardinality Poisson profile and explicit negative adjacent count-channel contribution; Complete angular carrier recurrence of the actual adjoint under critical small unit void; Effective native arithmetic floors remain compatible with exponentially small nonnative canonical bands. The actual full fixed-pin BGS law remains open.
