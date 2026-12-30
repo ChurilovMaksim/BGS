@@ -1,0 +1,35 @@
+{
+  "audit_file": "groth-next/audit_all_simple_two_cycle_component_signed_deletion.md",
+  "audit_sha256": "93908e2d2708796ffff60aed252acaf2626028d4a9073e00e94c84822a3ea516",
+  "claim_title": "Actual signed deletion of every simple two-cycle component by finite-rank completion polarization",
+  "dependencies": {
+    "TRACE027": "f416491de095ad15c8ef8918d706b81685edc967a06402b1c50f76012aeb60a0",
+    "graded_edge": "c88c21662a80dc811cb13eef25b85494f5e130b93953fae05ca8f5c8bf5132af",
+    "shared_finite_helper": "fa2ded294380aecd028da54719460eaf117a46ad8103244470738b21c42d038e"
+  },
+  "exact_adverse_diagnostics": 15,
+  "files": {
+    "NativeSimpleTwoCycleDeletionFinite.lean": "91691f34629142f772df3c29f32526134deb18355f3282c54ce9825b03af56cc",
+    "native_all_simple_two_cycle_component_signed_deletion.md": "7ecdbb74d3a3c077b7b624c4f5083908ac695bc1329fe171b7788cf965f754b3",
+    "simple_two_cycle_adverse.txt": "3e0cdf273e83bb0bc74eacb202331efd8bf72d52e9f43bf5c6deda33895da6ed",
+    "simple_two_cycle_checks.json": "9a7b2244446e90b4d7024962b7abc1e6c88f44cfce2dc372baae4f3ad8973d7d",
+    "simple_two_cycle_checks_oo.json": "9a7b2244446e90b4d7024962b7abc1e6c88f44cfce2dc372baae4f3ad8973d7d",
+    "simple_two_cycle_checks_opt.json": "9a7b2244446e90b4d7024962b7abc1e6c88f44cfce2dc372baae4f3ad8973d7d",
+    "simple_two_cycle_lean.txt": "8a8ffbc0a8a5c60b66210ac2749d79bff7296452d3fd45bbb019f58d456de46a",
+    "verify_native_simple_two_cycle_deletion.py": "ebc77663e33726cba9435bcf1d57746a9a5411024d3e7ece5d4c1d1e8a163a8c"
+  },
+  "finite_counts": {
+    "jacobi": 360,
+    "matching_factorization": 9,
+    "offdiag_hs": 6
+  },
+  "independent_review": {
+    "path": "groth-next/audit_all_simple_two_cycle_component_signed_deletion.md",
+    "sha256": "93908e2d2708796ffff60aed252acaf2626028d4a9073e00e94c84822a3ea516",
+    "status": "PASS"
+  },
+  "lean": "4.33.1 4 finite rational algebra declarations; only propext Classical.choice Quot.sound",
+  "normal_O_OO_identical": true,
+  "scope": "Actual L1 common-origin signed complete simple two-cycle component deletion, no evaluation remaining sparse/large components or BGS",
+  "source": "native_all_simple_two_cycle_component_signed_deletion.md"
+}
