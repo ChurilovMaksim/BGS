@@ -1,0 +1,266 @@
+{
+  "scope": "Fresh exact source invocations, normal and optimization modes, four exact composite-position adverse diagnostics each in five modes, bounded Lean kernels only; no analytic theorem established by finite runs.",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "runs": [
+    {
+      "claim": "BGS-TRACE-2472",
+      "path": "computations/verification/verify_native_synchronous_tensor_support.py",
+      "sha256": "9b2635b3e631db35283dbb827d401fd6b65c227f2eeca421d8d829ed5c3d4ad7",
+      "mode": "positive-normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"alignment_difference_witnesses\": 58,\n  \"exact_quotient_and_mobius_patterns\": 214,\n  \"joint_not_separate_distinct_witnesses\": 40,\n  \"repeated_fraction_rational_bounds\": 40,\n  \"signed_negative_patterns\": 73,\n  \"tensor_cases\": 12,\n  \"weighted_mobius_checks\": 42\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2472",
+      "path": "computations/verification/verify_native_synchronous_tensor_support.py",
+      "sha256": "9b2635b3e631db35283dbb827d401fd6b65c227f2eeca421d8d829ed5c3d4ad7",
+      "mode": "positive-O",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"alignment_difference_witnesses\": 58,\n  \"exact_quotient_and_mobius_patterns\": 214,\n  \"joint_not_separate_distinct_witnesses\": 40,\n  \"repeated_fraction_rational_bounds\": 40,\n  \"signed_negative_patterns\": 73,\n  \"tensor_cases\": 12,\n  \"weighted_mobius_checks\": 42\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2472",
+      "path": "computations/verification/verify_native_synchronous_tensor_support.py",
+      "sha256": "9b2635b3e631db35283dbb827d401fd6b65c227f2eeca421d8d829ed5c3d4ad7",
+      "mode": "positive-OO",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"alignment_difference_witnesses\": 58,\n  \"exact_quotient_and_mobius_patterns\": 214,\n  \"joint_not_separate_distinct_witnesses\": 40,\n  \"repeated_fraction_rational_bounds\": 40,\n  \"signed_negative_patterns\": 73,\n  \"tensor_cases\": 12,\n  \"weighted_mobius_checks\": 42\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2472",
+      "path": "computations/verification/verify_native_synchronous_tensor_support.py",
+      "sha256": "9b2635b3e631db35283dbb827d401fd6b65c227f2eeca421d8d829ed5c3d4ad7",
+      "mode": "positive-env1",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"alignment_difference_witnesses\": 58,\n  \"exact_quotient_and_mobius_patterns\": 214,\n  \"joint_not_separate_distinct_witnesses\": 40,\n  \"repeated_fraction_rational_bounds\": 40,\n  \"signed_negative_patterns\": 73,\n  \"tensor_cases\": 12,\n  \"weighted_mobius_checks\": 42\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2472",
+      "path": "computations/verification/verify_native_synchronous_tensor_support.py",
+      "sha256": "9b2635b3e631db35283dbb827d401fd6b65c227f2eeca421d8d829ed5c3d4ad7",
+      "mode": "positive-env2",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"alignment_difference_witnesses\": 58,\n  \"exact_quotient_and_mobius_patterns\": 214,\n  \"joint_not_separate_distinct_witnesses\": 40,\n  \"repeated_fraction_rational_bounds\": 40,\n  \"signed_negative_patterns\": 73,\n  \"tensor_cases\": 12,\n  \"weighted_mobius_checks\": 42\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2472",
+      "path": "computations/verification/verify_native_synchronous_tensor_support.py",
+      "sha256": "9b2635b3e631db35283dbb827d401fd6b65c227f2eeca421d8d829ed5c3d4ad7",
+      "mode": "adverse-bad-separate-normal",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 93, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 83, in adverse\n    A,_,_,_=case(U2,3,(1,-1),((0,1,2),)*2);require(all(v==Z for p,v in A.items() if len(p)>2),'wrong separate-shore distinctness')\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 9, in require\n    if not c:raise RuntimeError(msg)\n             ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: wrong separate-shore distinctness\n"
+    },
+    {
+      "claim": "BGS-TRACE-2472",
+      "path": "computations/verification/verify_native_synchronous_tensor_support.py",
+      "sha256": "9b2635b3e631db35283dbb827d401fd6b65c227f2eeca421d8d829ed5c3d4ad7",
+      "mode": "adverse-bad-alignment-normal",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 93, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 85, in adverse\n    _,S,_,_=case(U2,4,(1,-1),((0,1,2,3),)*2);_,T,_,_=case(U2,4,(1,-1),((0,1,2,3),(0,2,1,3)));require(S==T,'wrong fixed alignment quotient graph')\n                                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 9, in require\n    if not c:raise RuntimeError(msg)\n             ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: wrong fixed alignment quotient graph\n"
+    },
+    {
+      "claim": "BGS-TRACE-2472",
+      "path": "computations/verification/verify_native_synchronous_tensor_support.py",
+      "sha256": "9b2635b3e631db35283dbb827d401fd6b65c227f2eeca421d8d829ed5c3d4ad7",
+      "mode": "adverse-bad-mobius-normal",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 93, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 87, in adverse\n    A,S,_,_=case(U2,3,(1,-1),((0,1,2),)*2);require(A==S,'wrong omit joint Mobius')\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 9, in require\n    if not c:raise RuntimeError(msg)\n             ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: wrong omit joint Mobius\n"
+    },
+    {
+      "claim": "BGS-TRACE-2472",
+      "path": "computations/verification/verify_native_synchronous_tensor_support.py",
+      "sha256": "9b2635b3e631db35283dbb827d401fd6b65c227f2eeca421d8d829ed5c3d4ad7",
+      "mode": "adverse-bad-sign-normal",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 93, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 89, in adverse\n    _,S,_,_=case(U2,3,(1,-1),((0,1,2),)*2);_,T,_,_=case(U2,3,(1,1),((0,1,2),)*2);require(S==T,'wrong conjugate tensor sign')\n                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 9, in require\n    if not c:raise RuntimeError(msg)\n             ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: wrong conjugate tensor sign\n"
+    },
+    {
+      "claim": "BGS-TRACE-2472",
+      "path": "computations/verification/verify_native_synchronous_tensor_support.py",
+      "sha256": "9b2635b3e631db35283dbb827d401fd6b65c227f2eeca421d8d829ed5c3d4ad7",
+      "mode": "adverse-bad-separate-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 93, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 83, in adverse\n    A,_,_,_=case(U2,3,(1,-1),((0,1,2),)*2);require(all(v==Z for p,v in A.items() if len(p)>2),'wrong separate-shore distinctness')\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 9, in require\n    if not c:raise RuntimeError(msg)\n             ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: wrong separate-shore distinctness\n"
+    },
+    {
+      "claim": "BGS-TRACE-2472",
+      "path": "computations/verification/verify_native_synchronous_tensor_support.py",
+      "sha256": "9b2635b3e631db35283dbb827d401fd6b65c227f2eeca421d8d829ed5c3d4ad7",
+      "mode": "adverse-bad-alignment-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 93, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 85, in adverse\n    _,S,_,_=case(U2,4,(1,-1),((0,1,2,3),)*2);_,T,_,_=case(U2,4,(1,-1),((0,1,2,3),(0,2,1,3)));require(S==T,'wrong fixed alignment quotient graph')\n                                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 9, in require\n    if not c:raise RuntimeError(msg)\n             ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: wrong fixed alignment quotient graph\n"
+    },
+    {
+      "claim": "BGS-TRACE-2472",
+      "path": "computations/verification/verify_native_synchronous_tensor_support.py",
+      "sha256": "9b2635b3e631db35283dbb827d401fd6b65c227f2eeca421d8d829ed5c3d4ad7",
+      "mode": "adverse-bad-mobius-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 93, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 87, in adverse\n    A,S,_,_=case(U2,3,(1,-1),((0,1,2),)*2);require(A==S,'wrong omit joint Mobius')\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 9, in require\n    if not c:raise RuntimeError(msg)\n             ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: wrong omit joint Mobius\n"
+    },
+    {
+      "claim": "BGS-TRACE-2472",
+      "path": "computations/verification/verify_native_synchronous_tensor_support.py",
+      "sha256": "9b2635b3e631db35283dbb827d401fd6b65c227f2eeca421d8d829ed5c3d4ad7",
+      "mode": "adverse-bad-sign-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 93, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 89, in adverse\n    _,S,_,_=case(U2,3,(1,-1),((0,1,2),)*2);_,T,_,_=case(U2,3,(1,1),((0,1,2),)*2);require(S==T,'wrong conjugate tensor sign')\n                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 9, in require\n    if not c:raise RuntimeError(msg)\n             ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: wrong conjugate tensor sign\n"
+    },
+    {
+      "claim": "BGS-TRACE-2472",
+      "path": "computations/verification/verify_native_synchronous_tensor_support.py",
+      "sha256": "9b2635b3e631db35283dbb827d401fd6b65c227f2eeca421d8d829ed5c3d4ad7",
+      "mode": "adverse-bad-separate-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 93, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 83, in adverse\n    A,_,_,_=case(U2,3,(1,-1),((0,1,2),)*2);require(all(v==Z for p,v in A.items() if len(p)>2),'wrong separate-shore distinctness')\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 9, in require\n    if not c:raise RuntimeError(msg)\n             ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: wrong separate-shore distinctness\n"
+    },
+    {
+      "claim": "BGS-TRACE-2472",
+      "path": "computations/verification/verify_native_synchronous_tensor_support.py",
+      "sha256": "9b2635b3e631db35283dbb827d401fd6b65c227f2eeca421d8d829ed5c3d4ad7",
+      "mode": "adverse-bad-alignment-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 93, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 85, in adverse\n    _,S,_,_=case(U2,4,(1,-1),((0,1,2,3),)*2);_,T,_,_=case(U2,4,(1,-1),((0,1,2,3),(0,2,1,3)));require(S==T,'wrong fixed alignment quotient graph')\n                                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 9, in require\n    if not c:raise RuntimeError(msg)\n             ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: wrong fixed alignment quotient graph\n"
+    },
+    {
+      "claim": "BGS-TRACE-2472",
+      "path": "computations/verification/verify_native_synchronous_tensor_support.py",
+      "sha256": "9b2635b3e631db35283dbb827d401fd6b65c227f2eeca421d8d829ed5c3d4ad7",
+      "mode": "adverse-bad-mobius-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 93, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 87, in adverse\n    A,S,_,_=case(U2,3,(1,-1),((0,1,2),)*2);require(A==S,'wrong omit joint Mobius')\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 9, in require\n    if not c:raise RuntimeError(msg)\n             ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: wrong omit joint Mobius\n"
+    },
+    {
+      "claim": "BGS-TRACE-2472",
+      "path": "computations/verification/verify_native_synchronous_tensor_support.py",
+      "sha256": "9b2635b3e631db35283dbb827d401fd6b65c227f2eeca421d8d829ed5c3d4ad7",
+      "mode": "adverse-bad-sign-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 93, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 89, in adverse\n    _,S,_,_=case(U2,3,(1,-1),((0,1,2),)*2);_,T,_,_=case(U2,3,(1,1),((0,1,2),)*2);require(S==T,'wrong conjugate tensor sign')\n                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 9, in require\n    if not c:raise RuntimeError(msg)\n             ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: wrong conjugate tensor sign\n"
+    },
+    {
+      "claim": "BGS-TRACE-2472",
+      "path": "computations/verification/verify_native_synchronous_tensor_support.py",
+      "sha256": "9b2635b3e631db35283dbb827d401fd6b65c227f2eeca421d8d829ed5c3d4ad7",
+      "mode": "adverse-bad-separate-env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 93, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 83, in adverse\n    A,_,_,_=case(U2,3,(1,-1),((0,1,2),)*2);require(all(v==Z for p,v in A.items() if len(p)>2),'wrong separate-shore distinctness')\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 9, in require\n    if not c:raise RuntimeError(msg)\n             ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: wrong separate-shore distinctness\n"
+    },
+    {
+      "claim": "BGS-TRACE-2472",
+      "path": "computations/verification/verify_native_synchronous_tensor_support.py",
+      "sha256": "9b2635b3e631db35283dbb827d401fd6b65c227f2eeca421d8d829ed5c3d4ad7",
+      "mode": "adverse-bad-alignment-env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 93, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 85, in adverse\n    _,S,_,_=case(U2,4,(1,-1),((0,1,2,3),)*2);_,T,_,_=case(U2,4,(1,-1),((0,1,2,3),(0,2,1,3)));require(S==T,'wrong fixed alignment quotient graph')\n                                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 9, in require\n    if not c:raise RuntimeError(msg)\n             ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: wrong fixed alignment quotient graph\n"
+    },
+    {
+      "claim": "BGS-TRACE-2472",
+      "path": "computations/verification/verify_native_synchronous_tensor_support.py",
+      "sha256": "9b2635b3e631db35283dbb827d401fd6b65c227f2eeca421d8d829ed5c3d4ad7",
+      "mode": "adverse-bad-mobius-env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 93, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 87, in adverse\n    A,S,_,_=case(U2,3,(1,-1),((0,1,2),)*2);require(A==S,'wrong omit joint Mobius')\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 9, in require\n    if not c:raise RuntimeError(msg)\n             ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: wrong omit joint Mobius\n"
+    },
+    {
+      "claim": "BGS-TRACE-2472",
+      "path": "computations/verification/verify_native_synchronous_tensor_support.py",
+      "sha256": "9b2635b3e631db35283dbb827d401fd6b65c227f2eeca421d8d829ed5c3d4ad7",
+      "mode": "adverse-bad-sign-env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 93, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 89, in adverse\n    _,S,_,_=case(U2,3,(1,-1),((0,1,2),)*2);_,T,_,_=case(U2,3,(1,1),((0,1,2),)*2);require(S==T,'wrong conjugate tensor sign')\n                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 9, in require\n    if not c:raise RuntimeError(msg)\n             ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: wrong conjugate tensor sign\n"
+    },
+    {
+      "claim": "BGS-TRACE-2472",
+      "path": "computations/verification/verify_native_synchronous_tensor_support.py",
+      "sha256": "9b2635b3e631db35283dbb827d401fd6b65c227f2eeca421d8d829ed5c3d4ad7",
+      "mode": "adverse-bad-separate-env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 93, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 83, in adverse\n    A,_,_,_=case(U2,3,(1,-1),((0,1,2),)*2);require(all(v==Z for p,v in A.items() if len(p)>2),'wrong separate-shore distinctness')\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 9, in require\n    if not c:raise RuntimeError(msg)\n             ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: wrong separate-shore distinctness\n"
+    },
+    {
+      "claim": "BGS-TRACE-2472",
+      "path": "computations/verification/verify_native_synchronous_tensor_support.py",
+      "sha256": "9b2635b3e631db35283dbb827d401fd6b65c227f2eeca421d8d829ed5c3d4ad7",
+      "mode": "adverse-bad-alignment-env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 93, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 85, in adverse\n    _,S,_,_=case(U2,4,(1,-1),((0,1,2,3),)*2);_,T,_,_=case(U2,4,(1,-1),((0,1,2,3),(0,2,1,3)));require(S==T,'wrong fixed alignment quotient graph')\n                                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 9, in require\n    if not c:raise RuntimeError(msg)\n             ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: wrong fixed alignment quotient graph\n"
+    },
+    {
+      "claim": "BGS-TRACE-2472",
+      "path": "computations/verification/verify_native_synchronous_tensor_support.py",
+      "sha256": "9b2635b3e631db35283dbb827d401fd6b65c227f2eeca421d8d829ed5c3d4ad7",
+      "mode": "adverse-bad-mobius-env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 93, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 87, in adverse\n    A,S,_,_=case(U2,3,(1,-1),((0,1,2),)*2);require(A==S,'wrong omit joint Mobius')\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 9, in require\n    if not c:raise RuntimeError(msg)\n             ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: wrong omit joint Mobius\n"
+    },
+    {
+      "claim": "BGS-TRACE-2472",
+      "path": "computations/verification/verify_native_synchronous_tensor_support.py",
+      "sha256": "9b2635b3e631db35283dbb827d401fd6b65c227f2eeca421d8d829ed5c3d4ad7",
+      "mode": "adverse-bad-sign-env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 93, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 89, in adverse\n    _,S,_,_=case(U2,3,(1,-1),((0,1,2),)*2);_,T,_,_=case(U2,3,(1,1),((0,1,2),)*2);require(S==T,'wrong conjugate tensor sign')\n                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_synchronous_tensor_support.py\", line 9, in require\n    if not c:raise RuntimeError(msg)\n             ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: wrong conjugate tensor sign\n"
+    },
+    {
+      "claim": "BGS-TRACE-2472",
+      "path": "formalization/Bgs/NativeSynchronousTensorSupportFinite.lean",
+      "sha256": "1b510bdac75881344799b33c9c096c67cc10b0a719668a3ee5de7b4efba778d2",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativeSynchronousTensorSupportFinite.normMul' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSynchronousTensorSupportFinite.conjugateReal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSynchronousTensorSupportFinite.conjugateImag' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSynchronousTensorSupportFinite.quotientExponent' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeSynchronousTensorSupportFinite.commonCompositeDistinctWitness' depends on axioms: [propext]\n'Bgs.NativeSynchronousTensorSupportFinite.separateCoordinateFails' depends on axioms: [propext]\n'Bgs.NativeSynchronousTensorSupportFinite.prescribedAlignmentInverse' depends on axioms: [propext]\n'Bgs.NativeSynchronousTensorSupportFinite.jointRepresentativeCount' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeSynchronousTensorSupportFinite.weightedMobiusThree' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": ""
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+# BGS-TRACE-2470: Exact unmeasured finite-hole character cancellation of the full positive determinant-ratio hierarchy
+
+For any finite unitary including the actual literal map and repeated eigenvalues, the full original common-origin unmeasured product of p fixed positive interior determinant ratios (multiplicities as repeated probes) has an exact absolutely convergent balanced Weyl-character expansion. The rational positive and negative Fourier tails lie in recurrence spaces of dimension at most p each even for coalescing poles, so all higher excitation-depth characters cancel globally: at most p upper and p lower exterior rows, between 2 and 2p for nontrivial balanced terms, regardless of total Schur degree. Quantitative coefficient bounds and orthogonality give O(1/N) centered Haar norm squared at fixed p only. For p=1 exact two-hole wedge coefficients reduce the full signed unmeasured residual to weighted two-clock characters whose pair-sector heat rate is the same as the prior pair alternant; the hyperbolic-sine-ratio weight and cross supertrace factor are exact and do not imply a native cancellation estimate. Intra/cross charges are not four independent CAR modes; measured subset traces, edge graph support and finite-hole character depth are not identified. No literal pointwise residual bound, actual first positive ratio upper, signed J2 or weak BGS conclusion. Classical Toeplitz minor and symmetric-function framework explicitly credited; self-contained finite alternant derivation and specific rational tail/coefficients supplied.
+
+## Exact proof source
+
+The independently audited source proves this statement at the scope printed above. Finite verifiers and Lean kernels certify specified finite arithmetic constituents, not the analytic theorem. Prior registered dependencies retain their original scope. Exact prior native source hashes are pinned. The proof algebra is independently reviewed and finite controls are not claimed as asymptotic formalization. Scope exclusions are explicit.
+
+- [native_full_positive_ratio_finite_hole_character_cancellation.md](native_full_positive_ratio_finite_hole_character_cancellation.md): SHA256 `54de9f0994e6e7cb80a235a29b986c2ddea34d6004a14ae94cef341955c8a293`.
+- [exact_multi_probe_finite_schur_projection_and_sine_positive_ratio_reference.md](exact_multi_probe_finite_schur_projection_and_sine_positive_ratio_reference.md): SHA256 `4a9125775f80733587d512cd62fcae175b0b067570ddb6f3ae9b342200fb18b8`.
+- [native_postheisenberg_pair_fermionic_reflection_relaxation.md](native_postheisenberg_pair_fermionic_reflection_relaxation.md): SHA256 `1343287ef37b0b58bf62c640f8575bdf8329eba12ea4c6a7131fade1ea2d21f5`.
+- [all_odd_full_schur_scope_working_20261230.md](all_odd_full_schur_scope_working_20261230.md): SHA256 `fdade70f9dfe7cd8631c78d6984d17a34a729a61793fd44319fc7fa0712b58a4`.
+- [all_odd_triangular_matched_scope_working_20261230.md](all_odd_triangular_matched_scope_working_20261230.md): SHA256 `29764f14d2c2560b44c8ba03c210dcbf8d98524bf706e74aee800a56e5b78ba2`.
+
+See the [independently reviewed packet](../../evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/README.md).

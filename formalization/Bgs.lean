@@ -1635,3 +1635,8 @@ import Bgs.NativeAllOddTriangularProjectionFinite
 import Bgs.NativeEdgeGraphPolymerFinite
 import Bgs.NativeFermionicAllRankFinite
 import Bgs.NativeSimpleTwoCycleDeletionFinite
+import Bgs.NativeCriticalEulerianComponentFinite
+import Bgs.FermiRatioToeplitzFinite
+import Bgs.NativeGiantComponentPairFinite
+import Bgs.NativePlaneGraphStationarySignedFinite
+import Bgs.NativeSynchronousTensorSupportFinite

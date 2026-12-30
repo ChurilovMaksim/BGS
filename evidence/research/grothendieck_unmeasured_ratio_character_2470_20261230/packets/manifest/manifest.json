@@ -1,0 +1,28 @@
+{
+  "audit_status": "PASS exact analytic source 54de9f09; independent 4888 exact Fraction row replacement vs formula tests including A<C, reversed/equal; opt-safe",
+  "baseline": "5981bde9c0fde1c7da203c3d7ebe82621c47da6f",
+  "evidence": {
+    "FermiRatioToeplitzFinite.lean": "70295ba2494f2cfbb831945b6d8205b106aa89b93f63b6bb05e236d25d079d43",
+    "finite.json": "199299b92e840b10895f40f8ece5997ff9fa264ffa57e5717d1c33f138bd05a4",
+    "guard-O.log": "82ca636772d5e4b1b5c342a4199019ec7e8de8c7b329000762b86827002b0eb0",
+    "guard-OO.log": "82ca636772d5e4b1b5c342a4199019ec7e8de8c7b329000762b86827002b0eb0",
+    "guard-env.log": "82ca636772d5e4b1b5c342a4199019ec7e8de8c7b329000762b86827002b0eb0",
+    "guard.txt": "72fb4c892fc6a5ceb07c459485cf9d72113bf6f35fe568260f69aba35c0415d6",
+    "lean.log": "7b7d1a75c5edbdec212e333d47eb697d654abfb67fb18f81b766bd127d363082",
+    "native_full_positive_ratio_finite_hole_character_cancellation.md": "54de9f0994e6e7cb80a235a29b986c2ddea34d6004a14ae94cef341955c8a293",
+    "verify_full_positive_ratio_finite_holes.py": "83add12f37e5d41ba22200614950ece487834abf6ce311b7a5636e6b256aa054"
+  },
+  "finite_replay": "OPENBLAS_NUM_THREADS=1 python verify_full_positive_ratio_finite_holes.py; 24 exact identity coefficients, 2040 exact single-ratio wedges, 40 exact repeated/coalescing-pole rational tail ranks, 1409 neutral multiratio cases incl 402 forbidden, 21 one-ratio forbidden, 8 direct origin checks incl repeated spectra, wrong sort sign rejected; normal byte-identical and optimization modes rejected.",
+  "independent_audit": {
+    "groth-next/full-ratio-audit/audit_full_positive_ratio_finite_hole_character_cancellation.md": "0c8c6e942bbcb245f9e5833d4bfe8a4463ce4d026502afabb20e10b0c73b5f15",
+    "groth-next/full-ratio-audit/verify_ratio_two_hole_independent.log": "27f534bb5059335959965cf32252a8be89cafc1fe09782b4598b8912e72aee14",
+    "groth-next/full-ratio-audit/verify_ratio_two_hole_independent.py": "fd0d5022afb874b25412a172f9e9f16ab1b8a4618adae5005851f227c79d7827"
+  },
+  "lean_scope": "Lean 4.33.1 + Mathlib v4.33.1, seven algebraic kernels all standard axioms (no sorryAx); not analytic Toeplitz rank/Haar or CAR limits.",
+  "primary_classical_credit": [
+    "Daniel Bump and Persi Diaconis, Toeplitz Minors, JCTA 97 (2002), 252\u2013271, DOI 10.1006/jcta.2001.3214, \u00a72 Thm2 Eq.(2.4) pp259\u2013260 (primary PDF verified)",
+    "David Garc\u00eda-Garc\u00eda and Miguel Tierz, Toeplitz minors and specializations of skew Schur polynomials, JCTA 172 (2020) 105201, arXiv:1706.02574v3 DOI 10.1016/j.jcta.2019.105201 (primary author/version verified)"
+  ],
+  "scope": "unmeasured common-origin determinant ratio exact global finite-hole character cancellation at all fixed probe multiplicities; single ratio weighted two-hole secant identity, positive tail recurrence including coalescing poles, O(1/N) Haar norm only. No actual literal native two-clock h-profile estimate, J2, or BGS closure.",
+  "title": "Exact unmeasured finite-hole cancellation of the full positive determinant-ratio hierarchy"
+}

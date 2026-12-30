@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "scope": "Inert complete portable dispatch plan only, not a full hosted computation. All exact prior 2425 invocation rows remain, plus two separately reviewed standalone verification rows for the single unified theorem. Final pre-receipt exact science and local structural/strict receipt tree; newly recorded parity receipt itself is not a verifier.",
+  "prior_count": 2425,
+  "final_count": 2427,
+  "prior_plan_sha256": "a4dcb5f499528836a5fad0a23215bc465f67a296144e045ced0bf122fd098a87",
+  "final_plan_sha256": "2bde264322db417b76d2fa685c1dd248006935574aa951474faa0e8bef597d58",
+  "pre_receipt_input_commit": "75b0a835054b3f0af56225a1489312ff0ca350e9",
+  "pre_receipt_source_files": 43226,
+  "pre_receipt_source_tree_sha256": "a7d0dca4bee6d8da75f8bd19abe9911f0d5ddb370f4cd1a6d3dd61f6d50e1fd1",
+  "pre_receipt_plan_json_sha256": "c0dd2c3c6d82d447fd988a4f11d16b05cbef0bceaa0df2b61ad39e1b6157a8f5",
+  "new_invocations": [
+    {
+      "name": "verify_native_giant_component_pair_transfer",
+      "source": "computations/verification/verify_native_giant_component_pair_transfer.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_native_giant_component_pair_transfer.py"
+      ],
+      "producer": null
+    },
+    {
+      "name": "verify_native_plane_graph_stationary_signed_sum",
+      "source": "computations/verification/verify_native_plane_graph_stationary_signed_sum.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_native_plane_graph_stationary_signed_sum.py"
+      ],
+      "producer": null
+    }
+  ],
+  "all_prior_rows_exact": true,
+  "no_historical_replay_change": true
+}

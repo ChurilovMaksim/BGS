@@ -1,5 +1,33 @@
 # Theorem families and their limits
 
+## 2026-12-30: Actual synchronous composite position support signed deletion
+
+- **BGS-TRACE-2472 (proved):** [Actual linear-time synchronous tensor-position support signed deletion in canonical pair and higher common-clock moments](../mathematics/fixed-map/registration_trace_2472.md). For the literal original physical unitary at sufficiently large odd dimensions, exact synchronous composite alphabet [N]^r for any fixed r with fixed sign list has unrestricted graph sums factoring into independent coordinate summations of the all-unbarred plane bound TRACE2471 and their conjugates. Joint composite distinct-label partition Mobius (not separate coordinate distinctness) gives |P_m,k|≤Stirling2(m,k) D^(rm) N^(−r(m−k)/2) exp(k²/(2N^(r/2))). Uniform for prescribed date permutations on each shore, fixed before labels are summed, including m,N-dependent prescribed permutations. On every fixed positive Heisenberg band, r=2 opposite signs, a sufficiently small fixed lambda>0 allows removal of EVERY pair with at most lambda N distinct ordered synchronous position pairs with exponentially small additive error in actual canonical V_N. Abel energy likewise unchanged up to o(1) by union of small logarithmic support and repeated-visit fraction up to small eta N; no pair UI. For fixed r>2, repeated composite dates at least gamma m/log N on Heisenberg band vanish exponentially at normalized N^-r common-clock moment scale, in particular even balanced |p_m|^r; no bound for shared one-shore coordinate mixed graphs, adaptive alignments or arbitrary masked path. This is native linear-support signed deletion, not an independence ensemble or primitive W6 encounter equivalence. Near-simple surviving composite giant sector, actual pair value, J2 and BGS weak Sine2 remain open.
+
+Independent reviews: [evidence/research/grothendieck_native_composite_pair_2472_20261230](../evidence/research/grothendieck_native_composite_pair_2472_20261230/README.md).
+
+
+## 2026-12-30: Uniform actual signed Eulerian plane graph bound and original Abel-pair support deletion
+
+- **BGS-TRACE-2471 (proved):** [Uniform actual signed Eulerian position-graph stationary bound and original zero-contrast Abel-pair support deletion](../mathematics/fixed-map/registration_trace_2471.md). For the literal original physical unitary at sufficiently large odd dimensions, use the exact complete-edge ratio graph representation and zero-contrast first derivative; the completing compression is identically 1 at zero contrast, so every removed original rooted word support coefficient is deleted without changing retained original components. The base all-power concatenation and weighted partition Möbius yield signed deletion of every original component on at most kappa log N/loglog N vertices. The stronger exact one-step four-image plane Poisson/contour estimate gives uniform |S_M|≤D^m N^{−(m−k)/2} for every connected Eulerian multigraph with k occupied vertices and m unbarred edges; no arbitrary marks. Distinct-label weighted Möbius costs at most exp(k²/(2 sqrt N)). Consequently for any fixed c<1/log D one may delete ALL original supports k≤c log N, and for each fixed repeated-visit fraction epsilon>0 delete k≤eta sqrt N with k≤(1−epsilon)m for sufficiently small fixed eta>0. All supported activities have analytic small-compression representation at zero contrast; signed derivative l1 error tends to zero, hence the actual Abel pair energy L_N(s) changes by o(1) WITHOUT pair UI or boundedness. No positive-contrast deletion for these new sparse classes, no mixed U/conjugate-U stationary estimate (explicit adverse example), no surviving near-simple Heisenberg giant or beyond-cutoff value, no actual signed J2 or BGS weak Sine2 conclusion.
+
+Independent reviews: [evidence/research/grothendieck_native_plane_graph_pair_2471_20261230](../evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/README.md).
+
+
+## 2026-12-30: Exact full unmeasured positive ratio finite-hole character hierarchy
+
+- **BGS-TRACE-2470 (proved):** [Exact unmeasured finite-hole character cancellation of the full positive determinant-ratio hierarchy](../mathematics/fixed-map/registration_trace_2470.md). For any finite unitary including the actual literal map and repeated eigenvalues, the full original common-origin unmeasured product of p fixed positive interior determinant ratios (multiplicities as repeated probes) has an exact absolutely convergent balanced Weyl-character expansion. The rational positive and negative Fourier tails lie in recurrence spaces of dimension at most p each even for coalescing poles, so all higher excitation-depth characters cancel globally: at most p upper and p lower exterior rows, between 2 and 2p for nontrivial balanced terms, regardless of total Schur degree. Quantitative coefficient bounds and orthogonality give O(1/N) centered Haar norm squared at fixed p only. For p=1 exact two-hole wedge coefficients reduce the full signed unmeasured residual to weighted two-clock characters whose pair-sector heat rate is the same as the prior pair alternant; the hyperbolic-sine-ratio weight and cross supertrace factor are exact and do not imply a native cancellation estimate. Intra/cross charges are not four independent CAR modes; measured subset traces, edge graph support and finite-hole character depth are not identified. No literal pointwise residual bound, actual first positive ratio upper, signed J2 or weak BGS conclusion. Classical Toeplitz minor and symmetric-function framework explicitly credited; self-contained finite alternant derivation and specific rational tail/coefficients supplied.
+
+Independent reviews: [evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230](../evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/README.md).
+
+
+## 2026-12-30: Actual full fixed critical Eulerian component signed deletion
+
+- **BGS-TRACE-2469 (proved):** [Actual signed common-origin deletion of every fixed critical Eulerian graph component by degree-one contraction and finite-rank completion polarization](../mathematics/fixed-map/registration_trace_2469.md). For the literal original physical unitary at sufficiently large odd dimensions, exact complete graph sign resummation and bounded finite-feature completion from TRACE2466/2468 allow actual common-origin L1 deletion of all connected Eulerian complete graph components of fixed support k at critical edge multiplicity m=2k−2, including loops, repeated edges and multiple cycles. A degree-one vertex exists; with distinct abstract endpoints its contraction is an ordinary U D_f U entry, averaged by the unitary Hilbert-Schmidt bound; with common endpoint it uses the true unconjugated transpose-product B_ij=U_ij U_ji operator norm from TRACE027. Bounded separable completion, collision deletion and factorial tails retain arbitrary other completing components. Combined with dense deletion one may remove every singleton and all m≥2k−2 components at any fixed support cutoff K, and an ordered non-effective sufficiently slowly diverging cutoff for prescribed ratio tests, not an unrestricted growing source family or explicit rate. This generalizes simple two-cycle EDGE graph deletion, not a primitive W6 orbit identification. Sparse components with m<2k−2 and giant supports, actual ratio value, Ward, signed J2 and BGS weak Sine2 remain open. No auxiliary ensemble or independent phase averaging.
+
+Independent reviews: [evidence/research/grothendieck_native_critical_eulerian_2469_20261230](../evidence/research/grothendieck_native_critical_eulerian_2469_20261230/README.md).
+
+
 ## 2026-12-30: Actual physical edge graph polymer deletion and measured all-rank fermionic mixing
 
 - **BGS-TRACE-2466 (proved):** [Complete directed edge graph fermionic sign determinant and compression-completed deletion of dense small-support connected components in the actual positive ratio](../mathematics/fixed-map/registration_trace_2466.md). For the literal original physical unitary in its position basis along sufficiently large odd dimensions, exact formal directed edge graph coefficients of the numerator/reciprocal determinant ratio are c(M) det(I−T P_M) for every balanced graph, absorb every fermionic reconnection sign, and factor by true connected components. A finite alternating inclusion-exclusion using bounded actual complement compression ratios deletes whole bad components uniformly at the physical pin, with sup error at most e^a(exp epsilon_N−1), without absolute convergence of the whole graph series. Native flatness makes dense connected components of support k≤κ log N/loglog N, edge multiplicity ≥2k−1, negligible for κ<1/2; also support k≤N^δ, edge multiplicity ≥ceil((2+η)k), δ<η/[2(1+η)]. All other components retained irrespective of size or coherence. No deletion/evaluation of remaining sparse or giant connected graphs, no identification with primitive W6 orbit partition, no actual signed J2, Ward, unmeasured BGS or common-origin weak Sine2 conclusion. Self-contained MacMahon cycle coefficient with contextual credit.
@@ -1696,7 +1724,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2405 registered claims: 2334 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2409 registered claims: 2338 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1863,7 +1891,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2295 claims)
+### TRACE family (2299 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4162,5 +4190,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2466` | **PROVED** | Complete directed edge graph fermionic sign determinant and compression-completed deletion of dense small-support connected components in the actual positive ratio |
 | `BGS-TRACE-2467` | **PROVED** | Rank-uniform fermionic occupation compression gap and simultaneous raw secular mixing in the actual physical coordinate map |
 | `BGS-TRACE-2468` | **PROVED** | Actual signed common-origin deletion of all simple two-cycle connected components by finite-rank completion polarization |
+| `BGS-TRACE-2469` | **PROVED** | Actual signed common-origin deletion of every fixed critical Eulerian graph component by degree-one contraction and finite-rank completion polarization |
+| `BGS-TRACE-2470` | **PROVED** | Exact unmeasured finite-hole character cancellation of the full positive determinant-ratio hierarchy |
+| `BGS-TRACE-2471` | **PROVED** | Uniform actual signed Eulerian position-graph stationary bound and original zero-contrast Abel-pair support deletion |
+| `BGS-TRACE-2472` | **PROVED** | Actual linear-time synchronous tensor-position support signed deletion in canonical pair and higher common-clock moments |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

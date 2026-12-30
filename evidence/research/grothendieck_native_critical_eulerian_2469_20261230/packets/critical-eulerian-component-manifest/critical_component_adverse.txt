@@ -1,0 +1,15 @@
+PASS bad-density normal exact RuntimeError: critical edge normalization
+PASS bad-density -O exact RuntimeError: critical edge normalization
+PASS bad-density -OO exact RuntimeError: critical edge normalization
+PASS bad-density PYTHONOPTIMIZE=1 exact RuntimeError: critical edge normalization
+PASS bad-density PYTHONOPTIMIZE=2 exact RuntimeError: critical edge normalization
+PASS bad-loop normal exact RuntimeError: loop degree-one not connected
+PASS bad-loop -O exact RuntimeError: loop degree-one not connected
+PASS bad-loop -OO exact RuntimeError: loop degree-one not connected
+PASS bad-loop PYTHONOPTIMIZE=1 exact RuntimeError: loop degree-one not connected
+PASS bad-loop PYTHONOPTIMIZE=2 exact RuntimeError: loop degree-one not connected
+PASS bad-labeling normal exact RuntimeError: ordered graph labeling factorial
+PASS bad-labeling -O exact RuntimeError: ordered graph labeling factorial
+PASS bad-labeling -OO exact RuntimeError: ordered graph labeling factorial
+PASS bad-labeling PYTHONOPTIMIZE=1 exact RuntimeError: ordered graph labeling factorial
+PASS bad-labeling PYTHONOPTIMIZE=2 exact RuntimeError: ordered graph labeling factorial

@@ -1,0 +1,3 @@
+# Existing source contracts preserved
+
+All prior 186 external dependency substantive fields and source observations are unchanged. Existing prior finite ratio-reference, pair character heat rate and all-odd projected matched inputs retain original scope. Bump–Diaconis, Toeplitz Minors (2002), DOI 10.1006/jcta.2001.3214, §2 Theorem 2/Eq.2.4 pp.259–260, and García–García/Tierz (2020), DOI 10.1016/j.jcta.2019.105201, are credited as primary classical framework; the finite alternant derivation is supplied self-contained and no new external theorem is imported. Direct/transitive impact fields are recomputed from the scoped claim graph.

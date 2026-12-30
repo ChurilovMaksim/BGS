@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "scope": "Inert complete portable dispatch plan only, not a full hosted computation. All exact prior 2424 invocation rows remain, plus a single independently reviewed new standalone verification row. Final pre-receipt exact science and local structural/strict receipt tree; newly recorded parity receipt itself is not a verifier. Additional independent 4888 replay remains evidence, not duplicate root dispatch.",
+  "prior_count": 2424,
+  "final_count": 2425,
+  "prior_plan_sha256": "09ce3f48121bb8c3d6f53682c662be4bfb31f9cda2716646546cf5bbdc1b74ab",
+  "final_plan_sha256": "a4dcb5f499528836a5fad0a23215bc465f67a296144e045ced0bf122fd098a87",
+  "pre_receipt_input_commit": "f2757d5e2e6dc0b4ae96090a7bad37aca5292005",
+  "pre_receipt_source_files": 43191,
+  "pre_receipt_source_tree_sha256": "aacfbf6adc039cde2161d3e203bb290fa88b42d68bf201cb22eb2bde679ef478",
+  "pre_receipt_plan_json_sha256": "6a372760d959b14435e5d12470422b419365c3428b5f5a96937791d4930554db",
+  "new_invocations": [
+    {
+      "name": "verify_full_positive_ratio_finite_holes",
+      "source": "computations/verification/verify_full_positive_ratio_finite_holes.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_full_positive_ratio_finite_holes.py"
+      ],
+      "producer": null
+    }
+  ],
+  "all_prior_rows_exact": true,
+  "no_historical_replay_change": true
+}

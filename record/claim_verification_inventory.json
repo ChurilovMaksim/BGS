@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "9b4da75fed4f4fb43e4330ce7299d64751ee1a9b",
+  "source_blob_sha": "1059587a8b9178c6cfc8604e11af0e448f1eb370",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -96410,6 +96410,199 @@
       ],
       "formalization": [
         "formalization/Bgs/NativeSimpleTwoCycleDeletionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 12,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2469",
+      "title": "Actual signed common-origin deletion of every fixed critical Eulerian graph component by degree-one contraction and finite-rank completion polarization",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the literal original physical unitary at sufficiently large odd dimensions, exact complete graph sign resummation and bounded finite-feature completion from TRACE2466/2468 allow actual common-origin L1 deletion of all connected Eulerian complete graph components of fixed support k at critical edge multiplicity m=2k−2, including loops, repeated edges and multiple cycles. A degree-one vertex exists; with distinct abstract endpoints its contraction is an ordinary U D_f U entry, averaged by the unitary Hilbert-Schmidt bound; with common endpoint it uses the true unconjugated transpose-product B_ij=U_ij U_ji operator norm from TRACE027. Bounded separable completion, collision deletion and factorial tails retain arbitrary other completing components. Combined with dense deletion one may remove every singleton and all m≥2k−2 components at any fixed support cutoff K, and an ordered non-effective sufficiently slowly diverging cutoff for prescribed ratio tests, not an unrestricted growing source family or explicit rate. This generalizes simple two-cycle EDGE graph deletion, not a primitive W6 orbit identification. Sparse components with m<2k−2 and giant supports, actual ratio value, Ward, signed J2 and BGS weak Sine2 remain open. No auxiliary ensemble or independent phase averaging.",
+      "evidence": [
+        "evidence/research/grothendieck_native_critical_eulerian_2469_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_native_critical_eulerian_2469_20261230/finite_replay.json",
+        "evidence/research/grothendieck_native_critical_eulerian_2469_20261230/canonical_render.json",
+        "evidence/research/grothendieck_native_critical_eulerian_2469_20261230/README.md",
+        "computations/verification/verify_native_complete_edge_graph_polymer.py",
+        "evidence/research/grothendieck_native_critical_eulerian_2469_20261230/audits/2469-audit_all_fixed_critical_eulerian_component_signed_deletion.md",
+        "evidence/research/grothendieck_native_critical_eulerian_2469_20261230/packets/critical-eulerian-component-manifest/critical_component_adverse.txt",
+        "evidence/research/grothendieck_native_critical_eulerian_2469_20261230/packets/critical-eulerian-component-manifest/critical_component_checks.json",
+        "evidence/research/grothendieck_native_critical_eulerian_2469_20261230/packets/critical-eulerian-component-manifest/critical_component_checks_oo.json",
+        "evidence/research/grothendieck_native_critical_eulerian_2469_20261230/packets/critical-eulerian-component-manifest/critical_component_checks_opt.json",
+        "evidence/research/grothendieck_native_critical_eulerian_2469_20261230/packets/critical-eulerian-component-manifest/critical_component_lean.txt",
+        "evidence/research/grothendieck_native_critical_eulerian_2469_20261230/packets/critical-eulerian-component-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_critical_eulerian_component_deletion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCriticalEulerianComponentFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 12,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2470",
+      "title": "Exact unmeasured finite-hole character cancellation of the full positive determinant-ratio hierarchy",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For any finite unitary including the actual literal map and repeated eigenvalues, the full original common-origin unmeasured product of p fixed positive interior determinant ratios (multiplicities as repeated probes) has an exact absolutely convergent balanced Weyl-character expansion. The rational positive and negative Fourier tails lie in recurrence spaces of dimension at most p each even for coalescing poles, so all higher excitation-depth characters cancel globally: at most p upper and p lower exterior rows, between 2 and 2p for nontrivial balanced terms, regardless of total Schur degree. Quantitative coefficient bounds and orthogonality give O(1/N) centered Haar norm squared at fixed p only. For p=1 exact two-hole wedge coefficients reduce the full signed unmeasured residual to weighted two-clock characters whose pair-sector heat rate is the same as the prior pair alternant; the hyperbolic-sine-ratio weight and cross supertrace factor are exact and do not imply a native cancellation estimate. Intra/cross charges are not four independent CAR modes; measured subset traces, edge graph support and finite-hole character depth are not identified. No literal pointwise residual bound, actual first positive ratio upper, signed J2 or weak BGS conclusion. Classical Toeplitz minor and symmetric-function framework explicitly credited; self-contained finite alternant derivation and specific rational tail/coefficients supplied.",
+      "evidence": [
+        "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/finite_replay.json",
+        "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/canonical_render.json",
+        "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/README.md",
+        "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/audits/2470-audit_full_positive_ratio_finite_hole_character_cancellation.md",
+        "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/packets/2470/verify_ratio_two_hole_independent.log",
+        "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/packets/2470/verify_ratio_two_hole_independent.py",
+        "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/packets/manifest/finite.json",
+        "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/packets/manifest/guard-O.log",
+        "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/packets/manifest/guard-OO.log",
+        "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/packets/manifest/guard-env.log",
+        "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/packets/manifest/guard.txt",
+        "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/packets/manifest/lean.log",
+        "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/packets/manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_full_positive_ratio_finite_holes.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/FermiRatioToeplitzFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 14,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2471",
+      "title": "Uniform actual signed Eulerian position-graph stationary bound and original zero-contrast Abel-pair support deletion",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the literal original physical unitary at sufficiently large odd dimensions, use the exact complete-edge ratio graph representation and zero-contrast first derivative; the completing compression is identically 1 at zero contrast, so every removed original rooted word support coefficient is deleted without changing retained original components. The base all-power concatenation and weighted partition Möbius yield signed deletion of every original component on at most kappa log N/loglog N vertices. The stronger exact one-step four-image plane Poisson/contour estimate gives uniform |S_M|≤D^m N^{−(m−k)/2} for every connected Eulerian multigraph with k occupied vertices and m unbarred edges; no arbitrary marks. Distinct-label weighted Möbius costs at most exp(k²/(2 sqrt N)). Consequently for any fixed c<1/log D one may delete ALL original supports k≤c log N, and for each fixed repeated-visit fraction epsilon>0 delete k≤eta sqrt N with k≤(1−epsilon)m for sufficiently small fixed eta>0. All supported activities have analytic small-compression representation at zero contrast; signed derivative l1 error tends to zero, hence the actual Abel pair energy L_N(s) changes by o(1) WITHOUT pair UI or boundedness. No positive-contrast deletion for these new sparse classes, no mixed U/conjugate-U stationary estimate (explicit adverse example), no surviving near-simple Heisenberg giant or beyond-cutoff value, no actual signed J2 or BGS weak Sine2 conclusion.",
+      "evidence": [
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/finite_replay.json",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/canonical_render.json",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/README.md",
+        "computations/verification/verify_native_complete_edge_graph_polymer.py",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/audits/base-audit_zero_contrast_original_giant_component_pair_transfer.md",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/audits/strong-audit_uniform_plane_graph_stationary_signed_sum_working.md",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/packets/manifest-unified/adverse.txt",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/packets/manifest-unified/checks.json",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/packets/manifest-unified/checks_oo.json",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/packets/manifest-unified/checks_opt.json",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/packets/manifest-unified/lean.txt",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/packets/manifest-unified/manifest.json",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/packets/manifest/adverse.txt",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/packets/manifest/checks.json",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/packets/manifest/checks_oo.json",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/packets/manifest/checks_opt.json",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/packets/manifest/lean.txt",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/packets/manifest/manifest.json",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/packets/secondary-core/independent_exact_plane_eulerian_graph_poisson_review.md",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/packets/secondary-core/native_uniform_plane_graph_stationary_signed_sum_working.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_giant_component_pair_transfer.py",
+        "computations/verification/verify_native_plane_graph_stationary_signed_sum.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGiantComponentPairFinite.lean",
+        "formalization/Bgs/NativePlaneGraphStationarySignedFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 21,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2472",
+      "title": "Actual linear-time synchronous tensor-position support signed deletion in canonical pair and higher common-clock moments",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the literal original physical unitary at sufficiently large odd dimensions, exact synchronous composite alphabet [N]^r for any fixed r with fixed sign list has unrestricted graph sums factoring into independent coordinate summations of the all-unbarred plane bound TRACE2471 and their conjugates. Joint composite distinct-label partition Mobius (not separate coordinate distinctness) gives |P_m,k|≤Stirling2(m,k) D^(rm) N^(−r(m−k)/2) exp(k²/(2N^(r/2))). Uniform for prescribed date permutations on each shore, fixed before labels are summed, including m,N-dependent prescribed permutations. On every fixed positive Heisenberg band, r=2 opposite signs, a sufficiently small fixed lambda>0 allows removal of EVERY pair with at most lambda N distinct ordered synchronous position pairs with exponentially small additive error in actual canonical V_N. Abel energy likewise unchanged up to o(1) by union of small logarithmic support and repeated-visit fraction up to small eta N; no pair UI. For fixed r>2, repeated composite dates at least gamma m/log N on Heisenberg band vanish exponentially at normalized N^-r common-clock moment scale, in particular even balanced |p_m|^r; no bound for shared one-shore coordinate mixed graphs, adaptive alignments or arbitrary masked path. This is native linear-support signed deletion, not an independence ensemble or primitive W6 encounter equivalence. Near-simple surviving composite giant sector, actual pair value, J2 and BGS weak Sine2 remain open.",
+      "evidence": [
+        "evidence/research/grothendieck_native_composite_pair_2472_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_native_composite_pair_2472_20261230/finite_replay.json",
+        "evidence/research/grothendieck_native_composite_pair_2472_20261230/canonical_render.json",
+        "evidence/research/grothendieck_native_composite_pair_2472_20261230/README.md",
+        "evidence/research/grothendieck_native_composite_pair_2472_20261230/audits/2472-audit_synchronous_tensor_position_support_signed_deletion.md",
+        "evidence/research/grothendieck_native_composite_pair_2472_20261230/packets/manifest/adverse.txt",
+        "evidence/research/grothendieck_native_composite_pair_2472_20261230/packets/manifest/checks.json",
+        "evidence/research/grothendieck_native_composite_pair_2472_20261230/packets/manifest/checks_oo.json",
+        "evidence/research/grothendieck_native_composite_pair_2472_20261230/packets/manifest/checks_opt.json",
+        "evidence/research/grothendieck_native_composite_pair_2472_20261230/packets/manifest/lean.txt",
+        "evidence/research/grothendieck_native_composite_pair_2472_20261230/packets/manifest/manifest.json",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/packets/manifest-unified/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_synchronous_tensor_support.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSynchronousTensorSupportFinite.lean"
       ],
       "receipt_counts": {
         "evidence": 12,
