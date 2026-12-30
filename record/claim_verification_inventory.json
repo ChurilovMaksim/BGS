@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "c6dd845073b8959823b5aa4bf6ee3c5f84a5a91d",
+  "source_blob_sha": "c4e108e8d8e8107cebc6b9cc740ee7e93b79eecd",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -93708,6 +93708,514 @@
       ],
       "receipt_counts": {
         "evidence": 12,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2407",
+      "title": "Complete actual triangular signed long-imbalance calendars have an exponentially precise singleton reduction",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the literal original triangular W6 ratios, all period and signed-charge calendar cells jointly admit an exponential absolute error after the exact finite output projection. Long imbalance magnitude at least two may be deleted above C N/log N with unrestricted shorter imbalances or above C sqrt(N log N) if shorter imbalances are forbidden. All common repeats remain. The surviving exact long singleton generating exponent uses actual S_d and W_d, not independent primitive phases or an evaluated full signed remainder.",
+      "evidence": [
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/finite_replay.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/canonical_render.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/README.md",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/audits/audit_triangular_complete_signed_long_imbalance_calendars.md",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/long-calendars-manifest/long-calendars-finite.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/long-calendars-manifest/long-calendars-guard.txt",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/long-calendars-manifest/long-calendars-lean.txt",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/long-calendars-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_complete_signed_long_imbalance_calendars.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTriangularLongImbalanceCalendarFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 9,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2408",
+      "title": "Unconditional positive variation floor of complete actual unmatched canonical triangular calendars",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For complete actual shore-exchange-real calendar cells after all clock and within-cell cancellations, unconditional liminf M+ +(15527/25)M− is at least 4571/6000; total variation at least 4571/3726480. Under the requested plateau V_N→8/3, each sign mass remains at least 4571/3732480. Absolute deletion of this complete actual unmatched representation is impossible even if the target holds. The total signed correction is not evaluated.",
+      "evidence": [
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/finite_replay.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/canonical_render.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/README.md",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/audits/audit_unconditional_canonical_signed_calendar_variation_floor.md",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/calendar-variation-manifest/calendar-variation-finite.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/calendar-variation-manifest/calendar-variation-guard.txt",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/calendar-variation-manifest/calendar-variation-lean.txt",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/calendar-variation-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_canonical_signed_calendar_variation_floor.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCanonicalSignedCalendarVariationFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 9,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2409",
+      "title": "Every nontrivial plateau test forces positive signed unmatched calendar variation and exact conditional period density",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For every nonzero nonnegative Lipschitz compact weight supported above 1, an explicit bounded dual multiplier forces a positive unconditional total variation floor of the complete actual triangular imbalance cells. Under the entire plateau law both signs necessarily survive, and the long-period two-single signed density is the explicit negative hinge density, with canonical lower mass exceeding 0.0382. No net total unmatched correction is computed.",
+      "evidence": [
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/finite_replay.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/canonical_render.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/README.md",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/audits/audit_general_plateau_and_soft_trace.md",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/2409/every-plateau-finite.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/2409/every-plateau-lean.txt",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/2409/general_plateau_independent_check.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_every_plateau_test_forced_variation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeEveryPlateauVariationFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 8,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2410",
+      "title": "Bounded discriminant energy forces local logarithmic count compactness, true pair convergence and a sharp endpoint defect budget",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For arbitrary deterministic circular spectra with one origin, finite uniform logarithmic discriminant energy density yields bounded local count square times log count, simplicity and intensity preservation of every weak limit, ordinary factorial pair convergence and hyperuniform variance. Sharp two-endpoint budget controls missed tiny-gap log deficit and local count tails separately or jointly, with sharp deterministic weak-Sine comparisons. The native upper energy bound and Sine law are not asserted.",
+      "evidence": [
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/finite_replay.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/canonical_render.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/README.md",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/audits/audit_discriminant_log_count_compactness_and_two_endpoint_defect_budget.md",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/log-count-pair-transfer-manifest/canonical-pair-transfer-finite.txt",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/log-count-pair-transfer-manifest/log-count-defect-finite.txt",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/log-count-pair-transfer-manifest/log-count-pair-transfer-guards.txt",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/log-count-pair-transfer-manifest/log-count-pair-transfer-lean.txt",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/log-count-pair-transfer-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_log_count_energy_and_defect_budget.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeDiscriminantPairTransferFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 10,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2411",
+      "title": "Quantitative original canonical pair transfer from log-count compactness and weak convergence",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Bounded local observable approximates full canonical V_N with additive error C(1+D_N/N)(1/log K+1/L). Thus weak Sine_2 and bounded discriminant energy density force the literal V→8/3 and J2→−4/3; if the weak law holds but canonical discrepancy persists, the energy density must diverge along that subsequence. No actual energy estimate or weak law follows.",
+      "evidence": [
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/finite_replay.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/canonical_render.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/README.md",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/audits/audit_discriminant_quantitative_canonical_pair_transfer.md",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/log-count-pair-transfer-manifest/canonical-pair-transfer-finite.txt",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/log-count-pair-transfer-manifest/log-count-defect-finite.txt",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/log-count-pair-transfer-manifest/log-count-pair-transfer-guards.txt",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/log-count-pair-transfer-manifest/log-count-pair-transfer-lean.txt",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/log-count-pair-transfer-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_canonical_energy_pair_transfer.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeDiscriminantPairTransferFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 10,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2412",
+      "title": "One arbitrarily short fixed fractional pre-Heisenberg positive log-trace cap controls all ordinary microscopic pair tails",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Exact two-way bounds equate bounded N^{-1} sum_{m<=Q}|p_m|²/m for one arbitrarily small fixed positive fraction Q/N with positive spatial tail-energy and soft radial log-discriminant cap. This already forces local count square-log integrability, intensity preservation, pair uniform integrability and hyperuniform limiting variance without controlling individual tiny gaps. Weak Sine plus this cap gives the original pair target; the actual native cap remains unknown. Credit TRACE1846 prefix-radial equivalence separately.",
+      "evidence": [
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/finite_replay.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/canonical_render.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/README.md",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/audits/audit_general_plateau_and_soft_trace.md",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/soft-cap-manifest/manifest.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/soft-cap-manifest/soft-cap-finite.txt",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/soft-cap-manifest/soft-cap-guard.txt",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/soft-cap-manifest/soft-cap-lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_subheisenberg_soft_energy_compactness.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSoftTraceCapFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 9,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2413",
+      "title": "Exact determinant-preserving low-clock spectral surgery and gap-free sharp log-discriminant cost",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For arbitrary simple circular spectra, a smooth monotone small trigonometric reparametrization fits all prescribed low complex powers and determinant simultaneously, with exact leading log-discriminant cost sum of changed squared powers divided by their clocks and a gap-free cubic remainder. All fixed common-origin count laws transfer; comparison families can match the literal short prefix and sharp scalar energy but have distinct microscopic laws. Not an actual native perturbation theorem.",
+      "evidence": [
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/finite_replay.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/canonical_render.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/README.md",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/audits/audit_exact_low_trace_surgery_and_sharp_discriminant_energy_indistinguishability.md",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/2413/original-failed-ExactLowTraceSurgeryFinite.lean",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/2413/original-failed-surgery-lean.log",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/2413/surgery-finite.log",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/2413/surgery-lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_exact_low_trace_surgery.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ExactLowTraceSurgeryFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 9,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2414",
+      "title": "Sharp arbitrary sub-Heisenberg adaptive quantum query obstruction with exact native basis and prefix",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For any prescribed o(N) query budget, actual-basis simple comparisons preserve determinant and entire exact native short complex trace prefix, with operator discrepancy too small for every such adaptive query protocol. One family has empty weak local law; another has fixed-multiple cluster limits, retaining local count moment UI and fixed-fraction log-trace cap when present. This is a comparator impossibility and sharp linear operational horizon converse, not a disproof of native BGS.",
+      "evidence": [
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/finite_replay.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/canonical_render.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/README.md",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/audits/audit_arbitrary_subheisenberg_query_indistinguishability.md",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/query-obstruction-manifest/manifest.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/query-obstruction-manifest/query-obstruction-finite.txt",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/query-obstruction-manifest/query-obstruction-guard.txt",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/query-obstruction-manifest/query-obstruction-lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_subheisenberg_query_indistinguishability.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSubheisenbergQueryObstructionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 9,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2415",
+      "title": "Screened dipole Ward identities recover full canonical DLR equilibrium and the weak Sine_2 law",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For deterministic circular one-origin laws, exact zero-total-displacement local vector tests have integrable distant tails before any density input. A fixed-then-large subquadratic power count-variance bound and asymptotically vanishing screened Ward residuals imply full ordinary local Ward identities via remote smooth compensators, canonical DLR and weak Sine_2 including simplicity. The actual literal spectrum fits applicability; native variance and all marked residuals remain unproved.",
+      "evidence": [
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/finite_replay.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/canonical_render.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/README.md",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/audits/audit_screened_dipole_ward_full_dlr.md",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/screened-dipole-ward-manifest/manifest.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/screened-dipole-ward-manifest/screened_dipole_ward_adverse.txt",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/screened-dipole-ward-manifest/screened_dipole_ward_checks.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/screened-dipole-ward-manifest/screened_dipole_ward_checks_opt.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/screened-dipole-ward-manifest/screened_dipole_ward_lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_screened_dipole_ward.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ScreenedDipoleWardFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 10,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2416",
+      "title": "Exact literal physical screened Ward loop operator and resolvent trace split-join identities",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "The screened vector tests are generated densely by bounded marked separable wedges on fixed-count fibres. Exact finite true native one-origin split-join and mixed upper/lower secular loop formulas identify the required marked residual, with collision-safe extensions and no eigenvector dependence. The zero limit of the actual mixed signed expressions is not proved.",
+      "evidence": [
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/finite_replay.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/canonical_render.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/README.md",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/audits/audit_native_screened_trace_resolvent_split_join.md",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/native-screened-ward-loop-manifest/manifest.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/native-screened-ward-loop-manifest/native_screened_ward_loop_adverse.txt",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/native-screened-ward-loop-manifest/native_screened_ward_loop_checks.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/native-screened-ward-loop-manifest/native_screened_ward_loop_checks_opt.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/native-screened-ward-loop-manifest/native_screened_ward_loop_lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_screened_ward_loop.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeScreenedWardLoopFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 10,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2417",
+      "title": "Exact combined native split-join is a positive cubic Poisson moment and its Abel profile supplies logarithmic count variance",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For every finite circular spectrum, including the actual literal native, the Abel sum of the complete joint pair and split-join residual is exactly (E X_r³−1)/6 minus the explicit finite geometric correction, with X_r the positive Poisson density of the same single origin. At fixed microscopic width a its zero limit is equivalent to E X_{exp(−a/N)}³→1+3/(2a²). Full fixed-width cubic Abel profile supplies logarithmic count variance sufficient for the screened Ward compactness hypothesis; marked residuals and actual cubic convergence remain open.",
+      "evidence": [
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/finite_replay.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/canonical_render.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/README.md",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/audits/audit_combined_ward_positive_cubic_poisson.md",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/native-cubic-ward-poisson-manifest/manifest.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/native-cubic-ward-poisson-manifest/native_cubic_ward_poisson_adverse.txt",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/native-cubic-ward-poisson-manifest/native_cubic_ward_poisson_checks.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/native-cubic-ward-poisson-manifest/native_cubic_ward_poisson_checks_opt.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/native-cubic-ward-poisson-manifest/native_cubic_ward_poisson_lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_cubic_ward_poisson.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCubicWardPoissonFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 10,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2418",
+      "title": "Exact actual combined triangular matched Ward reference and complete two-single signed feedback",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the literal 41-power tower at zero twist and fixed kick, the exact triangular matched reference is N times m plus O(N) uniformly through fixed multiples of N, including above dimension. The full actual two-single signed calendar Ward feedback preserves every common repeat, both amplified numerator seams, and signed native energies; a linear Ward-minus-weighted-pair transform cancels the seam exactly. It does not evaluate the full signed unmatched response or prove BGS.",
+      "evidence": [
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/finite_replay.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/canonical_render.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/README.md",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/audits/audit_exact_triangular_matched_ward_and_two_single_feedback.md",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/ward-feedback-manifest/manifest.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/ward-feedback-manifest/ward-feedback-finite.json",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/ward-feedback-manifest/ward-feedback-guard.txt",
+        "evidence/research/grothendieck_ward_energy_2407_2418_20261230/packets/ward-feedback-manifest/ward-feedback-lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_triangular_matched_ward_feedback.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTriangularMatchedWardFeedbackFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 9,
         "verifiers": 1,
         "formalization": 1
       },
