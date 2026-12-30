@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2423 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2486.**
-Доказано в заявленном объёме: 2352; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2426 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2489.**
+Доказано в заявленном объёме: 2355; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,9 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2489](mathematics/fixed-map/registration_trace_2489.md) | Positive moving Blaschke diagonal time average, radial-flux transport and fixed bounded time-mixture retrospective criterion | proved |
+| [BGS-TRACE-2488](mathematics/fixed-map/registration_trace_2488.md) | Exact all-clock Poisson pair variance and full one-positive-ratio contraction into shifted mean trace energies | proved |
+| [BGS-TRACE-2487](mathematics/fixed-map/registration_trace_2487.md) | Actual slow-heated local Sine₂ and every fixed count UI coexist with native unmasked mesoscopic escape | proved |
 | [BGS-TRACE-2486](mathematics/fixed-map/registration_trace_2486.md) | Fixed microscopic heat slow spectral diffeomorphism stability and nonnative Bragg memory | proved |
 | [BGS-TRACE-2485](mathematics/fixed-map/registration_trace_2485.md) | Exact fixed-microscopic heat lower-calendar signed feedback and conditional sign reversal | proved |
 | [BGS-TRACE-2484](mathematics/fixed-map/registration_trace_2484.md) | Actual coherent Planck-neighbor degree deletion in selected signed distinct-primitive complement | proved |
@@ -141,9 +144,6 @@ $$
 | [BGS-TRACE-2476](mathematics/fixed-map/registration_trace_2476.md) | Exact signed difference-level center-relative coproduct, invariant Bell erasure and actual relative interaction obstruction | proved |
 | [BGS-TRACE-2475](mathematics/fixed-map/registration_trace_2475.md) | Exact global additive quantum-level center-relative coproduct with fully interacting dynamics and complete finite twisted deck trace decomposition | proved |
 | [BGS-TRACE-2474](mathematics/fixed-map/registration_trace_2474.md) | Canonical additive theta Cartan multiplication: exponential coisometry and actual nonzero-kick fixed-time operator-norm nonintertwining | proved |
-| [BGS-TRACE-2473](mathematics/fixed-map/registration_trace_2473.md) | Literal actual four-image phase rigidity and global selected near-equal-directed branch-mismatch cancellation on linear canonical clocks | proved |
-| [BGS-TRACE-2472](mathematics/fixed-map/registration_trace_2472.md) | Actual linear-time synchronous tensor-position support signed deletion in canonical pair and higher common-clock moments | proved |
-| [BGS-TRACE-2471](mathematics/fixed-map/registration_trace_2471.md) | Uniform actual signed Eulerian position-graph stationary bound and original zero-contrast Abel-pair support deletion | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

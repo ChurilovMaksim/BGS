@@ -1,0 +1,18 @@
+{
+  "status": "PASS exact original source, two independent finite repeats, four optimizer refusals and six bounded Lean kernels",
+  "sha256": {
+    "NativeHeatBandTransportFinite.lean": "96e3db23b7bf9e6228b0b58e5dcf726b85d02d31b96b04077cd985a6255cb5c6",
+    "lean-replay.log": "d474ecef768dc69db2adab75e2280156af74d44603745494a5f0e60386493307",
+    "native_microscopic_heat_positive_band_transport_radial_holder.md": "720b45787b66abc721868a3e61d5bcb1d1e28ad4e45c959181ea9a49878e91db",
+    "replay-1.json": "ac29936339fdc03db7e186697899c6484d95b5f4db3c5c377a0f3350ccb58e95",
+    "replay-2.json": "ac29936339fdc03db7e186697899c6484d95b5f4db3c5c377a0f3350ccb58e95",
+    "root-opt-O.log": "b59bb11f4327deaeb5ef5fae40071145f86b6bea5d432c42a0d0deae8810c408",
+    "root-opt-OO.log": "b59bb11f4327deaeb5ef5fae40071145f86b6bea5d432c42a0d0deae8810c408",
+    "root-opt-env1.log": "b59bb11f4327deaeb5ef5fae40071145f86b6bea5d432c42a0d0deae8810c408",
+    "root-opt-env2.log": "b59bb11f4327deaeb5ef5fae40071145f86b6bea5d432c42a0d0deae8810c408",
+    "verify_native_heat_band_transport.py": "5c58ce9dcca19562d82eb82c65ec7580fa8dad669b22bf0ba080bdd0f70fd874"
+  },
+  "analytic_audit": "groth-next/heat-band-audit/root_radial_transport_and_slow_heat_audit.md",
+  "lean_scope": "Six bounded scalar and finite identities; no infinite-dimensional or asymptotic formalization.",
+  "scope": "Radial H\u00b2 H\u00f6lder modulus, intermediate logarithmic pointwise compact-band cap, spacetime moving transport/weak-L\u00b2 time-set estimate; no native heat mixture Sine2 or J2."
+}

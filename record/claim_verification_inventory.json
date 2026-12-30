@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "53a5ecf1b29b21200db4430f73797eb15a617ebf",
+  "source_blob_sha": "4b64e5b836937ecaff88ec0e1195d4d560757d31",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -97266,6 +97266,152 @@
         "evidence": 13,
         "verifiers": 2,
         "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2487",
+      "title": "Actual slow-heated local Sine₂ and every fixed count UI coexist with native unmasked mesoscopic escape",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Actual literal original family and diverging microscopic slow comparison heat: double-log prefix trace L² stability via stopped split-join trace SDE, actual local Sine₂ and all fixed-window count moments plus uniform exponential count moments coexist with unmasked exploding mesoscopic fluctuations at the same slow horizon. Direct uncentered U_N application via FM007/FLOW014, no Möbius commutation. No original/fixed-positive-microtime local Sine₂ or J2 evaluation; mesoscopic escape alone does not disprove microscopic weak law.",
+      "evidence": [
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/finite_replay.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/canonical_render.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/README.md",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/verifier_adaptations.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/audits/slow-heated-root_radial_transport_and_slow_heat_audit.md",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/slow-heated-1-check-log.txt",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/slow-heated-1-finite_short_heat_check-original-finite-short-heat-check.py.txt",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/slow-heated-1-manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_finite_short_heat_check.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeShortHeatTraceFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 9,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2488",
+      "title": "Exact all-clock Poisson pair variance and full one-positive-ratio contraction into shifted mean trace energies",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Every finite odd N including repeats, genuine group heat all t≥0. Exact actual Poisson-pair variance and full nonpolynomial one-positive-determinant-ratio reduce by hook complement involution and normalized inner Blaschke coefficients to two shifted mean-trace energies (mean before square). Exact hyperbolic-clock Parseval, unconditional averaged high-clock tails, time-average endpoint/compact-functional controls. Ergodic intensity determines low endpoint but compact cancellation remains open. No native fixed-s local law, higher p hierarchy or J2 inference.",
+      "evidence": [
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/finite_replay.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/canonical_render.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/README.md",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/verifier_adaptations.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/audits/poisson-one-ratio-audit_poisson_pair_heat_global_complement.md",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/audits/poisson-one-ratio-final_reattestation.md",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/audits/poisson-one-ratio-one_ratio_companion_audit.md",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/poisson-one-ratio-1-OneRatioHeatFinite.log",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/poisson-one-ratio-1-PoissonPairComplementFinite.log",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/poisson-one-ratio-1-manifest.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/poisson-one-ratio-1-replay_one_ratio_heat-original-replay_one_ratio_heat.py.txt",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/poisson-one-ratio-1-replay_one_ratio_heat.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/poisson-one-ratio-1-replay_poisson_pair_heat-original-replay_poisson_pair_heat.py.txt",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/poisson-one-ratio-1-replay_poisson_pair_heat.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_replay_poisson_pair_heat.py",
+        "computations/verification/verify_replay_one_ratio_heat.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PoissonPairComplementFinite.lean",
+        "formalization/Bgs/OneRatioHeatFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 15,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2489",
+      "title": "Positive moving Blaschke diagonal time average, radial-flux transport and fixed bounded time-mixture retrospective criterion",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "General finite circular spectra, single common origin and actual heat. Exact moving Blaschke diagonal plus probability stop-loss, unconditional compact high-pass time-average cap, radial convex-order flux monotonicity and its comparator limitation. Radial H² Hölder modulus, dyadic compact-band cap O(log² N), uniform time-set control weak L² and positive spacetime transport. Bounded positive microscopic time-mixture extremality retrospectively transfers hypothetical mixed weak Sine₂ to original; mixture fourth UI transfers original pair UI. Original weak Sine₂ alone gives averaged heated compact pair equality without second-count UI; hypothetical mixed law demands signed raw unmatched −4/3 averaged. No actual native mixed law or original J2; pointwise logarithmic cap is a scoped intermediate (stronger univalent result separately reviewed).",
+      "evidence": [
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/finite_replay.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/canonical_render.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/README.md",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/verifier_adaptations.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/audits/time-average-band-audit_moving_blaschke_time_average.md",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/audits/time-average-band-root_radial_transport_and_slow_heat_audit.md",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-1-check-log.txt",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-1-finite_moving_diagonal_flux_check-original-finite-moving-diagonal-flux-check.py.txt",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-1-manifest.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-lean-replay.log",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-manifest.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-replay-1.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-replay-2.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-root-opt-O.log",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-root-opt-OO.log",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-root-opt-env1.log",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-root-opt-env2.log",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-verify_native_heat_band_transport-original-verify_native_heat_band_transport.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_finite_moving_diagonal_flux_check.py",
+        "computations/verification/verify_native_heat_band_transport.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMovingBlaschkeFinite.lean",
+        "formalization/Bgs/NativeHeatBandTransportFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 19,
+        "verifiers": 2,
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",

@@ -254,6 +254,11 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_finite_moving_diagonal_flux_check',
+    'verify_finite_short_heat_check',
+    'verify_native_heat_band_transport',
+    'verify_replay_one_ratio_heat',
+    'verify_replay_poisson_pair_heat',
     'verify_finite_heated_two_single_check',
     'verify_native_coherent_mask_deletion',
     'verify_native_fixed_difference_echo',

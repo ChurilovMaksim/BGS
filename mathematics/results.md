@@ -1,5 +1,16 @@
 # Theorem families and their limits
 
+## 2026-12-30: Slow-heated separation, Poisson/full one-ratio and moving transport results
+
+**BGS-TRACE-2487 (proved):** [Actual slow-heated local Sine₂ and every fixed count UI coexist with native unmasked mesoscopic escape](../mathematics/fixed-map/registration_trace_2487.md). Actual literal original family and diverging microscopic slow comparison heat: double-log prefix trace L² stability via stopped split-join trace SDE, actual local Sine₂ and all fixed-window count moments plus uniform exponential count moments coexist with unmasked exploding mesoscopic fluctuations at the same slow horizon. Direct uncentered U_N application via FM007/FLOW014, no Möbius commutation. No original/fixed-positive-microtime local Sine₂ or J2 evaluation; mesoscopic escape alone does not disprove microscopic weak law.
+
+**BGS-TRACE-2488 (proved):** [Exact all-clock Poisson pair variance and full one-positive-ratio contraction into shifted mean trace energies](../mathematics/fixed-map/registration_trace_2488.md). Every finite odd N including repeats, genuine group heat all t≥0. Exact actual Poisson-pair variance and full nonpolynomial one-positive-determinant-ratio reduce by hook complement involution and normalized inner Blaschke coefficients to two shifted mean-trace energies (mean before square). Exact hyperbolic-clock Parseval, unconditional averaged high-clock tails, time-average endpoint/compact-functional controls. Ergodic intensity determines low endpoint but compact cancellation remains open. No native fixed-s local law, higher p hierarchy or J2 inference.
+
+**BGS-TRACE-2489 (proved):** [Positive moving Blaschke diagonal time average, radial-flux transport and fixed bounded time-mixture retrospective criterion](../mathematics/fixed-map/registration_trace_2489.md). General finite circular spectra, single common origin and actual heat. Exact moving Blaschke diagonal plus probability stop-loss, unconditional compact high-pass time-average cap, radial convex-order flux monotonicity and its comparator limitation. Radial H² Hölder modulus, dyadic compact-band cap O(log² N), uniform time-set control weak L² and positive spacetime transport. Bounded positive microscopic time-mixture extremality retrospectively transfers hypothetical mixed weak Sine₂ to original; mixture fourth UI transfers original pair UI. Original weak Sine₂ alone gives averaged heated compact pair equality without second-count UI; hypothetical mixed law demands signed raw unmatched −4/3 averaged. No actual native mixed law or original J2; pointwise logarithmic cap is a scoped intermediate (stronger univalent result separately reviewed).
+
+Independent reviews: [evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230](../evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/README.md).
+
+
 ## 2026-12-30: Fixed-echo, heat and CMV depth scoped results
 
 **BGS-TRACE-2481 (proved):** [Actual fixed-difference critical coherent cross echo, all-long average and logarithmic uniform rate](../mathematics/fixed-map/registration_trace_2481.md). Fixed even positive K, actual coprime odd N>M=N−K, precisely critical Gaussian relative state and its exact marginal-uniformized version. Strong prequantum section limit and absence of peripheral eigen-sections prove shrinking interval mass uniformly in center and all-translated long clock averaged squared echo decay, including quantitative O_K(1/min(T,log N)). Prior fixed-mode prequantum spectral result is credited narrowly. No same-level result, growing K, pointwise Heisenberg estimate, J2 or BGS.
@@ -1781,7 +1792,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2423 registered claims: 2352 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2426 registered claims: 2355 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1948,7 +1959,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2313 claims)
+### TRACE family (2316 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4265,5 +4276,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2484` | **PROVED** | Actual coherent Planck-neighbor degree deletion in selected signed distinct-primitive complement |
 | `BGS-TRACE-2485` | **PROVED** | Exact fixed-microscopic heat lower-calendar signed feedback and conditional sign reversal |
 | `BGS-TRACE-2486` | **PROVED** | Fixed microscopic heat slow spectral diffeomorphism stability and nonnative Bragg memory |
+| `BGS-TRACE-2487` | **PROVED** | Actual slow-heated local Sine₂ and every fixed count UI coexist with native unmasked mesoscopic escape |
+| `BGS-TRACE-2488` | **PROVED** | Exact all-clock Poisson pair variance and full one-positive-ratio contraction into shifted mean trace energies |
+| `BGS-TRACE-2489` | **PROVED** | Positive moving Blaschke diagonal time average, radial-flux transport and fixed bounded time-mixture retrospective criterion |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

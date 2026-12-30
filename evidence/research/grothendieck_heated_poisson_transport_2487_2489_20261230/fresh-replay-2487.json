@@ -1,0 +1,94 @@
+[
+  {
+    "claim": "BGS-TRACE-2487",
+    "path": "computations/verification/verify_finite_short_heat_check.py",
+    "sha256": "297537f28adbb41aaf22a12db11a23406a83db628b60f9c8802b92563f00349d",
+    "mode": "positive-normal-slow-heated-1-finite_short_heat_check",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "exact radial split-join numerical checks 300 PASS max residual 2.700227759e-39\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2487",
+    "path": "computations/verification/verify_finite_short_heat_check.py",
+    "sha256": "297537f28adbb41aaf22a12db11a23406a83db628b60f9c8802b92563f00349d",
+    "mode": "positive-repeat-slow-heated-1-finite_short_heat_check",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "exact radial split-join numerical checks 300 PASS max residual 2.700227759e-39\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2487",
+    "path": "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/slow-heated-1-finite_short_heat_check-original-finite-short-heat-check.py.txt",
+    "sha256": "c42e8b55f6c9fae871522083cf3e650cf185f5ab64397e49ac7d20a385d43224",
+    "mode": "original-normal-slow-heated-1-finite_short_heat_check",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "exact radial split-join numerical checks 300 PASS max residual 2.700227759e-39\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2487",
+    "path": "computations/verification/verify_finite_short_heat_check.py",
+    "sha256": "297537f28adbb41aaf22a12db11a23406a83db628b60f9c8802b92563f00349d",
+    "mode": "optimizer-refusal-slow-heated-1-finite_short_heat_check-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_finite_short_heat_check.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2487",
+    "path": "computations/verification/verify_finite_short_heat_check.py",
+    "sha256": "297537f28adbb41aaf22a12db11a23406a83db628b60f9c8802b92563f00349d",
+    "mode": "optimizer-refusal-slow-heated-1-finite_short_heat_check-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_finite_short_heat_check.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2487",
+    "path": "computations/verification/verify_finite_short_heat_check.py",
+    "sha256": "297537f28adbb41aaf22a12db11a23406a83db628b60f9c8802b92563f00349d",
+    "mode": "optimizer-refusal-slow-heated-1-finite_short_heat_check-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_finite_short_heat_check.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2487",
+    "path": "computations/verification/verify_finite_short_heat_check.py",
+    "sha256": "297537f28adbb41aaf22a12db11a23406a83db628b60f9c8802b92563f00349d",
+    "mode": "optimizer-refusal-slow-heated-1-finite_short_heat_check-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_finite_short_heat_check.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2487",
+    "path": "formalization/Bgs/NativeShortHeatTraceFinite.lean",
+    "sha256": "09ec3abeb551d6ad92366fd59ecfcf7fe429b0b17d63d8ba63f3d8a872f9e48d",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2487",
+    "path": "formalization/Bgs/NativeShortHeatTraceFinite.lean",
+    "sha256": "09ec3abeb551d6ad92366fd59ecfcf7fe429b0b17d63d8ba63f3d8a872f9e48d",
+    "mode": "lean-axiom-probe",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.NativeShortHeatTraceFinite.stopped_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeShortHeatTraceFinite.stopped_difference' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeShortHeatTraceFinite.exit_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": "",
+    "exact_appended_probe": "#print axioms Bgs.NativeShortHeatTraceFinite.stopped_bound\n#print axioms Bgs.NativeShortHeatTraceFinite.stopped_difference\n#print axioms Bgs.NativeShortHeatTraceFinite.exit_threshold\n",
+    "probe_sha256": "ccca148aa041ede9de063eaec9d2bde49970d71d3c81a3c444b3cdc6ca132df8"
+  }
+]

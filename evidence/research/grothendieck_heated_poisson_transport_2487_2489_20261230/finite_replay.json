@@ -1,0 +1,453 @@
+{
+  "scope": "Fresh maintained and original numerical replay, repeated bytes and exact optimizer refusal, actual bounded Lean checks. No analytic proof inferred.",
+  "runs": [
+    {
+      "claim": "BGS-TRACE-2487",
+      "path": "computations/verification/verify_finite_short_heat_check.py",
+      "sha256": "297537f28adbb41aaf22a12db11a23406a83db628b60f9c8802b92563f00349d",
+      "mode": "positive-normal-slow-heated-1-finite_short_heat_check",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "exact radial split-join numerical checks 300 PASS max residual 2.700227759e-39\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2487",
+      "path": "computations/verification/verify_finite_short_heat_check.py",
+      "sha256": "297537f28adbb41aaf22a12db11a23406a83db628b60f9c8802b92563f00349d",
+      "mode": "positive-repeat-slow-heated-1-finite_short_heat_check",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "exact radial split-join numerical checks 300 PASS max residual 2.700227759e-39\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2487",
+      "path": "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/slow-heated-1-finite_short_heat_check-original-finite-short-heat-check.py.txt",
+      "sha256": "c42e8b55f6c9fae871522083cf3e650cf185f5ab64397e49ac7d20a385d43224",
+      "mode": "original-normal-slow-heated-1-finite_short_heat_check",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "exact radial split-join numerical checks 300 PASS max residual 2.700227759e-39\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2487",
+      "path": "computations/verification/verify_finite_short_heat_check.py",
+      "sha256": "297537f28adbb41aaf22a12db11a23406a83db628b60f9c8802b92563f00349d",
+      "mode": "optimizer-refusal-slow-heated-1-finite_short_heat_check-O",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_finite_short_heat_check.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2487",
+      "path": "computations/verification/verify_finite_short_heat_check.py",
+      "sha256": "297537f28adbb41aaf22a12db11a23406a83db628b60f9c8802b92563f00349d",
+      "mode": "optimizer-refusal-slow-heated-1-finite_short_heat_check-OO",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_finite_short_heat_check.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2487",
+      "path": "computations/verification/verify_finite_short_heat_check.py",
+      "sha256": "297537f28adbb41aaf22a12db11a23406a83db628b60f9c8802b92563f00349d",
+      "mode": "optimizer-refusal-slow-heated-1-finite_short_heat_check-env1",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_finite_short_heat_check.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2487",
+      "path": "computations/verification/verify_finite_short_heat_check.py",
+      "sha256": "297537f28adbb41aaf22a12db11a23406a83db628b60f9c8802b92563f00349d",
+      "mode": "optimizer-refusal-slow-heated-1-finite_short_heat_check-env2",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_finite_short_heat_check.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2487",
+      "path": "formalization/Bgs/NativeShortHeatTraceFinite.lean",
+      "sha256": "09ec3abeb551d6ad92366fd59ecfcf7fe429b0b17d63d8ba63f3d8a872f9e48d",
+      "mode": "lean",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2487",
+      "path": "formalization/Bgs/NativeShortHeatTraceFinite.lean",
+      "sha256": "09ec3abeb551d6ad92366fd59ecfcf7fe429b0b17d63d8ba63f3d8a872f9e48d",
+      "mode": "lean-axiom-probe",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "'Bgs.NativeShortHeatTraceFinite.stopped_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeShortHeatTraceFinite.stopped_difference' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeShortHeatTraceFinite.exit_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "exact_appended_probe": "#print axioms Bgs.NativeShortHeatTraceFinite.stopped_bound\n#print axioms Bgs.NativeShortHeatTraceFinite.stopped_difference\n#print axioms Bgs.NativeShortHeatTraceFinite.exit_threshold\n",
+      "probe_sha256": "ccca148aa041ede9de063eaec9d2bde49970d71d3c81a3c444b3cdc6ca132df8"
+    },
+    {
+      "claim": "BGS-TRACE-2488",
+      "path": "computations/verification/verify_replay_poisson_pair_heat.py",
+      "sha256": "46558392caed9656d234036293d757e8b0fa3d579cd0b87bb4cd659617d4093c",
+      "mode": "positive-normal-poisson-one-ratio-1-replay_poisson_pair_heat",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"checks\": [\n    {\n      \"N\": 1,\n      \"trial\": 0,\n      \"determinant_error\": 2.2205004802845533e-16,\n      \"hook_error\": 8.673617379884035e-19,\n      \"onshell_error\": 1.6653345369377348e-16,\n      \"zero_time_error\": 1.1102230246251565e-15\n    },\n    {\n      \"N\": 1,\n      \"trial\": 1,\n      \"determinant_error\": 8.32346375290415e-18,\n      \"hook_error\": 8.673617379884035e-19,\n      \"onshell_error\": 4.163336342344337e-17,\n      \"zero_time_error\": 2.220446049250313e-16\n    },\n    {\n      \"N\": 1,\n      \"trial\": 2,\n      \"determinant_error\": 7.30212470812879e-18,\n      \"hook_error\": 6.776263578034403e-21,\n      \"onshell_error\": 2.7755575615628914e-17,\n      \"zero_time_error\": 2.220446049250313e-16\n    },\n    {\n      \"N\": 3,\n      \"trial\": 0,\n      \"determinant_error\": 5.551196778315813e-15,\n      \"hook_error\": 3.3422138886441676e-16,\n      \"onshell_error\": 2.220446049250313e-15,\n      \"zero_time_error\": 4.884981308350689e-15\n    },\n    {\n      \"N\": 3,\n      \"trial\": 1,\n      \"determinant_error\": 2.225658099126766e-16,\n      \"hook_error\": 4.577566798522237e-16,\n      \"onshell_error\": 0.0,\n      \"zero_time_error\": 2.220446049250313e-16\n    },\n    {\n      \"N\": 3,\n      \"trial\": 2,\n      \"determinant_error\": 2.238295870493323e-16,\n      \"hook_error\": 5.661048867003676e-16,\n      \"onshell_error\": 3.3306690738754696e-16,\n      \"zero_time_error\": 6.661338147750939e-16\n    },\n    {\n      \"N\": 5,\n      \"trial\": 0,\n      \"determinant_error\": 9.103848087580321e-15,\n      \"hook_error\": 1.1673851243905792e-15,\n      \"onshell_error\": 3.552713678800501e-15,\n      \"zero_time_error\": 9.992007221626409e-15\n    },\n    {\n      \"N\": 5,\n      \"trial\": 1,\n      \"determinant_error\": 3.108705418048518e-15,\n      \"hook_error\": 1.2815744444133687e-15,\n      \"onshell_error\": 1.7763568394002505e-15,\n      \"zero_time_error\": 2.6645352591003757e-15\n    },\n    {\n      \"N\": 5,\n      \"trial\": 2,\n      \"determinant_error\": 2.327485979647954e-16,\n      \"hook_error\": 1.2994827337208943e-15,\n      \"onshell_error\": 2.220446049250313e-15,\n      \"zero_time_error\": 6.661338147750939e-16\n    },\n    {\n      \"N\": 7,\n      \"trial\": 0,\n      \"determinant_error\": 8.21584699518914e-15,\n      \"hook_error\": 1.1891345072482092e-14,\n      \"onshell_error\": 0.0,\n      \"zero_time_error\": 1.687538997430238e-14\n    },\n    {\n      \"N\": 7,\n      \"trial\": 1,\n      \"determinant_error\": 3.996803226500778e-15,\n      \"hook_error\": 3.0847422370805075e-15,\n      \"onshell_error\": 5.329070518200751e-15,\n      \"zero_time_error\": 4.440892098500626e-15\n    },\n    {\n      \"N\": 7,\n      \"trial\": 2,\n      \"determinant_error\": 1.1115662653582242e-15,\n      \"hook_error\": 5.661048867003676e-15,\n      \"onshell_error\": 4.440892098500626e-15,\n      \"zero_time_error\": 1.1102230246251565e-15\n    }\n  ],\n  \"involution_count\": 609185,\n  \"haar_global_cases\": 10\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2488",
+      "path": "computations/verification/verify_replay_poisson_pair_heat.py",
+      "sha256": "46558392caed9656d234036293d757e8b0fa3d579cd0b87bb4cd659617d4093c",
+      "mode": "positive-repeat-poisson-one-ratio-1-replay_poisson_pair_heat",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"checks\": [\n    {\n      \"N\": 1,\n      \"trial\": 0,\n      \"determinant_error\": 2.2205004802845533e-16,\n      \"hook_error\": 8.673617379884035e-19,\n      \"onshell_error\": 1.6653345369377348e-16,\n      \"zero_time_error\": 1.1102230246251565e-15\n    },\n    {\n      \"N\": 1,\n      \"trial\": 1,\n      \"determinant_error\": 8.32346375290415e-18,\n      \"hook_error\": 8.673617379884035e-19,\n      \"onshell_error\": 4.163336342344337e-17,\n      \"zero_time_error\": 2.220446049250313e-16\n    },\n    {\n      \"N\": 1,\n      \"trial\": 2,\n      \"determinant_error\": 7.30212470812879e-18,\n      \"hook_error\": 6.776263578034403e-21,\n      \"onshell_error\": 2.7755575615628914e-17,\n      \"zero_time_error\": 2.220446049250313e-16\n    },\n    {\n      \"N\": 3,\n      \"trial\": 0,\n      \"determinant_error\": 5.551196778315813e-15,\n      \"hook_error\": 3.3422138886441676e-16,\n      \"onshell_error\": 2.220446049250313e-15,\n      \"zero_time_error\": 4.884981308350689e-15\n    },\n    {\n      \"N\": 3,\n      \"trial\": 1,\n      \"determinant_error\": 2.225658099126766e-16,\n      \"hook_error\": 4.577566798522237e-16,\n      \"onshell_error\": 0.0,\n      \"zero_time_error\": 2.220446049250313e-16\n    },\n    {\n      \"N\": 3,\n      \"trial\": 2,\n      \"determinant_error\": 2.238295870493323e-16,\n      \"hook_error\": 5.661048867003676e-16,\n      \"onshell_error\": 3.3306690738754696e-16,\n      \"zero_time_error\": 6.661338147750939e-16\n    },\n    {\n      \"N\": 5,\n      \"trial\": 0,\n      \"determinant_error\": 9.103848087580321e-15,\n      \"hook_error\": 1.1673851243905792e-15,\n      \"onshell_error\": 3.552713678800501e-15,\n      \"zero_time_error\": 9.992007221626409e-15\n    },\n    {\n      \"N\": 5,\n      \"trial\": 1,\n      \"determinant_error\": 3.108705418048518e-15,\n      \"hook_error\": 1.2815744444133687e-15,\n      \"onshell_error\": 1.7763568394002505e-15,\n      \"zero_time_error\": 2.6645352591003757e-15\n    },\n    {\n      \"N\": 5,\n      \"trial\": 2,\n      \"determinant_error\": 2.327485979647954e-16,\n      \"hook_error\": 1.2994827337208943e-15,\n      \"onshell_error\": 2.220446049250313e-15,\n      \"zero_time_error\": 6.661338147750939e-16\n    },\n    {\n      \"N\": 7,\n      \"trial\": 0,\n      \"determinant_error\": 8.21584699518914e-15,\n      \"hook_error\": 1.1891345072482092e-14,\n      \"onshell_error\": 0.0,\n      \"zero_time_error\": 1.687538997430238e-14\n    },\n    {\n      \"N\": 7,\n      \"trial\": 1,\n      \"determinant_error\": 3.996803226500778e-15,\n      \"hook_error\": 3.0847422370805075e-15,\n      \"onshell_error\": 5.329070518200751e-15,\n      \"zero_time_error\": 4.440892098500626e-15\n    },\n    {\n      \"N\": 7,\n      \"trial\": 2,\n      \"determinant_error\": 1.1115662653582242e-15,\n      \"hook_error\": 5.661048867003676e-15,\n      \"onshell_error\": 4.440892098500626e-15,\n      \"zero_time_error\": 1.1102230246251565e-15\n    }\n  ],\n  \"involution_count\": 609185,\n  \"haar_global_cases\": 10\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2488",
+      "path": "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/poisson-one-ratio-1-replay_poisson_pair_heat-original-replay_poisson_pair_heat.py.txt",
+      "sha256": "9e8cd25591bcd1632a629c72499a86ecee6133a0db4c0fe27ae3d4605c6ea49e",
+      "mode": "original-normal-poisson-one-ratio-1-replay_poisson_pair_heat",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"checks\": [\n    {\n      \"N\": 1,\n      \"trial\": 0,\n      \"determinant_error\": 2.2205004802845533e-16,\n      \"hook_error\": 8.673617379884035e-19,\n      \"onshell_error\": 1.6653345369377348e-16,\n      \"zero_time_error\": 1.1102230246251565e-15\n    },\n    {\n      \"N\": 1,\n      \"trial\": 1,\n      \"determinant_error\": 8.32346375290415e-18,\n      \"hook_error\": 8.673617379884035e-19,\n      \"onshell_error\": 4.163336342344337e-17,\n      \"zero_time_error\": 2.220446049250313e-16\n    },\n    {\n      \"N\": 1,\n      \"trial\": 2,\n      \"determinant_error\": 7.30212470812879e-18,\n      \"hook_error\": 6.776263578034403e-21,\n      \"onshell_error\": 2.7755575615628914e-17,\n      \"zero_time_error\": 2.220446049250313e-16\n    },\n    {\n      \"N\": 3,\n      \"trial\": 0,\n      \"determinant_error\": 5.551196778315813e-15,\n      \"hook_error\": 3.3422138886441676e-16,\n      \"onshell_error\": 2.220446049250313e-15,\n      \"zero_time_error\": 4.884981308350689e-15\n    },\n    {\n      \"N\": 3,\n      \"trial\": 1,\n      \"determinant_error\": 2.225658099126766e-16,\n      \"hook_error\": 4.577566798522237e-16,\n      \"onshell_error\": 0.0,\n      \"zero_time_error\": 2.220446049250313e-16\n    },\n    {\n      \"N\": 3,\n      \"trial\": 2,\n      \"determinant_error\": 2.238295870493323e-16,\n      \"hook_error\": 5.661048867003676e-16,\n      \"onshell_error\": 3.3306690738754696e-16,\n      \"zero_time_error\": 6.661338147750939e-16\n    },\n    {\n      \"N\": 5,\n      \"trial\": 0,\n      \"determinant_error\": 9.103848087580321e-15,\n      \"hook_error\": 1.1673851243905792e-15,\n      \"onshell_error\": 3.552713678800501e-15,\n      \"zero_time_error\": 9.992007221626409e-15\n    },\n    {\n      \"N\": 5,\n      \"trial\": 1,\n      \"determinant_error\": 3.108705418048518e-15,\n      \"hook_error\": 1.2815744444133687e-15,\n      \"onshell_error\": 1.7763568394002505e-15,\n      \"zero_time_error\": 2.6645352591003757e-15\n    },\n    {\n      \"N\": 5,\n      \"trial\": 2,\n      \"determinant_error\": 2.327485979647954e-16,\n      \"hook_error\": 1.2994827337208943e-15,\n      \"onshell_error\": 2.220446049250313e-15,\n      \"zero_time_error\": 6.661338147750939e-16\n    },\n    {\n      \"N\": 7,\n      \"trial\": 0,\n      \"determinant_error\": 8.21584699518914e-15,\n      \"hook_error\": 1.1891345072482092e-14,\n      \"onshell_error\": 0.0,\n      \"zero_time_error\": 1.687538997430238e-14\n    },\n    {\n      \"N\": 7,\n      \"trial\": 1,\n      \"determinant_error\": 3.996803226500778e-15,\n      \"hook_error\": 3.0847422370805075e-15,\n      \"onshell_error\": 5.329070518200751e-15,\n      \"zero_time_error\": 4.440892098500626e-15\n    },\n    {\n      \"N\": 7,\n      \"trial\": 2,\n      \"determinant_error\": 1.1115662653582242e-15,\n      \"hook_error\": 5.661048867003676e-15,\n      \"onshell_error\": 4.440892098500626e-15,\n      \"zero_time_error\": 1.1102230246251565e-15\n    }\n  ],\n  \"involution_count\": 609185,\n  \"haar_global_cases\": 10\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2488",
+      "path": "computations/verification/verify_replay_poisson_pair_heat.py",
+      "sha256": "46558392caed9656d234036293d757e8b0fa3d579cd0b87bb4cd659617d4093c",
+      "mode": "optimizer-refusal-poisson-one-ratio-1-replay_poisson_pair_heat-O",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_poisson_pair_heat.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2488",
+      "path": "computations/verification/verify_replay_poisson_pair_heat.py",
+      "sha256": "46558392caed9656d234036293d757e8b0fa3d579cd0b87bb4cd659617d4093c",
+      "mode": "optimizer-refusal-poisson-one-ratio-1-replay_poisson_pair_heat-OO",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_poisson_pair_heat.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2488",
+      "path": "computations/verification/verify_replay_poisson_pair_heat.py",
+      "sha256": "46558392caed9656d234036293d757e8b0fa3d579cd0b87bb4cd659617d4093c",
+      "mode": "optimizer-refusal-poisson-one-ratio-1-replay_poisson_pair_heat-env1",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_poisson_pair_heat.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2488",
+      "path": "computations/verification/verify_replay_poisson_pair_heat.py",
+      "sha256": "46558392caed9656d234036293d757e8b0fa3d579cd0b87bb4cd659617d4093c",
+      "mode": "optimizer-refusal-poisson-one-ratio-1-replay_poisson_pair_heat-env2",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_poisson_pair_heat.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2488",
+      "path": "computations/verification/verify_replay_one_ratio_heat.py",
+      "sha256": "c19c0f3e10ad8f78109efa1ae24a9dc1acd652d3f4943b691257234b8627bd7c",
+      "mode": "positive-normal-poisson-one-ratio-1-replay_one_ratio_heat",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"checks\": [\n    {\n      \"N\": 1,\n      \"trial\": 0,\n      \"heated_ratio_error\": 6.761625275631442e-20,\n      \"zero_ratio_error\": 1.1102230246251565e-16,\n      \"radial_identity_error\": 0.0,\n      \"radial_modulus\": 0.0009314245525183888,\n      \"gram_error\": 0.0,\n      \"gram_count\": 0\n    },\n    {\n      \"N\": 1,\n      \"trial\": 1,\n      \"heated_ratio_error\": 4.569889138411581e-20,\n      \"zero_ratio_error\": 1.1102230246251565e-16,\n      \"radial_identity_error\": 5.551115123125783e-17,\n      \"radial_modulus\": 0.0006296944268612118,\n      \"gram_error\": 0.0,\n      \"gram_count\": 0\n    },\n    {\n      \"N\": 1,\n      \"trial\": 2,\n      \"heated_ratio_error\": 5.551115421958828e-17,\n      \"zero_ratio_error\": 0.0,\n      \"radial_identity_error\": 5.551115123125783e-17,\n      \"radial_modulus\": 0.00045117811268155625,\n      \"gram_error\": 0.0,\n      \"gram_count\": 0\n    },\n    {\n      \"N\": 3,\n      \"trial\": 0,\n      \"heated_ratio_error\": 2.2307709992170945e-16,\n      \"zero_ratio_error\": 1.1102230246251565e-16,\n      \"radial_identity_error\": 1.1102230246251565e-16,\n      \"radial_modulus\": 0.0009355098849863751,\n      \"gram_error\": 1.3732700395566711e-15,\n      \"gram_count\": 17\n    },\n    {\n      \"N\": 3,\n      \"trial\": 1,\n      \"heated_ratio_error\": 2.296780283959604e-16,\n      \"zero_ratio_error\": 0.0,\n      \"radial_identity_error\": 0.0,\n      \"radial_modulus\": 0.0006364004256333694,\n      \"gram_error\": 1.217454592664719e-15,\n      \"gram_count\": 17\n    },\n    {\n      \"N\": 3,\n      \"trial\": 2,\n      \"heated_ratio_error\": 1.750739831031263e-16,\n      \"zero_ratio_error\": 0.0,\n      \"radial_identity_error\": 0.0,\n      \"radial_modulus\": 0.00047236733373874667,\n      \"gram_error\": 1.7790111516265277e-15,\n      \"gram_count\": 17\n    },\n    {\n      \"N\": 5,\n      \"trial\": 0,\n      \"heated_ratio_error\": 3.623396453480273e-16,\n      \"zero_ratio_error\": 2.220446049250313e-16,\n      \"radial_identity_error\": 1.1102230246251565e-16,\n      \"radial_modulus\": 0.0009636892938885242,\n      \"gram_error\": 5.902613240416727e-15,\n      \"gram_count\": 46\n    },\n    {\n      \"N\": 5,\n      \"trial\": 1,\n      \"heated_ratio_error\": 3.3882150947025015e-16,\n      \"zero_ratio_error\": 0.0,\n      \"radial_identity_error\": 0.0,\n      \"radial_modulus\": 0.000654384196647693,\n      \"gram_error\": 3.783956417765261e-15,\n      \"gram_count\": 46\n    },\n    {\n      \"N\": 5,\n      \"trial\": 2,\n      \"heated_ratio_error\": 1.1241863825248895e-16,\n      \"zero_ratio_error\": 1.1102230246251565e-16,\n      \"radial_identity_error\": 0.0,\n      \"radial_modulus\": 0.000454788794451704,\n      \"gram_error\": 5.237058922839735e-15,\n      \"gram_count\": 46\n    },\n    {\n      \"N\": 7,\n      \"trial\": 0,\n      \"heated_ratio_error\": 2.3276443524135776e-16,\n      \"zero_ratio_error\": 1.1102230246251565e-16,\n      \"radial_identity_error\": 0.0,\n      \"radial_modulus\": 0.0009472078373076345,\n      \"gram_error\": 6.129680197376755e-15,\n      \"gram_count\": 87\n    },\n    {\n      \"N\": 7,\n      \"trial\": 1,\n      \"heated_ratio_error\": 5.551286743441429e-16,\n      \"zero_ratio_error\": 0.0,\n      \"radial_identity_error\": 5.551115123125783e-17,\n      \"radial_modulus\": 0.0006589792777051324,\n      \"gram_error\": 9.200795394504206e-15,\n      \"gram_count\": 87\n    },\n    {\n      \"N\": 7,\n      \"trial\": 2,\n      \"heated_ratio_error\": 3.9808292036946485e-16,\n      \"zero_ratio_error\": 1.1102230246251565e-16,\n      \"radial_identity_error\": 5.551115123125783e-17,\n      \"radial_modulus\": 0.0004681174445802706,\n      \"gram_error\": 9.327238885336382e-15,\n      \"gram_count\": 87\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2488",
+      "path": "computations/verification/verify_replay_one_ratio_heat.py",
+      "sha256": "c19c0f3e10ad8f78109efa1ae24a9dc1acd652d3f4943b691257234b8627bd7c",
+      "mode": "positive-repeat-poisson-one-ratio-1-replay_one_ratio_heat",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"checks\": [\n    {\n      \"N\": 1,\n      \"trial\": 0,\n      \"heated_ratio_error\": 6.761625275631442e-20,\n      \"zero_ratio_error\": 1.1102230246251565e-16,\n      \"radial_identity_error\": 0.0,\n      \"radial_modulus\": 0.0009314245525183888,\n      \"gram_error\": 0.0,\n      \"gram_count\": 0\n    },\n    {\n      \"N\": 1,\n      \"trial\": 1,\n      \"heated_ratio_error\": 4.569889138411581e-20,\n      \"zero_ratio_error\": 1.1102230246251565e-16,\n      \"radial_identity_error\": 5.551115123125783e-17,\n      \"radial_modulus\": 0.0006296944268612118,\n      \"gram_error\": 0.0,\n      \"gram_count\": 0\n    },\n    {\n      \"N\": 1,\n      \"trial\": 2,\n      \"heated_ratio_error\": 5.551115421958828e-17,\n      \"zero_ratio_error\": 0.0,\n      \"radial_identity_error\": 5.551115123125783e-17,\n      \"radial_modulus\": 0.00045117811268155625,\n      \"gram_error\": 0.0,\n      \"gram_count\": 0\n    },\n    {\n      \"N\": 3,\n      \"trial\": 0,\n      \"heated_ratio_error\": 2.2307709992170945e-16,\n      \"zero_ratio_error\": 1.1102230246251565e-16,\n      \"radial_identity_error\": 1.1102230246251565e-16,\n      \"radial_modulus\": 0.0009355098849863751,\n      \"gram_error\": 1.3732700395566711e-15,\n      \"gram_count\": 17\n    },\n    {\n      \"N\": 3,\n      \"trial\": 1,\n      \"heated_ratio_error\": 2.296780283959604e-16,\n      \"zero_ratio_error\": 0.0,\n      \"radial_identity_error\": 0.0,\n      \"radial_modulus\": 0.0006364004256333694,\n      \"gram_error\": 1.217454592664719e-15,\n      \"gram_count\": 17\n    },\n    {\n      \"N\": 3,\n      \"trial\": 2,\n      \"heated_ratio_error\": 1.750739831031263e-16,\n      \"zero_ratio_error\": 0.0,\n      \"radial_identity_error\": 0.0,\n      \"radial_modulus\": 0.00047236733373874667,\n      \"gram_error\": 1.7790111516265277e-15,\n      \"gram_count\": 17\n    },\n    {\n      \"N\": 5,\n      \"trial\": 0,\n      \"heated_ratio_error\": 3.623396453480273e-16,\n      \"zero_ratio_error\": 2.220446049250313e-16,\n      \"radial_identity_error\": 1.1102230246251565e-16,\n      \"radial_modulus\": 0.0009636892938885242,\n      \"gram_error\": 5.902613240416727e-15,\n      \"gram_count\": 46\n    },\n    {\n      \"N\": 5,\n      \"trial\": 1,\n      \"heated_ratio_error\": 3.3882150947025015e-16,\n      \"zero_ratio_error\": 0.0,\n      \"radial_identity_error\": 0.0,\n      \"radial_modulus\": 0.000654384196647693,\n      \"gram_error\": 3.783956417765261e-15,\n      \"gram_count\": 46\n    },\n    {\n      \"N\": 5,\n      \"trial\": 2,\n      \"heated_ratio_error\": 1.1241863825248895e-16,\n      \"zero_ratio_error\": 1.1102230246251565e-16,\n      \"radial_identity_error\": 0.0,\n      \"radial_modulus\": 0.000454788794451704,\n      \"gram_error\": 5.237058922839735e-15,\n      \"gram_count\": 46\n    },\n    {\n      \"N\": 7,\n      \"trial\": 0,\n      \"heated_ratio_error\": 2.3276443524135776e-16,\n      \"zero_ratio_error\": 1.1102230246251565e-16,\n      \"radial_identity_error\": 0.0,\n      \"radial_modulus\": 0.0009472078373076345,\n      \"gram_error\": 6.129680197376755e-15,\n      \"gram_count\": 87\n    },\n    {\n      \"N\": 7,\n      \"trial\": 1,\n      \"heated_ratio_error\": 5.551286743441429e-16,\n      \"zero_ratio_error\": 0.0,\n      \"radial_identity_error\": 5.551115123125783e-17,\n      \"radial_modulus\": 0.0006589792777051324,\n      \"gram_error\": 9.200795394504206e-15,\n      \"gram_count\": 87\n    },\n    {\n      \"N\": 7,\n      \"trial\": 2,\n      \"heated_ratio_error\": 3.9808292036946485e-16,\n      \"zero_ratio_error\": 1.1102230246251565e-16,\n      \"radial_identity_error\": 5.551115123125783e-17,\n      \"radial_modulus\": 0.0004681174445802706,\n      \"gram_error\": 9.327238885336382e-15,\n      \"gram_count\": 87\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2488",
+      "path": "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/poisson-one-ratio-1-replay_one_ratio_heat-original-replay_one_ratio_heat.py.txt",
+      "sha256": "4f4ec44f3ebea3a9101183467da08f23cda12789437739dfa66e1c9de6ffbf18",
+      "mode": "original-normal-poisson-one-ratio-1-replay_one_ratio_heat",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"checks\": [\n    {\n      \"N\": 1,\n      \"trial\": 0,\n      \"heated_ratio_error\": 6.761625275631442e-20,\n      \"zero_ratio_error\": 1.1102230246251565e-16,\n      \"radial_identity_error\": 0.0,\n      \"radial_modulus\": 0.0009314245525183888,\n      \"gram_error\": 0.0,\n      \"gram_count\": 0\n    },\n    {\n      \"N\": 1,\n      \"trial\": 1,\n      \"heated_ratio_error\": 4.569889138411581e-20,\n      \"zero_ratio_error\": 1.1102230246251565e-16,\n      \"radial_identity_error\": 5.551115123125783e-17,\n      \"radial_modulus\": 0.0006296944268612118,\n      \"gram_error\": 0.0,\n      \"gram_count\": 0\n    },\n    {\n      \"N\": 1,\n      \"trial\": 2,\n      \"heated_ratio_error\": 5.551115421958828e-17,\n      \"zero_ratio_error\": 0.0,\n      \"radial_identity_error\": 5.551115123125783e-17,\n      \"radial_modulus\": 0.00045117811268155625,\n      \"gram_error\": 0.0,\n      \"gram_count\": 0\n    },\n    {\n      \"N\": 3,\n      \"trial\": 0,\n      \"heated_ratio_error\": 2.2307709992170945e-16,\n      \"zero_ratio_error\": 1.1102230246251565e-16,\n      \"radial_identity_error\": 1.1102230246251565e-16,\n      \"radial_modulus\": 0.0009355098849863751,\n      \"gram_error\": 1.3732700395566711e-15,\n      \"gram_count\": 17\n    },\n    {\n      \"N\": 3,\n      \"trial\": 1,\n      \"heated_ratio_error\": 2.296780283959604e-16,\n      \"zero_ratio_error\": 0.0,\n      \"radial_identity_error\": 0.0,\n      \"radial_modulus\": 0.0006364004256333694,\n      \"gram_error\": 1.217454592664719e-15,\n      \"gram_count\": 17\n    },\n    {\n      \"N\": 3,\n      \"trial\": 2,\n      \"heated_ratio_error\": 1.750739831031263e-16,\n      \"zero_ratio_error\": 0.0,\n      \"radial_identity_error\": 0.0,\n      \"radial_modulus\": 0.00047236733373874667,\n      \"gram_error\": 1.7790111516265277e-15,\n      \"gram_count\": 17\n    },\n    {\n      \"N\": 5,\n      \"trial\": 0,\n      \"heated_ratio_error\": 3.623396453480273e-16,\n      \"zero_ratio_error\": 2.220446049250313e-16,\n      \"radial_identity_error\": 1.1102230246251565e-16,\n      \"radial_modulus\": 0.0009636892938885242,\n      \"gram_error\": 5.902613240416727e-15,\n      \"gram_count\": 46\n    },\n    {\n      \"N\": 5,\n      \"trial\": 1,\n      \"heated_ratio_error\": 3.3882150947025015e-16,\n      \"zero_ratio_error\": 0.0,\n      \"radial_identity_error\": 0.0,\n      \"radial_modulus\": 0.000654384196647693,\n      \"gram_error\": 3.783956417765261e-15,\n      \"gram_count\": 46\n    },\n    {\n      \"N\": 5,\n      \"trial\": 2,\n      \"heated_ratio_error\": 1.1241863825248895e-16,\n      \"zero_ratio_error\": 1.1102230246251565e-16,\n      \"radial_identity_error\": 0.0,\n      \"radial_modulus\": 0.000454788794451704,\n      \"gram_error\": 5.237058922839735e-15,\n      \"gram_count\": 46\n    },\n    {\n      \"N\": 7,\n      \"trial\": 0,\n      \"heated_ratio_error\": 2.3276443524135776e-16,\n      \"zero_ratio_error\": 1.1102230246251565e-16,\n      \"radial_identity_error\": 0.0,\n      \"radial_modulus\": 0.0009472078373076345,\n      \"gram_error\": 6.129680197376755e-15,\n      \"gram_count\": 87\n    },\n    {\n      \"N\": 7,\n      \"trial\": 1,\n      \"heated_ratio_error\": 5.551286743441429e-16,\n      \"zero_ratio_error\": 0.0,\n      \"radial_identity_error\": 5.551115123125783e-17,\n      \"radial_modulus\": 0.0006589792777051324,\n      \"gram_error\": 9.200795394504206e-15,\n      \"gram_count\": 87\n    },\n    {\n      \"N\": 7,\n      \"trial\": 2,\n      \"heated_ratio_error\": 3.9808292036946485e-16,\n      \"zero_ratio_error\": 1.1102230246251565e-16,\n      \"radial_identity_error\": 5.551115123125783e-17,\n      \"radial_modulus\": 0.0004681174445802706,\n      \"gram_error\": 9.327238885336382e-15,\n      \"gram_count\": 87\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2488",
+      "path": "computations/verification/verify_replay_one_ratio_heat.py",
+      "sha256": "c19c0f3e10ad8f78109efa1ae24a9dc1acd652d3f4943b691257234b8627bd7c",
+      "mode": "optimizer-refusal-poisson-one-ratio-1-replay_one_ratio_heat-O",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_one_ratio_heat.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2488",
+      "path": "computations/verification/verify_replay_one_ratio_heat.py",
+      "sha256": "c19c0f3e10ad8f78109efa1ae24a9dc1acd652d3f4943b691257234b8627bd7c",
+      "mode": "optimizer-refusal-poisson-one-ratio-1-replay_one_ratio_heat-OO",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_one_ratio_heat.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2488",
+      "path": "computations/verification/verify_replay_one_ratio_heat.py",
+      "sha256": "c19c0f3e10ad8f78109efa1ae24a9dc1acd652d3f4943b691257234b8627bd7c",
+      "mode": "optimizer-refusal-poisson-one-ratio-1-replay_one_ratio_heat-env1",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_one_ratio_heat.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2488",
+      "path": "computations/verification/verify_replay_one_ratio_heat.py",
+      "sha256": "c19c0f3e10ad8f78109efa1ae24a9dc1acd652d3f4943b691257234b8627bd7c",
+      "mode": "optimizer-refusal-poisson-one-ratio-1-replay_one_ratio_heat-env2",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_one_ratio_heat.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2488",
+      "path": "formalization/Bgs/PoissonPairComplementFinite.lean",
+      "sha256": "af0558d3c1eadb6f5dca8abfdf4cfbcd1a87e6405d857b9b03a4bc59efdd16eb",
+      "mode": "lean",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2488",
+      "path": "formalization/Bgs/PoissonPairComplementFinite.lean",
+      "sha256": "af0558d3c1eadb6f5dca8abfdf4cfbcd1a87e6405d857b9b03a4bc59efdd16eb",
+      "mode": "lean-axiom-probe",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "'complement_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'complement_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'charge_lower_small' depends on axioms: [propext, Quot.sound]\n'charge_lower_large' depends on axioms: [propext, Quot.sound]\n'quotient_range' depends on axioms: [propext, Classical.choice, Quot.sound]\n'shell_lower' depends on axioms: [propext, Quot.sound]\n'seam_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'haar_diagonal_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "exact_appended_probe": "#print axioms complement_admissible\n#print axioms complement_involutive\n#print axioms charge_lower_small\n#print axioms charge_lower_large\n#print axioms quotient_range\n#print axioms shell_lower\n#print axioms seam_fixed\n#print axioms haar_diagonal_preserved\n",
+      "probe_sha256": "f86df6c777855350c44fa1393a7314f472ecb28cc8047bbee528030e485c7f67"
+    },
+    {
+      "claim": "BGS-TRACE-2488",
+      "path": "formalization/Bgs/OneRatioHeatFinite.lean",
+      "sha256": "84cdd6633d04549ac00c9b4e841016af787ec790c8acc7908560c0a20bcb04f8",
+      "mode": "lean",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2488",
+      "path": "formalization/Bgs/OneRatioHeatFinite.lean",
+      "sha256": "84cdd6633d04549ac00c9b4e841016af787ec790c8acc7908560c0a20bcb04f8",
+      "mode": "lean-axiom-probe",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "'inward_shift_duplicate' depends on axioms: [propext, Quot.sound]\n'two_clock_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]\n'two_clock_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]\n'two_shift_rate' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "exact_appended_probe": "#print axioms inward_shift_duplicate\n#print axioms two_clock_recovery\n#print axioms two_clock_inverse\n#print axioms two_shift_rate\n",
+      "probe_sha256": "0efa12f46f947cfdb6126aeeae9c373583e6f5a67e20d47b1a8ce4590b9c391a"
+    },
+    {
+      "claim": "BGS-TRACE-2489",
+      "path": "computations/verification/verify_finite_moving_diagonal_flux_check.py",
+      "sha256": "6bc07c46af3ff981a6f149d7797f3ac5a2ca9396d197a7fae46c61491a5ea6e2",
+      "mode": "positive-normal-time-average-band-1-finite_moving_diagonal_flux_check",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "moving Blaschke heat identity all-clock cases 720 PASS max residual 9.606826434e-60\nradial finite projection flux checks 60 PASS max finite-difference residual 1.6261836321973533e-09\nSine degree Laplace density and exact mean 25 numerical checks PASS\nabstract mean-one convex-order moving diagonal comparator PASS\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2489",
+      "path": "computations/verification/verify_finite_moving_diagonal_flux_check.py",
+      "sha256": "6bc07c46af3ff981a6f149d7797f3ac5a2ca9396d197a7fae46c61491a5ea6e2",
+      "mode": "positive-repeat-time-average-band-1-finite_moving_diagonal_flux_check",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "moving Blaschke heat identity all-clock cases 720 PASS max residual 9.606826434e-60\nradial finite projection flux checks 60 PASS max finite-difference residual 1.6261836321973533e-09\nSine degree Laplace density and exact mean 25 numerical checks PASS\nabstract mean-one convex-order moving diagonal comparator PASS\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2489",
+      "path": "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-1-finite_moving_diagonal_flux_check-original-finite-moving-diagonal-flux-check.py.txt",
+      "sha256": "50fcc5b776ee41ab214369ae1ad025d40e1764102d21fb7c49524a52321936a0",
+      "mode": "original-normal-time-average-band-1-finite_moving_diagonal_flux_check",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "moving Blaschke heat identity all-clock cases 720 PASS max residual 9.606826434e-60\nradial finite projection flux checks 60 PASS max finite-difference residual 1.6261836321973533e-09\nSine degree Laplace density and exact mean 25 numerical checks PASS\nabstract mean-one convex-order moving diagonal comparator PASS\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2489",
+      "path": "computations/verification/verify_finite_moving_diagonal_flux_check.py",
+      "sha256": "6bc07c46af3ff981a6f149d7797f3ac5a2ca9396d197a7fae46c61491a5ea6e2",
+      "mode": "optimizer-refusal-time-average-band-1-finite_moving_diagonal_flux_check-O",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_finite_moving_diagonal_flux_check.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2489",
+      "path": "computations/verification/verify_finite_moving_diagonal_flux_check.py",
+      "sha256": "6bc07c46af3ff981a6f149d7797f3ac5a2ca9396d197a7fae46c61491a5ea6e2",
+      "mode": "optimizer-refusal-time-average-band-1-finite_moving_diagonal_flux_check-OO",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_finite_moving_diagonal_flux_check.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2489",
+      "path": "computations/verification/verify_finite_moving_diagonal_flux_check.py",
+      "sha256": "6bc07c46af3ff981a6f149d7797f3ac5a2ca9396d197a7fae46c61491a5ea6e2",
+      "mode": "optimizer-refusal-time-average-band-1-finite_moving_diagonal_flux_check-env1",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_finite_moving_diagonal_flux_check.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2489",
+      "path": "computations/verification/verify_finite_moving_diagonal_flux_check.py",
+      "sha256": "6bc07c46af3ff981a6f149d7797f3ac5a2ca9396d197a7fae46c61491a5ea6e2",
+      "mode": "optimizer-refusal-time-average-band-1-finite_moving_diagonal_flux_check-env2",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_finite_moving_diagonal_flux_check.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2489",
+      "path": "computations/verification/verify_native_heat_band_transport.py",
+      "sha256": "5c58ce9dcca19562d82eb82c65ec7580fa8dad669b22bf0ba080bdd0f70fd874",
+      "mode": "positive-normal-time-average-band-2-verify_native_heat_band_transport",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\"chain_ratio_max\": 0.16864816569870555, \"chaining\": 72, \"derivative_error\": 8.014191688815692e-09, \"radial\": 75, \"radial_max\": 1.6242243958819658, \"rational_positive_cases\": 6000, \"rational_tail_cases\": 4567, \"sine_cases\": 54, \"sine_error\": 3.3306690738754696e-15, \"transport_changed\": 0.0016974166117585715, \"transport_error\": 6.7220534694101275e-18, \"transport_original\": 0.0016974166117585648}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2489",
+      "path": "computations/verification/verify_native_heat_band_transport.py",
+      "sha256": "5c58ce9dcca19562d82eb82c65ec7580fa8dad669b22bf0ba080bdd0f70fd874",
+      "mode": "positive-repeat-time-average-band-2-verify_native_heat_band_transport",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\"chain_ratio_max\": 0.16864816569870555, \"chaining\": 72, \"derivative_error\": 8.014191688815692e-09, \"radial\": 75, \"radial_max\": 1.6242243958819658, \"rational_positive_cases\": 6000, \"rational_tail_cases\": 4567, \"sine_cases\": 54, \"sine_error\": 3.3306690738754696e-15, \"transport_changed\": 0.0016974166117585715, \"transport_error\": 6.7220534694101275e-18, \"transport_original\": 0.0016974166117585648}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2489",
+      "path": "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-verify_native_heat_band_transport-original-verify_native_heat_band_transport.py.txt",
+      "sha256": "5c58ce9dcca19562d82eb82c65ec7580fa8dad669b22bf0ba080bdd0f70fd874",
+      "mode": "original-normal-time-average-band-2-verify_native_heat_band_transport",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\"chain_ratio_max\": 0.16864816569870555, \"chaining\": 72, \"derivative_error\": 8.014191688815692e-09, \"radial\": 75, \"radial_max\": 1.6242243958819658, \"rational_positive_cases\": 6000, \"rational_tail_cases\": 4567, \"sine_cases\": 54, \"sine_error\": 3.3306690738754696e-15, \"transport_changed\": 0.0016974166117585715, \"transport_error\": 6.7220534694101275e-18, \"transport_original\": 0.0016974166117585648}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2489",
+      "path": "computations/verification/verify_native_heat_band_transport.py",
+      "sha256": "5c58ce9dcca19562d82eb82c65ec7580fa8dad669b22bf0ba080bdd0f70fd874",
+      "mode": "optimizer-refusal-time-average-band-2-verify_native_heat_band_transport-O",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_heat_band_transport.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('optimization disabled')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimization disabled\n"
+    },
+    {
+      "claim": "BGS-TRACE-2489",
+      "path": "computations/verification/verify_native_heat_band_transport.py",
+      "sha256": "5c58ce9dcca19562d82eb82c65ec7580fa8dad669b22bf0ba080bdd0f70fd874",
+      "mode": "optimizer-refusal-time-average-band-2-verify_native_heat_band_transport-OO",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_heat_band_transport.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('optimization disabled')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimization disabled\n"
+    },
+    {
+      "claim": "BGS-TRACE-2489",
+      "path": "computations/verification/verify_native_heat_band_transport.py",
+      "sha256": "5c58ce9dcca19562d82eb82c65ec7580fa8dad669b22bf0ba080bdd0f70fd874",
+      "mode": "optimizer-refusal-time-average-band-2-verify_native_heat_band_transport-env1",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_heat_band_transport.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('optimization disabled')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimization disabled\n"
+    },
+    {
+      "claim": "BGS-TRACE-2489",
+      "path": "computations/verification/verify_native_heat_band_transport.py",
+      "sha256": "5c58ce9dcca19562d82eb82c65ec7580fa8dad669b22bf0ba080bdd0f70fd874",
+      "mode": "optimizer-refusal-time-average-band-2-verify_native_heat_band_transport-env2",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_heat_band_transport.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('optimization disabled')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimization disabled\n"
+    },
+    {
+      "claim": "BGS-TRACE-2489",
+      "path": "formalization/Bgs/NativeMovingBlaschkeFinite.lean",
+      "sha256": "ab7f0b086c50f0040841b006d78e4a9db3b8e95fe4ae0ab43f497597f235566d",
+      "mode": "lean",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2489",
+      "path": "formalization/Bgs/NativeMovingBlaschkeFinite.lean",
+      "sha256": "ab7f0b086c50f0040841b006d78e4a9db3b8e95fe4ae0ab43f497597f235566d",
+      "mode": "lean-axiom-probe",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "'Bgs.NativeMovingBlaschkeFinite.beta_first_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeMovingBlaschkeFinite.beta_convolution_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeMovingBlaschkeFinite.beta_tail_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeMovingBlaschkeFinite.stoploss_difference' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeMovingBlaschkeFinite.pair_flux_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeMovingBlaschkeFinite.moving_counter_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeMovingBlaschkeFinite.laplace_branch_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "exact_appended_probe": "#print axioms Bgs.NativeMovingBlaschkeFinite.beta_first_exponent\n#print axioms Bgs.NativeMovingBlaschkeFinite.beta_convolution_exponent\n#print axioms Bgs.NativeMovingBlaschkeFinite.beta_tail_exponent\n#print axioms Bgs.NativeMovingBlaschkeFinite.stoploss_difference\n#print axioms Bgs.NativeMovingBlaschkeFinite.pair_flux_cancel\n#print axioms Bgs.NativeMovingBlaschkeFinite.moving_counter_mean\n#print axioms Bgs.NativeMovingBlaschkeFinite.laplace_branch_equivalence\n",
+      "probe_sha256": "9574433bfa5f5d15584098c0c395cd2b283d2dd1cc9e79a431ecc21558da46e3"
+    },
+    {
+      "claim": "BGS-TRACE-2489",
+      "path": "formalization/Bgs/NativeHeatBandTransportFinite.lean",
+      "sha256": "96e3db23b7bf9e6228b0b58e5dcf726b85d02d31b96b04077cd985a6255cb5c6",
+      "mode": "lean",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "'herglotz_fraction_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'herglotz_weak_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]\n'radial_coordinate_split' depends on axioms: [propext, Classical.choice, Quot.sound]\n'min_tail_balance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'finite_min_balance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'weak_time_set_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    }
+  ]
+}

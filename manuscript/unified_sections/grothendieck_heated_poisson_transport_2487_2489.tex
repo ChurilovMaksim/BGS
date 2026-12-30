@@ -1,0 +1,551 @@
+% Exact fixed-positive microscopic retrospective weak law and audited moment companion; finite kernels only.
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+\newcommand{\GrothHeatedPoissonTransportDisplay}[2]{\par\begingroup\smallskip\noindent\makebox[\linewidth][c]{\sbox0{\(\displaystyle #1\)}\ifdim\wd0>.91\linewidth\resizebox{.91\linewidth}{!}{\usebox0}\else\usebox0\fi\hspace{.5em}#2}\par\smallskip\endgroup}
+
+% exact source 92883655920c410563f3498cac22ff1501b211b4f05524d0b899b0be7896e819
+\noindent\textbf{BGS-TRACE-2487.} \BgsSource{mathematics/fixed-map/native_slow_dyson_local_sine_and_mesoscopic_echo_escape.md}{Proof source.}\par
+\subsection{Actual slow-heated Sine\textsubscript{2} and persistent unmasked level-one mesoscopic escape}
+
+\textbf{Native scope.} Let U\_N=e\^{}\{iN10\^{}\{-80\}A\_N\}M\_N be the literal odd-dimensional native operator. Use the same common uniform origin, no altered coupling, and auxiliary full circular unitary Brownian heat B\_tU\_N with normalized time convention E B\_t=e\^{}\{-t/2\}I. Let H\_N=2M\_N, M\_N=floor(\ensuremath{\beta} log log N/(2 log \ensuremath{\lambda})), \ensuremath{\lambda}=3+2\ensuremath{\surd}2, 0\textless \ensuremath{\beta}\textless1. Use the exact dimension-only set E\_\{D,\ensuremath{\beta}\}, the actual level-one echo R\textgreater1+38\ensuremath{\tau}, and the same unmasked mesoscopic statistic L\_N from \nolinkurl{native_unmarked_level_one_echo_escape_many_dimensions.md}. No claims about original fixed-window local Sine\textsubscript{2} or about a fixed microscopic heat Sine\textsubscript{2} theorem are made.
+
+\subsubsection{Theorem}
+
+For every deterministic normalized heat horizon 0\ensuremath{\le}T\_N\ensuremath{\le}C log log N/log N,
+
+E\_B {[} max\_\{m\ensuremath{\le}H\_N\} sup\_\{0\ensuremath{\le}t\ensuremath{\le}T\_N\}\textbar Tr(B\_t U\_N)\^{}m\ensuremath{\mathord{-}}Tr U\_N\^{}m\textbar\textsuperscript{2} {]} \ensuremath{\to} 0. (A)
+
+In particular this holds both at any fixed microscopic time T\_N=4\ensuremath{\pi}\textsuperscript{2}s/N, and at the actual slow heat T\_N=8g\_N with g\_N=4 log J\_N/J\_N, J\_N=floor(c log N), of FLOW014 (\nolinkurl{circular_dyson_actual_start.md}). At every such horizon and N\ensuremath{\to}\ensuremath{\infty} through E\_\{D,\ensuremath{\beta}\}, the heated unmasked mesoscopic L\_N differs from its unheated version in joint Brownian/root L\textsuperscript{2} by o(1). Consequently the same scaled arcsine-mixture limit and normalized variance from the level-one theorem hold, and the unscaled heated statistic escapes on both signs with probabilities tending 1/2. Haar comparison is unchanged by heat stationarity, hence still standard Gaussian at this mesoscopic scale.
+
+At that \textbf{same slow horizon T\_N=8g\_N}, the actual heated common-origin local point process is Sine\textsubscript{2} by FLOW014, and all fixed-window count moments converge to the sine moments with uniform integrability of each fixed power. Thus unmasked exploding mesoscopic fluctuations coexist, in one and the same actual physical-noisy family, with verified weak local Sine\textsubscript{2} and fourth-count UI (indeed every fixed power UI). This provides an actual obstruction to uniform-through-mesoscopic CUE at or after the known local relaxation scale, and a direct example showing mesoscopic escape cannot be used to disprove fixed-window weak Sine\textsubscript{2} or local count UI. It is not a fixed-s heat local universality or J\textsubscript{2} conclusion; the actual slow horizon has microscopic time proportional to N loglog N/log N\ensuremath{\to}\ensuremath{\infty}.
+
+\subsubsection{1. Exact trace Itô equation and deterministic drift/martingale control}
+
+Write p\_m(t)=Tr{[}(B\_t U\_N)\^{}m{]} with unnormalized trace. In normalized full unitary Brownian convention, radial generator on radian angles is (1/(2N))\ensuremath{\sum}\ensuremath{\partial}\textsuperscript{2}+(1/(2N))\ensuremath{\sum}\_\{i\textless j\}cot((\ensuremath{\theta}\_i\ensuremath{\mathord{-}}\ensuremath{\theta}\_j)/2)(\ensuremath{\partial}i\ensuremath{\mathord{-}}\ensuremath{\partial}j). The finite split-join computation recorded in \nolinkurl{native_high_clock_exact_two_particle_hole_heat_and_cross_covariance.md} §2 gives the exact equation at all m\ensuremath{\ge}1:
+
+dp\_m=\ensuremath{\mathord{-}}(m/(2N))(N p\_m+\ensuremath{\sum}\_\{a=1\}\^{}\{m\ensuremath{\mathord{-}}1\} p\_a p\_\{m\ensuremath{\mathord{-}}a\})dt + dM\_m,
+
+with continuous complex martingale M\_m and \ensuremath{\langle}M\_m,overline M\_m\ensuremath{\rangle}\_t=m\textsuperscript{2}t (each real/imag quadratic variation bounded by m\textsuperscript{2}t). This also follows directly by Itô from matrix Brownian normalization E dH\_ab dH\_cd=dt \ensuremath{\delta}\_ad\ensuremath{\delta}\_bc/N: first variation is i m Tr(U\^{}m dH), its squared complex variation m\textsuperscript{2}dt by unitarity, valid even at repeated eigenvalues. All functions are smooth group polynomials; no gap assumption is required. The drift is the previously derived exact polynomial split-join identity, not a phase-annealed approximation.
+
+Let H=H\_N, T=T\_N, P\textsubscript{0}=max(1,max\_\{m\ensuremath{\le}H\}\textbar p\_m(0)\textbar). The established literal short-pressure bound (TRACE113, reiterated in the target statement) is uniform \textbar p\_m(0)\textbar\ensuremath{\le}C a\_*\^{}m with fixed 1\textless a\_*\textless\ensuremath{\surd}\ensuremath{\lambda}. Hence P\textsubscript{0}\ensuremath{\le}C(log N)\^{}\{\ensuremath{\beta} log a\_*/log \ensuremath{\lambda}\}=O((log N)\^{}\{\ensuremath{\beta}/2\}), with exponent actually strict. Set R\_N=N\^{}\{1/4\}; for large N P\textsubscript{0}\textless R\_N/4. Define stopped horizon \ensuremath{\tau}=min(T, first t with max\_\{m\ensuremath{\le}H\}\textbar p\_m(t)\textbar\ensuremath{\ge}R\_N), stopped martingale maximum M*=max\_\{m\ensuremath{\le}H\}sup\_\{t\ensuremath{\le}\ensuremath{\tau}\}\textbar M\_m(t)\textbar, and P*=max\_\{m\ensuremath{\le}H\}sup\_\{t\ensuremath{\le}\ensuremath{\tau}\}\textbar p\_m(t)\textbar\ensuremath{\le}R\_N (path continuity). On the stopped interval the integrated drift for every m\ensuremath{\le}H is bounded by
+
+(H T/2) P*+(H\textsuperscript{2}T/(2N))(P*)\textsuperscript{2} \ensuremath{\le} \ensuremath{\varepsilon}\_N P*, \ensuremath{\varepsilon}\_N=(H T+H\textsuperscript{2} T R\_N/N)/2.
+
+Therefore P*\ensuremath{\le}P\textsubscript{0}+M*+\ensuremath{\varepsilon}\_N P*, so for large N P*\ensuremath{\le}2(P\textsubscript{0}+M*), and
+
+D*=max\_\{m\ensuremath{\le}H\}sup\_\{t\ensuremath{\le}\ensuremath{\tau}\}\textbar p\_m(t)\ensuremath{\mathord{-}}p\_m(0)\textbar\ensuremath{\le}M*+2\ensuremath{\varepsilon}\_N(P\textsubscript{0}+M*).
+
+Here \ensuremath{\varepsilon}\_N\ensuremath{\to}0, \ensuremath{\varepsilon}\_N P\textsubscript{0}\ensuremath{\to}0, and H\textsuperscript{3}T\ensuremath{\to}0 because H=O(loglog N) and T=O(loglog N/log N). Doob's L\textsuperscript{2} inequality for each complex stopped martingale and sum over clocks give E(M*)\textsuperscript{2}\ensuremath{\le}4 T \ensuremath{\sum}\_\{m\ensuremath{\le}H\}m\textsuperscript{2}=O(H\textsuperscript{3}T)=o(1). Thus E(D*)\textsuperscript{2}\ensuremath{\to}0.
+
+If the stop occurs at a threshold before/equal T, then P*=R\_N\ensuremath{\le}P\textsubscript{0}+M*+\ensuremath{\varepsilon}\_N R\_N, so M*\ensuremath{\ge}R\_N/2 eventually. For each real or imaginary stopped martingale the deterministic bracket is \ensuremath{\le}H\textsuperscript{2}T; the standard exponential maximal martingale inequality (apply exp{[}\ensuremath{\lambda}M\^{}real\ensuremath{\mathord{-}}\ensuremath{\lambda}\textsuperscript{2}\ensuremath{\langle}M\^{}real\ensuremath{\rangle}/2{]} and optimize \ensuremath{\lambda}, both signs) gives
+
+Pr(exit)\ensuremath{\le}4 H exp{[}\ensuremath{\mathord{-}}c R\_N\textsuperscript{2}/(H\textsuperscript{2} T){]}
+
+with a fixed c\textgreater0 when T\textgreater0, and zero when T=0. Multiplication by N\textsuperscript{2} still tends to zero (R\_N=N\^{}\{1/4\}). The unstopped maximal trace difference is always \ensuremath{\le}2N by unitarity. Hence E D\textsuperscript{2}\ensuremath{\le}E(D*)\textsuperscript{2}+4N\textsuperscript{2}Pr(exit)\ensuremath{\to}0, proving (A). All stopping thresholds depend only on N and the verified initial bound, not on Haar-like eigenvector assumptions.
+
+\subsubsection{2. Transfer of the exact native mesoscopic escape}
+
+The given original test f(x)=(sin(\ensuremath{\pi}x/2)/(\ensuremath{\pi}x/2))\textsuperscript{2} cos(3\ensuremath{\pi}x) has Fourier support precisely \ensuremath{\pm}{[}1,2{]}, with bounded tents. At any spectrum, Fourier periodization yields
+
+L\_N(X)=(1/M\_N) \ensuremath{\sum}\_\{M\_N\textless\textbar m\textbar\textless2M\_N\} \ensuremath{\hat f}(m/M\_N) p\_m e\^{}\{-2\ensuremath{\pi} i m X\},
+
+where p\_\{\ensuremath{\mathord{-}}m\}=overline p\_m and the endpoints contribute zero. Thus the absolute difference between heated and unheated L\_N is \ensuremath{\le}C D, uniformly root X. By (A) it tends to zero in joint L\textsuperscript{2}. The native theorem on E gives b\_N L\_N\ensuremath{\Rightarrow}W\_R, b\_N=M\_N\textsuperscript{2} R\^{}\{-2M\_N\}\ensuremath{\to}0, and b\_N\textsuperscript{2} Var\_X L\_N\ensuremath{\to}8q(1+q)/(1\ensuremath{\mathord{-}}q)\^{}3, q=R\^{}\{-2\}. The Brownian comparison preserves both assertions by L\textsuperscript{2} and the triangle inequality for norms; root mean is exactly zero for every spectrum because \ensuremath{\hat f}(0)=0. Since the scaled limiting law has no atom at zero and is sign-symmetric with nonzero amplitude, heated probabilities of any fixed bounded interval tend to zero and those of either sign beyond any fixed threshold tend to 1/2. No quantitative small-ball rate inherited beyond this convergence is claimed. Haar initial law remains Haar after the independent heat, so the exact CUE comparison of the native mesoscopic theorem remains the same.
+
+The native set E and unheated trace escape are used as already proved actual fixed-coupling facts. No parameter averaging or independent orbital phases have been added to the observed statistic; only the explicitly described auxiliary heat is used in this new comparison. For local relaxation we use the DIRECT application of the general FLOW014 U1--U4 theorem to A\_N=U\_N, with \ensuremath{\kappa}\_N=0, J\_N=floor(c log N), d\_N=C N\^{}-1/40 from FM007, as explicitly recorded in \nolinkurl{microscopic_noise_removal.md} (D2 paragraph following the generator). Möbius centering \ensuremath{\Pi} is not a scalar rotation and is not invoked. No commutation of Brownian evolution with Möbius centering is assumed.
+
+\subsubsection{3. Slow local moment uniform integrability from the established actual kernel, not weak law alone}
+
+The direct uncentered U\_N application of FLOW014 at T\_N=8g\_N establishes the uniform local kernel estimate (U23), on every fixed unfolded window {[}\ensuremath{\mathord{-}}R,R{]}, of the arbitrary-start circular Dyson determinantal process: normalized entries converge uniformly to the sine kernel and are bounded by M\_R independently of observation angle and N. The convergent error is O\_R(E\_N+(NT\_N)\^{}\ensuremath{\mathord{-}}1/2). For each fixed q, using Hadamard, the absolute factorial density determinant is \ensuremath{\le}q\^{}\{q/2\} M\_R\^{}q. Integrating over the fixed local window bounds each qth factorial moment of its count uniformly (and yields convergence to sine factorial moment by uniform kernel convergence). The same bound with q one larger than any desired ordinary moment implies its UI. In fact summing (e\^{}c\ensuremath{\mathord{-}}1)\^{}q/q! times the factorial moment bound converges for every fixed c, giving uniform fixed-window exponential count moments at this slow noisy horizon.
+
+For repeated initial eigenvalues, approximate by simple spectra at each fixed N, with the same strict finite Fourier/strip conditions and uniform local kernel estimate as in FLOW014 §7. Root-averaged factorial counts in a fixed window are bounded by N\^{}q at each fixed N and continuous under spectral convergence except origins hitting endpoints, a measure-zero set. Feller heat and dominated convergence pass the same moment bounds (and fixed-q convergence estimate) to any repeated start. This is stronger than merely citing the weak Laplace conclusion of FLOW014, and does not require finite-N exponential UI at the unheated pin. The joint heat+origin convention matches the mesoscopic comparison above exactly.
+
+\textbf{Conclusion on scope.} The same actual noisy family at the known slow T\_N exhibits both local Sine\textsubscript{2} with all fixed count UI and unmasked mesoscopic escape. The sharper trace stability at fixed microscopic s is also unconditional but only for the double-log clock prefix. These short clocks are much smaller than the Heisenberg clocks of J\textsubscript{2}; central heat multiplies the genuinely macroscopic two-hole Casimir modes by only O(1) positive factors at fixed s, and no estimate of their actual signed overlap is obtained here. In particular slow relaxation cannot be inserted into the retrospective fixed-time theorem. This companion complements the actual bounded-degree harmonic heat obstruction and does not prove or disprove native weak Sine\textsubscript{2}.
+
+
+% exact source 553c285cb257a74d854ddde364c761433267fb7548b070cabffa5c811be1292b
+\noindent\textbf{BGS-TRACE-2488.} \BgsSource{mathematics/fixed-map/poisson_pair_heat_global_complement.md}{Proof source.}\par
+\subsection{Exact all-clock Poisson pair variance under circular Dyson heat: mean traces, Blaschke energy and hook complement}
+
+\subsubsection{Scope and normalization}
+
+Let N=2L+1, B=\{-L,\ldots,L\}, U any N-dimensional unitary matrix, p\_d(U)=Tr U\^{}d.~Let P\_t denote unitary multiplicative Brownian heat normalized so E B\_t=e\^{}\{-t/2\}I (the eigenangle diffusion coefficient is N\^{}\{-1/2\}). Fixed unfolded microscopic time s corresponds to t=4\ensuremath{\pi}\textsuperscript{2}s/N. Take independent uniform common origin on the circle, unfold by N/(2\ensuremath{\pi}), and let
+
+X\_a = sum\_i f\_\{a,N\}(x\_i-origin), f\_a(x)=2a/(a\textsuperscript{2}+4\ensuremath{\pi}\textsuperscript{2}x\textsuperscript{2}), a\textgreater0,
+
+where f\_\{a,N\} is the periodization to length N; its Fourier series is N\^{}\{-1\} sum\_\{m\ensuremath{\in}Z\} exp(-a\textbar m\textbar/N) exp(2\ensuremath{\pi}imx/N). This observable includes repeated labels. E X\_a=1. All conclusions below are exact for the original U, not an ensemble assumption. They establish neither weak Sine\textsubscript{2} nor the native asymptotic signed cancellation.
+
+\textbf{Theorem.} Write S\_d(t)=P\_t p\_d(U) for d\ensuremath{\ge}1. For all t\ensuremath{\ge}0,
+
+E X\_a\textsuperscript{2} - E\_CUE X\_a\textsuperscript{2}\\
+= (2/N\textsuperscript{2}) sum\_\{d\ensuremath{\ge}1\} {[} exp(-2ad/N)\textbar S\_d(t)\textbar\textsuperscript{2}\\
+- \textbar S\_d(t+2a/d)\textbar\textsuperscript{2} {]}. (1)
+
+Here E includes the common origin and Brownian heat, and
+
+E\_CUE X\_a\textsuperscript{2} = 1+(2/N\textsuperscript{2}) sum\_\{d\ensuremath{\ge}1\} exp(-2ad/N) min(d,N). (2)
+
+The two nonnegative energy sums are individually convergent for fixed N. The difference is not a sum of the usual connected trace second moments: the mean trace S\_d is taken before squaring. At fixed microscopic t=b/N, every d of order N sees both heat times of order N\^{}\{-1\}.
+
+\subsubsection{Kernel proof for distinct roots at t\textgreater0}
+
+Let z\_i=e\^{}\{i\ensuremath{\theta}\_i\} be distinct roots, and C\_\{\ensuremath{\ell},q\} the coefficients of the unique Laurent polynomial supported in B that interpolates z\_i\^{}q. The arbitrary-start circular Dyson biorthogonal kernel is
+
+K\_t(\ensuremath{\theta},\ensuremath{\varphi}) = sum\_\{\ensuremath{\ell}\ensuremath{\in}B,q\ensuremath{\in}Z\} C\_\{\ensuremath{\ell},q\} exp(-t(q\textsuperscript{2}-\ensuremath{\ell}\textsuperscript{2})/(2N))\\
+exp(i\ensuremath{\ell}\ensuremath{\theta}-iq\ensuremath{\varphi}) (3)
+
+with normalized angular measure. This is the deterministic external-source specialization of Kieburg--Li--Zhang--Forrester, arXiv:2012.11993v2, Proposition 12, Theorem 7(3), Proposition 21, as used in FLOW-014 U6; alternatively it follows by biorthogonalization of the periodic Brownian transition functions against B. In particular the q\ensuremath{\in}B contribution is K\_CUE, since C\_\{\ensuremath{\ell},q\}=\ensuremath{\delta}\_\{\ensuremath{\ell}q\}. For fixed distinct roots, the inverse interpolation matrix is fixed and its right sides have unit modulus, so the coefficients are bounded uniformly in q and (3) converges absolutely for t\textgreater0.
+
+Separate by charge d=q-\ensuremath{\ell}. For d\textgreater0, the nonzero non-base block has q\textgreater L and \ensuremath{\ell} ranges over max(-L,L+1-d),\ldots,L. Put c\_\{\ensuremath{\ell},d\}=C\_\{\ensuremath{\ell},\ensuremath{\ell}+d\} exp(-t(d\textsuperscript{2}+2d\ensuremath{\ell})/(2N)). Negative charges are conjugate-reflected: c\_\{-\ensuremath{\ell},-d\}=overline(c\_\{\ensuremath{\ell},d\}). Integrating p\_d against K\_t(\ensuremath{\theta},\ensuremath{\theta}) gives S\_d(t)=sum\_\ensuremath{\ell} c\_\{\ensuremath{\ell},d\}.
+
+In the second moment E X\_a\textsuperscript{2}, the self-label part is the integrated one-point density against f\_\{a,N\}\textsuperscript{2}, averaged over the common origin. It is the same as for CUE by uniform rooted intensity. The remaining distinct-label term is the integral against the determinant K\_t(\ensuremath{\theta},\ensuremath{\theta})K\_t(\ensuremath{\varphi},\ensuremath{\varphi})-K\_t(\ensuremath{\theta},\ensuremath{\varphi})K\_t(\ensuremath{\varphi},\ensuremath{\theta}). Common-origin integration kills every nonzero total charge. Every linear correction against the base kernel therefore vanishes. The density-product quadratic correction for the positive charge d is N\^{}\{-2\} exp(-2ad/N)\textbar sum c\_\{\ensuremath{\ell},d\}\textbar\textsuperscript{2}, with identical negative-charge counterpart.
+
+The exchange quadratic correction pairs \ensuremath{\ell}+d with a negative block indexed by -\ensuremath{\ell}'. Its Fourier argument is \ensuremath{\ell}+\ensuremath{\ell}'+d (and its negative in the other variable). This argument is strictly positive: for d\ensuremath{\le}N, each \ensuremath{\ell}\ensuremath{\ge}L+1-d, so the minimum is N+1-d; for d\ensuremath{\ge}N, each \ensuremath{\ell}\ensuremath{\ge}-L, giving d-N+1. Consequently the Poisson coefficients factor without absolute-value ambiguity. The exchange term for positive charge d is
+
+N\^{}\{-2\} sum\_\{\ensuremath{\ell},\ensuremath{\ell}\textquotesingle\} c\_\{\ensuremath{\ell},d\} overline(c\_\{\ensuremath{\ell}\textquotesingle,d\})\\
+exp{[}-2a(\ensuremath{\ell}+\ensuremath{\ell}\textquotesingle+d)/N{]}\\
+= N\^{}\{-2\} exp(-2ad/N)\textbar sum\_\ensuremath{\ell} c\_\{\ensuremath{\ell},d\} exp(-2a\ensuremath{\ell}/N)\textbar\textsuperscript{2}\\
+= N\^{}\{-2\} \textbar S\_d(t+2a/d)\textbar\textsuperscript{2}.
+
+This proves (1); the finite CUE band-projector computation gives (2) by counting the number min(d,N) of band labels whose translate falls outside B.
+
+\subsubsection{Actual secular formula and Blaschke identity}
+
+Let D(z)=det(I-zU)=sum\_\{k=0\}\^{}N a\_k z\^{}k, a\_0=1, and 1/D(z)=sum\_\{r\ensuremath{\ge}0\} h\_r z\^{}r. Extend a\_k by zero for k\textgreater N. The monic characteristic polynomial is z\^{}N D(1/z). Put j=L-\ensuremath{\ell}, so 0\ensuremath{\le}j\textless min(d,N). Ordinary monic division of z\^{}\{q+L\} by the characteristic polynomial, with quotient z\^{}\{q+L-N\} + h\_1 z\^{}\{q+L-N-1\}+\ldots, yields
+
+C\_\{\ensuremath{\ell},\ensuremath{\ell}+d\} = -sum\_\{r=0\}\^{}\{d-1-j\} h\_r a\_\{d-r\}\\
+= sum\_\{k=0\}\^{}j a\_k h\_\{d-k\} =: F\_\{d,j\}. (4)
+
+The last equality uses full convolution (d\textgreater0); the quotient range q+L-N=d-1-j is nonnegative. In fact F\_\{d,j\}=(-1)\^{}j s\_\{(d-j,1\^{}j)\}(z\_1,\ldots,z\_N) by the hook Jacobi--Trudi formula (equivalently the elementary/complete symmetric-function hook expansion). These are actual evaluated hook characters. Define polynomial
+
+G\_d(y) = {[}z\^{}d{]}(D(yz)/D(z))/(1-y)\\
+= sum\_\{j=0\}\^{}\{min(d,N)-1\} F\_\{d,j\} y\^{}j,
+
+where the apparent pole at y=1 is removable by convolution and all later prefixes vanish. Then
+
+S\_d(t)=exp{[}-td(N+d-1)/(2N){]} G\_d(exp(td/N)). (5)
+
+This extends by continuity to repeated roots at each d,t and gives S\_d(0)=p\_d(U), including N=1.
+
+For h\textgreater0 set r=exp(-h/N). The polynomial quotient
+
+B\_h(z) = overline(a\_N) r\^{}N D(z/r)/D(rz) = sum\_\{d\ensuremath{\ge}0\} \ensuremath{\beta}\_d(h) z\^{}d
+
+is a finite Blaschke product up to an irrelevant unit-modulus factor (its modulus is one on \textbar z\textbar=1 by self-inversivity). Thus \ensuremath{\beta}\_0=overline(a\_N) exp(-h) and sum\_d \textbar \ensuremath{\beta}\_d\textbar\textsuperscript{2}=1 by Parseval. Substituting y=r\^{}\{-2\}, h=td/2 in (5) gives, with the sign retained,
+
+S\_d(t)=a\_N \ensuremath{\beta}\_d(td/2)/(r-r\^{}\{-1\})\\
+=-a\_N \ensuremath{\beta}\_d(td/2)/(2 sinh(td/(2N))). (6)
+
+In particular, exactly for every U,
+
+sum\_\{d\ensuremath{\ge}1\}\textbar S\_d(2a/d)\textbar\textsuperscript{2} = (1-exp(-2a))/(4 sinh\textsuperscript{2}(a/N))\\
+= sum\_\{d\ensuremath{\ge}1\} exp(-2ad/N) min(d,N). (7)
+
+For the last identity put x=exp(-2a/N), use sum\_\{d\ensuremath{\ge}1\} min(d,N)x\^{}d=x(1-x\^{}N)/(1-x)\^{}2. This universal on-shell energy equals the entire CUE term. At t=0 (1) is the elementary Fourier second moment for the deterministic spectrum; (7) supplies an independent exact check.
+
+For all t\textgreater0, the first series in (1) is uniformly bounded in U by N\textsuperscript{2} sum exp(-2ad/N). The second has a U-independent summable majorant by (6), since \textbar \ensuremath{\beta}\_d\textbar\ensuremath{\le}1 and h=td/2+a. The extension to repeated roots at t\textgreater0 now follows by convergence and Feller continuity of the multiplicative heat of the bounded continuous observable X\_a\textsuperscript{2}. At t=0, (7) treats the entire second sum directly. For a fixed distinct spectrum the t\ensuremath{\downarrow}0 limit also follows termwise by interpolation bound: for t'=t+2a/d, q\textsuperscript{2}-\ensuremath{\ell}\textsuperscript{2}=d(N+d-1-2j)\textgreater0 and the smallest value of N+d-1-2j is \ensuremath{\ge}d-N+1, giving exponential domination of S\_d(t'). For repeated spectra the equality at t=0 and Feller continuity show continuity of the whole signed expression; individual first sum is continuous by dominated convergence and consequently the second sum is continuous as well.
+
+\subsubsection{Full global hook complement and exact Haar cancellation}
+
+Substituting (4) and (5) into (1), put Q=N+d-1-j-k. Then
+
+\ensuremath{\Delta}(a,t) = (2/N\textsuperscript{2}) sum\_\{d\ensuremath{\ge}1\} sum\_\{0\ensuremath{\le}j,k\textless min(d,N)\}\\
+F\_\{d,j\} overline(F\_\{d,k\}) exp(-tdQ/N)\\
+{[} exp(-2ad/N)-exp(-2aQ/N) {]}. (8)
+
+At any t\textgreater0 this expansion is absolutely convergent at fixed N,U, since (4) grows at most polynomially in d even for repeated roots (complete symmetric polynomials have a polynomial-in-d count of monomials at fixed N). At t=0 it is also absolutely convergent by the exponential weights and Q\ensuremath{\ge}d-N+1. The map
+
+(d,j,k) -\textgreater{} (Q,N-1-k,N-1-j)
+
+is an involution of the complete admissible index set and swaps d and Q. Indeed Q-1-(N-1-k)=d-1-j\ensuremath{\ge}0, and likewise for the other index; both new indices lie between 0 and N-1; hence Q\textgreater0. Applying twice recovers the original triple. Thus the same \ensuremath{\Delta} equals
+
+N\^{}\{-2\} sum exp(-tdQ/N){[}exp(-2ad/N)-exp(-2aQ/N){]}\\
+{[} F\_\{d,j\} overline(F\_\{d,k\})\\
+-F\_\{Q,N-1-k\} overline(F\_\{Q,N-1-j\}) {]}. (9)
+
+The Q=d shell vanishes exactly. The scalar difference has a seam factor at most 2a\textbar d-Q\textbar/N by the mean-value theorem; both exponents are nonnegative arguments. This is global signed complementary Gram compensation, and no smallness of the individual energies is required.
+
+For Haar U, distinct hook characters at a fixed d are orthonormal, yielding E F\_\{d,j\} overline(F\_\{d,k\})=\ensuremath{\delta}\_\{jk\}; the involution preserves the diagonal condition. Thus Haar expectation of (8) vanishes globally without requiring cancellation for each d.~This proves consistency with heat stationarity using only finite character orthogonality. For N=1, S\_d(t)=z\^{}d exp(-td\textsuperscript{2}/2), the two terms in (1) cancel individually (Q=d); all assertions hold.
+
+\subsubsection{Native significance and precise remaining step}
+
+At fixed b\textgreater0 take t=b/N in (9). The native literal spectrum enters only via complementary Gram differences between actual hooks of two charges d,Q; no fictitious distribution of kicks, eigenvalues, or interpolation inverse is introduced. This is stronger than absolute kernel/minor suppression for the \emph{Poisson second-moment family}: the full global heat correction admits an exact antisymmetric contraction. The required proof for actual pair agreement is o(1) of this signed contraction. It is not proved here and the low-charge interpolation shoulder alone does not bound the d,Q of order N contribution. Even pair equality for these tests by itself is not a full point-process law. Positive microscopic heat plus retrospective uniqueness cannot be invoked from this pair statement alone.
+
+One exact alternative formulation of the same contraction is sampling the actual H\textsuperscript{2} Blaschke coefficient energies at moving heights h\_d=td/2 and h\_d+a; the multiplier is exp(-2ad/N) in the former term, not the latter. The universal fixed-height Parseval constraint (7) cannot be applied to diagonal heights h\_d without a new estimate. The relation does not assume vanishing mean trace energies; Haar presents a nonzero example. This is a new cancellation mechanism, not a proof of native universality.
+
+\subsubsection{Conditional uniform tail control for the diagonal heights}
+
+A further exact energy relation makes a finite-window version of the new contraction rigorous under just one soft pair bound. Define V(h)=E\_origin (X\_h-1)\^{}2 for the \emph{unheated} spectrum. Differentiating the finite Blaschke product along the unit circle, with A(w)=wD'(w)/D(w), self-inversivity gives
+
+\ensuremath{\partial}\_h log B\_h(z) = {[}A(z/r)+A(rz)-N{]}/N\\
+= {[}A(rz)-overline(A(rz)){]}/N, \textbar z\textbar=1.
+
+Indeed A(z/r)=N-overline(A(rz)); and A(rz)=-sum\_\{m\ensuremath{\ge}1\} p\_m r\^{}m z\^{}m. Using \textbar B\_h\textbar=1 and Parseval,
+
+\textbar\textbar\ensuremath{\partial}\_h B\_h\textbar\textbar\_\{H\textsuperscript{2}\}\textsuperscript{2} = (2/N\textsuperscript{2}) sum\_\{m\ensuremath{\ge}1\} \textbar p\_m\textbar\textsuperscript{2} exp(-2hm/N)\\
+= V(h). (10)
+
+The derivative is along h\textgreater0 and V(h) is decreasing. For any interval I={[}m,m+1{]} contained in {[}h\_0,\ensuremath{\infty}), the fundamental theorem of calculus and Cauchy--Schwarz give
+
+sum\_\{d\ensuremath{\ge}1\} sup\_\{h\ensuremath{\in}I\}\textbar \ensuremath{\beta}\_d(h)\textbar\textsuperscript{2}\\
+\ensuremath{\le} sum\_\{d\ensuremath{\ge}1\}\textbar \ensuremath{\beta}\_d(m)\textbar\textsuperscript{2}\\
++2\ensuremath{\int}\_I sum\_\{d\ensuremath{\ge}1\}\textbar \ensuremath{\beta}\_d(h) \ensuremath{\partial}\_h \ensuremath{\beta}\_d(h)\textbar{} dh\\
+\ensuremath{\le} 1+2 sqrt(V(h\_0)). (11)
+
+This controls the actual diagonal sampling h\_d=bd/(2N) in (1). For b\textgreater0 fixed and R large enough that bR/2\ensuremath{\ge}h\_0+2, equation (6), the inequality N sinh(h/N)\ensuremath{\ge}h, and counting height bands of length 1 imply that the two normalized positive energy sums in (1), restricted to d\textgreater RN, have combined tail
+
+O\_b((1+sqrt(V(h\_0)))/R). (12)
+
+The same applies to the shifted heights h\_d+a; the multiplier exp(-2ad/N) can only decrease the first tail. Precisely, the sum of band contributions is bounded by an absolute multiple of (1+2sqrt(V(h\_0))) sum\_\{m\ensuremath{\ge}floor(bR/2)\} m\^{}\{-2\}. This proves uniform high-clock tightness whenever one fixed unheated Poisson variance remains uniformly bounded. That bound is a substantive hypothesis, not a proved property of the literal fixed map. Equations (10)--(12) identify one quantitative way to replace the infinite heat-diagonal contraction by a finite clock window; they do not prove the signed cancellation inside that window.
+
+\subsubsection{Unconditional high-clock tail after microscopic-time averaging}
+
+Fix 0\textless b\_0\textless b\_1\textless\ensuremath{\infty} and a\textgreater0; t=b/N. For d\textgreater RN integrate each normalized positive term from (1) over b\ensuremath{\in}{[}b\_0,b\_1{]}. By (6), the first term is bounded by a constant times \textbar \ensuremath{\beta}\_d(h)\textbar\textsuperscript{2}/h\textsuperscript{2}, h=bd/(2N), using N sinh(h/N)\ensuremath{\ge}h. Under this change of variable db=2N dh/d=b dh/h \ensuremath{\le}b\_1 dh/h, and h\ensuremath{\ge}b\_0 R/2. Positivity, Tonelli and fixed-height Parseval then give
+
+\ensuremath{\int}\_\{b\_0\}\^{}\{b\_1\} (2/N\textsuperscript{2}) sum\_\{d\textgreater RN\} exp(-2ad/N)\textbar S\_d(b/N)\textbar\textsuperscript{2} db\\
+\ensuremath{\le} (b\_1/2)\ensuremath{\int}\_\{b\_0R/2\}\^{}\ensuremath{\infty} h\^{}\{-3\} sum\_\{d\ensuremath{\ge}1\}\textbar \ensuremath{\beta}\_d(h)\textbar\textsuperscript{2} dh\\
+\ensuremath{\le} b\_1/(b\_0\textsuperscript{2} R\textsuperscript{2}).
+
+For the second term take h=bd/(2N)+a, so db\ensuremath{\le}b\_1 dh/(h-a), h\ensuremath{\ge}a+b\_0R/2. Since h\^{}\{-2\}\ensuremath{\le}(h-a)\^{}\{-2\}, the identical bound follows by integration of (h-a)\^{}\{-3\}.
+
+Consequently the combined high-clock tails in the time-averaged (1) are at most 2b\_1/(b\_0\textsuperscript{2} R\textsuperscript{2}), uniformly over all odd N and all spectra, with no Poisson variance bound. This controls the upper endpoint of the clock range only; it proves no native signed compensation on compact bands and no mixed-time weak Sine\textsubscript{2} law.
+
+
+% exact source 9494d686de84c8bfe37a6e95b9b68f64430a09c1f1d4e28a67dc38788d36266b
+\noindent\textbf{Exact audited companion proof.} \BgsSource{mathematics/fixed-map/one_ratio_heat_mean_trace_and_time_average_endpoints.md}{Proof source.}\par
+\subsection{Full one-positive-ratio heat contraction into shifted mean traces and time-averaged endpoint control}
+
+This is a companion to \nolinkurl{poisson_pair_heat_global_complement.md} in the same packet. It extends its exact Poisson-pair mechanism to the \emph{full} nonpolynomial one-positive-determinant-ratio observable, not just its quadratic variation. Scope: arbitrary finite odd N including multiplicities, all t\ensuremath{\ge}0. All spectral quantities are evaluated at the actual starting unitary; there is no native limiting-law evaluation and no p\ensuremath{\ge}2 assertion.
+
+\subsubsection{1. Exact two positive mean-trace energies for one full ratio}
+
+Use the source \nolinkurl{mathematics/fixed-map/native_full_positive_ratio_finite_hole_character_cancellation.md} (its equation (4), proved there by two exterior Toeplitz rows and the exact boundary tridiagonal inverse). Fix 0\textless a\textless c, A=exp(-(c+a)/N), C=exp(-(c-a)/N), \ensuremath{\alpha}=2c, \ensuremath{\beta}=2a, x=AC=exp(-\ensuremath{\alpha}/N), y=A/C=exp(-\ensuremath{\beta}/N). Let
+
+Z\_\{a,c\}(U)=e\^{}\{-2a\} \ensuremath{\int}\_\{\textbar z\textbar=1\}\textbar D(Cz)/D(Az)\textbar\textsuperscript{2} dz,
+
+normalized angular measure. Its exact finite Haar mean is Z\_CUE,N=e\^{}\{-2a\}{[}1+(A\ensuremath{\mathord{-}}C)\textsuperscript{2}(1\ensuremath{\mathord{-}}C\^{}\{2N\})/((1\ensuremath{\mathord{-}}A\textsuperscript{2})(1\ensuremath{\mathord{-}}C\textsuperscript{2})){]}. Define k\_N=(A\ensuremath{\mathord{-}}C)\textsuperscript{2}(1\ensuremath{\mathord{-}}AC)\textsuperscript{2}/{[}AC(1\ensuremath{\mathord{-}}A\textsuperscript{2})(1\ensuremath{\mathord{-}}C\textsuperscript{2}){]}, \ensuremath{\kappa}=lim N\textsuperscript{2} k\_N=4 a\textsuperscript{2} c\textsuperscript{2}/(c\textsuperscript{2}\ensuremath{\mathord{-}}a\textsuperscript{2}).
+
+Let S\_d(t)=P\_t p\_d(U) as in the main source. Then the exact full-ratio identity is
+
+P\_t Z\_\{a,c\}(U)\ensuremath{\mathord{-}}Z\_CUE,N\\
+= k\_N sum\_\{d\ensuremath{\ge}1\} {[} e\^{}\{-\ensuremath{\alpha}d/N\}\textbar S\_d(t+\ensuremath{\beta}/d)\textbar\textsuperscript{2}\\
+\ensuremath{\mathord{-}} e\^{}\{-\ensuremath{\beta}d/N\}\textbar S\_d(t+\ensuremath{\alpha}/d)\textbar\textsuperscript{2} {]}. (13)
+
+All terms are absolutely convergent at every fixed N, all t\ensuremath{\ge}0, because the two shifted times satisfy td/2+\ensuremath{\beta}/2\ensuremath{\ge}a\textgreater0 and the positive exponential weights decay for large d.~In particular no inverse Vandermonde estimates are required.
+
+\textbf{Proof.} Denote the signed hooks of (4) in the main source by F\_\{d,j\}, and group their quadratic terms by H\_\{d,Q\}=sum\_\{0\ensuremath{\le}j,k\textless min(d,N), j+k=N+d\ensuremath{\mathord{-}}1\ensuremath{\mathord{-}}Q\} F\_\{d,j\} conjugate(F\_\{d,k\}). An empty sum is zero. In particular Q\textgreater0 and \textbar Q\ensuremath{\mathord{-}}d\textbar\ensuremath{\le}N\ensuremath{\mathord{-}}1. For M\textgreater n\ensuremath{\ge}1, let E\_\{M,n\} be the signed two-hole secant block from the cited full positive ratio source. We prove exactly H\_\{M,n\}\ensuremath{\mathord{-}}H\_\{n,M\}=E\_\{M,n\}. (14)
+
+Indeed, multiplying the sea alternant \ensuremath{\Delta} with exponent set \{0,\ldots,N\ensuremath{\mathord{-}}1\} by p\_d amounts to summing over positive shifts by d of a single exponent column, by the permutation expansion. This first shift must move a column i to i+d\ensuremath{\ge}N, otherwise the resulting columns coincide and the determinant is zero. Multiply by p\_\{\ensuremath{\mathord{-}}d\}. A negative shift in the same column returns the sea, with min(d,N) choices. A negative shift in another column k produces zero if k\ensuremath{\mathord{-}}d remains in the sea: it would duplicate a retained column, except if k\ensuremath{\mathord{-}}d=i, but k=i+d\ensuremath{\ge}N is impossible. The other surviving terms move a distinct column to k\ensuremath{\mathord{-}}d\textless0. Thus the centered \textbar p\_d\textbar\textsuperscript{2} has exactly these two-hole exterior replacements, all clocks. A state whose ordered hole indices are i\textless j and whose upper and lower exterior indices are u\ensuremath{\ge}N, v\textless0, neutrality u+v=i+j, has the two clock descriptions M=u\ensuremath{\mathord{-}}i=j\ensuremath{\mathord{-}}v, n=u\ensuremath{\mathord{-}}j=i\ensuremath{\mathord{-}}v, M\ensuremath{\mathord{-}}n=j\ensuremath{\mathord{-}}i\textgreater0. The two assignments of the upper/lower replacements to the holes give opposite determinant signs, since the column lists differ by one transposition. The heat rate in either description is Mn/N from the sum of squares of centered sea exponents (the explicit class generator/alternant proof is in \nolinkurl{native_high_clock_exact_two_particle_hole_heat_and_cross_covariance.md}; the same algebra applies at all clocks). Therefore for every a'\textgreater0, P\_t (E\_origin X\_\{a'\}\textsuperscript{2})\ensuremath{\mathord{-}}E\_CUE X\_\{a'\}\textsuperscript{2} =(2/N\textsuperscript{2}) sum\_\{M\textgreater n\} E\_\{M,n\} e\^{}\{-tMn/N\} (e\^{}\{-2a'M/N\}\ensuremath{\mathord{-}}e\^{}\{-2a'n/N\}). Comparing with (8) in the main source proves (14) by uniqueness of the absolutely convergent power series in e\^{}\{-2a'/N\} at fixed t\textgreater0, then independence of the finitely many exponentials e\^{}\{-tdQ/N\} for each d.~In detail the coefficient of degree d is sum\_Q e\^{}\{-tdQ/N\}(H\_\{d,Q\}\ensuremath{\mathord{-}}H\_\{Q,d\}); each Q is in a finite interval, with distinct rates; the coefficient on the two-hole side is sum\_\{Q\textless d\} E\_\{d,Q\} e\^{}\{-tdQ/N\}\ensuremath{\mathord{-}}sum\_\{Q\textgreater d\} E\_\{Q,d\} e\^{}\{-tdQ/N\}. This yields (14) for every M\textgreater n, and repeated spectra follow by polynomial continuity.
+
+The cited full one-ratio (4), after applying heat, is k\_N sum\_\{M\textgreater n\} E\_\{M,n\} e\^{}\{-tMn/N\}(x\^{}M y\^{}n\ensuremath{\mathord{-}}y\^{}M x\^{}n). Use (14), now regrouped over all d,Q: k\_N sum\_\{d,Q\} H\_\{d,Q\} e\^{}\{-tdQ/N\}(x\^{}d y\^{}Q\ensuremath{\mathord{-}}y\^{}d x\^{}Q). Since \textbar S\_d(t)\textbar\textsuperscript{2}=sum\_Q H\_\{d,Q\} e\^{}\{-tdQ/N\}, this is (13). Fixed-N polynomial growth of the hooks and exponential weights justify regrouping even at t=0. The sign of E is the one from the exterior assignment with upper replacing the earlier hole (M clock). For N=1 every Q=d and Z is already equal to its Haar rooted value. Haar orthogonality also gives exact global cancellation by the d,Q involution, not cancellation of each d.
+
+\subsubsection{2. A spectrum-uniform radial modulus with no pair moment hypothesis}
+
+Write B\_h(z)=sum\_\{d\ensuremath{\ge}0\} \ensuremath{\beta}\_d(h) z\^{}d for the actual inner function in the main source; \ensuremath{\beta}\_0(h)=overline(a\_N)e\^{}\{-h\}. Define the analytic Herglotz function C\_h(z)=1+(2/N) sum\_\{m\ensuremath{\ge}1\} p\_m(U)e\^{}\{-hm/N\} z\^{}m which has positive real part on the disk, by averaging the elementary Herglotz kernels of all the roots, and C\_h(0)=1. The derivative formula (10) of the main source implies on the unit circle \ensuremath{\partial}\_h log B\_h(z)=\ensuremath{\mathord{-}}i Im C\_h(z). For \ensuremath{\delta}\textgreater0 put F(z)=\ensuremath{\delta}\^{}\{-1\}\ensuremath{\int}\_h\^{}\{h+\ensuremath{\delta}\}C\_v(z)dv, which still has Re F\textgreater0 and F(0)=1. Here is an elementary weak-L\textsuperscript{1} estimate with a numerical constant. Its Cayley transform g=(F\ensuremath{\mathord{-}}1)/(F+1) is Schur with g(0)=0. On \textbar F\textbar\ensuremath{\ge}T\ensuremath{\ge}2, \textbar1\ensuremath{\mathord{-}}g\textbar=2/\textbar F+1\textbar\ensuremath{\le}2/T, using Re F\textgreater0. Put w=1\ensuremath{\mathord{-}}1/T; then \textbar1\ensuremath{\mathord{-}}wg\textbar\ensuremath{\le}3/T and Re{[}(1+wg)/(1\ensuremath{\mathord{-}}wg){]}=(1\ensuremath{\mathord{-}}w\textsuperscript{2}\textbar g\textbar\textsuperscript{2})/\textbar1\ensuremath{\mathord{-}}wg\textbar\textsuperscript{2} \ensuremath{\ge} T/9. The real part has circle mean one by harmonicity (F and g extend past the circle at h\textgreater0). Thus Pr(\textbar F\textbar\ensuremath{\ge}T)\ensuremath{\le}9/T. The boundary difference \textbar exp(\ensuremath{\mathord{-}}i\ensuremath{\delta} Im F)\ensuremath{\mathord{-}}1\textbar\textsuperscript{2} is at most min(4,\ensuremath{\delta}\textsuperscript{2}\textbar F\textbar\textsuperscript{2}). Integrating its tail probability, for 0\textless \ensuremath{\delta}\ensuremath{\le}1 it is bounded in mean by 4\ensuremath{\delta}\textsuperscript{2}+9\ensuremath{\delta}\ensuremath{\int}\_\{4\ensuremath{\delta}\textsuperscript{2}\}\^{}4 v\^{}\{-1/2\}dv\ensuremath{\le}40\ensuremath{\delta}. For \ensuremath{\delta}\ensuremath{\ge}1 use the trivial bound 4. Hence \textbar\textbar B\_\{h+\ensuremath{\delta}\}\ensuremath{\mathord{-}}B\_h\textbar\textbar\textsuperscript{2}\_\{H\textsuperscript{2}\}\ensuremath{\le}40\ensuremath{\delta}. (15) Consequently sum\_\{d\ensuremath{\ge}0\} \textbar\textbar \ensuremath{\beta}\_d(h+\ensuremath{\delta})\textbar\textsuperscript{2}\ensuremath{\mathord{-}}\textbar \ensuremath{\beta}\_d(h)\textbar\textsuperscript{2}\textbar{} \ensuremath{\le}2 \textbar\textbar B\_\{h+\ensuremath{\delta}\}\ensuremath{\mathord{-}}B\_h\textbar\textbar\textsubscript{2} \ensuremath{\le}2 sqrt(40\ensuremath{\delta}). (16) This uses only positivity and the normalized root count, including repetitions, not bounded unheated variance. In particular the fixed-height Fourier probability measures \ensuremath{\nu}\_\{N,h\}=sum\_d \textbar \ensuremath{\beta}\_d(h)\textbar\textsuperscript{2} \ensuremath{\delta}\_\{d/N\} are uniformly continuous in total variation as h varies over positive heights (with the stated universal modulus).
+
+\subsubsection{3. Time-averaged low endpoint is an actual fixed-height atom, not an unknown diagonal sampling}
+
+Fix 0\textless b\_0\textless b\_1 and take t=b/N uniformly over the interval. Use u=d/N and h\_\ensuremath{\gamma}=\ensuremath{\gamma}/2 for \ensuremath{\gamma}\textgreater0. For a single positive term in (13) (\ensuremath{\gamma}=\ensuremath{\beta}, \ensuremath{\lambda}=\ensuremath{\alpha} or vice versa) define T\_N(\ensuremath{\lambda},\ensuremath{\gamma};B) = (b\_1\ensuremath{\mathord{-}}b\_0)\^{}\{-1\} \ensuremath{\int}\_\{b\_0\}\^{}\{b\_1\} sum\_\{d/N\ensuremath{\in}B, d\ensuremath{\ge}1\} k\_N exp(\ensuremath{\mathord{-}}\ensuremath{\lambda}d/N)\textbar S\_d(b/N+\ensuremath{\gamma}/d)\textbar\textsuperscript{2} db. The moving-height formula (6) rewrites the summand as {[}k\_N/(4 sinh\textsuperscript{2}((h\_\ensuremath{\gamma}+bu/2)/N)){]} exp(\ensuremath{\mathord{-}}\ensuremath{\lambda}u)\textbar \ensuremath{\beta}\_d(h\_\ensuremath{\gamma}+bu/2)\textbar\textsuperscript{2}.
+
+Uniformly in all mapped spectra, for 0\textless \ensuremath{\varepsilon}\ensuremath{\le}1, T\_N(\ensuremath{\lambda},\ensuremath{\gamma};(0,\ensuremath{\varepsilon}{]}) = {[}k\_N/(4 sinh\textsuperscript{2}(h\_\ensuremath{\gamma}/N)){]} sum\_\{1\ensuremath{\le}d\ensuremath{\le}\ensuremath{\varepsilon}N\}\textbar \ensuremath{\beta}\_d(h\_\ensuremath{\gamma})\textbar\textsuperscript{2} +O\_\{fixed probes,b interval\}(\ensuremath{\surd}\ensuremath{\varepsilon}). (17)
+
+Proof: partition (0,\ensuremath{\varepsilon}{]} into disjoint dyadic intervals (v/2,v{]}, v=2\^{}\{-j\}\ensuremath{\varepsilon}. For d/N in this interval, h=h\_\ensuremath{\gamma}+bu/2, db=2dh/u\ensuremath{\le}4dh/v and h lies in {[}h\_\ensuremath{\gamma},h\_\ensuremath{\gamma}+b\_1 v/2{]}. By Tonelli and (16), \ensuremath{\int}\_\{b\_0\}\^{}\{b\_1\} sum\_\{v/2\textless u\ensuremath{\le}v\} \textbar\textbar \ensuremath{\beta}\_d(h\_\ensuremath{\gamma}+bu/2)\textbar\textsuperscript{2}\ensuremath{\mathord{-}}\textbar \ensuremath{\beta}\_d(h\_\ensuremath{\gamma})\textbar\textsuperscript{2}\textbar{} db \ensuremath{\le}(4/v)\ensuremath{\int}\_\{h\_\ensuremath{\gamma}\}\^{}\{h\_\ensuremath{\gamma}+b\_1v/2\} sum\_\{d\ensuremath{\ge}0\} \textbar\textbar \ensuremath{\beta}\_d(h)\textbar\textsuperscript{2}\ensuremath{\mathord{-}}\textbar \ensuremath{\beta}\_d(h\_\ensuremath{\gamma})\textbar\textsuperscript{2}\textbar{} dh \ensuremath{\le}C \ensuremath{\surd}v. Sum the geometric series. The scalar multiplier k\_N exp(\ensuremath{\mathord{-}}\ensuremath{\lambda}u)/(4 sinh\textsuperscript{2}((h\_\ensuremath{\gamma}+bu/2)/N)) is uniformly bounded and differs from its fixed-height value by O(\ensuremath{\varepsilon}): N\textsuperscript{2}k\_N bounded, and for h in a fixed compact positive interval the derivative of {[}N sinh(h/N){]}\^{}\{-2\} is uniformly bounded. The total time-averaged mass of the moving coefficients in the band is at most 1+O(\ensuremath{\surd}\ensuremath{\varepsilon}) by the just-proved comparison. This proves (17).
+
+The upper tail d/N\textgreater R is O(R\^{}\{-2\}) uniformly, by the time-averaged estimate of the main source with shifted height h\_\ensuremath{\gamma} and no exponential multiplier needed: use k\_N N\textsuperscript{2} bounded, db\ensuremath{\le}b\_1 dh/(h\ensuremath{\mathord{-}}h\_\ensuremath{\gamma}), h\ensuremath{\mathord{-}}h\_\ensuremath{\gamma}\ensuremath{\ge}b\_0R/2, and Parseval. Thus no extremes of the moving diagonal are hidden in the full one-ratio test.
+
+\subsubsection{4. Identification of the fixed-height zero atom along any unheated weak limit}
+
+Suppose along a subsequence common-origin unheated spectra converge weakly, as locally finite point processes, to a stationary random measure \ensuremath{\Xi} of mean intensity at most one (Fatou). This allows nonergodicity and loss of intensity; no assumption of Sine or simplicity is needed. Write X\_v=K\_v*\ensuremath{\Xi}, where K\_v is the line Cauchy probability density with Fourier transform exp(\ensuremath{\mathord{-}}v\textbar \ensuremath{\xi}\textbar). For every h\textgreater0 and R\textgreater h the exact finite identity is \ensuremath{\int} e\^{}\{-2Ru\} \ensuremath{\nu}\_\{N,h\}(du) = E\_origin exp{[}\ensuremath{\mathord{-}}\ensuremath{\int}\_\{R\ensuremath{\mathord{-}}h\}\^{}\{R+h\} X\_\{N,v\} dv{]}. (18)
+
+Derivation: the left is circle Parseval at radius exp(\ensuremath{\mathord{-}}R/N). Evaluate log \textbar B\_h\textbar\textsuperscript{2} there using the determinant logarithm, whose two arguments lie strictly inside the disk (R\textgreater h). The constant term is \ensuremath{\mathord{-}}2h; the remaining term equals \ensuremath{\mathord{-}}2 Re sum\_\{m\ensuremath{\ge}1\}(p\_m/m) {[}e\^{}\{\ensuremath{\mathord{-}}(R\ensuremath{\mathord{-}}h)m/N\}\ensuremath{\mathord{-}}e\^{}\{\ensuremath{\mathord{-}}(R+h)m/N\}{]} e\^{}\{im\ensuremath{\theta}\}, which is precisely the negative integral on the right, with the harmless reflected-origin convention. Reflection can be fixed throughout and does not change the law of \ensuremath{\Lambda} below.
+
+The right hand side converges to the same functional with \ensuremath{\Xi}: its finite weighted Cauchy tail outside a large spatial interval has uniformly small expected mass by exact intensity one, and compactly supported approximants are continuous for weak vague convergence. The limit has intensity at most one and the same tail bound. The Fourier measures are probability measures of mean u=1 by the finite Blaschke winding number (integrate the boundary phase derivative against d\ensuremath{\theta}/(2\ensuremath{\pi}), or use Parseval of B and zB'). They are thus uniformly tight. Uniqueness of Laplace transforms on R\textgreater h implies their weak convergence to a probability \ensuremath{\nu}\_h. This identification holds simultaneously for each fixed h; total variation modulus (16) passes to the limits by testing continuous bounded functions and measure regularity.
+
+Let \ensuremath{\Lambda} be the conditional intensity of \ensuremath{\Xi} given the translation-invariant sigma field. Broad Cauchy averages X\_v converge in L\textsuperscript{1} to \ensuremath{\Lambda} as v\ensuremath{\to}\ensuremath{\infty}. For precision, this is the mean ergodic statement for the spatially smoothed finite-mean stationary random density: smooth once by a fixed Cauchy kernel, apply the L\textsuperscript{1} ergodic theorem to its interval averages, then represent broad Cauchy averaging as a positive mixture of symmetric interval averages. The mixture weights escape every bounded interval scale as v grows, and the interval averages converge in L\textsuperscript{1} by truncation to bounded variables and the ordinary mean ergodic theorem. The Cauchy semigroup yields exactly the required broader convolutions of \ensuremath{\Xi}. It follows that \ensuremath{\nu}\_h(\{0\})=lim\_\{R\ensuremath{\to}\ensuremath{\infty}\}\ensuremath{\int} e\^{}\{-2Ru\}\ensuremath{\nu}\_h(du)=E exp(\ensuremath{\mathord{-}}2h\ensuremath{\Lambda}). (19) Indeed the exponent integral in (18) tends in L\textsuperscript{1} to 2h\ensuremath{\Lambda} for fixed h. In particular the extra zero atom beyond the exact zeroth coefficient e\^{}\{-2h\} vanishes if \ensuremath{\Lambda}=1 a.s., but not by macroscopic equidistribution alone. Jensen and E\ensuremath{\Lambda}\ensuremath{\le}1 show that the extra atom is nonnegative, with equality only if \ensuremath{\Lambda}=1 almost surely.
+
+Combining (17) and (19), first N\ensuremath{\to}\ensuremath{\infty} and then \ensuremath{\varepsilon}\ensuremath{\downarrow}0 through continuity cutoffs, the exact low-clock endpoint of the averaged full-ratio residual (13) is \ensuremath{\kappa} {[} (E e\^{}\{\ensuremath{\mathord{-}}2a\ensuremath{\Lambda}\}\ensuremath{\mathord{-}}e\^{}\{\ensuremath{\mathord{-}}2a\})/(4a\textsuperscript{2}) \ensuremath{\mathord{-}} (E e\^{}\{\ensuremath{\mathord{-}}2c\ensuremath{\Lambda}\}\ensuremath{\mathord{-}}e\^{}\{\ensuremath{\mathord{-}}2c\})/(4c\textsuperscript{2}) {]}. (20) This explicitly isolates all hidden low-clock mass under the very weak hypotheses of subsequential local convergence. It assumes neither intensity retention nor ergodicity; either property must be proved for the native sequence if used. In particular \ensuremath{\Lambda}=1 a.s. removes the endpoint. Moreover (20) is always nonnegative and strictly positive unless \ensuremath{\Lambda}=1 almost surely. To see the sign, set s=2h and take the Taylor integral about \ensuremath{\lambda}=1 of exp(\ensuremath{\mathord{-}}s\ensuremath{\lambda}), averaged at \ensuremath{\lambda}=\ensuremath{\Lambda}: (E exp(\ensuremath{\mathord{-}}s\ensuremath{\Lambda})\ensuremath{\mathord{-}}exp(\ensuremath{\mathord{-}}s))/s\textsuperscript{2} =(1\ensuremath{\mathord{-}}E\ensuremath{\Lambda})exp(\ensuremath{\mathord{-}}s)/s + \ensuremath{\int}\_0\^{}\ensuremath{\infty} W(x) exp(\ensuremath{\mathord{-}}sx) dx, where W(x)=E{[}(\ensuremath{\Lambda}\ensuremath{\mathord{-}}x)1\_\{1\textless x\textless \ensuremath{\Lambda}\}+(x\ensuremath{\mathord{-}}\ensuremath{\Lambda})1\_\{\ensuremath{\Lambda}\textless x\textless1\}{]}\ensuremath{\ge}0. The left function is strictly decreasing s\textgreater0 if either term on the right is nonzero, and is identically zero otherwise. Indeed a nonzero Taylor remainder weight has positive mass at x\textgreater0, and 1\ensuremath{\mathord{-}}E\ensuremath{\Lambda}\ensuremath{\ge}0. This proves the claimed sign because a\textless c.~The compact-band contribution may still cancel it; there is no assertion of a sign for the total residual.
+
+\subsubsection{5. Compact-band exact time-averaged limit and unresolved native term}
+
+For 0\textless \ensuremath{\varepsilon}\textless R\textless\ensuremath{\infty}, for fixed \ensuremath{\gamma},\ensuremath{\lambda} the corresponding compact-band limit of T\_N is \ensuremath{\kappa}/{[}2(b\_1\ensuremath{\mathord{-}}b\_0){]} \ensuremath{\int}\_\{h\_\ensuremath{\gamma}\}\^{}\ensuremath{\infty} dh/h\textsuperscript{2} \ensuremath{\int}\_\{\ensuremath{\varepsilon}\ensuremath{\le}u\ensuremath{\le}R, 2(h\ensuremath{\mathord{-}}h\_\ensuremath{\gamma})/b\_1\ensuremath{\le}u\ensuremath{\le}2(h\ensuremath{\mathord{-}}h\_\ensuremath{\gamma})/b\_0\} e\^{}\{-\ensuremath{\lambda}u\}/u \ensuremath{\nu}\_h(du). (21) The factor is obtained exactly from db=2dh/u in the expression defining T\_N. The relevant h lie in a fixed compact positive interval; the rescaled scalar k\_N/(4 sinh\textsuperscript{2}(h/N)) tends uniformly to \ensuremath{\kappa}/(4h\textsuperscript{2}). Choose \ensuremath{\varepsilon},R outside the union of atoms of \ensuremath{\nu}\_h on the height interval. This union is countable: by total variation continuity from (16), any atom of \ensuremath{\nu}\_h remains positive at some sufficiently close member of a countable dense set of heights. Each of those measures has only countably many atoms. In particular the two nonconstant moving-boundary points 2(h\ensuremath{\mathord{-}}h\_\ensuremath{\gamma})/b\_i meet the union for only countably many h. Thus weak \ensuremath{\nu}\_\{N,h\} convergence yields the indicated inner integral for almost every h, and the compact-band multiplier is bounded there. Dominated convergence proves (21).
+
+Equations (20) and (21) with the uniform high-tail estimate give the exact time-averaged one-positive-ratio limit along every subsequential unheated weak limit, through its fixed-height Laplace distributions (18). The native compact-band contraction is the difference of (21) for (\ensuremath{\lambda},\ensuremath{\gamma})=(2c,2a) and (2a,2c), together with (20). The argument removes diagonal sampling and any need for fixed-height pair-moment UI. It is not a proof of signed cancellation on this band: the true fixed-map \ensuremath{\nu}\_h are not evaluated. Even proving the full one-ratio family agrees with the reference would not evaluate the p\ensuremath{\ge}2 positive-ratio products required by the complete point-process criterion. No full microscopic law or J2 value is claimed.
+
+
+% exact source 77ab15d40d029bd8a8ebeff95e2c0eae013963ee5ac06d1cb876ae0f54c2411e
+\noindent\textbf{BGS-TRACE-2489.} \BgsSource{mathematics/fixed-map/positive_blaschke_moving_diagonal_time_average_and_radial_flux.md}{Proof source.}\par
+\subsection{Complete heated trace deficit as a moving Blaschke probability balance, uniform microscopic time-average cap, and radial projection flux}
+
+\textbf{Scope.} Exact identities and uniform estimates for arbitrary deterministic N\ensuremath{\times}N unitary spectra, including multiplicities, thus the literal fixed native odd-dimensional family. Circular Dyson heat normalized E B\_t=e\^{}\{-t/2\}I; unfolded microscopic s means t=4\ensuremath{\pi}\textsuperscript{2}s/N. No direct original/native fixed-s weak Sine\textsubscript{2}, fourth-count UI, pair J\textsubscript{2}, or all-clock trace law is proved. We obtain a uniform positive time-averaged Fourier-energy budget, a precise positive moving-projector reformulation and its limitation, and a companion time-mixture retrospective theorem conditional on actual mixture Sine\textsubscript{2}. The latter uses the independently audited fixed-positive-time retrospective theorem and backward count-moment transfer; no stochastic replacement of the physical pin is made.
+
+\subsubsection{1. Exact whole heated character grouping in ordinary positive Blaschke coefficients}
+
+The complete global lower/upper anti-reciprocal polynomial identity (\nolinkurl{native_global_secular_gram_anti_reflection_deficit.md}, its exact rational mixed-hook character companion and Casimir shell theorem) yields for any compact clock weight w on positive t, writing h=N\ensuremath{\mathord{-}}1, \ensuremath{\kappa}=4\ensuremath{\pi}\textsuperscript{2}s and t\_p=e\^{}\{\ensuremath{\kappa} p/N\textsuperscript{2}\},
+
+D\_\{N,w\}(s):=V\_\{N,w\}(s)\ensuremath{\mathord{-}}N\^{}-2\ensuremath{\sum}\_m w(m/N)min(m,N) =N\^{}-2 \ensuremath{\sum}\_p w(p/N)e\^{}\{-\ensuremath{\kappa}p(p+h)/N\textsuperscript{2}\}P\_p(t\_p,t\_p), V\_\{N,w\}(s)=N\^{}-2 \ensuremath{\sum}\_m w(m/N) E\textbar Tr(B\_\{4\ensuremath{\pi}\textsuperscript{2}s/N\}U)\^{}m\textbar\textsuperscript{2}.
+
+Here P\_p={[}x\^{}p{]}P\_N is the exact pole-removed polynomial in the cited identity, not a primitive-marker approximation. For completeness use D(z)=det(I\ensuremath{\mathord{-}}zU), D(uT)/D(u)=\ensuremath{\sum} F\_p(T)u\^{}p, and actual origin Z=\ensuremath{\sum} x\^{}p F\_p(T)overline(F\_p)(T'), R=(1\ensuremath{\mathord{-}}xT)(1\ensuremath{\mathord{-}}xT')/{[}(1\ensuremath{\mathord{-}}x)(1\ensuremath{\mathord{-}}xTT'){]}, A=(1\ensuremath{\mathord{-}}T)(1\ensuremath{\mathord{-}}T'). Then
+
+(Z/R\ensuremath{\mathord{-}}1)/A=(Z\ensuremath{\mathord{-}}1)/A\ensuremath{\mathord{-}}x Z/{[}(1\ensuremath{\mathord{-}}xT)(1\ensuremath{\mathord{-}}xT'){]}, P\_N=(Z/R\ensuremath{\mathord{-}}1)/A+x\^{}\{N+1\}(TT')\^{}N/{[}(1\ensuremath{\mathord{-}}xT)(1\ensuremath{\mathord{-}}xT'){]}.
+
+At T=T'=t\textgreater1 real, finite coefficients give exactly
+
+P\_p(t,t)=\textbar F\_p(t)\textbar\textsuperscript{2}/(1\ensuremath{\mathord{-}}t)\textsuperscript{2} \ensuremath{\mathord{-}}\ensuremath{\sum}\_\{k\textless p\}(p\ensuremath{\mathord{-}}k)t\^{}\{p\ensuremath{\mathord{-}}1\ensuremath{\mathord{-}}k\}\textbar F\_k(t)\textbar\textsuperscript{2} +1\_\{p\textgreater N\}(p\ensuremath{\mathord{-}}N)t\^{}\{p+N\ensuremath{\mathord{-}}1\}.
+
+At \ensuremath{\kappa}=0 the quotient uses its removable derivative. The first displayed heat grouping follows from lower p,L and reflected upper q=p+h\ensuremath{\mathord{-}}L carrying opposite coefficient and identical Casimir 2p q, hence symmetric heat e\^{}\{-\ensuremath{\kappa}pq/N\textsuperscript{2}\}; no truncation of the rational character law is used. It applies for arbitrary positive clocks, not only above N.
+
+Let B\_\{N,a\}(z)=D\_r\^{}*(z)/D\_r(z), D\_r(z)=D(e\^{}\{-a/N\}z), and \ensuremath{\beta}\_k(a) its analytic Taylor coefficients. It is the true finite Blaschke product of degree N. From self-reciprocity, up to a constant unit phase,
+
+B\_\{N,a\}(z)=e\^{}\{-a\}D(e\^{}\{a/N\}z)/D(e\^{}\{-a/N\}z), \textbar \ensuremath{\beta}\_k(a)\textbar\textsuperscript{2}=e\^{}\{-2a\}e\^{}\{-2ak/N\}\textbar F\_k(e\^{}\{2a/N\})\textbar\textsuperscript{2}.
+
+Boundary modulus one gives \ensuremath{\sum}\_k\textbar \ensuremath{\beta}\_k\textbar\textsuperscript{2}=1 by Parseval. The real phase lift has winding N, so applying Parseval to its boundary angular derivative gives \ensuremath{\sum}\_k k\textbar \ensuremath{\beta}\_k\textbar\textsuperscript{2}=N (the Taylor series extends beyond the closed disk for fixed N,a\textgreater0, justifying all operations). These are exact probabilities with exact mean degree N. At the moving height a\_p=\ensuremath{\kappa} p/(2N)=2\ensuremath{\pi}\textsuperscript{2}s p/N, t\_p=e\^{}\{2a\_p/N\}, substitute into the global heat grouping. The cancellation of heat and radial exponents is exact:
+
+e\^{}\{-\ensuremath{\kappa}p(p+h)/N\textsuperscript{2}\}\textbar F\_p(t\_p)\textbar\textsuperscript{2}=t\_p \textbar \ensuremath{\beta}\_p(a\_p)\textbar\textsuperscript{2}, e\^{}\{-\ensuremath{\kappa}p(p+h)/N\textsuperscript{2}\}t\_p\^{}\{p\ensuremath{\mathord{-}}1\ensuremath{\mathord{-}}k\}\textbar F\_k(t\_p)\textbar\textsuperscript{2}=\textbar \ensuremath{\beta}\_k(a\_p)\textbar\textsuperscript{2}, e\^{}\{-\ensuremath{\kappa}p(p+h)/N\textsuperscript{2}\}(p\ensuremath{\mathord{-}}N)t\_p\^{}\{p+N\ensuremath{\mathord{-}}1\}=p\ensuremath{\mathord{-}}N.
+
+Thus for every s\textgreater0
+
+D\_\{N,w\}(s)=N\^{}-2 \ensuremath{\sum}\_p w(p/N) {[} \textbar \ensuremath{\beta}\_p(a\_p)\textbar\textsuperscript{2}/(4 sinh\textsuperscript{2}(a\_p/N)) \ensuremath{\mathord{-}}\ensuremath{\sum}\_\{k\textless p\}(p\ensuremath{\mathord{-}}k)\textbar \ensuremath{\beta}\_k(a\_p)\textbar\textsuperscript{2} +(p\ensuremath{\mathord{-}}N)\_+ {]}. (1)
+
+Since min(p,N)+(p\ensuremath{\mathord{-}}N)\_+=p and \ensuremath{\sum}\textbar \ensuremath{\beta}\_k\textbar\textsuperscript{2}=1, \ensuremath{\sum} k\textbar \ensuremath{\beta}\_k\textbar\textsuperscript{2}=N, equivalently
+
+V\_\{N,w\}(s)=N\^{}-2 \ensuremath{\sum}\_p w(p/N){[} \textbar \ensuremath{\beta}\_p(a\_p)\textbar\textsuperscript{2}/(4 sinh\textsuperscript{2}(a\_p/N)) + p\ensuremath{\mathord{-}}\ensuremath{\sum}\_\{k\textless p\}(p\ensuremath{\mathord{-}}k)\textbar \ensuremath{\beta}\_k(a\_p)\textbar\textsuperscript{2}{]}, (2) D\_\{N,w\}(s)=N\^{}-2 \ensuremath{\sum}\_p w(p/N){[} \textbar \ensuremath{\beta}\_p(a\_p)\textbar\textsuperscript{2}/(4 sinh\textsuperscript{2}(a\_p/N)) \ensuremath{\mathord{-}}\ensuremath{\sum}\_\{k\textgreater p\}(k\ensuremath{\mathord{-}}p)\textbar \ensuremath{\beta}\_k(a\_p)\textbar\textsuperscript{2} +(N\ensuremath{\mathord{-}}p)\_+ {]}. (3)
+
+For the canonical w supported above one, (3) is exactly the balance of a moving-height, moving-index one-site probability and its integrated survival tail, with no remaining signed coefficient convolution. The unknown diagonal values are not implied by weak convergence of the fixed-a Fourier probabilities: the radial parameter varies with p.~This exact positive representation is valid also at repeated roots by Blaschke construction and the earlier finite character identities.
+
+\subsubsection{2. Uniform microscopic time-average energy bound (unconditional)}
+
+Fix w\ensuremath{\ge}0, bounded compact support in {[}u\_0,u\_1{]}\ensuremath{\subset}(0,\ensuremath{\infty}). For every N (at least N\ensuremath{\ge}2 where the character notation is needed) and s\textgreater0, (2), nonnegativity and N sinh(a/N)\ensuremath{\ge}a give
+
+0\ensuremath{\le}V\_\{N,w\}(s) \ensuremath{\le} C\_w + (\textbar\textbar w\textbar\textbar\ensuremath{\infty}/4) \ensuremath{\sum}\_\{u\_0\ensuremath{\le}p/N\ensuremath{\le}u\_1\} a\_p\^{}-2 \textbar \ensuremath{\beta}\_p(a\_p)\textbar\textsuperscript{2}, (4)
+
+where C\_w uniform N bounds N\^{}-2 \ensuremath{\sum}\_p w(p/N)p (number of active p \ensuremath{\le}(u\_1\ensuremath{\mathord{-}}u\_0)N+1). The actual local trace energy is nonnegative by definition; the inequality does not take absolute values of its character coefficients. For 0\textless s\textsubscript{0}\textless s\textsubscript{1}\textless\ensuremath{\infty}, substitute a=2\ensuremath{\pi}\textsuperscript{2} s p/N, ds=N da/(2\ensuremath{\pi}\textsuperscript{2}p). Then since p/N\ensuremath{\ge}u\_0,
+
+\ensuremath{\int}\_\{s\textsubscript{0}\}\^{}\{s\textsubscript{1}\} \ensuremath{\sum}\_\{p band\} \textbar \ensuremath{\beta}\_p(a\_p)\textbar\textsuperscript{2} ds \ensuremath{\le} (2\ensuremath{\pi}\textsuperscript{2}u\_0)\^{}-1 \ensuremath{\int}\_\{2\ensuremath{\pi}\textsuperscript{2}s\textsubscript{0}u\_0\}\^{}\{2\ensuremath{\pi}\textsuperscript{2}s\textsubscript{1}u\_1\} \ensuremath{\sum}\_\{p\ensuremath{\ge}0\}\textbar \ensuremath{\beta}\_p(a)\textbar\textsuperscript{2} da = (s\textsubscript{1}u\_1\ensuremath{\mathord{-}}s\textsubscript{0}u\_0)/u\_0.
+
+Use a\_p\ensuremath{\ge}2\ensuremath{\pi}\textsuperscript{2}s\textsubscript{0}u\_0 in (4). It follows that
+
+sup\_\{N,U\} \ensuremath{\int}\_\{s\textsubscript{0}\}\^{}\{s\textsubscript{1}\} V\_\{N,w\}(s) ds \ensuremath{\le} C\_\{w,s\textsubscript{0},s\textsubscript{1}\}\textless\ensuremath{\infty}. (5)
+
+The constant is uniform over all spectra and N. We have also
+
+sup\_\{N,U\} \ensuremath{\int}\_0\^{}S s\textsuperscript{2} V\_\{N,w\}(s)ds \ensuremath{\le} C\_w(S\textsuperscript{3}+S), (6)
+
+because s\textsuperscript{2}/a\_p\textsuperscript{2}=(2\ensuremath{\pi}\textsuperscript{2} p/N)\^{}\ensuremath{\mathord{-}}2\ensuremath{\le}(2\ensuremath{\pi}\textsuperscript{2}u\_0)\^{}\ensuremath{\mathord{-}}2 and the same change of variables integrates from 0 to 2\ensuremath{\pi}\textsuperscript{2}Su\_1. The endpoint s=0 is measure-zero; for every fixed N the original heat is continuous there. In particular the averaged canonical discrepancy has uniformly bounded absolute integral on compact positive s intervals, as its reference bounded. This is a genuine unconditional time-averaged microscopic bound, not a pointwise upper bound on the actual native value at a prescribed s. It does not imply local-count UI: low frequencies near zero and very slowly varying local density components are not controlled. Large initial clusters can produce broad dense regions under fixed time even while high-pass fluctuation tests are small.
+
+Optional extension to decaying weights: suppose w\ensuremath{\ge}0 is continuous with w(t)\ensuremath{\le}C min(t\^{}\{1+\ensuremath{\delta}\},(1+t)\^{}\ensuremath{\mathord{-}}2) for some \ensuremath{\delta}\textgreater0. The reference term in (4), replaced by N\^{}-2\ensuremath{\sum} p w(p/N), would not be summably bounded for t\^{}-2, so either require faster decay O(t\^{}\{-2\ensuremath{\mathord{-}}\ensuremath{\varepsilon}\}) or use (3) with the actual min(p,N) reference and (N\ensuremath{\mathord{-}}p)\_+ contribution instead. The latter gives upper reference N\^{}-2\ensuremath{\sum} {[}min(p,N)+(N\ensuremath{\mathord{-}}p)\_+{]} w(p/N), uniformly bounded for O(t\^{}-2). For b\textsubscript{0}\ensuremath{\le}s\ensuremath{\le}b\textsubscript{1}, changing to height a shows positive term integral \ensuremath{\le}C\ensuremath{\int}\_0\ensuremath{\infty} a\^{}-2 sup\_\{t\ensuremath{\in}{[}a/(2\ensuremath{\pi}\textsuperscript{2}b\textsubscript{1}),a/(2\ensuremath{\pi}\textsuperscript{2}b\textsubscript{0}){]}\}w(t)/t \ensuremath{\cdot} \ensuremath{\sum}\_\{p\ensuremath{\ge}1\}\textbar \ensuremath{\beta}\_p(a)\textbar\textsuperscript{2} da. At small a, \ensuremath{\sum}\_\{p\ensuremath{\ge}1\}\textbar \ensuremath{\beta}\_p(a)\textbar\textsuperscript{2}=1\ensuremath{\mathord{-}}e\^{}-2a\ensuremath{\le}2a and w(t)/t=O(a\^{}\ensuremath{\delta}), giving integrable a\^{}\{\ensuremath{\delta}\ensuremath{\mathord{-}}1\}; at infinity total mass\ensuremath{\le}1 and decay suffices. Thus (5) holds also for e.g.~w(t)=t\textsuperscript{2} e\^{}-2ct, c\textgreater0 (the time-averaged variance of a Poisson-smoothed density derivative, with fixed Fourier constants). Here noncompact weights can first be truncated to compact intervals and then passed by monotone convergence of positive energy and uniform bounds. Ordinary Poisson-smoothed count variance uses weight nonvanishing at zero and is not included.
+
+\subsubsection{3. Exact model-space radial flux / convex order and a precise limitation}
+
+For each a\textgreater0, let P\_a be the orthogonal projection in H\textsuperscript{2} identified with \ensuremath{\ell}\textsuperscript{2}(k\ensuremath{\ge}0) onto the rank-N model space K\_\{B\_\{N,a\}\}=H\textsuperscript{2}\ensuremath{\ominus}B\_\{N,a\}H\textsuperscript{2}. Its kernel is the exact maintained Schur--Cauchy occupation kernel, including repeats,
+
+(P\_a)\_\{ij\}=\ensuremath{\delta}\_\{ij\}\ensuremath{\mathord{-}}\ensuremath{\sum}\_\{l=0\}\^{}\{min(i,j)\}\ensuremath{\beta}\_\{i\ensuremath{\mathord{-}}l\}(a) overline\{\ensuremath{\beta}\_\{j\ensuremath{\mathord{-}}l\}(a)\}.
+
+In particular Q\_j(a)=(P\_a)\_\{jj\}=\ensuremath{\sum}\_\{k\textgreater j\}\textbar \ensuremath{\beta}\_k(a)\textbar\textsuperscript{2}. Put S\_p(a)=Tr(1\_\{k\ensuremath{\ge}p\} P\_a)=\ensuremath{\sum}\_\{j\ensuremath{\ge}p\}Q\_j(a)=\ensuremath{\sum}\_\{k\textgreater p\}(k\ensuremath{\mathord{-}}p)\textbar \ensuremath{\beta}\_k(a)\textbar\textsuperscript{2}. Then \textbar \ensuremath{\beta}\_p(a)\textbar\textsuperscript{2}=Q\_\{p\ensuremath{\mathord{-}}1\}\ensuremath{\mathord{-}}Q\_p=S\_\{p\ensuremath{\mathord{-}}1\}\ensuremath{\mathord{-}}2S\_p+S\_\{p+1\}. The moving-height heated discrepancy (3) becomes a discrete second-difference of this positive integrated occupation tail at a\_p, opposed to the same S\_p, plus explicit short-clock constant.
+
+Let K=diag(k) on \ensuremath{\ell}\textsuperscript{2}. For simple roots the model space is spanned by geometric coordinate vectors (e\^{}\{-a k/N\}u\_j\^{}k)\_\{k\ensuremath{\ge}0\}; for repeated roots use the usual derivative kernels, equivalently these geometric sequences multiplied by k-polynomials of degrees less than multiplicity. Therefore for any reference a\textsubscript{0}\textgreater0 the range is exactly e\^{}\{-(a\ensuremath{\mathord{-}}a\textsubscript{0})K/N\} applied to the old finite-dimensional range; for a\textless a\textsubscript{0} this possibly unbounded ambient operator is well-defined on that range because every column has geometric decay and a\textgreater0. Choose a smooth full-column-rank frame W\_a with W'\_a=\ensuremath{\mathord{-}}K W\_a/N (polynomial basis avoids a harmless scalar derivative factor). Then P\_a=W\_a(W\_a\^{}* W\_a)\^{}\ensuremath{\mathord{-}}1W\_a\^{}* differentiable in trace norm on every compact positive height interval, with K applied to its range finite rank and finite trace norms. Differentiating P\_a W\_a=W\_a, idempotency and self-adjointness gives exact
+
+\ensuremath{\partial}\_a P\_a=\ensuremath{\mathord{-}}{[}(I\ensuremath{\mathord{-}}P\_a)K P\_a+P\_a K(I\ensuremath{\mathord{-}}P\_a){]}/N.
+
+Taking diagonal and using projection row norm \ensuremath{\sum}\_j\textbar P\_ij\textbar\textsuperscript{2}=P\_ii yields
+
+\ensuremath{\partial}\_a Q\_i=\ensuremath{\mathord{-}}(2/N)\ensuremath{\sum}\_j (i\ensuremath{\mathord{-}}j)\textbar P\_ij\textbar\textsuperscript{2}.
+
+Hence
+
+\ensuremath{\partial}\_a S\_p=\ensuremath{\mathord{-}}(2/N)\ensuremath{\sum}\_\{i\ensuremath{\ge}p,j\textless p\}(i\ensuremath{\mathord{-}}j)\textbar P\_ij\textbar\textsuperscript{2}\ensuremath{\le}0. (7)
+
+Upper/upper summands cancel pairwise by Hermitian symmetry. All weighted sums absolutely converge, since \ensuremath{\sum}\_i i P\_ii\textless\ensuremath{\infty} on compact positive a (finite model rank with geometric-polynomial coefficient decay; equivalently the finite Schur size mean). Thus trace differentiation and cancellation are legitimate, not formal infinite matrix operations. The degree probability \ensuremath{\mu}\_a=\ensuremath{\sum}\textbar \ensuremath{\beta}\_k(a)\textbar\textsuperscript{2}\ensuremath{\delta}\_\{k/N\} has mean1 and E(Y\_a\ensuremath{\mathord{-}}p/N)\_+=S\_p/N decreasing in a. For arbitrary real thresholds interpolate linearly between grid points, so the exact degree distribution contracts in the standard convex order with increasing inward height a. This statement concerns this auxiliary genuine Blaschke probability, not a direct motion of the physical roots.
+
+However the integrated-tail monotonicity (7) and mean1 do not by themselves bound the moving diagonal in (1). An explicit abstract comparator on the same integer grid: for t=p/N\ensuremath{\in}{[}5/4,7/4{]}, prescribe \ensuremath{\nu}\_\{a\_p\}=(1/2)\ensuremath{\delta}\_0+(1/4)\ensuremath{\delta}\_t+(1/4)\ensuremath{\delta}\_\{4\ensuremath{\mathord{-}}t\}. Its mean is exactly1. As p and a\_p increase, the two upper atoms move toward common center 2; for every convex \ensuremath{\varphi}, \ensuremath{\varphi}(t)+\ensuremath{\varphi}(4\ensuremath{\mathord{-}}t) decreases on t\textless2. Thus all stop-loss tails contract. Linear interpolation of consecutive measures preserves this convex ordering. Yet \ensuremath{\nu}\_\{a\_p\}(\{p/N\})=1/4 at every p, with moving diagonal sum \ensuremath{\Theta}(N). This is not a Blaschke probability sequence or a native counterexample; it proves only that (7) as a monotonic scalar statement, even with exact grid and mean, is insufficient for the desired diagonal estimate. Individual occupations Q\_j are not asserted monotone in a (even elementary finite Blaschke examples may increase before decaying). A stronger actual special projection estimate or signed cancellation remains necessary.
+
+\subsubsection{4. Retrospective removal from a positive-time mixture of heated weak laws}
+
+Let the starting spectra be any deterministic U\_N, or random spectra by conditioning. Fix a compact nondegenerate interval {[}s\textsubscript{0},s\textsubscript{1}{]}\ensuremath{\subset}{[}0,\ensuremath{\infty}), s\textsubscript{1}\textgreater s\textsubscript{0}. Let \ensuremath{\mu}\_\{N,s\} be the uniformly rooted heat marginal at microscopic time s (normalized 4\ensuremath{\pi}\textsuperscript{2}s/N). Suppose the positive time mixture
+
+(s\textsubscript{1}\ensuremath{\mathord{-}}s\textsubscript{0})\^{}-1 \ensuremath{\int}\_\{s\textsubscript{0}\}\^{}\{s\textsubscript{1}\} \ensuremath{\mu}\_\{N,s\} ds \ensuremath{\Rightarrow} Sine\textsubscript{2}. (8)
+
+Then the initial weak common-origin law also converges to Sine\textsubscript{2}. This is weaker than assuming a specified heated fixed-s law in advance; it is not a claim that arbitrary time mixtures preserve microscopic law or that a different target is extreme.
+
+Proof: the previously audited dimension-free bounded Laplace heat modulus \textbar P\_hF\_\{N,f\}\ensuremath{\mathord{-}}F\_\{N,f\}\textbar\ensuremath{\le}C\_f\ensuremath{\surd}h gives equicontinuity for every fixed nonnegative smooth compact Laplace test over all s\ensuremath{\in}{[}0,s\textsubscript{1}{]}, by conditioning at the earlier time. Exact unit intensity gives uniform tightness. Rational-time diagonal extraction, countably many determining Laplace tests and equicontinuity give, from every subsequence, a further subsequence converging at every s to a weakly continuous family \ensuremath{\mu}\_s. These laws are all stationary, intensity\ensuremath{\le}1. For bounded continuous Laplace tests, dominated convergence in s implies average of \ensuremath{\mu}\_s over {[}s\textsubscript{0},s\textsubscript{1}{]} equals Sine\textsubscript{2}, by (8).
+
+We need extremality of Sine among stationary laws; a direct argument using only compact Laplace tests suffices. For F(\ensuremath{\xi})=exp(\ensuremath{\mathord{-}}\ensuremath{\langle}f,\ensuremath{\xi}\ensuremath{\rangle}) with f\ensuremath{\ge}0 smooth compact, the Sine covariance of F at two origins separated by x tends to zero as \textbar x\textbar\ensuremath{\to}\ensuremath{\infty}. Indeed for large separation the two supports are disjoint, joint Laplace Fredholm expansion has off-block sine kernel entries tending to zero uniformly (\textbar sin \ensuremath{\pi}d/(\ensuremath{\pi}d)\textbar\ensuremath{\le}1/(\ensuremath{\pi}\textbar d\textbar)). For each fixed determinant order its terms converge to the block determinant product, whose series factorizes; Hadamard gives a summable majorant k\^{}\{k/2\} (total support length)\^{}k/k! in the Fredholm expansion, since sine entries bounded by one. Thus covariance tends zero. Stationarity gives Var\_Sine(A\_T F)\ensuremath{\to}0 for spatial average A\_T F=T\^{}-1\ensuremath{\int}\textsubscript{0}\^{}T F(\ensuremath{\tau}\_x \ensuremath{\xi})dx, by the Cesàro integral of this bounded covariance, and mean E\_Sine F.
+
+For each s stationarity of \ensuremath{\mu}\_s gives E\_\{\ensuremath{\mu}\_s\} A\_T F=E\_\{\ensuremath{\mu}\_s\}F. Apply Jensen and the exact limiting mixture:
+
+(s\textsubscript{1}\ensuremath{\mathord{-}}s\textsubscript{0})\^{}-1 \ensuremath{\int}\_\{s\textsubscript{0}\}\^{}\{s\textsubscript{1}\}\textbar E\_\{\ensuremath{\mu}\_s\}F\ensuremath{\mathord{-}}E\_Sine F\textbar\textsuperscript{2} ds \ensuremath{\le} E\_Sine \textbar A\_T F\ensuremath{\mathord{-}}E\_Sine F\textbar\textsuperscript{2} \ensuremath{\to}0.
+
+Countably many determining F imply \ensuremath{\mu}\_s=Sine\textsubscript{2} for almost every s in the interval; weak continuity then gives it for every s there. Since the subsequence was arbitrary, for any fixed positive s\ensuremath{\in}{[}s\textsubscript{0},s\textsubscript{1}{]} the full heated sequence converges to Sine\textsubscript{2}. Apply the already independently audited fixed-positive-microscopic-time retrospective Sine\textsubscript{2} theorem (principal corrected source SHA \nolinkurl{f2cadd8fdca6e792165a3aff375f9e8949450907221d4c0e390d790e58da1248}) to obtain the initial weak law. The proof explicitly uses ergodicity of the target as verified by its Laplace mixing, not false general injectivity of mixture over arbitrary stationary laws.
+
+\paragraph{Time-mixture fourth-count UI transfers original pair UI}
+
+If in addition to (8), the mixed-time fourth powers of unit-window counts satisfy
+
+lim\_\{R\ensuremath{\to}\ensuremath{\infty}\} limsup\_\{N\ensuremath{\to}\ensuremath{\infty}\} (s\textsubscript{1}\ensuremath{\mathord{-}}s\textsubscript{0})\^{}-1 \ensuremath{\int}\_\{s\textsubscript{0}\}\^{}\{s\textsubscript{1}\} E\_\{\ensuremath{\mu}\_\{N,s\}\}{[}C\_1\^{}4 1\_\{C\_1\ensuremath{\ge}R\}{]} ds=0,
+
+then original unit-window second-count UI follows. Indeed the separately audited finite-N backward cluster moment comparison gives, uniformly 0\ensuremath{\le}s\ensuremath{\le}s\textsubscript{1} and large N,
+
+E\_\{\ensuremath{\mu}\_\{N,0\}\}{[}C\_1\textsuperscript{2} 1\_\{C\_1\ensuremath{\ge}R\}{]}\ensuremath{\le}C\_\{s\textsubscript{1}\} E\_\{\ensuremath{\mu}\_\{N,s\}\}{[}C\_1\^{}4 1\_\{C\_1\ensuremath{\ge}c\_\{s\textsubscript{1}\}\ensuremath{\surd}R\}{]}.
+
+Its layer-cake proof uses the deterministic block variance bound, the final window length O\_\{s\textsubscript{1}\}(\ensuremath{\surd}r), partition into O\_\{s\textsubscript{1}\}(\ensuremath{\surd}r) unit bins and the resulting one-count tail comparison P(C\textsubscript{0}\ensuremath{\ge}r)\ensuremath{\le}C r\^{}-1/2 E{[}C\_s 1\_\{C\_s\ensuremath{\ge}c\ensuremath{\surd}r\}{]}; constants uniform across the interval, valid after conditioning on random initial spectra as well. Integrate in s and apply the assumed mixed fourth UI. Original weak Sine from (8) plus original second UI gives canonical squared pulse UI (summable inverse-square weights over unit bins and Minkowski L\textsuperscript{2} tail), so V\_N\ensuremath{\to}8/3, hence J\textsubscript{2}\ensuremath{\to}\ensuremath{\mathord{-}}4/3 for the literal model with its exact matched/unmatched canonical identity. This is conditional; neither (8) nor the mixed fourth UI is established at the actual native pin. In particular the uniform time-averaged high-pass/derivative energy cap (5)--(6) does not imply either, and no pointwise or count UI inference from that cap is claimed.
+
+\subsubsection{Verification boundaries}
+
+The exact finite heat-character grouping and anti-reciprocal/R pole correction are prior independently checked native algebra (and hold all unitary spectra); the normalized Blaschke inner norm/degree identities are ordinary Parseval and winding. The model-space kernel is the established exact Schur--Cauchy projection. New ingredients in this companion are the complete moving-degree simplification (1)--(3), unconditional time-average integral estimate including vanishing-low-clock weights, radial finite-rank projection flux calculation, convex-order limitation and precise ergodic time-mixture removal. No claim is made of a first-ever mathematical observation about contractive projection flows, model spaces, or ergodicity. All scope is for bounded weak law unless an explicit moment hypothesis is stated.
+
+\subsubsection{5. Original weak Sine\textsubscript{2} alone fixes the positive-time AVERAGED heated high-pass pair energy (no pair UI)}
+
+There is a useful exact converse direction to interpreting time mixture. Assume only that the original uniformly rooted weak law tends to Sine\textsubscript{2}; no fourth/second count UI and no ordinary unheated pair equality is assumed. Then for every fixed positive interval 0\textless s\textsubscript{0}\textless s\textsubscript{1} and every nonnegative bounded continuous compact clock weight supported in (0,\ensuremath{\infty}),
+
+\ensuremath{\int}\_\{s\textsubscript{0}\}\^{}\{s\textsubscript{1}\} V\_\{N,w\}(s) ds \ensuremath{\to} (s\textsubscript{1}\ensuremath{\mathord{-}}s\textsubscript{0})\ensuremath{\int}\textsubscript{0}\ensuremath{\infty} w(t)min(t,1) dt. (9)
+
+The proof uses positive fixed-height degree probabilities and exact moving-height reparametrization, not a differentiation of a weak law. It thus differs from pointwise-in-s heat pair claims and does not imply unheated original pair UI.
+
+For each real h\textgreater0, \ensuremath{\nu}\_\{N,h\}=\ensuremath{\sum}\textbar \ensuremath{\beta}\_k(h)\textbar\textsuperscript{2}\ensuremath{\delta}\_\{k/N\} is the ordinary Blaschke degree probability. Its Laplace at any b\textgreater0 is Z\_N(h,b) by the exact coefficient normalization of §1. For b\textgreater h this is the bounded physical positive ratio at amplitudes h,b, hence original weak Sine\textsubscript{2} gives convergence by inverse-square tails and exact first intensity. For 0\textless b\textless h the exact self-inversive identity gives Z\_N(h,b)=Z\_N(b,h): the numerator radius e\^{}\{(h\ensuremath{\mathord{-}}b)/N\}\textgreater1 is reflected, and its modulus factor e\^{}\{2(h\ensuremath{\mathord{-}}b)\} changes the normalization e\^{}-2h to e\^{}-2b. At b=h both formulas continuous; one could rely on the already established one-radius Blaschke spectral criterion, which gives weak degree convergence at every fixed h with no pair UI. More explicitly the exact finite CUE ratio formula yields limiting Laplace transform (parameter 2b)
+
+L\_h(b)=e\^{}\{-2h\}+h\textsuperscript{2} (e\^{}\{-2h\}\ensuremath{\mathord{-}}e\^{}\{-2b\})/(b\textsuperscript{2}\ensuremath{\mathord{-}}h\textsuperscript{2}), b\textgreater0,
+
+with removable b=h. This is the same analytic expression from either swapped pair. Its normalized probability is explicitly
+
+\ensuremath{\nu}\_h = e\^{}\{-2h\}\ensuremath{\delta}\_0 + 1\_\{0\textless y\textless1\} 2h e\^{}\{-2h\}sinh(2hy) dy + 1\_\{y\ensuremath{\ge}1\} 2h sinh(2h)e\^{}\{-2hy\} dy. (10)
+
+To verify, partial fractions h\textsuperscript{2}/(b\textsuperscript{2}\ensuremath{\mathord{-}}h\textsuperscript{2})=h/2{[}(b\ensuremath{\mathord{-}}h)\^{}-1\ensuremath{\mathord{-}}(b+h)\^{}-1{]} and integration of exponentials for b\textgreater h give exactly the Laplace transform in (10), then analytic equality for all b\textgreater0. All density factors nonnegative; its integral plus atom is 1. Its mean is 1, either directly by integration or derivative L\_h'(0)=\ensuremath{\mathord{-}}2 (when b\ensuremath{\downarrow}0 use swapped formula L\_h=e\^{}-2b{[}1+O(b\textsuperscript{2}){]}). It has no positive atoms, in particular none at moving band edges. Finite \ensuremath{\nu}\_N,h have exact mean 1; therefore the weak probability convergence is also first-moment convergence and W\textsubscript{1} UI (alternatively the earlier theorem B derives this from intensity preservation). Identical weak probability/first mean convergence holds for the expected degree probability under Haar spectra by the exact finite CUE ratio benchmark. No finite higher degree moment bound is needed.
+
+For the positive term in (1), change h=2\ensuremath{\pi}\textsuperscript{2}s p/N exactly as in §2. With t=p/N, its time integral is
+
+\ensuremath{\int}\_\{h\_min\}\^{}\{h\_max\} {[}1/(4N\textsuperscript{2} sinh\textsuperscript{2}(h/N)){]} \ensuremath{\sum}\_p \textbar \ensuremath{\beta}\_p(h)\textbar\textsuperscript{2} {[}w(t)/(2\ensuremath{\pi}\textsuperscript{2}t){]} 1\_\{s\textsubscript{0}\ensuremath{\le}h/(2\ensuremath{\pi}\textsuperscript{2}t)\ensuremath{\le}s\textsubscript{1}\} dh,
+
+where h\_min=2\ensuremath{\pi}\textsuperscript{2}s\textsubscript{0}u\_0\textgreater0, h\_max=2\ensuremath{\pi}\textsuperscript{2}s\textsubscript{1}u\_1, and w supported {[}u\_0,u\_1{]}. The scalar prefactor converges uniformly to 1/(4h\textsuperscript{2}). At each fixed h, the bracket is a bounded test of \ensuremath{\nu}\_N,h, whose only possible discontinuities are the two positive interval edges t=h/(2\ensuremath{\pi}\textsuperscript{2}s\_i). Formula (10) has no atoms there, so weak convergence suffices. The exact probability mass one, h compact away 0 and fixed clock support dominate the integral. The limiting positive term is thus identical for the native hypothesized weak-Sine sequence and for Haar expectation.
+
+For the negative term use (3): N\^{}-2 \ensuremath{\sum}\_p w(t)\ensuremath{\sum}\_\{k\textgreater p\}(k\ensuremath{\mathord{-}}p)\textbar \ensuremath{\beta}\_k(a\_p)\textbar\textsuperscript{2}=N\^{}-1 \ensuremath{\sum}\_p w(t) E\_\{\ensuremath{\nu}\_\{N,a\_p\}\}{[}(Y\ensuremath{\mathord{-}}t)\_+{]}. Change h as above; its time integral is
+
+\ensuremath{\int}\_\{h\_min\}\^{}\{h\_max\} (1/N)\ensuremath{\sum}\_p {[}w(t)/(2\ensuremath{\pi}\textsuperscript{2}t){]} 1\_\{s\textsubscript{0}\ensuremath{\le}h/(2\ensuremath{\pi}\textsuperscript{2}t)\ensuremath{\le}s\textsubscript{1}\} E\_\{\ensuremath{\nu}\_\{N,h\}\}{[}(Y\ensuremath{\mathord{-}}t)\_+{]} dh.
+
+For each fixed h, W\textsubscript{1} convergence gives uniform t-convergence of stop-loss functions (their dependence on Y is 1-Lipschitz), and the Riemann sum of the limiting continuous-in-t function with only the interval-edge jumps converges. Stop-loss \ensuremath{\le}E Y=1 supplies an h-independent bound. (Equivalently the lower-tail term of (1) is bounded by t and passes even by ordinary weak probability convergence.) The universal/reference constants are independent of U. Thus integrated heated discrepancy has the same limit as under Haar heat, where it is exactly zero for each N by stationarity. This proves (9). All variable-height sums have been handled by the continuous change of variables, not by an unjustified interchange of limits along the diagonal p/N.
+
+The same result extends by truncation to the derivative weights of §2 (w(t)=O(t\^{}\{1+\ensuremath{\delta}\}) at zero and decaying at infinity), since the integral proof there bounds the omitted small/large frequency portions uniformly and they tend to zero. A weighted time average including the endpoint s=0 with weight s\textsuperscript{2} is also possible by first cutting off s\ensuremath{\le}\ensuremath{\varepsilon} and using (6) to bound that part by O\_w(\ensuremath{\varepsilon}\textsuperscript{3}+\ensuremath{\varepsilon}), then letting \ensuremath{\varepsilon}\ensuremath{\downarrow}0. Unweighted integration down to zero is not asserted.
+
+Combining (9) with §4, hypothetical heated weak Sine\textsubscript{2} for a time mixture (8) alone already enforces the time-averaged heated high-pass pair value. It still does NOT prove unheated pair UI/J\textsubscript{2} or local count UI, nor pointwise fixed-s pair energy convergence. The stronger conditional moment transfer in §4 is separate. This does not evaluate the actual native time-mixture weak law, which remains a decisive missing premise.
+
+\paragraph{Native signed-average requirement under the hypothetical weak time mixture alone}
+
+On the exact native tower, combine (8) with (9) at the canonical w and the separately audited complete W6 raw global formula (9) of \nolinkurl{native_fixed_micro_heat_lower_calendar_signed_reversal.md}. Its matched light/heavy truncation error O\_s(1/N) is uniform over this compact positive s interval (bounded \ensuremath{\kappa} and degree), and its universal raw pole-tail contribution is heat-independent +4/3. Consequently, if the actual heated weak time mixture were Sine\textsubscript{2}, the complete raw unmatched variable-contrast signed sum would necessarily satisfy
+
+(s\textsubscript{1}\ensuremath{\mathord{-}}s\textsubscript{0})\^{}-1 \ensuremath{\int}\_\{s\textsubscript{0}\}\^{}\{s\textsubscript{1}\} N\^{}-2 \ensuremath{\sum}\_p w(p/N)e\^{}\{-\ensuremath{\kappa}p(p+N\ensuremath{\mathord{-}}1)/N\textsuperscript{2}\} C\_un,p(t\_p,t\_p) ds \ensuremath{\to} \ensuremath{\mathord{-}}4/3.
+
+This implication does not need the additional fourth-count UI: (9) already fixes the averaged heated high-pass target from original weak Sine obtained via the time-mixture retrospective theorem. The lower-channel grouped signed sum likewise must average to zero. The earlier conditional limiting TWO-SINGLE sign measures rely on the original full ramp/plateau, which needs separate original pair UI (e.g.~mixed fourth UI); weak mixture alone does not furnish that. The actual averaged signed sum above is not evaluated here.
+
+
+% exact source 720b45787b66abc721868a3e61d5bcb1d1e28ad4e45c959181ea9a49878e91db
+\noindent\textbf{Exact audited companion proof.} \BgsSource{mathematics/fixed-map/native_microscopic_heat_positive_band_transport_radial_holder.md}{Proof source.}\par
+\subsection{Positive radial regularity and compact-band time transport of the actual microscopic Dyson trace energy}
+
+\subsubsection{Scope and input}
+
+Let U be any N-dimensional unitary, including repeated eigenvalues, and let V\_s=B\_\{4\ensuremath{\pi}\textsuperscript{2}s/N\}U be circular unitary heat, normalized E B\_t=e\^{}\{-t/2\}I. The literal fixed native odd family is an admissible initial U without changing its pin. Put c=2\ensuremath{\pi}\textsuperscript{2}, u\_p=p/N, D(z)=det(I\ensuremath{\mathord{-}}zU), r=e\^{}\{-a/N\}, and choose the genuine Blaschke B\_a(z)=overline({[}z\^{}N{]}D) r\^{}N D(z/r)/D(rz)=\ensuremath{\sum}\_\{k\ensuremath{\ge}0\}\ensuremath{\beta}\_k(a)z\^{}k with the same determinant phase for all positive a. Write \ensuremath{\mu}\_\{N,a\}=\ensuremath{\sum}\_k\textbar \ensuremath{\beta}\_k(a)\textbar\textsuperscript{2}\ensuremath{\delta}\_\{k/N\}. Parseval gives mass one and winding gives mean one. The exact already established full heated lower/upper character grouping, in \nolinkurl{positive_blaschke_moving_diagonal_time_average_and_radial_flux.md} equations (1)--(3), gives at every positive s and p\ensuremath{\ge}1 (a\_p=c s u\_p)
+
+E\textbar Tr V\_s\^{}p\textbar\textsuperscript{2} = \textbar \ensuremath{\beta}\_p(a\_p)\textbar\textsuperscript{2}/{[}4 sinh\textsuperscript{2}(a\_p/N){]} + N\ensuremath{\int}min(u\_p,v) \ensuremath{\mu}\_\{N,a\_p\}(dv). (1)
+
+Indeed its second term is p\ensuremath{\mathord{-}}\ensuremath{\sum}\_\{k\textless p\}(p\ensuremath{\mathord{-}}k)\textbar \ensuremath{\beta}\_k\textbar\textsuperscript{2}. The finite identity applies to each single p by the arbitrary compact weight version of that grouping. No trace moment estimate is assumed. The second term is between zero and N min(u\_p,1) by mass/mean one. Below we prove genuinely unconditional improved bounds on the FIRST term, not just its fixed-height Parseval mass. For w\ensuremath{\ge}0 write V\_\{N,w\}(s)=N\^{}-2\ensuremath{\sum}\_\{p\ensuremath{\ge}1\}w(u\_p)E\textbar Tr V\_s\^{}p\textbar\textsuperscript{2}.
+
+\subsubsection{1. Uniform radial H\textsuperscript{2} modulus from an elementary Herglotz estimate}
+
+For a\textgreater0 let H\_a(z)=(1/N)\ensuremath{\sum}\_j (1+r z u\_j)/(1\ensuremath{\mathord{-}}r z u\_j), where u\_j are the unit eigenvalues. It has positive real part on the disk, continuous on its closed boundary, and H\_a(0)=1. Self-inversivity or the ordinary phase derivative gives, on \textbar z\textbar=1,
+
+\ensuremath{\partial}\_a log B\_a(z)=\ensuremath{\mathord{-}}i Im H\_a(z). (2)
+
+This means B'\_a/B\_a, independent of logarithm choice. For example, putting A(w)=wD'(w)/D(w), self-inversion yields A(z/r)=N\ensuremath{\mathord{-}}overline(A(rz)), and B'\_a/B\_a={[}A(rz)\ensuremath{\mathord{-}}overline(A(rz)){]}/N=\ensuremath{\mathord{-}}i Im H\_a. If 0\textless a\textless b, \ensuremath{\delta}=b\ensuremath{\mathord{-}}a, write H=\ensuremath{\delta}\^{}-1\ensuremath{\int}\_a\^{}b H\_h dh. Then H again has positive real part and H(0)=1, and B\_b/B\_a=exp(\ensuremath{\mathord{-}}i\ensuremath{\delta} Im H) on the boundary. All derivatives and integrals are legitimate on compact positive a intervals (for fixed N all denominators have zeros outside the closed disk).
+
+For any such H and T\textgreater0, the analytic function H/(H+T) has nonnegative real part. On the boundary event \textbar H\textbar\ensuremath{\ge}T,
+
+Re{[}H/(H+T){]}=(\textbar H\textbar\textsuperscript{2}+T Re H)/\textbar H+T\textbar\textsuperscript{2}\ensuremath{\ge}\textbar H\textbar\textsuperscript{2}/(\textbar H\textbar+T)\textsuperscript{2}\ensuremath{\ge}1/4.
+
+Its real-part boundary mean is its value at zero, 1/(1+T). Thus normalized boundary measure of \{\textbar H\textbar\ensuremath{\ge}T\} is at most 4/(1+T). Layer cake and \textbar e\^{}\{ix\}\ensuremath{\mathord{-}}1\textbar\textsuperscript{2}\ensuremath{\le}min(4,x\textsuperscript{2}) show
+
+\textbar\textbar B\_b\ensuremath{\mathord{-}}B\_a\textbar\textbar\_\{H\textsuperscript{2}\}\textsuperscript{2} \ensuremath{\le} E min(4,\ensuremath{\delta}\textsuperscript{2}\textbar H\textbar\textsuperscript{2}) \ensuremath{\le} 4\ensuremath{\delta}\ensuremath{\int}\_0\^{}4 t\^{}-1/2 dt =16\ensuremath{\delta}. (3)
+
+This estimate is dimension-, spectrum- and height-uniform (positive heights only). Parseval is the exact equivalent \ensuremath{\ell}\textsuperscript{2} estimate on \ensuremath{\beta} vectors. In particular for every index set J and a,b\textgreater0,
+
+\ensuremath{\sum}\_\{p\ensuremath{\in}J\}\textbar \ensuremath{\beta}\_p(a)\textbar\textsuperscript{2} \ensuremath{\le} 2\ensuremath{\sum}\_\{p\ensuremath{\in}J\}\textbar \ensuremath{\beta}\_p(b)\textbar\textsuperscript{2}+32\textbar a\ensuremath{\mathord{-}}b\textbar. (4)
+
+The constant phase in B\_a must be common across heights; the specified normalization ensures that.
+
+\subsubsection{2. Unconditional pointwise compact clock band bound}
+
+Fix 0\textless s\textsubscript{0}\ensuremath{\le}s\ensuremath{\le}s\textsubscript{1}\textless\ensuremath{\infty} and a clock band r\ensuremath{\le}p/N\ensuremath{\le}2r, r\textgreater0 (here r denotes the clock-band scale, not the Blaschke radius in §1). Let I be its n positive integer indices, assumed nonempty; n\ensuremath{\le}Nr+2 and r\ensuremath{\ge}1/(2N). Their heights a\_p range in {[}A,B{]}={[}cs r,2cs r{]}. At dyadic depth j partition that interval into 2\^{}j half-open cells, assign each p to its cell and use its left endpoint a\_\{j,p\} (at B use the last cell). At depth zero all reps equal A. For J=ceil(log\textsubscript{2} max(1,n)), telescope \ensuremath{\beta}\_p(a\_p) through these reps down to depth J. The vector at depth zero has \ensuremath{\ell}\textsuperscript{2}(I) norm\textsuperscript{2} \ensuremath{\le}\ensuremath{\sum}\_\{k\ensuremath{\ge}1\}\textbar \ensuremath{\beta}\_k(A)\textbar\textsuperscript{2}=1\ensuremath{\mathord{-}}e\^{}-2A\ensuremath{\le}2A. At each depth j\ensuremath{\ge}1 the \ensuremath{\ell}\textsuperscript{2}(I) increment norm\textsuperscript{2} is at most the sum, over cells with indices, of the FULL \ensuremath{\ell}\textsuperscript{2} coefficient differences of the child/parent reps. By (3) this is \ensuremath{\le}16\ensuremath{\cdot}2\^{}j\ensuremath{\cdot}(B\ensuremath{\mathord{-}}A)/2\^{}j=16(B\ensuremath{\mathord{-}}A). The last residual \ensuremath{\ell}\textsuperscript{2}(I) norm\textsuperscript{2} is at most 16 n (B\ensuremath{\mathord{-}}A)2\^{}-J\ensuremath{\le}16(B\ensuremath{\mathord{-}}A). The triangle inequality in \ensuremath{\ell}\textsuperscript{2} now gives
+
+\ensuremath{\sum}\_\{p\ensuremath{\in}I\}\textbar \ensuremath{\beta}\_p(a\_p)\textbar\textsuperscript{2} \ensuremath{\le} C s r {[}1+log(2+Nr){]}\textsuperscript{2}. (5)
+
+No orthogonality of increments is needed or asserted. Inserting N\textsuperscript{2}sinh\textsuperscript{2}(a\_p/N)\ensuremath{\ge}a\_p\textsuperscript{2} into (1), and using n/N\ensuremath{\le}C r, proves
+
+V\_\{N,1\_\{{[}r,2r{]}\}\}(s) \ensuremath{\le} C\_\{s\textsubscript{0},s\textsubscript{1}\}\{r min(r,1)+r\^{}-1{[}1+log(2+Nr){]}\textsuperscript{2}\}. (6)
+
+For any bounded compact clock weight supported away from zero this gives, uniformly all spectra and fixed positive microscopic times in a compact interval,
+
+V\_\{N,w\}(s) \ensuremath{\le} C\_\{w,s\textsubscript{0},s\textsubscript{1}\}(1+log(2+N))\textsuperscript{2}. (7)
+
+This is an actual pointwise high-pass trace bound, unconditional even with arbitrary multiplicities, not a time average or an unheated pair cap. In particular it holds at the literal native pin. It is not asserted O(1), and does not control the zero-frequency end of the unweighted full Poisson variance.
+
+\subsubsection{3. Uniform weak-L\textsuperscript{2} microscopic time energy (stronger than just bounded time integral)}
+
+Fix E\ensuremath{\subset}{[}s\textsubscript{0},s\textsubscript{1}{]} Lebesgue measurable, \ensuremath{\delta}=\textbar E\textbar. For \ensuremath{\delta}=0 the integral is zero. Assume initially \ensuremath{\delta}\ensuremath{\le}1; constants can depend on the fixed time interval. Change variable a=cs u\_p separately in each positive first-term integral in (1). For a clock band {[}r,2r{]}, the Jacobian and N\^{}-2/{[}4sinh\textsuperscript{2}(a/N){]} give an upper factor C\_\{s\textsubscript{0},s\textsubscript{1}\}r\^{}-3, and all heights lie in {[}cs\textsubscript{0}r,2cs\textsubscript{1}r{]}, of length O(r). Let J(a)=\{p in band: a/(c u\_p)\ensuremath{\in}E\}. The integral of the first term is at most Cr\^{}-3\ensuremath{\int}\ensuremath{\sum}\_\{p\ensuremath{\in}J(a)\}\textbar \ensuremath{\beta}\_p(a)\textbar\textsuperscript{2} da. Partition this height interval into O(1+\ensuremath{\delta}\^{}-1/2) cells of lengths at most \ensuremath{\eta}=r\ensuremath{\surd}\ensuremath{\delta}, with left refs b. On a given cell, (4) applies pointwise even though J(a) varies. For each p, the set \{a:a/(c u\_p)\ensuremath{\in}E\} has length c u\_p \ensuremath{\delta}\ensuremath{\le}2cr\ensuremath{\delta}. Thus
+
+\ensuremath{\int}cell \ensuremath{\sum}\_\{p\ensuremath{\in}J(a)\}\textbar \ensuremath{\beta}\_p(b)\textbar\textsuperscript{2} da \ensuremath{\le} 2cr\ensuremath{\delta} \ensuremath{\sum}\_\{p\ensuremath{\ge}1\}\textbar \ensuremath{\beta}\_p(b)\textbar\textsuperscript{2} \ensuremath{\le} Cr\ensuremath{\delta} min(1,r),
+
+since all ref heights are O(r). Sum over cells, use min(1,r)\ensuremath{\le}r, and integrate the 32\ensuremath{\eta} error over the full height range. The result is O(r\textsuperscript{2}\ensuremath{\surd}\ensuremath{\delta}). The second term of (1) contributes at most C\ensuremath{\delta} r min(r,1). Consequently
+
+\ensuremath{\int}\_E V\_\{N,1\_\{{[}r,2r{]}\}\}(s)ds \ensuremath{\le} C\_\{s\textsubscript{0},s\textsubscript{1}\}\{\ensuremath{\delta} r min(r,1)+\ensuremath{\surd}\ensuremath{\delta}/r\}. (8)
+
+For \ensuremath{\delta}\textgreater1 subdivide the time interval into finitely many sets of lengths \ensuremath{\le}1, or use the same height partition with \ensuremath{\eta}=r and adjust the fixed interval constant. Compact clock weights therefore obey
+
+sup\_\{N,U\} \ensuremath{\int}\_E V\_\{N,w\}(s)ds \ensuremath{\le} C\_\{w,s\textsubscript{0},s\textsubscript{1}\}\ensuremath{\surd}\textbar E\textbar. (9)
+
+In particular the time measure has uniformly absolutely continuous integrals, not merely bounded total mass. Applied to E=\{s:V\_\{N,w\}(s)\textgreater L\}, (9) yields \textbar E\textbar\ensuremath{\le}C\textsuperscript{2}/L\textsuperscript{2}. Layer cake proves sup\_\{N,U\}\textbar\textbar V\_\{N,w\}\textbar\textbar\_\{L\^{}q({[}s\textsubscript{0},s\textsubscript{1}{]})\}\textless\ensuremath{\infty} for every 1\ensuremath{\le}q\textless2. There is no uniform L\textsuperscript{2} claim. This upper bound concerns Brownian expectation of a trace energy, not fourth counts of a sampled random spectrum.
+
+Both (7) and (9) extend to noncompact weights 0\ensuremath{\le}w(u)\ensuremath{\le}C min(u\^{}\{1+\ensuremath{\varepsilon}\},u\^{}-2) for some \ensuremath{\varepsilon}\textgreater0. Sum (6),(8) over dyadic bands {[}r,2r), r=2\^{}j, disregarding empty bands. At small r the singular term weighted by r\^{}\{1+\ensuremath{\varepsilon}\} is O(r\^{}\ensuremath{\varepsilon}); at large r the reference term weighted by r\^{}-2 is O(1/r), and the singular term O(r\^{}-3). The log\textsuperscript{2}(2+Nr) in (6) is \ensuremath{\le}C{[}log\textsuperscript{2}(2+N)+(log\_+ r)\textsuperscript{2}{]}. These summations converge uniformly; all noncompact energies are obtained by monotone convergence. In particular the result applies to zero-mean smooth pulses with rapidly decaying Fourier weights, e.g.~w(u)=u\textsuperscript{2} e\^{}-2bu. The low/high dyadic tails in (9) go to zero uniformly as their cutoff scales go to zero/infinity. It does NOT include a clock weight nonvanishing at zero.
+
+\subsubsection{4. Weak initial law determines the complete compact-band time-averaged heated trace energy}
+
+Suppose a sequence of initial deterministic spectra, with a single common uniform unfolded origin, converges weakly to a stationary counting process \ensuremath{\xi} (intensity at most one). The maintained TRACE2419 ordinary genuine Blaschke Fourier criterion (\nolinkurl{native_single_radius_blaschke_fourier_full_weak_criterion_and_schur_shape.md}, Theorem B) gives \ensuremath{\mu}\_\{N,a\}\ensuremath{\Rightarrow}\ensuremath{\mu}\_\{\ensuremath{\xi},a\} at EVERY fixed a\textgreater0, with no count UI. The limit is a probability on {[}0,\ensuremath{\infty}); its mean can be strictly below one. This does not obstruct (1), which uses only min(u,v), a bounded function of v for u compact. The same proof applies to random initial spectra after averaging their \ensuremath{\mu}\_\{N,a\} and conditioning (only expected initial intensity one is needed).
+
+Define the nonnegative spacetime trace measure on (0,\ensuremath{\infty})\^{}2
+
+\ensuremath{\nu}\_N(ds,du)=N\^{}-2 \ensuremath{\sum}\_\{p\ensuremath{\ge}1\} E\textbar Tr V\_s\^{}p\textbar\textsuperscript{2} \ensuremath{\delta}\_\{u\_p\}(du) ds.
+
+For every continuous compactly supported \ensuremath{\psi}(s,u) on this open quadrant, changing variable a=csu in (1) gives exactly \ensuremath{\nu}\_N(\ensuremath{\psi})=\ensuremath{\int}da {[}\ensuremath{\sum}\_\{p\ensuremath{\ge}1\} \ensuremath{\psi}(a/(c u\_p),u\_p)/(c u\_p)\ensuremath{\cdot}\textbar \ensuremath{\beta}\_p(a)\textbar\textsuperscript{2}/{[}4N\textsuperscript{2} sinh\textsuperscript{2}(a/N){]} +(1/N)\ensuremath{\sum}\_\{p\ensuremath{\ge}1\} \ensuremath{\psi}(a/(c u\_p),u\_p)/(c u\_p)\ensuremath{\cdot}\ensuremath{\int}min(u\_p,v)\ensuremath{\mu}\_\{N,a\}(dv){]}. All relevant heights and clocks range in fixed compact positive intervals. The first term converges at fixed a by weak \ensuremath{\mu} convergence and N\textsuperscript{2}sinh\textsuperscript{2}(a/N)\ensuremath{\to}a\textsuperscript{2}. For the second, the Riemann sum in u converges uniformly in v\ensuremath{\ge}0: min(u,v) is bounded and uniformly Lipschitz in the compact u interval, and \ensuremath{\psi} is uniformly continuous. The resulting u integral is a bounded continuous function of v, so fixed-a weak convergence applies again. All integrands are bounded by a fixed constant and vanish outside a fixed compact height interval; dominated convergence now proves the exact limit formula
+
+\ensuremath{\nu}\_\ensuremath{\xi}(\ensuremath{\psi})=\ensuremath{\int}\_0\^{}\ensuremath{\infty} da \{ \ensuremath{\int}\_\{u\textgreater0\} {[}\ensuremath{\psi}(a/(cu),u)/(4 c u a\textsuperscript{2}){]} \ensuremath{\mu}\_\{\ensuremath{\xi},a\}(du) +\ensuremath{\int}\_\{u\textgreater0\} {[}\ensuremath{\psi}(a/(cu),u)/(c u){]} {[}\ensuremath{\int}min(u,v)\ensuremath{\mu}\_\{\ensuremath{\xi},a\}(dv){]} du \}. (10)
+
+Every test coefficient in the first integral is extended by zero to u=0. Measurability follows either by the phase-increment characteristic formula of TRACE2419 or by pointwise weak limits of the measurable finite probabilities. In particular (10) gives a positive locally finite Radon measure, possibly with singular components in the u coordinate. It is the push-forward of the indicated positive measures by (a,u)\ensuremath{\mapsto}(a/(cu),u). It is not assumed to be a smooth function. By (9), its time marginal on any compact clock band has the same absolute continuity bound: approximate interval indicators from below by continuous test functions, and use outer regularity for measurable sets. Thus (10) holds also for \ensuremath{\psi}=1\_E(s)w(u) with bounded measurable time set in a fixed compact positive interval and continuous compact clock weight. Approximation by continuous time cutoffs and (9) controls the discarded measure uniformly (for general measurable E use Lebesgue regularity and bounded weight). This is a genuine weak continuity of an otherwise unbounded trace energy AFTER fixed positive time averaging, with no initial/terminal count UI and no assumed moment convergence. It does not assert weak continuity of the unheated trace energy.
+
+With the previous dyadic tails, the same time-averaged conclusion extends to continuous noncompact clock weights under the growth/decay envelope of §3. Also for any compact smooth \ensuremath{\psi}, the map \ensuremath{\xi}\ensuremath{\mapsto}\ensuremath{\nu}\_\ensuremath{\xi}(\ensuremath{\psi}) uses only bounded initial phase characteristic functions integrated against finite test kernels, as made explicit below.
+
+\subsubsection{5. Exact Sine\textsubscript{2} consequence, no fourth-count hypothesis}
+
+The maintained TRACE2441 explicit Sine reference is \ensuremath{\mu}\_\{Sine,a\}=e\^{}-2a \ensuremath{\delta}\_0+f\_a(v)dv, f\_a(v)=a(e\^{}-2a\textbar v\ensuremath{\mathord{-}}1\textbar\ensuremath{\mathord{-}}e\^{}-2a(v+1)) for v\textgreater0. Its survival g\_a(v) is 1\ensuremath{\mathord{-}}e\^{}-2a cosh(2av) on 0\ensuremath{\le}v\ensuremath{\le}1 and (1\ensuremath{\mathord{-}}e\^{}-4a)e\^{}-2a(v\ensuremath{\mathord{-}}1)/2 for v\ensuremath{\ge}1. Elementary integration on the two intervals gives for every u\textgreater0
+
+f\_a(u)/(4a\textsuperscript{2})+\ensuremath{\int}min(u,v)\ensuremath{\mu}\_\{Sine,a\}(dv)=min(u,1). (11)
+
+Use a=csu in (10). Thus \ensuremath{\nu}\_\{Sine\}(ds,du)=min(u,1) ds du, exactly the CUE ramp/plateau. If the ORIGINAL spectra converge weakly Sine\textsubscript{2}, then for every bounded time interval {[}s\textsubscript{0},s\textsubscript{1}{]}\ensuremath{\subset}(0,\ensuremath{\infty}) and compact continuous clock w away from zero,
+
+\ensuremath{\int}\_\{s\textsubscript{0}\}\^{}\{s\textsubscript{1}\} V\_\{N,w\}(s)ds \ensuremath{\to} (s\textsubscript{1}\ensuremath{\mathord{-}}s\textsubscript{0})\ensuremath{\int}w(u)min(u,1)du. (12)
+
+This needs neither original nor heated second/fourth count UI. If instead only the HEATED weak positive-time mixture is Sine\textsubscript{2}, the independently established retrospective mixture theorem first gives original weak Sine\textsubscript{2} (for a mixture interval not reduced to a point); then (12) follows. This proves conditional heated mixture compact-band pair energy agreement, including the canonical w on {[}5/4,7/4{]}, without the previously extra fourth-count hypothesis. It does NOT imply original pair UI or J\textsubscript{2}; a positive time averaging can erase rare overcrowding contributions to an unheated pair statistic. Weak Sine\textsubscript{2} or the heated weak mixture premise for the literal U\_N is NOT proved here. Nor does (12) itself imply the weak law. The unconditional actual bounds are (7),(9).
+
+\subsubsection{6. Actual finite-band cutoff for a time-averaged unbounded trace observable}
+
+For compact smooth \ensuremath{\psi}, define for v\ensuremath{\ge}0
+
+F(a,v)= \ensuremath{\psi}(a/(cv),v)/(4c v a\textsuperscript{2}) + \ensuremath{\int}\_\{u\textgreater0\} \ensuremath{\psi}(a/(cu),u)/(cu) min(u,v) du,
+
+with the first term zero at v=0. It is smooth, linear in v near zero, and constant C(a)=\ensuremath{\int}\ensuremath{\psi}(a/(cu),u)/c du for v above its compact u support. Extend F(a,v)\ensuremath{\mathord{-}}C(a) smoothly as a compactly supported function q(a,v) on the whole real v line: on a small negative interval use its exact linear formula near zero, multiply that formula by a smooth cutoff which is one near zero and zero below \ensuremath{\mathord{-}}1. Its derivatives of every fixed order are uniformly bounded on the relevant compact height interval {[}A\textsubscript{0},A\textsubscript{1}{]}, A\textsubscript{0}\textgreater0. The coefficient identity preceding (10), uniform Lipschitz Riemann error O\_\ensuremath{\psi}(N\^{}-1), and N\^{}-2sinh\^{}-2(a/N)=a\^{}-2+O(N\^{}-2) there imply
+
+\ensuremath{\nu}\_N(\ensuremath{\psi})=\ensuremath{\int}\_\{A\textsubscript{0}\}\^{}\{A\textsubscript{1}\}{[}C(a)+\ensuremath{\int}\_R \ensuremath{\widehat q}(a,t) \ensuremath{\Phi}\_\{N,a\}(t)dt{]} da + O\_\ensuremath{\psi}(N\^{}-1), (13)
+
+where \ensuremath{\Phi}\_\{N,a\}(t)=\ensuremath{\int}e\^{}\{2\ensuremath{\pi}itv\}\ensuremath{\mu}\_\{N,a\}(dv), and the Fourier convention is \ensuremath{\widehat q}(a,t)=\ensuremath{\int}e\^{}-2\ensuremath{\pi}itv q(a,v)dv. Fourier inversion is absolutely integrable; by at least three integrations by parts \ensuremath{\int}(1+\textbar t\textbar)\textbar{}\ensuremath{\widehat q}(a,t)\textbar dt is uniformly finite. This supplies a bounded initial characteristic-function representation of the averaged unbounded heat trace observable.
+
+On the actual literal family, the phase increment \ensuremath{\Phi}\_\{N,a\}(t) has the exact trace formula and upper/lower clock deletion estimates in TRACE2441 §§2--3 (\nolinkurl{native_explicit_sine_blaschke_fourier_profile_and_true_clock_band.md}). Namely uniformly for a\ensuremath{\in}{[}A\textsubscript{0},A\textsubscript{1}{]}, choose fixed 1\textless a\_*\textless\ensuremath{\surd}\ensuremath{\lambda} from TRACE113, and 0\textless \ensuremath{\kappa}\textless1/log a\_*. Removing all original clocks m\ensuremath{\le}\ensuremath{\kappa} log N costs O(\textbar t\textbar N\^{}\{\ensuremath{\mathord{-}}1+\ensuremath{\kappa} log a\_*\}) in the characteristic function, by the absolute geometric prefix trace cap. Removing m\textgreater(R+1)N with the smooth Fourier cutoff equal to one until RN costs O\_\{A\textsubscript{0},A\textsubscript{1}\}(\textbar t\textbar e\^{}-A\textsubscript{0}R), R\ensuremath{\ge}1, by the L\textsuperscript{1} Cauchy-kernel tail and exact intensity one (not an assumption on unheated high-frequency energy). These inequalities hold for all real t with displayed \textbar t\textbar{} growth by oriented interval integration. Combine the two deletions in the same real phase; its exponential still has modulus one. Inserting into (13) gives the actual error bound O\_\ensuremath{\psi}(N\^{}-1+N\^{}\{\ensuremath{\mathord{-}}1+\ensuremath{\kappa} log a\_*\}+e\^{}-A\textsubscript{0}R). Thus all native logarithmic clock echoes and remote high Fourier tails can be removed from this time-averaged compact-band heated ENERGY at vanishing / arbitrarily small cost even in the absence of an unheated moment cap. All that remains to evaluate is the bounded true deterministic characteristic function of the original Heisenberg band; no independent phases or modified unitary are substituted. The estimate does not evaluate that central band.
+
+\subsubsection{Evidence boundary}
+
+The exact input (1) is the separately established complete heat-character/Blaschke identity; the weak-law Fourier probability and explicit Sine density are prior TRACE2419/2441. New proofs here are the elementary Herglotz radial modulus (3), dyadic pointwise bound, arbitrary-set weak-L\textsuperscript{2} time bound, full positive spacetime transport and its UI-free Sine consequence, and quantitative reduction of averaged heat energy to the actual bounded finite trace band. Finite tests and Lean kernels cover algebraic and numerical constituents only. No originality priority is claimed for the classical Herglotz weak estimate or general dyadic argument. No original weak Sine\textsubscript{2}, original pair law or J\textsubscript{2} is asserted.
+
+
+\endgroup

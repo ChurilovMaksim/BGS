@@ -1,5 +1,7 @@
 # BGS research brief
 
+Three independently scoped actual slow-heated separation, exact Poisson/full one-ratio heat and positive moving transport/time-mixture results; literal all-odd common-origin microscopic Sine2 and J2 remain open.
+
 Six independently scoped fixed-difference echo, wide heat, CMV depth, native coherent mask, fixed-microscopic calendar and slow diffeomorphism results; literal all-odd common-origin microscopic Sine2 and J2 remain open.
 
 General genuine fixed-positive-microscopic-time retrospective Sine₂ and controlled common-target injectivity: terminal overcrowding forces global subGaussian limiting ratio growth, giving mixed free PDE backward uniqueness; independently audited backward finite-N moment/UI transfer. Native fixed-s heated Sine₂/fourth UI and original J2/BGS remain open.
