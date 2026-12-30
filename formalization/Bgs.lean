@@ -1683,3 +1683,8 @@ import Bgs.NativeCriticalCodeOperatorEscapeFinite
 import Bgs.HeatedDiffractionConeFinite
 import Bgs.RealNoiseCenteredBridgeFinite
 import Bgs.NativeCenteredWeylPackingFinite
+import Bgs.NativePlanckContactResonanceFinite
+import Bgs.NativeGenuineFixedTimeFinite
+import Bgs.DysonSignedDeletionFinite
+import Bgs.UngaugedSubspacingResolventFinite
+import Bgs.GeneralWeylResonanceFinite

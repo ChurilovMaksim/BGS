@@ -1,0 +1,94 @@
+[
+  {
+    "claim": "BGS-TRACE-2510",
+    "path": "computations/verification/verify_deletion_extended_sine.py",
+    "sha256": "f8a9bbf4db288d4399a6a2351094feab07727e5f38cbe8d09bf8dd1a6b598599",
+    "mode": "positive-normal-dynamics-1-verify_deletion_extended_sine",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"scope\": \"finite Fourier and independent Slater-chain identities, not the limiting dynamics\",\n  \"counts\": {\n    \"adversarial_count_interpolation\": 1206,\n    \"all_cotangent_multipliers\": 134,\n    \"binning_signed_far_error\": 1206,\n    \"discrete_hilbert_norm\": 1206,\n    \"exterior_ground_total\": 5,\n    \"nearest_removal_l2\": 134,\n    \"odd_circle_positive_transition\": 15,\n    \"reduced_palm_quadratic_repulsion\": 2010,\n    \"semigroup_wedge\": 5,\n    \"stationary_conditional_gram\": 15,\n    \"three_slice_common_system_occupations\": 180,\n    \"two_origin_cross_kernel_parseval\": 45,\n    \"wrong_occupied_time_sign_negative\": 1\n  },\n  \"errors\": {\n    \"joint_occupation\": 6.38378239159465e-16\n  },\n  \"wrong_growth_sign_witnesses\": 180\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2510",
+    "path": "computations/verification/verify_deletion_extended_sine.py",
+    "sha256": "f8a9bbf4db288d4399a6a2351094feab07727e5f38cbe8d09bf8dd1a6b598599",
+    "mode": "positive-repeat-dynamics-1-verify_deletion_extended_sine",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"scope\": \"finite Fourier and independent Slater-chain identities, not the limiting dynamics\",\n  \"counts\": {\n    \"adversarial_count_interpolation\": 1206,\n    \"all_cotangent_multipliers\": 134,\n    \"binning_signed_far_error\": 1206,\n    \"discrete_hilbert_norm\": 1206,\n    \"exterior_ground_total\": 5,\n    \"nearest_removal_l2\": 134,\n    \"odd_circle_positive_transition\": 15,\n    \"reduced_palm_quadratic_repulsion\": 2010,\n    \"semigroup_wedge\": 5,\n    \"stationary_conditional_gram\": 15,\n    \"three_slice_common_system_occupations\": 180,\n    \"two_origin_cross_kernel_parseval\": 45,\n    \"wrong_occupied_time_sign_negative\": 1\n  },\n  \"errors\": {\n    \"joint_occupation\": 6.38378239159465e-16\n  },\n  \"wrong_growth_sign_witnesses\": 180\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2510",
+    "path": "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/dynamics-1-verify_deletion_extended_sine-original-verify_deletion_extended_sine.py.txt",
+    "sha256": "6db2a1fa995220eb7f92347678f721b7d7ff8499f5fb8a2cee20954d2dc65a77",
+    "mode": "original-normal-dynamics-1-verify_deletion_extended_sine",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"scope\": \"finite Fourier and independent Slater-chain identities, not the limiting dynamics\",\n  \"counts\": {\n    \"adversarial_count_interpolation\": 1206,\n    \"all_cotangent_multipliers\": 134,\n    \"binning_signed_far_error\": 1206,\n    \"discrete_hilbert_norm\": 1206,\n    \"exterior_ground_total\": 5,\n    \"nearest_removal_l2\": 134,\n    \"odd_circle_positive_transition\": 15,\n    \"reduced_palm_quadratic_repulsion\": 2010,\n    \"semigroup_wedge\": 5,\n    \"stationary_conditional_gram\": 15,\n    \"three_slice_common_system_occupations\": 180,\n    \"two_origin_cross_kernel_parseval\": 45,\n    \"wrong_occupied_time_sign_negative\": 1\n  },\n  \"errors\": {\n    \"joint_occupation\": 6.38378239159465e-16\n  },\n  \"wrong_growth_sign_witnesses\": 180\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2510",
+    "path": "computations/verification/verify_deletion_extended_sine.py",
+    "sha256": "f8a9bbf4db288d4399a6a2351094feab07727e5f38cbe8d09bf8dd1a6b598599",
+    "mode": "optimizer-refusal-dynamics-1-verify_deletion_extended_sine-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_deletion_extended_sine.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2510",
+    "path": "computations/verification/verify_deletion_extended_sine.py",
+    "sha256": "f8a9bbf4db288d4399a6a2351094feab07727e5f38cbe8d09bf8dd1a6b598599",
+    "mode": "optimizer-refusal-dynamics-1-verify_deletion_extended_sine-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_deletion_extended_sine.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2510",
+    "path": "computations/verification/verify_deletion_extended_sine.py",
+    "sha256": "f8a9bbf4db288d4399a6a2351094feab07727e5f38cbe8d09bf8dd1a6b598599",
+    "mode": "optimizer-refusal-dynamics-1-verify_deletion_extended_sine-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_deletion_extended_sine.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2510",
+    "path": "computations/verification/verify_deletion_extended_sine.py",
+    "sha256": "f8a9bbf4db288d4399a6a2351094feab07727e5f38cbe8d09bf8dd1a6b598599",
+    "mode": "optimizer-refusal-dynamics-1-verify_deletion_extended_sine-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_deletion_extended_sine.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2510",
+    "path": "formalization/Bgs/DysonSignedDeletionFinite.lean",
+    "sha256": "83a8259192cc79bbabbdaeae1674e7df2af419003f6f85c9ea3b58a1a678be2f",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2510",
+    "path": "formalization/Bgs/DysonSignedDeletionFinite.lean",
+    "sha256": "83a8259192cc79bbabbdaeae1674e7df2af419003f6f85c9ea3b58a1a678be2f",
+    "mode": "lean-axiom-probe",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.DysonSignedDeletionFinite.arbitrary_marks_interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.DysonSignedDeletionFinite.arbitrary_subset_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.DysonSignedDeletionFinite.common_path_product_error' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.DysonSignedDeletionFinite.occupied_empty_exponential' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.DysonSignedDeletionFinite.pair_dissipation' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": "",
+    "exact_appended_probe": "#print axioms Bgs.DysonSignedDeletionFinite.arbitrary_marks_interpolation\n#print axioms Bgs.DysonSignedDeletionFinite.arbitrary_subset_rows\n#print axioms Bgs.DysonSignedDeletionFinite.common_path_product_error\n#print axioms Bgs.DysonSignedDeletionFinite.occupied_empty_exponential\n#print axioms Bgs.DysonSignedDeletionFinite.pair_dissipation\n",
+    "probe_sha256": "98d73f32e1e6a06e2ab86894926e0e29db015f523515d5dd33161cf31d0ef247"
+  }
+]

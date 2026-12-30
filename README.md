@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2444 registered claims; latest TRACE: BGS-TRACE-2507.**
-Proved at stated scope: 2373; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2449 registered claims; latest TRACE: BGS-TRACE-2512.**
+Proved at stated scope: 2378; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2512](mathematics/fixed-map/registration_trace_2512.md) | General subcubic Weyl-aperture normalized resonance law and natural absorption clock | proved |
+| [BGS-TRACE-2511](mathematics/fixed-map/registration_trace_2511.md) | Ungauged physical subspacing resolvent stability for static native real-unitary noise | proved |
+| [BGS-TRACE-2510](mathematics/fixed-map/registration_trace_2510.md) | Sparse signed Dyson deletion and stationary extended-Sine comparators carrying arbitrary initial diffraction excess | proved |
+| [BGS-TRACE-2509](mathematics/fixed-map/registration_trace_2509.md) | Certified finite tower canonical excess at genuine clock-independent microscopic Dyson time | proved |
+| [BGS-TRACE-2508](mathematics/fixed-map/registration_trace_2508.md) | Native Planck-contact resonance angular dissipation and radial delocalization | proved |
 | [BGS-TRACE-2507](mathematics/fixed-map/registration_trace_2507.md) | Native centered Planck contact: Weyl tangent energy, finite Heisenberg packing and recurring late bands | proved |
 | [BGS-TRACE-2506](mathematics/fixed-map/registration_trace_2506.md) | Conditional real-noise preservation of the unbounded native canonical statistic from source crowding | proved |
 | [BGS-TRACE-2505](mathematics/fixed-map/registration_trace_2505.md) | Deterministic diffraction defect cone with local uniform agreement at every positive Dyson time | proved |
@@ -139,11 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2499](mathematics/fixed-map/registration_trace_2499.md) | Dense all-dates native contact transform and static holomorphic Gabor perturbation | proved |
 | [BGS-TRACE-2498](mathematics/fixed-map/registration_trace_2498.md) | Full untwirled native relative-aperture return and critical-code escape at all admissible apertures | proved |
 | [BGS-TRACE-2497](mathematics/fixed-map/registration_trace_2497.md) | Clock-averaged erasure of prespecified asynchronous contact graphs in exact native Gabor pair words | proved |
-| [BGS-TRACE-2496](mathematics/fixed-map/registration_trace_2496.md) | Superexponential conditioning barrier for universal compact-band signed heat filters | proved |
-| [BGS-TRACE-2495](mathematics/fixed-map/registration_trace_2495.md) | Sharp mass-transport threshold for backward circular Dyson overcrowding | proved |
-| [BGS-TRACE-2494](mathematics/fixed-map/registration_trace_2494.md) | All-level native Gaussian coherence dichotomy and thermal aperture ladder | proved |
-| [BGS-TRACE-2493](mathematics/fixed-map/registration_trace_2493.md) | Universal reciprocal-clock heat cancellation and positive Green tomography | proved |
-| [BGS-TRACE-2492](mathematics/fixed-map/registration_trace_2492.md) | Actual W6 Schur-projected matched evaluation for the heated finite multi-ratio frame | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

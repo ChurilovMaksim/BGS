@@ -1,5 +1,20 @@
 # Claim ledger
 
+## 2026-12-30: Native resonance, finite heat, signed Dyson deletion and ungauged resolvents
+
+**BGS-TRACE-2508 (proved):** [Native Planck-contact resonance angular dissipation and radial delocalization](../mathematics/fixed-map/registration_trace_2508.md). At native Gaussian contact aperture the algebraically counted damped modes have an explicit angular dissipation law and radially delocalized total mass, also with the stated scalar centering. This is a fixed physical open-operator result; it is not the unitary Sine₂ law or a widest-resonance bound.
+
+**BGS-TRACE-2509 (proved):** [Certified finite tower canonical excess at genuine clock-independent microscopic Dyson time](../mathematics/fixed-map/registration_trace_2509.md). On the stated finite native odd tower through exponent 31 the expected canonical band exceeds 6.2 simultaneously for every common microscopic heat age in [0.02,0.04]; the source also proves its separate finite adaptive excess through exponent 33. These are concrete finite native bounds, not statements along the unbounded tower.
+
+**BGS-TRACE-2510 (proved):** [Sparse signed Dyson deletion and stationary extended-Sine comparators carrying arbitrary initial diffraction excess](../mathematics/fixed-map/registration_trace_2510.md). For constructed deterministic native-short-trace comparators with arbitrary positive-axis unheated excess, genuine perturbed circular Dyson paths at one common uniform origin have the stationary extended-Sine finite-time laws stated in the proof. Deletion uses a signed force cancellation, not a dimension-free bound on absolute forces. No identification of the physical native map or full path-space tightness is asserted.
+
+**BGS-TRACE-2511 (proved):** [Ungauged physical subspacing resolvent stability for static native real-unitary noise](../mathematics/fixed-map/registration_trace_2511.md). The mean and second moment of the physical, ungauged true-unitary resolvent difference obey the stated relative bounds in the original basis, including a dimension-free Loewner inequality at the designated shrinking subspacing scales for static real Gabor noise. This stability result does not imply a native level-spacing distribution or unconditional canonical energy evaluation.
+
+**BGS-TRACE-2512 (proved):** [General subcubic Weyl-aperture normalized resonance law and natural absorption clock](../mathematics/fixed-map/registration_trace_2512.md). For any admissible fixed nonnegative Schwartz aperture and radii R tending to infinity with R=o(N^(2/3)), the true native resonance angular damping mass tends to Haar with explicit total c_b, and centered mass to c_b−a_b. The natural absorption clock is mR²/N². No uniformity at or above the endpoint, full unitary gap, or Sine₂ law follows.
+
+Independent reviews: [evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230](../evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/README.md).
+
+
 ## 2026-12-30: Native contact, noise transport, off-shell heat and law-level distinctions
 
 **BGS-TRACE-2499 (proved):** [Dense all-dates native contact transform and static holomorphic Gabor perturbation](../mathematics/fixed-map/registration_trace_2499.md). The native signed dense contact transform and the static complex Gaussian holomorphic echo preserve the weighted unbounded native band in the stated normalized sense. The independent all-dates label model and the real unitary perturbation are distinct. No value of the underlying native band or unheated Sine₂ law is inferred.

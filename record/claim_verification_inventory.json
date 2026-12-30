@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "ebc122117ac53ac47953c01deebae80cc806fda9",
+  "source_blob_sha": "f733ef55baad34f7657a39e253476f942ca3a722",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -98311,6 +98311,256 @@
       ],
       "receipt_counts": {
         "evidence": 15,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2508",
+      "title": "Native Planck-contact resonance angular dissipation and radial delocalization",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "At native Gaussian contact aperture the algebraically counted damped modes have an explicit angular dissipation law and radially delocalized total mass, also with the stated scalar centering. This is a fixed physical open-operator result; it is not the unitary Sine₂ law or a widest-resonance bound.",
+      "evidence": [
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/MANIFEST.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/finite_replay.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/canonical_render.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/README.md",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/verifier_adaptations.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/audits/resonance-audit_planck_resonance.md",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/audits/resonance-native_planck_resonance_analytic_audit.md",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/audits/resonance-planck_damped_bare_resonance.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/audits/resonance-verify_planck_damped_bare_resonance.py.txt",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/resonance-1-attachment-finite.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/resonance-1-attachment-guard-O.log",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/resonance-1-attachment-guard-OO.log",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/resonance-1-attachment-guard-env.log",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/resonance-1-attachment-independent--audit_planck_resonance.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/resonance-1-attachment-independent--audit_planck_resonance.md",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/resonance-1-attachment-independent--audit_planck_resonance.py.txt",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/resonance-1-attachment-independent--planck_damped_bare_resonance.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/resonance-1-attachment-independent--verify_planck_damped_bare_resonance.py.txt",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/resonance-1-attachment-lean.log",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/resonance-1-attachment-manifest.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/resonance-1-manifest.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/resonance-1-verify_native_planck_contact_resonance-original-verify_native_planck_contact_resonance.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_planck_contact_resonance.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePlanckContactResonanceFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 22,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2509",
+      "title": "Certified finite tower canonical excess at genuine clock-independent microscopic Dyson time",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "On the stated finite native odd tower through exponent 31 the expected canonical band exceeds 6.2 simultaneously for every common microscopic heat age in [0.02,0.04]; the source also proves its separate finite adaptive excess through exponent 33. These are concrete finite native bounds, not statements along the unbounded tower.",
+      "evidence": [
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/MANIFEST.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/finite_replay.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/canonical_render.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/README.md",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/verifier_adaptations.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/audits/finiteheat-audit_genuine_native_fixed_heat.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/audits/finiteheat-audit_genuine_native_fixed_heat.md",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/audits/finiteheat-audit_genuine_native_fixed_heat.py.txt",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/audits/finiteheat-native_fixed_time_heat_excess_audit.md",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/finiteheat-1-attachment-NativeGenuineFixedTimeFinite_receipt.txt",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/finiteheat-1-attachment-native_fixed_time_manifest.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/finiteheat-1-attachment-native_fixed_time_replay.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/finiteheat-1-manifest.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/finiteheat-1-verify_native_genuine_fixed_time-original-verify_native_genuine_fixed_time.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_genuine_fixed_time.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGenuineFixedTimeFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 14,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2510",
+      "title": "Sparse signed Dyson deletion and stationary extended-Sine comparators carrying arbitrary initial diffraction excess",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For constructed deterministic native-short-trace comparators with arbitrary positive-axis unheated excess, genuine perturbed circular Dyson paths at one common uniform origin have the stationary extended-Sine finite-time laws stated in the proof. Deletion uses a signed force cancellation, not a dimension-free bound on absolute forces. No identification of the physical native map or full path-space tightness is asserted.",
+      "evidence": [
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/MANIFEST.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/finite_replay.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/canonical_render.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/README.md",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/verifier_adaptations.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/audits/dynamics-audit_counter_multitime_independent.md",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/audits/dynamics-independent_common_origin_dynamics_audit.md",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/audits/dynamics-independent_dyson_deletion_audit.md",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/dynamics-1-attachment-README.md",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/dynamics-1-attachment-audit_counter_multitime_independent.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/dynamics-1-attachment-audit_counter_multitime_independent.md",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/dynamics-1-attachment-audit_counter_multitime_independent.py.txt",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/dynamics-1-attachment-independent_common_origin_dynamics_audit.md",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/dynamics-1-attachment-independent_dyson_deletion_audit.md",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/dynamics-1-attachment-lean_receipt.txt",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/dynamics-1-attachment-manifest.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/dynamics-1-attachment-numerical_receipt.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/dynamics-1-manifest.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/dynamics-1-verify_deletion_extended_sine-original-verify_deletion_extended_sine.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_deletion_extended_sine.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/DysonSignedDeletionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 19,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2511",
+      "title": "Ungauged physical subspacing resolvent stability for static native real-unitary noise",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "The mean and second moment of the physical, ungauged true-unitary resolvent difference obey the stated relative bounds in the original basis, including a dimension-free Loewner inequality at the designated shrinking subspacing scales for static real Gabor noise. This stability result does not imply a native level-spacing distribution or unconditional canonical energy evaluation.",
+      "evidence": [
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/MANIFEST.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/finite_replay.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/canonical_render.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/README.md",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/verifier_adaptations.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/audits/resolvent-audit_ungauged_resolvent.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/audits/resolvent-audit_ungauged_resolvent.md",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/audits/resolvent-audit_ungauged_resolvent.py.txt",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/audits/resolvent-native_ungauged_resolvent_audit.md",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/resolvent-1-attachment-UngaugedSubspacingResolventFinite.log",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/resolvent-1-attachment-resolvent-evidence.sha256",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/resolvent-1-attachment-resolvent_finite.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/resolvent-1-manifest.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/resolvent-1-verify_native_ungauged_physical_resolvents-original-verify_native_ungauged_physical_resolvents.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_ungauged_physical_resolvents.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/UngaugedSubspacingResolventFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 14,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2512",
+      "title": "General subcubic Weyl-aperture normalized resonance law and natural absorption clock",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For any admissible fixed nonnegative Schwartz aperture and radii R tending to infinity with R=o(N^(2/3)), the true native resonance angular damping mass tends to Haar with explicit total c_b, and centered mass to c_b−a_b. The natural absorption clock is mR²/N². No uniformity at or above the endpoint, full unitary gap, or Sine₂ law follows.",
+      "evidence": [
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/MANIFEST.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/finite_replay.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/canonical_render.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/README.md",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/verifier_adaptations.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/audits/general-audit_general_subcubic.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/audits/general-audit_general_subcubic.md",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/audits/general-audit_general_subcubic.py.txt",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/general-1-attachment-general_resonance_guard-O.log",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/general-1-attachment-general_resonance_guard-OO.log",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/general-1-attachment-general_resonance_guard_env.log",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/general-1-attachment-general_resonance_manifest.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/general-1-attachment-general_weyl_resonance_finite.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/general-1-attachment-general_weyl_resonance_lean.log",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/general-1-manifest.json",
+        "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/general-1-verify_general_weyl_resonance-original-verify_general_weyl_resonance.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_general_weyl_resonance.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/GeneralWeylResonanceFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 16,
         "verifiers": 1,
         "formalization": 1
       },

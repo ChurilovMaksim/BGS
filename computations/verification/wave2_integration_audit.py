@@ -176,6 +176,11 @@ def check_external_epoch(root, epoch):
     allowed.add('EXT-VV-2009-CAROUSEL-TERMINAL')
     allowed.add('EXT-CEPA-LEPINGLE-2001-CIRCULAR-STRONG')
     allowed.add('EXT-FAURE-TSUJII-2013-FIXED-MODE')
+    allowed.add('EXT-KATORI-TANEMURA-2009-EXTENDED-SINE-KERNEL')
+    allowed.add('EXT-BORODIN-2009-EYNARD-MEHTA-MEASURE')
+    allowed.add('EXT-BORODIN-RAINS-2005-EYNARD-MEHTA-FINITE')
+    allowed.add('EXT-LINDVALL-1999-STRASSEN-ORDER-COUPLING')
+    allowed.add('EXT-LYONS-2014-DPP-DOMINATION')
     allowed.add('EXT-TRACY-WIDOM-1994-FINITE-HERMITE-PROJECTION')
     allowed.add('EXT-LEVY-MAIDA-2011-NORMALIZED-UNITARY-BROWNIAN')
     allowed.add('EXT-BREZIN-HIKAMI-1998-FINITE-EXTERNAL-SOURCE')
@@ -292,6 +297,16 @@ def check_external_epoch(root, epoch):
     require(hashlib.sha256(json.dumps(new_contract,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()=='682dd999ca6f163e80d5e7a1135c1b433b8f4043b3d7e7c2017b90f65489ab04','newly admitted exact narrow contract differs: EXT-LEVY-MAIDA-2011-NORMALIZED-UNITARY-BROWNIAN')
     new_contract={name:value for name,value in active['EXT-TRACY-WIDOM-1994-FINITE-HERMITE-PROJECTION'].items() if name!='metadata_audit'}
     require(hashlib.sha256(json.dumps(new_contract,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()=='da59013b18e80064f47c6a4bedde9d131c0e209e3e7188d2b001f4e0b4bdfb01','newly admitted exact narrow contract differs: EXT-TRACY-WIDOM-1994-FINITE-HERMITE-PROJECTION')
+    new_contract={name:value for name,value in active['EXT-LYONS-2014-DPP-DOMINATION'].items() if name!='metadata_audit'}
+    require(hashlib.sha256(json.dumps(new_contract,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()=='5be8855a1dbc9d479e257d9b238462d87b4ecd7f3551f5bf5551097ab10951eb','newly admitted exact narrow contract differs: EXT-LYONS-2014-DPP-DOMINATION')
+    new_contract={name:value for name,value in active['EXT-LINDVALL-1999-STRASSEN-ORDER-COUPLING'].items() if name!='metadata_audit'}
+    require(hashlib.sha256(json.dumps(new_contract,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()=='4e7cd95742bbbbd2d0825a30b797fadc00e660df2a1497c62f83accd2b302bb7','newly admitted exact narrow contract differs: EXT-LINDVALL-1999-STRASSEN-ORDER-COUPLING')
+    new_contract={name:value for name,value in active['EXT-BORODIN-RAINS-2005-EYNARD-MEHTA-FINITE'].items() if name!='metadata_audit'}
+    require(hashlib.sha256(json.dumps(new_contract,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()=='d07e7be7a23598fbc9c6f5c1127b5004eb716ae26c1daae31db107209c048e83','newly admitted exact narrow contract differs: EXT-BORODIN-RAINS-2005-EYNARD-MEHTA-FINITE')
+    new_contract={name:value for name,value in active['EXT-BORODIN-2009-EYNARD-MEHTA-MEASURE'].items() if name!='metadata_audit'}
+    require(hashlib.sha256(json.dumps(new_contract,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()=='525040bff2f5fb2814dd74c933180310d00a1f5d862508c71d401830c9c24436','newly admitted exact narrow contract differs: EXT-BORODIN-2009-EYNARD-MEHTA-MEASURE')
+    new_contract={name:value for name,value in active['EXT-KATORI-TANEMURA-2009-EXTENDED-SINE-KERNEL'].items() if name!='metadata_audit'}
+    require(hashlib.sha256(json.dumps(new_contract,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()=='76416963b823d3e38f25db48737119dbc03c5bcf08a674aed37aa5c2a427488e','newly admitted exact narrow contract differs: EXT-KATORI-TANEMURA-2009-EXTENDED-SINE-KERNEL')
     amended={}
     for row in external_amendments(root):
         require(isinstance(row,dict) and

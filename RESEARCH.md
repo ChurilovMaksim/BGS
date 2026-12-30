@@ -1,5 +1,7 @@
 # BGS research brief
 
+Five independently reviewed results on native damped resonances, genuine finite Brownian time, signed Dyson deletion, mixed resolvent stability and general Weyl apertures. Finite native, asymptotic native operator-level and deterministic comparison statements are kept distinct; literal BGS remains open.
+
 Reviewed native contact/noise transport, Planck obstruction, off-shell heat identities and bounded crystallization. Scope stays individual to each theorem; no native Sine2 or signed J2 evaluation.
 
 Six independently audited results: universal reciprocal heat and tomography; all-level Gaussian coherence; sharp backward count-moment threshold with deterministic comparator; signed heat filter conditioning; native contact erasure; and full untwirled relative-aperture return. The literal fixed-strength weak Sine2 and signed J2 remain open.
