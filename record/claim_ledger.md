@@ -1,5 +1,61 @@
 # Claim ledger
 
+## 2026-12-30: Native operator observability, positive circular heat, finite Riesz teeth and marked profiles
+
+**BGS-TRACE-2526 (proved):** [Macroscopic Weyl observation on native unmeasured trajectories and phase bands](../mathematics/fixed-map/registration_trace_2526.md). Every sufficiently large native dimension and every stated radius up to a fixed fraction of dimension obey the original translated logarithmic-window Weyl tail estimate. It is not a two-level eigenphase law.
+
+**BGS-TRACE-2527 (proved):** [Genuine temporal Gabor heat and optimal all-intensity relaxation](../mathematics/fixed-map/registration_trace_2527.md). The actual annealed product shares each date’s kick between the two legs and resamples between dates. Its half-time has order log N plus inverse intensity; the all-later trace plateau is not a static spectral assertion.
+
+**BGS-TRACE-2528 (proved):** [Arbitrary moving-center Weyl escape for nonflat operators and Floquet-pair ambiguities](../mathematics/fixed-map/registration_trace_2528.md). The unmeasured native trajectory of the specified nonflat operator escapes arbitrary translated Weyl balls in the stated windows, including adaptive centers. This is not a two-level eigenphase statistic.
+
+**BGS-TRACE-2529 (proved):** [Common prescribed Brownian age: uniform regularity and pointwise compact-band heat bound](../mathematics/fixed-map/registration_trace_2529.md). At a common prescribed positive Brownian age the compact-band pair observable obeys a one-sided upper bound and uniform time modulus. The radial Jacobian identity is separately recovered rather than attributed to TRACE2491. No two-sided unheated limit follows.
+
+**BGS-TRACE-2530 (proved):** [Soft logarithmic repulsion of all native pairs under unpinched Planck commutator diffusion](../mathematics/fixed-map/registration_trace_2530.md). All unordered distinct labels enter the actual unpinched diffusion bound averaged over a positive time interval, with explicit evaluations on the specified finite native tower. There is no deterministic endpoint assertion or result for the unheated infinite spectrum.
+
+**BGS-TRACE-2531 (proved):** [Fixed-strength static Planck echo: eigenbasis-weighted Poisson profile and spectral width](../mathematics/fixed-map/registration_trace_2531.md). The profile concerns a fixed-strength quenched two-spectrum eigenbasis overlap. The covariance tail, not Liu’s optimal dimension theorem, is used here. It does not establish unweighted eigenphase spacing.
+
+**BGS-TRACE-2532 (proved):** [Full static spectral dispersion and first classical correction of the two-strength Planck echo](../mathematics/fixed-map/registration_trace_2532.md). The first classical correction is an annealed fixed-clock coefficient of a marked two-spectrum overlap, using the existing native weighted periodic theorem. It is not the unmarked Heisenberg-time form factor.
+
+**BGS-TRACE-2533 (proved):** [Filtered colored cluster anti-crowding, rank-linear splitting and finite-tower erosion of unmarked pairs](../mathematics/fixed-map/registration_trace_2533.md). The stationary triangular filter and separately designed capped perturbation have different hypotheses. Cluster and finite-tower pair bounds do not supply dimension-uniform repulsion for the unfiltered original unitary.
+
+**BGS-TRACE-2534 (proved):** [Circular Dyson relaxation from arc discrepancy and full native Sine2 statistics at vanishing positive Brownian times](../mathematics/fixed-map/registration_trace_2534.md). Under D_N/t_N tending to zero and Nt_N tending to infinity the full positive-time circular Brownian local spectrum tends to Sine2 uniformly in observation angle. The native deduction requires t_N log N tending to infinity; it gives no result at t=0 or for the unheated deterministic spectrum.
+
+**BGS-TRACE-2535 (proved):** [Simultaneous native Riesz projectors on individual teeth, closed microscopic Planck mass and finite exact pair counts](../mathematics/fixed-map/registration_trace_2535.md). At fixed native coupling the microscopic Planck cap is verified through tower level 27 and the exact tiny unordered pair count through 26. The every-tooth asymptotic is in a separate shrinking-coupling corridor, not an infinite fixed-coupling assertion.
+
+**BGS-TRACE-2536 (proved):** [Weyl translation observation after polynomial multiball erasure for native mixed and moving states](../mathematics/fixed-map/registration_trace_2536.md). Every quasistationary density in the stated defect budget obeys the frame estimate after polynomially many translated balls are removed, with a separate moving-log-calendar version. These results do not extend to an unmarked native spectral limit.
+
+**BGS-TRACE-2537 (proved):** [Low entanglement of an actual coherent adjoint charge forces escape from polynomial Weyl erasures](../mathematics/fixed-map/registration_trace_2537.md). For the stated native narrow phase band, low smooth Choi rank is incompatible with concentration on the specified translated chord library. This is not a classification of arbitrary high-entanglement charges or a spectral spacing result.
+
+**BGS-TRACE-2538 (proved):** [Shrinking full marked Cauchy core for a common static field and two physical schedules](../mathematics/fixed-map/registration_trace_2538.md). The entire marked core holds in the explicit sublogarithmic inverse-scale corridor. The shared field is retained across schedules; the statement is not the microscopic h squared equals lambda over N endpoint or the unweighted native level process.
+
+**BGS-TRACE-2539 (proved):** [Native Gabor occupation at one W6 impulse and signed isospectral off-commutant shear](../mathematics/fixed-map/registration_trace_2539.md). The first-chaos iid occupation and distinct static off-commutant shear use different covariances. The signed distinct-primitive conclusion uses actual native dates but does not evaluate the unmarked zero-impulse two-point term.
+
+**BGS-TRACE-2540 (proved):** [Mesoscopic Dyson pair equation of state and a one-scale native density test](../mathematics/fixed-map/registration_trace_2540.md). The long microscopic heat equation relates the genuine drifted pair observable to the mesoscopic density of the initial configuration at one common origin. A law at growing positive Brownian age does not identify the unheated pair limit.
+
+**BGS-TRACE-2541 (proved):** [Local density-one individual native overlap linewidth and joint sharp projectors](../mathematics/fixed-map/registration_trace_2541.md). Individual marked profiles are obtained for density-one eigenstates locally in the stated windows and averaged over the specified arcs. The theorem does not cover every individual vector, the microscopic endpoint or unweighted BGS statistics.
+
+
+## 2026-12-30: Native factorial transfer, controlled diffusion, signed Planck response and affine bounds
+
+**BGS-TRACE-2518 (proved):** [True quenched all-order distinct-label factorial readouts and equal-order moment transfer](../mathematics/fixed-map/registration_trace_2518.md). Poisson-smoothed distinct-label readouts compare multiplicatively without a crowding condition, and unsmoothed common-origin readouts transfer when the same-order local count moment is bounded. The result transfers selection if established on either side, but does not establish a native or noisy Sine2 law.
+
+**BGS-TRACE-2519 (proved):** [Centered Planck diffusion on the native spectrum: level velocities, exact adjoint channel and finite-dimensional repulsion](../mathematics/fixed-map/registration_trace_2519.md). On the actual centered Planck-noise diffusion, each native phase has positive unfolded quadratic variation, the averaged adjoint channel is explicit, and the positive-time repulsion exponents are identified at every fixed dimension. The comparison constants may degenerate with dimension; no dimension-uniform nearest-neighbour repulsion, finite-time macroscopic displacement or unheated Sine2 law follows.
+
+**BGS-TRACE-2520 (proved):** [Exponential deep-resonance suppression and harmonic-strip angular transport for native Weyl contacts](../mathematics/fixed-map/registration_trace_2520.md). For the physical damped pair and the specified subcubic Weyl-aperture scaling, very deep resonances obey an exponential mass bound and the angular distribution has a quantitative strip transfer estimate, including the stated signed-centered version. This is not a spacing law for the closed native physical unitary.
+
+**BGS-TRACE-2521 (proved):** [Signed native Planck-contact trace, flat diagonal and full logarithmic clock law](../mathematics/fixed-map/registration_trace_2521.md). The full signed centered contact derivative is resolved through the stated short-logarithmic clocks, with the physical periodic-orbit diagonal and a separately certified finite fixed-strength classical slope. These clocks and signed observables do not identify the unmarked original Heisenberg-time limit.
+
+**BGS-TRACE-2522 (proved):** [Signed native W6 prefix compensation under heat, with reciprocal and common-origin scope](../mathematics/fixed-map/registration_trace_2522.md). At fixed adaptive inverse heat parameter the raw signed W6 prefix has the stated limsup compensation bound. The common-time counterpart is averaged in its stated angular or clock parameter. Neither identifies the original unheated signed coefficient or proves the unmarked fixed-time Sine2 selection.
+
+**BGS-TRACE-2523 (proved):** [Four-mode native Planck control, polynomial gap and global positive-noise-time mixing](../mathematics/fixed-map/registration_trace_2523.md). Four low quadrature controls give a polynomial all-representation gap and total-variation mixing on the determinant coset at the stated polynomially long auxiliary noise times. No bounded-noise-time or closed deterministic fixed-time spectral convergence follows.
+
+**BGS-TRACE-2524 (proved):** [Critical Planck cluster splitting: linearly many covariance directions and nonlinear crowding obstruction](../mathematics/fixed-map/registration_trace_2524.md). The rank-linear lower count uses Liu’s rank-two scalar-compression theorem at its exact threshold; a weaker self-contained estimate and the stated nonlinear finite-cluster obstruction remain separate. This does not identify native level spacings or establish a fixed-time repulsion rate uniform in dimension.
+
+**BGS-TRACE-2525 (proved):** [True finite native microscopic Planck-mass cap and all-level affine-Wiener transfer](../mathematics/fixed-map/registration_trace_2525.md). For every microscopic arc in the stated width range, the native undamped Planck mass obeys the numerical cap through 25 tower levels; the positive coset-Wiener transfer itself holds at every level. The bare benchmark does not give a fixed-strength asymptotic upper bound.
+
+Independent reviews: [evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230](../evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/README.md).
+
+
 ## 2026-12-30: Native thermal spectrum, finite path transport, colored noise and resonance laws
 
 **BGS-TRACE-2513 (proved):** [Entire native unequal-level thermal aperture spectrum and all-channel oscillator compression](../mathematics/fixed-map/registration_trace_2513.md). Across the physical unequal odd levels, at fixed relative positive thermal aperture, the entire singular spectrum of the unmeasured weighted return is approximated by a repeated compact oscillator spectrum with the explicit kick-dependent error. No uniformity at arbitrarily broad thermal marks, full same-level gap, or unmarked canonical statistic follows.

@@ -1,0 +1,89 @@
+{
+  "analytic_reviews": [
+    "root-audit/native_mesoscopic_dyson_pair_equation_of_state_audit.md",
+    "frontier/audit_heat_equation_of_state.md"
+  ],
+  "author_finite": {
+    "counts": {
+      "actual_Cauchy_Jensen_monotonicity": 60,
+      "bernstein_budget": 24,
+      "canonical_defect_exact": 126,
+      "direct_comparison_lipschitz_bound": 240,
+      "exact_clipped_positive_convolution": 6552,
+      "exact_signed_density_identity": 6552,
+      "finite_degree": 48,
+      "finite_mass": 60,
+      "literal_L1_test": 60,
+      "literal_density_mean_one": 60,
+      "touching_band_single_test": 6,
+      "unheated_survival_Haar_cap": 300,
+      "whole_inner_vs_determinant_Laplace": 240
+    },
+    "numerical_max_errors": {
+      "finite_degree": 2.886579864025407e-15,
+      "finite_mass": 4.440892098500626e-16,
+      "literal_L1_test": 2.6645352591003757e-15,
+      "literal_density_mean_one": 2.6645352591003757e-15,
+      "whole_inner_vs_determinant_Laplace": 1.7763568394002505e-15
+    },
+    "scope": "finite clipped-convolution, density and true radial-coefficient tests; no proof of limiting order exchanges",
+    "total": 14328
+  },
+  "direct_project_inputs": [
+    "BGS-TRACE-2482",
+    "BGS-TRACE-2502",
+    "BGS-TRACE-2529",
+    "BGS-TRACE-2485",
+    "BGS-TRACE-2522"
+  ],
+  "formal_scope": "12 warning-free bounded Lean kernels, including exact arbitrary-list weighted clipped Jensen inequality and arbitrary-list signed density deficit identity. Not a formalization of the entire analytic heat or limiting-density assertion.",
+  "independent_finite": {
+    "checks": {
+      "backward_kernel_is_not_Markov": 24,
+      "canonical_saturation_nonconstant_I_negative": 2,
+      "dimension_free_clipped_monotonicity": 108,
+      "entire_canonical_deficit": 6,
+      "extraneous_constant_mode_negative": 72,
+      "frozen_density_L1_height_bound": 72,
+      "noncommuting_broadening_schedule": 3,
+      "smaller_radius_signed_filter": 36,
+      "true_inner_Parseval_vs_common_origin_integral": 72
+    },
+    "errors": {
+      "direct_symmetric_Laplace": 4.440892098500626e-16,
+      "signed_deconvolution": 5.329070518200751e-15
+    },
+    "noncommuting_example": [
+      [
+        100,
+        0.178865281846379,
+        0.9999993633802253
+      ],
+      [
+        10000,
+        0.01800515000005598,
+        0.9999999999993634
+      ],
+      [
+        100000000,
+        0.00018579899887352744,
+        1.0
+      ]
+    ],
+    "scope": "finite deterministic rational-inner coefficients vs same-origin true Cauchy shapes, signed inversion and bad joint limits; no microscopic unheated conclusion",
+    "status": "PASS"
+  },
+  "new_imported_external_contracts": [],
+  "scope": "Every N and start, diverging common microscopic ages: complete genuine compact-band heat response equals original mesoscopic clipped Poisson density with uniform error. Exact single-scale iff for all pair bands; arbitrary initial weak-limit intensity law yields joint-schedule bracket, iterated signed native W6 canonical density deficit. Not unheated BGS, not fixed-age original process, not all-count UI.",
+  "sha256": {
+    "frontier/audit_heat_equation_of_state.json": "32ea3138dd2384e37ddd955b981f72db997bfc63f049c92b3a7e9643dfefea13",
+    "frontier/audit_heat_equation_of_state.md": "938fc14f2cd451bacc30daeb64783ab242a85389660468975fd356cfe08abd5d",
+    "frontier/audit_heat_equation_of_state.py": "ab9e66bf0de602df9c2d4797646eb372e002df9ce92aa0f8943e1cff7963fadd",
+    "root-audit/native_mesoscopic_dyson_pair_equation_of_state_audit.md": "2f9739f674c00799d61c0443fd2b808039b292b2e9d1541e45904b045ee2b843",
+    "spectral62/NativeMesoscopicPairEquationFinite.lean": "cd0b9c4a8139371dae54fca5f4260f063e0e018f98265286970d13ca2fc4e61d",
+    "spectral62/native_mesoscopic_dyson_pair_equation_of_state.md": "18c0084a4cc656165c7cc7623a10ec674dfb367667a6fcf1be9f874066fb7edd",
+    "spectral62/native_mesoscopic_dyson_pair_lean_replay.txt": "7ccc7156ffb26ee70b2dc1e1ffe54fd4d605c295b38d198ef4c5d5963c0ef22b",
+    "spectral62/native_mesoscopic_dyson_pair_replay.json": "96f2fc9e3865fd2cc79cdd4c07ed767527e167b28d39e9c07e36ec42c88a3e58",
+    "spectral62/verify_native_mesoscopic_dyson_pair_equation.py": "5ba8302d98e0647d456fac456bd1bdea89cf39e721712c31833e958b28685e0b"
+  }
+}

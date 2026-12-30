@@ -1,0 +1,237 @@
+{
+  "adaptations": [
+    {
+      "tag": "2526-verify_native_macroscopic_weyl_observability",
+      "original": "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2526-verify_native_macroscopic_weyl_observability-verify_native_macroscopic_weyl_observability.py.txt",
+      "original_sha256": "2b30386b258a804578650d72d015046c0142f431c8006718e83f8c26d97e4f89",
+      "checkpoint_path": "operator-observe/verify_native_macroscopic_weyl_observability.py",
+      "maintained": "computations/verification/verify_native_macroscopic_weyl_observability.py",
+      "maintained_sha256": "2b30386b258a804578650d72d015046c0142f431c8006718e83f8c26d97e4f89",
+      "changes": []
+    },
+    {
+      "tag": "2527-verify_native_full_temporal_heat_and_sharp_relaxation",
+      "original": "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2527-verify_native_full_temporal_heat_and_sharp_relaxation-verify_native_full_temporal_heat_and_sharp_relaxation.py.txt",
+      "original_sha256": "425124a1a25817ed1e2f509078ae34c99257d71179a8f72104a26f680abe83de",
+      "checkpoint_path": "operator-heat-final/verify_native_full_temporal_heat_and_sharp_relaxation.py",
+      "maintained": "computations/verification/verify_native_full_temporal_heat_and_sharp_relaxation.py",
+      "maintained_sha256": "425124a1a25817ed1e2f509078ae34c99257d71179a8f72104a26f680abe83de",
+      "changes": []
+    },
+    {
+      "tag": "2528-verify_native_moving_weyl_nonflat",
+      "original": "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2528-verify_native_moving_weyl_nonflat-verify_native_moving_weyl_nonflat.py.txt",
+      "original_sha256": "23af67ea1a097ede246fbe8a4c250c9593262ddb436e0c13634db721bd9d52fb",
+      "checkpoint_path": "operator-moving/verify_native_moving_weyl_nonflat.py",
+      "maintained": "computations/verification/verify_native_moving_weyl_nonflat.py",
+      "maintained_sha256": "23af67ea1a097ede246fbe8a4c250c9593262ddb436e0c13634db721bd9d52fb",
+      "changes": []
+    },
+    {
+      "tag": "2529-verify_native_common_time_stieltjes",
+      "original": "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2529-verify_native_common_time_stieltjes-verify_native_common_time_stieltjes.py.txt",
+      "original_sha256": "323c7470fe93e3de3ace4f8be55eff363b27fe221597791fdaa9ada0f19dbf86",
+      "checkpoint_path": "spectral62/verify_native_common_time_stieltjes.py",
+      "maintained": "computations/verification/verify_native_common_time_stieltjes.py",
+      "maintained_sha256": "695b45721f97784e55bf1cdce12e06267e09abdd043c26586e7a60357dc6f559",
+      "changes": [
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "2530-verify_unpinched_soft_log_all_pairs",
+      "original": "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2530-verify_unpinched_soft_log_all_pairs-verify_unpinched_soft_log_all_pairs.py.txt",
+      "original_sha256": "6caa3dbf0d6badf0bc2f42dc8778b0f08ab7ee186ef1dbee27209df9b26309ec",
+      "checkpoint_path": "signed_giant62/verify_unpinched_soft_log_all_pairs.py",
+      "maintained": "computations/verification/verify_unpinched_soft_log_all_pairs.py",
+      "maintained_sha256": "6d6c06641cd9d640c844af90f53d110da93038313546681b1f817085148c8826",
+      "changes": [
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "2531-verify_fixed_strength_static_echo",
+      "original": "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2531-verify_fixed_strength_static_echo-verify_fixed_strength_static_echo.py.txt",
+      "original_sha256": "eba676ec74c686fe198926dba86ba49538b844b7e82979e81c2ef964055edd37",
+      "checkpoint_path": "frontier/echo/verify_fixed_strength_static_echo.py",
+      "maintained": "computations/verification/verify_fixed_strength_static_echo.py",
+      "maintained_sha256": "0775fe8514caa2a6c47d9ed8b96a95da7505565349b88e2a008ba60f848c5794",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 1
+        },
+        {
+          "kind": "canonical_frozen_proof_locator",
+          "before": "pathlib.Path(__file__).with_name('native_fixed_strength_static_planck_echo_poisson_law_and_spectral_width.md')",
+          "after": "(pathlib.Path(__file__).resolve().parents[2] / 'mathematics' / 'fixed-map' / 'native_fixed_strength_static_planck_echo_poisson_law_and_spectral_width.md')",
+          "proof": "mathematics/fixed-map/native_fixed_strength_static_planck_echo_poisson_law_and_spectral_width.md",
+          "sha256": "311592331f1035a974b6b0fd2804815eda4745c9063cab688724cc57ac0958a8"
+        }
+      ]
+    },
+    {
+      "tag": "2532-verify_unpinched_classical_correction",
+      "original": "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2532-verify_unpinched_classical_correction-verify_unpinched_classical_correction.py.txt",
+      "original_sha256": "f5676eadae36216bcb5329e16cab5172d6fe3ff0286088194a149f6fec6240bf",
+      "checkpoint_path": "frontier/echo-lens/verify_unpinched_classical_correction.py",
+      "maintained": "computations/verification/verify_unpinched_classical_correction.py",
+      "maintained_sha256": "f73f5211ff5679bb78516564e680f8f91aa671ebbce191bb18927e461111c962",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 1
+        },
+        {
+          "kind": "canonical_frozen_proof_locator",
+          "before": "Path(__file__).with_name('native_full_unpinched_spectral_dispersion_and_first_classical_correction.md')",
+          "after": "(Path(__file__).resolve().parents[2] / 'mathematics' / 'fixed-map' / 'native_full_unpinched_spectral_dispersion_and_first_classical_correction.md')",
+          "proof": "mathematics/fixed-map/native_full_unpinched_spectral_dispersion_and_first_classical_correction.md",
+          "sha256": "4681de759a240acd74ea2d74345fa439c5750daba8e1a83345f4c965b39ca734"
+        }
+      ]
+    },
+    {
+      "tag": "2533-verify_colored_true_nonlinear_clusters",
+      "original": "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2533-verify_colored_true_nonlinear_clusters-verify_colored_true_nonlinear_clusters.py.txt",
+      "original_sha256": "14a850992d5bf231d1e630a06923e61e0bf0bfd0053025c8a6c2d98f5bd36be0",
+      "checkpoint_path": "signed_giant62/verify_colored_true_nonlinear_clusters.py",
+      "maintained": "computations/verification/verify_colored_true_nonlinear_clusters.py",
+      "maintained_sha256": "081f9fc7015dbe3af5089205c1ddc12636eea0178c18de8ec8288fa6990571a4",
+      "changes": [
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "2533-verify_critical_filtered_literal_unmarked",
+      "original": "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2533-verify_critical_filtered_literal_unmarked-verify_critical_filtered_literal_unmarked.py.txt",
+      "original_sha256": "c8096d3ef7c28e89ece8b6c7d210e43f06a0c80af16f580a7418ac6b0af8bb9e",
+      "checkpoint_path": "signed_giant62/verify_critical_filtered_literal_unmarked.py",
+      "maintained": "computations/verification/verify_critical_filtered_literal_unmarked.py",
+      "maintained_sha256": "e129c6368e15025956232c0094c6a75fc49c7765f43aba165ea8e23a1674aeff",
+      "changes": [
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "2534-verify_native_full_sine_above_inverse_log",
+      "original": "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2534-verify_native_full_sine_above_inverse_log-verify_native_full_sine_above_inverse_log.py.txt",
+      "original_sha256": "dd8b37d7875d58da9a5e985e0110702212df0524b07338afdbfffa672914ecad",
+      "checkpoint_path": "spectral62/verify_native_full_sine_above_inverse_log.py",
+      "maintained": "computations/verification/verify_native_full_sine_above_inverse_log.py",
+      "maintained_sha256": "deea165026b9d19c695dd4ce63efe3d5baa34c1dffd98141b9475f9484c805cb",
+      "changes": [
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "2535-verify_planck_riesz_rigidity",
+      "original": "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2535-verify_planck_riesz_rigidity-verify_planck_riesz_rigidity.py.txt",
+      "original_sha256": "47216f1359c1ffb38678f85e8442b912fef8c703dcf7d573c7591f97e9eb54a6",
+      "checkpoint_path": "frontier/riesz/verify_planck_riesz_rigidity.py",
+      "maintained": "computations/verification/verify_planck_riesz_rigidity.py",
+      "maintained_sha256": "4206291938815ea1ac70a237439d1cc1dadf6d123b6a339ab78e2555d07cce40",
+      "changes": [
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "2536-verify_native_robust_weyl_frame_polynomial_erasure",
+      "original": "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2536-verify_native_robust_weyl_frame_polynomial_erasure-verify_native_robust_weyl_frame_polynomial_erasure.py.txt",
+      "original_sha256": "f5db47f8539be66ff584f3b69e295dcec10dd3215151bb81e545251b15af8a34",
+      "checkpoint_path": "operator-multiball/verify_native_robust_weyl_frame_polynomial_erasure.py",
+      "maintained": "computations/verification/verify_native_robust_weyl_frame_polynomial_erasure.py",
+      "maintained_sha256": "f5db47f8539be66ff584f3b69e295dcec10dd3215151bb81e545251b15af8a34",
+      "changes": []
+    },
+    {
+      "tag": "2537-verify_native_choi_entanglement_erasure",
+      "original": "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2537-verify_native_choi_entanglement_erasure-verify_native_choi_entanglement_erasure.py.txt",
+      "original_sha256": "c3f23cc37b3c6ab371697eb5c75d8f65707cb333ff76ecc60cba461af3978480",
+      "checkpoint_path": "operator-entanglement/verify_native_choi_entanglement_erasure.py",
+      "maintained": "computations/verification/verify_native_choi_entanglement_erasure.py",
+      "maintained_sha256": "c3f23cc37b3c6ab371697eb5c75d8f65707cb333ff76ecc60cba461af3978480",
+      "changes": []
+    },
+    {
+      "tag": "2538-verify_shrinking_full_cauchy_core",
+      "original": "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2538-verify_shrinking_full_cauchy_core-verify_shrinking_full_cauchy_core.py.txt",
+      "original_sha256": "e0d6555803eac24c39796f48e193720e1dd46fad56f3c9509e246720b2dc258f",
+      "checkpoint_path": "frontier/echo-core/verify_shrinking_full_cauchy_core.py",
+      "maintained": "computations/verification/verify_shrinking_full_cauchy_core.py",
+      "maintained_sha256": "43870029933869d524f21f20126b362da093dc7f68b452ea8caedf539d6441c5",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 1
+        },
+        {
+          "kind": "canonical_frozen_proof_locator",
+          "before": "Path(__file__).with_name('native_shrinking_full_cauchy_core_via_uniform_same_field_echo.md')",
+          "after": "(Path(__file__).resolve().parents[2] / 'mathematics' / 'fixed-map' / 'native_shrinking_full_cauchy_core_via_uniform_same_field_echo.md')",
+          "proof": "mathematics/fixed-map/native_shrinking_full_cauchy_core_via_uniform_same_field_echo.md",
+          "sha256": "00e9f275d4893799c11c7e9eac2667f56341e33f1f17a3da9f84d0deec194bcc"
+        }
+      ]
+    },
+    {
+      "tag": "2539-verify_gabor_w6_true_single_impulse",
+      "original": "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2539-verify_gabor_w6_true_single_impulse-verify_gabor_w6_true_single_impulse.py.txt",
+      "original_sha256": "4c682923f4594fac72302bd6cca2b1c9a8676688446ee7b9f156c3f4eb12c998",
+      "checkpoint_path": "signed_giant62/verify_gabor_w6_true_single_impulse.py",
+      "maintained": "computations/verification/verify_gabor_w6_true_single_impulse.py",
+      "maintained_sha256": "8fbb2f1c4780d6555210eb5c66b578ef8458834dac9cae33a75d0ef541ccf8b1",
+      "changes": [
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "2540-verify_native_mesoscopic_dyson_pair_equation",
+      "original": "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2540-verify_native_mesoscopic_dyson_pair_equation-verify_native_mesoscopic_dyson_pair_equation.py.txt",
+      "original_sha256": "5ba8302d98e0647d456fac456bd1bdea89cf39e721712c31833e958b28685e0b",
+      "checkpoint_path": "spectral62/verify_native_mesoscopic_dyson_pair_equation.py",
+      "maintained": "computations/verification/verify_native_mesoscopic_dyson_pair_equation.py",
+      "maintained_sha256": "27adf1b2f4cf3863acaaa34040c9cca32613bc0df82912dd1a8056b12a22512c",
+      "changes": [
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "2541-verify_static_planck_local_profiles",
+      "original": "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2541-verify_static_planck_local_profiles-verify_static_planck_local_profiles.py.txt",
+      "original_sha256": "607e8a576ca999e7848d137189363cbd6bc453cb123f715376375124537977f0",
+      "checkpoint_path": "frontier/echo-rows/verify_static_planck_local_profiles.py",
+      "maintained": "computations/verification/verify_static_planck_local_profiles.py",
+      "maintained_sha256": "ae1786ceedc68dddceb3639419909f1b6faa5910af2993a87a09b8c1871f2324",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 1
+        },
+        {
+          "kind": "canonical_frozen_proof_locator",
+          "before": "Path(__file__).with_name('native_static_planck_local_eigenstate_profile_and_joint_sharp_projectors.md')",
+          "after": "(Path(__file__).resolve().parents[2] / 'mathematics' / 'fixed-map' / 'native_static_planck_local_eigenstate_profile_and_joint_sharp_projectors.md')",
+          "proof": "mathematics/fixed-map/native_static_planck_local_eigenstate_profile_and_joint_sharp_projectors.md",
+          "sha256": "b169589b618c8726a0401e4ade6928d174789910dc0177ca72f31edcd53fa162"
+        }
+      ]
+    }
+  ]
+}

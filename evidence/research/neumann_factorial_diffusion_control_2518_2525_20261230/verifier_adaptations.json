@@ -1,0 +1,124 @@
+{
+  "scope": "Exact original evidence files retained; explicit AST-equivalent assert to RuntimeError guards and canonical same-directory verifier import; no mathematical predicate or numerical computation changed.",
+  "adaptations": [
+    {
+      "tag": "factorial-1-verify_native_factorial_subspacing",
+      "original": "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/factorial-1-verify_native_factorial_subspacing-original-verify_native_factorial_subspacing.py.txt",
+      "original_sha256": "2eee8e7f31e93d1aceba6a164f8d5d943f7501d6376beb9ee113fdf5cf94f17f",
+      "maintained": "computations/verification/verify_native_factorial_subspacing.py",
+      "maintained_sha256": "de8642623833efa4ba41a88a2cf9483ac18632139e8cd192c10006b1c02f827f",
+      "kind": "guarded",
+      "changes": [
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "diffusion-1-verify_planck_phase_diffusion",
+      "original": "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/diffusion-1-verify_planck_phase_diffusion-original-verify_planck_phase_diffusion.py.txt",
+      "original_sha256": "f9e4ff0cc7eede479ee130c014ea3815db15561f10a7e63b2b94dfa74d4f08ed",
+      "maintained": "computations/verification/verify_planck_phase_diffusion.py",
+      "maintained_sha256": "66fe1288d59dfa8b604ac8ae9cbba912b43caa30bffdd86f38e295c6b18dbeec",
+      "kind": "explicit",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 1,
+          "original_bytes_retained": true
+        },
+        {
+          "kind": "canonical_frozen_proof_locator",
+          "before": "pathlib.Path(__file__).with_name('native_planck_phase_velocity_noise_diffusion_and_exact_channel.md')",
+          "after": "(pathlib.Path(__file__).resolve().parents[2] / 'mathematics' / 'fixed-map' / 'native_planck_phase_velocity_noise_diffusion_and_exact_channel.md')",
+          "proof": "mathematics/fixed-map/native_planck_phase_velocity_noise_diffusion_and_exact_channel.md",
+          "sha256": "0dbb27fc8a79ecf40a0f2eb0b5f45ea10cdde1153d75daf8c25c6688c5fff548"
+        }
+      ]
+    },
+    {
+      "tag": "exponential-1-verify_native_exponential_deep_resonances",
+      "original": "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/exponential-1-verify_native_exponential_deep_resonances-original-verify_native_exponential_deep_resonances.py.txt",
+      "original_sha256": "f26c0f0d93dac2ae69c4b7743ef30c50f4364f7c3d40c5eee0a345e47fb1f6b7",
+      "maintained": "computations/verification/verify_native_exponential_deep_resonances.py",
+      "maintained_sha256": "f26c0f0d93dac2ae69c4b7743ef30c50f4364f7c3d40c5eee0a345e47fb1f6b7",
+      "kind": "guarded",
+      "changes": []
+    },
+    {
+      "tag": "signed-1-verify_native_full_signed_planck_trace",
+      "original": "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/signed-1-verify_native_full_signed_planck_trace-original-verify_native_full_signed_planck_trace.py.txt",
+      "original_sha256": "a411375f3748de57aa8ec663b6e57e80fa7b48f93877e95eaa070460d9c9d574",
+      "maintained": "computations/verification/verify_native_full_signed_planck_trace.py",
+      "maintained_sha256": "a411375f3748de57aa8ec663b6e57e80fa7b48f93877e95eaa070460d9c9d574",
+      "kind": "guarded",
+      "changes": []
+    },
+    {
+      "tag": "exterior-1-verify_native_exterior_w6_heated_prefix",
+      "original": "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/exterior-1-verify_native_exterior_w6_heated_prefix-original-verify_native_exterior_w6_heated_prefix.py.txt",
+      "original_sha256": "a9817a65f64f159533f8489b0c2dce75345b01c9769c75d0f007d52370afb435",
+      "maintained": "computations/verification/verify_native_exterior_w6_heated_prefix.py",
+      "maintained_sha256": "0a20fb35e67ab21bad6a6e718d6d09d7a73fd09de55aeee8f04d43ec41acccd2",
+      "kind": "guarded",
+      "changes": [
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "control-1-verify_four_mode_control",
+      "original": "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/control-1-verify_four_mode_control-original-verify_four_mode_control.py.txt",
+      "original_sha256": "8e264639a0a453888b6ede886cbffaa38d1cea589d33fe296d478c352cf923f1",
+      "maintained": "computations/verification/verify_four_mode_control.py",
+      "maintained_sha256": "76a9b7f0e2372673dd50c7fb93b3dcca134a7b048e54a523c29f2eed813fe10e",
+      "kind": "explicit",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 1,
+          "original_bytes_retained": true
+        },
+        {
+          "kind": "canonical_frozen_proof_locator",
+          "before": "pathlib.Path(__file__).with_name('native_four_mode_polynomial_control_gap_and_global_heat_mixing.md')",
+          "after": "(pathlib.Path(__file__).resolve().parents[2] / 'mathematics' / 'fixed-map' / 'native_four_mode_polynomial_control_gap_and_global_heat_mixing.md')",
+          "proof": "mathematics/fixed-map/native_four_mode_polynomial_control_gap_and_global_heat_mixing.md",
+          "sha256": "6c87cabca2747fa47f1f31776f902813c7ab7a7fda343bb7ceb07b5d469d33b7"
+        }
+      ]
+    },
+    {
+      "tag": "cluster-1-verify_planck_cluster_splitting",
+      "original": "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/cluster-1-verify_planck_cluster_splitting-original-verify_planck_cluster_splitting.py.txt",
+      "original_sha256": "badd85e18a2d3b33313ba66eb743c719121e8da8422ae931d85ff5a589c78da2",
+      "maintained": "computations/verification/verify_planck_cluster_splitting.py",
+      "maintained_sha256": "24823593548d4ff96120755e71e5e64dac0ddd745666550ada74d9f3942fc300",
+      "kind": "explicit",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 1,
+          "original_bytes_retained": true
+        },
+        {
+          "kind": "canonical_frozen_proof_locator",
+          "before": "pathlib.Path(__file__).with_name('native_critical_planck_rank_linear_splitting_and_nonlinear_cluster_crowding.md')",
+          "after": "(pathlib.Path(__file__).resolve().parents[2] / 'mathematics' / 'fixed-map' / 'native_critical_planck_rank_linear_splitting_and_nonlinear_cluster_crowding.md')",
+          "proof": "mathematics/fixed-map/native_critical_planck_rank_linear_splitting_and_nonlinear_cluster_crowding.md",
+          "sha256": "0e062f5b5cb66289ec45433dbbd5010d1128af1637dcc22f4ce5619fe62bb6fb"
+        }
+      ]
+    },
+    {
+      "tag": "affine-1-verify_planck_affine",
+      "original": "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/affine-1-verify_planck_affine-original-verify_planck_affine.py.txt",
+      "original_sha256": "a18316b85a21259f2617786eac591a47ad5eae0ccd0926ed2e9a2afd5f4d0616",
+      "maintained": "computations/verification/verify_planck_affine.py",
+      "maintained_sha256": "a18316b85a21259f2617786eac591a47ad5eae0ccd0926ed2e9a2afd5f4d0616",
+      "kind": "guarded",
+      "changes": []
+    }
+  ]
+}

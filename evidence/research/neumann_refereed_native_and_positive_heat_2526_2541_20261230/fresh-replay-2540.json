@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2540",
+    "mode": "maintained",
+    "source_name": "verify_native_mesoscopic_dyson_pair_equation.py",
+    "source_sha256": "27adf1b2f4cf3863acaaa34040c9cca32613bc0df82912dd1a8056b12a22512c",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"counts\": {\n    \"actual_Cauchy_Jensen_monotonicity\": 60,\n    \"bernstein_budget\": 24,\n    \"canonical_defect_exact\": 126,\n    \"direct_comparison_lipschitz_bound\": 240,\n    \"exact_clipped_positive_convolution\": 6552,\n    \"exact_signed_density_identity\": 6552,\n    \"finite_degree\": 48,\n    \"finite_mass\": 60,\n    \"literal_L1_test\": 60,\n    \"literal_density_mean_one\": 60,\n    \"touching_band_single_test\": 6,\n    \"unheated_survival_Haar_cap\": 300,\n    \"whole_inner_vs_determinant_Laplace\": 240\n  },\n  \"numerical_max_errors\": {\n    \"finite_degree\": 2.886579864025407e-15,\n    \"finite_mass\": 4.440892098500626e-16,\n    \"literal_L1_test\": 2.6645352591003757e-15,\n    \"literal_density_mean_one\": 2.6645352591003757e-15,\n    \"whole_inner_vs_determinant_Laplace\": 1.7763568394002505e-15\n  },\n  \"scope\": \"finite clipped-convolution, density and true radial-coefficient tests; no proof of limiting order exchanges\",\n  \"total\": 14328\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2540",
+    "mode": "maintained-repeat",
+    "source_name": "verify_native_mesoscopic_dyson_pair_equation.py",
+    "source_sha256": "27adf1b2f4cf3863acaaa34040c9cca32613bc0df82912dd1a8056b12a22512c",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"counts\": {\n    \"actual_Cauchy_Jensen_monotonicity\": 60,\n    \"bernstein_budget\": 24,\n    \"canonical_defect_exact\": 126,\n    \"direct_comparison_lipschitz_bound\": 240,\n    \"exact_clipped_positive_convolution\": 6552,\n    \"exact_signed_density_identity\": 6552,\n    \"finite_degree\": 48,\n    \"finite_mass\": 60,\n    \"literal_L1_test\": 60,\n    \"literal_density_mean_one\": 60,\n    \"touching_band_single_test\": 6,\n    \"unheated_survival_Haar_cap\": 300,\n    \"whole_inner_vs_determinant_Laplace\": 240\n  },\n  \"numerical_max_errors\": {\n    \"finite_degree\": 2.886579864025407e-15,\n    \"finite_mass\": 4.440892098500626e-16,\n    \"literal_L1_test\": 2.6645352591003757e-15,\n    \"literal_density_mean_one\": 2.6645352591003757e-15,\n    \"whole_inner_vs_determinant_Laplace\": 1.7763568394002505e-15\n  },\n  \"scope\": \"finite clipped-convolution, density and true radial-coefficient tests; no proof of limiting order exchanges\",\n  \"total\": 14328\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2540",
+    "mode": "original",
+    "source_name": "verify_native_mesoscopic_dyson_pair_equation.py",
+    "source_sha256": "5ba8302d98e0647d456fac456bd1bdea89cf39e721712c31833e958b28685e0b",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"counts\": {\n    \"actual_Cauchy_Jensen_monotonicity\": 60,\n    \"bernstein_budget\": 24,\n    \"canonical_defect_exact\": 126,\n    \"direct_comparison_lipschitz_bound\": 240,\n    \"exact_clipped_positive_convolution\": 6552,\n    \"exact_signed_density_identity\": 6552,\n    \"finite_degree\": 48,\n    \"finite_mass\": 60,\n    \"literal_L1_test\": 60,\n    \"literal_density_mean_one\": 60,\n    \"touching_band_single_test\": 6,\n    \"unheated_survival_Haar_cap\": 300,\n    \"whole_inner_vs_determinant_Laplace\": 240\n  },\n  \"numerical_max_errors\": {\n    \"finite_degree\": 2.886579864025407e-15,\n    \"finite_mass\": 4.440892098500626e-16,\n    \"literal_L1_test\": 2.6645352591003757e-15,\n    \"literal_density_mean_one\": 2.6645352591003757e-15,\n    \"whole_inner_vs_determinant_Laplace\": 1.7763568394002505e-15\n  },\n  \"scope\": \"finite clipped-convolution, density and true radial-coefficient tests; no proof of limiting order exchanges\",\n  \"total\": 14328\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2540",
+    "mode": "optimizer-refusal-O",
+    "source_name": "verify_native_mesoscopic_dyson_pair_equation.py",
+    "source_sha256": "27adf1b2f4cf3863acaaa34040c9cca32613bc0df82912dd1a8056b12a22512c",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_native_mesoscopic_dyson_pair_equation.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2540",
+    "mode": "optimizer-refusal-OO",
+    "source_name": "verify_native_mesoscopic_dyson_pair_equation.py",
+    "source_sha256": "27adf1b2f4cf3863acaaa34040c9cca32613bc0df82912dd1a8056b12a22512c",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_native_mesoscopic_dyson_pair_equation.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2540",
+    "mode": "optimizer-refusal-env1",
+    "source_name": "verify_native_mesoscopic_dyson_pair_equation.py",
+    "source_sha256": "27adf1b2f4cf3863acaaa34040c9cca32613bc0df82912dd1a8056b12a22512c",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_native_mesoscopic_dyson_pair_equation.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2540",
+    "mode": "optimizer-refusal-env2",
+    "source_name": "verify_native_mesoscopic_dyson_pair_equation.py",
+    "source_sha256": "27adf1b2f4cf3863acaaa34040c9cca32613bc0df82912dd1a8056b12a22512c",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_native_mesoscopic_dyson_pair_equation.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2540",
+    "mode": "lean",
+    "source_name": "NativeMesoscopicPairEquationFinite.lean",
+    "source_sha256": "cd0b9c4a8139371dae54fca5f4260f063e0e018f98265286970d13ca2fc4e61d",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.MesoscopicEquation.clip_le_moment' depends on axioms: [propext, Quot.sound]\n'Bgs.MesoscopicEquation.clip_le_weight' depends on axioms: [propext, Quot.sound]\n'Bgs.MesoscopicEquation.exact_finite_Jensen' depends on axioms: [propext, Quot.sound]\n'Bgs.MesoscopicEquation.point_deviation' depends on axioms: [propext, Quot.sound]\n'Bgs.MesoscopicEquation.weighted_total_deviation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MesoscopicEquation.unit_mean_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MesoscopicEquation.canonical_deficit_point' depends on axioms: [propext, Quot.sound]\n'Bgs.MesoscopicEquation.saturation_point' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MesoscopicEquation.Jensen_larger_defect' depends on axioms: [propext]\n'Bgs.MesoscopicEquation.comparable_height_geom' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MesoscopicEquation.canonical_cutoffs' does not depend on any axioms\n'Bgs.MesoscopicEquation.two_density_witness' does not depend on any axioms\n",
+    "stderr": ""
+  }
+]

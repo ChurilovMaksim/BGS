@@ -1,0 +1,77 @@
+{
+  "scope": "Fresh exact manifest-bound actual scientific predicate failure controls on all maintained finite verifiers; no analytic inference.",
+  "runs": [
+    {
+      "tag": "factorial-1-verify_native_factorial_subspacing",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "de8642623833efa4ba41a88a2cf9483ac18632139e8cd192c10006b1c02f827f",
+      "mutant_sha256": "24f58b096ed266655f7fdc35e98a4bf8dcb859f8bcd9a520729c7dd75430fb95",
+      "line": 12,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/computations/verification/verify_native_factorial_subspacing.py\", line 104, in <module>\n    run(n, kind)\n  File \"<isolated-test>/computations/verification/verify_native_factorial_subspacing.py\", line 57, in run\n    same(A.conj().T @ A, np.eye(len(II)), 'true-alternator-source-basis')\n  File \"<isolated-test>/computations/verification/verify_native_factorial_subspacing.py\", line 18, in same\n    ck(False, k)\n  File \"<isolated-test>/computations/verification/verify_native_factorial_subspacing.py\", line 12, in ck\n    raise RuntimeError(k)\nRuntimeError: true-alternator-source-basis\n"
+    },
+    {
+      "tag": "diffusion-1-verify_planck_phase_diffusion",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "66fe1288d59dfa8b604ac8ae9cbba912b43caa30bffdd86f38e295c6b18dbeec",
+      "mutant_sha256": "59c7edbe9ff83cc52621d606970283b1325e958765e7a0b46f65b869b9c9ee3b",
+      "line": 41,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/computations/verification/verify_planck_phase_diffusion.py\", line 49, in <module>\n    amb(n)\n  File \"<isolated-test>/computations/verification/verify_planck_phase_diffusion.py\", line 41, in amb\n    C('elliptic_min_scale', False)\n  File \"<isolated-test>/computations/verification/verify_planck_phase_diffusion.py\", line 17, in C\n    raise AssertionError(tag)\nAssertionError: elliptic_min_scale\n"
+    },
+    {
+      "tag": "exponential-1-verify_native_exponential_deep_resonances",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "f26c0f0d93dac2ae69c4b7743ef30c50f4364f7c3d40c5eee0a345e47fb1f6b7",
+      "mutant_sha256": "84dce53ad64aaaf988c966c792e465fe112853f6c0901d45edd409ca3f1fa7fd",
+      "line": 85,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/computations/verification/verify_native_exponential_deep_resonances.py\", line 124, in <module>\n    print(json.dumps(main(), indent=2, sort_keys=True))\n                     ^^^^^^\n  File \"<isolated-test>/computations/verification/verify_native_exponential_deep_resonances.py\", line 121, in main\n    need(False, 'negative controls have nontrivial separation')\n  File \"<isolated-test>/computations/verification/verify_native_exponential_deep_resonances.py\", line 11, in need\n    raise RuntimeError(s)\nRuntimeError: negative controls have nontrivial separation\n"
+    },
+    {
+      "tag": "signed-1-verify_native_full_signed_planck_trace",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "a411375f3748de57aa8ec663b6e57e80fa7b48f93877e95eaa070460d9c9d574",
+      "mutant_sha256": "107dee1efb8470ed4203de688730a40e85620ac46821834129997376df260326",
+      "line": 35,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/computations/verification/verify_native_full_signed_planck_trace.py\", line 209, in <module>\n    print(json.dumps(run(), indent=2, sort_keys=True))\n                     ^^^^^\n  File \"<isolated-test>/computations/verification/verify_native_full_signed_planck_trace.py\", line 199, in run\n    U = matrix(n, tau)\n        ^^^^^^^^^^^^^^\n  File \"<isolated-test>/computations/verification/verify_native_full_signed_planck_trace.py\", line 52, in matrix\n    req(False, 'true real symbol')\n  File \"<isolated-test>/computations/verification/verify_native_full_signed_planck_trace.py\", line 13, in req\n    raise RuntimeError(t)\nRuntimeError: true real symbol\n"
+    },
+    {
+      "tag": "exterior-1-verify_native_exterior_w6_heated_prefix",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "0a20fb35e67ab21bad6a6e718d6d09d7a73fd09de55aeee8f04d43ec41acccd2",
+      "mutant_sha256": "96c806a27b12aa084a26cf669ce015dbd6b2adfbbc410ac7cc4a46d06560fdbb",
+      "line": 94,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/computations/verification/verify_native_exterior_w6_heated_prefix.py\", line 104, in <module>\n    req(False, 'canonical_beta10_certificate')\n  File \"<isolated-test>/computations/verification/verify_native_exterior_w6_heated_prefix.py\", line 13, in req\n    raise ArithmeticError(tag)\nArithmeticError: canonical_beta10_certificate\n"
+    },
+    {
+      "tag": "control-1-verify_four_mode_control",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "76a9b7f0e2372673dd50c7fb93b3dcca134a7b048e54a523c29f2eed813fe10e",
+      "mutant_sha256": "2574e92e71cf94f3dc445443516dfdad73377e0ed8c59216e352d6c9cb430ac5",
+      "line": 42,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/computations/verification/verify_four_mode_control.py\", line 42, in <module>\n    C('clock_gap_quarter_oriented', False)\n  File \"<isolated-test>/computations/verification/verify_four_mode_control.py\", line 13, in C\n    raise AssertionError(tag)\nAssertionError: clock_gap_quarter_oriented\n"
+    },
+    {
+      "tag": "cluster-1-verify_planck_cluster_splitting",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "24823593548d4ff96120755e71e5e64dac0ddd745666550ada74d9f3942fc300",
+      "mutant_sha256": "39c25ab82134d21f774c319e44789ba59d7d76df2764c1cb83189b5b2811efa0",
+      "line": 47,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/computations/verification/verify_planck_cluster_splitting.py\", line 47, in <module>\n    C('periodized_thermal_duality', False)\n  File \"<isolated-test>/computations/verification/verify_planck_cluster_splitting.py\", line 14, in C\n    raise AssertionError(tag)\nAssertionError: periodized_thermal_duality\n"
+    },
+    {
+      "tag": "affine-1-verify_planck_affine",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "a18316b85a21259f2617786eac591a47ad5eae0ccd0926ed2e9a2afd5f4d0616",
+      "mutant_sha256": "47929ee1249e14cc92ac122608318d200aa7c665d6700ad1f95b21d9fb9bdc12",
+      "line": 73,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/computations/verification/verify_planck_affine.py\", line 146, in <module>\n    ok(False, 'radian_Fejer_h_guard')\n  File \"<isolated-test>/computations/verification/verify_planck_affine.py\", line 18, in ok\n    raise ArithmeticError(k)\nArithmeticError: radian_Fejer_h_guard\n"
+    }
+  ]
+}

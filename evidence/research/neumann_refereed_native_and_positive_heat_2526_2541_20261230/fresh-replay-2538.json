@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2538",
+    "mode": "maintained",
+    "source_name": "verify_shrinking_full_cauchy_core.py",
+    "source_sha256": "43870029933869d524f21f20126b362da093dc7f68b452ea8caedf539d6441c5",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"Cauchy_characteristic_moving_integer_clock\": 16,\n    \"actual_closed_near_root_positive_support\": 12,\n    \"actual_discrete_coherent_tightness_all_dates\": 21,\n    \"bad_plus_good_true_word_exact\": 42,\n    \"cyclic_normalized_true_word_no_power_of_N_per_edge\": 12,\n    \"entire_positive_core_interval\": 4,\n    \"exact_subword_total_elapsed_date_cost\": 21844,\n    \"exact_true_bare_coherent_opposites\": 21,\n    \"exponential_Wick_Taylor_sum_exact\": 20,\n    \"finite_lattice_near_periodic_cover_including_aliases\": 21,\n    \"full_marked_HS_mass_identity\": 9,\n    \"moving_Cauchy_density_below_fixed_angle\": 16,\n    \"real_clock_principal_rounding_true_eigenbases\": 36,\n    \"specified_bad_edge_charged_with_other_edge_dropped\": 42\n  },\n  \"source_sha256\": \"00e9f275d4893799c11c7e9eac2667f56341e33f1f17a3da9f84d0deec194bcc\",\n  \"status\": \"PASS\",\n  \"total\": 22116\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2538",
+    "mode": "maintained-repeat",
+    "source_name": "verify_shrinking_full_cauchy_core.py",
+    "source_sha256": "43870029933869d524f21f20126b362da093dc7f68b452ea8caedf539d6441c5",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"Cauchy_characteristic_moving_integer_clock\": 16,\n    \"actual_closed_near_root_positive_support\": 12,\n    \"actual_discrete_coherent_tightness_all_dates\": 21,\n    \"bad_plus_good_true_word_exact\": 42,\n    \"cyclic_normalized_true_word_no_power_of_N_per_edge\": 12,\n    \"entire_positive_core_interval\": 4,\n    \"exact_subword_total_elapsed_date_cost\": 21844,\n    \"exact_true_bare_coherent_opposites\": 21,\n    \"exponential_Wick_Taylor_sum_exact\": 20,\n    \"finite_lattice_near_periodic_cover_including_aliases\": 21,\n    \"full_marked_HS_mass_identity\": 9,\n    \"moving_Cauchy_density_below_fixed_angle\": 16,\n    \"real_clock_principal_rounding_true_eigenbases\": 36,\n    \"specified_bad_edge_charged_with_other_edge_dropped\": 42\n  },\n  \"source_sha256\": \"00e9f275d4893799c11c7e9eac2667f56341e33f1f17a3da9f84d0deec194bcc\",\n  \"status\": \"PASS\",\n  \"total\": 22116\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2538",
+    "mode": "original",
+    "source_name": "verify_shrinking_full_cauchy_core.py",
+    "source_sha256": "e0d6555803eac24c39796f48e193720e1dd46fad56f3c9509e246720b2dc258f",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"Cauchy_characteristic_moving_integer_clock\": 16,\n    \"actual_closed_near_root_positive_support\": 12,\n    \"actual_discrete_coherent_tightness_all_dates\": 21,\n    \"bad_plus_good_true_word_exact\": 42,\n    \"cyclic_normalized_true_word_no_power_of_N_per_edge\": 12,\n    \"entire_positive_core_interval\": 4,\n    \"exact_subword_total_elapsed_date_cost\": 21844,\n    \"exact_true_bare_coherent_opposites\": 21,\n    \"exponential_Wick_Taylor_sum_exact\": 20,\n    \"finite_lattice_near_periodic_cover_including_aliases\": 21,\n    \"full_marked_HS_mass_identity\": 9,\n    \"moving_Cauchy_density_below_fixed_angle\": 16,\n    \"real_clock_principal_rounding_true_eigenbases\": 36,\n    \"specified_bad_edge_charged_with_other_edge_dropped\": 42\n  },\n  \"source_sha256\": \"00e9f275d4893799c11c7e9eac2667f56341e33f1f17a3da9f84d0deec194bcc\",\n  \"status\": \"PASS\",\n  \"total\": 22116\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2538",
+    "mode": "optimizer-refusal-O",
+    "source_name": "verify_shrinking_full_cauchy_core.py",
+    "source_sha256": "43870029933869d524f21f20126b362da093dc7f68b452ea8caedf539d6441c5",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_shrinking_full_cauchy_core.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python rejected')\nRuntimeError: normal verification required; optimized Python rejected\n"
+  },
+  {
+    "claim": "BGS-TRACE-2538",
+    "mode": "optimizer-refusal-OO",
+    "source_name": "verify_shrinking_full_cauchy_core.py",
+    "source_sha256": "43870029933869d524f21f20126b362da093dc7f68b452ea8caedf539d6441c5",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_shrinking_full_cauchy_core.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python rejected')\nRuntimeError: normal verification required; optimized Python rejected\n"
+  },
+  {
+    "claim": "BGS-TRACE-2538",
+    "mode": "optimizer-refusal-env1",
+    "source_name": "verify_shrinking_full_cauchy_core.py",
+    "source_sha256": "43870029933869d524f21f20126b362da093dc7f68b452ea8caedf539d6441c5",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_shrinking_full_cauchy_core.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python rejected')\nRuntimeError: normal verification required; optimized Python rejected\n"
+  },
+  {
+    "claim": "BGS-TRACE-2538",
+    "mode": "optimizer-refusal-env2",
+    "source_name": "verify_shrinking_full_cauchy_core.py",
+    "source_sha256": "43870029933869d524f21f20126b362da093dc7f68b452ea8caedf539d6441c5",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_shrinking_full_cauchy_core.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python rejected')\nRuntimeError: normal verification required; optimized Python rejected\n"
+  },
+  {
+    "claim": "BGS-TRACE-2538",
+    "mode": "lean",
+    "source_name": "NativeShrinkingFullCauchyCoreFinite.lean",
+    "source_sha256": "10fcac1fe4ddaeac6a5998b3d98e00f32d7e3596810dced2b082410a3c340876",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.NativeShrinkingFullCauchyCoreFinite.triangle_delete' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeShrinkingFullCauchyCoreFinite.duplicate_zero_elapsed' depends on axioms: [propext]\n'Bgs.NativeShrinkingFullCauchyCoreFinite.reverse_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeShrinkingFullCauchyCoreFinite.loop_cancel' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeShrinkingFullCauchyCoreFinite.fractional_order' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeShrinkingFullCauchyCoreFinite.elapsed_two_branches' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeShrinkingFullCauchyCoreFinite.secondary_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeShrinkingFullCauchyCoreFinite.Wick_order_ratio' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeShrinkingFullCauchyCoreFinite.DC_ground_width' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeShrinkingFullCauchyCoreFinite.Cauchy_scale_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeShrinkingFullCauchyCoreFinite.spectral_chord' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  }
+]
