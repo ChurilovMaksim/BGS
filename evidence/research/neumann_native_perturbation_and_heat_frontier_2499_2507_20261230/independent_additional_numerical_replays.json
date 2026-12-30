@@ -1,0 +1,61 @@
+{
+  "scope": "Fresh exact independent finite constituents, not an analytic proof.",
+  "runs": [
+    {
+      "script_name": "audit_dense_occupation.py",
+      "exact_frozen_sha256": "b69de570180746a0c27b575fc38e0dcfbb09c47281b43498f8a2d6e1dc37fb7c",
+      "stdout": "{\n  \"checks\": {\n    \"circular_quadrature_dense_all_date_second\": 8,\n    \"circular_quadrature_unbiased_mean\": 8,\n    \"rational_dense_connected_spanning_tree_majorant\": 441,\n    \"real_Gaussian_wrong_self_contractions\": 8,\n    \"static_all_clock_quadrature_variance\": 8,\n    \"strict_multiple_tree_overcount\": 115,\n    \"weighted_matching_distinctness_after_row_bound\": 63\n  },\n  \"scope\": \"exact rational graph sums and finite Gaussian-quadrature operator controls only\",\n  \"total\": 651\n}\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "script_name": "audit_signed_unitary_quenched.py",
+      "exact_frozen_sha256": "98544b65387954360afb339bfadf369b8557c4aa1a95833d27d0af878435e9f2",
+      "stdout": "{\n  \"counts\": {\n    \"fejer_blocks\": 432,\n    \"ignoring_rotation\": 982,\n    \"repeated_blocks\": 20,\n    \"short_gram\": 12,\n    \"trace_derivatives\": 984,\n    \"velocities\": 48,\n    \"wrong_sign\": 984\n  },\n  \"max_errors\": {\n    \"cov_moment\": 3.1086244689504383e-15,\n    \"duhamel\": 3.608224830031759e-16,\n    \"short\": 6.661338147750939e-16,\n    \"slope\": 1.1506354643531225e-06,\n    \"state_mass\": 2.220446049250313e-16\n  },\n  \"scope\": \"Nonliteral finite matrices validate algebra, not the native asymptotic or vanishing bias.\",\n  \"status\": \"PASS\"\n}\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "script_name": "audit_real_drift_countermodel.py",
+      "exact_frozen_sha256": "502549773d56eea98e68566e8e2879ae7a095b525c9d7a81b741f7a7dca5f873",
+      "stdout": "{\n  \"counts\": {\n    \"complex_polarization\": 112,\n    \"crossed_wick\": 5,\n    \"derivative_pinched_on_resonance\": 52,\n    \"literal_tent_lower_bound\": 694,\n    \"nonconstant_cluster_trace\": 14,\n    \"nonresonant_g_second\": 160,\n    \"nonresonant_pointwise_sign\": 160,\n    \"pinch_all_effects\": 5,\n    \"pinch_variance_floor\": 5,\n    \"real_path_cubic_bound\": 212,\n    \"resonant_canonical_count\": 347,\n    \"resonant_g_second\": 52,\n    \"resonant_gap\": 347,\n    \"resonant_pointwise_sign\": 52,\n    \"same_frame_resolution\": 5,\n    \"same_frame_squares\": 5,\n    \"static_real_scalar_variance\": 5,\n    \"tower_exact\": 347\n  },\n  \"scope\": \"finite algebra and arithmetic only, distinct code\"\n}\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "script_name": "independent_planck_capacity.py",
+      "exact_frozen_sha256": "c34b94e2f6d133640c25612b7eb367c7c882c70ffa38ff68250dcdbec68ef9dc",
+      "stdout": "{\"checks\": {\"all_orders_lower\": 6, \"alternating_factorization_signed\": 6, \"exact_binomial_centering_all_subsets\": 28, \"exact_scalar_lower\": 28, \"temporal_complex_PSD_scalar_orientation\": 6, \"two_physical_shore_signed_marginals_real_psd\": 28}, \"scope\": \"exact integer finite-array checks; not analytic dynamics\", \"total\": 102}\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "script_name": "verify_offshell_blaschke_exact.py",
+      "exact_frozen_sha256": "3b0feee7790fec1f198769c5923ae16f5716df942ce2be4b6d095b8f66ebf672",
+      "stdout": "{\"checks\": {\"detector_symmetry\": 9, \"direct_heat_scan\": 576, \"floor\": 9, \"offshell_formula\": 18, \"regular\": 64}, \"scope\": \"exact rational finite controls; direct Weyl alternant heat, independent inner coefficient recurrence, rigorous tails\", \"total\": 676}\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "script_name": "audit_operator_code.py",
+      "exact_frozen_sha256": "eeef841617cae8fde3d9b0377afab3de523b6805759a34103a3481b54a622ebb",
+      "stdout": "{\n  \"counts\": {\n    \"actual_signed_generator_on_displaced_Hermite\": 128,\n    \"bare_word_with_true_complex_phase_not_modulus\": 8,\n    \"complex_displaced_Hermite_paired_exact_Fourier\": 32,\n    \"direct_plane_chirp_phase_and_modulus\": 8,\n    \"fixed_39_numerical_floor_checks\": 1,\n    \"noncoprime_h_kappa_pairs\": 2,\n    \"paired_exact_chirp\": 64,\n    \"whole_polar_range_compression_at_one_bare_step\": 3,\n    \"wrong_signed_second_shore_witness\": 128\n  },\n  \"scope\": \"finite physical generator and metaplectic lift controls, no BGS limit\",\n  \"total\": 374,\n  \"worst_rel\": {\n    \"actual_signed_generator_on_displaced_Hermite\": 1.410540869129864e-14,\n    \"bare_word_with_true_complex_phase_not_modulus\": 3.020361050599962e-15,\n    \"complex_displaced_Hermite_paired_exact_Fourier\": 1.6820619623346025e-15,\n    \"paired_exact_chirp\": 1.3535041860881143e-14\n  }\n}\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "script_name": "audit_real_crowding_bridge.py",
+      "exact_frozen_sha256": "8f605c2db9d9ba92539cb26bb410f1838af6a03e655f793a0cc484cb4b5cf2d7",
+      "stdout": "{\n  \"all_state_variance_operator\": 4,\n  \"cohomological_telescoping\": 40,\n  \"conditional_pair_marginals\": 6480,\n  \"cyclic_crowding_bound\": 176,\n  \"each_signed_source_first_character\": 80,\n  \"each_source_chord_square\": 80,\n  \"opposite_gaussian_bias_cancellation\": 40,\n  \"product_kernel_recovers_actual_band\": 80,\n  \"true_static_unitary_linear_remainder\": 80,\n  \"two_stochastic_marginals\": 80\n}\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "script_name": "independent_centered_planck.py",
+      "exact_frozen_sha256": "cc6aed59ceacec08d548374ecb3eb9253512570db7ebd8aeb86ae788122fd7f3",
+      "stdout": "{\n  \"checks\": {\n    \"Moyal-self-duality-direct\": 6,\n    \"contracted-centered-operator-Frourier-energy\": 246,\n    \"direct-noncommuting-trace-variation\": 12,\n    \"finite-balanced-4th-moment\": 4,\n    \"full-scalar-removed\": 6,\n    \"individual-vector-Weyl-uncertainty\": 60,\n    \"native-tent-negative-remembered-bare-clock\": 2,\n    \"phase-ensemble-actual-mean\": 4,\n    \"phase-positive-fraction\": 4,\n    \"real-Hermitian-traceless-static-directions\": 6,\n    \"real-perturbation-susceptibility\": 246,\n    \"scalar-null-covariance\": 6,\n    \"signed-clock-reversal\": 120,\n    \"translated-time-Weyl-cross-Gram\": 144,\n    \"two-window-centered-scalar-alternative\": 144\n  },\n  \"construction\": \"direct finite Weyls and independent unitary susceptibility, translated frame Gram and exact finite phase quadrature\",\n  \"max_errors\": {\n    \"Moyal-self-duality-direct\": 8.2665070496721e-16,\n    \"contracted-centered-operator-Frourier-energy\": 3.839190869976099e-15,\n    \"direct-noncommuting-trace-variation\": 2.6838087308078684e-11,\n    \"finite-balanced-4th-moment\": 2.775566900241869e-17,\n    \"full-scalar-removed\": 7.993605777301127e-15,\n    \"phase-ensemble-actual-mean\": 8.32931965582914e-17,\n    \"real-perturbation-susceptibility\": 2.6645352591003757e-15,\n    \"scalar-null-covariance\": 4.520599052620879e-15,\n    \"signed-clock-reversal\": 4.107825191113079e-15,\n    \"translated-time-Weyl-cross-Gram\": 5.400124791776761e-13\n  },\n  \"status\": \"PASS\",\n  \"total\": 1010\n}\n",
+      "stderr": "",
+      "exit": 0
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2509",
+    "path": "computations/verification/verify_native_genuine_fixed_time.py",
+    "sha256": "906b5c6856caffdc26d9df805584722b0f2b5ec3a103d7786904d25807ab7913",
+    "mode": "positive-normal-finiteheat-1-verify_native_genuine_fixed_time",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"canonical_exact_lower\": \"102058670810449330068951262456193877537821/16411773804403304479566594395403125000000\", \"checks\": {\"Wiener_bound\": 288, \"all_alternating_adjacent_ratios\": 99, \"bare_rank_and_return_integrality\": 33, \"bare_transport_implies_grouped_return\": 33, \"exact_finite_Haar_and_strict_ceiling\": 89, \"exact_residual_constant\": 12, \"finite_Hardy_partial_norm\": 99, \"full_canonical_exact_guard\": 1, \"native_fold_excess_exponential_certificate\": 66, \"signed_comb_exact\": 99, \"signed_lower_positive\": 4, \"two_term_signed_lower\": 96, \"uniform_alternating_ratios\": 4, \"uniform_interval_bounds\": 4}, \"individual_Cj\": [\"20559569051658031/34081997929175000\", \"75689161278010697/136327991716700000\", \"17166348177782757/34081997929175000\", \"214192212146519591/477147971008450000\"], \"scope\": \"finite exact margins and independent small-calibration kernels only\", \"total\": 927}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2509",
+    "path": "computations/verification/verify_native_genuine_fixed_time.py",
+    "sha256": "906b5c6856caffdc26d9df805584722b0f2b5ec3a103d7786904d25807ab7913",
+    "mode": "positive-repeat-finiteheat-1-verify_native_genuine_fixed_time",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"canonical_exact_lower\": \"102058670810449330068951262456193877537821/16411773804403304479566594395403125000000\", \"checks\": {\"Wiener_bound\": 288, \"all_alternating_adjacent_ratios\": 99, \"bare_rank_and_return_integrality\": 33, \"bare_transport_implies_grouped_return\": 33, \"exact_finite_Haar_and_strict_ceiling\": 89, \"exact_residual_constant\": 12, \"finite_Hardy_partial_norm\": 99, \"full_canonical_exact_guard\": 1, \"native_fold_excess_exponential_certificate\": 66, \"signed_comb_exact\": 99, \"signed_lower_positive\": 4, \"two_term_signed_lower\": 96, \"uniform_alternating_ratios\": 4, \"uniform_interval_bounds\": 4}, \"individual_Cj\": [\"20559569051658031/34081997929175000\", \"75689161278010697/136327991716700000\", \"17166348177782757/34081997929175000\", \"214192212146519591/477147971008450000\"], \"scope\": \"finite exact margins and independent small-calibration kernels only\", \"total\": 927}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2509",
+    "path": "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/finiteheat-1-verify_native_genuine_fixed_time-original-verify_native_genuine_fixed_time.py.txt",
+    "sha256": "ec78e393f0c214efc2db7dad28a67bd98cd25bac63c06a2b47b4d6b2d988e672",
+    "mode": "original-normal-finiteheat-1-verify_native_genuine_fixed_time",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"canonical_exact_lower\": \"102058670810449330068951262456193877537821/16411773804403304479566594395403125000000\", \"checks\": {\"Wiener_bound\": 288, \"all_alternating_adjacent_ratios\": 99, \"bare_rank_and_return_integrality\": 33, \"bare_transport_implies_grouped_return\": 33, \"exact_finite_Haar_and_strict_ceiling\": 89, \"exact_residual_constant\": 12, \"finite_Hardy_partial_norm\": 99, \"full_canonical_exact_guard\": 1, \"native_fold_excess_exponential_certificate\": 66, \"signed_comb_exact\": 99, \"signed_lower_positive\": 4, \"two_term_signed_lower\": 96, \"uniform_alternating_ratios\": 4, \"uniform_interval_bounds\": 4}, \"individual_Cj\": [\"20559569051658031/34081997929175000\", \"75689161278010697/136327991716700000\", \"17166348177782757/34081997929175000\", \"214192212146519591/477147971008450000\"], \"scope\": \"finite exact margins and independent small-calibration kernels only\", \"total\": 927}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2509",
+    "path": "computations/verification/verify_native_genuine_fixed_time.py",
+    "sha256": "906b5c6856caffdc26d9df805584722b0f2b5ec3a103d7786904d25807ab7913",
+    "mode": "optimizer-refusal-finiteheat-1-verify_native_genuine_fixed_time-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_genuine_fixed_time.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2509",
+    "path": "computations/verification/verify_native_genuine_fixed_time.py",
+    "sha256": "906b5c6856caffdc26d9df805584722b0f2b5ec3a103d7786904d25807ab7913",
+    "mode": "optimizer-refusal-finiteheat-1-verify_native_genuine_fixed_time-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_genuine_fixed_time.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2509",
+    "path": "computations/verification/verify_native_genuine_fixed_time.py",
+    "sha256": "906b5c6856caffdc26d9df805584722b0f2b5ec3a103d7786904d25807ab7913",
+    "mode": "optimizer-refusal-finiteheat-1-verify_native_genuine_fixed_time-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_genuine_fixed_time.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2509",
+    "path": "computations/verification/verify_native_genuine_fixed_time.py",
+    "sha256": "906b5c6856caffdc26d9df805584722b0f2b5ec3a103d7786904d25807ab7913",
+    "mode": "optimizer-refusal-finiteheat-1-verify_native_genuine_fixed_time-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_genuine_fixed_time.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2509",
+    "path": "formalization/Bgs/NativeGenuineFixedTimeFinite.lean",
+    "sha256": "6afb1f66ff55eb6752c23c766f9c2468c300e60a833822c1193a482b674164d8",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.NativeFixedTimeHeat.rank_split' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedTimeHeat.four_actual_clocks' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedTimeHeat.pulse_weights_cleared' does not depend on any axioms\n'Bgs.NativeFixedTimeHeat.signed_eight_term' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedTimeHeat.signed_eight_term_abs' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedTimeHeat.haar_pulse_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedTimeHeat.haar_pulse_defect_pos' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedTimeHeat.four_rational_bounds' does not depend on any axioms\n'Bgs.NativeFixedTimeHeat.canonical_whole_strict' does not depend on any axioms\n'Bgs.NativeFixedTimeHeat.comparison_twice' does not depend on any axioms\n'Bgs.NativeFixedTimeHeat.positive_extra_term' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedTimeHeat.exact_reciprocal_defect' depends on axioms: [propext, Quot.sound]\n",
+    "stderr": ""
+  }
+]

@@ -1,0 +1,94 @@
+[
+  {
+    "claim": "BGS-TRACE-2498",
+    "path": "computations/verification/verify_native_full_relative_aperture_return.py",
+    "sha256": "4e9197c4337a00d329c4b79dcfdad765dedfc0df24be05ffa8aaa7d2bb4a80c5",
+    "mode": "positive-normal-return-1-verify_native_full_relative_aperture_return",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"weyl\": {\n    \"reciprocal_identities\": 1968,\n    \"wrong_orientations_detected\": 480,\n    \"max_transition_error\": 1.8177253402510354e-15\n  },\n  \"pairs\": [\n    {\n      \"N\": 5,\n      \"M\": 3,\n      \"r\": 1.1,\n      \"Y_bound_slacks\": [\n        0.005310601453136776,\n        0.1248205387695559,\n        0.09212165242961057,\n        0.10118312516231864,\n        0.14844558017627052\n      ],\n      \"plateau\": 0.757261400658563,\n      \"bell_extra\": 0.0\n    },\n    {\n      \"N\": 9,\n      \"M\": 3,\n      \"r\": 1.6,\n      \"Y_bound_slacks\": [\n        0.12630554610262346,\n        0.36562198529588696,\n        0.4424634018802921,\n        0.35189814216013615,\n        0.4072745162999158\n      ],\n      \"plateau\": 0.3901231223601836,\n      \"bell_extra\": 0.0\n    },\n    {\n      \"N\": 9,\n      \"M\": 9,\n      \"r\": 1.1,\n      \"Y_bound_slacks\": [\n        1.1102230246251565e-16,\n        -3.3306690738754696e-16,\n        1.1102230246251565e-16,\n        -1.1102230246251565e-16,\n        -1.1102230246251565e-16\n      ],\n      \"plateau\": 0.7764783452043376,\n      \"bell_extra\": 0.019216944545774807\n    },\n    {\n      \"N\": 7,\n      \"M\": 7,\n      \"r\": 5.3,\n      \"Y_bound_slacks\": [\n        -1.1102230246251565e-16,\n        -1.1102230246251565e-16,\n        -3.3306690738754696e-16,\n        -4.440892098500626e-16,\n        -3.3306690738754696e-16\n      ],\n      \"plateau\": 0.9972926405714437,\n      \"bell_extra\": 0.9721291890042313\n    },\n    {\n      \"N\": 15,\n      \"M\": 9,\n      \"r\": 2.1,\n      \"Y_bound_slacks\": [\n        1.0865128405868063e-06,\n        0.10980647499859508,\n        0.1264001575737213,\n        0.12735221891806875,\n        0.11779921473084515\n      ],\n      \"plateau\": 0.22675649720492785,\n      \"bell_extra\": 0.0\n    },\n    {\n      \"N\": 11,\n      \"M\": 5,\n      \"r\": 2.5,\n      \"Y_bound_slacks\": [\n        0.08643535150435566,\n        0.420887385894014,\n        0.4140997397709023,\n        0.42928313598353973,\n        0.444825452604044\n      ],\n      \"plateau\": 0.15999999809967552,\n      \"bell_extra\": 0.0\n    }\n  ],\n  \"bare\": [\n    [\n      16.0,\n      1,\n      0.3162277660168379,\n      0.31622776601683794\n    ],\n    [\n      16.0,\n      2,\n      0.055470019622524104,\n      0.05547001962252291\n    ],\n    [\n      77.0,\n      1,\n      0.3162277660168379,\n      0.31622776601683794\n    ],\n    [\n      77.0,\n      2,\n      0.055470019622522904,\n      0.05547001962252291\n    ],\n    [\n      190.0,\n      1,\n      0.31622776601683794,\n      0.31622776601683794\n    ],\n    [\n      190.0,\n      2,\n      0.055470019622522924,\n      0.05547001962252291\n    ],\n    [\n      310.0,\n      1,\n      0.31622776601683794,\n      0.31622776601683794\n    ],\n    [\n      310.0,\n      2,\n      0.05547001962252291,\n      0.05547001962252291\n    ]\n  ],\n  \"nonlinear_shear\": [\n    [\n      39.81109923433526,\n      2511.937673746822,\n      0.0005791262276313348,\n      0.3859406565096198\n    ],\n    [\n      316.2325093977531,\n      316.23250939775306,\n      2.2815071990576475e-05,\n      0.3843938807892849\n    ],\n    [\n      2511.9376737468237,\n      39.81109923433523,\n      0.0008642386695971638,\n      0.3855447693503423\n    ]\n  ],\n  \"adverse\": true,\n  \"scope\": \"Finite algebra, four-Weyl DFT, true bare permutation and independent nonlinear/adjoint controls; not the native limiting theorem.\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2498",
+    "path": "computations/verification/verify_native_full_relative_aperture_return.py",
+    "sha256": "4e9197c4337a00d329c4b79dcfdad765dedfc0df24be05ffa8aaa7d2bb4a80c5",
+    "mode": "positive-repeat-return-1-verify_native_full_relative_aperture_return",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"weyl\": {\n    \"reciprocal_identities\": 1968,\n    \"wrong_orientations_detected\": 480,\n    \"max_transition_error\": 1.8177253402510354e-15\n  },\n  \"pairs\": [\n    {\n      \"N\": 5,\n      \"M\": 3,\n      \"r\": 1.1,\n      \"Y_bound_slacks\": [\n        0.005310601453136776,\n        0.1248205387695559,\n        0.09212165242961057,\n        0.10118312516231864,\n        0.14844558017627052\n      ],\n      \"plateau\": 0.757261400658563,\n      \"bell_extra\": 0.0\n    },\n    {\n      \"N\": 9,\n      \"M\": 3,\n      \"r\": 1.6,\n      \"Y_bound_slacks\": [\n        0.12630554610262346,\n        0.36562198529588696,\n        0.4424634018802921,\n        0.35189814216013615,\n        0.4072745162999158\n      ],\n      \"plateau\": 0.3901231223601836,\n      \"bell_extra\": 0.0\n    },\n    {\n      \"N\": 9,\n      \"M\": 9,\n      \"r\": 1.1,\n      \"Y_bound_slacks\": [\n        1.1102230246251565e-16,\n        -3.3306690738754696e-16,\n        1.1102230246251565e-16,\n        -1.1102230246251565e-16,\n        -1.1102230246251565e-16\n      ],\n      \"plateau\": 0.7764783452043376,\n      \"bell_extra\": 0.019216944545774807\n    },\n    {\n      \"N\": 7,\n      \"M\": 7,\n      \"r\": 5.3,\n      \"Y_bound_slacks\": [\n        -1.1102230246251565e-16,\n        -1.1102230246251565e-16,\n        -3.3306690738754696e-16,\n        -4.440892098500626e-16,\n        -3.3306690738754696e-16\n      ],\n      \"plateau\": 0.9972926405714437,\n      \"bell_extra\": 0.9721291890042313\n    },\n    {\n      \"N\": 15,\n      \"M\": 9,\n      \"r\": 2.1,\n      \"Y_bound_slacks\": [\n        1.0865128405868063e-06,\n        0.10980647499859508,\n        0.1264001575737213,\n        0.12735221891806875,\n        0.11779921473084515\n      ],\n      \"plateau\": 0.22675649720492785,\n      \"bell_extra\": 0.0\n    },\n    {\n      \"N\": 11,\n      \"M\": 5,\n      \"r\": 2.5,\n      \"Y_bound_slacks\": [\n        0.08643535150435566,\n        0.420887385894014,\n        0.4140997397709023,\n        0.42928313598353973,\n        0.444825452604044\n      ],\n      \"plateau\": 0.15999999809967552,\n      \"bell_extra\": 0.0\n    }\n  ],\n  \"bare\": [\n    [\n      16.0,\n      1,\n      0.3162277660168379,\n      0.31622776601683794\n    ],\n    [\n      16.0,\n      2,\n      0.055470019622524104,\n      0.05547001962252291\n    ],\n    [\n      77.0,\n      1,\n      0.3162277660168379,\n      0.31622776601683794\n    ],\n    [\n      77.0,\n      2,\n      0.055470019622522904,\n      0.05547001962252291\n    ],\n    [\n      190.0,\n      1,\n      0.31622776601683794,\n      0.31622776601683794\n    ],\n    [\n      190.0,\n      2,\n      0.055470019622522924,\n      0.05547001962252291\n    ],\n    [\n      310.0,\n      1,\n      0.31622776601683794,\n      0.31622776601683794\n    ],\n    [\n      310.0,\n      2,\n      0.05547001962252291,\n      0.05547001962252291\n    ]\n  ],\n  \"nonlinear_shear\": [\n    [\n      39.81109923433526,\n      2511.937673746822,\n      0.0005791262276313348,\n      0.3859406565096198\n    ],\n    [\n      316.2325093977531,\n      316.23250939775306,\n      2.2815071990576475e-05,\n      0.3843938807892849\n    ],\n    [\n      2511.9376737468237,\n      39.81109923433523,\n      0.0008642386695971638,\n      0.3855447693503423\n    ]\n  ],\n  \"adverse\": true,\n  \"scope\": \"Finite algebra, four-Weyl DFT, true bare permutation and independent nonlinear/adjoint controls; not the native limiting theorem.\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2498",
+    "path": "evidence/research/neumann_reviewed_frontier_2493_2498_20261230/packets/return-1-verify_native_full_relative_aperture_return-original-verify_native_full_relative_aperture_return.py.txt",
+    "sha256": "4e9197c4337a00d329c4b79dcfdad765dedfc0df24be05ffa8aaa7d2bb4a80c5",
+    "mode": "original-normal-return-1-verify_native_full_relative_aperture_return",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"weyl\": {\n    \"reciprocal_identities\": 1968,\n    \"wrong_orientations_detected\": 480,\n    \"max_transition_error\": 1.8177253402510354e-15\n  },\n  \"pairs\": [\n    {\n      \"N\": 5,\n      \"M\": 3,\n      \"r\": 1.1,\n      \"Y_bound_slacks\": [\n        0.005310601453136776,\n        0.1248205387695559,\n        0.09212165242961057,\n        0.10118312516231864,\n        0.14844558017627052\n      ],\n      \"plateau\": 0.757261400658563,\n      \"bell_extra\": 0.0\n    },\n    {\n      \"N\": 9,\n      \"M\": 3,\n      \"r\": 1.6,\n      \"Y_bound_slacks\": [\n        0.12630554610262346,\n        0.36562198529588696,\n        0.4424634018802921,\n        0.35189814216013615,\n        0.4072745162999158\n      ],\n      \"plateau\": 0.3901231223601836,\n      \"bell_extra\": 0.0\n    },\n    {\n      \"N\": 9,\n      \"M\": 9,\n      \"r\": 1.1,\n      \"Y_bound_slacks\": [\n        1.1102230246251565e-16,\n        -3.3306690738754696e-16,\n        1.1102230246251565e-16,\n        -1.1102230246251565e-16,\n        -1.1102230246251565e-16\n      ],\n      \"plateau\": 0.7764783452043376,\n      \"bell_extra\": 0.019216944545774807\n    },\n    {\n      \"N\": 7,\n      \"M\": 7,\n      \"r\": 5.3,\n      \"Y_bound_slacks\": [\n        -1.1102230246251565e-16,\n        -1.1102230246251565e-16,\n        -3.3306690738754696e-16,\n        -4.440892098500626e-16,\n        -3.3306690738754696e-16\n      ],\n      \"plateau\": 0.9972926405714437,\n      \"bell_extra\": 0.9721291890042313\n    },\n    {\n      \"N\": 15,\n      \"M\": 9,\n      \"r\": 2.1,\n      \"Y_bound_slacks\": [\n        1.0865128405868063e-06,\n        0.10980647499859508,\n        0.1264001575737213,\n        0.12735221891806875,\n        0.11779921473084515\n      ],\n      \"plateau\": 0.22675649720492785,\n      \"bell_extra\": 0.0\n    },\n    {\n      \"N\": 11,\n      \"M\": 5,\n      \"r\": 2.5,\n      \"Y_bound_slacks\": [\n        0.08643535150435566,\n        0.420887385894014,\n        0.4140997397709023,\n        0.42928313598353973,\n        0.444825452604044\n      ],\n      \"plateau\": 0.15999999809967552,\n      \"bell_extra\": 0.0\n    }\n  ],\n  \"bare\": [\n    [\n      16.0,\n      1,\n      0.3162277660168379,\n      0.31622776601683794\n    ],\n    [\n      16.0,\n      2,\n      0.055470019622524104,\n      0.05547001962252291\n    ],\n    [\n      77.0,\n      1,\n      0.3162277660168379,\n      0.31622776601683794\n    ],\n    [\n      77.0,\n      2,\n      0.055470019622522904,\n      0.05547001962252291\n    ],\n    [\n      190.0,\n      1,\n      0.31622776601683794,\n      0.31622776601683794\n    ],\n    [\n      190.0,\n      2,\n      0.055470019622522924,\n      0.05547001962252291\n    ],\n    [\n      310.0,\n      1,\n      0.31622776601683794,\n      0.31622776601683794\n    ],\n    [\n      310.0,\n      2,\n      0.05547001962252291,\n      0.05547001962252291\n    ]\n  ],\n  \"nonlinear_shear\": [\n    [\n      39.81109923433526,\n      2511.937673746822,\n      0.0005791262276313348,\n      0.3859406565096198\n    ],\n    [\n      316.2325093977531,\n      316.23250939775306,\n      2.2815071990576475e-05,\n      0.3843938807892849\n    ],\n    [\n      2511.9376737468237,\n      39.81109923433523,\n      0.0008642386695971638,\n      0.3855447693503423\n    ]\n  ],\n  \"adverse\": true,\n  \"scope\": \"Finite algebra, four-Weyl DFT, true bare permutation and independent nonlinear/adjoint controls; not the native limiting theorem.\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2498",
+    "path": "computations/verification/verify_native_full_relative_aperture_return.py",
+    "sha256": "4e9197c4337a00d329c4b79dcfdad765dedfc0df24be05ffa8aaa7d2bb4a80c5",
+    "mode": "optimizer-refusal-return-1-verify_native_full_relative_aperture_return-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_full_relative_aperture_return.py\", line 3, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2498",
+    "path": "computations/verification/verify_native_full_relative_aperture_return.py",
+    "sha256": "4e9197c4337a00d329c4b79dcfdad765dedfc0df24be05ffa8aaa7d2bb4a80c5",
+    "mode": "optimizer-refusal-return-1-verify_native_full_relative_aperture_return-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_full_relative_aperture_return.py\", line 3, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2498",
+    "path": "computations/verification/verify_native_full_relative_aperture_return.py",
+    "sha256": "4e9197c4337a00d329c4b79dcfdad765dedfc0df24be05ffa8aaa7d2bb4a80c5",
+    "mode": "optimizer-refusal-return-1-verify_native_full_relative_aperture_return-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_full_relative_aperture_return.py\", line 3, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2498",
+    "path": "computations/verification/verify_native_full_relative_aperture_return.py",
+    "sha256": "4e9197c4337a00d329c4b79dcfdad765dedfc0df24be05ffa8aaa7d2bb4a80c5",
+    "mode": "optimizer-refusal-return-1-verify_native_full_relative_aperture_return-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_full_relative_aperture_return.py\", line 3, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2498",
+    "path": "formalization/Bgs/NativeFullRelativeApertureReturnFinite.lean",
+    "sha256": "29e2701a25e90d9d754cb9f10acf503c327ffde31437caf87a5153edd1181b7d",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2498",
+    "path": "formalization/Bgs/NativeFullRelativeApertureReturnFinite.lean",
+    "sha256": "29e2701a25e90d9d754cb9f10acf503c327ffde31437caf87a5153edd1181b7d",
+    "mode": "lean-axiom-probe",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'BGS.NativeFullRelativeApertureReturnFinite.inverseRotationDuality' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'BGS.NativeFullRelativeApertureReturnFinite.reciprocalBilinearPhase' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'BGS.NativeFullRelativeApertureReturnFinite.gaussianVolumePolynomial' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'BGS.NativeFullRelativeApertureReturnFinite.scaleProduct' depends on axioms: [propext, Quot.sound]\n'BGS.NativeFullRelativeApertureReturnFinite.alternatingPair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeFullRelativeApertureReturnFinite.gaussianAlias' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeFullRelativeApertureReturnFinite.bellProjectionBudget' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'BGS.NativeFullRelativeApertureReturnFinite.internalSignControl' does not depend on any axioms\n'BGS.NativeFullRelativeApertureReturnFinite.criticalFraction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeFullRelativeApertureReturnFinite.bareGaussianFixture' does not depend on any axioms\n",
+    "stderr": "",
+    "exact_appended_probe": "#print axioms BGS.NativeFullRelativeApertureReturnFinite.inverseRotationDuality\n#print axioms BGS.NativeFullRelativeApertureReturnFinite.reciprocalBilinearPhase\n#print axioms BGS.NativeFullRelativeApertureReturnFinite.gaussianVolumePolynomial\n#print axioms BGS.NativeFullRelativeApertureReturnFinite.scaleProduct\n#print axioms BGS.NativeFullRelativeApertureReturnFinite.alternatingPair\n#print axioms BGS.NativeFullRelativeApertureReturnFinite.gaussianAlias\n#print axioms BGS.NativeFullRelativeApertureReturnFinite.bellProjectionBudget\n#print axioms BGS.NativeFullRelativeApertureReturnFinite.internalSignControl\n#print axioms BGS.NativeFullRelativeApertureReturnFinite.criticalFraction\n#print axioms BGS.NativeFullRelativeApertureReturnFinite.bareGaussianFixture\n",
+    "probe_sha256": "6ba4b6044ab44fa8e9d129d150b1c05b9c123436acf8e0904d37957f3205e86f"
+  }
+]

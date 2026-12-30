@@ -1,0 +1,23 @@
+# BGS-TRACE-2504: Effective center transport and simultaneous native critical-code escape at a fixed clock
+
+On all unequal growing odd level pairs the true relative Gaussian critical code has an effective center unitary and simultaneous singular-value estimates at the stated clocks, with a specific raw clock-39 escape and explicit oscillator sampling. The earlier averaged return theorem is a comparison, not an input. No arbitrary-clock uniform escape or full spectral gap is asserted.
+
+## Exact proof sources
+
+Exact frozen proof and prior dependency closure; original manifested evidence retained, maintained finite verifiers adapt only assertion/guard/import structure; bounded Lean kernels only; no asymptotic inference from tests.
+
+- [native_critical_code_operator_escape_and_finite_real_transform.md](native_critical_code_operator_escape_and_finite_real_transform.md): SHA256 `feafa5429f543c566157d5e7e8a60bf7d3ccd47b530032c06cdff51e436c4c7f`.
+- [native_exact_signed_difference_level_coproduct_and_bell_erasure.md](native_exact_signed_difference_level_coproduct_and_bell_erasure.md): SHA256 `97c4e97d4dd7c8bd73b03f78105aca2b7c1117c684bab9a397dfef99516d8e68`.
+- [physical_native_corrected_prequantum_bridge.md](physical_native_corrected_prequantum_bridge.md): SHA256 `04603021ce98b993302c9eefa7ae7907b41869e7eaf74c185ab8796190892bd1`.
+- [odd_trace_and_algebraic_rigidity.md](../spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md): SHA256 `ec642c6527ba0de1a6cc916172962f7a16345872b36a7f7188cab0d61949d73f`.
+- [native_exact_additive_level_center_relative_coproduct.md](native_exact_additive_level_center_relative_coproduct.md): SHA256 `78703db2db4f96cd016c2c2d446981dead1fd3b33d31c653bff6cb4ae819f67f`.
+- [native_fixed_difference_prequantum_coherent_cross_echo_long_clock_decay.md](native_fixed_difference_prequantum_coherent_cross_echo_long_clock_decay.md): SHA256 `fcd09f39ff2a940509e89522c44faee4212ac285e9f2ddf8e7cea599b7824644`.
+- [native_fixed_difference_coherent_echo_logarithmic_uniform_long_clock_rate_locator_corrected.md](native_fixed_difference_coherent_echo_logarithmic_uniform_long_clock_rate_locator_corrected.md): SHA256 `9a71a313443248ba02a6cc7be83f4c3a9eb86251b02f94b713d3ffd56e57e2d5`.
+- [native_exact_positive_gaussian_relative_weyl_mark.md](native_exact_positive_gaussian_relative_weyl_mark.md): SHA256 `751d94876f99a5f2d421701659cd1f9fad9c39b139d8d371370693b869764274`.
+- [native_all_level_gaussian_coherence_dichotomy_and_thermal_ladder.md](native_all_level_gaussian_coherence_dichotomy_and_thermal_ladder.md): SHA256 `51685946213bd244b3b3f17c5fce53fcb67cf81f191d6e8410fec720d3fa67c0`.
+- [native_deterministic_forward_word_weyl_delocalization_and_period_register.md](native_deterministic_forward_word_weyl_delocalization_and_period_register.md): SHA256 `6eadee879a6d8694e857eea1db533ce7abba89076bed6e5730225c1f2dd83a88`.
+- [native_lossless_collision_uniform_traceless_gap_endpoint_mixing.md](native_lossless_collision_uniform_traceless_gap_endpoint_mixing.md): SHA256 `c2d7e4537896e46554ea4e2d420e402f21ea7d79e792bb8ac855d59992843211`.
+- [native_measured_gap_analytic_class_and_bare_unmeasured_barrier.md](native_measured_gap_analytic_class_and_bare_unmeasured_barrier.md): SHA256 `f482cb09e7039510ec793d20ba1cf8af66779a7edbc9f77e4136f60c9843847a`.
+- [native_weak_measurement_uniform_block_loss_and_eigenbasis_dirichlet_gap.md](native_weak_measurement_uniform_block_loss_and_eigenbasis_dirichlet_gap.md): SHA256 `a376f8b37484cd24b4e2e992b6dcde4573ecee3cd8f48ed892687fc796972518`.
+
+See the [independently reviewed packet](../../evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/README.md).

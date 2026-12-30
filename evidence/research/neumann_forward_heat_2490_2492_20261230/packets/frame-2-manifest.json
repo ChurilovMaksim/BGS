@@ -1,0 +1,32 @@
+{
+  "scope": "Actual W6 Schur-projected matched evaluation for complete fixed bounded microscopic heat p-frame, incl exterior reciprocal numerator candidates. No actual physical unmatched cancellation.",
+  "sha256": {
+    "native_heated_projected_primitive_matching_full_p_frame.md": "0b2786cf5ca9679c7945afd498e2673182c2391f1bbf846d95ae528d600eb080",
+    "replay_heated_p_frame_match.py": "2f24803e0572630c4d96476b068535f9ce3f3ec0129095f059858cea66a63bda",
+    "HeatedPFrameMatchedFinite.lean": "b30411d2790cb5a2d6327cec144cdaec0b3768bdb65de504ba66311e8bcbff16",
+    "HeatedPFrameMatchedFinite.log": "d37fce98dbfbf29616780e58821e0f6eee99f8343844422f95c9f18e07a843e4"
+  },
+  "tests": {
+    "exterior_hook_Giambelli_checks": 873,
+    "annihilator_coherence_checks": 810,
+    "rim_hook_Casimir_checks": 2547,
+    "heated_commutator_cases": 72,
+    "Lean_declarations": 6,
+    "Lean_version": "4.33.1",
+    "Lean_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "commands": [
+    "OPENBLAS_NUM_THREADS=1 python native-time-mixture-new/replay_heated_p_frame_match.py",
+    "lean-recovery/lean-4.33.1-linux/bin/lean native-time-mixture-new/HeatedPFrameMatchedFinite.lean"
+  ],
+  "prior_source": [
+    "native_full_finite_schur_projected_w6_matched_gaussian_transfer.md (TRACE1208 primitive bounds + prior actual projected proof)",
+    "full_ratio_one_shore_cauchy_frame_and_gauged_heat_control.md (exact heated p-frame)",
+    "native_complete_projected_unmatched_bounded_degree_reduction.md"
+  ],
+  "independent_audit": "Root conceptual review pending exact analytic independent gate; no final PASS claimed."
+}

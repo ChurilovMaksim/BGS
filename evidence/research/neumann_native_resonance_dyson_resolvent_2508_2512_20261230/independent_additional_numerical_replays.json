@@ -1,0 +1,47 @@
+{
+  "scope": "Fresh exact independent finite constituents, not an analytic proof.",
+  "runs": [
+    {
+      "script_name": "audit_planck_resonance.py",
+      "exact_frozen_sha256": "04130768d6ca8859c38d9558619d769d0d26507b2c1a6aff7c1e3a52baf43bba",
+      "stdout": "{\n  \"counts\": {\n    \"bare_finite_tangent_overlap\": 15,\n    \"bell_reducing\": 8,\n    \"dilog_mass_mesh\": 3,\n    \"direct_true_physical_gram\": 4,\n    \"exact_trace\": 4,\n    \"inverse_adjoint_angle\": 40,\n    \"jensen_survival\": 40,\n    \"label_center_physical_shift\": 4,\n    \"label_psd_center\": 4,\n    \"label_scalar_cap\": 4,\n    \"logdet_physical\": 8,\n    \"nonnormal_radial_majorization\": 40,\n    \"nonsymmetric_wrong_inverse_negative\": 9,\n    \"schur_hilbert_schmidt\": 40,\n    \"signed_depth_shift\": 8,\n    \"weighted_logapprox_mass\": 40\n  },\n  \"errors\": {\n    \"gaussian_tangent_overlap\": 3.885780586188048e-16\n  },\n  \"scope\": \"finite actual Gaussian frame and generic unitary tests, no native limit proof\"\n}\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "script_name": "verify_planck_damped_bare_resonance.py",
+      "exact_frozen_sha256": "a67a9ed15bdee5d2baa548c76359810ba1e640ed0f4dc92c924fb7a48251de78",
+      "stdout": "N 9 loss 1.1649450023417083 square 0.2074027347284248\nN 41 loss 1.1644810529305354 square 0.139600821059185\nN 81 loss 1.1644810529300251 square 0.03185262174217872\nN 123 loss 1.1644810529300256 square 0.048179683823923986\nN 1681 loss 1.164481052930027 square 0.004241645549080974\n{\"rows\": [{\"N\": 9, \"cycles\": 9, \"det_loss_over_N\": 1.1649450023417083, \"eigenlog_square_over_N\": 0.2074027347284248, \"max_B\": 0.5000115990214864, \"short_angular_log_mass_upper_over_N\": [0.07701893098577743, 0.07701893098577743, 0.07701893098577743, 0.13617704629661126, 0.07701893098577743], \"singular_log_square_over_N_m1_to8\": [0.37998417961892017, 1.1219157541440166, 2.1821520813717825, 3.6107485708851144, 5.357649813101115, 7.466498450223294, 10.335315446583314, 13.566079837849507], \"trace_B_over_N\": 1.0000000000000002}, {\"N\": 41, \"cycles\": 337, \"det_loss_over_N\": 1.1644810529305354, \"eigenlog_square_over_N\": 0.139600821059185, \"max_B\": 0.5000000000000004, \"short_angular_log_mass_upper_over_N\": [0.016906028794145028, 0.016906028794145028, 0.016906028794145028, 0.016906028794145028, 1.164481052930534], \"singular_log_square_over_N_m1_to8\": [0.3790120169240256, 1.0045873838619999, 1.7025914891579255, 2.4730243328118013, 3.4900205264796265, 5.265040753995502, 7.286624331525327, 9.380636647413104], \"trace_B_over_N\": 1.0000000000000004}, {\"N\": 81, \"cycles\": 81, \"det_loss_over_N\": 1.1644810529300251, \"eigenlog_square_over_N\": 0.03185262174217872, \"max_B\": 0.5, \"short_angular_log_mass_upper_over_N\": [0.008557372599505498, 0.008557372599505498, 0.008557372599505498, 0.008557390499453857, 0.008557372599505498], \"singular_log_square_over_N_m1_to8\": [0.3790120169205107, 1.00407336130807, 1.6778715059046072, 2.388515720322691, 3.1362691849408395, 3.9190790894491845, 4.73769052666821, 5.5915766130624585], \"trace_B_over_N\": 1.0000000000000004}, {\"N\": 123, \"cycles\": 1011, \"det_loss_over_N\": 1.1644810529300256, \"eigenlog_square_over_N\": 0.048179683823923986, \"max_B\": 0.5000000000000001, \"short_angular_log_mass_upper_over_N\": [0.005635342931381671, 0.005635342931381671, 0.005635342931381671, 0.005635342939106458, 0.1293867940526803], \"singular_log_square_over_N_m1_to8\": [0.3790120169205111, 1.0040724111066617, 1.6737119816535841, 2.366615353486485, 3.091892584403899, 3.9013997183945173, 4.743277945152299, 5.6085239276522545], \"trace_B_over_N\": 1.0000000000000007}, {\"N\": 1681, \"cycles\": 14113, \"det_loss_over_N\": 1.164481052930027, \"eigenlog_square_over_N\": 0.004241645549080974, \"max_B\": 0.49999999999999994, \"short_angular_log_mass_upper_over_N\": [0.0004123421657108538, 0.0004123421657108538, 0.0004123421657108538, 0.0004123421657108538, 0.0007286208846170514], \"singular_log_square_over_N_m1_to8\": [0.3790120169205099, 1.0040724097096765, 1.672441299213199, 2.3482477854004618, 3.0259072159908857, 3.7053080739303397, 4.386411623638757, 5.069194205746281], \"trace_B_over_N\": 1.0000000000000018}], \"scope\": \"Finite exact bare weighted permutation algebra + floating periodized Gaussian ambiguity/FFT; NOT actual nonzero-kick fixed-strength asymptotic.\", \"target_radial_loss\": 1.164481052930025}\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "script_name": "audit_genuine_native_fixed_heat.py",
+      "exact_frozen_sha256": "a27d8e9ccecb863f66efa42fcc87a82881379020500d335f2b7748c5e911dd01",
+      "stdout": "{\n  \"counts\": {\n    \"alternating_main_term\": 4,\n    \"direct_haar_clock_sum\": 4,\n    \"exact_canonical_lower\": 1,\n    \"exact_finite_haar_gap\": 33,\n    \"exact_threshold\": 4,\n    \"finite_tower_strict_global\": 66,\n    \"independent_recurrence_through_common_times\": 52,\n    \"residual_rank_and_Haar_tower\": 33\n  },\n  \"decimal_lower\": 6.218625239830373,\n  \"four_clock_lower\": \"102058670810449330068951262456193877537821/16411773804403304479566594395403125000000\",\n  \"individual_constants\": {\n    \"11\": \"20559569051658031/34081997929175000\",\n    \"12\": \"75689161278010697/136327991716700000\",\n    \"13\": \"17166348177782757/34081997929175000\",\n    \"14\": \"214192212146519591/477147971008450000\"\n  }\n}\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "script_name": "audit_counter_multitime_independent.py",
+      "exact_frozen_sha256": "f7c05e14ede4b2b5540344173e3235e7e1fc87a24b202392b5663d21a291ea18",
+      "stdout": "{\n  \"cotangent_modes\": 2400,\n  \"max_triple_err\": 1.942900128567828e-15,\n  \"same_path_triples\": 1540,\n  \"signed_pairs\": 54720,\n  \"status\": \"PASS\",\n  \"wrong_backward_empty\": 1540\n}\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "script_name": "audit_ungauged_resolvent.py",
+      "exact_frozen_sha256": "f5892d01d47a046b6569e3d8ebd50f9ca2a5e5b8e5ef7147ac9cd3a6e18c5ef7",
+      "stdout": "{\n  \"counts\": {\n    \"coboundary\": 290,\n    \"dependence_negative\": 36,\n    \"gauge_identity\": 36,\n    \"omitted_gauge_negative\": 36,\n    \"poisson\": 36,\n    \"spectator_bounds\": 18,\n    \"wick\": 36\n  },\n  \"max_errors\": {\n    \"commutator\": 6.004449063730082e-16,\n    \"gauge\": 1.4190831281489738e-15,\n    \"poisson\": 4.9682480351975755e-15,\n    \"wick\": 2.2737367544323206e-12\n  },\n  \"status\": \"PASS\"\n}\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "script_name": "audit_general_subcubic.py",
+      "exact_frozen_sha256": "237d68a065197d330541ca638edffcd188460b984b1cf77bcd8b2ad72a575397",
+      "stdout": "{\n  \"counts\": {\n    \"actual_sine_cubic_bound\": 20,\n    \"anisotropic_shifted_overlap\": 240,\n    \"centered_absorption_clock_jensen\": 27,\n    \"critical_nonvanishing_single_mode\": 1,\n    \"normalized_center_profile_approximation\": 9,\n    \"residue_alias_weighted_cauchy\": 18480,\n    \"true_centered_trace_shift\": 9\n  },\n  \"critical_endpoint_errors\": [\n    5.051387644812049,\n    5.139672195876569,\n    5.164626217132006,\n    5.167341505243604,\n    5.167710157542295\n  ],\n  \"scope\": \"finite kernel, analytic envelope and attention to cubic endpoint only\"\n}\n",
+      "stderr": "",
+      "exit": 0
+    }
+  ]
+}

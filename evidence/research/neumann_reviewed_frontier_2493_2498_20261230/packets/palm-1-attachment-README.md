@@ -1,0 +1,3 @@
+# Finite Dyson retrospective threshold: reviewed source packet
+
+Sources: palm_sharp_backward_heat.md (size-biased charging/transfer), deterministic_sharp_dyson_threshold.md (one deterministic family per prescribed positive time and p, both weak Sine limits, all subcritical heated count UI, divergent unheated p moment, separate p=2 canonical falsifier). The latter is a comparison array realizing exact native short spectral data, not the physical map. No native fixed-positive-time heated Sine law or third-count UI is supplied. Numerical/Lean replay certifies bounded algebra and numerics only. The prospective separate diffraction-cone extension is not part of this source packet.

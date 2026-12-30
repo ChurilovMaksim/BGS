@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2493",
+    "path": "computations/verification/verify_reciprocal_clock_heat.py",
+    "sha256": "eb421dd52ca8d341b1916d4b7bebed40dc3ff5c82c357d5601e617da1faa70ec",
+    "mode": "positive-normal-reciprocal-1-verify_reciprocal_clock_heat",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"checks\": {\"adaptive_character_compensation\": 2904, \"all_clock_unheated_alternant\": 312, \"clock_plateau_defect\": 1950, \"completed_green_inversion\": 90, \"delta_second_difference\": 90, \"direct_green_vs_alternant\": 624, \"first_boundary_kernel\": 90, \"first_gauge_constant_shift\": 32, \"global_full_mean_squared_tail_certificate\": 32, \"heat_real_positive\": 1248, \"regular_clock_response\": 1950, \"replica_dimension\": 3, \"replica_phase\": 3, \"replica_shift\": 3, \"unheated_adverse\": 16, \"zeroth_degree\": 16}, \"scope\": \"finite exact controls only\", \"total\": 9363}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2493",
+    "path": "computations/verification/verify_reciprocal_clock_heat.py",
+    "sha256": "eb421dd52ca8d341b1916d4b7bebed40dc3ff5c82c357d5601e617da1faa70ec",
+    "mode": "positive-repeat-reciprocal-1-verify_reciprocal_clock_heat",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"checks\": {\"adaptive_character_compensation\": 2904, \"all_clock_unheated_alternant\": 312, \"clock_plateau_defect\": 1950, \"completed_green_inversion\": 90, \"delta_second_difference\": 90, \"direct_green_vs_alternant\": 624, \"first_boundary_kernel\": 90, \"first_gauge_constant_shift\": 32, \"global_full_mean_squared_tail_certificate\": 32, \"heat_real_positive\": 1248, \"regular_clock_response\": 1950, \"replica_dimension\": 3, \"replica_phase\": 3, \"replica_shift\": 3, \"unheated_adverse\": 16, \"zeroth_degree\": 16}, \"scope\": \"finite exact controls only\", \"total\": 9363}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2493",
+    "path": "evidence/research/neumann_reviewed_frontier_2493_2498_20261230/packets/reciprocal-1-verify_reciprocal_clock_heat-original-verify_reciprocal_clock_heat.py.txt",
+    "sha256": "f23a5860050261f730e99a485326382895b970284c90612e9e84adb55d8a8cf2",
+    "mode": "original-normal-reciprocal-1-verify_reciprocal_clock_heat",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"checks\": {\"adaptive_character_compensation\": 2904, \"all_clock_unheated_alternant\": 312, \"clock_plateau_defect\": 1950, \"completed_green_inversion\": 90, \"delta_second_difference\": 90, \"direct_green_vs_alternant\": 624, \"first_boundary_kernel\": 90, \"first_gauge_constant_shift\": 32, \"global_full_mean_squared_tail_certificate\": 32, \"heat_real_positive\": 1248, \"regular_clock_response\": 1950, \"replica_dimension\": 3, \"replica_phase\": 3, \"replica_shift\": 3, \"unheated_adverse\": 16, \"zeroth_degree\": 16}, \"scope\": \"finite exact controls only\", \"total\": 9363}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2493",
+    "path": "computations/verification/verify_reciprocal_clock_heat.py",
+    "sha256": "eb421dd52ca8d341b1916d4b7bebed40dc3ff5c82c357d5601e617da1faa70ec",
+    "mode": "optimizer-refusal-reciprocal-1-verify_reciprocal_clock_heat-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_reciprocal_clock_heat.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2493",
+    "path": "computations/verification/verify_reciprocal_clock_heat.py",
+    "sha256": "eb421dd52ca8d341b1916d4b7bebed40dc3ff5c82c357d5601e617da1faa70ec",
+    "mode": "optimizer-refusal-reciprocal-1-verify_reciprocal_clock_heat-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_reciprocal_clock_heat.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2493",
+    "path": "computations/verification/verify_reciprocal_clock_heat.py",
+    "sha256": "eb421dd52ca8d341b1916d4b7bebed40dc3ff5c82c357d5601e617da1faa70ec",
+    "mode": "optimizer-refusal-reciprocal-1-verify_reciprocal_clock_heat-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_reciprocal_clock_heat.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2493",
+    "path": "computations/verification/verify_reciprocal_clock_heat.py",
+    "sha256": "eb421dd52ca8d341b1916d4b7bebed40dc3ff5c82c357d5601e617da1faa70ec",
+    "mode": "optimizer-refusal-reciprocal-1-verify_reciprocal_clock_heat-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_reciprocal_clock_heat.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2493",
+    "path": "formalization/Bgs/ReciprocalClockHeatFinite.lean",
+    "sha256": "7cc7cb09bfbe50cbe3e976b040cdaa357ad0ca2fe4431e787b6609596ec0dc3d",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.ReciprocalClockHeat.first_sole_neighbor' depends on axioms: [propext, Quot.sound]\n'Bgs.ReciprocalClockHeat.long_edge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ReciprocalClockHeat.second_long_edge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ReciprocalClockHeat.tail_step' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ReciprocalClockHeat.no_seam' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ReciprocalClockHeat.tail_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ReciprocalClockHeat.two_shore_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ReciprocalClockHeat.casimir_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ReciprocalClockHeat.detailed_balance_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ReciprocalClockHeat.first_gauge_log' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ReciprocalClockHeat.triangle_constraint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ReciprocalClockHeat.min_second_diff' depends on axioms: [propext, Quot.sound]\n'Bgs.ReciprocalClockHeat.green_rearrange' depends on axioms: [propext, Quot.sound]\n'Bgs.ReciprocalClockHeat.clock_contrast_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ReciprocalClockHeat.replica_scale_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  }
+]

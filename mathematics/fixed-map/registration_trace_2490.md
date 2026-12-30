@@ -1,0 +1,39 @@
+# BGS-TRACE-2490: Fixed microscopic circular Dyson heat defines a continuous semigroup on realizable common-root weak laws
+
+For arbitrary deterministic spectra or random finite spectra independent of their common uniform root, each fixed positive microscopic circular Dyson time transports converging rooted weak laws continuously, via a clipped finite external-source Gaussian approximation. On realizable laws this defines a strongly continuous semigroup. With TRACE2480, weak Sine₂ before heat is equivalent to weak Sine₂ after any one fixed positive microscopic time. Neither premise is proved for the native spectrum. No pathwise uniqueness, pointwise configuration continuity, unbounded pair UI or native signed remainder is claimed.
+
+## Exact proof sources
+
+Exact frozen proof and prior dependency closure; original manifested evidence retained, maintained finite verifiers adapt only assertion/guard/import structure; bounded Lean kernels only; no asymptotic inference from tests.
+
+- [fixed_heat_to_static_external_source.md](fixed_heat_to_static_external_source.md): SHA256 `36b342a2c949a6acc906479c7d92b72cdcf284327ad2dbd44aff417646ec90fd`.
+- [native_primitive_heat_source_transfer.md](native_primitive_heat_source_transfer.md): SHA256 `57d2ee770ff42edcd9ef147b45ac0703c43a4036f64f158878c349d050690d4f`.
+- [signed_external_source_contours_and_obstruction.md](signed_external_source_contours_and_obstruction.md): SHA256 `df943e83ccd87178fdfa6d69a787caf2a66f969ad716012129dd8664e74f0137`.
+- [root_truncated_static_kernel_tail_control.md](root_truncated_static_kernel_tail_control.md): SHA256 `71ca63355244834cc72e713273eafa2ddedc7fdd255f7bb862215ec0161d2ee0`.
+- [root_gauge_forward_weak_continuity.md](root_gauge_forward_weak_continuity.md): SHA256 `74fa969c71094d1dd2d1bd4e91448b886a141c262baec18fc892ba59425b1e99`.
+- [circular_dyson_actual_start.md](circular_dyson_actual_start.md): SHA256 `148d2daf09c8d77f4580a0f6d17b304ed76dcdcb3f7475c7cf81442568d959f3`.
+- [odd_trace_and_algebraic_rigidity.md](../spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md): SHA256 `ec642c6527ba0de1a6cc916172962f7a16345872b36a7f7188cab0d61949d73f`.
+- [exact_amplitude.md](../spectral_research/proofs/research_continuation_2026_10_20/exact_amplitude.md): SHA256 `491b18729aca4a2d36fd26463fe8c573d67883abcc515e70a3ddb057f7cd6db8`.
+- [gaussian_cocycle_and_modulus.md](../spectral_research/proofs/research_continuation_2026_10_20/gaussian_cocycle_and_modulus.md): SHA256 `96822adf0d1511b736a6a758395a647e3da5e7610e63850d32f63dd5834548bb`.
+- [physical_native_corrected_prequantum_bridge.md](physical_native_corrected_prequantum_bridge.md): SHA256 `04603021ce98b993302c9eefa7ae7907b41869e7eaf74c185ab8796190892bd1`.
+- [native_corrected_orbit_determinant_micro_matching.md](native_corrected_orbit_determinant_micro_matching.md): SHA256 `efdf75507023795b8d4e228d61886d11f68bbbe91bd6c01c0f7844fbc7749170`.
+- [native_pressure_zero_action_dephasing_and_primitive_determinant.md](native_pressure_zero_action_dephasing_and_primitive_determinant.md): SHA256 `79c2a7bb1af363cda6ac1b90a6d2968bdb54678adabf165a1b0fd14305d41fe3`.
+- [heat_transfer_global_microscopic_positive_ratio_dual.md](heat_transfer_global_microscopic_positive_ratio_dual.md): SHA256 `df0ce1ee76d66ce226aa3b909ed5b3874cdab5ad692d6534001c568f572081a4`.
+- [native_full_positive_ratio_finite_hole_character_cancellation.md](native_full_positive_ratio_finite_hole_character_cancellation.md): SHA256 `54de9f0994e6e7cb80a235a29b986c2ddea34d6004a14ae94cef341955c8a293`.
+- [native_high_clock_exact_two_particle_hole_heat_and_cross_covariance.md](native_high_clock_exact_two_particle_hole_heat_and_cross_covariance.md): SHA256 `eb166df9a855452df96880c9f0d6f44cf7034d42c5ea93a978f9162ab616e812`.
+- [native_rational_character_casimir_shell_microscopic_heat_scale.md](native_rational_character_casimir_shell_microscopic_heat_scale.md): SHA256 `d926c2f4b86d1d09b7e792e25b7d7d0bff3724a6c6bfa0677530dd71dbc31a58`.
+- [fixed_positive_microscopic_dyson_time_retrospective_sine2.md](fixed_positive_microscopic_dyson_time_retrospective_sine2.md): SHA256 `f2cadd8fdca6e792165a3aff375f9e8949450907221d4c0e390d790e58da1248`.
+- [fixed_micro_dyson_backward_count_moment_corollary.md](fixed_micro_dyson_backward_count_moment_corollary.md): SHA256 `ee84cf28d3c3dfa0a7807fc41a6cd3cb0e9cc93ac52686b54fd4b8b9bb8c2334`.
+- [jacobi_overcrowding_halo.md](jacobi_overcrowding_halo.md): SHA256 `c30ca89a9a98ff6d3c9d64872ed7c59032b56d379f4766cfd44cac87074c57d8`.
+- [native_discriminant_quantitative_canonical_pair_transfer.md](native_discriminant_quantitative_canonical_pair_transfer.md): SHA256 `61c029a7e8d1e81a11f2971be31b71e6735a1ef573952ddcb44e1abb23504217`.
+- [weak_sine2_fixed_grid_energy_defect.md](weak_sine2_fixed_grid_energy_defect.md): SHA256 `1935d5fd1a4b14ce74964b45f68d35fda75d8b40d5537ca67cb85c275f27fefd`.
+- [slow_diffeomorphism_dyson_stability_and_native_prefix_bragg_memory.md](slow_diffeomorphism_dyson_stability_and_native_prefix_bragg_memory.md): SHA256 `821270753c06e08d37869f7f9e671e306daae97adda69d698776e93be58d6b96`.
+- [coboundary_mobius_diffusion.md](coboundary_mobius_diffusion.md): SHA256 `4d35753e7af44bc4bd319353e3d86bf22feb2b585df87856013ab5c77e15841e`.
+- [clock_structure_and_noise_scale.md](clock_structure_and_noise_scale.md): SHA256 `5591065704ed58492cae4127f53c8e4631bd6b5620e5ced1f355fb3f2aec518d`.
+- [native_diffuse_phase_dlr_transfer_and_static_charge_filter.md](native_diffuse_phase_dlr_transfer_and_static_charge_filter.md): SHA256 `89ddbef62e34e0975d4054b330a0c0be609b37ac9fa4125100422e7580e1ee27`.
+- [native_crowding_weighted_planck_canonical_stability_and_smooth_angle_transport.md](native_crowding_weighted_planck_canonical_stability_and_smooth_angle_transport.md): SHA256 `7ef4976c605fc2c9fa622fd1d0ef579d6cce37992c873547e809b44d885401ff`.
+- [native_unconditional_static_scattering_signed_positive_transfer.md](native_unconditional_static_scattering_signed_positive_transfer.md): SHA256 `82a8db6e6252d6738970ef35fdf998db30166c528078744ee85d27129ddbc472`.
+- [native_circular_dlr_residual_transport_and_primitive_purification.md](native_circular_dlr_residual_transport_and_primitive_purification.md): SHA256 `fb0f0ed80fc2956f5ed99f2bee3ca24c4f67f3280c60761cc1ef3c8335a195a6`.
+- [exact_low_trace_surgery_and_sharp_discriminant_energy_indistinguishability.md](exact_low_trace_surgery_and_sharp_discriminant_energy_indistinguishability.md): SHA256 `f3a0c9217f39edf28412ec1c8552c5e507e8238906eb7e1c75b1f778ecec71e8`.
+
+See the [independently reviewed packet](../../evidence/research/neumann_forward_heat_2490_2492_20261230/README.md).

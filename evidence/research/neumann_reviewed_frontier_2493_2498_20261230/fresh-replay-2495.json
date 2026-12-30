@@ -1,0 +1,94 @@
+[
+  {
+    "claim": "BGS-TRACE-2495",
+    "path": "computations/verification/verify_sharp_backward_heat.py",
+    "sha256": "50bdae123fa87be5feb937bc26df5bff9a179edc2b908753c80340ad6d1ef2a9",
+    "mode": "positive-normal-palm-1-verify_sharp_backward_heat",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"controls\": {\n    \"Hermite_density_samples\": 1407,\n    \"block_polar_tests\": 54,\n    \"canonical_band_quadratures\": 4,\n    \"complex_cloud_fit_controls\": 63,\n    \"holomorphic_hole_tests\": 720,\n    \"integer_capacity_cases\": 59770,\n    \"inverse_threshold_exact\": 19668,\n    \"joint_disjoint_label_tests\": 6000,\n    \"noncommuting_block_controls\": 54,\n    \"nonempty_low_mass_cases\": 17468,\n    \"nonzero_cloud_bias_controls\": 54,\n    \"nyquist_adverse\": 4,\n    \"pair_dissipation_checks\": 11400,\n    \"polynomial_defect_tests\": 36,\n    \"shift_leakage_tests\": 270\n  },\n  \"result\": \"PASS\",\n  \"scope\": \"finite kernels and adverse examples only; not an asymptotic proof\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2495",
+    "path": "computations/verification/verify_sharp_backward_heat.py",
+    "sha256": "50bdae123fa87be5feb937bc26df5bff9a179edc2b908753c80340ad6d1ef2a9",
+    "mode": "positive-repeat-palm-1-verify_sharp_backward_heat",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"controls\": {\n    \"Hermite_density_samples\": 1407,\n    \"block_polar_tests\": 54,\n    \"canonical_band_quadratures\": 4,\n    \"complex_cloud_fit_controls\": 63,\n    \"holomorphic_hole_tests\": 720,\n    \"integer_capacity_cases\": 59770,\n    \"inverse_threshold_exact\": 19668,\n    \"joint_disjoint_label_tests\": 6000,\n    \"noncommuting_block_controls\": 54,\n    \"nonempty_low_mass_cases\": 17468,\n    \"nonzero_cloud_bias_controls\": 54,\n    \"nyquist_adverse\": 4,\n    \"pair_dissipation_checks\": 11400,\n    \"polynomial_defect_tests\": 36,\n    \"shift_leakage_tests\": 270\n  },\n  \"result\": \"PASS\",\n  \"scope\": \"finite kernels and adverse examples only; not an asymptotic proof\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2495",
+    "path": "evidence/research/neumann_reviewed_frontier_2493_2498_20261230/packets/palm-1-verify_sharp_backward_heat-original-verify_sharp_backward_heat.py.txt",
+    "sha256": "565ee74caf8ca073f2ce01e42f0f54142d816c71ea17ee3ea1215f60edcf649c",
+    "mode": "original-normal-palm-1-verify_sharp_backward_heat",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"controls\": {\n    \"Hermite_density_samples\": 1407,\n    \"block_polar_tests\": 54,\n    \"canonical_band_quadratures\": 4,\n    \"complex_cloud_fit_controls\": 63,\n    \"holomorphic_hole_tests\": 720,\n    \"integer_capacity_cases\": 59770,\n    \"inverse_threshold_exact\": 19668,\n    \"joint_disjoint_label_tests\": 6000,\n    \"noncommuting_block_controls\": 54,\n    \"nonempty_low_mass_cases\": 17468,\n    \"nonzero_cloud_bias_controls\": 54,\n    \"nyquist_adverse\": 4,\n    \"pair_dissipation_checks\": 11400,\n    \"polynomial_defect_tests\": 36,\n    \"shift_leakage_tests\": 270\n  },\n  \"result\": \"PASS\",\n  \"scope\": \"finite kernels and adverse examples only; not an asymptotic proof\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2495",
+    "path": "computations/verification/verify_sharp_backward_heat.py",
+    "sha256": "50bdae123fa87be5feb937bc26df5bff9a179edc2b908753c80340ad6d1ef2a9",
+    "mode": "optimizer-refusal-palm-1-verify_sharp_backward_heat-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_sharp_backward_heat.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2495",
+    "path": "computations/verification/verify_sharp_backward_heat.py",
+    "sha256": "50bdae123fa87be5feb937bc26df5bff9a179edc2b908753c80340ad6d1ef2a9",
+    "mode": "optimizer-refusal-palm-1-verify_sharp_backward_heat-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_sharp_backward_heat.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2495",
+    "path": "computations/verification/verify_sharp_backward_heat.py",
+    "sha256": "50bdae123fa87be5feb937bc26df5bff9a179edc2b908753c80340ad6d1ef2a9",
+    "mode": "optimizer-refusal-palm-1-verify_sharp_backward_heat-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_sharp_backward_heat.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2495",
+    "path": "computations/verification/verify_sharp_backward_heat.py",
+    "sha256": "50bdae123fa87be5feb937bc26df5bff9a179edc2b908753c80340ad6d1ef2a9",
+    "mode": "optimizer-refusal-palm-1-verify_sharp_backward_heat-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_sharp_backward_heat.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2495",
+    "path": "formalization/Bgs/DysonPalmSharpThresholdFinite.lean",
+    "sha256": "1b9895a3a6ff5c6a61ba3186e719877941496e8be09b3d361afea31bfb326263",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2495",
+    "path": "formalization/Bgs/DysonPalmSharpThresholdFinite.lean",
+    "sha256": "1b9895a3a6ff5c6a61ba3186e719877941496e8be09b3d361afea31bfb326263",
+    "mode": "lean-axiom-probe",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.DysonPalmSharpThresholdFinite.retained_label_mass' depends on axioms: [propext, Quot.sound]\n'Bgs.DysonPalmSharpThresholdFinite.exterior_labels_only_help' depends on axioms: [propext, Quot.sound]\n'Bgs.DysonPalmSharpThresholdFinite.aggregate_disjoint_mass' depends on axioms: [propext, Quot.sound]\n'Bgs.DysonPalmSharpThresholdFinite.bounded_polynomial_leak' depends on axioms: [propext, Quot.sound]\n'Bgs.DysonPalmSharpThresholdFinite.reflected_frequency_guard' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.DysonPalmSharpThresholdFinite.strict_threshold_guard' depends on axioms: [propext, Quot.sound]\n'Bgs.DysonPalmSharpThresholdFinite.threshold_endpoint_guard' depends on axioms: [propext, Quot.sound]\n'Bgs.DysonPalmSharpThresholdFinite.canonical_threshold' does not depend on any axioms\n",
+    "stderr": "",
+    "exact_appended_probe": "#print axioms Bgs.DysonPalmSharpThresholdFinite.retained_label_mass\n#print axioms Bgs.DysonPalmSharpThresholdFinite.exterior_labels_only_help\n#print axioms Bgs.DysonPalmSharpThresholdFinite.aggregate_disjoint_mass\n#print axioms Bgs.DysonPalmSharpThresholdFinite.bounded_polynomial_leak\n#print axioms Bgs.DysonPalmSharpThresholdFinite.reflected_frequency_guard\n#print axioms Bgs.DysonPalmSharpThresholdFinite.strict_threshold_guard\n#print axioms Bgs.DysonPalmSharpThresholdFinite.threshold_endpoint_guard\n#print axioms Bgs.DysonPalmSharpThresholdFinite.canonical_threshold\n",
+    "probe_sha256": "75053e91a750dc416d0664b9059272286c127f6e4cb9d829ab84f5c1627e0097"
+  }
+]

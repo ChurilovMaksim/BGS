@@ -1,0 +1,74 @@
+{
+  "analytic_reviews": [
+    "root-audit/native_fixed_time_heat_excess_audit.md",
+    "frontier/audit_genuine_native_fixed_heat.md"
+  ],
+  "author_finite": {
+    "canonical_exact_lower": "102058670810449330068951262456193877537821/16411773804403304479566594395403125000000",
+    "checks": {
+      "Wiener_bound": 288,
+      "all_alternating_adjacent_ratios": 99,
+      "bare_rank_and_return_integrality": 33,
+      "bare_transport_implies_grouped_return": 33,
+      "exact_finite_Haar_and_strict_ceiling": 89,
+      "exact_residual_constant": 12,
+      "finite_Hardy_partial_norm": 99,
+      "full_canonical_exact_guard": 1,
+      "native_fold_excess_exponential_certificate": 66,
+      "signed_comb_exact": 99,
+      "signed_lower_positive": 4,
+      "two_term_signed_lower": 96,
+      "uniform_alternating_ratios": 4,
+      "uniform_interval_bounds": 4
+    },
+    "individual_Cj": [
+      "20559569051658031/34081997929175000",
+      "75689161278010697/136327991716700000",
+      "17166348177782757/34081997929175000",
+      "214192212146519591/477147971008450000"
+    ],
+    "scope": "finite exact margins and independent small-calibration kernels only",
+    "total": 927
+  },
+  "direct_project_inputs": [
+    "BGS-TRACE-807",
+    "BGS-TRACE-832",
+    "BGS-TRACE-2092",
+    "BGS-TRACE-2489",
+    "companion:reciprocal_offshell_scalar.md"
+  ],
+  "formal_scope": "12 finite kernel lemmas, pinned Lean 4.33.1 import Lean; not analytic proof",
+  "independent_finite": {
+    "counts": {
+      "alternating_main_term": 4,
+      "direct_haar_clock_sum": 4,
+      "exact_canonical_lower": 1,
+      "exact_finite_haar_gap": 33,
+      "exact_threshold": 4,
+      "finite_tower_strict_global": 66,
+      "independent_recurrence_through_common_times": 52,
+      "residual_rank_and_Haar_tower": 33
+    },
+    "decimal_lower": 6.218625239830373,
+    "four_clock_lower": "102058670810449330068951262456193877537821/16411773804403304479566594395403125000000",
+    "individual_constants": {
+      "11": "20559569051658031/34081997929175000",
+      "12": "75689161278010697/136327991716700000",
+      "13": "17166348177782757/34081997929175000",
+      "14": "214192212146519591/477147971008450000"
+    }
+  },
+  "new_imported_external_contracts": [],
+  "scope": "Literal original unmodified tau=1e-80, zero characteristic: (i) every n=1..31, the true full same-time canonical squared-trace expectation >31/5 throughout 1/50<=Nt<=1/25 vs exact Haar <8/3; (ii) distinct all-clocks adaptive off-shell scan >30x (>20x) Haar at heights (16,.01) ((16,.5)) for n=1..33. Not a fixed-time statement for n=33, an infinite-tower contradiction or a claim about a Brownian realization.",
+  "sha256": {
+    "frontier/audit_genuine_native_fixed_heat.json": "14f24c416fc44120fa3091b1995c8066c8ece6aa9fd569bcbbaea947a646b9c4",
+    "frontier/audit_genuine_native_fixed_heat.md": "12c81f24bc6476083ed15da2c7a4e0877e5c27cbe66710bb5a372ce842fcccb9",
+    "frontier/audit_genuine_native_fixed_heat.py": "a27d8e9ccecb863f66efa42fcc87a82881379020500d335f2b7748c5e911dd01",
+    "root-audit/native_fixed_time_heat_excess_audit.md": "dac78802c8778dff6896438d7ac880cb98dd384ad7c3a301a486387716b9b50d",
+    "spectral62/NativeGenuineFixedTimeFinite.lean": "6afb1f66ff55eb6752c23c766f9c2468c300e60a833822c1193a482b674164d8",
+    "spectral62/NativeGenuineFixedTimeFinite_receipt.txt": "e3f974450fe76c00c7b5ec6d2672c2cd128f6750ef7b74b816c5e0d846455384",
+    "spectral62/native_fixed_time_replay.json": "9082b64b3007d927fbbb0601366186a9a61f5ec3fdf119697a2f511e7d837998",
+    "spectral62/native_genuine_fixed_time_canonical_heat_excess.md": "8b553f4cdfc758fc0704f68ec4f7363f018da93ceb1b539ca6d8ee76f936899b",
+    "spectral62/verify_native_genuine_fixed_time.py": "ec78e393f0c214efc2db7dad28a67bd98cd25bac63c06a2b47b4d6b2d988e672"
+  }
+}

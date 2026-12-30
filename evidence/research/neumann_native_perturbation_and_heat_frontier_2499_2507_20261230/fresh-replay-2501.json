@@ -1,0 +1,94 @@
+[
+  {
+    "claim": "BGS-TRACE-2501",
+    "path": "computations/verification/verify_planck_scalar.py",
+    "sha256": "faf36223730413c76a3223cef179ddd53912fba1a5a197dd6ec70b8a80806b61",
+    "mode": "positive-normal-planck-1-verify_planck_scalar",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"all_subset_marginal_scalar_residual_exact\": 264,\n    \"asynchronous_negative_control_present\": 1,\n    \"capacity_is_largest_PSD_minorant\": 24,\n    \"centered_Gram_positive\": 264,\n    \"cyclic_start_true_amplitude\": 68,\n    \"exact_frame_control\": 6,\n    \"full_signed_quenched_words_vs_matrices\": 48,\n    \"individual_signed_floor\": 264,\n    \"inhomogeneous_temporal_polynomial\": 24,\n    \"matrix_trace_before_all_reductions\": 6,\n    \"nonreal_temporal_all_orders\": 16,\n    \"nonreal_temporal_covariance_and_scalar\": 16,\n    \"nonreal_wrong_asynchronous_Gram_witnesses\": 20,\n    \"polynomial_including_pole_and_alternating\": 120,\n    \"quenched_physical_common_scalar_pathwise\": 48,\n    \"ragged_geometric_Planck_count\": 899,\n    \"real_common_phase_is_not_holomorphic_variance\": 4,\n    \"strictly_wrong_asynchronous_identification_witnesses\": 531,\n    \"whole_word_dense_Gaussian_second_moment\": 48\n  },\n  \"scope\": \"finite algebra and negative controls, not native eigenphase limits\",\n  \"total\": 2671\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2501",
+    "path": "computations/verification/verify_planck_scalar.py",
+    "sha256": "faf36223730413c76a3223cef179ddd53912fba1a5a197dd6ec70b8a80806b61",
+    "mode": "positive-repeat-planck-1-verify_planck_scalar",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"all_subset_marginal_scalar_residual_exact\": 264,\n    \"asynchronous_negative_control_present\": 1,\n    \"capacity_is_largest_PSD_minorant\": 24,\n    \"centered_Gram_positive\": 264,\n    \"cyclic_start_true_amplitude\": 68,\n    \"exact_frame_control\": 6,\n    \"full_signed_quenched_words_vs_matrices\": 48,\n    \"individual_signed_floor\": 264,\n    \"inhomogeneous_temporal_polynomial\": 24,\n    \"matrix_trace_before_all_reductions\": 6,\n    \"nonreal_temporal_all_orders\": 16,\n    \"nonreal_temporal_covariance_and_scalar\": 16,\n    \"nonreal_wrong_asynchronous_Gram_witnesses\": 20,\n    \"polynomial_including_pole_and_alternating\": 120,\n    \"quenched_physical_common_scalar_pathwise\": 48,\n    \"ragged_geometric_Planck_count\": 899,\n    \"real_common_phase_is_not_holomorphic_variance\": 4,\n    \"strictly_wrong_asynchronous_identification_witnesses\": 531,\n    \"whole_word_dense_Gaussian_second_moment\": 48\n  },\n  \"scope\": \"finite algebra and negative controls, not native eigenphase limits\",\n  \"total\": 2671\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2501",
+    "path": "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/planck-1-verify_planck_scalar-original-verify_planck_scalar.py.txt",
+    "sha256": "faf36223730413c76a3223cef179ddd53912fba1a5a197dd6ec70b8a80806b61",
+    "mode": "original-normal-planck-1-verify_planck_scalar",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"all_subset_marginal_scalar_residual_exact\": 264,\n    \"asynchronous_negative_control_present\": 1,\n    \"capacity_is_largest_PSD_minorant\": 24,\n    \"centered_Gram_positive\": 264,\n    \"cyclic_start_true_amplitude\": 68,\n    \"exact_frame_control\": 6,\n    \"full_signed_quenched_words_vs_matrices\": 48,\n    \"individual_signed_floor\": 264,\n    \"inhomogeneous_temporal_polynomial\": 24,\n    \"matrix_trace_before_all_reductions\": 6,\n    \"nonreal_temporal_all_orders\": 16,\n    \"nonreal_temporal_covariance_and_scalar\": 16,\n    \"nonreal_wrong_asynchronous_Gram_witnesses\": 20,\n    \"polynomial_including_pole_and_alternating\": 120,\n    \"quenched_physical_common_scalar_pathwise\": 48,\n    \"ragged_geometric_Planck_count\": 899,\n    \"real_common_phase_is_not_holomorphic_variance\": 4,\n    \"strictly_wrong_asynchronous_identification_witnesses\": 531,\n    \"whole_word_dense_Gaussian_second_moment\": 48\n  },\n  \"scope\": \"finite algebra and negative controls, not native eigenphase limits\",\n  \"total\": 2671\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2501",
+    "path": "computations/verification/verify_planck_scalar.py",
+    "sha256": "faf36223730413c76a3223cef179ddd53912fba1a5a197dd6ec70b8a80806b61",
+    "mode": "optimizer-refusal-planck-1-verify_planck_scalar-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_planck_scalar.py\", line 5, in <module>\n    raise RuntimeError(\"Run verifier without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Run verifier without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2501",
+    "path": "computations/verification/verify_planck_scalar.py",
+    "sha256": "faf36223730413c76a3223cef179ddd53912fba1a5a197dd6ec70b8a80806b61",
+    "mode": "optimizer-refusal-planck-1-verify_planck_scalar-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_planck_scalar.py\", line 5, in <module>\n    raise RuntimeError(\"Run verifier without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Run verifier without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2501",
+    "path": "computations/verification/verify_planck_scalar.py",
+    "sha256": "faf36223730413c76a3223cef179ddd53912fba1a5a197dd6ec70b8a80806b61",
+    "mode": "optimizer-refusal-planck-1-verify_planck_scalar-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_planck_scalar.py\", line 5, in <module>\n    raise RuntimeError(\"Run verifier without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Run verifier without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2501",
+    "path": "computations/verification/verify_planck_scalar.py",
+    "sha256": "faf36223730413c76a3223cef179ddd53912fba1a5a197dd6ec70b8a80806b61",
+    "mode": "optimizer-refusal-planck-1-verify_planck_scalar-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_planck_scalar.py\", line 5, in <module>\n    raise RuntimeError(\"Run verifier without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Run verifier without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2501",
+    "path": "formalization/Bgs/NativePlanckContactScalarFinite.lean",
+    "sha256": "cb103f5a43f29962a7b88013ac66a188611f55c7d8baad17334e779efc0f1ae0",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.NativePlanckContactScalarFinite.tensorAllOrders' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.linearFactor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.centeredPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.phaseFreeTwoCell' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.unevenCellSaturating' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.twoShorePopulation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.scalarTilt' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.distinctCosts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.alternatingControl' does not depend on any axioms\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2501",
+    "path": "formalization/Bgs/NativePlanckContactScalarFinite.lean",
+    "sha256": "cb103f5a43f29962a7b88013ac66a188611f55c7d8baad17334e779efc0f1ae0",
+    "mode": "lean-axiom-probe",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.NativePlanckContactScalarFinite.tensorAllOrders' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.linearFactor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.centeredPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.phaseFreeTwoCell' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.unevenCellSaturating' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.twoShorePopulation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.scalarTilt' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.distinctCosts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.alternatingControl' does not depend on any axioms\n'Bgs.NativePlanckContactScalarFinite.sumScale' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": "",
+    "exact_appended_probe": "#print axioms Bgs.NativePlanckContactScalarFinite.sumScale\n",
+    "probe_sha256": "891bb216e66efed2e338e8dd4c157318d485755a08b930d59e8583a64ee5a288"
+  }
+]

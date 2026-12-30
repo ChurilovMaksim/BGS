@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2502",
+    "path": "computations/verification/verify_reciprocal_offshell_scalar.py",
+    "sha256": "68ffc5a1a1e39ac75beb9d5f39f3f97e1e9f730be514236d65476dda3024c57c",
+    "mode": "positive-normal-offshell-1-verify_reciprocal_offshell_scalar",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"checks\": {\"all_edge_inequalities\": 4074, \"antisymmetric_mixture_countercontrol\": 3108, \"clock_positive_Green_heat\": 1664, \"dimension_normalizers\": 27, \"direct_positive_odd_replica_H2_polys\": 27, \"exact_all_clocks_positive_remainder\": 1664, \"full_offshell_reciprocity\": 52, \"full_rational_H2_vs_det_on_mirrored_radii\": 52, \"interval_derivative_telescope\": 672, \"odd_moments_recover_even_support\": 42, \"onshell_scalar_is_blind\": 13, \"swapped_pair_cancels\": 3108}, \"scope\": \"finite arithmetic and expressly labeled numerical controls only\", \"total\": 14503}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2502",
+    "path": "computations/verification/verify_reciprocal_offshell_scalar.py",
+    "sha256": "68ffc5a1a1e39ac75beb9d5f39f3f97e1e9f730be514236d65476dda3024c57c",
+    "mode": "positive-repeat-offshell-1-verify_reciprocal_offshell_scalar",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"checks\": {\"all_edge_inequalities\": 4074, \"antisymmetric_mixture_countercontrol\": 3108, \"clock_positive_Green_heat\": 1664, \"dimension_normalizers\": 27, \"direct_positive_odd_replica_H2_polys\": 27, \"exact_all_clocks_positive_remainder\": 1664, \"full_offshell_reciprocity\": 52, \"full_rational_H2_vs_det_on_mirrored_radii\": 52, \"interval_derivative_telescope\": 672, \"odd_moments_recover_even_support\": 42, \"onshell_scalar_is_blind\": 13, \"swapped_pair_cancels\": 3108}, \"scope\": \"finite arithmetic and expressly labeled numerical controls only\", \"total\": 14503}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2502",
+    "path": "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/offshell-1-verify_reciprocal_offshell_scalar-original-verify_reciprocal_offshell_scalar.py.txt",
+    "sha256": "c6fc59542dc795c0c2931d8a10ea68083addc261b2c01c1bfa713616865c25bf",
+    "mode": "original-normal-offshell-1-verify_reciprocal_offshell_scalar",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"checks\": {\"all_edge_inequalities\": 4074, \"antisymmetric_mixture_countercontrol\": 3108, \"clock_positive_Green_heat\": 1664, \"dimension_normalizers\": 27, \"direct_positive_odd_replica_H2_polys\": 27, \"exact_all_clocks_positive_remainder\": 1664, \"full_offshell_reciprocity\": 52, \"full_rational_H2_vs_det_on_mirrored_radii\": 52, \"interval_derivative_telescope\": 672, \"odd_moments_recover_even_support\": 42, \"onshell_scalar_is_blind\": 13, \"swapped_pair_cancels\": 3108}, \"scope\": \"finite arithmetic and expressly labeled numerical controls only\", \"total\": 14503}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2502",
+    "path": "computations/verification/verify_reciprocal_offshell_scalar.py",
+    "sha256": "68ffc5a1a1e39ac75beb9d5f39f3f97e1e9f730be514236d65476dda3024c57c",
+    "mode": "optimizer-refusal-offshell-1-verify_reciprocal_offshell_scalar-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_reciprocal_offshell_scalar.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2502",
+    "path": "computations/verification/verify_reciprocal_offshell_scalar.py",
+    "sha256": "68ffc5a1a1e39ac75beb9d5f39f3f97e1e9f730be514236d65476dda3024c57c",
+    "mode": "optimizer-refusal-offshell-1-verify_reciprocal_offshell_scalar-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_reciprocal_offshell_scalar.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2502",
+    "path": "computations/verification/verify_reciprocal_offshell_scalar.py",
+    "sha256": "68ffc5a1a1e39ac75beb9d5f39f3f97e1e9f730be514236d65476dda3024c57c",
+    "mode": "optimizer-refusal-offshell-1-verify_reciprocal_offshell_scalar-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_reciprocal_offshell_scalar.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2502",
+    "path": "computations/verification/verify_reciprocal_offshell_scalar.py",
+    "sha256": "68ffc5a1a1e39ac75beb9d5f39f3f97e1e9f730be514236d65476dda3024c57c",
+    "mode": "optimizer-refusal-offshell-1-verify_reciprocal_offshell_scalar-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_reciprocal_offshell_scalar.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2502",
+    "path": "formalization/Bgs/ReciprocalOffshellScalarFinite.lean",
+    "sha256": "a9feba5cadad524267c4c8f5698ae7d972070109eaecd2adf85192fc04552c3b",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.ReciprocalOffshell.edge_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ReciprocalOffshell.swap_antisymmetry' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ReciprocalOffshell.heat_scalars_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ReciprocalOffshell.affine_detector_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ReciprocalOffshell.diagonal_blind' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ReciprocalOffshell.replica_radius_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ReciprocalOffshell.odd_removed_factor' depends on axioms: [propext, Quot.sound]\n'Bgs.ReciprocalOffshell.cauchy_step_telescope' depends on axioms: [propext, Quot.sound]\n'Bgs.ReciprocalOffshell.cauchy_remainder' depends on axioms: [propext, Quot.sound]\n",
+    "stderr": ""
+  }
+]

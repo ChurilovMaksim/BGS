@@ -1,0 +1,46 @@
+{
+  "scope": "Static external source signed same-side contour cancellation, opposite-side central safe-frame pole cancellation and actual primitive ratio transfer, nonnative exact-native-prefix obstruction to global absolute contour domination, Gaussian trace chaos companion. Native mixed-source-vs-CUE limit and unsafe tails remain unproved.",
+  "sha256": {
+    "signed_external_source_contours_and_obstruction.md": "df943e83ccd87178fdfa6d69a787caf2a66f969ad716012129dd8664e74f0137",
+    "replay_signed_contours.py": "5eeec884eca9328671782f77f26abb10a0bb81df2df54b230b4302b81d9f72e0",
+    "replay_contour_obstruction.py": "5868a034381fcf32d3b0f175864678168910951683d1e630827df331e765ccf7",
+    "replay_safe_aligned_ratios.py": "e8cdb484c58441c1b785a1270f60aa1dd18a881f3a346093d4aaa625d3a5475a",
+    "SignedSourceContourFinite.lean": "dd690a04b0946803d54ef615209915be1559d88d8d2f260503fbeab25fdc4ff9",
+    "SignedSourceContourFinite.log": "1db8eeb1e2de15349d574e680ceb20e479172662a3de580cdaaa0fc597dbb2d6",
+    "gaussian_trace_chaos_budget.md": "bcf78b777b8d2708ad9676f60e491ce2694f646f0b713b60a2cb5ddaf9bba7b9",
+    "replay_gaussian_trace_chaos.py": "242bf0ba3164d0346918dbd35d2c1ff2c0d3df820bfb236430815c16cac86e31"
+  },
+  "tests": {
+    "direct_residue_cases": 140,
+    "root_quadrature_nodes": 32,
+    "same_side_k1_entries": 8,
+    "same_side_k2_minors": 2,
+    "full_k2_decomposition": 1,
+    "cluster_ratio_cases": 1008,
+    "determinant_contraction_cases": 200,
+    "safe_scalar_derivative_cases": 60,
+    "tensor_cross_checks": 2040,
+    "Lean_declarations": 5,
+    "Lean_version": "4.33.1",
+    "Lean_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "commands": [
+    "OPENBLAS_NUM_THREADS=1 python native-time-mixture-new/replay_signed_contours.py",
+    "python native-time-mixture-new/replay_contour_obstruction.py",
+    "OPENBLAS_NUM_THREADS=1 python native-time-mixture-new/replay_safe_aligned_ratios.py",
+    "OPENBLAS_NUM_THREADS=1 python native-time-mixture-new/replay_gaussian_trace_chaos.py",
+    "lean-recovery/lean-4.33.1-linux/bin/lean native-time-mixture-new/SignedSourceContourFinite.lean"
+  ],
+  "prior_source": [
+    "Brézin–Hikami external source kernel PRE58 7176 (1998)",
+    "native exact low trace surgery",
+    "same-side circular neutral minor prior agent",
+    "primitive phase Cholesky and compact source ratio companion",
+    "positive one-ratio Herglotz weak-L1 prior agent"
+  ],
+  "independent_audit": "Root conceptual review; no final independent source PASS claimed."
+}
