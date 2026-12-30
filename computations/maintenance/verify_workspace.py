@@ -253,6 +253,13 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_paired_height_ward_localization',
+    'verify_bounded_ward_mixture_pair_pin',
+    'verify_bounded_degree_unmatched_tail',
+    'verify_model_space_dpp_dressing',
+    'verify_bounded_ward_cubic_dc_pin',
+    'verify_bounded_ward_laplace_void_pin',
+    'verify_bounded_ward_projected_positive_ratio_pin',
     'verify_blaschke_single_radius_criterion',
     'verify_positive_interior_ratio_criterion',
     'verify_projected_positive_ratio',

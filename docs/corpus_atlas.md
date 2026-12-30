@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3297 maintained proof notes; 10 topic views; 2366 core claim IDs.**
+**3311 maintained proof notes; 10 topic views; 2373 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2295 |
+| proved | 2302 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3095 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3109 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -709,8 +709,12 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Native block winding residue equidistribution and the macroscopic finite-holonomy obstruction](../mathematics/fixed-map/native_block_winding_residue_equidistribution.md) | `BGS-TRACE-1579` (proved) |
 | [Actual macro pairing for coherent unions of finitely many arbitrary total characters](../mathematics/fixed-map/native_bounded_cardinality_coherent_character_macro_pairing.md) | `BGS-TRACE-2054` (proved) |
 | [Signed chronology tails at bounded and growing lag scales (BGS-TRACE-996)](../mathematics/fixed-map/native_bounded_lag_resolvent_tail.md) | `BGS-TRACE-996` (proved) |
+| [Bounded positive Ward alone forces the sine density mixture; one positive pair Abel upper pin forces full weak Sine₂ and the canonical pair value](../mathematics/fixed-map/native_bounded_positive_ward_mixture_and_one_pair_abel_pin.md) | Consult proof and full ledger |
 | [Bounded-product near-pair limit, tangent-lift spectrum and growing low-total pseudoeigenspaces](../mathematics/fixed-map/native_bounded_product_tangent_lift_and_low_total_near_invariants.md) | `BGS-TRACE-1267` (proved) |
 | [Operator-norm bounded real transport flatness and full polynomial winding access](../mathematics/fixed-map/native_bounded_real_transport_op_flatness_full_polynomial_winding_bridge.md) | `BGS-TRACE-1320` (proved) |
+| [One combined signed Abel upper also pins the sine density mixture; exact cubic DC density defect](../mathematics/fixed-map/native_bounded_ward_one_cubic_pin_and_density_dc_defect.md) | Consult proof and full ledger |
+| [Entirely bounded weak-Sine₂ criterion from one Laplace (or void) upper pin and bounded marked Ward](../mathematics/fixed-map/native_bounded_ward_one_laplace_or_void_upper_pin.md) | Consult proof and full ledger |
+| [The actual first projected positive interior determinant ratio is a bounded sine-mixture pin](../mathematics/fixed-map/native_bounded_ward_single_projected_positive_ratio_upper_criterion.md) | Consult proof and full ledger |
 | [Fixed-action Bragg-band test: exactly what the current pressure and rank inputs do not control](../mathematics/fixed-map/native_bragg_actual_signed_requirement_note.md) | Consult proof and full ledger |
 | [BGS: quantitative high-frame clock obstruction and polylogarithmic nuclear burn-in for nonnormal finite future transfer](../mathematics/fixed-map/native_bridge_polylog_nuclear_burnin.md) | `BGS-TRACE-1566` (proved) |
 | [Actual broad Green controllability and microscopic outgoing-density Abel reduction](../mathematics/fixed-map/native_broad_controllability_and_micro_injection_abel_reduction.md) | `BGS-TRACE-1446` (proved) |
@@ -784,6 +788,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Complete microscopic-total positive soft pairing residence, without the hard union Gram](../mathematics/fixed-map/native_complete_micro_total_soft_pairing_residence.md) | `BGS-TRACE-1282` (proved) |
 | [Exact nonlinear hard Green separation, complete one-copy monitored mixing and broad canonical second-trace renewal](../mathematics/fixed-map/native_complete_one_copy_broad_green_mixing_and_canonical_second_trace_renewal.md) | `BGS-TRACE-1317` (proved) |
 | [Complete identification of the smooth periodic-character class from calibrated controlled spectra](../mathematics/fixed-map/native_complete_periodic_character_from_controlled_complex_spectra.md) | Consult proof and full ledger |
+| [The exact remaining projected unmatched test needs only bounded total degree: a native deterministic tail bound](../mathematics/fixed-map/native_complete_projected_unmatched_bounded_degree_reduction.md) | Consult proof and full ledger |
 | [The exact cone of missing pair statistics at one common origin](../mathematics/fixed-map/native_complete_quadratic_defect_cone_and_pentagon_obstruction.md) | Consult proof and full ledger |
 | [Complete signed high-inside occupancy deletion for the original canonical second trace](../mathematics/fixed-map/native_complete_signed_broad_high_inside_occupancy_removal.md) | `BGS-TRACE-1319` (proved) |
 | [The entire sharp signed cost spectrum, extremizer profiles and the exact positive zero-path price](../mathematics/fixed-map/native_complete_signed_cost_spectrum_and_positive_zero_path.md) | Consult proof and full ledger |
@@ -1350,6 +1355,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual overlapping-subset collective monitor gap: exact membership atoms and sign-distinct multilinear Hamming balls](../mathematics/fixed-map/native_overlapping_subset_collective_monitor_atom_gap.md) | `BGS-TRACE-1960` (proved) |
 | [Native p-adic porous cross-polarization transfer and quantitative signed deletion](../mathematics/fixed-map/native_padic_porous_cross_polarization_signed_deletion.md) | `BGS-TRACE-1246` (proved) |
 | [Paired alphabet gap, even-clock sewing, and a derivative odd-clock decomposition](../mathematics/fixed-map/native_paired_charge_removal_and_odd_derivative.md) | `BGS-TRACE-1036` (proved) |
+| [Paired-height positive Poisson localization for the full marked Ward hierarchy with only first-count uniform integrability](../mathematics/fixed-map/native_paired_height_poisson_ward_localization_first_count_only.md) | Consult proof and full ledger |
 | [Paired sine-residual cancellation and full native arithmetic-subgroup design at every fixed polynomial spacing](../mathematics/fixed-map/native_paired_sine_residual_and_all_polynomial_balanced_subgroup_gap.md) | `BGS-TRACE-1990` (proved) |
 | [BGS-TRACE-2020: an integral parabola incidence bound transfers the first six arithmetic factorial orders](../mathematics/fixed-map/native_parabola_sixth_rank_moment_cayley_window.md) | `BGS-TRACE-2020` (proved) |
 | [Exact parity–Abel curvature test for native uncensored pair uniform integrability, from one actual counting length](../mathematics/fixed-map/native_parity_abel_rank_tail_ui_criterion.md) | Consult proof and full ledger |
@@ -1720,6 +1726,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform complete Weyl-coordinate cross Gram of the actual all-Bloch returns](../mathematics/fixed-map/native_uniform_marked_weyl_cross_gram_all_bloch.md) | `BGS-TRACE-1254` (proved) |
 | [Actual uniform quantum ergodicity of entire common-origin microscopic spectral subspaces](../mathematics/fixed-map/native_uniform_microscopic_subspace_quantum_ergodicity.md) | Consult proof and full ledger |
 | [Actual uniform all-fixed-order mixed-sign affine collective gap and independent sign-class permutation invariants](../mathematics/fixed-map/native_uniform_mixed_sign_affine_collective_calendar_gap.md) | `BGS-TRACE-1964` (proved) |
+| [Uniform microscopic stability under Hardy model-space determinantal dressing of an arbitrary circular spectrum](../mathematics/fixed-map/native_uniform_model_space_dpp_dressing_microscopic_stability.md) | Consult proof and full ledger |
 | [Uniform nuclear decay along arbitrary moving local quantum itinerary words](../mathematics/fixed-map/native_uniform_moving_aperture_chronological_nuclear_decay.md) | Consult proof and full ledger |
 | [Quantitative actual holonomy criteria and obstructions at small winding](../mathematics/fixed-map/native_uniform_near_peripheral_holonomy_bounds_and_obstructions.md) | `BGS-TRACE-1290` (proved) |
 | [Uniform polynomial actual generator-basis overlap and positive-density near-rotation cancellation](../mathematics/fixed-map/native_uniform_polynomial_kick_eigenbasis_overlap_critical_rails.md) | `BGS-TRACE-1366` (proved) |
@@ -3039,6 +3046,13 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2427: Bounded positive Poisson observations generate full screened marked Ward identities](../mathematics/fixed-map/registration_trace_2427.md) | `BGS-TRACE-2427` (proved) |
 | [BGS-TRACE-2428: Actual phase transfer and exact weighted positive Ward bilinear identities](../mathematics/fixed-map/registration_trace_2428.md) | `BGS-TRACE-2428` (proved) |
 | [BGS-TRACE-2429: All fixed positive Poisson moments above order two can diverge invisibly to pair energy and sub-Heisenberg queries](../mathematics/fixed-map/registration_trace_2429.md) | `BGS-TRACE-2429` (proved) |
+| [BGS-TRACE-2430: Paired-height positive Poisson Ward localization needs only first-count uniform integrability](../mathematics/fixed-map/registration_trace_2430.md) | `BGS-TRACE-2430` (proved) |
+| [BGS-TRACE-2431: Bounded positive Ward alone forces the sine density mixture; one positive pair Abel upper pin forces full weak Sine2 and canonical pair value](../mathematics/fixed-map/registration_trace_2431.md) | `BGS-TRACE-2431` (proved) |
+| [BGS-TRACE-2432: Complete actual projected unmatched signed criterion reduces to bounded total degree with an exponential tail](../mathematics/fixed-map/registration_trace_2432.md) | `BGS-TRACE-2432` (proved) |
+| [BGS-TRACE-2433: Uniform microscopic stability under Hardy model-space determinantal dressing of arbitrary circular spectra](../mathematics/fixed-map/registration_trace_2433.md) | `BGS-TRACE-2433` (proved) |
+| [BGS-TRACE-2434: One combined signed Abel upper also pins the sine density mixture and identifies its exact cubic DC density defect](../mathematics/fixed-map/registration_trace_2434.md) | `BGS-TRACE-2434` (proved) |
+| [BGS-TRACE-2435: Entirely bounded weak-Sine2 criterion from one Laplace or void upper pin and bounded marked Ward](../mathematics/fixed-map/registration_trace_2435.md) | `BGS-TRACE-2435` (proved) |
+| [BGS-TRACE-2436: Actual first projected positive interior determinant ratio is a bounded sine-mixture pin](../mathematics/fixed-map/registration_trace_2436.md) | `BGS-TRACE-2436` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |
