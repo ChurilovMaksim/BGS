@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2406 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2469.**
-Доказано в заявленном объёме: 2335; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2407 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2470.**
+Доказано в заявленном объёме: 2336; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,7 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2470](mathematics/fixed-map/registration_trace_2470.md) | Exact unmeasured finite-hole character cancellation of the full positive determinant-ratio hierarchy | proved |
 | [BGS-TRACE-2469](mathematics/fixed-map/registration_trace_2469.md) | Actual signed common-origin deletion of every fixed critical Eulerian graph component by degree-one contraction and finite-rank completion polarization | proved |
 | [BGS-TRACE-2468](mathematics/fixed-map/registration_trace_2468.md) | Actual signed common-origin deletion of all simple two-cycle connected components by finite-rank completion polarization | proved |
 | [BGS-TRACE-2467](mathematics/fixed-map/registration_trace_2467.md) | Rank-uniform fermionic occupation compression gap and simultaneous raw secular mixing in the actual physical coordinate map | proved |
@@ -143,7 +144,6 @@ $$
 | [BGS-TRACE-2457](mathematics/fixed-map/registration_trace_2457.md) | Actual temporal Bell cycle and sharp constrained coherent synthesis at every chronological cut | proved |
 | [BGS-TRACE-2456](mathematics/fixed-map/registration_trace_2456.md) | Actual lossless all-time coherent history reversibility and sharp multi-shore frame duality | proved |
 | [BGS-TRACE-2455](mathematics/fixed-map/registration_trace_2455.md) | Actual dimension echo forces full auxiliary Schur partition condensation | proved |
-| [BGS-TRACE-2454](mathematics/fixed-map/registration_trace_2454.md) | Actual dimension-rotation analytic secular compactification and fixed-radius determinant moment explosion | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

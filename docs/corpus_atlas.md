@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3378 maintained proof notes; 10 topic views; 2406 core claim IDs.**
+**3380 maintained proof notes; 10 topic views; 2407 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2335 |
+| proved | 2336 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3176 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3178 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -1060,6 +1060,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The entire literal pin is stationary at every date: full signed defect-pattern elimination and an actual periodic-action sum](../mathematics/fixed-map/native_full_pin_stationary_defect_islands_and_periodic_action_sum.md) | Consult proof and full ledger |
 | [Full-aperture nonstationary hard and soft Planck energy-difference monitors](../mathematics/fixed-map/native_full_planck_energy_difference_hard_soft_monitor_near_alignment.md) | `BGS-TRACE-1402` (proved) |
 | [Actual full-polynomial arithmetic subgroup mixed-sign affine gap with independent sign-class charges](../mathematics/fixed-map/native_full_polynomial_arithmetic_subgroup_signed_mixed_affine_gap.md) | `BGS-TRACE-1996` (proved) |
+| [Exact unmeasured finite-hole cancellation of the full positive determinant-ratio hierarchy](../mathematics/fixed-map/native_full_positive_ratio_finite_hole_character_cancellation.md) | Consult proof and full ledger |
 | [The entire pre-Heisenberg sparse deletion, typical denser-sphere dephasing and a forced signed complement](../mathematics/fixed-map/native_full_prefix_sparse_and_dense_sphere_cancellation.md) | Consult proof and full ledger |
 | [Full quantum-corrected homoclinic phase representation: exponential-window physical bridge and exact Haar law](../mathematics/fixed-map/native_full_quantum_corrected_joint_homoclinic_exact_haar_phase.md) | `BGS-TRACE-1250` (proved) |
 | [Full radial and sharp pair stability under primitive loop deletion](../mathematics/fixed-map/native_full_radial_primitive_shore_pair_stability.md) | `BGS-TRACE-1148` (proved) |
@@ -3116,6 +3117,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2467: Rank-uniform fermionic occupation compression gap and simultaneous raw secular mixing in the actual physical coordinate map](../mathematics/fixed-map/registration_trace_2467.md) | `BGS-TRACE-2467` (proved) |
 | [BGS-TRACE-2468: Actual signed common-origin deletion of all simple two-cycle connected components by finite-rank completion polarization](../mathematics/fixed-map/registration_trace_2468.md) | `BGS-TRACE-2468` (proved) |
 | [BGS-TRACE-2469: Actual signed common-origin deletion of every fixed critical Eulerian graph component by degree-one contraction and finite-rank completion polarization](../mathematics/fixed-map/registration_trace_2469.md) | `BGS-TRACE-2469` (proved) |
+| [BGS-TRACE-2470: Exact unmeasured finite-hole character cancellation of the full positive determinant-ratio hierarchy](../mathematics/fixed-map/registration_trace_2470.md) | `BGS-TRACE-2470` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |

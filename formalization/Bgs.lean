@@ -1636,3 +1636,4 @@ import Bgs.NativeEdgeGraphPolymerFinite
 import Bgs.NativeFermionicAllRankFinite
 import Bgs.NativeSimpleTwoCycleDeletionFinite
 import Bgs.NativeCriticalEulerianComponentFinite
+import Bgs.FermiRatioToeplitzFinite

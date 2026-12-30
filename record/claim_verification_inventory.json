@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "3aec74f0dd601602427a0b7e123b7237561efe02",
+  "source_blob_sha": "631b352262a10903ab80af700d081deafb0fb1c8",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -96458,6 +96458,53 @@
       ],
       "receipt_counts": {
         "evidence": 12,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2470",
+      "title": "Exact unmeasured finite-hole character cancellation of the full positive determinant-ratio hierarchy",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For any finite unitary including the actual literal map and repeated eigenvalues, the full original common-origin unmeasured product of p fixed positive interior determinant ratios (multiplicities as repeated probes) has an exact absolutely convergent balanced Weyl-character expansion. The rational positive and negative Fourier tails lie in recurrence spaces of dimension at most p each even for coalescing poles, so all higher excitation-depth characters cancel globally: at most p upper and p lower exterior rows, between 2 and 2p for nontrivial balanced terms, regardless of total Schur degree. Quantitative coefficient bounds and orthogonality give O(1/N) centered Haar norm squared at fixed p only. For p=1 exact two-hole wedge coefficients reduce the full signed unmeasured residual to weighted two-clock characters whose pair-sector heat rate is the same as the prior pair alternant; the hyperbolic-sine-ratio weight and cross supertrace factor are exact and do not imply a native cancellation estimate. Intra/cross charges are not four independent CAR modes; measured subset traces, edge graph support and finite-hole character depth are not identified. No literal pointwise residual bound, actual first positive ratio upper, signed J2 or weak BGS conclusion. Classical Toeplitz minor and symmetric-function framework explicitly credited; self-contained finite alternant derivation and specific rational tail/coefficients supplied.",
+      "evidence": [
+        "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/finite_replay.json",
+        "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/canonical_render.json",
+        "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/README.md",
+        "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/audits/2470-audit_full_positive_ratio_finite_hole_character_cancellation.md",
+        "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/packets/2470/verify_ratio_two_hole_independent.log",
+        "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/packets/2470/verify_ratio_two_hole_independent.py",
+        "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/packets/manifest/finite.json",
+        "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/packets/manifest/guard-O.log",
+        "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/packets/manifest/guard-OO.log",
+        "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/packets/manifest/guard-env.log",
+        "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/packets/manifest/guard.txt",
+        "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/packets/manifest/lean.log",
+        "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/packets/manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_full_positive_ratio_finite_holes.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/FermiRatioToeplitzFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 14,
         "verifiers": 1,
         "formalization": 1
       },

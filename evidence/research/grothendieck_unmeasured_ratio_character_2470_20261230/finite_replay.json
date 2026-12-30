@@ -1,0 +1,146 @@
+{
+  "scope": "Fresh exact source invocations, normal and optimization modes, guarded coherent exact finite/numerical verifier with fail-closed optimization/mutant and independent exact 4888-case replay in all five modes, bounded Lean kernels only; no analytic theorem established by finite runs.",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "runs": [
+    {
+      "claim": "BGS-TRACE-2470",
+      "path": "computations/verification/verify_full_positive_ratio_finite_holes.py",
+      "sha256": "83add12f37e5d41ba22200614950ece487834abf6ce311b7a5636e6b256aa054",
+      "mode": "positive-normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"direct_ratio_finite\": 8,\n  \"exact_identity\": 24,\n  \"exact_neutral_forbidden\": 402,\n  \"exact_one_ratio_wedges\": 2040,\n  \"neutral_multiratio_cases\": 1409,\n  \"one_ratio_forbidden\": 21,\n  \"repeated_pole_tail_ranks\": 40,\n  \"scope\": \"Exact rational Laurent partial fractions, Toeplitz minors, coalescing poles and finite angular tests; no native asymptotic or actual signed residual estimate.\",\n  \"wrong_sort_sign_rejected\": true\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2470",
+      "path": "computations/verification/verify_full_positive_ratio_finite_holes.py",
+      "sha256": "83add12f37e5d41ba22200614950ece487834abf6ce311b7a5636e6b256aa054",
+      "mode": "positive-repeat",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"direct_ratio_finite\": 8,\n  \"exact_identity\": 24,\n  \"exact_neutral_forbidden\": 402,\n  \"exact_one_ratio_wedges\": 2040,\n  \"neutral_multiratio_cases\": 1409,\n  \"one_ratio_forbidden\": 21,\n  \"repeated_pole_tail_ranks\": 40,\n  \"scope\": \"Exact rational Laurent partial fractions, Toeplitz minors, coalescing poles and finite angular tests; no native asymptotic or actual signed residual estimate.\",\n  \"wrong_sort_sign_rejected\": true\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2470",
+      "path": "computations/verification/verify_full_positive_ratio_finite_holes.py",
+      "sha256": "83add12f37e5d41ba22200614950ece487834abf6ce311b7a5636e6b256aa054",
+      "mode": "guard-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_full_positive_ratio_finite_holes.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2470",
+      "path": "computations/verification/verify_full_positive_ratio_finite_holes.py",
+      "sha256": "83add12f37e5d41ba22200614950ece487834abf6ce311b7a5636e6b256aa054",
+      "mode": "guard-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_full_positive_ratio_finite_holes.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2470",
+      "path": "computations/verification/verify_full_positive_ratio_finite_holes.py",
+      "sha256": "83add12f37e5d41ba22200614950ece487834abf6ce311b7a5636e6b256aa054",
+      "mode": "guard-env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_full_positive_ratio_finite_holes.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2470",
+      "path": "computations/verification/verify_full_positive_ratio_finite_holes.py",
+      "sha256": "83add12f37e5d41ba22200614950ece487834abf6ce311b7a5636e6b256aa054",
+      "mode": "guard-env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_full_positive_ratio_finite_holes.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2470",
+      "path": "computations/verification/verify_full_positive_ratio_finite_holes.py",
+      "sha256": "83add12f37e5d41ba22200614950ece487834abf6ce311b7a5636e6b256aa054",
+      "mode": "guard-import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_full_positive_ratio_finite_holes.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2470",
+      "path": "computations/verification/verify_full_positive_ratio_finite_holes.py",
+      "sha256": "83add12f37e5d41ba22200614950ece487834abf6ce311b7a5636e6b256aa054",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_full_positive_ratio_finite_holes.py\", line 15, in <module>\n    req(False,\"injected false predicate\")\n  File \"<isolated-test>/verify_full_positive_ratio_finite_holes.py\", line 14, in req\n    if not v:raise RuntimeError(label)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: injected false predicate\n"
+    },
+    {
+      "claim": "BGS-TRACE-2470",
+      "path": "formalization/Bgs/FermiRatioToeplitzFinite.lean",
+      "sha256": "70295ba2494f2cfbb831945b6d8205b106aa89b93f63b6bb05e236d25d079d43",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "formalization/Bgs/FermiRatioToeplitzFinite.lean:21:6: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\nformalization/Bgs/FermiRatioToeplitzFinite.lean:21:6: warning: Unused tactic linter: `ring` does nothing\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nformalization/Bgs/FermiRatioToeplitzFinite.lean:23:46: warning: Variable name `hc` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hc\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nformalization/Bgs/FermiRatioToeplitzFinite.lean:26:50: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\nformalization/Bgs/FermiRatioToeplitzFinite.lean:26:50: warning: Unused tactic linter: `ring` does nothing\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n'Bgs.FermiRatioToeplitzFinite.boundaryMinor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.FermiRatioToeplitzFinite.endDeterminant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.FermiRatioToeplitzFinite.leadingMinorRecurrence' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.FermiRatioToeplitzFinite.scalarNormalization' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.FermiRatioToeplitzFinite.wedgeScalar' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.FermiRatioToeplitzFinite.balancedCrossCharges' depends on axioms: [propext, Quot.sound]\n'Bgs.FermiRatioToeplitzFinite.reflectionExchange' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2470",
+      "path": "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/packets/2470/verify_ratio_two_hole_independent.py",
+      "sha256": "fd0d5022afb874b25412a172f9e9f16ab1b8a4618adae5005851f227c79d7827",
+      "mode": "independent-normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "independent exact identity and signed two-hole tests: 4888\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2470",
+      "path": "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/packets/2470/verify_ratio_two_hole_independent.py",
+      "sha256": "fd0d5022afb874b25412a172f9e9f16ab1b8a4618adae5005851f227c79d7827",
+      "mode": "independent-O",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "independent exact identity and signed two-hole tests: 4888\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2470",
+      "path": "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/packets/2470/verify_ratio_two_hole_independent.py",
+      "sha256": "fd0d5022afb874b25412a172f9e9f16ab1b8a4618adae5005851f227c79d7827",
+      "mode": "independent-OO",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "independent exact identity and signed two-hole tests: 4888\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2470",
+      "path": "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/packets/2470/verify_ratio_two_hole_independent.py",
+      "sha256": "fd0d5022afb874b25412a172f9e9f16ab1b8a4618adae5005851f227c79d7827",
+      "mode": "independent-env1",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "independent exact identity and signed two-hole tests: 4888\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2470",
+      "path": "evidence/research/grothendieck_unmeasured_ratio_character_2470_20261230/packets/2470/verify_ratio_two_hole_independent.py",
+      "sha256": "fd0d5022afb874b25412a172f9e9f16ab1b8a4618adae5005851f227c79d7827",
+      "mode": "independent-env2",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "independent exact identity and signed two-hole tests: 4888\n",
+      "stderr": ""
+    }
+  ]
+}
