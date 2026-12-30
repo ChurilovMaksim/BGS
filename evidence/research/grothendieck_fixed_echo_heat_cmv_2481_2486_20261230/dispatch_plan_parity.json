@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "scope": "Inert complete clean portable dispatch plan only, not a hosted execution. All exact prior 2441 invocation rows remain, plus eight separately reviewed standalone verification rows for TRACE2481\u20132486. Exact final pre-receipt science and local structural/strict receipt tree; newly recorded parity receipt itself is not a verifier.",
+  "prior_count": 2441,
+  "final_count": 2449,
+  "prior_plan_sha256": "efb62ece598a6dbdcbc239fd6cf1eb30dc4c9fd79a957bff1081b921d58fe017",
+  "final_plan_sha256": "8a79b969f9fec5b78ae1068e030c7d45bf2a565eca628995fbb3c9fddcfd2df6",
+  "pre_receipt_input_commit": "9185f22fd920800005018e95f607d067a0afb845",
+  "pre_receipt_source_files": 43520,
+  "pre_receipt_source_tree_sha256": "91fa5403b0c33310a13bfe19b28162c0e44c7b13c3551582b769d233175cf786",
+  "pre_receipt_plan_json_sha256": "eef5aaa488dac7086698607325e52824cc3c4b95d37ea0dcf5f78670a9e95967",
+  "new_invocations": [
+    {
+      "name": "verify_finite_heated_two_single_check",
+      "source": "computations/verification/verify_finite_heated_two_single_check.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_finite_heated_two_single_check.py"
+      ],
+      "producer": null
+    },
+    {
+      "name": "verify_native_coherent_mask_deletion",
+      "source": "computations/verification/verify_native_coherent_mask_deletion.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_native_coherent_mask_deletion.py"
+      ],
+      "producer": null
+    },
+    {
+      "name": "verify_native_fixed_difference_echo",
+      "source": "computations/verification/verify_native_fixed_difference_echo.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_native_fixed_difference_echo.py"
+      ],
+      "producer": null
+    },
+    {
+      "name": "verify_native_wide_ratio_heat",
+      "source": "computations/verification/verify_native_wide_ratio_heat.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_native_wide_ratio_heat.py"
+      ],
+      "producer": null
+    },
+    {
+      "name": "verify_replay_adaptive_backward_current_state",
+      "source": "computations/verification/verify_replay_adaptive_backward_current_state.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_replay_adaptive_backward_current_state.py"
+      ],
+      "producer": null
+    },
+    {
+      "name": "verify_replay_heat_diffeomorphism_bragg",
+      "source": "computations/verification/verify_replay_heat_diffeomorphism_bragg.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_replay_heat_diffeomorphism_bragg.py"
+      ],
+      "producer": null
+    },
+    {
+      "name": "verify_replay_heat_low_charge_shoulder",
+      "source": "computations/verification/verify_replay_heat_low_charge_shoulder.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_replay_heat_low_charge_shoulder.py"
+      ],
+      "producer": null
+    },
+    {
+      "name": "verify_replay_native_gaussian_seed_depth",
+      "source": "computations/verification/verify_replay_native_gaussian_seed_depth.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_replay_native_gaussian_seed_depth.py"
+      ],
+      "producer": null
+    }
+  ],
+  "all_prior_rows_exact": true,
+  "no_historical_replay_change": true
+}

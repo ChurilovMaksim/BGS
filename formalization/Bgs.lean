@@ -1649,3 +1649,14 @@ import Bgs.NativeMicroscopicDysonDualFinite
 import Bgs.DeterministicCMVBlockAreaFinite
 import Bgs.NativeGaussianRelativeFinite
 import Bgs.NativeDysonRetrospectiveFinite
+import Bgs.NativeFixedDifferenceEchoFinite
+import Bgs.NativeWideRatioHeatFinite
+import Bgs.GaussianSeedDepthBudgetFinite
+import Bgs.NativeCoherentMaskDeletionFinite
+import Bgs.NativeHeatedTwoSingleFinite
+import Bgs.SlowDiffeomorphismHeatFinite
+import Bgs.NativeShortHeatTraceFinite
+import Bgs.PoissonPairComplementFinite
+import Bgs.OneRatioHeatFinite
+import Bgs.NativeMovingBlaschkeFinite
+import Bgs.NativeHeatBandTransportFinite

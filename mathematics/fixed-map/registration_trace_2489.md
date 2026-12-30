@@ -1,0 +1,34 @@
+# BGS-TRACE-2489: Positive moving Blaschke diagonal time average, radial-flux transport and fixed bounded time-mixture retrospective criterion
+
+General finite circular spectra, single common origin and actual heat. Exact moving Blaschke diagonal plus probability stop-loss, unconditional compact high-pass time-average cap, radial convex-order flux monotonicity and its comparator limitation. Radial H² Hölder modulus, dyadic compact-band cap O(log² N), uniform time-set control weak L² and positive spacetime transport. Bounded positive microscopic time-mixture extremality retrospectively transfers hypothetical mixed weak Sine₂ to original; mixture fourth UI transfers original pair UI. Original weak Sine₂ alone gives averaged heated compact pair equality without second-count UI; hypothetical mixed law demands signed raw unmatched −4/3 averaged. No actual native mixed law or original J2; pointwise logarithmic cap is a scoped intermediate (stronger univalent result separately reviewed).
+
+## Exact proof sources
+
+Exact frozen proof and prior dependency closure; original manifested evidence retained, maintained finite verifiers adapt only assertion/guard/import structure; bounded Lean kernels only; no asymptotic inference from tests.
+
+- [positive_blaschke_moving_diagonal_time_average_and_radial_flux.md](positive_blaschke_moving_diagonal_time_average_and_radial_flux.md): SHA256 `77ab15d40d029bd8a8ebeff95e2c0eae013963ee5ac06d1cb876ae0f54c2411e`.
+- [native_microscopic_heat_positive_band_transport_radial_holder.md](native_microscopic_heat_positive_band_transport_radial_holder.md): SHA256 `720b45787b66abc721868a3e61d5bcb1d1e28ad4e45c959181ea9a49878e91db`.
+- [fixed_positive_microscopic_dyson_time_retrospective_sine2.md](fixed_positive_microscopic_dyson_time_retrospective_sine2.md): SHA256 `f2cadd8fdca6e792165a3aff375f9e8949450907221d4c0e390d790e58da1248`.
+- [fixed_micro_dyson_backward_count_moment_corollary.md](fixed_micro_dyson_backward_count_moment_corollary.md): SHA256 `ee84cf28d3c3dfa0a7807fc41a6cd3cb0e9cc93ac52686b54fd4b8b9bb8c2334`.
+- [heat_transfer_global_microscopic_positive_ratio_dual.md](heat_transfer_global_microscopic_positive_ratio_dual.md): SHA256 `df0ce1ee76d66ce226aa3b909ed5b3874cdab5ad692d6534001c568f572081a4`.
+- [jacobi_overcrowding_halo.md](jacobi_overcrowding_halo.md): SHA256 `c30ca89a9a98ff6d3c9d64872ed7c59032b56d379f4766cfd44cac87074c57d8`.
+- [native_discriminant_quantitative_canonical_pair_transfer.md](native_discriminant_quantitative_canonical_pair_transfer.md): SHA256 `61c029a7e8d1e81a11f2971be31b71e6735a1ef573952ddcb44e1abb23504217`.
+- [weak_sine2_fixed_grid_energy_defect.md](weak_sine2_fixed_grid_energy_defect.md): SHA256 `1935d5fd1a4b14ce74964b45f68d35fda75d8b40d5537ca67cb85c275f27fefd`.
+- [circular_dyson_actual_start.md](circular_dyson_actual_start.md): SHA256 `148d2daf09c8d77f4580a0f6d17b304ed76dcdcb3f7475c7cf81442568d959f3`.
+- [native_wide_ratio_heat_and_ergodic_intensity_invariance.md](native_wide_ratio_heat_and_ergodic_intensity_invariance.md): SHA256 `60ca64a24a1dedbc86c8f69d15786d31a92ca2220ade351e7d1a50c8134f1efb`.
+- [native_full_positive_ratio_finite_hole_character_cancellation.md](native_full_positive_ratio_finite_hole_character_cancellation.md): SHA256 `54de9f0994e6e7cb80a235a29b986c2ddea34d6004a14ae94cef341955c8a293`.
+- [native_high_clock_exact_two_particle_hole_heat_and_cross_covariance.md](native_high_clock_exact_two_particle_hole_heat_and_cross_covariance.md): SHA256 `eb166df9a855452df96880c9f0d6f44cf7034d42c5ea93a978f9162ab616e812`.
+- [native_rational_character_casimir_shell_microscopic_heat_scale.md](native_rational_character_casimir_shell_microscopic_heat_scale.md): SHA256 `d926c2f4b86d1d09b7e792e25b7d7d0bff3724a6c6bfa0677530dd71dbc31a58`.
+- [native_fixed_micro_heat_lower_calendar_signed_reversal.md](native_fixed_micro_heat_lower_calendar_signed_reversal.md): SHA256 `fd5ce81ea138458821fc8705462c77fc0bc507822ea5c83a01db31067ed27e80`.
+- [native_w6_projected_matched_full_canonical_plateau.md](native_w6_projected_matched_full_canonical_plateau.md): SHA256 `959dfe7da6b6fac467ae257cb89a83a0e789caa851f40ab3a1b6e940a68c1c51`.
+- [native_triangular_two_primitive_early_clock_feedback.md](native_triangular_two_primitive_early_clock_feedback.md): SHA256 `287d1d9e3cc8fabb440da096c7bfdb1142c9c2ce5b1ab18f8a51daefb70e9e8b`.
+- [native_lower_secular_channel_exact_rational_characters_and_cue_hs_scale.md](native_lower_secular_channel_exact_rational_characters_and_cue_hs_scale.md): SHA256 `e22c44cb4085044bf8ebb123668dac043b194f95bd5a96b82bde7ab9db0144b3`.
+- [native_companion_two_minor_lower_channel_hs_barrier.md](native_companion_two_minor_lower_channel_hs_barrier.md): SHA256 `8a5dcc7cda9dd14e002a88bdb410ce6355c94f90914a93664a91ce8009d48c2c`.
+- [poisson_pair_heat_global_complement.md](poisson_pair_heat_global_complement.md): SHA256 `553c285cb257a74d854ddde364c761433267fb7548b070cabffa5c811be1292b`.
+- [one_ratio_heat_mean_trace_and_time_average_endpoints.md](one_ratio_heat_mean_trace_and_time_average_endpoints.md): SHA256 `9494d686de84c8bfe37a6e95b9b68f64430a09c1f1d4e28a67dc38788d36266b`.
+- [exact_multi_probe_finite_schur_projection_and_sine_positive_ratio_reference.md](exact_multi_probe_finite_schur_projection_and_sine_positive_ratio_reference.md): SHA256 `4a9125775f80733587d512cd62fcae175b0b067570ddb6f3ae9b342200fb18b8`.
+- [native_postheisenberg_pair_fermionic_reflection_relaxation.md](native_postheisenberg_pair_fermionic_reflection_relaxation.md): SHA256 `1343287ef37b0b58bf62c640f8575bdf8329eba12ea4c6a7131fade1ea2d21f5`.
+- [all_odd_full_schur_scope_working_20261230.md](all_odd_full_schur_scope_working_20261230.md): SHA256 `fdade70f9dfe7cd8631c78d6984d17a34a729a61793fd44319fc7fa0712b58a4`.
+- [all_odd_triangular_matched_scope_working_20261230.md](all_odd_triangular_matched_scope_working_20261230.md): SHA256 `29764f14d2c2560b44c8ba03c210dcbf8d98524bf706e74aee800a56e5b78ba2`.
+
+See the [independently reviewed packet](../../evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/README.md).

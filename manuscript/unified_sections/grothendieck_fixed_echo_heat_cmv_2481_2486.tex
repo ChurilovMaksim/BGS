@@ -1,0 +1,986 @@
+% Exact fixed-positive microscopic retrospective weak law and audited moment companion; finite kernels only.
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+\newcommand{\GrothFixedEchoHeatDisplay}[2]{\par\begingroup\smallskip\noindent\makebox[\linewidth][c]{\sbox0{\(\displaystyle #1\)}\ifdim\wd0>.91\linewidth\resizebox{.91\linewidth}{!}{\usebox0}\else\usebox0\fi\hspace{.5em}#2}\par\smallskip\endgroup}
+
+% exact source fcd09f39ff2a940509e89522c44faee4212ac285e9f2ddf8e7cea599b7824644
+\noindent\textbf{BGS-TRACE-2481.} \BgsSource{mathematics/fixed-map/native_fixed_difference_prequantum_coherent_cross_echo_long_clock_decay.md}{Proof source.}\par
+\subsection{Actual fixed-difference-level coherent cross echo: prequantum section limit and all-long-clock mean-square decay}
+
+\textbf{Result and scope.} Fix an even integer K\textgreater0. Let N\textgreater M=N\ensuremath{\mathord{-}}K run through original positive odd coprime levels tending to infinity. Use the actual U\_N,U\_M at the literal fixed kick and the critical positive Gaussian relative mark rho\_N of aperture gamma\_min=\ensuremath{\pi} K/(2NM), normalized to trace one, from the independently audited exact positive Gaussian relative Weyl source SHA751d94876f99a5f2d421701659cd1f9fad9c39b139d8d371370693b869764274. Also allow its exact microscopic Weyl-uniformization rho\_N\^{}u (same source §6), with exactly uniform spectral marginals. Put Q\_N=U\_N tensor conjugate U\_M and, for either state, C\_N(m)=Tr(rho\_N Q\_N\^{}m) at integer clocks. We prove that every shrinking angular interval carries vanishing mass in the actual difference-angle probability of either state, uniformly in its center. In particular for every sequence of positive integers T\_N\ensuremath{\to}\ensuremath{\infty},
+
+sup\_(A in Z) (1/T\_N) sum\_(m=A+1)\^{}(A+T\_N) \textbar C\_N(m)\textbar\textsuperscript{2} \ensuremath{\to} 0. (1)
+
+This includes all linear Heisenberg bands, and bounded signed clock-weighted averages of C\_N likewise tend to zero by Cauchy--Schwarz. This is not a pointwise trace bound at an arbitrary long clock; no propagation approximation at a linear time has been used. It is an actual all-long mean-square coherent cross-echo estimate derived from a fixed-difference prequantum limit and its absence of eigen-sections. The exact uniform-marginal state couples the original eigenangles, and disperses angular differences rather than claiming angular proximity. Neither state is the unmarked same-level pair or its canonical J\textsubscript{2} sector. No same-level BGS/Sine\textsubscript{2} claim is made.
+
+\subsubsection{1. Dense smooth section space and original rectangular sampling}
+
+Use signed ordinary Weyls of the exact signed difference-level coproduct SHA97c4e97d4dd7c8bd73b03f78105aca2b7c1117c684bab9a397dfef99516d8e68. The geometric position indices of the actual positive sources are j\ensuremath{\in}\{0,\ldots,N\ensuremath{\mathord{-}}1\}, k\ensuremath{\in}\{0,\ldots,M\ensuremath{\mathord{-}}1\}. In source tensor coordinates the conjugation on the second Hilbert space is entrywise ordinary complex conjugation. In this section d is the \emph{integer position-index difference}, not a Weyl label.
+
+Define the Hilbert space of functions f(q,d), q\ensuremath{\in}R, d\ensuremath{\in}Z, with twist f(q+1,d+K)=f(q,d) and squared norm \ensuremath{\int}\_0\^{}1 sum\_d \textbar f(q,d)\textbar\textsuperscript{2} dq. Its dense smooth domain consists of f smooth in q, uniformly rapidly decreasing in \textbar d\textbar{} on q\ensuremath{\in}{[}0,1{]} with every q derivative, and satisfying the twist with all derivatives. Equivalently under the isometric Fourier representation
+
+F(q,p)=sum\_(d in Z) f(q,d) e(dp), e(u)=exp(2\ensuremath{\pi}iu),
+
+the domain is smooth sections with F(q,p+1)=F(q,p) and F(q+1,p)=e(Kp)F(q,p). This is the degree-K nontrivial Hermitian line bundle on the torus in its explicit gauge. We use its smooth unitary connection
+
+\ensuremath{\nabla}=differential \ensuremath{\mathord{-}} 2\ensuremath{\pi} i K q dp. (2)
+
+The Fourier series of smooth sections and their derivatives have rapid decay; in the opposite direction rapid f gives the smooth section. Smooth sections are dense by local smooth approximation with partition of unity, or by Fourier approximation on gauge charts.
+
+Define the actual source vector by (R\_N f)(j,k) = N\^{}(-1/2) sum\_(d\ensuremath{\equiv}j\ensuremath{\mathord{-}}k mod M) f(j/N,d). (3)
+
+The twist and N\ensuremath{\mathord{-}}M=K ensure the expression is periodic under j\ensuremath{\to}j+N (change d\ensuremath{\to}d+K modulo M), and under k\ensuremath{\to}k+M. No artificial boundary twist of the original quantum sources is being imposed.
+
+For smooth f,g, summing over k gives exactly \textless R\_N g,R\_N f\textgreater{} = N\^{}(-1) sum\_(j=0)\^{}(N\ensuremath{\mathord{-}}1) sum\_(d\ensuremath{\equiv}d' mod M) conjugate(g(j/N,d)) f(j/N,d'). The terms d=d' give the ordinary Riemann sum for \textless g,f\textgreater; the aliases d\ensuremath{\ne}d' have at least one \textbar d\textbar\ensuremath{\ge}M/2 or \textbar d'\textbar\ensuremath{\ge}M/2, so the sum of their absolute values is O\_A(M\^{}(1\ensuremath{\mathord{-}}A)) by rapid decay for arbitrary fixed A\textgreater1. The Riemann error is O(N\^{}\ensuremath{\mathord{-}}1) by the uniform q derivative of the absolutely summed product. In particular \textless R\_N g,R\_N f\textgreater{} = \textless g,f\textgreater{} + O(N\^{}\ensuremath{\mathord{-}}1), (4) uniform on bounded sets of sufficiently many smooth seminorms, and \textbar\textbar R\_N f\textbar\textbar{} is uniformly bounded in terms of such seminorms. More explicitly one may bound it by C max\_(q in {[}0,1{]},d) (1+\textbar d\textbar)\^{}2 \textbar f(q,d)\textbar. Fixed K is essential for all constants in this proof.
+
+\subsubsection{2. Strong finite-to-prequantum consistency of the actual fixed kick}
+
+Use W\_s(u,l) at a positive or negative signed level s as in the exact coproduct, with geometric shift l/s and ordinary half phase. Let g\_(u,l) be the original finite corrected real-symbol Fourier coefficients. The exact physical tensor kick on the source pair is exp(i tau H\_N), with H\_N = N A\_N tensor I \ensuremath{\mathord{-}} M I tensor conjugate A\_M = sum\_(u,l) g\_(u,l) {[}N W\_N(u,l) tensor I \ensuremath{\mathord{-}} M I tensor W\_(-M)(u,l){]}. Here conjugate A\_M=sum g\_(u,l) W\_(-M)(u,l) since the symbol is real. In the following formulas u,l are the Weyl labels and d is still the index difference.
+
+The two exact sampled actions under (3) are (W\_N(u,l) tensor I) R\_N f = R\_N{[}e(u(q+l/(2N))) f(q+l/N,d+l){]}, (I tensor W\_(-M)(u,l)) R\_N f = R\_N{[}e(u(q+(Kq\ensuremath{\mathord{-}}d\ensuremath{\mathord{-}}l/2)/M)) f(q,d+l){]}. In the second formula k/M may be replaced by (Nq\ensuremath{\mathord{-}}d)/M since the residue differs by an integer, and the modulation label is integral. Both output functions respect the twist. The first shift through the q boundary uses precisely f(q+1,d+K)=f(q,d). Thus these are equalities, not approximations.
+
+Expanding the first phase and q shift to first order, and the second phase to first order, reveals a finite limiting differential operator H\_K on smooth sections: (H\_K f)(q,d) = sum\_(u,l) g\_(u,l)e(uq) {[}K f(q,d+l)+l \ensuremath{\partial}\_q f(q,d+l)+2\ensuremath{\pi} i u(d+l\ensuremath{\mathord{-}}Kq) f(q,d+l){]}. (5) For each fixed finite label, Taylor's theorem on the real arguments bounds the residual after multiplication by N or M by O(N\^{}\ensuremath{\mathord{-}}1) times finitely many q derivatives and polynomial weights in \textbar d\textbar{} of degree at most two. The first Taylor takes place across only a bounded q extension and uses the twist; the phase derivative bounds hold for every integer d (no bounded-d restriction). The finite Fourier sum and uniform sampling norm just proved therefore give \textbar\textbar H\_N R\_N f\ensuremath{\mathord{-}}R\_N H\_K f\textbar\textbar{} \ensuremath{\le} C\_K N\^{}\ensuremath{\mathord{-}}1 \textbar\textbar F\textbar\textbar\_(C\^{}s) (6) for some fixed sufficiently large s, where a C\^{}s norm in finite line-bundle gauge charts controls the needed weighted Fourier seminorms.
+
+In the Fourier section gauge above, write g\_*(q,p)=sum g\_(u,l) e(uq\ensuremath{\mathord{-}}lp), the reflected original real symbol. The shift d+l gives e(\ensuremath{\mathord{-}}lp), the d+l factor gives \ensuremath{\partial}\_p/(2\ensuremath{\pi} i), and (5) becomes i H\_K F = X F + i K(g\_*\ensuremath{\mathord{-}}q \ensuremath{\partial}\_q g\_*)F = \ensuremath{\nabla}\_X F+iK g\_* F, X=(-\ensuremath{\partial}\_p g\_*, \ensuremath{\partial}\_q g\_*)/(2\ensuremath{\pi}). This is a globally defined first-order operator on the section bundle. Its smooth evolution P\_t is weighted pullback by the flow h\_t of X, with unit-modulus phase from the displayed scalar. This evolution descends through the twist (or follows from the global connection expression) and is unitary on L\textsuperscript{2} because h\_t preserves area. It preserves the connection: in the gauge (2) put A=\ensuremath{\mathord{-}}2\ensuremath{\pi} i K q dp. Then Lie\_X A = iK( (\ensuremath{\partial}\_p g\_*) dp \ensuremath{\mathord{-}} q differential(\ensuremath{\partial}\_q g\_*)) = differential{[}iK(g\_*\ensuremath{\mathord{-}}q \ensuremath{\partial}\_q g\_*){]}. Thus differentiating the pullback of A and the logarithmic phase yields the equality of connections; equivalently the propagated parallel transport along a curve equals parallel transport along its image, conjugated by the fibre maps. All statements for P\_t follow from the explicit smooth flow, not an asserted domain of a self-adjoint unbounded generator.
+
+For fixed \textbar t\textbar\ensuremath{\le}tau the P\_t action is bounded on every fixed smooth norm. Differentiate e\^{}(i(t\ensuremath{\mathord{-}}u)H\_N) R\_N P\_u f along the smooth path; by (6) and unitarity, integration gives \textbar\textbar e\^{}(it H\_N) R\_N f\ensuremath{\mathord{-}}R\_N P\_t f\textbar\textbar{} \ensuremath{\le} C\_K N\^{}\ensuremath{\mathord{-}}1 \textbar\textbar F\textbar\textbar\_(C\^{}s). (7) This is a strong approximation in the full original pair Hilbert norm.
+
+\subsubsection{3. Bare metaplectic: exact finite word and strong limit of its elementary factors}
+
+For odd n define elementary finite unitaries (C\_n(c)v)(j)=e(c j\textsuperscript{2}/(2n))v(j), c even; (F\_n v)(j)=n\^{}(-1/2) sum\_y e(jy/n)v(y). Their Weyl conjugations on ordered modulation/plus-shift labels (u,l) are exact (direct substitution): C\_n(c): (u,l)\ensuremath{\to}(u\ensuremath{\mathord{-}}c l,l), F\_n: (u,l)\ensuremath{\to}(\ensuremath{\mathord{-}}l,u). The even c ensures periodic chirps with the ordinary half phase. For the actual bare M\_n, the exact metaplectic covariance of its ordinary plane comb (odd trace source in dependencies) gives label transformation S={[}{[}3,2{]},{[}4,3{]}{]}. Equivalently the physical L={[}{[}3,\ensuremath{\mathord{-}}4{]},{[}\ensuremath{\mathord{-}}2,3{]}{]} acts on the plane translation (\ensuremath{\mathord{-}}l,u), giving (\ensuremath{\mathord{-}}(4u+3l),3u+2l). The ordinary sign is retained because L is identity modulo two. In terms of U(b)={[}{[}1,b{]},{[}0,1{]}{]}, V(c)={[}{[}1,0{]},{[}c,1{]}{]}, one has S=\ensuremath{\mathord{-}}V(2) U(\ensuremath{\mathord{-}}2) V(2). Thus the exact finite word D\_n = F\_n\textsuperscript{2} {[}F\_n C\_n(2) F\_n\^{}(-1){]} C\_n(2) {[}F\_n C\_n(2) F\_n\^{}(-1){]} has the same covariance as M\_n.~The ordinary Weyls span the full n\ensuremath{\times}n matrix algebra, so M\_n=eta\_n D\_n for a scalar \textbar eta\_n\textbar=1. This is sufficient: the results (1) and shrinking-arc nonconcentration are invariant under rotating the actual difference-angle probability by the exact relative scalar eta\_N conjugate eta\_M. No physical phase is changed or averaged, and we need not identify this scalar explicitly.
+
+The paired even chirp action on R\_N f multiplies its lift by e(c {[}Nq\textsuperscript{2}\ensuremath{\mathord{-}}(Nq\ensuremath{\mathord{-}}d)\textsuperscript{2}/M{]}/2). Periodicity is exact for each input lift because c is even. This tends to e(c(qd\ensuremath{\mathord{-}}Kq\textsuperscript{2}/2)) with phase error bounded by C\_K N\^{}\ensuremath{\mathord{-}}1(1+\textbar d\textbar\textsuperscript{2}) on q\ensuremath{\in}{[}0,1{]}. Consequently the corresponding norm error is O\_K(N\^{}\ensuremath{\mathord{-}}1) on sufficiently many smooth seminorms. In Fourier p its limit is the unitary pullback (C\_K(c)F)(q,p)=e(\ensuremath{\mathord{-}}cK q\textsuperscript{2}/2)F(q,p+cq). (8)
+
+For the paired positive Fourier transform use the source lifts j\_M=j\ensuremath{\mathord{-}}d, j'\_M=j'\ensuremath{\mathord{-}}d'. The finite scalar product with sampled g is exactly 1/(N sqrt(NM)) sum\_(j,j'=0)\^{}(N\ensuremath{\mathord{-}}1) sum\_(d,d' in Z) conjugate(g(q,d)) f(q',d') e(jj'/N\ensuremath{\mathord{-}}(j\ensuremath{\mathord{-}}d)(j'\ensuremath{\mathord{-}}d')/M), q=j/N,q'=j'/N. The lifts are legitimate because the source Fourier phase is periodic in both integer positions. The exponent equals \ensuremath{\mathord{-}}(N/M)K q q' +(N/M)(q d'+q' d)\ensuremath{\mathord{-}}d d'/M, differing from \ensuremath{\mathord{-}}K q q'+q d'+q'd by O\_K((1+\textbar d\textbar)(1+\textbar d'\textbar)/N). Absolute summed errors are O(N\^{}\ensuremath{\mathord{-}}1) by rapid decay, and the resulting two-variable Riemann sum has O(N\^{}\ensuremath{\mathord{-}}1) error by the first q,q' derivatives, still absolutely summed. The prefactor relative to N\^{}-2 is sqrt(N/M)=1+O\_K(N\^{}\ensuremath{\mathord{-}}1). Hence the limiting section transform is (F\_K f)(q,d)=\ensuremath{\int}\_0\^{}1 sum\_(d' in Z) e(\ensuremath{\mathord{-}}Kqq'+qd'+q'd) f(q',d')dq'. Taking Fourier in d (or the elementary periodic Fourier coefficient formula) gives exactly (F\_K F)(q,p)=e(Kqp) F(\ensuremath{\mathord{-}}p,q). (9) The quasi-periodic boundary phases agree: q\ensuremath{\to}q+1 yields e(Kp), and p\ensuremath{\to}p+1 cancels its extra factor by the twist. This is a smooth-section unitary. By (4), the finite unitarity and the just computed matrix elements with g=F\_K f, we obtain \textbar\textbar(F\_N tensor conjugate F\_M)R\_N f\ensuremath{\mathord{-}}R\_N F\_K f\textbar\textbar\textsuperscript{2} = O\_K(N\^{}\ensuremath{\mathord{-}}1)\textbar\textbar F\textbar\textbar\_(C\^{}s)\^{}2. Thus the norm error is O\_K(N\^{}\ensuremath{\mathord{-}}1/2), also for its inverse by unitarity applied to F\_K\^{}\ensuremath{\mathord{-}}1 f.~For some sufficiently large fixed s all these estimates hold with C\^{}s norms: Fourier decay of the q derivatives to any selected finite polynomial weight follows by finitely many extra p derivatives on the compact charts, and (8),(9) act boundedly on every fixed smooth norm.
+
+The limiting bare word is B\_K built from (8),(9) in the same order as D\_n.~Its base pullback is L: its action on e(uq\ensuremath{\mathord{-}}lp) is dictated by the computed label transformation S, yielding q'=3q\ensuremath{\mathord{-}}4p,p'=\ensuremath{\mathord{-}}2q+3p. Each factor preserves the connection (2). For the chirp, h(q,p)=(q,p+cq), h*A\ensuremath{\mathord{-}}A=\ensuremath{\mathord{-}}2\ensuremath{\pi} i K c q dq is precisely the logarithmic derivative of its scalar in (8). For the Fourier, h(q,p)=(\ensuremath{\mathord{-}}p,q), h*A\ensuremath{\mathord{-}}A=2\ensuremath{\pi} i K(p dq+q dp), again the logarithmic derivative of its scalar in (9). Inverse factors preserve it as well.
+
+Let P=P\_tau B\_K be the resulting limiting unitary on sections. Its base pullback is L\ensuremath{\circ}h\_tau. With the reflection (q,p)\ensuremath{\to}(q,\ensuremath{\mathord{-}}p), L is the conjugate of physical L\^{}\ensuremath{\mathord{-}}1 and h\_tau is the conjugate of the reverse physical Hamiltonian flow. Thus the base is the reflected inverse of the actual physical map F=C\_tau L (as in the repository's corrected prequantum source). In particular it is area preserving, C\^{}\ensuremath{\infty}, Anosov and ergodic by the actual literal tiny-perturbation hyperbolicity and classical Anosov theorem. Alternatively L\ensuremath{\circ}h\_tau itself is the explicitly C\^{}1-small area-preserving perturbation of L, with the same derivative bounds. No separate random or dynamical ensemble is used.
+
+Writing chi\_N=eta\_N conjugate eta\_M, combining the finite word and (7) gives the strong one-step estimate on smooth sections \textbar\textbar Q\_N R\_N f\ensuremath{\mathord{-}}chi\_N R\_N P f\textbar\textbar{} \ensuremath{\le} C\_K N\^{}\ensuremath{\mathord{-}}1/2 \textbar\textbar F\textbar\textbar\_(C\^{}s). By unitarity, telescoping yields, for every integer m, \textbar\textbar Q\_N\^{}m R\_N f\ensuremath{\mathord{-}}chi\_N\^{}m R\_N P\^{}m f\textbar\textbar{} \ensuremath{\le} C\_K N\^{}\ensuremath{\mathord{-}}1/2 b\_K\^{}\textbar m\textbar{} \textbar\textbar F\textbar\textbar\_(C\^{}s) (10) for some constant b\_K\textgreater1. Indeed P and its inverse are fixed smooth weighted composition maps bounded on a fixed C\^{}s norm; sum the geometric bound of successive substituted smooth test sections, and for negative m use the same one-step inverse estimate. This gives a quantitative logarithmic-time corridor with O(N\^{}\ensuremath{\mathord{-}}c) error for sufficiently small \textbar m\textbar/log N. It is deliberately NOT used to approximate linear-time propagation.
+
+\subsubsection{4. Critical rank-K Gaussian states and exact uniformization in the section limit}
+
+For the critical gamma\_min, the previously proved explicit coherent vectors in relative CRT coordinates j\_rel=M j\ensuremath{\mathord{-}}N k mod NM are (write D=NM) v\_rho(j\_rel)=sum\_(x\ensuremath{\equiv}j\_rel(D),x\ensuremath{\equiv}rho(K)) exp(\ensuremath{\mathord{-}}\ensuremath{\pi} x\textsuperscript{2}/(KD)). In original source coordinates, x=N(d\ensuremath{\mathord{-}}Kq), where d\ensuremath{\equiv}j\ensuremath{\mathord{-}}k modM and q=j/N; varying such d gives every lift once. Its rho congruence is N d\ensuremath{\equiv}rho modK. Since gcd(N,K)=1, relabel r=N\^{}-1 rho modK. The exact resulting vector is v\_rho = sqrt(N) R\_N f\_(r,beta\_N), beta\_N=N/M, f\_(r,beta)(q,d)=1\_(d\ensuremath{\equiv}r modK) exp(\ensuremath{\mathord{-}}\ensuremath{\pi} beta (d\ensuremath{\mathord{-}}Kq)\^{}2/K). At beta\_N\ensuremath{\to}1 these converge in every fixed smooth section seminorm at rate O\_K(N\^{}\ensuremath{\mathord{-}}1) to f\_r=f\_(r,1). The K limiting vectors are mutually orthogonal by the disjoint residue classes. Their common norm squared is 1/sqrt(2K), as the intervals {[}d\ensuremath{\mathord{-}}K,d{]} for d\ensuremath{\equiv}r partition the real line and the Gaussian integral gives K\^{}-1 \ensuremath{\int} exp(\ensuremath{\mathord{-}}2\ensuremath{\pi} x\textsuperscript{2}/K)dx. Denote the unit vectors by fhat\_r.
+
+The critical trace-one mark is exactly the mixture of the unnormalized v\_rho outer products divided by the sum of their squared norms (the common scalar cancels). Thus (4),(10) give, for every fixed m, chi\_N\^{}(-m) C\_N(m) \ensuremath{\to} (1/K) sum\_r \textless fhat\_r,P\^{}m fhat\_r\textgreater. (11) The comparison has error O\_K(N\^{}\ensuremath{\mathord{-}}1/2 B\^{}\textbar m\textbar) for some B\textgreater1 by the same smooth norm estimates, with constants fixed on this finite Gaussian family.
+
+For the exact uniformized state from the Gaussian source, let T\_w=W\_N(k,l) tensor conjugate W\_M(k,l), w=(k,l). With q,d as in (3), a further exact sampled identity is T\_w R\_N f = R\_N{[}e((k/M)(d\ensuremath{\mathord{-}}Kq\ensuremath{\mathord{-}}K l/(2N))) f(q+l/N,d){]}. Both geometric shifts are +l, so d remains fixed in common lifts, and the correct twist handles all wraps. The phase follows by subtracting q\_M+l/(2M) from q+l/(2N), with q\_M=(Nq\ensuremath{\mathord{-}}d)/M modulo one. If s=k/N,t=l/N vary in a fixed compact set, the limiting unitary on sections is (T\_(s,t)\^{}\ensuremath{\infty} f)(q,d)=e(s(d\ensuremath{\mathord{-}}Kq\ensuremath{\mathord{-}}Kt/2)) f(q+t,d), or in Fourier gauge e(\ensuremath{\mathord{-}}K s(q+t/2)) F(q+t,p+s). For such compact s,t the sampled norm error is O\_K(N\^{}\ensuremath{\mathord{-}}1) uniformly on bounded smooth seminorms: k/M=(N/M)s differs from s by O\_K(N\^{}\ensuremath{\mathord{-}}1), with phase error O((1+\textbar d\textbar)/N); the shift is exactly t, and all twists remain exact. The family of limiting sections from the f\_r is smooth with uniformly bounded seminorms on that compact parameter set.
+
+The finite uniformization w=a\ensuremath{\mathord{-}}a'+b\ensuremath{\mathord{-}}b', from independent uniform integer source N and M label squares, has w/N supported in a fixed compact box, and its deterministic mixing measure converges by Riemann sums to a probability nu on R\textsuperscript{2}, the law of the sum of two independent differences of uniform unit-square points (M/N\ensuremath{\to}1). This is precisely the finite convex state mixture specified in the earlier source, NOT extra randomness in either Q or origin. Applying (10) to the just bounded smooth family, and then the Riemann sum limit, gives for the uniformized state in place of (11) chi\_N\^{}(-m) C\_N\^{}u(m) \ensuremath{\to} (1/K) sum\_r \ensuremath{\int} \textless T\_(s,t)\^{}\ensuremath{\infty} fhat\_r,P\^{}m T\_(s,t)\^{}\ensuremath{\infty} fhat\_r\textgreater{} dnu(s,t). Each fixed-clock passage is justified uniformly on the compact parameter family, and hence also the Gaussian normalization. The limiting right side is a probability spectral measure of P averaged over unit sections. No pointwise linear-time echo approximation is used.
+
+\subsubsection{5. The prequantum unitary has no L\textsuperscript{2} eigen-sections at nonzero degree}
+
+We give the elementary connection-holonomy version of the Hopf/Lusin argument; it avoids invoking any unproved Ruelle resonance gap on L\textsuperscript{2}. The classical inputs are the absolute continuity and local product structure of stable/unstable foliations of a C\textsuperscript{2} area-preserving Anosov diffeomorphism and its ergodicity (Anosov--Sinai, primary locator below). We apply them only to the actual base above.
+
+Write P as a unitary fibre pullback R\_x from the fibre at h(x) to the fibre at x, covering its area-preserving Anosov base h, with the connection covariance proved above. Suppose Ps=lambda s for a nonzero L\textsuperscript{2} section s. Necessarily \textbar lambda\textbar=1. Its norm is base invariant; ergodicity makes \textbar s\textbar{} constant almost everywhere, so normalize \textbar s\textbar=1. Let C be a compact Lusin set of volume \textgreater1/2 on which s is continuous as a section. Choose a full-volume set G on which the eigen-relation holds for all forward and backward iterates, \textbar s\textbar=1, and both forward and backward visit frequencies of C equal vol(C) (Birkhoff).
+
+If x,y\ensuremath{\in}G lie on the same local stable leaf, let c be the stable leaf arc joining them. There are infinitely many common forward iterates h\^{}m x,h\^{}m y both in C because each orbit visits C with frequency \textgreater1/2. Their image arc h\^{}m c has length tending exponentially to zero. On these common visits the continuous section values differ, after parallel transport along h\^{}m c, by a norm tending to zero. But the connection covariance of the fibre maps and the eigen-relation at both ends imply that this norm equals exactly \textbar\textbar s(y)\ensuremath{\mathord{-}}P\_c s(x)\textbar\textbar, where P\_c is connection parallel transport along c: the two factors lambda\^{}m are common unit scalars and the fibre maps are isometries. Thus s(y)=P\_c s(x) for all such points of G. The same relation on every local unstable leaf follows by negative iterates and the same Lusin set. This uses actual connection preservation, not an assumed regularity of s.
+
+On a local stable/unstable product rectangle, volume has the measure class of the product of the two plaque-coordinate measures, by absolute continuity of both foliations. Use coordinates (u,v) with the u-constant plaques stable. Since G has full volume, fix u0 such that (u0,v)\ensuremath{\in}G for almost every v and choose v0 with x0=(u0,v0)\ensuremath{\in}G. For almost every y=(u,v) the intermediate (u0,v) is also in G. The stable-then-unstable holonomy product from x0 through (u0,v) to y then equals s(y). This product, applied to the fixed value s(x0), defines a continuous nowhere-zero section on the entire product rectangle: local leaf plaques and their tangents vary continuously, and ordinary parallel transport along these local arcs depends continuously on them. On the full-measure set just described it agrees with s. Such continuous representatives on overlapping rectangles must coincide everywhere since they agree almost everywhere and volume has full support. They therefore give a global continuous nowhere-zero section of the degree-K bundle.
+
+This is impossible for K\ensuremath{\ne}0 directly from its explicit twist. In the Fourier gauge such a section defines a continuous unit-circle-valued F on the unit square with p-periodic boundary and F(1,p)=e(Kp)F(0,p). By homotopy in q, the winding numbers of p\ensuremath{\mapsto}F(0,p) and p\ensuremath{\mapsto}F(1,p) must be equal, whereas the twist increases the winding by K. Contradiction. Consequently P has no eigenvectors at any point of the unit circle. By the unitary spectral theorem, its spectral measure on every vector has no atoms (an atom would be the spectral projection to an eigenvalue). The finite mixture and the compact-parameter probability mixture in §4 therefore also have atomless limiting measures.
+
+\subsubsection{6. From a fixed-clock atomless limit to the true all-long-clock estimate}
+
+For the actual mark, let mu\_N be the probability measure of eigenphase differences of Q\_N weighted by rho\_N (or rho\_N\^{}u). Its integer Fourier coefficients are precisely C\_N(m). The phase-rotated measures with coefficients chi\_N\^{}(-m) C\_N(m) converge weakly by (11) and its uniformized analogue, since trigonometric polynomials are dense in the continuous circle functions. Their limiting probability mu is atomless by §5. It follows that for any epsilon\_N\ensuremath{\to}0, sup\_theta mu\_N(\{angle distance to theta \textless= epsilon\_N\}) \ensuremath{\to}0. (12) Indeed if not, along a subsequence choose centers for the rotated measures converging to some theta\_*. For any fixed delta\textgreater0 the shrinking arcs eventually lie inside the fixed closed delta arc about theta\_*; weak convergence bounds their limsup mass by that fixed arc's mu mass. As delta\ensuremath{\downarrow}0 this tends to zero by the lack of atoms. Scalar rotations do not change the supremum or the conclusion.
+
+For an arbitrary starting integer A and positive length T, the exact positive probability spectral measure gives (1/T) sum\_(m=A+1)\^{}(A+T)\textbar C\_N(m)\textbar\textsuperscript{2} = \ensuremath{\int}\ensuremath{\int} exp(i A(\ensuremath{\theta}\ensuremath{\mathord{-}}\ensuremath{\varphi})){[}(1/T)sum\_(j=1)\^{}T exp(i j(\ensuremath{\theta}\ensuremath{\mathord{-}}\ensuremath{\varphi})){]}dmu\_N(\ensuremath{\theta})dmu\_N(\ensuremath{\varphi}), with angles in radians. The absolute value of the averaged exponential is bounded by min(1,2/(T\textbar1\ensuremath{\mathord{-}}exp(i(\ensuremath{\theta}\ensuremath{\mathord{-}}\ensuremath{\varphi}))\textbar)), independently of A. Split at circular angular distance T\^{}-1/2: the near contribution is bounded by the supremum in (12), and the far contribution is O(T\^{}-1/2) by the elementary chord-distance inequality. Thus for any T=T\_N\ensuremath{\to}\ensuremath{\infty} the bound tends to zero, uniformly in A, proving (1). Cauchy--Schwarz also gives (1/T\_N)sum \textbar C\_N(m)\textbar\ensuremath{\to}0 uniformly in A, hence all bounded weighted signed averages. For the exact uniformized state this proves that the true joint spectral coupling with exactly uniform marginals has vanishing mass of angular differences in \emph{any} shrinking interval, even centered where desired. It is not a spectral closeness statement. The unnormalized critical mark echo obeys the same conclusion for fixed K because its trace tends to K/2.
+
+No Heisenberg-time limit of a full finite transfer was substituted and no pointwise long-time estimate inferred from (10). The rank-K mark's coherent average is the actual quantity controlled, not the full cross trace p\_m(N) conjugate(p\_m(M)), not an expanded aperture with parameters escaping every fixed smooth family, and not the same-level form factor. These distinctions are essential.
+
+\textbf{Primary references/credit and exact dependencies.} The ordinary original bare covariance and its physical scalar are from \nolinkurl{odd_trace_and_algebraic_rigidity.md} §§2--3 (source SHA \nolinkurl{ec642c6527ba0de1a6cc916172962f7a16345872b36a7f7188cab0d61949d73f} in the frozen signed coproduct), and original hyperbolicity/symbol conventions from \nolinkurl{physical_native_corrected_prequantum_bridge.md} SHA04603021ce98b993302c9eefa7ae7907b41869e7eaf74c185ab8796190892bd1. Critical positive Gaussian states and uniformization are the independently audited SHA751d94876f99a5f2d421701659cd1f9fad9c39b139d8d371370693b869764274. Classical absolute continuity, local product and ergodicity: D. V. Anosov and Ya. G. Sinai, \emph{Some smooth ergodic systems}, Russian Math. Surveys 22:5 (1967), 103--167, DOI 10.1070/RM1967v022n05ABEH001228, primary English PDF https://www.mathnet.ru/links/a4ab6e92acdf1bb7ca49da9e76d20f7d/rm5792\_eng.pdf, Lecture 4 Theorem 4.5 (Hedlund--Hopf, printed p.145) and Lecture 5 pp.146--163 (in particular pp.147--149 conditional measure/Fubini). The explicit Hopf/Lusin holonomy proof here is in that classical tradition, not a novelty claim about measurable Livšic regularity. Prequantization is classical (Kostant--Souriau); the same-map prequantum transfer theory is developed by Faure--Tsujii, arXiv:1206.0282, but no anisotropic resonance theorem from that work is used here. The substantive new result is the actual unequal-level finite rectangular sampling at fixed difference, the critical-state and exact uniformization spectral limits, and the all-long coherent mean-square consequence; all statements respect the original ordinary half phases.
+
+
+% exact source 9a71a313443248ba02a6cc7be83f4c3a9eb86251b02f94b713d3ffd56e57e2d5
+\noindent\textbf{Exact audited companion proof.} \BgsSource{mathematics/fixed-map/native_fixed_difference_coherent_echo_logarithmic_uniform_long_clock_rate_locator_corrected.md}{Proof source.}\par
+\subsection{Quantitative companion: actual coherent cross-echo O(1/min(T,log N)) over every shifted clock band}
+
+Use unchanged source \nolinkurl{native_fixed_difference_prequantum_coherent_cross_echo_long_clock_decay.md} SHA \nolinkurl{fcd09f39ff2a940509e89522c44faee4212ac285e9f2ddf8e7cea599b7824644}: fixed positive even K, coprime odd N, M=N\ensuremath{\mathord{-}}K, original physical Q\_N=U\_N tensor conjugate U\_M, actual trace-one critical Gaussian relative state or its exact spectral-uniform-marginal microscopic Weyl twirl. Its probability difference-angle measure mu\_N has Fourier coefficients C\_N(m). The source proves a unitary limiting charged prequantum section dynamics P, no L\textsuperscript{2} eigen-sections, and finite-to-limit fixed-clock comparison O\_K(N\^{}\ensuremath{\mathord{-}}1/2 B\^{}\textbar m\textbar). Here use the classical fixed-mode anisotropic spectral theorem to obtain, with constants for each fixed K, uniformly for all positive integers T and all integers A, as N\ensuremath{\to}\ensuremath{\infty},
+
+(1/T) sum\_(m=A+1)\^{}(A+T) \textbar C\_N(m)\textbar\textsuperscript{2} \ensuremath{\le} C\_K / min(T,log N). (Q1)
+
+The same positive spectral measure has uniformly O(1/log N) mass on every arc of microscopic size O(1/N), or even size c/log N for a fixed sufficiently small corridor constant c\textgreater0. The estimate is for the normalized critical and uniformized coherent states, not full cross traces or any same-level pair limit.
+
+\subsubsection{1. Exact external input and absence of peripheral resonances, not assumed from unitarity}
+
+Use F. Faure and M. Tsujii, \emph{Prequantum transfer operator for symplectic Anosov diffeomorphism}, \textbf{arXiv:1206.0282v2}, https://arxiv.org/pdf/1206.0282v2, Theorem 1.15 (printed p.15, zero-based PDF index 14), Definitions 1.9 and 1.11, Remark 1.13 (printed p.14, zero-based PDF index 13), and Definition 7.12 (printed p.116, zero-based PDF index 115). Theorem 1.15 holds at EACH fixed integer prequantum Fourier mode: there is an anisotropic Sobolev Hilbert completion of smooth sections, continuously embedded in distributions, on which the prequantum transfer extends boundedly with essential spectral radius at most lambda\^{}(-r) exp(max V), for arbitrarily large r. Definition 7.12 explicitly gives the completion of the smooth mode by local anisotropic Sobolev norms. Its continuous smooth inclusion and distribution embedding follow from those finite localizations and polynomial weights (Definition 5.9, printed p.87, zero-based PDF index 86); for fixed mode no uniformity in the mode is needed. Thus smooth vectors are dense and smooth test sections separate distributions in this space.
+
+Check applicability directly. The already constructed degree-K principal circle bundle connection has curvature \ensuremath{\mathord{-}}2\ensuremath{\pi} i K dq\ensuremath{\wedge}dp. Take the symplectic form omega=K dq\ensuremath{\wedge}dp on the two-torus, an integral class preserved by the smooth Anosov base h\^{}\ensuremath{\mathord{-}}1. The first homology is torsion-free and h\^{}\ensuremath{\mathord{-}}1 induces the hyperbolic linear matrix L\^{}\ensuremath{\mathord{-}}1 on H\_1, so it has no eigenvalue 1. The smooth connection-preserving bundle lift was explicitly proved in §§2--3 of the source; our P is its weighted pullback, equivalently Definition 1.9 with base h\^{}\ensuremath{\mathord{-}}1 and V=0, on the one-dimensional charge representation (mode +1 or \ensuremath{\mathord{-}}1 according to the principal-frame convention; Theorem 1.15 permits either). One may take this actual degree-K prequantum bundle itself, not a Kth root or a varying quantum mode. All hypotheses of the fixed-mode theorem thus hold. Constants, metric and anisotropic space may depend on fixed K. In particular choose one such space H with essential spectral radius \textless1/2.
+
+We must not assume a unitary L\textsuperscript{2} dynamics has the same spectrum on a distribution space. Here is the needed implication rigorously. On smooth f,g the scalar anisotropic resolvent R\_H(z;g,f)=\textless g,(z\ensuremath{\mathord{-}}P\_H)\^{}\ensuremath{\mathord{-}}1 f\textgreater{} is meromorphic outside the essential spectrum disk, with poles of finite order at discrete eigenvalues; the pairing is by the distribution embedding. On sufficiently large \textbar z\textbar{} it equals the scalar L\textsuperscript{2} resolvent R\_2 by equality of the convergent Neumann series on smooth vectors (all integer powers act by the same smooth pullback). The latter is analytic for \textbar z\textbar\textgreater1 by L\textsuperscript{2} unitarity. Uniqueness of analytic continuation on the connected exterior disk with discrete points removed shows that no scalar pairing can have a pole at \textbar z\textbar\textgreater1. A discrete eigenvalue there would have a nonzero finite-rank Riesz projector; some smooth f detects it by density and some smooth g detects its nonzero distribution value. Its Laurent coefficient would then be nonzero, contradiction.
+
+At any lambda with \textbar lambda\textbar=1 the source proves absence of L\textsuperscript{2} eigen-sections. Therefore by the spectral theorem, lim\_(s\ensuremath{\downarrow}1) (s\ensuremath{\mathord{-}}1)lambda R\_2(s lambda;g,f)=0 for all smooth pairs: the scalar kernel (s\ensuremath{\mathord{-}}1)lambda/(s lambda\ensuremath{\mathord{-}}zeta) has modulus \ensuremath{\le}1 for \textbar zeta\textbar=1 and tends to zero except at zeta=lambda, which has zero mass in every scalar spectral measure (by Cauchy--Schwarz or polarization). Since R\_H agrees with R\_2 radially outside the unit circle, a nonzero Laurent pole at lambda would contradict this zero limit: a simple pole has a nonzero limit, and a pole of higher order diverges. Again a discrete eigenvalue gives a nonzero Riesz projector detected by a smooth pair. Thus H has NO eigenvalues of modulus \ensuremath{\ge}1. Essential spectral radius \textless1/2 and the discreteness outside that disk imply actual spectral radius r\_H\textless1 (outside any fixed larger radius there can be only finitely many eigenvalues). The spectral-radius formula for the bounded operator gives \textbar\textbar P\_H\^{}m\textbar\textbar\ensuremath{\le}C r\^{}m for some r\_H\textless r\textless1, m\ensuremath{\ge}0.
+
+Consequently \textless v,P\^{}m v\textgreater{} decays exponentially for smooth v, and uniformly on any compact smooth family: the inclusion into H is continuous and the smooth test pairings are bounded in terms of finitely many smooth seminorms for this fixed anisotropic space. In particular the finite critical Gaussian vectors and the compact translated families T\_(s,t)\^{}\ensuremath{\infty} fhat\_r from §4 satisfy one common exponential bound. Positive or negative clocks have conjugate correlations. The limiting mixtures in (11) and its uniformized version thus obey \textbar c(m)\textbar\ensuremath{\le}C\_K r\_K\^{}\textbar m\textbar, with 0\textless r\_K\textless1. This proof uses neither a unitary spectral gap on L\textsuperscript{2} nor the large-mode band estimates in the external paper.
+
+\subsubsection{2. Bounded short-clock absolute correlation sum for the actual physical states}
+
+For the un-twirled critical mark, the source §4 together with (10) gives \textbar chi\_N\^{}(-m) C\_N(m)\ensuremath{\mathord{-}}c(m)\textbar{} \ensuremath{\le} C\_K N\^{}\ensuremath{\mathord{-}}1/2 B\_K\^{}\textbar m\textbar{} for the logarithmic corridor (in fact the indicated upper bound holds at every integer m, becoming useless far out). For the uniformized state the sampled vector comparisons are uniform in the compact parameter family. The finite w/N mixing measure can be coupled to the continuous limiting mixture with parameter displacement O\_K(1/N): couple each grid coordinate of a/N,a'/N,b/N,b'/N to a uniform {[}0,1{]} variable by its partition interval, and use M/N=1\ensuremath{\mathord{-}}K/N. Its Riemann error for the scalar correlation is uniformly O\_K(1/N) at ALL m, because P\^{}m is unitary and the smooth translated unit vectors form a uniformly Lipschitz family in the Hilbert norm; parameter differences only enter those two test vectors, not the dynamics. The rest of the finite-to-section error satisfies the same C\_K N\^{}\ensuremath{\mathord{-}}1/2 B\_K\^{}\textbar m\textbar{} bound by (10), (4) and the beta\_N convergence. Thus for either physical state we have this comparison on \textbar m\textbar\ensuremath{\le}h\_N=floor(c\_K log N), with c\_K sufficiently small that B\_K\^{}h\_N\ensuremath{\le}N\^{}1/4. The scalar is the exact physical relative gauge and only affects the argument, not \textbar C\_N\textbar. Summing exponential limiting correlations plus the O(h\_N N\^{}\ensuremath{\mathord{-}}1/4) error yields sum\_(\textbar m\textbar\ensuremath{\le}h\_N) \textbar C\_N(m)\textbar{} \ensuremath{\le} C\_K. (Q2)
+
+\subsubsection{3. Positive Fejer argument across arbitrary longer clocks}
+
+For integer h\ensuremath{\ge}1 define the nonnegative normalized Fejer kernel F\_h(theta)= h\^{}\ensuremath{\mathord{-}}1 \textbar sum\_(j=0)\^{}(h\ensuremath{\mathord{-}}1) exp(i j theta)\textbar\textsuperscript{2}. It is at least c h for \textbar theta\textbar\ensuremath{\le}1/h by the sine formula, and at most min(h,C/(h theta\textsuperscript{2})) for circular distance \textbar theta\textbar\ensuremath{\le}\ensuremath{\pi}. Its Fourier coefficients are 1\ensuremath{\mathord{-}}\textbar m\textbar/h on \textbar m\textbar\textless h and zero otherwise.
+
+For 1\ensuremath{\le}h\ensuremath{\le}h\_N, (Q2) gives \ensuremath{\int} F\_h(theta\ensuremath{\mathord{-}}phi) dmu\_N(theta)\ensuremath{\le}C\_K at every phi. Therefore every circular arc of radius 1/h has mu\_N mass \ensuremath{\le}C\_K/h. In particular for every integer T\ensuremath{\ge}1, sup\_phi mu\_N(arc radius 1/T about phi) \ensuremath{\le} C\_K/min(T,h\_N) (Q3) (by h=min(T,h\_N)). No long-time finite approximation is needed.
+
+Let nu\_N=mu\_N*reflected(mu\_N), a positive probability on angles; its integer Fourier coefficients are \textbar C\_N(m)\textbar\textsuperscript{2}\ensuremath{\ge}0. For every integer A and T\ensuremath{\ge}1, the Fejer weights of j=1,\ldots,T at width 2T are \ensuremath{\ge}1/2. All shifted-clock squared coefficients are nonnegative, so sum\_(j=1)\^{}T \textbar C\_N(A+j)\textbar\textsuperscript{2} \ensuremath{\le}2 sum\_(\textbar j\textbar\textless2T) (1\ensuremath{\mathord{-}}\textbar j\textbar/(2T)) \textbar C\_N(A+j)\textbar\textsuperscript{2} =2\ensuremath{\int} exp(i A theta) F\_(2T)(theta) dnu\_N(theta) \ensuremath{\le}2\ensuremath{\int} F\_(2T)(theta) dnu\_N(theta). The expression is real nonnegative by the sum, and the final bound is its modulus with a nonnegative kernel. For any angle arc its nu\_N mass is bounded by the supremum of mu\_N over arcs of that length, by the definition of convolution. Partition the circle into successive intervals of size 1/T on either side of zero. On the j-th such interval the above Fejer upper bound is at most C T/(1+j\textsuperscript{2}), with the finitely many central intervals bounded by 2T. Use (Q3) on each interval and sum the convergent quadratic tail to conclude \ensuremath{\int} F\_(2T) dnu\_N \ensuremath{\le} C\_K T/min(T,h\_N). Dividing proves (Q1), since h\_N is comparable to log N. This is a true arbitrary-start, arbitrary-length long-clock estimate for the actual marked echo. On a linear band Cauchy--Schwarz gives O((log N)\^{}\ensuremath{\mathord{-}}1/2) for absolute averaged echo and hence for bounded signed weights. This rate and all estimates remain restricted to the fixed-degree microscopic Gaussian family, including its compact-parameter exact uniformization; they do not supply a same-level trace estimate or any pointwise long-time asymptotic.
+
+
+% exact source 60ca64a24a1dedbc86c8f69d15786d31a92ca2220ade351e7d1a50c8134f1efb
+\noindent\textbf{BGS-TRACE-2482.} \BgsSource{mathematics/fixed-map/native_wide_ratio_heat_and_ergodic_intensity_invariance.md}{Proof source.}\par
+\subsection{Wide positive-ratio Dyson stability and invariant ergodic intensity at finite microscopic times}
+
+\textbf{Scope.} This is a general finite-time stability theorem for arbitrary deterministic (or random) circular unitary spectra, with a single common uniform origin, including the actual literal physical sequence along all odd levels. The only auxiliary evolution is the comparison unitary heat with the unnormalized Hilbert--Schmidt generator \ensuremath{\Delta}/2; the literal pin is unchanged. For every fixed finite microscopic time, all simultaneous weak local limits preserve the \textbf{law of their ergodic-component intensities}, including possible loss of first intensity in a weak limit. If a sequence heats to Sine\textsubscript{2} at one fixed microscopic time, its unheated local counts are first-count uniformly integrable, all weak limits have ergodic-component intensity one, and their low-clock positive ratio coefficients have a quantitative vanishing bound. No equality of the remaining local correlations or backward Sine\textsubscript{2} claim is made. This complements the uniform screened heat continuity proof in \nolinkurl{global-character-new/packet/heat-transfer-global-20261230.md}, exact SHA \nolinkurl{df0ce1ee76d66ce226aa3b909ed5b3874cdab5ad692d6534001c568f572081a4}.
+
+\subsubsection{1. Uniform wide-ratio derivative estimate}
+
+For dimension N, write x\_i=N\ensuremath{\theta}\_i/(2\ensuremath{\pi}) for the unfolded eigenangles and \ensuremath{\alpha} for the common uniform origin on the circle of length N. The heat at microscopic time s has physical group time 4\ensuremath{\pi}\textsuperscript{2}s/N\textsuperscript{2}. In unfolded variables its radial generator is
+
+
+\GrothFixedEchoHeatDisplay{G_N=\tfrac12\sum_i\partial_i^2+\sum_{i<j}K_N(x_i-x_j)(\partial_i-\partial_j),\qquad K_N(t)=\tfrac\pi N\cot(\pi t/N).}{}
+
+
+Use the previously verified radial formula. Fix a\textgreater0, b\ensuremath{\ge}max(2a,1), and N\ensuremath{\ge}4b. Let
+
+
+\GrothFixedEchoHeatDisplay{g_{a,b}(x)=\log\frac{(b+a)^2+4\pi^2x^2}{(b-a)^2+4\pi^2x^2},\qquad g_N(t)=\sum_{l\in\mathbb Z}g_{a,b}(t+lN).}{}
+
+
+The actual normalized positive determinant ratio is exactly
+
+
+\GrothFixedEchoHeatDisplay{Z_N(a,b;U)=N^{-1}\int_{\mathbb T_N}\exp[-\sum_i g_N(x_i-\alpha)]\,d\alpha.
+}{(1)}
+
+
+This is the positive ratio identity in the heat source, with A=e\^{}\{-(b+a)/N\}, C=e\^{}\{-(b-a)/N\}; no new convention for the normalization.
+
+Set d\_N(t,0) to circular distance, A(t)=1+d\_N(t,0)/b. For absolute constants independent of a,b,N in the stated ranges,
+
+
+\GrothFixedEchoHeatDisplay{g_N(t)\ge c\frac ab A(t)^{-2},\qquad |g_N^{(j)}(t)|\le C\frac{a}{b^{1+j}}A(t)^{-2-j}\quad(j=0,1,2).
+}{(2)}
+
+
+Indeed g(x)=\ensuremath{\int}\_\{b-a\}\^{}\{b+a\}2\ensuremath{\kappa}/(\ensuremath{\kappa}\textsuperscript{2}+4\ensuremath{\pi}\textsuperscript{2}x\textsuperscript{2})d\ensuremath{\kappa}, with \ensuremath{\kappa} between b/2 and 3b/2. Rescaling x by b bounds the displayed derivatives of this rational integrand, and its zeroth lower bound, uniformly in \ensuremath{\kappa}/b; integration yields the line bounds. On the centered circle representative \textbar t\textbar\ensuremath{\le}N/2, the l=0 term supplies the lower bound. For l\ensuremath{\ne}0, \textbar t+lN\textbar\ensuremath{\ge}(\textbar l\textbar\ensuremath{\mathord{-}}1/2)N, so summed derivative tails are bounded by C (a/b\^{}\{1+j\})(b/N)\^{}\{2+j\}; because A(t)\ensuremath{\le}1+N/(2b) and N\ensuremath{\ge}4b, these tails are within the upper bound in (2). All needed derivatives and sums are absolutely convergent at each fixed N.
+
+Write \textbar K\_N(t)\textbar\ensuremath{\le}1/d\_N(t,0), \textbar K\_N'(t)\textbar\ensuremath{\le}C/d\_N(t,0)\^{}2 away from zero, by the elementary cotangent/sine estimates. Choose a smooth cutoff \ensuremath{\chi}(d\_N(t,0)/b) equal to zero when the argument is \ensuremath{\le}1/4 and one when \ensuremath{\ge}1/2, and let K\_0=\ensuremath{\chi}K\_N. This is smooth, odd and periodic, with the cutoff constant near the antipodal seam (N\ensuremath{\ge}4b). It obeys
+
+
+\GrothFixedEchoHeatDisplay{|K_0(t)|\le C b^{-1}A(t)^{-1},\qquad |K_0'(t)|\le C b^{-2}A(t)^{-2}.
+}{(3)}
+
+
+For fixed \ensuremath{\alpha} set t\_i=x\_i\ensuremath{\mathord{-}}\ensuremath{\alpha}, A\_i=A(t\_i), R\_i=A\_i\^{}\{-2\}, R=\ensuremath{\sum}\_iR\_i, g\_i=g\_N(t\_i) and H=exp(\ensuremath{\mathord{-}}\ensuremath{\sum}\_i g\_i). Define the screened pair residual
+
+
+\GrothFixedEchoHeatDisplay{T_{ij}=K_N(t_i-t_j)(g_i'-g_j')-g_i'K_0(-t_j)-g_j'K_0(-t_i).}{}
+
+
+We claim, including arbitrarily small nonzero distances and all periodic seams,
+
+
+\GrothFixedEchoHeatDisplay{|T_{ij}|\le C a b^{-3}R_iR_j.
+}{(4)}
+
+
+To check assume A\_i\ensuremath{\le}A\_j. If A\_j\ensuremath{\le}2A\_i, the last two terms are at most C a b\^{}\{-3\} A\_i\^{}\{-4\}. If d\_N(t\_i,t\_j)\ensuremath{\ge}bA\_i/4, the first is bounded by the same quantity using \textbar K\textbar\ensuremath{\le}1/d and (2). Otherwise along a shortest geodesic between t\_i,t\_j one has A(t)\ensuremath{\ge}A\_i\ensuremath{\mathord{-}}d\_N(t\_i,t\_j)/b\ensuremath{\ge}3A\_i/4, and (2) with j=2 cancels the cot singularity by the mean value bound. This proves (4), since A\_i\^{}\{-4\}\ensuremath{\le}4R\_iR\_j. If A\_j\textgreater2A\_i, then d\_j\ensuremath{\mathord{-}}d\_i=b(A\_j\ensuremath{\mathord{-}}A\_i)\textgreater bA\_j/2 and d\_j\textgreater b, so K\_0(-t\_j)=K\_N(-t\_j). Along the shortest t\_i displacement path from \ensuremath{\mathord{-}}t\_j to t\_i\ensuremath{\mathord{-}}t\_j, distance from zero remains \ensuremath{\ge}d\_j\ensuremath{\mathord{-}}d\_i\textgreater bA\_j/2. Hence
+
+
+\GrothFixedEchoHeatDisplay{|K_N(t_i-t_j)-K_N(-t_j)|\le C A_i/(b A_j^2).}{}
+
+
+Multiplication by \textbar g\_i'\textbar\ensuremath{\le}Ca b\^{}\{-2\}A\_i\^{}\{-3\} gives (4). The other grouped term has multiplier \textbar K\_N(t\_i-t\_j)+K\_0(-t\_i)\textbar\ensuremath{\le}C/(b A\_i), and \textbar g\_j'\textbar\ensuremath{\le}Ca b\^{}\{-2\}A\_j\^{}\{-3\}; their product is also bounded by (4). The self terms \textbar g\_i'K\_0(-t\_i)\textbar\ensuremath{\le}Ca b\^{}\{-3\}R\_i\^{}2.
+
+Let B(\ensuremath{\alpha})=\ensuremath{\sum}\_j K\_0(-t\_j). Exactly as for the fixed-width screened identity, the drift sum equals
+
+
+\GrothFixedEchoHeatDisplay{\sum_{i<j}K_N(t_i-t_j)(g_i'-g_j')
+ =\sum_{i<j}T_{ij}+B\sum_i g_i'-\sum_i g_i'K_0(-t_i).}{}
+
+
+The origin integral of H B \ensuremath{\sum}\_i g\_i' equals \ensuremath{\mathord{-}}\ensuremath{\int} H B'(\ensuremath{\alpha}) by periodic integration by parts; (3) gives \textbar B'\textbar\ensuremath{\le}C b\^{}\{-2\}R. The pointwise diffusion term is (H/2)\ensuremath{\sum}\_i{[}(g\_i')\textsuperscript{2}\ensuremath{\mathord{-}}g\_i'\,'{]}, bounded by C a b\^{}\{-3\} H R, using a/b\ensuremath{\le}1/2. By (2), H\ensuremath{\le}exp(\ensuremath{\mathord{-}}c(a/b)R), so HR\textsuperscript{2}\ensuremath{\le}C(b/a)R. Exact first intensity under the single uniform origin gives
+
+
+\GrothFixedEchoHeatDisplay{N^{-1}\int_{\mathbb T_N}R\,d\alpha=\int_{-N/2}^{N/2}(1+|t|/b)^{-2}dt\le2b.}{}
+
+
+The averaged screened pair and self remainder is therefore \ensuremath{\le}C a b\^{}\{-3\}(b/a)(2b)=C/b; the common-field term is \ensuremath{\le}Cb\^{}\{-2\}(2b)=C/b, and diffusion is \ensuremath{\le}C a/b\textsuperscript{2}\ensuremath{\le}C/b. At regular spectra we have proved the uniform \textbf{wide} bound
+
+
+\GrothFixedEchoHeatDisplay{\boxed{\|G_N Z_N(a,b;\cdot)\|_{\infty}\le C/b.}}{(5)}
+
+
+The class function (1) is smooth on all U(N), including repeated eigenvalues, by the Fourier functional calculus argument in the heat source (smooth periodic g\_N with all derivative series absolutely convergent). The group generator is smooth and regular spectra are dense, so (5) holds globally. No count moment other than exact intensity or collision regularity is presumed. If P\_s denotes microscopic heat, its sup norm contraction and Dynkin identity imply for all finite s,t\ensuremath{\ge}0
+
+
+\GrothFixedEchoHeatDisplay{\boxed{|P_sZ_N(a,b;U)-P_tZ_N(a,b;U)|\le C|s-t|/b.}}{(6)}
+
+
+This also holds for arbitrary random initial spectra after averaging. The cutoff at b rather than unit scale is essential: this estimate is not a fixed-test continuity bound with an unspecified b-dependent constant.
+
+\subsubsection{2. Invariance of the law of ergodic-component intensity}
+
+For each s, let \ensuremath{\xi}\_\{N,s\} be the unfolded periodic eigenpoint process of the heated spectrum with the one uniform origin. Its intensity is exactly one, also after heat averaging. Consider any subsequence N\ensuremath{\to}\ensuremath{\infty} on which \ensuremath{\xi}\_\{N,s\}, \ensuremath{\xi}\_\{N,t\} converge weakly (vague topology) to stationary locally finite counting measures \ensuremath{\xi}\_s, \ensuremath{\xi}\_t. Such simultaneous subsubsequences exist by the first moment tightness bound; allow multiplicities. Each limit has finite intensity at most one by the nonnegative compact test first moment bound and lower semicontinuity of expectation.
+
+For fixed a,b, the limit of (1) along that subsequence is
+
+
+\GrothFixedEchoHeatDisplay{\mathbb E\exp[-\int g_{a,b}(x)\,d\xi_s(x)]
+}{(7)}
+
+
+and similarly at t. To justify the unbounded spatial support, truncate g smoothly from below on growing compact intervals. Its inverse-square tails are integrable; the difference of the two exponential observables in expectation is at most the integral of the omitted g against intensity, uniformly in N and in each limit, using 1-Lipschitz continuity of e\^{}\{-u\} for u\ensuremath{\ge}0. On compact supports, the exponential is bounded continuous in the vague topology. Periodization in (1) equals the integral of g against the full periodically lifted \ensuremath{\xi}\_\{N,s\}, so no additional seam correction arises.
+
+For a stationary random counting measure \ensuremath{\xi} of finite intensity \ensuremath{\rho}, let I be its translation-invariant \ensuremath{\sigma}-algebra (mod null sets) and define \ensuremath{\Lambda}=E{[}\ensuremath{\xi}({[}0,1))\textbar I{]}, a nonnegative integrable variable. We use the weighted ergodic assertion that for any integrable line kernel k
+
+
+\GrothFixedEchoHeatDisplay{\frac1b\int k(x/b)\,d\xi(x)\longrightarrow\Lambda\int k(u)du\quad\text{in }L^1,\qquad b\to\infty.
+}{(8)}
+
+
+Here for a signed k assume its absolute integral finite; the random measure integral is then defined almost surely and integrably by stationarity. To prove (8), put Y(\ensuremath{\xi})=\ensuremath{\xi}({[}0,1)) and let T\_v denote the translation action in the convention that Y(T\_v\ensuremath{\xi})=\ensuremath{\xi}({[}v,v+1)). Continuous mean ergodic averages of Y converge in L\textsuperscript{1} to \ensuremath{\Lambda}: approximate integrable Y by bounded functions in L\textsuperscript{2}; the Hilbert-space mean ergodic theorem for the measure-preserving translation action gives the result in L\textsuperscript{2} there, and both averaging and conditional expectation are contractions in L\textsuperscript{1}. For intervals {[}bp,bq) with p\textless q fixed, the integral \ensuremath{\int}\_\{bp\}\^{}\{bq\}Y(T\_v\ensuremath{\xi})dv differs from \ensuremath{\xi}({[}bp,bq)) by at most the total count in the two endpoint neighborhoods of length 2 (up to endpoint choices). Its expectation is O(\ensuremath{\rho}) independently of b, because each point contributes a length\ensuremath{\le}1 to the average and interior points contribute exactly one. Stationarity and invariance of \ensuremath{\Lambda} translate the mean-ergodic statement to this moving interval. Dividing by b gives convergence to (q\ensuremath{\mathord{-}}p)\ensuremath{\Lambda} in L\textsuperscript{1}. Finite step kernels follow by linearity; arbitrary L\textsuperscript{1} k by step approximation, using the exact bound E{[}b\^{}\{-1\}\ensuremath{\int}\textbar k-k\_step\textbar(x/b)d\ensuremath{\xi}{]}=\ensuremath{\rho}\textbar\textbar k-k\_step\textbar\textbar\_1 and E\ensuremath{\Lambda}=\ensuremath{\rho}. This proves (8) without any second moment or ergodicity assumption.
+
+By substitution in the integral representation of g, one has
+
+
+\GrothFixedEchoHeatDisplay{b g_{a,b}(by)\longrightarrow k_a(y)=\frac{4a}{1+4\pi^2 y^2}\quad\text{in }L^1(dy),\qquad\int k_a(y)dy=2a.}{}
+
+
+Indeed \ensuremath{\kappa}/b\ensuremath{\in}{[}1/2,3/2{]} and tends uniformly to 1 for \ensuremath{\kappa}\ensuremath{\in}{[}b\ensuremath{\mathord{-}}a,b+a{]}, giving the pointwise limit dominated by C a(1+\textbar y\textbar)\^{}\{-2\}. Apply (8) to k\_a and stationarity to the L\textsuperscript{1} kernel error. It follows that \ensuremath{\int}g\_\{a,b\}d\ensuremath{\xi}\ensuremath{\to}2a\ensuremath{\Lambda} in L\textsuperscript{1}, and consequently (7) tends to E e\^{}\{-2a\ensuremath{\Lambda}\_s\} as b\ensuremath{\to}\ensuremath{\infty}. Taking N\ensuremath{\to}\ensuremath{\infty} in (6) at each fixed b, then b\ensuremath{\to}\ensuremath{\infty}, proves
+
+
+\GrothFixedEchoHeatDisplay{\boxed{\mathcal L(\Lambda_s)=\mathcal L(\Lambda_t)\qquad\text{at any two finite microscopic times}.}}{(9)}
+
+
+Indeed all a\textgreater0 give equality of Laplace transforms. These are nonnegative finite variables; uniqueness can also be seen from all integer moments after mapping \ensuremath{\Lambda}\ensuremath{\mapsto}e\^{}\{-\ensuremath{\Lambda}\} in {[}0,1{]} and polynomial density. This applies to every simultaneous weak subsequential pair of limits, with no assertion of an infinite-dimensional Dyson SDE for the starting process. In particular the first intensity of the weak limits cannot increase or decrease during finite microscopic heat, even when it is below the finite-N value one.
+
+\subsubsection{3. Consequences conditional on fixed-time weak Sine\textsubscript{2}, including low-clock rate}
+
+Suppose hypothetically that \ensuremath{\xi}\_\{N,s\_*\} converges weakly to Sine\textsubscript{2} at one fixed finite time s\_*\textgreater0. Its ergodic intensity equals one almost surely: the expectation count in {[}0,L{]} is L, and the determinantal sine pair formula gives variance at most L (nonpositive off-diagonal covariance), so its normalized count tends to 1 in L\textsuperscript{2}; compare (8) for a step kernel. By (9), every weak limit at the pin, and indeed at every fixed finite microscopic time, has ergodic-component intensity one almost surely and mean intensity one. Counts of each bounded interval are then uniformly integrable to the first power along the entire sequence at that time. For if not, extract a subsequence of non-UI counts and a further weak point-process limit by tightness; the endpoint boundaries have almost surely zero mass by stationarity and finite intensity. Counts converge in law there, and expectations are exactly the length both before and after the limit. For nonnegative variables, convergence in law with convergence of means gives UI, contradiction. This does not establish second-count UI or any local correlation equality.
+
+There is a quantitative related low-clock statement. For fixed real a\textgreater0, write the one-shore ratio at a given U as
+
+
+\GrothFixedEchoHeatDisplay{f_{N,a}(z)=\frac{\det(I-e^{a/N}zU)}{\det(I-e^{-a/N}zU)}=\sum_{m\ge0}c_{N,m}(a;U)z^m,\qquad c_{N,0}=1.}{}
+
+
+Parseval at z=e\^{}\{-b/N\}e\^{}\{i\ensuremath{\theta}\} gives exactly Z\_N(a,b;U)=e\^{}\{-2a\}\ensuremath{\sum}\_\{m\ensuremath{\ge}0\}\textbar c\_\{N,m\}(a;U)\textbar\textsuperscript{2}e\^{}\{-2bm/N\}. For fixed a,b, the heated limit value is the Sine\textsubscript{2} Laplace functional in (7). Its mean test statistic is \ensuremath{\int}g\_\{a,b\}=2a (integrate the rational Cauchy kernel representation). The sine determinantal covariance gives Var(\ensuremath{\int}g d\ensuremath{\xi})\ensuremath{\le}\ensuremath{\int}g\textsuperscript{2}\ensuremath{\le}C\_a/b, first for compact truncations then by the L\textsuperscript{2} variance bound and integrable means. Since all test statistics are nonnegative and the second derivative of e\^{}\{-u\} is \ensuremath{\le}1 there, Taylor about their mean gives
+
+
+\GrothFixedEchoHeatDisplay{0\le Z_{\mathrm{Sine}_2}(a,b)-e^{-2a}\le C_a/b.}{}
+
+
+For any fixed T\textless\ensuremath{\infty}, (6) and the assumed convergence at s\_* imply
+
+
+\GrothFixedEchoHeatDisplay{\limsup_{N\to\infty}\sup_{0\le t\le T}(\mathbb E Z_N(a,b;V_{N,t})-e^{-2a})\le C_a(1+T+s_*)/b.}{}
+
+
+Choose b=1/\ensuremath{\varepsilon} for sufficiently small fixed \ensuremath{\varepsilon}\textgreater0, then apply positivity of the Parseval coefficients, since e\^{}\{-2bm/N\}\ensuremath{\ge}e\^{}\{-2\} for m\ensuremath{\le}\ensuremath{\varepsilon}N. Thus
+
+
+\GrothFixedEchoHeatDisplay{\boxed{\limsup_{N\to\infty}\sup_{0\le t\le T}\sum_{1\le m\le\epsilon N}\mathbb E|c_{N,m}(a;V_{N,t})|^2\le C_a(1+T+s_*)\epsilon.}}{(10)}
+
+
+This is a low-clock mass estimate for the actual positive ratio coefficients, conditional on weak convergence at one fixed heated time; it does not bound the high-clock signed character residual or imply retrospective injectivity. The unconditional parts are (5), (6), and the law invariance (9). All statements are about a single common origin and true microscopic unitary-group heat, with no independent phase replacement or extra assumption on the actual native map.
+
+\textbf{Evidence boundary.} Finite stress and elementary algebra checks are supplementary to the screened estimates, radial formula, compactness and mean-ergodic argument, not formal proofs of these analytic limiting steps. Standard continuous mean ergodic theorem, Laplace uniqueness and determinantal sine count variance are background; no priority for those is asserted.
+
+
+% exact source c492fa3c379aa374076e45988af1f85b16f53f5d5a9c2c8e601d5c84cf13bd08
+\noindent\textbf{BGS-TRACE-2483.} \BgsSource{mathematics/fixed-map/native_gaussian_seed_all_depth_gram_sandwich_and_radial_obstruction.md}{Proof source.}\par
+\subsection{Actual Gaussian-seed CMV depth Gram budgets and adaptive backward endpoint criterion}
+
+\textbf{Scope.} For a deterministic simple spectrum, an auxiliary normalized complex Gaussian cyclic vector is used only to select and freeze one set of spectral weights. It leaves eigenangles exactly unchanged. This source proves an actual linear-depth two-sided positive Gram/reflection-energy bound, a growing logarithmic-prefix coefficient estimate for the literal fixed BGS map, and a quantitative obstruction to deriving sharp linear-depth CMV radial profile from exact native short complex traces. It does not prove that the literal map satisfies the finite-depth CMV small-coefficient cap, sharp radial profile, path tightness or general marked phase terms needed for the deterministic block-area and terminal floor criterion. No independent eigenphase ensemble is introduced. Part II strengthens the earlier deterministic terminal-floor mechanism: a single integrated Gram curve replaces the separate coefficient cap and radial clock, and backward current-state signed tests replace actual path tightness and past-history conditions. The actual mean integrated curve and general backward marked tests remain open.
+
+\subsubsection{1. Deterministic all-depth Gram identity and Gaussian selection}
+
+Let \(N\ge2\) and let \(z_1,\ldots,z_N\) be distinct fixed circle points, the actual eigenvalues when applying this to a unitary. Let \(E_i\) be independent rate-one exponentials, \(S=\sum_i E_i\), \(w_i=E_i/S\). These are exactly the Haar complex vector's squared coordinates in the actual eigenbasis (normalize independent circular complex Gaussians). All weights are positive almost surely, and no spectral point moves. For \(1\le j\le N\) write
+\GrothFixedEchoHeatDisplay{G_j(w)=(\sum_i w_i z_i^{s-r})_{0\le r,s<j},\qquad
+ D_j(w)=\det G_j(w)>0,}{}
+ and \(D_j^0=D_j(1/N,\ldots,1/N)\). In the fixed BGS setting \(G_j^0\) is the actual normalized Hilbert--Schmidt time-Krylov Gram, with coefficients \(p_{s-r}/N\) for \(p_m=\operatorname{Tr}U_N^m\). Both matrices have unit diagonal, hence \(D_j^0\le1\) by Hadamard. The Cauchy--Binet formula in the finite Vandermonde matrix gives
+\GrothFixedEchoHeatDisplay{D_j(w)=\sum_{|I|=j}|\Delta(z_I)|^2\prod_{i\in I}w_i,\qquad
+ D_j^0=N^{-j}\sum_{|I|=j}|\Delta(z_I)|^2 .
+}{(1)}
+ For every such subset \(I\),
+\GrothFixedEchoHeatDisplay{E_w\prod_{i\in I}w_i=\frac{(N-1)!}{(N+j-1)!} .}{}
+ Indeed the density of \(w\) is constant \((N-1)!\) on its simplex by the elementary transformation \((E_i)\mapsto(S,w)\) with Jacobian \(S^{N-1}\); integrating the monomial, or comparing \(E\prod_{i\in I}E_i=1\) against \(E S^j=(N+j-1)!/(N-1)!\), proves the formula. Thus the exact expected determinant is
+\GrothFixedEchoHeatDisplay{\boxed{\ E_w D_j(w)=D_j^0\prod_{r=0}^{j-1}(1+r/N)^{-1}.\ }
+}{(2)}
+ In particular this controls the whole linear-depth profile, not only a fixed-size Gram. Let \(L_j=-\log D_j(w),\ L_j^0=-\log D_j^0,\ h_{N,j}=\sum_{r=0}^{j-1}\log(1+r/N).\) For any \(t>0\), Markov and (2) give
+\GrothFixedEchoHeatDisplay{\Pr_w\{L_j<L_j^0+h_{N,j}-t\}\le e^{-t}.
+}{(3)}
+ Taking \(t=4\log N\) and a union bound, this lower estimate holds simultaneously for all \(1\le j\le N\) with failure probability at most \(N^{-3}\). Thus it is available for a single frozen seed, with no residual randomization of the eigenphases.
+
+There is a complementary upper bound with an explicit deterministic Gram input. Normalize the positive Vandermonde subset weights
+\GrothFixedEchoHeatDisplay{\pi_{j,I}=\frac{|\Delta(z_I)|^2}{\sum_{|R|=j}|\Delta(z_R)|^2},\qquad
+ \pi_{j,i}=\sum_{I\ni i}\pi_{j,I}.}{}
+ Then \(0\le\pi_{j,i}\le1\) and \(\sum_i\pi_{j,i}=j\). The exact identity (1) and the elementary log-sum Jensen inequality give
+\GrothFixedEchoHeatDisplay{\log(D_j(w)/D_j^0)\ge\sum_i\pi_{j,i}\log(Nw_i),
+ \quad
+ L_j\le L_j^0+\sum_i\pi_{j,i}(-\log E_i)+j\log(S/N).
+}{(4)}
+ Let \(\gamma=-\int_0^\infty e^{-u}\log u\,du\) be Euler's constant. The centered variable \(Y=-\log E-\gamma\) has a finite exponential absolute moment in a neighborhood of zero: for \(0<a<1\), \(Ee^{a|\log E|}\le\int_0^1u^{-a}du+\int_1^\infty u^ae^{-u}du<\infty\). Consequently for absolute fixed \(a_0,C>0\), \(\log E e^{vY}\le C v^2\) for \(|v|\le a_0\) (expand at zero, using the bounded exponential second-derivative moment). Since \(\sum_i\pi_{j,i}^2\le j\), independence and the exponential Markov bound give
+\GrothFixedEchoHeatDisplay{\Pr\{ |\sum_i\pi_{j,i}Y_i|> t\}\le 2\exp[-c\min(t^2/j,t)] .}{}
+ All \(\pi_{j,i}\) are deterministic, conditioned on the fixed spectrum. Similarly \(E_i-1\) have log-moment generating function \(-v-\log(1-v)\), bounded by \(Cv^2\) for \(|v|\le1/2\), so \(|\log(S/N)|\le C\sqrt{\log N/N}\) except on probability \(O(N^{-4})\) for a sufficiently large \(C\) (large \(N\); bounded cases absorb in constants). Taking sufficiently large absolute constants and a union bound over \(j\), the upper bound in (4) simultaneously becomes
+\GrothFixedEchoHeatDisplay{\boxed{\begin{aligned}
+ L_j^0+h_{N,j}-4\log N\ \le\ L_j\ \le\ L_j^0+\gamma j
+  +C\{\sqrt{j\log N}+\log N+j\sqrt{\log N/N}\},\qquad 1\le j\le N,
+ \end{aligned}}}{(5)}
+ with failure probability \(O(N^{-3})\), uniformly over the deterministic supports. All variables in this statement are finite and positive where logarithms are taken. Thus each spectrum admits a particular positive normalized Gaussian-vector realization satisfying (5), which may be frozen; on an exponential tower one can also choose independent vectors and obtain eventual almost sure validity by Borel--Cantelli. Nothing here assumes a microscopic spectral law or estimates \(D_j^0\) with an artificial spectrum.
+
+\subsubsection{2. Positive actual finite-depth reflection consequences}
+
+Let \(\alpha_l\) be the Verblunsky parameters of the selected weighted measure and \(\ell_l=-\log(1-|\alpha_l|^2)\) for \(0\le l\le N-2\). Triangular Gram--Schmidt gives \(D_j=\prod_{r=0}^{j-1}\|\Phi_r\|_w^2\). The Szegő norm recurrence \(\|\Phi_{r+1}\|_w^2=(1-|\alpha_r|^2)\|\Phi_r\|_w^2\) follows directly from finite orthogonality and the monic Szegő recurrence; \(\|\Phi_0\|^2=1\). Hence
+\GrothFixedEchoHeatDisplay{L_j=\sum_{l=0}^{j-2}(j-1-l)\ell_l,
+}{(6)}
+ with empty sum for \(j=1\). The same identity applies to unweighted support. In particular at \(j=\lfloor cN\rfloor\), \(0<c\le1\), equation (5) yields
+\GrothFixedEchoHeatDisplay{\frac{L_j}{N}\ge \frac{L_j^0}{N}+h(c)-o(1),\qquad
+ \frac{L_j}{N}\le\frac{L_j^0}{N}+\gamma c+o(1),\quad
+ h(c)=(1+c)\log(1+c)-c .
+}{(7)}
+ The error bounds are deterministic on the selected set; \(h_{N,\lfloor cN\rfloor}/N\to h(c)\) by Riemann sum. In particular \(L_j^0\ge0\) and \(h(c)>0\) for every \(c>0\), so at \textbf{every fixed positive fraction of the full actual CMV depth} there is a positive reflection-energy lower bound, even with no native estimate of the deep unweighted Gram. Moreover
+\GrothFixedEchoHeatDisplay{\sum_{l=0}^{j-2}|\alpha_l|^2\ \ge\ 1-\exp[-L_j/(j-1)]
+ \ \ge\ 1-\exp[-h(c)/c]-o(1).
+}{(8)}
+ Indeed (6) implies \(\sum\ell_l\ge L_j/(j-1)\); for numbers \(a_l=|\alpha_l|^2\in[0,1)\), induction gives \(\prod(1-a_l)\ge1-\sum a_l\). Exponentiation proves (8), without any small-coefficient cap. This genuinely concerns the selected actual native coefficients at linear indices. It is only a positive lower bound, not the desired sharp \(-\log(1-c)\) radial profile or individual upper bound. In particular if a large coefficient dominates, the inequality remains valid.
+
+The proposed finite-depth radial profile in the block-area criterion is \(\sum_{l<\lfloor uN\rfloor}|\alpha_l|^2\to -\log(1-u)\) uniformly on each fixed \([0,c]\), \(c<1\), with \(a_N=\max_{l<cN}|\alpha_l|\le N^{-1/2+o(1)}\). If the sharp uniform radial profile holds for a frozen seed satisfying (5), its uniform continuous limit already implies vanishing maximal coefficient as proved in Part II. Then \(\ell_l=|\alpha_l|^2+O(|\alpha_l|^4)\) uniformly up to \(cN\); the cumulative fourth-power error tends to zero since it is at most \(C a_N^2\sum_{l<cN}|\alpha_l|^2\). Summation by parts in (6) thus gives the precise implication
+\GrothFixedEchoHeatDisplay{L_{\lfloor cN\rfloor}/N\longrightarrow F(c)=\int_0^c(c-u)\frac{du}{1-u}=c+(1-c)\log(1-c).
+}{(9)}
+ Accordingly the actual unweighted spectral Gram must satisfy the following two-sided necessary finite-depth diagnostic:
+\GrothFixedEchoHeatDisplay{\max(0,F(c)-\gamma c)\
+ \le\liminf_N L_{\lfloor cN\rfloor}^0/N
+ \le\limsup_N L_{\lfloor cN\rfloor}^0/N\le F(c)-h(c).
+}{(10)}
+ The sharp radial profile in this implication is \textbf{not proved} here. Equation (10) isolates a concrete positive spectral geometry target that is already expressible solely in literal trace data through \(\lfloor cN\rfloor\).
+
+\subsubsection{3. Actual growing logarithmic-prefix radial law and cap}
+
+For the actual fixed map \(U_N=e^{iN10^{-80}A_N}M_N\), use the established native exponential trace bound of TRACE-113/FM-013 (also stated in \nolinkurl{record/remaining_breakthrough_task_20261021.md}): \(|p_m|\le C a^m\) for all positive integers \(m\) and all sufficiently large odd \(N\), with fixed \(a>1,C\). Choose fixed \(0<\delta<1/2\) and sufficiently small \(c_0>0\) such that \(2c_0\log a<\delta\), and let \(K=\lfloor c_0\log N\rfloor\). Then \(\max_{1\le |m|\le 2K}|p_m|\le C N^\delta\), using \(p_{-m}=\bar p_m\). This section applies at simple-spectrum dimensions (e.g.~all \(N=41^n\) of the native map). With the Gaussian seed before freezing put
+\GrothFixedEchoHeatDisplay{X_m=N^{-1/2}\sum_i(E_i-1)z_i^m,\qquad 1\le m\le K .}{}
+ These variables satisfy exact second moments \(E|X_m|^2=1\) and
+\GrothFixedEchoHeatDisplay{E X_m\bar X_n=p_{m-n}/N,\qquad E X_m X_n=p_{m+n}/N.}{}
+ For centered rate-one exponential \(Y=E-1\), the fourth cumulant is \(EY^4-3(EY^2)^2=9-3=6\). Expanding four independent centered factors and retaining the three index pairings plus the one-index cumulant gives the exact covariance
+\GrothFixedEchoHeatDisplay{\operatorname{Cov}(|X_m|^2,|X_n|^2)=|p_{m-n}/N|^2+|p_{m+n}/N|^2+6/N.
+}{(11)}
+ This remains true with repeated labels for the raw auxiliary moment calculation, though the simple-support CMV alignment here assumes positive distinct weights. The trace bound and (11) imply
+\GrothFixedEchoHeatDisplay{\operatorname{Var}\left(\frac1K\sum_{m=1}^K|X_m|^2\right)
+ \le 1/K+O(N^{2\delta-2}+N^{-1})=o(1).
+}{(12)}
+ Thus this growing collection has mean-square radial energy tending to one per coordinate, without joint Gaussian independence at growing length.
+
+Also the centered exponential moment bound from §1, applied to real/imaginary parts of each \(X_m\) with coefficients of absolute value at most one, gives \(\max_{m\le K}|X_m|\le C\sqrt{\log N}\) with failure probability \(O(N^{-3})\) for sufficiently large \(C\). Together with normalization \(S/N=1+O(\sqrt{\log N/N})\) and \(p_m/\sqrt N=o(1)\) uniformly, the actual weighted moments \(\mu_m=\sum_iw_i z_i^m\) satisfy
+\GrothFixedEchoHeatDisplay{s:=\max_{m\le K}|\mu_m|\le C\sqrt{\log N/N},\quad
+ \frac{N}{K}\sum_{m\le K}|\mu_m|^2\xrightarrow{\Pr}1 .
+}{(13)}
+ For the energy statement use \(\sqrt N\mu_m=(X_m+p_m/\sqrt N)/(S/N)\) and (12), with Cauchy for the mean cross term.
+
+Finally \(G_m(w)=I+E_m\) with \(\|E_m\|_{op}\le K s=o(1)\) simultaneously for \(m\le K\). Write the monic polynomial \(\Phi_m(z)=z^m+\sum_{l<m}c_l z^l\), and \(b=(\mu_m,\ldots,\mu_1)^T\). Orthogonality gives \(c=-G_m^{-1}b\), hence \(\alpha_{m-1}=\overline{(G_m^{-1}b)_0}\). Its difference from \(\bar\mu_m\) is bounded more tightly than a whole-vector error: since \(G_m^{-1}-I=-E_mG_m^{-1}\) and \(G_m\) is Hermitian,
+\GrothFixedEchoHeatDisplay{|\alpha_{m-1}-\bar\mu_m|\le\|e_0^*E_m\|_2\|G_m^{-1}\|\|b\|_2
+ \le \frac{K s^2}{1-Ks}=O(K\log N/N).
+}{(14)}
+ Therefore the selected actual seed obeys the simultaneous growing logarithmic-depth estimates
+\GrothFixedEchoHeatDisplay{\boxed{\quad \max_{j<K}|\alpha_j|\le C\sqrt{\log N/N},\qquad
+ \frac{N}{K}\sum_{j<K}|\alpha_j|^2\xrightarrow{\Pr}1 .\quad}
+}{(15)}
+ The same energy statement holds for \(\ell_j\) because the cap makes the fourth-power correction negligible relative to \(K/N\). Equations (5) and (15) are compatible selections: the high probability event (5) and the (15) events with suitable deterministic vanishing tolerances have simultaneous probability tending to one, so one can pick and freeze one cyclic seed at each sufficiently large simple dimension, obtaining these bounds with a deterministic convergent radial law along that selected sequence. In particular the actual log-depth energy does not follow merely from the earlier fixed-dimensional Gaussian limit. It does not supply estimates at \(j=\lfloor cN\rfloor\) other than the weaker positive budget in (7)-(8).
+
+\subsubsection{4. Explicit exact-prefix obstruction at linear depth}
+
+At \(j=N\), the Vandermonde identity gives \(D_N^0=N^{-N}|\Delta(z)|^2\), hence \(L_N^0\) is the usual circular discriminant deficit \(\mathcal D_N=N\log N-\log|\Delta(z)|^2\). Equality (1) at full dimension gives the exact weighted budget
+\GrothFixedEchoHeatDisplay{L_N=\mathcal D_N-N\log N-\sum_i\log w_i,
+ \qquad \frac{-N\log N-\sum_i\log w_i}{N}\xrightarrow{\Pr}\gamma.
+}{(16)}
+ The limit is the elementary law of large numbers for \(-\log E_i\) and \(\log(S/N)\), both already controlled in §1. If a sequence of positive Gaussian seeds with this entropy limit satisfied the sharp radial condition (15) of the terminal block criterion up to a fixed fraction \(c\), positivity and \(\ell_j\ge|\alpha_j|^2\) give, even without the coefficient cap,
+\GrothFixedEchoHeatDisplay{\liminf_N \mathcal D_N/N\ge c-\gamma.
+}{(17)}
+ Indeed the relevant partial sum in (16), divided by \(N\), is bounded below by the Riemann--Stieltjes integral \(\int_0^c(1-u)d[-\log(1-u)]=c\); the positive remaining coefficients can only increase the budget. This is a necessary positive-density obstruction to sharp CMV radial energy, not by itself a weak-sine test. Letting all fixed \(c<1\) tend to one gives the known sharp necessary discriminant density \(1-\gamma\) by this stronger CMV route, not a proof of the underlying weak law.
+
+There exist \textbf{nonnative} comparison families with precisely the actual complex short prefix of §3, exact native determinant, eigenbasis chosen equal to the true one, and \(\mathcal D_N/N\to0\). Use the exact low-clock spectral surgery theorem \nolinkurl{exact_low_trace_surgery_and_sharp_discriminant_energy_indistinguishability.md}, displayed (1)-(2), from the regular \(N\)-clock with target \(p_m\) up to \(K\) (after first rotating the clock to match determinant). Choose \(c_0\) even smaller if necessary, so the exact inverse-smallness condition and \(K^6 W^3/N=o(N)\) hold, where \(W=1+A+B\), \(A=1\) for the starting clock through \(2K<N\) and \(B\le C N^\delta\) from the target short traces. The theorem preserves determinant, simple spectrum and changes discriminant by
+\GrothFixedEchoHeatDisplay{\sum_{m\le K}|p_m|^2/m+O(K^6W^3/N)=o(N)}{}
+ because \(2\delta<1\) and \(3\delta<2\) (both follow from the chosen \(\delta<1/2\)). Realize this comparison spectrum in the actual eigenbasis if desired; the physical operator itself is unchanged in the native results of §§1--3. The comparison has all the exact short-trace inputs used in (15) and hence the same frozen-seed logarithmic coefficient law, while by (16) its full weighted reflection budget is \(\gamma N+o(N)\) on the typical Gaussian-entropy set. At any fixed depth \(c>\gamma\) this strictly contradicts the sharp radial profile, with positive integrated deficit at least \(c-\gamma\) in (17). Thus one cannot prove that profile from these actual short trace inputs, determinant and eigenvector information alone. This is a specific obstruction to the proposed CMV finite-depth profile, not a native counterexample to the original weak-sine law.
+
+\subsubsection{5. Boundaries and usable native tests}
+
+The all-depth estimate (5) works directly with the literal actual trace Gram and gives positive linear-depth information (7)-(8) even if all long trace information is missing. To evaluate the sharp clock profile one still has to control the actual deep unweighted determinant and more finely the individual weighted Schur steps, and the general marked block residuals involve the same common-origin relative phase. The Gaussian vector is unitarily invariant, so purely eigenvector-dependent delocalization at the physical position coordinates cannot by itself determine these random-weight CMV statistics of fixed spectral support. The exact native short-time trace envelope proves (15), but the support-preserving comparison in §4 rules out inferring a finite-depth sharp profile from that envelope and the other short data alone. No new native trace form-factor estimate, sharp \(J_2\) value, or BGS weak limit is asserted.
+
+\subsubsection{Part II. Adaptive block and backward current-state criterion}
+
+\paragraph{II.1. Integrated Gram curve supplies radial profile and the needed smallness}
+
+Keep the fixed simple \(N\)-point spectrum and any selected positive cyclic weights of the companion, and let \(D_j(w)>0\) be its monomial Gram determinants, \(D_0=D_1=1\). Put \(L_j=-\log D_j\), \(\ell_j=-\log(1-|\alpha_j|^2)\) for \(0\le j\le N-2\). The exact Szegő norm recurrence gives
+\GrothFixedEchoHeatDisplay{L_j=\sum_{l=0}^{j-2}(j-1-l)\ell_l,\qquad
+ L_{j+1}-L_j=\sum_{l=0}^{j-1}\ell_l.
+}{(A1)}
+ All \(\ell_j\ge0\), so the linear interpolation \(f_N\) of points \((j/N,L_j/N)\) is convex and nondecreasing. Suppose simply that at every fixed \(0\le u<1\),
+\GrothFixedEchoHeatDisplay{f_N(u)\longrightarrow F(u):=u+(1-u)\log(1-u).
+}{(A2)}
+ We show that this condition implies exactly the needed radial clock, without any individual \(N^{-1/2+o(1)}\) cap. For any fixed \(0<u<1\), by convexity the slopes of \(f_N\) at mesh points tending to \(u\) are bounded above and below by secants using fixed points \(u\pm\eta\) and \(u\pm2\eta\) for sufficiently small \(\eta>0\). Pointwise (A2), followed by \(\eta\downarrow0\), bounds both by \(F'(u)=-\log(1-u)\). The slopes are nonnegative and monotone, so their convergence to this continuous target is uniform on every fixed \([0,c]\), \(c<1\): a finite subdivision on an interior compact interval and monotonicity give uniform squeezing; near zero, bound between zero and the slope at a fixed small positive point and use \(F'(A0)=0\). To handle the last mesh point just beyond \(c\), run the same argument on a larger fixed \(c'<1\).
+
+By (A1), this gives uniform cumulative logarithmic reflection profile, and successive differences show \(\max_{j<cN}\ell_j\to0\). Since \(0\le \ell-(1-e^{-\ell})\le \ell^2/2\) for \(\ell\ge0\),
+\GrothFixedEchoHeatDisplay{\sup_{0\le u\le c}\left|Q_N(u)+\log(1-u)\right|\to0,\qquad
+ Q_N(u)=\sum_{0\le j<\lfloor uN\rfloor}|\alpha_j|^2,
+ \quad a_N(c):=\max_{j<cN}|\alpha_j|\to0.
+}{(A3)}
+ Indeed the cumulative difference between \(\ell_j\) and \(|\alpha_j|^2=1-e^{-\ell_j}\) is bounded by half the maximum \(\ell_j\) times the bounded cumulative logarithmic profile. Conversely if (A3) holds, the quadratic-to-log difference is \(o(1)\) on each fixed \(c<1\), and (A1) with a Riemann--Stieltjes sum yields (A2). Thus (A2) is equivalent to the uniform sharp radial clock on each fixed depth; importantly, it implies only \(a_N(c)\to0\), which will suffice below. It does not assert that the native mean profile equals \(F\).
+
+\subparagraph{Frozen Gaussian vectors: the actual integrated curve is asymptotically deterministic}
+
+Use the notation of the Part I above. Let the independent weight variables be \(E_i\) of rate-one exponential law, \(y_i=\log E_i\), \(S=\sum E_i\), \(w_i=E_i/S\). The exact weighted Vandermonde expansion gives, for fixed support and each \(j\),
+\GrothFixedEchoHeatDisplay{L_j=L_j^0-F_j(y)+j\log(S/N),\qquad
+ F_j(y)=\log\sum_{|I|=j}\pi_{j,I}\exp\Big(\sum_{i\in I}y_i\Big).
+}{(A4)}
+ Here the positive subset probabilities \(\pi_{j,I}\) depend only on the fixed spectrum, not on the vector. The derivative of \(F_j\) in any one coordinate is its tilted inclusion probability between zero and one (finite positive sum, differentiate directly). Thus it is coordinatewise 1-Lipschitz uniformly over supports and all \(j\).
+
+For completeness, expose \(y_1,\ldots,y_N\) in order. The Doob martingale increments of \(F_j\) are, conditional on the exposed past, centered functions of the next \(y_i\) that are 1-Lipschitz: conditional averages over independent future variables preserve the coordinate Lipschitz bound. If \(H\) is any 1-Lipschitz real function then \(|H(y)-H(0)|\le|y|\), so the centered \(H(y)-EH(y)\) has an absolute exponential moment uniformly over such \(H\) for some fixed positive exponent, since \(E e^{a|y_i|}<\infty\) for \(0<a<1\). Expanding the conditional log moment-generating function at zero gives a uniform bound \(C\lambda^2\) for \(|\lambda|\le a_0\) sufficiently small. Iterating conditional expectations and optimizing the exponential Markov bound yields
+\GrothFixedEchoHeatDisplay{\Pr\{|F_j-EF_j|>t\}\le2\exp[-c_1\min(t^2/N,t)].
+}{(A5)}
+ The constants do not depend on support or \(j\). Taking \(t=C\sqrt{N\log N}\) with sufficiently large \(C\) and a union bound over the \(N\) depths gives simultaneous concentration.
+
+The common normalization obeys \(\Pr(|\log(S/N)|>C\sqrt{\log N/N})=O(N^{-4})\) by the elementary exponential Chernoff estimate. Also \(E|\log(S/N)|=O(N^{-1/2})\): on \(S/N\ge1/2\), use \$ \textbar{}\ensuremath{\log} t\textbar{}\ensuremath{\le2}\textbar t-1\textbar\$ and variance \(1/N\). On \(S/N<1/2\), Chernoff gives \(\Pr(S/N< e^{-s})\le\exp[N(1-s-e^{-s})]\) for \(s\ge\log 2\). The exponent is negative at \(\log2\) and has derivative at most \(-N/2\) thereafter, so its integrated tail (and the threshold boundary term) is exponentially small. Consequently (A4)-(A5) prove on a simultaneous high-probability set
+\GrothFixedEchoHeatDisplay{\boxed{\max_{1\le j\le N}|L_j-E_w L_j|\le C\sqrt{N\log N}.}}{(A6)}
+ In particular the weighted free-energy curve divided by \(N\) is uniformly concentrated around its deterministic mean function of the actual support. If that mean curve converges pointwise to \(F\) of (A2), one frozen vector can be chosen from the simultaneous high-probability event to satisfy (A2). The further backward marked conditions below must also hold for those selected arrays; (A6) does not establish them or the deterministic mean curve.
+
+\paragraph{II.2. Adaptive blocks: no separate coefficient cap is required}
+
+Use the exact relative-phase recursion of the terminal-block companion, \(\psi_{j+1}=x/N+T_{A_j}(\psi_j)\), \(A_j=\alpha_j B_j(e^{i\theta})\), where the single uniform common origin is the only randomness after weights have been frozen. Write vector states \(v=(\psi(x_i))_{1\le i\le d}\), for fixed \(x_i>0\). Fix \(c<1\) and \(k_c=\lfloor cN\rfloor\). Partition indices \(0,\ldots,k_c-1\) into consecutive blocks of length at most \(L_N\to\infty\), chosen so
+\GrothFixedEchoHeatDisplay{L_N^2 a_N(c)\to0,\qquad L_N/\sqrt N\to0.
+}{(A7)}
+ Such a choice exists by (A3), e.g.~integer part of \(\min(a_N(c)^{-1/3},N^{1/4})\) with the first term omitted if \(a_N(c)=0\). Choosing a different mesh for each fixed depth is harmless, as no simultaneous shrinking terminal window is required.
+
+For a block \(b\le j<b+L_b\), put \(q_b=\sum_{j\in b}|\alpha_j|\), \(Q_b=\sum_{j\in b}|\alpha_j|^2\), \(\Delta u_b=L_b/N\). Let \(Z_b,W_b,I_b\) have exactly the definitions (8) of the terminal-block companion. Its second-order recursion is valid with the sharpened deterministic error
+\GrothFixedEchoHeatDisplay{v_{b+L_b}-v_b=\mathbf x\Delta u_b+F(v_b,Z_b)+H_b(v_b)+R_b,
+ \qquad |R_b|\le C_{\mathbf x}(q_b^3+q_b\Delta u_b),
+}{(A8)}
+ where coordinatewise \(F(v,Z)=2\operatorname{Im}[(e^{iv}-1)Z]\) and \(H_b\) is exactly the quadratic expression (9) of that source. To see the sharper remainder, repeat its deterministic Taylor audit with \(\sum |F|\le Cq_b\), \(\sum |G|\le C\sum |\alpha_j|^2\le Cq_b^2\), logarithm cubic remainder at most \(C\sum|\alpha_j|^3\le Cq_b^3\). The true within-block displacement is at most \(C_{\mathbf x}(q_b+\Delta u_b)\), and replacing the linear displacement by the frozen first-order sums costs at most \(C_{\mathbf x}(\Delta u_b+q_b^2)\) since \(q_b\le L_N a_N(c)=o(1)\). These estimates in the same Taylor expansion prove (A8) with an absolute uniform bound independent of pointwise block shape. By Cauchy--Schwarz,
+\GrothFixedEchoHeatDisplay{\sum_b q_b^3\le (L_N a_N(c))\,L_N\sum_{j<k_c}|\alpha_j|^2=o(1),\qquad
+ \sum_b q_b\Delta u_b\le \frac{L_N}{N}\sum_{j<k_c}|\alpha_j|=o(1).
+}{(A9)}
+ The last bound is at most \(L_N\sqrt{Q_N(c)/N}\). Thus the full deterministic endpoint error tends to zero with no rate for \(a_N(c)\) besides its vanishing.
+
+The unmarked and restricted Hardy current-state cancellations of the companion survive these adaptive blocks with summable \(O(q_b^3)\) errors. Indeed the exact first-order Möbius difference gives \(B_j(z)=z^{j-b}B_b(z)+O(q_b)\) on the circle, so \(Z_b=B_bP_b+O(q_b^2)\), \(W_b=B_b^2 P_b^{(A2)}+O(q_bQ_b)\), \(Z_b^2=B_b^2P_b^2+O(q_b^3)\). In the unmarked covariance/area calculation, \(|E B_j\bar B_h|\le C\sum_{r=h}^{j-1}|\alpha_r|\) for \(j>h\); multiplying by \(|\alpha_j\alpha_h|\) and summing gives \(O(q_b^3)\). The analytic current-state marks of total nonnegative degree at most two annihilate the leading \(B_b^2\) terms exactly as before. These partial cancellations do not establish the general tests below.
+
+\paragraph{II.3. Backward comparison: one current-state signed test per endpoint observable}
+
+The terminal floor transfer requires only weak convergence of the same-time vector of relative phases at each fixed \(c<1\); it does not require the relative-phase path law at preceding depths. A backward-generator comparison therefore removes native history-dependent marks and path tightness completely.
+
+For the fixed finite endpoint parameters \(x_i>0\), define smooth bounded vector fields \(V_1(v)_i=2\sin v_i\) and \(V_2(v)_i=2(\cos v_i-1)\). Write
+\GrothFixedEchoHeatDisplay{\mathcal A g=\tfrac14(V_1V_1^{\mathsf T}+V_2V_2^{\mathsf T}):D^2g.
+}{(A10)}
+ For every actual deterministic block, let \(P_b\) be the one-step transition operator of a \textbf{reference} diffusion of time one with generator \(\Delta u_b\,\mathbf x\cdot\nabla+Q_b\mathcal A\). Equivalently its Itô noise coefficients over this unit interval are \(\sqrt{Q_b/2}V_1,\sqrt{Q_b/2}V_2\). This diffusion is just a reference test-function construction; it does not randomize the original angle or the actual coefficients. For a terminal \(f\in C_c^\infty(\mathbb R^d)\), define deterministic smooth backward tests \(g_{b+L_b}=P_{b+L_b}\cdots P_{\text{last}} f\) (empty product \(f\) at \(k_c\)), and \(g_b=P_b g_{b+L_b}\). No unknown native joint law occurs in these tests beyond the positive scalar sequence \(Q_b\).
+
+All these \(g_b\) have uniformly bounded derivatives through order four on \(\mathbb R^d\), with constants depending on \(f,\mathbf x,c\) and a bound for \(Q_N(c)\), not on the mesh. Here is a justification of the uniformity: concatenate the reference intervals and rescale each by its positive total clock \(\Delta u_b+Q_b\), giving a diffusion on a time interval of length \(c_N+Q_N(c_N)=O(1)\), with drift coefficient at most \(|\mathbf x|\) and the two smooth noise vector fields multiplied by deterministic factors of absolute value at most one. All spatial derivatives of the noise vector fields are uniformly bounded. The stochastic variational equations for the first through fourth spatial derivatives of the flow have bounded linear coefficients and lower-order polynomial forcing; differentiating the Picard integral equations proves these variational equations, and Itô moment estimates/Gronwall inductively bound all their finite moments over this bounded time interval. The chain rule and the bounded smooth terminal \(f\) give the asserted derivative norms. This is the elementary smooth-coefficient diffusion semigroup derivative estimate; no spatial ellipticity is needed. It follows by two iterations of Itô's formula (or the generator integral formula) that
+\GrothFixedEchoHeatDisplay{P_b g_{b+L_b}(v)=g_{b+L_b}(v)+\Delta u_b\,\mathbf x\cdot\nabla g_{b+L_b}(v)
+ +Q_b\mathcal A g_{b+L_b}(v)+r^{\rm ref}_b(v),
+ \quad \sup_v |r^{\rm ref}_b(v)|\le C_f(\Delta u_b+Q_b)^2 .
+}{(A11)}
+ Indeed the generator on each unit interval is a fixed linear combination of a bounded first-order and a smooth bounded second-order differential operator. Its square acting on the uniformly \(C^4\)-bounded function is bounded by \(C_f(\Delta u_b+Q_b)^2\); the transition semigroup is a contraction in supremum norm. The sum of (A11) remainders tends to zero since \(\sum_b(\Delta u_b+Q_b)=O(1)\) and the largest of these clocks tends to zero by (A3),(A7).
+
+For the true deterministic update, Taylor (A8) with the same test and (A9) gives
+\GrothFixedEchoHeatDisplay{\begin{aligned}
+ g_{b+L_b}(v_{b+L_b})-g_{b+L_b}(v_b)
+ ={}&\Delta u_b\,\mathbf x\cdot\nabla g_{b+L_b}(v_b)+Q_b\mathcal A g_{b+L_b}(v_b)\\
+ &+\mathcal R_b(v_b,\theta)+r_b(\theta),\quad
+ \sum_b\sup_\theta|r_b(\theta)|=o(1),\\
+ \mathcal R_b(v,\theta)={}&\nabla g_{b+L_b}(v)\cdot[F(v,Z_b)+H_b(v)]\\
+ &+\tfrac12D^2g_{b+L_b}(v)[F(v,Z_b),F(v,Z_b)]-Q_b\mathcal A g_{b+L_b}(v).
+ \end{aligned}}{(A12)}
+ The Taylor remainder bound uses the uniform \(C^3\) norms, \(|F\!|\le C_d q_b\), \(|H_b|\le C_d q_b^2\), and (A9), plus \(\sum_b(\Delta u_b)^2=o(1)\). The displayed residual is a known bounded-smooth-coefficient linear combination of the same eight real drivers of the earlier block criterion: the two components of \(Z_b\), the real and imaginary parts of \(Z_b^2,W_b\), \(|Z_b|^2-Q_b\), and \(I_b\). The last subtraction exactly cancels the isotropic reference covariance, since \(F_i=V_{1,i}\operatorname{Re}Z_b+V_{2,i}\operatorname{Im}Z_b\). Every mark in (A12) involves the actual \textbf{current block state only} and the explicit deterministic backward functions constructed from the positive clocks \(Q_b\).
+
+Here is the sole remaining signed condition in this strengthened criterion, for every fixed \(c<1\), every finite positive list \(x_i\), and every terminal \(f\in C_c^\infty(\mathbb R^d)\):
+\GrothFixedEchoHeatDisplay{\boxed{\qquad \sum_{\text{blocks }b} E_\theta\,\mathcal R_b(v_b,\theta)\longrightarrow0.\qquad}}{(A13)}
+ One may prove it by vanishing of the separate eight driver sums with their respective explicit derivative marks; (A13) also permits cancellation across drivers. It requires no full path tightness, independent block refreshment, history conditioning, or generic classes of native random test functions. In particular it is strictly less demanding than proving a full functional martingale problem for the actual relative phases. The general current-state (A13) for the actual native map remains open, notwithstanding the restricted Hardy cancellation in §2.
+
+By (A11)-(A12) and the identity \(g_b=P_b g_{b+L_b}\), telescoping actual origin expectations gives
+\GrothFixedEchoHeatDisplay{E_\theta f(v_{k_c})-g_0(v_0)=\sum_b E_\theta\mathcal R_b(v_b,\theta)+o(1)\to0,
+}{(A14)}
+ where the actual initial state \(v_0=(x_i/N)_i\) tends to zero. The deterministic \(g_0(v_0)\) is exactly the expected reference diffusion endpoint test. This is a direct one-time marginal comparison; it asserts no native path-law convergence.
+
+\paragraph{II.4. Reference diffusion limit and true terminal count transfer}
+
+We verify that the deterministic reference chain used above converges to the desired finite-depth coupled sine equation under (A3). Regard its cumulative positive noise clock as continuous piecewise linear \(q_N(u)\) on \([0,c_N]\), \(c_N=k_c/N\), with increments \(Q_b\) on the true blocks. It converges uniformly to \(q(u)=-\log(1-u)\) on the fixed depth, by (A3), monotonicity and continuity. Stretch time by \(r_N(u)=u+q_N(u)\), let \(u_N(r)\) be its inverse and \(\widetilde q_N(r)=r-u_N(r)\). Both are nondecreasing 1-Lipschitz on the stretched interval. Extend both constantly past its endpoint to a common bounded stretched horizon \(R>c+q(c)+1\). They converge uniformly to the corresponding stretched clocks \(u(r),\widetilde q(r)\) with the same constant extensions (uniform convergence of \(r_N\), strict monotonicity of the limiting \(r\), and inverse continuity).
+
+The reference diffusion in stretched time has drift \(\mathbf x u_N'(r)\) and covariance \(\widetilde q_N'(r)(V_1V_1^{\mathsf T}+V_2V_2^{\mathsf T})/2\). These time-dependent scalar rates are defined almost everywhere, bounded by one; the extended process is constant after its endpoint. The bounded coefficients imply reference path tightness by fourth-moment increment bounds \(C|r-s|^2\) (Itô/BDG and bounded drift). Every reference subsequential limit satisfies the martingale problem with deterministic Stieltjes clocks \(du(r),d\widetilde q(r)\): in the martingale formula, bounded continuous spatial test functions and uniform clock convergence give convergence of the Stieltjes integrals on high-probability path-compact sets by fixed coarse Riemann sums. In the limit undo the stretched clock (or use its smooth inverse before stopping at \(c\)); in \(u\)-time the equation is
+\GrothFixedEchoHeatDisplay{dV_i=x_i\,du+\sqrt{2/(1-u)}[\sin(V_i)dB_1+(\cos(V_i)-1)dB_2],\quad V_i(0)=0.}{}
+ Its smooth globally Lipschitz coefficients on \(u\le c<1\) make the martingale problem unique by the standard Brownian representation and Lipschitz Itô well-posedness (an explicit argument appears in the original terminal-block companion). This proves convergence of the reference chain endpoint at \(c\), with no analogous tightness assumption for the true deterministic phase paths. Combining (A14) with this reference convergence identifies the true same-time phase vector; compact containment at this one endpoint follows already from its exact mean and nonnegativity in the original companion (or from convergence for all compact smooth terminal functions and probability-one reference law).
+
+The original deterministic terminal floor transfer now applies unchanged. At the full CMV depth, writing \(M_k(x)=\lfloor\psi_k(x)/(2\pi)\rfloor\) and \(C_N(x)\) for the actual count on the angular \(x/N\) interval, it gives for every \(0<\eta<1\)
+\GrothFixedEchoHeatDisplay{\Pr_\theta\{C_N(x)\ne M_{k_c}(x)\}\le \eta+\frac{x/(2\pi)-E M_{k_c}(x)}{\eta}.
+}{(A15)}
+ At beta two the coupled sine equation tends to its integer terminal count from above (Valkó--Virág, arXiv:0712.2000v4, Theorem 7; exact locators and count normalization in the original source). Letting fixed depth \(c\uparrow1\) through count-continuity times and finally \(\eta\downarrow0\) proves full joint common-origin Sine\textsubscript{2} counts and bounded local Laplace convergence under (A2),(A13). No last \(o(N)\) coefficient estimate, no actual history tests or actual path-tightness hypothesis, no separate individual Verblunsky cap, no nonnative eigenphase ensemble, and no count-square uniform integrability are used. The repeated-label density-one corollary of the original source applies with the reduced distinct degree as before.
+
+\paragraph{II.5. Exact native frontier}
+
+On the literal fixed BGS operator these reductions apply at simple dimensions (in particular the \(41^n\) tower). For a frozen Gaussian cyclic seed, it is enough to evaluate the deterministic mean Gram curve to (A2), by concentration (A6), and prove (A13) for the selected seed sequence and adaptive blocks. The actual two-sided Gram budget and logarithmic-prefix law of the companion give real linear-depth positivity and short-scale asymptotics, but not this sharp mean curve. The signed backward current-state tests are explicit finite sums of coefficients and Blaschke boundary values of the original weighted spectrum. They retain both ordered area and quadratic covariance deviations, and allow their signed compensation. The partial current-state Hardy cancellations are proved, not the general tests. This criterion is a constructive narrowing of the actual remaining task; it is not asserted that the literal coefficient or Gram data satisfy its hypotheses.
+
+
+% exact source c5f81772ce4fee74c66503092d1e540f9b055efd3ce10be1ae0bfcd5ddc1ad78
+\noindent\textbf{Exact audited companion proof.} \BgsSource{mathematics/fixed-map/cmv_adaptive_depth_gram_curve_backward_current_state_criterion.md}{Proof source.}\par
+\subsection{Deterministic adaptive-depth CMV: Gram free-energy curve and backward current-state tests}
+
+\textbf{Scope.} This is a strengthening of the deterministic signed-block-area and beta-two terminal floor mechanism. It replaces the separate pointwise small-Verblunsky bound and sharp radial profile by one integrated weighted Gram free-energy curve, using adaptive blocks. It also removes all actual path-tightness and past-history martingale conditions: only fixed-depth endpoint laws are needed, and they follow from a finite sum of explicit backward current-state signed quadrature/area tests. In the Gaussian-vector selection setting, the weighted integrated Gram curve is uniformly concentrated about its deterministic mean. The actual native mean integrated curve and the remaining backward marked tests are not known. No independent eigenphase or phase-increment ensemble is introduced. This is a sufficient deterministic mechanism, not a proof of BGS.
+
+\subsubsection{1. Integrated Gram curve supplies radial profile and the needed smallness}
+
+Keep the fixed simple \(N\)-point spectrum and any selected positive cyclic weights of the companion, and let \(D_j(w)>0\) be its monomial Gram determinants, \(D_0=D_1=1\). Put \(L_j=-\log D_j\), \(\ell_j=-\log(1-|\alpha_j|^2)\) for \(0\le j\le N-2\). The exact Szegő norm recurrence gives
+\GrothFixedEchoHeatDisplay{L_j=\sum_{l=0}^{j-2}(j-1-l)\ell_l,\qquad
+ L_{j+1}-L_j=\sum_{l=0}^{j-1}\ell_l.
+}{(1)}
+ All \(\ell_j\ge0\), so the linear interpolation \(f_N\) of points \((j/N,L_j/N)\) is convex and nondecreasing. Suppose simply that at every fixed \(0\le u<1\),
+\GrothFixedEchoHeatDisplay{f_N(u)\longrightarrow F(u):=u+(1-u)\log(1-u).
+}{(2)}
+ We show that this condition implies exactly the needed radial clock, without any individual \(N^{-1/2+o(1)}\) cap. For any fixed \(0<u<1\), by convexity the slopes of \(f_N\) at mesh points tending to \(u\) are bounded above and below by secants using fixed points \(u\pm\eta\) and \(u\pm2\eta\) for sufficiently small \(\eta>0\). Pointwise (2), followed by \(\eta\downarrow0\), bounds both by \(F'(u)=-\log(1-u)\). The slopes are nonnegative and monotone, so their convergence to this continuous target is uniform on every fixed ({[}0,c{]}), \(c<1\): a finite subdivision on an interior compact interval and monotonicity give uniform squeezing; near zero, bound between zero and the slope at a fixed small positive point and use \(F'(0)=0\). To handle the last mesh point just beyond \(c\), run the same argument on a larger fixed \(c'<1\).
+
+By (1), this gives uniform cumulative logarithmic reflection profile, and successive differences show \(\max_{j<cN}\ell_j\to0\). Since \(0\le \ell-(1-e^{-\ell})\le \ell^2/2\) for \(\ell\ge0\),
+\GrothFixedEchoHeatDisplay{\sup_{0\le u\le c}\left|Q_N(u)+\log(1-u)\right|\to0,\qquad
+ Q_N(u)=\sum_{0\le j<\lfloor uN\rfloor}|\alpha_j|^2,
+ \quad a_N(c):=\max_{j<cN}|\alpha_j|\to0.
+}{(3)}
+ Indeed the cumulative difference between \(\ell_j\) and \(|\alpha_j|^2=1-e^{-\ell_j}\) is bounded by half the maximum \(\ell_j\) times the bounded cumulative logarithmic profile. Conversely if (3) holds, the quadratic-to-log difference is \(o(1)\) on each fixed \(c<1\), and (1) with a Riemann--Stieltjes sum yields (2). Thus (2) is equivalent to the uniform sharp radial clock on each fixed depth; importantly, it implies only \(a_N(c)\to0\), which will suffice below. It does not assert that the native mean profile equals \(F\).
+
+\paragraph{Frozen Gaussian vectors: the actual integrated curve is asymptotically deterministic}
+
+Use the notation of the all-depth Gaussian-seed Gram budget companion. Let the independent weight variables be \(E_i\) of rate-one exponential law, \(y_i=\log E_i\), \(S=\sum E_i\), \(w_i=E_i/S\). The exact weighted Vandermonde expansion gives, for fixed support and each \(j\),
+\GrothFixedEchoHeatDisplay{L_j=L_j^0-F_j(y)+j\log(S/N),\qquad
+ F_j(y)=\log\sum_{|I|=j}\pi_{j,I}\exp\Big(\sum_{i\in I}y_i\Big).
+}{(4)}
+ Here the positive subset probabilities \(\pi_{j,I}\) depend only on the fixed spectrum, not on the vector. The derivative of \(F_j\) in any one coordinate is its tilted inclusion probability between zero and one (finite positive sum, differentiate directly). Thus it is coordinatewise 1-Lipschitz uniformly over supports and all \(j\).
+
+For completeness, expose \(y_1,\ldots,y_N\) in order. The Doob martingale increments of \(F_j\) are, conditional on the exposed past, centered functions of the next \(y_i\) that are 1-Lipschitz: conditional averages over independent future variables preserve the coordinate Lipschitz bound. If \(H\) is any 1-Lipschitz real function then \(|H(y)-H(0)|\le|y|\), so the centered \(H(y)-EH(y)\) has an absolute exponential moment uniformly over such \(H\) for some fixed positive exponent, since \(E e^{a|y_i|}<\infty\) for \(0<a<1\). Expanding the conditional log moment-generating function at zero gives a uniform bound \(C\lambda^2\) for \$ \textbar{}\ensuremath{\lambda}\textbar{}\ensuremath{\le} a\_0\$ sufficiently small. Iterating conditional expectations and optimizing the exponential Markov bound yields
+\GrothFixedEchoHeatDisplay{\Pr\{|F_j-EF_j|>t\}\le2\exp[-c_1\min(t^2/N,t)].
+}{(5)}
+ The constants do not depend on support or \(j\). Taking \(t=C\sqrt{N\log N}\) with sufficiently large \(C\) and a union bound over the \(N\) depths gives simultaneous concentration.
+
+The common normalization obeys \(\Pr(|\log(S/N)|>C\sqrt{\log N/N})=O(N^{-4})\) by the elementary exponential Chernoff estimate. Also \(E|\log(S/N)|=O(N^{-1/2})\): on \(S/N\ge1/2\), use \$ \textbar{}\ensuremath{\log} t\textbar{}\ensuremath{\le2}\textbar t-1\textbar\$ and variance \(1/N\). On \(S/N<1/2\), Chernoff gives \(\Pr(S/N< e^{-s})\le\exp[N(1-s-e^{-s})]\) for \(s\ge\log 2\). The exponent is negative at \(\log2\) and has derivative at most \(-N/2\) thereafter, so its integrated tail (and the threshold boundary term) is exponentially small. Consequently (4)-(5) prove on a simultaneous high-probability set
+\GrothFixedEchoHeatDisplay{\boxed{\max_{1\le j\le N}|L_j-E_w L_j|\le C\sqrt{N\log N}.}}{(6)}
+ In particular the weighted free-energy curve divided by \(N\) is uniformly concentrated around its deterministic mean function of the actual support. If that mean curve converges pointwise to \(F\) of (2), one frozen vector can be chosen from the simultaneous high-probability event to satisfy (2). The further backward marked conditions below must also hold for those selected arrays; (6) does not establish them or the deterministic mean curve.
+
+\subsubsection{2. Adaptive blocks: no separate coefficient cap is required}
+
+Use the exact relative-phase recursion of the terminal-block companion, \(\psi_{j+1}=x/N+T_{A_j}(\psi_j)\), \(A_j=\alpha_j B_j(e^{i\theta})\), where the single uniform common origin is the only randomness after weights have been frozen. Write vector states \(v=(\psi(x_i))_{1\le i\le d}\), for fixed \(x_i>0\). Fix \(c<1\) and \(k_c=\lfloor cN\rfloor\). Partition indices \(0,\ldots,k_c-1\) into consecutive blocks of length at most \(L_N\to\infty\), chosen so
+\GrothFixedEchoHeatDisplay{L_N^2 a_N(c)\to0,\qquad L_N/\sqrt N\to0.
+}{(7)}
+ Such a choice exists by (3), e.g.~integer part of \(\min(a_N(c)^{-1/3},N^{1/4})\) with the first term omitted if \(a_N(c)=0\). Choosing a different mesh for each fixed depth is harmless, as no simultaneous shrinking terminal window is required.
+
+For a block \(b\le j<b+L_b\), put \(q_b=\sum_{j\in b}|\alpha_j|\), \(Q_b=\sum_{j\in b}|\alpha_j|^2\), \(\Delta u_b=L_b/N\). Let \(Z_b,W_b,I_b\) have exactly the definitions (8) of the terminal-block companion. Its second-order recursion is valid with the sharpened deterministic error
+\GrothFixedEchoHeatDisplay{v_{b+L_b}-v_b=\mathbf x\Delta u_b+F(v_b,Z_b)+H_b(v_b)+R_b,
+ \qquad |R_b|\le C_{\mathbf x}(q_b^3+q_b\Delta u_b),
+}{(8)}
+ where coordinatewise \(F(v,Z)=2\operatorname{Im}[(e^{iv}-1)Z]\) and \(H_b\) is exactly the quadratic expression (9) of that source. To see the sharper remainder, repeat its deterministic Taylor audit with \(\sum |F|\le Cq_b\), \(\sum |G|\le C\sum |\alpha_j|^2\le Cq_b^2\), logarithm cubic remainder at most \(C\sum|\alpha_j|^3\le Cq_b^3\). The true within-block displacement is at most \(C_{\mathbf x}(q_b+\Delta u_b)\), and replacing the linear displacement by the frozen first-order sums costs at most \(C_{\mathbf x}(\Delta u_b+q_b^2)\) since \(q_b\le L_N a_N(c)=o(1)\). These estimates in the same Taylor expansion prove (8) with an absolute uniform bound independent of pointwise block shape. By Cauchy--Schwarz,
+\GrothFixedEchoHeatDisplay{\sum_b q_b^3\le (L_N a_N(c))\,L_N\sum_{j<k_c}|\alpha_j|^2=o(1),\qquad
+ \sum_b q_b\Delta u_b\le \frac{L_N}{N}\sum_{j<k_c}|\alpha_j|=o(1).
+}{(9)}
+ The last bound is at most \(L_N\sqrt{Q_N(c)/N}\). Thus the full deterministic endpoint error tends to zero with no rate for \(a_N(c)\) besides its vanishing.
+
+The unmarked and restricted Hardy current-state cancellations of the companion survive these adaptive blocks with summable \(O(q_b^3)\) errors. Indeed the exact first-order Möbius difference gives \(B_j(z)=z^{j-b}B_b(z)+O(q_b)\) on the circle, so \(Z_b=B_bP_b+O(q_b^2)\), \(W_b=B_b^2 P_b^{(2)}+O(q_bQ_b)\), \(Z_b^2=B_b^2P_b^2+O(q_b^3)\). In the unmarked covariance/area calculation, \(|E B_j\bar B_h|\le C\sum_{r=h}^{j-1}|\alpha_r|\) for \(j>h\); multiplying by \(|\alpha_j\alpha_h|\) and summing gives \(O(q_b^3)\). The analytic current-state marks of total nonnegative degree at most two annihilate the leading \(B_b^2\) terms exactly as before. These partial cancellations do not establish the general tests below.
+
+\subsubsection{3. Backward comparison: one current-state signed test per endpoint observable}
+
+The terminal floor transfer requires only weak convergence of the same-time vector of relative phases at each fixed \(c<1\); it does not require the relative-phase path law at preceding depths. A backward-generator comparison therefore removes native history-dependent marks and path tightness completely.
+
+For the fixed finite endpoint parameters \(x_i>0\), define smooth bounded vector fields \(V_1(v)_i=2\sin v_i\) and \(V_2(v)_i=2(\cos v_i-1)\). Write
+\GrothFixedEchoHeatDisplay{\mathcal A g=\tfrac14(V_1V_1^{\mathsf T}+V_2V_2^{\mathsf T}):D^2g.
+}{(10)}
+ For every actual deterministic block, let \(P_b\) be the one-step transition operator of a \textbf{reference} diffusion of time one with generator \(\Delta u_b\,\mathbf x\cdot\nabla+Q_b\mathcal A\). Equivalently its Itô noise coefficients over this unit interval are \(\sqrt{Q_b/2}V_1,\sqrt{Q_b/2}V_2\). This diffusion is just a reference test-function construction; it does not randomize the original angle or the actual coefficients. For a terminal \(f\in C_c^\infty(\mathbb R^d)\), define deterministic smooth backward tests \(g_{b+L_b}=P_{b+L_b}\cdots P_{\text{last}} f\) (empty product \(f\) at \(k_c\)), and \(g_b=P_b g_{b+L_b}\). No unknown native joint law occurs in these tests beyond the positive scalar sequence \(Q_b\).
+
+All these \(g_b\) have uniformly bounded derivatives through order four on \(\mathbb R^d\), with constants depending on \(f,\mathbf x,c\) and a bound for \(Q_N(c)\), not on the mesh. Here is a justification of the uniformity: concatenate the reference intervals and rescale each by its positive total clock \(\Delta u_b+Q_b\), giving a diffusion on a time interval of length \(c_N+Q_N(c_N)=O(1)\), with drift coefficient at most \(|\mathbf x|\) and the two smooth noise vector fields multiplied by deterministic factors of absolute value at most one. All spatial derivatives of the noise vector fields are uniformly bounded. The stochastic variational equations for the first through fourth spatial derivatives of the flow have bounded linear coefficients and lower-order polynomial forcing; differentiating the Picard integral equations proves these variational equations, and Itô moment estimates/Gronwall inductively bound all their finite moments over this bounded time interval. The chain rule and the bounded smooth terminal \(f\) give the asserted derivative norms. This is the elementary smooth-coefficient diffusion semigroup derivative estimate; no spatial ellipticity is needed. It follows by two iterations of Itô's formula (or the generator integral formula) that
+\GrothFixedEchoHeatDisplay{P_b g_{b+L_b}(v)=g_{b+L_b}(v)+\Delta u_b\,\mathbf x\cdot\nabla g_{b+L_b}(v)
+ +Q_b\mathcal A g_{b+L_b}(v)+r^{\rm ref}_b(v),
+ \quad \sup_v |r^{\rm ref}_b(v)|\le C_f(\Delta u_b+Q_b)^2 .
+}{(11)}
+ Indeed the generator on each unit interval is a fixed linear combination of a bounded first-order and a smooth bounded second-order differential operator. Its square acting on the uniformly \(C^4\)-bounded function is bounded by \(C_f(\Delta u_b+Q_b)^2\); the transition semigroup is a contraction in supremum norm. The sum of (11) remainders tends to zero since \(\sum_b(\Delta u_b+Q_b)=O(1)\) and the largest of these clocks tends to zero by (3),(7).
+
+For the true deterministic update, Taylor (8) with the same test and (9) gives
+\GrothFixedEchoHeatDisplay{\begin{aligned}
+ g_{b+L_b}(v_{b+L_b})-g_{b+L_b}(v_b)
+ ={}&\Delta u_b\,\mathbf x\cdot\nabla g_{b+L_b}(v_b)+Q_b\mathcal A g_{b+L_b}(v_b)\\
+ &+\mathcal R_b(v_b,\theta)+r_b(\theta),\quad
+ \sum_b\sup_\theta|r_b(\theta)|=o(1),\\
+ \mathcal R_b(v,\theta)={}&\nabla g_{b+L_b}(v)\cdot[F(v,Z_b)+H_b(v)]\\
+ &+\tfrac12D^2g_{b+L_b}(v)[F(v,Z_b),F(v,Z_b)]-Q_b\mathcal A g_{b+L_b}(v).
+ \end{aligned}}{(12)}
+ The Taylor remainder bound uses the uniform \(C^3\) norms, \$ \textbar F!\textbar{}\ensuremath{\le} C\_d q\_b\$, \$ \textbar H\_b\textbar{}\ensuremath{\le} C\_d q\_b\^{}2\$, and (9), plus \(\sum_b(\Delta u_b)^2=o(1)\). The displayed residual is a known bounded-smooth-coefficient linear combination of the same eight real drivers of the earlier block criterion: the two components of \(Z_b\), the real and imaginary parts of \(Z_b^2,W_b\), \$ \textbar Z\_b\textbar\^{}2-Q\_b\$, and \(I_b\). The last subtraction exactly cancels the isotropic reference covariance, since \(F_i=V_{1,i}\operatorname{Re}Z_b+V_{2,i}\operatorname{Im}Z_b\). Every mark in (12) involves the actual \textbf{current block state only} and the explicit deterministic backward functions constructed from the positive clocks \(Q_b\).
+
+Here is the sole remaining signed condition in this strengthened criterion, for every fixed \(c<1\), every finite positive list \(x_i\), and every terminal \(f\in C_c^\infty(\mathbb R^d)\):
+\GrothFixedEchoHeatDisplay{\boxed{\qquad \sum_{\text{blocks }b} E_\theta\,\mathcal R_b(v_b,\theta)\longrightarrow0.\qquad}}{(13)}
+ One may prove it by vanishing of the separate eight driver sums with their respective explicit derivative marks; (13) also permits cancellation across drivers. It requires no full path tightness, independent block refreshment, history conditioning, or generic classes of native random test functions. In particular it is strictly less demanding than proving a full functional martingale problem for the actual relative phases. The general current-state (13) for the actual native map remains open, notwithstanding the restricted Hardy cancellation in §2.
+
+By (11)-(12) and the identity \(g_b=P_b g_{b+L_b}\), telescoping actual origin expectations gives
+\GrothFixedEchoHeatDisplay{E_\theta f(v_{k_c})-g_0(v_0)=\sum_b E_\theta\mathcal R_b(v_b,\theta)+o(1)\to0,
+}{(14)}
+ where the actual initial state \(v_0=(x_i/N)_i\) tends to zero. The deterministic \(g_0(v_0)\) is exactly the expected reference diffusion endpoint test. This is a direct one-time marginal comparison; it asserts no native path-law convergence.
+
+\subsubsection{4. Reference diffusion limit and true terminal count transfer}
+
+We verify that the deterministic reference chain used above converges to the desired finite-depth coupled sine equation under (3). Regard its cumulative positive noise clock as continuous piecewise linear \(q_N(u)\) on \([0,c_N]\), \(c_N=k_c/N\), with increments \(Q_b\) on the true blocks. It converges uniformly to \(q(u)=-\log(1-u)\) on the fixed depth, by (3), monotonicity and continuity. Stretch time by \(r_N(u)=u+q_N(u)\), let \(u_N(r)\) be its inverse and \(\widetilde q_N(r)=r-u_N(r)\). Both are nondecreasing 1-Lipschitz on the stretched interval. Extend both constantly past its endpoint to a common bounded stretched horizon \(R>c+q(c)+1\). They converge uniformly to the corresponding stretched clocks \(u(r),\widetilde q(r)\) with the same constant extensions (uniform convergence of \(r_N\), strict monotonicity of the limiting \(r\), and inverse continuity).
+
+The reference diffusion in stretched time has drift \(\mathbf x u_N'(r)\) and covariance \(\widetilde q_N'(r)(V_1V_1^{\mathsf T}+V_2V_2^{\mathsf T})/2\). These time-dependent scalar rates are defined almost everywhere, bounded by one; the extended process is constant after its endpoint. The bounded coefficients imply reference path tightness by fourth-moment increment bounds \(C|r-s|^2\) (Itô/BDG and bounded drift). Every reference subsequential limit satisfies the martingale problem with deterministic Stieltjes clocks \(du(r),d\widetilde q(r)\): in the martingale formula, bounded continuous spatial test functions and uniform clock convergence give convergence of the Stieltjes integrals on high-probability path-compact sets by fixed coarse Riemann sums. In the limit undo the stretched clock (or use its smooth inverse before stopping at \(c\)); in \(u\)-time the equation is
+\GrothFixedEchoHeatDisplay{dV_i=x_i\,du+\sqrt{2/(1-u)}[\sin(V_i)dB_1+(\cos(V_i)-1)dB_2],\quad V_i(0)=0.}{}
+ Its smooth globally Lipschitz coefficients on \(u\le c<1\) make the martingale problem unique by the standard Brownian representation and Lipschitz Itô well-posedness (an explicit argument appears in the original terminal-block companion). This proves convergence of the reference chain endpoint at \(c\), with no analogous tightness assumption for the true deterministic phase paths. Combining (14) with this reference convergence identifies the true same-time phase vector; compact containment at this one endpoint follows already from its exact mean and nonnegativity in the original companion (or from convergence for all compact smooth terminal functions and probability-one reference law).
+
+The original deterministic terminal floor transfer now applies unchanged. At the full CMV depth, writing \(M_k(x)=\lfloor\psi_k(x)/(2\pi)\rfloor\) and \(C_N(x)\) for the actual count on the angular \(x/N\) interval, it gives for every \(0<\eta<1\)
+\GrothFixedEchoHeatDisplay{\Pr_\theta\{C_N(x)\ne M_{k_c}(x)\}\le \eta+\frac{x/(2\pi)-E M_{k_c}(x)}{\eta}.
+}{(15)}
+ At beta two the coupled sine equation tends to its integer terminal count from above (Valkó--Virág, arXiv:0712.2000v4, Theorem 7; exact locators and count normalization in the original source). Letting fixed depth \(c\uparrow1\) through count-continuity times and finally \(\eta\downarrow0\) proves full joint common-origin Sine\textsubscript{2} counts and bounded local Laplace convergence under (2),(13). No last \(o(N)\) coefficient estimate, no actual history tests or actual path-tightness hypothesis, no separate individual Verblunsky cap, no nonnative eigenphase ensemble, and no count-square uniform integrability are used. The repeated-label density-one corollary of the original source applies with the reduced distinct degree as before.
+
+\subsubsection{5. Exact native frontier}
+
+On the literal fixed BGS operator these reductions apply at simple dimensions (in particular the \(41^n\) tower). For a frozen Gaussian cyclic seed, it is enough to evaluate the deterministic mean Gram curve to (2), by concentration (6), and prove (13) for the selected seed sequence and adaptive blocks. The actual two-sided Gram budget and logarithmic-prefix law of the companion give real linear-depth positivity and short-scale asymptotics, but not this sharp mean curve. The signed backward current-state tests are explicit finite sums of coefficients and Blaschke boundary values of the original weighted spectrum. They retain both ordered area and quadratic covariance deviations, and allow their signed compensation. The partial current-state Hardy cancellations are proved, not the general tests. This criterion is a constructive narrowing of the actual remaining task; it is not asserted that the literal coefficient or Gram data satisfy its hypotheses.
+
+
+% exact source f1cff891090c7c940b6b898d8784211a9755c5afaf48642e29647883a2c07667
+\noindent\textbf{BGS-TRACE-2484.} \BgsSource{mathematics/fixed-map/native_physical_coherent_planck_mask_signed_primitive_complement_deletion.md}{Proof source.}\par
+\subsection{Actual coherent phase-space masks in the signed distinct-primitive complement: Planck-neighbor degree deletion}
+
+\textbf{Result and scope.} Use the literal fixed map at every odd N, zero characteristic, and the original traced Weyl-insertion amplitudes and exact once-counted distinct-primitive complement of TRACE696 (G1), on the canonical adjacent clock k=m+1, 5N/4\ensuremath{\le}m\ensuremath{\le}7N/4, with fixed allowed cutoff H\_k\ensuremath{\sim}k. Replace the former arithmetic basis masks (such as TRACE748) by the true positive periodized-Gaussian coherent frame on the physical position/momentum torus. All inserted operators still act on the original U\_N; none is a changed map, random phase, or extra measured trajectory. Allow an arbitrary complex signed mask in the two coherent-frame label sets, with absolute entries \ensuremath{\le}1, both row and column degree at most D\_N, independently selected for each outer m. If
+
+D\_N=o(N log N),
+
+the total normalized signed contraction of the actual distinct-primitive complement with these masks is o(1). In particular all masks supported on physical phase-space pairs of radius o(sqrt(log N/N)) are eliminated, including any fixed multiple of the Planck radius N\^{}\ensuremath{\mathord{-}}1/2. Masks may have degree growing almost N log N (there are N\textsuperscript{2} coherent frame labels). This is a true selected native signed deletion, not a geometric assertion about the unmarked pairs' roots, not a statement with a different mask at each inner lag, and not an evaluation of the dense complement or J\textsubscript{2}.
+
+\subsubsection{1. Critical same-level Gaussian state and actual short-time estimate}
+
+On normalized Hilbert--Schmidt space H\_N of matrices, with scalar product tr\_N(A*B), let Q=Ad(U\_N). The ordinary W\_v for centered v\ensuremath{\in}(Z/N)\textsuperscript{2} are an orthonormal basis, with the usual signed aliases. Define diagonal F\_N in this basis by the exact positive weights
+
+w(v)=sum\_(a\ensuremath{\in}Z\textsuperscript{2}) exp(\ensuremath{\mathord{-}}\ensuremath{\pi} \textbar v+Na\textbar\textsuperscript{2}/N).
+
+The unnormalized discrete symplectic Fourier transform is exactly self-dual: sum\_(v mod N) w(v) e(omega(v,d)/N)=N w(d), by Gaussian Poisson summation in two dimensions and the integral orthogonal symplectic coordinate relabeling. Thus Tr F\_N=N w(0)\textasciitilde N. F\_N is the equal-level Gaussian relative mark from the prior exact positive Gaussian source at gamma=\ensuremath{\pi}/N, up to its scalar normalization; it is positive as an operator on H\_N. We will use the actual probability spectral measure mu\_F of Q weighted by F\_N/Tr F\_N.
+
+We record the short-clock estimate with precise norm rather than infer a linear-time norm approximation. Let h be the appropriate actual Egorov orientation of the fixed Anosov map. For a smooth classical symbol a on the torus, ordinary Weyl quantization satisfies \textbar\textbar Op\_N(a)\textbar\textbar\_(2,N) \ensuremath{\le} \textbar\textbar a\textbar\textbar\_(L\textsuperscript{2}) + C\_r N\^{}\ensuremath{\mathord{-}}r \textbar\textbar a\textbar\textbar\_(H\^{}r), r\textgreater1. Indeed centered residue coefficients form an isometric Fourier vector; the other coefficients in each residue are signed aliases. Their absolute sum squared is bounded by the product of sum\_(ell\ensuremath{\ne}0)\textbar v+N ell\textbar\^{}\ensuremath{\mathord{-}}2r\ensuremath{\le}C\_r N\^{}\ensuremath{\mathord{-}}2r and sum\_(ell\ensuremath{\ne}0)\textbar v+N ell\textbar\^{}(2r)\textbar a\_hat(v+N ell)\textbar\textsuperscript{2}. Sum over the disjoint residue classes. The identical argument bounds the error of one centered Weyl scalar product by the second term.
+
+For the literal finite Fourier Hamiltonian g, the exact generator of Weyl conjugation has coefficients 2N sin(\ensuremath{\pi} omega/N), up to the fixed orientation sign. The scalar difference from its classical term 2\ensuremath{\pi} omega is O(\textbar omega\textbar\textsuperscript{3}/N\textsuperscript{2}). Keeping the finitely many g shifts, the H\^{}r norm of the resulting residual symbol is at most C N\^{}\ensuremath{\mathord{-}}2 \textbar\textbar a\textbar\textbar\_(H\^{}(r+3)), for every fixed r\ensuremath{\ge}0. Duhamel during the exact fixed kick, exact bare cat Egorov and unitary telescoping give, for a single mode e\_v of \textbar v\textbar\ensuremath{\le}J, J\ensuremath{\ge}1, \textbar\textbar Q\^{}j W\_v\ensuremath{\mathord{-}}Op\_N(e\_v\ensuremath{\circ}h\^{}j)\textbar\textbar\_(2,N) \ensuremath{\le} C\_r exp(C\_r \textbar j\textbar) N\^{}\ensuremath{\mathord{-}}2 J\textsuperscript{3}(1+(J/N)\^{}r). This is the usual smooth classical flow chain rule, since \textbar\textbar e\_v\ensuremath{\circ}h\^{}t\textbar\textbar\_(H\^{}s)\ensuremath{\le}C\_s exp(C\_s\textbar t\textbar) J\^{}s for fixed s (including the fixed-time kick interpolations). It only uses the inequality on sine residual and finite ordinary aliases; no approximation at linear clocks will be made.
+
+For every j\ensuremath{\ne}0, Dh\^{}j\ensuremath{\mathord{-}}I is invertible \emph{at every point}. Indeed the actual near-linear map, in its fixed adapted eigenbasis, has the strict constant unstable cone, positive dominant component expansion \textgreater2, and determinant one; use the corresponding stable cone for the inverse map. Each linear product Dh\^{}j(x) sends the compact interval of cone slopes into itself and expands the dominant component on it; a fixed projective slope gives a positive eigenvalue \ensuremath{\ge}2\^{}\textbar j\textbar, and the other is its reciprocal. In particular det(Dh\^{}j\ensuremath{\mathord{-}}I) has magnitude \ensuremath{\lambda}\_j+\ensuremath{\lambda}\_j\^{}-1\ensuremath{\mathord{-}}2 bounded below by a positive constant. The derivative norms of h\^{}j and the inverse of Dh\^{}j\ensuremath{\mathord{-}}I, including every fixed number of derivatives, are at most exp(C\_r \textbar j\textbar) by chain rule and the explicit two-dimensional adjugate formula. The literal fixed perturbation satisfies these cone estimates by the maintained actual hyperbolicity bounds. Therefore for v\ensuremath{\ne}0 integration by parts on the torus with the normalized phase-gradient vector field of v\ensuremath{\cdot}(h\^{}j(x)\ensuremath{\mathord{-}}x) gives \textbar\ensuremath{\int} e(v\ensuremath{\cdot}(h\^{}j(x)\ensuremath{\mathord{-}}x)) dx\textbar{} \ensuremath{\le} C\_r exp(C\_r \textbar j\textbar) \textbar v\textbar\^{}\ensuremath{\mathord{-}}r. The exponential itself is periodic and its differential global, so the integration by parts has no seam boundary. The inverse derivative lower gradient bound and fixed derivative estimates give the stated repeated integration bounds.
+
+Choose fixed 0\textless \ensuremath{\beta}\textless1/2 and 0\textless \ensuremath{\delta}\textless1/6, J=N\^{}(1/2+\ensuremath{\delta}). Under the normalized weights w(v), the mass \textbar v\textbar\ensuremath{\le}N\^{}\ensuremath{\beta} is O(N\^{}(2\ensuremath{\beta}\ensuremath{\mathord{-}}1)), and the mass \textbar v\textbar\textgreater J is superpolynomially small: use the centered lattice Gaussian and its exponentially small distant aliases. On the intermediate labels, the two displayed estimates plus the normalized HS alias scalar-product bound imply \textbar\textless W\_v,Q\^{}j W\_v\textgreater\textbar{} \ensuremath{\le} C N\^{}\ensuremath{\mathord{-}}eta for 1\ensuremath{\le}\textbar j\textbar\ensuremath{\le}h\_N=floor(c log N), with a fixed sufficiently small c\textgreater0 and eta\textgreater0. In fact N\^{}\ensuremath{\mathord{-}}2 J\textsuperscript{3}=N\^{}(\ensuremath{\mathord{-}}1/2+3\ensuremath{\delta}), and the oscillatory phase bound pays a fixed power of N\^{}\ensuremath{\beta}; take c small in all fixed exponent constants. By the trivial unitary bound 1 on all other labels, (Tr F\_N)\^{}\ensuremath{\mathord{-}}1 sum\_v w(v) \textbar\textless W\_v,Q\^{}j W\_v\textgreater\textbar{} \ensuremath{\le} C N\^{}\ensuremath{\mathord{-}}eta' (1) on those nonzero short clocks, for some eta'\textgreater0. In particular sum\_(\textbar j\textbar\ensuremath{\le}h\_N)\textbar mu\_F\_hat(j)\textbar\ensuremath{\le}C. The positive Fejer kernel F\_h(theta)=h\^{}\ensuremath{\mathord{-}}1\textbar sum\_(a=0)\^{}(h\ensuremath{\mathord{-}}1) exp(i a theta)\textbar\textsuperscript{2} is \ensuremath{\ge}c h on the arc of radius 1/h and has Fourier weights in {[}0,1{]} supported \textbar j\textbar\textless h. Thus for h\ensuremath{\le}h\_N every such arc has mu\_F mass \ensuremath{\le}C/h. Equivalently sup\_theta mu\_F(arc radius 1/T centered theta)\ensuremath{\le}C/min(T,log N) (2) for any positive integer T and N sufficiently large. No full linear-time trace is estimated by Egorov; only the positive spectral transfer is used.
+
+\subsubsection{2. Exact original coherent frame, its Gaussian domination and long positive first moment}
+
+Let \ensuremath{\chi}\ensuremath{\in}C\^{}N be the normalized periodized real Gaussian \ensuremath{\chi}(j)=Z\_N\^{}\ensuremath{\mathord{-}}1/2 sum\_(a\ensuremath{\in}Z) exp(\ensuremath{\mathord{-}}\ensuremath{\pi}(j+Na)\^{}2/N), with Z\_N the squared norm of the numerator, Z\_N comparable to sqrt(N) by elementary Gaussian sum bounds. For each physical phase-space label x\ensuremath{\in}(Z/N)\textsuperscript{2} put \ensuremath{\chi}\_x=W\_x \ensuremath{\chi} and P\_x=\textbar \ensuremath{\chi}\_x\textgreater\textless \ensuremath{\chi}\_x\textbar. Their exact resolution sum\_x P\_x=N I follows from finite Weyl character orthogonality. Each physical coordinate of their center is x/N after the fixed Weyl convention relabeling. The Gaussian is a deterministic seed and not a perturbation or ensemble of maps.
+
+In H\_N define E\_coh=sum\_x \textbar P\_x\textgreater\textless P\_x\textbar{} (using normalized HS vector notation), so Tr E\_coh=N. It is diagonal in the W\_v basis with eigenvalue \textbar c\_v\textbar\textsuperscript{2}, c\_v=\textless \ensuremath{\chi},W\_v \ensuremath{\chi}\textgreater: conjugating P\_x by Weyl translations gives the Fourier characters and the two character sums cancel distinct residues; the coefficient tr\_N(W\_v*P\_x) is 1/N times the seed Weyl expectation. The N\textsuperscript{2} labels supply the exact eigenvalue with no factor N left.
+
+Here \textbar c\_v\textbar\textsuperscript{2}\ensuremath{\le}C w(v) uniformly. To see the ordinary half-phase explicitly, for v=(u,l) expand the two periodized Gaussian factors in the overlap c\_v over integer lifts x and x+l+N b. Put r=l+N b. The modulation phase e(u(x+l/2)/N) differs from e(u(x+r/2)/N) by the unit sign e(\ensuremath{\mathord{-}}ub/2). The Gaussian product equals exp(\ensuremath{\mathord{-}}\ensuremath{\pi} r\textsuperscript{2}/(2N)) exp(\ensuremath{\mathord{-}}2\ensuremath{\pi}(x+r/2)\textsuperscript{2}/N). Poisson summation in x then bounds the sum with its modulation by sqrt(N/2) sum\_(a\ensuremath{\in}Z) exp(\ensuremath{\mathord{-}}\ensuremath{\pi}(u+Na)\textsuperscript{2}/(2N)), ignoring the remaining unit phases. Summing b and dividing by Z\_N gives \textbar c\_v\textbar\ensuremath{\le}C sum\_(a\ensuremath{\in}Z\textsuperscript{2}) exp(\ensuremath{\mathord{-}}\ensuremath{\pi}\textbar v+Na\textbar\textsuperscript{2}/(2N)). For centered residues the last Gaussian sum is bounded by a fixed constant times its centered term (even at seams); squaring gives \ensuremath{\le}C sum\_(a\ensuremath{\in}Z\textsuperscript{2}) exp(\ensuremath{\mathord{-}}\ensuremath{\pi}\textbar v+Na\textbar\textsuperscript{2}/N). This proves the claimed diagonal operator domination E\_coh\ensuremath{\le}C F\_N, including the ordinary signs.
+
+Let mu\_coh be the positive probability spectral measure of Q weighted by E\_coh/N. Positive trace comparison on spectral projections and (2) give the same arc bound for mu\_coh. Crucially its Fourier coefficients are nonnegative for EVERY integer j: c\_j=mu\_coh\_hat(j)=N\^{}\ensuremath{\mathord{-}}2 sum\_x \textbar q\_x(j)\textbar\textsuperscript{2}, q\_x(j)=\textless \ensuremath{\chi}\_x,U\_N\^{}j \ensuremath{\chi}\_x\textgreater. This follows directly from Tr(E\_coh Q\^{}j)=sum\_x tr\_N(P\_x U\^{}j P\_x U\^{}\ensuremath{\mathord{-}}j)=N\^{}\ensuremath{\mathord{-}}1 sum\_x \textbar q\_x(j)\textbar\textsuperscript{2}. The same computation for one short clock, actually using diagonal domination and the sum of absolute mode matrix elements in (1), gives c\_(\ensuremath{\mathord{-}}1)=O(N\^{}\ensuremath{\mathord{-}}eta'), not an unjustified Fourier comparison of two dominated measures.
+
+For arbitrary integer A and T\ensuremath{\ge}1, by positivity of all c\_j, sum\_(j=1)\^{}T c\_(A+j) \ensuremath{\le}2\ensuremath{\int} exp(iA theta) F\_(2T)(theta) dmu\_coh(theta) \ensuremath{\le}2\ensuremath{\int} F\_(2T) dmu\_coh. The first integral is real nonnegative by the exact coefficient sum. Partitioning into arcs of width 1/T around zero and using the Fejer envelope min(2T,C/(T theta\textsuperscript{2})) with the arc bound proves sup\_A (1/T) sum\_(j=A+1)\^{}(A+T) N\^{}\ensuremath{\mathord{-}}2 sum\_x \textbar q\_x(j)\textbar\textsuperscript{2} \ensuremath{\le} C/min(T,log N). (3) This is a true positive \emph{first}-moment statement for the physical coherent return intensities, not a pointwise long-time estimate. For linear bands it gives O(1/log N), as required below to pay the growing mask degree.
+
+\subsubsection{3. Exact G1 marked signed complement, including normalization and scalar terms}
+
+For each outer m, k=m+1, let the original full G1 traceless insertion space carry its actual signed distinct-primitive complementary pair operator M(C\_k). No new trajectory pairs are being defined: C\_k is exactly TRACE696's complement of same-orbit pairs and once-counted translated strips. Use the actual traceless insertion operators a\_x=tr\_N(P\_x U*), A\_x=N\^{}\ensuremath{\mathord{-}}1(P\_x U*\ensuremath{\mathord{-}}a\_x I). They satisfy sum\_x A\_x=U*\ensuremath{\mathord{-}}tr\_N(U*) I, and sum\_x \textbar\textbar A\_x\textbar\textbar\_(2,N)\^{}2 \ensuremath{\le}1/N. In particular they give an exact linear decomposition of the same original adjacent amplitude in TRACE695, using its same spectral readout. The test vectors A\_x need not commute with U.
+
+Let K\_m(x,y) be any complex signed mask with entries bounded in modulus by 1, degree in each row and column \ensuremath{\le}D\_N. For each m define its actual normalized signed complementary contraction R\_m= N\^{}\ensuremath{\mathord{-}}2 sum\_(x,y) K\_m(x,y) \textless A\_x, M(C\_k) A\_y\textgreater. Recall from exact G1: M(C\_k)=N\textsuperscript{2}\textbar Y\_k\textgreater\textless Y\_k\textbar\ensuremath{\mathord{-}}sum\_(\textbar j\textbar\ensuremath{\le}H\_k) Q\^{}j + O\_op(exp(\ensuremath{\mathord{-}}c k)) on traceless space, where Y\_k=U\^{}\ensuremath{\mathord{-}}k\ensuremath{\mathord{-}}conjugate(z\_k)I and z\_k=tr\_N U\^{}k. This is the original actual finite-map pair operator, not an operator norm estimate of the full residual. We now bound separately its contribution for these sparse masks; the resulting bound is o(1) even with arbitrary complex signs.
+
+\textbf{Rank-one term.} Precisely z\_x(m)=\textless Y\_k,A\_x\textgreater=tr\_N(U\^{}k A\_x) =N\^{}\ensuremath{\mathord{-}}2(q\_x(m)\ensuremath{\mathord{-}}q\_x(\ensuremath{\mathord{-}}1)z\_k). Using (3) on the outer linear band, the one-clock bound c\_(\ensuremath{\mathord{-}}1)=O(N\^{}\ensuremath{\mathord{-}}eta'), and \textbar z\_k\textbar\ensuremath{\le}1 gives sum\_(outer m) sum\_x \textbar z\_x(m)\textbar\textsuperscript{2} \ensuremath{\le}C N\^{}\ensuremath{\mathord{-}}4{[}sum\_(m,x)\textbar q\_x(m)\textbar\textsuperscript{2}+sum\_x\textbar q\_x(\ensuremath{\mathord{-}}1)\textbar\textsuperscript{2} sum\_m\textbar z\_k\textbar\textsuperscript{2}{]} \ensuremath{\le}C/(N log N). The mask Schur bound sum\_support \textbar z\_x\textbar\textbar z\_y\textbar\ensuremath{\le}D\_N sum\_x\textbar z\_x\textbar\textsuperscript{2} follows by 2ab\ensuremath{\le}a\textsuperscript{2}+b\textsuperscript{2} and both degree bounds. Since the N\textsuperscript{2} in the rank-one term exactly cancels the outside N\^{}\ensuremath{\mathord{-}}2 in R\_m, its complete absolute band sum is at most C D\_N/(N log N).
+
+\textbf{Dirichlet term.} Direct cyclic trace with U* gives \textless A\_x,Q\^{}j A\_y\textgreater=N\^{}\ensuremath{\mathord{-}}2{[}tr\_N(P\_x U\^{}j P\_y U\^{}\ensuremath{\mathord{-}}j)\ensuremath{\mathord{-}}conjugate(a\_x)a\_y{]} =N\^{}\ensuremath{\mathord{-}}3 \textbar\textless \ensuremath{\chi}\_x,U\^{}j \ensuremath{\chi}\_y\textgreater\textbar\textsuperscript{2}\ensuremath{\mathord{-}}N\^{}\ensuremath{\mathord{-}}2 conjugate(a\_x)a\_y. We require the unnormalized transition-intensity sum on a fixed support mask for every j in the inner lag window, not a pointwise off-diagonal estimate. Let Q\_b\^{}spec be the distinct actual spectral projections of U at angles theta\_b. Define the complex measure mu\_xy=sum\_(a,b) Tr(P\_x Q\_a\^{}spec P\_y Q\_b\^{}spec) delta\_(theta\_a\ensuremath{\mathord{-}}theta\_b). Its jth Fourier coefficient is exactly \textbar\textless \ensuremath{\chi}\_x,U\^{}j\ensuremath{\chi}\_y\textgreater\textbar\textsuperscript{2}\ensuremath{\ge}0. By HS Cauchy--Schwarz, \textbar Tr(P\_x Q\_a\^{}spec P\_y Q\_b\^{}spec)\textbar{} \ensuremath{\le} sqrt(c\_x(a,b)c\_y(a,b)) \ensuremath{\le}{[}c\_x(a,b)+c\_y(a,b){]}/2, where c\_x(a,b)=\textbar\textbar Q\_a\^{}spec P\_x Q\_b\^{}spec\textbar\textbar\_HS\textsuperscript{2}\ensuremath{\ge}0. Therefore \textbar mu\_xy\textbar{} as a measure is dominated by (mu\_xx+mu\_yy)/2. For each FIXED outer support graph its sum of transition measures is dominated in variation by D\_N sum\_x mu\_xx. Notice that (1/N\textsuperscript{2}) sum\_x mu\_xx=mu\_coh exactly, including degenerate eigenspaces.
+
+For H=H\_k\ensuremath{\sim}N, positive Fejer coefficients at width 2H+2 are at least 1/2 for \textbar j\textbar\ensuremath{\le}H, and its quadratic envelope with (2) for mu\_coh gives sum\_(\textbar j\textbar\ensuremath{\le}H) sum\_support \textbar\textless \ensuremath{\chi}\_x,U\^{}j\ensuremath{\chi}\_y\textgreater\textbar\textsuperscript{2} \ensuremath{\le}2D\_N \ensuremath{\int} F\_(2H+2) d(sum\_x mu\_xx) \ensuremath{\le} C D\_N N\textsuperscript{3}/log N. This uses a mask fixed for that outer m, but is entirely uniform over all such supports; the complex mask weights only decrease the absolute triangle upper bound from the support. Multiplying by N\^{}\ensuremath{\mathord{-}}3 in the inner normalized trace, then the outside N\^{}\ensuremath{\mathord{-}}2 in R\_m and summing O(N) outer clocks, again gives C D\_N/(N log N). There is no assumption that each individual transition or its one-lag masked sum is small.
+
+For the subtracted scalar term, sum\_x \textbar a\_x\textbar\textsuperscript{2}=N\^{}\ensuremath{\mathord{-}}2 sum\_x\textbar q\_x(\ensuremath{\mathord{-}}1)\textbar\textsuperscript{2}=O(N\^{}\ensuremath{\mathord{-}}eta'). Its whole inner j sum absolute is O(N\^{}\ensuremath{\mathord{-}}2\ensuremath{\cdot}N\ensuremath{\cdot}D\_N\ensuremath{\cdot}N\^{}\ensuremath{\mathord{-}}eta'), and after the outside N\^{}\ensuremath{\mathord{-}}2 and O(N) clocks it is O(D\_N N\^{}\ensuremath{\mathord{-}}2\ensuremath{\mathord{-}}eta'), smaller than needed. Finally the G1 uniform norm error costs C exp(\ensuremath{\mathord{-}}c k) sum\_support \textbar\textbar A\_x\textbar\textbar\textbar\textbar A\_y\textbar\textbar{} \ensuremath{\le} C exp(\ensuremath{\mathord{-}}c k) D\_N/N; with the same outside normalization and all outer clocks this is exponentially negligible.
+
+Thus for any bounded fixed canonical weight w\_*(m/N) (in particular the original squared tent), \textbar sum\_m w\_*(m/N) R\_m\textbar{} \ensuremath{\le} C D\_N/(N log N)+o(1)=o(1). The more precise bound is valid for D\_N up to N\textsuperscript{2} as well, but does not imply a small result for dense masks. This proof retains all W6 corrected trajectory amplitudes through exact G1 and finite physical insertions. It is a selected signed sector in a coherent-frame decomposition, NOT a direct classical-root phase-space partition. In particular if one could take the full complete mask (all N\textsuperscript{2} neighbors for each x), the contraction would be the original signed residual, but the stated bound would then cost N/log N and cannot settle J\textsubscript{2}. No summation across a dense matching decomposition or transfer of a center-gauge scalar to the unmarked band is asserted.
+
+\textbf{Dependencies and boundaries.} TRACE696 exact G1 with original adjacent amplitudes, TRACE695 original adjacent readout, actual fixed-map hyperbolic/Egorov orientation and ordinary Weyl signs. Prior exact positive Gaussian relative source SHA751d94876f99a5f2d421701659cd1f9fad9c39b139d8d371370693b869764274, and same-level unnumbered short-clock note SHA4f47355478011e5c323c7eb8cb1bcc1b03ae3033437d12ae76f334052c4ded62 (the needed argument is repeated above). The positive measure domination is the same general finite Cauchy/Fejer principle as TRACE748, now for an overcomplete N\textsuperscript{2} physical coherent frame, all odd N, with growing degree approaching N log N. No novelty claim for Gaussian Poisson sums, Weyl frames, Fejer measure inequalities or matrix trace Cauchy--Schwarz individually.
+
+
+% exact source fd5ce81ea138458821fc8705462c77fc0bc507822ea5c83a01db31067ed27e80
+\noindent\textbf{BGS-TRACE-2485.} \BgsSource{mathematics/fixed-map/native_fixed_micro_heat_lower_calendar_signed_reversal.md}{Proof source.}\par
+\subsection{Fixed-microscopic heat preserves macroscopic unmatched compensation: exact native lower-channel two-single feedback and sign reversal}
+
+\textbf{Native scope.} Literal U\_N=e\^{}\{iN10\^{}\{-80\}A\_N\}M\_N, zero characteristic, tower N=41\^{}n, actual W6 primitive Fredholm germ, no independent orbit phase averaging. Use auxiliary full circular unitary heat P\_t in normalized time E B\_t=e\^{}\{-t/2\}I, at t\_N=4\ensuremath{\pi}\textsuperscript{2}s/N with ONE fixed s\ensuremath{\ge}0. The conclusions below are exact matched-background deletion and an unconditional formula for the actual macroscopic two-single imbalance cells; signed limits and sign reversal are conditional on the original weighted trace ramp/plateau law. That premise follows, in particular, from the hypothetical heated weak Sine\textsubscript{2} and fourth-unit-count uniform integrability at this fixed s\textgreater0 by the separate retrospective theorem and backward count-moment transfer. Neither premise is proved here. No all-odd scope is promoted; only the maintained literal tower W6 inputs are used. No assertion of BGS, unheated or heated pair law, or J\textsubscript{2} is made without the printed hypotheses.
+
+\subsubsection{1. Complete exact heated lower channel and negligible matched background}
+
+Use the native physical ratio germ Z(x,T,T') with R=(1\ensuremath{\mathord{-}}xT)(1\ensuremath{\mathord{-}}xT')/{[}(1\ensuremath{\mathord{-}}x)(1\ensuremath{\mathord{-}}xTT'){]}, A=(1\ensuremath{\mathord{-}}T)(1\ensuremath{\mathord{-}}T'). The exact lower character channel of \nolinkurl{native_global_secular_gram_anti_reflection_deficit.md} and \nolinkurl{native_lower_secular_channel_exact_rational_characters_and_cue_hs_scale.md} states that for p\ensuremath{\ge}1, 0\ensuremath{\le}L\ensuremath{\le}N\ensuremath{\mathord{-}}2,
+
+c\_\{p,L\}={[}x\^{}p t\^{}L{]}((Z/R\ensuremath{\mathord{-}}1)(x,t,t)/(1\ensuremath{\mathord{-}}t)\textsuperscript{2}) =(\ensuremath{\mathord{-}}1)\^{}L \ensuremath{\sum}\_\{r+r'=L,0\ensuremath{\le}r,r'\textless p\} \ensuremath{\chi}\_{[}H(p,r),H(p,r'){]}(U\_N).
+
+The universal angular-pole tail in the former source starts at both angular exponents \ensuremath{\ge}N and is invisible to these lower coefficients. H(p,r)=(p\ensuremath{\mathord{-}}r,1\^{}r). The corresponding mixed-hook Casimir is exactly 2p q, q=p+N\ensuremath{\mathord{-}}1\ensuremath{\mathord{-}}L, as proved in \nolinkurl{native_rational_character_casimir_shell_microscopic_heat_scale.md}. Thus normalized heat time 4\ensuremath{\pi}\textsuperscript{2}s/N multiplies the actual lower character by e\^{}\{-4\ensuremath{\pi}\textsuperscript{2}s p q/N\textsuperscript{2}\}. For the maintained canonical w (squared tent on {[}5/4,7/4{]}, integral 8/3), define
+
+h\_s(u,v)={[}w(u)\ensuremath{\mathord{-}}w(v){]}e\^{}\{-4\ensuremath{\pi}\textsuperscript{2}s u v\}.
+
+Then for arbitrary finite dimension the exact heated canonical discrepancy is
+
+D\_N\^{}\{heat\}(s):= N\^{}-2 \ensuremath{\sum}\_m w(m/N) E\_B\textbar Tr(B\_\{4\ensuremath{\pi}\textsuperscript{2}s/N\}U\_N)\^{}m\textbar\textsuperscript{2} \ensuremath{\mathord{-}} N\^{}-1 \ensuremath{\sum}\_m w(m/N) = N\^{}-2 \ensuremath{\sum}\_\{p\ensuremath{\ge}1,0\ensuremath{\le}L\ensuremath{\le}N\ensuremath{\mathord{-}}2\} h\_s(p/N,(p+N\ensuremath{\mathord{-}}1\ensuremath{\mathord{-}}L)/N)c\_\{p,L\}. (1)
+
+There is no seam and no projection of a noisy orbit model. This follows by applying heat to the exact finite lower-channel equality (every active term is a true irreducible character), using its Casimir. For each fixed N only N/4\textless p\textless7N/4 can contribute since q\ensuremath{\mathord{-}}p\ensuremath{\in}{[}1,N\ensuremath{\mathord{-}}1{]}. Thus all coefficient operations below may be truncated at x-degree BN with B=2; all p and angular exponents in use are finite, so formal division by R and A is legitimate even if no near-boundary analytic convergence were known. The weight h\_s is bounded Lipschitz for u\ensuremath{\ge}a\textgreater0, v\ensuremath{\in}{[}u,u+1{]}, uniformly through the fixed active band and zero past the support (constants depend on s,w,a).
+
+Split the original W6 marker composition Z=Z\_match+\ensuremath{\sum}\_\{calendar\ensuremath{\ne}0\} Z\_calendar (physical marker evaluated at 1). Here Z\_match is the exact original primitive matched germ of TRACE1210, not a surrogate averaged eigenvalue ensemble and not the newer finite Schur-projected ratio. Each signed primitive multiplicity-difference calendar is retained with all common repetitions. At every fixed x-degree finitely many primitive configurations occur. Pair conjugate shore-exchanged calendars to obtain real projected scores. Define
+
+C\_match=(Z\_match/R\ensuremath{\mathord{-}}1)/A, C\_cal=Z\_cal/(R A), A\_\{cal,N\}(s)=N\^{}-2 \ensuremath{\sum}\_\{p\ensuremath{\ge}1,L\ensuremath{\le}N\ensuremath{\mathord{-}}2\} h\_s(p/N,(p+N\ensuremath{\mathord{-}}1\ensuremath{\mathord{-}}L)/N){[}x\^{}p t\^{}L{]}C\_cal(x,t,t).
+
+Linearity of the genuine finite-channel coefficients gives c\_\{p,L\} as the sum of corresponding matched and calendar pieces. This decomposition is defined by original ratio germs and exact heat-character weights, not by inserting heat into any fake marked spectrum.
+
+The native matched factorization (C) of TRACE1210 in \nolinkurl{native_w6_projected_matched_full_canonical_plateau.md} is Z\_match/R=L\_light exp E\_heavy, with L\_light uniformly analytic on a fixed tridisk radius\textgreater1, exact margins L\_light(x,1,T')=L\_light(x,T,1)=1, and
+
+E\_heavy=\ensuremath{\sum}\_\{d\ensuremath{\ge}d0\} \ensuremath{\eta}\_\{d,N\} x\^{}d(1\ensuremath{\mathord{-}}T\^{}d)(1\ensuremath{\mathord{-}}T'\^{}d), \textbar \ensuremath{\eta}\_\{d,N\}\textbar\ensuremath{\le}C N\^{}-2 exp(Cd/N\textsuperscript{2}).
+
+Write absolute coefficient norm through p\ensuremath{\le}BN as \ensuremath{\Vert}\ensuremath{\cdot}\ensuremath{\Vert}\textsubscript{1}. Then \ensuremath{\Vert}L\_light\ensuremath{\Vert}\textsubscript{1}=O(1), \ensuremath{\Vert}E\_heavy\ensuremath{\Vert}\textsubscript{1}=O\_B(N\^{}-1). The divided light factor (L\_light\ensuremath{\mathord{-}}1)/A is uniformly analytic on a slightly smaller fixed tridisk (the exact two margins allow both divisions; one may bound derivatives by Cauchy and integrate along the two coordinates). Hence its coefficient norm is O(1). The divided heavy factor is
+
+E\_heavy/A=\ensuremath{\sum}\_d \ensuremath{\eta}\_\{d,N\} x\^{}d G\_d(T)G\_d(T'), G\_d(T)=\ensuremath{\sum}\_\{r=0\}\^{}\{d\ensuremath{\mathord{-}}1\} T\^{}r.
+
+Its coefficient norm is \ensuremath{\le}\ensuremath{\sum}\_\{d\ensuremath{\le}BN\}\textbar \ensuremath{\eta}\_d\textbar d\textsuperscript{2}=O\_B(N). Also
+
+(exp E\_heavy\ensuremath{\mathord{-}}1)/A=(E\_heavy/A) \ensuremath{\sum}\_\{k\ensuremath{\ge}0\} E\_heavy\^{}k/(k+1)!,
+
+so this norm is O\_B(N)e\^{}\{O\_B(1/N)\}. Multiplying by L\_light and adding the divided light factor gives \ensuremath{\Vert}C\_match\ensuremath{\Vert}\textsubscript{1}=O\_B(N). The scalar matched part of (1) is therefore O\_\{B,s,w\}(N\^{}-1), from bounded h\_s and N\^{}-2 normalization. We obtain the exact finite-origin lower-channel decomposition
+
+D\_N\^{}\{heat\}(s)=\ensuremath{\sum}\_\{calendar\ensuremath{\ne}0\} A\_\{cal,N\}(s)+O\_\{s,w\}(N\^{}-1). (2)
+
+This evaluates the ENTIRE matched heat-weighted contribution, without applying a group heat to the marked product or an unsupported seam cancellation. The signed unmatched calendars in (2) are a different lower-channel grouping from the older triangular source derivative; no equality of each cell in those two groupings is asserted.
+
+\subsubsection{2. Unconditional actual macroscopic two-single feedback}
+
+For d with aN\ensuremath{\le}d\ensuremath{\le}7N/4, a\textgreater0 fixed, select exactly two distinct primitives of period d with multiplicity differences +1,\ensuremath{\mathord{-}}1, no other unequal multiplicities, retaining ALL common repetitions. Denote by Z\_d their full original germ and by A\_\{N,d\}\^{}\{heat\}(s) their actual lower-channel score summed as above. Different d cells are disjoint. The exact local aggregation (3) and long-period estimates of TRACE1218 (\nolinkurl{native_triangular_two_primitive_early_clock_feedback.md} §1 and complete macroscopic §5) hold uniformly on this compact macroscopic period range. Briefly Z\_d=x\^{}d Z\_match{[}(\ensuremath{\sum} J\_+/G)(\ensuremath{\sum} J\_\ensuremath{\mathord{-}}/G)\ensuremath{\mathord{-}}\ensuremath{\sum} J\_+J\_\ensuremath{\mathord{-}}/G\textsuperscript{2}{]}, including all common multiplicities. Singleton signed sum S\_d=p\_d/d+O\_a(e\^{}\{-cN\}) by genuine imprimitive subtraction, diagonal W\_d=1/d+O\_a(N\^{}-2), summed cubic/higher local W6 errors exponentially small on a fixed enlarged tridisk. Consequently, with \ensuremath{\beta}\_d=\textbar p\_d\textbar\textsuperscript{2}/d\textsuperscript{2}\ensuremath{\mathord{-}}1/d and \textbar \ensuremath{\varepsilon}\_\{d,N\}\textbar\ensuremath{\le}C\_a N\^{}-2,
+
+Z\_d/(R A) = (\ensuremath{\beta}\_d+\ensuremath{\varepsilon}\_\{d,N\}) x\^{}d G\_d(T)G\_d(T') L\_light exp E\_heavy + Err\_\{d,N\}, \ensuremath{\Vert}Err\_\{d,N\}\ensuremath{\Vert}\_\{p\ensuremath{\le}BN\}\ensuremath{\le}e\^{}\{-c'\_a N\}. (3)
+
+For clarity the previous exponentially small local error remains exponential here: multiplication by Z\_match through p\ensuremath{\le}BN costs O\_B(N\textsuperscript{2}) in coefficient norm (native reference R and light/heavy estimate); R\^{}-1 costs at most O\_B(N\textsuperscript{2}) by its two geometric denominator factors, and formal A\^{}-1 costs at most O\_B(N\textsuperscript{2}) on retained nonnegative angular exponents. Equivalently first divide by R, then A. No assumption on coefficientwise phase cancellation of common multiplicities is used. The existing TRACE1218 long-period estimate applies to every d\ensuremath{\ge}aN through 7N/4, not merely its original early projected range; no artificial seam restriction. In particular it covers d immediately above N.
+
+Define for t\textgreater0
+
+B(t,l)=max(0,min(l,2t\ensuremath{\mathord{-}}l)), 0\ensuremath{\le}l\ensuremath{\le}1, K\_s(t)=\ensuremath{\int}\textsubscript{0}\textsuperscript{1} B(t,l) {[}w(t)\ensuremath{\mathord{-}}w(t+1\ensuremath{\mathord{-}}l){]}e\^{}\{-4\ensuremath{\pi}\textsuperscript{2}s t(t+1\ensuremath{\mathord{-}}l)\} dl. (4)
+
+For t\ensuremath{\ge}1, B(t,l)=l. For t\ensuremath{\le}1/4, K\_s(t)=0 by canonical support. This kernel is continuous (indeed Lipschitz on fixed t-compacts), with the exact geometric hinge at l=t.
+
+The unshifted score of x\^{}d G\_d(T)G\_d(T') is exactly
+
+N\^{}-2 \ensuremath{\sum}\_\{L=0\}\^{}\{N\ensuremath{\mathord{-}}2\} B\_\{d,L\} h\_s(d/N,(d+N\ensuremath{\mathord{-}}1\ensuremath{\mathord{-}}L)/N), B\_\{d,L\}=max(0,min(L+1,2d\ensuremath{\mathord{-}}1\ensuremath{\mathord{-}}L)).
+
+Here B\_\{d,L\} counts r+r'=L with 0\ensuremath{\le}r,r'\ensuremath{\le}d\ensuremath{\mathord{-}}1, no boundary replacement. Uniform Riemann comparison gives K\_s(d/N)+O\_\{a,s\}(1/N), since \textbar B\_\{d,L\}/N\ensuremath{\mathord{-}}B(d/N,L/N)\textbar\ensuremath{\le}1/N and the q rounding is exactly \ensuremath{\mathord{-}}1/N. A light monomial additional shift x\^{}j T\^{}r T'\^{}r' changes total angular L by k=r+r'. Its multiplicity is B\_\{d,L\ensuremath{\mathord{-}}k\}, zero for negative index. The B sequence is globally 1-Lipschitz after extending by zero outside {[}0,2d\ensuremath{\mathord{-}}2{]}. The normalized response difference is O((j+k)/N): angular shift costs at most k per L over O(N) positions, p and q shift together by j/N costing Lipschitz weight \ensuremath{\times} O(N\textsuperscript{2}) total multiplicity, then N\^{}-2. If j+k\ensuremath{\ge}N the trivial bounded-score estimate gives the same inequality. The coefficient sum of L\_light is exactly one, by analytic margins at x=T=T'=1, and its coefficient first moment bounded. Therefore multiplying by L\_light changes the score by O(1/N). The heavy correction exp E\_heavy\ensuremath{\mathord{-}}1 has norm O(1/N), and \ensuremath{\Vert}G\_d G\_d\ensuremath{\Vert}\textsubscript{1}=d\textsuperscript{2}=O(N\textsuperscript{2}), so after N\^{}-2 normalization it also costs O(1/N). These are direct lower-channel estimates, with no numerator seams or clock-delta amplification.
+
+Together (3)--(4) give
+
+A\_\{N,d\}\^{}\{heat\}(s) = \ensuremath{\beta}\_d K\_s(d/N) + O\_\{a,s\}(\textbar \ensuremath{\beta}\_d\textbar/N+N\^{}-2+e\^{}\{-c\_a N\}).
+
+The existing native short-trace Fejér coarse cap gives \ensuremath{\sum}\_\{d\ensuremath{\le}BN\}\textbar p\_d\textbar\textsuperscript{2}\ensuremath{\le}C\_B N\textsuperscript{3}/log N (e.g.~TRACE1218 §3, arbitrary plateau variation theorem §1). Hence \ensuremath{\sum}\_\{aN\ensuremath{\le}d\ensuremath{\le}7N/4\}\textbar \ensuremath{\beta}\_d\textbar=O\_a(N/log N). Summing absolute errors proves the uniform discrete total comparison
+
+\ensuremath{\sum}\_\{aN\ensuremath{\le}d\ensuremath{\le}7N/4\}\textbar A\_\{N,d\}\^{}\{heat\}(s)\ensuremath{\mathord{-}}K\_s(d/N)(\textbar p\_d\textbar\textsuperscript{2}/d\textsuperscript{2}\ensuremath{\mathord{-}}1/d)\textbar{} =O\_\{a,s\}(1/log N). (5)
+
+This is the actual full signed feedback for these unequal primitive cells at fixed microscopic heat. It holds for arbitrary subset/ bounded period multiplier, unlike uncontrolled heat mixing of raw individual orbit terms. It is not a bound for the rest of (2), and does not infer a plateau value.
+
+\subsubsection{3. Conditional limiting period measure, persistent BOTH signs and global compensation}
+
+Suppose the original trace measure \ensuremath{\mu}\_N=N\^{}-2 \ensuremath{\sum}\_\{m\ensuremath{\ge}1\}\textbar p\_m\textbar\textsuperscript{2}\ensuremath{\delta}\_\{m/N\} converges vaguely on (0,\ensuremath{\infty}) to min(t,1) dt. This is the printed hypothesis in this section. It follows under the hypothetical heated weak Sine\textsubscript{2} plus heated fourth-unit-count UI at this one fixed s\textgreater0: the retrospective theorem gives original weak Sine\textsubscript{2} and the backward 2p\ensuremath{\to}p moment transfer gives original second-unit-count UI. To see the required trace measure implication explicitly, for smooth \ensuremath{\psi} with compact support in positive frequencies, let \ensuremath{\varphi} be its inverse Fourier transform; periodized pulse Parseval is E\textbar \ensuremath{\sum}\ensuremath{\varphi}\textbar\textsuperscript{2}=N\^{}-2 \ensuremath{\sum}\textbar \ensuremath{\psi}(m/N)\textbar\textsuperscript{2}\textbar p\_m\textbar\textsuperscript{2}. Unit-count second UI gives squared-pulse UI by summable inverse-square bin weights and Minkowski tail, and sine covariance gives the limit \ensuremath{\int}\textbar \ensuremath{\psi}(t)\textbar\textsuperscript{2} min(t,1)dt. Approximating nonnegative compact tests by such smooth squares, using local uniform mass bound from \ensuremath{\psi}\ensuremath{\ge}1 on each compact interval, gives the stated vague measure. The same argument applies to the actual heated canonical pair under heated fourth UI; weak Sine alone would not give these unbounded moment claims.
+
+For every fixed a\textgreater0, (5) now yields the signed limiting period measure
+
+\ensuremath{\sum}\_\{aN\ensuremath{\le}d\ensuremath{\le}7N/4\} A\_\{N,d\}\^{}\{heat\}(s) \ensuremath{\delta}\_\{d/N\} \ensuremath{\Rightarrow} K\_s(t){[}min(t,1)/t\textsuperscript{2}\ensuremath{\mathord{-}}1/t{]}dt on {[}a,7/4{]}. (6)
+
+Endpoints have zero limiting mass; signed weak convergence against continuous tests follows from total-error bound, positive trace measure convergence, and the explicit Riemann \ensuremath{\mathord{-}}1/d term. This density is zero below 1 and equals \ensuremath{\mathord{-}}K\_s(t)(t\ensuremath{\mathord{-}}1)/t\textsuperscript{2} above 1. In particular for any fixed a\textless1 the complete macroscopic two-single aggregate over {[}a,7/4{]} tends to the same
+
+\begin{verbatim}
+   A\_s=\ensuremath{\mathord{-}}\ensuremath{\int}\_1^{7/4} K\_s(t)(t\ensuremath{\mathord{-}}1)/t\textsuperscript{2} dt.                        (7)
+\end{verbatim}
+
+No uniform estimate for periods d=o(N) is assumed: those cells remain in the complement. This avoids an illicit tiny-period expansion.
+
+There are strictly positive lower bounds on BOTH complete signed calendar masses from disjoint actual period sets already in (6). Let M\_+(s),M\_\ensuremath{\mathord{-}}(s) be sums of positive and negative parts of the real paired lower-channel calendar scores A\_cal,N(s). On descending canonical half choose I\_\ensuremath{\mathord{-}}={[}13/8,27/16{]}. For t there, w(t)\ensuremath{\ge}1 and w(t)\ensuremath{\mathord{-}}w(t+1\ensuremath{\mathord{-}}l)\ensuremath{\ge}0 for every l, strictly positive for l\ensuremath{\le}1/2 (q beyond support). Thus K\_s(t)\ensuremath{\ge}(1/8)e\^{}\{-4\ensuremath{\pi}\textsuperscript{2}s\ensuremath{\cdot}1161/256\}, (t\ensuremath{\mathord{-}}1)/t\textsuperscript{2}\ensuremath{\ge}40/169, \textbar I\_-\textbar=1/16. The sum of all two-single cells on I\_- tends to a negative number with magnitude at least
+
+C\_\ensuremath{\mathord{-}}(s)=(5/2704)e\^{}\{-4\ensuremath{\pi}\textsuperscript{2}s\ensuremath{\cdot}1161/256\}\textgreater0.
+
+On I\_+={[}9/8,19/16{]}, w(t)=0 and K\_s(t)\ensuremath{\le}0. For l\ensuremath{\in}{[}11/16,3/4{]}, q=t+1\ensuremath{\mathord{-}}l\ensuremath{\in}{[}11/8,3/2{]}, w(q)\ensuremath{\ge}4, l\ensuremath{\ge}11/16 and t q\ensuremath{\le}57/32. This gives \ensuremath{\mathord{-}}K\_s(t)\ensuremath{\ge}(11/64)e\^{}\{-4\ensuremath{\pi}\textsuperscript{2}s\ensuremath{\cdot}57/32\}; also (t\ensuremath{\mathord{-}}1)/t\textsuperscript{2}\ensuremath{\ge}8/81 and \textbar I\_+\textbar=1/16. The sum on this disjoint set tends to a positive number at least
+
+C\_+(s)=(11/10368)e\^{}\{-4\ensuremath{\pi}\textsuperscript{2}s\ensuremath{\cdot}57/32\}\textgreater0.
+
+Grouping each period over all unequal primitive pairs does not diminish these lower bounds for the original complete real sign-partition (triangle inequality for positive/negative parts). Thus under the same original full ramp/plateau hypothesis both liminf M\_\ensuremath{\mathord{-}}\ensuremath{\ge}C\_\ensuremath{\mathord{-}}(s), liminf M\_+\ensuremath{\ge}C\_+(s) for EVERY fixed finite s, even without separately assuming heated pair equality. Fixed microscopic heat cannot make this selected actual unmatched lower-channel variation disappear by absolute suppression.
+
+If additionally the heated canonical equality holds (as under hypothetical heated Sine\textsubscript{2} + fourth UI), then D\_N\^{}\{heat\}(s)\ensuremath{\to}0. By (2),(7), all other actual unmatched calendar cells together have the exact limiting signed compensation
+
+\begin{verbatim}
+   \ensuremath{\sum}\_{cal outside selected d\ensuremath{\in}[aN,7N/4] two-single family} A\_{cal,N}(s) \ensuremath{\to} \ensuremath{\mathord{-}}A\_s,
+\end{verbatim}
+
+for every fixed 0\textless a\textless1. This is a genuine scalar identity for the required global compensation by the remaining calendars, not an assertion that any individual remaining cell is negligible.
+
+\subsubsection{4. Heat-induced sign reversal of the complete macroscopic two-single aggregate}
+
+The function A\_s is continuous in s\ensuremath{\ge}0. It is strictly negative at s=0 and strictly positive for all s\ensuremath{\ge}1/2 (our microscopic normalization includes 4\ensuremath{\pi}\textsuperscript{2}). To prove this, set g(t)=(t\ensuremath{\mathord{-}}1)/t\textsuperscript{2}, v=1\ensuremath{\mathord{-}}l, q=t+v. For t\ensuremath{\ge}1, B(t,l)=l, so (7) separates as A\_s=P\_s\ensuremath{\mathord{-}}Q\_s with
+
+P\_s=\ensuremath{\int}\_\{q=5/4\}\^{}\{7/4\} w(q) \ensuremath{\int}\_\{v=0\}\^{}\{q\ensuremath{\mathord{-}}1\}(1\ensuremath{\mathord{-}}v)g(q\ensuremath{\mathord{-}}v)e\^{}\{-4\ensuremath{\pi}\textsuperscript{2}s(q\ensuremath{\mathord{-}}v)q\} dv dq, Q\_s=\ensuremath{\int}\_\{q=5/4\}\^{}\{7/4\} w(q)g(q) \ensuremath{\int}\_\{v=0\}\^{}1(1\ensuremath{\mathord{-}}v)e\^{}\{-4\ensuremath{\pi}\textsuperscript{2}s q(q+v)\} dv dq.
+
+At s=0, g is strictly increasing on {[}1,7/4{]}, and q\ensuremath{\mathord{-}}1\textless1 throughout the positive w range. Thus the inner integral in P\_0 is strictly less than g(q)/2; A\_0\textless0. At large s, P has access to a slower exponential decay because t=q\ensuremath{\mathord{-}}v may be near 1. Restrict its (t,q) integral to t\ensuremath{\in}{[}33/32,17/16{]}, q\ensuremath{\in}{[}21/16,11/8{]}, all admissible. There 1\ensuremath{\mathord{-}}v\ensuremath{\ge}21/32, g(t)\ensuremath{\ge}32/1089, w(q)\ensuremath{\ge}1, tq\ensuremath{\le}187/128. Area is 1/512. Therefore
+
+P\_s\ensuremath{\ge}(7/185856)e\^{}\{-4\ensuremath{\pi}\textsuperscript{2}s\ensuremath{\cdot}187/128\}.
+
+Meanwhile q(q+v)\ensuremath{\ge}25/16, g(q)\ensuremath{\le}12/49, \ensuremath{\int}w=8/3, and \ensuremath{\int}\_0\^{}1(1\ensuremath{\mathord{-}}v)dv=1/2, so
+
+Q\_s\ensuremath{\le}(16/49)e\^{}\{-4\ensuremath{\pi}\textsuperscript{2}s\ensuremath{\cdot}25/16\}.
+
+The exponent gap is 13/128. For s\ensuremath{\ge}3, exp(4\ensuremath{\pi}\textsuperscript{2}s\ensuremath{\cdot}13/128)\textgreater exp(10)\textgreater(5/2)\^{}10\textgreater{} (16/49)/(7/185856), hence P\_s\textgreater Q\_s. An even stronger pointwise estimate gives positivity for all s\ensuremath{\ge}1/2. Set c=4\ensuremath{\pi}\textsuperscript{2}s\ensuremath{\ge}18; cancel the common e\^{}\{-c q\textsuperscript{2}\} in the two inner integrals, and put u=q\ensuremath{\mathord{-}}1. For the positive integral restrict v\ensuremath{\in}{[}u/2,3u/4{]}: length\ensuremath{\ge}1/16, 1\ensuremath{\mathord{-}}v\ensuremath{\ge}7/16, g(q\ensuremath{\mathord{-}}v)\ensuremath{\ge}g(17/16)=16/289, and qv\ensuremath{\ge}5/32. The positive inner integral is at least (7/4624)e\^{}\{5c/32\}. The negative inner integral is at most g(q)/(c q)\ensuremath{\le}48/(245c). For c\ensuremath{\ge}18, c e\^{}\{5c/32\}\ensuremath{\ge}18e\^{}\{90/32\}\textgreater18\ensuremath{\cdot}(25/4)\ensuremath{\cdot}(3/2)\textgreater48\ensuremath{\cdot}4624/(245\ensuremath{\cdot}7), proving strict pointwise positivity. Continuity gives at least one sign crossover for 0\textless s\textless1/2; no uniqueness of crossing claimed. Thus even when hypothetical heated local Sine\textsubscript{2} + fourth UI holds, fixed microscopic heat changes the SIGN of the complete macroscopic two-single aggregate, from negative at s=0 to positive at s\ensuremath{\ge}1/2. At each time where heated canonical equality holds, the remaining-cell compensation is the opposite of this aggregate; in particular it must reverse sign if canonical equality holds at both times being compared. The single hypothesized heated weak+fourth UI at one s supplies original plateau and equality at that particular s (and the original s=0), but no forward fixed-time universality at other s is inferred here. This identifies an actual native mechanism that any successful fixed-s proof must handle; simple absolute deletion, unchanged sign extrapolation or mere suppression of the microscopic Heisenberg sector is incompatible with the required signed cancellation.
+
+\textbf{Verification boundary.} Exact rational heat mode, W6 local signed aggregation and matched light/heavy factorization are inherited native audited results at their precise scope. The new lower-channel matched truncation, finite diagonal multiplicity, shifted response, discrete total error, period limit, sign certificates and compensation identity are supplied explicitly. Finite checks/Lean kernels certify algebraic/rational constituents only, not the actual still-open trace measure convergence. None of the sign statements assumes heated weak Sine\textsubscript{2} alone yields unbounded pair statistics; fourth-count UI (or a separately justified full original pair/trace measure premise) is required for the conditional plateau conclusions.
+
+\subsubsection{5. Whole variable-contrast heat grouping: universal uncompensated ramp excess survives exactly}
+
+The complete global upper/lower anti-reciprocal polynomial identity of \nolinkurl{native_global_secular_gram_anti_reflection_deficit.md} also yields a distinct useful heat grouping. This observation was supplied by the coordinator; its compatibility with the native matched light/heavy estimate is verified here. Put h=N\ensuremath{\mathord{-}}1, \ensuremath{\kappa}=4\ensuremath{\pi}\textsuperscript{2}s, t\_p=e\^{}\{\ensuremath{\kappa} p/N\textsuperscript{2}\}. Denote by P\_N the exact pole-removed polynomial in that source and P\_p(t,t)={[}x\^{}p{]}P\_N(x,t,t). Upper coefficients are paired with lower p,L by q=p+h\ensuremath{\mathord{-}}L and c\_\{q,2h\ensuremath{\mathord{-}}L\}=\ensuremath{\mathord{-}}c\_\{p,L\}; central L=h vanishes. Since heat rate p q is symmetric under this reflection, (1) can equivalently be grouped as
+
+D\_N\^{}\{heat\}(s)=N\^{}-2 \ensuremath{\sum}\_p w(p/N)e\^{}\{-\ensuremath{\kappa}p(p+h)/N\textsuperscript{2}\}P\_p(t\_p,t\_p). (8)
+
+This grouping keeps all angular degrees, rather than restricting to lower L. It is exact for every N. Directly from C\_act=(Z/R\ensuremath{\mathord{-}}1)/A=(Z\ensuremath{\mathord{-}}1)/A\ensuremath{\mathord{-}}x Z/{[}(1\ensuremath{\mathord{-}}xT)(1\ensuremath{\mathord{-}}xT'){]}, and the exact universal tail in that same source, its scalar coefficient is
+
+P\_p(t,t)=\textbar F\_p(t)\textbar\textsuperscript{2}/(1\ensuremath{\mathord{-}}t)\textsuperscript{2} \ensuremath{\mathord{-}}\ensuremath{\sum}\_\{j=0\}\^{}\{p\ensuremath{\mathord{-}}1\}(j+1)t\^{}j \textbar F\_\{p\ensuremath{\mathord{-}}1\ensuremath{\mathord{-}}j\}(t)\textbar\textsuperscript{2} +1\_\{p\textgreater N\}(p\ensuremath{\mathord{-}}N)t\^{}\{p+N\ensuremath{\mathord{-}}1\},
+
+where F\_p(T)={[}u\^{}p{]}D\_U(uT)/D\_U(u); at t=1 the first quotient means the removable derivative value. Thus it is a signed convolution of genuine positive one-shore coefficients at variable contrast, NOT a nonnegative estimate of D. The universal angular pole removal contributes the last term only.
+
+Insert exact P\_N=C\_match+C\_un+ x\^{}\{N+1\}(TT')\^{}N/{[}(1\ensuremath{\mathord{-}}xT)(1\ensuremath{\mathord{-}}xT'){]}, where C\_un=(Z\ensuremath{\mathord{-}}Z\_match)/(R A). The angular support of C\_match through degree p is r,r'\ensuremath{\le}p\ensuremath{\mathord{-}}1 by original support p\ensuremath{\ge}max(r,r') and division by A. On p\ensuremath{\le}BN evaluating at t\_p multiplies absolute coefficient norm by at most e\^{}\{2\ensuremath{\kappa} B\textsuperscript{2}\}; therefore its whole contribution to (8) is O\_s(1/N) by the matched estimate in §1. The universal term, however, has no heat damping at all in this grouping:
+
+e\^{}\{-\ensuremath{\kappa}p(p+h)/N\textsuperscript{2}\}(p\ensuremath{\mathord{-}}N)t\_p\^{}\{p+N\ensuremath{\mathord{-}}1\} = p\ensuremath{\mathord{-}}N (p\textgreater N).
+
+Its contribution is exactly N\^{}-2 \ensuremath{\sum}\_\{p\textgreater N\} w(p/N)(p\ensuremath{\mathord{-}}N), tending to \ensuremath{\int}(u\ensuremath{\mathord{-}}1)w(u)du=4/3 for the canonical weight. Consequently, unconditionally at the actual native pin,
+
+D\_N\^{}\{heat\}(s)=4/3+N\^{}-2 \ensuremath{\sum}\_p w(p/N)e\^{}\{-\ensuremath{\kappa}p(p+h)/N\textsuperscript{2}\} C\_un,p(t\_p,t\_p)+O\_s(1/N). (9)
+
+The Riemann error is O(1/N). Thus the required heated canonical equality demands \textbf{\ensuremath{\mathord{-}}4/3} from the full raw global unmatched term in (9), at EVERY fixed finite s, not disappearance of that term. Any claim that fixed heat permits absolute deletion of the entire global unmatched term gives the wrong ramp excess. This complements the finer signed two-single mechanism above. The net-zero lower-channel grouping (2) already cancels the universal tail via anti-reciprocal reflection; there is no contradiction between its sign-partition and the raw global grouping in (9). They are different complete linear functionals on the same formal physical ratio. No actual estimate of the required remaining \ensuremath{\mathord{-}}4/3 limit is supplied here, and positive one-shore coefficients at variable contrast do not themselves bound that signed convolution.
+
+
+% exact source 821270753c06e08d37869f7f9e671e306daae97adda69d698776e93be58d6b96
+\noindent\textbf{BGS-TRACE-2486.} \BgsSource{mathematics/fixed-map/slow_diffeomorphism_dyson_stability_and_native_prefix_bragg_memory.md}{Proof source.}\par
+\subsection{Fixed microscopic Dyson time: slow spectral diffeomorphism stability and exact-native-prefix Bragg memory}
+
+\textbf{Scope.} We prove a deterministic common-origin weak-law stability theorem for circular Dyson heat at any fixed finite microscopic time under slow degree-one diffeomorphisms of the initial spectrum. These maps may move levels by a diverging number of spacings, but have sufficiently small first and second derivative errors. We also evaluate the exact fixed-time clock-start kernel, whose rooted point-process law has persistent Bragg harmonics for every finite time. Combining with the existing exact low-clock spectral surgery yields a \textbf{nonnative} spectrum with the literal native short complex trace prefix, determinant, and optionally actual Floquet eigenbasis, with vanishing normalized discriminant deficit, which does not become Sine\textsubscript{2} under any fixed microscopic heat. This is a quantitative obstruction to deriving fixed-time heat universality from excellent macroscopic/Gram data. It neither claims the literal BGS spectrum has this behavior nor proves its fixed-microscopic-time heat Sine\textsubscript{2} law.
+
+\subsubsection{1. Microscopic clock convention and exact coupling}
+
+Unfold angles on the length-\(N\) circle. For circular unitary Dyson heat at normalized matrix Brownian time \(t=4\pi^2 s/N\), the angle generator in unfolded time \(s\) is
+\GrothFixedEchoHeatDisplay{\mathcal G_N=\tfrac12\sum_i\partial_i^2+\sum_{i<j}k_N(x_i-x_j)(\partial_i-\partial_j),\qquad
+ k_N(r)=\frac\pi N\cot(\pi r/N).
+}{(1)}
+ This follows by the change of variables from the normalized group generator recorded in FLOW-014/015. Use distinct deterministic starting spectra; the usual finite circular beta-two Dyson SDE (the radial unitary Brownian process) has noncolliding ordered continuous lifts for distinct starts. In these lifts each pair gap modulo \(N\) lies in its fixed cyclic order interval \((0,N)\). A common scalar rotation is immaterial. We use the usual strong finite-dimensional radial SDE, which may be synchronously coupled by its independent standard real Brownian motions. For an explicit primary external input, see E. Cépa and D. Lépingle, \emph{Brownian particles with electrostatic repulsion on the circle: Dyson's model for unitary random matrices revisited}, ESAIM Probab. Stat. \textbf{5} (2001), 203--224, DOI \href{https://doi.org/10.1051/ps:2001109}{10.1051/ps:2001109}, \href{https://www.numdam.org/item/PS_2001__5__203_0.pdf}{paper PDF}, Theorem 2.2 (printed p.208, PDF index 5) for unique strong solution, equation (2.53) and Theorem 3.1 (printed p.214, PDF index 11) for the circular cotangent system and noncollision at their parameter greater than one half. In angular variables after scaling Brownian time to standard variance, (1) has their parameter one; thus this precise noncollision and strong-coupling input applies. These locators were checked directly in the primary PDF.
+
+Let \(\phi_N\) be an increasing \(C^2\) real lift, \(\phi_N(x+N)=\phi_N(x)+N\), with
+\GrothFixedEchoHeatDisplay{\delta_N=\|\phi_N'-1\|_\infty,\qquad B_N=\|\phi_N''\|_\infty.
+}{(2)}
+ Given any distinct configuration \(y(0)\) and \(x(0)=\phi_N(y(0))\), sample solutions \(y(s),x(s)\) of (1) with the same driving Brownian motions, preserving the matched cyclic labels. Write \(d_i=x_i-\phi_N(y_i)\) in real matched lifts. Then for each fixed \(S<\infty\) there is \(C_S\) independent of the starting spectrum and of \(N\), such that, provided \(\delta_N\) is below a sufficiently small absolute constant,
+\GrothFixedEchoHeatDisplay{\boxed{\sup_{0\le s\le S} E\,\frac1N\sum_i |d_i(s)|^2\le C_S\{N\delta_N^2+N^2B_N^2\}.}}{(3)}
+ In particular if \(\sqrt N\,\delta_N\to0\) and \(N B_N\to0\), then at any fixed microscopic time the two common-origin weak local laws agree asymptotically. The lift itself may have arbitrarily large common scalar part or large slowly varying displacement: the hypotheses concern only derivatives.
+
+\subsubsection{2. Pairwise dissipativity beats the transformed drift singularity}
+
+We give the precise finite estimate, so that no lower-gap assumption is hidden. For \(r\in(0,N)\) set \(d(r)=\min(r,N-r)\). The elementary sine bounds imply
+\GrothFixedEchoHeatDisplay{|k_N(r)|\le d(r)^{-1},\qquad d(r)^{-2}\le -k_N'(r)\le C d(r)^{-2}.
+}{(4)}
+ Indeed \(|\cot v|\le1/\min(v,\pi-v)\) and \(\sin v\) lies between \(2\min(v,\pi-v)/\pi\) and \(\min(v,\pi-v)\) for \(0<v<\pi\).
+
+For one oriented ordered pair, take the same lift choice for the pair gaps \(r=y_i-y_j\pmod N\in(0,N)\), \(\widetilde r=\phi_N(y_i)-\phi_N(y_j)\pmod N\in(0,N)\) and \(r'=x_i-x_j\pmod N\in(0,N)\). The orientation is preserved, so \(a=r'-\widetilde r=d_i-d_j\). Put \(d=d(\widetilde r)\) and \(p=(\phi_N'(y_i)+\phi_N'(y_j))/2\). Degree one and the first derivative error imply
+\GrothFixedEchoHeatDisplay{|\widetilde r-r|\le \delta_N d(r),\qquad (1-\delta_N)d(r)\le d\le(1+\delta_N)d(r).
+}{(5)}
+ The first bound holds via the oriented gap if \(r\le N/2\) and via its complementary gap otherwise. All intermediate gaps between \(r,\widetilde r\) stay away from the circular poles by a comparable distance when \(\delta_N\le1/4\). Thus (4)-(5) give
+\GrothFixedEchoHeatDisplay{|k_N(\widetilde r)-p k_N(r)|\le C\delta_N/d.
+}{(6)}
+ There is a stronger dissipative inequality than a crude singular drift bound. Integrate the lower bound on \(-k_N'\) between \(\widetilde r\) and \(r'\); the distance to the nearest pole at an intermediate offset \(u\) is at most \(d+|u|\) by the 1-Lipschitz distance function. It follows that
+\GrothFixedEchoHeatDisplay{a\,[k_N(r')-k_N(\widetilde r)]\le -\frac{|a|^2}{d(d+|a|)}.
+}{(7)}
+ Consequently the principal transformed pair term is bounded above by an absolute \(C\delta_N^2\):
+\GrothFixedEchoHeatDisplay{a[k_N(r')-p k_N(r)]\le -\frac{q^2}{1+q}+C\delta_N q\le C'\delta_N^2,
+ \qquad q=|a|/d.
+}{(8)}
+ To check the last inequality algebraically, let \(e=C\delta_N\le1/2\). Multiply by \(1+q\): \(-q^2+eq(1+q)=-(1-e)q^2+eq\le e^2/2\) by \(eq\le(q^2+e^2)/2\). Divide by \(1+q\ge1\). This bound is uniform even if either of the two systems has arbitrarily small gaps.
+
+Apply Itô to \(d_i=x_i-\phi_N(y_i)\) under synchronous Brownian driving. Its noise is \((1-\phi_N'(y_i))dB_i\), and its drift is
+\GrothFixedEchoHeatDisplay{\sum_{j\ne i}\big[k_N(x_i-x_j)-\phi_N'(y_i)k_N(y_i-y_j)\big]-\tfrac12\phi_N''(y_i).}{}
+ The pair contribution after summing \(d_i\) times this drift (one unordered pair) is exactly
+\GrothFixedEchoHeatDisplay{(d_i-d_j)[k_N(r')-p k_N(r)]
+ -\frac{d_i+d_j}{2}[\phi_N'(y_i)-\phi_N'(y_j)]k_N(r).
+}{(9)}
+ The first term obeys (8). For the second, periodicity and the second derivative bound give \(|\phi_N'(y_i)-\phi_N'(y_j)|\le B_Nd(r)\). Use (4) to bound its absolute value by \(C B_N(|d_i|+|d_j|)\). Hence the complete transformed pair drift in normalized squared-distance energy has upper bound \(C N\delta_N^2+C NB_N\sqrt{N^{-1}\sum d_i^2}\). The single-particle Itô correction contributes at most \(B_N\sqrt{N^{-1}\sum d_i^2}\) and the quadratic noise at most \(\delta_N^2\). Young's inequality therefore bounds the total drift by
+\GrothFixedEchoHeatDisplay{C\left[\frac1N\sum_i d_i^2+N\delta_N^2+(NB_N)^2\right].
+}{(10)}
+ Localize in the noncollision SDE at finite \(N\) so that the martingale has zero expectation. The pathwise pair estimate does not depend on the localization radius. Gronwall with zero initial discrepancy proves (3) after removing localization by Fatou; for example stop simultaneously when total displacement exceeds a finite bound or any gap is below a positive threshold, then let the displacement bound tend to infinity and gap threshold to zero, since the noncolliding continuous finite configuration on a fixed compact time interval is almost surely bounded with positive minimum pair gap. For the stopped process the drift bound applies up to stopping, and the nonnegative energy can be kept constant afterwards for the same integral upper bound. No uniform-in-\(N\) noncollision estimate is needed.
+
+\subsubsection{3. Transfer of rooted local observables despite large absolute shifts}
+
+At each fixed unfolded time the periodic rooted local point process is formed from the \(N\) labels and an independent uniform origin on the length-\(N\) circle. For any smooth compact test \(f\), use a single root for \(x(s)\) and \(\phi_N(y(s))\). Periodization integration gives
+\GrothFixedEchoHeatDisplay{E_{\theta,B}\left[\left|\langle f,\Xi_x\rangle-\langle f,\Xi_{\phi(y)}\rangle\right|\right]
+ \le\frac{\|f'\|_1}{N}\sum_i E|d_i(s)|
+ \le\|f'\|_1\sqrt{E[N^{-1}\sum_i|d_i(s)|^2]}.
+}{(11)}
+ This uses the real lift differences, so no shortest-arc ambiguity matters. For \(f\ge0\), bounded Laplace expectations have the same bound.
+
+Independently, compare the rooted process of \(\phi_N(y)\) to that of \(y\) for any deterministic spectrum, or after conditioning on \(y(s)\). Change root \(\alpha=\phi_N(\beta)\); the density changes from the uniform one by at most \(\delta_N\). For a compact test supported in \([-R,R]\), the relative difference \(\phi_N(y_i+\ell N)-\phi_N(\beta)\) differs from \(y_i-\beta+\ell N\) by at most \(\delta_N |y_i-\beta+\ell N|\). If either relative displacement is in the support, the original one has magnitude at most \(2R\) for \(\delta_N\le1/2\). Thus the integrated total error after root change is \(O_f(\delta_N)\) by exact intensity one of the uniform-root configurations (sum of first moments), including the density factor contribution for bounded Laplace tests. No count UI or uniform spacing is required. With (3),(11), this proves the weak common-origin stability claim at every fixed \(s\in[0,S]\), uniformly in that time interval for each fixed test.
+
+\paragraph{Actual native Möbius-centered heat transfer}
+
+The bounded-observable stability just proved extends to starts with repeated eigenangles: approximate the deterministic multiset by distinct configurations at a fixed \(N\), deform those by the same smooth map, use the uniform-in-spacing estimate (3)--(11), and pass to the limit by continuity of the finite group Brownian semigroup on bounded continuous class functions. The rooted Laplace observables for smooth compact tests are such continuous functions. At fixed \(N\) this passage requires no assertion of a jointly labelled singular entrance process.
+
+There is an actual native application. The literal fixed map has the exact fixed-time trace bounds \(p_1,p_2=O(1)\). Therefore its Möbius centering \(\Pi(U_N)=M_{w_N}(U_N)\) from FLOW-009, with \(M_w(z)=(z-w)/(1-\bar w z)\), has \(|w_N|\le8|p_1|/N=O(N^{-1})\) for all sufficiently large odd \(N\). The increasing angular lift has derivative \((1-|w|^2)/|1-\bar w e^{it}|^2\), so its first derivative error and second angular derivative are \(O(|w|)\) when \(|w|\le1/2\) by direct differentiation. Passing to the unfolded lift divides the second derivative by \(N/(2\pi)\). Thus
+\GrothFixedEchoHeatDisplay{\delta_N=O(N^{-1}),\qquad B_N=O(N^{-2}),\qquad
+ |P_{4\pi^2s/N}\Phi_{N,f}(U_N)-P_{4\pi^2s/N}\Phi_{N,f}(\Pi(U_N))|=O_{f,S}(N^{-1/2}),
+ \quad 0\le s\le S .
+}{(11a)}
+ Here \(\Phi_{N,f}\) is the original uniform-origin local Laplace test. This is a genuine literal-native fixed-microscopic-time centering transfer, not commutation of Brownian evolution with the Möbius map at the matrix-law level. It does not supply the desired heated Sine\textsubscript{2} law or unbounded pair statistics. The original FLOW-014 slow-time result expressly did not assume such commutation.
+
+\subsubsection{4. Exact fixed-time clock kernel and persistent density harmonics}
+
+For odd \(N=2L+1\), take the deterministic regular clock, initial angles \(2\pi j/N\); a common rotation gives the same rooted law. For distinct starts, the arbitrary-start circular beta-two heat kernel of FLOW-014, formula U6, has with respect to normalized Haar angular measure the centered occupied frequencies \(\ell=-L,\ldots,L\) and Gaussian weights \(e^{-t m^2/(2N)}\) for integer \(m\). That formula uses the external Kieburg--Li--Zhang--Forrester kernel (arXiv:2012.11993v2, Proposition 12, Theorem 7(3), Proposition 21, as verified in FLOW-014). For the clock the Vandermonde inverse is exactly the discrete Fourier inverse: the interpolation coefficient vanishes unless \(m+\ell\equiv0\pmod N\). At microscopic time \(t=4\pi^2 s/N\), in unfolded coordinates with respect to \(dx\), this yields exactly
+\GrothFixedEchoHeatDisplay{K_{N,s}(x,y)=\frac1N\sum_{\ell=-L}^L\sum_{r\in\mathbb Z}
+ e^{-2\pi ir y}e^{-2\pi^2s(r^2+2r\ell/N)}e^{2\pi i(\ell/N)(x-y)}.
+}{(12)}
+ Here the sign of the integer winding was chosen by writing the free Fourier index as \(m=-\ell-rN\); all windings are retained. The kernel is periodic under the simultaneous unit translation \((x,y)\mapsto(x+1,y+1)\).
+
+For each fixed \(s>0\), (12) converges uniformly on compact sets by Riemann sums and the uniform bound \(\sum_r e^{-2\pi^2s(r^2-|r|)}<\infty\) to
+\GrothFixedEchoHeatDisplay{K_s(x,y)=\sum_{r\in\mathbb Z} e^{-2\pi ir y}e^{-2\pi^2s r^2}
+ \int_{-1/2}^{1/2} e^{2\pi i v(x-y)}e^{-4\pi^2s r v}\,dv.
+}{(13)}
+ A uniform common origin on the length-\(N\) circle reduces exactly to a uniform shift \(u\in[0,1)\) for this kernel. On every fixed compact window the kernels are uniformly bounded, including shifts \(u\in[0,1]\). The Fredholm inclusion--exclusion expansions therefore converge uniformly dominated: the determinant of a \(k\times k\) matrix with entries bounded by \(C_s\) has magnitude at most \(k^{k/2} C_s^k\) by Hadamard, and the resulting series with factor \(1/k!\) converges. Thus the actual heated rooted clock laws converge to the mixture over the uniform shift of the determinantal law specified by (13). This can be understood directly through the limit of nonnegative finite-N Laplace functionals and exact intensity tightness; no separate existence claim for an arbitrary non-Hermitian kernel is needed. The same compact uniform bound permits factorial count generating functions for all fixed compact intervals and fixed exponential parameter, so the limiting factorial moment measures are given by the corresponding kernel determinants. Equivalently convergence of the determinant generating polynomials by the same Hadamard bound gives uniform local exponential moments and hence the indicated moment limits. In particular these are true pair intensities of the limiting rooted law, not just finite-N unbounded-statistic anomalies.
+
+On the diagonal, evaluate the integral in (13):
+\GrothFixedEchoHeatDisplay{\rho_s(x)=1+2\sum_{r\ge1}a_r(s)\cos(2\pi r x),\qquad
+ a_r(s)=e^{-2\pi^2s r^2}\frac{\sinh(2\pi^2s r)}{2\pi^2s r}>0.
+}{(14)}
+ The uniform shift makes the first intensity one, but does not erase the conditional density harmonics. In particular the first Bragg coefficient is exactly
+\GrothFixedEchoHeatDisplay{a_1(s)=\frac{1-e^{-4\pi^2s}}{4\pi^2s},
+}{(15)}
+ which decays only as \(1/(4\pi^2s)\) at large microscopic times and is never zero at a finite positive time.
+
+Integration by parts in \(v\) in each term of (13), bounding the boundary terms and the derivative of \(e^{-4\pi^2srv}\), gives uniformly in \(x,y\)
+\GrothFixedEchoHeatDisplay{|K_s(x,y)|\le C_s/(1+|x-y|).
+}{(16)}
+ Indeed the bound for \(|x-y|\ge1\) is \(C(1+s|r|)e^{2\pi^2s|r|}/|x-y|\) before multiplying \(e^{-2\pi^2s r^2}\), a summable series. The averaged two-point intensity of the rooted limit is
+\GrothFixedEchoHeatDisplay{\rho_{2,s}^{\rm root}(x,y)=1+2\sum_{r\ge1}a_r(s)^2\cos(2\pi r(x-y))
+ -\int_0^1 K_s(x+u,y+u)K_s(y+u,x+u)\,du .
+}{(17)}
+ At integer separations tending to infinity the last term vanishes by (16) and the cosine terms equal one, so the pair intensity tends to \(1+2\sum_{r\ge1}a_r(s)^2>1\). The Sine\textsubscript{2} pair intensity at nonzero integer separations is exactly one. Thus at a sufficiently large \textbf{fixed} integer separation these continuous pair densities differ, giving a difference of expected count products on two disjoint compact windows. The limiting mixtures have finite local moments as proved above, hence their laws are unequal. As bounded local Laplace functionals determine point-process laws, the weak fixed-time clock-start limit is not Sine\textsubscript{2} at any finite \(s>0\). This proof of persistent Bragg memory does not use a retrospective uniqueness theorem; it directly evaluates the heated comparator kernel.
+
+\subsubsection{5. Exact literal-native-prefix crystal with persistent fixed-time heat memory}
+
+For the actual frozen BGS unitary \(U_N=e^{iN10^{-80}A_N}M_N\) on the simple odd tower, denote its actual complex traces by \(p_m\). The native short exponential trace envelope gives fixed constants \(a>1,C\) and \(|p_m|\le C a^m\). Take \(H=\lfloor c_0\log N\rfloor\) with small positive \(c_0\), so \(\max_{m\le H}|p_m|\le C N^\varepsilon\) for a fixed \(0<\varepsilon<1/2\). Use the exact low-clock surgery theorem \nolinkurl{exact_low_trace_surgery_and_sharp_discriminant_energy_indistinguishability.md}, displayed (1)-(2), from a regular \(N\)-clock first rotated to match the literal determinant, fitting exactly the target \(p_m\) through \(H\). Its real trigonometric diffeomorphism in turns is \(\Phi(t)=t+u(t)/N\), with degree of \(u\) at most \(H\) and coefficient bounds derived in that source from the Banach fixed-point inverse. In particular its derivative perturbation is \(O(H^2 N^\varepsilon/N)\) and \(\|u''\|_\infty=O(H^3N^\varepsilon)\) by the explicit trigonometric coefficients. The unfolded diffeomorphism is \(\phi_N(x)=N\Phi(x/N)=x+u(x/N)\), so
+\GrothFixedEchoHeatDisplay{\delta_N=O(H^2 N^{-1+\varepsilon}),\qquad B_N=O(H^3 N^{-2+\varepsilon}).
+}{(18)}
+ Both requirements of (3) follow. Its discriminant deficit is \(o(N)\) by the exact surgery formula (from the zero-deficit clock it adds \(\sum_{m\le H}|p_m|^2/m+O(H^6 W^3/N)=o(N)\) with \(W=O(N^\varepsilon)\)). The simple comparison angles may be realized in the true native eigenbasis if desired; the \textbf{operator is not the native fixed unitary}. It preserves determinant, the actual consecutive complex short prefix, the normalized low Gram moment data, and this zero normalized discriminant deficit.
+
+By (3),(11),(18) and the slow-diffeomorphism transfer, the fixed microscopic heat local laws of this comparison converge to exactly the rooted clock heat law of (13). In particular they fail Sine\textsubscript{2} for every fixed \(s>0\), although the comparator satisfies that native short trace prefix and strong smooth-spacing/Gram geometry. The fixed heat memory is quantitatively visible in (15),(17). This is an obstruction to deriving actual fixed microscopic heat universality from the established short trace envelope or even imposing the special small-discriminant and slow crystal geometry; it is not itself a counterexample to the literal map. In particular the prior slow time relaxation \(N t_N\to\infty\) is consistent with this result, since the persistent coefficient in (15) then tends to zero.
+
+There is a positive methodological consequence of (3): if the actual native spectrum can be related to a heat-solvable reference by a degree-one smooth angular deformation with the indicated derivative scale, it is enough to evaluate the reference at fixed microscopic time (common-origin and bounded tests). The established native macroscopic discrepancy estimates and short traces do not produce such a deformation to a Sine-like reference; they also do not establish the fixed-time noisy Sine\textsubscript{2} required by the retrospective theorem. The actual heated local law and original BGS/J\textsubscript{2} remain open. No priority claim is made for the finite Dyson radial generator, arbitrary-start heat kernel, ordinary Fourier clock interpolation, or low trace surgery inputs. The new constituents are the singular pairwise slow-diffeomorphism stability, the resulting exact-native-prefix fixed-time transfer, and explicit persistent Bragg diagnostic in this application.
+
+\subsubsection{6. Further actual heat inputs: weak phase windows and the low-charge interpolation shoulder}
+
+\paragraph{Synchronous weak transfer of actual generator-phase windows}
+
+As a special case of the pair drift calculation with the identity deformation, if two starting configurations are matched by cyclic ordered lifts, synchronous Dyson evolution never increases the sum of squared unfolded matched distances. The Brownian noise then cancels exactly, and the difference drift energy is a sum of the nonpositive pair terms \((r'-r)(k_N(r')-k_N(r))\). Thus the weak rooted Laplace difference bound (11) holds at any later time with the initial RMS in place of its evolved value. Repeated starts can again be handled for the bounded observable by approximation at fixed dimension.
+
+For the actual diagonal generator-phase family of TRACE-1978, the established eigenangle velocity estimate gives, for independent mean-zero diagonal phases with amplitude \(b_N/N\), \(b_N=o(\sqrt{\log N})\), a matched expected unfolded RMS after removing their common scalar shift tending to zero. This uses the same cyclic ordered matching: along each local spectral cut, order the eigenvalues of the Hermitian logarithm, and concatenate cuts by their cyclic order at the endpoint. A common scalar shift remains a common rotation of the heated law, and is absorbed by the same uniform root. It follows that the actual annealed small generator-phase-window local Laplace law agrees asymptotically with the literal family also \textbf{after} fixed microscopic Dyson heat, with the same bound from the previously proved RMS transfer. This permits combining a justified small physical phase window with the new retrospective heat route; it does not prove a heat limit for that window. In particular these phase windows do not randomize generic long word occupations: for independent centered phases with absolute value at most \(b_N/N\) and integer occupation difference array \(\Delta n_i\),
+\GrothFixedEchoHeatDisplay{\left|E e^{i\sum_i\Delta n_i D_i}-1\right|
+ \le\tfrac12 E|\sum_i\Delta n_iD_i|^2\le\frac{b_N^2}{2N^2}\sum_i\Delta n_i^2 .}{}
+ Thus when the difference-square sum is \(O(N)\) at a Heisenberg clock, this multiplier is \(1+o(1)\), not a full independent-phase dephasing. The remaining highly oscillatory signed calendar estimates are not eliminated by the allowable weak-transfer window.
+
+\paragraph{Exact native low-charge shoulder of the arbitrary-start heat kernel}
+
+There is also a direct kernel reduction on simple native dimensions, uniformly in any nonnegative heat time. Write the actual monic secular polynomial in the eigenvalue variable as
+\GrothFixedEchoHeatDisplay{P(z)=z^N+a_1z^{N-1}+\cdots+a_N,\qquad
+ (1+a_1 u+\cdots+a_N u^N)^{-1}=\sum_{r\ge0}h_r u^r.}{}
+ The exact native short complex trace bound \(|p_m|\le C a^m\) gives a fixed \(0<\rho<1/a\) and \(C_0\) with \(|a_d|,|h_d|\le C_0\rho^{-d}\) through any chosen short consecutive prefix \(d\le K\). Indeed at coefficient order \(d\), the determinant and reciprocal are the formal exponentials of \(\mp\sum_{m=1}^d p_m u^m/m\); on \(|u|=\rho\) the absolute value of these truncated exponentials is uniformly bounded, and Cauchy's coefficient bound applies. No polynomial estimate beyond the known short prefix is used.
+
+Using the general Fourier Lagrange kernel U6 of FLOW-014, let \(B=\{-L,\ldots,L\}\), \(N=2L+1\). At Fourier input \(q\in\mathbb Z\), the interpolation coefficients \(C_{\ell,q}\) are those of the unique Laurent polynomial \(\sum_{\ell\in B} C_{\ell,q} z^\ell\) agreeing with \(z^q\) at all actual nodes. For \(q\in B\) they are exactly \(\delta_{\ell,q}\), giving the universal occupied-band projector. The unfolded kernel at normalized group time \(t\) has each coefficient multiplied by \(N^{-1}e^{-t(q^2-\ell^2)/(2N)}\). For \(q>L\), multiply the interpolant by \(z^L\) and write \(q+L=N+u\), \(u\ge0\), \(j=\ell+L\). The ordinary interpolation polynomial is the remainder of \(z^{N+u}\) modulo \(P(z)\); its quotient is \(\sum_{r=0}^{u}h_r z^{u-r}\). At coefficient \(j\), let \(d=q-\ell=N+u-j\), so \(d>u\). Polynomial division gives the exact low-charge formula
+\GrothFixedEchoHeatDisplay{C_{\ell,q}=-\sum_{r=0}^{u}h_r a_{d-r},\qquad
+ |C_{\ell,q}|\le C_0^2 d\rho^{-d}\quad(d\le K).}{}
+ For \(q<-L\), replace the spectrum by its inverse and conjugate the analogous interpolation problem; the same absolute bound holds for \(d=|q-\ell|\). There are at most \(2d\) off-band pairs with that difference, and their heat multiplier has magnitude at most one since \(|q|>L\ge|\ell|\). Therefore the \textbf{actual unfolded heat kernel component with \(0<|q-\ell|\le K\) outside the occupied band} has uniform supremum bound
+\GrothFixedEchoHeatDisplay{\frac{C}{N}\sum_{d\le K}d^2\rho^{-d}\le C_1K^2\rho^{-K}/N=o(1)}{}
+ for \(K=\lfloor c\log N\rfloor\) with \(c\log(1/\rho)<1\). On any fixed compact window of total length \(R\), its trace norm is bounded by the same quantity times \(R\), since each Fourier summand is rank one there and its two \(L^2\) norms are at most \(\sqrt R\). This is a true native all-heat-time off-band shoulder estimate (also for the finite selected terms at zero heat time). It removes only differences up to the logarithmic cutoff; the higher-charge interpolation coefficients and all their signed Fredholm contractions at fixed microscopic heat are not evaluated. No Fredholm comparison with the full kernel is asserted merely from the small shoulder, since the rest of the non-Hermitian kernel need not have a bounded trace norm.
+
+
+\endgroup

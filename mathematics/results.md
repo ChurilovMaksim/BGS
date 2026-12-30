@@ -1,5 +1,33 @@
 # Theorem families and their limits
 
+## 2026-12-30: Slow-heated separation, Poisson/full one-ratio and moving transport results
+
+**BGS-TRACE-2487 (proved):** [Actual slow-heated local Sine₂ and every fixed count UI coexist with native unmasked mesoscopic escape](../mathematics/fixed-map/registration_trace_2487.md). Actual literal original family and diverging microscopic slow comparison heat: double-log prefix trace L² stability via stopped split-join trace SDE, actual local Sine₂ and all fixed-window count moments plus uniform exponential count moments coexist with unmasked exploding mesoscopic fluctuations at the same slow horizon. Direct uncentered U_N application via FM007/FLOW014, no Möbius commutation. No original/fixed-positive-microtime local Sine₂ or J2 evaluation; mesoscopic escape alone does not disprove microscopic weak law.
+
+**BGS-TRACE-2488 (proved):** [Exact all-clock Poisson pair variance and full one-positive-ratio contraction into shifted mean trace energies](../mathematics/fixed-map/registration_trace_2488.md). Every finite odd N including repeats, genuine group heat all t≥0. Exact actual Poisson-pair variance and full nonpolynomial one-positive-determinant-ratio reduce by hook complement involution and normalized inner Blaschke coefficients to two shifted mean-trace energies (mean before square). Exact hyperbolic-clock Parseval, unconditional averaged high-clock tails, time-average endpoint/compact-functional controls. Ergodic intensity determines low endpoint but compact cancellation remains open. No native fixed-s local law, higher p hierarchy or J2 inference.
+
+**BGS-TRACE-2489 (proved):** [Positive moving Blaschke diagonal time average, radial-flux transport and fixed bounded time-mixture retrospective criterion](../mathematics/fixed-map/registration_trace_2489.md). General finite circular spectra, single common origin and actual heat. Exact moving Blaschke diagonal plus probability stop-loss, unconditional compact high-pass time-average cap, radial convex-order flux monotonicity and its comparator limitation. Radial H² Hölder modulus, dyadic compact-band cap O(log² N), uniform time-set control weak L² and positive spacetime transport. Bounded positive microscopic time-mixture extremality retrospectively transfers hypothetical mixed weak Sine₂ to original; mixture fourth UI transfers original pair UI. Original weak Sine₂ alone gives averaged heated compact pair equality without second-count UI; hypothetical mixed law demands signed raw unmatched −4/3 averaged. No actual native mixed law or original J2; pointwise logarithmic cap is a scoped intermediate (stronger univalent result separately reviewed).
+
+Independent reviews: [evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230](../evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/README.md).
+
+
+## 2026-12-30: Fixed-echo, heat and CMV depth scoped results
+
+**BGS-TRACE-2481 (proved):** [Actual fixed-difference critical coherent cross echo, all-long average and logarithmic uniform rate](../mathematics/fixed-map/registration_trace_2481.md). Fixed even positive K, actual coprime odd N>M=N−K, precisely critical Gaussian relative state and its exact marginal-uniformized version. Strong prequantum section limit and absence of peripheral eigen-sections prove shrinking interval mass uniformly in center and all-translated long clock averaged squared echo decay, including quantitative O_K(1/min(T,log N)). Prior fixed-mode prequantum spectral result is credited narrowly. No same-level result, growing K, pointwise Heisenberg estimate, J2 or BGS.
+
+**BGS-TRACE-2482 (proved):** [Uniform wide positive-ratio heat stability and invariant ergodic intensity](../mathematics/fixed-map/registration_trace_2482.md). Arbitrary deterministic or random finite circular spectra with one common uniform origin, including repetitions: uniform wide positive-ratio fixed microscopic-time continuity O(|s−t|/b), simultaneous weak limits preserve law of ergodic component intensity. Conditional heated Sine2 yields original first-count UI and quantitative low-clock positive ratio mass. No native heated premise, higher-count UI, retrospective full correlation inference, or J2/BGS closure.
+
+**BGS-TRACE-2483 (proved):** [Actual Gaussian cyclic-seed depth Gram budgets and adaptive backward endpoint criterion](../mathematics/fixed-map/registration_trace_2483.md). Deterministic simple finite spectra and auxiliary positive Gaussian cyclic weights, no spectral motion: two-sided linear-depth Gram/reflection-energy budget, growing logarithmic-prefix coefficient estimate for literal fixed map, and nonnative exact-native-prefix obstruction to sharp radial-profile inference. Adaptive integrated Gram curve and backward current-state signed tests suffice for finite-depth endpoint and terminal weak Sine2 without native path tightness or separate cap. Actual mean integrated curve and general marked residual open, simple/density-one scope, no pair UI or J2/BGS.
+
+**BGS-TRACE-2484 (proved):** [Actual coherent Planck-neighbor degree deletion in selected signed distinct-primitive complement](../mathematics/fixed-map/registration_trace_2484.md). Literal all-odd fixed map, canonical adjacent clocks and true positive periodized-Gaussian coherent frame on the physical torus. Arbitrary complex signed mask bounded by one, degree D=o(N log N) on both sides, outer-clock-dependent: actual normalized selected signed complement contraction O(D/(N log N)), in particular Planck-neighbor radius o(sqrt(log N/N)). No inner-lag-varying mask, geometric partition of unmarked roots, dense complement, J2 or BGS.
+
+**BGS-TRACE-2485 (proved):** [Exact fixed-microscopic heat lower-calendar signed feedback and conditional sign reversal](../mathematics/fixed-map/registration_trace_2485.md). Native literal tower N=41^n, actual W6 primitive lower channel at fixed microscopic s: matched heat deletion and macroscopic two-single signed feedback exact, both signs persist and net reversal conditional on original weighted trace ramp/plateau; heated canonical equality requires exact raw unmatched −4/3 due universal tail. Neither heated weak Sine2/fourth UI nor native ramp premise established; no all-odd transfer or unconditional J2.
+
+**BGS-TRACE-2486 (proved):** [Fixed microscopic heat slow spectral diffeomorphism stability and nonnative Bragg memory](../mathematics/fixed-map/registration_trace_2486.md). General fixed finite microscopic time stability for slow degree-one initial spectral diffeomorphisms under small derivative errors, actual native Möbius/weak-generator transfer and low-charge shoulder. Nonnative comparison with literal native exact short traces/determinant (optionally eigenbasis) and vanishing normalized discriminant deficit retains Bragg harmonics at every fixed microscopic heat time. Integer-lattice kernel credited as prior Katori–Tanemura through FLOW-018. No assertion actual native spectrum has Bragg memory or fixed-heat Sine2, no J2 closure.
+
+Independent reviews: [evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230](../evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/README.md).
+
+
 ## 2026-12-30: Fixed-positive microscopic retrospective weak law and moment transfer
 
 - **BGS-TRACE-2480 (proved):** [Fixed positive microscopic Dyson-time retrospective Sine₂, controlled common-target injectivity and backward count-moment transfer](../mathematics/fixed-map/registration_trace_2480.md). For arbitrary deterministic or random finite circular unitary spectra, single common uniform origin, genuine finite positive microscopic time s_* (unnormalized group time 4pi²s_*/N²), if the heated local process weakly tends to Sine₂, then the original unheated weak point process tends to Sine₂ at the literal pin, including repetitions and loss-of-intensity possibilities prior to hypothesis. Conditional negative result intermediates: backward finite consecutive cluster spread inequality forces all limiting marginals exp(-c r² log r) unit-count tails from terminal Sine, not finite-N exponential UI. Full complex balanced positive ratio hierarchy has uniform arbitrary subGaussian growth along complete real slices, permitting exact finite mixed-sign dual, rational gauge, signed-centroid/translation quotient and global horizontal analytic continuation. Mixed-sign Gaussian variances prove backward uniqueness without constructing an infinite-particle SDE, excluding prior local-PDE-only flat comparators. Controlled common-target injectivity for two heated limits in the explicit unit-intensity strong-tail class. Additional independently audited finite-N count estimate transfers heated local 2p moments/UI to original p moments/UI (p>1/2), including conditional heated fourth-count UI plus heated weak Sine₂ yields original weak Sine₂, original pair UI and canonical V_N->8/3, J2->−4/3 by the exact prior relation. No heated Sine₂ or fourth-count UI at fixed microscopic s_* is proved for actual native BGS, no unconditional pair value or BGS closure.
@@ -1764,7 +1792,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2417 registered claims: 2346 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2426 registered claims: 2355 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1931,7 +1959,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2307 claims)
+### TRACE family (2316 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4242,5 +4270,14 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2478` | **PROVED** | Deterministic CMV signed block quadrature and beta-two terminal floor closure |
 | `BGS-TRACE-2479` | **PROVED** | Exact flux-continuous positive Gaussian relative Weyl mark and critical all-clock interlevel correlation |
 | `BGS-TRACE-2480` | **PROVED** | Fixed positive microscopic Dyson-time retrospective Sine₂, controlled common-target injectivity and backward count-moment transfer |
+| `BGS-TRACE-2481` | **PROVED** | Actual fixed-difference critical coherent cross echo, all-long average and logarithmic uniform rate |
+| `BGS-TRACE-2482` | **PROVED** | Uniform wide positive-ratio heat stability and invariant ergodic intensity |
+| `BGS-TRACE-2483` | **PROVED** | Actual Gaussian cyclic-seed depth Gram budgets and adaptive backward endpoint criterion |
+| `BGS-TRACE-2484` | **PROVED** | Actual coherent Planck-neighbor degree deletion in selected signed distinct-primitive complement |
+| `BGS-TRACE-2485` | **PROVED** | Exact fixed-microscopic heat lower-calendar signed feedback and conditional sign reversal |
+| `BGS-TRACE-2486` | **PROVED** | Fixed microscopic heat slow spectral diffeomorphism stability and nonnative Bragg memory |
+| `BGS-TRACE-2487` | **PROVED** | Actual slow-heated local Sine₂ and every fixed count UI coexist with native unmasked mesoscopic escape |
+| `BGS-TRACE-2488` | **PROVED** | Exact all-clock Poisson pair variance and full one-positive-ratio contraction into shifted mean trace energies |
+| `BGS-TRACE-2489` | **PROVED** | Positive moving Blaschke diagonal time average, radial-flux transport and fixed bounded time-mixture retrospective criterion |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

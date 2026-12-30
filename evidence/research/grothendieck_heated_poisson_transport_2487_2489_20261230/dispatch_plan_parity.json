@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "scope": "Inert clean portable plan only, not hosted execution. All prior rows exact unchanged and five reviewed standalone dispatches. Two new maintained Poisson source scripts retain all original scientific predicates/stdout but remove unnecessary sibling-file emission. Downstream branch based on former frozen ef7 pending normal repaired main reconciliation.",
+  "prior_count": 2449,
+  "final_count": 2454,
+  "prior_plan_sha256": "8a79b969f9fec5b78ae1068e030c7d45bf2a565eca628995fbb3c9fddcfd2df6",
+  "final_plan_sha256": "b9254761e86447369cb4c7186fecc7290f762b113ea276c63ba2e5ba19440c9f",
+  "pre_receipt_input_commit": "39880915972c217605261bc9b0734e97a1413e9c",
+  "pre_receipt_source_files": 43583,
+  "pre_receipt_source_tree_sha256": "e6896aa0d72490b245c57d9db2d62e7ac14ab1d20d50d2754f933f73bb5eeef1",
+  "pre_receipt_plan_json_sha256": "ed9735fa0a4b827bf7b183d06efb2e50342a7671136ec6c5b977ea8642f4451f",
+  "new_invocations": [
+    {
+      "name": "verify_finite_moving_diagonal_flux_check",
+      "source": "computations/verification/verify_finite_moving_diagonal_flux_check.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_finite_moving_diagonal_flux_check.py"
+      ],
+      "producer": null
+    },
+    {
+      "name": "verify_finite_short_heat_check",
+      "source": "computations/verification/verify_finite_short_heat_check.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_finite_short_heat_check.py"
+      ],
+      "producer": null
+    },
+    {
+      "name": "verify_native_heat_band_transport",
+      "source": "computations/verification/verify_native_heat_band_transport.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_native_heat_band_transport.py"
+      ],
+      "producer": null
+    },
+    {
+      "name": "verify_replay_one_ratio_heat",
+      "source": "computations/verification/verify_replay_one_ratio_heat.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_replay_one_ratio_heat.py"
+      ],
+      "producer": null
+    },
+    {
+      "name": "verify_replay_poisson_pair_heat",
+      "source": "computations/verification/verify_replay_poisson_pair_heat.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_replay_poisson_pair_heat.py"
+      ],
+      "producer": null
+    }
+  ],
+  "all_prior_rows_exact": true,
+  "prior_invocation_source_changes": [
+    {
+      "path": "computations/verification/scientific_registry_audit.py",
+      "prior_sha256": "06688bda9e657905c62f57ed8656c218d293d422f742ff82d5b2c5d6aea564fc",
+      "current_sha256": "d9479af095ef20202f481607951c6c55b4e2569ac284c511c00cf0f48d8471fc",
+      "purpose": "registry discovery for three new TRACE rows"
+    }
+  ],
+  "no_historical_scientific_replay_change": true
+}

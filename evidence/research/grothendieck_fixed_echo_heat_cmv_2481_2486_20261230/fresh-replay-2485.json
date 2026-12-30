@@ -1,0 +1,94 @@
+[
+  {
+    "claim": "BGS-TRACE-2485",
+    "path": "computations/verification/verify_finite_heated_two_single_check.py",
+    "sha256": "2101be73aa6f287354b47114899b6614c2c63554326201429e89a9792a826ced",
+    "mode": "positive-normal-calendar-finite_heated_two_single_check",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "exact angular multiplicity and shift checks 600 PASS\nrational persistent-sign and crossover certificates PASS\ns 0 A_s -0.13844825648941353\ns 0.025 A_s 0.0006817170788198205\ns 0.05 A_s 0.0014517711694234628\ns 0.1 A_s 6.49846715376051e-05\ns 0.25 A_s 3.4741385085816367e-09\ns 0.5 A_s 9.589841024488667e-16\ns 1 A_s 7.4752453714783034e-28\ns 2 A_s 9.717403706824185e-51\ns 3 A_s 4.9299750316213763e-73\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2485",
+    "path": "computations/verification/verify_finite_heated_two_single_check.py",
+    "sha256": "2101be73aa6f287354b47114899b6614c2c63554326201429e89a9792a826ced",
+    "mode": "positive-repeat-calendar-finite_heated_two_single_check",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "exact angular multiplicity and shift checks 600 PASS\nrational persistent-sign and crossover certificates PASS\ns 0 A_s -0.13844825648941353\ns 0.025 A_s 0.0006817170788198205\ns 0.05 A_s 0.0014517711694234628\ns 0.1 A_s 6.49846715376051e-05\ns 0.25 A_s 3.4741385085816367e-09\ns 0.5 A_s 9.589841024488667e-16\ns 1 A_s 7.4752453714783034e-28\ns 2 A_s 9.717403706824185e-51\ns 3 A_s 4.9299750316213763e-73\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2485",
+    "path": "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/calendar-finite_heated_two_single_check-original-finite-heated-two-single-check.py.txt",
+    "sha256": "54ae6358c66176a78c14deecd745861b92730599b938bfe52182b628eea9523b",
+    "mode": "original-normal-calendar-finite_heated_two_single_check",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "exact angular multiplicity and shift checks 600 PASS\nrational persistent-sign and crossover certificates PASS\ns 0 A_s -0.13844825648941353\ns 0.025 A_s 0.0006817170788198205\ns 0.05 A_s 0.0014517711694234628\ns 0.1 A_s 6.49846715376051e-05\ns 0.25 A_s 3.4741385085816367e-09\ns 0.5 A_s 9.589841024488667e-16\ns 1 A_s 7.4752453714783034e-28\ns 2 A_s 9.717403706824185e-51\ns 3 A_s 4.9299750316213763e-73\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2485",
+    "path": "computations/verification/verify_finite_heated_two_single_check.py",
+    "sha256": "2101be73aa6f287354b47114899b6614c2c63554326201429e89a9792a826ced",
+    "mode": "optimizer-refusal-calendar-finite_heated_two_single_check-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_finite_heated_two_single_check.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2485",
+    "path": "computations/verification/verify_finite_heated_two_single_check.py",
+    "sha256": "2101be73aa6f287354b47114899b6614c2c63554326201429e89a9792a826ced",
+    "mode": "optimizer-refusal-calendar-finite_heated_two_single_check-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_finite_heated_two_single_check.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2485",
+    "path": "computations/verification/verify_finite_heated_two_single_check.py",
+    "sha256": "2101be73aa6f287354b47114899b6614c2c63554326201429e89a9792a826ced",
+    "mode": "optimizer-refusal-calendar-finite_heated_two_single_check-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_finite_heated_two_single_check.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2485",
+    "path": "computations/verification/verify_finite_heated_two_single_check.py",
+    "sha256": "2101be73aa6f287354b47114899b6614c2c63554326201429e89a9792a826ced",
+    "mode": "optimizer-refusal-calendar-finite_heated_two_single_check-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_finite_heated_two_single_check.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2485",
+    "path": "formalization/Bgs/NativeHeatedTwoSingleFinite.lean",
+    "sha256": "eedfce1a2fa92be252e8ac78c6eb81ad918927ef9e001c722110c7ad9587122f",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2485",
+    "path": "formalization/Bgs/NativeHeatedTwoSingleFinite.lean",
+    "sha256": "eedfce1a2fa92be252e8ac78c6eb81ad918927ef9e001c722110c7ad9587122f",
+    "mode": "lean-axiom-probe",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.NativeHeatedTwoSingleFinite.angular_shift' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHeatedTwoSingleFinite.angular_saturated' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeHeatedTwoSingleFinite.persistent_sign_constants' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHeatedTwoSingleFinite.separated_energy_certificate' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeHeatedTwoSingleFinite.half_time_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHeatedTwoSingleFinite.matched_division' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": "",
+    "exact_appended_probe": "#print axioms Bgs.NativeHeatedTwoSingleFinite.angular_shift\n#print axioms Bgs.NativeHeatedTwoSingleFinite.angular_saturated\n#print axioms Bgs.NativeHeatedTwoSingleFinite.persistent_sign_constants\n#print axioms Bgs.NativeHeatedTwoSingleFinite.separated_energy_certificate\n#print axioms Bgs.NativeHeatedTwoSingleFinite.half_time_certificate\n#print axioms Bgs.NativeHeatedTwoSingleFinite.matched_division\n",
+    "probe_sha256": "af6f0d5ecdb8691c717f79fd39e2ddcbbeb80d18d1213c75b63ba919443dc85f"
+  }
+]

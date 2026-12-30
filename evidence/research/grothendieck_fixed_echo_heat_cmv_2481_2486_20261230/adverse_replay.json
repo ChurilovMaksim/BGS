@@ -1,0 +1,570 @@
+{
+  "scope": "Fresh exact manifest-bound countercontrols on maintained code; for other checks one actual scientific predicate forced false, no analytic inference.",
+  "runs": [
+    {
+      "tag": "fixed-echo",
+      "case": {
+        "adverse": "phase",
+        "env": {},
+        "exit": 1,
+        "opt": [],
+        "verified_exact_diagnostic": "negative sampled half phase"
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "5856833d77d2eadf906b16c5c054d178185e5dfb301ce3c38af3a3938c0237ce"
+    },
+    {
+      "tag": "fixed-echo",
+      "case": {
+        "adverse": "twist",
+        "env": {},
+        "exit": 1,
+        "opt": [],
+        "verified_exact_diagnostic": "false untwisted section"
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "5856833d77d2eadf906b16c5c054d178185e5dfb301ce3c38af3a3938c0237ce"
+    },
+    {
+      "tag": "fixed-echo",
+      "case": {
+        "adverse": "fourier",
+        "env": {},
+        "exit": 1,
+        "opt": [],
+        "verified_exact_diagnostic": "missing Fourier connection phase"
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "5856833d77d2eadf906b16c5c054d178185e5dfb301ce3c38af3a3938c0237ce"
+    },
+    {
+      "tag": "fixed-echo",
+      "case": {
+        "adverse": "pointwise",
+        "env": {},
+        "exit": 1,
+        "opt": [],
+        "verified_exact_diagnostic": "false pointwise decay"
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "5856833d77d2eadf906b16c5c054d178185e5dfb301ce3c38af3a3938c0237ce"
+    },
+    {
+      "tag": "fixed-echo",
+      "case": {
+        "adverse": "phase",
+        "env": {},
+        "exit": 1,
+        "opt": [
+          "-O"
+        ],
+        "verified_exact_diagnostic": "Run without -O/-OO/PYTHONOPTIMIZE."
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "5856833d77d2eadf906b16c5c054d178185e5dfb301ce3c38af3a3938c0237ce"
+    },
+    {
+      "tag": "fixed-echo",
+      "case": {
+        "adverse": "twist",
+        "env": {},
+        "exit": 1,
+        "opt": [
+          "-O"
+        ],
+        "verified_exact_diagnostic": "Run without -O/-OO/PYTHONOPTIMIZE."
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "5856833d77d2eadf906b16c5c054d178185e5dfb301ce3c38af3a3938c0237ce"
+    },
+    {
+      "tag": "fixed-echo",
+      "case": {
+        "adverse": "fourier",
+        "env": {},
+        "exit": 1,
+        "opt": [
+          "-O"
+        ],
+        "verified_exact_diagnostic": "Run without -O/-OO/PYTHONOPTIMIZE."
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "5856833d77d2eadf906b16c5c054d178185e5dfb301ce3c38af3a3938c0237ce"
+    },
+    {
+      "tag": "fixed-echo",
+      "case": {
+        "adverse": "pointwise",
+        "env": {},
+        "exit": 1,
+        "opt": [
+          "-O"
+        ],
+        "verified_exact_diagnostic": "Run without -O/-OO/PYTHONOPTIMIZE."
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "5856833d77d2eadf906b16c5c054d178185e5dfb301ce3c38af3a3938c0237ce"
+    },
+    {
+      "tag": "fixed-echo",
+      "case": {
+        "adverse": "phase",
+        "env": {},
+        "exit": 1,
+        "opt": [
+          "-OO"
+        ],
+        "verified_exact_diagnostic": "Run without -O/-OO/PYTHONOPTIMIZE."
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "5856833d77d2eadf906b16c5c054d178185e5dfb301ce3c38af3a3938c0237ce"
+    },
+    {
+      "tag": "fixed-echo",
+      "case": {
+        "adverse": "twist",
+        "env": {},
+        "exit": 1,
+        "opt": [
+          "-OO"
+        ],
+        "verified_exact_diagnostic": "Run without -O/-OO/PYTHONOPTIMIZE."
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "5856833d77d2eadf906b16c5c054d178185e5dfb301ce3c38af3a3938c0237ce"
+    },
+    {
+      "tag": "fixed-echo",
+      "case": {
+        "adverse": "fourier",
+        "env": {},
+        "exit": 1,
+        "opt": [
+          "-OO"
+        ],
+        "verified_exact_diagnostic": "Run without -O/-OO/PYTHONOPTIMIZE."
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "5856833d77d2eadf906b16c5c054d178185e5dfb301ce3c38af3a3938c0237ce"
+    },
+    {
+      "tag": "fixed-echo",
+      "case": {
+        "adverse": "pointwise",
+        "env": {},
+        "exit": 1,
+        "opt": [
+          "-OO"
+        ],
+        "verified_exact_diagnostic": "Run without -O/-OO/PYTHONOPTIMIZE."
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "5856833d77d2eadf906b16c5c054d178185e5dfb301ce3c38af3a3938c0237ce"
+    },
+    {
+      "tag": "fixed-echo",
+      "case": {
+        "adverse": "phase",
+        "env": {
+          "PYTHONOPTIMIZE": "1"
+        },
+        "exit": 1,
+        "opt": [],
+        "verified_exact_diagnostic": "Run without -O/-OO/PYTHONOPTIMIZE."
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "5856833d77d2eadf906b16c5c054d178185e5dfb301ce3c38af3a3938c0237ce"
+    },
+    {
+      "tag": "fixed-echo",
+      "case": {
+        "adverse": "twist",
+        "env": {
+          "PYTHONOPTIMIZE": "1"
+        },
+        "exit": 1,
+        "opt": [],
+        "verified_exact_diagnostic": "Run without -O/-OO/PYTHONOPTIMIZE."
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "5856833d77d2eadf906b16c5c054d178185e5dfb301ce3c38af3a3938c0237ce"
+    },
+    {
+      "tag": "fixed-echo",
+      "case": {
+        "adverse": "fourier",
+        "env": {
+          "PYTHONOPTIMIZE": "1"
+        },
+        "exit": 1,
+        "opt": [],
+        "verified_exact_diagnostic": "Run without -O/-OO/PYTHONOPTIMIZE."
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "5856833d77d2eadf906b16c5c054d178185e5dfb301ce3c38af3a3938c0237ce"
+    },
+    {
+      "tag": "fixed-echo",
+      "case": {
+        "adverse": "pointwise",
+        "env": {
+          "PYTHONOPTIMIZE": "1"
+        },
+        "exit": 1,
+        "opt": [],
+        "verified_exact_diagnostic": "Run without -O/-OO/PYTHONOPTIMIZE."
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "5856833d77d2eadf906b16c5c054d178185e5dfb301ce3c38af3a3938c0237ce"
+    },
+    {
+      "tag": "fixed-echo",
+      "case": {
+        "adverse": "phase",
+        "env": {
+          "PYTHONOPTIMIZE": "2"
+        },
+        "exit": 1,
+        "opt": [],
+        "verified_exact_diagnostic": "Run without -O/-OO/PYTHONOPTIMIZE."
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "5856833d77d2eadf906b16c5c054d178185e5dfb301ce3c38af3a3938c0237ce"
+    },
+    {
+      "tag": "fixed-echo",
+      "case": {
+        "adverse": "twist",
+        "env": {
+          "PYTHONOPTIMIZE": "2"
+        },
+        "exit": 1,
+        "opt": [],
+        "verified_exact_diagnostic": "Run without -O/-OO/PYTHONOPTIMIZE."
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "5856833d77d2eadf906b16c5c054d178185e5dfb301ce3c38af3a3938c0237ce"
+    },
+    {
+      "tag": "fixed-echo",
+      "case": {
+        "adverse": "fourier",
+        "env": {
+          "PYTHONOPTIMIZE": "2"
+        },
+        "exit": 1,
+        "opt": [],
+        "verified_exact_diagnostic": "Run without -O/-OO/PYTHONOPTIMIZE."
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "5856833d77d2eadf906b16c5c054d178185e5dfb301ce3c38af3a3938c0237ce"
+    },
+    {
+      "tag": "fixed-echo",
+      "case": {
+        "adverse": "pointwise",
+        "env": {
+          "PYTHONOPTIMIZE": "2"
+        },
+        "exit": 1,
+        "opt": [],
+        "verified_exact_diagnostic": "Run without -O/-OO/PYTHONOPTIMIZE."
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "5856833d77d2eadf906b16c5c054d178185e5dfb301ce3c38af3a3938c0237ce"
+    },
+    {
+      "tag": "mask",
+      "case": {
+        "adverse": "resolution",
+        "env": {},
+        "exit": 1,
+        "opt": [],
+        "verified_exact_diagnostic": "coherent resolution normalization"
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "e8dc1569f42822533eb19f84089add4a9734519e60ab5e5725c87928816ffc38"
+    },
+    {
+      "tag": "mask",
+      "case": {
+        "adverse": "pointwise",
+        "env": {},
+        "exit": 1,
+        "opt": [],
+        "verified_exact_diagnostic": "false pointwise transition domination"
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "e8dc1569f42822533eb19f84089add4a9734519e60ab5e5725c87928816ffc38"
+    },
+    {
+      "tag": "mask",
+      "case": {
+        "adverse": "rank",
+        "env": {},
+        "exit": 1,
+        "opt": [],
+        "verified_exact_diagnostic": "false unscaled HS norm"
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "e8dc1569f42822533eb19f84089add4a9734519e60ab5e5725c87928816ffc38"
+    },
+    {
+      "tag": "mask",
+      "case": {
+        "adverse": "resolution",
+        "env": {},
+        "exit": 1,
+        "opt": [
+          "-O"
+        ],
+        "verified_exact_diagnostic": "Run without -O/-OO/PYTHONOPTIMIZE."
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "e8dc1569f42822533eb19f84089add4a9734519e60ab5e5725c87928816ffc38"
+    },
+    {
+      "tag": "mask",
+      "case": {
+        "adverse": "pointwise",
+        "env": {},
+        "exit": 1,
+        "opt": [
+          "-O"
+        ],
+        "verified_exact_diagnostic": "Run without -O/-OO/PYTHONOPTIMIZE."
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "e8dc1569f42822533eb19f84089add4a9734519e60ab5e5725c87928816ffc38"
+    },
+    {
+      "tag": "mask",
+      "case": {
+        "adverse": "rank",
+        "env": {},
+        "exit": 1,
+        "opt": [
+          "-O"
+        ],
+        "verified_exact_diagnostic": "Run without -O/-OO/PYTHONOPTIMIZE."
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "e8dc1569f42822533eb19f84089add4a9734519e60ab5e5725c87928816ffc38"
+    },
+    {
+      "tag": "mask",
+      "case": {
+        "adverse": "resolution",
+        "env": {},
+        "exit": 1,
+        "opt": [
+          "-OO"
+        ],
+        "verified_exact_diagnostic": "Run without -O/-OO/PYTHONOPTIMIZE."
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "e8dc1569f42822533eb19f84089add4a9734519e60ab5e5725c87928816ffc38"
+    },
+    {
+      "tag": "mask",
+      "case": {
+        "adverse": "pointwise",
+        "env": {},
+        "exit": 1,
+        "opt": [
+          "-OO"
+        ],
+        "verified_exact_diagnostic": "Run without -O/-OO/PYTHONOPTIMIZE."
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "e8dc1569f42822533eb19f84089add4a9734519e60ab5e5725c87928816ffc38"
+    },
+    {
+      "tag": "mask",
+      "case": {
+        "adverse": "rank",
+        "env": {},
+        "exit": 1,
+        "opt": [
+          "-OO"
+        ],
+        "verified_exact_diagnostic": "Run without -O/-OO/PYTHONOPTIMIZE."
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "e8dc1569f42822533eb19f84089add4a9734519e60ab5e5725c87928816ffc38"
+    },
+    {
+      "tag": "mask",
+      "case": {
+        "adverse": "resolution",
+        "env": {
+          "PYTHONOPTIMIZE": "1"
+        },
+        "exit": 1,
+        "opt": [],
+        "verified_exact_diagnostic": "Run without -O/-OO/PYTHONOPTIMIZE."
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "e8dc1569f42822533eb19f84089add4a9734519e60ab5e5725c87928816ffc38"
+    },
+    {
+      "tag": "mask",
+      "case": {
+        "adverse": "pointwise",
+        "env": {
+          "PYTHONOPTIMIZE": "1"
+        },
+        "exit": 1,
+        "opt": [],
+        "verified_exact_diagnostic": "Run without -O/-OO/PYTHONOPTIMIZE."
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "e8dc1569f42822533eb19f84089add4a9734519e60ab5e5725c87928816ffc38"
+    },
+    {
+      "tag": "mask",
+      "case": {
+        "adverse": "rank",
+        "env": {
+          "PYTHONOPTIMIZE": "1"
+        },
+        "exit": 1,
+        "opt": [],
+        "verified_exact_diagnostic": "Run without -O/-OO/PYTHONOPTIMIZE."
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "e8dc1569f42822533eb19f84089add4a9734519e60ab5e5725c87928816ffc38"
+    },
+    {
+      "tag": "mask",
+      "case": {
+        "adverse": "resolution",
+        "env": {
+          "PYTHONOPTIMIZE": "2"
+        },
+        "exit": 1,
+        "opt": [],
+        "verified_exact_diagnostic": "Run without -O/-OO/PYTHONOPTIMIZE."
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "e8dc1569f42822533eb19f84089add4a9734519e60ab5e5725c87928816ffc38"
+    },
+    {
+      "tag": "mask",
+      "case": {
+        "adverse": "pointwise",
+        "env": {
+          "PYTHONOPTIMIZE": "2"
+        },
+        "exit": 1,
+        "opt": [],
+        "verified_exact_diagnostic": "Run without -O/-OO/PYTHONOPTIMIZE."
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "e8dc1569f42822533eb19f84089add4a9734519e60ab5e5725c87928816ffc38"
+    },
+    {
+      "tag": "mask",
+      "case": {
+        "adverse": "rank",
+        "env": {
+          "PYTHONOPTIMIZE": "2"
+        },
+        "exit": 1,
+        "opt": [],
+        "verified_exact_diagnostic": "Run without -O/-OO/PYTHONOPTIMIZE."
+      },
+      "diagnostic_verified": true,
+      "exit": 1,
+      "source_sha256": "e8dc1569f42822533eb19f84089add4a9734519e60ab5e5725c87928816ffc38"
+    },
+    {
+      "tag": "wide-verify_native_wide_ratio_heat",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "741e87a217ebce3fde4982cfe9844c8f5c8cd8e89e1a44fcbadf00808256ec5e",
+      "mutant_sha256": "c14f479e412080ea04a284fa31e18bf511faba02103a8dc20e9e05e536f5053a",
+      "line": 14,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_wide_ratio_heat.py\", line 107, in <module>\n    main()\n  File \"<isolated-test>/verify_native_wide_ratio_heat.py\", line 80, in main\n    require(cases == 6000, 'coverage')\n  File \"<isolated-test>/verify_native_wide_ratio_heat.py\", line 11, in require\n    raise RuntimeError(label)\nRuntimeError: coverage\n"
+    },
+    {
+      "tag": "cmv-depth-replay_native_gaussian_seed_depth",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "d89f71c4c3f1fefe501ed274f4db5a338824cc19a27e114ec5e26e1a2ce1e1b8",
+      "mutant_sha256": "460408cd2680b24e19e246d40d899cc1099cd0bdfaf5d736507dae7cf8a14ce2",
+      "line": 66,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_replay_native_gaussian_seed_depth.py\", line 115, in <module>\n    print(json.dumps({'scope': 'finite deterministic synthetic supports, exact rational subset/cumulant checks and numerical Gram/Verblunsky identities, not native asymptotic verification', 'exact': exact_checks(), 'numerical': numerical()}, indent=2))\n                                                                                                                                                                                                                                    ^^^^^^^^^^^\n  File \"<isolated-test>/verify_replay_native_gaussian_seed_depth.py\", line 78, in numerical\n    alphas, mu = alpha_recursion(z, w)\n                 ^^^^^^^^^^^^^^^^^^^^^\n  File \"<isolated-test>/verify_replay_native_gaussian_seed_depth.py\", line 67, in alpha_recursion\n    raise RuntimeError('original finite predicate failed at line 58')\nRuntimeError: original finite predicate failed at line 58\n"
+    },
+    {
+      "tag": "cmv-depth-replay_adaptive_backward_current_state",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "bf13acbd7e0a408834e840d6b3ed1c0c29379ce67bcb0192c32a8c612c4031df",
+      "mutant_sha256": "3a0cf87e2f1582a6402f5e4f2c6d44329a75f4d2e44eaea8de747568e656b877",
+      "line": 79,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_replay_adaptive_backward_current_state.py\", line 108, in <module>\n    print(json.dumps({'scope': 'synthetic fixed coefficients: adaptive q-bound and explicit current-state quadrature checks; Euler reference generator normalization only; no native inference or full reference diffusion simulation', 'cases': [check(N, L, 8192) for N, L in [(127, 5), (511, 7), (1023, 9)]]}, indent=2))\n                                                                                                                                                                                                                                                  ^^^^^^^^^^^^^^^^^\n  File \"<isolated-test>/verify_replay_adaptive_backward_current_state.py\", line 79, in check\n    raise RuntimeError('original finite predicate failed at line 42')\nRuntimeError: original finite predicate failed at line 42\n"
+    },
+    {
+      "tag": "calendar-finite_heated_two_single_check",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "2101be73aa6f287354b47114899b6614c2c63554326201429e89a9792a826ced",
+      "mutant_sha256": "61e941ef2a8c7801d36595a08e0bd5528a56bea7792f2667c136b5be424657e1",
+      "line": 25,
+      "exit": 1,
+      "stderr": "exact angular multiplicity and shift checks 600 PASS\nTraceback (most recent call last):\n  File \"<isolated-test>/verify_finite_heated_two_single_check.py\", line 26, in <module>\n    raise RuntimeError('original finite predicate failed at line 18')\nRuntimeError: original finite predicate failed at line 18\n"
+    },
+    {
+      "tag": "slow-replay_heat_diffeomorphism_bragg",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "6995176bc60c0b3ca772bdfecdca0db19d6f7d65c7d505f57e8d397a59fa2b42",
+      "mutant_sha256": "a446471aac981aa583f07ed9a7482268196b4cedf7acbea8e4e0fca399d8fe21",
+      "line": 77,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_replay_heat_diffeomorphism_bragg.py\", line 96, in <module>\n    print(json.dumps({'scope': 'finite high-precision cotangent pair bounds and explicit clock limit kernel; not native heated Sine proof', 'pair': pair_checks(), 'clock': clock_checks()}, indent=2))\n                                                                                                                                                                            ^^^^^^^^^^^^^^\n  File \"<isolated-test>/verify_replay_heat_diffeomorphism_bragg.py\", line 77, in clock_checks\n    raise RuntimeError('original finite predicate failed at line 50')\nRuntimeError: original finite predicate failed at line 50\n"
+    },
+    {
+      "tag": "slow-replay_heat_low_charge_shoulder",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "94c92fa4fe1d56c89332c5f536ba578383e8fb6dc9c12245b88e2e0691ca6669",
+      "mutant_sha256": "02cf81d29c03ed77ef44ebcbb06f5857133c1a0b3e31605d58a339bad2015036",
+      "line": 23,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_replay_heat_low_charge_shoulder.py\", line 24, in <module>\n    raise RuntimeError('original finite predicate failed at line 19')\nRuntimeError: original finite predicate failed at line 19\n"
+    }
+  ]
+}

@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2417 registered claims; latest TRACE: BGS-TRACE-2480.**
-Proved at stated scope: 2346; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2426 registered claims; latest TRACE: BGS-TRACE-2489.**
+Proved at stated scope: 2355; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,15 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2489](mathematics/fixed-map/registration_trace_2489.md) | Positive moving Blaschke diagonal time average, radial-flux transport and fixed bounded time-mixture retrospective criterion | proved |
+| [BGS-TRACE-2488](mathematics/fixed-map/registration_trace_2488.md) | Exact all-clock Poisson pair variance and full one-positive-ratio contraction into shifted mean trace energies | proved |
+| [BGS-TRACE-2487](mathematics/fixed-map/registration_trace_2487.md) | Actual slow-heated local Sine₂ and every fixed count UI coexist with native unmasked mesoscopic escape | proved |
+| [BGS-TRACE-2486](mathematics/fixed-map/registration_trace_2486.md) | Fixed microscopic heat slow spectral diffeomorphism stability and nonnative Bragg memory | proved |
+| [BGS-TRACE-2485](mathematics/fixed-map/registration_trace_2485.md) | Exact fixed-microscopic heat lower-calendar signed feedback and conditional sign reversal | proved |
+| [BGS-TRACE-2484](mathematics/fixed-map/registration_trace_2484.md) | Actual coherent Planck-neighbor degree deletion in selected signed distinct-primitive complement | proved |
+| [BGS-TRACE-2483](mathematics/fixed-map/registration_trace_2483.md) | Actual Gaussian cyclic-seed depth Gram budgets and adaptive backward endpoint criterion | proved |
+| [BGS-TRACE-2482](mathematics/fixed-map/registration_trace_2482.md) | Uniform wide positive-ratio heat stability and invariant ergodic intensity | proved |
+| [BGS-TRACE-2481](mathematics/fixed-map/registration_trace_2481.md) | Actual fixed-difference critical coherent cross echo, all-long average and logarithmic uniform rate | proved |
 | [BGS-TRACE-2480](mathematics/fixed-map/registration_trace_2480.md) | Fixed positive microscopic Dyson-time retrospective Sine₂, controlled common-target injectivity and backward count-moment transfer | proved |
 | [BGS-TRACE-2479](mathematics/fixed-map/registration_trace_2479.md) | Exact flux-continuous positive Gaussian relative Weyl mark and critical all-clock interlevel correlation | proved |
 | [BGS-TRACE-2478](mathematics/fixed-map/registration_trace_2478.md) | Deterministic CMV signed block quadrature and beta-two terminal floor closure | proved |
@@ -135,15 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2476](mathematics/fixed-map/registration_trace_2476.md) | Exact signed difference-level center-relative coproduct, invariant Bell erasure and actual relative interaction obstruction | proved |
 | [BGS-TRACE-2475](mathematics/fixed-map/registration_trace_2475.md) | Exact global additive quantum-level center-relative coproduct with fully interacting dynamics and complete finite twisted deck trace decomposition | proved |
 | [BGS-TRACE-2474](mathematics/fixed-map/registration_trace_2474.md) | Canonical additive theta Cartan multiplication: exponential coisometry and actual nonzero-kick fixed-time operator-norm nonintertwining | proved |
-| [BGS-TRACE-2473](mathematics/fixed-map/registration_trace_2473.md) | Literal actual four-image phase rigidity and global selected near-equal-directed branch-mismatch cancellation on linear canonical clocks | proved |
-| [BGS-TRACE-2472](mathematics/fixed-map/registration_trace_2472.md) | Actual linear-time synchronous tensor-position support signed deletion in canonical pair and higher common-clock moments | proved |
-| [BGS-TRACE-2471](mathematics/fixed-map/registration_trace_2471.md) | Uniform actual signed Eulerian position-graph stationary bound and original zero-contrast Abel-pair support deletion | proved |
-| [BGS-TRACE-2470](mathematics/fixed-map/registration_trace_2470.md) | Exact unmeasured finite-hole character cancellation of the full positive determinant-ratio hierarchy | proved |
-| [BGS-TRACE-2469](mathematics/fixed-map/registration_trace_2469.md) | Actual signed common-origin deletion of every fixed critical Eulerian graph component by degree-one contraction and finite-rank completion polarization | proved |
-| [BGS-TRACE-2468](mathematics/fixed-map/registration_trace_2468.md) | Actual signed common-origin deletion of all simple two-cycle connected components by finite-rank completion polarization | proved |
-| [BGS-TRACE-2467](mathematics/fixed-map/registration_trace_2467.md) | Rank-uniform fermionic occupation compression gap and simultaneous raw secular mixing in the actual physical coordinate map | proved |
-| [BGS-TRACE-2466](mathematics/fixed-map/registration_trace_2466.md) | Complete directed edge graph fermionic sign determinant and compression-completed deletion of dense small-support connected components in the actual positive ratio | proved |
-| [BGS-TRACE-2465](mathematics/fixed-map/registration_trace_2465.md) | Actual all-odd scope of the original selected triangular W6 matched canonical form factor and contrast | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

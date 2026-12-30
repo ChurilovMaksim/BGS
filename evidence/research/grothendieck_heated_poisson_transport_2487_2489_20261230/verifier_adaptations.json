@@ -1,0 +1,96 @@
+{
+  "scope": "Exact original evidence files retained; explicit AST-equivalent assert to RuntimeError guards and canonical same-directory verifier import; no mathematical predicate or numerical computation changed.",
+  "adaptations": [
+    {
+      "tag": "slow-heated-1-finite_short_heat_check",
+      "original": "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/slow-heated-1-finite_short_heat_check-original-finite-short-heat-check.py.txt",
+      "original_sha256": "c42e8b55f6c9fae871522083cf3e650cf185f5ab64397e49ac7d20a385d43224",
+      "maintained": "computations/verification/verify_finite_short_heat_check.py",
+      "maintained_sha256": "297537f28adbb41aaf22a12db11a23406a83db628b60f9c8802b92563f00349d",
+      "kind": "explicit",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 1,
+          "original_bytes_retained": true
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "poisson-one-ratio-1-replay_poisson_pair_heat",
+      "original": "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/poisson-one-ratio-1-replay_poisson_pair_heat-original-replay_poisson_pair_heat.py.txt",
+      "original_sha256": "9e8cd25591bcd1632a629c72499a86ecee6133a0db4c0fe27ae3d4605c6ea49e",
+      "maintained": "computations/verification/verify_replay_poisson_pair_heat.py",
+      "maintained_sha256": "46558392caed9656d234036293d757e8b0fa3d579cd0b87bb4cd659617d4093c",
+      "kind": "explicit",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 8,
+          "original_bytes_retained": true
+        },
+        {
+          "kind": "optimizer_refusal"
+        },
+        {
+          "kind": "remove_redundant_sibling_json_write",
+          "original_line": "Path(__file__).with_suffix('.json').write_text(json.dumps(result, indent=2) + '\\n')",
+          "reason": "Original JSON identical to retained packet evidence; maintained checker uses stdout only to keep exact checkout source-clean. No mathematical predicates or numbers changed."
+        }
+      ]
+    },
+    {
+      "tag": "poisson-one-ratio-1-replay_one_ratio_heat",
+      "original": "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/poisson-one-ratio-1-replay_one_ratio_heat-original-replay_one_ratio_heat.py.txt",
+      "original_sha256": "4f4ec44f3ebea3a9101183467da08f23cda12789437739dfa66e1c9de6ffbf18",
+      "maintained": "computations/verification/verify_replay_one_ratio_heat.py",
+      "maintained_sha256": "c19c0f3e10ad8f78109efa1ae24a9dc1acd652d3f4943b691257234b8627bd7c",
+      "kind": "explicit",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 7,
+          "original_bytes_retained": true
+        },
+        {
+          "kind": "optimizer_refusal"
+        },
+        {
+          "kind": "remove_redundant_sibling_json_write",
+          "original_line": "Path(__file__).with_suffix('.json').write_text(json.dumps(res, indent=2) + '\\n')",
+          "reason": "Original JSON identical to retained packet evidence; maintained checker uses stdout only to keep exact checkout source-clean. No mathematical predicates or numbers changed."
+        }
+      ]
+    },
+    {
+      "tag": "time-average-band-1-finite_moving_diagonal_flux_check",
+      "original": "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-1-finite_moving_diagonal_flux_check-original-finite-moving-diagonal-flux-check.py.txt",
+      "original_sha256": "50fcc5b776ee41ab214369ae1ad025d40e1764102d21fb7c49524a52321936a0",
+      "maintained": "computations/verification/verify_finite_moving_diagonal_flux_check.py",
+      "maintained_sha256": "6bc07c46af3ff981a6f149d7797f3ac5a2ca9396d197a7fae46c61491a5ea6e2",
+      "kind": "explicit",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 6,
+          "original_bytes_retained": true
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "time-average-band-2-verify_native_heat_band_transport",
+      "original": "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-verify_native_heat_band_transport-original-verify_native_heat_band_transport.py.txt",
+      "original_sha256": "5c58ce9dcca19562d82eb82c65ec7580fa8dad669b22bf0ba080bdd0f70fd874",
+      "maintained": "computations/verification/verify_native_heat_band_transport.py",
+      "maintained_sha256": "5c58ce9dcca19562d82eb82c65ec7580fa8dad669b22bf0ba080bdd0f70fd874",
+      "kind": "guarded",
+      "changes": []
+    }
+  ]
+}
