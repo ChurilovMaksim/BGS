@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2373 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2436.**
-Доказано в заявленном объёме: 2302; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2383 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2446.**
+Доказано в заявленном объёме: 2312; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2446](mathematics/fixed-map/registration_trace_2446.md) | Entire actual bounded marked screened Ward family reduces to fixed signed combinations of complete Schur-projected positive ratio unmatched moments | proved |
+| [BGS-TRACE-2445](mathematics/fixed-map/registration_trace_2445.md) | Sharp positive integer Blaschke zero atom and quadratic Sine2 degree edge on every sublinear collar | proved |
+| [BGS-TRACE-2444](mathematics/fixed-map/registration_trace_2444.md) | Exact positive integer Blaschke–Schur cubic Ward degree moment and sharp unconditional convex clock floor | proved |
+| [BGS-TRACE-2443](mathematics/fixed-map/registration_trace_2443.md) | Full unprojected matched positive determinant-ratio hierarchy has a lognormal incompatibility and forced negative signed compensation | proved |
+| [BGS-TRACE-2442](mathematics/fixed-map/registration_trace_2442.md) | Finite products of shifted genuine inner functions at one radius characterize the full weak law without fractional powers | proved |
+| [BGS-TRACE-2441](mathematics/fixed-map/registration_trace_2441.md) | Explicit Sine2 Blaschke Fourier profile, full Schur reference shape and actual degree-band necessity | proved |
+| [BGS-TRACE-2440](mathematics/fixed-map/registration_trace_2440.md) | Stationary measurable Hermitian determinant laws decompose uniquely into canonical DPP and independent homogeneous Poisson defect | proved |
+| [BGS-TRACE-2439](mathematics/fixed-map/registration_trace_2439.md) | Stationary operator-defined Hermitian DPPs automatically have continuous gauge representatives | proved |
+| [BGS-TRACE-2438](mathematics/fixed-map/registration_trace_2438.md) | Stationarity of a continuous Hermitian DPP forces magnetic gauge normal form and sharp scalar pair rigidity on the line | proved |
+| [BGS-TRACE-2437](mathematics/fixed-map/registration_trace_2437.md) | Sharp single-width cubic Ward rigidity and optimal stability for translation-invariant determinantal processes | proved |
 | [BGS-TRACE-2436](mathematics/fixed-map/registration_trace_2436.md) | Actual first projected positive interior determinant ratio is a bounded sine-mixture pin | proved |
 | [BGS-TRACE-2435](mathematics/fixed-map/registration_trace_2435.md) | Entirely bounded weak-Sine2 criterion from one Laplace or void upper pin and bounded marked Ward | proved |
 | [BGS-TRACE-2434](mathematics/fixed-map/registration_trace_2434.md) | One combined signed Abel upper also pins the sine density mixture and identifies its exact cubic DC density defect | proved |
 | [BGS-TRACE-2433](mathematics/fixed-map/registration_trace_2433.md) | Uniform microscopic stability under Hardy model-space determinantal dressing of arbitrary circular spectra | proved |
 | [BGS-TRACE-2432](mathematics/fixed-map/registration_trace_2432.md) | Complete actual projected unmatched signed criterion reduces to bounded total degree with an exponential tail | proved |
 | [BGS-TRACE-2431](mathematics/fixed-map/registration_trace_2431.md) | Bounded positive Ward alone forces the sine density mixture; one positive pair Abel upper pin forces full weak Sine2 and canonical pair value | proved |
-| [BGS-TRACE-2430](mathematics/fixed-map/registration_trace_2430.md) | Paired-height positive Poisson Ward localization needs only first-count uniform integrability | proved |
-| [BGS-TRACE-2429](mathematics/fixed-map/registration_trace_2429.md) | All fixed positive Poisson moments above order two can diverge invisibly to pair energy and sub-Heisenberg queries | proved |
-| [BGS-TRACE-2428](mathematics/fixed-map/registration_trace_2428.md) | Actual phase transfer and exact weighted positive Ward bilinear identities | proved |
-| [BGS-TRACE-2427](mathematics/fixed-map/registration_trace_2427.md) | Bounded positive Poisson observations generate full screened marked Ward identities | proved |
-| [BGS-TRACE-2426](mathematics/fixed-map/registration_trace_2426.md) | The actual static exterior transfers positive cubic Ward quota through its one-body physical partial trace | proved |
-| [BGS-TRACE-2425](mathematics/fixed-map/registration_trace_2425.md) | Actual positive cubic Ward excess equals nonnegative ordinary partial-trace and time-Krylov Gram defects | proved |
-| [BGS-TRACE-2424](mathematics/fixed-map/registration_trace_2424.md) | Actual raw secular-box Ward current has complete exact own-clock feedback and seam-free strictly earlier current | proved |
-| [BGS-TRACE-2423](mathematics/fixed-map/registration_trace_2423.md) | Full finite Schur-projected native W6 matched contribution equals complete CUE interior-ratio reference | proved |
-| [BGS-TRACE-2422](mathematics/fixed-map/registration_trace_2422.md) | Exact all-probe finite Schur projector and finite-rank Sine2 interior positive ratio reference | proved |
-| [BGS-TRACE-2421](mathematics/fixed-map/registration_trace_2421.md) | Exact native triangular matched single interior determinant ratio equals its finite CUE benchmark | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

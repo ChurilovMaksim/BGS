@@ -1,0 +1,19 @@
+{
+  "baseline": "89af9749eaa746e98c307ab15759389e6ec14bcd",
+  "dependencies": [
+    "BGS-TRACE-1138 (clock rigidity)",
+    "native_schur_cauchy_blaschke_partition_occupation.md",
+    "dimension-global/native_single_radius_blaschke_fourier_full_weak_criterion_and_schur_shape.md",
+    "inverse-global/packet/native_combined_ward_positive_cubic_poisson_and_log_variance.md"
+  ],
+  "evidence": {
+    "NativePositiveIntegerBlaschkeWardFinite.lean": "ca37c34a982188589e2ec69f0e2ea45fd4450f43a0a628dcd1e7628e64313d5c",
+    "native_positive_integer_blaschke_assertion_guards.txt": "d0cb7bff7790335489182d44d20d6b7c406e19d8c46b79f9a7fc9b9b2be380ee",
+    "native_positive_integer_blaschke_checks.json": "d80420476dd81da8f0a76dbb70286af247437508eb541030ab3dbb23803d3391",
+    "native_positive_integer_blaschke_lean.txt": "6b99be8c65fa4c495b7f7f57381fefdbf4cf7ee34ab21ee646280a01297776ac",
+    "native_positive_integer_blaschke_schur_ward_and_convex_clock_floor.md": "cab56ced12c50146c600bc4f7a849518610726565eac70edf798950fb3753c33",
+    "verify_native_positive_integer_blaschke_ward.py": "5143fec51d26fa64d458c54d2d3fc63e353f6a3d7a2fa93c275fbe2d63f345c9"
+  },
+  "scope": "actual positive unmarked cubic floor and exact Fourier/Schur criteria; no native asymptotic evaluation or marked Ward convergence; general Lean arithmetic kernels; independent analytic audit pending",
+  "title": "Positive integer Blaschke\u2013Schur criterion and exact cubic Ward moment with sharp unconditional convex clock floor"
+}
