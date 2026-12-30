@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "scope": "Fresh inert plan-entrypoint comparison on exact scientific commit, no scientific verifier executed by this receipt; all previous complete-plan entries byte-identical as parsed portable argv/source/producer records, exactly one new maintained proof verifier. Hosted computation remains mandatory.",
+  "base_port_reviewed_commit": "267798f1597e7d7e01f0d7ead50cb49ff204704d",
+  "base_port_remote_commit": "b6a92a1c5a478876afe7f639796e120316d01405",
+  "base_port_tree": "616428250889579fb56e385527f7756e021fe78d",
+  "base_plan_document_sha256": "dd5eedbf0b52cb7cb744c4c12da90a47f6865177cde8260b62f2209b731a8919",
+  "base_plan_sha256": "1aa803937a3b3b3a14b0e2a5e676b587a8a368051236d13ce65132029e124f24",
+  "base_count": 2416,
+  "science_local_commit": "75e686573edeb5f89f6078034a536fcdaec149fd",
+  "science_tree": "db19093effc80ff7af539a5dab87ab8f138811f5",
+  "new_plan_document_sha256": "522ebc5d2bdf2690af8985f63c8f90c72cf230feb2f89766c127fb85ca76b0cf",
+  "new_plan_sha256": "4a06b464e9506ee738a2c0d75932e4d660b8a974756d4fed3a36db5878796c88",
+  "new_count": 2417,
+  "new_invocations": [
+    {
+      "name": "verify_native_two_port_anova",
+      "source": "computations/verification/verify_native_two_port_anova.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_native_two_port_anova.py"
+      ],
+      "producer": null
+    }
+  ]
+}
