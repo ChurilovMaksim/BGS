@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "scope": "Inert complete portable dispatch plan only, not a full hosted computation. All exact prior 2439 invocation rows remain, plus two separately reviewed standalone verification rows for the scoped retrospective theorem. Exact prior TRACE2477-2479 remote science tree; final pre-receipt exact science and local structural/strict receipt tree; newly recorded parity receipt itself is not a verifier.",
+  "prior_count": 2439,
+  "final_count": 2441,
+  "prior_plan_sha256": "3f747782331197261c15d0015d142f50338861109b15020a01e3febd5bd76c0c",
+  "final_plan_sha256": "efb62ece598a6dbdcbc239fd6cf1eb30dc4c9fd79a957bff1081b921d58fe017",
+  "pre_receipt_input_commit": "0175373a079714789474a19f49b4dc91a618ae1f",
+  "pre_receipt_source_files": 43430,
+  "pre_receipt_source_tree_sha256": "bb3a5332efdc9addc1e2d6ab50c15ee226eba0f0c28c33a1fd7d0cfb087c5aed",
+  "pre_receipt_plan_json_sha256": "75dd01828787052fe457408d7c710ba95e55378d2900ccd7ca99036f95d176c9",
+  "new_invocations": [
+    {
+      "name": "verify_native_dyson_retrospective",
+      "source": "computations/verification/verify_native_dyson_retrospective.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_native_dyson_retrospective.py"
+      ],
+      "producer": null
+    },
+    {
+      "name": "verify_native_dyson_retrospective_independent",
+      "source": "computations/verification/verify_native_dyson_retrospective_independent.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_native_dyson_retrospective_independent.py"
+      ],
+      "producer": null
+    }
+  ],
+  "all_prior_rows_exact": true,
+  "no_historical_replay_change": true
+}

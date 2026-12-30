@@ -1,0 +1,20 @@
+{
+  "files": {
+    "groth-next/audit_exact_signed_difference_level_coproduct_bell_erasure.md": "703c7697964e4c0ea4e898d1b04044dfc847ff05ba27ebd7a321c59dfc787a22",
+    "inverse-global/signed-coproduct-recovered/NativeSignedDifferenceLevelCoproductFinite.lean": "0b55657cac79b3c181c2ff5c24dd0078947398f6cd3e29d54153f279b46aa718",
+    "inverse-global/signed-coproduct-recovered/finite-recovered.json": "9e0ef67cea1f6b1a6253f5e82ccbc678ba862cab2490be7b5ef072e01e1b8cb9",
+    "inverse-global/signed-coproduct-recovered/guard-recovered.json": "031ada5c9ca6411bf94a95ea282792892bc54fcb6f62fb00ebe3ee8d2f89005a",
+    "inverse-global/signed-coproduct-recovered/lean-recovered.log": "c5ad71b49749d09c7e27a0582f75ede11654fb500ac3a8252eeddb51f8fd6039",
+    "inverse-global/signed-coproduct-recovered/verify_native_signed_difference_level_coproduct.py": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13",
+    "inverse-global/signed-coproduct/native_exact_signed_difference_level_coproduct_and_bell_erasure.md": "97c4e97d4dd7c8bd73b03f78105aca2b7c1117c684bab9a397dfef99516d8e68"
+  },
+  "fresh_replay_command": "OPENBLAS_NUM_THREADS=1 python verify_native_signed_difference_level_coproduct.py",
+  "guard_status": "20 exact diagnostics verified normal/-O/-OO/PYTHONOPTIMIZE=1,2; optimization modes intentionally refuse",
+  "lean_replay_command": "R=$PWD; export LEAN_PATH=$(find \"$R/verify-new/lean-baseline/.lake/packages\" -path \"*/.lake/build/lib/lean\" -type d|paste -sd:); \"$R/verify-new/tools/lean-4.33.1-linux/bin/lean\" inverse-global/signed-coproduct-recovered/NativeSignedDifferenceLevelCoproductFinite.lean",
+  "lean_status": "PASS, restored Lean4.33.1 + Mathlib v4.33.1 environment, 11 kernels, standard axioms only, compiler exit 0 with no warnings",
+  "lost_original_manifest_sha256": "ee83eae6c3483ae1500c796ed17bcb4ad13fb47eb3f9722a4c504066eb054c96",
+  "not_a_recovered_original_manifest": true,
+  "partial_manifest_sha256": "197e8b11e373544ab30f38df605daeb7c7a47530652eb43bfb72494b983a5243",
+  "raw_commit": "87f33896acb4413daf26bf915e342fc4e931cee0",
+  "status": "FRESH_RECONSTITUTION_PASS: exact recovered proof + exact independent analytic audit, new exact/numerical finite replay and 20 adverse guards PASS, fresh restored Lean4.33.1 compiler PASS on 11 bounded algebra kernels; not the original lost manifest"
+}

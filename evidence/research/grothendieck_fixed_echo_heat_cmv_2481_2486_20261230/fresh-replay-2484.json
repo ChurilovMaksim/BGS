@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2484",
+    "path": "computations/verification/verify_native_coherent_mask_deletion.py",
+    "sha256": "e8dc1569f42822533eb19f84089add4a9734519e60ab5e5725c87928816ffc38",
+    "mode": "positive-normal-mask-verify_native_coherent_mask_deletion",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"cases\": [{\"coherent_trace_error\": 4.450673028270728e-16, \"n\": 3}, {\"coherent_trace_error\": 8.88261425050294e-16, \"n\": 5}, {\"coherent_trace_error\": 2.6645352591003887e-15, \"n\": 7}, {\"coherent_trace_error\": 3.552713678800501e-15, \"n\": 9}, {\"coherent_trace_error\": 2.6646798154688044e-15, \"n\": 13}, {\"actual_NONLITERAL_tau\": 0.002, \"coherent_trace_error\": 2.6645352591003887e-15, \"n\": 7}], \"scope\": \"arbitrary explicit finite U checks of exact frame/operator/mask normalization; actual asymptotic analytic G1 and Egorov not finite asserted\"}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2484",
+    "path": "computations/verification/verify_native_coherent_mask_deletion.py",
+    "sha256": "e8dc1569f42822533eb19f84089add4a9734519e60ab5e5725c87928816ffc38",
+    "mode": "positive-repeat-mask-verify_native_coherent_mask_deletion",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"cases\": [{\"coherent_trace_error\": 4.450673028270728e-16, \"n\": 3}, {\"coherent_trace_error\": 8.88261425050294e-16, \"n\": 5}, {\"coherent_trace_error\": 2.6645352591003887e-15, \"n\": 7}, {\"coherent_trace_error\": 3.552713678800501e-15, \"n\": 9}, {\"coherent_trace_error\": 2.6646798154688044e-15, \"n\": 13}, {\"actual_NONLITERAL_tau\": 0.002, \"coherent_trace_error\": 2.6645352591003887e-15, \"n\": 7}], \"scope\": \"arbitrary explicit finite U checks of exact frame/operator/mask normalization; actual asymptotic analytic G1 and Egorov not finite asserted\"}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2484",
+    "path": "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/mask-verify_native_coherent_mask_deletion-original-verify_native_coherent_mask_deletion.py.txt",
+    "sha256": "b44cf0048f2a1b183942e7d7b1fde564f49d0717c2f93f9328e8bb3ea6b828de",
+    "mode": "original-normal-mask-verify_native_coherent_mask_deletion",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"cases\": [{\"coherent_trace_error\": 4.450673028270728e-16, \"n\": 3}, {\"coherent_trace_error\": 8.88261425050294e-16, \"n\": 5}, {\"coherent_trace_error\": 2.6645352591003887e-15, \"n\": 7}, {\"coherent_trace_error\": 3.552713678800501e-15, \"n\": 9}, {\"coherent_trace_error\": 2.6646798154688044e-15, \"n\": 13}, {\"actual_NONLITERAL_tau\": 0.002, \"coherent_trace_error\": 2.6645352591003887e-15, \"n\": 7}], \"scope\": \"arbitrary explicit finite U checks of exact frame/operator/mask normalization; actual asymptotic analytic G1 and Egorov not finite asserted\"}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2484",
+    "path": "computations/verification/verify_native_coherent_mask_deletion.py",
+    "sha256": "e8dc1569f42822533eb19f84089add4a9734519e60ab5e5725c87928816ffc38",
+    "mode": "optimizer-refusal-mask-verify_native_coherent_mask_deletion-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_coherent_mask_deletion.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2484",
+    "path": "computations/verification/verify_native_coherent_mask_deletion.py",
+    "sha256": "e8dc1569f42822533eb19f84089add4a9734519e60ab5e5725c87928816ffc38",
+    "mode": "optimizer-refusal-mask-verify_native_coherent_mask_deletion-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_coherent_mask_deletion.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2484",
+    "path": "computations/verification/verify_native_coherent_mask_deletion.py",
+    "sha256": "e8dc1569f42822533eb19f84089add4a9734519e60ab5e5725c87928816ffc38",
+    "mode": "optimizer-refusal-mask-verify_native_coherent_mask_deletion-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_coherent_mask_deletion.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2484",
+    "path": "computations/verification/verify_native_coherent_mask_deletion.py",
+    "sha256": "e8dc1569f42822533eb19f84089add4a9734519e60ab5e5725c87928816ffc38",
+    "mode": "optimizer-refusal-mask-verify_native_coherent_mask_deletion-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_coherent_mask_deletion.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2484",
+    "path": "formalization/Bgs/NativeCoherentMaskDeletionFinite.lean",
+    "sha256": "f4a8ce87dca9e5577857786609ee24ec0c15dcb500289e4660a28c3a17fc973d",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'coherent_mask_half_lift' depends on axioms: [propext, Classical.choice, Quot.sound]\n'coherent_mask_gaussian_complete_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n'coherent_mask_cauchy_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'coherent_mask_rank_one_norm' depends on axioms: [propext, Classical.choice, Quot.sound]\n'coherent_mask_dirichlet_scale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'coherent_mask_fejer_weight' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  }
+]

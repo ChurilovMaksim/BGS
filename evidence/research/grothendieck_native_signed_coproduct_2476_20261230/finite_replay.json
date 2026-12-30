@@ -1,0 +1,256 @@
+{
+  "scope": "Fresh exact reconstructed maintained finite algorithm after recovery; normal byte-identical repeat, 20 exact adverse/optimization guards, optimized import and injected false predicate; 11 bounded Lean kernels. Original lost manifest not claimed. No analytic or physical asymptotic proof established by a run.",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "runs": [
+    {
+      "claim": "BGS-TRACE-2476",
+      "path": "computations/verification/verify_native_signed_difference_level_coproduct.py",
+      "sha256": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13",
+      "mode": "positive-normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"FRESH_RECONSTITUTION\": true, \"exact_counts\": {\"center_char\": 224, \"crt\": 864, \"deck\": 1068, \"grid\": 3664, \"invalid\": 25960, \"metric\": 500, \"parity\": 500, \"phase\": 36640}, \"finite_nonliteral_numeric_cases\": [{\"K\": 2, \"M\": 1, \"N\": 3, \"NONLITERAL_kick\": 7.556299350559077e-15, \"R\": 6, \"bare\": 7.54665883497219e-15, \"bell_error\": 1.1102230246251565e-16, \"cross_trace\": 1.0827947729762685e-14, \"generator\": 1.1990427881035561e-14}, {\"K\": 2, \"M\": 3, \"N\": 5, \"NONLITERAL_kick\": 3.3037229185658595e-14, \"R\": 30, \"bare\": 3.3037076663154696e-14, \"bell_error\": 1.1102230246251565e-16, \"cross_trace\": 1.237058384369581e-13, \"generator\": 4.6185339935702576e-14}, {\"K\": 4, \"M\": 3, \"N\": 7, \"NONLITERAL_kick\": 3.844319563991859e-14, \"R\": 84, \"bare\": 3.837228718865464e-14, \"bell_error\": 3.3306690738754696e-16, \"cross_trace\": 1.0869576706337324e-13, \"generator\": 8.881784768986701e-14}, {\"K\": 2, \"M\": 5, \"N\": 7, \"NONLITERAL_kick\": 5.171734198599409e-14, \"R\": 70, \"bare\": 5.172601186607805e-14, \"bell_error\": 5.551115123125783e-16, \"cross_trace\": 1.7274718677073342e-12, \"generator\": 2.7133853453017406e-13}, {\"K\": 6, \"M\": 3, \"N\": 9, \"NONLITERAL_kick\": 1.9048035889147264e-14, \"R\": 18, \"bare\": 1.9031067707850276e-14, \"bell_error\": null, \"cross_trace\": 4.764606543553914e-14, \"generator\": 5.462428146953204e-14}, {\"K\": 2, \"M\": 7, \"N\": 9, \"NONLITERAL_kick\": 7.271240826663815e-14, \"R\": 126, \"bare\": 7.277900658742715e-14, \"bell_error\": 3.3306690738754696e-16, \"cross_trace\": 4.671356223607528e-13, \"generator\": 4.3076653478101205e-13}], \"logical_generator_checks\": [{\"M\": 21, \"N\": 23, \"centered_HS_error\": 1.7053025658242404e-13}, {\"M\": 29, \"N\": 31, \"centered_HS_error\": 1.1368683772161603e-13}, {\"M\": 39, \"N\": 41, \"centered_HS_error\": 9.094947017729282e-13}]}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2476",
+      "path": "computations/verification/verify_native_signed_difference_level_coproduct.py",
+      "sha256": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13",
+      "mode": "positive-repeat",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"FRESH_RECONSTITUTION\": true, \"exact_counts\": {\"center_char\": 224, \"crt\": 864, \"deck\": 1068, \"grid\": 3664, \"invalid\": 25960, \"metric\": 500, \"parity\": 500, \"phase\": 36640}, \"finite_nonliteral_numeric_cases\": [{\"K\": 2, \"M\": 1, \"N\": 3, \"NONLITERAL_kick\": 7.556299350559077e-15, \"R\": 6, \"bare\": 7.54665883497219e-15, \"bell_error\": 1.1102230246251565e-16, \"cross_trace\": 1.0827947729762685e-14, \"generator\": 1.1990427881035561e-14}, {\"K\": 2, \"M\": 3, \"N\": 5, \"NONLITERAL_kick\": 3.3037229185658595e-14, \"R\": 30, \"bare\": 3.3037076663154696e-14, \"bell_error\": 1.1102230246251565e-16, \"cross_trace\": 1.237058384369581e-13, \"generator\": 4.6185339935702576e-14}, {\"K\": 4, \"M\": 3, \"N\": 7, \"NONLITERAL_kick\": 3.844319563991859e-14, \"R\": 84, \"bare\": 3.837228718865464e-14, \"bell_error\": 3.3306690738754696e-16, \"cross_trace\": 1.0869576706337324e-13, \"generator\": 8.881784768986701e-14}, {\"K\": 2, \"M\": 5, \"N\": 7, \"NONLITERAL_kick\": 5.171734198599409e-14, \"R\": 70, \"bare\": 5.172601186607805e-14, \"bell_error\": 5.551115123125783e-16, \"cross_trace\": 1.7274718677073342e-12, \"generator\": 2.7133853453017406e-13}, {\"K\": 6, \"M\": 3, \"N\": 9, \"NONLITERAL_kick\": 1.9048035889147264e-14, \"R\": 18, \"bare\": 1.9031067707850276e-14, \"bell_error\": null, \"cross_trace\": 4.764606543553914e-14, \"generator\": 5.462428146953204e-14}, {\"K\": 2, \"M\": 7, \"N\": 9, \"NONLITERAL_kick\": 7.271240826663815e-14, \"R\": 126, \"bare\": 7.277900658742715e-14, \"bell_error\": 3.3306690738754696e-16, \"cross_trace\": 4.671356223607528e-13, \"generator\": 4.3076653478101205e-13}], \"logical_generator_checks\": [{\"M\": 21, \"N\": 23, \"centered_HS_error\": 1.7053025658242404e-13}, {\"M\": 29, \"N\": 31, \"centered_HS_error\": 1.1368683772161603e-13}, {\"M\": 39, \"N\": 41, \"centered_HS_error\": 9.094947017729282e-13}]}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2476",
+      "path": "computations/verification/verify_native_signed_difference_level_coproduct.py",
+      "sha256": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13",
+      "mode": "adverse-metric-normal",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 197, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 189, in adverse\n    if case=='metric':check_metric(7,3,True)\n                      ^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 19, in check_metric\n    req(N-M==K and N*a-M*b==0 and N*a*a-M*b*b==(-R if not bad else R),\"signed weighted metric\")\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 13, in req\n    if not b: raise RuntimeError(str(tag))\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: signed weighted metric\n"
+    },
+    {
+      "claim": "BGS-TRACE-2476",
+      "path": "computations/verification/verify_native_signed_difference_level_coproduct.py",
+      "sha256": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13",
+      "mode": "adverse-grid-normal",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 197, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 190, in adverse\n    elif case=='grid':mapper(7,3,1,1,True)\n                      ^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 27, in mapper\n    req(v==all(y.denominator==1 for y in xx),\"valid grid congruence\")\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 13, in req\n    if not b: raise RuntimeError(str(tag))\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: valid grid congruence\n"
+    },
+    {
+      "claim": "BGS-TRACE-2476",
+      "path": "computations/verification/verify_native_signed_difference_level_coproduct.py",
+      "sha256": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13",
+      "mode": "adverse-shift-normal",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 197, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 191, in adverse\n    elif case=='shift':check_covariance(7,3,0,0,0,1,1,True)\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 39, in check_covariance\n    req(tuple(want)==xx,\"signed source shift\")\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 13, in req\n    if not b: raise RuntimeError(str(tag))\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: signed source shift\n"
+    },
+    {
+      "claim": "BGS-TRACE-2476",
+      "path": "computations/verification/verify_native_signed_difference_level_coproduct.py",
+      "sha256": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13",
+      "mode": "adverse-deck-normal",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 197, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 192, in adverse\n    elif case=='deck':check_deck(7,3,0,0,True)\n                      ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 47, in check_deck\n    req(x==mapper(N,M,*y),\"deck invariant fiber\")\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 13, in req\n    if not b: raise RuntimeError(str(tag))\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: deck invariant fiber\n"
+    },
+    {
+      "claim": "BGS-TRACE-2476",
+      "path": "computations/verification/verify_native_signed_difference_level_coproduct.py",
+      "sha256": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13",
+      "mode": "adverse-metric-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2476",
+      "path": "computations/verification/verify_native_signed_difference_level_coproduct.py",
+      "sha256": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13",
+      "mode": "adverse-grid-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2476",
+      "path": "computations/verification/verify_native_signed_difference_level_coproduct.py",
+      "sha256": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13",
+      "mode": "adverse-shift-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2476",
+      "path": "computations/verification/verify_native_signed_difference_level_coproduct.py",
+      "sha256": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13",
+      "mode": "adverse-deck-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2476",
+      "path": "computations/verification/verify_native_signed_difference_level_coproduct.py",
+      "sha256": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13",
+      "mode": "adverse-metric-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2476",
+      "path": "computations/verification/verify_native_signed_difference_level_coproduct.py",
+      "sha256": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13",
+      "mode": "adverse-grid-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2476",
+      "path": "computations/verification/verify_native_signed_difference_level_coproduct.py",
+      "sha256": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13",
+      "mode": "adverse-shift-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2476",
+      "path": "computations/verification/verify_native_signed_difference_level_coproduct.py",
+      "sha256": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13",
+      "mode": "adverse-deck-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2476",
+      "path": "computations/verification/verify_native_signed_difference_level_coproduct.py",
+      "sha256": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13",
+      "mode": "adverse-metric-env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2476",
+      "path": "computations/verification/verify_native_signed_difference_level_coproduct.py",
+      "sha256": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13",
+      "mode": "adverse-grid-env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2476",
+      "path": "computations/verification/verify_native_signed_difference_level_coproduct.py",
+      "sha256": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13",
+      "mode": "adverse-shift-env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2476",
+      "path": "computations/verification/verify_native_signed_difference_level_coproduct.py",
+      "sha256": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13",
+      "mode": "adverse-deck-env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2476",
+      "path": "computations/verification/verify_native_signed_difference_level_coproduct.py",
+      "sha256": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13",
+      "mode": "adverse-metric-env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2476",
+      "path": "computations/verification/verify_native_signed_difference_level_coproduct.py",
+      "sha256": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13",
+      "mode": "adverse-grid-env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2476",
+      "path": "computations/verification/verify_native_signed_difference_level_coproduct.py",
+      "sha256": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13",
+      "mode": "adverse-shift-env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2476",
+      "path": "computations/verification/verify_native_signed_difference_level_coproduct.py",
+      "sha256": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13",
+      "mode": "adverse-deck-env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2476",
+      "path": "computations/verification/verify_native_signed_difference_level_coproduct.py",
+      "sha256": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13",
+      "mode": "guard-import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_native_signed_difference_level_coproduct.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2476",
+      "path": "computations/verification/verify_native_signed_difference_level_coproduct.py",
+      "sha256": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_signed_difference_level_coproduct.py\", line 14, in <module>\n    req(False,\"injected false predicate\")\n  File \"<isolated-test>/verify_native_signed_difference_level_coproduct.py\", line 13, in req\n    if not b: raise RuntimeError(str(tag))\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: injected false predicate\n"
+    },
+    {
+      "claim": "BGS-TRACE-2476",
+      "path": "formalization/Bgs/NativeSignedDifferenceLevelCoproductFinite.lean",
+      "sha256": "0b55657cac79b3c181c2ff5c24dd0078947398f6cd3e29d54153f279b46aa718",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'signed_coproduct_weighted_orthogonality' depends on axioms: [propext, Classical.choice, Quot.sound]\n'signed_coproduct_inverse_metric' depends on axioms: [propext, Classical.choice, Quot.sound]\n'signed_coproduct_dimension_identity' depends on axioms: [propext, Quot.sound]\n'signed_coproduct_weighted_deck' depends on axioms: [propext, Quot.sound]\n'signed_coproduct_validity_grid' depends on axioms: [propext, Quot.sound]\n'signed_coproduct_deck_fiber' depends on axioms: [propext, Quot.sound]\n'signed_coproduct_ordinary_half_positive_shift' depends on axioms: [propext, Classical.choice, Quot.sound]\n'signed_coproduct_ordinary_half_negative_shift' depends on axioms: [propext, Classical.choice, Quot.sound]\n'signed_coproduct_adjacency_crt_parity' depends on axioms: [propext, Quot.sound]\n'signed_coproduct_scalar_polar' depends on axioms: [propext, Classical.choice, Quot.sound]\n'signed_coproduct_scalar_mode_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    }
+  ]
+}

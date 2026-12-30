@@ -1,0 +1,10 @@
+Finite replay (Python/mpmath at 65 digits and SymPy):
+dual checks 180 max discrepancy 1.14235271e-63
+global complex-b modulus checks 3000 PASS
+symbolic flat-at-positive-time comparator PDE PASS
+screened pair stress checks 2000 max finite weighted ratio 74.3661873
+Exit 0. No sampled bound asserted universal.
+
+Lean (4.33.1, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6) with Mathlib v4.33.1 baseline:
+NativeMicroscopicDysonDualFinite.lean compiled (exit 0; no warnings or errors).
+Seven finite real-algebra lemmas only. No formalization of radial differential operators, stochastic processes, complex analyticity, singular-force bounds, or limits.

@@ -55,7 +55,14 @@ A[i,(i+1)%n]=(-3-4j)/1000*env(i+pow(2,-1,n));A[(i+1)%n,i]=np.conj(A[i,(i+1)%n]);
 ms=np.arange((5*n+3)//4,7*n//4+1);w=16*np.maximum(0,1-4*np.abs(ms/n-1.5))**2;budget=sum(w);B=1.75*(max(av)-min(av))+.01
 V0=float(F(60072000,2825761));
 def vf(h):
- ev=la.eigvals(np.exp(1j*h*av/n)[:,None]*U);return float(w@abs(np.mean(ev[None,:]**ms[:,None],axis=1))**2)
+ # Trace-power identity avoids amplification of rounded eigenvalues by large powers.
+ V=np.exp(1j*h*av/n)[:,None]*U
+ P=np.linalg.matrix_power(V,int(ms[0])); traces=[]
+ prev=int(ms[0])
+ for m in ms:
+  for _ in range(prev,int(m)):P=P@V
+  traces.append(np.trace(P)/n);prev=int(m)
+ return float(w@abs(np.array(traces))**2)
 assert abs(vf(0)-V0)<2e-12
 leg,weights=leggauss(9);out=[]
 for R in (.27,.75):

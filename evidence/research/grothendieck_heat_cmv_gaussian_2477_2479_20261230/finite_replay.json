@@ -1,0 +1,587 @@
+{
+  "scope": "Fresh maintained/recovered original numerical replay + independent replay, exact optimizer controls and actual mutated predicates, bounded Lean only. First run all predicates/Lean processes passed, but the receipt collector correctly rejected absent print-axioms output on original heat Lean; rerun additionally compiles exact source with appended inspection-only stdin print commands. Explicit-only independent scripts tested normal and -OO; main adapted guards tested all four optimize modes. No analytic proof inferred. Original source-specific runs use same environment for exact equality; historical numeric receipts retained separately.",
+  "runs": [
+    {
+      "claim": "BGS-TRACE-2477",
+      "path": "computations/verification/verify_native_microscopic_dyson_dual.py",
+      "sha256": "139759086df3b8098d665311fc1961de20a36f22a6767655294bec0395218c8e",
+      "mode": "positive-normal-heat",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "dual checks 180 max discrepancy 1.14235271e-63\nglobal complex-b modulus checks 3000 PASS\nsymbolic flat-at-positive-time comparator PDE PASS\nscreened pair stress checks 2000 max finite weighted ratio 74.3661873\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2477",
+      "path": "computations/verification/verify_native_microscopic_dyson_dual.py",
+      "sha256": "139759086df3b8098d665311fc1961de20a36f22a6767655294bec0395218c8e",
+      "mode": "positive-repeat-heat",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "dual checks 180 max discrepancy 1.14235271e-63\nglobal complex-b modulus checks 3000 PASS\nsymbolic flat-at-positive-time comparator PDE PASS\nscreened pair stress checks 2000 max finite weighted ratio 74.3661873\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2477",
+      "path": "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/heat-original-heat-transfer-global-check.py.txt",
+      "sha256": "b509295d14435e14200f28b75f92761f3a32b585bfe024808634c83bfeda96ab",
+      "mode": "original-normal-heat",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "dual checks 180 max discrepancy 1.14235271e-63\nglobal complex-b modulus checks 3000 PASS\nsymbolic flat-at-positive-time comparator PDE PASS\nscreened pair stress checks 2000 max finite weighted ratio 74.3661873\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2477",
+      "path": "computations/verification/verify_native_microscopic_dyson_dual.py",
+      "sha256": "139759086df3b8098d665311fc1961de20a36f22a6767655294bec0395218c8e",
+      "mode": "opt-heat-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_microscopic_dyson_dual.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2477",
+      "path": "computations/verification/verify_native_microscopic_dyson_dual.py",
+      "sha256": "139759086df3b8098d665311fc1961de20a36f22a6767655294bec0395218c8e",
+      "mode": "opt-heat-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_microscopic_dyson_dual.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2477",
+      "path": "computations/verification/verify_native_microscopic_dyson_dual.py",
+      "sha256": "139759086df3b8098d665311fc1961de20a36f22a6767655294bec0395218c8e",
+      "mode": "opt-heat-env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_microscopic_dyson_dual.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2477",
+      "path": "computations/verification/verify_native_microscopic_dyson_dual.py",
+      "sha256": "139759086df3b8098d665311fc1961de20a36f22a6767655294bec0395218c8e",
+      "mode": "opt-heat-env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_microscopic_dyson_dual.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2477",
+      "path": "computations/verification/verify_native_microscopic_dyson_dual.py",
+      "sha256": "139759086df3b8098d665311fc1961de20a36f22a6767655294bec0395218c8e",
+      "mode": "mutant-heat",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_microscopic_dyson_dual.py\", line 27, in <module>\n    raise RuntimeError(mx)\nRuntimeError: 1.1423527134924501957319497083932997660569273374150110711104945845e-63\n"
+    },
+    {
+      "claim": "BGS-TRACE-2477",
+      "path": "computations/verification/verify_native_microscopic_dyson_dual_independent.py",
+      "sha256": "9610d658f61acaf84f4bda8f5193d29457aa22b6d11645f9523fcf834b0e99cc",
+      "mode": "positive-normal-heat-independent",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"cauchy_integrals\": 24, \"dual_cases\": 216, \"dual_max_relative\": \"3.226203088e-55\", \"ratio_max_relative\": \"5.298849244e-53\"}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2477",
+      "path": "computations/verification/verify_native_microscopic_dyson_dual_independent.py",
+      "sha256": "9610d658f61acaf84f4bda8f5193d29457aa22b6d11645f9523fcf834b0e99cc",
+      "mode": "opt-heat-independent-OO",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"cauchy_integrals\": 24, \"dual_cases\": 216, \"dual_max_relative\": \"3.226203088e-55\", \"ratio_max_relative\": \"5.298849244e-53\"}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2477",
+      "path": "computations/verification/verify_native_microscopic_dyson_dual_independent.py",
+      "sha256": "9610d658f61acaf84f4bda8f5193d29457aa22b6d11645f9523fcf834b0e99cc",
+      "mode": "mutant-heat-independent",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_microscopic_dyson_dual_independent.py\", line 25, in <module>\n    if True:raise RuntimeError(('dual',N,p,err))\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: ('dual', 3, 1, mpf('2.851034170001662797472111121114477366577643951569956487108485e-59'))\n"
+    },
+    {
+      "claim": "BGS-TRACE-2477",
+      "path": "formalization/Bgs/NativeMicroscopicDysonDualFinite.lean",
+      "sha256": "4ec0b210e8eddf7134f55768f8e88b1d254b9c065d5da5da17d53e9b155f4e1d",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2477",
+      "path": "formalization/Bgs/NativeMicroscopicDysonDualFinite.lean",
+      "sha256": "4ec0b210e8eddf7134f55768f8e88b1d254b9c065d5da5da17d53e9b155f4e1d",
+      "mode": "lean-axiom-probe",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativeMicroscopicDysonDualFinite.pair_recombine' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeMicroscopicDysonDualFinite.charged_second' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeMicroscopicDysonDualFinite.cross_probe' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeMicroscopicDysonDualFinite.centroid_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeMicroscopicDysonDualFinite.centroid_principal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeMicroscopicDysonDualFinite.balanced_constants' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeMicroscopicDysonDualFinite.heat_clock_translate' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "exact_appended_probe": "#print axioms Bgs.NativeMicroscopicDysonDualFinite.pair_recombine\n#print axioms Bgs.NativeMicroscopicDysonDualFinite.charged_second\n#print axioms Bgs.NativeMicroscopicDysonDualFinite.cross_probe\n#print axioms Bgs.NativeMicroscopicDysonDualFinite.centroid_pair\n#print axioms Bgs.NativeMicroscopicDysonDualFinite.centroid_principal\n#print axioms Bgs.NativeMicroscopicDysonDualFinite.balanced_constants\n#print axioms Bgs.NativeMicroscopicDysonDualFinite.heat_clock_translate\n",
+      "probe_input_sha256": "5b44df74d6c49b32c80c7def1946ff142cdbce36d952e1aa271d39d509dbaec4"
+    },
+    {
+      "claim": "BGS-TRACE-2478",
+      "path": "computations/verification/verify_deterministic_cmv_block_closure.py",
+      "sha256": "964d53555a5a8cf3417ab92ecdb9e33d688280a7baa2be6005b82496855acd33",
+      "mode": "positive-normal-cmv",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"scope\": \"synthetic fixed coefficients: finite algebra/phase checks only; no native inference\",\n  \"blocks\": [\n    {\n      \"N\": 127,\n      \"L\": 4,\n      \"amp\": 0.04436782547080569,\n      \"mesh\": 16384,\n      \"blocks\": 26,\n      \"quad_identity_max\": 1.249000902703301e-16,\n      \"block_remainder_scaled_max\": 6.007526231968019,\n      \"unmarked_Hardy_max\": 5.757910425492603e-18,\n      \"marked_square_scaled_max\": 0.000429272435181282,\n      \"unmarked_variance_area_scaled_max\": 0.0023696638436305354,\n      \"mean_lift_maxerr\": 6.217248937900877e-15\n    },\n    {\n      \"N\": 511,\n      \"L\": 6,\n      \"amp\": 0.02211869776019044,\n      \"mesh\": 16384,\n      \"blocks\": 68,\n      \"quad_identity_max\": 2.3071822230491534e-16,\n      \"block_remainder_scaled_max\": 5.360423402017021,\n      \"unmarked_Hardy_max\": 2.3954830704311307e-17,\n      \"marked_square_scaled_max\": 0.0003611645447649969,\n      \"unmarked_variance_area_scaled_max\": 0.004128086139933365,\n      \"mean_lift_maxerr\": 7.638334409421077e-14\n    },\n    {\n      \"N\": 1023,\n      \"L\": 8,\n      \"amp\": 0.01563263498701806,\n      \"mesh\": 16384,\n      \"blocks\": 103,\n      \"quad_identity_max\": 1.9212062496443139e-16,\n      \"block_remainder_scaled_max\": 4.62080157509355,\n      \"unmarked_Hardy_max\": 1.1301091477741505e-12,\n      \"marked_square_scaled_max\": 0.0008720564008067205,\n      \"unmarked_variance_area_scaled_max\": 0.0021744296204190554,\n      \"mean_lift_maxerr\": 2.8776980798284058e-12\n    }\n  ],\n  \"terminal\": [\n    {\n      \"N\": 11,\n      \"mesh\": 32768,\n      \"pointwise_cases\": 2097152,\n      \"min_integrated_bound_slack\": 0.5600517194279641,\n      \"terminal_lift_mean_maxerr\": 8.881784197001252e-16\n    },\n    {\n      \"N\": 31,\n      \"mesh\": 32768,\n      \"pointwise_cases\": 2097152,\n      \"min_integrated_bound_slack\": 0.5597465436467141,\n      \"terminal_lift_mean_maxerr\": 2.220446049250313e-15\n    },\n    {\n      \"N\": 71,\n      \"mesh\": 32768,\n      \"pointwise_cases\": 2097152,\n      \"min_integrated_bound_slack\": 0.5558406017885653,\n      \"terminal_lift_mean_maxerr\": 1.3717851854444518e-07\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2478",
+      "path": "computations/verification/verify_deterministic_cmv_block_closure.py",
+      "sha256": "964d53555a5a8cf3417ab92ecdb9e33d688280a7baa2be6005b82496855acd33",
+      "mode": "positive-repeat-cmv",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"scope\": \"synthetic fixed coefficients: finite algebra/phase checks only; no native inference\",\n  \"blocks\": [\n    {\n      \"N\": 127,\n      \"L\": 4,\n      \"amp\": 0.04436782547080569,\n      \"mesh\": 16384,\n      \"blocks\": 26,\n      \"quad_identity_max\": 1.249000902703301e-16,\n      \"block_remainder_scaled_max\": 6.007526231968019,\n      \"unmarked_Hardy_max\": 5.757910425492603e-18,\n      \"marked_square_scaled_max\": 0.000429272435181282,\n      \"unmarked_variance_area_scaled_max\": 0.0023696638436305354,\n      \"mean_lift_maxerr\": 6.217248937900877e-15\n    },\n    {\n      \"N\": 511,\n      \"L\": 6,\n      \"amp\": 0.02211869776019044,\n      \"mesh\": 16384,\n      \"blocks\": 68,\n      \"quad_identity_max\": 2.3071822230491534e-16,\n      \"block_remainder_scaled_max\": 5.360423402017021,\n      \"unmarked_Hardy_max\": 2.3954830704311307e-17,\n      \"marked_square_scaled_max\": 0.0003611645447649969,\n      \"unmarked_variance_area_scaled_max\": 0.004128086139933365,\n      \"mean_lift_maxerr\": 7.638334409421077e-14\n    },\n    {\n      \"N\": 1023,\n      \"L\": 8,\n      \"amp\": 0.01563263498701806,\n      \"mesh\": 16384,\n      \"blocks\": 103,\n      \"quad_identity_max\": 1.9212062496443139e-16,\n      \"block_remainder_scaled_max\": 4.62080157509355,\n      \"unmarked_Hardy_max\": 1.1301091477741505e-12,\n      \"marked_square_scaled_max\": 0.0008720564008067205,\n      \"unmarked_variance_area_scaled_max\": 0.0021744296204190554,\n      \"mean_lift_maxerr\": 2.8776980798284058e-12\n    }\n  ],\n  \"terminal\": [\n    {\n      \"N\": 11,\n      \"mesh\": 32768,\n      \"pointwise_cases\": 2097152,\n      \"min_integrated_bound_slack\": 0.5600517194279641,\n      \"terminal_lift_mean_maxerr\": 8.881784197001252e-16\n    },\n    {\n      \"N\": 31,\n      \"mesh\": 32768,\n      \"pointwise_cases\": 2097152,\n      \"min_integrated_bound_slack\": 0.5597465436467141,\n      \"terminal_lift_mean_maxerr\": 2.220446049250313e-15\n    },\n    {\n      \"N\": 71,\n      \"mesh\": 32768,\n      \"pointwise_cases\": 2097152,\n      \"min_integrated_bound_slack\": 0.5558406017885653,\n      \"terminal_lift_mean_maxerr\": 1.3717851854444518e-07\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2478",
+      "path": "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/cmv-original-replay_cmv_block_closure.py.txt",
+      "sha256": "4535c59a1633de1e78b31892a9a905a3e479ef93e6a136dc8b5a5dad803c3280",
+      "mode": "original-normal-cmv",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"scope\": \"synthetic fixed coefficients: finite algebra/phase checks only; no native inference\",\n  \"blocks\": [\n    {\n      \"N\": 127,\n      \"L\": 4,\n      \"amp\": 0.04436782547080569,\n      \"mesh\": 16384,\n      \"blocks\": 26,\n      \"quad_identity_max\": 1.249000902703301e-16,\n      \"block_remainder_scaled_max\": 6.007526231968019,\n      \"unmarked_Hardy_max\": 5.757910425492603e-18,\n      \"marked_square_scaled_max\": 0.000429272435181282,\n      \"unmarked_variance_area_scaled_max\": 0.0023696638436305354,\n      \"mean_lift_maxerr\": 6.217248937900877e-15\n    },\n    {\n      \"N\": 511,\n      \"L\": 6,\n      \"amp\": 0.02211869776019044,\n      \"mesh\": 16384,\n      \"blocks\": 68,\n      \"quad_identity_max\": 2.3071822230491534e-16,\n      \"block_remainder_scaled_max\": 5.360423402017021,\n      \"unmarked_Hardy_max\": 2.3954830704311307e-17,\n      \"marked_square_scaled_max\": 0.0003611645447649969,\n      \"unmarked_variance_area_scaled_max\": 0.004128086139933365,\n      \"mean_lift_maxerr\": 7.638334409421077e-14\n    },\n    {\n      \"N\": 1023,\n      \"L\": 8,\n      \"amp\": 0.01563263498701806,\n      \"mesh\": 16384,\n      \"blocks\": 103,\n      \"quad_identity_max\": 1.9212062496443139e-16,\n      \"block_remainder_scaled_max\": 4.62080157509355,\n      \"unmarked_Hardy_max\": 1.1301091477741505e-12,\n      \"marked_square_scaled_max\": 0.0008720564008067205,\n      \"unmarked_variance_area_scaled_max\": 0.0021744296204190554,\n      \"mean_lift_maxerr\": 2.8776980798284058e-12\n    }\n  ],\n  \"terminal\": [\n    {\n      \"N\": 11,\n      \"mesh\": 32768,\n      \"pointwise_cases\": 2097152,\n      \"min_integrated_bound_slack\": 0.5600517194279641,\n      \"terminal_lift_mean_maxerr\": 8.881784197001252e-16\n    },\n    {\n      \"N\": 31,\n      \"mesh\": 32768,\n      \"pointwise_cases\": 2097152,\n      \"min_integrated_bound_slack\": 0.5597465436467141,\n      \"terminal_lift_mean_maxerr\": 2.220446049250313e-15\n    },\n    {\n      \"N\": 71,\n      \"mesh\": 32768,\n      \"pointwise_cases\": 2097152,\n      \"min_integrated_bound_slack\": 0.5558406017885653,\n      \"terminal_lift_mean_maxerr\": 1.3717851854444518e-07\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2478",
+      "path": "computations/verification/verify_deterministic_cmv_block_closure.py",
+      "sha256": "964d53555a5a8cf3417ab92ecdb9e33d688280a7baa2be6005b82496855acd33",
+      "mode": "opt-cmv-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_deterministic_cmv_block_closure.py\", line 5, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2478",
+      "path": "computations/verification/verify_deterministic_cmv_block_closure.py",
+      "sha256": "964d53555a5a8cf3417ab92ecdb9e33d688280a7baa2be6005b82496855acd33",
+      "mode": "opt-cmv-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_deterministic_cmv_block_closure.py\", line 5, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2478",
+      "path": "computations/verification/verify_deterministic_cmv_block_closure.py",
+      "sha256": "964d53555a5a8cf3417ab92ecdb9e33d688280a7baa2be6005b82496855acd33",
+      "mode": "opt-cmv-env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_deterministic_cmv_block_closure.py\", line 5, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2478",
+      "path": "computations/verification/verify_deterministic_cmv_block_closure.py",
+      "sha256": "964d53555a5a8cf3417ab92ecdb9e33d688280a7baa2be6005b82496855acd33",
+      "mode": "opt-cmv-env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_deterministic_cmv_block_closure.py\", line 5, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2478",
+      "path": "computations/verification/verify_deterministic_cmv_block_closure.py",
+      "sha256": "964d53555a5a8cf3417ab92ecdb9e33d688280a7baa2be6005b82496855acd33",
+      "mode": "mutant-cmv",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_deterministic_cmv_block_closure.py\", line 80, in <module>\n    report={'scope':'synthetic fixed coefficients: finite algebra/phase checks only; no native inference', 'blocks':[block_report(N,L,.5/np.sqrt(N),16384) for N,L in [(127,4),(511,6),(1023,8)]], 'terminal':[terminal_report(N,32768) for N in [11,31,71]]}\n                                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<isolated-test>/verify_deterministic_cmv_block_closure.py\", line 49, in block_report\n    raise RuntimeError('original finite predicate failed at line 46')\nRuntimeError: original finite predicate failed at line 46\n"
+    },
+    {
+      "claim": "BGS-TRACE-2478",
+      "path": "computations/verification/verify_deterministic_cmv_terminal_independent.py",
+      "sha256": "70cd092dce379b1ec96efc861fd549abb736ee9ce46b673b27a7c91e64ac5a0f",
+      "mode": "positive-normal-cmv-independent",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"area_nonzero_blocks\": 924, \"blocks\": 930, \"max_quadratic_identity_error\": 4.163336342344337e-17, \"mean_psi_error\": 8.881784197001252e-16, \"min_terminal_inequality_slack\": 0.43535461347000637, \"observed_remainder_bound_ratio\": 5.463358722993124}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2478",
+      "path": "computations/verification/verify_deterministic_cmv_terminal_independent.py",
+      "sha256": "70cd092dce379b1ec96efc861fd549abb736ee9ce46b673b27a7c91e64ac5a0f",
+      "mode": "opt-cmv-independent-OO",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"area_nonzero_blocks\": 924, \"blocks\": 930, \"max_quadratic_identity_error\": 4.163336342344337e-17, \"mean_psi_error\": 8.881784197001252e-16, \"min_terminal_inequality_slack\": 0.43535461347000637, \"observed_remainder_bound_ratio\": 5.463358722993124}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2478",
+      "path": "computations/verification/verify_deterministic_cmv_terminal_independent.py",
+      "sha256": "70cd092dce379b1ec96efc861fd549abb736ee9ce46b673b27a7c91e64ac5a0f",
+      "mode": "mutant-cmv-independent",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_deterministic_cmv_terminal_independent.py\", line 18, in <module>\n    if True:raise RuntimeError('floor monotonic')\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: floor monotonic\n"
+    },
+    {
+      "claim": "BGS-TRACE-2478",
+      "path": "formalization/Bgs/DeterministicCMVBlockAreaFinite.lean",
+      "sha256": "25c2acbdc22cef713a26e34a5f77911a312c86f2ae06b581112171d1c3b92497",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.DeterministicCMVBlockAreaFinite.orderedReal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.DeterministicCMVBlockAreaFinite.orderedImag' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.DeterministicCMVBlockAreaFinite.orderedConjugateReal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.DeterministicCMVBlockAreaFinite.areaProduct' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.DeterministicCMVBlockAreaFinite.bracketSplit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.DeterministicCMVBlockAreaFinite.latticePreserved' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.DeterministicCMVBlockAreaFinite.terminalPin' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.DeterministicCMVBlockAreaFinite.thresholdBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "positive-normal-gaussian",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"exact_phase_count\": 7400, \"negative_cases\": [{\"M\": 9, \"N\": 11, \"min_eig\": -0.11821110101213425, \"t\": 0.7}, {\"M\": 9, \"N\": 11, \"min_eig\": -0.05795720893724365, \"t\": 1.2}, {\"M\": 19, \"N\": 21, \"min_eig\": -0.11821110101213426, \"t\": 0.7}, {\"M\": 19, \"N\": 21, \"min_eig\": -0.05795720893724367, \"t\": 1.2}, {\"M\": 19, \"N\": 23, \"min_eig\": -0.11821110101213424, \"t\": 0.7}, {\"M\": 19, \"N\": 23, \"min_eig\": -0.057957208937243765, \"t\": 1.2}], \"physical_NONLITERAL_error\": 1.1102230246251565e-16, \"positive_cases\": [{\"M\": 1, \"M_marg_error\": 0.0, \"N\": 3, \"N_marg_error\": 0.6666666666666665, \"kernel_error\": 1.1102230246251565e-16, \"max_eig\": 0.6339745962155614, \"min_eig\": -2.2800056689940136e-32, \"rank\": 2, \"t\": 1.5707963267948966, \"trace\": 1.0, \"uniform_error\": 4.31964566969467e-32}, {\"M\": 1, \"M_marg_error\": 0.0, \"N\": 3, \"N_marg_error\": 0.4539627301480193, \"kernel_error\": 1.1102230246251565e-16, \"max_eig\": 0.7115482969363022, \"min_eig\": 0.13508510100894544, \"rank\": 3, \"t\": 2.0, \"trace\": 1.2701702020178907, \"uniform_error\": 1.6653345369377348e-16}, {\"M\": 3, \"M_marg_error\": 0.009678705639028642, \"N\": 5, \"N_marg_error\": 0.26647272078131645, \"kernel_error\": 5.563437258427861e-17, \"max_eig\": 0.5000108169213242, \"min_eig\": -5.779188378744228e-17, \"rank\": 2, \"t\": 1.5707963267948966, \"trace\": 0.9999999999999999, \"uniform_error\": 8.490658217314776e-17}, {\"M\": 3, \"M_marg_error\": 0.0023171430564744343, \"N\": 5, \"N_marg_error\": 0.15718269327337062, \"kernel_error\": 5.571077294662296e-17, \"max_eig\": 0.5601112725953231, \"min_eig\": 2.129736132966398e-07, \"rank\": 15, \"t\": 2.0, \"trace\": 1.2732395447351619, \"uniform_error\": 2.7755575615628914e-16}, {\"M\": 3, \"M_marg_error\": 7.821819888521162e-07, \"N\": 7, \"N_marg_error\": 0.11648164679005425, \"kernel_error\": 1.1152466838771852e-16, \"max_eig\": 0.5003706552439416, \"min_eig\": -8.834072686245573e-17, \"rank\": 4, \"t\": 1.5707963267948966, \"trace\": 1.9999999999999618, \"uniform_error\": 1.1102230246251565e-16}, {\"M\": 3, \"M_marg_error\": 1.4241875376235292e-08, \"N\": 7, \"N_marg_error\": 0.0555854243490305, \"kernel_error\": 8.33025608443433e-17, \"max_eig\": 0.5605152656992313, \"min_eig\": 2.008094903116796e-05, \"rank\": 21, \"t\": 2.0, \"trace\": 2.5464790894132525, \"uniform_error\": 1.1102230246251565e-16}, {\"M\": 7, \"M_marg_error\": 0.0321568122583093, \"N\": 9, \"N_marg_error\": 0.1640328486142625, \"kernel_error\": 2.775754235261034e-17, \"max_eig\": 0.4999999999999999, \"min_eig\": -1.1059054531111507e-16, \"rank\": 2, \"t\": 1.5707963267948966, \"trace\": 1.0, \"uniform_error\": 9.714451465470118e-17}, {\"M\": 7, \"M_marg_error\": 0.010679271246627639, \"N\": 9, \"N_marg_error\": 0.08322887669452261, \"kernel_error\": 5.554107932470455e-17, \"max_eig\": 0.5600991535115578, \"min_eig\": -6.078484796807819e-17, \"rank\": 18, \"t\": 2.0, \"trace\": 1.2732395447351625, \"uniform_error\": 1.6744412391935795e-16}, {\"M\": 9, \"M_marg_error\": 0.00019371289300522686, \"N\": 13, \"N_marg_error\": 0.021972578560234553, \"kernel_error\": 2.824199413477613e-17, \"max_eig\": 0.5, \"min_eig\": -1.5671867588253555e-16, \"rank\": 4, \"t\": 1.5707963267948966, \"trace\": 2.0, \"uniform_error\": 7.720863650021433e-17}, {\"M\": 9, \"M_marg_error\": 1.6224938340117083e-05, \"N\": 13, \"N_marg_error\": 0.006687021269491024, \"kernel_error\": 8.328986953841652e-17, \"max_eig\": 0.5600991535115574, \"min_eig\": -6.727721996870702e-17, \"rank\": 36, \"t\": 2.0, \"trace\": 2.546479089470326, \"uniform_error\": 9.71445146547012e-17}, {\"M\": 19, \"M_marg_error\": 0.05222730121562199, \"N\": 21, \"N_marg_error\": 0.09719465458149676, \"kernel_error\": 2.082847102062062e-17, \"max_eig\": 0.5, \"min_eig\": -2.7272067438815494e-16, \"rank\": 2, \"t\": 1.5707963267948966, \"trace\": 0.9999999999999998, \"uniform_error\": 1.1252773892130925e-16}, {\"M\": 19, \"M_marg_error\": 0.020193360189985774, \"N\": 21, \"N_marg_error\": 0.04459582829202926, \"kernel_error\": 2.085023197450235e-17, \"max_eig\": 0.5600991535115573, \"min_eig\": -1.3671574213560805e-16, \"rank\": 18, \"t\": 2.0, \"trace\": 1.2732395447351625, \"uniform_error\": 1.3877787807814457e-16}], \"same_level\": [{\"gamma\": 0.02, \"min_eig\": 0.0, \"n\": 3, \"trace\": 1.0000000000000004}, {\"gamma\": 0.03, \"min_eig\": -1.5188817240920647e-16, \"n\": 5, \"trace\": 1.0000077085824446}, {\"gamma\": 0.2, \"min_eig\": 1.3425495848483397e-08, \"n\": 7, \"trace\": 3.1201288340270383}]}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "positive-repeat-gaussian",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"exact_phase_count\": 7400, \"negative_cases\": [{\"M\": 9, \"N\": 11, \"min_eig\": -0.11821110101213425, \"t\": 0.7}, {\"M\": 9, \"N\": 11, \"min_eig\": -0.05795720893724365, \"t\": 1.2}, {\"M\": 19, \"N\": 21, \"min_eig\": -0.11821110101213426, \"t\": 0.7}, {\"M\": 19, \"N\": 21, \"min_eig\": -0.05795720893724367, \"t\": 1.2}, {\"M\": 19, \"N\": 23, \"min_eig\": -0.11821110101213424, \"t\": 0.7}, {\"M\": 19, \"N\": 23, \"min_eig\": -0.057957208937243765, \"t\": 1.2}], \"physical_NONLITERAL_error\": 1.1102230246251565e-16, \"positive_cases\": [{\"M\": 1, \"M_marg_error\": 0.0, \"N\": 3, \"N_marg_error\": 0.6666666666666665, \"kernel_error\": 1.1102230246251565e-16, \"max_eig\": 0.6339745962155614, \"min_eig\": -2.2800056689940136e-32, \"rank\": 2, \"t\": 1.5707963267948966, \"trace\": 1.0, \"uniform_error\": 4.31964566969467e-32}, {\"M\": 1, \"M_marg_error\": 0.0, \"N\": 3, \"N_marg_error\": 0.4539627301480193, \"kernel_error\": 1.1102230246251565e-16, \"max_eig\": 0.7115482969363022, \"min_eig\": 0.13508510100894544, \"rank\": 3, \"t\": 2.0, \"trace\": 1.2701702020178907, \"uniform_error\": 1.6653345369377348e-16}, {\"M\": 3, \"M_marg_error\": 0.009678705639028642, \"N\": 5, \"N_marg_error\": 0.26647272078131645, \"kernel_error\": 5.563437258427861e-17, \"max_eig\": 0.5000108169213242, \"min_eig\": -5.779188378744228e-17, \"rank\": 2, \"t\": 1.5707963267948966, \"trace\": 0.9999999999999999, \"uniform_error\": 8.490658217314776e-17}, {\"M\": 3, \"M_marg_error\": 0.0023171430564744343, \"N\": 5, \"N_marg_error\": 0.15718269327337062, \"kernel_error\": 5.571077294662296e-17, \"max_eig\": 0.5601112725953231, \"min_eig\": 2.129736132966398e-07, \"rank\": 15, \"t\": 2.0, \"trace\": 1.2732395447351619, \"uniform_error\": 2.7755575615628914e-16}, {\"M\": 3, \"M_marg_error\": 7.821819888521162e-07, \"N\": 7, \"N_marg_error\": 0.11648164679005425, \"kernel_error\": 1.1152466838771852e-16, \"max_eig\": 0.5003706552439416, \"min_eig\": -8.834072686245573e-17, \"rank\": 4, \"t\": 1.5707963267948966, \"trace\": 1.9999999999999618, \"uniform_error\": 1.1102230246251565e-16}, {\"M\": 3, \"M_marg_error\": 1.4241875376235292e-08, \"N\": 7, \"N_marg_error\": 0.0555854243490305, \"kernel_error\": 8.33025608443433e-17, \"max_eig\": 0.5605152656992313, \"min_eig\": 2.008094903116796e-05, \"rank\": 21, \"t\": 2.0, \"trace\": 2.5464790894132525, \"uniform_error\": 1.1102230246251565e-16}, {\"M\": 7, \"M_marg_error\": 0.0321568122583093, \"N\": 9, \"N_marg_error\": 0.1640328486142625, \"kernel_error\": 2.775754235261034e-17, \"max_eig\": 0.4999999999999999, \"min_eig\": -1.1059054531111507e-16, \"rank\": 2, \"t\": 1.5707963267948966, \"trace\": 1.0, \"uniform_error\": 9.714451465470118e-17}, {\"M\": 7, \"M_marg_error\": 0.010679271246627639, \"N\": 9, \"N_marg_error\": 0.08322887669452261, \"kernel_error\": 5.554107932470455e-17, \"max_eig\": 0.5600991535115578, \"min_eig\": -6.078484796807819e-17, \"rank\": 18, \"t\": 2.0, \"trace\": 1.2732395447351625, \"uniform_error\": 1.6744412391935795e-16}, {\"M\": 9, \"M_marg_error\": 0.00019371289300522686, \"N\": 13, \"N_marg_error\": 0.021972578560234553, \"kernel_error\": 2.824199413477613e-17, \"max_eig\": 0.5, \"min_eig\": -1.5671867588253555e-16, \"rank\": 4, \"t\": 1.5707963267948966, \"trace\": 2.0, \"uniform_error\": 7.720863650021433e-17}, {\"M\": 9, \"M_marg_error\": 1.6224938340117083e-05, \"N\": 13, \"N_marg_error\": 0.006687021269491024, \"kernel_error\": 8.328986953841652e-17, \"max_eig\": 0.5600991535115574, \"min_eig\": -6.727721996870702e-17, \"rank\": 36, \"t\": 2.0, \"trace\": 2.546479089470326, \"uniform_error\": 9.71445146547012e-17}, {\"M\": 19, \"M_marg_error\": 0.05222730121562199, \"N\": 21, \"N_marg_error\": 0.09719465458149676, \"kernel_error\": 2.082847102062062e-17, \"max_eig\": 0.5, \"min_eig\": -2.7272067438815494e-16, \"rank\": 2, \"t\": 1.5707963267948966, \"trace\": 0.9999999999999998, \"uniform_error\": 1.1252773892130925e-16}, {\"M\": 19, \"M_marg_error\": 0.020193360189985774, \"N\": 21, \"N_marg_error\": 0.04459582829202926, \"kernel_error\": 2.085023197450235e-17, \"max_eig\": 0.5600991535115573, \"min_eig\": -1.3671574213560805e-16, \"rank\": 18, \"t\": 2.0, \"trace\": 1.2732395447351625, \"uniform_error\": 1.3877787807814457e-16}], \"same_level\": [{\"gamma\": 0.02, \"min_eig\": 0.0, \"n\": 3, \"trace\": 1.0000000000000004}, {\"gamma\": 0.03, \"min_eig\": -1.5188817240920647e-16, \"n\": 5, \"trace\": 1.0000077085824446}, {\"gamma\": 0.2, \"min_eig\": 1.3425495848483397e-08, \"n\": 7, \"trace\": 3.1201288340270383}]}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/gaussian-original-verify_native_gaussian_relative.py.txt",
+      "sha256": "a78cfd44f45e14874f14f357bc0d20f32f7751f2e76eb3c5cc00624661811004",
+      "mode": "original-normal-gaussian",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"exact_phase_count\": 7400, \"negative_cases\": [{\"M\": 9, \"N\": 11, \"min_eig\": -0.11821110101213425, \"t\": 0.7}, {\"M\": 9, \"N\": 11, \"min_eig\": -0.05795720893724365, \"t\": 1.2}, {\"M\": 19, \"N\": 21, \"min_eig\": -0.11821110101213426, \"t\": 0.7}, {\"M\": 19, \"N\": 21, \"min_eig\": -0.05795720893724367, \"t\": 1.2}, {\"M\": 19, \"N\": 23, \"min_eig\": -0.11821110101213424, \"t\": 0.7}, {\"M\": 19, \"N\": 23, \"min_eig\": -0.057957208937243765, \"t\": 1.2}], \"physical_NONLITERAL_error\": 1.1102230246251565e-16, \"positive_cases\": [{\"M\": 1, \"M_marg_error\": 0.0, \"N\": 3, \"N_marg_error\": 0.6666666666666665, \"kernel_error\": 1.1102230246251565e-16, \"max_eig\": 0.6339745962155614, \"min_eig\": -2.2800056689940136e-32, \"rank\": 2, \"t\": 1.5707963267948966, \"trace\": 1.0, \"uniform_error\": 4.31964566969467e-32}, {\"M\": 1, \"M_marg_error\": 0.0, \"N\": 3, \"N_marg_error\": 0.4539627301480193, \"kernel_error\": 1.1102230246251565e-16, \"max_eig\": 0.7115482969363022, \"min_eig\": 0.13508510100894544, \"rank\": 3, \"t\": 2.0, \"trace\": 1.2701702020178907, \"uniform_error\": 1.6653345369377348e-16}, {\"M\": 3, \"M_marg_error\": 0.009678705639028642, \"N\": 5, \"N_marg_error\": 0.26647272078131645, \"kernel_error\": 5.563437258427861e-17, \"max_eig\": 0.5000108169213242, \"min_eig\": -5.779188378744228e-17, \"rank\": 2, \"t\": 1.5707963267948966, \"trace\": 0.9999999999999999, \"uniform_error\": 8.490658217314776e-17}, {\"M\": 3, \"M_marg_error\": 0.0023171430564744343, \"N\": 5, \"N_marg_error\": 0.15718269327337062, \"kernel_error\": 5.571077294662296e-17, \"max_eig\": 0.5601112725953231, \"min_eig\": 2.129736132966398e-07, \"rank\": 15, \"t\": 2.0, \"trace\": 1.2732395447351619, \"uniform_error\": 2.7755575615628914e-16}, {\"M\": 3, \"M_marg_error\": 7.821819888521162e-07, \"N\": 7, \"N_marg_error\": 0.11648164679005425, \"kernel_error\": 1.1152466838771852e-16, \"max_eig\": 0.5003706552439416, \"min_eig\": -8.834072686245573e-17, \"rank\": 4, \"t\": 1.5707963267948966, \"trace\": 1.9999999999999618, \"uniform_error\": 1.1102230246251565e-16}, {\"M\": 3, \"M_marg_error\": 1.4241875376235292e-08, \"N\": 7, \"N_marg_error\": 0.0555854243490305, \"kernel_error\": 8.33025608443433e-17, \"max_eig\": 0.5605152656992313, \"min_eig\": 2.008094903116796e-05, \"rank\": 21, \"t\": 2.0, \"trace\": 2.5464790894132525, \"uniform_error\": 1.1102230246251565e-16}, {\"M\": 7, \"M_marg_error\": 0.0321568122583093, \"N\": 9, \"N_marg_error\": 0.1640328486142625, \"kernel_error\": 2.775754235261034e-17, \"max_eig\": 0.4999999999999999, \"min_eig\": -1.1059054531111507e-16, \"rank\": 2, \"t\": 1.5707963267948966, \"trace\": 1.0, \"uniform_error\": 9.714451465470118e-17}, {\"M\": 7, \"M_marg_error\": 0.010679271246627639, \"N\": 9, \"N_marg_error\": 0.08322887669452261, \"kernel_error\": 5.554107932470455e-17, \"max_eig\": 0.5600991535115578, \"min_eig\": -6.078484796807819e-17, \"rank\": 18, \"t\": 2.0, \"trace\": 1.2732395447351625, \"uniform_error\": 1.6744412391935795e-16}, {\"M\": 9, \"M_marg_error\": 0.00019371289300522686, \"N\": 13, \"N_marg_error\": 0.021972578560234553, \"kernel_error\": 2.824199413477613e-17, \"max_eig\": 0.5, \"min_eig\": -1.5671867588253555e-16, \"rank\": 4, \"t\": 1.5707963267948966, \"trace\": 2.0, \"uniform_error\": 7.720863650021433e-17}, {\"M\": 9, \"M_marg_error\": 1.6224938340117083e-05, \"N\": 13, \"N_marg_error\": 0.006687021269491024, \"kernel_error\": 8.328986953841652e-17, \"max_eig\": 0.5600991535115574, \"min_eig\": -6.727721996870702e-17, \"rank\": 36, \"t\": 2.0, \"trace\": 2.546479089470326, \"uniform_error\": 9.71445146547012e-17}, {\"M\": 19, \"M_marg_error\": 0.05222730121562199, \"N\": 21, \"N_marg_error\": 0.09719465458149676, \"kernel_error\": 2.082847102062062e-17, \"max_eig\": 0.5, \"min_eig\": -2.7272067438815494e-16, \"rank\": 2, \"t\": 1.5707963267948966, \"trace\": 0.9999999999999998, \"uniform_error\": 1.1252773892130925e-16}, {\"M\": 19, \"M_marg_error\": 0.020193360189985774, \"N\": 21, \"N_marg_error\": 0.04459582829202926, \"kernel_error\": 2.085023197450235e-17, \"max_eig\": 0.5600991535115573, \"min_eig\": -1.3671574213560805e-16, \"rank\": 18, \"t\": 2.0, \"trace\": 1.2732395447351625, \"uniform_error\": 1.3877787807814457e-16}], \"same_level\": [{\"gamma\": 0.02, \"min_eig\": 0.0, \"n\": 3, \"trace\": 1.0000000000000004}, {\"gamma\": 0.03, \"min_eig\": -1.5188817240920647e-16, \"n\": 5, \"trace\": 1.0000077085824446}, {\"gamma\": 0.2, \"min_eig\": 1.3425495848483397e-08, \"n\": 7, \"trace\": 3.1201288340270383}]}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "opt-gaussian-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "opt-gaussian-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "opt-gaussian-env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "opt-gaussian-env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "adverse-phase-normal",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 123, in <module>\n    adverse(a.adverse) if a.adverse else run()\n    ^^^^^^^^^^^^^^^^^^\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 111, in adverse\n    if x=='phase':phasecheck(5,3,1,1,1,1,True)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 12, in phasecheck\n    req((p-q).denominator==1,'relative CRT phase')\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 6, in req\n    if not b:raise RuntimeError(t)\n             ^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: relative CRT phase\n"
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "adverse-phase-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "adverse-phase-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "adverse-phase-env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "adverse-phase-env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "adverse-positivity-normal",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 123, in <module>\n    adverse(a.adverse) if a.adverse else run()\n    ^^^^^^^^^^^^^^^^^^\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 113, in adverse\n    A,_=kernel(11,9,.7*2/99);req(np.linalg.eigvalsh(A)[0]>=0,'below threshold not PSD')\n                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 6, in req\n    if not b:raise RuntimeError(t)\n             ^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: below threshold not PSD\n"
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "adverse-positivity-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "adverse-positivity-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "adverse-positivity-env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "adverse-positivity-env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "adverse-marginal-normal",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 123, in <module>\n    adverse(a.adverse) if a.adverse else run()\n    ^^^^^^^^^^^^^^^^^^\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 115, in adverse\n    A,_=kernel(11,9,np.pi*2/(2*99));p,q=marg(A/np.trace(A),11,9);req(l1(p-np.eye(11)/11)<1e-9,'untwirled marginal fails')\n                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 6, in req\n    if not b:raise RuntimeError(t)\n             ^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: untwirled marginal fails\n"
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "adverse-marginal-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "adverse-marginal-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "adverse-marginal-env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "adverse-marginal-env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "adverse-rank-normal",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 123, in <module>\n    adverse(a.adverse) if a.adverse else run()\n    ^^^^^^^^^^^^^^^^^^\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 117, in adverse\n    A,_=kernel(21,19,np.pi*2/(2*399));req(np.sum(np.linalg.eigvalsh(A)>1e-8)==1,'false coherent rank one')\n                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 6, in req\n    if not b:raise RuntimeError(t)\n             ^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: false coherent rank one\n"
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "adverse-rank-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "adverse-rank-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "adverse-rank-env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "adverse-rank-env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "adverse-period-normal",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 123, in <module>\n    adverse(a.adverse) if a.adverse else run()\n    ^^^^^^^^^^^^^^^^^^\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 118, in adverse\n    elif x=='period':equal_level(True)\n                     ^^^^^^^^^^^^^^^^^\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 94, in equal_level\n    req(abs(ev.sum()-expected)<1e-9,'same-level exact period trace')\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 6, in req\n    if not b:raise RuntimeError(t)\n             ^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: same-level exact period trace\n"
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "adverse-period-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "adverse-period-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "adverse-period-env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "computations/verification/verify_native_gaussian_relative.py",
+      "sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "mode": "adverse-period-env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_gaussian_relative.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2479",
+      "path": "formalization/Bgs/NativeGaussianRelativeFinite.lean",
+      "sha256": "97ddebaa579b8a873750e8f82477d669a0fc434d7cecac259ff5933709d6faac",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'relative_gaussian_crt_phase' depends on axioms: [propext, Classical.choice, Quot.sound]\n'relative_gaussian_kernel_factor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'relative_gaussian_gram_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n'relative_gaussian_lower_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'relative_gaussian_minimum_aperture' depends on axioms: [propext, Classical.choice, Quot.sound]\n'relative_gaussian_threshold_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'relative_gaussian_positive_gram' depends on axioms: [propext, Classical.choice, Quot.sound]\n'relative_gaussian_character_coprime' depends on axioms: [propext]\n'relative_gaussian_character_weight' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    }
+  ]
+}

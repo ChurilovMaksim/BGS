@@ -1,0 +1,174 @@
+[
+  {
+    "claim": "BGS-TRACE-2489",
+    "path": "computations/verification/verify_finite_moving_diagonal_flux_check.py",
+    "sha256": "6bc07c46af3ff981a6f149d7797f3ac5a2ca9396d197a7fae46c61491a5ea6e2",
+    "mode": "positive-normal-time-average-band-1-finite_moving_diagonal_flux_check",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "moving Blaschke heat identity all-clock cases 720 PASS max residual 9.606826434e-60\nradial finite projection flux checks 60 PASS max finite-difference residual 1.6261836321973533e-09\nSine degree Laplace density and exact mean 25 numerical checks PASS\nabstract mean-one convex-order moving diagonal comparator PASS\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2489",
+    "path": "computations/verification/verify_finite_moving_diagonal_flux_check.py",
+    "sha256": "6bc07c46af3ff981a6f149d7797f3ac5a2ca9396d197a7fae46c61491a5ea6e2",
+    "mode": "positive-repeat-time-average-band-1-finite_moving_diagonal_flux_check",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "moving Blaschke heat identity all-clock cases 720 PASS max residual 9.606826434e-60\nradial finite projection flux checks 60 PASS max finite-difference residual 1.6261836321973533e-09\nSine degree Laplace density and exact mean 25 numerical checks PASS\nabstract mean-one convex-order moving diagonal comparator PASS\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2489",
+    "path": "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-1-finite_moving_diagonal_flux_check-original-finite-moving-diagonal-flux-check.py.txt",
+    "sha256": "50fcc5b776ee41ab214369ae1ad025d40e1764102d21fb7c49524a52321936a0",
+    "mode": "original-normal-time-average-band-1-finite_moving_diagonal_flux_check",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "moving Blaschke heat identity all-clock cases 720 PASS max residual 9.606826434e-60\nradial finite projection flux checks 60 PASS max finite-difference residual 1.6261836321973533e-09\nSine degree Laplace density and exact mean 25 numerical checks PASS\nabstract mean-one convex-order moving diagonal comparator PASS\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2489",
+    "path": "computations/verification/verify_finite_moving_diagonal_flux_check.py",
+    "sha256": "6bc07c46af3ff981a6f149d7797f3ac5a2ca9396d197a7fae46c61491a5ea6e2",
+    "mode": "optimizer-refusal-time-average-band-1-finite_moving_diagonal_flux_check-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_finite_moving_diagonal_flux_check.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2489",
+    "path": "computations/verification/verify_finite_moving_diagonal_flux_check.py",
+    "sha256": "6bc07c46af3ff981a6f149d7797f3ac5a2ca9396d197a7fae46c61491a5ea6e2",
+    "mode": "optimizer-refusal-time-average-band-1-finite_moving_diagonal_flux_check-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_finite_moving_diagonal_flux_check.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2489",
+    "path": "computations/verification/verify_finite_moving_diagonal_flux_check.py",
+    "sha256": "6bc07c46af3ff981a6f149d7797f3ac5a2ca9396d197a7fae46c61491a5ea6e2",
+    "mode": "optimizer-refusal-time-average-band-1-finite_moving_diagonal_flux_check-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_finite_moving_diagonal_flux_check.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2489",
+    "path": "computations/verification/verify_finite_moving_diagonal_flux_check.py",
+    "sha256": "6bc07c46af3ff981a6f149d7797f3ac5a2ca9396d197a7fae46c61491a5ea6e2",
+    "mode": "optimizer-refusal-time-average-band-1-finite_moving_diagonal_flux_check-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_finite_moving_diagonal_flux_check.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2489",
+    "path": "computations/verification/verify_native_heat_band_transport.py",
+    "sha256": "5c58ce9dcca19562d82eb82c65ec7580fa8dad669b22bf0ba080bdd0f70fd874",
+    "mode": "positive-normal-time-average-band-2-verify_native_heat_band_transport",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"chain_ratio_max\": 0.16864816569870555, \"chaining\": 72, \"derivative_error\": 8.014191688815692e-09, \"radial\": 75, \"radial_max\": 1.6242243958819658, \"rational_positive_cases\": 6000, \"rational_tail_cases\": 4567, \"sine_cases\": 54, \"sine_error\": 3.3306690738754696e-15, \"transport_changed\": 0.0016974166117585715, \"transport_error\": 6.7220534694101275e-18, \"transport_original\": 0.0016974166117585648}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2489",
+    "path": "computations/verification/verify_native_heat_band_transport.py",
+    "sha256": "5c58ce9dcca19562d82eb82c65ec7580fa8dad669b22bf0ba080bdd0f70fd874",
+    "mode": "positive-repeat-time-average-band-2-verify_native_heat_band_transport",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"chain_ratio_max\": 0.16864816569870555, \"chaining\": 72, \"derivative_error\": 8.014191688815692e-09, \"radial\": 75, \"radial_max\": 1.6242243958819658, \"rational_positive_cases\": 6000, \"rational_tail_cases\": 4567, \"sine_cases\": 54, \"sine_error\": 3.3306690738754696e-15, \"transport_changed\": 0.0016974166117585715, \"transport_error\": 6.7220534694101275e-18, \"transport_original\": 0.0016974166117585648}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2489",
+    "path": "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-verify_native_heat_band_transport-original-verify_native_heat_band_transport.py.txt",
+    "sha256": "5c58ce9dcca19562d82eb82c65ec7580fa8dad669b22bf0ba080bdd0f70fd874",
+    "mode": "original-normal-time-average-band-2-verify_native_heat_band_transport",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"chain_ratio_max\": 0.16864816569870555, \"chaining\": 72, \"derivative_error\": 8.014191688815692e-09, \"radial\": 75, \"radial_max\": 1.6242243958819658, \"rational_positive_cases\": 6000, \"rational_tail_cases\": 4567, \"sine_cases\": 54, \"sine_error\": 3.3306690738754696e-15, \"transport_changed\": 0.0016974166117585715, \"transport_error\": 6.7220534694101275e-18, \"transport_original\": 0.0016974166117585648}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2489",
+    "path": "computations/verification/verify_native_heat_band_transport.py",
+    "sha256": "5c58ce9dcca19562d82eb82c65ec7580fa8dad669b22bf0ba080bdd0f70fd874",
+    "mode": "optimizer-refusal-time-average-band-2-verify_native_heat_band_transport-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_heat_band_transport.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('optimization disabled')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimization disabled\n"
+  },
+  {
+    "claim": "BGS-TRACE-2489",
+    "path": "computations/verification/verify_native_heat_band_transport.py",
+    "sha256": "5c58ce9dcca19562d82eb82c65ec7580fa8dad669b22bf0ba080bdd0f70fd874",
+    "mode": "optimizer-refusal-time-average-band-2-verify_native_heat_band_transport-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_heat_band_transport.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('optimization disabled')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimization disabled\n"
+  },
+  {
+    "claim": "BGS-TRACE-2489",
+    "path": "computations/verification/verify_native_heat_band_transport.py",
+    "sha256": "5c58ce9dcca19562d82eb82c65ec7580fa8dad669b22bf0ba080bdd0f70fd874",
+    "mode": "optimizer-refusal-time-average-band-2-verify_native_heat_band_transport-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_heat_band_transport.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('optimization disabled')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimization disabled\n"
+  },
+  {
+    "claim": "BGS-TRACE-2489",
+    "path": "computations/verification/verify_native_heat_band_transport.py",
+    "sha256": "5c58ce9dcca19562d82eb82c65ec7580fa8dad669b22bf0ba080bdd0f70fd874",
+    "mode": "optimizer-refusal-time-average-band-2-verify_native_heat_band_transport-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_heat_band_transport.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError('optimization disabled')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimization disabled\n"
+  },
+  {
+    "claim": "BGS-TRACE-2489",
+    "path": "formalization/Bgs/NativeMovingBlaschkeFinite.lean",
+    "sha256": "ab7f0b086c50f0040841b006d78e4a9db3b8e95fe4ae0ab43f497597f235566d",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2489",
+    "path": "formalization/Bgs/NativeMovingBlaschkeFinite.lean",
+    "sha256": "ab7f0b086c50f0040841b006d78e4a9db3b8e95fe4ae0ab43f497597f235566d",
+    "mode": "lean-axiom-probe",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.NativeMovingBlaschkeFinite.beta_first_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeMovingBlaschkeFinite.beta_convolution_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeMovingBlaschkeFinite.beta_tail_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeMovingBlaschkeFinite.stoploss_difference' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeMovingBlaschkeFinite.pair_flux_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeMovingBlaschkeFinite.moving_counter_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeMovingBlaschkeFinite.laplace_branch_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": "",
+    "exact_appended_probe": "#print axioms Bgs.NativeMovingBlaschkeFinite.beta_first_exponent\n#print axioms Bgs.NativeMovingBlaschkeFinite.beta_convolution_exponent\n#print axioms Bgs.NativeMovingBlaschkeFinite.beta_tail_exponent\n#print axioms Bgs.NativeMovingBlaschkeFinite.stoploss_difference\n#print axioms Bgs.NativeMovingBlaschkeFinite.pair_flux_cancel\n#print axioms Bgs.NativeMovingBlaschkeFinite.moving_counter_mean\n#print axioms Bgs.NativeMovingBlaschkeFinite.laplace_branch_equivalence\n",
+    "probe_sha256": "9574433bfa5f5d15584098c0c395cd2b283d2dd1cc9e79a431ecc21558da46e3"
+  },
+  {
+    "claim": "BGS-TRACE-2489",
+    "path": "formalization/Bgs/NativeHeatBandTransportFinite.lean",
+    "sha256": "96e3db23b7bf9e6228b0b58e5dcf726b85d02d31b96b04077cd985a6255cb5c6",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'herglotz_fraction_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'herglotz_weak_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]\n'radial_coordinate_split' depends on axioms: [propext, Classical.choice, Quot.sound]\n'min_tail_balance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'finite_min_balance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'weak_time_set_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  }
+]

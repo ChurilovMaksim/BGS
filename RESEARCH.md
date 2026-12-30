@@ -1,5 +1,15 @@
 # BGS research brief
 
+Three independently scoped actual slow-heated separation, exact Poisson/full one-ratio heat and positive moving transport/time-mixture results; literal all-odd common-origin microscopic Sine2 and J2 remain open.
+
+Six independently scoped fixed-difference echo, wide heat, CMV depth, native coherent mask, fixed-microscopic calendar and slow diffeomorphism results; literal all-odd common-origin microscopic Sine2 and J2 remain open.
+
+General genuine fixed-positive-microscopic-time retrospective Sine₂ and controlled common-target injectivity: terminal overcrowding forces global subGaussian limiting ratio growth, giving mixed free PDE backward uniqueness; independently audited backward finite-N moment/UI transfer. Native fixed-s heated Sine₂/fourth UI and original J2/BGS remain open.
+
+Three independently reviewed scoped results: uniform microscopic Dyson noise removal and exact balanced dual; deterministic signed CMV block/terminal criterion with native marked assumptions open; exact actual positive Gaussian relative Weyl mark geometry without a cross-echo bound. Original files and finite/Lean scope pinned. No fixed-positive retrospective convergence theorem in this packet and no actual J2/BGS closure.
+
+Exact actual opposite-sign unequal-level difference-level coproduct, full correlated finite cross-level trace identity at all clocks, invariant Bell erasure of coprime center and exact relative-mode/centered Hamiltonian interaction obstructions. Original analytic source and root audit byte-identically recovered after executor reset; fresh reconstructed verifier/Lean separate receipts, old manifest explicitly lost. No actual cross-level spectral transport estimate, same-level K=0 continuation, J2 or BGS.
+
 Unified actual exact additive level center-relative coproduct and full finite deck/twisted source-sector decomposition. Retains every relative mode and all nonlinear correlated physical kick phases at arbitrary finite clocks; equal levels yield (r!)² exact deck sectors, no growing multiplicity. Zero-twist Fourier projector precisely recovers original tensor trace data. Explicit correlated generator has positive size, so not an interacting trace evaluation or decoupled-center recursion. Even targets auxiliary ordinary comb quantizations only. No signed difference-level companion or J2/BGS result in this claim.
 
 Two separately reviewed actual results: literal four-image phase rigidity and complete signed selected near-equal-directed branch-mismatch aggregation on original linear canonical clocks (same occupations only), plus canonical additive theta Cartan multiplication as exponential near-coisometry with strictly positive exact-kernel leakage under actual nonzero-kick dynamics, forbidding every fixed-polarization target intertwiner in operator norm. Neither evaluates the unrestricted surviving giant, J2 or common-origin weak Sine2/BGS. No new claims for unnumbered unequal/higher edit companions.

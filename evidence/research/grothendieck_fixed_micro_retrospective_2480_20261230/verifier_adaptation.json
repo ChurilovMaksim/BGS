@@ -1,0 +1,43 @@
+{
+  "original_sha256": "e5e89f9341bb9a5ba45ea9bd9d74229b1fceb737965e995f6ea021e17bbfff13",
+  "maintained_sha256": "7f5fe692d4926727e022836b9544b0fde3da4d0f79b85d6bab38cf3846253ce4",
+  "changes": [
+    {
+      "line": 48,
+      "old": "assert sp.expand(num-den).coeff(t,1)==0 and sp.expand(num-den).coeff(t,2)==0\n",
+      "new": "if not (sp.expand(num-den).coeff(t,1)==0 and sp.expand(num-den).coeff(t,2)==0):\n    raise RuntimeError('original finite predicate failed at line 48')\n"
+    },
+    {
+      "line": 42,
+      "old": " assert sp.simplify(sp.diff(g,s))==0\n",
+      "new": " if not (sp.simplify(sp.diff(g,s))==0):\n     raise RuntimeError('original finite predicate failed at line 42')\n"
+    },
+    {
+      "line": 36,
+      "old": "      assert np.sum(sv[k:]**2)<=err*(1+1e-6)+1e-20\n",
+      "new": "      if not (np.sum(sv[k:]**2)<=err*(1+1e-6)+1e-20):\n          raise RuntimeError('original finite predicate failed at line 36')\n"
+    },
+    {
+      "line": 35,
+      "old": "      assert err<=bound*(1+1e-5)+1e-20\n",
+      "new": "      if not (err<=bound*(1+1e-5)+1e-20):\n          raise RuntimeError('original finite predicate failed at line 35')\n"
+    },
+    {
+      "line": 23,
+      "old": "      assert drift<=r*r-1+mp.mpf('1e-35')\n",
+      "new": "      if not (drift<=r*r-1+mp.mpf('1e-35')):\n          raise RuntimeError('original finite predicate failed at line 23')\n"
+    },
+    {
+      "line": 21,
+      "old": "        assert cv<=mp.mpf('1e-35'); ext+=2*cv\n",
+      "new": "        if not (cv<=mp.mpf('1e-35')):\n            raise RuntimeError('original finite predicate failed at line 21')\n        ext+=2*cv\n"
+    },
+    {
+      "guard_after_line": 0,
+      "new": "if not __debug__:\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\n"
+    }
+  ],
+  "scope": "Only original assert -> explicit RuntimeError, separate exact semicolon statement preserved; pre-import optimized refusal; AST exact otherwise.",
+  "original": "evidence/research/grothendieck_fixed_micro_retrospective_2480_20261230/packets/retrospective-original-check.py.txt",
+  "maintained": "computations/verification/verify_native_dyson_retrospective.py"
+}

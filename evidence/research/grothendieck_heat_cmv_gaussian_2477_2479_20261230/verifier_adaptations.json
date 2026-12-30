@@ -1,0 +1,105 @@
+{
+  "scope": "Exact original evidence files retained; explicit AST-equivalent assert to RuntimeError guards, unchanged independent scripts, and canonical same-directory signed verifier import only. Numerical computations/predicates unchanged.",
+  "adaptations": [
+    {
+      "tag": "heat",
+      "original": "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/heat-original-heat-transfer-global-check.py.txt",
+      "original_sha256": "b509295d14435e14200f28b75f92761f3a32b585bfe024808634c83bfeda96ab",
+      "maintained": "computations/verification/verify_native_microscopic_dyson_dual.py",
+      "maintained_sha256": "139759086df3b8098d665311fc1961de20a36f22a6767655294bec0395218c8e",
+      "kind": "explicit",
+      "changes": [
+        {
+          "line": 34,
+          "old": "assert sp.simplify(sp.diff(f,s)+sp.pi**2*sp.diff(f,x,y))==0\n",
+          "new": "if not (sp.simplify(sp.diff(f,s)+sp.pi**2*sp.diff(f,x,y))==0):\n    raise RuntimeError('original finite predicate failed at line 34')\n"
+        },
+        {
+          "line": 30,
+          "old": "  assert lhs>=rhs-1e-12\n",
+          "new": "  if not (lhs>=rhs-1e-12):\n      raise RuntimeError('original finite predicate failed at line 30')\n"
+        },
+        {
+          "line": 24,
+          "old": "assert mx<mp.mpf('1e-49'),mx\n",
+          "new": "if not (mx<mp.mpf('1e-49')):\n    raise RuntimeError(mx)\n"
+        },
+        {
+          "guard_after_line": 0,
+          "new": "if not __debug__:\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\n"
+        }
+      ]
+    },
+    {
+      "tag": "heat-independent",
+      "original": "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/heat-independent-original-replay_heat_dual.py.txt",
+      "original_sha256": "9610d658f61acaf84f4bda8f5193d29457aa22b6d11645f9523fcf834b0e99cc",
+      "maintained": "computations/verification/verify_native_microscopic_dyson_dual_independent.py",
+      "maintained_sha256": "9610d658f61acaf84f4bda8f5193d29457aa22b6d11645f9523fcf834b0e99cc",
+      "kind": "exact",
+      "changes": []
+    },
+    {
+      "tag": "cmv",
+      "original": "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/cmv-original-replay_cmv_block_closure.py.txt",
+      "original_sha256": "4535c59a1633de1e78b31892a9a905a3e479ef93e6a136dc8b5a5dad803c3280",
+      "maintained": "computations/verification/verify_deterministic_cmv_block_closure.py",
+      "maintained_sha256": "964d53555a5a8cf3417ab92ecdb9e33d688280a7baa2be6005b82496855acd33",
+      "kind": "explicit",
+      "changes": [
+        {
+          "line": 70,
+          "old": "    assert meanerr<1e-6 and slack>=-1e-12\n",
+          "new": "    if not (meanerr<1e-6 and slack>=-1e-12):\n        raise RuntimeError('original finite predicate failed at line 70')\n"
+        },
+        {
+          "line": 65,
+          "old": "            assert not np.any(direct&~bound)\n",
+          "new": "            if not (not np.any(direct&~bound)):\n                raise RuntimeError('original finite predicate failed at line 65')\n"
+        },
+        {
+          "line": 61,
+          "old": "        assert np.min(gap)>=-1e-12\n",
+          "new": "        if not (np.min(gap)>=-1e-12):\n            raise RuntimeError('original finite predicate failed at line 61')\n"
+        },
+        {
+          "line": 55,
+          "old": "    assert np.min(np.diff(np.array(floors),axis=0))>=0\n",
+          "new": "    if not (np.min(np.diff(np.array(floors),axis=0))>=0):\n        raise RuntimeError('original finite predicate failed at line 55')\n"
+        },
+        {
+          "line": 46,
+          "old": "    assert erre<1.e-10 and cap<30 and hardy<1e-8 and marked_ratio<10 and unmarked<10 and meanerr<1e-7\n",
+          "new": "    if not (erre<1.e-10 and cap<30 and hardy<1e-8 and marked_ratio<10 and unmarked<10 and meanerr<1e-7):\n        raise RuntimeError('original finite predicate failed at line 46')\n"
+        },
+        {
+          "guard_after_line": 3,
+          "new": "if not __debug__:\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\n"
+        }
+      ]
+    },
+    {
+      "tag": "cmv-independent",
+      "original": "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/cmv-independent-original-replay_cmv_terminal.py.txt",
+      "original_sha256": "70cd092dce379b1ec96efc861fd549abb736ee9ce46b673b27a7c91e64ac5a0f",
+      "maintained": "computations/verification/verify_deterministic_cmv_terminal_independent.py",
+      "maintained_sha256": "70cd092dce379b1ec96efc861fd549abb736ee9ce46b673b27a7c91e64ac5a0f",
+      "kind": "exact",
+      "changes": []
+    },
+    {
+      "tag": "gaussian",
+      "original": "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/gaussian-original-verify_native_gaussian_relative.py.txt",
+      "original_sha256": "a78cfd44f45e14874f14f357bc0d20f32f7751f2e76eb3c5cc00624661811004",
+      "maintained": "computations/verification/verify_native_gaussian_relative.py",
+      "maintained_sha256": "7b4eb50f2673e97c82ca5a6a6b8ed4a65ee7b551c09bae464150ced7284baed1",
+      "kind": "sibling",
+      "changes": [
+        {
+          "old": "    sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'signed-coproduct-recovered'))\n",
+          "new": "    sys.path.insert(0,str(Path(__file__).resolve().parent))\n"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "scope": "one coherent companion: actual Gaussian seed depth-positive Gram budget and log-prefix radial law, exact-native-short-prefix comparator obstruction, adaptive integrated Gram criterion and backward current-state endpoint comparison. Native mean integrated profile and general signed current-state residual remain OPEN.",
+  "files": {
+    "native_gaussian_seed_all_depth_gram_sandwich_and_radial_obstruction.md": {
+      "sha256": "4b5fe6156625108d2d4ad311cfbeb9e1dcc4c8634c006fbdd714a9bfe4433d42",
+      "bytes": 34468
+    },
+    "replay_native_gaussian_seed_depth.py": {
+      "sha256": "c44a9d6c8589e6150cf5adf7c3b454dc13915e49161a2ad874038f09a43d7a79",
+      "bytes": 4998
+    },
+    "replay_native_gaussian_seed_depth.json": {
+      "sha256": "4e86c06cf84a3fc5d19c7b1fac7cd61b2e7676864216e4868f5b9c993b01e05c",
+      "bytes": 4327
+    },
+    "replay_adaptive_backward_current_state.py": {
+      "sha256": "2efbea2d1c8e16f9cbd0621eabfbc879d82b2b71912724cde48b0969a2d50ed0",
+      "bytes": 4710
+    },
+    "replay_adaptive_backward_current_state.json": {
+      "sha256": "1a961d3601b0325d42f51f2722f33fa11e31e0d6ef778ccd821d62544a6b986d",
+      "bytes": 1980
+    },
+    "GaussianSeedDepthBudgetFinite.lean": {
+      "sha256": "b9b2dffa1cc9586cc907881d54feacf014a91899bf6f101413949cfe4cf774db",
+      "bytes": 5507
+    },
+    "GaussianSeedDepthBudgetFinite.log": {
+      "sha256": "2408bbe5401ef2c2768493bc4f0ee11ac544db946b64adc8e07de80b5d66d2fc",
+      "bytes": 1120
+    }
+  },
+  "base_companion": {
+    "source": "groth-next/cmv-terminal/deterministic_cmv_signed_block_area_and_beta2_terminal_closure.md",
+    "sha256": "6458afa95f763c2c02367f161531971bd7fb38029b24d61888ba1b6868b07952",
+    "dependence": "exact relative lift, quadratic block expression and terminal floor (not restored as a new independent external theorem)"
+  },
+  "other_internal_dependencies": [
+    "TRACE-113/FM-013 native fixed exponential short-trace bound, record/remaining_breakthrough_task_20261021.md",
+    "exact_low_trace_surgery_and_sharp_discriminant_energy_indistinguishability.md, equations (1)-(2), with clock as initial support, nonnative obstruction only"
+  ],
+  "checks": {
+    "replay_commands": [
+      "python replay_native_gaussian_seed_depth.py",
+      "python replay_adaptive_backward_current_state.py"
+    ],
+    "exact_subset_Gram_cases": 18,
+    "exact_fourth_covariance_cases": 8,
+    "numerical_Gram_cases": 23,
+    "max_numerical_Gram_error": 4.476419235288631e-13,
+    "max_endpoint_budget_error": 3.979039320256561e-13,
+    "adaptive_cases": 171,
+    "max_adaptive_q_remainder_scaled": 5.910884628644338,
+    "max_marked_Hardy_scaled": 0.003552710162883319,
+    "max_reference_Gaussian_Euler_quadrature_error": 5.88418203051333e-15,
+    "replay_status": "PASS, synthetic supports/arrays only; exact finite covariance and subset algebra, numerical adaptive recurrence/current-state Taylor/generator verification. No assertion numerical proof of analytic diffusion limit or native estimates.",
+    "Lean_version": "4.33.1",
+    "Lean_cmd": "lean GaussianSeedDepthBudgetFinite.lean",
+    "Lean_status": "PASS, 10 finite rational/natural algebra kernels, no sorry, only standard axioms; no Mathlib imports",
+    "Lean_scope": "rising factorial, subset cardinality mass, positive product inequality, weighted budget, exponential cumulant scalar, prefix budget obstruction, triangular slope identity, adaptive cubic bound, max-clock square bound, finite telescoping."
+  },
+  "actual_proved": [
+    "two-sided finite-depth selected-weight positive Gram budget sandwich (all j)",
+    "positive linear-depth cumulative reflection lower bound",
+    "uniform weighted log Gram concentration around its deterministic mean",
+    "growing actual logarithmic prefix coefficient cap and radial energy law (simple spectrum)"
+  ],
+  "conditional_proved": [
+    "weighted log Gram curve F(u) equivalent to radial clock on compact fixed depths",
+    "adaptive block remainder and restricted marked Hardy cancellation",
+    "explicit backward current-state residual suffices for same-time endpoint sine diffusion law and true terminal weak Sine₂ via previous closure, no native path tightness or individual coefficient cap"
+  ],
+  "unresolved": [
+    "actual deterministic mean weighted log Gram curve F(u)",
+    "actual general combined current-state residual (A13)",
+    "actual density-one distinct support on all odd N (tower simple)",
+    "ordinary pair uniform integrability and J2"
+  ]
+}

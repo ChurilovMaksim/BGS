@@ -1,0 +1,137 @@
+{
+  "scope": "Fresh maintained/recovered original numerical replay + independent replay, exact optimizer controls and actual mutated predicates, bounded Lean only. Exact original Lean source is compiled and independently inspected by appending inspection-only stdin print commands; mathematical source not changed. Explicit-only independent scripts tested normal and -OO; main adapted guards tested all four optimize modes. No analytic proof inferred. Original source-specific runs use same environment for exact equality; historical numeric receipts retained separately.",
+  "runs": [
+    {
+      "claim": "BGS-TRACE-2480",
+      "path": "computations/verification/verify_native_dyson_retrospective.py",
+      "sha256": "7f5fe692d4926727e022836b9544b0fde3da4d0f79b85d6bab38cf3846253ce4",
+      "mode": "positive-normal-retrospective",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "circular cluster cases 726 max external covariance -2.93783163e-63 max covariance identity error 2.75506488e-40 max drift−cap -1.35544523e-60 PASS\nweighted Fourier matrix Taylor/singular tail checks 20 PASS\nmixed Gaussian convolution symbolic cancellation 4 signatures PASS\nbalanced rational 1/x cancellation symbolic PASS\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2480",
+      "path": "computations/verification/verify_native_dyson_retrospective.py",
+      "sha256": "7f5fe692d4926727e022836b9544b0fde3da4d0f79b85d6bab38cf3846253ce4",
+      "mode": "positive-repeat-retrospective",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "circular cluster cases 726 max external covariance -2.93783163e-63 max covariance identity error 2.75506488e-40 max drift−cap -1.35544523e-60 PASS\nweighted Fourier matrix Taylor/singular tail checks 20 PASS\nmixed Gaussian convolution symbolic cancellation 4 signatures PASS\nbalanced rational 1/x cancellation symbolic PASS\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2480",
+      "path": "evidence/research/grothendieck_fixed_micro_retrospective_2480_20261230/packets/retrospective-original-check.py.txt",
+      "sha256": "e5e89f9341bb9a5ba45ea9bd9d74229b1fceb737965e995f6ea021e17bbfff13",
+      "mode": "original-normal-retrospective",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "circular cluster cases 726 max external covariance -2.93783163e-63 max covariance identity error 2.75506488e-40 max drift−cap -1.35544523e-60 PASS\nweighted Fourier matrix Taylor/singular tail checks 20 PASS\nmixed Gaussian convolution symbolic cancellation 4 signatures PASS\nbalanced rational 1/x cancellation symbolic PASS\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2480",
+      "path": "computations/verification/verify_native_dyson_retrospective.py",
+      "sha256": "7f5fe692d4926727e022836b9544b0fde3da4d0f79b85d6bab38cf3846253ce4",
+      "mode": "opt-retrospective-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_dyson_retrospective.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2480",
+      "path": "computations/verification/verify_native_dyson_retrospective.py",
+      "sha256": "7f5fe692d4926727e022836b9544b0fde3da4d0f79b85d6bab38cf3846253ce4",
+      "mode": "opt-retrospective-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_dyson_retrospective.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2480",
+      "path": "computations/verification/verify_native_dyson_retrospective.py",
+      "sha256": "7f5fe692d4926727e022836b9544b0fde3da4d0f79b85d6bab38cf3846253ce4",
+      "mode": "opt-retrospective-env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_dyson_retrospective.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2480",
+      "path": "computations/verification/verify_native_dyson_retrospective.py",
+      "sha256": "7f5fe692d4926727e022836b9544b0fde3da4d0f79b85d6bab38cf3846253ce4",
+      "mode": "opt-retrospective-env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_dyson_retrospective.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2480",
+      "path": "computations/verification/verify_native_dyson_retrospective.py",
+      "sha256": "7f5fe692d4926727e022836b9544b0fde3da4d0f79b85d6bab38cf3846253ce4",
+      "mode": "mutant-retrospective",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_dyson_retrospective.py\", line 24, in <module>\n    raise RuntimeError('original finite predicate failed at line 21')\nRuntimeError: original finite predicate failed at line 21\n"
+    },
+    {
+      "claim": "BGS-TRACE-2480",
+      "path": "computations/verification/verify_native_dyson_retrospective_independent.py",
+      "sha256": "c683be0762f80afb8749a15e5ed29457db6d624509dab51c7c5ec53e0b3051e2",
+      "mode": "positive-normal-retrospective-independent",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"cluster_cases\": 1575, \"envelope_grid_cases\": 240, \"max_convolution_relative_error\": 4.395736353542926e-15, \"max_external\": 1.1447030439984025e-16, \"max_internal_drift_ratio\": 1.0, \"max_observed_envelope_scale\": 5.044800866802508, \"mixed_heat_cases\": 1600}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2480",
+      "path": "computations/verification/verify_native_dyson_retrospective_independent.py",
+      "sha256": "c683be0762f80afb8749a15e5ed29457db6d624509dab51c7c5ec53e0b3051e2",
+      "mode": "opt-retrospective-independent-OO",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"cluster_cases\": 1575, \"envelope_grid_cases\": 240, \"max_convolution_relative_error\": 4.395736353542926e-15, \"max_external\": 1.1447030439984025e-16, \"max_internal_drift_ratio\": 1.0, \"max_observed_envelope_scale\": 5.044800866802508, \"mixed_heat_cases\": 1600}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2480",
+      "path": "computations/verification/verify_native_dyson_retrospective_independent.py",
+      "sha256": "c683be0762f80afb8749a15e5ed29457db6d624509dab51c7c5ec53e0b3051e2",
+      "mode": "mutant-retrospective-independent",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_dyson_retrospective_independent.py\", line 18, in <module>\n    if True:raise RuntimeError('internal')\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: internal\n"
+    },
+    {
+      "claim": "BGS-TRACE-2480",
+      "path": "formalization/Bgs/NativeDysonRetrospectiveFinite.lean",
+      "sha256": "8913ded24571548ffad4fc1228d7eb180e6cf1d5249f12e4f0bd207352024392",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2480",
+      "path": "formalization/Bgs/NativeDysonRetrospectiveFinite.lean",
+      "sha256": "8913ded24571548ffad4fc1228d7eb180e6cf1d5249f12e4f0bd207352024392",
+      "mode": "lean-axiom-probe",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativeDysonRetrospectiveFinite.covariance_double_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeDysonRetrospectiveFinite.covariance_opposite_order' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeDysonRetrospectiveFinite.internal_drift_cap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeDysonRetrospectiveFinite.gaussian_variance_cancellation' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeDysonRetrospectiveFinite.balanced_rational_linear_cancel' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeDysonRetrospectiveFinite.symmetric_probe_pair_constant' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeDysonRetrospectiveFinite.gaussian_growth_young' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "exact_appended_probe": "#print axioms Bgs.NativeDysonRetrospectiveFinite.covariance_double_sum\n#print axioms Bgs.NativeDysonRetrospectiveFinite.covariance_opposite_order\n#print axioms Bgs.NativeDysonRetrospectiveFinite.internal_drift_cap\n#print axioms Bgs.NativeDysonRetrospectiveFinite.gaussian_variance_cancellation\n#print axioms Bgs.NativeDysonRetrospectiveFinite.balanced_rational_linear_cancel\n#print axioms Bgs.NativeDysonRetrospectiveFinite.symmetric_probe_pair_constant\n#print axioms Bgs.NativeDysonRetrospectiveFinite.gaussian_growth_young\n",
+      "probe_input_sha256": "019d49a3f5862912d504ab702b746b38f5b43c6e614a53d5d63360dc6b77d2e0"
+    }
+  ]
+}

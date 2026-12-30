@@ -1,0 +1,152 @@
+{
+  "scope": "finite deterministic synthetic supports, exact rational subset/cumulant checks and numerical Gram/Verblunsky identities, not native asymptotic verification",
+  "exact": {
+    "exact_subset_Gram_cases": 18,
+    "exact_covariance_fourth_expansion_cases": 8
+  },
+  "numerical": [
+    {
+      "N": 11,
+      "checks": [
+        {
+          "j": 1,
+          "reflection_Gram_error": 1.1102230246251565e-16,
+          "logsum_upper_slack": 0.4259160787355849
+        },
+        {
+          "j": 2,
+          "reflection_Gram_error": 1.1102230246251565e-16,
+          "logsum_upper_slack": 0.7541567286411157
+        },
+        {
+          "j": 5,
+          "reflection_Gram_error": 1.1102230246251565e-16,
+          "logsum_upper_slack": 1.1248294848279126
+        },
+        {
+          "j": 8,
+          "reflection_Gram_error": 0.0,
+          "logsum_upper_slack": 0.8955063429015713
+        },
+        {
+          "j": 11,
+          "reflection_Gram_error": 8.881784197001252e-15,
+          "logsum_upper_slack": 0.0
+        }
+      ],
+      "endpoint_budget_error": 7.105427357601002e-15,
+      "entropy_correction_over_N": 0.4259160787355847
+    },
+    {
+      "N": 31,
+      "checks": [
+        {
+          "j": 1,
+          "reflection_Gram_error": 2.2204460492503136e-16,
+          "logsum_upper_slack": 0.7191692658754322
+        },
+        {
+          "j": 2,
+          "reflection_Gram_error": 1.940721888749053e-16,
+          "logsum_upper_slack": 1.4348138558676207
+        },
+        {
+          "j": 7,
+          "reflection_Gram_error": 1.7763568394002505e-15,
+          "logsum_upper_slack": 4.678723471582428
+        },
+        {
+          "j": 15,
+          "reflection_Gram_error": 5.773159728050814e-15,
+          "logsum_upper_slack": 8.00083651236486
+        },
+        {
+          "j": 24,
+          "reflection_Gram_error": 2.1316282072803006e-14,
+          "logsum_upper_slack": 8.408714324405185
+        },
+        {
+          "j": 31,
+          "reflection_Gram_error": 3.623767952376511e-13,
+          "logsum_upper_slack": -1.2434497875801753e-13
+        }
+      ],
+      "endpoint_budget_error": 2.5579538487363607e-13,
+      "entropy_correction_over_N": 0.7191692658754327
+    },
+    {
+      "N": 81,
+      "checks": [
+        {
+          "j": 1,
+          "reflection_Gram_error": 0.0,
+          "logsum_upper_slack": 0.6037776920847001
+        },
+        {
+          "j": 2,
+          "reflection_Gram_error": 2.42861286636753e-17,
+          "logsum_upper_slack": 1.180036112541014
+        },
+        {
+          "j": 20,
+          "reflection_Gram_error": 2.220446049250313e-15,
+          "logsum_upper_slack": 9.265640953999254
+        },
+        {
+          "j": 40,
+          "reflection_Gram_error": 1.7763568394002505e-15,
+          "logsum_upper_slack": 13.334684264640256
+        },
+        {
+          "j": 64,
+          "reflection_Gram_error": 7.105427357601002e-14,
+          "logsum_upper_slack": 11.308858901825207
+        },
+        {
+          "j": 81,
+          "reflection_Gram_error": 4.476419235288631e-13,
+          "logsum_upper_slack": -7.815970093361102e-14
+        }
+      ],
+      "endpoint_budget_error": 3.979039320256561e-13,
+      "entropy_correction_over_N": 0.6037776920846998
+    },
+    {
+      "N": 161,
+      "checks": [
+        {
+          "j": 1,
+          "reflection_Gram_error": 2.2204460492503128e-16,
+          "logsum_upper_slack": 0.49098920440935545
+        },
+        {
+          "j": 2,
+          "reflection_Gram_error": 2.636779683484747e-16,
+          "logsum_upper_slack": 0.9773801351027491
+        },
+        {
+          "j": 40,
+          "reflection_Gram_error": 6.217248937900877e-15,
+          "logsum_upper_slack": 15.47561631791725
+        },
+        {
+          "j": 80,
+          "reflection_Gram_error": 4.263256414560601e-14,
+          "logsum_upper_slack": 23.4565794084637
+        },
+        {
+          "j": 128,
+          "reflection_Gram_error": 1.4210854715202004e-13,
+          "logsum_upper_slack": 18.855145241077423
+        },
+        {
+          "j": 161,
+          "reflection_Gram_error": 1.4210854715202004e-13,
+          "logsum_upper_slack": 1.4210854715202004e-14
+        }
+      ],
+      "endpoint_budget_error": 2.2737367544323206e-13,
+      "entropy_correction_over_N": 0.490989204409356
+    }
+  ]
+}

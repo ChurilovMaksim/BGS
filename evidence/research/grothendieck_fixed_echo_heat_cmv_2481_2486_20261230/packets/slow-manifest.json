@@ -1,0 +1,111 @@
+{
+  "scope": "fixed microscopic Dyson time slow-diffeomorphism stability; actual native Möbius/weak-generator-phase heat transfers and low-charge kernel shoulder; nonnative exact native-prefix clock heat Bragg obstruction. Actual heated Sine law OPEN.",
+  "files": {
+    "replay_heat_diffeomorphism_bragg.py": {
+      "sha256": "ef131a075177d0b7e525f201553237dd99f279efe10f72a09f99e23e3e0958a5",
+      "bytes": 3646
+    },
+    "replay_heat_low_charge_shoulder.json": {
+      "sha256": "3aaf2387a4c8cfe404f7d3b6a85bf9222fedb173d6d147fd7129f39686cb7f69",
+      "bytes": 158
+    },
+    "replay_heat_diffeomorphism_bragg.json": {
+      "sha256": "871afe6e42534b85beca25ac7c445dfc9f387d5d594b9cdf87471ef60acafacf",
+      "bytes": 2121
+    },
+    "slow_diffeomorphism_dyson_stability_and_native_prefix_bragg_memory.md": {
+      "sha256": "faa27c5c59a020944ca9b29cf2e8b5b5048b076cbdf554f46078cd55e897314b",
+      "bytes": 24357
+    },
+    "SlowDiffeomorphismHeatFinite.log": {
+      "sha256": "266db98618a61e21b9cd9538f238f0a99260b52dd58ac31d9adfffa8fa9f56af",
+      "bytes": 555
+    },
+    "SlowDiffeomorphismHeatFinite.lean": {
+      "sha256": "94600e3706e6e928da6c6fa5113c04acc5a9025db6576f50dca22e7917c6d1d5",
+      "bytes": 2225
+    },
+    "replay_heat_low_charge_shoulder.py": {
+      "sha256": "f0c80e701e50e2ca394c62d65aecb74670c18220292d907c574eb67262de8508",
+      "bytes": 1112
+    }
+  },
+  "primary_external": {
+    "author": "Emmanuel Cépa and Dominique Lépingle",
+    "title": "Brownian particles with electrostatic repulsion on the circle: Dyson’s model for unitary random matrices revisited",
+    "journal": "ESAIM Probability and Statistics 5 (2001) 203–224",
+    "doi": "10.1051/ps:2001109",
+    "url": "https://www.numdam.org/item/PS_2001__5__203_0.pdf",
+    "verified_locators": [
+      "Theorem 2.2 printed p.208 / PDF index 5 (strong solution)",
+      "Eq. (2.53), Theorem 3.1 printed p.214 / PDF index 11 (circular SDE and noncollision)"
+    ],
+    "claim_use": "synchronous strong circular solution for gamma=1 after time scaling, distinct starts; repeated bounded-observable extension via finite heat Feller continuity"
+  },
+  "internal_dependencies": [
+    "FLOW-014 U6 arbitrary-start kernel, Kieburg–Li–Zhang–Forrester arXiv:2012.11993v2 Prop12 Thm7(3) Prop21 as already verified there",
+    "FLOW-009 actual Möbius centering and fixed trace FM-013/TRACE-113",
+    "TRACE-1978/1953 native generator-phase weak transport and cyclic ordered velocity matching",
+    "exact_low_trace_surgery_and_sharp_discriminant_energy_indistinguishability.md equations (1)-(2), nonnative comparison only"
+  ],
+  "checks": {
+    "replay_commands": [
+      "python replay_heat_diffeomorphism_bragg.py",
+      "python replay_heat_low_charge_shoulder.py"
+    ],
+    "high_precision_pair_cases": 810,
+    "max_pair_distortion_scaled": 2.0099465017070393,
+    "max_pair_absorption_scaled": 0.9534508641269356,
+    "clock_times_checked": [
+      0.03,
+      0.2,
+      1.0,
+      5.0,
+      20.0
+    ],
+    "clock_Riemann_errors": {
+      "0.03": [
+        3.357528011949107e-06,
+        2.1299787877904208e-07,
+        1.3362307593745015e-08
+      ],
+      "0.2": [
+        3.2232693481681896e-05,
+        2.0451402499011007e-06,
+        1.283021045517252e-07
+      ],
+      "1.0": [
+        0.00016053654914696333,
+        1.0226734731968307e-05,
+        6.417385507127837e-07
+      ],
+      "5.0": [
+        0.0007246774406205409,
+        5.0788941457760237e-05,
+        3.207327574143888e-06
+      ],
+      "20.0": [
+        0.0010677666291869965,
+        0.00018360832889186582,
+        1.274452888709132e-05
+      ]
+    },
+    "exact_interpolation_cases": 150,
+    "replay_status": "PASS, synthetic finite coefficients and high precision pair inequalities; no native heat simulation or universal fixed-time inference",
+    "Lean_version": "4.33.1",
+    "Lean_command": "lean SlowDiffeomorphismHeatFinite.lean",
+    "Lean_status": "PASS 5 rational algebra declarations, no warnings/sorry, only standard axioms (standard import Lean, no Mathlib)",
+    "Lean_scope": "pair absorption, pair derivative splitting, Young energy, drift pair count, Bragg coefficient numerator; no analytic SDE/kernel proof formalized"
+  },
+  "native_proved": [
+    "fixed microscopic heat stability under actual Möbius centering O(N^-1/2) for bounded Laplace",
+    "cyclic ordered phase-family weak transfer remains valid after fixed microscopic heat using synchronous contraction",
+    "low-charge logarithmic offband interpolation shoulder o(1), local trace norm o(1), all heat times (no full Fredholm comparison)"
+  ],
+  "nonnative_obstruction": "exact literal native complex short prefix + native determinant + optional true eigenbasis + D/N→0 crystal keeps persistent Bragg harmonics at every fixed microscopic heat time; comparator is not literal matrix",
+  "unresolved": [
+    "actual native fixed-s local heat Sine2",
+    "full high-charge interpolation and signed Fredholm contractions at Heisenberg scale",
+    "original common-origin Sine2 and J2/UI"
+  ]
+}

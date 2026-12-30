@@ -1,0 +1,38 @@
+{
+  "status": "FAILED (preserved; never counted as pass)",
+  "pr": 699,
+  "head": "033f7c6f24da7de014cacd69d5a8b2876c9d8e37",
+  "base": "add69c2cbd6f904b5b1f6b21b8335ef498c0d715",
+  "checkout": "905f1eb3ec25d2d74fcebb4f0e32793d10623b67",
+  "tree": "819d69aca47da1b645432dce29538fb364711560",
+  "workflow_run": 52761001402,
+  "shard5_job": 163320130874,
+  "aggregate_job": 163330478990,
+  "artifact_id": 18249186766,
+  "artifact_sha256": "110c531491cbfe6c88b079d9b679ccbdd4a96233506db90cd323aff4785738c2",
+  "artifact_bytes": 2382317,
+  "workspace_json_sha256": "9c818c63c881227b8f9ebfad77c4af36d38abf3c5c241877d47f396e17c7e062",
+  "passed": 403,
+  "total": 404,
+  "failed_invocation": {
+    "name": "verify_native_sharp_exterior_coupling_pin",
+    "source": "computations/verification/verify_native_sharp_exterior_coupling_pin.py",
+    "sha256": "ca2c9768bda080d1a4ae1e9a318ead8dcc23211d8f0622c4d038533051d68658",
+    "source_unchanged": true,
+    "command": [
+      "/opt/hostedtoolcache/Python/3.13.18/x64/bin/python",
+      "/home/runner/work/BGS/BGS/computations/verification/verify_native_sharp_exterior_coupling_pin.py"
+    ],
+    "exit_code": 1,
+    "execution_status": "failed",
+    "executable_sha256": "a320e4e17ce92f6f9615eb922344155f74fbfa6855ea0aca40266dbecba7a52d",
+    "seconds": 0.466,
+    "declared_wall_timeout_seconds": 360,
+    "log_sha256": "7ea9069d4edb218047d00412c1e277e81d7ac6dbe7fe8d51543ddb70453dd128"
+  },
+  "failed_log_sha256": "7ea9069d4edb218047d00412c1e277e81d7ac6dbe7fe8d51543ddb70453dd128",
+  "shard5_job_log_sha256": "70b1f60d5aad05aa7e84adb3d51bac7817f0a8692910fa3efcb20a955bc5e2f4",
+  "aggregate_job_log_sha256": "720b930264109d57e15701b072ccd8fbebc1a83b188278638ed55578fce1300e",
+  "aggregate_result": "failure (WORKSPACE_RESULT=failure; no aggregate ZIP)",
+  "source_manifest_input": "779772de91953f0f6e97fff7738306ff8eaf738b40b268842ec5f2f4877580ad"
+}

@@ -1,0 +1,3 @@
+# Exact narrow primary inputs
+
+Two new explicit narrow source contracts, without change to any previous record. Faure–Tsujii 2013 arXiv v2 primary PDF SHA256 0b597be8902e94f5b1a7adf4cbf1b85953a7ea4cd89166d485efbb739831e23b; Theorem1.15 printed p.15, Remark1.13 p.14, Definitions7.12 p.116 and5.9 p.87. Cépa–Lépingle 2001 primary PDF SHA256 c4b026562ce0863c581ca8baefb388270b500081cd6a6046733b3314da01251e independently downloaded and Theorem2.2 p.208, Eq(2.53)/Theorem3.1 p.214 read directly. Katori–Tanemura lattice-start Dyson kernel is prior, already credited via FLOW-018/EXT-KT-2009, exactly unchanged. No native microscopic universality imported.

@@ -3741,6 +3741,66 @@
         "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/metadata_reconciliation.md"
       ],
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261230_grothendieck_reviewed_legacy_2449_2461.json#EXT-GREGORATTI-WERNER-2004-FEEDBACK"
+    },
+    {
+      "id": "EXT-VV-2009-CAROUSEL-TERMINAL",
+      "authors": [
+        "Benedek Valkó",
+        "Bálint Virág"
+      ],
+      "title": "Continuum limits of random matrices and the Brownian carousel",
+      "identifier": "DOI:10.1007/s00222-009-0180-z; arXiv:0712.2000v4",
+      "pinned_version": "Inventiones Mathematicae 177 (2009), 463–508; arXiv v4 dated 21 January 2009, 53 pages.",
+      "locator": "Theorem 1 printed p.3 (PDF index 2); equation (2) and Proposition 4 printed p.5 (index 4); Proposition 9(iii),(iv),(vii) printed p.8 (index 7), proof p.9; Theorem 7 printed p.6 (index 5), proof §2.4 pp.12–13.",
+      "mapping": "Coupled stochastic sine equation with common Brownian noise, Sine-beta point count via terminal phase, monotone floors, lattice terminal value and expected count, plus eventual approach from above at beta <= 2. At beta two angular density 1/(2pi) becomes unit density by dividing angular positions by 2pi. These stochastic reference inputs are prior. Deterministic short-block expansion, oriented signed area, partial Hardy cancellation, and terminal floor removal conditional on marked-depth hypotheses are internal; the actual native marked hypotheses remain open.",
+      "dependency_role": "Prior coupled stochastic sine equation and beta-two eventual approach from above, used only for the conditional deterministic CMV terminal transfer.",
+      "source_url": "https://arxiv.org/pdf/0712.2000v4",
+      "checked_on": "2026-12-30",
+      "project_sources": [
+        "mathematics/fixed-map/deterministic_cmv_signed_block_area_and_beta2_terminal_closure.md",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261230_grothendieck_heat_cmv_gaussian_2477_2479.json#EXT-VV-2009-CAROUSEL-TERMINAL"
+    },
+    {
+      "id": "EXT-FAURE-TSUJII-2013-FIXED-MODE",
+      "authors": [
+        "Frédéric Faure",
+        "Masato Tsujii"
+      ],
+      "title": "Prequantum transfer operator for symplectic Anosov diffeomorphism",
+      "identifier": "arXiv:1206.0282v2",
+      "pinned_version": "arXiv v2, 10 May 2013, primary PDF 197 pages",
+      "locator": "Theorem 1.15 printed p.15 (PDF index 14), Remark 1.13 p.14 (index13), Definitions 1.9,1.11,7.12 p.116 (index115), Definition 5.9 p.87 (index86).",
+      "mapping": "Fixed integer prequantum mode anisotropic Sobolev Hilbert completion and essential spectral radius bound. The actual literal fixed-K mark, absence of peripheral resonances for the physical map, and uniform finite-window transfer are proved separately. No high-mode band estimate imported.",
+      "dependency_role": "Prior fixed-mode anisotropic spectral result only.",
+      "source_url": "https://arxiv.org/pdf/1206.0282v2",
+      "checked_on": "2026-12-30",
+      "project_sources": [
+        "mathematics/fixed-map/native_fixed_difference_coherent_echo_logarithmic_uniform_long_clock_rate_locator_corrected.md",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261230_grothendieck_fixed_echo_heat_cmv_2481_2486.json#EXT-FAURE-TSUJII-2013-FIXED-MODE"
+    },
+    {
+      "id": "EXT-CEPA-LEPINGLE-2001-CIRCULAR-STRONG",
+      "authors": [
+        "Emmanuel Cépa",
+        "Dominique Lépingle"
+      ],
+      "title": "Brownian particles with electrostatic repulsion on the circle: Dyson’s model for unitary random matrices revisited",
+      "identifier": "DOI:10.1051/ps:2001109",
+      "pinned_version": "ESAIM Probability and Statistics 5 (2001), 203–224, 22-page primary PDF",
+      "locator": "Theorem 2.2 printed p.208 (PDF index5); Equation (2.53) and Theorem 3.1 p.214 (index11).",
+      "mapping": "Strong synchronous circular Dyson solution and noncollision at gamma=1 after time scaling, for distinct starts. Repeated-start extension only via finite heat Feller continuity; no infinite process construction or native spectral conclusion imported.",
+      "dependency_role": "Prior finite circular SDE well-posedness and noncollision only.",
+      "source_url": "https://www.numdam.org/item/PS_2001__5__203_0.pdf",
+      "checked_on": "2026-12-30",
+      "project_sources": [
+        "mathematics/fixed-map/slow_diffeomorphism_dyson_stability_and_native_prefix_bragg_memory.md",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261230_grothendieck_fixed_echo_heat_cmv_2481_2486.json#EXT-CEPA-LEPINGLE-2001-CIRCULAR-STRONG"
     }
   ]
 }

@@ -1,0 +1,26 @@
+{
+  "files": {
+    "groth-next/gaussian-relative-audit/audit_gaussian_relative.md": "3eac4b26a8b7f82b15d496d3a816213fbd66080ae7c4504d11b4d400e4f28a8f",
+    "inverse-global/gaussian-relative/NativeGaussianRelativeFinite.lean": "97ddebaa579b8a873750e8f82477d669a0fc434d7cecac259ff5933709d6faac",
+    "inverse-global/gaussian-relative/finite.json": "1bce12a7339c2b3ea7e306b969d6bc33b3cac5fe48e2ab46ea8ef46e54b0843b",
+    "inverse-global/gaussian-relative/guards.json": "050c4b1f83c130d08b88e8b1e1d8a4246c0e11d673197e426f533500abd54bc1",
+    "inverse-global/gaussian-relative/lean.log": "4c776583f5be08d0c651f6298e3fd6e951fab8366f60e373905a638070f13eea",
+    "inverse-global/gaussian-relative/verify_native_gaussian_relative.py": "a78cfd44f45e14874f14f357bc0d20f32f7751f2e76eb3c5cc00624661811004",
+    "inverse-global/signed-coproduct-recovered/native_exact_positive_gaussian_relative_weyl_mark_working.md": "751d94876f99a5f2d421701659cd1f9fad9c39b139d8d371370693b869764274",
+    "inverse-global/signed-coproduct-recovered/verify_native_signed_difference_level_coproduct.py": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13",
+    "inverse-global/signed-coproduct/native_exact_signed_difference_level_coproduct_and_bell_erasure.md": "97c4e97d4dd7c8bd73b03f78105aca2b7c1117c684bab9a397dfef99516d8e68"
+  },
+  "finite_replay": "OPENBLAS_NUM_THREADS=1 python inverse-global/gaussian-relative/verify_native_gaussian_relative.py",
+  "finite_summary": {
+    "below_threshold_witnesses": 6,
+    "exact_CRT_phase": 7400,
+    "guards_exact_diagnostics": 25,
+    "physical_mark_NONLITERAL_clocks": 3,
+    "positive_Fourier_Poisson_cases": 12,
+    "same_level_period_cases": 3
+  },
+  "lean_replay": "R=$PWD; export LEAN_PATH=$(find \"$R/verify-new/lean-baseline/.lake/packages\" -path \"*/.lake/build/lib/lean\" -type d|paste -sd:); \"$R/verify-new/tools/lean-4.33.1-linux/bin/lean\" inverse-global/gaussian-relative/NativeGaussianRelativeFinite.lean",
+  "lean_scope": "9 bounded arithmetic/Gaussian scalar exponent and finite positive Gram kernels, not full Poisson or quantum operator formalization.",
+  "scope": "Coprime odd N>M signed relative Weyl, Gaussian PSD for effective flux aperture, rank K critical eventually, sharp proportional lower-threshold failure, exact spectral marginal uniformization and all-clock cross-mark identity. Actual coherent cross-echo remains unevaluated.",
+  "status": "ANALYTIC PASS exact source, finite positive/negative replay PASS, 25 exact diagnostic guards PASS, Lean 4.33.1 nine bounded kernels PASS no warnings. Unnumbered coherent constructive geometry only, not a spectral transport theorem or BGS closure."
+}

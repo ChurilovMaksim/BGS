@@ -173,6 +173,9 @@ def check_external_epoch(root, epoch):
     allowed.add('EXT-BUMP-GAMBURD-2006-SCHUR')
     allowed.add('EXT-GREGORATTI-WERNER-2003-REVERSIBILITY')
     allowed.add('EXT-GREGORATTI-WERNER-2004-FEEDBACK')
+    allowed.add('EXT-VV-2009-CAROUSEL-TERMINAL')
+    allowed.add('EXT-CEPA-LEPINGLE-2001-CIRCULAR-STRONG')
+    allowed.add('EXT-FAURE-TSUJII-2013-FIXED-MODE')
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')
@@ -274,6 +277,12 @@ def check_external_epoch(root, epoch):
         rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
         digest=hashlib.sha256(json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()
         require(digest==wanted,'newly admitted reviewed legacy primary contract differs: '+key)
+    vv={name:value for name,value in active['EXT-VV-2009-CAROUSEL-TERMINAL'].items() if name!='metadata_audit'}
+    require(hashlib.sha256(json.dumps(vv,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()=='00d106af3c976aee5f1fddbd5dea9d966b19e2aabf577e0ecf62f2e842e5a1b9','newly admitted Valko--Virag terminal contract differs')
+    new_contract={name:value for name,value in active['EXT-FAURE-TSUJII-2013-FIXED-MODE'].items() if name!='metadata_audit'}
+    require(hashlib.sha256(json.dumps(new_contract,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()=='c83d8c54e7f702d3c46b6469860faf7e193d4723a882d165e4138872b206ba80','newly admitted exact narrow contract differs: EXT-FAURE-TSUJII-2013-FIXED-MODE')
+    new_contract={name:value for name,value in active['EXT-CEPA-LEPINGLE-2001-CIRCULAR-STRONG'].items() if name!='metadata_audit'}
+    require(hashlib.sha256(json.dumps(new_contract,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()=='be87c1593f54cf014eaf180046713933cc1d0930787ea6a45b707117c3ab93c0','newly admitted exact narrow contract differs: EXT-CEPA-LEPINGLE-2001-CIRCULAR-STRONG')
     amended={}
     for row in external_amendments(root):
         require(isinstance(row,dict) and

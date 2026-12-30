@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "d1abcf6bfa9d9823b6b9f69d084b249f5b4c630ea4dfa7ecb8a7465eebcd5309",
+  "registry_sha256": "247302f065c434ac9bd99a8d89ca3084f52d742881d4e8249a132e6659185adc",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -126,6 +126,11 @@
     "manuscript/unified_sections/grothendieck_native_composite_pair_2472.tex",
     "manuscript/unified_sections/grothendieck_native_branch_cartan_2473_2474.tex",
     "manuscript/unified_sections/grothendieck_native_level_coproduct_2475.tex",
+    "manuscript/unified_sections/grothendieck_native_signed_coproduct_2476.tex",
+    "manuscript/unified_sections/grothendieck_heat_cmv_gaussian_2477_2479.tex",
+    "manuscript/unified_sections/grothendieck_fixed_micro_retrospective_2480.tex",
+    "manuscript/unified_sections/grothendieck_fixed_echo_heat_cmv_2481_2486.tex",
+    "manuscript/unified_sections/grothendieck_heated_poisson_transport_2487_2489.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -193,15 +198,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2412,
-    "claim_sources": 2171,
-    "claims_with_prose_locator": 2273,
+    "claims": 2426,
+    "claim_sources": 2185,
+    "claims_with_prose_locator": 2287,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 56,
-    "claims_with_either_locator": 2412,
+    "claims_with_either_locator": 2426,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3392,
-    "topic_paths_without_direct_registered_claim": 1232
+    "maintained_topic_paths": 3425,
+    "topic_paths_without_direct_registered_claim": 1251
   },
   "claims": [
     {
@@ -1180,6 +1185,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 799
+        },
+        {
+          "tex": "unified_sections/grothendieck_fixed_echo_heat_cmv_2481_2486.tex",
+          "line": 910
         }
       ],
       "primary_source_locators": [],
@@ -1428,6 +1437,26 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 1688
+        },
+        {
+          "tex": "unified_sections/grothendieck_fixed_echo_heat_cmv_2481_2486.tex",
+          "line": 853
+        },
+        {
+          "tex": "unified_sections/grothendieck_fixed_echo_heat_cmv_2481_2486.tex",
+          "line": 915
+        },
+        {
+          "tex": "unified_sections/grothendieck_fixed_echo_heat_cmv_2481_2486.tex",
+          "line": 919
+        },
+        {
+          "tex": "unified_sections/grothendieck_fixed_echo_heat_cmv_2481_2486.tex",
+          "line": 978
+        },
+        {
+          "tex": "unified_sections/grothendieck_heated_poisson_transport_2487_2489.tex",
+          "line": 95
         }
       ],
       "primary_source_locators": [],
@@ -2954,6 +2983,10 @@
         {
           "tex": "unified_sections/forward_mixed_channels_and_spiral_pressure_2218_2225.tex",
           "line": 13
+        },
+        {
+          "tex": "unified_sections/grothendieck_fixed_echo_heat_cmv_2481_2486.tex",
+          "line": 361
         }
       ],
       "primary_source_locators": [],
@@ -9161,6 +9194,10 @@
         {
           "tex": "unified_sections/grothendieck_reviewed_legacy_2449_2461.tex",
           "line": 514
+        },
+        {
+          "tex": "unified_sections/grothendieck_fixed_echo_heat_cmv_2481_2486.tex",
+          "line": 361
         },
         {
           "tex": "unified_sections/november_fixed_map_continuation.tex",
@@ -86238,6 +86275,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 115147
+        },
+        {
+          "tex": "unified_sections/grothendieck_fixed_echo_heat_cmv_2481_2486.tex",
+          "line": 966
         }
       ],
       "primary_source_locators": [],
@@ -112241,6 +112282,660 @@
       ],
       "registered_boundary": "For any fixed r≥2 positive odd source levels n_i, K=sum n_i and F=diag(n_i), explicit integer weighted isogeny A with center column ones and D=A^T F A=diag(K,d_1,...,d_{r-1}), relative d_k=S_k n_{k+1} S_{k+1}/gcd(S_k,n_{k+1})² positive even integer. Exact parity and weighted symplectic line multipliers. There is a finite isometry J to the auxiliary ordinary comb tensor levels d_a (even levels auxiliary only, no original physical even family), with exact grid range and joint Weyl covariance; full correlated actual kick and auxiliary bare dynamics intertwine original tensor U exactly up to the stated scalar convention. This gives exact trace at ALL clocks, no phase average or asymptotic truncation. For equal source levels n_i=N, d=(rN,2N,6N,...,r(r-1)N), Delta=|det A|=r!. The ordinary interacting generator is explicitly not asymptotically decoupled on the full auxiliary space (exact positive normalized HS correction), and the equal odd triple center-only generator has exact positive compressed range leakage; not a full fixed-time exponent comparison. Complete abelian deck group of order Delta² gives exact finite Fourier projector for zero-twist J range, exact twisted standard comb character sectors with explicit bare twist permutation and interacting same physical generator covariance, and full auxiliary all-clock trace decomposition over returned source-sector products. For equal N the (r!)² sectors are constant in N and clock; exact zero-twist coefficient gives product_i Tr U_{n_i}^m (positive shores only). Modulus yields |p_m|² in equal pair, or appropriate 2/3 power for equal odd triple. Relative modes and all nonlinear phases are retained; no independent Haar averaging, no scalar relative-vacuum reduction or separate interacting trace evaluation, no signed conjugate theorem here, no J2 or BGS weak Sine2 conclusion.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2476",
+      "state": "proved",
+      "title": "Exact signed difference-level center-relative coproduct, invariant Bell erasure and actual relative interaction obstruction",
+      "source": "mathematics/fixed-map/registration_trace_2476.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_native_signed_coproduct_2476.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_native_signed_coproduct_2476.tex",
+          "line": 6
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-765",
+        "BGS-TRACE-2475"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_native_signed_coproduct_2476_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_native_signed_coproduct_2476_20261230/finite_replay.json",
+        "evidence/research/grothendieck_native_signed_coproduct_2476_20261230/canonical_render.json",
+        "evidence/research/grothendieck_native_signed_coproduct_2476_20261230/README.md",
+        "evidence/research/grothendieck_native_signed_coproduct_2476_20261230/audits/audit_exact_signed_difference_level_coproduct_bell_erasure.md",
+        "evidence/research/grothendieck_native_signed_coproduct_2476_20261230/audits/independent_signed_difference_level_source_audit.md",
+        "evidence/research/grothendieck_native_signed_coproduct_2476_20261230/packets/finite-recovered.json",
+        "evidence/research/grothendieck_native_signed_coproduct_2476_20261230/packets/guard-recovered.json",
+        "evidence/research/grothendieck_native_signed_coproduct_2476_20261230/packets/lean-recovered.log",
+        "evidence/research/grothendieck_native_signed_coproduct_2476_20261230/packets/manifest-recovered-final.json",
+        "evidence/research/grothendieck_native_signed_coproduct_2476_20261230/packets/manifest-recovered.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_signed_difference_level_coproduct.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSignedDifferenceLevelCoproductFinite.lean"
+      ],
+      "registered_boundary": "For any original odd levels N>M>0 at literal fixed coupling, use ordinary real half-phase signed Weyl on geometric X_n, conjugation at the same coordinate, h=gcd(N,M), a=M/h,b=N/h,kappa=b-a,K=N-M=h kappa and R=h a b kappa=NMK/h². Exact signed weighted isogeny for F=diag(N,-M), center difference level K and negative relative level -R; explicit finite isometry of all source tensor states into auxiliary signed ordinary comb (even and negative auxiliary, not original even dynamics). Exact signed comb phases and full correlated physical generator/bare dynamics intertwine actual U_N tensor conjugate U_M and yield exact cross-level trace identity at EVERY integer clock; K=0 same-level case excluded. For coprime odd N,M, including adjacent odd N,N-2, exact invariant Bell encoding with center marginal maximally mixed and P(B tensor I)P=(Tr B/K)P, no logical center information. Quantitative normalized HS product leakage/relative Bell cancellation; conditional trace error rates are sufficient upper bounds only, not a necessity for signed sums or an actual approximation. For each fixed nonzero Fourier label the actual logical relative Weyl law tends to Haar with vanishing nonzero moments exactly eventually; along N-M fixed, normalized single-mode difference singular law tends to 2|sin(Theta/2)|, no density-one low-relative-action cancellation. Exact centered full Hamiltonian normalized HS square on code (N²+M²) sum_{d nonzero}|g_d|², centered center-only compression scalar in coprime case. Generator statement only, no fixed-time/Heisenberg exponential bound, no adjacent dimension trace continuity/recursion, no same-level K=0 continuation, no actual cross-echo evaluation or J2/BGS closure.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2477",
+      "state": "proved",
+      "title": "Uniform microscopic Dyson noise removal and exact balanced complete positive-ratio dual hierarchy",
+      "source": "mathematics/fixed-map/registration_trace_2477.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_heat_cmv_gaussian_2477_2479.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_heat_cmv_gaussian_2477_2479.tex",
+          "line": 6
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FLOW-014",
+        "BGS-TRACE-2312",
+        "BGS-TRACE-2460",
+        "BGS-TRACE-2470"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/finite_replay.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/canonical_render.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/README.md",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/verifier_adaptations.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/audits/audit_uniform_heat_dual.md",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/audits/heat_final_exact_binding.md",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/heat-independent-original-replay_heat_dual.py.txt",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/heat-manifest.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/heat-original-check-log.txt",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/heat-original-heat-transfer-global-check.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_microscopic_dyson_dual.py",
+        "computations/verification/verify_native_microscopic_dyson_dual_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMicroscopicDysonDualFinite.lean"
+      ],
+      "registered_boundary": "For every deterministic or random circular unitary spectrum at arbitrary N (including repeated eigenvalues and the literal physical sequence along all odd levels), single common uniform origin, unnormalized Hilbert--Schmidt generator Delta/2 and physical group time 4pi² s/N²: uniformly over U,N, every fixed nonnegative smooth compact Laplace test changes at most C_f sqrt(s), 0<=s<=1. Smooth positive inverse-square screened test including every fixed complete product of positive determinant ratios changes by C_g s. Exact signed common-field integration by parts and localized pair bound require no count UI or collision separation. Thus weak Sine₂ after any s_N->0 or after a sequence of fixed s_j->0 implies unheated weak law. Exact pointwise complete signed heat character cancellation, not individual character decay. Exact mixed-sign balanced finite probe dual with signed-centroid quotient, complex-b modulus positivity and wedge-limited analytic structure; explicit PDE-only comparator flat at one positive time shows local PDE alone does not give retrospective injectivity. This result excludes unbounded pair observables, actual fixed-positive or vanishing-time noisy universality, fixed-positive-time reverse theorem here, actual J2 or BGS closure.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2478",
+      "state": "proved",
+      "title": "Deterministic CMV signed block quadrature and beta-two terminal floor closure",
+      "source": "mathematics/fixed-map/registration_trace_2478.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_heat_cmv_gaussian_2477_2479.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_heat_cmv_gaussian_2477_2479.tex",
+          "line": 147
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [],
+      "external_dependencies": [
+        "EXT-VV-2009-CAROUSEL-TERMINAL"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/finite_replay.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/canonical_render.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/README.md",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/verifier_adaptations.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/audits/cmv-audit_cmv_terminal.md",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/audits/cmv-final_source_reattestation.md",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/cmv-DeterministicCMVBlockAreaFinite.log",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/cmv-independent-original-replay_cmv_terminal.py.txt",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/cmv-manifest.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/cmv-original-replay_cmv_block_closure.py.txt",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/cmv-replay_cmv_block_closure.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_deterministic_cmv_block_closure.py",
+        "computations/verification/verify_deterministic_cmv_terminal_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/DeterministicCMVBlockAreaFinite.lean"
+      ],
+      "registered_boundary": "For arbitrary deterministic simple finite circular spectrum with a frozen positive cyclic measure, exact Szegő/Blaschke relative lift under ONE common origin, winding mean and individual Haar marginal, monotone integer floors. Exact oriented quadratic short-block signed area and uniform cubic-plus-mesh Taylor bound, finite Hardy cancellations on the explicitly restricted analytic marked products, and eight signed-test drift/covariance/current-state criteria. Conditional marked block convergence to beta-two coupled stochastic sine equation under native coefficient cap, radial profile, tightness and marked residual hypotheses. Terminal true point counts reduce to finite-depth monotone floors via Markov and the exact uniform terminal starting phase without independence, using prior beta-two eventual approach from above and count expectation. Density-one distinct support transfers weak local law if established; arbitrary repeated spectra are not treated as simple without that control. Genuine deterministic terminal and block theorems, not proof actual native required profile/cap/tightness/full marks. No pair UI or J2/BGS closure.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2479",
+      "state": "proved",
+      "title": "Exact flux-continuous positive Gaussian relative Weyl mark and critical all-clock interlevel correlation",
+      "source": "mathematics/fixed-map/registration_trace_2479.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_heat_cmv_gaussian_2477_2479.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_heat_cmv_gaussian_2477_2479.tex",
+          "line": 307
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2476"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/finite_replay.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/canonical_render.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/README.md",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/verifier_adaptations.json",
+        "computations/verification/verify_native_signed_difference_level_coproduct.py",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/audits/audit_gaussian_relative.md",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/gaussian-finite.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/gaussian-guards.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/gaussian-lean.log",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/gaussian-manifest.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/gaussian-original-verify_native_gaussian_relative.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_gaussian_relative.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGaussianRelativeFinite.lean"
+      ],
+      "registered_boundary": "Actual coprime odd N>M with D=NM and K=N−M, physical signed pair and ordinary half-phase Weyls. Exact CRT relative flux representation, Gaussian positive operator above gamma>=pi K/(2D), sharp proportional below-threshold nonpositivity, nonnegative Gaussian Gram factorization under congruence, exact critical rank <=K and rank K eventually with the proved Gram estimate, critical nonzero eigenvalues tending uniformly to 1/2 in the stated aperture regime. Exact uniformized positive spectral mark with both marginals native normalized spectral laws and all integer-clock cross-mark identity, including commuting equal-level positive mark for every gamma>0. No independence, product-factorization of dynamics or invariance of coherent relative subspace, no estimate of actual marked long cross-echo in this theorem, no native same-level pair limit or J2/BGS.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2480",
+      "state": "proved",
+      "title": "Fixed positive microscopic Dyson-time retrospective Sine₂, controlled common-target injectivity and backward count-moment transfer",
+      "source": "mathematics/fixed-map/registration_trace_2480.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_fixed_micro_retrospective_2480.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_fixed_micro_retrospective_2480.tex",
+          "line": 6
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2477",
+        "BGS-FLOW-014",
+        "BGS-TRACE-1885",
+        "BGS-TRACE-1004",
+        "BGS-TRACE-2411"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_fixed_micro_retrospective_2480_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_fixed_micro_retrospective_2480_20261230/finite_replay.json",
+        "evidence/research/grothendieck_fixed_micro_retrospective_2480_20261230/canonical_render.json",
+        "evidence/research/grothendieck_fixed_micro_retrospective_2480_20261230/README.md",
+        "evidence/research/grothendieck_fixed_micro_retrospective_2480_20261230/audits/independent-analytic-audit.md",
+        "evidence/research/grothendieck_fixed_micro_retrospective_2480_20261230/audits/independent_fixed_microscopic_dyson_retrospective_audit.md",
+        "evidence/research/grothendieck_fixed_micro_retrospective_2480_20261230/audits/independent_fixed_microscopic_dyson_retrospective_final_reattestation.md",
+        "evidence/research/grothendieck_fixed_micro_retrospective_2480_20261230/companion_exact_extraction.json",
+        "evidence/research/grothendieck_fixed_micro_retrospective_2480_20261230/packets/check-log.txt",
+        "evidence/research/grothendieck_fixed_micro_retrospective_2480_20261230/packets/manifest.json",
+        "evidence/research/grothendieck_fixed_micro_retrospective_2480_20261230/packets/retrospective-original-check.py.txt",
+        "evidence/research/grothendieck_fixed_micro_retrospective_2480_20261230/packets/root_replay_receipt.json",
+        "evidence/research/grothendieck_fixed_micro_retrospective_2480_20261230/verifier_adaptation.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_dyson_retrospective.py",
+        "computations/verification/verify_native_dyson_retrospective_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeDysonRetrospectiveFinite.lean"
+      ],
+      "registered_boundary": "For arbitrary deterministic or random finite circular unitary spectra, single common uniform origin, genuine finite positive microscopic time s_* (unnormalized group time 4pi²s_*/N²), if the heated local process weakly tends to Sine₂, then the original unheated weak point process tends to Sine₂ at the literal pin, including repetitions and loss-of-intensity possibilities prior to hypothesis. Conditional negative result intermediates: backward finite consecutive cluster spread inequality forces all limiting marginals exp(-c r² log r) unit-count tails from terminal Sine, not finite-N exponential UI. Full complex balanced positive ratio hierarchy has uniform arbitrary subGaussian growth along complete real slices, permitting exact finite mixed-sign dual, rational gauge, signed-centroid/translation quotient and global horizontal analytic continuation. Mixed-sign Gaussian variances prove backward uniqueness without constructing an infinite-particle SDE, excluding prior local-PDE-only flat comparators. Controlled common-target injectivity for two heated limits in the explicit unit-intensity strong-tail class. Additional independently audited finite-N count estimate transfers heated local 2p moments/UI to original p moments/UI (p>1/2), including conditional heated fourth-count UI plus heated weak Sine₂ yields original weak Sine₂, original pair UI and canonical V_N->8/3, J2->−4/3 by the exact prior relation. No heated Sine₂ or fourth-count UI at fixed microscopic s_* is proved for actual native BGS, no unconditional pair value or BGS closure.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2481",
+      "state": "proved",
+      "title": "Actual fixed-difference critical coherent cross echo, all-long average and logarithmic uniform rate",
+      "source": "mathematics/fixed-map/registration_trace_2481.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_fixed_echo_heat_cmv_2481_2486.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_fixed_echo_heat_cmv_2481_2486.tex",
+          "line": 6
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2479"
+      ],
+      "external_dependencies": [
+        "EXT-FAURE-TSUJII-2013-FIXED-MODE"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/finite_replay.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/canonical_render.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/README.md",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/verifier_adaptations.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/audits/fixed-echo-audit_fixed_difference_echo.md",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/audits/fixed-echo-locator_corrected_exact_binding.md",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/audits/fixed-echo-quantitative_exact_binding.md",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/fixed-echo-finite.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/fixed-echo-guards.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/fixed-echo-lean.log",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/fixed-echo-manifest.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/fixed-echo-verify_native_fixed_difference_echo-original-verify_native_fixed_difference_echo.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_fixed_difference_echo.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFixedDifferenceEchoFinite.lean"
+      ],
+      "registered_boundary": "Fixed even positive K, actual coprime odd N>M=N−K, precisely critical Gaussian relative state and its exact marginal-uniformized version. Strong prequantum section limit and absence of peripheral eigen-sections prove shrinking interval mass uniformly in center and all-translated long clock averaged squared echo decay, including quantitative O_K(1/min(T,log N)). Prior fixed-mode prequantum spectral result is credited narrowly. No same-level result, growing K, pointwise Heisenberg estimate, J2 or BGS.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2482",
+      "state": "proved",
+      "title": "Uniform wide positive-ratio heat stability and invariant ergodic intensity",
+      "source": "mathematics/fixed-map/registration_trace_2482.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_fixed_echo_heat_cmv_2481_2486.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_fixed_echo_heat_cmv_2481_2486.tex",
+          "line": 130
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2477"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/finite_replay.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/canonical_render.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/README.md",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/verifier_adaptations.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/audits/wide-audit_wide_heat.md",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/wide-NativeWideRatioHeatFinite-final.log",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/wide-finite-repeat.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/wide-finite.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/wide-guard-O.log",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/wide-guard-OO.log",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/wide-guard-env.log",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/wide-manifest.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/wide-verify_native_wide_ratio_heat-original-verify_native_wide_ratio_heat.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_wide_ratio_heat.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeWideRatioHeatFinite.lean"
+      ],
+      "registered_boundary": "Arbitrary deterministic or random finite circular spectra with one common uniform origin, including repetitions: uniform wide positive-ratio fixed microscopic-time continuity O(|s−t|/b), simultaneous weak limits preserve law of ergodic component intensity. Conditional heated Sine2 yields original first-count UI and quantitative low-clock positive ratio mass. No native heated premise, higher-count UI, retrospective full correlation inference, or J2/BGS closure.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2483",
+      "state": "proved",
+      "title": "Actual Gaussian cyclic-seed depth Gram budgets and adaptive backward endpoint criterion",
+      "source": "mathematics/fixed-map/registration_trace_2483.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_fixed_echo_heat_cmv_2481_2486.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_fixed_echo_heat_cmv_2481_2486.tex",
+          "line": 292
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2478",
+        "BGS-TRACE-113",
+        "BGS-TRACE-2413"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/finite_replay.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/canonical_render.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/README.md",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/verifier_adaptations.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/audits/cmv-depth-root-binding.md",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/cmv-depth-GaussianSeedDepthBudgetFinite.log",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/cmv-depth-manifest.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/cmv-depth-replay_adaptive_backward_current_state-original-replay_adaptive_backward_current_state.py.txt",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/cmv-depth-replay_adaptive_backward_current_state.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/cmv-depth-replay_native_gaussian_seed_depth-original-replay_native_gaussian_seed_depth.py.txt",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/cmv-depth-replay_native_gaussian_seed_depth.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_replay_native_gaussian_seed_depth.py",
+        "computations/verification/verify_replay_adaptive_backward_current_state.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/GaussianSeedDepthBudgetFinite.lean"
+      ],
+      "registered_boundary": "Deterministic simple finite spectra and auxiliary positive Gaussian cyclic weights, no spectral motion: two-sided linear-depth Gram/reflection-energy budget, growing logarithmic-prefix coefficient estimate for literal fixed map, and nonnative exact-native-prefix obstruction to sharp radial-profile inference. Adaptive integrated Gram curve and backward current-state signed tests suffice for finite-depth endpoint and terminal weak Sine2 without native path tightness or separate cap. Actual mean integrated curve and general marked residual open, simple/density-one scope, no pair UI or J2/BGS.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2484",
+      "state": "proved",
+      "title": "Actual coherent Planck-neighbor degree deletion in selected signed distinct-primitive complement",
+      "source": "mathematics/fixed-map/registration_trace_2484.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_fixed_echo_heat_cmv_2481_2486.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_fixed_echo_heat_cmv_2481_2486.tex",
+          "line": 634
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-695",
+        "BGS-TRACE-696",
+        "BGS-TRACE-748",
+        "BGS-TRACE-2479"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/finite_replay.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/canonical_render.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/README.md",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/verifier_adaptations.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/audits/mask-audit_physical_coherent_planck_mask.md",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/mask-finite.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/mask-guards.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/mask-lean.log",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/mask-manifest.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/mask-verify_native_coherent_mask_deletion-original-verify_native_coherent_mask_deletion.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_coherent_mask_deletion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCoherentMaskDeletionFinite.lean"
+      ],
+      "registered_boundary": "Literal all-odd fixed map, canonical adjacent clocks and true positive periodized-Gaussian coherent frame on the physical torus. Arbitrary complex signed mask bounded by one, degree D=o(N log N) on both sides, outer-clock-dependent: actual normalized selected signed complement contraction O(D/(N log N)), in particular Planck-neighbor radius o(sqrt(log N/N)). No inner-lag-varying mask, geometric partition of unmarked roots, dense complement, J2 or BGS.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2485",
+      "state": "proved",
+      "title": "Exact fixed-microscopic heat lower-calendar signed feedback and conditional sign reversal",
+      "source": "mathematics/fixed-map/registration_trace_2485.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_fixed_echo_heat_cmv_2481_2486.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_fixed_echo_heat_cmv_2481_2486.tex",
+          "line": 691
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1210",
+        "BGS-TRACE-1218",
+        "BGS-TRACE-2308",
+        "BGS-TRACE-2480"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/finite_replay.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/canonical_render.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/README.md",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/verifier_adaptations.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/audits/calendar-audit_fixed_micro_heat_calendar.md",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/calendar-check-log.txt",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/calendar-finite_heated_two_single_check-original-finite-heated-two-single-check.py.txt",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/calendar-manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_finite_heated_two_single_check.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeHeatedTwoSingleFinite.lean"
+      ],
+      "registered_boundary": "Native literal tower N=41^n, actual W6 primitive lower channel at fixed microscopic s: matched heat deletion and macroscopic two-single signed feedback exact, both signs persist and net reversal conditional on original weighted trace ramp/plateau; heated canonical equality requires exact raw unmatched −4/3 due universal tail. Neither heated weak Sine2/fourth UI nor native ramp premise established; no all-odd transfer or unconditional J2.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2486",
+      "state": "proved",
+      "title": "Fixed microscopic heat slow spectral diffeomorphism stability and nonnative Bragg memory",
+      "source": "mathematics/fixed-map/registration_trace_2486.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_fixed_echo_heat_cmv_2481_2486.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_fixed_echo_heat_cmv_2481_2486.tex",
+          "line": 842
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FLOW-009",
+        "BGS-FLOW-014",
+        "BGS-FLOW-018",
+        "BGS-TRACE-113",
+        "BGS-TRACE-1978",
+        "BGS-TRACE-1953",
+        "BGS-TRACE-2413"
+      ],
+      "external_dependencies": [
+        "EXT-CEPA-LEPINGLE-2001-CIRCULAR-STRONG"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/finite_replay.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/canonical_render.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/README.md",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/verifier_adaptations.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/audits/slow-audit_slow_diffeomorphism_heat.md",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/audits/slow-katori_tanemura_attribution_addendum.md",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/slow-SlowDiffeomorphismHeatFinite.log",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/slow-manifest.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/slow-replay_heat_diffeomorphism_bragg-original-replay_heat_diffeomorphism_bragg.py.txt",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/slow-replay_heat_diffeomorphism_bragg.json",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/slow-replay_heat_low_charge_shoulder-original-replay_heat_low_charge_shoulder.py.txt",
+        "evidence/research/grothendieck_fixed_echo_heat_cmv_2481_2486_20261230/packets/slow-replay_heat_low_charge_shoulder.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_replay_heat_diffeomorphism_bragg.py",
+        "computations/verification/verify_replay_heat_low_charge_shoulder.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SlowDiffeomorphismHeatFinite.lean"
+      ],
+      "registered_boundary": "General fixed finite microscopic time stability for slow degree-one initial spectral diffeomorphisms under small derivative errors, actual native Möbius/weak-generator transfer and low-charge shoulder. Nonnative comparison with literal native exact short traces/determinant (optionally eigenbasis) and vanishing normalized discriminant deficit retains Bragg harmonics at every fixed microscopic heat time. Integer-lattice kernel credited as prior Katori–Tanemura through FLOW-018. No assertion actual native spectrum has Bragg memory or fixed-heat Sine2, no J2 closure.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2487",
+      "state": "proved",
+      "title": "Actual slow-heated local Sine₂ and every fixed count UI coexist with native unmasked mesoscopic escape",
+      "source": "mathematics/fixed-map/registration_trace_2487.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_heated_poisson_transport_2487_2489.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_heated_poisson_transport_2487_2489.tex",
+          "line": 6
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FLOW-007",
+        "BGS-FLOW-014",
+        "BGS-TRACE-113",
+        "BGS-TRACE-2401",
+        "BGS-TRACE-2486"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/finite_replay.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/canonical_render.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/README.md",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/verifier_adaptations.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/audits/slow-heated-root_radial_transport_and_slow_heat_audit.md",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/slow-heated-1-check-log.txt",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/slow-heated-1-finite_short_heat_check-original-finite-short-heat-check.py.txt",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/slow-heated-1-manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_finite_short_heat_check.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeShortHeatTraceFinite.lean"
+      ],
+      "registered_boundary": "Actual literal original family and diverging microscopic slow comparison heat: double-log prefix trace L² stability via stopped split-join trace SDE, actual local Sine₂ and all fixed-window count moments plus uniform exponential count moments coexist with unmasked exploding mesoscopic fluctuations at the same slow horizon. Direct uncentered U_N application via FM007/FLOW014, no Möbius commutation. No original/fixed-positive-microtime local Sine₂ or J2 evaluation; mesoscopic escape alone does not disprove microscopic weak law.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2488",
+      "state": "proved",
+      "title": "Exact all-clock Poisson pair variance and full one-positive-ratio contraction into shifted mean trace energies",
+      "source": "mathematics/fixed-map/registration_trace_2488.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_heated_poisson_transport_2487_2489.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_heated_poisson_transport_2487_2489.tex",
+          "line": 65
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2460",
+        "BGS-TRACE-2470",
+        "BGS-TRACE-2477",
+        "BGS-TRACE-2482"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/finite_replay.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/canonical_render.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/README.md",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/verifier_adaptations.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/audits/poisson-one-ratio-audit_poisson_pair_heat_global_complement.md",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/audits/poisson-one-ratio-final_reattestation.md",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/audits/poisson-one-ratio-one_ratio_companion_audit.md",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/poisson-one-ratio-1-OneRatioHeatFinite.log",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/poisson-one-ratio-1-PoissonPairComplementFinite.log",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/poisson-one-ratio-1-manifest.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/poisson-one-ratio-1-replay_one_ratio_heat-original-replay_one_ratio_heat.py.txt",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/poisson-one-ratio-1-replay_one_ratio_heat.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/poisson-one-ratio-1-replay_poisson_pair_heat-original-replay_poisson_pair_heat.py.txt",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/poisson-one-ratio-1-replay_poisson_pair_heat.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_replay_poisson_pair_heat.py",
+        "computations/verification/verify_replay_one_ratio_heat.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PoissonPairComplementFinite.lean",
+        "formalization/Bgs/OneRatioHeatFinite.lean"
+      ],
+      "registered_boundary": "Every finite odd N including repeats, genuine group heat all t≥0. Exact actual Poisson-pair variance and full nonpolynomial one-positive-determinant-ratio reduce by hook complement involution and normalized inner Blaschke coefficients to two shifted mean-trace energies (mean before square). Exact hyperbolic-clock Parseval, unconditional averaged high-clock tails, time-average endpoint/compact-functional controls. Ergodic intensity determines low endpoint but compact cancellation remains open. No native fixed-s local law, higher p hierarchy or J2 inference.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2489",
+      "state": "proved",
+      "title": "Positive moving Blaschke diagonal time average, radial-flux transport and fixed bounded time-mixture retrospective criterion",
+      "source": "mathematics/fixed-map/registration_trace_2489.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_heated_poisson_transport_2487_2489.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_heated_poisson_transport_2487_2489.tex",
+          "line": 274
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2480",
+        "BGS-TRACE-2482",
+        "BGS-TRACE-2485",
+        "BGS-TRACE-2488"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/finite_replay.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/canonical_render.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/README.md",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/verifier_adaptations.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/audits/time-average-band-audit_moving_blaschke_time_average.md",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/audits/time-average-band-root_radial_transport_and_slow_heat_audit.md",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-1-check-log.txt",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-1-finite_moving_diagonal_flux_check-original-finite-moving-diagonal-flux-check.py.txt",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-1-manifest.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-lean-replay.log",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-manifest.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-replay-1.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-replay-2.json",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-root-opt-O.log",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-root-opt-OO.log",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-root-opt-env1.log",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-root-opt-env2.log",
+        "evidence/research/grothendieck_heated_poisson_transport_2487_2489_20261230/packets/time-average-band-2-verify_native_heat_band_transport-original-verify_native_heat_band_transport.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_finite_moving_diagonal_flux_check.py",
+        "computations/verification/verify_native_heat_band_transport.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMovingBlaschkeFinite.lean",
+        "formalization/Bgs/NativeHeatBandTransportFinite.lean"
+      ],
+      "registered_boundary": "General finite circular spectra, single common origin and actual heat. Exact moving Blaschke diagonal plus probability stop-loss, unconditional compact high-pass time-average cap, radial convex-order flux monotonicity and its comparator limitation. Radial H² Hölder modulus, dyadic compact-band cap O(log² N), uniform time-set control weak L² and positive spacetime transport. Bounded positive microscopic time-mixture extremality retrospectively transfers hypothetical mixed weak Sine₂ to original; mixture fourth UI transfers original pair UI. Original weak Sine₂ alone gives averaged heated compact pair equality without second-count UI; hypothetical mixed law demands signed raw unmatched −4/3 averaged. No actual native mixed law or original J2; pointwise logarithmic cap is a scoped intermediate (stronger univalent result separately reviewed).",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -113247,6 +113942,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/cmv_adaptive_depth_gram_curve_backward_current_state_criterion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/coboundary_all_order_limit.md",
       "topics": [
         "fixed-map",
@@ -113777,6 +114479,13 @@
     },
     {
       "source": "mathematics/fixed-map/derandomized_fixed_kick/phase4_parity_certificate.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/deterministic_cmv_signed_block_area_and_beta2_terminal_closure.md",
       "topics": [
         "fixed-map"
       ],
@@ -114471,6 +115180,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/fixed_micro_dyson_backward_count_moment_corollary.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/fixed_model_pell_crossover.md",
       "topics": [
         "fixed-map"
@@ -114505,6 +115221,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-2013"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/fixed_positive_microscopic_dyson_time_retrospective_sine2.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/fixed_power_plane_comb_flatness.md",
@@ -115212,6 +115935,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1830"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/heat_transfer_global_microscopic_positive_ratio_dual.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/heis_physical_first_four_ternary_layers_109_20261203.md",
@@ -119923,6 +120653,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_exact_positive_gaussian_relative_weyl_mark.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_exact_prefix_tagged_universality_and_near_maximal_energy.md",
       "topics": [
         "fixed-map"
@@ -119958,6 +120695,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_exact_short_pulse_signed_pin_transfer_and_sharp_channel_cost.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_exact_signed_difference_level_coproduct_and_bell_erasure.md",
       "topics": [
         "fixed-map"
       ],
@@ -120449,6 +121193,20 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_fixed_difference_coherent_echo_logarithmic_uniform_long_clock_rate_locator_corrected.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_fixed_difference_prequantum_coherent_cross_echo_long_clock_decay.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_fixed_gap_fourth_moment_square_root_cayley_pair_window.md",
       "topics": [
         "fixed-map"
@@ -120502,6 +121260,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1451"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_fixed_micro_heat_lower_calendar_signed_reversal.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_fixed_order_contact_topology_global_occupation_canonical_suppression.md",
@@ -121256,6 +122021,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1405"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_gaussian_seed_all_depth_gram_sandwich_and_radial_obstruction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_general_asymmetric_two_shore_fup_and_variable_aspect_exclusion.md",
@@ -122858,6 +123630,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_microscopic_heat_positive_band_transport_radial_holder.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_microscopic_operator_completions_exact_prefix_and_distinct_canonical.md",
       "topics": [
         "fixed-map"
@@ -123617,6 +124396,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_periodic_jet_obstructions_and_fixed_point_sharpness_v3.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_physical_coherent_planck_mask_signed_primitive_complement_deletion.md",
       "topics": [
         "fixed-map"
       ],
@@ -125438,6 +126224,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_slow_dyson_local_sine_and_mesoscopic_echo_escape.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_small_commutator_second_moment_to_all_orders.md",
       "topics": [
         "fixed-map"
@@ -127119,6 +127912,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_wide_ratio_heat_and_ergodic_intensity_invariance.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_winding_intensity_torus_covariance.md",
       "topics": [
         "fixed-map"
@@ -127508,6 +128308,13 @@
     },
     {
       "source": "mathematics/fixed-map/one_bit_native_absolute_secular_slope_tomography.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/one_ratio_heat_mean_trace_and_time_average_endpoints.md",
       "topics": [
         "fixed-map"
       ],
@@ -134283,6 +135090,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/poisson_pair_heat_global_complement.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/polar_wkb_quantization_stability.md",
       "topics": [
         "fixed-map",
@@ -134307,6 +135121,13 @@
       "claims_with_this_primary_source": [
         "BGS-FM-021"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/positive_blaschke_moving_diagonal_time_average_and_radial_flux.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/positive_canonical_pin.md",
@@ -138359,6 +139180,132 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/registration_trace_2476.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2476"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2477.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2477"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2478.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2478"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2479.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2479"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2480.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2480"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2481.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2481"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2482.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2482"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2483.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2483"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2484.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2484"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2485.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2485"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2486.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2486"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2487.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2487"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2488.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2488"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2489.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2489"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md",
       "topics": [
         "fixed-map"
@@ -138679,6 +139626,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-130"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/slow_diffeomorphism_dyson_stability_and_native_prefix_bragg_memory.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/sparse-eigenweights-ui-minimax.md",

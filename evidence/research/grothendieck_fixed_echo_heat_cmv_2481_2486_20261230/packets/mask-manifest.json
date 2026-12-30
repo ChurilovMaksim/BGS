@@ -1,0 +1,24 @@
+{
+  "files": {
+    "groth-next/coherent-mask-audit/audit_physical_coherent_planck_mask.md": "10b30743ebd32559a0baa462cb27bccaa8851d8f34b6100abf03869d38669364",
+    "inverse-global/coherent-mask-deletion/NativeCoherentMaskDeletionFinite.lean": "f4a8ce87dca9e5577857786609ee24ec0c15dcb500289e4660a28c3a17fc973d",
+    "inverse-global/coherent-mask-deletion/finite.json": "dac6334878b50346a465865016a7d28c679c5adf71e3c30fec8d3dccd6aeb3af",
+    "inverse-global/coherent-mask-deletion/guards.json": "886f52336dd8c3b081ef96af7fd4a8eef2f47d76ba56135ce2c799b34fa43a2b",
+    "inverse-global/coherent-mask-deletion/lean.log": "5301922c77eb8db927386a20c1c231a2c04eed36f6b76701679a07a407b4faa8",
+    "inverse-global/coherent-mask-deletion/native_physical_coherent_planck_mask_signed_primitive_complement_deletion.md": "f1cff891090c7c940b6b898d8784211a9755c5afaf48642e29647883a2c07667",
+    "inverse-global/coherent-mask-deletion/verify_native_coherent_mask_deletion.py": "b44cf0048f2a1b183942e7d7b1fde564f49d0717c2f93f9328e8bb3ea6b828de",
+    "inverse-global/signed-coproduct-recovered/native_exact_positive_gaussian_relative_weyl_mark_working.md": "751d94876f99a5f2d421701659cd1f9fad9c39b139d8d371370693b869764274",
+    "inverse-global/signed-coproduct-recovered/verify_native_signed_difference_level_coproduct.py": "968cd8198aa8a08b719345758978c81c255b39809e9ce6c907acf0b401e62e13"
+  },
+  "finite_replay": "OPENBLAS_NUM_THREADS=1 python inverse-global/coherent-mask-deletion/verify_native_coherent_mask_deletion.py",
+  "finite_summary": {
+    "arbitrary_finite_unitary_frames": 5,
+    "guard_exact_diagnostics": 15,
+    "literal_scope": "Analytic true literal fixed kick and actual G1; finite original-symbol nonliteral stress checks only finite normalization and masking, not long-clock G1 approximation.",
+    "original_NONLITERAL_tau_.002_cases": 1
+  },
+  "lean_replay": "R=$PWD; export LEAN_PATH=$(find \"$R/verify-new/lean-baseline/.lake/packages\" -path \"*/.lake/build/lib/lean\" -type d|paste -sd:); \"$R/verify-new/tools/lean-4.33.1-linux/bin/lean\" inverse-global/coherent-mask-deletion/NativeCoherentMaskDeletionFinite.lean",
+  "lean_scope": "6 finite arithmetic, scalar Gaussian half-lift, Cauchy pair, rank-one/Dirichlet normalization and Fejer coefficient kernels; not full Anosov Egorov, G1 or signed trajectory proof.",
+  "scope": "Actual all-odd fixed physical adjacent distinct-primitive G1 complement, coherent-frame insertion masks with row/column D=o(N logN), arbitrary outer-clock-dependent complex coefficients bounded by 1. Selected signed deletion O(D/(N logN)), Planck-neighbor radius o(sqrt(logN/N)). Not a geometric root partition or dense complement/J2 closure.",
+  "status": "ANALYTIC PASS exact root-audited physical coherent mask signed deletion, finite replay PASS, 15 exact adverse diagnostics PASS, Lean4.33.1 six bounded kernels exit0 clean standard axioms."
+}

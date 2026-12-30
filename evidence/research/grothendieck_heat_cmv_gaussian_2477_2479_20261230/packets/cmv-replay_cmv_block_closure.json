@@ -1,0 +1,67 @@
+{
+  "scope": "synthetic fixed coefficients: finite algebra/phase checks only; no native inference",
+  "blocks": [
+    {
+      "N": 127,
+      "L": 4,
+      "amp": 0.04436782547080569,
+      "mesh": 16384,
+      "blocks": 26,
+      "quad_identity_max": 1.249000902703301e-16,
+      "block_remainder_scaled_max": 6.007526231968019,
+      "unmarked_Hardy_max": 5.757910425492603e-18,
+      "marked_square_scaled_max": 0.000429272435181282,
+      "unmarked_variance_area_scaled_max": 0.0023696638436305354,
+      "mean_lift_maxerr": 6.217248937900877e-15
+    },
+    {
+      "N": 511,
+      "L": 6,
+      "amp": 0.02211869776019044,
+      "mesh": 16384,
+      "blocks": 68,
+      "quad_identity_max": 2.3071822230491534e-16,
+      "block_remainder_scaled_max": 5.360423402017021,
+      "unmarked_Hardy_max": 2.3954830704311307e-17,
+      "marked_square_scaled_max": 0.0003611645447649969,
+      "unmarked_variance_area_scaled_max": 0.004128086139933365,
+      "mean_lift_maxerr": 7.638334409421077e-14
+    },
+    {
+      "N": 1023,
+      "L": 8,
+      "amp": 0.01563263498701806,
+      "mesh": 16384,
+      "blocks": 103,
+      "quad_identity_max": 1.9212062496443139e-16,
+      "block_remainder_scaled_max": 4.62080157509355,
+      "unmarked_Hardy_max": 1.1301091477741505e-12,
+      "marked_square_scaled_max": 0.0008720564008067205,
+      "unmarked_variance_area_scaled_max": 0.0021744296204190554,
+      "mean_lift_maxerr": 2.8776980798284058e-12
+    }
+  ],
+  "terminal": [
+    {
+      "N": 11,
+      "mesh": 32768,
+      "pointwise_cases": 2097152,
+      "min_integrated_bound_slack": 0.5600517194279641,
+      "terminal_lift_mean_maxerr": 8.881784197001252e-16
+    },
+    {
+      "N": 31,
+      "mesh": 32768,
+      "pointwise_cases": 2097152,
+      "min_integrated_bound_slack": 0.5597465436467141,
+      "terminal_lift_mean_maxerr": 2.220446049250313e-15
+    },
+    {
+      "N": 71,
+      "mesh": 32768,
+      "pointwise_cases": 2097152,
+      "min_integrated_bound_slack": 0.5558406017885653,
+      "terminal_lift_mean_maxerr": 1.3717851854444518e-07
+    }
+  ]
+}
