@@ -1,0 +1,31 @@
+{
+  "base": "77282c44b4174f38a86ff2ed994cf5ee4a6e1183 (reported main through TRACE2465)",
+  "claim_title": "Complete directed edge graph fermionic determinant and compression-completed deletion of dense small-support connected components",
+  "exact_adverse_diagnostics": 15,
+  "files": {
+    "NativeEdgeGraphPolymerFinite.lean": "86463c70ea9b3bb13b6bc7e97162e5fefb799f39c06d98f74a1aad48323e93fb",
+    "edge_graph_adverse.txt": "ce1141842cb6bc8817af729d2ba7cdc3e057d5ff42094499fe3e7386de15d162",
+    "edge_graph_checks.json": "2ee30111a477cc781c3c079615d79e46606cfa321c876e48f0f481ebe53c5d10",
+    "edge_graph_checks_oo.json": "2ee30111a477cc781c3c079615d79e46606cfa321c876e48f0f481ebe53c5d10",
+    "edge_graph_checks_opt.json": "2ee30111a477cc781c3c079615d79e46606cfa321c876e48f0f481ebe53c5d10",
+    "edge_graph_lean.txt": "925c0d9dc75c2588589524a8af82e580431e7468f5390e45a0da17e19a5876f5",
+    "native_complete_edge_graph_fermionic_determinant_and_polymer_deletion.md": "c88c21662a80dc811cb13eef25b85494f5e130b93953fae05ca8f5c8bf5132af",
+    "verify_native_complete_edge_graph_polymer.py": "fa2ded294380aecd028da54719460eaf117a46ad8103244470738b21c42d038e"
+  },
+  "finite_counts": {
+    "component_products": 404,
+    "disjoint_families": 14,
+    "graph_coefficients": 1084,
+    "polymer_graphs": 325,
+    "scalar_compression": 44,
+    "unbalanced": 8944
+  },
+  "independent_review": {
+    "path": "groth-next/audit_complete_edge_graph_fermionic_determinant_polymer_deletion.md",
+    "sha256": "f88b1719f0fe505e927a5c945e06255df856cb95479bded111725a1fbbf4be4c"
+  },
+  "lean": "4.33.1 8 finite rational algebra declarations; only propext, Classical.choice, Quot.sound",
+  "normal_O_OO_identical": true,
+  "scope": "Actual complete ratio uniform truncation of dense small-support Eulerian connected graph components; no phase averaging or estimate for remaining sparse/large components, no J2 or weak BGS conclusion",
+  "source": "native_complete_edge_graph_fermionic_determinant_and_polymer_deletion.md"
+}
