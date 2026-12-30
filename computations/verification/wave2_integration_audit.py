@@ -169,6 +169,10 @@ def check_external_epoch(root, epoch):
     allowed.update(secular_pins)
     allowed.add('EXT-PICHORIDES-1972-HILBERT')
     allowed.add('EXT-KURLBERG-RUDNICK-2001-ORDER')
+    allowed.add('EXT-MOW-2009-REFLECTION')
+    allowed.add('EXT-BUMP-GAMBURD-2006-SCHUR')
+    allowed.add('EXT-GREGORATTI-WERNER-2003-REVERSIBILITY')
+    allowed.add('EXT-GREGORATTI-WERNER-2004-FEEDBACK')
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')
@@ -266,6 +270,10 @@ def check_external_epoch(root, epoch):
         require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted Dirac analytic contract differs: '+key)
     pichorides={k:v for k,v in active['EXT-PICHORIDES-1972-HILBERT'].items() if k!='metadata_audit'}
     require(hashlib.sha256(json.dumps(pichorides,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()=='ab3b9a8675fb7a53d8e3c9835bb2d10d3068b5f8c9c8c86b2c966966671e7242','newly admitted Pichorides conjugation contract differs')
+    for key,wanted in {'EXT-MOW-2009-REFLECTION': '628e8bf22e86cfbacb4aab6e2b61148704926087ed14e59bab54bd68de2b031d', 'EXT-BUMP-GAMBURD-2006-SCHUR': 'b1485c5d616a10382624183642cc64837f594613cd7be2f2830eea229815557f', 'EXT-GREGORATTI-WERNER-2003-REVERSIBILITY': '9d02041e89dc192f081206d7fc074293fcd602777a1d5566145c621c531d02cf', 'EXT-GREGORATTI-WERNER-2004-FEEDBACK': 'efa977c82c7b04cc58ba81e481e9e8266b4308f6a38343eb2f7eebd3566d2931'}.items():
+        rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
+        digest=hashlib.sha256(json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()
+        require(digest==wanted,'newly admitted reviewed legacy primary contract differs: '+key)
     amended={}
     for row in external_amendments(root):
         require(isinstance(row,dict) and

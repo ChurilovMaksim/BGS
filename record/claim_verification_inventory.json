@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "75be54e90ef8cb869d3c06121bd2d399847a7c9e",
+  "source_blob_sha": "69a905bd5ecbf0f942731c4fe7b5a0ba2679680d",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -95533,6 +95533,578 @@
         "evidence": 12,
         "verifiers": 1,
         "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2449",
+      "title": "An explicit rank-linear physical Weyl aperture observes every actual state by the bare Heisenberg horizon",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the literal original tower an explicit physical Weyl aperture has exact rank (42N-37)/5 and bare horizon 5N/41. Its monitored product is exactly nilpotent at bare time and strictly contractive at each nonzero algebraic kick time, including the actual pin, by algebraic exponential-polynomial nonvanishing. The actual near-phase spectral rank bound is at a possibly shrinking dimension-dependent gap scale only; no uniform gap, pair cap or weak law follows.",
+      "evidence": [
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/finite_replay.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/canonical_render.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/README.md",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/audits/audit_native_rank_linear_heisenberg_aperture.md",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/aperture-manifest/aperture-finite.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/aperture-manifest/aperture-guard.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/aperture-manifest/aperture-lean.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/aperture-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_rank_linear_heisenberg_aperture.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeRankLinearHeisenbergApertureFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 9,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2450",
+      "title": "Infinite common real-action exact finite unitary Euler-polynomial comparison obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "One dimension-independent artificial family of continuously chosen real primitive action increments fits exact finite unitary Euler polynomials simultaneously at every sufficiently large tower level, preserving actual geometric matched coefficients, norms/stability, sharp pressure upper bound and arbitrarily long common finite protected prefix, while allowing arbitrary zero/large energy patterns. It is not a physical perturbation, does not preserve exact growing native complex prefixes, and does not realize the full auxiliary native W17 identity.",
+      "evidence": [
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/finite_replay.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/canonical_render.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/README.md",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/audits/audit_infinite_tower_continuous_action_obstruction.md",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/infinite-tower-manifest/infinite-tower-finite.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/infinite-tower-manifest/infinite-tower-guard.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/infinite-tower-manifest/infinite-tower-lean.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/infinite-tower-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_infinite_tower_lacunary_phase_obstructions.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeInfiniteTowerLacunaryPhaseFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 9,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2451",
+      "title": "Infinite common real-action comparison preserves the full numerical marked repeat cap",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "The same infinite artificial action family can preserve the full numerical W17 marked repeat upper inequality at every level, clock, and repetition, with uniform constants, while retaining exact finite determinant polynomials and arbitrary energy patterns. Exact native auxiliary integer-dimension comb identity and exact growing native complex prefix remain not reproduced. This is a comparator information barrier, not actual BGS.",
+      "evidence": [
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/finite_replay.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/canonical_render.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/README.md",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/audits/audit_infinite_tower_full_marked_repeat_cap.md",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/full-repeat-manifest/full-repeat-finite.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/full-repeat-manifest/full-repeat-guard.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/full-repeat-manifest/full-repeat-lean.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/full-repeat-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_infinite_tower_full_marked_repeat_cap.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeInfiniteTowerMarkedRepeatFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 9,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2452",
+      "title": "Exact post-Heisenberg pair two-particle/two-hole fermionic sector and sharp auxiliary reflection relaxation",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For every odd dimensional unitary and a fixed post-Heisenberg compact weight, the centered actual pair observable has an exact two-particle/two-hole antisymmetric Slater character sector with a hard gap of the auxiliary tilted Haar reflection chain. Exact Haar relaxation norm is sharp with its order and constants, and the worst-case auxiliary threshold is linear. Actual native reflection stationarity or pair upper estimate is not asserted.",
+      "evidence": [
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/finite_replay.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/canonical_render.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/README.md",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/audits/audit_postheisenberg_pair_fermionic_reflection_relaxation.md",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/reflection-sector-manifest/groth-next/reflection/finite.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/reflection-sector-manifest/groth-next/reflection/guard-O.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/reflection-sector-manifest/groth-next/reflection/guard-OO.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/reflection-sector-manifest/groth-next/reflection/guard-env.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/reflection-sector-manifest/groth-next/reflection/lean.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/reflection-sector-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_reflection_pair_sector.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeReflectionFermionSectorFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 11,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2453",
+      "title": "Exact all-order factorial balanced Fourier observables lie in finite-hole fermionic sectors with auxiliary reflection relaxation",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For each fixed factorial order, every actual bounded-band balanced Fourier common-origin observable has an exact at-most-order-hole Slater character sector. Auxiliary tilted reflection decays with explicit dimension and time rates and a hard gap for frequencies above dimension. Native unmeasured dynamics is not asserted to follow this chain.",
+      "evidence": [
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/finite_replay.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/canonical_render.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/README.md",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/audits/audit_all_order_factorial_fermionic_reflection_relaxation.md",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/all-order-reflection-manifest/groth-next/reflection/all-order-finite.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/all-order-reflection-manifest/groth-next/reflection/all-order-guard-O.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/all-order-reflection-manifest/groth-next/reflection/all-order-guard-OO.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/all-order-reflection-manifest/groth-next/reflection/all-order-guard-env.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/all-order-reflection-manifest/groth-next/reflection/all-order-lean.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/all-order-reflection-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_all_order_fermion_sector.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAllOrderFermionSectorFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 11,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2454",
+      "title": "Actual dimension-rotation analytic secular compactification and fixed-radius determinant moment explosion",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the literal fixed map along every odd arithmetic progression, analytic log secular germs on a genuine disk are uniformly approximated by a compact abelian dimension rotation with pure point spectrum, zero entropy and recurrent blocks. Actual dimension returns force nonnormality beyond the analytic radius, unbounded positive/reciprocal fixed-radius moments and opposing growing-degree dual character behavior relative to finite Haar reference. This is not microscopic weak Sine2 disproof.",
+      "evidence": [
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/finite_replay.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/canonical_render.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/README.md",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/audits/audit_dimension_rotation_secular_compactification.md",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/dimension-secular-manifest/dimension_secular_rotation-guard--O.log",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/dimension-secular-manifest/dimension_secular_rotation-guard--OO.log",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/dimension-secular-manifest/dimension_secular_rotation-guard-env.log",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/dimension-secular-manifest/dimension_secular_rotation-guard-negative.log",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/dimension-secular-manifest/dimension_secular_rotation-guards.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/dimension-secular-manifest/finite.log",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/dimension-secular-manifest/lean.log",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/dimension-secular-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dimension_secular_rotation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeDimensionSecularRotationFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 13,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2455",
+      "title": "Actual dimension echo forces full auxiliary Schur partition condensation",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the auxiliary positive law using all actual Schur characters of total degree at most H_N on the prescribed native dimension return set, there is a subcritical full total-variation law, explicit independent full tail-partition limit and one-row condensation whenever the geometric normalization diverges, with exact critical, geometric and exponential degree crossover. This uses only the controlled short trace prefix, not any physical unmarked microscopic point-process law.",
+      "evidence": [
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/finite_replay.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/canonical_render.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/README.md",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/audits/audit_dimension_echo_full_schur_partition_condensation.md",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/schur-condensation-manifest/manifest.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/schur-condensation-manifest/schur-finite.log",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/schur-condensation-manifest/schur-lean.log",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/schur-condensation-manifest/schur_partition_condensation-guard--O.log",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/schur-condensation-manifest/schur_partition_condensation-guard--OO.log",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/schur-condensation-manifest/schur_partition_condensation-guard-env.log",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/schur-condensation-manifest/schur_partition_condensation-guard-negative.log",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/schur-condensation-manifest/schur_partition_condensation-guards.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_schur_partition_condensation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSchurPartitionCondensationFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 13,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2456",
+      "title": "Actual lossless all-time coherent history reversibility and sharp multi-shore frame duality",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the literal actual measured square-partition instrument including genuine positive completion, the original fully classical complete word record has exponentially small useful quantum recovery at Heisenberg dates, whereas retaining the existing environment coherently permits exact arbitrary entangled input recovery with near-one success after logarithmic dates and exact sharp single-unitary outcome probability. Full multi-shore synthesis norm and tensor product recovery are explicit. This concerns measured/coherent record operations, not the original unmeasured BGS law.",
+      "evidence": [
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/finite_replay.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/canonical_render.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/README.md",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/audits/audit_all_time_coherent_history_reversibility.md",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/coherent-history-manifest/manifest.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/coherent-history-manifest/native_coherent_history_assertion_guards.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/coherent-history-manifest/native_coherent_history_checks.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/coherent-history-manifest/native_coherent_history_lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_coherent_history_reversibility_frame.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCoherentHistoryReversibilityFrameFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 9,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2457",
+      "title": "Actual temporal Bell cycle and sharp constrained coherent synthesis at every chronological cut",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Exact native isotropic operator frame and chronological multiplication classify temporal Bell-cycle rank and optimal cut-constrained coherent synthesis, including explicit sharp rank/fidelity bounds. Actual full recorded environment is retained; no unmeasured physical spectral law is inferred.",
+      "evidence": [
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/finite_replay.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/canonical_render.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/README.md",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/audits/audit_temporal_bell_cycle_cut_synthesis.md",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/temporal-bell-cut-manifest/manifest.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/temporal-bell-cut-manifest/native_temporal_bell_assertion_guards.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/temporal-bell-cut-manifest/native_temporal_bell_checks.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/temporal-bell-cut-manifest/native_temporal_bell_lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_temporal_bell_cycle_cut.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTemporalBellCycleCutFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 9,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2458",
+      "title": "Actual simultaneous temporal bond synthesis and all-shore signed coefficient cost",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Sharp simultaneous all-chronological-cut temporal bond constraints for arbitrary structured/adaptive coherent coefficients and genuinely joint entangling targets, robust at nonzero conditional process fidelity, follow from the exact chronological isotropic frame and matching multiblock construction. Measured coherent synthesis only, not unmeasured J2.",
+      "evidence": [
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/finite_replay.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/canonical_render.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/README.md",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/audits/audit_simultaneous_temporal_bond_synthesis.md",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/simultaneous-bond-manifest/manifest.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/simultaneous-bond-manifest/native_simultaneous_bond_assertion_guards.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/simultaneous-bond-manifest/native_simultaneous_bond_checks.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/simultaneous-bond-manifest/native_simultaneous_bond_lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_simultaneous_temporal_bond.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSimultaneousTemporalBondFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 9,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2459",
+      "title": "Exact actual shorter-only raw prefix two-mode compression and matched identity limit",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the literal original raw Gram above dimension, two explicit orthogonal centered modes annihilate the maximal primitive own-clock contribution and exactly encode actual pair trace and mixed split-join scalars from strictly shorter periods. The compressed matched Gram is the identity plus O(1/N) on each fixed high-clock band. The actual two-mode vector norm and signed current are not estimated.",
+      "evidence": [
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/finite_replay.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/canonical_render.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/README.md",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/audits/independent_two_mode_and_high_heat_audit.md",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/two-mode-manifest/manifest.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/two-mode-manifest/two-mode-finite.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/two-mode-manifest/two-mode-guard--O.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/two-mode-manifest/two-mode-guard--OO.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/two-mode-manifest/two-mode-guard-env.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/two-mode-manifest/two-mode-guard.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/two-mode-manifest/two-mode-lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_strictly_shorter_two_mode_compression.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeStrictlyShorterTwoModeCompressionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 12,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2460",
+      "title": "Exact finite high-clock two-particle-hole Brownian heat compensation and cross-clock covariance",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For every finite circular unitary at m at least dimension, the centered actual pair trace has exact signed orthonormal two-particle-hole Slater expansion under normalized auxiliary unitary Brownian heat, with explicit strictly positive microscopic gap, exact split-join generator and cross-clock covariance and Haar canonical variance O(1/N). Distinct from tilted reflection auxiliary chain; no actual native Brownian stationarity, heat comparison or J2 evaluation.",
+      "evidence": [
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/finite_replay.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/canonical_render.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/README.md",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/audits/independent_two_mode_and_high_heat_audit.md",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/high-heat-manifest/high-heat-finite.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/high-heat-manifest/high-heat-guard--O.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/high-heat-manifest/high-heat-guard--OO.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/high-heat-manifest/high-heat-guard-env.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/high-heat-manifest/high-heat-guard.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/high-heat-manifest/high-heat-lean.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/high-heat-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_high_clock_two_particle_hole_heat.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeHighClockTwoParticleHoleHeatFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 12,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2461",
+      "title": "All-odd extension of actual native Poisson ANOVA influence and radial-mask homogenization",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Using the exact all-dimensional ordinary Weyl product/covariance and fixed-time Egorov with dimension-free classical fibre-support separation, for every fixed nonzero date the actual generator-eigenbasis mean squared diagonal return tends to zero along all odd dimensions, uniformly over exact eigenbasis choices, without tower WKB compactness. This supplies the sole native input to extend the actual total coordinate influence limit 2b and mask radial homogenization to all odd dimensions. It does not extend W6 matched evaluation, the native upper pin, BGS or J2.",
+      "evidence": [
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/finite_replay.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/canonical_render.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/README.md",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/manifest.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/audits/independent_poisson_anova_all_odd_fixed_return_audit.md",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/all-odd-scope-manifest/all-odd-chirp-arithmetic-replay.lean",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/all-odd-scope-manifest/all-odd-scope-finite.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/all-odd-scope-manifest/all-odd-scope-guard--O.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/all-odd-scope-manifest/all-odd-scope-guard--OO.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/all-odd-scope-manifest/all-odd-scope-guard-env.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/all-odd-scope-manifest/all-odd-scope-guard.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/all-odd-scope-manifest/all-odd-scope-lean.txt",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/all-odd-scope-manifest/manifest.json",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/all-odd-scope-manifest/original-verify_native_all_odd_fixed_return_scope.py",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/packets/all-odd-scope-manifest/poisson-anova-manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_all_odd_fixed_return_scope.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/AllDimensionsChirpArith.lean",
+        "formalization/Bgs/NativePoissonAnovaInfluenceFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 16,
+        "verifiers": 1,
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",
