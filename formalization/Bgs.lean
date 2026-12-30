@@ -1639,3 +1639,4 @@ import Bgs.NativeCriticalEulerianComponentFinite
 import Bgs.FermiRatioToeplitzFinite
 import Bgs.NativeGiantComponentPairFinite
 import Bgs.NativePlaneGraphStationarySignedFinite
+import Bgs.NativeSynchronousTensorSupportFinite

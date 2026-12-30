@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "cbb9760387ef61104df9eb04ed14f5fca954c832",
+  "source_blob_sha": "1059587a8b9178c6cfc8604e11af0e448f1eb370",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -96563,6 +96563,51 @@
         "evidence": 21,
         "verifiers": 2,
         "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2472",
+      "title": "Actual linear-time synchronous tensor-position support signed deletion in canonical pair and higher common-clock moments",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the literal original physical unitary at sufficiently large odd dimensions, exact synchronous composite alphabet [N]^r for any fixed r with fixed sign list has unrestricted graph sums factoring into independent coordinate summations of the all-unbarred plane bound TRACE2471 and their conjugates. Joint composite distinct-label partition Mobius (not separate coordinate distinctness) gives |P_m,k|≤Stirling2(m,k) D^(rm) N^(−r(m−k)/2) exp(k²/(2N^(r/2))). Uniform for prescribed date permutations on each shore, fixed before labels are summed, including m,N-dependent prescribed permutations. On every fixed positive Heisenberg band, r=2 opposite signs, a sufficiently small fixed lambda>0 allows removal of EVERY pair with at most lambda N distinct ordered synchronous position pairs with exponentially small additive error in actual canonical V_N. Abel energy likewise unchanged up to o(1) by union of small logarithmic support and repeated-visit fraction up to small eta N; no pair UI. For fixed r>2, repeated composite dates at least gamma m/log N on Heisenberg band vanish exponentially at normalized N^-r common-clock moment scale, in particular even balanced |p_m|^r; no bound for shared one-shore coordinate mixed graphs, adaptive alignments or arbitrary masked path. This is native linear-support signed deletion, not an independence ensemble or primitive W6 encounter equivalence. Near-simple surviving composite giant sector, actual pair value, J2 and BGS weak Sine2 remain open.",
+      "evidence": [
+        "evidence/research/grothendieck_native_composite_pair_2472_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_native_composite_pair_2472_20261230/finite_replay.json",
+        "evidence/research/grothendieck_native_composite_pair_2472_20261230/canonical_render.json",
+        "evidence/research/grothendieck_native_composite_pair_2472_20261230/README.md",
+        "evidence/research/grothendieck_native_composite_pair_2472_20261230/audits/2472-audit_synchronous_tensor_position_support_signed_deletion.md",
+        "evidence/research/grothendieck_native_composite_pair_2472_20261230/packets/manifest/adverse.txt",
+        "evidence/research/grothendieck_native_composite_pair_2472_20261230/packets/manifest/checks.json",
+        "evidence/research/grothendieck_native_composite_pair_2472_20261230/packets/manifest/checks_oo.json",
+        "evidence/research/grothendieck_native_composite_pair_2472_20261230/packets/manifest/checks_opt.json",
+        "evidence/research/grothendieck_native_composite_pair_2472_20261230/packets/manifest/lean.txt",
+        "evidence/research/grothendieck_native_composite_pair_2472_20261230/packets/manifest/manifest.json",
+        "evidence/research/grothendieck_native_plane_graph_pair_2471_20261230/packets/manifest-unified/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_synchronous_tensor_support.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSynchronousTensorSupportFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 12,
+        "verifiers": 1,
+        "formalization": 1
       },
       "methods": [
         "analytic_proof",

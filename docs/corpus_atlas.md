@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3383 maintained proof notes; 10 topic views; 2408 core claim IDs.**
+**3385 maintained proof notes; 10 topic views; 2409 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2337 |
+| proved | 2338 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3181 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3183 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -1669,6 +1669,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Native swapped-energy bracket separation and uniform two-step diagonal-phase trace cancellation](../mathematics/fixed-map/native_swapped_bracket_separation_uniform_two_step_phase_trace_and_inverse_radius.md) | `BGS-TRACE-1428` (proved) |
 | [All-cyclic synchronization in one fixed relative alignment, through the actual doubled safe-run Fredholm determinant](../mathematics/fixed-map/native_synchronized_aligned_pair_automaton_checkpoint.md) | Consult proof and full ledger |
 | [Actual complete anchored synchronized word collision: soft-overlap escape through collective beam and lifted chronology](../mathematics/fixed-map/native_synchronized_physical_word_collision_escape_checkpoint.md) | Consult proof and full ledger |
+| [Actual linear-time synchronous tensor-position support deletion in the pair and higher moments](../mathematics/fixed-map/native_synchronous_tensor_position_support_signed_deletion.md) | Consult proof and full ledger |
 | [Syndetic physical dimension echoes from the odd Pell quadrature, and the exact action obstruction to their continuation](../mathematics/fixed-map/native_syndetic_odd_dimension_pell_echoes.md) | Consult proof and full ledger |
 | [Spatial localization of every higher correlation defect under the exact native prefix](../mathematics/fixed-map/native_tagged_higher_correlation_defect_cone.md) | Consult proof and full ledger |
 | [A target-blind factorial charge witness and its adaptive-query converse](../mathematics/fixed-map/native_target_blind_factorial_charge_witness.md) | Consult proof and full ledger |
@@ -3121,6 +3122,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2469: Actual signed common-origin deletion of every fixed critical Eulerian graph component by degree-one contraction and finite-rank completion polarization](../mathematics/fixed-map/registration_trace_2469.md) | `BGS-TRACE-2469` (proved) |
 | [BGS-TRACE-2470: Exact unmeasured finite-hole character cancellation of the full positive determinant-ratio hierarchy](../mathematics/fixed-map/registration_trace_2470.md) | `BGS-TRACE-2470` (proved) |
 | [BGS-TRACE-2471: Uniform actual signed Eulerian position-graph stationary bound and original zero-contrast Abel-pair support deletion](../mathematics/fixed-map/registration_trace_2471.md) | `BGS-TRACE-2471` (proved) |
+| [BGS-TRACE-2472: Actual linear-time synchronous tensor-position support signed deletion in canonical pair and higher common-clock moments](../mathematics/fixed-map/registration_trace_2472.md) | `BGS-TRACE-2472` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |

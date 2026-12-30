@@ -1,0 +1,136 @@
+% Actual synchronous composite tensor support deletion; finite kernels only.
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+\newcommand{\GrothCompositePairDisplay}[2]{\par\begingroup\smallskip\noindent\makebox[\linewidth][c]{\sbox0{\(\displaystyle #1\)}\ifdim\wd0>.91\linewidth\resizebox{.91\linewidth}{!}{\usebox0}\else\usebox0\fi\hspace{.5em}#2}\par\smallskip\endgroup}
+
+% exact source af044057061bfbc83d7c0e1ebf632f06b0704fe96cc282d6956919172038ac61
+\noindent\textbf{BGS-TRACE-2472.} \BgsSource{mathematics/fixed-map/native_synchronous_tensor_position_support_signed_deletion.md}{Proof source.}\par
+\subsection{Actual linear-time synchronous tensor-position support deletion in the pair and higher moments}
+
+\textbf{Scope.} We retain precisely the actual physical U\_N along all odd dimensions and the original \textbf{unmeasured} rooted cyclic trace expansions. The native all-unbarred plane Eulerian graph theorem (\nolinkurl{native_uniform_plane_graph_stationary_signed_sum_and_pair_deletion.md}, source SHA \texttt{\nolinkurl{951ab86fc4e115888e415f26a1316e928842f77f8477e5379415b395ca54b10f}}) gives, for every connected Eulerian directed multigraph M with m edges on k incident vertices, uniformly in those integers,
+
+
+\GrothCompositePairDisplay{S_M(U_N)=\sum_{x_1,\ldots,x_k\in[N]}\prod_{(i,j)\in M}(U_N)_{x_i,x_j},
+ \qquad |S_M(U_N)|\le D^m N^{-(m-k)/2},\quad D>1.}{(P)}
+
+
+This is the unrestricted signed physical sum (loops and multiplicity allowed), not an absolute path estimate. We transfer (P) to the \textbf{exact composite position alphabet of the two opposite shores}, where each date has ordered label (x\_t,y\_t) in {[}N{]}\^{}2. The resulting signed cancellation applies to arbitrary linear clocks m\textasciitilde N, and removes all pairs with at most a sufficiently small fixed positive fraction of N distinct synchronous pair labels. In fact the estimate is uniform for any prescribed synchronizing date permutation in each shore, including a different permutation for each m,N, provided it is fixed before the labels are summed. There is also a fixed higher tensor-power form. This does not claim that common equality of two shores at the same pair of dates is equivalent to equality within either shore, nor to equality of their directed edge arrays, nor to an orbit encounter. No independent phases or Haar replacement are used. The remaining near-simple composite giant sector and full pair value are open.
+
+\subsubsection{1. Exact synchronized tensor equality patterns, with the original two shore signs}
+
+Fix a positive integer r independent of N, and a sign list epsilon\_j in \{+,-\}, 1\textless=j\textless=r. Put U\^{}(+)=U and U\^{}(-)=entrywise conjugate U (not the adjoint). The actual tensor step Q= tensor\_\{j=1\}\^{}r U\^{}(epsilon\_j) on alphabet {[}N{]}\^{}r has matrix entries equal to the product of those physical entries, and
+
+
+\GrothCompositePairDisplay{\operatorname{Tr}Q^m=p_m^{r_+}\bar p_m^{r_-},\qquad p_m=\operatorname{Tr}U^m.}{}
+
+
+In particular r=2 with opposite signs is exactly \textbar p\_m\textbar\textsuperscript{2}, and even r with balanced signs is \textbar p\_m\textbar\^{}r. Expand this trace in rooted cyclic lists a\_0,\ldots,a\_\{m-1\}, a\_m=a\_0 of composite positions. For a partition pi of the m chronological slots into k nonempty blocks, impose equality of the composite labels within each block, with no restriction on coincidences between blocks. Its quotient cycle is a connected Eulerian M\_pi on k vertices with m edges. In the unrestricted graph sum of Q on this quotient, the r component labels of each vertex are independently summed over their full physical {[}N{]} ranges, simply by the definition of the product alphabet. Hence the exact identity and bound are
+
+
+\GrothCompositePairDisplay{S_{M_\pi}(Q)=S_{M_\pi}(U)^{r_+}\overline{S_{M_\pi}(U)}^{r_-},\qquad
+ |S_{M_\pi}(Q)|\le D^{rm}N^{-r(m-k)/2}.}{(1)}
+
+
+For the pair this unrestricted sum is nonnegative \textbar S\_M(U)\textbar\textsuperscript{2}. This does \textbf{not} make exact-pattern contributions nonnegative: distinctness of the composite labels must still be imposed jointly. In particular we do not apply the all-unbarred phase Hessian estimate to a single mixed graph on shared one-shore coordinates. Factorization in (1) is exact before imposing distinctness, using independent summation variables within each tensor coordinate, not an independence hypothesis on the physical eigenphases.
+
+Let E\_pi(Q) denote the exact cyclic contribution whose composite equality partition is precisely pi. Partition Möbius inversion on the k quotient vertices imposes distinctness of their full r-tuples (not distinctness of each physical coordinate separately):
+
+
+\GrothCompositePairDisplay{E_\pi(Q)=\sum_{\sigma\succeq\pi}\mu(\pi,\sigma)S_{M_\sigma}(Q),\qquad
+ \mu(\pi,\sigma)=\prod_{B}(-1)^{|B|-1}(|B|-1)! ,}{(2)}
+
+
+where B ranges over sets of pi-blocks merged in one sigma-block. Each M\_sigma retains m edges and has k\_sigma\textless=k vertices, so (1) supplies an extra factor N\^{}\{-r(k-k\_sigma)/2\}. The exact weighted Möbius mass is
+
+
+\GrothCompositePairDisplay{\sum_{\sigma\succeq\pi}|\mu(\pi,\sigma)|t^{k-k_\sigma}=\prod_{j=0}^{k-1}(1+jt).}{}
+
+
+Indeed its coefficients count permutations by cycle support, and on inserting a successive element either add a singleton cycle (weight one) or insert into one of j existing cyclic positions (weight t). Equivalently this is the finite weighted partition identity in the plane source. Thus
+
+
+\GrothCompositePairDisplay{|E_\pi(Q)|\le D^{rm}N^{-r(m-k)/2}\prod_{j=0}^{k-1}(1+jN^{-r/2})
+ \le D^{rm}N^{-r(m-k)/2}e^{k^2/(2N^{r/2})}.}{(3)}
+
+
+In particular the same physical pair signs do not cause any difficulty in a \emph{synchronous composite} graph. The opposite-shore no-gain example with shared single-shore labels in the plane source is not contradicted: it identifies labels across tensor coordinates, outside (1).
+
+Define P\_\{m,k\}\^{}\{(r,epsilon)\} as the exact sum over rooted Q cycles with precisely k \textbf{distinct composite positions}. It is the sum of E\_pi(Q) over all set partitions of the m rooted dates into k blocks; no cyclic rotation quotient, no extra factor m, and no quotient by repeated periods occur. Therefore
+
+
+\GrothCompositePairDisplay{\boxed{|P_{m,k}^{(r,\epsilon)}|\le {m\brace k}D^{rm}N^{-r(m-k)/2}\exp(k^2/(2N^{r/2})).}}{(4)}
+
+
+We use this bound after summing each full signed equality pattern, not a phase-free path probability. For balanced signs in the natural common alignment the support subtotal is real by the interchange of plus and minus tensor coordinates, but it need not be positive.
+
+\paragraph{Uniform extension to prescribed date permutations on every shore}
+
+Choose arbitrary fixed permutations pi\_j of the m rooted dates, one for each tensor coordinate (they may depend on m,N but not on the summed trajectories). In the original product of the r rooted physical traces, align the composite position at index t as a\_t=(x\^{}\{(1)\}\_\{pi\_1(t)\},\ldots,x\^{}\{(r)\}\_\{pi\_r(t)\}). The unrestricted sum over the original trajectories is unchanged; only the composite support selector has changed. For a prescribed composite equality partition rho, the jth physical cyclic edge from date u to date u+1 now joins the rho-blocks of pi\_j\^{}\{-1\}(u) and pi\_j\^{}\{-1\}(u+1). These edges form a connected Eulerian quotient cycle M\_\{j,rho\} with the same m edges and k incident blocks, even when the different shores' quotient graphs are not equal. The corresponding unrestricted tensor graph sum is exactly product\_j S\_\{M\_\{j,rho\}\}(U) for plus signs and their complex conjugates for minus signs. Applying (P) in each separate factor proves the same bound as (1); every coarsening has the same k\_sigma across all shores, so (2)--(4) transfer verbatim. The count \{m brace k\} is unchanged.
+
+All ensuing estimates are therefore uniform over any such prescribed alignment permutations, for each clock and dimension independently. The ordinary tensor trace description itself uses the natural common alignment; the permuted selectors are instead defined directly on its original rooted trajectory expansion. For different alignments a balanced-sign selector subtotal may be complex, but the stated absolute bound remains valid. No adaptively trajectory-chosen alignment or union over all permutations is claimed without paying its multiplicity.
+
+\subsubsection{2. Uniform all-length deletion: small support with any multiplicity, and square-root composite support at repeated-visit fraction}
+
+The estimates are stated for arbitrary deterministic subsets of the (m,k) ranges below, since they use the sum of the absolute \textbf{full support-subtotals} in (4). They are not estimates for arbitrary individual masked paths inside a given exact support count.
+
+\textbf{All small supports.} Fix 0\textless c\textless1/log D and K=floor(c log N). Write m=k+e, e\textgreater=0. A partition into k classes is encoded injectively by its k minimal representatives and the k-valued class assignments for the other e slots, hence \{k+e brace k\}\textless=binom(k+e,k) k\^{}e. Therefore (4) and the binomial series yield
+
+
+\GrothCompositePairDisplay{\sum_{m\ge k}|P_{m,k}^{(r,\epsilon)}|\le e^{k^2/(2N^{r/2})}D^{rk}(1-D^r k/N^{r/2})^{-(k+1)}.}{}
+
+
+For k\textless=K the latter two factors aside from D\^{}\{rk\} are 1+o(1) uniformly. Summing and taking the physical normalized moment scale N\^{}\{-r\},
+
+
+\GrothCompositePairDisplay{N^{-r}\sum_{m\ge1}\sum_{1\le k\le\min(m,K)} |P_{m,k}^{(r,\epsilon)}|
+ \le N^{-r+rc\log D+o(1)}=o(1).}{(5)}
+
+
+No damping by a clock weight is needed here; in particular this remains valid with any uniformly bounded temporal weight.
+
+\textbf{Fixed repeated-visit fraction.} Fix 0\textless delta\textless1. Use \{m brace k\}\textless=k\^{}m/k!\textless=e\^{}k k\^{}\{m-k\} (count surjections and use the elementary factorial lower bound). Choose a fixed 0\textless eta\textless1 sufficiently small that
+
+
+\GrothCompositePairDisplay{\alpha:=D^r e^{1+\eta/2}\eta^\delta<1.}{}
+
+
+For all m\textgreater=k\textgreater=1 satisfying k\textless=eta N\^{}\{r/2\} and k\textless=(1\ensuremath{\mathord{-}}delta)m, (4) implies
+
+
+\GrothCompositePairDisplay{|P_{m,k}^{(r,\epsilon)}|\le D^{rm}e^{(1+\eta/2)k}(k/N^{r/2})^{m-k}\le\alpha^m.}{(6)}
+
+
+There are at most m such k, regardless of N. Thus their contribution at the physical N\^{}\{-r\} moment normalization summed over all m is at most N\^{}\{-r\} sum\_\{m\textgreater=1\}m alpha\^{}m=O(N\^{}\{-r\}), uniformly with any bounded temporal weights. Restricted to any fixed Heisenberg band aN\textless=m\textless=bN, 0\textless a\textless b\textless infinity, the contribution is O(exp(\ensuremath{\mathord{-}}c\_a N)), including the polynomial factors from summation. The cutoff eta N\^{}\{r/2\} is the square-root of the \emph{composite} alphabet size N\^{}r, rather than of N. For r=2 it is genuinely a linear physical support.
+
+\subsubsection{3. Actual canonical pair and Abel energy at linear clocks}
+
+For r=2 take signs (+,-), P\_\{m,k\}=P\_\{m,k\}\^{}\{(2,+,-)\}, so sum\_k P\_\{m,k\}=\textbar p\_m\textbar\textsuperscript{2} exactly, and
+
+
+\GrothCompositePairDisplay{V_N=N^{-2}\sum_{m\in I_N} w_m\sum_kP_{m,k},\qquad
+ L_N(s)=N^{-2}\sum_{m\ge1}e^{-2sm/N}\sum_kP_{m,k}.}{}
+
+
+Here I\_N={[}5N/4,7N/4{]}\ensuremath{\cap}Z and w\_m is the actual canonical nonnegative bounded tent-squared weight; the proof in fact works for any fixed positive Heisenberg band with bounded weights. Given such a band {[}aN,bN{]}, choose delta=1/2 and eta as in (6). Take a fixed lambda\textgreater0 with lambda\textless=min(eta,a/2). Then every k\textless=lambda N automatically satisfies (6) on that band, so
+
+
+\GrothCompositePairDisplay{\left|N^{-2}\sum_{m\in I_N}w_m\sum_{k\le\lambda N} P_{m,k}\right|\le e^{-cN}.}{(7)}
+
+
+After shrinking c if necessary this holds for all large odd N. Thus the literal canonical V\_N can discard \textbf{every pair of synchronous physical position trajectories using at most lambda N distinct ordered pair positions}, even for any prescribed relative date permutation per clock. This is a linear support restriction on the exact signed unmeasured pair, not a restriction to a short-total-clock surrogate. For the Abel statistic one may delete simultaneously the all-small-support selector (5) and the repeated-fraction selector (6), by taking their union (each support-clock pair counted once). Its absolute error is at most N\^{}\{-2+2c log D+o(1)\}+O(N\^{}-2)=o(1). No pair-energy bound or uniform integrability is used.
+
+\subsubsection{4. Higher common-clock moments: only O(m/log N) repeated composite dates survive at linear clock}
+
+Fix r\textgreater2 and a band aN\textless=m\textless=bN (r even with balanced signs gives the actual positive \textbar p\_m\textbar\^{}r moment). Let beta=r/2\ensuremath{\mathord{-}}1\textgreater0 and fix gamma\textgreater(r log D+1)/beta. Write e=m\ensuremath{\mathord{-}}k. For every k\textless=m\textless=bN, (4) gives
+
+log \textbar P\_\{m,k\}\^{}\{(r,epsilon)\}\textbar{} \textless= r m log D + k + e log(k/N\^{}\{r/2\}) + k\textsuperscript{2}/(2N\^{}\{r/2\}) \textless= m(r log D+1+o(1)) \ensuremath{\mathord{-}} (beta log N\ensuremath{\mathord{-}}log b)e.
+
+If the subtotal is zero the bound is immediate without logarithms. Uniformly on the band k\textsuperscript{2}/N\^{}\{r/2\}=o(m) because r\textgreater2. Hence for e\textgreater=gamma m/log N the last exponent is \textless=\ensuremath{\mathord{-}}c m for some fixed c\textgreater0 and all sufficiently large N. Summing at most m support classes and the O(N) clocks, with the natural normalized moment weight N\^{}-r, again costs only a polynomial times an exponential. In particular the entire true normalized \textbar p\_m\textbar\^{}\{2q\} common-clock higher-moment contribution on a fixed Heisenberg band is unchanged up to exponentially small additive error by retaining only cycles on the composite N\^{}\{2q\} alphabet with fewer than gamma m/log N repeated dates, for every fixed q\textgreater=2. This only addresses repetitions simultaneous in \textbf{all} r tensor coordinates; it neither makes each one-shore path simple nor computes the surviving almost-simple tensor support total. It is not a bound for unbalanced mixed graph coordinates shared across different shores.
+
+\subsubsection{5. Relation to earlier position and orbit decompositions; actual remaining obstacle}
+
+The established physical cyclic return/short-window removal (\nolinkurl{physical_native_cyclic_short_return_removal.md}, TRACE732/733) uses one-shore prescribed returns and fixed insertion sampling, with short kept segments. TRACE1391 \nolinkurl{native_eulerian_equal_edge_exponential_forced_coherent_compensation.md} concerns pairs with equal directed edge multisets, with large internal coherent compensation. Neither restriction is the ordered-pair equality pattern here: here two aligned dates t,t' coincide precisely if \textbf{all} their corresponding physical tensor coordinates agree, and we use simultaneous full-span rooted graph sums followed by exact Möbius inversion on the joint alphabet. We use the new all-unbarred plane bound (P) in each separate factor; no old one-shore return estimate is promoted to an independent-shore random law. The composite support is also not a condition on an orbit force radical, phase-space proximity, or a decomposition by matching primitive periods.
+
+At m of order N, the very large support k close to m remains in (4) without sufficient suppression; D\^{}\{rm\} need not be small. Even for a fixed exact composite partition, its signed subtotal need not be nonnegative after Möbius inversion. The factorization before imposing distinctness cannot be used to replace the sum over retained near-simple support patterns by a positive independent-label ensemble result. In particular (7) is a genuine strict subfamily signed cancellation on the full original pair formula, but it does not prove V\_N=8/3, J2=\ensuremath{\mathord{-}}4/3, or weak Sine\textsubscript{2}. The surviving large nearly distinct synchronous composite cycles still require an actual phase-cancellation mechanism.
+
+
+\endgroup
