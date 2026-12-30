@@ -31,7 +31,7 @@ class RecoveredWard(unittest.TestCase):
     self.assertEqual(imports.count('import Bgs.'+Path(p).stem),1);tests=[j for j in out if j['path']==p];self.assertEqual(len(tests),1);self.assertEqual(tests[0]['mode'],'lean');self.assertTrue(tests[0]['exit']==0 and 'sorryAx' not in tests[0]['stdout'] and tests[0]['sha256']==bind[p])
   self.assertEqual(sum(j['stdout'].count('depends on axioms:')+j['stdout'].count('does not depend on any axioms') for j in out if j['mode']=='lean'),74)
  def test_reversible_whitespace_and_shared_exact_projected_kernel(self):
-  r=json.loads((E/'canonical_render.json').read_text());self.assertEqual(len(r['sources']),11);self.assertEqual({x['id']:x['raw_inline_mathsf_wrapped_count'] for x in r['sources'] if x['raw_inline_mathsf_wrapped_count']},{'2420':5})
+  r=json.loads((E/'canonical_render.json').read_text());self.assertEqual(len(r['sources']),11);self.assertEqual({x['id']:x['raw_inline_mathsf_wrapped_count'] for x in r['sources'] if x['raw_inline_mathsf_wrapped_count']},{'2420':5});self.assertEqual({x['id']:x['filename_url_wrap_count'] for x in r['sources'] if x['filename_url_wrap_count']},{'2419':2,'2422':1,'2423':1,'2425':1,'2427':3,'2428':3})
   for s in r['sources']:
    b=(ROOT/s['path']).read_bytes();self.assertEqual(hashlib.sha256(b).hexdigest(),s['source_sha256']);old=b
    if 'normalization' in s:
