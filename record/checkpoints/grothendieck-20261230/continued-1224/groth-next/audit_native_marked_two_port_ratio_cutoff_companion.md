@@ -1,0 +1,7 @@
+# Independent root analytic audit: positive-ratio-damped marked two-port equality
+
+2026-12-30 12:22 EKB. Exact source SHA 7b688c7664bfee7251073787dcccb91dafbe19b1ce9de08323fb55cd8d9149e0, companion to b6068d0b and independent root audit aa1e120f. **PASS, scoped.**
+
+Truncate physical mark at x0=X_R≤K. For absolute tail use nonnegativity of actual J and d_i d_j upper bound; signed cross term integrated against |M|1_{x0>K} is controlled via exact B (not by pretending pointwise absolute variation vanishes); quartic error negligible and covariance sum absolute with bounded mark. Pointwise noisy E X²≤x0²+C x0 and |∂_R X_R|≤C_R x0 make both tails vanish uniformly by sup_{x>K} C(1+x)^k exp(-cx)(x²+C'x), independent of unmarked pair moment. Thus E extends under damping.
+
+Exact log determinant derivative X_s−1 gives Z=exp(-∫_{b'-a'}^{b'+a'}X_s(shifted z)ds), length 2a' including scalar e^-2a'. Fixed shifts and compact fixed positive widths have comparable Poisson kernels, by |sin(θ/2+πs/N)| bounds / circle distance; both numerator widths strictly positive. Positive ratio factors imply exponential suppression in x0. Fixed derivatives and screened harmonic-conjugate differences have 1/(1+x²) unfolded decay comparable to Poisson (unscreened conjugate excluded); single spectral-label fixed decaying products summed with no N factor have same domination. Source now explicitly excludes N-scaled generator-diagonal same-label Gram, which was the sole overbroad wording in prior draft. No full Ward, no undamped M=1, no unweighted pair bound or J2 closure inferred.

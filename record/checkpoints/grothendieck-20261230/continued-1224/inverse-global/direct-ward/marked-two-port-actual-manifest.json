@@ -1,0 +1,42 @@
+{
+  "base": "fc577683dad9dfb87ca2fdfbbc91b61d8c68901d (TRACE2462 exact separate science branch)",
+  "claim_title": "Actual marked two-port factorial influence on bounded physical Poisson-density cutoffs and positive-ratio damped marks",
+  "companion": "native_marked_two_port_ratio_cutoff_companion.md",
+  "dependencies": {
+    "TRACE2383_source": "c5b0d664344852eb9bd68f9fb55634e48a7e65940c5441cfe309b077c9558a0f",
+    "TRACE2462_source": "25f9851195d9d22d328ae195d1628b101982822c758701ea645bb7870fc06638"
+  },
+  "exact_adverse_diagnostics": 15,
+  "files": {
+    "NativeMarkedTwoPortActualFinite.lean": "28cc1037beb42663e5f975e0eafeaf9c9019749df39715f1e5750680f17cae99",
+    "marked_two_port_adverse.txt": "32a40fab66da0ce76069148ce5dfac3653078e96fee20b57c508097ad44d6671",
+    "marked_two_port_checks.json": "96fb918a3cc3f05b5e8a3aa5db669e6ec3a25ed2b0fab272d7cea5c74d21b183",
+    "marked_two_port_checks_oo.json": "96fb918a3cc3f05b5e8a3aa5db669e6ec3a25ed2b0fab272d7cea5c74d21b183",
+    "marked_two_port_checks_opt.json": "96fb918a3cc3f05b5e8a3aa5db669e6ec3a25ed2b0fab272d7cea5c74d21b183",
+    "marked_two_port_lean.txt": "59378c4a1d7f48044872ce2714d74ee211c1e6996fd6e35accb13b7384293d7b",
+    "native_marked_two_port_actual_evaluation.md": "b6068d0b09883bbec07dd8822ab54f336fbed11d18aec74f78f8f06f6ac885f1",
+    "native_marked_two_port_ratio_cutoff_companion.md": "7b688c7664bfee7251073787dcccb91dafbe19b1ce9de08323fb55cd8d9149e0",
+    "verify_native_marked_two_port_actual.py": "51bbbdea0c662151bda6d48e7befaf2bd3943883c03dde3a23ab05871fd5949f"
+  },
+  "finite_counts": {
+    "conditional_rows": 36,
+    "exact_tail_splits": 90,
+    "marked_cross_cells": 2304,
+    "martingale_arrays": 3,
+    "ratio_integrals": 24
+  },
+  "independent_reviews": [
+    {
+      "path": "groth-next/audit_native_marked_two_port_actual_evaluation.md",
+      "sha256": "aa1e120f372f13e3234fdb611efa193bdfc8c4c8bf94e1995e0a141af104cb28"
+    },
+    {
+      "path": "groth-next/audit_native_marked_two_port_ratio_cutoff_companion.md",
+      "sha256": "9b0f46f959ad38e731dac6b553a5d3729420e1337f50124eb1fd333b87790d23"
+    }
+  ],
+  "lean": "4.33.1, 7 finite core rational algebra declarations; only propext, Classical.choice, Quot.sound",
+  "normal_optimized_O_OO_identical": true,
+  "scope": "Native leading marked one/two-port ANOVA equalities at bounded physical cutoff or fixed damping. Pointwise conditional fourth moment and marked diagonal product loss eliminated. Remaining true positive noisy density square, no undamped M=1, no 1/N Ward or J2 evaluation.",
+  "source": "native_marked_two_port_actual_evaluation.md"
+}

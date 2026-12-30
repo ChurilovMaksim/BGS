@@ -1,0 +1,15 @@
+PASS bad-mark-sign normal exact RuntimeError: marked derivative sign
+PASS bad-mark-sign -O exact RuntimeError: marked derivative sign
+PASS bad-mark-sign -OO exact RuntimeError: marked derivative sign
+PASS bad-mark-sign PYTHONOPTIMIZE=1 exact RuntimeError: marked derivative sign
+PASS bad-mark-sign PYTHONOPTIMIZE=2 exact RuntimeError: marked derivative sign
+PASS bad-tail normal exact RuntimeError: bad product cannot use small-field bound on high field
+PASS bad-tail -O exact RuntimeError: bad product cannot use small-field bound on high field
+PASS bad-tail -OO exact RuntimeError: bad product cannot use small-field bound on high field
+PASS bad-tail PYTHONOPTIMIZE=1 exact RuntimeError: bad product cannot use small-field bound on high field
+PASS bad-tail PYTHONOPTIMIZE=2 exact RuntimeError: bad product cannot use small-field bound on high field
+PASS bad-martingale normal exact RuntimeError: false unbounded increment guard
+PASS bad-martingale -O exact RuntimeError: false unbounded increment guard
+PASS bad-martingale -OO exact RuntimeError: false unbounded increment guard
+PASS bad-martingale PYTHONOPTIMIZE=1 exact RuntimeError: false unbounded increment guard
+PASS bad-martingale PYTHONOPTIMIZE=2 exact RuntimeError: false unbounded increment guard
