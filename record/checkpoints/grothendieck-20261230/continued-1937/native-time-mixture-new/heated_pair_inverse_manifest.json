@@ -1,0 +1,31 @@
+{
+  "scope": "Conditional inverse of complete fixed-positive-s compact pair family to original single-probe Blaschke probabilities and density-one; not original pair UI, full ratio hierarchy or weak Sine. No native pair premise proved.",
+  "sha256": {
+    "heated_compact_pair_family_inverts_single_ratio.md": "18b71791b69b7bfb7ae66d73b56c32f5505d340f18f4d83fe7931fea45334280",
+    "replay_heated_pair_inverse.py": "8cfbd0fe431e2207457cbd914380c79e8280e3c78825a38e23e3bf9827c28de1",
+    "HeatedPairInverseFinite.lean": "96ea28b1060933f40d7fa7fdf47964298372ac7ebb2e6ab2edbf1df1a02a637b",
+    "HeatedPairInverseFinite.log": "7069c5daf90e8fc661634e5d197d5b596876b65341baf5a7cecec05374fb90c5"
+  },
+  "tests": {
+    "ODE_mass_stoploss_Laplace_checks": 72,
+    "finite_hook_profile_checks": 144,
+    "Lean_declarations": 5,
+    "Lean_version": "4.33.1",
+    "Lean_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "commands": [
+    "python native-time-mixture-new/replay_heated_pair_inverse.py",
+    "lean-recovery/lean-4.33.1-linux/bin/lean native-time-mixture-new/HeatedPairInverseFinite.lean"
+  ],
+  "prior_source": [
+    "native_univalent_subordination_uniform_pointwise_microscopic_heat_band.md",
+    "positive Blaschke complete heated exact pair formula",
+    "one-ratio radial weak-L1 modulus",
+    "native_single_pair_interior_positive_determinant_ratio_weak_criterion.md"
+  ],
+  "independent_audit": "Conceptual root review positive; exact independent audit pending."
+}
