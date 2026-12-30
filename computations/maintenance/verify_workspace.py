@@ -253,6 +253,21 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'independent_fixed_kick_pressure_curvature',
+    'independent_fixed_kick_signed_occupation',
+    'independent_resonant_origin_and_punctured_diffraction',
+    'verify_complete_conditional_jensen_realization',
+    'verify_complete_jensen_uniform',
+    'verify_complete_macro_joint_point_field',
+    'verify_complete_pair_defect',
+    'verify_exact_native_prefix_full_joint_secular',
+    'verify_exact_prefix_joint_field',
+    'verify_independent_arbitrary_macro_joint_secular',
+    'verify_independent_quadratic_defect_cone',
+    'verify_native_complete_quadratic_defect_cone',
+    'verify_native_fixed_kick_charge_cutoff',
+    'verify_native_fixed_kick_signed_occupation_entropy',
+    'verify_native_resonant_phase_cycle_detector',
     'independent_logclock_sharp_budget',
     'independent_off_axis_sideband',
     'independent_principal_value_type_controls',

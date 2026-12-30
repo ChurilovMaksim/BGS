@@ -1,0 +1,745 @@
+{
+  "schema": "canonical-entry-policy-replay-v1",
+  "scope": "Additional per-new-entry checks; not full repository or hosted CI.",
+  "modes_per_source": 13,
+  "files": {
+    "computations/verification/independent_fixed_kick_pressure_curvature.py": {
+      "normal_stdout_sha256": "fb28b3ec4b61b18c6eb47a48d67d6ab814f04483902b0a888614a58892513ad7",
+      "normal_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "protected_old_sha256": "6e37eadb80a5581e2d7a5f0ebcb6e546113d892eef75df63582657f7f319060f",
+      "maintained_sha256": "71a3597c6683299ea86fc6e5d794ca9a0061d7ae419ba239bfcefb51fb82f637",
+      "modes": {
+        "-O_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "-O_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "-OO_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "-OO_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env1_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env1_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env2_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env2_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "mutant_normal": {
+          "exit": 1,
+          "expected_refusal": "injected false verification predicate",
+          "no_outputs": true
+        },
+        "mutant_-O": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        },
+        "mutant_-OO": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        },
+        "mutant_env1": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        },
+        "mutant_env2": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        }
+      },
+      "guard_deletion_static_detected": true
+    },
+    "computations/verification/independent_fixed_kick_signed_occupation.py": {
+      "normal_stdout_sha256": "63162ffa60376078168364e9221abc8fc0d7f3c4f58dc0cfb51d070823431dde",
+      "normal_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "protected_old_sha256": "cfc2bfe8110506f30a2d2f2a1cf734e8a9e240486150881b59ee4b777300d902",
+      "maintained_sha256": "a6bc69315a05f6caeb0be00249744ee7b6846cd5a393999135956a40842b8234",
+      "modes": {
+        "-O_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "-O_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "-OO_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "-OO_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env1_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env1_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env2_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env2_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "mutant_normal": {
+          "exit": 1,
+          "expected_refusal": "injected false verification predicate",
+          "no_outputs": true
+        },
+        "mutant_-O": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        },
+        "mutant_-OO": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        },
+        "mutant_env1": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        },
+        "mutant_env2": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        }
+      },
+      "guard_deletion_static_detected": true
+    },
+    "computations/verification/independent_resonant_origin_and_punctured_diffraction.py": {
+      "normal_stdout_sha256": "0db1ccfd3b58a60d42dae1d91f87ca726416cae9425ef55fd81bd411c10ad7d3",
+      "normal_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "protected_old_sha256": "5e8e32dc13d68cf9e85a80111f859e497f68b9da23e6d33bfe8b0439a8c66dae",
+      "maintained_sha256": "c66bc6a630505f3bafe72e41aa8400a41f61625322ea92f03e4acb2817b8aa8b",
+      "modes": {
+        "-O_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "-O_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "-OO_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "-OO_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env1_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env1_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env2_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env2_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "mutant_normal": {
+          "exit": 1,
+          "expected_refusal": "injected false verification predicate",
+          "no_outputs": true
+        },
+        "mutant_-O": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        },
+        "mutant_-OO": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        },
+        "mutant_env1": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        },
+        "mutant_env2": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        }
+      },
+      "guard_deletion_static_detected": true
+    },
+    "computations/verification/verify_complete_conditional_jensen_realization.py": {
+      "normal_stdout_sha256": "66375fdfa5b2cccc7cd0d5eb002d7208a3941e1512fb43d340d494715a6e253f",
+      "normal_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "protected_old_sha256": "591500c8a2d84bbb3946c2ed89554bc3c42bde0d16a9b8e89109d22f42a1c50e",
+      "maintained_sha256": "a6dfb91c8bf4e477a9ca6a42d5d88d254ac18b8ac83e120befe6e0236249c0df",
+      "modes": {
+        "-O_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "-O_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "-OO_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "-OO_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env1_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env1_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env2_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env2_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "mutant_normal": {
+          "exit": 1,
+          "expected_refusal": "injected false verification predicate",
+          "no_outputs": true
+        },
+        "mutant_-O": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        },
+        "mutant_-OO": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        },
+        "mutant_env1": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        },
+        "mutant_env2": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        }
+      },
+      "guard_deletion_static_detected": true
+    },
+    "computations/verification/verify_complete_jensen_uniform.py": {
+      "normal_stdout_sha256": "64f6cba918c1aa4b9bb770815737848caed49c9e2141d3c16352d1475b048faf",
+      "normal_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "protected_old_sha256": "93783bd51c25103911896ef3565067469e42bdfe5be82e23d6e4a2251c32ed35",
+      "maintained_sha256": "2e99f1de2add589f1eec23e8fdb4d8c75300f68f0dd694ba69e81e5f1e125b96",
+      "modes": {
+        "-O_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "-O_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "-OO_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "-OO_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env1_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env1_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env2_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env2_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "mutant_normal": {
+          "exit": 1,
+          "expected_refusal": "injected false verification predicate",
+          "no_outputs": true
+        },
+        "mutant_-O": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        },
+        "mutant_-OO": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        },
+        "mutant_env1": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        },
+        "mutant_env2": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        }
+      },
+      "guard_deletion_static_detected": true
+    },
+    "computations/verification/verify_exact_native_prefix_full_joint_secular.py": {
+      "normal_stdout_sha256": "bc0f21dca7ce754f2246db6cd7279343eba362b11c1c8e55f2bef74f9fca9b3f",
+      "normal_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "protected_old_sha256": "7cfe3f56ec1b15a9b3ec3c9783515aa475084e49c68e71308699bacb286ccd4d",
+      "maintained_sha256": "95bbda989d9cf612225ea6f60854fecbf2574d4b1165af1e90cc716906335906",
+      "modes": {
+        "-O_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "-O_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "-OO_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "-OO_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env1_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env1_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env2_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env2_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "mutant_normal": {
+          "exit": 1,
+          "expected_refusal": "injected false verification predicate",
+          "no_outputs": true
+        },
+        "mutant_-O": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        },
+        "mutant_-OO": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        },
+        "mutant_env1": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        },
+        "mutant_env2": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        }
+      },
+      "guard_deletion_static_detected": true
+    },
+    "computations/verification/verify_independent_arbitrary_macro_joint_secular.py": {
+      "normal_stdout_sha256": "8f2e6c08b284747dede3b2afcd31e4d6ac2dd0a7f3d85b515665fd573b80a990",
+      "normal_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "protected_old_sha256": "6223c766e9178835b581c75c06d3479ea349c5b1bcdaf24e6d1b6f709a69c098",
+      "maintained_sha256": "4904059ac56f251571f4633313aa353d824ea1a324a83ab0aee134f4c2f9288c",
+      "modes": {
+        "-O_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "-O_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "-OO_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "-OO_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env1_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env1_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env2_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env2_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "mutant_normal": {
+          "exit": 1,
+          "expected_refusal": "injected false verification predicate",
+          "no_outputs": true
+        },
+        "mutant_-O": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        },
+        "mutant_-OO": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        },
+        "mutant_env1": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        },
+        "mutant_env2": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        }
+      },
+      "guard_deletion_static_detected": true
+    },
+    "computations/verification/verify_native_complete_quadratic_defect_cone.py": {
+      "normal_stdout_sha256": "9d2151954a7f7bae2cf048c0ecc9e450e37f5482d8059013f5375e627b866a5a",
+      "normal_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "protected_old_sha256": "f5bc8f99f8c5c33467d5b94e7ccf3124a6b767954cb36718bce40f11a5dd1c4d",
+      "maintained_sha256": "e8ebd47b9cf926fa96d8771071eac990e0b2632f41b67723520415c0cc17d1b3",
+      "modes": {
+        "-O_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "-O_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "-OO_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "-OO_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env1_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env1_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env2_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env2_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "mutant_normal": {
+          "exit": 1,
+          "expected_refusal": "injected false verification predicate",
+          "no_outputs": true
+        },
+        "mutant_-O": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        },
+        "mutant_-OO": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        },
+        "mutant_env1": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        },
+        "mutant_env2": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        }
+      },
+      "guard_deletion_static_detected": true
+    },
+    "computations/verification/verify_native_resonant_phase_cycle_detector.py": {
+      "normal_stdout_sha256": "4c0463afcab8c2ac672c59ea257b9363cef8219cf708cd647a252b3d0c36add5",
+      "normal_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "protected_old_sha256": "6b7683614caf214ec1e1c9f1df25d275aca40e150e1604f011aa8744eec29464",
+      "maintained_sha256": "c51f3b61bec717caa55f131d462a30e226ae1efcc4d90a378de6da8643feda99",
+      "modes": {
+        "-O_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "-O_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "-OO_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "-OO_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env1_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env1_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env2_cli": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "env2_import": {
+          "exit": 1,
+          "stdout_empty": true,
+          "policy_message_present": true,
+          "no_outputs": true
+        },
+        "mutant_normal": {
+          "exit": 1,
+          "expected_refusal": "injected false verification predicate",
+          "no_outputs": true
+        },
+        "mutant_-O": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        },
+        "mutant_-OO": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        },
+        "mutant_env1": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        },
+        "mutant_env2": {
+          "exit": 1,
+          "expected_refusal": "Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.",
+          "no_outputs": true
+        }
+      },
+      "guard_deletion_static_detected": true
+    }
+  }
+}

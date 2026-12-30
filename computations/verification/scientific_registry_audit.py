@@ -253,6 +253,8 @@ HILBERT_PHYSICAL_FUSION_TEX = "manuscript/unified_sections/hilbert_physical_fusi
 HILBERT_PHYSICAL_FUSION_RANGE = frozenset(range(2356,2366))
 HILBERT_GENERAL_FRONTIER_TEX = "manuscript/unified_sections/hilbert_general_frontier_2366_2373.tex"
 HILBERT_GENERAL_FRONTIER_RANGE = frozenset(range(2366,2374))
+HILBERT_JENSEN_PHYSICAL_TEX = "manuscript/unified_sections/hilbert_jensen_physical_2374_2380.tex"
+HILBERT_JENSEN_PHYSICAL_RANGE = frozenset(range(2374,2381))
 
 
 def winding_w6_anchors(root: Path, previous: str = FRONTIER_TEX, chapter: str = WINDING_W6_TEX) -> set[int]:
@@ -315,6 +317,7 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
     hilbert_unmeasured_numbers = None
     hilbert_physical_fusion_numbers = None
     hilbert_general_frontier_numbers = None
+    hilbert_jensen_physical_numbers = None
     dirac_eighth_numbers = None
     for cid, row in claims.items():
         if not cid.startswith("BGS-TRACE-") or row["state"] != "proved":
@@ -601,6 +604,12 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
                 chain = (FRONTIER_TEX,WINDING_W6_TEX,ITINERARY_W6_TEX,CURVATURE_W6_TEX,CHARGE_ENTROPY_TEX,CHARGE_ACTIVATION_TEX,SWITCHING_TEX,RARE_HISTORY_TEX,TURNING_PRESSURE_TEX,RECOVERED_STAGE11_TEX,HILBERT_RESUMED_TEX,HILBERT_THIRD_TEX,HILBERT_FOURTH_TEX,HILBERT_FIFTH_TEX,HILBERT_SIXTH_TEX,HILBERT_SEVENTH_TEX,HILBERT_EIGHTH_TEX,HILBERT_NINTH_TEX,DIRAC_RESUMED_TEX,DIRAC_SECOND_TEX,DIRAC_THIRD_TEX,DIRAC_FOURTH_TEX,DIRAC_FIFTH_TEX,DIRAC_SIXTH_TEX,DIRAC_SEVENTH_TEX,DIRAC_EIGHTH_TEX,VOID_PROFILE_TEX,RECOVERED_DIRAC_SINGLE_TEX,DIRAC_LATE_TEX,DIRAC_NIGHT_TEX,DIRAC_COMPENSATION_TEX,DIRAC_GLOBAL_TEX,DIRAC_CRITICAL_TEX,DIRAC_ORDER_ONE_TEX,DIRAC_MARK_TEX,DIRAC_AUTOMATON_TEX,DIRAC_FULL_PAIR_TEX,DIRAC_LOSSLESS_TEX,DIRAC_SCALAR_TEX,HILBERT_RECOVERED_TEX,HILBERT_GRAND_TEX,HILBERT_UNMEASURED_TEX,HILBERT_PHYSICAL_FUSION_TEX,HILBERT_GENERAL_FRONTIER_TEX)
                 for previous,chapter in zip(chain,chain[1:]):hilbert_general_frontier_numbers=winding_w6_anchors(ROOT,previous,chapter)
             if HILBERT_GENERAL_FRONTIER_TEX not in row['manuscript'] or i not in hilbert_general_frontier_numbers:fail(f'{cid}: Hilbert grand continuation lacks its own inline manuscript anchor')
+            continue
+        if i in HILBERT_JENSEN_PHYSICAL_RANGE:
+            if hilbert_jensen_physical_numbers is None:
+                chain = (FRONTIER_TEX,WINDING_W6_TEX,ITINERARY_W6_TEX,CURVATURE_W6_TEX,CHARGE_ENTROPY_TEX,CHARGE_ACTIVATION_TEX,SWITCHING_TEX,RARE_HISTORY_TEX,TURNING_PRESSURE_TEX,RECOVERED_STAGE11_TEX,HILBERT_RESUMED_TEX,HILBERT_THIRD_TEX,HILBERT_FOURTH_TEX,HILBERT_FIFTH_TEX,HILBERT_SIXTH_TEX,HILBERT_SEVENTH_TEX,HILBERT_EIGHTH_TEX,HILBERT_NINTH_TEX,DIRAC_RESUMED_TEX,DIRAC_SECOND_TEX,DIRAC_THIRD_TEX,DIRAC_FOURTH_TEX,DIRAC_FIFTH_TEX,DIRAC_SIXTH_TEX,DIRAC_SEVENTH_TEX,DIRAC_EIGHTH_TEX,VOID_PROFILE_TEX,RECOVERED_DIRAC_SINGLE_TEX,DIRAC_LATE_TEX,DIRAC_NIGHT_TEX,DIRAC_COMPENSATION_TEX,DIRAC_GLOBAL_TEX,DIRAC_CRITICAL_TEX,DIRAC_ORDER_ONE_TEX,DIRAC_MARK_TEX,DIRAC_AUTOMATON_TEX,DIRAC_FULL_PAIR_TEX,DIRAC_LOSSLESS_TEX,DIRAC_SCALAR_TEX,HILBERT_RECOVERED_TEX,HILBERT_GRAND_TEX,HILBERT_UNMEASURED_TEX,HILBERT_PHYSICAL_FUSION_TEX,HILBERT_GENERAL_FRONTIER_TEX,HILBERT_JENSEN_PHYSICAL_TEX)
+                for previous,chapter in zip(chain,chain[1:]):hilbert_jensen_physical_numbers=winding_w6_anchors(ROOT,previous,chapter)
+            if HILBERT_JENSEN_PHYSICAL_TEX not in row['manuscript'] or i not in hilbert_jensen_physical_numbers:fail(f'{cid}: Hilbert grand continuation lacks its own inline manuscript anchor')
             continue
         if i >= FRONTIER_START and (FRONTIER_TEX not in row["manuscript"] or i not in numbers):
             fail(f"{cid}: proved recent frontier claim lacks an inline manuscript anchor")

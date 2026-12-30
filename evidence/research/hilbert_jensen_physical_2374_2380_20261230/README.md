@@ -1,0 +1,9 @@
+# Conditional secular classification and the actual signed physical frontier
+
+Seven full scientific proofs, their independent mathematical receipts, exact finite controls and scoped Lean kernels are included. The two fixed-kick entropy theorems concern the complete physical signed sum with its literal phases; their estimates do not settle the central signed cancellation. The inverse and defect classifications concern all admissible comparison spectra, not a local law or canonical energy value for the fixed operator. The original source TeX is retained separately from the marked unified chapter.
+
+For the monograph only, the three long tagged displays in TRACE2378 (2), (7) and TRACE2380 (4) are set on two lines using a gathered environment. The original source TeX, including the unsplit displays and all original equation numbers, remains in `original_tex/`. No mathematical token or claim changed.
+
+## Maintained entry guard repair
+
+The repository-wide assertion policy requires an exact first guard before imports. In the affected maintained verifiers, the canonical prologue was inserted without removing any byte of the earlier program. `original_verifiers/` preserves those exact pre-repair maintained sources (including any separately documented earlier editorial transforms). `guard_transform.json` binds source versions, byte offsets and unchanged tails. Independent mathematical reviews, original source TeX and evidence were not rewritten. Normal outputs agree byte-for-byte with the previous replay. The additional `assertion_guard_checks.json` records four optimized CLI/import modes, five false-predicate mutation modes and static guard-deletion controls per repaired file. Optimized tracebacks in the maintained replay have repository-relative diagnostic paths. These are local results, not hosted or branch-protection approvals.
