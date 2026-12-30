@@ -1,0 +1,50 @@
+{
+  "scope": "Fresh exact manifest-bound actual scientific predicate failure controls on all maintained finite verifiers; no analytic inference.",
+  "runs": [
+    {
+      "tag": "resonance-1-verify_native_planck_contact_resonance",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "f6f475de06e74dfbd546a579533dfc8d00441e98b33bbc7abd9468d4279358cf",
+      "mutant_sha256": "972d70e527d96eb208ba1dbfbfc3d473cdf69a6d16c73ba82ec0925db5ce747c",
+      "line": 44,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_planck_contact_resonance.py\", line 157, in <module>\n    print(json.dumps(run(), sort_keys=True, indent=2))\n                     ^^^^^\n  File \"<isolated-test>/verify_native_planck_contact_resonance.py\", line 117, in run\n    det, rows, _ = radial(T, BC, Q, 5, 'full', False)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<isolated-test>/verify_native_planck_contact_resonance.py\", line 67, in radial\n    req(False, 'positive soft multiplier')\n  File \"<isolated-test>/verify_native_planck_contact_resonance.py\", line 12, in req\n    raise RuntimeError(t)\nRuntimeError: positive soft multiplier\n"
+    },
+    {
+      "tag": "finiteheat-1-verify_native_genuine_fixed_time",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "906b5c6856caffdc26d9df805584722b0f2b5ec3a103d7786904d25807ab7913",
+      "mutant_sha256": "7896678ad3be3f6b0ea067a647e4048b52910ed12e1a42e3cd4e2033f924e500",
+      "line": 37,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_genuine_fixed_time.py\", line 90, in <module>\n    main()\n  File \"<isolated-test>/verify_native_genuine_fixed_time.py\", line 49, in main\n    ok('full_canonical_exact_guard', False)\n  File \"<isolated-test>/verify_native_genuine_fixed_time.py\", line 12, in ok\n    raise ArithmeticError(k)\nArithmeticError: full_canonical_exact_guard\n"
+    },
+    {
+      "tag": "dynamics-1-verify_deletion_extended_sine",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "f8a9bbf4db288d4399a6a2351094feab07727e5f38cbe8d09bf8dd1a6b598599",
+      "mutant_sha256": "65adc456e72151293276bdd2b45e05b35832bc530291f724ea15f89812bf1a7f",
+      "line": 34,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_deletion_extended_sine.py\", line 103, in <module>\n    ck(False, 'wrong_occupied_time_sign_negative')\n  File \"<isolated-test>/verify_deletion_extended_sine.py\", line 13, in ck\n    raise ArithmeticError(key)\nArithmeticError: wrong_occupied_time_sign_negative\n"
+    },
+    {
+      "tag": "resolvent-1-verify_native_ungauged_physical_resolvents",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "599afa03c961ca75b27cdd47aaf75aadc095084801c588dd1a63cd372cfc0356",
+      "mutant_sha256": "1f3571654e842e1067ba80cdcf086fdc50a139db00eb74f36111fdc0301db80c",
+      "line": 101,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_ungauged_physical_resolvents.py\", line 184, in <module>\n    ck(False, 'false-independent-Wick-factor-excluded')\n  File \"<isolated-test>/verify_native_ungauged_physical_resolvents.py\", line 12, in ck\n    raise RuntimeError(k)\nRuntimeError: false-independent-Wick-factor-excluded\n"
+    },
+    {
+      "tag": "general-1-verify_general_weyl_resonance",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "be17dab32c9759efc6ac45a4704998c1f79ec955ef18a316d0ee779217baa32f",
+      "mutant_sha256": "46db9739bb0f98c71e715c35de9a267da50d1b7d129a4cb95454ad9a73a81c78",
+      "line": 17,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_general_weyl_resonance.py\", line 29, in <module>\n    target, groups = cycles(N)\n                     ^^^^^^^^^\n  File \"<isolated-test>/verify_general_weyl_resonance.py\", line 23, in cycles\n    need(False, 'cycle')\n  File \"<isolated-test>/verify_general_weyl_resonance.py\", line 7, in need\n    raise RuntimeError(tag)\nRuntimeError: cycle\n"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# Direct primary-source reconciliation for the dynamic comparator
+
+All 192 prior contracts remain unchanged. The new contracts do not import a BGS universality statement.
+
+**EXT-LYONS-2014-DPP-DOMINATION**: Theorem 3.8, printed p.16 (PDF index 15); see p.6 for order/coupling formulation. Apply only the stochastic domination implication for two ordered locally trace-class positive contractions. The two projection kernels in question are nested on the same compact circle; this is not the earlier disjoint-region negative-association contract. Primary PDF SHA256 476170f885edfe9b067101125299cee80b22a9e739d082d5d7e871bb6728dea7
+
+**EXT-LINDVALL-1999-STRASSEN-ORDER-COUPLING**: Section 1, printed pp.52–53, hypotheses preceding Eqs.(2)–(3) and their monotone random-element coupling. Use the closed-order Polish-space coupling for finite counting measures on the compact circle. Ordering by measure inclusion has a closed graph: test nonnegative continuous functions and pass to weak limits. This turns the domination into retained point inclusion before deletion, not a pathwise coupling of whole determinantal processes. Publisher primary PDF text directly inspected, including pp.52–53, Eqs.(1)–(3); no downloaded-file digest asserted.
+
+**EXT-BORODIN-RAINS-2005-EYNARD-MEHTA-FINITE**: Theorem 1.4 and Eq.(1.4), printed p.4 (PDF index 3). Use the product-of-determinants block correlation kernel, with the transition subtraction on the appropriate time ordering. The original theorem is stated in its finite-state context; continuous measure-space extension is separately identified rather than silently attributed to the finite theorem. Primary PDF SHA256 0d2b2c947192c11482dc45edd913a761da26aea0fbbb341547b1e60ba7cf13d3
+
+**EXT-BORODIN-2009-EYNARD-MEHTA-MEASURE**: Theorem 4.2, Eq.(4.2), and immediately subsequent general-state-space extension, printed p.7 (PDF index 6). Apply the general-state-space block integral-kernel version to finitely many distinct time slices of a compact circle, using the bounded heat transition kernels and finitely many occupied modes; no infinite-time determinantal law is imported. Primary PDF SHA256 1db6c8baf8af6fb6811b593f2f47bea491187e51da406e6f2bd313937829d89f
+
+**EXT-KATORI-TANEMURA-2009-EXTENDED-SINE-KERNEL**: Introduction, Eq.(1.3), printed p.2 (PDF index 1). Identify the limiting particle-hole time-ordered kernel after matching unit density, Brownian time convention and allowed common determinant gauges. This particular stationary extended-sine definition is narrower than a path-space convergence or uniqueness theorem and distinct from the existing integer-lattice relaxation use. Primary PDF SHA256 5a15724dad8d23826cd17b4317b65481c4d8ba6c64e7fdd40e693331ff4694ff

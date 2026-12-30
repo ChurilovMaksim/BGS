@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2503",
+    "path": "computations/verification/verify_blaschke_subharmonic_crystallization.py",
+    "sha256": "ac305998605f46c525b717a4c3868f65d01d82310bffc48d1537e23113994dc4",
+    "mode": "positive-normal-crystal-1-verify_blaschke_subharmonic_crystallization",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"checks\": {\"exact_analytic_coupling_L2_zero_iff_regular\": 156, \"exact_area_defect_sandwich\": 156, \"exact_bounded_extrema\": 156, \"fiber_positive_part_and_strictness\": 19530, \"mobius_G_exact_zero_and_inner\": 39, \"quadrature_generic_strict_extrema\": 60, \"quadrature_rotated_regular_closed_form\": 20, \"strict_higher_order_endpoint\": 78, \"strict_max_iff_coincident\": 156, \"strict_min_iff_regular\": 156, \"subharmonic_orders_two_four_six\": 78, \"unit_mass_F_rational_Gram\": 39}, \"scope\": \"finite arithmetic and expressly labeled numerical controls only\", \"total\": 20624}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2503",
+    "path": "computations/verification/verify_blaschke_subharmonic_crystallization.py",
+    "sha256": "ac305998605f46c525b717a4c3868f65d01d82310bffc48d1537e23113994dc4",
+    "mode": "positive-repeat-crystal-1-verify_blaschke_subharmonic_crystallization",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"checks\": {\"exact_analytic_coupling_L2_zero_iff_regular\": 156, \"exact_area_defect_sandwich\": 156, \"exact_bounded_extrema\": 156, \"fiber_positive_part_and_strictness\": 19530, \"mobius_G_exact_zero_and_inner\": 39, \"quadrature_generic_strict_extrema\": 60, \"quadrature_rotated_regular_closed_form\": 20, \"strict_higher_order_endpoint\": 78, \"strict_max_iff_coincident\": 156, \"strict_min_iff_regular\": 156, \"subharmonic_orders_two_four_six\": 78, \"unit_mass_F_rational_Gram\": 39}, \"scope\": \"finite arithmetic and expressly labeled numerical controls only\", \"total\": 20624}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2503",
+    "path": "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/crystal-1-verify_blaschke_subharmonic_crystallization-original-verify_blaschke_subharmonic_crystallization.py.txt",
+    "sha256": "d67a1625c8362e357420fe606c90137847fd985d62b77f1bccadee34a16a3827",
+    "mode": "original-normal-crystal-1-verify_blaschke_subharmonic_crystallization",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"checks\": {\"exact_analytic_coupling_L2_zero_iff_regular\": 156, \"exact_area_defect_sandwich\": 156, \"exact_bounded_extrema\": 156, \"fiber_positive_part_and_strictness\": 19530, \"mobius_G_exact_zero_and_inner\": 39, \"quadrature_generic_strict_extrema\": 60, \"quadrature_rotated_regular_closed_form\": 20, \"strict_higher_order_endpoint\": 78, \"strict_max_iff_coincident\": 156, \"strict_min_iff_regular\": 156, \"subharmonic_orders_two_four_six\": 78, \"unit_mass_F_rational_Gram\": 39}, \"scope\": \"finite arithmetic and expressly labeled numerical controls only\", \"total\": 20624}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2503",
+    "path": "computations/verification/verify_blaschke_subharmonic_crystallization.py",
+    "sha256": "ac305998605f46c525b717a4c3868f65d01d82310bffc48d1537e23113994dc4",
+    "mode": "optimizer-refusal-crystal-1-verify_blaschke_subharmonic_crystallization-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_blaschke_subharmonic_crystallization.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2503",
+    "path": "computations/verification/verify_blaschke_subharmonic_crystallization.py",
+    "sha256": "ac305998605f46c525b717a4c3868f65d01d82310bffc48d1537e23113994dc4",
+    "mode": "optimizer-refusal-crystal-1-verify_blaschke_subharmonic_crystallization-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_blaschke_subharmonic_crystallization.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2503",
+    "path": "computations/verification/verify_blaschke_subharmonic_crystallization.py",
+    "sha256": "ac305998605f46c525b717a4c3868f65d01d82310bffc48d1537e23113994dc4",
+    "mode": "optimizer-refusal-crystal-1-verify_blaschke_subharmonic_crystallization-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_blaschke_subharmonic_crystallization.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2503",
+    "path": "computations/verification/verify_blaschke_subharmonic_crystallization.py",
+    "sha256": "ac305998605f46c525b717a4c3868f65d01d82310bffc48d1537e23113994dc4",
+    "mode": "optimizer-refusal-crystal-1-verify_blaschke_subharmonic_crystallization-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_blaschke_subharmonic_crystallization.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2503",
+    "path": "formalization/Bgs/BlaschkeCrystallizationFinite.lean",
+    "sha256": "707700c19ba9ca75bd5a89834ccb2aed7c16c308f26fc8d364e51f28137bfc10",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.BlaschkeCrystallization.posSum_nonneg' depends on axioms: [propext, Quot.sound]\n'Bgs.BlaschkeCrystallization.sum_le_posSum' depends on axioms: [propext, Quot.sound]\n'Bgs.BlaschkeCrystallization.sum_posPart_le_sumPos' depends on axioms: [propext, Quot.sound]\n'Bgs.BlaschkeCrystallization.pos_member_forces_pos' depends on axioms: [propext, Quot.sound]\n'Bgs.BlaschkeCrystallization.neg_member_forces_defect' depends on axioms: [propext, Quot.sound]\n'Bgs.BlaschkeCrystallization.mixed_fiber_strict' depends on axioms: [propext, Quot.sound]\n'Bgs.BlaschkeCrystallization.floor_affine_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.BlaschkeCrystallization.detector_complement_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.BlaschkeCrystallization.radial_factor_defect' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.BlaschkeCrystallization.tangent_centers_mean' depends on axioms: [propext]\n'Bgs.BlaschkeCrystallization.couple_parseval_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  }
+]

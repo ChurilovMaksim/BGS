@@ -1,0 +1,62 @@
+{
+  "scope": "Exact original evidence files retained; explicit AST-equivalent assert to RuntimeError guards and canonical same-directory verifier import; no mathematical predicate or numerical computation changed.",
+  "adaptations": [
+    {
+      "tag": "resonance-1-verify_native_planck_contact_resonance",
+      "original": "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/resonance-1-verify_native_planck_contact_resonance-original-verify_native_planck_contact_resonance.py.txt",
+      "original_sha256": "f6f475de06e74dfbd546a579533dfc8d00441e98b33bbc7abd9468d4279358cf",
+      "maintained": "computations/verification/verify_native_planck_contact_resonance.py",
+      "maintained_sha256": "f6f475de06e74dfbd546a579533dfc8d00441e98b33bbc7abd9468d4279358cf",
+      "kind": "guarded",
+      "changes": []
+    },
+    {
+      "tag": "finiteheat-1-verify_native_genuine_fixed_time",
+      "original": "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/finiteheat-1-verify_native_genuine_fixed_time-original-verify_native_genuine_fixed_time.py.txt",
+      "original_sha256": "ec78e393f0c214efc2db7dad28a67bd98cd25bac63c06a2b47b4d6b2d988e672",
+      "maintained": "computations/verification/verify_native_genuine_fixed_time.py",
+      "maintained_sha256": "906b5c6856caffdc26d9df805584722b0f2b5ec3a103d7786904d25807ab7913",
+      "kind": "guarded",
+      "changes": [
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "dynamics-1-verify_deletion_extended_sine",
+      "original": "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/dynamics-1-verify_deletion_extended_sine-original-verify_deletion_extended_sine.py.txt",
+      "original_sha256": "6db2a1fa995220eb7f92347678f721b7d7ff8499f5fb8a2cee20954d2dc65a77",
+      "maintained": "computations/verification/verify_deletion_extended_sine.py",
+      "maintained_sha256": "f8a9bbf4db288d4399a6a2351094feab07727e5f38cbe8d09bf8dd1a6b598599",
+      "kind": "guarded",
+      "changes": [
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "resolvent-1-verify_native_ungauged_physical_resolvents",
+      "original": "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/resolvent-1-verify_native_ungauged_physical_resolvents-original-verify_native_ungauged_physical_resolvents.py.txt",
+      "original_sha256": "fe163f183e60f9884bee0a5da79bb709459dc7ecef4e69460c8b13ded8350004",
+      "maintained": "computations/verification/verify_native_ungauged_physical_resolvents.py",
+      "maintained_sha256": "599afa03c961ca75b27cdd47aaf75aadc095084801c588dd1a63cd372cfc0356",
+      "kind": "guarded",
+      "changes": [
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "general-1-verify_general_weyl_resonance",
+      "original": "evidence/research/neumann_native_resonance_dyson_resolvent_2508_2512_20261230/packets/general-1-verify_general_weyl_resonance-original-verify_general_weyl_resonance.py.txt",
+      "original_sha256": "be17dab32c9759efc6ac45a4704998c1f79ec955ef18a316d0ee779217baa32f",
+      "maintained": "computations/verification/verify_general_weyl_resonance.py",
+      "maintained_sha256": "be17dab32c9759efc6ac45a4704998c1f79ec955ef18a316d0ee779217baa32f",
+      "kind": "guarded",
+      "changes": []
+    }
+  ]
+}

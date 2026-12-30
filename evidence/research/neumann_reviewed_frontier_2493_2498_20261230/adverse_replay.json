@@ -1,0 +1,68 @@
+{
+  "scope": "Fresh exact manifest-bound actual scientific predicate failure controls on all maintained finite verifiers; no analytic inference.",
+  "runs": [
+    {
+      "tag": "reciprocal-1-verify_reciprocal_clock_heat",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "eb421dd52ca8d341b1916d4b7bebed40dc3ff5c82c357d5601e617da1faa70ec",
+      "mutant_sha256": "a9a5842774a30c27fd0560b89ac9194bcfc3eeeb597bcdcfca0052f571078cf1",
+      "line": 104,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_reciprocal_clock_heat.py\", line 213, in <module>\n    main()\n  File \"<isolated-test>/verify_reciprocal_clock_heat.py\", line 140, in main\n    modes = calc(roots, P, scalar)\n            ^^^^^^^^^^^^^^^^^^^^^^\n  File \"<isolated-test>/verify_reciprocal_clock_heat.py\", line 131, in calc\n    demand('all_clock_unheated_alternant', False)\n  File \"<isolated-test>/verify_reciprocal_clock_heat.py\", line 11, in demand\n    raise ArithmeticError(cat)\nArithmeticError: all_clock_unheated_alternant\n"
+    },
+    {
+      "tag": "alllevel-1-verify_native_all_level_gaussian_echo",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "2ffaab95ed32d73c7d521fe1fe4f33796405ddf992e70c7bdaee9665a262e590",
+      "mutant_sha256": "d970c33153e56f4d3ce74f034477527d7646701f94735e08e4f2d768ff20cbc2",
+      "line": 73,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_all_level_gaussian_echo.py\", line 199, in <module>\n    out = {'phase': orbit_exact(), 'thermal': [thermal(N, M, t) for N, M in pairs for t in (0.5, 1.0, 2.0)], 'equal': [equal_case(n, g / n ** 2) for n in (3, 7, 13) for g in (0.15, 2.0, 18.0, 73.0)], 'shifted_fejer': fejer_checks()}\n                                               ^^^^^^^^^^^^^^^^\n  File \"<isolated-test>/verify_native_all_level_gaussian_echo.py\", line 111, in thermal\n    need(False, 'Hermite reconstruction theta=' + str(theta))\n  File \"<isolated-test>/verify_native_all_level_gaussian_echo.py\", line 12, in need\n    raise RuntimeError(tag)\nRuntimeError: Hermite reconstruction theta=0.5\n"
+    },
+    {
+      "tag": "palm-1-verify_sharp_backward_heat",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "50bdae123fa87be5feb937bc26df5bff9a179edc2b908753c80340ad6d1ef2a9",
+      "mutant_sha256": "9ad44b6c7168ec53814a58d5781504907187b0540b715cd5b8b3c1ed4d8425b7",
+      "line": 90,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_sharp_backward_heat.py\", line 207, in <module>\n    main()\n  File \"<isolated-test>/verify_sharp_backward_heat.py\", line 99, in main\n    need(False, 'negative control: trace at T need not have zero mean')\n  File \"<isolated-test>/verify_sharp_backward_heat.py\", line 11, in need\n    raise RuntimeError(msg)\nRuntimeError: negative control: trace at T need not have zero mean\n"
+    },
+    {
+      "tag": "filter-1-verify_signed_compact_heat_filter",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "844cf8ca0ce95a623f9d34c3afee1336a2d5e0b0bd833e1e10e58125f514ef80",
+      "mutant_sha256": "a2589f0b1ca5b0716b67f78779369fe3f0ba48f453259daffae23a59be75d3f3",
+      "line": 28,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_signed_compact_heat_filter.py\", line 32, in <module>\n    need(False, 'lower block support')\n  File \"<isolated-test>/verify_signed_compact_heat_filter.py\", line 10, in need\n    raise RuntimeError(tag)\nRuntimeError: lower block support\n"
+    },
+    {
+      "tag": "erasure-1-replay_short_return",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "2c4e1000a2ee537965999f5bfa5429a4d49445801debabec76c794abcaaaa7ac",
+      "mutant_sha256": "d4db7cb137c5f64579e232f47447ca098b8a3e89694ee154a33ed4fc29b8f989",
+      "line": 10,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_replay_short_return.py\", line 11, in <module>\n    raise RuntimeError('original finite predicate failed at line 4')\nRuntimeError: original finite predicate failed at line 4\n"
+    },
+    {
+      "tag": "erasure-2-verify_async_gabor_contacts",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "1b7cb3bf90a22de9ec7781affe2d3ec50e3d0449018d27a8bdb22c3dd7e3091c",
+      "mutant_sha256": "99c256724005a6c90f722a8173a7541c15fbe82dd3d20ccfb0e9c750299a6575",
+      "line": 50,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_async_gabor_contacts.py\", line 176, in <module>\n    one(n, m, kind)\n  File \"<isolated-test>/verify_async_gabor_contacts.py\", line 67, in one\n    ck(False, 'tight')\n  File \"<isolated-test>/verify_async_gabor_contacts.py\", line 14, in ck\n    raise AssertionError(label)\nAssertionError: tight\n"
+    },
+    {
+      "tag": "return-1-verify_native_full_relative_aperture_return",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "4e9197c4337a00d329c4b79dcfdad765dedfc0df24be05ffa8aaa7d2bb4a80c5",
+      "mutant_sha256": "2a615e5019401ae67b0bd9bedf5b6db71992ab6a6b581b3690aef764f871b28a",
+      "line": 30,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_full_relative_aperture_return.py\", line 175, in <module>\n    print(json.dumps({'weyl': trace_case(), 'pairs': [pair_case(N, M, r) for N, M, r in [(5, 3, 1.1), (9, 3, 1.6), (9, 9, 1.1), (7, 7, 5.3), (15, 9, 2.1), (11, 5, 2.5)]], 'bare': bare_linear(), 'nonlinear_shear': nonlinear(), 'adverse': adverse(), 'scope': 'Finite algebra, four-Weyl DFT, true bare permutation and independent nonlinear/adjoint controls; not the native limiting theorem.'}, indent=2))\n                              ^^^^^^^^^^^^\n  File \"<isolated-test>/verify_native_full_relative_aperture_return.py\", line 51, in trace_case\n    Ws, a, P, H, phase = data(n, r, U)\n                         ^^^^^^^^^^^^^\n  File \"<isolated-test>/verify_native_full_relative_aperture_return.py\", line 41, in data\n    req(False, 'Gaussian DFT normalization')\n  File \"<isolated-test>/verify_native_full_relative_aperture_return.py\", line 10, in req\n    raise RuntimeError(tag)\nRuntimeError: Gaussian DFT normalization\n"
+    }
+  ]
+}

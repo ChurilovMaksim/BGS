@@ -1,0 +1,40 @@
+{
+  "scope": "Fresh exact independent finite constituents, not an analytic proof.",
+  "runs": [
+    {
+      "script_name": "audit_operator_thermal.py",
+      "exact_frozen_sha256": "2e28ae8a74c866bb1549dc52da9283f649efe98d22293bdd001ea27c5eee57e3",
+      "stdout": "{\n  \"checks\": {\n    \"correct_sandwich_q_to_q4\": 36,\n    \"full_heat_HS_two_positive_weights\": 36,\n    \"literal_99_shell_corridor\": 1,\n    \"literal_entire_hot_mark\": 1,\n    \"negative_missing_sandwich_weights\": 40,\n    \"physical_line_ground_quadrature\": 6,\n    \"rectangular_polar_full_singular_values\": 40,\n    \"shell_squeezing_op_vs_HS\": 30\n  },\n  \"status\": \"PASS\",\n  \"total\": 190\n}\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "script_name": "audit_uniform_native_heat_path.py",
+      "exact_frozen_sha256": "2a4b3b04dc1c987201d77bcec2a012db38fd5b039a30c6ab17251e3fa8286174",
+      "stdout": "{\n  \"means2\": 4.038562710671466,\n  \"path_n_2_to_32\": 3.1678702707490087,\n  \"path_n1\": 4.487279476502082,\n  \"independent_generator_brackets\": 39,\n  \"scope\": \"finite native transfer arithmetic and complex Brownian generator guards\"\n}\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "script_name": "audit_colored_regularizer.py",
+      "exact_frozen_sha256": "21fb7e1a1cb47a65aa28f34f2c9244a81f04c963a0658e6c8a9242a52e0d82b9",
+      "stdout": "{\n  \"counts\": {\n    \"symplectic_F_involution\": 4,\n    \"actual_seed_selfdual\": 4,\n    \"real_covariance\": 8,\n    \"traceless_label_covariance\": 8,\n    \"thermal_Poisson\": 8,\n    \"thermal_inequality\": 8,\n    \"projector_Weyl_duality\": 84,\n    \"traceless_Pythagoras\": 84,\n    \"complete_sum\": 84,\n    \"physical_trace_covariance_vs_fourier\": 84,\n    \"rank_uniform_trace_floor\": 84,\n    \"real_Hermitian_largest_direction\": 84,\n    \"must_subtract_scalar_direction\": 60,\n    \"real_field\": 24,\n    \"physical_H_traceless\": 24,\n    \"centered_Welch_near_square\": 24,\n    \"same_diagonal_all_T\": 72,\n    \"exact_marked_relative_derivative\": 216,\n    \"every_unitary_old_peak_upper\": 216,\n    \"true_pinched_scalar_nonlinear\": 216\n  },\n  \"max_error\": {\n    \"symplectic_F_involution\": 2.3314683517128287e-15,\n    \"actual_seed_selfdual\": 2.013104551986367e-15,\n    \"real_covariance\": 5.329070518200751e-15,\n    \"traceless_label_covariance\": 5.595524044110789e-14,\n    \"thermal_Poisson\": 9.959564011531223e-16,\n    \"projector_Weyl_duality\": 1.399657070747531e-13,\n    \"complete_sum\": 4.547473508864641e-13,\n    \"physical_trace_covariance_vs_fourier\": 4.440892098500626e-15,\n    \"real_field\": 9.284240043427872e-15,\n    \"physical_H_traceless\": 4.565792188770956e-15,\n    \"same_diagonal_all_T\": 2.22502624690455e-16,\n    \"exact_marked_relative_derivative\": 3.4638958368304884e-14,\n    \"true_pinched_scalar_nonlinear\": 3.9968028886505635e-15\n  },\n  \"scope\": \"independent exact finite physical frame, projected Weyl duality and resolved true unitary controls; not nonlinear gap repulsion\"\n}\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "script_name": "audit_resonance_rate.py",
+      "exact_frozen_sha256": "6883a42c66260c268a8d11308689cca0cabbf00329b6d80ae89ef6a299101f3f",
+      "stdout": "{\n  \"counts\": {\n    \"positive_Duhamel_half_commutator\": 40,\n    \"noncommutation_not_dropped\": 40,\n    \"actual_product_order\": 160,\n    \"reverse_order_fails\": 160,\n    \"multiword_positive_semigroup\": 160,\n    \"integral_log_HS\": 160,\n    \"actual_nonnormal_exterior_maj\": 160,\n    \"torus_near_return_disk_exact\": 35,\n    \"true_nonlinear_Taylor_frozen_kernel\": 4,\n    \"nonlinear_need_freeze_error\": 4\n  },\n  \"sample_errors\": {\n    \"kernel_errors_R8_16_32_64\": [\n      0.059714358385440536,\n      0.02883685596939911,\n      0.014065919158682882,\n      0.006933379302692333\n    ]\n  },\n  \"scope\": \"finite nonlinear Taylor, bare return and nonnormal matrix algebra; not a native asymptotic estimate\"\n}\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "script_name": "independent_centered_late_law.py",
+      "exact_frozen_sha256": "04c38dde6e66535354459b2c45569b1cf78a2ae23c05e515b5772fba6d4e0a08",
+      "stdout": "{\"checks\": {\"Bessel_positive_quadratic_majorant\": 20, \"balanced_phase_mean_and_joint_variance\": 20, \"correlated_projection_union_envelope\": 253, \"nonorthogonal_projectors_not_independent\": 10, \"vanishing_dust_variance_exact\": 22}, \"scope\": \"finite exact algebra only\", \"total\": 325}\n",
+      "stderr": "",
+      "exit": 0
+    }
+  ]
+}

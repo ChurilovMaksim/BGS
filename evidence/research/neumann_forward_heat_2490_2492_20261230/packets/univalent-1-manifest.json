@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "scope": "Independent exact source-bound fresh twice finite replay byte-identical; exact optimizer failure in four modes; six standard-axiom bounded Lean kernels only; root analytic audit separate. No native fixed-s sine or J2 evaluation.",
+  "files_sha256": {
+    "NativeUnivalentSubordinationFinite.lean": "ad5fb063b8f0ab4886bc0cbfcffd349a491c25b22becc7cbf684107f11cb31b1",
+    "native_univalent_subordination_uniform_pointwise_microscopic_heat_band.md": "356d69d0f5ee5f9757d1d67de032f715a71d6df7ad022a09edb2270aec02b7b8",
+    "root-O.log": "c7d52697d88d0e01f5273cc710bfa9d8bbab3a6efcd9f15b699c4871a2eefd60",
+    "root-OO.log": "c7d52697d88d0e01f5273cc710bfa9d8bbab3a6efcd9f15b699c4871a2eefd60",
+    "root-env1.log": "c7d52697d88d0e01f5273cc710bfa9d8bbab3a6efcd9f15b699c4871a2eefd60",
+    "root-env2.log": "c7d52697d88d0e01f5273cc710bfa9d8bbab3a6efcd9f15b699c4871a2eefd60",
+    "root-fresh-replay-1.json": "b6d105258ea90f8fdda9a039b7807ccd5caedaedaa2b828ee96646b465a3292c",
+    "root-fresh-replay-2.json": "b6d105258ea90f8fdda9a039b7807ccd5caedaedaa2b828ee96646b465a3292c",
+    "root-lean-replay.log": "cfce5ac570dad829b95d14c3aad09391d650230efd1f37389e483c1847126d2a",
+    "verify_native_univalent_subordination_band.py": "9a0b77abf06c7d65c813a61c75c7bb440fc14880d79b3ec29ce574952da2cad0"
+  },
+  "analytic_audit": {
+    "path": "groth-next/subordination-band-audit/root_exact_univalent_band_audit.md",
+    "sha256": "719135fdd35a9a5222dd442659377a22410beace61ecb18853e73ca282a428c8"
+  },
+  "finite": {
+    "area": 270,
+    "complex_a": 135,
+    "fold": 3,
+    "identity": 720,
+    "lagrange": 8640,
+    "max_area_ratio": 0.39003422375129654,
+    "max_dirichlet_ratio": 0.2799417180591308,
+    "max_fixed_residual": 4.494775313252277e-15,
+    "max_identity_error": 1.186138396201383e-15,
+    "max_lagrange_error": 1.0321604682062002e-16,
+    "max_moving_ratio": 0.004549071915951118,
+    "min_phi_ratio": 1.0,
+    "moving": 45,
+    "positive": 810,
+    "repeated_area": 90,
+    "root": 810,
+    "wrong_factor_rejections": 4154,
+    "wrong_sign_rejections": 495
+  },
+  "lean_version": "4.33.1 + Mathlib v4.33.1",
+  "lean_exit": 0,
+  "lean_kernel_count": 6,
+  "optimization_modes": [
+    "-O",
+    "-OO",
+    "PYTHONOPTIMIZE=1",
+    "PYTHONOPTIMIZE=2"
+  ]
+}

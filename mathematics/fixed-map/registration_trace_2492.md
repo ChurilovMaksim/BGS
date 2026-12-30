@@ -1,0 +1,31 @@
+# BGS-TRACE-2492: Actual W6 Schur-projected matched evaluation for the heated finite multi-ratio frame
+
+On the admitted odd native dimensions and bounded fixed microscopic heat times, for every fixed generic finite positive-ratio probe frame the complete Schur-projected matched contribution, including reciprocal exterior numerator candidates, equals the finite CUE reference up to o(1). No independence of physical phases or evaluation of unmatched configurations, weak Sine₂, or native J₂ follows.
+
+## Exact proof sources
+
+Exact frozen proof and prior dependency closure; original manifested evidence retained, maintained finite verifiers adapt only assertion/guard/import structure; bounded Lean kernels only; no asymptotic inference from tests.
+
+- [full_ratio_one_shore_cauchy_frame_and_gauged_heat_control.md](full_ratio_one_shore_cauchy_frame_and_gauged_heat_control.md): SHA256 `4b2cf36f6c233cb090eec4a790e1b160f4d4c9ca077a4b1a0aca0c8f8e8ef3f4`.
+- [native_heated_projected_primitive_matching_full_p_frame.md](native_heated_projected_primitive_matching_full_p_frame.md): SHA256 `0b2786cf5ca9679c7945afd498e2673182c2391f1bbf846d95ae528d600eb080`.
+- [odd_trace_and_algebraic_rigidity.md](../spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md): SHA256 `ec642c6527ba0de1a6cc916172962f7a16345872b36a7f7188cab0d61949d73f`.
+- [exact_amplitude.md](../spectral_research/proofs/research_continuation_2026_10_20/exact_amplitude.md): SHA256 `491b18729aca4a2d36fd26463fe8c573d67883abcc515e70a3ddb057f7cd6db8`.
+- [gaussian_cocycle_and_modulus.md](../spectral_research/proofs/research_continuation_2026_10_20/gaussian_cocycle_and_modulus.md): SHA256 `96822adf0d1511b736a6a758395a647e3da5e7610e63850d32f63dd5834548bb`.
+- [exact_multi_probe_finite_schur_projection_and_sine_positive_ratio_reference.md](exact_multi_probe_finite_schur_projection_and_sine_positive_ratio_reference.md): SHA256 `4a9125775f80733587d512cd62fcae175b0b067570ddb6f3ae9b342200fb18b8`.
+- [native_full_finite_schur_projected_w6_matched_gaussian_transfer.md](native_full_finite_schur_projected_w6_matched_gaussian_transfer.md): SHA256 `ea5ecc6f57ae833cf0da1bd36e9f27f2b93a76b1a6f55a978001489275b81bc2`.
+- [native_complete_projected_unmatched_bounded_degree_reduction.md](native_complete_projected_unmatched_bounded_degree_reduction.md): SHA256 `22d9d6e121aa89e08826aee3ca7b14c412edb3cfe5e317be55fc4c011ca744af`.
+- [all_odd_full_schur_scope_working_20261230.md](all_odd_full_schur_scope_working_20261230.md): SHA256 `fdade70f9dfe7cd8631c78d6984d17a34a729a61793fd44319fc7fa0712b58a4`.
+- [physical_micro_logdet_covariance_signed_protected_20261204.md](physical_micro_logdet_covariance_signed_protected_20261204.md): SHA256 `3aca1547830dd89514d7f27e456e2ed75cc03931af3446ff2314f18f9281eeac`.
+- [native_exact_w6_primitive_matched_determinant_ratio.md](native_exact_w6_primitive_matched_determinant_ratio.md): SHA256 `f57b814dfb504ca62f68ec5881837c707a10b7ba8d05ffc86d372012a47ea51b`.
+- [heat_transfer_global_microscopic_positive_ratio_dual.md](heat_transfer_global_microscopic_positive_ratio_dual.md): SHA256 `df0ce1ee76d66ce226aa3b909ed5b3874cdab5ad692d6534001c568f572081a4`.
+- [native_full_positive_ratio_finite_hole_character_cancellation.md](native_full_positive_ratio_finite_hole_character_cancellation.md): SHA256 `54de9f0994e6e7cb80a235a29b986c2ddea34d6004a14ae94cef341955c8a293`.
+- [native_high_clock_exact_two_particle_hole_heat_and_cross_covariance.md](native_high_clock_exact_two_particle_hole_heat_and_cross_covariance.md): SHA256 `eb166df9a855452df96880c9f0d6f44cf7034d42c5ea93a978f9162ab616e812`.
+- [native_rational_character_casimir_shell_microscopic_heat_scale.md](native_rational_character_casimir_shell_microscopic_heat_scale.md): SHA256 `d926c2f4b86d1d09b7e792e25b7d7d0bff3724a6c6bfa0677530dd71dbc31a58`.
+- [circular_dyson_actual_start.md](circular_dyson_actual_start.md): SHA256 `148d2daf09c8d77f4580a0f6d17b304ed76dcdcb3f7475c7cf81442568d959f3`.
+- [poisson_pair_heat_global_complement.md](poisson_pair_heat_global_complement.md): SHA256 `553c285cb257a74d854ddde364c761433267fb7548b070cabffa5c811be1292b`.
+- [one_ratio_heat_mean_trace_and_time_average_endpoints.md](one_ratio_heat_mean_trace_and_time_average_endpoints.md): SHA256 `9494d686de84c8bfe37a6e95b9b68f64430a09c1f1d4e28a67dc38788d36266b`.
+- [native_postheisenberg_pair_fermionic_reflection_relaxation.md](native_postheisenberg_pair_fermionic_reflection_relaxation.md): SHA256 `1343287ef37b0b58bf62c640f8575bdf8329eba12ea4c6a7131fade1ea2d21f5`.
+- [all_odd_triangular_matched_scope_working_20261230.md](all_odd_triangular_matched_scope_working_20261230.md): SHA256 `29764f14d2c2560b44c8ba03c210dcbf8d98524bf706e74aee800a56e5b78ba2`.
+- [native_wide_ratio_heat_and_ergodic_intensity_invariance.md](native_wide_ratio_heat_and_ergodic_intensity_invariance.md): SHA256 `60ca64a24a1dedbc86c8f69d15786d31a92ca2220ade351e7d1a50c8134f1efb`.
+
+See the [independently reviewed packet](../../evidence/research/neumann_forward_heat_2490_2492_20261230/README.md).

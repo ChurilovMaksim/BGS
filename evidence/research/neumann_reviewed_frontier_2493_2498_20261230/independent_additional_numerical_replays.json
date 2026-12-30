@@ -1,0 +1,40 @@
+{
+  "scope": "Fresh exact independent finite constituents, not an analytic proof.",
+  "runs": [
+    {
+      "script_name": "clock_heat_edge_check.py",
+      "exact_frozen_sha256": "f9acdd0e48fd817ebabada3fd7034a62eb1fcb17e6af9a88bc48b432ccb7eb87",
+      "stdout": "independent exact alternant coefficient, Casimir, on-shell and edge support checks: 279681\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "script_name": "audit_reciprocal.py",
+      "exact_frozen_sha256": "cf8e49c8f5ba2bda6476772ed9cc369f63dcf00ce444546fd7b24737e4ff1e2b",
+      "stdout": "PASS 9665 character moves 96 rigidity triangles 10160 rational exponent controls\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "script_name": "audit_operator_independent.py",
+      "exact_frozen_sha256": "0981c7fec34d08907233e2b61fcaa22197853f356654c277d7461105f0dc9897",
+      "stdout": "{\"critical_ranks\": 36, \"exact_matrices\": 108, \"max_lifts_and_tensor_error\": 1.1934899333895342e-15, \"nontrivial_gcd_h_kappa_matrix_cases\": 54, \"source\": \"51685946213bd244b3b3f17c5fce53fcb67cf81f191d6e8410fec720d3fa67c0\", \"subcritical_negative_checks\": 36, \"twirl_partial_trace_tests\": 358, \"wrong_zeroth_only_trace_models_excluded\": 72}\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "script_name": "audit_gabor_independent.py",
+      "exact_frozen_sha256": "18095eaaccdb4a7beb555fc0ce125f6e71cb5acc867d1b0ab1b84fa0be71f949",
+      "stdout": "{\n  \"counts\": {\n    \"actual_periodic_spectral_nonnegative_DFT\": 6,\n    \"all_K33_dfs_connected_bound\": 1928,\n    \"all_K33_single_components\": 512,\n    \"all_K33_unordered_disjoint_vs_exponential\": 3481,\n    \"arbitrary_start_fejer_integral_true_revivals\": 5512,\n    \"exact_boolean_recovery\": 4,\n    \"exact_collapsed_two_side_schur\": 124,\n    \"exact_squared_vertex_bound\": 124,\n    \"exact_superset_zeta_vs_collapsed_asynchronous_gram\": 124,\n    \"exact_tight_frame_entries\": 17,\n    \"exact_unmarked_trace_from_dense_words\": 3,\n    \"exact_vertex_schur_rows\": 124,\n    \"genuinely_signed_values_exercised\": 1,\n    \"graphs_with_nontrivial_disjointness\": 478,\n    \"identity_singleton_obstruction\": 4,\n    \"strictly_complex_signed_intersections\": 62,\n    \"zeta_partition_full_energy\": 4\n  },\n  \"scope\": \"exact dense-matrix words, Boolean zeta, all 512 temporal K3,3 graphs, periodic spectra; not BGS asymptotics\",\n  \"total\": 12508\n}\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "script_name": "audit_operator_return.py",
+      "exact_frozen_sha256": "d5ff85b9edd979c09c545ac7fbdfa822cfffb8d3dcccf05a8e577a537dc79824",
+      "stdout": "PASS 14406 exact signed tangent tests 27 two-ended bare/DFT controls 120 complex-word conjugations 110 wrong-sign witnesses 10800 alias parity checks\n",
+      "stderr": "",
+      "exit": 0
+    }
+  ]
+}

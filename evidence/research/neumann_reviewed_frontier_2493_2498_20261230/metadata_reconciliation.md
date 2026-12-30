@@ -1,0 +1,2 @@
+# Finite Gaussian conventions for TRACE2495
+All 190 prior contracts remain intact. Lévy and Maïda v2 §2.1, pp.4–5, Eq.(1) supplies the group heat normalization only; Tracy and Widom v3 §I.B Eq.(1.15) and §V.A.1 supply finite GUE/Hermite conventions only. The direct original PDFs (44 and 34 pages respectively) are hash-pinned in the active metadata records. The existing Cépa–Lépingle source provides the circular radial process at the scoped locus. No continuum universality, bulk limit or native identification is imported.

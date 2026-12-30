@@ -1,0 +1,233 @@
+{
+  "scope": "Exact original evidence files retained; explicit AST-equivalent assert to RuntimeError guards and canonical same-directory verifier import; no mathematical predicate or numerical computation changed.",
+  "adaptations": [
+    {
+      "tag": "forward-1-replay_static_pencil",
+      "original": "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-1-replay_static_pencil-original-replay_static_pencil.py.txt",
+      "original_sha256": "f3b06920e5034a899df130481cecf0c42277b6f7bc057975c6b81d7f1a543034",
+      "maintained": "computations/verification/verify_replay_static_pencil.py",
+      "maintained_sha256": "1ec5a05ded952e04b7980d4bdb97c88c4d249bc0fdb29d15f99ab573c9e7868b",
+      "kind": "guarded",
+      "changes": [
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "forward-1-replay_curvature_algebra",
+      "original": "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-1-replay_curvature_algebra-original-replay_curvature_algebra.py.txt",
+      "original_sha256": "b20a2aa8e7ba18f20452d201ff28d4615dd72bf7541d2648095f1d510ab39b1e",
+      "maintained": "computations/verification/verify_replay_curvature_algebra.py",
+      "maintained_sha256": "d9cb03e5e1c794825b8eb95d1108574ab1f177386bba317eb82dfcae5b2805fc",
+      "kind": "explicit",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 3,
+          "original_bytes_retained": true
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "forward-1-replay_mixture_fejer",
+      "original": "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-1-replay_mixture_fejer-original-replay_mixture_fejer.py.txt",
+      "original_sha256": "4f07d0e67ae64f261545d309725ee3270769508e9c1ffcbc7a2551de6b334218",
+      "maintained": "computations/verification/verify_replay_mixture_fejer.py",
+      "maintained_sha256": "5a863250c0c740dd1fe4117bde15192ebfe139b4a748e3693fdfe51b7c249d6d",
+      "kind": "explicit",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 1,
+          "original_bytes_retained": true
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "forward-2-replay_primitive_source",
+      "original": "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-2-replay_primitive_source-original-replay_primitive_source.py.txt",
+      "original_sha256": "f4c1236fd296de3a806e92616db3ad09d0cff3e31645294e3682cdc7214963d2",
+      "maintained": "computations/verification/verify_replay_primitive_source.py",
+      "maintained_sha256": "d1e2ede30f77af57d3b8b70092b53eeb0d6760aee8154367db42d8df1a3a5c7c",
+      "kind": "explicit",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 3,
+          "original_bytes_retained": true
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "forward-3-replay_signed_contours",
+      "original": "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-3-replay_signed_contours-original-replay_signed_contours.py.txt",
+      "original_sha256": "5eeec884eca9328671782f77f26abb10a0bb81df2df54b230b4302b81d9f72e0",
+      "maintained": "computations/verification/verify_replay_signed_contours.py",
+      "maintained_sha256": "e992eb671b82230cf0032d0ae9fe62bf0f3e9b4bbf0cb14a990f677013261bde",
+      "kind": "explicit",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 7,
+          "original_bytes_retained": true
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "forward-3-replay_contour_obstruction",
+      "original": "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-3-replay_contour_obstruction-original-replay_contour_obstruction.py.txt",
+      "original_sha256": "5868a034381fcf32d3b0f175864678168910951683d1e630827df331e765ccf7",
+      "maintained": "computations/verification/verify_replay_contour_obstruction.py",
+      "maintained_sha256": "9f89e36767bbf9fdaa95fefc2cb8cf4d402eb30287f3eb0a179ac1fdc5fb0635",
+      "kind": "explicit",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 1,
+          "original_bytes_retained": true
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "forward-3-replay_safe_aligned_ratios",
+      "original": "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-3-replay_safe_aligned_ratios-original-replay_safe_aligned_ratios.py.txt",
+      "original_sha256": "e8cdb484c58441c1b785a1270f60aa1dd18a881f3a346093d4aaa625d3a5475a",
+      "maintained": "computations/verification/verify_replay_safe_aligned_ratios.py",
+      "maintained_sha256": "a1365f41adf4af0507779a7b14d9646bf6884c34e59992fade3efa0cb7c0443d",
+      "kind": "explicit",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 3,
+          "original_bytes_retained": true
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "forward-4-replay_root_gauge_forward",
+      "original": "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-4-replay_root_gauge_forward-original-replay_root_gauge_forward.py.txt",
+      "original_sha256": "23a0c799e3026507b0d2ae29305a6d71c102ef6debf9f01dd8fde256de9de0cf",
+      "maintained": "computations/verification/verify_replay_root_gauge_forward.py",
+      "maintained_sha256": "f1d6bdaf272634d84e67fb50cb14b790e2f85748de12a3df7ebed59add18395c",
+      "kind": "explicit",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 4,
+          "original_bytes_retained": true
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "forward-4-replay_root_gauge_kernel_shift",
+      "original": "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-4-replay_root_gauge_kernel_shift-original-replay_root_gauge_kernel_shift.py.txt",
+      "original_sha256": "6d9e964ffb0cf82951a526012149b5b8d49606084354c15c904ed7f423b1b9a6",
+      "maintained": "computations/verification/verify_replay_root_gauge_kernel_shift.py",
+      "maintained_sha256": "6e905c22d0d1d23fad302996b8adff7828271355095439f5665a0df41dbd1477",
+      "kind": "explicit",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 1,
+          "original_bytes_retained": true
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "univalent-1-verify_native_univalent_subordination_band",
+      "original": "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/univalent-1-verify_native_univalent_subordination_band-original-verify_native_univalent_subordination_band.py.txt",
+      "original_sha256": "9a0b77abf06c7d65c813a61c75c7bb440fc14880d79b3ec29ce574952da2cad0",
+      "maintained": "computations/verification/verify_native_univalent_subordination_band.py",
+      "maintained_sha256": "9a0b77abf06c7d65c813a61c75c7bb440fc14880d79b3ec29ce574952da2cad0",
+      "kind": "guarded",
+      "changes": []
+    },
+    {
+      "tag": "frame-1-replay_full_ratio_frame",
+      "original": "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/frame-1-replay_full_ratio_frame-original-replay_full_ratio_frame.py.txt",
+      "original_sha256": "fbd8e87279396cb2bd5ed7865cf40578c08c66bf2e6f0171a1bbb404a91e0c94",
+      "maintained": "computations/verification/verify_replay_full_ratio_frame.py",
+      "maintained_sha256": "1f58c7f2fa073a063d7d8deb0456ae56d531c253c4caaf5794075aa86431fb86",
+      "kind": "explicit",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 8,
+          "original_bytes_retained": true
+        },
+        {
+          "kind": "optimizer_refusal"
+        },
+        {
+          "kind": "remove_redundant_sibling_json_write",
+          "original_line": "Path(__file__).with_suffix('.json').write_text(json.dumps(res, indent=2) + '\\n')"
+        }
+      ]
+    },
+    {
+      "tag": "frame-1-replay_gauge_stress",
+      "original": "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/frame-1-replay_gauge_stress-original-replay_gauge_stress.py.txt",
+      "original_sha256": "f65f849d4a72aca80f94489afdf04be7bbe1be87ec1bdbef1bce67c259c83824",
+      "maintained": "computations/verification/verify_replay_gauge_stress.py",
+      "maintained_sha256": "d5c2c927159cae9579387b6a4e9c2511be0a3fa040933e2dbbb87e2ea2dbf070",
+      "kind": "explicit",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 5,
+          "original_bytes_retained": true
+        },
+        {
+          "kind": "optimizer_refusal"
+        },
+        {
+          "kind": "remove_redundant_sibling_json_write",
+          "original_line": "Path(__file__).with_suffix('.json').write_text(json.dumps(out, indent=2) + '\\n')"
+        }
+      ]
+    },
+    {
+      "tag": "frame-2-replay_heated_p_frame_match",
+      "original": "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/frame-2-replay_heated_p_frame_match-original-replay_heated_p_frame_match.py.txt",
+      "original_sha256": "2f24803e0572630c4d96476b068535f9ce3f3ec0129095f059858cea66a63bda",
+      "maintained": "computations/verification/verify_replay_heated_p_frame_match.py",
+      "maintained_sha256": "c466a585264b0393cde2f539c2ae0cccdf7729ca74a2a3faac09e67bac04e863",
+      "kind": "explicit",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 7,
+          "original_bytes_retained": true
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    }
+  ]
+}

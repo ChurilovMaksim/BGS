@@ -1,0 +1,58 @@
+{
+  "scope": "Exact original evidence files retained; explicit AST-equivalent assert to RuntimeError guards and canonical same-directory verifier import; no mathematical predicate or numerical computation changed.",
+  "adaptations": [
+    {
+      "tag": "thermal-1-verify_native_all_thermal_code_operator_spectrum",
+      "original": "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/thermal-1-verify_native_all_thermal_code_operator_spectrum-original-verify_native_all_thermal_code_operator_spectrum.py.txt",
+      "original_sha256": "91f624b69de7b6f5da082dca83630b07ad0ef67ef88494f994424adb454f1072",
+      "maintained": "computations/verification/verify_native_all_thermal_code_operator_spectrum.py",
+      "maintained_sha256": "91f624b69de7b6f5da082dca83630b07ad0ef67ef88494f994424adb454f1072",
+      "kind": "guarded",
+      "changes": []
+    },
+    {
+      "tag": "paths-1-verify_native_uniform_heat_paths",
+      "original": "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/paths-1-verify_native_uniform_heat_paths-original-verify_native_uniform_heat_paths.py.txt",
+      "original_sha256": "44b305774491cfb464dac84db7aafdba22ade37c35cee8b145cd776e83faa3a0",
+      "maintained": "computations/verification/verify_native_uniform_heat_paths.py",
+      "maintained_sha256": "3fd874da2d525b9c5143a5c338fad1d940ae7c34d7d0cfb65de149bd60e083e8",
+      "kind": "guarded",
+      "changes": [
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "color-1-verify_colored_planck_clusters",
+      "original": "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/color-1-verify_colored_planck_clusters-original-verify_colored_planck_clusters.py.txt",
+      "original_sha256": "e1d921928361acca9b8d31383a384144b81213c5f40086dc862038692bbe47ae",
+      "maintained": "computations/verification/verify_colored_planck_clusters.py",
+      "maintained_sha256": "50d11bd5a229332123544873276f9b3429146ba5b8d6b718736b84887fb17211",
+      "kind": "guarded",
+      "changes": [
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "rate-1-verify_native_quantitative_resonance_depth",
+      "original": "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/rate-1-verify_native_quantitative_resonance_depth-original-verify_native_quantitative_resonance_depth.py.txt",
+      "original_sha256": "7cc5d95ba4daf9546fac420b8c09ddb5b91d7383a4a24f8fa410de1f1722437e",
+      "maintained": "computations/verification/verify_native_quantitative_resonance_depth.py",
+      "maintained_sha256": "7cc5d95ba4daf9546fac420b8c09ddb5b91d7383a4a24f8fa410de1f1722437e",
+      "kind": "guarded",
+      "changes": []
+    },
+    {
+      "tag": "late-1-verify_planck_late_law",
+      "original": "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/late-1-verify_planck_late_law-original-verify_planck_late_law.py.txt",
+      "original_sha256": "ab095772e108bae0c821a2926674591c38ee7793ccf4a18579ecd243d3fed3d1",
+      "maintained": "computations/verification/verify_planck_late_law.py",
+      "maintained_sha256": "ab095772e108bae0c821a2926674591c38ee7793ccf4a18579ecd243d3fed3d1",
+      "kind": "guarded",
+      "changes": []
+    }
+  ]
+}
