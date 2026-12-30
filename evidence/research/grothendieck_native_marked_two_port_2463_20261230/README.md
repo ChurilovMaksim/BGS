@@ -1,0 +1,11 @@
+# Independently verified marked native two-port ANOVA and ratio-damped companion
+
+The literal actual all-odd marked first ANOVA influence and signed second transmission are evaluated for arbitrary bounded physical-origin marks independent of auxiliary phases. A pointwise positive martingale fourth-moment bound on bounded physical Poisson-density cutoffs removes the remaining bad-pair diagonal-product loss and gives the complete marked second-support equality including the genuine radial derivative. This extends to positive-ratio-damped polynomial marks by deterministic tail suppression. The actual conditional noisy density square, full unweighted Ward, same-generator-label Gram products, physical positive-ratio pin, weak Sine2 and J2 remain open.
+
+Both original mathematical notes are rendered in full as one scoped substantive result. One shared finite Lean module and one Python verifier certify bounded constituents only; the independent analytic proof reviews are separate. No reference model is substituted for the actual spectrum.
+
+### BGS-TRACE-2463
+
+For the literal original physical unitary in every odd dimension and any fixed interior radii 0<a<b, genuine marked first ANOVA influence and marked signed two-port transmission are evaluated for arbitrary bounded marks depending only on the physical origin and physical spectrum. A pointwise fourth-moment estimate for the actual auxiliary Poisson-phase martingale on bounded physical Poisson-density cutoffs removes the remaining bad-label diagonal-product error and gives the complete leading marked second factorial support equality, including the actual signed radial derivative. The companion extends it to fixed positive-ratio-damped polynomial marks by deterministic tail suppression, including fixed decaying single spectral-label probe products, but not N-scaled generator-diagonal same-label Gram products or unscreened conjugates. The actual conditional noisy positive density square remains unevaluated; unmarked M=1, undamped polynomial marks, a native physical positive-ratio upper, full unweighted screened Ward, weak Sine2 and J2 are not proved.
+
+The stored original source manifests and review digests authenticate each packet. Source trailing display/prose whitespace is normalized only where recorded; original byte suffixes and hashes are preserved in MANIFEST.json.

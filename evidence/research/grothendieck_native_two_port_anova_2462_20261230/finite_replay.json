@@ -1,0 +1,86 @@
+{
+  "scope": "Fresh invocations of each exact source in separate empty directories. One exact finite verifier and one exact Lean module, original bytes retained, with five optimized mode refusals and a synthetic false-predicate guard. All five optimized entry modes refuse and one synthetic false-predicate replay fails closed. No convergence theorem inferred from a run.",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "runs": [
+    {
+      "claim": "BGS-TRACE-2462",
+      "path": "computations/verification/verify_native_two_port_anova.py",
+      "sha256": "ac739c0f2a5bf52d972242e2ae66f06f92f9f1737f4b47eb85b80a505d252e17",
+      "mode": "positive",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "PASS: 441 exact rational two-port expansions; 30 inner/ANOVA Parseval; 30 matrix gap and diagonal identities; 180 polarized one-port covariances; 180 effective scalar gaps; 30 full two-port covariance decompositions; signs real covariance positive=13, negative=17 (no sign used); 180 integrated unitary row/column controls; 18 weighted bad label controls.\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2462",
+      "path": "computations/verification/verify_native_two_port_anova.py",
+      "sha256": "ac739c0f2a5bf52d972242e2ae66f06f92f9f1737f4b47eb85b80a505d252e17",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_two_port_anova.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2462",
+      "path": "computations/verification/verify_native_two_port_anova.py",
+      "sha256": "ac739c0f2a5bf52d972242e2ae66f06f92f9f1737f4b47eb85b80a505d252e17",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_two_port_anova.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2462",
+      "path": "computations/verification/verify_native_two_port_anova.py",
+      "sha256": "ac739c0f2a5bf52d972242e2ae66f06f92f9f1737f4b47eb85b80a505d252e17",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_two_port_anova.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2462",
+      "path": "computations/verification/verify_native_two_port_anova.py",
+      "sha256": "ac739c0f2a5bf52d972242e2ae66f06f92f9f1737f4b47eb85b80a505d252e17",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_two_port_anova.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2462",
+      "path": "computations/verification/verify_native_two_port_anova.py",
+      "sha256": "ac739c0f2a5bf52d972242e2ae66f06f92f9f1737f4b47eb85b80a505d252e17",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_native_two_port_anova.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2462",
+      "path": "computations/verification/verify_native_two_port_anova.py",
+      "sha256": "ac739c0f2a5bf52d972242e2ae66f06f92f9f1737f4b47eb85b80a505d252e17",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_two_port_anova.py\", line 7, in <module>\n    assert False, \"injected false predicate\"\n           ^^^^^\nAssertionError: injected false predicate\n"
+    },
+    {
+      "claim": "BGS-TRACE-2462",
+      "path": "formalization/Bgs/NativeTwoPortANOVAFinite.lean",
+      "sha256": "8a922496f1225d7b48bd98ae880b1b4310dad99f47ff894a11c71431522badb5",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativeTwoPortANOVAFinite.pairExpand' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeTwoPortANOVAFinite.diagonalDeficit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeTwoPortANOVAFinite.resetNorm' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeTwoPortANOVAFinite.productBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeTwoPortANOVAFinite.weightedRow' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeTwoPortANOVAFinite.quarticBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeTwoPortANOVAFinite.diagonalUpper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeTwoPortANOVAFinite.covarianceExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    }
+  ]
+}

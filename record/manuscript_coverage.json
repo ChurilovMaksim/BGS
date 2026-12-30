@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "f1e84f67eefe9e15ae881fcf49f7a5f0960458e922b313762ac5e6ab52f50015",
+  "registry_sha256": "18f5988d46c6dab9c40d6fafa16f04c89e8f3d06d640b78b77ab5eb8b7c90024",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -116,6 +116,8 @@
     "manuscript/unified_sections/grothendieck_rigidity_ratio_2437_2446.tex",
     "manuscript/unified_sections/grothendieck_native_anova_2447_2448.tex",
     "manuscript/unified_sections/grothendieck_reviewed_legacy_2449_2461.tex",
+    "manuscript/unified_sections/grothendieck_native_two_port_anova_2462.tex",
+    "manuscript/unified_sections/grothendieck_native_marked_two_port_2463.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -183,15 +185,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2398,
-    "claim_sources": 2157,
-    "claims_with_prose_locator": 2259,
+    "claims": 2400,
+    "claim_sources": 2159,
+    "claims_with_prose_locator": 2261,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 56,
-    "claims_with_either_locator": 2398,
+    "claims_with_either_locator": 2400,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3361,
-    "topic_paths_without_direct_registered_claim": 1215
+    "maintained_topic_paths": 3366,
+    "topic_paths_without_direct_registered_claim": 1218
   },
   "claims": [
     {
@@ -111558,6 +111560,97 @@
       ],
       "registered_boundary": "Using the exact all-dimensional ordinary Weyl product/covariance and fixed-time Egorov with dimension-free classical fibre-support separation, for every fixed nonzero date the actual generator-eigenbasis mean squared diagonal return tends to zero along all odd dimensions, uniformly over exact eigenbasis choices, without tower WKB compactness. This supplies the sole native input to extend the actual total coordinate influence limit 2b and mask radial homogenization to all odd dimensions. It does not extend W6 matched evaluation, the native upper pin, BGS or J2.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2462",
+      "state": "proved",
+      "title": "Actual all-odd second support two-port signed transmission and scaled conditional diagonal-resolvent covariance elimination",
+      "source": "mathematics/fixed-map/registration_trace_2462.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_native_two_port_anova_2462.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_native_two_port_anova_2462.tex",
+          "line": 6
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1447",
+        "BGS-TRACE-2447",
+        "BGS-TRACE-2448",
+        "BGS-TRACE-2461"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/finite_replay.json",
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/canonical_render.json",
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/README.md",
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/audits/independent_two_port_anova_signed_correction_audit.md",
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/packets/two-port-anova-manifest/manifest.json",
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/packets/two-port-anova-manifest/two-port-finite.txt",
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/packets/two-port-anova-manifest/two-port-guard-O.txt",
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/packets/two-port-anova-manifest/two-port-guard-OO.txt",
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/packets/two-port-anova-manifest/two-port-guard-env.txt",
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/packets/two-port-anova-manifest/two-port-lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_two_port_anova.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTwoPortANOVAFinite.lean"
+      ],
+      "registered_boundary": "For the literal original physical unitary in every odd dimension and any fixed interior radii 0<a<b, the exact two-port terminal mixed Poisson ANOVA support norm has a positive diagonal deficit product, a signed cross transmission, and a nonnegative quartic correction. The total absolute sum of signed origin integrals of the cross transmission and total integrated quartic correction tend to zero; separately, the scaled h^2 sum of absolute two-row conditional diagonal-resolvent covariance and scaled self term vanish. This proves an exact asymptotic diagonal-product reduction and a one-sided upper on the second factorial support moment using the actual wider-radius pair Poisson moment and explicit noise constant. The wider pair moment, nonempty support mass, marked Ward, physical positive-ratio upper, microscopic Sine2 and J2 are not evaluated. This is not pointwise total-variation suppression.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2463",
+      "state": "proved",
+      "title": "Actual all-odd marked first and second factorial ANOVA influence and ratio-damped equality on physical density cutoffs",
+      "source": "mathematics/fixed-map/registration_trace_2463.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_native_marked_two_port_2463.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_native_marked_two_port_2463.tex",
+          "line": 6
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2383",
+        "BGS-TRACE-2447",
+        "BGS-TRACE-2448",
+        "BGS-TRACE-2462"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_native_marked_two_port_2463_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_native_marked_two_port_2463_20261230/finite_replay.json",
+        "evidence/research/grothendieck_native_marked_two_port_2463_20261230/canonical_render.json",
+        "evidence/research/grothendieck_native_marked_two_port_2463_20261230/README.md",
+        "evidence/research/grothendieck_native_marked_two_port_2463_20261230/audits/audit_native_marked_two_port_actual_evaluation.md",
+        "evidence/research/grothendieck_native_marked_two_port_2463_20261230/audits/audit_native_marked_two_port_ratio_cutoff_companion.md",
+        "evidence/research/grothendieck_native_marked_two_port_2463_20261230/packets/marked-two-port-actual-manifest/manifest.json",
+        "evidence/research/grothendieck_native_marked_two_port_2463_20261230/packets/marked-two-port-actual-manifest/marked_two_port_adverse.txt",
+        "evidence/research/grothendieck_native_marked_two_port_2463_20261230/packets/marked-two-port-actual-manifest/marked_two_port_checks.json",
+        "evidence/research/grothendieck_native_marked_two_port_2463_20261230/packets/marked-two-port-actual-manifest/marked_two_port_checks_oo.json",
+        "evidence/research/grothendieck_native_marked_two_port_2463_20261230/packets/marked-two-port-actual-manifest/marked_two_port_checks_opt.json",
+        "evidence/research/grothendieck_native_marked_two_port_2463_20261230/packets/marked-two-port-actual-manifest/marked_two_port_lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_marked_two_port_actual.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMarkedTwoPortActualFinite.lean"
+      ],
+      "registered_boundary": "For the literal original physical unitary in every odd dimension and any fixed interior radii 0<a<b, genuine marked first ANOVA influence and marked signed two-port transmission are evaluated for arbitrary bounded marks depending only on the physical origin and physical spectrum. A pointwise fourth-moment estimate for the actual auxiliary Poisson-phase martingale on bounded physical Poisson-density cutoffs removes the remaining bad-label diagonal-product error and gives the complete leading marked second factorial support equality, including the actual signed radial derivative. The companion extends it to fixed positive-ratio-damped polynomial marks by deterministic tail suppression, including fixed decaying single spectral-label probe products, but not N-scaled generator-diagonal same-label Gram products or unscreened conjugates. The actual conditional noisy positive density square remains unevaluated; unmarked M=1, undamped polynomial marks, a native physical positive-ratio upper, full unweighted screened Ward, weak Sine2 and J2 are not proved.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -121989,6 +122082,20 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_marked_two_port_actual_evaluation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_marked_two_port_ratio_cutoff_companion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_matched_defect_deck_commutant.md",
       "topics": [
         "fixed-map"
@@ -125600,6 +125707,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_two_observer_density_selfcopy_quantum_unique_equation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_two_port_anova_signed_correction_and_resolvent_covariance_elimination.md",
       "topics": [
         "fixed-map"
       ],
@@ -137428,6 +137542,24 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2461"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2462.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2462"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2463.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2463"
       ]
     },
     {

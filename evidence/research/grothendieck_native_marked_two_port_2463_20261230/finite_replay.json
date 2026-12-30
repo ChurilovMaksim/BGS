@@ -1,0 +1,216 @@
+{
+  "scope": "Fresh invocations of each exact source in separate empty directories. One exact shared finite algorithm and one exact shared Lean module for a single scoped theorem and its companion. Explicit required predicates run in normal and all four optimization modes with byte-identical positive output; 15 matched adverse invocations refuse. Original source and evidence bytes preserved. No convergence theorem inferred from a run.",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "runs": [
+    {
+      "claim": "BGS-TRACE-2463",
+      "path": "computations/verification/verify_native_marked_two_port_actual.py",
+      "sha256": "51bbbdea0c662151bda6d48e7befaf2bd3943883c03dde3a23ab05871fd5949f",
+      "mode": "positive",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"conditional_rows\": 36,\n  \"exact_tail_splits\": 90,\n  \"finite_cross_corrections\": [\n    -0.0060259365843543765,\n    -0.06394794038823146,\n    -0.12810124378658858\n  ],\n  \"marked_cross_cells\": 2304,\n  \"martingale_arrays\": 3,\n  \"max_variance_ratio\": 0.30341440794592733,\n  \"ratio_integrals\": 24\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2463",
+      "path": "computations/verification/verify_native_marked_two_port_actual.py",
+      "sha256": "51bbbdea0c662151bda6d48e7befaf2bd3943883c03dde3a23ab05871fd5949f",
+      "mode": "explicit-O",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"conditional_rows\": 36,\n  \"exact_tail_splits\": 90,\n  \"finite_cross_corrections\": [\n    -0.0060259365843543765,\n    -0.06394794038823146,\n    -0.12810124378658858\n  ],\n  \"marked_cross_cells\": 2304,\n  \"martingale_arrays\": 3,\n  \"max_variance_ratio\": 0.30341440794592733,\n  \"ratio_integrals\": 24\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2463",
+      "path": "computations/verification/verify_native_marked_two_port_actual.py",
+      "sha256": "51bbbdea0c662151bda6d48e7befaf2bd3943883c03dde3a23ab05871fd5949f",
+      "mode": "explicit-OO",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"conditional_rows\": 36,\n  \"exact_tail_splits\": 90,\n  \"finite_cross_corrections\": [\n    -0.0060259365843543765,\n    -0.06394794038823146,\n    -0.12810124378658858\n  ],\n  \"marked_cross_cells\": 2304,\n  \"martingale_arrays\": 3,\n  \"max_variance_ratio\": 0.30341440794592733,\n  \"ratio_integrals\": 24\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2463",
+      "path": "computations/verification/verify_native_marked_two_port_actual.py",
+      "sha256": "51bbbdea0c662151bda6d48e7befaf2bd3943883c03dde3a23ab05871fd5949f",
+      "mode": "explicit-env1",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"conditional_rows\": 36,\n  \"exact_tail_splits\": 90,\n  \"finite_cross_corrections\": [\n    -0.0060259365843543765,\n    -0.06394794038823146,\n    -0.12810124378658858\n  ],\n  \"marked_cross_cells\": 2304,\n  \"martingale_arrays\": 3,\n  \"max_variance_ratio\": 0.30341440794592733,\n  \"ratio_integrals\": 24\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2463",
+      "path": "computations/verification/verify_native_marked_two_port_actual.py",
+      "sha256": "51bbbdea0c662151bda6d48e7befaf2bd3943883c03dde3a23ab05871fd5949f",
+      "mode": "explicit-env2",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"conditional_rows\": 36,\n  \"exact_tail_splits\": 90,\n  \"finite_cross_corrections\": [\n    -0.0060259365843543765,\n    -0.06394794038823146,\n    -0.12810124378658858\n  ],\n  \"marked_cross_cells\": 2304,\n  \"martingale_arrays\": 3,\n  \"max_variance_ratio\": 0.30341440794592733,\n  \"ratio_integrals\": 24\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2463",
+      "path": "computations/verification/verify_native_marked_two_port_actual.py",
+      "sha256": "51bbbdea0c662151bda6d48e7befaf2bd3943883c03dde3a23ab05871fd5949f",
+      "mode": "adverse-bad-mark-sign",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 123, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 119, in main\n    if args.adverse:adverse(args.adverse)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 110, in adverse\n    require(trans==(h*n/t)**2*d/2,'marked derivative sign')\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 10, in require\n    if not bool(c): raise RuntimeError(msg)\n                    ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: marked derivative sign\n"
+    },
+    {
+      "claim": "BGS-TRACE-2463",
+      "path": "computations/verification/verify_native_marked_two_port_actual.py",
+      "sha256": "51bbbdea0c662151bda6d48e7befaf2bd3943883c03dde3a23ab05871fd5949f",
+      "mode": "adverse-O-bad-mark-sign",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 123, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 119, in main\n    if args.adverse:adverse(args.adverse)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 110, in adverse\n    require(trans==(h*n/t)**2*d/2,'marked derivative sign')\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 10, in require\n    if not bool(c): raise RuntimeError(msg)\n                    ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: marked derivative sign\n"
+    },
+    {
+      "claim": "BGS-TRACE-2463",
+      "path": "computations/verification/verify_native_marked_two_port_actual.py",
+      "sha256": "51bbbdea0c662151bda6d48e7befaf2bd3943883c03dde3a23ab05871fd5949f",
+      "mode": "adverse-OO-bad-mark-sign",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 123, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 119, in main\n    if args.adverse:adverse(args.adverse)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 110, in adverse\n    require(trans==(h*n/t)**2*d/2,'marked derivative sign')\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 10, in require\n    if not bool(c): raise RuntimeError(msg)\n                    ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: marked derivative sign\n"
+    },
+    {
+      "claim": "BGS-TRACE-2463",
+      "path": "computations/verification/verify_native_marked_two_port_actual.py",
+      "sha256": "51bbbdea0c662151bda6d48e7befaf2bd3943883c03dde3a23ab05871fd5949f",
+      "mode": "adverse-env1-bad-mark-sign",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 123, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 119, in main\n    if args.adverse:adverse(args.adverse)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 110, in adverse\n    require(trans==(h*n/t)**2*d/2,'marked derivative sign')\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 10, in require\n    if not bool(c): raise RuntimeError(msg)\n                    ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: marked derivative sign\n"
+    },
+    {
+      "claim": "BGS-TRACE-2463",
+      "path": "computations/verification/verify_native_marked_two_port_actual.py",
+      "sha256": "51bbbdea0c662151bda6d48e7befaf2bd3943883c03dde3a23ab05871fd5949f",
+      "mode": "adverse-env2-bad-mark-sign",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 123, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 119, in main\n    if args.adverse:adverse(args.adverse)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 110, in adverse\n    require(trans==(h*n/t)**2*d/2,'marked derivative sign')\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 10, in require\n    if not bool(c): raise RuntimeError(msg)\n                    ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: marked derivative sign\n"
+    },
+    {
+      "claim": "BGS-TRACE-2463",
+      "path": "computations/verification/verify_native_marked_two_port_actual.py",
+      "sha256": "51bbbdea0c662151bda6d48e7befaf2bd3943883c03dde3a23ab05871fd5949f",
+      "mode": "adverse-bad-tail",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 123, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 119, in main\n    if args.adverse:adverse(args.adverse)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 112, in adverse\n    q=Q(1);x=z=Q(3);require(z*x<=q*z,'bad product cannot use small-field bound on high field')\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 10, in require\n    if not bool(c): raise RuntimeError(msg)\n                    ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: bad product cannot use small-field bound on high field\n"
+    },
+    {
+      "claim": "BGS-TRACE-2463",
+      "path": "computations/verification/verify_native_marked_two_port_actual.py",
+      "sha256": "51bbbdea0c662151bda6d48e7befaf2bd3943883c03dde3a23ab05871fd5949f",
+      "mode": "adverse-O-bad-tail",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 123, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 119, in main\n    if args.adverse:adverse(args.adverse)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 112, in adverse\n    q=Q(1);x=z=Q(3);require(z*x<=q*z,'bad product cannot use small-field bound on high field')\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 10, in require\n    if not bool(c): raise RuntimeError(msg)\n                    ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: bad product cannot use small-field bound on high field\n"
+    },
+    {
+      "claim": "BGS-TRACE-2463",
+      "path": "computations/verification/verify_native_marked_two_port_actual.py",
+      "sha256": "51bbbdea0c662151bda6d48e7befaf2bd3943883c03dde3a23ab05871fd5949f",
+      "mode": "adverse-OO-bad-tail",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 123, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 119, in main\n    if args.adverse:adverse(args.adverse)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 112, in adverse\n    q=Q(1);x=z=Q(3);require(z*x<=q*z,'bad product cannot use small-field bound on high field')\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 10, in require\n    if not bool(c): raise RuntimeError(msg)\n                    ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: bad product cannot use small-field bound on high field\n"
+    },
+    {
+      "claim": "BGS-TRACE-2463",
+      "path": "computations/verification/verify_native_marked_two_port_actual.py",
+      "sha256": "51bbbdea0c662151bda6d48e7befaf2bd3943883c03dde3a23ab05871fd5949f",
+      "mode": "adverse-env1-bad-tail",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 123, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 119, in main\n    if args.adverse:adverse(args.adverse)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 112, in adverse\n    q=Q(1);x=z=Q(3);require(z*x<=q*z,'bad product cannot use small-field bound on high field')\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 10, in require\n    if not bool(c): raise RuntimeError(msg)\n                    ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: bad product cannot use small-field bound on high field\n"
+    },
+    {
+      "claim": "BGS-TRACE-2463",
+      "path": "computations/verification/verify_native_marked_two_port_actual.py",
+      "sha256": "51bbbdea0c662151bda6d48e7befaf2bd3943883c03dde3a23ab05871fd5949f",
+      "mode": "adverse-env2-bad-tail",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 123, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 119, in main\n    if args.adverse:adverse(args.adverse)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 112, in adverse\n    q=Q(1);x=z=Q(3);require(z*x<=q*z,'bad product cannot use small-field bound on high field')\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 10, in require\n    if not bool(c): raise RuntimeError(msg)\n                    ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: bad product cannot use small-field bound on high field\n"
+    },
+    {
+      "claim": "BGS-TRACE-2463",
+      "path": "computations/verification/verify_native_marked_two_port_actual.py",
+      "sha256": "51bbbdea0c662151bda6d48e7befaf2bd3943883c03dde3a23ab05871fd5949f",
+      "mode": "adverse-bad-martingale",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 123, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 119, in main\n    if args.adverse:adverse(args.adverse)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 114, in adverse\n    require(Q(4)**2<=Q(2)**2,'false unbounded increment guard')\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 10, in require\n    if not bool(c): raise RuntimeError(msg)\n                    ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: false unbounded increment guard\n"
+    },
+    {
+      "claim": "BGS-TRACE-2463",
+      "path": "computations/verification/verify_native_marked_two_port_actual.py",
+      "sha256": "51bbbdea0c662151bda6d48e7befaf2bd3943883c03dde3a23ab05871fd5949f",
+      "mode": "adverse-O-bad-martingale",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 123, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 119, in main\n    if args.adverse:adverse(args.adverse)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 114, in adverse\n    require(Q(4)**2<=Q(2)**2,'false unbounded increment guard')\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 10, in require\n    if not bool(c): raise RuntimeError(msg)\n                    ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: false unbounded increment guard\n"
+    },
+    {
+      "claim": "BGS-TRACE-2463",
+      "path": "computations/verification/verify_native_marked_two_port_actual.py",
+      "sha256": "51bbbdea0c662151bda6d48e7befaf2bd3943883c03dde3a23ab05871fd5949f",
+      "mode": "adverse-OO-bad-martingale",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 123, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 119, in main\n    if args.adverse:adverse(args.adverse)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 114, in adverse\n    require(Q(4)**2<=Q(2)**2,'false unbounded increment guard')\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 10, in require\n    if not bool(c): raise RuntimeError(msg)\n                    ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: false unbounded increment guard\n"
+    },
+    {
+      "claim": "BGS-TRACE-2463",
+      "path": "computations/verification/verify_native_marked_two_port_actual.py",
+      "sha256": "51bbbdea0c662151bda6d48e7befaf2bd3943883c03dde3a23ab05871fd5949f",
+      "mode": "adverse-env1-bad-martingale",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 123, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 119, in main\n    if args.adverse:adverse(args.adverse)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 114, in adverse\n    require(Q(4)**2<=Q(2)**2,'false unbounded increment guard')\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 10, in require\n    if not bool(c): raise RuntimeError(msg)\n                    ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: false unbounded increment guard\n"
+    },
+    {
+      "claim": "BGS-TRACE-2463",
+      "path": "computations/verification/verify_native_marked_two_port_actual.py",
+      "sha256": "51bbbdea0c662151bda6d48e7befaf2bd3943883c03dde3a23ab05871fd5949f",
+      "mode": "adverse-env2-bad-martingale",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 123, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 119, in main\n    if args.adverse:adverse(args.adverse)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 114, in adverse\n    require(Q(4)**2<=Q(2)**2,'false unbounded increment guard')\n  File \"computations/verification/verify_native_marked_two_port_actual.py\", line 10, in require\n    if not bool(c): raise RuntimeError(msg)\n                    ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: false unbounded increment guard\n"
+    },
+    {
+      "claim": "BGS-TRACE-2463",
+      "path": "formalization/Bgs/NativeMarkedTwoPortActualFinite.lean",
+      "sha256": "28cc1037beb42663e5f975e0eafeaf9c9019749df39715f1e5750680f17cae99",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativeMarkedTwoPortActualFinite.fourthExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeMarkedTwoPortActualFinite.markedTransmissionSign' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeMarkedTwoPortActualFinite.cutoffLow' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeMarkedTwoPortActualFinite.cutoffHigh' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeMarkedTwoPortActualFinite.goodProductLoss' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeMarkedTwoPortActualFinite.ratioLogNormalization' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeMarkedTwoPortActualFinite.donorMoment' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    }
+  ]
+}

@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3361 maintained proof notes; 10 topic views; 2398 core claim IDs.**
+**3366 maintained proof notes; 10 topic views; 2400 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2327 |
+| proved | 2329 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3159 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3164 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -1266,6 +1266,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Marked pressure-zero action equidistribution for the actual corrected and principal phases](../mathematics/fixed-map/native_marked_pressure_zero_action_equidistribution.md) | `BGS-TRACE-1133` (proved) |
 | [The entire marked screened Ward family reduces to fixed signed combinations of the actually Schur-projected positive interior ratios](../mathematics/fixed-map/native_marked_screened_ward_as_fixed_positive_ratio_unmatched_combinations.md) | Consult proof and full ledger |
 | [One prepared finite aperture: reversible marked sine transport at a single moving unitary boundary condition](../mathematics/fixed-map/native_marked_sine_fixed_aperture_clark_transport.md) | `BGS-TRACE-2025` (proved) |
+| [Actual marked two-port factorial influence on bounded physical Poisson-density cutoffs](../mathematics/fixed-map/native_marked_two_port_actual_evaluation.md) | Consult proof and full ledger |
+| [Extension of the actual marked first and second ANOVA equalities to positive-ratio damped marks](../mathematics/fixed-map/native_marked_two_port_ratio_cutoff_companion.md) | Consult proof and full ledger |
 | [Matched literal defect deck: quantitative commutant compression and marked rare-trace recovery](../mathematics/fixed-map/native_matched_defect_deck_commutant.md) | `BGS-TRACE-1087` (proved) |
 | [Exponential cancellation of macroscopic shared-loop primitive pairs](../mathematics/fixed-map/native_matched_macroscopic_loop_unbalanced_pair_deletion.md) | `BGS-TRACE-1479` (proved) |
 | [All-prefix Schur-Cauchy comparison and strict classical matched symbol gap](../mathematics/fixed-map/native_matched_schur_cauchy_dominance_global_symbol_gap.md) | `BGS-TRACE-1228` (proved) |
@@ -1714,6 +1716,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual two-kick word: all 784 fold/cusp charts and nuclear charge gain](../mathematics/fixed-map/native_two_kick_cusp_and_nuclear.md) | `BGS-TRACE-1035` (proved) |
 | [Exact cutoff comparison for the signed Weyl-word complement](../mathematics/fixed-map/native_two_mark_true_complement_cutoff_comparison.md) | `BGS-TRACE-1028` (proved) |
 | [Tensor self-copy removes all atomic scars: one-body quantum unique equidistribution for two fixed-grid native observations](../mathematics/fixed-map/native_two_observer_density_selfcopy_quantum_unique_equation.md) | Consult proof and full ledger |
+| [Actual two-port ANOVA: vanishing signed transmission correction and simultaneous diagonal-resolvent covariance](../mathematics/fixed-map/native_two_port_anova_signed_correction_and_resolvent_covariance_elimination.md) | Consult proof and full ledger |
 | [Actual two-port transversality, weighted slow coupling flow, and a strengthened obstruction](../mathematics/fixed-map/native_two_port_transversality_and_slow_flow.md) | `BGS-TRACE-1567` (proved); `BGS-TRACE-1568` (proved) |
 | [Exact unbiased two-coordinate-probe variance bounds for the native positive Abel and canonical pin](../mathematics/fixed-map/native_two_probe_positive_variance.md) | `BGS-TRACE-1914` (proved) |
 | [A genuinely negative order-one same-clock primitive sector by balanced critical insertions at two protected fixed points](../mathematics/fixed-map/native_two_protected_fixed_point_balanced_insertion_negative_sector.md) | Consult proof and full ledger |
@@ -3099,6 +3102,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2459: Exact actual shorter-only raw prefix two-mode compression and matched identity limit](../mathematics/fixed-map/registration_trace_2459.md) | `BGS-TRACE-2459` (proved) |
 | [BGS-TRACE-2460: Exact finite high-clock two-particle-hole Brownian heat compensation and cross-clock covariance](../mathematics/fixed-map/registration_trace_2460.md) | `BGS-TRACE-2460` (proved) |
 | [BGS-TRACE-2461: All-odd extension of actual native Poisson ANOVA influence and radial-mask homogenization](../mathematics/fixed-map/registration_trace_2461.md) | `BGS-TRACE-2461` (proved) |
+| [BGS-TRACE-2462: Actual all-odd second support two-port signed transmission and scaled conditional diagonal-resolvent covariance elimination](../mathematics/fixed-map/registration_trace_2462.md) | `BGS-TRACE-2462` (proved) |
+| [BGS-TRACE-2463: Actual all-odd marked first and second factorial ANOVA influence and ratio-damped equality on physical density cutoffs](../mathematics/fixed-map/registration_trace_2463.md) | `BGS-TRACE-2463` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |

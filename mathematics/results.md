@@ -1,5 +1,19 @@
 # Theorem families and their limits
 
+## 2026-12-30: Actual marked native first and second ANOVA evaluation and ratio-damped extension
+
+- **BGS-TRACE-2463 (proved):** [Actual all-odd marked first and second factorial ANOVA influence and ratio-damped equality on physical density cutoffs](../mathematics/fixed-map/registration_trace_2463.md). For the literal original physical unitary in every odd dimension and any fixed interior radii 0<a<b, genuine marked first ANOVA influence and marked signed two-port transmission are evaluated for arbitrary bounded marks depending only on the physical origin and physical spectrum. A pointwise fourth-moment estimate for the actual auxiliary Poisson-phase martingale on bounded physical Poisson-density cutoffs removes the remaining bad-label diagonal-product error and gives the complete leading marked second factorial support equality, including the actual signed radial derivative. The companion extends it to fixed positive-ratio-damped polynomial marks by deterministic tail suppression, including fixed decaying single spectral-label probe products, but not N-scaled generator-diagonal same-label Gram products or unscreened conjugates. The actual conditional noisy positive density square remains unevaluated; unmarked M=1, undamped polynomial marks, a native physical positive-ratio upper, full unweighted screened Ward, weak Sine2 and J2 are not proved.
+
+Independent reviews: [evidence/research/grothendieck_native_marked_two_port_2463_20261230](../evidence/research/grothendieck_native_marked_two_port_2463_20261230/README.md).
+
+
+## 2026-12-30: Actual all-odd two-port native second-support transmission and covariance cancellation
+
+- **BGS-TRACE-2462 (proved):** [Actual all-odd second support two-port signed transmission and scaled conditional diagonal-resolvent covariance elimination](../mathematics/fixed-map/registration_trace_2462.md). For the literal original physical unitary in every odd dimension and any fixed interior radii 0<a<b, the exact two-port terminal mixed Poisson ANOVA support norm has a positive diagonal deficit product, a signed cross transmission, and a nonnegative quartic correction. The total absolute sum of signed origin integrals of the cross transmission and total integrated quartic correction tend to zero; separately, the scaled h^2 sum of absolute two-row conditional diagonal-resolvent covariance and scaled self term vanish. This proves an exact asymptotic diagonal-product reduction and a one-sided upper on the second factorial support moment using the actual wider-radius pair Poisson moment and explicit noise constant. The wider pair moment, nonempty support mass, marked Ward, physical positive-ratio upper, microscopic Sine2 and J2 are not evaluated. This is not pointwise total-variation suppression.
+
+Independent reviews: [evidence/research/grothendieck_native_two_port_anova_2462_20261230](../evidence/research/grothendieck_native_two_port_anova_2462_20261230/README.md).
+
+
 ## 2026-12-30: Reviewed older frontier recovery and all-odd actual fixed-return extension
 
 - **BGS-TRACE-2449 (proved):** [An explicit rank-linear physical Weyl aperture observes every actual state by the bare Heisenberg horizon](../mathematics/fixed-map/registration_trace_2449.md). For the literal original tower an explicit physical Weyl aperture has exact rank (42N-37)/5 and bare horizon 5N/41. Its monitored product is exactly nilpotent at bare time and strictly contractive at each nonzero algebraic kick time, including the actual pin, by algebraic exponential-polynomial nonvanishing. The actual near-phase spectral rank bound is at a possibly shrinking dimension-dependent gap scale only; no uniform gap, pair cap or weak law follows.
@@ -1665,7 +1679,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2398 registered claims: 2327 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2400 registered claims: 2329 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1832,7 +1846,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2288 claims)
+### TRACE family (2290 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4124,5 +4138,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2459` | **PROVED** | Exact actual shorter-only raw prefix two-mode compression and matched identity limit |
 | `BGS-TRACE-2460` | **PROVED** | Exact finite high-clock two-particle-hole Brownian heat compensation and cross-clock covariance |
 | `BGS-TRACE-2461` | **PROVED** | All-odd extension of actual native Poisson ANOVA influence and radial-mask homogenization |
+| `BGS-TRACE-2462` | **PROVED** | Actual all-odd second support two-port signed transmission and scaled conditional diagonal-resolvent covariance elimination |
+| `BGS-TRACE-2463` | **PROVED** | Actual all-odd marked first and second factorial ANOVA influence and ratio-damped equality on physical density cutoffs |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
