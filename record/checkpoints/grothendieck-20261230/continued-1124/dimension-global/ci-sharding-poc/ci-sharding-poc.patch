@@ -1,0 +1,1080 @@
+diff --git a/.github/workflows/ci.yml b/.github/workflows/ci.yml
+index 655c6c0ab..a307e04de 100644
+--- a/.github/workflows/ci.yml
++++ b/.github/workflows/ci.yml
+@@ -42,12 +42,9 @@ jobs:
+       - name: Validate maintained text bytes before computation
+         run: python computations/verification/text_control_audit.py
+ 
+-  computation:
++  computation-preflight:
+     needs: [scientific-registry, repository-structure]
+     runs-on: ubuntu-latest
+-    # The complete verifier/replay suite has grown substantially. The outer
+-    # job budget allows all checks to finish on slower runners; per-verifier
+-    # timeouts, command list and failure conditions are unchanged.
+     timeout-minutes: 360
+     env:
+       OPENBLAS_NUM_THREADS: '1'
+@@ -57,22 +54,82 @@ jobs:
+       - uses: actions/setup-python@v5
+         with:
+           python-version: '3.13'
+-      - name: Install dependencies and build all C++ verifiers
++      - name: Install dependencies
+         run: |
+           python -m pip install -r requirements.txt
+           sudo apt-get update
+           sudo apt-get install -y libboost-dev
+-          cmake -S . -B "$RUNNER_TEMP/bgs-build" -DCMAKE_BUILD_TYPE=Release
+-          cmake --build "$RUNNER_TEMP/bgs-build" -j2
+-      - name: Compile and execute every maintained Python and C++ verifier
++      - name: Compile maintained Python and run maintenance unit tests
+         run: |
+           # SyntaxWarning is an error for all code except the registered, byte-identical frozen
+           # evidence packet files (computations/maintenance/frozen_evidence_packets.json), which must still compile.
++          python computations/maintenance/explicit_replay_receipt.py --start "$RUNNER_TEMP/computation-preflight-source.json"
+           python computations/maintenance/frozen_packets.py --check
+           python computations/maintenance/frozen_packets.py --compile-check
+           python -m compileall -q computations
+           python -m unittest discover -s computations/maintenance/tests -v
+-          python computations/maintenance/verify_workspace.py --build "$RUNNER_TEMP/bgs-build" --logs "$RUNNER_TEMP/checks" --output "$RUNNER_TEMP/workspace.json"
++          python computations/maintenance/explicit_replay_receipt.py --start "$RUNNER_TEMP/computation-preflight-source.json" --check-source
++
++  computation-workspace:
++    needs: [scientific-registry, repository-structure, computation-preflight]
++    runs-on: ubuntu-latest
++    timeout-minutes: 360
++    strategy:
++      fail-fast: false
++      matrix:
++        shard: [0, 1, 2, 3, 4, 5, 6, 7]
++    env:
++      OPENBLAS_NUM_THREADS: '1'
++      OMP_NUM_THREADS: '1'
++    steps:
++      - uses: actions/checkout@v5
++      - uses: actions/setup-python@v5
++        with:
++          python-version: '3.13'
++      - name: Install dependencies
++        run: |
++          python -m pip install -r requirements.txt
++          sudo apt-get update
++          sudo apt-get install -y libboost-dev
++      - name: Build all C++ verifiers on their dedicated shard
++        if: matrix.shard == 0
++        run: |
++          cmake -S . -B "$RUNNER_TEMP/bgs-build" -DCMAKE_BUILD_TYPE=Release
++          cmake --build "$RUNNER_TEMP/bgs-build" -j2
++      - name: Execute deterministic workspace shard
++        run: |
++          python computations/maintenance/verify_workspace.py --build "$RUNNER_TEMP/bgs-build" --logs "$RUNNER_TEMP/workspace-shard/checks" --output "$RUNNER_TEMP/workspace-shard/workspace.json" --shard-count 8 --shard-index ${{ matrix.shard }}
++      - uses: actions/upload-artifact@v4
++        if: always()
++        with:
++          # Receipts are attempt-scoped; retry the complete workflow, not failed jobs only.
++          name: workspace-shard-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.shard }}
++          path: ${{ runner.temp }}/workspace-shard/
++          if-no-files-found: error
++          include-hidden-files: true
++          retention-days: 7
++
++  computation-replays:
++    needs: [scientific-registry, repository-structure, computation-preflight]
++    runs-on: ubuntu-latest
++    timeout-minutes: 360
++    env:
++      OPENBLAS_NUM_THREADS: '1'
++      OMP_NUM_THREADS: '1'
++    steps:
++      - uses: actions/checkout@v5
++      - uses: actions/setup-python@v5
++        with:
++          python-version: '3.13'
++      - name: Install dependencies for the historical replay sequence
++        run: |
++          python -m pip install -r requirements.txt
++          sudo apt-get update
++          sudo apt-get install -y libboost-dev
++      - name: Preserve source provenance and replay the fixed-map supplement
++        run: |
++          mkdir -p "$RUNNER_TEMP/checks"
++          python computations/maintenance/explicit_replay_receipt.py --start "$RUNNER_TEMP/explicit-replay-before.json"
+           python computations/maintenance/verify_fixed_map_supplement.py --output-dir "$RUNNER_TEMP/fixed-map-replay"
+       - name: Replay half-clock geometric collision counts
+         run: |
+@@ -965,14 +1022,79 @@ jobs:
+           set -o pipefail
+           python -B computations/verification/replay_optimal_canonical_mass_threshold.py | tee "$RUNNER_TEMP/checks/optimal-canonical-mass.txt"
+           python -B -OO computations/verification/replay_optimal_canonical_mass_threshold.py | cmp - "$RUNNER_TEMP/checks/optimal-canonical-mass.txt"
++      - name: Bind all replay logs and supplement after all checks passed
++        run: |
++          python computations/maintenance/explicit_replay_receipt.py --start "$RUNNER_TEMP/explicit-replay-before.json" --finish "$RUNNER_TEMP/explicit-replay-receipt.json" --logs "$RUNNER_TEMP/checks" --supplement "$RUNNER_TEMP/fixed-map-replay/verification.json"
++      - uses: actions/upload-artifact@v4
++        if: always()
++        with:
++          name: explicit-replay-${{ github.run_id }}-${{ github.run_attempt }}
++          path: |
++            ${{ runner.temp }}/checks/
++            ${{ runner.temp }}/fixed-map-replay/verification.json
++            ${{ runner.temp }}/explicit-replay-receipt.json
++          if-no-files-found: error
++          include-hidden-files: true
++          retention-days: 7
++
++  computation:
++    # Preserve the existing required check name. It cannot be skipped when a
++    # prerequisite fails, and only a complete verified shard union may pass.
++    needs: [scientific-registry, repository-structure, computation-preflight, computation-workspace, computation-replays]
++    if: always()
++    runs-on: ubuntu-latest
++    timeout-minutes: 360
++    env:
++      OPENBLAS_NUM_THREADS: '1'
++      OMP_NUM_THREADS: '1'
++    steps:
++      - name: Require all computation prerequisites
++        env:
++          REGISTRY_RESULT: ${{ needs.scientific-registry.result }}
++          STRUCTURE_RESULT: ${{ needs.repository-structure.result }}
++          PREFLIGHT_RESULT: ${{ needs.computation-preflight.result }}
++          WORKSPACE_RESULT: ${{ needs.computation-workspace.result }}
++          REPLAY_RESULT: ${{ needs.computation-replays.result }}
++        run: |
++          test "$REGISTRY_RESULT" = success
++          test "$STRUCTURE_RESULT" = success
++          test "$PREFLIGHT_RESULT" = success
++          test "$WORKSPACE_RESULT" = success
++          test "$REPLAY_RESULT" = success
++      - uses: actions/checkout@v5
++      - uses: actions/setup-python@v5
++        with:
++          python-version: '3.13'
++      - name: Install dependencies for aggregate and explicit replays
++        run: |
++          python -m pip install -r requirements.txt
++          sudo apt-get update
++          sudo apt-get install -y libboost-dev
++      - uses: actions/download-artifact@v4
++        with:
++          pattern: workspace-shard-${{ github.run_id }}-${{ github.run_attempt }}-*
++          path: ${{ runner.temp }}/workspace-downloads
++          merge-multiple: false
++      - uses: actions/download-artifact@v4
++        with:
++          name: explicit-replay-${{ github.run_id }}-${{ github.run_attempt }}
++          path: ${{ runner.temp }}/explicit-replay-download
++      - name: Validate exact complete workspace from all shard receipts
++        run: |
++          python computations/maintenance/verify_workspace.py --build "$RUNNER_TEMP/bgs-build" --logs "$RUNNER_TEMP/workspace-plan-logs" --output "$RUNNER_TEMP/workspace-plan.json" --plan-only
++          python computations/maintenance/aggregate_workspace_shards.py --plan "$RUNNER_TEMP/workspace-plan.json" --downloads "$RUNNER_TEMP/workspace-downloads" --artifact-prefix "workspace-shard-${{ github.run_id }}-${{ github.run_attempt }}-" --shard-count 8 --logs "$RUNNER_TEMP/checks" --output "$RUNNER_TEMP/workspace.json" --expected-commit "${{ github.sha }}"
++          python computations/maintenance/assemble_explicit_replays.py --download "$RUNNER_TEMP/explicit-replay-download" --logs "$RUNNER_TEMP/checks" --supplement "$RUNNER_TEMP/fixed-map-replay/verification.json" --workspace "$RUNNER_TEMP/workspace.json" --expected-commit "${{ github.sha }}"
+       - uses: actions/upload-artifact@v4
+         if: always()
+         with:
+-          name: independent-computation-${{ github.run_id }}
++          # Retain the historical first-attempt name; never overwrite earlier evidence on rerun.
++          name: independent-computation-${{ github.run_id }}${{ github.run_attempt != '1' && format('-attempt-{0}', github.run_attempt) || '' }}
+           path: |
+             ${{ runner.temp }}/checks/
+             ${{ runner.temp }}/workspace.json
+             ${{ runner.temp }}/fixed-map-replay/verification.json
++          if-no-files-found: error
++          include-hidden-files: true
+ 
+   formalization:
+     needs: [scientific-registry, repository-structure]
+diff --git a/computations/maintenance/aggregate_workspace_shards.py b/computations/maintenance/aggregate_workspace_shards.py
+new file mode 100644
+index 000000000..07c12da05
+--- /dev/null
++++ b/computations/maintenance/aggregate_workspace_shards.py
+@@ -0,0 +1,106 @@
++#!/usr/bin/env python3
++"""Fail-closed assembly of one complete workspace result from CI shards."""
++from __future__ import annotations
++
++import argparse
++import json
++from pathlib import Path
++import subprocess
++
++import verify_workspace as runner
++from workspace_sharding import (assemble_checked_artifacts, digest, file_hash,
++                                owner, verify_workspace_shards)
++
++
++def main():
++    parser = argparse.ArgumentParser(description=__doc__)
++    parser.add_argument('--plan', type=Path, required=True)
++    parser.add_argument('--downloads', type=Path, required=True)
++    parser.add_argument('--artifact-prefix', required=True)
++    parser.add_argument('--shard-count', type=int, required=True)
++    parser.add_argument('--logs', type=Path, required=True)
++    parser.add_argument('--output', type=Path, required=True)
++    parser.add_argument('--expected-commit', required=True)
++    args = parser.parse_args()
++    if args.shard_count < 1:
++        parser.error('Invalid shard count')
++    if args.output.exists() or args.logs.exists():
++        parser.error('Output destinations must be fresh')
++    commit = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=runner.ROOT, text=True).strip()
++    if runner.git_status() or commit != args.expected_commit:
++        raise SystemExit('Aggregator checkout is dirty or not the expected commit')
++    manifest = runner.source_manifest()
++    runner.validate_output_locations(runner.ROOT, [args.logs, args.output], manifest)
++    plan = json.loads(args.plan.read_text())
++    if (plan.get('kind') != 'workspace-plan-only-not-verification'
++            or plan.get('input_commit') != commit or plan.get('source_manifest') != manifest
++            or plan.get('source_tree_sha256') != digest(manifest)
++            or plan.get('complete_plan_sha256') != digest(plan['plan'])):
++        raise SystemExit('Portable complete plan does not match the live aggregate checkout')
++    names = [args.artifact_prefix+str(i) for i in range(args.shard_count)]
++    if {p.name for p in args.downloads.iterdir()} != set(names):
++        raise SystemExit('Missing, duplicate or unexpected shard download')
++    rows, files, receipts, raw_receipts = verify_workspace_shards(
++        plan['plan'], [args.downloads/name for name in names], args.shard_count,
++        expected_commit=commit, expected_source_manifest=manifest,
++        required_output_files=runner.required_output_files,
++        timeout=runner.check_timeout_seconds, momentum_name=runner.MOMENTUM_REPLAY,
++        momentum_stdout=runner.MOMENTUM_STDOUT)
++    for i, receipt in enumerate(receipts):
++        toolchain = receipt['toolchain']
++        expected = [entry for entry in plan['plan']
++                    if owner(entry['name'],args.shard_count,entry['producer']) == i]
++        need_cpp = any(entry['name'].startswith('cpp_') or
++                       entry['name'] in {'pell_floquet_regression','extremal_independent_replay'}
++                       for entry in expected)
++        if (toolchain.get('verify_workspace_sha256') != manifest['computations/maintenance/verify_workspace.py']
++                or toolchain.get('requirements_sha256') != manifest['requirements.txt']
++                or toolchain.get('cmake_lists_sha256') != manifest['CMakeLists.txt']
++                or toolchain.get('python_executable') != receipt['path_anchors']['python']
++                or receipt.get('python_assertions') != 'Child PYTHONOPTIMIZE=0; verifier assert statements enabled.'
++                or runner.validate_versions(toolchain, runner.ROOT/'requirements.txt',
++                                            need_cpp=need_cpp, need_git=True)):
++            raise SystemExit(f'Shard {i} toolchain/preflight mismatch')
++    assemble_checked_artifacts(args.logs, files, raw_receipts)
++    receipt_dir = args.logs/'_workspace_shard_receipts'
++    progress = receipt_dir/'aggregate_progress.jsonl'
++    with progress.open('x') as stream:
++        runner.progress_event(stream,'run_started',input_commit=commit,
++                              source_tree_sha256=digest(manifest),
++                              selection='complete Python/C++ surface',
++                              checks=[entry['name'] for entry in plan['plan']],
++                              assembly_scope='Validated independent shards; not execution chronology')
++        for index,row in enumerate(rows):
++            runner.progress_event(stream,'check_completed',index=index,row=row)
++        runner.progress_event(stream,'checks_finished',source_tree_unchanged=True,
++                              source_validation_error=None,git_status_after=[],passed=len(rows),
++                              total=len(rows),checks_and_source_pass=True)
++    if runner.source_manifest() != manifest or runner.git_status() or subprocess.check_output(
++        ['git','rev-parse','HEAD'],cwd=runner.ROOT,text=True).strip() != commit:
++        raise SystemExit('Aggregator mutated its checkout')
++    data={'producer':'computations/maintenance/aggregate_workspace_shards.py',
++          'scope':'Complete executable Python/C++ coverage from verified same-commit shards; not a proof audit.',
++          'input_commit':commit,'upstream_commit':None,'source_mode':'git',
++          'archive_manifest_sha256':None,'source_validation_error':None,
++          'git_status_before':[],'git_status_after':[],'allow_dirty':False,
++          'source_manifest':manifest,'source_tree_sha256_before':digest(manifest),
++          'source_tree_sha256_after':digest(manifest),'source_tree_unchanged':True,
++          'selection':'complete Python/C++ surface','complete_plan_sha256':digest(plan['plan']),
++          'checks':rows,'passed':len(rows),'total':len(rows),
++          'toolchain':{'scope':'per-shard; see raw receipts','shards':[r['toolchain'] for r in receipts]},
++          'python_assertions':'Child PYTHONOPTIMIZE=0; verifier assert statements enabled.',
++          'cpp_build_provenance':'Prebuilt executable hashes are recorded; runner does not establish source-to-binary correspondence.',
++          'progress_receipt':str(progress),'progress_receipt_sha256':file_hash(progress),
++          'progress_receipt_scope':'Validated aggregate of original progress receipts, not chronology.',
++          'raw_shard_receipts':[
++              {'path':str(receipt_dir/f'{i}.json'),'sha256':file_hash(receipt_dir/f'{i}.json'),
++               'path_anchors':receipt['path_anchors']} for i,receipt in enumerate(receipts)],
++          'artifact_file_sha256':{rel.as_posix():file_hash(args.logs/rel) for rel in sorted(files)},
++          'repository_mutation_policy':'Generated verifier outputs stay below --logs; committed evidence is not rewritten.'}
++    args.output.parent.mkdir(parents=True,exist_ok=True)
++    with args.output.open('x') as stream:
++        json.dump(data,stream,indent=2);stream.write('\n')
++    print(f'Complete verified shard union: {len(rows)} checks, {args.shard_count} shards')
++
++if __name__ == '__main__':
++    main()
+diff --git a/computations/maintenance/assemble_explicit_replays.py b/computations/maintenance/assemble_explicit_replays.py
+new file mode 100644
+index 000000000..8b0a98f9f
+--- /dev/null
++++ b/computations/maintenance/assemble_explicit_replays.py
+@@ -0,0 +1,77 @@
++#!/usr/bin/env python3
++"""Check historical replay artifact hashes and attach without overwriting workspace logs."""
++from __future__ import annotations
++import argparse
++import json
++from pathlib import Path
++import shutil
++import subprocess
++
++import verify_workspace as runner
++from explicit_replay_receipt import snapshot_files
++from workspace_sharding import _regular_tree, digest, file_hash
++
++
++def main():
++    parser=argparse.ArgumentParser(description=__doc__)
++    parser.add_argument('--download',type=Path,required=True)
++    parser.add_argument('--logs',type=Path,required=True)
++    parser.add_argument('--supplement',type=Path,required=True)
++    parser.add_argument('--workspace',type=Path,required=True)
++    parser.add_argument('--expected-commit',required=True)
++    args=parser.parse_args()
++    commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=runner.ROOT,text=True).strip()
++    manifest=runner.source_manifest()
++    if runner.git_status() or commit!=args.expected_commit:
++        raise SystemExit('Replay assembly checkout mismatch')
++    _regular_tree(args.download)
++    if {p.name for p in args.download.iterdir()}!={'checks','fixed-map-replay','explicit-replay-receipt.json'}:
++        raise SystemExit('Unexpected explicit replay artifact entries')
++    if {p.name for p in (args.download/'fixed-map-replay').iterdir()}!={'verification.json'}:
++        raise SystemExit('Unexpected supplement artifact entries')
++    receipt_path=args.download/'explicit-replay-receipt.json'
++    receipt=json.loads(receipt_path.read_text())
++    source=args.download/'checks'
++    supplement=args.download/'fixed-map-replay'/'verification.json'
++    if (receipt.get('kind')!='explicit-replay-successful-job-files'
++            or receipt.get('input_commit')!=commit or receipt.get('source_manifest')!=manifest
++            or receipt.get('source_tree_sha256')!=digest(manifest)
++            or receipt.get('workflow_sha256')!=manifest['.github/workflows/ci.yml']
++            or not receipt.get('logs') or receipt.get('logs')!=snapshot_files(source)
++            or not supplement.is_file() or supplement.is_symlink() or supplement.stat().st_size==0
++            or receipt.get('supplement_sha256')!=file_hash(supplement)):
++        raise SystemExit('Missing or inconsistent explicit replay artifact')
++    workspace=json.loads(args.workspace.read_text())
++    if (workspace.get('input_commit')!=commit or workspace.get('source_manifest')!=manifest
++            or workspace.get('selection')!='complete Python/C++ surface'
++            or workspace.get('total')!=workspace.get('passed')):
++        raise SystemExit('Missing complete workspace aggregate')
++    if any(not (args.logs/rel).is_file() or file_hash(args.logs/rel)!=sha
++           for rel,sha in workspace.get('artifact_file_sha256',{}).items()):
++        raise SystemExit('Workspace artifact changed before explicit assembly')
++    # Keep a distinct namespace; an explicit replay log can share a basename
++    # with a Python/C++ verifier log, and neither may overwrite the other.
++    dest=args.logs/'_explicit_replays'
++    if dest.exists() or args.supplement.exists():
++        raise SystemExit('Explicit replay destination already exists')
++    runner.validate_output_locations(runner.ROOT,[dest,args.supplement,args.workspace],manifest)
++    shutil.copytree(source,dest)
++    if snapshot_files(dest)!=receipt['logs']:
++        raise SystemExit('Explicit replay copy mismatch')
++    args.supplement.parent.mkdir(parents=True,exist_ok=True)
++    shutil.copyfile(supplement,args.supplement)
++    if file_hash(args.supplement)!=receipt['supplement_sha256']:
++        raise SystemExit('Supplement copy mismatch')
++    raw=args.logs/'_explicit_replay_receipt.json'
++    if raw.exists():raise SystemExit('Explicit receipt collision')
++    shutil.copyfile(receipt_path,raw)
++    workspace['explicit_replays']={'receipt_path':str(raw),'receipt_sha256':file_hash(raw),
++         'log_directory':str(dest),'supplement_path':str(args.supplement),
++         'supplement_sha256':receipt['supplement_sha256']}
++    if runner.git_status() or runner.source_manifest()!=manifest:
++        raise SystemExit('Replay assembly mutated its checkout')
++    with args.workspace.open('w') as stream:
++        json.dump(workspace,stream,indent=2);stream.write('\n')
++    print(f'Historical explicit replay log assembly: {len(receipt["logs"])} files')
++
++if __name__=='__main__':main()
+diff --git a/computations/maintenance/explicit_replay_receipt.py b/computations/maintenance/explicit_replay_receipt.py
+new file mode 100644
+index 000000000..2119dfb94
+--- /dev/null
++++ b/computations/maintenance/explicit_replay_receipt.py
+@@ -0,0 +1,67 @@
++#!/usr/bin/env python3
++"""Bind the historical explicit replay job's logs to its unchanged Git source."""
++from __future__ import annotations
++
++import argparse
++import json
++from pathlib import Path
++import subprocess
++
++import verify_workspace as runner
++from workspace_sharding import digest, file_hash, _regular_tree
++
++
++def source_state():
++    commit = subprocess.check_output(['git','rev-parse','HEAD'],cwd=runner.ROOT,text=True).strip()
++    if runner.git_status():
++        raise ValueError('Replay source checkout is not clean')
++    manifest = runner.source_manifest()
++    return {'input_commit':commit,'source_manifest':manifest,
++            'source_tree_sha256':digest(manifest),
++            'workflow_sha256':manifest['.github/workflows/ci.yml']}
++
++
++def snapshot_files(root):
++    return {path.relative_to(root).as_posix():file_hash(path)
++            for path in sorted(_regular_tree(root))}
++
++
++def main():
++    parser=argparse.ArgumentParser(description=__doc__)
++    parser.add_argument('--start',type=Path,required=True)
++    parser.add_argument('--finish',type=Path)
++    parser.add_argument('--check-source',action='store_true')
++    parser.add_argument('--logs',type=Path)
++    parser.add_argument('--supplement',type=Path)
++    args=parser.parse_args()
++    state=source_state()
++    if args.check_source:
++        if any(value is not None for value in (args.finish,args.logs,args.supplement)):
++            parser.error('--check-source is a source-state-only comparison')
++        if json.loads(args.start.read_text()) != state:
++            raise SystemExit('Preflight or replay source/commit changed')
++        return
++    if args.finish is None:
++        if args.logs is not None or args.supplement is not None:
++            parser.error('Start snapshots only source')
++        runner.validate_output_locations(runner.ROOT,[args.start],state['source_manifest'])
++        args.start.parent.mkdir(parents=True,exist_ok=True)
++        with args.start.open('x') as out:
++            json.dump(state,out,indent=2);out.write('\n')
++        return
++    if args.logs is None or args.supplement is None:
++        parser.error('Finish requires logs and supplement')
++    if json.loads(args.start.read_text()) != state:
++        raise SystemExit('Explicit replay source/commit changed')
++    if not args.supplement.is_file() or args.supplement.is_symlink() or args.supplement.stat().st_size==0:
++        raise SystemExit('Missing fixed-map supplement receipt')
++    runner.validate_output_locations(runner.ROOT,[args.finish],state['source_manifest'])
++    state.update({'kind':'explicit-replay-successful-job-files',
++                  'logs':snapshot_files(args.logs),
++                  'supplement_sha256':file_hash(args.supplement)})
++    if not state['logs']:
++        raise SystemExit('Explicit replay log tree is empty')
++    with args.finish.open('x') as out:
++        json.dump(state,out,indent=2);out.write('\n')
++
++if __name__=='__main__':main()
+diff --git a/computations/maintenance/tests/test_workspace_sharding.py b/computations/maintenance/tests/test_workspace_sharding.py
+new file mode 100644
+index 000000000..9ee269fcb
+--- /dev/null
++++ b/computations/maintenance/tests/test_workspace_sharding.py
+@@ -0,0 +1,232 @@
++"""Small executable fixtures exercise the real dispatcher and aggregate entrypoint.
++
++Fixture command stubs are deliberately not scientific evidence; real plan parity
++is tested separately from this cheap CI maintenance unit suite.
++"""
++from pathlib import Path
++import contextlib
++import copy
++import io
++import json
++import shutil
++import subprocess
++import sys
++import tempfile
++import unittest
++from unittest.mock import patch
++sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
++import verify_workspace as runner
++import aggregate_workspace_shards as aggregate
++import workspace_sharding as sharding
++import explicit_replay_receipt as explicit
++import assemble_explicit_replays as assemble
++
++
++class ShardedWorkspaceTest(unittest.TestCase):
++    def setUp(self):
++        temp=tempfile.TemporaryDirectory()
++        self.addCleanup(temp.cleanup)
++        self.root=Path(temp.name)/'repo'
++        self.root.mkdir()
++        self.downloads=Path(temp.name)/'downloads';self.downloads.mkdir()
++        self.external=Path(temp.name)/'out';self.external.mkdir()
++        v=self.root/'computations/verification';v.mkdir(parents=True)
++        a=self.root/'computations/analysis';a.mkdir()
++        c=self.root/'computations/cpp';c.mkdir()
++        m=self.root/'computations/maintenance';m.mkdir()
++        shutil.copyfile(runner.__file__,m/'verify_workspace.py')
++        self.build=Path(temp.name)/'binaries';self.build.mkdir()
++        (self.root/'requirements.txt').write_text('')
++        (self.root/'CMakeLists.txt').write_text('')
++        (self.root/'.github/workflows').mkdir(parents=True)
++        (self.root/'.github/workflows/ci.yml').write_text('fixture workflow\n')
++        (v/'resonance_nondegeneracy_certificate.py').write_text(
++            'import argparse\nfrom pathlib import Path\nif __name__=="__main__":\n'
++            ' p=argparse.ArgumentParser();p.add_argument("--radius");p.add_argument("--output");x=p.parse_args();Path(x.output).write_text("CERT")\n')
++        (v/'check_resonance_certificate.py').write_text(
++            'import sys\nfrom pathlib import Path\nif __name__=="__main__":\n'
++            ' if Path(sys.argv[1]).read_text()!="CERT":raise SystemExit(4)\n'
++            ' Path(sys.argv[3]).write_text("VERIFIED")\n')
++        (v/'extremal_resonance.py').write_text(
++            'import argparse\nfrom pathlib import Path\nif __name__=="__main__":\n'
++            ' p=argparse.ArgumentParser();p.add_argument("--cases");p.add_argument("--max-lag");p.add_argument("--algebra-cases");p.add_argument("--output");p.add_argument("--replay");x=p.parse_args();Path(x.output).write_text("EXT");Path(x.replay).write_text("REPLAY")\n')
++        for n in range(10):
++            (v/f'check_{n}.py').write_text(f'if __name__=="__main__": print({n})\n')
++        (v/'momentum_phase_cue.py').write_text(
++            'from pathlib import Path\nif __name__=="__main__":\n'
++            ' output=Path(__file__).resolve().parents[2]/"evidence/executions/20261029/momentum-phase-cue/python_stdout.json"\n'
++            ' output.parent.mkdir(parents=True,exist_ok=True);output.write_text("MOMENTUM")\n')
++        (a/'spectral_diagnostics.py').write_text('import sys\nif sys.argv[1]!="verify": raise SystemExit(3)\n')
++        (c/'extremal_resonance_replay.cpp').write_text('// fixture\n')
++        exe=self.build/'extremal_resonance_replay'
++        exe.write_text('#!/bin/sh\nif [ "$#" = 1 ]; then test "$(cat "$1")" = REPLAY; fi\n')
++        exe.chmod(0o755)
++        subprocess.run(['git','init','-q',self.root],check=True)
++        subprocess.run(['git','-C',self.root,'add','.'],check=True)
++        subprocess.run(['git','-C',self.root,'-c','user.name=Fixture','-c','user.email=fixture@example.invalid',
++                        'commit','-qm','fixture'],check=True)
++        self.commit=subprocess.check_output(['git','-C',self.root,'rev-parse','HEAD'],text=True).strip()
++        self.plan_path=self.external/'plan.json'
++        self.run_dispatcher(self.external/'plan-logs',self.plan_path,'--plan-only')
++        self.plan=json.loads(self.plan_path.read_text())['plan']
++
++    def run_dispatcher(self,logs,output,*extra):
++        argv=['runner','--build',str(self.build),'--logs',str(logs),'--output',str(output),*extra]
++        with patch.object(runner,'ROOT',self.root),patch.object(sys,'argv',argv), \
++             patch.object(runner,'HILBERT_STANDALONE_CHECKS',frozenset()), \
++             patch.object(runner,'REVIEWED_ROOT_STANDALONE_CHECKS',frozenset()), \
++             patch.object(runner,'validate_versions',return_value=[]), \
++             contextlib.redirect_stdout(io.StringIO()),contextlib.redirect_stderr(io.StringIO()):
++            runner.main()
++
++    def run_shards(self):
++        result=[]
++        for i in range(3):
++            directory=self.downloads/f'shard-{i}';directory.mkdir()
++            self.run_dispatcher(directory/'checks',directory/'workspace.json',
++                                '--shard-count','3','--shard-index',str(i))
++            result.append(directory)
++        return result
++
++    def verify(self, dirs):
++        with patch.object(runner,'ROOT',self.root):
++            return sharding.verify_workspace_shards(
++                self.plan, dirs, 3, expected_commit=self.commit,
++                expected_source_manifest=runner.source_manifest(),
++                required_output_files=runner.required_output_files,
++                timeout=runner.check_timeout_seconds,momentum_name=runner.MOMENTUM_REPLAY,
++                momentum_stdout=runner.MOMENTUM_STDOUT)
++
++    def test_complete_plan_and_real_dispatcher_shards(self):
++        dirs=self.run_shards()
++        rows,files,receipts,raw=self.verify(dirs)
++        self.assertEqual([r['name'] for r in rows],[r['name'] for r in self.plan])
++        self.assertEqual(len([r for r in rows if r.get('producer')]),2)
++        self.assertTrue(next(r for r in rows if r['name']=='momentum_phase_cue')['staged_source_unchanged'])
++        for receipt in receipts:
++            names={row['name'] for row in receipt['checks']}
++            for row in receipt['checks']:
++                if row.get('producer'):self.assertIn(row['producer'],names)
++        # Exercise the actual aggregate CLI entrypoint on the genuine fixture receipts.
++        output=self.external/'workspace.json'; logs=self.external/'merged'
++        argv=['aggregate','--plan',str(self.plan_path),'--downloads',str(self.downloads),
++              '--artifact-prefix','shard-','--shard-count','3','--logs',str(logs),
++              '--output',str(output),'--expected-commit',self.commit]
++        with patch.object(runner,'ROOT',self.root),patch.object(sys,'argv',argv), \
++             patch.object(runner,'validate_versions',return_value=[]),contextlib.redirect_stdout(io.StringIO()):
++            aggregate.main()
++        final=json.loads(output.read_text())
++        self.assertEqual(final['total'],len(self.plan))
++        self.assertEqual(final['total'],final['passed'])
++        self.assertEqual(final['selection'],'complete Python/C++ surface')
++        self.assertEqual(len(final['raw_shard_receipts']),3)
++        self.assertEqual([r['name'] for r in final['checks']],[r['name'] for r in self.plan])
++
++    def test_fail_closed_missing_duplicate_commit_command_log_certificate(self):
++        dirs=self.run_shards()
++        with self.assertRaises(ValueError):self.verify(dirs[:-1])
++        with self.assertRaises(ValueError):self.verify([dirs[0],dirs[0],dirs[2]])
++        original=[(d/'workspace.json').read_text() for d in dirs]
++        def receipt_mutation(index,fn):
++            p=dirs[index]/'workspace.json'
++            data=json.loads(original[index]);fn(data)
++            p.write_text(json.dumps(data))
++            try:
++                with self.assertRaises(ValueError):self.verify(dirs)
++            finally:p.write_text(original[index])
++        receipt_mutation(0,lambda d:d.update(input_commit='wrong'))
++        receipt_mutation(1,lambda d:d.update(source_tree_unchanged=False))
++        receipt_mutation(2,lambda d:d.update(allow_dirty=True))
++        receipt_mutation(0,lambda d:d['checks'][0].update(exit_code=1))
++        receipt_mutation(1,lambda d:d['checks'].pop())
++        receipt_mutation(2,lambda d:d['checks'][0]['command'].append('--skip'))
++        # Rewrite both the final row and progress row/hash. The independent
++        # exact expanded plan must still reject placeholders/changed argv.
++        d=dirs[1]; receipt_path=d/'workspace.json'; baseline=json.loads(original[1])
++        progress=d/'checks'/Path(baseline['progress_receipt']).relative_to(Path(baseline['path_anchors']['logs']))
++        original_progress=progress.read_text()
++        for change in (lambda row: row['command'].__setitem__(0,'$PYTHON'),
++                       lambda row: row['command'].append('--skip'),
++                       lambda row: row.__setitem__('executable_sha256','0'*64)):
++            data=json.loads(original[1]);change(data['checks'][0])
++            events=[json.loads(line) for line in original_progress.splitlines()]
++            for event in events:
++                if event.get('event')=='check_completed' and event['index']==0:
++                    event['row']=data['checks'][0]
++            progress.write_text(''.join(json.dumps(event)+'\n' for event in events))
++            data['progress_receipt_sha256']=sharding.file_hash(progress)
++            receipt_path.write_text(json.dumps(data))
++            try:
++                with self.assertRaises(ValueError):self.verify(dirs)
++            finally:
++                progress.write_text(original_progress);receipt_path.write_text(original[1])
++        row=json.loads(original[0])['checks'][0]
++        log=dirs[0]/'checks'/(row['name']+'.log')
++        save=log.read_bytes();log.write_bytes(save+b'TAMPER')
++        with self.assertRaises(ValueError):self.verify(dirs)
++        log.write_bytes(save)
++        producer=next(r for r in json.loads(original[0])['checks'] if r['name']=='extremal_resonance')
++        anchors=json.loads(original[0])['path_anchors']
++        stored=producer['declared_output_artifacts'][-1]
++        artifact=dirs[0]/'checks'/Path(stored['path']).relative_to(Path(anchors['logs']))
++        save=artifact.read_bytes();artifact.write_bytes(b'TAMPER')
++        with self.assertRaises(ValueError):self.verify(dirs)
++        artifact.write_bytes(save)
++        symlink=dirs[0]/'checks'/'bad-link';symlink.symlink_to(log)
++        with self.assertRaises(ValueError):self.verify(dirs)
++        symlink.unlink()
++        self.verify(dirs)
++
++    def test_explicit_replay_receipt_and_distinct_log_namespace(self):
++        download=self.external/'explicit-download';download.mkdir()
++        replay_logs=download/'checks';replay_logs.mkdir()
++        (replay_logs/'check_0.log').write_text('historical explicit')
++        supplement=download/'fixed-map-replay'/'verification.json'
++        supplement.parent.mkdir();supplement.write_text('fixture supplement')
++        start=self.external/'before.json'
++        finish=download/'explicit-replay-receipt.json'
++        with patch.object(runner,'ROOT',self.root):
++            with patch.object(sys,'argv',['explicit','--start',str(start)]):
++                explicit.main()
++            with patch.object(sys,'argv',['explicit','--start',str(start),'--check-source']):
++                explicit.main()
++                target=self.root/'requirements.txt';target.write_text('mutable')
++                try:
++                    with self.assertRaises(ValueError):explicit.main()
++                finally:target.write_text('')
++            with patch.object(sys,'argv',['explicit','--start',str(start),'--finish',str(finish),
++                    '--logs',str(replay_logs),'--supplement',str(supplement)]):
++                explicit.main()
++            manifest=runner.source_manifest()
++        logs=self.external/'workspace-logs';logs.mkdir()
++        prior=logs/'check_0.log';prior.write_text('original workspace')
++        workspace=self.external/'workspace.json'
++        workspace.write_text(json.dumps({'input_commit':self.commit,'source_manifest':manifest,
++                   'selection':'complete Python/C++ surface','total':1,'passed':1,
++                   'artifact_file_sha256':{'check_0.log':sharding.file_hash(prior)}}))
++        final_supplement=self.external/'fixed-map-replay'/'verification.json'
++        argv=['assemble','--download',str(download),'--logs',str(logs),
++              '--supplement',str(final_supplement),'--workspace',str(workspace),
++              '--expected-commit',self.commit]
++        with patch.object(runner,'ROOT',self.root),patch.object(sys,'argv',argv), \
++                contextlib.redirect_stdout(io.StringIO()):
++            target=replay_logs/'check_0.log'
++            target.write_text('tampered')
++            with self.assertRaises(SystemExit):assemble.main()
++            self.assertFalse((logs/'_explicit_replays').exists())
++            target.write_text('historical explicit')
++            assemble.main()
++        self.assertEqual(prior.read_text(),'original workspace')
++        self.assertEqual((logs/'_explicit_replays/check_0.log').read_text(),'historical explicit')
++        self.assertEqual(final_supplement.read_text(),'fixture supplement')
++        self.assertIn('explicit_replays',json.loads(workspace.read_text()))
++
++    def test_no_only_or_plan_shard_bypass(self):
++        for extra in [('--shard-count','3','--shard-index','0','--only','check_0'),
++                      ('--shard-count','3','--shard-index','0','--plan-only'),
++                      ('--shard-count','3'),('--shard-count','3','--shard-index','3')]:
++            with self.assertRaises(SystemExit):
++                self.run_dispatcher(self.external/'bad',self.external/'bad.json',*extra)
++
++
++if __name__=='__main__':unittest.main()
+diff --git a/computations/maintenance/verify_workspace.py b/computations/maintenance/verify_workspace.py
+index 2e214c658..ebb3a9406 100644
+--- a/computations/maintenance/verify_workspace.py
++++ b/computations/maintenance/verify_workspace.py
+@@ -24,6 +24,7 @@ import time
+ import tempfile
+ 
+ from workspace_sources import git_root, read_manifest, validate
++from workspace_sharding import digest as plan_digest, make_plan, owner
+ 
+ ROOT=Path(__file__).resolve().parents[2]
+ 
+@@ -1089,7 +1090,19 @@ def main() -> None:
+                         help='Record but do not reject a dirty initial Git worktree.')
+     parser.add_argument('--only',action='append',default=[],
+                         help='Run only named checks; repeat for a focused verification group.')
++    parser.add_argument('--shard-count',type=int)
++    parser.add_argument('--shard-index',type=int)
++    parser.add_argument('--plan-only',action='store_true',
++                        help='Write the complete portable invocation plan, NOT a verification receipt.')
+     args=parser.parse_args()
++    sharded=args.shard_count is not None or args.shard_index is not None
++    if sharded and (args.shard_count is None or args.shard_index is None
++                    or args.shard_count < 1 or not 0 <= args.shard_index < args.shard_count):
++        parser.error('Supply a positive shard count and an in-range shard index together.')
++    if (sharded or args.plan_only) and args.only:
++        parser.error('A complete plan or shard cannot be combined with --only.')
++    if sharded and args.plan_only:
++        parser.error('--plan-only does not execute a shard.')
+     if args.workers<1:parser.error('--workers must be positive')
+     archive_mode=args.archive_manifest is not None
+     if archive_mode and git_root(ROOT):
+@@ -1266,6 +1279,36 @@ def main() -> None:
+         # 8 is the ND.10 radius-eight certificate radius.
+         if p.stem=='resonance_complex_replay':cmd+=['8']
+         items.append(('cpp_'+p.stem,cmd,p))
++    # Define the two dependent commands once, for both complete and sharded execution.
++    dependencies=[]
++    if not args.only:
++        if deferred_checker is None or not extremal_producer:
++            parser.error('A required certificate producer/checker is missing.')
++        cmd=[sys.executable,str(deferred_checker),str(resonance_certificate),
++             '--output',str(certificate_directory/'resonance_certificate_replay.json')]
++        dependencies.append((('check_resonance_certificate',cmd,deferred_checker),
++                             'resonance_nondegeneracy_certificate',resonance_certificate))
++        source=ROOT/'computations/cpp/extremal_resonance_replay.cpp'
++        dependencies.append((('extremal_independent_replay',
++                             [str(args.build/'extremal_resonance_replay'),str(extremal_replay)],source),
++                             'extremal_resonance',extremal_replay))
++    anchors={'root':str(ROOT),'build':str(args.build),'logs':str(args.logs),
++             'certificates':str(certificate_directory),'python':sys.executable}
++    complete_plan=make_plan(items,dependencies,anchors)
++    complete_plan_sha256=plan_digest(complete_plan)
++    if args.plan_only:
++        args.output.parent.mkdir(parents=True,exist_ok=True)
++        args.output.write_text(json.dumps({'kind':'workspace-plan-only-not-verification',
++            'input_commit':input_commit,'source_manifest':source_manifest_before,
++            'source_tree_sha256':source_tree_sha256_before,'plan':complete_plan,
++            'complete_plan_sha256':complete_plan_sha256},indent=2)+'\n')
++        return
++    if sharded:
++        items=[item for item in items if owner(item[0],args.shard_count)==args.shard_index]
++        dependencies=[entry for entry in dependencies if
++                      owner(entry[0][0],args.shard_count,entry[1])==args.shard_index]
++    selection=({'mode':'workspace-shard','index':args.shard_index,'count':args.shard_count}
++               if sharded else args.only or 'complete Python/C++ surface')
+     if args.only:
+         missing=set(args.only)-{item[0] for item in items}
+         if missing:parser.error('Unknown checks: '+', '.join(sorted(missing)))
+@@ -1346,23 +1389,11 @@ def main() -> None:
+     with progress_path.open('x', encoding='utf-8') as progress:
+         progress_event(progress, 'run_started', input_commit=input_commit,
+                        source_tree_sha256=source_tree_sha256_before,
+-                       selection=args.only or 'complete Python/C++ surface',
++                       selection=selection,
+                        workers=args.workers, checks=[item[0] for item in items])
+         rows=collect_checks(items,check,args.workers,progress)
+-        if not args.only and (deferred_checker is None or not extremal_producer):
+-            progress_event(progress, 'runner_error', detail='A required certificate producer/checker is missing.')
+-            raise SystemExit('A required certificate producer/checker is missing.')
+-        if not args.only:
+-            cmd=[sys.executable,str(deferred_checker),str(resonance_certificate),
+-                 '--output',str(certificate_directory/'resonance_certificate_replay.json')]
+-            rows.append(dependent_replay(('check_resonance_certificate',cmd,deferred_checker),
+-                                         'resonance_nondegeneracy_certificate',resonance_certificate,
+-                                         rows,check,args.logs))
+-            progress_event(progress, 'check_completed', index=len(rows)-1, row=rows[-1])
+-            source=ROOT/'computations/cpp/extremal_resonance_replay.cpp'
+-            rows.append(dependent_replay(('extremal_independent_replay',
+-                               [str(args.build/'extremal_resonance_replay'),str(extremal_replay)],source),
+-                               'extremal_resonance',extremal_replay,rows,check,args.logs))
++        for item,producer,artifact in dependencies:
++            rows.append(dependent_replay(item,producer,artifact,rows,check,args.logs))
+             progress_event(progress, 'check_completed', index=len(rows)-1, row=rows[-1])
+     source_error=None
+     try:
+@@ -1408,7 +1439,9 @@ def main() -> None:
+           'progress_receipt':str(progress_path),
+           'progress_receipt_sha256':sha256(progress_path),
+           'progress_receipt_scope':'Partial/completed check and source events only; final receipt and process exit remain mandatory.',
+-          'selection':args.only or 'complete Python/C++ surface',
++          'selection':selection,
++          'complete_plan_sha256':complete_plan_sha256,
++          'path_anchors':anchors,
+           'python_assertions':'Child PYTHONOPTIMIZE=0; verifier assert statements enabled.',
+           'cpp_build_provenance':'Prebuilt executable hashes are recorded; this runner does not establish source-to-binary correspondence.',
+           'passed':sum(r['exit_code']==0 for r in rows),'total':len(rows),
+diff --git a/computations/maintenance/workspace_sharding.py b/computations/maintenance/workspace_sharding.py
+new file mode 100644
+index 000000000..65725ceeb
+--- /dev/null
++++ b/computations/maintenance/workspace_sharding.py
+@@ -0,0 +1,274 @@
++"""Portable workspace plan/partition and checked artifact assembly primitives.
++
++Only the original dispatcher's complete plan determines coverage. The per-shard
++receipts retain their real command paths and are never passed off as complete.
++"""
++from __future__ import annotations
++
++import hashlib
++import json
++from pathlib import Path
++import shutil
++import stat
++import re
++
++
++def digest(value) -> str:
++    return hashlib.sha256(json.dumps(value, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
++
++
++def file_hash(path: Path) -> str:
++    return hashlib.sha256(path.read_bytes()).hexdigest()
++
++
++def owner(name: str, count: int, producer: str | None = None) -> int:
++    if count < 1:
++        raise ValueError('shard count must be positive')
++    if count == 1:
++        return 0
++    key = producer or name
++    # All checks requiring the complete CMake build are on a single lane.
++    # The extremal producer owns its dependent compiled replay.
++    if key.startswith('cpp_') or key in {'pell_floquet_regression', 'extremal_resonance'}:
++        return 0
++    return 1 + int.from_bytes(hashlib.sha256(key.encode()).digest()[:8], 'big') % (count - 1)
++
++
++def portable_command(command, anchors):
++    result = []
++    prefixes = sorted(
++        ((Path(anchors[k]), '$' + k.upper()) for k in ('root','build','logs','certificates')),
++        key=lambda item: -len(str(item[0])),
++    )
++    for arg in command:
++        if arg == anchors['python']:
++            result.append('$PYTHON')
++            continue
++        path = Path(arg)
++        replacement = arg
++        if path.is_absolute():
++            for base, label in prefixes:
++                if path == base or path.is_relative_to(base):
++                    tail = path.relative_to(base).as_posix()
++                    replacement = label + ('/' + tail if tail != '.' else '')
++                    break
++        result.append(replacement)
++    return result
++
++
++def expanded_command(portable, anchors):
++    """Expand only the known plan placeholders, never accept them as raw argv."""
++    result = []
++    for arg in portable:
++        if arg == '$PYTHON':
++            result.append(anchors['python'])
++            continue
++        replacement = arg
++        for key in ('root','build','logs','certificates'):
++            label = '$' + key.upper()
++            if arg == label:
++                replacement = anchors[key]
++                break
++            if arg.startswith(label + '/'):
++                suffix = Path(arg[len(label)+1:])
++                if suffix.is_absolute() or '..' in suffix.parts:
++                    raise ValueError(f'Unsafe plan path: {arg}')
++                replacement = str(Path(anchors[key]) / suffix)
++                break
++        result.append(replacement)
++    return result
++
++
++def make_plan(items, dependencies, anchors):
++    result = [
++        {'name': name, 'source': str(source.relative_to(Path(anchors['root']))),
++         'command': portable_command(cmd, anchors), 'producer': None}
++        for name, cmd, source in items
++    ]
++    for item, producer, _artifact in dependencies:
++        name, cmd, source = item
++        result.append({'name': name, 'source': str(source.relative_to(Path(anchors['root']))),
++                       'command': portable_command(cmd, anchors), 'producer': producer})
++    names = [entry['name'] for entry in result]
++    if len(set(names)) != len(names):
++        raise ValueError('Duplicate verifier names in complete plan')
++    if any(entry['producer'] not in names for entry in result if entry['producer']):
++        raise ValueError('Missing dependent producer in complete plan')
++    return result
++
++
++def _require(condition, detail):
++    if not condition:
++        raise ValueError(detail)
++
++
++def _regular_tree(root: Path):
++    _require(root.is_dir() and not root.is_symlink(), f'Missing/nonregular artifact directory: {root}')
++    files = []
++    for path in root.rglob('*'):
++        _require(not path.is_symlink(), f'Symlink artifact: {path}')
++        mode = path.lstat().st_mode
++        _require(stat.S_ISDIR(mode) or stat.S_ISREG(mode), f'Nonregular artifact: {path}')
++        if stat.S_ISREG(mode):
++            files.append(path)
++    return files
++
++
++def _relative(original: str, logs: str) -> Path:
++    p, base = Path(original), Path(logs)
++    _require(p.is_absolute() and base.is_absolute() and p.is_relative_to(base)
++             and p != base, f'Artifact not under original logs: {original}')
++    rel = p.relative_to(base)
++    _require('..' not in rel.parts, f'Artifact traversal: {original}')
++    return rel
++
++
++def verify_workspace_shards(plan, shard_dirs, count, *, expected_commit, expected_source_manifest,
++                            required_output_files, timeout, momentum_name, momentum_stdout):
++    """Check all independent receipts and their downloaded evidence, then return
++    the original full-plan order and file-copy mapping. No partial success.
++    """
++    _require(count >= 1 and len(shard_dirs) == count, 'Missing or duplicate shard directories')
++    expected_digest = digest(plan)
++    tree_digest = digest(expected_source_manifest)
++    all_rows = {}
++    all_files = {}
++    receipts = []
++    raw_receipts = []
++    for index, directory in enumerate(shard_dirs):
++        directory = Path(directory)
++        _regular_tree(directory)
++        _require({p.name for p in directory.iterdir()} == {'checks','workspace.json'},
++                 f'Unexpected shard artifact entries: {directory}')
++        receipt_path = directory / 'workspace.json'
++        _require(receipt_path.is_file(), f'Missing workspace receipt: shard {index}')
++        receipt = json.loads(receipt_path.read_text())
++        _require(receipt.get('source_mode') == 'git' and receipt.get('input_commit') == expected_commit,
++                 f'Wrong commit/source mode: shard {index}')
++        _require(receipt.get('allow_dirty') is False and receipt.get('git_status_before') == []
++                 and receipt.get('git_status_after') == [] and receipt.get('source_validation_error') is None
++                 and receipt.get('source_tree_unchanged') is True, f'Dirty or mutated source: shard {index}')
++        _require(receipt.get('source_manifest') == expected_source_manifest
++                 and receipt.get('source_tree_sha256_before') == tree_digest
++                 and receipt.get('source_tree_sha256_after') == tree_digest,
++                 f'Wrong source hashes: shard {index}')
++        _require(receipt.get('selection') == {'mode': 'workspace-shard', 'index': index, 'count': count}
++                 and receipt.get('complete_plan_sha256') == expected_digest,
++                 f'Wrong selection or plan: shard {index}')
++        expected = [entry for entry in plan if owner(entry['name'], count, entry['producer']) == index]
++        rows = receipt.get('checks')
++        _require(isinstance(rows,list) and [r.get('name') for r in rows] == [e['name'] for e in expected]
++                 and receipt.get('passed') == receipt.get('total') == len(expected),
++                 f'Missing, duplicate, reordered or failed checks: shard {index}')
++        anchors = receipt['path_anchors']
++        _require(set(anchors) == {'root','build','logs','certificates','python'}
++                 and all(Path(value).is_absolute() and '..' not in Path(value).parts
++                         for value in anchors.values())
++                 and Path(anchors['certificates']).is_relative_to(Path(anchors['logs']))
++                 and anchors['certificates'] != anchors['logs']
++                 and anchors['certificates'] == receipt['certificate_directory'], 'Invalid original path anchors')
++        logs = directory / 'checks'
++        files = _regular_tree(logs)
++        for file in files:
++            rel = file.relative_to(logs)
++            _require(rel not in all_files, f'Cross-shard file collision: {rel}')
++            all_files[rel] = (file, file_hash(file))
++        def checked_file(original, expected_hash, size=None):
++            path = logs / _relative(original, anchors['logs'])
++            _require(path.is_file() and not path.is_symlink() and file_hash(path) == expected_hash,
++                     f'Missing or changed artifact: {path}')
++            if size is not None:
++                _require(path.stat().st_size == size and size > 0, f'Invalid artifact size: {path}')
++            return path
++        progress = checked_file(receipt['progress_receipt'], receipt['progress_receipt_sha256'])
++        events = [json.loads(line) for line in progress.read_text().splitlines()]
++        _require(events and events[0].get('event') == 'run_started'
++                 and events[-1].get('event') == 'checks_finished'
++                 and events[-1].get('checks_and_source_pass') is True
++                 and events[-1].get('source_tree_unchanged') is True
++                 and events[-1].get('source_validation_error') is None
++                 and events[-1].get('git_status_after') == []
++                 and not any(event.get('event') == 'runner_error' for event in events),
++                 f'Incomplete progress receipt: shard {index}')
++        completed_events = [event for event in events if event.get('event') == 'check_completed']
++        _require(len(completed_events) == len(rows) and
++                 {event.get('index') for event in completed_events} == set(range(len(rows))) and
++                 all(event.get('row') == rows[event['index']] for event in completed_events),
++                 f'Progress row mismatch: shard {index}')
++        _require(events[0].get('input_commit') == expected_commit and
++                 events[0].get('source_tree_sha256') == tree_digest and
++                 events[0].get('selection') == receipt['selection'] and
++                 events[-1].get('passed') == events[-1].get('total') == len(rows),
++                 f'Progress provenance mismatch: shard {index}')
++        expected_primary = [entry['name'] for entry in expected if entry['producer'] is None]
++        _require(events[0].get('checks') == expected_primary, f'Progress primary-set mismatch: shard {index}')
++        exe_hashes = {}
++        for entry, row in zip(expected, rows):
++            name = entry['name']
++            _require(name not in all_rows and row.get('exit_code') == 0
++                     and row.get('execution_status') == 'passed' and row.get('source_unchanged') is True
++                     and row.get('source') == entry['source']
++                     and row.get('sha256') == expected_source_manifest[entry['source']]
++                     and row.get('declared_wall_timeout_seconds') == timeout(name)
++                     and isinstance(row.get('executable_sha256'), str)
++                     and re.fullmatch(r'[0-9a-f]{64}',row['executable_sha256']) is not None
++                     and row['executable_sha256'] != '0'*64,
++                     f'Invalid check receipt: {name}')
++            checked_file(str(Path(anchors['logs']) / (name+'.log')), row['log_sha256'])
++            actual = list(row['command'])
++            previous_exe_hash = exe_hashes.setdefault(actual[0], row['executable_sha256'])
++            _require(previous_exe_hash == row['executable_sha256'], f'Executable hash changed within shard: {name}')
++            declared = list(required_output_files(name, actual))
++            if name == momentum_name:
++                stage = Path(anchors['certificates']) / momentum_name
++                expected_staged = stage/'computations'/'verification'/Path(entry['source']).name
++                expected_output = stage/momentum_stdout
++                _require(row.get('staged_source_unchanged') is True
++                         and actual[1] == row.get('staged_source') == str(expected_staged)
++                         and row.get('output_artifact') == str(expected_output),
++                         'Momentum staged source/output path mismatch')
++                checked_file(row['staged_source'], row['sha256'])
++                checked_file(row['output_artifact'], row['output_artifact_sha256'])
++                declared.append(Path(row['output_artifact']))
++                actual[1] = str(Path(anchors['root']) / entry['source'])
++            _require(actual == expanded_command(entry['command'], anchors),
++                     f'Changed invocation: {name}')
++            records = row.get('declared_output_artifacts', [])
++            _require(row.get('output_artifact_error') is None and
++                     [Path(record['path']) for record in records] == declared,
++                     f'Declared output mismatch: {name}')
++            for record in records:
++                checked_file(record['path'], record['sha256'], record['bytes'])
++            if entry['producer'] is not None:
++                producer = all_rows.get(entry['producer'])
++                _require(producer is not None and row.get('producer') == entry['producer']
++                         and row.get('input_artifact_unchanged') is True
++                         and row.get('input_artifact') in actual
++                         and any(record['path'] == row.get('input_artifact') and
++                                 record['sha256'] == row.get('input_artifact_sha256')
++                                 for record in producer.get('declared_output_artifacts', [])),
++                         f'Missing or inconsistent producer certificate: {name}')
++                checked_file(row['input_artifact'], row['input_artifact_sha256'])
++            all_rows[name] = row
++        receipts.append(receipt)
++        raw_receipts.append(receipt_path)
++    _require(set(all_rows) == {entry['name'] for entry in plan}, 'Incomplete full-plan coverage')
++    return [all_rows[entry['name']] for entry in plan], all_files, receipts, raw_receipts
++
++
++def assemble_checked_artifacts(output_dir, all_files, raw_receipts):
++    output_dir = Path(output_dir)
++    _require(not output_dir.exists(), f'Assembly destination must be new: {output_dir}')
++    output_dir.mkdir(parents=True)
++    for rel, (source, expected_hash) in sorted(all_files.items()):
++        destination = output_dir / rel
++        destination.parent.mkdir(parents=True, exist_ok=True)
++        shutil.copyfile(source, destination)
++        _require(file_hash(source) == file_hash(destination) == expected_hash, f'Copy hash mismatch: {destination}')
++    receipts_dir = output_dir / '_workspace_shard_receipts'
++    _require(not receipts_dir.exists(), 'Reserved receipt directory collision')
++    receipts_dir.mkdir()
++    for i, receipt in enumerate(raw_receipts):
++        destination = receipts_dir / f'{i}.json'
++        shutil.copyfile(receipt, destination)
++        _require(file_hash(receipt) == file_hash(destination), 'Raw receipt hash mismatch')

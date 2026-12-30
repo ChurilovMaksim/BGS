@@ -1,0 +1,47 @@
+{
+  "base_commit": "6ab5b7b4c699cc7fcb945b76cf708ec8d2d87c77",
+  "base_pr": 690,
+  "base_tree": "02faee358f021f7f173b51f2c1d806189f1236f1",
+  "complete_plan_sha256": "6d0fb04a392f3cc67b80b250f931ce8f3ce5664221e01f686107ac75dac7aaf1",
+  "dependent": 2,
+  "files": {
+    "dimension-global/ci-sharding-poc/CI_SHARDING_HANDOFF.md": "e8b3dd25b636c8db5ff6a2e1db68b60248a17c5849835220bd439728923c00d3",
+    "dimension-global/ci-sharding-poc/ci-baseline.yml": "3e72dcd1642a7ce0ffdbfae756871b8e1ce2ee1fd2e7803637310cf1afad7d9c",
+    "dimension-global/ci-sharding-poc/ci-sharding-poc.patch": "6135777ec6b2bfaa52dca65f87fa208e6a84f96510c2dcdec5d395966f648a51",
+    "dimension-global/ci-sharding-poc/compare_exact_plan.py": "b7963632801321f06f25735b069945849ea02192c20b268f9ee2bae39ddcfb44",
+    "dimension-global/ci-sharding-poc/compileall.log": "d2fdd3cde84923a10e9e7a6a39a0725c546375620d7ce62a1216b91af3f78ca0",
+    "dimension-global/ci-sharding-poc/exact-plan-parity-final.log": "73276cdcdea16edca80adedd3a807c439f74c08018043af7b2c16eaf4a0f113a",
+    "dimension-global/ci-sharding-poc/frozen-check-final.log": "523b8ca7883c579fb76a765f0a22490e38e05d7d5cf4ae76d1bc7265741347b3",
+    "dimension-global/ci-sharding-poc/frozen-compile.log": "8a3f4d5425a62689a8e0719343cefe5974b55394445586439b6276caff7a576d",
+    "dimension-global/ci-sharding-poc/real-complete-plan.json": "93d7935c3de732b2d229f408ef5ad70bc3d9beecb048fa4977a09013225dd3a8",
+    "dimension-global/ci-sharding-poc/repository-audit-final.log": "197d1403b25a79462793357cd5700c87217b146eb72d193c7bf74f810018461c",
+    "dimension-global/ci-sharding-poc/targeted-tests-final.log": "52596380c20a420b425a5aff582c1e193f53eb365ce7c4528a9ada0ef591f829",
+    "dimension-global/ci-sharding-poc/text-control-audit-final.log": "1a42505db00fd87b236024ac4a4552838336183bf3a8474b65c43ce47017b0d0",
+    "dimension-global/ci-sharding-poc/workflow-parity-final.log": "e3652a0c88db0f90ccf758192781bc87bc7263209df0f945c00da7ae688d56bb"
+  },
+  "independent_review": "PASS exact corrected commit; real historical/new plans equal, workflow parity, fixtures and adversarial tampering. Full hosted run still required.",
+  "independent_review_files": {
+    "coherent-global/ci-review/adversarial-final-results.txt": "301ff7cbf7cd62794ff96f8b5a74c6669fc7a19642f782c856c630c5bdd8808d",
+    "coherent-global/ci-review/extra-final-results.txt": "a1699e6f062926b0a31e02935d92a5d9a4ae8167a58934aa1bde4a8c23ab9659",
+    "coherent-global/ci-review/real-plan-final-results.txt": "fd6e9a4455865e9e4aeac5f4df698b30952adcb9d5f86a83d5eb579203600680",
+    "coherent-global/ci-review/unit-final-tests.txt": "be1959c7854503cbe963f32abe168f814c49951f0af656012ee27998ccd3b747",
+    "coherent-global/ci-review/workflow-final-results.txt": "5fd4064a847b329892e163587871c87bed3367ceff5b62fe0fbc637219efd004"
+  },
+  "primary": 2400,
+  "prototype_commit": "803104134dc1aef3624ff2c1ef3eb2a2bfdf110f",
+  "prototype_tree": "58a58f985551706f5418871adcf826567857e979",
+  "scope": "Local maintenance PoC only; no hosted verification or publication; no scientific claim.",
+  "shards": [
+    49,
+    372,
+    317,
+    324,
+    320,
+    396,
+    300,
+    324
+  ],
+  "targeted_tests_passed": 37,
+  "unchanged_explicit_replay_groups": 131,
+  "unchanged_other_jobs": 5
+}
