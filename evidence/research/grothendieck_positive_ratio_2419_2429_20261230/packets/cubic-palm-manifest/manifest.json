@@ -1,0 +1,18 @@
+{
+  "source_origin": "actual input and #683 baseline; independent review pending",
+  "dependencies": [
+    "native combined Ward positive cubic Poisson profile companion; standard elementary Poisson and Fourier identities"
+  ],
+  "purpose": "Exact positive cubic triple kernel decomposition and four nonnegative excess defects; sharp in dimension/radius absolute-constant equivalence to ordinary one-body normalized partial-trace HS excess, plus explicit quadratic frequency weight and Gram quadrature norm. This reduces native cubic quota; no actual upper bound on the physical observable, equality or BGS evaluation.",
+  "lean_version": "4.33.1",
+  "lean_formalization_scope": "8 finite Rat identities only, no analytic Fourier or norm argument formalized",
+  "finite_scope": "1680 exact positive triple kernels; 1680 exact harmonic mean lower; 480 exact cubic/Palm/triangle; 480 exact positive Gram/frequency; 36 independent numerical arbitrary-angle integrations; 3 fail-closed guards",
+  "sha256": {
+    "cubic-palm-guard.txt": "9e3d16db6398e9ea3fbc31cb627103a7e22f209f6036149ff343384c3aeeb268",
+    "native_positive_cubic_palm_partial_trace_and_weighted_krylov_gram.md": "a7fcffccb841602ebc3665f22b7e1ca48acb7f94795bd9572353aa05bbf5085c",
+    "NativePositiveCubicPalmGramFinite.lean": "43a641259bcd4feaaf67c0b578f207025bb0a7a249e9a937db6e00aecb26426e",
+    "verify_native_positive_cubic_palm_partial_trace.py": "263841c323dfc2bfd600e1abcd794d310f243e7b5c9b0725efaae7aabe6cb40b",
+    "cubic-palm-lean.txt": "d9454cc83414df530455805e011af671a98ef78136b7b93ce4a4e9b077566617",
+    "cubic-palm-finite.txt": "116349f1e0dcd5bb76b2456d520b7ec10d4a30d9f30113c4c5fc2e57763c44eb"
+  }
+}

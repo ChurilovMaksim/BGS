@@ -253,6 +253,16 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_blaschke_single_radius_criterion',
+    'verify_positive_interior_ratio_criterion',
+    'verify_projected_positive_ratio',
+    'verify_projected_w6_schur_reference_and_fock',
+    'verify_native_raw_box_ward_complete_self_feedback',
+    'verify_native_positive_cubic_palm_partial_trace',
+    'verify_native_static_exterior_partial_trace_cubic_cap',
+    'verify_positive_poisson_screened_ward',
+    'verify_native_weighted_poisson_ward_bilinears',
+    'verify_native_all_higher_positive_poisson_moments_invisible',
     'verify_complete_signed_long_imbalance_calendars',
     'verify_canonical_signed_calendar_variation_floor',
     'verify_every_plateau_test_forced_variation',

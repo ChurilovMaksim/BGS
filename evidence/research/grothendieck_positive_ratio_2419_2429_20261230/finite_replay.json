@@ -1,0 +1,886 @@
+{
+  "scope": "Fresh invocations of each exact source in separate empty directories. Ten independent finite algorithms and ten distinct Lean modules, with the shared full projected Schur/Fock verifier and Lean module tested once. Two explicit-check-only producers are run positive under four optimization modes with byte-identical output and every native adverse control in standard and optimized modes. For assertion-bearing producers all four optimized entry modes refuse and synthetic or native adverse replay fails closed. No convergence theorem inferred from a run.",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "runs": [
+    {
+      "claim": "BGS-TRACE-2419",
+      "path": "computations/verification/verify_blaschke_single_radius_criterion.py",
+      "sha256": "fcd38c550c554844913ddd8e8c22fc69bb8d4aadeb88b1bbe7af643fdd91d532",
+      "mode": "positive",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"cauchy_periodization_checks\": 208, \"fractional_correlation_checks\": 720, \"independent_phase_derivative_quadratures\": 1080, \"max_correlation_error\": 4.940570424066823e-15, \"mean_defect_checks\": 120, \"ordinary_degree_mean_variance_checks\": 30, \"rounded_winding_checks\": 120, \"schur_projection_diagonal_checks\": 1110, \"semigroup_checks\": 32, \"spectra\": 30, \"status\": \"PASS\"}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2419",
+      "path": "computations/verification/verify_blaschke_single_radius_criterion.py",
+      "sha256": "fcd38c550c554844913ddd8e8c22fc69bb8d4aadeb88b1bbe7af643fdd91d532",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_blaschke_single_radius_criterion.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2419",
+      "path": "computations/verification/verify_blaschke_single_radius_criterion.py",
+      "sha256": "fcd38c550c554844913ddd8e8c22fc69bb8d4aadeb88b1bbe7af643fdd91d532",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_blaschke_single_radius_criterion.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2419",
+      "path": "computations/verification/verify_blaschke_single_radius_criterion.py",
+      "sha256": "fcd38c550c554844913ddd8e8c22fc69bb8d4aadeb88b1bbe7af643fdd91d532",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_blaschke_single_radius_criterion.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2419",
+      "path": "computations/verification/verify_blaschke_single_radius_criterion.py",
+      "sha256": "fcd38c550c554844913ddd8e8c22fc69bb8d4aadeb88b1bbe7af643fdd91d532",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_blaschke_single_radius_criterion.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2419",
+      "path": "computations/verification/verify_blaschke_single_radius_criterion.py",
+      "sha256": "fcd38c550c554844913ddd8e8c22fc69bb8d4aadeb88b1bbe7af643fdd91d532",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_blaschke_single_radius_criterion.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2419",
+      "path": "computations/verification/verify_blaschke_single_radius_criterion.py",
+      "sha256": "fcd38c550c554844913ddd8e8c22fc69bb8d4aadeb88b1bbe7af643fdd91d532",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_blaschke_single_radius_criterion.py\", line 138, in <module>\n    if __name__=='__main__': main()\n                             ^^^^^^\n  File \"computations/verification/verify_blaschke_single_radius_criterion.py\", line 134, in main\n    assert abs(a-b)<1e-12, 'deliberately omitted integer winding rounding'\n           ^^^^^^^^^^^^^^\nAssertionError: deliberately omitted integer winding rounding\n"
+    },
+    {
+      "claim": "BGS-TRACE-2419",
+      "path": "formalization/Bgs/NativeBlaschkeSingleRadiusFinite.lean",
+      "sha256": "58b9c59d0e1f924f2f7b300056c3f4bed70bfba8d9e8d8a6608f95d8d3a5d255",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.BlaschkeSingleRadius.windingRounding' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.BlaschkeSingleRadius.meanDefectSplit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.BlaschkeSingleRadius.weightedMeanDefect' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.BlaschkeSingleRadius.centeredSecondMoment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.BlaschkeSingleRadius.pairVarianceAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.BlaschkeSingleRadius.pairVarianceBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.BlaschkeSingleRadius.finiteSurvivalCount' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.BlaschkeSingleRadius.upperTailMass' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2420",
+      "path": "computations/verification/verify_positive_interior_ratio_criterion.py",
+      "sha256": "1b530eb2a8cd379d3c38e40f7aec68740f0debb1ba43f8b672c07dceed0c2127",
+      "mode": "positive",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "PASS: 480 exact-form numeric determinant ratios, 480 kernel integrals, 360 Fourier semigroup interfaces, 120 telescopes, 36 periodic density atom limits; max ratio error 8.55e-15.\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2420",
+      "path": "computations/verification/verify_positive_interior_ratio_criterion.py",
+      "sha256": "1b530eb2a8cd379d3c38e40f7aec68740f0debb1ba43f8b672c07dceed0c2127",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_positive_interior_ratio_criterion.py\", line 4, in <module>\n    if not __debug__: raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2420",
+      "path": "computations/verification/verify_positive_interior_ratio_criterion.py",
+      "sha256": "1b530eb2a8cd379d3c38e40f7aec68740f0debb1ba43f8b672c07dceed0c2127",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_positive_interior_ratio_criterion.py\", line 4, in <module>\n    if not __debug__: raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2420",
+      "path": "computations/verification/verify_positive_interior_ratio_criterion.py",
+      "sha256": "1b530eb2a8cd379d3c38e40f7aec68740f0debb1ba43f8b672c07dceed0c2127",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_positive_interior_ratio_criterion.py\", line 4, in <module>\n    if not __debug__: raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2420",
+      "path": "computations/verification/verify_positive_interior_ratio_criterion.py",
+      "sha256": "1b530eb2a8cd379d3c38e40f7aec68740f0debb1ba43f8b672c07dceed0c2127",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_positive_interior_ratio_criterion.py\", line 4, in <module>\n    if not __debug__: raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2420",
+      "path": "computations/verification/verify_positive_interior_ratio_criterion.py",
+      "sha256": "1b530eb2a8cd379d3c38e40f7aec68740f0debb1ba43f8b672c07dceed0c2127",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_positive_interior_ratio_criterion.py\", line 4, in <module>\n    if not __debug__: raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2420",
+      "path": "computations/verification/verify_positive_interior_ratio_criterion.py",
+      "sha256": "1b530eb2a8cd379d3c38e40f7aec68740f0debb1ba43f8b672c07dceed0c2127",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_positive_interior_ratio_criterion.py\", line 5, in <module>\n    assert False, \"injected false predicate\"\n           ^^^^^\nAssertionError: injected false predicate\n"
+    },
+    {
+      "claim": "BGS-TRACE-2420",
+      "path": "formalization/Bgs/NativePositiveInteriorRatioFinite.lean",
+      "sha256": "c882684e1283df945d3a1239c489875f95227c7f2c8e10a1450e6d162234821e",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativePositiveInteriorRatioFinite.circleRatioDifference' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePositiveInteriorRatioFinite.circleRatioOrder' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePositiveInteriorRatioFinite.denominatorDifference' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePositiveInteriorRatioFinite.differenceLink' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePositiveInteriorRatioFinite.telescopeExact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePositiveInteriorRatioFinite.atomDifference' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2421",
+      "path": "computations/verification/verify_projected_positive_ratio.py",
+      "sha256": "4ae0c8fd6455bdc633864afa3540f1b92e12cbeb72a4ec3b7fd88a94a7c1fc37",
+      "mode": "positive",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "PASS: 1342 exact shifted references, 32144 clock coefficient comparisons, 372 exact Jacobi-Trudi hook/nonhook checks, 12 numeric CUE limit controls.\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2421",
+      "path": "computations/verification/verify_projected_positive_ratio.py",
+      "sha256": "4ae0c8fd6455bdc633864afa3540f1b92e12cbeb72a4ec3b7fd88a94a7c1fc37",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_projected_positive_ratio.py\", line 4, in <module>\n    if not __debug__: raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2421",
+      "path": "computations/verification/verify_projected_positive_ratio.py",
+      "sha256": "4ae0c8fd6455bdc633864afa3540f1b92e12cbeb72a4ec3b7fd88a94a7c1fc37",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_projected_positive_ratio.py\", line 4, in <module>\n    if not __debug__: raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2421",
+      "path": "computations/verification/verify_projected_positive_ratio.py",
+      "sha256": "4ae0c8fd6455bdc633864afa3540f1b92e12cbeb72a4ec3b7fd88a94a7c1fc37",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_projected_positive_ratio.py\", line 4, in <module>\n    if not __debug__: raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2421",
+      "path": "computations/verification/verify_projected_positive_ratio.py",
+      "sha256": "4ae0c8fd6455bdc633864afa3540f1b92e12cbeb72a4ec3b7fd88a94a7c1fc37",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_projected_positive_ratio.py\", line 4, in <module>\n    if not __debug__: raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2421",
+      "path": "computations/verification/verify_projected_positive_ratio.py",
+      "sha256": "4ae0c8fd6455bdc633864afa3540f1b92e12cbeb72a4ec3b7fd88a94a7c1fc37",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_projected_positive_ratio.py\", line 4, in <module>\n    if not __debug__: raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2421",
+      "path": "computations/verification/verify_projected_positive_ratio.py",
+      "sha256": "4ae0c8fd6455bdc633864afa3540f1b92e12cbeb72a4ec3b7fd88a94a7c1fc37",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_projected_positive_ratio.py\", line 5, in <module>\n    assert False, \"injected false predicate\"\n           ^^^^^\nAssertionError: injected false predicate\n"
+    },
+    {
+      "claim": "BGS-TRACE-2421",
+      "path": "formalization/Bgs/NativeProjectedPositiveRatioFinite.lean",
+      "sha256": "d72b698446ed75e49232fc13d2c6f79f4dcffe8fd551388e531fd51b236f5c8f",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativeProjectedPositiveRatioFinite.finiteGeom' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeProjectedPositiveRatioFinite.fourSignSeam' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeProjectedPositiveRatioFinite.reflectedPower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeProjectedPositiveRatioFinite.ratioPrefactor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeProjectedPositiveRatioFinite.hookTwoTerm' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2422",
+      "path": "computations/verification/verify_projected_w6_schur_reference_and_fock.py",
+      "sha256": "a7dc3f5085ab63c41e982a4c8296ae639117a76c9c914e6fa8b6cf1cd7eab94e",
+      "mode": "positive",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"boundary_crossing_checks\": 44752, \"correlated_taylor_checks\": 1000, \"exact_giambelli_checks\": 332, \"exact_partial_fraction_checks\": 108, \"factorial_tilt_checks\": 1100, \"finite_cauchy_binet_checks\": 20, \"max_N_scaled_reference_error\": 0.0018022863949606754, \"microscopic_reference_checks\": 27, \"multinomial_moment_checks\": 540, \"pair_annihilation_checks\": 2273, \"rank_checks\": 4, \"rank_preserving_maya_checks\": 26347, \"status\": \"PASS\"}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2422",
+      "path": "computations/verification/verify_projected_w6_schur_reference_and_fock.py",
+      "sha256": "a7dc3f5085ab63c41e982a4c8296ae639117a76c9c914e6fa8b6cf1cd7eab94e",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_projected_w6_schur_reference_and_fock.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2422",
+      "path": "computations/verification/verify_projected_w6_schur_reference_and_fock.py",
+      "sha256": "a7dc3f5085ab63c41e982a4c8296ae639117a76c9c914e6fa8b6cf1cd7eab94e",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_projected_w6_schur_reference_and_fock.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2422",
+      "path": "computations/verification/verify_projected_w6_schur_reference_and_fock.py",
+      "sha256": "a7dc3f5085ab63c41e982a4c8296ae639117a76c9c914e6fa8b6cf1cd7eab94e",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_projected_w6_schur_reference_and_fock.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2422",
+      "path": "computations/verification/verify_projected_w6_schur_reference_and_fock.py",
+      "sha256": "a7dc3f5085ab63c41e982a4c8296ae639117a76c9c914e6fa8b6cf1cd7eab94e",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_projected_w6_schur_reference_and_fock.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2422",
+      "path": "computations/verification/verify_projected_w6_schur_reference_and_fock.py",
+      "sha256": "a7dc3f5085ab63c41e982a4c8296ae639117a76c9c914e6fa8b6cf1cd7eab94e",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_projected_w6_schur_reference_and_fock.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2422",
+      "path": "computations/verification/verify_projected_w6_schur_reference_and_fock.py",
+      "sha256": "a7dc3f5085ab63c41e982a4c8296ae639117a76c9c914e6fa8b6cf1cd7eab94e",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_projected_w6_schur_reference_and_fock.py\", line 211, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_projected_w6_schur_reference_and_fock.py\", line 207, in main\n    assert frobenius((3,2,1))[1][0]<2, 'corrupted leg cutoff (length 3 has leg 2)'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: corrupted leg cutoff (length 3 has leg 2)\n"
+    },
+    {
+      "claim": "BGS-TRACE-2422",
+      "path": "formalization/Bgs/NativeProjectedW6SchurFockFinite.lean",
+      "sha256": "efea7641ed708cdf006fd28132698d4e6958635d6184785644d54d279960adbb",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "formalization/Bgs/NativeProjectedW6SchurFockFinite.lean:44:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'Bgs.ProjectedSchurFock.singleFactorTelescoping' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ProjectedSchurFock.singleHookFactor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ProjectedSchurFock.oppositeRadii' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ProjectedSchurFock.finiteDiagonalCauchy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ProjectedSchurFock.noCollisionFactor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ProjectedSchurFock.normalizedProductBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ProjectedSchurFock.forcedNegativeMatched' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ProjectedSchurFock.relativeCancellation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ProjectedSchurFock.restrictedIndexCount' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2424",
+      "path": "computations/verification/verify_native_raw_box_ward_complete_self_feedback.py",
+      "sha256": "97ff0aa3e2ffb9fd89a11506bef3c0beaf3bf531bb35986cc02b8d6304d5fe9b",
+      "mode": "positive",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"canonical_gain_margins\": [\n    \"1/25\",\n    \"9/25\"\n  ],\n  \"constant_tail_and_full_imprimitive_sum_cases\": 4830,\n  \"exact_raw_triangle_feedback_difference_cases\": 419710,\n  \"full_own_clock_complex_exact_arrays\": 4830,\n  \"matched_raw_pressure_shift_weight_cases\": 11737,\n  \"scope\": \"exact finite rational algebra; not physical earlier-sector cancellation\",\n  \"strictly_shorter_two_single_raw_vector_cases\": 419710\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2424",
+      "path": "computations/verification/verify_native_raw_box_ward_complete_self_feedback.py",
+      "sha256": "97ff0aa3e2ffb9fd89a11506bef3c0beaf3bf531bb35986cc02b8d6304d5fe9b",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_raw_box_ward_complete_self_feedback.py\", line 6, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2424",
+      "path": "computations/verification/verify_native_raw_box_ward_complete_self_feedback.py",
+      "sha256": "97ff0aa3e2ffb9fd89a11506bef3c0beaf3bf531bb35986cc02b8d6304d5fe9b",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_raw_box_ward_complete_self_feedback.py\", line 6, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2424",
+      "path": "computations/verification/verify_native_raw_box_ward_complete_self_feedback.py",
+      "sha256": "97ff0aa3e2ffb9fd89a11506bef3c0beaf3bf531bb35986cc02b8d6304d5fe9b",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_raw_box_ward_complete_self_feedback.py\", line 6, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2424",
+      "path": "computations/verification/verify_native_raw_box_ward_complete_self_feedback.py",
+      "sha256": "97ff0aa3e2ffb9fd89a11506bef3c0beaf3bf531bb35986cc02b8d6304d5fe9b",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_raw_box_ward_complete_self_feedback.py\", line 6, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2424",
+      "path": "computations/verification/verify_native_raw_box_ward_complete_self_feedback.py",
+      "sha256": "97ff0aa3e2ffb9fd89a11506bef3c0beaf3bf531bb35986cc02b8d6304d5fe9b",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_native_raw_box_ward_complete_self_feedback.py\", line 6, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2424",
+      "path": "computations/verification/verify_native_raw_box_ward_complete_self_feedback.py",
+      "sha256": "97ff0aa3e2ffb9fd89a11506bef3c0beaf3bf531bb35986cc02b8d6304d5fe9b",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_raw_box_ward_complete_self_feedback.py\", line 7, in <module>\n    assert False, \"injected false predicate\"\n           ^^^^^\nAssertionError: injected false predicate\n"
+    },
+    {
+      "claim": "BGS-TRACE-2424",
+      "path": "formalization/Bgs/NativeRawBoxWardCompleteSelfFeedbackFinite.lean",
+      "sha256": "2f680d2956601c944a04e30a1866788ca792d35b3365305d980fb1c30aa91eb9",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativeRawBoxWardCompleteSelfFeedbackFinite.maximal_period_own_pair' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeRawBoxWardCompleteSelfFeedbackFinite.own_clock_projection' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeRawBoxWardCompleteSelfFeedbackFinite.complete_earlier_gain' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeRawBoxWardCompleteSelfFeedbackFinite.centered_current_own_flux' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeRawBoxWardCompleteSelfFeedbackFinite.raw_matched_shift_weight' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeRawBoxWardCompleteSelfFeedbackFinite.raw_Ward_offset_elimination' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeRawBoxWardCompleteSelfFeedbackFinite.raw_triangle_pair_difference' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeRawBoxWardCompleteSelfFeedbackFinite.raw_triangle_Ward_difference' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeRawBoxWardCompleteSelfFeedbackFinite.full_gain_on_canonical' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2425",
+      "path": "computations/verification/verify_native_positive_cubic_palm_partial_trace.py",
+      "sha256": "263841c323dfc2bfd600e1abcd794d310f243e7b5c9b0725efaae7aabe6cb40b",
+      "mode": "positive",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "PASS: 1680 exact positive triple kernels; 1680 exact harmonic-mean lower bounds; 480 exact cubic/Palm/triangle comparisons; 480 exact positive Gram/frequency decomposition controls; 36 independent numerical arbitrary-angle Poisson integrations.\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2425",
+      "path": "computations/verification/verify_native_positive_cubic_palm_partial_trace.py",
+      "sha256": "263841c323dfc2bfd600e1abcd794d310f243e7b5c9b0725efaae7aabe6cb40b",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_positive_cubic_palm_partial_trace.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2425",
+      "path": "computations/verification/verify_native_positive_cubic_palm_partial_trace.py",
+      "sha256": "263841c323dfc2bfd600e1abcd794d310f243e7b5c9b0725efaae7aabe6cb40b",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_positive_cubic_palm_partial_trace.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2425",
+      "path": "computations/verification/verify_native_positive_cubic_palm_partial_trace.py",
+      "sha256": "263841c323dfc2bfd600e1abcd794d310f243e7b5c9b0725efaae7aabe6cb40b",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_positive_cubic_palm_partial_trace.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2425",
+      "path": "computations/verification/verify_native_positive_cubic_palm_partial_trace.py",
+      "sha256": "263841c323dfc2bfd600e1abcd794d310f243e7b5c9b0725efaae7aabe6cb40b",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_positive_cubic_palm_partial_trace.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2425",
+      "path": "computations/verification/verify_native_positive_cubic_palm_partial_trace.py",
+      "sha256": "263841c323dfc2bfd600e1abcd794d310f243e7b5c9b0725efaae7aabe6cb40b",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_native_positive_cubic_palm_partial_trace.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2425",
+      "path": "computations/verification/verify_native_positive_cubic_palm_partial_trace.py",
+      "sha256": "263841c323dfc2bfd600e1abcd794d310f243e7b5c9b0725efaae7aabe6cb40b",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_positive_cubic_palm_partial_trace.py\", line 7, in <module>\n    assert False, \"injected false predicate\"\n           ^^^^^\nAssertionError: injected false predicate\n"
+    },
+    {
+      "claim": "BGS-TRACE-2425",
+      "path": "formalization/Bgs/NativePositiveCubicPalmGramFinite.lean",
+      "sha256": "43a641259bcd4feaaf67c0b578f207025bb0a7a249e9a937db6e00aecb26426e",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativePositiveCubicPalmGramFinite.polynomialFactor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePositiveCubicPalmGramFinite.baselineNumerator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePositiveCubicPalmGramFinite.centeredCube' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePositiveCubicPalmGramFinite.positiveSplit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePositiveCubicPalmGramFinite.denominatorSum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePositiveCubicPalmGramFinite.threeRegion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePositiveCubicPalmGramFinite.palmThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePositiveCubicPalmGramFinite.excessBudget' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2426",
+      "path": "computations/verification/verify_native_static_exterior_partial_trace_cubic_cap.py",
+      "sha256": "1ba8106381c7aa30c63b7d83ac0b31aea3fd9677ddd9b28f0f361cd4d71595ef",
+      "mode": "positive",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "PASS: 16 toy tensor-unitary static apertures, 64 exact-in-model flat physical partial-trace checks (numeric), 64 radial rank-factor and flat resolvent block controls, 64 symmetric CP trace-ideal comparisons.\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2426",
+      "path": "computations/verification/verify_native_static_exterior_partial_trace_cubic_cap.py",
+      "sha256": "1ba8106381c7aa30c63b7d83ac0b31aea3fd9677ddd9b28f0f361cd4d71595ef",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_static_exterior_partial_trace_cubic_cap.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2426",
+      "path": "computations/verification/verify_native_static_exterior_partial_trace_cubic_cap.py",
+      "sha256": "1ba8106381c7aa30c63b7d83ac0b31aea3fd9677ddd9b28f0f361cd4d71595ef",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_static_exterior_partial_trace_cubic_cap.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2426",
+      "path": "computations/verification/verify_native_static_exterior_partial_trace_cubic_cap.py",
+      "sha256": "1ba8106381c7aa30c63b7d83ac0b31aea3fd9677ddd9b28f0f361cd4d71595ef",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_static_exterior_partial_trace_cubic_cap.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2426",
+      "path": "computations/verification/verify_native_static_exterior_partial_trace_cubic_cap.py",
+      "sha256": "1ba8106381c7aa30c63b7d83ac0b31aea3fd9677ddd9b28f0f361cd4d71595ef",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_static_exterior_partial_trace_cubic_cap.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2426",
+      "path": "computations/verification/verify_native_static_exterior_partial_trace_cubic_cap.py",
+      "sha256": "1ba8106381c7aa30c63b7d83ac0b31aea3fd9677ddd9b28f0f361cd4d71595ef",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_native_static_exterior_partial_trace_cubic_cap.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2426",
+      "path": "computations/verification/verify_native_static_exterior_partial_trace_cubic_cap.py",
+      "sha256": "1ba8106381c7aa30c63b7d83ac0b31aea3fd9677ddd9b28f0f361cd4d71595ef",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_static_exterior_partial_trace_cubic_cap.py\", line 7, in <module>\n    assert False, \"injected false predicate\"\n           ^^^^^\nAssertionError: injected false predicate\n"
+    },
+    {
+      "claim": "BGS-TRACE-2426",
+      "path": "formalization/Bgs/NativeStaticExteriorPartialTraceCubicFinite.lean",
+      "sha256": "f62dc8a955803085484ce853a371c8c1160e449cafbebd69ebbcf2a27c23629a",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativeStaticExteriorPartialTraceCubicFinite.radialFactor' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeStaticExteriorPartialTraceCubicFinite.resolventFactor' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeStaticExteriorPartialTraceCubicFinite.projectionSquare' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeStaticExteriorPartialTraceCubicFinite.threeErrors' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeStaticExteriorPartialTraceCubicFinite.cpTriangle' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeStaticExteriorPartialTraceCubicFinite.normalization' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeStaticExteriorPartialTraceCubicFinite.symmetricRoot' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeStaticExteriorPartialTraceCubicFinite.energyError' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2427",
+      "path": "computations/verification/verify_positive_poisson_screened_ward.py",
+      "sha256": "adcf1c8a49a6777cd7d68a105edfb161141af4ad3e75900a9c9ba5aa7ba23ae3",
+      "mode": "positive",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"approximation\": [\n    {\n      \"height\": 0.4,\n      \"sampled_weighted_C1_error\": 4.613494544052953\n    },\n    {\n      \"height\": 0.2,\n      \"sampled_weighted_C1_error\": 3.0625849059430665\n    },\n    {\n      \"height\": 0.1,\n      \"sampled_weighted_C1_error\": 1.8154743235032704\n    },\n    {\n      \"height\": 0.05,\n      \"sampled_weighted_C1_error\": 1.0365752620692157\n    }\n  ],\n  \"center\": 700,\n  \"exact_scalar\": 500,\n  \"kernel\": [\n    {\n      \"N\": 5,\n      \"height\": 0.2,\n      \"normalized_max\": 0.7743723339964819,\n      \"pairs\": 5300,\n      \"t\": 0\n    },\n    {\n      \"N\": 5,\n      \"height\": 1,\n      \"normalized_max\": 0.5652551106234779,\n      \"pairs\": 5300,\n      \"t\": 1\n    },\n    {\n      \"N\": 5,\n      \"height\": 2.1,\n      \"normalized_max\": 0.5168369288598745,\n      \"pairs\": 5300,\n      \"t\": -1.3\n    },\n    {\n      \"N\": 5,\n      \"height\": 0.3,\n      \"normalized_max\": 0.8713120871588141,\n      \"pairs\": 5300,\n      \"t\": 2.2\n    },\n    {\n      \"N\": 11,\n      \"height\": 0.2,\n      \"normalized_max\": 0.7705576705681134,\n      \"pairs\": 5300,\n      \"t\": 0\n    },\n    {\n      \"N\": 11,\n      \"height\": 1,\n      \"normalized_max\": 0.42107517978057574,\n      \"pairs\": 5300,\n      \"t\": 1\n    },\n    {\n      \"N\": 11,\n      \"height\": 2.1,\n      \"normalized_max\": 0.4180791380804375,\n      \"pairs\": 5300,\n      \"t\": -1.3\n    },\n    {\n      \"N\": 11,\n      \"height\": 0.3,\n      \"normalized_max\": 0.7966514078871301,\n      \"pairs\": 5300,\n      \"t\": 2.2\n    },\n    {\n      \"N\": 101,\n      \"height\": 0.2,\n      \"normalized_max\": 0.7125522884200483,\n      \"pairs\": 5300,\n      \"t\": 0\n    },\n    {\n      \"N\": 101,\n      \"height\": 1,\n      \"normalized_max\": 0.4053695676889021,\n      \"pairs\": 5300,\n      \"t\": 1\n    },\n    {\n      \"N\": 101,\n      \"height\": 2.1,\n      \"normalized_max\": 0.38163167666088094,\n      \"pairs\": 5300,\n      \"t\": -1.3\n    },\n    {\n      \"N\": 101,\n      \"height\": 0.3,\n      \"normalized_max\": 0.6850665778560577,\n      \"pairs\": 5300,\n      \"t\": 2.2\n    },\n    {\n      \"N\": 1001,\n      \"height\": 0.2,\n      \"normalized_max\": 0.017783538075215512,\n      \"pairs\": 5300,\n      \"t\": 0\n    },\n    {\n      \"N\": 1001,\n      \"height\": 1,\n      \"normalized_max\": 0.061741759883725635,\n      \"pairs\": 5300,\n      \"t\": 1\n    },\n    {\n      \"N\": 1001,\n      \"height\": 2.1,\n      \"normalized_max\": 0.21296282169997155,\n      \"pairs\": 5300,\n      \"t\": -1.3\n    },\n    {\n      \"N\": 1001,\n      \"height\": 0.3,\n      \"normalized_max\": 0.03194403949232102,\n      \"pairs\": 5300,\n      \"t\": 2.2\n    }\n  ],\n  \"literal_native\": [\n    {\n      \"N\": 3,\n      \"error\": \"1.046436210280403120925094801304938622545083613424193110243340310572173433752506893013410664544835232222763e-104\",\n      \"height\": \"0.7\"\n    },\n    {\n      \"N\": 3,\n      \"error\": \"7.303252717581980114789724134107384136512562718689681081906645917534960423064371024156095262969162558221365e-105\",\n      \"height\": \"1.3\"\n    },\n    {\n      \"N\": 5,\n      \"error\": \"2.180075438084173168593947502718622130302257527967068979673625647025361320317722693777938884468406733797423e-105\",\n      \"height\": \"0.7\"\n    },\n    {\n      \"N\": 5,\n      \"error\": \"3.270113157126259752890921254077933195453386291950603469510438470538041980476584040666908326702610100696134e-106\",\n      \"height\": \"1.3\"\n    },\n    {\n      \"N\": 7,\n      \"error\": \"2.834098069509425119172131753534208769392934786357189673575713341132969716413039501911320549808928753936649e-104\",\n      \"height\": \"0.7\"\n    },\n    {\n      \"N\": 7,\n      \"error\": \"7.630264033294606090078816259515177456057901347884741428857689764588764621112029428222786095639423568290979e-106\",\n      \"height\": \"1.3\"\n    },\n    {\n      \"N\": 9,\n      \"error\": \"1.39524828037387082790012640173991816339344481789892414699112041409623124500334252401788088605978030963035e-104\",\n      \"height\": \"0.7\"\n    },\n    {\n      \"N\": 9,\n      \"error\": \"8.72030175233669267437579001087448852120903011186827591869450258810144528127089077511175553787362693518969e-106\",\n      \"height\": \"1.3\"\n    },\n    {\n      \"N\": 11,\n      \"error\": \"6.976241401869354139500632008699590816967224089494620734955602070481156225016712620089404430298901548151752e-105\",\n      \"height\": \"0.7\"\n    },\n    {\n      \"N\": 11,\n      \"error\": \"2.180075438084173168593947502718622130302257527967068979673625647025361320317722693777938884468406733797423e-105\",\n      \"height\": \"1.3\"\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2427",
+      "path": "computations/verification/verify_positive_poisson_screened_ward.py",
+      "sha256": "adcf1c8a49a6777cd7d68a105edfb161141af4ad3e75900a9c9ba5aa7ba23ae3",
+      "mode": "explicit-O",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"approximation\": [\n    {\n      \"height\": 0.4,\n      \"sampled_weighted_C1_error\": 4.613494544052953\n    },\n    {\n      \"height\": 0.2,\n      \"sampled_weighted_C1_error\": 3.0625849059430665\n    },\n    {\n      \"height\": 0.1,\n      \"sampled_weighted_C1_error\": 1.8154743235032704\n    },\n    {\n      \"height\": 0.05,\n      \"sampled_weighted_C1_error\": 1.0365752620692157\n    }\n  ],\n  \"center\": 700,\n  \"exact_scalar\": 500,\n  \"kernel\": [\n    {\n      \"N\": 5,\n      \"height\": 0.2,\n      \"normalized_max\": 0.7743723339964819,\n      \"pairs\": 5300,\n      \"t\": 0\n    },\n    {\n      \"N\": 5,\n      \"height\": 1,\n      \"normalized_max\": 0.5652551106234779,\n      \"pairs\": 5300,\n      \"t\": 1\n    },\n    {\n      \"N\": 5,\n      \"height\": 2.1,\n      \"normalized_max\": 0.5168369288598745,\n      \"pairs\": 5300,\n      \"t\": -1.3\n    },\n    {\n      \"N\": 5,\n      \"height\": 0.3,\n      \"normalized_max\": 0.8713120871588141,\n      \"pairs\": 5300,\n      \"t\": 2.2\n    },\n    {\n      \"N\": 11,\n      \"height\": 0.2,\n      \"normalized_max\": 0.7705576705681134,\n      \"pairs\": 5300,\n      \"t\": 0\n    },\n    {\n      \"N\": 11,\n      \"height\": 1,\n      \"normalized_max\": 0.42107517978057574,\n      \"pairs\": 5300,\n      \"t\": 1\n    },\n    {\n      \"N\": 11,\n      \"height\": 2.1,\n      \"normalized_max\": 0.4180791380804375,\n      \"pairs\": 5300,\n      \"t\": -1.3\n    },\n    {\n      \"N\": 11,\n      \"height\": 0.3,\n      \"normalized_max\": 0.7966514078871301,\n      \"pairs\": 5300,\n      \"t\": 2.2\n    },\n    {\n      \"N\": 101,\n      \"height\": 0.2,\n      \"normalized_max\": 0.7125522884200483,\n      \"pairs\": 5300,\n      \"t\": 0\n    },\n    {\n      \"N\": 101,\n      \"height\": 1,\n      \"normalized_max\": 0.4053695676889021,\n      \"pairs\": 5300,\n      \"t\": 1\n    },\n    {\n      \"N\": 101,\n      \"height\": 2.1,\n      \"normalized_max\": 0.38163167666088094,\n      \"pairs\": 5300,\n      \"t\": -1.3\n    },\n    {\n      \"N\": 101,\n      \"height\": 0.3,\n      \"normalized_max\": 0.6850665778560577,\n      \"pairs\": 5300,\n      \"t\": 2.2\n    },\n    {\n      \"N\": 1001,\n      \"height\": 0.2,\n      \"normalized_max\": 0.017783538075215512,\n      \"pairs\": 5300,\n      \"t\": 0\n    },\n    {\n      \"N\": 1001,\n      \"height\": 1,\n      \"normalized_max\": 0.061741759883725635,\n      \"pairs\": 5300,\n      \"t\": 1\n    },\n    {\n      \"N\": 1001,\n      \"height\": 2.1,\n      \"normalized_max\": 0.21296282169997155,\n      \"pairs\": 5300,\n      \"t\": -1.3\n    },\n    {\n      \"N\": 1001,\n      \"height\": 0.3,\n      \"normalized_max\": 0.03194403949232102,\n      \"pairs\": 5300,\n      \"t\": 2.2\n    }\n  ],\n  \"literal_native\": [\n    {\n      \"N\": 3,\n      \"error\": \"1.046436210280403120925094801304938622545083613424193110243340310572173433752506893013410664544835232222763e-104\",\n      \"height\": \"0.7\"\n    },\n    {\n      \"N\": 3,\n      \"error\": \"7.303252717581980114789724134107384136512562718689681081906645917534960423064371024156095262969162558221365e-105\",\n      \"height\": \"1.3\"\n    },\n    {\n      \"N\": 5,\n      \"error\": \"2.180075438084173168593947502718622130302257527967068979673625647025361320317722693777938884468406733797423e-105\",\n      \"height\": \"0.7\"\n    },\n    {\n      \"N\": 5,\n      \"error\": \"3.270113157126259752890921254077933195453386291950603469510438470538041980476584040666908326702610100696134e-106\",\n      \"height\": \"1.3\"\n    },\n    {\n      \"N\": 7,\n      \"error\": \"2.834098069509425119172131753534208769392934786357189673575713341132969716413039501911320549808928753936649e-104\",\n      \"height\": \"0.7\"\n    },\n    {\n      \"N\": 7,\n      \"error\": \"7.630264033294606090078816259515177456057901347884741428857689764588764621112029428222786095639423568290979e-106\",\n      \"height\": \"1.3\"\n    },\n    {\n      \"N\": 9,\n      \"error\": \"1.39524828037387082790012640173991816339344481789892414699112041409623124500334252401788088605978030963035e-104\",\n      \"height\": \"0.7\"\n    },\n    {\n      \"N\": 9,\n      \"error\": \"8.72030175233669267437579001087448852120903011186827591869450258810144528127089077511175553787362693518969e-106\",\n      \"height\": \"1.3\"\n    },\n    {\n      \"N\": 11,\n      \"error\": \"6.976241401869354139500632008699590816967224089494620734955602070481156225016712620089404430298901548151752e-105\",\n      \"height\": \"0.7\"\n    },\n    {\n      \"N\": 11,\n      \"error\": \"2.180075438084173168593947502718622130302257527967068979673625647025361320317722693777938884468406733797423e-105\",\n      \"height\": \"1.3\"\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2427",
+      "path": "computations/verification/verify_positive_poisson_screened_ward.py",
+      "sha256": "adcf1c8a49a6777cd7d68a105edfb161141af4ad3e75900a9c9ba5aa7ba23ae3",
+      "mode": "explicit-OO",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"approximation\": [\n    {\n      \"height\": 0.4,\n      \"sampled_weighted_C1_error\": 4.613494544052953\n    },\n    {\n      \"height\": 0.2,\n      \"sampled_weighted_C1_error\": 3.0625849059430665\n    },\n    {\n      \"height\": 0.1,\n      \"sampled_weighted_C1_error\": 1.8154743235032704\n    },\n    {\n      \"height\": 0.05,\n      \"sampled_weighted_C1_error\": 1.0365752620692157\n    }\n  ],\n  \"center\": 700,\n  \"exact_scalar\": 500,\n  \"kernel\": [\n    {\n      \"N\": 5,\n      \"height\": 0.2,\n      \"normalized_max\": 0.7743723339964819,\n      \"pairs\": 5300,\n      \"t\": 0\n    },\n    {\n      \"N\": 5,\n      \"height\": 1,\n      \"normalized_max\": 0.5652551106234779,\n      \"pairs\": 5300,\n      \"t\": 1\n    },\n    {\n      \"N\": 5,\n      \"height\": 2.1,\n      \"normalized_max\": 0.5168369288598745,\n      \"pairs\": 5300,\n      \"t\": -1.3\n    },\n    {\n      \"N\": 5,\n      \"height\": 0.3,\n      \"normalized_max\": 0.8713120871588141,\n      \"pairs\": 5300,\n      \"t\": 2.2\n    },\n    {\n      \"N\": 11,\n      \"height\": 0.2,\n      \"normalized_max\": 0.7705576705681134,\n      \"pairs\": 5300,\n      \"t\": 0\n    },\n    {\n      \"N\": 11,\n      \"height\": 1,\n      \"normalized_max\": 0.42107517978057574,\n      \"pairs\": 5300,\n      \"t\": 1\n    },\n    {\n      \"N\": 11,\n      \"height\": 2.1,\n      \"normalized_max\": 0.4180791380804375,\n      \"pairs\": 5300,\n      \"t\": -1.3\n    },\n    {\n      \"N\": 11,\n      \"height\": 0.3,\n      \"normalized_max\": 0.7966514078871301,\n      \"pairs\": 5300,\n      \"t\": 2.2\n    },\n    {\n      \"N\": 101,\n      \"height\": 0.2,\n      \"normalized_max\": 0.7125522884200483,\n      \"pairs\": 5300,\n      \"t\": 0\n    },\n    {\n      \"N\": 101,\n      \"height\": 1,\n      \"normalized_max\": 0.4053695676889021,\n      \"pairs\": 5300,\n      \"t\": 1\n    },\n    {\n      \"N\": 101,\n      \"height\": 2.1,\n      \"normalized_max\": 0.38163167666088094,\n      \"pairs\": 5300,\n      \"t\": -1.3\n    },\n    {\n      \"N\": 101,\n      \"height\": 0.3,\n      \"normalized_max\": 0.6850665778560577,\n      \"pairs\": 5300,\n      \"t\": 2.2\n    },\n    {\n      \"N\": 1001,\n      \"height\": 0.2,\n      \"normalized_max\": 0.017783538075215512,\n      \"pairs\": 5300,\n      \"t\": 0\n    },\n    {\n      \"N\": 1001,\n      \"height\": 1,\n      \"normalized_max\": 0.061741759883725635,\n      \"pairs\": 5300,\n      \"t\": 1\n    },\n    {\n      \"N\": 1001,\n      \"height\": 2.1,\n      \"normalized_max\": 0.21296282169997155,\n      \"pairs\": 5300,\n      \"t\": -1.3\n    },\n    {\n      \"N\": 1001,\n      \"height\": 0.3,\n      \"normalized_max\": 0.03194403949232102,\n      \"pairs\": 5300,\n      \"t\": 2.2\n    }\n  ],\n  \"literal_native\": [\n    {\n      \"N\": 3,\n      \"error\": \"1.046436210280403120925094801304938622545083613424193110243340310572173433752506893013410664544835232222763e-104\",\n      \"height\": \"0.7\"\n    },\n    {\n      \"N\": 3,\n      \"error\": \"7.303252717581980114789724134107384136512562718689681081906645917534960423064371024156095262969162558221365e-105\",\n      \"height\": \"1.3\"\n    },\n    {\n      \"N\": 5,\n      \"error\": \"2.180075438084173168593947502718622130302257527967068979673625647025361320317722693777938884468406733797423e-105\",\n      \"height\": \"0.7\"\n    },\n    {\n      \"N\": 5,\n      \"error\": \"3.270113157126259752890921254077933195453386291950603469510438470538041980476584040666908326702610100696134e-106\",\n      \"height\": \"1.3\"\n    },\n    {\n      \"N\": 7,\n      \"error\": \"2.834098069509425119172131753534208769392934786357189673575713341132969716413039501911320549808928753936649e-104\",\n      \"height\": \"0.7\"\n    },\n    {\n      \"N\": 7,\n      \"error\": \"7.630264033294606090078816259515177456057901347884741428857689764588764621112029428222786095639423568290979e-106\",\n      \"height\": \"1.3\"\n    },\n    {\n      \"N\": 9,\n      \"error\": \"1.39524828037387082790012640173991816339344481789892414699112041409623124500334252401788088605978030963035e-104\",\n      \"height\": \"0.7\"\n    },\n    {\n      \"N\": 9,\n      \"error\": \"8.72030175233669267437579001087448852120903011186827591869450258810144528127089077511175553787362693518969e-106\",\n      \"height\": \"1.3\"\n    },\n    {\n      \"N\": 11,\n      \"error\": \"6.976241401869354139500632008699590816967224089494620734955602070481156225016712620089404430298901548151752e-105\",\n      \"height\": \"0.7\"\n    },\n    {\n      \"N\": 11,\n      \"error\": \"2.180075438084173168593947502718622130302257527967068979673625647025361320317722693777938884468406733797423e-105\",\n      \"height\": \"1.3\"\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2427",
+      "path": "computations/verification/verify_positive_poisson_screened_ward.py",
+      "sha256": "adcf1c8a49a6777cd7d68a105edfb161141af4ad3e75900a9c9ba5aa7ba23ae3",
+      "mode": "explicit-env1",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"approximation\": [\n    {\n      \"height\": 0.4,\n      \"sampled_weighted_C1_error\": 4.613494544052953\n    },\n    {\n      \"height\": 0.2,\n      \"sampled_weighted_C1_error\": 3.0625849059430665\n    },\n    {\n      \"height\": 0.1,\n      \"sampled_weighted_C1_error\": 1.8154743235032704\n    },\n    {\n      \"height\": 0.05,\n      \"sampled_weighted_C1_error\": 1.0365752620692157\n    }\n  ],\n  \"center\": 700,\n  \"exact_scalar\": 500,\n  \"kernel\": [\n    {\n      \"N\": 5,\n      \"height\": 0.2,\n      \"normalized_max\": 0.7743723339964819,\n      \"pairs\": 5300,\n      \"t\": 0\n    },\n    {\n      \"N\": 5,\n      \"height\": 1,\n      \"normalized_max\": 0.5652551106234779,\n      \"pairs\": 5300,\n      \"t\": 1\n    },\n    {\n      \"N\": 5,\n      \"height\": 2.1,\n      \"normalized_max\": 0.5168369288598745,\n      \"pairs\": 5300,\n      \"t\": -1.3\n    },\n    {\n      \"N\": 5,\n      \"height\": 0.3,\n      \"normalized_max\": 0.8713120871588141,\n      \"pairs\": 5300,\n      \"t\": 2.2\n    },\n    {\n      \"N\": 11,\n      \"height\": 0.2,\n      \"normalized_max\": 0.7705576705681134,\n      \"pairs\": 5300,\n      \"t\": 0\n    },\n    {\n      \"N\": 11,\n      \"height\": 1,\n      \"normalized_max\": 0.42107517978057574,\n      \"pairs\": 5300,\n      \"t\": 1\n    },\n    {\n      \"N\": 11,\n      \"height\": 2.1,\n      \"normalized_max\": 0.4180791380804375,\n      \"pairs\": 5300,\n      \"t\": -1.3\n    },\n    {\n      \"N\": 11,\n      \"height\": 0.3,\n      \"normalized_max\": 0.7966514078871301,\n      \"pairs\": 5300,\n      \"t\": 2.2\n    },\n    {\n      \"N\": 101,\n      \"height\": 0.2,\n      \"normalized_max\": 0.7125522884200483,\n      \"pairs\": 5300,\n      \"t\": 0\n    },\n    {\n      \"N\": 101,\n      \"height\": 1,\n      \"normalized_max\": 0.4053695676889021,\n      \"pairs\": 5300,\n      \"t\": 1\n    },\n    {\n      \"N\": 101,\n      \"height\": 2.1,\n      \"normalized_max\": 0.38163167666088094,\n      \"pairs\": 5300,\n      \"t\": -1.3\n    },\n    {\n      \"N\": 101,\n      \"height\": 0.3,\n      \"normalized_max\": 0.6850665778560577,\n      \"pairs\": 5300,\n      \"t\": 2.2\n    },\n    {\n      \"N\": 1001,\n      \"height\": 0.2,\n      \"normalized_max\": 0.017783538075215512,\n      \"pairs\": 5300,\n      \"t\": 0\n    },\n    {\n      \"N\": 1001,\n      \"height\": 1,\n      \"normalized_max\": 0.061741759883725635,\n      \"pairs\": 5300,\n      \"t\": 1\n    },\n    {\n      \"N\": 1001,\n      \"height\": 2.1,\n      \"normalized_max\": 0.21296282169997155,\n      \"pairs\": 5300,\n      \"t\": -1.3\n    },\n    {\n      \"N\": 1001,\n      \"height\": 0.3,\n      \"normalized_max\": 0.03194403949232102,\n      \"pairs\": 5300,\n      \"t\": 2.2\n    }\n  ],\n  \"literal_native\": [\n    {\n      \"N\": 3,\n      \"error\": \"1.046436210280403120925094801304938622545083613424193110243340310572173433752506893013410664544835232222763e-104\",\n      \"height\": \"0.7\"\n    },\n    {\n      \"N\": 3,\n      \"error\": \"7.303252717581980114789724134107384136512562718689681081906645917534960423064371024156095262969162558221365e-105\",\n      \"height\": \"1.3\"\n    },\n    {\n      \"N\": 5,\n      \"error\": \"2.180075438084173168593947502718622130302257527967068979673625647025361320317722693777938884468406733797423e-105\",\n      \"height\": \"0.7\"\n    },\n    {\n      \"N\": 5,\n      \"error\": \"3.270113157126259752890921254077933195453386291950603469510438470538041980476584040666908326702610100696134e-106\",\n      \"height\": \"1.3\"\n    },\n    {\n      \"N\": 7,\n      \"error\": \"2.834098069509425119172131753534208769392934786357189673575713341132969716413039501911320549808928753936649e-104\",\n      \"height\": \"0.7\"\n    },\n    {\n      \"N\": 7,\n      \"error\": \"7.630264033294606090078816259515177456057901347884741428857689764588764621112029428222786095639423568290979e-106\",\n      \"height\": \"1.3\"\n    },\n    {\n      \"N\": 9,\n      \"error\": \"1.39524828037387082790012640173991816339344481789892414699112041409623124500334252401788088605978030963035e-104\",\n      \"height\": \"0.7\"\n    },\n    {\n      \"N\": 9,\n      \"error\": \"8.72030175233669267437579001087448852120903011186827591869450258810144528127089077511175553787362693518969e-106\",\n      \"height\": \"1.3\"\n    },\n    {\n      \"N\": 11,\n      \"error\": \"6.976241401869354139500632008699590816967224089494620734955602070481156225016712620089404430298901548151752e-105\",\n      \"height\": \"0.7\"\n    },\n    {\n      \"N\": 11,\n      \"error\": \"2.180075438084173168593947502718622130302257527967068979673625647025361320317722693777938884468406733797423e-105\",\n      \"height\": \"1.3\"\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2427",
+      "path": "computations/verification/verify_positive_poisson_screened_ward.py",
+      "sha256": "adcf1c8a49a6777cd7d68a105edfb161141af4ad3e75900a9c9ba5aa7ba23ae3",
+      "mode": "explicit-env2",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"approximation\": [\n    {\n      \"height\": 0.4,\n      \"sampled_weighted_C1_error\": 4.613494544052953\n    },\n    {\n      \"height\": 0.2,\n      \"sampled_weighted_C1_error\": 3.0625849059430665\n    },\n    {\n      \"height\": 0.1,\n      \"sampled_weighted_C1_error\": 1.8154743235032704\n    },\n    {\n      \"height\": 0.05,\n      \"sampled_weighted_C1_error\": 1.0365752620692157\n    }\n  ],\n  \"center\": 700,\n  \"exact_scalar\": 500,\n  \"kernel\": [\n    {\n      \"N\": 5,\n      \"height\": 0.2,\n      \"normalized_max\": 0.7743723339964819,\n      \"pairs\": 5300,\n      \"t\": 0\n    },\n    {\n      \"N\": 5,\n      \"height\": 1,\n      \"normalized_max\": 0.5652551106234779,\n      \"pairs\": 5300,\n      \"t\": 1\n    },\n    {\n      \"N\": 5,\n      \"height\": 2.1,\n      \"normalized_max\": 0.5168369288598745,\n      \"pairs\": 5300,\n      \"t\": -1.3\n    },\n    {\n      \"N\": 5,\n      \"height\": 0.3,\n      \"normalized_max\": 0.8713120871588141,\n      \"pairs\": 5300,\n      \"t\": 2.2\n    },\n    {\n      \"N\": 11,\n      \"height\": 0.2,\n      \"normalized_max\": 0.7705576705681134,\n      \"pairs\": 5300,\n      \"t\": 0\n    },\n    {\n      \"N\": 11,\n      \"height\": 1,\n      \"normalized_max\": 0.42107517978057574,\n      \"pairs\": 5300,\n      \"t\": 1\n    },\n    {\n      \"N\": 11,\n      \"height\": 2.1,\n      \"normalized_max\": 0.4180791380804375,\n      \"pairs\": 5300,\n      \"t\": -1.3\n    },\n    {\n      \"N\": 11,\n      \"height\": 0.3,\n      \"normalized_max\": 0.7966514078871301,\n      \"pairs\": 5300,\n      \"t\": 2.2\n    },\n    {\n      \"N\": 101,\n      \"height\": 0.2,\n      \"normalized_max\": 0.7125522884200483,\n      \"pairs\": 5300,\n      \"t\": 0\n    },\n    {\n      \"N\": 101,\n      \"height\": 1,\n      \"normalized_max\": 0.4053695676889021,\n      \"pairs\": 5300,\n      \"t\": 1\n    },\n    {\n      \"N\": 101,\n      \"height\": 2.1,\n      \"normalized_max\": 0.38163167666088094,\n      \"pairs\": 5300,\n      \"t\": -1.3\n    },\n    {\n      \"N\": 101,\n      \"height\": 0.3,\n      \"normalized_max\": 0.6850665778560577,\n      \"pairs\": 5300,\n      \"t\": 2.2\n    },\n    {\n      \"N\": 1001,\n      \"height\": 0.2,\n      \"normalized_max\": 0.017783538075215512,\n      \"pairs\": 5300,\n      \"t\": 0\n    },\n    {\n      \"N\": 1001,\n      \"height\": 1,\n      \"normalized_max\": 0.061741759883725635,\n      \"pairs\": 5300,\n      \"t\": 1\n    },\n    {\n      \"N\": 1001,\n      \"height\": 2.1,\n      \"normalized_max\": 0.21296282169997155,\n      \"pairs\": 5300,\n      \"t\": -1.3\n    },\n    {\n      \"N\": 1001,\n      \"height\": 0.3,\n      \"normalized_max\": 0.03194403949232102,\n      \"pairs\": 5300,\n      \"t\": 2.2\n    }\n  ],\n  \"literal_native\": [\n    {\n      \"N\": 3,\n      \"error\": \"1.046436210280403120925094801304938622545083613424193110243340310572173433752506893013410664544835232222763e-104\",\n      \"height\": \"0.7\"\n    },\n    {\n      \"N\": 3,\n      \"error\": \"7.303252717581980114789724134107384136512562718689681081906645917534960423064371024156095262969162558221365e-105\",\n      \"height\": \"1.3\"\n    },\n    {\n      \"N\": 5,\n      \"error\": \"2.180075438084173168593947502718622130302257527967068979673625647025361320317722693777938884468406733797423e-105\",\n      \"height\": \"0.7\"\n    },\n    {\n      \"N\": 5,\n      \"error\": \"3.270113157126259752890921254077933195453386291950603469510438470538041980476584040666908326702610100696134e-106\",\n      \"height\": \"1.3\"\n    },\n    {\n      \"N\": 7,\n      \"error\": \"2.834098069509425119172131753534208769392934786357189673575713341132969716413039501911320549808928753936649e-104\",\n      \"height\": \"0.7\"\n    },\n    {\n      \"N\": 7,\n      \"error\": \"7.630264033294606090078816259515177456057901347884741428857689764588764621112029428222786095639423568290979e-106\",\n      \"height\": \"1.3\"\n    },\n    {\n      \"N\": 9,\n      \"error\": \"1.39524828037387082790012640173991816339344481789892414699112041409623124500334252401788088605978030963035e-104\",\n      \"height\": \"0.7\"\n    },\n    {\n      \"N\": 9,\n      \"error\": \"8.72030175233669267437579001087448852120903011186827591869450258810144528127089077511175553787362693518969e-106\",\n      \"height\": \"1.3\"\n    },\n    {\n      \"N\": 11,\n      \"error\": \"6.976241401869354139500632008699590816967224089494620734955602070481156225016712620089404430298901548151752e-105\",\n      \"height\": \"0.7\"\n    },\n    {\n      \"N\": 11,\n      \"error\": \"2.180075438084173168593947502718622130302257527967068979673625647025361320317722693777938884468406733797423e-105\",\n      \"height\": \"1.3\"\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2427",
+      "path": "computations/verification/verify_positive_poisson_screened_ward.py",
+      "sha256": "adcf1c8a49a6777cd7d68a105edfb161141af4ad3e75900a9c9ba5aa7ba23ae3",
+      "mode": "adverse-bad-correction",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_positive_poisson_screened_ward.py\", line 131, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_positive_poisson_screened_ward.py\", line 129, in main\n    if args.adverse:adverse(args.adverse);raise RuntimeError('invalid implementation did not fail')\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_positive_poisson_screened_ward.py\", line 120, in adverse\n    f=[Q(1),Q(-1)]; h=[Q(2),Q(3)];require(sum(f[i]*h[j]+f[j]*h[i] for i,j in itertools.combinations(range(2),2))==sum(a*b for a,b in zip(f,h)),'center correction sign')\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/2405303300ef/int-positive/repo/computations/verification/verify_native_screened_ward_loop.py\", line 8, in require\n    if not h: raise RuntimeError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: center correction sign\n"
+    },
+    {
+      "claim": "BGS-TRACE-2427",
+      "path": "computations/verification/verify_positive_poisson_screened_ward.py",
+      "sha256": "adcf1c8a49a6777cd7d68a105edfb161141af4ad3e75900a9c9ba5aa7ba23ae3",
+      "mode": "adverse-O-bad-correction",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_positive_poisson_screened_ward.py\", line 131, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_positive_poisson_screened_ward.py\", line 129, in main\n    if args.adverse:adverse(args.adverse);raise RuntimeError('invalid implementation did not fail')\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_positive_poisson_screened_ward.py\", line 120, in adverse\n    f=[Q(1),Q(-1)]; h=[Q(2),Q(3)];require(sum(f[i]*h[j]+f[j]*h[i] for i,j in itertools.combinations(range(2),2))==sum(a*b for a,b in zip(f,h)),'center correction sign')\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/2405303300ef/int-positive/repo/computations/verification/verify_native_screened_ward_loop.py\", line 8, in require\n    if not h: raise RuntimeError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: center correction sign\n"
+    },
+    {
+      "claim": "BGS-TRACE-2427",
+      "path": "computations/verification/verify_positive_poisson_screened_ward.py",
+      "sha256": "adcf1c8a49a6777cd7d68a105edfb161141af4ad3e75900a9c9ba5aa7ba23ae3",
+      "mode": "adverse-bad-cr",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_positive_poisson_screened_ward.py\", line 131, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_positive_poisson_screened_ward.py\", line 129, in main\n    if args.adverse:adverse(args.adverse);raise RuntimeError('invalid implementation did not fail')\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_positive_poisson_screened_ward.py\", line 122, in adverse\n    B=Q(2);By=Q(3);require(2*B*B*By==-2*B*B*By,'Cauchy-Riemann height sign')\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/2405303300ef/int-positive/repo/computations/verification/verify_native_screened_ward_loop.py\", line 8, in require\n    if not h: raise RuntimeError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Cauchy-Riemann height sign\n"
+    },
+    {
+      "claim": "BGS-TRACE-2427",
+      "path": "computations/verification/verify_positive_poisson_screened_ward.py",
+      "sha256": "adcf1c8a49a6777cd7d68a105edfb161141af4ad3e75900a9c9ba5aa7ba23ae3",
+      "mode": "adverse-O-bad-cr",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_positive_poisson_screened_ward.py\", line 131, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_positive_poisson_screened_ward.py\", line 129, in main\n    if args.adverse:adverse(args.adverse);raise RuntimeError('invalid implementation did not fail')\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_positive_poisson_screened_ward.py\", line 122, in adverse\n    B=Q(2);By=Q(3);require(2*B*B*By==-2*B*B*By,'Cauchy-Riemann height sign')\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/2405303300ef/int-positive/repo/computations/verification/verify_native_screened_ward_loop.py\", line 8, in require\n    if not h: raise RuntimeError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Cauchy-Riemann height sign\n"
+    },
+    {
+      "claim": "BGS-TRACE-2427",
+      "path": "computations/verification/verify_positive_poisson_screened_ward.py",
+      "sha256": "adcf1c8a49a6777cd7d68a105edfb161141af4ad3e75900a9c9ba5aa7ba23ae3",
+      "mode": "adverse-missing-q3-height",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_positive_poisson_screened_ward.py\", line 131, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_positive_poisson_screened_ward.py\", line 129, in main\n    if args.adverse:adverse(args.adverse);raise RuntimeError('invalid implementation did not fail')\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_positive_poisson_screened_ward.py\", line 124, in adverse\n    B=Q(2);Q3y=Q(1);By=Q(5);require(-2*B*B*By==Q(2,3)*(Q3y-3*B*B*By),'individual cube derivative')\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/2405303300ef/int-positive/repo/computations/verification/verify_native_screened_ward_loop.py\", line 8, in require\n    if not h: raise RuntimeError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: individual cube derivative\n"
+    },
+    {
+      "claim": "BGS-TRACE-2427",
+      "path": "computations/verification/verify_positive_poisson_screened_ward.py",
+      "sha256": "adcf1c8a49a6777cd7d68a105edfb161141af4ad3e75900a9c9ba5aa7ba23ae3",
+      "mode": "adverse-O-missing-q3-height",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_positive_poisson_screened_ward.py\", line 131, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_positive_poisson_screened_ward.py\", line 129, in main\n    if args.adverse:adverse(args.adverse);raise RuntimeError('invalid implementation did not fail')\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_positive_poisson_screened_ward.py\", line 124, in adverse\n    B=Q(2);Q3y=Q(1);By=Q(5);require(-2*B*B*By==Q(2,3)*(Q3y-3*B*B*By),'individual cube derivative')\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/2405303300ef/int-positive/repo/computations/verification/verify_native_screened_ward_loop.py\", line 8, in require\n    if not h: raise RuntimeError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: individual cube derivative\n"
+    },
+    {
+      "claim": "BGS-TRACE-2427",
+      "path": "formalization/Bgs/PositivePoissonScreenedWardFinite.lean",
+      "sha256": "0a904c58c4a040b78c4248a2a9f74f0c439624b17d1eb6561c4407570fdec234",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.PositivePoissonScreenedWardFinite.centerCorrectionThree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PositivePoissonScreenedWardFinite.positiveProbeLeading' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PositivePoissonScreenedWardFinite.sameProbeCR' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PositivePoissonScreenedWardFinite.heightCubicDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PositivePoissonScreenedWardFinite.markedSquare' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PositivePoissonScreenedWardFinite.positiveMarkDerivative' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.PositivePoissonScreenedWardFinite.partialFractionCommonDrift' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2428",
+      "path": "computations/verification/verify_native_weighted_poisson_ward_bilinears.py",
+      "sha256": "c15ab9bad12a891d720f6d833272ff394e5fa07249d05c449841a9e0530e4dbe",
+      "mode": "positive",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"actual_native_phase_family\": [\n    {\n      \"N\": 3,\n      \"error\": \"4.991556810637932380845836665361157036701927802096323283586448032033925995150006158056798821319214538099066956e-111\"\n    },\n    {\n      \"N\": 5,\n      \"error\": \"5.8214332325878898485043886882924800484052893322951311418002323807692301799065635800539146424111088896977424379e-111\"\n    },\n    {\n      \"N\": 7,\n      \"error\": \"2.328571787504457424950810626072747026384857589076154000505886768978504828220223824530879545788398305752862181e-110\"\n    },\n    {\n      \"N\": 9,\n      \"error\": \"3.8671007973213830033994734914275170009738801505693660008948113623868996603566263827722200029354205437947628836e-110\"\n    },\n    {\n      \"N\": 11,\n      \"error\": \"5.1981385475210942555744223708616559553755119074009530323881316326643575037633169603126593527010417874515994848e-111\"\n    }\n  ],\n  \"exact_bilinears\": 600,\n  \"transport\": [\n    {\n      \"N\": 11,\n      \"mean_displacement\": 0.015355631546329573,\n      \"mean_statistic_difference\": 0.026801615017145338,\n      \"transport_bound\": 0.04272566236628362\n    },\n    {\n      \"N\": 41,\n      \"mean_displacement\": 0.014220934099875682,\n      \"mean_statistic_difference\": 0.020966980820748216,\n      \"transport_bound\": 0.04055349323996575\n    },\n    {\n      \"N\": 101,\n      \"mean_displacement\": 0.0152600852012757,\n      \"mean_statistic_difference\": 0.019756002295410597,\n      \"transport_bound\": 0.043586947092359114\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2428",
+      "path": "computations/verification/verify_native_weighted_poisson_ward_bilinears.py",
+      "sha256": "c15ab9bad12a891d720f6d833272ff394e5fa07249d05c449841a9e0530e4dbe",
+      "mode": "explicit-O",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"actual_native_phase_family\": [\n    {\n      \"N\": 3,\n      \"error\": \"4.991556810637932380845836665361157036701927802096323283586448032033925995150006158056798821319214538099066956e-111\"\n    },\n    {\n      \"N\": 5,\n      \"error\": \"5.8214332325878898485043886882924800484052893322951311418002323807692301799065635800539146424111088896977424379e-111\"\n    },\n    {\n      \"N\": 7,\n      \"error\": \"2.328571787504457424950810626072747026384857589076154000505886768978504828220223824530879545788398305752862181e-110\"\n    },\n    {\n      \"N\": 9,\n      \"error\": \"3.8671007973213830033994734914275170009738801505693660008948113623868996603566263827722200029354205437947628836e-110\"\n    },\n    {\n      \"N\": 11,\n      \"error\": \"5.1981385475210942555744223708616559553755119074009530323881316326643575037633169603126593527010417874515994848e-111\"\n    }\n  ],\n  \"exact_bilinears\": 600,\n  \"transport\": [\n    {\n      \"N\": 11,\n      \"mean_displacement\": 0.015355631546329573,\n      \"mean_statistic_difference\": 0.026801615017145338,\n      \"transport_bound\": 0.04272566236628362\n    },\n    {\n      \"N\": 41,\n      \"mean_displacement\": 0.014220934099875682,\n      \"mean_statistic_difference\": 0.020966980820748216,\n      \"transport_bound\": 0.04055349323996575\n    },\n    {\n      \"N\": 101,\n      \"mean_displacement\": 0.0152600852012757,\n      \"mean_statistic_difference\": 0.019756002295410597,\n      \"transport_bound\": 0.043586947092359114\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2428",
+      "path": "computations/verification/verify_native_weighted_poisson_ward_bilinears.py",
+      "sha256": "c15ab9bad12a891d720f6d833272ff394e5fa07249d05c449841a9e0530e4dbe",
+      "mode": "explicit-OO",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"actual_native_phase_family\": [\n    {\n      \"N\": 3,\n      \"error\": \"4.991556810637932380845836665361157036701927802096323283586448032033925995150006158056798821319214538099066956e-111\"\n    },\n    {\n      \"N\": 5,\n      \"error\": \"5.8214332325878898485043886882924800484052893322951311418002323807692301799065635800539146424111088896977424379e-111\"\n    },\n    {\n      \"N\": 7,\n      \"error\": \"2.328571787504457424950810626072747026384857589076154000505886768978504828220223824530879545788398305752862181e-110\"\n    },\n    {\n      \"N\": 9,\n      \"error\": \"3.8671007973213830033994734914275170009738801505693660008948113623868996603566263827722200029354205437947628836e-110\"\n    },\n    {\n      \"N\": 11,\n      \"error\": \"5.1981385475210942555744223708616559553755119074009530323881316326643575037633169603126593527010417874515994848e-111\"\n    }\n  ],\n  \"exact_bilinears\": 600,\n  \"transport\": [\n    {\n      \"N\": 11,\n      \"mean_displacement\": 0.015355631546329573,\n      \"mean_statistic_difference\": 0.026801615017145338,\n      \"transport_bound\": 0.04272566236628362\n    },\n    {\n      \"N\": 41,\n      \"mean_displacement\": 0.014220934099875682,\n      \"mean_statistic_difference\": 0.020966980820748216,\n      \"transport_bound\": 0.04055349323996575\n    },\n    {\n      \"N\": 101,\n      \"mean_displacement\": 0.0152600852012757,\n      \"mean_statistic_difference\": 0.019756002295410597,\n      \"transport_bound\": 0.043586947092359114\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2428",
+      "path": "computations/verification/verify_native_weighted_poisson_ward_bilinears.py",
+      "sha256": "c15ab9bad12a891d720f6d833272ff394e5fa07249d05c449841a9e0530e4dbe",
+      "mode": "explicit-env1",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"actual_native_phase_family\": [\n    {\n      \"N\": 3,\n      \"error\": \"4.991556810637932380845836665361157036701927802096323283586448032033925995150006158056798821319214538099066956e-111\"\n    },\n    {\n      \"N\": 5,\n      \"error\": \"5.8214332325878898485043886882924800484052893322951311418002323807692301799065635800539146424111088896977424379e-111\"\n    },\n    {\n      \"N\": 7,\n      \"error\": \"2.328571787504457424950810626072747026384857589076154000505886768978504828220223824530879545788398305752862181e-110\"\n    },\n    {\n      \"N\": 9,\n      \"error\": \"3.8671007973213830033994734914275170009738801505693660008948113623868996603566263827722200029354205437947628836e-110\"\n    },\n    {\n      \"N\": 11,\n      \"error\": \"5.1981385475210942555744223708616559553755119074009530323881316326643575037633169603126593527010417874515994848e-111\"\n    }\n  ],\n  \"exact_bilinears\": 600,\n  \"transport\": [\n    {\n      \"N\": 11,\n      \"mean_displacement\": 0.015355631546329573,\n      \"mean_statistic_difference\": 0.026801615017145338,\n      \"transport_bound\": 0.04272566236628362\n    },\n    {\n      \"N\": 41,\n      \"mean_displacement\": 0.014220934099875682,\n      \"mean_statistic_difference\": 0.020966980820748216,\n      \"transport_bound\": 0.04055349323996575\n    },\n    {\n      \"N\": 101,\n      \"mean_displacement\": 0.0152600852012757,\n      \"mean_statistic_difference\": 0.019756002295410597,\n      \"transport_bound\": 0.043586947092359114\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2428",
+      "path": "computations/verification/verify_native_weighted_poisson_ward_bilinears.py",
+      "sha256": "c15ab9bad12a891d720f6d833272ff394e5fa07249d05c449841a9e0530e4dbe",
+      "mode": "explicit-env2",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"actual_native_phase_family\": [\n    {\n      \"N\": 3,\n      \"error\": \"4.991556810637932380845836665361157036701927802096323283586448032033925995150006158056798821319214538099066956e-111\"\n    },\n    {\n      \"N\": 5,\n      \"error\": \"5.8214332325878898485043886882924800484052893322951311418002323807692301799065635800539146424111088896977424379e-111\"\n    },\n    {\n      \"N\": 7,\n      \"error\": \"2.328571787504457424950810626072747026384857589076154000505886768978504828220223824530879545788398305752862181e-110\"\n    },\n    {\n      \"N\": 9,\n      \"error\": \"3.8671007973213830033994734914275170009738801505693660008948113623868996603566263827722200029354205437947628836e-110\"\n    },\n    {\n      \"N\": 11,\n      \"error\": \"5.1981385475210942555744223708616559553755119074009530323881316326643575037633169603126593527010417874515994848e-111\"\n    }\n  ],\n  \"exact_bilinears\": 600,\n  \"transport\": [\n    {\n      \"N\": 11,\n      \"mean_displacement\": 0.015355631546329573,\n      \"mean_statistic_difference\": 0.026801615017145338,\n      \"transport_bound\": 0.04272566236628362\n    },\n    {\n      \"N\": 41,\n      \"mean_displacement\": 0.014220934099875682,\n      \"mean_statistic_difference\": 0.020966980820748216,\n      \"transport_bound\": 0.04055349323996575\n    },\n    {\n      \"N\": 101,\n      \"mean_displacement\": 0.0152600852012757,\n      \"mean_statistic_difference\": 0.019756002295410597,\n      \"transport_bound\": 0.043586947092359114\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2428",
+      "path": "computations/verification/verify_native_weighted_poisson_ward_bilinears.py",
+      "sha256": "c15ab9bad12a891d720f6d833272ff394e5fa07249d05c449841a9e0530e4dbe",
+      "mode": "adverse-bad-score",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_weighted_poisson_ward_bilinears.py\", line 120, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_weighted_poisson_ward_bilinears.py\", line 118, in main\n    if args.adverse:adverse(args.adverse);raise RuntimeError('invalid implementation did not fail')\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_weighted_poisson_ward_bilinears.py\", line 108, in adverse\n    if mode=='bad-score': require(Q(1)*Q(2)-Q(1)*Q(3)==Q(1)*Q(2)+Q(1)*Q(3),'relative score sign')\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/2405303300ef/int-positive/repo/computations/verification/verify_native_screened_ward_loop.py\", line 8, in require\n    if not h: raise RuntimeError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: relative score sign\n"
+    },
+    {
+      "claim": "BGS-TRACE-2428",
+      "path": "computations/verification/verify_native_weighted_poisson_ward_bilinears.py",
+      "sha256": "c15ab9bad12a891d720f6d833272ff394e5fa07249d05c449841a9e0530e4dbe",
+      "mode": "adverse-O-bad-score",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_weighted_poisson_ward_bilinears.py\", line 120, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_weighted_poisson_ward_bilinears.py\", line 118, in main\n    if args.adverse:adverse(args.adverse);raise RuntimeError('invalid implementation did not fail')\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_weighted_poisson_ward_bilinears.py\", line 108, in adverse\n    if mode=='bad-score': require(Q(1)*Q(2)-Q(1)*Q(3)==Q(1)*Q(2)+Q(1)*Q(3),'relative score sign')\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/2405303300ef/int-positive/repo/computations/verification/verify_native_screened_ward_loop.py\", line 8, in require\n    if not h: raise RuntimeError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: relative score sign\n"
+    },
+    {
+      "claim": "BGS-TRACE-2428",
+      "path": "computations/verification/verify_native_weighted_poisson_ward_bilinears.py",
+      "sha256": "c15ab9bad12a891d720f6d833272ff394e5fa07249d05c449841a9e0530e4dbe",
+      "mode": "adverse-missing-diagonal",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_weighted_poisson_ward_bilinears.py\", line 120, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_weighted_poisson_ward_bilinears.py\", line 118, in main\n    if args.adverse:adverse(args.adverse);raise RuntimeError('invalid implementation did not fail')\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_weighted_poisson_ward_bilinears.py\", line 110, in adverse\n    C=[[Q(1),Q(0)],[Q(0),Q(1)]]; a=[Q(1),Q(2)]; b=[Q(3),Q(4)]; wrong=sum(2*C[i][j]*(a[i]*b[j]+a[j]*b[i]) for i,j in itertools.combinations(range(2),2));require(wrong==2*bil(C,a,b),'weighted loop must include identical-label derivative')\n                                                                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/2405303300ef/int-positive/repo/computations/verification/verify_native_screened_ward_loop.py\", line 8, in require\n    if not h: raise RuntimeError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: weighted loop must include identical-label derivative\n"
+    },
+    {
+      "claim": "BGS-TRACE-2428",
+      "path": "computations/verification/verify_native_weighted_poisson_ward_bilinears.py",
+      "sha256": "c15ab9bad12a891d720f6d833272ff394e5fa07249d05c449841a9e0530e4dbe",
+      "mode": "adverse-O-missing-diagonal",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_weighted_poisson_ward_bilinears.py\", line 120, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_weighted_poisson_ward_bilinears.py\", line 118, in main\n    if args.adverse:adverse(args.adverse);raise RuntimeError('invalid implementation did not fail')\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_weighted_poisson_ward_bilinears.py\", line 110, in adverse\n    C=[[Q(1),Q(0)],[Q(0),Q(1)]]; a=[Q(1),Q(2)]; b=[Q(3),Q(4)]; wrong=sum(2*C[i][j]*(a[i]*b[j]+a[j]*b[i]) for i,j in itertools.combinations(range(2),2));require(wrong==2*bil(C,a,b),'weighted loop must include identical-label derivative')\n                                                                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/2405303300ef/int-positive/repo/computations/verification/verify_native_screened_ward_loop.py\", line 8, in require\n    if not h: raise RuntimeError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: weighted loop must include identical-label derivative\n"
+    },
+    {
+      "claim": "BGS-TRACE-2428",
+      "path": "computations/verification/verify_native_weighted_poisson_ward_bilinears.py",
+      "sha256": "c15ab9bad12a891d720f6d833272ff394e5fa07249d05c449841a9e0530e4dbe",
+      "mode": "adverse-bad-haar",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_weighted_poisson_ward_bilinears.py\", line 120, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_weighted_poisson_ward_bilinears.py\", line 118, in main\n    if args.adverse:adverse(args.adverse);raise RuntimeError('invalid implementation did not fail')\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_weighted_poisson_ward_bilinears.py\", line 113, in adverse\n    require(Q(1,2)+Q(1,2)==Q(2,3)+Q(2,3),'Haar diagonal covariance cannot be all-one')\n  File \"/workspace/scratch/2405303300ef/int-positive/repo/computations/verification/verify_native_screened_ward_loop.py\", line 8, in require\n    if not h: raise RuntimeError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Haar diagonal covariance cannot be all-one\n"
+    },
+    {
+      "claim": "BGS-TRACE-2428",
+      "path": "computations/verification/verify_native_weighted_poisson_ward_bilinears.py",
+      "sha256": "c15ab9bad12a891d720f6d833272ff394e5fa07249d05c449841a9e0530e4dbe",
+      "mode": "adverse-O-bad-haar",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_weighted_poisson_ward_bilinears.py\", line 120, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_weighted_poisson_ward_bilinears.py\", line 118, in main\n    if args.adverse:adverse(args.adverse);raise RuntimeError('invalid implementation did not fail')\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_weighted_poisson_ward_bilinears.py\", line 113, in adverse\n    require(Q(1,2)+Q(1,2)==Q(2,3)+Q(2,3),'Haar diagonal covariance cannot be all-one')\n  File \"/workspace/scratch/2405303300ef/int-positive/repo/computations/verification/verify_native_screened_ward_loop.py\", line 8, in require\n    if not h: raise RuntimeError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Haar diagonal covariance cannot be all-one\n"
+    },
+    {
+      "claim": "BGS-TRACE-2428",
+      "path": "formalization/Bgs/NativeWeightedPoissonWardBilinearFinite.lean",
+      "sha256": "cd73d9e9cd2d4352cede369d5381ac411a5d3cbfc87e5f7e222ee83aab4bdc46",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativeWeightedPoissonWardBilinearFinite.weightedLoopTwo' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeWeightedPoissonWardBilinearFinite.scorePair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeWeightedPoissonWardBilinearFinite.gramHaarZeroSum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeWeightedPoissonWardBilinearFinite.tailReference' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeWeightedPoissonWardBilinearFinite.markedDerivativeTwo' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeWeightedPoissonWardBilinearFinite.bilinearErrorLinear' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2429",
+      "path": "computations/verification/verify_native_all_higher_positive_poisson_moments_invisible.py",
+      "sha256": "fed8070e70b06a2c0f7e998698b9db946a0117dff3e8aa255272d87a1b1789ca",
+      "mode": "positive",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "PASS: 8064 exact cyclic signed discrepancy, 2016 exact signed primitive bounds, 576 finite numerical radial norm controls, 5544 exact Bernoulli mask enumerations, 54 positive Poisson moment superadditivity controls.\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2429",
+      "path": "computations/verification/verify_native_all_higher_positive_poisson_moments_invisible.py",
+      "sha256": "fed8070e70b06a2c0f7e998698b9db946a0117dff3e8aa255272d87a1b1789ca",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_all_higher_positive_poisson_moments_invisible.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2429",
+      "path": "computations/verification/verify_native_all_higher_positive_poisson_moments_invisible.py",
+      "sha256": "fed8070e70b06a2c0f7e998698b9db946a0117dff3e8aa255272d87a1b1789ca",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_all_higher_positive_poisson_moments_invisible.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2429",
+      "path": "computations/verification/verify_native_all_higher_positive_poisson_moments_invisible.py",
+      "sha256": "fed8070e70b06a2c0f7e998698b9db946a0117dff3e8aa255272d87a1b1789ca",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_all_higher_positive_poisson_moments_invisible.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2429",
+      "path": "computations/verification/verify_native_all_higher_positive_poisson_moments_invisible.py",
+      "sha256": "fed8070e70b06a2c0f7e998698b9db946a0117dff3e8aa255272d87a1b1789ca",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_all_higher_positive_poisson_moments_invisible.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2429",
+      "path": "computations/verification/verify_native_all_higher_positive_poisson_moments_invisible.py",
+      "sha256": "fed8070e70b06a2c0f7e998698b9db946a0117dff3e8aa255272d87a1b1789ca",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_native_all_higher_positive_poisson_moments_invisible.py\", line 6, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2429",
+      "path": "computations/verification/verify_native_all_higher_positive_poisson_moments_invisible.py",
+      "sha256": "fed8070e70b06a2c0f7e998698b9db946a0117dff3e8aa255272d87a1b1789ca",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_all_higher_positive_poisson_moments_invisible.py\", line 7, in <module>\n    assert False, \"injected false predicate\"\n           ^^^^^\nAssertionError: injected false predicate\n"
+    },
+    {
+      "claim": "BGS-TRACE-2429",
+      "path": "formalization/Bgs/NativeHigherPoissonInvisibleFinite.lean",
+      "sha256": "ac030593221cc94c39309424eeaf33f61880bba48982b63b2757d74ce3de7a84",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativeHigherPoissonInvisibleFinite.bernoulliTwo' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHigherPoissonInvisibleFinite.bernoulliExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHigherPoissonInvisibleFinite.preservedSum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHigherPoissonInvisibleFinite.signedInterval' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHigherPoissonInvisibleFinite.reciprocalShell' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHigherPoissonInvisibleFinite.cubeSuperadditive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHigherPoissonInvisibleFinite.selectedMass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeHigherPoissonInvisibleFinite.highBlock' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    }
+  ]
+}

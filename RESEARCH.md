@@ -1,5 +1,7 @@
 # BGS research brief
 
+A bounded positive full weak-law criterion uses one fixed pair of actual interior determinant radii. All fixed multishift projected native W6 matched contributions now equal the complete finite CUE references, including correlated repeats and the infinite total-degree tail. The actual complete aggregated projected unmatched terms remain the missing mechanism. Genuine raw-box feedback, positive cubic partial-trace transfer and new marked Ward criteria sharpen the direct native target; Sine2 and J2 remain open.
+
 The complete actual signed calendar cannot be removed in total variation. Positive fixed-fraction trace cap gives microscopic pair compactness. Exact low-prefix nonnative obstructions, screened dipole Ward criterion and combined native cubic Poisson/triangular matched identities isolate the outstanding full signed residual. Fixed-window Sine2 and the literal canonical signed limit remain open.
 
 Unconditional literal fixed-coupling mesoscopic Haar obstructions, complete actual Heisenberg pulse path-law profile decomposition, weak-law discriminant costs, all-clock varying-coupling pair collapse and syndetic native Pell trace echoes. Fixed-window Sine₂ and the unmasked canonical signed limit remain open.

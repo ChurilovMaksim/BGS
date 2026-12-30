@@ -1,0 +1,40 @@
+{
+  "files": {
+    "NativeProjectedW6SchurFockFinite.lean": "efea7641ed708cdf006fd28132698d4e6958635d6184785644d54d279960adbb",
+    "exact_multi_probe_finite_schur_projection_and_sine_positive_ratio_reference.md": "4a9125775f80733587d512cd62fcae175b0b067570ddb6f3ae9b342200fb18b8",
+    "native_full_finite_schur_projected_w6_matched_gaussian_transfer.md": "ea5ecc6f57ae833cf0da1bd36e9f27f2b93a76b1a6f55a978001489275b81bc2",
+    "projected-fock-finite.log": "e6f58f6c6324967341126f3830a6af460e771ad239de2835fa4a12c41d6629b1",
+    "projected-fock-lean.log": "e82077082aa881307af04ef9dacc338ec972f8ad55730de694a53dd470a4b022",
+    "projected_w6_schur_reference_and_fock-guard--O.log": "666e893222f656e4d1bede1232466cdd5db2f71703a9beb361f1fbcc7fed369d",
+    "projected_w6_schur_reference_and_fock-guard--OO.log": "666e893222f656e4d1bede1232466cdd5db2f71703a9beb361f1fbcc7fed369d",
+    "projected_w6_schur_reference_and_fock-guard-env.log": "666e893222f656e4d1bede1232466cdd5db2f71703a9beb361f1fbcc7fed369d",
+    "projected_w6_schur_reference_and_fock-guard-negative.log": "fb9852fb3d7c1288cf8a8c018ce35b69561f37a016b0c27e3cc87e27a506f4a9",
+    "projected_w6_schur_reference_and_fock-guards.txt": "b53c0c231c189192dc410e8ed7bfac513d2f293f56fcf9d9132b0f564a079364",
+    "verify_projected_w6_schur_reference_and_fock.py": "a7dc3f5085ab63c41e982a4c8296ae639117a76c9c914e6fa8b6cf1cd7eab94e"
+  },
+  "finite_receipt": {
+    "boundary_crossing_checks": 44752,
+    "correlated_taylor_checks": 1000,
+    "exact_giambelli_checks": 332,
+    "exact_partial_fraction_checks": 108,
+    "factorial_tilt_checks": 1100,
+    "finite_cauchy_binet_checks": 20,
+    "max_N_scaled_reference_error": 0.0018022863949606754,
+    "microscopic_reference_checks": 27,
+    "multinomial_moment_checks": 540,
+    "pair_annihilation_checks": 2273,
+    "rank_checks": 4,
+    "rank_preserving_maya_checks": 26347,
+    "status": "PASS"
+  },
+  "guards": {
+    "PYTHONOPTIMIZE=1": 1,
+    "deliberate_negative": 1,
+    "python_-O": 1,
+    "python_-OO": 1
+  },
+  "lean_passed_declarations": 9,
+  "lean_version": "4.33.1",
+  "proof_sha256": "ea5ecc6f57ae833cf0da1bd36e9f27f2b93a76b1a6f55a978001489275b81bc2",
+  "scope": "independent bounded finite controls and formal kernels; native projected matching analytic proof separate; unmatched and BGS open"
+}
