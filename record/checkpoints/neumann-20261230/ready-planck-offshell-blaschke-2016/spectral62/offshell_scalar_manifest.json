@@ -1,0 +1,62 @@
+{
+  "analytic_reviews": [
+    "root-audit/reciprocal_offshell_scalar_audit.md",
+    "frontier/audit_reciprocal_offshell.md"
+  ],
+  "direct_project_inputs": [
+    "BGS-TRACE-2493",
+    "BGS-TRACE-2419"
+  ],
+  "external_context_only": [],
+  "formal": {
+    "dependencies": "import Lean, no mathlib",
+    "lemmas": 9,
+    "scope": "finite kernels only; no analytic theorem formalization",
+    "version": "Lean 4.33.1"
+  },
+  "new_imported_external_contracts": [],
+  "numeric": {
+    "author": {
+      "checks": {
+        "all_edge_inequalities": 4074,
+        "antisymmetric_mixture_countercontrol": 3108,
+        "clock_positive_Green_heat": 1664,
+        "dimension_normalizers": 27,
+        "direct_positive_odd_replica_H2_polys": 27,
+        "exact_all_clocks_positive_remainder": 1664,
+        "full_offshell_reciprocity": 52,
+        "full_rational_H2_vs_det_on_mirrored_radii": 52,
+        "interval_derivative_telescope": 672,
+        "odd_moments_recover_even_support": 42,
+        "onshell_scalar_is_blind": 13,
+        "swapped_pair_cancels": 3108
+      },
+      "scope": "finite arithmetic and expressly labeled numerical controls only",
+      "total": 14503
+    },
+    "independent": {
+      "checks": {
+        "detector_symmetry": 9,
+        "direct_heat_scan": 576,
+        "floor": 9,
+        "offshell_formula": 18,
+        "regular": 64
+      },
+      "scope": "exact rational finite controls; direct Weyl alternant heat, independent inner coefficient recurrence, rigorous tails",
+      "total": 676
+    }
+  },
+  "scope": "All finite-dimensional reciprocal returns and cross-dimension universal mixtures; odd-dimensional single scalar per deterministic positive replica characterizes common-origin weak point law. Neither a native evaluation nor unheated signed-pair selection.",
+  "sha256": {
+    "frontier/audit_reciprocal_offshell.md": "5cab0705d804abe40b66d3b8c6c9ccd03077791585b0b9351e1740645306f8d2",
+    "root-audit/offshell_blaschke_exact.json": "8f77261abe17fa69fa7885017851142f4a4cbdfbafa928c88f0ba5e25e607e99",
+    "root-audit/reciprocal_offshell_scalar_audit.md": "06925126049e84686c039b9057ecdf7952de2fe5b0edcf367137d6f7583655e4",
+    "root-audit/verify_offshell_blaschke_exact.py": "3b0feee7790fec1f198769c5923ae16f5716df942ce2be4b6d095b8f66ebf672",
+    "spectral62/ReciprocalOffshellScalarFinite.lean": "a9feba5cadad524267c4c8f5698ae7d972070109eaecd2adf85192fc04552c3b",
+    "spectral62/ReciprocalOffshellScalarFinite_receipt.txt": "0d924b3aa6ace52c522bae3568277b5c89ccce0090869a048759c2cda6409cb8",
+    "spectral62/offshell_replay.json": "cd19a9b78545b4f50d72a97a71d52057fb42f03b722cd0378bfdfc37d56a5f2a",
+    "spectral62/reciprocal_offshell_scalar.md": "75b14adbbf550a99e53ff0ae64037f84dd6f665775b117cd35088010852f85f9",
+    "spectral62/verify_reciprocal_offshell_scalar.py": "c6fc59542dc795c0c2931d8a10ea68083addc261b2c01c1bfa713616865c25bf"
+  },
+  "source": "reciprocal_offshell_scalar.md"
+}
