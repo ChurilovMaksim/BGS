@@ -1,0 +1,63 @@
+{
+  "analytic_reviews": [
+    "root-audit/native_uniform_heat_path_audit.md",
+    "frontier/audit_uniform_native_heat_path.md"
+  ],
+  "author_finite": {
+    "C_j": [
+      "28518519755308763689/58666842643397811200",
+      "204647236029769691/458334708151545400",
+      "95353224204671094923/234667370573591244800",
+      "383019364673541731/1047622190060675200"
+    ],
+    "checks": {
+      "direct_generator_basis_matches_split_join": 54,
+      "drift_bound": 54,
+      "exact_four_positive_means": 4,
+      "expectation_guard": 1,
+      "gradient_bracket_normalization": 54,
+      "level1_path_guard": 1,
+      "n1_exceptionless_probability": 1,
+      "n2_exceptionless_probability": 1,
+      "noncommuting_common_left_transport": 54,
+      "one_clock_correct_common_time": 128,
+      "path_guard": 1,
+      "step_martingale_exponent": 128,
+      "stronger_level1_exponent": 128,
+      "stronger_level1_means": 4,
+      "terminal_martingale_exponent": 128,
+      "time_mesh_modulus_budget": 1
+    },
+    "expectation_guard": "4673152693789712383157477273600285037566701/1157132630735536199519235271186874236928000",
+    "path_guard": "3665646060220696046006366858647062549091053/1157132630735536199519235271186874236928000",
+    "scope": "exact deterministic finite guards; no empirical Brownian concentration claim",
+    "total": 742
+  },
+  "direct_project_inputs": [
+    "BGS-TRACE-807",
+    "BGS-TRACE-2092",
+    "BGS-TRACE-2488",
+    "companion:native_genuine_fixed_time_canonical_heat_excess.md"
+  ],
+  "formal_scope": "14 finite kernel lemmas, pinned Lean 4.33.1 import Lean; not a formalization of stochastic or analytic proof",
+  "independent_finite": {
+    "independent_generator_brackets": 39,
+    "means2": 4.038562710671466,
+    "path_n1": 4.487279476502082,
+    "path_n_2_to_32": 3.1678702707490087,
+    "scope": "finite native transfer arithmetic and complex Brownian generator guards"
+  },
+  "new_imported_external_contracts": [],
+  "scope": "General common-path concentration of all normalized complex traces m<=M0*N, t<=sigma/N; this does not concentrate the summed O(N)-small-mode energy. Original physical 41-tower n=1..32: mean actual canonical variance >4, probability >99% of V_N>3 for every common time throughout 0<=Nt<=1/200 on a single Brownian path. No extrapolation to n=33 or infinity.",
+  "sha256": {
+    "frontier/audit_uniform_native_heat_path.json": "e0ae395c6045f3ddb199da42895fdaa35923293f35e8cb997bfb2d6286cb7a68",
+    "frontier/audit_uniform_native_heat_path.md": "48a1336e2ed45ff82f9079dafbe62327f0b5e300a5c0a4a72aa8e5cb42f86236",
+    "frontier/audit_uniform_native_heat_path.py": "2a4b3b04dc1c987201d77bcec2a012db38fd5b039a30c6ab17251e3fa8286174",
+    "root-audit/native_uniform_heat_path_audit.md": "379bee99e91b9c832f4dbd63b755c2d78c5a19e88c7d7789b6f008a64cb62a50",
+    "spectral62/NativeUniformHeatPathsFinite.lean": "0344ca81d8a422734a3c47d5b6545147fdec3004bb53030caf7384662d7135c2",
+    "spectral62/NativeUniformHeatPathsFinite_receipt.txt": "1bac17b2047372f6ef6b5a5b74fc462f2ad66d6858ae5b7866bb8133e276869e",
+    "spectral62/native_heat_paths_replay.json": "96a352c9c986bb6380d31fd82724cd36cee25386000d4d6d59a8e1a3015c7d6b",
+    "spectral62/native_uniform_heat_paths_clock_excess_through32.md": "1079590d1a1ef5a23e01c660ff30161addb853ffb87559c692d0c75a33d06c5b",
+    "spectral62/verify_native_uniform_heat_paths.py": "44b305774491cfb464dac84db7aafdba22ade37c35cee8b145cd776e83faa3a0"
+  }
+}
