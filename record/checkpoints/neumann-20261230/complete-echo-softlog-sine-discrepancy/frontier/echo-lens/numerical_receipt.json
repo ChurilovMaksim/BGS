@@ -1,0 +1,43 @@
+{
+  "actual_low_N_Wick": {
+    "3": {
+      "full_finite_quartics": [
+        0.0,
+        0.0079481337,
+        0.0476888021,
+        0.124593099,
+        0.2440321181
+      ],
+      "m4": 0.19075520833333368,
+      "variance": 0.29166666666666696
+    },
+    "5": {
+      "full_finite_quartics": [
+        0.0,
+        0.0096474115,
+        0.0500279429,
+        0.1235683921,
+        0.2437240886
+      ],
+      "m4": 0.23153787532388398,
+      "variance": 0.3061728395061727
+    }
+  },
+  "checks": {
+    "actual_all_column_covariance_contraction": 12,
+    "actual_annular_two_sided_difference_at_each_date": 6,
+    "actual_summed_Wick_quadratic_all_correlated_dates": 8,
+    "arbitrary_classical_sequence_second_difference": 207,
+    "full_correlated_Gaussian_Laplace_not_product_columns": 48,
+    "full_unpinched_optimal_width_from_both_spectral_bases": 144,
+    "native_Wick_DC_sixth_order_safe": 2,
+    "signed_density_vs_atom_DC": 207,
+    "tracefree_real_native_axes": 4,
+    "true_dispersion_lower_on_small_op_event": 468,
+    "two_independent_spectral_draws_chord_identity": 468,
+    "zero_clock_two_sided_turn": 207
+  },
+  "source_sha256": "4681de759a240acd74ea2d74345fa439c5750daba8e1a83345f4c965b39ca734",
+  "status": "PASS",
+  "total": 1781
+}

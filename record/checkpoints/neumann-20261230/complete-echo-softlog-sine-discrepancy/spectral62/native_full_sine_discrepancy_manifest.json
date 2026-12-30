@@ -1,0 +1,64 @@
+{
+  "analytic_reviews": [
+    "root-audit/native_full_sine_above_inverse_log_vanishing_heat_audit.md",
+    "frontier/audit_uniform_dyson_heat.md"
+  ],
+  "author_finite": {
+    "counts": {
+      "arbitrary_repeat_confluence": 1715,
+      "central_monotone_scaled_loss": 65,
+      "complex_strip_full_not_real_only": 180,
+      "direct_action_derivative": 96,
+      "exact_all_arc_discrepancy": 1715,
+      "independent_full_heat_character_witness": 84,
+      "positive_obstruction_survives": 84,
+      "repeated_comb_witness": 1,
+      "true_mesh_vertical_action": 192,
+      "upper_vertical_scaled_loss": 4225
+    },
+    "numerical_max_errors": {
+      "finite_difference_action": 8.3008266926754e-11
+    },
+    "scope": "bounded exact algebra and finite Fourier/action controls, not a proof of steepest descent or of an asymptotic local law",
+    "total": 8357
+  },
+  "direct_project_inputs": [
+    "BGS-FLOW-014 (exact finite contour/residue U6-U12; U13-U24 derived bounds reused after replacing central absolute-potential step)",
+    "BGS-FM-017 (transform/action conventions and saddle)",
+    "BGS-TRACE-632 (actual arc discrepancy from pressure prefix)",
+    "BGS-TRACE-2488 (exact first-mean for sharp repeated-comb obstruction)"
+  ],
+  "formal_scope": "12 warning-free bounded Lean kernels, including general finite-list summation by parts/arc discrepancy total variation bound, integer-cleared relative action inequalities, factorial identities. The analytic heat kernel, Fredholm expansion and Sine2 limit are not formalized.",
+  "independent_finite": {
+    "checks": {
+      "comb_Casimir_vs_radial_coefficient": 96,
+      "direct_true_saddles": 60,
+      "stationary_reflected_U18": 180,
+      "true_complex_strip": 540,
+      "uniform_intensity_sharpness": 96,
+      "unsubtracted_vertical_loss": 780
+    },
+    "errors": {
+      "independent_hook_diff": 4.440892098500626e-16
+    },
+    "scope": "independent controls for true complex potential, stationary-reference replacement and exact repeated comb; no large-N simulation of Sine or original-map conclusion",
+    "status": "PASS"
+  },
+  "inherited_external_kernel": "Kieburg-Li-Zhang-Forrester arXiv:2012.11993v2, already in FLOW014; no new kernel claim.",
+  "new_imported_external_contracts": [],
+  "prior_scope": [
+    "BGS-TRACE-2487 (prior strictly slower native rate)"
+  ],
+  "scope": "Every genuine normalized full U(N) heat t_N logN to infinity, including t_N vanishing, gives native all-observation-angle local Sine2, compact factorial tests and all fixed bounded-window count moments. General odd dimension uniform-angle result requires D_N=o(t_N), Nt_N to infinity and t_N<=1. No unheated BGS, no fixed microscopic-age Sine, no confluent pointwise kernel claim.",
+  "sha256": {
+    "frontier/audit_uniform_dyson_heat.json": "cfdae35f57987a2164f0c4282488f48a743384087bf425bab42542cbef1ba337",
+    "frontier/audit_uniform_dyson_heat.md": "d3860e04602af3d4262fa72367ff30156b9bd2f4022d71c44b52fdd81878277a",
+    "frontier/audit_uniform_dyson_heat.py": "b946850b44cbe728f5f278d01c344cc2598f4cb0217828b0e30add57bcc9e668",
+    "root-audit/native_full_sine_above_inverse_log_vanishing_heat_audit.md": "45a3783f88464048598228bd9313e6c37951574e8eb3c01e4ff861aff8b5ec31",
+    "spectral62/NativeArcDiscrepancyHeatFinite.lean": "bef1bd7339a4d035c25e836710efe9e6f78b1b694e6c411ec5067ed28cf2183c",
+    "spectral62/native_full_sine_above_inverse_log_vanishing_heat.md": "9cf92810ad782cd685a473095e084551a51b855a79dc178ebe0db313315bd7ba",
+    "spectral62/native_full_sine_discrepancy_lean_replay.txt": "4fafd3f2b4d0107bff0d96fbd424f9644d78d51cfe5896ca27b68db8ec5e28f8",
+    "spectral62/native_full_sine_discrepancy_replay.json": "4d3092c3527a7fe45fc7299bfd252a39d65881ca16e8ea9b982ec92143b1ea41",
+    "spectral62/verify_native_full_sine_above_inverse_log.py": "dd8b37d7875d58da9a5e985e0110702212df0524b07338afdbfffa672914ecad"
+  }
+}
