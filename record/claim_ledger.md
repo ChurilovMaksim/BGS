@@ -1,5 +1,12 @@
 # Claim ledger
 
+## 2026-12-30: Actual all-odd two-port native second-support transmission and covariance cancellation
+
+- **BGS-TRACE-2462 (proved):** [Actual all-odd second support two-port signed transmission and scaled conditional diagonal-resolvent covariance elimination](../mathematics/fixed-map/registration_trace_2462.md). For the literal original physical unitary in every odd dimension and any fixed interior radii 0<a<b, the exact two-port terminal mixed Poisson ANOVA support norm has a positive diagonal deficit product, a signed cross transmission, and a nonnegative quartic correction. The total absolute sum of signed origin integrals of the cross transmission and total integrated quartic correction tend to zero; separately, the scaled h^2 sum of absolute two-row conditional diagonal-resolvent covariance and scaled self term vanish. This proves an exact asymptotic diagonal-product reduction and a one-sided upper on the second factorial support moment using the actual wider-radius pair Poisson moment and explicit noise constant. The wider pair moment, nonempty support mass, marked Ward, physical positive-ratio upper, microscopic Sine2 and J2 are not evaluated. This is not pointwise total-variation suppression.
+
+Independent reviews: [evidence/research/grothendieck_native_two_port_anova_2462_20261230](../evidence/research/grothendieck_native_two_port_anova_2462_20261230/README.md).
+
+
 ## 2026-12-30: Reviewed older frontier recovery and all-odd actual fixed-return extension
 
 - **BGS-TRACE-2449 (proved):** [An explicit rank-linear physical Weyl aperture observes every actual state by the bare Heisenberg horizon](../mathematics/fixed-map/registration_trace_2449.md). For the literal original tower an explicit physical Weyl aperture has exact rank (42N-37)/5 and bare horizon 5N/41. Its monitored product is exactly nilpotent at bare time and strictly contractive at each nonzero algebraic kick time, including the actual pin, by algebraic exponential-polynomial nonvanishing. The actual near-phase spectral rank bound is at a possibly shrinking dimension-dependent gap scale only; no uniform gap, pair cap or weak law follows.

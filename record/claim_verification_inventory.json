@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "69a905bd5ecbf0f942731c4fe7b5a0ba2679680d",
+  "source_blob_sha": "1036c181f757a3118c109c30a1e05d026630d66f",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -96105,6 +96105,50 @@
         "evidence": 16,
         "verifiers": 1,
         "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2462",
+      "title": "Actual all-odd second support two-port signed transmission and scaled conditional diagonal-resolvent covariance elimination",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the literal original physical unitary in every odd dimension and any fixed interior radii 0<a<b, the exact two-port terminal mixed Poisson ANOVA support norm has a positive diagonal deficit product, a signed cross transmission, and a nonnegative quartic correction. The total absolute sum of signed origin integrals of the cross transmission and total integrated quartic correction tend to zero; separately, the scaled h^2 sum of absolute two-row conditional diagonal-resolvent covariance and scaled self term vanish. This proves an exact asymptotic diagonal-product reduction and a one-sided upper on the second factorial support moment using the actual wider-radius pair Poisson moment and explicit noise constant. The wider pair moment, nonempty support mass, marked Ward, physical positive-ratio upper, microscopic Sine2 and J2 are not evaluated. This is not pointwise total-variation suppression.",
+      "evidence": [
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/finite_replay.json",
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/canonical_render.json",
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/README.md",
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/audits/independent_two_port_anova_signed_correction_audit.md",
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/packets/two-port-anova-manifest/manifest.json",
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/packets/two-port-anova-manifest/two-port-finite.txt",
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/packets/two-port-anova-manifest/two-port-guard-O.txt",
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/packets/two-port-anova-manifest/two-port-guard-OO.txt",
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/packets/two-port-anova-manifest/two-port-guard-env.txt",
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/packets/two-port-anova-manifest/two-port-lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_two_port_anova.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTwoPortANOVAFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 11,
+        "verifiers": 1,
+        "formalization": 1
       },
       "methods": [
         "analytic_proof",

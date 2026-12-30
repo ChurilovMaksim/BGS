@@ -79359,6 +79359,47 @@
         "mathematics/fixed-map/native_positive_ratio_poisson_phase_anova_and_exact_influence.md"
       ],
       "boundary": "Using the exact all-dimensional ordinary Weyl product/covariance and fixed-time Egorov with dimension-free classical fibre-support separation, for every fixed nonzero date the actual generator-eigenbasis mean squared diagonal return tends to zero along all odd dimensions, uniformly over exact eigenbasis choices, without tower WKB compactness. This supplies the sole native input to extend the actual total coordinate influence limit 2b and mask radial homogenization to all odd dimensions. It does not extend W6 matched evaluation, the native upper pin, BGS or J2."
+    },
+    {
+      "id": "BGS-TRACE-2462",
+      "title": "Actual all-odd second support two-port signed transmission and scaled conditional diagonal-resolvent covariance elimination",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2462.md",
+      "dependencies": [
+        "BGS-TRACE-1447",
+        "BGS-TRACE-2447",
+        "BGS-TRACE-2448",
+        "BGS-TRACE-2461"
+      ],
+      "dependency_scope": "The independently audited source proves this statement at the scope printed above. Finite verifiers and Lean kernels certify specified finite arithmetic constituents, not the analytic theorem. Prior registered dependencies retain their original scope. The actual all-odd fixed-date joint-fibre suppression extends prior TRACE1447 and TRACE2461 to distinct source and target energies. Exact scalar Poisson mean/variance and support weights are inherited from TRACE2447/2448; the native two-port limiting estimates are separately audited. Eight finite Lean kernels certify finite algebra, not the limiting theorem.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/finite_replay.json",
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/canonical_render.json",
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/README.md",
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/audits/independent_two_port_anova_signed_correction_audit.md",
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/packets/two-port-anova-manifest/manifest.json",
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/packets/two-port-anova-manifest/two-port-finite.txt",
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/packets/two-port-anova-manifest/two-port-guard-O.txt",
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/packets/two-port-anova-manifest/two-port-guard-OO.txt",
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/packets/two-port-anova-manifest/two-port-guard-env.txt",
+        "evidence/research/grothendieck_native_two_port_anova_2462_20261230/packets/two-port-anova-manifest/two-port-lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_two_port_anova.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTwoPortANOVAFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/grothendieck_native_two_port_anova_2462.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_two_port_anova_signed_correction_and_resolvent_covariance_elimination.md"
+      ],
+      "boundary": "For the literal original physical unitary in every odd dimension and any fixed interior radii 0<a<b, the exact two-port terminal mixed Poisson ANOVA support norm has a positive diagonal deficit product, a signed cross transmission, and a nonnegative quartic correction. The total absolute sum of signed origin integrals of the cross transmission and total integrated quartic correction tend to zero; separately, the scaled h^2 sum of absolute two-row conditional diagonal-resolvent covariance and scaled self term vanish. This proves an exact asymptotic diagonal-product reduction and a one-sided upper on the second factorial support moment using the actual wider-radius pair Poisson moment and explicit noise constant. The wider pair moment, nonempty support mass, marked Ward, physical positive-ratio upper, microscopic Sine2 and J2 are not evaluated. This is not pointwise total-variation suppression."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

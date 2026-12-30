@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2398 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2461.**
-Доказано в заявленном объёме: 2327; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2399 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2462.**
+Доказано в заявленном объёме: 2328; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,7 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2462](mathematics/fixed-map/registration_trace_2462.md) | Actual all-odd second support two-port signed transmission and scaled conditional diagonal-resolvent covariance elimination | proved |
 | [BGS-TRACE-2461](mathematics/fixed-map/registration_trace_2461.md) | All-odd extension of actual native Poisson ANOVA influence and radial-mask homogenization | proved |
 | [BGS-TRACE-2460](mathematics/fixed-map/registration_trace_2460.md) | Exact finite high-clock two-particle-hole Brownian heat compensation and cross-clock covariance | proved |
 | [BGS-TRACE-2459](mathematics/fixed-map/registration_trace_2459.md) | Exact actual shorter-only raw prefix two-mode compression and matched identity limit | proved |
@@ -143,7 +144,6 @@ $$
 | [BGS-TRACE-2449](mathematics/fixed-map/registration_trace_2449.md) | An explicit rank-linear physical Weyl aperture observes every actual state by the bare Heisenberg horizon | proved |
 | [BGS-TRACE-2448](mathematics/fixed-map/registration_trace_2448.md) | Actual native Bernoulli Poisson phase-mask radial homogenization and exact coarse-density stability | proved |
 | [BGS-TRACE-2447](mathematics/fixed-map/registration_trace_2447.md) | Actual native positive determinant-ratio Poisson phase ANOVA has exact sharp total coordinate influence limit | proved |
-| [BGS-TRACE-2446](mathematics/fixed-map/registration_trace_2446.md) | Entire actual bounded marked screened Ward family reduces to fixed signed combinations of complete Schur-projected positive ratio unmatched moments | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

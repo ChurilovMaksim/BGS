@@ -1,5 +1,7 @@
 # BGS research brief
 
+The literal all-odd second support ANOVA eliminates the signed origin-integrated two-port transmission cross term, the nonnegative quartic correction, scaled absolute simultaneous diagonal covariance and scaled self term, without assuming bounded microscopic second moment. The actual diagonal-product moment and wider-radius pair Poisson upper remain open; no physical positive-ratio pin, marked Ward, weak Sine2 or J2 closure.
+
 Lossless recovery of already independently reviewed older exact native aperture, artificial infinite-action obstruction, auxiliary Haar reflection and Brownian heat sectors, actual dimension echo and Schur condensation, physical coherent measured-history synthesis and exact shorter-prefix two-mode compression. New all-odd fixed-date diagonal return extends actual Poisson ANOVA influence and radial mask to all odd dimensions (TRACE2461). Neither all-odd W6 matched evaluation, the projected upper pin, marked Ward signed residuals, weak Sine2 nor J2 is established.
 
 The true native Poisson phase ANOVA total coordinate influence converges exactly to 2b at any fixed pair of interior radii. Its nonempty support mass is still unresolved, but the entire Bernoulli support mask asymptotically homogenizes to scalar radial damping and smaller Poisson noise, with a universal finite positive coarse-density variance bound. The actual projected upper pin, signed marked Ward residuals, weak Sine2 and J2 remain open.
