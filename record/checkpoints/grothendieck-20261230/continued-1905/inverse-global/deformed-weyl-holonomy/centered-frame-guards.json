@@ -1,0 +1,49 @@
+[
+  {
+    "bad": "Green",
+    "returncode": 1,
+    "diagnostic": "RuntimeError: false two-sided Green recurrence sign"
+  },
+  {
+    "bad": "center",
+    "returncode": 1,
+    "diagnostic": "RuntimeError: false centered Gram rank-one sign"
+  },
+  {
+    "bad": "symplectic",
+    "returncode": 1,
+    "diagnostic": "RuntimeError: false deck determinant under common clock"
+  },
+  {
+    "flags": [
+      "-O"
+    ],
+    "env": {},
+    "returncode": 1,
+    "diagnostic": "RuntimeError: Run without -O/-OO/PYTHONOPTIMIZE."
+  },
+  {
+    "flags": [
+      "-OO"
+    ],
+    "env": {},
+    "returncode": 1,
+    "diagnostic": "RuntimeError: Run without -O/-OO/PYTHONOPTIMIZE."
+  },
+  {
+    "flags": [],
+    "env": {
+      "PYTHONOPTIMIZE": "1"
+    },
+    "returncode": 1,
+    "diagnostic": "RuntimeError: Run without -O/-OO/PYTHONOPTIMIZE."
+  },
+  {
+    "flags": [],
+    "env": {
+      "PYTHONOPTIMIZE": "2"
+    },
+    "returncode": 1,
+    "diagnostic": "RuntimeError: Run without -O/-OO/PYTHONOPTIMIZE."
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "bad": "wrong-phase",
+    "returncode": 1,
+    "diagnostic": "RuntimeError: wrong principal holonomy phase or no fixed-clock convergence"
+  },
+  {
+    "flags": [
+      "-O"
+    ],
+    "env": {},
+    "returncode": 1,
+    "diagnostic": "RuntimeError: Run without -O/-OO/PYTHONOPTIMIZE."
+  },
+  {
+    "flags": [
+      "-OO"
+    ],
+    "env": {},
+    "returncode": 1,
+    "diagnostic": "RuntimeError: Run without -O/-OO/PYTHONOPTIMIZE."
+  },
+  {
+    "flags": [],
+    "env": {
+      "PYTHONOPTIMIZE": "1"
+    },
+    "returncode": 1,
+    "diagnostic": "RuntimeError: Run without -O/-OO/PYTHONOPTIMIZE."
+  },
+  {
+    "flags": [],
+    "env": {
+      "PYTHONOPTIMIZE": "2"
+    },
+    "returncode": 1,
+    "diagnostic": "RuntimeError: Run without -O/-OO/PYTHONOPTIMIZE."
+  }
+]

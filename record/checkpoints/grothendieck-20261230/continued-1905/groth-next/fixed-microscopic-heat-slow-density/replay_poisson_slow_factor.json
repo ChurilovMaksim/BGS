@@ -1,0 +1,97 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "N": 5,
+      "p": 2,
+      "H": 1.4,
+      "pair_identity_error": 1.1102230246251565e-15,
+      "quadrature_error": 1.2319825964945963e-08,
+      "generator_error": 4.440892098500626e-16,
+      "parts_error": 1.457167719820518e-16,
+      "slow_gradient_ratio": 1.5653809284036517
+    },
+    {
+      "N": 5,
+      "p": 2,
+      "H": 3.2,
+      "pair_identity_error": 6.661338147750939e-16,
+      "quadrature_error": 2.942842719511063e-09,
+      "generator_error": 5.721958498152797e-17,
+      "parts_error": 2.168404344971009e-19,
+      "slow_gradient_ratio": 1.3935216107753021
+    },
+    {
+      "N": 7,
+      "p": 3,
+      "H": 1.4,
+      "pair_identity_error": 2.220446049250313e-15,
+      "quadrature_error": 1.899839124908098e-08,
+      "generator_error": 5.661048867003677e-16,
+      "parts_error": 1.6115624459911437e-12,
+      "slow_gradient_ratio": 4.073584306133852
+    },
+    {
+      "N": 7,
+      "p": 3,
+      "H": 3.2,
+      "pair_identity_error": 1.5543122344752192e-15,
+      "quadrature_error": 4.3176759945140475e-09,
+      "generator_error": 6.582812753581314e-17,
+      "parts_error": 1.0842021724855044e-19,
+      "slow_gradient_ratio": 4.12317368463143
+    },
+    {
+      "N": 9,
+      "p": 3,
+      "H": 1.4,
+      "pair_identity_error": 1.942890293094024e-15,
+      "quadrature_error": 1.880969952017253e-08,
+      "generator_error": 5.79553433516819e-16,
+      "parts_error": 1.7462138506008085e-11,
+      "slow_gradient_ratio": 4.264499057491679
+    },
+    {
+      "N": 9,
+      "p": 3,
+      "H": 3.2,
+      "pair_identity_error": 8.881784197001252e-16,
+      "quadrature_error": 4.092671090916156e-09,
+      "generator_error": 5.051591013050332e-17,
+      "parts_error": 0.0,
+      "slow_gradient_ratio": 4.530479095598551
+    }
+  ],
+  "slow_density_comparators": [
+    {
+      "N": 10201,
+      "M": 101,
+      "r": 101,
+      "H": 101.0,
+      "mean": 1.0,
+      "variance": 0.3130352854993313,
+      "median": 0.7615941559557649,
+      "fraction_near_one": 0.0810546875
+    },
+    {
+      "N": 101101,
+      "M": 101,
+      "r": 1001,
+      "H": 100.10000000000001,
+      "mean": 1.0000000000000022,
+      "variance": 9.033311132254045,
+      "median": 0.0996679946249559,
+      "fraction_near_one": 0.01513671875
+    },
+    {
+      "N": 903301,
+      "M": 301,
+      "r": 3001,
+      "H": 30.01,
+      "mean": 1.0000000000002152,
+      "variance": 99.00333331116812,
+      "median": 0.009999666679999542,
+      "fraction_near_one": 0.004638671875
+    }
+  ]
+}
