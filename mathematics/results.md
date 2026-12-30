@@ -1,5 +1,13 @@
 # Theorem families and their limits
 
+## 2026-12-30: Actual all-odd full finite projected Schur and selected triangular matched transfers
+
+- **BGS-TRACE-2464 (proved):** [Actual all-odd scope of the complete finite Schur-projected matched W6 transfer to exact finite CUE](../mathematics/fixed-map/registration_trace_2464.md). For the literal original physical unitary at every sufficiently large odd dimension, including composites and dimensions outside the selected tower, rederive the exact primitive-repetition deck action/winding parity and uniform trace-class repeat plus first-lap inputs from the audited all-odd sector/kernel and same-geometric modulus formulas. These furnish quantitative input (3) of TRACE2423 under the all-odd assumption, and its subsequent complete finite Schur/Hall projected matched proof uses no tower restriction. Consequently the full finite projected matched ratio for any fixed admitted probes and shifts equals the exact finite-dimensional CUE reference plus o(1) along all odd dimensions. This is the matched term only: no all-odd extension of the separate triangular TRACE1210 claim, no actual unmatched signed cancellation, no projected positive ratio upper, Ward, common-origin weak Sine2 or J2 closure.
+- **BGS-TRACE-2465 (proved):** [Actual all-odd scope of the original selected triangular W6 matched canonical form factor and contrast](../mathematics/fixed-map/registration_trace_2465.md). For the literal original physical unitary at every sufficiently large odd dimension, the original exact triangular direct/reflected projected representation of TRACE1210 inherits the all-odd primitive Fredholm, repeat, trace-class and first-lap inputs from TRACE2464. Its exact light/heavy factor and projection identity yield the selected matched triangular K_N(m)=min(m,N)+O_B(1) uniformly 1≤m≤BN. Consequently the selected canonical matched variance contribution tends to 8/3 and the selected K_match−m ramp contrast is −4/3 in the same normalization. The contrast is NOT a separate identification of a literal distinct-primitive subset of the original orbit J2. The actual unselected signed unmatched residual, actual J2 and total V limit, marked Ward and common-origin weak Sine2 remain unproved.
+
+Independent reviews: [evidence/research/grothendieck_native_all_odd_schur_triangular_2464_2465_20261230](../evidence/research/grothendieck_native_all_odd_schur_triangular_2464_2465_20261230/README.md).
+
+
 ## 2026-12-30: Actual marked native first and second ANOVA evaluation and ratio-damped extension
 
 - **BGS-TRACE-2463 (proved):** [Actual all-odd marked first and second factorial ANOVA influence and ratio-damped equality on physical density cutoffs](../mathematics/fixed-map/registration_trace_2463.md). For the literal original physical unitary in every odd dimension and any fixed interior radii 0<a<b, genuine marked first ANOVA influence and marked signed two-port transmission are evaluated for arbitrary bounded marks depending only on the physical origin and physical spectrum. A pointwise fourth-moment estimate for the actual auxiliary Poisson-phase martingale on bounded physical Poisson-density cutoffs removes the remaining bad-label diagonal-product error and gives the complete leading marked second factorial support equality, including the actual signed radial derivative. The companion extends it to fixed positive-ratio-damped polynomial marks by deterministic tail suppression, including fixed decaying single spectral-label probe products, but not N-scaled generator-diagonal same-label Gram products or unscreened conjugates. The actual conditional noisy positive density square remains unevaluated; unmarked M=1, undamped polynomial marks, a native physical positive-ratio upper, full unweighted screened Ward, weak Sine2 and J2 are not proved.
@@ -1679,7 +1687,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2400 registered claims: 2329 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2402 registered claims: 2331 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1846,7 +1854,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2290 claims)
+### TRACE family (2292 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4140,5 +4148,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2461` | **PROVED** | All-odd extension of actual native Poisson ANOVA influence and radial-mask homogenization |
 | `BGS-TRACE-2462` | **PROVED** | Actual all-odd second support two-port signed transmission and scaled conditional diagonal-resolvent covariance elimination |
 | `BGS-TRACE-2463` | **PROVED** | Actual all-odd marked first and second factorial ANOVA influence and ratio-damped equality on physical density cutoffs |
+| `BGS-TRACE-2464` | **PROVED** | Actual all-odd scope of the complete finite Schur-projected matched W6 transfer to exact finite CUE |
+| `BGS-TRACE-2465` | **PROVED** | Actual all-odd scope of the original selected triangular W6 matched canonical form factor and contrast |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

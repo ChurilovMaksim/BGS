@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "18f5988d46c6dab9c40d6fafa16f04c89e8f3d06d640b78b77ab5eb8b7c90024",
+  "registry_sha256": "c747520cc591d93c1cc4c4c4a5174138f445f9122af53bba5b972b39784958ef",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -118,6 +118,7 @@
     "manuscript/unified_sections/grothendieck_reviewed_legacy_2449_2461.tex",
     "manuscript/unified_sections/grothendieck_native_two_port_anova_2462.tex",
     "manuscript/unified_sections/grothendieck_native_marked_two_port_2463.tex",
+    "manuscript/unified_sections/grothendieck_native_all_odd_schur_triangular_2464_2465.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -185,15 +186,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2400,
-    "claim_sources": 2159,
-    "claims_with_prose_locator": 2261,
+    "claims": 2402,
+    "claim_sources": 2161,
+    "claims_with_prose_locator": 2263,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 56,
-    "claims_with_either_locator": 2400,
+    "claims_with_either_locator": 2402,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3366,
-    "topic_paths_without_direct_registered_claim": 1218
+    "maintained_topic_paths": 3370,
+    "topic_paths_without_direct_registered_claim": 1220
   },
   "claims": [
     {
@@ -111651,6 +111652,93 @@
       ],
       "registered_boundary": "For the literal original physical unitary in every odd dimension and any fixed interior radii 0<a<b, genuine marked first ANOVA influence and marked signed two-port transmission are evaluated for arbitrary bounded marks depending only on the physical origin and physical spectrum. A pointwise fourth-moment estimate for the actual auxiliary Poisson-phase martingale on bounded physical Poisson-density cutoffs removes the remaining bad-label diagonal-product error and gives the complete leading marked second factorial support equality, including the actual signed radial derivative. The companion extends it to fixed positive-ratio-damped polynomial marks by deterministic tail suppression, including fixed decaying single spectral-label probe products, but not N-scaled generator-diagonal same-label Gram products or unscreened conjugates. The actual conditional noisy positive density square remains unevaluated; unmarked M=1, undamped polynomial marks, a native physical positive-ratio upper, full unweighted screened Ward, weak Sine2 and J2 are not proved.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2464",
+      "state": "proved",
+      "title": "Actual all-odd scope of the complete finite Schur-projected matched W6 transfer to exact finite CUE",
+      "source": "mathematics/fixed-map/registration_trace_2464.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_native_all_odd_schur_triangular_2464_2465.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_native_all_odd_schur_triangular_2464_2465.tex",
+          "line": 6
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-1129",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-2423"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_native_all_odd_schur_triangular_2464_2465_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_native_all_odd_schur_triangular_2464_2465_20261230/finite_replay.json",
+        "evidence/research/grothendieck_native_all_odd_schur_triangular_2464_2465_20261230/canonical_render.json",
+        "evidence/research/grothendieck_native_all_odd_schur_triangular_2464_2465_20261230/README.md",
+        "evidence/research/grothendieck_native_all_odd_schur_triangular_2464_2465_20261230/audits/2464-independent_scope_audit.md",
+        "evidence/research/grothendieck_native_all_odd_schur_triangular_2464_2465_20261230/packets/scope-manifest/finite.json",
+        "evidence/research/grothendieck_native_all_odd_schur_triangular_2464_2465_20261230/packets/scope-manifest/guard.txt",
+        "evidence/research/grothendieck_native_all_odd_schur_triangular_2464_2465_20261230/packets/scope-manifest/lean.log",
+        "evidence/research/grothendieck_native_all_odd_schur_triangular_2464_2465_20261230/packets/scope-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_repeat_scope.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAllOddRepeatParityFinite.lean"
+      ],
+      "registered_boundary": "For the literal original physical unitary at every sufficiently large odd dimension, including composites and dimensions outside the selected tower, rederive the exact primitive-repetition deck action/winding parity and uniform trace-class repeat plus first-lap inputs from the audited all-odd sector/kernel and same-geometric modulus formulas. These furnish quantitative input (3) of TRACE2423 under the all-odd assumption, and its subsequent complete finite Schur/Hall projected matched proof uses no tower restriction. Consequently the full finite projected matched ratio for any fixed admitted probes and shifts equals the exact finite-dimensional CUE reference plus o(1) along all odd dimensions. This is the matched term only: no all-odd extension of the separate triangular TRACE1210 claim, no actual unmatched signed cancellation, no projected positive ratio upper, Ward, common-origin weak Sine2 or J2 closure.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2465",
+      "state": "proved",
+      "title": "Actual all-odd scope of the original selected triangular W6 matched canonical form factor and contrast",
+      "source": "mathematics/fixed-map/registration_trace_2465.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_native_all_odd_schur_triangular_2464_2465.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_native_all_odd_schur_triangular_2464_2465.tex",
+          "line": 27
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1210",
+        "BGS-TRACE-2464"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_native_all_odd_schur_triangular_2464_2465_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_native_all_odd_schur_triangular_2464_2465_20261230/finite_replay.json",
+        "evidence/research/grothendieck_native_all_odd_schur_triangular_2464_2465_20261230/canonical_render.json",
+        "evidence/research/grothendieck_native_all_odd_schur_triangular_2464_2465_20261230/README.md",
+        "evidence/research/grothendieck_native_all_odd_schur_triangular_2464_2465_20261230/audits/2465-independent_scope_audit.md",
+        "evidence/research/grothendieck_native_all_odd_schur_triangular_2464_2465_20261230/independent-triangular/check_triangular_D.py",
+        "evidence/research/grothendieck_native_all_odd_schur_triangular_2464_2465_20261230/independent-triangular/finite.json",
+        "evidence/research/grothendieck_native_all_odd_schur_triangular_2464_2465_20261230/independent-triangular/independent_triangular_matched_scope_audit.md",
+        "evidence/research/grothendieck_native_all_odd_schur_triangular_2464_2465_20261230/packets/scope-manifest-triangular/finite.json",
+        "evidence/research/grothendieck_native_all_odd_schur_triangular_2464_2465_20261230/packets/scope-manifest-triangular/guard.txt",
+        "evidence/research/grothendieck_native_all_odd_schur_triangular_2464_2465_20261230/packets/scope-manifest-triangular/lean.log",
+        "evidence/research/grothendieck_native_all_odd_schur_triangular_2464_2465_20261230/packets/scope-manifest-triangular/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_triangular_scope.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAllOddTriangularProjectionFinite.lean"
+      ],
+      "registered_boundary": "For the literal original physical unitary at every sufficiently large odd dimension, the original exact triangular direct/reflected projected representation of TRACE1210 inherits the all-odd primitive Fredholm, repeat, trace-class and first-lap inputs from TRACE2464. Its exact light/heavy factor and projection identity yield the selected matched triangular K_N(m)=min(m,N)+O_B(1) uniformly 1≤m≤BN. Consequently the selected canonical matched variance contribution tends to 8/3 and the selected K_match−m ramp contrast is −4/3 in the same normalization. The contrast is NOT a separate identification of a literal distinct-primitive subset of the original orbit J2. The actual unselected signed unmatched residual, actual J2 and total V limit, marked Ward and common-origin weak Sine2 remain unproved.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -112209,7 +112297,21 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/all_odd_full_schur_scope_working_20261230.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/all_odd_one_spacing_void_20261130.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/all_odd_triangular_matched_scope_working_20261230.md",
       "topics": [
         "fixed-map"
       ],
@@ -137560,6 +137662,24 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2463"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2464.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2464"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2465.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2465"
       ]
     },
     {

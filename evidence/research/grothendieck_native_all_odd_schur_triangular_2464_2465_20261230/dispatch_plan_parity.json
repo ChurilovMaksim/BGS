@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "scope": "Fresh inert plan-entrypoint comparison on exact scientific commit, no scientific verifier executed by this receipt; all previous complete-plan entries identical as parsed portable argv/source/producer records, exactly two new maintained proof verifiers. Hosted computation remains mandatory.",
+  "base_science_local_commit": "024fbc36552c511f9675950a1f69155d7cc50d86",
+  "base_remote_commit": "73d7ebb2360566030d496165f7c052da66b5acc4",
+  "base_tree": "57f8218beee19a5eb2074a0ead85db25fd79c68b",
+  "base_plan_document_sha256": "c6d5e7647adf7b1a6d6f00bead27f09e7c73184d3bd7d2ac7e1f9c415823843d",
+  "base_plan_sha256": "6b1ba5cab69ee979be19d5f9def98264f0f7924ba4eacfab6794ea94b7e75c58",
+  "base_count": 2418,
+  "science_local_commit": "8a0a1987b260fc0a67743729f8e3021b839461b5",
+  "science_tree": "9e701202997fa538aa3912d95a99db11dc5adef1",
+  "new_plan_document_sha256": "547a5189d5f98c622d1e24b7456c24bc687c8d51c1b1f0111e300ef9df6e41a0",
+  "new_plan_sha256": "384355c6ff3f9634d22d783a4d25d473b4cdd64e08218f6b69dcb7d1d98e5a8b",
+  "new_count": 2420,
+  "new_invocations": [
+    {
+      "name": "verify_repeat_scope",
+      "source": "computations/verification/verify_repeat_scope.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_repeat_scope.py"
+      ],
+      "producer": null
+    },
+    {
+      "name": "verify_triangular_scope",
+      "source": "computations/verification/verify_triangular_scope.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_triangular_scope.py"
+      ],
+      "producer": null
+    }
+  ]
+}
