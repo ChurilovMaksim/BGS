@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "58af0c483fdb9ec99fae4de444a11fb6d7d7d06b5082d2683369c76d215175ea",
+  "registry_sha256": "d1abcf6bfa9d9823b6b9f69d084b249f5b4c630ea4dfa7ecb8a7465eebcd5309",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -125,6 +125,7 @@
     "manuscript/unified_sections/grothendieck_native_plane_graph_pair_2471.tex",
     "manuscript/unified_sections/grothendieck_native_composite_pair_2472.tex",
     "manuscript/unified_sections/grothendieck_native_branch_cartan_2473_2474.tex",
+    "manuscript/unified_sections/grothendieck_native_level_coproduct_2475.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -192,15 +193,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2411,
-    "claim_sources": 2170,
-    "claims_with_prose_locator": 2272,
+    "claims": 2412,
+    "claim_sources": 2171,
+    "claims_with_prose_locator": 2273,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 56,
-    "claims_with_either_locator": 2411,
+    "claims_with_either_locator": 2412,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3389,
-    "topic_paths_without_direct_registered_claim": 1230
+    "maintained_topic_paths": 3392,
+    "topic_paths_without_direct_registered_claim": 1232
   },
   "claims": [
     {
@@ -112185,6 +112186,61 @@
       ],
       "registered_boundary": "For fixed r≥2 source original odd physical dimensions N_j with min n_*→∞ and bounded max/min ratio, K=ΣN_j, canonical level-K theta space (including auxiliary even K only), normalize ordinary multiplication of theta sections of the same prequantum bundle by sqrt(K/prod N_j). Exact deck kernel diagonal and cross-deck Gaussian bound give exponential near-coisometry in operator norm (error O(K exp(-pi n_*/8))). Exact polar coisometry Mhat has an asymptotically unit-norm exact kernel vector whose image under tensor of actual original U_{N_j} has nonvanishing Cartan leakage |beta|/(sqrt(2)|alpha|^((r+1)/2)), with alpha,beta Bogoliubov coefficients of actual fixed-point linear symplectic S=DC_tau(0)L, beta nonzero and uniform ratio-independent; r=3 positive lower bound >1/40. Consequently liminf of operator norm of Mhat tensor U minus V_K Mhat is bounded below by the same positive constant for ANY target linear operator V_K even of unbounded norm, also for original M. In particular three odd levels yield original odd K and actual U_K, and no scalar target rescaling repairs the canonical intertwiner. Even K target theta auxiliary only, no original even U. Classical theta multiplicativity of smooth prequantum sections is compatible, but fixed holomorphic polarization discards nontrivial relative squeezed oscillator dynamics. This is a genuine literal nonzero-kick fixed-time negative renormalization theorem for canonical theta product, not exclusion of other spectral-dependent identifications, weak/tracial or low-dimensional observables, alternative interlevel constructions, J2 or BGS.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2475",
+      "state": "proved",
+      "title": "Exact global additive quantum-level center-relative coproduct with fully interacting dynamics and complete finite twisted deck trace decomposition",
+      "source": "mathematics/fixed-map/registration_trace_2475.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_native_level_coproduct_2475.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_native_level_coproduct_2475.tex",
+          "line": 6
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-765",
+        "BGS-TRACE-2474"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/finite_replay.json",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/canonical_render.json",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/README.md",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/audits/deck_companion-audit_additive_coproduct_deck_twist_sector_trace.md",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/audits/main-audit_exact_additive_level_center_relative_coproduct.md",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/packets/deck_companion/deck-finite-fresh.json",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/packets/deck_companion/deck-finite.json",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/packets/deck_companion/deck-guard-O.log",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/packets/deck_companion/deck-guard-OO.log",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/packets/deck_companion/deck-guard-env.log",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/packets/deck_companion/deck-lean.log",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/packets/main-manifest.json",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/packets/main/finite-fresh.json",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/packets/main/finite.json",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/packets/main/guard-O.log",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/packets/main/guard-OO.log",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/packets/main/guard-env.log",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/packets/main/lean.log",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/packets/unified-manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_additive_level_coproduct.py",
+        "computations/verification/verify_native_additive_deck_twist.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAdditiveLevelCoproductFinite.lean",
+        "formalization/Bgs/NativeAdditiveDeckTwistFinite.lean"
+      ],
+      "registered_boundary": "For any fixed r≥2 positive odd source levels n_i, K=sum n_i and F=diag(n_i), explicit integer weighted isogeny A with center column ones and D=A^T F A=diag(K,d_1,...,d_{r-1}), relative d_k=S_k n_{k+1} S_{k+1}/gcd(S_k,n_{k+1})² positive even integer. Exact parity and weighted symplectic line multipliers. There is a finite isometry J to the auxiliary ordinary comb tensor levels d_a (even levels auxiliary only, no original physical even family), with exact grid range and joint Weyl covariance; full correlated actual kick and auxiliary bare dynamics intertwine original tensor U exactly up to the stated scalar convention. This gives exact trace at ALL clocks, no phase average or asymptotic truncation. For equal source levels n_i=N, d=(rN,2N,6N,...,r(r-1)N), Delta=|det A|=r!. The ordinary interacting generator is explicitly not asymptotically decoupled on the full auxiliary space (exact positive normalized HS correction), and the equal odd triple center-only generator has exact positive compressed range leakage; not a full fixed-time exponent comparison. Complete abelian deck group of order Delta² gives exact finite Fourier projector for zero-twist J range, exact twisted standard comb character sectors with explicit bare twist permutation and interacting same physical generator covariance, and full auxiliary all-clock trace decomposition over returned source-sector products. For equal N the (r!)² sectors are constant in N and clock; exact zero-twist coefficient gives product_i Tr U_{n_i}^m (positive shores only). Modulus yields |p_m|² in equal pair, or appropriate 2/3 power for equal odd triple. Relative modes and all nonlinear phases are retained; no independent Haar averaging, no scalar relative-vacuum reduction or separate interacting trace evaluation, no signed conjugate theorem here, no J2 or BGS weak Sine2 conclusion.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -117145,6 +117201,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_additive_coproduct_deck_twist_sector_trace.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_adjacent_binary_polylog_closed_mark_design.md",
       "topics": [
         "fixed-map"
@@ -119762,6 +119825,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1583"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_exact_additive_level_center_relative_coproduct.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_exact_all_clock_no_weyl_mark_deletion.md",
@@ -138277,6 +138347,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2474"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2475.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2475"
       ]
     },
     {

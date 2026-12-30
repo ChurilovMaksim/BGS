@@ -1,0 +1,223 @@
+% Exact additive center-relative coproduct and full deck trace decomposition; finite algebra kernels only.
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+\newcommand{\GrothLevelCoproductDisplay}[2]{\par\begingroup\smallskip\noindent\makebox[\linewidth][c]{\sbox0{\(\displaystyle #1\)}\ifdim\wd0>.91\linewidth\resizebox{.91\linewidth}{!}{\usebox0}\else\usebox0\fi\hspace{.5em}#2}\par\smallskip\endgroup}
+
+% exact source 78703db2db4f96cd016c2c2d446981dead1fd3b33d31c653bff6cb4ae819f67f
+\noindent\textbf{BGS-TRACE-2475.} \BgsSource{mathematics/fixed-map/native_exact_additive_level_center_relative_coproduct.md}{Proof source.}\par
+\subsection{Exact additive quantum-level coproduct with all center and relative degrees of freedom}
+
+\textbf{Scope.} This is a global exact finite-dimensional identity for the original fixed-strength physical U\_N at odd source dimensions, with no phase average and no approximation at long clocks. It retains all relative sectors, unlike the diagonal theta product. The center is at the sum of source levels, and the relative spaces have explicit integer levels (even in the all-odd case). Even levels are \textbf{auxiliary ordinary comb quantizations}, not claimed original physical even matrices. The resulting operator has an explicit correlated kick; discarding the relative factor or replacing it by a scalar is not justified. A trace identity holds at every clock, including Heisenberg clocks. It does not evaluate the resulting interacting trace or prove J2.
+
+\subsubsection{1. Weighted integral center/relative coordinates}
+
+Take r\textgreater=2 and any positive odd source levels n\_1,\ldots,n\_r. Set K=sum\_i n\_i and let F=diag(n\_1,\ldots,n\_r). There is an explicit integral invertible r by r matrix A whose first column is the vector of ones and
+\GrothLevelCoproductDisplay{A^T F A=\operatorname{diag}(d_0,\ldots,d_{r-1})=D,qquad d_0=K.
+}{(1)}
+ For k=1,\ldots,r\ensuremath{\mathord{-}}1 write S\_k=sum\_\{i\textless=k\} n\_i, g\_k=gcd(S\_k,n\_\{k+1\}). Column k (zero-indexed, after the center column) has entries n\_\{k+1\}/g\_k in positions i\textless=k, \ensuremath{\mathord{-}}S\_k/g\_k in position k+1, and 0 later. Each is F-orthogonal to the center by construction. For j\textless k, column j is supported in the first k positions, on which column k is constant, and has F-weighted sum zero. Thus their mutual F-orthogonality is exact. Their weighted squared lengths are
+\GrothLevelCoproductDisplay{d_k=S_k n_{k+1} S_{k+1}/g_k^2 .
+}{(2)}
+ In particular d\_k is a positive integer and even when all n\_i are odd, since sum\_i n\_i A\_\{ik\}\textsuperscript{2} is congruent to sum\_i n\_i A\_\{ik\}=0 modulo 2. Let Delta=\textbar det A\textbar. Equation (1) gives Delta\textsuperscript{2}=prod\_a d\_a/prod\_i n\_i.
+
+For equal source levels n\_i=N, the matrix has center column ones and column k equal to (1,\ldots,1,\ensuremath{\mathord{-}}k,0,\ldots,0), with d\_0=rN, d\_k=k(k+1)N, Delta=r!. Thus for r=3 the columns are (1,1,1),(1,\ensuremath{\mathord{-}}1,0),(1,1,\ensuremath{\mathord{-}}2) and the target levels are (3N,2N,6N); for r=2 the levels are (2N,2N). These are explicit integer isogenies on the copy-coordinate tori, not changes of the physical map's phase-space coordinates within any single source.
+
+The prequantum geometry also matches exactly. Apply x=A y in the copy index both to all q and to all p coordinates. The weighted symplectic forms transform by (1). The source product line multiplier for a deck vector of target copies m=(m\_q,m\_p) is
+\GrothLevelCoproductDisplay{\prod_i (-1)^{n_i(Am_q)_i(Am_p)_i}
+ e^{-i\pi n_i\sigma((Am)_i,(Ay)_i)}
+ =\prod_a(-1)^{d_a m_{q,a}m_{p,a}}e^{-i\pi d_a\sigma(m_a,y_a)} .}{}
+ Thus parity/zero boundary characteristic is exact, including the even auxiliary relative levels. Restricting to the center diagonal y\_rel=0 adds the line degrees, but the full transformation retains the relative directions and their line bundles.
+
+\subsubsection{2. Exact finite isometry and joint Weyl covariance}
+
+For any positive integer n, on the ordinary periodic comb Hilbert space H\_n=C\^{}n define the ordinary half-phase Weyl
+\GrothLevelCoproductDisplay{(W_n(k,l)f)_j=e^{2\pi i k(j+l/2)/n}f_{j+l\bmod n},\qquad k,l\in\mathbb Z .
+}{(3)}
+ Here l/2 is the real half-integer, not the modular inverse of two. It is well-defined at even levels; at odd levels the plane ordinary symbol with its required half-period shift is exactly the original raw-matrix generator.
+
+Let X=prod\_i ((1/n\_i)Z/Z) be the source position grid, Y=prod\_a ((1/d\_a)Z/Z) the target grid. Call y in Y valid if Ay mod Z\^{}r lies in X. For every x in X, its torus preimages under A all lie in Y, because
+\GrothLevelCoproductDisplay{A^{-1}=D^{-1}A^T F}{}
+ and F(x+integer vector) is integral. Each x has exactly Delta preimages on the torus (index of A Z\^{}r in Z\^{}r). Define
+\GrothLevelCoproductDisplay{(J f)(y)=\begin{cases}\Delta^{-1/2} f(A y),&y\ \text{valid},\\
+ 0,&\text{otherwise}.
+ \end{cases}
+}{(4)}
+ With counting norms J is an exact isometry from tensor\_i H\_\{n\_i\} to tensor\_a H\_\{d\_a\}. Its range is precisely the vectors supported on valid positions and constant on the Delta torus preimages of each source position. The target dimension is Delta\textsuperscript{2} times the source dimension; the range projection P=J J* is orthogonal. Its matrix in the position basis is 1/Delta on valid pairs with equal A y and zero otherwise.
+
+For d=(k,l), source i Weyl acts with shift l/n\_i in x\_i and phase e(k(x\_i+l/(2n\_i))), e(t)=exp(2pi i t). Then
+\GrothLevelCoproductDisplay{\boxed{\
+ J W_{n_i}^{(i)}(d)=
+ \left(\bigotimes_{a=0}^{r-1}W_{d_a}(A_{ia}d)\right)J .\ }}{(5)}
+ Here all other source factors are identity and A\_\{ia\}d=(A\_\{ia\}k,A\_\{ia\}l). To see it, the target shifts are A\_\{ia\}l/d\_a, which change x by l e\_i/n\_i because A D\^{}-1 A\^{}T=F\^{}-1. Hence validity and equal-preimage structure are preserved. The product phase is e(k sum\_a A\_\{ia\}y\_a + (kl/2) sum\_a A\_\{ia\}\textsuperscript{2}/d\_a), exactly the source phase because the diagonal element of that inverse identity is 1/n\_i. All representatives modulo integers yield the same phase. This proves covariance also on invalid rows and for arbitrary integer labels, with no modular halves used.
+
+\subsubsection{3. Exact bare metaplectic factor across unequal levels, including auxiliary even levels}
+
+Use h\_n=(2pi n)\^{}(-1) on the real line. Let R\_\{m,n\}=(-1)\^{}\{n m\_q m\_p\} times the ordinary plane Weyl translation by m\ensuremath{\in}Z\textsuperscript{2}. These form an abelian integer representation at every n; their invariant combs are precisely
+\GrothLevelCoproductDisplay{\mathcal C_n u=n^{-1/2}\sum_{j\in\mathbb Z} u_{j\bmod n}\delta(q-j/n).}{}
+ This follows using the two coordinate integer translations; the sign is exactly the one canceling their Weyl central factors. The plane Fourier periodization formula Theta\_n f(j)=n\^{}-1/2 sum\_a f(j/n-a) and pairing (3.4)--(3.6) of \nolinkurl{odd_trace_and_algebraic_rigidity.md} extend identically to even n with this level sign. All these statements are elementary Poisson summation on Schwartz functions. Theta\_n is onto since one may choose smooth compactly supported bumps whose samples only hit selected residues.
+
+The plane mu\_\{L,h\_n\} for L={[}{[}3,\ensuremath{\mathord{-}}4{]},{[}\ensuremath{\mathord{-}}2,3{]}{]} has kernel
+\GrothLevelCoproductDisplay{C_n e^{i F_0(Q,q)/h_n},\quad
+ C_n=e^{i\pi/4}\sqrt n/2,\quad F_0=-(3Q^2-2Qq+3q^2)/8.}{}
+ It commutes with the comb periodization because its exact Weyl covariance and L\ensuremath{\equiv}I mod2 preserve R\_\{m,n\} and permute the deck. Denote the unitary finite quotient by B\_n at every n.~Its unitarity follows from the exact periodization pairing and unitary plane covariance (and surjectivity of Theta\_n). For odd n, the frozen §4 exact scalar of \nolinkurl{odd_trace_and_algebraic_rigidity.md} gives M\_n=zeta\_n B\_n with zeta\_n=e\_8(3n\ensuremath{\mathord{-}}1) (equivalently B\_n=e\_8(1\ensuremath{\mathord{-}}3n)M\_n). We use this exact scalar, not an arbitrary rephase. This avoids making any even original-matrix identification.
+
+On real r-copy wavefunctions define the unitary coordinate pullback C\_A f(y)=sqrt(Delta) f(Ay). Since F\_0 is a homogeneous quadratic in input/output and (1) holds,
+\GrothLevelCoproductDisplay{\sum_i n_i F_0((A Y)_i,(A y)_i)=\sum_a d_a F_0(Y_a,y_a).}{}
+ The plane metaplectic prefactors transform by prod C\_\{d\_a\}/prod C\_\{n\_i\}=Delta (same r factors of e\^{}\{i pi/4\}/2). Change the integration variables x=A y in the plane kernel. Its Jacobian Delta cancels that prefactor, yielding the exact plane intertwining
+\GrothLevelCoproductDisplay{C_A\bigotimes_i\mu_{L,h_{n_i}}
+    =\left(\bigotimes_a\mu_{L,h_{d_a}}\right) C_A.
+}{(6)}
+ One may extend to distributions by the continuous Schwartz action of metaplectic and invertible linear pullback.
+
+For clarity the normalization on invariant combs is as follows. A product source delta at its x-grid point pulls back into the single target point A\^{}-1 x with distribution Jacobian Delta\^{}-1, and the unitary C\_A multiplies by sqrt Delta. Thus the pulled-back coefficient is (prod n\_i)\^{}-1/2 Delta\^{}-1/2 times f(j). All these target positions are exactly the valid grid and its integer lifts by the formula for A\^{}-1. On the other hand the target comb applied to J f has coefficient (prod d\_a)\^{}-1/2 Delta\^{}-1/2 f(j). Their ratio is Delta by (1). Consequently
+\GrothLevelCoproductDisplay{C_A(\bigotimes_i\mathcal C_{n_i})=\Delta(\bigotimes_a\mathcal C_{d_a}) J.}{}
+ The common nonzero scalar cancels in (6), and injectivity of the comb embeddings gives
+\GrothLevelCoproductDisplay{\boxed{\ J\bigotimes_i B_{n_i}=\left(\bigotimes_a B_{d_a}\right)J .\ }}{(7)}
+ This is an exact global bare tensor renormalization with \textbf{all} relative spaces retained, not a local Gaussian-vacuum approximation.
+
+\subsubsection{4. Exact transformed literal kick and all-clock trace identity}
+
+The physical ordinary real symbol g is the fixed corrected symbol of TRACE765, including r(q+1/2) in the p-dependent term. Its finite Fourier coefficients g\_d satisfy g\_\{-d\}=conj(g\_d), and for original odd source levels A\_\{n\_i\}=sum\_d g\_d W\_\{n\_i\}(d) exactly by the checked descent (5.1)--(5.5) of \nolinkurl{odd_trace_and_algebraic_rigidity.md}. Define the full auxiliary generator on tensor\_a H\_\{d\_a\}
+\GrothLevelCoproductDisplay{\mathcal H_{\mathbf n}
+ =\sum_i n_i\sum_d g_d\bigotimes_a W_{d_a}(A_{ia}d)
+ =\sum_d g_d W_K(d)\otimes
+              \left(\sum_i n_i\bigotimes_{a\ge1}W_{d_a}(A_{ia}d)\right).
+}{(8)}
+ It is Hermitian: ordinary Weyls have W(d)*=W(\ensuremath{\mathord{-}}d), and g is real. Equation (5) intertwines the sum of source generators, so exponential power series give the exact physical fixed-strength intertwining,
+\GrothLevelCoproductDisplay{\widetilde U_{\mathbf n} J=J\bigotimes_i U_{n_i},\qquad
+ \widetilde U_{\mathbf n}=(\prod_i\zeta_{n_i})
+          e^{i\tau\mathcal H_{\mathbf n}}\bigotimes_a B_{d_a}.
+}{(9)}
+ Every operator on the right is genuine finite unitary; in particular the range of J is reducing for U\_tilde, and P commutes with it. No expanding-time approximation is involved. Hence all integer clocks m satisfy
+\GrothLevelCoproductDisplay{\boxed{\
+ \operatorname{Tr}(P\widetilde U_{\mathbf n}^{m})
+ =\prod_i \operatorname{Tr}U_{n_i}^{m}.\ }}{(10)}
+ For two equal odd levels, the source pair is U\_N tensor U\_N (unconjugated); taking the modulus of the exact complex trace gives \textbar p\_m\textbar\textsuperscript{2}=\textbar Tr(P U\_tilde\^{}m)\textbar, with two auxiliary even levels (2N,2N). For three equal odd levels, the source cube gives \textbar p\_m\textbar\textsuperscript{2}=\textbar Tr(P U\_tilde\^{}m)\textbar\^{}(2/3), and the center 3N is physically odd. These identities preserve the original one common origin and all phases; no average over any charge, deck or relative level is introduced. They are an exact interacting finite interlevel representation, not an evaluation of the trace.
+
+For the equal-level triple the relative factor displayed in (8) simplifies to
+\GrothLevelCoproductDisplay{\mathcal H_{(N,N,N)}=
+ N\sum_d g_d W_{3N}(d)\otimes
+ \big[W_{2N}(d)\otimes W_{6N}(d)+
+ W_{2N}(-d)\otimes W_{6N}(d)+
+ I\otimes W_{6N}(-2d)\big].
+}{(11)}
+ The coordinatewise linearized map on the relative variables at the center diagonal is the relative metaplectic transformation appearing in the local Cartan result. But (11) also includes every globally non-diagonal relative coordinate and cannot be replaced by its quadratic expansion when computing a global trace.
+
+\subsubsection{5. Exact interaction size and the remaining spectral question}
+
+The center-only generator would be K sum\_d g\_d W\_K(d) tensor I, denoted H\_center. It is the generator K A\_K at physical odd K. The exact difference in (8) is
+\GrothLevelCoproductDisplay{{\mathcal H_{\mathbf n}-H_{\rm center}\over K}
+ =\sum_d g_d W_K(d)\otimes
+   \left(\sum_i {n_i\over K}\bigotimes_{a\ge1} W_{d_a}(A_{ia}d)-I\right).
+}{(12)}
+ This is not a vanishing perturbation on the full auxiliary space. For fixed r, min n\_i\ensuremath{\to}infty, all fixed nonzero Fourier labels d, the r relative Weyl words in parentheses are nonidentity and mutually distinct modulo target levels. Indeed relative rows of A are different for distinct source i (center entries all one, and A invertible); no row vanishes on all relative columns. For a nonzero coordinate of d their respective differences are integers of size o(d\_a), uniformly at every a, since in (2) \textbar A\_\{ia\}\textbar/d\_a\textless=1/S\_\{k+1\} for the nonzero entries of a=k (use g\_k\textless=min(S\_k,n\_\{k+1\})). This also proves nonidentity. Finite ordinary Weyls with different residues are orthogonal in normalized trace, regardless of possible deck signs; distinct d are orthogonal in the center. Thus for all sufficiently large min n\_i, the exact normalized Hilbert--Schmidt identity on the \textbf{full auxiliary tensor space} is
+\GrothLevelCoproductDisplay{\left\|{\mathcal H_{\mathbf n}-H_{\rm center}\over K}\right\|_{2,\mathrm{aux}}^2
+ =\left(1+\sum_i (n_i/K)^2\right)\sum_{d\ne0}|g_d|^2 >0.
+}{(13)}
+ Here d=0 cancels exactly, and the fixed ordinary physical symbol is nonconstant. This is not a norm estimate for a compressed invariant block.
+
+For equal odd triple N, there is also a direct exact range obstruction for the center-only kick at the generator level. A center translation by l/(3N), with l=1 or \ensuremath{\mathord{-}}1, would shift every original x\_i by that amount, taking every valid y of (4) to an invalid position. The two shifted sets for l=\ensuremath{\pm}1 are disjoint because 2 is not a multiple of 3; q-only l=0 terms remain on valid positions. The literal ordinary g has nonzero coefficients with l=\ensuremath{\pm}1. The center marginal of P is exactly (N\textsuperscript{2}/3) I\_\{3N\}: in centered coordinates y=(k0/(3N),k1/(2N),k2/(6N)), validity is k2=k0 mod3 and k0+k1+(k2\ensuremath{\mathord{-}}k0)/3 even. For each k0 there are 2N choices of k2 and N parity-compatible k1, each P-diagonal 1/6. A nonzero off-diagonal entry of its center partial trace would require two equal preimages with same relative coordinates and differing center, which is impossible since their A y differ by a nonzero common translation. Consequently every normalized center Weyl HS identity also holds in the P trace. The l=\ensuremath{\pm}1 part maps P to disjoint invalid supports, and therefore
+\GrothLevelCoproductDisplay{{1\over\operatorname{rank}P}
+ \| (I-P)(A_{3N}\otimes I)P\|_{HS}^2
+ \ge \sum_{d:\,l=\pm1}|g_d|^2>0.
+}{(14)}
+ This demonstrates why the correlated relative factor in (11), not simply a scalar multiple of the center map, is needed to preserve the exact physical source sector. The actual \emph{full} U\_tilde preserves it by (9). Equation (14) is a generator statement, not an estimate of the full exponentiated dynamics at fixed tau.
+
+The exact relations (9)--(10) give a deterministic additive-level representation of all original tensor trace data. They also exhibit why the next step cannot be an operator-norm decoupling of the interaction, whose natural exponent has size tau K. A localized relative oscillator analysis only covers the diagonal region; the invariant sector has original product dimension and the trace includes all relative coordinates. No estimate controlling their full interacting signed trace at m\textasciitilde N, or replacing it by a product of separately evaluated center and relative traces, has been established here. Such an estimate, rather than an independent phase average or a vacuum projection, remains required for L\_N(s), V\_N and J2.
+
+\subsubsection{Exact source/context boundary}
+
+The only physical matrix input is the frozen ordinary odd comb normalization, Weyl and level multipliers of \nolinkurl{odd_trace_and_algebraic_rigidity.md} SHA \nolinkurl{ec642c6527ba0de1a6cc916172962f7a16345872b36a7f7188cab0d61949d73f} §§2--6, and the corrected ordinary g of \nolinkurl{physical_native_corrected_prequantum_bridge.md} SHA \nolinkurl{04603021ce98b993302c9eefa7ae7907b41869e7eaf74c185ab8796190892bd1}. In particular source §4 defines the odd scalar; even auxiliaries above are constructed from their own integer combs, not an illegal modular inverse continuation. Classical integer isogenies and theta addition are prior framework (Mumford, On the equations defining abelian varieties, 1966--67); standard symplectic metaplectic covariance is also prior. The arithmetic weighted isogeny, finite comb sector and actual interacting kick identity are proved here directly, without using a theorem about independent levels or phase ensembles. No historical priority for classical isogeny formulas is asserted.
+
+
+% exact source 7c3bc89cd459f3273d0fe667a4a3076ac359220eeb8a45c3d60ad8166e3ad52f
+\noindent\textbf{Companion proof.} \BgsSource{mathematics/fixed-map/native_additive_coproduct_deck_twist_sector_trace.md}{Proof source.}\par
+\subsection{The full additive center/relative coproduct decomposes exactly into a finite torus of twisted source-sector traces}
+
+\textbf{Scope.} This is a constructive companion to the exact additive level coproduct source SHA \nolinkurl{3122b2ab14028a321057f96cb474f981b6a34f1674418e3483b4c20d6c38ccff}. All source levels are odd; the auxiliary target levels, some even, are the canonical ordinary comb Hilbert spaces of that source. We retain all relative modes and all finite deck sectors. The entire auxiliary trace has an exact decomposition into twisted original-generator source traces. For equal source levels and fixed r, only (r!)\textsuperscript{2} sectors occur, independently of N and of clock. The zero-twist source tensor is extracted by an exact finite Fourier projector, not an ensemble substitution. This is an interlevel identity; it does not evaluate these twisted traces or provide an estimate of the original microscopic limit.
+
+\subsubsection{1. Deck projections with no growing multiplicity at equal levels}
+
+Keep the weighted isogeny A, source diagonal F=diag(n\_1,\ldots,n\_r), target D=diag(d\_0,\ldots,d\_\{r-1\}), A\^{}T F A=D, Delta=\textbar det A\textbar. In the target ordinary position grid Y=prod\_a ((1/d\_a)Z/Z) introduce
+\GrothLevelCoproductDisplay{H=\{y\in Y:A y=0\pmod{\mathbb Z^r}\},\qquad
+ V=\{y\in Y:F A y\in\mathbb Z^r\}.}{}
+ H is the position deck group, has size Delta, and V is the valid grid of the zero-twist source; \textbar V\textbar=Delta prod\_i n\_i. Write
+\GrothLevelCoproductDisplay{\mathcal L=A^T F\mathbb Z^r/D\mathbb Z^r
+       \subset \mathbb Z^r/D\mathbb Z^r .
+}{(1)}
+ It is well-defined because D Z\^{}r\ensuremath{\subset}A\^{}T F Z\^{}r, and is isomorphic to Z\^{}r/A Z\^{}r. Thus \textbar L\textbar=Delta. As A\^{}-1=D\^{}-1 A\^{}T F, we have H=D\^{}-1 L in Y. The annihilator V\^{}perp on the dual group of Y is \emph{exactly} L: for k=A\^{}T F v, e(k\ensuremath{\cdot}y)=e(v\^{}T F A y)=1 on V; this subgroup has the same size Delta as V\^{}perp (index of V in Y). In particular H\ensuremath{\subset}V, and for k,l in L the pairing k\^{}T D\^{}-1 l is integral, also directly equal to v\^{}T F w for representatives k=A\^{}T F v, l=A\^{}T F w.
+
+On tensor\_a H\_\{d\_a\}, let M\_k f(y)=e(k\ensuremath{\cdot}y) f(y) and T\_l f(y)=f(y+D\^{}-1 l). For k,l in L these commute, since the phase commutator is e(k\^{}T D\^{}-1 l)=1. They constitute an honest abelian unitary deck group L\ensuremath{\times}L, order Delta\textsuperscript{2}. The range projection of the zero-twist J in the coproduct theorem is therefore the exact Fourier average
+\GrothLevelCoproductDisplay{\boxed{\ P={1\over\Delta^2}\sum_{k,l\in\mathcal L} M_k T_l.\ }}{(2)}
+ Indeed averaging the M\_k imposes support on V, and averaging T\_l projects onto invariance under H on that support, equivalent to being constant on each of the Delta preimages. They are commuting orthogonal projections.
+
+For equal n\_i=N, Delta=r!, so (2) has constant-many terms for each fixed number of copies. These are geometric deck operations of the auxiliary isogeny, not statistical independence of physical phases or adaptively chosen path constraints.
+
+\subsubsection{2. Twisted comb Hilbert spaces and the exact joint sector decomposition}
+
+For a single positive source level n and twist theta=(theta\_q,theta\_p) in (R/Z)\^{}2, let H\_n\^{}theta be the twisted comb model: position grid (j+theta\_q)/n, j integer, coefficient extension f\_\{j+n\}=e(theta\_p)f\_j, with norm over n consecutive j. Its distribution realization is
+\GrothLevelCoproductDisplay{\mathcal C_{n,\theta}f=n^{-1/2}
+ \sum_{j\in\mathbb Z} f_j\delta(q-(j+\theta_q)/n).
+}{(3)}
+ The ordinary integer Weyl R\_\{(a,b),n\}=(-1)\^{}\{n ab\}T\^{}\{plane\}\_\{(a,b)\} acts on (3) by the character e(b theta\_q\ensuremath{\mathord{-}}a theta\_p): substitute the support and use its quasi-periodic coefficient. Conversely these two coordinate characters impose precisely this support and coefficient extension. Periodization of a Schwartz function into this model has coefficients
+\GrothLevelCoproductDisplay{(\Theta_{n,\theta}\psi)_j=n^{-1/2}
+ \sum_{a\in\mathbb Z}e(-a\theta_p)\psi((j+\theta_q)/n+a).}{}
+ Poisson summation with the character twist is the same proof as for the zero-character model; its pairing identity makes unitary plane maps intertwining integer translations descend as unitary maps between the relevant twisted combs. Changing representatives theta\_q,theta\_p by integers describes the same distribution subspace with the same norm (just reindexing or phases), so there is no ambiguity in the return traces below.
+
+Write Z=A\^{}\{-T\}Z\^{}r/Z\^{}r, of size Delta. Choose theta\_q,theta\_p in Z (arrays over source levels), and write theta\_i=(theta\_\{q,i\},theta\_\{p,i\}). For y in target grid Y with F A y\ensuremath{\mathord{-}}theta\_q integral, define
+\GrothLevelCoproductDisplay{(J_\theta f)(y)=\Delta^{-1/2} f_{F A y-\theta_q},
+}{(4)}
+ where f is a tensor source coefficient vector with the prescribed quasi-periodic extensions. Otherwise set (4) to zero. This is well-defined on Y modulo integer y, since theta\_p\^{}T A m is integral for m\ensuremath{\in}Z\^{}r. Every shifted source point x=(j+theta\_q)/n has exactly Delta preimages in Y: A\^{}-1(x+z)=D\^{}-1 A\^{}T(j+theta\_q+Fz) is in Y precisely using A\^{}T theta\_q integral. All quasi-periodic factors have modulus one, so J\_theta is an isometry.
+
+For k=A\^{}T F v and l=A\^{}T F w representing L, the two deck characters on the image of J\_theta are
+\GrothLevelCoproductDisplay{M_k J_\theta=e(v^T\theta_q)J_\theta,\qquad
+ T_l J_\theta=e(w^T\theta_p)J_\theta .
+}{(5)}
+ The first follows from the support condition; the second from x\ensuremath{\to}x+w and integer coefficient extension. These characters are well-defined since changing v or w by A times an integer gives trivial character on Z. Conversely all Delta characters of L\ensuremath{\sim}=Z\^{}r/A Z\^{}r are obtained this way. The Delta\textsuperscript{2} images are mutually orthogonal by the distinct deck-character eigenvalues, and each has dimension prod n\_i. Their total dimension equals prod d\_a = Delta\textsuperscript{2} prod n\_i. Hence they form the \textbf{entire} auxiliary Hilbert space, an exact direct sum of tensor products of source twisted comb spaces. In particular P is exactly the theta\_q=theta\_p=0 sector projector.
+
+\subsubsection{3. Full dynamical covariance of the sectors}
+
+In the source twist theta\_i the ordinary Weyl (integer labels) acts as
+\GrothLevelCoproductDisplay{(W_n^{\theta_i}(k,l)u)_j=
+ e\big(k(j+\theta_{q,i}+l/2)/n\big)u_{j+l},}{}
+ using the quasi-periodic coefficient extension. This follows by sampling the same plane ordinary Weyl translation. The proof of (5) in the main coproduct source works identically on the shifted grids:
+\GrothLevelCoproductDisplay{J_\theta W_{n_i}^{\theta_i,(i)}(d)
+ =\left(\bigotimes_a W_{d_a}(A_{ia}d)\right)J_\theta .
+}{(6)}
+ The shifts preserve validity, and the half-phase equality is still exactly A D\^{}-1 A\^{}T=F\^{}-1.
+
+Since the integer metaplectic L preserves the parity signs, its plane unitary maps source twisted space theta\_i to space L theta\_i, by ordinary covariance of the two integer translation characters. Denote the induced unitary by B\_n(theta\_i):H\_n\^{}\{theta\_i\}\ensuremath{\to}H\_n\^{}\{L theta\_i\}. Let
+\GrothLevelCoproductDisplay{V_n(\theta_i)=e^{i\tau n A_n^{L\theta_i}} B_n(\theta_i),
+ \qquad A_n^{\vartheta}=\sum_d g_d W_n^{\vartheta}(d),}{}
+ where g is the true ordinary physical symbol with its +1/2 correction. These are plane-defined twisted maps, not an assumption of independent spectral randomness. For theta\_i=0 they reduce to V\_n(0)=zeta\_n\^{}-1 U\_n with the exact scalar zeta\_n=e\_8(3n\ensuremath{\mathord{-}}1).
+
+The source array (theta\_q,theta\_p) is mapped by L simultaneously on copy indices, so Z\ensuremath{\times}Z is stable. The real coordinate pullback C\_A of product combs in (3) again equals Delta times the target comb of J\_theta f: the distribution Jacobian and coefficient normalization are exactly the same as in the main source. The shifted source phases are retained by (4). Since C\_A intertwines the bare plane metaplectics as in (6) of that source, the fixed target bare product maps J\_theta to J\_\{L theta\} times the product of B\_\{n\_i\}(theta\_i). Using (6) for the actual correlated kick then gives the full exact block covariance
+\GrothLevelCoproductDisplay{\boxed{\
+ \widetilde U_{\mathbf n} J_\theta
+ =\left(\prod_i\zeta_{n_i}\right)
+       J_{L\theta}\bigotimes_i V_{n_i}(\theta_i).\ }}{(7)}
+ This uses precisely the same full interacting auxiliary U\_tilde, including its globally fixed scalar, as the zero-sector coproduct. No further averaging or replacing the nonlinear map is involved.
+
+Equivalently the auxiliary kick commutes with the finite deck group: each image of a source Weyl in (6) shifts within a valid-grid coset and its phase multiplier is invariant along H. The bare auxiliary maps permute deck operators by the dual integer linear action, with no extra phase: relative to ordinary Weyls M\_kT\_l differs by exp(\ensuremath{\mathord{-}}pi i k\^{}T D\^{}-1 l), where the pairing is integral on L. Under bare covariance (k,l)\ensuremath{\to}(3k+2l,4k+3l); the new pairing minus the old one is 12\textless k,k\textgreater+16\textless k,l\textgreater+6\textless l,l\textgreater, an even integer. Thus the sign is preserved. These checks are consistent with (7); the distribution proof already fixes all phases.
+
+\subsubsection{4. Exact all-clock sum and finite Fourier recovery of the original trace}
+
+For a positive integer clock m let V\_n\^{}(m)(theta)=V\_n(L\^{}(m\ensuremath{\mathord{-}}1)theta)\ldots V\_n(theta), well-defined between character Hilbert spaces by their actual plane descent. Equation (7) and the orthogonal sector decomposition imply
+\GrothLevelCoproductDisplay{\begin{gathered}\boxed{\
+ \operatorname{Tr}\widetilde U_{\mathbf n}^{m}
+ =\left(\prod_i\zeta_{n_i}\right)^m
+ \sum_{\substack{\theta_q,\theta_p\in Z\\L^m\theta=\theta}}
+    \prod_i\operatorname{Tr} V_{n_i}^{(m)}(\theta_i).
+ \ }\end{gathered}}{(8)}
+ Only returned sectors can contribute to the trace; offdiagonal blocks in the orthogonal sector decomposition have zero trace. Since equivalent twists modulo integers are actual identical distribution spaces, the return trace needs no arbitrary chosen closing branch phase.
+
+More generally for a marked deck trace with k=A\^{}T F v, l=A\^{}T F w, weight the summand of (8) by e(v\^{}T theta\_q+w\^{}T theta\_p). Finite Fourier inversion on L\ensuremath{\times}L then picks out any specified returned twist sector. In particular its trivial-character coefficient is
+\GrothLevelCoproductDisplay{{1\over\Delta^2}\sum_{k,l\in\mathcal L}
+             \operatorname{Tr}(M_k T_l \widetilde U_{\mathbf n}^m)
+       =\prod_i\operatorname{Tr} U_{n_i}^m .}{}
+ This reproduces exactly the earlier intertwining trace with explicit finite deck projection. For r=2 positive equal N the group Delta=2 gives four sectors and the modulus of that coefficient is the true \textbar p\_m\textbar\textsuperscript{2}. The source pair is U\_N tensor U\_N, not conjugate; the target center 2N is auxiliary. For r=3 positive equal odd N, Delta=6 gives 36 sectors, center 3N odd, and the 2/3 power of that coefficient's modulus is \textbar p\_m\textbar\textsuperscript{2}. The clock may be arbitrarily large.
+
+\textbf{What tracing the relative factor accomplishes, and what it does not.} Equations (7)--(8) are a full spectral decomposition by finite flat-character sectors, not just classical diagonal orbits or a relative oscillator approximation. They identify the complete interacting auxiliary trace with finitely many exact twisted source trace products, not a separately evaluated center trace. For equal levels these are constant-many sectors; nevertheless every sector retains genuine full nonlinear physical phases and long-clock trace values. There is no independent Haar averaging over twists (finite character projection is exact). Nothing here bounds the signed interacting sector traces at m\textasciitilde N, and the explicit interaction of the frozen main coproduct remains of order one in its generator. Thus retaining relative degrees of freedom yields an exact global interlevel identity, but it does not in itself evaluate the original L\_N(s), V\_N, J2 or weak limit.
+
+Classical context: theta-group isogeny and flat-character decomposition are standard geometry (Mumford theta groups). We prove the needed finite deck/comb decomposition explicitly using the exact ordinary phase convention of the physical model; source input is the frozen main coproduct and its checked odd comb descent, not a new independent phase premise or a novelty claim for classical isogeny theory.
+
+
+\endgroup

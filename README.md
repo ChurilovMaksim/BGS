@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2411 registered claims; latest TRACE: BGS-TRACE-2474.**
-Proved at stated scope: 2340; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2412 registered claims; latest TRACE: BGS-TRACE-2475.**
+Proved at stated scope: 2341; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,7 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2475](mathematics/fixed-map/registration_trace_2475.md) | Exact global additive quantum-level center-relative coproduct with fully interacting dynamics and complete finite twisted deck trace decomposition | proved |
 | [BGS-TRACE-2474](mathematics/fixed-map/registration_trace_2474.md) | Canonical additive theta Cartan multiplication: exponential coisometry and actual nonzero-kick fixed-time operator-norm nonintertwining | proved |
 | [BGS-TRACE-2473](mathematics/fixed-map/registration_trace_2473.md) | Literal actual four-image phase rigidity and global selected near-equal-directed branch-mismatch cancellation on linear canonical clocks | proved |
 | [BGS-TRACE-2472](mathematics/fixed-map/registration_trace_2472.md) | Actual linear-time synchronous tensor-position support signed deletion in canonical pair and higher common-clock moments | proved |
@@ -143,7 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2462](mathematics/fixed-map/registration_trace_2462.md) | Actual all-odd second support two-port signed transmission and scaled conditional diagonal-resolvent covariance elimination | proved |
 | [BGS-TRACE-2461](mathematics/fixed-map/registration_trace_2461.md) | All-odd extension of actual native Poisson ANOVA influence and radial-mask homogenization | proved |
 | [BGS-TRACE-2460](mathematics/fixed-map/registration_trace_2460.md) | Exact finite high-clock two-particle-hole Brownian heat compensation and cross-clock covariance | proved |
-| [BGS-TRACE-2459](mathematics/fixed-map/registration_trace_2459.md) | Exact actual shorter-only raw prefix two-mode compression and matched identity limit | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

@@ -1642,3 +1642,5 @@ import Bgs.NativePlaneGraphStationarySignedFinite
 import Bgs.NativeSynchronousTensorSupportFinite
 import Bgs.NativeBranchNearEqualAggregateFinite
 import Bgs.NativeInterlevelCartanFinite
+import Bgs.NativeAdditiveLevelCoproductFinite
+import Bgs.NativeAdditiveDeckTwistFinite

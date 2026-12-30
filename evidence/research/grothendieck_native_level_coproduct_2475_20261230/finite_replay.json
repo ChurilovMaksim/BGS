@@ -1,0 +1,204 @@
+{
+  "scope": "Fresh exact two maintained finite algorithms after executor recovery, normal byte-identical repeat, optimized/import guards and injected false predicate; 16 finite Lean declarations. No analytic or physical asymptotic proof established by a run.",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "runs": [
+    {
+      "claim": "BGS-TRACE-2475",
+      "part": "main",
+      "path": "computations/verification/verify_native_additive_level_coproduct.py",
+      "sha256": "d38c88cde2aa5017d7994fad32effb1fbaca22aef6d46a5f1f029538e5bf2a6c",
+      "mode": "positive-normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"exact_covariance_phase_or_invalid\": 41620, \"exact_grid_counts\": 8, \"exact_parity\": 1500, \"finite_bare_and_nonnative_kick\": [{\"NONLITERAL_kick_error\": 2.7266233277304013e-15, \"bare_error\": 2.7027860216933166e-15, \"delta\": 2, \"generator_error\": 6.28041774997159e-16, \"source\": [1, 1], \"target\": [2, 2]}, {\"NONLITERAL_kick_error\": 2.1419136743881766e-14, \"bare_error\": 2.1404911754354335e-14, \"delta\": 4, \"generator_error\": 1.7551962858165528e-14, \"source\": [1, 3], \"target\": [4, 12]}, {\"NONLITERAL_kick_error\": 1.4116943701916954e-14, \"bare_error\": 1.409401539280908e-14, \"delta\": 2, \"generator_error\": 4.589172708466523e-14, \"source\": [3, 3], \"target\": [6, 6]}, {\"NONLITERAL_kick_error\": 3.1587791801330653e-13, \"bare_error\": 3.158283595070574e-13, \"delta\": 8, \"generator_error\": 1.207858914993119e-13, \"source\": [3, 5], \"target\": [8, 120]}, {\"NONLITERAL_kick_error\": 8.541368207364752e-15, \"bare_error\": 8.541211777375826e-15, \"delta\": 6, \"generator_error\": 1.3866750362710363e-15, \"source\": [1, 1, 1], \"target\": [3, 2, 6]}, {\"NONLITERAL_kick_error\": 7.578935578426134e-14, \"bare_error\": 7.579701985753827e-14, \"delta\": 10, \"generator_error\": 2.1430093999164352e-14, \"source\": [1, 1, 3], \"target\": [5, 2, 30]}, {\"NONLITERAL_kick_error\": 4.3848013932194125e-14, \"bare_error\": 4.379411109926226e-14, \"delta\": 6, \"generator_error\": 9.614992072074951e-14, \"source\": [3, 3, 3], \"target\": [9, 6, 18]}, {\"NONLITERAL_kick_error\": 2.1186806945169822e-14, \"bare_error\": 2.1162849728644602e-14, \"delta\": 24, \"generator_error\": 1.6983170722541622e-15, \"source\": [1, 1, 1, 1], \"target\": [4, 2, 6, 12]}], \"interaction_exact_noalias\": 128, \"weighted_exact_plans\": 1500}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2475",
+      "part": "main",
+      "path": "computations/verification/verify_native_additive_level_coproduct.py",
+      "sha256": "d38c88cde2aa5017d7994fad32effb1fbaca22aef6d46a5f1f029538e5bf2a6c",
+      "mode": "positive-repeat",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"exact_covariance_phase_or_invalid\": 41620, \"exact_grid_counts\": 8, \"exact_parity\": 1500, \"finite_bare_and_nonnative_kick\": [{\"NONLITERAL_kick_error\": 2.7266233277304013e-15, \"bare_error\": 2.7027860216933166e-15, \"delta\": 2, \"generator_error\": 6.28041774997159e-16, \"source\": [1, 1], \"target\": [2, 2]}, {\"NONLITERAL_kick_error\": 2.1419136743881766e-14, \"bare_error\": 2.1404911754354335e-14, \"delta\": 4, \"generator_error\": 1.7551962858165528e-14, \"source\": [1, 3], \"target\": [4, 12]}, {\"NONLITERAL_kick_error\": 1.4116943701916954e-14, \"bare_error\": 1.409401539280908e-14, \"delta\": 2, \"generator_error\": 4.589172708466523e-14, \"source\": [3, 3], \"target\": [6, 6]}, {\"NONLITERAL_kick_error\": 3.1587791801330653e-13, \"bare_error\": 3.158283595070574e-13, \"delta\": 8, \"generator_error\": 1.207858914993119e-13, \"source\": [3, 5], \"target\": [8, 120]}, {\"NONLITERAL_kick_error\": 8.541368207364752e-15, \"bare_error\": 8.541211777375826e-15, \"delta\": 6, \"generator_error\": 1.3866750362710363e-15, \"source\": [1, 1, 1], \"target\": [3, 2, 6]}, {\"NONLITERAL_kick_error\": 7.578935578426134e-14, \"bare_error\": 7.579701985753827e-14, \"delta\": 10, \"generator_error\": 2.1430093999164352e-14, \"source\": [1, 1, 3], \"target\": [5, 2, 30]}, {\"NONLITERAL_kick_error\": 4.3848013932194125e-14, \"bare_error\": 4.379411109926226e-14, \"delta\": 6, \"generator_error\": 9.614992072074951e-14, \"source\": [3, 3, 3], \"target\": [9, 6, 18]}, {\"NONLITERAL_kick_error\": 2.1186806945169822e-14, \"bare_error\": 2.1162849728644602e-14, \"delta\": 24, \"generator_error\": 1.6983170722541622e-15, \"source\": [1, 1, 1, 1], \"target\": [4, 2, 6, 12]}], \"interaction_exact_noalias\": 128, \"weighted_exact_plans\": 1500}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2475",
+      "part": "main",
+      "path": "computations/verification/verify_native_additive_level_coproduct.py",
+      "sha256": "d38c88cde2aa5017d7994fad32effb1fbaca22aef6d46a5f1f029538e5bf2a6c",
+      "mode": "guard-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_additive_level_coproduct.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2475",
+      "part": "main",
+      "path": "computations/verification/verify_native_additive_level_coproduct.py",
+      "sha256": "d38c88cde2aa5017d7994fad32effb1fbaca22aef6d46a5f1f029538e5bf2a6c",
+      "mode": "guard-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_additive_level_coproduct.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2475",
+      "part": "main",
+      "path": "computations/verification/verify_native_additive_level_coproduct.py",
+      "sha256": "d38c88cde2aa5017d7994fad32effb1fbaca22aef6d46a5f1f029538e5bf2a6c",
+      "mode": "guard-env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_additive_level_coproduct.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2475",
+      "part": "main",
+      "path": "computations/verification/verify_native_additive_level_coproduct.py",
+      "sha256": "d38c88cde2aa5017d7994fad32effb1fbaca22aef6d46a5f1f029538e5bf2a6c",
+      "mode": "guard-env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_additive_level_coproduct.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2475",
+      "part": "main",
+      "path": "computations/verification/verify_native_additive_level_coproduct.py",
+      "sha256": "d38c88cde2aa5017d7994fad32effb1fbaca22aef6d46a5f1f029538e5bf2a6c",
+      "mode": "guard-import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_native_additive_level_coproduct.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2475",
+      "part": "main",
+      "path": "computations/verification/verify_native_additive_level_coproduct.py",
+      "sha256": "d38c88cde2aa5017d7994fad32effb1fbaca22aef6d46a5f1f029538e5bf2a6c",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_additive_level_coproduct.py\", line 16, in <module>\n    req(False,\"injected false predicate\")\n  File \"<isolated-test>/verify_native_additive_level_coproduct.py\", line 15, in req\n    if not b:raise RuntimeError(str(tag))\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: injected false predicate\n"
+    },
+    {
+      "claim": "BGS-TRACE-2475",
+      "part": "main",
+      "path": "formalization/Bgs/NativeAdditiveLevelCoproductFinite.lean",
+      "sha256": "5f0d501e63a0188fbab212f3bb51b8a11ffe5284d172bcfd8432a03717c03584",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'weighted_triple_center_relative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'weighted_pair_inverse_metric' depends on axioms: [propext, Classical.choice, Quot.sound]\n'odd_pair_relative_level_even' depends on axioms: [propext]\n'triple_grid_shift_copy_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'triple_grid_shift_copy_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'triple_grid_shift_copy_three' depends on axioms: [propext, Classical.choice, Quot.sound]\n'triple_center_phase' depends on axioms: [propext, Classical.choice, Quot.sound]\n'triple_valid_criterion' depends on axioms: [propext, Quot.sound]\n'center_mixed_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'equal_triple_det_dimension' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2475",
+      "part": "deck_companion",
+      "path": "computations/verification/verify_native_additive_deck_twist.py",
+      "sha256": "01d4c8109b64d7c67bf3ceb1802738496326ba5a40885adda94d1b410f3d8153",
+      "mode": "positive-normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"cases\": [{\"bare_covariance_error\": 2.8478221496109348e-15, \"generator_covariance_error\": 9.586729210015212e-16, \"orthogonality_error\": 4.606656315939702e-16, \"sector_count\": 4, \"source\": [1, 1], \"target\": [2, 2]}, {\"bare_covariance_error\": 3.093684757895465e-14, \"generator_covariance_error\": 1.0064171335497092e-14, \"orthogonality_error\": 7.466403316208218e-16, \"sector_count\": 16, \"source\": [1, 3], \"target\": [4, 12]}, {\"bare_covariance_error\": 1.744783458963123e-14, \"generator_covariance_error\": 2.282257268219817e-14, \"orthogonality_error\": 1.3819968947819107e-15, \"sector_count\": 4, \"source\": [3, 3], \"target\": [6, 6]}, {\"bare_covariance_error\": 4.138937200242051e-13, \"generator_covariance_error\": 3.889584145131713e-14, \"orthogonality_error\": 1.5901367330018108e-14, \"sector_count\": 64, \"source\": [3, 5], \"target\": [8, 120]}, {\"bare_covariance_error\": 2.0629549506351298e-14, \"generator_covariance_error\": 1.2838690203632357e-14, \"orthogonality_error\": 2.71596695749195e-15, \"sector_count\": 36, \"source\": [1, 1, 1], \"target\": [3, 2, 6]}, {\"bare_covariance_error\": 9.994341129307722e-14, \"generator_covariance_error\": 1.9879571440086624e-14, \"orthogonality_error\": 1.1851646363931766e-14, \"sector_count\": 100, \"source\": [1, 1, 3], \"target\": [5, 2, 30]}, {\"bare_covariance_error\": 5.064839745122442e-14, \"generator_covariance_error\": 2.289335162944052e-14, \"orthogonality_error\": 1.4103908031600059e-14, \"sector_count\": 36, \"source\": [3, 3, 3], \"target\": [9, 6, 18]}], \"exact_deck_character_phases\": 128656, \"exact_deck_pairings\": 260, \"max_bare\": 4.138937200242051e-13, \"max_gen\": 3.889584145131713e-14, \"max_orth\": 1.5901367330018108e-14, \"twisted_bare_numeric\": 260, \"twisted_generator_numeric\": 260}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2475",
+      "part": "deck_companion",
+      "path": "computations/verification/verify_native_additive_deck_twist.py",
+      "sha256": "01d4c8109b64d7c67bf3ceb1802738496326ba5a40885adda94d1b410f3d8153",
+      "mode": "positive-repeat",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"cases\": [{\"bare_covariance_error\": 2.8478221496109348e-15, \"generator_covariance_error\": 9.586729210015212e-16, \"orthogonality_error\": 4.606656315939702e-16, \"sector_count\": 4, \"source\": [1, 1], \"target\": [2, 2]}, {\"bare_covariance_error\": 3.093684757895465e-14, \"generator_covariance_error\": 1.0064171335497092e-14, \"orthogonality_error\": 7.466403316208218e-16, \"sector_count\": 16, \"source\": [1, 3], \"target\": [4, 12]}, {\"bare_covariance_error\": 1.744783458963123e-14, \"generator_covariance_error\": 2.282257268219817e-14, \"orthogonality_error\": 1.3819968947819107e-15, \"sector_count\": 4, \"source\": [3, 3], \"target\": [6, 6]}, {\"bare_covariance_error\": 4.138937200242051e-13, \"generator_covariance_error\": 3.889584145131713e-14, \"orthogonality_error\": 1.5901367330018108e-14, \"sector_count\": 64, \"source\": [3, 5], \"target\": [8, 120]}, {\"bare_covariance_error\": 2.0629549506351298e-14, \"generator_covariance_error\": 1.2838690203632357e-14, \"orthogonality_error\": 2.71596695749195e-15, \"sector_count\": 36, \"source\": [1, 1, 1], \"target\": [3, 2, 6]}, {\"bare_covariance_error\": 9.994341129307722e-14, \"generator_covariance_error\": 1.9879571440086624e-14, \"orthogonality_error\": 1.1851646363931766e-14, \"sector_count\": 100, \"source\": [1, 1, 3], \"target\": [5, 2, 30]}, {\"bare_covariance_error\": 5.064839745122442e-14, \"generator_covariance_error\": 2.289335162944052e-14, \"orthogonality_error\": 1.4103908031600059e-14, \"sector_count\": 36, \"source\": [3, 3, 3], \"target\": [9, 6, 18]}], \"exact_deck_character_phases\": 128656, \"exact_deck_pairings\": 260, \"max_bare\": 4.138937200242051e-13, \"max_gen\": 3.889584145131713e-14, \"max_orth\": 1.5901367330018108e-14, \"twisted_bare_numeric\": 260, \"twisted_generator_numeric\": 260}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2475",
+      "part": "deck_companion",
+      "path": "computations/verification/verify_native_additive_deck_twist.py",
+      "sha256": "01d4c8109b64d7c67bf3ceb1802738496326ba5a40885adda94d1b410f3d8153",
+      "mode": "guard-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_additive_deck_twist.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2475",
+      "part": "deck_companion",
+      "path": "computations/verification/verify_native_additive_deck_twist.py",
+      "sha256": "01d4c8109b64d7c67bf3ceb1802738496326ba5a40885adda94d1b410f3d8153",
+      "mode": "guard-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_additive_deck_twist.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2475",
+      "part": "deck_companion",
+      "path": "computations/verification/verify_native_additive_deck_twist.py",
+      "sha256": "01d4c8109b64d7c67bf3ceb1802738496326ba5a40885adda94d1b410f3d8153",
+      "mode": "guard-env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_additive_deck_twist.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2475",
+      "part": "deck_companion",
+      "path": "computations/verification/verify_native_additive_deck_twist.py",
+      "sha256": "01d4c8109b64d7c67bf3ceb1802738496326ba5a40885adda94d1b410f3d8153",
+      "mode": "guard-env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_additive_deck_twist.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2475",
+      "part": "deck_companion",
+      "path": "computations/verification/verify_native_additive_deck_twist.py",
+      "sha256": "01d4c8109b64d7c67bf3ceb1802738496326ba5a40885adda94d1b410f3d8153",
+      "mode": "guard-import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_native_additive_deck_twist.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2475",
+      "part": "deck_companion",
+      "path": "computations/verification/verify_native_additive_deck_twist.py",
+      "sha256": "01d4c8109b64d7c67bf3ceb1802738496326ba5a40885adda94d1b410f3d8153",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_additive_deck_twist.py\", line 13, in <module>\n    req(False,\"injected false predicate\")\n  File \"/workspace/scratch/2405303300ef/int-level-coproduct/repo/computations/verification/verify_native_additive_level_coproduct.py\", line 15, in req\n    if not b:raise RuntimeError(str(tag))\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: injected false predicate\n"
+    },
+    {
+      "claim": "BGS-TRACE-2475",
+      "part": "deck_companion",
+      "path": "formalization/Bgs/NativeAdditiveDeckTwistFinite.lean",
+      "sha256": "5eb1f55ca983cacd02f9b93bf9436d6810dc9b3a3cde203899e136aa52912522",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'triple_deck_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'triple_twist_pullback_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'twisted_character_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'deck_pairing_metaplectic_parity' depends on axioms: [propext]\n'pair_half_twists_return' depends on axioms: [propext, Quot.sound]\n'deck_pure_sign_difference' depends on axioms: [propext]\n",
+      "stderr": ""
+    }
+  ]
+}

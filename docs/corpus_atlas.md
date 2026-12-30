@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3389 maintained proof notes; 10 topic views; 2411 core claim IDs.**
+**3392 maintained proof notes; 10 topic views; 2412 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2340 |
+| proved | 2341 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3187 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3190 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -598,6 +598,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Adaptive physical Green near-unit count and arbitrary-accuracy long-power rank](../mathematics/fixed-map/native_adaptive_physical_green_multiplicity_and_singular_rank.md) | `BGS-TRACE-1315` (proved) |
 | [The true compatible scalar energy is equidistributed on near-critical balanced packets](../mathematics/fixed-map/native_adaptive_relative_bloch_aperture_near_critical_local_energy.md) | Consult proof and full ledger |
 | [Adaptive high-chord quantitative affine mixing and signed fixed-lag moving-bin deletion](../mathematics/fixed-map/native_adaptive_threshold_quantitative_affine_and_innovation.md) | `BGS-TRACE-1467` (proved) |
+| [The full additive center/relative coproduct decomposes exactly into a finite torus of twisted source-sector traces](../mathematics/fixed-map/native_additive_coproduct_deck_twist_sector_trace.md) | Consult proof and full ledger |
 | [Polylogarithmic exact native closed-pulse designs using an adjacent binary mark](../mathematics/fixed-map/native_adjacent_binary_polylog_closed_mark_design.md) | `BGS-TRACE-2046` (proved) |
 | [Constant quantum gap for adjacent-offset observers and quadratic-logarithmic exact closed pulses](../mathematics/fixed-map/native_adjacent_offset_constant_gap_and_quadratic_log_pulse.md) | `BGS-TRACE-2056` (proved) |
 | [Affine-compatible real translated deck-character bounds on the full displacement torus](../mathematics/fixed-map/native_affine_bloch_translated_deck_polynomial_character.md) | `BGS-TRACE-1527` (proved) |
@@ -919,6 +920,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Relative L² flatness of the actual complete split displacement marginal at every fixed nonzero clock](../mathematics/fixed-map/native_every_fixed_clock_displacement_l2_flatness.md) | `BGS-TRACE-1198` (proved) |
 | [Every nontrivial plateau test requires persistent actual signed triangular imbalance variation](../mathematics/fixed-map/native_every_plateau_test_forced_unmatched_signed_variation.md) | Consult proof and full ledger |
 | [Exactly balanced adaptive area-period masks for actual native three-source partners](../mathematics/fixed-map/native_exact_adaptive_area_mask_cancellation.md) | `BGS-TRACE-1583` (proved) |
+| [Exact additive quantum-level coproduct with all center and relative degrees of freedom](../mathematics/fixed-map/native_exact_additive_level_center_relative_coproduct.md) | Consult proof and full ledger |
 | [No internal native Weyl mark can be erased from the actual physical product at any clock](../mathematics/fixed-map/native_exact_all_clock_no_weyl_mark_deletion.md) | Consult proof and full ledger |
 | [Exact averaged chord determinant and sharpened near-extensive native compensation rate](../mathematics/fixed-map/native_exact_averaged_chord_determinant_compensation_rate.md) | `BGS-TRACE-1397` (proved) |
 | [Exact common-source to single-orbit relinking and localized critical signed compensation](../mathematics/fixed-map/native_exact_common_source_single_orbit_localized_compensation.md) | `BGS-TRACE-1502` (proved) |
@@ -3127,6 +3129,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2472: Actual linear-time synchronous tensor-position support signed deletion in canonical pair and higher common-clock moments](../mathematics/fixed-map/registration_trace_2472.md) | `BGS-TRACE-2472` (proved) |
 | [BGS-TRACE-2473: Literal actual four-image phase rigidity and global selected near-equal-directed branch-mismatch cancellation on linear canonical clocks](../mathematics/fixed-map/registration_trace_2473.md) | `BGS-TRACE-2473` (proved) |
 | [BGS-TRACE-2474: Canonical additive theta Cartan multiplication: exponential coisometry and actual nonzero-kick fixed-time operator-norm nonintertwining](../mathematics/fixed-map/registration_trace_2474.md) | `BGS-TRACE-2474` (proved) |
+| [BGS-TRACE-2475: Exact global additive quantum-level center-relative coproduct with fully interacting dynamics and complete finite twisted deck trace decomposition](../mathematics/fixed-map/registration_trace_2475.md) | `BGS-TRACE-2475` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |

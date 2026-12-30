@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "ebb2f595daa2be58354540c202e106fcad5b18fd",
+  "source_blob_sha": "4ed52fd17eeee228203a5dde059f0ba2e34039c3",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -96712,6 +96712,61 @@
         "evidence": 12,
         "verifiers": 1,
         "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2475",
+      "title": "Exact global additive quantum-level center-relative coproduct with fully interacting dynamics and complete finite twisted deck trace decomposition",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For any fixed r≥2 positive odd source levels n_i, K=sum n_i and F=diag(n_i), explicit integer weighted isogeny A with center column ones and D=A^T F A=diag(K,d_1,...,d_{r-1}), relative d_k=S_k n_{k+1} S_{k+1}/gcd(S_k,n_{k+1})² positive even integer. Exact parity and weighted symplectic line multipliers. There is a finite isometry J to the auxiliary ordinary comb tensor levels d_a (even levels auxiliary only, no original physical even family), with exact grid range and joint Weyl covariance; full correlated actual kick and auxiliary bare dynamics intertwine original tensor U exactly up to the stated scalar convention. This gives exact trace at ALL clocks, no phase average or asymptotic truncation. For equal source levels n_i=N, d=(rN,2N,6N,...,r(r-1)N), Delta=|det A|=r!. The ordinary interacting generator is explicitly not asymptotically decoupled on the full auxiliary space (exact positive normalized HS correction), and the equal odd triple center-only generator has exact positive compressed range leakage; not a full fixed-time exponent comparison. Complete abelian deck group of order Delta² gives exact finite Fourier projector for zero-twist J range, exact twisted standard comb character sectors with explicit bare twist permutation and interacting same physical generator covariance, and full auxiliary all-clock trace decomposition over returned source-sector products. For equal N the (r!)² sectors are constant in N and clock; exact zero-twist coefficient gives product_i Tr U_{n_i}^m (positive shores only). Modulus yields |p_m|² in equal pair, or appropriate 2/3 power for equal odd triple. Relative modes and all nonlinear phases are retained; no independent Haar averaging, no scalar relative-vacuum reduction or separate interacting trace evaluation, no signed conjugate theorem here, no J2 or BGS weak Sine2 conclusion.",
+      "evidence": [
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/finite_replay.json",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/canonical_render.json",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/README.md",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/audits/deck_companion-audit_additive_coproduct_deck_twist_sector_trace.md",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/audits/main-audit_exact_additive_level_center_relative_coproduct.md",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/packets/deck_companion/deck-finite-fresh.json",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/packets/deck_companion/deck-finite.json",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/packets/deck_companion/deck-guard-O.log",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/packets/deck_companion/deck-guard-OO.log",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/packets/deck_companion/deck-guard-env.log",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/packets/deck_companion/deck-lean.log",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/packets/main-manifest.json",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/packets/main/finite-fresh.json",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/packets/main/finite.json",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/packets/main/guard-O.log",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/packets/main/guard-OO.log",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/packets/main/guard-env.log",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/packets/main/lean.log",
+        "evidence/research/grothendieck_native_level_coproduct_2475_20261230/packets/unified-manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_additive_level_coproduct.py",
+        "computations/verification/verify_native_additive_deck_twist.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAdditiveLevelCoproductFinite.lean",
+        "formalization/Bgs/NativeAdditiveDeckTwistFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 20,
+        "verifiers": 2,
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",
