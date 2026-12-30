@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "c4e108e8d8e8107cebc6b9cc740ee7e93b79eecd",
+  "source_blob_sha": "8683840c493716c4ca19c6387b436c4cf070070e",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -94213,6 +94213,486 @@
       ],
       "formalization": [
         "formalization/Bgs/NativeTriangularMatchedWardFeedbackFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 9,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2419",
+      "title": "A single genuine Blaschke radius provides a positive Fourier criterion for the entire weak microscopic point-process law and the auxiliary Schur shape",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For arbitrary finite circular spectra with one uniform origin, all finite shifted rounded fractional phase Fourier probabilities of the actual determinant at one fixed radius determine the entire local law, including possible density loss. The ordinary positive degree measure converges and obeys exact auxiliary Schur shape constraints. Rounding is essential to periodicity. The comparison is a sufficient and necessary full-law criterion, not a proof of native convergence.",
+      "evidence": [
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/finite_replay.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/canonical_render.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/README.md",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/audits/audit_single_radius_blaschke_full_weak_criterion.md",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/blaschke-criterion-manifest/blaschke-finite.log",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/blaschke-criterion-manifest/blaschke-lean.log",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/blaschke-criterion-manifest/blaschke_single_radius_criterion-guard--O.log",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/blaschke-criterion-manifest/blaschke_single_radius_criterion-guard--OO.log",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/blaschke-criterion-manifest/blaschke_single_radius_criterion-guard-env.log",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/blaschke-criterion-manifest/blaschke_single_radius_criterion-guard-negative.log",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/blaschke-criterion-manifest/blaschke_single_radius_criterion-guards.txt",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/blaschke-criterion-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_blaschke_single_radius_criterion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBlaschkeSingleRadiusFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 13,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2420",
+      "title": "One fixed pair of strictly interior determinant radii provides a bounded positive full weak-law criterion and exact density atom",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For every deterministic circular spectrum and one fixed pair b>a>0, convergence of every fixed product of bounded positive determinant ratios at rational shifted probes is equivalent to the entire prescribed weak process law, no unbounded moments or count UI needed. The ordinary Blaschke zero-degree atom converges to expectation of exp(-2a times the random conditional density), and detects conditional density exactly one. Actual joint positive ratio evaluation remains open.",
+      "evidence": [
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/finite_replay.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/canonical_render.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/README.md",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/audits/independent_single_pair_interior_positive_ratio_audit.md",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/interior-positive-ratio-manifest/groth-next/reflection/interior-finite.txt",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/interior-positive-ratio-manifest/groth-next/reflection/interior-guard-O.txt",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/interior-positive-ratio-manifest/groth-next/reflection/interior-guard-OO.txt",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/interior-positive-ratio-manifest/groth-next/reflection/interior-guard-env.txt",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/interior-positive-ratio-manifest/groth-next/reflection/interior-lean.txt",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/interior-positive-ratio-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_positive_interior_ratio_criterion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePositiveInteriorRatioFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 11,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2421",
+      "title": "Exact native triangular matched single interior determinant ratio equals its finite CUE benchmark",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the literal original tower and two fixed positive interior radii, finite triangular direct-and-reflected projection of the matched universal germ produces the exact finite CUE single-ratio expectation. Actual light and heavy matched multipliers change the result by O(1/N). No actual full unmatched contribution or multishift projected estimate is inferred.",
+      "evidence": [
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/finite_replay.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/canonical_render.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/README.md",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/audits/audit_projected_matched_positive_interior_ratio_exact_reference.md",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/projected-positive-ratio-manifest/groth-next/reflection/projected-ratio-finite.txt",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/projected-positive-ratio-manifest/groth-next/reflection/projected-ratio-guard-O.txt",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/projected-positive-ratio-manifest/groth-next/reflection/projected-ratio-guard-OO.txt",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/projected-positive-ratio-manifest/groth-next/reflection/projected-ratio-guard-env.txt",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/projected-positive-ratio-manifest/groth-next/reflection/projected-ratio-lean.txt",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/projected-positive-ratio-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_projected_positive_ratio.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeProjectedPositiveRatioFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 11,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2422",
+      "title": "Exact all-probe finite Schur projector and finite-rank Sine2 interior positive ratio reference",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "All fixed positive integer joint ratios at two interior radii have exact finite Haar reference given by a hook matrix of rank at most the number of sources and its first N leg columns, including repeated shifts. A finite source-dimensional determinant converges to the explicit microscopic Sine2 joint reference; the exact physical marked source projector is identified at each degree, without assuming its Gram is Haar. Native matching and unmatched estimates are distinct.",
+      "evidence": [
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/finite_replay.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/canonical_render.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/README.md",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/audits/audit_exact_multi_probe_finite_schur_reference.md",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/projected-w6-full-manifest/manifest.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/projected-w6-full-manifest/projected-fock-finite.log",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/projected-w6-full-manifest/projected-fock-lean.log",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/projected-w6-full-manifest/projected_w6_schur_reference_and_fock-guard--O.log",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/projected-w6-full-manifest/projected_w6_schur_reference_and_fock-guard--OO.log",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/projected-w6-full-manifest/projected_w6_schur_reference_and_fock-guard-env.log",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/projected-w6-full-manifest/projected_w6_schur_reference_and_fock-guard-negative.log",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/projected-w6-full-manifest/projected_w6_schur_reference_and_fock-guards.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_projected_w6_schur_reference_and_fock.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeProjectedW6SchurFockFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 13,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2423",
+      "title": "Full finite Schur-projected native W6 matched contribution equals complete CUE interior-ratio reference",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the literal fixed native map on odd dimensions admitted by exact W6 primitive formulas, every fixed multishift positive ratio including repeated probes has its full finite Schur length-projected matched contribution equal to the exact finite CUE reference plus o(1). Uniform low-occupancy Hall/Fock comparison controls correlated full native repeat Taylor terms and infinite radial degree tails. Primitive marker averaging selects only the matched coefficients, not the physical law. Weak Sine2 is now equivalent to vanishing complete aggregated projected unmatched terms for all probe lists; these signed terms remain open.",
+      "evidence": [
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/finite_replay.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/canonical_render.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/README.md",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/audits/audit_full_finite_schur_projected_w6_matched_gaussian_transfer.md",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/projected-w6-full-manifest/manifest.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/projected-w6-full-manifest/projected-fock-finite.log",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/projected-w6-full-manifest/projected-fock-lean.log",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/projected-w6-full-manifest/projected_w6_schur_reference_and_fock-guard--O.log",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/projected-w6-full-manifest/projected_w6_schur_reference_and_fock-guard--OO.log",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/projected-w6-full-manifest/projected_w6_schur_reference_and_fock-guard-env.log",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/projected-w6-full-manifest/projected_w6_schur_reference_and_fock-guard-negative.log",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/projected-w6-full-manifest/projected_w6_schur_reference_and_fock-guards.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_projected_w6_schur_reference_and_fock.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeProjectedW6SchurFockFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 13,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2424",
+      "title": "Actual raw secular-box Ward current has complete exact own-clock feedback and seam-free strictly earlier current",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "On fixed post-dimension high-clock bands of the literal tower, the actual raw-box complete maximal-period self-feedback including mixed split joins is isolated with a uniformly positive coefficient on unknown native pair energy. The remaining centered Ward current has only strictly earlier primitive periods, retaining common repeats and exact tail constraints; no estimate of the full signed current or BGS is claimed.",
+      "evidence": [
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/finite_replay.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/canonical_render.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/README.md",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/audits/audit_raw_box_ward_self_feedback_and_earlier_current.md",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/raw-box-ward-manifest/manifest.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/raw-box-ward-manifest/raw-box-ward-finite.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/raw-box-ward-manifest/raw-box-ward-guard.txt",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/raw-box-ward-manifest/raw-box-ward-lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_raw_box_ward_complete_self_feedback.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeRawBoxWardCompleteSelfFeedbackFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 9,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2425",
+      "title": "Actual positive cubic Ward excess equals nonnegative ordinary partial-trace and time-Krylov Gram defects",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For every spectrum including multiplicity, the cubic Poisson excess decomposes exactly into four nonnegative native terms, with positive triple kernel. Its dimension/radius-uniform two-way estimate is equivalent to an ordinary N by N positive physical partial-trace Hilbert-Schmidt excess and exact weighted time-Krylov Gram defects, with explicit scale weights. No bound of the actual excess is claimed.",
+      "evidence": [
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/finite_replay.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/canonical_render.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/README.md",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/audits/audit_positive_cubic_palm_partial_trace_weighted_krylov_gram.md",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/cubic-palm-manifest/cubic-palm-finite.txt",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/cubic-palm-manifest/cubic-palm-guard.txt",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/cubic-palm-manifest/cubic-palm-lean.txt",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/cubic-palm-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_positive_cubic_palm_partial_trace.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePositiveCubicPalmGramFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 9,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2426",
+      "title": "The actual static exterior transfers positive cubic Ward quota through its one-body physical partial trace",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the literal native adjoint with genuine centered generator aperture and restored scalar block, the whole positive partial-trace Hilbert-Schmidt excess of the true static exterior is quantitatively equivalent to the literal adjoint partial-trace cubic quota. Their norms and squared norm excess agree asymptotically at fixed microscopic widths when bounded. The necessary true exterior estimate is not asserted.",
+      "evidence": [
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/finite_replay.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/canonical_render.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/README.md",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/audits/audit_static_exterior_partial_trace_cubic_cap_transfer.md",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/static-partial-manifest/manifest.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/static-partial-manifest/static-partial-finite.txt",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/static-partial-manifest/static-partial-guard.txt",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/static-partial-manifest/static-partial-lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_static_exterior_partial_trace_cubic_cap.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeStaticExteriorPartialTraceCubicFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 9,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2427",
+      "title": "Bounded positive Poisson observations generate full screened marked Ward identities",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "A bounded positive full-family observation algebra of the actual microscopic Poisson law gives exact screened marked Ward test generation and weighted localization. The criterion remains conditional on vanishing actual physical residuals and compactness, not a proof of their limit.",
+      "evidence": [
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/finite_replay.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/canonical_render.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/README.md",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/audits/audit_positive_poisson_probes_screened_marked_ward.md",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/positive-poisson-screened-ward-manifest/manifest.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/positive-poisson-screened-ward-manifest/positive_poisson_screened_ward_adverse.txt",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/positive-poisson-screened-ward-manifest/positive_poisson_screened_ward_checks.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/positive-poisson-screened-ward-manifest/positive_poisson_screened_ward_checks_opt.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/positive-poisson-screened-ward-manifest/positive_poisson_screened_ward_lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_positive_poisson_screened_ward.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PositivePoissonScreenedWardFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 10,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2428",
+      "title": "Actual phase transfer and exact weighted positive Ward bilinear identities",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Exact native finite weighted Ward bilinears and conditional stability under actual phase transfer localize the positive marked tests. No native mixed residual or phase score limit is asserted.",
+      "evidence": [
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/finite_replay.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/canonical_render.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/README.md",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/audits/audit_actual_phase_transfer_weighted_positive_ward_bilinears.md",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/native-weighted-poisson-ward-bilinear-manifest/manifest.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/native-weighted-poisson-ward-bilinear-manifest/native_weighted_poisson_ward_bilinear_adverse.txt",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/native-weighted-poisson-ward-bilinear-manifest/native_weighted_poisson_ward_bilinear_checks.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/native-weighted-poisson-ward-bilinear-manifest/native_weighted_poisson_ward_bilinear_checks_opt.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/native-weighted-poisson-ward-bilinear-manifest/native_weighted_poisson_ward_bilinear_lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_weighted_poisson_ward_bilinears.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeWeightedPoissonWardBilinearFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 10,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2429",
+      "title": "All fixed positive Poisson moments above order two can diverge invisibly to pair energy and sub-Heisenberg queries",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Nonnative actual-basis simple comparisons preserve determinant and exact growing short complex trace prefix, all actual weak laws, sub-Heisenberg adaptive quantum indistinguishability, and soft/radial pair energy differences tending to zero at a moving microscopic width and every fixed width; every fixed positive Poisson moment of order above two diverges simultaneously. This is a comparator obstruction, not native failure of the cubic cap or BGS.",
+      "evidence": [
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/finite_replay.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/canonical_render.json",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/README.md",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/audits/audit_all_higher_positive_poisson_moments_invisible_to_pair.md",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/higher-poisson-manifest/higher-poisson-finite.txt",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/higher-poisson-manifest/higher-poisson-guard.txt",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/higher-poisson-manifest/higher-poisson-lean.txt",
+        "evidence/research/grothendieck_positive_ratio_2419_2429_20261230/packets/higher-poisson-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_all_higher_positive_poisson_moments_invisible.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeHigherPoissonInvisibleFinite.lean"
       ],
       "receipt_counts": {
         "evidence": 9,

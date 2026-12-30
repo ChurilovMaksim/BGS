@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2355 registered claims; latest TRACE: BGS-TRACE-2418.**
-Proved at stated scope: 2284; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2366 registered claims; latest TRACE: BGS-TRACE-2429.**
+Proved at stated scope: 2295; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2429](mathematics/fixed-map/registration_trace_2429.md) | All fixed positive Poisson moments above order two can diverge invisibly to pair energy and sub-Heisenberg queries | proved |
+| [BGS-TRACE-2428](mathematics/fixed-map/registration_trace_2428.md) | Actual phase transfer and exact weighted positive Ward bilinear identities | proved |
+| [BGS-TRACE-2427](mathematics/fixed-map/registration_trace_2427.md) | Bounded positive Poisson observations generate full screened marked Ward identities | proved |
+| [BGS-TRACE-2426](mathematics/fixed-map/registration_trace_2426.md) | The actual static exterior transfers positive cubic Ward quota through its one-body physical partial trace | proved |
+| [BGS-TRACE-2425](mathematics/fixed-map/registration_trace_2425.md) | Actual positive cubic Ward excess equals nonnegative ordinary partial-trace and time-Krylov Gram defects | proved |
+| [BGS-TRACE-2424](mathematics/fixed-map/registration_trace_2424.md) | Actual raw secular-box Ward current has complete exact own-clock feedback and seam-free strictly earlier current | proved |
+| [BGS-TRACE-2423](mathematics/fixed-map/registration_trace_2423.md) | Full finite Schur-projected native W6 matched contribution equals complete CUE interior-ratio reference | proved |
+| [BGS-TRACE-2422](mathematics/fixed-map/registration_trace_2422.md) | Exact all-probe finite Schur projector and finite-rank Sine2 interior positive ratio reference | proved |
+| [BGS-TRACE-2421](mathematics/fixed-map/registration_trace_2421.md) | Exact native triangular matched single interior determinant ratio equals its finite CUE benchmark | proved |
+| [BGS-TRACE-2420](mathematics/fixed-map/registration_trace_2420.md) | One fixed pair of strictly interior determinant radii provides a bounded positive full weak-law criterion and exact density atom | proved |
+| [BGS-TRACE-2419](mathematics/fixed-map/registration_trace_2419.md) | A single genuine Blaschke radius provides a positive Fourier criterion for the entire weak microscopic point-process law and the auxiliary Schur shape | proved |
 | [BGS-TRACE-2418](mathematics/fixed-map/registration_trace_2418.md) | Exact actual combined triangular matched Ward reference and complete two-single signed feedback | proved |
 | [BGS-TRACE-2417](mathematics/fixed-map/registration_trace_2417.md) | Exact combined native split-join is a positive cubic Poisson moment and its Abel profile supplies logarithmic count variance | proved |
 | [BGS-TRACE-2416](mathematics/fixed-map/registration_trace_2416.md) | Exact literal physical screened Ward loop operator and resolvent trace split-join identities | proved |
 | [BGS-TRACE-2415](mathematics/fixed-map/registration_trace_2415.md) | Screened dipole Ward identities recover full canonical DLR equilibrium and the weak Sine_2 law | proved |
 | [BGS-TRACE-2414](mathematics/fixed-map/registration_trace_2414.md) | Sharp arbitrary sub-Heisenberg adaptive quantum query obstruction with exact native basis and prefix | proved |
-| [BGS-TRACE-2413](mathematics/fixed-map/registration_trace_2413.md) | Exact determinant-preserving low-clock spectral surgery and gap-free sharp log-discriminant cost | proved |
-| [BGS-TRACE-2412](mathematics/fixed-map/registration_trace_2412.md) | One arbitrarily short fixed fractional pre-Heisenberg positive log-trace cap controls all ordinary microscopic pair tails | proved |
-| [BGS-TRACE-2411](mathematics/fixed-map/registration_trace_2411.md) | Quantitative original canonical pair transfer from log-count compactness and weak convergence | proved |
-| [BGS-TRACE-2410](mathematics/fixed-map/registration_trace_2410.md) | Bounded discriminant energy forces local logarithmic count compactness, true pair convergence and a sharp endpoint defect budget | proved |
-| [BGS-TRACE-2409](mathematics/fixed-map/registration_trace_2409.md) | Every nontrivial plateau test forces positive signed unmatched calendar variation and exact conditional period density | proved |
-| [BGS-TRACE-2408](mathematics/fixed-map/registration_trace_2408.md) | Unconditional positive variation floor of complete actual unmatched canonical triangular calendars | proved |
-| [BGS-TRACE-2407](mathematics/fixed-map/registration_trace_2407.md) | Complete actual triangular signed long-imbalance calendars have an exponentially precise singleton reduction | proved |
-| [BGS-TRACE-2406](mathematics/fixed-map/registration_trace_2406.md) | Syndetic literal odd Pell trace echoes and exact action obstruction to all-period refocusing | proved |
-| [BGS-TRACE-2405](mathematics/fixed-map/registration_trace_2405.md) | Invisible DC mass under weak ergodicity has a sharp superreciprocal logarithmic discriminant surcharge | proved |
-| [BGS-TRACE-2404](mathematics/fixed-map/registration_trace_2404.md) | Exact positive scale discriminant density and optimal necessary weak-Sine lower bound | proved |
-| [BGS-TRACE-2403](mathematics/fixed-map/registration_trace_2403.md) | Density-one all-clock pair-comb transfer at varying coupling and finite literal composite-band excess | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

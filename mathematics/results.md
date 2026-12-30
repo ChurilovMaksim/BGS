@@ -1,5 +1,22 @@
 # Theorem families and their limits
 
+## 2026-12-30: The direct positive determinant-ratio full projected matching frontier
+
+- **BGS-TRACE-2419 (proved):** [A single genuine Blaschke radius provides a positive Fourier criterion for the entire weak microscopic point-process law and the auxiliary Schur shape](../mathematics/fixed-map/registration_trace_2419.md). For arbitrary finite circular spectra with one uniform origin, all finite shifted rounded fractional phase Fourier probabilities of the actual determinant at one fixed radius determine the entire local law, including possible density loss. The ordinary positive degree measure converges and obeys exact auxiliary Schur shape constraints. Rounding is essential to periodicity. The comparison is a sufficient and necessary full-law criterion, not a proof of native convergence.
+- **BGS-TRACE-2420 (proved):** [One fixed pair of strictly interior determinant radii provides a bounded positive full weak-law criterion and exact density atom](../mathematics/fixed-map/registration_trace_2420.md). For every deterministic circular spectrum and one fixed pair b>a>0, convergence of every fixed product of bounded positive determinant ratios at rational shifted probes is equivalent to the entire prescribed weak process law, no unbounded moments or count UI needed. The ordinary Blaschke zero-degree atom converges to expectation of exp(-2a times the random conditional density), and detects conditional density exactly one. Actual joint positive ratio evaluation remains open.
+- **BGS-TRACE-2421 (proved):** [Exact native triangular matched single interior determinant ratio equals its finite CUE benchmark](../mathematics/fixed-map/registration_trace_2421.md). For the literal original tower and two fixed positive interior radii, finite triangular direct-and-reflected projection of the matched universal germ produces the exact finite CUE single-ratio expectation. Actual light and heavy matched multipliers change the result by O(1/N). No actual full unmatched contribution or multishift projected estimate is inferred.
+- **BGS-TRACE-2422 (proved):** [Exact all-probe finite Schur projector and finite-rank Sine2 interior positive ratio reference](../mathematics/fixed-map/registration_trace_2422.md). All fixed positive integer joint ratios at two interior radii have exact finite Haar reference given by a hook matrix of rank at most the number of sources and its first N leg columns, including repeated shifts. A finite source-dimensional determinant converges to the explicit microscopic Sine2 joint reference; the exact physical marked source projector is identified at each degree, without assuming its Gram is Haar. Native matching and unmatched estimates are distinct.
+- **BGS-TRACE-2423 (proved):** [Full finite Schur-projected native W6 matched contribution equals complete CUE interior-ratio reference](../mathematics/fixed-map/registration_trace_2423.md). For the literal fixed native map on odd dimensions admitted by exact W6 primitive formulas, every fixed multishift positive ratio including repeated probes has its full finite Schur length-projected matched contribution equal to the exact finite CUE reference plus o(1). Uniform low-occupancy Hall/Fock comparison controls correlated full native repeat Taylor terms and infinite radial degree tails. Primitive marker averaging selects only the matched coefficients, not the physical law. Weak Sine2 is now equivalent to vanishing complete aggregated projected unmatched terms for all probe lists; these signed terms remain open.
+- **BGS-TRACE-2424 (proved):** [Actual raw secular-box Ward current has complete exact own-clock feedback and seam-free strictly earlier current](../mathematics/fixed-map/registration_trace_2424.md). On fixed post-dimension high-clock bands of the literal tower, the actual raw-box complete maximal-period self-feedback including mixed split joins is isolated with a uniformly positive coefficient on unknown native pair energy. The remaining centered Ward current has only strictly earlier primitive periods, retaining common repeats and exact tail constraints; no estimate of the full signed current or BGS is claimed.
+- **BGS-TRACE-2425 (proved):** [Actual positive cubic Ward excess equals nonnegative ordinary partial-trace and time-Krylov Gram defects](../mathematics/fixed-map/registration_trace_2425.md). For every spectrum including multiplicity, the cubic Poisson excess decomposes exactly into four nonnegative native terms, with positive triple kernel. Its dimension/radius-uniform two-way estimate is equivalent to an ordinary N by N positive physical partial-trace Hilbert-Schmidt excess and exact weighted time-Krylov Gram defects, with explicit scale weights. No bound of the actual excess is claimed.
+- **BGS-TRACE-2426 (proved):** [The actual static exterior transfers positive cubic Ward quota through its one-body physical partial trace](../mathematics/fixed-map/registration_trace_2426.md). For the literal native adjoint with genuine centered generator aperture and restored scalar block, the whole positive partial-trace Hilbert-Schmidt excess of the true static exterior is quantitatively equivalent to the literal adjoint partial-trace cubic quota. Their norms and squared norm excess agree asymptotically at fixed microscopic widths when bounded. The necessary true exterior estimate is not asserted.
+- **BGS-TRACE-2427 (proved):** [Bounded positive Poisson observations generate full screened marked Ward identities](../mathematics/fixed-map/registration_trace_2427.md). A bounded positive full-family observation algebra of the actual microscopic Poisson law gives exact screened marked Ward test generation and weighted localization. The criterion remains conditional on vanishing actual physical residuals and compactness, not a proof of their limit.
+- **BGS-TRACE-2428 (proved):** [Actual phase transfer and exact weighted positive Ward bilinear identities](../mathematics/fixed-map/registration_trace_2428.md). Exact native finite weighted Ward bilinears and conditional stability under actual phase transfer localize the positive marked tests. No native mixed residual or phase score limit is asserted.
+- **BGS-TRACE-2429 (proved):** [All fixed positive Poisson moments above order two can diverge invisibly to pair energy and sub-Heisenberg queries](../mathematics/fixed-map/registration_trace_2429.md). Nonnative actual-basis simple comparisons preserve determinant and exact growing short complex trace prefix, all actual weak laws, sub-Heisenberg adaptive quantum indistinguishability, and soft/radial pair energy differences tending to zero at a moving microscopic width and every fixed width; every fixed positive Poisson moment of order above two diverges simultaneously. This is a comparator obstruction, not native failure of the cubic cap or BGS.
+
+Independent reviews: [evidence/research/grothendieck_positive_ratio_2419_2429_20261230](../evidence/research/grothendieck_positive_ratio_2419_2429_20261230/README.md).
+
+
 ## 2026-12-30: Signed calendar variation and the direct positive Ward programme
 
 - **BGS-TRACE-2407 (proved):** [Complete actual triangular signed long-imbalance calendars have an exponentially precise singleton reduction](../mathematics/fixed-map/registration_trace_2407.md). For the literal original triangular W6 ratios, all period and signed-charge calendar cells jointly admit an exponential absolute error after the exact finite output projection. Long imbalance magnitude at least two may be deleted above C N/log N with unrestricted shorter imbalances or above C sqrt(N log N) if shorter imbalances are forbidden. All common repeats remain. The surviving exact long singleton generating exponent uses actual S_d and W_d, not independent primitive phases or an evaluated full signed remainder.
@@ -1592,7 +1609,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2355 registered claims: 2284 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2366 registered claims: 2295 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1759,7 +1776,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2245 claims)
+### TRACE family (2256 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4008,5 +4025,16 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2416` | **PROVED** | Exact literal physical screened Ward loop operator and resolvent trace split-join identities |
 | `BGS-TRACE-2417` | **PROVED** | Exact combined native split-join is a positive cubic Poisson moment and its Abel profile supplies logarithmic count variance |
 | `BGS-TRACE-2418` | **PROVED** | Exact actual combined triangular matched Ward reference and complete two-single signed feedback |
+| `BGS-TRACE-2419` | **PROVED** | A single genuine Blaschke radius provides a positive Fourier criterion for the entire weak microscopic point-process law and the auxiliary Schur shape |
+| `BGS-TRACE-2420` | **PROVED** | One fixed pair of strictly interior determinant radii provides a bounded positive full weak-law criterion and exact density atom |
+| `BGS-TRACE-2421` | **PROVED** | Exact native triangular matched single interior determinant ratio equals its finite CUE benchmark |
+| `BGS-TRACE-2422` | **PROVED** | Exact all-probe finite Schur projector and finite-rank Sine2 interior positive ratio reference |
+| `BGS-TRACE-2423` | **PROVED** | Full finite Schur-projected native W6 matched contribution equals complete CUE interior-ratio reference |
+| `BGS-TRACE-2424` | **PROVED** | Actual raw secular-box Ward current has complete exact own-clock feedback and seam-free strictly earlier current |
+| `BGS-TRACE-2425` | **PROVED** | Actual positive cubic Ward excess equals nonnegative ordinary partial-trace and time-Krylov Gram defects |
+| `BGS-TRACE-2426` | **PROVED** | The actual static exterior transfers positive cubic Ward quota through its one-body physical partial trace |
+| `BGS-TRACE-2427` | **PROVED** | Bounded positive Poisson observations generate full screened marked Ward identities |
+| `BGS-TRACE-2428` | **PROVED** | Actual phase transfer and exact weighted positive Ward bilinear identities |
+| `BGS-TRACE-2429` | **PROVED** | All fixed positive Poisson moments above order two can diverge invisibly to pair energy and sub-Heisenberg queries |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

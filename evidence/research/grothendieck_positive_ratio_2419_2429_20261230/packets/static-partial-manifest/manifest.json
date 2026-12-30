@@ -1,0 +1,20 @@
+{
+  "source_origin": "actual input and #683 baseline; independent review pending",
+  "dependencies": [
+    "BGS-TRACE-1548 actual static exterior and spectral-arc inputs",
+    "native positive cubic Palm/partial-trace companion",
+    "native combined Ward positive cubic Poisson profile"
+  ],
+  "purpose": "Exact actual fixed static exterior transfer of whole positive one-body partial-trace HS excess, using exact flat physical generator aperture, actual angular mass bound and CP trace norm ideal; cubic compactness quota equivalent to genuine exterior partial-trace bound. No actual exterior upper estimate or BGS closure.",
+  "lean_version": "4.33.1",
+  "lean_formalization_scope": "8 finite Rat identities only; no operator Feshbach transfer, CP inequalities or asymptotic proof formalized",
+  "finite_scope": "16 numerical toy tensor unitary apertures including small odd physical model, 64 flat partial trace, 64 radial rank-factor and flat resolvent, 64 symmetric CP comparisons, 3 fail-closed guards",
+  "sha256": {
+    "NativeStaticExteriorPartialTraceCubicFinite.lean": "f62dc8a955803085484ce853a371c8c1160e449cafbebd69ebbcf2a27c23629a",
+    "static-partial-lean.txt": "0fe7849674523fc351500b6dedf9e8efe4ed5090c75df74a53361d50890aa65b",
+    "static-partial-guard.txt": "9e3d16db6398e9ea3fbc31cb627103a7e22f209f6036149ff343384c3aeeb268",
+    "static-partial-finite.txt": "3209bf3431877b50dd1561ff47d5e527fac0abc79841ac25566b1911c4ec32c4",
+    "verify_native_static_exterior_partial_trace_cubic_cap.py": "1ba8106381c7aa30c63b7d83ac0b31aea3fd9677ddd9b28f0f361cd4d71595ef",
+    "native_static_exterior_partial_trace_cubic_cap_transfer.md": "df4b18e91c7ff585b7e6d86bccf31c63885ce9f247fff3806c70b3e1a45c5e69"
+  }
+}
