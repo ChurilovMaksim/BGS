@@ -173,6 +173,7 @@ def check_external_epoch(root, epoch):
     allowed.add('EXT-BUMP-GAMBURD-2006-SCHUR')
     allowed.add('EXT-GREGORATTI-WERNER-2003-REVERSIBILITY')
     allowed.add('EXT-GREGORATTI-WERNER-2004-FEEDBACK')
+    allowed.add('EXT-VV-2009-CAROUSEL-TERMINAL')
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')
@@ -274,6 +275,8 @@ def check_external_epoch(root, epoch):
         rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
         digest=hashlib.sha256(json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()
         require(digest==wanted,'newly admitted reviewed legacy primary contract differs: '+key)
+    vv={name:value for name,value in active['EXT-VV-2009-CAROUSEL-TERMINAL'].items() if name!='metadata_audit'}
+    require(hashlib.sha256(json.dumps(vv,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()=='00d106af3c976aee5f1fddbd5dea9d966b19e2aabf577e0ecf62f2e842e5a1b9','newly admitted Valko--Virag terminal contract differs')
     amended={}
     for row in external_amendments(root):
         require(isinstance(row,dict) and
