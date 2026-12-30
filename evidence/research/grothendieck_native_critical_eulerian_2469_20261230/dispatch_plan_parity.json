@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "scope": "Inert complete portable dispatch plan only, not a full hosted computation. All exact prior 2423 invocation rows remain, plus a single independently reviewed new standalone verification row. Final pre-receipt exact science and local structural/strict receipt tree; newly recorded parity receipt itself is not a verifier.",
+  "prior_count": 2423,
+  "final_count": 2424,
+  "prior_plan_sha256": "ca49959ea4e79de3e7351d72ff8c1024213cf162f9e26d4cc52bdb1dc47c9121",
+  "final_plan_sha256": "09ce3f48121bb8c3d6f53682c662be4bfb31f9cda2716646546cf5bbdc1b74ab",
+  "pre_receipt_input_commit": "ee7bea3126f72b17db390412e2d9a177dde90011",
+  "pre_receipt_source_files": 43165,
+  "pre_receipt_source_tree_sha256": "58f021fe4467ff0719362f94613c60cec54f4b19bd25ac08bcf7f9be2f2a78a1",
+  "pre_receipt_plan_json_sha256": "60cff84bfa815d8b08dbb845e8b8b9c690c4a5a693de2d0860ee4f28df2374ee",
+  "new_invocations": [
+    {
+      "name": "verify_native_critical_eulerian_component_deletion",
+      "source": "computations/verification/verify_native_critical_eulerian_component_deletion.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_native_critical_eulerian_component_deletion.py"
+      ],
+      "producer": null
+    }
+  ],
+  "all_prior_rows_exact": true,
+  "no_historical_replay_change": true
+}
