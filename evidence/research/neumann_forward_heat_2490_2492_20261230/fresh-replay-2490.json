@@ -1,0 +1,672 @@
+[
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_static_pencil.py",
+    "sha256": "1ec5a05ded952e04b7980d4bdb97c88c4d249bc0fdb29d15f99ab573c9e7868b",
+    "mode": "positive-normal-forward-1-replay_static_pencil",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{'cases': 80, 'local_crossings': 199, 'max_scaled_taylor_error': np.float64(0.08282882387976633)}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_static_pencil.py",
+    "sha256": "1ec5a05ded952e04b7980d4bdb97c88c4d249bc0fdb29d15f99ab573c9e7868b",
+    "mode": "positive-repeat-forward-1-replay_static_pencil",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{'cases': 80, 'local_crossings': 199, 'max_scaled_taylor_error': np.float64(0.08282882387976633)}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-1-replay_static_pencil-original-replay_static_pencil.py.txt",
+    "sha256": "f3b06920e5034a899df130481cecf0c42277b6f7bc057975c6b81d7f1a543034",
+    "mode": "original-normal-forward-1-replay_static_pencil",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{'cases': 80, 'local_crossings': 199, 'max_scaled_taylor_error': np.float64(0.08282882387976633)}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_static_pencil.py",
+    "sha256": "1ec5a05ded952e04b7980d4bdb97c88c4d249bc0fdb29d15f99ab573c9e7868b",
+    "mode": "optimizer-refusal-forward-1-replay_static_pencil-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_static_pencil.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_static_pencil.py",
+    "sha256": "1ec5a05ded952e04b7980d4bdb97c88c4d249bc0fdb29d15f99ab573c9e7868b",
+    "mode": "optimizer-refusal-forward-1-replay_static_pencil-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_static_pencil.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_static_pencil.py",
+    "sha256": "1ec5a05ded952e04b7980d4bdb97c88c4d249bc0fdb29d15f99ab573c9e7868b",
+    "mode": "optimizer-refusal-forward-1-replay_static_pencil-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_static_pencil.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_static_pencil.py",
+    "sha256": "1ec5a05ded952e04b7980d4bdb97c88c4d249bc0fdb29d15f99ab573c9e7868b",
+    "mode": "optimizer-refusal-forward-1-replay_static_pencil-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_static_pencil.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_curvature_algebra.py",
+    "sha256": "d9cb03e5e1c794825b8eb95d1108574ab1f177386bba317eb82dfcae5b2805fc",
+    "mode": "positive-normal-forward-1-replay_curvature_algebra",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{'high_precision_taylor_cases': 450, 'exact_rational_extremum_cases': 400}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_curvature_algebra.py",
+    "sha256": "d9cb03e5e1c794825b8eb95d1108574ab1f177386bba317eb82dfcae5b2805fc",
+    "mode": "positive-repeat-forward-1-replay_curvature_algebra",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{'high_precision_taylor_cases': 450, 'exact_rational_extremum_cases': 400}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-1-replay_curvature_algebra-original-replay_curvature_algebra.py.txt",
+    "sha256": "b20a2aa8e7ba18f20452d201ff28d4615dd72bf7541d2648095f1d510ab39b1e",
+    "mode": "original-normal-forward-1-replay_curvature_algebra",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{'high_precision_taylor_cases': 450, 'exact_rational_extremum_cases': 400}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_curvature_algebra.py",
+    "sha256": "d9cb03e5e1c794825b8eb95d1108574ab1f177386bba317eb82dfcae5b2805fc",
+    "mode": "optimizer-refusal-forward-1-replay_curvature_algebra-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_curvature_algebra.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_curvature_algebra.py",
+    "sha256": "d9cb03e5e1c794825b8eb95d1108574ab1f177386bba317eb82dfcae5b2805fc",
+    "mode": "optimizer-refusal-forward-1-replay_curvature_algebra-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_curvature_algebra.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_curvature_algebra.py",
+    "sha256": "d9cb03e5e1c794825b8eb95d1108574ab1f177386bba317eb82dfcae5b2805fc",
+    "mode": "optimizer-refusal-forward-1-replay_curvature_algebra-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_curvature_algebra.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_curvature_algebra.py",
+    "sha256": "d9cb03e5e1c794825b8eb95d1108574ab1f177386bba317eb82dfcae5b2805fc",
+    "mode": "optimizer-refusal-forward-1-replay_curvature_algebra-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_curvature_algebra.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_mixture_fejer.py",
+    "sha256": "5a863250c0c740dd1fe4117bde15192ebfe139b4a748e3693fdfe51b7c249d6d",
+    "mode": "positive-normal-forward-1-replay_mixture_fejer",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{'Fejer_majorant_cases': 100, 'max_ratio': np.float64(0.2478413693871387)}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_mixture_fejer.py",
+    "sha256": "5a863250c0c740dd1fe4117bde15192ebfe139b4a748e3693fdfe51b7c249d6d",
+    "mode": "positive-repeat-forward-1-replay_mixture_fejer",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{'Fejer_majorant_cases': 100, 'max_ratio': np.float64(0.2478413693871387)}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-1-replay_mixture_fejer-original-replay_mixture_fejer.py.txt",
+    "sha256": "4f07d0e67ae64f261545d309725ee3270769508e9c1ffcbc7a2551de6b334218",
+    "mode": "original-normal-forward-1-replay_mixture_fejer",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{'Fejer_majorant_cases': 100, 'max_ratio': np.float64(0.2478413693871387)}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_mixture_fejer.py",
+    "sha256": "5a863250c0c740dd1fe4117bde15192ebfe139b4a748e3693fdfe51b7c249d6d",
+    "mode": "optimizer-refusal-forward-1-replay_mixture_fejer-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_mixture_fejer.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_mixture_fejer.py",
+    "sha256": "5a863250c0c740dd1fe4117bde15192ebfe139b4a748e3693fdfe51b7c249d6d",
+    "mode": "optimizer-refusal-forward-1-replay_mixture_fejer-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_mixture_fejer.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_mixture_fejer.py",
+    "sha256": "5a863250c0c740dd1fe4117bde15192ebfe139b4a748e3693fdfe51b7c249d6d",
+    "mode": "optimizer-refusal-forward-1-replay_mixture_fejer-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_mixture_fejer.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_mixture_fejer.py",
+    "sha256": "5a863250c0c740dd1fe4117bde15192ebfe139b4a748e3693fdfe51b7c249d6d",
+    "mode": "optimizer-refusal-forward-1-replay_mixture_fejer-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_mixture_fejer.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_primitive_source.py",
+    "sha256": "d1e2ede30f77af57d3b8b70092b53eeb0d6760aee8154367db42d8df1a3a5c7c",
+    "mode": "positive-normal-forward-2-replay_primitive_source",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{'Cholesky_phase_cases': 100, 'max_scaled_HS_error': np.float64(0.6815587349160501), 'Möbius_ratio_cases': 300}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_primitive_source.py",
+    "sha256": "d1e2ede30f77af57d3b8b70092b53eeb0d6760aee8154367db42d8df1a3a5c7c",
+    "mode": "positive-repeat-forward-2-replay_primitive_source",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{'Cholesky_phase_cases': 100, 'max_scaled_HS_error': np.float64(0.6815587349160501), 'Möbius_ratio_cases': 300}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-2-replay_primitive_source-original-replay_primitive_source.py.txt",
+    "sha256": "f4c1236fd296de3a806e92616db3ad09d0cff3e31645294e3682cdc7214963d2",
+    "mode": "original-normal-forward-2-replay_primitive_source",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{'Cholesky_phase_cases': 100, 'max_scaled_HS_error': np.float64(0.6815587349160501), 'Möbius_ratio_cases': 300}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_primitive_source.py",
+    "sha256": "d1e2ede30f77af57d3b8b70092b53eeb0d6760aee8154367db42d8df1a3a5c7c",
+    "mode": "optimizer-refusal-forward-2-replay_primitive_source-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_primitive_source.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_primitive_source.py",
+    "sha256": "d1e2ede30f77af57d3b8b70092b53eeb0d6760aee8154367db42d8df1a3a5c7c",
+    "mode": "optimizer-refusal-forward-2-replay_primitive_source-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_primitive_source.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_primitive_source.py",
+    "sha256": "d1e2ede30f77af57d3b8b70092b53eeb0d6760aee8154367db42d8df1a3a5c7c",
+    "mode": "optimizer-refusal-forward-2-replay_primitive_source-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_primitive_source.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_primitive_source.py",
+    "sha256": "d1e2ede30f77af57d3b8b70092b53eeb0d6760aee8154367db42d8df1a3a5c7c",
+    "mode": "optimizer-refusal-forward-2-replay_primitive_source-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_primitive_source.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_signed_contours.py",
+    "sha256": "e992eb671b82230cf0032d0ae9fe62bf0f3e9b4bbf0cb14a990f677013261bde",
+    "mode": "positive-normal-forward-3-replay_signed_contours",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "root quadrature errors 2.8756658426015883e-08 2.8756658426015883e-08 2.2041152110734904e-08 2.2041152110734904e-08\n{'direct_residue_cases': 140, 'root_quadrature_nodes': 32, 'same_side_k1_entries': 8, 'same_side_k2_minors': 2, 'full_k2_decomposition': 1}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_signed_contours.py",
+    "sha256": "e992eb671b82230cf0032d0ae9fe62bf0f3e9b4bbf0cb14a990f677013261bde",
+    "mode": "positive-repeat-forward-3-replay_signed_contours",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "root quadrature errors 2.8756658426015883e-08 2.8756658426015883e-08 2.2041152110734904e-08 2.2041152110734904e-08\n{'direct_residue_cases': 140, 'root_quadrature_nodes': 32, 'same_side_k1_entries': 8, 'same_side_k2_minors': 2, 'full_k2_decomposition': 1}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-3-replay_signed_contours-original-replay_signed_contours.py.txt",
+    "sha256": "5eeec884eca9328671782f77f26abb10a0bb81df2df54b230b4302b81d9f72e0",
+    "mode": "original-normal-forward-3-replay_signed_contours",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "root quadrature errors 2.8756658426015883e-08 2.8756658426015883e-08 2.2041152110734904e-08 2.2041152110734904e-08\n{'direct_residue_cases': 140, 'root_quadrature_nodes': 32, 'same_side_k1_entries': 8, 'same_side_k2_minors': 2, 'full_k2_decomposition': 1}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_signed_contours.py",
+    "sha256": "e992eb671b82230cf0032d0ae9fe62bf0f3e9b4bbf0cb14a990f677013261bde",
+    "mode": "optimizer-refusal-forward-3-replay_signed_contours-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_signed_contours.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_signed_contours.py",
+    "sha256": "e992eb671b82230cf0032d0ae9fe62bf0f3e9b4bbf0cb14a990f677013261bde",
+    "mode": "optimizer-refusal-forward-3-replay_signed_contours-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_signed_contours.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_signed_contours.py",
+    "sha256": "e992eb671b82230cf0032d0ae9fe62bf0f3e9b4bbf0cb14a990f677013261bde",
+    "mode": "optimizer-refusal-forward-3-replay_signed_contours-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_signed_contours.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_signed_contours.py",
+    "sha256": "e992eb671b82230cf0032d0ae9fe62bf0f3e9b4bbf0cb14a990f677013261bde",
+    "mode": "optimizer-refusal-forward-3-replay_signed_contours-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_signed_contours.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_contour_obstruction.py",
+    "sha256": "9f89e36767bbf9fdaa95fefc2cb8cf4d402eb30287f3eb0a179ac1fdc5fb0635",
+    "mode": "positive-normal-forward-3-replay_contour_obstruction",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{'cluster_ratio_cases': 1008, 'min_log_ratio_per_cluster': np.float64(0.687322885015929)}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_contour_obstruction.py",
+    "sha256": "9f89e36767bbf9fdaa95fefc2cb8cf4d402eb30287f3eb0a179ac1fdc5fb0635",
+    "mode": "positive-repeat-forward-3-replay_contour_obstruction",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{'cluster_ratio_cases': 1008, 'min_log_ratio_per_cluster': np.float64(0.687322885015929)}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-3-replay_contour_obstruction-original-replay_contour_obstruction.py.txt",
+    "sha256": "5868a034381fcf32d3b0f175864678168910951683d1e630827df331e765ccf7",
+    "mode": "original-normal-forward-3-replay_contour_obstruction",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{'cluster_ratio_cases': 1008, 'min_log_ratio_per_cluster': np.float64(0.687322885015929)}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_contour_obstruction.py",
+    "sha256": "9f89e36767bbf9fdaa95fefc2cb8cf4d402eb30287f3eb0a179ac1fdc5fb0635",
+    "mode": "optimizer-refusal-forward-3-replay_contour_obstruction-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_contour_obstruction.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_contour_obstruction.py",
+    "sha256": "9f89e36767bbf9fdaa95fefc2cb8cf4d402eb30287f3eb0a179ac1fdc5fb0635",
+    "mode": "optimizer-refusal-forward-3-replay_contour_obstruction-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_contour_obstruction.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_contour_obstruction.py",
+    "sha256": "9f89e36767bbf9fdaa95fefc2cb8cf4d402eb30287f3eb0a179ac1fdc5fb0635",
+    "mode": "optimizer-refusal-forward-3-replay_contour_obstruction-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_contour_obstruction.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_contour_obstruction.py",
+    "sha256": "9f89e36767bbf9fdaa95fefc2cb8cf4d402eb30287f3eb0a179ac1fdc5fb0635",
+    "mode": "optimizer-refusal-forward-3-replay_contour_obstruction-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_contour_obstruction.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_safe_aligned_ratios.py",
+    "sha256": "a1365f41adf4af0507779a7b14d9646bf6884c34e59992fade3efa0cb7c0443d",
+    "mode": "positive-normal-forward-3-replay_safe_aligned_ratios",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{'determinant_contraction_cases': 200, 'max_bound_ratio': np.float64(0.9040244549975439), 'safe_scalar_derivative_cases': 60}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_safe_aligned_ratios.py",
+    "sha256": "a1365f41adf4af0507779a7b14d9646bf6884c34e59992fade3efa0cb7c0443d",
+    "mode": "positive-repeat-forward-3-replay_safe_aligned_ratios",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{'determinant_contraction_cases': 200, 'max_bound_ratio': np.float64(0.9040244549975439), 'safe_scalar_derivative_cases': 60}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-3-replay_safe_aligned_ratios-original-replay_safe_aligned_ratios.py.txt",
+    "sha256": "e8cdb484c58441c1b785a1270f60aa1dd18a881f3a346093d4aaa625d3a5475a",
+    "mode": "original-normal-forward-3-replay_safe_aligned_ratios",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{'determinant_contraction_cases': 200, 'max_bound_ratio': np.float64(0.9040244549975439), 'safe_scalar_derivative_cases': 60}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_safe_aligned_ratios.py",
+    "sha256": "a1365f41adf4af0507779a7b14d9646bf6884c34e59992fade3efa0cb7c0443d",
+    "mode": "optimizer-refusal-forward-3-replay_safe_aligned_ratios-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_safe_aligned_ratios.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_safe_aligned_ratios.py",
+    "sha256": "a1365f41adf4af0507779a7b14d9646bf6884c34e59992fade3efa0cb7c0443d",
+    "mode": "optimizer-refusal-forward-3-replay_safe_aligned_ratios-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_safe_aligned_ratios.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_safe_aligned_ratios.py",
+    "sha256": "a1365f41adf4af0507779a7b14d9646bf6884c34e59992fade3efa0cb7c0443d",
+    "mode": "optimizer-refusal-forward-3-replay_safe_aligned_ratios-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_safe_aligned_ratios.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_safe_aligned_ratios.py",
+    "sha256": "a1365f41adf4af0507779a7b14d9646bf6884c34e59992fade3efa0cb7c0443d",
+    "mode": "optimizer-refusal-forward-3-replay_safe_aligned_ratios-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_safe_aligned_ratios.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_root_gauge_forward.py",
+    "sha256": "f1d6bdaf272634d84e67fb50cb14b790e2f85748de12a3df7ebed59add18395c",
+    "mode": "positive-normal-forward-4-replay_root_gauge_forward",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{'BV_tail_cases': 90, 'pushforward_Fourier_cases': 540, 'far_ratio_cases': 270, 'local_shift_nodes': 4661}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_root_gauge_forward.py",
+    "sha256": "f1d6bdaf272634d84e67fb50cb14b790e2f85748de12a3df7ebed59add18395c",
+    "mode": "positive-repeat-forward-4-replay_root_gauge_forward",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{'BV_tail_cases': 90, 'pushforward_Fourier_cases': 540, 'far_ratio_cases': 270, 'local_shift_nodes': 4661}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-4-replay_root_gauge_forward-original-replay_root_gauge_forward.py.txt",
+    "sha256": "23a0c799e3026507b0d2ae29305a6d71c102ef6debf9f01dd8fde256de9de0cf",
+    "mode": "original-normal-forward-4-replay_root_gauge_forward",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{'BV_tail_cases': 90, 'pushforward_Fourier_cases': 540, 'far_ratio_cases': 270, 'local_shift_nodes': 4661}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_root_gauge_forward.py",
+    "sha256": "f1d6bdaf272634d84e67fb50cb14b790e2f85748de12a3df7ebed59add18395c",
+    "mode": "optimizer-refusal-forward-4-replay_root_gauge_forward-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_root_gauge_forward.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_root_gauge_forward.py",
+    "sha256": "f1d6bdaf272634d84e67fb50cb14b790e2f85748de12a3df7ebed59add18395c",
+    "mode": "optimizer-refusal-forward-4-replay_root_gauge_forward-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_root_gauge_forward.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_root_gauge_forward.py",
+    "sha256": "f1d6bdaf272634d84e67fb50cb14b790e2f85748de12a3df7ebed59add18395c",
+    "mode": "optimizer-refusal-forward-4-replay_root_gauge_forward-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_root_gauge_forward.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_root_gauge_forward.py",
+    "sha256": "f1d6bdaf272634d84e67fb50cb14b790e2f85748de12a3df7ebed59add18395c",
+    "mode": "optimizer-refusal-forward-4-replay_root_gauge_forward-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_root_gauge_forward.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_root_gauge_kernel_shift.py",
+    "sha256": "6e905c22d0d1d23fad302996b8adff7828271355095439f5665a0df41dbd1477",
+    "mode": "positive-normal-forward-4-replay_root_gauge_kernel_shift",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{'kernel_gauge_clip_cases': 96, 'max_error_over_far_a_minus2': np.float64(0.20061784342422215)}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_root_gauge_kernel_shift.py",
+    "sha256": "6e905c22d0d1d23fad302996b8adff7828271355095439f5665a0df41dbd1477",
+    "mode": "positive-repeat-forward-4-replay_root_gauge_kernel_shift",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{'kernel_gauge_clip_cases': 96, 'max_error_over_far_a_minus2': np.float64(0.20061784342422215)}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-4-replay_root_gauge_kernel_shift-original-replay_root_gauge_kernel_shift.py.txt",
+    "sha256": "6d9e964ffb0cf82951a526012149b5b8d49606084354c15c904ed7f423b1b9a6",
+    "mode": "original-normal-forward-4-replay_root_gauge_kernel_shift",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{'kernel_gauge_clip_cases': 96, 'max_error_over_far_a_minus2': np.float64(0.20061784342422215)}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_root_gauge_kernel_shift.py",
+    "sha256": "6e905c22d0d1d23fad302996b8adff7828271355095439f5665a0df41dbd1477",
+    "mode": "optimizer-refusal-forward-4-replay_root_gauge_kernel_shift-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_root_gauge_kernel_shift.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_root_gauge_kernel_shift.py",
+    "sha256": "6e905c22d0d1d23fad302996b8adff7828271355095439f5665a0df41dbd1477",
+    "mode": "optimizer-refusal-forward-4-replay_root_gauge_kernel_shift-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_root_gauge_kernel_shift.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_root_gauge_kernel_shift.py",
+    "sha256": "6e905c22d0d1d23fad302996b8adff7828271355095439f5665a0df41dbd1477",
+    "mode": "optimizer-refusal-forward-4-replay_root_gauge_kernel_shift-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_root_gauge_kernel_shift.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "computations/verification/verify_replay_root_gauge_kernel_shift.py",
+    "sha256": "6e905c22d0d1d23fad302996b8adff7828271355095439f5665a0df41dbd1477",
+    "mode": "optimizer-refusal-forward-4-replay_root_gauge_kernel_shift-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_root_gauge_kernel_shift.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "formalization/Bgs/StaticGaussianFinite.lean",
+    "sha256": "268fb35524b076b0991ef0a2253a28c73082fa92ee1d518539b1c66cbde4370c",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.StaticGaussianFinite.cotTaylorNumerator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.StaticGaussianFinite.maxDamping' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.StaticGaussianFinite.minDamping' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.StaticGaussianFinite.scalarCayleyNumerator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.StaticGaussianFinite.crossingSlack' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.StaticGaussianFinite.linearClockScaling' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "formalization/Bgs/PrimitiveSourceFinite.lean",
+    "sha256": "b862b6af385116c654360a9a68fe546ce44a539582aa5f99f4ae30a693294c78",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.PrimitiveSourceFinite.mobiusNumerator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PrimitiveSourceFinite.mobiusCross' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PrimitiveSourceFinite.choleskyHalfDiag' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.PrimitiveSourceFinite.diagonalContraction' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "formalization/Bgs/SignedSourceContourFinite.lean",
+    "sha256": "dd690a04b0946803d54ef615209915be1559d88d8d2f260503fbeab25fdc4ff9",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.SignedSourceContourFinite.mobiusModulusSign' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.SignedSourceContourFinite.singleResidue' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.SignedSourceContourFinite.doubleResidue' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.SignedSourceContourFinite.pairMixedDet' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.SignedSourceContourFinite.residueExponent' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2490",
+    "path": "formalization/Bgs/RootGaugeForwardFinite.lean",
+    "sha256": "89cb750e3849cf56c517843182c5b741b3aa6a980a579c1abdc2d715b896b917",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.RootGaugeForwardFinite.shiftSquare' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.RootGaugeForwardFinite.tangentSubtract' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.RootGaugeForwardFinite.regularizedTail' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.RootGaugeForwardFinite.tangentMetricNumerator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.RootGaugeForwardFinite.pushforwardErrorBudget' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  }
+]

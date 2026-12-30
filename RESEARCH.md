@@ -1,5 +1,7 @@
 # BGS research brief
 
+Three independently scoped results: a forward common-root weak heat semigroup, a pointwise positive-heat compact-band bound, and a projected matched multi-ratio theorem. Actual fixed-strength Sine2 and signed J2 remain open.
+
 Three independently scoped actual slow-heated separation, exact Poisson/full one-ratio heat and positive moving transport/time-mixture results; literal all-odd common-origin microscopic Sine2 and J2 remain open.
 
 Six independently scoped fixed-difference echo, wide heat, CMV depth, native coherent mask, fixed-microscopic calendar and slow diffeomorphism results; literal all-odd common-origin microscopic Sine2 and J2 remain open.

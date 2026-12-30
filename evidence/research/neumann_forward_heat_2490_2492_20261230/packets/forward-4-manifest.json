@@ -1,0 +1,39 @@
+{
+  "scope": "Root-truncated global static Gaussian contour tails for bounded weak heat observables, actual compact primitive zeta ratio substitution, hard-cutoff BV root gauge elimination and forward weak continuity of fixed-microscopic circular Dyson heat; strongly continuous semigroup on realizable rooted weak laws. Native initial/source limit and J2 not evaluated.",
+  "sha256": {
+    "root_gauge_forward_weak_continuity.md": "74fa969c71094d1dd2d1bd4e91448b886a141c262baec18fc892ba59425b1e99",
+    "root_truncated_static_kernel_tail_control.md": "71ca63355244834cc72e713273eafa2ddedc7fdd255f7bb862215ec0161d2ee0",
+    "replay_root_gauge_forward.py": "23a0c799e3026507b0d2ae29305a6d71c102ef6debf9f01dd8fde256de9de0cf",
+    "replay_root_gauge_kernel_shift.py": "6d9e964ffb0cf82951a526012149b5b8d49606084354c15c904ed7f423b1b9a6",
+    "RootGaugeForwardFinite.lean": "89cb750e3849cf56c517843182c5b741b3aa6a980a579c1abdc2d715b896b917",
+    "RootGaugeForwardFinite.log": "53dbec2b334bc5ad2ea47338a51d77b1a8879289436009ae06e568173817a36c"
+  },
+  "tests": {
+    "BV_tail_cases": 90,
+    "pushforward_Fourier_cases": 540,
+    "far_ratio_cases": 270,
+    "local_tangent_shift_nodes": 4661,
+    "kernel_gauge_clip_cases": 96,
+    "max_finite_kernel_error_over_far_a_minus2": 0.20061784342422215,
+    "Lean_declarations": 5,
+    "Lean_version": "4.33.1",
+    "Lean_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "commands": [
+    "OPENBLAS_NUM_THREADS=1 python native-time-mixture-new/replay_root_gauge_forward.py",
+    "python native-time-mixture-new/replay_root_gauge_kernel_shift.py",
+    "lean-recovery/lean-4.33.1-linux/bin/lean native-time-mixture-new/RootGaugeForwardFinite.lean"
+  ],
+  "prior_source": [
+    "static Gaussian heat bridge native-time-mixture-new/manifest.json",
+    "signed external source contour decomposition",
+    "positive one-ratio Herglotz weak-L1 source",
+    "native corrected primitive determinant TRACE765/1128/1132",
+    "independent fixed-positive-time retrospective weak Sine theorem"
+  ],
+  "independent_audit": "Root preliminary hard-cutoff route analytic PASS; exact source independent final audit pending."
+}

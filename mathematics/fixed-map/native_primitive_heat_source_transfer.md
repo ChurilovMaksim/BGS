@@ -1,0 +1,38 @@
+# Primitive corrected orbit zeta as the actual fixed-time Gaussian source on the canonical tower
+
+**Scope.** Native fixed map N=41^n, τ=10^-80, using prior TRACE765 corrected prequantum band, TRACE1128 corrected analytic determinant, and TRACE1132 strictly primitive determinant with exact same zeros. No original weak Sine₂, J₂ limit, kernel integral domination, or signed primitive cancellation is claimed. Two new quantitative bridges link the actual primitive determinant to the static fixed-microscopic Gaussian source and the actual heated linear-clock pair energy.
+
+## 1. Phase unitary of the corrected band, Hilbert–Schmidt comparison
+
+Let B be the actual N×N band matrix from uniformly conditioned identification, so ε_N=||B−U||op=O(N^-2), U the actual unitary. By complex Schur triangularization T=V*BV is upper triangular in some unitary V basis. Its diagonal contains the N eigenvalues with algebraic multiplicity, all nonzero for large N since B invertible by Neumann. Put D=diag_j(T_jj/|T_jj|), R=D*T upper triangular with positive real diagonal. Then R*R=T*T=S is positive definite with ||S−I||op≤Cε_N and ||S−I||HS≤C√N ε_N. Here D* means conjugate transpose. R is the unique upper triangular Cholesky factor of S. To avoid a false normality inference or a bad cluster multiplicity loss, take the SPD path S_u=I+u(S−I), 0≤u≤1, and its Cholesky factor R_u. This factor is smooth by the explicit positive-pivot Cholesky recursion, and ||R_u||op,||R_u^-1||op uniformly bounded since S_u is uniformly close to I. Differentiate and set X_u=R'_u R_u^-1. It is upper triangular with real diagonal and satisfies
+
+ X_u*+X_u=R_u^{-*}(S−I)R_u^-1.
+
+For any Hermitian H, its unique upper-triangular real-diagonal X with X*+X=H is the strict upper triangular part of H plus half its diagonal, so ||X||HS≤||H||HS. Consequently ||R'_u||HS≤C||S−I||HS uniformly. Integrate from R_0=I to obtain ||R−I||HS≤C√N ε_N. Define the phase unitary W=VDV*. Its eigenphases are exactly the radially projected corrected band eigenphases; equivalently the negative arguments of the reciprocals (outer zeros) of strictly primitive analytic orbit determinant Z_prim by TRACE1128 and TRACE1132. Then
+
+ ||W−U||HS ≤ ||W−B||HS+||B−U||HS ≤ C√N ε_N = O(N^-3/2).
+
+The Frobenius estimate is stronger than using only spectral inclusion and cluster count; no minimum gap, simplicity, or semiclassical normality is assumed. The construction uses the corrected band identification, not a new random unitary reference.
+
+For any common unitary left increment Q (circular Brownian heat, plain Gaussian exponential, variance-corrected Gaussian, or polynomial-tilted Gaussian), ||QU−QW||HS=||U−W||HS. Hoffman–Wielandt for normal matrices pairs their N unit eigenvalues with sum squared chord displacement ≤||U−W||HS². The corresponding circular angular distances in radians are ≤π/2 times chord distances. Therefore the maximum unfolded displacement is O(N^-1/2), and RMS unfolded displacement is O(N^-1). This matching need not be ordered; a periodic matching at geodesic distance is enough for common-origin Laplace functions, interval squeezes and count UI. The averaged weak Laplace discrepancy for compact Lipschitz f is O(N^-1), since by translation averaging each paired particle gives at most ||f'||_1 times its unfolded displacement/N after summing and using RMS. The maximum displacement gives interval contractions/enlargements on each finite realization and hence both-direction fixed pth-count UI transfer, conditional on all compact intervals. These rates hold uniformly for every Q and hence every bounded time mixture. Exact same native source spectrum, defined by the primitive-only zeros, may thus be used in the static Hermitian external-source theorem (with its explicit endpoint slack).
+
+At m≤BN, use trace telescope for both unitary products, |Tr(QU)^m−Tr(QW)^m| ≤m√N||U−W||HS =O_B(1). Thus normalized weighted squared difference of the traces summed over m≤BN is O_B(1/N). Unconditionally the full heated canonical pair energy is bounded after positive microscopic time averaging for compact frequency bands bounded away from zero (the separately proved moving Blaschke diagonal time-average energy bound). For Q full circular heat and any fixed bounded positive interval mixture, apply it to both U and W. Cauchy–Schwarz gives additive time-averaged energy difference O(N^-1/2). For the uncorrected plain Gaussian time mixture use the proven unconditional transfer from full heat with native macro discrepancy; W inherits native macro discrepancy by its max matching, so the same argument gives the total o(1) transfer (O(N^-1/2) for curvature-corrected Gaussian by the direct pair-energy comparison, or smooth time densities via the universal time-average cap). These are true linear-clock energy comparisons for the actual primitive source but do not evaluate either energy. No statement about arbitrary low-frequency-near-zero bands follows from the uniform positive-band time-average cap.
+
+## 2. Direct compact deformed-GUE source characteristic ratio from primitive orbit zeta
+
+The known actual arc cap (TRACE113/1128) is #levels in any turn arc I ≤ C N(|I|+1/log N), and ||B−U||op≤C N^-2. Let root α be radians, h=2π/N, d_j=2tan((θ_j−α)/2) where θ_j are actual U eigenangles, and D_U(ζ)=det(I−ζU). Exclude the finitely many exact antipodal roots. For complex u,v in a fixed bounded set, define ζ(u)=e^{-iα}(2i+h u)/(2i−h u). Elementary algebra with c_j=e^{i(θ_j−α)} gives
+
+ h u−d_j=(h u−2i)(1−ζ(u)e^{iθ_j})/(1+c_j),
+ hence
+ ∏_j (h u−d_j)/(h v−d_j) = ((h u−2i)/(h v−2i))^N D_U(ζ(u))/D_U(ζ(v)).
+
+For fixed bounded u,v with |Im u|,|Im v|≥η>0, the moduli of ζ(u),ζ(v) differ from one by ≥c_η/N for all large N. Uniformly at these probes, G=(I−ζ U)^−1 has ||G||op≤C_η N. Moreover ||G||_1≤C_η N²/log N: the actual arc cap bounds the number of native angles within distance 1/log N of the rotated probe by C N/log N, each costs ≤C_η N in the nuclear sum, and all others individually cost ≤C log N, giving O(N log N) additional. Along the straight B−U perturbation path, I−ζ(U+t(B−U)) remains invertible by Neumann and the corresponding nuclear norm is ≤2||G||_1. Integrate the exact derivative of log determinant along this path (with its continuous branch from zero difference):
+
+ |log(D_B(ζ)/D_U(ζ))| ≤ C ||B−U||op ||G||_1 ≤ C_η/log N.
+
+This works on either side of the unit circle, requires no global branch of log determinant, and is uniform in α. TRACE1128 and TRACE1132 give exactly Z_prim(ζ)=D_B(ζ) exp L(ζ) on a fixed disk radius R>1, with ||L'||≤C N^{1−δ} on a smaller fixed disk containing the near-unit probes. Since |ζ(u)−ζ(v)|≤C/N, |L(ζ(u))−L(ζ(v))|≤C N^-δ. Thus
+
+ ∏_j (h u−d_j)/(h v−d_j)
+ = ((h u−2i)/(h v−2i))^N [Z_prim(ζ(u))/Z_prim(ζ(v))] [1+O_η(1/log N+N^-δ)]
+
+uniformly on compact off-real probes and almost every common root. No zeros lie at these probes because B radius error O(N^-2) is much smaller than the probe height. The formula replaces the true deformation-source determinant ratio by the direct primitive zeta, with exact known scalar prefactor and quantitative relative error not requiring extraction of its zeros. If Re u=Re v and |Im u|≤|Im v|, the additive source product modulus is ≤1 factorwise, so the error is uniformly additive on this aligned bounded subdomain too. For arbitrary probes the ratio can be huge in overcrowded configurations; the relative estimate alone does not dominate full deformed-GUE kernel contour integrals or their neutral minors. In particular crossing the real source axis and controlling tails of non-Hermitian kernels remain unproved. Using this formula as if it were a full kernel convergence would be invalid.

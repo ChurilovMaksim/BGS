@@ -1,0 +1,48 @@
+{
+  "scope": "Static terminal full-order polynomial Gaussian tilt for fixed microscopic circular Dyson heat; exact signed Gaussian normalization and radius cumulants; actual primitive corrected band and compact off-real external-source ratio transfer on N=41^n tower. No native sine/J2 cancellation.",
+  "sha256": {
+    "terminal_gaussian_pair_tilt_all_orders.md": "908afeaae78c8b9761874c296a4030d68cf0d79cec8811ba611a0c98a860ebce",
+    "replay_terminal_gaussian_tilt.py": "c003fd148731980396a693ef6765bed4105990aa5d72f1c86a8ab86adda50ca0",
+    "TerminalGaussianTiltFinite.lean": "4ad3b7a3ac408c9a305d8ba19ea4050e4b8bc44aa08a999344ebb262eb8418fb",
+    "TerminalGaussianTiltFinite.log": "ec51a3b25360711fefa000f0bf3e2967bd3a6947fbdc6027cf57f4cb03177f13",
+    "native_primitive_heat_source_transfer.md": "57d2ee770ff42edcd9ef147b45ac0703c43a4036f64f158878c349d050690d4f",
+    "replay_primitive_source.py": "f4c1236fd296de3a806e92616db3ad09d0cff3e31645294e3682cdc7214963d2",
+    "PrimitiveSourceFinite.lean": "b862b6af385116c654360a9a68fe546ce44a539582aa5f99f4ae30a693294c78",
+    "PrimitiveSourceFinite.log": "9afc91b0b62e952bdfbc2e4bfd973b084c04eb114297a8e0c23e12b061881beb"
+  },
+  "tests": {
+    "terminal_tilt": {
+      "exact_frequency_sums": 150,
+      "exact_multitrace_identities": 600,
+      "high_precision_weyl": 70,
+      "high_precision_tilt_tail": 480,
+      "high_precision_signed_normalization": 21,
+      "Lean_declarations": 6
+    },
+    "primitive_source": {
+      "Cholesky_phase_cases": 100,
+      "Mobius_ratio_cases": 300,
+      "Lean_declarations": 4
+    },
+    "Lean_version": "4.33.1",
+    "Lean_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "commands": [
+    "python native-time-mixture-new/replay_terminal_gaussian_tilt.py",
+    "OPENBLAS_NUM_THREADS=1 python native-time-mixture-new/replay_primitive_source.py",
+    "lean-recovery/lean-4.33.1-linux/bin/lean native-time-mixture-new/TerminalGaussianTiltFinite.lean",
+    "lean-recovery/lean-4.33.1-linux/bin/lean native-time-mixture-new/PrimitiveSourceFinite.lean"
+  ],
+  "prior_source": [
+    "TRACE765 corrected band",
+    "TRACE1128 corrected analytic determinant",
+    "TRACE1132 exact primitive-only determinant",
+    "TRACE113 actual macro arc cap",
+    "moving Blaschke diagonal time-average energy bound (separate current agent source)"
+  ],
+  "independent_audit": "Root preliminary terminal concept PASS; final exact source pending independent audit; no claimed independent final PASS."
+}

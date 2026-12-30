@@ -1,5 +1,16 @@
 # Claim ledger
 
+## 2026-12-30: Forward heat, pointwise band and matched hierarchy
+
+**BGS-TRACE-2490 (proved):** [Fixed microscopic circular Dyson heat defines a continuous semigroup on realizable common-root weak laws](../mathematics/fixed-map/registration_trace_2490.md). For arbitrary deterministic spectra or random finite spectra independent of their common uniform root, each fixed positive microscopic circular Dyson time transports converging rooted weak laws continuously, via a clipped finite external-source Gaussian approximation. On realizable laws this defines a strongly continuous semigroup. With TRACE2480, weak Sine₂ before heat is equivalent to weak Sine₂ after any one fixed positive microscopic time. Neither premise is proved for the native spectrum. No pathwise uniqueness, pointwise configuration continuity, unbounded pair UI or native signed remainder is claimed.
+
+**BGS-TRACE-2491 (proved):** [Dimension-free pointwise compact-band energy cap at positive microscopic heat](../mathematics/fixed-map/registration_trace_2491.md). Uniform O(1) bound for the actual heated compact positive clock-band energy on every fixed positive microscopic time interval bounded away from zero, at arbitrary finite unitary starting spectra. The univalent subordination area deficit controls the moving Blaschke diagonal without averaging time. Neither its limiting value nor the original signed physical band is evaluated.
+
+**BGS-TRACE-2492 (proved):** [Actual W6 Schur-projected matched evaluation for the heated finite multi-ratio frame](../mathematics/fixed-map/registration_trace_2492.md). On the admitted odd native dimensions and bounded fixed microscopic heat times, for every fixed generic finite positive-ratio probe frame the complete Schur-projected matched contribution, including reciprocal exterior numerator candidates, equals the finite CUE reference up to o(1). No independence of physical phases or evaluation of unmatched configurations, weak Sine₂, or native J₂ follows.
+
+Independent reviews: [evidence/research/neumann_forward_heat_2490_2492_20261230](../evidence/research/neumann_forward_heat_2490_2492_20261230/README.md).
+
+
 ## 2026-12-30: Slow-heated separation, Poisson/full one-ratio and moving transport results
 
 **BGS-TRACE-2487 (proved):** [Actual slow-heated local Sine₂ and every fixed count UI coexist with native unmasked mesoscopic escape](../mathematics/fixed-map/registration_trace_2487.md). Actual literal original family and diverging microscopic slow comparison heat: double-log prefix trace L² stability via stopped split-join trace SDE, actual local Sine₂ and all fixed-window count moments plus uniform exponential count moments coexist with unmasked exploding mesoscopic fluctuations at the same slow horizon. Direct uncentered U_N application via FM007/FLOW014, no Möbius commutation. No original/fixed-positive-microtime local Sine₂ or J2 evaluation; mesoscopic escape alone does not disprove microscopic weak law.

@@ -1660,3 +1660,10 @@ import Bgs.PoissonPairComplementFinite
 import Bgs.OneRatioHeatFinite
 import Bgs.NativeMovingBlaschkeFinite
 import Bgs.NativeHeatBandTransportFinite
+import Bgs.StaticGaussianFinite
+import Bgs.PrimitiveSourceFinite
+import Bgs.SignedSourceContourFinite
+import Bgs.RootGaugeForwardFinite
+import Bgs.NativeUnivalentSubordinationFinite
+import Bgs.MultiRatioFrameFinite
+import Bgs.HeatedPFrameMatchedFinite

@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "4b64e5b836937ecaff88ec0e1195d4d560757d31",
+  "source_blob_sha": "44302931d59a7685cf75c2b536fadb268e1522c8",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -97411,6 +97411,177 @@
       "receipt_counts": {
         "evidence": 19,
         "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2490",
+      "title": "Fixed microscopic circular Dyson heat defines a continuous semigroup on realizable common-root weak laws",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For arbitrary deterministic spectra or random finite spectra independent of their common uniform root, each fixed positive microscopic circular Dyson time transports converging rooted weak laws continuously, via a clipped finite external-source Gaussian approximation. On realizable laws this defines a strongly continuous semigroup. With TRACE2480, weak Sine₂ before heat is equivalent to weak Sine₂ after any one fixed positive microscopic time. Neither premise is proved for the native spectrum. No pathwise uniqueness, pointwise configuration continuity, unbounded pair UI or native signed remainder is claimed.",
+      "evidence": [
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/MANIFEST.json",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/finite_replay.json",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/canonical_render.json",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/README.md",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/verifier_adaptations.json",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/audits/forward-root_exact_forward_gauge_audit.md",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/audits/forward-root_exact_signed_contour_audit.md",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/audits/forward-root_exact_static_terminal_primitive_audit.md",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/audits/forward-root_good_root_primitive_and_convex_ui_audit.md",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-1-StaticGaussianFinite.log",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-1-manifest.json",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-1-replay_curvature_algebra-original-replay_curvature_algebra.py.txt",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-1-replay_mixture_fejer-original-replay_mixture_fejer.py.txt",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-1-replay_static_pencil-original-replay_static_pencil.py.txt",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-2-PrimitiveSourceFinite.log",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-2-TerminalGaussianTiltFinite.log",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-2-manifest.json",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-2-replay_primitive_source-original-replay_primitive_source.py.txt",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-3-SignedSourceContourFinite.log",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-3-manifest.json",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-3-replay_contour_obstruction-original-replay_contour_obstruction.py.txt",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-3-replay_safe_aligned_ratios-original-replay_safe_aligned_ratios.py.txt",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-3-replay_signed_contours-original-replay_signed_contours.py.txt",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-4-RootGaugeForwardFinite.log",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-4-manifest.json",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-4-replay_root_gauge_forward-original-replay_root_gauge_forward.py.txt",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/forward-4-replay_root_gauge_kernel_shift-original-replay_root_gauge_kernel_shift.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_replay_static_pencil.py",
+        "computations/verification/verify_replay_curvature_algebra.py",
+        "computations/verification/verify_replay_mixture_fejer.py",
+        "computations/verification/verify_replay_primitive_source.py",
+        "computations/verification/verify_replay_signed_contours.py",
+        "computations/verification/verify_replay_contour_obstruction.py",
+        "computations/verification/verify_replay_safe_aligned_ratios.py",
+        "computations/verification/verify_replay_root_gauge_forward.py",
+        "computations/verification/verify_replay_root_gauge_kernel_shift.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/StaticGaussianFinite.lean",
+        "formalization/Bgs/PrimitiveSourceFinite.lean",
+        "formalization/Bgs/SignedSourceContourFinite.lean",
+        "formalization/Bgs/RootGaugeForwardFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 27,
+        "verifiers": 9,
+        "formalization": 4
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2491",
+      "title": "Dimension-free pointwise compact-band energy cap at positive microscopic heat",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Uniform O(1) bound for the actual heated compact positive clock-band energy on every fixed positive microscopic time interval bounded away from zero, at arbitrary finite unitary starting spectra. The univalent subordination area deficit controls the moving Blaschke diagonal without averaging time. Neither its limiting value nor the original signed physical band is evaluated.",
+      "evidence": [
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/MANIFEST.json",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/finite_replay.json",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/canonical_render.json",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/README.md",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/verifier_adaptations.json",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/audits/univalent-root_exact_univalent_band_audit.md",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/univalent-1-manifest.json",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/univalent-1-root-O.log",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/univalent-1-root-OO.log",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/univalent-1-root-env1.log",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/univalent-1-root-env2.log",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/univalent-1-root-fresh-replay-1.json",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/univalent-1-root-fresh-replay-2.json",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/univalent-1-root-lean-replay.log",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/univalent-1-verify_native_univalent_subordination_band-original-verify_native_univalent_subordination_band.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_univalent_subordination_band.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeUnivalentSubordinationFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 15,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2492",
+      "title": "Actual W6 Schur-projected matched evaluation for the heated finite multi-ratio frame",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "On the admitted odd native dimensions and bounded fixed microscopic heat times, for every fixed generic finite positive-ratio probe frame the complete Schur-projected matched contribution, including reciprocal exterior numerator candidates, equals the finite CUE reference up to o(1). No independence of physical phases or evaluation of unmatched configurations, weak Sine₂, or native J₂ follows.",
+      "evidence": [
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/MANIFEST.json",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/finite_replay.json",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/canonical_render.json",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/README.md",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/verifier_adaptations.json",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/audits/frame-root_exact_multiratio_frame_audit.md",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/audits/frame-root_exact_projected_heated_full_p_matching_audit.md",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/frame-1-MultiRatioFrameFinite.log",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/frame-1-manifest.json",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/frame-1-replay_full_ratio_frame-original-replay_full_ratio_frame.py.txt",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/frame-1-replay_full_ratio_frame.json",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/frame-1-replay_gauge_stress-original-replay_gauge_stress.py.txt",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/frame-1-replay_gauge_stress.json",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/frame-2-HeatedPFrameMatchedFinite.log",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/frame-2-manifest.json",
+        "evidence/research/neumann_forward_heat_2490_2492_20261230/packets/frame-2-replay_heated_p_frame_match-original-replay_heated_p_frame_match.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_replay_full_ratio_frame.py",
+        "computations/verification/verify_replay_gauge_stress.py",
+        "computations/verification/verify_replay_heated_p_frame_match.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/MultiRatioFrameFinite.lean",
+        "formalization/Bgs/HeatedPFrameMatchedFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 16,
+        "verifiers": 3,
         "formalization": 2
       },
       "methods": [

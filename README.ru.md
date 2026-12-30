@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2426 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2489.**
-Доказано в заявленном объёме: 2355; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2429 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2492.**
+Доказано в заявленном объёме: 2358; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,9 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2492](mathematics/fixed-map/registration_trace_2492.md) | Actual W6 Schur-projected matched evaluation for the heated finite multi-ratio frame | proved |
+| [BGS-TRACE-2491](mathematics/fixed-map/registration_trace_2491.md) | Dimension-free pointwise compact-band energy cap at positive microscopic heat | proved |
+| [BGS-TRACE-2490](mathematics/fixed-map/registration_trace_2490.md) | Fixed microscopic circular Dyson heat defines a continuous semigroup on realizable common-root weak laws | proved |
 | [BGS-TRACE-2489](mathematics/fixed-map/registration_trace_2489.md) | Positive moving Blaschke diagonal time average, radial-flux transport and fixed bounded time-mixture retrospective criterion | proved |
 | [BGS-TRACE-2488](mathematics/fixed-map/registration_trace_2488.md) | Exact all-clock Poisson pair variance and full one-positive-ratio contraction into shifted mean trace energies | proved |
 | [BGS-TRACE-2487](mathematics/fixed-map/registration_trace_2487.md) | Actual slow-heated local Sine₂ and every fixed count UI coexist with native unmasked mesoscopic escape | proved |
@@ -141,9 +144,6 @@ $$
 | [BGS-TRACE-2479](mathematics/fixed-map/registration_trace_2479.md) | Exact flux-continuous positive Gaussian relative Weyl mark and critical all-clock interlevel correlation | proved |
 | [BGS-TRACE-2478](mathematics/fixed-map/registration_trace_2478.md) | Deterministic CMV signed block quadrature and beta-two terminal floor closure | proved |
 | [BGS-TRACE-2477](mathematics/fixed-map/registration_trace_2477.md) | Uniform microscopic Dyson noise removal and exact balanced complete positive-ratio dual hierarchy | proved |
-| [BGS-TRACE-2476](mathematics/fixed-map/registration_trace_2476.md) | Exact signed difference-level center-relative coproduct, invariant Bell erasure and actual relative interaction obstruction | proved |
-| [BGS-TRACE-2475](mathematics/fixed-map/registration_trace_2475.md) | Exact global additive quantum-level center-relative coproduct with fully interacting dynamics and complete finite twisted deck trace decomposition | proved |
-| [BGS-TRACE-2474](mathematics/fixed-map/registration_trace_2474.md) | Canonical additive theta Cartan multiplication: exponential coisometry and actual nonzero-kick fixed-time operator-norm nonintertwining | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
