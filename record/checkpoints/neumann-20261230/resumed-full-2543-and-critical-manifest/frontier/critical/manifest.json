@@ -1,0 +1,30 @@
+{
+  "author_count": 4376,
+  "direct_dependencies": [
+    "BGS-TRACE-632 §2 (C4), §5",
+    "BGS-FLOW-014 (U6)–(U12),(U24)",
+    "BGS-TRACE-1847 (exact vanishing prefix Schur antecedent)",
+    "9cf92810 (uniform-intensity heat comparison)",
+    "BGS-TRACE-1005 (simple native kernel only)"
+  ],
+  "external": "No new external theorem used. Kieburg–Li–Zhang–Forrester Prop 21 already via FLOW014. Zhong arXiv:1211.3160 §§3.2,3.8 contextual known free boundary, not imported.",
+  "files": {
+    "NativeCriticalPressureFinite.lean": "b8a3adac679035704ac0bc0fc5c7371c96b29ef6b67b689308445e925cc58966",
+    "finite.json": "d9f70b3f5fd9b19485332ae79eeb6155e95c1620735de1eb185c4cb9e330ebf2",
+    "guard-O.log": "86e24d88322a9add702b541e4ef0f72c518e269313e31528bd57850a47e76e0d",
+    "guard-OO.log": "4d4c590b2760c0383773ab5bf0c71654316b0db2a0ce0bad70a8117f99753508",
+    "guard-env.log": "6209c476edf9833ae65bb18737fe7627f1005ea1d610321da53f849c52ea1c74",
+    "independent_critical_pressure_sine.json": "552ffbe86f462eb66f3761a5af1d161f10b0509be3241d08b5cc60936681b804",
+    "independent_critical_pressure_sine.py": "0d48c784228d67c6bcb9bcf88454fed4fac61673c1362160f0e5f9a091799ea8",
+    "independent_critical_pressure_sine_audit.md": "33a3b1f571957b11c9dcabbcdddcaf3f7098dda47747bb160699059f6af83d3a",
+    "lean_receipt.txt": "7712c7c35af34dacb838b698207ca110a77fb02882f6d48ffa58376730f9a3e2",
+    "native_pressure_scale_poisson_envelopes_and_critical_all_angle_sine.md": "20ea1617cf11ad09002fc0fb4101b272eaf61f417c809e7a6c68a1b62983062c",
+    "verify_pressure_critical.py": "db11ab642084c264d587c68dee30394c9585afd781708b07f66aa9be6b8ccb2e"
+  },
+  "independent_review": "spectral62 analytic and 6660 separate finite adverse controls.",
+  "lean": "Six exact finite-algebra declarations compiled warning-free, Lean 4.33.1. Not formalization of contour argument or limit.",
+  "proof": "native_pressure_scale_poisson_envelopes_and_critical_all_angle_sine.md",
+  "scope": "Pressure O(log N) gives all-height pointwise original spectral density envelope, not microscopic unit intensity. True Brownian heat at t>=(4+η)/q tends locally to Sine after varying endogenous positive density unfolding. Does not prove unheated BGS, I=1, C_N=o(log N) or native canonical value.",
+  "source_sha256": "20ea1617cf11ad09002fc0fb4101b272eaf61f417c809e7a6c68a1b62983062c",
+  "title": "Actual unheated all-origin Poisson envelope and full critical all-angle genuine heat Sine bulk above qt=4"
+}

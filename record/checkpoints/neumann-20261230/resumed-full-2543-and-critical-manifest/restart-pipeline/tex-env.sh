@@ -1,0 +1,1 @@
+R=/workspace/shared/neumann-20261230;T=$R/tex-runtime/texmf;export TEXMF="{$T,/etc/texmf,/usr/share/texmf,/usr/share/texlive/texmf-dist}" TEXFORMATS="$T/web2c/pdftex:";export TEXMFCACHE="$R/tex-runtime/cache"
