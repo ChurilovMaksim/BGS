@@ -1,0 +1,48 @@
+{
+  "command": "python -m unittest discover -s computations/maintenance/tests -v",
+  "elapsed_unittest_seconds": 1804.553,
+  "env": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PYTHONOPTIMIZE": "0"
+  },
+  "errors": 0,
+  "failures": 0,
+  "files": {
+    "dimension-global/ci-reconcile-692/full-maintenance-exit-code.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "dimension-global/ci-reconcile-692/full-maintenance-unittest.log": "990b0f91febdf67cebe61f38a06f593dc626a2112b491ea11e9375785dbc6b84",
+    "dimension-global/ci-reconcile-692/full-suite-environment.json": "4e72a9c31c10021f313cfc8ba6464c615ff47931bedc5640a0e310a4498aa05f",
+    "dimension-global/ci-reconcile-692/full-suite-git-status-after.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "dimension-global/ci-reconcile-692/full-suite-package-versions.json": "5183d89f9df96fe61edfb7af6ee1e79d7424f45f9f67637d95891f7561a07493",
+    "dimension-global/ci-reconcile-692/full-suite-source-after.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "dimension-global/ci-reconcile-692/full-suite-source-before.json": "6e1a6ca21e96930fbd82a489b9ed86eaacbf9e02231ca88c86665b4ca4f4a8ba",
+    "dimension-global/ci-reconcile-692/full-suite-source-exit-code.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "dimension-global/ci-reconcile-692/py313-install.log": "e96cd0edafced35106c06f2ac333dcccbc4273bd41ab3a4675358e5619bb8735",
+    "dimension-global/ci-reconcile-692/py313-venv.log": "cf0f9ab1b95b8e6ef273a0a7576d857620beb0cb3a5b714bee30288bb6a2a9f2"
+  },
+  "git_clean": true,
+  "local_commit": "267798f1597e7d7e01f0d7ead50cb49ff204704d",
+  "python_environment": {
+    "input_commit": "267798f1597e7d7e01f0d7ead50cb49ff204704d",
+    "input_tree": "616428250889579fb56e385527f7756e021fe78d",
+    "pins": {
+      "matplotlib": "3.10.8",
+      "mpmath": "1.3.0",
+      "numpy": "2.3.5",
+      "python-flint": "0.8.0",
+      "scipy": "1.17.0",
+      "sympy": "1.14.0"
+    },
+    "python": "3.13.5",
+    "python_executable": "/workspace/scratch/2405303300ef/dimension-global/ci-reconcile-692/py313/bin/python"
+  },
+  "remote_693_reconciled_prefix_reported_by_root": "776eee37",
+  "remote_693_same_tree_initial": "b6a92a1c5a478876afe7f639796e120316d01405",
+  "scope": "Independent full local maintenance unittest; exact immutable candidate tree, not full hosted science CI.",
+  "source_snapshot_exit": 0,
+  "status": "PASS",
+  "test_exit": 0,
+  "tests": 615,
+  "tree": "616428250889579fb56e385527f7756e021fe78d",
+  "wall_shell": "30m6.733s"
+}
