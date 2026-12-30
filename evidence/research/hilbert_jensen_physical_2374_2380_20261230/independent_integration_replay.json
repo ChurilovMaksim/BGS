@@ -1,0 +1,809 @@
+{
+  "schema": "hilbert-scoped-exact-rerun-v1",
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "rows": [
+    {
+      "source": "independent_fixed_kick_pressure_curvature.py",
+      "sha256": "71a3597c6683299ea86fc6e5d794ca9a0061d7ae419ba239bfcefb51fb82f637",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"counts\": {\n    \"correlated_nonsymmetric_curvature_dual_scales\": 12,\n    \"whole_difference_asymmetric_capped_thresholds\": 1752\n  },\n  \"positive_green_kubo\": [\n    \"11.1425976731\",\n    \"17.8258850651\",\n    \"26.8688803379\"\n  ],\n  \"scope\": \"Finite thermodynamic null, not a pressure evaluation for the actual map.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "independent_fixed_kick_pressure_curvature.py",
+      "sha256": "71a3597c6683299ea86fc6e5d794ca9a0061d7ae419ba239bfcefb51fb82f637",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_fixed_kick_pressure_curvature.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "independent_fixed_kick_pressure_curvature.py",
+      "sha256": "71a3597c6683299ea86fc6e5d794ca9a0061d7ae419ba239bfcefb51fb82f637",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_fixed_kick_pressure_curvature.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "independent_fixed_kick_pressure_curvature.py",
+      "sha256": "71a3597c6683299ea86fc6e5d794ca9a0061d7ae419ba239bfcefb51fb82f637",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_fixed_kick_pressure_curvature.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "independent_fixed_kick_signed_occupation.py",
+      "sha256": "a6bc69315a05f6caeb0be00249744ee7b6846cd5a393999135956a40842b8234",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"counts\": {\n    \"algebraic_not_geometric_multiplicity_traces\": 240,\n    \"compact_hypograph_duality_inside\": 13,\n    \"compact_hypograph_duality_outside\": 159,\n    \"conjugated_defective_exterior_volumes_principal_angles\": 345,\n    \"literal_tau_pair_winding_and_nonlinear_cutoff\": 3107,\n    \"true_unaveraged_four_trace_readers\": 3\n  },\n  \"native\": [\n    {\n      \"abs_fixed_minus_bare\": \"3.11109831985e-80\",\n      \"m\": 2,\n      \"n\": 3\n    },\n    {\n      \"abs_fixed_minus_bare\": \"4.03778715222e-80\",\n      \"m\": 2,\n      \"n\": 5\n    },\n    {\n      \"abs_fixed_minus_bare\": \"0.0\",\n      \"m\": 2,\n      \"n\": 7\n    }\n  ],\n  \"scope\": \"Finite controls only; TRACE2247 is an analytic input.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "independent_fixed_kick_signed_occupation.py",
+      "sha256": "a6bc69315a05f6caeb0be00249744ee7b6846cd5a393999135956a40842b8234",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_fixed_kick_signed_occupation.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "independent_fixed_kick_signed_occupation.py",
+      "sha256": "a6bc69315a05f6caeb0be00249744ee7b6846cd5a393999135956a40842b8234",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_fixed_kick_signed_occupation.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "independent_fixed_kick_signed_occupation.py",
+      "sha256": "a6bc69315a05f6caeb0be00249744ee7b6846cd5a393999135956a40842b8234",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_fixed_kick_signed_occupation.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "independent_resonant_origin_and_punctured_diffraction.py",
+      "sha256": "c66bc6a630505f3bafe72e41aa8400a41f61625322ea92f03e4acb2817b8aa8b",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"baseline\": 2.963519447587573,\n  \"counts\": {\n    \"exact_size_and_simple_determinant_fillers\": 30,\n    \"finite_Bessel_pairwise_difference_kernel_vs_sidebands\": 246,\n    \"nearzero_slab_alias_exterior\": 15,\n    \"pointwise_detector_dominance_with_constants\": 5001,\n    \"single_phase_full_modulus_power\": 246,\n    \"triangular_nongeneric_complex_prefixes\": 1704,\n    \"whole_cell_replication_scale\": 710\n  },\n  \"scope\": \"Finite identities; no native Sine convergence inferred.\",\n  \"slab_zero_and_punctured\": [\n    [\n      127,\n      5,\n      0.8854381338429927,\n      0.017615921907599585\n    ],\n    [\n      521,\n      8,\n      0.9434664000931359,\n      0.011218025787768267\n    ],\n    [\n      2129,\n      12,\n      0.9521981012020174,\n      0.007363063792902055\n    ],\n    [\n      8191,\n      20,\n      0.9687538474384043,\n      0.004408708855502218\n    ],\n    [\n      32771,\n      32,\n      0.97812894259736,\n      0.0027500833922414836\n    ]\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "independent_resonant_origin_and_punctured_diffraction.py",
+      "sha256": "c66bc6a630505f3bafe72e41aa8400a41f61625322ea92f03e4acb2817b8aa8b",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_resonant_origin_and_punctured_diffraction.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "independent_resonant_origin_and_punctured_diffraction.py",
+      "sha256": "c66bc6a630505f3bafe72e41aa8400a41f61625322ea92f03e4acb2817b8aa8b",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_resonant_origin_and_punctured_diffraction.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "independent_resonant_origin_and_punctured_diffraction.py",
+      "sha256": "c66bc6a630505f3bafe72e41aa8400a41f61625322ea92f03e4acb2817b8aa8b",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/independent_resonant_origin_and_punctured_diffraction.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_complete_conditional_jensen_realization.py",
+      "sha256": "a6dfb91c8bf4e477a9ca6a42d5d88d254ac18b8ac83e120befe6e0236249c0df",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"checks\": {\n    \"actual_quantile_field_vs_smooth_disk\": 7728,\n    \"actual_simple_midpoint_roots\": 1956,\n    \"exact_closed_halfplane_contractions\": 210,\n    \"exact_hardy_leakage_coefficients\": 840,\n    \"exact_step_negative_modes\": 1316,\n    \"exact_weighted_summation_by_parts\": 148,\n    \"true_step_leakage_budgets\": 28\n  },\n  \"scope\": \"finite deterministic interfaces, exact rational controls, analytic-disc spectral quantiles; no full formalization or native law\",\n  \"status\": \"PASS\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_complete_conditional_jensen_realization.py",
+      "sha256": "a6dfb91c8bf4e477a9ca6a42d5d88d254ac18b8ac83e120befe6e0236249c0df",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_complete_conditional_jensen_realization.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_complete_conditional_jensen_realization.py",
+      "sha256": "a6dfb91c8bf4e477a9ca6a42d5d88d254ac18b8ac83e120befe6e0236249c0df",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_complete_conditional_jensen_realization.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_complete_conditional_jensen_realization.py",
+      "sha256": "a6dfb91c8bf4e477a9ca6a42d5d88d254ac18b8ac83e120befe6e0236249c0df",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_complete_conditional_jensen_realization.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_complete_jensen_uniform.py",
+      "sha256": "2e99f1de2add589f1eec23e8fdb4d8c75300f68f0dd694ba69e81e5f1e125b96",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"counts\": {\n    \"cotangent_residue_difference_tests\": 300,\n    \"exact_fourier_projection_sites\": 19683,\n    \"originwise_discontinuous_quantile_bounds\": 13320\n  },\n  \"proof_scope\": \"Finite independent controls only; no simulation of Poletsky density or native BGS.\",\n  \"stats\": {\n    \"largest_error_over_bound\": 0.603197944340439\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_complete_jensen_uniform.py",
+      "sha256": "2e99f1de2add589f1eec23e8fdb4d8c75300f68f0dd694ba69e81e5f1e125b96",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_complete_jensen_uniform.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_complete_jensen_uniform.py",
+      "sha256": "2e99f1de2add589f1eec23e8fdb4d8c75300f68f0dd694ba69e81e5f1e125b96",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_complete_jensen_uniform.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_complete_jensen_uniform.py",
+      "sha256": "2e99f1de2add589f1eec23e8fdb4d8c75300f68f0dd694ba69e81e5f1e125b96",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_complete_jensen_uniform.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_complete_macro_joint_point_field.py",
+      "sha256": "9e4d315a86b17fe0726ad22a34cfb28736699a7d138465669d1f4121c9035d64",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"cases\": {\n    \"Poisson atom plus AC exact radial height\": 54,\n    \"Poisson atom real cotangent sign and ae convergence bound\": 54,\n    \"all low density coefficients preserved exactly\": 738,\n    \"both conditional motifs realized with simple angles\": 6,\n    \"deliberate too-small-carrier countercontrol has negative Fourier mode\": 4,\n    \"directly evaluated native-format fields agree with joint local shape, scaled argument and macro drift\": 192,\n    \"exact frozen-base cancellation for averaged conditional laws\": 367,\n    \"exact polynomial Herglotz center and no negative leakage\": 54,\n    \"finite transform vs quantile discrepancy all selected field points\": 192,\n    \"forbidden atom arriving at zero would defeat boundary continuity\": 4,\n    \"normalized spacings disclose invariant drift sign; equality of first moments insufficient\": 48,\n    \"pure atom simple clustered eigenangles, empty local limit but nonzero real field\": 45,\n    \"real-imaginary Fourier branches give exactly the same Herglotz response\": 3174,\n    \"root-free-interval Herglotz difference bound for arbitrary integer spectral weights\": 510,\n    \"same tag and shape marginals, changed joint drift-shape diagnostic\": 25,\n    \"unconditional positive boundary for each finite stage\": 54\n  },\n  \"metrics\": {\n    \"largest_macro_pullback_field_error\": 0.021967408870321736\n  },\n  \"scope\": \"Finite interface controls only; no simulation of Poletsky or an actual fixed-map universality test.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_complete_macro_joint_point_field.py",
+      "sha256": "9e4d315a86b17fe0726ad22a34cfb28736699a7d138465669d1f4121c9035d64",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses optimized Python\n"
+    },
+    {
+      "source": "verify_complete_macro_joint_point_field.py",
+      "sha256": "9e4d315a86b17fe0726ad22a34cfb28736699a7d138465669d1f4121c9035d64",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses optimized Python\n"
+    },
+    {
+      "source": "verify_complete_macro_joint_point_field.py",
+      "sha256": "9e4d315a86b17fe0726ad22a34cfb28736699a7d138465669d1f4121c9035d64",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses optimized Python\n"
+    },
+    {
+      "source": "verify_complete_pair_defect.py",
+      "sha256": "6da638090c08a287dd281cd3f9348c017258934570d7f067b71a62b1d8da0a36",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"counts\": {\n    \"PSD threshold on every cycle vs stricter nonnegative-column threshold\": 52,\n    \"all foreign and both bulk/cloud pair orientations directly controlled\": 32,\n    \"arbitrary weighted two-cloud examples have exactly n simple angles\": 4,\n    \"complete occupied-circle raw pair measure near specific target plus cloud sum\": 32,\n    \"constructive CP decomposition at and below sharp threshold\": 26,\n    \"diffuse Lebesgue hidden mass from positive finite clouds, correct inverse of spectral DC atom\": 180,\n    \"doubly positive witness cannot be a recession profile\": 1,\n    \"finite worst-case normalized square reserve bound after exact correcting labels\": 48,\n    \"nonnegative clique column spends at least its offdiagonal mass on the diagonal\": 636,\n    \"rounded integer cloud self-pairs reconstruct every prescribed motif displacement, including nonzero offsets\": 32,\n    \"translated endpoint taper with multiple atoms\": 1792,\n    \"triangle-free cycle on support of any nonnegative Cholesky column\": 212,\n    \"whole ordered-pair mask = rare Gram plus truncated target Gram\": 336\n  },\n  \"scope\": \"Finite interface controls; no genuine BGS or full asymptotic formalization.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_complete_pair_defect.py",
+      "sha256": "6da638090c08a287dd281cd3f9348c017258934570d7f067b71a62b1d8da0a36",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "requires assertions\n"
+    },
+    {
+      "source": "verify_complete_pair_defect.py",
+      "sha256": "6da638090c08a287dd281cd3f9348c017258934570d7f067b71a62b1d8da0a36",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "requires assertions\n"
+    },
+    {
+      "source": "verify_complete_pair_defect.py",
+      "sha256": "6da638090c08a287dd281cd3f9348c017258934570d7f067b71a62b1d8da0a36",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "requires assertions\n"
+    },
+    {
+      "source": "verify_exact_native_prefix_full_joint_secular.py",
+      "sha256": "95bbda989d9cf612225ea6f60854fecbf2574d4b1165af1e90cc716906335906",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"checks\": {\n    \"actual_folding_full_secular_fields\": 90,\n    \"exact_thinned_cdf_endpoint_controls\": 55200,\n    \"rational_right_halfplane_threshold_equivalences\": 3276,\n    \"same_marginal_different_joint_controls\": 26,\n    \"sharp_probe_threshold_equalities\": 12,\n    \"true_retained_complex_short_powers\": 480\n  },\n  \"scope\": \"finite right-half-plane, eigenlabel, periodic-field and joint-correlation controls only\",\n  \"status\": \"PASS\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_exact_native_prefix_full_joint_secular.py",
+      "sha256": "95bbda989d9cf612225ea6f60854fecbf2574d4b1165af1e90cc716906335906",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_exact_native_prefix_full_joint_secular.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_exact_native_prefix_full_joint_secular.py",
+      "sha256": "95bbda989d9cf612225ea6f60854fecbf2574d4b1165af1e90cc716906335906",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_exact_native_prefix_full_joint_secular.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_exact_native_prefix_full_joint_secular.py",
+      "sha256": "95bbda989d9cf612225ea6f60854fecbf2574d4b1165af1e90cc716906335906",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_exact_native_prefix_full_joint_secular.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_exact_prefix_joint_field.py",
+      "sha256": "3695c134bec59cde6bfd27ac6a8a72b70eaa9ae235f39d299058feb030df6364",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"counts\": {\n    \"actual complex retained traces vs primitive\": 1200,\n    \"direct finite cotangent joint inhomogeneous-block tail vs reference\": 960,\n    \"exact reflection pairs yield equal point marginal, opposite conditional drift association\": 5,\n    \"global cumulative discrepancy bounded by largest prototype\": 12,\n    \"integer blocks and regular fill preserve exact cardinality and simplicity\": 12,\n    \"interior microscopic observations and local motif agree\": 2880,\n    \"low matrix rank is not few shared eigenangles or same-origin field closeness\": 4,\n    \"sorted deletion CDF including jumps from both sides\": 60,\n    \"weak-L1 harmonic majorant mean and threshold across 4096 angles\": 192\n  },\n  \"metrics\": {\n    \"max_observed_ratio_to_safe_tail_bound\": 0.028185272486118754\n  },\n  \"scope\": \"Finite interface controls; stable joint law is not a native BGS proof.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_exact_prefix_joint_field.py",
+      "sha256": "3695c134bec59cde6bfd27ac6a8a72b70eaa9ae235f39d299058feb030df6364",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "requires assertions\n"
+    },
+    {
+      "source": "verify_exact_prefix_joint_field.py",
+      "sha256": "3695c134bec59cde6bfd27ac6a8a72b70eaa9ae235f39d299058feb030df6364",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "requires assertions\n"
+    },
+    {
+      "source": "verify_exact_prefix_joint_field.py",
+      "sha256": "3695c134bec59cde6bfd27ac6a8a72b70eaa9ae235f39d299058feb030df6364",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "requires assertions\n"
+    },
+    {
+      "source": "verify_independent_arbitrary_macro_joint_secular.py",
+      "sha256": "4904059ac56f251571f4633313aa353d824ea1a324a83ab0aee134f4c2f9288c",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"checks\": {\n    \"actual_drift_and_multiplicity_field_comparisons\": 162,\n    \"exact_preserved_macro_fourier_coefficients\": 1281,\n    \"exact_singular_macro_fejer_analytic_arrays\": 126,\n    \"exact_zero_intensity_gap_dominators\": 288,\n    \"inadequate_carrier_negative_controls\": 63,\n    \"simple_actual_pullback_labels\": 16128\n  },\n  \"scope\": \"finite Fourier and actual-array interfaces only; no fixed-map claim or hosted approval\",\n  \"status\": \"PASS\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_independent_arbitrary_macro_joint_secular.py",
+      "sha256": "4904059ac56f251571f4633313aa353d824ea1a324a83ab0aee134f4c2f9288c",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_arbitrary_macro_joint_secular.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_independent_arbitrary_macro_joint_secular.py",
+      "sha256": "4904059ac56f251571f4633313aa353d824ea1a324a83ab0aee134f4c2f9288c",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_arbitrary_macro_joint_secular.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_independent_arbitrary_macro_joint_secular.py",
+      "sha256": "4904059ac56f251571f4633313aa353d824ea1a324a83ab0aee134f4c2f9288c",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_independent_arbitrary_macro_joint_secular.py\", line 3, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_independent_quadratic_defect_cone.py",
+      "sha256": "3ae8d55bb9ebd237d9451ef1fcf2a4f212fda28f88fae429e2a4c1321fe48f31",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"actual_signed_five_channel_discrete_clocks\": 2674,\n  \"entire_censored_window_difference_profile\": 81,\n  \"exact_motif_construction_or_copositive_violation\": 105,\n  \"finite_incidence_Gram_coordinates\": 3976,\n  \"finite_period_boundary_controls\": 952,\n  \"independent_exact_pentagon_clique_collapses\": 7776,\n  \"status\": \"PASS\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_independent_quadratic_defect_cone.py",
+      "sha256": "3ae8d55bb9ebd237d9451ef1fcf2a4f212fda28f88fae429e2a4c1321fe48f31",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses optimization\n"
+    },
+    {
+      "source": "verify_independent_quadratic_defect_cone.py",
+      "sha256": "3ae8d55bb9ebd237d9451ef1fcf2a4f212fda28f88fae429e2a4c1321fe48f31",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses optimization\n"
+    },
+    {
+      "source": "verify_independent_quadratic_defect_cone.py",
+      "sha256": "3ae8d55bb9ebd237d9451ef1fcf2a4f212fda28f88fae429e2a4c1321fe48f31",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses optimization\n"
+    },
+    {
+      "source": "verify_native_complete_quadratic_defect_cone.py",
+      "sha256": "e8ebd47b9cf926fa96d8771071eac990e0b2632f41b67723520415c0cc17d1b3",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"finite_counts\": {\n    \"all_harmonic_signed_native_readout_controls\": 30,\n    \"cyclic_CP_realized_from_finite_positive_motifs\": 4785,\n    \"exact_pentagon_thresholds\": 7,\n    \"exact_sparse_all_displacement_cones\": 126,\n    \"exact_stationary_window_truncated_autocorrelations\": 432,\n    \"integer_positive_pentagon_and_SOS\": 16807,\n    \"nonergodic_intensity_mixture_pair_targets\": 105,\n    \"signed_phase_origin_chambers\": 3784\n  },\n  \"max_signed_readout_error\": 7.79e-09,\n  \"scope\": \"Finite algebra and examples; no native limiting profile asserted.\",\n  \"signed_multiplier_at_one_fifth\": -6.180339887499,\n  \"sparse_cloud_exact_zero_displacement_to_target\": [\n    [\n      121,\n      \"73/11\",\n      \"7\"\n    ],\n    [\n      529,\n      \"157/23\",\n      \"7\"\n    ],\n    [\n      1681,\n      \"283/41\",\n      \"7\"\n    ],\n    [\n      6241,\n      \"549/79\",\n      \"7\"\n    ],\n    [\n      16129,\n      \"885/127\",\n      \"7\"\n    ],\n    [\n      44521,\n      \"1473/211\",\n      \"7\"\n    ]\n  ],\n  \"status\": \"PASS\",\n  \"three_fifths_least_PSD_eigenvalue\": 0.02917960675,\n  \"three_fifths_pentagon\": \"-1\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_native_complete_quadratic_defect_cone.py",
+      "sha256": "e8ebd47b9cf926fa96d8771071eac990e0b2632f41b67723520415c0cc17d1b3",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_complete_quadratic_defect_cone.py\", line 5, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_complete_quadratic_defect_cone.py",
+      "sha256": "e8ebd47b9cf926fa96d8771071eac990e0b2632f41b67723520415c0cc17d1b3",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_complete_quadratic_defect_cone.py\", line 5, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_complete_quadratic_defect_cone.py",
+      "sha256": "e8ebd47b9cf926fa96d8771071eac990e0b2632f41b67723520415c0cc17d1b3",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_complete_quadratic_defect_cone.py\", line 5, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_fixed_kick_charge_cutoff.py",
+      "sha256": "9889c002fbdcada49c0974c63ee951f22fd2a72215d68a62e078cddc3c3d1dd3",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"complete_simplex_cost_pairs_screened\": 203147781,\n  \"exact_rational_canonical_thresholds\": 1015,\n  \"explicit_eleven_twentieths_bound\": 1,\n  \"finite_pressure_controls_tc_dc_dstar\": [\n    [\n      1.5239705,\n      1.2824931,\n      1.7235237\n    ],\n    [\n      1.6584225,\n      1.1726444,\n      1.5847926\n    ],\n    [\n      0.7660346,\n      1.2892354,\n      1.7368532\n    ],\n    [\n      1.642335,\n      1.1532334,\n      1.5528495\n    ]\n  ],\n  \"pressure_curvature_and_clock_power\": 20,\n  \"scope\": \"Finite variational controls, not numerical values of the actual Anosov pressure cutoff.\",\n  \"status\": \"PASS\",\n  \"strictly_interior_coincident_canonical_budgets\": 161\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_native_fixed_kick_charge_cutoff.py",
+      "sha256": "9889c002fbdcada49c0974c63ee951f22fd2a72215d68a62e078cddc3c3d1dd3",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses optimization\n"
+    },
+    {
+      "source": "verify_native_fixed_kick_charge_cutoff.py",
+      "sha256": "9889c002fbdcada49c0974c63ee951f22fd2a72215d68a62e078cddc3c3d1dd3",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses optimization\n"
+    },
+    {
+      "source": "verify_native_fixed_kick_charge_cutoff.py",
+      "sha256": "9889c002fbdcada49c0974c63ee951f22fd2a72215d68a62e078cddc3c3d1dd3",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses optimization\n"
+    },
+    {
+      "source": "verify_native_fixed_kick_signed_occupation_entropy.py",
+      "sha256": "364477bd8c6869dbd3ff3535705288117215690332ed53bac3c7052fefa3f2e7",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"defective_Jordan_algebraic_rank_controls\": 18,\n  \"direct_true_unrestricted_two_shore_word_pairs\": 1435,\n  \"exact_DFT_fixed_clock_source_readers\": 549,\n  \"literal_tau_exact_scale_word_phases\": 61,\n  \"nonnormal_ordered_Schur_flag_leakage_and_singular_volumes\": 414,\n  \"ordinary_symbol_true_minimizer_grid\": 9760,\n  \"periodic_minimizer_preimages\": 496,\n  \"scope\": \"Finite kernels, actual tiny-kick words, nonnormal and defective controls; no numerical test of the entropy asymptotic\",\n  \"status\": \"PASS\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_native_fixed_kick_signed_occupation_entropy.py",
+      "sha256": "364477bd8c6869dbd3ff3535705288117215690332ed53bac3c7052fefa3f2e7",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses optimization\n"
+    },
+    {
+      "source": "verify_native_fixed_kick_signed_occupation_entropy.py",
+      "sha256": "364477bd8c6869dbd3ff3535705288117215690332ed53bac3c7052fefa3f2e7",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses optimization\n"
+    },
+    {
+      "source": "verify_native_fixed_kick_signed_occupation_entropy.py",
+      "sha256": "364477bd8c6869dbd3ff3535705288117215690332ed53bac3c7052fefa3f2e7",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "refuses optimization\n"
+    },
+    {
+      "source": "verify_native_resonant_phase_cycle_detector.py",
+      "sha256": "c51f3b61bec717caa55f131d462a30e226ae1efcc4d90a378de6da8643feda99",
+      "kind": "normal",
+      "flag": "",
+      "extra_environment": {},
+      "exit": 0,
+      "stdout": "{\n  \"calibration\": {\n    \"N41_bare_cycle\": \"21.2883104444152428968866619750851127413\",\n    \"N41_bare_undeformed\": \"60072000/2825761\",\n    \"finite_CUE_values\": [\n      [\n        13,\n        2.793281408871\n      ],\n      [\n        41,\n        2.91895936092\n      ],\n      [\n        97,\n        2.945817874113\n      ],\n      [\n        389,\n        2.959263677466\n      ],\n      [\n        1553,\n        2.962463400932\n      ],\n      [\n        6203,\n        2.963255678233\n      ],\n      [\n        24809,\n        2.96345353648\n      ],\n      [\n        99223,\n        2.963502970102\n      ]\n    ],\n    \"literal_N41_cycle_vs_bare_error_lt\": \"1e-73\",\n    \"sine_target\": \"2.96351944758757257619217153065855308794\",\n    \"zero_frequency_witness_mass\": \"0.351975540170476515531311534551466992735\"\n  },\n  \"finite_counts\": {\n    \"all_ordered_pair_contributions\": 18993796,\n    \"complete_Heisenberg_phase_cycles\": 147,\n    \"direct_canonical_slab_frequencies\": 3835192,\n    \"exact_diffracted_modulated_tent_probes\": 36,\n    \"exact_low_frequency_and_target_floor\": 1001,\n    \"exact_repeated_cell_frequency_alias\": 354,\n    \"exact_reservoir_divisor_bounds\": 6000,\n    \"full_prefix_after_determinant_and_simple_fill\": 420,\n    \"original_deformed_calendar_dates\": 1176,\n    \"pure_DC_atom_exact_tower_asymptotics\": 49,\n    \"quadrature_angle_rows\": 18669,\n    \"simple_determinant_realizations\": 46,\n    \"triangular_exact_prefix_zero_checks\": 2145,\n    \"whole_CUE_calibrations\": 8\n  },\n  \"max_direct_phase_cycle_error\": 1.599e-14,\n  \"scope\": \"Finite algebra and controls, not asymptotic evaluation of the literal propagator.\",\n  \"slab_b_V_B_tailfloor\": [\n    [\n      9,\n      0.00757475893,\n      0.25698161823,\n      0.702331962\n    ],\n    [\n      17,\n      0.00368282785,\n      0.29074376361,\n      0.833706493\n    ],\n    [\n      29,\n      0.00211211969,\n      0.31079190141,\n      0.900077904\n    ],\n    [\n      53,\n      0.00114639935,\n      0.3261886867,\n      0.944457505\n    ],\n    [\n      81,\n      0.00074863131,\n      0.33360770158,\n      0.963418329\n    ],\n    [\n      101,\n      0.00060007005,\n      0.33662134917,\n      0.970590148\n    ],\n    [\n      181,\n      0.00033462581,\n      0.34248804752,\n      0.983516818\n    ]\n  ],\n  \"status\": \"PASS\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "source": "verify_native_resonant_phase_cycle_detector.py",
+      "sha256": "c51f3b61bec717caa55f131d462a30e226ae1efcc4d90a378de6da8643feda99",
+      "kind": "guard",
+      "flag": "-O",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_resonant_phase_cycle_detector.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_resonant_phase_cycle_detector.py",
+      "sha256": "c51f3b61bec717caa55f131d462a30e226ae1efcc4d90a378de6da8643feda99",
+      "kind": "guard",
+      "flag": "-OO",
+      "extra_environment": {},
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_resonant_phase_cycle_detector.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "verify_native_resonant_phase_cycle_detector.py",
+      "sha256": "c51f3b61bec717caa55f131d462a30e226ae1efcc4d90a378de6da8643feda99",
+      "kind": "guard",
+      "flag": "",
+      "extra_environment": {
+        "PYTHONOPTIMIZE": "1"
+      },
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_resonant_phase_cycle_detector.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "source": "CompleteMacroJointPointFieldFinite.lean",
+      "sha256": "8cad77468cd1ef09e4bdb6b2eab1f7887e11ba4fcf26975824e5d1bda3695f66",
+      "kind": "compiled",
+      "exit": 0,
+      "stdout": "'Bgs.CompleteMacroJoint.carrier_protects_low_modes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CompleteMacroJoint.negative_conjugate_protected' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CompleteMacroJoint.explicit_bad_carrier' depends on axioms: [propext, Quot.sound]\n'Bgs.CompleteMacroJoint.weighted_total' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CompleteMacroJoint.convex_center' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CompleteMacroJoint.genuine_positive_blend' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CompleteMacroJoint.frozen_disintegration' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CompleteMacroJoint.kernel_dependence_visible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CompleteMacroJoint.finite_count_rigidity' depends on axioms: [propext, Quot.sound]\n'Bgs.CompleteMacroJoint.unfolded_root_gap' depends on axioms: [propext, Quot.sound]\n'Bgs.CompleteMacroJoint.affine_field_identified' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CompleteMacroJoint.singular_boundary_cannot_hide_positive_mass' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+    },
+    {
+      "source": "CompleteMacroJointPointFieldFinite.lean",
+      "sha256": "8cad77468cd1ef09e4bdb6b2eab1f7887e11ba4fcf26975824e5d1bda3695f66",
+      "kind": "axiom_check_on_exact_source_plus_prints",
+      "declarations": [
+        "Bgs.CompleteMacroJoint.carrier_protects_low_modes",
+        "Bgs.CompleteMacroJoint.negative_conjugate_protected",
+        "Bgs.CompleteMacroJoint.explicit_bad_carrier",
+        "Bgs.CompleteMacroJoint.weighted_total",
+        "Bgs.CompleteMacroJoint.convex_center",
+        "Bgs.CompleteMacroJoint.genuine_positive_blend",
+        "Bgs.CompleteMacroJoint.frozen_disintegration",
+        "Bgs.CompleteMacroJoint.kernel_dependence_visible",
+        "Bgs.CompleteMacroJoint.finite_count_rigidity",
+        "Bgs.CompleteMacroJoint.unfolded_root_gap",
+        "Bgs.CompleteMacroJoint.affine_field_identified",
+        "Bgs.CompleteMacroJoint.singular_boundary_cannot_hide_positive_mass"
+      ],
+      "exit": 0,
+      "stdout": "'Bgs.CompleteMacroJoint.carrier_protects_low_modes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CompleteMacroJoint.negative_conjugate_protected' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CompleteMacroJoint.explicit_bad_carrier' depends on axioms: [propext, Quot.sound]\n'Bgs.CompleteMacroJoint.weighted_total' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CompleteMacroJoint.convex_center' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CompleteMacroJoint.genuine_positive_blend' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CompleteMacroJoint.frozen_disintegration' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CompleteMacroJoint.kernel_dependence_visible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CompleteMacroJoint.finite_count_rigidity' depends on axioms: [propext, Quot.sound]\n'Bgs.CompleteMacroJoint.unfolded_root_gap' depends on axioms: [propext, Quot.sound]\n'Bgs.CompleteMacroJoint.affine_field_identified' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CompleteMacroJoint.singular_boundary_cannot_hide_positive_mass' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.CompleteMacroJoint.carrier_protects_low_modes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CompleteMacroJoint.negative_conjugate_protected' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CompleteMacroJoint.explicit_bad_carrier' depends on axioms: [propext, Quot.sound]\n'Bgs.CompleteMacroJoint.weighted_total' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CompleteMacroJoint.convex_center' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CompleteMacroJoint.genuine_positive_blend' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CompleteMacroJoint.frozen_disintegration' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CompleteMacroJoint.kernel_dependence_visible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CompleteMacroJoint.finite_count_rigidity' depends on axioms: [propext, Quot.sound]\n'Bgs.CompleteMacroJoint.unfolded_root_gap' depends on axioms: [propext, Quot.sound]\n'Bgs.CompleteMacroJoint.affine_field_identified' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.CompleteMacroJoint.singular_boundary_cannot_hide_positive_mass' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+    },
+    {
+      "source": "NativeCompleteQuadraticDefectPentagonFinite.lean",
+      "sha256": "2865ea3f2468ad2357003f4502b2d0a46945220427f8b7659dd4380963466dad",
+      "kind": "compiled",
+      "exit": 0,
+      "stdout": "'Bgs.NativeCompleteQuadraticDefectPentagonFinite.pent_rotation' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.square_nonnegative' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.zero_site_identity' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.minimum_shift_identity' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.last_is_minimum' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.pentagon_copositive' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.conic_nonneg' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.exact_threshold' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.three_fifths_excluded' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.motif_mixture' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.legal_mix_if_small' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.strict_dnn_gap_squared' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+    },
+    {
+      "source": "NativeCompleteQuadraticDefectPentagonFinite.lean",
+      "sha256": "2865ea3f2468ad2357003f4502b2d0a46945220427f8b7659dd4380963466dad",
+      "kind": "axiom_check_on_exact_source_plus_prints",
+      "declarations": [
+        "Bgs.NativeCompleteQuadraticDefectPentagonFinite.pent_rotation",
+        "Bgs.NativeCompleteQuadraticDefectPentagonFinite.square_nonnegative",
+        "Bgs.NativeCompleteQuadraticDefectPentagonFinite.zero_site_identity",
+        "Bgs.NativeCompleteQuadraticDefectPentagonFinite.minimum_shift_identity",
+        "Bgs.NativeCompleteQuadraticDefectPentagonFinite.last_is_minimum",
+        "Bgs.NativeCompleteQuadraticDefectPentagonFinite.pentagon_copositive",
+        "Bgs.NativeCompleteQuadraticDefectPentagonFinite.conic_nonneg",
+        "Bgs.NativeCompleteQuadraticDefectPentagonFinite.exact_threshold",
+        "Bgs.NativeCompleteQuadraticDefectPentagonFinite.three_fifths_excluded",
+        "Bgs.NativeCompleteQuadraticDefectPentagonFinite.motif_mixture",
+        "Bgs.NativeCompleteQuadraticDefectPentagonFinite.legal_mix_if_small",
+        "Bgs.NativeCompleteQuadraticDefectPentagonFinite.strict_dnn_gap_squared"
+      ],
+      "exit": 0,
+      "stdout": "'Bgs.NativeCompleteQuadraticDefectPentagonFinite.pent_rotation' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.square_nonnegative' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.zero_site_identity' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.minimum_shift_identity' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.last_is_minimum' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.pentagon_copositive' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.conic_nonneg' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.exact_threshold' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.three_fifths_excluded' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.motif_mixture' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.legal_mix_if_small' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.strict_dnn_gap_squared' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.pent_rotation' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.square_nonnegative' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.zero_site_identity' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.minimum_shift_identity' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.last_is_minimum' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.pentagon_copositive' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.conic_nonneg' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.exact_threshold' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.three_fifths_excluded' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.motif_mixture' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.legal_mix_if_small' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeCompleteQuadraticDefectPentagonFinite.strict_dnn_gap_squared' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+    },
+    {
+      "source": "NativeConditionalJensenRealizationFinite.lean",
+      "sha256": "88814aaee8476904d71c83573ac0c56b1f0b4d408a0925253df36577cd353bc4",
+      "kind": "compiled",
+      "exit": 0,
+      "stdout": ""
+    },
+    {
+      "source": "NativeConditionalJensenRealizationFinite.lean",
+      "sha256": "88814aaee8476904d71c83573ac0c56b1f0b4d408a0925253df36577cd353bc4",
+      "kind": "axiom_check_on_exact_source_plus_prints",
+      "declarations": [
+        "Bgs.NativeConditionalJensenRealizationFinite.finiteSummationByParts",
+        "Bgs.NativeConditionalJensenRealizationFinite.exactDiscrepancyIdentity",
+        "Bgs.NativeConditionalJensenRealizationFinite.carrierStrict",
+        "Bgs.NativeConditionalJensenRealizationFinite.midpointBand",
+        "Bgs.NativeConditionalJensenRealizationFinite.conjugateLeakage",
+        "Bgs.NativeConditionalJensenRealizationFinite.affinePinned"
+      ],
+      "exit": 0,
+      "stdout": "'Bgs.NativeConditionalJensenRealizationFinite.finiteSummationByParts' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeConditionalJensenRealizationFinite.exactDiscrepancyIdentity' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeConditionalJensenRealizationFinite.carrierStrict' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeConditionalJensenRealizationFinite.midpointBand' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeConditionalJensenRealizationFinite.conjugateLeakage' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeConditionalJensenRealizationFinite.affinePinned' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "source": "NativeFixedKickChargeCutoffFinite.lean",
+      "sha256": "3149d2f02423845bf0578bd8e35f200219a8b5ebc01d399f400f087ef483fad1",
+      "kind": "compiled",
+      "exit": 0,
+      "stdout": "'Bgs.NativeFixedKickChargeCutoff.automaticOneShoreCaps' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedKickChargeCutoff.subcanonicalPositiveDimensions' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeFixedKickChargeCutoff.differenceFenchel' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickChargeCutoff.pairedLegendreEquality' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickChargeCutoff.upperEndpointUnique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedKickChargeCutoff.thresholdUnique' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "source": "NativeFixedKickChargeCutoffFinite.lean",
+      "sha256": "3149d2f02423845bf0578bd8e35f200219a8b5ebc01d399f400f087ef483fad1",
+      "kind": "axiom_check_on_exact_source_plus_prints",
+      "declarations": [
+        "Bgs.NativeFixedKickChargeCutoff.automaticOneShoreCaps",
+        "Bgs.NativeFixedKickChargeCutoff.subcanonicalPositiveDimensions",
+        "Bgs.NativeFixedKickChargeCutoff.differenceFenchel",
+        "Bgs.NativeFixedKickChargeCutoff.pairedLegendreEquality",
+        "Bgs.NativeFixedKickChargeCutoff.upperEndpointUnique",
+        "Bgs.NativeFixedKickChargeCutoff.thresholdUnique"
+      ],
+      "exit": 0,
+      "stdout": "'Bgs.NativeFixedKickChargeCutoff.automaticOneShoreCaps' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedKickChargeCutoff.subcanonicalPositiveDimensions' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeFixedKickChargeCutoff.differenceFenchel' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickChargeCutoff.pairedLegendreEquality' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickChargeCutoff.upperEndpointUnique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedKickChargeCutoff.thresholdUnique' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickChargeCutoff.automaticOneShoreCaps' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedKickChargeCutoff.subcanonicalPositiveDimensions' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeFixedKickChargeCutoff.differenceFenchel' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickChargeCutoff.pairedLegendreEquality' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickChargeCutoff.upperEndpointUnique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFixedKickChargeCutoff.thresholdUnique' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "source": "NativeFixedKickSignedOccupationEntropyFinite.lean",
+      "sha256": "a7c273848ca4f275c8412769d6c7a6e46f60e13c0311a52f1984e3bbb68bd77e",
+      "kind": "compiled",
+      "exit": 0,
+      "stdout": "'Bgs.NativeFixedKickSignedOccupationEntropy.flagLeakage' does not depend on any axioms\n'Bgs.NativeFixedKickSignedOccupationEntropy.compressedGram' does not depend on any axioms\n'Bgs.NativeFixedKickSignedOccupationEntropy.orderedFlagFloor' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickSignedOccupationEntropy.localDual' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickSignedOccupationEntropy.lossInCanonicalSum' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickSignedOccupationEntropy.quarterGrid' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "source": "NativeFixedKickSignedOccupationEntropyFinite.lean",
+      "sha256": "a7c273848ca4f275c8412769d6c7a6e46f60e13c0311a52f1984e3bbb68bd77e",
+      "kind": "axiom_check_on_exact_source_plus_prints",
+      "declarations": [
+        "Bgs.NativeFixedKickSignedOccupationEntropy.flagLeakage",
+        "Bgs.NativeFixedKickSignedOccupationEntropy.compressedGram",
+        "Bgs.NativeFixedKickSignedOccupationEntropy.orderedFlagFloor",
+        "Bgs.NativeFixedKickSignedOccupationEntropy.localDual",
+        "Bgs.NativeFixedKickSignedOccupationEntropy.lossInCanonicalSum",
+        "Bgs.NativeFixedKickSignedOccupationEntropy.quarterGrid"
+      ],
+      "exit": 0,
+      "stdout": "'Bgs.NativeFixedKickSignedOccupationEntropy.flagLeakage' does not depend on any axioms\n'Bgs.NativeFixedKickSignedOccupationEntropy.compressedGram' does not depend on any axioms\n'Bgs.NativeFixedKickSignedOccupationEntropy.orderedFlagFloor' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickSignedOccupationEntropy.localDual' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickSignedOccupationEntropy.lossInCanonicalSum' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickSignedOccupationEntropy.quarterGrid' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickSignedOccupationEntropy.flagLeakage' does not depend on any axioms\n'Bgs.NativeFixedKickSignedOccupationEntropy.compressedGram' does not depend on any axioms\n'Bgs.NativeFixedKickSignedOccupationEntropy.orderedFlagFloor' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickSignedOccupationEntropy.localDual' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickSignedOccupationEntropy.lossInCanonicalSum' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFixedKickSignedOccupationEntropy.quarterGrid' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "source": "NativePrefixFullJointSecularFinite.lean",
+      "sha256": "f2d0c4e486c13aad06be5e0a1508111797595ece164b1ba74911d5c798d7227e",
+      "kind": "compiled",
+      "exit": 0,
+      "stdout": ""
+    },
+    {
+      "source": "NativePrefixFullJointSecularFinite.lean",
+      "sha256": "f2d0c4e486c13aad06be5e0a1508111797595ece164b1ba74911d5c798d7227e",
+      "kind": "axiom_check_on_exact_source_plus_prints",
+      "declarations": [
+        "Bgs.NativePrefixFullJointSecularFinite.weakThreshold",
+        "Bgs.NativePrefixFullJointSecularFinite.nonnegativeProbe",
+        "Bgs.NativePrefixFullJointSecularFinite.rankIncrement",
+        "Bgs.NativePrefixFullJointSecularFinite.retainedPrimitive",
+        "Bgs.NativePrefixFullJointSecularFinite.joiningResets",
+        "Bgs.NativePrefixFullJointSecularFinite.intervalPrimitive"
+      ],
+      "exit": 0,
+      "stdout": "'Bgs.NativePrefixFullJointSecularFinite.weakThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrefixFullJointSecularFinite.nonnegativeProbe' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrefixFullJointSecularFinite.rankIncrement' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrefixFullJointSecularFinite.retainedPrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePrefixFullJointSecularFinite.joiningResets' depends on axioms: [propext, Quot.sound]\n'Bgs.NativePrefixFullJointSecularFinite.intervalPrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "source": "NativeResonantPhaseCycleDetectorFinite.lean",
+      "sha256": "853f83775558861504bb0cc6f32d89ced5d392af25264abc8f547717a55414d3",
+      "kind": "compiled",
+      "exit": 0,
+      "stdout": "'Bgs.NativeResonantPhaseCycleDetectorFinite.unique_resonant_sideband' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.zero_mode_read_from_carrier' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.polygon_preserves_lower' depends on axioms: [propext]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.polygon_hits_own_degree' depends on axioms: [propext]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.divisor_budget_invariant' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.two_free_fillers' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.bessel_lowfloor_arithmetic' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.bessel_bandfloor_arithmetic' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.window_floor_coefficient' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.test_window_normalization' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.joint_excess_bookkeeping' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.repeated_cell_scale' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+    },
+    {
+      "source": "NativeResonantPhaseCycleDetectorFinite.lean",
+      "sha256": "853f83775558861504bb0cc6f32d89ced5d392af25264abc8f547717a55414d3",
+      "kind": "axiom_check_on_exact_source_plus_prints",
+      "declarations": [
+        "Bgs.NativeResonantPhaseCycleDetectorFinite.unique_resonant_sideband",
+        "Bgs.NativeResonantPhaseCycleDetectorFinite.zero_mode_read_from_carrier",
+        "Bgs.NativeResonantPhaseCycleDetectorFinite.polygon_preserves_lower",
+        "Bgs.NativeResonantPhaseCycleDetectorFinite.polygon_hits_own_degree",
+        "Bgs.NativeResonantPhaseCycleDetectorFinite.divisor_budget_invariant",
+        "Bgs.NativeResonantPhaseCycleDetectorFinite.two_free_fillers",
+        "Bgs.NativeResonantPhaseCycleDetectorFinite.bessel_lowfloor_arithmetic",
+        "Bgs.NativeResonantPhaseCycleDetectorFinite.bessel_bandfloor_arithmetic",
+        "Bgs.NativeResonantPhaseCycleDetectorFinite.window_floor_coefficient",
+        "Bgs.NativeResonantPhaseCycleDetectorFinite.test_window_normalization",
+        "Bgs.NativeResonantPhaseCycleDetectorFinite.joint_excess_bookkeeping",
+        "Bgs.NativeResonantPhaseCycleDetectorFinite.repeated_cell_scale"
+      ],
+      "exit": 0,
+      "stdout": "'Bgs.NativeResonantPhaseCycleDetectorFinite.unique_resonant_sideband' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.zero_mode_read_from_carrier' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.polygon_preserves_lower' depends on axioms: [propext]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.polygon_hits_own_degree' depends on axioms: [propext]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.divisor_budget_invariant' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.two_free_fillers' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.bessel_lowfloor_arithmetic' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.bessel_bandfloor_arithmetic' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.window_floor_coefficient' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.test_window_normalization' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.joint_excess_bookkeeping' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.repeated_cell_scale' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.unique_resonant_sideband' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.zero_mode_read_from_carrier' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.polygon_preserves_lower' depends on axioms: [propext]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.polygon_hits_own_degree' depends on axioms: [propext]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.divisor_budget_invariant' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.two_free_fillers' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.bessel_lowfloor_arithmetic' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.bessel_bandfloor_arithmetic' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.window_floor_coefficient' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.test_window_normalization' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.joint_excess_bookkeeping' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeResonantPhaseCycleDetectorFinite.repeated_cell_scale' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+    }
+  ]
+}

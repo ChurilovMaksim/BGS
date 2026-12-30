@@ -1,0 +1,375 @@
+\section{The exact cone of missing pair statistics at one common
+origin}\label{the-exact-cone-of-missing-pair-statistics-at-one-common-origin}
+
+\textbf{Question.} Even if the literal quantum spectrum has the correct
+weak local limit, its full second moments can lose mass in rare, very
+crowded windows. Which \emph{entire} displacement and frequency profiles
+of missing mass can occur? Nonnegativity of the excess in each domain is
+necessary but is \textbf{not} sufficient. This result gives a complete
+answer, including a signed observable, and is not an assertion that the
+true fixed map realizes any particular excess.
+
+Use a period of unfolded length \(N\), \(N\) points counting
+multiplicity, and their random translate \(X_N\) by one uniform origin.
+Let \(X\) be \textbf{any stationary unit-intensity point process on the
+line with finite second moments in bounded intervals}; in particular one
+may take \(X={\rm Sine}_2\). No ergodicity or simplicity of this target
+is required. Put \(\check\mu(E)=\mu(-E)\) for real measures. Let
+\(\gamma_N,\gamma_X\) be the reduced \emph{raw} ordered pair measures
+including the diagonal: for any continuous compact \(f\),
+\[\gamma_X(f)=\mathbb E\sum_{x\in X\cap[0,1)}\sum_{y\in X} f(y-x),\qquad
+ \gamma_N=\frac1N\sum_{a,b}\sum_{l\in\mathbb Z}\delta_{x_b-x_a+lN}.\]
+Here \(x_j\) are the unshifted circle points in unfolded units;
+occurrences are separately indexed. For both, the reduced factorial pair
+measure is obtained by subtracting \(\delta_0\); genuine coincident but
+differently indexed points remain. Their diffraction transforms in the
+Fourier convention \(e^{-2\pi ixt}\) are positive, with
+\[\sigma_N=N^{-2}\sum_{h\in\mathbb Z}|\operatorname{Tr}U^h|^2\,\delta_{h/N},\qquad
+ \sigma_{\rm sine}=\delta_0+\min(1,|t|)\,dt.\]
+
+\textbf{Defect classification.} Let \(\mathcal C\) be the vague closure,
+on Radon measures on \(\mathbb R\), of all finite sums of
+\(\mu*\check\mu\) for compact finite \textbf{nonnegative} measures
+\(\mu\). It is a convex cone: a nonnegative coefficient is absorbed by
+taking its square root in \(\mu\). One may use finite positive atomic
+clouds only. The following two sets of locally finite signed measures
+\(D\) are equal:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  All \(D\) attained along deterministic circle spectra with
+  \(X_N\Rightarrow X\), \(\sup_N\mathbb E X_N([0,1))^2<\infty\) and
+  \(\gamma_N\to\gamma_X+D\) vaguely.
+\item
+  Exactly the cone \(\mathcal C\).
+\end{enumerate}
+
+For each such convergence \(\sigma_N\to\widehat\gamma_X+\widehat D\)
+vaguely as well. Conversely any subsequential diffraction limit under
+the same weak and local second-moment hypotheses has exactly this
+representation. Every \(D\in\mathcal C\) is an even nonnegative
+translation-bounded measure with nonnegative translation-bounded Fourier
+transform. In (1), at the actual BGS dimensions \(N=41^n\),
+\textbf{every} \(D\) can still be realized by simple comparison matrices
+having the exact physical bare reference \(M_N\), the same literal
+eigenvectors, the exact determinant and every complex short trace
+\(\operatorname{Tr}U_N^h\) for \(1\le h\le\lfloor c\log N\rfloor\), and
+\(\|\widetilde U_N-U_N\|_{\rm op}\to0\), for actual
+\(U_N=e^{iN10^{-80}A_N}M_N\) of zero characteristic and small fixed
+\(c>0\). These competitors need not be the literal quantization or
+projectively nonresonant. The necessity, not the realization of
+arbitrary defects, applies to the actual dynamics itself.
+
+\textbf{Dual decision rule.} For a real even continuous compact kernel
+\(f\), a necessary and sufficient condition for \(D(f)\ge0\) for
+\emph{every} such defect is \[\sum_{i,j=1}^l a_i a_j f(t_i-t_j)\ge0
+ \quad\text{for all finite real }t_i\text{ and all }a_i\ge0.            \tag{1}\]
+This is copositivity, not positive definiteness on arbitrary signed
+vectors. The entire cone is characterized by \(D(f)\ge0\) for the
+functions (1) among even Radon measures. For \(X={\rm Sine}_2\) this
+gives valid \textbf{signed constraints on complete native Heisenberg
+trace combinations} conditional on its one-origin weak law; a particular
+five-channel example below does not even need a local second-moment
+bound for its lower limit.
+
+\subsection{1. Necessity: the defect consists of autocorrelations of
+rare
+windows}\label{necessity-the-defect-consists-of-autocorrelations-of-rare-windows}
+
+Stationarity gives for \(I_T=[-T,T]\), \(\mu=X|_{I_T}\) and
+\(q_T(r)=(1-|r|/(2T))_+\),
+\[(2T)^{-1}\mathbb E(\mu*\check\mu)=q_T\gamma_X.                  \tag{2}\]
+In fact the mean measure of pairs in coordinates \((x,y-x)\) is Lebesgue
+measure in \(x\) times \(\gamma_X\) by translation invariance
+(disintegrate first on rectangles, using local finiteness). The overlap
+of the two translated windows is \((2T-|r|)_+\). The same identity is
+exact for each stationary \(X_N\).
+
+Suppose (1) of the classification holds. Fix \(T\) and an integer
+threshold \(K\). With \(\mu_N=X_N|_{I_T}\) the truncated measure
+\(\mathbb E[(\mu_N*\check\mu_N){\bf1}_{\mu_N(I_T)\le K}]\) converges
+vaguely to the corresponding truncated target. Stationarity and finite
+intensity give no point at either fixed endpoint almost surely, so
+restriction and total count on the interval are continuous at almost
+every limit configuration. The count is integer-valued, the truncated
+observable is bounded by \(K^2\|f\|_\infty\), and integration against
+\(f(y-x)\) is continuous for finite measures on the compact square. The
+complementary expectation at each \(N\), divided by \(2T\), lies in
+\(\mathcal C\): each outcome contributes a positive cloud
+autocorrelation, and any finitely many test integrals of the barycenter
+are limits of convex combinations, e.g.~by sampling integrable real
+vectors. Subtract the truncated part from (2), first pass to the
+indicated subsequence in \(N\), then let \(K\to\infty\) at fixed \(T\).
+The target has finite local second moments. Hence \(q_TD\in\mathcal C\).
+Now \(q_T\to1\) uniformly on compacts and sends \(D\) vaguely to itself,
+so \(D\in\mathcal C\). No assertion that a vaguely lost mass can be
+represented by one bounded cloud has been made.
+
+For clarity on topologies and Fourier transforms, \(q(r)=(1-|r|)_+\)
+gives \(q*\gamma_N(v)=\mathbb E[C_{N,0}C_{N,v}]\le\mathbb EC_{N,0}^2\)
+for the translated unit counts \(C_{N,v}\). Thus the local squared-count
+bound bounds \(\sup_{N,v}\gamma_N([v,v+1])\), and also yields a uniform
+bound on \(\sigma_N([v,v+1])\) by testing a modulated compact spatial
+bump whose Fourier modulus is bounded below on a unit interval:
+\[\mathbb E|\langle g,X_N\rangle|^2=\sigma_N(|\widehat g|^2).\] The
+latter identity follows by circle Fourier series, equivalently by the
+tempered transform of the finite-period formula for \(\gamma_N\). The
+same spatial uniform bound holds for every approximating family of cloud
+sums converging vaguely on compacts: for \(\alpha=\sum\mu*\check\mu\),
+\(q*\alpha(v)\le q*\alpha(0)\le\alpha([-1,1])\) by Cauchy applied to the
+vector of the convolutions of each cloud with a unit-interval indicator.
+Translation-boundedness makes vague convergence also distributional on
+Schwartz functions by summing their rapidly decaying unit suprema.
+Positivity on squares or Fourier transformation now identifies every
+frequency cluster as the stated Fourier transform; in particular for
+\(\gamma_X\), the positive distributional transform is a Radon measure
+(one may also use the regular approximants of §2). Uniform bounds for
+\(\sigma_N\) guarantee vague extraction in the reverse direction,
+followed by extracting the spatial limit and uniqueness of the Fourier
+transform on tempered distributions. The realization below supplies
+translation-boundedness on both sides for every element of
+\(\mathcal C\).
+
+For the dual claim, testing a cloud on \(f\) gives exactly the quadratic
+form (1); approximate compact positive measures by finite atomic ones.
+If an even signed Radon \(D\) is outside the vague closure, there is a
+finite list of compact continuous test integrals whose vector at \(D\)
+is outside the closure of the corresponding vectors of cloud sums.
+Finite-dimensional separation from this closed convex cone gives one
+linear combination \(f\) with (1) and \(D(f)<0\). Even symmetrization
+does not change the evaluations. This proof requires no compact support
+bound on all possible clouds simultaneously.
+
+\subsection{2. Sufficiency, including an arbitrary background
+process}\label{sufficiency-including-an-arbitrary-background-process}
+
+First one can approximate any stated \(X\) by deterministic regular
+bulks, with the correct local law and uniformly integrable squared local
+counts. Here are details including nonergodic targets. Fix an integer
+\(L\ge2\) and concatenate independent copies of the restriction of \(X\)
+to \([0,L)\); a uniform origin within a tile of the bi-infinite iid
+sequence produces a stationary tiled law. As \(L\to\infty\) it has weak
+limit \(X\) because a fixed local window meets a seam with probability
+\(O(1/L)\). For any fixed window size the square tails of its counts are
+uniformly integrable in large \(L\): the count is dominated by the sum
+of at most two enlarged local counts, each distributed as a
+bounded-interval count for \(X\), conditional on the offset. This uses
+only stationarity, positivity and a finite second moment. This
+construction therefore preserves local second moments in the limit, not
+merely the local distribution.
+
+For each \(L\), fix a typical iid tile sequence and concatenate \(b\)
+consecutive tiles, periodically wrapping the resulting interval of
+length \(bL\). For bounded local tests, and local second moments and
+their truncated tails, the averages converge to those of the tiled law
+as \(b\to\infty\): integrate origins across each tile and use the shift
+ergodic theorem on the iid sequence. Closing the circle costs \(O(1/b)\)
+for bounded observations; for its finite squared-count averages the
+independent end tiles have count squares \(o(b)\) almost surely. Indeed
+for any random variable \(Y\ge0\) with finite mean,
+\(\sum_b\Pr(Y>\epsilon b)<\infty\); apply this to the total square of a
+fixed finite set of edge tiles and use Borel--Cantelli. The ratio of the
+actual number \(p\) of points to \(bL\) tends to one. Rescale the circle
+length to \(p\), preserving weak local observations as the relative
+dilation tends to one (test continuous compact Lipschitz linear
+statistics, with their local first-moment bounds), and preserving square
+UI by an enlarged window. A diagonal choice in \(L,b\) gives finite
+prototypes with periods \(p_j\to\infty\) whose weak laws converge to
+\(X\) and squared counts are UI. Explicitly include increasing finite
+lists of countably determining local tests and tail tests at all fixed
+integer thresholds, for bounded windows with rational endpoints. Uniform
+integrability of the tiled laws then transfers to the selected sequence
+by taking thresholds after the limsup. Even if \(X\) has multiplicities,
+each finite prototype can be made simple by shifting its points by
+pairwise generic amounts less than \(1/j\) in unfolded units; a larger
+fixed interval dominates the counts and local Lipschitz tests are
+unaffected in the limit.
+
+At every sufficiently large desired cardinality \(d\), choose a
+prototype with \(j=j(d)\to\infty\) slowly and \(p_j=o(\sqrt d)\). Repeat
+its full period \(\lfloor d/p_j\rfloor\) times. Fill the leftover length
+and cardinality \(d\bmod p_j\) by a unit-spaced grid on that short
+interval, avoiding exact seam collisions. A uniform origin sees this
+last partial period with probability \(o(1)\) on compact windows; even
+the worst single altered seam contributes \(O_R(p_j^2/d)=o(1)\) to local
+square averages, and the regular filler itself has bounded counts. Thus
+this gives a regular \(d\)-angle bulk. It can be dilated from period
+\(d\) to any \(P\) with \(P/d\to1\), preserving all the claimed limits.
+By weak convergence with UI, its raw pair measures converge vaguely to
+\(\gamma_X\), using (2) with \(2T\) larger than the support and dividing
+on that support by \(q_T>0\).
+
+For a fixed finite sum \(D_0=\sum_{\ell=1}^k\mu_\ell*\check\mu_\ell\)
+take each cloud positive atomic first; their positions lie in a bounded
+interval. In a long cell of unfolded length \(P\), plant approximately
+\(\sqrt P\,a\) particles for an atom of weight \(a\), rounding to a
+nearest integer. Make all planted positions distinct by an \(o(1)\)
+perturbation in unfolded units. Divide the empirical plant measures by
+\(\sqrt P\): on each original compact they converge weakly to the
+respective cloud, so their normalized within-cloud pair measures
+converge to its autocorrelation. Put the different clouds
+macroscopically apart, for example at \(\ell P/(k+1)\), and also permit
+one common translation modulo \(P\). Distances between different clouds
+tend to infinity on the circle, so cross terms disappear on all compact
+displacement tests. The total plant population \(u=O_{D_0}(\sqrt P)\)
+has vanishing first intensity. In the rest use a regular bulk of size
+\(d\) with \(d/P\to1\); the exact size will be chosen below. For each
+fixed nonnegative compact test \(|f|\), the average over the global
+planting translation of the bulk-to-plant cross mass is at most
+\(du\,\|f\|_1/P^2=o(1)\) per orientation by direct integration. A
+diagonal deterministic choice (first control positive cutoffs of a
+compact exhaustion, then enlarge it) makes all these positive cross
+masses vanish, and avoids the finitely many exact collisions. The
+combined full raw pair limit is therefore \(\gamma_X+D_0\). Under the
+common origin, insertion costs \(O_R(u/P)=o(1)\) for any bounded local
+window. The procedure works also for an empty cloud.
+
+For an arbitrary \(D\in\mathcal C\), choose a sequence of positive
+atomic cloud sums approaching it vaguely. This passage is sequential:
+nonnegative Radon measures on the line are metrizable for vague
+convergence, and atomic approximations of each compact cloud and its
+autocorrelation are immediate. Successively use each fixed family
+sufficiently far out in \(P\) so that a growing countable test list for
+weak configurations and vague pair measures has vanishing error and
+\(u/P\to0\), retaining previous tests. Include a smooth cutoff above the
+unit difference interval and its translates when selecting stages. The
+resulting bounded local pair mass, or directly
+\(\mathbb EC_{N,0}^2=\gamma_N(q)\), guarantees a uniform local
+second-moment bound. This slow diagonalization is essential; a universal
+growth rate of the planted mass or diameters for an arbitrary prescribed
+cone element is not asserted.
+
+To keep the exact native constraints, use here the elementary prefix and
+determinant correction of the single resonant phase-cycle theorem. Its
+details relevant to this realization are as follows. TRACE113 gives
+\(|\operatorname{Tr}U^h|\le N^{1/4}\) through
+\(H=\lfloor c\log N\rfloor\) for small \(c\). Let \(J\) be the first
+\(41\)-power above \(H\), \(P=N/J\). Reserve a multiple \(r\) of \(J\)
+of order \((N^{1/4}+H+1)(H+1)^3=o(\sqrt N)\), with large enough
+constant. Put \(d=P-r/J-u\) bulk points in the constructed cell and
+repeat it identically in all \(J\) sectors. This gives exactly the
+cell's weak local law and reduced pair measure (periodic unfolding is
+literally the same), zero traces for all nonmultiples of \(J\), hence an
+entirely zero initial prefix. In increasing order \(h\), match the
+desired residual \(R_h\) with at most \(|R_h|+6h\) new points, paired
+regular \(h\)-gons with freely chosen orientations: any complex number
+of modulus less than \(2q\) is a sum of \(q\) open-disk vectors of
+modulus less than two, each of which is a sum of two unit phases. Take
+\(q=\lfloor|R_h|/(2h)\rfloor+3\). No lower positive moment changes; only
+proper divisor indices previously affected degree \(h\). Inductively the
+\(h\)th population is at most \(24(N^{1/4}+H+1)h^2\), since
+\(\sum_{l\ge2}l^{-2}<0.65\). Two leftover polygons of degrees above
+\(H\) tune the determinant, without changing these traces. All old and
+new points can remain simple: in each decomposition use \(q\ge3\)
+interior vectors, varying two to hold their sum fixed while holding a
+third fixed, avoiding finitely many coincidence conditions on the
+orientations; the two determinant filler angles retain a nonzero
+opposite-slope freedom. The regular parts of §2 are already simple; cell
+boundaries may be chosen at nonpoints.
+
+The reserved correction contributes \(o(1)\) to the count-square of any
+bounded window since its square is bounded by \(r\) times its count and
+its first mean is \(O_R(r/N)\). Cross contributions with the other local
+counts are \(o(1)\) by Cauchy and the bounded local second moment of the
+selected array. Its effect on weak observations is \(o(1)\) by first
+moments. Hence no new quadratic defect is introduced. Both spectra have
+Haar macroscopic limits, the new one by \(J\) repetitions plus
+\(r=o(N)\) edits, and the actual one by its fixed trace bounds. Matching
+their sorted angles, uniformly close because both distribution functions
+approach the uniform continuous CDF, assigns the comparison to exactly
+the true eigenvectors while changing operator norm by \(o(1)\). The
+exact bare \(M_N\) is untouched. Thus the restrictions coexist with the
+\emph{full} stated defect profile, not only finitely many measurements.
+Without a physical prefix requirement the same realization uses a single
+cell of length \(N\) and no reserved points, at arbitrary integer
+dimensions.
+
+\subsection{3. Complete periodic-motif criterion and an explicit signed
+native
+test}\label{complete-periodic-motif-criterion-and-an-explicit-signed-native-test}
+
+For \(q\ge1\) fix an even real \(q\)-periodic list
+\((c_j)_{j\in\mathbb Z}\) and the comb
+\(D_c=\sum_{m\in\mathbb Z}c_m\delta_m\). Then
+\[D_c\in\mathcal C \quad\Longleftrightarrow\quad
+      [c_{i-j}]_{0\le i,j<q}\ \text{is a completely positive real matrix}.          \tag{3}\]
+Here completely positive means a finite sum \(aa^{\mathsf T}\) with all
+coordinates of \(a\) nonnegative, not a quantum-channel property. For
+any compact nonnegative functions \(f_i\), the matrices with entries
+\(D(f_i*\check f_j)\) are completely positive for every
+\(D\in\mathcal C\). For one cloud they are Gram integrals of the
+nonnegative vectors with coordinates \(\int f_i(x-y)d\mu(y)\), up to
+simultaneous reflection (the autocorrelation is even). The
+finite-dimensional cone is closed: its trace-one section is the convex
+hull of \(aa^{\mathsf T}\) for \(a\ge0\), \(\|a\|=1\), a compact set in
+finite dimensions; by finite-dimensional convexity finite sums suffice.
+Taking disjointly centered translates \(f_i(x)=f(x-i)\) of one nonzero
+nonnegative continuous bump with support of width less than \(1/2\)
+gives \(\|f\|_2^2[c_{i-j}]\) for \(D_c\). Conversely write the matrix in
+(3) as \(\sum_\ell a_\ell a_\ell^{\mathsf T}\). By averaging over all
+simultaneous cyclic translations of both indices,
+\[c_t=q^{-1}\sum_\ell\sum_{j=0}^{q-1}a_{\ell,j}a_{\ell,j+t\bmod q}.\]
+For each \(\ell\), repeat its weighted positive motif
+\(\sum_j a_{\ell,j}\delta_j\) at periods \(qv\), \(-R\le v\le R\), and
+divide by \(\sqrt{q(2R+1)}\). On every fixed finite displacement set,
+only \(O(1)\) out of \(2R+1\) boundary copies are lost. The sum of the
+compact motif autocorrelations tends vaguely to \(D_c\). This proves
+(3).
+
+An explicit sharp illustration is \(q=5\), \(c_0=1\),
+\(c_{\pm1}=b\ge0\), \(c_{\pm2}=0\). Both \(D_c\) and its Fourier
+transform are nonnegative if and only if \(0\le b\le(\sqrt5-1)/2\): at
+\(n/5\) the Fourier mass is \([1+2b\cos(2\pi n/5)]/5\). But the
+\textbf{actual realizability threshold} is exactly \(b=1/2\). For
+\(b\le1/2\), the motif is the sum of \((1-2b)\) times the singleton
+autocorrelation and \(b\) times the two-neighbor autocorrelation,
+periodically repeated and normalized as in (3). For \(b>1/2\) apply the
+real symmetric pentagon matrix \(H\) with diagonal \(+1\),
+nearest-neighbor entries \(-1\) on the five-cycle, and remaining entries
+\(+1\). For \(v_i\ge0\),
+\[v^{\mathsf T}Hv=(\sum_i v_i)^2-4\sum_i v_i v_{i+1}\ge0.\] Subtract the
+minimum \(t\) of the coordinates. This adds back the nonnegative terms
+\(2t\sum_i(v_i-t)+5t^2\). Rotate the remaining five-tuple to
+\((a,b',c,d,0)\); its form is \((a+c-b'-d)^2+4ad\ge0\). But
+\(H:[c_{i-j}]=5-10b\), ruling out, for example, \(b=3/5\) despite strict
+positive Fourier coefficients and nonnegative spatial coefficients. The
+pentagon matrix and the strict gap between the finite matrix cones are
+classical; their role here is a sharp spectral-defect feasibility and
+nonnative realization test.
+
+For an actual fixed spectrum let \(f\) be a real nonnegative smooth
+compact test and \(Y_i=\langle f(\cdot-i),X_N\rangle\),
+\(i=0,\ldots,4\). For weak Sine alone, nonnegativity and continuity of
+\(Y^{\mathsf T}HY\) give
+\[\liminf_N \int |\widehat f(t)|^2 h(t)\,d\sigma_N(t)
+    \ \ge\ \int |\widehat f(t)|^2 h(t)\,d\sigma_{\rm sine}(t),\qquad
+ h(t)=\left|\sum_{j=0}^4 e^{2\pi ijt}\right|^2
+             -4\{4\cos(2\pi t)+\cos(8\pi t)\}.                         \tag{4}\]
+Fourier series and (4) of the single resonant detector give the identity
+at finite \(N\), including both orientations of each edge. At \(t=0\)
+the weight multiplier is \(5\), whereas at \(t=1/5\) it is
+\(-20\cos(2\pi/5)<0\); choose, for example, a small positive bump with
+\(\widehat f(1/5)\ne0\). Lower semicontinuity here is on \emph{quadratic
+observables of nonnegative counts}, not on frequency weights of fixed
+sign. It needs no UI and no a priori boundedness of the second moments
+of the array. This does not evaluate the particular native signed
+\(-4/3\) or prove weak Sine.
+
+\textbf{Context and priority.} General realizability of specified first
+and second correlations of a point process is a distinct classical
+truncated moment problem; see T. Kuna, J. L. Lebowitz and E. R. Speer,
+Ann. Appl. Probab. 21 (2011),
+\href{https://doi.org/10.1214/10-AAP703}{DOI}. Complete positivity in
+translation-invariant geometric correlation problems is established,
+e.g.~E. DeCorte, F. M. de Oliveira Filho and F. Vallentin,
+\href{https://arxiv.org/abs/1804.09099}{arXiv:1804.09099}. We do not
+claim priority for those cones, finite pentagon witnesses, or
+point-process diffraction. The precise result above is the missing
+\emph{recession profile under a specified weak background and a single
+common origin}, its necessity and simultaneous deterministic realization
+with exact native data, not a characterization of the background
+processes themselves. TRACE365 and the single resonant phase-cycle
+detector establish lower and scalar completion criteria, not the full
+cone or its periodic-motif classification.

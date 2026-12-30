@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2310 registered claims; latest TRACE: BGS-TRACE-2373.**
-Proved at stated scope: 2239; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2317 registered claims; latest TRACE: BGS-TRACE-2380.**
+Proved at stated scope: 2246; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,13 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2380](mathematics/fixed-map/registration_trace_2380.md) | Complete positive-autocorrelation cone of quadratic defects at arbitrary stationary background and a strict pentagon obstruction | proved |
+| [BGS-TRACE-2379](mathematics/fixed-map/registration_trace_2379.md) | Full nonergodic secular law freedom under the exact native logarithmic spectrum, determinant and near-maximal band energy | proved |
+| [BGS-TRACE-2378](mathematics/fixed-map/registration_trace_2378.md) | One calibrated resonant Heisenberg scalar detects the full quadratic occupation defect and all punctured tests can miss it | proved |
+| [BGS-TRACE-2377](mathematics/fixed-map/registration_trace_2377.md) | Strict physical signed canonical charge cutoff from one-dimensional pressure and its small-charge curvature | proved |
+| [BGS-TRACE-2376](mathematics/fixed-map/registration_trace_2376.md) | Actual fixed-kick entropy upper spectrum for the complete signed coherent occupation charges | proved |
+| [BGS-TRACE-2375](mathematics/fixed-map/registration_trace_2375.md) | Complete joint one-origin classification of macroscopic origin, point process and invariant secular field | proved |
+| [BGS-TRACE-2374](mathematics/fixed-map/registration_trace_2374.md) | Complete conditional Jensen realization of unrestricted secular center-width laws under one uniform origin | proved |
 | [BGS-TRACE-2373](mathematics/fixed-map/registration_trace_2373.md) | Sharp sparse-label threshold at the unchanged native spectrum, preserving all clocks and complete hard registers | proved |
 | [BGS-TRACE-2372](mathematics/fixed-map/registration_trace_2372.md) | Conditional Jensen obstruction on the actual one-origin invariant secular drift beyond all analytic Cauchy projections | proved |
 | [BGS-TRACE-2371](mathematics/fixed-map/registration_trace_2371.md) | Exact unbiased inverse of an unconditional critical sewing readout with at most one calendar query per trial | proved |
@@ -137,13 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2367](mathematics/fixed-map/registration_trace_2367.md) | Static native word-velocity normal form and hidden canonical energy activated by the exact off-axis bare pulse | proved |
 | [BGS-TRACE-2366](mathematics/fixed-map/registration_trace_2366.md) | Hard stationary zero-divisor principal values and exact exponential type of one-origin determinant limits | proved |
 | [BGS-TRACE-2365](mathematics/fixed-map/registration_trace_2365.md) | Optimal target-blind factorial charge witness and adaptive multi-query converse on native clocks | proved |
-| [BGS-TRACE-2364](mathematics/fixed-map/registration_trace_2364.md) | Full-matrix erasure of all frequent predictor histograms and native entropy at the sharp flatness scale | proved |
-| [BGS-TRACE-2363](mathematics/fixed-map/registration_trace_2363.md) | Sharp norm transition and conditioning of the complete critical all-impulse physical sewing decoder | proved |
-| [BGS-TRACE-2362](mathematics/fixed-map/registration_trace_2362.md) | Separation-resolved critical two-impulse sewing and a single-duration native form-factor readout | proved |
-| [BGS-TRACE-2361](mathematics/fixed-map/registration_trace_2361.md) | Quenched entropy and forced compensation of true rooted Euler fibers at every divergent periodic visitation scale | proved |
-| [BGS-TRACE-2360](mathematics/fixed-map/registration_trace_2360.md) | Unconditional additive canonical-energy stability at deterministic and centered angular-strain scales | proved |
-| [BGS-TRACE-2359](mathematics/fixed-map/registration_trace_2359.md) | Full hard bare-register resolution of physical one-origin and adjoint non-tangential resolvents | proved |
-| [BGS-TRACE-2358](mathematics/fixed-map/registration_trace_2358.md) | Moving-clock collision entropy and uniform operational separation of the actual channel from every bare-covariant channel | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

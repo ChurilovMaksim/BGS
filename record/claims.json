@@ -75773,6 +75773,283 @@
         "mathematics/fixed-map/native_sparse_all_clock_comparability_and_sharp_canonical_label_threshold.md"
       ],
       "boundary": "Changing at most R genuine native eigenlabels yields determinant-preserving simple comparison spectra with energy at least (8/3-o(1))R squared over N, preserving every tagged fixed-window local limit and the stated strong all-clock endpoint and bare-charge diagnostics. The square-root order is sharp, not an optimal constant in the stability inequality; no law or energy of the original spectrum is asserted."
+    },
+    {
+      "id": "BGS-TRACE-2374",
+      "title": "Complete conditional Jensen realization of unrestricted secular center-width laws under one uniform origin",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2374.md",
+      "dependencies": [
+        "BGS-TRACE-2351",
+        "BGS-TRACE-2352",
+        "BGS-TRACE-2372"
+      ],
+      "dependency_scope": "At Haar macro law, an arbitrary measurable finite closed-half-plane conditional center-width kernel is realizable by equal-weight simple spectra in every sufficiently large dimension exactly when it is conditionally Jensen at i*pi for bounded continuous subharmonic tests. The full limiting field can be realized by conditional uniform lattice translates, or a constant real field at zero intensity. No bounded-support, second-moment or intensity-saturation hypothesis; not a native law.",
+      "external_dependencies": [
+        "EXT-POLETSKY-1992-JENSEN-DISKS"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/MANIFEST.json",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/README.md",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/audits/2374/independent_complete_jensen_uniform.md",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/finite/2374/complete_conditional_jensen_realization_finite.json",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/finite/2374/complete_conditional_jensen_realization_lean.log",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/finite/2374/complete_jensen_uniform_checks.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_complete_conditional_jensen_realization.py",
+        "computations/verification/verify_complete_jensen_uniform.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeConditionalJensenRealizationFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_jensen_physical_2374_2380.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/complete_conditional_jensen_secular_realization.md"
+      ],
+      "boundary": "At Haar macro law, an arbitrary measurable finite closed-half-plane conditional center-width kernel is realizable by equal-weight simple spectra in every sufficiently large dimension exactly when it is conditionally Jensen at i*pi for bounded continuous subharmonic tests. The full limiting field can be realized by conditional uniform lattice translates, or a constant real field at zero intensity. No bounded-support, second-moment or intensity-saturation hypothesis; not a native law."
+    },
+    {
+      "id": "BGS-TRACE-2375",
+      "title": "Complete joint one-origin classification of macroscopic origin, point process and invariant secular field",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2375.md",
+      "dependencies": [
+        "BGS-TRACE-2351",
+        "BGS-TRACE-2352",
+        "BGS-TRACE-2366",
+        "BGS-TRACE-2370",
+        "BGS-TRACE-2372",
+        "BGS-TRACE-2374"
+      ],
+      "dependency_scope": "For every macro probability including a singular measure, conditional Jensen admissibility at its Herglotz boundary and prescribed componentwise stationarity and intensity are necessary and sufficient for an arbitrary full point/field coupling in every large dimension. This allows conditional shape-drift correlation, multiplicities and zero intensity; no assertion that one specified physical operator realizes arbitrary targets.",
+      "external_dependencies": [
+        "EXT-POLETSKY-1992-JENSEN-DISKS"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/MANIFEST.json",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/README.md",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/audits/2375/independent_complete_arbitrary_macro_joint.md",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/finite/2375/complete_macro_joint_point_field_checks.json",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/finite/2375/complete_macro_joint_point_field_lean.txt",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/finite/2375/independent_arbitrary_macro_joint_secular_finite.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_complete_macro_joint_point_field.py",
+        "computations/verification/verify_independent_arbitrary_macro_joint_secular.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CompleteMacroJointPointFieldFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_jensen_physical_2374_2380.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/complete_macro_joint_point_field_realization.md"
+      ],
+      "boundary": "For every macro probability including a singular measure, conditional Jensen admissibility at its Herglotz boundary and prescribed componentwise stationarity and intensity are necessary and sufficient for an arbitrary full point/field coupling in every large dimension. This allows conditional shape-drift correlation, multiplicities and zero intensity; no assertion that one specified physical operator realizes arbitrary targets."
+    },
+    {
+      "id": "BGS-TRACE-2376",
+      "title": "Actual fixed-kick entropy upper spectrum for the complete signed coherent occupation charges",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2376.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-394",
+        "BGS-TRACE-913",
+        "BGS-TRACE-1362",
+        "BGS-TRACE-2235",
+        "BGS-TRACE-2247"
+      ],
+      "dependency_scope": "For fixed smooth selections of true two-shore occupation observables at literal kick strength on positive Heisenberg bands, the full coherent signed sum obeys the stated conditional entropy upper exponent uniformly, with arbitrary inverse-power suppression outside the allowed rotation body and strict improvement away from the typical area mean. The separated one-shore charges admit a sharper split exponent. No positivity, rate equality, central cancellation or Sine convergence follows.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/MANIFEST.json",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/README.md",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/audits/2376/independent_fixed_kick_signed_occupation_and_pressure.md",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/finite/2376/fixed_kick_signed_entropy_finite.json",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/finite/2376/fixed_kick_signed_entropy_lean.log",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/finite/2376/occupation_review_checks.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_fixed_kick_signed_occupation_entropy.py",
+        "computations/verification/independent_fixed_kick_signed_occupation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFixedKickSignedOccupationEntropyFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_jensen_physical_2374_2380.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_fixed_kick_signed_occupation_entropy_spectrum.md"
+      ],
+      "boundary": "For fixed smooth selections of true two-shore occupation observables at literal kick strength on positive Heisenberg bands, the full coherent signed sum obeys the stated conditional entropy upper exponent uniformly, with arbitrary inverse-power suppression outside the allowed rotation body and strict improvement away from the typical area mean. The separated one-shore charges admit a sharper split exponent. No positivity, rate equality, central cancellation or Sine convergence follows."
+    },
+    {
+      "id": "BGS-TRACE-2377",
+      "title": "Strict physical signed canonical charge cutoff from one-dimensional pressure and its small-charge curvature",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2377.md",
+      "dependencies": [
+        "BGS-TRACE-394",
+        "BGS-TRACE-2247",
+        "BGS-TRACE-2376"
+      ],
+      "dependency_scope": "At literal kick strength the whole canonical contribution selected by smooth cutoffs beyond the identified charge threshold decays by a fixed power; selections outside the larger admissible interval decay faster than every power. The pressure variational formula, rigorous lower bound 11/20 and quadratic local upper-exponent curvature locate the threshold of the bound, not a phase transition or actual signed lower rate.",
+      "external_dependencies": [
+        "EXT-PP-1990"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/MANIFEST.json",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/README.md",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/audits/2377/independent_fixed_kick_signed_occupation_and_pressure.md",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/finite/2377/fixed_kick_charge_cutoff_finite.json",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/finite/2377/fixed_kick_charge_cutoff_lean.log",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/finite/2377/curvature_review_checks.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_fixed_kick_charge_cutoff.py",
+        "computations/verification/independent_fixed_kick_pressure_curvature.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFixedKickChargeCutoffFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_jensen_physical_2374_2380.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_fixed_kick_canonical_charge_cutoff_and_pressure_curvature.md"
+      ],
+      "boundary": "At literal kick strength the whole canonical contribution selected by smooth cutoffs beyond the identified charge threshold decays by a fixed power; selections outside the larger admissible interval decay faster than every power. The pressure variational formula, rigorous lower bound 11/20 and quadratic local upper-exponent curvature locate the threshold of the bound, not a phase transition or actual signed lower rate."
+    },
+    {
+      "id": "BGS-TRACE-2378",
+      "title": "One calibrated resonant Heisenberg scalar detects the full quadratic occupation defect and all punctured tests can miss it",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2378.md",
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-365",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-2248",
+        "BGS-TRACE-2267",
+        "BGS-TRACE-2280"
+      ],
+      "dependency_scope": "Assuming weak Sine for the single common origin, the stated full-band one-frequency phase-cycle energy tends to its explicit sine reference exactly when local count squares are uniformly integrable. Exact native-prefix simple comparison spectra can hide a nonzero occupation defect from every continuous punctured diffraction weight simultaneously. The true measurement and original native limiting law are not evaluated.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/MANIFEST.json",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/README.md",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/audits/2378/independent_resonant_origin_and_punctured_diffraction.md",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/finite/2378/native_resonant_phase_cycle_detector_checks.json",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/finite/2378/native_resonant_phase_cycle_detector_lean.txt",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/finite/2378/diffraction_review_checks.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_resonant_phase_cycle_detector.py",
+        "computations/verification/independent_resonant_origin_and_punctured_diffraction.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeResonantPhaseCycleDetectorFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_jensen_physical_2374_2380.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_single_resonant_phase_cycle_diffraction_occupation_detector.md"
+      ],
+      "boundary": "Assuming weak Sine for the single common origin, the stated full-band one-frequency phase-cycle energy tends to its explicit sine reference exactly when local count squares are uniformly integrable. Exact native-prefix simple comparison spectra can hide a nonzero occupation defect from every continuous punctured diffraction weight simultaneously. The true measurement and original native limiting law are not evaluated."
+    },
+    {
+      "id": "BGS-TRACE-2379",
+      "title": "Full nonergodic secular law freedom under the exact native logarithmic spectrum, determinant and near-maximal band energy",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2379.md",
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-1419",
+        "BGS-TRACE-2351",
+        "BGS-TRACE-2352",
+        "BGS-TRACE-2366",
+        "BGS-TRACE-2370",
+        "BGS-TRACE-2375"
+      ],
+      "dependency_scope": "Given any admissible macro-Haar joint conditional point/field law, comparison matrices on the true eigenbasis retain the exact native logarithmic powers, determinant and all stated mixed short-word controls and can attain every prescribed diverging band-energy lower target o(N/log N). The two distinct shape-drift coupling controls have identical marginals. Rank-o(N) edit stability refers to the constructed baseline, not to the true fixed propagator. No native convergence.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/MANIFEST.json",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/README.md",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/audits/2379/independent_exact_prefix_full_joint_field.md",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/finite/2379/exact_native_prefix_full_joint_secular_finite.json",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/finite/2379/exact_native_prefix_full_joint_secular_lean.log",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/finite/2379/exact_prefix_joint_field_checks.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_exact_native_prefix_full_joint_secular.py",
+        "computations/verification/verify_exact_prefix_joint_field.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePrefixFullJointSecularFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_jensen_physical_2374_2380.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/exact_native_prefix_full_joint_secular_universality.md"
+      ],
+      "boundary": "Given any admissible macro-Haar joint conditional point/field law, comparison matrices on the true eigenbasis retain the exact native logarithmic powers, determinant and all stated mixed short-word controls and can attain every prescribed diverging band-energy lower target o(N/log N). The two distinct shape-drift coupling controls have identical marginals. Rank-o(N) edit stability refers to the constructed baseline, not to the true fixed propagator. No native convergence."
+    },
+    {
+      "id": "BGS-TRACE-2380",
+      "title": "Complete positive-autocorrelation cone of quadratic defects at arbitrary stationary background and a strict pentagon obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2380.md",
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-365",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-2267",
+        "BGS-TRACE-2370",
+        "BGS-TRACE-2378"
+      ],
+      "dependency_scope": "For any stationary unit-intensity background with finite second moments on bounded intervals, all attainable locally finite excess raw pair measures are exactly the vaguely closed cone generated by finite nonnegative cloud autocorrelations; the same class has exact native-prefix comparison realizations. A finite five-cycle witness separates this cone from mere double positivity. Not a classification of actual native weak or diffractive limits.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/MANIFEST.json",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/README.md",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/audits/2380/independent_complete_quadratic_defect_cone.md",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/audits/2380/independent_complete_pair_defect.md",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/finite/2380/native_complete_quadratic_defect_cone_checks.json",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/finite/2380/native_complete_quadratic_defect_pentagon_lean.txt",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/finite/2380/independent_quadratic_defect_cone_finite.json",
+        "evidence/research/hilbert_jensen_physical_2374_2380_20261230/finite/2380/complete_pair_defect_checks.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_complete_quadratic_defect_cone.py",
+        "computations/verification/verify_independent_quadratic_defect_cone.py",
+        "computations/verification/verify_complete_pair_defect.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCompleteQuadraticDefectPentagonFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/hilbert_jensen_physical_2374_2380.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_complete_quadratic_defect_cone_and_pentagon_obstruction.md"
+      ],
+      "boundary": "For any stationary unit-intensity background with finite second moments on bounded intervals, all attainable locally finite excess raw pair measures are exactly the vaguely closed cone generated by finite nonnegative cloud autocorrelations; the same class has exact native-prefix comparison realizations. A finite five-cycle witness separates this cone from mere double positivity. Not a classification of actual native weak or diffractive limits."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

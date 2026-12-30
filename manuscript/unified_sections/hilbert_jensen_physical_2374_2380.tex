@@ -1,0 +1,1319 @@
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+\noindent\textbf{BGS-TRACE-2374.} \BgsSource{mathematics/fixed-map/complete_conditional_jensen_secular_realization.md}{Proof source.}\par
+\section{A complete conditional Jensen realization theorem for
+one-origin circular
+spectra}\label{hilbert30:2374:a-complete-conditional-jensen-realization-theorem-for-one-origin-circular-spectra}
+
+\textbf{Theorem (uniform macro law, unrestricted finite invariant
+parameters).} Let \(a\mapsto\nu_a\) be a measurable probability kernel
+from the circle with Haar probability \(da\) to the \textbf{finite}
+closed upper half-plane \(\overline{\mathbb H}\). No bound on the real
+part, positive lower bound on the imaginary part, or moment assumption
+is imposed. Put \(\gamma=i\pi\). The following are equivalent.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  For each bounded continuous real \(u\) on \(\overline{\mathbb H}\)
+  subharmonic on \(\mathbb H\), \(u(\gamma)\le\int u\,d\nu_a\) for
+  almost every \(a\). The null set may depend on \(u\).
+\item
+  There are deterministic circular spectra with macro empirical limit
+  \(da\) and \textbf{one uniform origin}, whose macroscopic origin \(A\)
+  and component center-width \(Z=D+i\pi R\) in a joint microscopic
+  Herglotz limit have disintegration \(da\,\nu_a(dz)\).
+\end{enumerate}
+
+Moreover the spectra in 2 can be chosen in \textbf{every sufficiently
+large integer dimension}, not just on a product subsequence. Their full
+origin/point-measure/field laws converge. Draw \((A,Z)\) with the
+indicated joint law, put \(d=\Re Z\), \(s=\Im Z/\pi\), and draw \(V\)
+uniform mod one independently of \((A,Z)\). The limiting point measure
+and field at \(w\in\mathbb H\) are
+\[X=\sum_{k\in\mathbb Z}\delta_{(k+V)/s},\qquad
+ F(w)=d+\pi s\cot\big(\pi(V-sw)\big)\quad(s>0).\] For \(s=0\) they are
+the empty measure and the constant real \(d\). Thus \(F(iy)\to Z\)
+almost surely. The arrays can have simple spectra. This is a
+characterization of the \textbf{invariant parameters} realizable by
+unrestricted deterministic arrays. It neither prescribes arbitrary
+microscopic point-process laws nor claims that one physical map attains
+a given kernel. In particular these equispaced conditional components
+are not Sine processes.
+
+\textbf{Necessity and significance.} The conditional Jensen obstruction
+of the preceding result proves \(2\Rightarrow1\) with exactly the same
+one origin. The analytic Cauchy mixture identity alone is strictly
+weaker, by its explicit compact counterexample. Both conditional
+harmonic equality and \(\int\Im z\,d\nu_a(z)\le\pi\) follow in 1: use
+both signs for bounded harmonic functions, and apply Fatou to the
+imaginary parts of the bounded holomorphic maps \(T^{-1}(\alpha T(z))\),
+\(0<\alpha\uparrow1\), where \(T(z)=(z-i\pi)/(z+i\pi)\). All these maps
+take \(\gamma\) to itself. For the intensity assertion a countable
+sequence of \(\alpha\) suffices. No uniform integrability of the
+finite-array intensity is used.
+
+\subsection{Turning Jensen laws into bounded analytic
+discs}\label{hilbert30:2374:turning-jensen-laws-into-bounded-analytic-discs}
+
+Write \(m\) for Haar measure on the unit circle. For any dyadic interval
+\(I\) let \(\bar\nu_I=|I|^{-1}\int_I\nu_a\,da\). For \(0<\alpha<1\), put
+\(\xi_{I,\alpha}=(\alpha T)_*\bar\nu_I\), supported on \(|z|\le\alpha\).
+This probability is a Jensen measure at \(0\) \textbf{for all
+subharmonic functions on the plane}: for any smooth global subharmonic
+\(v\), \(v(\alpha T(\cdot))\) is an admissible bounded continuous test
+in 1; integrate in \(a\) on \(I\). Radial mollifications on the plane
+approximate any non-identically-minus-infinite subharmonic \(v\)
+decreasingly on compact sets; monotone convergence after subtracting
+from a constant proves the assertion, including singular tests. This
+averaging argument requires no common exceptional set for an uncountable
+test family.
+
+Use E. A. Poletsky,
+\href{https://arxiv.org/pdf/math/9207202}{\emph{Sequences of analytic
+disks}, §2, Theorem 2.1, pp.~6--8}, in one complex dimension. For a
+compactly supported global Jensen probability whose center and support
+are inside a disk \(D_r\) (\(\alpha<r<1\)), it gives a sequence of
+bounded holomorphic disks into \(D_r\) whose individual boundary
+pushforwards of \(m\) converge weakly to the prescribed measure, and
+whose centers tend to \(0\) (also by the first moment since all images
+are bounded). This is approximation by \textbf{one disk at a time}, not
+only a convex hull. Bounded analytic functions have radial limits almost
+everywhere. Replace each disk \(h\) by \(h(t\cdot)-h(0)\) with \(t<1\)
+sufficiently close to one: radial dominated convergence, followed by
+\(h(0)\to0\), preserves the target weak limit. The new disks are
+holomorphic past the closed unit disk, centered exactly at \(0\), and
+eventually have closed-disk image in \(D_{r'}\) for any fixed
+\(r<r'<1\). Applying \(T^{-1}\) gives holomorphic disks \(G\) centered
+exactly at \(\gamma\), with images compactly in \(\mathbb H\),
+approximating \((T^{-1})_*\xi_{I,\alpha}\). Only the cited classical
+disk theorem is imported at this step; the spectral realization below is
+a separate construction.
+
+At stage \(j\) partition the circle into dyadic cells of length
+\(2^{-j}\) and choose \(\alpha_j\uparrow1\). For each of its finitely
+many cells choose one such \(G_I\) whose boundary law is within \(1/j\)
+in bounded-Lipschitz distance of \((T^{-1}\circ\alpha_j T)_*\bar\nu_I\).
+The compact image bounds may depend on \(j\). For any positive integer
+carrier \(M\) divisible by \(2^j\) set
+\[Z_{j,M}(a)=G_I(e^{2\pi iMa})\quad(a\in I),\qquad
+ g_{j,M}(a)=\Im Z_{j,M}(a)/\pi .\] Each cell has exactly the prescribed
+single-disk boundary law and mean \(\gamma\) for \(Z_{j,M}\), the latter
+by analyticity. Thus \(g_{j,M}\) is a strictly positive bounded density,
+piecewise smooth, of mass \(|I|\) in each cell. For any such sequence of
+carriers, the laws of \((a,Z_{j,M}(a))\) under \(da\) converge to
+\(da\,\nu_a\). Indeed for bounded Lipschitz joint tests freeze \(a\) at
+each cell midpoint at cost at most its diameter times the Lipschitz
+constant, use the disk approximation, then reverse the freezing for the
+target. For every finite \(z\in\overline{\mathbb H}\), \(T(z)\ne1\) and
+\(T^{-1}(\alpha_j T(z))\to z\); bounded convergence on the target joint
+law completes the argument. This includes measures charging the real
+axis and measures with unbounded support.
+
+\subsection{Suppressing negative frequencies and placing the actual
+eigenangles}\label{hilbert30:2374:suppressing-negative-frequencies-and-placing-the-actual-eigenangles}
+
+Use Fourier modes \(e^{2\pi i n a}\) and denote the strictly negative
+and positive projections by \(P_-,P_+\). At fixed \(j\),
+\(\|P_-Z_{j,M}\|_2\to0\) as multiples \(M\) tend to infinity. Indeed
+\(G_I-\gamma\) has only positive modes on the circle. Approximate each
+indicator \(1_I\) in \(L^2\) by a trigonometric polynomial; when \(M\)
+exceeds its degree the product of that polynomial with
+\((G_I-\gamma)(e^{2\pi iMa})\) has no nonpositive modes. The
+approximation error is bounded by the fixed supremum of \(|G_I-\gamma|\)
+times the indicator error; then sum over the finitely many cells. Choose
+\(M_j\) giving norm at most \(1/j\), and abbreviate
+\(Z_j=Z_{j,M_j},g_j=g_{j,M_j}\).
+
+For a real probability density \(g\), let
+\(H_g(w)=i\pi\int(\zeta+w)/(\zeta-w)\,g(a)da\), \(\zeta=e^{2\pi ia}\).
+For bounded \(g\) its radial \(L^2\) boundary function is
+\(i\pi+2i\pi P_+g\), by the geometric series and Parseval. Since
+\(\int Z_j=\gamma\) and \(2i\pi g_j=Z_j-\overline{Z_j}\),
+\[H_{g_j}^*-Z_j=-P_-Z_j-\overline{P_-Z_j},\qquad
+ \|H_{g_j}^*-Z_j\|_2\le 2/j.\] Thus discontinuities at cell boundaries
+cause no unscreened Hilbert-transform term. For fixed \(j\) radial
+\(L^2\) convergence then approximates \(Z_j\) to within \(3/j\) by
+\(H_{g_j}(r_N(y)e^{2\pi ia})\) for all integer \(1\le y\le j\) and all
+\(N\) sufficiently large, \(r_N(y)=e^{-2\pi y/N}\).
+
+Let \(B_j(a)=\int_0^a g_j(t)dt\); in dimension \(N\) place the \(N\)
+distinct midpoint quantiles \(q_{k,N}=B_j^{-1}((k+1/2)/N)\),
+\(0\le k<N\). The empirical measure \(\mu_N\) has cumulative discrepancy
+at most \(1/(2N)\) from \(g_j da\). Integration by parts with the disk
+kernel gives an all-origin estimate independent of \(j\), the density,
+and \(a\): \[|H_{\mu_N}(r_N(y)e^{2\pi ia})-H_{g_j}(r_N(y)e^{2\pi ia})|
+ \le \frac{2\pi^2 r_N(y)}{N(1-r_N(y)^2)}
+ =\frac{\pi^2}{N\sinh(2\pi y/N)}\le\frac{\pi}{2y}.\] In fact the
+integral of the absolute angular derivative of the kernel is
+\(4\pi^2r/(1-r^2)\), from \(|\zeta-w|^{-2}\); the periodic integration
+by parts has no endpoint contribution. The empirical macro measures tend
+to Haar along any slow stage diagonal with \(j\to\infty\): the
+comparison densities have exactly Haar mass on every stage cell, so
+continuous macro tests have error at most their cell oscillation; the
+quantile discrepancy handles the discrete approximation, first for
+smooth tests, then by uniform approximation.
+
+\subsection{Identifying the entire limiting one-origin
+field}\label{hilbert30:2374:identifying-the-entire-limiting-one-origin-field}
+
+At fixed \(j\), center the local point measure at \(a\) on scale \(N\).
+Away from the finitely many cell cuts the local quantiles converge, on
+each bounded microscopic window, to the lattice of intensity \(g_j(a)\)
+with phase \(V_N(a)=\{1/2-NB_j(a)\}\). More explicitly the inverse
+Taylor expansion on a smooth cell is
+\(N(q-a)=(k+1/2-NB_j(a))/g_j(a)+O_j(N^{-1})\) for the indices in a fixed
+window on any compact subinterval of that cell. Periodically extend the
+inverse, and disregard a vanishing neighborhood of the finitely many
+cuts; first shrink that neighborhood after taking the fixed-stage limit.
+For each bounded measurable macro weight \(b(a)\) and nonzero integer
+\(k\) one has \(\int b(a)e^{2\pi ikNB_j(a)}da\to0\) by the change of
+variable \(u=B_j(a)\) and Riemann--Lebesgue. Hence the phase tends to a
+uniform \(V\) independent of \((a,Z_j(a))\), without adding any
+randomness to the angles. Testing bounded continuous functions follows
+by Fourier approximation in the phase on the fixed compact stage range.
+Equivalently, for fixed \(j\) the true law of \((a,Z_j(a),X_N)\)
+approaches the law of \((a,Z_j(a),X_{g_j(a),V})\) in any metric for weak
+convergence, where \(X_{s,V}\) is the lattice in the theorem.
+
+Choose increasing thresholds \(N_j\) so both this last distance is at
+most \(1/j\) and the preceding radial approximation holds for
+\(1\le y\le j\) for every \(N\ge N_j\). Use stage \(j\) for
+\(N_j\le N<N_{j+1}\). On passing to the limiting law of \((a,Z_j(a))\),
+the kernel \(X_{s,V}\) is continuous vaguely for \(s>0\) (phase modulo
+one), and continues to the empty measure as \(s\downarrow0\) for every
+\(0<V<1\): the nearest lattice point escapes. This almost-sure
+continuity in the independent phase yields convergence of the full
+\((A_N,Z_j(A_N),X_N)\) law; no lower or upper intensity bound uniform in
+\(j\) was used.
+
+Use the general one-origin secular-lift tightness and spectral-measure
+identification of the companion result for
+\(F_N(w)=H_{\mu_N}(e^{2\pi i(A_N+w/N)})\). Attach the auxiliary tight
+coordinate \(Z_j(A_N)\), and take any joint subsequential limit. For
+each positive integer \(y\) the uniform quantile inequality and the
+\(L^2\) radial bound imply
+\[|F(iy)-Z|\le\pi/(2y)\quad\text{almost surely};\] the inequalities hold
+together for the countable set of \(y\). This identifies the high-height
+parameter without assuming continuity of invariant drift under weak
+convergence. The limiting spectral measure is \(X\). For \(s>0\) the
+displayed cotangent field has exactly that lattice measure (simple poles
+with residue \(-1\) and zero linear coefficient), and its limit at large
+imaginary height is \(d+i\pi s\). Two Herglotz fields with the same
+spectral measure differ by a real affine function. A finite common limit
+along integer heights, given by the last bound, forces this affine
+difference to vanish. For \(s=0\) the same argument with the empty
+measure and constant field works. The conditional law of the candidate
+lattice and its field given \((A,Z)\) is stationary and ergodic under
+real translations for \(s>0\) (rotation of a uniform circle), and is a
+single fixed field for \(s=0\). Consequently the invariant center and
+intensity really are \(d,s\). All joint subsequential limits agree,
+proving the claimed full convergence.
+
+\textbf{Scope and attribution.} The necessity, tightness and recovery of
+the Herglotz spectral measure are earlier secular-field results. The
+disk-density theorem is Poletsky's, not a new abstract characterization
+of Jensen measures. The new sufficiency couples its individual disks to
+physical-format, equal-weight deterministic eigenangle arrays using one
+origin, high-frequency leakage control, exact quantile discrepancy and a
+closed lattice-field model. The macro limit in the stated
+characterization is Haar; no claim is made for singular macro laws, for
+arbitrary prescribed microscopic processes, or about the fixed native
+BGS operator.
+\noindent\textbf{BGS-TRACE-2375.} \BgsSource{mathematics/fixed-map/complete_macro_joint_point_field_realization.md}{Proof source.}\par
+\section{Complete joint realization of macroscopic origin, microscopic point process and secular field}\label{hilbert30:2375:complete-joint-realization-of-macroscopic-origin-microscopic-point-process-and-secular-field}
+
+\textbf{Theorem.} Fix \emph{any} probability \(\mu\) on the turn circle, not necessarily absolutely continuous. Let \(A\) have Haar probability \(da\), not \(\mu\). Write \(H_\mu(w)=i\pi\int(\zeta+w)/(\zeta-w)\,d\mu(\zeta)\) and \(W(a)=H_\mu^*(a)=h(a)+i\pi f(a)\) at its almost-everywhere finite boundary. Thus \(f=d\mu_{\rm ac}/da\); the singular part need not disappear from \(h\). Specify an arbitrary joint law of \((A,Z,X)\), where \(Z=d+i\pi r\) takes values in the \textbf{finite} closed upper half-plane and \(X\) is a locally finite integer point measure on the line. There is a deterministic sequence of simple \(N\)-point spectra, in every sufficiently large integer dimension, with empirical macro limit \(\mu\) and joint microscopic limit \((A,X,F)\) having \[F(w)=d+G_X(w),\qquad \lim_{y\to\infty}F(iy)=Z,                                    \tag{1}\] if and only if both conditions below hold. Here \(G_X\) is the canonical real-centered, zero-linear-part Cauchy field of \(X\); the sole randomization of each finite array is a \textbf{single} uniform origin.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Given \((A,Z)=(a,d+i\pi r)\), \(X\) is stationary, with intensity \textbf{on almost every translation-ergodic component equal to \(r\)}. In particular its conditional mean count in a unit interval is \(r\) and it is empty when \(r=0\). No simplicity or ergodicity of the limiting process is required.
+\item
+  For each bounded continuous real \(u\) on \(\overline{\mathbb H}\) subharmonic on \(\mathbb H\), \[u(W(a))\le \mathbb E[u(Z)\mid A=a]\quad\text{for almost every }a.                \tag{2}\] The null set may depend on \(u\). Conditional dependence between the \emph{shape} of \(X\) and the real center \(d\) is allowed; (2) constrains the distribution of \(Z\) given \(A\), not its distribution given \(X\). No additional relation between \(d\) and the shape is needed beyond 1 and 2. In particular independence is automatic in the special case when the conditional marginal point law at \(a\) is ergodic, but is generally false. The diagonal yields weak convergence of the \textbf{entire joint law}, not just separate marginal realizations.
+\end{enumerate}
+
+For clarity the finite objects are \(X_N=\sum_{j,k}\delta_{N(\theta_{j,N}-A+k)}\), \(1\le j\le N\), \(k\in\mathbb Z\), and \(F_N(w)=H_{\mu_N}(e^{2\pi i(A+w/N)})\) on \(\mathbb H\), with \(\mu_N=N^{-1}\sum_j\delta_{e^{2\pi i\theta_{j,N}}}\). The topology is vague on point measures and compact-open on holomorphic fields. The limiting \(Z\) is decoded from \(F\), not an independently appended finite-sample measurement. For stationary finite-intensity \(X\) the hard-principal-value companion proves measurability and translation covariance of \(G_X(w)=\lim_{T\to\infty}\sum_{|x|\le T}(x-w)^{-1}\) and \(G_X(iy)\to i\pi r\) on its component. Multiplicities are included. Under (2), \(\mathbb E[r\mid A=a]\le f(a)\), so total mean intensity is finite; this also follows from the construction below. Neither a second moment nor uniform integrability of the counts at finite \(N\) is assumed.
+
+\textbf{Necessity.} The one-origin secular-lift theorem identifies \(F=G_X+d\), its zero linear coefficient and its translation-invariant real center; the conditional Jensen obstruction gives (2). The joint translation action fixes \(A\) and \(Z\), so disintegration over them gives stationary point laws, and the space-average intensity read from \(X\) is \(\Im Z/\pi\). One may first impose stationarity for rational translations on one conull set, then use translation continuity. This proves 1. We prove the converse in four steps.
+
+\subsection{1. Generate arbitrary conditional middle parameters as positive analytic densities}\label{hilbert30:2375:generate-arbitrary-conditional-middle-parameters-as-positive-analytic-densities}
+
+Write \(\gamma=i\pi\) and \(T(z)=(z-i\pi)/(z+i\pi)\). There is one conull set of \(a\) on which the disk pushforward of the conditional kernel \(\nu_a=\mathcal L(Z\mid A=a)\) satisfies Jensen comparison at \(T(W(a))\) for \textbf{every} continuous subharmonic test on the closed disk (subharmonic on its interior). Indeed this test class is separable in the uniform norm and composition with \(T\) gives tests allowed in (2). At \(f(a)=0\), use the harmonic test \(w\mapsto\Re(\overline{T(h(a))}w)\), bounded above by 1. Equality forces \(T(Z)=T(h(a))\), hence \(Z=h(a)\). At \(f(a)>0\), send \(Z\) to \((Z-h(a))/f(a)\) and denote the resulting kernel by \(\kappa_a\). Its Cayley transform obeys disk Jensen at 0: the conjugated affine normalization is an automorphism of the closed disk. At \(f=0\) set \(\kappa_a=\delta_{i\pi}\). The bounded harmonic maps \(\Im T^{-1}(\alpha T(\cdot))\), \(0<\alpha<1\), applied to \(\kappa_a\) and both signs, have expectation \(\pi\). Fatou as \(\alpha\uparrow1\) proves the conditional intensity bound above. No first moment for the real part was used.
+
+The uniform-macro analytic-disc companion, drawing on \href{https://arxiv.org/pdf/math/9207202}{E. A. Poletsky, \emph{Sequences of analytic disks}, §2, Theorem 2.1}, gives the following elementary-to-use interface. Partition the circle into dyadic cells \(I\) of mesh \(2^{-j}\). There exist analytic \emph{polynomial} disks \(P_{j,I}\), constant coefficient \(i\pi\), strictly positive imaginary part on the closed disk, such that for independent uniform \(A,B\), \[(A,P_{j,I(A)}(e^{2\pi iB}))\ \Longrightarrow\ da\,\kappa_a.                       \tag{3}\] Indeed use each cell's average kernel, radially contract its Cayley measure into a strict subdisk, and use Poletsky's single-disk boundary approximations there. Radially contract the analytic disk and subtract its vanishing center before inverse Cayley; then its center is exactly \(i\pi\) and its image compactly in \(\mathbb H\). Taylor truncation uniformly approximates that final disk without changing its center and preserves strict positivity. Choose errors \(o(1)\) per cell and Cayley contraction tending to one. Freezing a continuous tag test inside cells and bounded convergence under inverse Cayley prove (3), including unbounded kernels and real-boundary mass. The disk-density theorem is classical; no new approximation theorem about abstract Jensen measures is claimed.
+
+Choose analytic polynomials \(H_j\), \(H_j(0)=i\pi\), whose boundary is \(h_j+i\pi f_j\), with \(f_j>0\), \(\int f_j=1\), \(f_j\,da\Rightarrow\mu\), and \((h_j,f_j)\to(h,f)\) almost everywhere. To see this, take the radial \(H_\mu(s_j\cdot)\), \(s_j\uparrow1\), whose imaginary part on the compact closed disk has strictly positive minimum. Taylor approximate uniformly to error below both \(1/j\) and half this minimum, preserving the constant coefficient. The radial boundary theorem and the Poisson approximate identity give the assertions, including singular \(\mu\). Consequently (3) after multiplying its second coordinate by \(f_j(A)\) and adding \(h_j(A)\) has limit \(da\,\nu_a\). To justify the measurable, unbounded multipliers explicitly, on the common first marginal approximate \(h,f\) by bounded continuous functions outside arbitrarily small measure (Lusin and extension). The multipliers \(h_j,f_j\) converge in probability there and the second coordinates in (3) are tight. Truncation then gives the joint mapping assertion; at \(f=0\) it just gives the real value \(h\).
+
+Replace \(1_I\) by positive Fejér convolutions \(b_{j,I}\) of the indicators, using one common order per stage. They are nonnegative trigonometric polynomials summing to one. Because at each fixed stage the dictionary and \(\|f_j\|_\infty\) are bounded, the Fejér order can make the \(L^1(da\,db)\) error of replacing \(P_{j,I(a)}(e^{2\pi ib})\) by \(\sum_I b_{j,I}(a)P_{j,I}(e^{2\pi ib})\), even after multiplication by \(f_j\), less than \(1/j\). For a positive integer carrier \(K\) form the \textbf{actual analytic boundary} \[Z_{j,K}(a)=H_j(e^{2\pi ia})+f_j(a)\sum_I b_{j,I}(a)\big(P_{j,I}(e^{2\pi iKa})-i\pi\big).                  \tag{4}\] The bracket has only positive \(b\)-frequencies \(n\ge1\). Choose \(K>j+\max_I\deg_{\pm}(f_j b_{j,I})\). Every added term has Fourier index \(nK+m>j\); there is no spurious negative frequency or constant. The imaginary part is \(\pi g_{j,K}\) with \(g_{j,K}=f_j\sum_I b_{j,I}\Im P_{j,I}/\pi>0\). Hence \(Z_{j,K}=H_{g_{j,K}da}^*\) exactly by Fourier coefficients, \(\int g_{j,K}=1\), and its density has exactly the low Fourier coefficients of \(f_j\) through order \(j\). For fixed \(j\), \((A,KA\bmod1)\) tends in law to independent uniform coordinates as \(K\to\infty\) by Fourier orthogonality. Using the fixed-stage continuous polynomials and a diagonal choice of \(K_j\), we get smooth positive \(g_j=g_{j,K_j}\) satisfying \[g_j\,da\Rightarrow\mu,\qquad \lambda_j:=\mathcal L(A,Z_j(A))\Rightarrow\lambda:=da\,\nu_a,\qquad Z_j=H_{g_jda}^*.\tag{5}\] The first convergence uses the exact low Fourier coefficients, not uniform integrability of \(g_j\). These densities are only intermediate arrays: neither their heights nor their maxima need a uniform bound.
+
+\subsection{2. Retain the joint process and field law while approximating a merely measurable kernel}\label{hilbert30:2375:retain-the-joint-process-and-field-law-while-approximating-a-merely-measurable-kernel}
+
+Let \(\operatorname{Dil}_c X\) mean that every point location is multiplied by \(c>0\). Conditional on \((a,z=d+i\pi r)\) with \(r>0\), normalize \(Y=\operatorname{Dil}_rX\); its component intensity is one. Put \(G=G_Y\). When \(r=0\), use instead any stationary unit-spaced lattice with uniform shift and its centered field, just as a dummy normalized mark. This gives a probability kernel \(Q_{a,z}\) on pairs \((Y,G)\) of point measures and holomorphic fields, a product of Polish spaces. Almost surely these are the graph of the measurable canonical field and the point process has componentwise intensity one. In particular the laws of their point and field coordinates cannot be approximated independently. The final transformation for \(r>0\) is \[(a,z,Y,G)\mapsto (a,z,\operatorname{Dil}_{1/r}Y,\ d+rG(r\,\cdot)),               \tag{6}\] by the exact spatial scaling of the symmetric principal value. For \(r=0\) the last two entries are the empty measure and constant \(d\).
+
+Choose finite partitions of the base \((a,z)\) by \(\lambda\)-continuity sets, of mesh tending to zero outside one exceptional cell of mass tending to zero. Such partitions follow from compact tightness and balls with null boundary; finite partitions need not be nested. For each positive-mass cell \(C\) use the \textbf{single probability law} \(Q_C=\lambda(C)^{-1}\int_C Q_{a,z}\,d\lambda\), and on null cells use the dummy law. Every \(Q_C\) still has canonical field on its graph and componentwise unit intensity. Under base \(\lambda\), drawing from \(Q_C\) instead of \(Q_{a,z}\) tends to the required joint law: for a bounded Lipschitz joint test freeze the base at a representative of its small cell, at cost at most twice its modulus plus the exceptional mass contribution. For each fixed partition and \(\lambda_j\Rightarrow\lambda\), sampling the same cell laws with base \(\lambda_j\) converges to sampling with \(\lambda\): each function \(\int b(v,Y,G)dQ_C\) is bounded continuous in \(v=(a,z)\) inside a cell for continuous bounded \(b\), and cell boundaries are \(\lambda\)-null. Taking a slow partition diagonal, retaining (5) along a subsequence and relabelling it by \(j\), yields \[\lambda_j(dv)\, Q_{C_j(v)}(dY,dG)\ \Longrightarrow\ \lambda(dv)\,Q_v(dY,dG).       \tag{7}\] This is the step that preserves arbitrary dependence of the hidden center on the local shape, even if the kernel has no continuous version whatsoever.
+
+Mapping (7) by (6) is legitimate also for \(r\downarrow0\). Here is a deterministic continuity check at almost every limiting mark. A stationary unit-intensity \(Y\) has no point exactly at 0 almost surely, hence is empty on some closed \([-\delta,\delta]\), \(\delta>0\). If \(Y_n\to Y\) vaguely, integer compact counts give the same gap eventually, decreasing \(\delta\) if necessary. If \(G_n\to G\) on compact subsets of \(\mathbb H\), their \(G_n(i)\) are bounded. For \(|w|\le\delta/2\), \(\Im w>0\), the zero-linear-part Herglotz difference formula gives \[|G_n(w)-G_n(i)|\le |w-i|\int\frac{Y_n(dt)}{|t-w||t-i|}\le C_\delta\Im G_n(i),\] since \(|t-i|/|t-w|\) is bounded on \(|t|\ge\delta\). Thus for \(r_n\to0^+\) the dilated points leave every bounded interval, and \(r_n G_n(r_n\,\cdot)\to0\) locally uniformly on \(\mathbb H\). At positive \(r\) continuity of scaling is immediate. One may apply the Skorokhod representation theorem to the convergent marked laws and use this argument on their common canonical full-measure set. A simpler check for the point marginal alone is the uniform bound \(\Pr[(\operatorname{Dil}_{1/r}Y)([-L,L])>0]\le 2Lr\). No unsupported continuity of the principal value as a function of vague point measures is being asserted.
+
+\subsection{3. Realize each smooth-density graph with its full assigned marks}\label{hilbert30:2375:realize-each-smooth-density-graph-with-its-full-assigned-marks}
+
+At fixed \(j\) abbreviate \(g=g_j\), \(Z_j=H_{gda}^*=d(a)+i\pi g(a)\), and \(B(a)=\int_0^a g(t)dt\). This is an orientation-preserving smooth circle diffeomorphism. In the coordinate \(b=B(a)\) prescribe the stationary unit-intensity point kernel whose law is the point marginal of \(Q_{C_j(a,Z_j(a))}\) with \(a=B^{-1}(b)\). It is a measurable kernel whose individual ergodic components all have intensity one. There exist deterministic simple circular arrays with empirical limit \(db\) realizing this tagged point kernel at a uniform \(b\) in every sufficiently large dimension. This is precisely the bulk lemma in §2 of the exact-prefix tagged-universality companion, with all \(N\) levels allotted to the bulk: it does not require the arithmetic tower or the spectral correction. To recall its proof, approximate averages of the kernels over finitely many macro cells by periodic concatenations of independent long stationary windows, using the weak law for finitely many bounded local Laplace tests and the integrable count. Tile mesoscopic subcells of length tending to infinity in unfolded coordinates, give each exactly its rounded uniform allotment, remove at most an arbitrarily small fraction of excess labels and put each deficit at one tiny subcell cluster. The seams and added clusters occupy a vanishing fraction of bounded observation windows. Separate repeated labels by arbitrarily small displacements. Taking successively slower accuracy stages gives local convergence, while the equal subcell allotments give empirical Haar convergence, without restricting integer \(N\).
+
+Pull these angles through \(B^{-1}\) to the physical turn coordinate. The macro limit becomes \(g\,da\). The joint point limit at uniform physical \(a\) is precisely \(\operatorname{Dil}_{1/g(a)}Y\) with the selected law \(Q_{C_j(a,Z_j(a))}\). Indeed the corresponding \(b\)-origin density is the continuous bounded function \((B^{-1})'(b)\), so the tagged convergence can be reweighted. Taylor expansion of \(B^{-1}(b+x/N)\) on fixed compact microscopic windows gives the factor \(1/g(a)\) with uniform \(O_{j,L}(N^{-1})\) error after unfolding (periodic lifts at the cut). Counts on the enlarged fixed window are tight, either by convergence or by the bounded macro reweighting, so this Taylor error is harmless for compact test functions; no second moment is used.
+
+Now include the \emph{actual} microscopic Herglotz fields of the pullback spectra. By the one-origin field tightness theorem every subsequence has a joint further limit. The spatial component intensity of its prescribed point marginal is \textbf{exactly \(g(a)\)} given \(A=a\), not merely equal to it in expectation. The macroscopic conditional characteristic identity at this fixed smooth stage reads \[\mathbb E[e^{itD-\pi t g(a)}\mid A=a]=e^{it d(a)-\pi t g(a)}\qquad(t\ge0).\] Therefore \(D=d(a)\) almost surely. The remaining centered field is the measurable \(G_X\), uniquely identified by its point measure; scaling gives precisely \(g(a)G_Y(g(a)\,\cdot)\). This proves convergence of the full joint law at fixed stage, together with the external graph mark \(Z_j(A)\), which is continuous at that stage. Only this saturation argument uses the earlier Cauchy identity; for the whole limiting law, replacing (2) by harmonic equality would be insufficient.
+
+\subsection{4. Diagonal, consequence, and scope}\label{hilbert30:2375:diagonal-consequence-and-scope}
+
+Choose thresholds \(N_j\) increasing so for every \(N\ge N_j\) the fixed-stage joint law and empirical measure in step 3 approximate their respective stage targets within \(1/j\) in weak metrics. Use that stage for \(N_j\le N<N_{j+1}\). Equations (5)--(7) and the conull continuity of (6) imply joint convergence of \((A,Z_j(A),X_N,F_N)\) to the desired \((A,Z,X,d+G_X)\), with empirical law tending to \(\mu\). In the limit \(G_X(iy)\to i\pi r\) almost surely by the canonical-field theorem, so \(Z\) agrees with the intrinsic upper-height invariant. This identifies the decoded quantity without interchanging an unbounded-height limit with weak convergence at finite \(N\). The full sequence can in particular be restricted to any prescribed increasing dimensions such as \(41^n\).
+
+For an explicit possibility beyond the lattice case take \(\mu=(1-p)da+p\delta_1\) (\(0<p<1\), atom at turn zero). Then \(f=1-p\) and \(h(a)=-\pi p\cot(\pi a)\) almost everywhere. With \(B\) uniform independently of \(A\), choose \(Z=h(A)+(1-p)(i\pi+\epsilon e^{2\pi iB})\), \(0<\epsilon<\pi\). Conditional Jensen holds by the sub-mean inequality applied to this analytic disk. According as \(\Re Z-h(A)\) is positive or negative, use a uniformly translated unit lattice or the double-point lattice of spacing two as the normalized \(Y\); both have componentwise intensity one. Thus multiplicity discloses the \emph{sign of the real shift} even after conditioning on \(A\) and the intensity (apart from the zero-probability extrema), despite simple finite spectra and a singular contribution to the macro measure. If instead \(\mu\) is purely singular, condition (2) forces the real value \(h(A)\) and the empty microscopic process almost surely. These are comparison possibilities, not a local law of any specified deterministic map.
+
+\textbf{Dependencies and boundaries.} The analytic-density input is Poletsky's named disk theorem and the uniform-macro conditional-realization companion. The field inputs are the one-origin secular lift, conditional macroscopic Cauchy identity, conditional Jensen necessity, and hard-principal-value centered-field results. The only array approximation used is the unrestricted equal-cell bulk lemma of the exact-native-prefix comparison work; \textbf{no} exact trace, energy, or physical kick constraint survives as a conclusion of this different theorem. The new assertion is simultaneous realization of the entire point/field coupling for a merely measurable conditional kernel and any macro measure, including singular parts, boundary loss, and correlations, under one single origin. It proves neither fixed-map Sine universality nor a pair moment or the signed canonical remainder.
+\noindent\textbf{BGS-TRACE-2376.} \BgsSource{mathematics/fixed-map/native_fixed_kick_signed_occupation_entropy_spectrum.md}{Proof source.}\par
+\subsection{A fixed-kick entropy spectrum for full coherent occupation charges}\label{hilbert30:2376:a-fixed-kick-entropy-spectrum-for-full-coherent-occupation-charges}
+
+\textbf{Physical sum, with no phase averaging.} Use the actual raw zero-character \(U_N=e^{iN\tau A_N}M_N\), \(\tau=10^{-80}\), through odd dimensions (in particular \(41^n\)). In an orthonormal eigenbasis of the Hermitian generator let \(a_v\) be its real eigenenergies, \(A_\tau(x)=\prod_{j\bmod m}(U_N)_{x_{j+1},x_j}\) for an arbitrary rooted state word, and \(\Psi_\tau(x,y)=A_\tau(x)\overline{A_\tau(y)}\). Take \(m/N\) in a fixed compact subinterval of \((0,\infty)\). For finitely many fixed smooth real functions \(\phi_l\) on the bounded two-energy box put \[S_l(x,y)=m^{-1}\sum_{j=0}^{m-1}\phi_l(a_{x_j},a_{y_j}),\qquad
+  Z_{N,m}(\chi)=\sum_{x,y}\Psi_\tau(x,y)\chi(S(x,y)).\] There are no equality, alignment, orbit-selection, predictor or positive-law conditions on the two words. In particular \(\phi(u,v)=u-v\) gives the true coupling frequency divided by \(Nm\): its phase in the original amplitude is \(e^{iN\tau mS}\). A test supported away from \(S=0\) therefore selects genuinely unequal occupations, outside \emph{every} exact modular occupation lock. The theorem concerns smooth postselection with complex signs already present. It does not bound the variation of the individual algebraic frequencies, discontinuous selectors or microscopic nonzero charges.
+
+Write \(F\) for the physical Anosov map, \(g\) for the ordinary semiclassical symbol of \(A_N\) (including the original chart signs), \(G=F\times F\), \(b_l(z,z')=\phi_l(g(z),g(z'))\). For a \(G\)-invariant probability put \[I_2(\nu)=\int [\log J_F^u(z)+\log J_F^u(z')]\,d\nu-h_\nu(G).\] Use the largest expansion exponent \(\Lambda>0\) (or a valid fixed larger one) from the physical mixed entropy--rank theorem TRACE2247. For \(r=1,2\) the corresponding \(I_r\) on \(F^{\times r}\) is nonnegative, lower semicontinuous and affine on invariant probabilities, and only the \(r\)-fold product of area has \(I_r=0\), as in that source. Define the following \emph{upper} spectrum for the observable vector at issue: \[{\cal D}_r(a)=\max\{r-2I_r(\nu)/\Lambda:
+   \nu\ \text{invariant},\ \nu b=a,\ I_r(\nu)\le r\Lambda/2\},
+ \qquad \max\varnothing=-\infty .\] This is an upper bound on power growth, not a large-deviation rate \emph{equality} or a limiting signed measure.
+
+\textbf{Theorem.} For every fixed \(\chi\in C_c^\infty(\mathbb R^d)\), \[\limsup_N\ \sup_{m/N\ {\rm in\ band}}
+       \frac{\log |Z_{N,m}(\chi)|}{\log N}
+ \ \le\ \max_{a\in\operatorname{supp}\chi}{\cal D}_2(a).                 \tag{1}\] Here \(\log0=-\infty\): compact smooth selections entirely outside the entropy-constrained rotation body give \(O_D(N^{-D})\) for \emph{every} \(D\). At every fixed positive separation from the product-area mean the right side is strictly less than two, even when the charge lies in the \emph{interior} of the classical rotation body. For \(\phi(u,v)=u-v\) that mean is exactly zero. Thus every fixed smooth selection in \([\delta,2\delta]\), however small the fixed \(\delta>0\), gains a positive power over the \(N^2\) clock bound without changing physical coupling.
+
+There is a stronger product bound when one records separately vectors of energy functions on the two shores: use \({\cal D}_1^+(a)+{\cal D}_1^-(a')\) in (1). For a linear image of such a joint record use the supremum along its fibers inside the known compact energy range. One may combine the separate-shore bound with (1), rather than infer an unproved marginal constraint on an arbitrary entangled pure state. For the canonical subtotal with the stated smooth filter, multiplication by the weight and \(N^{-2}\) and summation of \(O(N)\) clocks lowers the power upper bound in (1) by \textbf{one}. A maximum strictly below one gives an \(o(1)\) deleted canonical sector. An arbitrary small fixed nonzero charge only guarantees a maximum below two, \textbf{not} below one. No value of the remaining canonical sum or of the W6 \(J_2\) follows.
+
+\subsubsection{Schur flags of a nonnormal complex tilt}\label{hilbert30:2376:schur-flags-of-a-nonnormal-complex-tilt}
+
+Take \(Q_N=U_N\) or \(U_N\otimes\overline U_N\) (or a single conjugate copy); dimension \(N^r\). Use the actual conjugate coherent frame on the second factor as in TRACE2247. The commuting selfadjoint matrices \(B_l\) are the indicated energy functional calculi, on two copies \(\phi_l(A_N\otimes I,I\otimes\overline A_N)\). Their norms are uniformly bounded. For states with convergent Husimi measures, expectations of \(B_l\) converge to \(\nu b_l\): approximate a continuous energy function uniformly on the fixed spectral box by ordinary polynomials, then apply fixed-product Weyl calculus and the fixed-symbol Husimi comparison. This avoids any regularity assumption on generator eigenvectors. Denote \(P_m(z)=\operatorname{Tr}[(e^{z\cdot B/m}Q_N)^m]\). Expansion in that generator basis gives \(P_m(z)=\sum\Psi_\tau e^{z\cdot S}\) on two copies and its one-shore amplitude analogue; \(Q_N\) contains the \emph{fixed literal kick}. The Fourier factors below are an exact reader for \(\chi\), not a probability average or a substitute strength.
+
+Fix \(l\in\mathbb R^d\), \(H=l\cdot B\), \(\theta=\log N/m\). Uniformly for \(|\xi|\le\sqrt N\) put \(W=e^{\theta H}e^{i\xi\cdot B/m}Q_N\). Thus \(\|W-Q_N\|=O_l((\log N+\sqrt N)/m)=:\epsilon_N=o(1/\log N)\). Give the eigenvalues \(\omega_j\) of this \textbf{nonnormal} matrix their algebraic multiplicities and set \(u_j=\theta^{-1}\log|\omega_j|\). They are uniformly bounded by \(\|H\|\), since \(W\) and \(W^{-1}\) have norms at most \(e^{\theta\|H\|}\). For any fixed \(t\) let \(P\) be the orthogonal projection onto a \(W\)-invariant Schur subspace consisting of all eigenvalues with \(u_j\ge t\). One obtains it by ordered complex Schur triangularization (or the sum of the corresponding generalized eigenspaces). On its positive rank \(R\) put \(\rho=P/R\). Since \((1-P)WP=0\), \[\|Q_N\rho Q_N^*-\rho\|_1
+ \le (2R)^{1/2}\|Q_NPQ_N^*-P\|_{\rm HS}/R
+ =2\|(1-P)Q_NP\|_{\rm HS}/\sqrt R
+ \le 2\epsilon_N.                                                        \tag{2}\] The middle equality is the Hilbert--Schmidt identity for projections of equal rank. Thus TRACE2247 applies even to these moving, nonreducing flags, with entropy \(\log R\).
+
+The determinant of \(W|_{\operatorname{ran}P}\) counts the whole selected spectrum once. Its singular volume satisfies \emph{exactly} \[2\log|\det(W|_{\operatorname{ran}P})|
+   =\operatorname{Tr}_{P}\log\big(PQ_N^*e^{2\theta H}Q_NP|_{\operatorname{ran}P}\big).\] The imaginary tilt commutes with \(H\) and cancels in \(W^*W\). This is a determinant of a \textbf{compression}, not compression of a matrix logarithm. Uniform norm Taylor expansion at the identity on the flag gives \[R^{-1}\sum_{\text{flag}}u_j
+   =\operatorname{Tr}(\rho Q_N^* H Q_N)+O_l(\theta)
+   =\operatorname{Tr}(\rho H)+O_l(\theta+\epsilon_N).
+                                                                            \tag{3}\] The left side is at least \(t\). No conditioning estimate for diagonalizing \(W\) enters (2) or (3).
+
+Pass along any subsequence realizing the largest rank exponent and a converging Husimi subsequence of \(\rho\). The physical entropy--rank theorem gives an invariant \(\nu\) with \[I_r(\nu)\le \tfrac{\Lambda}{2}\big(r-\limsup\log R/\log N\big),
+ \qquad \nu(l\cdot b)\ge t .                                               \tag{4}\] If no such \(\nu\) with \(I_r\le r\Lambda/2\) exists, the selected flag is empty eventually. This is a count for \textbf{moduli of eigenvalues of the tilted transfer}, whereas TRACE2247 counts orthonormal states of an almost-invariant bank. It would be invalid simply to count the nonorthogonal eigenvectors themselves.
+
+Divide the bounded \(u_j\)-range into a fixed mesh of width \(\eta\). In each bin \([t,t+\eta]\) the trace-power absolute contribution is bounded by the flag count at \(t\) times \(N^{t+\eta}\), since \(\operatorname{Tr}W^m=\sum_j\omega_j^m\) also with Jordan blocks. By (4), compactness, and then \(\eta\downarrow0\), \[\limsup_N\ \sup_{m,\ |\xi|\le\sqrt N}
+ \frac{\log|P_m(l\log N+i\xi)|}{\log N}
+ \le {\cal P}_r(l):=\max_{\nu:\ I_r\le r\Lambda/2}
+          [r-2I_r(\nu)/\Lambda+l\cdot\nu b].                              \tag{5}\] The maximum is over invariant measures throughout. Uniformity follows by taking arbitrary sequences of \(m,\xi\) in these ranges before extracting the subsequence. For all remaining \(\xi\) the elementary bound is \(N^{r+\|H\|}\). Only the Schur flag is needed for (5); the full operator norm of \(W^m\) need not obey it.
+
+\subsubsection{Returning exactly to the fixed, signed words}\label{hilbert30:2376:returning-exactly-to-the-fixed-signed-words}
+
+Write \(g_N(a)=\chi(a)\exp[-(\log N)l\cdot a]\). Fourier inversion on the \emph{finite exact} word sum gives \[Z_{N,m}(\chi)=(2\pi)^{-d}\int_{\mathbb R^d}\widehat g_N(\xi)
+                                    P_m(l\log N+i\xi)\,d\xi .\] Integration by parts gives \(|\widehat g_N(\xi)|\le C_{l,J,\chi}(1+\log N)^J(1+|\xi|)^{-J}N^{-\inf_{\operatorname{supp}\chi}l\cdot a}\) for any fixed sufficiently large integer \(J\). On \(|\xi|>\sqrt N\) choose \(J\) as large as necessary to overcome the polynomial bound above and any specified target power. Thus the local exponent supplied by a chosen \(l\) is \({\cal P}_r(l)-\inf_{\operatorname{supp}\chi}l\cdot a\).
+
+For completeness \({\cal D}_r\) is upper semicontinuous, concave, and finite between zero and \(r\) on its compact convex domain. This uses compactness of invariant measures, the affinity and lower semicontinuity of the geometric pressure deficit, and continuous moment projection. The closed hypograph separation theorem therefore gives \[{\cal D}_r(a)=\inf_l[{\cal P}_r(l)-l\cdot a]\] also outside the domain, where one strictly separates \(a\) from its compact convex domain and scales the separating form. Equivalently separate the point \((a,{\cal D}_r(a)+\varepsilon)\) from the hypograph; for \(a\) in the domain the vertical coefficient is nonzero. A finite smooth partition of unity localizes the compact support of \(\chi\) into neighborhoods on which individual \(l\) approach the right side to any required tolerance (or any prescribed negative power if the domain is disjoint). This proves (1); one need not assume a single supporting plane separates a nonconvex support. For separate shore coordinates the exact tilted trace is a product of the one-copy traces (using the conjugate system on the second shore). Their estimates (5) add, and the same separation argument gives the sum of the individual spectra. A cutoff in a linear image may be multiplied by a smooth cutoff identically one on the ambient bounded energy box before localization. The zero of \(I_r\) is unique and the moment map is continuous, proving the strict gain away from the product-area center. Qualitatively one can also choose an arbitrarily slowly shrinking exclusion radius about that center with savings over \(N^r\) faster than every fixed negative power of \(\log N\), by diagonalizing fixed smooth cutoffs; this asserts no effective submacroscopic rate.
+
+\subsubsection{A genuine excision inside the classical rotation body, at arbitrarily small nonzero charge}\label{hilbert30:2376:a-genuine-excision-inside-the-classical-rotation-body-at-arbitrarily-small-nonzero-charge}
+
+For the unshifted ordinary symbol in TRACE913 set \(u=1+\cos(14\pi q)\), \(v=1-\cos(2\pi q)\). Its formula yields \[g+1.1=u+(2-u)(2-v)(.1+.01\sin(2\pi q))+.01uv\cos(2\pi p-\alpha)
+ \ \ge .98u+.09(2-u)(2-v).\] Equality \(g=-1.1\) holds exactly on the full line \(q=1/2\), and the Hamiltonian vector field vanishes there (\(u=2-v=0\) with their first derivatives zero). The linear cat, in either reciprocal Egorov convention, maps a point of that line back into it only if \(4p=0\bmod1\); it permutes those four points, since \(p'=\pm2q+3p=3p\bmod1\) there. The kick flow fixes the line pointwise including under its inverse. Therefore every invariant measure attaining \(\int g=-1.1\) is supported on these four periodic points and has entropy zero. In the adapted unstable cone the actual fixed small map expands forward by at least \(5\) in its expanding coordinate, while its global two-sided exponential norm rate is at most \(\log 6\): the adapted linear rate is \(3+2\sqrt2<6\) and the derivative distortion of this literal finite-Fourier kick is \(<10^{-8}\) as in FM-001's fixed-model cone estimates. The ordinary-chart sign changes leave the derivative bound on the finite Fourier envelope unchanged. Norm equivalence affects the finite-time constant only. Consequently on the finite minimizing set \(I_1\ge\log5>(\log6)/2\ge\Lambda/2\) (take the actual rate, or \(\Lambda=\log6\)). Compactness yields an \(\varepsilon_0>0\) such that \emph{no} one-copy admissible measure has \(\int g\le-1.1+\varepsilon_0\).
+
+The classical invariant averages, by contrast, include the full interval from \(-1.1\) to the area mean by taking mixtures of a minimizing periodic measure with area (which has larger mean). Two independent invariant measures realize the corresponding entire rectangle of two-shore averages. Inside its relative interior one can choose two distinct coordinates arbitrarily near \(-1.1\) and arbitrarily close to one another. Every smooth supported patch around them sufficiently small to preserve a strictly nonzero charge and at least one inadmissible coordinate has actual full signed weight \(O_D(N^{-D})\), and so does its canonical weighted sum. These sectors lie strictly \emph{inside} the ordinary classical rotation body; a classical support exclusion alone could not give this. They are joint selections of the two empirical energies, not a claim that the \emph{whole} near-zero difference shell is negligible.
+
+\textbf{Scope and previous work.} TRACE913 gives a much stronger absolute coefficient-variation bound in a narrow exposed extreme strip; it is not superseded there by smooth signed estimates. TRACE1362 and the native incoherent microscopic energy local limit estimate use the positive squared-amplitude Markov source, distinct from these full coherent sums. TRACE394 concerns an edge-observable rotation set at logarithmic Birkhoff scale, TRACE2235 classical W6 empirical roots. TRACE2247 provides the substantive quantum entropy--rank input and pure-entropy obstruction; we do not claim a new entropy inequality. The new step is its transfer through ordered Schur flags, singular volumes and the exact fixed-coupling Fourier reader to direct unrestricted signed word sums, including interior charge power bounds and the two-shore near-coincident classical rectangle just described. Most of the physically relevant small-charge band, in particular charge \(o(m)\) before division by \(m\) and the unfiltered sum \(\chi=1\), remains unresolved. There is no claim of actual Haar independence of generator phases.
+\noindent\textbf{BGS-TRACE-2377.} \BgsSource{mathematics/fixed-map/native_fixed_kick_canonical_charge_cutoff_and_pressure_curvature.md}{Proof source.}\par
+\subsection{A strict canonical cutoff for the whole scalar charge and its small-charge entropy curvature}\label{hilbert30:2377:a-strict-canonical-cutoff-for-the-whole-scalar-charge-and-its-small-charge-entropy-curvature}
+
+Use the physical root-word setup, fixed \(\tau=10^{-80}\), one-shore symbol \(g\), instability \(\Lambda\) and full signed Fourier/Schur theorem of \href{native_fixed_kick_signed_occupation_entropy_spectrum.md}{the fixed-kick entropy spectrum}. Take the actual maximal expansion rate (or \(\Lambda=\log6\) as verified there). Write \(a_0=\int g\,d{\rm area}=0\), \(D(x,y)=m^{-1}\sum_j(a_{x_j}-a_{y_j})\). In particular any nonzero value is outside every exact modular occupation lock. For invariant one-copy measures define \[J(u)=\min_{\nu g=u}\left(\int\log J_F^u\,d\nu-h_\nu(F)\right),\qquad
+ L=\{u:J(u)\le\Lambda/2\}=[u_-,u_+],\] where the superscript in \(J_F^u\) means \emph{unstable}, not the displayed mean. Off the classical rotation interval set \(J=+\infty\). For \(|\delta|\le d_*=u_+-u_-\) put \[C(\delta)=\min_{p,q\in L:\ p-q=\delta}[J(p)+J(q)],
+ \qquad C(\delta)=+\infty\quad (|\delta|>d_*).\] We characterize a cutoff of the proved \emph{upper estimate}, not a transition where the physical answer changes sign or begins to be nonzero.
+
+\textbf{Complete single-charge band.} There is a unique \(0<d_c<d_*\) with \(C(d_c)=\Lambda/2\). Every fixed smooth cutoff \(\chi\) compactly supported in \(\{|\delta|>d_c\}\) has \textbf{vanishing whole signed canonical weight} \[N^{-2}\sum_m w(m/N)\sum_{x,y}\Psi_\tau(x,y)\chi(D(x,y))
+       =O_\chi(N^{-\epsilon_\chi})
+                                                                            \tag{1}\] for some \(\epsilon_\chi>0\). If the support is disjoint from \([-d_*,d_*]\), this is \(O_{\chi,A}(N^{-A})\) for all \(A\). Hence, for each fixed \(\eta>0\), replacing the full unfiltered canonical statistic by any smooth central cutoff identically one on \([-d_c-\eta,d_c+\eta]\) changes it by \(o(1)\) (only its values on the fixed bounded physical range matter). The deletion includes entire scalar charge shells \emph{strictly inside the admissible difference body}, not just geometrically impossible two-shore records. No assertion about a sharp step-function boundary at \(d_c\) is included.
+
+\emph{Proof.} The split estimate on the one-copy coordinates in the companion theorem gives per-clock upper power \(2-2\min_{\delta\in\operatorname{supp}\chi}C(\delta)/\Lambda\) and canonical upper power one less. To locate its threshold, \(J\) is convex, lower semicontinuous and finite on the compact classical interval; hence continuous there, including its endpoints (use a chord to any interior point for the endpoint upper limit). Compactness ensures the minimum at each mean; affinity of entropy gives convexity. Its unique zero is the area mean. The actual minimum of \(g\) is \(-1.1\), attained as an invariant mean only on a four-point union of periodic orbits, with \(J(-1.1)\ge\log5>\Lambda/2\), by the companion proof. The actual origin \((0,0)\) is also fixed, its gradient vanishes and \(g(0,0)=.9>a_0\) directly from the same raw-to-ordinary formula. The mean is zero by its zeroth Fourier coefficient. Mixing each of an invariant minimizing measure and the positive fixed point measure with area shows \(u_-<a_0<u_+\). In particular \(u_-\) is strictly inside the classical interval and \(J(u_-)=\Lambda/2\), while \(J(u_+)>0\) regardless of whether \(u_+\) coincides with the positive classical endpoint.
+
+The compact projection defining \(C\) is even, convex and lower semicontinuous, finite and thus continuous on its closed interval by the same endpoint argument. It vanishes only at zero, so it increases strictly on the positive half: \(C(x)\le(x/y)C(y)<C(y)\) for \(0<x<y\le d_*\). The unique feasible pair at \(d_*\) is \((u_+,u_-)\), giving \(C(d_*)=J(u_+)+\Lambda/2>\Lambda/2\). This proves existence, uniqueness and (1), including a positive power on every fixed compact support separated from \([-d_c,d_c]\). It supplies no evaluated numerical value for either threshold.
+
+\textbf{Canonical deletion at nearly coincident \emph{admissible} energies.} There exists a nonempty open interval \(H\) strictly inside \((u_-,a_0)\) whose closure obeys \(\Lambda/4<J(u)<\Lambda/2\). This follows by continuity from \(J(u_-)=\Lambda/2\) and \(J(a_0)=0\). After shrinking \(H\) to a relatively compact such interval, every fixed smooth joint energy filter supported in \(H\times H\) has canonical weight \(O(N^{-\epsilon_H})\) for some \(\epsilon_H>0\) independent of the particular fixed filter (its prefactor may vary). Indeed the sum of the two one-shore dimensions is uniformly strictly less than one there, even though both individual dimensions are strictly \textbf{positive}. One may center the filter at equal energies or at two distinct energies of any sufficiently small prescribed nonzero difference. For the latter choose its support away from the zero-charge diagonal. This is interior cancellation on unrestricted same-word-index pairs, not an assertion that the whole small-difference shell vanishes. A joint patch intersecting the zero line is a smooth weighted selection, not an exact resolution of the zero-frequency atom.
+
+\textbf{Explicit local curvature of the all-difference power bound.} Let \(\sigma_g^2\) be the Green--Kubo variance for the \emph{classical} energy mark \(g\) of this same map and its invariant area, equivalently \(\lim_T T^{-1}\int(\sum_{j<T}(g-a_0)\circ F^j)^2d{\rm area}\). Then \(\sigma_g^2>0\) and, as a statement about the limiting variational spectrum near \(\delta=0\), \[C(\delta)=\frac{\delta^2}{4\sigma_g^2}+O(\delta^4),\qquad
+ 2-\frac{2C(\delta)}{\Lambda}
+          =2-\frac{\delta^2}{2\Lambda\sigma_g^2}+O(\delta^4).             \tag{2}\] This quantifies the \emph{upper exponent} for arbitrary small \textbf{fixed} interior charges. It is not a statement uniform for shrinking \(\delta_N\), a Gaussian law for signed paths, or the actual decay exponent.
+
+Indeed write \(p(t)=P_F(-\log J_F^u+t g)\), \(p(0)=0\). The mixing Anosov Hölder/Gibbs input already used in TRACE394 gives analyticity, \(p'(0)=a_0\), \(p''(0)=\sigma_g^2\), and zero variance only for a constant plus coboundary; see \href{https://smf.emath.fr/system/files/filepdf/AST_1990__187-188__1_0.pdf}{Parry--Pollicott, \emph{Zeta functions and the periodic orbit structure of hyperbolic dynamics}, Props. 4.7 and 4.10--4.12, Appendix III}. Here the four-point minimum and the area mean differ, so a constant plus coboundary is impossible. By the variational principle and compactness, \(p(t)=\sup_u(tu-J(u))\); for all sufficiently small \(t\) its equilibrium mean \(p'(t)\) is in the interior of \(L\). Hence the ordinary convex dual of \(C\) is \(p(t)+p(-t)\) near zero, since the optimizing means \(p'(t),p'(-t)\) there obey the separate caps. This analytic even function is \(\sigma_g^2t^2+O(t^4)\). Its derivative \(p'(t)-p'(-t)=2\sigma_g^2t+O(t^3)\) parametrizes every small difference, and the paired equilibrium measures attain the dual value. Inversion and Legendre substitution prove (2); the absence of a cubic does not rely on \(g\) itself being symmetric. The canonical unsigned or signed central statistic and the literal limit \(8/3\) remain open.
+
+\textbf{One-dimensional pressure formula and a rigorous size bound.} The threshold can be located without optimizing over pairs of invariant measures numerically. With \(\psi(t)=p(t)+p(-t)\) there is a unique \(t_c>0\) satisfying \[t_c\psi'(t_c)-\psi(t_c)=\Lambda/2,\qquad
+ d_c=\psi'(t_c)=\inf_{t>0}\frac{\psi(t)+\Lambda/2}{t},
+ \qquad d_c\ge \frac{11}{20}.                                             \tag{3}\] Indeed at \emph{total} deficit at most \(\Lambda/2\) the two individual caps in \(L\) hold automatically by nonnegativity. Thus \(d_c\) is the maximum of \(p_1-p_2\) subject only to \(J(p_1)+J(p_2)\le\Lambda/2\). Temporarily lifting the individual caps on the rest of the difference function gives a convex cost \(C_0\) on the full classical interval with dual exactly \(\psi\). At \(d_c\) one has \(C_0(d_c)=C(d_c)=\Lambda/2\): an unconstrained optimizer of smaller cost would itself obey both caps. This \(d_c\) is interior even in the full classical interval. Since \(g\) is not cohomologous to a constant, the same pressure-variance criterion gives \(p''(t)>0\) at every real tilt, hence \(\psi'\) is strictly increasing from zero on the positive half-line. Its limit as \(t\to\infty\) is the full extreme classical difference: the boundedness of \(I_1\) on invariant measures gives \(\psi(t)=t\delta_{\max}^{\rm cl}+O(1)\) there, and convexity yields the derivative limit. There is a unique \(t_c\) with \(\psi'(t_c)=d_c\), so attainment at the two tilted equilibria and Legendre equality give the first identity. The inequality \(t d_c\le\psi(t)+\Lambda/2\) for every \(t>0\) then gives the infimum, attained at that same \(t_c\). Finally choose area on the first shore and the equal mixture of area with a minimizing periodic measure on the second. Its mean is \(-11/20\) and its cost is at most \(\Lambda/2\) by affinity: the unstable Lyapunov exponent of any periodic orbit is at most the maximal expansion rate. This proves the bound, without evaluating the nonlinear-map pressure from finite data. In particular (1) is a real macroscopic cutoff, not a proof of cancellation of an entire arbitrarily small scalar-difference shell.
+\noindent\textbf{BGS-TRACE-2378.} \BgsSource{mathematics/fixed-map/native_single_resonant_phase_cycle_diffraction_occupation_detector.md}{Proof source.}\par
+\section{A single resonant Heisenberg scalar detects the entire
+quadratic defect, and the punctured spectrum can miss it
+exactly}\label{hilbert30:2378:a-single-resonant-heisenberg-scalar-detects-the-entire-quadratic-defect-and-the-punctured-spectrum-can-miss-it-exactly}
+
+\textbf{Physical question.} Let \(U=U_N=e^{iN10^{-80}A_N}M_N\) be the
+literal zero-characteristic unitary, \(N=41^n\), with eigenphases
+\(\theta_i\) in radians, ordinary traces \(p_h=\operatorname{Tr}U^h\),
+\(p_0=N\). The positive squared tent is \(w(t)=16(1-4|t-3/2|)_+^2\);
+write \(V_N=N^{-2}\sum_m w(m/N)|p_m|^2\). The sole uniform origin is
+\(A\in[0,2\pi)\); the periodic unfolded process is
+\(X_N=\sum_{i,j}\delta_{N((\theta_i-A)/(2\pi)+j)}\), with
+\(j\in\mathbb Z\). Denote its count in \([-1/2,1/2)\) by \(C_N\). No
+physical weak limit is assumed as a proved fact.
+
+Fix \(s=1/10\), \(k=(3N-1)/2\), \(\lambda_N=k/N\to\lambda=3/2\). Apply
+the same one-frequency phase readout at the origin:
+\[U(\phi)=\exp\!\left[\frac{is}{N}(e^{i\phi}U^k+e^{-i\phi}U^{-k})\right]U,\qquad
+ B_N=\mathbb E_A V_N\big(U(kA)\big).\] This is one real scalar,
+involving the \textbf{full original Heisenberg band}, with an explicitly
+prescribed carrier and amplitude, not a reconstruction from an
+unreported continuum of measurements. The mean is part of the statistic.
+Only one uniform angle is used; \(kA\bmod2\pi\) is exactly uniform, not
+independent of \(A\). Equivalently one can apply a fixed phase of the
+readout to an origin-rotated \(U\), since rotating the whole output
+leaves \(V\) unchanged. More importantly \(B_N\) has the exact
+unperturbed trace-sum formula below, so there is no need to change the
+physical model to define or compute it. The theorem does not assert that
+a single unaveraged phase produces this mean.
+
+\textbf{Theorem.} For \emph{any} deterministic circle spectra of \(N\)
+points including multiplicities, suppose \(X_N\Rightarrow{\rm Sine}_2\)
+weakly at the one common origin. Ordinary local count-square uniform
+integrability (UI) is then equivalent to the convergence of just this
+scalar: \[B_N\longrightarrow b_s
+ =16J_1(3s)^2+\int_{5/4}^{7/4}
+       w(t)\{1-J_1(2st)^2(1-|t-3/2|)\}\,dt .
+ \tag{1}\] Numerically \(b_{1/10}=2.96351944758757\ldots\), different
+from \(8/3\). This test restores all local second factorial moments and
+\(V_N\to8/3\), not just a bounded or smoothed comparison. With
+\(D=\limsup_N(B_N-b_s)\) one has
+\[\begin{gathered}
+\liminf_N V_N\ge8/3,\quad \liminf_N B_N\ge b_s, \\
+ \limsup_N(V_N-8/3)\le(10/9)D,\quad
+ \lim_{T\to\infty}\limsup_N\mathbb E[C_N^2{\bf1}_{C_N>T}]\le4096D.
+\end{gathered} \tag{2}\]
+Independently of any weak limit, \(B_N=O(1)\) is equivalent to
+\(\mathbb E C_N^2=O(1)\). Bounded second moments alone are not UI.
+Neither convergence in (1) nor weak Sine for the literal \(U_N\) is
+claimed here.
+
+\textbf{Sharp general selection rule.} Let
+\[\sigma_N=N^{-2}\sum_{h\in\mathbb Z}|p_h|^2\delta_{h/N},\qquad
+   \sigma_*=\delta_0+\min(1,|t|)\,dt.\] For continuous \(W\ge0\) with
+compact support (also with
+\(\sum_{j\in\mathbb Z}\sup_{[j,j+1]}W<\infty\)), \(W(0)>0\) is necessary
+and sufficient for the following \emph{universal} implication under weak
+Sine: \(\sigma_N(W)\to\sigma_*(W)\) implies local quadratic UI.
+Conversely UI implies convergence for \textbf{all} these tests. The
+positivity at zero is not explained by the known exact mass
+\(|p_0|^2/N^2=1\); nearby nonzero harmonics can concentrate there. For
+every fixed \(\beta>0\) a \textbf{single} nonnative sequence on the
+native tower has weak Sine and
+\[\sigma_N\ \longrightarrow\ \sigma_*+\beta^2\delta_0 \quad\hbox{vaguely},\qquad
+  \lim_{T\to\infty}\limsup_N\mathbb E[C_N^2{\bf1}_{C_N>T}]>0 .       \tag{3}\]
+In particular \emph{every} such weight vanishing at zero is on target
+simultaneously, including the original \(w\), even weights positive in
+every deleted neighborhood of zero. Yet its
+\(B_N\to b_s+16\beta^2J_1(3s)^2\). This exact comparison may use the
+\textbf{same bare \(M_N\), the same literal eigenvectors, the exact
+native determinant and every native complex trace through
+\(\lfloor c\log N\rfloor\)}, for a sufficiently small fixed \(c>0\),
+with operator-norm distance \(o(1)\) to \(U_N\). It may be chosen
+simple. It is not asserted projectively nonresonant or identical to the
+true \(U_N\).
+
+\subsection{1. Diffraction, positivity of missing mass, and local
+UI}\label{hilbert30:2378:diffraction-positivity-of-missing-mass-and-local-ui}
+
+Use \(\widehat f(t)=\int e^{-2\pi ixt}f(x)\,dx\). Fourier series in the
+single uniform origin give, for Schwartz \(f\),
+\[\mathbb E|\langle f,X_N\rangle|^2=\sigma_N(|\widehat f|^2).
+ \tag{4}\] Indeed the \(h\) th angular coefficient has magnitude
+\(|p_h\widehat f(h/N)|/N\) up to the harmless common reversal;
+\(\sigma_N\) is even. For the target, its factorial pair density is
+\(1-\operatorname{sinc}^2(x-y)\), where
+\(\operatorname{sinc}x=\sin(\pi x)/(\pi x)\). Separating the true
+diagonal and using Plancherel and
+\(\widehat{\operatorname{sinc}^2}(t)=(1-|t|)_+\) gives (4) with
+\(\sigma_*\). This normalization includes the intensity-squared atom,
+not a fluctuation-only measure.
+
+If local squared counts are bounded in mean, then
+\[\sup_{v,N}\sigma_N([v,v+1])<\infty.                      \tag{5}\]
+Indeed a smooth compactly supported nonnegative function \(\chi\) can be
+dilated and multiplied so that \(|\widehat\chi|\ge1\) on \([-1,1]\).
+Modulate it by \(e^{2\pi ivx}\) in (4). The absolute linear statistic is
+at most \(\|\chi\|_\infty\) times the count in one fixed interval, whose
+second moment is bounded by the fixed-translate covering and Cauchy.
+Conversely if \(W\ge\kappa>0\) near zero, choose
+\(\varphi(x)=\operatorname{sinc}^2(\delta x)\) with \(0<\delta<1\) so
+that \(\widehat\varphi=\delta^{-1}(1-|t|/\delta)_+\) is supported there.
+It is nonnegative, bounded below on the unit counting interval, and
+multiple intervals are handled by stationarity. Now (4) bounds
+\(\mathbb EC_N^2\) by a constant times \(\sigma_N(W)\). For this
+\(\varphi\), (4) also holds directly: the periodized summation is
+absolutely and uniformly convergent at each fixed \(N\), and the Fourier
+transform is continuous compactly supported. Thus a bounded
+positive-at-zero weighted reading yields (5); (5) bounds all weights
+with summable unit suprema.
+
+For weak Sine and any Schwartz \(f\),
+\(\langle f,X_N\rangle\Rightarrow\langle f,X_*\rangle\) by compact
+truncation; tails in first mean are controlled by
+\(\int_{|x|>R}|f(x)|\,dx\) using intensity one, uniformly. The same
+holds for the continuous \(\varphi\) just used. Under (5), take any
+vague cluster \(\nu\) of \(\sigma_N\). For smooth compactly supported
+\(g=\widehat f\), Portmanteau for the squared modulus and (4) yield
+\(\nu(|g|^2)\ge\sigma_*(|g|^2)\). Uniform approximation of compactly
+supported square roots by smooth functions on a slightly larger compact
+makes
+\[\eta=\nu-\sigma_*\quad\hbox{a nonnegative measure}.               \tag{6}\]
+Even without (5), for any continuous compact \(W\ge0\) one has
+\(\liminf\sigma_N(W)\ge\sigma_*(W)\): approximate \(W\) from below by
+squares of smooth functions in this argument. Explicitly take a smooth
+cutoff supported where \(W>\epsilon\) and equal to one on a prescribed
+compact sublevel complement \(\{W\ge2\epsilon\}\), and uniformly
+approximate \((\sqrt W-\sqrt\epsilon)_+\) there within
+\(\sqrt\epsilon/2\), clipping by the cutoff. The square is bounded by
+\(W\) everywhere and tends to it in target integral. Larger noncompact
+positive weights follow by compact cutoffs.
+
+If \(\sigma_N(W)\to\sigma_*(W)\) and \(W(0)>0\), (5) gives compactness
+and tail control. In (6) every such \(\eta\) is zero near zero, so
+\(\mathbb E\langle\varphi,X_N\rangle^2\to\mathbb E\langle\varphi,X_*\rangle^2\)
+by (4). Convergence in law of these nonnegative observations plus
+convergence of their squared expectations gives uniform integrability of
+their squares (truncate and pass to the limit). As \(\varphi\) is
+positive on the unit counting window, \(C_N^2\) is UI; sums over
+finitely many translated unit intervals show the same for every bounded
+window (or use \((\sum_i C_i)^2\le l\sum_i C_i^2\) for \(l\) intervals).
+Conversely UI transfers second moments for every compactly supported
+continuous linear observation. For Schwartz \(f\) the contribution
+outside \([-R,R]\) in \(L^2\) is bounded by a constant times
+\(\sum_{|j|>R-1}\sup_{[j,j+1]}|f|\) by Minkowski, (5)'s count bound and
+stationarity. Equation (4) and density then identify every diffraction
+cluster as \(\sigma_*\). Compact pair observations likewise converge by
+local quadratic UI and truncation (the factorial diagonal is
+subtracted). This is a second-order statement only.
+
+\subsection{2. One resonant Heisenberg
+carrier}\label{hilbert30:2378:one-resonant-heisenberg-carrier}
+
+Jacobi--Anger, obtained by expanding
+\(\exp(iz(e^{i\theta}+e^{-i\theta})/2)\), followed by Fourier
+orthogonality in the same angle gives the exact finite identity
+\[\begin{gathered}
+B_N=N^{-2}\sum_m w(m/N)\sum_{j\in\mathbb Z} J_j(2sm/N)^2 |p_{m+jk}|^2
+     =\sigma_N(W_N), \\
+  W_N(x)=\sum_j w(x-j\lambda_N)J_j(2s(x-j\lambda_N))^2.
+\end{gathered} \tag{7}\]
+There is \textbf{no diagonal approximation} of the original power trace
+here. Write \(W_s\) for the last expression with \(\lambda\) in place of
+\(\lambda_N\). The translated supports are separated. On bounded \(z\),
+\(|J_j(z)|\le e^{z^2/4}(|z|/2)^{|j|}/|j|!\) by the exponential series.
+Thus \(W_N\to W_s\) uniformly on compacts with uniformly summable tails
+of the unit suprema. All \(W_N\) for large \(N\) are bounded uniformly
+below on a common neighborhood of zero by the \(j=-1\) term; (5) and the
+boundedness assertion follow as above. Under weak convergence every
+bounded \(B_N\) subsequence therefore satisfies \(\lim B_N=\nu(W_s)\)
+after extraction. The lower limit inequality holds without boundedness
+by taking a subsequence realizing the finite lower limit if it exists.
+In the target (7), the atom contributes \(w(\lambda)J_1(2s\lambda)^2\).
+In the density integral, on the original band only \(j=-1\) has
+\(|t+j\lambda|<1\); the others have density one. Finally
+\(\sum_jJ_j(z)^2=1\) by Parseval. This proves (1).
+
+For explicit (2), on the band \(J_0(2st)^2\ge9/10\) by the alternating
+power series and \(2st\le0.35\). On \(|x|\le1/8\) the \(j=-1\) term
+gives \(W_s(x)\ge1/16\), since \(w(x+\lambda)\ge4\) and
+\(J_1(2s(x+\lambda))\ge1/8\) (use \(J_1(z)\ge z/2-z^3/16\) for
+\(0.275\le z\le0.325\)). The two intervals are disjoint, and for
+\(\varphi(x)=\operatorname{sinc}^2(x/8)\) this gives
+\[W_s\ge (9/10)w+|\widehat\varphi|^2/1024 .\] Therefore
+\(\eta(w)\le(10/9)\eta(W_s)\) for every (6). Also \(\varphi\ge1/2\) on
+the centered unit interval. Along each such subsequence,
+\(Y_N=\langle\varphi,X_N\rangle\) converges in law and its second
+moments converge to the target moment plus
+\(\eta(|\widehat\varphi|^2)\). Truncation at continuity points tending
+to infinity shows
+\(\lim_{T}\limsup\mathbb E[Y_N^2{\bf1}_{Y_N>T}]=\eta(|\widehat\varphi|^2)\)
+on that subsequence. In particular any subsequence selected with
+\(T_N\to\infty\) has limsup count tail at most
+\(4\eta(|\widehat\varphi|^2)\) after extraction. A diagonal selection
+realizing the overall tail proves (2); the case \(D=\infty\) is
+immediate. The same positivity reasoning applies directly to the
+uncompensated canonical test regardless of local UI.
+
+\subsection{3. A pure zero-frequency excess invisible at every other
+frequency}\label{hilbert30:2378:a-pure-zero-frequency-excess-invisible-at-every-other-frequency}
+
+We first work in a cell of unfolded length \(P\to\infty\). Start with
+\(d\) regular bulk phases, where \(d/P\to1\), whose common-origin
+process tends weakly to Sine and whose squared unit counts are UI. Such
+deterministic bulks do not assume the BGS law. For completeness choose a
+typical Sine realization: it is mixing for integer shifts since its
+determinant correlation expansions on two distant compact supports
+factor as the off-diagonal kernels tend to zero; \(0\le\rho_l\le1\)
+bounds the absolutely convergent Laplace-functional series. Counts in
+bounded intervals have a finite third moment by the same correlation
+bounds. Periodize the first \(d\) positive points from the realization
+after linearly fitting their terminal coordinate \(T_d\) to the cell
+length \(P\). The intensity ergodic theorem gives \(T_d/d\to1\). Apply
+that theorem also to a countable convergence-determining set of local
+bounded continuous observations integrated over a unit translate and to
+cubed unit-bin counts. A bounded local window sees the seam on a set of
+origins of probability \(O(1/P)\); rescaling by \(P/T_d\to1\) does not
+change bounded local limits (first test compact Lipschitz functions,
+using a count bound for the small rescaling). The cubed unit-bin
+averages stay bounded under the bounded scaling and wrapping: each new
+bin meets at most a fixed number of old bins with bounded total overlap,
+including the two edge pieces at the seam. One may include a fixed
+enlarged neighborhood beyond both ends; the ergodic mean remains
+bounded. Thus the required square UI holds and the bulk diffraction with
+scale \(P\) tends to \(\sigma_*\) by §1, or by dilating its \(d\)-scaled
+diffraction and multiplying by \((d/P)^2\).
+
+Now insert \(m=\lfloor\beta\sqrt{PL}\rfloor\) points equally spaced on a
+\textbf{single long slab of length} \(L=\lfloor P^{1/3}\rfloor\) in this
+cell, at positions \(a+jL/m\) modulo \(P\), \(0\le j<m\). For frequency
+\(x=h/P\) its trace modulus is \(|\sin(\pi Lx)/\sin(\pi Lx/m)|\), with
+removable values understood. Uniformly on each compact \(|x|\le R\), the
+squared modulus equals \[m^2\operatorname{sinc}^2(Lx)(1+O_R((L/m)^2)).\]
+Indeed \(m/L\to\infty\) so there are no other aliases there. Since
+\(L/P\to0\), its normalized diffraction tends vaguely to
+\(\beta^2\delta_0\): for a compact continuous test \(g\),
+\[\frac{m^2}{P^2}\sum_h g(h/P)\operatorname{sinc}^2(Lh/P)
+   \longrightarrow\beta^2 g(0).\] Put \(y=Lh/P\): the Riemann sum at
+mesh \(L/P\) tends to \(g(0)\int\operatorname{sinc}^2 y\,dy=g(0)\) after
+the factor \(m^2/(PL)\). Uniform tail bounds follow from
+\(\operatorname{sinc}^2 y\le\min(1,1/(\pi y)^2)\). The atom is a limit
+of many \textbf{nonzero} harmonics; the slab's own exact zero harmonic
+has mass \(m^2/P^2=o(1)\).
+
+Place the slab relative to the bulk at one deterministic translation
+\(a\). Averaging temporarily over a uniform translation, the
+nonzero-harmonic cross term for any compact test \(g\) has squared mean
+bounded by \(4m^2P^{-2}\sigma_{\rm bulk}(|g|^2)=o(1)\), by the
+orthogonality of distinct integer harmonics and
+\(|p_h^{\rm slab}|\le m\). The zero cross term is \(O(dm/P^2)=o(1)\).
+For a countable dense family of compact tests, include cutoffs
+majorizing each compact, and choose a deterministic translation by the
+finite-union argument followed by diagonalization; any measure-zero set
+of phase collisions can be avoided. Local frequency mass stays bounded
+by twice the sum of the bulk and slab masses even before that choice.
+Thus the exact combined diffraction tends to (3). The weak local law
+stays Sine: for a common origin, the probability of seeing a slab point
+in a fixed bounded window is \(O(m/P)=o(1)\). Nevertheless a unit window
+strictly inside the slab sees at least \(m/L-1\) slab points for a
+proportion at least \((L-1)/P\) of all origins. Their divergent counts
+give liminf tail contribution at least \(\beta^2\) to the squared count
+for each fixed threshold. The total squared count is bounded: the bulk
+has that bound, and the slab contributes at most
+\((L+2)(m/L+2)^2/P=O(1)\) for the unit window. This also supplies (5)
+and transfer for weights with summable unit suprema.
+
+\subsection{4. Keeping the genuine prefix, determinant, eigenvectors and
+bare matrix
+exactly}\label{hilbert30:2378:keeping-the-genuine-prefix-determinant-eigenvectors-and-bare-matrix-exactly}
+
+By TRACE113 as used in TRACE1829 there is a small fixed \(c>0\) such
+that \(H=\lfloor c\log N\rfloor\) satisfies
+\(\max_{1\le h\le H}|\operatorname{Tr}U_N^h|\le A_0=N^{1/4}\)
+eventually; this is an \textbf{unnormalized} trace bound, independent of
+the comparison. Choose the smallest tower divisor \(J=41^\ell>H\), so
+\(J\asymp\log N\), and \(P=N/J\to\infty\). Reserve \(r\), a multiple of
+\(J\), sufficiently large compared with \((A_0+H+1)(H+1)^3\) but of that
+order, so \(r=o(\sqrt N)\). Use \(d=P-r/J-m\) regular bulk points and
+\(m\) slab points in one cell as above. Repeat the cell identically in
+all \(J\) equal sectors. At all dates not divisible by \(J\) their
+combined trace is zero. At \(h=Jb\) it is exactly \(J\) times the cell
+trace at \(b\), and \(h/N=b/P\), so the repeated part's full diffraction
+with normalization \(N^{-2}\) equals the cell diffraction with
+normalization \(P^{-2}\). Its common-origin local law and quadratic tail
+equal those of the cell. The full short prefix of this part is
+identically zero.
+
+Here are elementary details for correcting the first \(H\) complex power
+sums with the \(r\) reserved points. Work in increasing \(h\). A regular
+\(h\)-gon with orientation parameter \(\zeta\) (the points are the
+\(h\) th roots of \(\zeta\), \(|\zeta|=1\)) contributes \(h\zeta\) at
+date \(h\) and zero at all smaller positive dates. Let \(R_h\) be the
+as-yet-unmatched complex trace at \(h\). Use
+\(q=\lfloor |R_h|/(2h)\rfloor+3\) pairs of these polygons. Any complex
+number strictly inside the disk of radius \(2q\) is a sum of \(q\)
+vectors strictly inside the open disk of radius two, then each nonzero
+such vector is a sum of two unit phases. Thus these
+\(n_h=2hq\le|R_h|+6h\) points match it exactly. Only previously placed
+\(j\)-gons with \(j\mid h\) can contribute to \(R_h\). It follows that
+\[n_h\le A_0+6h+\sum_{j\mid h,\,j<h} n_j\le 24(A_0+H+1)h^2.\] For the
+induction divide the divisor-square sum by \(h^2\) and use
+\(\sum_{l\ge2}l^{-2}<0.65\). In particular choose the constant in \(r\)
+large enough to leave at least \(2H+2\) points. Fill the unused number
+with two regular polygons of degrees larger than \(H\), choosing their
+rotations to set the product of all eigenvalues to the exact native
+determinant. Their lower moments vanish. No matrix phase has been
+altered in the true \(U_N\) to define the target traces.
+
+Simplicity can be maintained. In the \(q\ge3\) decompositions of
+\(R_h/h\) into \(q\) nonzero strict interior disk vectors, one may vary
+any selected vector on an open set while compensating with a different
+vector, holding a third fixed. Its two unit summands, with distinct
+arguments, vary; collision with a finite forbidden list or with a
+summand from another fixed vector is a proper real-analytic constraint,
+avoided on this open domain. Within each vector the pair is already
+distinct. The corresponding regular polygons are disjoint exactly when
+their orientation parameters are distinct, and finitely many old phases
+forbid finitely many additional parameters. The two filler rotations
+retain one free angle under the determinant constraint, with nonzero
+opposite slopes, so self/other collisions with the previously chosen
+points are avoided. Bulk/replicated cells are simple by construction and
+the free translation above. Projective nonresonance is not inferred.
+
+For every fixed \(R\), the reserved correction by itself has
+\(\sigma_{\rm res}([-R,R])\le(2RN+1)r^2/N^2=o(1)\). Cross terms vanish
+there by Cauchy against the already bounded mass of the repeated
+component. Its effect on the weak local law costs \(O_R(r/N)\) in
+probability. Its unit squared-count cost is \(o(1)\), e.g.~the squared
+count is at most \(r\) times the count and its first mean is \(r/N\). It
+cannot subtract the lower bound due to the slab. The resulting spectrum
+is macroscopically Haar (the \(J\) equal repetitions bound discrepancy
+by \(O(1/J)\) and \(r/N=o(1/J)\)); the literal spectrum is
+macroscopically Haar by its fixed short trace bounds. Sorting on a
+common cut in turns pairs their angles at uniformly vanishing distance:
+both CDFs converge uniformly to the continuous uniform CDF. Assign each
+sorted new angle to the corresponding \textbf{actual} eigenvector of
+\(U_N\) on the original Hilbert space, leaving \(M_N\) literally fixed.
+This proves the claimed \(o(1)\) operator distance and preserves every
+fixed normalized word limit by telescoping. No microscopic norm rate,
+exact longer prefix, or genuine closed-map dynamics is obtained from
+this construction.
+
+\textbf{Relation to existing results.} TRACE365 already upgrades weak
+Sine plus one positive real-space pair test to all pair tests, and
+TRACE2280 gives a parity--Abel criterion for count-square UI. TRACE2248
+supplies a sharp positive frequency-fold bound on the canonical test,
+and TRACE1829/2267 cover distinct exact-prefix instabilities. The
+distinction here is the classification by a Fourier weight's value at
+zero, a \textbf{single calibrated resonant axial phase cycle} estimating
+the missing population while still controlling the unmodified canonical
+excess, and exact-prefix simple comparators invisible to \emph{all}
+punctured continuous diffraction tests simultaneously. Diffraction via
+stationary second moments and the sine-process transform are classical;
+see J.-B. Gouéré, C. R. Math. 336 (2003),
+\href{https://doi.org/10.1016/S1631-073X(02)00029-8}{DOI}, and M. Baake,
+H. Kösters and R. V. Moody, J. Stat. Phys. 159 (2015),
+\href{https://doi.org/10.1007/s10955-014-1178-5}{DOI}. The above finite
+Fourier normalization and all comparisons are proved here; those sources
+are for context. The physical convergence still missing is not replaced
+by a proof for a modified propagator.
+\noindent\textbf{BGS-TRACE-2379.} \BgsSource{mathematics/fixed-map/exact_native_prefix_full_joint_secular_universality.md}{Proof source.}\par
+\section{The exact logarithmic native spectrum leaves the full
+nonergodic secular law
+free}\label{hilbert30:2379:the-exact-logarithmic-native-spectrum-leaves-the-full-nonergodic-secular-law-free}
+
+\textbf{Theorem.} On the actual zero-twist tower \(N=41^n\), write
+\(U_N=e^{iN10^{-80}A_N}M_N\) and \(H=\lfloor c\log N\rfloor\) with
+\(c>0\) sufficiently small for the stated native short-trace bound. Draw
+a uniform tagged macroscopic origin \(A\). Prescribe any joint target
+\((A,Z,X)\) in the complete one-origin realization theorem with
+\textbf{uniform macroscopic measure}, where \(Z=d+i\pi r\) is finite,
+possibly unbounded and possibly real. Thus the conditional law of \(Z\)
+is Jensen at \(i\pi\) given \(A\), and given \((A,Z)\) the point law is
+stationary with intensity \(r\) on almost every ergodic component. Write
+\(F=d+G_X\) for its centered-principal-value lift plus the prescribed
+real center. For every \(v_N\to\infty\) with \(v_N=o(N/\log N)\) there
+are deterministic simple comparison matrices \(W_N\) such that
+
+\begin{itemize}
+\tightlist
+\item
+  their complete \((A_N,X_N,F_N)\) law converges to the indicated joint
+  law \((A,X,F)\) for \textbf{one} uniform origin, with its full
+  correlation between microscopic shape and invariant drift;
+\item
+  \(W_N\) is diagonal in an exact physical eigenbasis of \(U_N\),
+  \(\det W_N=\det U_N\) and
+  \(\operatorname{Tr}W_N^h=\operatorname{Tr}U_N^h\) exactly for every
+  integer \(|h|\le H\); the identical bare matrix \(M_N\) is kept,
+  \(\|W_N-U_N\|=O(1/\log N)\), and all mixed unitary words of length
+  \(o(\log N)\) have the same limits in the stated norm-comparison
+  sense;
+\item
+  the original canonical band energy of the comparison obeys
+  \(V_N(W_N)\ge v_N\) eventually.
+\end{itemize}
+
+Conversely, an exact prefix as above forces Haar macro limit, hence the
+same two joint admissibility conditions in every subsequential limit.
+For targets with full mean local intensity the previously proved
+universal upper bound \(V_N=o(N/\log N)\) thus has no smaller universal
+diverging rate even for a \textbf{specified full joint point/field law}.
+The baseline below is constructed, not the actual spectrum: the
+comparison is \textbf{not} claimed to have rank \(o(N)\) distance from
+\(U_N\). No bare-register data other than those consequences explicitly
+listed are imposed, and the theorem says nothing about the native
+limiting law or native energy.
+
+The tagged exact-prefix result already realizes arbitrary admissible
+\emph{point} laws, including uniquely determined lifts in its ergodic
+cases. The new point is a prescribed nonergodic coupling of shape and
+drift that the marginal point law does not fix. The unrestricted joint
+realization theorem imposes no exact native prefix or energy. A
+bounded-primitive bulk and an all-height rank estimate connect the two
+without assuming the invariant center is continuous in the vague
+topology.
+
+\subsection{Rank stability of the full one-origin secular
+field}\label{hilbert30:2379:rank-stability-of-the-full-one-origin-secular-field}
+
+Use \(H_\sigma(w)=i\pi\int(\zeta+w)/(\zeta-w)\,d\sigma\) for a positive
+finite circle measure \(\sigma\) of mass \(p\). At every disk radius,
+writing \(Y=-iH_\sigma\), the bounded analytic function \(Y/(t+Y)\) has
+mean over uniform argument equal to \(\pi p/(t+\pi p)\), for \(t>0\).
+Since \(\Re Y\ge0\), elementary algebra gives \(\Re[Y/(t+Y)]\ge0\)
+everywhere and at least \(1/2\) whenever \(|Y|\ge t\). Consequently
+\[\Pr_A(|H_\sigma(re^{2\pi i A})|\ge t)\le {2\pi p\over t+\pi p}\qquad(0\le r<1).\]
+Two empirical \(N\)-spectra differing in \(b\) eigenlabels therefore
+have full microscopic field difference at each \(w\) bounded in
+probability by \(4\pi p/(t/2+\pi p)\) at threshold \(t\), \(p=b/N\);
+apply the preceding inequality to the positive removed and inserted
+measures with mass \(b/N\), at the same origin shifted by \(\Re w/N\).
+This is independent of the locations, closeness of edits, dimension and
+positive height. If \(b=o(N)\) the two fields are close \textbf{in
+probability in compact-open topology}: their joint laws are tight by the
+general one-origin field theorem, any joint limit agrees on a countable
+dense set of arguments, hence identically. For each fixed unfolded point
+window the two configurations under the same origin agree with
+probability at least \(1-2b|I|/N\). The full joint convergence,
+including the unaltered \(A\), survives these edits. Uniformity here is
+a uniform one-point tail, not convergence in a supremum over all
+microscopic real origins or heights.
+
+\subsection{A bounded-discrepancy bulk realizing arbitrary joint target
+and controlling long
+tails}\label{hilbert30:2379:a-bounded-discrepancy-bulk-realizing-arbitrary-joint-target-and-controlling-long-tails}
+
+At stage \(j\) divide the macro circle into \(2^j\) dyadic intervals
+\(I\). Let \(Q_I\) be the average prescribed joint law of \((Z,X)\) on
+\(I\), forgetting its original tag. Every \(Q_I\) satisfies the complete
+joint theorem with an auxiliary uniform macro-independent tag: averaging
+preserves the Jensen inequality at the \textbf{same} point \(i\pi\), and
+the sampled point process is still stationary with componentwise
+intensity \(\Im Z/\pi\) given \(Z\). Indeed conditioning further on the
+old tag only decomposes it into stationary laws each supported on the
+same spatial-intensity event. The averaged full field is still
+\(d+G_X\). By the unrestricted joint theorem, for each cell choose one
+simple finite \(p_I\)-spectrum such that its periodically repeated point
+law and genuine microscopic field at one uniform phase in its
+\(p_I\)-period are within \(1/j\) of the desired law of \((X,F)\) in any
+fixed bounded-Lipschitz weak metric for the product of vague and
+compact-open topologies. Independent random data are used only to
+describe the limit. Set \(p_j=\max_I p_I\).
+
+Here is an explicit gluing that protects the \textbf{field}, not just
+the short window. Work on the circle of unfolded integer length \(N\).
+Put the block endpoints at the nearest integers to \(N\) times the
+dyadic endpoints, keeping 0 and \(N\) fixed. In each resulting
+integer-length block repeat its exact \(p_I\)-periodic motif over as
+many full periods as fit. Fill the remaining integer-length tail by that
+many simple equally spaced points. A fixed preliminary cyclic phase
+choice for each motif avoids points at the boundaries; it does not
+change the uniform-phase law. All \(N\) positions are simple. Periodize
+this array to the real line. Its counting primitive relative to Lebesgue
+measure is bounded by \(C(p_j+1)\) on \textbf{the whole line}: it resets
+to zero at each full-period endpoint, each tail endpoint and each block
+endpoint; within one piece of length at most \(p_j\) both its count and
+length lie between zero and \(p_j\). The same bound holds for every
+infinite periodic reference motif in its own phase. Hence any translated
+interval discrepancy is at most twice this bound.
+
+For an observer at distance at least \(S\) from both ends of a
+full-motif run, the actual repeated point measure and its matching
+infinite reference motif coincide on \((-S,S)\). Their signed difference
+has a primitive bounded by \(C'(p_j+1)\). For \(|w|\le L<S\),
+integration by parts of the Cauchy kernel on each half-tail, including
+its endpoint, bounds the principal-value Cauchy field difference by
+\(C''(p_j+1)/(S-L)\). Indeed \(|(x-w)^{-1}|\le1/(|x|-L)\) and the
+integrated absolute derivative on a half-tail is at most \(1/(S-L)\);
+the boundary at infinity vanishes. The \textbf{true} field of a finite
+periodic spectrum is its symmetric Cauchy principal value, with no
+unspecified additive drift: for each representative \(x\), symmetric
+summation of its translates gives \((\pi/N)\cot(\pi(x-w)/N)\), and
+summing the finite list yields exactly the one-origin disk Herglotz
+formula. Centering the cutoff per residue rather than at absolute
+position zero changes only finitely many endpoint terms tending to zero.
+The same applies to the reference period \(p_I\).
+
+Take \(S=\sqrt N\). The fraction of exceptional origins is
+\(O(2^j(S+p_j+1)/N)\). Within complete runs the reference phase at the
+uniform origin is exactly uniform on a motif period before discarding
+the two end strips; discarding them changes bounded expectations by at
+most their relative mass. Freeze the macro tag at its cell midpoint to
+compare marked tests, with error tending to zero with the mesh; the
+integer rounding of endpoints costs \(O(2^j/N)\). Fixed \(j\) first,
+then a sufficiently slow stage diagonal, gives jointly the original
+target \((A,X,F)\) under the true common origin. For example choose
+stage thresholds with \(p_j+2^j=o(N^{1/4})\), and enlarge them for the
+finite compact-window/field test family: increasing them retains the
+statement for every sufficiently large tower dimension. The identified
+intrinsic high-height limit of \(F\) is the target \(Z\) by the secular
+theorem. At no point was \(Z\) claimed to be a continuous finite-array
+functional; each finite motif, if taken by itself to arbitrarily high
+imaginary height, has parameter \(i\pi\).
+
+The same counting primitive supplies a deterministic spectral resource.
+For every integer \(h\ne0\), integration by parts over the length-\(N\)
+circle gives
+\[|\operatorname{Tr}W_{\rm base}^{h}|\le 2\pi |h|\, C(p_j+1).\] There is
+therefore no need for a quantitative, uniform-in-target estimate in the
+analytic-disc construction or for fixed-scale motif frequencies to avoid
+all future short powers.
+
+\subsection{Exact physical short data, determinant and high
+band}\label{hilbert30:2379:exact-physical-short-data-determinant-and-high-band}
+
+Use the independently established reserve and comb construction from the
+exact-prefix tagged theorem. Concretely take \(q=H+1\),
+\(k=q\lceil\sqrt{Nv_N/q}\rceil\), \(b_0=\lfloor N^{3/4}\rfloor\), and
+remove \(k+b_0=o(N)\) labels from the bounded-discrepancy baseline.
+Choose them at uniformly spaced \emph{ranks} in its circular ordering:
+after the first \(u\) labels the number removed is
+\(\lfloor u(k+b_0)/N\rfloor\). This is a legitimate zero-or-one
+selector. The removed counting primitive differs from \((k+b_0)/N\)
+times the incoming counting primitive by at most one. Thus the remaining
+bulk has primitive relative to its own uniform mass bounded by
+\(C(p_j+1)+1\) and its short power sums \(B_h\) obey the same
+\(O(|h|(p_j+1))\) bound. This point is essential: deleting arbitrary
+labels need not preserve small short traces.
+
+Insert a determinant-protected, short-invisible comb of \(k\) points and
+two reserve grids of combined size \(b_0\) as in the exact-prefix
+construction. The only required input there about the fixed bulk is its
+short mismatch
+\(G=\max_{1\le h\le H}|\operatorname{Tr}U_N^h-B_h|=O(\sqrt N(1+H))\) and
+simplicity. Here the native \(O(N^{1/4})\) short-trace bound and the
+preceding primitive give even \(G=O(N^{1/4}(1+H))\) after slowing the
+diagonal. Each of the \(k/q\) slightly and distinctly rotated
+\(q\)-grids has zero short trace; their \(k\) common allowed placements
+leave the determinant unchanged. The real DFT right inverse on the first
+reserve enforces the complex power errors by a contraction with ratio
+\(O(H^2(1+\log H)^2 G/b_0)=o(1)\) and zero total shift. A second reserve
+rotation matches the determinant and avoids all collisions,
+simultaneously for all comb placements. These are applications of the
+prior exact correction with its full proof, not an assumption that
+almost-matching powers can be relabeled exactly.
+
+The same finite average over placements kills each cross term with the
+untouched bulk and reserves when \(q\mid m\), \(k\nmid m\), in the
+positive canonical band. One placement gives
+\(V_N\ge(8/3-o(1))k^2/(Nq)\ge v_N\) eventually. Its net change relative
+to the constructed baseline replaces at most \(k+b_0=o(N)\) labeled
+points. The all-height rank estimate proved above preserves the entire
+joint point-and-field law under this final, deliberately energy-changing
+choice. As in the exact-prefix result, discrepancies of both final and
+true native spectra from Haar are \(O(1/H)\) by the identical short
+complex moments. Put sorted final phases on sorted true eigenvectors;
+this yields the asserted commutation and operator-norm bound, and
+unitary word telescoping allows the unchanged \(M_N\). Necessity and the
+full-intensity upper-energy statement follow from the corresponding
+earlier bounds and the complete joint necessity.
+
+\textbf{A genuinely nonergodic instance.} At uniform macro density let
+\(Z=i\pi+\epsilon e^{2\pi iB}\) with \(0<\epsilon<\pi\) and \(B\)
+uniform independently of \(A\). Given \(Z\), take \(X\) to be a
+uniformly shifted spacing-\(1/r\) lattice when \(\Re Z>0\), and a
+double-point uniformly shifted spacing-\(2/r\) lattice when \(\Re Z<0\).
+These both have componentwise intensity \(r\), and the analytic disk
+mean implies Jensen. At interior intensity values the sign of the real
+drift remains random but is disclosed by the multiplicity. Interchange
+the two shape choices to obtain the \textbf{same} tagged point marginal
+and same drift-width marginal but a different joint law. Either
+alternative is attained while the exact same genuine input prefix,
+determinant and bare matrix are kept and the high-energy requirement is
+met. Simple finite spectra are compatible with limiting multiple points.
+This example separates the new coupling statement from the uniqueness
+results at ergodic conditionals; it is not a rival physical Sine law.
+\noindent\textbf{BGS-TRACE-2380.} \BgsSource{mathematics/fixed-map/native_complete_quadratic_defect_cone_and_pentagon_obstruction.md}{Proof source.}\par
+\section{The exact cone of missing pair statistics at one common
+origin}\label{hilbert30:2380:the-exact-cone-of-missing-pair-statistics-at-one-common-origin}
+
+\textbf{Question.} Even if the literal quantum spectrum has the correct
+weak local limit, its full second moments can lose mass in rare, very
+crowded windows. Which \emph{entire} displacement and frequency profiles
+of missing mass can occur? Nonnegativity of the excess in each domain is
+necessary but is \textbf{not} sufficient. This result gives a complete
+answer, including a signed observable, and is not an assertion that the
+true fixed map realizes any particular excess.
+
+Use a period of unfolded length \(N\), \(N\) points counting
+multiplicity, and their random translate \(X_N\) by one uniform origin.
+Let \(X\) be \textbf{any stationary unit-intensity point process on the
+line with finite second moments in bounded intervals}; in particular one
+may take \(X={\rm Sine}_2\). No ergodicity or simplicity of this target
+is required. Put \(\check\mu(E)=\mu(-E)\) for real measures. Let
+\(\gamma_N,\gamma_X\) be the reduced \emph{raw} ordered pair measures
+including the diagonal: for any continuous compact \(f\),
+\[\gamma_X(f)=\mathbb E\sum_{x\in X\cap[0,1)}\sum_{y\in X} f(y-x),\qquad
+ \gamma_N=\frac1N\sum_{a,b}\sum_{l\in\mathbb Z}\delta_{x_b-x_a+lN}.\]
+Here \(x_j\) are the unshifted circle points in unfolded units;
+occurrences are separately indexed. For both, the reduced factorial pair
+measure is obtained by subtracting \(\delta_0\); genuine coincident but
+differently indexed points remain. Their diffraction transforms in the
+Fourier convention \(e^{-2\pi ixt}\) are positive, with
+\[\sigma_N=N^{-2}\sum_{h\in\mathbb Z}|\operatorname{Tr}U^h|^2\,\delta_{h/N},\qquad
+ \sigma_{\rm sine}=\delta_0+\min(1,|t|)\,dt.\]
+
+\textbf{Defect classification.} Let \(\mathcal C\) be the vague closure,
+on Radon measures on \(\mathbb R\), of all finite sums of
+\(\mu*\check\mu\) for compact finite \textbf{nonnegative} measures
+\(\mu\). It is a convex cone: a nonnegative coefficient is absorbed by
+taking its square root in \(\mu\). One may use finite positive atomic
+clouds only. The following two sets of locally finite signed measures
+\(D\) are equal:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  All \(D\) attained along deterministic circle spectra with
+  \(X_N\Rightarrow X\), \(\sup_N\mathbb E X_N([0,1))^2<\infty\) and
+  \(\gamma_N\to\gamma_X+D\) vaguely.
+\item
+  Exactly the cone \(\mathcal C\).
+\end{enumerate}
+
+For each such convergence \(\sigma_N\to\widehat\gamma_X+\widehat D\)
+vaguely as well. Conversely any subsequential diffraction limit under
+the same weak and local second-moment hypotheses has exactly this
+representation. Every \(D\in\mathcal C\) is an even nonnegative
+translation-bounded measure with nonnegative translation-bounded Fourier
+transform. In (1), at the actual BGS dimensions \(N=41^n\),
+\textbf{every} \(D\) can still be realized by simple comparison matrices
+having the exact physical bare reference \(M_N\), the same literal
+eigenvectors, the exact determinant and every complex short trace
+\(\operatorname{Tr}U_N^h\) for \(1\le h\le\lfloor c\log N\rfloor\), and
+\(\|\widetilde U_N-U_N\|_{\rm op}\to0\), for actual
+\(U_N=e^{iN10^{-80}A_N}M_N\) of zero characteristic and small fixed
+\(c>0\). These competitors need not be the literal quantization or
+projectively nonresonant. The necessity, not the realization of
+arbitrary defects, applies to the actual dynamics itself.
+
+\textbf{Dual decision rule.} For a real even continuous compact kernel
+\(f\), a necessary and sufficient condition for \(D(f)\ge0\) for
+\emph{every} such defect is \[\sum_{i,j=1}^l a_i a_j f(t_i-t_j)\ge0
+ \quad\text{for all finite real }t_i\text{ and all }a_i\ge0.            \tag{1}\]
+This is copositivity, not positive definiteness on arbitrary signed
+vectors. The entire cone is characterized by \(D(f)\ge0\) for the
+functions (1) among even Radon measures. For \(X={\rm Sine}_2\) this
+gives valid \textbf{signed constraints on complete native Heisenberg
+trace combinations} conditional on its one-origin weak law; a particular
+five-channel example below does not even need a local second-moment
+bound for its lower limit.
+
+\subsection{1. Necessity: the defect consists of autocorrelations of
+rare
+windows}\label{hilbert30:2380:necessity-the-defect-consists-of-autocorrelations-of-rare-windows}
+
+Stationarity gives for \(I_T=[-T,T]\), \(\mu=X|_{I_T}\) and
+\(q_T(r)=(1-|r|/(2T))_+\),
+\[(2T)^{-1}\mathbb E(\mu*\check\mu)=q_T\gamma_X.                  \tag{2}\]
+In fact the mean measure of pairs in coordinates \((x,y-x)\) is Lebesgue
+measure in \(x\) times \(\gamma_X\) by translation invariance
+(disintegrate first on rectangles, using local finiteness). The overlap
+of the two translated windows is \((2T-|r|)_+\). The same identity is
+exact for each stationary \(X_N\).
+
+Suppose (1) of the classification holds. Fix \(T\) and an integer
+threshold \(K\). With \(\mu_N=X_N|_{I_T}\) the truncated measure
+\(\mathbb E[(\mu_N*\check\mu_N){\bf1}_{\mu_N(I_T)\le K}]\) converges
+vaguely to the corresponding truncated target. Stationarity and finite
+intensity give no point at either fixed endpoint almost surely, so
+restriction and total count on the interval are continuous at almost
+every limit configuration. The count is integer-valued, the truncated
+observable is bounded by \(K^2\|f\|_\infty\), and integration against
+\(f(y-x)\) is continuous for finite measures on the compact square. The
+complementary expectation at each \(N\), divided by \(2T\), lies in
+\(\mathcal C\): each outcome contributes a positive cloud
+autocorrelation, and any finitely many test integrals of the barycenter
+are limits of convex combinations, e.g.~by sampling integrable real
+vectors. Subtract the truncated part from (2), first pass to the
+indicated subsequence in \(N\), then let \(K\to\infty\) at fixed \(T\).
+The target has finite local second moments. Hence \(q_TD\in\mathcal C\).
+Now \(q_T\to1\) uniformly on compacts and sends \(D\) vaguely to itself,
+so \(D\in\mathcal C\). No assertion that a vaguely lost mass can be
+represented by one bounded cloud has been made.
+
+For clarity on topologies and Fourier transforms, \(q(r)=(1-|r|)_+\)
+gives \(q*\gamma_N(v)=\mathbb E[C_{N,0}C_{N,v}]\le\mathbb EC_{N,0}^2\)
+for the translated unit counts \(C_{N,v}\). Thus the local squared-count
+bound bounds \(\sup_{N,v}\gamma_N([v,v+1])\), and also yields a uniform
+bound on \(\sigma_N([v,v+1])\) by testing a modulated compact spatial
+bump whose Fourier modulus is bounded below on a unit interval:
+\[\mathbb E|\langle g,X_N\rangle|^2=\sigma_N(|\widehat g|^2).\] The
+latter identity follows by circle Fourier series, equivalently by the
+tempered transform of the finite-period formula for \(\gamma_N\). The
+same spatial uniform bound holds for every approximating family of cloud
+sums converging vaguely on compacts: for \(\alpha=\sum\mu*\check\mu\),
+\(q*\alpha(v)\le q*\alpha(0)\le\alpha([-1,1])\) by Cauchy applied to the
+vector of the convolutions of each cloud with a unit-interval indicator.
+Translation-boundedness makes vague convergence also distributional on
+Schwartz functions by summing their rapidly decaying unit suprema.
+Positivity on squares or Fourier transformation now identifies every
+frequency cluster as the stated Fourier transform; in particular for
+\(\gamma_X\), the positive distributional transform is a Radon measure
+(one may also use the regular approximants of §2). Uniform bounds for
+\(\sigma_N\) guarantee vague extraction in the reverse direction,
+followed by extracting the spatial limit and uniqueness of the Fourier
+transform on tempered distributions. The realization below supplies
+translation-boundedness on both sides for every element of
+\(\mathcal C\).
+
+For the dual claim, testing a cloud on \(f\) gives exactly the quadratic
+form (1); approximate compact positive measures by finite atomic ones.
+If an even signed Radon \(D\) is outside the vague closure, there is a
+finite list of compact continuous test integrals whose vector at \(D\)
+is outside the closure of the corresponding vectors of cloud sums.
+Finite-dimensional separation from this closed convex cone gives one
+linear combination \(f\) with (1) and \(D(f)<0\). Even symmetrization
+does not change the evaluations. This proof requires no compact support
+bound on all possible clouds simultaneously.
+
+\subsection{2. Sufficiency, including an arbitrary background
+process}\label{hilbert30:2380:sufficiency-including-an-arbitrary-background-process}
+
+First one can approximate any stated \(X\) by deterministic regular
+bulks, with the correct local law and uniformly integrable squared local
+counts. Here are details including nonergodic targets. Fix an integer
+\(L\ge2\) and concatenate independent copies of the restriction of \(X\)
+to \([0,L)\); a uniform origin within a tile of the bi-infinite iid
+sequence produces a stationary tiled law. As \(L\to\infty\) it has weak
+limit \(X\) because a fixed local window meets a seam with probability
+\(O(1/L)\). For any fixed window size the square tails of its counts are
+uniformly integrable in large \(L\): the count is dominated by the sum
+of at most two enlarged local counts, each distributed as a
+bounded-interval count for \(X\), conditional on the offset. This uses
+only stationarity, positivity and a finite second moment. This
+construction therefore preserves local second moments in the limit, not
+merely the local distribution.
+
+For each \(L\), fix a typical iid tile sequence and concatenate \(b\)
+consecutive tiles, periodically wrapping the resulting interval of
+length \(bL\). For bounded local tests, and local second moments and
+their truncated tails, the averages converge to those of the tiled law
+as \(b\to\infty\): integrate origins across each tile and use the shift
+ergodic theorem on the iid sequence. Closing the circle costs \(O(1/b)\)
+for bounded observations; for its finite squared-count averages the
+independent end tiles have count squares \(o(b)\) almost surely. Indeed
+for any random variable \(Y\ge0\) with finite mean,
+\(\sum_b\Pr(Y>\epsilon b)<\infty\); apply this to the total square of a
+fixed finite set of edge tiles and use Borel--Cantelli. The ratio of the
+actual number \(p\) of points to \(bL\) tends to one. Rescale the circle
+length to \(p\), preserving weak local observations as the relative
+dilation tends to one (test continuous compact Lipschitz linear
+statistics, with their local first-moment bounds), and preserving square
+UI by an enlarged window. A diagonal choice in \(L,b\) gives finite
+prototypes with periods \(p_j\to\infty\) whose weak laws converge to
+\(X\) and squared counts are UI. Explicitly include increasing finite
+lists of countably determining local tests and tail tests at all fixed
+integer thresholds, for bounded windows with rational endpoints. Uniform
+integrability of the tiled laws then transfers to the selected sequence
+by taking thresholds after the limsup. Even if \(X\) has multiplicities,
+each finite prototype can be made simple by shifting its points by
+pairwise generic amounts less than \(1/j\) in unfolded units; a larger
+fixed interval dominates the counts and local Lipschitz tests are
+unaffected in the limit.
+
+At every sufficiently large desired cardinality \(d\), choose a
+prototype with \(j=j(d)\to\infty\) slowly and \(p_j=o(\sqrt d)\). Repeat
+its full period \(\lfloor d/p_j\rfloor\) times. Fill the leftover length
+and cardinality \(d\bmod p_j\) by a unit-spaced grid on that short
+interval, avoiding exact seam collisions. A uniform origin sees this
+last partial period with probability \(o(1)\) on compact windows; even
+the worst single altered seam contributes \(O_R(p_j^2/d)=o(1)\) to local
+square averages, and the regular filler itself has bounded counts. Thus
+this gives a regular \(d\)-angle bulk. It can be dilated from period
+\(d\) to any \(P\) with \(P/d\to1\), preserving all the claimed limits.
+By weak convergence with UI, its raw pair measures converge vaguely to
+\(\gamma_X\), using (2) with \(2T\) larger than the support and dividing
+on that support by \(q_T>0\).
+
+For a fixed finite sum \(D_0=\sum_{\ell=1}^k\mu_\ell*\check\mu_\ell\)
+take each cloud positive atomic first; their positions lie in a bounded
+interval. In a long cell of unfolded length \(P\), plant approximately
+\(\sqrt P\,a\) particles for an atom of weight \(a\), rounding to a
+nearest integer. Make all planted positions distinct by an \(o(1)\)
+perturbation in unfolded units. Divide the empirical plant measures by
+\(\sqrt P\): on each original compact they converge weakly to the
+respective cloud, so their normalized within-cloud pair measures
+converge to its autocorrelation. Put the different clouds
+macroscopically apart, for example at \(\ell P/(k+1)\), and also permit
+one common translation modulo \(P\). Distances between different clouds
+tend to infinity on the circle, so cross terms disappear on all compact
+displacement tests. The total plant population \(u=O_{D_0}(\sqrt P)\)
+has vanishing first intensity. In the rest use a regular bulk of size
+\(d\) with \(d/P\to1\); the exact size will be chosen below. For each
+fixed nonnegative compact test \(|f|\), the average over the global
+planting translation of the bulk-to-plant cross mass is at most
+\(du\,\|f\|_1/P^2=o(1)\) per orientation by direct integration. A
+diagonal deterministic choice (first control positive cutoffs of a
+compact exhaustion, then enlarge it) makes all these positive cross
+masses vanish, and avoids the finitely many exact collisions. The
+combined full raw pair limit is therefore \(\gamma_X+D_0\). Under the
+common origin, insertion costs \(O_R(u/P)=o(1)\) for any bounded local
+window. The procedure works also for an empty cloud.
+
+For an arbitrary \(D\in\mathcal C\), choose a sequence of positive
+atomic cloud sums approaching it vaguely. This passage is sequential:
+nonnegative Radon measures on the line are metrizable for vague
+convergence, and atomic approximations of each compact cloud and its
+autocorrelation are immediate. Successively use each fixed family
+sufficiently far out in \(P\) so that a growing countable test list for
+weak configurations and vague pair measures has vanishing error and
+\(u/P\to0\), retaining previous tests. Include a smooth cutoff above the
+unit difference interval and its translates when selecting stages. The
+resulting bounded local pair mass, or directly
+\(\mathbb EC_{N,0}^2=\gamma_N(q)\), guarantees a uniform local
+second-moment bound. This slow diagonalization is essential; a universal
+growth rate of the planted mass or diameters for an arbitrary prescribed
+cone element is not asserted.
+
+To keep the exact native constraints, use here the elementary prefix and
+determinant correction of the single resonant phase-cycle theorem. Its
+details relevant to this realization are as follows. TRACE113 gives
+\(|\operatorname{Tr}U^h|\le N^{1/4}\) through
+\(H=\lfloor c\log N\rfloor\) for small \(c\). Let \(J\) be the first
+\(41\)-power above \(H\), \(P=N/J\). Reserve a multiple \(r\) of \(J\)
+of order \((N^{1/4}+H+1)(H+1)^3=o(\sqrt N)\), with large enough
+constant. Put \(d=P-r/J-u\) bulk points in the constructed cell and
+repeat it identically in all \(J\) sectors. This gives exactly the
+cell's weak local law and reduced pair measure (periodic unfolding is
+literally the same), zero traces for all nonmultiples of \(J\), hence an
+entirely zero initial prefix. In increasing order \(h\), match the
+desired residual \(R_h\) with at most \(|R_h|+6h\) new points, paired
+regular \(h\)-gons with freely chosen orientations: any complex number
+of modulus less than \(2q\) is a sum of \(q\) open-disk vectors of
+modulus less than two, each of which is a sum of two unit phases. Take
+\(q=\lfloor|R_h|/(2h)\rfloor+3\). No lower positive moment changes; only
+proper divisor indices previously affected degree \(h\). Inductively the
+\(h\) th population is at most \(24(N^{1/4}+H+1)h^2\), since
+\(\sum_{l\ge2}l^{-2}<0.65\). Two leftover polygons of degrees above
+\(H\) tune the determinant, without changing these traces. All old and
+new points can remain simple: in each decomposition use \(q\ge3\)
+interior vectors, varying two to hold their sum fixed while holding a
+third fixed, avoiding finitely many coincidence conditions on the
+orientations; the two determinant filler angles retain a nonzero
+opposite-slope freedom. The regular parts of §2 are already simple; cell
+boundaries may be chosen at nonpoints.
+
+The reserved correction contributes \(o(1)\) to the count-square of any
+bounded window since its square is bounded by \(r\) times its count and
+its first mean is \(O_R(r/N)\). Cross contributions with the other local
+counts are \(o(1)\) by Cauchy and the bounded local second moment of the
+selected array. Its effect on weak observations is \(o(1)\) by first
+moments. Hence no new quadratic defect is introduced. Both spectra have
+Haar macroscopic limits, the new one by \(J\) repetitions plus
+\(r=o(N)\) edits, and the actual one by its fixed trace bounds. Matching
+their sorted angles, uniformly close because both distribution functions
+approach the uniform continuous CDF, assigns the comparison to exactly
+the true eigenvectors while changing operator norm by \(o(1)\). The
+exact bare \(M_N\) is untouched. Thus the restrictions coexist with the
+\emph{full} stated defect profile, not only finitely many measurements.
+Without a physical prefix requirement the same realization uses a single
+cell of length \(N\) and no reserved points, at arbitrary integer
+dimensions.
+
+\subsection{3. Complete periodic-motif criterion and an explicit signed
+native
+test}\label{hilbert30:2380:complete-periodic-motif-criterion-and-an-explicit-signed-native-test}
+
+For \(q\ge1\) fix an even real \(q\)-periodic list
+\((c_j)_{j\in\mathbb Z}\) and the comb
+\(D_c=\sum_{m\in\mathbb Z}c_m\delta_m\). Then
+\[D_c\in\mathcal C \quad\Longleftrightarrow\quad
+      [c_{i-j}]_{0\le i,j<q}\ \text{is a completely positive real matrix}.          \tag{3}\]
+Here completely positive means a finite sum \(aa^{\mathsf T}\) with all
+coordinates of \(a\) nonnegative, not a quantum-channel property. For
+any compact nonnegative functions \(f_i\), the matrices with entries
+\(D(f_i*\check f_j)\) are completely positive for every
+\(D\in\mathcal C\). For one cloud they are Gram integrals of the
+nonnegative vectors with coordinates \(\int f_i(x-y)d\mu(y)\), up to
+simultaneous reflection (the autocorrelation is even). The
+finite-dimensional cone is closed: its trace-one section is the convex
+hull of \(aa^{\mathsf T}\) for \(a\ge0\), \(\|a\|=1\), a compact set in
+finite dimensions; by finite-dimensional convexity finite sums suffice.
+Taking disjointly centered translates \(f_i(x)=f(x-i)\) of one nonzero
+nonnegative continuous bump with support of width less than \(1/2\)
+gives \(\|f\|_2^2[c_{i-j}]\) for \(D_c\). Conversely write the matrix in
+(3) as \(\sum_\ell a_\ell a_\ell^{\mathsf T}\). By averaging over all
+simultaneous cyclic translations of both indices,
+\[c_t=q^{-1}\sum_\ell\sum_{j=0}^{q-1}a_{\ell,j}a_{\ell,j+t\bmod q}.\]
+For each \(\ell\), repeat its weighted positive motif
+\(\sum_j a_{\ell,j}\delta_j\) at periods \(qv\), \(-R\le v\le R\), and
+divide by \(\sqrt{q(2R+1)}\). On every fixed finite displacement set,
+only \(O(1)\) out of \(2R+1\) boundary copies are lost. The sum of the
+compact motif autocorrelations tends vaguely to \(D_c\). This proves
+(3).
+
+An explicit sharp illustration is \(q=5\), \(c_0=1\),
+\(c_{\pm1}=b\ge0\), \(c_{\pm2}=0\). Both \(D_c\) and its Fourier
+transform are nonnegative if and only if \(0\le b\le(\sqrt5-1)/2\): at
+\(n/5\) the Fourier mass is \([1+2b\cos(2\pi n/5)]/5\). But the
+\textbf{actual realizability threshold} is exactly \(b=1/2\). For
+\(b\le1/2\), the motif is the sum of \((1-2b)\) times the singleton
+autocorrelation and \(b\) times the two-neighbor autocorrelation,
+periodically repeated and normalized as in (3). For \(b>1/2\) apply the
+real symmetric pentagon matrix \(H\) with diagonal \(+1\),
+nearest-neighbor entries \(-1\) on the five-cycle, and remaining entries
+\(+1\). For \(v_i\ge0\),
+\[v^{\mathsf T}Hv=(\sum_i v_i)^2-4\sum_i v_i v_{i+1}\ge0.\] Subtract the
+minimum \(t\) of the coordinates. This adds back the nonnegative terms
+\(2t\sum_i(v_i-t)+5t^2\). Rotate the remaining five-tuple to
+\((a,b',c,d,0)\); its form is \((a+c-b'-d)^2+4ad\ge0\). But
+\(H:[c_{i-j}]=5-10b\), ruling out, for example, \(b=3/5\) despite strict
+positive Fourier coefficients and nonnegative spatial coefficients. The
+pentagon matrix and the strict gap between the finite matrix cones are
+classical; their role here is a sharp spectral-defect feasibility and
+nonnative realization test.
+
+For an actual fixed spectrum let \(f\) be a real nonnegative smooth
+compact test and \(Y_i=\langle f(\cdot-i),X_N\rangle\),
+\(i=0,\ldots,4\). For weak Sine alone, nonnegativity and continuity of
+\(Y^{\mathsf T}HY\) give
+\[\begin{gathered}
+\liminf_N \int |\widehat f(t)|^2 h(t)\,d\sigma_N(t)
+    \ \ge\ \int |\widehat f(t)|^2 h(t)\,d\sigma_{\rm sine}(t), \\
+ h(t)=\left|\sum_{j=0}^4 e^{2\pi ijt}\right|^2
+             -4\{4\cos(2\pi t)+\cos(8\pi t)\}.
+\end{gathered} \tag{4}\]
+Fourier series and (4) of the single resonant detector give the identity
+at finite \(N\), including both orientations of each edge. At \(t=0\)
+the weight multiplier is \(5\), whereas at \(t=1/5\) it is
+\(-20\cos(2\pi/5)<0\); choose, for example, a small positive bump with
+\(\widehat f(1/5)\ne0\). Lower semicontinuity here is on \emph{quadratic
+observables of nonnegative counts}, not on frequency weights of fixed
+sign. It needs no UI and no a priori boundedness of the second moments
+of the array. This does not evaluate the particular native signed
+\(-4/3\) or prove weak Sine.
+
+\textbf{Context and priority.} General realizability of specified first
+and second correlations of a point process is a distinct classical
+truncated moment problem; see T. Kuna, J. L. Lebowitz and E. R. Speer,
+Ann. Appl. Probab. 21 (2011),
+\href{https://doi.org/10.1214/10-AAP703}{DOI}. Complete positivity in
+translation-invariant geometric correlation problems is established,
+e.g.~E. DeCorte, F. M. de Oliveira Filho and F. Vallentin,
+\href{https://arxiv.org/abs/1804.09099}{arXiv:1804.09099}. We do not
+claim priority for those cones, finite pentagon witnesses, or
+point-process diffraction. The precise result above is the missing
+\emph{recession profile under a specified weak background and a single
+common origin}, its necessity and simultaneous deterministic realization
+with exact native data, not a characterization of the background
+processes themselves. TRACE365 and the single resonant phase-cycle
+detector establish lower and scalar completion criteria, not the full
+cone or its periodic-motif classification.
+\endgroup
