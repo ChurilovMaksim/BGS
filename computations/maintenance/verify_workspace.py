@@ -253,6 +253,15 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_translation_invariant_dpp_cubic_ward',
+    'verify_stationary_dpp_magnetic_gauge',
+    'verify_stationary_operator_dpp_continuous_gauge',
+    'verify_stationary_hermitian_diagonal_poisson',
+    'verify_explicit_blaschke_profile_and_integer_products',
+    'verify_positive_ratio_matched_compensation',
+    'verify_native_positive_integer_blaschke_ward',
+    'verify_native_integer_schur_zero_atom_sine_edge',
+    'verify_marked_ward_fixed_ratio_unmatched',
     'verify_paired_height_ward_localization',
     'verify_bounded_ward_mixture_pair_pin',
     'verify_bounded_degree_unmatched_tail',

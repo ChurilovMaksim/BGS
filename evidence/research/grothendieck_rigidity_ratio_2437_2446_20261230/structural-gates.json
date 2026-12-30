@@ -1,0 +1,380 @@
+{
+  "gates": [
+    {
+      "name": "repository",
+      "command": [
+        "python",
+        "computations/verification/repository_audit.py"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "197d1403b25a79462793357cd5700c87217b146eb72d193c7bf74f810018461c",
+      "output_tail": "PASS check_canonical_identity\nPASS check_required\nPASS check_retired_julia\nPASS check_archive_contract\nPASS check_manuscript_surface\nPASS check_workflows\nPASS check_maintenance_surface\nPASS check_cpp_coverage\nPASS check_lean_coverage\nPASS check_bilingual_readmes\nPASS check_active_markdown_links\nPASS repository_audit\n"
+    },
+    {
+      "name": "scientific",
+      "command": [
+        "python",
+        "computations/verification/scientific_registry_audit.py"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "d144d8461e8452649bccb7b4bdfad0a188278254556138b85813dc56845bd253",
+      "output_tail": "scientific-registry-audit: OK (2383 claims, 182 external dependencies)\n"
+    },
+    {
+      "name": "text",
+      "command": [
+        "python",
+        "computations/verification/text_control_audit.py"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "1a42505db00fd87b236024ac4a4552838336183bf3a8474b65c43ce47017b0d0",
+      "output_tail": "Maintained-text C0/UTF-8 audit passed (binary/evidence/archive/papers excluded).\n"
+    },
+    {
+      "name": "bibliography",
+      "command": [
+        "python",
+        "computations/verification/bibliographic_metadata_audit.py",
+        "--self-test"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "c2834b5fbf6e26bef95848fadb6522e948651b17a60642978a603901534ee4a0",
+      "output_tail": "e_translation': 1, 'verified_degree_hypothesis_only': 1, 'verified_finite_kernel_translation': 1, 'verified_spatial_ergodicity_application': 1, 'verified_source_application_scoped': 7, 'verified_attribution_or_law_identification': 4, 'verified_application_scoped_local_box': 1, 'verified_imported_coherent_projector_and_boundary_application': 1, 'verified_imported_generalized_emi_body_application': 1, 'scoped-reviewed-input-or-prior-formula': 7, 'scoped-review-carried-forward': 6, 'primary-source-hypotheses-checked': 6, 'verified_application_reviewed_in_note': 2, 'verified_application_scoped_primary_author_version': 1, 'verified_application_scoped_alternative_original': 1, 'verified_application_with_supplementary_primary_theorem': 1, 'author_and_referee_checked_application': 4, 'verification_pending_in_project': 1, 'scoped_application_checked': 80, 'verified_application_via_registered_alternative': 2}\nNON-CLAIM: metadata agreement and locator hits do not establish theorem applicability.\n"
+    },
+    {
+      "name": "link",
+      "command": [
+        "python",
+        "computations/maintenance/audit_manuscript_references.py",
+        "--check",
+        "--strict-labels"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "7173b6db9fb55257bc2a50ffbea003d59c0c1dcd9d72cbbafc3df82c5bbe3c88",
+      "output_tail": "{\n  \"root\": \"manuscript/BGS_unified.tex\",\n  \"input_files\": 176,\n  \"visited_files\": 177,\n  \"cited_keys\": 82,\n  \"bibliography_keys\": 115,\n  \"labels\": 5206,\n  \"references\": 1829,\n  \"unresolved_labels\": [],\n  \"duplicate_labels\": [],\n  \"errors\": []\n}\n"
+    },
+    {
+      "name": "render_registry",
+      "command": [
+        "python",
+        "computations/maintenance/render_claim_registry.py",
+        "--check"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "ca57b079e313b85e314f167b8b2784cc10aadcdf7ec672b35a78d9065ad3dc5a",
+      "output_tail": "claim-registry-render: OK\n"
+    },
+    {
+      "name": "render_atlas",
+      "command": [
+        "python",
+        "computations/maintenance/render_research_views.py",
+        "--check"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "77d8f3f326c3a4c06c05f9e6a853324a9dc2cdf600821ce85a2ab0f3638e6683",
+      "output_tail": "Research navigation views synchronized\n"
+    },
+    {
+      "name": "render_results",
+      "command": [
+        "python",
+        "computations/maintenance/render_results.py",
+        "--check"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "a91233605418c179587c5f70dd78809b14cc1585911359a16e9be8fc834ad7dc",
+      "output_tail": "results-render: OK\n"
+    },
+    {
+      "name": "render_status",
+      "command": [
+        "python",
+        "computations/maintenance/render_status.py",
+        "--check"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "c13d82bc335c4b8ca33961a4e133fd64824209af734e8257b816d8e74bce78b0",
+      "output_tail": "status-render: OK\n"
+    },
+    {
+      "name": "render_appendix",
+      "command": [
+        "python",
+        "computations/maintenance/render_appendix_a.py",
+        "--check"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "4ce73b828e9d4f920320281eb177240ed42317a4dceb16adfe5c45147ba23599",
+      "output_tail": "appendix-a: OK\n"
+    },
+    {
+      "name": "render_scope",
+      "command": [
+        "python",
+        "computations/maintenance/render_manuscript_scope.py",
+        "--check"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "00a225714fb1b946a8433617f974680d28d0545541f7204686db8ca9d6f573a2",
+      "output_tail": "manuscript-scope: OK (2383 claims)\n"
+    },
+    {
+      "name": "render_errata",
+      "command": [
+        "python",
+        "computations/maintenance/render_errata.py",
+        "--check"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "4c0cee0495ac114569d0dc29c4b2d2ffec590d0b532696fa296de85e50e96efc",
+      "output_tail": "errata-render: OK\n"
+    },
+    {
+      "name": "render_bibliography",
+      "command": [
+        "python",
+        "computations/maintenance/render_bibliography.py",
+        "--check"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "ea588207ecb962b9313dfaaeb55bbf2b12d7a3439a73d8891c798b7e64fbaeed",
+      "output_tail": "bibliography-render: OK\n"
+    },
+    {
+      "name": "own_assets",
+      "command": [
+        "python",
+        "computations/maintenance/tests/test_hilbert_signed_defect_sources.py"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "f3874f1bc83a634fd04abbf35e717328a24a73dc1cffe20a6972ccd456a246ac",
+      "output_tail": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.046s\n\nOK\n"
+    },
+    {
+      "name": "jensen_physical_assets",
+      "command": [
+        "python",
+        "computations/maintenance/tests/test_hilbert_jensen_physical_sources.py"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "deb0c67af64f9caddf45fad3e31d327e93d33d56d9a219d3a5ea9a3963db4d7a",
+      "output_tail": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.055s\n\nOK\n"
+    },
+    {
+      "name": "general_frontier_assets",
+      "command": [
+        "python",
+        "computations/maintenance/tests/test_hilbert_general_frontier_sources.py"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "0fcc5ea8e9006bc32723a78a9c62e42ff1fbec46be798ae5fe7af01aeba2dc52",
+      "output_tail": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.058s\n\nOK\n"
+    },
+    {
+      "name": "physical_fusion_assets",
+      "command": [
+        "python",
+        "computations/maintenance/tests/test_hilbert_physical_fusion_sources.py"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "deb0c67af64f9caddf45fad3e31d327e93d33d56d9a219d3a5ea9a3963db4d7a",
+      "output_tail": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.055s\n\nOK\n"
+    },
+    {
+      "name": "unmeasured_assets",
+      "command": [
+        "python",
+        "computations/maintenance/tests/test_hilbert_unmeasured_secular_signed_sources.py"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "b623fbf0a59cd818607a4b0a03a31c2b1977374cbbc8fce638eca7146c4ba9f2",
+      "output_tail": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.039s\n\nOK\n"
+    },
+    {
+      "name": "recovered_assets",
+      "command": [
+        "python",
+        "computations/maintenance/tests/test_hilbert_recovered_dirac_sources.py"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "d3e71e6369c2ee2914dd522d60ac70a106429d6e8d9ec0089d14a1c1f065633f",
+      "output_tail": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.046s\n\nOK\n"
+    },
+    {
+      "name": "grand_assets",
+      "command": [
+        "python",
+        "computations/maintenance/tests/test_hilbert_grand_balanced_sources.py"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "36d7c32410ab66da4215b901ba34bb3468aff3e84f9230d15d578884db30de87",
+      "output_tail": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.106s\n\nOK\n"
+    },
+    {
+      "name": "previous_assets",
+      "command": [
+        "python",
+        "computations/maintenance/tests/test_dirac_scalar_sources.py"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "1017502206d359ce512b33b59dbe18aa3bdb791593db0c182199256df24ecd29",
+      "output_tail": "...\n----------------------------------------------------------------------\nRan 3 tests in 1.038s\n\nOK\n"
+    },
+    {
+      "name": "preservation_wave2",
+      "command": [
+        "python",
+        "computations/maintenance/tests/test_wave2_promoted_review_amendments.py"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output_tail": ""
+    },
+    {
+      "name": "frozen",
+      "command": [
+        "python",
+        "computations/maintenance/tests/test_frozen_packets.py"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "abe49a83c0e065d1faf5acd98c38b9f128f4757c62b5bc84823900e4c6e2a9a7",
+      "output_tail": "......\n----------------------------------------------------------------------\nRan 6 tests in 6.225s\n\nOK\n"
+    },
+    {
+      "name": "recovered_hilbert_own_assets",
+      "command": [
+        "python",
+        "computations/maintenance/tests/test_grothendieck_recovered_hilbert_sources.py"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "6e90f96b5d05bd23b23201c9a761778f89ce1c52ec2079ec5765f547c4612183",
+      "output_tail": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.058s\n\nOK\n"
+    },
+    {
+      "name": "external_epoch",
+      "command": [
+        "python",
+        "computations/maintenance/tests/test_external_epoch_preservation.py"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "c1a1842884611888cc695b86ee901a35ac1140c86d7b973c24afb49ec542f9d7",
+      "output_tail": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 1.767s\n\nOK\n"
+    },
+    {
+      "name": "assertion_static",
+      "command": [
+        "python",
+        "computations/maintenance/assertion_policy.py"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "86b7692d1575dc81f05107ac7d8c7b56e4edfb0d17e13e9ffe00cb3de3c9cc2c",
+      "output_tail": "Assertion-entry static coverage passed (not a mathematical certificate).\n"
+    },
+    {
+      "name": "reviewed_root_discovery",
+      "command": [
+        "python",
+        "computations/maintenance/tests/test_reviewed_root_workspace_coverage.py"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "f732d67f2dfa5593142cff2ad3835e62fef76063e24eb37a3983c903b2430524",
+      "output_tail": "..\n----------------------------------------------------------------------\nRan 2 tests in 4.375s\n\nOK\n"
+    },
+    {
+      "name": "frozen_cli",
+      "command": [
+        "python",
+        "computations/maintenance/frozen_packets.py",
+        "--check"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "523b8ca7883c579fb76a765f0a22490e38e05d7d5cf4ae76d1bc7265741347b3",
+      "output_tail": "frozen-packets: OK (39 packet directories, 368 registered files, all byte-identical and exempt)\n"
+    },
+    {
+      "name": "own_recovered_assets",
+      "command": [
+        "python",
+        "computations/maintenance/tests/test_grothendieck_own_recovered_sources.py"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "8d0d0be1f624d9d3eaf7f4e9b7dbee932bcc31395feb72ca4d4af5a46b97c1a7",
+      "output_tail": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.067s\n\nOK\n"
+    },
+    {
+      "name": "ward_energy_assets",
+      "command": [
+        "python",
+        "computations/maintenance/tests/test_grothendieck_ward_energy_sources.py"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "a51deb963dc74776d322d29298792906eebf3afc14c51425b9a4a7aa079a6974",
+      "output_tail": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.109s\n\nOK\n"
+    },
+    {
+      "name": "positive_ratio_assets",
+      "command": [
+        "python",
+        "computations/maintenance/tests/test_grothendieck_positive_ratio_sources.py"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "aca8c657ea111430fb2217404e4716fc390363aa1b7ad50f3f36990b25893dc8",
+      "output_tail": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.101s\n\nOK\n"
+    },
+    {
+      "name": "bounded_ward_mixture_assets",
+      "command": [
+        "python",
+        "computations/maintenance/tests/test_grothendieck_bounded_ward_mixture_sources.py"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "80d34249e15c264ee89a600874f2ebbfd30d84d067cda5d7360bf22910da27e0",
+      "output_tail": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.132s\n\nOK\n"
+    },
+    {
+      "name": "rigidity_ratio_assets",
+      "command": [
+        "python",
+        "computations/maintenance/tests/test_grothendieck_rigidity_ratio_sources.py"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "f2c046dea655c9e0787931ab20890857dd655f9ec9728e7d663b3d4eedd78f5a",
+      "output_tail": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.097s\n\nOK\n"
+    }
+  ],
+  "scope": "Fresh complete scoped structural/deterministic/source/guard discovery checks. Hosted CI and scientific proof review are separate."
+}

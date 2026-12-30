@@ -267,6 +267,8 @@ GROTH_POSITIVE_TEX = "manuscript/unified_sections/grothendieck_positive_ratio_24
 GROTH_POSITIVE_RANGE = frozenset(range(2419,2430))
 GROTH_MIXTURE_TEX = "manuscript/unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex"
 GROTH_MIXTURE_RANGE = frozenset(range(2430,2437))
+GROTH_RIGIDITY_TEX = "manuscript/unified_sections/grothendieck_rigidity_ratio_2437_2446.tex"
+GROTH_RIGIDITY_RANGE = frozenset(range(2437,2447))
 
 
 def winding_w6_anchors(root: Path, previous: str = FRONTIER_TEX, chapter: str = WINDING_W6_TEX) -> set[int]:
@@ -331,6 +333,7 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
     hilbert_general_frontier_numbers = None
     hilbert_jensen_physical_numbers = None
     hilbert_signed_defect_numbers = None
+    groth_rigidity_numbers = None
     groth_mixture_numbers = None
     groth_positive_numbers = None
     groth_ward_numbers = None
@@ -664,6 +667,12 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
                 chain = (FRONTIER_TEX,WINDING_W6_TEX,ITINERARY_W6_TEX,CURVATURE_W6_TEX,CHARGE_ENTROPY_TEX,CHARGE_ACTIVATION_TEX,SWITCHING_TEX,RARE_HISTORY_TEX,TURNING_PRESSURE_TEX,RECOVERED_STAGE11_TEX,HILBERT_RESUMED_TEX,HILBERT_THIRD_TEX,HILBERT_FOURTH_TEX,HILBERT_FIFTH_TEX,HILBERT_SIXTH_TEX,HILBERT_SEVENTH_TEX,HILBERT_EIGHTH_TEX,HILBERT_NINTH_TEX,DIRAC_RESUMED_TEX,DIRAC_SECOND_TEX,DIRAC_THIRD_TEX,DIRAC_FOURTH_TEX,DIRAC_FIFTH_TEX,DIRAC_SIXTH_TEX,DIRAC_SEVENTH_TEX,DIRAC_EIGHTH_TEX,VOID_PROFILE_TEX,RECOVERED_DIRAC_SINGLE_TEX,DIRAC_LATE_TEX,DIRAC_NIGHT_TEX,DIRAC_COMPENSATION_TEX,DIRAC_GLOBAL_TEX,DIRAC_CRITICAL_TEX,DIRAC_ORDER_ONE_TEX,DIRAC_MARK_TEX,DIRAC_AUTOMATON_TEX,DIRAC_FULL_PAIR_TEX,DIRAC_LOSSLESS_TEX,DIRAC_SCALAR_TEX,HILBERT_RECOVERED_TEX,HILBERT_GRAND_TEX,HILBERT_UNMEASURED_TEX,HILBERT_PHYSICAL_FUSION_TEX,HILBERT_GENERAL_FRONTIER_TEX,HILBERT_JENSEN_PHYSICAL_TEX,HILBERT_SIGNED_DEFECT_TEX,GROTH_RECOVERED_HILBERT_TEX,GROTH_OWN_RECOVERED_TEX,GROTH_WARD_TEX,GROTH_POSITIVE_TEX,GROTH_MIXTURE_TEX)
                 for previous,chapter in zip(chain,chain[1:]):groth_mixture_numbers=winding_w6_anchors(ROOT,previous,chapter)
             if GROTH_MIXTURE_TEX not in row['manuscript'] or i not in groth_mixture_numbers:fail(f'{cid}: Grothendieck bounded Ward mixture frontier lacks its own inline manuscript anchor')
+            continue
+        if i in GROTH_RIGIDITY_RANGE:
+            if groth_rigidity_numbers is None:
+                chain = (FRONTIER_TEX,WINDING_W6_TEX,ITINERARY_W6_TEX,CURVATURE_W6_TEX,CHARGE_ENTROPY_TEX,CHARGE_ACTIVATION_TEX,SWITCHING_TEX,RARE_HISTORY_TEX,TURNING_PRESSURE_TEX,RECOVERED_STAGE11_TEX,HILBERT_RESUMED_TEX,HILBERT_THIRD_TEX,HILBERT_FOURTH_TEX,HILBERT_FIFTH_TEX,HILBERT_SIXTH_TEX,HILBERT_SEVENTH_TEX,HILBERT_EIGHTH_TEX,HILBERT_NINTH_TEX,DIRAC_RESUMED_TEX,DIRAC_SECOND_TEX,DIRAC_THIRD_TEX,DIRAC_FOURTH_TEX,DIRAC_FIFTH_TEX,DIRAC_SIXTH_TEX,DIRAC_SEVENTH_TEX,DIRAC_EIGHTH_TEX,VOID_PROFILE_TEX,RECOVERED_DIRAC_SINGLE_TEX,DIRAC_LATE_TEX,DIRAC_NIGHT_TEX,DIRAC_COMPENSATION_TEX,DIRAC_GLOBAL_TEX,DIRAC_CRITICAL_TEX,DIRAC_ORDER_ONE_TEX,DIRAC_MARK_TEX,DIRAC_AUTOMATON_TEX,DIRAC_FULL_PAIR_TEX,DIRAC_LOSSLESS_TEX,DIRAC_SCALAR_TEX,HILBERT_RECOVERED_TEX,HILBERT_GRAND_TEX,HILBERT_UNMEASURED_TEX,HILBERT_PHYSICAL_FUSION_TEX,HILBERT_GENERAL_FRONTIER_TEX,HILBERT_JENSEN_PHYSICAL_TEX,HILBERT_SIGNED_DEFECT_TEX,GROTH_RECOVERED_HILBERT_TEX,GROTH_OWN_RECOVERED_TEX,GROTH_WARD_TEX,GROTH_POSITIVE_TEX,GROTH_MIXTURE_TEX,GROTH_RIGIDITY_TEX)
+                for previous,chapter in zip(chain,chain[1:]):groth_rigidity_numbers=winding_w6_anchors(ROOT,previous,chapter)
+            if GROTH_RIGIDITY_TEX not in row['manuscript'] or i not in groth_rigidity_numbers:fail(f'{cid}: Grothendieck stationary DPP and signed projected Ward frontier lacks its own inline manuscript anchor')
             continue
         if i >= FRONTIER_START and (FRONTIER_TEX not in row["manuscript"] or i not in numbers):
             fail(f"{cid}: proved recent frontier claim lacks an inline manuscript anchor")

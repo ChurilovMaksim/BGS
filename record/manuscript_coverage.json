@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "403f2fff31bdfebe37277ecf4c3dc7b7db27c527f50317dfb17999e0c5ccc176",
+  "registry_sha256": "daceb179b1c54045c0b88c873dec39203fee1e3866378e9cb90f55189119b62f",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -113,6 +113,7 @@
     "manuscript/unified_sections/grothendieck_ward_energy_2407_2418.tex",
     "manuscript/unified_sections/grothendieck_positive_ratio_2419_2429.tex",
     "manuscript/unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex",
+    "manuscript/unified_sections/grothendieck_rigidity_ratio_2437_2446.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -180,15 +181,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2373,
-    "claim_sources": 2132,
-    "claims_with_prose_locator": 2234,
+    "claims": 2383,
+    "claim_sources": 2142,
+    "claims_with_prose_locator": 2244,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 56,
-    "claims_with_either_locator": 2373,
+    "claims_with_either_locator": 2383,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3311,
-    "topic_paths_without_direct_registered_claim": 1190
+    "maintained_topic_paths": 3331,
+    "topic_paths_without_direct_registered_claim": 1200
   },
   "claims": [
     {
@@ -239,6 +240,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 2078
+        },
+        {
+          "tex": "unified_sections/grothendieck_rigidity_ratio_2437_2446.tex",
+          "line": 767
         },
         {
           "tex": "unified_sections/november_fixed_map_continuation.tex",
@@ -5349,6 +5354,10 @@
           "line": 126422
         },
         {
+          "tex": "unified_sections/grothendieck_rigidity_ratio_2437_2446.tex",
+          "line": 767
+        },
+        {
           "tex": "unified_sections/november_fixed_map_continuation.tex",
           "line": 107
         },
@@ -9072,6 +9081,14 @@
         {
           "tex": "unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex",
           "line": 214
+        },
+        {
+          "tex": "unified_sections/grothendieck_rigidity_ratio_2437_2446.tex",
+          "line": 427
+        },
+        {
+          "tex": "unified_sections/grothendieck_rigidity_ratio_2437_2446.tex",
+          "line": 489
         },
         {
           "tex": "unified_sections/november_fixed_map_continuation.tex",
@@ -50812,6 +50829,10 @@
         {
           "tex": "unified_sections/dirac_aligned_graded_far_lossless_gap_2329_2334.tex",
           "line": 605
+        },
+        {
+          "tex": "unified_sections/grothendieck_rigidity_ratio_2437_2446.tex",
+          "line": 666
         }
       ],
       "primary_source_locators": [
@@ -53846,6 +53867,22 @@
         {
           "tex": "unified_sections/grothendieck_positive_ratio_2419_2429.tex",
           "line": 362
+        },
+        {
+          "tex": "unified_sections/grothendieck_rigidity_ratio_2437_2446.tex",
+          "line": 527
+        },
+        {
+          "tex": "unified_sections/grothendieck_rigidity_ratio_2437_2446.tex",
+          "line": 529
+        },
+        {
+          "tex": "unified_sections/grothendieck_rigidity_ratio_2437_2446.tex",
+          "line": 557
+        },
+        {
+          "tex": "unified_sections/grothendieck_rigidity_ratio_2437_2446.tex",
+          "line": 566
         }
       ],
       "primary_source_locators": [
@@ -110280,6 +110317,455 @@
       ],
       "registered_boundary": "For the literal original zero-twist 41-power tower, bounded marked Ward residual limits and just one fixed two-interior-radius first triangular projected unmatched determinant-ratio one-sided limsup at most zero imply full weak Sine2 at the actual pin. The exact finite reflected matching benchmark supplies the one bounded convex density pin. This avoids separate all-order unmatched evaluation: those higher projected grouped signed sums follow from the weak conclusion and exact full projected matching. No native marked limits or single signed upper is proved; canonical unbounded pair value still requires UI.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2437",
+      "state": "proved",
+      "title": "Sharp single-width cubic Ward rigidity and optimal stability for translation-invariant determinantal processes",
+      "source": "mathematics/fixed-map/registration_trace_2437.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_rigidity_ratio_2437_2446.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_rigidity_ratio_2437_2446.tex",
+          "line": 6
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2417",
+        "BGS-TRACE-2425",
+        "BGS-TRACE-2434"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/finite_replay.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/canonical_render.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/README.md",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/audits/audit_coherent_blaschke_integer_zero_atom_and_cubic_quantile.md",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/translation-invariant-dpp-cubic-ward-manifest/manifest.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/translation-invariant-dpp-cubic-ward-manifest/translation_invariant_dpp_cubic_ward_assertion_guards.txt",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/translation-invariant-dpp-cubic-ward-manifest/translation_invariant_dpp_cubic_ward_checks.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/translation-invariant-dpp-cubic-ward-manifest/translation_invariant_dpp_cubic_ward_lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_translation_invariant_dpp_cubic_ward.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/TranslationInvariantDppCubicWardFinite.lean"
+      ],
+      "registered_boundary": "For every stationary intensity-one Hermitian convolution DPP with measurable symbol in [0,1] of integral one, a single positive Poisson cubic expectation has the exact minimum 1+3/(2a^2), equality iff a translated unit interval projection (Sine2). Ordered quantile excess gives sharp square-root symbol L1 stability and corresponding compact Laplace stability. No assumption or proof that literal native weak limits are DPPs.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2438",
+      "state": "proved",
+      "title": "Stationarity of a continuous Hermitian DPP forces magnetic gauge normal form and sharp scalar pair rigidity on the line",
+      "source": "mathematics/fixed-map/registration_trace_2438.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_rigidity_ratio_2437_2446.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_rigidity_ratio_2437_2446.tex",
+          "line": 76
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2437",
+        "BGS-TRACE-2431"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/finite_replay.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/canonical_render.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/README.md",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/audits/audit_stationary_hermitian_dpp_magnetic_translation_normal_form.md",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/stationary-dpp-gauge-manifest/groth-next/gauge/gauge-finite.txt",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/stationary-dpp-gauge-manifest/groth-next/gauge/gauge-guard-O.txt",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/stationary-dpp-gauge-manifest/groth-next/gauge/gauge-guard-OO.txt",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/stationary-dpp-gauge-manifest/groth-next/gauge/gauge-guard-env.txt",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/stationary-dpp-gauge-manifest/groth-next/gauge/gauge-lean.txt",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/stationary-dpp-gauge-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_stationary_dpp_magnetic_gauge.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeStationaryDPPGaugeFinite.lean"
+      ],
+      "registered_boundary": "For every stationary continuous Hermitian positive-contraction DPP on Euclidean space, all cycle holonomies are recovered along connected translations and a continuous scalar gauge puts the kernel in magnetic convolution form with a real alternating bilinear form. In dimension one stationarity forces convolution up to gauge, and a single positive pair Poisson expectation minimizes uniquely at Sine2, with sharp square-root frequency-symbol L1 and compact Laplace stability. Inherited cubic stability applies. The auxiliary native dressing mixture is not asserted to be such a DPP.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2439",
+      "state": "proved",
+      "title": "Stationary operator-defined Hermitian DPPs automatically have continuous gauge representatives",
+      "source": "mathematics/fixed-map/registration_trace_2439.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_rigidity_ratio_2437_2446.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_rigidity_ratio_2437_2446.tex",
+          "line": 154
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2438",
+        "BGS-TRACE-2437"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/finite_replay.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/canonical_render.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/README.md",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/audits/audit_stationary_operator_dpp_automatic_continuous_gauge.md",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/automatic-continuous-gauge-manifest/groth-next/gauge/automatic-gauge-finite.txt",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/automatic-continuous-gauge-manifest/groth-next/gauge/automatic-gauge-guard-O.txt",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/automatic-continuous-gauge-manifest/groth-next/gauge/automatic-gauge-guard-OO.txt",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/automatic-continuous-gauge-manifest/groth-next/gauge/automatic-gauge-guard-env.txt",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/automatic-continuous-gauge-manifest/groth-next/gauge/automatic-gauge-lean.txt",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/automatic-continuous-gauge-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_stationary_operator_dpp_continuous_gauge.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAutomaticStationaryDPPContinuousGaugeFinite.lean"
+      ],
+      "registered_boundary": "Every stationary standard operator-defined positive-contraction locally trace-class Hermitian DPP of positive finite intensity has a jointly continuous magnetic gauge kernel representative, obtained through canonical Hilbert-space features and projective ray distance continuity. In one dimension every such DPP therefore has a convolution symbol and the sharp pair/cubic rigidity implications of the preceding theorems, without a separate continuity hypothesis. Actual native DPP structure is unproved.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2440",
+      "state": "proved",
+      "title": "Stationary measurable Hermitian determinant laws decompose uniquely into canonical DPP and independent homogeneous Poisson defect",
+      "source": "mathematics/fixed-map/registration_trace_2440.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_rigidity_ratio_2437_2446.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_rigidity_ratio_2437_2446.tex",
+          "line": 183
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2437",
+        "BGS-TRACE-2438",
+        "BGS-TRACE-2439"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/finite_replay.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/canonical_render.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/README.md",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/audits/independent_measurable_hermitian_dpp_poisson_decomposition_audit.md",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/manifest/finite.txt",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/manifest/guard-O.txt",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/manifest/guard-OO.txt",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/manifest/guard-env.txt",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/manifest/lean.txt",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_stationary_hermitian_diagonal_poisson.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/StationaryHermitianDiagonalPoissonFinite.lean"
+      ],
+      "registered_boundary": "For a stationary simple process on Euclidean space with all factorial densities represented by one jointly measurable Hermitian scalar kernel, without initial operator or canonical trace-diagonal assumption, the law uniquely splits into a standard stationary magnetic operator-defined DPP of intensity between zero and total intensity, plus independent homogeneous Poisson missing diagonal intensity. The continuous gauge applies to its canonical DPP component. On the line sharp scalar pair rigidity at total intensity one detects absence of Poisson defect and the interval projection, with quantitative stability. No literal native determinant-law structure is asserted.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2441",
+      "state": "proved",
+      "title": "Explicit Sine2 Blaschke Fourier profile, full Schur reference shape and actual degree-band necessity",
+      "source": "mathematics/fixed-map/registration_trace_2441.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_rigidity_ratio_2437_2446.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_rigidity_ratio_2437_2446.tex",
+          "line": 348
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2309",
+        "BGS-TRACE-2419",
+        "BGS-TRACE-2420",
+        "BGS-TRACE-2421"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/finite_replay.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/canonical_render.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/README.md",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/audits/independent_profile_integer_products_and_unprojected_compensation_audit.md",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/profile-integer-products-manifest/explicit_blaschke_profile_and_integer_products-guard--O.log",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/profile-integer-products-manifest/explicit_blaschke_profile_and_integer_products-guard--OO.log",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/profile-integer-products-manifest/explicit_blaschke_profile_and_integer_products-guard-env.log",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/profile-integer-products-manifest/explicit_blaschke_profile_and_integer_products-guard-negative.log",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/profile-integer-products-manifest/explicit_blaschke_profile_and_integer_products-guards.txt",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/profile-integer-products-manifest/manifest.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/profile-integer-products-manifest/profile-products-finite.log",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/profile-integer-products-manifest/profile-products-lean.log"
+      ],
+      "verifiers": [
+        "computations/verification/verify_explicit_blaschke_profile_and_integer_products.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBlaschkeProfileProductsFinite.lean"
+      ],
+      "registered_boundary": "The ordinary genuine native Blaschke single-radius Fourier probability must converge under weak Sine2 to the explicit zero atom plus two-sided exponential difference density. Exact positive degree-window reference and Schur occupancy shape follow without factorial moment UI. The native reference profile is not evaluated here; the density atom diagnostic of TRACE2420 is prior.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2442",
+      "state": "proved",
+      "title": "Finite products of shifted genuine inner functions at one radius characterize the full weak law without fractional powers",
+      "source": "mathematics/fixed-map/registration_trace_2442.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_rigidity_ratio_2437_2446.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_rigidity_ratio_2437_2446.tex",
+          "line": 438
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2309",
+        "BGS-TRACE-2419",
+        "BGS-TRACE-2441"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/finite_replay.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/canonical_render.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/README.md",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/audits/independent_profile_integer_products_and_unprojected_compensation_audit.md",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/profile-integer-products-manifest/explicit_blaschke_profile_and_integer_products-guard--O.log",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/profile-integer-products-manifest/explicit_blaschke_profile_and_integer_products-guard--OO.log",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/profile-integer-products-manifest/explicit_blaschke_profile_and_integer_products-guard-env.log",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/profile-integer-products-manifest/explicit_blaschke_profile_and_integer_products-guard-negative.log",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/profile-integer-products-manifest/explicit_blaschke_profile_and_integer_products-guards.txt",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/profile-integer-products-manifest/manifest.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/profile-integer-products-manifest/profile-products-finite.log",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/profile-integer-products-manifest/profile-products-lean.log"
+      ],
+      "verifiers": [
+        "computations/verification/verify_explicit_blaschke_profile_and_integer_products.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBlaschkeProfileProductsFinite.lean"
+      ],
+      "registered_boundary": "For deterministic circular common-origin spectra, all positive integer products of shifted actual ordinary analytic Blaschke inner functions at a single radius, allowing repeats, generate a countable hierarchy of nonnegative Fourier degree probabilities equivalent to the entire weak law. No fractional phase lift or extra radial widths are required. Actual convergence remains open.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2443",
+      "state": "proved",
+      "title": "Full unprojected matched positive determinant-ratio hierarchy has a lognormal incompatibility and forced negative signed compensation",
+      "source": "mathematics/fixed-map/registration_trace_2443.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_rigidity_ratio_2437_2446.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_rigidity_ratio_2437_2446.tex",
+          "line": 495
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1208",
+        "BGS-TRACE-2420",
+        "BGS-TRACE-2422",
+        "BGS-TRACE-2423"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/finite_replay.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/canonical_render.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/README.md",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/audits/independent_profile_integer_products_and_unprojected_compensation_audit.md",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/positive-ratio-matched-compensation-manifest/manifest.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/positive-ratio-matched-compensation-manifest/positive-matched-finite.log",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/positive-ratio-matched-compensation-manifest/positive_ratio_matched_compensation-guard--O.log",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/positive-ratio-matched-compensation-manifest/positive_ratio_matched_compensation-guard--OO.log",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/positive-ratio-matched-compensation-manifest/positive_ratio_matched_compensation-guard-env.log",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/positive-ratio-matched-compensation-manifest/positive_ratio_matched_compensation-guard-negative.log",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/positive-ratio-matched-compensation-manifest/positive_ratio_matched_compensation-guards.txt",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/positive-ratio-matched-compensation-manifest/projected-fock-lean.log"
+      ],
+      "verifiers": [
+        "computations/verification/verify_positive_ratio_matched_compensation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeProjectedW6SchurFockFinite.lean"
+      ],
+      "registered_boundary": "For every fixed radial pair with true bounded physical positive determinant ratios, the prior unprojected W6 matched joint hierarchy has moments of lognormal type and eventually exceeds the physical bound, forcing explicitly negative unmatched compensation. This uses the unprojected marker selection, distinct from the exact complete finite Schur-projected matched hierarchy of TRACE2423 and first triangular projected reference TRACE2421. No contradiction to native weak Sine2 or claim of projected sign follows.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2444",
+      "state": "proved",
+      "title": "Exact positive integer Blaschke–Schur cubic Ward degree moment and sharp unconditional convex clock floor",
+      "source": "mathematics/fixed-map/registration_trace_2444.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_rigidity_ratio_2437_2446.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_rigidity_ratio_2437_2446.tex",
+          "line": 582
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1138",
+        "BGS-TRACE-2309",
+        "BGS-TRACE-2417",
+        "BGS-TRACE-2419",
+        "BGS-TRACE-2442"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/finite_replay.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/canonical_render.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/README.md",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/audits/audit_coherent_blaschke_integer_zero_atom_and_cubic_quantile.md",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/positive-integer-blaschke-ward-manifest/manifest.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/positive-integer-blaschke-ward-manifest/native_positive_integer_blaschke_assertion_guards.txt",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/positive-integer-blaschke-ward-manifest/native_positive_integer_blaschke_checks.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/positive-integer-blaschke-ward-manifest/native_positive_integer_blaschke_lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_positive_integer_blaschke_ward.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePositiveIntegerBlaschkeWardFinite.lean"
+      ],
+      "registered_boundary": "Beyond the independently established positive integer Blaschke weak criterion, the ordinary cubic Ward statistic is exactly a third positive Fourier-degree moment, mixed third fields follow by shifted integer polarization, and every actual circular spectrum satisfies a sharp unconditional convex-order Poisson clock floor with conditional quantitative clock rigidity when saturated. This is not a native upper bound or weak Sine2 evaluation.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2445",
+      "state": "proved",
+      "title": "Sharp positive integer Blaschke zero atom and quadratic Sine2 degree edge on every sublinear collar",
+      "source": "mathematics/fixed-map/registration_trace_2445.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_rigidity_ratio_2437_2446.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_rigidity_ratio_2437_2446.tex",
+          "line": 672
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2309",
+        "BGS-TRACE-2419",
+        "BGS-TRACE-2420",
+        "BGS-TRACE-2441",
+        "BGS-TRACE-2442",
+        "BGS-TRACE-2444"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/finite_replay.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/canonical_render.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/README.md",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/audits/audit_coherent_blaschke_integer_zero_atom_and_cubic_quantile.md",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/integer-schur-zero-atom-manifest/manifest.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/integer-schur-zero-atom-manifest/native_integer_schur_zero_atom_assertion_guards.txt",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/integer-schur-zero-atom-manifest/native_integer_schur_zero_atom_checks.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/integer-schur-zero-atom-manifest/native_integer_schur_zero_atom_lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_integer_schur_zero_atom_sine_edge.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeIntegerSchurZeroAtomSineEdgeFinite.lean"
+      ],
+      "registered_boundary": "For the complete positive integer shifted products, exact finite constant degree and one-site Schur occupations give the target zero atom under subquadratic count variance and a sharp quadratic Sine2 lower-degree edge for all fixed repeated shifted lists. Under native weak Sine2 the original one-site occupation mean must converge uniformly throughout every sublinear degree collar, without factorial UI. This is a reference and necessary condition, not an actual native degree bound.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2446",
+      "state": "proved",
+      "title": "Entire actual bounded marked screened Ward family reduces to fixed signed combinations of complete Schur-projected positive ratio unmatched moments",
+      "source": "mathematics/fixed-map/registration_trace_2446.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_rigidity_ratio_2437_2446.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_rigidity_ratio_2437_2446.tex",
+          "line": 771
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2420",
+        "BGS-TRACE-2422",
+        "BGS-TRACE-2423",
+        "BGS-TRACE-2427",
+        "BGS-TRACE-2428",
+        "BGS-TRACE-2431",
+        "BGS-TRACE-2432",
+        "BGS-TRACE-2436"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/finite_replay.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/canonical_render.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/README.md",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/audits/audit_marked_screened_ward_as_fixed_positive_ratio_unmatched_combinations.md",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/marked-ward-fixed-ratio-unmatched-manifest/manifest.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/marked-ward-fixed-ratio-unmatched-manifest/marked_ward_fixed_ratio_unmatched_adverse.txt",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/marked-ward-fixed-ratio-unmatched-manifest/marked_ward_fixed_ratio_unmatched_checks.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/marked-ward-fixed-ratio-unmatched-manifest/marked_ward_fixed_ratio_unmatched_checks_opt.json",
+        "evidence/research/grothendieck_rigidity_ratio_2437_2446_20261230/packets/marked-ward-fixed-ratio-unmatched-manifest/marked_ward_fixed_ratio_unmatched_lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_marked_ward_fixed_ratio_unmatched.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/MarkedWardFixedRatioUnmatchedFinite.lean"
+      ],
+      "registered_boundary": "For each fixed native bounded positive marked screened Ward test and each prescribed accuracy, uniformly over actual circular spectra a fixed finite signed combination of complete positive ratio joint moments, at the same fixed pair of interior radii, approximates the true residual. Exact full finite Schur-projected matching evaluates that signed combination on the reference with error at most the prescribed accuracy; only the corresponding complete grouped unmatched signed combination survives. Together with one first triangular projected unmatched upper, these signed tests suffice for weak Sine2. Neither signed cancellation nor native upper is actually estimated.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -118008,6 +118494,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_explicit_sine_blaschke_fourier_profile_and_true_clock_band.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_explicit_stretched_log_alphabet_filtered_growing_echo_design.md",
       "topics": [
         "fixed-map"
@@ -120037,6 +120530,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_integer_schur_zero_atom_and_sine_quadratic_degree_edge.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_integer_self_translation_weak_periodicity_criterion.md",
       "topics": [
         "fixed-map"
@@ -120630,6 +121130,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1133"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_marked_screened_ward_as_fixed_positive_ratio_unmatched_combinations.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_marked_sine_fixed_aperture_clark_transport.md",
@@ -121811,6 +122318,20 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_positive_integer_blaschke_product_complete_weak_criterion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_positive_integer_blaschke_schur_ward_and_convex_clock_floor.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_positive_nyquist_fold_inverse_rigidity.md",
       "topics": [
         "fixed-map"
@@ -121826,6 +122347,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_positive_poisson_probes_generate_screened_marked_ward.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_positive_ratio_matched_log_normal_incompatibility_and_forced_compensation.md",
       "topics": [
         "fixed-map"
       ],
@@ -135781,6 +136309,96 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/registration_trace_2437.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2437"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2438.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2438"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2439.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2439"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2440.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2440"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2441.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2441"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2442.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2442"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2443.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2443"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2444.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2444"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2445.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2445"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2446.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2446"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md",
       "topics": [
         "fixed-map"
@@ -136224,10 +136842,31 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/stationary_continuous_dpp_magnetic_gauge_and_scalar_pair_rigidity.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/stationary_cyclic_residual.md",
       "topics": [
         "fixed-map",
         "trace-bridge"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/stationary_measurable_hermitian_determinants_poisson_decomposition_and_pair_rigidity.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/stationary_operator_dpp_automatic_continuous_gauge.md",
+      "topics": [
+        "fixed-map"
       ],
       "claims_with_this_primary_source": []
     },
@@ -136397,6 +137036,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1155"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/translation_invariant_dpp_cubic_ward_unique_sine_quantile_stability.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/triangular-weak-haar-corridor.md",
