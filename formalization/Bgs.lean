@@ -1645,3 +1645,6 @@ import Bgs.NativeInterlevelCartanFinite
 import Bgs.NativeAdditiveLevelCoproductFinite
 import Bgs.NativeAdditiveDeckTwistFinite
 import Bgs.NativeSignedDifferenceLevelCoproductFinite
+import Bgs.NativeMicroscopicDysonDualFinite
+import Bgs.DeterministicCMVBlockAreaFinite
+import Bgs.NativeGaussianRelativeFinite

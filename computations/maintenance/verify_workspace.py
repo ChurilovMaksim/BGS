@@ -254,6 +254,11 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_deterministic_cmv_block_closure',
+    'verify_deterministic_cmv_terminal_independent',
+    'verify_native_gaussian_relative',
+    'verify_native_microscopic_dyson_dual',
+    'verify_native_microscopic_dyson_dual_independent',
     'verify_native_signed_difference_level_coproduct',
     'verify_native_additive_deck_twist',
     'verify_native_additive_level_coproduct',

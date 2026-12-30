@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "8436968cf0ee24e72f7e739c4b968f8ef4bc6672116a92871f0f1f54d5fe33cf",
+  "registry_sha256": "8426aac0cfe52c0df3292bed61a58a797db97fe019be0ed00f6d5876f7c7fc17",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -127,6 +127,7 @@
     "manuscript/unified_sections/grothendieck_native_branch_cartan_2473_2474.tex",
     "manuscript/unified_sections/grothendieck_native_level_coproduct_2475.tex",
     "manuscript/unified_sections/grothendieck_native_signed_coproduct_2476.tex",
+    "manuscript/unified_sections/grothendieck_heat_cmv_gaussian_2477_2479.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -194,15 +195,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2413,
-    "claim_sources": 2172,
-    "claims_with_prose_locator": 2274,
+    "claims": 2416,
+    "claim_sources": 2175,
+    "claims_with_prose_locator": 2277,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 56,
-    "claims_with_either_locator": 2413,
+    "claims_with_either_locator": 2416,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3394,
-    "topic_paths_without_direct_registered_claim": 1233
+    "maintained_topic_paths": 3400,
+    "topic_paths_without_direct_registered_claim": 1236
   },
   "claims": [
     {
@@ -112286,6 +112287,139 @@
       ],
       "registered_boundary": "For any original odd levels N>M>0 at literal fixed coupling, use ordinary real half-phase signed Weyl on geometric X_n, conjugation at the same coordinate, h=gcd(N,M), a=M/h,b=N/h,kappa=b-a,K=N-M=h kappa and R=h a b kappa=NMK/h². Exact signed weighted isogeny for F=diag(N,-M), center difference level K and negative relative level -R; explicit finite isometry of all source tensor states into auxiliary signed ordinary comb (even and negative auxiliary, not original even dynamics). Exact signed comb phases and full correlated physical generator/bare dynamics intertwine actual U_N tensor conjugate U_M and yield exact cross-level trace identity at EVERY integer clock; K=0 same-level case excluded. For coprime odd N,M, including adjacent odd N,N-2, exact invariant Bell encoding with center marginal maximally mixed and P(B tensor I)P=(Tr B/K)P, no logical center information. Quantitative normalized HS product leakage/relative Bell cancellation; conditional trace error rates are sufficient upper bounds only, not a necessity for signed sums or an actual approximation. For each fixed nonzero Fourier label the actual logical relative Weyl law tends to Haar with vanishing nonzero moments exactly eventually; along N-M fixed, normalized single-mode difference singular law tends to 2|sin(Theta/2)|, no density-one low-relative-action cancellation. Exact centered full Hamiltonian normalized HS square on code (N²+M²) sum_{d nonzero}|g_d|², centered center-only compression scalar in coprime case. Generator statement only, no fixed-time/Heisenberg exponential bound, no adjacent dimension trace continuity/recursion, no same-level K=0 continuation, no actual cross-echo evaluation or J2/BGS closure.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2477",
+      "state": "proved",
+      "title": "Uniform microscopic Dyson noise removal and exact balanced complete positive-ratio dual hierarchy",
+      "source": "mathematics/fixed-map/registration_trace_2477.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_heat_cmv_gaussian_2477_2479.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_heat_cmv_gaussian_2477_2479.tex",
+          "line": 6
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FLOW-014",
+        "BGS-TRACE-2312",
+        "BGS-TRACE-2460",
+        "BGS-TRACE-2470"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/finite_replay.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/canonical_render.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/README.md",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/verifier_adaptations.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/audits/audit_uniform_heat_dual.md",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/audits/heat_final_exact_binding.md",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/heat-independent-original-replay_heat_dual.py.txt",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/heat-manifest.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/heat-original-check-log.txt",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/heat-original-heat-transfer-global-check.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_microscopic_dyson_dual.py",
+        "computations/verification/verify_native_microscopic_dyson_dual_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMicroscopicDysonDualFinite.lean"
+      ],
+      "registered_boundary": "For every deterministic or random circular unitary spectrum at arbitrary N (including repeated eigenvalues and the literal physical sequence along all odd levels), single common uniform origin, unnormalized Hilbert--Schmidt generator Delta/2 and physical group time 4pi² s/N²: uniformly over U,N, every fixed nonnegative smooth compact Laplace test changes at most C_f sqrt(s), 0<=s<=1. Smooth positive inverse-square screened test including every fixed complete product of positive determinant ratios changes by C_g s. Exact signed common-field integration by parts and localized pair bound require no count UI or collision separation. Thus weak Sine₂ after any s_N->0 or after a sequence of fixed s_j->0 implies unheated weak law. Exact pointwise complete signed heat character cancellation, not individual character decay. Exact mixed-sign balanced finite probe dual with signed-centroid quotient, complex-b modulus positivity and wedge-limited analytic structure; explicit PDE-only comparator flat at one positive time shows local PDE alone does not give retrospective injectivity. This result excludes unbounded pair observables, actual fixed-positive or vanishing-time noisy universality, fixed-positive-time reverse theorem here, actual J2 or BGS closure.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2478",
+      "state": "proved",
+      "title": "Deterministic CMV signed block quadrature and beta-two terminal floor closure",
+      "source": "mathematics/fixed-map/registration_trace_2478.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_heat_cmv_gaussian_2477_2479.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_heat_cmv_gaussian_2477_2479.tex",
+          "line": 147
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [],
+      "external_dependencies": [
+        "EXT-VV-2009-CAROUSEL-TERMINAL"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/finite_replay.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/canonical_render.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/README.md",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/verifier_adaptations.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/audits/cmv-audit_cmv_terminal.md",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/audits/cmv-final_source_reattestation.md",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/cmv-DeterministicCMVBlockAreaFinite.log",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/cmv-independent-original-replay_cmv_terminal.py.txt",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/cmv-manifest.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/cmv-original-replay_cmv_block_closure.py.txt",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/cmv-replay_cmv_block_closure.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_deterministic_cmv_block_closure.py",
+        "computations/verification/verify_deterministic_cmv_terminal_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/DeterministicCMVBlockAreaFinite.lean"
+      ],
+      "registered_boundary": "For arbitrary deterministic simple finite circular spectrum with a frozen positive cyclic measure, exact Szegő/Blaschke relative lift under ONE common origin, winding mean and individual Haar marginal, monotone integer floors. Exact oriented quadratic short-block signed area and uniform cubic-plus-mesh Taylor bound, finite Hardy cancellations on the explicitly restricted analytic marked products, and eight signed-test drift/covariance/current-state criteria. Conditional marked block convergence to beta-two coupled stochastic sine equation under native coefficient cap, radial profile, tightness and marked residual hypotheses. Terminal true point counts reduce to finite-depth monotone floors via Markov and the exact uniform terminal starting phase without independence, using prior beta-two eventual approach from above and count expectation. Density-one distinct support transfers weak local law if established; arbitrary repeated spectra are not treated as simple without that control. Genuine deterministic terminal and block theorems, not proof actual native required profile/cap/tightness/full marks. No pair UI or J2/BGS closure.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2479",
+      "state": "proved",
+      "title": "Exact flux-continuous positive Gaussian relative Weyl mark and critical all-clock interlevel correlation",
+      "source": "mathematics/fixed-map/registration_trace_2479.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_heat_cmv_gaussian_2477_2479.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_heat_cmv_gaussian_2477_2479.tex",
+          "line": 307
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2476"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/finite_replay.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/canonical_render.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/README.md",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/verifier_adaptations.json",
+        "computations/verification/verify_native_signed_difference_level_coproduct.py",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/audits/audit_gaussian_relative.md",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/gaussian-finite.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/gaussian-guards.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/gaussian-lean.log",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/gaussian-manifest.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/gaussian-original-verify_native_gaussian_relative.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_gaussian_relative.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGaussianRelativeFinite.lean"
+      ],
+      "registered_boundary": "Actual coprime odd N>M with D=NM and K=N−M, physical signed pair and ordinary half-phase Weyls. Exact CRT relative flux representation, Gaussian positive operator above gamma>=pi K/(2D), sharp proportional below-threshold nonpositivity, nonnegative Gaussian Gram factorization under congruence, exact critical rank <=K and rank K eventually with the proved Gram estimate, critical nonzero eigenvalues tending uniformly to 1/2 in the stated aperture regime. Exact uniformized positive spectral mark with both marginals native normalized spectral laws and all integer-clock cross-mark identity, including commuting equal-level positive mark for every gamma>0. No independence, product-factorization of dynamics or invariance of coherent relative subspace, no estimate of actual marked long cross-echo in this theorem, no native same-level pair limit or J2/BGS.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -113828,6 +113962,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/deterministic_cmv_signed_block_area_and_beta2_terminal_closure.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/deterministic_inverse_exponential_diffuse_rotation_orbit_gap.md",
       "topics": [
         "fixed-map"
@@ -115257,6 +115398,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1830"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/heat_transfer_global_microscopic_positive_ratio_dual.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/heis_physical_first_four_ternary_layers_109_20261203.md",
@@ -119962,6 +120110,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_exact_period_vector_action_rotation_subtorus.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_exact_positive_gaussian_relative_weyl_mark.md",
       "topics": [
         "fixed-map"
       ],
@@ -138417,6 +138572,33 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2476"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2477.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2477"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2478.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2478"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2479.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2479"
       ]
     },
     {

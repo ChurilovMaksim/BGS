@@ -1,0 +1,65 @@
+{
+  "scope": "deterministic CMV block quadrature and terminal floor transfer; native marked-depth hypotheses OPEN; synthetic finite verification only",
+  "files": {
+    "deterministic_cmv_signed_block_area_and_beta2_terminal_closure.md": {
+      "sha256": "6458afa95f763c2c02367f161531971bd7fb38029b24d61888ba1b6868b07952",
+      "bytes": 22080
+    },
+    "replay_cmv_block_closure.py": {
+      "sha256": "4535c59a1633de1e78b31892a9a905a3e479ef93e6a136dc8b5a5dad803c3280",
+      "bytes": 4128
+    },
+    "replay_cmv_block_closure.json": {
+      "sha256": "235ec32c91dcc39d9b54e23f6c0196949596a4842c54a9574da29676d6a7de55",
+      "bytes": 2067
+    },
+    "DeterministicCMVBlockAreaFinite.log": {
+      "sha256": "dd4aceced72e396ead1fc2c7b915dba5ea1594c41a10648a716c66dced068e4c",
+      "bytes": 890
+    },
+    "DeterministicCMVBlockAreaFinite.lean": {
+      "sha256": "25c2acbdc22cef713a26e34a5f77911a312c86f2ae06b581112171d1c3b92497",
+      "bytes": 3172
+    }
+  },
+  "primary_external": {
+    "author": "Benedek Valkó and Bálint Virág",
+    "doi": "10.1007/s00222-009-0180-z",
+    "arxiv": "0712.2000v4",
+    "url": "https://arxiv.org/pdf/0712.2000v4",
+    "verified_locators": [
+      "Theorem 1 printed p.3 / PDF index 2",
+      "Eq. (2) and Proposition 4 printed p.5 / PDF index 4",
+      "Proposition 9(iii),(iv),(vii) printed p.8 / PDF index 7, proof p.9",
+      "Theorem 7 printed p.6 / PDF index 5, proof §2.4 printed pp.12–13"
+    ],
+    "claim_use": "coupled beta-two stochastic sine equation and terminal counting function; expected density and approach from above. No novelty claimed for reference SDE results."
+  },
+  "checks": {
+    "replay_command": "python replay_cmv_block_closure.py",
+    "block_replay_pass": true,
+    "block_sizes": [
+      127,
+      511,
+      1023
+    ],
+    "block_cases": 197,
+    "terminal_pointwise_cases": 6291456,
+    "quadratic_identity_max_error": 2.3071822230491534e-16,
+    "marked_square_scaled_max": 0.0008720564008067205,
+    "block_remainder_scaled_max": 6.007526231968019,
+    "lean_command": "lean DeterministicCMVBlockAreaFinite.lean",
+    "lean_version": "4.33.1",
+    "lean_mathlib": "Not used (standard import Lean only)",
+    "lean_status": "PASS, eight finite rational declarations, no sorry, only [propext, Classical.choice, Quot.sound] on print axioms",
+    "lean_scope": "ordered quadratic real/imag sums, conjugate real sum, area product, bracket decomposition, monotone lattice preservation, terminal same-unit-interval pin, positive threshold bound; no analytic asymptotics or stochastic theorem formalized"
+  },
+  "unresolved": [
+    "native finite-depth Verblunsky cap",
+    "native radial clock profile",
+    "native relative phase path modulus",
+    "eight signed marked residuals in general (restricted Hardy subset proved under cap)",
+    "density-one distinct support for full odd sequence",
+    "ordinary pair UI and J2"
+  ]
+}

@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "f7c7bf0d8a72c1d088bc37b714a8873153f2a1db",
+  "source_blob_sha": "26550e023df4f215d18ac0116b63169145159654",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -96809,6 +96809,142 @@
       ],
       "receipt_counts": {
         "evidence": 11,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2477",
+      "title": "Uniform microscopic Dyson noise removal and exact balanced complete positive-ratio dual hierarchy",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For every deterministic or random circular unitary spectrum at arbitrary N (including repeated eigenvalues and the literal physical sequence along all odd levels), single common uniform origin, unnormalized Hilbert--Schmidt generator Delta/2 and physical group time 4pi² s/N²: uniformly over U,N, every fixed nonnegative smooth compact Laplace test changes at most C_f sqrt(s), 0<=s<=1. Smooth positive inverse-square screened test including every fixed complete product of positive determinant ratios changes by C_g s. Exact signed common-field integration by parts and localized pair bound require no count UI or collision separation. Thus weak Sine₂ after any s_N->0 or after a sequence of fixed s_j->0 implies unheated weak law. Exact pointwise complete signed heat character cancellation, not individual character decay. Exact mixed-sign balanced finite probe dual with signed-centroid quotient, complex-b modulus positivity and wedge-limited analytic structure; explicit PDE-only comparator flat at one positive time shows local PDE alone does not give retrospective injectivity. This result excludes unbounded pair observables, actual fixed-positive or vanishing-time noisy universality, fixed-positive-time reverse theorem here, actual J2 or BGS closure.",
+      "evidence": [
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/finite_replay.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/canonical_render.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/README.md",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/verifier_adaptations.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/audits/audit_uniform_heat_dual.md",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/audits/heat_final_exact_binding.md",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/heat-independent-original-replay_heat_dual.py.txt",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/heat-manifest.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/heat-original-check-log.txt",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/heat-original-heat-transfer-global-check.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_microscopic_dyson_dual.py",
+        "computations/verification/verify_native_microscopic_dyson_dual_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMicroscopicDysonDualFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 11,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2478",
+      "title": "Deterministic CMV signed block quadrature and beta-two terminal floor closure",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For arbitrary deterministic simple finite circular spectrum with a frozen positive cyclic measure, exact Szegő/Blaschke relative lift under ONE common origin, winding mean and individual Haar marginal, monotone integer floors. Exact oriented quadratic short-block signed area and uniform cubic-plus-mesh Taylor bound, finite Hardy cancellations on the explicitly restricted analytic marked products, and eight signed-test drift/covariance/current-state criteria. Conditional marked block convergence to beta-two coupled stochastic sine equation under native coefficient cap, radial profile, tightness and marked residual hypotheses. Terminal true point counts reduce to finite-depth monotone floors via Markov and the exact uniform terminal starting phase without independence, using prior beta-two eventual approach from above and count expectation. Density-one distinct support transfers weak local law if established; arbitrary repeated spectra are not treated as simple without that control. Genuine deterministic terminal and block theorems, not proof actual native required profile/cap/tightness/full marks. No pair UI or J2/BGS closure.",
+      "evidence": [
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/finite_replay.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/canonical_render.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/README.md",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/verifier_adaptations.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/audits/cmv-audit_cmv_terminal.md",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/audits/cmv-final_source_reattestation.md",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/cmv-DeterministicCMVBlockAreaFinite.log",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/cmv-independent-original-replay_cmv_terminal.py.txt",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/cmv-manifest.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/cmv-original-replay_cmv_block_closure.py.txt",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/cmv-replay_cmv_block_closure.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_deterministic_cmv_block_closure.py",
+        "computations/verification/verify_deterministic_cmv_terminal_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/DeterministicCMVBlockAreaFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 12,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2479",
+      "title": "Exact flux-continuous positive Gaussian relative Weyl mark and critical all-clock interlevel correlation",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Actual coprime odd N>M with D=NM and K=N−M, physical signed pair and ordinary half-phase Weyls. Exact CRT relative flux representation, Gaussian positive operator above gamma>=pi K/(2D), sharp proportional below-threshold nonpositivity, nonnegative Gaussian Gram factorization under congruence, exact critical rank <=K and rank K eventually with the proved Gram estimate, critical nonzero eigenvalues tending uniformly to 1/2 in the stated aperture regime. Exact uniformized positive spectral mark with both marginals native normalized spectral laws and all integer-clock cross-mark identity, including commuting equal-level positive mark for every gamma>0. No independence, product-factorization of dynamics or invariance of coherent relative subspace, no estimate of actual marked long cross-echo in this theorem, no native same-level pair limit or J2/BGS.",
+      "evidence": [
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/finite_replay.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/canonical_render.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/README.md",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/verifier_adaptations.json",
+        "computations/verification/verify_native_signed_difference_level_coproduct.py",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/audits/audit_gaussian_relative.md",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/gaussian-finite.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/gaussian-guards.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/gaussian-lean.log",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/gaussian-manifest.json",
+        "evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/packets/gaussian-original-verify_native_gaussian_relative.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_gaussian_relative.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGaussianRelativeFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 12,
         "verifiers": 1,
         "formalization": 1
       },

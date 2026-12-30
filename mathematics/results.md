@@ -1,5 +1,16 @@
 # Theorem families and their limits
 
+## 2026-12-30: Microscopic heat, deterministic CMV terminal criterion and positive Gaussian relative mark
+
+**BGS-TRACE-2477 (proved):** [Uniform microscopic Dyson noise removal and exact balanced complete positive-ratio dual hierarchy](../mathematics/fixed-map/registration_trace_2477.md). For every deterministic or random circular unitary spectrum at arbitrary N (including repeated eigenvalues and the literal physical sequence along all odd levels), single common uniform origin, unnormalized Hilbert--Schmidt generator Delta/2 and physical group time 4pi² s/N²: uniformly over U,N, every fixed nonnegative smooth compact Laplace test changes at most C_f sqrt(s), 0<=s<=1. Smooth positive inverse-square screened test including every fixed complete product of positive determinant ratios changes by C_g s. Exact signed common-field integration by parts and localized pair bound require no count UI or collision separation. Thus weak Sine₂ after any s_N->0 or after a sequence of fixed s_j->0 implies unheated weak law. Exact pointwise complete signed heat character cancellation, not individual character decay. Exact mixed-sign balanced finite probe dual with signed-centroid quotient, complex-b modulus positivity and wedge-limited analytic structure; explicit PDE-only comparator flat at one positive time shows local PDE alone does not give retrospective injectivity. This result excludes unbounded pair observables, actual fixed-positive or vanishing-time noisy universality, fixed-positive-time reverse theorem here, actual J2 or BGS closure.
+
+**BGS-TRACE-2478 (proved):** [Deterministic CMV signed block quadrature and beta-two terminal floor closure](../mathematics/fixed-map/registration_trace_2478.md). For arbitrary deterministic simple finite circular spectrum with a frozen positive cyclic measure, exact Szegő/Blaschke relative lift under ONE common origin, winding mean and individual Haar marginal, monotone integer floors. Exact oriented quadratic short-block signed area and uniform cubic-plus-mesh Taylor bound, finite Hardy cancellations on the explicitly restricted analytic marked products, and eight signed-test drift/covariance/current-state criteria. Conditional marked block convergence to beta-two coupled stochastic sine equation under native coefficient cap, radial profile, tightness and marked residual hypotheses. Terminal true point counts reduce to finite-depth monotone floors via Markov and the exact uniform terminal starting phase without independence, using prior beta-two eventual approach from above and count expectation. Density-one distinct support transfers weak local law if established; arbitrary repeated spectra are not treated as simple without that control. Genuine deterministic terminal and block theorems, not proof actual native required profile/cap/tightness/full marks. No pair UI or J2/BGS closure.
+
+**BGS-TRACE-2479 (proved):** [Exact flux-continuous positive Gaussian relative Weyl mark and critical all-clock interlevel correlation](../mathematics/fixed-map/registration_trace_2479.md). Actual coprime odd N>M with D=NM and K=N−M, physical signed pair and ordinary half-phase Weyls. Exact CRT relative flux representation, Gaussian positive operator above gamma>=pi K/(2D), sharp proportional below-threshold nonpositivity, nonnegative Gaussian Gram factorization under congruence, exact critical rank <=K and rank K eventually with the proved Gram estimate, critical nonzero eigenvalues tending uniformly to 1/2 in the stated aperture regime. Exact uniformized positive spectral mark with both marginals native normalized spectral laws and all integer-clock cross-mark identity, including commuting equal-level positive mark for every gamma>0. No independence, product-factorization of dynamics or invariance of coherent relative subspace, no estimate of actual marked long cross-echo in this theorem, no native same-level pair limit or J2/BGS.
+
+Independent reviews: [evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230](../evidence/research/grothendieck_heat_cmv_gaussian_2477_2479_20261230/README.md).
+
+
 ## 2026-12-30: Exact signed difference-level coproduct, invariant Bell erasure and relative interaction
 
 - **BGS-TRACE-2476 (proved):** [Exact signed difference-level center-relative coproduct, invariant Bell erasure and actual relative interaction obstruction](../mathematics/fixed-map/registration_trace_2476.md). For any original odd levels N>M>0 at literal fixed coupling, use ordinary real half-phase signed Weyl on geometric X_n, conjugation at the same coordinate, h=gcd(N,M), a=M/h,b=N/h,kappa=b-a,K=N-M=h kappa and R=h a b kappa=NMK/h². Exact signed weighted isogeny for F=diag(N,-M), center difference level K and negative relative level -R; explicit finite isometry of all source tensor states into auxiliary signed ordinary comb (even and negative auxiliary, not original even dynamics). Exact signed comb phases and full correlated physical generator/bare dynamics intertwine actual U_N tensor conjugate U_M and yield exact cross-level trace identity at EVERY integer clock; K=0 same-level case excluded. For coprime odd N,M, including adjacent odd N,N-2, exact invariant Bell encoding with center marginal maximally mixed and P(B tensor I)P=(Tr B/K)P, no logical center information. Quantitative normalized HS product leakage/relative Bell cancellation; conditional trace error rates are sufficient upper bounds only, not a necessity for signed sums or an actual approximation. For each fixed nonzero Fourier label the actual logical relative Weyl law tends to Haar with vanishing nonzero moments exactly eventually; along N-M fixed, normalized single-mode difference singular law tends to 2|sin(Theta/2)|, no density-one low-relative-action cancellation. Exact centered full Hamiltonian normalized HS square on code (N²+M²) sum_{d nonzero}|g_d|², centered center-only compression scalar in coprime case. Generator statement only, no fixed-time/Heisenberg exponential bound, no adjacent dimension trace continuity/recursion, no same-level K=0 continuation, no actual cross-echo evaluation or J2/BGS closure.
@@ -1746,7 +1757,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2413 registered claims: 2342 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2416 registered claims: 2345 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1913,7 +1924,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2303 claims)
+### TRACE family (2306 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4220,5 +4231,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2474` | **PROVED** | Canonical additive theta Cartan multiplication: exponential coisometry and actual nonzero-kick fixed-time operator-norm nonintertwining |
 | `BGS-TRACE-2475` | **PROVED** | Exact global additive quantum-level center-relative coproduct with fully interacting dynamics and complete finite twisted deck trace decomposition |
 | `BGS-TRACE-2476` | **PROVED** | Exact signed difference-level center-relative coproduct, invariant Bell erasure and actual relative interaction obstruction |
+| `BGS-TRACE-2477` | **PROVED** | Uniform microscopic Dyson noise removal and exact balanced complete positive-ratio dual hierarchy |
+| `BGS-TRACE-2478` | **PROVED** | Deterministic CMV signed block quadrature and beta-two terminal floor closure |
+| `BGS-TRACE-2479` | **PROVED** | Exact flux-continuous positive Gaussian relative Weyl mark and critical all-clock interlevel correlation |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3394 maintained proof notes; 10 topic views; 2413 core claim IDs.**
+**3400 maintained proof notes; 10 topic views; 2416 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2342 |
+| proved | 2345 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3192 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3198 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -199,6 +199,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Phase 2: arithmetic kernel, exact ramp, coincidence theory, moments (final; referee fixes applied 2026-10-29)](../mathematics/fixed-map/derandomized_fixed_kick/phase2_kernel_ramp_nd.md) | Consult proof and full ledger |
 | [Phase 3: fixed-η off-diagonal W_m(η), parity symmetry breaking, primality certificates](../mathematics/fixed-map/derandomized_fixed_kick/phase3_parity_decomposition.md) | Consult proof and full ledger |
 | [Phase 4 report: rigorous parity term, Conjecture R, torsion](../mathematics/fixed-map/derandomized_fixed_kick/phase4_parity_certificate.md) | Consult proof and full ledger |
+| [Deterministic common-origin CMV: signed small-block quadrature, area, and a complete beta-two terminal floor closure](../mathematics/fixed-map/deterministic_cmv_signed_block_area_and_beta2_terminal_closure.md) | Consult proof and full ledger |
 | [Diffuse-limit rigidity of deterministic inverse-exponential spectral weights and a finite critical-chaos separation](../mathematics/fixed-map/deterministic_inverse_exponential_diffuse_rotation_orbit_gap.md) | `BGS-TRACE-2069` (proved) |
 | [Diffuse-limit rigidity and atomicity for deterministic normalized reciprocal-Gamma weights](../mathematics/fixed-map/deterministic_reciprocal_gamma_diffuse_rigidity_all_shapes.md) | `BGS-TRACE-2070` (proved) |
 | [Diagonal joining: exact bare arithmetic escape and a same-classical-map obstruction](../mathematics/fixed-map/diagonal_joining_bare_arithmetic_escape_and_same_map_barrier.md) | `BGS-TRACE-1101` (proved) |
@@ -371,6 +372,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A phase-space coloring removes the logarithmic rank loss at the unit-circle edge](../mathematics/fixed-map/hard-monitor-unit-edge-colored-sharp-rank.md) | `BGS-TRACE-1836` (proved) |
 | [The unit-circle logarithmic-resolution pseudospectral exponent](../mathematics/fixed-map/hard-monitor-unit-edge-logarithmic-resolution.md) | `BGS-TRACE-1835` (proved) |
 | [The complete fixed-word law, Jordan run mixture, and pressure tails of shifted singular values](../mathematics/fixed-map/hard_monitor_jordan_mixture_shifted_singular_law.md) | `BGS-TRACE-1830` (proved) |
+| [Uniform microscopic Dyson continuity of complete positive ratio hierarchy](../mathematics/fixed-map/heat_transfer_global_microscopic_positive_ratio_dual.md) | Consult proof and full ledger |
 | [Negative full signed window at 3^109, with the original fixed physical kick](../mathematics/fixed-map/heis_physical_first_four_ternary_layers_109_20261203.md) | Consult proof and full ledger |
 | [Signed original window through 3^108 and its infinite shrinking-coupling arithmetic law](../mathematics/fixed-map/heis_physical_fractional_transport_ternary_20261203.md) | Consult proof and full ledger |
 | [Second literal adjacent-dimension sign reversal: a ten-band folded spectral witness](../mathematics/fixed-map/heis_physical_sibling_109_20261203.md) | Consult proof and full ledger |
@@ -932,6 +934,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact homoclinic translation quasi-invariance and coherent graph caps](../mathematics/fixed-map/native_exact_homoclinic_translation_quasi_invariance_and_coherent_graph_cap.md) | `BGS-TRACE-1429` (proved) |
 | [Exact global occupation positional fractional partition and controlled inverse-factorial cancellation weight](../mathematics/fixed-map/native_exact_occupation_positional_weighted_partition_volterra_contraction.md) | `BGS-TRACE-1408` (proved) |
 | [Every individual exact period detects the full rotation subtorus of native vector-valued local actions](../mathematics/fixed-map/native_exact_period_vector_action_rotation_subtorus.md) | Consult proof and full ledger |
+| [Exact flux-continuous positive Gaussian relative Weyl mark and critical all-clock interlevel correlation](../mathematics/fixed-map/native_exact_positive_gaussian_relative_weyl_mark.md) | Consult proof and full ledger |
 | [Every admissible tagged local law is compatible with the exact native short spectrum and nearly maximal band energy](../mathematics/fixed-map/native_exact_prefix_tagged_universality_and_near_maximal_energy.md) | Consult proof and full ledger |
 | [Exact native pressure-prefix conditioned comparison with vanishing canonical high-band energy](../mathematics/fixed-map/native_exact_pressure_prefix_zero_canonical_comparator.md) | `BGS-TRACE-1219` (proved) |
 | [Exact native pure-primitive zero divisor and uniform sharp-count reconstruction](../mathematics/fixed-map/native_exact_pure_primitive_zero_divisor_sharp_count.md) | `BGS-TRACE-1237` (proved) |
@@ -3132,6 +3135,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2474: Canonical additive theta Cartan multiplication: exponential coisometry and actual nonzero-kick fixed-time operator-norm nonintertwining](../mathematics/fixed-map/registration_trace_2474.md) | `BGS-TRACE-2474` (proved) |
 | [BGS-TRACE-2475: Exact global additive quantum-level center-relative coproduct with fully interacting dynamics and complete finite twisted deck trace decomposition](../mathematics/fixed-map/registration_trace_2475.md) | `BGS-TRACE-2475` (proved) |
 | [BGS-TRACE-2476: Exact signed difference-level center-relative coproduct, invariant Bell erasure and actual relative interaction obstruction](../mathematics/fixed-map/registration_trace_2476.md) | `BGS-TRACE-2476` (proved) |
+| [BGS-TRACE-2477: Uniform microscopic Dyson noise removal and exact balanced complete positive-ratio dual hierarchy](../mathematics/fixed-map/registration_trace_2477.md) | `BGS-TRACE-2477` (proved) |
+| [BGS-TRACE-2478: Deterministic CMV signed block quadrature and beta-two terminal floor closure](../mathematics/fixed-map/registration_trace_2478.md) | `BGS-TRACE-2478` (proved) |
+| [BGS-TRACE-2479: Exact flux-continuous positive Gaussian relative Weyl mark and critical all-clock interlevel correlation](../mathematics/fixed-map/registration_trace_2479.md) | `BGS-TRACE-2479` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |

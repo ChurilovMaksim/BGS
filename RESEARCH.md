@@ -1,5 +1,7 @@
 # BGS research brief
 
+Three independently reviewed scoped results: uniform microscopic Dyson noise removal and exact balanced dual; deterministic signed CMV block/terminal criterion with native marked assumptions open; exact actual positive Gaussian relative Weyl mark geometry without a cross-echo bound. Original files and finite/Lean scope pinned. No fixed-positive retrospective convergence theorem in this packet and no actual J2/BGS closure.
+
 Exact actual opposite-sign unequal-level difference-level coproduct, full correlated finite cross-level trace identity at all clocks, invariant Bell erasure of coprime center and exact relative-mode/centered Hamiltonian interaction obstructions. Original analytic source and root audit byte-identically recovered after executor reset; fresh reconstructed verifier/Lean separate receipts, old manifest explicitly lost. No actual cross-level spectral transport estimate, same-level K=0 continuation, J2 or BGS.
 
 Unified actual exact additive level center-relative coproduct and full finite deck/twisted source-sector decomposition. Retains every relative mode and all nonlinear correlated physical kick phases at arbitrary finite clocks; equal levels yield (r!)² exact deck sectors, no growing multiplicity. Zero-twist Fourier projector precisely recovers original tensor trace data. Explicit correlated generator has positive size, so not an interacting trace evaluation or decoupled-center recursion. Even targets auxiliary ordinary comb quantizations only. No signed difference-level companion or J2/BGS result in this claim.

@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-30",
+  "files_sha256": {
+    "check-log.txt": "ffde4e5b2be31d6144aa830158011a5f6575fbf49a2ea9368f75cd73aed646a6",
+    "NativeMicroscopicDysonDualFinite.lean": "4ec0b210e8eddf7134f55768f8e88b1d254b9c065d5da5da17d53e9b155f4e1d",
+    "heat-transfer-global-20261230.md": "df0ce1ee76d66ce226aa3b909ed5b3874cdab5ad692d6534001c568f572081a4",
+    "heat-transfer-global-check.py": "b509295d14435e14200f28b75f92761f3a32b585bfe024808634c83bfeda96ab"
+  },
+  "scope": "Unconditional dimension-free common-origin bounded Laplace transfer at normalized Dyson time o(1/N), O(sqrt(s)); positive ratio Lipschitz at microscopic s; exact balanced finite probe dual and signed-centroid quotient; hypothetical one-fixed-time implication only wedge support, PDE-only analytic comparator prohibits inference. Not native J2, unbounded energy/UI, noisy universality at microscopic s, retrospective physical injectivity, or full BGS solution.",
+  "verification": {
+    "finite": "PASS, 180 dual + 3000 modulus + 2000 pair stress + exact symbolic PDE",
+    "lean": "PASS, Lean 4.33.1 + Mathlib v4.33.1, seven finite algebra kernels only",
+    "analytic": "self-contained, parent preliminary independent PASS; final integration exact-head review needed"
+  }
+}

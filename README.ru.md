@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2413 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2476.**
-Доказано в заявленном объёме: 2342; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2416 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2479.**
+Доказано в заявленном объёме: 2345; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,9 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2479](mathematics/fixed-map/registration_trace_2479.md) | Exact flux-continuous positive Gaussian relative Weyl mark and critical all-clock interlevel correlation | proved |
+| [BGS-TRACE-2478](mathematics/fixed-map/registration_trace_2478.md) | Deterministic CMV signed block quadrature and beta-two terminal floor closure | proved |
+| [BGS-TRACE-2477](mathematics/fixed-map/registration_trace_2477.md) | Uniform microscopic Dyson noise removal and exact balanced complete positive-ratio dual hierarchy | proved |
 | [BGS-TRACE-2476](mathematics/fixed-map/registration_trace_2476.md) | Exact signed difference-level center-relative coproduct, invariant Bell erasure and actual relative interaction obstruction | proved |
 | [BGS-TRACE-2475](mathematics/fixed-map/registration_trace_2475.md) | Exact global additive quantum-level center-relative coproduct with fully interacting dynamics and complete finite twisted deck trace decomposition | proved |
 | [BGS-TRACE-2474](mathematics/fixed-map/registration_trace_2474.md) | Canonical additive theta Cartan multiplication: exponential coisometry and actual nonzero-kick fixed-time operator-norm nonintertwining | proved |
@@ -141,9 +144,6 @@ $$
 | [BGS-TRACE-2466](mathematics/fixed-map/registration_trace_2466.md) | Complete directed edge graph fermionic sign determinant and compression-completed deletion of dense small-support connected components in the actual positive ratio | proved |
 | [BGS-TRACE-2465](mathematics/fixed-map/registration_trace_2465.md) | Actual all-odd scope of the original selected triangular W6 matched canonical form factor and contrast | proved |
 | [BGS-TRACE-2464](mathematics/fixed-map/registration_trace_2464.md) | Actual all-odd scope of the complete finite Schur-projected matched W6 transfer to exact finite CUE | proved |
-| [BGS-TRACE-2463](mathematics/fixed-map/registration_trace_2463.md) | Actual all-odd marked first and second factorial ANOVA influence and ratio-damped equality on physical density cutoffs | proved |
-| [BGS-TRACE-2462](mathematics/fixed-map/registration_trace_2462.md) | Actual all-odd second support two-port signed transmission and scaled conditional diagonal-resolvent covariance elimination | proved |
-| [BGS-TRACE-2461](mathematics/fixed-map/registration_trace_2461.md) | All-odd extension of actual native Poisson ANOVA influence and radial-mask homogenization | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
