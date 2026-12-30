@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2317 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2380.**
-Доказано в заявленном объёме: 2246; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2323 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2386.**
+Доказано в заявленном объёме: 2252; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,12 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2386](mathematics/fixed-map/registration_trace_2386.md) | Exact passive decimated Abel datum pins the full sparse physical spectral flow but cannot be stably inverted | proved |
+| [BGS-TRACE-2385](mathematics/fixed-map/registration_trace_2385.md) | Full macro-tagged higher correlation defect cone with exact native short spectra | proved |
+| [BGS-TRACE-2384](mathematics/fixed-map/registration_trace_2384.md) | Separate positive and negative macro-tagged drift tails and conditional variance for joint one-origin limits | proved |
+| [BGS-TRACE-2383](mathematics/fixed-map/registration_trace_2383.md) | Full physical canonical current deficit and two-sided coupling stability at shrinking scales | proved |
+| [BGS-TRACE-2382](mathematics/fixed-map/registration_trace_2382.md) | Complete first-missing-order correlation cones and a sharp cubic Schur frontier under exact native-prefix comparisons | proved |
+| [BGS-TRACE-2381](mathematics/fixed-map/registration_trace_2381.md) | Shrinking central-charge bounds and the critical Gaussian envelope for actual fixed-kick signed Heisenberg traces | proved |
 | [BGS-TRACE-2380](mathematics/fixed-map/registration_trace_2380.md) | Complete positive-autocorrelation cone of quadratic defects at arbitrary stationary background and a strict pentagon obstruction | proved |
 | [BGS-TRACE-2379](mathematics/fixed-map/registration_trace_2379.md) | Full nonergodic secular law freedom under the exact native logarithmic spectrum, determinant and near-maximal band energy | proved |
 | [BGS-TRACE-2378](mathematics/fixed-map/registration_trace_2378.md) | One calibrated resonant Heisenberg scalar detects the full quadratic occupation defect and all punctured tests can miss it | proved |
@@ -138,12 +144,6 @@ $$
 | [BGS-TRACE-2373](mathematics/fixed-map/registration_trace_2373.md) | Sharp sparse-label threshold at the unchanged native spectrum, preserving all clocks and complete hard registers | proved |
 | [BGS-TRACE-2372](mathematics/fixed-map/registration_trace_2372.md) | Conditional Jensen obstruction on the actual one-origin invariant secular drift beyond all analytic Cauchy projections | proved |
 | [BGS-TRACE-2371](mathematics/fixed-map/registration_trace_2371.md) | Exact unbiased inverse of an unconditional critical sewing readout with at most one calendar query per trial | proved |
-| [BGS-TRACE-2370](mathematics/fixed-map/registration_trace_2370.md) | Full tagged local-law universality under the unchanged native logarithmic power prefix and almost maximal band energy | proved |
-| [BGS-TRACE-2369](mathematics/fixed-map/registration_trace_2369.md) | Actual sliding unit budget on the unmarked logarithmic calendar and a sharp full bare-register obstruction | proved |
-| [BGS-TRACE-2368](mathematics/fixed-map/registration_trace_2368.md) | True simultaneous signed deletion outside all modular occupation locks and exact ambiguity of the remaining row phase | proved |
-| [BGS-TRACE-2367](mathematics/fixed-map/registration_trace_2367.md) | Static native word-velocity normal form and hidden canonical energy activated by the exact off-axis bare pulse | proved |
-| [BGS-TRACE-2366](mathematics/fixed-map/registration_trace_2366.md) | Hard stationary zero-divisor principal values and exact exponential type of one-origin determinant limits | proved |
-| [BGS-TRACE-2365](mathematics/fixed-map/registration_trace_2365.md) | Optimal target-blind factorial charge witness and adaptive multi-query converse on native clocks | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

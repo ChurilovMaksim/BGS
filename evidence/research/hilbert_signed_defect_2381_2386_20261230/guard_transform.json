@@ -1,0 +1,187 @@
+{
+  "schema": "historical-exact-versus-maintained-assertion-guard-v2",
+  "policy_source": "computations/maintenance/assertion_policy.py",
+  "inserted_prologue": "if not __debug__:\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\n",
+  "entries": {
+    "computations/verification/independent_complete_physical_current.py": {
+      "original": "evidence/research/hilbert_signed_defect_2381_2386_20261230/original_verifiers/independent_complete_physical_current.py",
+      "original_sha256": "313e9b4d1cae13a6aa12676172b033a79aa9469650afe6adf4b14584dc88bb9b",
+      "maintained_sha256": "43de6e4f951cdf1ee25c65523c53c73fdb0a6e81033afa5803843fda5eb64237",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 118,
+      "unchanged_prefix_sha256": "1e2bd84219f45bc5b9b9c04ee728a343a9b91c011add4209ed9c2fdb9e4bed84",
+      "unchanged_suffix_sha256": "d4c51c44a3802f2a6639274aa0401c7f529d14d187cc067acc6cad22b0e325a6",
+      "claims": [
+        "BGS-TRACE-2383"
+      ]
+    },
+    "computations/verification/independent_correlated_drift_and_lattice_tails.py": {
+      "original": "evidence/research/hilbert_signed_defect_2381_2386_20261230/original_verifiers/independent_correlated_drift_and_lattice_tails.py",
+      "original_sha256": "4949c7dc58ca6236d5e0f45e459afea5502e785051e996976466865cc5a8bd02",
+      "maintained_sha256": "b818014dce106ad4e2f818f02e49ab2e87438147909cae916459e962e0800ad5",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 84,
+      "unchanged_prefix_sha256": "cdf0b1a23fa0543985ad9dfa56bd821a7b49bbf7cf60d6126609f268afeb8a36",
+      "unchanged_suffix_sha256": "3e1295e241e3a3ccd17d690de785e154a83da0548ab009b3f55f833787ddb6bb",
+      "claims": [
+        "BGS-TRACE-2384"
+      ]
+    },
+    "computations/verification/independent_macrotagged_defect.py": {
+      "original": "evidence/research/hilbert_signed_defect_2381_2386_20261230/original_verifiers/independent_macrotagged_defect.py",
+      "original_sha256": "a3042925629f19335c242f21b15c757162cf624620e7ed0b70c5b75b305df6d8",
+      "maintained_sha256": "64bf9f4ec132285e76ae5d4aa038bbc257338772a324013e8ea47c51c07de02d",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 129,
+      "unchanged_prefix_sha256": "7cd502133687c85651614b5b749e3fa6bda96e70bef1c7b8920f3d81a60ed573",
+      "unchanged_suffix_sha256": "94a144e984326cf257b3ee2c9e098544348beb0b26932023004261b90e5ed070",
+      "claims": [
+        "BGS-TRACE-2385"
+      ]
+    },
+    "computations/verification/independent_tagged_drift_tails.py": {
+      "original": "evidence/research/hilbert_signed_defect_2381_2386_20261230/original_verifiers/independent_tagged_drift_tails.py",
+      "original_sha256": "494c23a68ea8abf3a3ad547b70362b9256b34424ac32ed77dce7ad0acad92962",
+      "maintained_sha256": "204facee34d6021444feb52444d9bae4ef4438b9cfdecc45fda8245ba624b546",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 118,
+      "unchanged_prefix_sha256": "d08cee5655c8b7b64fb6460f624f580ef3f116a3a97212f8741aaea13b4d2550",
+      "unchanged_suffix_sha256": "9b7be2d65c0a53c570aa77f05a20abe62352530848c59d3e45e82a50cd30143d",
+      "claims": [
+        "BGS-TRACE-2384"
+      ]
+    },
+    "computations/verification/verify_higher_correlation_frontier.py": {
+      "original": "evidence/research/hilbert_signed_defect_2381_2386_20261230/original_verifiers/verify_higher_correlation_frontier.py",
+      "original_sha256": "a0c3bc24ba0fc94c097095817660cd5e8756cf4f07a24ce2ec0de4d8da76ce88",
+      "maintained_sha256": "6dc729d538969366e4b95143266d42df60805c55f97e9447652b91363ba526f1",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 23,
+      "unchanged_prefix_sha256": "d682cbdb4c8b07518bf486c58990fc391783aa20a916bfb27ad211eb1d5c3642",
+      "unchanged_suffix_sha256": "f9229b2eb60da75ffbd99a2265ed2cf3a8ead0391481e49da8e54489c4efb55d",
+      "claims": [
+        "BGS-TRACE-2382"
+      ]
+    },
+    "computations/verification/verify_independent_fixed_kick_central_moderate.py": {
+      "original": "evidence/research/hilbert_signed_defect_2381_2386_20261230/original_verifiers/verify_independent_fixed_kick_central_moderate.py",
+      "original_sha256": "0d675733737d9fbc402a43f60a16307c2cb589b17a9f15a9a34a8fb0fa70088d",
+      "maintained_sha256": "de097c21590ff46c1bf5f3a2ebfb4e57466d5880b11de6fcdd4ec1044542f943",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 142,
+      "unchanged_prefix_sha256": "ed4e8d3a91e4cae74b7bd198b985e9a8b4580cce2c7233e1675841df4012ed96",
+      "unchanged_suffix_sha256": "33da4097ff97a4576c2865e3912a41a5df8fad7d778bdba93fac9591438d7822",
+      "claims": [
+        "BGS-TRACE-2381"
+      ]
+    },
+    "computations/verification/verify_independent_higher_defect_cubic.py": {
+      "original": "evidence/research/hilbert_signed_defect_2381_2386_20261230/original_verifiers/verify_independent_higher_defect_cubic.py",
+      "original_sha256": "54a839fe820567bb461d35f28e60fca06a8ee01c56037d9f12b0fb53a2fa419f",
+      "maintained_sha256": "d7526a4981cfb731fb3c713d7fb75dbc801760936a51a94bf6e701180027d1a2",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 78,
+      "unchanged_prefix_sha256": "c0ae01107bb8d6ca1b069da8bc31cf46dff448ddb5d34dac5cf43e898928773a",
+      "unchanged_suffix_sha256": "06bb61b7dd9a2cb039ba7e2bb78a2fc5f6703fbeddbf3a3786ddb3a687b975aa",
+      "claims": [
+        "BGS-TRACE-2382"
+      ]
+    },
+    "computations/verification/verify_independent_physical_canonical_current.py": {
+      "original": "evidence/research/hilbert_signed_defect_2381_2386_20261230/original_verifiers/verify_independent_physical_canonical_current.py",
+      "original_sha256": "815087f5a7e78ef6b835a7b67ca6409ebd537eeef9fd058a8b8513bad40c74bb",
+      "maintained_sha256": "2c7a1220ad98db8a67f9f37b7bf3f203e06841b84b0dd8a00f3e49c13183a2e4",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 140,
+      "unchanged_prefix_sha256": "3f71ec55b0580847cf831ddceef6e85846253f822c2156e6a1eca998e671287d",
+      "unchanged_suffix_sha256": "7f1da522dcee67e0c422a168a65ed24d82571d9172bd3025911da731c530d1cc",
+      "claims": [
+        "BGS-TRACE-2383"
+      ]
+    },
+    "computations/verification/verify_native_fixed_kick_central_moderate.py": {
+      "original": "evidence/research/hilbert_signed_defect_2381_2386_20261230/original_verifiers/verify_native_fixed_kick_central_moderate.py",
+      "original_sha256": "7c4c888ad412ebf4e72603e658fdfa84be9cbe5793c646c9320e1db5533cab02",
+      "maintained_sha256": "97d1d57791032e405b42525e81fdd239b10dd10ab2809c1f88194a838f7244c4",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 120,
+      "unchanged_prefix_sha256": "ab93be63ccbe7d63d485cf0527a6bcd085befb2517fefcbd780a6868ddfd5a5e",
+      "unchanged_suffix_sha256": "03a78810bec8928e8e37abe38e742ef066a58cce33736a4d16e6e7487a3dfc0f",
+      "claims": [
+        "BGS-TRACE-2381"
+      ]
+    },
+    "computations/verification/verify_native_full_physical_canonical_current.py": {
+      "original": "evidence/research/hilbert_signed_defect_2381_2386_20261230/original_verifiers/verify_native_full_physical_canonical_current.py",
+      "original_sha256": "018f615c00d24bec065c2d3c47c927047e0505927cd2e16144d03b0a9336306b",
+      "maintained_sha256": "d43481e88ffec63d08e427afbf7e3abbd995ba0d52d349d4afe3567c12e4f724",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 123,
+      "unchanged_prefix_sha256": "f0ccb39d404dfe38a545859f9fada73fd94c6d42c9be5577bd930670fdd34820",
+      "unchanged_suffix_sha256": "7597a45c77361cbde7ea4f31e4959abf783cd8842e24fe0702c6d1765c2f3700",
+      "claims": [
+        "BGS-TRACE-2383"
+      ]
+    },
+    "computations/verification/verify_native_higher_defect_cubic_frontier.py": {
+      "original": "evidence/research/hilbert_signed_defect_2381_2386_20261230/original_verifiers/verify_native_higher_defect_cubic_frontier.py",
+      "original_sha256": "4029c11d79c1579f8c15ebb480383cbcf69bff9eaa21bcc17b190f5366199cf8",
+      "maintained_sha256": "690f8a0759e5690b5de5c35e8af3159a36a5abbd51a44ecc8bc61fcded5c3a38",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 133,
+      "unchanged_prefix_sha256": "5cf7ffc26c5a396d209b219e7fda2716c65a451d02a913c5dfaf0c75e9fa477b",
+      "unchanged_suffix_sha256": "05949a817973e8ab69b8e47fb6591427519351cdcdc701811b47c209138234a6",
+      "claims": [
+        "BGS-TRACE-2382"
+      ]
+    },
+    "computations/verification/verify_native_single_abel_spectral_flow.py": {
+      "original": "evidence/research/hilbert_signed_defect_2381_2386_20261230/original_verifiers/verify_native_single_abel_spectral_flow.py",
+      "original_sha256": "103055451bdf74b05a210de4ee09cc2b5c7a62b3bb12e8712d3636e2e6fb4554",
+      "maintained_sha256": "aecaef87d3d89f07bf3cdd144fd53ae5eea9b7665a45634a32fea9c3916e5673",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 145,
+      "unchanged_prefix_sha256": "1d404789c19b1b668a1b561543b1389a75af5bb4654e33543973c26bb2b4c6a3",
+      "unchanged_suffix_sha256": "e1376d903f4ab38a88be8e352aeb3e391511c47db94c042141f1fdee21bc53b4",
+      "claims": [
+        "BGS-TRACE-2386"
+      ]
+    },
+    "computations/verification/verify_native_tagged_higher_defect.py": {
+      "original": "evidence/research/hilbert_signed_defect_2381_2386_20261230/original_verifiers/verify_native_tagged_higher_defect.py",
+      "original_sha256": "fbcc9e9d12eda50cd345bed1810a2e2c0cf5b91972d9618662f147b7867a9164",
+      "maintained_sha256": "0da4b94a7368f749854e5e67ea71b4bfc092aecedef639cbc8711c77ea641d7a",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 80,
+      "unchanged_prefix_sha256": "3b34feb33e3b00e173bf7bc5cc0842afb4a2940279694e16c9a8edb5c881276c",
+      "unchanged_suffix_sha256": "2a3c92ac7735ecb54c2482a1fc81aaed3df1114f9b4afffe0a0bac4d3882e175",
+      "claims": [
+        "BGS-TRACE-2385"
+      ]
+    },
+    "computations/verification/verify_one_sided_tagged_drift_tails.py": {
+      "original": "evidence/research/hilbert_signed_defect_2381_2386_20261230/original_verifiers/verify_one_sided_tagged_drift_tails.py",
+      "original_sha256": "871866ea6786e3db0586ca4203ebfa08fc3a12975e8b9f34fb1ddbe8680dca8f",
+      "maintained_sha256": "80d9212a39b01ee867a6ca7b47bb0efd0df35fdd180a5ee0f5018ca7bcdcb5a2",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 23,
+      "unchanged_prefix_sha256": "d682cbdb4c8b07518bf486c58990fc391783aa20a916bfb27ad211eb1d5c3642",
+      "unchanged_suffix_sha256": "ffffb8a09717e4301176c4ed408f1b9a715e53cc4c25b385761128e748e6db74",
+      "claims": [
+        "BGS-TRACE-2384"
+      ]
+    },
+    "computations/verification/verify_passive_abel_spectral_flow.py": {
+      "original": "evidence/research/hilbert_signed_defect_2381_2386_20261230/original_verifiers/verify_passive_abel_spectral_flow.py",
+      "original_sha256": "fdc4cae49d8d0c1800ab5fe71a724ff8d2943c5ec17c5221b6a78ddf4de64739",
+      "maintained_sha256": "b7f9b0d885c722306d12ce334648633ddd9a5a79e0a520790b8b3599920aa773",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 23,
+      "unchanged_prefix_sha256": "d682cbdb4c8b07518bf486c58990fc391783aa20a916bfb27ad211eb1d5c3642",
+      "unchanged_suffix_sha256": "47b36fa7326d036f378dba1c75687dd4cda0f5ffa1ba1c56efbdfd838a7b2109",
+      "claims": [
+        "BGS-TRACE-2386"
+      ]
+    }
+  }
+}

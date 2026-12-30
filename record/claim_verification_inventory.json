@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "62191fff0f1b1cd2b438d0cc024c8ec0963340bd",
+  "source_blob_sha": "c27b8a0cb63e82f84749031dabda55d350ef7705",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -92599,6 +92599,255 @@
       "receipt_counts": {
         "evidence": 8,
         "verifiers": 3,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2381",
+      "title": "Shrinking central-charge bounds and the critical Gaussian envelope for actual fixed-kick signed Heisenberg traces",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "At literal kick strength, on each compact positive Heisenberg clock band, the complete coherent pair sum has a quantitative Gaussian moderate-deviation upper exponent for every shrinking charge window with diverging logarithmic speed. A critical complex Gaussian upper envelope and an improved whole-band N/log N budget follow; neither a probability law, a matching lower bound nor the signed canonical remainder is asserted.",
+      "evidence": [
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/MANIFEST.json",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/README.md",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/audits/2381/independent_fixed_kick_central_moderate_deviations.md",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/finite/2381/central_moderate_checks.json",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/finite/2381/central_moderate_lean.txt",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/finite/2381/independent_fixed_kick_central_moderate_finite.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_fixed_kick_central_moderate.py",
+        "computations/verification/verify_independent_fixed_kick_central_moderate.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFixedKickCentralModerateFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2382",
+      "title": "Complete first-missing-order correlation cones and a sharp cubic Schur frontier under exact native-prefix comparisons",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For every fixed order at least three, with a stationary unit-intensity weak limit of finite local moment of that order and a uniform corresponding moment bound, the possible raw and factorial excess measures are exactly the vaguely closed positive cone of displaced product clouds. All lower orders converge; nonzero excess forces divergence of every higher local moment on some interval. Simple exact-native-prefix comparison spectra realize the cone; the cubic tests do not prescribe the native limit.",
+      "evidence": [
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/MANIFEST.json",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/README.md",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/audits/2382/root__independent_higher_defect_cubic.md",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/audits/2382/fundamental__independent_higher_defect_cubic.md",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/finite/2382/native_higher_defect_cubic_frontier_checks.json",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/finite/2382/native_higher_defect_cubic_schur_lean.txt",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/finite/2382/independent_higher_defect_cubic.json",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/finite/2382/higher_correlation_frontier_checks.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_higher_defect_cubic_frontier.py",
+        "computations/verification/verify_independent_higher_defect_cubic.py",
+        "computations/verification/verify_higher_correlation_frontier.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeHigherDefectCubicSchurFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 8,
+        "verifiers": 3,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2383",
+      "title": "Full physical canonical current deficit and two-sided coupling stability at shrinking scales",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the true fixed generator, the full two-shore signed current has the stated uniform normalized charge and whole-band bounds. Symmetric changes of the physical coupling on the inverse-square Heisenberg scale have the proved absolute stability under the stated shrinking displacement; this varies the operator itself, not just an angle or a phase-averaged surrogate. No central cancellation or Sine limit follows.",
+      "evidence": [
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/MANIFEST.json",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/README.md",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/audits/2383/independent_complete_physical_current_review.md",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/audits/2383/independent_full_physical_canonical_current.md",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/finite/2383/full_physical_current_checks.json",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/finite/2383/full_physical_current_lean.txt",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/finite/2383/independent_complete_physical_current.json",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/finite/2383/independent_physical_canonical_current_finite.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_full_physical_canonical_current.py",
+        "computations/verification/independent_complete_physical_current.py",
+        "computations/verification/verify_independent_physical_canonical_current.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFullPhysicalCanonicalCurrentFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 8,
+        "verifiers": 3,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2384",
+      "title": "Separate positive and negative macro-tagged drift tails and conditional variance for joint one-origin limits",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Each one-sided drift tail recovers the full missing intensity measure including singular macro mass, while after conditional centering the tail defect is the local density minus conditional intensity. The masked principal expectation does not require absolute integrability. Under local saturation and finite conditional width second moment, the conditional drift variance and drift-width covariance obey the exact stated identities. This does not establish native saturation.",
+      "evidence": [
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/MANIFEST.json",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/README.md",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/audits/2384/independent_tagged_drift_tails_review.md",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/audits/2384/independent_correlated_tagged_drift_review.md",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/finite/2384/one_sided_tagged_drift_tails_checks.json",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/finite/2384/one_sided_tagged_drift_tails_lean.txt",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/finite/2384/independent_tagged_drift_tails.json",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/finite/2384/independent_correlated_drift_and_lattice_tails.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_one_sided_tagged_drift_tails.py",
+        "computations/verification/independent_tagged_drift_tails.py",
+        "computations/verification/independent_correlated_drift_and_lattice_tails.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/OneSidedTaggedDriftTailsFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 8,
+        "verifiers": 3,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2385",
+      "title": "Full macro-tagged higher correlation defect cone with exact native short spectra",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For fixed order at least two, a tagged stationary target with componentwise unit mean intensity and the stated finite local moments has exactly the positive tagged product-cloud excess cone. Conditional excess can concentrate singularly in the macroscopic tag, while all lower correlations have their target limits. Simple native-prefix comparison spectra realize every allowed tagged defect. There is no claim of native drift, native excess or an evaluated fixed-spectrum limit.",
+      "evidence": [
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/MANIFEST.json",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/README.md",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/audits/2385/independent_macrotagged_defect_review.md",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/finite/2385/native_tagged_higher_defect_checks.json",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/finite/2385/reproduced_tagged_higher_defect_lean.log",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/finite/2385/independent_macrotagged_defect.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_tagged_higher_defect.py",
+        "computations/verification/independent_macrotagged_defect.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTaggedHigherDefectFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2386",
+      "title": "Exact passive decimated Abel datum pins the full sparse physical spectral flow but cannot be stably inverted",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "In the specified algebraic same-dimension class, one exact positive real-attenuation decimated Abel measurement at a nonzero real algebraic coupling, with coprime progression parameters and the prescribed transcendental attenuation, identifies the entire projective spectral flow up to a single scalar character and one global orientation. A finite consecutive-coefficient encoding also suffices; exact equality is essential and uniform inverse stability fails even in fixed dimension. No microscopic universality is asserted.",
+      "evidence": [
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/MANIFEST.json",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/README.md",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/audits/2386/independent_single_passive_abel_spectral_flow.md",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/finite/2386/single_abel_spectral_flow_checks.json",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/finite/2386/single_abel_spectral_flow_lean.txt",
+        "evidence/research/hilbert_signed_defect_2381_2386_20261230/finite/2386/passive_abel_spectral_flow_checks.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_single_abel_spectral_flow.py",
+        "computations/verification/verify_passive_abel_spectral_flow.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSingleAbelSpectralFlowFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
         "formalization": 1
       },
       "methods": [
