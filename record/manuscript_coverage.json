@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "daceb179b1c54045c0b88c873dec39203fee1e3866378e9cb90f55189119b62f",
+  "registry_sha256": "b1b3e4272bcd71f4b5a53a57856caf372f1e39603c7c0b9fc6bc6ae59522b30a",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -114,6 +114,7 @@
     "manuscript/unified_sections/grothendieck_positive_ratio_2419_2429.tex",
     "manuscript/unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex",
     "manuscript/unified_sections/grothendieck_rigidity_ratio_2437_2446.tex",
+    "manuscript/unified_sections/grothendieck_native_anova_2447_2448.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -181,15 +182,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2383,
-    "claim_sources": 2142,
-    "claims_with_prose_locator": 2244,
+    "claims": 2385,
+    "claim_sources": 2144,
+    "claims_with_prose_locator": 2246,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 56,
-    "claims_with_either_locator": 2383,
+    "claims_with_either_locator": 2385,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3331,
-    "topic_paths_without_direct_registered_claim": 1200
+    "maintained_topic_paths": 3335,
+    "topic_paths_without_direct_registered_claim": 1202
   },
   "claims": [
     {
@@ -110766,6 +110767,96 @@
       ],
       "registered_boundary": "For each fixed native bounded positive marked screened Ward test and each prescribed accuracy, uniformly over actual circular spectra a fixed finite signed combination of complete positive ratio joint moments, at the same fixed pair of interior radii, approximates the true residual. Exact full finite Schur-projected matching evaluates that signed combination on the reference with error at most the prescribed accuracy; only the corresponding complete grouped unmatched signed combination survives. Together with one first triangular projected unmatched upper, these signed tests suffice for weak Sine2. Neither signed cancellation nor native upper is actually estimated.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2447",
+      "state": "proved",
+      "title": "Actual native positive determinant-ratio Poisson phase ANOVA has exact sharp total coordinate influence limit",
+      "source": "mathematics/fixed-map/registration_trace_2447.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_native_anova_2447_2448.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_native_anova_2447_2448.tex",
+          "line": 6
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1447",
+        "BGS-TRACE-2421",
+        "BGS-TRACE-2431",
+        "BGS-TRACE-2436"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/finite_replay.json",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/canonical_render.json",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/README.md",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/audits/independent_poisson_anova_influence_mask_and_coarse_density_audit.md",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/manifest.json",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-finite.json",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-guard--O.txt",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-guard--OO.txt",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-guard-env.txt",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-guard.txt",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_poisson_anova_influence.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePoissonAnovaInfluenceFinite.lean"
+      ],
+      "registered_boundary": "For the literal original physical unitary in its exact kick-generator eigenbasis, the auxiliary independent Poisson boundary phase ANOVA gives nonnegative orthogonal coordinate-support weights of the genuine positive determinant ratio at every fixed radial pair. The true total influence converges exactly to 2b by fixed-date native diagonal return suppression and elementary scalar Schur recursion. The nonempty support mass is the physical positive pin deficit; its value and higher support cost are not proved. No native randomization, Sine2 law or J2 closure.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2448",
+      "state": "proved",
+      "title": "Actual native Bernoulli Poisson phase-mask radial homogenization and exact coarse-density stability",
+      "source": "mathematics/fixed-map/registration_trace_2448.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_native_anova_2447_2448.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_native_anova_2447_2448.tex",
+          "line": 132
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1447",
+        "BGS-TRACE-2447"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/finite_replay.json",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/canonical_render.json",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/README.md",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/audits/independent_poisson_anova_influence_mask_and_coarse_density_audit.md",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/manifest.json",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-finite.json",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-guard--O.txt",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-guard--OO.txt",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-guard-env.txt",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-guard.txt",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_poisson_anova_influence.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePoissonAnovaInfluenceFinite.lean"
+      ],
+      "registered_boundary": "The entire native nonnegative ANOVA support generating function is uniformly in mask probability asymptotic to the scalar radial damping and smaller independent Poisson phase noise of the unchanged generator basis. For every unitary and basis a universal finite integrated variance bound and exact holomorphic mean control positive coarse density under heavy-tailed Poisson phase noise, without assuming tiny uniformly bounded angles. These are exact or asymptotic auxiliary comparison mechanisms for a scalar of the true map, not an actual physical determinant-ratio upper bound or microscopic law.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -122095,6 +122186,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_poisson_phase_mask_radial_homogenization_and_density_stability.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_polylog_cross_block_all_spectrum_recovery.md",
       "topics": [
         "fixed-map"
@@ -122354,6 +122452,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_positive_ratio_matched_log_normal_incompatibility_and_forced_compensation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_positive_ratio_poisson_phase_anova_and_exact_influence.md",
       "topics": [
         "fixed-map"
       ],
@@ -136396,6 +136501,24 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2446"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2447.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2447"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2448.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2448"
       ]
     },
     {

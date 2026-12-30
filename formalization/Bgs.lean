@@ -1615,3 +1615,4 @@ import Bgs.NativeBlaschkeProfileProductsFinite
 import Bgs.NativePositiveIntegerBlaschkeWardFinite
 import Bgs.NativeIntegerSchurZeroAtomSineEdgeFinite
 import Bgs.MarkedWardFixedRatioUnmatchedFinite
+import Bgs.NativePoissonAnovaInfluenceFinite

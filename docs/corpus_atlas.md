@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3331 maintained proof notes; 10 topic views; 2383 core claim IDs.**
+**3335 maintained proof notes; 10 topic views; 2385 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2312 |
+| proved | 2314 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3129 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3133 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -1378,6 +1378,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Sharp Planck-order norm obstruction with the actual eigenbasis, exact native prefix, and near-doublets](../mathematics/fixed-map/native_planck_norm_exact_prefix_doublet_obstruction.md) | Consult proof and full ledger |
 | [A genuine Planck-close unitary obstruction: robust marked designs do not determine the deterministic BGS pin](../mathematics/fixed-map/native_planck_spectral_rounding_robust_marked_design_barrier.md) | `BGS-TRACE-1946` (proved) |
 | [Uniform pointwise Planck-area signed periodic-root field from rectangular packet trace-class factorization](../mathematics/fixed-map/native_pointwise_planck_root_field.md) | `BGS-TRACE-1503` (proved) |
+| [Native Bernoulli phase-mask radial homogenization and exact coarse-density stability under Poisson generator phases](../mathematics/fixed-map/native_poisson_phase_mask_radial_homogenization_and_density_stability.md) | Consult proof and full ledger |
 | [Unconditional polylogarithmic-clock recovery of the complete native spectrum from independent physical probe states](../mathematics/fixed-map/native_polylog_cross_block_all_spectrum_recovery.md) | `BGS-TRACE-2033` (proved) |
 | [Canonical exterior transfer through enlarged sparse protected cubes](../mathematics/fixed-map/native_polylog_cube_exterior_transfer.md) | `BGS-TRACE-974` (proved) |
 | [Actual one-adjoint Hölder mixing in logarithmic-squared time and effective curvature fluctuation mass](../mathematics/fixed-map/native_polylog_holonomy_transfer_mixing_effective_curvature_variance.md) | Consult proof and full ledger |
@@ -1411,6 +1412,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Positive physical coupling windows at the literal canonical pin](../mathematics/fixed-map/native_positive_physical_coupling_windows_and_signed_canonical_pin.md) | Consult proof and full ledger |
 | [Positive Poisson probes generate the complete screened marked Ward hierarchy](../mathematics/fixed-map/native_positive_poisson_probes_generate_screened_marked_ward.md) | Consult proof and full ledger |
 | [The whole matched positive determinant-ratio hierarchy has a lognormal obstruction: forced negative unmatched compensation for every radial pair](../mathematics/fixed-map/native_positive_ratio_matched_log_normal_incompatibility_and_forced_compensation.md) | Consult proof and full ledger |
+| [Exact Poisson phase ANOVA of the actual positive determinant-ratio pin and its native total influence limit](../mathematics/fixed-map/native_positive_ratio_poisson_phase_anova_and_exact_influence.md) | Consult proof and full ledger |
 | [Actual stationary soft aperture selection and optimal short-clock filtering obstruction](../mathematics/fixed-map/native_positive_soft_aperture_stationary_excess_and_filter_barriers.md) | `BGS-TRACE-1327` (proved) |
 | [A positive-measure family of actual moving trapped-center logarithmic contraction gates](../mathematics/fixed-map/native_positive_trapped_measure_moving_monitored_gate_fclt.md) | `BGS-TRACE-1268` (proved) |
 | [Postmeasurement-information uncertainty for all tight pure-state encodings](../mathematics/fixed-map/native_postmeasurement_information_uncertainty.md) | Consult proof and full ledger |
@@ -3069,6 +3071,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2444: Exact positive integer Blaschke–Schur cubic Ward degree moment and sharp unconditional convex clock floor](../mathematics/fixed-map/registration_trace_2444.md) | `BGS-TRACE-2444` (proved) |
 | [BGS-TRACE-2445: Sharp positive integer Blaschke zero atom and quadratic Sine2 degree edge on every sublinear collar](../mathematics/fixed-map/registration_trace_2445.md) | `BGS-TRACE-2445` (proved) |
 | [BGS-TRACE-2446: Entire actual bounded marked screened Ward family reduces to fixed signed combinations of complete Schur-projected positive ratio unmatched moments](../mathematics/fixed-map/registration_trace_2446.md) | `BGS-TRACE-2446` (proved) |
+| [BGS-TRACE-2447: Actual native positive determinant-ratio Poisson phase ANOVA has exact sharp total coordinate influence limit](../mathematics/fixed-map/registration_trace_2447.md) | `BGS-TRACE-2447` (proved) |
+| [BGS-TRACE-2448: Actual native Bernoulli Poisson phase-mask radial homogenization and exact coarse-density stability](../mathematics/fixed-map/registration_trace_2448.md) | `BGS-TRACE-2448` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |

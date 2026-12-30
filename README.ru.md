@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2383 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2446.**
-Доказано в заявленном объёме: 2312; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2385 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2448.**
+Доказано в заявленном объёме: 2314; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,8 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2448](mathematics/fixed-map/registration_trace_2448.md) | Actual native Bernoulli Poisson phase-mask radial homogenization and exact coarse-density stability | proved |
+| [BGS-TRACE-2447](mathematics/fixed-map/registration_trace_2447.md) | Actual native positive determinant-ratio Poisson phase ANOVA has exact sharp total coordinate influence limit | proved |
 | [BGS-TRACE-2446](mathematics/fixed-map/registration_trace_2446.md) | Entire actual bounded marked screened Ward family reduces to fixed signed combinations of complete Schur-projected positive ratio unmatched moments | proved |
 | [BGS-TRACE-2445](mathematics/fixed-map/registration_trace_2445.md) | Sharp positive integer Blaschke zero atom and quadratic Sine2 degree edge on every sublinear collar | proved |
 | [BGS-TRACE-2444](mathematics/fixed-map/registration_trace_2444.md) | Exact positive integer Blaschke–Schur cubic Ward degree moment and sharp unconditional convex clock floor | proved |
@@ -142,8 +144,6 @@ $$
 | [BGS-TRACE-2435](mathematics/fixed-map/registration_trace_2435.md) | Entirely bounded weak-Sine2 criterion from one Laplace or void upper pin and bounded marked Ward | proved |
 | [BGS-TRACE-2434](mathematics/fixed-map/registration_trace_2434.md) | One combined signed Abel upper also pins the sine density mixture and identifies its exact cubic DC density defect | proved |
 | [BGS-TRACE-2433](mathematics/fixed-map/registration_trace_2433.md) | Uniform microscopic stability under Hardy model-space determinantal dressing of arbitrary circular spectra | proved |
-| [BGS-TRACE-2432](mathematics/fixed-map/registration_trace_2432.md) | Complete actual projected unmatched signed criterion reduces to bounded total degree with an exponential tail | proved |
-| [BGS-TRACE-2431](mathematics/fixed-map/registration_trace_2431.md) | Bounded positive Ward alone forces the sine density mixture; one positive pair Abel upper pin forces full weak Sine2 and canonical pair value | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

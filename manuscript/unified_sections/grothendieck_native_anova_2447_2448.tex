@@ -1,0 +1,232 @@
+% Gaussian and echo proofs with separate review and explicit finite formalization scope.
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+\newcommand{\GrothAnovaDisplay}[2]{\par\begingroup\smallskip\noindent\makebox[\linewidth][c]{\sbox0{\(\displaystyle #1\)}\ifdim\wd0>.91\linewidth\resizebox{.91\linewidth}{!}{\usebox0}\else\usebox0\fi\hspace{.5em}#2}\par\smallskip\endgroup}
+
+% exact source abc478823db80ace28dd5fc0d2db6b5eb42b88c47d9b7fcc9c8c99d857b6c49e
+\noindent\textbf{BGS-TRACE-2447.} \BgsSource{mathematics/fixed-map/native_positive_ratio_poisson_phase_anova_and_exact_influence.md}{Proof source.}\par
+\subsection{Exact Poisson phase ANOVA of the actual positive determinant-ratio pin and its native total influence limit}
+
+\textbf{Native scope.} Retain the literal fixed-coupling tower and use an exact orthonormal eigenbasis of its actual kick generator. This is an exact auxiliary harmonic representation of a scalar evaluated on the \emph{unchanged} physical unitary, not a replacement of the physical spectrum by random phases. We evaluate the full total coordinate influence on this representation at every fixed pair of positive radii. The scalar variance, equivalent to the currently missing one-sided projected unmatched bound, is not evaluated.
+
+The only native dynamical input is the actual fixed-iterate regular-slab collective compactness of TRACE1447, in \nolinkurl{native_collective_compactness_regular_energy_transitions.md} (source SHA \nolinkurl{c4381b55d1482400c82bd8798d086103d02ae3dbdec05301cf7b94f15d3df41c}), together with its atomless energy Weyl law. We use it only at fixed finitely many dates before taking the limit. No growing-clock operator-norm estimate or rate is assumed. The finite projected matched positive determinant-ratio benchmark and bounded Ward mixture theorem are retained as previously established.
+
+Fix \(0<a<b<\infty\), set \(r=e^{-a/N}\), \(t=e^{-b/N}\), \(A=rt\), \(C=t/r\), and let \(z\) run over the unit circle with normalized Haar measure (the one original common origin). Write \(U\) for the physical unitary in the stated generator basis. For complex \(w=(w_1,\ldots,w_N)\) in the closed polydisk put \(W=\operatorname{diag}(w_i)\) and
+\GrothAnovaDisplay{F_z(w)=\frac{\det(rI-zWU)}{\det(I-rzWU)}.}{}
+ The genuine positive scalar is precisely
+\GrothAnovaDisplay{Z_N(z)=|F_z(t\mathbf1)|^2=e^{-2a}|D_U(Cz)/D_U(Az)|^2,\qquad V_N^{\rm pin}=1-\int Z_N(z)\,dz.}{}
+ Here \(V_N^{\rm pin}\) is a new bounded deficit notation, not the original canonical pair \(V_N\).
+
+\subsubsection{1. Exact full variance and orthogonal support decomposition}
+
+The denominator is nonzero on the closed polydisk. For \(S=zWU\) the transfer matrix \(\Theta=(rI-S)(I-rS)^{-1}\) satisfies
+\GrothAnovaDisplay{I-\Theta^*\Theta=(1-r^2)(I-rS)^{-*}(I-S^*S)(I-rS)^{-1}\succeq0.}{}
+ This follows by expanding the middle difference \((I-rS)^*(I-rS)-(rI-S)^*(rI-S)\). In particular \(|F_z|\le1\), and \(|F_z|=1\) on the entire distinguished boundary where \(S\) is unitary.
+
+Use independent auxiliary boundary variables with the Poisson law
+\GrothAnovaDisplay{d\nu_t(w)=\frac{1-t^2}{|w-t|^2}\,d\operatorname{Haar}(w).}{}
+ They can equivalently be sampled as \(w=(t+\zeta)/(1+t\zeta)\) for uniform \(\zeta\) on the circle. Let \(P_i\) denote integration of the \(i\)th variable in \(L^2(\nu_t^{\otimes N})\) and \(\Delta_i=I-P_i\). The analytic mean-value formula replaces a variable exactly by \(t\). All \(P_i,\Delta_i\) commute and are orthogonal projections. For a subset \(B\) of generator labels define
+\GrothAnovaDisplay{f_B=\prod_{i\in B}\Delta_i\prod_{i\notin B}P_iF_z,\qquad
+ h_B=\int \|f_B\|_{L^2(\nu_t^N)}^2\,dz .}{}
+ These are nonnegative, their sum is one, and \(h_\varnothing=\int Z_N\). In particular the exact physical one-sided pin is the lower bound on
+\GrothAnovaDisplay{V_N^{\rm pin}=\sum_{B\ne\varnothing}h_B
+  =\int \mathop{\rm Var}_{\nu_t^N} F_z(w)\,dz.                 }{(1)}
+ Neither phase decorrelation of the original orbit expansion nor weak spectral transport is required for this identity.
+
+Define the total coordinate influence and the excess counting multi-coordinate support repeatedly by
+\GrothAnovaDisplay{I_N=\sum_i\int\|\Delta_iF_z\|_2^2\,dz=\sum_B |B|h_B,\qquad
+ M_N^{\rm multi}=I_N-V_N^{\rm pin}=\sum_{|B|\ge2}(|B|-1)h_B.
+ }{(2)}
+ The \textbf{new actual limit} proved below is
+\GrothAnovaDisplay{\boxed{I_N\longrightarrow 2b.}                              }{(3)}
+ Consequently the one-sided projected unmatched upper pin is equivalent to
+\GrothAnovaDisplay{\limsup M_N^{\rm multi}\le 2b-1+\mathcal M(a,b),
+ \qquad \mathcal M(a,b)=e^{-2a}+\frac{a^2}{b^2-a^2}(e^{-2a}-e^{-2b}).
+ }{(4)}
+ This is an exact positive native support-cost target; (3) evaluates its entire first influence background. It does not bound the multi-coordinate part in (4).
+
+\subsubsection{2. Complete exact martingale channels}
+
+Reveal the \(N\) auxiliary boundary variables in any order. The conditional expectation after each reveal equals \(F_z\) evaluated with the revealed coordinates at their boundary phases and the others at \(t\). The variance in (1) is the sum of all the orthogonal martingale increment variances.
+
+For any particular coordinate with the others held fixed at arbitrary allowed values, the determinant is affine in that row. Thus its dependence is \(f(w)=(q_0+q_1w)/(1-\mu w)\), with \(|\mu|\le r\). Indeed Schur complementation writes the denominator coefficient \(\mu=rz c_i(rz)\) where, with the other row phases collected in a diagonal \(W_{\hat i}\), the analytic first-return function is
+\GrothAnovaDisplay{c_i(v)=U_{ii}+U_{i,\hat i}(I-v W_{\hat i} U_{\hat i,\hat i})^{-1}v W_{\hat i}U_{\hat i,i}.}{}
+ The colligation identity \(1+\|x\|^2=|c_i|^2+\|u\|^2\), where \(u=U_{\hat i,i}+U_{\hat i,\hat i}x\) and \(x=vW_{\hat i}u\), proves \(|c_i|\le1\) in the disk. In particular no exceptional zero of the affine numerator needs to be divided out. Composing with \((t+\zeta)/(1+t\zeta)\) and summing the elementary geometric-series Parseval gives the exact conditional variance
+\GrothAnovaDisplay{\boxed{\operatorname{Var}_{\nu_t}f
+   =\frac{(1-t^2)|q_1+\mu q_0|^2}{|1-\mu t|^2(1-|\mu|^2)}.}     }{(5)}
+ For clarity, \(f(w)-f(t)=(q_1+\mu q_0)(w-t)/[(1-\mu w)(1-\mu t)]\), and the disk automorphism replaces this by a geometric series in \(\zeta\) with first factor \((1-t^2)(q_1+\mu q_0)/(1-\mu t)^2\) and ratio \((\mu-t)/(1-\mu t)\). Its modulus squared denominator sum is the reciprocal of \(1-| (\mu-t)/(1-\mu t)|^2=(1-t^2)(1-|\mu|^2)/|1-\mu t|^2\). This proves (5) without any assumption on a typical first-return degree.
+
+In particular single-coordinate ANOVA components use all other coordinates at \(t\). Here the actual diagonal two-height resolvents \(g_{A,i}=[(I-AzU)^{-1}]_{ii}\) and \(g_{C,i}=[(I-CzU)^{-1}]_{ii}\) give, by a rank-one row update, the complete positive singleton value
+\GrothAnovaDisplay{\sum_i h_{\{i\}}=\int Z_N(z)(1-t^2)\sum_i
+ \frac{|g_{C,i}-g_{A,i}|^2}{t^2|g_{A,i}|^2-|g_{A,i}-1|^2}\,dz.
+ }{(6)}
+ Indeed when changing \(w_i\) from \(t\), the rank-one determinant factors are \(g_{C,i}[1-\lambda w_i]\) and \(g_{A,i}[1-\mu w_i]\), with \(\lambda=(g_{C,i}-1)/(t g_{C,i})\), \(\mu=(g_{A,i}-1)/(t g_{A,i})\). Both \(g\) have strictly positive real part since both radii are interior; the denominator in (6) is strictly positive by the actual \(|\mu|\le r\). Substitute these factors into (5). Moreover
+\GrothAnovaDisplay{t^2|g_{A,i}|^2-|g_{A,i}-1|^2
+   =2\Re g_{A,i}-1-(1-t^2)|g_{A,i}|^2\le 2\Re g_{A,i}-1 .}{}
+ Weighted Cauchy--Schwarz hence lower bounds (6) by
+\GrothAnovaDisplay{\int Z_N(1-t^2)\frac{|\operatorname{Tr}[(I-CzU)^{-1}-(I-AzU)^{-1}]|^2}
+                   {2\Re\operatorname{Tr}(I-AzU)^{-1}-N}\,dz .}{}
+ This last bound is basis-free, but the original (6) retains the literal generator basis. It is only a lower bound for (1); all multi-coordinate interactions in (2) remain.
+
+\subsubsection{3. Terminal coordinate influences have an exact harmonic representation}
+
+For the influence \(\|\Delta_iF_z\|^2\), all other coordinates are on the boundary under \(\nu_t\). In this case the affine function in coordinate \(i\) is exactly a degree-one Blaschke product up to a unit scalar, even when the underlying unitary has a noncyclic basis vector. To see it, on the full boundary use determinant self-inversion
+\GrothAnovaDisplay{\det(I-r^{-1}S)=(-r^{-1})^N\det(S)\overline{\det(I-rS)} .}{}
+ The unit factor \(\det(S)\) is linear in \(w_i\), and the affine denominator has the form \(d_0(1-\mu w_i)\) with \(d_0\ne0\), \(|\mu|\le r<1\). Substituting on \(|w_i|=1\) gives \(f(w_i)=\chi(w_i-\bar\mu)/(1-\mu w_i)\) with \(|\chi|=1\) independent of \(w_i\). Analytic continuation gives the same formula inside the disk. Thus
+\GrothAnovaDisplay{I_N=(1-t^2)\sum_i\int E_{w_{\hat i}}
+      \frac{1-|\mu_i(z)|^2}{|1-t\mu_i(z)|^2}\,dz,
+ \qquad \mu_i(z)=rz c_i(rz).
+ }{(7)}
+ For every fixed other-phase configuration, the bounded analytic function \(\mu_i(z)\) has \(\mu_i(0)=0\). Consequently the positive real harmonic kernel
+\GrothAnovaDisplay{\frac{1-t^2|\mu_i(z)|^2}{|1-t\mu_i(z)|^2}
+ =\Re\frac{1+t\mu_i(z)}{1-t\mu_i(z)}}{}
+ has \(z\)-mean exactly one. Since \(|\mu_i|\le r\), factor the integrand in (7) as this kernel times \((1-|\mu_i|^2)/(1-t^2|\mu_i|^2)\). The second factor decreases in \(|\mu_i|^2\). This proves the universal finite bounds
+\GrothAnovaDisplay{N(1-t^2)\frac{1-r^2}{1-t^2r^2}\le I_N\le N(1-t^2).               }{(8)}
+
+
+\subsubsection{4. Actual fixed-date return suppression implies the sharp native limit (3)}
+
+First we give the precise implication of TRACE1447. For each fixed integer \(d\ge1\), the doubly stochastic matrix \(P_N(d)\) of true coherent fixed-power transition probabilities in the generator basis has operator norm at most one. On a regular compact energy slab \(K\) excluding the finite exceptional set for this \(d\), its compressed matrix admits for each fixed \(\epsilon>0\) an operator-norm \(\epsilon\) approximation by rank at most \(R_{K,\epsilon,d}\) independent of \(N\). The approximant has operator norm at most \(1+\epsilon\), so its absolute trace is at most \((1+\epsilon)R_{K,\epsilon,d}\), and the trace error at most \(N\epsilon\). The omitted diagonal probabilities cost at most the number of omitted indices because they lie in \([0,1]\). The atomless energy Weyl law allows choosing such compact slabs with omitted fraction arbitrarily small. Divide by \(N\), exhaust the slabs and send approximation precision to zero. This proves for every fixed \(d\) the actual diagonal-return statement
+\GrothAnovaDisplay{\frac1N\sum_i |(U^d)_{ii}|^2\longrightarrow0.                  }{(9)}
+ Only actual fixed powers occur in (9), not powers of the one-step Markov transition.
+
+We now transfer (9) solely to the finite-date auxiliary first-return coefficients used in (7). Draw all \(w_i\) independently from \(\nu_t\) and put \(V=WU\). Since \(E w_i=t\) and \(|w_i|=1\), the expected normalized squared Hilbert--Schmidt distance of \(V\) and \(U\) is \(2(1-t)=O_b(N^{-1})\). For each fixed \(d\), the unitary telescoping expansion gives \(\|V^d-U^d\|_{2,N}\le d\|V-U\|_{2,N}\). Thus the analogous expected diagonal-return average for \(V\) tends to zero by (9). For the selected label \(i\), set its own phase equal to one, obtaining \(V^{(i)}\); all other boundary phases stay unchanged. The change of its \(d\)th diagonal return from that of \(V\) is bounded by \(d|w_i-1|\) via operator-norm unitary telescoping. Averaging this squared bound over the selected label and phases costs at most \(2d^2(1-t)=o(1)\). It follows that for each fixed \(d\), \((V^{(i)d})_{ii}\) tends to zero in probability when \(i\) is uniform among labels and the other phases have the exact Poisson law. No transfer of microscopic spectra is used.
+
+For these same phases the first-return identity (Schur complementation) is
+\GrothAnovaDisplay{[(I-vV^{(i)})^{-1}]_{ii}=(1-v c_i(v))^{-1}
+                    =1+\sum_{d\ge1}(V^{(i)d})_{ii}v^d .}{}
+ The first \(K\) Taylor coefficients of \(c_i\) therefore tend jointly to zero in probability for every fixed \(K\); each is a polynomial with zero constant term in the first \(K\) actual diagonal return coefficients. They determine the first \(K\) Schur parameters continuously at the zero vector: explicitly put \(c^{(0)}=c_i\), \(\alpha_j=c^{(j)}(0)\), and
+\GrothAnovaDisplay{c^{(j+1)}(v)=\frac{c^{(j)}(v)-\alpha_j}
+                    {v(1-\bar\alpha_j c^{(j)}(v))}.}{}
+ For \(|\alpha_j|<1\), the Möbius map of the disk sends its value at zero to zero, so Schwarz's lemma makes \(c^{(j+1)}\) again a disk Schur function (the origin is a removable singularity). At the all-zero Taylor vector these finite rational Taylor operations are continuous, with denominators \(1-|\alpha_j|^2\) equal to one there. Hence the first \(K\) parameters jointly tend to zero in probability. Possible terminal constant-inner functions outside a prescribed good event do not affect this assertion.
+
+Fix \(K\) and \(0<\eta<1\), and call a label and other-phase configuration good when all these \(K\) parameters have modulus at most \(\eta\). Its probability tends to one. Write \(q=(1-\eta)/(1+\eta)>0\). The inverse disk Schur recursion gives, uniformly at \(|v|=r\),
+\GrothAnovaDisplay{1-|c^{(j)}(v)|^2
+ =\frac{(1-|\alpha_j|^2)(1-|v c^{(j+1)}(v)|^2)}
+        {|1+\bar\alpha_j v c^{(j+1)}(v)|^2}
+ \ge q\big[(1-r^2)+r^2(1-|c^{(j+1)}(v)|^2)\big].}{}
+ Iterating through all \(K\) good parameters and dropping the last nonnegative remainder gives
+\GrothAnovaDisplay{1-|\mu_i(z)|^2=1-r^2|c_i(rz)|^2
+ \ge(1-r^2)L_{N,K,\eta},\qquad
+ L_{N,K,\eta}=1+\sum_{\ell=1}^K q^\ell r^{2\ell}.               }{(10)}
+ This bound holds on the \textbf{whole} \(z\)-circle for each good sampled configuration. Hence its harmonic mean in (7) is legitimate without any origin conditioning or exceptional arc estimate. By monotonicity of \(x/(1-t^2+t^2x)\) for \(x\in[0,1]\), the good-config contribution to \(I_N/[N(1-t^2)]\) is bounded below by the good probability times
+\GrothAnovaDisplay{\frac{(1-r^2)L_{N,K,\eta}}{1-t^2+t^2(1-r^2)L_{N,K,\eta}}.}{}
+ All bad-config terms in (7) are nonnegative. Now take \(N\to\infty\) at fixed \(K,\eta\), using \(N(1-r^2)\to2a\) and \(N(1-t^2)\to2b\). Next take \(\eta\downarrow0\), then \(K\to\infty\). The lower limit of \(I_N/[N(1-t^2)]\) is at least \((K+1)a/(b+(K+1)a)\) for every finite \(K\), and therefore at least one. Its upper bound is exactly one by (8). This proves (3). It is important that only fixed-date returns and finite Schur recursions were used; no estimates uniform in \(K\) at a fixed dimension are needed.
+
+\subsubsection{5. What this native evaluation forces and what remains}
+
+With the exact projected finite matched reference from the preceding ratio theorem, the actual signed projected unmatched upper condition is equivalent to \(\liminf V_N^{\rm pin}\ge1-\mathcal M(a,b)\). By (2),(3), this is exactly (4). In particular \(\sum_{B\ne\varnothing}|B|h_B\) has its genuine native limit \(2b\), even though \(\sum_{B\ne\varnothing}h_B\) is unresolved. A bounded first support moment does not determine the nonempty-support mass.
+
+For example, conditionally on the bounded marked Ward limits, the previously proved density-mixture characterization and strict convex decreasing Laplace density response imply \(\liminf\int Z_N\ge\mathcal M(a,b)\) (every limiting density mixture has mean density at most one). Hence the actual multi-coordinate cost has necessarily
+\GrothAnovaDisplay{\liminf M_N^{\rm multi}\ge 2b-1+\mathcal M(a,b)>0.              }{(11)}
+ The strict positivity follows even from the weaker universal lower influence \(2ab/(a+b)\): the density response \(m(d)=[b^2e^{-2ad}-a^2e^{-2bd}]/(b^2-a^2)\) has \(m(0)=1\), \(m'(0)=-2ab/(a+b)\) and \(m''(d)=4a^2b^2(e^{-2ad}-e^{-2bd})/(b^2-a^2)>0\) for \(d>0\). Thus the proposed mechanism of deleting all higher support interactions cannot yield the desired Ward-compatible law; (4) requires their precise upper cost, not disappearance. This consequence is conditional on the Ward limits, not a claim that those native limits already hold.
+
+A useful exact control for any further support estimate is that for a set \(G\) of coordinate labels,
+\GrothAnovaDisplay{1-\int\|\prod_{i\in G}P_iF_z\|^2 dz
+       =\sum_{B:B\cap G\ne\varnothing}h_B .}{}
+ The left side damps exactly those rows to \(t\), retaining all other boundary phases, and can be evaluated through the determinant contraction in Section 1. Its rank of positive defect is at most \(|G|\). For \(G=\{i,j\}\), inclusion-exclusion gives \(\int\|\Delta_i\Delta_jF_z\|^2dz\) as the sum of the two single-row deficits minus the two-row deficit, an exact bounded two-channel generator interaction. These are actual conditional phase integrals, not independent path intensity replacements. At present no native upper evaluation of their full weighted support cost is available.
+
+The conclusion establishes a native sharp total influence in a positive non-oscillatory representation of the single projected determinant-ratio pin. It does \textbf{not} establish its one-sided value, bounded marked Ward convergence, the canonical unbounded pair value, or weak Sine\textsubscript{2}. The remaining estimate (4) retains all multidimensional support correlations.
+
+
+% exact source f00bb32d48e68cb74fbbd0fbb71feecb62c95f0729982e5fe0b68655d1d2c7a0
+\noindent\textbf{BGS-TRACE-2448.} \BgsSource{mathematics/fixed-map/native_poisson_phase_mask_radial_homogenization_and_density_stability.md}{Proof source.}\par
+\subsection{Native Bernoulli phase-mask radial homogenization and exact coarse-density stability under Poisson generator phases}
+
+\textbf{Scope.} This is a companion to \nolinkurl{native_positive_ratio_poisson_phase_anova_and_exact_influence.md}. It retains the literal actual generator eigenbasis, unchanged physical spectrum and the same exact auxiliary harmonic representation. We prove that a Bernoulli reset mask in that representation converges, uniformly in its probability, to scalar radial damping and a smaller Poisson phase noise. We then prove a universal finite positive coarse-density variance bound for this heavy-tailed phase noise, without assuming bounded microscopic phase perturbations. Neither statement evaluates the needed physical single projected unmatched upper pin; all density-mixture and microscopic caveats are kept.
+
+Use the same notation \(r,t,F_z,\nu_t,h_B\) as in the companion. For \(0\le q\le1\), put \(t_1=t^q\), \(t_2=t^{1-q}\) (at exponent zero the Poisson law is the point mass at one). The nonnegative support generating function has the exact mask representation
+\GrothAnovaDisplay{W_N(q)=\sum_B h_B q^{|B|}
+ =\int E|F_z(w)|^2\,dz,
+ \quad w_i\stackrel{\rm ind}{\sim}q\nu_t+(1-q)\delta_t.
+ }{(1)}
+ Indeed select the coordinates reset to \(t\) independently with probability \(1-q\); the squared norm of the conditional expectation is the sum of those orthogonal support weights avoiding the reset set. Average the masks to obtain (1).
+
+The actual native radial homogenization is
+\GrothAnovaDisplay{\boxed{\sup_{0\le q\le1}\left|W_N(q)-
+       \int E_{w_i\sim\nu_{t_1}\ {\rm ind}}
+                  |F_z(t_2 w)|^2\,dz\right|\longrightarrow0.}  }{(2)}
+ The second quantity is always at most the first, at each dimension. In it the scalar effective radial parameter is \((1-q)b\), while the auxiliary generator phase Poisson noise has parameter \(qb\). The rational inner form of \(F_z\) is valid even when the new numerator radius exceeds one: the denominator stays strictly interior, and the determinant contraction proof applies unchanged. No continuation of the earlier ratio expansion outside its admitted domain is used.
+
+\subsubsection{1. Exact one-coordinate comparison}
+
+Hold the other coordinates at any values in the closed polydisk. The section \(f(w)=(u_0+u_1w)/(1-\mu w)\) has \(|\mu|\le r\). Its mean is \(f(t)\) under both the mask law \(q\nu_t+(1-q)\delta_t\) and the law \(t_2\nu_{t_1}\), by analyticity and \(t_1t_2=t\). The variance in the first law is \(q\operatorname{Var}_{\nu_t}f\). Apply the exact geometric-series variance formula of the companion to the second law, by replacing the section with \(f(t_2 w)\). The variance ratio to \(\operatorname{Var}_{\nu_t}f\) is
+\GrothAnovaDisplay{\rho_{N,q}(\mu)=\frac{t_2^2(1-t_1^2)}{1-t^2}
+                      \frac{1-|\mu|^2}{1-t_2^2|\mu|^2}.       }{(3)}
+ If the full variance vanishes, both conditional variances vanish; (3) still defines the comparison coefficient. The first factor is \((t^{2(1-q)}-t^2)/(1-t^2)\le q\), by convexity of the exponential in \(1-q\), and the second is in \([0,1]\). Thus \(0\le\rho_{N,q}\le q\). This proves the claimed finite direction by replacing the coordinate laws one at a time, retaining all other coordinates and their independence.
+
+There is a uniform integrated variance bound even when the other coordinates are interior. Write the same section uniquely as \(f(w)=u+v B_\mu(w)\), where \(B_\mu(w)=(w-\bar\mu)/(1-\mu w)\) is the degree-one disk automorphism. Since \(|f|\le1\) and \(B_\mu\) maps the disk onto itself, \(|u|+|v|\le1\). Consequently the section variance in the full Poisson law satisfies
+\GrothAnovaDisplay{\operatorname{Var}_{\nu_t} f
+  =|v|^2\frac{(1-t^2)(1-|\mu|^2)}{|1-t\mu|^2}.}{}
+ With the other coordinates fixed, \(\mu(z)=rz c_i(rz)\) is analytic in \(z\) with \(\mu(0)=0\) and \(|\mu|\le r\). The harmonic-mean argument of the companion therefore gives
+\GrothAnovaDisplay{\int\operatorname{Var}_{\nu_t} f\,dz\le1-t^2,  }{(4)}
+ uniformly in every other allowed-coordinate configuration. The multiplier \(v\) need not be analytic or constant in \(z\); its pointwise modulus bound alone proves (4).
+
+\subsubsection{2. Uniform native good configurations across all mixed coordinate laws}
+
+In the sequential comparison, the other coordinates have independent laws of either mask or scaled-Poisson type, in any arrangement, possibly depending on the chosen coordinate and on \(N,q\). All these laws are supported in the closed disk and have
+\GrothAnovaDisplay{E|w_j-1|^2\le C_b/N}{}
+ uniformly. For the mask law this follows from \(E_{\nu_t}|w-1|^2=2(1-t)\) and \(|t-1|^2\). For the scaled-Poisson law \(Ew=t\) and \(E|w|^2=t_2^2\), so \(E|w-1|^2=1-2t+t_2^2\le2(1-t)\). Set the selected coordinate to one when forming the matrix \(V^{(i)}=W^{(i)}U\) of its true auxiliary first-return section.
+
+Here is a rowwise version of the fixed-date transfer which ensures uniformity even for different other-coordinate laws at different comparison steps. For a fixed \(d\) and deterministic coordinate vector \(e_i\), use the contraction telescoping identity
+\GrothAnovaDisplay{((V^{(i)})^d-U^d)e_i
+ =\sum_{j=0}^{d-1}(V^{(i)})^{d-1-j}(W^{(i)}-I)U^{j+1}e_i .}{}
+ Each first factor is contractive; the remaining deterministic unit vector before multiplication by \(W^{(i)}-I\) gives squared expected norm at most \(C_b/N\). Thus the total squared expected norm is bounded by \(d^2 C_b/N\), simultaneously in the chosen label and every arrangement of coordinate laws. This relies on no averaging of the laws across comparison steps.
+
+Combine this with the literal actual fixed-date diagonal-return result (9) in the companion. Uniformly over these mixed-law arrangements, the averaged label/phase probability that any of the first \(K\) selected diagonal return coefficients exceeds a given fixed tolerance tends to zero. The first-return identity and finite Schur recursion are also valid for \(V^{(i)}\) contractive rather than unitary: the same underlying unitary colligation with the other row contractions proves that \(c_i\) is Schur. The continuity argument in that companion yields, for fixed \(K\) and \(\eta>0\), a good label/phase probability tending to one uniformly in the mixed laws and in \(q\), where each of the first \(K\) parameters has modulus at most \(\eta\). On this event the bound on the \textbf{whole} origin circle is
+\GrothAnovaDisplay{1-|\mu(z)|^2\ge(1-r^2)\left(1+\sum_{\ell=1}^K
+       \left(\frac{1-\eta}{1+\eta}\right)^\ell r^{2\ell}\right)
+       =(1-r^2)L_{N,K,\eta}.                                 }{(5)}
+ This is exactly the finite recursive gap proof already given there.
+
+Uniformly for \(q\in[0,1]\), the first factor of (3) differs from \(q\) by \(O_b(1/N)\), by the uniform second-order exponential Taylor bound. On a good event,
+\GrothAnovaDisplay{0\le 1-\frac{1-|\mu|^2}{1-t_2^2|\mu|^2}
+   \le\frac{1-t_2^2}{1-|\mu|^2}
+   \le\frac{1-t^2}{(1-r^2)L_{N,K,\eta}} .}{}
+ For each fixed good configuration these estimates hold for all \(z\). Therefore the integrated error of replacing one coordinate is at most \((1-t^2)\) times
+\GrothAnovaDisplay{O_b(N^{-1})+\frac{1-t^2}{(1-r^2)L_{N,K,\eta}}}{}
+ on the good event, using (4), and at most \(1-t^2\) on the bad event. Sum the \(N\) sequential comparison steps. The averaged bad probability tends to zero uniformly as just proved. Take \(N\to\infty\) at fixed \(K,\eta\), then \(\eta\downarrow0\), then \(K\to\infty\), using \(N(1-t^2)\to2b\) and \((1-t^2)/(1-r^2)\to b/a\). The resulting upper error is at most \(2b^2/[a(K+1)]\) in the ordered limit for every finite \(K\), and therefore zero. This proves (2). The bound is uniform but not quantitative in \(N\), and it does not justify differentiating (2) twice at \(q=1\).
+
+\subsubsection{3. Universal finite coarse-density variance under the heavy-tailed Poisson phase family}
+
+This additional statement does not require the native return suppression and is valid for any unitary in any chosen basis. It avoids estimating the expected absolute sizes of all phase angles, which can grow logarithmically.
+
+For \(R,\delta>0\) put \(s=e^{-R/N}\), \(u=e^{-\delta/N}\) and take independent boundary variables \(w_j\sim\nu_u\). Define the normalized positive circular Poisson density
+\GrothAnovaDisplay{X_R(U',z)=2\Re\frac1N\operatorname{Tr}(I-szU')^{-1}-1,
+ \qquad U'=WU.}{}
+ The exact conditional mean at each common origin is
+\GrothAnovaDisplay{E_w X_R(WU,z)=X_{R+\delta}(U,z)                              }{(6)}
+ by holomorphic polydisk mean-value and scalar radial multiplication. Moreover the following finite estimate holds:
+\GrothAnovaDisplay{\boxed{\int E_w|X_R(WU,z)-X_{R+\delta}(U,z)|^2\,dz
+    \le \frac{4(1-u^2)s^2}{N(1-s^2)^2}
+       \longrightarrow \frac{2\delta}{R^2}.}                }{(7)}
+ For fixed \(N\) the bound is stated explicitly; the displayed limit is that of its upper bound with \(R,\delta\) fixed. The same formula may be used directly for varying parameters.
+
+To prove it, let \(H_z(W)=N^{-1}\operatorname{Tr}(I-szWU)^{-1}\). With all other phases fixed on the boundary, write the one-row determinant factor as \(d_0(z)(1-w_i\mu(z))\), \(\mu(z)=sz c_i(sz)\). The analytic trace identity \(H_z=1-N^{-1}z\partial_z\log\det(I-szWU)\) gives the section
+\GrothAnovaDisplay{H_z(W)=\text{term independent of }w_i+\frac{z\mu'(z)}N
+                                               \frac{w_i}{1-w_i\mu(z)} .}{}
+ Use the exact one-variable variance formula, now with Poisson center \(u\):
+\GrothAnovaDisplay{\operatorname{Var}_{\nu_u}H_z
+ =\frac{(1-u^2)|z\mu'(z)|^2}
+       {N^2|1-u\mu(z)|^2(1-|\mu(z)|^2)}.}{}
+ The Schur function \(v\mapsto v c_i(v)\) maps the disk into itself. Schwarz--Pick, obtained by composing disk automorphisms at the evaluation point and applying Schwarz's lemma to the resulting function vanishing at zero, gives
+\GrothAnovaDisplay{|z\mu'(z)|\le\frac{s(1-|\mu(z)|^2)}{1-s^2}\qquad (|z|=1).}{}
+ Hence its variance is bounded by \((1-u^2)s^2/[N^2(1-s^2)^2]\) times \((1-|\mu|^2)/|1-u\mu|^2\). As before this last function has \(z\)-mean at most one by the harmonic kernel \((1-u^2|\mu|^2)/|1-u\mu|^2\) and \(\mu(0)=0\). This estimate is uniform over the other boundary phases. Integrate and sum all \(N\) terminal conditional variances; the variance under the full independent product is at most this sum by the orthogonal support decomposition (or Efron--Stein). Finally \(|2\Re(H_z-EH_z)|^2\le4|H_z-EH_z|^2\). Together with (6) this proves (7).
+
+For the ratio itself, the exact logarithmic identity, valid also after swapping its two positive radial parameters, is
+\GrothAnovaDisplay{\log|F_z(t\mathbf1)|^2=-\int_{b-a}^{b+a} X_y(U,z)\,dy
+ \quad(b>a).}{}
+ It follows by differentiating \(\log|D_U(e^{-y/N}z)|^2\) with respect to \(y\), whose derivative is \(X_y(U,z)-1\), and including normalization \(-2a\). For two arbitrary positive parameters the identity is obtained by swapping \(a,b\) if needed, since \(|r-t z\lambda|^2=|t-r z\lambda|^2\) for every unit eigenvalue \(\lambda\). Thus for \(b>a\), applying (7) for each width and the 1-Lipschitz exponential on nonnegative exponents gives the exact comparison consequence
+\GrothAnovaDisplay{\left|E_{w,z}Z_{a,b}(WU,z)-E_z Z_{a,b+\delta}(U,z)\right|
+       \le\int_{b-a}^{b+a}
+            \sqrt{\frac{4(1-e^{-2\delta/N})e^{-2y/N}}
+                           {N(1-e^{-2y/N})^2}}\,dy .             }{(8)}
+ It controls actual auxiliary noise, including its rare large angles, without a microscopic eigenangle coupling. At fixed parameters the limiting upper bound on the right is \(\sqrt{2\delta}\log((b+a)/(b-a))\). In particular when \(b\to\infty\) with fixed \(a\), and \(\delta=O(b)\), this error tends to zero in the ordered large-dimension limit.
+
+Taking (2) with \(q<1\) fixed and \(b\to\infty\), use (8) at parameter \((1-q)b\) and noise parameter \(qb\). It gives the explicit ordered-scale consequence
+\GrothAnovaDisplay{\lim_{b\to\infty}\limsup_{N\to\infty}
+       |W_N(q)-E_z Z_{a,b}(U,z)|=0,\qquad a>0,\quad 0\le q<1.
+ }{(9)}
+ For sufficiently large \(b\) the condition \((1-q)b>a\) holds. This consequence and the terminal influence limit \(2b\) allow nontrivial density mixtures: in a sine density mixture, the physical wide-probe Laplace response tends to \(E e^{-2aD}\); it need not equal \(e^{-2a}\). Neither (2), (7) nor (9) supplies that missing upper pin. In particular the uniform \(o(1)\) in (2) at fixed radii does not imply a native second factorial support moment bound or convergence of its endpoint derivatives. Those require finer estimates. The actual density remains the main unresolved input, and no assertion is made that this heavy-tailed noise preserves the full microscopic point process.
+
+
+\endgroup
