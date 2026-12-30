@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "scope": "Inert complete portable dispatch plan only, not a full hosted computation. All exact prior 2420 invocation rows remain, plus three independently reviewed new standalone verification rows. Final pre-receipt exact science and local structural/strict receipt tree; newly recorded parity receipt itself is not a verifier.",
+  "prior_count": 2420,
+  "final_count": 2423,
+  "prior_plan_sha256": "384355c6ff3f9634d22d783a4d25d473b4cdd64e08218f6b69dcb7d1d98e5a8b",
+  "final_plan_sha256": "ca49959ea4e79de3e7351d72ff8c1024213cf162f9e26d4cc52bdb1dc47c9121",
+  "pre_receipt_input_commit": "edc9638d60327c687c2a9954e57af79e827a160e",
+  "pre_receipt_source_files": 43142,
+  "pre_receipt_source_tree_sha256": "273b2ba14524ad69ae1efd5e9a1c1eecd3c5aad551afe83026366d9d23c4b287",
+  "pre_receipt_plan_json_sha256": "655ebc8734bd3d616c8ffae9bd163b1f19154a09f2463ce9a6f2e004f18bbaa8",
+  "new_invocations": [
+    {
+      "name": "verify_all_rank_fermionic_exclusion",
+      "source": "computations/verification/verify_all_rank_fermionic_exclusion.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_all_rank_fermionic_exclusion.py"
+      ],
+      "producer": null
+    },
+    {
+      "name": "verify_native_complete_edge_graph_polymer",
+      "source": "computations/verification/verify_native_complete_edge_graph_polymer.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_native_complete_edge_graph_polymer.py"
+      ],
+      "producer": null
+    },
+    {
+      "name": "verify_native_simple_two_cycle_deletion",
+      "source": "computations/verification/verify_native_simple_two_cycle_deletion.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_native_simple_two_cycle_deletion.py"
+      ],
+      "producer": null
+    }
+  ],
+  "all_prior_rows_exact": true,
+  "no_historical_replay_change": true
+}
