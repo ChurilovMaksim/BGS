@@ -1,0 +1,15 @@
+PASS bad-factor normal exact RuntimeError: matching factorization product
+PASS bad-factor -O exact RuntimeError: matching factorization product
+PASS bad-factor -OO exact RuntimeError: matching factorization product
+PASS bad-factor PYTHONOPTIMIZE=1 exact RuntimeError: matching factorization product
+PASS bad-factor PYTHONOPTIMIZE=2 exact RuntimeError: matching factorization product
+PASS bad-diag normal exact RuntimeError: far diagonal replacement forbidden
+PASS bad-diag -O exact RuntimeError: far diagonal replacement forbidden
+PASS bad-diag -OO exact RuntimeError: far diagonal replacement forbidden
+PASS bad-diag PYTHONOPTIMIZE=1 exact RuntimeError: far diagonal replacement forbidden
+PASS bad-diag PYTHONOPTIMIZE=2 exact RuntimeError: far diagonal replacement forbidden
+PASS bad-jacobi normal exact RuntimeError: Jacobi quotient orientation
+PASS bad-jacobi -O exact RuntimeError: Jacobi quotient orientation
+PASS bad-jacobi -OO exact RuntimeError: Jacobi quotient orientation
+PASS bad-jacobi PYTHONOPTIMIZE=1 exact RuntimeError: Jacobi quotient orientation
+PASS bad-jacobi PYTHONOPTIMIZE=2 exact RuntimeError: Jacobi quotient orientation

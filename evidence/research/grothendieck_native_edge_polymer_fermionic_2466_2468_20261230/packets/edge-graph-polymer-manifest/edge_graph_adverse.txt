@@ -1,0 +1,15 @@
+PASS bad-determinant normal exact RuntimeError: two-cycle determinant sign
+PASS bad-determinant -O exact RuntimeError: two-cycle determinant sign
+PASS bad-determinant -OO exact RuntimeError: two-cycle determinant sign
+PASS bad-determinant PYTHONOPTIMIZE=1 exact RuntimeError: two-cycle determinant sign
+PASS bad-determinant PYTHONOPTIMIZE=2 exact RuntimeError: two-cycle determinant sign
+PASS bad-compression normal exact RuntimeError: compression cannot use unit bound
+PASS bad-compression -O exact RuntimeError: compression cannot use unit bound
+PASS bad-compression -OO exact RuntimeError: compression cannot use unit bound
+PASS bad-compression PYTHONOPTIMIZE=1 exact RuntimeError: compression cannot use unit bound
+PASS bad-compression PYTHONOPTIMIZE=2 exact RuntimeError: compression cannot use unit bound
+PASS bad-overlap normal exact RuntimeError: overlapping polymers excluded
+PASS bad-overlap -O exact RuntimeError: overlapping polymers excluded
+PASS bad-overlap -OO exact RuntimeError: overlapping polymers excluded
+PASS bad-overlap PYTHONOPTIMIZE=1 exact RuntimeError: overlapping polymers excluded
+PASS bad-overlap PYTHONOPTIMIZE=2 exact RuntimeError: overlapping polymers excluded

@@ -1,0 +1,516 @@
+{
+  "scope": "Fresh exact source invocations, normal and optimization modes, three graph adverse diagnostics each in five modes, distinct coherent fail-closed guard/mutant, bounded Lean kernels only; no analytic theorem established by finite runs.",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "runs": [
+    {
+      "claim": "BGS-TRACE-2466",
+      "path": "computations/verification/verify_native_complete_edge_graph_polymer.py",
+      "sha256": "fa2ded294380aecd028da54719460eaf117a46ad8103244470738b21c42d038e",
+      "mode": "positive-normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"component_products\": 404,\n  \"disjoint_families\": 14,\n  \"graph_coefficients\": 1084,\n  \"polymer_graphs\": 325,\n  \"scalar_compression\": 44,\n  \"unbalanced\": 8944\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2466",
+      "path": "computations/verification/verify_native_complete_edge_graph_polymer.py",
+      "sha256": "fa2ded294380aecd028da54719460eaf117a46ad8103244470738b21c42d038e",
+      "mode": "positive-O",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"component_products\": 404,\n  \"disjoint_families\": 14,\n  \"graph_coefficients\": 1084,\n  \"polymer_graphs\": 325,\n  \"scalar_compression\": 44,\n  \"unbalanced\": 8944\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2466",
+      "path": "computations/verification/verify_native_complete_edge_graph_polymer.py",
+      "sha256": "fa2ded294380aecd028da54719460eaf117a46ad8103244470738b21c42d038e",
+      "mode": "positive-OO",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"component_products\": 404,\n  \"disjoint_families\": 14,\n  \"graph_coefficients\": 1084,\n  \"polymer_graphs\": 325,\n  \"scalar_compression\": 44,\n  \"unbalanced\": 8944\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2466",
+      "path": "computations/verification/verify_native_complete_edge_graph_polymer.py",
+      "sha256": "fa2ded294380aecd028da54719460eaf117a46ad8103244470738b21c42d038e",
+      "mode": "positive-env1",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"component_products\": 404,\n  \"disjoint_families\": 14,\n  \"graph_coefficients\": 1084,\n  \"polymer_graphs\": 325,\n  \"scalar_compression\": 44,\n  \"unbalanced\": 8944\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2466",
+      "path": "computations/verification/verify_native_complete_edge_graph_polymer.py",
+      "sha256": "fa2ded294380aecd028da54719460eaf117a46ad8103244470738b21c42d038e",
+      "mode": "positive-env2",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"component_products\": 404,\n  \"disjoint_families\": 14,\n  \"graph_coefficients\": 1084,\n  \"polymer_graphs\": 325,\n  \"scalar_compression\": 44,\n  \"unbalanced\": 8944\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2466",
+      "path": "computations/verification/verify_native_complete_edge_graph_polymer.py",
+      "sha256": "fa2ded294380aecd028da54719460eaf117a46ad8103244470738b21c42d038e",
+      "mode": "adverse-bad-determinant-normal",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 116, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 114, in main\n    if args.adverse:adverse(args.adverse)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 107, in adverse\n    if mode=='bad-determinant':require(graphcoef((0,1,1,0),2,Q(2))==Q(1),'two-cycle determinant sign')\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 9, in require\n    if not bool(c):raise RuntimeError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: two-cycle determinant sign\n"
+    },
+    {
+      "claim": "BGS-TRACE-2466",
+      "path": "computations/verification/verify_native_complete_edge_graph_polymer.py",
+      "sha256": "fa2ded294380aecd028da54719460eaf117a46ad8103244470738b21c42d038e",
+      "mode": "adverse-bad-compression-normal",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 116, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 114, in main\n    if args.adverse:adverse(args.adverse)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 108, in adverse\n    if mode=='bad-compression':require(Q(9,5)/Q(5,4)<=Q(1),'compression cannot use unit bound')\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 9, in require\n    if not bool(c):raise RuntimeError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: compression cannot use unit bound\n"
+    },
+    {
+      "claim": "BGS-TRACE-2466",
+      "path": "computations/verification/verify_native_complete_edge_graph_polymer.py",
+      "sha256": "fa2ded294380aecd028da54719460eaf117a46ad8103244470738b21c42d038e",
+      "mode": "adverse-bad-overlap-normal",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 116, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 114, in main\n    if args.adverse:adverse(args.adverse)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 109, in adverse\n    if mode=='bad-overlap':require(len(set([0,1,1,2]))==4,'overlapping polymers excluded')\n                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 9, in require\n    if not bool(c):raise RuntimeError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: overlapping polymers excluded\n"
+    },
+    {
+      "claim": "BGS-TRACE-2466",
+      "path": "computations/verification/verify_native_complete_edge_graph_polymer.py",
+      "sha256": "fa2ded294380aecd028da54719460eaf117a46ad8103244470738b21c42d038e",
+      "mode": "adverse-bad-determinant-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 116, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 114, in main\n    if args.adverse:adverse(args.adverse)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 107, in adverse\n    if mode=='bad-determinant':require(graphcoef((0,1,1,0),2,Q(2))==Q(1),'two-cycle determinant sign')\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 9, in require\n    if not bool(c):raise RuntimeError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: two-cycle determinant sign\n"
+    },
+    {
+      "claim": "BGS-TRACE-2466",
+      "path": "computations/verification/verify_native_complete_edge_graph_polymer.py",
+      "sha256": "fa2ded294380aecd028da54719460eaf117a46ad8103244470738b21c42d038e",
+      "mode": "adverse-bad-compression-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 116, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 114, in main\n    if args.adverse:adverse(args.adverse)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 108, in adverse\n    if mode=='bad-compression':require(Q(9,5)/Q(5,4)<=Q(1),'compression cannot use unit bound')\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 9, in require\n    if not bool(c):raise RuntimeError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: compression cannot use unit bound\n"
+    },
+    {
+      "claim": "BGS-TRACE-2466",
+      "path": "computations/verification/verify_native_complete_edge_graph_polymer.py",
+      "sha256": "fa2ded294380aecd028da54719460eaf117a46ad8103244470738b21c42d038e",
+      "mode": "adverse-bad-overlap-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 116, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 114, in main\n    if args.adverse:adverse(args.adverse)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 109, in adverse\n    if mode=='bad-overlap':require(len(set([0,1,1,2]))==4,'overlapping polymers excluded')\n                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 9, in require\n    if not bool(c):raise RuntimeError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: overlapping polymers excluded\n"
+    },
+    {
+      "claim": "BGS-TRACE-2466",
+      "path": "computations/verification/verify_native_complete_edge_graph_polymer.py",
+      "sha256": "fa2ded294380aecd028da54719460eaf117a46ad8103244470738b21c42d038e",
+      "mode": "adverse-bad-determinant-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 116, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 114, in main\n    if args.adverse:adverse(args.adverse)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 107, in adverse\n    if mode=='bad-determinant':require(graphcoef((0,1,1,0),2,Q(2))==Q(1),'two-cycle determinant sign')\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 9, in require\n    if not bool(c):raise RuntimeError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: two-cycle determinant sign\n"
+    },
+    {
+      "claim": "BGS-TRACE-2466",
+      "path": "computations/verification/verify_native_complete_edge_graph_polymer.py",
+      "sha256": "fa2ded294380aecd028da54719460eaf117a46ad8103244470738b21c42d038e",
+      "mode": "adverse-bad-compression-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 116, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 114, in main\n    if args.adverse:adverse(args.adverse)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 108, in adverse\n    if mode=='bad-compression':require(Q(9,5)/Q(5,4)<=Q(1),'compression cannot use unit bound')\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 9, in require\n    if not bool(c):raise RuntimeError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: compression cannot use unit bound\n"
+    },
+    {
+      "claim": "BGS-TRACE-2466",
+      "path": "computations/verification/verify_native_complete_edge_graph_polymer.py",
+      "sha256": "fa2ded294380aecd028da54719460eaf117a46ad8103244470738b21c42d038e",
+      "mode": "adverse-bad-overlap-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 116, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 114, in main\n    if args.adverse:adverse(args.adverse)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 109, in adverse\n    if mode=='bad-overlap':require(len(set([0,1,1,2]))==4,'overlapping polymers excluded')\n                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 9, in require\n    if not bool(c):raise RuntimeError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: overlapping polymers excluded\n"
+    },
+    {
+      "claim": "BGS-TRACE-2466",
+      "path": "computations/verification/verify_native_complete_edge_graph_polymer.py",
+      "sha256": "fa2ded294380aecd028da54719460eaf117a46ad8103244470738b21c42d038e",
+      "mode": "adverse-bad-determinant-env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 116, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 114, in main\n    if args.adverse:adverse(args.adverse)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 107, in adverse\n    if mode=='bad-determinant':require(graphcoef((0,1,1,0),2,Q(2))==Q(1),'two-cycle determinant sign')\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 9, in require\n    if not bool(c):raise RuntimeError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: two-cycle determinant sign\n"
+    },
+    {
+      "claim": "BGS-TRACE-2466",
+      "path": "computations/verification/verify_native_complete_edge_graph_polymer.py",
+      "sha256": "fa2ded294380aecd028da54719460eaf117a46ad8103244470738b21c42d038e",
+      "mode": "adverse-bad-compression-env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 116, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 114, in main\n    if args.adverse:adverse(args.adverse)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 108, in adverse\n    if mode=='bad-compression':require(Q(9,5)/Q(5,4)<=Q(1),'compression cannot use unit bound')\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 9, in require\n    if not bool(c):raise RuntimeError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: compression cannot use unit bound\n"
+    },
+    {
+      "claim": "BGS-TRACE-2466",
+      "path": "computations/verification/verify_native_complete_edge_graph_polymer.py",
+      "sha256": "fa2ded294380aecd028da54719460eaf117a46ad8103244470738b21c42d038e",
+      "mode": "adverse-bad-overlap-env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 116, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 114, in main\n    if args.adverse:adverse(args.adverse)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 109, in adverse\n    if mode=='bad-overlap':require(len(set([0,1,1,2]))==4,'overlapping polymers excluded')\n                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 9, in require\n    if not bool(c):raise RuntimeError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: overlapping polymers excluded\n"
+    },
+    {
+      "claim": "BGS-TRACE-2466",
+      "path": "computations/verification/verify_native_complete_edge_graph_polymer.py",
+      "sha256": "fa2ded294380aecd028da54719460eaf117a46ad8103244470738b21c42d038e",
+      "mode": "adverse-bad-determinant-env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 116, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 114, in main\n    if args.adverse:adverse(args.adverse)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 107, in adverse\n    if mode=='bad-determinant':require(graphcoef((0,1,1,0),2,Q(2))==Q(1),'two-cycle determinant sign')\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 9, in require\n    if not bool(c):raise RuntimeError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: two-cycle determinant sign\n"
+    },
+    {
+      "claim": "BGS-TRACE-2466",
+      "path": "computations/verification/verify_native_complete_edge_graph_polymer.py",
+      "sha256": "fa2ded294380aecd028da54719460eaf117a46ad8103244470738b21c42d038e",
+      "mode": "adverse-bad-compression-env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 116, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 114, in main\n    if args.adverse:adverse(args.adverse)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 108, in adverse\n    if mode=='bad-compression':require(Q(9,5)/Q(5,4)<=Q(1),'compression cannot use unit bound')\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 9, in require\n    if not bool(c):raise RuntimeError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: compression cannot use unit bound\n"
+    },
+    {
+      "claim": "BGS-TRACE-2466",
+      "path": "computations/verification/verify_native_complete_edge_graph_polymer.py",
+      "sha256": "fa2ded294380aecd028da54719460eaf117a46ad8103244470738b21c42d038e",
+      "mode": "adverse-bad-overlap-env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 116, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 114, in main\n    if args.adverse:adverse(args.adverse)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 109, in adverse\n    if mode=='bad-overlap':require(len(set([0,1,1,2]))==4,'overlapping polymers excluded')\n                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_complete_edge_graph_polymer.py\", line 9, in require\n    if not bool(c):raise RuntimeError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: overlapping polymers excluded\n"
+    },
+    {
+      "claim": "BGS-TRACE-2466",
+      "path": "formalization/Bgs/NativeEdgeGraphPolymerFinite.lean",
+      "sha256": "86463c70ea9b3bb13b6bc7e97162e5fefb799f39c06d98f74a1aad48323e93fb",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativeEdgeGraphPolymerFinite.factorialRatioCleared' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeEdgeGraphPolymerFinite.twoVertexDet' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeEdgeGraphPolymerFinite.stochasticTwoVertexFactor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeEdgeGraphPolymerFinite.singletonFactor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeEdgeGraphPolymerFinite.scalarSqrtBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeEdgeGraphPolymerFinite.ratioDiskCross' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeEdgeGraphPolymerFinite.inclusionExclusionTwo' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeEdgeGraphPolymerFinite.compressionProduct' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2467",
+      "path": "computations/verification/verify_all_rank_fermionic_exclusion.py",
+      "sha256": "409b069acb552d90a3996370c9c0c632d147c6b68c852b0ef78008e9a20eec3c",
+      "mode": "positive-normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"checks\": {\n    \"Johnson_dim\": 490,\n    \"bistochastic\": 203,\n    \"block_HS_identity\": 16,\n    \"body_support\": 287,\n    \"commutator_identity\": 287,\n    \"constant_path_gap\": 287,\n    \"exact_up_down\": 54,\n    \"graded_gap_bound\": 287,\n    \"harmonic_reducing\": 490,\n    \"loss_bound\": 287,\n    \"masked_secular_gram\": 10,\n    \"path_form_bound\": 203,\n    \"rank_cases\": 203,\n    \"rectangular_minor_zero\": 14154,\n    \"single_mode_CAR\": 287,\n    \"transported_LH_lower\": 287,\n    \"unitarity\": 29,\n    \"up_harmonic_factor\": 70,\n    \"up_harmonic_level\": 70,\n    \"up_isometry\": 70\n  },\n  \"matrix_cases\": 29,\n  \"max_errors\": {\n    \"bistochastic\": 3.3306690738754696e-15,\n    \"block_HS_identity\": 2.6645352591003757e-14,\n    \"body_support\": 1.9237791854833146e-15,\n    \"commutator_identity\": 1.509903313490213e-14,\n    \"constant_path_gap\": 0.0,\n    \"graded_gap_bound\": 6.38378239159465e-16,\n    \"harmonic_reducing\": 5.798245576769006e-15,\n    \"loss_bound\": 1.1324274851176597e-14,\n    \"masked_secular_gram\": 1.460603425207752e-15,\n    \"path_form_bound\": 9.237055564881302e-14,\n    \"rectangular_minor_zero\": 0.0,\n    \"single_mode_CAR\": 3.219646771412954e-15,\n    \"transported_LH_lower\": 7.644044461286512e-16,\n    \"unitarity\": 3.099691693858516e-15,\n    \"up_harmonic_factor\": 3.6424396556426026e-14,\n    \"up_harmonic_level\": 7.546926252533785e-15,\n    \"up_isometry\": 6.970201049175825e-16\n  },\n  \"scope\": \"Finite exterior all-rank harmonic, commutator, block determinant and binary torus Fourier tests; native nonliteral stress explicitly separate; no asymptotic or literal-kick numerical inference.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2467",
+      "path": "computations/verification/verify_all_rank_fermionic_exclusion.py",
+      "sha256": "409b069acb552d90a3996370c9c0c632d147c6b68c852b0ef78008e9a20eec3c",
+      "mode": "positive-repeat",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"checks\": {\n    \"Johnson_dim\": 490,\n    \"bistochastic\": 203,\n    \"block_HS_identity\": 16,\n    \"body_support\": 287,\n    \"commutator_identity\": 287,\n    \"constant_path_gap\": 287,\n    \"exact_up_down\": 54,\n    \"graded_gap_bound\": 287,\n    \"harmonic_reducing\": 490,\n    \"loss_bound\": 287,\n    \"masked_secular_gram\": 10,\n    \"path_form_bound\": 203,\n    \"rank_cases\": 203,\n    \"rectangular_minor_zero\": 14154,\n    \"single_mode_CAR\": 287,\n    \"transported_LH_lower\": 287,\n    \"unitarity\": 29,\n    \"up_harmonic_factor\": 70,\n    \"up_harmonic_level\": 70,\n    \"up_isometry\": 70\n  },\n  \"matrix_cases\": 29,\n  \"max_errors\": {\n    \"bistochastic\": 3.3306690738754696e-15,\n    \"block_HS_identity\": 2.6645352591003757e-14,\n    \"body_support\": 1.9237791854833146e-15,\n    \"commutator_identity\": 1.509903313490213e-14,\n    \"constant_path_gap\": 0.0,\n    \"graded_gap_bound\": 6.38378239159465e-16,\n    \"harmonic_reducing\": 5.798245576769006e-15,\n    \"loss_bound\": 1.1324274851176597e-14,\n    \"masked_secular_gram\": 1.460603425207752e-15,\n    \"path_form_bound\": 9.237055564881302e-14,\n    \"rectangular_minor_zero\": 0.0,\n    \"single_mode_CAR\": 3.219646771412954e-15,\n    \"transported_LH_lower\": 7.644044461286512e-16,\n    \"unitarity\": 3.099691693858516e-15,\n    \"up_harmonic_factor\": 3.6424396556426026e-14,\n    \"up_harmonic_level\": 7.546926252533785e-15,\n    \"up_isometry\": 6.970201049175825e-16\n  },\n  \"scope\": \"Finite exterior all-rank harmonic, commutator, block determinant and binary torus Fourier tests; native nonliteral stress explicitly separate; no asymptotic or literal-kick numerical inference.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2467",
+      "path": "computations/verification/verify_all_rank_fermionic_exclusion.py",
+      "sha256": "409b069acb552d90a3996370c9c0c632d147c6b68c852b0ef78008e9a20eec3c",
+      "mode": "guard-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_all_rank_fermionic_exclusion.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE: finite checks must be enabled.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE: finite checks must be enabled.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2467",
+      "path": "computations/verification/verify_all_rank_fermionic_exclusion.py",
+      "sha256": "409b069acb552d90a3996370c9c0c632d147c6b68c852b0ef78008e9a20eec3c",
+      "mode": "guard-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_all_rank_fermionic_exclusion.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE: finite checks must be enabled.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE: finite checks must be enabled.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2467",
+      "path": "computations/verification/verify_all_rank_fermionic_exclusion.py",
+      "sha256": "409b069acb552d90a3996370c9c0c632d147c6b68c852b0ef78008e9a20eec3c",
+      "mode": "guard-env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_all_rank_fermionic_exclusion.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE: finite checks must be enabled.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE: finite checks must be enabled.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2467",
+      "path": "computations/verification/verify_all_rank_fermionic_exclusion.py",
+      "sha256": "409b069acb552d90a3996370c9c0c632d147c6b68c852b0ef78008e9a20eec3c",
+      "mode": "guard-env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_all_rank_fermionic_exclusion.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE: finite checks must be enabled.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE: finite checks must be enabled.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2467",
+      "path": "computations/verification/verify_all_rank_fermionic_exclusion.py",
+      "sha256": "409b069acb552d90a3996370c9c0c632d147c6b68c852b0ef78008e9a20eec3c",
+      "mode": "guard-import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_all_rank_fermionic_exclusion.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE: finite checks must be enabled.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE: finite checks must be enabled.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2467",
+      "path": "computations/verification/verify_all_rank_fermionic_exclusion.py",
+      "sha256": "409b069acb552d90a3996370c9c0c632d147c6b68c852b0ef78008e9a20eec3c",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_all_rank_fermionic_exclusion.py\", line 13, in <module>\n    req(False,\"injected false predicate\")\n  File \"<isolated-test>/verify_all_rank_fermionic_exclusion.py\", line 12, in req\n    if not v: raise RuntimeError(label)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: injected false predicate\n"
+    },
+    {
+      "claim": "BGS-TRACE-2467",
+      "path": "formalization/Bgs/NativeFermionicAllRankFinite.lean",
+      "sha256": "bf103c6c703ef14cc2eae2a8a76afa5458ba1352a9857efa4b7eb7a3e79bb561",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "formalization/Bgs/NativeFermionicAllRankFinite.lean:22:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nformalization/Bgs/NativeFermionicAllRankFinite.lean:25:54: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nformalization/Bgs/NativeFermionicAllRankFinite.lean:34:59: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'Bgs.NativeFermionicAllRank.upDownCoefficient' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFermionicAllRank.johnsonHalf' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFermionicAllRank.gradedLoss' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFermionicAllRank.pathLoss' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFermionicAllRank.hardCoreLower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFermionicAllRank.aggregateTrace' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2468",
+      "path": "computations/verification/verify_native_simple_two_cycle_deletion.py",
+      "sha256": "ebc77663e33726cba9435bcf1d57746a9a5411024d3e7ece5d4c1d1e8a163a8c",
+      "mode": "positive-normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"jacobi\": 360,\n  \"matching_factorization\": 9,\n  \"offdiag_hs\": 6\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2468",
+      "path": "computations/verification/verify_native_simple_two_cycle_deletion.py",
+      "sha256": "ebc77663e33726cba9435bcf1d57746a9a5411024d3e7ece5d4c1d1e8a163a8c",
+      "mode": "positive-O",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"jacobi\": 360,\n  \"matching_factorization\": 9,\n  \"offdiag_hs\": 6\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2468",
+      "path": "computations/verification/verify_native_simple_two_cycle_deletion.py",
+      "sha256": "ebc77663e33726cba9435bcf1d57746a9a5411024d3e7ece5d4c1d1e8a163a8c",
+      "mode": "positive-OO",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"jacobi\": 360,\n  \"matching_factorization\": 9,\n  \"offdiag_hs\": 6\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2468",
+      "path": "computations/verification/verify_native_simple_two_cycle_deletion.py",
+      "sha256": "ebc77663e33726cba9435bcf1d57746a9a5411024d3e7ece5d4c1d1e8a163a8c",
+      "mode": "positive-env1",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"jacobi\": 360,\n  \"matching_factorization\": 9,\n  \"offdiag_hs\": 6\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2468",
+      "path": "computations/verification/verify_native_simple_two_cycle_deletion.py",
+      "sha256": "ebc77663e33726cba9435bcf1d57746a9a5411024d3e7ece5d4c1d1e8a163a8c",
+      "mode": "positive-env2",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\n  \"jacobi\": 360,\n  \"matching_factorization\": 9,\n  \"offdiag_hs\": 6\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2468",
+      "path": "computations/verification/verify_native_simple_two_cycle_deletion.py",
+      "sha256": "ebc77663e33726cba9435bcf1d57746a9a5411024d3e7ece5d4c1d1e8a163a8c",
+      "mode": "adverse-bad-factor-normal",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_simple_two_cycle_deletion.py\", line 43, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_simple_two_cycle_deletion.py\", line 37, in adverse\n    if m=='bad-factor':require(Q(2)*Q(3)==Q(2)+Q(3),'matching factorization product')\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/2405303300ef/int-edge-polymer/repo/computations/verification/verify_native_complete_edge_graph_polymer.py\", line 9, in require\n    if not bool(c):raise RuntimeError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: matching factorization product\n"
+    },
+    {
+      "claim": "BGS-TRACE-2468",
+      "path": "computations/verification/verify_native_simple_two_cycle_deletion.py",
+      "sha256": "ebc77663e33726cba9435bcf1d57746a9a5411024d3e7ece5d4c1d1e8a163a8c",
+      "mode": "adverse-bad-diag-normal",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_simple_two_cycle_deletion.py\", line 43, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_simple_two_cycle_deletion.py\", line 38, in adverse\n    if m=='bad-diag':require(Q(1)==Q(0),'far diagonal replacement forbidden')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/2405303300ef/int-edge-polymer/repo/computations/verification/verify_native_complete_edge_graph_polymer.py\", line 9, in require\n    if not bool(c):raise RuntimeError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: far diagonal replacement forbidden\n"
+    },
+    {
+      "claim": "BGS-TRACE-2468",
+      "path": "computations/verification/verify_native_simple_two_cycle_deletion.py",
+      "sha256": "ebc77663e33726cba9435bcf1d57746a9a5411024d3e7ece5d4c1d1e8a163a8c",
+      "mode": "adverse-bad-jacobi-normal",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_simple_two_cycle_deletion.py\", line 43, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_simple_two_cycle_deletion.py\", line 39, in adverse\n    if m=='bad-jacobi':require(Q(2)/Q(3)==Q(3)/Q(2),'Jacobi quotient orientation')\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/2405303300ef/int-edge-polymer/repo/computations/verification/verify_native_complete_edge_graph_polymer.py\", line 9, in require\n    if not bool(c):raise RuntimeError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Jacobi quotient orientation\n"
+    },
+    {
+      "claim": "BGS-TRACE-2468",
+      "path": "computations/verification/verify_native_simple_two_cycle_deletion.py",
+      "sha256": "ebc77663e33726cba9435bcf1d57746a9a5411024d3e7ece5d4c1d1e8a163a8c",
+      "mode": "adverse-bad-factor-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_simple_two_cycle_deletion.py\", line 43, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_simple_two_cycle_deletion.py\", line 37, in adverse\n    if m=='bad-factor':require(Q(2)*Q(3)==Q(2)+Q(3),'matching factorization product')\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/2405303300ef/int-edge-polymer/repo/computations/verification/verify_native_complete_edge_graph_polymer.py\", line 9, in require\n    if not bool(c):raise RuntimeError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: matching factorization product\n"
+    },
+    {
+      "claim": "BGS-TRACE-2468",
+      "path": "computations/verification/verify_native_simple_two_cycle_deletion.py",
+      "sha256": "ebc77663e33726cba9435bcf1d57746a9a5411024d3e7ece5d4c1d1e8a163a8c",
+      "mode": "adverse-bad-diag-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_simple_two_cycle_deletion.py\", line 43, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_simple_two_cycle_deletion.py\", line 38, in adverse\n    if m=='bad-diag':require(Q(1)==Q(0),'far diagonal replacement forbidden')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/2405303300ef/int-edge-polymer/repo/computations/verification/verify_native_complete_edge_graph_polymer.py\", line 9, in require\n    if not bool(c):raise RuntimeError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: far diagonal replacement forbidden\n"
+    },
+    {
+      "claim": "BGS-TRACE-2468",
+      "path": "computations/verification/verify_native_simple_two_cycle_deletion.py",
+      "sha256": "ebc77663e33726cba9435bcf1d57746a9a5411024d3e7ece5d4c1d1e8a163a8c",
+      "mode": "adverse-bad-jacobi-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_simple_two_cycle_deletion.py\", line 43, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_simple_two_cycle_deletion.py\", line 39, in adverse\n    if m=='bad-jacobi':require(Q(2)/Q(3)==Q(3)/Q(2),'Jacobi quotient orientation')\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/2405303300ef/int-edge-polymer/repo/computations/verification/verify_native_complete_edge_graph_polymer.py\", line 9, in require\n    if not bool(c):raise RuntimeError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Jacobi quotient orientation\n"
+    },
+    {
+      "claim": "BGS-TRACE-2468",
+      "path": "computations/verification/verify_native_simple_two_cycle_deletion.py",
+      "sha256": "ebc77663e33726cba9435bcf1d57746a9a5411024d3e7ece5d4c1d1e8a163a8c",
+      "mode": "adverse-bad-factor-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_simple_two_cycle_deletion.py\", line 43, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_simple_two_cycle_deletion.py\", line 37, in adverse\n    if m=='bad-factor':require(Q(2)*Q(3)==Q(2)+Q(3),'matching factorization product')\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/2405303300ef/int-edge-polymer/repo/computations/verification/verify_native_complete_edge_graph_polymer.py\", line 9, in require\n    if not bool(c):raise RuntimeError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: matching factorization product\n"
+    },
+    {
+      "claim": "BGS-TRACE-2468",
+      "path": "computations/verification/verify_native_simple_two_cycle_deletion.py",
+      "sha256": "ebc77663e33726cba9435bcf1d57746a9a5411024d3e7ece5d4c1d1e8a163a8c",
+      "mode": "adverse-bad-diag-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_simple_two_cycle_deletion.py\", line 43, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_simple_two_cycle_deletion.py\", line 38, in adverse\n    if m=='bad-diag':require(Q(1)==Q(0),'far diagonal replacement forbidden')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/2405303300ef/int-edge-polymer/repo/computations/verification/verify_native_complete_edge_graph_polymer.py\", line 9, in require\n    if not bool(c):raise RuntimeError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: far diagonal replacement forbidden\n"
+    },
+    {
+      "claim": "BGS-TRACE-2468",
+      "path": "computations/verification/verify_native_simple_two_cycle_deletion.py",
+      "sha256": "ebc77663e33726cba9435bcf1d57746a9a5411024d3e7ece5d4c1d1e8a163a8c",
+      "mode": "adverse-bad-jacobi-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_simple_two_cycle_deletion.py\", line 43, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_simple_two_cycle_deletion.py\", line 39, in adverse\n    if m=='bad-jacobi':require(Q(2)/Q(3)==Q(3)/Q(2),'Jacobi quotient orientation')\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/2405303300ef/int-edge-polymer/repo/computations/verification/verify_native_complete_edge_graph_polymer.py\", line 9, in require\n    if not bool(c):raise RuntimeError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Jacobi quotient orientation\n"
+    },
+    {
+      "claim": "BGS-TRACE-2468",
+      "path": "computations/verification/verify_native_simple_two_cycle_deletion.py",
+      "sha256": "ebc77663e33726cba9435bcf1d57746a9a5411024d3e7ece5d4c1d1e8a163a8c",
+      "mode": "adverse-bad-factor-env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_simple_two_cycle_deletion.py\", line 43, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_simple_two_cycle_deletion.py\", line 37, in adverse\n    if m=='bad-factor':require(Q(2)*Q(3)==Q(2)+Q(3),'matching factorization product')\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/2405303300ef/int-edge-polymer/repo/computations/verification/verify_native_complete_edge_graph_polymer.py\", line 9, in require\n    if not bool(c):raise RuntimeError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: matching factorization product\n"
+    },
+    {
+      "claim": "BGS-TRACE-2468",
+      "path": "computations/verification/verify_native_simple_two_cycle_deletion.py",
+      "sha256": "ebc77663e33726cba9435bcf1d57746a9a5411024d3e7ece5d4c1d1e8a163a8c",
+      "mode": "adverse-bad-diag-env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_simple_two_cycle_deletion.py\", line 43, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_simple_two_cycle_deletion.py\", line 38, in adverse\n    if m=='bad-diag':require(Q(1)==Q(0),'far diagonal replacement forbidden')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/2405303300ef/int-edge-polymer/repo/computations/verification/verify_native_complete_edge_graph_polymer.py\", line 9, in require\n    if not bool(c):raise RuntimeError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: far diagonal replacement forbidden\n"
+    },
+    {
+      "claim": "BGS-TRACE-2468",
+      "path": "computations/verification/verify_native_simple_two_cycle_deletion.py",
+      "sha256": "ebc77663e33726cba9435bcf1d57746a9a5411024d3e7ece5d4c1d1e8a163a8c",
+      "mode": "adverse-bad-jacobi-env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_simple_two_cycle_deletion.py\", line 43, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_simple_two_cycle_deletion.py\", line 39, in adverse\n    if m=='bad-jacobi':require(Q(2)/Q(3)==Q(3)/Q(2),'Jacobi quotient orientation')\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/2405303300ef/int-edge-polymer/repo/computations/verification/verify_native_complete_edge_graph_polymer.py\", line 9, in require\n    if not bool(c):raise RuntimeError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Jacobi quotient orientation\n"
+    },
+    {
+      "claim": "BGS-TRACE-2468",
+      "path": "computations/verification/verify_native_simple_two_cycle_deletion.py",
+      "sha256": "ebc77663e33726cba9435bcf1d57746a9a5411024d3e7ece5d4c1d1e8a163a8c",
+      "mode": "adverse-bad-factor-env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_simple_two_cycle_deletion.py\", line 43, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_simple_two_cycle_deletion.py\", line 37, in adverse\n    if m=='bad-factor':require(Q(2)*Q(3)==Q(2)+Q(3),'matching factorization product')\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/2405303300ef/int-edge-polymer/repo/computations/verification/verify_native_complete_edge_graph_polymer.py\", line 9, in require\n    if not bool(c):raise RuntimeError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: matching factorization product\n"
+    },
+    {
+      "claim": "BGS-TRACE-2468",
+      "path": "computations/verification/verify_native_simple_two_cycle_deletion.py",
+      "sha256": "ebc77663e33726cba9435bcf1d57746a9a5411024d3e7ece5d4c1d1e8a163a8c",
+      "mode": "adverse-bad-diag-env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_simple_two_cycle_deletion.py\", line 43, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_simple_two_cycle_deletion.py\", line 38, in adverse\n    if m=='bad-diag':require(Q(1)==Q(0),'far diagonal replacement forbidden')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/2405303300ef/int-edge-polymer/repo/computations/verification/verify_native_complete_edge_graph_polymer.py\", line 9, in require\n    if not bool(c):raise RuntimeError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: far diagonal replacement forbidden\n"
+    },
+    {
+      "claim": "BGS-TRACE-2468",
+      "path": "computations/verification/verify_native_simple_two_cycle_deletion.py",
+      "sha256": "ebc77663e33726cba9435bcf1d57746a9a5411024d3e7ece5d4c1d1e8a163a8c",
+      "mode": "adverse-bad-jacobi-env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_simple_two_cycle_deletion.py\", line 43, in <module>\n    if a.adverse:adverse(a.adverse)\n                 ^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_native_simple_two_cycle_deletion.py\", line 39, in adverse\n    if m=='bad-jacobi':require(Q(2)/Q(3)==Q(3)/Q(2),'Jacobi quotient orientation')\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/2405303300ef/int-edge-polymer/repo/computations/verification/verify_native_complete_edge_graph_polymer.py\", line 9, in require\n    if not bool(c):raise RuntimeError(msg)\n                   ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Jacobi quotient orientation\n"
+    },
+    {
+      "claim": "BGS-TRACE-2468",
+      "path": "formalization/Bgs/NativeSimpleTwoCycleDeletionFinite.lean",
+      "sha256": "91691f34629142f772df3c29f32526134deb18355f3282c54ce9825b03af56cc",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativeSimpleTwoCycleDeletionFinite.twoCycleActivity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSimpleTwoCycleDeletionFinite.jacobiQuotientCleared' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeSimpleTwoCycleDeletionFinite.twoPairFactor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeSimpleTwoCycleDeletionFinite.offdiagTupleWeight' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    }
+  ]
+}

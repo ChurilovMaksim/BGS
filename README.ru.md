@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2402 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2465.**
-Доказано в заявленном объёме: 2331; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2405 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2468.**
+Доказано в заявленном объёме: 2334; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,9 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2468](mathematics/fixed-map/registration_trace_2468.md) | Actual signed common-origin deletion of all simple two-cycle connected components by finite-rank completion polarization | proved |
+| [BGS-TRACE-2467](mathematics/fixed-map/registration_trace_2467.md) | Rank-uniform fermionic occupation compression gap and simultaneous raw secular mixing in the actual physical coordinate map | proved |
+| [BGS-TRACE-2466](mathematics/fixed-map/registration_trace_2466.md) | Complete directed edge graph fermionic sign determinant and compression-completed deletion of dense small-support connected components in the actual positive ratio | proved |
 | [BGS-TRACE-2465](mathematics/fixed-map/registration_trace_2465.md) | Actual all-odd scope of the original selected triangular W6 matched canonical form factor and contrast | proved |
 | [BGS-TRACE-2464](mathematics/fixed-map/registration_trace_2464.md) | Actual all-odd scope of the complete finite Schur-projected matched W6 transfer to exact finite CUE | proved |
 | [BGS-TRACE-2463](mathematics/fixed-map/registration_trace_2463.md) | Actual all-odd marked first and second factorial ANOVA influence and ratio-damped equality on physical density cutoffs | proved |
@@ -141,9 +144,6 @@ $$
 | [BGS-TRACE-2455](mathematics/fixed-map/registration_trace_2455.md) | Actual dimension echo forces full auxiliary Schur partition condensation | proved |
 | [BGS-TRACE-2454](mathematics/fixed-map/registration_trace_2454.md) | Actual dimension-rotation analytic secular compactification and fixed-radius determinant moment explosion | proved |
 | [BGS-TRACE-2453](mathematics/fixed-map/registration_trace_2453.md) | Exact all-order factorial balanced Fourier observables lie in finite-hole fermionic sectors with auxiliary reflection relaxation | proved |
-| [BGS-TRACE-2452](mathematics/fixed-map/registration_trace_2452.md) | Exact post-Heisenberg pair two-particle/two-hole fermionic sector and sharp auxiliary reflection relaxation | proved |
-| [BGS-TRACE-2451](mathematics/fixed-map/registration_trace_2451.md) | Infinite common real-action comparison preserves the full numerical marked repeat cap | proved |
-| [BGS-TRACE-2450](mathematics/fixed-map/registration_trace_2450.md) | Infinite common real-action exact finite unitary Euler-polynomial comparison obstruction | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
