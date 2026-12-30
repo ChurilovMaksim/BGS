@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "e0eed44a1d302ae9402056efe1e86f4219dbc0f11d52dacca5f821b93541a8ee",
+  "registry_sha256": "403f2fff31bdfebe37277ecf4c3dc7b7db27c527f50317dfb17999e0c5ccc176",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -112,6 +112,7 @@
     "manuscript/unified_sections/grothendieck_gaussian_echo_discriminant_2398_2406.tex",
     "manuscript/unified_sections/grothendieck_ward_energy_2407_2418.tex",
     "manuscript/unified_sections/grothendieck_positive_ratio_2419_2429.tex",
+    "manuscript/unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -179,15 +180,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2366,
-    "claim_sources": 2125,
-    "claims_with_prose_locator": 2227,
+    "claims": 2373,
+    "claim_sources": 2132,
+    "claims_with_prose_locator": 2234,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 56,
-    "claims_with_either_locator": 2366,
+    "claims_with_either_locator": 2373,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3297,
-    "topic_paths_without_direct_registered_claim": 1183
+    "maintained_topic_paths": 3311,
+    "topic_paths_without_direct_registered_claim": 1190
   },
   "claims": [
     {
@@ -9067,6 +9068,10 @@
         {
           "tex": "unified_sections/grothendieck_positive_ratio_2419_2429.tex",
           "line": 941
+        },
+        {
+          "tex": "unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex",
+          "line": 214
         },
         {
           "tex": "unified_sections/november_fixed_map_continuation.tex",
@@ -71593,6 +71598,22 @@
         {
           "tex": "unified_sections/grothendieck_ward_energy_2407_2418.tex",
           "line": 758
+        },
+        {
+          "tex": "unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex",
+          "line": 58
+        },
+        {
+          "tex": "unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex",
+          "line": 83
+        },
+        {
+          "tex": "unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex",
+          "line": 97
+        },
+        {
+          "tex": "unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex",
+          "line": 156
         }
       ],
       "primary_source_locators": [],
@@ -84554,6 +84575,18 @@
         {
           "tex": "unified_sections/grothendieck_positive_ratio_2419_2429.tex",
           "line": 934
+        },
+        {
+          "tex": "unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex",
+          "line": 177
+        },
+        {
+          "tex": "unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex",
+          "line": 292
+        },
+        {
+          "tex": "unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex",
+          "line": 321
         }
       ],
       "primary_source_locators": [],
@@ -103609,6 +103642,14 @@
         {
           "tex": "unified_sections/grothendieck_ward_energy_2407_2418.tex",
           "line": 905
+        },
+        {
+          "tex": "unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex",
+          "line": 78
+        },
+        {
+          "tex": "unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex",
+          "line": 173
         }
       ],
       "primary_source_locators": [],
@@ -109923,6 +109964,322 @@
       ],
       "registered_boundary": "Nonnative actual-basis simple comparisons preserve determinant and exact growing short complex trace prefix, all actual weak laws, sub-Heisenberg adaptive quantum indistinguishability, and soft/radial pair energy differences tending to zero at a moving microscopic width and every fixed width; every fixed positive Poisson moment of order above two diverges simultaneously. This is a comparator obstruction, not native failure of the cubic cap or BGS.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2430",
+      "state": "proved",
+      "title": "Paired-height positive Poisson Ward localization needs only first-count uniform integrability",
+      "source": "mathematics/fixed-map/registration_trace_2430.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex",
+          "line": 6
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2415",
+        "BGS-TRACE-2416",
+        "BGS-TRACE-2427",
+        "BGS-TRACE-2428"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/finite_replay.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/canonical_render.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/README.md",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/audits/audit_paired_height_poisson_ward_localization_first_count_only.md",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/paired-height-ward-localization-manifest/manifest.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/paired-height-ward-localization-manifest/paired_height_ward_localization_adverse.txt",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/paired-height-ward-localization-manifest/paired_height_ward_localization_checks.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/paired-height-ward-localization-manifest/paired_height_ward_localization_checks_opt.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/paired-height-ward-localization-manifest/paired_height_ward_localization_lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_paired_height_ward_localization.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PairedHeightWardLocalizationFinite.lean"
+      ],
+      "registered_boundary": "For the actual screened marked Ward tests a genuinely sharper paired-height reciprocal-square product tail and bounded positive reference cutoff localize the entire compact residual with first-count UI only, removing previous local cubic count bound. No actual residual limit or limiting ordinary Ward identification is asserted.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2431",
+      "state": "proved",
+      "title": "Bounded positive Ward alone forces the sine density mixture; one positive pair Abel upper pin forces full weak Sine2 and canonical pair value",
+      "source": "mathematics/fixed-map/registration_trace_2431.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex",
+          "line": 55
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1576",
+        "BGS-TRACE-1577",
+        "BGS-TRACE-2415",
+        "BGS-TRACE-2416",
+        "BGS-TRACE-2427",
+        "BGS-TRACE-2428",
+        "BGS-TRACE-2430"
+      ],
+      "external_dependencies": [
+        "EXT-KUIJLAARS-MINA-DIAZ-2019",
+        "EXT-COTLAR-COMEZ-2006"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/finite_replay.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/canonical_render.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/README.md",
+        "computations/verification/verify_screened_dipole_ward.py",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/audits/audit_bounded_positive_ward_mixture_and_one_pair_abel_pin.md",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-mixture-pair-pin-manifest/bounded_ward_mixture_pair_pin_adverse.txt",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-mixture-pair-pin-manifest/bounded_ward_mixture_pair_pin_checks.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-mixture-pair-pin-manifest/bounded_ward_mixture_pair_pin_checks_opt.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-mixture-pair-pin-manifest/bounded_ward_mixture_pair_pin_lean.txt",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-mixture-pair-pin-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_bounded_ward_mixture_pair_pin.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/BoundedWardMixturePairPinFinite.lean"
+      ],
+      "registered_boundary": "For deterministic circular common-origin spectra and annealed versions, vanishing of every bounded positive marked screened Ward residual alone implies every weak limit is a mixture of density-scaled Sine2 including the empty law. No prelimit count moment, density or logarithmic energy cap is needed. A single fixed positive pair Abel upper pin at the unit-density sine benchmark yields full weak Sine2 and canonical pair uniform integrability and value. The actual residuals and upper pin at the fixed native map are open.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2432",
+      "state": "proved",
+      "title": "Complete actual projected unmatched signed criterion reduces to bounded total degree with an exponential tail",
+      "source": "mathematics/fixed-map/registration_trace_2432.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex",
+          "line": 181
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2420",
+        "BGS-TRACE-2422",
+        "BGS-TRACE-2423"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/finite_replay.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/canonical_render.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/README.md",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/audits/independent_complete_projected_unmatched_bounded_degree_audit.md",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-tail-manifest/bounded-tail-finite.log",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-tail-manifest/bounded-tail-lean.log",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-tail-manifest/bounded_degree_unmatched_tail-guard--O.log",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-tail-manifest/bounded_degree_unmatched_tail-guard--OO.log",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-tail-manifest/bounded_degree_unmatched_tail-guard-env.log",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-tail-manifest/bounded_degree_unmatched_tail-guard-negative.log",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-tail-manifest/bounded_degree_unmatched_tail-guards.txt",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-tail-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_bounded_degree_unmatched_tail.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBoundedDegreeTailFinite.lean"
+      ],
+      "registered_boundary": "For fixed two interior radii and arbitrary fixed repeated shifted probes, the exact physical positive ratio and full projected matched series at a slightly enlarged interior radius separately bound their degree tails above B times N by exp(-2 delta B), the first finite exact and the second asymptotic. Their grouped signed difference has limsup absolute tail at most twice that bound. The complete weak BGS criterion reduces to bounded total-degree signed grouped interference for each probe list. This does not evaluate that surviving signed sum.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2433",
+      "state": "proved",
+      "title": "Uniform microscopic stability under Hardy model-space determinantal dressing of arbitrary circular spectra",
+      "source": "mathematics/fixed-map/registration_trace_2433.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex",
+          "line": 220
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2419",
+        "BGS-TRACE-2420"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/finite_replay.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/canonical_render.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/README.md",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/audits/audit_uniform_model_space_dpp_dressing_microscopic_stability.md",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/model-dressing-manifest/groth-next/reflection/model-dressing-finite.txt",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/model-dressing-manifest/groth-next/reflection/model-dressing-guard-O.txt",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/model-dressing-manifest/groth-next/reflection/model-dressing-guard-OO.txt",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/model-dressing-manifest/groth-next/reflection/model-dressing-guard-env.txt",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/model-dressing-manifest/groth-next/reflection/model-dressing-lean.txt",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/model-dressing-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_model_space_dpp_dressing.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeModelSpaceDPPDressingFinite.lean"
+      ],
+      "registered_boundary": "For arbitrary circular spectra including repeated labels, exact auxiliary conditional projection DPP of the finite Blaschke model space at shrinking width can be coupled to the true common-origin point process with uniform count mismatch error bounded by C times sqrt(a times (1+log(1+L/a))) plus the same expression without square root. No count UI or gap assumption. This gives identical weak subsequential laws for any width tending to zero. The auxiliary common-origin law is generally a mixture, not a determinantal convolution law, and no native BGS law is proved.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2434",
+      "state": "proved",
+      "title": "One combined signed Abel upper also pins the sine density mixture and identifies its exact cubic DC density defect",
+      "source": "mathematics/fixed-map/registration_trace_2434.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex",
+          "line": 270
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2417",
+        "BGS-TRACE-2425",
+        "BGS-TRACE-2431"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/finite_replay.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/canonical_render.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/README.md",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/audits/audit_bounded_ward_one_cubic_pin_and_density_dc_defect.md",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-cubic-dc-pin-manifest/bounded_ward_cubic_dc_pin_adverse.txt",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-cubic-dc-pin-manifest/bounded_ward_cubic_dc_pin_checks.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-cubic-dc-pin-manifest/bounded_ward_cubic_dc_pin_checks_opt.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-cubic-dc-pin-manifest/bounded_ward_cubic_dc_pin_lean.txt",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-cubic-dc-pin-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_bounded_ward_cubic_dc_pin.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/BoundedWardCubicDCPinFinite.lean"
+      ],
+      "registered_boundary": "Given bounded marked Ward limits, one fixed full combined Abel upper at the exact unit-density cubic Poisson benchmark pins the every-subsequence sine density mixture by strict convexity, including density, weak Sine2, pair uniform integrability and canonical value. The exact conditional density cubic defect identifies the DC part that derivative-only weighted tests miss. No actual Abel upper or marked Ward limit is proved.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2435",
+      "state": "proved",
+      "title": "Entirely bounded weak-Sine2 criterion from one Laplace or void upper pin and bounded marked Ward",
+      "source": "mathematics/fixed-map/registration_trace_2435.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex",
+          "line": 305
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1953",
+        "BGS-TRACE-2428",
+        "BGS-TRACE-2431"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/finite_replay.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/canonical_render.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/README.md",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/audits/audit_bounded_ward_one_laplace_or_void_upper_pin.md",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-laplace-void-pin-manifest/bounded_ward_laplace_void_pin_adverse.txt",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-laplace-void-pin-manifest/bounded_ward_laplace_void_pin_checks.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-laplace-void-pin-manifest/bounded_ward_laplace_void_pin_checks_opt.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-laplace-void-pin-manifest/bounded_ward_laplace_void_pin_lean.txt",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-laplace-void-pin-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_bounded_ward_laplace_void_pin.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/BoundedWardLaplaceVoidPinFinite.lean"
+      ],
+      "registered_boundary": "Given all bounded positive marked Ward limits, a single bounded nonzero nonnegative compact or inverse-square decaying Laplace test upper at the exact Sine2 reference (or a single fixed interval void upper pin) implies weak Sine2 via strict density convexity. No count UI, pair/cubic moment bound, or density assumption is needed. A weak proof in a valid small phase ensemble transfers to the physical pin. The native upper and marked tests remain open; pair UI is not a consequence of this bounded pin alone.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2436",
+      "state": "proved",
+      "title": "Actual first projected positive interior determinant ratio is a bounded sine-mixture pin",
+      "source": "mathematics/fixed-map/registration_trace_2436.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex",
+          "line": 363
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2420",
+        "BGS-TRACE-2421",
+        "BGS-TRACE-2422",
+        "BGS-TRACE-2423",
+        "BGS-TRACE-2431",
+        "BGS-TRACE-2435"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/finite_replay.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/canonical_render.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/README.md",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/audits/audit_bounded_ward_single_projected_positive_ratio_upper_criterion.md",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-projected-positive-ratio-pin-manifest/bounded_ward_projected_positive_ratio_pin_adverse.txt",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-projected-positive-ratio-pin-manifest/bounded_ward_projected_positive_ratio_pin_checks.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-projected-positive-ratio-pin-manifest/bounded_ward_projected_positive_ratio_pin_checks_opt.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-projected-positive-ratio-pin-manifest/bounded_ward_projected_positive_ratio_pin_lean.txt",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-projected-positive-ratio-pin-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_bounded_ward_projected_positive_ratio_pin.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/BoundedWardProjectedPositiveRatioPinFinite.lean"
+      ],
+      "registered_boundary": "For the literal original zero-twist 41-power tower, bounded marked Ward residual limits and just one fixed two-interior-radius first triangular projected unmatched determinant-ratio one-sided limsup at most zero imply full weak Sine2 at the actual pin. The exact finite reflected matching benchmark supplies the one bounded convex density pin. This avoids separate all-order unmatched evaluation: those higher projected grouped signed sums follow from the weak conclusion and exact full projected matching. No native marked limits or single signed upper is proved; canonical unbounded pair value still requires UI.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -115814,6 +116171,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_bounded_positive_ward_mixture_and_one_pair_abel_pin.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_bounded_product_tangent_lift_and_low_total_near_invariants.md",
       "topics": [
         "fixed-map"
@@ -115830,6 +116194,27 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1320"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_bounded_ward_one_cubic_pin_and_density_dc_defect.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_bounded_ward_one_laplace_or_void_upper_pin.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_bounded_ward_single_projected_positive_ratio_upper_criterion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_bragg_actual_signed_requirement_note.md",
@@ -116412,6 +116797,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_complete_periodic_character_from_controlled_complex_spectra.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_complete_projected_unmatched_bounded_degree_reduction.md",
       "topics": [
         "fixed-map"
       ],
@@ -121040,6 +121432,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_paired_height_poisson_ward_localization_first_count_only.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_paired_sine_residual_and_all_polynomial_balanced_subgroup_gap.md",
       "topics": [
         "fixed-map"
@@ -124058,6 +124457,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1964"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_uniform_model_space_dpp_dressing_microscopic_stability.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_uniform_moving_aperture_chronological_nuclear_decay.md",
@@ -135309,6 +135715,69 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2429"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2430.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2430"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2431.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2431"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2432.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2432"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2433.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2433"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2434.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2434"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2435.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2435"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2436.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2436"
       ]
     },
     {

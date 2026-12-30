@@ -1600,3 +1600,10 @@ import Bgs.NativeStaticExteriorPartialTraceCubicFinite
 import Bgs.PositivePoissonScreenedWardFinite
 import Bgs.NativeWeightedPoissonWardBilinearFinite
 import Bgs.NativeHigherPoissonInvisibleFinite
+import Bgs.PairedHeightWardLocalizationFinite
+import Bgs.BoundedWardMixturePairPinFinite
+import Bgs.NativeBoundedDegreeTailFinite
+import Bgs.NativeModelSpaceDPPDressingFinite
+import Bgs.BoundedWardCubicDCPinFinite
+import Bgs.BoundedWardLaplaceVoidPinFinite
+import Bgs.BoundedWardProjectedPositiveRatioPinFinite

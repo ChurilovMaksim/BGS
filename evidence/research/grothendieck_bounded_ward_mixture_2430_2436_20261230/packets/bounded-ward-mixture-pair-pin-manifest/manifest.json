@@ -1,0 +1,35 @@
+{
+  "adverse_rejections": 6,
+  "base": "89af9749eaa746e98c307ab15759389e6ec14bcd",
+  "claim_title": "Bounded positive Ward forces sine density mixture and one positive pair Abel upper pin",
+  "external_inputs": [
+    "TRACE1576 Cotlar stationary L1 reciprocal sums",
+    "TRACE1576 KMD Assumption1.2/Theorem1.3, arXiv:1703.02349v2"
+  ],
+  "files": {
+    "BoundedWardMixturePairPinFinite.lean": "84398b7a774762ad8523a81f4f753189621647e496260d2ea3f4cd01ad7e6772",
+    "bounded_ward_mixture_pair_pin_adverse.txt": "88f5007963b5deb5a01a481a6333e715e1cd344eba48c4e4c69563e0a6c6083f",
+    "bounded_ward_mixture_pair_pin_checks.json": "d1679bba65345140063d09c2aac1fd18bd3c07b96f3d4e8db8ee3bd41773f37a",
+    "bounded_ward_mixture_pair_pin_checks_opt.json": "d1679bba65345140063d09c2aac1fd18bd3c07b96f3d4e8db8ee3bd41773f37a",
+    "bounded_ward_mixture_pair_pin_lean.txt": "9e6907bef14e113bc547d496ed22d7e108cf60e9513359ecbf3b8be693835030",
+    "native_bounded_positive_ward_mixture_and_one_pair_abel_pin.md": "1ca6c95fdc85743e0674967d29721f576584b62e0b3058c0edb7b591ead778a2",
+    "verify_bounded_ward_mixture_pair_pin.py": "d70ee317d3028e853c6e22ea9cca02bef449ddd4fb9992b352d8a9fcf5535aa2",
+    "verify_native_screened_ward_loop.py": "116d8fdf8bb2701444593dfbc3de52a8b30e93abb34ae6c8c04188ed8742702e",
+    "verify_screened_dipole_ward.py": "79f171964767abfbcd8991d71c7ea14b775f1d205d8cf42240aded1e378aa645"
+  },
+  "finite_counts": {
+    "continuum_density": 30,
+    "localized_reservoir": 1200,
+    "mixture_variance": 35,
+    "positive_kernels": 48,
+    "strict_jensen": 1300
+  },
+  "independent_review": {
+    "path": "inverse-global/audit_bounded_positive_ward_mixture_and_one_pair_abel_pin.md",
+    "sha256": "05e5debca429832c0efe58b561fbfe18d944b6909bc7e07712331b86507ed3dd"
+  },
+  "lean": "4.33.1 (7 core kernels, only propext Classical.choice Quot.sound)",
+  "normal_optimized_identical": true,
+  "scope": "Conditional identification with no prelimit first-count UI; no native Ward/Abel upper estimate",
+  "source": "native_bounded_positive_ward_mixture_and_one_pair_abel_pin.md"
+}

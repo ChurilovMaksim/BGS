@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2366 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2429.**
-Доказано в заявленном объёме: 2295; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2373 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2436.**
+Доказано в заявленном объёме: 2302; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,13 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2436](mathematics/fixed-map/registration_trace_2436.md) | Actual first projected positive interior determinant ratio is a bounded sine-mixture pin | proved |
+| [BGS-TRACE-2435](mathematics/fixed-map/registration_trace_2435.md) | Entirely bounded weak-Sine2 criterion from one Laplace or void upper pin and bounded marked Ward | proved |
+| [BGS-TRACE-2434](mathematics/fixed-map/registration_trace_2434.md) | One combined signed Abel upper also pins the sine density mixture and identifies its exact cubic DC density defect | proved |
+| [BGS-TRACE-2433](mathematics/fixed-map/registration_trace_2433.md) | Uniform microscopic stability under Hardy model-space determinantal dressing of arbitrary circular spectra | proved |
+| [BGS-TRACE-2432](mathematics/fixed-map/registration_trace_2432.md) | Complete actual projected unmatched signed criterion reduces to bounded total degree with an exponential tail | proved |
+| [BGS-TRACE-2431](mathematics/fixed-map/registration_trace_2431.md) | Bounded positive Ward alone forces the sine density mixture; one positive pair Abel upper pin forces full weak Sine2 and canonical pair value | proved |
+| [BGS-TRACE-2430](mathematics/fixed-map/registration_trace_2430.md) | Paired-height positive Poisson Ward localization needs only first-count uniform integrability | proved |
 | [BGS-TRACE-2429](mathematics/fixed-map/registration_trace_2429.md) | All fixed positive Poisson moments above order two can diverge invisibly to pair energy and sub-Heisenberg queries | proved |
 | [BGS-TRACE-2428](mathematics/fixed-map/registration_trace_2428.md) | Actual phase transfer and exact weighted positive Ward bilinear identities | proved |
 | [BGS-TRACE-2427](mathematics/fixed-map/registration_trace_2427.md) | Bounded positive Poisson observations generate full screened marked Ward identities | proved |
@@ -137,13 +144,6 @@ $$
 | [BGS-TRACE-2423](mathematics/fixed-map/registration_trace_2423.md) | Full finite Schur-projected native W6 matched contribution equals complete CUE interior-ratio reference | proved |
 | [BGS-TRACE-2422](mathematics/fixed-map/registration_trace_2422.md) | Exact all-probe finite Schur projector and finite-rank Sine2 interior positive ratio reference | proved |
 | [BGS-TRACE-2421](mathematics/fixed-map/registration_trace_2421.md) | Exact native triangular matched single interior determinant ratio equals its finite CUE benchmark | proved |
-| [BGS-TRACE-2420](mathematics/fixed-map/registration_trace_2420.md) | One fixed pair of strictly interior determinant radii provides a bounded positive full weak-law criterion and exact density atom | proved |
-| [BGS-TRACE-2419](mathematics/fixed-map/registration_trace_2419.md) | A single genuine Blaschke radius provides a positive Fourier criterion for the entire weak microscopic point-process law and the auxiliary Schur shape | proved |
-| [BGS-TRACE-2418](mathematics/fixed-map/registration_trace_2418.md) | Exact actual combined triangular matched Ward reference and complete two-single signed feedback | proved |
-| [BGS-TRACE-2417](mathematics/fixed-map/registration_trace_2417.md) | Exact combined native split-join is a positive cubic Poisson moment and its Abel profile supplies logarithmic count variance | proved |
-| [BGS-TRACE-2416](mathematics/fixed-map/registration_trace_2416.md) | Exact literal physical screened Ward loop operator and resolvent trace split-join identities | proved |
-| [BGS-TRACE-2415](mathematics/fixed-map/registration_trace_2415.md) | Screened dipole Ward identities recover full canonical DLR equilibrium and the weak Sine_2 law | proved |
-| [BGS-TRACE-2414](mathematics/fixed-map/registration_trace_2414.md) | Sharp arbitrary sub-Heisenberg adaptive quantum query obstruction with exact native basis and prefix | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

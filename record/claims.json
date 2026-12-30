@@ -78030,6 +78030,294 @@
         "mathematics/fixed-map/native_all_higher_positive_poisson_moments_invisible_to_pair_energy_and_queries.md"
       ],
       "boundary": "Nonnative actual-basis simple comparisons preserve determinant and exact growing short complex trace prefix, all actual weak laws, sub-Heisenberg adaptive quantum indistinguishability, and soft/radial pair energy differences tending to zero at a moving microscopic width and every fixed width; every fixed positive Poisson moment of order above two diverges simultaneously. This is a comparator obstruction, not native failure of the cubic cap or BGS."
+    },
+    {
+      "id": "BGS-TRACE-2430",
+      "title": "Paired-height positive Poisson Ward localization needs only first-count uniform integrability",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2430.md",
+      "dependencies": [
+        "BGS-TRACE-2415",
+        "BGS-TRACE-2416",
+        "BGS-TRACE-2427",
+        "BGS-TRACE-2428"
+      ],
+      "dependency_scope": "The independently audited source proves this statement at the scope printed above. Finite verifiers and Lean kernels certify specified finite arithmetic constituents, not the analytic theorem. Prior registered dependencies retain their original scope. The stronger paired-height localization removes the cubic count quota; the subsequent mixture theorem provides a different limiting identification step. Explicit RuntimeError checks remain active under Python optimization; paired standard/optimized positive and adverse replays are preserved.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/finite_replay.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/canonical_render.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/README.md",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/audits/audit_paired_height_poisson_ward_localization_first_count_only.md",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/paired-height-ward-localization-manifest/manifest.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/paired-height-ward-localization-manifest/paired_height_ward_localization_adverse.txt",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/paired-height-ward-localization-manifest/paired_height_ward_localization_checks.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/paired-height-ward-localization-manifest/paired_height_ward_localization_checks_opt.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/paired-height-ward-localization-manifest/paired_height_ward_localization_lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_paired_height_ward_localization.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PairedHeightWardLocalizationFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_paired_height_poisson_ward_localization_first_count_only.md"
+      ],
+      "boundary": "For the actual screened marked Ward tests a genuinely sharper paired-height reciprocal-square product tail and bounded positive reference cutoff localize the entire compact residual with first-count UI only, removing previous local cubic count bound. No actual residual limit or limiting ordinary Ward identification is asserted."
+    },
+    {
+      "id": "BGS-TRACE-2431",
+      "title": "Bounded positive Ward alone forces the sine density mixture; one positive pair Abel upper pin forces full weak Sine2 and canonical pair value",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2431.md",
+      "dependencies": [
+        "BGS-TRACE-1576",
+        "BGS-TRACE-1577",
+        "BGS-TRACE-2415",
+        "BGS-TRACE-2416",
+        "BGS-TRACE-2427",
+        "BGS-TRACE-2428",
+        "BGS-TRACE-2430"
+      ],
+      "dependency_scope": "The independently audited source proves this statement at the scope printed above. Finite verifiers and Lean kernels certify specified finite arithmetic constituents, not the analytic theorem. Prior registered dependencies retain their original scope. Previously verified Cotlar stationary reciprocal principal-value convergence and Kuijlaars–Mina-Diaz conditional sine bulk theorem are explicitly imported within their stated registered scopes after bounded Ward identification. No external beta-generic uniqueness claim is made. Explicit RuntimeError checks remain active under Python optimization; paired standard/optimized positive and adverse replays are preserved.",
+      "external_dependencies": [
+        "EXT-KUIJLAARS-MINA-DIAZ-2019",
+        "EXT-COTLAR-COMEZ-2006"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/finite_replay.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/canonical_render.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/README.md",
+        "computations/verification/verify_screened_dipole_ward.py",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/audits/audit_bounded_positive_ward_mixture_and_one_pair_abel_pin.md",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-mixture-pair-pin-manifest/bounded_ward_mixture_pair_pin_adverse.txt",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-mixture-pair-pin-manifest/bounded_ward_mixture_pair_pin_checks.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-mixture-pair-pin-manifest/bounded_ward_mixture_pair_pin_checks_opt.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-mixture-pair-pin-manifest/bounded_ward_mixture_pair_pin_lean.txt",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-mixture-pair-pin-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_bounded_ward_mixture_pair_pin.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/BoundedWardMixturePairPinFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_bounded_positive_ward_mixture_and_one_pair_abel_pin.md"
+      ],
+      "boundary": "For deterministic circular common-origin spectra and annealed versions, vanishing of every bounded positive marked screened Ward residual alone implies every weak limit is a mixture of density-scaled Sine2 including the empty law. No prelimit count moment, density or logarithmic energy cap is needed. A single fixed positive pair Abel upper pin at the unit-density sine benchmark yields full weak Sine2 and canonical pair uniform integrability and value. The actual residuals and upper pin at the fixed native map are open."
+    },
+    {
+      "id": "BGS-TRACE-2432",
+      "title": "Complete actual projected unmatched signed criterion reduces to bounded total degree with an exponential tail",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2432.md",
+      "dependencies": [
+        "BGS-TRACE-2420",
+        "BGS-TRACE-2422",
+        "BGS-TRACE-2423"
+      ],
+      "dependency_scope": "The independently audited source proves this statement at the scope printed above. Finite verifiers and Lean kernels certify specified finite arithmetic constituents, not the analytic theorem. Prior registered dependencies retain their original scope. The physical tail follows only from exact bounded positive ratio analyticity at a slightly enlarged interior radius; matched tail uses TRACE2423 at that radius. The grouped signed condition is not evaluated.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/finite_replay.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/canonical_render.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/README.md",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/audits/independent_complete_projected_unmatched_bounded_degree_audit.md",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-tail-manifest/bounded-tail-finite.log",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-tail-manifest/bounded-tail-lean.log",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-tail-manifest/bounded_degree_unmatched_tail-guard--O.log",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-tail-manifest/bounded_degree_unmatched_tail-guard--OO.log",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-tail-manifest/bounded_degree_unmatched_tail-guard-env.log",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-tail-manifest/bounded_degree_unmatched_tail-guard-negative.log",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-tail-manifest/bounded_degree_unmatched_tail-guards.txt",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-tail-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_bounded_degree_unmatched_tail.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBoundedDegreeTailFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_complete_projected_unmatched_bounded_degree_reduction.md"
+      ],
+      "boundary": "For fixed two interior radii and arbitrary fixed repeated shifted probes, the exact physical positive ratio and full projected matched series at a slightly enlarged interior radius separately bound their degree tails above B times N by exp(-2 delta B), the first finite exact and the second asymptotic. Their grouped signed difference has limsup absolute tail at most twice that bound. The complete weak BGS criterion reduces to bounded total-degree signed grouped interference for each probe list. This does not evaluate that surviving signed sum."
+    },
+    {
+      "id": "BGS-TRACE-2433",
+      "title": "Uniform microscopic stability under Hardy model-space determinantal dressing of arbitrary circular spectra",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2433.md",
+      "dependencies": [
+        "BGS-TRACE-2419",
+        "BGS-TRACE-2420"
+      ],
+      "dependency_scope": "The independently audited source proves this statement at the scope printed above. Finite verifiers and Lean kernels certify specified finite arithmetic constituents, not the analytic theorem. Prior registered dependencies retain their original scope. The Hardy model-space difference of reproducing kernels is standard. Conditional auxiliary projection process and true native process stay distinct; no claim that averaging the conditional DPP yields a translation-invariant DPP.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/finite_replay.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/canonical_render.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/README.md",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/audits/audit_uniform_model_space_dpp_dressing_microscopic_stability.md",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/model-dressing-manifest/groth-next/reflection/model-dressing-finite.txt",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/model-dressing-manifest/groth-next/reflection/model-dressing-guard-O.txt",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/model-dressing-manifest/groth-next/reflection/model-dressing-guard-OO.txt",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/model-dressing-manifest/groth-next/reflection/model-dressing-guard-env.txt",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/model-dressing-manifest/groth-next/reflection/model-dressing-lean.txt",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/model-dressing-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_model_space_dpp_dressing.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeModelSpaceDPPDressingFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_uniform_model_space_dpp_dressing_microscopic_stability.md"
+      ],
+      "boundary": "For arbitrary circular spectra including repeated labels, exact auxiliary conditional projection DPP of the finite Blaschke model space at shrinking width can be coupled to the true common-origin point process with uniform count mismatch error bounded by C times sqrt(a times (1+log(1+L/a))) plus the same expression without square root. No count UI or gap assumption. This gives identical weak subsequential laws for any width tending to zero. The auxiliary common-origin law is generally a mixture, not a determinantal convolution law, and no native BGS law is proved."
+    },
+    {
+      "id": "BGS-TRACE-2434",
+      "title": "One combined signed Abel upper also pins the sine density mixture and identifies its exact cubic DC density defect",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2434.md",
+      "dependencies": [
+        "BGS-TRACE-2417",
+        "BGS-TRACE-2425",
+        "BGS-TRACE-2431"
+      ],
+      "dependency_scope": "The independently audited source proves this statement at the scope printed above. Finite verifiers and Lean kernels certify specified finite arithmetic constituents, not the analytic theorem. Prior registered dependencies retain their original scope. Exact finite CUE cubic expectation and uniform fourth moment for the reference justify the unbounded reference limit. Convex density pin is conditional on the previous bounded marked Ward theorem. Explicit RuntimeError checks remain active under Python optimization; paired standard/optimized positive and adverse replays are preserved.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/finite_replay.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/canonical_render.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/README.md",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/audits/audit_bounded_ward_one_cubic_pin_and_density_dc_defect.md",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-cubic-dc-pin-manifest/bounded_ward_cubic_dc_pin_adverse.txt",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-cubic-dc-pin-manifest/bounded_ward_cubic_dc_pin_checks.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-cubic-dc-pin-manifest/bounded_ward_cubic_dc_pin_checks_opt.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-cubic-dc-pin-manifest/bounded_ward_cubic_dc_pin_lean.txt",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-cubic-dc-pin-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_bounded_ward_cubic_dc_pin.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/BoundedWardCubicDCPinFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_bounded_ward_one_cubic_pin_and_density_dc_defect.md"
+      ],
+      "boundary": "Given bounded marked Ward limits, one fixed full combined Abel upper at the exact unit-density cubic Poisson benchmark pins the every-subsequence sine density mixture by strict convexity, including density, weak Sine2, pair uniform integrability and canonical value. The exact conditional density cubic defect identifies the DC part that derivative-only weighted tests miss. No actual Abel upper or marked Ward limit is proved."
+    },
+    {
+      "id": "BGS-TRACE-2435",
+      "title": "Entirely bounded weak-Sine2 criterion from one Laplace or void upper pin and bounded marked Ward",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2435.md",
+      "dependencies": [
+        "BGS-TRACE-1953",
+        "BGS-TRACE-2428",
+        "BGS-TRACE-2431"
+      ],
+      "dependency_scope": "The independently audited source proves this statement at the scope printed above. Finite verifiers and Lean kernels certify specified finite arithmetic constituents, not the analytic theorem. Prior registered dependencies retain their original scope. The density response is derived using positive trace-class Fredholm determinant identities and strict convexity; no unbounded moments enter the weak criterion. Explicit RuntimeError checks remain active under Python optimization; paired standard/optimized positive and adverse replays are preserved.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/finite_replay.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/canonical_render.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/README.md",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/audits/audit_bounded_ward_one_laplace_or_void_upper_pin.md",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-laplace-void-pin-manifest/bounded_ward_laplace_void_pin_adverse.txt",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-laplace-void-pin-manifest/bounded_ward_laplace_void_pin_checks.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-laplace-void-pin-manifest/bounded_ward_laplace_void_pin_checks_opt.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-laplace-void-pin-manifest/bounded_ward_laplace_void_pin_lean.txt",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-laplace-void-pin-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_bounded_ward_laplace_void_pin.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/BoundedWardLaplaceVoidPinFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_bounded_ward_one_laplace_or_void_upper_pin.md"
+      ],
+      "boundary": "Given all bounded positive marked Ward limits, a single bounded nonzero nonnegative compact or inverse-square decaying Laplace test upper at the exact Sine2 reference (or a single fixed interval void upper pin) implies weak Sine2 via strict density convexity. No count UI, pair/cubic moment bound, or density assumption is needed. A weak proof in a valid small phase ensemble transfers to the physical pin. The native upper and marked tests remain open; pair UI is not a consequence of this bounded pin alone."
+    },
+    {
+      "id": "BGS-TRACE-2436",
+      "title": "Actual first projected positive interior determinant ratio is a bounded sine-mixture pin",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2436.md",
+      "dependencies": [
+        "BGS-TRACE-2420",
+        "BGS-TRACE-2421",
+        "BGS-TRACE-2422",
+        "BGS-TRACE-2423",
+        "BGS-TRACE-2431",
+        "BGS-TRACE-2435"
+      ],
+      "dependency_scope": "The independently audited source proves this statement at the scope printed above. Finite verifiers and Lean kernels certify specified finite arithmetic constituents, not the analytic theorem. Prior registered dependencies retain their original scope. Exact single triangular matched reference from TRACE2421, bounded pin from TRACE2435 and mixture classification from TRACE2431. All higher grouped projected unmatched convergence follows only after establishing weak convergence and applying TRACE2423; the conditional premises remain open. Explicit RuntimeError checks remain active under Python optimization; paired standard/optimized positive and adverse replays are preserved.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/finite_replay.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/canonical_render.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/README.md",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/audits/audit_bounded_ward_single_projected_positive_ratio_upper_criterion.md",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-projected-positive-ratio-pin-manifest/bounded_ward_projected_positive_ratio_pin_adverse.txt",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-projected-positive-ratio-pin-manifest/bounded_ward_projected_positive_ratio_pin_checks.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-projected-positive-ratio-pin-manifest/bounded_ward_projected_positive_ratio_pin_checks_opt.json",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-projected-positive-ratio-pin-manifest/bounded_ward_projected_positive_ratio_pin_lean.txt",
+        "evidence/research/grothendieck_bounded_ward_mixture_2430_2436_20261230/packets/bounded-ward-projected-positive-ratio-pin-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_bounded_ward_projected_positive_ratio_pin.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/BoundedWardProjectedPositiveRatioPinFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/grothendieck_bounded_ward_mixture_2430_2436.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_bounded_ward_single_projected_positive_ratio_upper_criterion.md"
+      ],
+      "boundary": "For the literal original zero-twist 41-power tower, bounded marked Ward residual limits and just one fixed two-interior-radius first triangular projected unmatched determinant-ratio one-sided limsup at most zero imply full weak Sine2 at the actual pin. The exact finite reflected matching benchmark supplies the one bounded convex density pin. This avoids separate all-order unmatched evaluation: those higher projected grouped signed sums follow from the weak conclusion and exact full projected matching. No native marked limits or single signed upper is proved; canonical unbounded pair value still requires UI."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
