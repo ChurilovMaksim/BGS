@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "30b113773093b1af01b39f2c46889cbe2a2ddeb5",
+  "source_blob_sha": "ebc122117ac53ac47953c01deebae80cc806fda9",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -97878,6 +97878,439 @@
       ],
       "receipt_counts": {
         "evidence": 18,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2499",
+      "title": "Dense all-dates native contact transform and static holomorphic Gabor perturbation",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "The native signed dense contact transform and the static complex Gaussian holomorphic echo preserve the weighted unbounded native band in the stated normalized sense. The independent all-dates label model and the real unitary perturbation are distinct. No value of the underlying native band or unheated Sine₂ law is inferred.",
+      "evidence": [
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/MANIFEST.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/finite_replay.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/canonical_render.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/README.md",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/verifier_adaptations.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/dense-audit_dense_occupation.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/dense-audit_dense_occupation.md",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/dense-audit_dense_occupation.py.txt",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/dense-1-attachment-DenseGaborOccupationFinite.log",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/dense-1-attachment-dense-evidence.sha256",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/dense-1-attachment-dense_finite.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/dense-1-manifest.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/dense-1-verify_dense_gabor_occupation-original-verify_dense_gabor_occupation.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dense_gabor_occupation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/DenseGaborOccupationFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 13,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2500",
+      "title": "True real-unitary quenched transport and a mean-drift cluster countermodel",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "With literal real static Gabor noise, short-time native spreading controls eigenangle transport, rooted weak statistics and variance in the stated sublogarithmic noise regime. Centered fluctuations do not control the mean of the unbounded trace band; a separate cluster comparator makes the distinction exact. No unconditional physical band preservation follows.",
+      "evidence": [
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/MANIFEST.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/finite_replay.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/canonical_render.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/README.md",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/verifier_adaptations.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/unitary-audit_real_drift_countermodel.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/unitary-audit_real_drift_countermodel.md",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/unitary-audit_real_drift_countermodel.py.txt",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/unitary-audit_signed_unitary_quenched.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/unitary-audit_signed_unitary_quenched.md",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/unitary-audit_signed_unitary_quenched.py.txt",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/unitary-native_unitary_gabor_transport_audit.md",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/unitary-1-attachment-TrueUnitaryQuenchedGaborFinite.log",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/unitary-1-attachment-real-evidence.sha256",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/unitary-1-attachment-real_finite.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/unitary-1-manifest.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/unitary-1-verify_true_unitary_centered_row_bridge-original-verify_true_unitary_centered_row_bridge.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_true_unitary_centered_row_bridge.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/TrueUnitaryQuenchedGaborFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 17,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2501",
+      "title": "Unavoidable scalar capacity for synchronous native Planck contacts and centered Gram hierarchy",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For synchronous paired date tests the positive contact kernel splits into a scalar and a centered positive-semidefinite Gram component; the binomial hierarchy gives non-negligible lower factors at Planck capacity. TRACE2497 and TRACE2499 are protocol comparisons only, not inputs to this finite identity. Fine-label or asymmetric graph erasure does not transfer to these tests. No value for the native form factor is implied.",
+      "evidence": [
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/MANIFEST.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/finite_replay.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/canonical_render.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/README.md",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/verifier_adaptations.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/planck-independent_planck_capacity.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/planck-independent_planck_capacity.py.txt",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/planck-independent_planck_capacity_audit.md",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/planck-1-attachment-guard-O.log",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/planck-1-attachment-guard-OO.log",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/planck-1-attachment-guard-env.log",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/planck-1-attachment-lean_receipt.txt",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/planck-1-attachment-numerical_receipt.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/planck-1-manifest.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/planck-1-verify_planck_scalar-original-verify_planck_scalar.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_planck_scalar.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePlanckContactScalarFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 15,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2502",
+      "title": "Adaptive off-shell realization of fixed-height determinant data by the complete unitary heat second moment",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Exact off-shell reciprocal heat identity for all finite-dimensional unitary starts, with reciprocity and classification of universal mixtures. In odd dimensions one scalar per chosen positive replica recovers the existing fixed-radii criterion of TRACE2420; the new part is its full-heat realization, not unheated identifiability. No native scalar evaluation is made.",
+      "evidence": [
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/MANIFEST.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/finite_replay.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/canonical_render.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/README.md",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/verifier_adaptations.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/offshell-audit_reciprocal_offshell.md",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/offshell-offshell_blaschke_exact.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/offshell-reciprocal_offshell_scalar_audit.md",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/offshell-verify_offshell_blaschke_exact.py.txt",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/offshell-1-attachment-ReciprocalOffshellScalarFinite_receipt.txt",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/offshell-1-attachment-offshell_prior_attribution.md",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/offshell-1-attachment-offshell_replay.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/offshell-1-attachment-offshell_scalar_manifest.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/offshell-1-manifest.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/offshell-1-verify_reciprocal_offshell_scalar-original-verify_reciprocal_offshell_scalar.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_reciprocal_offshell_scalar.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ReciprocalOffshellScalarFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 15,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2503",
+      "title": "Subharmonic order and quantitative finite Blaschke crystallization from a bounded off-shell detector",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Sharp finite endpoints for a two-height bounded functional, exact equality cases and dimension-uniform quantitative coupling to a clock under small detector defect. The estimates cover arbitrary finite Blaschke data at the stated radii, not saturation by the native map. Classical subharmonic ingredients have no priority claim.",
+      "evidence": [
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/MANIFEST.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/finite_replay.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/canonical_render.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/README.md",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/verifier_adaptations.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/crystal-audit_blaschke_crystallization.md",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/crystal-blaschke_crystallization_audit.md",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/crystal-offshell_blaschke_exact.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/crystal-verify_offshell_blaschke_exact.py.txt",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/crystal-1-attachment-BlaschkeCrystallizationFinite_receipt.txt",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/crystal-1-attachment-blaschke_crystallization_manifest.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/crystal-1-attachment-crystallization_replay.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/crystal-1-attachment-offshell_prior_attribution.md",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/crystal-1-manifest.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/crystal-1-verify_blaschke_subharmonic_crystallization-original-verify_blaschke_subharmonic_crystallization.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_blaschke_subharmonic_crystallization.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/BlaschkeCrystallizationFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 15,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2504",
+      "title": "Effective center transport and simultaneous native critical-code escape at a fixed clock",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "On all unequal growing odd level pairs the true relative Gaussian critical code has an effective center unitary and simultaneous singular-value estimates at the stated clocks, with a specific raw clock-39 escape and explicit oscillator sampling. The earlier averaged return theorem is a comparison, not an input. No arbitrary-clock uniform escape or full spectral gap is asserted.",
+      "evidence": [
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/MANIFEST.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/finite_replay.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/canonical_render.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/README.md",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/verifier_adaptations.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/code-audit_operator_code.md",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/code-1-attachment-finite.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/code-1-attachment-guard-O.log",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/code-1-attachment-guard-OO.log",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/code-1-attachment-guard-env.log",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/code-1-attachment-independent--audit_operator_code.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/code-1-attachment-independent--audit_operator_code.md",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/code-1-attachment-independent--audit_operator_code.py.txt",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/code-1-attachment-lean.log",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/code-1-attachment-manifest.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/code-1-manifest.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/code-1-verify_native_critical_code_operator_escape-original-verify_native_critical_code_operator_escape.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_critical_code_operator_escape.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCriticalCodeOperatorEscapeFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 17,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2505",
+      "title": "Deterministic diffraction defect cone with local uniform agreement at every positive Dyson time",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For a single deterministic native-short-trace-matching comparator array any locally finite nonnegative excess can be realized on the open positive clock axis at time zero while the expected finite positive Dyson-time diffraction agrees with the Sine₂ reference locally uniformly on compact positive times. No zero-frequency assertion or identification with native eigenvalues.",
+      "evidence": [
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/MANIFEST.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/finite_replay.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/canonical_render.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/README.md",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/verifier_adaptations.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/cone-independent_all_positive_times_cone_audit.md",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/cone-independent_positive_axis_cone_audit.md",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/cone-1-attachment-README.md",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/cone-1-attachment-independent_all_positive_times_cone_audit.md",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/cone-1-attachment-independent_positive_axis_cone_audit.md",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/cone-1-attachment-lean_receipt.txt",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/cone-1-attachment-manifest.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/cone-1-attachment-numerical_receipt.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/cone-1-manifest.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/cone-1-verify_heated_diffraction_cone-original-verify_heated_diffraction_cone.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_heated_diffraction_cone.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HeatedDiffractionConeFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 15,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2506",
+      "title": "Conditional real-noise preservation of the unbounded native canonical statistic from source crowding",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "The unbounded canonical band is stable in annealed mean and L1 for true static real native Gabor noise under the stated source-crowding inequality λC_N=o(log N). The required source condition is not established. No unconditional evaluation of the native signed band follows.",
+      "evidence": [
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/MANIFEST.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/finite_replay.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/canonical_render.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/README.md",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/verifier_adaptations.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/bridge-audit_real_crowding_bridge.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/bridge-audit_real_crowding_bridge.md",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/bridge-audit_real_crowding_bridge.py.txt",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/bridge-native_real_noise_crowding_bridge_audit.md",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/bridge-1-attachment-RealNoiseCenteredBridgeFinite.log",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/bridge-1-attachment-bridge-evidence.sha256",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/bridge-1-attachment-real_finite.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/bridge-1-manifest.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/bridge-1-verify_true_unitary_centered_row_bridge-original-verify_true_unitary_centered_row_bridge.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_true_unitary_centered_row_bridge.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/RealNoiseCenteredBridgeFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 14,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2507",
+      "title": "Native centered Planck contact: Weyl tangent energy, finite Heisenberg packing and recurring late bands",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "The centered Planck component has a native Weyl tangent-energy contribution and finite-level simultaneous-clock packing constraints; the weighted nonzero-Weyl autocorrelation has a positive lower bound for every eigenstate. Recurring late-band consequences use the stated balanced phase-independence hypothesis. These effects do not evaluate the fixed-target unmarked Heisenberg form factor or assert jitter cancellation.",
+      "evidence": [
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/MANIFEST.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/finite_replay.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/canonical_render.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/README.md",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/verifier_adaptations.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/centered-independent_centered_planck.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/centered-independent_centered_planck.py.txt",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/audits/centered-independent_centered_planck_audit.md",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/centered-1-attachment-guard-O.log",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/centered-1-attachment-guard-OO.log",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/centered-1-attachment-guard-env.log",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/centered-1-attachment-lean_receipt.txt",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/centered-1-attachment-numerical_receipt.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/centered-1-manifest.json",
+        "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/centered-1-verify_centered_weyl_packing-original-verify_centered_weyl_packing.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_centered_weyl_packing.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCenteredWeylPackingFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 15,
         "verifiers": 1,
         "formalization": 1
       },

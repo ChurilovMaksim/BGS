@@ -254,6 +254,14 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_blaschke_subharmonic_crystallization',
+    'verify_centered_weyl_packing',
+    'verify_dense_gabor_occupation',
+    'verify_heated_diffraction_cone',
+    'verify_native_critical_code_operator_escape',
+    'verify_planck_scalar',
+    'verify_reciprocal_offshell_scalar',
+    'verify_true_unitary_centered_row_bridge',
     'verify_async_gabor_contacts',
     'verify_native_all_level_gaussian_echo',
     'verify_native_full_relative_aperture_return',

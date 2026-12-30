@@ -1,0 +1,86 @@
+{
+  "scope": "Fresh exact manifest-bound actual scientific predicate failure controls on all maintained finite verifiers; no analytic inference.",
+  "runs": [
+    {
+      "tag": "dense-1-verify_dense_gabor_occupation",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "7a58ca830afa11b353c60d1cfe946728bf674d9a4b0214cc2a90b42e5291dd43",
+      "mutant_sha256": "414962788256779992121a3f712b2b450edd7fcd8378c1ea1344501f6c8fa3cb",
+      "line": 27,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_dense_gabor_occupation.py\", line 97, in <module>\n    run(n, m, kind)\n  File \"<isolated-test>/verify_dense_gabor_occupation.py\", line 40, in run\n    check(False, 'unconditioned-trace-collapse')\n  File \"<isolated-test>/verify_dense_gabor_occupation.py\", line 12, in check\n    raise RuntimeError(k)\nRuntimeError: unconditioned-trace-collapse\n"
+    },
+    {
+      "tag": "unitary-1-verify_true_unitary_centered_row_bridge",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "136b07b366f07514a57d22bbeb6d5f6ec72ff9ebaf9d8e7af479c9a8c26972b6",
+      "mutant_sha256": "ff52b22770686cc513ee1f4790bc6dcd773f9d119b7542fcf0bd32ff69f788bb",
+      "line": 13,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_true_unitary_centered_row_bridge.py\", line 173, in <module>\n    setup(n, 0, 3)\n  File \"<isolated-test>/verify_true_unitary_centered_row_bridge.py\", line 66, in setup\n    same(E - A, Zcoef - T(Zcoef), 'exact-signed-coboundary')\n  File \"<isolated-test>/verify_true_unitary_centered_row_bridge.py\", line 21, in same\n    check(False, k)\n  File \"<isolated-test>/verify_true_unitary_centered_row_bridge.py\", line 12, in check\n    raise RuntimeError(k)\nRuntimeError: exact-signed-coboundary\n"
+    },
+    {
+      "tag": "planck-1-verify_planck_scalar",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "faf36223730413c76a3223cef179ddd53912fba1a5a197dd6ec70b8a80806b61",
+      "mutant_sha256": "9cd653751bb1693808f42bc129edd0e9d5da03b71b922d67854f43a1565a29e4",
+      "line": 96,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_planck_scalar.py\", line 127, in <module>\n    check(False, 'asynchronous_negative_control_present')\n  File \"<isolated-test>/verify_planck_scalar.py\", line 13, in check\n    raise AssertionError(k)\nAssertionError: asynchronous_negative_control_present\n"
+    },
+    {
+      "tag": "offshell-1-verify_reciprocal_offshell_scalar",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "68ffc5a1a1e39ac75beb9d5f39f3f97e1e9f730be514236d65476dda3024c57c",
+      "mutant_sha256": "2875b3b881e55afdf804e728da3e7f9ee9ffb8f23dc1e2876a3f111e159d5c56",
+      "line": 69,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_reciprocal_offshell_scalar.py\", line 161, in <module>\n    main()\n  File \"<isolated-test>/verify_reciprocal_offshell_scalar.py\", line 97, in main\n    ok('full_rational_H2_vs_det_on_mirrored_radii', False)\n  File \"<isolated-test>/verify_reciprocal_offshell_scalar.py\", line 12, in ok\n    raise ArithmeticError(k)\nArithmeticError: full_rational_H2_vs_det_on_mirrored_radii\n"
+    },
+    {
+      "tag": "crystal-1-verify_blaschke_subharmonic_crystallization",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "ac305998605f46c525b717a4c3868f65d01d82310bffc48d1537e23113994dc4",
+      "mutant_sha256": "c7187fce28597fdb4002d79dbf0111ac861f095e11789bd91471263f40f063a5",
+      "line": 67,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_blaschke_subharmonic_crystallization.py\", line 163, in <module>\n    main()\n  File \"<isolated-test>/verify_blaschke_subharmonic_crystallization.py\", line 92, in main\n    ok('unit_mass_F_rational_Gram', False)\n  File \"<isolated-test>/verify_blaschke_subharmonic_crystallization.py\", line 12, in ok\n    raise ArithmeticError(k)\nArithmeticError: unit_mass_F_rational_Gram\n"
+    },
+    {
+      "tag": "code-1-verify_native_critical_code_operator_escape",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "eab4ed9318a3d24634738d4ca67f61713ae144f8a04b415071f5c1563be3f2cb",
+      "mutant_sha256": "7e4dfea383ae8e32708659ce6034e3bdf3325303f1c75aa5a7dc34d2c8128e8b",
+      "line": 39,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_critical_code_operator_escape.py\", line 260, in <module>\n    print(json.dumps(run(), indent=2, sort_keys=True))\n                     ^^^^^\n  File \"<isolated-test>/verify_native_critical_code_operator_escape.py\", line 143, in run\n    co = coefficients()\n         ^^^^^^^^^^^^^^\n  File \"<isolated-test>/verify_native_critical_code_operator_escape.py\", line 56, in coefficients\n    req(False, 'exact coefficient budget')\n  File \"<isolated-test>/verify_native_critical_code_operator_escape.py\", line 12, in req\n    raise RuntimeError(str(tag))\nRuntimeError: exact coefficient budget\n"
+    },
+    {
+      "tag": "cone-1-verify_heated_diffraction_cone",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "9d8c75dc2d0d87793af107d432ab6c5c657889dc8cff9be5ca1e420042f4384d",
+      "mutant_sha256": "437252a0a5db48a95752abfa42bd1057907b2afecbc2b8777ee4b32b683333c8",
+      "line": 14,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_heated_diffraction_cone.py\", line 24, in <module>\n    ck(False, 'positivity_margin')\n  File \"<isolated-test>/verify_heated_diffraction_cone.py\", line 14, in ck\n    raise ArithmeticError(key)\nArithmeticError: positivity_margin\n"
+    },
+    {
+      "tag": "bridge-1-verify_true_unitary_centered_row_bridge",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "136b07b366f07514a57d22bbeb6d5f6ec72ff9ebaf9d8e7af479c9a8c26972b6",
+      "mutant_sha256": "ff52b22770686cc513ee1f4790bc6dcd773f9d119b7542fcf0bd32ff69f788bb",
+      "line": 13,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_true_unitary_centered_row_bridge.py\", line 173, in <module>\n    setup(n, 0, 3)\n  File \"<isolated-test>/verify_true_unitary_centered_row_bridge.py\", line 66, in setup\n    same(E - A, Zcoef - T(Zcoef), 'exact-signed-coboundary')\n  File \"<isolated-test>/verify_true_unitary_centered_row_bridge.py\", line 21, in same\n    check(False, k)\n  File \"<isolated-test>/verify_true_unitary_centered_row_bridge.py\", line 12, in check\n    raise RuntimeError(k)\nRuntimeError: exact-signed-coboundary\n"
+    },
+    {
+      "tag": "centered-1-verify_centered_weyl_packing",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "1f8b1a17d68d5c136095a04f99cb6487760bb4be798c0badcd08742f41fa5caf",
+      "mutant_sha256": "16a0e81ba8a9de5f93c855bd2fe5653b19f126563e02f2c29a3c5613fd2c5823",
+      "line": 22,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_centered_weyl_packing.py\", line 128, in <module>\n    build(dim, alt)\n  File \"<isolated-test>/verify_centered_weyl_packing.py\", line 39, in build\n    ck(False, 'physical_scalar_completely_removed')\n  File \"<isolated-test>/verify_centered_weyl_packing.py\", line 13, in ck\n    raise AssertionError(k)\nAssertionError: physical_scalar_completely_removed\n"
+    }
+  ]
+}

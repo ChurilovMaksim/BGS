@@ -1,5 +1,7 @@
 # BGS research brief
 
+Reviewed native contact/noise transport, Planck obstruction, off-shell heat identities and bounded crystallization. Scope stays individual to each theorem; no native Sine2 or signed J2 evaluation.
+
 Six independently audited results: universal reciprocal heat and tomography; all-level Gaussian coherence; sharp backward count-moment threshold with deterministic comparator; signed heat filter conditioning; native contact erasure; and full untwirled relative-aperture return. The literal fixed-strength weak Sine2 and signed J2 remain open.
 
 Three independently scoped results: a forward common-root weak heat semigroup, a pointwise positive-heat compact-band bound, and a projected matched multi-ratio theorem. Actual fixed-strength Sine2 and signed J2 remain open.

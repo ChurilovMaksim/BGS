@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2435 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2498.**
-Доказано в заявленном объёме: 2364; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2444 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2507.**
+Доказано в заявленном объёме: 2373; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,15 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2507](mathematics/fixed-map/registration_trace_2507.md) | Native centered Planck contact: Weyl tangent energy, finite Heisenberg packing and recurring late bands | proved |
+| [BGS-TRACE-2506](mathematics/fixed-map/registration_trace_2506.md) | Conditional real-noise preservation of the unbounded native canonical statistic from source crowding | proved |
+| [BGS-TRACE-2505](mathematics/fixed-map/registration_trace_2505.md) | Deterministic diffraction defect cone with local uniform agreement at every positive Dyson time | proved |
+| [BGS-TRACE-2504](mathematics/fixed-map/registration_trace_2504.md) | Effective center transport and simultaneous native critical-code escape at a fixed clock | proved |
+| [BGS-TRACE-2503](mathematics/fixed-map/registration_trace_2503.md) | Subharmonic order and quantitative finite Blaschke crystallization from a bounded off-shell detector | proved |
+| [BGS-TRACE-2502](mathematics/fixed-map/registration_trace_2502.md) | Adaptive off-shell realization of fixed-height determinant data by the complete unitary heat second moment | proved |
+| [BGS-TRACE-2501](mathematics/fixed-map/registration_trace_2501.md) | Unavoidable scalar capacity for synchronous native Planck contacts and centered Gram hierarchy | proved |
+| [BGS-TRACE-2500](mathematics/fixed-map/registration_trace_2500.md) | True real-unitary quenched transport and a mean-drift cluster countermodel | proved |
+| [BGS-TRACE-2499](mathematics/fixed-map/registration_trace_2499.md) | Dense all-dates native contact transform and static holomorphic Gabor perturbation | proved |
 | [BGS-TRACE-2498](mathematics/fixed-map/registration_trace_2498.md) | Full untwirled native relative-aperture return and critical-code escape at all admissible apertures | proved |
 | [BGS-TRACE-2497](mathematics/fixed-map/registration_trace_2497.md) | Clock-averaged erasure of prespecified asynchronous contact graphs in exact native Gabor pair words | proved |
 | [BGS-TRACE-2496](mathematics/fixed-map/registration_trace_2496.md) | Superexponential conditioning barrier for universal compact-band signed heat filters | proved |
@@ -135,15 +144,6 @@ $$
 | [BGS-TRACE-2494](mathematics/fixed-map/registration_trace_2494.md) | All-level native Gaussian coherence dichotomy and thermal aperture ladder | proved |
 | [BGS-TRACE-2493](mathematics/fixed-map/registration_trace_2493.md) | Universal reciprocal-clock heat cancellation and positive Green tomography | proved |
 | [BGS-TRACE-2492](mathematics/fixed-map/registration_trace_2492.md) | Actual W6 Schur-projected matched evaluation for the heated finite multi-ratio frame | proved |
-| [BGS-TRACE-2491](mathematics/fixed-map/registration_trace_2491.md) | Dimension-free pointwise compact-band energy cap at positive microscopic heat | proved |
-| [BGS-TRACE-2490](mathematics/fixed-map/registration_trace_2490.md) | Fixed microscopic circular Dyson heat defines a continuous semigroup on realizable common-root weak laws | proved |
-| [BGS-TRACE-2489](mathematics/fixed-map/registration_trace_2489.md) | Positive moving Blaschke diagonal time average, radial-flux transport and fixed bounded time-mixture retrospective criterion | proved |
-| [BGS-TRACE-2488](mathematics/fixed-map/registration_trace_2488.md) | Exact all-clock Poisson pair variance and full one-positive-ratio contraction into shifted mean trace energies | proved |
-| [BGS-TRACE-2487](mathematics/fixed-map/registration_trace_2487.md) | Actual slow-heated local Sine₂ and every fixed count UI coexist with native unmasked mesoscopic escape | proved |
-| [BGS-TRACE-2486](mathematics/fixed-map/registration_trace_2486.md) | Fixed microscopic heat slow spectral diffeomorphism stability and nonnative Bragg memory | proved |
-| [BGS-TRACE-2485](mathematics/fixed-map/registration_trace_2485.md) | Exact fixed-microscopic heat lower-calendar signed feedback and conditional sign reversal | proved |
-| [BGS-TRACE-2484](mathematics/fixed-map/registration_trace_2484.md) | Actual coherent Planck-neighbor degree deletion in selected signed distinct-primitive complement | proved |
-| [BGS-TRACE-2483](mathematics/fixed-map/registration_trace_2483.md) | Actual Gaussian cyclic-seed depth Gram budgets and adaptive backward endpoint criterion | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

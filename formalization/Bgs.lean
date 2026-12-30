@@ -1674,3 +1674,12 @@ import Bgs.SignedCompactHeatFilterFinite
 import Bgs.ShortReturnFinite
 import Bgs.NativeAsyncGaborContactFinite
 import Bgs.NativeFullRelativeApertureReturnFinite
+import Bgs.DenseGaborOccupationFinite
+import Bgs.TrueUnitaryQuenchedGaborFinite
+import Bgs.NativePlanckContactScalarFinite
+import Bgs.ReciprocalOffshellScalarFinite
+import Bgs.BlaschkeCrystallizationFinite
+import Bgs.NativeCriticalCodeOperatorEscapeFinite
+import Bgs.HeatedDiffractionConeFinite
+import Bgs.RealNoiseCenteredBridgeFinite
+import Bgs.NativeCenteredWeylPackingFinite

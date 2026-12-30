@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2499",
+    "path": "computations/verification/verify_dense_gabor_occupation.py",
+    "sha256": "7a58ca830afa11b353c60d1cfe946728bf674d9a4b0214cc2a90b42e5291dd43",
+    "mode": "positive-normal-dense-1-verify_dense_gabor_occupation",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"all-asynchronous-dates-with-multiplicity\": 480,\n    \"all-orders-positive-variance\": 24,\n    \"arbitrary-complex-temporal-weights-all-connected-subsets\": 6,\n    \"first-chaos-normalization\": 12,\n    \"full-quenched-second-moment\": 24,\n    \"identity-obstruction-to-mixing-free-claim\": 6,\n    \"independent-complex-Gaussian-Hermite-pair-rule\": 24,\n    \"nonunitary-negative\": 12,\n    \"positive-occupation-tensor\": 36,\n    \"real-self-variance-negative\": 24,\n    \"single-quenched-nonnormal-matrix-all-dates\": 12,\n    \"unconditioned-trace-collapse\": 12\n  },\n  \"construction\": \"direct finite words vs positive tensors and 18x18 independent complex Gaussian quadrature\",\n  \"status\": \"PASS\",\n  \"total\": 672\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2499",
+    "path": "computations/verification/verify_dense_gabor_occupation.py",
+    "sha256": "7a58ca830afa11b353c60d1cfe946728bf674d9a4b0214cc2a90b42e5291dd43",
+    "mode": "positive-repeat-dense-1-verify_dense_gabor_occupation",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"all-asynchronous-dates-with-multiplicity\": 480,\n    \"all-orders-positive-variance\": 24,\n    \"arbitrary-complex-temporal-weights-all-connected-subsets\": 6,\n    \"first-chaos-normalization\": 12,\n    \"full-quenched-second-moment\": 24,\n    \"identity-obstruction-to-mixing-free-claim\": 6,\n    \"independent-complex-Gaussian-Hermite-pair-rule\": 24,\n    \"nonunitary-negative\": 12,\n    \"positive-occupation-tensor\": 36,\n    \"real-self-variance-negative\": 24,\n    \"single-quenched-nonnormal-matrix-all-dates\": 12,\n    \"unconditioned-trace-collapse\": 12\n  },\n  \"construction\": \"direct finite words vs positive tensors and 18x18 independent complex Gaussian quadrature\",\n  \"status\": \"PASS\",\n  \"total\": 672\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2499",
+    "path": "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/dense-1-verify_dense_gabor_occupation-original-verify_dense_gabor_occupation.py.txt",
+    "sha256": "70d8a52f796f9d9e660696f1674d49a8abfe96f709866c4ba29564dba4fde7ce",
+    "mode": "original-normal-dense-1-verify_dense_gabor_occupation",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"all-asynchronous-dates-with-multiplicity\": 480,\n    \"all-orders-positive-variance\": 24,\n    \"arbitrary-complex-temporal-weights-all-connected-subsets\": 6,\n    \"first-chaos-normalization\": 12,\n    \"full-quenched-second-moment\": 24,\n    \"identity-obstruction-to-mixing-free-claim\": 6,\n    \"independent-complex-Gaussian-Hermite-pair-rule\": 24,\n    \"nonunitary-negative\": 12,\n    \"positive-occupation-tensor\": 36,\n    \"real-self-variance-negative\": 24,\n    \"single-quenched-nonnormal-matrix-all-dates\": 12,\n    \"unconditioned-trace-collapse\": 12\n  },\n  \"construction\": \"direct finite words vs positive tensors and 18x18 independent complex Gaussian quadrature\",\n  \"status\": \"PASS\",\n  \"total\": 672\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2499",
+    "path": "computations/verification/verify_dense_gabor_occupation.py",
+    "sha256": "7a58ca830afa11b353c60d1cfe946728bf674d9a4b0214cc2a90b42e5291dd43",
+    "mode": "optimizer-refusal-dense-1-verify_dense_gabor_occupation-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_dense_gabor_occupation.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2499",
+    "path": "computations/verification/verify_dense_gabor_occupation.py",
+    "sha256": "7a58ca830afa11b353c60d1cfe946728bf674d9a4b0214cc2a90b42e5291dd43",
+    "mode": "optimizer-refusal-dense-1-verify_dense_gabor_occupation-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_dense_gabor_occupation.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2499",
+    "path": "computations/verification/verify_dense_gabor_occupation.py",
+    "sha256": "7a58ca830afa11b353c60d1cfe946728bf674d9a4b0214cc2a90b42e5291dd43",
+    "mode": "optimizer-refusal-dense-1-verify_dense_gabor_occupation-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_dense_gabor_occupation.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2499",
+    "path": "computations/verification/verify_dense_gabor_occupation.py",
+    "sha256": "7a58ca830afa11b353c60d1cfe946728bf674d9a4b0214cc2a90b42e5291dd43",
+    "mode": "optimizer-refusal-dense-1-verify_dense_gabor_occupation-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_dense_gabor_occupation.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2499",
+    "path": "formalization/Bgs/DenseGaborOccupationFinite.lean",
+    "sha256": "7e0a15af8afb148bee97e613dec76ff842a7829f70cac8d9b5ed732b2416f224",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.DenseGaborOccupationFinite.occursAppend' depends on axioms: [propext]\n'Bgs.DenseGaborOccupationFinite.crossingAppendLeft' depends on axioms: [propext]\n'Bgs.DenseGaborOccupationFinite.crossingAppendRight' depends on axioms: [propext, Quot.sound]\n'Bgs.DenseGaborOccupationFinite.doubleMarkedRepeatedDates' does not depend on any axioms\n'Bgs.DenseGaborOccupationFinite.tensorTwoSlot' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.DenseGaborOccupationFinite.holomorphicCrossOnly' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.DenseGaborOccupationFinite.realSelfTerms' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.DenseGaborOccupationFinite.scaleSum' depends on axioms: [propext]\n'Bgs.DenseGaborOccupationFinite.weightedIntersections' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  }
+]

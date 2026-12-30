@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2507",
+    "path": "computations/verification/verify_centered_weyl_packing.py",
+    "sha256": "1f8b1a17d68d5c136095a04f99cb6487760bb4be798c0badcd08742f41fa5caf",
+    "mode": "positive-normal-centered-1-verify_centered_weyl_packing",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"bare_clock_on_literal_tent_negative_control\": 4,\n    \"both_finite_frame_inequalities\": 128,\n    \"exact_third_root_torus_second_and_fourth_moments\": 4,\n    \"exact_tracefree_unitary_generators\": 8,\n    \"exact_translated_frame_rank_lower\": 128,\n    \"explicit_matrix_frame_vs_Weyl_scalar_split\": 128,\n    \"full_contact_vs_centered_marked_power\": 280,\n    \"genuine_exponential_unitary_tangent\": 96,\n    \"physical_scalar_completely_removed\": 8,\n    \"profile_preserves_positive_density_lower\": 4,\n    \"real_centered_covariance_ensemble_derivative_norm\": 32,\n    \"resolved_window_whole_Gram_floor\": 24,\n    \"self_dual_finite_Moyal_normalization\": 8,\n    \"whole_eigenbasis_centered_uncertainty\": 16\n  },\n  \"scope\": \"finite actual Hilbert-space objects and nonnative negative matrices only\",\n  \"total\": 868\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2507",
+    "path": "computations/verification/verify_centered_weyl_packing.py",
+    "sha256": "1f8b1a17d68d5c136095a04f99cb6487760bb4be798c0badcd08742f41fa5caf",
+    "mode": "positive-repeat-centered-1-verify_centered_weyl_packing",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"bare_clock_on_literal_tent_negative_control\": 4,\n    \"both_finite_frame_inequalities\": 128,\n    \"exact_third_root_torus_second_and_fourth_moments\": 4,\n    \"exact_tracefree_unitary_generators\": 8,\n    \"exact_translated_frame_rank_lower\": 128,\n    \"explicit_matrix_frame_vs_Weyl_scalar_split\": 128,\n    \"full_contact_vs_centered_marked_power\": 280,\n    \"genuine_exponential_unitary_tangent\": 96,\n    \"physical_scalar_completely_removed\": 8,\n    \"profile_preserves_positive_density_lower\": 4,\n    \"real_centered_covariance_ensemble_derivative_norm\": 32,\n    \"resolved_window_whole_Gram_floor\": 24,\n    \"self_dual_finite_Moyal_normalization\": 8,\n    \"whole_eigenbasis_centered_uncertainty\": 16\n  },\n  \"scope\": \"finite actual Hilbert-space objects and nonnative negative matrices only\",\n  \"total\": 868\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2507",
+    "path": "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/centered-1-verify_centered_weyl_packing-original-verify_centered_weyl_packing.py.txt",
+    "sha256": "1f8b1a17d68d5c136095a04f99cb6487760bb4be798c0badcd08742f41fa5caf",
+    "mode": "original-normal-centered-1-verify_centered_weyl_packing",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"bare_clock_on_literal_tent_negative_control\": 4,\n    \"both_finite_frame_inequalities\": 128,\n    \"exact_third_root_torus_second_and_fourth_moments\": 4,\n    \"exact_tracefree_unitary_generators\": 8,\n    \"exact_translated_frame_rank_lower\": 128,\n    \"explicit_matrix_frame_vs_Weyl_scalar_split\": 128,\n    \"full_contact_vs_centered_marked_power\": 280,\n    \"genuine_exponential_unitary_tangent\": 96,\n    \"physical_scalar_completely_removed\": 8,\n    \"profile_preserves_positive_density_lower\": 4,\n    \"real_centered_covariance_ensemble_derivative_norm\": 32,\n    \"resolved_window_whole_Gram_floor\": 24,\n    \"self_dual_finite_Moyal_normalization\": 8,\n    \"whole_eigenbasis_centered_uncertainty\": 16\n  },\n  \"scope\": \"finite actual Hilbert-space objects and nonnative negative matrices only\",\n  \"total\": 868\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2507",
+    "path": "computations/verification/verify_centered_weyl_packing.py",
+    "sha256": "1f8b1a17d68d5c136095a04f99cb6487760bb4be798c0badcd08742f41fa5caf",
+    "mode": "optimizer-refusal-centered-1-verify_centered_weyl_packing-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_centered_weyl_packing.py\", line 3, in <module>\n    if not __debug__:raise RuntimeError('No optimized verifier mode.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: No optimized verifier mode.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2507",
+    "path": "computations/verification/verify_centered_weyl_packing.py",
+    "sha256": "1f8b1a17d68d5c136095a04f99cb6487760bb4be798c0badcd08742f41fa5caf",
+    "mode": "optimizer-refusal-centered-1-verify_centered_weyl_packing-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_centered_weyl_packing.py\", line 3, in <module>\n    if not __debug__:raise RuntimeError('No optimized verifier mode.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: No optimized verifier mode.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2507",
+    "path": "computations/verification/verify_centered_weyl_packing.py",
+    "sha256": "1f8b1a17d68d5c136095a04f99cb6487760bb4be798c0badcd08742f41fa5caf",
+    "mode": "optimizer-refusal-centered-1-verify_centered_weyl_packing-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_centered_weyl_packing.py\", line 3, in <module>\n    if not __debug__:raise RuntimeError('No optimized verifier mode.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: No optimized verifier mode.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2507",
+    "path": "computations/verification/verify_centered_weyl_packing.py",
+    "sha256": "1f8b1a17d68d5c136095a04f99cb6487760bb4be798c0badcd08742f41fa5caf",
+    "mode": "optimizer-refusal-centered-1-verify_centered_weyl_packing-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_centered_weyl_packing.py\", line 3, in <module>\n    if not __debug__:raise RuntimeError('No optimized verifier mode.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: No optimized verifier mode.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2507",
+    "path": "formalization/Bgs/NativeCenteredWeylPackingFinite.lean",
+    "sha256": "ab1c277f03e08bd7e2797816b4b6404efcdb10303e651fcc64e3a2d0a41324b6",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.NativeCenteredWeylPackingFinite.shiftSquares' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCenteredWeylPackingFinite.traceRankVariance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCenteredWeylPackingFinite.pointSquare' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeCenteredWeylPackingFinite.shiftedTwoFrame' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCenteredWeylPackingFinite.signedFourthOrientation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCenteredWeylPackingFinite.traceCentralDeficit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCenteredWeylPackingFinite.twoCenterDeficit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCenteredWeylPackingFinite.meanSecondEighth' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCenteredWeylPackingFinite.moyalTwoFactors' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  }
+]

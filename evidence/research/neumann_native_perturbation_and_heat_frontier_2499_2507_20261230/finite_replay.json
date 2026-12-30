@@ -1,0 +1,761 @@
+{
+  "scope": "Fresh maintained and original numerical replay, repeated bytes and exact optimizer refusal, actual bounded Lean checks. No analytic proof inferred. Original source-specific runs use same environment for exact equality.",
+  "runs": [
+    {
+      "claim": "BGS-TRACE-2499",
+      "path": "computations/verification/verify_dense_gabor_occupation.py",
+      "sha256": "7a58ca830afa11b353c60d1cfe946728bf674d9a4b0214cc2a90b42e5291dd43",
+      "mode": "positive-normal-dense-1-verify_dense_gabor_occupation",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\n  \"checks\": {\n    \"all-asynchronous-dates-with-multiplicity\": 480,\n    \"all-orders-positive-variance\": 24,\n    \"arbitrary-complex-temporal-weights-all-connected-subsets\": 6,\n    \"first-chaos-normalization\": 12,\n    \"full-quenched-second-moment\": 24,\n    \"identity-obstruction-to-mixing-free-claim\": 6,\n    \"independent-complex-Gaussian-Hermite-pair-rule\": 24,\n    \"nonunitary-negative\": 12,\n    \"positive-occupation-tensor\": 36,\n    \"real-self-variance-negative\": 24,\n    \"single-quenched-nonnormal-matrix-all-dates\": 12,\n    \"unconditioned-trace-collapse\": 12\n  },\n  \"construction\": \"direct finite words vs positive tensors and 18x18 independent complex Gaussian quadrature\",\n  \"status\": \"PASS\",\n  \"total\": 672\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2499",
+      "path": "computations/verification/verify_dense_gabor_occupation.py",
+      "sha256": "7a58ca830afa11b353c60d1cfe946728bf674d9a4b0214cc2a90b42e5291dd43",
+      "mode": "positive-repeat-dense-1-verify_dense_gabor_occupation",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\n  \"checks\": {\n    \"all-asynchronous-dates-with-multiplicity\": 480,\n    \"all-orders-positive-variance\": 24,\n    \"arbitrary-complex-temporal-weights-all-connected-subsets\": 6,\n    \"first-chaos-normalization\": 12,\n    \"full-quenched-second-moment\": 24,\n    \"identity-obstruction-to-mixing-free-claim\": 6,\n    \"independent-complex-Gaussian-Hermite-pair-rule\": 24,\n    \"nonunitary-negative\": 12,\n    \"positive-occupation-tensor\": 36,\n    \"real-self-variance-negative\": 24,\n    \"single-quenched-nonnormal-matrix-all-dates\": 12,\n    \"unconditioned-trace-collapse\": 12\n  },\n  \"construction\": \"direct finite words vs positive tensors and 18x18 independent complex Gaussian quadrature\",\n  \"status\": \"PASS\",\n  \"total\": 672\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2499",
+      "path": "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/dense-1-verify_dense_gabor_occupation-original-verify_dense_gabor_occupation.py.txt",
+      "sha256": "70d8a52f796f9d9e660696f1674d49a8abfe96f709866c4ba29564dba4fde7ce",
+      "mode": "original-normal-dense-1-verify_dense_gabor_occupation",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\n  \"checks\": {\n    \"all-asynchronous-dates-with-multiplicity\": 480,\n    \"all-orders-positive-variance\": 24,\n    \"arbitrary-complex-temporal-weights-all-connected-subsets\": 6,\n    \"first-chaos-normalization\": 12,\n    \"full-quenched-second-moment\": 24,\n    \"identity-obstruction-to-mixing-free-claim\": 6,\n    \"independent-complex-Gaussian-Hermite-pair-rule\": 24,\n    \"nonunitary-negative\": 12,\n    \"positive-occupation-tensor\": 36,\n    \"real-self-variance-negative\": 24,\n    \"single-quenched-nonnormal-matrix-all-dates\": 12,\n    \"unconditioned-trace-collapse\": 12\n  },\n  \"construction\": \"direct finite words vs positive tensors and 18x18 independent complex Gaussian quadrature\",\n  \"status\": \"PASS\",\n  \"total\": 672\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2499",
+      "path": "computations/verification/verify_dense_gabor_occupation.py",
+      "sha256": "7a58ca830afa11b353c60d1cfe946728bf674d9a4b0214cc2a90b42e5291dd43",
+      "mode": "optimizer-refusal-dense-1-verify_dense_gabor_occupation-O",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_dense_gabor_occupation.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2499",
+      "path": "computations/verification/verify_dense_gabor_occupation.py",
+      "sha256": "7a58ca830afa11b353c60d1cfe946728bf674d9a4b0214cc2a90b42e5291dd43",
+      "mode": "optimizer-refusal-dense-1-verify_dense_gabor_occupation-OO",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_dense_gabor_occupation.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2499",
+      "path": "computations/verification/verify_dense_gabor_occupation.py",
+      "sha256": "7a58ca830afa11b353c60d1cfe946728bf674d9a4b0214cc2a90b42e5291dd43",
+      "mode": "optimizer-refusal-dense-1-verify_dense_gabor_occupation-env1",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_dense_gabor_occupation.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2499",
+      "path": "computations/verification/verify_dense_gabor_occupation.py",
+      "sha256": "7a58ca830afa11b353c60d1cfe946728bf674d9a4b0214cc2a90b42e5291dd43",
+      "mode": "optimizer-refusal-dense-1-verify_dense_gabor_occupation-env2",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_dense_gabor_occupation.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2499",
+      "path": "formalization/Bgs/DenseGaborOccupationFinite.lean",
+      "sha256": "7e0a15af8afb148bee97e613dec76ff842a7829f70cac8d9b5ed732b2416f224",
+      "mode": "lean",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "'Bgs.DenseGaborOccupationFinite.occursAppend' depends on axioms: [propext]\n'Bgs.DenseGaborOccupationFinite.crossingAppendLeft' depends on axioms: [propext]\n'Bgs.DenseGaborOccupationFinite.crossingAppendRight' depends on axioms: [propext, Quot.sound]\n'Bgs.DenseGaborOccupationFinite.doubleMarkedRepeatedDates' does not depend on any axioms\n'Bgs.DenseGaborOccupationFinite.tensorTwoSlot' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.DenseGaborOccupationFinite.holomorphicCrossOnly' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.DenseGaborOccupationFinite.realSelfTerms' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.DenseGaborOccupationFinite.scaleSum' depends on axioms: [propext]\n'Bgs.DenseGaborOccupationFinite.weightedIntersections' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2500",
+      "path": "computations/verification/verify_true_unitary_centered_row_bridge.py",
+      "sha256": "136b07b366f07514a57d22bbeb6d5f6ec72ff9ebaf9d8e7af479c9a8c26972b6",
+      "mode": "positive-normal-unitary-1-verify_true_unitary_centered_row_bridge",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\n  \"checks\": {\n    \"antipodal-and-periodic-pair-phases\": 2280,\n    \"averaged-positive-resolution\": 6,\n    \"centered-magnitude-not-absolute-first-moment\": 6,\n    \"clustered-coherent-curvature-expectation\": 20,\n    \"conditional-product-first-marginals\": 2280,\n    \"conditional-product-is-literal-canonical-even-on-diagonal\": 258,\n    \"every-source-row-chord-square\": 258,\n    \"every-source-row-signed-chord\": 258,\n    \"exact-9x9-product-cubature-operator-variance\": 2,\n    \"exact-signed-coboundary\": 6,\n    \"finite-row-microscopic-second-bound\": 2,\n    \"gauge-preserves-trace\": 258,\n    \"overlap-columns\": 258,\n    \"overlap-rows\": 258,\n    \"pinching-reversal-mass-floor\": 20,\n    \"positive-Gram\": 76,\n    \"real-recurrent-curvature-strictly-negative\": 3,\n    \"scalar-phase-gauge-orders-must-coincide\": 1,\n    \"static-not-resampled-mean-square\": 6,\n    \"synthesis-Gram-frame-divisor\": 76,\n    \"trace-true-second-derivative-numerical\": 600,\n    \"unitary-Taylor-with-global-constant\": 258,\n    \"variance-operator-from-native-coherent-Gram-envelope\": 6,\n    \"wrong-gauge-order-falsified\": 5\n  },\n  \"construction\": \"genuine static Hermitian matrix; cubature, source overlap rows, pair Fourier, finite derivative\",\n  \"max_errors\": {\n    \"antipodal-and-periodic-pair-phases\": 2.8509429925972136e-14,\n    \"averaged-positive-resolution\": 1.4433026306094888e-15,\n    \"clustered-coherent-curvature-expectation\": 8.526512829121202e-14,\n    \"conditional-product-first-marginals\": 8.239936510889834e-17,\n    \"conditional-product-is-literal-canonical-even-on-diagonal\": 3.2862601528904615e-14,\n    \"every-source-row-chord-square\": 6.852157730108388e-17,\n    \"every-source-row-signed-chord\": 3.022036560693217e-15,\n    \"exact-9x9-product-cubature-operator-variance\": 3.3306690807376563e-16,\n    \"exact-signed-coboundary\": 9.714616923621665e-17,\n    \"gauge-preserves-trace\": 3.7682219008410606e-15,\n    \"overlap-columns\": 3.885780586188048e-15,\n    \"overlap-rows\": 3.885780586188048e-15,\n    \"static-not-resampled-mean-square\": 1.2212698972629144e-15,\n    \"synthesis-Gram-frame-divisor\": 1.3877787807814457e-16,\n    \"trace-true-second-derivative-numerical\": 8.840363642015348e-06\n  },\n  \"status\": \"PASS\",\n  \"total\": 7201\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2500",
+      "path": "computations/verification/verify_true_unitary_centered_row_bridge.py",
+      "sha256": "136b07b366f07514a57d22bbeb6d5f6ec72ff9ebaf9d8e7af479c9a8c26972b6",
+      "mode": "positive-repeat-unitary-1-verify_true_unitary_centered_row_bridge",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\n  \"checks\": {\n    \"antipodal-and-periodic-pair-phases\": 2280,\n    \"averaged-positive-resolution\": 6,\n    \"centered-magnitude-not-absolute-first-moment\": 6,\n    \"clustered-coherent-curvature-expectation\": 20,\n    \"conditional-product-first-marginals\": 2280,\n    \"conditional-product-is-literal-canonical-even-on-diagonal\": 258,\n    \"every-source-row-chord-square\": 258,\n    \"every-source-row-signed-chord\": 258,\n    \"exact-9x9-product-cubature-operator-variance\": 2,\n    \"exact-signed-coboundary\": 6,\n    \"finite-row-microscopic-second-bound\": 2,\n    \"gauge-preserves-trace\": 258,\n    \"overlap-columns\": 258,\n    \"overlap-rows\": 258,\n    \"pinching-reversal-mass-floor\": 20,\n    \"positive-Gram\": 76,\n    \"real-recurrent-curvature-strictly-negative\": 3,\n    \"scalar-phase-gauge-orders-must-coincide\": 1,\n    \"static-not-resampled-mean-square\": 6,\n    \"synthesis-Gram-frame-divisor\": 76,\n    \"trace-true-second-derivative-numerical\": 600,\n    \"unitary-Taylor-with-global-constant\": 258,\n    \"variance-operator-from-native-coherent-Gram-envelope\": 6,\n    \"wrong-gauge-order-falsified\": 5\n  },\n  \"construction\": \"genuine static Hermitian matrix; cubature, source overlap rows, pair Fourier, finite derivative\",\n  \"max_errors\": {\n    \"antipodal-and-periodic-pair-phases\": 2.8509429925972136e-14,\n    \"averaged-positive-resolution\": 1.4433026306094888e-15,\n    \"clustered-coherent-curvature-expectation\": 8.526512829121202e-14,\n    \"conditional-product-first-marginals\": 8.239936510889834e-17,\n    \"conditional-product-is-literal-canonical-even-on-diagonal\": 3.2862601528904615e-14,\n    \"every-source-row-chord-square\": 6.852157730108388e-17,\n    \"every-source-row-signed-chord\": 3.022036560693217e-15,\n    \"exact-9x9-product-cubature-operator-variance\": 3.3306690807376563e-16,\n    \"exact-signed-coboundary\": 9.714616923621665e-17,\n    \"gauge-preserves-trace\": 3.7682219008410606e-15,\n    \"overlap-columns\": 3.885780586188048e-15,\n    \"overlap-rows\": 3.885780586188048e-15,\n    \"static-not-resampled-mean-square\": 1.2212698972629144e-15,\n    \"synthesis-Gram-frame-divisor\": 1.3877787807814457e-16,\n    \"trace-true-second-derivative-numerical\": 8.840363642015348e-06\n  },\n  \"status\": \"PASS\",\n  \"total\": 7201\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2500",
+      "path": "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/unitary-1-verify_true_unitary_centered_row_bridge-original-verify_true_unitary_centered_row_bridge.py.txt",
+      "sha256": "c4c2d23bd39a2e7819d2d5e0fb777eb96b7d8c720d4a073ad05aebc5f460525a",
+      "mode": "original-normal-unitary-1-verify_true_unitary_centered_row_bridge",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\n  \"checks\": {\n    \"antipodal-and-periodic-pair-phases\": 2280,\n    \"averaged-positive-resolution\": 6,\n    \"centered-magnitude-not-absolute-first-moment\": 6,\n    \"clustered-coherent-curvature-expectation\": 20,\n    \"conditional-product-first-marginals\": 2280,\n    \"conditional-product-is-literal-canonical-even-on-diagonal\": 258,\n    \"every-source-row-chord-square\": 258,\n    \"every-source-row-signed-chord\": 258,\n    \"exact-9x9-product-cubature-operator-variance\": 2,\n    \"exact-signed-coboundary\": 6,\n    \"finite-row-microscopic-second-bound\": 2,\n    \"gauge-preserves-trace\": 258,\n    \"overlap-columns\": 258,\n    \"overlap-rows\": 258,\n    \"pinching-reversal-mass-floor\": 20,\n    \"positive-Gram\": 76,\n    \"real-recurrent-curvature-strictly-negative\": 3,\n    \"scalar-phase-gauge-orders-must-coincide\": 1,\n    \"static-not-resampled-mean-square\": 6,\n    \"synthesis-Gram-frame-divisor\": 76,\n    \"trace-true-second-derivative-numerical\": 600,\n    \"unitary-Taylor-with-global-constant\": 258,\n    \"variance-operator-from-native-coherent-Gram-envelope\": 6,\n    \"wrong-gauge-order-falsified\": 5\n  },\n  \"construction\": \"genuine static Hermitian matrix; cubature, source overlap rows, pair Fourier, finite derivative\",\n  \"max_errors\": {\n    \"antipodal-and-periodic-pair-phases\": 2.8509429925972136e-14,\n    \"averaged-positive-resolution\": 1.4433026306094888e-15,\n    \"clustered-coherent-curvature-expectation\": 8.526512829121202e-14,\n    \"conditional-product-first-marginals\": 8.239936510889834e-17,\n    \"conditional-product-is-literal-canonical-even-on-diagonal\": 3.2862601528904615e-14,\n    \"every-source-row-chord-square\": 6.852157730108388e-17,\n    \"every-source-row-signed-chord\": 3.022036560693217e-15,\n    \"exact-9x9-product-cubature-operator-variance\": 3.3306690807376563e-16,\n    \"exact-signed-coboundary\": 9.714616923621665e-17,\n    \"gauge-preserves-trace\": 3.7682219008410606e-15,\n    \"overlap-columns\": 3.885780586188048e-15,\n    \"overlap-rows\": 3.885780586188048e-15,\n    \"static-not-resampled-mean-square\": 1.2212698972629144e-15,\n    \"synthesis-Gram-frame-divisor\": 1.3877787807814457e-16,\n    \"trace-true-second-derivative-numerical\": 8.840363642015348e-06\n  },\n  \"status\": \"PASS\",\n  \"total\": 7201\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2500",
+      "path": "computations/verification/verify_true_unitary_centered_row_bridge.py",
+      "sha256": "136b07b366f07514a57d22bbeb6d5f6ec72ff9ebaf9d8e7af479c9a8c26972b6",
+      "mode": "optimizer-refusal-unitary-1-verify_true_unitary_centered_row_bridge-O",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_true_unitary_centered_row_bridge.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2500",
+      "path": "computations/verification/verify_true_unitary_centered_row_bridge.py",
+      "sha256": "136b07b366f07514a57d22bbeb6d5f6ec72ff9ebaf9d8e7af479c9a8c26972b6",
+      "mode": "optimizer-refusal-unitary-1-verify_true_unitary_centered_row_bridge-OO",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_true_unitary_centered_row_bridge.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2500",
+      "path": "computations/verification/verify_true_unitary_centered_row_bridge.py",
+      "sha256": "136b07b366f07514a57d22bbeb6d5f6ec72ff9ebaf9d8e7af479c9a8c26972b6",
+      "mode": "optimizer-refusal-unitary-1-verify_true_unitary_centered_row_bridge-env1",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_true_unitary_centered_row_bridge.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2500",
+      "path": "computations/verification/verify_true_unitary_centered_row_bridge.py",
+      "sha256": "136b07b366f07514a57d22bbeb6d5f6ec72ff9ebaf9d8e7af479c9a8c26972b6",
+      "mode": "optimizer-refusal-unitary-1-verify_true_unitary_centered_row_bridge-env2",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_true_unitary_centered_row_bridge.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2500",
+      "path": "formalization/Bgs/TrueUnitaryQuenchedGaborFinite.lean",
+      "sha256": "275c397a9595e00b8c5938dae317d34f9d9dddcf9dcf57d03361b89fed723215",
+      "mode": "lean",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "'Bgs.TrueUnitaryQuenchedGaborFinite.twoShorePinching' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.TrueUnitaryQuenchedGaborFinite.complexMagnitudeCovariance' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.TrueUnitaryQuenchedGaborFinite.timeStaticVarianceThree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.TrueUnitaryQuenchedGaborFinite.recurrentPhaseFixt' does not depend on any axioms\n'Bgs.TrueUnitaryQuenchedGaborFinite.clusteredTwoCellTies' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.TrueUnitaryQuenchedGaborFinite.decomposeVectorVariance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.TrueUnitaryQuenchedGaborFinite.exactTowerDiv' depends on axioms: [propext, Quot.sound]\n'Bgs.TrueUnitaryQuenchedGaborFinite.weightedCanonicalTentSubinterval' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.TrueUnitaryQuenchedGaborFinite.twoGaussianCovVariance' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2501",
+      "path": "computations/verification/verify_planck_scalar.py",
+      "sha256": "faf36223730413c76a3223cef179ddd53912fba1a5a197dd6ec70b8a80806b61",
+      "mode": "positive-normal-planck-1-verify_planck_scalar",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\n  \"checks\": {\n    \"all_subset_marginal_scalar_residual_exact\": 264,\n    \"asynchronous_negative_control_present\": 1,\n    \"capacity_is_largest_PSD_minorant\": 24,\n    \"centered_Gram_positive\": 264,\n    \"cyclic_start_true_amplitude\": 68,\n    \"exact_frame_control\": 6,\n    \"full_signed_quenched_words_vs_matrices\": 48,\n    \"individual_signed_floor\": 264,\n    \"inhomogeneous_temporal_polynomial\": 24,\n    \"matrix_trace_before_all_reductions\": 6,\n    \"nonreal_temporal_all_orders\": 16,\n    \"nonreal_temporal_covariance_and_scalar\": 16,\n    \"nonreal_wrong_asynchronous_Gram_witnesses\": 20,\n    \"polynomial_including_pole_and_alternating\": 120,\n    \"quenched_physical_common_scalar_pathwise\": 48,\n    \"ragged_geometric_Planck_count\": 899,\n    \"real_common_phase_is_not_holomorphic_variance\": 4,\n    \"strictly_wrong_asynchronous_identification_witnesses\": 531,\n    \"whole_word_dense_Gaussian_second_moment\": 48\n  },\n  \"scope\": \"finite algebra and negative controls, not native eigenphase limits\",\n  \"total\": 2671\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2501",
+      "path": "computations/verification/verify_planck_scalar.py",
+      "sha256": "faf36223730413c76a3223cef179ddd53912fba1a5a197dd6ec70b8a80806b61",
+      "mode": "positive-repeat-planck-1-verify_planck_scalar",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\n  \"checks\": {\n    \"all_subset_marginal_scalar_residual_exact\": 264,\n    \"asynchronous_negative_control_present\": 1,\n    \"capacity_is_largest_PSD_minorant\": 24,\n    \"centered_Gram_positive\": 264,\n    \"cyclic_start_true_amplitude\": 68,\n    \"exact_frame_control\": 6,\n    \"full_signed_quenched_words_vs_matrices\": 48,\n    \"individual_signed_floor\": 264,\n    \"inhomogeneous_temporal_polynomial\": 24,\n    \"matrix_trace_before_all_reductions\": 6,\n    \"nonreal_temporal_all_orders\": 16,\n    \"nonreal_temporal_covariance_and_scalar\": 16,\n    \"nonreal_wrong_asynchronous_Gram_witnesses\": 20,\n    \"polynomial_including_pole_and_alternating\": 120,\n    \"quenched_physical_common_scalar_pathwise\": 48,\n    \"ragged_geometric_Planck_count\": 899,\n    \"real_common_phase_is_not_holomorphic_variance\": 4,\n    \"strictly_wrong_asynchronous_identification_witnesses\": 531,\n    \"whole_word_dense_Gaussian_second_moment\": 48\n  },\n  \"scope\": \"finite algebra and negative controls, not native eigenphase limits\",\n  \"total\": 2671\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2501",
+      "path": "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/planck-1-verify_planck_scalar-original-verify_planck_scalar.py.txt",
+      "sha256": "faf36223730413c76a3223cef179ddd53912fba1a5a197dd6ec70b8a80806b61",
+      "mode": "original-normal-planck-1-verify_planck_scalar",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\n  \"checks\": {\n    \"all_subset_marginal_scalar_residual_exact\": 264,\n    \"asynchronous_negative_control_present\": 1,\n    \"capacity_is_largest_PSD_minorant\": 24,\n    \"centered_Gram_positive\": 264,\n    \"cyclic_start_true_amplitude\": 68,\n    \"exact_frame_control\": 6,\n    \"full_signed_quenched_words_vs_matrices\": 48,\n    \"individual_signed_floor\": 264,\n    \"inhomogeneous_temporal_polynomial\": 24,\n    \"matrix_trace_before_all_reductions\": 6,\n    \"nonreal_temporal_all_orders\": 16,\n    \"nonreal_temporal_covariance_and_scalar\": 16,\n    \"nonreal_wrong_asynchronous_Gram_witnesses\": 20,\n    \"polynomial_including_pole_and_alternating\": 120,\n    \"quenched_physical_common_scalar_pathwise\": 48,\n    \"ragged_geometric_Planck_count\": 899,\n    \"real_common_phase_is_not_holomorphic_variance\": 4,\n    \"strictly_wrong_asynchronous_identification_witnesses\": 531,\n    \"whole_word_dense_Gaussian_second_moment\": 48\n  },\n  \"scope\": \"finite algebra and negative controls, not native eigenphase limits\",\n  \"total\": 2671\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2501",
+      "path": "computations/verification/verify_planck_scalar.py",
+      "sha256": "faf36223730413c76a3223cef179ddd53912fba1a5a197dd6ec70b8a80806b61",
+      "mode": "optimizer-refusal-planck-1-verify_planck_scalar-O",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_planck_scalar.py\", line 5, in <module>\n    raise RuntimeError(\"Run verifier without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Run verifier without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2501",
+      "path": "computations/verification/verify_planck_scalar.py",
+      "sha256": "faf36223730413c76a3223cef179ddd53912fba1a5a197dd6ec70b8a80806b61",
+      "mode": "optimizer-refusal-planck-1-verify_planck_scalar-OO",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_planck_scalar.py\", line 5, in <module>\n    raise RuntimeError(\"Run verifier without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Run verifier without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2501",
+      "path": "computations/verification/verify_planck_scalar.py",
+      "sha256": "faf36223730413c76a3223cef179ddd53912fba1a5a197dd6ec70b8a80806b61",
+      "mode": "optimizer-refusal-planck-1-verify_planck_scalar-env1",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_planck_scalar.py\", line 5, in <module>\n    raise RuntimeError(\"Run verifier without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Run verifier without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2501",
+      "path": "computations/verification/verify_planck_scalar.py",
+      "sha256": "faf36223730413c76a3223cef179ddd53912fba1a5a197dd6ec70b8a80806b61",
+      "mode": "optimizer-refusal-planck-1-verify_planck_scalar-env2",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_planck_scalar.py\", line 5, in <module>\n    raise RuntimeError(\"Run verifier without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Run verifier without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2501",
+      "path": "formalization/Bgs/NativePlanckContactScalarFinite.lean",
+      "sha256": "cb103f5a43f29962a7b88013ac66a188611f55c7d8baad17334e779efc0f1ae0",
+      "mode": "lean",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "'Bgs.NativePlanckContactScalarFinite.tensorAllOrders' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.linearFactor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.centeredPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.phaseFreeTwoCell' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.unevenCellSaturating' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.twoShorePopulation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.scalarTilt' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.distinctCosts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.alternatingControl' does not depend on any axioms\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2501",
+      "path": "formalization/Bgs/NativePlanckContactScalarFinite.lean",
+      "sha256": "cb103f5a43f29962a7b88013ac66a188611f55c7d8baad17334e779efc0f1ae0",
+      "mode": "lean-axiom-probe",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "'Bgs.NativePlanckContactScalarFinite.tensorAllOrders' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.linearFactor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.centeredPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.phaseFreeTwoCell' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.unevenCellSaturating' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.twoShorePopulation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.scalarTilt' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.distinctCosts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePlanckContactScalarFinite.alternatingControl' does not depend on any axioms\n'Bgs.NativePlanckContactScalarFinite.sumScale' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "exact_appended_probe": "#print axioms Bgs.NativePlanckContactScalarFinite.sumScale\n",
+      "probe_sha256": "891bb216e66efed2e338e8dd4c157318d485755a08b930d59e8583a64ee5a288"
+    },
+    {
+      "claim": "BGS-TRACE-2502",
+      "path": "computations/verification/verify_reciprocal_offshell_scalar.py",
+      "sha256": "68ffc5a1a1e39ac75beb9d5f39f3f97e1e9f730be514236d65476dda3024c57c",
+      "mode": "positive-normal-offshell-1-verify_reciprocal_offshell_scalar",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\"checks\": {\"all_edge_inequalities\": 4074, \"antisymmetric_mixture_countercontrol\": 3108, \"clock_positive_Green_heat\": 1664, \"dimension_normalizers\": 27, \"direct_positive_odd_replica_H2_polys\": 27, \"exact_all_clocks_positive_remainder\": 1664, \"full_offshell_reciprocity\": 52, \"full_rational_H2_vs_det_on_mirrored_radii\": 52, \"interval_derivative_telescope\": 672, \"odd_moments_recover_even_support\": 42, \"onshell_scalar_is_blind\": 13, \"swapped_pair_cancels\": 3108}, \"scope\": \"finite arithmetic and expressly labeled numerical controls only\", \"total\": 14503}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2502",
+      "path": "computations/verification/verify_reciprocal_offshell_scalar.py",
+      "sha256": "68ffc5a1a1e39ac75beb9d5f39f3f97e1e9f730be514236d65476dda3024c57c",
+      "mode": "positive-repeat-offshell-1-verify_reciprocal_offshell_scalar",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\"checks\": {\"all_edge_inequalities\": 4074, \"antisymmetric_mixture_countercontrol\": 3108, \"clock_positive_Green_heat\": 1664, \"dimension_normalizers\": 27, \"direct_positive_odd_replica_H2_polys\": 27, \"exact_all_clocks_positive_remainder\": 1664, \"full_offshell_reciprocity\": 52, \"full_rational_H2_vs_det_on_mirrored_radii\": 52, \"interval_derivative_telescope\": 672, \"odd_moments_recover_even_support\": 42, \"onshell_scalar_is_blind\": 13, \"swapped_pair_cancels\": 3108}, \"scope\": \"finite arithmetic and expressly labeled numerical controls only\", \"total\": 14503}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2502",
+      "path": "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/offshell-1-verify_reciprocal_offshell_scalar-original-verify_reciprocal_offshell_scalar.py.txt",
+      "sha256": "c6fc59542dc795c0c2931d8a10ea68083addc261b2c01c1bfa713616865c25bf",
+      "mode": "original-normal-offshell-1-verify_reciprocal_offshell_scalar",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\"checks\": {\"all_edge_inequalities\": 4074, \"antisymmetric_mixture_countercontrol\": 3108, \"clock_positive_Green_heat\": 1664, \"dimension_normalizers\": 27, \"direct_positive_odd_replica_H2_polys\": 27, \"exact_all_clocks_positive_remainder\": 1664, \"full_offshell_reciprocity\": 52, \"full_rational_H2_vs_det_on_mirrored_radii\": 52, \"interval_derivative_telescope\": 672, \"odd_moments_recover_even_support\": 42, \"onshell_scalar_is_blind\": 13, \"swapped_pair_cancels\": 3108}, \"scope\": \"finite arithmetic and expressly labeled numerical controls only\", \"total\": 14503}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2502",
+      "path": "computations/verification/verify_reciprocal_offshell_scalar.py",
+      "sha256": "68ffc5a1a1e39ac75beb9d5f39f3f97e1e9f730be514236d65476dda3024c57c",
+      "mode": "optimizer-refusal-offshell-1-verify_reciprocal_offshell_scalar-O",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_reciprocal_offshell_scalar.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2502",
+      "path": "computations/verification/verify_reciprocal_offshell_scalar.py",
+      "sha256": "68ffc5a1a1e39ac75beb9d5f39f3f97e1e9f730be514236d65476dda3024c57c",
+      "mode": "optimizer-refusal-offshell-1-verify_reciprocal_offshell_scalar-OO",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_reciprocal_offshell_scalar.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2502",
+      "path": "computations/verification/verify_reciprocal_offshell_scalar.py",
+      "sha256": "68ffc5a1a1e39ac75beb9d5f39f3f97e1e9f730be514236d65476dda3024c57c",
+      "mode": "optimizer-refusal-offshell-1-verify_reciprocal_offshell_scalar-env1",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_reciprocal_offshell_scalar.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2502",
+      "path": "computations/verification/verify_reciprocal_offshell_scalar.py",
+      "sha256": "68ffc5a1a1e39ac75beb9d5f39f3f97e1e9f730be514236d65476dda3024c57c",
+      "mode": "optimizer-refusal-offshell-1-verify_reciprocal_offshell_scalar-env2",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_reciprocal_offshell_scalar.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2502",
+      "path": "formalization/Bgs/ReciprocalOffshellScalarFinite.lean",
+      "sha256": "a9feba5cadad524267c4c8f5698ae7d972070109eaecd2adf85192fc04552c3b",
+      "mode": "lean",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "'Bgs.ReciprocalOffshell.edge_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ReciprocalOffshell.swap_antisymmetry' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ReciprocalOffshell.heat_scalars_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ReciprocalOffshell.affine_detector_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ReciprocalOffshell.diagonal_blind' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ReciprocalOffshell.replica_radius_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.ReciprocalOffshell.odd_removed_factor' depends on axioms: [propext, Quot.sound]\n'Bgs.ReciprocalOffshell.cauchy_step_telescope' depends on axioms: [propext, Quot.sound]\n'Bgs.ReciprocalOffshell.cauchy_remainder' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2503",
+      "path": "computations/verification/verify_blaschke_subharmonic_crystallization.py",
+      "sha256": "ac305998605f46c525b717a4c3868f65d01d82310bffc48d1537e23113994dc4",
+      "mode": "positive-normal-crystal-1-verify_blaschke_subharmonic_crystallization",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\"checks\": {\"exact_analytic_coupling_L2_zero_iff_regular\": 156, \"exact_area_defect_sandwich\": 156, \"exact_bounded_extrema\": 156, \"fiber_positive_part_and_strictness\": 19530, \"mobius_G_exact_zero_and_inner\": 39, \"quadrature_generic_strict_extrema\": 60, \"quadrature_rotated_regular_closed_form\": 20, \"strict_higher_order_endpoint\": 78, \"strict_max_iff_coincident\": 156, \"strict_min_iff_regular\": 156, \"subharmonic_orders_two_four_six\": 78, \"unit_mass_F_rational_Gram\": 39}, \"scope\": \"finite arithmetic and expressly labeled numerical controls only\", \"total\": 20624}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2503",
+      "path": "computations/verification/verify_blaschke_subharmonic_crystallization.py",
+      "sha256": "ac305998605f46c525b717a4c3868f65d01d82310bffc48d1537e23113994dc4",
+      "mode": "positive-repeat-crystal-1-verify_blaschke_subharmonic_crystallization",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\"checks\": {\"exact_analytic_coupling_L2_zero_iff_regular\": 156, \"exact_area_defect_sandwich\": 156, \"exact_bounded_extrema\": 156, \"fiber_positive_part_and_strictness\": 19530, \"mobius_G_exact_zero_and_inner\": 39, \"quadrature_generic_strict_extrema\": 60, \"quadrature_rotated_regular_closed_form\": 20, \"strict_higher_order_endpoint\": 78, \"strict_max_iff_coincident\": 156, \"strict_min_iff_regular\": 156, \"subharmonic_orders_two_four_six\": 78, \"unit_mass_F_rational_Gram\": 39}, \"scope\": \"finite arithmetic and expressly labeled numerical controls only\", \"total\": 20624}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2503",
+      "path": "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/crystal-1-verify_blaschke_subharmonic_crystallization-original-verify_blaschke_subharmonic_crystallization.py.txt",
+      "sha256": "d67a1625c8362e357420fe606c90137847fd985d62b77f1bccadee34a16a3827",
+      "mode": "original-normal-crystal-1-verify_blaschke_subharmonic_crystallization",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\"checks\": {\"exact_analytic_coupling_L2_zero_iff_regular\": 156, \"exact_area_defect_sandwich\": 156, \"exact_bounded_extrema\": 156, \"fiber_positive_part_and_strictness\": 19530, \"mobius_G_exact_zero_and_inner\": 39, \"quadrature_generic_strict_extrema\": 60, \"quadrature_rotated_regular_closed_form\": 20, \"strict_higher_order_endpoint\": 78, \"strict_max_iff_coincident\": 156, \"strict_min_iff_regular\": 156, \"subharmonic_orders_two_four_six\": 78, \"unit_mass_F_rational_Gram\": 39}, \"scope\": \"finite arithmetic and expressly labeled numerical controls only\", \"total\": 20624}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2503",
+      "path": "computations/verification/verify_blaschke_subharmonic_crystallization.py",
+      "sha256": "ac305998605f46c525b717a4c3868f65d01d82310bffc48d1537e23113994dc4",
+      "mode": "optimizer-refusal-crystal-1-verify_blaschke_subharmonic_crystallization-O",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_blaschke_subharmonic_crystallization.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2503",
+      "path": "computations/verification/verify_blaschke_subharmonic_crystallization.py",
+      "sha256": "ac305998605f46c525b717a4c3868f65d01d82310bffc48d1537e23113994dc4",
+      "mode": "optimizer-refusal-crystal-1-verify_blaschke_subharmonic_crystallization-OO",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_blaschke_subharmonic_crystallization.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2503",
+      "path": "computations/verification/verify_blaschke_subharmonic_crystallization.py",
+      "sha256": "ac305998605f46c525b717a4c3868f65d01d82310bffc48d1537e23113994dc4",
+      "mode": "optimizer-refusal-crystal-1-verify_blaschke_subharmonic_crystallization-env1",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_blaschke_subharmonic_crystallization.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2503",
+      "path": "computations/verification/verify_blaschke_subharmonic_crystallization.py",
+      "sha256": "ac305998605f46c525b717a4c3868f65d01d82310bffc48d1537e23113994dc4",
+      "mode": "optimizer-refusal-crystal-1-verify_blaschke_subharmonic_crystallization-env2",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_blaschke_subharmonic_crystallization.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2503",
+      "path": "formalization/Bgs/BlaschkeCrystallizationFinite.lean",
+      "sha256": "707700c19ba9ca75bd5a89834ccb2aed7c16c308f26fc8d364e51f28137bfc10",
+      "mode": "lean",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "'Bgs.BlaschkeCrystallization.posSum_nonneg' depends on axioms: [propext, Quot.sound]\n'Bgs.BlaschkeCrystallization.sum_le_posSum' depends on axioms: [propext, Quot.sound]\n'Bgs.BlaschkeCrystallization.sum_posPart_le_sumPos' depends on axioms: [propext, Quot.sound]\n'Bgs.BlaschkeCrystallization.pos_member_forces_pos' depends on axioms: [propext, Quot.sound]\n'Bgs.BlaschkeCrystallization.neg_member_forces_defect' depends on axioms: [propext, Quot.sound]\n'Bgs.BlaschkeCrystallization.mixed_fiber_strict' depends on axioms: [propext, Quot.sound]\n'Bgs.BlaschkeCrystallization.floor_affine_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.BlaschkeCrystallization.detector_complement_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.BlaschkeCrystallization.radial_factor_defect' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.BlaschkeCrystallization.tangent_centers_mean' depends on axioms: [propext]\n'Bgs.BlaschkeCrystallization.couple_parseval_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2504",
+      "path": "computations/verification/verify_native_critical_code_operator_escape.py",
+      "sha256": "eab4ed9318a3d24634738d4ca67f61713ae144f8a04b415071f5c1563be3f2cb",
+      "mode": "positive-normal-code-1-verify_native_critical_code_operator_escape",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\n  \"counts\": {\n    \"finite_duhamel\": 48,\n    \"increasing_rank\": 5,\n    \"kick_coordinates\": 120,\n    \"mesh\": 2500,\n    \"noncoprime_pairs\": 3,\n    \"nontrivial_center\": 46,\n    \"rational\": 2500,\n    \"word\": 12,\n    \"wrong_Wphase\": 48,\n    \"wrong_fourier\": 12,\n    \"wrong_sign\": 2500\n  },\n  \"high_precision\": {\n    \"gaussian_relative_error_up_to_40\": \"1.90198e-145\",\n    \"native1_error\": \"1.698528137423857029281e-75\",\n    \"native39_bound\": \"1.694079434978809306727e-15\"\n  },\n  \"max_errors\": {\n    \"Fourier\": 3.521782100307299e-14,\n    \"Gram\": 0.011584743334437354,\n    \"Weyl\": 1.7416234687110274e-14,\n    \"actual_bare_word\": 5.058338285667621e-13,\n    \"chirp\": 7.97895902889912e-14,\n    \"finite_Duhamel_excess\": 4.781141906165053e-13,\n    \"generator\": 4.510318347723011e-13,\n    \"word\": 1.1456864852892008e-13\n  },\n  \"samples\": [\n    {\n      \"M\": 3,\n      \"N\": 5,\n      \"gcd\": 1,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.4925695798120534,\n          0.6422425325042351\n        ],\n        \"0.00031_2\": [\n          0.33143903670884234,\n          0.5062915491957101\n        ],\n        \"0.0_1\": [\n          0.49267338432449803,\n          0.6420824568455772\n        ],\n        \"0.0_2\": [\n          0.3316059087902959,\n          0.5059470174952926\n        ]\n      },\n      \"shared\": false\n    },\n    {\n      \"M\": 5,\n      \"N\": 7,\n      \"gcd\": 1,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.5591185837424731,\n          0.5655870693564069\n        ],\n        \"0.00031_2\": [\n          0.17216673100199176,\n          0.3644344058022318\n        ],\n        \"0.0_1\": [\n          0.5590935236349618,\n          0.5656079940182855\n        ],\n        \"0.0_2\": [\n          0.17174795953037286,\n          0.36475107257338774\n        ]\n      },\n      \"shared\": false\n    },\n    {\n      \"M\": 3,\n      \"N\": 9,\n      \"gcd\": 3,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.5019324414414903,\n          0.7278624622947277\n        ],\n        \"0.00031_2\": [\n          0.46313997572277116,\n          0.6152525186551323\n        ],\n        \"0.0_1\": [\n          0.501954640647238,\n          0.7276310469552346\n        ],\n        \"0.0_2\": [\n          0.4636774059153635,\n          0.6146585095751017\n        ]\n      },\n      \"shared\": false\n    },\n    {\n      \"M\": 7,\n      \"N\": 13,\n      \"gcd\": 1,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.5610544233953638,\n          0.5637777954252113\n        ],\n        \"0.00031_2\": [\n          0.20224749569677006,\n          0.3545199331793582\n        ],\n        \"0.0_1\": [\n          0.5609213834666184,\n          0.5639207415390001\n        ],\n        \"0.0_2\": [\n          0.2019454772097539,\n          0.3538365995691834\n        ]\n      },\n      \"shared\": false\n    },\n    {\n      \"M\": 9,\n      \"N\": 15,\n      \"gcd\": 3,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.5614524527077475,\n          0.5630686684946221\n        ],\n        \"0.00031_2\": [\n          0.13273558622818799,\n          0.3495924062657416\n        ],\n        \"0.0_1\": [\n          0.5616646093571389,\n          0.5630188563588613\n        ],\n        \"0.0_2\": [\n          0.133319987448079,\n          0.349044073157967\n        ]\n      },\n      \"shared\": false\n    },\n    {\n      \"M\": 3,\n      \"N\": 21,\n      \"gcd\": 3,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.2106367456620633,\n          0.9490535709747516\n        ],\n        \"0.00031_2\": [\n          0.10920016068652609,\n          0.949113110759326\n        ],\n        \"0.0_1\": [\n          0.21063308857983024,\n          0.9490739286255848\n        ],\n        \"0.0_2\": [\n          0.1108779807907533,\n          0.9490739286255779\n        ]\n      },\n      \"shared\": true\n    },\n    {\n      \"M\": 15,\n      \"N\": 21,\n      \"gcd\": 3,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.5623266877504682,\n          0.5623419966027245\n        ],\n        \"0.00031_2\": [\n          0.21872995760697364,\n          0.25247865685654197\n        ],\n        \"0.0_1\": [\n          0.5623412705467716,\n          0.5623413798339334\n        ],\n        \"0.0_2\": [\n          0.219038529660392,\n          0.25212907524314104\n        ]\n      },\n      \"shared\": false\n    },\n    {\n      \"M\": 15,\n      \"N\": 35,\n      \"gcd\": 5,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.5615766937852837,\n          0.5629656882840808\n        ],\n        \"0.00031_2\": [\n          0.22153239803030914,\n          0.27206255256179357\n        ],\n        \"0.0_1\": [\n          0.5620689676781765,\n          0.5626137053366381\n        ],\n        \"0.0_2\": [\n          0.22324397286703931,\n          0.27131713495204124\n        ]\n      },\n      \"shared\": false\n    },\n    {\n      \"M\": 7,\n      \"N\": 49,\n      \"gcd\": 7,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.554473347332361,\n          0.5825082669804504\n        ],\n        \"0.00031_2\": [\n          0.020581621715500622,\n          0.6732291196695092\n        ],\n        \"0.0_1\": [\n          0.5548500183361964,\n          0.5823240169852604\n        ],\n        \"0.0_2\": [\n          0.017847335118572647,\n          0.6733147398405622\n        ]\n      },\n      \"shared\": false\n    },\n    {\n      \"M\": 9,\n      \"N\": 63,\n      \"gcd\": 9,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.5254382705587683,\n          0.5996942565013582\n        ],\n        \"0.00031_2\": [\n          0.14877213061034286,\n          0.46621291684863325\n        ],\n        \"0.0_1\": [\n          0.525668250388036,\n          0.5996480485074375\n        ],\n        \"0.0_2\": [\n          0.15036153699669597,\n          0.4660461082430559\n        ]\n      },\n      \"shared\": true\n    },\n    {\n      \"M\": 15,\n      \"N\": 105,\n      \"gcd\": 15,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.558295655436234,\n          0.5661556935521082\n        ],\n        \"0.00031_2\": [\n          0.16940558517680449,\n          0.3649730557705021\n        ],\n        \"0.0_1\": [\n          0.5590935236349542,\n          0.5656079940182966\n        ],\n        \"0.0_2\": [\n          0.17174795953035893,\n          0.36475107257341105\n        ]\n      },\n      \"shared\": true\n    },\n    {\n      \"M\": 63,\n      \"N\": 65,\n      \"gcd\": 1,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.5623260880528566,\n          0.5623477718525899\n        ],\n        \"0.00031_2\": [\n          0.23509133338228533,\n          0.2359681316888552\n        ],\n        \"0.0_1\": [\n          0.5623413251903481,\n          0.5623413251903518\n        ],\n        \"0.0_2\": [\n          0.23552074138495827,\n          0.2355207413849663\n        ]\n      },\n      \"shared\": false\n    }\n  ],\n  \"scope\": \"Actual finite bare Gauss and generator plus explicitly nonliteral stress 0.00031; literal tau bound evaluated at 145-digit precision, not by resolving double matrix tiny kick.\",\n  \"status\": \"PASS\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2504",
+      "path": "computations/verification/verify_native_critical_code_operator_escape.py",
+      "sha256": "eab4ed9318a3d24634738d4ca67f61713ae144f8a04b415071f5c1563be3f2cb",
+      "mode": "positive-repeat-code-1-verify_native_critical_code_operator_escape",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\n  \"counts\": {\n    \"finite_duhamel\": 48,\n    \"increasing_rank\": 5,\n    \"kick_coordinates\": 120,\n    \"mesh\": 2500,\n    \"noncoprime_pairs\": 3,\n    \"nontrivial_center\": 46,\n    \"rational\": 2500,\n    \"word\": 12,\n    \"wrong_Wphase\": 48,\n    \"wrong_fourier\": 12,\n    \"wrong_sign\": 2500\n  },\n  \"high_precision\": {\n    \"gaussian_relative_error_up_to_40\": \"1.90198e-145\",\n    \"native1_error\": \"1.698528137423857029281e-75\",\n    \"native39_bound\": \"1.694079434978809306727e-15\"\n  },\n  \"max_errors\": {\n    \"Fourier\": 3.521782100307299e-14,\n    \"Gram\": 0.011584743334437354,\n    \"Weyl\": 1.7416234687110274e-14,\n    \"actual_bare_word\": 5.058338285667621e-13,\n    \"chirp\": 7.97895902889912e-14,\n    \"finite_Duhamel_excess\": 4.781141906165053e-13,\n    \"generator\": 4.510318347723011e-13,\n    \"word\": 1.1456864852892008e-13\n  },\n  \"samples\": [\n    {\n      \"M\": 3,\n      \"N\": 5,\n      \"gcd\": 1,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.4925695798120534,\n          0.6422425325042351\n        ],\n        \"0.00031_2\": [\n          0.33143903670884234,\n          0.5062915491957101\n        ],\n        \"0.0_1\": [\n          0.49267338432449803,\n          0.6420824568455772\n        ],\n        \"0.0_2\": [\n          0.3316059087902959,\n          0.5059470174952926\n        ]\n      },\n      \"shared\": false\n    },\n    {\n      \"M\": 5,\n      \"N\": 7,\n      \"gcd\": 1,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.5591185837424731,\n          0.5655870693564069\n        ],\n        \"0.00031_2\": [\n          0.17216673100199176,\n          0.3644344058022318\n        ],\n        \"0.0_1\": [\n          0.5590935236349618,\n          0.5656079940182855\n        ],\n        \"0.0_2\": [\n          0.17174795953037286,\n          0.36475107257338774\n        ]\n      },\n      \"shared\": false\n    },\n    {\n      \"M\": 3,\n      \"N\": 9,\n      \"gcd\": 3,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.5019324414414903,\n          0.7278624622947277\n        ],\n        \"0.00031_2\": [\n          0.46313997572277116,\n          0.6152525186551323\n        ],\n        \"0.0_1\": [\n          0.501954640647238,\n          0.7276310469552346\n        ],\n        \"0.0_2\": [\n          0.4636774059153635,\n          0.6146585095751017\n        ]\n      },\n      \"shared\": false\n    },\n    {\n      \"M\": 7,\n      \"N\": 13,\n      \"gcd\": 1,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.5610544233953638,\n          0.5637777954252113\n        ],\n        \"0.00031_2\": [\n          0.20224749569677006,\n          0.3545199331793582\n        ],\n        \"0.0_1\": [\n          0.5609213834666184,\n          0.5639207415390001\n        ],\n        \"0.0_2\": [\n          0.2019454772097539,\n          0.3538365995691834\n        ]\n      },\n      \"shared\": false\n    },\n    {\n      \"M\": 9,\n      \"N\": 15,\n      \"gcd\": 3,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.5614524527077475,\n          0.5630686684946221\n        ],\n        \"0.00031_2\": [\n          0.13273558622818799,\n          0.3495924062657416\n        ],\n        \"0.0_1\": [\n          0.5616646093571389,\n          0.5630188563588613\n        ],\n        \"0.0_2\": [\n          0.133319987448079,\n          0.349044073157967\n        ]\n      },\n      \"shared\": false\n    },\n    {\n      \"M\": 3,\n      \"N\": 21,\n      \"gcd\": 3,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.2106367456620633,\n          0.9490535709747516\n        ],\n        \"0.00031_2\": [\n          0.10920016068652609,\n          0.949113110759326\n        ],\n        \"0.0_1\": [\n          0.21063308857983024,\n          0.9490739286255848\n        ],\n        \"0.0_2\": [\n          0.1108779807907533,\n          0.9490739286255779\n        ]\n      },\n      \"shared\": true\n    },\n    {\n      \"M\": 15,\n      \"N\": 21,\n      \"gcd\": 3,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.5623266877504682,\n          0.5623419966027245\n        ],\n        \"0.00031_2\": [\n          0.21872995760697364,\n          0.25247865685654197\n        ],\n        \"0.0_1\": [\n          0.5623412705467716,\n          0.5623413798339334\n        ],\n        \"0.0_2\": [\n          0.219038529660392,\n          0.25212907524314104\n        ]\n      },\n      \"shared\": false\n    },\n    {\n      \"M\": 15,\n      \"N\": 35,\n      \"gcd\": 5,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.5615766937852837,\n          0.5629656882840808\n        ],\n        \"0.00031_2\": [\n          0.22153239803030914,\n          0.27206255256179357\n        ],\n        \"0.0_1\": [\n          0.5620689676781765,\n          0.5626137053366381\n        ],\n        \"0.0_2\": [\n          0.22324397286703931,\n          0.27131713495204124\n        ]\n      },\n      \"shared\": false\n    },\n    {\n      \"M\": 7,\n      \"N\": 49,\n      \"gcd\": 7,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.554473347332361,\n          0.5825082669804504\n        ],\n        \"0.00031_2\": [\n          0.020581621715500622,\n          0.6732291196695092\n        ],\n        \"0.0_1\": [\n          0.5548500183361964,\n          0.5823240169852604\n        ],\n        \"0.0_2\": [\n          0.017847335118572647,\n          0.6733147398405622\n        ]\n      },\n      \"shared\": false\n    },\n    {\n      \"M\": 9,\n      \"N\": 63,\n      \"gcd\": 9,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.5254382705587683,\n          0.5996942565013582\n        ],\n        \"0.00031_2\": [\n          0.14877213061034286,\n          0.46621291684863325\n        ],\n        \"0.0_1\": [\n          0.525668250388036,\n          0.5996480485074375\n        ],\n        \"0.0_2\": [\n          0.15036153699669597,\n          0.4660461082430559\n        ]\n      },\n      \"shared\": true\n    },\n    {\n      \"M\": 15,\n      \"N\": 105,\n      \"gcd\": 15,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.558295655436234,\n          0.5661556935521082\n        ],\n        \"0.00031_2\": [\n          0.16940558517680449,\n          0.3649730557705021\n        ],\n        \"0.0_1\": [\n          0.5590935236349542,\n          0.5656079940182966\n        ],\n        \"0.0_2\": [\n          0.17174795953035893,\n          0.36475107257341105\n        ]\n      },\n      \"shared\": true\n    },\n    {\n      \"M\": 63,\n      \"N\": 65,\n      \"gcd\": 1,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.5623260880528566,\n          0.5623477718525899\n        ],\n        \"0.00031_2\": [\n          0.23509133338228533,\n          0.2359681316888552\n        ],\n        \"0.0_1\": [\n          0.5623413251903481,\n          0.5623413251903518\n        ],\n        \"0.0_2\": [\n          0.23552074138495827,\n          0.2355207413849663\n        ]\n      },\n      \"shared\": false\n    }\n  ],\n  \"scope\": \"Actual finite bare Gauss and generator plus explicitly nonliteral stress 0.00031; literal tau bound evaluated at 145-digit precision, not by resolving double matrix tiny kick.\",\n  \"status\": \"PASS\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2504",
+      "path": "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/code-1-verify_native_critical_code_operator_escape-original-verify_native_critical_code_operator_escape.py.txt",
+      "sha256": "eab4ed9318a3d24634738d4ca67f61713ae144f8a04b415071f5c1563be3f2cb",
+      "mode": "original-normal-code-1-verify_native_critical_code_operator_escape",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\n  \"counts\": {\n    \"finite_duhamel\": 48,\n    \"increasing_rank\": 5,\n    \"kick_coordinates\": 120,\n    \"mesh\": 2500,\n    \"noncoprime_pairs\": 3,\n    \"nontrivial_center\": 46,\n    \"rational\": 2500,\n    \"word\": 12,\n    \"wrong_Wphase\": 48,\n    \"wrong_fourier\": 12,\n    \"wrong_sign\": 2500\n  },\n  \"high_precision\": {\n    \"gaussian_relative_error_up_to_40\": \"1.90198e-145\",\n    \"native1_error\": \"1.698528137423857029281e-75\",\n    \"native39_bound\": \"1.694079434978809306727e-15\"\n  },\n  \"max_errors\": {\n    \"Fourier\": 3.521782100307299e-14,\n    \"Gram\": 0.011584743334437354,\n    \"Weyl\": 1.7416234687110274e-14,\n    \"actual_bare_word\": 5.058338285667621e-13,\n    \"chirp\": 7.97895902889912e-14,\n    \"finite_Duhamel_excess\": 4.781141906165053e-13,\n    \"generator\": 4.510318347723011e-13,\n    \"word\": 1.1456864852892008e-13\n  },\n  \"samples\": [\n    {\n      \"M\": 3,\n      \"N\": 5,\n      \"gcd\": 1,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.4925695798120534,\n          0.6422425325042351\n        ],\n        \"0.00031_2\": [\n          0.33143903670884234,\n          0.5062915491957101\n        ],\n        \"0.0_1\": [\n          0.49267338432449803,\n          0.6420824568455772\n        ],\n        \"0.0_2\": [\n          0.3316059087902959,\n          0.5059470174952926\n        ]\n      },\n      \"shared\": false\n    },\n    {\n      \"M\": 5,\n      \"N\": 7,\n      \"gcd\": 1,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.5591185837424731,\n          0.5655870693564069\n        ],\n        \"0.00031_2\": [\n          0.17216673100199176,\n          0.3644344058022318\n        ],\n        \"0.0_1\": [\n          0.5590935236349618,\n          0.5656079940182855\n        ],\n        \"0.0_2\": [\n          0.17174795953037286,\n          0.36475107257338774\n        ]\n      },\n      \"shared\": false\n    },\n    {\n      \"M\": 3,\n      \"N\": 9,\n      \"gcd\": 3,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.5019324414414903,\n          0.7278624622947277\n        ],\n        \"0.00031_2\": [\n          0.46313997572277116,\n          0.6152525186551323\n        ],\n        \"0.0_1\": [\n          0.501954640647238,\n          0.7276310469552346\n        ],\n        \"0.0_2\": [\n          0.4636774059153635,\n          0.6146585095751017\n        ]\n      },\n      \"shared\": false\n    },\n    {\n      \"M\": 7,\n      \"N\": 13,\n      \"gcd\": 1,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.5610544233953638,\n          0.5637777954252113\n        ],\n        \"0.00031_2\": [\n          0.20224749569677006,\n          0.3545199331793582\n        ],\n        \"0.0_1\": [\n          0.5609213834666184,\n          0.5639207415390001\n        ],\n        \"0.0_2\": [\n          0.2019454772097539,\n          0.3538365995691834\n        ]\n      },\n      \"shared\": false\n    },\n    {\n      \"M\": 9,\n      \"N\": 15,\n      \"gcd\": 3,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.5614524527077475,\n          0.5630686684946221\n        ],\n        \"0.00031_2\": [\n          0.13273558622818799,\n          0.3495924062657416\n        ],\n        \"0.0_1\": [\n          0.5616646093571389,\n          0.5630188563588613\n        ],\n        \"0.0_2\": [\n          0.133319987448079,\n          0.349044073157967\n        ]\n      },\n      \"shared\": false\n    },\n    {\n      \"M\": 3,\n      \"N\": 21,\n      \"gcd\": 3,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.2106367456620633,\n          0.9490535709747516\n        ],\n        \"0.00031_2\": [\n          0.10920016068652609,\n          0.949113110759326\n        ],\n        \"0.0_1\": [\n          0.21063308857983024,\n          0.9490739286255848\n        ],\n        \"0.0_2\": [\n          0.1108779807907533,\n          0.9490739286255779\n        ]\n      },\n      \"shared\": true\n    },\n    {\n      \"M\": 15,\n      \"N\": 21,\n      \"gcd\": 3,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.5623266877504682,\n          0.5623419966027245\n        ],\n        \"0.00031_2\": [\n          0.21872995760697364,\n          0.25247865685654197\n        ],\n        \"0.0_1\": [\n          0.5623412705467716,\n          0.5623413798339334\n        ],\n        \"0.0_2\": [\n          0.219038529660392,\n          0.25212907524314104\n        ]\n      },\n      \"shared\": false\n    },\n    {\n      \"M\": 15,\n      \"N\": 35,\n      \"gcd\": 5,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.5615766937852837,\n          0.5629656882840808\n        ],\n        \"0.00031_2\": [\n          0.22153239803030914,\n          0.27206255256179357\n        ],\n        \"0.0_1\": [\n          0.5620689676781765,\n          0.5626137053366381\n        ],\n        \"0.0_2\": [\n          0.22324397286703931,\n          0.27131713495204124\n        ]\n      },\n      \"shared\": false\n    },\n    {\n      \"M\": 7,\n      \"N\": 49,\n      \"gcd\": 7,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.554473347332361,\n          0.5825082669804504\n        ],\n        \"0.00031_2\": [\n          0.020581621715500622,\n          0.6732291196695092\n        ],\n        \"0.0_1\": [\n          0.5548500183361964,\n          0.5823240169852604\n        ],\n        \"0.0_2\": [\n          0.017847335118572647,\n          0.6733147398405622\n        ]\n      },\n      \"shared\": false\n    },\n    {\n      \"M\": 9,\n      \"N\": 63,\n      \"gcd\": 9,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.5254382705587683,\n          0.5996942565013582\n        ],\n        \"0.00031_2\": [\n          0.14877213061034286,\n          0.46621291684863325\n        ],\n        \"0.0_1\": [\n          0.525668250388036,\n          0.5996480485074375\n        ],\n        \"0.0_2\": [\n          0.15036153699669597,\n          0.4660461082430559\n        ]\n      },\n      \"shared\": true\n    },\n    {\n      \"M\": 15,\n      \"N\": 105,\n      \"gcd\": 15,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.558295655436234,\n          0.5661556935521082\n        ],\n        \"0.00031_2\": [\n          0.16940558517680449,\n          0.3649730557705021\n        ],\n        \"0.0_1\": [\n          0.5590935236349542,\n          0.5656079940182966\n        ],\n        \"0.0_2\": [\n          0.17174795953035893,\n          0.36475107257341105\n        ]\n      },\n      \"shared\": true\n    },\n    {\n      \"M\": 63,\n      \"N\": 65,\n      \"gcd\": 1,\n      \"return_bands\": {\n        \"0.00031_1\": [\n          0.5623260880528566,\n          0.5623477718525899\n        ],\n        \"0.00031_2\": [\n          0.23509133338228533,\n          0.2359681316888552\n        ],\n        \"0.0_1\": [\n          0.5623413251903481,\n          0.5623413251903518\n        ],\n        \"0.0_2\": [\n          0.23552074138495827,\n          0.2355207413849663\n        ]\n      },\n      \"shared\": false\n    }\n  ],\n  \"scope\": \"Actual finite bare Gauss and generator plus explicitly nonliteral stress 0.00031; literal tau bound evaluated at 145-digit precision, not by resolving double matrix tiny kick.\",\n  \"status\": \"PASS\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2504",
+      "path": "computations/verification/verify_native_critical_code_operator_escape.py",
+      "sha256": "eab4ed9318a3d24634738d4ca67f61713ae144f8a04b415071f5c1563be3f2cb",
+      "mode": "optimizer-refusal-code-1-verify_native_critical_code_operator_escape-O",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_critical_code_operator_escape.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2504",
+      "path": "computations/verification/verify_native_critical_code_operator_escape.py",
+      "sha256": "eab4ed9318a3d24634738d4ca67f61713ae144f8a04b415071f5c1563be3f2cb",
+      "mode": "optimizer-refusal-code-1-verify_native_critical_code_operator_escape-OO",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_critical_code_operator_escape.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2504",
+      "path": "computations/verification/verify_native_critical_code_operator_escape.py",
+      "sha256": "eab4ed9318a3d24634738d4ca67f61713ae144f8a04b415071f5c1563be3f2cb",
+      "mode": "optimizer-refusal-code-1-verify_native_critical_code_operator_escape-env1",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_critical_code_operator_escape.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2504",
+      "path": "computations/verification/verify_native_critical_code_operator_escape.py",
+      "sha256": "eab4ed9318a3d24634738d4ca67f61713ae144f8a04b415071f5c1563be3f2cb",
+      "mode": "optimizer-refusal-code-1-verify_native_critical_code_operator_escape-env2",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_critical_code_operator_escape.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2504",
+      "path": "formalization/Bgs/NativeCriticalCodeOperatorEscapeFinite.lean",
+      "sha256": "381273665a14f4306144c2803386eb79a486aab62d5f3b100a8260d6c095f7a2",
+      "mode": "lean",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2504",
+      "path": "formalization/Bgs/NativeCriticalCodeOperatorEscapeFinite.lean",
+      "sha256": "381273665a14f4306144c2803386eb79a486aab62d5f3b100a8260d6c095f7a2",
+      "mode": "lean-axiom-probe",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "'BGS.NativeCriticalCodeOperatorEscapeFinite.balancingSquares' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeCriticalCodeOperatorEscapeFinite.bareClock39' depends on axioms: [BGS.NativeCriticalCodeOperatorEscapeFinite.bareClock39._native.native_decide.ax_1_1]\n'BGS.NativeCriticalCodeOperatorEscapeFinite.bareLabels' does not depend on any axioms\n'BGS.NativeCriticalCodeOperatorEscapeFinite.combinedClock39' does not depend on any axioms\n'BGS.NativeCriticalCodeOperatorEscapeFinite.curvatureClock39' depends on axioms: [BGS.NativeCriticalCodeOperatorEscapeFinite.curvatureClock39._native.native_decide.ax_1_1]\n'BGS.NativeCriticalCodeOperatorEscapeFinite.dualLift' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeCriticalCodeOperatorEscapeFinite.gaussianVolume' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeCriticalCodeOperatorEscapeFinite.lambdaBracket' does not depend on any axioms\n'BGS.NativeCriticalCodeOperatorEscapeFinite.negativeHalfPhase' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'BGS.NativeCriticalCodeOperatorEscapeFinite.oneCurvature' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeCriticalCodeOperatorEscapeFinite.positiveHalfPhase' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'BGS.NativeCriticalCodeOperatorEscapeFinite.signedPolarization' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'BGS.NativeCriticalCodeOperatorEscapeFinite.signedWitness' does not depend on any axioms\n",
+      "stderr": "",
+      "exact_appended_probe": "#print axioms BGS.NativeCriticalCodeOperatorEscapeFinite.balancingSquares\n#print axioms BGS.NativeCriticalCodeOperatorEscapeFinite.bareClock39\n#print axioms BGS.NativeCriticalCodeOperatorEscapeFinite.bareLabels\n#print axioms BGS.NativeCriticalCodeOperatorEscapeFinite.combinedClock39\n#print axioms BGS.NativeCriticalCodeOperatorEscapeFinite.curvatureClock39\n#print axioms BGS.NativeCriticalCodeOperatorEscapeFinite.dualLift\n#print axioms BGS.NativeCriticalCodeOperatorEscapeFinite.gaussianVolume\n#print axioms BGS.NativeCriticalCodeOperatorEscapeFinite.lambdaBracket\n#print axioms BGS.NativeCriticalCodeOperatorEscapeFinite.negativeHalfPhase\n#print axioms BGS.NativeCriticalCodeOperatorEscapeFinite.oneCurvature\n#print axioms BGS.NativeCriticalCodeOperatorEscapeFinite.positiveHalfPhase\n#print axioms BGS.NativeCriticalCodeOperatorEscapeFinite.signedPolarization\n#print axioms BGS.NativeCriticalCodeOperatorEscapeFinite.signedWitness\n",
+      "probe_sha256": "29ef7080d16d0bdd7bc786f7fe5ddf8cf39893f5330019b59a992a16db9b4656"
+    },
+    {
+      "claim": "BGS-TRACE-2505",
+      "path": "computations/verification/verify_heated_diffraction_cone.py",
+      "sha256": "9d8c75dc2d0d87793af107d432ab6c5c657889dc8cff9be5ca1e420042f4384d",
+      "mode": "positive-normal-cone-1-verify_heated_diffraction_cone",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\n  \"counts\": {\n    \"atom_first_moment\": 15,\n    \"clock_cloud_factorization\": 15,\n    \"complex_cross_center_abel\": 140,\n    \"distinct_cloud_quantiles\": 20,\n    \"empirical_frequency_variation\": 240,\n    \"exact_forward_backward_cancellation\": 2210,\n    \"mandatory_dc_companion\": 5,\n    \"nonnegative_modulated_density\": 5,\n    \"positivity_margin\": 1,\n    \"quantile_fourier_discrepancy\": 160,\n    \"rooted_moment_energy_cauchy\": 228,\n    \"two_sided_atom_mass\": 30,\n    \"weighted_stage_diagonal\": 2210\n  },\n  \"scope\": \"finite atom/quantile/interference and time-selection controls; not asymptotic evidence\",\n  \"worst\": {\n    \"atom_mass\": 9.763978212617985e-07\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2505",
+      "path": "computations/verification/verify_heated_diffraction_cone.py",
+      "sha256": "9d8c75dc2d0d87793af107d432ab6c5c657889dc8cff9be5ca1e420042f4384d",
+      "mode": "positive-repeat-cone-1-verify_heated_diffraction_cone",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\n  \"counts\": {\n    \"atom_first_moment\": 15,\n    \"clock_cloud_factorization\": 15,\n    \"complex_cross_center_abel\": 140,\n    \"distinct_cloud_quantiles\": 20,\n    \"empirical_frequency_variation\": 240,\n    \"exact_forward_backward_cancellation\": 2210,\n    \"mandatory_dc_companion\": 5,\n    \"nonnegative_modulated_density\": 5,\n    \"positivity_margin\": 1,\n    \"quantile_fourier_discrepancy\": 160,\n    \"rooted_moment_energy_cauchy\": 228,\n    \"two_sided_atom_mass\": 30,\n    \"weighted_stage_diagonal\": 2210\n  },\n  \"scope\": \"finite atom/quantile/interference and time-selection controls; not asymptotic evidence\",\n  \"worst\": {\n    \"atom_mass\": 9.763978212617985e-07\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2505",
+      "path": "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/cone-1-verify_heated_diffraction_cone-original-verify_heated_diffraction_cone.py.txt",
+      "sha256": "ae42aea63c530c93de0f9995d1e4a8124223e8decc29c47f6f15e9d8f59c25e8",
+      "mode": "original-normal-cone-1-verify_heated_diffraction_cone",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\n  \"counts\": {\n    \"atom_first_moment\": 15,\n    \"clock_cloud_factorization\": 15,\n    \"complex_cross_center_abel\": 140,\n    \"distinct_cloud_quantiles\": 20,\n    \"empirical_frequency_variation\": 240,\n    \"exact_forward_backward_cancellation\": 2210,\n    \"mandatory_dc_companion\": 5,\n    \"nonnegative_modulated_density\": 5,\n    \"positivity_margin\": 1,\n    \"quantile_fourier_discrepancy\": 160,\n    \"rooted_moment_energy_cauchy\": 228,\n    \"two_sided_atom_mass\": 30,\n    \"weighted_stage_diagonal\": 2210\n  },\n  \"scope\": \"finite atom/quantile/interference and time-selection controls; not asymptotic evidence\",\n  \"worst\": {\n    \"atom_mass\": 9.763978212617985e-07\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2505",
+      "path": "computations/verification/verify_heated_diffraction_cone.py",
+      "sha256": "9d8c75dc2d0d87793af107d432ab6c5c657889dc8cff9be5ca1e420042f4384d",
+      "mode": "optimizer-refusal-cone-1-verify_heated_diffraction_cone-O",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_heated_diffraction_cone.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2505",
+      "path": "computations/verification/verify_heated_diffraction_cone.py",
+      "sha256": "9d8c75dc2d0d87793af107d432ab6c5c657889dc8cff9be5ca1e420042f4384d",
+      "mode": "optimizer-refusal-cone-1-verify_heated_diffraction_cone-OO",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_heated_diffraction_cone.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2505",
+      "path": "computations/verification/verify_heated_diffraction_cone.py",
+      "sha256": "9d8c75dc2d0d87793af107d432ab6c5c657889dc8cff9be5ca1e420042f4384d",
+      "mode": "optimizer-refusal-cone-1-verify_heated_diffraction_cone-env1",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_heated_diffraction_cone.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2505",
+      "path": "computations/verification/verify_heated_diffraction_cone.py",
+      "sha256": "9d8c75dc2d0d87793af107d432ab6c5c657889dc8cff9be5ca1e420042f4384d",
+      "mode": "optimizer-refusal-cone-1-verify_heated_diffraction_cone-env2",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_heated_diffraction_cone.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2505",
+      "path": "formalization/Bgs/HeatedDiffractionConeFinite.lean",
+      "sha256": "ef14e80ac778a5a00afc03217c3c875bd43caf8795aeb63fcc98b8c515f6a701",
+      "mode": "lean",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2505",
+      "path": "formalization/Bgs/HeatedDiffractionConeFinite.lean",
+      "sha256": "ef14e80ac778a5a00afc03217c3c875bd43caf8795aeb63fcc98b8c515f6a701",
+      "mode": "lean-axiom-probe",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "'Bgs.HeatedDiffractionConeFinite.component_le_total' depends on axioms: [propext, Quot.sound]\n'Bgs.HeatedDiffractionConeFinite.critical_threshold_guard' depends on axioms: [propext, Quot.sound]\n'Bgs.HeatedDiffractionConeFinite.forward_backward_cancellation' depends on axioms: [propext, Quot.sound]\n'Bgs.HeatedDiffractionConeFinite.guarded_frequency_bins' depends on axioms: [propext, Quot.sound]\n'Bgs.HeatedDiffractionConeFinite.puncture_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.HeatedDiffractionConeFinite.reverse_increment' depends on axioms: [propext, Quot.sound]\n'Bgs.HeatedDiffractionConeFinite.selected_time_bound' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "exact_appended_probe": "#print axioms Bgs.HeatedDiffractionConeFinite.component_le_total\n#print axioms Bgs.HeatedDiffractionConeFinite.critical_threshold_guard\n#print axioms Bgs.HeatedDiffractionConeFinite.forward_backward_cancellation\n#print axioms Bgs.HeatedDiffractionConeFinite.guarded_frequency_bins\n#print axioms Bgs.HeatedDiffractionConeFinite.puncture_mirror\n#print axioms Bgs.HeatedDiffractionConeFinite.reverse_increment\n#print axioms Bgs.HeatedDiffractionConeFinite.selected_time_bound\n",
+      "probe_sha256": "c5a90b943167c0954ab69c8b2ef503d60388edff473c97d5b9c78b0ec5163977"
+    },
+    {
+      "claim": "BGS-TRACE-2506",
+      "path": "computations/verification/verify_true_unitary_centered_row_bridge.py",
+      "sha256": "136b07b366f07514a57d22bbeb6d5f6ec72ff9ebaf9d8e7af479c9a8c26972b6",
+      "mode": "positive-normal-bridge-1-verify_true_unitary_centered_row_bridge",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\n  \"checks\": {\n    \"antipodal-and-periodic-pair-phases\": 2280,\n    \"averaged-positive-resolution\": 6,\n    \"centered-magnitude-not-absolute-first-moment\": 6,\n    \"clustered-coherent-curvature-expectation\": 20,\n    \"conditional-product-first-marginals\": 2280,\n    \"conditional-product-is-literal-canonical-even-on-diagonal\": 258,\n    \"every-source-row-chord-square\": 258,\n    \"every-source-row-signed-chord\": 258,\n    \"exact-9x9-product-cubature-operator-variance\": 2,\n    \"exact-signed-coboundary\": 6,\n    \"finite-row-microscopic-second-bound\": 2,\n    \"gauge-preserves-trace\": 258,\n    \"overlap-columns\": 258,\n    \"overlap-rows\": 258,\n    \"pinching-reversal-mass-floor\": 20,\n    \"positive-Gram\": 76,\n    \"real-recurrent-curvature-strictly-negative\": 3,\n    \"scalar-phase-gauge-orders-must-coincide\": 1,\n    \"static-not-resampled-mean-square\": 6,\n    \"synthesis-Gram-frame-divisor\": 76,\n    \"trace-true-second-derivative-numerical\": 600,\n    \"unitary-Taylor-with-global-constant\": 258,\n    \"variance-operator-from-native-coherent-Gram-envelope\": 6,\n    \"wrong-gauge-order-falsified\": 5\n  },\n  \"construction\": \"genuine static Hermitian matrix; cubature, source overlap rows, pair Fourier, finite derivative\",\n  \"max_errors\": {\n    \"antipodal-and-periodic-pair-phases\": 2.8509429925972136e-14,\n    \"averaged-positive-resolution\": 1.4433026306094888e-15,\n    \"clustered-coherent-curvature-expectation\": 8.526512829121202e-14,\n    \"conditional-product-first-marginals\": 8.239936510889834e-17,\n    \"conditional-product-is-literal-canonical-even-on-diagonal\": 3.2862601528904615e-14,\n    \"every-source-row-chord-square\": 6.852157730108388e-17,\n    \"every-source-row-signed-chord\": 3.022036560693217e-15,\n    \"exact-9x9-product-cubature-operator-variance\": 3.3306690807376563e-16,\n    \"exact-signed-coboundary\": 9.714616923621665e-17,\n    \"gauge-preserves-trace\": 3.7682219008410606e-15,\n    \"overlap-columns\": 3.885780586188048e-15,\n    \"overlap-rows\": 3.885780586188048e-15,\n    \"static-not-resampled-mean-square\": 1.2212698972629144e-15,\n    \"synthesis-Gram-frame-divisor\": 1.3877787807814457e-16,\n    \"trace-true-second-derivative-numerical\": 8.840363642015348e-06\n  },\n  \"status\": \"PASS\",\n  \"total\": 7201\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2506",
+      "path": "computations/verification/verify_true_unitary_centered_row_bridge.py",
+      "sha256": "136b07b366f07514a57d22bbeb6d5f6ec72ff9ebaf9d8e7af479c9a8c26972b6",
+      "mode": "positive-repeat-bridge-1-verify_true_unitary_centered_row_bridge",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\n  \"checks\": {\n    \"antipodal-and-periodic-pair-phases\": 2280,\n    \"averaged-positive-resolution\": 6,\n    \"centered-magnitude-not-absolute-first-moment\": 6,\n    \"clustered-coherent-curvature-expectation\": 20,\n    \"conditional-product-first-marginals\": 2280,\n    \"conditional-product-is-literal-canonical-even-on-diagonal\": 258,\n    \"every-source-row-chord-square\": 258,\n    \"every-source-row-signed-chord\": 258,\n    \"exact-9x9-product-cubature-operator-variance\": 2,\n    \"exact-signed-coboundary\": 6,\n    \"finite-row-microscopic-second-bound\": 2,\n    \"gauge-preserves-trace\": 258,\n    \"overlap-columns\": 258,\n    \"overlap-rows\": 258,\n    \"pinching-reversal-mass-floor\": 20,\n    \"positive-Gram\": 76,\n    \"real-recurrent-curvature-strictly-negative\": 3,\n    \"scalar-phase-gauge-orders-must-coincide\": 1,\n    \"static-not-resampled-mean-square\": 6,\n    \"synthesis-Gram-frame-divisor\": 76,\n    \"trace-true-second-derivative-numerical\": 600,\n    \"unitary-Taylor-with-global-constant\": 258,\n    \"variance-operator-from-native-coherent-Gram-envelope\": 6,\n    \"wrong-gauge-order-falsified\": 5\n  },\n  \"construction\": \"genuine static Hermitian matrix; cubature, source overlap rows, pair Fourier, finite derivative\",\n  \"max_errors\": {\n    \"antipodal-and-periodic-pair-phases\": 2.8509429925972136e-14,\n    \"averaged-positive-resolution\": 1.4433026306094888e-15,\n    \"clustered-coherent-curvature-expectation\": 8.526512829121202e-14,\n    \"conditional-product-first-marginals\": 8.239936510889834e-17,\n    \"conditional-product-is-literal-canonical-even-on-diagonal\": 3.2862601528904615e-14,\n    \"every-source-row-chord-square\": 6.852157730108388e-17,\n    \"every-source-row-signed-chord\": 3.022036560693217e-15,\n    \"exact-9x9-product-cubature-operator-variance\": 3.3306690807376563e-16,\n    \"exact-signed-coboundary\": 9.714616923621665e-17,\n    \"gauge-preserves-trace\": 3.7682219008410606e-15,\n    \"overlap-columns\": 3.885780586188048e-15,\n    \"overlap-rows\": 3.885780586188048e-15,\n    \"static-not-resampled-mean-square\": 1.2212698972629144e-15,\n    \"synthesis-Gram-frame-divisor\": 1.3877787807814457e-16,\n    \"trace-true-second-derivative-numerical\": 8.840363642015348e-06\n  },\n  \"status\": \"PASS\",\n  \"total\": 7201\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2506",
+      "path": "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/bridge-1-verify_true_unitary_centered_row_bridge-original-verify_true_unitary_centered_row_bridge.py.txt",
+      "sha256": "c4c2d23bd39a2e7819d2d5e0fb777eb96b7d8c720d4a073ad05aebc5f460525a",
+      "mode": "original-normal-bridge-1-verify_true_unitary_centered_row_bridge",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\n  \"checks\": {\n    \"antipodal-and-periodic-pair-phases\": 2280,\n    \"averaged-positive-resolution\": 6,\n    \"centered-magnitude-not-absolute-first-moment\": 6,\n    \"clustered-coherent-curvature-expectation\": 20,\n    \"conditional-product-first-marginals\": 2280,\n    \"conditional-product-is-literal-canonical-even-on-diagonal\": 258,\n    \"every-source-row-chord-square\": 258,\n    \"every-source-row-signed-chord\": 258,\n    \"exact-9x9-product-cubature-operator-variance\": 2,\n    \"exact-signed-coboundary\": 6,\n    \"finite-row-microscopic-second-bound\": 2,\n    \"gauge-preserves-trace\": 258,\n    \"overlap-columns\": 258,\n    \"overlap-rows\": 258,\n    \"pinching-reversal-mass-floor\": 20,\n    \"positive-Gram\": 76,\n    \"real-recurrent-curvature-strictly-negative\": 3,\n    \"scalar-phase-gauge-orders-must-coincide\": 1,\n    \"static-not-resampled-mean-square\": 6,\n    \"synthesis-Gram-frame-divisor\": 76,\n    \"trace-true-second-derivative-numerical\": 600,\n    \"unitary-Taylor-with-global-constant\": 258,\n    \"variance-operator-from-native-coherent-Gram-envelope\": 6,\n    \"wrong-gauge-order-falsified\": 5\n  },\n  \"construction\": \"genuine static Hermitian matrix; cubature, source overlap rows, pair Fourier, finite derivative\",\n  \"max_errors\": {\n    \"antipodal-and-periodic-pair-phases\": 2.8509429925972136e-14,\n    \"averaged-positive-resolution\": 1.4433026306094888e-15,\n    \"clustered-coherent-curvature-expectation\": 8.526512829121202e-14,\n    \"conditional-product-first-marginals\": 8.239936510889834e-17,\n    \"conditional-product-is-literal-canonical-even-on-diagonal\": 3.2862601528904615e-14,\n    \"every-source-row-chord-square\": 6.852157730108388e-17,\n    \"every-source-row-signed-chord\": 3.022036560693217e-15,\n    \"exact-9x9-product-cubature-operator-variance\": 3.3306690807376563e-16,\n    \"exact-signed-coboundary\": 9.714616923621665e-17,\n    \"gauge-preserves-trace\": 3.7682219008410606e-15,\n    \"overlap-columns\": 3.885780586188048e-15,\n    \"overlap-rows\": 3.885780586188048e-15,\n    \"static-not-resampled-mean-square\": 1.2212698972629144e-15,\n    \"synthesis-Gram-frame-divisor\": 1.3877787807814457e-16,\n    \"trace-true-second-derivative-numerical\": 8.840363642015348e-06\n  },\n  \"status\": \"PASS\",\n  \"total\": 7201\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2506",
+      "path": "computations/verification/verify_true_unitary_centered_row_bridge.py",
+      "sha256": "136b07b366f07514a57d22bbeb6d5f6ec72ff9ebaf9d8e7af479c9a8c26972b6",
+      "mode": "optimizer-refusal-bridge-1-verify_true_unitary_centered_row_bridge-O",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_true_unitary_centered_row_bridge.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2506",
+      "path": "computations/verification/verify_true_unitary_centered_row_bridge.py",
+      "sha256": "136b07b366f07514a57d22bbeb6d5f6ec72ff9ebaf9d8e7af479c9a8c26972b6",
+      "mode": "optimizer-refusal-bridge-1-verify_true_unitary_centered_row_bridge-OO",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_true_unitary_centered_row_bridge.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2506",
+      "path": "computations/verification/verify_true_unitary_centered_row_bridge.py",
+      "sha256": "136b07b366f07514a57d22bbeb6d5f6ec72ff9ebaf9d8e7af479c9a8c26972b6",
+      "mode": "optimizer-refusal-bridge-1-verify_true_unitary_centered_row_bridge-env1",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_true_unitary_centered_row_bridge.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2506",
+      "path": "computations/verification/verify_true_unitary_centered_row_bridge.py",
+      "sha256": "136b07b366f07514a57d22bbeb6d5f6ec72ff9ebaf9d8e7af479c9a8c26972b6",
+      "mode": "optimizer-refusal-bridge-1-verify_true_unitary_centered_row_bridge-env2",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_true_unitary_centered_row_bridge.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2506",
+      "path": "formalization/Bgs/RealNoiseCenteredBridgeFinite.lean",
+      "sha256": "77faf49c2cac2131d3faef3cb2a3e34dd0bd5a2ed07af7a6d37f10274bf4e01d",
+      "mode": "lean",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "'Bgs.RealNoiseCenteredBridgeFinite.gaugeFour' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.RealNoiseCenteredBridgeFinite.productPairedDrift' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.RealNoiseCenteredBridgeFinite.productPairedSecond' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.RealNoiseCenteredBridgeFinite.centeredSignedNotAbsolute' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.RealNoiseCenteredBridgeFinite.rowVarianceFactor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.RealNoiseCenteredBridgeFinite.shiftSquareIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.RealNoiseCenteredBridgeFinite.equalRowIncludesDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2507",
+      "path": "computations/verification/verify_centered_weyl_packing.py",
+      "sha256": "1f8b1a17d68d5c136095a04f99cb6487760bb4be798c0badcd08742f41fa5caf",
+      "mode": "positive-normal-centered-1-verify_centered_weyl_packing",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\n  \"checks\": {\n    \"bare_clock_on_literal_tent_negative_control\": 4,\n    \"both_finite_frame_inequalities\": 128,\n    \"exact_third_root_torus_second_and_fourth_moments\": 4,\n    \"exact_tracefree_unitary_generators\": 8,\n    \"exact_translated_frame_rank_lower\": 128,\n    \"explicit_matrix_frame_vs_Weyl_scalar_split\": 128,\n    \"full_contact_vs_centered_marked_power\": 280,\n    \"genuine_exponential_unitary_tangent\": 96,\n    \"physical_scalar_completely_removed\": 8,\n    \"profile_preserves_positive_density_lower\": 4,\n    \"real_centered_covariance_ensemble_derivative_norm\": 32,\n    \"resolved_window_whole_Gram_floor\": 24,\n    \"self_dual_finite_Moyal_normalization\": 8,\n    \"whole_eigenbasis_centered_uncertainty\": 16\n  },\n  \"scope\": \"finite actual Hilbert-space objects and nonnative negative matrices only\",\n  \"total\": 868\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2507",
+      "path": "computations/verification/verify_centered_weyl_packing.py",
+      "sha256": "1f8b1a17d68d5c136095a04f99cb6487760bb4be798c0badcd08742f41fa5caf",
+      "mode": "positive-repeat-centered-1-verify_centered_weyl_packing",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\n  \"checks\": {\n    \"bare_clock_on_literal_tent_negative_control\": 4,\n    \"both_finite_frame_inequalities\": 128,\n    \"exact_third_root_torus_second_and_fourth_moments\": 4,\n    \"exact_tracefree_unitary_generators\": 8,\n    \"exact_translated_frame_rank_lower\": 128,\n    \"explicit_matrix_frame_vs_Weyl_scalar_split\": 128,\n    \"full_contact_vs_centered_marked_power\": 280,\n    \"genuine_exponential_unitary_tangent\": 96,\n    \"physical_scalar_completely_removed\": 8,\n    \"profile_preserves_positive_density_lower\": 4,\n    \"real_centered_covariance_ensemble_derivative_norm\": 32,\n    \"resolved_window_whole_Gram_floor\": 24,\n    \"self_dual_finite_Moyal_normalization\": 8,\n    \"whole_eigenbasis_centered_uncertainty\": 16\n  },\n  \"scope\": \"finite actual Hilbert-space objects and nonnative negative matrices only\",\n  \"total\": 868\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2507",
+      "path": "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/centered-1-verify_centered_weyl_packing-original-verify_centered_weyl_packing.py.txt",
+      "sha256": "1f8b1a17d68d5c136095a04f99cb6487760bb4be798c0badcd08742f41fa5caf",
+      "mode": "original-normal-centered-1-verify_centered_weyl_packing",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "{\n  \"checks\": {\n    \"bare_clock_on_literal_tent_negative_control\": 4,\n    \"both_finite_frame_inequalities\": 128,\n    \"exact_third_root_torus_second_and_fourth_moments\": 4,\n    \"exact_tracefree_unitary_generators\": 8,\n    \"exact_translated_frame_rank_lower\": 128,\n    \"explicit_matrix_frame_vs_Weyl_scalar_split\": 128,\n    \"full_contact_vs_centered_marked_power\": 280,\n    \"genuine_exponential_unitary_tangent\": 96,\n    \"physical_scalar_completely_removed\": 8,\n    \"profile_preserves_positive_density_lower\": 4,\n    \"real_centered_covariance_ensemble_derivative_norm\": 32,\n    \"resolved_window_whole_Gram_floor\": 24,\n    \"self_dual_finite_Moyal_normalization\": 8,\n    \"whole_eigenbasis_centered_uncertainty\": 16\n  },\n  \"scope\": \"finite actual Hilbert-space objects and nonnative negative matrices only\",\n  \"total\": 868\n}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2507",
+      "path": "computations/verification/verify_centered_weyl_packing.py",
+      "sha256": "1f8b1a17d68d5c136095a04f99cb6487760bb4be798c0badcd08742f41fa5caf",
+      "mode": "optimizer-refusal-centered-1-verify_centered_weyl_packing-O",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_centered_weyl_packing.py\", line 3, in <module>\n    if not __debug__:raise RuntimeError('No optimized verifier mode.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: No optimized verifier mode.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2507",
+      "path": "computations/verification/verify_centered_weyl_packing.py",
+      "sha256": "1f8b1a17d68d5c136095a04f99cb6487760bb4be798c0badcd08742f41fa5caf",
+      "mode": "optimizer-refusal-centered-1-verify_centered_weyl_packing-OO",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_centered_weyl_packing.py\", line 3, in <module>\n    if not __debug__:raise RuntimeError('No optimized verifier mode.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: No optimized verifier mode.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2507",
+      "path": "computations/verification/verify_centered_weyl_packing.py",
+      "sha256": "1f8b1a17d68d5c136095a04f99cb6487760bb4be798c0badcd08742f41fa5caf",
+      "mode": "optimizer-refusal-centered-1-verify_centered_weyl_packing-env1",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_centered_weyl_packing.py\", line 3, in <module>\n    if not __debug__:raise RuntimeError('No optimized verifier mode.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: No optimized verifier mode.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2507",
+      "path": "computations/verification/verify_centered_weyl_packing.py",
+      "sha256": "1f8b1a17d68d5c136095a04f99cb6487760bb4be798c0badcd08742f41fa5caf",
+      "mode": "optimizer-refusal-centered-1-verify_centered_weyl_packing-env2",
+      "exit": 1,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_centered_weyl_packing.py\", line 3, in <module>\n    if not __debug__:raise RuntimeError('No optimized verifier mode.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: No optimized verifier mode.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2507",
+      "path": "formalization/Bgs/NativeCenteredWeylPackingFinite.lean",
+      "sha256": "ab1c277f03e08bd7e2797816b4b6404efcdb10303e651fcc64e3a2d0a41324b6",
+      "mode": "lean",
+      "exit": 0,
+      "status": "PASS",
+      "stdout": "'Bgs.NativeCenteredWeylPackingFinite.shiftSquares' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCenteredWeylPackingFinite.traceRankVariance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCenteredWeylPackingFinite.pointSquare' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeCenteredWeylPackingFinite.shiftedTwoFrame' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCenteredWeylPackingFinite.signedFourthOrientation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCenteredWeylPackingFinite.traceCentralDeficit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCenteredWeylPackingFinite.twoCenterDeficit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCenteredWeylPackingFinite.meanSecondEighth' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCenteredWeylPackingFinite.moyalTwoFactors' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    }
+  ]
+}

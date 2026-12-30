@@ -1,0 +1,94 @@
+[
+  {
+    "claim": "BGS-TRACE-2505",
+    "path": "computations/verification/verify_heated_diffraction_cone.py",
+    "sha256": "9d8c75dc2d0d87793af107d432ab6c5c657889dc8cff9be5ca1e420042f4384d",
+    "mode": "positive-normal-cone-1-verify_heated_diffraction_cone",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"counts\": {\n    \"atom_first_moment\": 15,\n    \"clock_cloud_factorization\": 15,\n    \"complex_cross_center_abel\": 140,\n    \"distinct_cloud_quantiles\": 20,\n    \"empirical_frequency_variation\": 240,\n    \"exact_forward_backward_cancellation\": 2210,\n    \"mandatory_dc_companion\": 5,\n    \"nonnegative_modulated_density\": 5,\n    \"positivity_margin\": 1,\n    \"quantile_fourier_discrepancy\": 160,\n    \"rooted_moment_energy_cauchy\": 228,\n    \"two_sided_atom_mass\": 30,\n    \"weighted_stage_diagonal\": 2210\n  },\n  \"scope\": \"finite atom/quantile/interference and time-selection controls; not asymptotic evidence\",\n  \"worst\": {\n    \"atom_mass\": 9.763978212617985e-07\n  }\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2505",
+    "path": "computations/verification/verify_heated_diffraction_cone.py",
+    "sha256": "9d8c75dc2d0d87793af107d432ab6c5c657889dc8cff9be5ca1e420042f4384d",
+    "mode": "positive-repeat-cone-1-verify_heated_diffraction_cone",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"counts\": {\n    \"atom_first_moment\": 15,\n    \"clock_cloud_factorization\": 15,\n    \"complex_cross_center_abel\": 140,\n    \"distinct_cloud_quantiles\": 20,\n    \"empirical_frequency_variation\": 240,\n    \"exact_forward_backward_cancellation\": 2210,\n    \"mandatory_dc_companion\": 5,\n    \"nonnegative_modulated_density\": 5,\n    \"positivity_margin\": 1,\n    \"quantile_fourier_discrepancy\": 160,\n    \"rooted_moment_energy_cauchy\": 228,\n    \"two_sided_atom_mass\": 30,\n    \"weighted_stage_diagonal\": 2210\n  },\n  \"scope\": \"finite atom/quantile/interference and time-selection controls; not asymptotic evidence\",\n  \"worst\": {\n    \"atom_mass\": 9.763978212617985e-07\n  }\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2505",
+    "path": "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/cone-1-verify_heated_diffraction_cone-original-verify_heated_diffraction_cone.py.txt",
+    "sha256": "ae42aea63c530c93de0f9995d1e4a8124223e8decc29c47f6f15e9d8f59c25e8",
+    "mode": "original-normal-cone-1-verify_heated_diffraction_cone",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"counts\": {\n    \"atom_first_moment\": 15,\n    \"clock_cloud_factorization\": 15,\n    \"complex_cross_center_abel\": 140,\n    \"distinct_cloud_quantiles\": 20,\n    \"empirical_frequency_variation\": 240,\n    \"exact_forward_backward_cancellation\": 2210,\n    \"mandatory_dc_companion\": 5,\n    \"nonnegative_modulated_density\": 5,\n    \"positivity_margin\": 1,\n    \"quantile_fourier_discrepancy\": 160,\n    \"rooted_moment_energy_cauchy\": 228,\n    \"two_sided_atom_mass\": 30,\n    \"weighted_stage_diagonal\": 2210\n  },\n  \"scope\": \"finite atom/quantile/interference and time-selection controls; not asymptotic evidence\",\n  \"worst\": {\n    \"atom_mass\": 9.763978212617985e-07\n  }\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2505",
+    "path": "computations/verification/verify_heated_diffraction_cone.py",
+    "sha256": "9d8c75dc2d0d87793af107d432ab6c5c657889dc8cff9be5ca1e420042f4384d",
+    "mode": "optimizer-refusal-cone-1-verify_heated_diffraction_cone-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_heated_diffraction_cone.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2505",
+    "path": "computations/verification/verify_heated_diffraction_cone.py",
+    "sha256": "9d8c75dc2d0d87793af107d432ab6c5c657889dc8cff9be5ca1e420042f4384d",
+    "mode": "optimizer-refusal-cone-1-verify_heated_diffraction_cone-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_heated_diffraction_cone.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2505",
+    "path": "computations/verification/verify_heated_diffraction_cone.py",
+    "sha256": "9d8c75dc2d0d87793af107d432ab6c5c657889dc8cff9be5ca1e420042f4384d",
+    "mode": "optimizer-refusal-cone-1-verify_heated_diffraction_cone-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_heated_diffraction_cone.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2505",
+    "path": "computations/verification/verify_heated_diffraction_cone.py",
+    "sha256": "9d8c75dc2d0d87793af107d432ab6c5c657889dc8cff9be5ca1e420042f4384d",
+    "mode": "optimizer-refusal-cone-1-verify_heated_diffraction_cone-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_heated_diffraction_cone.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2505",
+    "path": "formalization/Bgs/HeatedDiffractionConeFinite.lean",
+    "sha256": "ef14e80ac778a5a00afc03217c3c875bd43caf8795aeb63fcc98b8c515f6a701",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2505",
+    "path": "formalization/Bgs/HeatedDiffractionConeFinite.lean",
+    "sha256": "ef14e80ac778a5a00afc03217c3c875bd43caf8795aeb63fcc98b8c515f6a701",
+    "mode": "lean-axiom-probe",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.HeatedDiffractionConeFinite.component_le_total' depends on axioms: [propext, Quot.sound]\n'Bgs.HeatedDiffractionConeFinite.critical_threshold_guard' depends on axioms: [propext, Quot.sound]\n'Bgs.HeatedDiffractionConeFinite.forward_backward_cancellation' depends on axioms: [propext, Quot.sound]\n'Bgs.HeatedDiffractionConeFinite.guarded_frequency_bins' depends on axioms: [propext, Quot.sound]\n'Bgs.HeatedDiffractionConeFinite.puncture_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.HeatedDiffractionConeFinite.reverse_increment' depends on axioms: [propext, Quot.sound]\n'Bgs.HeatedDiffractionConeFinite.selected_time_bound' depends on axioms: [propext, Quot.sound]\n",
+    "stderr": "",
+    "exact_appended_probe": "#print axioms Bgs.HeatedDiffractionConeFinite.component_le_total\n#print axioms Bgs.HeatedDiffractionConeFinite.critical_threshold_guard\n#print axioms Bgs.HeatedDiffractionConeFinite.forward_backward_cancellation\n#print axioms Bgs.HeatedDiffractionConeFinite.guarded_frequency_bins\n#print axioms Bgs.HeatedDiffractionConeFinite.puncture_mirror\n#print axioms Bgs.HeatedDiffractionConeFinite.reverse_increment\n#print axioms Bgs.HeatedDiffractionConeFinite.selected_time_bound\n",
+    "probe_sha256": "c5a90b943167c0954ab69c8b2ef503d60388edff473c97d5b9c78b0ec5163977"
+  }
+]

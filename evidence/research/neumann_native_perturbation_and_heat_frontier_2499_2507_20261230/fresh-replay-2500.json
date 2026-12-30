@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2500",
+    "path": "computations/verification/verify_true_unitary_centered_row_bridge.py",
+    "sha256": "136b07b366f07514a57d22bbeb6d5f6ec72ff9ebaf9d8e7af479c9a8c26972b6",
+    "mode": "positive-normal-unitary-1-verify_true_unitary_centered_row_bridge",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"antipodal-and-periodic-pair-phases\": 2280,\n    \"averaged-positive-resolution\": 6,\n    \"centered-magnitude-not-absolute-first-moment\": 6,\n    \"clustered-coherent-curvature-expectation\": 20,\n    \"conditional-product-first-marginals\": 2280,\n    \"conditional-product-is-literal-canonical-even-on-diagonal\": 258,\n    \"every-source-row-chord-square\": 258,\n    \"every-source-row-signed-chord\": 258,\n    \"exact-9x9-product-cubature-operator-variance\": 2,\n    \"exact-signed-coboundary\": 6,\n    \"finite-row-microscopic-second-bound\": 2,\n    \"gauge-preserves-trace\": 258,\n    \"overlap-columns\": 258,\n    \"overlap-rows\": 258,\n    \"pinching-reversal-mass-floor\": 20,\n    \"positive-Gram\": 76,\n    \"real-recurrent-curvature-strictly-negative\": 3,\n    \"scalar-phase-gauge-orders-must-coincide\": 1,\n    \"static-not-resampled-mean-square\": 6,\n    \"synthesis-Gram-frame-divisor\": 76,\n    \"trace-true-second-derivative-numerical\": 600,\n    \"unitary-Taylor-with-global-constant\": 258,\n    \"variance-operator-from-native-coherent-Gram-envelope\": 6,\n    \"wrong-gauge-order-falsified\": 5\n  },\n  \"construction\": \"genuine static Hermitian matrix; cubature, source overlap rows, pair Fourier, finite derivative\",\n  \"max_errors\": {\n    \"antipodal-and-periodic-pair-phases\": 2.8509429925972136e-14,\n    \"averaged-positive-resolution\": 1.4433026306094888e-15,\n    \"clustered-coherent-curvature-expectation\": 8.526512829121202e-14,\n    \"conditional-product-first-marginals\": 8.239936510889834e-17,\n    \"conditional-product-is-literal-canonical-even-on-diagonal\": 3.2862601528904615e-14,\n    \"every-source-row-chord-square\": 6.852157730108388e-17,\n    \"every-source-row-signed-chord\": 3.022036560693217e-15,\n    \"exact-9x9-product-cubature-operator-variance\": 3.3306690807376563e-16,\n    \"exact-signed-coboundary\": 9.714616923621665e-17,\n    \"gauge-preserves-trace\": 3.7682219008410606e-15,\n    \"overlap-columns\": 3.885780586188048e-15,\n    \"overlap-rows\": 3.885780586188048e-15,\n    \"static-not-resampled-mean-square\": 1.2212698972629144e-15,\n    \"synthesis-Gram-frame-divisor\": 1.3877787807814457e-16,\n    \"trace-true-second-derivative-numerical\": 8.840363642015348e-06\n  },\n  \"status\": \"PASS\",\n  \"total\": 7201\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2500",
+    "path": "computations/verification/verify_true_unitary_centered_row_bridge.py",
+    "sha256": "136b07b366f07514a57d22bbeb6d5f6ec72ff9ebaf9d8e7af479c9a8c26972b6",
+    "mode": "positive-repeat-unitary-1-verify_true_unitary_centered_row_bridge",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"antipodal-and-periodic-pair-phases\": 2280,\n    \"averaged-positive-resolution\": 6,\n    \"centered-magnitude-not-absolute-first-moment\": 6,\n    \"clustered-coherent-curvature-expectation\": 20,\n    \"conditional-product-first-marginals\": 2280,\n    \"conditional-product-is-literal-canonical-even-on-diagonal\": 258,\n    \"every-source-row-chord-square\": 258,\n    \"every-source-row-signed-chord\": 258,\n    \"exact-9x9-product-cubature-operator-variance\": 2,\n    \"exact-signed-coboundary\": 6,\n    \"finite-row-microscopic-second-bound\": 2,\n    \"gauge-preserves-trace\": 258,\n    \"overlap-columns\": 258,\n    \"overlap-rows\": 258,\n    \"pinching-reversal-mass-floor\": 20,\n    \"positive-Gram\": 76,\n    \"real-recurrent-curvature-strictly-negative\": 3,\n    \"scalar-phase-gauge-orders-must-coincide\": 1,\n    \"static-not-resampled-mean-square\": 6,\n    \"synthesis-Gram-frame-divisor\": 76,\n    \"trace-true-second-derivative-numerical\": 600,\n    \"unitary-Taylor-with-global-constant\": 258,\n    \"variance-operator-from-native-coherent-Gram-envelope\": 6,\n    \"wrong-gauge-order-falsified\": 5\n  },\n  \"construction\": \"genuine static Hermitian matrix; cubature, source overlap rows, pair Fourier, finite derivative\",\n  \"max_errors\": {\n    \"antipodal-and-periodic-pair-phases\": 2.8509429925972136e-14,\n    \"averaged-positive-resolution\": 1.4433026306094888e-15,\n    \"clustered-coherent-curvature-expectation\": 8.526512829121202e-14,\n    \"conditional-product-first-marginals\": 8.239936510889834e-17,\n    \"conditional-product-is-literal-canonical-even-on-diagonal\": 3.2862601528904615e-14,\n    \"every-source-row-chord-square\": 6.852157730108388e-17,\n    \"every-source-row-signed-chord\": 3.022036560693217e-15,\n    \"exact-9x9-product-cubature-operator-variance\": 3.3306690807376563e-16,\n    \"exact-signed-coboundary\": 9.714616923621665e-17,\n    \"gauge-preserves-trace\": 3.7682219008410606e-15,\n    \"overlap-columns\": 3.885780586188048e-15,\n    \"overlap-rows\": 3.885780586188048e-15,\n    \"static-not-resampled-mean-square\": 1.2212698972629144e-15,\n    \"synthesis-Gram-frame-divisor\": 1.3877787807814457e-16,\n    \"trace-true-second-derivative-numerical\": 8.840363642015348e-06\n  },\n  \"status\": \"PASS\",\n  \"total\": 7201\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2500",
+    "path": "evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/packets/unitary-1-verify_true_unitary_centered_row_bridge-original-verify_true_unitary_centered_row_bridge.py.txt",
+    "sha256": "c4c2d23bd39a2e7819d2d5e0fb777eb96b7d8c720d4a073ad05aebc5f460525a",
+    "mode": "original-normal-unitary-1-verify_true_unitary_centered_row_bridge",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"antipodal-and-periodic-pair-phases\": 2280,\n    \"averaged-positive-resolution\": 6,\n    \"centered-magnitude-not-absolute-first-moment\": 6,\n    \"clustered-coherent-curvature-expectation\": 20,\n    \"conditional-product-first-marginals\": 2280,\n    \"conditional-product-is-literal-canonical-even-on-diagonal\": 258,\n    \"every-source-row-chord-square\": 258,\n    \"every-source-row-signed-chord\": 258,\n    \"exact-9x9-product-cubature-operator-variance\": 2,\n    \"exact-signed-coboundary\": 6,\n    \"finite-row-microscopic-second-bound\": 2,\n    \"gauge-preserves-trace\": 258,\n    \"overlap-columns\": 258,\n    \"overlap-rows\": 258,\n    \"pinching-reversal-mass-floor\": 20,\n    \"positive-Gram\": 76,\n    \"real-recurrent-curvature-strictly-negative\": 3,\n    \"scalar-phase-gauge-orders-must-coincide\": 1,\n    \"static-not-resampled-mean-square\": 6,\n    \"synthesis-Gram-frame-divisor\": 76,\n    \"trace-true-second-derivative-numerical\": 600,\n    \"unitary-Taylor-with-global-constant\": 258,\n    \"variance-operator-from-native-coherent-Gram-envelope\": 6,\n    \"wrong-gauge-order-falsified\": 5\n  },\n  \"construction\": \"genuine static Hermitian matrix; cubature, source overlap rows, pair Fourier, finite derivative\",\n  \"max_errors\": {\n    \"antipodal-and-periodic-pair-phases\": 2.8509429925972136e-14,\n    \"averaged-positive-resolution\": 1.4433026306094888e-15,\n    \"clustered-coherent-curvature-expectation\": 8.526512829121202e-14,\n    \"conditional-product-first-marginals\": 8.239936510889834e-17,\n    \"conditional-product-is-literal-canonical-even-on-diagonal\": 3.2862601528904615e-14,\n    \"every-source-row-chord-square\": 6.852157730108388e-17,\n    \"every-source-row-signed-chord\": 3.022036560693217e-15,\n    \"exact-9x9-product-cubature-operator-variance\": 3.3306690807376563e-16,\n    \"exact-signed-coboundary\": 9.714616923621665e-17,\n    \"gauge-preserves-trace\": 3.7682219008410606e-15,\n    \"overlap-columns\": 3.885780586188048e-15,\n    \"overlap-rows\": 3.885780586188048e-15,\n    \"static-not-resampled-mean-square\": 1.2212698972629144e-15,\n    \"synthesis-Gram-frame-divisor\": 1.3877787807814457e-16,\n    \"trace-true-second-derivative-numerical\": 8.840363642015348e-06\n  },\n  \"status\": \"PASS\",\n  \"total\": 7201\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2500",
+    "path": "computations/verification/verify_true_unitary_centered_row_bridge.py",
+    "sha256": "136b07b366f07514a57d22bbeb6d5f6ec72ff9ebaf9d8e7af479c9a8c26972b6",
+    "mode": "optimizer-refusal-unitary-1-verify_true_unitary_centered_row_bridge-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_true_unitary_centered_row_bridge.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2500",
+    "path": "computations/verification/verify_true_unitary_centered_row_bridge.py",
+    "sha256": "136b07b366f07514a57d22bbeb6d5f6ec72ff9ebaf9d8e7af479c9a8c26972b6",
+    "mode": "optimizer-refusal-unitary-1-verify_true_unitary_centered_row_bridge-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_true_unitary_centered_row_bridge.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2500",
+    "path": "computations/verification/verify_true_unitary_centered_row_bridge.py",
+    "sha256": "136b07b366f07514a57d22bbeb6d5f6ec72ff9ebaf9d8e7af479c9a8c26972b6",
+    "mode": "optimizer-refusal-unitary-1-verify_true_unitary_centered_row_bridge-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_true_unitary_centered_row_bridge.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2500",
+    "path": "computations/verification/verify_true_unitary_centered_row_bridge.py",
+    "sha256": "136b07b366f07514a57d22bbeb6d5f6ec72ff9ebaf9d8e7af479c9a8c26972b6",
+    "mode": "optimizer-refusal-unitary-1-verify_true_unitary_centered_row_bridge-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_true_unitary_centered_row_bridge.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2500",
+    "path": "formalization/Bgs/TrueUnitaryQuenchedGaborFinite.lean",
+    "sha256": "275c397a9595e00b8c5938dae317d34f9d9dddcf9dcf57d03361b89fed723215",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.TrueUnitaryQuenchedGaborFinite.twoShorePinching' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.TrueUnitaryQuenchedGaborFinite.complexMagnitudeCovariance' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.TrueUnitaryQuenchedGaborFinite.timeStaticVarianceThree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.TrueUnitaryQuenchedGaborFinite.recurrentPhaseFixt' does not depend on any axioms\n'Bgs.TrueUnitaryQuenchedGaborFinite.clusteredTwoCellTies' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.TrueUnitaryQuenchedGaborFinite.decomposeVectorVariance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.TrueUnitaryQuenchedGaborFinite.exactTowerDiv' depends on axioms: [propext, Quot.sound]\n'Bgs.TrueUnitaryQuenchedGaborFinite.weightedCanonicalTentSubinterval' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.TrueUnitaryQuenchedGaborFinite.twoGaussianCovVariance' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  }
+]

@@ -1,5 +1,28 @@
 # Theorem families and their limits
 
+## 2026-12-30: Native contact, noise transport, off-shell heat and law-level distinctions
+
+**BGS-TRACE-2499 (proved):** [Dense all-dates native contact transform and static holomorphic Gabor perturbation](../mathematics/fixed-map/registration_trace_2499.md). The native signed dense contact transform and the static complex Gaussian holomorphic echo preserve the weighted unbounded native band in the stated normalized sense. The independent all-dates label model and the real unitary perturbation are distinct. No value of the underlying native band or unheated Sine₂ law is inferred.
+
+**BGS-TRACE-2500 (proved):** [True real-unitary quenched transport and a mean-drift cluster countermodel](../mathematics/fixed-map/registration_trace_2500.md). With literal real static Gabor noise, short-time native spreading controls eigenangle transport, rooted weak statistics and variance in the stated sublogarithmic noise regime. Centered fluctuations do not control the mean of the unbounded trace band; a separate cluster comparator makes the distinction exact. No unconditional physical band preservation follows.
+
+**BGS-TRACE-2501 (proved):** [Unavoidable scalar capacity for synchronous native Planck contacts and centered Gram hierarchy](../mathematics/fixed-map/registration_trace_2501.md). For synchronous paired date tests the positive contact kernel splits into a scalar and a centered positive-semidefinite Gram component; the binomial hierarchy gives non-negligible lower factors at Planck capacity. TRACE2497 and TRACE2499 are protocol comparisons only, not inputs to this finite identity. Fine-label or asymmetric graph erasure does not transfer to these tests. No value for the native form factor is implied.
+
+**BGS-TRACE-2502 (proved):** [Adaptive off-shell realization of fixed-height determinant data by the complete unitary heat second moment](../mathematics/fixed-map/registration_trace_2502.md). Exact off-shell reciprocal heat identity for all finite-dimensional unitary starts, with reciprocity and classification of universal mixtures. In odd dimensions one scalar per chosen positive replica recovers the existing fixed-radii criterion of TRACE2420; the new part is its full-heat realization, not unheated identifiability. No native scalar evaluation is made.
+
+**BGS-TRACE-2503 (proved):** [Subharmonic order and quantitative finite Blaschke crystallization from a bounded off-shell detector](../mathematics/fixed-map/registration_trace_2503.md). Sharp finite endpoints for a two-height bounded functional, exact equality cases and dimension-uniform quantitative coupling to a clock under small detector defect. The estimates cover arbitrary finite Blaschke data at the stated radii, not saturation by the native map. Classical subharmonic ingredients have no priority claim.
+
+**BGS-TRACE-2504 (proved):** [Effective center transport and simultaneous native critical-code escape at a fixed clock](../mathematics/fixed-map/registration_trace_2504.md). On all unequal growing odd level pairs the true relative Gaussian critical code has an effective center unitary and simultaneous singular-value estimates at the stated clocks, with a specific raw clock-39 escape and explicit oscillator sampling. The earlier averaged return theorem is a comparison, not an input. No arbitrary-clock uniform escape or full spectral gap is asserted.
+
+**BGS-TRACE-2505 (proved):** [Deterministic diffraction defect cone with local uniform agreement at every positive Dyson time](../mathematics/fixed-map/registration_trace_2505.md). For a single deterministic native-short-trace-matching comparator array any locally finite nonnegative excess can be realized on the open positive clock axis at time zero while the expected finite positive Dyson-time diffraction agrees with the Sine₂ reference locally uniformly on compact positive times. No zero-frequency assertion or identification with native eigenvalues.
+
+**BGS-TRACE-2506 (proved):** [Conditional real-noise preservation of the unbounded native canonical statistic from source crowding](../mathematics/fixed-map/registration_trace_2506.md). The unbounded canonical band is stable in annealed mean and L1 for true static real native Gabor noise under the stated source-crowding inequality λC_N=o(log N). The required source condition is not established. No unconditional evaluation of the native signed band follows.
+
+**BGS-TRACE-2507 (proved):** [Native centered Planck contact: Weyl tangent energy, finite Heisenberg packing and recurring late bands](../mathematics/fixed-map/registration_trace_2507.md). The centered Planck component has a native Weyl tangent-energy contribution and finite-level simultaneous-clock packing constraints; the weighted nonzero-Weyl autocorrelation has a positive lower bound for every eigenstate. Recurring late-band consequences use the stated balanced phase-independence hypothesis. These effects do not evaluate the fixed-target unmarked Heisenberg form factor or assert jitter cancellation.
+
+Independent reviews: [evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230](../evidence/research/neumann_native_perturbation_and_heat_frontier_2499_2507_20261230/README.md).
+
+
 ## 2026-12-30: Reciprocal heat, sharp thresholds, contact erasure and native aperture returns
 
 **BGS-TRACE-2493 (proved):** [Universal reciprocal-clock heat cancellation and positive Green tomography](../mathematics/fixed-map/registration_trace_2493.md). Exact heat-schedule classification and cancellation of the full unitary second moment for exponentially weighted reciprocal clocks; the exceptional isolated clock is handled separately. Positive integer-copy Green scans read the common-root weak law at fixed Poisson width. The unchanged unheated compact-band signed statistic and native weak Sine₂ limit are not evaluated.
@@ -1820,7 +1843,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2435 registered claims: 2364 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2444 registered claims: 2373 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1987,7 +2010,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2325 claims)
+### TRACE family (2334 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4316,5 +4339,14 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2496` | **PROVED** | Superexponential conditioning barrier for universal compact-band signed heat filters |
 | `BGS-TRACE-2497` | **PROVED** | Clock-averaged erasure of prespecified asynchronous contact graphs in exact native Gabor pair words |
 | `BGS-TRACE-2498` | **PROVED** | Full untwirled native relative-aperture return and critical-code escape at all admissible apertures |
+| `BGS-TRACE-2499` | **PROVED** | Dense all-dates native contact transform and static holomorphic Gabor perturbation |
+| `BGS-TRACE-2500` | **PROVED** | True real-unitary quenched transport and a mean-drift cluster countermodel |
+| `BGS-TRACE-2501` | **PROVED** | Unavoidable scalar capacity for synchronous native Planck contacts and centered Gram hierarchy |
+| `BGS-TRACE-2502` | **PROVED** | Adaptive off-shell realization of fixed-height determinant data by the complete unitary heat second moment |
+| `BGS-TRACE-2503` | **PROVED** | Subharmonic order and quantitative finite Blaschke crystallization from a bounded off-shell detector |
+| `BGS-TRACE-2504` | **PROVED** | Effective center transport and simultaneous native critical-code escape at a fixed clock |
+| `BGS-TRACE-2505` | **PROVED** | Deterministic diffraction defect cone with local uniform agreement at every positive Dyson time |
+| `BGS-TRACE-2506` | **PROVED** | Conditional real-noise preservation of the unbounded native canonical statistic from source crowding |
+| `BGS-TRACE-2507` | **PROVED** | Native centered Planck contact: Weyl tangent energy, finite Heisenberg packing and recurring late bands |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
