@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "c39ecdb70bd3e423519ea7a22f3f0649d6c3de97acc7499610025a36e5e64c25",
+  "registry_sha256": "cb772b87b02b5809cd498ecdc8a69b9a61ee1b4711f1223eb0321add83331acb",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -120,6 +120,7 @@
     "manuscript/unified_sections/grothendieck_native_marked_two_port_2463.tex",
     "manuscript/unified_sections/grothendieck_native_all_odd_schur_triangular_2464_2465.tex",
     "manuscript/unified_sections/grothendieck_native_edge_polymer_fermionic_2466_2468.tex",
+    "manuscript/unified_sections/grothendieck_native_critical_eulerian_2469.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -187,15 +188,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2405,
-    "claim_sources": 2164,
-    "claims_with_prose_locator": 2266,
+    "claims": 2406,
+    "claim_sources": 2165,
+    "claims_with_prose_locator": 2267,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 56,
-    "claims_with_either_locator": 2405,
+    "claims_with_either_locator": 2406,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3376,
-    "topic_paths_without_direct_registered_claim": 1223
+    "maintained_topic_paths": 3378,
+    "topic_paths_without_direct_registered_claim": 1224
   },
   "claims": [
     {
@@ -3305,6 +3306,10 @@
         {
           "tex": "unified_sections/grothendieck_native_edge_polymer_fermionic_2466_2468.tex",
           "line": 91
+        },
+        {
+          "tex": "unified_sections/grothendieck_native_critical_eulerian_2469.tex",
+          "line": 9
         },
         {
           "tex": "unified_sections/three_block_unmarking.tex",
@@ -111880,6 +111885,52 @@
       ],
       "registered_boundary": "For the literal original physical unitary at sufficiently large odd dimensions, use the actual unconjugated transpose-product B_ij=U_ij U_ji from TRACE027, with operator norm tending to zero and flatness from TRACE2466. All simple two-vertex one-edge-each-direction connected graph activities can be removed from the full actual determinant ratio in L1 of the original common origin, even with arbitrary completing components. Exact Jacobi compressions, diagonal tightness, offdiagonal finite spectral feature truncation, bounded continuous separable approximation and signed bilinear cancellation control every fixed disjoint matching order; factorial tails are uniformly small. Unlike absolute dense deletion, total absolute two-cycle activity is only O(1); this is actual signed cancellation. Uniform bounded ratio transfers positive pin means and fixed translated ratio products without evaluating them. Does not extend to arbitrary cycles of length ≥3, remaining sparse/giant components, primitive W6 unmatched identification, Ward, J2 or weak BGS.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2469",
+      "state": "proved",
+      "title": "Actual signed common-origin deletion of every fixed critical Eulerian graph component by degree-one contraction and finite-rank completion polarization",
+      "source": "mathematics/fixed-map/registration_trace_2469.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_native_critical_eulerian_2469.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_native_critical_eulerian_2469.tex",
+          "line": 6
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-021",
+        "BGS-TRACE-027",
+        "BGS-TRACE-2466",
+        "BGS-TRACE-2468"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_native_critical_eulerian_2469_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_native_critical_eulerian_2469_20261230/finite_replay.json",
+        "evidence/research/grothendieck_native_critical_eulerian_2469_20261230/canonical_render.json",
+        "evidence/research/grothendieck_native_critical_eulerian_2469_20261230/README.md",
+        "computations/verification/verify_native_complete_edge_graph_polymer.py",
+        "evidence/research/grothendieck_native_critical_eulerian_2469_20261230/audits/2469-audit_all_fixed_critical_eulerian_component_signed_deletion.md",
+        "evidence/research/grothendieck_native_critical_eulerian_2469_20261230/packets/critical-eulerian-component-manifest/critical_component_adverse.txt",
+        "evidence/research/grothendieck_native_critical_eulerian_2469_20261230/packets/critical-eulerian-component-manifest/critical_component_checks.json",
+        "evidence/research/grothendieck_native_critical_eulerian_2469_20261230/packets/critical-eulerian-component-manifest/critical_component_checks_oo.json",
+        "evidence/research/grothendieck_native_critical_eulerian_2469_20261230/packets/critical-eulerian-component-manifest/critical_component_checks_opt.json",
+        "evidence/research/grothendieck_native_critical_eulerian_2469_20261230/packets/critical-eulerian-component-manifest/critical_component_lean.txt",
+        "evidence/research/grothendieck_native_critical_eulerian_2469_20261230/packets/critical-eulerian-component-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_critical_eulerian_component_deletion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCriticalEulerianComponentFinite.lean"
+      ],
+      "registered_boundary": "For the literal original physical unitary at sufficiently large odd dimensions, exact complete graph sign resummation and bounded finite-feature completion from TRACE2466/2468 allow actual common-origin L1 deletion of all connected Eulerian complete graph components of fixed support k at critical edge multiplicity m=2k−2, including loops, repeated edges and multiple cycles. A degree-one vertex exists; with distinct abstract endpoints its contraction is an ordinary U D_f U entry, averaged by the unitary Hilbert-Schmidt bound; with common endpoint it uses the true unconjugated transpose-product B_ij=U_ij U_ji operator norm from TRACE027. Bounded separable completion, collision deletion and factorial tails retain arbitrary other completing components. Combined with dense deletion one may remove every singleton and all m≥2k−2 components at any fixed support cutoff K, and an ordered non-effective sufficiently slowly diverging cutoff for prescribed ratio tests, not an unrestricted growing source family or explicit rate. This generalizes simple two-cycle EDGE graph deletion, not a primitive W6 orbit identification. Sparse components with m<2k−2 and giant supports, actual ratio value, Ward, signed J2 and BGS weak Sine2 remain open. No auxiliary ensemble or independent phase averaging.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -117017,6 +117068,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1351"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_all_fixed_critical_eulerian_component_signed_deletion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_all_fixed_degree_heisenberg_moving_line_poisson.md",
@@ -137869,6 +137927,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2468"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2469.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2469"
       ]
     },
     {

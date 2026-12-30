@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2405 registered claims; latest TRACE: BGS-TRACE-2468.**
-Proved at stated scope: 2334; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2406 registered claims; latest TRACE: BGS-TRACE-2469.**
+Proved at stated scope: 2335; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,7 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2469](mathematics/fixed-map/registration_trace_2469.md) | Actual signed common-origin deletion of every fixed critical Eulerian graph component by degree-one contraction and finite-rank completion polarization | proved |
 | [BGS-TRACE-2468](mathematics/fixed-map/registration_trace_2468.md) | Actual signed common-origin deletion of all simple two-cycle connected components by finite-rank completion polarization | proved |
 | [BGS-TRACE-2467](mathematics/fixed-map/registration_trace_2467.md) | Rank-uniform fermionic occupation compression gap and simultaneous raw secular mixing in the actual physical coordinate map | proved |
 | [BGS-TRACE-2466](mathematics/fixed-map/registration_trace_2466.md) | Complete directed edge graph fermionic sign determinant and compression-completed deletion of dense small-support connected components in the actual positive ratio | proved |
@@ -143,7 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2456](mathematics/fixed-map/registration_trace_2456.md) | Actual lossless all-time coherent history reversibility and sharp multi-shore frame duality | proved |
 | [BGS-TRACE-2455](mathematics/fixed-map/registration_trace_2455.md) | Actual dimension echo forces full auxiliary Schur partition condensation | proved |
 | [BGS-TRACE-2454](mathematics/fixed-map/registration_trace_2454.md) | Actual dimension-rotation analytic secular compactification and fixed-radius determinant moment explosion | proved |
-| [BGS-TRACE-2453](mathematics/fixed-map/registration_trace_2453.md) | Exact all-order factorial balanced Fourier observables lie in finite-hole fermionic sectors with auxiliary reflection relaxation | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

@@ -1,0 +1,38 @@
+{
+  "claim_title": "Actual signed deletion of every fixed critical Eulerian component by degree-one contraction and finite-rank completion polarization",
+  "dependencies": {
+    "TRACE027": "f416491de095ad15c8ef8918d706b81685edc967a06402b1c50f76012aeb60a0",
+    "complete_edge_graph": "c88c21662a80dc811cb13eef25b85494f5e130b93953fae05ca8f5c8bf5132af",
+    "shared_finite_helper": "fa2ded294380aecd028da54719460eaf117a46ad8103244470738b21c42d038e",
+    "simple_two_cycle": "7ecdbb74d3a3c077b7b624c4f5083908ac695bc1329fe171b7788cf965f754b3"
+  },
+  "exact_adverse_diagnostics": 15,
+  "files": {
+    "NativeCriticalEulerianComponentFinite.lean": "e0619cfad46d2a10a85333b9b12b45064cf0f6c3b240f20fa89f6cc16e64534e",
+    "critical_component_adverse.txt": "213e47eaae59e9e2521bc4e8473d792b7e3a1c9c2a850dcfbb1cf2a97be05a2d",
+    "critical_component_checks.json": "c70b2a5cb1fb22044155dd4c72e25a23c13326df40c9e5b852298d47e7aa0403",
+    "critical_component_checks_oo.json": "c70b2a5cb1fb22044155dd4c72e25a23c13326df40c9e5b852298d47e7aa0403",
+    "critical_component_checks_opt.json": "c70b2a5cb1fb22044155dd4c72e25a23c13326df40c9e5b852298d47e7aa0403",
+    "critical_component_lean.txt": "7acbb375877eef1e54c5b40b1743fcd585e8701de47ce825026b39986b2da261",
+    "native_all_fixed_critical_eulerian_component_signed_deletion.md": "1b81e08ac0bbf8bbb919c435fd380f00850792cd14a4fca82f66e21ff0edf9b4",
+    "verify_native_critical_eulerian_component_deletion.py": "c452eb9b2cebec7a23a2004ee4623d465b0f408bdb0525f49bb1fb49e6c3bea8"
+  },
+  "finite_counts": {
+    "critical_graphs": 230,
+    "degree_one_distinct": 396,
+    "degree_one_same": 116,
+    "exact_contractions": 8,
+    "exact_relabelings": 18,
+    "finite_norm_inequalities": 40,
+    "loop_graphs": 162,
+    "multiple_edge_graphs": 60
+  },
+  "independent_review": {
+    "path": "groth-next/audit_all_fixed_critical_eulerian_component_signed_deletion.md",
+    "sha256": "7251f1fffbdb0e973d84d75a24057c8c5a613d260e87280320373c2e25e7ffa6"
+  },
+  "lean": "4.33.1 7 finite combinatorial/rational kernels; only propext Classical.choice Quot.sound",
+  "normal_O_OO_identical": true,
+  "scope": "Physical L1 original-origin actual signed deletion of complete critical components m=2k\u22122 on fixed support cutoff and ordered slowly growing extension; no sparse/giant remainder value or BGS closure.",
+  "source": "native_all_fixed_critical_eulerian_component_signed_deletion.md"
+}

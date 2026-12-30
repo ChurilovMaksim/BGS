@@ -1,5 +1,12 @@
 # Theorem families and their limits
 
+## 2026-12-30: Actual full fixed critical Eulerian component signed deletion
+
+- **BGS-TRACE-2469 (proved):** [Actual signed common-origin deletion of every fixed critical Eulerian graph component by degree-one contraction and finite-rank completion polarization](../mathematics/fixed-map/registration_trace_2469.md). For the literal original physical unitary at sufficiently large odd dimensions, exact complete graph sign resummation and bounded finite-feature completion from TRACE2466/2468 allow actual common-origin L1 deletion of all connected Eulerian complete graph components of fixed support k at critical edge multiplicity m=2k−2, including loops, repeated edges and multiple cycles. A degree-one vertex exists; with distinct abstract endpoints its contraction is an ordinary U D_f U entry, averaged by the unitary Hilbert-Schmidt bound; with common endpoint it uses the true unconjugated transpose-product B_ij=U_ij U_ji operator norm from TRACE027. Bounded separable completion, collision deletion and factorial tails retain arbitrary other completing components. Combined with dense deletion one may remove every singleton and all m≥2k−2 components at any fixed support cutoff K, and an ordered non-effective sufficiently slowly diverging cutoff for prescribed ratio tests, not an unrestricted growing source family or explicit rate. This generalizes simple two-cycle EDGE graph deletion, not a primitive W6 orbit identification. Sparse components with m<2k−2 and giant supports, actual ratio value, Ward, signed J2 and BGS weak Sine2 remain open. No auxiliary ensemble or independent phase averaging.
+
+Independent reviews: [evidence/research/grothendieck_native_critical_eulerian_2469_20261230](../evidence/research/grothendieck_native_critical_eulerian_2469_20261230/README.md).
+
+
 ## 2026-12-30: Actual physical edge graph polymer deletion and measured all-rank fermionic mixing
 
 - **BGS-TRACE-2466 (proved):** [Complete directed edge graph fermionic sign determinant and compression-completed deletion of dense small-support connected components in the actual positive ratio](../mathematics/fixed-map/registration_trace_2466.md). For the literal original physical unitary in its position basis along sufficiently large odd dimensions, exact formal directed edge graph coefficients of the numerator/reciprocal determinant ratio are c(M) det(I−T P_M) for every balanced graph, absorb every fermionic reconnection sign, and factor by true connected components. A finite alternating inclusion-exclusion using bounded actual complement compression ratios deletes whole bad components uniformly at the physical pin, with sup error at most e^a(exp epsilon_N−1), without absolute convergence of the whole graph series. Native flatness makes dense connected components of support k≤κ log N/loglog N, edge multiplicity ≥2k−1, negligible for κ<1/2; also support k≤N^δ, edge multiplicity ≥ceil((2+η)k), δ<η/[2(1+η)]. All other components retained irrespective of size or coherence. No deletion/evaluation of remaining sparse or giant connected graphs, no identification with primitive W6 orbit partition, no actual signed J2, Ward, unmeasured BGS or common-origin weak Sine2 conclusion. Self-contained MacMahon cycle coefficient with contextual credit.
@@ -1696,7 +1703,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2405 registered claims: 2334 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2406 registered claims: 2335 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1863,7 +1870,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2295 claims)
+### TRACE family (2296 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4162,5 +4169,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2466` | **PROVED** | Complete directed edge graph fermionic sign determinant and compression-completed deletion of dense small-support connected components in the actual positive ratio |
 | `BGS-TRACE-2467` | **PROVED** | Rank-uniform fermionic occupation compression gap and simultaneous raw secular mixing in the actual physical coordinate map |
 | `BGS-TRACE-2468` | **PROVED** | Actual signed common-origin deletion of all simple two-cycle connected components by finite-rank completion polarization |
+| `BGS-TRACE-2469` | **PROVED** | Actual signed common-origin deletion of every fixed critical Eulerian graph component by degree-one contraction and finite-rank completion polarization |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

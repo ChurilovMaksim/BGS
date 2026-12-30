@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3376 maintained proof notes; 10 topic views; 2405 core claim IDs.**
+**3378 maintained proof notes; 10 topic views; 2406 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2334 |
+| proved | 2335 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3174 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3176 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -619,6 +619,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Complete arithmetic localization of the discarded primitive negative rotation interference at the unmodified pin](../mathematics/fixed-map/native_all_divisor_discarded_primitive_rotation_partition.md) | Consult proof and full ledger |
 | [All-energy angular Husimi spectral escape and portable critical-curve extension](../mathematics/fixed-map/native_all_energy_critical_angular_husimi_blowup_spectral_arc_escape.md) | `BGS-TRACE-1388` (proved) |
 | [Actual critical-rail overlap and classical energy conditional transition compact singular gap](../mathematics/fixed-map/native_all_energy_kick_eigenbasis_overlap_and_classical_energy_singular_gap.md) | `BGS-TRACE-1351` (proved) |
+| [Actual signed deletion of every fixed critical Eulerian component by degree-one contraction and finite-rank completion polarization](../mathematics/fixed-map/native_all_fixed_critical_eulerian_component_signed_deletion.md) | Consult proof and full ledger |
 | [All fixed tensor degrees: complete native closed-history moving-line Poisson point processes at Heisenberg time](../mathematics/fixed-map/native_all_fixed_degree_heisenberg_moving_line_poisson.md) | Consult proof and full ledger |
 | [All fixed-degree exact stationary quantum gap and rigidity of independently clocked signed endpoints](../mathematics/fixed-map/native_all_fixed_degree_stationary_gap_and_independent_pair_clock_rigidity.md) | `BGS-TRACE-1298` (proved) |
 | [All fixed arithmetic lags, including low innovations: time-dependent joint signed deletion by subset-marginal augmentation and interior compactness](../mathematics/fixed-map/native_all_fixed_lag_joint_arithmetic_subset_marginal_growth.md) | `BGS-TRACE-1204` (proved) |
@@ -3114,6 +3115,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2466: Complete directed edge graph fermionic sign determinant and compression-completed deletion of dense small-support connected components in the actual positive ratio](../mathematics/fixed-map/registration_trace_2466.md) | `BGS-TRACE-2466` (proved) |
 | [BGS-TRACE-2467: Rank-uniform fermionic occupation compression gap and simultaneous raw secular mixing in the actual physical coordinate map](../mathematics/fixed-map/registration_trace_2467.md) | `BGS-TRACE-2467` (proved) |
 | [BGS-TRACE-2468: Actual signed common-origin deletion of all simple two-cycle connected components by finite-rank completion polarization](../mathematics/fixed-map/registration_trace_2468.md) | `BGS-TRACE-2468` (proved) |
+| [BGS-TRACE-2469: Actual signed common-origin deletion of every fixed critical Eulerian graph component by degree-one contraction and finite-rank completion polarization](../mathematics/fixed-map/registration_trace_2469.md) | `BGS-TRACE-2469` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |
