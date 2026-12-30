@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2284 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2347.**
-Доказано в заявленном объёме: 2213; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2323 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2386.**
+Доказано в заявленном объёме: 2252; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
-| [BGS-TRACE-2347](mathematics/fixed-map/registration_trace_2347.md) | Relative Bell-loop control and a square-root block-count crossover at prescribed Heisenberg clocks | proved |
-| [BGS-TRACE-2346](mathematics/fixed-map/registration_trace_2346.md) | Uniform all-order physical balanced-calendar determinant and controlled even expansion | proved |
-| [BGS-TRACE-2345](mathematics/fixed-map/registration_trace_2345.md) | Balanced physical multi-anchor sewing, extensive Fejer offshifts and full Abel-energy identity | proved |
-| [BGS-TRACE-2344](mathematics/fixed-map/registration_trace_2344.md) | Combined periodic and sparse-certificate signed deletion covers all shared near-logarithmic categorical tracks | proved |
-| [BGS-TRACE-2343](mathematics/fixed-map/registration_trace_2343.md) | Full lifted Choi frame and growing-order disjoint relative-alignment intersections | proved |
-| [BGS-TRACE-2342](mathematics/fixed-map/registration_trace_2342.md) | Sparse local certificate all-relative alignment pair union with arbitrary certificate overlaps | proved |
-| [BGS-TRACE-2341](mathematics/fixed-map/registration_trace_2341.md) | Actual one-anchored full-other-cyclic common trajectory language signed union deletion | proved |
-| [BGS-TRACE-2340](mathematics/fixed-map/registration_trace_2340.md) | Uniform actual old lifted arbitrary moving-word renewal and half-expansion stability | proved |
-| [BGS-TRACE-2339](mathematics/fixed-map/registration_trace_2339.md) | Actual unbalanced bipartite collision channels and overlapping shifted pair constraints by Choi dimension imbalance | proved |
-| [BGS-TRACE-2338](mathematics/fixed-map/registration_trace_2338.md) | Actual weighted triple adjacency sewing and disjoint two-shift pair intersection suppression | proved |
-| [BGS-TRACE-2337](mathematics/fixed-map/registration_trace_2337.md) | Actual unchanged explicit lossless synchronized pair scalar calibration at logarithmic duration | proved |
-| [BGS-TRACE-2336](mathematics/fixed-map/registration_trace_2336.md) | General analytic measured-channel gap scope, exact coherent defect identity and weak-measurement Dirichlet consequence | proved |
-| [BGS-TRACE-2335](mathematics/fixed-map/registration_trace_2335.md) | Actual old corrected geometric adjacency pair scalar survival and distinct-geometric aligned cancellation | proved |
-| [BGS-TRACE-2334](mathematics/fixed-map/registration_trace_2334.md) | Actual lossless measured collision channel uniformly depolarizes at logarithmic time in diamond and traceless HS norm | proved |
-| [BGS-TRACE-2333](mathematics/fixed-map/registration_trace_2333.md) | Actual lossless normalized collision channel approximates entanglement breaking at logarithmic time | proved |
-| [BGS-TRACE-2332](mathematics/fixed-map/registration_trace_2332.md) | Actual full partition sparse near-Hamming pair deletion and necessary far-label Abel interference | proved |
+| [BGS-TRACE-2386](mathematics/fixed-map/registration_trace_2386.md) | Exact passive decimated Abel datum pins the full sparse physical spectral flow but cannot be stably inverted | proved |
+| [BGS-TRACE-2385](mathematics/fixed-map/registration_trace_2385.md) | Full macro-tagged higher correlation defect cone with exact native short spectra | proved |
+| [BGS-TRACE-2384](mathematics/fixed-map/registration_trace_2384.md) | Separate positive and negative macro-tagged drift tails and conditional variance for joint one-origin limits | proved |
+| [BGS-TRACE-2383](mathematics/fixed-map/registration_trace_2383.md) | Full physical canonical current deficit and two-sided coupling stability at shrinking scales | proved |
+| [BGS-TRACE-2382](mathematics/fixed-map/registration_trace_2382.md) | Complete first-missing-order correlation cones and a sharp cubic Schur frontier under exact native-prefix comparisons | proved |
+| [BGS-TRACE-2381](mathematics/fixed-map/registration_trace_2381.md) | Shrinking central-charge bounds and the critical Gaussian envelope for actual fixed-kick signed Heisenberg traces | proved |
+| [BGS-TRACE-2380](mathematics/fixed-map/registration_trace_2380.md) | Complete positive-autocorrelation cone of quadratic defects at arbitrary stationary background and a strict pentagon obstruction | proved |
+| [BGS-TRACE-2379](mathematics/fixed-map/registration_trace_2379.md) | Full nonergodic secular law freedom under the exact native logarithmic spectrum, determinant and near-maximal band energy | proved |
+| [BGS-TRACE-2378](mathematics/fixed-map/registration_trace_2378.md) | One calibrated resonant Heisenberg scalar detects the full quadratic occupation defect and all punctured tests can miss it | proved |
+| [BGS-TRACE-2377](mathematics/fixed-map/registration_trace_2377.md) | Strict physical signed canonical charge cutoff from one-dimensional pressure and its small-charge curvature | proved |
+| [BGS-TRACE-2376](mathematics/fixed-map/registration_trace_2376.md) | Actual fixed-kick entropy upper spectrum for the complete signed coherent occupation charges | proved |
+| [BGS-TRACE-2375](mathematics/fixed-map/registration_trace_2375.md) | Complete joint one-origin classification of macroscopic origin, point process and invariant secular field | proved |
+| [BGS-TRACE-2374](mathematics/fixed-map/registration_trace_2374.md) | Complete conditional Jensen realization of unrestricted secular center-width laws under one uniform origin | proved |
+| [BGS-TRACE-2373](mathematics/fixed-map/registration_trace_2373.md) | Sharp sparse-label threshold at the unchanged native spectrum, preserving all clocks and complete hard registers | proved |
+| [BGS-TRACE-2372](mathematics/fixed-map/registration_trace_2372.md) | Conditional Jensen obstruction on the actual one-origin invariant secular drift beyond all analytic Cauchy projections | proved |
+| [BGS-TRACE-2371](mathematics/fixed-map/registration_trace_2371.md) | Exact unbiased inverse of an unconditional critical sewing readout with at most one calendar query per trial | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

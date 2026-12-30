@@ -1,0 +1,7 @@
+# Exact primary source and impact reconciliation
+
+All 179 earlier external contract records and their historical observations are retained. The newly admitted mathematical ingredient is Evgeny A. Poletsky, *Sequences of analytic disks*, arXiv:math/9207202v1 (10 July 1992), section 2, Theorem 2.1, printed pages 6–8. The 29-page primary PDF was read and independently hashed: f2fb6f80a3d06f3f8cf9073dd138568b0de1850e4ab8751beee811a486bff085. Its application is to global Jensen probabilities of compact support in a planar disk, with individual bounded holomorphic disk measures, not just convex combinations; the proof and first moments give convergent centers. Spectral realization, re-centering, boundary-limit treatment and all asserted native-prefix comparison facts are supplied by the packet and are not attributed to the classical source.
+
+For the previously pinned Parry–Pollicott volume EXT-PP-1990, the primary SMF edition supports pressure analyticity in Proposition 4.8 (printed p.58), first and second derivatives in Propositions 4.10–4.11 (printed pp.59–60), and positivity/strict convexity except for the coboundary class in Proposition 4.12 (printed p.61), with the established Anosov symbolic coding. TRACE2377 applies these only to the pressure estimator. No numerical variance or fixed-map universality is imported.
+
+The exact external-identity guard pins the additional full application record; all direct and transitive claim-impact sets were recalculated.

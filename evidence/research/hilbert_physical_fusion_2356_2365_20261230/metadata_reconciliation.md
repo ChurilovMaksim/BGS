@@ -1,0 +1,3 @@
+# Historical source and current impact reconciliation
+
+All 179 existing externally checked source identities and their archived observations are preserved. Recomputed the full transitive impact sets for the ten new rows. New primary mathematics is proved internally. Classical long-cycle convolution is already contracted through TRACE1023/1492. The references to Stanley, Bernardi and collaborators, Chen, Facchi--Lidar--Pascazio, Jex--Andersson--Chefles and Gour--Marvian--Spekkens are explicit priority comparisons, not new imported black boxes. TRACE2359 uses the previously registered maximal inequality through TRACE2355.

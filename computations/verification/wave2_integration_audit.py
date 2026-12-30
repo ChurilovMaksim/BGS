@@ -162,11 +162,20 @@ def check_external_epoch(root, epoch):
              'EXT-ETINGOF-2026-COMPACT', 'EXT-MILNE-2018-REDUCTIVE', 'EXT-BECKER-MOSHEIFF-2018-PERMUTATIONS', 'EXT-CP-2014', 'EXT-HLW-2006', 'EXT-BPR-QE', 'EXT-ZHU-2004-BIRKHOFF', 'EXT-AUDENAERT-2007', 'EXT-RUELLE-1976-GENERALIZED-ZETA', 'EXT-PP-1990-PRESSURE-DERIVATIVE', 'EXT-JUNGE-XU-2007', 'EXT-KRS-2009', 'EXT-DEWITT-DOLGOPYAT-ZHANG-2026', 'EXT-PEMANTLE-PERES-2014-DPP-CONCENTRATION', 'EXT-HOLCOMB-VALKO-2015-OVERCROWDING', 'EXT-KATO-ANALYTIC-EIGENBRANCHES', 'EXT-GREEN-TAO-2012-WEYL', 'EXT-CHUNG-2020-STATIONARY-SURFACE', 'EXT-FORRESTER-WARNAAR-2008-SELBERG', 'EXT-BRASCAMP-LIEB-1976-VARIANCE', 'EXT-BOBKOV-LEDOUX-2000-CONVEX-VARIANCE', 'EXT-RAVICHANDRAN-SRIVASTAVA-2019-MULTIPAVING', 'EXT-PP-1990-STATIONARY-CLT', 'EXT-DLMF-BESSEL-ZEROS-PRODUCT',
              'EXT-LI-SZE-2008-NUMERICAL-RANGE', 'EXT-MECKES-MECKES-2013-UNITARY-CONCENTRATION', 'EXT-RAINS-1998-UNITARY-TRACE-LIS', 'EXT-DIACONIS-SHAHSHAHANI-1994-UNITARY-TRACE', 'EXT-BROUWER-CLOSED-BALL', 'EXT-KONTOYIANNIS-HARREMOES-JOHNSON-2005-POISSON-ENTROPY', 'EXT-AGL-2000-CYCLIC-FACTOR', 'EXT-DLW-2007-S1-LIVSIC', 'EXT-DLMM-1985-SMOOTH-LIVSIC'}
     allowed.add('EXT-SOSHNIKOV-2000-FINITE-CUE-KERNEL')
+    # New exact reviewed secular-law source contracts, not a relaxation of the gate.
+    secular_pins = {'EXT-AIZENMAN-WARZEL-2015-STATIONARY-CAUCHY': '4eb426ef7428bf43b6be8c7ed3d608c096b37e3f53754746c170dc4b96ba0f04', 'EXT-CHHAIBI-NAJNUDEL-NIKEGHBALI-2014-MICROSCOPIC-CUE-ENTIRE': '1712af6a688dd8b55eccd2393a33c7ab7962330ccd0284102d7e569dc66413b9'}
+    # One reviewed individual analytic-disc approximation contract, pinned in full.
+    secular_pins['EXT-POLETSKY-1992-JENSEN-DISKS'] = 'e733610880cfccf5d4ae203cc9b17748bce1a2e26f4152a685c6d1b5a3453702'
+    allowed.update(secular_pins)
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')
     require(len(active)==len(rows) and set(active)==set(old)|allowed,
             'duplicate or undeclared external dependency')
+    for key,wanted in secular_pins.items():
+        rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
+        raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+        require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted secular-law contract differs: '+key)
     # Pin the complete newly admitted theorem application contracts, not only their IDs.
     # The mutable cache pointer is provenance, as for the historical contracts.
     for key, wanted in {

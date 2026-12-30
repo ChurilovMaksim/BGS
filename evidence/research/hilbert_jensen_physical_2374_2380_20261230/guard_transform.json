@@ -1,0 +1,115 @@
+{
+  "schema": "historical-exact-versus-maintained-assertion-guard-v2",
+  "policy_source": "computations/maintenance/assertion_policy.py",
+  "inserted_prologue": "if not __debug__:\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\n",
+  "entries": {
+    "computations/verification/independent_fixed_kick_pressure_curvature.py": {
+      "original": "evidence/research/hilbert_jensen_physical_2374_2380_20261230/original_verifiers/independent_fixed_kick_pressure_curvature.py",
+      "original_sha256": "6e37eadb80a5581e2d7a5f0ebcb6e546113d892eef75df63582657f7f319060f",
+      "maintained_sha256": "71a3597c6683299ea86fc6e5d794ca9a0061d7ae419ba239bfcefb51fb82f637",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 123,
+      "unchanged_prefix_sha256": "7f3f516def87f17cd11b81e58a9613645512c2c336a41f59914323bbd38dd950",
+      "unchanged_suffix_sha256": "3e4c72a69e09dd4352a9412434608fb32bd2567bdffc6f8ba0448021f3f3f44a",
+      "claims": [
+        "BGS-TRACE-2377"
+      ]
+    },
+    "computations/verification/independent_fixed_kick_signed_occupation.py": {
+      "original": "evidence/research/hilbert_jensen_physical_2374_2380_20261230/original_verifiers/independent_fixed_kick_signed_occupation.py",
+      "original_sha256": "cfc2bfe8110506f30a2d2f2a1cf734e8a9e240486150881b59ee4b777300d902",
+      "maintained_sha256": "a6bc69315a05f6caeb0be00249744ee7b6846cd5a393999135956a40842b8234",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 128,
+      "unchanged_prefix_sha256": "bad716e35f91d6fd14cba3165cc4773600e4f7ce18975c40cf5bf26f5726968b",
+      "unchanged_suffix_sha256": "885d73504305052abfaed491240fbe32ccb399eb94bcb653e51fe45b5483f497",
+      "claims": [
+        "BGS-TRACE-2376"
+      ]
+    },
+    "computations/verification/independent_resonant_origin_and_punctured_diffraction.py": {
+      "original": "evidence/research/hilbert_jensen_physical_2374_2380_20261230/original_verifiers/independent_resonant_origin_and_punctured_diffraction.py",
+      "original_sha256": "5e8e32dc13d68cf9e85a80111f859e497f68b9da23e6d33bfe8b0439a8c66dae",
+      "maintained_sha256": "c66bc6a630505f3bafe72e41aa8400a41f61625322ea92f03e4acb2817b8aa8b",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 124,
+      "unchanged_prefix_sha256": "c32015cd818214c5c4fae90fc3bd75dab8049f6ce52384df25b84d659b36549f",
+      "unchanged_suffix_sha256": "0db1f9c04548eaa2eb94bcf786564421736e037a1d24d86155b866509a17aa13",
+      "claims": [
+        "BGS-TRACE-2378"
+      ]
+    },
+    "computations/verification/verify_complete_conditional_jensen_realization.py": {
+      "original": "evidence/research/hilbert_jensen_physical_2374_2380_20261230/original_verifiers/verify_complete_conditional_jensen_realization.py",
+      "original_sha256": "591500c8a2d84bbb3946c2ed89554bc3c42bde0d16a9b8e89109d22f42a1c50e",
+      "maintained_sha256": "a6dfb91c8bf4e477a9ca6a42d5d88d254ac18b8ac83e120befe6e0236249c0df",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 88,
+      "unchanged_prefix_sha256": "3040becdea75acfbef99f54c7528edcf1f7341963d04374f219a827cf4638c71",
+      "unchanged_suffix_sha256": "a65a45270a7f57186d3701fb4bb11e3fba27e1be37f002c389aba8c71ab49018",
+      "claims": [
+        "BGS-TRACE-2374"
+      ]
+    },
+    "computations/verification/verify_complete_jensen_uniform.py": {
+      "original": "evidence/research/hilbert_jensen_physical_2374_2380_20261230/original_verifiers/verify_complete_jensen_uniform.py",
+      "original_sha256": "93783bd51c25103911896ef3565067469e42bdfe5be82e23d6e4a2251c32ed35",
+      "maintained_sha256": "2e99f1de2add589f1eec23e8fdb4d8c75300f68f0dd694ba69e81e5f1e125b96",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 103,
+      "unchanged_prefix_sha256": "0cf094df85c61dbdc90bc1e85b1ed387a9d206283ac5775c0695ecc3f6091762",
+      "unchanged_suffix_sha256": "57b878e8e154e0e2aef67f44bb0d76b93fb430050d0ed06954041029e96dcdd9",
+      "claims": [
+        "BGS-TRACE-2374"
+      ]
+    },
+    "computations/verification/verify_exact_native_prefix_full_joint_secular.py": {
+      "original": "evidence/research/hilbert_jensen_physical_2374_2380_20261230/original_verifiers/verify_exact_native_prefix_full_joint_secular.py",
+      "original_sha256": "7cfe3f56ec1b15a9b3ec3c9783515aa475084e49c68e71308699bacb286ccd4d",
+      "maintained_sha256": "95bbda989d9cf612225ea6f60854fecbf2574d4b1165af1e90cc716906335906",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 90,
+      "unchanged_prefix_sha256": "d66c6d2ba39ae3567170827f11a1c5a436a6df93419c862ad43f859f07991870",
+      "unchanged_suffix_sha256": "1e7cec8600825cc318b36b3516ba3134c3c983f5c562371a2d6ce239b83854f3",
+      "claims": [
+        "BGS-TRACE-2379"
+      ]
+    },
+    "computations/verification/verify_independent_arbitrary_macro_joint_secular.py": {
+      "original": "evidence/research/hilbert_jensen_physical_2374_2380_20261230/original_verifiers/verify_independent_arbitrary_macro_joint_secular.py",
+      "original_sha256": "6223c766e9178835b581c75c06d3479ea349c5b1bcdaf24e6d1b6f709a69c098",
+      "maintained_sha256": "4904059ac56f251571f4633313aa353d824ea1a324a83ab0aee134f4c2f9288c",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 92,
+      "unchanged_prefix_sha256": "d2d22572ffeb9a08c6875699df3037c604d3c14753769b168fa21388c63b5a58",
+      "unchanged_suffix_sha256": "c8a02d1d5d056fe8547d620e9541ba7c77881382acea7ce375ea5d62045bb464",
+      "claims": [
+        "BGS-TRACE-2375"
+      ]
+    },
+    "computations/verification/verify_native_complete_quadratic_defect_cone.py": {
+      "original": "evidence/research/hilbert_jensen_physical_2374_2380_20261230/original_verifiers/verify_native_complete_quadratic_defect_cone.py",
+      "original_sha256": "f5bc8f99f8c5c33467d5b94e7ccf3124a6b767954cb36718bce40f11a5dd1c4d",
+      "maintained_sha256": "e8ebd47b9cf926fa96d8771071eac990e0b2632f41b67723520415c0cc17d1b3",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 179,
+      "unchanged_prefix_sha256": "3a53090328edfcb145b7089c74260bc9f7d03f9000e736abe6e22da8979b0dd9",
+      "unchanged_suffix_sha256": "e393c3f4264044f1f3e0d29533238452b62c254e324291cacf1bba53c6043800",
+      "claims": [
+        "BGS-TRACE-2380"
+      ]
+    },
+    "computations/verification/verify_native_resonant_phase_cycle_detector.py": {
+      "original": "evidence/research/hilbert_jensen_physical_2374_2380_20261230/original_verifiers/verify_native_resonant_phase_cycle_detector.py",
+      "original_sha256": "6b7683614caf214ec1e1c9f1df25d275aca40e150e1604f011aa8744eec29464",
+      "maintained_sha256": "c51f3b61bec717caa55f131d462a30e226ae1efcc4d90a378de6da8643feda99",
+      "operation": "insert canonical prologue (no original byte removed)",
+      "offset_bytes": 130,
+      "unchanged_prefix_sha256": "1f7ff30c499c0776f0ca4524b9c65a49ee979e69d8f8698cb29f28e19d74e7b1",
+      "unchanged_suffix_sha256": "708b898be23a5d1fa0d9d6f0842719c29932fb36c18eea29ccc913af5c6831f1",
+      "claims": [
+        "BGS-TRACE-2378"
+      ]
+    }
+  }
+}
