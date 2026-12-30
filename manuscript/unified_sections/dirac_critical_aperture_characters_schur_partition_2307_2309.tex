@@ -1,0 +1,912 @@
+% Exact reviewed post-reset proof sources.
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+\noindent\textbf{BGS-TRACE-2307.} \BgsSource{mathematics/fixed-map/native_critical_chronological_aperture_bounded_hilbert_schmidt.md}{Proof source.} \BgsSource{mathematics/fixed-map/native_critical_chronological_aperture_bounded_trace_norm.md}{Proof source.}\par
+\subsection{Bounded Hilbert--Schmidt norm of the actual chronological fixed-point aperture at its critical logarithmic duration}
+
+Keep precisely the literal odd-dimensional native unitary \(U_N\), \(\tau=10^{-80}\), the original ordinary Weyl convention and the exact plane lift \(V_h\), \(h=(2\pi N)^{-1}\), already used in TRACE1258 and the exact one-step analytic-amplitude proof. Fix one actual hyperbolic fixed point \(p\) of the physical map \(F\), with positive expanding multiplier \(\lambda_p>5\), and take the smooth physical aperture \(\chi\) of the chronological quantum-aperture theorem, now chosen in a sufficiently small product-chart box about \(p\).
+
+Let \(A={\cal A}_N(\chi)\) be the genuine isotropic discrete coherent-state effect; \(0\le\chi\le1\) and \(\|A\|\le1\). Let \(A_j=U_N^{-j}AU_N^j\) and \(K_l=A_{l-1}\cdots A_0\) as in that theorem. The physical duration of interest is \(r=\lceil\log N/\log\lambda_p\rceil+b\), with any fixed integer offset \(b\).
+
+\textbf{Theorem.} For every \(1\le l\le C_0\log N\), for each fixed \(C_0<\infty\),
+\[
+ \|K_l\|_{\rm HS}\le C_{C_0}\sqrt N
+       \big(\lambda_p^{-(l-1)/2}+l/N\big).
+ \tag{1}
+\]
+In particular at the critical duration \(r\),
+\[
+              \|K_r\|_{\rm HS}=O(1),\qquad \|K_r\|_1=O(\sqrt N).
+ \tag{2}
+\]
+The bounded Hilbert--Schmidt norm also holds for all \(l\ge r\) by contraction. For every fixed \(t>0\), only \(O_t(1)\) of the true singular values of this chronological critical mark exceed \(t\), with their squares summing to \(O(1)\). These statements concern the \textbf{actual finite noncommuting quantum product}, not the classically collapsed isotropic anti-Wick strip. They require a sufficiently small fixed aperture about the chosen fixed point, not arbitrary broad supports.
+
+The proof uses the actual exact plane one-step amplitude and exact comb quotient, local WKB transport of finite momentum beams, and the quadratic hyperbolic expansion along each trapped local trajectory. The number of propagation steps is the full critical logarithmic duration, not a short fixed fraction of it. It does not claim that \(\|K_r\|_1=O(1)\), nor compare the chronology-marked trace with a sharp orbit-run trace at Heisenberg times. The operator bound alone does not close the native scalar plateau.
+
+\subsubsection{1. Exact plane sampling and local ordinary aperture action}
+
+The exact physical plane kernel from the audited exact-amplitude source and TRACE1258 has the form
+\[
+ K_h(Q,q)=\frac{c_*}{\sqrt{2\pi h}}\,
+     e^{i{\cal F}(Q,q)/h} B_h(Q,q),\qquad
+ {\cal F}(Q,q)=-\frac{3Q^2-2Qq+3q^2}{8}+G(Q,q).
+ \tag{3}
+\]
+Here \(c_*\) is a fixed metaplectic complex constant of modulus \(1/2\), and \(G\) is real on the real plane with all fixed derivatives bounded, its second derivatives uniformly extremely small. The exact \(B_h\) has all fixed spatial derivatives uniformly bounded and smooth real-\(h\) dependence including \(h=0\), by the exact-amplitude proof. The canonical map of (3) is the true near-linear physical \(F\), not the bare map. Choose a real lift of \(p\) in the original plane coordinates; local estimates are centered at this real point but the comb sampling lattice remains exactly the original \(j/N+\mathbb Z\), with no fractional translation of it. If necessary recenter \(V_h\) only by the integer Weyl translation taking the lifted image of \(p\) back to this same lift. On the exact zero-character comb this translation is a unit scalar, so the resulting finite operator differs from \(U_N\) only by a unit scalar and the singular values in question are unchanged. Recentered phase (3) has the same second and higher derivative bounds; harmless affine/constant phase terms are permitted. We use the sign convention in (3), with expanding slope negative; the other ordinary orientation is obtained by the corresponding fixed coordinate reflection.
+
+For a Schwartz function \(v\) define the normalized sampling-periodization
+\[
+ ({\cal P}_N v)_j=N^{-1/2}\sum_{a\in\mathbb Z}v(j/N+a),
+                           \qquad j=0,\ldots,N-1 .
+\]
+This exactly intertwines the plane and finite propagators up to their common unit scalar. Indeed its components are pairings with the normalized comb basis
+\(N^{-1/2}\sum_a\delta_{j/N+a}\). The actual plane unitary and its adjoint preserve the comb space with matrix given by the exact quotient proof (TRACE odd trace / fixed power plane comb flatness). Taking these pairings with the adjoint gives the claimed identity on Schwartz functions, with no truncation of the comb image sum. The same argument for periodic ordinary Weyl symbols gives
+\[
+ {\cal P}_N\operatorname{Op}_h(c)v
+           =\operatorname{Op}_N(c){\cal P}_N v
+ \tag{4}
+\]
+for fixed smooth periodic symbols \(c\); alternatively it follows termwise by the exact integer Weyl shifts in the Fourier series. The exact plane propagator preserves the Schwartz class by its metaplectic and fixed-shift exponential representation. Its kernel is not an approximation by a different quantization.
+
+For any smooth compactly supported local amplitude \(a\) and real smooth phase \(\psi\) with uniformly bounded second derivative, the ordinary plane aperture satisfies the sampled estimate
+\[
+ \left\|{\cal P}_N\!\left[\operatorname{Op}_h(\chi)
+             (a e^{i\psi/h})-
+             \chi(q,\psi'(q))\,a(q)e^{i\psi(q)/h}\right]\right\|_{\ell^2}
+       \le C h\|a\|_{C^1}.
+ \tag{5}
+\]
+Here \(\chi\) is the fixed smooth periodic physical aperture and \(a\) is supported in a fixed bounded position interval. To verify (5), expand \(\chi\) in its full ordinary Fourier series. The exact Weyl action for label \((k,l)\) is multiplication by \(e^{2\pi i k(q+\pi hl)}\) followed by the shift \(q\mapsto q+2\pi hl\). Taylor expand the amplitude by the mean value theorem and use \(|e^{iu}-1|\le |u|\) for the phase's quadratic remainder. This bounds the pointwise error by \(Ch(|l|+|l|^2+|kl|)(\|a\|_{C^1}+\|a\|_\infty\|\psi''\|_\infty)\) per label and gives \(O(h)\|a\|_{C^1}\) on any fixed compact interval after absolute Fourier summation. Outside a fixed larger position interval the shifted support forces \(|l|\ge {\rm dist}(q,\operatorname{supp}a)/(2\pi h)\); the smooth Fourier tail gives summable arbitrarily high power decay in that distance, times \(O(h^M)\|a\|_\infty\). The error bound therefore also holds after the sample-periodization and normalized finite \(\ell^2\) norm, not only pointwise on the lift. The symbol is periodic, but on a sufficiently small local phase-space box around the chosen fixed-point lift it agrees with its compact local copy; all WKB graph points used below are in that lift whenever the amplitude is nonzero.
+
+The actual anti-Wick effect differs from \(\operatorname{Op}_N(\chi)\) in norm by \(O(h)\), by the already proved coherent quantization comparison for the *fixed smooth* aperture. Thus in each chronological step (5), followed by an \(O(h)\) operator error on the current sampled wave, is an actual estimate for applying \(A\). It does not invoke that comparison for a classically collapsed critical strip.
+
+\subsubsection{2. Uniform horizontal WKB graph estimates}
+
+The true lifted map \(F(Q,P)\) in ordinary position/momentum coordinates is uniformly \(C^2\)-close, at the literal coupling, to the bare inverse cat matrix \(L=\begin{pmatrix}3&-4\\-2&3\end{pmatrix}\), and all its higher fixed derivatives are uniformly bounded. For the graph \(p=g(q)\) with slope in \([-1,0]\), the image position derivative is \(Q_q+Q_p g'>2\) and the image slope \((P_q+P_p g')/(Q_q+Q_p g')\) remains in \([-1,0]\), with a fixed interior margin after one step. These claims follow directly from the bare ratios (between \(-2/3\) and \(-5/7\)) and the literal tiny derivative error. In particular starting with any constant momentum \(g_0=p_j\), its forward lifted graph remains a smooth global graph \(g_i\), with a contracting smooth inverse position map \(\varphi_i\) at each step. The positivity of the expanding derivative ensures the position map is onto the line, so no additional stationary branch is introduced. Their first derivatives obey \(\|\varphi_i'\|_\infty\le\nu<1\) uniformly.
+
+For each fixed derivative order, the derivatives of \(g_i\) of positive order, and all positive-order derivatives of \(\varphi_i\), are uniformly bounded. To see the essential contraction explicitly, differentiate the graph relation \(G(Q(q,g(q)))=P(q,g(q))\). The highest old graph derivative \(g^{(s)}\), for \(s\ge2\), has coefficient
+\[
+              \frac{\det DF(q,g(q))}
+                   {(Q_q+Q_p g')^{s+1}} ,
+\]
+in the expression for \(G^{(s)}\); the remaining terms use only lower graph derivatives and fixed derivatives of the map. This follows by the first-derivative quotient and repeated chain differentiation. The determinant is one and the denominator is uniformly expanding. Induction on derivative order, with this uniform contraction in the highest derivative, gives uniform bounds in \(i\). Inverse-map derivative bounds follow by implicit differentiation, using the same positive derivative lower bound. Compositions of the inverse maps also have uniformly bounded fixed derivatives: upon composing with one more inverse map, the highest derivative of the previous composition is multiplied by \((\varphi_i')^s\), and lower-order terms are bounded inductively. This is the single-global-branch version of the adapted graph-transform argument used in L. Vacossin, \textit{Spectral gap for obstacle scattering in dimension 2}, Analysis \& PDE 17 (2024), Section 5B2, Proposition 5.7 and Lemma 5.8 (\url{https://msp.org/apde/2024/17-3/apde-v17-n3-p06-p.pdf}). The derivative and cone bounds here are verified from the literal near-linear map, not assumed for an arbitrary Anosov quantization.
+
+Choose the fixed physical box \(U\) small enough that its image lies within one slightly larger coordinate lift about \(p\). Whenever a leading trajectory stays inside the marked box through \(n\) successive steps, the \textbf{actual} local product-chart covariance gives
+\[
+ DF^n(z)
+   =D\Psi_p(F^n_{\rm coord} z)\,
+          \operatorname{diag}(\lambda_p^n,\lambda_p^{-n})\,
+                D\Psi_p(z)^{-1}.
+ \tag{6}
+\]
+The chart is \(C^1\) and its axis tangent vectors at \(p\) are the true expanding and contracting eigenvectors. Shrink the fixed box further if necessary so the unstable component of the initial horizontal tangent is bounded away from zero in the chart and its expanding output vector has position projection bounded away from zero. The same is true near the fixed point for the chosen adapted ordinary orientation. In (6) the stable component decays, whereas the expanding component of the position derivative has magnitude comparable to \(\lambda_p^n\). Thus along any such leading trapped trajectory from the initial horizontal graph,
+\[
+    \left|{dq_0\over dq_n}\right|
+       =|\varphi_1'\cdots\varphi_n'|
+                    \le C \lambda_p^{-n}.
+ \tag{7}
+\]
+For bounded \(n\) enlarge \(C\). This exact local-diagonal covariance is the source of the true \(\lambda_p\) normalization; a product estimate with a fixed slightly weaker uniform Lyapunov exponent would not suffice at the critical duration. We only differentiate the \(C^1\) chart once in (6); all higher graph regularity used above comes from the smooth physical map, not from an unproved smooth linearization.
+
+\subsubsection{3. Leading plane WKB transport with an actual sampled remainder}
+
+Let \(u_i(q)=a_i(q)e^{i\psi_i(q)/h}\), with \(\psi_i'=g_i\) and \(a_i\) supported in the local position chart and on graph points inside the aperture. The exact plane one-step integral (3) has phase \({\cal F}(Q,q)+\psi_i(q)\). Its stationary equation selects \(q=\varphi_{i+1}(Q)\). The second derivative in \(q\) is \({\cal F}_{qq}+g_i'\), uniformly separated from zero and negative, by (3) and \(g_i'\in[-1,0]\). There is precisely one critical point for each \(Q\), with smooth dependence and the inverse graph derivative bounds just proved.
+
+Uniform one-dimensional stationary phase applied to the exact kernel gives leading output \(b_i(Q)e^{i\psi_{i+1}(Q)/h}\), where the phase \(\psi_{i+1}\) is the stationary critical value and \(b_i(Q)\) is a smooth principal transport factor times \(a_i(\varphi_{i+1}(Q))\). On the fixed larger output chart its absolute pointwise remainder is bounded by \(C h\|a_i\|_{C^M}\) for a fixed sufficiently large derivative order \(M\), uniformly in \(i\), because the second derivative is uniformly nonzero, all needed higher derivatives of the phase and of \(B_h\) are bounded, and \(B_h-B_0=O(h)\) in those fixed derivatives. This is precisely the one-step stationary phase expansion for a graph Lagrangian used in Vacossin Lemma 5.8, here with the explicit actual plane kernel (3). Outside a fixed larger position chart the phase is nonstationary on the compact input support and \(|\partial_q({\cal F}+\psi_i)|\) grows proportionally to \(|Q|\) by the explicit linear term of (3), since the input nonzero support has momentum in the fixed box. Integrating by parts a fixed large number of times gives \(O(h^M(1+|Q|)^{-M})\|a_i\|_{C^{M'}}\) after absorbing the kernel prefactor into the choice of order. Thus the remainder has the stated bound also in the normalized finite \(\ell^2\) norm after \({\cal P}_N\), by summing the bounded local contributions and the far deck tails. This handles the actual finite comb images for the localized beam, rather than estimating a naked full torus kernel by a plane bound.
+
+The modulus of the principal transport multiplier is exactly \(\sqrt{|\varphi_{i+1}'(Q)|}\). The audited exact-amplitude source, Sections 6 and 8, directly gives this principal identity (\(B_0=2\sqrt{{\cal F}_{Qq}}\) in the chosen convention). One can also see it directly from the ordinary one-step plane unitarity: the kernel principal half density in (3) obeys \(|c_*B_0(Q,q)|^2=|{\cal F}_{Qq}(Q,q)|\). Indeed for any localized test Lagrangian beam the stationary phase coefficient divides \(c_*B_0\) by \(\sqrt{|{\cal F}_{qq}+\psi''|}\). The change of variable \(Q=Q(q,\psi'(q))\) has absolute derivative \(|{\cal F}_{qq}+\psi''|/|{\cal F}_{Qq}|\), by differentiating the stationary equation. The exact unitary plane evolution preserves its norm, and the one-step stationary-phase approximation therefore forces the displayed principal density identity at every point by varying the localized amplitude. Equivalently this is the usual microlocal unitary graph half-density identity. It applies to the actual exact plane kernel, whose principal \(B_0\) exists by the verified smooth real-\(h\) amplitude construction. The resulting factor is smooth with uniformly bounded fixed derivatives by the phase and inverse-map estimates above.
+
+Now apply the actual finite aperture using (5), the intertwining (4), and the fixed-symbol anti-Wick/Weyl \(O(h)\) comparison. The new leading amplitude can be written
+\[
+       a_{i+1}(Q)= t_{i+1}(Q) a_i(\varphi_{i+1}(Q)),\qquad
+       |t_{i+1}(Q)|=
+           \chi(Q,g_{i+1}(Q))\sqrt{|\varphi_{i+1}'(Q)|}.
+ \tag{8}
+\]
+The unit scalar factors associated with exact plane/comb propagation can be included in the amplitude or discarded when bounding its norm. On the nonzero support of the input amplitude its graph lies in the fixed aperture box, and the next output graph points lie within the single slightly larger coordinate lift about \(p\). Therefore the periodic aperture in (8) agrees with the local compact copy there; no additional periodized aperture branch is used in this WKB leading term. The leading output support after applying (8) is again within the fixed aperture box. All one-step sampled errors are bounded by \(C h\) times finitely many amplitude derivative norms. In using the anti-Wick/Weyl difference on the sampled leading state, its norm is bounded by the amplitude's sup norm on a fixed compact q lift. Existing finite propagation errors are multiplied only by the actual contractions \(A,U_N\).
+
+The fixed derivative norms of \(t_i\) on the relevant graph ranges are uniformly bounded and \(|t_i|\le\sqrt\nu<1\). The latter uses \(\chi\le1\) and the exact unitary principal transport. Iterating (8), the amplitude is the initial one composed with a contracting inverse-map chain, times the product of the \(t_i\)'s composed with shorter such chains. For any fixed derivative order \(M\) the derivatives of the composed factors are uniformly bounded by the inverse-map derivative estimates. The Leibniz rule differentiates at most \(M\) of the factors, with at most \(O_M((1+i)^M)\) choices; the remaining factors have sup norm at most \(\sqrt\nu\). Hence for uniformly smooth bounded initial amplitudes the fixed derivative norms of every \(a_i\) are uniformly bounded in \(i\) (indeed a polynomial times \(\nu^{(i-M)/2}\) is bounded). Phase derivatives of order at least two are the already controlled graph derivatives. This justifies using the leading expansion at each step and summing \(O(h)\) local errors, without multiplying an uncontrolled error through logarithmically many stationary phases. On the leading amplitude's nonzero support the entire marked trajectory is in \(U\), so the sharper pathwise bound (7) and the cutoff factors at most one give
+\[
+                         \|a_n\|_\infty\le C\lambda_p^{-n/2}.
+ \tag{9}
+\]
+If its support is empty the bound is immediate.
+
+\subsubsection{4. Actual finite momentum beams and the Hilbert--Schmidt bound}
+
+Use the complete orthonormal ordinary finite momentum basis \(e_j(n)=N^{-1/2}e^{2\pi i jn/N}\), \(0\le j,n<N\). Choose \(p_j\equiv j/N\pmod1\) in the unit momentum lift interval centered about the chosen fixed-point momentum. The exact Weyl action on a finite momentum beam and the fixed-symbol anti-Wick/Weyl \(O(h)\) comparison give
+\[
+        A e_j={\cal P}_N\!\left[
+                 \widetilde\chi(q,p_j)e^{ip_j q/h}\right]
+                      +O(h)_{\ell^2},
+ \tag{10}
+\]
+where \(\widetilde\chi\) is the fixed compact local copy of \(\chi\) in that position/momentum lift. Explicitly, on a momentum beam each discrete ordinary Weyl Fourier character acts by its symbol phase at \((n/N,p_j)\) times its usual midpoint factor differing from one by \(O(|kl|/N)\). Summing the fixed smooth Fourier coefficients gives the \(O(h)\) normalized vector error. The leading symbol samples are exactly the periodized samples of this compact local copy; at momentum representatives outside its support both leading symbols are zero. This also shows that the initial amplitude derivatives in \(q\) are bounded uniformly in \(j\). There is no assumption that the torus momentum beam is a normalized state on the entire real line.
+
+Apply (8) and the exact sampling identities to the \(l-1\) subsequent marked dates. At each date the leading wave is compact and smooth, and the actual finite vector differs from its samples by at most the previous error plus a uniform \(Ch\), since the matrices in the true chronology are \(A,U_N\), both contractions. By induction the error is \(O(lh)\) in the actual finite \(\ell^2\) norm. The sampled leading amplitude lies in a fixed bounded position interval (only a bounded number of lattice images), so its norm is at most a fixed constant times its sup norm from (9). Thus
+\[
+      \| A U_N A\cdots U_N A e_j\|_{\ell^2}
+               \le C\big(\lambda_p^{-(l-1)/2}+l/N\big)
+\]
+uniformly over all \(N\) basis vectors. This argument uses the one-step physical plane kernel, exact finite sampling, and local stationarity at every date; it does not periodize a bare long-time open-plane dispersive bound and discard the resulting winding branches. Their localized propagation is controlled before each exact finite aperture step.
+
+Since \(U_N^{l-1}K_l=A U_N A\cdots U_N A\) is its exact chronological form, its Hilbert--Schmidt norm is that of \(K_l\). Squaring this bound and summing over the \(N\) actual orthonormal momentum beams proves (1). At \(r=\lceil\log_{\lambda_p}N\rceil+b\), \(\lambda_p^{-(r-1)/2}=O(N^{-1/2})\) and \(r/N=o(N^{-1/2})\), proving the first assertion of (2). The trace norm bound follows from Cauchy--Schwarz on at most \(N\) singular values, and their fixed-threshold count from their squared sum. Extra left chronological factors are contractions in Hilbert--Schmidt norm.
+
+\subsubsection{Exact scope and remaining physical bridge}
+
+The result improves the earlier short-logarithmic trace norm bound on the actual chronology by controlling the full critical-duration Hilbert--Schmidt norm using the local fixed-point branch. The role of the original W6/plane data is concrete: its exact one-step amplitude with real-\(h\) smoothness, the exact finite comb quotient, and the true local \(\lambda_p\) expansion. Primary open quantum map and hyperbolic parametrix methods include Vacossin §5B2 above and [S. Nonnenmacher and M. Zworski, *Quantum decay rates in chaotic scattering*, Acta Math. 203 (2009), §4, §7](https://arxiv.org/abs/0706.3242); their spectral-gap statements are not imported as a finite-torus trace norm theorem. The proof here uses one local trapped branch and sums the resulting exact finite momentum-beam bounds.
+
+A stronger trace norm \(O(1)\) at the critical scale would require control of the joint mixed input-momentum/output-position kernel (or its singular-value tail), beyond the uniform momentum-by-momentum estimate here. Even such a trace norm would not by itself identify or delete the actual canonical sharp orbit-run insertion sector: exact run-start marking has different root multiplicities than the unmarked trace, and the required physical trace comparison at Heisenberg clocks remains unproved. No BGS completion is claimed.
+
+
+\subsection{Bounded trace norm of the actual chronological fixed-point quantum aperture at critical logarithmic duration}
+
+Keep precisely the literal odd-dimensional native quantum map \(U_N\), \(\tau=10^{-80}\), the original ordinary Weyl convention, the actual plane lift \(V_h\), \(h=(2\pi N)^{-1}\), and true physical hyperbolic fixed point \(p\) of the audited critical chronological Hilbert--Schmidt theorem. Let \(\lambda=\lambda_p>5\) be its actual expanding multiplier. Choose the smooth ordinary physical aperture \(0\le\chi\le1\) supported sufficiently near this true fixed point and equal to one on a smaller fixed neighborhood. Define the actual isotropic discrete coherent-state effect \(A={\cal A}_N(\chi)\) and its chronological product \(K_l=A_{l-1}\cdots A_0\) with \(A_j=U_N^{-j}AU_N^j\), as in the earlier two quantum-aperture theorems.
+
+\textbf{Theorem.} For any fixed integer \(b\), at the original critical duration
+\[
+           r=\left\lceil{\log N\over\log\lambda_p}\right\rceil+b,
+             \qquad                   \|K_r\|_1 \le C_b .
+ \tag{1}
+\]
+The same bound holds at all later durations by contraction. Here \(\|\cdot\|_1\) is the true unnormalized matrix trace norm of the exact \textbf{noncommuting} chronological quantum product; no classically collapsed strip operator replaces it. The aperture must be sufficiently small but is fixed independently of \(N\). Consequently the chronological quantum trace with these \(r\) consecutive actual aperture effects has absolute bound \(O(1)\) at every subsequent fixed-unitary trace clock. This is stronger than the previously established bounded Hilbert--Schmidt norm.
+
+The proof refines the actual finite-beam WKB transport by one order, and uses an analytic \textbf{mixed-boundary} contraction near the true fixed point to obtain uniform smoothness of the entire leading matrix after separate input and output phases are removed. A separated Fourier expansion then bounds its trace norm. The approximation has \(o(1)\) trace norm, not merely a bounded columnwise or Hilbert--Schmidt error.
+
+It is not a trace formula for the sharp physical orbit-run sector. In particular it does not identify a rank-one W6 ground mark with an ordinary anti-Wick aperture, does not account for the difference between marked run-root multiplicities and all unmarked roots, and does not settle the literal canonical form factor.
+
+\subsubsection{1. Analytic mixed-boundary orbit with uniform endpoint domain}
+
+Use real plane lifts near \(p\), recentering the true lifted phase-space map only by the integer Weyl translation taking the image of the chosen fixed-point lift back to that same lift, exactly as in the audited HS theorem. The finite comb sampling lattice remains unchanged. Translate coordinates for the following classical estimates only; write the local displacement in a fixed \textbf{linear} eigenbasis of \(DF(p)\) as \(z=(u,s)\). The actual map is analytic and takes the form
+\[
+     z_{j+1}=D z_j+f(z_j),\qquad
+     D=\operatorname{diag}(\lambda,\lambda^{-1}),\qquad f(0)=Df(0)=0 .
+ \tag{2}
+\]
+The coordinates \(u,s\) in this section are linear coordinates, not the low-regularity exact product-chart coordinates. On a sufficiently small fixed complex neighborhood \(\|Df(z)\|\le C|z|\); all constants refer to the fixed literal map.
+
+Consider a true orbit of \(n\) steps with prescribed initial physical momentum \(\eta\) and final physical position \(Q\), sufficiently near the corresponding fixed-point coordinates \(p_p,q_p\). Write their displacements \(\eta'=\eta-p_p\), \(Q'=Q-q_p\). The two mixed boundary conditions become
+\[
+      a_u u_0+a_s s_0=\eta',\qquad b_u u_n+b_s s_n=Q',
+ \tag{3}
+\]
+with \(a_s\ne0,b_u\ne0\) by the true eigendirections of the native near-cat matrix. There is a fixed complex endpoint polydisk in \((Q,\eta)\), with radius small but independent of \(n\ge n_0\), on which the mixed orbit exists uniquely in a small exponentially boundary-localized class, is holomorphic, and obeys
+\[
+         |z_j|\le C\delta_e(\theta^j+\theta^{n-j}),\qquad 0\le j\le n,
+                    \quad \lambda^{-1}<\theta<1 .
+ \tag{4}
+\]
+Here \(\delta_e\) is the chosen fixed endpoint radius.
+
+For completeness solve the forced linear problem first. Write \(w_j=(w_j^u,w_j^s)\) in place of \(f(z_j)\). Variation of constants gives
+\[
+ \begin{split}
+ u_j&=\lambda^{j-n}u_n-\sum_{t=j}^{n-1}\lambda^{j-1-t}w_t^u,\\
+ s_j&=\lambda^{-j}s_0+\sum_{t=0}^{j-1}\lambda^{-(j-1-t)}w_t^s .
+ \end{split}
+\]
+Insert the cases \(j=0,n\) into (3). The two unknowns \(s_0,u_n\) have a linear coefficient matrix with diagonal \(a_s,b_u\) and off-diagonal \(a_u\lambda^{-n},b_s\lambda^{-n}\); its inverse is uniformly bounded for \(n\ge n_0\). Give the orbit and forcing the norm \(\max_j |z_j|/(\theta^j+\theta^{n-j})\). The displayed geometric sums, using both \(\lambda^{-1}/\theta<1\) and \(\theta/\lambda<1\), show that the linear solution has norm at most a fixed constant times the sum of the endpoint sizes and the forcing norm, uniformly in \(n\). On a small ball of this weighted norm, substituting \(w_j=f(z_j)\) has arbitrarily small Lipschitz norm by (2). Choose its radius a fixed large multiple of \(\delta_e\) inside the analytic neighborhood, then choose \(\delta_e\) small so the substitution maps it to itself and contracts by at most \(1/2\). Picard iteration is holomorphic in the endpoints and converges uniformly on the fixed polydisk, which proves (4).
+
+The actual global horizontal graph of constant initial momentum \(\eta\) has strictly monotone expanding position projection for real endpoints, as proved in Section 2 of the HS theorem. Hence on the real endpoint box the analytic orbit just constructed is precisely the mixed-boundary trajectory of that graph, not another solution substituted for it. Choose the physical aperture much smaller if necessary, so the position and momentum projections of its support lie in a strictly smaller real endpoint rectangle inside this polydisk. The entire construction uses the same fixed \(\chi\) at each date.
+
+We next show
+\[
+    \left| \frac{\partial q_0}{\partial Q}(Q,\eta)\right|
+                         \asymp \lambda^{-n}
+ \tag{5}
+\]
+on the complex endpoint polydisk, possibly reduced by a fixed factor. The derivatives here use the original physical position. Along the orbit (4), \(DF(z_j)=D+E_j\) with
+\(\sum_{j=0}^{n-1}\|E_j\|\le C\delta_e\), by summing the geometric boundary layers. Start the tangent at the physical horizontal vector \((1,0)\), that is, vary initial position holding initial momentum fixed. In the eigenframe its expanding component is nonzero and the ratio of contracting to expanding components is a fixed finite complex number (in fact real at initialization). If the current ratio is \(\xi_j\), its next ratio is
+\[
+ \xi_{j+1}
+    =\frac{(E_j)_{su}+(\lambda^{-1}+(E_j)_{ss})\xi_j}
+           {\lambda+(E_j)_{uu}+(E_j)_{us}\xi_j}.
+\]
+Choose a fixed bound greater than the initial ratio, then reduce the endpoint radius so this bound is invariant and
+\(|\xi_{j+1}|\le\vartheta|\xi_j|+C\|E_j\|\) for a fixed \(\vartheta<1\). This follows by the denominator lower bound \(\lambda-C\delta_e\), using \(\lambda^{-2}<1\). The expanding component at each step is multiplied by \(\lambda(1+e_j)\), \(|e_j|\le C\|E_j\|\), with \(\sum |e_j|\le C\delta_e\). The product of \(|1+e_j|\) is therefore bounded above and bounded away from zero uniformly in \(n\), since every \(|e_j|<1/2\). Also the final ratio can be made as small as needed for \(n\ge n_0\), by \(\vartheta^{n_0}\) and the uniform smallness of \(\delta_e\). As the final physical position has nonzero expanding coefficient \(b_u\), its derivative with respect to the initial physical position (at fixed \(\eta\)) has magnitude comparable to \(\lambda^n\). The mixed derivative of the inverse position map is its reciprocal, proving (5). In particular \(\lambda^n\partial_Q q_0\) is holomorphic, uniformly bounded on the complex polydisk, and on the real rectangle is positive and uniformly bounded below (the real graph orientation is positive). Cauchy estimates on a smaller endpoint polydisk now bound every fixed derivative of this rescaled function uniformly in \(n\). This argument uses the complex derivative product itself, not just real first derivative bounds followed by uncontrolled differentiations.
+
+\subsubsection{2. Uniform mixed phase after separating endpoint phases}
+
+Let \(S_n(Q,\eta)\) be the actual mixed generating phase of the \(n\)-step horizontal propagation of the phase \(\eta q_0\). On the endpoint polydisk it is obtained by evaluating
+\[
+                \eta q_0+\sum_{j=0}^{n-1}{\cal F}(q_{j+1},q_j)
+\]
+on the mixed orbit of Section 1, using the actual one-step phase \({\cal F}\) of the exact plane kernel and any included affine phase of the recentering integer Weyl. It is holomorphic there, and differentiation with respect to the endpoints gives \(\partial_\eta S_n=q_0\), \(\partial_Q S_n=p_n\), since all interior terms and the initial variation at prescribed momentum cancel by the canonical stationary equations. This is exactly the critical value used in the one-step leading WKB recurrence of the audited HS proof; any fixed root-independent scalar phase of the exact comb quotient can be kept separately.
+
+Separate the pure endpoint phases by putting
+\[
+ R_n(Q,\eta)=S_n(Q,\eta)-S_n(Q,p_p)
+                   -S_n(q_p,\eta)+S_n(q_p,p_p).
+ \tag{6}
+\]
+Its mixed second derivative is \(\partial_Q\partial_\eta S_n=\partial_Q q_0\). Integrate this derivative along the two complex endpoint segments from the fixed-point coordinates to \((Q,\eta)\). By (5), the sup norm of \(R_n\) on the complex polydisk is at most \(C\lambda^{-n}\). Holomorphic Cauchy estimates therefore give the uniform bounds for every fixed derivative on a smaller rectangle
+\[
+                         \|R_n\|_{C^s}\le C_s\lambda^{-n}.
+ \tag{7}
+\]
+At the critical duration \(n=r-1\), \(h^{-1}\lambda^{-n}=O_b(1)\), so the entire residual factor \(e^{iR_n/h}\) has uniformly bounded fixed derivatives. This is a true physical mixed generating phase estimate at critical time; removing the two separate endpoint phases will be accomplished on the finite matrix by unitary row and column multipliers, not by altering the physical chronology.
+
+\subsubsection{3. Uniform rescaled leading amplitude}
+
+The leading WKB transport of the audited HS theorem uses one actual smooth aperture after each step and one at the initial date. In the one-step exact kernel the principal coefficient is the positive half-density \(B_0=2\sqrt{{\cal F}_{Qq}}\) (exact-amplitude source Sections 6 and 8); its constant metaplectic phase cancels the fixed-sign stationary-phase factor, up to a common unit scalar. Therefore along the mixed trajectory, the principal amplitude after \(n\) propagations and \(n+1\) apertures is
+\[
+             a_{n,0}(Q,\eta)
+                 =\left(\prod_{j=0}^n\chi(z_j)\right)
+                       \sqrt{\partial_Q q_0(Q,\eta)}
+ \tag{8}
+\]
+up to a unit scalar common to this clock. The product of inverse-horizontal-map Jacobians telescopes to \(\partial_Qq_0\). The same formula is zero if any aperture factor is zero, and hence represents the full leading marked propagation in the real endpoint rectangle. Here \(\chi(z_j)\) means the compact local copy in the original physical coordinates. It agrees with the periodic aperture on all nonzero leading graph points; all these trajectories are in one sufficiently small phase lift about the actual fixed point. On real endpoints the square root is the positive one.
+
+For the uniform derivative bound it is important that \(\chi\) is identically one in some fixed neighborhood of \(p\). By (4), for some fixed \(J\), independent of \(n\) and endpoints in the smaller rectangle, every middle date \(J\le j\le n-J\) lies in this neighborhood. Thus all those factors in the real product (8) are identically one as functions of the endpoints, not just numerically close to one. At most \(2J\) remaining boundary factors need to be differentiated. Each orbit coordinate has uniformly bounded derivatives on the smaller endpoint polydisk by (4) and Cauchy. Since \(\chi\) is fixed smooth, the remaining product has uniformly bounded real derivatives of every fixed order. By (5) and its Cauchy consequence, the other factor \(\sqrt{\lambda^{n}\partial_Qq_0}\) has uniformly bounded real derivatives as well, using its fixed positive lower bound. Combining,
+\[
+                 \|\lambda^{n/2}a_{n,0}\|_{C^s}\le C_s .
+ \tag{9}
+\]
+There is no assertion that the smooth aperture itself is holomorphic; only the classical mixed endpoint trajectory and generating phase use an analytic extension.
+
+Choose fixed smooth cutoffs of the endpoint coordinates equal to one on the physical position and momentum aperture projections and compactly supported in this smaller rectangle. The leading amplitude is already zero outside those projections by its initial and terminal \(\chi\) factors. Multiplying by these endpoint cutoffs thus preserves the leading amplitude where the finite samples can be nonzero, and gives a compactly supported smooth extension whose derivative bounds remain uniform. Equations (7) and (9) now show that
+\[
+                c_{n,h}(Q,\eta)=\lambda^{n/2}
+                           a_{n,0}(Q,\eta)e^{iR_n(Q,\eta)/h}
+ \tag{10}
+\]
+is a compact endpoint symbol with every fixed \(C^s\) norm bounded independently of \(N\) at the critical duration.
+
+\subsubsection{4. First-order WKB refinement of the genuine finite chronology}
+
+We give a trace-norm error estimate for replacing the true finite matrix by its critical leading WKB matrix. The audited HS proof established the exact plane sampling intertwiner, fixed-symbol coherent quantization comparison, compact-support WKB propagation on the true single branch, and uniform inverse graph derivative bounds. We refine its *one-step* expansions to one further order, never propagate a large-time semiclassical error without the true finite contractions.
+
+First, the fixed smooth aperture's exact coherent multiplier has the Fourier scalar \(e^{-\pi|k|^2/(2N)}+O(e^{-cN})\) in the low label box. Since \(h=(2\pi N)^{-1}\),
+\[
+ e^{-\pi|k|^2/(2N)}
+       =1-\pi^2h|k|^2+O(h^2|k|^4).
+\]
+The Fourier multiplier of \(\Delta\) is \(-4\pi^2 |k|^2\). Sum the Taylor remainder and the high-label tail using the fixed smooth Fourier moments as in the original coherent quantization comparison. This gives
+\[
+       A=\operatorname{Op}_N(\chi+\tfrac h4\Delta\chi)+O(h^2)_{\rm op}.
+ \tag{11}
+\]
+All derivatives of the first-order symbol are fixed smooth and its compact lift has the same support closure as the original aperture. The exact \(A\), not the approximate operator, is still used to propagate prior vector errors.
+
+For the one-step true plane kernel, expand its real-\(h\) smooth amplitude \(B_h=B_0+hB_1+O(h^2)\) in the fixed spatial norms from the exact-amplitude source. The one-dimensional stationary phase of (3) on the evolving horizontal graph, with uniformly nondegenerate Hessian and uniformly bounded higher phase derivatives as established in the HS proof, gives the order-zero transport and the order-one correction, with pointwise remainder \(O(h^2)\) times finitely many input amplitude derivatives. More explicitly the leading transport is multiplication by the smooth principal square-root inverse graph Jacobian followed by evaluation at the inverse position map. The \(h\) coefficient is a differential operator of a fixed finite order in the old amplitude, evaluated at that same inverse map, with uniformly bounded fixed derivatives of all coefficients. This is the ordinary one-dimensional stationary phase expansion in the nondegenerate critical variable, as also stated in Vacossin, *Spectral gap for obstacle scattering in dimension 2*, Analysis \& PDE 17 (2024), Lemma 5.8, equations (5-14)--(5-15) (\url{https://msp.org/apde/2024/17-3/apde-v17-n3-p06-p.pdf}). Uniformity in the number of already iterated graphs is supplied here by the actual global-horizontal graph contraction of the HS theorem. The exact one-step kernel has uniformly bounded fixed derivatives, including the first two real-\(h\) coefficients, not merely an unknown asymptotic amplitude.
+
+The corresponding first-order periodic pseudo-differential action on a true compact WKB state follows directly from ordinary Fourier shifts, refining the estimate of the HS theorem. For shift \(\delta=2\pi h l\), expand \(a(q+\delta)\) to first order and \(\psi(q+\delta)\) to second order; in the phase exponential the latter adds the order-\(h\) term \(i\,2\pi^2 h l^2\psi''(q)\). The ordinary midpoint factor contributes \(i\,2\pi^2 h kl\) in label \((k,l)\). Taylor remainder bounds using fixed derivatives, and \(|e^{ix}-1-ix|\le x^2/2\) for real \(x\), bound the errors by \(O(h^2)\) times fixed polynomial Fourier moments and finitely many amplitude derivatives. The fixed first-order symbol \(\Delta\chi/4\) in (11) contributes its ordinary leading multiplication at order \(h\). The order-one operator thus obtained has fixed finite differential order in the old amplitude and uniformly bounded coefficients, since the evolved graph derivatives are uniform. These local stationary-phase and pseudo-differential corrections are supported where the corresponding leading graph meets the compact support of the old amplitude and of the aperture (use support closures for differentiated cutoffs); in particular they remain in the same fixed local phase-space box after the aperture. No periodic-image branch is inserted.
+
+As in the HS proof, for the exact plane step outside a fixed enlarged output position interval the phase is nonstationary on the compact input support and its derivative grows at least linearly with the far endpoint. Repeated integrations by parts give summable decay in the far endpoint with an arbitrarily high power of \(h\), with constants depending on finitely many input amplitude derivatives. The same holds for the far positions of the ordinary periodic-symbol action by the smooth Fourier shift tail. These estimates, together with the local uniform stationary-phase remainder, imply an \(O(h^2)\) error after the exact normalized sample-periodization, not just in a continuous plane norm. The original sampling lattice and exact quotient intertwining remain the ones established in the HS theorem; no fractional coordinate translation of the finite comb is made.
+
+For clarity write \(L_i\) for the combined first-order transport correction at step \(i\) (the actual stationary-phase and aperture corrections above), and \(T_i a=t_i(a\circ\varphi_i)\) for its principal transport, with uniformly smooth coefficients and \(|t_i|\le q<1\) as in the HS proof. The first two amplitude coefficients obey
+\[
+ a_{i+1,0}=T_{i+1}a_{i,0},\qquad
+ a_{i+1,1}=T_{i+1}a_{i,1}+L_{i+1}a_{i,0}.
+ \tag{12}
+\]
+Both retain compact local support. For each fixed derivative order \(s\), a product of \(j\) consecutive \(T_i\)'s has operator bound on smooth input
+\[
+           \|T_{i+j}\cdots T_{i+1}a\|_{C^s}
+                     \le C_s(1+j)^s q^j \|a\|_{C^s},
+ \tag{13}
+\]
+where the factor \(q^{-s}\) from differentiating at most \(s\) factors is absorbed in the constant. This is exactly the product rule and contracting inverse-map chain bound proved in the HS theorem; it does not use a cancellation of errors. Since each \(L_i\) has fixed differential order \(s_0\), uniformly \(\|L_i a\|_{C^s}\le C_s\|a\|_{C^{s+s_0}}\). Iterating (12) with (13) therefore gives, for initially uniformly smooth amplitudes,
+\[
+        \|a_{i,0}\|_{C^s}\le C_s(1+i)^s q^i,\qquad
+        \|a_{i,1}\|_{C^s}\le C_s(1+i)^{B_s}q^i
+ \tag{14}
+\]
+for some fixed integer \(B_s\); the latter is the sum of \(i\) products of the two polynomial bounds with exponential factors \(q^j q^{i-j-1}\). This analysis is only in the output position variable for each real input momentum, uniformly over that momentum. No high derivative of the correction coefficient in the input momentum is needed for the argument below.
+
+Initialize each finite orthonormal momentum beam \(e_j\) with the actual aperture \(A\). Expanding the fixed smooth ordinary midpoint factors directly in its exact finite Weyl series, to order \(h\) using (11), gives the sampled compact WKB state with phase \(\eta_j q\) and first two amplitudes \(a_{0,0}(q,\eta_j)=\widetilde\chi(q,\eta_j)\), \(a_{0,1}(q,\eta_j)\) uniformly smooth and compactly supported in the local position copy; the normalized finite remainder is \(O(h^2)\). The first correction consists of the derivative of the midpoint symbol phase in the fixed Fourier series and the symbol \(\Delta\chi/4\); its uniform bounds and compact support follow equivalently from the displayed first-order Fourier expansion. Here \(\eta_j\equiv j/N\pmod1\) is taken in the original local momentum lift. All samples are at the original finite grid, since adding an integer to \(\eta_j\) leaves the finite momentum beam unchanged.
+
+At every subsequent marked step the two-term WKB wave \(e^{i\psi_i/h}(a_{i,0}+h a_{i,1})\) propagates to the next prescribed two-term WKB wave with normalized finite \(\ell^2\) error \(O(h^2)\), uniformly up to the logarithmic duration. This follows from the one-step expansions, the exact sampling intertwining, the fixed derivative bounds (14), and the \(O(h^2)\) actual aperture comparison (11); multiplying the first-order correction input by \(h\) leaves only order-\(h^2\) omitted terms. The finite contraction \(A U_N\) multiplies accumulated old errors by at most one. After \(n=r-1\) steps the actual matrix of the chronological product \(U_N^n K_r\), written in the finite momentum input basis, differs columnwise by \(O((1+n)h^2)\) in normalized finite \(\ell^2\) from the sum of its leading and first-correction WKB columns. The position phases of both coefficients are the same \(S_n\), but the support and norm bounds above would also suffice if their common unit scalar were kept separately. We emphasize that this error has been summed at the scale of the actual finite vector norm after every exact unitary/aperture step.
+
+\subsubsection{5. Leading matrix as a uniformly summable separated kernel}
+
+The leading sampled \(n\)-step marked matrix in the momentum input basis has entries, up to the clock-common unit scalar,
+\[
+             N^{-1/2}a_{n,0}(q_i,\eta_j)
+                                  e^{iS_n(q_i,\eta_j)/h},
+ \tag{15}
+\]
+with the actual finite position and momentum grid coordinates lifted in the endpoint rectangle. Its support is in the single local copy, so there is at most one nonzero lift in the exact sample-periodization. Outside the endpoint support the entry is zero. Multiply rows and columns by the unit phase factors removing respectively \(S_n(q_i,p_p)\) and \(S_n(q_p,\eta_j)-S_n(q_p,p_p)\). On rows or columns outside the support arbitrary unit entries can be used. This is a true finite unitary left/right multiplication, preserving every singular value and trace norm; it is not a physical rephasing of any orbit. By (6), (10) the resulting matrix has entries
+\[
+                       N^{-1/2}\lambda^{-n/2}c_{n,h}(q_i,\eta_j).
+ \tag{16}
+\]
+The compact endpoint symbol \(c_{n,h}\) extends smoothly by periodization to the ordinary unit two-torus; the local support is strictly inside the chosen lifts, so no artificial discontinuity is introduced. Its fixed high derivative norms are uniformly bounded. Its absolutely summable ordinary Fourier coefficients therefore satisfy
+\(\sum_{a,b\in\mathbb Z}|\widehat c_{n,h}(a,b)|\le C\), by fixed-order integration by parts on the two-dimensional torus. This holds for the actual \(n,h\) at the critical relation, not an extrapolation of low Fourier modes.
+
+Each separated Fourier character \(e^{2\pi i(aq_i+b\eta_j)}\) gives a finite rank-one matrix (row and column vectors of modulus-one entries), with unique nonzero singular value \(N\). Therefore the trace norm of (16), by absolute Fourier summation and the triangle inequality, is at most
+\[
+                           C\sqrt N\,\lambda^{-n/2}=O_b(1).
+ \tag{17}
+\]
+This is the advantage of controlling the true joint endpoint phase remainder in (7), beyond controlling individual momentum-beam norms.
+
+The first-order correction matrix has every column norm bounded by \(C h(1+n)^B q^n\), from (14) and the ordinary normalized sampling of a uniformly compact leading graph. For any matrix with columns \(v_j\), its trace norm is bounded by \(\sum_j\|v_j\|_2\), writing it as a sum of the column rank-one matrices against orthonormal input basis vectors. Consequently the entire first-order correction costs at most
+\[
+                       C N h(1+n)^B q^n=o(1)
+\]
+since \(Nh=1/(2\pi)\), \(q<1\), and \(n\asymp\log N\). No joint input-momentum derivative estimate for this correction is needed. The sampled vector remainder costs at most \(C N(1+n)h^2=o(1)\) by the same rank-one column bound. Together with (17) this proves (1), because multiplication by the unitary \(U_N^n\) converting \(K_r\) to its chronological product does not change the trace norm. All estimates are for the literal fixed map and the originally defined isotropic positive aperture, now in a sufficiently small fixed local box.
+
+\subsubsection{Boundary}
+
+The shorter-duration chronological Egorov proof controls a true mark but fails to identify a critically thin collapsed isotropic anti-Wick strip. The HS proof controls individual finite momentum beams at exactly critical duration. Here the new analytic mixed-boundary estimate controls the *joint* phase and leading amplitude of all such beams, and the first-order refinement reduces the matrix remainder in trace norm. Thus this argument yields a bounded trace norm for the actual noncommuting critical chronology without replacing it by a collapsed strip or assuming an anisotropic Egorov approximation at the forbidden endpoint. The trace-norm analysis after all endpoints have been factored is special to a single small hyperbolic fixed-point aperture.
+
+The actual long Heisenberg-time marked periodic-orbit formula for the sharp run-start indicator still has to be derived separately. In particular a run-start mark selects only the corresponding marked roots of a long primitive, not all its unmarked roots. A true quantum \(O(1)\) trace-norm bound, even if transferred without error to this marked orbit observable, is not by itself the \(N^{-1/2}\) amplitude scale needed to control its unmarked canonical sector. No bound on \(V_N-8/3\), no evaluation of the full signed complement, and no BGS conclusion is asserted.
+
+
+\noindent\BgsSource{mathematics/fixed-map/native_mark_transfer_polarization_and_root_normalization_obstruction.md}{Companion proof source.}\par
+\subsection{Polarized half-density marks and exact orbit-root normalization}
+The first two calculations are exact diagnostics for a possible marked-transfer mechanism: the soluble bare linear component and its local polarized critical dilation. They are not substituted for the literal fixed nonzero-coupling dynamics. The third statement is an exact normalization barrier on the actual multiple-insertion shore families, independent of semiclassical approximation.
+
+\paragraph{Exact bare projected mark.}
+Use the unchanged ordinary odd midpoint convention, bare $L$ with expanding multiplier $\lambda=3+2\sqrt2$, zero characteristic, bare $M_N$, physical Darboux eigenframe of TRACE765 section B. In this calculation alone set the kick to zero. Put $h=(2\pi N)^{-1}$, $\epsilon=N^{-1/2}$ and for ordinary Fourier label $k$ write $\alpha=k\cdot e_u$, $\beta=k\cdot e_s$. Its exact Zak/guiding split gives multiplication by the torus character as $W_N(k)\otimes B_k$, where
+\[
+ B_k=\exp(\epsilon S_k),\qquad S_k=i\sqrt{2\pi}(\alpha z+i\beta\partial_z),
+\]
+and the bare half-density-normalized prequantum evolution is $M_N\otimes T$, $T\psi(z)=\psi(z/\lambda)$. The transverse ground has right vector 1 and left evaluation $\delta_0$ (direct by dilation and its fixed evaluation, in the bare rank-one splitting of TRACE765). For $c=\sqrt{2\pi}$ the central BCH identity gives
+\[
+ B_k\psi(z)=e^{i\epsilon c\alpha z-i\pi\alpha\beta/N}\psi(z-\epsilon c\beta),
+ \qquad \delta_0(B_k1)=e^{-i\pi\alpha\beta/N}.
+\]
+The projected Fourier mark has modulus one for every ordinary label, not the isotropic coherent Gaussian overlap. The ground projection is nonorthogonal (constant/evaluation). This is an exact ordering effect in the bare model.
+
+For $m\geq1$ let $\Lambda=\lambda^m$. The transverse operator $T^mB_k$ maps
+\[
+ \psi(z)\longmapsto e^{i\epsilon c\alpha z/\Lambda-i\pi\alpha\beta/N}
+                   \psi(z/\Lambda-\epsilon c\beta).
+\]
+Its flat trace is obtained at the unique fixed point $z_*=-\epsilon c\beta/(1-\Lambda^{-1})$ of the argument map with reciprocal Jacobian $(1-\Lambda^{-1})^{-1}$, hence equals
+\[
+ \operatorname{Tr}_{\rm flat}(T^mB_k)=\frac1{1-\Lambda^{-1}}
+         \exp\left[-\frac{i\pi\alpha\beta}{N}\frac{1+\Lambda^{-1}}{1-\Lambda^{-1}}\right].
+\]
+This is the real affine delta-kernel trace, equivalently the fixed-$N,k,m$ heat regularization of TRACE765 section G; no uniform heat cutoff estimate is presumed. The guiding factor is exactly $\operatorname{Tr}(M_N^mW_N(k))$. In the bare marked prequantum fixed-point formula the scalar weight $\sqrt\Lambda/|\det(I-L^m)|=\Lambda^{-1/2}/(1-\Lambda^{-1})^2$ differs from the exact bare Gaussian/metaplectic physical scalar $|\det(I-L^m)|^{-1/2}=\Lambda^{-1/2}/(1-\Lambda^{-1})$ by $(1-\Lambda^{-1})^{-1}$. Removing this extra factor gives the marked bare physical-weighted orbit sum as the pure phase above times the actual bare guiding Weyl trace. For proportional clocks and polynomial ordinary labels the phase differs from $e^{-i\pi\alpha\beta/N}$ by an exponentially small error. In adapted Darboux coordinates $(u,s)$ the unit factor is exactly the ordinary left-order versus Weyl-order multiplier of $e^{2\pi i(\alpha u+\beta s)}$, by the scalar commutator. It is not suppression of the mark by Gaussian smoothing. This is a bare calculation only.
+
+\paragraph{Critical polarized dilation has order-one flat trace norm.}
+In flat canonical coordinates $(u,s)$ on the line use the left quantization
+\[
+ (\operatorname{Op}_h^L b)f(u)=(2\pi h)^{-1}\int e^{i(u-v)s/h}b(u,s)f(v)\,dv\,ds.
+\]
+For fixed smooth compactly supported apertures $\chi_u,\chi_s$ set $b_r=\lambda^{-r/2}\chi_u(u)\chi_s(s)e^{i(\lambda^{-r}-1)us/h}$. Fourier inversion gives the exact identity
+\[
+ \operatorname{Op}_h^L(b_r)=M_{\chi_u}D_r\chi_s(hD),\quad
+ D_r f(u)=\lambda^{-r/2}f(\lambda^{-r}u),\quad D=-i\partial_u,
+\]
+with unitary $D_r$. In particular without apertures the small pointwise scalar amplitude quantizes to a unitary, not a small coherent effect. With apertures, $M_{\chi_u}D_r=D_rM_{\chi_u(\lambda^r\cdot)}$; rescale $u=h x$ by the unitary $L^2$ scaling. Then the trace norm equals that of $M_{\chi_u(t x)}\chi_s(D_x)$, $t=h\lambda^r$. At critical $r=\lceil\log_\lambda N\rceil+b$, $t$ stays in a fixed positive compact interval. Put $w(x)=(1+x^2)^{-1}$, $f_t(x)=\chi_u(t x)$ and factor
+\[
+ M_{f_t}\chi_s(D)=\big[M_{f_t}(1+D^2)^{-1}M_{w^{-1}}\big]
+                        \big[M_w(1+D^2)\chi_s(D)\big].
+\]
+The first bracket has kernel $f_t(x)R(x-y)w(y)^{-1}$ for fixed exponentially decaying resolvent kernel $R$, with uniformly bounded $x$ support, so has uniformly bounded Hilbert--Schmidt norm. The second is Hilbert--Schmidt by Plancherel because $w$ and $(1+\xi^2)\chi_s(\xi)$ are square-integrable. The product is trace class with uniformly bounded norm (the identity on the Schwartz core extends by boundedness). This is a correct-polarization critical flat trace norm estimate, not the isotropic anti-Wick strip estimate.
+
+For the actual nonlinear local chart with true density $q_p$ the area phase has exact mixed-coordinate form $\Delta_r(u,s)=\pm[S_p(u,s)-S_p(u/\lambda_p^r,s)]$, where $S_p(u,s)=\int_0^u\int_0^s q_p(v,t)\,dt\,dv$. The relative amplitude simplifies by the exact frame telescope of TRACE1139 section 1, applied to all $r$ consecutive fixed dates:
+\[
+ a_r(x)=\sqrt{q_p(u/\lambda_p^r,s)/q_p(u,s)}.
+\]
+Indeed the unsteady-frame factors telescope from $A_p(y_r)$ to $A_p(z_r)$ with $\lambda_p^r$, the incoming/outgoing chart tails give $A_x(y_r)$ and $1/A_x(z_r)$, and overlapping product charts change separated coordinates by $f(u),g(s)$ with $q_p(u,s)=f'(u)g'(s)$ on the source-centered axis $g(s)=0$. This recovers the true isolated correction; metric coboundaries cancel on the decaying tails. It is uniformly $C^{3/4}$, and with $q_p(0,s)=1$ its limit is $q_p(u,s)^{-1/2}$. These are polarized mixed-generating-function and relative metric amplitudes, not a collapsed positive classical indicator. But $q_p$ is not replaced by 1: a fixed area-phase discrepancy is multiplied by $N$. The actual corrected prequantum band comparison of TRACE765 by itself gives no exact literal W6 transfer for this fast mark, and its ordinary transverse packet displacement cost at frequencies $|k|\asymp N$ is bounded only by $e^{O(\sqrt N)}$, not by a controlled marked outer-band estimate. A true nonlinear polarized projection and phase-faithful marked W6-to-quantum trace theorem are still missing.
+
+\paragraph{Actual root normalization is a separate barrier.}
+In the true fixed-$k$ multiple insertion shore $\Gamma_m$, every geometric primitive has full period $m$ and precisely $k$ intrinsic inserted run starts. Its unmarked trace subtotal is $p_m^{\rm shore}=m\sum_{\gamma\in\Gamma_m}\beta_\gamma$. The corresponding root-start-marked physical orbit subtotal is $R_m^{\rm mark}=k\sum_{\gamma\in\Gamma_m}\beta_\gamma$. Even if a future exact chronological transfer handles all source-global eligibility filters and obtains a true critical quantum trace norm $O(1)$, yielding $|R_m^{\rm mark}|\leq C$, this only bounds $|p_m^{\rm shore}/N|=O_k(1)$ and the normalized shore energy by $O_k(N)$. More generally a uniform bound $|R_m^{\rm mark}|\leq\varepsilon_N$ implies shore energy at most $C_kN\varepsilon_N^2$. Bounded energy by this argument needs $\varepsilon_N=O(N^{-1/2})$; vanishing energy needs $o(N^{-1/2})$. To delete the interference with the entire actual trace by Cauchy and the known $V_N=O(N/\log N)$ one needs the stronger $\varepsilon_N=o(\sqrt{\log N}/N)$. These are sufficient norm targets, not claims that exact phases can never achieve deletion otherwise. Cyclic averaging of the run-start mark preserves the marked trace and gives root average $k/m$; summing its shifts restores the factor $m$ and its norm cost. Thus even a solved critical local rank and exact marked-trace transfer would not by themselves yield the needed full Heisenberg shore control. The nonlinear actual signed pair residual remains open.
+
+\noindent\textbf{BGS-TRACE-2308.} \BgsSource{mathematics/fixed-map/native_lower_secular_channel_exact_rational_characters_and_cue_hs_scale.md}{Proof source.}\par
+\subsection{The complete lower secular channel in irreducible rational U(N) characters}
+Keep the exact physical fixed pin, odd tower and canonical tent $w$. In the preceding anti-reciprocal Gram reduction let $c_{p,L}=[x^pt^L]P_N(x,t,t)$ be the finite lower diagonal coefficient ($p\geq1,0\leq L\leq N-2$), distinct from the original characteristic coefficients. Its exact full canonical discrepancy is
+\[
+ V_N-N^{-1}\sum_m w(m/N)=N^{-2}\sum_{p\geq1}\sum_{L=0}^{N-2}
+   [w(p/N)-w((p+N-1-L)/N)]c_{p,L}.
+\]
+For $H(p,r)=(p-r,1^r)$, $0\leq r<p$, the hook partition of size $p$, and $\chi_{[\alpha,\beta]}$ the irreducible rational $U(N)$ character of signature $(\alpha_1,\ldots,\alpha_{\ell(\alpha)},0,\ldots,0,-\beta_{\ell(\beta)},\ldots,-\beta_1)$, we have the exact deterministic formula
+\[
+ \boxed{\ c_{p,L}=(-1)^L\sum_{\substack{r+s=L\\0\leq r,s<p}}
+           \chi_{[H(p,r),H(p,s)]}(U_N)\ }.
+\]
+The stable length condition is precisely $r+s+2\leq N$; there is no restriction on the total size $p$ beyond the indicated hook bounds, or a further finite-size correction. All these are characters evaluated on the actual literal matrix, not a random ensemble. For the reference calculation only, take Haar $U(N)$. Then
+\[
+ \mathbb E c_{p,L}=0,\qquad
+ \mathbb E c_{p,L}\overline{c_{q,M}}=\mathbf1_{p=q,L=M}n_{p,L},
+ \quad n_{p,L}=\max(0,\min(L,p-1)-\max(0,L-p+1)+1).
+\]
+Consequently the squared Hilbert--Schmidt budget of this lower channel satisfies
+\[
+ \mathbb E\sum_{N/4<p<7N/4}\sum_{L=0}^{N-2}|c_{p,L}|^2=(119/192+o(1))N^3.
+\]
+An $o(N)$ Hilbert--Schmidt norm bound is thus substantially stronger than the reference root-mean-square size $N^{3/2}$. This expectation alone does not imply failure of that budget in probability. In contrast, the exact signed canonical deficit above has reference mean zero and variance $(2008/105+o(1))/N$. No analogous bound on the weighted deterministic character sum at the actual fixed pin is supplied.
+
+\paragraph{Self-contained finite companion and Weyl-alternant identity.}
+Write $D(u)=\sum_{j=0}^N C_j u^j$, $D(u)^{-1}=\sum_{l\geq0}h_lu^l$ with $h_l=0$ for negative $l$, and $G_{p,r}=[u^p]D_{\leq r}(u)/D(u)$. These are the coefficient tails of the actual $G=(Z-1)/A$ for positive $p$. Set $H=N-1$, $D_g=H-r-s>0$. From $C_{\rm act}=G-xZ/[(1-xT)(1-xT')]$, the coefficient of the subtracted term at $x^pT^rT'^s$ factors exactly as
+\[
+ \left[\sum_{a=0}^r C_{r-a}\overline{h_{p-s-1-a}}\right]
+ \left[\sum_{b=0}^s\overline{C_{s-b}}h_{p-r-1-b}\right].
+\]
+Indeed expand the two geometric series and use the explicit coefficient $C_jh_{q-j}$ of $F_q(T)$, with the negative-index convention. The full secular convolution at $p+D_g>0$ is zero, so its complementary tails and $C_{N-b}=C_N\overline{C_b}$ give
+\begin{align*}
+ G_{p+D_g,r+D_g}&=-C_N\sum_{b=0}^s\overline{C_{s-b}}h_{p-r-1-b},\\
+ G_{p+D_g,s+D_g}&=-C_N\sum_{a=0}^r\overline{C_{r-a}}h_{p-s-1-a}.
+\end{align*}
+Thus the lower coefficient of $C_{\rm act}$ is precisely $G_{p,r}\overline{G_{p,s}}-G_{p+D_g,r+D_g}\overline{G_{p+D_g,s+D_g}}$.
+
+Let $C$ be multiplication by $z$ modulo $z^ND(1/z)$ with basis $e_i=z^i$, $0\leq i\leq H$. The exact resolvent identity
+\[
+ \sum_{n\geq0}(C^ne_0)_i u^n=u^i D_{\leq H-i}(u)/D(u)
+\]
+follows because $(1-uz)\sum_{i=0}^H u^iz^iD_{\leq H-i}(u)=D(u)-u^Nz^ND(1/z)$. Hence $(C^p)_{i,j}=G_{p+j-i,H-i}$ for $p\geq0$. For distinct unit-circle eigenvalues, reversal-conjugation $f(z)\mapsto z^H\overline{f(1/\bar z)}$ on degree $\leq H$ intertwines multiplication by $z$ and $z^{-1}$: evaluate at each actual root and use uniqueness of interpolation. In matrix terms $C^{-p}=J\overline{C^p}J$, $J$ coordinate reversal. Choose holes $i=s$, $j=H-r$ with $i<j$. The lower coefficient just derived is the minor
+\[
+ (C^{-p})_{i,i}(C^p)_{j,j}-(C^p)_{i,j}(C^{-p})_{j,i}.
+\]
+It is the determinant ratio for replacing exactly base monomials $z^i,z^j$ by $z^{i-p},z^{j+p}$ in the evaluation Vandermonde, since quotient remainders agree at every eigenvalue. If $p\leq s$ or $p\leq r$, an exterior replacement is instead a duplicate retained base exponent, giving zero. Otherwise the new exponents lie strictly outside the base band, and moving low to first and high to last in ascending order has parity $(-1)^{s+r}$. Sorted decreasing exponents minus the base exponents $H,\ldots,0$ are $(p-r,1^r,0^{N-r-s-2},-1^s,-(p-s))$. The exact Weyl alternant is therefore the mixed-hook character with sign $(-1)^{r+s}$. Summing $r+s=L$ proves the formula; the pole-removal tail cannot affect this lower channel. The argument for distinct eigenvalues extends by continuity to multiplicities. This companion identity and its alternant proof are independent of any universal-character specialization.
+
+\paragraph{Independent virtual-alphabet character derivation.}
+The alternate stable rational-character identity is the Littlewood formula, recorded with its length hypothesis by S.~P.~Albion, \emph{Universal characters twisted by roots of unity}, Algebraic Combinatorics 6 (2023), 1653--1676, DOI 10.5802/alco.320; arXiv:2212.07343v3, section 2, equations (2.9),(2.10), printed pages 7--8. The directly checked identity is
+\[
+ rs_{\alpha,\beta}(Z;Y)=\sum_\nu(-1)^{|\nu|}s_{\alpha/\nu}(Z)s_{\beta/\nu'}(Y),\qquad
+ rs_{\alpha,\beta}(Z;Z^{-1})=s_{[\alpha,\beta]}(Z)
+ \quad(\ell(\alpha)+\ell(\beta)\leq N),
+\]
+where $Z$ is $N$ nonzero variables. Albion credits D.~E.~Littlewood, \emph{On invariant theory under restricted groups}, Philos. Trans. Roy. Soc. London Ser. A 239 (1944), 387--417. The classical universal-character framework is K.~Koike, \emph{On the decomposition of tensor products of the representations of the classical groups: By means of the universal characters}, Adv. Math. 74 (1989), 57--86, DOI 10.1016/0001-8708(89)90004-2. We use its stable length specialization including equality, not a presumed bound on the number of boxes.
+
+In formal symmetric-function alphabets let $C(X,Z)=\exp(\sum_{m\geq1}p_m(X)p_m(Z)/m)$ be the ordinary Cauchy kernel and $E(X,Y)=\exp(-\sum_{m\geq1}p_m(X)p_m(Y)/m)$ the dual product. Multiply their usual Schur expansions: $E=\sum_\nu(-1)^{|\nu|}s_\nu(X)s_{\nu'}(Y)$ and $C=\sum_\lambda s_\lambda(X)s_\lambda(Z)$. By the skew Littlewood--Richardson expansion, the coefficient of $s_\alpha(X)s_\beta(Y)$ in $E(X,Y)C(X,Z)C(Y,W)$ is precisely $rs_{\alpha,\beta}(Z;W)$. Thus degree by degree,
+\[
+ E(X,Y)C(X,Z)C(Y,W)=\sum_{\alpha,\beta}s_\alpha(X)s_\beta(Y)rs_{\alpha,\beta}(Z;W).
+\]
+Set $Z$ to the actual eigenvalues, $W=Z^{-1}$ and $X=u(1-T),Y=v(1-T')$ as virtual alphabets, i.e. $p_m(X)=u^m(1-T^m)$ and $p_m(Y)=v^m(1-T'^m)$. Then the two Cauchy factors are $D(uT)/D(u)$ and $\bar D(vT')/\bar D(v)$ (coefficient conjugation), while the dual factor is
+\[
+ E(X,Y)=\frac{(1-uv)(1-uvTT')}{(1-uvT)(1-uvT')}=R(uv,T,T')^{-1}.
+\]
+Extracting equal degrees in $u,v$ and replacing $uv$ by $x$ gives exactly the physical normalized centered ratio $Z(x,T,T')/R$, since $R^{-1}$ itself has only equal-degree powers. This is formal diagonal extraction, not separate eigenangle averaging.
+
+The virtual specialization has $h_0=e_0=1$, $h_j[1-T]=1-T$, $e_j[1-T]=(1-T)(-T)^{j-1}$ for $j\geq1$, by the generating functions $(1-Tz)/(1-z)$ and $(1+z)/(1+Tz)$. A nonhook partition has second row at least two, hence its first two Jacobi--Trudi rows consist entirely of the same $1-T$ and vanish. For a hook $(a,1^r)$ use $s_{(a,1^r)}=\sum_{i=0}^r(-1)^i h_{a+i}e_{r-i}$; the finite geometric sum gives $(1-T)(-T)^r$. Homogeneity adds $u^p$ for size $p$. Thus the constant term is 1, and all positive equal-degree terms have common factor $(1-T)(1-T')$. Dividing yields
+\[
+ C_{\rm act}=\frac{Z/R-1}{(1-T)(1-T')}
+  =\sum_{p\geq1}x^p\sum_{0\leq r,s<p}(-T)^r(-T')^s
+                    rs_{H(p,r),H(p,s)}(Z;Z^{-1}).
+\]
+The exact pole-removal universal tail has angular exponents at least $N$ and cannot affect any coefficient on the lower diagonal $L\leq N-2$. Putting $T=T'=t$ and applying the stated stable rational-character identity proves the boxed formula. In particular $p=1,L=0$ gives the adjoint character $|\operatorname{Tr}U|^2-1$, checking the sign and center subtraction directly.
+
+\paragraph{Exact reference covariance and signed directional scale.}
+Every admissible $(p,r,s)$ has a distinct nontrivial $U(N)$ highest-weight signature, because its positive and negative parts recover the two nonempty hooks, including at the boundary $r+s+2=N$. Their equal box count is $p$. Irreducible character orthogonality under Haar therefore gives the stated exact covariance. The coefficients are real by conjugate exchange of $r,s$; no extra covariance factors arise because ordered signatures are distinct, and no independence of higher character moments is assumed.
+
+Writing $t=p/N,l=L/N$, the count $n_{p,L}/N$ converges uniformly up to $O(N^{-1})$ discretization to
+\[
+ b(t,l)=\max(0,\min(l,t)-\max(0,l-t)),\qquad
+    1/4\leq t\leq7/4,\ 0\leq l\leq1 .
+\]
+Its integral in $l$ equals $t^2$ for $1/4\leq t\leq1/2$, $2t-t^2-1/2$ for $1/2\leq t\leq1$ and $1/2$ for $1\leq t\leq7/4$. The double integral is $119/192$, giving the squared budget expectation by Riemann summation. Meanwhile the actual signed directional functional evaluated under Haar has exact variance
+\[
+ N^{-4}\sum_{p,L}n_{p,L}[w(p/N)-w((p+N-1-L)/N)]^2.
+\]
+Multiply by $N$ and take Riemann limit to get
+\[
+ \int_{1/4}^{7/4}\int_0^1 b(t,l)[w(t)-w(t+1-l)]^2\,dl\,dt=2008/105.
+\]
+For the exact rational integration split $t$ at $1/4,1/2,3/4,1,5/4,3/2,7/4$ and $l$ at the active lines $0,1,t,2t,t-1/4,t-1/2,t-3/4$ in $[0,1]$. Each tent is zero or one of its quadratic branches, each active $b$ linear, and the 12 nonzero polynomial subcells give the stated rational constant (finite exact replay). This establishes the reference directional variance but not a high-probability lower bound on the HS budget.
+
+Therefore a more structurally precise actual deterministic objective is the weighted signed mixed-character sum
+\[
+ \frac1{N^2}\sum_{p,r,s:\,r+s\leq N-2,\,r,s<p}(-1)^{r+s}
+    [w(p/N)-w((p+N-1-r-s)/N)]\chi_{[H(p,r),H(p,s)]}(U_N)\longrightarrow0.
+\]
+The individual terms are true balanced rational tensor-subquotient traces of the literal $U_N$, of generally growing degree $p\asymp N$. Neither fixed-degree Expander or design averages nor the reference ensemble's orthogonality estimates their deterministic evaluation at the pin. The actual character sum, signed complement and BGS remain unresolved.
+
+\noindent\BgsSource{mathematics/fixed-map/native_companion_two_minor_lower_channel_hs_barrier.md}{Companion proof source.}\par
+\subsection{Two-companion-minor representation of the lower secular
+channel}\label{dirac2308-comp1-two-companion-minor-representation-of-the-lower-secular-channel}
+
+\textbf{Companion to the exact rational-character theorem, not an
+additional native limit claim.} Retain the actual literal simple
+\(U_N\), zero characteristic, \(\tau=10^{-80}\), \(N=41^n\). Use the
+exact finite polynomial \(P_N\) and its lower diagonal coefficients
+\(c_{p,L}\) from the global anti-reciprocal Gram theorem. Below, \(c_j\)
+with one subscript always denotes a secular coefficient, not a
+lower-channel coefficient. This proof gives the lower-channel rational
+character equality directly from elementary interpolation and the Weyl
+alternant, then an exact \(N\)-dimensional two-minor representation. The
+resulting signed telescoping is \textbf{not} an estimate of native
+inter-source compensation.
+
+\subsubsection{1. Exact elementary coefficient identity without a
+universal rational Cauchy
+theorem}\label{dirac2308-comp1-exact-elementary-coefficient-identity-without-a-universal-rational-cauchy-theorem}
+
+Write \(D(z)=\det(I-zU)=\sum_{j=0}^N c_j z^j\),
+\(1/D(z)=\sum_{j\ge0}h_jz^j\), and set \(h_j=0\) for \(j<0\). Let
+\(F_p(T)=\sum_r c_r h_{p-r}T^r\) be the ratio coefficient (with
+\(c_r=0\) off \(0\le r\le N\)), and for \(p\ge1\) set \[
+  g_{p,r}=[T^r](F_p(T)/(1-T))=\sum_{i=0}^r c_i h_{p-i}.
+\] It vanishes for \(r\ge\min(p,N)\); put \(g_{p,r}=0\) for \(p\le0\).
+Let \[
+G=(Z-1)/((1-T)(1-T'))=\sum_{p\ge1}x^p G_p(T)\overline{G_p}(T').
+\] where \(G_p=F_p/(1-T)\) and \(Z\) is the original exact centered
+ratio. The raw divided error is \[
+ C_{\rm act}=G-\frac{xZ}{(1-xT)(1-xT')}.
+\] This follows from \(R^{-1}=1-x(1-T)(1-T')/((1-xT)(1-xT'))\). The
+universal tail removed in \(P_N\) is supported on \(r,s\ge N\), so every
+lower coefficient with \(L=r+s\le N-2\) is unchanged.
+
+Fix \(r,s\ge0,\ L\le N-2,\ d=N-1-L>0\). For \(p\ge1\) the coefficient of
+the convolution term \(xZ/((1-xT)(1-xT'))\) at \(x^pT^rT'^s\) factors
+exactly as \[
+ \left(\sum_{a=0}^r c_{r-a}\overline{h_{p-s-1-a}}\right)
+ \left(\sum_{b=0}^s \overline{c_{s-b}}h_{p-r-1-b}\right).        \tag{1}
+\] Indeed the \(a,b\) shift gives the pair of ratio entries
+\(F_{p-1-a-b,r-a}\overline{F_{p-1-a-b,s-b}}\); substituting the
+elementary \(c,h\) formulas separates the independent summations. Terms
+with negative first degree are automatically zero under \(h_j=0\). The
+\(p-1-a-b=0\) term uses precisely \(F_0=1\) and obeys the same formula.
+
+The total secular convolution \(\sum_i c_i h_{p+d-i}=0\) and
+self-inversive \(c_{N-b}=c_N\bar c_b\) give \[
+g_{p+d,r+d}
+  =-\sum_{i=N-s}^N c_i h_{p+d-i}
+  =-c_N\sum_{b=0}^s\overline{c_{s-b}}h_{p-r-1-b}.
+\] The conjugate version with \(r,s\) interchanged equals \(-\bar c_N\)
+times the first factor of (1). As \(|c_N|=1\), the lower physical
+coefficient itself is therefore exactly \[
+[x^p T^r T'^s]P_N
+       =g_{p,r}\bar g_{p,s}-
+                   g_{p+d,r+d}\bar g_{p+d,s+d}.                 \tag{2}
+\] This is a per-coefficient statement before summing \(r+s=L\), and
+uses no stable-range character product theorem.
+
+\subsubsection{2. Companion interpolation and the rational
+character}\label{dirac2308-comp1-companion-interpolation-and-the-rational-character}
+
+Let \(P_U(z)=z^N+c_1z^{N-1}+\cdots+c_N=\prod_i(z-\lambda_i)\). Denote by
+\(M\) multiplication by \(z\) in the \(N\)-dimensional quotient
+polynomial algebra modulo \(P_U\), in the ascending monomial basis
+\(e_0,\ldots,e_h\), \(h=N-1\). This notation does not denote the bare
+quantum cat matrix. It is invertible because the roots are on the unit
+circle. Evaluation at the distinct actual \(\lambda_i\) is an invertible
+Vandermonde change of basis and sends \(M\) to
+\(\operatorname{diag}\lambda_i\).
+
+The elementary interpolation identity is \[
+\sum_{a\ge0}u^a(M^a e_0)_i
+                  =u^i D_{\le h-i}(u)/D(u),\qquad 0\le i\le h. \tag{3}
+\] For a direct proof multiply \(\sum_{i=0}^h u^i D_{\le h-i}(u)z^i\) by
+\(1-uz\). The result is \(D(u)-u^N P_U(z)\), hence gives \(D(u)\) in the
+quotient. Since \(M^j e_0=e_j\) for \(0\le j\le h\), (3) gives every
+positive-power entry by shifting its index. Reversal \(J e_i=e_{h-i}\)
+obeys \(M^{-p}=J\overline{M^p}J\): on the roots
+\(J\bar f(z)=z^h\overline{f(z)}\), where conjugating multiplication by
+\(z\) is multiplication by \(z^{-1}\).
+
+Put \(n=h-r=s+d\). For \(p\ge1\) the entries \((M^p)_{nn}=g_{p,r}\),
+\((M^{-p})_{ss}=\bar g_{p,s}\), \((M^p)_{sn}=g_{p+d,r+d}\), and
+\((M^{-p})_{ns}=\bar g_{p+d,s+d}\) follow from (3) and reversal. Thus
+(2) is precisely \[
+ \boxed{\quad [x^p T^rT'^s]P_N=
+             (M^{-p})_{ss}(M^p)_{nn}
+                         -(M^p)_{sn}(M^{-p})_{ns} .\quad}        \tag{4}
+\] The right side is a two-column interpolation minor in the quotient
+algebra, a true \(N\)-dimensional representation instead of
+exponential-dimensional hook tensors.
+
+When \(r,s<p\), the rational irreducible of highest weight
+\((p-r,1^r,0^{N-r-s-2},-1^s,-(p-s))\) has Weyl alternant exponents equal
+to \(0,\ldots,h\) with the two holes \(s,n\) replaced by \(s-p,n+p\).
+Replace those two base Vandermonde columns, using the interpolation
+coordinates \(M^{-p}e_s,M^p e_n\). Its determinant divided by the
+original Vandermonde is the minor (4). Moving the new smallest column
+from position \(s\) to the beginning and the new largest column from
+\(n\) to the end contributes precisely \((-1)^{s+h-n}=(-1)^{r+s}\). Thus
+the signed rational character equals (4) without using a universal
+Cauchy identity. If \(s\ge p\), \(M^{-p}e_s=e_{s-p}\), and both relevant
+entries vanish; if \(r\ge p\), \(M^pe_n=e_{n+p}\) and both relevant
+entries vanish. This covers the unsupported hooks as zero (and agrees
+with the exact formal support). Summing over \(r+s=L\) proves \[
+ c_{p,L}=\sum_{s=0}^L \big[(M^{-p})_{ss}(M^p)_{s+h-L,s+h-L}
+                    -(M^p)_{s,s+h-L}(M^{-p})_{s+h-L,s}\big].
+\] The interpolation proof was for the distinct roots of the native map;
+the polynomial coefficient identity extends by continuity at repeated
+roots if wanted. It is an alternative finite algebra proof of the
+existing rational-character representation, not a separate asymptotic
+assertion.
+
+\subsubsection{3. Exact signed telescoping does not create free native
+cancellation}\label{dirac2308-comp1-exact-signed-telescoping-does-not-create-free-native-cancellation}
+
+This lower-dimensional representation makes the remaining scalar
+circularity explicit. For \(0\le s<n\le h\), \(d=n-s\), denote the first
+product of (4) by \(a_{s,n}(p)\), and let
+\(a_{n,s}(p)=(M^{-p})_{nn}(M^p)_{ss}\). Because \(M^j e_0=e_j\), its
+off-diagonal product is exactly \(a_{n,s}(p+d)\). Also \[
+ a_{s,n}(p-d)=(M^{-p})_{s,n}(M^p)_{n,s}\qquad(p>d).
+\] Thus summing the canonical coefficient identity with weights
+\(w_p-w_{p+d}\) (\(w_p=w(p/N)\)), and reindexing the shifted terms,
+gives for every active \(p>N\) \[
+ \sum_{s<n}
+ \big[(M^{-p})_{ss}(M^p)_{nn}+(M^{-p})_{nn}(M^p)_{ss}
+       -(M^{-p})_{s,n}(M^p)_{n,s}-(M^{-p})_{n,s}(M^p)_{s,n}\big]
+             =|\operatorname{Tr}U^p|^2-N .
+\] The boundary shifts are legitimate since \(d\le N-1\) and the
+canonical weight is supported strictly above \(N\). The equality is
+exactly the product-of-traces identity minus
+\(\operatorname{Tr}(M^{-p}M^p)=N\). It therefore restores the complete
+desired scalar deficit and does not prove its cancellation. Bounding the
+minors by ordinary companion spectral radius (one) loses their angular
+interference, and the companion's eigenvector Vandermonde conditioning
+is not controlled by local near-orthogonality of short monomial
+prefixes. In particular controlling only the norm of the physical
+unitary, which is exactly one, does not transfer a bound to all dual
+interpolation rows.
+
+\subsubsection{4. Deterministic failure of necessity of the proposed
+lower-channel HS
+budget}\label{dirac2308-comp1-deterministic-failure-of-necessity-of-the-proposed-lower-channel-hs-budget}
+
+This paragraph is deliberately \textbf{nonnative}. It reuses the already
+known sharp clock-cluster boundary construction of TRACE2284, replicated
+by the same root-of-unity device as the coarse-prefix comparisons. The
+new point is a direct lower-channel HS failure even when the canonical
+scalar has its target limit and the coarse native all-clock exponential
+upper guard holds. It is not a counterexample to the literal map, not an
+argument that the budget is insufficient, and does not claim matching
+the exact native short complex traces.
+
+Fix any \(A>1\) in the usual all-clock bound \(C A^m\). On \(N=41^t\)
+choose a divisor \(L=41^j\asymp\log N\) with \(L\ge\log N/\log A\), and
+let \(M_0=N/L\) (thus \(M_0\to\infty\)). Start with the \(M_0\)-clock;
+remove \(a=2\lfloor\sqrt{M_0}/2\rfloor\) consecutive nodes
+conjugate-symmetrically about \(-1\), and insert \(a\) copies of 1 in
+their place. Keep the original site at 1. At every active base canonical
+clock the old clock trace is zero, the removed geometric run is \(O(1)\)
+uniformly, and the inserted trace equals \(a\). Hence its normalized
+canonical energy tends to \(8/3\), because \(a^2/M_0\to1\).
+
+Replicate by taking all the \(L\)-th roots of every resulting base
+eigenvalue. The full determinant is \(D_N(z)=D_{M_0}(z^L)\); its
+\(m\)-trace vanishes unless \(L\mid m\), and at \(m=Lr\) equals
+\(L p_r^{\rm base}\). The full canonical energy is therefore
+\textbf{exactly} the base canonical energy, tending to \(8/3\). All
+nonzero positive traces obey \(|p_m|\le N\le A^L\le A^m\). This is only
+the coarse all-clock prefix upper, not equality of the true native
+prefix.
+
+The removed nodes \(\zeta\) have negative real parts, and are
+conjugate-paired, so their product
+\(P_{\rm rem}(z)=\prod_{\rm removed}(1-\zeta z)\) has nonnegative real
+coefficients with constant one (each pair gives
+\(1-2\operatorname{Re}\zeta\,z+z^2\)). The base inverse secular
+polynomial is exactly \(P_{\rm rem}(z)/[(1-z)^a(1-z^{M_0})]\). At
+\(r=\lfloor M_0/2\rfloor\) its coefficient
+\(h_r^{\rm base}\ge\binom{r+a-1}{a-1}\ge (r/(a-1))^{a-1}\). In the
+replicated inverse determinant the coefficient at \(p=Lr\) is this same
+value, whereas the coefficient at \(p-1\) is zero. The lower channel at
+\(L_{\rm degree}=0\) is exactly \([x^pT^0T'^0]P_N=|h_p|^2-|h_{p-1}|^2\)
+from (2) (or directly setting \(r=s=0\) in the convolution formula).
+Therefore in the macroscopic \(p\)-range of the sufficient HS condition,
+\[
+ |c_{p,0}|\ge(r/(a-1))^{2(a-1)},\qquad p=L\lfloor M_0/2\rfloor\asymp N.
+\] This grows faster than every power of \(N\); in particular the
+proposed lower-channel HS budget \(o(N)\) fails grossly on this
+correctly targeted canonical sequence. If simple spectra are required,
+perturb all repeated phases by sufficiently small distinct amounts at
+each finite \(N\). Continuity preserves the strict coefficient lower
+with an arbitrary fixed factor loss, and perturbations can be made so
+small that the scalar energy difference and the coarse prefix effect
+both vanish. No such artificial perturbation estimates the actual native
+coefficients.
+
+The point is that large lower-channel coefficients can and do cancel in
+their signed aggregate; a strong unsigned HS budget is sufficient but
+not necessary, even for the intended scalar and with the coarse pressure
+upper. Actual global phase control in the signed native grouping remains
+necessary. No native scalar limit, unit void limit or Sine law is proved
+here.
+
+\noindent\textbf{BGS-TRACE-2309.} \BgsSource{mathematics/fixed-map/native_schur_cauchy_blaschke_partition_occupation.md}{Proof source.}\par
+\subsection{Actual Schur Cauchy partition law: finite Hardy projection and native Bernoulli lower edge}\label{dirac2309-0-actual-schur-cauchy-partition-law-finite-hardy-projection-and-native-bernoulli-lower-edge}
+
+For the literal physical unitary \(U_N\), zero characteristic, fixed \(\tau=10^{-80}\), \(N=41^n\), write \(D(z)=\det(I-zU_N)=\sum_{j=0}^N c_jz^j\), \(p_m=\operatorname{Tr}U_N^m\). Keep \(a\) in a compact interval \(I=[a_0,a_1]\subset(0,\infty)\), \(r=e^{-a/(2N)}\), \(x=r^2=e^{-a/N}\). All asymptotic constants may depend on \(I\) but not on the dimension or the radial point in \(I\).
+
+Use the complete positive Schur Cauchy measure on integer partitions \(\lambda=(\lambda_1\ge\cdots\ge\lambda_N\ge0)\),
+\[
+ \mathbb P_{N,a}(\lambda)=Z_N(a)^{-1}x^{|\lambda|}|s_\lambda(U_N)|^2,\qquad
+ Z_N(a)=\exp E_N(a),\quad E_N(a)=\sum_{m\ge1}x^m|p_m|^2/m.
+ \tag{1}
+\]
+This is an auxiliary exact partition measure of the actual fixed spectrum, not a randomization of the map and not the original eigenangle point process. The normalization follows from Schur Cauchy, with absolute convergence for \(x<1\). Its shifted occupied sites are \(h_i=\lambda_i+N-i\), a set of \(N\) distinct nonnegative integers. Write \(X_j={\bf1}_{j\in\{h_i\}}\).
+
+\textbf{New native result.} For some fixed \(c>0\), \(L=\lfloor c\log N\rfloor\), and \(q(a)=1-e^{-a}\), the complete law of \((X_0,\dots,X_{L-1})\) converges in total variation to independent Bernoulli \(q(a)\) variables, uniformly over \(a\in I\). In fact every specified pattern has probability within a relative factor \(1+O(LN^{-3/4})\) of the product Bernoulli probability. The partition length deficiency \(J=N-\ell(\lambda)\) has a geometric limit in total variation, uniformly on \(I\), with exact universal tail bound \(\mathbb P(J\ge k)\le q(a)^k\). The theorem controls a complete lower edge of a whole secular partition, not a selected primitive family. It gives no unconditional macroscopic partition-size or canonical BGS limit.
+
+\subsubsection{1. Exact full determinantal law from Schur alternants}\label{dirac2309-0-exact-full-determinantal-law-from-schur-alternants}
+
+Let the physical eigenvalues be \(u_1,\dots,u_N\), simple by FM-008 on this tower. The algebraic identities also hold for all finite unitary spectra, with repeated roots handled by continuity. Consider the operator \(A:\mathbb C^N\to\ell^2(\mathbb Z_{\ge0})\) with entries \(A_{j,i}=r^j u_i^j\), and \(C=A^*A\). Since the roots are distinct, the first \(N\) rows form an invertible Vandermonde times a diagonal matrix, so \(C\) is positive definite. The Schur alternant formula gives for any increasing set \(S\) of \(N\) nonnegative integer sites
+\[
+ |\det A_S|^2=x^{\sum_{h\in S}h}|\Delta(u)|^2|s_{\lambda(S)}(U_N)|^2.
+\]
+Here \(\sum h=|\lambda(S)|+N(N-1)/2\); the order reversal of the rows changes only a sign. Finite truncation of \(A\), ordinary Cauchy--Binet and monotone convergence give \(\sum_S|\det A_S|^2=\det C\). Hence (1) is exactly the projection determinantal measure with kernel
+\[
+ K=A(A^*A)^{-1}A^*,\qquad \mathbb P(\{h_i\}=S)=\det K_S.
+ \tag{2}
+\]
+For a bounded finitely supported diagonal weight \(t_j\), expanding the Cauchy--Binet formula after multiplication of row weights by \(1+t_j\) gives
+\[
+ \mathbb E\prod_j(1+t_jX_j)
+ =\det_{\mathbb C^N}(I+C^{-1}A^*\operatorname{diag}(t)A)
+ =\sum_{T}\det K_T\prod_{j\in T}t_j.
+\]
+The final sum is over subsets of the weight support, by finite Sylvester determinant formula. This proves all cylinder inclusion formulas, not merely the complete set probabilities.
+
+Define the finite inner Blaschke function
+\[
+ B(z)=\frac{D_r^*(z)}{D_r(z)},\qquad
+ D_r(z)=D(rz),\qquad D_r^*(z)=z^N\overline{D_r(1/\bar z)},\qquad
+ B(z)=\sum_{j\ge0}\beta_j z^j .
+ \tag{3}
+\]
+The column vectors of \(A\), viewed as Hardy functions, are the reproducing kernels \(1/(1-r u_i z)\) at the zeros \(r\bar u_i\) of \(B\). They are orthogonal to \(BH^2\) by evaluation. The orthogonal complement \(H^2\ominus BH^2\) has dimension \(N\): for a single Blaschke factor its complement is the one-dimensional evaluation line, and an inner-product-preserving multiplication gives \(K_{B_1B_2}=K_{B_1}\oplus B_1K_{B_2}\). Thus the span of the \(N\) independent columns is this full Hardy model space. Its reproducing kernel is
+\[
+ \sum_{j,k\ge0}K_{jk}z^j\bar w^k
+   =\frac{1-B(z)\overline{B(w)}}{1-z\bar w},
+ \qquad
+ K_{jk}=\delta_{jk}-\sum_{v=0}^{\min(j,k)}\beta_{j-v}\overline{\beta_{k-v}}.
+ \tag{4}
+\]
+Indeed subtract from the ordinary Hardy reproducing kernel the kernel of \(BH^2\), which is multiplied by \(B(z)\overline{B(w)}\). For general repeated unitary roots, approximate by distinct points: the coefficients (4) are continuous at fixed \(r<1\) and every finite cylinder inclusion probability is continuous by determinant; the Schur measure cylinders converge by dominated convergence since at fixed \(N,r\), \(|s_\lambda(U)|\le s_\lambda(1,\dots,1)\) grows at most polynomially in \(|\lambda|\) (Weyl dimension formula). This justifies general repeated-root extension without invoking singular Vandermonde inversion at a multiplicity.
+
+\subsubsection{2. Native lower edge and all-pattern relative control}\label{dirac2309-0-native-lower-edge-and-all-pattern-relative-control}
+
+The exact self-inversive symmetry \(c_{N-j}=c_N\bar c_j\), \(|c_N|=1\), gives
+\[
+ B(z)=\bar c_N r^N\,D(z/r)/D(rz)
+     =\beta_0\exp\left(-\sum_{m\ge1}p_m(r^{-m}-r^m)z^m/m\right),\qquad
+ \beta_0=\bar c_N r^N .
+ \tag{5}
+\]
+The logarithm is valid near \(z=0\) and as a formal Taylor identity. The actual source TRACE-632, physical\_native\_raw\_clock\_pressure\_prefix.md, equation (C4), gives
+\[
+ |p_m|\le C e^{Pm},\qquad 1\le m<Q=\lfloor\log N/P\rfloor,\quad P>0.
+\]
+For \(a\in I\), \(m<Q\) implies \(|r^{-m}-r^m|\le C_I m/N\), by the elementary exponential mean-value bound at \(am/(2N)=o(1)\). Take \(R=e^{-P-1}\). The truncated exponent in (5) through \(m<Q\) is bounded by \(C_I N^{-1}\sum_{m\ge1}e^{-m}\) on \(|z|=R\). Its exponential minus 1 has modulus \(O_I(N^{-1})\). By Cauchy's coefficient estimate, for \(1\le j<Q\),
+\[
+                   |\beta_j|\le C_I N^{-1}R^{-j}.                 \tag{6}
+\]
+Choose \(L=\lfloor c\log N\rfloor<Q\) with fixed \(c>0\) and \(c\log(1/R)\le1/4\). Then \(\sum_{1\le j<L}|\beta_j|\le C_I N^{-3/4}\) by geometric summation. The exact restriction of (4) to the first \(L\) sites is \(K_L=I-T_LT_L^*\), with \(T_L=(\beta_{j-k}{\bf1}_{k\le j})_{0\le j,k<L}\). Since \(\|T_L-\beta_0I\|_{\rm op}\le\sum_{1\le j<L}|\beta_j|\), it follows that
+\[
+                  \|K_L-q(a)I\|_{\rm op}\le C_I N^{-3/4},
+ \qquad q(a)=1-|\beta_0|^2=1-e^{-a}.                              \tag{7}
+\]
+
+Here is a direct elementary finite-dimensional comparison of the entire distribution, not just its individual marginal probabilities. For any prescribed occupied subset \(S\subset\{0,\dots,L-1\}\), use the cylinder inclusion formula and inclusion-exclusion or, equivalently, expand the columns of \(K_L-I_{S^c}\) to obtain the exact pattern probability
+\[
+ P(S)=(-1)^{|S^c|}\det(K_L-I_{S^c}).
+\]
+The product probability is \(P_0(S)=q^{|S|}(1-q)^{L-|S|}>0\). Factor the diagonal invertible matrix \(D_S=qI-I_{S^c}\). Since \(q\) and \(1-q\) are bounded below uniformly on \(I\), the perturbation \(F_S=D_S^{-1}(K_L-qI)\) has operator norm \(O_I(N^{-3/4})\), regardless of the choice of \(S\). Exactly \(P(S)/P_0(S)=\det(I+F_S)\). All complex eigenvalues of \(F_S\) have modulus at most its operator norm, so expansion of their product gives
+\[
+ \left|P(S)/P_0(S)-1\right|
+ \le(1+\|F_S\|)^L-1=O_I(LN^{-3/4}).
+ \tag{8}
+\]
+This proves the claimed all-pattern estimate and total variation bound (one half of the sum of absolute differences), with no dependence on the number \(2^L\) of patterns. The proof uses the actual native pressure prefix, not independent eigenangles or averaging.
+
+\subsubsection{3. Exact geometric boundary law and rank truncation}\label{dirac2309-0-exact-geometric-boundary-law-and-rank-truncation}
+
+By the shifted-site definition, \(J=N-\ell(\lambda)\ge k\) means exactly \(X_0=\cdots=X_{k-1}=1\), for \(0\le k\le N\). The first missing site is \(J\), including the empty partition where \(J=N\). Thus
+\[
+ \mathbb P(J\ge k)=\det K_{\{0,\ldots,k-1\}}\le q(a)^k.
+ \tag{9}
+\]
+The universal bound is Hadamard's inequality for the positive semidefinite kernel, since \(K_{jj}=1-\sum_{v=0}^j|\beta_v|^2\le q(a)\). For \(k>N\) the probability is zero. The initial occupied-run law truncated at \(L\) is a deterministic function of the first \(L\) occupation variables. By (8) it is within \(O_I(LN^{-3/4})\) total variation of the truncated iid initial run, and the two discarded tails are bounded by \(2q(a)^L\). Consequently the full deficiency law is within \(O_I(LN^{-3/4}+q(a_1)^L)\) total variation of the geometric law \(\Pr(J=j)=(1-q)q^j,\ j\ge0\), uniformly on \(I\).
+
+There is also an exact rank-\(k\) Toeplitz expression. Put \(T_k(\nu)\) for the order-\(k\) Toeplitz matrix of \(d\nu=|D(r e^{it})|^{-2}dt/(2\pi)\), with \(D_k=\det T_k(\nu)\), \(D_0=1\). Heine's integration formula and Schur Cauchy/orthogonality for \(U(k)\) give
+\[
+ D_k=\sum_{\ell(\lambda)\le k}x^{|\lambda|}|s_\lambda(U_N)|^2,\qquad
+ \mathbb P(J\ge j)=D_{N-j}/D_N.
+ \tag{10}
+\]
+This is consistent with the independently audited reciprocal Schur radial terminal collar theorem TRACE-2306. In its notation \(\ell_d=-\log(1-|b_d|^2)\), \(d=1,\ldots,N\), and the monic squared OPUC norm is \(\sigma_j=\prod_{d>j}(1-|b_d|^2)^{-1}\). Then \(\log D_k=\sum_{d=1}^N\min(k,d)\ell_d\), and
+\[
+ \log\mathbb P(J\ge j)=j\log q
+  -\sum_{N-j<d<N}(d-N+j)\ell_d.
+\]
+Thus TRACE-2306's uniform terminal collar also gives \(\mathbb P(J\ge j)=q^j\exp(O_I(j^2N^{-3/2}))\) for \(j\le K=\lfloor c'\log N\rfloor\). The full occupation law (8) is stronger in distributional content, and was proved directly from the pressure prefix without needing the OPUC terminal recursion. Universal bound (9) holds for every finite unitary.
+
+\subsubsection{4. Exact bulk-size formulas, positive tails, and actual remaining target}\label{dirac2309-0-exact-bulk-size-formulas-positive-tails-and-actual-remaining-target}
+
+The projection structure gives \(\sum_{j\ge0}K_{jj}=N\). Since \(\sum_{n\ge0}|\beta_n|^2=1\) for the inner function, (4) gives \(K_{jj}=\sum_{n>j}|\beta_n|^2\). Thus \(\sum_{n\ge1}n|\beta_n|^2=N\), and Tonelli gives
+\[
+ \mathbb E|\lambda|=\sum_{h\ge0}hK_{hh}-N(N-1)/2
+ =\frac12\left(\sum_{n\ge1}n^2|\beta_n|^2-N^2\right).
+ \tag{11}
+\]
+All sums are finite for fixed \(N,a>0\), because \(B\) is analytic on a neighborhood of the closed disk. The angular derivative of \(B\) on the circle has modulus equal to \(\sum_iP_{r\bar u_i}(e^{it})\), a sum of the positive Poisson kernels, by logarithmically differentiating its Blaschke factors. Its squared circle norm is \(N^2+2\sum_{m\ge1}x^m|p_m|^2\) by the scalar Poisson Fourier expansion. Parseval for \(B'\) in (11) yields exactly
+\[
+ \mathbb E|\lambda|=\sum_{m\ge1}x^m|p_m|^2=N^2\mu_N(a).
+ \tag{12}
+\]
+More generally, for \(0\le t\le1\), homogeneity and Schur Cauchy give
+\[
+ \mathbb E t^{|\lambda|}=\frac{Z_N(xt)}{Z_N(x)}
+ =\exp\left(\sum_{m\ge1}\frac{x^m|p_m|^2}{m}(t^m-1)\right).
+ \tag{13}
+\]
+Here \(Z_N(y)\) denotes the same Schur partition sum with fugacity \(y\). Thus the \emph{total number of boxes}, without shape information, is exactly distributed as \(\sum_{m\ge1}mY_m\) with independent Poisson variables of means \(x^m|p_m|^2/m\). The total intensity is finite at fixed radius. Also the empty partition has exactly the occupied set \(\{0,\ldots,N-1\}\), so
+\[
+ e^{-E_N(a)}=\mathbb P(\lambda=\varnothing)=\det K_N.
+ \tag{14}
+\]
+This is an exact positive determinant channel for radial energy, without signed phase selection. It gives the universal clock floor by (9) and the additional elementary inequality
+\[
+ E_N(a)\ge -N\log q(a)+q(a)^{-1}\sum_{n=1}^{N-1}(N-n)|\beta_n|^2 .
+ \tag{15}
+\]
+Indeed each positive diagonal at \(j<N\) is \(q-\sum_{n=1}^j|\beta_n|^2\); positivity follows since (14) is strictly positive. Apply Hadamard and \(-\log(1-y)\ge y\) termwise. This does not give the needed upper.
+
+The global radial upper would follow from a uniform bound \(E_N(a)=O(N)\) at the actual pin, or a suitable bound on the distribution of singular values of \(T_N\) away from 1 because \(K_N=I-T_NT_N^*\). Equation (12) relates the derivative \(E_N'(a)/N=-\mu_N(a)\) to the actual shape size, and the logarithmic energy \(E_N\) is the intensity in (13). Neither follows from the entire lower-edge Bernoulli law alone. Indeed TRACE-632 gives two nonnative comparison spectra matching every actual pressure-prefix trace \(p_m\), \(m<Q\), and the determinant exactly. The lower-edge proof (5)--(8) applies to both with identical \(\beta_j\) for \(j<Q\). But the high comparison's raw energy on the macroscopic window \(N\le m\le2N\) is of order \(N^3/\log N\), giving \(\mu_N(a)\gtrsim_I N/\log N\), while the low comparison has \(O(N^2)\) energy on every length-\(N\) window uniformly up to starts \(N^3\). Summing those blocks with the radial exponential weight, and using the elementary \(N^2\) per-clock cap beyond \(N^3\), gives \(\mu_N(a)=O_I(1)\) for the low comparison. These spectra are already established nonnative comparisons, not new counterexamples or modifications to the true map. They demonstrate that even the \emph{entire} logarithmic lower-edge determinantal law and the exact pressure prefix do not control the macroscopic Young shape size. The complete deep Hardy projection/Schur intensity still requires an actual native estimate.
+
+\noindent\BgsSource{mathematics/fixed-map/native_schur_partition_size_uniform_concentration.md}{Companion proof source.}\par
+\subsection{Actual full Schur partition size concentrates uniformly in a radial coupling}\label{dirac2309-comp2-actual-full-schur-partition-size-concentrates-uniformly-in-a-radial-coupling}
+
+Keep the literal physical unitary \(U_N\), fixed \(\tau=10^{-80}\), zero characteristic, \(N=41^n\). Let \(p_m=\operatorname{Tr}U_N^m\) and fix \(I=[a_0,a_1]\subset(0,\infty)\). The complete auxiliary Schur Cauchy partition measure at \(a\in I\) has weights proportional to \(e^{-a|\lambda|/N}|s_\lambda(U_N)|^2\), not averaged over the physical pin. Let
+\[
+  \mu_N(a)=N^{-2}\sum_{m\ge1}e^{-am/N}|p_m|^2 .
+\]
+The independently audited exact Schur Cauchy partition occupation theorem gives \(|\lambda|\) the compound Poisson law \(\sum_{m\ge1}mY_m(a)\), with independent \(Y_m(a)\) of means \(e^{-am/N}|p_m|^2/m\). Its expectation is \(N^2\mu_N(a)\).
+
+\textbf{Theorem.} There is an explicit coupling \(S_N(a)\), \(a\in I\), of these complete partition sizes, nonincreasing in \(a\), such that
+\[
+ \mathbb E\sup_{a\in I}\left|N^{-2}S_N(a)-\mu_N(a)\right|^2
+       \le \frac{C_I}{\log N}.
+ \tag{1}
+\]
+For every fixed \(\delta>0\) and all sufficiently large \(N\) (depending on \(I,\delta\)),
+\[
+ \Pr\!\left\{\sup_{a\in I}|N^{-2}S_N(a)-\mu_N(a)|\ge\delta\right\}
+    \le 2\exp(-c_I\delta^2\log N).
+ \tag{2}
+\]
+In particular these are uniform full-size concentration results at the actual pin, with no BGS assumption. They do not bound \(\mu_N(a)\) by a constant or identify its limit; the center may grow, and the coupling is only of total box counts, not a simultaneous coupling of full Young shapes.
+
+\subsubsection{1. Native all-start moment budget and exact generating functions}\label{dirac2309-comp2-native-all-start-moment-budget-and-exact-generating-functions}
+
+The actual W6 pressure-prefix theorem TRACE-632, equation (C1) of the physical native raw clock pressure-prefix proof, gives
+\[
+ \frac{1}{HN^2}\sum_{m=M}^{M+H-1}|p_m|^2
+ \le \frac1Q+O(Q^{-3}+Q/H),\qquad Q=\lfloor\log N/P\rfloor,\quad P>0,
+\]
+uniformly at all integer starts \(M\), lengths \(H\ge1\). Take \(H=N\) and \(M=kN+1\), \(k\ge0\), to get block bounds \(C N^3/\log N\). For every fixed \(b>0\) and integer \(j\ge0\), geometric summation over those blocks gives
+\[
+ \sum_{m\ge1}m^je^{-bm/N}|p_m|^2
+       \le C_{b,j}\,\frac{N^{j+3}}{\log N}.
+ \tag{3}
+\]
+Indeed on block \(k\), \(m^j\le N^j(k+1)^j\), \(e^{-bm/N}\le e^{-bk}\), and \(\sum_{k\ge0}(k+1)^je^{-bk}<\infty\). Thus the exact normalized size variance is
+\[
+ \operatorname{Var}(S_N(a)/N^2)=N^{-4}\sum_{m\ge1}m e^{-am/N}|p_m|^2
+   \le C_I/\log N.
+ \tag{4}
+\]
+The finite exponential moment exists for \(s<aN\), by the uniform scalar cap \(|p_m|\le N\) and compound Poisson formula. At \(|s|\le a_0N/2\), the exact centered log moment generating function is
+\[
+ \log\mathbb E e^{s(S_N(a)/N^2-\mu_N(a))}
+  =\sum_{m\ge1}\frac{e^{-am/N}|p_m|^2}{m}
+       \big(e^{sm/N^2}-1-sm/N^2\big)
+  \le C_I\,s^2/\log N.                                          \tag{5}
+\]
+Use \(0\le e^v-1-v\le v^2e^{|v|}/2\) for real \(v\), and \(e^{-am/N+|s|m/N^2}\le e^{-a_0m/(2N)}\), then (3) at \(j=1,b=a_0/2\). For fixed \(\delta\), taking \(s=\pm\delta\log N/(2 C_I)\) gives the pointwise version of (2) for large \(N\). This choice lies in the permitted moment window for all sufficiently large \(N\).
+
+\subsubsection{2. Coupling all radii and maximal concentration}\label{dirac2309-comp2-coupling-all-radii-and-maximal-concentration}
+
+For each integer \(m\ge1\), take an independent Poisson point process on \([a_0,\infty)\) with finite intensity measure
+\[
+ d\Lambda_m(u)=\frac{|p_m|^2}{N}e^{-um/N}\,du.
+\]
+Let \(Y_m(a)\) count its points in \([a,\infty)\). Its mean is exactly \(e^{-am/N}|p_m|^2/m\), as required. The total point intensity over all \(m\) is finite for each \(N\) since
+\(\sum_m e^{-a_0m/N}|p_m|^2/m<\infty\). Define \(S_N(a)=\sum_m mY_m(a)\). This is almost surely a finite nonnegative integer for every \(a\in I\), with the exact complete Schur box-count law at each radius. It is nonincreasing in \(a\).
+
+In reversed time \(t=a_1-a\in[0,a_1-a_0]\), after centering and division by \(N^2\),
+\[
+ M_t=S_N(a_1-t)/N^2-\mu_N(a_1-t)
+\]
+is an independent-increment square-integrable martingale, with initial centered random variable from the points above \(a_1\) independent of all later increments. The filtration is generated by those revealed initial points and the subsequently added marked points as the threshold decreases; independent Poisson counts on disjoint intervals give mean-zero centered new increments. The deterministic endpoints have zero Poisson probability, and the choice of closed lower interval gives a right-continuous reverse-time process. Its terminal second moment is the variance in (4) at \(a_0\). The elementary \(L^2\) martingale maximal inequality yields \(\mathbb E\sup_t|M_t|^2\le4\mathbb E|M_{a_1-a_0}|^2\), proving (1).
+
+For completeness the exponential tail follows from the same independent increments, without a union over radii. For every fixed \(s\) in the moment window, \(e^{sM_t}\) is a positive submartingale by conditional Jensen. The nonnegative submartingale maximal inequality then gives
+\[
+ \Pr(\sup_t M_t\ge\delta)\le e^{-s\delta}\mathbb E e^{sM_{a_1-a_0}}
+ \le \exp(-s\delta+C_Is^2/\log N)
+\]
+for \(s>0\); apply the identical argument to \(-M_t\) for the other sign. As above choose \(s=\delta\log N/(2C_I)\), proving (2) with \(c_I=1/(4C_I)\). The maximal inequalities can first be applied on finite grids and then to a countable dense grid including both endpoints, using right continuity (and the finite number of jumps plus continuity of the deterministic compensator) to recover the full interval supremum.
+
+These results concern the complete distribution of the actual fugacity-dependent box count rather than the logarithmic lower-edge occupancy law alone. The raw pressure budget only gives \(\mu_N(a)=O_I(N/\log N)\) by (3) at \(j=0\). Its mean is precisely the original positive Abel statistic, so a uniform constant bound or the CUE limit for that mean still requires a genuine new native estimate. No such estimate is asserted here.
+
+\endgroup

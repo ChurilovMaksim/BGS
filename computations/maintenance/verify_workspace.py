@@ -253,6 +253,63 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_independent_balanced_square_root',
+    'verify_independent_grand_calendar_det',
+    'verify_native_balanced_grand_cyclic_sewing',
+
+    'verify_native_lossless_actual_lifted_kraus_choi_frame_bound',
+    'verify_native_growing_disjoint_relative_alignment_intersections',
+    'verify_native_all_shared_polylog_tracks_combined_periodic_certificate_deletion',
+    'verify_native_dyadic_path_coloring_near_log_shared_track_certificate',
+    'verify_native_balanced_multi_anchor_scalar_sewing_fejer',
+    'verify_independent_balanced_fejer',
+
+    'verify_native_measured_gap_analytic_class_and_bare_unmeasured_barrier',
+    'verify_native_weak_measurement_uniform_block_loss_and_eigenbasis_dirichlet_gap',
+    'verify_native_lossless_synchronized_corrected_pair_stationary_mass',
+    'verify_native_unbalanced_bipartite_collision_channels_and_shift_overlap',
+    'verify_native_one_anchored_full_other_cyclic_alignment_union',
+    'verify_native_sparse_local_certificate_all_alignment_pair_deletion',
+
+    'verify_native_synchronized_aligned_pair_automaton',
+    'verify_native_all_alignments_full_marker_language_distinct_pair_deletion',
+    'verify_native_graded_fredholm_determinants_and_paired_automata',
+    'verify_native_lossless_collision_approximate_entanglement_breaking_log_time',
+    'verify_native_lossless_collision_uniform_traceless_gap_endpoint_mixing',
+
+    'verify_native_full_language_uncorrected_synchronized_pair_deletion',
+    'verify_native_synchronized_collective_word_collision',
+    'verify_native_exact_graded_trace_simplified_corrected_weights',
+
+    'verify_native_moving_itinerary_half_expansion_rate_via_weighted_defects',
+    'verify_native_full_entropy_repeated_marker_itinerary_signed_deletion',
+    'verify_native_shared_marker_itinerary_distinct_orbit_pair_signed_deletion',
+    'verify_native_full_language_physical_synchronized_collision_nuclear_cap',
+    'verify_native_full_language_corrected_branch_synchronized_pair_transfer',
+
+    'verify_native_uniform_moving_aperture_chronological_nuclear_decay',
+    'verify_native_low_entropy_smooth_itinerary_signed_deletion',
+    'verify_native_cyclic_low_entropy_language_union_signed_deletion',
+    'verify_native_cyclic_factorial_language_entropy_signed_deletion',
+
+    'verify_native_corrected_multiplicative_log_run_signed_transfer',
+    'verify_native_original_corrected_w6_smooth_log_run_signed_deletion',
+    'verify_native_all_cyclic_smooth_run_union_signed_deletion',
+
+    'verify_rational_character_casimir_shell',
+    'verify_lower_character_signed_cumulative_rectangle',
+
+    'verify_mark_transfer_polarization_normalization',
+
+    'verify_lower_secular_rational_character_channel',
+
+    'verify_critical_fixed_point_run_poisson_retained_weight',
+
+    # Dirac TRACE2299 independently reviewed standalone finite check.
+    'verify_same_source_insertion_internal_phase_compensation',
+    # Dirac TRACE2293–2296 independently reviewed standalone checks.
+    'verify_half_density_character_pressure_saturation',
+    'verify_effective_arithmetic_floor_compatibility',
     # Dirac TRACE2279–2283 reviewed standalone finite controls.
     'verify_native_parity_abel_rank_tail_ui_criterion',
     # Dirac TRACE2274–2278 reviewed standalone finite controls.

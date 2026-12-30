@@ -1,5 +1,35 @@
 # BGS research brief
 
+30 December: actual disjoint physical Bell monitors admit uniform order control, a convergent normalized grand series and a relative square-root block-count law at fixed Heisenberg clocks. Historical determinant and crossover results are credited; no unmeasured local law follows.
+
+
+30 December (Yekaterinburg): recovered TRACE2343–2345 after the last Dirac integration. The full lifted word-frame bound controls all disjoint relative intersections; the combined selector deals with near-logarithmic shared plateau tracks; balanced physical sewings have an explicit Fejér/Abel law. These are three different monitored objects. Neither the unmeasured coherent remainder nor the fixed-pin BGS law is evaluated.
+
+
+29 December resumed: General analytic measured-channel gap scope, exact coherent defect identity and weak-measurement Dirichlet consequence; Actual unchanged explicit lossless synchronized pair scalar calibration at logarithmic duration; Actual weighted triple adjacency sewing and disjoint two-shift pair intersection suppression; Actual unbalanced bipartite collision channels and overlapping shifted pair constraints by Choi dimension imbalance. The actual full fixed-pin BGS law remains open.
+
+29 December resumed: Global all-cyclic aligned synchronized pair automaton with exact doubled Planck determinant; Actual all-relative-alignment full marker-language distinct pair signed deletion with one occurrence each; Exact graded Fredholm determinants and paired finite automata for explicit corrected orbit weights; Actual full partition sparse near-Hamming pair deletion and necessary far-label Abel interference; Actual lossless normalized collision channel approximates entanglement breaking at logarithmic time; Actual lossless measured collision channel uniformly depolarizes at logarithmic time in diamond and traceless HS norm. The actual full fixed-pin BGS law remains open.
+
+29 December resumed: Actual moving itinerary strict half-expansion rate by weighted noncommuting defect convolution; Actual global high-entropy repeated marker itinerary signed deletion; Actual distinct-geometric paired shared-marker signed deletion at arbitrary comparable clocks; Actual full-language synchronized physical quantum collision nuclear cap without entropy restriction; Actual full-language synchronized corrected-branch paired orbit transfer at canonical scale. The actual full fixed-pin BGS law remains open.
+
+29 December resumed: Uniform actual moving-aperture chronological nuclear decay along arbitrary local itinerary words; Actual signed anchored low-entropy arbitrary smooth itinerary language deletion; Global cyclic categorical low-entropy itinerary union suppression with overlap control; Exact multicolor smooth run automaton Fredholm factorization and whole Planck-disk determinant deletion; Actual full Abel/log energy and entire Schur partition TV transfer under smooth run deletion. The actual full fixed-pin BGS law remains open.
+
+29 December resumed: Actual corrected multiplicative chronological marked transfer and signed Heisenberg graph suppression; Arbitrary signed suppression of fixed smooth chronological runs with unchanged actual TRACE765 graph weights. The actual full fixed-pin BGS law remains open.
+
+29 December resumed: Actual long chronological quantum aperture nuclear decay and open-operator escape; Exact actual order-one signed phase-bin Gram of doubled-log native physical insertions; Exact rational-character Casimir shells and signed cumulative rectangular criterion; Actual pressure-controlled averaged two-variable complex angular extension of the physical determinant ratio. The actual full fixed-pin BGS law remains open.
+
+29 December resumed: Bounded true critical chronological quantum aperture trace norm via analytic mixed-endpoint transport; Exact balanced rational-character representation of the global lower secular channel and sharp Haar L2 scales; Exact native Schur Cauchy Blaschke determinantal partition process and Bernoulli pressure-prefix block. The actual full fixed-pin BGS law remains open.
+
+29 December resumed: Exact native critical fixed-point run Poisson retention and lattice-sensitive signed Gram normalization; True chronological quantum aperture norm bound and critical classical mark obstruction; Exact nonnative determinant completion obstruction preserving protected physical insertion families; Exact global anti-reciprocal secular polynomial and directional Gram deficit with universal conditioning obstruction. The actual full fixed-pin BGS law remains open.
+
+29 December resumed: Mandatory arbitrary fixed-polynomial signed compensation from actual multiple fixed-point insertions; Actual same-source internal cross-bin compensation for every fixed insertion multiplicity; Protected p/q balanced native insertion directly yields negative polynomial sectors at the same clock; Exact operator-uniform Heisenberg dephasing void equivalence and nuclear assignment/Hessian response. The actual full fixed-pin BGS law remains open.
+
+29 December: Actual critical logarithmic one-copy fixed-point insertion gives a coherent adjacent-clock sector. Actual full signed complement remains open.
+
+29 December resumed: Uniform actual critical half-density pressure saturation in every N-clock window; Actual signed full cardinality Poisson profile and explicit negative adjacent count-channel contribution; Complete angular carrier recurrence of the actual adjoint under critical small unit void; Effective native arithmetic floors remain compatible with exponentially small nonnative canonical bands. The actual full fixed-pin BGS law remains open.
+
+29 December resumed: Radial logarithmic unit-void energy cost, complete off-integer profile barrier and exact clipped rank geometry; Quantitative multicarrier Bragg convolution and phase coherence at critical unit void; Sharp square-root charged-cardinality threshold for unweighted void jets and exact geometric moment ambiguity; Sparse physical Hölder scalar cocycle retuning rigidity for exact all-lap W6 traces. The actual full fixed-pin BGS law remains open.
+
 Recovered Dirac TRACE2288: Actual single-void cardinality-two pair readout and quantitative physical signed pair moment stability. Fixed-pin Sine₂ and the canonical signed limit remain open.
 
 Sharp unit-void spectral profiles at and away from integer carriers, their logarithmic discriminant cost, and rigorous second-clock separation at the literal kick. Fixed-pin Sine₂ and the unmasked canonical limit remain open.

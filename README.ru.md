@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2225 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2288.**
-Доказано в заявленном объёме: 2154; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2284 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2347.**
+Доказано в заявленном объёме: 2213; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
-| [BGS-TRACE-2288](mathematics/fixed-map/registration_trace_2288.md) | Actual single-void cardinality-two pair readout and quantitative physical signed pair moment stability | proved |
-| [BGS-TRACE-2287](mathematics/fixed-map/registration_trace_2287.md) | Explicit individual second-clock crossover and certified fixed-coupling transport separation near the 41^51 level | proved |
-| [BGS-TRACE-2286](mathematics/fixed-map/registration_trace_2286.md) | Sharp logarithmic discriminant cost for positive off-integer bands at vanishing physical unit void | proved |
-| [BGS-TRACE-2285](mathematics/fixed-map/registration_trace_2285.md) | Sharp unit-void energy ceiling, microscopic saturation cluster and complete off-integer form-factor profiles | proved |
-| [BGS-TRACE-2284](mathematics/fixed-map/registration_trace_2284.md) | Integer-carrier Bragg prediction and critical complex alias reconstruction from the physical unit void | proved |
-| [BGS-TRACE-2283](mathematics/fixed-map/registration_trace_2283.md) | Global parity BV and whole-spectrum sharp rank-sparse instability at exact native prefix | proved |
-| [BGS-TRACE-2282](mathematics/fixed-map/registration_trace_2282.md) | True fixed-coupling spectral transport path length and positive unfolded endpoint barrier | proved |
-| [BGS-TRACE-2281](mathematics/fixed-map/registration_trace_2281.md) | Actual rational-window count lattice and quantitative unit-void separation for the fixed unmarked pin | proved |
-| [BGS-TRACE-2280](mathematics/fixed-map/registration_trace_2280.md) | Exact parity–Abel rank-tail uniform-integrability criterion and full signed recovery of unbounded count-square tails | proved |
-| [BGS-TRACE-2279](mathematics/fixed-map/registration_trace_2279.md) | Quadratic charged-primitive curvature isolates the actual full signed post-Heisenberg complement at moderate radial scale | proved |
-| [BGS-TRACE-2278](mathematics/fixed-map/registration_trace_2278.md) | Sharp all odd prime-tower uncensored canonical harmonic transport in growing weak coupling and fixed mesoscopic gauge refinement | proved |
-| [BGS-TRACE-2277](mathematics/fixed-map/registration_trace_2277.md) | Actual complete canonical prime-band separation with finite density estimates and certified 51-digit witnesses | proved |
-| [BGS-TRACE-2276](mathematics/fixed-map/registration_trace_2276.md) | Actual effective Archimedean polynomial escape for full Heisenberg pair and exponential-band paraorthogonal comparisons | proved |
-| [BGS-TRACE-2275](mathematics/fixed-map/registration_trace_2275.md) | Physical all-Weyl ordered path microscopic operator stability, shrinking radial corridor and sharp trace-norm Cayley transfer | proved |
-| [BGS-TRACE-2274](mathematics/fixed-map/registration_trace_2274.md) | Regulator-free literal parity curvature determines pair correlations and finite spectrum, with sharp variation obstruction | proved |
-| [BGS-TRACE-2273](mathematics/fixed-map/registration_trace_2273.md) | Finite torus periodic character classification and physical half-Bloch microscopic transport separation | proved |
+| [BGS-TRACE-2347](mathematics/fixed-map/registration_trace_2347.md) | Relative Bell-loop control and a square-root block-count crossover at prescribed Heisenberg clocks | proved |
+| [BGS-TRACE-2346](mathematics/fixed-map/registration_trace_2346.md) | Uniform all-order physical balanced-calendar determinant and controlled even expansion | proved |
+| [BGS-TRACE-2345](mathematics/fixed-map/registration_trace_2345.md) | Balanced physical multi-anchor sewing, extensive Fejer offshifts and full Abel-energy identity | proved |
+| [BGS-TRACE-2344](mathematics/fixed-map/registration_trace_2344.md) | Combined periodic and sparse-certificate signed deletion covers all shared near-logarithmic categorical tracks | proved |
+| [BGS-TRACE-2343](mathematics/fixed-map/registration_trace_2343.md) | Full lifted Choi frame and growing-order disjoint relative-alignment intersections | proved |
+| [BGS-TRACE-2342](mathematics/fixed-map/registration_trace_2342.md) | Sparse local certificate all-relative alignment pair union with arbitrary certificate overlaps | proved |
+| [BGS-TRACE-2341](mathematics/fixed-map/registration_trace_2341.md) | Actual one-anchored full-other-cyclic common trajectory language signed union deletion | proved |
+| [BGS-TRACE-2340](mathematics/fixed-map/registration_trace_2340.md) | Uniform actual old lifted arbitrary moving-word renewal and half-expansion stability | proved |
+| [BGS-TRACE-2339](mathematics/fixed-map/registration_trace_2339.md) | Actual unbalanced bipartite collision channels and overlapping shifted pair constraints by Choi dimension imbalance | proved |
+| [BGS-TRACE-2338](mathematics/fixed-map/registration_trace_2338.md) | Actual weighted triple adjacency sewing and disjoint two-shift pair intersection suppression | proved |
+| [BGS-TRACE-2337](mathematics/fixed-map/registration_trace_2337.md) | Actual unchanged explicit lossless synchronized pair scalar calibration at logarithmic duration | proved |
+| [BGS-TRACE-2336](mathematics/fixed-map/registration_trace_2336.md) | General analytic measured-channel gap scope, exact coherent defect identity and weak-measurement Dirichlet consequence | proved |
+| [BGS-TRACE-2335](mathematics/fixed-map/registration_trace_2335.md) | Actual old corrected geometric adjacency pair scalar survival and distinct-geometric aligned cancellation | proved |
+| [BGS-TRACE-2334](mathematics/fixed-map/registration_trace_2334.md) | Actual lossless measured collision channel uniformly depolarizes at logarithmic time in diamond and traceless HS norm | proved |
+| [BGS-TRACE-2333](mathematics/fixed-map/registration_trace_2333.md) | Actual lossless normalized collision channel approximates entanglement breaking at logarithmic time | proved |
+| [BGS-TRACE-2332](mathematics/fixed-map/registration_trace_2332.md) | Actual full partition sparse near-Hamming pair deletion and necessary far-label Abel interference | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
