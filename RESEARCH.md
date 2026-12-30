@@ -1,5 +1,7 @@
 # BGS research brief
 
+The complete actual signed calendar cannot be removed in total variation. Positive fixed-fraction trace cap gives microscopic pair compactness. Exact low-prefix nonnative obstructions, screened dipole Ward criterion and combined native cubic Poisson/triangular matched identities isolate the outstanding full signed residual. Fixed-window Sine2 and the literal canonical signed limit remain open.
+
 Unconditional literal fixed-coupling mesoscopic Haar obstructions, complete actual Heisenberg pulse path-law profile decomposition, weak-law discriminant costs, all-clock varying-coupling pair collapse and syndetic native Pell trace echoes. Fixed-window Sine₂ and the unmasked canonical signed limit remain open.
 
 Recovered exact independently reviewed Hilbert packet: full-symbol physical pressure bounds, positive exterior mean/variance Pareto frontier, one external physical experiment pins every real weak law and entire canonical energy under the stated averaged premises, complex spectral transport, central sparse excision, conditional strip/Hardy drift, and actual Matérn arithmetic rank. Neither original full BGS nor signed J₂ is closed.

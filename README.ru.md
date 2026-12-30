@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2343 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2406.**
-Доказано в заявленном объёме: 2272; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2355 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2418.**
+Доказано в заявленном объёме: 2284; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2418](mathematics/fixed-map/registration_trace_2418.md) | Exact actual combined triangular matched Ward reference and complete two-single signed feedback | proved |
+| [BGS-TRACE-2417](mathematics/fixed-map/registration_trace_2417.md) | Exact combined native split-join is a positive cubic Poisson moment and its Abel profile supplies logarithmic count variance | proved |
+| [BGS-TRACE-2416](mathematics/fixed-map/registration_trace_2416.md) | Exact literal physical screened Ward loop operator and resolvent trace split-join identities | proved |
+| [BGS-TRACE-2415](mathematics/fixed-map/registration_trace_2415.md) | Screened dipole Ward identities recover full canonical DLR equilibrium and the weak Sine_2 law | proved |
+| [BGS-TRACE-2414](mathematics/fixed-map/registration_trace_2414.md) | Sharp arbitrary sub-Heisenberg adaptive quantum query obstruction with exact native basis and prefix | proved |
+| [BGS-TRACE-2413](mathematics/fixed-map/registration_trace_2413.md) | Exact determinant-preserving low-clock spectral surgery and gap-free sharp log-discriminant cost | proved |
+| [BGS-TRACE-2412](mathematics/fixed-map/registration_trace_2412.md) | One arbitrarily short fixed fractional pre-Heisenberg positive log-trace cap controls all ordinary microscopic pair tails | proved |
+| [BGS-TRACE-2411](mathematics/fixed-map/registration_trace_2411.md) | Quantitative original canonical pair transfer from log-count compactness and weak convergence | proved |
+| [BGS-TRACE-2410](mathematics/fixed-map/registration_trace_2410.md) | Bounded discriminant energy forces local logarithmic count compactness, true pair convergence and a sharp endpoint defect budget | proved |
+| [BGS-TRACE-2409](mathematics/fixed-map/registration_trace_2409.md) | Every nontrivial plateau test forces positive signed unmatched calendar variation and exact conditional period density | proved |
+| [BGS-TRACE-2408](mathematics/fixed-map/registration_trace_2408.md) | Unconditional positive variation floor of complete actual unmatched canonical triangular calendars | proved |
+| [BGS-TRACE-2407](mathematics/fixed-map/registration_trace_2407.md) | Complete actual triangular signed long-imbalance calendars have an exponentially precise singleton reduction | proved |
 | [BGS-TRACE-2406](mathematics/fixed-map/registration_trace_2406.md) | Syndetic literal odd Pell trace echoes and exact action obstruction to all-period refocusing | proved |
 | [BGS-TRACE-2405](mathematics/fixed-map/registration_trace_2405.md) | Invisible DC mass under weak ergodicity has a sharp superreciprocal logarithmic discriminant surcharge | proved |
 | [BGS-TRACE-2404](mathematics/fixed-map/registration_trace_2404.md) | Exact positive scale discriminant density and optimal necessary weak-Sine lower bound | proved |
 | [BGS-TRACE-2403](mathematics/fixed-map/registration_trace_2403.md) | Density-one all-clock pair-comb transfer at varying coupling and finite literal composite-band excess | proved |
-| [BGS-TRACE-2402](mathematics/fixed-map/registration_trace_2402.md) | Unconditional two-sided unmarked level-one physical echo escape and quantitative abundance of exact dimension recurrence | proved |
-| [BGS-TRACE-2401](mathematics/fixed-map/registration_trace_2401.md) | Unconditional fixed-coupling mesoscopic CUE obstruction on untouched odd dimensions in every congruence class | proved |
-| [BGS-TRACE-2400](mathematics/fixed-map/registration_trace_2400.md) | Complete positive profile decomposition of the actual Heisenberg pulse path, including weak-Sine floors | proved |
-| [BGS-TRACE-2399](mathematics/fixed-map/registration_trace_2399.md) | Punctured Heisenberg ramp classifies the physical pulse up to a Brownian DC defect and forces a resolved superramp obstruction | proved |
-| [BGS-TRACE-2398](mathematics/fixed-map/registration_trace_2398.md) | Nearly full physical reducing Gaussian Heisenberg core and concentration peeling | proved |
-| [BGS-TRACE-2397](mathematics/fixed-map/registration_trace_2397.md) | Analytic single-exterior weak law and positive energy pin under exact common-origin transport | proved |
-| [BGS-TRACE-2396](mathematics/fixed-map/registration_trace_2396.md) | Exact arithmetic rank of true physical positive Matérn coupling means and compulsory bare-window mass | proved |
-| [BGS-TRACE-2395](mathematics/fixed-map/registration_trace_2395.md) | Conditional strip law and sharp Hardy thresholds for the invariant secular drift | proved |
-| [BGS-TRACE-2394](mathematics/fixed-map/registration_trace_2394.md) | Exact central charge fiber sparse encounter deletion at the additive original canonical scale | proved |
-| [BGS-TRACE-2393](mathematics/fixed-map/registration_trace_2393.md) | Actual entire complex spectral transport and simultaneous common-origin flatness through nonnormality | proved |
-| [BGS-TRACE-2392](mathematics/fixed-map/registration_trace_2392.md) | Analytic de-averaging of one exterior coupling ensemble to every moving physical pin | proved |
-| [BGS-TRACE-2391](mathematics/fixed-map/registration_trace_2391.md) | Complete sharp Pareto frontier for one positive exterior physical mean and true variance | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
