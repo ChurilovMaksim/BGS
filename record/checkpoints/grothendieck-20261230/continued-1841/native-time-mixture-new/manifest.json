@@ -1,0 +1,37 @@
+{
+  "scope": "Fixed bounded microscopic circular Dyson heat to single Gaussian/static external source; unconditional linear-clock transfer with corrected Gaussian variance; literal native time-mixture simplification via TRACE113 macro discrepancy. No native universality or J2 evaluation.",
+  "source": "fixed_heat_to_static_external_source.md",
+  "sha256": {
+    "replay_curvature_algebra.py": "b20a2aa8e7ba18f20452d201ff28d4615dd72bf7541d2648095f1d510ab39b1e",
+    "StaticGaussianFinite.lean": "268fb35524b076b0991ef0a2253a28c73082fa92ee1d518539b1c66cbde4370c",
+    "replay_mixture_fejer.py": "4f07d0e67ae64f261545d309725ee3270769508e9c1ffcbc7a2551de6b334218",
+    "fixed_heat_to_static_external_source.md": "36b342a2c949a6acc906479c7d92b72cdcf284327ad2dbd44aff417646ec90fd",
+    "replay_static_pencil.py": "f3b06920e5034a899df130481cecf0c42277b6f7bc057975c6b81d7f1a543034",
+    "StaticGaussianFinite.log": "616a9a5d0cc0d0f5b670d6dfffb92476538c5c0f935be1c61fcb56b4294e4672"
+  },
+  "test_summary": {
+    "static_pencil_cases": 80,
+    "static_local_crossings": 199,
+    "high_precision_taylor_cases": 450,
+    "exact_rational_extremum_cases": 400,
+    "Fejer_majorant_cases": 100,
+    "Lean_kernel_declarations": 6,
+    "Lean_version": "4.33.1",
+    "Lean_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "commands": [
+    "OPENBLAS_NUM_THREADS=1 python native-time-mixture-new/replay_static_pencil.py",
+    "python native-time-mixture-new/replay_curvature_algebra.py",
+    "python native-time-mixture-new/replay_mixture_fejer.py",
+    "lean-recovery/lean-4.33.1-linux/bin/lean native-time-mixture-new/StaticGaussianFinite.lean"
+  ],
+  "prior_source": [
+    "bgs-recovery/repo/mathematics/fixed-map/fixed_kick_uniform_trace_bound.md",
+    "bgs-recovery/repo/mathematics/fixed-map/physical_size_three_maximal_match_leading_motifs_2026-12-04.md"
+  ],
+  "independent_audit": "Root preliminary concept PASS, final independent audit forthcoming; no independent final PASS claimed here."
+}

@@ -1,0 +1,49 @@
+[
+  {
+    "bad": "Fourier",
+    "returncode": 1,
+    "diagnostic": "RuntimeError: false twisted Fourier input center"
+  },
+  {
+    "bad": "chirp",
+    "returncode": 1,
+    "diagnostic": "RuntimeError: false twisted chirp center shear"
+  },
+  {
+    "bad": "Weyl",
+    "returncode": 1,
+    "diagnostic": "RuntimeError: false twisted signed Weyl boundary phase"
+  },
+  {
+    "flags": [
+      "-O"
+    ],
+    "env": {},
+    "returncode": 1,
+    "diagnostic": "RuntimeError: Run without -O/-OO/PYTHONOPTIMIZE."
+  },
+  {
+    "flags": [
+      "-OO"
+    ],
+    "env": {},
+    "returncode": 1,
+    "diagnostic": "RuntimeError: Run without -O/-OO/PYTHONOPTIMIZE."
+  },
+  {
+    "flags": [],
+    "env": {
+      "PYTHONOPTIMIZE": "1"
+    },
+    "returncode": 1,
+    "diagnostic": "RuntimeError: Run without -O/-OO/PYTHONOPTIMIZE."
+  },
+  {
+    "flags": [],
+    "env": {
+      "PYTHONOPTIMIZE": "2"
+    },
+    "returncode": 1,
+    "diagnostic": "RuntimeError: Run without -O/-OO/PYTHONOPTIMIZE."
+  }
+]
