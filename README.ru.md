@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2478 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2541.**
-Доказано в заявленном объёме: 2407; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2485 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2548.**
+Доказано в заявленном объёме: 2414; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,13 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2548](mathematics/fixed-map/registration_trace_2548.md) | Unheated all-origin Poisson envelopes and full critical circular heat after unfolding by the endogenous density | proved |
+| [BGS-TRACE-2547](mathematics/fixed-map/registration_trace_2547.md) | Free Bernoulli shift and free Haar propagator in mixed star moments of the original marked Heisenberg calendars | proved |
+| [BGS-TRACE-2546](mathematics/fixed-map/registration_trace_2546.md) | Four alternating nonlinear spectral blocks of the same frozen field and sharp-projector scrambling | proved |
+| [BGS-TRACE-2545](mathematics/fixed-map/registration_trace_2545.md) | Fourth-order scrambling of the same frozen native Planck observable on translated Heisenberg windows | proved |
+| [BGS-TRACE-2544](mathematics/fixed-map/registration_trace_2544.md) | Nonstationary coherent sparse charges, arbitrary same-index spectators and nonlinear erasure loss | proved |
+| [BGS-TRACE-2543](mathematics/fixed-map/registration_trace_2543.md) | Complete missing unheated native harmonic prefix and raw tent through level 29, and true diffusive pair pressure | proved |
+| [BGS-TRACE-2542](mathematics/fixed-map/registration_trace_2542.md) | Full positive-time common-origin Sine law if and only if the initial mesoscopic density is flat | proved |
 | [BGS-TRACE-2541](mathematics/fixed-map/registration_trace_2541.md) | Local density-one individual native overlap linewidth and joint sharp projectors | proved |
 | [BGS-TRACE-2540](mathematics/fixed-map/registration_trace_2540.md) | Mesoscopic Dyson pair equation of state and a one-scale native density test | proved |
 | [BGS-TRACE-2539](mathematics/fixed-map/registration_trace_2539.md) | Native Gabor occupation at one W6 impulse and signed isospectral off-commutant shear | proved |
@@ -137,13 +144,6 @@ $$
 | [BGS-TRACE-2535](mathematics/fixed-map/registration_trace_2535.md) | Simultaneous native Riesz projectors on individual teeth, closed microscopic Planck mass and finite exact pair counts | proved |
 | [BGS-TRACE-2534](mathematics/fixed-map/registration_trace_2534.md) | Circular Dyson relaxation from arc discrepancy and full native Sine2 statistics at vanishing positive Brownian times | proved |
 | [BGS-TRACE-2533](mathematics/fixed-map/registration_trace_2533.md) | Filtered colored cluster anti-crowding, rank-linear splitting and finite-tower erosion of unmarked pairs | proved |
-| [BGS-TRACE-2532](mathematics/fixed-map/registration_trace_2532.md) | Full static spectral dispersion and first classical correction of the two-strength Planck echo | proved |
-| [BGS-TRACE-2531](mathematics/fixed-map/registration_trace_2531.md) | Fixed-strength static Planck echo: eigenbasis-weighted Poisson profile and spectral width | proved |
-| [BGS-TRACE-2530](mathematics/fixed-map/registration_trace_2530.md) | Soft logarithmic repulsion of all native pairs under unpinched Planck commutator diffusion | proved |
-| [BGS-TRACE-2529](mathematics/fixed-map/registration_trace_2529.md) | Common prescribed Brownian age: uniform regularity and pointwise compact-band heat bound | proved |
-| [BGS-TRACE-2528](mathematics/fixed-map/registration_trace_2528.md) | Arbitrary moving-center Weyl escape for nonflat operators and Floquet-pair ambiguities | proved |
-| [BGS-TRACE-2527](mathematics/fixed-map/registration_trace_2527.md) | Genuine temporal Gabor heat and optimal all-intensity relaxation | proved |
-| [BGS-TRACE-2526](mathematics/fixed-map/registration_trace_2526.md) | Macroscopic Weyl observation on native unmeasured trajectories and phase bands | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

@@ -1,0 +1,609 @@
+{
+  "scope": "Fresh unaltered author and repeated maintained executions, four optimizer refusals, bounded Lean axioms. Scientific negative controls are tracked separately.",
+  "runs": [
+    {
+      "claim": "BGS-TRACE-2542",
+      "mode": "original",
+      "source_name": "verify_native_origin_sine_density_iff.py",
+      "source_sha256": "175d3ba35e133fc87d5330665ac6cfdbeae6ac8e708d97613c6843fe4d9a5f01",
+      "exit": 0,
+      "stdout": "{\n  \"counts\": {\n    \"actual_complex_stationary\": 24,\n    \"centering_no_zero_frequency\": 15,\n    \"global_all_windings_horizontal_gaussian\": 16464,\n    \"half_power_controls_complex_not_real\": 20,\n    \"half_power_positive_mass\": 20,\n    \"near_far_periodic_log_actual\": 5496,\n    \"normalized_group_carre_bound\": 12,\n    \"positive_band_root_Parseval\": 15,\n    \"real_saddle_derivative\": 24,\n    \"remote_global_strip_really_fails\": 2,\n    \"true_central_reference\": 120,\n    \"uniform_per_eigenangle_gradient\": 144\n  },\n  \"numerical_max_errors\": {\n    \"actual_complex_stationary\": 4.2265657636700944e-16,\n    \"centering_no_zero_frequency\": 2.2957645362614077e-16,\n    \"half_power_positive_mass\": 1.1102230246251565e-16,\n    \"positive_band_root_Parseval\": 9.71445146547012e-16,\n    \"real_saddle_derivative\": 1.0308696713097476e-12\n  },\n  \"scope\": \"finite quantitative contour, Fourier, positive-harmonic and normalized gradient diagnostics; not a proof of the weak point-process equivalence\",\n  \"total\": 22356\n}\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2542",
+      "mode": "maintained",
+      "source_name": "verify_native_origin_sine_density_iff.py",
+      "source_sha256": "34c16e4566e7dc819d20488dfbc6d06c96b7a50f1d081f1c7b0505d419aed25f",
+      "exit": 0,
+      "stdout": "{\n  \"counts\": {\n    \"actual_complex_stationary\": 24,\n    \"centering_no_zero_frequency\": 15,\n    \"global_all_windings_horizontal_gaussian\": 16464,\n    \"half_power_controls_complex_not_real\": 20,\n    \"half_power_positive_mass\": 20,\n    \"near_far_periodic_log_actual\": 5496,\n    \"normalized_group_carre_bound\": 12,\n    \"positive_band_root_Parseval\": 15,\n    \"real_saddle_derivative\": 24,\n    \"remote_global_strip_really_fails\": 2,\n    \"true_central_reference\": 120,\n    \"uniform_per_eigenangle_gradient\": 144\n  },\n  \"numerical_max_errors\": {\n    \"actual_complex_stationary\": 4.2265657636700944e-16,\n    \"centering_no_zero_frequency\": 2.2957645362614077e-16,\n    \"half_power_positive_mass\": 1.1102230246251565e-16,\n    \"positive_band_root_Parseval\": 9.71445146547012e-16,\n    \"real_saddle_derivative\": 1.0308696713097476e-12\n  },\n  \"scope\": \"finite quantitative contour, Fourier, positive-harmonic and normalized gradient diagnostics; not a proof of the weak point-process equivalence\",\n  \"total\": 22356\n}\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2542",
+      "mode": "maintained-repeat",
+      "source_name": "verify_native_origin_sine_density_iff.py",
+      "source_sha256": "34c16e4566e7dc819d20488dfbc6d06c96b7a50f1d081f1c7b0505d419aed25f",
+      "exit": 0,
+      "stdout": "{\n  \"counts\": {\n    \"actual_complex_stationary\": 24,\n    \"centering_no_zero_frequency\": 15,\n    \"global_all_windings_horizontal_gaussian\": 16464,\n    \"half_power_controls_complex_not_real\": 20,\n    \"half_power_positive_mass\": 20,\n    \"near_far_periodic_log_actual\": 5496,\n    \"normalized_group_carre_bound\": 12,\n    \"positive_band_root_Parseval\": 15,\n    \"real_saddle_derivative\": 24,\n    \"remote_global_strip_really_fails\": 2,\n    \"true_central_reference\": 120,\n    \"uniform_per_eigenangle_gradient\": 144\n  },\n  \"numerical_max_errors\": {\n    \"actual_complex_stationary\": 4.2265657636700944e-16,\n    \"centering_no_zero_frequency\": 2.2957645362614077e-16,\n    \"half_power_positive_mass\": 1.1102230246251565e-16,\n    \"positive_band_root_Parseval\": 9.71445146547012e-16,\n    \"real_saddle_derivative\": 1.0308696713097476e-12\n  },\n  \"scope\": \"finite quantitative contour, Fourier, positive-harmonic and normalized gradient diagnostics; not a proof of the weak point-process equivalence\",\n  \"total\": 22356\n}\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2542",
+      "mode": "optimizer-refusal-O",
+      "source_name": "verify_native_origin_sine_density_iff.py",
+      "source_sha256": "34c16e4566e7dc819d20488dfbc6d06c96b7a50f1d081f1c7b0505d419aed25f",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_native_origin_sine_density_iff.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2542",
+      "mode": "optimizer-refusal-OO",
+      "source_name": "verify_native_origin_sine_density_iff.py",
+      "source_sha256": "34c16e4566e7dc819d20488dfbc6d06c96b7a50f1d081f1c7b0505d419aed25f",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_native_origin_sine_density_iff.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2542",
+      "mode": "optimizer-refusal-env1",
+      "source_name": "verify_native_origin_sine_density_iff.py",
+      "source_sha256": "34c16e4566e7dc819d20488dfbc6d06c96b7a50f1d081f1c7b0505d419aed25f",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_native_origin_sine_density_iff.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2542",
+      "mode": "optimizer-refusal-env2",
+      "source_name": "verify_native_origin_sine_density_iff.py",
+      "source_sha256": "34c16e4566e7dc819d20488dfbc6d06c96b7a50f1d081f1c7b0505d419aed25f",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_native_origin_sine_density_iff.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2542",
+      "mode": "lean",
+      "source_name": "NativeOriginSineDensityIffFinite.lean",
+      "source_sha256": "b004ece1430b14932e4de01a2c3f5ab002fd241c7de40d8821d6bb4bd7327459",
+      "exit": 0,
+      "stdout": "'Bgs.OriginDensityIff.finite_witness_sum' depends on axioms: [propext, Quot.sound]\n'Bgs.OriginDensityIff.finite_enlarged_weak_cover' depends on axioms: [propext, Quot.sound]\n'Bgs.OriginDensityIff.square_complex_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OriginDensityIff.half_power_positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OriginDensityIff.stationary_gaussian_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OriginDensityIff.winding_periodic_linear_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OriginDensityIff.far_absorption' depends on axioms: [propext, Quot.sound]\n'Bgs.OriginDensityIff.local_absorption' depends on axioms: [propext, Quot.sound]\n'Bgs.OriginDensityIff.annulus_ratio_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OriginDensityIff.finite_variance_Fatou_sandwich' depends on axioms: [propext, Quot.sound]\n'Bgs.OriginDensityIff.conjugating_factor_telescopes' depends on axioms: [propext, Quot.sound]\n'Bgs.OriginDensityIff.positive_frequency_no_DC' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2543",
+      "mode": "original",
+      "source_name": "verify_missing_literal_raw_pressure.py",
+      "source_sha256": "fa55f8a3fb36d16d9e3fc893ff78d8a69d9e7690ff3bcc4e4c1fa877302b983b",
+      "exit": 0,
+      "stdout": "{\n  \"checks\": {\n    \"actual-time-200-over-N\": 1,\n    \"actual-time-one-over-N\": 1,\n    \"complete-literal-full-raw-interval\": 5,\n    \"complete-positive-pressure-vs-prefix\": 992,\n    \"complete-real-paired-kernel-errors\": 5,\n    \"direct-full-harmonic-interval\": 5,\n    \"exact-full-squared-tent-bare\": 5,\n    \"explicit-small-tent-vs-Faulhaber\": 576,\n    \"full-clock-bare-modulus-sums\": 5,\n    \"harmonic-global-row-constant\": 5,\n    \"harmonic-local-row-constant\": 5,\n    \"literal-unheated-pair-mass\": 2,\n    \"one-exact-bare-coboundary\": 24,\n    \"rational-log-majorant\": 2,\n    \"strict-fixed-seam-descent\": 80,\n    \"translated-positive-Fejer-physical-spectrum\": 1240,\n    \"true-arithmetic-mode-ceiling\": 5,\n    \"true-complete-raw-kernel-heights\": 15,\n    \"two-gauge-true-grid-distance\": 5,\n    \"uniform-cut-and-small-skew\": 5\n  },\n  \"levels\": [\n    {\n      \"E\": 1.5787127029546775e-31,\n      \"delta\": 1.0773621987978886e-21,\n      \"gamma\": 6.7658346082028825e-21,\n      \"level\": 25,\n      \"p_direct_hi\": 13.338930599091546,\n      \"p_direct_lo\": 13.338930599091507,\n      \"prefix_error\": 8.52125968648965e-27,\n      \"raw_bare_exact_numerator_digits\": 163,\n      \"raw_error\": 3.4871490283384056e-26\n    },\n    {\n      \"E\": 1.0109614964225451e-30,\n      \"delta\": 2.828378443021763e-19,\n      \"gamma\": 1.77622166221608e-18,\n      \"level\": 26,\n      \"p_direct_hi\": 13.338930599091546,\n      \"p_direct_lo\": 13.338930599091507,\n      \"prefix_error\": 5.464658061389875e-26,\n      \"raw_bare_exact_numerator_digits\": 170,\n      \"raw_error\": 2.321084732074598e-25\n    },\n    {\n      \"E\": 1.2823637817509822e-29,\n      \"delta\": 7.425288010063232e-17,\n      \"gamma\": 4.663080870319508e-16,\n      \"level\": 27,\n      \"p_direct_hi\": 13.338930599091546,\n      \"p_direct_lo\": 13.338930599091507,\n      \"prefix_error\": 6.988478450661781e-25,\n      \"raw_bare_exact_numerator_digits\": 176,\n      \"raw_error\": 3.157338757990295e-24\n    },\n    {\n      \"E\": 4.377529260141653e-25,\n      \"delta\": 1.9493467067242316e-14,\n      \"gamma\": 1.2241897318159447e-13,\n      \"level\": 28,\n      \"p_direct_hi\": 13.338930599091546,\n      \"p_direct_lo\": 13.338930599091507,\n      \"prefix_error\": 2.4053045607334587e-20,\n      \"raw_bare_exact_numerator_digits\": 182,\n      \"raw_error\": 1.15380311403846e-19\n    },\n    {\n      \"E\": 3.0169041765409475e-20,\n      \"delta\": 5.1175827569577195e-12,\n      \"gamma\": 3.2138419666329084e-11,\n      \"level\": 29,\n      \"p_direct_hi\": 13.338930599091547,\n      \"p_direct_lo\": 13.338930599091507,\n      \"prefix_error\": 1.6600411697623194e-15,\n      \"raw_bare_exact_numerator_digits\": 189,\n      \"raw_error\": 8.232193372619224e-15\n    }\n  ],\n  \"status\": \"PASS\",\n  \"total\": 2983\n}\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2543",
+      "mode": "maintained",
+      "source_name": "verify_missing_literal_raw_pressure.py",
+      "source_sha256": "580d68240440af9557efb139cd6475fcc181f7dfa0ae96c40f5eb49e4a6cc01f",
+      "exit": 0,
+      "stdout": "{\n  \"checks\": {\n    \"actual-time-200-over-N\": 1,\n    \"actual-time-one-over-N\": 1,\n    \"complete-literal-full-raw-interval\": 5,\n    \"complete-positive-pressure-vs-prefix\": 992,\n    \"complete-real-paired-kernel-errors\": 5,\n    \"direct-full-harmonic-interval\": 5,\n    \"exact-full-squared-tent-bare\": 5,\n    \"explicit-small-tent-vs-Faulhaber\": 576,\n    \"full-clock-bare-modulus-sums\": 5,\n    \"harmonic-global-row-constant\": 5,\n    \"harmonic-local-row-constant\": 5,\n    \"literal-unheated-pair-mass\": 2,\n    \"one-exact-bare-coboundary\": 24,\n    \"rational-log-majorant\": 2,\n    \"strict-fixed-seam-descent\": 80,\n    \"translated-positive-Fejer-physical-spectrum\": 1240,\n    \"true-arithmetic-mode-ceiling\": 5,\n    \"true-complete-raw-kernel-heights\": 15,\n    \"two-gauge-true-grid-distance\": 5,\n    \"uniform-cut-and-small-skew\": 5\n  },\n  \"levels\": [\n    {\n      \"E\": 1.5787127029546775e-31,\n      \"delta\": 1.0773621987978886e-21,\n      \"gamma\": 6.7658346082028825e-21,\n      \"level\": 25,\n      \"p_direct_hi\": 13.338930599091546,\n      \"p_direct_lo\": 13.338930599091507,\n      \"prefix_error\": 8.52125968648965e-27,\n      \"raw_bare_exact_numerator_digits\": 163,\n      \"raw_error\": 3.4871490283384056e-26\n    },\n    {\n      \"E\": 1.0109614964225451e-30,\n      \"delta\": 2.828378443021763e-19,\n      \"gamma\": 1.77622166221608e-18,\n      \"level\": 26,\n      \"p_direct_hi\": 13.338930599091546,\n      \"p_direct_lo\": 13.338930599091507,\n      \"prefix_error\": 5.464658061389875e-26,\n      \"raw_bare_exact_numerator_digits\": 170,\n      \"raw_error\": 2.321084732074598e-25\n    },\n    {\n      \"E\": 1.2823637817509822e-29,\n      \"delta\": 7.425288010063232e-17,\n      \"gamma\": 4.663080870319508e-16,\n      \"level\": 27,\n      \"p_direct_hi\": 13.338930599091546,\n      \"p_direct_lo\": 13.338930599091507,\n      \"prefix_error\": 6.988478450661781e-25,\n      \"raw_bare_exact_numerator_digits\": 176,\n      \"raw_error\": 3.157338757990295e-24\n    },\n    {\n      \"E\": 4.377529260141653e-25,\n      \"delta\": 1.9493467067242316e-14,\n      \"gamma\": 1.2241897318159447e-13,\n      \"level\": 28,\n      \"p_direct_hi\": 13.338930599091546,\n      \"p_direct_lo\": 13.338930599091507,\n      \"prefix_error\": 2.4053045607334587e-20,\n      \"raw_bare_exact_numerator_digits\": 182,\n      \"raw_error\": 1.15380311403846e-19\n    },\n    {\n      \"E\": 3.0169041765409475e-20,\n      \"delta\": 5.1175827569577195e-12,\n      \"gamma\": 3.2138419666329084e-11,\n      \"level\": 29,\n      \"p_direct_hi\": 13.338930599091547,\n      \"p_direct_lo\": 13.338930599091507,\n      \"prefix_error\": 1.6600411697623194e-15,\n      \"raw_bare_exact_numerator_digits\": 189,\n      \"raw_error\": 8.232193372619224e-15\n    }\n  ],\n  \"status\": \"PASS\",\n  \"total\": 2983\n}\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2543",
+      "mode": "maintained-repeat",
+      "source_name": "verify_missing_literal_raw_pressure.py",
+      "source_sha256": "580d68240440af9557efb139cd6475fcc181f7dfa0ae96c40f5eb49e4a6cc01f",
+      "exit": 0,
+      "stdout": "{\n  \"checks\": {\n    \"actual-time-200-over-N\": 1,\n    \"actual-time-one-over-N\": 1,\n    \"complete-literal-full-raw-interval\": 5,\n    \"complete-positive-pressure-vs-prefix\": 992,\n    \"complete-real-paired-kernel-errors\": 5,\n    \"direct-full-harmonic-interval\": 5,\n    \"exact-full-squared-tent-bare\": 5,\n    \"explicit-small-tent-vs-Faulhaber\": 576,\n    \"full-clock-bare-modulus-sums\": 5,\n    \"harmonic-global-row-constant\": 5,\n    \"harmonic-local-row-constant\": 5,\n    \"literal-unheated-pair-mass\": 2,\n    \"one-exact-bare-coboundary\": 24,\n    \"rational-log-majorant\": 2,\n    \"strict-fixed-seam-descent\": 80,\n    \"translated-positive-Fejer-physical-spectrum\": 1240,\n    \"true-arithmetic-mode-ceiling\": 5,\n    \"true-complete-raw-kernel-heights\": 15,\n    \"two-gauge-true-grid-distance\": 5,\n    \"uniform-cut-and-small-skew\": 5\n  },\n  \"levels\": [\n    {\n      \"E\": 1.5787127029546775e-31,\n      \"delta\": 1.0773621987978886e-21,\n      \"gamma\": 6.7658346082028825e-21,\n      \"level\": 25,\n      \"p_direct_hi\": 13.338930599091546,\n      \"p_direct_lo\": 13.338930599091507,\n      \"prefix_error\": 8.52125968648965e-27,\n      \"raw_bare_exact_numerator_digits\": 163,\n      \"raw_error\": 3.4871490283384056e-26\n    },\n    {\n      \"E\": 1.0109614964225451e-30,\n      \"delta\": 2.828378443021763e-19,\n      \"gamma\": 1.77622166221608e-18,\n      \"level\": 26,\n      \"p_direct_hi\": 13.338930599091546,\n      \"p_direct_lo\": 13.338930599091507,\n      \"prefix_error\": 5.464658061389875e-26,\n      \"raw_bare_exact_numerator_digits\": 170,\n      \"raw_error\": 2.321084732074598e-25\n    },\n    {\n      \"E\": 1.2823637817509822e-29,\n      \"delta\": 7.425288010063232e-17,\n      \"gamma\": 4.663080870319508e-16,\n      \"level\": 27,\n      \"p_direct_hi\": 13.338930599091546,\n      \"p_direct_lo\": 13.338930599091507,\n      \"prefix_error\": 6.988478450661781e-25,\n      \"raw_bare_exact_numerator_digits\": 176,\n      \"raw_error\": 3.157338757990295e-24\n    },\n    {\n      \"E\": 4.377529260141653e-25,\n      \"delta\": 1.9493467067242316e-14,\n      \"gamma\": 1.2241897318159447e-13,\n      \"level\": 28,\n      \"p_direct_hi\": 13.338930599091546,\n      \"p_direct_lo\": 13.338930599091507,\n      \"prefix_error\": 2.4053045607334587e-20,\n      \"raw_bare_exact_numerator_digits\": 182,\n      \"raw_error\": 1.15380311403846e-19\n    },\n    {\n      \"E\": 3.0169041765409475e-20,\n      \"delta\": 5.1175827569577195e-12,\n      \"gamma\": 3.2138419666329084e-11,\n      \"level\": 29,\n      \"p_direct_hi\": 13.338930599091547,\n      \"p_direct_lo\": 13.338930599091507,\n      \"prefix_error\": 1.6600411697623194e-15,\n      \"raw_bare_exact_numerator_digits\": 189,\n      \"raw_error\": 8.232193372619224e-15\n    }\n  ],\n  \"status\": \"PASS\",\n  \"total\": 2983\n}\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2543",
+      "mode": "optimizer-refusal-O",
+      "source_name": "verify_missing_literal_raw_pressure.py",
+      "source_sha256": "580d68240440af9557efb139cd6475fcc181f7dfa0ae96c40f5eb49e4a6cc01f",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_missing_literal_raw_pressure.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2543",
+      "mode": "optimizer-refusal-OO",
+      "source_name": "verify_missing_literal_raw_pressure.py",
+      "source_sha256": "580d68240440af9557efb139cd6475fcc181f7dfa0ae96c40f5eb49e4a6cc01f",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_missing_literal_raw_pressure.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2543",
+      "mode": "optimizer-refusal-env1",
+      "source_name": "verify_missing_literal_raw_pressure.py",
+      "source_sha256": "580d68240440af9557efb139cd6475fcc181f7dfa0ae96c40f5eb49e4a6cc01f",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_missing_literal_raw_pressure.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2543",
+      "mode": "optimizer-refusal-env2",
+      "source_name": "verify_missing_literal_raw_pressure.py",
+      "source_sha256": "580d68240440af9557efb139cd6475fcc181f7dfa0ae96c40f5eb49e4a6cc01f",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_missing_literal_raw_pressure.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2543",
+      "mode": "lean",
+      "source_name": "MissingLiteralRawPressureFinite.lean",
+      "source_sha256": "3194b93313e22bfc4d86e9ef067e3b3570d715c8832527975a1eaee0c36c2e7f",
+      "exit": 0,
+      "stdout": "'Bgs.MissingLiteralRawPressureFinite.window1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MissingLiteralRawPressureFinite.window2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MissingLiteralRawPressureFinite.positiveBlock' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MissingLiteralRawPressureFinite.chargeEight' does not depend on any axioms\n'Bgs.MissingLiteralRawPressureFinite.endpointExposure' does not depend on any axioms\n'Bgs.MissingLiteralRawPressureFinite.allSame' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MissingLiteralRawPressureFinite.prefixUpper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MissingLiteralRawPressureFinite.prefixWide' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MissingLiteralRawPressureFinite.heatAtNatural' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MissingLiteralRawPressureFinite.heatAtWide' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MissingLiteralRawPressureFinite.trueThin' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MissingLiteralRawPressureFinite.trueWide' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.MissingLiteralRawPressureFinite.zeroMode' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2544",
+      "mode": "original",
+      "source_name": "verify_native_coherent_charge_spectator_erasure.py",
+      "source_sha256": "e6ef66237ada495441e2d49b6a3c829e3b53ad3c4045f109d2bd1674e598af38",
+      "exit": 0,
+      "stdout": "{\n  \"adverse\": {\n    \"nonvanishing signed interference\": 35,\n    \"unsmoothed law wrong\": 10,\n    \"wrong incoming conjugation\": 30\n  },\n  \"counts\": {\n    \"complete zero signature iff ordered match\": 629,\n    \"diffuse coefficient amplitude cap\": 18,\n    \"dyadic normalized discard guarantee\": 18,\n    \"exact stationary dimension\": 5,\n    \"full four physical endpoints unit probability\": 10,\n    \"full shared-contraction complex sign\": 35,\n    \"full two-noise ordinary chord positive convolution\": 10,\n    \"no spectator block multiplicity\": 8078,\n    \"no spectator multisets disjoint\": 26432,\n    \"nonlinear Fourier identity actual 4-Gabor sign\": 30,\n    \"nonspectral common contraction rank heavy/diffuse\": 140,\n    \"one cancellation exact multiplicity\": 296,\n    \"physical character contraction\": 30,\n    \"repeated spectator tested\": 1184,\n    \"signed two-sided off-shape bound\": 420,\n    \"true identity cross-channel orthogonality\": 420,\n    \"unique spectator reconstruction\": 11168\n  },\n  \"max_error_or_violation\": {\n    \"complete zero signature iff ordered match\": 0,\n    \"diffuse coefficient amplitude cap\": 0,\n    \"dyadic normalized discard guarantee\": 0,\n    \"exact stationary dimension\": 0,\n    \"full four physical endpoints unit probability\": 8.881784197001252e-16,\n    \"full shared-contraction complex sign\": 1.3239702322734431e-17,\n    \"full two-noise ordinary chord positive convolution\": 1.1546319456101628e-14,\n    \"no spectator block multiplicity\": 0,\n    \"no spectator multisets disjoint\": 0,\n    \"nonlinear Fourier identity actual 4-Gabor sign\": 1.3893611442000908e-16,\n    \"nonspectral common contraction rank heavy/diffuse\": 0,\n    \"one cancellation exact multiplicity\": 0,\n    \"physical character contraction\": 0,\n    \"signed two-sided off-shape bound\": 0,\n    \"true identity cross-channel orthogonality\": 0,\n    \"unique spectator reconstruction\": 0\n  },\n  \"scope\": \"finite calibrated identities and negative controls; no finite validation of asymptotic entropy\"\n}\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2544",
+      "mode": "maintained",
+      "source_name": "verify_native_coherent_charge_spectator_erasure.py",
+      "source_sha256": "e6ef66237ada495441e2d49b6a3c829e3b53ad3c4045f109d2bd1674e598af38",
+      "exit": 0,
+      "stdout": "{\n  \"adverse\": {\n    \"nonvanishing signed interference\": 35,\n    \"unsmoothed law wrong\": 10,\n    \"wrong incoming conjugation\": 30\n  },\n  \"counts\": {\n    \"complete zero signature iff ordered match\": 629,\n    \"diffuse coefficient amplitude cap\": 18,\n    \"dyadic normalized discard guarantee\": 18,\n    \"exact stationary dimension\": 5,\n    \"full four physical endpoints unit probability\": 10,\n    \"full shared-contraction complex sign\": 35,\n    \"full two-noise ordinary chord positive convolution\": 10,\n    \"no spectator block multiplicity\": 8078,\n    \"no spectator multisets disjoint\": 26432,\n    \"nonlinear Fourier identity actual 4-Gabor sign\": 30,\n    \"nonspectral common contraction rank heavy/diffuse\": 140,\n    \"one cancellation exact multiplicity\": 296,\n    \"physical character contraction\": 30,\n    \"repeated spectator tested\": 1184,\n    \"signed two-sided off-shape bound\": 420,\n    \"true identity cross-channel orthogonality\": 420,\n    \"unique spectator reconstruction\": 11168\n  },\n  \"max_error_or_violation\": {\n    \"complete zero signature iff ordered match\": 0,\n    \"diffuse coefficient amplitude cap\": 0,\n    \"dyadic normalized discard guarantee\": 0,\n    \"exact stationary dimension\": 0,\n    \"full four physical endpoints unit probability\": 8.881784197001252e-16,\n    \"full shared-contraction complex sign\": 1.3239702322734431e-17,\n    \"full two-noise ordinary chord positive convolution\": 1.1546319456101628e-14,\n    \"no spectator block multiplicity\": 0,\n    \"no spectator multisets disjoint\": 0,\n    \"nonlinear Fourier identity actual 4-Gabor sign\": 1.3893611442000908e-16,\n    \"nonspectral common contraction rank heavy/diffuse\": 0,\n    \"one cancellation exact multiplicity\": 0,\n    \"physical character contraction\": 0,\n    \"signed two-sided off-shape bound\": 0,\n    \"true identity cross-channel orthogonality\": 0,\n    \"unique spectator reconstruction\": 0\n  },\n  \"scope\": \"finite calibrated identities and negative controls; no finite validation of asymptotic entropy\"\n}\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2544",
+      "mode": "maintained-repeat",
+      "source_name": "verify_native_coherent_charge_spectator_erasure.py",
+      "source_sha256": "e6ef66237ada495441e2d49b6a3c829e3b53ad3c4045f109d2bd1674e598af38",
+      "exit": 0,
+      "stdout": "{\n  \"adverse\": {\n    \"nonvanishing signed interference\": 35,\n    \"unsmoothed law wrong\": 10,\n    \"wrong incoming conjugation\": 30\n  },\n  \"counts\": {\n    \"complete zero signature iff ordered match\": 629,\n    \"diffuse coefficient amplitude cap\": 18,\n    \"dyadic normalized discard guarantee\": 18,\n    \"exact stationary dimension\": 5,\n    \"full four physical endpoints unit probability\": 10,\n    \"full shared-contraction complex sign\": 35,\n    \"full two-noise ordinary chord positive convolution\": 10,\n    \"no spectator block multiplicity\": 8078,\n    \"no spectator multisets disjoint\": 26432,\n    \"nonlinear Fourier identity actual 4-Gabor sign\": 30,\n    \"nonspectral common contraction rank heavy/diffuse\": 140,\n    \"one cancellation exact multiplicity\": 296,\n    \"physical character contraction\": 30,\n    \"repeated spectator tested\": 1184,\n    \"signed two-sided off-shape bound\": 420,\n    \"true identity cross-channel orthogonality\": 420,\n    \"unique spectator reconstruction\": 11168\n  },\n  \"max_error_or_violation\": {\n    \"complete zero signature iff ordered match\": 0,\n    \"diffuse coefficient amplitude cap\": 0,\n    \"dyadic normalized discard guarantee\": 0,\n    \"exact stationary dimension\": 0,\n    \"full four physical endpoints unit probability\": 8.881784197001252e-16,\n    \"full shared-contraction complex sign\": 1.3239702322734431e-17,\n    \"full two-noise ordinary chord positive convolution\": 1.1546319456101628e-14,\n    \"no spectator block multiplicity\": 0,\n    \"no spectator multisets disjoint\": 0,\n    \"nonlinear Fourier identity actual 4-Gabor sign\": 1.3893611442000908e-16,\n    \"nonspectral common contraction rank heavy/diffuse\": 0,\n    \"one cancellation exact multiplicity\": 0,\n    \"physical character contraction\": 0,\n    \"signed two-sided off-shape bound\": 0,\n    \"true identity cross-channel orthogonality\": 0,\n    \"unique spectator reconstruction\": 0\n  },\n  \"scope\": \"finite calibrated identities and negative controls; no finite validation of asymptotic entropy\"\n}\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2544",
+      "mode": "optimizer-refusal-O",
+      "source_name": "verify_native_coherent_charge_spectator_erasure.py",
+      "source_sha256": "e6ef66237ada495441e2d49b6a3c829e3b53ad3c4045f109d2bd1674e598af38",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_native_coherent_charge_spectator_erasure.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2544",
+      "mode": "optimizer-refusal-OO",
+      "source_name": "verify_native_coherent_charge_spectator_erasure.py",
+      "source_sha256": "e6ef66237ada495441e2d49b6a3c829e3b53ad3c4045f109d2bd1674e598af38",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_native_coherent_charge_spectator_erasure.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2544",
+      "mode": "optimizer-refusal-env1",
+      "source_name": "verify_native_coherent_charge_spectator_erasure.py",
+      "source_sha256": "e6ef66237ada495441e2d49b6a3c829e3b53ad3c4045f109d2bd1674e598af38",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_native_coherent_charge_spectator_erasure.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2544",
+      "mode": "optimizer-refusal-env2",
+      "source_name": "verify_native_coherent_charge_spectator_erasure.py",
+      "source_sha256": "e6ef66237ada495441e2d49b6a3c829e3b53ad3c4045f109d2bd1674e598af38",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_native_coherent_charge_spectator_erasure.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2544",
+      "mode": "lean",
+      "source_name": "NativeCoherentChargeSpectatorErasureFinite.lean",
+      "source_sha256": "ed2783f971ec9f5576e3a03fd4c8cefe894047b00bf72bcb6e3970644a283408",
+      "exit": 0,
+      "stdout": "",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2544",
+      "mode": "lean-axiom-probe",
+      "source_name": "NativeCoherentChargeSpectatorErasureFinite.lean",
+      "source_sha256": "ed2783f971ec9f5576e3a03fd4c8cefe894047b00bf72bcb6e3970644a283408",
+      "exit": 0,
+      "stdout": "'BGS.NativeCoherentChargeSpectatorErasureFinite.blockCount' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeCoherentChargeSpectatorErasureFinite.closureFloor' depends on axioms: [propext, Quot.sound]\n'BGS.NativeCoherentChargeSpectatorErasureFinite.distinctGap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeCoherentChargeSpectatorErasureFinite.fourShapes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeCoherentChargeSpectatorErasureFinite.heavyDimension' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'BGS.NativeCoherentChargeSpectatorErasureFinite.sameSpectator' depends on axioms: [propext, Quot.sound]\n'BGS.NativeCoherentChargeSpectatorErasureFinite.singleChargeNonzero' depends on axioms: [propext, Quot.sound]\n'BGS.NativeCoherentChargeSpectatorErasureFinite.swapIn' depends on axioms: [propext, Quot.sound]\n'BGS.NativeCoherentChargeSpectatorErasureFinite.swapOut' depends on axioms: [propext, Quot.sound]\n'BGS.NativeCoherentChargeSpectatorErasureFinite.tolCount' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeCoherentChargeSpectatorErasureFinite.zeroMatched' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeCoherentChargeSpectatorErasureFinite.zeroOnlyMatched' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "appended_probe_sha256": "6d29f8958a2e72156f8916e9d9736140f5f9df35a7fb0b64c9fb827328f014ac",
+      "declarations": [
+        "BGS.NativeCoherentChargeSpectatorErasureFinite.blockCount",
+        "BGS.NativeCoherentChargeSpectatorErasureFinite.closureFloor",
+        "BGS.NativeCoherentChargeSpectatorErasureFinite.distinctGap",
+        "BGS.NativeCoherentChargeSpectatorErasureFinite.fourShapes",
+        "BGS.NativeCoherentChargeSpectatorErasureFinite.heavyDimension",
+        "BGS.NativeCoherentChargeSpectatorErasureFinite.sameSpectator",
+        "BGS.NativeCoherentChargeSpectatorErasureFinite.singleChargeNonzero",
+        "BGS.NativeCoherentChargeSpectatorErasureFinite.swapIn",
+        "BGS.NativeCoherentChargeSpectatorErasureFinite.swapOut",
+        "BGS.NativeCoherentChargeSpectatorErasureFinite.tolCount",
+        "BGS.NativeCoherentChargeSpectatorErasureFinite.zeroMatched",
+        "BGS.NativeCoherentChargeSpectatorErasureFinite.zeroOnlyMatched"
+      ],
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2545",
+      "mode": "original",
+      "source_name": "verify_true_frozen_planck_scrambling.py",
+      "source_sha256": "5568570d3282b61ca83c56c51b71c181c4d38540591cbc817ace3b68e01326d1",
+      "exit": 0,
+      "stdout": "{\n  \"bare_direct_crossing_and_tangent\": [\n    [\n      41,\n      0,\n      0.17620464,\n      0.2\n    ],\n    [\n      41,\n      1,\n      0.053127791,\n      0.076923077\n    ],\n    [\n      41,\n      2,\n      -0.006653494,\n      0.01385552\n    ],\n    [\n      41,\n      3,\n      -0.006653494,\n      0.002380784\n    ],\n    [\n      41,\n      5,\n      0.17620464,\n      7.0087e-05\n    ],\n    [\n      83,\n      0,\n      0.188096966,\n      0.2\n    ],\n    [\n      83,\n      1,\n      0.065020043,\n      0.076923077\n    ],\n    [\n      83,\n      2,\n      0.002050479,\n      0.01385552\n    ],\n    [\n      83,\n      3,\n      -0.002308019,\n      0.002380784\n    ],\n    [\n      83,\n      5,\n      -0.002801022,\n      7.0087e-05\n    ],\n    [\n      167,\n      0,\n      0.194047832,\n      0.2\n    ],\n    [\n      167,\n      1,\n      0.070970909,\n      0.076923077\n    ],\n    [\n      167,\n      2,\n      0.00790347,\n      0.01385552\n    ],\n    [\n      167,\n      3,\n      -0.001871225,\n      0.002380784\n    ],\n    [\n      167,\n      5,\n      -0.000822941,\n      7.0087e-05\n    ],\n    [\n      307,\n      0,\n      0.196753281,\n      0.2\n    ],\n    [\n      307,\n      1,\n      0.073676358,\n      0.076923077\n    ],\n    [\n      307,\n      2,\n      0.010608801,\n      0.01385552\n    ],\n    [\n      307,\n      3,\n      -0.000647945,\n      0.002380784\n    ],\n    [\n      307,\n      5,\n      0.000255887,\n      7.0087e-05\n    ],\n    [\n      673,\n      0,\n      0.198516324,\n      0.2\n    ],\n    [\n      673,\n      1,\n      0.075439401,\n      0.076923077\n    ],\n    [\n      673,\n      2,\n      0.012371843,\n      0.01385552\n    ],\n    [\n      673,\n      3,\n      0.000898534,\n      0.002380784\n    ],\n    [\n      673,\n      5,\n      -0.000429835,\n      7.0087e-05\n    ]\n  ],\n  \"checks\": {\n    \"bare_true_short_profile_with_known_dc_error\": 10,\n    \"complex_two_block_cross_spectral_variation\": 48,\n    \"exact_frozen_Wick_M_before_temporal_average\": 56,\n    \"false_interchange_Wick_directions_detected\": 1,\n    \"false_pointwise_all_clock_Q_recurrence\": 1,\n    \"first_moment_shifted_Fejer_actual_nonnegative_sequence\": 72,\n    \"full_three_pair_true_real_Wick_orientation\": 56,\n    \"genuine_signed_theta_covariance\": 4,\n    \"physical_q_b_and_removed_dc_Poisson_bound\": 5,\n    \"physical_weight_autocorrelation_majorant\": 5,\n    \"positive_spectral_measure_F_reconstructed_and_gauge\": 56,\n    \"same_date_both_true_cross_contractions_survive\": 8,\n    \"scalar_omission_changes_actual_contraction\": 56,\n    \"square_shifted_Fejer_actual_complex_signed_measure\": 72,\n    \"unequal_covariance_tangent_determinant\": 6\n  },\n  \"source_sha256\": \"06a448b2279b739ec5efa0dc3cce5c7e32042ee1557c4b86bb2396df5626df29\",\n  \"status\": \"PASS\",\n  \"total\": 456,\n  \"wrong_interchange_witnesses\": 47\n}\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2545",
+      "mode": "maintained",
+      "source_name": "verify_true_frozen_planck_scrambling.py",
+      "source_sha256": "acf608e0af67ee0374b71a70aa1b7039e9c5013694150aa3f3900bc8f4c428b4",
+      "exit": 0,
+      "stdout": "{\n  \"bare_direct_crossing_and_tangent\": [\n    [\n      41,\n      0,\n      0.17620464,\n      0.2\n    ],\n    [\n      41,\n      1,\n      0.053127791,\n      0.076923077\n    ],\n    [\n      41,\n      2,\n      -0.006653494,\n      0.01385552\n    ],\n    [\n      41,\n      3,\n      -0.006653494,\n      0.002380784\n    ],\n    [\n      41,\n      5,\n      0.17620464,\n      7.0087e-05\n    ],\n    [\n      83,\n      0,\n      0.188096966,\n      0.2\n    ],\n    [\n      83,\n      1,\n      0.065020043,\n      0.076923077\n    ],\n    [\n      83,\n      2,\n      0.002050479,\n      0.01385552\n    ],\n    [\n      83,\n      3,\n      -0.002308019,\n      0.002380784\n    ],\n    [\n      83,\n      5,\n      -0.002801022,\n      7.0087e-05\n    ],\n    [\n      167,\n      0,\n      0.194047832,\n      0.2\n    ],\n    [\n      167,\n      1,\n      0.070970909,\n      0.076923077\n    ],\n    [\n      167,\n      2,\n      0.00790347,\n      0.01385552\n    ],\n    [\n      167,\n      3,\n      -0.001871225,\n      0.002380784\n    ],\n    [\n      167,\n      5,\n      -0.000822941,\n      7.0087e-05\n    ],\n    [\n      307,\n      0,\n      0.196753281,\n      0.2\n    ],\n    [\n      307,\n      1,\n      0.073676358,\n      0.076923077\n    ],\n    [\n      307,\n      2,\n      0.010608801,\n      0.01385552\n    ],\n    [\n      307,\n      3,\n      -0.000647945,\n      0.002380784\n    ],\n    [\n      307,\n      5,\n      0.000255887,\n      7.0087e-05\n    ],\n    [\n      673,\n      0,\n      0.198516324,\n      0.2\n    ],\n    [\n      673,\n      1,\n      0.075439401,\n      0.076923077\n    ],\n    [\n      673,\n      2,\n      0.012371843,\n      0.01385552\n    ],\n    [\n      673,\n      3,\n      0.000898534,\n      0.002380784\n    ],\n    [\n      673,\n      5,\n      -0.000429835,\n      7.0087e-05\n    ]\n  ],\n  \"checks\": {\n    \"bare_true_short_profile_with_known_dc_error\": 10,\n    \"complex_two_block_cross_spectral_variation\": 48,\n    \"exact_frozen_Wick_M_before_temporal_average\": 56,\n    \"false_interchange_Wick_directions_detected\": 1,\n    \"false_pointwise_all_clock_Q_recurrence\": 1,\n    \"first_moment_shifted_Fejer_actual_nonnegative_sequence\": 72,\n    \"full_three_pair_true_real_Wick_orientation\": 56,\n    \"genuine_signed_theta_covariance\": 4,\n    \"physical_q_b_and_removed_dc_Poisson_bound\": 5,\n    \"physical_weight_autocorrelation_majorant\": 5,\n    \"positive_spectral_measure_F_reconstructed_and_gauge\": 56,\n    \"same_date_both_true_cross_contractions_survive\": 8,\n    \"scalar_omission_changes_actual_contraction\": 56,\n    \"square_shifted_Fejer_actual_complex_signed_measure\": 72,\n    \"unequal_covariance_tangent_determinant\": 6\n  },\n  \"source_sha256\": \"06a448b2279b739ec5efa0dc3cce5c7e32042ee1557c4b86bb2396df5626df29\",\n  \"status\": \"PASS\",\n  \"total\": 456,\n  \"wrong_interchange_witnesses\": 47\n}\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2545",
+      "mode": "maintained-repeat",
+      "source_name": "verify_true_frozen_planck_scrambling.py",
+      "source_sha256": "acf608e0af67ee0374b71a70aa1b7039e9c5013694150aa3f3900bc8f4c428b4",
+      "exit": 0,
+      "stdout": "{\n  \"bare_direct_crossing_and_tangent\": [\n    [\n      41,\n      0,\n      0.17620464,\n      0.2\n    ],\n    [\n      41,\n      1,\n      0.053127791,\n      0.076923077\n    ],\n    [\n      41,\n      2,\n      -0.006653494,\n      0.01385552\n    ],\n    [\n      41,\n      3,\n      -0.006653494,\n      0.002380784\n    ],\n    [\n      41,\n      5,\n      0.17620464,\n      7.0087e-05\n    ],\n    [\n      83,\n      0,\n      0.188096966,\n      0.2\n    ],\n    [\n      83,\n      1,\n      0.065020043,\n      0.076923077\n    ],\n    [\n      83,\n      2,\n      0.002050479,\n      0.01385552\n    ],\n    [\n      83,\n      3,\n      -0.002308019,\n      0.002380784\n    ],\n    [\n      83,\n      5,\n      -0.002801022,\n      7.0087e-05\n    ],\n    [\n      167,\n      0,\n      0.194047832,\n      0.2\n    ],\n    [\n      167,\n      1,\n      0.070970909,\n      0.076923077\n    ],\n    [\n      167,\n      2,\n      0.00790347,\n      0.01385552\n    ],\n    [\n      167,\n      3,\n      -0.001871225,\n      0.002380784\n    ],\n    [\n      167,\n      5,\n      -0.000822941,\n      7.0087e-05\n    ],\n    [\n      307,\n      0,\n      0.196753281,\n      0.2\n    ],\n    [\n      307,\n      1,\n      0.073676358,\n      0.076923077\n    ],\n    [\n      307,\n      2,\n      0.010608801,\n      0.01385552\n    ],\n    [\n      307,\n      3,\n      -0.000647945,\n      0.002380784\n    ],\n    [\n      307,\n      5,\n      0.000255887,\n      7.0087e-05\n    ],\n    [\n      673,\n      0,\n      0.198516324,\n      0.2\n    ],\n    [\n      673,\n      1,\n      0.075439401,\n      0.076923077\n    ],\n    [\n      673,\n      2,\n      0.012371843,\n      0.01385552\n    ],\n    [\n      673,\n      3,\n      0.000898534,\n      0.002380784\n    ],\n    [\n      673,\n      5,\n      -0.000429835,\n      7.0087e-05\n    ]\n  ],\n  \"checks\": {\n    \"bare_true_short_profile_with_known_dc_error\": 10,\n    \"complex_two_block_cross_spectral_variation\": 48,\n    \"exact_frozen_Wick_M_before_temporal_average\": 56,\n    \"false_interchange_Wick_directions_detected\": 1,\n    \"false_pointwise_all_clock_Q_recurrence\": 1,\n    \"first_moment_shifted_Fejer_actual_nonnegative_sequence\": 72,\n    \"full_three_pair_true_real_Wick_orientation\": 56,\n    \"genuine_signed_theta_covariance\": 4,\n    \"physical_q_b_and_removed_dc_Poisson_bound\": 5,\n    \"physical_weight_autocorrelation_majorant\": 5,\n    \"positive_spectral_measure_F_reconstructed_and_gauge\": 56,\n    \"same_date_both_true_cross_contractions_survive\": 8,\n    \"scalar_omission_changes_actual_contraction\": 56,\n    \"square_shifted_Fejer_actual_complex_signed_measure\": 72,\n    \"unequal_covariance_tangent_determinant\": 6\n  },\n  \"source_sha256\": \"06a448b2279b739ec5efa0dc3cce5c7e32042ee1557c4b86bb2396df5626df29\",\n  \"status\": \"PASS\",\n  \"total\": 456,\n  \"wrong_interchange_witnesses\": 47\n}\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2545",
+      "mode": "optimizer-refusal-O",
+      "source_name": "verify_true_frozen_planck_scrambling.py",
+      "source_sha256": "acf608e0af67ee0374b71a70aa1b7039e9c5013694150aa3f3900bc8f4c428b4",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_true_frozen_planck_scrambling.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python rejected')\nRuntimeError: normal verification required; optimized Python rejected\n",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2545",
+      "mode": "optimizer-refusal-OO",
+      "source_name": "verify_true_frozen_planck_scrambling.py",
+      "source_sha256": "acf608e0af67ee0374b71a70aa1b7039e9c5013694150aa3f3900bc8f4c428b4",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_true_frozen_planck_scrambling.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python rejected')\nRuntimeError: normal verification required; optimized Python rejected\n",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2545",
+      "mode": "optimizer-refusal-env1",
+      "source_name": "verify_true_frozen_planck_scrambling.py",
+      "source_sha256": "acf608e0af67ee0374b71a70aa1b7039e9c5013694150aa3f3900bc8f4c428b4",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_true_frozen_planck_scrambling.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python rejected')\nRuntimeError: normal verification required; optimized Python rejected\n",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2545",
+      "mode": "optimizer-refusal-env2",
+      "source_name": "verify_true_frozen_planck_scrambling.py",
+      "source_sha256": "acf608e0af67ee0374b71a70aa1b7039e9c5013694150aa3f3900bc8f4c428b4",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_true_frozen_planck_scrambling.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python rejected')\nRuntimeError: normal verification required; optimized Python rejected\n",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2545",
+      "mode": "lean",
+      "source_name": "NativeTrueFrozenPlanckScramblingFinite.lean",
+      "source_sha256": "eef944e42a2a50f76e246a11d2b3de40c383312f3947e37d9ffa7a3020b6553a",
+      "exit": 0,
+      "stdout": "'Bgs.NativeTrueFrozenPlanckScramblingFinite.fourth_single_time' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeTrueFrozenPlanckScramblingFinite.fourth_long_commutator' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeTrueFrozenPlanckScramblingFinite.actual_half_commutator' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeTrueFrozenPlanckScramblingFinite.gaussian_unequal_aperture_det' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeTrueFrozenPlanckScramblingFinite.fft_dc_removal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeTrueFrozenPlanckScramblingFinite.dc_correction_linear' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeTrueFrozenPlanckScramblingFinite.real_complex_Wick_bound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeTrueFrozenPlanckScramblingFinite.square_fejer_majorization' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeTrueFrozenPlanckScramblingFinite.positive_cross_spectral_domination' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeTrueFrozenPlanckScramblingFinite.conjugate_signed_winding' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeTrueFrozenPlanckScramblingFinite.short_corr_budget' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeTrueFrozenPlanckScramblingFinite.positive_trace_constant' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2546",
+      "mode": "original",
+      "source_name": "verify_four_nonlinear_wick_graphs.py",
+      "source_sha256": "d9e14939a1b8575d0723f14d6d5b09ee6f21173258a07610fb9e40dc1dfe45f1",
+      "exit": 0,
+      "stdout": "{\n  \"counts\": {\n    \"actual_Weyl_lift_phase_before_separation\": 230,\n    \"exact_projector_commutator\": 120,\n    \"exact_source\": 1,\n    \"missing_high_winding_projective_phase_is_detected\": 172,\n    \"no_centering_would_be_wrong\": 5,\n    \"removed_whole_block_pairings\": 30,\n    \"retained_nonisolated_pairings\": 105,\n    \"sharp_reference_reduces_all_lower_blocks\": 120,\n    \"true_degree_six_cubature_equals_only_nonisolated_graphs\": 9\n  },\n  \"cubic_and_quadratic_wick\": [\n    [\n      0.9317129629629646,\n      0.1562500000000003,\n      0.14886297358200384\n    ],\n    [\n      0.9317129629629646,\n      -0.04687500000000013,\n      -0.06432131970308806\n    ],\n    [\n      1.913194444444448,\n      -0.04166666666666659,\n      -0.11098713739034263\n    ]\n  ],\n  \"numerical_max_errors\": {\n    \"actual_Weyl_lift_phase_before_separation\": 3.181132864214932e-14,\n    \"exact_projector_commutator\": 4.2327299707834426e-16,\n    \"sharp_reference_reduces_all_lower_blocks\": 1.6653345369377348e-16,\n    \"true_degree_six_cubature_equals_only_nonisolated_graphs\": 2.4424938259409743e-15\n  },\n  \"scope\": \"finite actual ordinary-Weyl complete real cubature, sextic graph cancellation and exact projection identities; not an asymptotic freeness proof\",\n  \"total\": 792\n}\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2546",
+      "mode": "maintained",
+      "source_name": "verify_four_nonlinear_wick_graphs.py",
+      "source_sha256": "5823540131b09f07cd7a209af31297be5dd10f3994672adc37949a8e2b25232d",
+      "exit": 0,
+      "stdout": "{\n  \"counts\": {\n    \"actual_Weyl_lift_phase_before_separation\": 230,\n    \"exact_projector_commutator\": 120,\n    \"exact_source\": 1,\n    \"missing_high_winding_projective_phase_is_detected\": 172,\n    \"no_centering_would_be_wrong\": 5,\n    \"removed_whole_block_pairings\": 30,\n    \"retained_nonisolated_pairings\": 105,\n    \"sharp_reference_reduces_all_lower_blocks\": 120,\n    \"true_degree_six_cubature_equals_only_nonisolated_graphs\": 9\n  },\n  \"cubic_and_quadratic_wick\": [\n    [\n      0.9317129629629646,\n      0.1562500000000003,\n      0.14886297358200384\n    ],\n    [\n      0.9317129629629646,\n      -0.04687500000000013,\n      -0.06432131970308806\n    ],\n    [\n      1.913194444444448,\n      -0.04166666666666659,\n      -0.11098713739034263\n    ]\n  ],\n  \"numerical_max_errors\": {\n    \"actual_Weyl_lift_phase_before_separation\": 3.181132864214932e-14,\n    \"exact_projector_commutator\": 4.2327299707834426e-16,\n    \"sharp_reference_reduces_all_lower_blocks\": 1.6653345369377348e-16,\n    \"true_degree_six_cubature_equals_only_nonisolated_graphs\": 2.4424938259409743e-15\n  },\n  \"scope\": \"finite actual ordinary-Weyl complete real cubature, sextic graph cancellation and exact projection identities; not an asymptotic freeness proof\",\n  \"total\": 792\n}\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2546",
+      "mode": "maintained-repeat",
+      "source_name": "verify_four_nonlinear_wick_graphs.py",
+      "source_sha256": "5823540131b09f07cd7a209af31297be5dd10f3994672adc37949a8e2b25232d",
+      "exit": 0,
+      "stdout": "{\n  \"counts\": {\n    \"actual_Weyl_lift_phase_before_separation\": 230,\n    \"exact_projector_commutator\": 120,\n    \"exact_source\": 1,\n    \"missing_high_winding_projective_phase_is_detected\": 172,\n    \"no_centering_would_be_wrong\": 5,\n    \"removed_whole_block_pairings\": 30,\n    \"retained_nonisolated_pairings\": 105,\n    \"sharp_reference_reduces_all_lower_blocks\": 120,\n    \"true_degree_six_cubature_equals_only_nonisolated_graphs\": 9\n  },\n  \"cubic_and_quadratic_wick\": [\n    [\n      0.9317129629629646,\n      0.1562500000000003,\n      0.14886297358200384\n    ],\n    [\n      0.9317129629629646,\n      -0.04687500000000013,\n      -0.06432131970308806\n    ],\n    [\n      1.913194444444448,\n      -0.04166666666666659,\n      -0.11098713739034263\n    ]\n  ],\n  \"numerical_max_errors\": {\n    \"actual_Weyl_lift_phase_before_separation\": 3.181132864214932e-14,\n    \"exact_projector_commutator\": 4.2327299707834426e-16,\n    \"sharp_reference_reduces_all_lower_blocks\": 1.6653345369377348e-16,\n    \"true_degree_six_cubature_equals_only_nonisolated_graphs\": 2.4424938259409743e-15\n  },\n  \"scope\": \"finite actual ordinary-Weyl complete real cubature, sextic graph cancellation and exact projection identities; not an asymptotic freeness proof\",\n  \"total\": 792\n}\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2546",
+      "mode": "optimizer-refusal-O",
+      "source_name": "verify_four_nonlinear_wick_graphs.py",
+      "source_sha256": "5823540131b09f07cd7a209af31297be5dd10f3994672adc37949a8e2b25232d",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_four_nonlinear_wick_graphs.py\", line 2, in <module>\n    if not __debug__: raise RuntimeError(\"normal verification required; optimized Python rejected\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: normal verification required; optimized Python rejected\n",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2546",
+      "mode": "optimizer-refusal-OO",
+      "source_name": "verify_four_nonlinear_wick_graphs.py",
+      "source_sha256": "5823540131b09f07cd7a209af31297be5dd10f3994672adc37949a8e2b25232d",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_four_nonlinear_wick_graphs.py\", line 2, in <module>\n    if not __debug__: raise RuntimeError(\"normal verification required; optimized Python rejected\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: normal verification required; optimized Python rejected\n",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2546",
+      "mode": "optimizer-refusal-env1",
+      "source_name": "verify_four_nonlinear_wick_graphs.py",
+      "source_sha256": "5823540131b09f07cd7a209af31297be5dd10f3994672adc37949a8e2b25232d",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_four_nonlinear_wick_graphs.py\", line 2, in <module>\n    if not __debug__: raise RuntimeError(\"normal verification required; optimized Python rejected\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: normal verification required; optimized Python rejected\n",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2546",
+      "mode": "optimizer-refusal-env2",
+      "source_name": "verify_four_nonlinear_wick_graphs.py",
+      "source_sha256": "5823540131b09f07cd7a209af31297be5dd10f3994672adc37949a8e2b25232d",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_four_nonlinear_wick_graphs.py\", line 2, in <module>\n    if not __debug__: raise RuntimeError(\"normal verification required; optimized Python rejected\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: normal verification required; optimized Python rejected\n",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2546",
+      "mode": "lean",
+      "source_name": "NativeFourNonlinearSpectralBlocksFinite.lean",
+      "source_sha256": "3ec2383781b9708a11243fbb79ab5438e7f15625f217f88833286e7c8f31bda8",
+      "exit": 0,
+      "stdout": "'Bgs.NativeFourNonlinearSpectralBlocksFinite.free_endpoints_inverse' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFourNonlinearSpectralBlocksFinite.full_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFourNonlinearSpectralBlocksFinite.oriented_path_tree' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFourNonlinearSpectralBlocksFinite.connected_phase_net_invariant' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFourNonlinearSpectralBlocksFinite.minimum_pair_no_internal_repeat' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFourNonlinearSpectralBlocksFinite.adjacent_coordinate_external' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeFourNonlinearSpectralBlocksFinite.centered_four_reference' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeFourNonlinearSpectralBlocksFinite.centered_commutator' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeFourNonlinearSpectralBlocksFinite.half_projection_reference' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeFourNonlinearSpectralBlocksFinite.half_commutator_reference' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2547",
+      "mode": "original",
+      "source_name": "verify_true_free_shift_gates.py",
+      "source_sha256": "19f4b52efc104b94b789784b9a4ec342fd15917d59814a444bee1c7c91f3178a",
+      "exit": 0,
+      "stdout": "{\n  \"counts\": {\n    \"actual_finite_Gaussian_Fourier_reconstruction\": 4,\n    \"adapting_tail_to_two_fresh_labels_destroys_purity\": 24,\n    \"all_minimal_cyclic_orientations_have_distinct_interior_components\": 57045,\n    \"every_fresh_label_can_compensate_outside\": 57045,\n    \"exact_both_opposite_difference_measures\": 24,\n    \"exact_remote_cyclic_shift_identity\": 72,\n    \"exact_source_hash\": 1,\n    \"full_sharp_arcsine_PQP_moment\": 52,\n    \"half_PQP_support_and_dihedral_identity\": 4,\n    \"ignoring_index_shift_remote_identity_is_false\": 72,\n    \"mixed_N_normalized_two_sided_return_equals_dual_cross_term\": 24,\n    \"pointwise_cross_return_comparison_fails\": 24,\n    \"positive_Gaussian_dual_NOT_general_compact_filter\": 4,\n    \"positive_purity_sum_all_entries\": 24,\n    \"rank_times_purity_projection_bound\": 24,\n    \"real_nonnegative_dual_weights\": 4,\n    \"remote_finite_trace_Cauchy\": 24,\n    \"remote_odd_dihedral_trace_vanishes\": 52,\n    \"true_mixed_double_Gaussian_CS\": 24,\n    \"two_fresh_colors_no_hidden_appearance_in_tail\": 443,\n    \"wrong_update_control_nonempty\": 1\n  },\n  \"numerical_max_errors\": {\n    \"actual_finite_Gaussian_Fourier_reconstruction\": 3.1087044350848126e-15,\n    \"exact_both_opposite_difference_measures\": 8.526512829121202e-14,\n    \"exact_remote_cyclic_shift_identity\": 3.035630553423455e-14,\n    \"full_sharp_arcsine_PQP_moment\": 0,\n    \"half_PQP_support_and_dihedral_identity\": 0,\n    \"mixed_N_normalized_two_sided_return_equals_dual_cross_term\": 8.889053281490404e-16,\n    \"positive_purity_sum_all_entries\": 1.4211098850678688e-14,\n    \"real_nonnegative_dual_weights\": 1.5419764230904951e-16,\n    \"remote_odd_dihedral_trace_vanishes\": 0\n  },\n  \"scope\": \"finite mixed Gaussian Choi trace/purity, all n<=10 graph partitions, true unbalanced trace and exact dihedral projection tests; not an asymptotic proof or BGS test\",\n  \"total\": 114991\n}\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2547",
+      "mode": "maintained",
+      "source_name": "verify_true_free_shift_gates.py",
+      "source_sha256": "7db5d8bcb59ef0b07d8229b1f88d96ead7038da2d5228895681f0903d2c293d5",
+      "exit": 0,
+      "stdout": "{\n  \"counts\": {\n    \"actual_finite_Gaussian_Fourier_reconstruction\": 4,\n    \"adapting_tail_to_two_fresh_labels_destroys_purity\": 24,\n    \"all_minimal_cyclic_orientations_have_distinct_interior_components\": 57045,\n    \"every_fresh_label_can_compensate_outside\": 57045,\n    \"exact_both_opposite_difference_measures\": 24,\n    \"exact_remote_cyclic_shift_identity\": 72,\n    \"exact_source_hash\": 1,\n    \"full_sharp_arcsine_PQP_moment\": 52,\n    \"half_PQP_support_and_dihedral_identity\": 4,\n    \"ignoring_index_shift_remote_identity_is_false\": 72,\n    \"mixed_N_normalized_two_sided_return_equals_dual_cross_term\": 24,\n    \"pointwise_cross_return_comparison_fails\": 24,\n    \"positive_Gaussian_dual_NOT_general_compact_filter\": 4,\n    \"positive_purity_sum_all_entries\": 24,\n    \"rank_times_purity_projection_bound\": 24,\n    \"real_nonnegative_dual_weights\": 4,\n    \"remote_finite_trace_Cauchy\": 24,\n    \"remote_odd_dihedral_trace_vanishes\": 52,\n    \"true_mixed_double_Gaussian_CS\": 24,\n    \"two_fresh_colors_no_hidden_appearance_in_tail\": 443,\n    \"wrong_update_control_nonempty\": 1\n  },\n  \"numerical_max_errors\": {\n    \"actual_finite_Gaussian_Fourier_reconstruction\": 3.1087044350848126e-15,\n    \"exact_both_opposite_difference_measures\": 8.526512829121202e-14,\n    \"exact_remote_cyclic_shift_identity\": 3.035630553423455e-14,\n    \"full_sharp_arcsine_PQP_moment\": 0,\n    \"half_PQP_support_and_dihedral_identity\": 0,\n    \"mixed_N_normalized_two_sided_return_equals_dual_cross_term\": 8.889053281490404e-16,\n    \"positive_purity_sum_all_entries\": 1.4211098850678688e-14,\n    \"real_nonnegative_dual_weights\": 1.5419764230904951e-16,\n    \"remote_odd_dihedral_trace_vanishes\": 0\n  },\n  \"scope\": \"finite mixed Gaussian Choi trace/purity, all n<=10 graph partitions, true unbalanced trace and exact dihedral projection tests; not an asymptotic proof or BGS test\",\n  \"total\": 114991\n}\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2547",
+      "mode": "maintained-repeat",
+      "source_name": "verify_true_free_shift_gates.py",
+      "source_sha256": "7db5d8bcb59ef0b07d8229b1f88d96ead7038da2d5228895681f0903d2c293d5",
+      "exit": 0,
+      "stdout": "{\n  \"counts\": {\n    \"actual_finite_Gaussian_Fourier_reconstruction\": 4,\n    \"adapting_tail_to_two_fresh_labels_destroys_purity\": 24,\n    \"all_minimal_cyclic_orientations_have_distinct_interior_components\": 57045,\n    \"every_fresh_label_can_compensate_outside\": 57045,\n    \"exact_both_opposite_difference_measures\": 24,\n    \"exact_remote_cyclic_shift_identity\": 72,\n    \"exact_source_hash\": 1,\n    \"full_sharp_arcsine_PQP_moment\": 52,\n    \"half_PQP_support_and_dihedral_identity\": 4,\n    \"ignoring_index_shift_remote_identity_is_false\": 72,\n    \"mixed_N_normalized_two_sided_return_equals_dual_cross_term\": 24,\n    \"pointwise_cross_return_comparison_fails\": 24,\n    \"positive_Gaussian_dual_NOT_general_compact_filter\": 4,\n    \"positive_purity_sum_all_entries\": 24,\n    \"rank_times_purity_projection_bound\": 24,\n    \"real_nonnegative_dual_weights\": 4,\n    \"remote_finite_trace_Cauchy\": 24,\n    \"remote_odd_dihedral_trace_vanishes\": 52,\n    \"true_mixed_double_Gaussian_CS\": 24,\n    \"two_fresh_colors_no_hidden_appearance_in_tail\": 443,\n    \"wrong_update_control_nonempty\": 1\n  },\n  \"numerical_max_errors\": {\n    \"actual_finite_Gaussian_Fourier_reconstruction\": 3.1087044350848126e-15,\n    \"exact_both_opposite_difference_measures\": 8.526512829121202e-14,\n    \"exact_remote_cyclic_shift_identity\": 3.035630553423455e-14,\n    \"full_sharp_arcsine_PQP_moment\": 0,\n    \"half_PQP_support_and_dihedral_identity\": 0,\n    \"mixed_N_normalized_two_sided_return_equals_dual_cross_term\": 8.889053281490404e-16,\n    \"positive_purity_sum_all_entries\": 1.4211098850678688e-14,\n    \"real_nonnegative_dual_weights\": 1.5419764230904951e-16,\n    \"remote_odd_dihedral_trace_vanishes\": 0\n  },\n  \"scope\": \"finite mixed Gaussian Choi trace/purity, all n<=10 graph partitions, true unbalanced trace and exact dihedral projection tests; not an asymptotic proof or BGS test\",\n  \"total\": 114991\n}\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2547",
+      "mode": "optimizer-refusal-O",
+      "source_name": "verify_true_free_shift_gates.py",
+      "source_sha256": "7db5d8bcb59ef0b07d8229b1f88d96ead7038da2d5228895681f0903d2c293d5",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_true_free_shift_gates.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError(\"normal verification required; optimized Python rejected\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: normal verification required; optimized Python rejected\n",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2547",
+      "mode": "optimizer-refusal-OO",
+      "source_name": "verify_true_free_shift_gates.py",
+      "source_sha256": "7db5d8bcb59ef0b07d8229b1f88d96ead7038da2d5228895681f0903d2c293d5",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_true_free_shift_gates.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError(\"normal verification required; optimized Python rejected\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: normal verification required; optimized Python rejected\n",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2547",
+      "mode": "optimizer-refusal-env1",
+      "source_name": "verify_true_free_shift_gates.py",
+      "source_sha256": "7db5d8bcb59ef0b07d8229b1f88d96ead7038da2d5228895681f0903d2c293d5",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_true_free_shift_gates.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError(\"normal verification required; optimized Python rejected\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: normal verification required; optimized Python rejected\n",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2547",
+      "mode": "optimizer-refusal-env2",
+      "source_name": "verify_true_free_shift_gates.py",
+      "source_sha256": "7db5d8bcb59ef0b07d8229b1f88d96ead7038da2d5228895681f0903d2c293d5",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_true_free_shift_gates.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError(\"normal verification required; optimized Python rejected\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: normal verification required; optimized Python rejected\n",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2547",
+      "mode": "lean",
+      "source_name": "NativeFreeBernoulliShiftFinite.lean",
+      "source_sha256": "a9bf77031fa7e866cbf252401317eb6ae69decc057596b906a2da0b56a307937",
+      "exit": 0,
+      "stdout": "'Bgs.NativeFreeBernoulliShiftFinite.interior_avoids_left' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFreeBernoulliShiftFinite.interior_avoids_right' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFreeBernoulliShiftFinite.two_interiors_independent' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFreeBernoulliShiftFinite.interior_compensation_outside' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFreeBernoulliShiftFinite.affine_relative_exponents' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeFreeBernoulliShiftFinite.endpoint_divergence_interior_independent' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeFreeBernoulliShiftFinite.two_weight_CS_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeFreeBernoulliShiftFinite.partial_gram_planck_balance' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeFreeBernoulliShiftFinite.remote_copy_indices_disjoint' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeFreeBernoulliShiftFinite.exact_remote_involution_transport' does not depend on any axioms\n'Bgs.NativeFreeBernoulliShiftFinite.half_projection_second_moment' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeFreeBernoulliShiftFinite.rank_one_purity_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2548",
+      "mode": "original",
+      "source_name": "verify_pressure_critical.py",
+      "source_sha256": "db11ab642084c264d587c68dee30394c9585afd781708b07f66aa9be6b8ccb2e",
+      "exit": 0,
+      "stdout": "{\n  \"controls\": {\n    \"Theta-positive-differentiated-map\": 576,\n    \"bulk-envelope\": 576,\n    \"exact-clock-both-profile-endpoints\": 24,\n    \"exact-true-finite-biorthogonal-kernel\": 54,\n    \"nonflat-ordinary-density-needed\": 30,\n    \"probability-on-curved-graph\": 24,\n    \"schur-all-radius-multiplicative\": 1820,\n    \"schur-coefficient-origin\": 315,\n    \"schur-peeling-budget\": 315,\n    \"strict-positive-native-heat-intensity\": 18,\n    \"threshold-four-adversary\": 48,\n    \"vertical-monotonicity\": 576\n  },\n  \"kernel_cases\": [\n    [\n      9,\n      3,\n      4.5,\n      0.19160044778778296\n    ],\n    [\n      15,\n      5,\n      4.5,\n      0.18315413802107575\n    ],\n    [\n      21,\n      7,\n      5.0,\n      0.15472504412572097\n    ],\n    [\n      27,\n      9,\n      5.0,\n      0.1562326270047774\n    ],\n    [\n      33,\n      11,\n      5.0,\n      0.15699742530810734\n    ],\n    [\n      39,\n      13,\n      4.6,\n      0.15142644822289025\n    ]\n  ],\n  \"maxima\": {\n    \"density_mass_quadrature_error\": 2.220446049250313e-16,\n    \"kernel_scaled_finite\": 0.7039849973532574\n  },\n  \"scope\": \"author finite identities and genuine-source small-matrix DPP controls; not a proof of native asymptotic or original BGS\",\n  \"source_sha256\": \"20ea1617cf11ad09002fc0fb4101b272eaf61f417c809e7a6c68a1b62983062c\"\n}\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2548",
+      "mode": "maintained",
+      "source_name": "verify_pressure_critical.py",
+      "source_sha256": "899aeca32ea1cd672097e3df333f1f51e2f13cf5c77d5d8223a660388db144f9",
+      "exit": 0,
+      "stdout": "{\n  \"controls\": {\n    \"Theta-positive-differentiated-map\": 576,\n    \"bulk-envelope\": 576,\n    \"exact-clock-both-profile-endpoints\": 24,\n    \"exact-true-finite-biorthogonal-kernel\": 54,\n    \"nonflat-ordinary-density-needed\": 30,\n    \"probability-on-curved-graph\": 24,\n    \"schur-all-radius-multiplicative\": 1820,\n    \"schur-coefficient-origin\": 315,\n    \"schur-peeling-budget\": 315,\n    \"strict-positive-native-heat-intensity\": 18,\n    \"threshold-four-adversary\": 48,\n    \"vertical-monotonicity\": 576\n  },\n  \"kernel_cases\": [\n    [\n      9,\n      3,\n      4.5,\n      0.19160044778778296\n    ],\n    [\n      15,\n      5,\n      4.5,\n      0.18315413802107575\n    ],\n    [\n      21,\n      7,\n      5.0,\n      0.15472504412572097\n    ],\n    [\n      27,\n      9,\n      5.0,\n      0.1562326270047774\n    ],\n    [\n      33,\n      11,\n      5.0,\n      0.15699742530810734\n    ],\n    [\n      39,\n      13,\n      4.6,\n      0.15142644822289025\n    ]\n  ],\n  \"maxima\": {\n    \"density_mass_quadrature_error\": 2.220446049250313e-16,\n    \"kernel_scaled_finite\": 0.7039849973532574\n  },\n  \"scope\": \"author finite identities and genuine-source small-matrix DPP controls; not a proof of native asymptotic or original BGS\",\n  \"source_sha256\": \"20ea1617cf11ad09002fc0fb4101b272eaf61f417c809e7a6c68a1b62983062c\"\n}\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2548",
+      "mode": "maintained-repeat",
+      "source_name": "verify_pressure_critical.py",
+      "source_sha256": "899aeca32ea1cd672097e3df333f1f51e2f13cf5c77d5d8223a660388db144f9",
+      "exit": 0,
+      "stdout": "{\n  \"controls\": {\n    \"Theta-positive-differentiated-map\": 576,\n    \"bulk-envelope\": 576,\n    \"exact-clock-both-profile-endpoints\": 24,\n    \"exact-true-finite-biorthogonal-kernel\": 54,\n    \"nonflat-ordinary-density-needed\": 30,\n    \"probability-on-curved-graph\": 24,\n    \"schur-all-radius-multiplicative\": 1820,\n    \"schur-coefficient-origin\": 315,\n    \"schur-peeling-budget\": 315,\n    \"strict-positive-native-heat-intensity\": 18,\n    \"threshold-four-adversary\": 48,\n    \"vertical-monotonicity\": 576\n  },\n  \"kernel_cases\": [\n    [\n      9,\n      3,\n      4.5,\n      0.19160044778778296\n    ],\n    [\n      15,\n      5,\n      4.5,\n      0.18315413802107575\n    ],\n    [\n      21,\n      7,\n      5.0,\n      0.15472504412572097\n    ],\n    [\n      27,\n      9,\n      5.0,\n      0.1562326270047774\n    ],\n    [\n      33,\n      11,\n      5.0,\n      0.15699742530810734\n    ],\n    [\n      39,\n      13,\n      4.6,\n      0.15142644822289025\n    ]\n  ],\n  \"maxima\": {\n    \"density_mass_quadrature_error\": 2.220446049250313e-16,\n    \"kernel_scaled_finite\": 0.7039849973532574\n  },\n  \"scope\": \"author finite identities and genuine-source small-matrix DPP controls; not a proof of native asymptotic or original BGS\",\n  \"source_sha256\": \"20ea1617cf11ad09002fc0fb4101b272eaf61f417c809e7a6c68a1b62983062c\"\n}\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2548",
+      "mode": "optimizer-refusal-O",
+      "source_name": "verify_pressure_critical.py",
+      "source_sha256": "899aeca32ea1cd672097e3df333f1f51e2f13cf5c77d5d8223a660388db144f9",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_pressure_critical.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2548",
+      "mode": "optimizer-refusal-OO",
+      "source_name": "verify_pressure_critical.py",
+      "source_sha256": "899aeca32ea1cd672097e3df333f1f51e2f13cf5c77d5d8223a660388db144f9",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_pressure_critical.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2548",
+      "mode": "optimizer-refusal-env1",
+      "source_name": "verify_pressure_critical.py",
+      "source_sha256": "899aeca32ea1cd672097e3df333f1f51e2f13cf5c77d5d8223a660388db144f9",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_pressure_critical.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2548",
+      "mode": "optimizer-refusal-env2",
+      "source_name": "verify_pressure_critical.py",
+      "source_sha256": "899aeca32ea1cd672097e3df333f1f51e2f13cf5c77d5d8223a660388db144f9",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_pressure_critical.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2548",
+      "mode": "lean",
+      "source_name": "NativeCriticalPressureFinite.lean",
+      "source_sha256": "b8a3adac679035704ac0bc0fc5c7371c96b29ef6b67b689308445e925cc58966",
+      "exit": 0,
+      "stdout": "",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "claim": "BGS-TRACE-2548",
+      "mode": "lean-axiom-probe",
+      "source_name": "NativeCriticalPressureFinite.lean",
+      "source_sha256": "b8a3adac679035704ac0bc0fc5c7371c96b29ef6b67b689308445e925cc58966",
+      "exit": 0,
+      "stdout": "'Bgs.NativeCriticalPressureFinite.cayley_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCriticalPressureFinite.critical_four' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCriticalPressureFinite.gauge_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCriticalPressureFinite.graph_action' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCriticalPressureFinite.saddle_jacobian' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCriticalPressureFinite.schur_peeling_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "appended_probe_sha256": "6da66d325ba31be51cc4b674fd53bc80beda4caf419dda3be5336b9cd93a3fa0",
+      "declarations": [
+        "Bgs.NativeCriticalPressureFinite.cayley_decomposition",
+        "Bgs.NativeCriticalPressureFinite.critical_four",
+        "Bgs.NativeCriticalPressureFinite.gauge_exponent",
+        "Bgs.NativeCriticalPressureFinite.graph_action",
+        "Bgs.NativeCriticalPressureFinite.saddle_jacobian",
+        "Bgs.NativeCriticalPressureFinite.schur_peeling_identity"
+      ],
+      "status": "PASS"
+    }
+  ]
+}

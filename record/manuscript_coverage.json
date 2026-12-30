@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "70c25d594b9c9d93a1cedc9afacefcdffb0e669c564f16e70612f72299bcdfba",
+  "registry_sha256": "4ceabf3a2ab3ef6f45c2ea654dfe00b0eb282c7c4c73f9e4d37ebdabdc010fdc",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -138,6 +138,7 @@
     "manuscript/unified_sections/neumann_thermal_noise_resonance_2513_2517.tex",
     "manuscript/unified_sections/neumann_factorial_diffusion_control_2518_2525.tex",
     "manuscript/unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex",
+    "manuscript/unified_sections/neumann_free_shift_and_density_2542_2548.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -205,15 +206,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2478,
-    "claim_sources": 2237,
-    "claims_with_prose_locator": 2339,
+    "claims": 2485,
+    "claim_sources": 2244,
+    "claims_with_prose_locator": 2346,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 56,
-    "claims_with_either_locator": 2478,
+    "claims_with_either_locator": 2485,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3542,
-    "topic_paths_without_direct_registered_claim": 1316
+    "maintained_topic_paths": 3556,
+    "topic_paths_without_direct_registered_claim": 1323
   },
   "claims": [
     {
@@ -115578,6 +115579,365 @@
       ],
       "registered_boundary": "Individual marked profiles are obtained for density-one eigenstates locally in the stated windows and averaged over the specified arcs. The theorem does not cover every individual vector, the microscopic endpoint or unweighted BGS statistics.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2542",
+      "state": "proved",
+      "title": "Full positive-time common-origin Sine law if and only if the initial mesoscopic density is flat",
+      "source": "mathematics/fixed-map/registration_trace_2542.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_free_shift_and_density_2542_2548.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_free_shift_and_density_2542_2548.tex",
+          "line": 5
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FLOW-014",
+        "BGS-TRACE-2529",
+        "BGS-TRACE-2534",
+        "BGS-TRACE-2540"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/MANIFEST.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/finite_replay.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/canonical_render.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/review_receipts.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/README.md",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/originals/2542-verify_native_origin_sine_density_iff-verify_native_origin_sine_density_iff.py.txt",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2542/frontier--audit_origin_contour_iff.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2542/frontier--audit_origin_contour_iff.md",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2542/frontier--audit_origin_contour_iff.py.txt",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2542/root-audit--native_full_common_origin_sine_iff_initial_mesoscopic_density_audit.md",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2542/root-audit--rare_origin_global_saddle_independent.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2542/root-audit--verify_rare_origin_global_saddle_independent.py.txt",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2542/spectral62--native_origin_sine_density_iff_lean_replay.txt",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2542/spectral62--native_origin_sine_density_iff_replay.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2542/spectral62--native_origin_sine_density_iff_manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_origin_sine_density_iff.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeOriginSineDensityIffFinite.lean"
+      ],
+      "registered_boundary": "For the original configuration and genuine circular Brownian evolution in the stated time regime, convergence at a common uniform origin is precisely equivalent to initial density flatness at the stated mesoscopic scales. This is not a claim that the original density is flat or that the unheated deterministic spectrum is Sine.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2543",
+      "state": "proved",
+      "title": "Complete missing unheated native harmonic prefix and raw tent through level 29, and true diffusive pair pressure",
+      "source": "mathematics/fixed-map/registration_trace_2543.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_free_shift_and_density_2542_2548.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_free_shift_and_density_2542_2548.tex",
+          "line": 83
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-980",
+        "BGS-TRACE-997",
+        "BGS-TRACE-1013",
+        "BGS-TRACE-1017",
+        "BGS-TRACE-1848",
+        "BGS-FM-007",
+        "BGS-TRACE-2530"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/MANIFEST.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/finite_replay.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/canonical_render.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/review_receipts.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/README.md",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/originals/2543-verify_missing_literal_raw_pressure-verify_missing_literal_raw_pressure.py.txt",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2543/signed_giant62--missing_literal_raw_pressure.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2543/signed_giant62--MissingLiteralRawPressureFinite.log",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2543/signed_giant62--missing-literal-evidence.sha256",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2543/frontier--audit_missing_raw_pressure.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2543/frontier--audit_missing_raw_pressure.md",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2543/frontier--audit_missing_raw_pressure.py.txt",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2543/root-audit--native_missing_literal_complete_raw_prefix_and_true_diffusive_pressure_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_missing_literal_raw_pressure.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/MissingLiteralRawPressureFinite.lean"
+      ],
+      "registered_boundary": "All clocks in both original finite statistics are included for levels 25 through 29. The closed interval of early tower levels is not an asymptotic counterexample. Full heated gap-count upper bounds hold at a time averaged over the given interval, not necessarily at its endpoint.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2544",
+      "state": "proved",
+      "title": "Nonstationary coherent sparse charges, arbitrary same-index spectators and nonlinear erasure loss",
+      "source": "mathematics/fixed-map/registration_trace_2544.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_free_shift_and_density_2542_2548.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_free_shift_and_density_2542_2548.tex",
+          "line": 156
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2536",
+        "BGS-TRACE-2537",
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1806"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/MANIFEST.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/finite_replay.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/canonical_render.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/review_receipts.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/README.md",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/originals/2544-verify_native_coherent_charge_spectator_erasure-verify_native_coherent_charge_spectator_erasure.py.txt",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2544/operator-signatures--finite.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2544/operator-signatures--guard-O.log",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2544/operator-signatures--guard-OO.log",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2544/operator-signatures--guard-env.log",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2544/operator-signatures--independent--audit_signature_erasure.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2544/operator-signatures--independent--audit_signature_erasure.md",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2544/operator-signatures--independent--audit_signature_erasure.py.txt",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2544/operator-signatures--independent--native_coherent_nonstationary_charge_spectators_and_nonlinear_erasure_audit.md",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2544/operator-signatures--lean.log",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2544/operator-signatures--manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_coherent_charge_spectator_erasure.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCoherentChargeSpectatorErasureFinite.lean"
+      ],
+      "registered_boundary": "The sparse-charge estimate and nonlinear loss apply to the specified nonstationary narrow bands of the native map with the same-index spectator. They do not prove a gap in the stationary sector or the unrestricted unheated two-point law.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2545",
+      "state": "proved",
+      "title": "Fourth-order scrambling of the same frozen native Planck observable on translated Heisenberg windows",
+      "source": "mathematics/fixed-map/registration_trace_2545.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_free_shift_and_density_2542_2548.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_free_shift_and_density_2542_2548.tex",
+          "line": 244
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2519",
+        "BGS-TRACE-2531",
+        "BGS-TRACE-2538",
+        "BGS-TRACE-2521",
+        "BGS-TRACE-2498"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/MANIFEST.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/finite_replay.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/canonical_render.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/review_receipts.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/README.md",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/originals/2545-verify_true_frozen_planck_scrambling-verify_true_frozen_planck_scrambling.py.txt",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2545/frontier--scrambling--guard-O.log",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2545/frontier--scrambling--guard-env.log",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2545/frontier--scrambling--guard-OO.log",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2545/frontier--scrambling--lean.log",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2545/frontier--scrambling--numerical_receipt.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2545/root-audit--native_true_frozen_planck_heisenberg_window_fourth_order_freeness_audit.md",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2545/frontier--audit_frozen_fourth.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2545/frontier--audit_frozen_fourth.md",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2545/frontier--audit_frozen_fourth.py.txt",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2545/operator-external-audits--audit_native_otoc_free_fourth_independent.md",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2545/operator-external-audits--verify_native_otoc_free_fourth_independent.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2545/operator-external-audits--verify_native_otoc_free_fourth_independent.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_true_frozen_planck_scrambling.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTrueFrozenPlanckScramblingFinite.lean"
+      ],
+      "registered_boundary": "The fourth-order mixed trace of the original propagator and one frozen observable is evaluated over translated long clock windows. This is not a claim about a fixed clock or the unmarked eigenvalue spacing process.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2546",
+      "state": "proved",
+      "title": "Four alternating nonlinear spectral blocks of the same frozen field and sharp-projector scrambling",
+      "source": "mathematics/fixed-map/registration_trace_2546.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_free_shift_and_density_2542_2548.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_free_shift_and_density_2542_2548.tex",
+          "line": 361
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2545",
+        "BGS-TRACE-2531",
+        "BGS-TRACE-2519"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/MANIFEST.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/finite_replay.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/canonical_render.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/review_receipts.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/README.md",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/originals/2546-verify_four_nonlinear_wick_graphs-verify_four_nonlinear_wick_graphs.py.txt",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2546/frontier--scrambling-nonlinear--guard-O.log",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2546/frontier--scrambling-nonlinear--guard-env.log",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2546/frontier--scrambling-nonlinear--guard-OO.log",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2546/frontier--scrambling-nonlinear--lean.log",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2546/frontier--scrambling-nonlinear--numerical_receipt.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2546/root-audit--native_four_nonlinear_spectral_blocks_audit.md",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2546/root-audit--four_nonlinear_spectral_blocks_independent.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2546/root-audit--verify_four_nonlinear_spectral_blocks_independent.py.txt",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2546/operator-external-audits--audit_four_nonlinear_spectral_blocks_independent.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_four_nonlinear_wick_graphs.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFourNonlinearSpectralBlocksFinite.lean"
+      ],
+      "registered_boundary": "All four fixed spectral functions can be polynomials or bounded and continuous almost everywhere for the limiting law. The conclusion averages translated long windows and includes sharp projectors; the four-block argument by itself does not establish full freeness or unmarked local spacing.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2547",
+      "state": "proved",
+      "title": "Free Bernoulli shift and free Haar propagator in mixed star moments of the original marked Heisenberg calendars",
+      "source": "mathematics/fixed-map/registration_trace_2547.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_free_shift_and_density_2542_2548.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_free_shift_and_density_2542_2548.tex",
+          "line": 439
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2546",
+        "BGS-TRACE-2545",
+        "BGS-TRACE-2519",
+        "BGS-TRACE-2531"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/MANIFEST.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/finite_replay.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/canonical_render.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/review_receipts.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/README.md",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/originals/2547-verify_true_free_shift_gates-verify_true_free_shift_gates.py.txt",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2547/frontier--free-shift--positioning_and_scope.md",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2547/frontier--free-shift--guard-O.log",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2547/frontier--free-shift--guard-env.log",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2547/frontier--free-shift--guard-OO.log",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2547/frontier--free-shift--lean.log",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2547/frontier--free-shift--numerical_receipt.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2547/root-audit--native_free_bernoulli_shift_and_haar_propagator_audit.md",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2547/root-audit--free_bernoulli_shift_independent.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2547/root-audit--verify_free_bernoulli_shift_independent.py.txt",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2547/root-audit--free_shift_primary_context.md",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2547/operator-external-audits--audit_native_affine_free_shift_independent.md",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2547/operator-external-audits--verify_native_affine_free_shift_independent.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2547/operator-external-audits--verify_native_affine_free_shift_independent.py.txt",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2547/operator-external-audits--verify_native_all_even_freeness_independent.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2547/operator-external-audits--verify_native_all_even_freeness_independent.py.txt",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2547/frontier--audit_free_shift.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2547/frontier--audit_free_shift.md",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2547/frontier--audit_free_shift.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_true_free_shift_gates.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFreeBernoulliShiftFinite.lean"
+      ],
+      "registered_boundary": "All fixed mixed star moments of the original propagator power and frozen native field are controlled in translated long-window averages. This is a joint marked noncommutative law, not a guarantee at a single date, a local unmarked spacing theorem, or a priority claim.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2548",
+      "state": "proved",
+      "title": "Unheated all-origin Poisson envelopes and full critical circular heat after unfolding by the endogenous density",
+      "source": "mathematics/fixed-map/registration_trace_2548.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_free_shift_and_density_2542_2548.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_free_shift_and_density_2542_2548.tex",
+          "line": 543
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-632",
+        "BGS-FLOW-014",
+        "BGS-TRACE-1847",
+        "BGS-TRACE-2534",
+        "BGS-TRACE-1005"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/MANIFEST.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/finite_replay.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/canonical_render.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/review_receipts.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/README.md",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/originals/2548-verify_pressure_critical-verify_pressure_critical.py.txt",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2548/frontier--critical--finite.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2548/frontier--critical--guard-O.log",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2548/frontier--critical--guard-OO.log",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2548/frontier--critical--guard-env.log",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2548/frontier--critical--independent_critical_pressure_sine.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2548/frontier--critical--independent_critical_pressure_sine.py.txt",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2548/frontier--critical--independent_critical_pressure_sine_audit.md",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2548/frontier--critical--lean_receipt.txt",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2548/frontier--critical--manifest.json",
+        "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/sources/2548/root-audit--native_pressure_critical_all_angle_sine_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_pressure_critical.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCriticalPressureFinite.lean"
+      ],
+      "registered_boundary": "Pressure gives an unheated all-origin upper density envelope, not unit intensity. For positive genuine circular heat with qt above four by a fixed margin, the local Sine law uses its endogenous spatial density. No original fixed-strength unmarked local law follows.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -120865,6 +121225,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_all_four_alternating_spectral_blocks_and_sharp_projection_scrambling.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_all_harmonic_polylog_winding_and_chronological_transfer.md",
       "topics": [
         "fixed-map"
@@ -122072,6 +122439,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1336"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_coherent_nonstationary_charge_spectators_and_nonlinear_erasure.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_coherent_polynomial_kick_harmonic_sandwich_and_boundary_budget.md",
@@ -124240,6 +124614,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_free_bernoulli_shift_and_haar_propagator_on_heisenberg_calendars.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_frozen_mask_power_window.md",
       "topics": [
         "fixed-map"
@@ -124331,6 +124712,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1331"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_full_common_origin_sine_iff_initial_mesoscopic_density.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_full_compatible_scalar_moment_power_saving.md",
@@ -126570,6 +126958,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_missing_literal_complete_raw_prefix_and_true_diffusive_pressure.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_mixed_actual_bare_affine_gap_and_closed_gauge_complex_gaussian.md",
       "topics": [
         "fixed-map"
@@ -127816,6 +128211,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1226"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_pressure_scale_poisson_envelopes_and_critical_all_angle_sine.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_pressure_zero_action_dephasing_and_primitive_determinant.md",
@@ -129972,6 +130374,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_true_density_one_signed_orbit_strata_entropy_spectrum.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_true_frozen_planck_heisenberg_window_fourth_order_freeness.md",
       "topics": [
         "fixed-map"
       ],
@@ -142840,6 +143249,69 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2541"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2542.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2542"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2543.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2543"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2544.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2544"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2545.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2545"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2546.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2546"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2547.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2547"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2548.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2548"
       ]
     },
     {

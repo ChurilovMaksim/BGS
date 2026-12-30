@@ -1,0 +1,107 @@
+{
+  "adaptations": [
+    {
+      "tag": "2542-verify_native_origin_sine_density_iff",
+      "original": "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/originals/2542-verify_native_origin_sine_density_iff-verify_native_origin_sine_density_iff.py.txt",
+      "original_sha256": "175d3ba35e133fc87d5330665ac6cfdbeae6ac8e708d97613c6843fe4d9a5f01",
+      "checkpoint_path": "spectral62/verify_native_origin_sine_density_iff.py",
+      "maintained": "computations/verification/verify_native_origin_sine_density_iff.py",
+      "maintained_sha256": "34c16e4566e7dc819d20488dfbc6d06c96b7a50f1d081f1c7b0505d419aed25f",
+      "changes": [
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "2543-verify_missing_literal_raw_pressure",
+      "original": "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/originals/2543-verify_missing_literal_raw_pressure-verify_missing_literal_raw_pressure.py.txt",
+      "original_sha256": "fa55f8a3fb36d16d9e3fc893ff78d8a69d9e7690ff3bcc4e4c1fa877302b983b",
+      "checkpoint_path": "signed_giant62/verify_missing_literal_raw_pressure.py",
+      "maintained": "computations/verification/verify_missing_literal_raw_pressure.py",
+      "maintained_sha256": "580d68240440af9557efb139cd6475fcc181f7dfa0ae96c40f5eb49e4a6cc01f",
+      "changes": [
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "2544-verify_native_coherent_charge_spectator_erasure",
+      "original": "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/originals/2544-verify_native_coherent_charge_spectator_erasure-verify_native_coherent_charge_spectator_erasure.py.txt",
+      "original_sha256": "e6ef66237ada495441e2d49b6a3c829e3b53ad3c4045f109d2bd1674e598af38",
+      "checkpoint_path": "operator-signatures/verify_native_coherent_charge_spectator_erasure.py",
+      "maintained": "computations/verification/verify_native_coherent_charge_spectator_erasure.py",
+      "maintained_sha256": "e6ef66237ada495441e2d49b6a3c829e3b53ad3c4045f109d2bd1674e598af38",
+      "changes": []
+    },
+    {
+      "tag": "2545-verify_true_frozen_planck_scrambling",
+      "original": "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/originals/2545-verify_true_frozen_planck_scrambling-verify_true_frozen_planck_scrambling.py.txt",
+      "original_sha256": "5568570d3282b61ca83c56c51b71c181c4d38540591cbc817ace3b68e01326d1",
+      "checkpoint_path": "frontier/scrambling/verify_true_frozen_planck_scrambling.py",
+      "maintained": "computations/verification/verify_true_frozen_planck_scrambling.py",
+      "maintained_sha256": "acf608e0af67ee0374b71a70aa1b7039e9c5013694150aa3f3900bc8f4c428b4",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 1
+        },
+        {
+          "kind": "canonical_frozen_proof_locator",
+          "before": "Path(__file__).with_name('native_true_frozen_planck_heisenberg_window_fourth_order_freeness.md')",
+          "after": "(Path(__file__).resolve().parents[2] / 'mathematics' / 'fixed-map' / 'native_true_frozen_planck_heisenberg_window_fourth_order_freeness.md')",
+          "proof": "mathematics/fixed-map/native_true_frozen_planck_heisenberg_window_fourth_order_freeness.md",
+          "sha256": "06a448b2279b739ec5efa0dc3cce5c7e32042ee1557c4b86bb2396df5626df29"
+        }
+      ]
+    },
+    {
+      "tag": "2546-verify_four_nonlinear_wick_graphs",
+      "original": "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/originals/2546-verify_four_nonlinear_wick_graphs-verify_four_nonlinear_wick_graphs.py.txt",
+      "original_sha256": "d9e14939a1b8575d0723f14d6d5b09ee6f21173258a07610fb9e40dc1dfe45f1",
+      "checkpoint_path": "frontier/scrambling-nonlinear/verify_four_nonlinear_wick_graphs.py",
+      "maintained": "computations/verification/verify_four_nonlinear_wick_graphs.py",
+      "maintained_sha256": "5823540131b09f07cd7a209af31297be5dd10f3994672adc37949a8e2b25232d",
+      "changes": [
+        {
+          "kind": "canonical_frozen_binary_path",
+          "before": "here/'native_all_four_alternating_spectral_blocks_and_sharp_projection_scrambling.md'",
+          "after": "(here.parents[1] / 'mathematics' / 'fixed-map' / 'native_all_four_alternating_spectral_blocks_and_sharp_projection_scrambling.md')",
+          "proof": "mathematics/fixed-map/native_all_four_alternating_spectral_blocks_and_sharp_projection_scrambling.md",
+          "sha256": "7be9738ebcf15d141f7aaf4fe1e2fb9a736755ec3c779a9ea5d8d90f944c3ce8"
+        }
+      ]
+    },
+    {
+      "tag": "2547-verify_true_free_shift_gates",
+      "original": "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/originals/2547-verify_true_free_shift_gates-verify_true_free_shift_gates.py.txt",
+      "original_sha256": "19f4b52efc104b94b789784b9a4ec342fd15917d59814a444bee1c7c91f3178a",
+      "checkpoint_path": "frontier/free-shift/verify_true_free_shift_gates.py",
+      "maintained": "computations/verification/verify_true_free_shift_gates.py",
+      "maintained_sha256": "7db5d8bcb59ef0b07d8229b1f88d96ead7038da2d5228895681f0903d2c293d5",
+      "changes": [
+        {
+          "kind": "canonical_frozen_binary_path",
+          "before": "base/'native_free_bernoulli_shift_and_haar_propagator_on_heisenberg_calendars.md'",
+          "after": "(base.parents[1] / 'mathematics' / 'fixed-map' / 'native_free_bernoulli_shift_and_haar_propagator_on_heisenberg_calendars.md')",
+          "proof": "mathematics/fixed-map/native_free_bernoulli_shift_and_haar_propagator_on_heisenberg_calendars.md",
+          "sha256": "ab222a076cecfe282120334c1c44cd0ed246901a3367a308ffa1d062f97e7843"
+        }
+      ]
+    },
+    {
+      "tag": "2548-verify_pressure_critical",
+      "original": "evidence/research/neumann_free_shift_and_density_2542_2548_20261230/originals/2548-verify_pressure_critical-verify_pressure_critical.py.txt",
+      "original_sha256": "db11ab642084c264d587c68dee30394c9585afd781708b07f66aa9be6b8ccb2e",
+      "checkpoint_path": "frontier/critical/verify_pressure_critical.py",
+      "maintained": "computations/verification/verify_pressure_critical.py",
+      "maintained_sha256": "899aeca32ea1cd672097e3df333f1f51e2f13cf5c77d5d8223a660388db144f9",
+      "changes": [
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    }
+  ]
+}

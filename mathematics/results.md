@@ -1,5 +1,22 @@
 # Theorem families and their limits
 
+## 2026-12-30: Original mixed star moments, finite pressure and positive-time density criteria
+
+**BGS-TRACE-2542 (proved):** [Full positive-time common-origin Sine law if and only if the initial mesoscopic density is flat](../mathematics/fixed-map/registration_trace_2542.md). For the original configuration and genuine circular Brownian evolution in the stated time regime, convergence at a common uniform origin is precisely equivalent to initial density flatness at the stated mesoscopic scales. This is not a claim that the original density is flat or that the unheated deterministic spectrum is Sine.
+
+**BGS-TRACE-2543 (proved):** [Complete missing unheated native harmonic prefix and raw tent through level 29, and true diffusive pair pressure](../mathematics/fixed-map/registration_trace_2543.md). All clocks in both original finite statistics are included for levels 25 through 29. The closed interval of early tower levels is not an asymptotic counterexample. Full heated gap-count upper bounds hold at a time averaged over the given interval, not necessarily at its endpoint.
+
+**BGS-TRACE-2544 (proved):** [Nonstationary coherent sparse charges, arbitrary same-index spectators and nonlinear erasure loss](../mathematics/fixed-map/registration_trace_2544.md). The sparse-charge estimate and nonlinear loss apply to the specified nonstationary narrow bands of the native map with the same-index spectator. They do not prove a gap in the stationary sector or the unrestricted unheated two-point law.
+
+**BGS-TRACE-2545 (proved):** [Fourth-order scrambling of the same frozen native Planck observable on translated Heisenberg windows](../mathematics/fixed-map/registration_trace_2545.md). The fourth-order mixed trace of the original propagator and one frozen observable is evaluated over translated long clock windows. This is not a claim about a fixed clock or the unmarked eigenvalue spacing process.
+
+**BGS-TRACE-2546 (proved):** [Four alternating nonlinear spectral blocks of the same frozen field and sharp-projector scrambling](../mathematics/fixed-map/registration_trace_2546.md). All four fixed spectral functions can be polynomials or bounded and continuous almost everywhere for the limiting law. The conclusion averages translated long windows and includes sharp projectors; the four-block argument by itself does not establish full freeness or unmarked local spacing.
+
+**BGS-TRACE-2547 (proved):** [Free Bernoulli shift and free Haar propagator in mixed star moments of the original marked Heisenberg calendars](../mathematics/fixed-map/registration_trace_2547.md). All fixed mixed star moments of the original propagator power and frozen native field are controlled in translated long-window averages. This is a joint marked noncommutative law, not a guarantee at a single date, a local unmarked spacing theorem, or a priority claim.
+
+**BGS-TRACE-2548 (proved):** [Unheated all-origin Poisson envelopes and full critical circular heat after unfolding by the endogenous density](../mathematics/fixed-map/registration_trace_2548.md). Pressure gives an unheated all-origin upper density envelope, not unit intensity. For positive genuine circular heat with qt above four by a fixed margin, the local Sine law uses its endogenous spatial density. No original fixed-strength unmarked local law follows.
+
+
 ## 2026-12-30: Native operator observability, positive circular heat, finite Riesz teeth and marked profiles
 
 **BGS-TRACE-2526 (proved):** [Macroscopic Weyl observation on native unmeasured trajectories and phase bands](../mathematics/fixed-map/registration_trace_2526.md). Every sufficiently large native dimension and every stated radius up to a fixed fraction of dimension obey the original translated logarithmic-window Weyl tail estimate. It is not a two-level eigenphase law.
@@ -1929,7 +1946,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2478 registered claims: 2407 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2485 registered claims: 2414 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -2096,7 +2113,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (2368 claims)
+### TRACE family (2375 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -4468,5 +4485,12 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2539` | **PROVED** | Native Gabor occupation at one W6 impulse and signed isospectral off-commutant shear |
 | `BGS-TRACE-2540` | **PROVED** | Mesoscopic Dyson pair equation of state and a one-scale native density test |
 | `BGS-TRACE-2541` | **PROVED** | Local density-one individual native overlap linewidth and joint sharp projectors |
+| `BGS-TRACE-2542` | **PROVED** | Full positive-time common-origin Sine law if and only if the initial mesoscopic density is flat |
+| `BGS-TRACE-2543` | **PROVED** | Complete missing unheated native harmonic prefix and raw tent through level 29, and true diffusive pair pressure |
+| `BGS-TRACE-2544` | **PROVED** | Nonstationary coherent sparse charges, arbitrary same-index spectators and nonlinear erasure loss |
+| `BGS-TRACE-2545` | **PROVED** | Fourth-order scrambling of the same frozen native Planck observable on translated Heisenberg windows |
+| `BGS-TRACE-2546` | **PROVED** | Four alternating nonlinear spectral blocks of the same frozen field and sharp-projector scrambling |
+| `BGS-TRACE-2547` | **PROVED** | Free Bernoulli shift and free Haar propagator in mixed star moments of the original marked Heisenberg calendars |
+| `BGS-TRACE-2548` | **PROVED** | Unheated all-origin Poisson envelopes and full critical circular heat after unfolding by the endogenous density |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

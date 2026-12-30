@@ -1718,3 +1718,10 @@ import Bgs.NativeShrinkingFullCauchyCoreFinite
 import Bgs.GaborW6TrueSingleImpulseFinite
 import Bgs.NativeMesoscopicPairEquationFinite
 import Bgs.NativeStaticPlanckLocalProfilesFinite
+import Bgs.NativeOriginSineDensityIffFinite
+import Bgs.MissingLiteralRawPressureFinite
+import Bgs.NativeCoherentChargeSpectatorErasureFinite
+import Bgs.NativeTrueFrozenPlanckScramblingFinite
+import Bgs.NativeFourNonlinearSpectralBlocksFinite
+import Bgs.NativeFreeBernoulliShiftFinite
+import Bgs.NativeCriticalPressureFinite

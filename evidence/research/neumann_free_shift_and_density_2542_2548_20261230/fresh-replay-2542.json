@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2542",
+    "mode": "original",
+    "source_name": "verify_native_origin_sine_density_iff.py",
+    "source_sha256": "175d3ba35e133fc87d5330665ac6cfdbeae6ac8e708d97613c6843fe4d9a5f01",
+    "exit": 0,
+    "stdout": "{\n  \"counts\": {\n    \"actual_complex_stationary\": 24,\n    \"centering_no_zero_frequency\": 15,\n    \"global_all_windings_horizontal_gaussian\": 16464,\n    \"half_power_controls_complex_not_real\": 20,\n    \"half_power_positive_mass\": 20,\n    \"near_far_periodic_log_actual\": 5496,\n    \"normalized_group_carre_bound\": 12,\n    \"positive_band_root_Parseval\": 15,\n    \"real_saddle_derivative\": 24,\n    \"remote_global_strip_really_fails\": 2,\n    \"true_central_reference\": 120,\n    \"uniform_per_eigenangle_gradient\": 144\n  },\n  \"numerical_max_errors\": {\n    \"actual_complex_stationary\": 4.2265657636700944e-16,\n    \"centering_no_zero_frequency\": 2.2957645362614077e-16,\n    \"half_power_positive_mass\": 1.1102230246251565e-16,\n    \"positive_band_root_Parseval\": 9.71445146547012e-16,\n    \"real_saddle_derivative\": 1.0308696713097476e-12\n  },\n  \"scope\": \"finite quantitative contour, Fourier, positive-harmonic and normalized gradient diagnostics; not a proof of the weak point-process equivalence\",\n  \"total\": 22356\n}\n",
+    "stderr": "",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2542",
+    "mode": "maintained",
+    "source_name": "verify_native_origin_sine_density_iff.py",
+    "source_sha256": "34c16e4566e7dc819d20488dfbc6d06c96b7a50f1d081f1c7b0505d419aed25f",
+    "exit": 0,
+    "stdout": "{\n  \"counts\": {\n    \"actual_complex_stationary\": 24,\n    \"centering_no_zero_frequency\": 15,\n    \"global_all_windings_horizontal_gaussian\": 16464,\n    \"half_power_controls_complex_not_real\": 20,\n    \"half_power_positive_mass\": 20,\n    \"near_far_periodic_log_actual\": 5496,\n    \"normalized_group_carre_bound\": 12,\n    \"positive_band_root_Parseval\": 15,\n    \"real_saddle_derivative\": 24,\n    \"remote_global_strip_really_fails\": 2,\n    \"true_central_reference\": 120,\n    \"uniform_per_eigenangle_gradient\": 144\n  },\n  \"numerical_max_errors\": {\n    \"actual_complex_stationary\": 4.2265657636700944e-16,\n    \"centering_no_zero_frequency\": 2.2957645362614077e-16,\n    \"half_power_positive_mass\": 1.1102230246251565e-16,\n    \"positive_band_root_Parseval\": 9.71445146547012e-16,\n    \"real_saddle_derivative\": 1.0308696713097476e-12\n  },\n  \"scope\": \"finite quantitative contour, Fourier, positive-harmonic and normalized gradient diagnostics; not a proof of the weak point-process equivalence\",\n  \"total\": 22356\n}\n",
+    "stderr": "",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2542",
+    "mode": "maintained-repeat",
+    "source_name": "verify_native_origin_sine_density_iff.py",
+    "source_sha256": "34c16e4566e7dc819d20488dfbc6d06c96b7a50f1d081f1c7b0505d419aed25f",
+    "exit": 0,
+    "stdout": "{\n  \"counts\": {\n    \"actual_complex_stationary\": 24,\n    \"centering_no_zero_frequency\": 15,\n    \"global_all_windings_horizontal_gaussian\": 16464,\n    \"half_power_controls_complex_not_real\": 20,\n    \"half_power_positive_mass\": 20,\n    \"near_far_periodic_log_actual\": 5496,\n    \"normalized_group_carre_bound\": 12,\n    \"positive_band_root_Parseval\": 15,\n    \"real_saddle_derivative\": 24,\n    \"remote_global_strip_really_fails\": 2,\n    \"true_central_reference\": 120,\n    \"uniform_per_eigenangle_gradient\": 144\n  },\n  \"numerical_max_errors\": {\n    \"actual_complex_stationary\": 4.2265657636700944e-16,\n    \"centering_no_zero_frequency\": 2.2957645362614077e-16,\n    \"half_power_positive_mass\": 1.1102230246251565e-16,\n    \"positive_band_root_Parseval\": 9.71445146547012e-16,\n    \"real_saddle_derivative\": 1.0308696713097476e-12\n  },\n  \"scope\": \"finite quantitative contour, Fourier, positive-harmonic and normalized gradient diagnostics; not a proof of the weak point-process equivalence\",\n  \"total\": 22356\n}\n",
+    "stderr": "",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2542",
+    "mode": "optimizer-refusal-O",
+    "source_name": "verify_native_origin_sine_density_iff.py",
+    "source_sha256": "34c16e4566e7dc819d20488dfbc6d06c96b7a50f1d081f1c7b0505d419aed25f",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_native_origin_sine_density_iff.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2542",
+    "mode": "optimizer-refusal-OO",
+    "source_name": "verify_native_origin_sine_density_iff.py",
+    "source_sha256": "34c16e4566e7dc819d20488dfbc6d06c96b7a50f1d081f1c7b0505d419aed25f",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_native_origin_sine_density_iff.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2542",
+    "mode": "optimizer-refusal-env1",
+    "source_name": "verify_native_origin_sine_density_iff.py",
+    "source_sha256": "34c16e4566e7dc819d20488dfbc6d06c96b7a50f1d081f1c7b0505d419aed25f",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_native_origin_sine_density_iff.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2542",
+    "mode": "optimizer-refusal-env2",
+    "source_name": "verify_native_origin_sine_density_iff.py",
+    "source_sha256": "34c16e4566e7dc819d20488dfbc6d06c96b7a50f1d081f1c7b0505d419aed25f",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2548/computations/verification/verify_native_origin_sine_density_iff.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2542",
+    "mode": "lean",
+    "source_name": "NativeOriginSineDensityIffFinite.lean",
+    "source_sha256": "b004ece1430b14932e4de01a2c3f5ab002fd241c7de40d8821d6bb4bd7327459",
+    "exit": 0,
+    "stdout": "'Bgs.OriginDensityIff.finite_witness_sum' depends on axioms: [propext, Quot.sound]\n'Bgs.OriginDensityIff.finite_enlarged_weak_cover' depends on axioms: [propext, Quot.sound]\n'Bgs.OriginDensityIff.square_complex_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OriginDensityIff.half_power_positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OriginDensityIff.stationary_gaussian_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OriginDensityIff.winding_periodic_linear_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OriginDensityIff.far_absorption' depends on axioms: [propext, Quot.sound]\n'Bgs.OriginDensityIff.local_absorption' depends on axioms: [propext, Quot.sound]\n'Bgs.OriginDensityIff.annulus_ratio_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.OriginDensityIff.finite_variance_Fatou_sandwich' depends on axioms: [propext, Quot.sound]\n'Bgs.OriginDensityIff.conjugating_factor_telescopes' depends on axioms: [propext, Quot.sound]\n'Bgs.OriginDensityIff.positive_frequency_no_DC' depends on axioms: [propext, Quot.sound]\n",
+    "stderr": "",
+    "status": "PASS"
+  }
+]

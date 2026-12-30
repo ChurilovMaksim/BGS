@@ -1,5 +1,7 @@
 # BGS research brief
 
+Seven independently reviewed claims separate the translated-window joint free law of the original propagator and one frozen field from local unmarked spacing, and positive Brownian bulk from initial density flatness. The original fixed-strength unmarked BGS problem remains open.
+
 Sixteen independently reviewed claims separate the full Sine2 law at positive vanishing Brownian time from the actual unheated BGS limit, the true finite native tower from shrinking-coupling asymptotics, and marked echoes, filters and dissipative dynamics from original unmarked statistics. The literal fixed-strength unmarked limit remains open.
 
 Eight independently reviewed physical and comparison results: quenched factorial transfer, centered diffusion, resonance depth, signed short clocks and heat, polynomial four-mode control, rank-linear critical splitting and finite-tower affine Planck bounds. Quantitative native operator and finite-level laws are separated from auxiliary heat and unmarked BGS, which remains open.
