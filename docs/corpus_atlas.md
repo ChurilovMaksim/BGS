@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3400 maintained proof notes; 10 topic views; 2416 core claim IDs.**
+**3403 maintained proof notes; 10 topic views; 2417 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2345 |
+| proved | 2346 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3198 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3201 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -285,10 +285,12 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Fixed-map continuation: moment controls, a loop-test falsifier, and growing spectral transfer](../mathematics/fixed-map/fixed_map_moment_control_and_transfer.md) | `BGS-FM-003` (proved) |
 | [Fixed model and normalization](../mathematics/fixed-map/fixed_map_path_model.md) | Consult proof and full ledger |
 | [Fixed-map spectral statistics: exact reductions and the remaining estimate](../mathematics/fixed-map/fixed_map_resolvent_frontier.md) | `BGS-BGS-001` (open); `BGS-LOOP-001` (conditional); `BGS-RES-006` (proved); `BGS-RES-007` (proved); `BGS-TRACE-007` (proved) |
+| [fixed_micro_dyson_backward_count_moment_corollary](../mathematics/fixed-map/fixed_micro_dyson_backward_count_moment_corollary.md) | Consult proof and full ledger |
 | [Full-symbol Gaussian crossover on odd Pell periods](../mathematics/fixed-map/fixed_model_pell_crossover.md) | `BGS-FM-002` (proved) |
 | [Fixed frozen model: exact Weyl dictionary, trivial C1 centralizer, and no C1 reversor](../mathematics/fixed-map/fixed_model_symmetry_theorem.md) | `BGS-FM-001` (proved) |
 | [Fixed nonlinear Anosov quantum maps with exactly persistent arithmetic spectra](../mathematics/fixed-map/fixed_nonlinear_odd_skew_exact_isospectral.md) | `BGS-TRACE-1160` (proved) |
 | [BGS-TRACE-2013: fixed-phase doublet control and the cyclic-port obstruction](../mathematics/fixed-map/fixed_phase_doublet_susceptibility.md) | `BGS-TRACE-2013` (proved) |
+| [Retrospective Sine₂ universality at one fixed microscopic Dyson time](../mathematics/fixed-map/fixed_positive_microscopic_dyson_time_retrospective_sine2.md) | Consult proof and full ledger |
 | [Entrywise flatness for every fixed power by the plane comb](../mathematics/fixed-map/fixed_power_plane_comb_flatness.md) | Consult proof and full ledger |
 | [Sharp half-prefix reconstruction of a rotated finite spectral measure of known shape](../mathematics/fixed-map/fixed_shape_sharp_half_prefix_reconstruction.md) | `BGS-TRACE-2067` (proved) |
 | [Even all orders of every fixed smooth nonzero-degree controlled trace do not settle the Heisenberg-band observable](../mathematics/fixed-map/fixed_smooth_controlled_spectra_all_orders_heisenberg_no_go.md) | Consult proof and full ledger |
@@ -3138,6 +3140,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2477: Uniform microscopic Dyson noise removal and exact balanced complete positive-ratio dual hierarchy](../mathematics/fixed-map/registration_trace_2477.md) | `BGS-TRACE-2477` (proved) |
 | [BGS-TRACE-2478: Deterministic CMV signed block quadrature and beta-two terminal floor closure](../mathematics/fixed-map/registration_trace_2478.md) | `BGS-TRACE-2478` (proved) |
 | [BGS-TRACE-2479: Exact flux-continuous positive Gaussian relative Weyl mark and critical all-clock interlevel correlation](../mathematics/fixed-map/registration_trace_2479.md) | `BGS-TRACE-2479` (proved) |
+| [BGS-TRACE-2480: Fixed positive microscopic Dyson-time retrospective Sine₂, controlled common-target injectivity and backward count-moment transfer](../mathematics/fixed-map/registration_trace_2480.md) | `BGS-TRACE-2480` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |

@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2416 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2479.**
-Доказано в заявленном объёме: 2345; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2417 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2480.**
+Доказано в заявленном объёме: 2346; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,7 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2480](mathematics/fixed-map/registration_trace_2480.md) | Fixed positive microscopic Dyson-time retrospective Sine₂, controlled common-target injectivity and backward count-moment transfer | proved |
 | [BGS-TRACE-2479](mathematics/fixed-map/registration_trace_2479.md) | Exact flux-continuous positive Gaussian relative Weyl mark and critical all-clock interlevel correlation | proved |
 | [BGS-TRACE-2478](mathematics/fixed-map/registration_trace_2478.md) | Deterministic CMV signed block quadrature and beta-two terminal floor closure | proved |
 | [BGS-TRACE-2477](mathematics/fixed-map/registration_trace_2477.md) | Uniform microscopic Dyson noise removal and exact balanced complete positive-ratio dual hierarchy | proved |
@@ -143,7 +144,6 @@ $$
 | [BGS-TRACE-2467](mathematics/fixed-map/registration_trace_2467.md) | Rank-uniform fermionic occupation compression gap and simultaneous raw secular mixing in the actual physical coordinate map | proved |
 | [BGS-TRACE-2466](mathematics/fixed-map/registration_trace_2466.md) | Complete directed edge graph fermionic sign determinant and compression-completed deletion of dense small-support connected components in the actual positive ratio | proved |
 | [BGS-TRACE-2465](mathematics/fixed-map/registration_trace_2465.md) | Actual all-odd scope of the original selected triangular W6 matched canonical form factor and contrast | proved |
-| [BGS-TRACE-2464](mathematics/fixed-map/registration_trace_2464.md) | Actual all-odd scope of the complete finite Schur-projected matched W6 transfer to exact finite CUE | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

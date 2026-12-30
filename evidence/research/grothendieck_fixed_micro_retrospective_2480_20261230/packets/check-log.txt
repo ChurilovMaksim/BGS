@@ -1,0 +1,10 @@
+Independent finite replay PASS (Python/mpmath 70 digits, numpy, SymPy exact):
+726 circular consecutive-block cases, including near collisions and cyclic seam rotations. Maximum external covariance −2.93783163e−63, maximum covariance identity error 2.75506488e−40, maximum total drift minus cap −1.35544523e−60.
+20 weighted Fourier matrix Taylor/singular tail checks PASS.
+Exact symbolic mixed Gaussian convolution cancellation, all four 2-coordinate signatures PASS.
+Exact symbolic balanced rational 1/x cancellation PASS.
+Exit 0. Sampled inequalities are supplementary only.
+
+Lean 4.33.1 (commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6) + Mathlib v4.33.1: NativeDysonRetrospectiveFinite.lean compiled (exit 0, no errors or warnings) after correcting a finite-sum tactic and identifier. Seven finite real/complex algebra statements; no sorry/admit. Includes general finite double-sum covariance identity and opposite-order inequality, internal drift cap, scalar Gaussian variance cancellation, centroid rational linear cancellation, pair constant and Young inequality. No formalization of stochastic dynamics, counting tails, analytic continuation, Gaussian integration-by-parts/uniqueness, or weak-law limit.
+
+Independent analytic audit PASS on exact corrected principal source SHA f2cadd8fdca6e792165a3aff375f9e8949450907221d4c0e390d790e58da1248. No mutation to principal source.

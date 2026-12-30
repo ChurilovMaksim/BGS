@@ -1,5 +1,7 @@
 # BGS research brief
 
+General genuine fixed-positive-microscopic-time retrospective Sine₂ and controlled common-target injectivity: terminal overcrowding forces global subGaussian limiting ratio growth, giving mixed free PDE backward uniqueness; independently audited backward finite-N moment/UI transfer. Native fixed-s heated Sine₂/fourth UI and original J2/BGS remain open.
+
 Three independently reviewed scoped results: uniform microscopic Dyson noise removal and exact balanced dual; deterministic signed CMV block/terminal criterion with native marked assumptions open; exact actual positive Gaussian relative Weyl mark geometry without a cross-echo bound. Original files and finite/Lean scope pinned. No fixed-positive retrospective convergence theorem in this packet and no actual J2/BGS closure.
 
 Exact actual opposite-sign unequal-level difference-level coproduct, full correlated finite cross-level trace identity at all clocks, invariant Bell erasure of coprime center and exact relative-mode/centered Hamiltonian interaction obstructions. Original analytic source and root audit byte-identically recovered after executor reset; fresh reconstructed verifier/Lean separate receipts, old manifest explicitly lost. No actual cross-level spectral transport estimate, same-level K=0 continuation, J2 or BGS.

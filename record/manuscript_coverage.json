@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "8426aac0cfe52c0df3292bed61a58a797db97fe019be0ed00f6d5876f7c7fc17",
+  "registry_sha256": "bb72a773485d201f9394eafcc59fe40cf7146bc6ec5c2dfc8e2a5db7f924f21a",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -128,6 +128,7 @@
     "manuscript/unified_sections/grothendieck_native_level_coproduct_2475.tex",
     "manuscript/unified_sections/grothendieck_native_signed_coproduct_2476.tex",
     "manuscript/unified_sections/grothendieck_heat_cmv_gaussian_2477_2479.tex",
+    "manuscript/unified_sections/grothendieck_fixed_micro_retrospective_2480.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -195,15 +196,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2416,
-    "claim_sources": 2175,
-    "claims_with_prose_locator": 2277,
+    "claims": 2417,
+    "claim_sources": 2176,
+    "claims_with_prose_locator": 2278,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 56,
-    "claims_with_either_locator": 2416,
+    "claims_with_either_locator": 2417,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3400,
-    "topic_paths_without_direct_registered_claim": 1236
+    "maintained_topic_paths": 3403,
+    "topic_paths_without_direct_registered_claim": 1238
   },
   "claims": [
     {
@@ -112420,6 +112421,55 @@
       ],
       "registered_boundary": "Actual coprime odd N>M with D=NM and K=N−M, physical signed pair and ordinary half-phase Weyls. Exact CRT relative flux representation, Gaussian positive operator above gamma>=pi K/(2D), sharp proportional below-threshold nonpositivity, nonnegative Gaussian Gram factorization under congruence, exact critical rank <=K and rank K eventually with the proved Gram estimate, critical nonzero eigenvalues tending uniformly to 1/2 in the stated aperture regime. Exact uniformized positive spectral mark with both marginals native normalized spectral laws and all integer-clock cross-mark identity, including commuting equal-level positive mark for every gamma>0. No independence, product-factorization of dynamics or invariance of coherent relative subspace, no estimate of actual marked long cross-echo in this theorem, no native same-level pair limit or J2/BGS.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2480",
+      "state": "proved",
+      "title": "Fixed positive microscopic Dyson-time retrospective Sine₂, controlled common-target injectivity and backward count-moment transfer",
+      "source": "mathematics/fixed-map/registration_trace_2480.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/grothendieck_fixed_micro_retrospective_2480.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/grothendieck_fixed_micro_retrospective_2480.tex",
+          "line": 6
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2477",
+        "BGS-FLOW-014",
+        "BGS-TRACE-1885",
+        "BGS-TRACE-1004",
+        "BGS-TRACE-2411"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_fixed_micro_retrospective_2480_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_fixed_micro_retrospective_2480_20261230/finite_replay.json",
+        "evidence/research/grothendieck_fixed_micro_retrospective_2480_20261230/canonical_render.json",
+        "evidence/research/grothendieck_fixed_micro_retrospective_2480_20261230/README.md",
+        "evidence/research/grothendieck_fixed_micro_retrospective_2480_20261230/audits/independent-analytic-audit.md",
+        "evidence/research/grothendieck_fixed_micro_retrospective_2480_20261230/audits/independent_fixed_microscopic_dyson_retrospective_audit.md",
+        "evidence/research/grothendieck_fixed_micro_retrospective_2480_20261230/audits/independent_fixed_microscopic_dyson_retrospective_final_reattestation.md",
+        "evidence/research/grothendieck_fixed_micro_retrospective_2480_20261230/companion_exact_extraction.json",
+        "evidence/research/grothendieck_fixed_micro_retrospective_2480_20261230/packets/check-log.txt",
+        "evidence/research/grothendieck_fixed_micro_retrospective_2480_20261230/packets/manifest.json",
+        "evidence/research/grothendieck_fixed_micro_retrospective_2480_20261230/packets/retrospective-original-check.py.txt",
+        "evidence/research/grothendieck_fixed_micro_retrospective_2480_20261230/packets/root_replay_receipt.json",
+        "evidence/research/grothendieck_fixed_micro_retrospective_2480_20261230/verifier_adaptation.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_dyson_retrospective.py",
+        "computations/verification/verify_native_dyson_retrospective_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeDysonRetrospectiveFinite.lean"
+      ],
+      "registered_boundary": "For arbitrary deterministic or random finite circular unitary spectra, single common uniform origin, genuine finite positive microscopic time s_* (unnormalized group time 4pi²s_*/N²), if the heated local process weakly tends to Sine₂, then the original unheated weak point process tends to Sine₂ at the literal pin, including repetitions and loss-of-intensity possibilities prior to hypothesis. Conditional negative result intermediates: backward finite consecutive cluster spread inequality forces all limiting marginals exp(-c r² log r) unit-count tails from terminal Sine, not finite-N exponential UI. Full complex balanced positive ratio hierarchy has uniform arbitrary subGaussian growth along complete real slices, permitting exact finite mixed-sign dual, rational gauge, signed-centroid/translation quotient and global horizontal analytic continuation. Mixed-sign Gaussian variances prove backward uniqueness without constructing an infinite-particle SDE, excluding prior local-PDE-only flat comparators. Controlled common-target injectivity for two heated limits in the explicit unit-intensity strong-tail class. Additional independently audited finite-N count estimate transfers heated local 2p moments/UI to original p moments/UI (p>1/2), including conditional heated fourth-count UI plus heated weak Sine₂ yields original weak Sine₂, original pair UI and canonical V_N->8/3, J2->−4/3 by the exact prior relation. No heated Sine₂ or fourth-count UI at fixed microscopic s_* is proved for actual native BGS, no unconditional pair value or BGS closure.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -114657,6 +114707,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/fixed_micro_dyson_backward_count_moment_corollary.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/fixed_model_pell_crossover.md",
       "topics": [
         "fixed-map"
@@ -114691,6 +114748,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-2013"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/fixed_positive_microscopic_dyson_time_retrospective_sine2.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/fixed_power_plane_comb_flatness.md",
@@ -138599,6 +138663,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2479"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2480.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2480"
       ]
     },
     {

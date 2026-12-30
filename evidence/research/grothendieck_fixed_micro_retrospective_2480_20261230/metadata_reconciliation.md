@@ -1,0 +1,3 @@
+# Previously reviewed source contracts retained
+
+All 187 external contracts and observations unchanged; no new external source admission. Soshnikov arXiv:math/0002099v4 §1 Theorem 2/(1.28) p.10, already applied through prior TRACE1885, supplies ordinary Sine count Bernoulli decomposition. It does not supply retrospective heat uniqueness or backward moment bounds. The previously established finite circular heat and uniform balanced dual relation are exact inputs, and previous canonical pair value/physical decomposition are applied only after separately obtaining conditional pair UI. No claim is made for native fixed-microtime heated Sine or fourth UI.
