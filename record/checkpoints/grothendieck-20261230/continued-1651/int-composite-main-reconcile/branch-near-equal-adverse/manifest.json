@@ -1,0 +1,23 @@
+{
+  "status": "PASS independent fail-closed mutation controls; original source bytes untouched",
+  "scope": "Test two explicit finite-verifier diagnostics under normal, -O, -OO, PYTHONOPTIMIZE=1,2. Does not verify analytic theorem.",
+  "source_exact": {
+    "verify_branch_gauge_finite.py": "ee5a37a13ab26bb9f68fffd1d8ddaa9a1dbf55ce251847585c8e45b994d8b935",
+    "verify_near_equal_aggregate_finite.py": "2485bdbd57026995f9d729ac14330823d6b861511bd004c2f0f3884dcf8086e9"
+  },
+  "files_sha256": {
+    "aggregate_bad.py-normal.log": "06fa54aa052a990584fd6f2e83ee1743f86e723f710967a8add30db61118435d",
+    "branch_bad.py-env2.log": "66cefd8cceac642442ed7232ce80115cf991db4dcda578726a37d333b89ce1b3",
+    "branch_bad.py": "545029a3e3c2b36383be2e0be64392d6c2bd5f68c5cb39179bf60b21fdaefcf9",
+    "aggregate_bad.py-O.log": "06fa54aa052a990584fd6f2e83ee1743f86e723f710967a8add30db61118435d",
+    "branch_bad.py-normal.log": "66cefd8cceac642442ed7232ce80115cf991db4dcda578726a37d333b89ce1b3",
+    "aggregate_bad.py": "973ca83529bf3fb4b89781c4ca1d5d3d5532494e26a3a2c81af0f7eaa797103e",
+    "branch_bad.py-OO.log": "66cefd8cceac642442ed7232ce80115cf991db4dcda578726a37d333b89ce1b3",
+    "branch_bad.py-env1.log": "66cefd8cceac642442ed7232ce80115cf991db4dcda578726a37d333b89ce1b3",
+    "aggregate_bad.py-env2.log": "06fa54aa052a990584fd6f2e83ee1743f86e723f710967a8add30db61118435d",
+    "branch_bad.py-O.log": "66cefd8cceac642442ed7232ce80115cf991db4dcda578726a37d333b89ce1b3",
+    "aggregate_bad.py-OO.log": "06fa54aa052a990584fd6f2e83ee1743f86e723f710967a8add30db61118435d",
+    "aggregate_bad.py-env1.log": "06fa54aa052a990584fd6f2e83ee1743f86e723f710967a8add30db61118435d",
+    "adverse_receipt.json": "3d33b8ebb621ac91d96fc96865d9d8e090a9ef4cf2d6f29383b8002cb050004d"
+  }
+}

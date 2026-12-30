@@ -1,0 +1,187 @@
+{
+  "schema": "exact-raw-research-checkpoint-v1",
+  "base_commit": "44c0800f73b33c4e94cf29dce9c78b822c1e5f12",
+  "date": "2026-12-30",
+  "scope": "Raw exact independently approved TRACE2473 and TRACE2474 inputs, plus independent fail-closed controls, preserve before final separate registration. No #697 edit/merge; no additional unequal/higher edit promotion. J2/BGS open.",
+  "manifest_checks": {
+    "spectral-global/branch-near-equal/manifest.json": {
+      "manifest_sha256": "ed24c225ca42df78243783f0742be5a91dc8a610b3ba218865d8fd85e7a7c79a",
+      "exact_bound_files": 12,
+      "scope": "Manifest hashes and independent analytic PASS verified where applicable; no paper claim inferred from raw presence."
+    },
+    "coherent-global/cartantheta/manifest.json": {
+      "manifest_sha256": "ddc453b1881a51fbf571fc47620b49b49d7c4fc6d63792513fb13c76c0d5df68",
+      "exact_bound_files": 10,
+      "scope": "Manifest hashes and independent analytic PASS verified where applicable; no paper claim inferred from raw presence."
+    },
+    "int-composite-main-reconcile/branch-near-equal-adverse/manifest.json": {
+      "manifest_sha256": "119d81bac60faafeac43e315cdba50629ae3cc129b44aeac7055238819d4f13b",
+      "exact_bound_files": 13,
+      "scope": "Manifest hashes and independent analytic PASS verified where applicable; no paper claim inferred from raw presence."
+    }
+  },
+  "files": [
+    {
+      "path": "spectral-global/branch-near-equal/manifest.json",
+      "sha256": "ed24c225ca42df78243783f0742be5a91dc8a610b3ba218865d8fd85e7a7c79a",
+      "git_blob": "dae9538dcdfd4b7eff07d46340eb946c9d703001",
+      "bytes": 2551
+    },
+    {
+      "path": "groth-next/audit_literal_branch_gauge_near_equal_directed_aggregate.md",
+      "sha256": "a25e60c86fe82f7e07c0db6ac00bcc551ff6ba065310a7d83e25f3d04b7c6f60",
+      "git_blob": "be1ef888a459a8d2fd78e0b0ff2840ccea188ae7",
+      "bytes": 6332
+    },
+    {
+      "path": "coherent-global/cartantheta/manifest.json",
+      "sha256": "ddc453b1881a51fbf571fc47620b49b49d7c4fc6d63792513fb13c76c0d5df68",
+      "git_blob": "f357a6a585c1ae587143c5f548416f18c51c8ae5",
+      "bytes": 2432
+    },
+    {
+      "path": "coherent-global/cartantheta/NativeInterlevelCartanFinite.lean",
+      "sha256": "18f91f80f5786d6fde96bcecaa1dbe1ab870cfd95ad94d26c8b7ca50d128d9de",
+      "git_blob": "408458f1dcf18b5070f674ec8c3e5140a8144c19",
+      "bytes": 2139
+    },
+    {
+      "path": "coherent-global/cartantheta/finite-fresh.json",
+      "sha256": "5d1355ec3b5d39aa9a984b66b6ad15819e47148ddf72adda64bd7adca6360f1f",
+      "git_blob": "9fb1f3cb2e87847a4147cb085a0cc015ff8300f4",
+      "bytes": 1172
+    },
+    {
+      "path": "coherent-global/cartantheta/finite.json",
+      "sha256": "5d1355ec3b5d39aa9a984b66b6ad15819e47148ddf72adda64bd7adca6360f1f",
+      "git_blob": "9fb1f3cb2e87847a4147cb085a0cc015ff8300f4",
+      "bytes": 1172
+    },
+    {
+      "path": "coherent-global/cartantheta/guard-O.log",
+      "sha256": "43c04477b9009f052a7a36298319bc508a2606e308f12f89121d749dc71e3f26",
+      "git_blob": "b4fc52113f3b2f7eedc96f0a19ed04d827dfb2d4",
+      "bytes": 278
+    },
+    {
+      "path": "coherent-global/cartantheta/guard-OO.log",
+      "sha256": "43c04477b9009f052a7a36298319bc508a2606e308f12f89121d749dc71e3f26",
+      "git_blob": "b4fc52113f3b2f7eedc96f0a19ed04d827dfb2d4",
+      "bytes": 278
+    },
+    {
+      "path": "coherent-global/cartantheta/guard-env.log",
+      "sha256": "43c04477b9009f052a7a36298319bc508a2606e308f12f89121d749dc71e3f26",
+      "git_blob": "b4fc52113f3b2f7eedc96f0a19ed04d827dfb2d4",
+      "bytes": 278
+    },
+    {
+      "path": "coherent-global/cartantheta/lean.log",
+      "sha256": "702c637231dd25fcc4e3d0cc5e2a713165c19bd528cee154798d56d011724189",
+      "git_blob": "b5a276537b84709663ac9a9e3cee3884fcab5ed7",
+      "bytes": 550
+    },
+    {
+      "path": "coherent-global/cartantheta/native_interlevel_cartan_product_nonintertwining.md",
+      "sha256": "2cefada2ed12c305bebcdb943e28df88f91c42b10e87fed48611112a2e92988a",
+      "git_blob": "c93190ef099e5293b9f6b4ab22f4f032b3b6b21a",
+      "bytes": 19006
+    },
+    {
+      "path": "coherent-global/cartantheta/verify_native_interlevel_cartan_product.py",
+      "sha256": "3bea28f904c2bc9ce72ed7f025f82e97646b3b3bc46407fc405d7bdef19cce3f",
+      "git_blob": "09c656e161fdc955c93c112c2fd6b66ccfefbb9f",
+      "bytes": 6247
+    },
+    {
+      "path": "groth-next/audit_interlevel_cartan_product_nonintertwining.md",
+      "sha256": "e4b2cba81eb4d8644cbc60b39911a72b19ccc5271e872d0afa113dac1ea32be2",
+      "git_blob": "dc8cb7e58cb0295a935bad91facbc2348c0de47e",
+      "bytes": 4455
+    },
+    {
+      "path": "int-composite-main-reconcile/branch-near-equal-adverse/manifest.json",
+      "sha256": "119d81bac60faafeac43e315cdba50629ae3cc129b44aeac7055238819d4f13b",
+      "git_blob": "aa7055a2abc5c4afc1d42d435776ab3991cb150a",
+      "bytes": 1767
+    },
+    {
+      "path": "int-composite-main-reconcile/branch-near-equal-adverse/aggregate_bad.py-normal.log",
+      "sha256": "06fa54aa052a990584fd6f2e83ee1743f86e723f710967a8add30db61118435d",
+      "git_blob": "7a208f579eb1d64e7d5f3dd80b28f3bc323ad2c3",
+      "bytes": 505
+    },
+    {
+      "path": "int-composite-main-reconcile/branch-near-equal-adverse/branch_bad.py-env2.log",
+      "sha256": "66cefd8cceac642442ed7232ce80115cf991db4dcda578726a37d333b89ce1b3",
+      "git_blob": "7368300fc2d63eca51e2a26dc8cbf9288206ae14",
+      "bytes": 468
+    },
+    {
+      "path": "int-composite-main-reconcile/branch-near-equal-adverse/branch_bad.py",
+      "sha256": "545029a3e3c2b36383be2e0be64392d6c2bd5f68c5cb39179bf60b21fdaefcf9",
+      "git_blob": "31d6c84f8146a36932b278dc4a39af1bdb740901",
+      "bytes": 3217
+    },
+    {
+      "path": "int-composite-main-reconcile/branch-near-equal-adverse/aggregate_bad.py-O.log",
+      "sha256": "06fa54aa052a990584fd6f2e83ee1743f86e723f710967a8add30db61118435d",
+      "git_blob": "7a208f579eb1d64e7d5f3dd80b28f3bc323ad2c3",
+      "bytes": 505
+    },
+    {
+      "path": "int-composite-main-reconcile/branch-near-equal-adverse/branch_bad.py-normal.log",
+      "sha256": "66cefd8cceac642442ed7232ce80115cf991db4dcda578726a37d333b89ce1b3",
+      "git_blob": "7368300fc2d63eca51e2a26dc8cbf9288206ae14",
+      "bytes": 468
+    },
+    {
+      "path": "int-composite-main-reconcile/branch-near-equal-adverse/aggregate_bad.py",
+      "sha256": "973ca83529bf3fb4b89781c4ca1d5d3d5532494e26a3a2c81af0f7eaa797103e",
+      "git_blob": "8ec5becf5f9057b64274cd44169618e1ef0eadbc",
+      "bytes": 6196
+    },
+    {
+      "path": "int-composite-main-reconcile/branch-near-equal-adverse/branch_bad.py-OO.log",
+      "sha256": "66cefd8cceac642442ed7232ce80115cf991db4dcda578726a37d333b89ce1b3",
+      "git_blob": "7368300fc2d63eca51e2a26dc8cbf9288206ae14",
+      "bytes": 468
+    },
+    {
+      "path": "int-composite-main-reconcile/branch-near-equal-adverse/branch_bad.py-env1.log",
+      "sha256": "66cefd8cceac642442ed7232ce80115cf991db4dcda578726a37d333b89ce1b3",
+      "git_blob": "7368300fc2d63eca51e2a26dc8cbf9288206ae14",
+      "bytes": 468
+    },
+    {
+      "path": "int-composite-main-reconcile/branch-near-equal-adverse/aggregate_bad.py-env2.log",
+      "sha256": "06fa54aa052a990584fd6f2e83ee1743f86e723f710967a8add30db61118435d",
+      "git_blob": "7a208f579eb1d64e7d5f3dd80b28f3bc323ad2c3",
+      "bytes": 505
+    },
+    {
+      "path": "int-composite-main-reconcile/branch-near-equal-adverse/branch_bad.py-O.log",
+      "sha256": "66cefd8cceac642442ed7232ce80115cf991db4dcda578726a37d333b89ce1b3",
+      "git_blob": "7368300fc2d63eca51e2a26dc8cbf9288206ae14",
+      "bytes": 468
+    },
+    {
+      "path": "int-composite-main-reconcile/branch-near-equal-adverse/aggregate_bad.py-OO.log",
+      "sha256": "06fa54aa052a990584fd6f2e83ee1743f86e723f710967a8add30db61118435d",
+      "git_blob": "7a208f579eb1d64e7d5f3dd80b28f3bc323ad2c3",
+      "bytes": 505
+    },
+    {
+      "path": "int-composite-main-reconcile/branch-near-equal-adverse/aggregate_bad.py-env1.log",
+      "sha256": "06fa54aa052a990584fd6f2e83ee1743f86e723f710967a8add30db61118435d",
+      "git_blob": "7a208f579eb1d64e7d5f3dd80b28f3bc323ad2c3",
+      "bytes": 505
+    },
+    {
+      "path": "int-composite-main-reconcile/branch-near-equal-adverse/adverse_receipt.json",
+      "sha256": "3d33b8ebb621ac91d96fc96865d9d8e090a9ef4cf2d6f29383b8002cb050004d",
+      "git_blob": "fccc159cfab14de71929a4f945cb86b885d93064",
+      "bytes": 2202
+    }
+  ]
+}
