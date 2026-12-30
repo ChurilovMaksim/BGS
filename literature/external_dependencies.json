@@ -3658,6 +3658,89 @@
       "dependency_role": "Arithmetic order lower bound on a density-one sequence of integer moduli, not quantum ergodicity or microscopic spectral law.",
       "source_url": "https://people.kth.se/~kurlberg/eprints/catmap2.pdf#page=26",
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261230_grothendieck_recovered_2398_2406.json#EXT-KURLBERG-RUDNICK-2001-ORDER"
+    },
+    {
+      "id": "EXT-MOW-2009-REFLECTION",
+      "authors": [
+        "Anthony P. Metcalfe",
+        "Neil O’Connell",
+        "Jon Warren"
+      ],
+      "title": "Interlaced processes on the circle",
+      "identifier": "DOI:10.1214/08-AIHP305",
+      "pinned_version": "Annales de l’Institut Henri Poincare - Probabilites et Statistiques 45(4) (2009), 1165–1184; published Numdam PDF.",
+      "locator": "Section 5 equation (23), printed p.1180 (PDF p.16); normalization and (24) p.1181 (PDF p.17); proof of Proposition 2.1, character multiplier printed p.1183 (PDF p.19).",
+      "mapping": "The auxiliary tilted rank-one reflection law uses their transition mixture with q=exp(-cN). Dividing the character multiplier by the trivial character multiplier normalizes the scalar eigenvalue. Only this exact auxiliary finite multiplier is imported; the native-observable two-particle/two-hole and all-order finite sectors, antisymmetric coefficients, gap and decay bounds are derived separately. No actual stationary physical evolution is inferred.",
+      "dependency_role": "Exact finite character multiplier and normalization for an auxiliary tilted unitary reflection kernel.",
+      "source_url": "https://www.numdam.org/item/10.1214/08-AIHP305.pdf",
+      "checked_on": "2026-12-30",
+      "project_sources": [
+        "mathematics/fixed-map/native_postheisenberg_pair_fermionic_reflection_relaxation.md",
+        "mathematics/fixed-map/native_all_order_factorial_fermionic_reflection_relaxation.md",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261230_grothendieck_reviewed_legacy_2449_2461.json#EXT-MOW-2009-REFLECTION"
+    },
+    {
+      "id": "EXT-BUMP-GAMBURD-2006-SCHUR",
+      "authors": [
+        "Daniel Bump",
+        "Alex Gamburd"
+      ],
+      "title": "On the averages of characteristic polynomials from classical groups",
+      "identifier": "DOI:10.1007/s00220-006-1503-1; arXiv:math-ph/0502043v1",
+      "pinned_version": "Communications in Mathematical Physics 265 (2006), 227–274; author version arXiv v1 dated 22 February 2005, 52 pages.",
+      "locator": "Section 2.1 Proposition 1 ordinary and dual Cauchy identities (8),(9), printed/PDF p.4; Pieri (12),(13) and branching (15), p.5; Section 2.2 Proposition 2 character/Schur identification and orthogonality (17), p.6.",
+      "mapping": "Exact ordinary and dual Cauchy, Pieri, one-variable branching, unitary Schur character orthogonality and their finite length constraints are used at finite degree and absolutely interior radial parameters. The literal dimension rotation determinant explosion and deterministic truncated Schur phase/condensation are separately proved, with no imported native asymptotic or novelty claim for classical Haar formulas.",
+      "dependency_role": "Classical finite symmetric-function identities and Haar character orthogonality in the reviewed primary formulation.",
+      "source_url": "https://arxiv.org/pdf/math-ph/0502043v1",
+      "checked_on": "2026-12-30",
+      "project_sources": [
+        "mathematics/fixed-map/native_dimension_rotation_secular_compactification_and_fixed_radius_explosion.md",
+        "mathematics/fixed-map/native_dimension_echo_full_schur_partition_condensation.md",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261230_grothendieck_reviewed_legacy_2449_2461.json#EXT-BUMP-GAMBURD-2006-SCHUR"
+    },
+    {
+      "id": "EXT-GREGORATTI-WERNER-2003-REVERSIBILITY",
+      "authors": [
+        "Matteo Gregoratti",
+        "Reinhard F. Werner"
+      ],
+      "title": "Quantum Lost and Found",
+      "identifier": "DOI:10.1080/09500340308234541; arXiv:quant-ph/0209025v1",
+      "pinned_version": "Journal of Modern Optics 50 (2003), 913–933; author version arXiv v1 dated 3 September 2002, 14 pages.",
+      "locator": "Proposition 2, author-version PDF pp.4–5.",
+      "mapping": "The familiar environment-assisted exact reversibility principle for Kraus operators proportional to isometries is used only for the existing measured/coherent word instrument. Its explicit positive effect construction and the actual near-isotropic frame, success probability and sharp synthesis law are supplied in the project proof; no random-unitary characterization for arbitrary bistochastic channels is assumed.",
+      "dependency_role": "Prior exact lossless environment-assisted correction condition for isometric Kraus branches, directly realized in the native coherent word frame.",
+      "source_url": "https://arxiv.org/pdf/quant-ph/0209025v1",
+      "checked_on": "2026-12-30",
+      "project_sources": [
+        "mathematics/fixed-map/native_all_time_coherent_history_reversibility_and_sharp_frame_duality.md",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261230_grothendieck_reviewed_legacy_2449_2461.json#EXT-GREGORATTI-WERNER-2003-REVERSIBILITY"
+    },
+    {
+      "id": "EXT-GREGORATTI-WERNER-2004-FEEDBACK",
+      "authors": [
+        "Matteo Gregoratti",
+        "Reinhard F. Werner"
+      ],
+      "title": "On quantum error-correction by classical feedback in discrete time",
+      "identifier": "DOI:10.1063/1.1758320; arXiv:quant-ph/0403092v1",
+      "pinned_version": "Journal of Mathematical Physics 45 (2004), 2600–2612; author version arXiv v1 dated 12 March 2004, 11 pages.",
+      "locator": "Proposition 4 and fidelity formula (18), author-version PDF p.8; end-only complete-record formula (22), PDF p.9.",
+      "mapping": "The finite optimal deterministic end-feedback entanglement fidelity for a fixed complete Kraus record is the normalized sum of squared nuclear norms. Its upper bound and equality are also directly derived in the project proof. Native word decay, tensor-copy recovery, sharp heralded bounds and coherent synthesis are separately derived; no physical unmeasured spectral conclusion is imported.",
+      "dependency_role": "Exact finite optimum for end-only recovery conditional on a complete classical measurement record.",
+      "source_url": "https://arxiv.org/pdf/quant-ph/0403092v1",
+      "checked_on": "2026-12-30",
+      "project_sources": [
+        "mathematics/fixed-map/native_all_time_coherent_history_reversibility_and_sharp_frame_duality.md",
+        "evidence/research/grothendieck_reviewed_legacy_2449_2461_20261230/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261230_grothendieck_reviewed_legacy_2449_2461.json#EXT-GREGORATTI-WERNER-2004-FEEDBACK"
     }
   ]
 }

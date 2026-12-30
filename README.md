@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2385 registered claims; latest TRACE: BGS-TRACE-2448.**
-Proved at stated scope: 2314; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2398 registered claims; latest TRACE: BGS-TRACE-2461.**
+Proved at stated scope: 2327; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2461](mathematics/fixed-map/registration_trace_2461.md) | All-odd extension of actual native Poisson ANOVA influence and radial-mask homogenization | proved |
+| [BGS-TRACE-2460](mathematics/fixed-map/registration_trace_2460.md) | Exact finite high-clock two-particle-hole Brownian heat compensation and cross-clock covariance | proved |
+| [BGS-TRACE-2459](mathematics/fixed-map/registration_trace_2459.md) | Exact actual shorter-only raw prefix two-mode compression and matched identity limit | proved |
+| [BGS-TRACE-2458](mathematics/fixed-map/registration_trace_2458.md) | Actual simultaneous temporal bond synthesis and all-shore signed coefficient cost | proved |
+| [BGS-TRACE-2457](mathematics/fixed-map/registration_trace_2457.md) | Actual temporal Bell cycle and sharp constrained coherent synthesis at every chronological cut | proved |
+| [BGS-TRACE-2456](mathematics/fixed-map/registration_trace_2456.md) | Actual lossless all-time coherent history reversibility and sharp multi-shore frame duality | proved |
+| [BGS-TRACE-2455](mathematics/fixed-map/registration_trace_2455.md) | Actual dimension echo forces full auxiliary Schur partition condensation | proved |
+| [BGS-TRACE-2454](mathematics/fixed-map/registration_trace_2454.md) | Actual dimension-rotation analytic secular compactification and fixed-radius determinant moment explosion | proved |
+| [BGS-TRACE-2453](mathematics/fixed-map/registration_trace_2453.md) | Exact all-order factorial balanced Fourier observables lie in finite-hole fermionic sectors with auxiliary reflection relaxation | proved |
+| [BGS-TRACE-2452](mathematics/fixed-map/registration_trace_2452.md) | Exact post-Heisenberg pair two-particle/two-hole fermionic sector and sharp auxiliary reflection relaxation | proved |
+| [BGS-TRACE-2451](mathematics/fixed-map/registration_trace_2451.md) | Infinite common real-action comparison preserves the full numerical marked repeat cap | proved |
+| [BGS-TRACE-2450](mathematics/fixed-map/registration_trace_2450.md) | Infinite common real-action exact finite unitary Euler-polynomial comparison obstruction | proved |
+| [BGS-TRACE-2449](mathematics/fixed-map/registration_trace_2449.md) | An explicit rank-linear physical Weyl aperture observes every actual state by the bare Heisenberg horizon | proved |
 | [BGS-TRACE-2448](mathematics/fixed-map/registration_trace_2448.md) | Actual native Bernoulli Poisson phase-mask radial homogenization and exact coarse-density stability | proved |
 | [BGS-TRACE-2447](mathematics/fixed-map/registration_trace_2447.md) | Actual native positive determinant-ratio Poisson phase ANOVA has exact sharp total coordinate influence limit | proved |
 | [BGS-TRACE-2446](mathematics/fixed-map/registration_trace_2446.md) | Entire actual bounded marked screened Ward family reduces to fixed signed combinations of complete Schur-projected positive ratio unmatched moments | proved |
-| [BGS-TRACE-2445](mathematics/fixed-map/registration_trace_2445.md) | Sharp positive integer Blaschke zero atom and quadratic Sine2 degree edge on every sublinear collar | proved |
-| [BGS-TRACE-2444](mathematics/fixed-map/registration_trace_2444.md) | Exact positive integer Blaschke–Schur cubic Ward degree moment and sharp unconditional convex clock floor | proved |
-| [BGS-TRACE-2443](mathematics/fixed-map/registration_trace_2443.md) | Full unprojected matched positive determinant-ratio hierarchy has a lognormal incompatibility and forced negative signed compensation | proved |
-| [BGS-TRACE-2442](mathematics/fixed-map/registration_trace_2442.md) | Finite products of shifted genuine inner functions at one radius characterize the full weak law without fractional powers | proved |
-| [BGS-TRACE-2441](mathematics/fixed-map/registration_trace_2441.md) | Explicit Sine2 Blaschke Fourier profile, full Schur reference shape and actual degree-band necessity | proved |
-| [BGS-TRACE-2440](mathematics/fixed-map/registration_trace_2440.md) | Stationary measurable Hermitian determinant laws decompose uniquely into canonical DPP and independent homogeneous Poisson defect | proved |
-| [BGS-TRACE-2439](mathematics/fixed-map/registration_trace_2439.md) | Stationary operator-defined Hermitian DPPs automatically have continuous gauge representatives | proved |
-| [BGS-TRACE-2438](mathematics/fixed-map/registration_trace_2438.md) | Stationarity of a continuous Hermitian DPP forces magnetic gauge normal form and sharp scalar pair rigidity on the line | proved |
-| [BGS-TRACE-2437](mathematics/fixed-map/registration_trace_2437.md) | Sharp single-width cubic Ward rigidity and optimal stability for translation-invariant determinantal processes | proved |
-| [BGS-TRACE-2436](mathematics/fixed-map/registration_trace_2436.md) | Actual first projected positive interior determinant ratio is a bounded sine-mixture pin | proved |
-| [BGS-TRACE-2435](mathematics/fixed-map/registration_trace_2435.md) | Entirely bounded weak-Sine2 criterion from one Laplace or void upper pin and bounded marked Ward | proved |
-| [BGS-TRACE-2434](mathematics/fixed-map/registration_trace_2434.md) | One combined signed Abel upper also pins the sine density mixture and identifies its exact cubic DC density defect | proved |
-| [BGS-TRACE-2433](mathematics/fixed-map/registration_trace_2433.md) | Uniform microscopic stability under Hardy model-space determinantal dressing of arbitrary circular spectra | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
