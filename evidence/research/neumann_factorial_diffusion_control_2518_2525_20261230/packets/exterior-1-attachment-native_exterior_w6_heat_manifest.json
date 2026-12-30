@@ -1,0 +1,65 @@
+{
+  "analytic_reviews": [
+    "root-audit/native_exterior_w6_heat_compensation_audit.md",
+    "frontier/audit_exterior_heat.md"
+  ],
+  "author_finite": {
+    "checks": {
+      "actual_labeled_vector_sum_vs_determinant": 15,
+      "canonical_beta10_certificate": 1,
+      "canonical_negativity_threshold": 1,
+      "common_height_change_of_variable": 12,
+      "complete_unmatched_prefix_identity": 204,
+      "convolution_coefficient_profile_bound": 150,
+      "convolution_log_error_bound": 150,
+      "degree_mean_upper_on_true_heat": 204,
+      "finite_exact_canonical_positive_bound": 15,
+      "finite_prefix_reference_ramp": 4200,
+      "genuine_excess_probability_cap": 15,
+      "interval_mass_geometric": 100,
+      "matching_zero_degree": 15,
+      "prefix_green_telescoping": 4200,
+      "reference_rational_generating_profile": 4200,
+      "truncated_blashke_mass_degree_mean": 15
+    },
+    "scope": "finite exact rational primitive-marked cycle fixtures, formal convolutions, Green/height and probability controls; not a verification of native W6 analytic remainder",
+    "total": 13497
+  },
+  "direct_project_inputs": [
+    "BGS-TRACE-1208",
+    "BGS-TRACE-2443",
+    "BGS-TRACE-2485",
+    "BGS-TRACE-2489",
+    "companion:reciprocal_clock_heat.md"
+  ],
+  "formal_scope": "15 warning-free bounded Lean kernels, including double telescoping for arbitrary sequence/n. No W6 or asymptotic theorem formalized.",
+  "independent_finite": {
+    "counts": {
+      "dropping_b0_fails": 640,
+      "exterior_pointwise_reference": 640,
+      "positive_actual_heat_canonical_upper": 48,
+      "prefix_including_origin_cancels": 640,
+      "raw_prefix_reference_identity": 48,
+      "true_partial_mass_and_winding": 48
+    },
+    "errors": {
+      "exterior_pointwise_reference": 2.9430957006186815e-71,
+      "prefix_including_origin_cancels": 6.338975355178699e-71,
+      "raw_prefix_reference_identity": 1.98977323509376e-74
+    },
+    "scope": "Blaschke/Green transfer and matched reference exact finite controls; not a computation of the W6 monodromies"
+  },
+  "new_imported_external_contracts": [],
+  "scope": "Literal native W6 exact degree matching in pre-specified finite prefix and all-tower signed upper at fixed adaptive beta; complete first-replica raw canonical limsup <= -4/3 + 64/(5 beta^2); common-clock positive-excess time-average bound only; not unheated J2 or fixed common positive-time equality.",
+  "sha256": {
+    "frontier/audit_exterior_heat.json": "c8466fcd47c09717d5b7b5244ee079274968c04724d7ed66c0111fde34a42f73",
+    "frontier/audit_exterior_heat.md": "e93fb55bec8e844ba75ac4686253d9954e9ecc6240f6e82d6e02bc9ed2d5af9d",
+    "frontier/audit_exterior_heat.py": "4b3c60e627ca6ca7ba8fa9d981b52b1e018f238d6aab4801aaff8eb675ca206e",
+    "root-audit/native_exterior_w6_heat_compensation_audit.md": "2a9fd7c78826013cf6d0749b8a78feca8385a9e575bea1c9087537a25f26c9d6",
+    "spectral62/NativeExteriorW6PrefixFinite.lean": "5280c6af77799ddffee74aeb20c179b4bf357df714a2cdb0f94b65b11074c4ec",
+    "spectral62/native_exterior_w6_heated_prefix_compensation.md": "d5097b5dbd810d5d07570baef07162854b35d7054405464e4488bfa429c1a3bb",
+    "spectral62/native_exterior_w6_lean_replay.txt": "f0eab428ce970762ced65a6f0ce5fe77fe77cb559071fd440d0acaa28f8d8122",
+    "spectral62/native_exterior_w6_replay.json": "f147a4456526f2d718b9b055a355d6d3cf7c3739b56f20ffb98d89b4a7bd5a13",
+    "spectral62/verify_native_exterior_w6_heated_prefix.py": "a9817a65f64f159533f8489b0c2dce75345b01c9769c75d0f007d52370afb435"
+  }
+}

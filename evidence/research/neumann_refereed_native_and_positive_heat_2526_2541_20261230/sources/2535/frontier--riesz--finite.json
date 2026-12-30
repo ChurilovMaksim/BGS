@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "checks": {
+    "exact_sums_in_native_orbit_energy": 42050,
+    "exact_period_layer_pairs": 3,
+    "native_precise_endpoints": 27,
+    "all_rank_square_normalizations": 27,
+    "two_weighted_resolvent_bounds": 360,
+    "simultaneous_riesz_ranks_and_marks": 30,
+    "native_true_Weyl_S4": 5,
+    "omit_second_shore_negative": 4
+  },
+  "endpoint_outward": [
+    {
+      "n": 25,
+      "delta2_upper": 7.299700449438202e-05,
+      "Dmass_upper": 9.181347852745677,
+      "delta1_small_radius_upper": 0.7561557579564949,
+      "x1": 4e-06
+    },
+    {
+      "n": 26,
+      "delta2_upper": 7.299700449438202e-05,
+      "Dmass_upper": 9.181347852745677,
+      "delta1_small_radius_upper": 0.7561557579564949,
+      "x1": 4e-06
+    },
+    {
+      "n": 27,
+      "delta2_upper": 0.04846274157303371,
+      "Dmass_upper": 9.812767286548375,
+      "delta1_small_radius_upper": 0.5141229418221734,
+      "x1": 0.004
+    }
+  ],
+  "native_energy": {
+    "p1_energy_over_T2": 1.8,
+    "p2_energy_over_T2": 9.8
+  },
+  "scope": "exact p=41 native arithmetic and rational finite physical endpoints; dense complex Riesz controls on noncommuting synthetic matrices explicitly not native large-level diagonalizations"
+}

@@ -1,0 +1,85 @@
+{
+  "analytic_reviews": [
+    "root-audit/native_common_time_uniform_regularization_stieltjes_audit.md",
+    "frontier/audit_common_stieltjes.md"
+  ],
+  "author_finite": {
+    "checks": {
+      "Bernstein_power_coefficients": 250,
+      "Bernstein_total_l1": 20,
+      "Stieltjes_second_derivative_sign": 1575,
+      "coordinatewise_root_monotonicity": 270,
+      "independent_frozen_Lagrange_series_vs_radial_root": 16,
+      "inverse_convex_root_secant": 270,
+      "reciprocal_secant_concavity": 1575,
+      "uniform_one_sided_root_Holder": 270
+    },
+    "max_radial_recovery_error": 3.9311135999104392e-53,
+    "scope": "exact Stieltjes, rational root enclosures, polynomial constants; independently evaluated finite Lagrange/radial transfer (not an asymptotic proof)",
+    "total": 4246
+  },
+  "direct_project_inputs": [
+    "BGS-TRACE-2485 (native W6 unmatched identification)",
+    "BGS-TRACE-2488/2489 and BGS-TRACE-2493 (exact first mean/Green/moving-height transport)",
+    "BGS-TRACE-2491 (356d69d0: frozen shape area bound)",
+    "BGS-TRACE-2522 (exterior prefix interpretation and earlier integrated cap)"
+  ],
+  "formal_scope": "13 warning-free bounded Lean kernels, including arbitrary finite atomic Cauchy determinant, no formalization of the infinite Stieltjes measure, Brownian time modulus or analytic asymptotic.",
+  "independent_finite": [
+    {
+      "angle_mean_cases": 48,
+      "direct_cauchy_coefficient_identity_cases": 12,
+      "max_I_mass_ratio": 0.35290616331482766,
+      "max_Laplace_modulus_ratio": 0.021388260935828827,
+      "max_convex_chord_ratio": 0.9741989428521943,
+      "max_direct_identity_abs_error": 1.0443035325380379e-15,
+      "max_root_ratio": 0.2189917981672955,
+      "pointwise_root_checks": 25488,
+      "result": "PASS",
+      "source": "7b52779341081ed1b7d6d7e387919aeab8e76f2d203182e8d921e7de01a7d927"
+    },
+    {
+      "checks": {
+        "actual_Bernstein_uniform_and_three_power_coefficients": 15,
+        "actual_all_mode_Laplace_identity": 108,
+        "actual_clock_specific_integral_to_mass_one": 18,
+        "all_angle_stieltjes_concave_inverse": 324,
+        "area_modulus_at_true_normalization": 324,
+        "exact_finite_moving_Blaschke_Green_survival": 54,
+        "genuine_small_time_modulus_numeric": 9,
+        "integrated_angular_root_no_uniform_intensity": 108,
+        "pointwise_moving_root_Holder": 324,
+        "pointwise_x_need_not_be_b_plus_k": 1,
+        "separate_parameter_monotonicity": 324
+      },
+      "max_pointwise_ratio": 0.39134369064885177,
+      "source_sha256": "7b52779341081ed1b7d6d7e387919aeab8e76f2d203182e8d921e7de01a7d927",
+      "status": "PASS",
+      "strict_nonconstant_angles": 84,
+      "total": 1609
+    }
+  ],
+  "new_imported_external_contracts": [],
+  "raw_source_inputs": [
+    {
+      "path": "raw-recovery/record/checkpoints/grothendieck-20261230/continued-1905/global-character-new/pointwise-pair-continuity/intensity_preserving_weak_law_pointwise_heated_compact_band.md",
+      "scope": "Previously frozen, unregistered pointwise-continuity \u00a7\u00a72,7.1: frozen radial inverse Jacobian/Laplace identity. Short independent derivation repeated in new source \u00a72. Not TRACE2491.",
+      "sha256": "ca4d933c1ff8ff4fddd6c3661d3a80f708058e5a99f961f01f0a04d9a1bf8097"
+    }
+  ],
+  "scope": "Uniform positive-microscopic-age compact-band time modulus, every-start common-time coherent decay, hence literal fixed-coupling actual all-tower large-fixed-common-age signed raw W6 limsup <= -4/3 + epsilon. Not an equality, fixed-age Sine, or unheated BGS.",
+  "sha256": {
+    "frontier/audit_common_stieltjes.json": "4b3dfc7d8c11bc97ccfbb135b0503a86f8ac131489451111290a16ba097a7ace",
+    "frontier/audit_common_stieltjes.md": "fa577f19b61d82cadd3b89cd2d69c8224e024263368736b4e0bd6fe65a73857c",
+    "frontier/audit_common_stieltjes.py": "a2a825e180f3853a6700ba76e65b05a66d3d3dac7fb1bacc396938ec6366dc3d",
+    "raw-recovery/record/checkpoints/grothendieck-20261230/continued-1905/global-character-new/pointwise-pair-continuity/intensity_preserving_weak_law_pointwise_heated_compact_band.md": "ca4d933c1ff8ff4fddd6c3661d3a80f708058e5a99f961f01f0a04d9a1bf8097",
+    "root-audit/native_common_time_uniform_regularization_stieltjes_audit.md": "b9e6951070ea5c80fd2bcab28f72e9f80d70f7a24bb224a3cd094973375805de",
+    "root-audit/stieltjes_radial_common_age_independent.json": "33b4e3d688a6b7605c812d5dbe319f67ddf16526d41abaabb3790fadcb6e59ec",
+    "root-audit/verify_stieltjes_radial_common_age_independent.py": "d840386d9852b4638233ba22d629a87e2a8bb179f026889cb12f12bde6df6240",
+    "spectral62/NativeCommonTimeStieltjesFinite.lean": "af9d929d035dabb1ba8959983a8d7043ef85be4c85ac2b99715e66293900af05",
+    "spectral62/native_common_time_stieltjes_lean_replay.txt": "6686c834f1d236a46eb0fdde845a87e55a9c81ba70d265c95a2fa48e37057e74",
+    "spectral62/native_common_time_stieltjes_replay.json": "797b3784381066e49a02e8cf35b1c4605f27297bb1d225f385cf94e36a1318e9",
+    "spectral62/native_common_time_uniform_regularization_stieltjes.md": "7b52779341081ed1b7d6d7e387919aeab8e76f2d203182e8d921e7de01a7d927",
+    "spectral62/verify_native_common_time_stieltjes.py": "323c7470fe93e3de3ace4f8be55eff363b27fe221597791fdaa9ada0f19dbf86"
+  }
+}

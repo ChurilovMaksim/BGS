@@ -1,0 +1,95 @@
+[
+  {
+    "claim": "BGS-TRACE-2520",
+    "path": "computations/verification/verify_native_exponential_deep_resonances.py",
+    "sha256": "f26c0f0d93dac2ae69c4b7743ef30c50f4364f7c3d40c5eee0a345e47fb1f6b7",
+    "mode": "positive-normal-exponential-1-verify_native_exponential_deep_resonances",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"counts\": {\n    \"centered\": 7,\n    \"deep_selector\": 48,\n    \"finite_cycle_mgf\": 140,\n    \"native_weyl\": 164,\n    \"ordered_moments\": 700,\n    \"radian_mass\": 48,\n    \"shallow_selector\": 24,\n    \"strict_jensen\": 140,\n    \"strip_tail\": 64,\n    \"wrong_tail\": 64\n  },\n  \"native_bare\": [\n    {\n      \"cycles\": 11,\n      \"n\": 11,\n      \"stats\": {\n        \"centered\": {\n          \"abs_deep_mass_per_n\": 0.04782672219613177,\n          \"mass_per_n\": 0.09396856951203887,\n          \"max\": 0.5260939441574495\n        },\n        \"raw\": {\n          \"abs_deep_mass_per_n\": 0.9616309034415736,\n          \"mass_per_n\": 1.16457397855765,\n          \"max\": 0.6931481830499057\n        }\n      }\n    },\n    {\n      \"cycles\": 51,\n      \"n\": 21,\n      \"stats\": {\n        \"centered\": {\n          \"abs_deep_mass_per_n\": 0.028675019159731245,\n          \"mass_per_n\": 0.12516956835293916,\n          \"max\": 0.6021754023543562\n        },\n        \"raw\": {\n          \"abs_deep_mass_per_n\": 0.06283160972110008,\n          \"mass_per_n\": 1.1644810890539097,\n          \"max\": 0.693147180560096\n        }\n      }\n    },\n    {\n      \"cycles\": 337,\n      \"n\": 41,\n      \"stats\": {\n        \"centered\": {\n          \"abs_deep_mass_per_n\": 0.366358941910373,\n          \"mass_per_n\": 0.14364666663334885,\n          \"max\": 0.6455191315706917\n        },\n        \"raw\": {\n          \"abs_deep_mass_per_n\": 0.5472821795052377,\n          \"mass_per_n\": 1.1644810529305354,\n          \"max\": 0.6931471805599464\n        }\n      }\n    },\n    {\n      \"cycles\": 113,\n      \"n\": 65,\n      \"stats\": {\n        \"centered\": {\n          \"abs_deep_mass_per_n\": 0.010197566631763308,\n          \"mass_per_n\": 0.15116090390165013,\n          \"max\": 0.662841831064615\n        },\n        \"raw\": {\n          \"abs_deep_mass_per_n\": 0.010663802777845288,\n          \"mass_per_n\": 1.1644810529300236,\n          \"max\": 0.6931471805599437\n        }\n      }\n    },\n    {\n      \"cycles\": 81,\n      \"n\": 81,\n      \"stats\": {\n        \"centered\": {\n          \"abs_deep_mass_per_n\": 0.008256243548589953,\n          \"mass_per_n\": 0.15374292765853442,\n          \"max\": 0.6687557274357862\n        },\n        \"raw\": {\n          \"abs_deep_mass_per_n\": 0.008557372599505498,\n          \"mass_per_n\": 1.1644810529300247,\n          \"max\": 0.6931471805599453\n        }\n      }\n    },\n    {\n      \"cycles\": 121,\n      \"n\": 121,\n      \"stats\": {\n        \"centered\": {\n          \"abs_deep_mass_per_n\": 0.0055930030643327995,\n          \"mass_per_n\": 0.15724813456826214,\n          \"max\": 0.6767533707842688\n        },\n        \"raw\": {\n          \"abs_deep_mass_per_n\": 0.005728489095536737,\n          \"mass_per_n\": 1.1644810529300245,\n          \"max\": 0.6931471805599452\n        }\n      }\n    },\n    {\n      \"cycles\": 597,\n      \"n\": 201,\n      \"stats\": {\n        \"centered\": {\n          \"abs_deep_mass_per_n\": 0.0033992343760061374,\n          \"mass_per_n\": 0.16010505637511885,\n          \"max\": 0.6832461095772336\n        },\n        \"raw\": {\n          \"abs_deep_mass_per_n\": 0.003448493435621618,\n          \"mass_per_n\": 1.164481052930025,\n          \"max\": 0.6931471805599453\n        }\n      }\n    }\n  ],\n  \"scope\": \"Actual periodized finite Gaussian contact with bare physical cat comparator; independent strip integrals/guards. Nonzero fixed kick asymptotic is proved analytically not extrapolated.\",\n  \"status\": \"PASS\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2520",
+    "path": "computations/verification/verify_native_exponential_deep_resonances.py",
+    "sha256": "f26c0f0d93dac2ae69c4b7743ef30c50f4364f7c3d40c5eee0a345e47fb1f6b7",
+    "mode": "positive-repeat-exponential-1-verify_native_exponential_deep_resonances",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"counts\": {\n    \"centered\": 7,\n    \"deep_selector\": 48,\n    \"finite_cycle_mgf\": 140,\n    \"native_weyl\": 164,\n    \"ordered_moments\": 700,\n    \"radian_mass\": 48,\n    \"shallow_selector\": 24,\n    \"strict_jensen\": 140,\n    \"strip_tail\": 64,\n    \"wrong_tail\": 64\n  },\n  \"native_bare\": [\n    {\n      \"cycles\": 11,\n      \"n\": 11,\n      \"stats\": {\n        \"centered\": {\n          \"abs_deep_mass_per_n\": 0.04782672219613177,\n          \"mass_per_n\": 0.09396856951203887,\n          \"max\": 0.5260939441574495\n        },\n        \"raw\": {\n          \"abs_deep_mass_per_n\": 0.9616309034415736,\n          \"mass_per_n\": 1.16457397855765,\n          \"max\": 0.6931481830499057\n        }\n      }\n    },\n    {\n      \"cycles\": 51,\n      \"n\": 21,\n      \"stats\": {\n        \"centered\": {\n          \"abs_deep_mass_per_n\": 0.028675019159731245,\n          \"mass_per_n\": 0.12516956835293916,\n          \"max\": 0.6021754023543562\n        },\n        \"raw\": {\n          \"abs_deep_mass_per_n\": 0.06283160972110008,\n          \"mass_per_n\": 1.1644810890539097,\n          \"max\": 0.693147180560096\n        }\n      }\n    },\n    {\n      \"cycles\": 337,\n      \"n\": 41,\n      \"stats\": {\n        \"centered\": {\n          \"abs_deep_mass_per_n\": 0.366358941910373,\n          \"mass_per_n\": 0.14364666663334885,\n          \"max\": 0.6455191315706917\n        },\n        \"raw\": {\n          \"abs_deep_mass_per_n\": 0.5472821795052377,\n          \"mass_per_n\": 1.1644810529305354,\n          \"max\": 0.6931471805599464\n        }\n      }\n    },\n    {\n      \"cycles\": 113,\n      \"n\": 65,\n      \"stats\": {\n        \"centered\": {\n          \"abs_deep_mass_per_n\": 0.010197566631763308,\n          \"mass_per_n\": 0.15116090390165013,\n          \"max\": 0.662841831064615\n        },\n        \"raw\": {\n          \"abs_deep_mass_per_n\": 0.010663802777845288,\n          \"mass_per_n\": 1.1644810529300236,\n          \"max\": 0.6931471805599437\n        }\n      }\n    },\n    {\n      \"cycles\": 81,\n      \"n\": 81,\n      \"stats\": {\n        \"centered\": {\n          \"abs_deep_mass_per_n\": 0.008256243548589953,\n          \"mass_per_n\": 0.15374292765853442,\n          \"max\": 0.6687557274357862\n        },\n        \"raw\": {\n          \"abs_deep_mass_per_n\": 0.008557372599505498,\n          \"mass_per_n\": 1.1644810529300247,\n          \"max\": 0.6931471805599453\n        }\n      }\n    },\n    {\n      \"cycles\": 121,\n      \"n\": 121,\n      \"stats\": {\n        \"centered\": {\n          \"abs_deep_mass_per_n\": 0.0055930030643327995,\n          \"mass_per_n\": 0.15724813456826214,\n          \"max\": 0.6767533707842688\n        },\n        \"raw\": {\n          \"abs_deep_mass_per_n\": 0.005728489095536737,\n          \"mass_per_n\": 1.1644810529300245,\n          \"max\": 0.6931471805599452\n        }\n      }\n    },\n    {\n      \"cycles\": 597,\n      \"n\": 201,\n      \"stats\": {\n        \"centered\": {\n          \"abs_deep_mass_per_n\": 0.0033992343760061374,\n          \"mass_per_n\": 0.16010505637511885,\n          \"max\": 0.6832461095772336\n        },\n        \"raw\": {\n          \"abs_deep_mass_per_n\": 0.003448493435621618,\n          \"mass_per_n\": 1.164481052930025,\n          \"max\": 0.6931471805599453\n        }\n      }\n    }\n  ],\n  \"scope\": \"Actual periodized finite Gaussian contact with bare physical cat comparator; independent strip integrals/guards. Nonzero fixed kick asymptotic is proved analytically not extrapolated.\",\n  \"status\": \"PASS\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2520",
+    "path": "evidence/research/neumann_factorial_diffusion_control_2518_2525_20261230/packets/exponential-1-verify_native_exponential_deep_resonances-original-verify_native_exponential_deep_resonances.py.txt",
+    "sha256": "f26c0f0d93dac2ae69c4b7743ef30c50f4364f7c3d40c5eee0a345e47fb1f6b7",
+    "mode": "original-normal-exponential-1-verify_native_exponential_deep_resonances",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"counts\": {\n    \"centered\": 7,\n    \"deep_selector\": 48,\n    \"finite_cycle_mgf\": 140,\n    \"native_weyl\": 164,\n    \"ordered_moments\": 700,\n    \"radian_mass\": 48,\n    \"shallow_selector\": 24,\n    \"strict_jensen\": 140,\n    \"strip_tail\": 64,\n    \"wrong_tail\": 64\n  },\n  \"native_bare\": [\n    {\n      \"cycles\": 11,\n      \"n\": 11,\n      \"stats\": {\n        \"centered\": {\n          \"abs_deep_mass_per_n\": 0.04782672219613177,\n          \"mass_per_n\": 0.09396856951203887,\n          \"max\": 0.5260939441574495\n        },\n        \"raw\": {\n          \"abs_deep_mass_per_n\": 0.9616309034415736,\n          \"mass_per_n\": 1.16457397855765,\n          \"max\": 0.6931481830499057\n        }\n      }\n    },\n    {\n      \"cycles\": 51,\n      \"n\": 21,\n      \"stats\": {\n        \"centered\": {\n          \"abs_deep_mass_per_n\": 0.028675019159731245,\n          \"mass_per_n\": 0.12516956835293916,\n          \"max\": 0.6021754023543562\n        },\n        \"raw\": {\n          \"abs_deep_mass_per_n\": 0.06283160972110008,\n          \"mass_per_n\": 1.1644810890539097,\n          \"max\": 0.693147180560096\n        }\n      }\n    },\n    {\n      \"cycles\": 337,\n      \"n\": 41,\n      \"stats\": {\n        \"centered\": {\n          \"abs_deep_mass_per_n\": 0.366358941910373,\n          \"mass_per_n\": 0.14364666663334885,\n          \"max\": 0.6455191315706917\n        },\n        \"raw\": {\n          \"abs_deep_mass_per_n\": 0.5472821795052377,\n          \"mass_per_n\": 1.1644810529305354,\n          \"max\": 0.6931471805599464\n        }\n      }\n    },\n    {\n      \"cycles\": 113,\n      \"n\": 65,\n      \"stats\": {\n        \"centered\": {\n          \"abs_deep_mass_per_n\": 0.010197566631763308,\n          \"mass_per_n\": 0.15116090390165013,\n          \"max\": 0.662841831064615\n        },\n        \"raw\": {\n          \"abs_deep_mass_per_n\": 0.010663802777845288,\n          \"mass_per_n\": 1.1644810529300236,\n          \"max\": 0.6931471805599437\n        }\n      }\n    },\n    {\n      \"cycles\": 81,\n      \"n\": 81,\n      \"stats\": {\n        \"centered\": {\n          \"abs_deep_mass_per_n\": 0.008256243548589953,\n          \"mass_per_n\": 0.15374292765853442,\n          \"max\": 0.6687557274357862\n        },\n        \"raw\": {\n          \"abs_deep_mass_per_n\": 0.008557372599505498,\n          \"mass_per_n\": 1.1644810529300247,\n          \"max\": 0.6931471805599453\n        }\n      }\n    },\n    {\n      \"cycles\": 121,\n      \"n\": 121,\n      \"stats\": {\n        \"centered\": {\n          \"abs_deep_mass_per_n\": 0.0055930030643327995,\n          \"mass_per_n\": 0.15724813456826214,\n          \"max\": 0.6767533707842688\n        },\n        \"raw\": {\n          \"abs_deep_mass_per_n\": 0.005728489095536737,\n          \"mass_per_n\": 1.1644810529300245,\n          \"max\": 0.6931471805599452\n        }\n      }\n    },\n    {\n      \"cycles\": 597,\n      \"n\": 201,\n      \"stats\": {\n        \"centered\": {\n          \"abs_deep_mass_per_n\": 0.0033992343760061374,\n          \"mass_per_n\": 0.16010505637511885,\n          \"max\": 0.6832461095772336\n        },\n        \"raw\": {\n          \"abs_deep_mass_per_n\": 0.003448493435621618,\n          \"mass_per_n\": 1.164481052930025,\n          \"max\": 0.6931471805599453\n        }\n      }\n    }\n  ],\n  \"scope\": \"Actual periodized finite Gaussian contact with bare physical cat comparator; independent strip integrals/guards. Nonzero fixed kick asymptotic is proved analytically not extrapolated.\",\n  \"status\": \"PASS\"\n}\n",
+    "stderr": "",
+    "executed_original_sha256": "f26c0f0d93dac2ae69c4b7743ef30c50f4364f7c3d40c5eee0a345e47fb1f6b7"
+  },
+  {
+    "claim": "BGS-TRACE-2520",
+    "path": "computations/verification/verify_native_exponential_deep_resonances.py",
+    "sha256": "f26c0f0d93dac2ae69c4b7743ef30c50f4364f7c3d40c5eee0a345e47fb1f6b7",
+    "mode": "optimizer-refusal-exponential-1-verify_native_exponential_deep_resonances-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_exponential_deep_resonances.py\", line 5, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2520",
+    "path": "computations/verification/verify_native_exponential_deep_resonances.py",
+    "sha256": "f26c0f0d93dac2ae69c4b7743ef30c50f4364f7c3d40c5eee0a345e47fb1f6b7",
+    "mode": "optimizer-refusal-exponential-1-verify_native_exponential_deep_resonances-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_exponential_deep_resonances.py\", line 5, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2520",
+    "path": "computations/verification/verify_native_exponential_deep_resonances.py",
+    "sha256": "f26c0f0d93dac2ae69c4b7743ef30c50f4364f7c3d40c5eee0a345e47fb1f6b7",
+    "mode": "optimizer-refusal-exponential-1-verify_native_exponential_deep_resonances-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_exponential_deep_resonances.py\", line 5, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2520",
+    "path": "computations/verification/verify_native_exponential_deep_resonances.py",
+    "sha256": "f26c0f0d93dac2ae69c4b7743ef30c50f4364f7c3d40c5eee0a345e47fb1f6b7",
+    "mode": "optimizer-refusal-exponential-1-verify_native_exponential_deep_resonances-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_exponential_deep_resonances.py\", line 5, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2520",
+    "path": "formalization/Bgs/NativeExponentialDissipationAngularFinite.lean",
+    "sha256": "a3cde0c928cf9b7192880db3361103ee8aba8ba872d54fa11d1a27bcab049ce6",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2520",
+    "path": "formalization/Bgs/NativeExponentialDissipationAngularFinite.lean",
+    "sha256": "a3cde0c928cf9b7192880db3361103ee8aba8ba872d54fa11d1a27bcab049ce6",
+    "mode": "lean-axiom-probe",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'BGS.NativeExponentialDissipationAngularFinite.catWeylCoordinate' does not depend on any axioms\n'BGS.NativeExponentialDissipationAngularFinite.centeredEvenPower' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'BGS.NativeExponentialDissipationAngularFinite.convexPair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeExponentialDissipationAngularFinite.factorialGuard' does not depend on any axioms\n'BGS.NativeExponentialDissipationAngularFinite.firstLastCount' depends on axioms: [propext, Quot.sound]\n'BGS.NativeExponentialDissipationAngularFinite.hyperbolicShift' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'BGS.NativeExponentialDissipationAngularFinite.occupationEndpoints' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'BGS.NativeExponentialDissipationAngularFinite.radialConjugateGeometry' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'BGS.NativeExponentialDissipationAngularFinite.severeTailUnits' does not depend on any axioms\n'BGS.NativeExponentialDissipationAngularFinite.smoothBoundaryUnion' does not depend on any axioms\n'BGS.NativeExponentialDissipationAngularFinite.twoInsertions' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": "",
+    "exact_appended_probe": "#print axioms BGS.NativeExponentialDissipationAngularFinite.catWeylCoordinate\n#print axioms BGS.NativeExponentialDissipationAngularFinite.centeredEvenPower\n#print axioms BGS.NativeExponentialDissipationAngularFinite.convexPair\n#print axioms BGS.NativeExponentialDissipationAngularFinite.factorialGuard\n#print axioms BGS.NativeExponentialDissipationAngularFinite.firstLastCount\n#print axioms BGS.NativeExponentialDissipationAngularFinite.hyperbolicShift\n#print axioms BGS.NativeExponentialDissipationAngularFinite.occupationEndpoints\n#print axioms BGS.NativeExponentialDissipationAngularFinite.radialConjugateGeometry\n#print axioms BGS.NativeExponentialDissipationAngularFinite.severeTailUnits\n#print axioms BGS.NativeExponentialDissipationAngularFinite.smoothBoundaryUnion\n#print axioms BGS.NativeExponentialDissipationAngularFinite.twoInsertions\n",
+    "probe_sha256": "6bba7703bebfc6399da9bcf89b51ce809f2a45e754d372077af0ef938e18cc5c"
+  }
+]
