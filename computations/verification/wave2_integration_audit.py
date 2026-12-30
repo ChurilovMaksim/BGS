@@ -176,6 +176,8 @@ def check_external_epoch(root, epoch):
     allowed.add('EXT-VV-2009-CAROUSEL-TERMINAL')
     allowed.add('EXT-CEPA-LEPINGLE-2001-CIRCULAR-STRONG')
     allowed.add('EXT-FAURE-TSUJII-2013-FIXED-MODE')
+    allowed.add('EXT-TRACY-WIDOM-1994-FINITE-HERMITE-PROJECTION')
+    allowed.add('EXT-LEVY-MAIDA-2011-NORMALIZED-UNITARY-BROWNIAN')
     allowed.add('EXT-BREZIN-HIKAMI-1998-FINITE-EXTERNAL-SOURCE')
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
@@ -286,6 +288,10 @@ def check_external_epoch(root, epoch):
     require(hashlib.sha256(json.dumps(new_contract,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()=='be87c1593f54cf014eaf180046713933cc1d0930787ea6a45b707117c3ab93c0','newly admitted exact narrow contract differs: EXT-CEPA-LEPINGLE-2001-CIRCULAR-STRONG')
     new_contract={name:value for name,value in active['EXT-BREZIN-HIKAMI-1998-FINITE-EXTERNAL-SOURCE'].items() if name!='metadata_audit'}
     require(hashlib.sha256(json.dumps(new_contract,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()=='fe9fe1117959daf4a48b3e6ad8da7e5bd0aee9d6510acb79a5e5a1da6dddb803','newly admitted exact narrow contract differs: EXT-BREZIN-HIKAMI-1998-FINITE-EXTERNAL-SOURCE')
+    new_contract={name:value for name,value in active['EXT-LEVY-MAIDA-2011-NORMALIZED-UNITARY-BROWNIAN'].items() if name!='metadata_audit'}
+    require(hashlib.sha256(json.dumps(new_contract,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()=='682dd999ca6f163e80d5e7a1135c1b433b8f4043b3d7e7c2017b90f65489ab04','newly admitted exact narrow contract differs: EXT-LEVY-MAIDA-2011-NORMALIZED-UNITARY-BROWNIAN')
+    new_contract={name:value for name,value in active['EXT-TRACY-WIDOM-1994-FINITE-HERMITE-PROJECTION'].items() if name!='metadata_audit'}
+    require(hashlib.sha256(json.dumps(new_contract,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()=='da59013b18e80064f47c6a4bedde9d131c0e209e3e7188d2b001f4e0b4bdfb01','newly admitted exact narrow contract differs: EXT-TRACY-WIDOM-1994-FINITE-HERMITE-PROJECTION')
     amended={}
     for row in external_amendments(root):
         require(isinstance(row,dict) and

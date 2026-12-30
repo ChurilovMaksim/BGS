@@ -1,0 +1,89 @@
+{
+  "scope": "Exact original evidence files retained; explicit AST-equivalent assert to RuntimeError guards and canonical same-directory verifier import; no mathematical predicate or numerical computation changed.",
+  "adaptations": [
+    {
+      "tag": "reciprocal-1-verify_reciprocal_clock_heat",
+      "original": "evidence/research/neumann_reviewed_frontier_2493_2498_20261230/packets/reciprocal-1-verify_reciprocal_clock_heat-original-verify_reciprocal_clock_heat.py.txt",
+      "original_sha256": "f23a5860050261f730e99a485326382895b970284c90612e9e84adb55d8a8cf2",
+      "maintained": "computations/verification/verify_reciprocal_clock_heat.py",
+      "maintained_sha256": "eb421dd52ca8d341b1916d4b7bebed40dc3ff5c82c357d5601e617da1faa70ec",
+      "kind": "guarded",
+      "changes": [
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "alllevel-1-verify_native_all_level_gaussian_echo",
+      "original": "evidence/research/neumann_reviewed_frontier_2493_2498_20261230/packets/alllevel-1-verify_native_all_level_gaussian_echo-original-verify_native_all_level_gaussian_echo.py.txt",
+      "original_sha256": "2ffaab95ed32d73c7d521fe1fe4f33796405ddf992e70c7bdaee9665a262e590",
+      "maintained": "computations/verification/verify_native_all_level_gaussian_echo.py",
+      "maintained_sha256": "2ffaab95ed32d73c7d521fe1fe4f33796405ddf992e70c7bdaee9665a262e590",
+      "kind": "guarded",
+      "changes": []
+    },
+    {
+      "tag": "palm-1-verify_sharp_backward_heat",
+      "original": "evidence/research/neumann_reviewed_frontier_2493_2498_20261230/packets/palm-1-verify_sharp_backward_heat-original-verify_sharp_backward_heat.py.txt",
+      "original_sha256": "565ee74caf8ca073f2ce01e42f0f54142d816c71ea17ee3ea1215f60edcf649c",
+      "maintained": "computations/verification/verify_sharp_backward_heat.py",
+      "maintained_sha256": "50bdae123fa87be5feb937bc26df5bff9a179edc2b908753c80340ad6d1ef2a9",
+      "kind": "guarded",
+      "changes": [
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "filter-1-verify_signed_compact_heat_filter",
+      "original": "evidence/research/neumann_reviewed_frontier_2493_2498_20261230/packets/filter-1-verify_signed_compact_heat_filter-original-verify_signed_compact_heat_filter.py.txt",
+      "original_sha256": "844cf8ca0ce95a623f9d34c3afee1336a2d5e0b0bd833e1e10e58125f514ef80",
+      "maintained": "computations/verification/verify_signed_compact_heat_filter.py",
+      "maintained_sha256": "844cf8ca0ce95a623f9d34c3afee1336a2d5e0b0bd833e1e10e58125f514ef80",
+      "kind": "guarded",
+      "changes": []
+    },
+    {
+      "tag": "erasure-1-replay_short_return",
+      "original": "evidence/research/neumann_reviewed_frontier_2493_2498_20261230/packets/erasure-1-replay_short_return-original-replay_short_return.py.txt",
+      "original_sha256": "606dc06fe116b2f7dca961b80de4d4483f92139dd26751cd7f6b7ee830d113f4",
+      "maintained": "computations/verification/verify_replay_short_return.py",
+      "maintained_sha256": "2c4e1000a2ee537965999f5bfa5429a4d49445801debabec76c794abcaaaa7ac",
+      "kind": "explicit",
+      "changes": [
+        {
+          "kind": "assert_AST_to_explicit_runtime_error",
+          "count": 7,
+          "original_bytes_retained": true
+        },
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "erasure-2-verify_async_gabor_contacts",
+      "original": "evidence/research/neumann_reviewed_frontier_2493_2498_20261230/packets/erasure-2-verify_async_gabor_contacts-original-verify_async_gabor_contacts.py.txt",
+      "original_sha256": "8ce6a1e4451f0981bde884d7577cc2e0f00a3bedb1964918e324bb428c8c482d",
+      "maintained": "computations/verification/verify_async_gabor_contacts.py",
+      "maintained_sha256": "1b7cb3bf90a22de9ec7781affe2d3ec50e3d0449018d27a8bdb22c3dd7e3091c",
+      "kind": "guarded",
+      "changes": [
+        {
+          "kind": "optimizer_refusal"
+        }
+      ]
+    },
+    {
+      "tag": "return-1-verify_native_full_relative_aperture_return",
+      "original": "evidence/research/neumann_reviewed_frontier_2493_2498_20261230/packets/return-1-verify_native_full_relative_aperture_return-original-verify_native_full_relative_aperture_return.py.txt",
+      "original_sha256": "4e9197c4337a00d329c4b79dcfdad765dedfc0df24be05ffa8aaa7d2bb4a80c5",
+      "maintained": "computations/verification/verify_native_full_relative_aperture_return.py",
+      "maintained_sha256": "4e9197c4337a00d329c4b79dcfdad765dedfc0df24be05ffa8aaa7d2bb4a80c5",
+      "kind": "guarded",
+      "changes": []
+    }
+  ]
+}

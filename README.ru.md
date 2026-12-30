@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2429 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2492.**
-Доказано в заявленном объёме: 2358; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2435 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2498.**
+Доказано в заявленном объёме: 2364; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,12 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2498](mathematics/fixed-map/registration_trace_2498.md) | Full untwirled native relative-aperture return and critical-code escape at all admissible apertures | proved |
+| [BGS-TRACE-2497](mathematics/fixed-map/registration_trace_2497.md) | Clock-averaged erasure of prespecified asynchronous contact graphs in exact native Gabor pair words | proved |
+| [BGS-TRACE-2496](mathematics/fixed-map/registration_trace_2496.md) | Superexponential conditioning barrier for universal compact-band signed heat filters | proved |
+| [BGS-TRACE-2495](mathematics/fixed-map/registration_trace_2495.md) | Sharp mass-transport threshold for backward circular Dyson overcrowding | proved |
+| [BGS-TRACE-2494](mathematics/fixed-map/registration_trace_2494.md) | All-level native Gaussian coherence dichotomy and thermal aperture ladder | proved |
+| [BGS-TRACE-2493](mathematics/fixed-map/registration_trace_2493.md) | Universal reciprocal-clock heat cancellation and positive Green tomography | proved |
 | [BGS-TRACE-2492](mathematics/fixed-map/registration_trace_2492.md) | Actual W6 Schur-projected matched evaluation for the heated finite multi-ratio frame | proved |
 | [BGS-TRACE-2491](mathematics/fixed-map/registration_trace_2491.md) | Dimension-free pointwise compact-band energy cap at positive microscopic heat | proved |
 | [BGS-TRACE-2490](mathematics/fixed-map/registration_trace_2490.md) | Fixed microscopic circular Dyson heat defines a continuous semigroup on realizable common-root weak laws | proved |
@@ -138,12 +144,6 @@ $$
 | [BGS-TRACE-2485](mathematics/fixed-map/registration_trace_2485.md) | Exact fixed-microscopic heat lower-calendar signed feedback and conditional sign reversal | proved |
 | [BGS-TRACE-2484](mathematics/fixed-map/registration_trace_2484.md) | Actual coherent Planck-neighbor degree deletion in selected signed distinct-primitive complement | proved |
 | [BGS-TRACE-2483](mathematics/fixed-map/registration_trace_2483.md) | Actual Gaussian cyclic-seed depth Gram budgets and adaptive backward endpoint criterion | proved |
-| [BGS-TRACE-2482](mathematics/fixed-map/registration_trace_2482.md) | Uniform wide positive-ratio heat stability and invariant ergodic intensity | proved |
-| [BGS-TRACE-2481](mathematics/fixed-map/registration_trace_2481.md) | Actual fixed-difference critical coherent cross echo, all-long average and logarithmic uniform rate | proved |
-| [BGS-TRACE-2480](mathematics/fixed-map/registration_trace_2480.md) | Fixed positive microscopic Dyson-time retrospective Sine₂, controlled common-target injectivity and backward count-moment transfer | proved |
-| [BGS-TRACE-2479](mathematics/fixed-map/registration_trace_2479.md) | Exact flux-continuous positive Gaussian relative Weyl mark and critical all-clock interlevel correlation | proved |
-| [BGS-TRACE-2478](mathematics/fixed-map/registration_trace_2478.md) | Deterministic CMV signed block quadrature and beta-two terminal floor closure | proved |
-| [BGS-TRACE-2477](mathematics/fixed-map/registration_trace_2477.md) | Uniform microscopic Dyson noise removal and exact balanced complete positive-ratio dual hierarchy | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

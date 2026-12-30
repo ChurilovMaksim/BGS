@@ -1,0 +1,174 @@
+[
+  {
+    "claim": "BGS-TRACE-2497",
+    "path": "computations/verification/verify_replay_short_return.py",
+    "sha256": "2c4e1000a2ee537965999f5bfa5429a4d49445801debabec76c794abcaaaa7ac",
+    "mode": "positive-normal-erasure-1-replay_short_return",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"strict_sum_rational_upper\": \"280451493369/282493400000\",\n  \"decimal\": 0.9927718430554484,\n  \"cone_margin\": 5.8274162001,\n  \"finite_memory_checks\": 57,\n  \"max_identity_error\": 3.885780586188048e-16\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2497",
+    "path": "computations/verification/verify_replay_short_return.py",
+    "sha256": "2c4e1000a2ee537965999f5bfa5429a4d49445801debabec76c794abcaaaa7ac",
+    "mode": "positive-repeat-erasure-1-replay_short_return",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"strict_sum_rational_upper\": \"280451493369/282493400000\",\n  \"decimal\": 0.9927718430554484,\n  \"cone_margin\": 5.8274162001,\n  \"finite_memory_checks\": 57,\n  \"max_identity_error\": 3.885780586188048e-16\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2497",
+    "path": "evidence/research/neumann_reviewed_frontier_2493_2498_20261230/packets/erasure-1-replay_short_return-original-replay_short_return.py.txt",
+    "sha256": "606dc06fe116b2f7dca961b80de4d4483f92139dd26751cd7f6b7ee830d113f4",
+    "mode": "original-normal-erasure-1-replay_short_return",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"strict_sum_rational_upper\": \"280451493369/282493400000\",\n  \"decimal\": 0.9927718430554484,\n  \"cone_margin\": 5.8274162001,\n  \"finite_memory_checks\": 57,\n  \"max_identity_error\": 3.885780586188048e-16\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2497",
+    "path": "computations/verification/verify_replay_short_return.py",
+    "sha256": "2c4e1000a2ee537965999f5bfa5429a4d49445801debabec76c794abcaaaa7ac",
+    "mode": "optimizer-refusal-erasure-1-replay_short_return-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_short_return.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2497",
+    "path": "computations/verification/verify_replay_short_return.py",
+    "sha256": "2c4e1000a2ee537965999f5bfa5429a4d49445801debabec76c794abcaaaa7ac",
+    "mode": "optimizer-refusal-erasure-1-replay_short_return-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_short_return.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2497",
+    "path": "computations/verification/verify_replay_short_return.py",
+    "sha256": "2c4e1000a2ee537965999f5bfa5429a4d49445801debabec76c794abcaaaa7ac",
+    "mode": "optimizer-refusal-erasure-1-replay_short_return-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_short_return.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2497",
+    "path": "computations/verification/verify_replay_short_return.py",
+    "sha256": "2c4e1000a2ee537965999f5bfa5429a4d49445801debabec76c794abcaaaa7ac",
+    "mode": "optimizer-refusal-erasure-1-replay_short_return-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_replay_short_return.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2497",
+    "path": "computations/verification/verify_async_gabor_contacts.py",
+    "sha256": "1b7cb3bf90a22de9ec7781affe2d3ec50e3d0449018d27a8bdb22c3dd7e3091c",
+    "mode": "positive-normal-erasure-2-verify_async_gabor_contacts",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"status\": \"finite constituent checks, not asymptotic BGS\",\n  \"checks\": {\n    \"Fourier-positive-definite\": 72,\n    \"Frobenius-normalization\": 156,\n    \"all-shore-collapse-vs-brute\": 330,\n    \"all-temporal-topologies\": 330,\n    \"asynchronous-matching-operator\": 186,\n    \"chronological-gap-kernel\": 672,\n    \"circular-gap-exact-count\": 505,\n    \"complete-inclusion-exclusion\": 30,\n    \"doubly-stochastic\": 156,\n    \"fourth-positive-operator\": 156,\n    \"gap-probability-cap\": 505,\n    \"identity-counterexample\": 4,\n    \"long-return-control\": 4,\n    \"nonsimple-component\": 144,\n    \"overlap-actually-tested\": 18,\n    \"second-positive-operator\": 156,\n    \"singleton-return\": 270,\n    \"temporal-overlap-schur-rows\": 330,\n    \"tight\": 12,\n    \"trace-one\": 12,\n    \"two-gap-average\": 402,\n    \"unmarked-trace\": 12,\n    \"wrong-permutation-negative\": 2\n  },\n  \"total\": 4464\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2497",
+    "path": "computations/verification/verify_async_gabor_contacts.py",
+    "sha256": "1b7cb3bf90a22de9ec7781affe2d3ec50e3d0449018d27a8bdb22c3dd7e3091c",
+    "mode": "positive-repeat-erasure-2-verify_async_gabor_contacts",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"status\": \"finite constituent checks, not asymptotic BGS\",\n  \"checks\": {\n    \"Fourier-positive-definite\": 72,\n    \"Frobenius-normalization\": 156,\n    \"all-shore-collapse-vs-brute\": 330,\n    \"all-temporal-topologies\": 330,\n    \"asynchronous-matching-operator\": 186,\n    \"chronological-gap-kernel\": 672,\n    \"circular-gap-exact-count\": 505,\n    \"complete-inclusion-exclusion\": 30,\n    \"doubly-stochastic\": 156,\n    \"fourth-positive-operator\": 156,\n    \"gap-probability-cap\": 505,\n    \"identity-counterexample\": 4,\n    \"long-return-control\": 4,\n    \"nonsimple-component\": 144,\n    \"overlap-actually-tested\": 18,\n    \"second-positive-operator\": 156,\n    \"singleton-return\": 270,\n    \"temporal-overlap-schur-rows\": 330,\n    \"tight\": 12,\n    \"trace-one\": 12,\n    \"two-gap-average\": 402,\n    \"unmarked-trace\": 12,\n    \"wrong-permutation-negative\": 2\n  },\n  \"total\": 4464\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2497",
+    "path": "evidence/research/neumann_reviewed_frontier_2493_2498_20261230/packets/erasure-2-verify_async_gabor_contacts-original-verify_async_gabor_contacts.py.txt",
+    "sha256": "8ce6a1e4451f0981bde884d7577cc2e0f00a3bedb1964918e324bb428c8c482d",
+    "mode": "original-normal-erasure-2-verify_async_gabor_contacts",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"status\": \"finite constituent checks, not asymptotic BGS\",\n  \"checks\": {\n    \"Fourier-positive-definite\": 72,\n    \"Frobenius-normalization\": 156,\n    \"all-shore-collapse-vs-brute\": 330,\n    \"all-temporal-topologies\": 330,\n    \"asynchronous-matching-operator\": 186,\n    \"chronological-gap-kernel\": 672,\n    \"circular-gap-exact-count\": 505,\n    \"complete-inclusion-exclusion\": 30,\n    \"doubly-stochastic\": 156,\n    \"fourth-positive-operator\": 156,\n    \"gap-probability-cap\": 505,\n    \"identity-counterexample\": 4,\n    \"long-return-control\": 4,\n    \"nonsimple-component\": 144,\n    \"overlap-actually-tested\": 18,\n    \"second-positive-operator\": 156,\n    \"singleton-return\": 270,\n    \"temporal-overlap-schur-rows\": 330,\n    \"tight\": 12,\n    \"trace-one\": 12,\n    \"two-gap-average\": 402,\n    \"unmarked-trace\": 12,\n    \"wrong-permutation-negative\": 2\n  },\n  \"total\": 4464\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2497",
+    "path": "computations/verification/verify_async_gabor_contacts.py",
+    "sha256": "1b7cb3bf90a22de9ec7781affe2d3ec50e3d0449018d27a8bdb22c3dd7e3091c",
+    "mode": "optimizer-refusal-erasure-2-verify_async_gabor_contacts-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_async_gabor_contacts.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2497",
+    "path": "computations/verification/verify_async_gabor_contacts.py",
+    "sha256": "1b7cb3bf90a22de9ec7781affe2d3ec50e3d0449018d27a8bdb22c3dd7e3091c",
+    "mode": "optimizer-refusal-erasure-2-verify_async_gabor_contacts-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_async_gabor_contacts.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2497",
+    "path": "computations/verification/verify_async_gabor_contacts.py",
+    "sha256": "1b7cb3bf90a22de9ec7781affe2d3ec50e3d0449018d27a8bdb22c3dd7e3091c",
+    "mode": "optimizer-refusal-erasure-2-verify_async_gabor_contacts-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_async_gabor_contacts.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2497",
+    "path": "computations/verification/verify_async_gabor_contacts.py",
+    "sha256": "1b7cb3bf90a22de9ec7781affe2d3ec50e3d0449018d27a8bdb22c3dd7e3091c",
+    "mode": "optimizer-refusal-erasure-2-verify_async_gabor_contacts-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_async_gabor_contacts.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2497",
+    "path": "formalization/Bgs/ShortReturnFinite.lean",
+    "sha256": "efb40144bf8d70364cd48428632c5cff69244411b179b738d6d3b92ed966a8e6",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2497",
+    "path": "formalization/Bgs/ShortReturnFinite.lean",
+    "sha256": "efb40144bf8d70364cd48428632c5cff69244411b179b738d6d3b92ed966a8e6",
+    "mode": "lean-axiom-probe",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'root_two_upper' does not depend on any axioms\n'root_l_lower' does not depend on any axioms\n'overlap_crude_lower' does not depend on any axioms\n'overlap_precise_upper' does not depend on any axioms\n'strict_sum_rational' does not depend on any axioms\n'cone_expansion_margin' does not depend on any axioms\n",
+    "stderr": "",
+    "exact_appended_probe": "#print axioms root_two_upper\n#print axioms root_l_lower\n#print axioms overlap_crude_lower\n#print axioms overlap_precise_upper\n#print axioms strict_sum_rational\n#print axioms cone_expansion_margin\n",
+    "probe_sha256": "81080d68d1f0c88a2fd8aeebacc44b03099c1cdfee5b647c4523b6fa8185135a"
+  },
+  {
+    "claim": "BGS-TRACE-2497",
+    "path": "formalization/Bgs/NativeAsyncGaborContactFinite.lean",
+    "sha256": "920604caa8938f3dbfd66bc0d75001a7bac65fe39388a52675a182d1c7408de6",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.NativeAsyncGaborContactFinite.sumScale' depends on axioms: [propext]\n'Bgs.NativeAsyncGaborContactFinite.signedComplement' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeAsyncGaborContactFinite.finiteBipartiteSingleton' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeAsyncGaborContactFinite.overlapExcess' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeAsyncGaborContactFinite.packetFrobeniusScaling' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeAsyncGaborContactFinite.twoShoreAbsSquare' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeAsyncGaborContactFinite.fourGapAmgm' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeAsyncGaborContactFinite.twoGapSquareIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeAsyncGaborContactFinite.rootedGapsEight' does not depend on any axioms\n'Bgs.NativeAsyncGaborContactFinite.sharedEndpointNotMatching' does not depend on any axioms\n",
+    "stderr": ""
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2496",
+    "path": "computations/verification/verify_signed_compact_heat_filter.py",
+    "sha256": "844cf8ca0ce95a623f9d34c3afee1336a2d5e0b0bd833e1e10e58125f514ef80",
+    "mode": "positive-normal-filter-1-verify_signed_compact_heat_filter",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"checks\": {\"adverse\": 123, \"binomial_remainder\": 1053, \"exterior_count\": 3659, \"lagrange\": 2890, \"lower_block\": 3659, \"rational_filter\": 618}, \"scope\": \"Exact finite algebra only; no analytic asymptotic formalization.\", \"total\": 12002}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2496",
+    "path": "computations/verification/verify_signed_compact_heat_filter.py",
+    "sha256": "844cf8ca0ce95a623f9d34c3afee1336a2d5e0b0bd833e1e10e58125f514ef80",
+    "mode": "positive-repeat-filter-1-verify_signed_compact_heat_filter",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"checks\": {\"adverse\": 123, \"binomial_remainder\": 1053, \"exterior_count\": 3659, \"lagrange\": 2890, \"lower_block\": 3659, \"rational_filter\": 618}, \"scope\": \"Exact finite algebra only; no analytic asymptotic formalization.\", \"total\": 12002}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2496",
+    "path": "evidence/research/neumann_reviewed_frontier_2493_2498_20261230/packets/filter-1-verify_signed_compact_heat_filter-original-verify_signed_compact_heat_filter.py.txt",
+    "sha256": "844cf8ca0ce95a623f9d34c3afee1336a2d5e0b0bd833e1e10e58125f514ef80",
+    "mode": "original-normal-filter-1-verify_signed_compact_heat_filter",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"checks\": {\"adverse\": 123, \"binomial_remainder\": 1053, \"exterior_count\": 3659, \"lagrange\": 2890, \"lower_block\": 3659, \"rational_filter\": 618}, \"scope\": \"Exact finite algebra only; no analytic asymptotic formalization.\", \"total\": 12002}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2496",
+    "path": "computations/verification/verify_signed_compact_heat_filter.py",
+    "sha256": "844cf8ca0ce95a623f9d34c3afee1336a2d5e0b0bd833e1e10e58125f514ef80",
+    "mode": "optimizer-refusal-filter-1-verify_signed_compact_heat_filter-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_signed_compact_heat_filter.py\", line 3, in <module>\n    raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2496",
+    "path": "computations/verification/verify_signed_compact_heat_filter.py",
+    "sha256": "844cf8ca0ce95a623f9d34c3afee1336a2d5e0b0bd833e1e10e58125f514ef80",
+    "mode": "optimizer-refusal-filter-1-verify_signed_compact_heat_filter-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_signed_compact_heat_filter.py\", line 3, in <module>\n    raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2496",
+    "path": "computations/verification/verify_signed_compact_heat_filter.py",
+    "sha256": "844cf8ca0ce95a623f9d34c3afee1336a2d5e0b0bd833e1e10e58125f514ef80",
+    "mode": "optimizer-refusal-filter-1-verify_signed_compact_heat_filter-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_signed_compact_heat_filter.py\", line 3, in <module>\n    raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2496",
+    "path": "computations/verification/verify_signed_compact_heat_filter.py",
+    "sha256": "844cf8ca0ce95a623f9d34c3afee1336a2d5e0b0bd833e1e10e58125f514ef80",
+    "mode": "optimizer-refusal-filter-1-verify_signed_compact_heat_filter-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_signed_compact_heat_filter.py\", line 3, in <module>\n    raise RuntimeError('Run without -O/-OO/PYTHONOPTIMIZE.')\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2496",
+    "path": "formalization/Bgs/SignedCompactHeatFilterFinite.lean",
+    "sha256": "a27aa386062b9eda173747e2c15697999742614a317aec1982eb4fda415c7554",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.SignedCompactHeatFilter.lower_block_count' depends on axioms: [propext, Quot.sound]\n'Bgs.SignedCompactHeatFilter.lower_block_neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.SignedCompactHeatFilter.polynomial_support' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.SignedCompactHeatFilter.full_neighbor_count' depends on axioms: [propext, Quot.sound]\n'Bgs.SignedCompactHeatFilter.exterior_count' depends on axioms: [propext, Quot.sound]\n'Bgs.SignedCompactHeatFilter.grid_last_time_cleared' depends on axioms: [propext]\n'Bgs.SignedCompactHeatFilter.split_tail' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.SignedCompactHeatFilter.signed_filter_factor_zero' depends on axioms: [propext]\n'Bgs.SignedCompactHeatFilter.mass_product' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.SignedCompactHeatFilter.total_variation_product_fn' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.SignedCompactHeatFilter.integral_annihilation' depends on axioms: [propext, Quot.sound]\n",
+    "stderr": ""
+  }
+]

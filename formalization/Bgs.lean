@@ -1667,3 +1667,10 @@ import Bgs.RootGaugeForwardFinite
 import Bgs.NativeUnivalentSubordinationFinite
 import Bgs.MultiRatioFrameFinite
 import Bgs.HeatedPFrameMatchedFinite
+import Bgs.ReciprocalClockHeatFinite
+import Bgs.NativeAllLevelGaussianEchoFinite
+import Bgs.DysonPalmSharpThresholdFinite
+import Bgs.SignedCompactHeatFilterFinite
+import Bgs.ShortReturnFinite
+import Bgs.NativeAsyncGaborContactFinite
+import Bgs.NativeFullRelativeApertureReturnFinite

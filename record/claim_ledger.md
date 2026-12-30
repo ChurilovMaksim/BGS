@@ -1,5 +1,22 @@
 # Claim ledger
 
+## 2026-12-30: Reciprocal heat, sharp thresholds, contact erasure and native aperture returns
+
+**BGS-TRACE-2493 (proved):** [Universal reciprocal-clock heat cancellation and positive Green tomography](../mathematics/fixed-map/registration_trace_2493.md). Exact heat-schedule classification and cancellation of the full unitary second moment for exponentially weighted reciprocal clocks; the exceptional isolated clock is handled separately. Positive integer-copy Green scans read the common-root weak law at fixed Poisson width. The unchanged unheated compact-band signed statistic and native weak Sine₂ limit are not evaluated.
+
+**BGS-TRACE-2494 (proved):** [All-level native Gaussian coherence dichotomy and thermal aperture ladder](../mathematics/fixed-map/registration_trace_2494.md). At all growing original odd level pairs and all admissible positive Gaussian apertures, the translated-window averaged squared coherence, after subtraction of the exact equal-level Bell weight, tends to zero as the averaging duration diverges. The thermal ladder describes the actual relative Gaussian observable; no unmarked form factor or full operator gap follows.
+
+**BGS-TRACE-2495 (proved):** [Sharp mass-transport threshold for backward circular Dyson overcrowding](../mathematics/fixed-map/registration_trace_2495.md). At positive finite microscopic Dyson time, mass-weighted overcrowding transfers backwards with square-root loss. The heated 2p−1 count-moment scale for original p is sharp: deterministic native-short-trace-matching comparators have weak Sine₂ and every subthreshold heated moment uniformly integrable while original p moments diverge. The comparators are not the literal native map.
+
+**BGS-TRACE-2496 (proved):** [Superexponential conditioning barrier for universal compact-band signed heat filters](../mathematics/fixed-map/registration_trace_2496.md). On every fixed narrow super-Heisenberg plateau band and bounded microscopic heat horizon, exact universal signed heat cancellation with prescribed nonzero masses costs total variation exp(Θ(N log N)). Both lower and constructive upper estimates are finite-dimensional and uniform over all unitary starts; they do not exclude nonkinematic native cancellation.
+
+**BGS-TRACE-2497 (proved):** [Clock-averaged erasure of prespecified asynchronous contact graphs in exact native Gabor pair words](../mathematics/fixed-map/registration_trace_2497.md). For prespecified temporal bipartite graphs and row/column-bounded phase-space contact relations on the true signed Gabor pair, the full inclusion-exclusion intersection sum is negligible in the normalized Heisenberg clock band under the stated degree margin. This permits bounded intersection coefficients, not arbitrary trajectory-adaptive graphs or absolute path sums. The native no-contact form factor is not evaluated.
+
+**BGS-TRACE-2498 (proved):** [Full untwirled native relative-aperture return and critical-code escape at all admissible apertures](../mathematics/fixed-map/registration_trace_2498.md). The translated-window mean-square return of the unmeasured actual relative Gaussian observable concentrates on explicit scalar and equal-level Bell budgets for arbitrary growing odd level pairs. The normalized positive critical code return vanishes at unequal levels; no operator-norm control for growing code rank, quantitative full gap, or evaluation of native J₂ follows.
+
+Independent reviews: [evidence/research/neumann_reviewed_frontier_2493_2498_20261230](../evidence/research/neumann_reviewed_frontier_2493_2498_20261230/README.md).
+
+
 ## 2026-12-30: Forward heat, pointwise band and matched hierarchy
 
 **BGS-TRACE-2490 (proved):** [Fixed microscopic circular Dyson heat defines a continuous semigroup on realizable common-root weak laws](../mathematics/fixed-map/registration_trace_2490.md). For arbitrary deterministic spectra or random finite spectra independent of their common uniform root, each fixed positive microscopic circular Dyson time transports converging rooted weak laws continuously, via a clipped finite external-source Gaussian approximation. On realizable laws this defines a strongly continuous semigroup. With TRACE2480, weak Sine₂ before heat is equivalent to weak Sine₂ after any one fixed positive microscopic time. Neither premise is proved for the native spectrum. No pathwise uniqueness, pointwise configuration continuity, unbounded pair UI or native signed remainder is claimed.

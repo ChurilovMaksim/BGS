@@ -1,5 +1,7 @@
 # BGS research brief
 
+Six independently audited results: universal reciprocal heat and tomography; all-level Gaussian coherence; sharp backward count-moment threshold with deterministic comparator; signed heat filter conditioning; native contact erasure; and full untwirled relative-aperture return. The literal fixed-strength weak Sine2 and signed J2 remain open.
+
 Three independently scoped results: a forward common-root weak heat semigroup, a pointwise positive-heat compact-band bound, and a projected matched multi-ratio theorem. Actual fixed-strength Sine2 and signed J2 remain open.
 
 Three independently scoped actual slow-heated separation, exact Poisson/full one-ratio heat and positive moving transport/time-mixture results; literal all-odd common-origin microscopic Sine2 and J2 remain open.
