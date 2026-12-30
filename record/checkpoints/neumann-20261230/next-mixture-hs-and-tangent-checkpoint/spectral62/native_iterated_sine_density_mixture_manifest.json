@@ -1,0 +1,62 @@
+{
+  "analytic_reviews": [
+    "root-audit/native_iterated_conditional_sine_density_mixture_audit.md",
+    "frontier/audit_iterated_mixture.md"
+  ],
+  "author_finite": {
+    "counts": {
+      "complex_stationary_drift": 30,
+      "conjugating_gauge_exact_determinant": 64,
+      "exact_zero_sector_budget": 900,
+      "full_wrapped_horizontal_nonunit": 3090,
+      "full_wrapped_vertical_nonunit": 180,
+      "gauged_crossing_finite": 120,
+      "moving_origin_ergodic_smoothing_lattice": 48,
+      "nonunit_locally_flat_centered_shape": 480,
+      "nonunit_saddle_density": 30,
+      "positive_saddle_height": 30,
+      "unit_budget_alone_cannot_dispose_vacuum": 1,
+      "vacuum_real_but_not_necessarily_zero_drift": 6
+    },
+    "numerical_max_errors": {
+      "complex_stationary_drift": 4.4398078963281407e-16,
+      "conjugating_gauge_exact_determinant": 1.2789769243681803e-13,
+      "nonunit_locally_flat_centered_shape": 0.013299312971257632,
+      "nonunit_saddle_density": 0.022835388250405153
+    },
+    "scope": "finite deterministic mixed-density/vacuum arrays, true stationary and winding controls; no proof of analytic compactness or order of limits",
+    "total": 4979
+  },
+  "direct_dependencies": [
+    "TRACE2482 §2 (8) and (9): invariant component intensity law, fixed microscopic ages including zero; weighted ergodic convergence",
+    "FLOW014 finite arbitrary-start kernel U6–24; normalization microscopic s=θ/(4π²)",
+    "222a6232 (TRACE2542 proposed), good origin/true finite contours, exact kernel confluence and Fredholm comparison"
+  ],
+  "formalization": {
+    "receipt": "spectral62/native_iterated_sine_density_mixture_lean_replay.txt",
+    "scope": "Weighted finite vacuum budget incl arbitrary lists, arbitrary permutation gauge, sign and scale/deterministic saddle bounds. Not a formalization of analytic subsequential weak convergence. No warnings, sorry or nonstandard axioms.",
+    "source": "spectral62/NativeIteratedSineDensityMixtureFinite.lean",
+    "theorems": 12,
+    "toolchain": "Lean 4.33.1"
+  },
+  "independent_finite": {
+    "receipt": "frontier/audit_iterated_mixture.json",
+    "scope": "independent synthetic-division finite arbitrary-start Dyson kernels, translation and vacuum adversaries; not an asymptotic proof or native density verification",
+    "source": "frontier/audit_iterated_mixture.py",
+    "total": 17757
+  },
+  "proof": "spectral62/native_full_iterated_conditional_sine_density_mixture.md",
+  "scope": "At every original common-origin weak subsequence the iterated θ→∞ AFTER N→∞ original/true-heat joint weak law is (Ξ, independent-per-Ξ sine of its invariant intensity I(Ξ)), also for density mixtures and total mass loss; vacuum if I=0. No assertion for an arbitrary simultaneous schedule, fixed age, original I=1, or unbounded moments.",
+  "sha256": {
+    "frontier/audit_iterated_mixture.json": "b37562261511b08f44e83367446b6ecfbce137cb1ce7c0161d3bd5759c87c0d9",
+    "frontier/audit_iterated_mixture.md": "097a3e4c54883d50b86d5257fccb984aca3ed6ad29903fe5e04bfac61567d656",
+    "frontier/audit_iterated_mixture.py": "7c3c8e1f4c8c1094a4d3a7f17b6707e584d2a9faa9af0838d33024b49e206097",
+    "root-audit/native_iterated_conditional_sine_density_mixture_audit.md": "1203aa2ad23d39cf984970ddea7909f74b010d13642ee77223490d1c9883bd2b",
+    "spectral62/NativeIteratedSineDensityMixtureFinite.lean": "0e50d8523b11a7750d1f27dd73ed025b941592d6b859b46d61a95302ab85b325",
+    "spectral62/native_full_iterated_conditional_sine_density_mixture.md": "4bf6f546f1bbd0592086d4d100e90bc79455750be0290eb7866737d7dab11641",
+    "spectral62/native_iterated_sine_density_mixture_lean_replay.txt": "d8494c4c078c07a49bf8cadfef918e636f42868ce23e16fd984ad09cfdb9627f",
+    "spectral62/native_iterated_sine_density_mixture_replay.json": "09fb6dbedc2b472f83fd489f7829798813c90088ff6aa040c200e894e801c1be",
+    "spectral62/verify_native_iterated_sine_density_mixture.py": "cb2d7ca5e6c7cfae24f7ebd69b2783f32c95e455a944ecb61b1ebb80c362e38c"
+  },
+  "source_sha256": "4bf6f546f1bbd0592086d4d100e90bc79455750be0290eb7866737d7dab11641"
+}
