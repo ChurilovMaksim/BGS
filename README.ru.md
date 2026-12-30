@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2485 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2548.**
-Доказано в заявленном объёме: 2414; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2502 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2565.**
+Доказано в заявленном объёме: 2431; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
-| [BGS-TRACE-2548](mathematics/fixed-map/registration_trace_2548.md) | Unheated all-origin Poisson envelopes and full critical circular heat after unfolding by the endogenous density | proved |
-| [BGS-TRACE-2547](mathematics/fixed-map/registration_trace_2547.md) | Free Bernoulli shift and free Haar propagator in mixed star moments of the original marked Heisenberg calendars | proved |
-| [BGS-TRACE-2546](mathematics/fixed-map/registration_trace_2546.md) | Four alternating nonlinear spectral blocks of the same frozen field and sharp-projector scrambling | proved |
-| [BGS-TRACE-2545](mathematics/fixed-map/registration_trace_2545.md) | Fourth-order scrambling of the same frozen native Planck observable on translated Heisenberg windows | proved |
-| [BGS-TRACE-2544](mathematics/fixed-map/registration_trace_2544.md) | Nonstationary coherent sparse charges, arbitrary same-index spectators and nonlinear erasure loss | proved |
-| [BGS-TRACE-2543](mathematics/fixed-map/registration_trace_2543.md) | Complete missing unheated native harmonic prefix and raw tent through level 29, and true diffusive pair pressure | proved |
-| [BGS-TRACE-2542](mathematics/fixed-map/registration_trace_2542.md) | Full positive-time common-origin Sine law if and only if the initial mesoscopic density is flat | proved |
-| [BGS-TRACE-2541](mathematics/fixed-map/registration_trace_2541.md) | Local density-one individual native overlap linewidth and joint sharp projectors | proved |
-| [BGS-TRACE-2540](mathematics/fixed-map/registration_trace_2540.md) | Mesoscopic Dyson pair equation of state and a one-scale native density test | proved |
-| [BGS-TRACE-2539](mathematics/fixed-map/registration_trace_2539.md) | Native Gabor occupation at one W6 impulse and signed isospectral off-commutant shear | proved |
-| [BGS-TRACE-2538](mathematics/fixed-map/registration_trace_2538.md) | Shrinking full marked Cauchy core for a common static field and two physical schedules | proved |
-| [BGS-TRACE-2537](mathematics/fixed-map/registration_trace_2537.md) | Low entanglement of an actual coherent adjoint charge forces escape from polynomial Weyl erasures | proved |
-| [BGS-TRACE-2536](mathematics/fixed-map/registration_trace_2536.md) | Weyl translation observation after polynomial multiball erasure for native mixed and moving states | proved |
-| [BGS-TRACE-2535](mathematics/fixed-map/registration_trace_2535.md) | Simultaneous native Riesz projectors on individual teeth, closed microscopic Planck mass and finite exact pair counts | proved |
-| [BGS-TRACE-2534](mathematics/fixed-map/registration_trace_2534.md) | Circular Dyson relaxation from arc discrepancy and full native Sine2 statistics at vanishing positive Brownian times | proved |
-| [BGS-TRACE-2533](mathematics/fixed-map/registration_trace_2533.md) | Filtered colored cluster anti-crowding, rank-linear splitting and finite-tower erosion of unmarked pairs | proved |
+| [BGS-TRACE-2565](mathematics/fixed-map/registration_trace_2565.md) | Sharp two-generator Egorov accuracy at the Planck threshold and free propagation | proved |
+| [BGS-TRACE-2564](mathematics/fixed-map/registration_trace_2564.md) | The positive aperture criterion for arbitrary fixed symplectic dimension | proved |
+| [BGS-TRACE-2563](mathematics/fixed-map/registration_trace_2563.md) | Coherent all-permutation Planck pairing spans and sparse edge cylinders escape the closed balanced map | proved |
+| [BGS-TRACE-2562](mathematics/fixed-map/registration_trace_2562.md) | Exact weighted unmarked Floquet cocycle and arithmetic-sector collapse on literal levels 33 through 45 | proved |
+| [BGS-TRACE-2561](mathematics/fixed-map/registration_trace_2561.md) | The measurable tangent-metric obstruction to Planck free propagation and nonlinear twist classification | proved |
+| [BGS-TRACE-2560](mathematics/fixed-map/registration_trace_2560.md) | Original pressure-void crystallization and two-scale microscopic hitting | proved |
+| [BGS-TRACE-2559](mathematics/fixed-map/registration_trace_2559.md) | All-rank escape from a dense moving Weyl core and an arbitrary polynomial sparse dictionary | proved |
+| [BGS-TRACE-2558](mathematics/fixed-map/registration_trace_2558.md) | Zero-atom and normalized Hilbert–Schmidt stability of the full affine marked free law | proved |
+| [BGS-TRACE-2557](mathematics/fixed-map/registration_trace_2557.md) | Exact unmarked arithmetic-sector crossover under varying native coupling | proved |
+| [BGS-TRACE-2556](mathematics/fixed-map/registration_trace_2556.md) | Optimal short-time positive Planck certificates and the native signed periodic-root correction | proved |
+| [BGS-TRACE-2555](mathematics/fixed-map/registration_trace_2555.md) | Opposite signs of the genuine radical and nonradical full-primitive sectors through level 32 | proved |
+| [BGS-TRACE-2554](mathematics/fixed-map/registration_trace_2554.md) | Infinite-order toral metaplectics have affine free scrambling; an integrable shear has arithmetic microscopic spectrum | proved |
+| [BGS-TRACE-2553](mathematics/fixed-map/registration_trace_2553.md) | One positive two-ended aperture return characterizes joint free Haar propagation of the frozen Planck mark | proved |
+| [BGS-TRACE-2552](mathematics/fixed-map/registration_trace_2552.md) | True unmarked distinct full-primitive signed interference through the first thirty-two literal tower levels | proved |
+| [BGS-TRACE-2551](mathematics/fixed-map/registration_trace_2551.md) | Complete once-counted same-primitive Gabor occupation at every Gaussian order | proved |
+| [BGS-TRACE-2550](mathematics/fixed-map/registration_trace_2550.md) | Full conditional Sine density mixture for long microscopic Dyson times after the thermodynamic limit | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

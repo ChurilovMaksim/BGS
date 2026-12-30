@@ -1,0 +1,101 @@
+[
+  {
+    "claim": "BGS-TRACE-2558",
+    "mode": "original",
+    "source_name": "verify_tracial_return_stability.py",
+    "source_sha256": "70c1021f86920a049b7f9e47fe41c78d27b7870c81b77e8e3a070003ba59b335",
+    "exit": 0,
+    "stdout": "{\n  \"checks\": {\n    \"absolute-coefficient-negative-control\": 59,\n    \"central-Fejer-caps-displaced-mass\": 960,\n    \"central-Fejer-dominates-every-shift\": 960,\n    \"common-origin-empty-despite-unit-first-intensity\": 90,\n    \"exact-constant-phase-invariance\": 432,\n    \"physical-Weyl-return-matches-positive-double-charge-measure\": 1488,\n    \"positive-calendar-from-origin-only-prefix\": 5760,\n    \"positive-charge-spectral-mass\": 48,\n    \"quantitative-square-root-normalized-HS-Lipschitz\": 432,\n    \"tiny-tooth-offset-independent-original-count-obstruction\": 1020,\n    \"true-nonnegative-even-coefficients\": 1488\n  },\n  \"maxima\": {\n    \"max-fraction-of-Lipschitz-envelope\": 0.013816428920781805\n  },\n  \"scope\": \"author finite physical Weyl return, true positive double-charge measure, gauge/rate and rounding tests; not an original microscopic limit\",\n  \"source\": \"d326133e11d94156f2bb089388bef6611053e96a446f215662bb7898911e0231\"\n}\n",
+    "stderr": "",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2558",
+    "mode": "maintained",
+    "source_name": "verify_tracial_return_stability.py",
+    "source_sha256": "9892ffa92e9d9d0ba53e31dd68ca05c695586ebaf69353ee93b5382ac6431fc6",
+    "exit": 0,
+    "stdout": "{\n  \"checks\": {\n    \"absolute-coefficient-negative-control\": 59,\n    \"central-Fejer-caps-displaced-mass\": 960,\n    \"central-Fejer-dominates-every-shift\": 960,\n    \"common-origin-empty-despite-unit-first-intensity\": 90,\n    \"exact-constant-phase-invariance\": 432,\n    \"physical-Weyl-return-matches-positive-double-charge-measure\": 1488,\n    \"positive-calendar-from-origin-only-prefix\": 5760,\n    \"positive-charge-spectral-mass\": 48,\n    \"quantitative-square-root-normalized-HS-Lipschitz\": 432,\n    \"tiny-tooth-offset-independent-original-count-obstruction\": 1020,\n    \"true-nonnegative-even-coefficients\": 1488\n  },\n  \"maxima\": {\n    \"max-fraction-of-Lipschitz-envelope\": 0.013816428920781805\n  },\n  \"scope\": \"author finite physical Weyl return, true positive double-charge measure, gauge/rate and rounding tests; not an original microscopic limit\",\n  \"source\": \"d326133e11d94156f2bb089388bef6611053e96a446f215662bb7898911e0231\"\n}\n",
+    "stderr": "",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2558",
+    "mode": "maintained-repeat",
+    "source_name": "verify_tracial_return_stability.py",
+    "source_sha256": "9892ffa92e9d9d0ba53e31dd68ca05c695586ebaf69353ee93b5382ac6431fc6",
+    "exit": 0,
+    "stdout": "{\n  \"checks\": {\n    \"absolute-coefficient-negative-control\": 59,\n    \"central-Fejer-caps-displaced-mass\": 960,\n    \"central-Fejer-dominates-every-shift\": 960,\n    \"common-origin-empty-despite-unit-first-intensity\": 90,\n    \"exact-constant-phase-invariance\": 432,\n    \"physical-Weyl-return-matches-positive-double-charge-measure\": 1488,\n    \"positive-calendar-from-origin-only-prefix\": 5760,\n    \"positive-charge-spectral-mass\": 48,\n    \"quantitative-square-root-normalized-HS-Lipschitz\": 432,\n    \"tiny-tooth-offset-independent-original-count-obstruction\": 1020,\n    \"true-nonnegative-even-coefficients\": 1488\n  },\n  \"maxima\": {\n    \"max-fraction-of-Lipschitz-envelope\": 0.013816428920781805\n  },\n  \"scope\": \"author finite physical Weyl return, true positive double-charge measure, gauge/rate and rounding tests; not an original microscopic limit\",\n  \"source\": \"d326133e11d94156f2bb089388bef6611053e96a446f215662bb7898911e0231\"\n}\n",
+    "stderr": "",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2558",
+    "mode": "optimizer-refusal-O",
+    "source_name": "verify_tracial_return_stability.py",
+    "source_sha256": "9892ffa92e9d9d0ba53e31dd68ca05c695586ebaf69353ee93b5382ac6431fc6",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2565/computations/verification/verify_tracial_return_stability.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2558",
+    "mode": "optimizer-refusal-OO",
+    "source_name": "verify_tracial_return_stability.py",
+    "source_sha256": "9892ffa92e9d9d0ba53e31dd68ca05c695586ebaf69353ee93b5382ac6431fc6",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2565/computations/verification/verify_tracial_return_stability.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2558",
+    "mode": "optimizer-refusal-env1",
+    "source_name": "verify_tracial_return_stability.py",
+    "source_sha256": "9892ffa92e9d9d0ba53e31dd68ca05c695586ebaf69353ee93b5382ac6431fc6",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2565/computations/verification/verify_tracial_return_stability.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2558",
+    "mode": "optimizer-refusal-env2",
+    "source_name": "verify_tracial_return_stability.py",
+    "source_sha256": "9892ffa92e9d9d0ba53e31dd68ca05c695586ebaf69353ee93b5382ac6431fc6",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2565/computations/verification/verify_tracial_return_stability.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2558",
+    "mode": "lean",
+    "source_name": "NativeTracialReturnFinite.lean",
+    "source_sha256": "f5a929f0f25bb666fe2cddcf8e764183871155318ec031b059947ea8fd2783a5",
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2558",
+    "mode": "lean-axiom-probe",
+    "source_name": "NativeTracialReturnFinite.lean",
+    "source_sha256": "f5a929f0f25bb666fe2cddcf8e764183871155318ec031b059947ea8fd2783a5",
+    "exit": 0,
+    "stdout": "'Bgs.NativeTracialReturnFinite.balancing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeTracialReturnFinite.centered_fejer_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeTracialReturnFinite.centered_return_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeTracialReturnFinite.central_tail' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeTracialReturnFinite.triangular_domination' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeTracialReturnFinite.unitary_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": "",
+    "appended_probe_sha256": "cc09985481f57b714b5fc3112ec08944cf1b1c72acddbd2bd7028009c02b837a",
+    "declarations": [
+      "Bgs.NativeTracialReturnFinite.balancing",
+      "Bgs.NativeTracialReturnFinite.centered_fejer_pair",
+      "Bgs.NativeTracialReturnFinite.centered_return_bound",
+      "Bgs.NativeTracialReturnFinite.central_tail",
+      "Bgs.NativeTracialReturnFinite.triangular_domination",
+      "Bgs.NativeTracialReturnFinite.unitary_rotation"
+    ],
+    "status": "PASS"
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "approved_two_exact_paths": [
+    "<script-dir>/native_closed_all_permutation_planck_pairing_span_and_cylindrical_dictionary_escape.md",
+    "<repo>/mathematics/fixed-map/native_closed_all_permutation_planck_pairing_span_and_cylindrical_dictionary_escape.md"
+  ],
+  "checks": {
+    "both_valid_all_controls": {
+      "exit": 0,
+      "stdout_sha256": "96733cdd740ac2a80b459c17b879e94ec0e52381e006df349fd1686faa80e4e4"
+    },
+    "guard-O": {
+      "exit_nonzero": true,
+      "required_error": "Run without -O/-OO/PYTHONOPTIMIZE."
+    },
+    "guard-OO": {
+      "exit_nonzero": true,
+      "required_error": "Run without -O/-OO/PYTHONOPTIMIZE."
+    },
+    "guard_ENV": {
+      "exit_nonzero": true,
+      "required_error": "Run without -O/-OO/PYTHONOPTIMIZE."
+    },
+    "maintained_all_controls": {
+      "exit": 0,
+      "stdout_sha256": "96733cdd740ac2a80b459c17b879e94ec0e52381e006df349fd1686faa80e4e4"
+    },
+    "missing_source": {
+      "exit_nonzero": true,
+      "required_error": "missing exact proof source"
+    },
+    "one_drifted_adjacent_fails_even_with_good_maintained": {
+      "exit_nonzero": true,
+      "required_error": "source drift"
+    },
+    "one_drifted_maintained_fails_even_with_good_adjacent": {
+      "exit_nonzero": true,
+      "required_error": "source drift"
+    },
+    "raw_adjacent_all_controls": {
+      "exit": 0,
+      "stdout_sha256": "96733cdd740ac2a80b459c17b879e94ec0e52381e006df349fd1686faa80e4e4"
+    },
+    "unrelated_named_decoy_rejected": {
+      "exit_nonzero": true,
+      "required_error": "missing exact proof source"
+    }
+  },
+  "original": "4ce66a4345188a351a41856b0a07aca774a89b958eac975b21425bc9064abea8",
+  "portable": "dbcd6d20668413e44bba02557e3c75409a2790eb4ec0f5c1d2ce517568a760d5",
+  "proof": "b49cdee991a1f92b334cc58d3d785a96d57fe224dc3cfda064a2687d98f36e04",
+  "unchanged_all_nonlocator_bytes": true
+}

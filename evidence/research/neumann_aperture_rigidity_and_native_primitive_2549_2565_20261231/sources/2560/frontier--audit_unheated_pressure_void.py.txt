@@ -1,0 +1,74 @@
+"""Finite exact-prefix comparisons from differently fitted Clark measures and equal-atom clustered physical spectra."""
+import math,numpy as np,json
+from scipy.optimize import brentq
+from collections import Counter
+C=Counter();E={};T=2*np.pi
+def ck(k,t):
+ if not t:raise AssertionError(k)
+ C[k]+=1
+def err(k,x,t):
+ z=float(np.max(abs(x)));E[k]=max(E.get(k,0),z);ck(k,z<t)
+for k in [7,13,22]:
+ gam=[0]+[(.00021 if j%3==2 else .00009)*np.exp(1j*j*2.7) for j in range(k-1)]
+ A=sum(np.arctanh(abs(v)) for v in gam)
+ zeros=[.943*np.exp(1.71j),.918*np.exp(4.44j),.977*np.exp(-1.1j)]
+ def tail(z):
+  h=1+.0*z;dh=0.*z
+  for a in zeros:
+   s=(z-a)/(1-a.conjugate()*z);ds=(1-abs(a)**2)/(1-a.conjugate()*z)**2
+   dh=dh*s+h*ds;h=h*s
+  return h,dh
+ def f(z):
+  h,d=tail(z)
+  for a in gam[::-1]:
+   w=z*h; dw=h+z*d;s=(a+w)/(1+a.conjugate()*w);d=dw*(1-abs(a)**2)/(1+a.conjugate()*w)**2;h=s
+  return h,d
+ ngrid=32768;t=T*np.arange(ngrid+1)/ngrid;z=np.exp(1j*t);fv,fp=f(z)
+ ang=np.unwrap(np.angle(fv));ck('boundary_orientation',np.min(np.diff(ang))>0)
+ roots=[]
+ for j in range(math.ceil(ang[0]/T),math.ceil(ang[-1]/T)):
+  m=np.searchsorted(ang,j*T)-1;roots.append(brentq(lambda th:f(np.exp(1j*th))[0].imag,t[m],t[m+1],xtol=1e-14))
+ roots=np.array(roots);rr=np.exp(1j*roots);ff,dd=f(rr);weights=1/(rr*dd/ff).real
+ err('Clark_total_mass_leading_Schur_zero',sum(weights)-1,4e-13)
+ ck('roots_count_distinct_only',len(rr)==len(zeros)+k)
+ gaps=np.diff(np.r_[roots,roots[0]+T]);ck('cyclic_all_exact_gap_bound',np.all(k*gaps<=T+7*A))
+ for i in np.argsort(gaps)[-3:]:
+  a=roots[i];L=gaps[i];eta=A+max(0,T-k*L)
+  u=np.linspace(a,a+L,321);z=np.exp(1j*u);hh,hd=tail(z);speed=(z*hd/hh).real
+  ck('local_small_angular_derivative_using_actual_gap',min(speed)<(max(0,T-k*L)+8*A)/L+1e-9)
+  for y in [.051,.27,.68]:
+   for x in [-2.4,-.17,0,.61,2.1]:
+    u=np.exp(1j*a+(1j*x-y)/k);F=(1+f(u)[0])/(1-f(u)[0])
+    G=np.dot(weights,(rr+u)/(rr-u));err('literal_Clark_single_pole_reconstruction',G-F,3e-9)
+    ck('true_closed_disk_height_lower',abs(1-f(u)[0])+2e-14>=np.exp(-2*A)*(1-np.exp(-y)))
+    ck('off_axis_inner_control_at_a_near_maximal_gap',abs(f(u)[0]-np.exp(1j*x-y))<=16*(1+abs(x))**2*eta/y+2e-12)
+ for s in [.29,.74,1.31]:
+  b=np.tanh(np.arctanh(np.exp(-s))+A);u=np.exp(-s/k+1j*t[:-1]);p=f(u)[0]
+  H=(1+p)/(1-p);m=1-2*np.arccos(b)/np.pi;D=np.mean(np.minimum(H.real,1))-(1-m)
+  ck('clamp_deficit_Harnack_modulus_not_phase_independence',D+3e-7>=m*np.mean((1-abs(p)/b)/(1+abs(p)/b)))
+  ck('actual_nonunit_prefix_tail_dominated_by_deficit',np.mean(1-abs(tail(u)[0]))<=2*(D+A)/(m*np.exp(-s))+2e-6)
+# Genuine equal atom data, clustered near regular pressure-grid teeth. Distinct-edge vs repeated-label counts and exact hit union.
+for k in [11,23,37]:
+ for l in [3,11,27]:
+  N=k*l
+  for w in [.00031,.024,.20]:
+   c=np.linspace(-w/2,w/2,l);c[1]=c[0]   # repeated true labels
+   angles=(T*np.arange(k)[:,None]+c[None,:])/k;offset=c.max()/k
+   D=angles.ravel();H=.81
+   dist=abs((D[:,None]-D[None,:]+np.pi)%T-np.pi)
+   pc=(dist<=H/N).sum()-N
+   # Count guaranteed pairs by exact cells at each tooth.
+   bins=np.floor((c-c.min())*l/H).astype(int);counts=np.bincount(bins)
+   ck('positive_distinct_label_micro_pair_lower_across_disjoint_teeth',pc>=k*(np.dot(counts,counts)-l))
+   # Empty-vs-crowded: exact interval union for a genuinely uniform offset at gap edge.
+   st=sorted((max(-1,x-c.max()-H/l),min(1,x-c.max()+H/l)) for x in c)
+   align=-1;length=0.
+   for lo,hi in st:
+    if hi>max(align,lo): length+=hi-max(align,lo)
+    align=max(align,hi)
+   ck('anchored_microscopic_hitting_not_pair_fraction',length/2<=w/2+H/l+4e-14)
+   for yy in [.09,.41,1.]:
+    a=offset;gr=(1+np.exp(-yy/k+1j*(a-D)))/(1-np.exp(-yy/k+1j*(a-D)))
+    tr=((1+np.exp(-yy+1j*(k*a-c)))/(1-np.exp(-yy+1j*(k*a-c)))).mean()
+    err('scaled_periodic_unfolding_Poisson_mass_normalization',gr.mean()-tr,3e-10)
+print(json.dumps({'counts':dict(sorted(C.items())),'total':sum(C.values()),'numerical_max_errors':E,'scope':'Blaschke/Clark root residue, actual genuine equal-atom clock and pair vs hit checks; no claim that native maximum gaps saturate'},indent=2,sort_keys=True))

@@ -254,6 +254,23 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_all_symplectic_dimensions',
+    'verify_exact_weighted_radical',
+    'verify_metaplectic_affine_and_raw_shear',
+    'verify_native_all_permutation_planck_envelope',
+    'verify_native_geometric_endpoint_kyfan',
+    'verify_native_iterated_sine_density_mixture',
+    'verify_native_moving_dictionary',
+    'verify_native_radical_and_negative_outside',
+    'verify_native_radical_critical_crossover',
+    'verify_occupation_all_chaos_primitive',
+    'verify_optimal_planck_arc',
+    'verify_planck_aperture_characterization',
+    'verify_sharp_planck_generator_egorov',
+    'verify_tangent_metric_and_nonlinear_twist',
+    'verify_tracial_return_stability',
+    'verify_true_unmarked_distinct_full_primitive',
+    'verify_unheated_pressure_void',
     'verify_four_nonlinear_wick_graphs',
     'verify_missing_literal_raw_pressure',
     'verify_native_coherent_charge_spectator_erasure',

@@ -1,5 +1,7 @@
 # BGS research brief
 
+Seventeen independently reviewed results distinguish original finite primitive sectors, conditional positive-time Sine mixtures, closed-map operator escape and marked Planck free propagation. The original fixed-strength unmarked microscopic limit remains open.
+
 Seven independently reviewed claims separate the translated-window joint free law of the original propagator and one frozen field from local unmarked spacing, and positive Brownian bulk from initial density flatness. The original fixed-strength unmarked BGS problem remains open.
 
 Sixteen independently reviewed claims separate the full Sine2 law at positive vanishing Brownian time from the actual unheated BGS limit, the true finite native tower from shrinking-coupling asymptotics, and marked echoes, filters and dissipative dynamics from original unmarked statistics. The literal fixed-strength unmarked limit remains open.

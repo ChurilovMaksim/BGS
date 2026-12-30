@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2561",
+    "mode": "original",
+    "source_name": "verify_tangent_metric_and_nonlinear_twist.py",
+    "source_sha256": "b9ef7708cb708ba454dbdfd6c18d8a923091838b809266171b9fe06201e29c07",
+    "exit": 0,
+    "stdout": "{\n  \"N2053_fixed_profile\": [\n    [\n      \"asymmetric\",\n      1,\n      0.9283845990527274,\n      0.928311547658832\n    ],\n    [\n      \"asymmetric\",\n      3,\n      0.7239005953248293,\n      0.7238531906445003\n    ],\n    [\n      \"asymmetric\",\n      -4,\n      0.654225851208035,\n      0.6541964369523381\n    ],\n    [\n      \"cosine\",\n      1,\n      0.9450457408666145,\n      0.945006330929758\n    ],\n    [\n      \"cosine\",\n      3,\n      0.7289925246597648,\n      0.7289297782729097\n    ],\n    [\n      \"cosine\",\n      -4,\n      0.6426902697691642,\n      0.6426376817731245\n    ],\n    [\n      \"flat-half\",\n      1,\n      0.9015188449448156,\n      0.9012436206350642\n    ],\n    [\n      \"flat-half\",\n      3,\n      0.743419775764311,\n      0.7433883152396039\n    ],\n    [\n      \"flat-half\",\n      -4,\n      0.7041406161331594,\n      0.7042228557576824\n    ],\n    [\n      \"constant\",\n      1,\n      0.9999999999999999,\n      1.0\n    ],\n    [\n      \"constant\",\n      3,\n      0.9999999999999999,\n      1.0\n    ],\n    [\n      \"constant\",\n      -4,\n      0.9999999999999999,\n      1.0\n    ]\n  ],\n  \"counts\": {\n    \"dual_Fourier_moment_true_metric_equivariance\": 6,\n    \"dual_body_exact_cardinality\": 6,\n    \"exact_source_hash\": 1,\n    \"exact_two_Fourier_forms_real_nonlinear_twists\": 36,\n    \"large_lag_flat_C2_atom\": 1,\n    \"nonconstant_measurable_metric_cocycle_not_pointwise_orthogonal\": 300,\n    \"positive_flat_half_unobstructed_by_iteration\": 3,\n    \"positive_metric_detected\": 6,\n    \"primal_in_place_of_dual_orientation_fails\": 6,\n    \"true_finite_to_classical_curvature_profile\": 24,\n    \"wrong_metric_orientation_witnessed\": 1,\n    \"zero_curvature_a_e_no_atom\": 2\n  },\n  \"numerical_max_errors\": {\n    \"dual_Fourier_moment_true_metric_equivariance\": 9.825473767932635e-15,\n    \"exact_two_Fourier_forms_real_nonlinear_twists\": 5.995204332975845e-15,\n    \"nonconstant_measurable_metric_cocycle_not_pointwise_orthogonal\": 3.879563337250147e-12,\n    \"true_finite_to_classical_curvature_profile\": 0.0007093218727017847\n  },\n  \"scope\": \"actual nonlinear finite chirps and independent equivariant Fourier bodies; measurable limit and freeness are analytic\",\n  \"total\": 392\n}\n",
+    "stderr": "",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2561",
+    "mode": "maintained",
+    "source_name": "verify_tangent_metric_and_nonlinear_twist.py",
+    "source_sha256": "7d80e53d77671618f50017433995ccf2440e0cad81e8b508d099578d347ed254",
+    "exit": 0,
+    "stdout": "{\n  \"N2053_fixed_profile\": [\n    [\n      \"asymmetric\",\n      1,\n      0.9283845990527274,\n      0.928311547658832\n    ],\n    [\n      \"asymmetric\",\n      3,\n      0.7239005953248293,\n      0.7238531906445003\n    ],\n    [\n      \"asymmetric\",\n      -4,\n      0.654225851208035,\n      0.6541964369523381\n    ],\n    [\n      \"cosine\",\n      1,\n      0.9450457408666145,\n      0.945006330929758\n    ],\n    [\n      \"cosine\",\n      3,\n      0.7289925246597648,\n      0.7289297782729097\n    ],\n    [\n      \"cosine\",\n      -4,\n      0.6426902697691642,\n      0.6426376817731245\n    ],\n    [\n      \"flat-half\",\n      1,\n      0.9015188449448156,\n      0.9012436206350642\n    ],\n    [\n      \"flat-half\",\n      3,\n      0.743419775764311,\n      0.7433883152396039\n    ],\n    [\n      \"flat-half\",\n      -4,\n      0.7041406161331594,\n      0.7042228557576824\n    ],\n    [\n      \"constant\",\n      1,\n      0.9999999999999999,\n      1.0\n    ],\n    [\n      \"constant\",\n      3,\n      0.9999999999999999,\n      1.0\n    ],\n    [\n      \"constant\",\n      -4,\n      0.9999999999999999,\n      1.0\n    ]\n  ],\n  \"counts\": {\n    \"dual_Fourier_moment_true_metric_equivariance\": 6,\n    \"dual_body_exact_cardinality\": 6,\n    \"exact_source_hash\": 1,\n    \"exact_two_Fourier_forms_real_nonlinear_twists\": 36,\n    \"large_lag_flat_C2_atom\": 1,\n    \"nonconstant_measurable_metric_cocycle_not_pointwise_orthogonal\": 300,\n    \"positive_flat_half_unobstructed_by_iteration\": 3,\n    \"positive_metric_detected\": 6,\n    \"primal_in_place_of_dual_orientation_fails\": 6,\n    \"true_finite_to_classical_curvature_profile\": 24,\n    \"wrong_metric_orientation_witnessed\": 1,\n    \"zero_curvature_a_e_no_atom\": 2\n  },\n  \"numerical_max_errors\": {\n    \"dual_Fourier_moment_true_metric_equivariance\": 9.825473767932635e-15,\n    \"exact_two_Fourier_forms_real_nonlinear_twists\": 5.995204332975845e-15,\n    \"nonconstant_measurable_metric_cocycle_not_pointwise_orthogonal\": 3.879563337250147e-12,\n    \"true_finite_to_classical_curvature_profile\": 0.0007093218727017847\n  },\n  \"scope\": \"actual nonlinear finite chirps and independent equivariant Fourier bodies; measurable limit and freeness are analytic\",\n  \"total\": 392\n}\n",
+    "stderr": "",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2561",
+    "mode": "maintained-repeat",
+    "source_name": "verify_tangent_metric_and_nonlinear_twist.py",
+    "source_sha256": "7d80e53d77671618f50017433995ccf2440e0cad81e8b508d099578d347ed254",
+    "exit": 0,
+    "stdout": "{\n  \"N2053_fixed_profile\": [\n    [\n      \"asymmetric\",\n      1,\n      0.9283845990527274,\n      0.928311547658832\n    ],\n    [\n      \"asymmetric\",\n      3,\n      0.7239005953248293,\n      0.7238531906445003\n    ],\n    [\n      \"asymmetric\",\n      -4,\n      0.654225851208035,\n      0.6541964369523381\n    ],\n    [\n      \"cosine\",\n      1,\n      0.9450457408666145,\n      0.945006330929758\n    ],\n    [\n      \"cosine\",\n      3,\n      0.7289925246597648,\n      0.7289297782729097\n    ],\n    [\n      \"cosine\",\n      -4,\n      0.6426902697691642,\n      0.6426376817731245\n    ],\n    [\n      \"flat-half\",\n      1,\n      0.9015188449448156,\n      0.9012436206350642\n    ],\n    [\n      \"flat-half\",\n      3,\n      0.743419775764311,\n      0.7433883152396039\n    ],\n    [\n      \"flat-half\",\n      -4,\n      0.7041406161331594,\n      0.7042228557576824\n    ],\n    [\n      \"constant\",\n      1,\n      0.9999999999999999,\n      1.0\n    ],\n    [\n      \"constant\",\n      3,\n      0.9999999999999999,\n      1.0\n    ],\n    [\n      \"constant\",\n      -4,\n      0.9999999999999999,\n      1.0\n    ]\n  ],\n  \"counts\": {\n    \"dual_Fourier_moment_true_metric_equivariance\": 6,\n    \"dual_body_exact_cardinality\": 6,\n    \"exact_source_hash\": 1,\n    \"exact_two_Fourier_forms_real_nonlinear_twists\": 36,\n    \"large_lag_flat_C2_atom\": 1,\n    \"nonconstant_measurable_metric_cocycle_not_pointwise_orthogonal\": 300,\n    \"positive_flat_half_unobstructed_by_iteration\": 3,\n    \"positive_metric_detected\": 6,\n    \"primal_in_place_of_dual_orientation_fails\": 6,\n    \"true_finite_to_classical_curvature_profile\": 24,\n    \"wrong_metric_orientation_witnessed\": 1,\n    \"zero_curvature_a_e_no_atom\": 2\n  },\n  \"numerical_max_errors\": {\n    \"dual_Fourier_moment_true_metric_equivariance\": 9.825473767932635e-15,\n    \"exact_two_Fourier_forms_real_nonlinear_twists\": 5.995204332975845e-15,\n    \"nonconstant_measurable_metric_cocycle_not_pointwise_orthogonal\": 3.879563337250147e-12,\n    \"true_finite_to_classical_curvature_profile\": 0.0007093218727017847\n  },\n  \"scope\": \"actual nonlinear finite chirps and independent equivariant Fourier bodies; measurable limit and freeness are analytic\",\n  \"total\": 392\n}\n",
+    "stderr": "",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2561",
+    "mode": "optimizer-refusal-O",
+    "source_name": "verify_tangent_metric_and_nonlinear_twist.py",
+    "source_sha256": "7d80e53d77671618f50017433995ccf2440e0cad81e8b508d099578d347ed254",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2565/computations/verification/verify_tangent_metric_and_nonlinear_twist.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError(\"normal verification required; optimized Python rejected\")\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: normal verification required; optimized Python rejected\n",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2561",
+    "mode": "optimizer-refusal-OO",
+    "source_name": "verify_tangent_metric_and_nonlinear_twist.py",
+    "source_sha256": "7d80e53d77671618f50017433995ccf2440e0cad81e8b508d099578d347ed254",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2565/computations/verification/verify_tangent_metric_and_nonlinear_twist.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError(\"normal verification required; optimized Python rejected\")\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: normal verification required; optimized Python rejected\n",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2561",
+    "mode": "optimizer-refusal-env1",
+    "source_name": "verify_tangent_metric_and_nonlinear_twist.py",
+    "source_sha256": "7d80e53d77671618f50017433995ccf2440e0cad81e8b508d099578d347ed254",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2565/computations/verification/verify_tangent_metric_and_nonlinear_twist.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError(\"normal verification required; optimized Python rejected\")\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: normal verification required; optimized Python rejected\n",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2561",
+    "mode": "optimizer-refusal-env2",
+    "source_name": "verify_tangent_metric_and_nonlinear_twist.py",
+    "source_sha256": "7d80e53d77671618f50017433995ccf2440e0cad81e8b508d099578d347ed254",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration-2565/computations/verification/verify_tangent_metric_and_nonlinear_twist.py\", line 2, in <module>\n    if not __debug__:raise RuntimeError(\"normal verification required; optimized Python rejected\")\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: normal verification required; optimized Python rejected\n",
+    "status": "PASS"
+  },
+  {
+    "claim": "BGS-TRACE-2561",
+    "mode": "lean",
+    "source_name": "TangentMetricAndNonlinearTwistFinite.lean",
+    "source_sha256": "9026d6af157e7cfc8faa82ab146f7a35e5f6bc01dbdd4b501d5c61c95774d5ae",
+    "exit": 0,
+    "stdout": "'Bgs.TangentMetricAndNonlinearTwistFinite.dual_outer_quadratic' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.TangentMetricAndNonlinearTwistFinite.dual_outer_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.TangentMetricAndNonlinearTwistFinite.dual_outer_second' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.TangentMetricAndNonlinearTwistFinite.metric_pull_x' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.TangentMetricAndNonlinearTwistFinite.metric_pull_cross' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.TangentMetricAndNonlinearTwistFinite.metric_pull_y' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.TangentMetricAndNonlinearTwistFinite.scalar_determinant_orbit' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.TangentMetricAndNonlinearTwistFinite.unimodular_metric_ellipsoid' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.TangentMetricAndNonlinearTwistFinite.nonzero_shear_rotational_metric_impossible' depends on axioms: [propext,\n Quot.sound]\n'Bgs.TangentMetricAndNonlinearTwistFinite.mixed_second_difference_affine' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.TangentMetricAndNonlinearTwistFinite.quadratic_rectangle' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.TangentMetricAndNonlinearTwistFinite.cubic_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.TangentMetricAndNonlinearTwistFinite.joint_fourier_sign_flip' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.TangentMetricAndNonlinearTwistFinite.shear_gaussian_normalization' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+    "stderr": "",
+    "status": "PASS"
+  }
+]

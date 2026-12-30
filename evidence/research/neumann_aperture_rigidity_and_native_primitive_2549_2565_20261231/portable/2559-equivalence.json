@@ -1,0 +1,52 @@
+{
+  "approved_two_exact_paths": [
+    "<script-dir>/native_all_rank_broad_core_plus_polynomial_moving_weyl_dictionary_escape.md",
+    "<repo>/mathematics/fixed-map/native_all_rank_broad_core_plus_polynomial_moving_weyl_dictionary_escape.md"
+  ],
+  "checks": {
+    "both_valid_all_controls": {
+      "exit": 0,
+      "stdout_sha256": "43c326f1a5844a0fcfd91bdb9e82b06ea0ad9a318998c07cbc62a913b7709b93"
+    },
+    "guard-O": {
+      "exit_nonzero": true,
+      "required_error": "Run without -O/-OO/PYTHONOPTIMIZE."
+    },
+    "guard-OO": {
+      "exit_nonzero": true,
+      "required_error": "Run without -O/-OO/PYTHONOPTIMIZE."
+    },
+    "guard_ENV": {
+      "exit_nonzero": true,
+      "required_error": "Run without -O/-OO/PYTHONOPTIMIZE."
+    },
+    "maintained_all_controls": {
+      "exit": 0,
+      "stdout_sha256": "43c326f1a5844a0fcfd91bdb9e82b06ea0ad9a318998c07cbc62a913b7709b93"
+    },
+    "missing_source": {
+      "exit_nonzero": true,
+      "required_error": "missing exact proof source"
+    },
+    "one_drifted_adjacent_fails_even_with_good_maintained": {
+      "exit_nonzero": true,
+      "required_error": "source drift"
+    },
+    "one_drifted_maintained_fails_even_with_good_adjacent": {
+      "exit_nonzero": true,
+      "required_error": "source drift"
+    },
+    "raw_adjacent_all_controls": {
+      "exit": 0,
+      "stdout_sha256": "43c326f1a5844a0fcfd91bdb9e82b06ea0ad9a318998c07cbc62a913b7709b93"
+    },
+    "unrelated_named_decoy_rejected": {
+      "exit_nonzero": true,
+      "required_error": "missing exact proof source"
+    }
+  },
+  "original": "b42e26da8aecdd89e1d3547fe078db8f97289487ce8f92cfa054eb1bccf0d101",
+  "portable": "776b4f5f4bc13aebb82f1fba20913c2052d198768e2fed96e1f643936a52298d",
+  "proof": "555649711bffb1d21032e30e518a5e339a2c20d158805dbf362f9a3749240cc6",
+  "unchanged_all_nonlocator_bytes": true
+}
