@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2517",
+    "path": "computations/verification/verify_planck_late_law.py",
+    "sha256": "ab095772e108bae0c821a2926674591c38ee7793ccf4a18579ecd243d3fed3d1",
+    "mode": "positive-normal-late-1-verify_planck_late_law",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"controls\": {\n    \"Bessel_local_sign_and_quadratic_envelope\": 65,\n    \"correlated_projection_union_bound_no_independence\": 256,\n    \"finite_circular_vs_Gaussian_composite_fourth_bound\": 12,\n    \"noncommuting_joint_determinant\": 16,\n    \"noncommuting_profiles_genuine\": 4,\n    \"profile_diagonal_fixed_positive\": 12,\n    \"small_ball_cutoff_exact_balance\": 64,\n    \"spectral_escape_is_constant_not_lost_mass\": 64\n  },\n  \"scope\": \"finite deterministic quadratures, determinant arithmetic and singular examples, not unshifted BGS\",\n  \"total\": 493\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2517",
+    "path": "computations/verification/verify_planck_late_law.py",
+    "sha256": "ab095772e108bae0c821a2926674591c38ee7793ccf4a18579ecd243d3fed3d1",
+    "mode": "positive-repeat-late-1-verify_planck_late_law",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"controls\": {\n    \"Bessel_local_sign_and_quadratic_envelope\": 65,\n    \"correlated_projection_union_bound_no_independence\": 256,\n    \"finite_circular_vs_Gaussian_composite_fourth_bound\": 12,\n    \"noncommuting_joint_determinant\": 16,\n    \"noncommuting_profiles_genuine\": 4,\n    \"profile_diagonal_fixed_positive\": 12,\n    \"small_ball_cutoff_exact_balance\": 64,\n    \"spectral_escape_is_constant_not_lost_mass\": 64\n  },\n  \"scope\": \"finite deterministic quadratures, determinant arithmetic and singular examples, not unshifted BGS\",\n  \"total\": 493\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2517",
+    "path": "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/late-1-verify_planck_late_law-original-verify_planck_late_law.py.txt",
+    "sha256": "ab095772e108bae0c821a2926674591c38ee7793ccf4a18579ecd243d3fed3d1",
+    "mode": "original-normal-late-1-verify_planck_late_law",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"controls\": {\n    \"Bessel_local_sign_and_quadratic_envelope\": 65,\n    \"correlated_projection_union_bound_no_independence\": 256,\n    \"finite_circular_vs_Gaussian_composite_fourth_bound\": 12,\n    \"noncommuting_joint_determinant\": 16,\n    \"noncommuting_profiles_genuine\": 4,\n    \"profile_diagonal_fixed_positive\": 12,\n    \"small_ball_cutoff_exact_balance\": 64,\n    \"spectral_escape_is_constant_not_lost_mass\": 64\n  },\n  \"scope\": \"finite deterministic quadratures, determinant arithmetic and singular examples, not unshifted BGS\",\n  \"total\": 493\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2517",
+    "path": "computations/verification/verify_planck_late_law.py",
+    "sha256": "ab095772e108bae0c821a2926674591c38ee7793ccf4a18579ecd243d3fed3d1",
+    "mode": "optimizer-refusal-late-1-verify_planck_late_law-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_planck_late_law.py\", line 3, in <module>\n    if not __debug__:raise RuntimeError('No optimized verifier mode.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: No optimized verifier mode.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2517",
+    "path": "computations/verification/verify_planck_late_law.py",
+    "sha256": "ab095772e108bae0c821a2926674591c38ee7793ccf4a18579ecd243d3fed3d1",
+    "mode": "optimizer-refusal-late-1-verify_planck_late_law-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_planck_late_law.py\", line 3, in <module>\n    if not __debug__:raise RuntimeError('No optimized verifier mode.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: No optimized verifier mode.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2517",
+    "path": "computations/verification/verify_planck_late_law.py",
+    "sha256": "ab095772e108bae0c821a2926674591c38ee7793ccf4a18579ecd243d3fed3d1",
+    "mode": "optimizer-refusal-late-1-verify_planck_late_law-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_planck_late_law.py\", line 3, in <module>\n    if not __debug__:raise RuntimeError('No optimized verifier mode.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: No optimized verifier mode.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2517",
+    "path": "computations/verification/verify_planck_late_law.py",
+    "sha256": "ab095772e108bae0c821a2926674591c38ee7793ccf4a18579ecd243d3fed3d1",
+    "mode": "optimizer-refusal-late-1-verify_planck_late_law-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_planck_late_law.py\", line 3, in <module>\n    if not __debug__:raise RuntimeError('No optimized verifier mode.')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: No optimized verifier mode.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2517",
+    "path": "formalization/Bgs/NativeCenteredLateLawFinite.lean",
+    "sha256": "a7d1cda2c2a1fdd79824e083b8d105ae31bfd2ec85294449de3af3ebdcec5525",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.NativeCenteredLateLawFinite.finiteInfluence' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCenteredLateLawFinite.twoEigenTail' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCenteredLateLawFinite.densityCutoff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCenteredLateLawFinite.commonProfile' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCenteredLateLawFinite.covarianceTrace' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCenteredLateLawFinite.traceTailWeight' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeCenteredLateLawFinite.finiteDust' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  }
+]

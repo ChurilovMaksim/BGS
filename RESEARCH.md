@@ -1,5 +1,7 @@
 # BGS research brief
 
+Independently reviewed unequal-level native thermal spectrum, finite common-path heat transport, colored noise, and separate native damped and late-time responses. Source hypotheses are individual; none supplies the unmarked fixed-time Sine2 law.
+
 Five independently reviewed results on native damped resonances, genuine finite Brownian time, signed Dyson deletion, mixed resolvent stability and general Weyl apertures. Finite native, asymptotic native operator-level and deterministic comparison statements are kept distinct; literal BGS remains open.
 
 Reviewed native contact/noise transport, Planck obstruction, off-shell heat identities and bounded crystallization. Scope stays individual to each theorem; no native Sine2 or signed J2 evaluation.

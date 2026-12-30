@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2514",
+    "path": "computations/verification/verify_native_uniform_heat_paths.py",
+    "sha256": "3fd874da2d525b9c5143a5c338fad1d940ae7c34d7d0cfb65de149bd60e083e8",
+    "mode": "positive-normal-paths-1-verify_native_uniform_heat_paths",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"C_j\": [\"28518519755308763689/58666842643397811200\", \"204647236029769691/458334708151545400\", \"95353224204671094923/234667370573591244800\", \"383019364673541731/1047622190060675200\"], \"checks\": {\"direct_generator_basis_matches_split_join\": 54, \"drift_bound\": 54, \"exact_four_positive_means\": 4, \"expectation_guard\": 1, \"gradient_bracket_normalization\": 54, \"level1_path_guard\": 1, \"n1_exceptionless_probability\": 1, \"n2_exceptionless_probability\": 1, \"noncommuting_common_left_transport\": 54, \"one_clock_correct_common_time\": 128, \"path_guard\": 1, \"step_martingale_exponent\": 128, \"stronger_level1_exponent\": 128, \"stronger_level1_means\": 4, \"terminal_martingale_exponent\": 128, \"time_mesh_modulus_budget\": 1}, \"expectation_guard\": \"4673152693789712383157477273600285037566701/1157132630735536199519235271186874236928000\", \"path_guard\": \"3665646060220696046006366858647062549091053/1157132630735536199519235271186874236928000\", \"scope\": \"exact deterministic finite guards; no empirical Brownian concentration claim\", \"total\": 742}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2514",
+    "path": "computations/verification/verify_native_uniform_heat_paths.py",
+    "sha256": "3fd874da2d525b9c5143a5c338fad1d940ae7c34d7d0cfb65de149bd60e083e8",
+    "mode": "positive-repeat-paths-1-verify_native_uniform_heat_paths",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"C_j\": [\"28518519755308763689/58666842643397811200\", \"204647236029769691/458334708151545400\", \"95353224204671094923/234667370573591244800\", \"383019364673541731/1047622190060675200\"], \"checks\": {\"direct_generator_basis_matches_split_join\": 54, \"drift_bound\": 54, \"exact_four_positive_means\": 4, \"expectation_guard\": 1, \"gradient_bracket_normalization\": 54, \"level1_path_guard\": 1, \"n1_exceptionless_probability\": 1, \"n2_exceptionless_probability\": 1, \"noncommuting_common_left_transport\": 54, \"one_clock_correct_common_time\": 128, \"path_guard\": 1, \"step_martingale_exponent\": 128, \"stronger_level1_exponent\": 128, \"stronger_level1_means\": 4, \"terminal_martingale_exponent\": 128, \"time_mesh_modulus_budget\": 1}, \"expectation_guard\": \"4673152693789712383157477273600285037566701/1157132630735536199519235271186874236928000\", \"path_guard\": \"3665646060220696046006366858647062549091053/1157132630735536199519235271186874236928000\", \"scope\": \"exact deterministic finite guards; no empirical Brownian concentration claim\", \"total\": 742}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2514",
+    "path": "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/paths-1-verify_native_uniform_heat_paths-original-verify_native_uniform_heat_paths.py.txt",
+    "sha256": "44b305774491cfb464dac84db7aafdba22ade37c35cee8b145cd776e83faa3a0",
+    "mode": "original-normal-paths-1-verify_native_uniform_heat_paths",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\"C_j\": [\"28518519755308763689/58666842643397811200\", \"204647236029769691/458334708151545400\", \"95353224204671094923/234667370573591244800\", \"383019364673541731/1047622190060675200\"], \"checks\": {\"direct_generator_basis_matches_split_join\": 54, \"drift_bound\": 54, \"exact_four_positive_means\": 4, \"expectation_guard\": 1, \"gradient_bracket_normalization\": 54, \"level1_path_guard\": 1, \"n1_exceptionless_probability\": 1, \"n2_exceptionless_probability\": 1, \"noncommuting_common_left_transport\": 54, \"one_clock_correct_common_time\": 128, \"path_guard\": 1, \"step_martingale_exponent\": 128, \"stronger_level1_exponent\": 128, \"stronger_level1_means\": 4, \"terminal_martingale_exponent\": 128, \"time_mesh_modulus_budget\": 1}, \"expectation_guard\": \"4673152693789712383157477273600285037566701/1157132630735536199519235271186874236928000\", \"path_guard\": \"3665646060220696046006366858647062549091053/1157132630735536199519235271186874236928000\", \"scope\": \"exact deterministic finite guards; no empirical Brownian concentration claim\", \"total\": 742}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2514",
+    "path": "computations/verification/verify_native_uniform_heat_paths.py",
+    "sha256": "3fd874da2d525b9c5143a5c338fad1d940ae7c34d7d0cfb65de149bd60e083e8",
+    "mode": "optimizer-refusal-paths-1-verify_native_uniform_heat_paths-O",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_uniform_heat_paths.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2514",
+    "path": "computations/verification/verify_native_uniform_heat_paths.py",
+    "sha256": "3fd874da2d525b9c5143a5c338fad1d940ae7c34d7d0cfb65de149bd60e083e8",
+    "mode": "optimizer-refusal-paths-1-verify_native_uniform_heat_paths-OO",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_uniform_heat_paths.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2514",
+    "path": "computations/verification/verify_native_uniform_heat_paths.py",
+    "sha256": "3fd874da2d525b9c5143a5c338fad1d940ae7c34d7d0cfb65de149bd60e083e8",
+    "mode": "optimizer-refusal-paths-1-verify_native_uniform_heat_paths-env1",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_uniform_heat_paths.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2514",
+    "path": "computations/verification/verify_native_uniform_heat_paths.py",
+    "sha256": "3fd874da2d525b9c5143a5c338fad1d940ae7c34d7d0cfb65de149bd60e083e8",
+    "mode": "optimizer-refusal-paths-1-verify_native_uniform_heat_paths-env2",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<repo>/computations/verification/verify_native_uniform_heat_paths.py\", line 2, in <module>\n    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2514",
+    "path": "formalization/Bgs/NativeUniformHeatPathsFinite.lean",
+    "sha256": "c0136cb87a68d1923bca23244817999bb8c9e87c22242e0d1821c2947c9c4579",
+    "mode": "lean",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.NativeUniformHeatPaths.dimension_tower_low' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeUniformHeatPaths.clock_square_upper' does not depend on any axioms\n'Bgs.NativeUniformHeatPaths.drift_loss_grid' does not depend on any axioms\n'Bgs.NativeUniformHeatPaths.drift_loss_level_one' does not depend on any axioms\n'Bgs.NativeUniformHeatPaths.real_imag_budget' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeUniformHeatPaths.four_times_union_count' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeUniformHeatPaths.terminal_exp_margin_cleared' does not depend on any axioms\n'Bgs.NativeUniformHeatPaths.increment_exp_margin_cleared' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeUniformHeatPaths.stronger_endpoint_margin_cleared' does not depend on any axioms\n'Bgs.NativeUniformHeatPaths.stronger_increment_margin_cleared' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeUniformHeatPaths.select_four_mean' does not depend on any axioms\n'Bgs.NativeUniformHeatPaths.select_four_path' does not depend on any axioms\n'Bgs.NativeUniformHeatPaths.join_pair_coeff' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeUniformHeatPaths.grid_cardinality_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "stderr": ""
+  }
+]

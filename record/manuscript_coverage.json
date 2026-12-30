@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "abb160a4b792fba9201d5bee6d9ecf9189f00d112cac63fe2bcb0530e762bbf6",
+  "registry_sha256": "b8f5db97162bb3a756d4d0267a8662c33c5c35251e6e65e17b64f2b0cda2976f",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -135,6 +135,7 @@
     "manuscript/unified_sections/neumann_reviewed_frontier_2493_2498.tex",
     "manuscript/unified_sections/neumann_native_perturbation_and_heat_frontier_2499_2507.tex",
     "manuscript/unified_sections/neumann_native_resonance_dyson_resolvent_2508_2512.tex",
+    "manuscript/unified_sections/neumann_thermal_noise_resonance_2513_2517.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -202,15 +203,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2449,
-    "claim_sources": 2208,
-    "claims_with_prose_locator": 2310,
+    "claims": 2454,
+    "claim_sources": 2213,
+    "claims_with_prose_locator": 2315,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 56,
-    "claims_with_either_locator": 2449,
+    "claims_with_either_locator": 2454,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3481,
-    "topic_paths_without_direct_registered_claim": 1284
+    "maintained_topic_paths": 3492,
+    "topic_paths_without_direct_registered_claim": 1290
   },
   "claims": [
     {
@@ -114130,6 +114131,251 @@
       ],
       "registered_boundary": "For any admissible fixed nonnegative Schwartz aperture and radii R tending to infinity with R=o(N^(2/3)), the true native resonance angular damping mass tends to Haar with explicit total c_b, and centered mass to c_b−a_b. The natural absorption clock is mR²/N². No uniformity at or above the endpoint, full unitary gap, or Sine₂ law follows.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2513",
+      "state": "proved",
+      "title": "Entire native unequal-level thermal aperture spectrum and all-channel oscillator compression",
+      "source": "mathematics/fixed-map/registration_trace_2513.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_thermal_noise_resonance_2513_2517.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_thermal_noise_resonance_2513_2517.tex",
+          "line": 6
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2494",
+        "BGS-TRACE-2504"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/MANIFEST.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/finite_replay.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/canonical_render.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/README.md",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/verifier_adaptations.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/audits/thermal-audit_operator_thermal.md",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/thermal-1-attachment-finite.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/thermal-1-attachment-guard-O.log",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/thermal-1-attachment-guard-OO.log",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/thermal-1-attachment-guard-env.log",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/thermal-1-attachment-independent--audit_operator_thermal.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/thermal-1-attachment-independent--audit_operator_thermal.md",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/thermal-1-attachment-independent--audit_operator_thermal.py.txt",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/thermal-1-attachment-lean.log",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/thermal-1-attachment-manifest.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/thermal-1-manifest.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/thermal-1-verify_native_all_thermal_code_operator_spectrum-original-verify_native_all_thermal_code_operator_spectrum.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_all_thermal_code_operator_spectrum.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAllThermalCodeOperatorSpectrumFinite.lean"
+      ],
+      "registered_boundary": "Across the physical unequal odd levels, at fixed relative positive thermal aperture, the entire singular spectrum of the unmeasured weighted return is approximated by a repeated compact oscillator spectrum with the explicit kick-dependent error. No uniformity at arbitrarily broad thermal marks, full same-level gap, or unmarked canonical statistic follows.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2514",
+      "state": "proved",
+      "title": "Simultaneous native finite-tower excess on one genuine unitary Brownian path",
+      "source": "mathematics/fixed-map/registration_trace_2514.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_thermal_noise_resonance_2513_2517.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_thermal_noise_resonance_2513_2517.tex",
+          "line": 75
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-807",
+        "BGS-TRACE-2092",
+        "BGS-TRACE-2488",
+        "BGS-TRACE-2509"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/MANIFEST.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/finite_replay.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/canonical_render.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/README.md",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/verifier_adaptations.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/audits/paths-audit_uniform_native_heat_path.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/audits/paths-audit_uniform_native_heat_path.md",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/audits/paths-audit_uniform_native_heat_path.py.txt",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/audits/paths-native_uniform_heat_path_audit.md",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/paths-1-attachment-NativeUniformHeatPathsFinite_receipt.txt",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/paths-1-attachment-native_heat_paths_replay.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/paths-1-attachment-native_uniform_paths_manifest.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/paths-1-manifest.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/paths-1-verify_native_uniform_heat_paths-original-verify_native_uniform_heat_paths.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_uniform_heat_paths.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeUniformHeatPathsFinite.lean"
+      ],
+      "registered_boundary": "Through all finite native tower levels n=1 to 32, the actual canonical variance exceeds 3 with probability above 99% at every microscopic age up to 1/200 on a single Brownian path. No extrapolation to level 33 or to infinity, and no concentration of the summed small-mode energy is asserted.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2515",
+      "state": "proved",
+      "title": "Colored Planck-noise cluster splitting and failure of original marked-resonance invariance",
+      "source": "mathematics/fixed-map/registration_trace_2515.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_thermal_noise_resonance_2513_2517.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_thermal_noise_resonance_2513_2517.tex",
+          "line": 133
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-556",
+        "BGS-FM-013",
+        "BGS-TRACE-2507",
+        "BGS-TRACE-1005"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/MANIFEST.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/finite_replay.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/canonical_render.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/README.md",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/verifier_adaptations.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/audits/color-audit_colored_regularizer.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/audits/color-audit_colored_regularizer.md",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/audits/color-audit_colored_regularizer.py.txt",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/color-1-attachment-ColoredPlanckClusterFinite.log",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/color-1-attachment-colored-evidence.sha256",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/color-1-attachment-colored_finite.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/color-1-manifest.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/color-1-verify_colored_planck_clusters-original-verify_colored_planck_clusters.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_colored_planck_clusters.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ColoredPlanckClusterFinite.lean"
+      ],
+      "registered_boundary": "The centered, colored Gaussian Planck noise has uniform traceless response on every rank-at-least-two spectral subspace; in the same noise field, maximal time pinching still depresses the marked microscopic peak. This is not a result about iid perturbations or an unmarked native spectral limit.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2516",
+      "state": "proved",
+      "title": "Quantitative full damped resonance depth and angular discrepancy at logarithmic clocks",
+      "source": "mathematics/fixed-map/registration_trace_2516.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_thermal_noise_resonance_2513_2517.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_thermal_noise_resonance_2513_2517.tex",
+          "line": 177
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2218",
+        "BGS-TRACE-2484",
+        "BGS-TRACE-2508"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/MANIFEST.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/finite_replay.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/canonical_render.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/README.md",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/verifier_adaptations.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/audits/rate-audit_resonance_rate.md",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/audits/rate-native_quantitative_resonance_audit.md",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/rate-1-attachment-finite.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/rate-1-attachment-guard-O.log",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/rate-1-attachment-guard-OO.log",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/rate-1-attachment-guard-env.log",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/rate-1-attachment-independent--audit_resonance_rate.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/rate-1-attachment-independent--audit_resonance_rate.md",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/rate-1-attachment-independent--audit_resonance_rate.py.txt",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/rate-1-attachment-independent--native_quantitative_resonance_audit.md",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/rate-1-attachment-lean.log",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/rate-1-attachment-manifest.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/rate-1-manifest.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/rate-1-verify_native_quantitative_resonance_depth-original-verify_native_quantitative_resonance_depth.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_quantitative_resonance_depth.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeQuantitativeResonanceDepthFinite.lean"
+      ],
+      "registered_boundary": "At the physical Planck Gaussian contact, and for fixed subcubic Weyl-aperture profiles satisfying the stated hypotheses, the total squared logarithmic depths and weighted all-arc angular discrepancy obey distinct inverse-logarithmic and inverse-double-logarithmic estimates. These do not imply unmarked level spacing or a raw Heisenberg-clock law.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2517",
+      "state": "proved",
+      "title": "Joint late-time law of centered native Planck response and simultaneous small-ball exclusion",
+      "source": "mathematics/fixed-map/registration_trace_2517.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_thermal_noise_resonance_2513_2517.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_thermal_noise_resonance_2513_2517.tex",
+          "line": 244
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2507",
+        "BGS-TRACE-2497",
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1506"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/MANIFEST.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/finite_replay.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/canonical_render.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/README.md",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/verifier_adaptations.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/audits/late-independent_centered_late_law.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/audits/late-independent_centered_late_law.py.txt",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/audits/late-independent_centered_late_law_audit.md",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/late-1-attachment-guard-O.log",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/late-1-attachment-guard-OO.log",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/late-1-attachment-guard-env.log",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/late-1-attachment-lean_receipt.txt",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/late-1-attachment-numerical_receipt.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/late-1-manifest.json",
+        "evidence/research/neumann_thermal_noise_resonance_2513_2517_20261230/packets/late-1-verify_planck_late_law-original-verify_planck_late_law.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_planck_late_law.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCenteredLateLawFinite.lean"
+      ],
+      "registered_boundary": "Uniform in arbitrary finite nonnegative clock profiles, the centered response on the projectively independent native tower has a determinant Laplace comparison and a quantitative small-ball bound in late translates. Time averaging is taken at fixed dimension first. Neither a particular Gaussian comparator spectrum nor a fixed physical unmarked clock law is asserted.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -119587,6 +119833,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_all_thermal_code_operator_spectrum_and_squeezing.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_all_time_coherent_history_reversibility_and_sharp_frame_duality.md",
       "topics": [
         "fixed-map"
@@ -120333,6 +120586,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_centered_planck_full_late_law_and_small_ball.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_centered_planck_weyl_packing_and_true_phase_variance.md",
       "topics": [
         "fixed-map"
@@ -120671,6 +120931,20 @@
     },
     {
       "source": "mathematics/fixed-map/native_collective_total_hop_semiclassical_pair_support.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_colored_planck_uniform_noncentral_regularizer.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_colored_time_pinching_marked_resonance_obstruction.md",
       "topics": [
         "fixed-map"
       ],
@@ -126521,6 +126795,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_quantitative_resonance_depth_and_angular_window.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_quantitative_static_exterior_all_scales.md",
       "topics": [
         "fixed-map"
@@ -128784,6 +129065,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1976"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_uniform_heat_paths_clock_excess_through32.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_uniform_kick_basis_markov_singular_gap_normalized_commutators.md",
@@ -140907,6 +141195,51 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2512"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2513.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2513"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2514.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2514"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2515.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2515"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2516.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2516"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2517.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2517"
       ]
     },
     {

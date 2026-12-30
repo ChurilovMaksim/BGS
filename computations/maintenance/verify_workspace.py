@@ -254,6 +254,11 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_colored_planck_clusters',
+    'verify_native_all_thermal_code_operator_spectrum',
+    'verify_native_quantitative_resonance_depth',
+    'verify_native_uniform_heat_paths',
+    'verify_planck_late_law',
     'verify_deletion_extended_sine',
     'verify_general_weyl_resonance',
     'verify_native_genuine_fixed_time',

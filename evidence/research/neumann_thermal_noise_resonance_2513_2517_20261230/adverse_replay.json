@@ -1,0 +1,50 @@
+{
+  "scope": "Fresh exact manifest-bound actual scientific predicate failure controls on all maintained finite verifiers; no analytic inference.",
+  "runs": [
+    {
+      "tag": "thermal-1-verify_native_all_thermal_code_operator_spectrum",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "91f624b69de7b6f5da082dca83630b07ad0ef67ef88494f994424adb454f1072",
+      "mutant_sha256": "5304eef5c2f52de7b07a07d9f48a8aade645d4563d27584ee9ef3fd417e29882",
+      "line": 41,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_all_thermal_code_operator_spectrum.py\", line 150, in <module>\n    print(json.dumps(run(), sort_keys=True, indent=2))\n                     ^^^^^\n  File \"<isolated-test>/verify_native_all_thermal_code_operator_spectrum.py\", line 121, in run\n    E = trueE(N, M, q)\n        ^^^^^^^^^^^^^^\n  File \"<isolated-test>/verify_native_all_thermal_code_operator_spectrum.py\", line 69, in trueE\n    req(False, 'true signed E Hermitian')\n  File \"<isolated-test>/verify_native_all_thermal_code_operator_spectrum.py\", line 11, in req\n    raise RuntimeError(tag)\nRuntimeError: true signed E Hermitian\n"
+    },
+    {
+      "tag": "paths-1-verify_native_uniform_heat_paths",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "3fd874da2d525b9c5143a5c338fad1d940ae7c34d7d0cfb65de149bd60e083e8",
+      "mutant_sha256": "3e92f62aef7df9ca2feab40fd6104d025f88a61daf6827d71ba3fce85ce8ce30",
+      "line": 68,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_uniform_heat_paths.py\", line 123, in <module>\n    main()\n  File \"<isolated-test>/verify_native_uniform_heat_paths.py\", line 114, in main\n    ok('expectation_guard', False)\n  File \"<isolated-test>/verify_native_uniform_heat_paths.py\", line 12, in ok\n    raise ArithmeticError(k)\nArithmeticError: expectation_guard\n"
+    },
+    {
+      "tag": "color-1-verify_colored_planck_clusters",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "50d11bd5a229332123544873276f9b3429146ba5b8d6b718736b84887fb17211",
+      "mutant_sha256": "73df77371ab54eaa5d2e89b61abc6ce6e5c82b9e31dd9f5083488f76e321b640",
+      "line": 12,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_colored_planck_clusters.py\", line 124, in <module>\n    run(n, r)\n  File \"<isolated-test>/verify_colored_planck_clusters.py\", line 52, in run\n    same(F @ K1, K1, 'exact-periodized-discrete-Gaussian-self-dual')\n  File \"<isolated-test>/verify_colored_planck_clusters.py\", line 18, in same\n    ck(False, k)\n  File \"<isolated-test>/verify_colored_planck_clusters.py\", line 12, in ck\n    raise RuntimeError(k)\nRuntimeError: exact-periodized-discrete-Gaussian-self-dual\n"
+    },
+    {
+      "tag": "rate-1-verify_native_quantitative_resonance_depth",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "7cc5d95ba4daf9546fac420b8c09ddb5b91d7383a4a24f8fa410de1f1722437e",
+      "mutant_sha256": "b8d95f9b349b480e26483f387e31f65ca6b89aac1380779d8ae0a1373d45585d",
+      "line": 83,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_quantitative_resonance_depth.py\", line 143, in <module>\n    print(json.dumps(run(), sort_keys=True, indent=2))\n                     ^^^^^\n  File \"<isolated-test>/verify_native_quantitative_resonance_depth.py\", line 140, in run\n    req(False, 'adverse cases truly fail')\n  File \"<isolated-test>/verify_native_quantitative_resonance_depth.py\", line 12, in req\n    raise RuntimeError(t)\nRuntimeError: adverse cases truly fail\n"
+    },
+    {
+      "tag": "late-1-verify_planck_late_law",
+      "mode": "actual_scientific_predicate_false_control",
+      "source_sha256": "ab095772e108bae0c821a2926674591c38ee7793ccf4a18579ecd243d3fed3d1",
+      "mutant_sha256": "0849f999fdd162a089ef41efcfcd440527d9dbb97d6ba61405f8e5ac60a07a34",
+      "line": 30,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_planck_late_law.py\", line 44, in <module>\n    yn(n)\n  File \"<isolated-test>/verify_planck_late_law.py\", line 42, in yn\n    ck(False, 'noncommuting_profiles_genuine')\n  File \"<isolated-test>/verify_planck_late_law.py\", line 13, in ck\n    raise AssertionError(k)\nAssertionError: noncommuting_profiles_genuine\n"
+    }
+  ]
+}

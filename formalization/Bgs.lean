@@ -1688,3 +1688,8 @@ import Bgs.NativeGenuineFixedTimeFinite
 import Bgs.DysonSignedDeletionFinite
 import Bgs.UngaugedSubspacingResolventFinite
 import Bgs.GeneralWeylResonanceFinite
+import Bgs.NativeAllThermalCodeOperatorSpectrumFinite
+import Bgs.NativeUniformHeatPathsFinite
+import Bgs.ColoredPlanckClusterFinite
+import Bgs.NativeQuantitativeResonanceDepthFinite
+import Bgs.NativeCenteredLateLawFinite

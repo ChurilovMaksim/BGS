@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2449 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2512.**
-Доказано в заявленном объёме: 2378; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2454 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2517.**
+Доказано в заявленном объёме: 2383; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2517](mathematics/fixed-map/registration_trace_2517.md) | Joint late-time law of centered native Planck response and simultaneous small-ball exclusion | proved |
+| [BGS-TRACE-2516](mathematics/fixed-map/registration_trace_2516.md) | Quantitative full damped resonance depth and angular discrepancy at logarithmic clocks | proved |
+| [BGS-TRACE-2515](mathematics/fixed-map/registration_trace_2515.md) | Colored Planck-noise cluster splitting and failure of original marked-resonance invariance | proved |
+| [BGS-TRACE-2514](mathematics/fixed-map/registration_trace_2514.md) | Simultaneous native finite-tower excess on one genuine unitary Brownian path | proved |
+| [BGS-TRACE-2513](mathematics/fixed-map/registration_trace_2513.md) | Entire native unequal-level thermal aperture spectrum and all-channel oscillator compression | proved |
 | [BGS-TRACE-2512](mathematics/fixed-map/registration_trace_2512.md) | General subcubic Weyl-aperture normalized resonance law and natural absorption clock | proved |
 | [BGS-TRACE-2511](mathematics/fixed-map/registration_trace_2511.md) | Ungauged physical subspacing resolvent stability for static native real-unitary noise | proved |
 | [BGS-TRACE-2510](mathematics/fixed-map/registration_trace_2510.md) | Sparse signed Dyson deletion and stationary extended-Sine comparators carrying arbitrary initial diffraction excess | proved |
@@ -139,11 +144,6 @@ $$
 | [BGS-TRACE-2504](mathematics/fixed-map/registration_trace_2504.md) | Effective center transport and simultaneous native critical-code escape at a fixed clock | proved |
 | [BGS-TRACE-2503](mathematics/fixed-map/registration_trace_2503.md) | Subharmonic order and quantitative finite Blaschke crystallization from a bounded off-shell detector | proved |
 | [BGS-TRACE-2502](mathematics/fixed-map/registration_trace_2502.md) | Adaptive off-shell realization of fixed-height determinant data by the complete unitary heat second moment | proved |
-| [BGS-TRACE-2501](mathematics/fixed-map/registration_trace_2501.md) | Unavoidable scalar capacity for synchronous native Planck contacts and centered Gram hierarchy | proved |
-| [BGS-TRACE-2500](mathematics/fixed-map/registration_trace_2500.md) | True real-unitary quenched transport and a mean-drift cluster countermodel | proved |
-| [BGS-TRACE-2499](mathematics/fixed-map/registration_trace_2499.md) | Dense all-dates native contact transform and static holomorphic Gabor perturbation | proved |
-| [BGS-TRACE-2498](mathematics/fixed-map/registration_trace_2498.md) | Full untwirled native relative-aperture return and critical-code escape at all admissible apertures | proved |
-| [BGS-TRACE-2497](mathematics/fixed-map/registration_trace_2497.md) | Clock-averaged erasure of prespecified asynchronous contact graphs in exact native Gabor pair words | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
