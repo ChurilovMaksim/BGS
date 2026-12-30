@@ -1,0 +1,46 @@
+{
+  "author_finite": {
+    "new all-temperature": 1515,
+    "physical Fourier/Green": 1138
+  },
+  "direct_dependencies": [
+    "FM001",
+    "FM006",
+    "TRACE625",
+    "TRACE651",
+    "TRACE1878 with physical_native_all_frequency_uniform_first_response_and_peak_orbit_20261208 and entropy_costed_toral_character_smoothing",
+    "TRACE1889 pressure-disk companion and physical_exact_tripling_pressure_sign",
+    "TRACE1921",
+    "62f6057d factor-entropy theorem"
+  ],
+  "files": {
+    "NativeW6DisplacementThermometry.lean": "94b4694afaa649c0439be3303b3e733f67bf83594614bb59d4a70896969a60c1",
+    "audit_native_physical_temperature_harmonic_independent.md": "ddf324c26814a9a2604440226c4bc19f98183fd8445e19179762af981d51fd33",
+    "finite.json": "aa4d141f919adffca2181e154f44c202029f53fc285fef76b26fd4ab1416b3db",
+    "lean_receipt.txt": "a40e6c453b5d9d96d95facbf91d9127375b0195d1387f9d4eadb0919273cba1c",
+    "native_single_harmonic_thermometry_and_separation_of_actual_w6_pair_populations.md": "de8587d98aafea17ceb7f38d0dd68b37292400b62cced94348eebf3ff9d92ae9",
+    "root_source_audit.md": "63ee36d63e8627548010579c40c76e1802c84ed67c706e4264ec230983602373",
+    "seventh_gabor_force_independent.json": "d89fef35f1f9b889ccec36c7cbdbfd3444fb54449e512cbfe03758aa6a728eba",
+    "temperature-finite.json": "5c1b3c8152535d8245db43740a7c3f880681f5e2165d7e043c84f80cba82e6b1",
+    "verify_literal_seventh_harmonic-guard--O.log": "e1b3f4eecfa900976b761b918566ca9c6eae48d792f50fbab135e77b85159af9",
+    "verify_literal_seventh_harmonic-guard--OO.log": "e1b3f4eecfa900976b761b918566ca9c6eae48d792f50fbab135e77b85159af9",
+    "verify_literal_seventh_harmonic-guard-env.log": "e1b3f4eecfa900976b761b918566ca9c6eae48d792f50fbab135e77b85159af9",
+    "verify_literal_seventh_harmonic.py": "1944840ad4a7452c290dd1fc68dbee0f44a90766940823393004e07e8dae2e16",
+    "verify_native_seventh_gabor_codes_and_force_cap_independent.py": "a5e186a52f4cc4e2a16eb0e69a4d5b8fe7c6117f9d7eeec92c965282c7d4345c",
+    "verify_temperature_thermometry-guard--O.log": "e1b3f4eecfa900976b761b918566ca9c6eae48d792f50fbab135e77b85159af9",
+    "verify_temperature_thermometry-guard--OO.log": "e1b3f4eecfa900976b761b918566ca9c6eae48d792f50fbab135e77b85159af9",
+    "verify_temperature_thermometry-guard-env.log": "e1b3f4eecfa900976b761b918566ca9c6eae48d792f50fbab135e77b85159af9",
+    "verify_temperature_thermometry.py": "00a4127d58ab74e8e5a2a9991b3ada708ff7d5f777a8e0f705b2912315da88b6"
+  },
+  "independent_audits": [
+    "root 63ee36d6",
+    "operator62 ddf324c2"
+  ],
+  "independent_finite": "operator62 separate 145-digit ordinary midpoint Fourier, 12 nonlinear inverse Green reconstructions and 72 thermal controls from its shared script: only thermal case groups pertain here.",
+  "lean": "10 finite rational/integer declarations only, including derivative algebra, monotone secant and threshold classifier. Not full thermodynamic formalization.",
+  "prior_art": "ab216e58 is an archived unadmitted predecessor; its area-only (t=1) result is NOT separately new and is intentionally excluded from this admission. Definitive \u00a7\u00a71\u20133 explicitly credit stronger earlier t=1 result.",
+  "scope": "one literal fixed unheated map: all-temperature quantitative monotone cosine of positive structural root *pair displacements*, separates actual absolute and square weights; does not determine the unmasked signed form factor or original eigenvalue Sine law",
+  "sha256": "de8587d98aafea17ceb7f38d0dd68b37292400b62cced94348eebf3ff9d92ae9",
+  "source": "native_single_harmonic_thermometry_and_separation_of_actual_w6_pair_populations.md",
+  "status": "exact source independently audited by root+operator62; strict finite Lean and separate numerics pass, hosted protected integration separate"
+}
