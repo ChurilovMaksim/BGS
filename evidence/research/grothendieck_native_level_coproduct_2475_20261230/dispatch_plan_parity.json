@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "scope": "Inert complete portable dispatch plan only, not a full hosted computation. All exact prior 2431 invocation rows remain, plus two separately reviewed standalone verification rows for the one unified additive level theorem. Recovered actual prior remote science tree; final pre-receipt exact science and local structural/strict receipt tree; newly recorded parity receipt itself is not a verifier.",
+  "prior_count": 2431,
+  "final_count": 2433,
+  "prior_plan_sha256": "3f0630243837fd4a6fe8310dea0b68e35d7e3a1fdb50a6d67988314d516ab301",
+  "final_plan_sha256": "6fbf6e870ac840c2bf2d791ac8f4d72553c1c89087b0cb26116159e07b43c085",
+  "pre_receipt_input_commit": "b8162db7ac61ac1587e9e80eb755275525028b64",
+  "pre_receipt_source_files": 43334,
+  "pre_receipt_source_tree_sha256": "21bbb7f117fcd0df50459364cb7b3752f39a5517de5a3bc7ca07bbd18a0ddec0",
+  "pre_receipt_plan_json_sha256": "5aeb8aa182d8b251be5077de7e10e67fffca60a2a9231bfe8059a7e5bf5e05e9",
+  "new_invocations": [
+    {
+      "name": "verify_native_additive_deck_twist",
+      "source": "computations/verification/verify_native_additive_deck_twist.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_native_additive_deck_twist.py"
+      ],
+      "producer": null
+    },
+    {
+      "name": "verify_native_additive_level_coproduct",
+      "source": "computations/verification/verify_native_additive_level_coproduct.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_native_additive_level_coproduct.py"
+      ],
+      "producer": null
+    }
+  ],
+  "all_prior_rows_exact": true,
+  "no_historical_replay_change": true
+}
