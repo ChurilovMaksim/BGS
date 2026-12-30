@@ -1,0 +1,33 @@
+from pathlib import Path
+import json,re,hashlib
+W=Path(__file__).resolve().parents[1];R=W/'integration-2548';E='evidence/research/neumann_free_shift_and_density_2542_2548_20261230';C='manuscript/unified_sections/neumann_free_shift_and_density_2542_2548.tex'
+sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
+def op(d,ms,n):
+ f=W/d/'manifest.json';assert sha(f).startswith(ms);a=json.loads(f.read_text())['files'];assert all(sha(f.parent/k)==v for k,v in a.items());return [(str(f.parent/k),v) for k,v in a.items()]+[(str(f),sha(f))]
+def sp(f,ms):
+ f=W/'spectral62'/f;assert sha(f).startswith(ms);a=json.loads(f.read_text())['sha256'];assert all(sha(W/k)==v for k,v in a.items());return [(str(W/k),v) for k,v in a.items()]+[(str(f),sha(f))]
+def sg(f,ms):
+ f=W/'signed_giant62'/f;assert sha(f).startswith(ms);a={k:v for v,k in map(str.split,f.read_text().splitlines())};assert all(sha(f.parent/k)==v for k,v in a.items());return [(str(f.parent/k),v) for k,v in a.items()]+[(str(f),sha(f))]
+def ff(d,ms):
+ dr=W/d;a=[p for p in dr.iterdir() if p.is_file()];assert len([p for p in a if sha(p).startswith(ms)])==1;return [(str(p),sha(p)) for p in a]
+def aa(*p):return sum(([str(f.relative_to(W)) for f in sorted(W.glob(k))] for k in p),[])
+def files(*p):return [(str(W/k),sha(W/k)) for k in p]
+claims=[]
+def row(n,t,proofs,deps,bound,assets,audits,lean,prior=()):
+ proof=[]
+ for s in proofs.split():
+  sel=[Path(k) for k,h in assets if h.startswith(s) and k.endswith('.md')];assert len(sel)==1,(n,s,sel);proof+=sel
+ for p in audits: assert (W/p).is_file()
+ checks=[Path(k) for k,h in assets if Path(k).name.startswith('verify_') and Path(k).suffix=='.py' and Path(k).parent in [p.parent for p in proof]]
+ le=[Path(k) for k,h in assets if k.endswith('.lean') and Path(k).parent in [p.parent for p in proof]]
+ # Explicit author gate count from frozen packages, verified using the full name list later.
+ assert sum(len(re.findall(r'^(?:theorem|lemma)\s+([^\s(:]+)',p.read_text(),re.M)) for p in le)==lean,(n,le)
+ claims.append(dict(n=n,title=t,proofs=list(dict.fromkeys(proof)),deps=[('BGS-TRACE-'+str(i) if isinstance(i,int) else i) for i in deps],boundary=bound,assets=dict(assets+files(*audits)),checks=list(dict.fromkeys(checks)),lean=list(dict.fromkeys(le)),prior=prior,external=[]))
+row(2542,'Full positive-time common-origin Sine law if and only if the initial mesoscopic density is flat','222a6232',['BGS-FLOW-014',2529,2534,2540],'For the original configuration and genuine circular Brownian evolution in the stated time regime, convergence at a common uniform origin is precisely equivalent to initial density flatness at the stated mesoscopic scales. This is not a claim that the original density is flat or that the unheated deterministic spectrum is Sine.',sp('native_origin_sine_density_iff_manifest.json','13e5982d'),[],12)
+row(2543,'Complete missing unheated native harmonic prefix and raw tent through level 29, and true diffusive pair pressure','84f1c482',[980,997,1013,1017,1848,'BGS-FM-007',2530],'All clocks in both original finite statistics are included for levels 25 through 29. The closed interval of early tower levels is not an asymptotic counterexample. Full heated gap-count upper bounds hold at a time averaged over the given interval, not necessarily at its endpoint.',sg('missing-literal-evidence.sha256','b386c529'),aa('frontier/audit_missing_raw_pressure.*','root-audit/native_missing_literal_complete_raw_prefix_and_true_diffusive_pressure_audit.md'),13)
+row(2544,'Nonstationary coherent sparse charges, arbitrary same-index spectators and nonlinear erasure loss','ef87da9a',[2536,2537,1005,1806],'The sparse-charge estimate and nonlinear loss apply to the specified nonstationary narrow bands of the native map with the same-index spectator. They do not prove a gap in the stationary sector or the unrestricted unheated two-point law.',op('operator-signatures','71ed7290',12),[],12)
+row(2545,'Fourth-order scrambling of the same frozen native Planck observable on translated Heisenberg windows','06a448b2',[2519,2531,2538,2521,2498],'The fourth-order mixed trace of the original propagator and one frozen observable is evaluated over translated long clock windows. This is not a claim about a fixed clock or the unmarked eigenvalue spacing process.',ff('frontier/scrambling','06a448b2'),aa('root-audit/native_true_frozen_planck_heisenberg_window_fourth_order_freeness_audit.md','frontier/audit_frozen_fourth.*','operator-external-audits/*native_otoc_free_fourth*'),12)
+row(2546,'Four alternating nonlinear spectral blocks of the same frozen field and sharp-projector scrambling','7be9738e',[2545,2531,2519],'All four fixed spectral functions can be polynomials or bounded and continuous almost everywhere for the limiting law. The conclusion averages translated long windows and includes sharp projectors; the four-block argument by itself does not establish full freeness or unmarked local spacing.',ff('frontier/scrambling-nonlinear','7be9738e'),aa('root-audit/native_four_nonlinear_spectral_blocks_audit.md','root-audit/*four_nonlinear_spectral_blocks_independent*','operator-external-audits/audit_four_nonlinear_spectral_blocks_independent.md'),10)
+row(2547,'Free Bernoulli shift and free Haar propagator in mixed star moments of the original marked Heisenberg calendars','ab222a07',[2546,2545,2519,2531],'All fixed mixed star moments of the original propagator power and frozen native field are controlled in translated long-window averages. This is a joint marked noncommutative law, not a guarantee at a single date, a local unmarked spacing theorem, or a priority claim.',ff('frontier/free-shift','ab222a07'),aa('root-audit/native_free_bernoulli_shift_and_haar_propagator_audit.md','root-audit/*free_bernoulli_shift_independent*','root-audit/free_shift_primary_context.md','operator-external-audits/*native_affine_free_shift_independent*','operator-external-audits/*native_all_even_freeness_independent*','frontier/audit_free_shift.*'),12)
+row(2548,'Unheated all-origin Poisson envelopes and full critical circular heat after unfolding by the endogenous density','20ea1617',[632,'BGS-FLOW-014',1847,2534,1005],'Pressure gives an unheated all-origin upper density envelope, not unit intensity. For positive genuine circular heat with qt above four by a fixed margin, the local Sine law uses its endogenous spatial density. No original fixed-strength unmarked local law follows.',op('frontier/critical','88a16043',6),aa('root-audit/native_pressure_critical_all_angle_sine_audit.md'),6)
+if __name__=='__main__':print([(z['n'],len(z['proofs']),len(z['checks']),len(z['lean']),len(z['assets'])) for z in claims])
