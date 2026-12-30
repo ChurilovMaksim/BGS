@@ -1,0 +1,108 @@
+[
+  {
+    "claim": "BGS-TRACE-2527",
+    "mode": "maintained",
+    "source_name": "verify_native_full_temporal_heat_and_sharp_relaxation.py",
+    "source_sha256": "425124a1a25817ed1e2f509078ae34c99257d71179a8f72104a26f680abe83de",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"allstate_bare_halftime\": [\n    {\n      \"half\": 4,\n      \"n\": 41,\n      \"s\": 1.0,\n      \"scaled\": 0.8486133113897139\n    },\n    {\n      \"half\": 5,\n      \"n\": 41,\n      \"s\": 0.6,\n      \"scaled\": 0.9293267915766374\n    },\n    {\n      \"half\": 13,\n      \"n\": 41,\n      \"s\": 0.22,\n      \"scaled\": 1.5740353688728324\n    },\n    {\n      \"half\": 34,\n      \"n\": 41,\n      \"s\": 0.075,\n      \"scaled\": 1.9944969014683993\n    },\n    {\n      \"half\": 100,\n      \"n\": 41,\n      \"s\": 0.025,\n      \"scaled\": 2.2876190453483405\n    },\n    {\n      \"half\": 4,\n      \"n\": 77,\n      \"s\": 1.0,\n      \"scaled\": 0.748530248433421\n    },\n    {\n      \"half\": 5,\n      \"n\": 77,\n      \"s\": 0.6,\n      \"scaled\": 0.8318814107047775\n    },\n    {\n      \"half\": 9,\n      \"n\": 77,\n      \"s\": 0.22,\n      \"scaled\": 1.012457733613263\n    },\n    {\n      \"half\": 24,\n      \"n\": 77,\n      \"s\": 0.075,\n      \"scaled\": 1.3576857845819454\n    },\n    {\n      \"half\": 71,\n      \"n\": 77,\n      \"s\": 0.025,\n      \"scaled\": 1.6011255534918414\n    },\n    {\n      \"half\": 5,\n      \"n\": 121,\n      \"s\": 1.0,\n      \"scaled\": 0.8626950820020005\n    },\n    {\n      \"half\": 6,\n      \"n\": 121,\n      \"s\": 0.6,\n      \"scaled\": 0.9284394159878023\n    },\n    {\n      \"half\": 10,\n      \"n\": 121,\n      \"s\": 0.22,\n      \"scaled\": 1.0705211031856754\n    },\n    {\n      \"half\": 22,\n      \"n\": 121,\n      \"s\": 0.075,\n      \"scaled\": 1.2135169987761358\n    },\n    {\n      \"half\": 60,\n      \"n\": 121,\n      \"s\": 0.025,\n      \"scaled\": 1.3394115667838744\n    },\n    {\n      \"half\": 5,\n      \"n\": 201,\n      \"s\": 1.0,\n      \"scaled\": 0.7932346718000682\n    },\n    {\n      \"half\": 6,\n      \"n\": 201,\n      \"s\": 0.6,\n      \"scaled\": 0.8608356484202865\n    },\n    {\n      \"half\": 10,\n      \"n\": 201,\n      \"s\": 0.22,\n      \"scaled\": 1.0153563042330596\n    },\n    {\n      \"half\": 23,\n      \"n\": 201,\n      \"s\": 0.075,\n      \"scaled\": 1.2341281567035227\n    },\n    {\n      \"half\": 63,\n      \"n\": 201,\n      \"s\": 0.025,\n      \"scaled\": 1.3906270221975092\n    },\n    {\n      \"half\": 5,\n      \"n\": 289,\n      \"s\": 1.0,\n      \"scaled\": 0.7500269985592126\n    },\n    {\n      \"half\": 6,\n      \"n\": 289,\n      \"s\": 0.6,\n      \"scaled\": 0.8182085935248186\n    },\n    {\n      \"half\": 10,\n      \"n\": 289,\n      \"s\": 0.22,\n      \"scaled\": 0.9792514984535354\n    },\n    {\n      \"half\": 22,\n      \"n\": 289,\n      \"s\": 0.075,\n      \"scaled\": 1.1579093617586615\n    },\n    {\n      \"half\": 60,\n      \"n\": 289,\n      \"s\": 0.025,\n      \"scaled\": 1.3138755175608865\n    }\n  ],\n  \"counts\": {\n    \"allword\": 3456,\n    \"clock_half\": 25,\n    \"conditional_interior\": 78,\n    \"distinct_heat\": 0,\n    \"distinct_static\": 15,\n    \"negative_chronology\": 42,\n    \"no_jump\": 21,\n    \"true_unitary_paths\": 70965,\n    \"weighted_defect\": 730840,\n    \"wide_rate\": 0,\n    \"wrong_conditioning\": 51\n  },\n  \"max_errors\": {\n    \"conditional\": 2.128494485469778e-15,\n    \"defect_ratio_max\": 0.9999997500000104,\n    \"full\": 5.430321648912068e-15,\n    \"paths\": 1.234568432448314e-13\n  },\n  \"scope\": \"Actual periodized Gabor Weyl compound heat. Exact one-body histories at nonliteral physical stress 0.0017; large-level clock controls are bare cat comparators, not unperturbed BGS.\",\n  \"status\": \"PASS\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2527",
+    "mode": "maintained-repeat",
+    "source_name": "verify_native_full_temporal_heat_and_sharp_relaxation.py",
+    "source_sha256": "425124a1a25817ed1e2f509078ae34c99257d71179a8f72104a26f680abe83de",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"allstate_bare_halftime\": [\n    {\n      \"half\": 4,\n      \"n\": 41,\n      \"s\": 1.0,\n      \"scaled\": 0.8486133113897139\n    },\n    {\n      \"half\": 5,\n      \"n\": 41,\n      \"s\": 0.6,\n      \"scaled\": 0.9293267915766374\n    },\n    {\n      \"half\": 13,\n      \"n\": 41,\n      \"s\": 0.22,\n      \"scaled\": 1.5740353688728324\n    },\n    {\n      \"half\": 34,\n      \"n\": 41,\n      \"s\": 0.075,\n      \"scaled\": 1.9944969014683993\n    },\n    {\n      \"half\": 100,\n      \"n\": 41,\n      \"s\": 0.025,\n      \"scaled\": 2.2876190453483405\n    },\n    {\n      \"half\": 4,\n      \"n\": 77,\n      \"s\": 1.0,\n      \"scaled\": 0.748530248433421\n    },\n    {\n      \"half\": 5,\n      \"n\": 77,\n      \"s\": 0.6,\n      \"scaled\": 0.8318814107047775\n    },\n    {\n      \"half\": 9,\n      \"n\": 77,\n      \"s\": 0.22,\n      \"scaled\": 1.012457733613263\n    },\n    {\n      \"half\": 24,\n      \"n\": 77,\n      \"s\": 0.075,\n      \"scaled\": 1.3576857845819454\n    },\n    {\n      \"half\": 71,\n      \"n\": 77,\n      \"s\": 0.025,\n      \"scaled\": 1.6011255534918414\n    },\n    {\n      \"half\": 5,\n      \"n\": 121,\n      \"s\": 1.0,\n      \"scaled\": 0.8626950820020005\n    },\n    {\n      \"half\": 6,\n      \"n\": 121,\n      \"s\": 0.6,\n      \"scaled\": 0.9284394159878023\n    },\n    {\n      \"half\": 10,\n      \"n\": 121,\n      \"s\": 0.22,\n      \"scaled\": 1.0705211031856754\n    },\n    {\n      \"half\": 22,\n      \"n\": 121,\n      \"s\": 0.075,\n      \"scaled\": 1.2135169987761358\n    },\n    {\n      \"half\": 60,\n      \"n\": 121,\n      \"s\": 0.025,\n      \"scaled\": 1.3394115667838744\n    },\n    {\n      \"half\": 5,\n      \"n\": 201,\n      \"s\": 1.0,\n      \"scaled\": 0.7932346718000682\n    },\n    {\n      \"half\": 6,\n      \"n\": 201,\n      \"s\": 0.6,\n      \"scaled\": 0.8608356484202865\n    },\n    {\n      \"half\": 10,\n      \"n\": 201,\n      \"s\": 0.22,\n      \"scaled\": 1.0153563042330596\n    },\n    {\n      \"half\": 23,\n      \"n\": 201,\n      \"s\": 0.075,\n      \"scaled\": 1.2341281567035227\n    },\n    {\n      \"half\": 63,\n      \"n\": 201,\n      \"s\": 0.025,\n      \"scaled\": 1.3906270221975092\n    },\n    {\n      \"half\": 5,\n      \"n\": 289,\n      \"s\": 1.0,\n      \"scaled\": 0.7500269985592126\n    },\n    {\n      \"half\": 6,\n      \"n\": 289,\n      \"s\": 0.6,\n      \"scaled\": 0.8182085935248186\n    },\n    {\n      \"half\": 10,\n      \"n\": 289,\n      \"s\": 0.22,\n      \"scaled\": 0.9792514984535354\n    },\n    {\n      \"half\": 22,\n      \"n\": 289,\n      \"s\": 0.075,\n      \"scaled\": 1.1579093617586615\n    },\n    {\n      \"half\": 60,\n      \"n\": 289,\n      \"s\": 0.025,\n      \"scaled\": 1.3138755175608865\n    }\n  ],\n  \"counts\": {\n    \"allword\": 3456,\n    \"clock_half\": 25,\n    \"conditional_interior\": 78,\n    \"distinct_heat\": 0,\n    \"distinct_static\": 15,\n    \"negative_chronology\": 42,\n    \"no_jump\": 21,\n    \"true_unitary_paths\": 70965,\n    \"weighted_defect\": 730840,\n    \"wide_rate\": 0,\n    \"wrong_conditioning\": 51\n  },\n  \"max_errors\": {\n    \"conditional\": 2.128494485469778e-15,\n    \"defect_ratio_max\": 0.9999997500000104,\n    \"full\": 5.430321648912068e-15,\n    \"paths\": 1.234568432448314e-13\n  },\n  \"scope\": \"Actual periodized Gabor Weyl compound heat. Exact one-body histories at nonliteral physical stress 0.0017; large-level clock controls are bare cat comparators, not unperturbed BGS.\",\n  \"status\": \"PASS\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2527",
+    "mode": "original",
+    "source_name": "verify_native_full_temporal_heat_and_sharp_relaxation.py",
+    "source_sha256": "425124a1a25817ed1e2f509078ae34c99257d71179a8f72104a26f680abe83de",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"allstate_bare_halftime\": [\n    {\n      \"half\": 4,\n      \"n\": 41,\n      \"s\": 1.0,\n      \"scaled\": 0.8486133113897139\n    },\n    {\n      \"half\": 5,\n      \"n\": 41,\n      \"s\": 0.6,\n      \"scaled\": 0.9293267915766374\n    },\n    {\n      \"half\": 13,\n      \"n\": 41,\n      \"s\": 0.22,\n      \"scaled\": 1.5740353688728324\n    },\n    {\n      \"half\": 34,\n      \"n\": 41,\n      \"s\": 0.075,\n      \"scaled\": 1.9944969014683993\n    },\n    {\n      \"half\": 100,\n      \"n\": 41,\n      \"s\": 0.025,\n      \"scaled\": 2.2876190453483405\n    },\n    {\n      \"half\": 4,\n      \"n\": 77,\n      \"s\": 1.0,\n      \"scaled\": 0.748530248433421\n    },\n    {\n      \"half\": 5,\n      \"n\": 77,\n      \"s\": 0.6,\n      \"scaled\": 0.8318814107047775\n    },\n    {\n      \"half\": 9,\n      \"n\": 77,\n      \"s\": 0.22,\n      \"scaled\": 1.012457733613263\n    },\n    {\n      \"half\": 24,\n      \"n\": 77,\n      \"s\": 0.075,\n      \"scaled\": 1.3576857845819454\n    },\n    {\n      \"half\": 71,\n      \"n\": 77,\n      \"s\": 0.025,\n      \"scaled\": 1.6011255534918414\n    },\n    {\n      \"half\": 5,\n      \"n\": 121,\n      \"s\": 1.0,\n      \"scaled\": 0.8626950820020005\n    },\n    {\n      \"half\": 6,\n      \"n\": 121,\n      \"s\": 0.6,\n      \"scaled\": 0.9284394159878023\n    },\n    {\n      \"half\": 10,\n      \"n\": 121,\n      \"s\": 0.22,\n      \"scaled\": 1.0705211031856754\n    },\n    {\n      \"half\": 22,\n      \"n\": 121,\n      \"s\": 0.075,\n      \"scaled\": 1.2135169987761358\n    },\n    {\n      \"half\": 60,\n      \"n\": 121,\n      \"s\": 0.025,\n      \"scaled\": 1.3394115667838744\n    },\n    {\n      \"half\": 5,\n      \"n\": 201,\n      \"s\": 1.0,\n      \"scaled\": 0.7932346718000682\n    },\n    {\n      \"half\": 6,\n      \"n\": 201,\n      \"s\": 0.6,\n      \"scaled\": 0.8608356484202865\n    },\n    {\n      \"half\": 10,\n      \"n\": 201,\n      \"s\": 0.22,\n      \"scaled\": 1.0153563042330596\n    },\n    {\n      \"half\": 23,\n      \"n\": 201,\n      \"s\": 0.075,\n      \"scaled\": 1.2341281567035227\n    },\n    {\n      \"half\": 63,\n      \"n\": 201,\n      \"s\": 0.025,\n      \"scaled\": 1.3906270221975092\n    },\n    {\n      \"half\": 5,\n      \"n\": 289,\n      \"s\": 1.0,\n      \"scaled\": 0.7500269985592126\n    },\n    {\n      \"half\": 6,\n      \"n\": 289,\n      \"s\": 0.6,\n      \"scaled\": 0.8182085935248186\n    },\n    {\n      \"half\": 10,\n      \"n\": 289,\n      \"s\": 0.22,\n      \"scaled\": 0.9792514984535354\n    },\n    {\n      \"half\": 22,\n      \"n\": 289,\n      \"s\": 0.075,\n      \"scaled\": 1.1579093617586615\n    },\n    {\n      \"half\": 60,\n      \"n\": 289,\n      \"s\": 0.025,\n      \"scaled\": 1.3138755175608865\n    }\n  ],\n  \"counts\": {\n    \"allword\": 3456,\n    \"clock_half\": 25,\n    \"conditional_interior\": 78,\n    \"distinct_heat\": 0,\n    \"distinct_static\": 15,\n    \"negative_chronology\": 42,\n    \"no_jump\": 21,\n    \"true_unitary_paths\": 70965,\n    \"weighted_defect\": 730840,\n    \"wide_rate\": 0,\n    \"wrong_conditioning\": 51\n  },\n  \"max_errors\": {\n    \"conditional\": 2.128494485469778e-15,\n    \"defect_ratio_max\": 0.9999997500000104,\n    \"full\": 5.430321648912068e-15,\n    \"paths\": 1.234568432448314e-13\n  },\n  \"scope\": \"Actual periodized Gabor Weyl compound heat. Exact one-body histories at nonliteral physical stress 0.0017; large-level clock controls are bare cat comparators, not unperturbed BGS.\",\n  \"status\": \"PASS\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2527",
+    "mode": "optimizer-refusal-O",
+    "source_name": "verify_native_full_temporal_heat_and_sharp_relaxation.py",
+    "source_sha256": "425124a1a25817ed1e2f509078ae34c99257d71179a8f72104a26f680abe83de",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_native_full_temporal_heat_and_sharp_relaxation.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2527",
+    "mode": "optimizer-refusal-OO",
+    "source_name": "verify_native_full_temporal_heat_and_sharp_relaxation.py",
+    "source_sha256": "425124a1a25817ed1e2f509078ae34c99257d71179a8f72104a26f680abe83de",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_native_full_temporal_heat_and_sharp_relaxation.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2527",
+    "mode": "optimizer-refusal-env1",
+    "source_name": "verify_native_full_temporal_heat_and_sharp_relaxation.py",
+    "source_sha256": "425124a1a25817ed1e2f509078ae34c99257d71179a8f72104a26f680abe83de",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_native_full_temporal_heat_and_sharp_relaxation.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2527",
+    "mode": "optimizer-refusal-env2",
+    "source_name": "verify_native_full_temporal_heat_and_sharp_relaxation.py",
+    "source_sha256": "425124a1a25817ed1e2f509078ae34c99257d71179a8f72104a26f680abe83de",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_native_full_temporal_heat_and_sharp_relaxation.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2527",
+    "mode": "lean",
+    "source_name": "NativeFullTemporalGaborUnitaryHeatSharpFinite.lean",
+    "source_sha256": "0349432454bb74003e74f336b2ae5f454f28519539c03b5dd185a30acd09e904",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2527",
+    "mode": "lean-axiom-probe",
+    "source_name": "NativeFullTemporalGaborUnitaryHeatSharpFinite.lean",
+    "source_sha256": "0349432454bb74003e74f336b2ae5f454f28519539c03b5dd185a30acd09e904",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'BGS.NativeFullTemporalGaborUnitaryHeatSharpFinite.bernoulliTwo' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'BGS.NativeFullTemporalGaborUnitaryHeatSharpFinite.blockInterior' depends on axioms: [propext, Quot.sound]\n'BGS.NativeFullTemporalGaborUnitaryHeatSharpFinite.covarianceTrace' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'BGS.NativeFullTemporalGaborUnitaryHeatSharpFinite.delayedNormWitness' does not depend on any axioms\n'BGS.NativeFullTemporalGaborUnitaryHeatSharpFinite.fixedCalendar' does not depend on any axioms\n'BGS.NativeFullTemporalGaborUnitaryHeatSharpFinite.localDefectFactor' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'BGS.NativeFullTemporalGaborUnitaryHeatSharpFinite.noHistoryReplacement' does not depend on any axioms\n'BGS.NativeFullTemporalGaborUnitaryHeatSharpFinite.poissonNoJumpSplit' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'BGS.NativeFullTemporalGaborUnitaryHeatSharpFinite.positiveLaplaceControl' does not depend on any axioms\n'BGS.NativeFullTemporalGaborUnitaryHeatSharpFinite.strongFloorBudget' depends on axioms: [propext, Quot.sound]\n'BGS.NativeFullTemporalGaborUnitaryHeatSharpFinite.telescopingLoss' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'BGS.NativeFullTemporalGaborUnitaryHeatSharpFinite.twoShoreCenter' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'BGS.NativeFullTemporalGaborUnitaryHeatSharpFinite.uniformWeakDenominator' depends on axioms: [propext, Quot.sound]\n",
+    "stderr": "",
+    "declarations": [
+      "BGS.NativeFullTemporalGaborUnitaryHeatSharpFinite.bernoulliTwo",
+      "BGS.NativeFullTemporalGaborUnitaryHeatSharpFinite.blockInterior",
+      "BGS.NativeFullTemporalGaborUnitaryHeatSharpFinite.covarianceTrace",
+      "BGS.NativeFullTemporalGaborUnitaryHeatSharpFinite.delayedNormWitness",
+      "BGS.NativeFullTemporalGaborUnitaryHeatSharpFinite.fixedCalendar",
+      "BGS.NativeFullTemporalGaborUnitaryHeatSharpFinite.localDefectFactor",
+      "BGS.NativeFullTemporalGaborUnitaryHeatSharpFinite.noHistoryReplacement",
+      "BGS.NativeFullTemporalGaborUnitaryHeatSharpFinite.poissonNoJumpSplit",
+      "BGS.NativeFullTemporalGaborUnitaryHeatSharpFinite.positiveLaplaceControl",
+      "BGS.NativeFullTemporalGaborUnitaryHeatSharpFinite.strongFloorBudget",
+      "BGS.NativeFullTemporalGaborUnitaryHeatSharpFinite.telescopingLoss",
+      "BGS.NativeFullTemporalGaborUnitaryHeatSharpFinite.twoShoreCenter",
+      "BGS.NativeFullTemporalGaborUnitaryHeatSharpFinite.uniformWeakDenominator"
+    ],
+    "appended_probe_sha256": "ddd514f1aa69852955c076295c000d76b1751c2cb39e83de08be10e0cec1904d"
+  }
+]

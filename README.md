@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2462 registered claims; latest TRACE: BGS-TRACE-2525.**
-Proved at stated scope: 2391; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2478 registered claims; latest TRACE: BGS-TRACE-2541.**
+Proved at stated scope: 2407; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
-| [BGS-TRACE-2525](mathematics/fixed-map/registration_trace_2525.md) | True finite native microscopic Planck-mass cap and all-level affine-Wiener transfer | proved |
-| [BGS-TRACE-2524](mathematics/fixed-map/registration_trace_2524.md) | Critical Planck cluster splitting: linearly many covariance directions and nonlinear crowding obstruction | proved |
-| [BGS-TRACE-2523](mathematics/fixed-map/registration_trace_2523.md) | Four-mode native Planck control, polynomial gap and global positive-noise-time mixing | proved |
-| [BGS-TRACE-2522](mathematics/fixed-map/registration_trace_2522.md) | Signed native W6 prefix compensation under heat, with reciprocal and common-origin scope | proved |
-| [BGS-TRACE-2521](mathematics/fixed-map/registration_trace_2521.md) | Signed native Planck-contact trace, flat diagonal and full logarithmic clock law | proved |
-| [BGS-TRACE-2520](mathematics/fixed-map/registration_trace_2520.md) | Exponential deep-resonance suppression and harmonic-strip angular transport for native Weyl contacts | proved |
-| [BGS-TRACE-2519](mathematics/fixed-map/registration_trace_2519.md) | Centered Planck diffusion on the native spectrum: level velocities, exact adjoint channel and finite-dimensional repulsion | proved |
-| [BGS-TRACE-2518](mathematics/fixed-map/registration_trace_2518.md) | True quenched all-order distinct-label factorial readouts and equal-order moment transfer | proved |
-| [BGS-TRACE-2517](mathematics/fixed-map/registration_trace_2517.md) | Joint late-time law of centered native Planck response and simultaneous small-ball exclusion | proved |
-| [BGS-TRACE-2516](mathematics/fixed-map/registration_trace_2516.md) | Quantitative full damped resonance depth and angular discrepancy at logarithmic clocks | proved |
-| [BGS-TRACE-2515](mathematics/fixed-map/registration_trace_2515.md) | Colored Planck-noise cluster splitting and failure of original marked-resonance invariance | proved |
-| [BGS-TRACE-2514](mathematics/fixed-map/registration_trace_2514.md) | Simultaneous native finite-tower excess on one genuine unitary Brownian path | proved |
-| [BGS-TRACE-2513](mathematics/fixed-map/registration_trace_2513.md) | Entire native unequal-level thermal aperture spectrum and all-channel oscillator compression | proved |
-| [BGS-TRACE-2512](mathematics/fixed-map/registration_trace_2512.md) | General subcubic Weyl-aperture normalized resonance law and natural absorption clock | proved |
-| [BGS-TRACE-2511](mathematics/fixed-map/registration_trace_2511.md) | Ungauged physical subspacing resolvent stability for static native real-unitary noise | proved |
-| [BGS-TRACE-2510](mathematics/fixed-map/registration_trace_2510.md) | Sparse signed Dyson deletion and stationary extended-Sine comparators carrying arbitrary initial diffraction excess | proved |
+| [BGS-TRACE-2541](mathematics/fixed-map/registration_trace_2541.md) | Local density-one individual native overlap linewidth and joint sharp projectors | proved |
+| [BGS-TRACE-2540](mathematics/fixed-map/registration_trace_2540.md) | Mesoscopic Dyson pair equation of state and a one-scale native density test | proved |
+| [BGS-TRACE-2539](mathematics/fixed-map/registration_trace_2539.md) | Native Gabor occupation at one W6 impulse and signed isospectral off-commutant shear | proved |
+| [BGS-TRACE-2538](mathematics/fixed-map/registration_trace_2538.md) | Shrinking full marked Cauchy core for a common static field and two physical schedules | proved |
+| [BGS-TRACE-2537](mathematics/fixed-map/registration_trace_2537.md) | Low entanglement of an actual coherent adjoint charge forces escape from polynomial Weyl erasures | proved |
+| [BGS-TRACE-2536](mathematics/fixed-map/registration_trace_2536.md) | Weyl translation observation after polynomial multiball erasure for native mixed and moving states | proved |
+| [BGS-TRACE-2535](mathematics/fixed-map/registration_trace_2535.md) | Simultaneous native Riesz projectors on individual teeth, closed microscopic Planck mass and finite exact pair counts | proved |
+| [BGS-TRACE-2534](mathematics/fixed-map/registration_trace_2534.md) | Circular Dyson relaxation from arc discrepancy and full native Sine2 statistics at vanishing positive Brownian times | proved |
+| [BGS-TRACE-2533](mathematics/fixed-map/registration_trace_2533.md) | Filtered colored cluster anti-crowding, rank-linear splitting and finite-tower erosion of unmarked pairs | proved |
+| [BGS-TRACE-2532](mathematics/fixed-map/registration_trace_2532.md) | Full static spectral dispersion and first classical correction of the two-strength Planck echo | proved |
+| [BGS-TRACE-2531](mathematics/fixed-map/registration_trace_2531.md) | Fixed-strength static Planck echo: eigenbasis-weighted Poisson profile and spectral width | proved |
+| [BGS-TRACE-2530](mathematics/fixed-map/registration_trace_2530.md) | Soft logarithmic repulsion of all native pairs under unpinched Planck commutator diffusion | proved |
+| [BGS-TRACE-2529](mathematics/fixed-map/registration_trace_2529.md) | Common prescribed Brownian age: uniform regularity and pointwise compact-band heat bound | proved |
+| [BGS-TRACE-2528](mathematics/fixed-map/registration_trace_2528.md) | Arbitrary moving-center Weyl escape for nonflat operators and Floquet-pair ambiguities | proved |
+| [BGS-TRACE-2527](mathematics/fixed-map/registration_trace_2527.md) | Genuine temporal Gabor heat and optimal all-intensity relaxation | proved |
+| [BGS-TRACE-2526](mathematics/fixed-map/registration_trace_2526.md) | Macroscopic Weyl observation on native unmeasured trajectories and phase bands | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

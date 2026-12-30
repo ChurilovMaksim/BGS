@@ -1,0 +1,31 @@
+{
+  "status": "pass",
+  "counts": {
+    "real_wick_pairings": 38,
+    "symplectic_wick_pairings": 38,
+    "sampled_oriented_words": 1040,
+    "wrong_orientations_detected": 589,
+    "chord_formula_moments": 1069,
+    "spectral_Fourier": 125,
+    "static_nested": 125,
+    "incorrect_refresh_detected": 30,
+    "normalized_chord": 100,
+    "arbitrarily_tiny_Dh": 25
+  },
+  "max_errors": {
+    "real_wick": 1.1102230246251565e-16,
+    "word_phases": 2.2050397880629427e-15,
+    "cross_spectrum": 6.0804973024638364e-15,
+    "nested": 4.662937870452273e-15,
+    "chord": 2.666445792512423e-10,
+    "tiny": 3.3306690763837653e-16
+  },
+  "gaussian_determinant_moments": {
+    "2": 0.5,
+    "4": 0.7,
+    "6": 1.5464285714285715,
+    "8": 4.579859094974734,
+    "10": 16.846519532967196
+  },
+  "scope": "Hermitian same-frame finite tests with actual Gaussian seed and bare cat comparators; not an asymptotic proof, independent fresh fields are used only as negative controls"
+}

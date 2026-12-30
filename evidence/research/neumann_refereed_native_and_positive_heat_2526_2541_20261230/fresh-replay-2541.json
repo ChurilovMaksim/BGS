@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "BGS-TRACE-2541",
+    "mode": "maintained",
+    "source_name": "verify_static_planck_local_profiles.py",
+    "source_sha256": "ae1786ceedc68dddceb3639419909f1b6faa5910af2993a87a09b8c1871f2324",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"actual_degenerate_spectrum_counts\": 16,\n    \"actual_full_two_baseline_schedule_product\": 180,\n    \"averaging_keeps_each_true_row_Fourier_coeff\": 36,\n    \"both_selberg_bounds_allow_circle_seam\": 20,\n    \"correct_centred_overlap_variance_intervals\": 105,\n    \"explicit_Selberg_majorant_all_centers\": 20,\n    \"explicit_positive_excess_correct_zero_coeff\": 20,\n    \"genuine_nonlinear_independent_surrogate_matrix_integral\": 48,\n    \"grouped_Fejer_IPR_not_ungrouped_pairs\": 16,\n    \"local_positive_operator_variance_ineq\": 144,\n    \"noncommuting_time_order_negative\": 1,\n    \"sliding_pair_exact_cancellation_before_noise\": 900,\n    \"symmetric_difference_semigroup_exact\": 900,\n    \"unfold_all_two_variable_moments\": 180\n  },\n  \"source_sha256\": \"b169589b618c8726a0401e4ade6928d174789910dc0177ca72f31edcd53fa162\",\n  \"status\": \"PASS\",\n  \"total\": 2586,\n  \"wrong_ignore_shift\": 700\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2541",
+    "mode": "maintained-repeat",
+    "source_name": "verify_static_planck_local_profiles.py",
+    "source_sha256": "ae1786ceedc68dddceb3639419909f1b6faa5910af2993a87a09b8c1871f2324",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"actual_degenerate_spectrum_counts\": 16,\n    \"actual_full_two_baseline_schedule_product\": 180,\n    \"averaging_keeps_each_true_row_Fourier_coeff\": 36,\n    \"both_selberg_bounds_allow_circle_seam\": 20,\n    \"correct_centred_overlap_variance_intervals\": 105,\n    \"explicit_Selberg_majorant_all_centers\": 20,\n    \"explicit_positive_excess_correct_zero_coeff\": 20,\n    \"genuine_nonlinear_independent_surrogate_matrix_integral\": 48,\n    \"grouped_Fejer_IPR_not_ungrouped_pairs\": 16,\n    \"local_positive_operator_variance_ineq\": 144,\n    \"noncommuting_time_order_negative\": 1,\n    \"sliding_pair_exact_cancellation_before_noise\": 900,\n    \"symmetric_difference_semigroup_exact\": 900,\n    \"unfold_all_two_variable_moments\": 180\n  },\n  \"source_sha256\": \"b169589b618c8726a0401e4ade6928d174789910dc0177ca72f31edcd53fa162\",\n  \"status\": \"PASS\",\n  \"total\": 2586,\n  \"wrong_ignore_shift\": 700\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2541",
+    "mode": "original",
+    "source_name": "verify_static_planck_local_profiles.py",
+    "source_sha256": "607e8a576ca999e7848d137189363cbd6bc453cb123f715376375124537977f0",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"checks\": {\n    \"actual_degenerate_spectrum_counts\": 16,\n    \"actual_full_two_baseline_schedule_product\": 180,\n    \"averaging_keeps_each_true_row_Fourier_coeff\": 36,\n    \"both_selberg_bounds_allow_circle_seam\": 20,\n    \"correct_centred_overlap_variance_intervals\": 105,\n    \"explicit_Selberg_majorant_all_centers\": 20,\n    \"explicit_positive_excess_correct_zero_coeff\": 20,\n    \"genuine_nonlinear_independent_surrogate_matrix_integral\": 48,\n    \"grouped_Fejer_IPR_not_ungrouped_pairs\": 16,\n    \"local_positive_operator_variance_ineq\": 144,\n    \"noncommuting_time_order_negative\": 1,\n    \"sliding_pair_exact_cancellation_before_noise\": 900,\n    \"symmetric_difference_semigroup_exact\": 900,\n    \"unfold_all_two_variable_moments\": 180\n  },\n  \"source_sha256\": \"b169589b618c8726a0401e4ade6928d174789910dc0177ca72f31edcd53fa162\",\n  \"status\": \"PASS\",\n  \"total\": 2586,\n  \"wrong_ignore_shift\": 700\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2541",
+    "mode": "optimizer-refusal-O",
+    "source_name": "verify_static_planck_local_profiles.py",
+    "source_sha256": "ae1786ceedc68dddceb3639419909f1b6faa5910af2993a87a09b8c1871f2324",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_static_planck_local_profiles.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python rejected')\nRuntimeError: normal verification required; optimized Python rejected\n"
+  },
+  {
+    "claim": "BGS-TRACE-2541",
+    "mode": "optimizer-refusal-OO",
+    "source_name": "verify_static_planck_local_profiles.py",
+    "source_sha256": "ae1786ceedc68dddceb3639419909f1b6faa5910af2993a87a09b8c1871f2324",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_static_planck_local_profiles.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python rejected')\nRuntimeError: normal verification required; optimized Python rejected\n"
+  },
+  {
+    "claim": "BGS-TRACE-2541",
+    "mode": "optimizer-refusal-env1",
+    "source_name": "verify_static_planck_local_profiles.py",
+    "source_sha256": "ae1786ceedc68dddceb3639419909f1b6faa5910af2993a87a09b8c1871f2324",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_static_planck_local_profiles.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python rejected')\nRuntimeError: normal verification required; optimized Python rejected\n"
+  },
+  {
+    "claim": "BGS-TRACE-2541",
+    "mode": "optimizer-refusal-env2",
+    "source_name": "verify_static_planck_local_profiles.py",
+    "source_sha256": "ae1786ceedc68dddceb3639419909f1b6faa5910af2993a87a09b8c1871f2324",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_static_planck_local_profiles.py\", line 2, in <module>\n    raise RuntimeError('normal verification required; optimized Python rejected')\nRuntimeError: normal verification required; optimized Python rejected\n"
+  },
+  {
+    "claim": "BGS-TRACE-2541",
+    "mode": "lean",
+    "source_name": "NativeStaticPlanckLocalProfilesFinite.lean",
+    "source_sha256": "cab872f5a8520af2de0ff8fc39a69960fbfc469846a724c2d00246b5111a8e90",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'Bgs.NativeStaticPlanckLocalProfilesFinite.symm_difference_intervals' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeStaticPlanckLocalProfilesFinite.overlap_to_coherence' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeStaticPlanckLocalProfilesFinite.zero_lag' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeStaticPlanckLocalProfilesFinite.disjoint_lag' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeStaticPlanckLocalProfilesFinite.trace_center_identity' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeStaticPlanckLocalProfilesFinite.Selberg_product' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeStaticPlanckLocalProfilesFinite.Selberg_envelope_excess' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeStaticPlanckLocalProfilesFinite.projected_norm_decomposition' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeStaticPlanckLocalProfilesFinite.linewidth_normalization' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeStaticPlanckLocalProfilesFinite.Poisson_factor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeStaticPlanckLocalProfilesFinite.grouped_cross_term' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeStaticPlanckLocalProfilesFinite.cyclic_net_two_word' depends on axioms: [propext, Quot.sound]\n",
+    "stderr": ""
+  }
+]

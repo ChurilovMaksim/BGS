@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "a968c19859267fd85a837168b655a3e48337c7c84f4fa75201e6febd37f475be",
+  "registry_sha256": "70c25d594b9c9d93a1cedc9afacefcdffb0e669c564f16e70612f72299bcdfba",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -137,6 +137,7 @@
     "manuscript/unified_sections/neumann_native_resonance_dyson_resolvent_2508_2512.tex",
     "manuscript/unified_sections/neumann_thermal_noise_resonance_2513_2517.tex",
     "manuscript/unified_sections/neumann_factorial_diffusion_control_2518_2525.tex",
+    "manuscript/unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -204,15 +205,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2462,
-    "claim_sources": 2221,
-    "claims_with_prose_locator": 2323,
+    "claims": 2478,
+    "claim_sources": 2237,
+    "claims_with_prose_locator": 2339,
     "claims_with_primary_source_breadcrumb": 747,
     "claims_with_editorial_locator": 56,
-    "claims_with_either_locator": 2462,
+    "claims_with_either_locator": 2478,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 3508,
-    "topic_paths_without_direct_registered_claim": 1298
+    "maintained_topic_paths": 3542,
+    "topic_paths_without_direct_registered_claim": 1316
   },
   "claims": [
     {
@@ -114772,6 +114773,811 @@
       ],
       "registered_boundary": "For every microscopic arc in the stated width range, the native undamped Planck mass obeys the numerical cap through 25 tower levels; the positive coset-Wiener transfer itself holds at every level. The bare benchmark does not give a fixed-strength asymptotic upper bound.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2526",
+      "state": "proved",
+      "title": "Macroscopic Weyl observation on native unmeasured trajectories and phase bands",
+      "source": "mathematics/fixed-map/registration_trace_2526.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex",
+          "line": 5
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1324",
+        "BGS-TRACE-1325",
+        "BGS-TRACE-1328"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/MANIFEST.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/finite_replay.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/canonical_render.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/review_receipts.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/README.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2526-verify_native_macroscopic_weyl_observability-verify_native_macroscopic_weyl_observability.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2526/operator-observe--finite.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2526/operator-observe--guard-O.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2526/operator-observe--guard-OO.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2526/operator-observe--guard-env.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2526/operator-observe--independent--audit_macroscopic_unmeasured.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2526/operator-observe--independent--audit_macroscopic_unmeasured.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2526/operator-observe--independent--audit_macroscopic_unmeasured.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2526/operator-observe--independent--native_macroscopic_unmeasured_weyl_observability_audit.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2526/operator-observe--lean.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2526/operator-observe--manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_macroscopic_weyl_observability.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMacroscopicWeylObservabilityFinite.lean"
+      ],
+      "registered_boundary": "Every sufficiently large native dimension and every stated radius up to a fixed fraction of dimension obey the original translated logarithmic-window Weyl tail estimate. It is not a two-level eigenphase law.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2527",
+      "state": "proved",
+      "title": "Genuine temporal Gabor heat and optimal all-intensity relaxation",
+      "source": "mathematics/fixed-map/registration_trace_2527.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex",
+          "line": 84
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2526",
+        "BGS-TRACE-2521",
+        "BGS-TRACE-2508",
+        "BGS-TRACE-1324",
+        "BGS-TRACE-1325",
+        "BGS-TRACE-1328"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/MANIFEST.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/finite_replay.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/canonical_render.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/review_receipts.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/README.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2527-verify_native_full_temporal_heat_and_sharp_relaxation-verify_native_full_temporal_heat_and_sharp_relaxation.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2527/operator-heat-final--finite.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2527/operator-heat-final--guard-O.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2527/operator-heat-final--guard-OO.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2527/operator-heat-final--guard-env.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2527/operator-heat-final--independent--audit_gabor_heat.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2527/operator-heat-final--independent--audit_gabor_heat.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2527/operator-heat-final--independent--audit_gabor_heat.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2527/operator-heat-final--independent--audit_gabor_heat_sharp.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2527/operator-heat-final--independent--audit_gabor_heat_sharp.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2527/operator-heat-final--independent--audit_gabor_heat_sharp.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2527/operator-heat-final--independent--native_optimal_gabor_temporal_heat_relaxation_audit.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2527/operator-heat-final--lean.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2527/operator-heat-final--manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_full_temporal_heat_and_sharp_relaxation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFullTemporalGaborUnitaryHeatSharpFinite.lean"
+      ],
+      "registered_boundary": "The actual annealed product shares each date’s kick between the two legs and resamples between dates. Its half-time has order log N plus inverse intensity; the all-later trace plateau is not a static spectral assertion.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2528",
+      "state": "proved",
+      "title": "Arbitrary moving-center Weyl escape for nonflat operators and Floquet-pair ambiguities",
+      "source": "mathematics/fixed-map/registration_trace_2528.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex",
+          "line": 227
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2526"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/MANIFEST.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/finite_replay.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/canonical_render.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/review_receipts.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/README.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2528-verify_native_moving_weyl_nonflat-verify_native_moving_weyl_nonflat.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2528/operator-moving--finite.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2528/operator-moving--guard-O.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2528/operator-moving--guard-OO.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2528/operator-moving--guard-env.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2528/operator-moving--independent--independent_native_nonflat_moving.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2528/operator-moving--independent--independent_native_nonflat_moving.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2528/operator-moving--independent--independent_native_nonflat_moving_audit.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2528/operator-moving--independent--native_arbitrarily_moving_weyl_observability_audit.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2528/operator-moving--lean.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2528/operator-moving--manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_moving_weyl_nonflat.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMovingWeylNonflatFinite.lean"
+      ],
+      "registered_boundary": "The unmeasured native trajectory of the specified nonflat operator escapes arbitrary translated Weyl balls in the stated windows, including adaptive centers. This is not a two-level eigenphase statistic.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2529",
+      "state": "proved",
+      "title": "Common prescribed Brownian age: uniform regularity and pointwise compact-band heat bound",
+      "source": "mathematics/fixed-map/registration_trace_2529.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex",
+          "line": 283
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2485",
+        "BGS-TRACE-2488",
+        "BGS-TRACE-2489",
+        "BGS-TRACE-2491",
+        "BGS-TRACE-2493",
+        "BGS-TRACE-2522"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/MANIFEST.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/finite_replay.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/canonical_render.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/review_receipts.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/README.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2529-verify_native_common_time_stieltjes-verify_native_common_time_stieltjes.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2529/frontier--audit_common_stieltjes.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2529/frontier--audit_common_stieltjes.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2529/frontier--audit_common_stieltjes.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2529/raw-recovery--record--checkpoints--grothendieck-20261230--continued-1905--global-character-new--pointwise-pair-continuity--intensity_preserving_weak_law_pointwise_heated_compact_band.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2529/root-audit--native_common_time_uniform_regularization_stieltjes_audit.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2529/root-audit--stieltjes_radial_common_age_independent.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2529/root-audit--verify_stieltjes_radial_common_age_independent.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2529/spectral62--native_common_time_stieltjes_lean_replay.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2529/spectral62--native_common_time_stieltjes_replay.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2529/spectral62--native_common_time_stieltjes_manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_common_time_stieltjes.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCommonTimeStieltjesFinite.lean"
+      ],
+      "registered_boundary": "At a common prescribed positive Brownian age the compact-band pair observable obeys a one-sided upper bound and uniform time modulus. The radial Jacobian identity is separately recovered rather than attributed to TRACE2491. No two-sided unheated limit follows.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2530",
+      "state": "proved",
+      "title": "Soft logarithmic repulsion of all native pairs under unpinched Planck commutator diffusion",
+      "source": "mathematics/fixed-map/registration_trace_2530.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex",
+          "line": 416
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-556",
+        "BGS-FM-013",
+        "BGS-TRACE-807",
+        "BGS-TRACE-1458",
+        "BGS-TRACE-1013",
+        "BGS-TRACE-2519"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/MANIFEST.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/finite_replay.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/canonical_render.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/review_receipts.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/README.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2530-verify_unpinched_soft_log_all_pairs-verify_unpinched_soft_log_all_pairs.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2530/signed_giant62--unpinched_soft_log_all_pairs.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2530/signed_giant62--UnpinchedSoftLogAllPairsFinite.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2530/signed_giant62--unpinched-log-evidence.sha256",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2530/frontier--audit_unpinched_softlog.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2530/frontier--audit_unpinched_softlog.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2530/frontier--audit_unpinched_softlog.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2530/root-audit--native_unpinched_planck_soft_log_full_pair_diffusion_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_unpinched_soft_log_all_pairs.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/UnpinchedSoftLogAllPairsFinite.lean"
+      ],
+      "registered_boundary": "All unordered distinct labels enter the actual unpinched diffusion bound averaged over a positive time interval, with explicit evaluations on the specified finite native tower. There is no deterministic endpoint assertion or result for the unheated infinite spectrum.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2531",
+      "state": "proved",
+      "title": "Fixed-strength static Planck echo: eigenbasis-weighted Poisson profile and spectral width",
+      "source": "mathematics/fixed-map/registration_trace_2531.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex",
+          "line": 501
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2519",
+        "BGS-TRACE-2524",
+        "BGS-TRACE-556",
+        "BGS-TRACE-1005",
+        "BGS-FM-013"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/MANIFEST.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/finite_replay.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/canonical_render.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/review_receipts.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/README.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2531-verify_fixed_strength_static_echo-verify_fixed_strength_static_echo.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2531/frontier--echo--guard-O.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2531/frontier--echo--lean_receipt.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2531/frontier--echo--guard-env.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2531/frontier--echo--guard-OO.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2531/frontier--echo--numerical_receipt.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2531/frontier--audit_echo_chords.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2531/frontier--audit_echo_chords.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2531/frontier--audit_echo_chords.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2531/root-audit--native_fixed_strength_static_planck_echo_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_fixed_strength_static_echo.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFixedStrengthPlanckEchoFinite.lean"
+      ],
+      "registered_boundary": "The profile concerns a fixed-strength quenched two-spectrum eigenbasis overlap. The covariance tail, not Liu’s optimal dimension theorem, is used here. It does not establish unweighted eigenphase spacing.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2532",
+      "state": "proved",
+      "title": "Full static spectral dispersion and first classical correction of the two-strength Planck echo",
+      "source": "mathematics/fixed-map/registration_trace_2532.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex",
+          "line": 601
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2519",
+        "BGS-TRACE-2524",
+        "BGS-TRACE-2531",
+        "BGS-TRACE-2521"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/MANIFEST.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/finite_replay.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/canonical_render.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/review_receipts.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/README.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2532-verify_unpinched_classical_correction-verify_unpinched_classical_correction.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2532/frontier--echo-lens--guard-O.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2532/frontier--echo-lens--guard-env.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2532/frontier--echo-lens--guard-OO.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2532/frontier--echo-lens--lean.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2532/frontier--echo-lens--numerical_receipt.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2532/operator-external-audits--audit_frontier_static_subprincipal.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2532/operator-external-audits--audit_frontier_static_subprincipal.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2532/operator-external-audits--audit_frontier_static_subprincipal.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_unpinched_classical_correction.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeUnpinchedClassicalCorrectionFinite.lean"
+      ],
+      "registered_boundary": "The first classical correction is an annealed fixed-clock coefficient of a marked two-spectrum overlap, using the existing native weighted periodic theorem. It is not the unmarked Heisenberg-time form factor.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2533",
+      "state": "proved",
+      "title": "Filtered colored cluster anti-crowding, rank-linear splitting and finite-tower erosion of unmarked pairs",
+      "source": "mathematics/fixed-map/registration_trace_2533.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex",
+          "line": 677
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2515",
+        "BGS-TRACE-2524",
+        "BGS-TRACE-2519",
+        "BGS-TRACE-807",
+        "BGS-TRACE-1458",
+        "BGS-TRACE-1013",
+        "BGS-TRACE-556",
+        "BGS-FM-013"
+      ],
+      "external_dependencies": [
+        "EXT-LIU-2026-COMMON-RANK-TWO-SCALAR-COMPRESSION"
+      ],
+      "evidence": [
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/MANIFEST.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/finite_replay.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/canonical_render.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/review_receipts.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/README.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2533-verify_colored_true_nonlinear_clusters-verify_colored_true_nonlinear_clusters.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2533-verify_critical_filtered_literal_unmarked-verify_critical_filtered_literal_unmarked.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2533/signed_giant62--FilteredColoredNonlinearClusterFinite.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2533/signed_giant62--nonlinear_finite.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2533/signed_giant62--nonlinear-evidence.sha256",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2533/signed_giant62--critical_filtered_literal_unmarked.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2533/signed_giant62--CriticalFilteredLiteralUnmarkedFinite.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2533/signed_giant62--critical-filtered-evidence.sha256",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2533/frontier--audit_filtered_nonlinear.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2533/frontier--audit_filtered_nonlinear.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2533/frontier--audit_filtered_nonlinear.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2533/frontier--audit_unmarked_erosion.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2533/frontier--audit_unmarked_erosion.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2533/frontier--audit_unmarked_erosion.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_colored_true_nonlinear_clusters.py",
+        "computations/verification/verify_critical_filtered_literal_unmarked.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/FilteredColoredNonlinearClusterFinite.lean",
+        "formalization/Bgs/CriticalFilteredLiteralUnmarkedFinite.lean"
+      ],
+      "registered_boundary": "The stationary triangular filter and separately designed capped perturbation have different hypotheses. Cluster and finite-tower pair bounds do not supply dimension-uniform repulsion for the unfiltered original unitary.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2534",
+      "state": "proved",
+      "title": "Circular Dyson relaxation from arc discrepancy and full native Sine2 statistics at vanishing positive Brownian times",
+      "source": "mathematics/fixed-map/registration_trace_2534.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex",
+          "line": 783
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FLOW-014",
+        "BGS-FM-017",
+        "BGS-TRACE-632",
+        "BGS-TRACE-2488"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/MANIFEST.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/finite_replay.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/canonical_render.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/review_receipts.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/README.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2534-verify_native_full_sine_above_inverse_log-verify_native_full_sine_above_inverse_log.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2534/frontier--audit_uniform_dyson_heat.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2534/frontier--audit_uniform_dyson_heat.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2534/frontier--audit_uniform_dyson_heat.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2534/root-audit--native_full_sine_above_inverse_log_vanishing_heat_audit.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2534/spectral62--native_full_sine_discrepancy_lean_replay.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2534/spectral62--native_full_sine_discrepancy_replay.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2534/spectral62--native_full_sine_discrepancy_manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_full_sine_above_inverse_log.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeArcDiscrepancyHeatFinite.lean"
+      ],
+      "registered_boundary": "Under D_N/t_N tending to zero and Nt_N tending to infinity the full positive-time circular Brownian local spectrum tends to Sine2 uniformly in observation angle. The native deduction requires t_N log N tending to infinity; it gives no result at t=0 or for the unheated deterministic spectrum.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2535",
+      "state": "proved",
+      "title": "Simultaneous native Riesz projectors on individual teeth, closed microscopic Planck mass and finite exact pair counts",
+      "source": "mathematics/fixed-map/registration_trace_2535.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex",
+          "line": 842
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-813",
+        "BGS-TRACE-1002",
+        "BGS-TRACE-1013",
+        "BGS-TRACE-1458",
+        "BGS-TRACE-1998",
+        "BGS-TRACE-2508",
+        "BGS-TRACE-2525"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/MANIFEST.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/finite_replay.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/canonical_render.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/review_receipts.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/README.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2535-verify_planck_riesz_rigidity-verify_planck_riesz_rigidity.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2535/frontier--riesz--README.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2535/frontier--riesz--finite.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2535/frontier--riesz--independent_native_riesz_rigidity.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2535/frontier--riesz--independent_native_riesz_rigidity.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2535/frontier--riesz--independent_native_riesz_rigidity_audit.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2535/frontier--riesz--lean_receipt.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2535/frontier--riesz--manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_planck_riesz_rigidity.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PlanckRieszRigidityFinite.lean"
+      ],
+      "registered_boundary": "At fixed native coupling the microscopic Planck cap is verified through tower level 27 and the exact tiny unordered pair count through 26. The every-tooth asymptotic is in a separate shrinking-coupling corridor, not an infinite fixed-coupling assertion.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2536",
+      "state": "proved",
+      "title": "Weyl translation observation after polynomial multiball erasure for native mixed and moving states",
+      "source": "mathematics/fixed-map/registration_trace_2536.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex",
+          "line": 918
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1109"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/MANIFEST.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/finite_replay.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/canonical_render.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/review_receipts.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/README.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2536-verify_native_robust_weyl_frame_polynomial_erasure-verify_native_robust_weyl_frame_polynomial_erasure.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2536/operator-multiball--finite.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2536/operator-multiball--guard-O.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2536/operator-multiball--guard-OO.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2536/operator-multiball--guard-env.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2536/operator-multiball--independent--audit_multiball.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2536/operator-multiball--independent--audit_multiball.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2536/operator-multiball--independent--audit_multiball.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2536/operator-multiball--independent--native_robust_weyl_frame_polynomial_erasure_and_quasistationary_audit.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2536/operator-multiball--lean.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2536/operator-multiball--manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_robust_weyl_frame_polynomial_erasure.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePolyBallWeylErasureQuasistationaryFinite.lean"
+      ],
+      "registered_boundary": "Every quasistationary density in the stated defect budget obeys the frame estimate after polynomially many translated balls are removed, with a separate moving-log-calendar version. These results do not extend to an unmarked native spectral limit.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2537",
+      "state": "proved",
+      "title": "Low entanglement of an actual coherent adjoint charge forces escape from polynomial Weyl erasures",
+      "source": "mathematics/fixed-map/registration_trace_2537.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex",
+          "line": 1005
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2536"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/MANIFEST.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/finite_replay.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/canonical_render.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/review_receipts.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/README.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2537-verify_native_choi_entanglement_erasure-verify_native_choi_entanglement_erasure.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2537/operator-entanglement--finite.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2537/operator-entanglement--guard-O.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2537/operator-entanglement--guard-OO.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2537/operator-entanglement--guard-env.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2537/operator-entanglement--independent--audit_choi_entanglement.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2537/operator-entanglement--independent--audit_choi_entanglement.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2537/operator-entanglement--independent--audit_choi_entanglement.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2537/operator-entanglement--independent--choi_weyl_entropy_independent.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2537/operator-entanglement--independent--native_low_entanglement_charge_forces_polynomial_chord_erasure_escape_audit.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2537/operator-entanglement--independent--verify_choi_weyl_entropy_independent.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2537/operator-entanglement--lean.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2537/operator-entanglement--manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_choi_entanglement_erasure.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeChoiLowEntanglementErasureFinite.lean"
+      ],
+      "registered_boundary": "For the stated native narrow phase band, low smooth Choi rank is incompatible with concentration on the specified translated chord library. This is not a classification of arbitrary high-entanglement charges or a spectral spacing result.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2538",
+      "state": "proved",
+      "title": "Shrinking full marked Cauchy core for a common static field and two physical schedules",
+      "source": "mathematics/fixed-map/registration_trace_2538.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex",
+          "line": 1069
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-FM-013",
+        "BGS-TRACE-2531",
+        "BGS-TRACE-2521"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/MANIFEST.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/finite_replay.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/canonical_render.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/review_receipts.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/README.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2538-verify_shrinking_full_cauchy_core-verify_shrinking_full_cauchy_core.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2538/frontier--echo-core--guard-O.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2538/frontier--echo-core--guard-env.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2538/frontier--echo-core--guard-OO.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2538/frontier--echo-core--lean.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2538/frontier--echo-core--numerical_receipt.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2538/frontier--audit_echo_core.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2538/frontier--audit_echo_core.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2538/frontier--audit_echo_core.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2538/root-audit--native_shrinking_full_cauchy_core_via_uniform_same_field_echo_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_shrinking_full_cauchy_core.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeShrinkingFullCauchyCoreFinite.lean"
+      ],
+      "registered_boundary": "The entire marked core holds in the explicit sublogarithmic inverse-scale corridor. The shared field is retained across schedules; the statement is not the microscopic h squared equals lambda over N endpoint or the unweighted native level process.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2539",
+      "state": "proved",
+      "title": "Native Gabor occupation at one W6 impulse and signed isospectral off-commutant shear",
+      "source": "mathematics/fixed-map/registration_trace_2539.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex",
+          "line": 1135
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-501",
+        "BGS-TRACE-556",
+        "BGS-FM-013",
+        "BGS-TRACE-695",
+        "BGS-TRACE-696",
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-2499",
+        "BGS-TRACE-2530"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/MANIFEST.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/finite_replay.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/canonical_render.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/review_receipts.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/README.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2539-verify_gabor_w6_true_single_impulse-verify_gabor_w6_true_single_impulse.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2539/signed_giant62--gabor_w6_true_single_impulse.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2539/signed_giant62--GaborW6TrueSingleImpulseFinite.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2539/signed_giant62--gabor-w6-evidence.sha256",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2539/frontier--audit_single_impulse_gabor.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2539/frontier--audit_single_impulse_gabor.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2539/frontier--audit_single_impulse_gabor.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2539/root-audit--native_true_gabor_occupation_single_impulse_and_negative_distinct_primitive_shear_audit.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2539/operator-external-audits--audit_true_static_shear_independent.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2539/operator-external-audits--check_true_static_shear_independent.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2539/operator-external-audits--check_true_static_shear_independent.py.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_gabor_w6_true_single_impulse.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/GaborW6TrueSingleImpulseFinite.lean"
+      ],
+      "registered_boundary": "The first-chaos iid occupation and distinct static off-commutant shear use different covariances. The signed distinct-primitive conclusion uses actual native dates but does not evaluate the unmarked zero-impulse two-point term.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2540",
+      "state": "proved",
+      "title": "Mesoscopic Dyson pair equation of state and a one-scale native density test",
+      "source": "mathematics/fixed-map/registration_trace_2540.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex",
+          "line": 1196
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2482",
+        "BGS-TRACE-2502",
+        "BGS-TRACE-2529",
+        "BGS-TRACE-2485",
+        "BGS-TRACE-2522"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/MANIFEST.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/finite_replay.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/canonical_render.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/review_receipts.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/README.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2540-verify_native_mesoscopic_dyson_pair_equation-verify_native_mesoscopic_dyson_pair_equation.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2540/frontier--audit_heat_equation_of_state.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2540/frontier--audit_heat_equation_of_state.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2540/frontier--audit_heat_equation_of_state.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2540/root-audit--native_mesoscopic_dyson_pair_equation_of_state_audit.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2540/spectral62--native_mesoscopic_dyson_pair_lean_replay.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2540/spectral62--native_mesoscopic_dyson_pair_replay.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2540/spectral62--native_mesoscopic_dyson_pair_manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_mesoscopic_dyson_pair_equation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMesoscopicPairEquationFinite.lean"
+      ],
+      "registered_boundary": "The long microscopic heat equation relates the genuine drifted pair observable to the mesoscopic density of the initial configuration at one common origin. A law at growing positive Brownian age does not identify the unheated pair limit.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2541",
+      "state": "proved",
+      "title": "Local density-one individual native overlap linewidth and joint sharp projectors",
+      "source": "mathematics/fixed-map/registration_trace_2541.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/neumann_refereed_native_and_positive_heat_2526_2541.tex",
+          "line": 1299
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2538",
+        "BGS-TRACE-2531",
+        "BGS-TRACE-425",
+        "BGS-TRACE-426"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/MANIFEST.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/finite_replay.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/canonical_render.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/review_receipts.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/README.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/originals/2541-verify_static_planck_local_profiles-verify_static_planck_local_profiles.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2541/frontier--echo-rows--guard-O.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2541/frontier--echo-rows--guard-env.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2541/frontier--echo-rows--guard-OO.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2541/frontier--echo-rows--lean.log",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2541/frontier--echo-rows--numerical_receipt.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2541/spectral62--independent_native_planck_echo_rows.json",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2541/spectral62--independent_native_planck_echo_rows.py.txt",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2541/spectral62--independent_native_planck_echo_rows_audit.md",
+        "evidence/research/neumann_refereed_native_and_positive_heat_2526_2541_20261230/sources/2541/root-audit--native_static_planck_local_eigenstate_profile_and_joint_sharp_projectors_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_static_planck_local_profiles.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeStaticPlanckLocalProfilesFinite.lean"
+      ],
+      "registered_boundary": "Individual marked profiles are obtained for density-one eigenstates locally in the stated windows and averaged over the specified arcs. The theorem does not cover every individual vector, the microscopic endpoint or unweighted BGS statistics.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -120252,6 +121058,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_all_tooth_planck_riesz_rigidity_and_exact_cluster_counts.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_all_tower_joint_full_secular_disjointness.md",
       "topics": [
         "fixed-map"
@@ -120443,6 +121256,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1895"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_arbitrarily_moving_weyl_observability_for_nonflat_operators.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_arbitrary_clock_signed_cancellation_action.md",
@@ -121364,6 +122184,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_common_mark_critical_perturbation_metric.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_common_time_uniform_regularization_stieltjes.md",
       "topics": [
         "fixed-map"
       ],
@@ -122904,6 +123731,20 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_filtered_colored_nonlinear_microscopic_cluster_anticrowding.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_filtered_critical_splitting_and_literal_unmarked_pair_erosion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_fine_block_all_cycle_charge_removal.md",
       "topics": [
         "fixed-map"
@@ -123263,6 +124104,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-2001"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_fixed_strength_static_planck_echo_poisson_law_and_spectral_width.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_fixed_threshold_spectral_thinning_and_inverse_obstructions.md",
@@ -123830,6 +124678,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_full_sine_above_inverse_log_vanishing_heat.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_full_spark_sparse_spectral_clock_uncertainty.md",
       "topics": [
         "fixed-map"
@@ -123914,6 +124769,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_full_unmeasured_relative_aperture_return_and_tangent_exchange.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_full_unpinched_spectral_dispersion_and_first_classical_correction.md",
       "topics": [
         "fixed-map"
       ],
@@ -125434,6 +126296,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_low_entanglement_charge_forces_polynomial_chord_erasure_escape.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_low_entropy_smooth_itinerary_signed_deletion.md",
       "topics": [
         "fixed-map"
@@ -125480,6 +126349,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1149"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_macroscopic_unmeasured_weyl_observability_oracle_free.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_magnetic_scalar_strict_mesoscopic_decay.md",
@@ -125614,6 +126490,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1100"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_mesoscopic_dyson_pair_equation_of_state.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_mesoscopic_gauge_uncensored_prime_tower_window.md",
@@ -126253,6 +127136,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1098"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_optimal_gabor_temporal_heat_relaxation_and_logarithmic_trace_plateau.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_order_shift_bott_qualitative_egorov_obstruction.md",
@@ -127699,6 +128589,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_robust_weyl_frame_polynomial_erasure_and_quasistationary_motion_final.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_safe_automaton_outer_band_similarity_checkpoint.md",
       "topics": [
         "fixed-map"
@@ -128066,6 +128963,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-2039"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_shrinking_full_cauchy_core_via_uniform_same_field_echo.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_sign_distinct_activity_dephasing_polynomial.md",
@@ -128634,6 +129538,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_static_planck_local_eigenstate_profile_and_joint_sharp_projectors.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_static_singleton_partition_transfer_and_soft_switch_obstruction.md",
       "topics": [
         "fixed-map"
@@ -129061,6 +129972,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_true_density_one_signed_orbit_strata_entropy_spectrum.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_true_gabor_occupation_single_impulse_and_negative_distinct_primitive_shear.md",
       "topics": [
         "fixed-map"
       ],
@@ -129752,6 +130670,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_unpinched_planck_soft_log_full_pair_diffusion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_unprobed_one_step_arcsine_and_41_tower_oscillation.md",
       "topics": [
         "fixed-map"
@@ -129928,6 +130853,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_weak_sine_unmarked_half_frame_innovation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_weak_temporal_gabor_unitary_contact_heat_and_all_clock_trace_plateau_final.md",
       "topics": [
         "fixed-map"
       ],
@@ -141764,6 +142696,150 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2525"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2526.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2526"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2527.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2527"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2528.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2528"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2529.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2529"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2530.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2530"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2531.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2531"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2532.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2532"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2533.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2533"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2534.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2534"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2535.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2535"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2536.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2536"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2537.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2537"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2538.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2538"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2539.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2539"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2540.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2540"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2541.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2541"
       ]
     },
     {

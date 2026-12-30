@@ -1,0 +1,107 @@
+[
+  {
+    "claim": "BGS-TRACE-2536",
+    "mode": "maintained",
+    "source_name": "verify_native_robust_weyl_frame_polynomial_erasure.py",
+    "source_sha256": "f5db47f8539be66ff584f3b69e295dcec10dd3215151bb81e545251b15af8a34",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"counts\": {\n    \"amplitude\": 3384,\n    \"arbitrary_probe\": 36,\n    \"convolutions\": 36,\n    \"finite_frame\": 4,\n    \"misidentified_raw\": 36,\n    \"mixed\": 6,\n    \"moving\": 6,\n    \"quasi\": 36,\n    \"union_max\": 36,\n    \"word_povm\": 36,\n    \"wrong_factorized_time\": 6\n  },\n  \"finite_fano\": {\n    \"fano_bound\": 5.9014693566679,\n    \"hard_miss\": 0.9422946431968973,\n    \"mean_prediction_error\": 0.7356758928013998,\n    \"width_grid\": 13,\n    \"word_entropy\": 5.422121716554078\n  },\n  \"max_errors\": {\n    \"conv\": 3.469446951953614e-17,\n    \"direct_weyl\": 2.0122792321330962e-16,\n    \"tz\": 0.0\n  },\n  \"scope\": \"Exact discrete finite Gabor identity and mixed shifts, actual word probability Fano algebra; finite results do not prove the inherited true entropy of TRACE1109.\",\n  \"status\": \"PASS\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2536",
+    "mode": "maintained-repeat",
+    "source_name": "verify_native_robust_weyl_frame_polynomial_erasure.py",
+    "source_sha256": "f5db47f8539be66ff584f3b69e295dcec10dd3215151bb81e545251b15af8a34",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"counts\": {\n    \"amplitude\": 3384,\n    \"arbitrary_probe\": 36,\n    \"convolutions\": 36,\n    \"finite_frame\": 4,\n    \"misidentified_raw\": 36,\n    \"mixed\": 6,\n    \"moving\": 6,\n    \"quasi\": 36,\n    \"union_max\": 36,\n    \"word_povm\": 36,\n    \"wrong_factorized_time\": 6\n  },\n  \"finite_fano\": {\n    \"fano_bound\": 5.9014693566679,\n    \"hard_miss\": 0.9422946431968973,\n    \"mean_prediction_error\": 0.7356758928013998,\n    \"width_grid\": 13,\n    \"word_entropy\": 5.422121716554078\n  },\n  \"max_errors\": {\n    \"conv\": 3.469446951953614e-17,\n    \"direct_weyl\": 2.0122792321330962e-16,\n    \"tz\": 0.0\n  },\n  \"scope\": \"Exact discrete finite Gabor identity and mixed shifts, actual word probability Fano algebra; finite results do not prove the inherited true entropy of TRACE1109.\",\n  \"status\": \"PASS\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2536",
+    "mode": "original",
+    "source_name": "verify_native_robust_weyl_frame_polynomial_erasure.py",
+    "source_sha256": "f5db47f8539be66ff584f3b69e295dcec10dd3215151bb81e545251b15af8a34",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "{\n  \"counts\": {\n    \"amplitude\": 3384,\n    \"arbitrary_probe\": 36,\n    \"convolutions\": 36,\n    \"finite_frame\": 4,\n    \"misidentified_raw\": 36,\n    \"mixed\": 6,\n    \"moving\": 6,\n    \"quasi\": 36,\n    \"union_max\": 36,\n    \"word_povm\": 36,\n    \"wrong_factorized_time\": 6\n  },\n  \"finite_fano\": {\n    \"fano_bound\": 5.9014693566679,\n    \"hard_miss\": 0.9422946431968973,\n    \"mean_prediction_error\": 0.7356758928013998,\n    \"width_grid\": 13,\n    \"word_entropy\": 5.422121716554078\n  },\n  \"max_errors\": {\n    \"conv\": 3.469446951953614e-17,\n    \"direct_weyl\": 2.0122792321330962e-16,\n    \"tz\": 0.0\n  },\n  \"scope\": \"Exact discrete finite Gabor identity and mixed shifts, actual word probability Fano algebra; finite results do not prove the inherited true entropy of TRACE1109.\",\n  \"status\": \"PASS\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2536",
+    "mode": "optimizer-refusal-O",
+    "source_name": "verify_native_robust_weyl_frame_polynomial_erasure.py",
+    "source_sha256": "f5db47f8539be66ff584f3b69e295dcec10dd3215151bb81e545251b15af8a34",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_native_robust_weyl_frame_polynomial_erasure.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2536",
+    "mode": "optimizer-refusal-OO",
+    "source_name": "verify_native_robust_weyl_frame_polynomial_erasure.py",
+    "source_sha256": "f5db47f8539be66ff584f3b69e295dcec10dd3215151bb81e545251b15af8a34",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_native_robust_weyl_frame_polynomial_erasure.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2536",
+    "mode": "optimizer-refusal-env1",
+    "source_name": "verify_native_robust_weyl_frame_polynomial_erasure.py",
+    "source_sha256": "f5db47f8539be66ff584f3b69e295dcec10dd3215151bb81e545251b15af8a34",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_native_robust_weyl_frame_polynomial_erasure.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2536",
+    "mode": "optimizer-refusal-env2",
+    "source_name": "verify_native_robust_weyl_frame_polynomial_erasure.py",
+    "source_sha256": "f5db47f8539be66ff584f3b69e295dcec10dd3215151bb81e545251b15af8a34",
+    "exit": 1,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<workspace>/integration/computations/verification/verify_native_robust_weyl_frame_polynomial_erasure.py\", line 4, in <module>\n    raise RuntimeError(\"Run without -O/-OO/PYTHONOPTIMIZE.\")\nRuntimeError: Run without -O/-OO/PYTHONOPTIMIZE.\n"
+  },
+  {
+    "claim": "BGS-TRACE-2536",
+    "mode": "lean",
+    "source_name": "NativePolyBallWeylErasureQuasistationaryFinite.lean",
+    "source_sha256": "88abec1f94e779b3e14774a81ca677d93306a8b664dd6a4fac7d76628538c1f8",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "claim": "BGS-TRACE-2536",
+    "mode": "lean-axiom-probe",
+    "source_name": "NativePolyBallWeylErasureQuasistationaryFinite.lean",
+    "source_sha256": "88abec1f94e779b3e14774a81ca677d93306a8b664dd6a4fac7d76628538c1f8",
+    "exit": 0,
+    "status": "PASS",
+    "stdout": "'BGS.NativePolyBallWeylErasureQuasistationaryFinite.commonShiftNoWords' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'BGS.NativePolyBallWeylErasureQuasistationaryFinite.convexSplit' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'BGS.NativePolyBallWeylErasureQuasistationaryFinite.convolutionAssociates' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'BGS.NativePolyBallWeylErasureQuasistationaryFinite.coverCapacity' does not depend on any axioms\n'BGS.NativePolyBallWeylErasureQuasistationaryFinite.cumulativeDefect' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'BGS.NativePolyBallWeylErasureQuasistationaryFinite.entropyGridBudget' does not depend on any axioms\n'BGS.NativePolyBallWeylErasureQuasistationaryFinite.entropyRest' depends on axioms: [propext, Quot.sound]\n'BGS.NativePolyBallWeylErasureQuasistationaryFinite.finiteFanoSquare' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'BGS.NativePolyBallWeylErasureQuasistationaryFinite.fullProbabilityFrame' does not depend on any axioms\n'BGS.NativePolyBallWeylErasureQuasistationaryFinite.growingDateSlack' depends on axioms: [propext, Quot.sound]\n'BGS.NativePolyBallWeylErasureQuasistationaryFinite.poissonSmallLabels' does not depend on any axioms\n'BGS.NativePolyBallWeylErasureQuasistationaryFinite.positiveTailProduct' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+    "stderr": "",
+    "declarations": [
+      "BGS.NativePolyBallWeylErasureQuasistationaryFinite.commonShiftNoWords",
+      "BGS.NativePolyBallWeylErasureQuasistationaryFinite.convexSplit",
+      "BGS.NativePolyBallWeylErasureQuasistationaryFinite.convolutionAssociates",
+      "BGS.NativePolyBallWeylErasureQuasistationaryFinite.coverCapacity",
+      "BGS.NativePolyBallWeylErasureQuasistationaryFinite.cumulativeDefect",
+      "BGS.NativePolyBallWeylErasureQuasistationaryFinite.entropyGridBudget",
+      "BGS.NativePolyBallWeylErasureQuasistationaryFinite.entropyRest",
+      "BGS.NativePolyBallWeylErasureQuasistationaryFinite.finiteFanoSquare",
+      "BGS.NativePolyBallWeylErasureQuasistationaryFinite.fullProbabilityFrame",
+      "BGS.NativePolyBallWeylErasureQuasistationaryFinite.growingDateSlack",
+      "BGS.NativePolyBallWeylErasureQuasistationaryFinite.poissonSmallLabels",
+      "BGS.NativePolyBallWeylErasureQuasistationaryFinite.positiveTailProduct"
+    ],
+    "appended_probe_sha256": "0ddc41c7bdad1efe12c608ebaad8020a85a0abefdcc8036fcbe32755b615801f"
+  }
+]
