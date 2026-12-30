@@ -1,0 +1,9 @@
+BYTE IDENTICAL computations/maintenance/aggregate_workspace_shards.py 2eaea31a5ea7c13c758e954e68dedbfd425ade576c28cff358843da50dc59800
+BYTE IDENTICAL computations/maintenance/assemble_explicit_replays.py 25d7ad3b9297157b4c6acf1bb502b46c1129f2fe177909eba05d99ef88cf3941
+BYTE IDENTICAL computations/maintenance/explicit_replay_receipt.py 92e3955e9708a87e7436b981d0a89a4254a1229599a080b7485e4d4ca9aed5e6
+BYTE IDENTICAL computations/maintenance/tests/test_workspace_sharding.py c59df6aa1abaa63259fde64bf47a9383d35c5d3d24f38ffa98ed49b774dad9c0
+BYTE IDENTICAL computations/maintenance/workspace_sharding.py 0ac2ce762fafde6f52dc3d45618feaf88a71aba30e17ce380c05c4b52fb7a9a6
+EXACT INSERT/DELETE DELTA .github/workflows/ci.yml 142
+EXACT INSERT/DELETE DELTA computations/maintenance/verify_workspace.py 65
+131 EXACT replay groups + supplement + needs/always + 8 shards/fail-fast: PASS
+Only exactly seven approved CI files changed.

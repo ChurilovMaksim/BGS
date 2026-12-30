@@ -1,0 +1,60 @@
+test_complete_plan_and_real_dispatcher_shards (test_workspace_sharding.ShardedWorkspaceTest.test_complete_plan_and_real_dispatcher_shards) ... ok
+test_explicit_replay_receipt_and_distinct_log_namespace (test_workspace_sharding.ShardedWorkspaceTest.test_explicit_replay_receipt_and_distinct_log_namespace) ... ok
+test_fail_closed_missing_duplicate_commit_command_log_certificate (test_workspace_sharding.ShardedWorkspaceTest.test_fail_closed_missing_duplicate_commit_command_log_certificate) ... ok
+test_no_only_or_plan_shard_bypass (test_workspace_sharding.ShardedWorkspaceTest.test_no_only_or_plan_shard_bypass) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 2.411s
+
+OK
+test_complete_runner_stale_outputs_failed_and_empty_producers (test_dependent_replay.ReplayTest.test_complete_runner_stale_outputs_failed_and_empty_producers) ... ok
+test_failed_producer_never_replays_stale_certificate (test_dependent_replay.ReplayTest.test_failed_producer_never_replays_stale_certificate) ... ok
+test_successful_producer_missing_output_is_blocked_and_mutation_detected (test_dependent_replay.ReplayTest.test_successful_producer_missing_output_is_blocked_and_mutation_detected) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.187s
+
+OK
+test_refuses_to_reuse_a_staging_tree (test_momentum_replay_isolation.MomentumReplayIsolation.test_refuses_to_reuse_a_staging_tree) ... ok
+test_replay_writes_below_stage_and_preserves_reference (test_momentum_replay_isolation.MomentumReplayIsolation.test_replay_writes_below_stage_and_preserves_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.039s
+
+OK
+test_arbitrary_shell_command_rejected (test_registry_preflight.RegistryPreflightTests.test_arbitrary_shell_command_rejected) ... ok
+test_duplicate_job_rejected (test_registry_preflight.RegistryPreflightTests.test_duplicate_job_rejected) ... ok
+test_exact_current_ci_plan (test_registry_preflight.RegistryPreflightTests.test_exact_current_ci_plan) ... ok
+test_extra_gate_rejected (test_registry_preflight.RegistryPreflightTests.test_extra_gate_rejected) ... ok
+test_fail_closed_and_receipt (test_registry_preflight.RegistryPreflightTests.test_fail_closed_and_receipt) ... scientific_registry_audit.py: FAIL
+ok
+test_midcheck_source_mutation_is_failure (test_registry_preflight.RegistryPreflightTests.test_midcheck_source_mutation_is_failure) ... scientific_registry_audit.py: PASS
+bibliographic_metadata_audit.py: PASS
+render_bibliography.py: PASS
+render_claim_registry.py: PASS
+render_errata.py: PASS
+render_research_views.py: PASS
+render_status.py: PASS
+render_results.py: PASS
+render_appendix_a.py: PASS
+render_manuscript_scope.py: PASS
+frozen_packets.py: PASS
+repository_audit.py: PASS
+text_control_audit.py: PASS
+ok
+test_removed_gate_rejected (test_registry_preflight.RegistryPreflightTests.test_removed_gate_rejected) ... ok
+test_structure_command_drift_rejected (test_registry_preflight.RegistryPreflightTests.test_structure_command_drift_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.010s
+
+OK
+test_custom_header_and_malformed_macros (test_boost_probe.BoostProbeTest.test_custom_header_and_malformed_macros) ... ok
+test_missing_compiler_and_timeout (test_boost_probe.BoostProbeTest.test_missing_compiler_and_timeout) ... ok
+test_outputs_cannot_overwrite_sources_or_create_untracked_receipt (test_boost_probe.BoostProbeTest.test_outputs_cannot_overwrite_sources_or_create_untracked_receipt) ... ok
+test_runner_preserves_assertions_under_optimized_environment (test_boost_probe.BoostProbeTest.test_runner_preserves_assertions_under_optimized_environment) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.197s
+
+OK
