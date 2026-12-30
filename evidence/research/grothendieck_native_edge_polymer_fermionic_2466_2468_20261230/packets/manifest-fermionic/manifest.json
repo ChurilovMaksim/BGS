@@ -1,0 +1,29 @@
+{
+  "baseline": "29fbc2988f6910111e45636e7470fd18f13a2302",
+  "dependency_hashes": {
+    "FM021/position_chain_mixing.md": "acc979a4a6b8e4036ab0f317ac8fbbef630b792a16e01c76c80b982ee9005e2d",
+    "TRACE1363/native_uniform_kick_basis_markov_singular_gap_normalized_commutators.md": "f91feb04593321bdf9638a952cf3559dcc61c99eadf8939b8b4e4ac201471181",
+    "TRACE1412/native_annealed_principal_minor_subexponential_via_eulerian_clusters_zero_free.md": "6cabb19f8ea97f56a19cc98c1682661c89bbb98baf7aecbe16aca58da486e50f",
+    "four_branch_parametrix.md": "c696ebd39a52ca83205800a41fc30a9d570ebd3ed5dc96069f212948275600d7"
+  },
+  "evidence": {
+    "NativeFermionicAllRankFinite.lean": "bf103c6c703ef14cc2eae2a8a76afa5458ba1352a9857efa4b7eb7a3e79bb561",
+    "finite.json": "fae47990e0eec8a927d3a6dd5f81cd946bb3f56b932120db19369b846d405dd2",
+    "guard-O.log": "03ed94752e5a5b6993ec52487169b4d533195c4c2664b81d664b41d9181c6a38",
+    "guard-OO.log": "03ed94752e5a5b6993ec52487169b4d533195c4c2664b81d664b41d9181c6a38",
+    "guard-env.log": "03ed94752e5a5b6993ec52487169b4d533195c4c2664b81d664b41d9181c6a38",
+    "guard.txt": "72fb4c892fc6a5ceb07c459485cf9d72113bf6f35fe568260f69aba35c0415d6",
+    "lean.log": "dfc93d9754fb08c432db1f714b2eafa95fb4d696df7b24cd267a817b2cede96c",
+    "native_all_rank_fermionic_exclusion_gap_and_full_secular_mixing.md": "4931749e8805ba30836afafaea37160b166484cd2d387d73514c81f4869af975",
+    "verify_all_rank_fermionic_exclusion.py": "409b069acb552d90a3996370c9c0c632d147c6b68c852b0ef78008e9a20eec3c"
+  },
+  "finite_replay": "OPENBLAS_NUM_THREADS=1 python verify_all_rank_fermionic_exclusion.py; 29 matrices, 203 ranks, 490 harmonic levels, 54 integer incidence checks, 210 harmonic up-map checks, 14154 rectangular zero minors, 10 explicit binary phase secular covariance fixtures; normal replay byte-identical and optimization modes rejected.",
+  "independent_audit": {
+    "path": "groth-next/audit_all_rank_fermionic_exclusion_gap_and_full_secular_mixing.md",
+    "sha256": "86ae065ce1f0a1c16ae5748f2a25d1d89201b7c4638a17795a856e6430ddd0fd",
+    "status": "PASS exact analytic source 4931749e"
+  },
+  "lean_scope": "Lean 4.33.1 + Mathlib v4.33.1, six elementary finite comparison/normalization declarations; no sorryAx; not a formalization of CAR/Johnson/exterior analytic arguments or native asymptotics.",
+  "scope": "rank-uniform actual physical-coordinate subset-measured exterior compression (1)-(2), raw simultaneous trace mixing all odd m>=aN (6)-(7), auxiliary independently refreshed phase secular covariance; not unrestricted physical propagator, not actual W6 unmatched, not BGS/J2. Generator basis only log\u00b2 gap unless stronger assumptions.",
+  "title": "All-rank fermionic exclusion gap and simultaneous raw secular mixing on the actual physical coordinate map"
+}

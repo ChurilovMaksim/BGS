@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3370 maintained proof notes; 10 topic views; 2402 core claim IDs.**
+**3376 maintained proof notes; 10 topic views; 2405 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2331 |
+| proved | 2334 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3168 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3174 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -638,11 +638,13 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [An exact commuting character basis of actual qualitative near-modes in every phase](../mathematics/fixed-map/native_all_phase_commuting_product_quasimodes.md) | `BGS-TRACE-1852` (proved) |
 | [Sharp all-phase logarithmic native joint quasimodes by packing one-body orbit tubes](../mathematics/fixed-map/native_all_phase_logarithmic_orbit_packed_product_quasimodes.md) | `BGS-TRACE-1853` (proved) |
 | [The full physical propagator survives erasure of every frequently predicted transition simultaneously](../mathematics/fixed-map/native_all_predictor_histograms_full_propagator_entropy_and_sharpness.md) | Consult proof and full ledger |
+| [All-rank fermionic exclusion gap and simultaneous raw secular mixing on the actual physical coordinate map](../mathematics/fixed-map/native_all_rank_fermionic_exclusion_gap_and_full_secular_mixing.md) | Consult proof and full ledger |
 | [An all-rank tail transfer for signed dictionary avoidance](../mathematics/fixed-map/native_all_rank_tail_transfer.md) | `BGS-TRACE-1024` (proved) |
 | [Fixed-band removal of charged tails through three sewn cycles](../mathematics/fixed-map/native_all_rank_timed_cycle_removal.md) | `BGS-TRACE-1025` (proved) |
 | [Exact all-degree Schur nonvanishing at the native algebraic pin and a necessary rank defect for every exact time register](../mathematics/fixed-map/native_all_secular_schur_nonvanishing_and_exact_register_defect.md) | Consult proof and full ledger |
 | [Combined periodic/sparse-certificate deletion: all sufficiently long shared categorical tracks, not only marker-coded ones](../mathematics/fixed-map/native_all_shared_polylog_tracks_combined_periodic_certificate_deletion.md) | Consult proof and full ledger |
 | [Complete all-shore W6 cancellation for sparse connected itinerary networks](../mathematics/fixed-map/native_all_shore_sparse_forest_itinerary_deletion.md) | Consult proof and full ledger |
+| [Actual signed deletion of every simple two-cycle component by finite-rank completion polarization](../mathematics/fixed-map/native_all_simple_two_cycle_component_signed_deletion.md) | Consult proof and full ledger |
 | [A bounded-order signed sieve for circular word coincidences](../mathematics/fixed-map/native_all_start_position_mobius_sieve.md) | `BGS-TRACE-1018` (proved) |
 | [Actual lossless history records: exponential classical recovery obstruction and exact coherent all-shore frame duality](../mathematics/fixed-map/native_all_time_coherent_history_reversibility_and_sharp_frame_duality.md) | Consult proof and full ledger |
 | [Uniform exponentially decaying native open-plane propagator: all times, exact amplitude](../mathematics/fixed-map/native_all_time_open_plane_dispersive_kernel.md) | `BGS-TRACE-1258` (proved) |
@@ -786,6 +788,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Complete critical modular innovation mark removal by kick caustics and invariant joining geometry](../mathematics/fixed-map/native_complete_critical_modular_mark_removal_common_caustic_joining.md) | `BGS-TRACE-1344` (proved) |
 | [Complete matched and cyclic-near itinerary sectors in the squared canonical statistic](../mathematics/fixed-map/native_complete_cyclic_matched_and_near_itinerary_sector_deletion.md) | `BGS-TRACE-1321` (proved) |
 | [Complete equal-clock opposite-charge exclusion: exact positive hierarchy, form-factor witness, and dust/spike classification](../mathematics/fixed-map/native_complete_dense_probe_response_trace_dust_spikes.md) | `BGS-TRACE-1588` (proved) |
+| [Complete directed edge graphs absorb every fermionic reconnection sign, with actual positive-ratio deletion of dense small-support components](../mathematics/fixed-map/native_complete_edge_graph_fermionic_determinant_and_polymer_deletion.md) | Consult proof and full ledger |
 | [Complete native Green compression: near-unit spectral count and Heisenberg trace bound from a two-sided physical trapped tube](../mathematics/fixed-map/native_complete_green_nearunit_count_trapped_tube_egorov.md) | `BGS-TRACE-1274` (proved) |
 | [Complete concentration profiles of the native Heisenberg pulse, with positive pair and diffraction remainders](../mathematics/fixed-map/native_complete_heisenberg_pulse_profile_decomposition.md) | Consult proof and full ledger |
 | [Complete matched net-deck itinerary sector and native subcubic bound](../mathematics/fixed-map/native_complete_matched_net_deck_itinerary_identity_and_subcubic_bound.md) | `BGS-TRACE-1332` (proved) |
@@ -3108,6 +3111,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2463: Actual all-odd marked first and second factorial ANOVA influence and ratio-damped equality on physical density cutoffs](../mathematics/fixed-map/registration_trace_2463.md) | `BGS-TRACE-2463` (proved) |
 | [BGS-TRACE-2464: Actual all-odd scope of the complete finite Schur-projected matched W6 transfer to exact finite CUE](../mathematics/fixed-map/registration_trace_2464.md) | `BGS-TRACE-2464` (proved) |
 | [BGS-TRACE-2465: Actual all-odd scope of the original selected triangular W6 matched canonical form factor and contrast](../mathematics/fixed-map/registration_trace_2465.md) | `BGS-TRACE-2465` (proved) |
+| [BGS-TRACE-2466: Complete directed edge graph fermionic sign determinant and compression-completed deletion of dense small-support connected components in the actual positive ratio](../mathematics/fixed-map/registration_trace_2466.md) | `BGS-TRACE-2466` (proved) |
+| [BGS-TRACE-2467: Rank-uniform fermionic occupation compression gap and simultaneous raw secular mixing in the actual physical coordinate map](../mathematics/fixed-map/registration_trace_2467.md) | `BGS-TRACE-2467` (proved) |
+| [BGS-TRACE-2468: Actual signed common-origin deletion of all simple two-cycle connected components by finite-rank completion polarization](../mathematics/fixed-map/registration_trace_2468.md) | `BGS-TRACE-2468` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |

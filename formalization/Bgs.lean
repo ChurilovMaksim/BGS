@@ -1632,3 +1632,6 @@ import Bgs.NativeTwoPortANOVAFinite
 import Bgs.NativeMarkedTwoPortActualFinite
 import Bgs.NativeAllOddRepeatParityFinite
 import Bgs.NativeAllOddTriangularProjectionFinite
+import Bgs.NativeEdgeGraphPolymerFinite
+import Bgs.NativeFermionicAllRankFinite
+import Bgs.NativeSimpleTwoCycleDeletionFinite

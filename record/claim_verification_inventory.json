@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "7dfb2ac560b3a5aad030a5254e7e25036912ebcc",
+  "source_blob_sha": "9b4da75fed4f4fb43e4330ce7299d64751ee1a9b",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -96276,6 +96276,140 @@
       ],
       "formalization": [
         "formalization/Bgs/NativeAllOddTriangularProjectionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 12,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2466",
+      "title": "Complete directed edge graph fermionic sign determinant and compression-completed deletion of dense small-support connected components in the actual positive ratio",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the literal original physical unitary in its position basis along sufficiently large odd dimensions, exact formal directed edge graph coefficients of the numerator/reciprocal determinant ratio are c(M) det(I−T P_M) for every balanced graph, absorb every fermionic reconnection sign, and factor by true connected components. A finite alternating inclusion-exclusion using bounded actual complement compression ratios deletes whole bad components uniformly at the physical pin, with sup error at most e^a(exp epsilon_N−1), without absolute convergence of the whole graph series. Native flatness makes dense connected components of support k≤κ log N/loglog N, edge multiplicity ≥2k−1, negligible for κ<1/2; also support k≤N^δ, edge multiplicity ≥ceil((2+η)k), δ<η/[2(1+η)]. All other components retained irrespective of size or coherence. No deletion/evaluation of remaining sparse or giant connected graphs, no identification with primitive W6 orbit partition, no actual signed J2, Ward, unmeasured BGS or common-origin weak Sine2 conclusion. Self-contained MacMahon cycle coefficient with contextual credit.",
+      "evidence": [
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/finite_replay.json",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/canonical_render.json",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/README.md",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/audits/2466-audit_complete_edge_graph_fermionic_determinant_polymer_deletion.md",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/packets/edge-graph-polymer-manifest/edge_graph_adverse.txt",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/packets/edge-graph-polymer-manifest/edge_graph_checks.json",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/packets/edge-graph-polymer-manifest/edge_graph_checks_oo.json",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/packets/edge-graph-polymer-manifest/edge_graph_checks_opt.json",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/packets/edge-graph-polymer-manifest/edge_graph_lean.txt",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/packets/edge-graph-polymer-manifest/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_complete_edge_graph_polymer.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeEdgeGraphPolymerFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 11,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2467",
+      "title": "Rank-uniform fermionic occupation compression gap and simultaneous raw secular mixing in the actual physical coordinate map",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For any unitary U, the subset-measured exterior transition Q_k(I,J)=|det U_{I,J}|² has reducing occupation harmonic levels at every k. Rank-independent gap from a one-body PP* path minorization, and graded squared norm bound (l−1)/N+2rho², follow from exact number commutator and hard-core comparison. For the actual position basis, all sufficiently large odd N, native flatness and tiny one-body singular norm give uniform rank gap; the block determinant identity and prior TRACE1412 subexponential annealed minor bound remove exponential rank losses, giving sum over all k |Tr Q_k^m−1| exponentially small at every fixed positive Heisenberg band, and the exact finite CUE secular covariance for auxiliary independently refreshed coordinate phase masks. Not the unrestricted coherent physical trace, no replacement of the actual one common origin by those masks, no actual W6 unmatched/giant graph closure, no BGS or J2. Generator-basis implication is only logarithmic-length comparison, not this fixed gap conclusion.",
+      "evidence": [
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/finite_replay.json",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/canonical_render.json",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/README.md",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/audits/2467-audit_all_rank_fermionic_exclusion_gap_and_full_secular_mixing.md",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/packets/manifest-fermionic/finite.json",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/packets/manifest-fermionic/guard-O.log",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/packets/manifest-fermionic/guard-OO.log",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/packets/manifest-fermionic/guard-env.log",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/packets/manifest-fermionic/guard.txt",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/packets/manifest-fermionic/lean.log",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/packets/manifest-fermionic/manifest.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_all_rank_fermionic_exclusion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFermionicAllRankFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 12,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2468",
+      "title": "Actual signed common-origin deletion of all simple two-cycle connected components by finite-rank completion polarization",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the literal original physical unitary at sufficiently large odd dimensions, use the actual unconjugated transpose-product B_ij=U_ij U_ji from TRACE027, with operator norm tending to zero and flatness from TRACE2466. All simple two-vertex one-edge-each-direction connected graph activities can be removed from the full actual determinant ratio in L1 of the original common origin, even with arbitrary completing components. Exact Jacobi compressions, diagonal tightness, offdiagonal finite spectral feature truncation, bounded continuous separable approximation and signed bilinear cancellation control every fixed disjoint matching order; factorial tails are uniformly small. Unlike absolute dense deletion, total absolute two-cycle activity is only O(1); this is actual signed cancellation. Uniform bounded ratio transfers positive pin means and fixed translated ratio products without evaluating them. Does not extend to arbitrary cycles of length ≥3, remaining sparse/giant components, primitive W6 unmatched identification, Ward, J2 or weak BGS.",
+      "evidence": [
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/finite_replay.json",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/canonical_render.json",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/README.md",
+        "computations/verification/verify_native_complete_edge_graph_polymer.py",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/audits/2468-audit_all_simple_two_cycle_component_signed_deletion.md",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/packets/simple-two-cycle-manifest/manifest.json",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/packets/simple-two-cycle-manifest/simple_two_cycle_adverse.txt",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/packets/simple-two-cycle-manifest/simple_two_cycle_checks.json",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/packets/simple-two-cycle-manifest/simple_two_cycle_checks_oo.json",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/packets/simple-two-cycle-manifest/simple_two_cycle_checks_opt.json",
+        "evidence/research/grothendieck_native_edge_polymer_fermionic_2466_2468_20261230/packets/simple-two-cycle-manifest/simple_two_cycle_lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_simple_two_cycle_deletion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSimpleTwoCycleDeletionFinite.lean"
       ],
       "receipt_counts": {
         "evidence": 12,

@@ -254,6 +254,9 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_native_complete_edge_graph_polymer',
+    'verify_all_rank_fermionic_exclusion',
+    'verify_native_simple_two_cycle_deletion',
     'verify_repeat_scope',
     'verify_triangular_scope',
     'verify_native_marked_two_port_actual',
