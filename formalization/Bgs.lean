@@ -1630,3 +1630,5 @@ import Bgs.NativeStrictlyShorterTwoModeCompressionFinite
 import Bgs.NativeHighClockTwoParticleHoleHeatFinite
 import Bgs.NativeTwoPortANOVAFinite
 import Bgs.NativeMarkedTwoPortActualFinite
+import Bgs.NativeAllOddRepeatParityFinite
+import Bgs.NativeAllOddTriangularProjectionFinite

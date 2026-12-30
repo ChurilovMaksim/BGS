@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2400 registered claims; latest TRACE: BGS-TRACE-2463.**
-Proved at stated scope: 2329; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2402 registered claims; latest TRACE: BGS-TRACE-2465.**
+Proved at stated scope: 2331; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,8 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2465](mathematics/fixed-map/registration_trace_2465.md) | Actual all-odd scope of the original selected triangular W6 matched canonical form factor and contrast | proved |
+| [BGS-TRACE-2464](mathematics/fixed-map/registration_trace_2464.md) | Actual all-odd scope of the complete finite Schur-projected matched W6 transfer to exact finite CUE | proved |
 | [BGS-TRACE-2463](mathematics/fixed-map/registration_trace_2463.md) | Actual all-odd marked first and second factorial ANOVA influence and ratio-damped equality on physical density cutoffs | proved |
 | [BGS-TRACE-2462](mathematics/fixed-map/registration_trace_2462.md) | Actual all-odd second support two-port signed transmission and scaled conditional diagonal-resolvent covariance elimination | proved |
 | [BGS-TRACE-2461](mathematics/fixed-map/registration_trace_2461.md) | All-odd extension of actual native Poisson ANOVA influence and radial-mask homogenization | proved |
@@ -142,8 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2452](mathematics/fixed-map/registration_trace_2452.md) | Exact post-Heisenberg pair two-particle/two-hole fermionic sector and sharp auxiliary reflection relaxation | proved |
 | [BGS-TRACE-2451](mathematics/fixed-map/registration_trace_2451.md) | Infinite common real-action comparison preserves the full numerical marked repeat cap | proved |
 | [BGS-TRACE-2450](mathematics/fixed-map/registration_trace_2450.md) | Infinite common real-action exact finite unitary Euler-polynomial comparison obstruction | proved |
-| [BGS-TRACE-2449](mathematics/fixed-map/registration_trace_2449.md) | An explicit rank-linear physical Weyl aperture observes every actual state by the bare Heisenberg horizon | proved |
-| [BGS-TRACE-2448](mathematics/fixed-map/registration_trace_2448.md) | Actual native Bernoulli Poisson phase-mask radial homogenization and exact coarse-density stability | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

@@ -1,0 +1,24 @@
+{
+  "files": {
+    "groth-next/all-odd-triangular/NativeAllOddTriangularProjectionFinite.lean": "82aebf71643d771cd30bd9f55e42d194ebcc2f14b3cc51d9ef57f63b0bf3a521",
+    "groth-next/all-odd-triangular/finite.json": "a9a6fe94551a064476f37ef7e30d02bf444f67a2a8b2c30a77c562e66e9e6a29",
+    "groth-next/all-odd-triangular/guard.txt": "0ebcd756f70ec5aea139948369ec544bcca5705c04a670f8a1f49d70d91f34c7",
+    "groth-next/all-odd-triangular/independent_scope_audit.md": "5db6f35656728e7bdfa96d0fa16aaef69c8f5bf8f136d1bd9045b2b950e100fa",
+    "groth-next/all-odd-triangular/lean.log": "2c8c0ebd368851740c3cf324633a4ac73bc660b73e4f84629ce6ce180061e480",
+    "groth-next/all-odd-triangular/verify_triangular_scope.py": "7d5cb18298e1ea7f6f287921676d657a8fd6cf1d0a9cf891c4e4f37a27f9a9ba",
+    "groth-next/all_odd_triangular_matched_scope_working_20261230.md": "29764f14d2c2560b44c8ba03c210dcbf8d98524bf706e74aee800a56e5b78ba2"
+  },
+  "finite": {
+    "guard_failures": 5,
+    "odd_dimensions": 14,
+    "reviewer_replay_rows": 43076,
+    "root_exact_coefficient_rows": 99113
+  },
+  "independent_audit": "PASS initial bd7f0df0, final 29764f14 wording clarification per reviewer",
+  "lean": {
+    "declarations": 4,
+    "result": "PASS",
+    "version": "4.33.1"
+  },
+  "scope": "all sufficiently large odd N actual triangular selected matched form factor min(m,N)+O_B(1), exact canonical matched 8/3, contrast -4/3; no actual unmatched closure"
+}

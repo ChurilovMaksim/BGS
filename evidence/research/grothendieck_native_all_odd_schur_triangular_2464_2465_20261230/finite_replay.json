@@ -1,0 +1,286 @@
+{
+  "scope": "Fresh invocations of each exact source in separate empty directories. Two exact separate finite algorithms and Lean modules for two independently scoped actual all-odd matching transfers. Each explicit required predicate runs normal and all four optimization modes with byte-identical positive output; 15 matched adverse invocations refuse. Independent triangular coefficient replay also checked. Original source and evidence bytes preserved. No convergence theorem inferred from a run.",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "runs": [
+    {
+      "claim": "BGS-TRACE-2464",
+      "path": "computations/verification/verify_repeat_scope.py",
+      "sha256": "d5c8112d9bb57f32feafc2a95f66d9f35a2fa25885bbb2cb818916fda6f9de46",
+      "mode": "positive",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"deck_rows\": 3528, \"odd_dimension_phase_rows\": 144648, \"odd_dimensions\": 41, \"scope\": \"finite exact parity algebra only\"}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2464",
+      "path": "computations/verification/verify_repeat_scope.py",
+      "sha256": "d5c8112d9bb57f32feafc2a95f66d9f35a2fa25885bbb2cb818916fda6f9de46",
+      "mode": "explicit-O",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"deck_rows\": 3528, \"odd_dimension_phase_rows\": 144648, \"odd_dimensions\": 41, \"scope\": \"finite exact parity algebra only\"}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2464",
+      "path": "computations/verification/verify_repeat_scope.py",
+      "sha256": "d5c8112d9bb57f32feafc2a95f66d9f35a2fa25885bbb2cb818916fda6f9de46",
+      "mode": "explicit-OO",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"deck_rows\": 3528, \"odd_dimension_phase_rows\": 144648, \"odd_dimensions\": 41, \"scope\": \"finite exact parity algebra only\"}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2464",
+      "path": "computations/verification/verify_repeat_scope.py",
+      "sha256": "d5c8112d9bb57f32feafc2a95f66d9f35a2fa25885bbb2cb818916fda6f9de46",
+      "mode": "explicit-env1",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"deck_rows\": 3528, \"odd_dimension_phase_rows\": 144648, \"odd_dimensions\": 41, \"scope\": \"finite exact parity algebra only\"}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2464",
+      "path": "computations/verification/verify_repeat_scope.py",
+      "sha256": "d5c8112d9bb57f32feafc2a95f66d9f35a2fa25885bbb2cb818916fda6f9de46",
+      "mode": "explicit-env2",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"deck_rows\": 3528, \"odd_dimension_phase_rows\": 144648, \"odd_dimensions\": 41, \"scope\": \"finite exact parity algebra only\"}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2464",
+      "path": "computations/verification/verify_repeat_scope.py",
+      "sha256": "d5c8112d9bb57f32feafc2a95f66d9f35a2fa25885bbb2cb818916fda6f9de46",
+      "mode": "adverse-wrong-parity",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_repeat_scope.py\", line 40, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_repeat_scope.py\", line 15, in main\n    if a.adverse=='wrong-parity':require((1*1-0*0)%2==0,'odd wedge rejection') # wrong hypothetical repeated winding\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_repeat_scope.py\", line 7, in require\n    if not c: raise RuntimeError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: odd wedge rejection\n"
+    },
+    {
+      "claim": "BGS-TRACE-2464",
+      "path": "computations/verification/verify_repeat_scope.py",
+      "sha256": "d5c8112d9bb57f32feafc2a95f66d9f35a2fa25885bbb2cb818916fda6f9de46",
+      "mode": "adverse-O-wrong-parity",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_repeat_scope.py\", line 40, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_repeat_scope.py\", line 15, in main\n    if a.adverse=='wrong-parity':require((1*1-0*0)%2==0,'odd wedge rejection') # wrong hypothetical repeated winding\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_repeat_scope.py\", line 7, in require\n    if not c: raise RuntimeError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: odd wedge rejection\n"
+    },
+    {
+      "claim": "BGS-TRACE-2464",
+      "path": "computations/verification/verify_repeat_scope.py",
+      "sha256": "d5c8112d9bb57f32feafc2a95f66d9f35a2fa25885bbb2cb818916fda6f9de46",
+      "mode": "adverse-OO-wrong-parity",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_repeat_scope.py\", line 40, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_repeat_scope.py\", line 15, in main\n    if a.adverse=='wrong-parity':require((1*1-0*0)%2==0,'odd wedge rejection') # wrong hypothetical repeated winding\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_repeat_scope.py\", line 7, in require\n    if not c: raise RuntimeError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: odd wedge rejection\n"
+    },
+    {
+      "claim": "BGS-TRACE-2464",
+      "path": "computations/verification/verify_repeat_scope.py",
+      "sha256": "d5c8112d9bb57f32feafc2a95f66d9f35a2fa25885bbb2cb818916fda6f9de46",
+      "mode": "adverse-env1-wrong-parity",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_repeat_scope.py\", line 40, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_repeat_scope.py\", line 15, in main\n    if a.adverse=='wrong-parity':require((1*1-0*0)%2==0,'odd wedge rejection') # wrong hypothetical repeated winding\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_repeat_scope.py\", line 7, in require\n    if not c: raise RuntimeError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: odd wedge rejection\n"
+    },
+    {
+      "claim": "BGS-TRACE-2464",
+      "path": "computations/verification/verify_repeat_scope.py",
+      "sha256": "d5c8112d9bb57f32feafc2a95f66d9f35a2fa25885bbb2cb818916fda6f9de46",
+      "mode": "adverse-env2-wrong-parity",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_repeat_scope.py\", line 40, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_repeat_scope.py\", line 15, in main\n    if a.adverse=='wrong-parity':require((1*1-0*0)%2==0,'odd wedge rejection') # wrong hypothetical repeated winding\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_repeat_scope.py\", line 7, in require\n    if not c: raise RuntimeError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: odd wedge rejection\n"
+    },
+    {
+      "claim": "BGS-TRACE-2464",
+      "path": "computations/verification/verify_repeat_scope.py",
+      "sha256": "d5c8112d9bb57f32feafc2a95f66d9f35a2fa25885bbb2cb818916fda6f9de46",
+      "mode": "adverse-wrong-sign",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_repeat_scope.py\", line 40, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_repeat_scope.py\", line 16, in main\n    if a.adverse=='wrong-sign':require((-1)**(1*1)==1,'wrong winding sign rejection')\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_repeat_scope.py\", line 7, in require\n    if not c: raise RuntimeError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: wrong winding sign rejection\n"
+    },
+    {
+      "claim": "BGS-TRACE-2464",
+      "path": "computations/verification/verify_repeat_scope.py",
+      "sha256": "d5c8112d9bb57f32feafc2a95f66d9f35a2fa25885bbb2cb818916fda6f9de46",
+      "mode": "adverse-O-wrong-sign",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_repeat_scope.py\", line 40, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_repeat_scope.py\", line 16, in main\n    if a.adverse=='wrong-sign':require((-1)**(1*1)==1,'wrong winding sign rejection')\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_repeat_scope.py\", line 7, in require\n    if not c: raise RuntimeError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: wrong winding sign rejection\n"
+    },
+    {
+      "claim": "BGS-TRACE-2464",
+      "path": "computations/verification/verify_repeat_scope.py",
+      "sha256": "d5c8112d9bb57f32feafc2a95f66d9f35a2fa25885bbb2cb818916fda6f9de46",
+      "mode": "adverse-OO-wrong-sign",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_repeat_scope.py\", line 40, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_repeat_scope.py\", line 16, in main\n    if a.adverse=='wrong-sign':require((-1)**(1*1)==1,'wrong winding sign rejection')\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_repeat_scope.py\", line 7, in require\n    if not c: raise RuntimeError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: wrong winding sign rejection\n"
+    },
+    {
+      "claim": "BGS-TRACE-2464",
+      "path": "computations/verification/verify_repeat_scope.py",
+      "sha256": "d5c8112d9bb57f32feafc2a95f66d9f35a2fa25885bbb2cb818916fda6f9de46",
+      "mode": "adverse-env1-wrong-sign",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_repeat_scope.py\", line 40, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_repeat_scope.py\", line 16, in main\n    if a.adverse=='wrong-sign':require((-1)**(1*1)==1,'wrong winding sign rejection')\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_repeat_scope.py\", line 7, in require\n    if not c: raise RuntimeError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: wrong winding sign rejection\n"
+    },
+    {
+      "claim": "BGS-TRACE-2464",
+      "path": "computations/verification/verify_repeat_scope.py",
+      "sha256": "d5c8112d9bb57f32feafc2a95f66d9f35a2fa25885bbb2cb818916fda6f9de46",
+      "mode": "adverse-env2-wrong-sign",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_repeat_scope.py\", line 40, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_repeat_scope.py\", line 16, in main\n    if a.adverse=='wrong-sign':require((-1)**(1*1)==1,'wrong winding sign rejection')\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_repeat_scope.py\", line 7, in require\n    if not c: raise RuntimeError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: wrong winding sign rejection\n"
+    },
+    {
+      "claim": "BGS-TRACE-2464",
+      "path": "formalization/Bgs/NativeAllOddRepeatParityFinite.lean",
+      "sha256": "f11df5689e24de61b8811b69b22853c8d79f684d1e1e037f01e050d82c6e14fa",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.AllOddRepeatParity.repeatWedgeEven' depends on axioms: [propext, Quot.sound]\n'Bgs.AllOddRepeatParity.repeatProductEvenLap' depends on axioms: [propext, Quot.sound]\n'Bgs.AllOddRepeatParity.repeatProductOddLap' depends on axioms: [propext]\n'Bgs.AllOddRepeatParity.repeatProductParity' depends on axioms: [propext, Quot.sound]\n'Bgs.AllOddRepeatParity.dimensionTimesIntegral' does not depend on any axioms\n'Bgs.AllOddRepeatParity.stepPhaseRepeat' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2465",
+      "path": "computations/verification/verify_triangular_scope.py",
+      "sha256": "7d5cb18298e1ea7f6f287921676d657a8fd6cf1d0a9cf891c4e4f37a27f9a9ba",
+      "mode": "positive",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"exact_coeff_rows\": 99113, \"odd_dimension_count\": 14, \"scope\": \"formula D algebra only\"}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2465",
+      "path": "computations/verification/verify_triangular_scope.py",
+      "sha256": "7d5cb18298e1ea7f6f287921676d657a8fd6cf1d0a9cf891c4e4f37a27f9a9ba",
+      "mode": "explicit-O",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"exact_coeff_rows\": 99113, \"odd_dimension_count\": 14, \"scope\": \"formula D algebra only\"}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2465",
+      "path": "computations/verification/verify_triangular_scope.py",
+      "sha256": "7d5cb18298e1ea7f6f287921676d657a8fd6cf1d0a9cf891c4e4f37a27f9a9ba",
+      "mode": "explicit-OO",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"exact_coeff_rows\": 99113, \"odd_dimension_count\": 14, \"scope\": \"formula D algebra only\"}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2465",
+      "path": "computations/verification/verify_triangular_scope.py",
+      "sha256": "7d5cb18298e1ea7f6f287921676d657a8fd6cf1d0a9cf891c4e4f37a27f9a9ba",
+      "mode": "explicit-env1",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"exact_coeff_rows\": 99113, \"odd_dimension_count\": 14, \"scope\": \"formula D algebra only\"}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2465",
+      "path": "computations/verification/verify_triangular_scope.py",
+      "sha256": "7d5cb18298e1ea7f6f287921676d657a8fd6cf1d0a9cf891c4e4f37a27f9a9ba",
+      "mode": "explicit-env2",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"exact_coeff_rows\": 99113, \"odd_dimension_count\": 14, \"scope\": \"formula D algebra only\"}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2465",
+      "path": "computations/verification/verify_triangular_scope.py",
+      "sha256": "7d5cb18298e1ea7f6f287921676d657a8fd6cf1d0a9cf891c4e4f37a27f9a9ba",
+      "mode": "adverse-triangular-seam",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_triangular_scope.py\", line 34, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_triangular_scope.py\", line 27, in main\n    if a.adverse: check(5,0,0,0,wrong=True);raise RuntimeError('invalid implementation did not fail')\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_triangular_scope.py\", line 22, in check\n    require(v==ans,'triangular seam mismatch')\n  File \"computations/verification/verify_triangular_scope.py\", line 5, in require\n    if not c:raise RuntimeError(msg)\n             ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: triangular seam mismatch\n"
+    },
+    {
+      "claim": "BGS-TRACE-2465",
+      "path": "computations/verification/verify_triangular_scope.py",
+      "sha256": "7d5cb18298e1ea7f6f287921676d657a8fd6cf1d0a9cf891c4e4f37a27f9a9ba",
+      "mode": "adverse-O-triangular-seam",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_triangular_scope.py\", line 34, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_triangular_scope.py\", line 27, in main\n    if a.adverse: check(5,0,0,0,wrong=True);raise RuntimeError('invalid implementation did not fail')\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_triangular_scope.py\", line 22, in check\n    require(v==ans,'triangular seam mismatch')\n  File \"computations/verification/verify_triangular_scope.py\", line 5, in require\n    if not c:raise RuntimeError(msg)\n             ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: triangular seam mismatch\n"
+    },
+    {
+      "claim": "BGS-TRACE-2465",
+      "path": "computations/verification/verify_triangular_scope.py",
+      "sha256": "7d5cb18298e1ea7f6f287921676d657a8fd6cf1d0a9cf891c4e4f37a27f9a9ba",
+      "mode": "adverse-OO-triangular-seam",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_triangular_scope.py\", line 34, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_triangular_scope.py\", line 27, in main\n    if a.adverse: check(5,0,0,0,wrong=True);raise RuntimeError('invalid implementation did not fail')\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_triangular_scope.py\", line 22, in check\n    require(v==ans,'triangular seam mismatch')\n  File \"computations/verification/verify_triangular_scope.py\", line 5, in require\n    if not c:raise RuntimeError(msg)\n             ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: triangular seam mismatch\n"
+    },
+    {
+      "claim": "BGS-TRACE-2465",
+      "path": "computations/verification/verify_triangular_scope.py",
+      "sha256": "7d5cb18298e1ea7f6f287921676d657a8fd6cf1d0a9cf891c4e4f37a27f9a9ba",
+      "mode": "adverse-env1-triangular-seam",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_triangular_scope.py\", line 34, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_triangular_scope.py\", line 27, in main\n    if a.adverse: check(5,0,0,0,wrong=True);raise RuntimeError('invalid implementation did not fail')\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_triangular_scope.py\", line 22, in check\n    require(v==ans,'triangular seam mismatch')\n  File \"computations/verification/verify_triangular_scope.py\", line 5, in require\n    if not c:raise RuntimeError(msg)\n             ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: triangular seam mismatch\n"
+    },
+    {
+      "claim": "BGS-TRACE-2465",
+      "path": "computations/verification/verify_triangular_scope.py",
+      "sha256": "7d5cb18298e1ea7f6f287921676d657a8fd6cf1d0a9cf891c4e4f37a27f9a9ba",
+      "mode": "adverse-env2-triangular-seam",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_triangular_scope.py\", line 34, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"computations/verification/verify_triangular_scope.py\", line 27, in main\n    if a.adverse: check(5,0,0,0,wrong=True);raise RuntimeError('invalid implementation did not fail')\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"computations/verification/verify_triangular_scope.py\", line 22, in check\n    require(v==ans,'triangular seam mismatch')\n  File \"computations/verification/verify_triangular_scope.py\", line 5, in require\n    if not c:raise RuntimeError(msg)\n             ^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: triangular seam mismatch\n"
+    },
+    {
+      "claim": "BGS-TRACE-2465",
+      "path": "formalization/Bgs/NativeAllOddTriangularProjectionFinite.lean",
+      "sha256": "82aebf71643d771cd30bd9f55e42d194ebcc2f14b3cc51d9ef57f63b0bf3a521",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.AllOddTriangularProjection.fullRow' depends on axioms: [propext]\n'Bgs.AllOddTriangularProjection.terminalRow' depends on axioms: [propext]\n'Bgs.AllOddTriangularProjection.reflectedFirst' depends on axioms: [propext]\n'Bgs.AllOddTriangularProjection.reflectedSecond' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2465",
+      "path": "evidence/research/grothendieck_native_all_odd_schur_triangular_2464_2465_20261230/independent-triangular/check_triangular_D.py",
+      "sha256": "9794c9b51182b5d97f9aa38a2784d73fd3b54e2094237eed5b996aea7b557c08",
+      "mode": "independent-replay",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"D_cases\": 43076, \"ratios\": [\"8/3\", \"4\", \"-4/3\"]}\n",
+      "stderr": ""
+    }
+  ]
+}

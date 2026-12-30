@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**3366 maintained proof notes; 10 topic views; 2400 core claim IDs.**
+**3370 maintained proof notes; 10 topic views; 2402 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 2329 |
+| proved | 2331 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3164 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 3168 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -81,7 +81,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact spectral revival with every fixed-power finite total band asymptotically mixed: a nonnative information obstruction](../mathematics/fixed-map/all_fixed_power_micro_mixing_revival_comparator_second_order_freeness.md) | `BGS-TRACE-1288` (proved) |
 | [Full local Poisson spectral law for arbitrary hyperbolic integral bases at every inert odd-prime tower: stationary residue coding](../mathematics/fixed-map/all_inert_orders_full_poisson_prevalence.md) | `BGS-TRACE-1174` (proved) |
 | [Split-prime towers: full weak local Poisson point process via bounded valuation components; combined universal nonramified theorem](../mathematics/fixed-map/all_nonramified_towers_weak_poisson_prevalence.md) | `BGS-TRACE-1175` (proved) |
+| [Direct all-odd scope reconstruction for the complete projected primitive match (working proof; not yet registered)](../mathematics/fixed-map/all_odd_full_schur_scope_working_20261230.md) | Consult proof and full ledger |
 | [The one-spacing void gap at every odd dimension through \(4.4\cdot10^{51}\)](../mathematics/fixed-map/all_odd_one_spacing_void_20261130.md) | Consult proof and full ledger |
+| [Direct all-odd triangular matched canonical scope (working companion, no unmatched claim)](../mathematics/fixed-map/all_odd_triangular_matched_scope_working_20261230.md) | Consult proof and full ledger |
 | [A unit-spacing void test across prime dimensions and toral kicks](../mathematics/fixed-map/all_prime_void_20261129.md) | Consult proof and full ledger |
 | [Analytic de-averaging from a separated scalar coupling ensemble to every pin](../mathematics/fixed-map/analytic_physical_ergodic_mixture_pin.md) | Consult proof and full ledger |
 | [One remote positive experiment pins both an ergodic weak law and its unbounded energy](../mathematics/fixed-map/analytic_single_exterior_positive_energy_pin.md) | Consult proof and full ledger |
@@ -3104,6 +3106,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2461: All-odd extension of actual native Poisson ANOVA influence and radial-mask homogenization](../mathematics/fixed-map/registration_trace_2461.md) | `BGS-TRACE-2461` (proved) |
 | [BGS-TRACE-2462: Actual all-odd second support two-port signed transmission and scaled conditional diagonal-resolvent covariance elimination](../mathematics/fixed-map/registration_trace_2462.md) | `BGS-TRACE-2462` (proved) |
 | [BGS-TRACE-2463: Actual all-odd marked first and second factorial ANOVA influence and ratio-damped equality on physical density cutoffs](../mathematics/fixed-map/registration_trace_2463.md) | `BGS-TRACE-2463` (proved) |
+| [BGS-TRACE-2464: Actual all-odd scope of the complete finite Schur-projected matched W6 transfer to exact finite CUE](../mathematics/fixed-map/registration_trace_2464.md) | `BGS-TRACE-2464` (proved) |
+| [BGS-TRACE-2465: Actual all-odd scope of the original selected triangular W6 matched canonical form factor and contrast](../mathematics/fixed-map/registration_trace_2465.md) | `BGS-TRACE-2465` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |
