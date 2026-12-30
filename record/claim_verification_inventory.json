@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "6633c90e3e31e0f9bdd9156a412159b77ef92b0e",
+  "source_blob_sha": "c6dd845073b8959823b5aa4bf6ee3c5f84a5a91d",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -93311,6 +93311,403 @@
       ],
       "receipt_counts": {
         "evidence": 7,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2398",
+      "title": "Nearly full physical reducing Gaussian Heisenberg core and concentration peeling",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "At the literal 41-primary tower, the same native balanced pulse admits a deterministic reducing core with rank N−o(N), all-date Gaussian limits in its own pair units, Ky Fan occupancy comparison and independent concentration remainder at every compact clock interval. Every non-Gaussian cumulant at full pair scale belongs asymptotically to the deleted o(N) labels; bounded common-origin experiments are unchanged in TV. Geometry holds for arbitrary arrays with the native arc cap. Neither physical covariance values nor native central signed form factor are evaluated.",
+      "evidence": [
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/finite_replay.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/canonical_render.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/README.md",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/audits/audit_gaussian_core.md",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/audits/audit_gaussian_core_locator_reattest.md",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/gaussian-core-manifest/manifest.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/gaussian-core-manifest/gaussian-core-finite.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/gaussian-core-manifest/gaussian-core-guard.txt",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/gaussian-core-manifest/gaussian-core-lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_heisenberg_pulse_concentration_peeling.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeHeisenbergPulsePeelingFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 10,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2399",
+      "title": "Punctured Heisenberg ramp classifies the physical pulse up to a Brownian DC defect and forces a resolved superramp obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Assuming convergence of every fixed punctured-frequency band to the CUE ramp, the actual paired diffraction limit has only a nonnegative DC atom in addition to the required ramp; the physical same-pulse path is Gaussian with an independent Brownian DC term, or in divergent pair units Brownian divided by sqrt(2). Subunit radial O(N) energy would remove the DC atom. Sharp nonnative comparisons with exact short native data and weak Sine₂ show extra DC can be invisible. Unconditionally, pulse non-Gaussianity at physical pair scale forces a positive resolved superramp band. No actual punctured ramp or DC bound is proved.",
+      "evidence": [
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/finite_replay.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/canonical_render.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/README.md",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/audits/audit_punctured_ramp_dc_dichotomy.md",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/audits/audit_dc_finite_superramp_and_logarithmic_cost.md",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/gaussian-dc-manifest/manifest.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/gaussian-dc-manifest/gaussian-dc-finite.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/gaussian-dc-manifest/gaussian-dc-guard.txt",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/gaussian-dc-manifest/gaussian-dc-lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_punctured_ramp_dc_and_superband.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePuncturedRampDCFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 10,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2400",
+      "title": "Complete positive profile decomposition of the actual Heisenberg pulse path, including weak-Sine floors",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Every subsequence of actual 41-tower Heisenberg pair-unit pulse laws has a refinement classified by independent Gaussian diffuse paths and countably many explicit spatial-profile quadratic chaoses, with simultaneous positive autorelation and diffraction residuals. Every nonzero profile brings positive fourth cumulant at each positive date; a weak-Sine assumption with bounded close pairs leaves a compulsory Sine Gaussian component. Deterministic geometry is general. No actual profile, native covariance, or fixed-pin Sine₂ limit is evaluated.",
+      "evidence": [
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/finite_replay.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/canonical_render.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/README.md",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/audits/audit_complete_heisenberg_pulse_profiles.md",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/gaussian-profile-manifest/manifest.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/gaussian-profile-manifest/gaussian-profile-finite.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/gaussian-profile-manifest/gaussian-profile-guard.txt",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/gaussian-profile-manifest/gaussian-profile-lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_complete_heisenberg_profiles.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCompleteHeisenbergProfilesFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 9,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2401",
+      "title": "Unconditional fixed-coupling mesoscopic CUE obstruction on untouched odd dimensions in every congruence class",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "At the exact prescribed double-log mesoscopic clock scale and one common origin, every odd-admissible fixed residue class contains arbitrarily large physical zero-character dimensions on which the unmarked statistic either collapses in L² or escapes in probability, according to a fixed transfer spectral radius. Haar comparison converges to standard Gaussian by stable-degree power sums (or the direct Schur calculation). This rigorously rules out a uniform-through-mesoscopic CUE claim for the actual literal matrices; it is not bounded-unfolded-window weak Sine₂ failure or a 41^n result.",
+      "evidence": [
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/finite_replay.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/canonical_render.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/README.md",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/audits/audit_dimension_echo_mesoscopic_failure.md",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/dimension-echo-manifest/manifest.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/dimension-echo-manifest/finite.log",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/dimension-echo-manifest/guard--O.log",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/dimension-echo-manifest/guard--OO.log",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/dimension-echo-manifest/guard-env.log",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/dimension-echo-manifest/guard-negative.log",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/dimension-echo-manifest/guards.txt",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/dimension-echo-manifest/lean.log"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dimension_echo_mesoscopic.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeDimensionEchoMesoscopicFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 13,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2402",
+      "title": "Unconditional two-sided unmarked level-one physical echo escape and quantitative abundance of exact dimension recurrence",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For any fixed multiple of eight D and 0<β<1, an explicit action-test set of unchanged odd dimensions N congruent to 1 modulo D has at least B exp(−C(log B)^β) members in [sqrt B,B]. One actual common-origin band statistic at β double-log scale escapes to both signs; the rescaled law is an explicit arcsine mixture and the small-ball rate is quantified. The radius is proved >1+38·10^−80 through the genuine level-one amplifier. Not positive natural density, infinite intersection with the 41 tower, or microscopic Sine₂ failure.",
+      "evidence": [
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/finite_replay.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/canonical_render.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/README.md",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/audits/audit_unmarked_level_one_echo_escape_many_dimensions.md",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/level-one-escape-manifest/manifest.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/level-one-escape-manifest/level-one-escape-finite.log",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/level-one-escape-manifest/level-one-escape-lean.log",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/level-one-escape-manifest/level-one-guard--O.log",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/level-one-escape-manifest/level-one-guard--OO.log",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/level-one-escape-manifest/level-one-guard-env.log",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/level-one-escape-manifest/level-one-guard-negative.log",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/level-one-escape-manifest/level-one-guards.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_unmarked_level_one_echo_escape.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeLevelOneEchoEscapeFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 13,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2403",
+      "title": "Density-one all-clock pair-comb transfer at varying coupling and finite literal composite-band excess",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For a relative-density-one set of odd N and varying |t_N|≤N^−7/4 times a stated stretched-log factor, physical normalized full ordered pair difference tends to δ₀ and all positive Heisenberg clock-energy measures become Lebesgue after actual bare-comb normalization. Separately, every odd N≤10^40 with ≥4 distinct prime factors has full literal unmasked V_N>4.30, including >17.2% of odd N in [10^39,10^40]. Kurlberg–Rudnick supplies the order lower bound only. No fixed nonzero coupling asymptotic follows.",
+      "evidence": [
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/finite_replay.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/canonical_render.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/README.md",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/audits/audit_density_one_pair_collapse.md",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/pair-collapse-manifest/manifest.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/pair-collapse-manifest/pair-collapse-finite.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/pair-collapse-manifest/pair-collapse-lean.txt",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/pair-collapse-manifest/pair-collapse-guard.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_density_one_pair_collapse_and_literal_composite_excess.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeDensityOnePairCollapseFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 9,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2404",
+      "title": "Exact positive scale discriminant density and optimal necessary weak-Sine lower bound",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For any deterministic circular spectrum the full discriminant deficit per particle equals the integral of a positive lattice-subtracted count variance at every unfolded length against the exact sine-square kernel. Weak Sine₂ without count-square UI entails liminf D_N/N≥1−γ, optimal among deterministic comparisons; any stationary intensity-one law has its corresponding positive integral lower bound. On two specific literal Pell dimensions the previously certified physical traces force D_N/N>2.36·10^76 and >7.32·10^67. No actual upper energy bound or native weak-law decision; Borodin–Serfaty sine energy constant credited, not claimed novel.",
+      "evidence": [
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/finite_replay.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/canonical_render.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/README.md",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/audits/audit_discriminant_count_sine_floor.md",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/spectral-obstruction-manifest/manifest.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/spectral-obstruction-manifest/sharp-count-finite.txt",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/spectral-obstruction-manifest/invisible-dc-finite.txt",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/spectral-obstruction-manifest/odd-pell-finite.txt",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/spectral-obstruction-manifest/finite-fail-closed.txt",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/spectral-obstruction-manifest/discriminant-finite-lean.txt",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/spectral-obstruction-manifest/borodin-serfaty-credit.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_sharp_discriminant_count_energy.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeDiscriminantSharpFloorFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 12,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2405",
+      "title": "Invisible DC mass under weak ergodicity has a sharp superreciprocal logarithmic discriminant surcharge",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For arbitrary deterministic spectra positive mesoscopic count variance with L¹ normalized-count concentration pays a sharp additional logarithmic factor in the discriminant. For any stationary ergodic unit-intensity weak law and shrinking positive-frequency bands with nonvanishing mass, qD_N/(N²M_q) diverges and the explicit logarithmic lower bound holds. A sparse-cluster deterministic comparison saturates the spatial inequality at a lattice weak limit. No upper estimate or actual low-frequency mass bound is shown.",
+      "evidence": [
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/finite_replay.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/canonical_render.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/README.md",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/audits/audit_invisible_dc_superreciprocal_cost.md",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/spectral-obstruction-manifest/manifest.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/spectral-obstruction-manifest/sharp-count-finite.txt",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/spectral-obstruction-manifest/invisible-dc-finite.txt",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/spectral-obstruction-manifest/odd-pell-finite.txt",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/spectral-obstruction-manifest/finite-fail-closed.txt",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/spectral-obstruction-manifest/discriminant-finite-lean.txt",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/spectral-obstruction-manifest/borodin-serfaty-credit.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dc_superreciprocal_cost.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeDiscriminantSharpFloorFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 12,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2406",
+      "title": "Syndetic literal odd Pell trace echoes and exact action obstruction to all-period refocusing",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "On one syndetic set of odd physical dimensions, the specified four fixed return traces admit explicit large unnormalized lower bounds, particularly |Tr U_N^207|>3.16·10^78 and absolute discriminant deficit >4.8·10^154 eventually. For each odd period, full refocusing or a balanced exact quarter/half lattice action obstruction; outside a countable exceptional strength set the first holds at every odd period. Generic-strength result is not assumed for the fixed algebraic pin; finite reference dimension is not substituted into the asymptotic trace formula. No normalized or Heisenberg pair asymptotic follows.",
+      "evidence": [
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/finite_replay.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/canonical_render.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/README.md",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/audits/audit_syndetic_odd_dimension_pell_echoes.md",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/spectral-obstruction-manifest/manifest.json",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/spectral-obstruction-manifest/sharp-count-finite.txt",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/spectral-obstruction-manifest/invisible-dc-finite.txt",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/spectral-obstruction-manifest/odd-pell-finite.txt",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/spectral-obstruction-manifest/finite-fail-closed.txt",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/spectral-obstruction-manifest/discriminant-finite-lean.txt",
+        "evidence/research/grothendieck_recovered_2398_2406_20261230/packets/spectral-obstruction-manifest/borodin-serfaty-credit.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_syndetic_odd_dimension_pell_echoes.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeDiscriminantSharpFloorFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 12,
         "verifiers": 1,
         "formalization": 1
       },

@@ -1572,3 +1572,10 @@ import Bgs.NativeCentralSparseEncounterFinite
 import Bgs.ConditionalStripHardyFinite
 import Bgs.NativeActualMaternMeansRankFinite
 import Bgs.AnalyticSingleExteriorEnergyPinFinite
+import Bgs.NativeHeisenbergPulsePeelingFinite
+import Bgs.NativePuncturedRampDCFinite
+import Bgs.NativeCompleteHeisenbergProfilesFinite
+import Bgs.NativeDimensionEchoMesoscopicFinite
+import Bgs.NativeLevelOneEchoEscapeFinite
+import Bgs.NativeDensityOnePairCollapseFinite
+import Bgs.NativeDiscriminantSharpFloorFinite

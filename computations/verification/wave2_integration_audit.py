@@ -168,6 +168,7 @@ def check_external_epoch(root, epoch):
     secular_pins['EXT-POLETSKY-1992-JENSEN-DISKS'] = 'e733610880cfccf5d4ae203cc9b17748bce1a2e26f4152a685c6d1b5a3453702'
     allowed.update(secular_pins)
     allowed.add('EXT-PICHORIDES-1972-HILBERT')
+    allowed.add('EXT-KURLBERG-RUDNICK-2001-ORDER')
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')
@@ -255,6 +256,9 @@ def check_external_epoch(root, epoch):
     # Independently reviewed Dirac Livsic and cyclic-factor contracts, 29 December 2026.
     projection={k:v for k,v in active['EXT-SOSHNIKOV-2000-FINITE-CUE-KERNEL'].items() if k!='metadata_audit'}
     require(hashlib.sha256(json.dumps(projection,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()=='2ce84c08cd8476d99636de6c0ecb14be5ef0fb746bda1e0f1409c80fba79b6b6','finite CUE projection contract differs')
+
+    order={k:v for k,v in active['EXT-KURLBERG-RUDNICK-2001-ORDER'].items() if k!='metadata_audit'}
+    require(hashlib.sha256(json.dumps(order,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()=='a39404fc7627dbdbab354ccefa9c7af3e6ace514c24e317b3531a71ffa7f8cb6','Kurlberg–Rudnick order contract differs')
 
     for key,wanted in {'EXT-AGL-2000-CYCLIC-FACTOR': '9b8c7559a0e4f29727cd76b4859aaf2a1d0143ea9c2b01ee6447f805a8257965', 'EXT-DLW-2007-S1-LIVSIC': 'bfe65c3e7c97e18cd725c34693db59974d63a178c89a1e72ec2b83feb1a15c26', 'EXT-DLMM-1985-SMOOTH-LIVSIC': '431b063d5cf9433a60b917b38e7024aa1b9b24c6dd3da5e5733b382a0d066a6e'}.items():
         rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
