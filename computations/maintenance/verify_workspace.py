@@ -254,6 +254,11 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_native_additive_deck_twist',
+    'verify_native_additive_level_coproduct',
+    'verify_branch_gauge_finite',
+    'verify_native_interlevel_cartan_product',
+    'verify_near_equal_aggregate_finite',
     'verify_native_synchronous_tensor_support',
     'verify_native_giant_component_pair_transfer',
     'verify_native_plane_graph_stationary_signed_sum',

@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "scope": "Inert complete portable dispatch plan only, not a full hosted computation. All exact prior 2428 invocation rows remain, plus three separately reviewed standalone verification rows for the two scoped theorems. Final pre-receipt exact science and local structural/strict receipt tree; newly recorded parity receipt itself is not a verifier.",
+  "prior_count": 2428,
+  "final_count": 2431,
+  "prior_plan_sha256": "57089bb3939f4febb7f0cd37832ab89c09c7003a9221f98b731aea69dad089cd",
+  "final_plan_sha256": "3f0630243837fd4a6fe8310dea0b68e35d7e3a1fdb50a6d67988314d516ab301",
+  "pre_receipt_input_commit": "99f1330bf12127d9f2f1914510d0f3630b52f2a5",
+  "pre_receipt_source_files": 43299,
+  "pre_receipt_source_tree_sha256": "a219d30f048e2e14cdccf7637646ec678ed5bb53a7e6412983066420b8473b51",
+  "pre_receipt_plan_json_sha256": "41ee277f01b83ca2caa10c2582a06a662408102287370cafd29b393ba9726013",
+  "new_invocations": [
+    {
+      "name": "verify_branch_gauge_finite",
+      "source": "computations/verification/verify_branch_gauge_finite.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_branch_gauge_finite.py"
+      ],
+      "producer": null
+    },
+    {
+      "name": "verify_native_interlevel_cartan_product",
+      "source": "computations/verification/verify_native_interlevel_cartan_product.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_native_interlevel_cartan_product.py"
+      ],
+      "producer": null
+    },
+    {
+      "name": "verify_near_equal_aggregate_finite",
+      "source": "computations/verification/verify_near_equal_aggregate_finite.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_near_equal_aggregate_finite.py"
+      ],
+      "producer": null
+    }
+  ],
+  "all_prior_rows_exact": true,
+  "no_historical_replay_change": true
+}
