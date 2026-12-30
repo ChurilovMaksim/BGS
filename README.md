@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2399 registered claims; latest TRACE: BGS-TRACE-2462.**
-Proved at stated scope: 2328; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2400 registered claims; latest TRACE: BGS-TRACE-2463.**
+Proved at stated scope: 2329; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,7 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2463](mathematics/fixed-map/registration_trace_2463.md) | Actual all-odd marked first and second factorial ANOVA influence and ratio-damped equality on physical density cutoffs | proved |
 | [BGS-TRACE-2462](mathematics/fixed-map/registration_trace_2462.md) | Actual all-odd second support two-port signed transmission and scaled conditional diagonal-resolvent covariance elimination | proved |
 | [BGS-TRACE-2461](mathematics/fixed-map/registration_trace_2461.md) | All-odd extension of actual native Poisson ANOVA influence and radial-mask homogenization | proved |
 | [BGS-TRACE-2460](mathematics/fixed-map/registration_trace_2460.md) | Exact finite high-clock two-particle-hole Brownian heat compensation and cross-clock covariance | proved |
@@ -143,7 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2450](mathematics/fixed-map/registration_trace_2450.md) | Infinite common real-action exact finite unitary Euler-polynomial comparison obstruction | proved |
 | [BGS-TRACE-2449](mathematics/fixed-map/registration_trace_2449.md) | An explicit rank-linear physical Weyl aperture observes every actual state by the bare Heisenberg horizon | proved |
 | [BGS-TRACE-2448](mathematics/fixed-map/registration_trace_2448.md) | Actual native Bernoulli Poisson phase-mask radial homogenization and exact coarse-density stability | proved |
-| [BGS-TRACE-2447](mathematics/fixed-map/registration_trace_2447.md) | Actual native positive determinant-ratio Poisson phase ANOVA has exact sharp total coordinate influence limit | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

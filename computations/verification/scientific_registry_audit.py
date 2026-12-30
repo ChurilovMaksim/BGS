@@ -275,6 +275,8 @@ GROTH_LEGACY_TEX = "manuscript/unified_sections/grothendieck_reviewed_legacy_244
 GROTH_LEGACY_RANGE = frozenset(range(2449,2462))
 GROTH_TWO_PORT_TEX = "manuscript/unified_sections/grothendieck_native_two_port_anova_2462.tex"
 GROTH_TWO_PORT_RANGE = frozenset(range(2462,2463))
+GROTH_MARKED_NATIVE_TEX = "manuscript/unified_sections/grothendieck_native_marked_two_port_2463.tex"
+GROTH_MARKED_NATIVE_RANGE = frozenset(range(2463,2464))
 
 
 def winding_w6_anchors(root: Path, previous: str = FRONTIER_TEX, chapter: str = WINDING_W6_TEX) -> set[int]:
@@ -339,6 +341,7 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
     hilbert_general_frontier_numbers = None
     hilbert_jensen_physical_numbers = None
     hilbert_signed_defect_numbers = None
+    groth_marked_native_numbers = None
     groth_two_port_numbers = None
     groth_legacy_numbers = None
     groth_anova_numbers = None
@@ -700,6 +703,12 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
                 chain = (FRONTIER_TEX,WINDING_W6_TEX,ITINERARY_W6_TEX,CURVATURE_W6_TEX,CHARGE_ENTROPY_TEX,CHARGE_ACTIVATION_TEX,SWITCHING_TEX,RARE_HISTORY_TEX,TURNING_PRESSURE_TEX,RECOVERED_STAGE11_TEX,HILBERT_RESUMED_TEX,HILBERT_THIRD_TEX,HILBERT_FOURTH_TEX,HILBERT_FIFTH_TEX,HILBERT_SIXTH_TEX,HILBERT_SEVENTH_TEX,HILBERT_EIGHTH_TEX,HILBERT_NINTH_TEX,DIRAC_RESUMED_TEX,DIRAC_SECOND_TEX,DIRAC_THIRD_TEX,DIRAC_FOURTH_TEX,DIRAC_FIFTH_TEX,DIRAC_SIXTH_TEX,DIRAC_SEVENTH_TEX,DIRAC_EIGHTH_TEX,VOID_PROFILE_TEX,RECOVERED_DIRAC_SINGLE_TEX,DIRAC_LATE_TEX,DIRAC_NIGHT_TEX,DIRAC_COMPENSATION_TEX,DIRAC_GLOBAL_TEX,DIRAC_CRITICAL_TEX,DIRAC_ORDER_ONE_TEX,DIRAC_MARK_TEX,DIRAC_AUTOMATON_TEX,DIRAC_FULL_PAIR_TEX,DIRAC_LOSSLESS_TEX,DIRAC_SCALAR_TEX,HILBERT_RECOVERED_TEX,HILBERT_GRAND_TEX,HILBERT_UNMEASURED_TEX,HILBERT_PHYSICAL_FUSION_TEX,HILBERT_GENERAL_FRONTIER_TEX,HILBERT_JENSEN_PHYSICAL_TEX,HILBERT_SIGNED_DEFECT_TEX,GROTH_RECOVERED_HILBERT_TEX,GROTH_OWN_RECOVERED_TEX,GROTH_WARD_TEX,GROTH_POSITIVE_TEX,GROTH_MIXTURE_TEX,GROTH_RIGIDITY_TEX,GROTH_ANOVA_TEX,GROTH_LEGACY_TEX,GROTH_TWO_PORT_TEX)
                 for previous,chapter in zip(chain,chain[1:]):groth_two_port_numbers=winding_w6_anchors(ROOT,previous,chapter)
             if GROTH_TWO_PORT_TEX not in row['manuscript'] or i not in groth_two_port_numbers:fail(f'{cid}: Grothendieck actual all-odd two-port corrections lacks its own inline manuscript anchor')
+            continue
+        if i in GROTH_MARKED_NATIVE_RANGE:
+            if groth_marked_native_numbers is None:
+                chain = (FRONTIER_TEX,WINDING_W6_TEX,ITINERARY_W6_TEX,CURVATURE_W6_TEX,CHARGE_ENTROPY_TEX,CHARGE_ACTIVATION_TEX,SWITCHING_TEX,RARE_HISTORY_TEX,TURNING_PRESSURE_TEX,RECOVERED_STAGE11_TEX,HILBERT_RESUMED_TEX,HILBERT_THIRD_TEX,HILBERT_FOURTH_TEX,HILBERT_FIFTH_TEX,HILBERT_SIXTH_TEX,HILBERT_SEVENTH_TEX,HILBERT_EIGHTH_TEX,HILBERT_NINTH_TEX,DIRAC_RESUMED_TEX,DIRAC_SECOND_TEX,DIRAC_THIRD_TEX,DIRAC_FOURTH_TEX,DIRAC_FIFTH_TEX,DIRAC_SIXTH_TEX,DIRAC_SEVENTH_TEX,DIRAC_EIGHTH_TEX,VOID_PROFILE_TEX,RECOVERED_DIRAC_SINGLE_TEX,DIRAC_LATE_TEX,DIRAC_NIGHT_TEX,DIRAC_COMPENSATION_TEX,DIRAC_GLOBAL_TEX,DIRAC_CRITICAL_TEX,DIRAC_ORDER_ONE_TEX,DIRAC_MARK_TEX,DIRAC_AUTOMATON_TEX,DIRAC_FULL_PAIR_TEX,DIRAC_LOSSLESS_TEX,DIRAC_SCALAR_TEX,HILBERT_RECOVERED_TEX,HILBERT_GRAND_TEX,HILBERT_UNMEASURED_TEX,HILBERT_PHYSICAL_FUSION_TEX,HILBERT_GENERAL_FRONTIER_TEX,HILBERT_JENSEN_PHYSICAL_TEX,HILBERT_SIGNED_DEFECT_TEX,GROTH_RECOVERED_HILBERT_TEX,GROTH_OWN_RECOVERED_TEX,GROTH_WARD_TEX,GROTH_POSITIVE_TEX,GROTH_MIXTURE_TEX,GROTH_RIGIDITY_TEX,GROTH_ANOVA_TEX,GROTH_LEGACY_TEX,GROTH_TWO_PORT_TEX,GROTH_MARKED_NATIVE_TEX)
+                for previous,chapter in zip(chain,chain[1:]):groth_marked_native_numbers=winding_w6_anchors(ROOT,previous,chapter)
+            if GROTH_MARKED_NATIVE_TEX not in row['manuscript'] or i not in groth_marked_native_numbers:fail(f'{cid}: Grothendieck actual marked two-port and ratio-damped equality lacks its own inline manuscript anchor')
             continue
         if i >= FRONTIER_START and (FRONTIER_TEX not in row["manuscript"] or i not in numbers):
             fail(f"{cid}: proved recent frontier claim lacks an inline manuscript anchor")
