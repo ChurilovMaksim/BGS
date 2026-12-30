@@ -167,6 +167,7 @@ def check_external_epoch(root, epoch):
     # One reviewed individual analytic-disc approximation contract, pinned in full.
     secular_pins['EXT-POLETSKY-1992-JENSEN-DISKS'] = 'e733610880cfccf5d4ae203cc9b17748bce1a2e26f4152a685c6d1b5a3453702'
     allowed.update(secular_pins)
+    allowed.add('EXT-PICHORIDES-1972-HILBERT')
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')
@@ -259,6 +260,8 @@ def check_external_epoch(root, epoch):
         rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
         raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
         require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted Dirac analytic contract differs: '+key)
+    pichorides={k:v for k,v in active['EXT-PICHORIDES-1972-HILBERT'].items() if k!='metadata_audit'}
+    require(hashlib.sha256(json.dumps(pichorides,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()=='ab3b9a8675fb7a53d8e3c9835bb2d10d3068b5f8c9c8c86b2c966966671e7242','newly admitted Pichorides conjugation contract differs')
     amended={}
     for row in external_amendments(root):
         require(isinstance(row,dict) and

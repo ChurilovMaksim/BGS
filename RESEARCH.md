@@ -1,5 +1,7 @@
 # BGS research brief
 
+Recovered exact independently reviewed Hilbert packet: full-symbol physical pressure bounds, positive exterior mean/variance Pareto frontier, one external physical experiment pins every real weak law and entire canonical energy under the stated averaged premises, complex spectral transport, central sparse excision, conditional strip/Hardy drift, and actual Matérn arithmetic rank. Neither original full BGS nor signed J₂ is closed.
+
 30 December: actual disjoint physical Bell monitors admit uniform order control, a convergent normalized grand series and a relative square-root block-count law at fixed Heisenberg clocks. Historical determinant and crossover results are credited; no unmeasured local law follows.
 
 
