@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/2405303300ef/int-composite-main-reconcile/unequal-edit-working/verify_fixed_paired_higher_moments.py", line 49, in <module>
+    if '--bad' in sys.argv:require(False,'adverse fail-closed')
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/2405303300ef/int-composite-main-reconcile/unequal-edit-working/verify_unequal_edit_entropy.py", line 9, in require
+    if not ok: raise RuntimeError(msg)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: adverse fail-closed
