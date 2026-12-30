@@ -1,0 +1,86 @@
+{
+  "scope": "Fresh invocations of each exact source in separate empty directories. One shared finite algorithm and one shared Lean module for two separately scoped source proofs, tested once. Only the maintained fail-closed guard message is normalized to the exact repository wording; the original verifier and guard receipts are preserved verbatim. All five optimized entry modes refuse and one synthetic false-predicate replay fails closed. No convergence theorem inferred from a run.",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "runs": [
+    {
+      "claim": "BGS-TRACE-2447",
+      "path": "computations/verification/verify_native_poisson_anova_influence.py",
+      "sha256": "636d10f735dfe1932a28f235cf60a646ae6c85e1d9d8379389dab20e58ae6c63",
+      "mode": "positive",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "{\"coarse_holomorphic_mean\": 384, \"coarse_variance_bound\": 8, \"determinant_singleton\": 800, \"exact_mask\": 400, \"exact_recession\": 1331, \"exact_schur_gaps\": 3420, \"full_mask_finite_direction\": 320, \"mobius_and_scaled\": 1100, \"terminal_influence_bounds\": 10, \"wrong_equal_variance_rejected\": 220}\n",
+      "stderr": ""
+    },
+    {
+      "claim": "BGS-TRACE-2447",
+      "path": "computations/verification/verify_native_poisson_anova_influence.py",
+      "sha256": "636d10f735dfe1932a28f235cf60a646ae6c85e1d9d8379389dab20e58ae6c63",
+      "mode": "-O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_poisson_anova_influence.py\", line 3, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2447",
+      "path": "computations/verification/verify_native_poisson_anova_influence.py",
+      "sha256": "636d10f735dfe1932a28f235cf60a646ae6c85e1d9d8379389dab20e58ae6c63",
+      "mode": "-OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_poisson_anova_influence.py\", line 3, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2447",
+      "path": "computations/verification/verify_native_poisson_anova_influence.py",
+      "sha256": "636d10f735dfe1932a28f235cf60a646ae6c85e1d9d8379389dab20e58ae6c63",
+      "mode": "env1",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_poisson_anova_influence.py\", line 3, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2447",
+      "path": "computations/verification/verify_native_poisson_anova_influence.py",
+      "sha256": "636d10f735dfe1932a28f235cf60a646ae6c85e1d9d8379389dab20e58ae6c63",
+      "mode": "env2",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_poisson_anova_influence.py\", line 3, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2447",
+      "path": "computations/verification/verify_native_poisson_anova_influence.py",
+      "sha256": "636d10f735dfe1932a28f235cf60a646ae6c85e1d9d8379389dab20e58ae6c63",
+      "mode": "import-optimized",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"computations/verification/verify_native_poisson_anova_influence.py\", line 3, in <module>\n    raise RuntimeError(\"Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\")\nRuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "claim": "BGS-TRACE-2447",
+      "path": "computations/verification/verify_native_poisson_anova_influence.py",
+      "sha256": "636d10f735dfe1932a28f235cf60a646ae6c85e1d9d8379389dab20e58ae6c63",
+      "mode": "mutant",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"<isolated-test>/verify_native_poisson_anova_influence.py\", line 4, in <module>\n    assert False, \"injected false predicate\"\n           ^^^^^\nAssertionError: injected false predicate\n"
+    },
+    {
+      "claim": "BGS-TRACE-2447",
+      "path": "formalization/Bgs/NativePoissonAnovaInfluenceFinite.lean",
+      "sha256": "f00c3a34fc8598488d9630c08b583c2536f811d062b515f3bd9aa39563ae961f",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout": "'Bgs.NativePoissonAnovaInfluenceFinite.disk_automorphism_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePoissonAnovaInfluenceFinite.recession_cross' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePoissonAnovaInfluenceFinite.finite_return_gap_step' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativePoissonAnovaInfluenceFinite.singleton_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePoissonAnovaInfluenceFinite.scalar_mask_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePoissonAnovaInfluenceFinite.mask_defect_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePoissonAnovaInfluenceFinite.support_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePoissonAnovaInfluenceFinite.pair_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativePoissonAnovaInfluenceFinite.normalized_variance_scale' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": ""
+    }
+  ]
+}

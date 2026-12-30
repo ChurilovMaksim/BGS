@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "67b22f3dd496274dcf05ff5e017484661ab4fcfc",
+  "source_blob_sha": "75be54e90ef8cb869d3c06121bd2d399847a7c9e",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -95441,6 +95441,96 @@
       ],
       "receipt_counts": {
         "evidence": 10,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2447",
+      "title": "Actual native positive determinant-ratio Poisson phase ANOVA has exact sharp total coordinate influence limit",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "For the literal original physical unitary in its exact kick-generator eigenbasis, the auxiliary independent Poisson boundary phase ANOVA gives nonnegative orthogonal coordinate-support weights of the genuine positive determinant ratio at every fixed radial pair. The true total influence converges exactly to 2b by fixed-date native diagonal return suppression and elementary scalar Schur recursion. The nonempty support mass is the physical positive pin deficit; its value and higher support cost are not proved. No native randomization, Sine2 law or J2 closure.",
+      "evidence": [
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/finite_replay.json",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/canonical_render.json",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/README.md",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/audits/independent_poisson_anova_influence_mask_and_coarse_density_audit.md",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/manifest.json",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-finite.json",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-guard--O.txt",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-guard--OO.txt",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-guard-env.txt",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-guard.txt",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_poisson_anova_influence.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePoissonAnovaInfluenceFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 12,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261230"
+    },
+    {
+      "id": "BGS-TRACE-2448",
+      "title": "Actual native Bernoulli Poisson phase-mask radial homogenization and exact coarse-density stability",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "The entire native nonnegative ANOVA support generating function is uniformly in mask probability asymptotic to the scalar radial damping and smaller independent Poisson phase noise of the unchanged generator basis. For every unitary and basis a universal finite integrated variance bound and exact holomorphic mean control positive coarse density under heavy-tailed Poisson phase noise, without assuming tiny uniformly bounded angles. These are exact or asymptotic auxiliary comparison mechanisms for a scalar of the true map, not an actual physical determinant-ratio upper bound or microscopic law.",
+      "evidence": [
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/finite_replay.json",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/canonical_render.json",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/README.md",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/audits/independent_poisson_anova_influence_mask_and_coarse_density_audit.md",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/manifest.json",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-finite.json",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-guard--O.txt",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-guard--OO.txt",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-guard-env.txt",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-guard.txt",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_poisson_anova_influence.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePoissonAnovaInfluenceFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 12,
         "verifiers": 1,
         "formalization": 1
       },

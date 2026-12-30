@@ -253,6 +253,7 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_native_poisson_anova_influence',
     'verify_translation_invariant_dpp_cubic_ward',
     'verify_stationary_dpp_magnetic_gauge',
     'verify_stationary_operator_dpp_continuous_gauge',

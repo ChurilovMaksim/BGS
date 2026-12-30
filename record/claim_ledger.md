@@ -1,5 +1,13 @@
 # Claim ledger
 
+## 2026-12-30: Exact actual native Poisson phase influence and radial mask homogenization
+
+- **BGS-TRACE-2447 (proved):** [Actual native positive determinant-ratio Poisson phase ANOVA has exact sharp total coordinate influence limit](../mathematics/fixed-map/registration_trace_2447.md). For the literal original physical unitary in its exact kick-generator eigenbasis, the auxiliary independent Poisson boundary phase ANOVA gives nonnegative orthogonal coordinate-support weights of the genuine positive determinant ratio at every fixed radial pair. The true total influence converges exactly to 2b by fixed-date native diagonal return suppression and elementary scalar Schur recursion. The nonempty support mass is the physical positive pin deficit; its value and higher support cost are not proved. No native randomization, Sine2 law or J2 closure.
+- **BGS-TRACE-2448 (proved):** [Actual native Bernoulli Poisson phase-mask radial homogenization and exact coarse-density stability](../mathematics/fixed-map/registration_trace_2448.md). The entire native nonnegative ANOVA support generating function is uniformly in mask probability asymptotic to the scalar radial damping and smaller independent Poisson phase noise of the unchanged generator basis. For every unitary and basis a universal finite integrated variance bound and exact holomorphic mean control positive coarse density under heavy-tailed Poisson phase noise, without assuming tiny uniformly bounded angles. These are exact or asymptotic auxiliary comparison mechanisms for a scalar of the true map, not an actual physical determinant-ratio upper bound or microscopic law.
+
+Independent reviews: [evidence/research/grothendieck_native_anova_2447_2448_20261230](../evidence/research/grothendieck_native_anova_2447_2448_20261230/README.md).
+
+
 ## 2026-12-30: General stationary DPP rigidity, positive Blaschke references and signed projected Ward reduction
 
 - **BGS-TRACE-2437 (proved):** [Sharp single-width cubic Ward rigidity and optimal stability for translation-invariant determinantal processes](../mathematics/fixed-map/registration_trace_2437.md). For every stationary intensity-one Hermitian convolution DPP with measurable symbol in [0,1] of integral one, a single positive Poisson cubic expectation has the exact minimum 1+3/(2a^2), equality iff a translated unit interval projection (Sine2). Ordered quantile excess gives sharp square-root symbol L1 stability and corresponding compact Laplace stability. No assumption or proof that literal native weak limits are DPPs.

@@ -78727,6 +78727,88 @@
         "mathematics/fixed-map/native_marked_screened_ward_as_fixed_positive_ratio_unmatched_combinations.md"
       ],
       "boundary": "For each fixed native bounded positive marked screened Ward test and each prescribed accuracy, uniformly over actual circular spectra a fixed finite signed combination of complete positive ratio joint moments, at the same fixed pair of interior radii, approximates the true residual. Exact full finite Schur-projected matching evaluates that signed combination on the reference with error at most the prescribed accuracy; only the corresponding complete grouped unmatched signed combination survives. Together with one first triangular projected unmatched upper, these signed tests suffice for weak Sine2. Neither signed cancellation nor native upper is actually estimated."
+    },
+    {
+      "id": "BGS-TRACE-2447",
+      "title": "Actual native positive determinant-ratio Poisson phase ANOVA has exact sharp total coordinate influence limit",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2447.md",
+      "dependencies": [
+        "BGS-TRACE-1447",
+        "BGS-TRACE-2421",
+        "BGS-TRACE-2431",
+        "BGS-TRACE-2436"
+      ],
+      "dependency_scope": "The independently audited source proves this statement at the scope printed above. Finite verifiers and Lean kernels certify specified finite arithmetic constituents, not the analytic theorem. Prior registered dependencies retain their original scope. Exact finite determinant contraction and Poisson reproducing identities yield the auxiliary ANOVA weights. Real native fixed-date return suppression uses TRACE1447; no growing-date mixing or physical randomness is assumed. Shared verifier and nine finite Lean kernels are compiled/replayed once and scoped separately across the two sources.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/finite_replay.json",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/canonical_render.json",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/README.md",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/audits/independent_poisson_anova_influence_mask_and_coarse_density_audit.md",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/manifest.json",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-finite.json",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-guard--O.txt",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-guard--OO.txt",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-guard-env.txt",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-guard.txt",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_poisson_anova_influence.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePoissonAnovaInfluenceFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/grothendieck_native_anova_2447_2448.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_positive_ratio_poisson_phase_anova_and_exact_influence.md"
+      ],
+      "boundary": "For the literal original physical unitary in its exact kick-generator eigenbasis, the auxiliary independent Poisson boundary phase ANOVA gives nonnegative orthogonal coordinate-support weights of the genuine positive determinant ratio at every fixed radial pair. The true total influence converges exactly to 2b by fixed-date native diagonal return suppression and elementary scalar Schur recursion. The nonempty support mass is the physical positive pin deficit; its value and higher support cost are not proved. No native randomization, Sine2 law or J2 closure."
+    },
+    {
+      "id": "BGS-TRACE-2448",
+      "title": "Actual native Bernoulli Poisson phase-mask radial homogenization and exact coarse-density stability",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2448.md",
+      "dependencies": [
+        "BGS-TRACE-1447",
+        "BGS-TRACE-2447"
+      ],
+      "dependency_scope": "The independently audited source proves this statement at the scope printed above. Finite verifiers and Lean kernels certify specified finite arithmetic constituents, not the analytic theorem. Prior registered dependencies retain their original scope. The Bernoulli mask and radial scalar/noise comparison are in the exact auxiliary phase representation of TRACE2447; universal coarse positive density estimate is finite and basis-independent. No transfer of unbounded microscopic count laws is claimed. Shared verifier and nine finite Lean kernels are compiled/replayed once and scoped separately across the two sources.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/MANIFEST.json",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/finite_replay.json",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/canonical_render.json",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/README.md",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/audits/independent_poisson_anova_influence_mask_and_coarse_density_audit.md",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/manifest.json",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-finite.json",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-guard--O.txt",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-guard--OO.txt",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-guard-env.txt",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-guard.txt",
+        "evidence/research/grothendieck_native_anova_2447_2448_20261230/packets/poisson-anova-manifest/poisson-anova-lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_poisson_anova_influence.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePoissonAnovaInfluenceFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/grothendieck_native_anova_2447_2448.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_poisson_phase_mask_radial_homogenization_and_density_stability.md"
+      ],
+      "boundary": "The entire native nonnegative ANOVA support generating function is uniformly in mask probability asymptotic to the scalar radial damping and smaller independent Poisson phase noise of the unchanged generator basis. For every unitary and basis a universal finite integrated variance bound and exact holomorphic mean control positive coarse density under heavy-tailed Poisson phase noise, without assuming tiny uniformly bounded angles. These are exact or asymptotic auxiliary comparison mechanisms for a scalar of the true map, not an actual physical determinant-ratio upper bound or microscopic law."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
