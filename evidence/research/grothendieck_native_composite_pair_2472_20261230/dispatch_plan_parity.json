@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "scope": "Inert complete portable dispatch plan only, not a full hosted computation. All exact prior 2427 invocation rows remain, plus one separately reviewed standalone verification row for the composite-position theorem. Final pre-receipt exact science and local structural/strict receipt tree; newly recorded parity receipt itself is not a verifier.",
+  "prior_count": 2427,
+  "final_count": 2428,
+  "prior_plan_sha256": "2bde264322db417b76d2fa685c1dd248006935574aa951474faa0e8bef597d58",
+  "final_plan_sha256": "57089bb3939f4febb7f0cd37832ab89c09c7003a9221f98b731aea69dad089cd",
+  "pre_receipt_input_commit": "f6f98800f963440e63c058f81598b2bf59d2ee25",
+  "pre_receipt_source_files": 43249,
+  "pre_receipt_source_tree_sha256": "daf1e151d7ac9858ef7570d2201e95dd3d405dfe0d924a586d77815a8eee0bf4",
+  "pre_receipt_plan_json_sha256": "28e60f999d704214cec86661ca4e200480dfce532228466889075ed6dfc229b0",
+  "new_invocations": [
+    {
+      "name": "verify_native_synchronous_tensor_support",
+      "source": "computations/verification/verify_native_synchronous_tensor_support.py",
+      "command": [
+        "$PYTHON",
+        "$ROOT/computations/verification/verify_native_synchronous_tensor_support.py"
+      ],
+      "producer": null
+    }
+  ],
+  "all_prior_rows_exact": true,
+  "no_historical_replay_change": true
+}
