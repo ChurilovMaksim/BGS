@@ -253,6 +253,15 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 # Keep this explicit: other top-level programs may be library fragments or heavy
 # generators and must not enter default CI solely from lexical heuristics.
 REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'verify_heisenberg_pulse_concentration_peeling',
+    'verify_punctured_ramp_dc_and_superband',
+    'verify_complete_heisenberg_profiles',
+    'verify_dimension_echo_mesoscopic',
+    'verify_unmarked_level_one_echo_escape',
+    'verify_density_one_pair_collapse_and_literal_composite_excess',
+    'verify_sharp_discriminant_count_energy',
+    'verify_dc_superreciprocal_cost',
+    'verify_syndetic_odd_dimension_pell_echoes',
     'independent_strip_hardy',
     'independent_strip_lattice_green_hardy',
     'verify_analytic_mixture_pin',

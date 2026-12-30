@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2334 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2397.**
-Доказано в заявленном объёме: 2263; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2343 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2406.**
+Доказано в заявленном объёме: 2272; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,15 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2406](mathematics/fixed-map/registration_trace_2406.md) | Syndetic literal odd Pell trace echoes and exact action obstruction to all-period refocusing | proved |
+| [BGS-TRACE-2405](mathematics/fixed-map/registration_trace_2405.md) | Invisible DC mass under weak ergodicity has a sharp superreciprocal logarithmic discriminant surcharge | proved |
+| [BGS-TRACE-2404](mathematics/fixed-map/registration_trace_2404.md) | Exact positive scale discriminant density and optimal necessary weak-Sine lower bound | proved |
+| [BGS-TRACE-2403](mathematics/fixed-map/registration_trace_2403.md) | Density-one all-clock pair-comb transfer at varying coupling and finite literal composite-band excess | proved |
+| [BGS-TRACE-2402](mathematics/fixed-map/registration_trace_2402.md) | Unconditional two-sided unmarked level-one physical echo escape and quantitative abundance of exact dimension recurrence | proved |
+| [BGS-TRACE-2401](mathematics/fixed-map/registration_trace_2401.md) | Unconditional fixed-coupling mesoscopic CUE obstruction on untouched odd dimensions in every congruence class | proved |
+| [BGS-TRACE-2400](mathematics/fixed-map/registration_trace_2400.md) | Complete positive profile decomposition of the actual Heisenberg pulse path, including weak-Sine floors | proved |
+| [BGS-TRACE-2399](mathematics/fixed-map/registration_trace_2399.md) | Punctured Heisenberg ramp classifies the physical pulse up to a Brownian DC defect and forces a resolved superramp obstruction | proved |
+| [BGS-TRACE-2398](mathematics/fixed-map/registration_trace_2398.md) | Nearly full physical reducing Gaussian Heisenberg core and concentration peeling | proved |
 | [BGS-TRACE-2397](mathematics/fixed-map/registration_trace_2397.md) | Analytic single-exterior weak law and positive energy pin under exact common-origin transport | proved |
 | [BGS-TRACE-2396](mathematics/fixed-map/registration_trace_2396.md) | Exact arithmetic rank of true physical positive Matérn coupling means and compulsory bare-window mass | proved |
 | [BGS-TRACE-2395](mathematics/fixed-map/registration_trace_2395.md) | Conditional strip law and sharp Hardy thresholds for the invariant secular drift | proved |
@@ -135,15 +144,6 @@ $$
 | [BGS-TRACE-2393](mathematics/fixed-map/registration_trace_2393.md) | Actual entire complex spectral transport and simultaneous common-origin flatness through nonnormality | proved |
 | [BGS-TRACE-2392](mathematics/fixed-map/registration_trace_2392.md) | Analytic de-averaging of one exterior coupling ensemble to every moving physical pin | proved |
 | [BGS-TRACE-2391](mathematics/fixed-map/registration_trace_2391.md) | Complete sharp Pareto frontier for one positive exterior physical mean and true variance | proved |
-| [BGS-TRACE-2390](mathematics/fixed-map/registration_trace_2390.md) | Sharp exterior blind-interval physical pin and unilateral total variation obstruction | proved |
-| [BGS-TRACE-2389](mathematics/fixed-map/registration_trace_2389.md) | One positive physical mean defect controls the full coherent canonical response | proved |
-| [BGS-TRACE-2388](mathematics/fixed-map/registration_trace_2388.md) | Two positive physical coupling windows reconstruct the full literal canonical pin | proved |
-| [BGS-TRACE-2387](mathematics/fixed-map/registration_trace_2387.md) | Full native two-dimensional signed first-return pressure certificate and strict smooth canonical charge excision | proved |
-| [BGS-TRACE-2386](mathematics/fixed-map/registration_trace_2386.md) | Exact passive decimated Abel datum pins the full sparse physical spectral flow but cannot be stably inverted | proved |
-| [BGS-TRACE-2385](mathematics/fixed-map/registration_trace_2385.md) | Full macro-tagged higher correlation defect cone with exact native short spectra | proved |
-| [BGS-TRACE-2384](mathematics/fixed-map/registration_trace_2384.md) | Separate positive and negative macro-tagged drift tails and conditional variance for joint one-origin limits | proved |
-| [BGS-TRACE-2383](mathematics/fixed-map/registration_trace_2383.md) | Full physical canonical current deficit and two-sided coupling stability at shrinking scales | proved |
-| [BGS-TRACE-2382](mathematics/fixed-map/registration_trace_2382.md) | Complete first-missing-order correlation cones and a sharp cubic Schur frontier under exact native-prefix comparisons | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
