@@ -1,0 +1,39 @@
+{
+  "checks": {
+    "factorial_series_coefficients_exact": 288,
+    "gaussian_integer_diagonal_shift": 294,
+    "iid_quadratic_exact": 320,
+    "independent_quadrature": 24,
+    "overcontraction_pgf_roots": 5,
+    "partition_trace_exact": 1280,
+    "poisson_gram_local_factorizations": 48,
+    "sharp_split_deficits": 20,
+    "submass_pair_extrema": 160,
+    "zero_minors": 1488
+  },
+  "dependencies": [
+    {
+      "path": "groth-next/gauge/stationary_continuous_dpp_magnetic_gauge_and_scalar_pair_rigidity.md",
+      "sha256": "20e40e7fbfa30536e5b316d80a8bb5320266855fe0ab24285838be2adbfa6c1f"
+    },
+    {
+      "path": "groth-next/gauge/stationary_operator_dpp_automatic_continuous_gauge.md",
+      "sha256": "cc0aecd94b2d7013e40c37aec6fc21cba6bda07492341f19601de8718139b4fc"
+    }
+  ],
+  "files_sha256": {
+    "StationaryHermitianDiagonalPoissonFinite.lean": "a2640de74ec6799c8d5f736546dfbd1cb5298e17ee7229d7381ece1d710cc0f0",
+    "finite.txt": "a533ff2fa8dda900d9358a63e36a14e0098dcc7c9b3dd38fd77cbc8a235565e5",
+    "guard-O.txt": "4d0be3a9616ac4b0d99f7259b321784ee98d75c0acbaf92b3fb1734053c3df2c",
+    "guard-OO.txt": "4d0be3a9616ac4b0d99f7259b321784ee98d75c0acbaf92b3fb1734053c3df2c",
+    "guard-env.txt": "4d0be3a9616ac4b0d99f7259b321784ee98d75c0acbaf92b3fb1734053c3df2c",
+    "lean.txt": "8a24eec25164e734697c4178f17efec1b7caa09c5ab9758c368ef4b1705eeff6",
+    "stationary_measurable_hermitian_determinants_poisson_decomposition_and_pair_rigidity.md": "8bb4a176dad37d021051c29ddec480eef8b4d85a27235cd36d718208470360fe",
+    "verify_stationary_hermitian_diagonal_poisson.py": "eb3198f7386015849d6439f3dd21c0324b7391ba0f6738217b9d35e7c5000220"
+  },
+  "lean": "Lean 4.33.1 + Mathlib 4.33.1, 6 general declarations: principal-minor diagonal shift over arbitrary commutative ring, iid positivity limit, forbidden PGF eigenvalue root, interval derivative, strict monotonicity and linear missing-mass convex bound. All use only standard propext, Classical.choice, Quot.sound.",
+  "python_assertion_guards": "-O, -OO, PYTHONOPTIMIZE=1 all fail closed",
+  "scope": "General measurable law theorem, no actual BGS determinantal law or trace cap asserted; no operator assumptions on initial kernel. Analytic continuum theorems are not claimed formalized by finite checks.",
+  "source_sha256": "8bb4a176dad37d021051c29ddec480eef8b4d85a27235cd36d718208470360fe",
+  "title": "All stationary measurable Hermitian determinant laws: canonical stationary fermions plus independent homogeneous Poisson defect, sharp scalar rigidity"
+}
